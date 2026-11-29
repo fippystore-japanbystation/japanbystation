@@ -131,6 +131,8 @@ pages["osaka-where-to-stay.html"]=(head("Where to Stay in Osaka: Namba, Umeda or
 HANDFAQ={"namba.html":[
  ("Are Namba and Dotonbori the same place?","Not quite. Namba is the wider district around Namba Station, and Dotonbori is the canal street inside it, 3–5 minutes on foot from Exit 14 of Osaka Metro Namba Station. Kuromon Market, the Shinsaibashi-suji arcade and the Doguyasuji kitchen street are all part of the same walkable area. Not sure which Namba you're at? Here are <a href='namba-station-which-namba.html'>the four Namba stations and their exits</a>."),
  ("What is Namba famous for?","Street food and neon. Namba is where you eat takoyaki along the Dotonbori canal under the giant moving signs, graze at Kuromon Market (about 150 shops, best before noon) and shop the covered Shinsaibashi-suji arcade. A quieter local favourite is Namba Yasaka Shrine, with its 12-metre lion-head stage, free to visit."),
+ ("Is Namba a good area to stay in Osaka?","Yes, for a first trip. Trains from Kansai Airport reach Namba in 34–39 minutes with no change, and Dotonbori is 3–5 minutes on foot. The trade-offs: it is busy and loud at night, and Kyoto day trips need one change. If Kyoto matters more, Umeda has direct trains in about 29 minutes; compare both in <a href='osaka-where-to-stay.html'>where to stay in Osaka</a>."),
+ ("Is Namba the same as Osaka-Namba?","Not exactly. Osaka-Namba is one of four stations in Namba: the one shared by Kintetsu trains to Nara and Hanshin trains to Kobe. The airport trains use Nankai Namba, and the subway uses Osaka Metro Namba. All four are linked on foot, mostly underground; here is <a href='namba-station-which-namba.html'>which Namba station you need</a>."),
  ("How far is Kuromon Market from Namba Station?","About 8 minutes on foot. Kuromon is a covered market of about 150 shops selling grilled seafood, wagyu skewers and fruit, and it is at its best before noon. For more to eat right by the gates, see <a href='food-near-namba-station.html'>food near Namba Station</a>."),
 ]}
 _NAMBA_FAQ='<section class="wrap sec faq" aria-labelledby="h-faq"><h2 id="h-faq">Quick answers</h2>'+''.join(f'<details><summary>{html.escape(q)}</summary><p>{a}</p></details>' for q,a in HANDFAQ["namba.html"])+'</section>'
@@ -140,7 +142,7 @@ pages["kansai-airport-to-osaka.html"]=(head("Kansai Airport to Osaka: Which Trai
 import re as _re
 home=open(os.path.join(HERE,"home.html")).read()
 home=_re.sub(r"\{img:([a-z_]+):(\d+)\}", lambda m: purl(m.group(1), int(m.group(2))), home)
-pages["index.html"]=(head("Japan by Station: Checked Japan Travel Guides That Save Time","Which exit, which train, where to stay: 100+ Japan trip questions answered in the first line, for Tokyo, Osaka, Kyoto and Sapporo. Every price and time dated."),"home",home)
+pages["index.html"]=(head("Japan by Station: Checked Japan Travel Guides That Save Time","100+ Japan trip questions answered in the first line: Shin-Osaka to Osaka Station is 4 min (¥180); Kyoto's Shinkansen is on the Hachijo side. Fares dated."),"home",home)
 def simple(title,h1,inner):
     return f'''
 <main class="wrap doc">
@@ -148,7 +150,7 @@ def simple(title,h1,inner):
   {inner}
 </main>
 '''
-pages["about.html"]=(head("About Japan by Station (japanbystation.com)","100+ Japan trip questions, each answered in the first line: which exit, which train, where to stay. Times and prices from the operators, dated on every guide."),"about",simple("About","About Japan by Station",'''
+pages["about.html"]=(head("About Japan by Station (japanbystation.com)","100+ Japan trip questions, each answered in the first line: which exit, which train, where to stay. Times and prices from the operators, dated."),"about",simple("About","About Japan by Station",'''
   <p><b>Japan by Station</b> (japanbystation.com) answers 100+ real Japan trip questions in the first line: which exit, which train, where to stay, in Tokyo, Osaka, Kyoto, Sapporo, Fukuoka and beyond. It is an independent English guide. We do the checking so you don't have to, and we keep it short, so you can decide in a minute and get back to planning the fun part. We're on Instagram, Facebook and Pinterest as <b>@japanbystation</b>.</p>
   <p>Every guide starts with the quick answer to one real trip question: where to stay, what to eat near the station, which train, what to do with a free afternoon. Then come the details that make it work, and the things most lists miss: the lunch counter locals queue for, the quieter exit, the free view at sunset.</p>
   <h2>How we check our facts</h2>
@@ -329,7 +331,7 @@ _gi='<header class="hero hero-lite"><div class="wrap"><span class="kicker">All g
 for c in _cities:
     _gi+=f'<section class="wrap sec" id="{c.lower()}" aria-labelledby="h-{c.lower()}"><div class="sec-h"><h2 id="h-{c.lower()}">{c}</h2></div><div class="posts">'+''.join(_card(g) for g in ALLG if g["city"]==c)+'</div></section>'
 _gi+='</main>'
-pages["guides.html"]=(head("All Japan Travel Guides","100+ checked Japan guides by city: where to stay in Tokyo, Osaka, Kyoto and Sapporo, airport trains with fares, free station exit maps, local food, day trips."),"guides",_gi)
+pages["guides.html"]=(head("All Japan Travel Guides","100+ Japan guides by city: where to stay in Tokyo, Osaka, Kyoto and Sapporo, airport trains with fares, free station exit maps, local food, day trips."),"guides",_gi)
 
 import re as _hre
 _CORE=_hre.compile(r"(?i)first trip|which area should you stay|where to stay in|where to stay:|airport to|narita or haneda|getting around|kansai airport")
