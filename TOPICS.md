@@ -3,7 +3,7 @@
 ## HUNGRY PICKS FIRST (Ling, 29 Nov 17:28 + 17:33: "too few choices; 30 per station, and add real food photos — 3 real food photos") — before WORK ORDER and NEW REGIONS
 Each line = UPDATE the station food page's "picks" to 30: ≥6 breakfast (open by 08:00), ≥10 lunch, ≥10 dinner, ≥6 late night (open past 22:00), a mix of prices (≥6 under ¥1,000), inside the gates / station building / ≤10 min walk. ONE station per run (two if the first is quick). Same rules as every pick: rated 4.0+ on Google Maps when checked (built-in browser, never copy ratings or reviews), hours and price from the shop's own page or Tabelog, exit + walk minutes from the station map, Japanese name, Google Maps link, source + check date. Chains count when they are good and useful.
 PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1) the shop's own food/menu photos ONLY where the shop or its operator publishes them for press/media use, or CC-licensed photos of THAT shop on Wikimedia Commons / Flickr (kind "this shop"); (2) otherwise CC or Pexels photos of the same DISH (kind "this dish", the card says "the dish, not this shop's"). Never Tabelog, Google Maps, Instagram, blogs or news photos (not licensed for us). Every pick also links "See real photos on Google Maps" (the map link opens the shop's own photo gallery). Log CC photos in CLIPS.md.
-- [ ] HP1 UPDATE food-near-namba-station · picks to 30 + photos (breakfast is 1 now)
+- [~] 2026-11-29 run HP1 UPDATE food-near-namba-station · picks to 30 + photos (breakfast is 1 now)
 - [ ] HP2 UPDATE shin-osaka-station-food-and-lockers · picks to 30 + photos (3 now)
 - [ ] HP3 UPDATE food-near-osaka-umeda-station · picks to 30 + photos
 - [ ] HP4 UPDATE food-near-shinjuku-station · picks to 30 + photos
