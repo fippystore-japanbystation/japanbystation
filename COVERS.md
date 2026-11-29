@@ -51,3 +51,5 @@ osaka-food-walks (route Reel): m9_14 Dotonbori canal and signs at night (Wikimed
 japanese-christmas-chicken-2026: cv_m9_48 Yamachan peppery wings on a plate, portrait crop (Wikimedia, くろふね, CC BY 4.0)
 osaka-everyone-vs-instead (split, cover = pair 1): x1_o02 Kuromon Market crowd (Wikimedia, Mr.ちゅらさん) over x1_o06 Kizu Market gate (Wikimedia, m-louis)
 kyoto-in-december-2026-2: cv_x1_k15 Kitano Tenmangu market day, torii + stalls, 25 Dec (Wikimedia, Hyppolyte de Saint-Rambert, CC BY 4.0)
+nabana-no-sato-know-before: cv_nb_07 golden Hana Kairo light tunnel with visitors, portrait crop (Wikimedia, cyber0515, CC BY-SA 3.0)
+jigokudani-snow-monkeys: p_18384680 monkeys bathing in the hot spring (Pexels, Zane)

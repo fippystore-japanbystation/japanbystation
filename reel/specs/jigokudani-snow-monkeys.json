@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "jigokudani-snow-monkeys",
+ "keyword": "",
+ "noguide": true,
+ "scenic": true,
+ "nature": true,
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "hot spring",
+  "snow",
+  "30",
+  "fences",
+  "wild"
+ ],
+ "promise": "Japan's wild snow monkeys at Jigokudani, Nagano: 5 things to know before you go: they bathe in the hot spring in the coldest months (December to March), it's a 30-minute walk on an unpaved path (snow boots, simple crampons), there are no fences (don't touch, feed or stare), no selfie sticks or drones, and check the park's daily monkey update because they're wild.",
+ "hook_candidates": [
+  {
+   "hook": "Japan's snow monkeys: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Wild monkeys in a hot spring, in Japan's snow",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most people go to Japan's snow monkeys in the wrong month",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Japan's monkey hot spring has no fences",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "A 30-minute snow walk to Japan's bathing monkeys",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO on a NATURE place (surprising fact spoken first: wild monkeys bathing in a hot spring)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "JIGOKUDANI, NAGANO, JAPAN",
+  "lines": [
+   "Japan's snow",
+   "monkeys: 5 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Japan's snow monkeys:|5 things to know",
+  "category": "JIGOKUDANI, NAGANO",
+  "color": "coral",
+  "clip": "p_18384680.mp4",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "p_17621620.mp4"
+    ],
+    [
+     "p_18384680.mp4"
+    ],
+    [
+     "p_17621611.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "These are wild monkeys, bathing in a hot spring in Japan's snow, at Jigokudani in Nagano. Five things to know before you go.",
+     "These are wild monkeys, bathing in a hot spring in Japan's snow, at Jigokudani in Nagano. Five things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "p_17608456.mp4"
+    ],
+    [
+     "p_17583806.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: they only use the hot spring in the coldest months, from December to March.",
+     "One: they only use the hot spring in the coldest months, from December to March."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Bath season",
+    "small": "December to March, the coldest months"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sm_16.jpg"
+    ],
+    [
+     "sm_17.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: it's a thirty-minute walk on an unpaved forest path, so wear snow boots and bring simple crampons.",
+     "Two: it's a thirty-minute walk on an unpaved forest path, so wear snow boots and bring simple crampons."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "30-minute forest walk",
+    "small": "snow boots + simple crampons"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "p_17608460.mp4"
+    ],
+    [
+     "p_17608459.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: there are no fences. Don't touch them, don't feed them, and don't stare into their eyes.",
+     "Three: there are no fences. Don't touch them, don't feed them, and don't stare into their eyes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "No fences",
+    "small": "don't touch, feed or stare"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "p_17583854.mp4"
+    ],
+    [
+     "p_17608457.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: photos are fine, but selfie sticks and drones are not allowed.",
+     "Four: photos are fine, but selfie sticks and drones are not allowed."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "No selfie sticks",
+    "small": "and no drones"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "p_17623715.mp4"
+    ],
+    [
+     "p_37605967.mp4"
+    ],
+    [
+     "p_17621618.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: they're wild, so on some days they don't come at all. Check the park's daily monkey update on Facebook or X before you go.",
+     "Five: they're wild, so on some days they don't come at all. Check the park's daily monkey update on Facebook or X before you go."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Check the monkey update",
+    "small": "posted daily on Facebook and X"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "p_17621614.mp4"
+    ],
+    [
+     "p_17608461.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Would you walk thirty minutes through the snow to see this?",
+     "Would you walk thirty minutes through the snow to see this?"
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's snow monkeys: 5 things to know 🐒❄️\nWild monkeys in a hot spring, Jigokudani, Nagano.\nSave this before you go.\n\n1️⃣ Bath season is winter\n♨️ They use the hot spring December to March.\n🥶 Up to 1 m of snow, down to -10°C.\n\n2️⃣ It's a 30-minute walk\n🌲 An unpaved path through the forest.\n🥾 Snow boots, plus simple crampons.\n\n3️⃣ There are no fences\n🚫 Don't touch, feed or stare at them.\n\n4️⃣ Photos yes, gadgets no\n📸 Cameras and phones are fine.\n🚁 No selfie sticks, no drones.\n\n5️⃣ They're wild\n📲 Some days they don't come.\n✅ Check the park's daily update on FB or X.\n\n💬 Would you walk 30 minutes through the snow to see this?\n\n👫 Send this to whoever you'd go with.\nFollow @japanbystation for one Japan place a day 🇯🇵\n\n#snowmonkeys #jigokudani #nagano #japanwinter #japannature #onsen #japantravel #japantrip"
+}

@@ -1,0 +1,258 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "nabana-no-sato-know-before",
+ "keyword": "NABANA",
+ "music": "m_kyotoriver.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "tunnel",
+  "¥1,000",
+  "Begonia",
+  "sunset",
+  "NABANA"
+ ],
+ "promise": "Before you visit Japan's famous tunnel of lights at Nabana no Sato near Nagoya, know 5 things: ¥1,000 of your ticket comes back as a food voucher, 23–25 Dec costs ¥5,500, advance konbini tickets are ¥200 less and skip the ticket queue, the heated Begonia Garden is included, and the tunnel is calmer 20–30 minutes after the lights come on.",
+ "hook_candidates": [
+  {
+   "hook": "Japan's tunnel of lights: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "This light tunnel near Nagoya pays you back ¥1,000",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Don't visit Nabana no Sato on 23–25 December",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 2
+  },
+  {
+   "hook": "A 200 m tunnel of light, 30 minutes from Nagoya",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Most people walk this Japan light tunnel at the worst time",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (number + surprise first: the ticket pays you back ¥1,000)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "NEAR NAGOYA, JAPAN · WINTER LIGHTS",
+  "lines": [
+   "Japan's tunnel",
+   "of lights: 5 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Japan's tunnel of lights:|5 things to know",
+  "category": "NABANA NO SATO, NEAR NAGOYA",
+  "color": "coral",
+  "clip": "cv_nb_07.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nb_07.jpg"
+    ],
+    [
+     "nb_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan's famous tunnel of lights, near Nagoya: five things to know before you go.",
+     "Japan's famous tunnel of lights, near Nagoya: five things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nb_00.jpg"
+    ],
+    [
+     "nb_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: your ticket pays you back. A thousand yen of it is a voucher for food and shopping inside.",
+     "One: your ticket pays you back. A thousand yen of it is a voucher for food and shopping inside."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "¥1,000 back",
+    "small": "a food voucher in every ticket"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nb_12.jpg"
+    ],
+    [
+     "nb_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: skip the twenty-third to the twenty-fifth of December, when tickets jump to five thousand five hundred yen.",
+     "Two: skip the twenty-third to the twenty-fifth of December, when tickets jump to five thousand five hundred yen."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Skip 23–25 Dec",
+    "small": "¥5,500, date-set tickets only"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nb_13.jpg"
+    ],
+    [
+     "nb_01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: buy ahead at FamilyMart or 7-Eleven. It's two hundred yen less, and you walk straight in.",
+     "Three: buy ahead at FamilyMart or 7-Eleven. It's two hundred yen less, and you walk straight in."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Buy at a konbini",
+    "small": "¥200 less, no ticket queue"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "nb_04.jpg"
+    ],
+    [
+     "nb_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: wait for dark in the heated Begonia Garden. It's included in your ticket.",
+     "Four: wait for dark in the heated Begonia Garden. It's included in your ticket."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Heated Begonia Garden",
+    "small": "included, warm while you wait"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "nb_10.jpg"
+    ],
+    [
+     "nb_06.jpg"
+    ],
+    [
+     "nb_16.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: the lights come on around sunset. Walk the tunnel twenty to thirty minutes later, when the first crowd has passed.",
+     "Five: the lights come on around sunset. Walk the tunnel twenty to thirty minutes later, when the first crowd has passed."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Tunnel after the rush",
+    "small": "20–30 min after the lights come on"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nb_08.jpg"
+    ],
+    [
+     "nb_14.jpg"
+    ],
+    [
+     "nb_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NABANA for our free guide to Nabana no Sato,",
+     "Comment NABANA for our free guide to Nabana no Sato,"
+    ],
+    [
+     "including the direct bus from Nagoya and a one-evening plan.",
+     "including the direct bus from Nagoya and a one-evening plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's tunnel of lights: 5 things to know ✨\nNabana no Sato, near Nagoya, winter 2026.\nSave this before you go.\n\n1️⃣ Your ticket pays you back\n🎟️ ¥3,000 in December (¥3,200 at the gate).\n🍜 ¥1,000 of it is a voucher for food inside.\n\n2️⃣ Skip 23–25 December\n🎄 Tickets jump to ¥5,500.\n📅 Date-set advance tickets only.\n\n3️⃣ Buy ahead at a konbini\n🏪 FamilyMart or 7-Eleven: ¥200 less.\n🚶 No exchange, you walk straight in.\n\n4️⃣ Wait in the Begonia Garden\n🌺 Heated, and included in your ticket.\n\n5️⃣ Walk the tunnel after the rush\n🌅 The lights come on around sunset.\n✨ Go 20–30 minutes later.\n\n💬 Comment NABANA for our free guide\nto Nabana no Sato, including the direct\nbus from Nagoya and a one-evening plan.\n\n👫 Send this to whoever you'd go with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#nabananosato #nagoya #japanillumination #winterlights #japanwinter #mieprefecture #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/nabana-no-sato-illumination-2026"
+}

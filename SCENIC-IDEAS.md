@@ -20,7 +20,8 @@ Take the first unticked line. Rules: PLAYBOOK 3 "SCENIC REELS" and 2b "FB FORMAT
 - [ ] S18 · Naoshima art island (Kagawa) — the yellow pumpkin and museums
 
 ## NATURE (Ling, 26 Nov: "people love nature now") — take these before the remaining town lines; facts only from the official tourism site, winter-true
-- [ ] S19 · Jigokudani Snow Monkey Park (Nagano) — wild monkeys in hot springs, deep snow in winter
+- [x] S19 · jigokudani-snow-monkeys · reel ✓ (queued 30 Nov, KBYG list: bath season Dec–Mar · 30-min unpaved walk, snow boots + crampons · no fences, don't touch/feed/stare · no selfie sticks/drones · check the daily monkey update; ending = question)
+  Sources (checked 30 Nov 2026): https://en.jigokudani-yaenkoen.co.jp/guide/ (wild, may not show; hours), /flow/ (baths Dec–Mar, 30-min unpaved walk, snow boots + crampons, daily FB/X updates), /caution/ (no feeding/touching/staring, no selfie sticks/drones, photos OK), /about/ (850 m, −10°C, 1 m+ snow, no fences). Fees change 1 Dec 2026: not used.
 - [ ] S20 · Oirase Gorge in winter (Aomori) — frozen waterfalls and icicles along the stream
 - [ ] S21 · Takachiho Gorge (Miyazaki) — rowing under the Manai Falls between basalt cliffs
 - [ ] S22 · Nachi Falls and the red pagoda (Wakayama) — Japan's tallest single-drop waterfall

@@ -315,3 +315,27 @@ VIRAL REPOSTS: 29 Nov ~21:15 run skipped reposts (same discovery blocker; run sp
 - Marcel Montes · CC BY-SA 3.0 · this dish · https://commons.wikimedia.org/wiki/File:Okonomiyaki_teppan.jpg · used for Okonomiyaki Teppanyaki Monchama
 - star5112 (Flickr) · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:JOH_8475_-_Raku.jpg · used for Kushiyaki Teki, Shin-Osaka
 - City Foodsters (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Assorted_Nigiri_-1_(9865149266).jpg · used for Sushi Izakaya Sunaoya, Shin-Osaka
+
+
+## Added 30 Nov (Reels run ~04:00 MYT: nabana-no-sato-know-before, jigokudani-snow-monkeys)
+NABANA NO SATO (Wikimedia Commons, nb_*.jpg in Downloads/jbs_media, index cc_index_1130.json; credited on nabana-no-sato-illumination-2026 sources) — the 26 Nov 'no usable footage' note is solved by Commons photos:
+- nb_00.jpg · Hustvedt · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_Chapel_Illumination.jpg
+- nb_01.jpg · Hustvedt · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_Illumination.jpg
+- nb_02.jpg · Hustvedt · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_Island_Fuji_Illumination.jpg
+- nb_04.jpg · 日:Jnn · CC BY 2.1 jp · https://commons.wikimedia.org/wiki/File:Nabana9466.jpg
+- nb_05.jpg · おにく · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Illumination_of_Nabana_no_sato_2010.JPG
+- nb_06.jpg · おにく · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Illumination_of_Nabana_no_sato.JPG
+- nb_07.jpg · cyber0515 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Winter_Illumination_at_Nabana-no-Sato.jpg
+- nb_08.jpg · carloshonda · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_(Winter_Illumination),_Kuwana,_Mie,_Japan,_HDR,_panorama,_night_shoot_-_panoramio.jpg
+- nb_09.jpg · panoramiokobax · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Illuminated_pond_-_panoramio.jpg
+- nb_10.jpg · panoramiokobax · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Illuminated_tunnel_-_panoramio.jpg
+- nb_11.jpg · panoramiokobax · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Jewels_tunnel,_illuminated_-_panoramio.jpg
+- nb_12.jpg · panoramiokobax · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Illuminated_cherry_tree_in_Winter_-_panoramio.jpg
+- nb_13.jpg · panoramiokobax · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Light_up_-_panoramio_(1).jpg
+- nb_14.jpg · panoramiokobax · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Light_up_-_panoramio_(2).jpg
+- nb_16.jpg · carloshonda · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_(Winter_Illumination),_Kuwana,_Mie,_Japan,_%E3%81%AA%E3%81%B0%E3%81%AA%E3%81%AE%E9%87%8C,_%E4%B8%89%E9%87%8D,_%E4%B8%89%E9%87%8D%E7%9C%8C_-_panoramio.jpg
+- nb_19.jpg · Leongyy02 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Begonia_Garden,_Nabana-no-sato,_Nagoya,_Japan,_June_2025.jpg
+ NOT used / avoid: nb_03 daytime chapel, nb_15 petunia close-up, nb_18 tunnel in June (flower tunnel, not winter lights), nb_20–22 flower close-ups (not checked as begonias).
+JIGOKUDANI SNOW MONKEYS: Pexels (user Zane, Jigokudani in snow/steam, all checked): p_17621620, p_18384680, p_17621611, p_17608456, p_17583806, p_17608460 (visitor in raincoat next to monkeys), p_17608459, p_17583854, p_17608457, p_17623715, p_17621618, p_17621614, p_17608461; Cesar p_37605967 (monkey on snow). AVOID p_38114734 (no snow, fence), p_17621613 (a hand reaching towards monkeys).
+ Wikimedia public domain (no credit needed): sm_16, sm_17 snowy forest path to the park (Abasaa, 2023). Other CC sm_*.jpg in Downloads/jbs_media (index cc_index_1130.json) unused; sm_01/sm_10/sm_13/sm_14 are autumn (no snow).
+VIRAL REPOSTS: 30 Nov ~04:00 run skipped again — vidIQ 0 credits (renews 30 Nov 12:14 MYT), no other discovery route tried.
