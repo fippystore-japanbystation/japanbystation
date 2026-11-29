@@ -75,6 +75,8 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [ ] F06 · Kyoto · FOOD · What Kyoto people eat: obanzai, nishin soba, saba-zushi, yudofu (classic vs local pick)
 - [ ] F07 · Hiroshima · FOOD · Hiroshima beyond okonomiyaki: Hiroshima tsukemen with chilli, anago-meshi, age-momiji, oysters
 - [ ] F08 · Nara · FOOD · Nara's own food: kakinoha-zushi, Miwa somen, chagayu, Yoshino kuzu
+- [ ] SEO · Hokkaido · Sapporo Station to Hakodate Station: Limited Express Hokuto time, fare, reserved seat, which side to sit, day trip or overnight (search phrase "sapporo station to hakodate station", Google autocomplete gl=us 30 Nov; no page)
+- [ ] SEO · Fukuoka · Hakata Station to Nagasaki Station: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen (search phrase "hakata station to nagasaki station", Google autocomplete gl=us 30 Nov; no page)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
 - food-near-namba-station · TAKOYAKI · UPDATED 29 Nov (HP1: 30 hungry picks + Commons photos)

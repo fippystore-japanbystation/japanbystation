@@ -1,6 +1,12 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 30 Nov 2026 (google.com en/US, first SEO run of the day)
+- sapporo station: hotel / to new chitose airport / to otaru station / map / to hakodate station / luggage storage / lockers / stamp / restaurants / to tokyo station · med · sapporo-where-to-stay-first-trip, new-chitose-airport-to-sapporo, otaru-from-sapporo-half-day-or-overnight, sapporo-station-which-exit, sapporo-station-coin-lockers, food-near-sapporo-station · to hakodate = none → TOPICS SEO line added
+- hakata station: japan / to fukuoka airport / fukuoka / hotels / kyoto / to nagasaki station / to sasebo / to hiroshima / luggage storage / shops · med · hakata-station-which-exit (airport FAQ), fukuoka-where-to-stay-first-trip, hakata-station-coin-lockers · to nagasaki = none → TOPICS SEO line added
+- GSC 24 h: "sapporo station north exit" 5 imp pos 8.8 (SERP gl=us = sapporostation.com map, Chuo Bus North-exit map PDF, Navitime bus bay: intent = North exit bus stops) → sapporo-station-which-exit FAQ "What is at the North exit…" + desc names tour buses
+- Bing (to 27 Nov): "why can't you walk between osaka station and shin-osaka…", "shin osaka to osaka station map", "diff bw shin osaka and osaka" · low · shin-osaka-vs-osaka-station (covers the walk: ~4 km, well over half an hour)
+
 ## Autocomplete refresh 27 Nov 2026 (google.com en/US, first SEO run of the day)
 - namba station: osaka / to kyoto station / to shin osaka station / map / to dotonbori / to nara / luggage storage / to kix · high · namba-station-which-namba (all covered; PAA "Is Namba Station near Dotonbori?" now FAQ 3)
 - osaka station: hotel / to kyoto / city / map / to nara / to dotonbori / to kansai airport / shinkansen · high · osaka-station-vs-umeda + osaka-station-coin-lockers + food-near-osaka-umeda-station
