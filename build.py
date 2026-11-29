@@ -555,8 +555,8 @@ function card(p,i){return '<div class="card pick"><h3><span class="num">'+(i+1)+
 '<p class="hgr">⭐ 4★+ on Google Maps when we checked</p><p style="margin:10px 0 0"><a class="btn ghost" href="'+esc(p.map)+'" target="_blank" rel="noopener" data-map="1">🗺 Open in Maps</a></p></div>'}
 function spin(){if(!cur)return;var pool=cur.picks.filter(isMeal);if($("hg-open").checked)pool=pool.filter(function(p){return openNow(p.hours)});
 if(!pool.length){$("hg-out").innerHTML='<div class="card"><p style="margin:0">Nothing that matches right now. Try another meal or switch off "open right now".</p></div>';$("hg-more").hidden=true;return}
-var a=pool.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}last=a.slice(0,3);
-$("hg-out").innerHTML=last.map(card).join("")+(pool.length<3?'<p class="muted">Only '+pool.length+' of our picks match this.</p>':'');$("hg-more").hidden=false;
+window.__seen=window.__seen||{};var key=cur.k+meal;var seen=window.__seen[key]=window.__seen[key]||[];var fresh=pool.filter(function(p){return seen.indexOf(p.name)<0});if(fresh.length<Math.min(3,pool.length)){seen.length=0;fresh=pool.slice()}var a=fresh.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}last=a.slice(0,3);last.forEach(function(p){seen.push(p.name)});
+$("hg-out").innerHTML=last.map(card).join("")+(pool.length<3?'<p class="muted">Only '+pool.length+' of our picks match this so far. We are adding more.</p>':'');$("hg-more").hidden=false;
 [].forEach.call($("hg-out").querySelectorAll("[data-map]"),function(x){x.onclick=function(){ev("hungry_map",{station:cur.k})}});ev("hungry_spin",{station:cur.k,meal:meal})}
 $("hg-spin").onclick=spin;$("hg-again").onclick=spin;
 $("hg-share").onclick=function(){var u=location.origin+location.pathname+"?s="+cur.k+"&m="+meal+"&p="+last.map(function(p){return encodeURIComponent(p.name)}).join("|");ev("hungry_share",{station:cur.k});

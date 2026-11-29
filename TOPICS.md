@@ -1,5 +1,17 @@
 # Topics (work top to bottom; NEVER repeat anything in DONE)
 
+## HUNGRY PICKS FIRST (Ling, 29 Nov 17:28: "Hungry has too few choices; some stations have only 1 breakfast — not OK") — before WORK ORDER and NEW REGIONS
+Each line = UPDATE the station food page's "picks" (and its page text) to at least 20 picks: ≥5 breakfast (open by 08:00), ≥8 lunch, ≥8 dinner, ≥5 late night (open past 22:00), a mix of prices (≥4 under ¥1,000), inside the gates / station building / ≤10 min walk. Same rules as every pick: rated 4.0+ on Google Maps when checked (built-in browser, never copy ratings or reviews), hours and price from the shop's own page or Tabelog, exit + walk minutes from the station map, Japanese name, Google Maps link, source + check date. Chains count when they are good and useful (e.g. a breakfast teishoku chain). The page itself can show the top picks per meal; the full list lives in "picks" for /hungry. Keep the slug, URL and keyword.
+- [ ] HP1 UPDATE food-near-namba-station · picks to 20+ (breakfast is 1 now)
+- [ ] HP2 UPDATE shin-osaka-station-food-and-lockers · picks to 20+ (3 now)
+- [ ] HP3 UPDATE food-near-osaka-umeda-station · picks to 20+
+- [ ] HP4 UPDATE food-near-shinjuku-station · picks to 20+
+- [ ] HP5 UPDATE food-near-tokyo-station · picks to 20+
+- [ ] HP6 UPDATE food-near-shibuya-station · picks to 20+
+- [ ] HP7 UPDATE food-near-kyoto-station · picks to 20+
+- [ ] HP8 UPDATE food-near-sapporo-station · picks to 20+
+- [ ] HP9 UPDATE food-near-hakata-station · picks to 20+
+
 ## CHRISTMAS FIRST (Ling, 26 Nov late: NO KFC or other international chains, and no plain everyday picks like ordinary karaage unless one is truly special — feature Japan-specific foods only. Ling, 26 Nov 20:45: "people search it right when they need it — write more Christmas: what to eat, and much more detailed Christmas market guides, official info, last year's if this year's isn't out, several versions") — take lines from HERE before WORK ORDER / NEW REGIONS (up to 3 per run) until this section is empty. Rules: PLAYBOOK 2 "CHRISTMAS DEPTH".
 - [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html ) · reel ✓ (KBYG -2 "2 markets, 1 evening" route, queued 29 Nov)
 - [x] X10 · osaka-christmas-markets-2026 · TENSHIBA · page ✓ (updated 26 Nov)  (Osaka · SEASON · UPDATE site/guides/osaka-christmas-markets-2026.html )
