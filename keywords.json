@@ -347,10 +347,6 @@
   "url": "https://japanbystation.com/food-near-kyoto-station",
   "title": "Food Near Kyoto Station: Breakfast, Lunch and Dinner, Side by Side"
  },
- "TAKOYAKI": {
-  "url": "https://japanbystation.com/food-near-namba-station",
-  "title": "Food Near Namba Station: Eight Places From a Morning Cheesecake to Late-Night Skewers"
- },
  "EKIMAE": {
   "url": "https://japanbystation.com/food-near-osaka-umeda-station",
   "title": "Food Near Osaka Station (Umeda): Breakfast, Lunch, Dinner and a Late Supermarket"
@@ -422,6 +418,10 @@
  "NIGHTWALKS": {
   "url": "https://japanbystation.com/tokyo-night-walks",
   "title": "Tokyo After Dark: 4 Night Walks (With Maps)"
+ },
+ "TAKOYAKI": {
+  "url": "https://japanbystation.com/food-near-namba-station",
+  "title": "Food Near Namba Station: 30 Places by Exit, From 7:00 Breakfast to 4:30 Ramen"
  },
  "HAKATALOCKER": {
   "url": "https://japanbystation.com/hakata-station-coin-lockers",
