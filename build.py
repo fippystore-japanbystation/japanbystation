@@ -14,7 +14,8 @@ def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     links=a("home","index.html","Home")+"".join(a("city-"+sl,sl+".html",c) for c,sl,n in NAV_CITIES)
-    links+=a("guides","guides.html","All guides")+a("about","about.html","About")
+    links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("about","about.html","About")
+    links+='<a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="background:#FFD23F;color:#221D19;border:2px solid #221D19;border-radius:999px;padding:3px 12px;font-weight:800;text-decoration:none;white-space:nowrap">🍜 Hungry?</a>'
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><span class="links">'+links+'</span></nav>'
 FOOT='''<footer>
   <div class="wrap">
@@ -466,6 +467,121 @@ def seo(fn,h):
         ld.setdefault("@graph",[]).append({"@type":"FAQPage","mainEntity":[{"@type":"Question","name":html.unescape(q),"acceptedAnswer":{"@type":"Answer","text":html.unescape(_re.sub("<[^>]+>","",a))}} for q,a in _fq]})
     tags+='<script type="application/ld+json">'+_json.dumps(ld,ensure_ascii=False)+'</script>\n'
     return h.replace('<link rel="stylesheet"',tags+'<link rel="stylesheet"',1), url
+# HUNGRY TOOL + STATIONS HUB (Ling 25 Nov: in-Japan travellers, food + luggage near stations; built 29 Nov)
+# Station centres: approximate WGS84 coordinates of each station (Wikipedia), used only in the reader's browser for "nearest station".
+_ST=[("tokyo","Tokyo Station","Tokyo",35.6812,139.7671,"food-near-tokyo-station","tokyo-station-coin-lockers",None,"tokyo-where-to-stay-first-trip"),
+ ("shinjuku","Shinjuku Station","Tokyo",35.6896,139.7006,"food-near-shinjuku-station","shinjuku-station-coin-lockers","shinjuku-which-station","tokyo-where-to-stay-first-trip"),
+ ("shibuya","Shibuya Station","Tokyo",35.6580,139.7016,"food-near-shibuya-station",None,None,None),
+ ("kyoto","Kyoto Station","Kyoto",34.9858,135.7588,"food-near-kyoto-station","kyoto-station-coin-lockers","kyoto-station-which-exit","kyoto-where-to-stay-first-trip"),
+ ("umeda","Osaka / Umeda Station","Osaka",34.7025,135.4959,"food-near-osaka-umeda-station","osaka-station-coin-lockers","osaka-station-vs-umeda","osaka-where-to-stay"),
+ ("namba","Namba Station","Osaka",34.6664,135.5010,"food-near-namba-station","namba-station-coin-lockers","namba-station-which-namba","osaka-where-to-stay"),
+ ("shinosaka","Shin-Osaka Station","Osaka",34.7334,135.5002,"shin-osaka-station-food-and-lockers","shin-osaka-station-food-and-lockers","shin-osaka-vs-osaka-station",None),
+ ("hakata","Hakata Station","Fukuoka",33.5897,130.4207,"food-near-hakata-station",None,"hakata-station-which-exit","fukuoka-where-to-stay-first-trip"),
+ ("sapporo","Sapporo Station","Hokkaido",43.0687,141.3508,"food-near-sapporo-station","sapporo-station-coin-lockers","sapporo-station-which-exit","sapporo-where-to-stay-first-trip")]
+def _live(sl): return bool(sl) and ((sl+".html") in GMETA or (sl+".html") in pages)
+_HST=[]
+for _k,_n,_c,_la,_lo,_fd,_lk,_ex,_stay in _ST:
+    _pk=(GMETA.get(_fd+".html",{}) or {}).get("picks") or []
+    _pk=[{k:p.get(k) for k in ("name","name_ja","meal","exit","walk_min","order","price","hours","hook","map","cash_only","veg","halal")} for p in _pk if p.get("rated4",True)]
+    if len(_pk)>=3: _HST.append({"k":_k,"n":_n,"c":_c,"la":_la,"lo":_lo,"food":_fd,"picks":_pk})
+if len(_HST)>=3:
+    _hjson=_json.dumps(_HST,ensure_ascii=False).replace("</","<\\/")
+    _hcss='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
+<style>
+.hg{background:#EEE7DA;color:#221D19;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:800;padding:0 0 40px}
+.hg .band{height:14px;background:repeating-linear-gradient(90deg,#F0806A 0 25%,#3FB8AF 25% 50%,#FFD23F 50% 75%,#B9A4E8 75% 100%)}
+.hg .in{max-width:620px;margin:0 auto;padding:22px 16px}
+.hg h1{font-family:"Dela Gothic One",system-ui,sans-serif;font-weight:400;font-size:clamp(30px,8vw,46px);line-height:1.15;margin:8px 0 6px}
+.hg h1 span{background:linear-gradient(transparent 55%,#FFD23F 55% 92%,transparent 92%);padding:0 4px}
+.hg p.sub{font-weight:500;margin:0 0 18px;font-size:16px}
+.hg .btn{display:inline-block;background:#FFD23F;color:#221D19;border:2px solid #221D19;border-radius:14px 10px 16px 9px/10px 15px 9px 14px;padding:14px 22px;font:900 18px "M PLUS Rounded 1c",system-ui,sans-serif;cursor:pointer;box-shadow:3px 3px 0 #221D19;text-decoration:none}
+.hg .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #221D19}
+.hg .btn.big{font-size:22px;padding:18px 28px;width:100%}
+.hg .btn.ghost{background:#fff}
+.hg .card{background:#fff;border:2px solid #221D19;border-radius:16px 12px 18px 11px/12px 17px 11px 16px;padding:16px;margin:14px 0;box-shadow:4px 4px 0 #221D19}
+.hg .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.hg .chip{border:2px solid #221D19;border-radius:999px;padding:8px 14px;background:#fff;cursor:pointer;font:800 15px "M PLUS Rounded 1c",system-ui,sans-serif;color:#221D19}
+.hg .chip.on{background:#3FB8AF;color:#fff}
+.hg .st{display:block;width:100%;text-align:left;margin:8px 0}
+.hg select{font:800 16px "M PLUS Rounded 1c",system-ui,sans-serif;border:2px solid #221D19;border-radius:12px;padding:10px;width:100%;background:#fff;color:#221D19}
+.hg .pick h3{font-family:"Dela Gothic One",system-ui,sans-serif;font-weight:400;margin:0 0 4px;font-size:21px}
+.hg .pick .hook{font-weight:900;color:#C9553E;margin:2px 0 8px}
+.hg .pick .row{font-weight:500;margin:3px 0;font-size:15px}
+.hg .pick .ja{font-weight:500;color:#6b625a;font-size:14px}
+.hg .muted{font-weight:500;color:#6b625a;font-size:14px}
+.hg .tog{display:flex;align-items:center;gap:8px;margin:10px 0;font-weight:800}
+.hg .num{display:inline-block;background:#F0806A;color:#fff;border:2px solid #221D19;border-radius:50%;width:30px;height:30px;text-align:center;line-height:26px;margin-right:6px;font-size:16px}
+</style>'''
+    _hbody=_hcss+'''<main class="hg"><div class="band"></div><div class="in">
+<p class="muted">Japan by Station · food tool</p>
+<h1><span>Hungry</span> at the station?</h1>
+<p class="sub">Tell us where you are, pick a meal, and get 3 places worth the walk. Every pick was rated 4★+ on Google Maps when we checked it.</p>
+<div class="card" id="hg-loc"><button class="btn big" id="hg-find" type="button">📍 Find my nearest station</button>
+<p class="muted" style="margin:10px 0 0">Your location stays in your browser. We don't store or send it.</p>
+<div id="hg-near"></div>
+<p class="muted" style="margin:12px 0 6px">Or choose a station:</p><select id="hg-sel" aria-label="Choose a station"><option value="">Choose a station…</option></select></div>
+<div id="hg-step2" hidden><div class="card"><p style="margin:0 0 4px" id="hg-stname"></p>
+<div class="chips" id="hg-meals"></div>
+<label class="tog"><input type="checkbox" id="hg-open"> Open right now (Japan time)</label>
+<button class="btn big" id="hg-spin" type="button">🍜 Show me 3</button></div>
+<div id="hg-out"></div>
+<div id="hg-more" hidden style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="hg-again" type="button">🎲 Spin again</button><button class="btn ghost" id="hg-share" type="button">🔗 Share my 3 picks</button></div>
+<p class="muted" id="hg-food"></p></div>
+<p class="muted" style="margin-top:24px">Hours and prices change. We list where each detail came from on the station's food page; check the shop's own page before a special trip.</p>
+</div></main>
+<script>(function(){var D='''+_hjson+''';
+var M=[["breakfast","Breakfast"],["lunch","Lunch"],["dinner","Dinner"],["late","Late night"]];
+var cur=null,meal="lunch",last=[];function $(i){return document.getElementById(i)}function ev(n,p){try{if(window.gtag)gtag("event",n,p||{})}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]})}
+D.forEach(function(s){var o=document.createElement("option");o.value=s.k;o.textContent=s.n+" ("+s.c+")";$("hg-sel").appendChild(o)});
+function dist(a,b,c,d){var R=6371e3,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)*Math.sin(y/2);return 2*R*Math.asin(Math.sqrt(h))}
+function fmt(m){return m<1000?Math.round(m/10)*10+" m":(m/1000).toFixed(1)+" km"}
+function choose(k){cur=D.filter(function(s){return s.k===k})[0];if(!cur)return;$("hg-step2").hidden=false;$("hg-stname").innerHTML="<b>"+esc(cur.n)+"</b> · what are you after?";$("hg-food").innerHTML='All '+cur.picks.length+' picks with sources: <a href="/'+cur.food+'">Food near '+esc(cur.n)+'</a>';$("hg-sel").value=k;$("hg-out").innerHTML="";$("hg-more").hidden=true;$("hg-step2").scrollIntoView({behavior:"smooth",block:"start"})}
+$("hg-sel").onchange=function(){if(this.value)choose(this.value)};
+$("hg-find").onclick=function(){var b=this;if(!navigator.geolocation){$("hg-near").innerHTML='<p class="muted">Location isn\\'t available here. Choose a station below.</p>';return}b.textContent="📍 Finding you…";
+navigator.geolocation.getCurrentPosition(function(p){ev("hungry_locate",{ok:1});var la=p.coords.latitude,lo=p.coords.longitude;var l=D.map(function(s){return{s:s,d:dist(la,lo,s.la,s.lo)}}).sort(function(a,b){return a.d-b.d});b.textContent="📍 Find my nearest station";
+if(l[0].d>3000){$("hg-near").innerHTML='<p class="muted">You\\'re more than 3 km from the stations we cover (nearest: '+esc(l[0].s.n)+', '+fmt(l[0].d)+'). Choose one below.</p>';return}
+$("hg-near").innerHTML=l.slice(0,3).filter(function(x){return x.d<=3000}).map(function(x){return '<button class="btn ghost st" type="button" data-k="'+x.s.k+'">'+esc(x.s.n)+' · '+fmt(x.d)+'</button>'}).join("");
+[].forEach.call($("hg-near").querySelectorAll("button"),function(x){x.onclick=function(){choose(x.getAttribute("data-k"))}})},
+function(){ev("hungry_locate",{ok:0});b.textContent="📍 Find my nearest station";$("hg-near").innerHTML='<p class="muted">No problem. Choose a station below.</p>'},{timeout:10000,maximumAge:300000})};
+M.forEach(function(m){var c=document.createElement("button");c.type="button";c.className="chip"+(m[0]===meal?" on":"");c.textContent=m[1];c.onclick=function(){meal=m[0];[].forEach.call($("hg-meals").children,function(x){x.classList.remove("on")});c.classList.add("on")};$("hg-meals").appendChild(c)});
+function jst(){var p=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Tokyo",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});return{d:o.weekday.toLowerCase().slice(0,3),m:+o.hour*60+ +o.minute}}
+var DAYS=["sun","mon","tue","wed","thu","fri","sat"];
+function openNow(h){if(!h)return true;var t=jst(),i=DAYS.indexOf(t.d),prev=DAYS[(i+6)%7];function inR(str,mm){if(!str||/closed/i.test(str))return false;return String(str).split(/[,;]/).some(function(r){var m=r.match(/(\\d{1,2}):(\\d{2})\\s*-\\s*(\\d{1,2}):(\\d{2})/);if(!m)return false;var a=+m[1]*60+ +m[2],b=+m[3]*60+ +m[4];if(b<=a)b+=1440;return mm>=a&&mm<b})}
+return inR(h[t.d],t.m)||inR(h[prev],t.m+1440)}
+function isMeal(p){var ms=p.meal||[];if(meal==="late")return ms.indexOf("late")>-1||ms.indexOf("late night")>-1||ms.indexOf("night")>-1;return ms.indexOf(meal)>-1}
+function hoursToday(h){if(!h)return "";var v=h[jst().d];return v?("Today "+v):""}
+function card(p,i){return '<div class="card pick"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+(p.name_ja?'<div class="ja">'+esc(p.name_ja)+'</div>':'')+'<p class="hook">'+esc(p.hook)+'</p>'+
+'<p class="row">🚪 '+esc(p.exit)+(p.walk_min!=null?' · '+(p.walk_min?p.walk_min+' min walk':'inside the station'):'')+'</p><p class="row">🍽 '+esc(p.order)+'</p><p class="row">💴 '+esc(p.price)+(p.cash_only?' · cash only':'')+'</p><p class="row">🕒 '+esc(hoursToday(p.hours))+'</p>'+
+'<p class="row">⭐ 4★+ on Google Maps when we checked</p><p style="margin:10px 0 0"><a class="btn ghost" href="'+esc(p.map)+'" target="_blank" rel="noopener" data-map="1">🗺 Open in Maps</a></p></div>'}
+function spin(){if(!cur)return;var pool=cur.picks.filter(isMeal);if($("hg-open").checked)pool=pool.filter(function(p){return openNow(p.hours)});
+if(!pool.length){$("hg-out").innerHTML='<div class="card"><p style="margin:0">Nothing that matches right now. Try another meal or switch off "open right now".</p></div>';$("hg-more").hidden=true;return}
+var a=pool.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}last=a.slice(0,3);
+$("hg-out").innerHTML=last.map(card).join("")+(pool.length<3?'<p class="muted">Only '+pool.length+' of our picks match this.</p>':'');$("hg-more").hidden=false;
+[].forEach.call($("hg-out").querySelectorAll("[data-map]"),function(x){x.onclick=function(){ev("hungry_map",{station:cur.k})}});ev("hungry_spin",{station:cur.k,meal:meal})}
+$("hg-spin").onclick=spin;$("hg-again").onclick=spin;
+$("hg-share").onclick=function(){var u=location.origin+location.pathname+"?s="+cur.k+"&m="+meal+"&p="+last.map(function(p){return encodeURIComponent(p.name)}).join("|");ev("hungry_share",{station:cur.k});
+var done=function(){$("hg-share").textContent="✅ Link copied"};if(navigator.share){navigator.share({title:"3 places to eat near "+cur.n,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(done)}else{prompt("Copy this link:",u)}};
+try{var q=new URLSearchParams(location.search);if(q.get("s")){choose(q.get("s"));if(q.get("m")){meal=q.get("m");[].forEach.call($("hg-meals").children,function(x,i){x.classList.toggle("on",M[i][0]===meal)})}
+if(q.get("p")&&cur){var names=q.get("p").split("|");last=cur.picks.filter(function(p){return names.indexOf(p.name)>-1}).slice(0,3);if(last.length){$("hg-out").innerHTML=last.map(card).join("");$("hg-more").hidden=false}}}}catch(e){}
+})();</script>'''
+    pages["hungry.html"]=(head("Hungry at the Station? 3 Food Picks Near You","Find your nearest Japan station and get 3 food picks rated 4★+ on Google Maps when we checked: breakfast, lunch, dinner or late night, with exit, price and hours."),"hungry",_hbody)
+# Stations hub: every station with exit card, food, luggage and where to stay
+_hubst=[x for x in _ST if sum(1 for s in (x[5],x[6]) if _live(s))>=2]
+if len(_hubst)>=4:
+    def _ttl(sl): g=GMETA.get(sl+".html") or {}; return html.escape(g.get("title") or sl.replace("-"," ").capitalize())
+    _rows=""; _items=[]
+    for i,(_k,_n,_c,_la,_lo,_fd,_lk,_ex,_stay) in enumerate(_hubst):
+        _links=[]
+        if _live(_ex): _links.append(f'<li>🚪 <b>Which exit?</b> <a href="{_ex}.html">{_ttl(_ex)}</a></li>')
+        if _live(_fd): _links.append(f'<li>🍜 <b>Food:</b> <a href="{_fd}.html">{_ttl(_fd)}</a></li>')
+        if _live(_lk) and _lk!=_fd: _links.append(f'<li>🧳 <b>Luggage:</b> <a href="{_lk}.html">{_ttl(_lk)}</a></li>')
+        if _live(_stay): _links.append(f'<li>🛏 <b>Where to stay:</b> <a href="{_stay}.html">{_ttl(_stay)}</a></li>')
+        _rows+=f'<section class="card" style="padding:16px 18px;margin:14px 0"><h2 style="margin:0 0 6px">{html.escape(_n)} <span style="font-weight:400;color:#777;font-size:.8em">· {html.escape(_c)}</span></h2><ul style="margin:0;padding-left:18px;line-height:1.8">{"".join(_links)}</ul></section>'
+        _items.append({"@type":"ListItem","position":i+1,"name":_n,"url":f"https://japanbystation.com/{_fd}"})
+    _ld='<script type="application/ld+json">'+_json.dumps({"@context":"https://schema.org","@type":"ItemList","name":"Japan station guides: exits, food, luggage","itemListElement":_items},ensure_ascii=False)+'</script>'
+    pages["stations.html"]=(head("Japan Station Guides: Exits, Food and Lockers","Tokyo, Shinjuku, Kyoto, Osaka/Umeda, Namba, Shin-Osaka, Hakata and Sapporo stations: which exit, where to eat, coin lockers and where to stay, on one page."),"stations",simple("","Station guides: exits, food and lockers",'<p>Arriving with bags and an empty stomach? Each big station we cover has a saveable exit map, food picks by meal, and where to leave your luggage. <a href="hungry.html">Hungry right now? Get 3 picks near you →</a></p>'+_rows+_ld))
+
 urls=[]
 for fn,(h,active,b) in pages.items():
     h,url=seo(fn,h); urls.append((url,fn))
