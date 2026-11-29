@@ -358,7 +358,7 @@ HUBMETA={  # Ling 25 Nov: hub snippets must answer straight away, no "Every Japa
  "Okinawa":("Naha, Okinawa Guide: Where to Stay, Do You Need a Car?","Stay near Kokusai-dori and skip the car in Naha: the Yui Rail monorail reaches the airport in 13–16 min. Rent a car only for Churaumi and the north."),
  "Hiroshima":("Hiroshima and Miyajima in One Day: Base, Tram or Train","Yes, both fit in one day: the Peace Museum opens at 7:30, then JR and the ferry reach Miyajima in about 45 min. Walk to the torii below 100 cm of tide."),
  "Nagoya":("Nagoya Day Trips: Nabana no Sato Illumination 2026","Nabana no Sato's 2026–27 winter illumination: open 17 Oct to 31 May, December advance tickets ¥3,000, and the easy day trip from Nagoya or Osaka."),
- "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Japan-wide tips for any city: Christmas 2026 food (strawberry shortcake, jidori legs, Nagoya wings, shanmeri), konbini cake pick-up 19–25 Dec, where to buy."),
+ "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Christmas in Japan 2026: strawberry shortcake, jidori legs, Nagoya wings (25 for ¥3,300) and shanmeri. Konbini cakes are picked up 19–25 Dec."),
  "Fukuoka":("Fukuoka Travel Guide: Where to Stay, Yatai, Local Food","Stay in Hakata for trains or Tenjin for shopping, 6 min apart by subway; the airport subway reaches Hakata in 5 min. How yatai stalls work, what to eat."),
 }
 for _c in _cities:
@@ -371,7 +371,7 @@ for _c in _cities:
         _secs+=(f'<section class="wrap sec hubsec hub-{k}" id="{k}" aria-labelledby="h-{k}"><div class="sec-h"><span class="tape {tcls}">{lab}</span><h2 id="h-{k}">{h2}</h2></div>'
                 f'<p class="hubsub">{p}</p><div class="posts{" posts-big" if k=="big" else ""}">'+''.join(_card(g) for g in lst)+'</div></section>')
     _hb=(f'<header class="hero hero-lite"><div class="wrap"><span class="kicker">{_c} · {len(_gs)} guide{"s" if len(_gs)!=1 else ""}</span><h1>{_c} travel guides</h1>'
-         f'<p>Start with the big questions, then the food, day trips and smaller details. Every time and price is checked, with the date on each guide.</p>{_jump}</div></header>'
+         f'<p>{html.escape(HUBMETA[_c][1]) if _c in HUBMETA else "Start with the big questions, then the food, day trips and smaller details. Every time and price is checked, with the date on each guide."}</p>{_jump}</div></header>'
          f'<main>{_secs}'
          f'<div class="wrap"><section class="more"><p><a href="guides.html">All guides</a></p></section></div></main>')
     _ht,_hd=HUBMETA.get(_c,(f"{_c} Travel Guide: Where to Stay, Trains, Food", f"{_c} travel guide: "+"; ".join(g["title"] for g in _gs[:3])))
