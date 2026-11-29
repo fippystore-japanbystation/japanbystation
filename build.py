@@ -564,7 +564,7 @@ var done=function(){$("hg-share").textContent="✅ Link copied"};if(navigator.sh
 try{var q=new URLSearchParams(location.search);if(q.get("s")){choose(q.get("s"));if(q.get("m")){meal=q.get("m");[].forEach.call($("hg-meals").children,function(x,i){x.classList.toggle("on",M[i][0]===meal)})}
 if(q.get("p")&&cur){var names=q.get("p").split("|");last=cur.picks.filter(function(p){return names.indexOf(p.name)>-1}).slice(0,3);if(last.length){$("hg-out").innerHTML=last.map(card).join("");$("hg-more").hidden=false}}}}catch(e){}
 })();</script>'''
-    pages["hungry.html"]=(head("Hungry at the Station? 3 Food Picks Near You","Find your nearest Japan station and get 3 food picks rated 4★+ on Google Maps when we checked: breakfast, lunch, dinner or late night, with exit, price and hours."),"hungry",_hbody)
+    pages["hungry.html"]=(head("Hungry at the Station? 3 Food Picks Near You","3 food picks rated 4★+ on Google Maps at your nearest Japan station, for breakfast, lunch, dinner or late night, with the exit, price and hours."),"hungry",_hbody)
 # Stations hub: every station with exit card, food, luggage and where to stay
 _hubst=[x for x in _ST if sum(1 for s in (x[5],x[6]) if _live(s))>=2]
 if len(_hubst)>=4:
