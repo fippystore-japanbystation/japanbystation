@@ -234,7 +234,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 ## Finished briefs
 - [x] 01 · namba-5000-yen-private-room · PRIVACY · page ✓ · reel ✓
 - [x] T1 · tokyo-where-to-stay-first-trip · STAY · page ✓  (Tokyo basics · BRIEFS-TOKYO-BASICS.md)
-- [x] T2 · tokyo-airport-which-train · ARRIVE · page ✓  (Tokyo basics · BRIEFS-TOKYO-BASICS.md)
+- [x] T2 · tokyo-airport-which-train · ARRIVE · page ✓  (Tokyo basics · BRIEFS-TOKYO-BASICS.md) · reel ✓ (PACE pair Narita, -pa queued 29 Nov, -pb held)
 - [x] T3 · tokyo-ic-card-or-subway-pass · SUICA · page ✓  (Tokyo basics · BRIEFS-TOKYO-BASICS.md)
 - [x] 41 · narita-three-nights-then-shinkansen · BULLET · page ✓  (Tokyo · BRIEFS-TOKYO-41-70.md)
 - [x] 42 · haneda-late-arrival-first-night · LANDING · page ✓  (Tokyo · BRIEFS-TOKYO-41-70.md)

@@ -1,0 +1,59 @@
+{
+ "slug": "tokyo-everyone-vs-instead",
+ "format": "split",
+ "hook_type": "conflict",
+ "keyword": "TOKYO",
+ "music": "m_tokyostroll.mp3",
+ "clipdir": "air/",
+ "outdir": "out/",
+ "tag": "TOKYO",
+ "hold": 2.8,
+ "pairs": [
+  {
+   "top": {
+    "media": "w2_s03.jpg",
+    "place": "Shibuya Sky"
+   },
+   "bottom": {
+    "media": "w4_37.jpg",
+    "place": "Tokyo Gov't Building view",
+    "note": "free, 202 m up"
+   }
+  },
+  {
+   "top": {
+    "media": "p_33434176.jpg",
+    "place": "Nakamise, Asakusa"
+   },
+   "bottom": {
+    "media": "sp_00.jpg",
+    "place": "Yanaka Ginza",
+    "note": "a 170 m old-town shopping street"
+   }
+  },
+  {
+   "top": {
+    "media": "p_28405153.jpg",
+    "place": "Shinjuku Gyoen"
+   },
+   "bottom": {
+    "media": "sp_06.jpg",
+    "place": "Kiyosumi Gardens",
+    "note": "¥150, a 40-minute pond loop"
+   }
+  },
+  {
+   "top": {
+    "media": "c_34183481.mp4",
+    "t": 2.0,
+    "place": "Senso-ji"
+   },
+   "bottom": {
+    "media": "sp_11.jpg",
+    "place": "Fukagawa Fudoson",
+    "note": "fire ritual every day"
+   }
+  }
+ ],
+ "caption": "Everyone goes to Shibuya Sky. Go here instead 👇\nFour Tokyo swaps for your list.\n\n❌ Shibuya Sky → ✅ Tokyo Metropolitan Government observatory\n🌆 Free, 202 m up, in Shinjuku.\n\n❌ Nakamise, Asakusa → ✅ Yanaka Ginza\n🏮 A 170 m old-town shopping street.\n\n❌ Shinjuku Gyoen → ✅ Kiyosumi Gardens\n🦆 ¥150, about 40 minutes round the pond.\n\n❌ Senso-ji → ✅ Fukagawa Fudoson, Monzen-nakacho\n🔥 A goma fire ritual several times a day.\n\n👫 Send this to the person you're travelling with.\n\n💬 Comment TOKYO for our free guide to Tokyo,\nincluding all four swaps and how to get there.\n\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#tokyo #tokyotravel #yanaka #kiyosumi #monzennakacho #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors and Pexels, credits on each guide at japanbystation.com"
+}

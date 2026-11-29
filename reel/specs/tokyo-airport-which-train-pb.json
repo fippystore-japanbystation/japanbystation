@@ -1,0 +1,179 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-airport-which-train-pb",
+ "keyword": "ARRIVE",
+ "music": "m_japansnacks.mp3",
+ "variant": "B",
+ "pace_test": "tokyo-airport-which-train",
+ "pace": {
+  "sentence_gap": 0.35,
+  "scene_gap": 1.2
+ },
+ "stack": true,
+ "season": false,
+ "readable_v": 1,
+ "emph": [
+  "three",
+  "Skyliner",
+  "Express",
+  "Asakusa",
+  "ARRIVE"
+ ],
+ "promise": "There are three ways from Narita Airport into Tokyo: the Skyliner, the Narita Express and the Access Express; here they are side by side, plus the round-trip deal if you fly out of Narita.",
+ "hook_candidates": [
+  {
+   "hook": "Narita to Tokyo: 3 ways",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  }
+ ],
+ "hook_type": "N WAYS LIST (PACE TEST B cover)",
+ "opening_type": "the answer itself (a list)",
+ "hook": {
+  "tag": "NARITA AIRPORT TO TOKYO",
+  "lines": [
+   "3 ways"
+  ]
+ },
+ "cover": {
+  "title": "Narita to Tokyo|3 ways",
+  "category": "NARITA AIRPORT, JAPAN",
+  "color": "sky",
+  "clip": "cv_nr_06.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nr_00.jpg"
+    ],
+    [
+     "nr_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Narita Airport to Tokyo: three ways.",
+     "Narita Airport to Tokyo: three ways."
+    ]
+   ]
+  },
+  {
+   "id": "o1",
+   "clips": [
+    [
+     "nr_08.jpg"
+    ],
+    [
+     "nr_18.jpg"
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Keisei Skyliner",
+    "small": "41–57 min to Ueno · ¥2,470"
+   },
+   "clauses": [
+    [
+     "One: the Skyliner, for Ueno and Asakusa.",
+     "One: the Skyliner, for Ueno and Asakusa."
+    ]
+   ]
+  },
+  {
+   "id": "o2",
+   "clips": [
+    [
+     "nr_12.jpg"
+    ],
+    [
+     "nr_20.jpg"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Narita Express",
+    "small": "53 min to Tokyo Station · ¥3,140"
+   },
+   "clauses": [
+    [
+     "Two: the Narita Express, for Tokyo Station, Shibuya and Shinjuku.",
+     "Two: the Narita Express, for Tokyo Station, Shibuya and Shinjuku."
+    ]
+   ]
+  },
+  {
+   "id": "o3",
+   "clips": [
+    [
+     "nr_17.jpg"
+    ],
+    [
+     "nr_23.jpg"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Access Express",
+    "small": "slower · about ¥1,276 to Asakusa"
+   },
+   "clauses": [
+    [
+     "Three: the Access Express, cheapest, and straight to Asakusa.",
+     "Three: the Access Express, cheapest, and straight to Asakusa."
+    ]
+   ]
+  },
+  {
+   "id": "pick",
+   "clips": [
+    [
+     "nr_03.jpg"
+    ],
+    [
+     "nr_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Flying out of Narita too? Get the Express round trip ticket.",
+     "Flying out of Narita too? Get the Express round trip ticket."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ns_09.jpg"
+    ],
+    [
+     "ns_01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ARRIVE for our free guide,",
+     "Comment ARRIVE for our free guide,"
+    ],
+    [
+     "including a temple town ten minutes from Narita.",
+     "including a temple town ten minutes from Narita."
+    ]
+   ]
+  }
+ ],
+ "caption": "Narita to Tokyo: 3 ways 🚆\nSave this before you land.\n\n1️⃣ Keisei Skyliner\n\n⏱️ About 41–57 minutes to Ueno, ¥2,470.\n\n🏮 Best for Ueno and Asakusa.\n\n2️⃣ Narita Express\n\n⏱️ 53 minutes to Tokyo Station, ¥3,140.\n\n🌆 On to Shibuya and Shinjuku, no change.\n\n3️⃣ Access Express\n\n💴 Cheapest, about ¥1,276 by IC card.\n\n🐢 Slower, but no change to Asakusa.\n\n🎫 Flying out of Narita too? The N'EX round trip\nis ¥5,200 both ways (non-Japanese passports).\n\n💬 Comment ARRIVE for our free guide\nto getting into Tokyo, including\na temple town 10 minutes from Narita.\n\n✈️ Send this to whoever you're landing with.\n\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#naritaairport #tokyo #skyliner #naritaexpress #japantrains #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/tokyo-airport-which-train"
+}

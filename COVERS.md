@@ -43,3 +43,6 @@ tokyo-night-walks (carousel): w7_46 Tokyo Tower lit red at night (Wikimedia, Kak
 osaka-christmas-market-know-before: cv_fx_10 Umeda Sky giant LED tree at night with crowd (Flickr, Daniel Ramirez, CC BY 2.0)
 tokyo-christmas-market-know-before: cv_fx_05c Christmas pyramid at Shiba Park with Tokyo Tower behind (Flickr, lazy fri13th, CC BY 2.0)
 tokyo-christmas-market-know-before-2: cv_w7_24 Keyakizaka white-blue lights with Tokyo Tower, crowd on the slope (Wikimedia, Kakidai)
+tokyo-airport-which-train-pa: cv_nr_12 Narita Express E259 nose, portrait crop (Wikimedia, MaedaAkihiko)
+tokyo-airport-which-train-pb (held, not queued yet): cv_nr_06 Keisei AE Skyliner front, portrait crop (Wikimedia, MaedaAkihiko)
+tokyo-everyone-vs-instead (split, cover = pair 1): w2_s03 Shibuya Sky rooftop (Wikimedia, Real Estate Japan) over w4_37 TMG observatory view (Wikimedia, Guilhem Vellut)

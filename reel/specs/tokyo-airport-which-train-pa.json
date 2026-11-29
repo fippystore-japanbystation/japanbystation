@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-airport-which-train-pa",
+ "keyword": "ARRIVE",
+ "music": "m_kyotoriver.mp3",
+ "variant": "A",
+ "pace_test": "tokyo-airport-which-train",
+ "season": false,
+ "readable_v": 1,
+ "emph": [
+  "Skyliner",
+  "Express",
+  "round",
+  "ARRIVE"
+ ],
+ "promise": "From Narita, pick the train by where you sleep: the Skyliner for Ueno and Asakusa, the Narita Express for Tokyo Station, Shibuya and Shinjuku, the Access Express if you're on a budget, and the visitors' Narita Express round trip if you also fly out of Narita.",
+ "hook_candidates": [
+  {
+   "hook": "Narita to Tokyo: pick by hotel, not speed",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Landing at Narita? 3 trains, 1 for you",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Narita Express: visitors pay less both ways",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most people take the wrong train from Narita",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Narita to Tokyo for ¥2,470",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "MISTAKE / DECISION RULE (pick by where you sleep)",
+ "opening_type": "the common mistake + the answer",
+ "hook": {
+  "tag": "NARITA AIRPORT TO TOKYO",
+  "lines": [
+   "Pick by hotel,",
+   "not by speed"
+  ]
+ },
+ "cover": {
+  "title": "Narita to Tokyo:|pick by hotel, not speed",
+  "category": "NARITA AIRPORT, JAPAN",
+  "color": "sky",
+  "clip": "cv_nr_12.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nr_01.jpg"
+    ],
+    [
+     "nr_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at Narita? Pick your train by where you sleep, not by speed.",
+     "Landing at Narita? Pick your train by where you sleep, not by speed."
+    ]
+   ]
+  },
+  {
+   "id": "pick1",
+   "clips": [
+    [
+     "nr_09.jpg"
+    ],
+    [
+     "nr_19.jpg"
+    ],
+    [
+     "nr_22.jpg"
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "#1 UENO OR ASAKUSA",
+    "title": "Keisei Skyliner",
+    "small": "to Ueno · about ¥2,470"
+   },
+   "clauses": [
+    [
+     "For Ueno or Asakusa, take the Skyliner to Ueno.",
+     "For Ueno or Asakusa, take the Skyliner to Ueno."
+    ],
+    [
+     "Asakusa is one short subway ride on.",
+     "Asakusa is one short subway ride on."
+    ]
+   ]
+  },
+  {
+   "id": "pick2",
+   "clips": [
+    [
+     "nr_13.jpg"
+    ],
+    [
+     "nr_21.jpg"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "#2 TOKYO STATION OR SHINJUKU",
+    "title": "Narita Express",
+    "small": "straight through · from ¥3,140"
+   },
+   "clauses": [
+    [
+     "For Tokyo Station, Shibuya or Shinjuku, take the Narita Express, with no change.",
+     "For Tokyo Station, Shibuya or Shinjuku, take the Narita Express, with no change."
+    ]
+   ]
+  },
+  {
+   "id": "detail",
+   "clips": [
+    [
+     "nr_14.jpg"
+    ],
+    [
+     "nr_04.jpg"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "#3 FLYING OUT OF NARITA TOO",
+    "title": "N'EX round trip",
+    "small": "¥5,200 both ways · non-Japanese passports"
+   },
+   "clauses": [
+    [
+     "Flying home from Narita too?",
+     "Flying home from Narita too?"
+    ],
+    [
+     "With a non-Japanese passport, the Narita Express round trip is five thousand two hundred yen.",
+     "With a non-Japanese passport, the Narita Express round trip is five thousand two hundred yen."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ns_04.jpg"
+    ],
+    [
+     "ns_01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ARRIVE for our free guide to getting into Tokyo,",
+     "Comment ARRIVE for our free guide to getting into Tokyo,"
+    ],
+    [
+     "including a temple town ten minutes from Narita.",
+     "including a temple town ten minutes from Narita."
+    ]
+   ]
+  }
+ ],
+ "caption": "Narita to Tokyo: pick by hotel, not speed 🚆\nYour hotel's area decides the train.\n\n🥇 Keisei Skyliner · Ueno, Asakusa, Yanaka\n\n🎫 About ¥2,470 to Ueno.\n\n🚇 Asakusa is a short subway ride on.\n\n🥈 Narita Express · Tokyo Station, Shibuya, Shinjuku\n\n🚆 From ¥3,140, with no change.\n\n🥉 Access Express · on a budget\n\n💴 About ¥1,276 to Asakusa, no change, but slower.\n\n💡 Flying out of Narita too?\nThe N'EX round trip is ¥5,200 both ways\n(non-Japanese passports only).\n\n💬 Comment ARRIVE for our free guide\nto getting into Tokyo, including\na temple town 10 minutes from Narita.\n\n✈️ Send this to whoever you're landing with.\n\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#naritaairport #tokyo #skyliner #naritaexpress #japantrains #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/tokyo-airport-which-train"
+}

@@ -96,10 +96,13 @@ Next experiments
 | tokyo-to-kawaguchiko | B (-pb, "2 ways", 60 words, stack + pauses; posts FIRST) | expected 27 Nov ~04:25 MYT | | | | | | |
 | tokyo-to-kawaguchiko | A (-pa, "bus for less than half", 68 words) | queued 29 Nov 13:35 → ≈ 29 Nov 18:05 MYT (late: ~61 h after B, evening slot) | | | | | | |
 
+| tokyo-airport-which-train (Narita) | A (-pa, "pick by hotel, not speed", 78 words; posts FIRST) | expected 29 Nov ~21:35 MYT | | | | | | |
+| tokyo-airport-which-train (Narita) | B (-pb, "3 ways", 56 words, stack + pauses) | target 1 Dec ~21:35 MYT (held, add on 1 Dec) | | | | | | |
 
 ## SPLIT TEST ("Everyone goes to / Go here instead", started 26 Nov; key metric = shares)
 | slug | posted | reach 24h | watch 24h | saves | shares | reach 48h | shares 48h | same-day normal Reels avg shares |
 |---|---|---|---|---|---|---|---|---|
+| tokyo-everyone-vs-instead (4 pairs, Comment TOKYO) | expected 29 Nov ~23:25 MYT | | | | | | | |
 
 
 ## ROUTE TEST (route-card carousels, started 26 Nov; key metrics = saves + shares)
