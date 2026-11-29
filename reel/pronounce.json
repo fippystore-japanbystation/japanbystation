@@ -165,7 +165,14 @@
   "Kuchu",
   "Teien",
   "Tenshiba",
-  "Kamiyacho"
+  "Kamiyacho",
+  "Sekai",
+  "Yamachan",
+  "jidori",
+  "Awaodori",
+  "Shokudogai"
  ],
- "override": {}
+ "override": {
+  "Cochin": "ˈkoːtʃin"
+ }
 }

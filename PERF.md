@@ -135,3 +135,4 @@ Next experiments
 | slug | posted | reach 24h | saves | shares | reach 48h | saves 48h | shares 48h | same-day Reels avg saves/shares |
 |---|---|---|---|---|---|---|---|---|
 | tokyo-night-walks (4 routes, carousel) | expected 27 Nov ~07:35 MYT | | | | | | | |
+| osaka-food-walks (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment TAKOYAKI) | queued 29 Nov ~17:30 → expected ≈ 30 Nov 04:25 MYT (2nd of this run) | | | | | | | |

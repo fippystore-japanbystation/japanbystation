@@ -1,0 +1,148 @@
+{
+ "slug": "osaka-food-walks",
+ "format": "routes",
+ "post_as": "reel",
+ "city": "Osaka",
+ "keyword": "TAKOYAKI",
+ "music": "m_petals.mp3",
+ "clipdir": "air/",
+ "outdir": "out/",
+ "hook_type": "ROUTE SET (N walks, save)",
+ "promise": "Three short food walks in Osaka's two big hubs, Namba and Umeda, each with its stops in order and what to eat at each, so you can pick one for today.",
+ "cover": {
+  "media": "m9_14.jpg",
+  "lines": [
+   "OSAKA",
+   "3 FOOD WALKS"
+  ],
+  "small": "SAVE THESE ROUTES"
+ },
+ "routes": [
+  {
+   "name": [
+    "NAMBA",
+    "BY DAY"
+   ],
+   "sub": "Pork buns, cheesecake, takoyaki",
+   "color": "coral",
+   "start": "Ebisubashi-suji",
+   "end": "Sennichimae",
+   "stops": [
+    {
+     "name": "551 Horai",
+     "note": "Pork buns since 1945, eat on the go",
+     "media": "m9_03.jpg",
+     "ll": [
+      34.666461,
+      135.501279
+     ]
+    },
+    {
+     "name": "Rikuro Ojisan",
+     "note": "Fluffy cheesecake, made behind glass",
+     "media": "m9_00.jpg",
+     "ll": [
+      34.666142,
+      135.501505
+     ]
+    },
+    {
+     "name": "Takoyaki Wanaka",
+     "note": "Takoyaki from ¥500, eat at the counter",
+     "media": "m9_05.jpg",
+     "ll": [
+      34.6652095,
+      135.5034015
+     ]
+    }
+   ],
+   "best": "A cheesecake-and-takoyaki morning"
+  },
+  {
+   "name": [
+    "DOTONBORI",
+    "EVENING"
+   ],
+   "sub": "Classic udon, then sweet soup in lantern light",
+   "color": "sky",
+   "start": "Dotonbori",
+   "end": "Hozenji Yokocho",
+   "stops": [
+    {
+     "name": "Dotonbori Imai",
+     "note": "Kitsune udon in a slow kombu broth",
+     "media": "m9_06.jpg",
+     "ll": [
+      34.668651,
+      135.502709
+     ]
+    },
+    {
+     "name": "Meoto Zenzai",
+     "note": "Red-bean soup in a lantern-lit alley",
+     "media": "m9_07.jpg",
+     "ll": [
+      34.667785,
+      135.502398
+     ]
+    }
+   ],
+   "best": "Osaka classics without a long queue plan"
+  },
+  {
+   "name": [
+    "UMEDA",
+    "STATION EATS"
+   ],
+   "sub": "Coffee alley, squid pancakes, udon",
+   "color": "sun",
+   "start": "Shin-Umeda",
+   "end": "Ekimae Bldg 3",
+   "stops": [
+    {
+     "name": "Shin-Umeda Shokudogai",
+     "note": "The 1950 food alley under the tracks",
+     "media": "m9_10.jpg",
+     "ll": [
+      34.7035,
+      135.498116
+     ]
+    },
+    {
+     "name": "Hanshin Snack Park",
+     "note": "Ikayaki: squid pressed into a pancake",
+     "media": "m9_11.jpg",
+     "ll": [
+      34.701164,
+      135.498606
+     ]
+    },
+    {
+     "name": "Ekimae Building No.3",
+     "note": "Basement udon counters, weekday lunch",
+     "media": "m9_12.jpg",
+     "ll": [
+      34.6994,
+      135.4992
+     ]
+    }
+   ],
+   "best": "An hour before a train to Kyoto or the airport"
+  }
+ ],
+ "ending": {
+  "lines": [
+   "Comment TAKOYAKI",
+   "for our free Namba food guide,",
+   "incl. 8 places from cheesecake to skewers"
+  ]
+ },
+ "caption": "Osaka: 3 food walks 🍜 Save this for your trip.\n\n🔴 Walk 1 · Namba by day\n551 Horai pork buns, Rikuro's cheesecake,\nthen takoyaki at Wanaka.\n\n🔵 Walk 2 · Dotonbori evening\nKitsune udon at Imai,\nthen red-bean soup in Hozenji Yokocho.\n\n🟡 Walk 3 · Umeda station eats\nThe 1950 food alley under the tracks,\nHanshin's squid pancakes, basement udon.\n\n👫 Send this to the person you're travelling with.\n\n💬 Comment TAKOYAKI for our free guide\nto food near Namba Station, including\n8 places from a morning cheesecake\nto late-night skewers.\n\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#osakafood #namba #dotonbori #umeda #takoyaki #osakatravel #japanfood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/food-near-namba-station",
+ "hook_candidates": [
+  {
+   "hook": "Osaka: 3 food walks",
+   "score": 5,
+   "note": "route set, clear useful promise, city named"
+  }
+ ]
+}

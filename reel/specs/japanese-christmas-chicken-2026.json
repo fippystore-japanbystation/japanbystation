@@ -1,0 +1,230 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japanese-christmas-chicken-2026",
+ "keyword": "JIDORI",
+ "music": "m_tokyostroll.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "25 wings",
+  "Nagoya",
+  "50",
+  "microwave",
+  "no booking",
+  "JIDORI"
+ ],
+ "promise": "Japan eats chicken at Christmas, and the best versions are local: a barrel of 25 Nagoya wings (¥3,300), a Nagoya Cochin roast (only 50 sets), FamilyMart's jidori roast leg, and Hankyu Umeda's whole roast with no booking (20–25 Dec).",
+ "hook_candidates": [
+  {
+   "hook": "Japan's Christmas chicken: 4 local picks",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "25 Nagoya wings in a Christmas barrel",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Christmas in Japan means chicken",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Japan's Christmas chicken, no booking needed",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Only 50 of Japan's best Christmas roast",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO list (number + surprise: Japan eats chicken at Christmas, local breeds)",
+ "opening_type": "a surprising fact + the list",
+ "hook": {
+  "tag": "JAPAN · NAGOYA · OSAKA · 20–25 DEC",
+  "lines": [
+   "Japan's Christmas",
+   "chicken: 4 local",
+   "picks"
+  ]
+ },
+ "cover": {
+  "title": "Japan's Christmas chicken:|4 local picks",
+  "category": "JAPAN · NAGOYA · OSAKA",
+  "color": "coral",
+  "clip": "cv_m9_48.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m9_48.jpg"
+    ],
+    [
+     "m9_49.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan eats chicken at Christmas. Here are four local ones worth ordering.",
+     "Japan eats chicken at Christmas. Here are four local ones worth ordering."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m9_40.jpg"
+    ],
+    [
+     "m9_51.jpg"
+    ],
+    [
+     "m9_50.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Nagoya wings by the barrel. Sekai no Yamachan packs twenty-five peppery wings for three thousand three hundred yen.",
+     "One: Nagoya wings by the barrel. Sekai no Yamachan packs twenty-five peppery wings for three thousand three hundred yen."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Nagoya wing barrel",
+    "small": "25 wings · ¥3,300 · pick up 20–25 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m9_42.jpg"
+    ],
+    [
+     "m9_44.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: a Nagoya Cochin roast from the Nagoya Tokyu Hotel. Only fifty party sets are made.",
+     "Two: a Nagoya Cochin roast from the Nagoya Tokyu Hotel. Only fifty party sets are made."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Nagoya Cochin roast",
+    "small": "party set for 4–5 · only 50 sets"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m9_45.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: FamilyMart's jidori roast leg, for one or two.",
+     "Three: FamilyMart's jidori roast leg, for one or two."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "FamilyMart jidori leg",
+    "small": "¥1,890 · for one or two"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "m9_53.jpg"
+    ],
+    [
+     "m9_46.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: no booking? Hankyu Umeda in Osaka sells whole roast chickens from the twentieth.",
+     "Four: no booking? Hankyu Umeda in Osaka sells whole roast chickens from the twentieth."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Hankyu Umeda roast",
+    "small": "no booking · B1 deli, 20–25 Dec"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m9_41.jpg"
+    ],
+    [
+     "m9_43.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment JIDORI for our free guide to Japan's Christmas chicken,",
+     "Comment JIDORI for our free guide to Japan's Christmas chicken,"
+    ],
+    [
+     "including every order deadline.",
+     "including every order deadline."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's Christmas chicken: 4 local picks 🍗\nJapan eats chicken at Christmas. These are the local ones.\nSave this before you book.\n\n1️⃣ Nagoya wings by the barrel\n🔥 Sekai no Yamachan: 25 peppery wings, ¥3,300.\n📅 Pick-up 20–25 Dec, online booking to 17 Dec.\n\n2️⃣ A Nagoya Cochin roast\n🏨 Nagoya Tokyu Hotel, party set for 4–5, ¥12,000.\n⚠️ Only 50 sets, book by 18 Dec.\n\n3️⃣ FamilyMart's jidori roast leg\n🐔 Awaodori chicken from Tokushima, ¥1,890.\n🔌 For one or two: heat it in the microwave.\n\n4️⃣ No booking: Hankyu Umeda, Osaka\n🛍️ A whole roast chicken, ¥3,980, B1 deli.\n📅 On sale 20–25 Dec.\n\n💬 Comment JIDORI for our free guide\nto Japan's Christmas chicken, including\nevery order deadline.\n\n👫 Send this to whoever's cooking Christmas dinner.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#japanesechristmas #christmasinjapan #nagoyafood #tebasaki #jidori #osakafood #japanwinter #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/japanese-christmas-chicken-2026"
+}

@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-christmas-cake-2026",
+ "keyword": "SHORTCAKE",
+ "music": "m_japansnacks.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "strawberry",
+  "Christmas Eve",
+  "yourself",
+  "Lawson",
+  "no booking",
+  "SHORTCAKE"
+ ],
+ "promise": "Before you plan a Christmas cake in Tokyo, know 5 things: it's a strawberry shortcake eaten on Christmas Eve, department stores close orders 12–15 Dec, you collect it yourself on 24 or 25 Dec, a 12 cm cake feeds 2–4, and Lawson's mini cakes (¥896) need no booking from 15 Dec.",
+ "hook_candidates": [
+  {
+   "hook": "Tokyo Christmas cake: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Japan's Christmas cake is a strawberry shortcake",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Tokyo Christmas cakes sell out by mid-December",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "No booking? Tokyo's ¥896 Christmas cake",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "You collect your Tokyo Christmas cake yourself",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (number + surprise first: it's a strawberry shortcake for Christmas Eve)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "TOKYO, JAPAN · CHRISTMAS EVE",
+  "lines": [
+   "Tokyo Christmas",
+   "cake: 5 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo Christmas cake:|5 things to know",
+  "category": "DEPARTMENT STORES, TOKYO",
+  "color": "coral",
+  "clip": "cv_m9_20.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m9_20.jpg"
+    ],
+    [
+     "m9_24.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Christmas cake in Tokyo: five things to know before you order.",
+     "Christmas cake in Tokyo: five things to know before you order."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m9_21.jpg"
+    ],
+    [
+     "m9_25.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it's a strawberry shortcake, and Japan eats it on Christmas Eve.",
+     "One: it's a strawberry shortcake, and Japan eats it on Christmas Eve."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Strawberry shortcake",
+    "small": "eaten on Christmas Eve"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m9_26.jpg"
+    ],
+    [
+     "m9_28.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the department stores close their orders between the twelfth and the fifteenth of December.",
+     "Two: the department stores close their orders between the twelfth and the fifteenth of December."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Order by mid-Dec",
+    "small": "department stores close 12–15 Dec"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m9_27.jpg"
+    ],
+    [
+     "m9_30.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: you collect it yourself, at the store, on the twenty-fourth or twenty-fifth.",
+     "Three: you collect it yourself, at the store, on the twenty-fourth or twenty-fifth."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Collect it yourself",
+    "small": "at the store, 24 or 25 Dec"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "m9_23.jpg"
+    ],
+    [
+     "m9_31.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: a twelve-centimetre cake is enough for two to four people.",
+     "Four: a twelve-centimetre cake is enough for two to four people."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "12 cm feeds 2–4",
+    "small": "a 3-gō mini is for one or two"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "m9_29.jpg"
+    ],
+    [
+     "m9_32.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: too late to order? From the fifteenth, Lawson sells mini Christmas cakes for about nine hundred yen, with no booking.",
+     "Five: too late to order? From the fifteenth, Lawson sells mini Christmas cakes for about nine hundred yen, with no booking."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Lawson mini cakes",
+    "small": "¥896 · no booking · from 15 Dec"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m9_22.jpg"
+    ],
+    [
+     "m9_33.jpg"
+    ],
+    [
+     "m9_34.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment SHORTCAKE for our free guide to Tokyo's Christmas cakes,",
+     "Comment SHORTCAKE for our free guide to Tokyo's Christmas cakes,"
+    ],
+    [
+     "including every store's order deadline and the chef cakes worth ordering.",
+     "including every store's order deadline and the chef cakes worth ordering."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo Christmas cake: 5 things to know 🎂\nJapan's Christmas Eve ritual, December 2026.\nSave this before you order.\n\n1️⃣ It's a strawberry shortcake\n🍓 Sponge, whipped cream and strawberries.\n🎄 Eaten on Christmas Eve.\n\n2️⃣ Order by mid-December\n🏬 Department stores close orders 12–15 Dec.\n\n3️⃣ You collect it yourself\n🛍️ At the store, on 24 or 25 Dec.\n🧊 Cream cakes need a fridge.\n\n4️⃣ 12 cm feeds 2 to 4\n🍰 A 3-gō mini is sized for one or two.\n\n5️⃣ Too late? Lawson minis\n🏪 ¥896 strawberry, ¥950 chocolate.\n✅ No booking, on the shelf from 15 Dec.\n\n💬 Comment SHORTCAKE for our free guide\nto Tokyo's Christmas cakes, including every\nstore's order deadline and the chef cakes\nworth ordering.\n\n👫 Send this to whoever you're spending Christmas with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#christmascake #tokyochristmas #japanesechristmas #strawberryshortcake #depachika #tokyofood #japanwinter #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/tokyo-christmas-cake-2026"
+}

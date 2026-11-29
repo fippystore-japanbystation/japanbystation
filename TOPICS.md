@@ -4,8 +4,8 @@
 - [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html ) · reel ✓ (KBYG -2 "2 markets, 1 evening" route, queued 29 Nov)
 - [x] X10 · osaka-christmas-markets-2026 · TENSHIBA · page ✓ (updated 26 Nov)  (Osaka · SEASON · UPDATE site/guides/osaka-christmas-markets-2026.html )
 - [x] X11 · christmas-in-japan-what-to-eat · CAKE · page ✓ — FB fun post fb-cake-1 queued  (Japan · SEASON · NEW christmas-in-japan-what-to-eat (keyword CAKE): wh)
-- [x] X12 · japanese-christmas-chicken-2026 · JIDORI · page ✓ (27 Nov: Yamachan Teba Barrel, Nagoya Tokyu Hotel Nagoya Cochin, FamilyMart Awaodori, Takashimaya Suigo Akadori/Arita-dori, Hankyu Toriyoshi; 3 CC photos) — FB fun post fb-jidori-1 queued
-- [x] X13 · tokyo-christmas-cake-2026 · SHORTCAKE · page ✓ (27 Nov: Takashimaya, Ginza Mitsukoshi, Isetan, konbini; 3 CC photos)
+- [x] X12 · japanese-christmas-chicken-2026 · JIDORI · page ✓ (27 Nov: Yamachan Teba Barrel, Nagoya Tokyu Hotel Nagoya Cochin, FamilyMart Awaodori, Takashimaya Suigo Akadori/Arita-dori, Hankyu Toriyoshi; 3 CC photos) — FB fun post fb-jidori-1 queued · reel ✓ (29 Nov: "Japan's Christmas chicken: 4 local picks")
+- [x] X13 · tokyo-christmas-cake-2026 · SHORTCAKE · page ✓ (27 Nov: Takashimaya, Ginza Mitsukoshi, Isetan, konbini; 3 CC photos) · reel ✓ (29 Nov: "Tokyo Christmas cake: 5 things to know")
 - [x] X14 · osaka-christmas-food-2026 · XMASOSAKA · page ✓ (27 Nov: Hankyu, Daimaru, Hanshin flaneru, Takashimaya Osaka, market food, Eve plan; 2 CC photos) — FB fun post fb-xmasosaka-1 queued
 
 ## ON THE GROUND (Ling, 25 Nov 23:06): G lines = travellers already IN Japan (most of our Google impressions come from Japan). Take G lines before other lines in each section. Template: PLAYBOOK "ON THE GROUND".
