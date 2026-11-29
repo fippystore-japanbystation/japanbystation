@@ -15,6 +15,32 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - ⚠ FB→web is still UNVERIFIED and now looks mostly non-human: 27 "facebook.com" visits in 24 h, while the FB API shows 0–3 views and 0 clicks on every link post. GA4 (28 days to 25 Nov): 124 sessions; Organic Social 56 sessions with ~1 s average engagement; Organic Search 5 sessions, 10 s. A 1-second "visit" is a link-preview/scan or a bounce, not a reader. Malaysia (28) is probably our own team checking pages. Honest reading: real human visits are a small fraction of 65.
 - Pinterest: no new data this run.
 
+## 48 h REVIEW · HOOK GATE + PACE TEST (29 Nov 15:00 MYT; stats webhook snapshot 29 Nov 07:02 UTC; IG 20 followers, FB Page 2)
+Post-HOOK-GATE Reels ≥24 h old (reach · avg watch s · saves · shares):
+| Reel | format | reach | watch | saves | shares |
+|---|---|---|---|---|---|
+| Tokyo to Kawaguchiko: 2 ways (PACE B) | N ways, stack + pauses | 1,390 | 9.4 | 38 | 11 |
+| Tokyo Christmas Market: 5 things to know | KNOW BEFORE YOU GO, stack | 800 | 9.0 | 14 | 10 |
+| Osaka Christmas market: 5 things to know | KNOW BEFORE YOU GO, stack | 754 | 7.3 | 8 | 9 |
+| Kansai Airport to Kyoto: visitors pay less (PACE A) | single answer | 160 | 4.7 | 1 | 0 |
+| Skip midday at Tokyo's Senso-ji (v2) | "skip X" | 142 | 5.3 | 0 | 0 |
+| Quiet mornings in Tokyo, still in Shibuya | stay-area | 138 | 6.5 | 3 | 0 |
+| Ring a temple bell yourself in Kyoto | SCENIC single place | 128 | 4.3 | 0 | 2 |
+| Sapporo has Japan's first winter light show | SCENIC/season single fact | 122 | 3.7 | 0 | 0 |
+| Tokyo has a free city view, 202 m up | SCENIC single place | 100 | 3.9 | 0 | 0 |
+| Tokyo after dark: 4 night walks (ROUTE carousel) | carousel | 3 | – | 1 | 0 |
+Baseline 24–25 Nov (13 Reels): median reach ~170, median saves 1; two outliers (Christmas markets free or paid 1,043 / 18 saves; Sapporo airport queue 834 / 13).
+Too young (<24 h): Midosuji lights (Ling's own clip) 473 / 7 saves in 7.5 h; Shinjuku tree (Ling's clip) 147; KIX→Kyoto 3 ways (PACE B) 87 in 0.7 h.
+FB Reels: Kawaguchiko 548 views, Tokyo market 251, Osaka market 180; text posts still ~0.
+READING (n small, but the gap is large and consistent): every LIST Reel ("N things to know", "N ways", stacked pills + pauses) beat every single-answer / single-place Reel by 5–10× on reach and 8–38× on saves, and they are the only ones people share. Single-place SCENIC and "skip X" hooks stayed at 100–160 reach, ~0 saves. The route CAROUSEL got 3 reach: carousels are shown to followers, and we have 20.
+PACE TEST: Kawaguchiko B (1,390) vs KIX A (160) is the strongest single signal, but different topics. Same-topic pairs: KIX A 160 vs B posted today; Kawaguchiko A posts today 18:05; Narita A tonight, B 1 Dec. Final verdict 3 Dec.
+DECISIONS (29 Nov, project lead):
+1. LIST FIRST: about 5 of every 9 Reels use the list format (stack + pauses): "<Place>: N things to know before you go", "<A> to <B>: N ways", "N mistakes at <station>". Christmas topics first until 25 Dec.
+2. SCENIC single-place Reels: down to max 1 a day, and only with a list angle ("3 things to do at…", "2 ways to see…").
+3. ROUTE cards: stop posting them as carousels until IG has 1,000+ followers; post the 9:16 Reel version (routecard.py already renders it) instead.
+4. Ling's own real clips (Midosuji, Shinjuku tree): early numbers good (Midosuji 473 in 7.5 h); keep posting any clip he sends, with the hook text in the middle.
+5. Keep: HOOK GATE, Christmas focus, viral reposts (from 29 Nov, untested yet).
+
 ## IG Reels (26 Nov snapshot; reach · avg watch s · saves · shares · posted MYT · hook; v4 = FAST format from 25 Nov)
 | Reel (spec) | age | reach | watch | saves | shares | posted | hook |
 |---|---|---|---|---|---|---|---|
