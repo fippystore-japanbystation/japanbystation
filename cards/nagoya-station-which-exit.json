@@ -1,0 +1,14 @@
+{
+ "station": "Nagoya Station",
+ "city": "Nagoya",
+ "subtitle": "2 sides · Sakura-dori (city), Taiko-dori (Shinkansen side)",
+ "rows": [
+  {"to": "Sakae · downtown", "sub": "Subway, 2 stops", "line": "Higashiyama Line", "exit": "Sakura-dori", "note": "Subway gates on the east side"},
+  {"to": "Centrair Airport", "sub": "Meitetsu mu-SKY limited express", "line": "Meitetsu", "exit": "Hirokoji", "note": "28 min · ¥1,340 incl. seat ticket"},
+  {"to": "Kintetsu trains", "sub": "Ise-Shima, Osaka-Namba", "line": "Kintetsu", "exit": "Hirokoji", "note": "About 5 min from JR gates"},
+  {"to": "JR Highway Buses", "sub": "By the silver clock", "line": "JR lines", "exit": "Taiko-dori", "note": "Ticket office at the exit"},
+  {"to": "SCMAGLEV Museum", "sub": "Aonami Line", "line": "Aonami Line", "exit": "Taiko-dori", "note": "South end of the station"}
+ ],
+ "tips": ["Meitetsu highway bus? Check the stop on your ticket"],
+ "checked": "29 Nov 2026"
+}
