@@ -274,3 +274,44 @@ VIRAL REPOSTS: 29 Nov ~21:15 run skipped reposts (same discovery blocker; run sp
 - x1_k18.jpg · Kitano Tenmangu crowd 25 Dec 2023 · Hyppolyte de Saint-Rambert · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_(Kamigyo-ku_Kyoto)_Tenjin-san_hdsr_Flea_market_S5_15.jpg
 - NOT used: x1_k03 (Tofukuji, no author on file page), k06, k11, k14 (dog), o01, o03, o04, o05, o09 (338 px), o11, o12, o14, o15 (= osaka-food-walks cover photo), o18, o19.
 - No Commons photo of Nakazakicho café streets (only station shots) — not usable for a Nakazakicho pair.
+
+## shin-osaka-station-food-and-lockers picks photos (HP2, 30 Nov 2026) — Wikimedia Commons, 500px thumbs on /hungry and the page (1200px for the 3 in-page figures: kissaten morning, Katsugyu gyukatsu, Osaka okonomiyaki teppan); all viewed in the built-in browser and load-checked
+- se7en (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E5%96%AB%E8%8C%B6%E5%BA%97%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%82_(7072356845).jpg · used for Kissa Sancho
+- Kykk wiki · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Beef_Katsu_Sandwich.jpg · used for Restaurant Yokoo, Osaka Noren Meguri
+- Kykk wiki · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Beef_cutlet_sandwich_Inoda_Coffee.jpg · used for Restaurant Yokoo, Osaka Noren Meguri
+- 蛇使いの工藤 · CC BY-SA 3.0 · this dish · https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9PB060112%E9%89%84%E8%BC%AA%E6%B8%A9%E6%B3%89.jpg · used for Muumin coffee shop
+- 小太刀 · CC BY-SA 3.0 · this dish · https://commons.wikimedia.org/wiki/File:CodazziKandaMorning1.jpg · used for Poupee
+- J o · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Hotel_Niwa_Tokyo_breakfast_buffet_20131028-001.jpg · used for Dining & Bar LAVAROCK (Courtyard by Marriott)
+- Gourmet police · CC BY-SA 4.0 · this shop · https://commons.wikimedia.org/wiki/File:%E7%89%9B%E3%82%AB%E3%83%84%E4%BA%AC%E9%83%BD%E5%8B%9D%E7%89%9B%E3%81%AE%E5%92%8C%E7%89%9B%E3%82%AB%E3%83%84.jpg · used for Gyukatsu Kyoto Katsugyu, Arde Shin-Osaka
+- RuinDig/Yuki Uchida · CC BY 4.0 · this shop · https://commons.wikimedia.org/wiki/File:%E7%89%9B%E3%82%AB%E3%83%84%E4%BA%AC%E9%83%BD%E5%8B%9D%E7%89%9B_%E7%89%9B%E3%82%B5%E3%83%BC%E3%83%AD%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%84%E3%81%A8%E3%83%A1%E3%83%B3%E3%83%81%E3%82%AB%E3%83%84%E8%86%B3.jpg · used for Gyukatsu Kyoto Katsugyu, Arde Shin-Osaka
+- pelican (Flickr) · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Japanese_style_hamburg_steak_(4735910468).jpg · used for Grill Capital Toyotei, Shin-Osaka
+- MaedaAkihiko · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Hamburg-Steak.jpg · used for Grill Capital Toyotei, Shin-Osaka
+- Lianguanlun · CC BY 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg · used for Okonomiyaki Kyochabana, Shin-Osaka Station
+- Dale Cruse (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%E3%81%8D_(54269892756).jpg · used for Okonomiyaki Kyochabana, Shin-Osaka Station
+- Flow in edgewise · CC BY 3.0 · this dish · https://commons.wikimedia.org/wiki/File:Tottori_Gy%C5%ABkotsu_Ramen.jpg · used for Ramen Gyukotsu no Oh, Arde Shin-Osaka
+- Ocdp · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg · used for Moja Curry, Shin-Osaka Honten
+- アイス · CC BY-SA 4.0 · this shop · https://commons.wikimedia.org/wiki/File:Hourai_butaman.jpg · used for 551 Horai, Arde Shin-Osaka
+- Tokumeigakarinoaoshima · CC BY-SA 4.0 · this shop · https://commons.wikimedia.org/wiki/File:551_HORAI_Head_store.jpg · used for 551 Horai, Arde Shin-Osaka
+- Heroic Beer (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Bukkake_udon_by_Heroic_Beer.jpg · used for Kamatake Udon, Shin-Osaka
+- udono (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Udon_by_udono.jpg · used for Kamatake Udon, Shin-Osaka
+- jetalone (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Ten_zaru_soba_by_jetalone_in_Tokyo.jpg · used for Taishu Soba Sakaba Shinobu-an, Shin-Osaka
+- spinachdip (Flickr) · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Zaru_soba_by_spinachdip.jpg · used for Taishu Soba Sakaba Shinobu-an, Shin-Osaka
+- jeredb (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Masu_zake_by_jeredb_in_San_Francisco.jpg · used for Yanaken Boo, Shin-Osaka Station
+- 経済特区 · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:%E3%83%9E%E3%83%9B%E3%83%AD%E3%83%90%E3%81%AE%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3(%E9%AF%9B%E3%81%A8%E9%B6%8F%E3%81%AE%E5%A1%A9%E9%B6%8F%E7%99%BD%E6%B9%AF%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3)IMG_20220423_004612~2.jpg · used for Tai-paitan Ramen Maru de Sankaku
+- Luis Carlos Diaz · CC BY 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Ramen_2.jpg · used for Teuchimen Yasuda
+- Francesc Fort · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Gyoza_-_Tora.jpg · used for Ichiban Ramen
+- Joe Jones (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Kake_udon_by_Joe_Jones_in_Tokyo.jpg · used for Teuchi Udon Toyoshige
+- Mortefot (Flickr) · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Latte_art.jpg · used for Takauchi Coffee
+- Intforce · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Overflowing_sake_glass_in_masu.jpg · used for Shin-Osaka Hiru-nomi Sakaba SAKE Yashima
+- Terence Ong · CC BY 2.5 · this dish · https://commons.wikimedia.org/wiki/File:Sashimi_Moriawase.JPG · used for Shunsen Shunsai Kiraku
+- Syced · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Quality_izakaya_in_Ebisu_7.jpg · used for Shunsen Shunsai Kiraku
+- Douglas Perkins · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Seafood_bowl.jpg · used for Kita no Gochiso Dining Hokkaido, SORA Shin-Osaka 21
+- Jesper Rautell Balle · CC BY 3.0 · this dish · https://commons.wikimedia.org/wiki/File:Jingisukan_japanese_mutton_barbecue.jpg · used for Kita no Gochiso Dining Hokkaido, SORA Shin-Osaka 21
+- ayustety (Flickr) · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Tamago_yaki_by_ayustety_in_Tokyo.jpg · used for Ekimaeya
+- Francesc Fort · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Yakitori_-_Tora.jpg · used for Tachibana, Shin-Osaka
+- Yoshiko Kikuraku · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:BEST_YAKITORI_in_local_Japan.jpg · used for Tachibana, Shin-Osaka
+- The devious diesel · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Robatayaki_Osaka_2026_2.jpg · used for Robatayaki Ousaka no Kura
+- The devious diesel · CC0 · this dish · https://commons.wikimedia.org/wiki/File:Robatayaki_Osaka_2026_1.jpg · used for Robatayaki Ousaka no Kura
+- Marcel Montes · CC BY-SA 3.0 · this dish · https://commons.wikimedia.org/wiki/File:Okonomiyaki_teppan.jpg · used for Okonomiyaki Teppanyaki Monchama
+- star5112 (Flickr) · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:JOH_8475_-_Raku.jpg · used for Kushiyaki Teki, Shin-Osaka
+- City Foodsters (Flickr) · CC BY 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Assorted_Nigiri_-1_(9865149266).jpg · used for Sushi Izakaya Sunaoya, Shin-Osaka
