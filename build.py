@@ -505,7 +505,7 @@ if len(_HST)>=3:
 .hg select{font:800 16px "M PLUS Rounded 1c",system-ui,sans-serif;border:2px solid #221D19;border-radius:12px;padding:10px;width:100%;background:#fff;color:#221D19}
 .hg .pick h3{font-family:"Dela Gothic One",system-ui,sans-serif;font-weight:400;margin:0 0 4px;font-size:21px}
 .hg .pick .hook{font-weight:900;color:#C9553E;margin:2px 0 8px}
-.hg .pick .row{font-weight:500;margin:3px 0;font-size:15px}
+.hg .hgr{font-weight:500;margin:4px 0;font-size:15px;line-height:1.45}
 .hg .pick .ja{font-weight:500;color:#6b625a;font-size:14px}
 .hg .muted{font-weight:500;color:#6b625a;font-size:14px}
 .hg .tog{display:flex;align-items:center;gap:8px;margin:10px 0;font-weight:800}
@@ -551,8 +551,8 @@ return inR(h[t.d],t.m)||inR(h[prev],t.m+1440)}
 function isMeal(p){var ms=p.meal||[];if(meal==="late")return ms.indexOf("late")>-1||ms.indexOf("late night")>-1||ms.indexOf("night")>-1;return ms.indexOf(meal)>-1}
 function hoursToday(h){if(!h)return "";var v=h[jst().d];return v?("Today "+v):""}
 function card(p,i){return '<div class="card pick"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+(p.name_ja?'<div class="ja">'+esc(p.name_ja)+'</div>':'')+'<p class="hook">'+esc(p.hook)+'</p>'+
-'<p class="row">🚪 '+esc(p.exit)+(p.walk_min!=null?' · '+(p.walk_min?p.walk_min+' min walk':'inside the station'):'')+'</p><p class="row">🍽 '+esc(p.order)+'</p><p class="row">💴 '+esc(p.price)+(p.cash_only?' · cash only':'')+'</p><p class="row">🕒 '+esc(hoursToday(p.hours))+'</p>'+
-'<p class="row">⭐ 4★+ on Google Maps when we checked</p><p style="margin:10px 0 0"><a class="btn ghost" href="'+esc(p.map)+'" target="_blank" rel="noopener" data-map="1">🗺 Open in Maps</a></p></div>'}
+'<p class="hgr">🚪 '+esc(p.exit)+(p.walk_min!=null?' · '+(p.walk_min?p.walk_min+' min walk':'inside the station'):'')+'</p><p class="hgr">🍽 '+esc(p.order)+'</p><p class="hgr">💴 '+esc(p.price)+(p.cash_only?' · cash only':'')+'</p><p class="hgr">🕒 '+esc(hoursToday(p.hours))+'</p>'+
+'<p class="hgr">⭐ 4★+ on Google Maps when we checked</p><p style="margin:10px 0 0"><a class="btn ghost" href="'+esc(p.map)+'" target="_blank" rel="noopener" data-map="1">🗺 Open in Maps</a></p></div>'}
 function spin(){if(!cur)return;var pool=cur.picks.filter(isMeal);if($("hg-open").checked)pool=pool.filter(function(p){return openNow(p.hours)});
 if(!pool.length){$("hg-out").innerHTML='<div class="card"><p style="margin:0">Nothing that matches right now. Try another meal or switch off "open right now".</p></div>';$("hg-more").hidden=true;return}
 var a=pool.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}last=a.slice(0,3);
