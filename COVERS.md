@@ -42,3 +42,4 @@ tokyo-to-kawaguchiko-big-suitcase-bus-or-train-pa (held, not queued yet): cv_p_1
 tokyo-night-walks (carousel): w7_46 Tokyo Tower lit red at night (Wikimedia, Kakidai)
 osaka-christmas-market-know-before: cv_fx_10 Umeda Sky giant LED tree at night with crowd (Flickr, Daniel Ramirez, CC BY 2.0)
 tokyo-christmas-market-know-before: cv_fx_05c Christmas pyramid at Shiba Park with Tokyo Tower behind (Flickr, lazy fri13th, CC BY 2.0)
+tokyo-christmas-market-know-before-2: cv_w7_24 Keyakizaka white-blue lights with Tokyo Tower, crowd on the slope (Wikimedia, Kakidai)

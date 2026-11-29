@@ -1,0 +1,232 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-christmas-market-know-before-2",
+ "keyword": "GLUHWEIN",
+ "music": "m_tokyostroll.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "two",
+  "free",
+  "red",
+  "Keyakizaka",
+  "GLUHWEIN"
+ ],
+ "promise": "In one December evening in Tokyo you can do two Christmas markets and a street of lights near Tokyo Tower: Shiba Park at 4 pm (timed ticket, red mug), the free Tokyo Tower market at 5:30, Keyakizaka's lights in Roppongi at 8 — and before 4 Dec you start at Roppongi Hills instead.",
+ "hook_candidates": [
+  {
+   "hook": "Tokyo: 2 Christmas markets and a street of lights, one evening",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "One Christmas evening in Tokyo: 3 stops",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Tokyo's Christmas markets: do them in this order",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Eat a pretzel under Tokyo Tower this Christmas",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Tokyo's big Christmas market isn't open yet",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO, 2nd angle: number + one-evening route (2 markets + lights)",
+ "opening_type": "the answer itself (a number)",
+ "hook": {
+  "tag": "TOKYO · DECEMBER",
+  "lines": [
+   "Tokyo: 2 Christmas",
+   "markets + lights",
+   "in one evening"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo: 2 Christmas|markets, 1 evening",
+  "category": "TOKYO TOWER + ROPPONGI, TOKYO",
+  "color": "coral",
+  "clip": "cv_w7_24.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fx_02.jpg"
+    ],
+    [
+     "w7_23.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo at Christmas: two markets and a street of lights, in one evening.",
+     "Tokyo at Christmas: two markets and a street of lights, in one evening."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fx_00.jpg"
+    ],
+    [
+     "fx_01.jpg"
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "4 PM · Shiba Park market",
+    "small": "timed ticket · the red mug is included"
+   },
+   "clauses": [
+    [
+     "At four, start at Shiba Park. Book a timed ticket ahead, and the red mug comes with it.",
+     "At four, start at Shiba Park. Book a timed ticket ahead, and the red mug comes with it."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ttx_0.jpg"
+    ],
+    [
+     "w7_47.jpg"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "5:30 PM · Tokyo Tower market",
+    "small": "free · the lit tower right above you"
+   },
+   "clauses": [
+    [
+     "At half past five, the Tokyo Tower market is free. Grab a pretzel with the lit tower right above you.",
+     "At half past five, the Tokyo Tower market is free. Grab a pretzel with the lit tower right above you."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "w7_26.jpg"
+    ],
+    [
+     "w7_27.jpg"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "8 PM · Keyakizaka lights",
+    "small": "Roppongi · lit until 10 PM"
+   },
+   "clauses": [
+    [
+     "At eight, ride one stop from Kamiyacho to Roppongi, for the Keyakizaka lights.",
+     "At eight, ride one stop from Kamiyacho to Roppongi, for the Keyakizaka lights."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "w7_14.jpg"
+    ],
+    [
+     "w7_10.jpg"
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "4",
+    "title": "Before 4 Dec: Roppongi Hills",
+    "small": "Shiba Park opens 4 Dec · this one is free"
+   },
+   "clauses": [
+    [
+     "Going before the fourth of December? Shiba Park isn't open yet, so swap it for Roppongi Hills' free market.",
+     "Going before the fourth of December? Shiba Park isn't open yet, so swap it for Roppongi Hills' free market."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fx_03.jpg"
+    ],
+    [
+     "w7_46.jpg"
+    ],
+    [
+     "fx_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment GLUHWEIN for our free guide to Tokyo's Christmas markets,",
+     "Comment GLUHWEIN for our free guide to Tokyo's Christmas markets,"
+    ],
+    [
+     "including all nine, with dates, entry and what to eat.",
+     "including all nine, with dates, entry and what to eat."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo: 2 Christmas markets and a street of lights in one evening 🎄✨\nShiba Park, Tokyo Tower, then Roppongi.\nSave this route.\n\n1️⃣ 4 pm · Shiba Park\n🎟️ The Tokyo Christmas Market, 4–25 Dec.\n☕ Book a timed ticket: the red mug comes with it.\n🍷 First Glühwein while it's still light.\n\n2️⃣ 5:30 pm · Tokyo Tower market\n🗼 Free, on the plaza in front of the tower.\n🥨 A pretzel or churros, the lit tower overhead.\n\n🍽️ Hungry? Azabudai Hills' free market\nhas 15 food stalls, by Kamiyacho.\n\n3️⃣ 8 pm · Keyakizaka, Roppongi\n🚇 One stop from Kamiyacho on the Hibiya Line.\n💡 The Snow & Blue lights stay on until 10 pm.\n\n💡 Before 4 Dec? Shiba Park isn't open yet.\nStart at Roppongi Hills' free market instead.\n\n💬 Comment GLUHWEIN for our free guide\nto Tokyo's Christmas markets, including\nall nine with dates, entry and what to eat.\n\n👫 Send this to your Tokyo travel buddy.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#tokyochristmasmarket #tokyotower #roppongi #christmasmarket #tokyochristmas #japanwinter #japantravel #japantrip\n\n📷 Photos: Flickr / Wikimedia Commons contributors, credits at japanbystation.com/tokyo-christmas-markets-2026"
+}

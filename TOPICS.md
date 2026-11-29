@@ -1,7 +1,7 @@
 # Topics (work top to bottom; NEVER repeat anything in DONE)
 
 ## CHRISTMAS FIRST (Ling, 26 Nov late: NO KFC or other international chains, and no plain everyday picks like ordinary karaage unless one is truly special — feature Japan-specific foods only. Ling, 26 Nov 20:45: "people search it right when they need it — write more Christmas: what to eat, and much more detailed Christmas market guides, official info, last year's if this year's isn't out, several versions") — take lines from HERE before WORK ORDER / NEW REGIONS (up to 3 per run) until this section is empty. Rules: PLAYBOOK 2 "CHRISTMAS DEPTH".
-- [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html )
+- [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html ) · reel ✓ (KBYG -2 "2 markets, 1 evening" route, queued 29 Nov)
 - [x] X10 · osaka-christmas-markets-2026 · TENSHIBA · page ✓ (updated 26 Nov)  (Osaka · SEASON · UPDATE site/guides/osaka-christmas-markets-2026.html )
 - [x] X11 · christmas-in-japan-what-to-eat · CAKE · page ✓ — FB fun post fb-cake-1 queued  (Japan · SEASON · NEW christmas-in-japan-what-to-eat (keyword CAKE): wh)
 - [x] X12 · japanese-christmas-chicken-2026 · JIDORI · page ✓ (27 Nov: Yamachan Teba Barrel, Nagoya Tokyu Hotel Nagoya Cochin, FamilyMart Awaodori, Takashimaya Suigo Akadori/Arita-dori, Hankyu Toriyoshi; 3 CC photos) — FB fun post fb-jidori-1 queued
