@@ -1,0 +1,58 @@
+{
+ "slug": "osaka-everyone-vs-instead",
+ "format": "split",
+ "hook_type": "conflict",
+ "keyword": "MARKET",
+ "music": "m_petals.mp3",
+ "clipdir": "air/",
+ "outdir": "out/",
+ "tag": "OSAKA",
+ "hold": 2.8,
+ "pairs": [
+  {
+   "top": {
+    "media": "x1_o02.jpg",
+    "place": "Kuromon Market"
+   },
+   "bottom": {
+    "media": "x1_o06.jpg",
+    "place": "Kizu Market",
+    "note": "a chefs' market, 300+ years old"
+   }
+  },
+  {
+   "top": {
+    "media": "x1_o07.jpg",
+    "place": "Dotonbori river cruise"
+   },
+   "bottom": {
+    "media": "x1_o08.jpg",
+    "place": "Free city ferry, Taisho",
+    "note": "free, about every 15 minutes"
+   }
+  },
+  {
+   "top": {
+    "media": "x1_o10.jpg",
+    "place": "Grand Front Osaka"
+   },
+   "bottom": {
+    "media": "x1_o13.jpg",
+    "place": "Shin-Umeda Shokudogai",
+    "note": "about 200 tiny shops under the tracks"
+   }
+  },
+  {
+   "top": {
+    "media": "x1_o16.jpg",
+    "place": "Dotonbori neon"
+   },
+   "bottom": {
+    "media": "x1_o17.jpg",
+    "place": "Hozenji Yokocho",
+    "note": "a quiet stone alley of old restaurants"
+   }
+  }
+ ],
+ "caption": "Everyone goes to Kuromon Market. Go here instead 👇\nFour Osaka swaps for your list.\n\n❌ Kuromon Market → ✅ Kizu Market\n🐟 A chefs' wholesale market, 300+ years old.\n🍣 One stop south of Namba, made for a seafood breakfast.\n\n❌ Dotonbori river cruise → ✅ a free city ferry\n⛴️ The Senbonmatsu ferry in Taisho.\n🚲 Free, about every 15 minutes, full of commuters.\n\n❌ Grand Front Osaka → ✅ Shin-Umeda Shokudogai\n🍢 About 200 tiny shops under the tracks.\n☕ Coffee and a katsu sando at YC, open since 1968.\n\n❌ Dotonbori neon → ✅ Hozenji Yokocho\n🏮 A quiet stone alley of old restaurants.\n🌙 Lovely after dark, a break from the crowds.\n\n👫 Send this to the person you're travelling with.\n\n💬 Comment MARKET for our free guide to Osaka's local markets,\nincluding Kizu's seafood breakfast and the Korean food lanes of Tsuruhashi.\n\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#osaka #osakatravel #osakafood #kizumarket #kuromonmarket #hozenjiyokocho #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/osaka-local-markets"
+}

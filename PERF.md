@@ -159,6 +159,7 @@ Next experiments
 | slug | posted | reach 24h | watch 24h | saves | shares | reach 48h | shares 48h | same-day normal Reels avg shares |
 |---|---|---|---|---|---|---|---|---|
 | tokyo-everyone-vs-instead (4 pairs, Comment TOKYO) | expected 29 Nov ~23:25 MYT | | | | | | | |
+| osaka-everyone-vs-instead (4 pairs, Kuromon → Kizu first, Comment MARKET) | expected 30 Nov ~10:45 MYT | | | | | | | |
 
 
 ## ROUTE TEST (route-card carousels, started 26 Nov; key metrics = saves + shares)

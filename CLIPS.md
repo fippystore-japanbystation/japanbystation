@@ -214,6 +214,7 @@ WIKIMEDIA COMMONS photos m9_*.jpg (downloaded in the container straight from upl
 - m9_53.jpg · (20130209)阪急うめだ本店 - panoramio.jpg · C.L. Kao (eddie5150) · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:(20130209)%E9%98%AA%E6%80%A5%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97_-_panoramio.jpg
 Notes: m9_02 551 Horai with shutters down (use m9_03) · m9_29 says "Tokyo" in the title but the description places it in OSAKA (Kitahama) — never in Tokyo Reels (not used) · m9_52 Hankyu Umeda concourse = SUMMER clothes, not for December (not used) · m9_47 supermarket chicken with half-price stickers (not used, confusing) · m9_42/m9_43 = live Nagoya Cochin birds · m9_31 cake counter is Fujisawa (Kanagawa).
 VIRAL REPOSTS: 29 Nov ~17:00 run found none — vidIQ has 0 credits, and reading Instagram's tag feed via page script was refused by the auto-mode safety check. Needs another discovery route (Ling).
+VIRAL REPOSTS: 29 Nov ~21:15 run skipped reposts (same discovery blocker; run spent on the SPLIT + a SEASON list Reel).
 
 ## food-near-namba-station picks photos (HP1, 29 Nov 2026) — Wikimedia Commons, used as 500px thumbs on /hungry and the page
 - ノボホショコロトソ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E3%82%8A%E3%81%8F%E3%82%8D%E3%83%BC%E3%81%8A%E3%81%98%E3%81%95%E3%82%93%E3%81%AE%E3%83%81%E3%83%BC%E3%82%BA%E3%82%B1%E3%83%BC%E3%82%AD(%E3%82%AB%E3%83%83%E3%83%88)1.jpg · pick: Rikuro Ojisan no Mise, Namba Honten (this shop)
@@ -247,3 +248,29 @@ VIRAL REPOSTS: 29 Nov ~17:00 run found none — vidIQ has 0 credits, and reading
 - ajari · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Sukiyaki_01.jpg · pick: Taishu Sukiyaki Hokuto, GEMS Namba (this dish)
 - Ocdp · CC0 · https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg · pick: Oretachi no Curry Ya (this dish)
 - page figures: 名物カレー（自由軒） by くろふね (CC BY-SA 4.0); Okonomiyaki CHIBO by MIKI Yoshihito (CC BY 2.0); Hozenji Yokocho at night by Choi2451 (CC BY-SA 3.0)
+
+## 29 Nov ~21:00 MYT Reels run (prefix x1_, Wikimedia Commons, 1600px thumbs)
+- x1_o02.jpg · Kuromon Market crowd (split pair 1 top) · Mr.ちゅらさん · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Osaka_Kuromon_Ichiba_Market_2017-12_(1).jpg
+- x1_o06.jpg · Kizu Wholesale Market gate (pair 1 bottom) · m-louis .® from Osaka, Japan · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Osaka_Kizu_Wholesale_Market_2018-01-07_(41186542061).jpg
+- x1_o07.jpg · Dotonbori river cruise boat at night (pair 2 top) · Tokumeigakarinoaoshima · CC0 · https://commons.wikimedia.org/wiki/File:Dotonbori_river_cruise.JPG
+- x1_o08.jpg · Senbonmatsu ferry pier, Taisho (pair 2 bottom) · ブルーノ・プラス · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Osaka_city_ferry_boat_Senbonmatsu_minamitsumori.jpg
+- x1_o10.jpg · Grand Front Osaka (pair 3 top) · Dudva · CC0 · https://commons.wikimedia.org/wiki/File:Grand_Front_Osaka_-_Shopping_complex_north_of_Osaka_Station.jpg
+- x1_o13.jpg · Shin-Umeda Shokudogai entrance (pair 3 bottom) · Mr.ちゅらさん · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Shin-Umeda_Food_Court_Street_2026-07_2.jpg
+- x1_o16.jpg · Dotonbori neon at night (pair 4 top) · Sakai Yayoi · CC0 · https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru_02.jpg
+- x1_o17.jpg · Hozenji Yokocho gate at night (pair 4 bottom) · Mr.ちゅらさん · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_2023-11.jpg
+- x1_k01.jpg · Tofukuji autumn leaves · lumoplank · CC0 · https://commons.wikimedia.org/wiki/File:Tofuku-ji,_Kyoto_-_Tofukuji6592.jpg
+- x1_k02.jpg · Tofukuji Tsutenkyo autumn · ＋－ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:TofukujiTsutenkyo_Koyou.jpg
+- x1_k04.jpg · Senbon Shakado (Daihoon-ji) hall with daikon-daki sign, 8 Dec · Original uploader was ＋－ at ja.wikipedia · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Daihouonji_Hondo.jpg
+- x1_k05.jpg · Daihoon-ji main hall, winter · Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Daih%C5%8Don-ji_Hondo_37.jpg
+- x1_k07.jpg · Shimai Kobo pottery stall, Toji 21 Dec 2013 · Degueulasse · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Shimai_Kobo_2013_5_3.jpg
+- x1_k08.jpg · Shimai Kobo crowd, Toji 21 Dec 2013 · Degueulasse · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Shimai_Kobo_2013_5_4.jpg
+- x1_k09.jpg · Shimai Kobo pottery · Degueulasse · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Shimai_Kobo_2013_5_2.jpg
+- x1_k10.jpg · Toji market taiyaki stall · ketou-daisuki from Kyoto, japansko · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:%E7%B5%82%E3%81%84%E5%BC%98%E6%B3%95%EF%BC%A0%E6%9D%B1%E5%AF%BA_(1720098853).jpg
+- x1_k12.jpg · Toji pagoda, Dec 2013 · Nesnad · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Toji-pagoda-park-dec2013-.jpg
+- x1_k13.jpg · Kitano Tenmangu Tenjin-san market 25 Dec 2023 · Hyppolyte de Saint-Rambert · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_(Kamigyo-ku_Kyoto)_Tenjin-san_hdsr_Flea_market_S5_02.jpg
+- x1_k15.jpg · Kitano Tenmangu market torii (cover) · Hyppolyte de Saint-Rambert · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_(Kamigyo-ku_Kyoto)_Tenjin-san_hdsr_Flea_market_S5_07.jpg
+- x1_k16.jpg · Kitano Tenmangu gate, market day 25 Dec 2023 · Hyppolyte de Saint-Rambert · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_(Kamigyo-ku_Kyoto)_Tenjin-san_hdsr_Flea_market_S5_11.jpg
+- x1_k17.jpg · Chion-in bell · MShades from Chion-in, Kyoto · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Chion-in_bell_1_by_MShades_in_Kyoto.jpg
+- x1_k18.jpg · Kitano Tenmangu crowd 25 Dec 2023 · Hyppolyte de Saint-Rambert · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_(Kamigyo-ku_Kyoto)_Tenjin-san_hdsr_Flea_market_S5_15.jpg
+- NOT used: x1_k03 (Tofukuji, no author on file page), k06, k11, k14 (dog), o01, o03, o04, o05, o09 (338 px), o11, o12, o14, o15 (= osaka-food-walks cover photo), o18, o19.
+- No Commons photo of Nakazakicho café streets (only station shots) — not usable for a Nakazakicho pair.

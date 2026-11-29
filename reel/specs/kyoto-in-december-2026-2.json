@@ -1,0 +1,232 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "kyoto-in-december-2026-2",
+ "keyword": "BELLS",
+ "music": "m_kyotoriver.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Kyoto",
+  "December",
+  "radish stew",
+  "last market",
+  "BELLS"
+ ],
+ "promise": "Kyoto in December has 4 dates worth planning around: the last autumn leaves at Tofukuji until 6 Dec, radish stew at Senbon Shakado on 7–8 Dec, Toji's last market of the year on 21 Dec and the Kitano Tenmangu market on 25 Dec.",
+ "hook_candidates": [
+  {
+   "hook": "Kyoto in December: 4 dates to plan around",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "A Kyoto temple serves radish stew in December",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Kyoto's biggest flea markets: 21 and 25 Dec",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most visitors miss Kyoto's December markets",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Kyoto in December 2026",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "NUMBER LIST (season dates; the list itself, a surprise in each point)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "KYOTO, JAPAN · DECEMBER",
+  "lines": [
+   "Kyoto in December:",
+   "4 dates to",
+   "plan around"
+  ]
+ },
+ "cover": {
+  "title": "Kyoto in December:|4 dates to plan around",
+  "category": "TEMPLES + MARKETS, KYOTO",
+  "color": "coral",
+  "clip": "cv_x1_k15.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "x1_k12.jpg"
+    ],
+    [
+     "x1_k08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto in December has four dates worth planning your trip around.",
+     "Kyoto in December has four dates worth planning your trip around."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "x1_k01.jpg"
+    ],
+    [
+     "x1_k02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: until the sixth, catch the last autumn leaves at Tofukuji, with far fewer people than in November.",
+     "One: until the sixth, catch the last autumn leaves at Tofukuji, with far fewer people than in November."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Last autumn leaves",
+    "small": "Tofukuji · until 6 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "x1_k04.jpg"
+    ],
+    [
+     "x1_k05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: on the seventh and eighth, Senbon Shakado temple serves bowls of radish stew, said to keep illness away.",
+     "Two: on the seventh and eighth, Senbon Shakado temple serves bowls of radish stew, said to keep illness away."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Temple radish stew",
+    "small": "Senbon Shakado · 7–8 Dec · ¥1,000"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "x1_k10.jpg"
+    ],
+    [
+     "x1_k09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: on the twenty-first, Toji holds its last market of the year, with antiques, pottery and New Year decorations.",
+     "Three: on the twenty-first, Toji holds its last market of the year, with antiques, pottery and New Year decorations."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Toji's last market",
+    "small": "21 Dec · antiques, pottery, New Year goods"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "x1_k16.jpg"
+    ],
+    [
+     "x1_k13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: on the twenty-fifth, Kitano Tenmangu shrine fills with stalls, and most are up by about nine.",
+     "Four: on the twenty-fifth, Kitano Tenmangu shrine fills with stalls, and most are up by about nine."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Kitano Tenmangu market",
+    "small": "25 Dec · stalls up by about 9 am"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "x1_k17.jpg"
+    ],
+    [
+     "x1_k18.jpg"
+    ],
+    [
+     "x1_k07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment BELLS for our free guide to Kyoto in December,",
+     "Comment BELLS for our free guide to Kyoto in December,"
+    ],
+    [
+     "including the temples where you can ring the New Year bell yourself.",
+     "including the temples where you can ring the New Year bell yourself."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto in December: 4 dates to plan around 🍂🔔\nDecember 2026. Save this for your Kyoto days.\n\n1️⃣ Until 6 Dec: the last autumn leaves\n🍁 Tofukuji's leaf-viewing opening.\n👣 Far fewer people than in late November.\n\n2️⃣ 7–8 Dec: temple radish stew\n🍲 Senbon Shakado serves daikon stew, ¥1,000.\n🙏 Said to keep illness away.\n\n3️⃣ 21 Dec: Toji's last market of the year\n🏺 Antiques, pottery, old kimono.\n🎍 Plus New Year decorations.\n🚃 Kintetsu Toji Station is one stop from Kyoto Station.\n\n4️⃣ 25 Dec: Kitano Tenmangu market\n🏮 Stalls from early morning.\n⏰ Most are up by about 9 am.\n\n💬 Comment BELLS for our free guide\nto Kyoto in December, including the temples\nwhere you can ring the New Year bell yourself.\n\n👫 Send this to whoever you're going to Kyoto with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#kyoto #kyotodecember #kyototravel #toji #kitanotenmangu #tofukuji #japanwinter #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/kyoto-in-december-2026"
+}
