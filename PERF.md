@@ -3,9 +3,10 @@ Snapshots: perf/<date>.json (from n8n read-only endpoint http://localhost:5678/w
 Rule: patterns need samples. Compare like with like (same format, similar posting slot, similar age ≥ 48 h). Call something a pattern only with ≥ 3 posts on each side; until then write "early signal".
 
 ## Goals (updated daily)
-- **26 Nov 20:17 MYT: FB Page followers 2 / 5,000 (yesterday 1, +1) · website 65 visits in 24 h / 1,000 (yesterday 87, −25%)** · IG 15 followers (yesterday 11, +4).
-- 25 Nov: FB 1 · web 87 · IG 11.
-- Checkpoint 31 Dec: FB 500 · web 300/day. Needed pace: FB ≈ +14/day (actual +1/day) → OFF pace. Web: OFF pace and probably smaller than it looks (see FB→web below).
+- **29 Nov 20:15 MYT: FB Page followers 2 / 5,000 (26 Nov: 2, ±0 in 3 days) · website 36 visits in 24 h / 1,000 (previous 24 h: 19 per Cloudflare's +89%; 26 Nov run: 65)** · IG 21 followers (26 Nov 15, +6 in 3 days).
+- No runs logged 27–28 Nov (no perf/2026-11-27/28.json): day-by-day comparison for those days is missing.
+- 26 Nov: FB 2 · web 65 · IG 15. 25 Nov: FB 1 · web 87 · IG 11.
+- Checkpoint 31 Dec: FB 500 · web 300/day. Needed pace: FB ≈ +15/day from today (actual ≈ 0/day) → OFF pace. Web ≈ 36/day, of which Malaysia 19 (likely our own checks) → ~17 outside visits/day → OFF pace.
 
 ## Status (26 Nov, 20:17 MYT snapshot perf/2026-11-26.json)
 - IG: 22 Reels, 15 followers. FB: 41 items (19 Reels, 22 text/photo posts), 2 followers.
@@ -14,6 +15,28 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - Website (Cloudflare, last 24 h, bots excluded): 65 visits, 69 page views. Referrers: direct 37, www.facebook.com 17, m.facebook.com 10, google 1. Top paths: / 16, kyoto-in-december-2026 8, osaka-christmas-markets-2026 6, tokyo-christmas-markets-2026 5, shinjuku-two-hours-before-dinner 4 (again = exactly the guides our newest FB posts link to). Countries: Malaysia 28, US 25, Ireland 6. Devices: Windows desktop 51 of 65.
 - ⚠ FB→web is still UNVERIFIED and now looks mostly non-human: 27 "facebook.com" visits in 24 h, while the FB API shows 0–3 views and 0 clicks on every link post. GA4 (28 days to 25 Nov): 124 sessions; Organic Social 56 sessions with ~1 s average engagement; Organic Search 5 sessions, 10 s. A 1-second "visit" is a link-preview/scan or a bounce, not a reader. Malaysia (28) is probably our own team checking pages. Honest reading: real human visits are a small fraction of 65.
 - Pinterest: no new data this run.
+
+## WEEKLY REVIEW (Sun 29 Nov, vs STRATEGY 7b checkpoints)
+- Off track on both: FB 2 followers (31 Dec needs 500), web ~36 visits/day incl. ~19 own (needs 300). IG is the only channel growing (11 → 21 in 5 days).
+- What worked this week: LIST Reels (5 things / N ways) and Christmas topics on IG (800–1,400 reach, 8–38 saves); Ling's own Midosuji clip (918 reach, 12 shares). What didn't: every FB text/photo post (≈ 0 views all week, all 3 styles), single-place scenic Reels (~100–150), the route carousel (4).
+- Lever 1 next week: FB REELS are the only thing that reaches people on FB (≈ 100–600 plays) — but 7 of 30 got stuck near 0, including both of Ling's real street clips this week (Osaka lights 4 plays vs 918 IG reach; Shinjuku tree 2). Hypothesis: background Christmas music in the street audio triggers FB's rights matching. Test: post Ling's clips to FB with original audio muted (voice/licensed music only) and check Meta Business Suite for a notice on the stuck Reels.
+- Lever 2 next week: turn IG/FB Reel viewers into Page followers: every Reel ends with "follow the Page for one Japan tip a day"; LIST + crowd-contrast hooks (strongest pattern on 4 competitor accounts). Honest note for Ling: organic FB growth from 2 followers is very slow; a small paid boost of our best Reel is the only fast lever we haven't tried (his money, his call — not part of the plan unless he says so).
+
+## Snapshot 29 Nov 20:15 MYT (perf/2026-11-29.json, stats webhook 12:15 UTC)
+New since the 15:00 review (age at snapshot):
+| Reel | type | IG reach | watch s | saves | shares | FB plays |
+|---|---|---|---|---|---|---|
+| Osaka's 4 km street of Christmas lights is FREE (Ling's Midosuji clip, 23 h) | SEASON + free, real clip | 918 | 5.3 | 11 | 12 | 4 (stuck) |
+| A giant flower Christmas tree in Shinjuku (Ling's clip, 32 h) | SEASON single place, real clip | 147 | 5.5 | 1 | 0 | 2 (stuck) |
+| Kansai Airport to Kyoto: 3 ways (PACE B, 6 h) | LIST "N ways" | 168 | 4.9 | 0 | 0 | 116 |
+| Tokyo: 2 Christmas markets + a street of lights in one evening (ROUTE, 4 h) | route/itinerary | 121 | 2.8 | 0 | 0 | 43 |
+| Tokyo to Kawaguchiko: bus costs less than half (PACE A, 2 h) | single answer | 176 | 4.9 | 2 | 0 | 37 |
+- PACE TEST so far: Kawaguchiko B 1,390 (48 h+) vs A 176 (2 h, too young). KIX B 168 at 6 h vs A 161 final → B not clearly ahead yet; judge at 48 h (1 Dec) and final 3 Dec.
+- FB text posts 27–29 Nov (9 incl. style-tagged fb-excursion-1 B link, fb-excursion-2 B no-link, fb-nabana-2): ALL 0–1 views, 0 reactions, 0 clicks. Style test on text posts gives no signal (P2 holds, now n = 31 text posts).
+- ⚠ A post with the text "Me" went out on the Page on 27 Nov 06:27 UTC (0 views). Not in fb-queue; looks accidental — Ling should check and delete it if so.
+- FB Reels stuck near 0 now 7 of 30 (Tokyo markets free/paid 15, Senso-ji v1 1, Sapporo suitcase 25, Tenma 6, Kyoto bell 45, Osaka lights 4, Shinjuku tree 2).
+- Website (Cloudflare, 24 h, bots excluded): 36 visits / 37 page views. Malaysia 19, US 5. Referrers: direct 23, facebook 8 (www 4 + m 4), google 3, wikimedia 1. Top paths: /hungry 6, / 5, tokyo-christmas-markets-2026 4, nabana-no-sato-illumination-2026 4, tokyo-night-walks 2 (again = guides our newest posts link to, while the FB API shows 0 link clicks → FB→web still unverified). GA4 not checked this run.
+- Follows by post type: no per-post follow data. IG +6 in 3 days while the LIST Christmas Reels and the Midosuji clip ran (the only Reels > 700 reach); FB +0. Website visits: tracked guide pages match the topics of the newest Reels/posts, but no click is attributable.
 
 ## 48 h REVIEW · HOOK GATE + PACE TEST (29 Nov 15:00 MYT; stats webhook snapshot 29 Nov 07:02 UTC; IG 20 followers, FB Page 2)
 Post-HOOK-GATE Reels ≥24 h old (reach · avg watch s · saves · shares):
@@ -77,6 +100,8 @@ DECISIONS (29 Nov, project lead):
 P1 (25 Nov, IG Reels, old 33–40 s format, n = 3 v 3, weakest possible pattern): Reels whose hook names a SPECIFIC traveller problem/situation (night owls, staying in Namba, Kuromon too crowded) got 323–1,286 reach, 9.5–11.6 s watch, 11–16 saves. The generic first-timer, the A-or-B and the arrival-train Reels got 159–260 reach, 6.0–7.5 s, 0–4 saves. Confounds: all 6 are Osaka and posted 22–23 Nov; the night-owls outlier inflates reach. Saves track watch time on all 22 Reels. (26 Nov: numbers final, unchanged.)
 P2 (26 Nov, FB, n = 22 text/photo posts v 15 unstuck Reels on the same Page, 23–26 Nov): on our Page, text/photo posts reach almost nobody (0–18 views; 9 new ones 0–3) while Reels get a ~200-view test. Holds for link AND no-link posts. This is a reach problem (2 followers), not a writing problem.
 
+P3 (29 Nov, IG Reels, v4 format, posted 26–27 Nov, n = 3 LIST v 6 single-answer/single-place, all 47–70 h old; Tokyo market is 47 h, just under the 48 h bar): LIST Reels (Kawaguchiko "2 ways" 1,390 · Tokyo market "5 things" 803 · Osaka market "5 things" 762) vs single-answer/place Reels of the same days (KIX "visitors pay less" 161 · Shibuya quiet 138 · Kyoto bell 128 · Sapporo light show 123 · Senso-ji 143 · Tokyo free view 100). Reach 5–10× higher, saves 8–38 vs 0–3, shares 9–11 vs 0–2. Confound: 2 of 3 LIST Reels are Christmas topics (but so is the Sapporo light show, 123). FB plays agree (548/253/180 vs 45–214).
+
 ## Early signals (not patterns yet)
 1. WINTER / CHRISTMAS / SAPPORO is our strongest topic now: the 5 winter Reels posted 24–26 Nov got 250–817 reach (median 379); the 9 non-winter Reels of the same days (≥ 20 h old) got 124–253 (median 144). Only 1 winter Reel is ≥ 48 h old, so this is still an early signal, but a strong one. Competitors agree (japan_walker_ Hokkaido 5.5×; Tokyo Cheapo dated illumination list).
 2. TIMELY hook (E1) first result: "Christmas markets in Tokyo: free or paid?" = 817 reach, 13 saves, 9 shares in 16 h — our best Reel at that age. n = 1.
@@ -87,7 +112,10 @@ P2 (26 Nov, FB, n = 22 text/photo posts v 15 unstuck Reels on the same Page, 23�
 
 ## Do more / Do less / Next experiments (read by the Reels and Facebook producers)
 LING DECISION (24 Nov evening, permanent): Reels go to FAST + STRONG HOOK v4 (PLAYBOOK 3): 20–30 s, 50–70 words, hook in the first second with the answer, a new shot every 1.5–2.5 s.
-Do more
+Do more (29 Nov update first)
+- LIST Reels ("N things to know", "N ways") + Christmas: our only repeatable 700–1,400 reach format (see 48 h review).
+- CROWD-CONTRAST hooks ("away from the crowds", "expectation vs reality", "no 5 a.m. alarm", "no transfers"): today seen winning on 4 accounts (JapanTravel FB 28K + 1.2K; @tabimawari Kifune ~25×; @japan.explores crowd-reality repost ~5×). Combine with LIST: "Kyoto without the crowds: 3 places".
+- Ling's real clips: yes on IG (918), but mute street audio for FB (stuck 4 and 2 plays).
 - Problem-first hooks: name one specific annoyance or constraint (crowds, late nights, luggage, queues, closing times), then the fix (P1).
 - Winter / Christmas / Hokkaido Reels through December, with dates and "free or paid?"-style answers in the hook (signals 1–2). Sapporo, Otaru, illuminations, Christmas markets first.
 - "Crowd problem → quieter alternative" angle on Reels AND FB: now confirmed on 2 platforms at JapanTravel (FB 22.1K reactions; IG Reel 284K ≈ 16× usual).
@@ -99,6 +127,8 @@ Do less
 - FB: more text/photo posts will not grow the Page by themselves while it has 2 followers (P2). Keep the 70/30 queue running for the style test, but the growth lever on FB right now is Reels.
 - Selling / sponsored / "comment KEYWORD" / AI-sounding "Unlock the best…" openers: lowest on every account checked (5 accounts now).
 Next experiments
+- E9 (FB Reels, NEW 29 Nov): post Ling's next real clip to FB with original audio muted (voice/licensed track only); compare FB plays with the stuck Osaka lights (4) / Shinjuku tree (2) and with the usual ~200. Judge 2 Dec.
+- E10 (Reels, NEW 29 Nov): LIST × CROWD-CONTRAST: "<City> without the crowds: 3 places / 3 times". Compare reach/saves with the "5 things to know" Reels (754–1,390). Judge 48 h after posting.
 - E7 (FB, NEW, start 27 Nov): make FB style variants visible. Since text posts get ~0 views, put the A/B/C text styles into the CAPTIONS of FB Reels (which get ~200 views each) and also judge them on reactions-per-view. Keep the text-post variants running too, but don't expect a verdict from 0–3-view posts.
 - E8 (Reels, NEW): one "free + hands-on" Reel near Osaka (Katsuo-ji daruma / Minoh) with "free" and the activity in the first second. Compare reach/saves with the Minoh scenic Reel (216).
 - E1 (Reels, running, 1 result = 817): 2 more timely "this December / is back / free or paid" Reels this week (Osaka Christmas markets, Kyoto New Year bells) to see if it repeats.

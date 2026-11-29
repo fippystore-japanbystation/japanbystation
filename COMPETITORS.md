@@ -7,9 +7,9 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 ## Accounts to watch (rotation: 3–4 a day, whole list about every 3 days)
 | # | Account | Size | Type | Last studied |
 |---|---|---|---|---|
-| 1 | @japan.explores | 2.5M | big aggregator (reposts creators, hotel links) | 24 Nov |
-| 2 | @tokyocheapo | 299K | Tokyo news/tips publisher | 24 Nov |
-| 3 | @tabimawari | 34K | small creator / trip planner (Osaka/Kansai often) | 24 Nov |
+| 1 | @japan.explores | 2.5M | big aggregator (reposts creators, hotel links) | 29 Nov |
+| 2 | @tokyocheapo | 299K | Tokyo news/tips publisher | 29 Nov |
+| 3 | @tabimawari | 34K | small creator / trip planner (Osaka/Kansai often) | 29 Nov |
 | 4 | @japan_walker_ | 2.1M | big visual account | 25 Nov |
 | 5 | @paolofromtokyo | 167K | creator, Tokyo (posts rarely now) | 25 Nov |
 | 6 | @abroadinjapan | 456K | creator | 25 Nov |
@@ -18,7 +18,7 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 | 9 | @japantravelcom | 393K | publisher + creator collabs | 26 Nov |
 | 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 26 Nov |
 | 11–12 | (find 2 more small fast-growing English accounts next run; @osakafinder checked 26 Nov = private, 0 posts → dropped) | | | |
-Next rotation (27 Nov): #1 @japan.explores, #2 @tokyocheapo, #3 @tabimawari, + one new small account (28 Nov: #4–#7).
+Next rotation (30 Nov): #4 @japan_walker_, #5 @paolofromtokyo, #6 @abroadinjapan, #7 @visitjapanjp (1 Dec: #8–#10 + find 2 new small accounts). No runs on 27–28 Nov.
 Handles marked "verify" come from web lists and haven't been opened yet; replace any that turn out non-English or inactive.
 
 ## Log
@@ -35,10 +35,14 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - 26 Nov · @japantravelcom (393K) · recent median ~18K · Df4sb74z__a 292K (~16×, collab with @mainichilatte) = "one of the best FREE souvenirs in Osaka": a free stamp rally at Katsuo-ji that builds a daruma picture · DfmFigOhQe1 284K (~16×) = "while some parts of Japan deal with overtourism…" → a craft town near Fukuoka where your visit helps (same story as their 22.1K-reaction FB post) · Dfzp4opRquX 132K (~7×) = character café in Arashiyama, "mandatory stop" · lowest: DfTnSRNySbJ 2.9K = niche shrine fortune gimmick; DfYodS1IrOa 4.2K = mood-only autumn caption; DgMl6EDh-ZX 6.5K = "more details below ↓" + Kobe autumn garden · test: FREE + hands-on activity near Osaka (PERF E8); overtourism → quieter place.
 - 26 Nov · @mainichilatte (28.8K, small creator) · recent median ~64K · Df4sb74z__a 292K (~4.5×) = the Katsuo-ji free stamp rally (above) · DdqYlK5NLQz 217K (~3.4×) = numbered list series ("Tokyo specialty coffee, part 10") · DdhShA6NKzH 194K (~3×) = dated seasonal event (park Halloween dates) · lowest: Dd0reoltoty 4.5K = "Comment APP and I'll DM you" + app promo; DgCp645TmnO 5.8K = Klook-booked "10 things in a week" (young post, 4 days); DgMnHEnz5-E 3.5K (1 day, young) · learning: a numbered SERIES and dated seasonal events win; lead magnets and booking plugs lose (now 5 accounts).
 
+- 29 Nov · @tokyocheapo (299K) · median ~72K · new: Dfv9me8Bdur 160K (~2.2×) = "biggest mascot meetup is back" + 📅/📍/💴 blocks (dates, where + walk from station, free) · DgIAG_PzoX3 43K at 5 days (~0.6×) = first-person "go while you can, only a month" · pattern holds: "is back" + dated facts win; "go while you can" doesn't (same on FB).
+- 29 Nov · @japan.explores (2.5M) · recent median ~35K · DgJvXffRv82 198K (~5.5×) = reposted creator: "expectation vs reality: everywhere is overcrowded, will you wait in line for the shot?" · DgI_an2zXO9 138K (~4×) = food origin story (the shop that invented salt bread) · DgIyllfDvq1 580K = the elite omakase humour clip (same as @tokyo.explores) · lowest: DgMLBBEN337 2.8K = day vlog with a long tag list; DgGwnUbxLNU 1.3K · test: crowd "expectation vs reality" angle; "the place that invented X" food Reel.
+- 29 Nov · @tabimawari (34K) · recent median ~5K · DgDDn7Ood_U 136K (~25×) = "somewhere in Kyoto away from the busiest spots" → a mountain village (Kifune), place + why in the caption · lowest: DgKMAL-IJ8j 3.1K = "Comment JAPAN GUIDE" lead magnet; DgPYkV-I9VK 4.0K = "send this to the person…" mood clip · learning: crowd-escape angle wins again; lead magnet lowest again (now 6 accounts).
+
 ## Patterns seen (need ≥ 2 accounts before calling it a pattern)
 - Timely/seasonal "is back / this week / dates inside" beats evergreen (Tokyo Cheapo 2/2 top Reels + FB; mainichilatte dated event 3×; our own Christmas-markets Reel 817). PATTERN (26 Nov).
-- Selling / sponsored / lead-magnet Reels = lowest views on 5 accounts (tabimawari, abroadinjapan, japan_walker_, tokyo.explores, mainichilatte). PATTERN (25–26 Nov).
-- Overtourism / crowd contrast → a quieter place: JapanTravel IG Reel 284K (~16×) AND its FB post 22.1K reactions; Japan Cheapo FB page-high. 2 accounts, 2 platforms. PATTERN (26 Nov).
+- Selling / sponsored / lead-magnet Reels = lowest views on 6 accounts (29 Nov: + @japan.explores tag-list vlog; @tabimawari lead magnet again) (tabimawari, abroadinjapan, japan_walker_, tokyo.explores, mainichilatte). PATTERN (25–26 Nov).
+- Overtourism / crowd contrast → a quieter place: JapanTravel IG Reel 284K (~16×) AND its FB post (now 28K reactions, 1.2K shares); Japan Cheapo FB page-high; 29 Nov: @tabimawari Kifune 136K (~25×), @japan.explores crowd-reality 198K (~5.5×), JapanTravel FB "hate long travel days" 1.2K. 4 accounts, 2 platforms. STRONGEST PATTERN (29 Nov).
 - FREE + hands-on activity (Katsuo-ji free daruma stamp rally) = 4.5–16× on 2 accounts (the same Reel, collab). Early.
 - Food-craft performance + "share this with <person>" CTA wins on the big aggregators (tokyo.explores 2 of top 2; japan.explores 24 Nov). 2 accounts, same network.
 - Winter/snow scenery wins in late November (japan_walker_ Hokkaido 5.5×; our own Sapporo Reels lead). 1 competitor + our early signal.

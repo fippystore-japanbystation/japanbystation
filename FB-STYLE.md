@@ -59,6 +59,18 @@ Progress: 34 usable samples from 11 pages (24–25 Nov; JapanTravel and 2 small 
 - 26 Nov · GaijinPot · open social question "how is work culture really changing?" (carousel) · 7 / 1 / 6 · page high (still tiny)
 - 26 Nov · Japan Travel Tips creator page (1.2K) · AI-summary style captions ("Unlock the best…", "Maximize your…"), Disney tips, ×15 posts · 0–2 each · dead
 Progress (26 Nov): 46 usable samples from 14 pages (3 new pages today: Japan Wonder Travel, GaijinPot, a small Japan Travel Tips creator). Target reached.
+- 29 Nov · Tokyo Cheapo (141K, usual ~15–60) · "Goodbye, year — let's go out with a bang": dated December events list (photo) · 39 / 23 (2nd number shares or comments) · usual reactions, high second count → dated list again
+- 29 Nov · Tokyo Cheapo · witty news hook about a discount chain "hiring" an AI character · 8 / 3 / 1 · below usual (readers mocked it in comments)
+- 29 Nov · Tokyo Cheapo · "New video!" + YouTube link card (skip a busy district, why locals prefer a quieter one) · 4 / 1 · well below usual — the contrast idea loses when it is only a link card
+- 29 Nov · Tokyo Cheapo · first-person "100% recommend, go while you can, only a month" (check-in post) · 32 / 3 · usual
+- 29 Nov · JapanTravel (212K, usual ~15–85) · "if you hate long travel days": one direct bullet train, no transfers, under 3 h, to a quieter city · 1.2K / 13 / 52 · ~15–20× (about 1 week old)
+- 29 Nov · JapanTravel · "what does a perfect 24 hours in Tokyo look like?" (question + itinerary) · 2K / 19 / 54 · ~25× (2 weeks old)
+- 29 Nov · JapanTravel · "would you sleep in this former prison?" as a 52 s VIDEO · 217 / 23 / 28 · ~4×; the PHOTO version of the same story on 25 Nov had 30 → video > photo for the same hook [E]
+- 29 Nov · JapanTravel · "autumn colours are taking over Japan!" (generic mood, photos) · 28 / 1 / 2 · usual
+- 29 Nov · JapanTravel · "visiting X? there's another museum a short walk away" (video) · 16 / 1 / 1 · below usual (re-check of 25 Nov sample)
+- 29 Nov · Inside Kyoto (10K) · newsletter link post ("in this month's newsletter: …") · 0 · dead; page mostly dormant
+Re-checks (posts keep growing for 1–2 weeks): JapanTravel overtourism post 19.6K → 28K / 200 / 1.2K shares; "one stop early" first-person 17 → 83 (now ≈ usual-high); "no need to fly to Europe" 85 → 358 / 19 shares; Hachinohe "no 5 a.m. alarm" 345 → 347.
+Progress (29 Nov): 56 usable samples from 15 pages (24–29 Nov). No new pages could be opened today (2 guessed page URLs led to unrelated pages); no runs on 27–28 Nov.
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.
 
@@ -67,6 +79,20 @@ Watch-out: engagement on ALL these pages is tiny compared with their follower co
 10. A dated seasonal LIST ("this December: these spots, these dates") gets extreme SHARES (Tokyo Cheapo 493 shares; 14 shares on 24 Nov). 2 pages.
 11. First-person mini-story openers ("we got off one stop early…", "the news came in, I dropped everything") beat neutral announcements on the same page (Tokyo Cheapo 198 vs 5–17). 2 pages.
 12. Vague teasers ("this is going to be popular"), "go while you can", personal musings and service selling stay at or below usual. 3+ pages → confirms rule 7.
+
+## Profile v1 — PROVEN STATUS (29 Nov, deadline) — the DEFAULT for every FB post from 30 Nov
+Basis: 56 competitor samples / 15 pages (24–29 Nov) + our own 31 text/photo posts and 30 Reels. Honest summary: our OWN page could not prove or disprove any text style — every text/photo post in all 3 styles (A/B/C, link or not) got 0–6 views because the Page has 2 followers. So "proven" below = repeated on ≥ 2 competitor pages over ≥ 2 days AND not contradicted by our Reels. Nothing is proven on our own page yet.
+PROVEN (use always):
+1. One strong visual + one idea. A short video beats a photo for the same hook (JapanTravel prison 217 video vs 30 photo); bare links / link cards lose everywhere (Tokyo Cheapo YouTube card 4–5, Inside Kyoto newsletter 0). → On FB, prefer Reel/video posts; text posts carry a photo.
+2. Hook types, in this priority:
+   A. CONTRAST against a pain (crowds, early alarms, long travel days, transfers) → a quieter/easier place or way. Strongest result on any page (JapanTravel 28K, 1.2K, 347; Japan Cheapo page-high) and the same idea wins on IG today on 3 accounts. DEFAULT style.
+   B. TIMELY / DATED LIST ("is back", "this December", dates + where + price in the first lines). Most-shared format (Tokyo Cheapo 2.7K/493 shares, 202/111, Dec list 39/23).
+   C. A pointed question answered at once / one surprising fact ("would you sleep in…?", "what does a perfect 24 h look like?"). Works with video (217, 2K), weak as photo only.
+3. Payoff inside the post (where / when / how much / how long). Teasers and "more in the link" lose.
+4. Never: generic openers, hype, "comment KEYWORD", selling, bare URLs, mood-only captions (0–28 on 8 pages).
+5. Judge FB posts at 7 days, not 24 h: competitor posts kept growing for 1–2 weeks (17 → 83, 85 → 358, 19.6K → 28K).
+STILL UNPROVEN (keep testing, don't treat as rules): length 40–120 words (rule 4), the ending question (rule 5), link placement (rule 6), first-person openers (rule 8: 198 vs 17→83 — mixed), hashtags ≤ 3 (rule 9), emoji count.
+DECISION: Facebook writer uses style A by default, B for December dated items, C for video-led posts; ~70% no-link. Re-run the own-page A/B/C comparison only when the Page has ≥ 200 followers (text posts start reaching people). Until then FB effort goes into Reels (PERF E9, E10).
 
 ## Profile v1 (26 Nov; 46 samples / 14 pages + our own 22 posts) — the Facebook writer uses THIS from 27 Nov
 Evidence level per rule: [P] = seen on ≥ 2 pages, clearly above page usual · [E] = early, 1 page or weak · [OWN] = our page (so far only tells us about reach).
@@ -90,6 +116,7 @@ Variants for the 27–29 Nov own-page test (tag "style" in each fbposts JSON):
 OWN-PAGE CAVEAT [OWN, 26 Nov]: our 22 text/photo posts got 0–18 views each (place cards 0–3, link posts 0–2) because the Page has 2 followers. A variant test on text posts will show ~0 for every style. So: also use A/B/C as the caption style of FB Reels (≈ 200 views each) and compare reactions per 100 views (PERF E7). On 29 Nov "proven" will mean: backed by competitor evidence [P] + not contradicted by our Reel-caption results.
 
 ## Our own page (context for the 27–29 Nov variant test)
+- 29 Nov: 9 posts 27–29 Nov (incl. style-tagged fb-excursion-1 B link, fb-excursion-2 B no-link) = 0–1 views each, 0 reactions, 0 clicks. Reel captions (E7) show 0–3 reactions per ~100–550 plays for every caption → no measurable style effect. Own-page test: no verdict possible at 2 followers.
 - 26 Nov: 22 text/photo posts, still 0 reactions, 0 clicks. The first 5 no-link PLACE CARDS (25–26 Nov) got 0–3 views, the same as the 4 link posts of the same days (0–2). Style can't show an effect at this reach → PERF E7 (test styles in FB Reel captions).
 - 25 Nov: now 14 practical link posts, all 0 reactions, 0 clicks, 0–18 views; still 1 follower. Reels on the Page: ~200 views each. The own-page variant test will only say something if the posts reach people: start the no-link types (place card, crowd → alternative) before 27 Nov (PERF.md E5).
 - 24 Nov: 7 text posts got 0–18 views, 0 reactions, 0 clicks (Page has 1 follower; text posts barely reach non-followers). Reels on the same Page got 50–230 views. → Own-page results for text styles will be thin; the "proven" profile on 29 Nov will rest mostly on competitor evidence unless reach improves (PERF.md E3).
