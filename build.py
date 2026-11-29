@@ -15,8 +15,7 @@ def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     links=a("home","index.html","Home")+"".join(a("city-"+sl,sl+".html",c) for c,sl,n in NAV_CITIES)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("about","about.html","About")
-    links+='<a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="background:#FFD23F;color:#221D19;border:2px solid #221D19;border-radius:999px;padding:3px 12px;font-weight:800;text-decoration:none;white-space:nowrap">🍜 Hungry?</a>'
-    return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><span class="links">'+links+'</span></nav>'
+    return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="background:#FFD23F;color:#221D19;border:2px solid #221D19;border-radius:999px;padding:3px 10px;margin:0 8px 0 auto;flex:0 0 auto;font-weight:800;text-decoration:none;white-space:nowrap">🍜 Hungry?</a><span class="links">'+links+'</span></nav>'
 FOOT='''<footer>
   <div class="wrap">
     <p><b>Japan by Station</b> · Checked Japan travel answers, quick to read.</p>
@@ -489,7 +488,7 @@ if len(_HST)>=3:
     _hcss='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
 <style>
 .hg{background:#EEE7DA;color:#221D19;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:800;padding:0 0 40px}
-.hg .band{height:14px;background:repeating-linear-gradient(90deg,#F0806A 0 25%,#3FB8AF 25% 50%,#FFD23F 50% 75%,#B9A4E8 75% 100%)}
+.hg .hg-band{height:14px;border-radius:0;background:repeating-linear-gradient(90deg,#F0806A 0 25%,#3FB8AF 25% 50%,#FFD23F 50% 75%,#B9A4E8 75% 100%)}
 .hg .in{max-width:620px;margin:0 auto;padding:22px 16px}
 .hg h1{font-family:"Dela Gothic One",system-ui,sans-serif;font-weight:400;font-size:clamp(30px,8vw,46px);line-height:1.15;margin:8px 0 6px}
 .hg h1 span{background:linear-gradient(transparent 55%,#FFD23F 55% 92%,transparent 92%);padding:0 4px}
@@ -512,7 +511,7 @@ if len(_HST)>=3:
 .hg .tog{display:flex;align-items:center;gap:8px;margin:10px 0;font-weight:800}
 .hg .num{display:inline-block;background:#F0806A;color:#fff;border:2px solid #221D19;border-radius:50%;width:30px;height:30px;text-align:center;line-height:26px;margin-right:6px;font-size:16px}
 </style>'''
-    _hbody=_hcss+'''<main class="hg"><div class="band"></div><div class="in">
+    _hbody=_hcss+'''<main class="hg"><div class="hg-band"></div><div class="in">
 <p class="muted">Japan by Station · food tool</p>
 <h1><span>Hungry</span> at the station?</h1>
 <p class="sub">Tell us where you are, pick a meal, and get 3 places worth the walk. Every pick was rated 4★+ on Google Maps when we checked it.</p>
