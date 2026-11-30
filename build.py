@@ -322,6 +322,51 @@ _tok=sum(1 for g in ALLG if g["city"]=="Tokyo")
 _tc=(f'<a class="city2 live" href="guides.html#tokyo"><img src="{purl("tokyo",800)}" alt="Shibuya Crossing at twilight" loading="lazy"><span><b>Tokyo</b><small>{_cnt("Tokyo")}</small></span></a>' if _tok else
      f'<div class="city2"><img src="{purl("tokyo",800)}" alt="Shibuya Crossing at twilight" loading="lazy"><span><b>Tokyo</b><small>Writing now</small></span></div>')
 
+# HOME REDESIGN (Ling, 30 Nov 19:37: "the main website shouldn't be a wall of text; give it a spot that pops out")
+def _himg(g,w=1000):
+    h=str(g.get("hero",""))
+    return h if h.startswith("http") else f'https://images.pexels.com/photos/{h}/pexels-photo-{h}.jpeg?auto=compress&cs=tinysrgb&w={w}'
+SPOTLIGHT=[("tokyo-christmas-markets-2026","This December"),("osaka-christmas-markets-2026","This December"),("christmas-in-japan-what-to-eat","Christmas food"),("nabana-no-sato-illumination-2026","Winter lights")]
+_sp=[(GMETA[s+".html"],b) for s,b in SPOTLIGHT if (s+".html") in GMETA]
+_spot=""
+if _sp:
+    _slides="".join(f'<a class="sl" href="{g["slug"]}" style="background-image:linear-gradient(180deg,rgba(20,14,30,0) 30%,rgba(20,14,30,.88) 100%),url(\'{_himg(g,1100)}\')"><span class="sl-b">{html.escape(b)}</span><b class="sl-t">{html.escape(g["title"])}</b><span class="sl-p">{html.escape(g.get("card",""))}</span><span class="sl-go">Read in 2 min →</span></a>' for g,b in _sp)
+    _dots="".join(f'<i data-i="{i}"></i>' for i in range(len(_sp)))
+    _spot=f'''<section class="wrap sec spot" aria-label="This month in Japan"><div class="sec-h"><span class="tape t-sun">🔥 Right now</span><h2>This month in Japan</h2></div><div class="slides" id="slides">{_slides}</div><div class="dots" id="dots">{_dots}</div></section>
+<section class="wrap sec tools" aria-label="Quick tools"><a class="tool t1" href="hungry.html"><span class="tool-i">🍜</span><b>Hungry at the station?</b><small>3 food picks near you, right now</small><span class="tool-go">Show me →</span></a><a class="tool t2" href="stations.html"><span class="tool-i">🚉</span><b>Station cheat sheets</b><small>Which exit, food and lockers</small><span class="tool-go">Open →</span></a></section>'''
+_hcss='''<style>
+.spot .slides{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 2px 8px}
+.spot .slides::-webkit-scrollbar{display:none}
+.spot .sl{flex:0 0 88%;max-width:560px;min-height:420px;scroll-snap-align:start;border-radius:22px;background-size:cover;background-position:center;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;box-shadow:0 10px 30px rgba(40,25,60,.18);position:relative}
+.spot .sl-b{position:absolute;top:16px;left:16px;background:#FFD23F;color:#221D19;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;border:2px solid #221D19}
+.spot .sl-t{font-size:25px;line-height:1.2;margin-bottom:8px;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.spot .sl-p{font-size:15px;opacity:.92;line-height:1.45;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.spot .sl-go{align-self:flex-start;background:#fff;color:#221D19;font-weight:800;padding:10px 16px;border-radius:999px;font-size:15px}
+.spot .dots{display:flex;gap:8px;justify-content:center;margin-top:6px}.spot .dots i{width:8px;height:8px;border-radius:50%;background:#d9cfe6;display:block}.spot .dots i.on{background:#F0806A;width:22px;border-radius:6px}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tool{border:2px solid #221D19;border-radius:18px 14px 20px 13px/14px 19px 13px 18px;padding:16px 14px;text-decoration:none;color:#221D19;display:flex;flex-direction:column;gap:4px;box-shadow:4px 4px 0 #221D19}
+.tool.t1{background:#FFD23F}.tool.t2{background:#BFEAE6}
+.tool-i{font-size:30px}.tool b{font-size:17px;line-height:1.2}.tool small{font-size:13px;opacity:.8}.tool-go{margin-top:6px;font-weight:800;font-size:14px}
+.home-rail .posts{display:flex!important;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 10px;grid-template-columns:none!important}
+.home-rail .posts::-webkit-scrollbar{display:none}
+.home-rail .post{flex:0 0 74%;max-width:340px;scroll-snap-align:start}
+.home-rail .post p{display:none}
+.home-rail .post h3{font-size:17px}
+.home-rail .sec-h .swipe{font-size:13px;font-weight:700;opacity:.6;margin-left:auto}
+.situations{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;grid-template-columns:none!important}
+.situations::-webkit-scrollbar{display:none}
+.situations .sit{flex:0 0 78%;max-width:360px;scroll-snap-align:start}
+.team-card p.short{font-size:15px}
+@media(min-width:900px){.spot .sl{flex-basis:48%}.home-rail .post{flex-basis:31%}.situations .sit{flex-basis:32%}}
+</style>
+<script>(function(){var s=document.getElementById("slides"),d=document.getElementById("dots");if(!s||!d)return;var n=s.children.length,i=0,t;function mark(){var w=s.children[0].getBoundingClientRect().width+12;i=Math.round(s.scrollLeft/w);[].forEach.call(d.children,function(x,k){x.classList.toggle("on",k===i)})}s.addEventListener("scroll",function(){clearTimeout(t);t=setTimeout(mark,80)});mark();
+var auto=setInterval(function(){if(document.hidden)return;var w=s.children[0].getBoundingClientRect().width+12;i=(i+1)%n;s.scrollTo({left:i*w,behavior:"smooth"})},5000);["touchstart","mousedown","wheel"].forEach(function(e){s.addEventListener(e,function(){clearInterval(auto)},{passive:true})})})();</script>'''
+_latest10=[g for g in ALLG if g["slug"] not in _used][:10]
+_body=re.sub(r'(<div class="posts">).*?(</div>\s*</section>)', lambda m: m.group(1)+''.join(_card(g) for g in _latest10)+m.group(2), _body, count=1, flags=re.S)
+_body=_body.replace('<section class="wrap sec" aria-labelledby="h-posts">','<section class="wrap sec home-rail" aria-labelledby="h-posts">',1)
+_body=_body.replace('<h2 id="h-posts">Latest guides</h2></div>','<h2 id="h-posts">Latest guides</h2><span class="swipe">Swipe →</span></div>',1)
+_body=re.sub(r'<p>Every guide starts with the quick answer.*?</p>\s*<p>Some links.*?</p>','<p class="short">Quick answer first, every time and price checked with the train company, shop or tourism bureau, and the check date on the page. Some links earn us a small commission; it never changes what we tell you.</p>',_body,count=1,flags=re.S)
+_body=_body.replace('<main>','<main>'+_spot,1)+_hcss
 pages["index.html"]=(_h[0],_h[1],_body)
 # all-guides index grouped by city
 _cities=[]
