@@ -1,0 +1,243 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-in-december-2026-3",
+ "keyword": "ODORI",
+ "music": "m_kyotoriver.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "midnight",
+  "cashless",
+  "70,000",
+  "Christmas Day",
+  "March"
+ ],
+ "pronounce": [
+  "Minami",
+  "Ichijo"
+ ],
+ "promise": "Before an evening at Sapporo's December lights, know 4 things: Odori's lights come on at about 4:30 pm and stay on until midnight on 23–25 Dec, every Christmas-market stall is cashless, Minami 1-jo wraps 46 ginkgo trees in about 70,000 lights, and the market and Odori lights end on 25 Dec while the station-side streets stay lit into February and March.",
+ "hook_candidates": [
+  {
+   "hook": "Sapporo in December: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Sapporo's Christmas lights stay on until midnight",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Sapporo's Christmas market is fully cashless",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Missed Christmas in Sapporo? The lights stay on until March",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "70,000 lights on one Sapporo street",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (list; most surprising first: on until midnight 23–25 Dec)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "SAPPORO, JAPAN · DECEMBER",
+  "lines": [
+   "Sapporo in December:",
+   "4 things to know"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo in December:|4 things to know",
+  "category": "ODORI PARK, SAPPORO",
+  "color": "sky",
+  "clip": "cv_sd_05.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sd_05.jpg"
+    ],
+    [
+     "sd_st05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo in December: four things to know before you go.",
+     "Sapporo in December: four things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sd_28.jpg"
+    ],
+    [
+     "sd_12.jpg"
+    ],
+    [
+     "sd_st15.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the lights in Odori Park come on at about half past four, and from the twenty-third to the twenty-fifth they stay on until midnight.",
+     "One: the lights in Odori Park come on at about half past four, and from the twenty-third to the twenty-fifth they stay on until midnight."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Lights on at 4:30 pm",
+    "small": "until midnight on 23–25 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sd_m1.jpg"
+    ],
+    [
+     "sd_m1b.jpg"
+    ],
+    [
+     "sd_m2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: every stall at the Munich Christmas Market is cashless, and one sells nothing but hot mulled wine.",
+     "Two: every stall at the Munich Christmas Market is cashless, and one sells nothing but hot mulled wine."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Cashless market",
+    "small": "cards, e-money and QR at every stall"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sd_st06.jpg"
+    ],
+    [
+     "sd_st06c.jpg"
+    ],
+    [
+     "sd_st06b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: walk down Minami Ichijo, where forty-six ginkgo trees carry about seventy thousand lights.",
+     "Three: walk down Minami Ichijo, where forty-six ginkgo trees carry about seventy thousand lights."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Minami 1-jo trees",
+    "small": "about 70,000 lights on 46 ginkgos"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sd_st19.jpg"
+    ],
+    [
+     "sd_st12.jpg"
+    ],
+    [
+     "sd_st17.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the market and the Odori lights end on Christmas Day, but the streets by the station stay lit into February and March.",
+     "Four: the market and the Odori lights end on Christmas Day, but the streets by the station stay lit into February and March."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Odori ends 25 Dec",
+    "small": "station streets lit into Feb–Mar"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sd_02.jpg"
+    ],
+    [
+     "sd_st08.jpg"
+    ],
+    [
+     "sd_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ODORI for our free guide to Sapporo in December, including a one-evening light walk with dinner at the market.",
+     "Comment ODORI for our free guide to Sapporo in December, including a one-evening light walk with dinner at the market."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo in December: 4 things to know ❄️\nSnow, lights and a Christmas market, 2026.\nSave this before you go.\n\n1️⃣ Lights on at about 4:30 pm\n✨ Odori Park's White Illumination.\n🌙 On 23–25 Dec, on until midnight.\n\n2️⃣ The Christmas market is cashless\n💳 Cards, e-money and QR at every stall.\n🍷 One stall sells only hot mulled wine.\n\n3️⃣ Walk down Minami 1-jo\n🌳 46 ginkgo trees.\n💡 About 70,000 lights in roughly 300 m.\n\n4️⃣ Odori ends on 25 Dec\n🎄 The market packs up on Christmas Day.\n🚉 Station-side streets stay lit into Feb and March.\n\n💬 Comment ODORI for our free guide\nto Sapporo in December, including a\none-evening light walk with dinner at the market.\n\n👫 Send this to whoever you're going to Hokkaido with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#sapporo #sapporowhiteillumination #odoripark #hokkaido #japanchristmas #christmasmarket #japanwinter #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/sapporo-in-december-2026"
+}
