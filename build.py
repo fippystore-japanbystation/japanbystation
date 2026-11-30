@@ -509,7 +509,7 @@ if len(_HST)>=3:
 .hg .pick .ja{font-weight:500;color:#6b625a;font-size:14px}
 .hg .muted{font-weight:500;color:#6b625a;font-size:14px}
 .hg .tog{display:flex;align-items:center;gap:8px;margin:10px 0;font-weight:800}
-.hg .ph{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 10px}.hg .ph img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid #221D19;border-radius:10px;display:block}.hg .phc{font-weight:500;font-size:11px;color:#6b625a;margin:-4px 0 8px}
+.hg .ph{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 10px}.hg .ph img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:2px solid #221D19;border-radius:10px;display:block}.hg .phc{font-weight:500;font-size:11px;color:#6b625a;margin:-4px 0 8px}
 .hg .num{display:inline-block;background:#F0806A;color:#fff;border:2px solid #221D19;border-radius:50%;width:30px;height:30px;text-align:center;line-height:26px;margin-right:6px;font-size:16px}
 </style>'''
     _hbody=_hcss+'''<main class="hg"><div class="hg-band"></div><div class="in">
@@ -551,7 +551,7 @@ function openNow(h){if(!h)return true;var t=jst(),i=DAYS.indexOf(t.d),prev=DAYS[
 return inR(h[t.d],t.m)||inR(h[prev],t.m+1440)}
 function isMeal(p){var ms=p.meal||[];if(meal==="late")return ms.indexOf("late")>-1||ms.indexOf("late night")>-1||ms.indexOf("night")>-1;return ms.indexOf(meal)>-1}
 function hoursToday(h){if(!h)return "";var v=h[jst().d];return v?("Today "+v):""}
-function photos(p){var a=(p.photos||[]).slice(0,3);if(!a.length)return '';var dish=a.some(function(x){return x.kind==='this dish'});return '<div class="ph">'+a.map(function(x){return '<img loading="lazy" src="'+esc(x.src)+'" alt="'+esc(x.alt||p.order||p.name)+'">'}).join('')+'</div><p class="phc">'+(dish?'The dish, not this shop’s own plate. ':'')+'Photos: '+a.map(function(x){return esc(x.credit)+(x.licence?' ('+esc(x.licence)+')':'')}).join(', ')+'</p>'}
+function photos(p){var a=(p.photos||[]).slice(0,3);if(!a.length)return '';var dish=a.some(function(x){return x.kind==='this dish'});return '<div class="ph">'+a.map(function(x){return '<img loading="lazy" width="300" height="300" src="'+esc(x.src)+'" alt="'+esc(x.alt||p.order||p.name)+'">'}).join('')+'</div><p class="phc">'+(dish?'The dish, not this shop’s own plate. ':'')+'Photos: '+a.map(function(x){return esc(x.credit)+(x.licence?' ('+esc(x.licence)+')':'')}).join(', ')+'</p>'}
 function card(p,i){return '<div class="card pick"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+(p.name_ja?'<div class="ja">'+esc(p.name_ja)+'</div>':'')+'<p class="hook">'+esc(p.hook)+'</p>'+photos(p)+
 '<p class="hgr">🚪 '+esc(p.exit)+(p.walk_min!=null?' · '+(p.walk_min?p.walk_min+' min walk':'inside the station'):'')+'</p><p class="hgr">🍽 '+esc(p.order)+'</p><p class="hgr">💴 '+esc(p.price)+(p.cash_only?' · cash only':'')+'</p><p class="hgr">🕒 '+esc(hoursToday(p.hours))+'</p>'+
 '<p class="hgr">⭐ 4★+ on Google Maps when we checked</p><p style="margin:10px 0 0"><a class="btn ghost" href="'+esc(p.map)+'" target="_blank" rel="noopener" data-map="1">📷 Real photos + map</a></p></div>'}
@@ -583,6 +583,8 @@ if len(_hubst)>=4:
     _ld='<script type="application/ld+json">'+_json.dumps({"@context":"https://schema.org","@type":"ItemList","name":"Japan station guides: exits, food, luggage","itemListElement":_items},ensure_ascii=False)+'</script>'
     pages["stations.html"]=(head("Japan Station Guides: Exits, Food and Lockers","Tokyo, Shinjuku, Kyoto, Osaka/Umeda, Namba, Shin-Osaka, Hakata and Sapporo stations: which exit, where to eat, coin lockers and where to stay, on one page."),"stations",simple("","Station guides: exits, food and lockers",'<p>Arriving with bags and an empty stomach? Each big station we cover has a saveable exit map, food picks by meal, and where to leave your luggage. <a href="hungry.html">Hungry right now? Get 3 picks near you →</a></p>'+_rows+_ld))
 
+for _fn in ("stations.html","hungry.html"):  # SEO 30 Nov: these were added after the OGIMG loop and had no og/twitter image
+    if _fn in pages: OGIMG.setdefault(_fn,"glico")
 urls=[]
 for fn,(h,active,b) in pages.items():
     h,url=seo(fn,h); urls.append((url,fn))
