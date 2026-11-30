@@ -71,6 +71,20 @@ Progress (26 Nov): 46 usable samples from 14 pages (3 new pages today: Japan Won
 - 29 Nov · Inside Kyoto (10K) · newsletter link post ("in this month's newsletter: …") · 0 · dead; page mostly dormant
 Re-checks (posts keep growing for 1–2 weeks): JapanTravel overtourism post 19.6K → 28K / 200 / 1.2K shares; "one stop early" first-person 17 → 83 (now ≈ usual-high); "no need to fly to Europe" 85 → 358 / 19 shares; Hachinohe "no 5 a.m. alarm" 345 → 347.
 Progress (29 Nov): 56 usable samples from 15 pages (24–29 Nov). No new pages could be opened today (2 guessed page URLs led to unrelated pages); no runs on 27–28 Nov.
+- 30 Nov · japan-guide.com (104K, usual ~20–55; NEW page) · station rule as a question: crossing Tokyo Station on an IC card without riding costs an admission fee (1-min video) · 996 / 22 / 124 shares · ~25× usual, the page's best by far → practical "rule nobody tells you" at a STATION
+- 30 Nov · japan-guide.com · autumn colours "about to peak" in a named town + how it looks now (photos) · 132 / 6 / 20 · ~4× (timely)
+- 30 Nov · japan-guide.com · news: a famous castle's main hall reopened on a date, 7 years after a fire · 54 / 5 · ~1.5×
+- 30 Nov · japan-guide.com · "as days get shorter, illuminations light up: here are some spots" (list) · 36 / 8 · usual-high
+- 30 Nov · japan-guide.com · "a new reason to visit <palace>" teaser · 23 / 4 · usual
+- 30 Nov · japan-guide.com · monthly "travel news roundup" link · 24 / 5 · usual
+- 30 Nov · japan-guide.com · culture museum + YouTube link card · 16 / 1 · lowest (link card loses again)
+- 30 Nov · Tokyo Cheapo (141K) · news you can use: the official NYE countdown moves to a new place (what changed vs last year) · 31 / 2 / 14 shares · usual reactions, high shares (2 weeks old)
+- 30 Nov · JapanTravel (212K) · timely news "<mountain>'s first snowcap has arrived!" + photo · 129 / 1 / 12 · ~2×
+- 30 Nov · Kyoto Japan Travel Guide (10K; NEW) · bare URL + link card, ×8 posts · 0–3 · dead (confirms rule 4)
+- 30 Nov · Travel Guide Japan Hoppers (15K; NEW, dormant since 2019) · encyclopedic opener ("X is a heritage site attached to…") · 0–4 · dead
+- 30 Nov · JapanFor2 (11K; NEW, dormant since 2024) · history/background-first openers ("X has a long history dating back…") · 0–9 · dead
+Re-checks 30 Nov: JapanTravel overtourism 28K → 29.8K / 1.3K shares; "one stop early" 83 → 102; prison video 217 → 238; "no need to fly to Europe" 358 → 391.
+Progress (30 Nov): 68 usable samples from 19 pages (4 new pages today; 3 of them dormant/dead, which itself confirms the "never" list).
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.
 
@@ -92,6 +106,10 @@ PROVEN (use always):
 4. Never: generic openers, hype, "comment KEYWORD", selling, bare URLs, mood-only captions (0–28 on 8 pages).
 5. Judge FB posts at 7 days, not 24 h: competitor posts kept growing for 1–2 weeks (17 → 83, 85 → 358, 19.6K → 28K).
 STILL UNPROVEN (keep testing, don't treat as rules): length 40–120 words (rule 4), the ending question (rule 5), link placement (rule 6), first-person openers (rule 8: 198 vs 17→83 — mixed), hashtags ≤ 3 (rule 9), emoji count.
+30 Nov ADDITIONS (after the deadline; Profile v1 stays the default):
+- NEW candidate hook D = STATION RULE / "how it really works" surprise (japan-guide.com 996 / 124 shares, ~25× usual, video). Our niche exactly. 1 page so far → [E]; tested in PERF E11.
+- Encyclopedic or history-first openers and bare URLs: 0–9 on 3 more pages → rule 4 ("Never") now seen on 11 pages.
+- OWN PAGE, first real signal: the CONTRAST hook (style A) as an FB REEL ("Everyone goes to Shibuya Sky. Go here instead") = 1,075 views / 8 reactions, 5× any other FB item → rule 2A is now backed by competitors AND (n = 1) our own page. Style B text post fb-excursion-2 (no link) got 25 views (best text post since 24 Nov, still tiny).
 DECISION: Facebook writer uses style A by default, B for December dated items, C for video-led posts; ~70% no-link. Re-run the own-page A/B/C comparison only when the Page has ≥ 200 followers (text posts start reaching people). Until then FB effort goes into Reels (PERF E9, E10).
 
 ## Profile v1 (26 Nov; 46 samples / 14 pages + our own 22 posts) — the Facebook writer uses THIS from 27 Nov
