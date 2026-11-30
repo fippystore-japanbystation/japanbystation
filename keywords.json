@@ -355,10 +355,6 @@
   "url": "https://japanbystation.com/food-near-sapporo-station",
   "title": "Food Near Sapporo Station: 7 Places From a 6:30 Hokkaido Breakfast to Zangi at 23:00"
  },
- "HACHIKO": {
-  "url": "https://japanbystation.com/food-near-shibuya-station",
-  "title": "Food Near Shibuya Station: 8 Places by Exit, From 8am Coffee to Noodles at 6am"
- },
  "SLURP": {
   "url": "https://japanbystation.com/food-near-shinjuku-station",
   "title": "Food Near Shinjuku Station: 30 Places by Exit, From 6:20 Soba to Udon Until 8am"
@@ -438,6 +434,10 @@
  "DOTONBORI": {
   "url": "https://japanbystation.com/namba-station-exit-for-dotonbori",
   "title": "Namba Station Exit for Dotonbori: Exit 14, About 3 Minutes"
+ },
+ "HACHIKO": {
+  "url": "https://japanbystation.com/food-near-shibuya-station",
+  "title": "Food Near Shibuya Station: 30 Places by Exit, Two Open 24 Hours"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
