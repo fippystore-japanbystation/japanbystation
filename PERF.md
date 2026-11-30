@@ -184,7 +184,7 @@ Next experiments
 | tokyo-to-kawaguchiko | A (-pa, "bus for less than half", 68 words) | 29 Nov 18:01 MYT | 417 (26 h) | 6.3 | 4 | 1 | | |
 
 | tokyo-airport-which-train (Narita) | A (-pa, "pick by hotel, not speed", 78 words; posts FIRST) | 29 Nov 21:39 MYT | 201 (23 h) | 6.8 | 2 | 0 | | |
-| tokyo-airport-which-train (Narita) | B (-pb, "3 ways", 56 words, stack + pauses) | target 1 Dec ~21:35 MYT (held, add on 1 Dec) | | | | | | |
+| tokyo-airport-which-train (Narita) | B (-pb, "3 ways", 56 words, stack + pauses) | queued 1 Dec ~04:15 MYT → expected 1 Dec 21:35 MYT (≈ 48 h after A) | | | | | | |
 
 ## SPLIT TEST ("Everyone goes to / Go here instead", started 26 Nov; key metric = shares)
 | slug | posted | reach 24h | watch 24h | saves | shares | reach 48h | shares 48h | same-day normal Reels avg shares |

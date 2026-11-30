@@ -1,0 +1,269 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-christmas-cake-know-before",
+ "keyword": "NOEL",
+ "music": "m_petals.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Takashimaya",
+  "Dojima Roll",
+  "Morozoff",
+  "Hankyu",
+  "NOEL"
+ ],
+ "pronounce": [
+  "Takashimaya",
+  "Daimaru",
+  "Umeda",
+  "Dojima",
+  "Hanshin",
+  "Hankyu",
+  "Namba",
+  "Kobe"
+ ],
+ "promise": "Ordering a Christmas cake in Osaka? Each department store closes orders on a different day: know 5 things first — Takashimaya (Namba) closes first on 13 Dec, Daimaru Umeda has Osaka-made cakes like the Dojima Roll Noël, Morozoff's ¥1,944 chocolate cake is the gentlest price in Umeda, Hanshin's new bakery counter has cakes sold only there (order by 15 Dec), and Hankyu takes orders longest (20 Dec, collect on 9F from 22 Dec).",
+ "hook_candidates": [
+  {
+   "hook": "Osaka Christmas cake: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Osaka's first Christmas cake deadline is 13 December",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "4 Osaka stores, 4 different cake deadlines",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "An Osaka-made Christmas cake from the Dojima Roll company",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 2
+  },
+  {
+   "hook": "The cheapest Christmas cake in Umeda",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (deadline tension: every store closes on a different day, then 5 stacked facts)",
+ "opening_type": "the common mistake (ordering too late)",
+ "hook": {
+  "tag": "OSAKA, JAPAN · DECEMBER",
+  "lines": [
+   "Osaka Christmas cake:",
+   "5 things to know"
+  ]
+ },
+ "cover": {
+  "title": "Osaka Christmas cake:|5 things to know",
+  "category": "UMEDA + NAMBA, OSAKA",
+  "color": "coral",
+  "clip": "cv_oc_21.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "oc_21.jpg"
+    ],
+    [
+     "oc_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Christmas cake in Osaka? Every store stops taking orders on a different day. Five things to know.",
+     "Christmas cake in Osaka? Every store stops taking orders on a different day. Five things to know."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "oc_23.jpg"
+    ],
+    [
+     "oc_16.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Takashimaya in Namba closes first, on the thirteenth of December, and you collect on the twenty-fourth only.",
+     "One: Takashimaya in Namba closes first, on the thirteenth of December, and you collect on the twenty-fourth only."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Takashimaya first",
+    "small": "Namba · order by 13 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "oc_02.jpg"
+    ],
+    [
+     "oc_01.jpg"
+    ],
+    [
+     "oc_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Daimaru Umeda sells Osaka-made cakes, like a strawberry Christmas cake with the cream from Osaka's famous Dojima Roll.",
+     "Two: Daimaru Umeda sells Osaka-made cakes, like a strawberry Christmas cake with the cream from Osaka's famous Dojima Roll."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Dojima Roll Noël",
+    "small": "Daimaru Umeda · ¥4,320, 12 cm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "oc_14.jpg"
+    ],
+    [
+     "oc_12.jpg"
+    ],
+    [
+     "oc_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the gentlest price we found in Umeda is Morozoff's chocolate cake from Kobe, at about two thousand yen.",
+     "Three: the gentlest price we found in Umeda is Morozoff's chocolate cake from Kobe, at about two thousand yen."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Morozoff chocolate",
+    "small": "¥1,944 · Daimaru Umeda"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "oc_15.jpg"
+    ],
+    [
+     "m9_22.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Hanshin's new bakery counter makes Christmas cakes sold only at that store. Order by the fifteenth.",
+     "Four: Hanshin's new bakery counter makes Christmas cakes sold only at that store. Order by the fifteenth."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Hanshin-only cakes",
+    "small": "new bakery counter · by 15 Dec"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "oc_17.jpg"
+    ],
+    [
+     "oc_19.jpg"
+    ],
+    [
+     "oc_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: Hankyu Umeda takes orders the longest, until the twentieth. From the twenty-second, you collect your cake on the ninth floor.",
+     "Five: Hankyu Umeda takes orders the longest, until the twentieth. From the twenty-second, you collect your cake on the ninth floor."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Hankyu closes last",
+    "small": "by 20 Dec · collect 9F from 22 Dec"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "oc_05.jpg"
+    ],
+    [
+     "oc_09.jpg"
+    ],
+    [
+     "oc_08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NOEL for our free guide to Christmas food in Osaka, including every store's cake deadline and a Christmas Eve with no booking.",
+     "Comment NOEL for our free guide to Christmas food in Osaka, including every store's cake deadline and a Christmas Eve with no booking."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka Christmas cake: 5 things to know 🎂\nEvery store closes orders on a different day.\nSave this before you order (December 2026).\n\n1️⃣ Takashimaya closes first\n📅 Namba store: order by 13 Dec.\n🎄 Pick-up on 24 Dec only.\n\n2️⃣ Try an Osaka-made cake\n🍓 Daimaru Umeda, in the Osaka Station building.\n🍰 Dojima Roll's Bonjour! Noël: ¥4,320, 12 cm.\n\n3️⃣ The gentlest price in Umeda\n🍫 Morozoff's chocolate cake from Kobe.\n💴 ¥1,944 at Daimaru Umeda.\n\n4️⃣ Cakes sold only at Hanshin\n🥐 A new bakery counter on B1.\n📅 Order by 15 Dec, pick-up 23–25 Dec.\n\n5️⃣ Hankyu closes last\n📅 In store until 20 Dec (online 15 Dec).\n🏬 From 22 Dec you collect on the 9th floor.\n\n💬 Comment NOEL for our free guide\nto Christmas food in Osaka, including\nevery store's cake deadline and\na Christmas Eve with no booking.\n\n👫 Send this to whoever is ordering the cake.\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/osaka-christmas-food-2026\n\n#Osaka #OsakaTravel #Umeda #Namba #ChristmasInJapan #ChristmasCake #JapaneseChristmas #Depachika #Kansai #JapanTravel #JapanTrip #VisitJapan"
+}
