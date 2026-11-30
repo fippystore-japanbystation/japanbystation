@@ -1,0 +1,174 @@
+{
+ "slug": "kyoto-station-and-around",
+ "format": "routes",
+ "post_as": "reel",
+ "city": "Kyoto",
+ "keyword": "INARI",
+ "music": "m_kyotoriver.mp3",
+ "clipdir": "air/",
+ "outdir": "out/",
+ "hook_type": "ROUTE SET (N walks, save)",
+ "promise": "Three easy walks you can start from Kyoto Station: Fushimi Inari's torii up to the city view, Arashiyama's bamboo grove to the river, and an evening of ramen and craft beer by the station, each with its stops in order.",
+ "cover": {
+  "media": "ky_02.jpg",
+  "lines": [
+   "KYOTO",
+   "3 EASY WALKS"
+  ],
+  "small": "SAVE THESE ROUTES"
+ },
+ "routes": [
+  {
+   "name": [
+    "FUSHIMI INARI",
+    "AT DAWN"
+   ],
+   "sub": "Torii tunnels before the crowds",
+   "color": "coral",
+   "start": "JR Inari",
+   "end": "Yotsutsuji",
+   "stops": [
+    {
+     "name": "Romon Gate",
+     "note": "The big gate, right outside JR Inari",
+     "media": "ky_05.jpg",
+     "ll": [
+      34.967075,
+      135.772543
+     ]
+    },
+    {
+     "name": "Senbon Torii",
+     "note": "The torii tunnel, up to Okusha's wish stones",
+     "media": "ky_03.jpg",
+     "ll": [
+      34.966542,
+      135.775582
+     ]
+    },
+    {
+     "name": "Yotsutsuji",
+     "note": "Teahouses and a view over southern Kyoto",
+     "media": "ky_11.jpg",
+     "ll": [
+      34.969092,
+      135.781418
+     ]
+    }
+   ],
+   "time": "30–45 MIN UP",
+   "best": "Torii photos without people in them"
+  },
+  {
+   "name": [
+    "ARASHIYAMA",
+    "EARLY"
+   ],
+   "sub": "Bamboo, a garden, the river",
+   "color": "mint",
+   "start": "Saga-Arashiyama",
+   "end": "Randen Arashiyama",
+   "stops": [
+    {
+     "name": "Bamboo Grove",
+     "note": "Walk it before the tour buses arrive",
+     "media": "ky_13.jpg",
+     "ll": [
+      35.01762,
+      135.674445
+     ]
+    },
+    {
+     "name": "Tenryu-ji Garden",
+     "note": "Enter from the north gate side",
+     "media": "ky_16.jpg",
+     "ll": [
+      35.015611,
+      135.673368
+     ]
+    },
+    {
+     "name": "Togetsukyo Bridge",
+     "note": "Down the main street to the river",
+     "media": "ky_18.jpg",
+     "ll": [
+      35.013655,
+      135.677852
+     ]
+    },
+    {
+     "name": "Randen Foot Bath",
+     "note": "A hot foot bath before the tram back",
+     "media": "ky_20.jpg",
+     "ll": [
+      35.015223,
+      135.6777
+     ]
+    }
+   ],
+   "best": "A morning that never doubles back"
+  },
+  {
+   "name": [
+    "KYOTO STATION",
+    "EVENING EATS"
+   ],
+   "sub": "Ramen, craft beer, a late bowl",
+   "color": "sun",
+   "start": "Kyoto Station",
+   "end": "Takakura St",
+   "stops": [
+    {
+     "name": "Kyoto Ramen Koji",
+     "note": "Ten ramen shops on the 10th floor",
+     "media": "ky_26.jpg",
+     "ll": [
+      34.985109,
+      135.758164
+     ]
+    },
+    {
+     "name": "Kyoto Tower Sando",
+     "note": "Basement food hall with Kyoto craft beer",
+     "media": "ky_27.jpg",
+     "ll": [
+      34.987552,
+      135.759329
+     ]
+    },
+    {
+     "name": "Honke Daiichi Asahi",
+     "note": "Ramen since 1947, open late",
+     "media": "ky_22.jpg",
+     "ll": [
+      34.986687,
+      135.762488
+     ]
+    }
+   ],
+   "best": "Dinner after a day trip, close to your train"
+  }
+ ],
+ "ending": {
+  "lines": [
+   "Comment INARI",
+   "for our free Fushimi Inari guide,",
+   "incl. a dawn route + inari sushi stops"
+  ]
+ },
+ "caption": "Kyoto: 3 easy walks 🚶 Save this for your trip.\n\nAll three start at Kyoto Station\nor a short train ride away.\n\n🔴 Walk 1 · Fushimi Inari at dawn\nThe big gate, the Senbon Torii tunnel,\nthe wish stones at Okusha,\nthen the view from Yotsutsuji.\n\n🟢 Walk 2 · Arashiyama early\nThe bamboo grove, Tenryu-ji's garden,\nTogetsukyo Bridge,\nthen a hot foot bath at the tram station.\n\n🟡 Walk 3 · Kyoto Station evening eats\nTen ramen shops on the 10th floor,\nKyoto craft beer under Kyoto Tower,\nthen a late bowl at a shop from 1947.\n\n👫 Send this to the person you're travelling with.\n\n💬 Comment INARI for our free guide\nto Fushimi Inari, including a dawn route\nand where to eat inari sushi at the gate.\n\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#kyoto #fushimiinari #arashiyama #kyotostation #kyotoramen #kyototravel #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/fushimi-inari-dawn-day-or-after-dark",
+ "hook_candidates": [
+  {
+   "hook": "Kyoto: 3 easy walks",
+   "score": 5,
+   "checks": {
+    "related": true,
+    "payoff_2s": true,
+    "specific": true,
+    "tension": true,
+    "saveable": true
+   },
+   "note": "route set, city named, list promise (LIST FIRST); 3 routes from our guides"
+  }
+ ]
+}

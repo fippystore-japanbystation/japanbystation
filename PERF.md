@@ -167,3 +167,4 @@ Next experiments
 |---|---|---|---|---|---|---|---|---|
 | tokyo-night-walks (4 routes, carousel) | expected 27 Nov ~07:35 MYT | | | | | | | |
 | osaka-food-walks (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment TAKOYAKI) | queued 29 Nov ~17:30 → expected ≈ 30 Nov 04:25 MYT (2nd of this run) | | | | | | | |
+| kyoto-station-and-around (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment INARI) | queued 30 Nov ~09:30 MYT → expected ≈ 1 Dec 01:15 MYT (7th unposted; 1st of this run is a SEASON Reel) | | | | | | | |

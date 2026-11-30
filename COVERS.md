@@ -53,3 +53,5 @@ osaka-everyone-vs-instead (split, cover = pair 1): x1_o02 Kuromon Market crowd (
 kyoto-in-december-2026-2: cv_x1_k15 Kitano Tenmangu market day, torii + stalls, 25 Dec (Wikimedia, Hyppolyte de Saint-Rambert, CC BY 4.0)
 nabana-no-sato-know-before: cv_nb_07 golden Hana Kairo light tunnel with visitors, portrait crop (Wikimedia, cyber0515, CC BY-SA 3.0)
 jigokudani-snow-monkeys: p_18384680 monkeys bathing in the hot spring (Pexels, Zane)
+kyoto-station-and-around (route Reel): ky_02 Senbon torii path, empty, portrait (Wikimedia, Josep M. Gracia, CC BY-SA 4.0)
+osaka-christmas-eve-no-booking: cv_ox_h1 Umeda Hankyu concourse Christmas illumination, crowd (Wikimedia, Tokumeigakarinoaoshima, CC BY-SA 4.0)

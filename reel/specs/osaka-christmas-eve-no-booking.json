@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-christmas-eve-no-booking",
+ "keyword": "NOEL",
+ "music": "m_japansnacks.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "no booking",
+  "oysters",
+  "roast chicken",
+  "light show",
+  "Lawson",
+  "NOEL"
+ ],
+ "promise": "You can have a full Christmas Eve of food in Osaka without booking anything: Tenshiba's market, Hankyu's whole roast chicken, the Umeda Sky tree show and a Lawson mini cake, plus the dates to order a proper cake.",
+ "hook_candidates": [
+  {
+   "hook": "Christmas Eve in Osaka: no booking needed",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Booked nothing for Christmas Eve in Osaka?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Osaka at Christmas: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "A whole roast chicken, no booking, in Osaka",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Osaka's Christmas cake orders close on 13 December",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "SEASON LIST + contrast (no booking needed)",
+ "opening_type": "the answer itself (contrast)",
+ "hook": {
+  "tag": "OSAKA, JAPAN · CHRISTMAS EVE",
+  "lines": [
+   "Christmas Eve",
+   "in Osaka:",
+   "no booking needed"
+  ]
+ },
+ "cover": {
+  "title": "Christmas Eve in Osaka:|no booking needed",
+  "category": "UMEDA + TENNOJI, OSAKA",
+  "color": "coral",
+  "clip": "cv_ox_h1.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fx_13c.jpg"
+    ],
+    [
+     "ox_h1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Christmas Eve in Osaka needs no booking. Here's a whole evening of food, in five stops.",
+     "Christmas Eve in Osaka needs no booking. Here's a whole evening of food, in five stops."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ox_03.jpg"
+    ],
+    [
+     "ox_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: start at the Tenshiba Christmas market in Tennoji Park, with Hiroshima oysters and hot mulled wine.",
+     "One: start at the Tenshiba Christmas market in Tennoji Park, with Hiroshima oysters and hot mulled wine."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Tenshiba market",
+    "small": "free entry, until 25 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ox_h2.jpg"
+    ],
+    [
+     "ox_ch.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the Midosuji Line up to Umeda. The food hall at Hankyu sells a whole roast chicken from the twentieth.",
+     "Two: take the Midosuji Line up to Umeda. The food hall at Hankyu sells a whole roast chicken from the twentieth."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Whole roast chicken",
+    "small": "Hankyu Umeda B1, 20–25 Dec"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fx_10.jpg"
+    ],
+    [
+     "fx_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: head to the Umeda Sky Building. Its Christmas tree has a light show every half hour.",
+     "Three: head to the Umeda Sky Building. Its Christmas tree has a light show every half hour."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Umeda Sky tree",
+    "small": "light show every 30 minutes"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ox_c1.jpg"
+    ],
+    [
+     "ox_c2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: no cake ordered? Any Lawson sells a small Christmas cake from the fifteenth, with no reservation.",
+     "Four: no cake ordered? Any Lawson sells a small Christmas cake from the fifteenth, with no reservation."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Lawson mini cake",
+    "small": "from 15 Dec, no order needed"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "ox_h3.jpg"
+    ],
+    [
+     "ox_t1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: want a proper cake? Order early. Takashimaya stops taking orders on the thirteenth, Hankyu on the twentieth.",
+     "Five: want a proper cake? Order early. Takashimaya stops taking orders on the thirteenth, Hankyu on the twentieth."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Order a cake early",
+    "small": "Takashimaya 13 Dec, Hankyu 20 Dec"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fx_12.jpg"
+    ],
+    [
+     "ox_02.jpg"
+    ],
+    [
+     "fx_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NOEL for our free guide to Christmas food in Osaka,",
+     "Comment NOEL for our free guide to Christmas food in Osaka,"
+    ],
+    [
+     "including the Osaka-made cakes worth ordering.",
+     "including the Osaka-made cakes worth ordering."
+    ]
+   ]
+  }
+ ],
+ "caption": "Christmas Eve in Osaka: no booking needed 🎄🍗\nA whole evening of food, December 2026.\nSave this before you go.\n\n1️⃣ Tenshiba Christmas market\n🎪 Tennoji Park, free entry, until 25 Dec.\n🦪 Hiroshima oysters and hot Glühwein.\n\n2️⃣ A whole roast chicken\n🚇 Midosuji Line straight up to Umeda.\n🍗 Hankyu Umeda B1, 20–25 Dec, ¥3,980.\n\n3️⃣ The Umeda Sky tree\n✨ A light show every half hour in the evening.\n\n4️⃣ No cake? Try Lawson\n🍰 Small Christmas cakes from 15 Dec.\n🛒 No reservation needed.\n\n5️⃣ Want a proper cake? Order early\n📅 Takashimaya Osaka: by 13 Dec.\n📅 Hankyu Umeda: by 20 Dec in store.\n\n💬 Comment NOEL for our free guide\nto Christmas food in Osaka, including\nthe Osaka-made cakes worth ordering.\n\n👫 Send this to whoever you're spending Christmas with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#osaka #osakachristmas #christmasinjapan #umeda #tennoji #japanchristmas #osakafood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons + Flickr contributors, credits at japanbystation.com/osaka-christmas-food-2026"
+}
