@@ -343,10 +343,6 @@
   "url": "https://japanbystation.com/food-near-hakata-station",
   "title": "Food Near Hakata Station: Seven Places From a 7am Beef-Tongue Breakfast to Midnight Ramen"
  },
- "TOFU": {
-  "url": "https://japanbystation.com/food-near-kyoto-station",
-  "title": "Food Near Kyoto Station: Breakfast, Lunch and Dinner, Side by Side"
- },
  "EKIMAE": {
   "url": "https://japanbystation.com/food-near-osaka-umeda-station",
   "title": "Food Near Osaka Station (Umeda): 30 Places to Eat, Breakfast from 7:00 to Sushi at 23:00"
@@ -438,6 +434,10 @@
  "HACHIKO": {
   "url": "https://japanbystation.com/food-near-shibuya-station",
   "title": "Food Near Shibuya Station: 30 Places by Exit, Two Open 24 Hours"
+ },
+ "TOFU": {
+  "url": "https://japanbystation.com/food-near-kyoto-station",
+  "title": "Food Near Kyoto Station: 30 Places by Exit, Ramen from 6:00 to 1:00"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
