@@ -24,6 +24,13 @@
 <link rel="canonical" href="https://japanbystation.com/hungry">
 <meta property="og:url" content="https://japanbystation.com/hungry">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://images.pexels.com/photos/35183439/pexels-photo-35183439.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta property="og:image:secure_url" content="https://images.pexels.com/photos/35183439/pexels-photo-35183439.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://images.pexels.com/photos/35183439/pexels-photo-35183439.jpeg?auto=compress&cs=tinysrgb&w=1200">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Hungry at the Station? 3 Food Picks Near You", "url": "https://japanbystation.com/hungry", "publisher": {"@type": "Organization", "@id": "https://japanbystation.com/#org", "name": "Japan by Station", "alternateName": ["JapanByStation", "JbS"], "url": "https://japanbystation.com/", "logo": {"@type": "ImageObject", "url": "https://japanbystation.com/icons/favicon-512.png", "width": 512, "height": 512}, "description": "Japan by Station is an independent English guide to Japan: quick, carefully checked answers to real trip questions, plus the local places most lists miss.", "sameAs": ["https://www.instagram.com/japanbystation/", "https://www.facebook.com/1512969825226649", "https://www.pinterest.com/japanbystation/"]}}</script>
 <link rel="stylesheet" href="style.css?v=20">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
@@ -70,7 +77,7 @@
 .hg .pick .ja{font-weight:500;color:#6b625a;font-size:14px}
 .hg .muted{font-weight:500;color:#6b625a;font-size:14px}
 .hg .tog{display:flex;align-items:center;gap:8px;margin:10px 0;font-weight:800}
-.hg .ph{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 10px}.hg .ph img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid #221D19;border-radius:10px;display:block}.hg .phc{font-weight:500;font-size:11px;color:#6b625a;margin:-4px 0 8px}
+.hg .ph{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 10px}.hg .ph img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:2px solid #221D19;border-radius:10px;display:block}.hg .phc{font-weight:500;font-size:11px;color:#6b625a;margin:-4px 0 8px}
 .hg .num{display:inline-block;background:#F0806A;color:#fff;border:2px solid #221D19;border-radius:50%;width:30px;height:30px;text-align:center;line-height:26px;margin-right:6px;font-size:16px}
 </style><main class="hg"><div class="hg-band"></div><div class="in">
 <p class="muted">Japan by Station · food tool</p>
@@ -111,7 +118,7 @@ function openNow(h){if(!h)return true;var t=jst(),i=DAYS.indexOf(t.d),prev=DAYS[
 return inR(h[t.d],t.m)||inR(h[prev],t.m+1440)}
 function isMeal(p){var ms=p.meal||[];if(meal==="late")return ms.indexOf("late")>-1||ms.indexOf("late night")>-1||ms.indexOf("night")>-1;return ms.indexOf(meal)>-1}
 function hoursToday(h){if(!h)return "";var v=h[jst().d];return v?("Today "+v):""}
-function photos(p){var a=(p.photos||[]).slice(0,3);if(!a.length)return '';var dish=a.some(function(x){return x.kind==='this dish'});return '<div class="ph">'+a.map(function(x){return '<img loading="lazy" src="'+esc(x.src)+'" alt="'+esc(x.alt||p.order||p.name)+'">'}).join('')+'</div><p class="phc">'+(dish?'The dish, not this shop’s own plate. ':'')+'Photos: '+a.map(function(x){return esc(x.credit)+(x.licence?' ('+esc(x.licence)+')':'')}).join(', ')+'</p>'}
+function photos(p){var a=(p.photos||[]).slice(0,3);if(!a.length)return '';var dish=a.some(function(x){return x.kind==='this dish'});return '<div class="ph">'+a.map(function(x){return '<img loading="lazy" width="300" height="300" src="'+esc(x.src)+'" alt="'+esc(x.alt||p.order||p.name)+'">'}).join('')+'</div><p class="phc">'+(dish?'The dish, not this shop’s own plate. ':'')+'Photos: '+a.map(function(x){return esc(x.credit)+(x.licence?' ('+esc(x.licence)+')':'')}).join(', ')+'</p>'}
 function card(p,i){return '<div class="card pick"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+(p.name_ja?'<div class="ja">'+esc(p.name_ja)+'</div>':'')+'<p class="hook">'+esc(p.hook)+'</p>'+photos(p)+
 '<p class="hgr">🚪 '+esc(p.exit)+(p.walk_min!=null?' · '+(p.walk_min?p.walk_min+' min walk':'inside the station'):'')+'</p><p class="hgr">🍽 '+esc(p.order)+'</p><p class="hgr">💴 '+esc(p.price)+(p.cash_only?' · cash only':'')+'</p><p class="hgr">🕒 '+esc(hoursToday(p.hours))+'</p>'+
 '<p class="hgr">⭐ 4★+ on Google Maps when we checked</p><p style="margin:10px 0 0"><a class="btn ghost" href="'+esc(p.map)+'" target="_blank" rel="noopener" data-map="1">📷 Real photos + map</a></p></div>'}
