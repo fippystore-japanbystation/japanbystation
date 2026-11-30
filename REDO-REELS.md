@@ -73,3 +73,6 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - [ ] shibuya-quiet-base-yoyogi  (was "Quiet mornings near Shibuya?")
 - [ ] fukuoka-where-to-stay-first-trip  (DELETED from IG + FB on 25 Nov by Ling's request — "Sleep by the river stalls" was unclear. Re-cut later as slug fukuoka-where-to-stay-first-trip-v2 with a plain title, e.g. "Fukuoka: stay near the street food")
 - [ ] shibuya-crossing-view  (was "Shibuya Crossing: worth paying?" → add Tokyo)
+
+## Blocked SEASON Reels (30 Nov ~17:00 MYT run)
+- [ ] christmas-in-japan-what-to-eat (CAKE): no Reel yet. Angle planned = "Japan's Christmas: 4 foods you'll only find here" (Christmas sushi set, Morihan matcha cake at Lawson, shanmeri, the Tokyo market's matcha snow-dome drink + Hokkaido venison). Blocked: no licensed photo of a Japanese Christmas sushi set, of the matcha Christmas cake or of the market drinks (Commons/Openverse checked); shanmeri only 800x600. Make it when real photos exist, or with a different angle that avoids the cake/chicken facts already used on 29–30 Nov.
