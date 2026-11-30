@@ -200,3 +200,8 @@ Next experiments
 | tokyo-night-walks (4 routes, carousel) | 27 Nov 14:18 MYT | 4 | 1 | 0 | 5 | 1 | 0 | ~9 / ~9 |
 | osaka-food-walks (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment TAKOYAKI) | 30 Nov 07:35 MYT | 202 (13 h; FB 219) | 7 | 0 | | | | |
 | kyoto-station-and-around (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment INARI) | queued 30 Nov ~09:30 MYT → expected ≈ 1 Dec 01:15 MYT (7th unposted; 1st of this run is a SEASON Reel) | | | | | | | |
+
+## VIRAL REPOSTS (started 1 Dec; compare reach/saves/shares with same-day own Reels)
+| slug | creator | posted | reach 24h | saves | shares | follows day |
+|---|---|---|---|---|---|---|
+| hakuba-alps-cafe-repost | @linds_wandering (IG, 12× outlier) | expected 1 Dec 23:25 MYT | | | | |

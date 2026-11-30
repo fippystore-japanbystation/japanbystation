@@ -82,4 +82,4 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 
 ## Extra SEASON KBYG angles (1 Dec ~04:00 MYT run)
 - [x] osaka-christmas-cake-know-before — QUEUED (≈ 1 Dec 18:05 MYT): cover "Osaka Christmas cake:|5 things to know", place UMEDA + NAMBA, OSAKA; 5 stacked points = Takashimaya (Namba) closes first 13 Dec, pick-up 24 Dec only · Daimaru Umeda Osaka-made Dojima Roll Noël ¥4,320 · Morozoff chocolate cake ¥1,944 (gentlest in Umeda) · Hanshin's new bakery counter, cakes sold only there, order by 15 Dec · Hankyu closes last 20 Dec, collect 9F from 22 Dec; all from osaka-christmas-food-2026 (updated 27 Nov); Wikimedia photos (CLIPS oc_*); Comment NOEL.
-- VIRAL REPOSTS still blocked (1 Dec ~04:00): no file route; Downloads\jbs_media\repost\ does not exist.
+- VIRAL REPOSTS unblocked (1 Dec ~05:00, Ling asked to redo now and keep it automatic): file route found (PLAYBOOK VIRAL REPOSTS, HOW TO GET THE FILE); first repost hakuba-alps-cafe-repost queued (≈ 1 Dec 23:25 MYT).
