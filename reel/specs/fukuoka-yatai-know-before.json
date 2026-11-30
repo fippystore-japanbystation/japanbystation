@@ -1,0 +1,269 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "fukuoka-yatai-know-before",
+ "keyword": "YATAI",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Fukuoka",
+  "cash",
+  "yaki-ramen",
+  "LINE",
+  "tonight"
+ ],
+ "pronounce": [
+  "Fukuoka",
+  "yatai",
+  "Tenjin",
+  "Kokinchan",
+  "yaki-ramen",
+  "mentaiko"
+ ],
+ "promise": "Before your first night at Fukuoka's street-food stalls (yatai), know 5 things: about 100 stalls are built on the pavement every evening and gone by morning, most take cash only (about 10% take cards), order at least one drink and one dish each then move on, try yaki-ramen (stir-fried ramen) at Kokinchan in Tenjin, and check the city's LINE account FUKUOKA GUIDE, where smart bulbs show which stalls are open tonight.",
+ "hook_candidates": [
+  {
+   "hook": "Fukuoka street stalls: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Fukuoka's 100 food stalls vanish by morning",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Bring cash to Fukuoka's street stalls",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Where Fukuoka eats stir-fried ramen at night",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Most visitors walk to a closed Fukuoka stall",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (food list; most surprising first: built every evening, gone by morning)",
+ "opening_type": "a small scene / surprising fact",
+ "hook": {
+  "tag": "FUKUOKA, JAPAN · STREET FOOD",
+  "lines": [
+   "Fukuoka street stalls:",
+   "5 things to know"
+  ]
+ },
+ "cover": {
+  "title": "Fukuoka street stalls:|5 things to know",
+  "category": "NAKASU + TENJIN, FUKUOKA",
+  "color": "coral",
+  "clip": "cv_fy_c2.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fy_c2.jpg"
+    ],
+    [
+     "fy_n12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fukuoka street-food stalls, called yatai: five things to know before your first night.",
+     "Fukuoka street-food stalls, called yatai: five things to know before your first night."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fy_y2.jpg"
+    ],
+    [
+     "fy_n02.jpg"
+    ],
+    [
+     "fy_h4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: about a hundred stalls are built on the pavement every evening, and by morning they're gone.",
+     "One: about a hundred stalls are built on the pavement every evening, and by morning they're gone."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Gone by morning",
+    "small": "about 100 stalls, 10 seats each"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fy_k1.jpg"
+    ],
+    [
+     "fy_n11.jpg"
+    ],
+    [
+     "fy_n05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: bring cash. Most stalls take cash only, and only about one in ten takes credit cards.",
+     "Two: bring cash. Most stalls take cash only, and only about one in ten takes credit cards."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bring cash",
+    "small": "only about 10% take cards"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fy_k2.jpg"
+    ],
+    [
+     "fy_n03.jpg"
+    ],
+    [
+     "fy_n04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: order at least one drink and one dish each, then move on and try the next stall.",
+     "Three: order at least one drink and one dish each, then move on and try the next stall."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "1 drink + 1 dish each",
+    "small": "then try the next stall"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "fy_yr.jpg"
+    ],
+    [
+     "fy_k3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: at Kokinchan in Tenjin, try yaki-ramen, which is stir-fried ramen.",
+     "Four: at Kokinchan in Tenjin, try yaki-ramen, which is stir-fried ramen."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Yaki-ramen",
+    "small": "stir-fried ramen, a local favourite"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "fy_y1.jpg"
+    ],
+    [
+     "fy_y4.jpg"
+    ],
+    [
+     "fy_n01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: stalls can close at short notice, so check the city's LINE account, FUKUOKA GUIDE. Smart bulbs show which stalls are open tonight.",
+     "Five: stalls can close at short notice, so check the city's LINE account, FUKUOKA GUIDE. Smart bulbs show which stalls are open tonight."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "5",
+    "title": "Check FUKUOKA GUIDE",
+    "small": "on LINE: which stalls are open tonight"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fy_n00.jpg"
+    ],
+    [
+     "fy_c1.jpg"
+    ],
+    [
+     "fy_n07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment YATAI for our free guide to Fukuoka's street stalls, including five named stalls and an easy three-stall evening.",
+     "Comment YATAI for our free guide to Fukuoka's street stalls, including five named stalls and an easy three-stall evening."
+    ]
+   ]
+  }
+ ],
+ "caption": "Fukuoka street-food stalls: 5 things to know 🏮\nIn Japan they're called yatai:\nopen-air stalls with about ten seats.\nSave this for your first night.\n\n1️⃣ Built every evening, gone by morning\n🏗️ About 100 stalls in the city.\n🪑 About 10 seats each.\n\n2️⃣ Bring cash\n💴 Most stalls are cash only.\n💳 Only about 1 in 10 takes cards.\n\n3️⃣ One drink and one dish each\n🍶 That's the polite minimum.\n🚶 Then move on and try the next stall.\n\n4️⃣ Try yaki-ramen\n🍜 Stir-fried ramen, the local favourite.\n🥚 Plus the mentaiko omelette at Kokinchan, Tenjin.\n\n5️⃣ Check before you go\n💡 Smart bulbs on the stalls feed the city's\nLINE account \"FUKUOKA GUIDE\".\n✅ It shows which stalls are open tonight.\n\n💬 Comment YATAI for our free guide\nto Fukuoka's street stalls, including five named\nstalls and an easy three-stall evening.\n\n🍜 Send this to the friend who plans trips around food.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#fukuoka #yatai #fukuokafood #hakata #nakasu #tenjin #japanesestreetfood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/fukuoka-yatai-how-they-work"
+}

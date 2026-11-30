@@ -187,10 +187,17 @@
   "Sankaku",
   "Takinami",
   "Minami",
-  "Ichijo"
+  "Ichijo",
+  "yaki-ramen",
+  "mentaiko",
+  "Kokinchan",
+  "Noritake"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",
-  "NOEL": "noʊˈɛl"
+  "NOEL": "noʊˈɛl",
+  "Glühwein": "ɡlˈuːvaɪn",
+  "Krapfen": "kɹˈɑːpfən",
+  "mentaiko": "mɛnˈtaɪkoʊ"
  }
 }

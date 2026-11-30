@@ -14,7 +14,7 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [ ] HP9 UPDATE food-near-hakata-station · picks to 30 + photos
 
 ## CHRISTMAS FIRST (Ling, 26 Nov late: NO KFC or other international chains, and no plain everyday picks like ordinary karaage unless one is truly special — feature Japan-specific foods only. Ling, 26 Nov 20:45: "people search it right when they need it — write more Christmas: what to eat, and much more detailed Christmas market guides, official info, last year's if this year's isn't out, several versions") — take lines from HERE before WORK ORDER / NEW REGIONS (up to 3 per run) until this section is empty. Rules: PLAYBOOK 2 "CHRISTMAS DEPTH".
-- [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html ) · reel ✓ (KBYG -2 "2 markets, 1 evening" route, queued 29 Nov)
+- [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html ) · reel ✓ (KBYG -2 "2 markets, 1 evening" route, queued 29 Nov); Yokohama Red Brick KBYG "Near Tokyo: the biggest Christmas market" queued 30 Nov (yokohama-christmas-market-know-before)
 - [x] X10 · osaka-christmas-markets-2026 · TENSHIBA · page ✓ (updated 26 Nov)  (Osaka · SEASON · UPDATE site/guides/osaka-christmas-markets-2026.html )
 - [x] X11 · christmas-in-japan-what-to-eat · CAKE · page ✓ — FB fun post fb-cake-1 queued  (Japan · SEASON · NEW christmas-in-japan-what-to-eat (keyword CAKE): wh)
 - [x] X12 · japanese-christmas-chicken-2026 · JIDORI · page ✓ (27 Nov: Yamachan Teba Barrel, Nagoya Tokyu Hotel Nagoya Cochin, FamilyMart Awaodori, Takashimaya Suigo Akadori/Arita-dori, Hankyu Toriyoshi; 3 CC photos) — FB fun post fb-jidori-1 queued · reel ✓ (29 Nov: "Japan's Christmas chicken: 4 local picks")
@@ -49,7 +49,7 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] R09 · Kyoto · fushimi-inari-dawn-day-or-after-dark · INARI · page ✓ — FB posts queued with images
 - [x] R10 · Nara · nara-day-trip-or-one-night · DEER · page ✓ — FB posts queued with images
 - [x] D03 · kyoto-station-depachika-gifts · OMIYAGE · page ✓  (Kyoto · DEPACHIKA, format C classic vs local) — FB posts queued with images
-- [x] R11 · fukuoka-yatai-how-they-work · YATAI · page ✓  (Fukuoka · Nakasu vs Tenjin vs Nagahama) — FB posts queued with images
+- [x] R11 · fukuoka-yatai-how-they-work · YATAI · page ✓  (Fukuoka · Nakasu vs Tenjin vs Nagahama) — FB posts queued with images · reel ✓ (30 Nov: KBYG "Fukuoka street stalls: 5 things to know", fukuoka-yatai-know-before)
 - [x] R12 · Hokkaido · otaru-from-sapporo-half-day-or-overnight · OTARU · page ✓ — FB posts queued with images · reel ✓ (30 Nov: "Otaru, Japan: 5 things to know", KBYG list)
 - [x] F01 · Fukuoka · fukuoka-food-beyond-tonkotsu-ramen · GOMASABA · page ✓  (FOOD format A "eat it differently") — FB posts queued with images
 - [x] X06 · sapporo-in-december-2026 · ODORI · page ✓  (Hokkaido · SEASON: White Illumination 46th + Munich Christmas Market 25th, new Red Brick + Nakajima Park venues) — FB posts queued · reel ✓ (sapporo-in-december-2026; -2 = "Japan's first winter light show", dinner first then lights, queued 26 Nov; -3 = KBYG "Sapporo in December: 4 things to know", queued 30 Nov)

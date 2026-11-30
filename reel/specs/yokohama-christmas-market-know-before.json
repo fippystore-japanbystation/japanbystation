@@ -1,0 +1,269 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "yokohama-christmas-market-know-before",
+ "keyword": "GLUHWEIN",
+ "music": "m_japansnacks.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Yokohama",
+  "¥500",
+  "white",
+  "15 minutes",
+  "priority"
+ ],
+ "pronounce": [
+  "Yokohama",
+  "Noritake"
+ ],
+ "promise": "The biggest Christmas market near Tokyo is at Yokohama's Red Brick Warehouse (about 60 stalls, 20 Nov–25 Dec 2026): know 5 things before you go: entry from ¥500 depending on the day (part of the site is free), white Glühwein at about 20 stalls, new live-kitchen huts, an 11 m live spruce with a light show every 15 minutes, and a web-only priority ticket that cuts the gate wait and comes with the Noritake-designed mug.",
+ "hook_candidates": [
+  {
+   "hook": "Near Tokyo: the biggest Christmas market (5 things to know)",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Yokohama's Christmas market isn't always free",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "White Glühwein at 20 stalls, near Tokyo",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "60 stalls and a light show every 15 minutes, near Tokyo",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Skip the gate queue at Yokohama's Christmas market",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (superlative surprise: the biggest market near Tokyo is in Yokohama, then 5 stacked facts)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "YOKOHAMA, NEAR TOKYO · DECEMBER",
+  "lines": [
+   "Near Tokyo: the biggest",
+   "Christmas market"
+  ]
+ },
+ "cover": {
+  "title": "Near Tokyo: the biggest|Christmas market",
+  "category": "RED BRICK WAREHOUSE, YOKOHAMA",
+  "color": "coral",
+  "clip": "cv_yk_c1.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "yk_c1.jpg"
+    ],
+    [
+     "dj_52646974705.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "The biggest Christmas market near Tokyo is in Yokohama. Here are five things to know before you go.",
+     "The biggest Christmas market near Tokyo is in Yokohama. Here are five things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "dj_52646542316.jpg"
+    ],
+    [
+     "dj_52646029847.jpg"
+    ],
+    [
+     "dj_52646790844.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it isn't always free. Entry starts at five hundred yen, depending on the day, and part of the site is free to walk in.",
+     "One: it isn't always free. Entry starts at five hundred yen, depending on the day, and part of the site is free to walk in."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Entry from ¥500",
+    "small": "depends on the day; part is free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "dj_52647013473.jpg"
+    ],
+    [
+     "dj_52646974995.jpg"
+    ],
+    [
+     "dj_52647014068.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: about twenty of the sixty stalls pour white Glühwein, a trend from Germany.",
+     "Two: about twenty of the sixty stalls pour white Glühwein, a trend from Germany."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "White Glühwein",
+    "small": "at about 20 of 60 stalls"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "dj_52646971070.jpg"
+    ],
+    [
+     "dj_52646793484.jpg"
+    ],
+    [
+     "dj_52646538661.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: at the new live-kitchen huts, sausages are grilled to order and Krapfen doughnuts are fried right in front of you.",
+     "Three: at the new live-kitchen huts, sausages are grilled to order and Krapfen doughnuts are fried right in front of you."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Live-kitchen huts",
+    "small": "sausages grilled to order"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "yk_c2.jpg"
+    ],
+    [
+     "dj_52646792689.jpg"
+    ],
+    [
+     "dj_52646540401.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the eleven-metre tree is a live spruce, with a light show every fifteen minutes.",
+     "Four: the eleven-metre tree is a live spruce, with a light show every fifteen minutes."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "11 m live spruce",
+    "small": "a light show every 15 minutes"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "dj_52646021712.jpg"
+    ],
+    [
+     "dj_52646541751.jpg"
+    ],
+    [
+     "dj_52647012408.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: book the web-only priority ticket. It cuts the wait at the gate, and it comes with the Noritake-designed mug.",
+     "Five: book the web-only priority ticket. It cuts the wait at the gate, and it comes with the Noritake-designed mug."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "5",
+    "title": "Priority ticket",
+    "small": "shorter gate wait, Noritake mug"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "dj_52647019078.jpg"
+    ],
+    [
+     "dj_52646536696.jpg"
+    ],
+    [
+     "dj_52647015758.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment GLUHWEIN for our free guide to the Christmas markets in and around Tokyo, including all nine with their dates, entry and what to eat.",
+     "Comment GLUHWEIN for our free guide to the Christmas markets in and around Tokyo, including all nine with their dates, entry and what to eat."
+    ]
+   ]
+  }
+ ],
+ "caption": "Near Tokyo: the biggest Christmas market 🎄\nYokohama Red Brick Warehouse, 20 Nov–25 Dec 2026.\nAbout 60 stalls. Save this before you go.\n\n1️⃣ It isn't always free\n🎟️ Entry from ¥500, depending on the day.\n🚶 Part of the site is free to walk in.\n\n2️⃣ Try the white Glühwein\n🍷 About 20 stalls pour it this year.\n🇩🇪 It's the new trend from Germany.\n\n3️⃣ New live-kitchen huts\n🌭 Sausages grilled to order.\n🍩 Krapfen doughnuts fried in front of you.\n\n4️⃣ The 11 m tree is a live spruce\n✨ A light show every 15 minutes.\n💡 Plus a 30 m light roof and a 20 m tunnel.\n\n5️⃣ Book the priority ticket\n⏱️ Web-only, it cuts the wait at the gate.\n☕ It comes with the Noritake-designed mug.\n\n💬 Comment GLUHWEIN for our free guide\nto the Christmas markets in and around Tokyo,\nincluding all nine with dates, entry and food.\n\n👫 Send this to whoever you're spending December in Japan with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#yokohama #yokohamachristmasmarket #redbrickwarehouse #tokyochristmas #christmasmarket #japanwinter #japantravel #japantrip\n\n📷 Dick Thomas Johnson / Wikimedia Commons, CC BY 2.0"
+}

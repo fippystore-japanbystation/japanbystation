@@ -58,3 +58,5 @@ osaka-christmas-eve-no-booking: cv_ox_h1 Umeda Hankyu concourse Christmas illumi
 kansai-everyone-vs-instead (SPLIT): kv_02 Kiyomizu-dera Nio-mon with crowd (top) / kv_03c Katsuo-ji daruma (bottom) (Wikimedia, NevinThompson CC BY-SA 4.0 / Ouppygirl CC BY-SA 4.0)
 otaru-know-before: cv_ot_03 Otaru canal at dusk in snow, gas lamp, portrait (Wikimedia, Komatta, CC BY-SA 3.0)
 sapporo-in-december-2026-3: cv_sd_05 Odori Christmas tree + light heart + TV Tower, portrait crop (Wikimedia, Sorah Fukumori, CC BY 3.0)
+yokohama-christmas-market-know-before: cv_yk_c1 Yokohama Red Brick Warehouse Christmas tree + warehouse + crowd at night, portrait crop (Wikimedia, Dick Thomas Johnson, CC BY 2.0)
+fukuoka-yatai-know-before: cv_fy_c2 Nakasu yatai ramen stall with lanterns at night, portrait crop (Wikimedia, Yoshikazu TAKADA, CC BY 2.0)

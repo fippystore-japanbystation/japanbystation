@@ -71,8 +71,11 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - [ ] minoh-falls-autumn-afternoon  (was "Minoh Falls in an afternoon")
 - [ ] sapporo-where-to-stay-first-trip  (hook "Sleep in Odori")
 - [ ] shibuya-quiet-base-yoyogi  (was "Quiet mornings near Shibuya?")
-- [ ] fukuoka-where-to-stay-first-trip  (DELETED from IG + FB on 25 Nov by Ling's request — "Sleep by the river stalls" was unclear. Re-cut later as slug fukuoka-where-to-stay-first-trip-v2 with a plain title, e.g. "Fukuoka: stay near the street food")
+- [x] fukuoka-where-to-stay-first-trip  (30 Nov ~21:00 MYT run: replaced by fukuoka-yatai-know-before — a where-to-stay hook fails the HOOK GATE, so the Fukuoka re-cut leads with the yatai as a KBYG list: cover "Fukuoka street stalls:|5 things to know", Comment YATAI; the old post was already deleted, nothing to remove) (DELETED from IG + FB on 25 Nov by Ling's request — "Sleep by the river stalls" was unclear. Re-cut later as slug fukuoka-where-to-stay-first-trip-v2 with a plain title, e.g. "Fukuoka: stay near the street food")
 - [ ] shibuya-crossing-view  (was "Shibuya Crossing: worth paying?" → add Tokyo)
 
 ## Blocked SEASON Reels (30 Nov ~17:00 MYT run)
 - [ ] christmas-in-japan-what-to-eat (CAKE): no Reel yet. Angle planned = "Japan's Christmas: 4 foods you'll only find here" (Christmas sushi set, Morihan matcha cake at Lawson, shanmeri, the Tokyo market's matcha snow-dome drink + Hokkaido venison). Blocked: no licensed photo of a Japanese Christmas sushi set, of the matcha Christmas cake or of the market drinks (Commons/Openverse checked); shanmeri only 800x600. Make it when real photos exist, or with a different angle that avoids the cake/chicken facts already used on 29–30 Nov.
+
+## Extra SEASON KBYG angles (30 Nov ~21:00 MYT run)
+- [x] yokohama-christmas-market-know-before — QUEUED: cover "Near Tokyo: the biggest|Christmas market", place RED BRICK WAREHOUSE, YOKOHAMA; 5 stacked points = entry from ¥500 (part free) · white Glühwein at about 20 of 60 stalls · live-kitchen huts · 11 m live spruce, light show every 15 min · web-only priority ticket (shorter gate wait, Noritake mug); all from tokyo-christmas-markets-2026 (updated 26 Nov); photos Dick Thomas Johnson CC BY 2.0; Comment GLUHWEIN.
