@@ -74,11 +74,12 @@ def deploy_site(msg):
 def encode(slug):
     out = os.path.join(HERE, "reel", "out")
     src, ig = os.path.join(out, slug + ".mp4"), os.path.join(out, slug + "_ig.mp4")
-    for crf, mr in (("23", "4M"), ("26", "3M"), ("28", "2500k")):
+    for crf, mr in (("24", "3M"), ("26", "2500k"), ("28", "2M"), ("30", "1500k")):   # 30 Nov: keep IG uploads ≤ 10 MB (heavy files stalled n8n)
         sh(["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "veryfast", "-crf", crf,
             "-maxrate", mr, "-bufsize", "8M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
             "-movflags", "+faststart", ig])
-        if os.path.getsize(ig) < 24 * 1024 * 1024: return ig
+        if os.path.getsize(ig) < 10 * 1024 * 1024: return ig
+    if os.path.getsize(ig) < 24 * 1024 * 1024: return ig
     raise SystemExit("video too big for Pages")
 
 
