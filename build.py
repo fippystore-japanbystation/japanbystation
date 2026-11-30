@@ -37,7 +37,7 @@ def head(title,desc):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:site_name" content="Japan by Station">
-<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -443,12 +443,12 @@ def seo(fn,h):
         tags+=f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{_ou}">\n'
     if fn in GMETA and GMETA[fn].get("hero_alt"): tags+=f'<meta property="og:image:alt" content="{html.escape(GMETA[fn]["hero_alt"])}">\n<meta name="twitter:image:alt" content="{html.escape(GMETA[fn]["hero_alt"])}">\n'
     title=html.unescape(title); desc=html.unescape(desc)
-    org={"@type":"Organization","@id":SITE+"/#org","name":"Japan by Station","alternateName":["JapanByStation","japanbystation","japanbystation.com"],"url":SITE+"/",
+    org={"@type":"Organization","@id":SITE+"/#org","name":"Japan by Station","alternateName":["JapanByStation","JbS"],"url":SITE+"/",
          "logo":{"@type":"ImageObject","url":SITE+"/icons/favicon-512.png","width":512,"height":512},
          "description":"Japan by Station is an independent English guide to Japan: quick, carefully checked answers to real trip questions, plus the local places most lists miss.",
          "sameAs":["https://www.instagram.com/japanbystation/","https://www.facebook.com/1512969825226649","https://www.pinterest.com/japanbystation/"]}
     if fn=="index.html":
-        ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":SITE+"/#website","name":"Japan by Station","alternateName":["JapanByStation","japanbystation.com"],"url":SITE+"/","inLanguage":"en","description":desc,"publisher":{"@id":SITE+"/#org"}},org]}
+        ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":SITE+"/#website","name":"Japan by Station","alternateName":"JapanByStation","url":SITE+"/","inLanguage":"en","description":desc,"publisher":{"@id":SITE+"/#org"}},org]}
     elif fn in GUIDES:
         ld={"@context":"https://schema.org","@graph":[
           {"@type":"Article","headline":title,"description":desc,"url":url,"datePublished":GMETA.get(fn,{}).get("date","2026-11-22"),"dateModified":_mod(fn),
