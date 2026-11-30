@@ -1,0 +1,45 @@
+{
+ "station": "Tokyo Station",
+ "city": "Tokyo",
+ "subtitle": "Large lockers are scarce",
+ "rows": [
+  {
+   "to": "Off the Shinkansen",
+   "sub": "Same floor as the Shinkansen gates",
+   "line": "Shinkansen",
+   "line_color": "#F08300",
+   "exit": "Yaesu North",
+   "note": "Closest · fills first, book ahead"
+  },
+  {
+   "to": "Changing JR lines",
+   "sub": "B1 by GRANSTA, inside the gates",
+   "line": "JR lines",
+   "line_color": "#008803",
+   "exit": "B1 GRANSTA",
+   "note": "900+ lockers · only 40 large"
+  },
+  {
+   "to": "Disney · Keiyo Line",
+   "sub": "Keiyo underground passage",
+   "line": "Keiyo",
+   "line_color": "#C9242F",
+   "exit": "Keiyo passage",
+   "note": "Often quieter"
+  },
+  {
+   "to": "Narita Express · Sobu",
+   "sub": "B4 Sobu underground",
+   "line": "Sobu Rapid",
+   "line_color": "#0067C0",
+   "exit": "B4",
+   "note": "Often free · hard to reach"
+  }
+ ],
+ "tips": [
+  "Away a few nights? Staffed storage ¥420/night"
+ ],
+ "checked": "26 Nov 2026",
+ "heading": "WHICH LOCKERS?",
+ "badge": "AT"
+}

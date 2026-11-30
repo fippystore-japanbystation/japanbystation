@@ -41,7 +41,7 @@ def make(spec, out):
     d.text((66, 96 + size + 4), spec["city"].upper(), font=F(28, "Medium"), fill=(170, 180, 210))
     # yellow strip
     d.rectangle([0, 250, W, 326], fill=YELLOW)
-    d.text((64, 262), "WHICH EXIT?", font=F(40), fill=NAVY)
+    d.text((64, 262), spec.get("heading", "WHICH EXIT?"), font=F(40), fill=NAVY)
     if spec.get("subtitle"):
         st = spec["subtitle"]; f = F(24, "Medium")
         d.text((W - 64 - d.textlength(st, font=f), 274), st, font=f, fill=NAVY)
@@ -55,7 +55,7 @@ def make(spec, out):
         by = y + (h - badge) // 2
         d.rounded_rectangle([bx + 22, by, bx + 22 + badge, by + badge], 18, fill=YELLOW)
         cx = bx + 22 + badge / 2
-        d.text((cx, by + 28), "EXIT", font=F(22), fill=NAVY, anchor="mm")
+        d.text((cx, by + 28), r.get("badge", spec.get("badge", "EXIT")), font=F(22), fill=NAVY, anchor="mm")
         num = str(r["exit"]).replace("Exit ", ""); fs = 54 if len(num) <= 2 else 44
         parts = num.split(" ") if (" " in num and d.textlength(num, font=F(30)) > badge - 14) else [num]
         if len(parts) == 1:

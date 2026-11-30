@@ -1,6 +1,16 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 1 Dec 2026 (google.com en/US, first SEO run of the day)
+- tokyo station luggage: storage / locker / storage service / service counter / delivery / storage size / forwarding · med · tokyo-station-coin-lockers (now with a "Which lockers?" card; covers staffed counter + same-day hotel delivery). SERP gl=us "luggage storage at tokyo station": Navitime guide, Reddit, Bounce, MATCHA, Sagawa, japantrain.net, ecbo cloak, Inside Kyoto; PAA "Can I leave luggage at Tokyo Station?" / "How much are storage lockers at Tokyo Station?" → FAQ 2 renamed to the PAA question; we're not top 8 (GSC 24 h pos 11–19).
+- tokyo station: hotel / map / to narita airport / to haneda airport / shinkansen / to kyoto station / character street / to shinjuku · high · tokyo-airport-which-train (airports), TOPICS W03 (Tokyo→Kyoto shinkansen) + SEO Character Street line already queued
+- kyoto station exit: map / exits / for taxi / exit 5 / 2 / 6 / 1 / with elevator · med · kyoto-station-which-exit (has the exit card; "exit 1–6" are likely subway/Porta numbers → don't chase)
+- shin osaka station: to kyoto / to namba / map / to dotonbori / directory / to osaka station / address / luggage storage · high · shin-osaka-vs-osaka-station, shin-osaka-station-food-and-lockers; to kyoto = TOPICS SEO line already queued
+- osaka station lockers: and luggage storage / map / price / how long · med · osaka-station-coin-lockers (covers all four)
+- sapporo station / hakata station: unchanged from 30 Nov
+- BRAND (gl=us, no quotes): "japan by station" → #1 home, #3 /about, #5 Instagram; site name shown as "japanbystation.com"
+- Bing (data to 28 Nov): 8 imp, 0 clicks; all Shin-Osaka vs Osaka Station questions + "shin kokusai mita osaka … nearest station exit" (1, pos 5)
+
 ## Autocomplete refresh 30 Nov 2026 (google.com en/US, first SEO run of the day)
 - sapporo station: hotel / to new chitose airport / to otaru station / map / to hakodate station / luggage storage / lockers / stamp / restaurants / to tokyo station · med · sapporo-where-to-stay-first-trip, new-chitose-airport-to-sapporo, otaru-from-sapporo-half-day-or-overnight, sapporo-station-which-exit, sapporo-station-coin-lockers, food-near-sapporo-station · to hakodate = none → TOPICS SEO line added
 - hakata station: japan / to fukuoka airport / fukuoka / hotels / kyoto / to nagasaki station / to sasebo / to hiroshima / luggage storage / shops · med · hakata-station-which-exit (airport FAQ), fukuoka-where-to-stay-first-trip, hakata-station-coin-lockers · to nagasaki = none → TOPICS SEO line added
