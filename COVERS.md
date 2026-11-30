@@ -55,3 +55,5 @@ nabana-no-sato-know-before: cv_nb_07 golden Hana Kairo light tunnel with visitor
 jigokudani-snow-monkeys: p_18384680 monkeys bathing in the hot spring (Pexels, Zane)
 kyoto-station-and-around (route Reel): ky_02 Senbon torii path, empty, portrait (Wikimedia, Josep M. Gracia, CC BY-SA 4.0)
 osaka-christmas-eve-no-booking: cv_ox_h1 Umeda Hankyu concourse Christmas illumination, crowd (Wikimedia, Tokumeigakarinoaoshima, CC BY-SA 4.0)
+kansai-everyone-vs-instead (SPLIT): kv_02 Kiyomizu-dera Nio-mon with crowd (top) / kv_03c Katsuo-ji daruma (bottom) (Wikimedia, NevinThompson CC BY-SA 4.0 / Ouppygirl CC BY-SA 4.0)
+otaru-know-before: cv_ot_03 Otaru canal at dusk in snow, gas lamp, portrait (Wikimedia, Komatta, CC BY-SA 3.0)

@@ -1,0 +1,264 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "otaru-know-before",
+ "keyword": "OTARU",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "half a day",
+  "four",
+  "seafood bowl",
+  "free",
+  "online"
+ ],
+ "pronounce": [
+  "Sankaku",
+  "Takinami"
+ ],
+ "promise": "Before a winter day trip to Otaru from Sapporo, know 5 things: half a day is enough because the canal lamps come on by about 4 pm, the seafood-bowl market is next to the station, Takinami gives out numbered tickets that can run out, the Bank of Japan museum is free, and canal-cruise tickets are sold online only.",
+ "hook_candidates": [
+  {
+   "hook": "Otaru, Japan: 5 things to know before you go",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Otaru in winter: you don't need a hotel",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Otaru's canal lamps come on at 4 pm in winter",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "41 minutes from Sapporo: Japan's snowy canal town",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Most people stay the night in Otaru. In winter, don't.",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (list + surprise first: half a day is enough in winter)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "OTARU, NEAR SAPPORO · WINTER",
+  "lines": [
+   "Otaru, Japan:",
+   "5 things to know",
+   "before you go"
+  ]
+ },
+ "cover": {
+  "title": "Otaru, Japan:|5 things to know",
+  "category": "OTARU CANAL, HOKKAIDO",
+  "color": "sky",
+  "clip": "cv_ot_03.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ot_03.jpg"
+    ],
+    [
+     "ot_00.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Otaru, Japan, the snowy canal town near Sapporo: five things to know before you go.",
+     "Otaru, Japan, the snowy canal town near Sapporo: five things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ot_05.jpg"
+    ],
+    [
+     "ot_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: in winter, half a day is enough. The canal's gas lamps come on by about four.",
+     "One: in winter, half a day is enough. The canal's gas lamps come on by about four."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Half a day is enough",
+    "small": "lamps on by about 4 pm in winter"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ot_14.jpg"
+    ],
+    [
+     "ot_13.jpg"
+    ],
+    [
+     "ot_15.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: breakfast is a seafood bowl at Sankaku Market, a minute from the station.",
+     "Two: breakfast is a seafood bowl at Sankaku Market, a minute from the station."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Sankaku Market",
+    "small": "seafood bowls by the station"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ot_11.jpg"
+    ],
+    [
+     "ot_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Takinami takes no bookings. You get a numbered ticket, and they can run out, so go early.",
+     "Three: Takinami takes no bookings. You get a numbered ticket, and they can run out, so go early."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "3",
+    "title": "Go early to Takinami",
+    "small": "numbered tickets, no bookings"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ot_16.jpg"
+    ],
+    [
+     "ot_17.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the old Bank of Japan building is a free museum. It's closed on Wednesdays.",
+     "Four: the old Bank of Japan building is a free museum. It's closed on Wednesdays."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "4",
+    "title": "A free bank museum",
+    "small": "closed Wednesdays"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "ot_08.jpg"
+    ],
+    [
+     "ot_01.jpg"
+    ],
+    [
+     "ot_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: the forty-minute canal cruise costs two thousand yen, with heated seats in winter. Tickets are sold online only.",
+     "Five: the forty-minute canal cruise costs two thousand yen, with heated seats in winter. Tickets are sold online only."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Cruise tickets online",
+    "small": "40 min, ¥2,000, no counter sales"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ot_20.jpg"
+    ],
+    [
+     "ot_09.jpg"
+    ],
+    [
+     "ot_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment OTARU for our free guide to Otaru,",
+     "Comment OTARU for our free guide to Otaru,"
+    ],
+    [
+     "including a winter half-day route and where to eat sushi.",
+     "including a winter half-day route and where to eat sushi."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru, Japan: 5 things to know ❄️\nThe snowy canal town, 41 minutes from Sapporo.\nSave this for your Hokkaido trip.\n\n1️⃣ In winter, half a day is enough\n🏮 The canal's gas lamps come on by about 4 pm.\n🌇 Sapporo's sunset is about 16:00 all December.\n\n2️⃣ Seafood bowl at Sankaku Market\n🦀 About 20 seafood shops and eateries.\n🚉 A minute from JR Otaru Station.\n\n3️⃣ Go early to Takinami\n🎟️ No bookings: you take a numbered ticket.\n⚠️ On busy days the tickets run out.\n\n4️⃣ A free bank museum\n🏛️ The Bank of Japan Otaru Museum.\n📅 Closed on Wednesdays.\n\n5️⃣ Book the canal cruise online\n🛶 40 minutes, ¥2,000, heated seats in winter.\n💻 Online only, no counter sales.\n\n💬 Comment OTARU for our free guide\nto Otaru, including a winter half-day route\nand where to eat sushi.\n\n👫 Send this to whoever you're going to Hokkaido with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#otaru #otarucanal #hokkaido #sapporo #hokkaidotravel #japanwinter #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/otaru-from-sapporo-half-day-or-overnight"
+}

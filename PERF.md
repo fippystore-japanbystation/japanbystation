@@ -160,6 +160,7 @@ Next experiments
 |---|---|---|---|---|---|---|---|---|
 | tokyo-everyone-vs-instead (4 pairs, Comment TOKYO) | expected 29 Nov ~23:25 MYT | | | | | | | |
 | osaka-everyone-vs-instead (4 pairs, Kuromon → Kizu first, Comment MARKET) | expected 30 Nov ~10:45 MYT | | | | | | | |
+| kansai-everyone-vs-instead (4 pairs, Kiyomizu → Katsuo-ji first, Comment DARUMA) | queued 30 Nov ~13:30 → expected ≈ 1 Dec 07:35 MYT (8th unposted) | | | | | | | |
 
 
 ## ROUTE TEST (route-card carousels, started 26 Nov; key metrics = saves + shares)
