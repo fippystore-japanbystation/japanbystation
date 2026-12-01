@@ -248,6 +248,52 @@ for _s,_m in GMETA.items():
         _h,_c,_b=pages[_s]
         _i=_b.find('<section class="wrap sec faq"')
         pages[_s]=(_h,_c,(_b[:_i]+_blocks+_b[_i:]) if _i>=0 else _b+_blocks)
+# ---- KEEP READING (Ling, 1 Dec: "focus: can people read 3 pages?") — station chips under the quick answer + one photo "Next up" card mid-article + photo thumbs in "More around"
+def _emo(sl):
+    sl=sl.lower()
+    for k,e in (("food","🍜"),("eat","🍜"),("locker","🧳"),("luggage","🧳"),("exit","🚪"),("which","🚪"),("stay","🛏"),("hotel","🛏"),("christmas","🎄"),("market","🎄"),("day-trip","🚆"),("airport","✈️"),("to-","🚆")):
+        if k in sl: return e
+    return "📍"
+def _short(t):
+    t=re.split(r'[:?(]',t)[0].strip(); return t if len(t)<=34 else t[:32].rsplit(' ',1)[0]+'…'
+def _thumb(m,w=400):
+    h=str(m.get("hero",""));return h if h.startswith("http") else f'https://images.pexels.com/photos/{h}/pexels-photo-{h}.jpeg?auto=compress&cs=tinysrgb&w={w}'
+_KR_CSS='<style>.kr-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px 0 2px;padding-bottom:4px}.kr-chips::-webkit-scrollbar{display:none}.kr-chips a{flex:0 0 auto;background:#fff;border:2px solid #221D19;border-radius:999px;padding:7px 12px;font-weight:800;font-size:14px;color:#221D19;text-decoration:none;box-shadow:2px 2px 0 #221D19;white-space:nowrap}.kr-chips a.y{background:#FFD23F}.kr-lab{font-size:13px;font-weight:700;opacity:.7;margin:12px 0 0}.kr-next{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #221D19;border-radius:18px;padding:10px;margin:26px 0;text-decoration:none;color:#221D19;box-shadow:4px 4px 0 #F0806A}.kr-next img{width:96px;height:96px;object-fit:cover;border-radius:12px;flex:0 0 auto}.kr-next small{display:block;font-weight:800;color:#C9553E;font-size:12px;letter-spacing:.04em;text-transform:uppercase}.kr-next b{display:block;font-size:16px;line-height:1.3;margin:3px 0}.kr-next span{font-size:13px;opacity:.8}.around-list img{width:64px;height:64px;object-fit:cover;border-radius:10px;float:left;margin:0 12px 4px 0}.around-list li{overflow:hidden}</style>'
+_HUNG={x["food"]+".html" for x in (_HST if "_HST" in dir() else [])}
+for _s,_m in list(GMETA.items()):
+    if _s not in pages: continue
+    _h,_c,_b=pages[_s]
+    if 'kr-chips' in _b: continue
+    _sts=(_m.get("stations") or _ST.get(_s[:-5]) or [])
+    _pool=[]
+    for _st in _sts[:2]:
+        for o in _CL.get(_st,[]):
+            if o!=_s and o not in _pool: _pool.append(o)
+    _same=[k for k,g in sorted(GMETA.items(),key=lambda kv:kv[1].get("date",""),reverse=True) if g.get("city")==_m.get("city") and k!=_s and k not in _pool]
+    _chips=""
+    if _pool:
+        _lab=_sts[0] if any(w in _sts[0] for w in ("Airport","Station","Day trips")) else _sts[0]+" Station"
+        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _pool[:5])
+        _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a></div>' 
+    elif _same:
+        _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
+    if _chips:
+        _i=_b.find('</header>')
+        if _i>0: _b=_b[:_i]+_chips+_b[_i:]
+    _nx=(_pool+_same)[:1]
+    if _nx:
+        o=_nx[0]; g=GMETA[o]
+        _card=f'<a class="kr-next" href="{o}"><img src="{_thumb(g)}" alt="{html.escape(g.get("hero_alt",g["title"]))}" width="96" height="96" loading="lazy"><span><small>Next up</small><b>{html.escape(g["title"])}</b><span>{html.escape((g.get("card") or g.get("desc",""))[:90])}</span></span></a>'
+        _hs=[mm.start() for mm in re.finditer(r'<h2[\s>]',_b)]
+        _hdr=_b.find('</header>')
+        _hs=[x for x in _hs if x>_hdr]
+        if len(_hs)>=3: _b=_b[:_hs[2]]+_card+_b[_hs[2]:]
+    # thumbs in "More around" lists
+    def _addimg(mm):
+        o=mm.group(1)
+        return f'<li><a href="{o}"><img src="{_thumb(GMETA[o],200)}" alt="{html.escape(GMETA[o].get("hero_alt") or GMETA[o]["title"])}" width="64" height="64" loading="lazy">' if o in GMETA else mm.group(0)
+    _b=re.sub(r'<li><a href="([a-z0-9-]+\.html)">',_addimg,_b)
+    pages[_s]=(_h,_c,_b+_KR_CSS)
 # ---- Follow block (Ling 25 Nov: grow FB to 5,000 followers; turn website readers into followers)
 _FOLLOW=('<section class="wrap sec follow-us" aria-label="Follow Japan by Station"><p><b>Planning Japan?</b> We share one useful station tip a day, plus December markets and lights. '
          '<a class="fb" href="https://www.facebook.com/1512969825226649" target="_blank" rel="noopener">Follow on Facebook</a> '
