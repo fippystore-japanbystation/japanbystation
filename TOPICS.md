@@ -26,11 +26,11 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] CF10 · Fukuoka · = B06 · fukuoka-half-day-dazaifu-yanagawa-itoshima · YANAGAWA · page ✓ (1 Dec: Tenjin–Dazaifu 28–29 min ¥480; Yanagawa 49 min ¥960 + boat from ¥1,800, kotatsu-bune Dec–Feb; Nishitetsu D&Y pack ¥3,730/¥3,620 vs ~¥4,020; Itoshima oyster huts Oct–~Apr, Fukuyoshi port 12 min from JR Fukuyoshi (54–66 min ¥960); one more = Shineimaru Sasaki free weekday shuttle; 5 CC photos; Fukuoka guides now 8 ✓ target)
 - [~] 2 Dec 07:43 CF11 · Nara · = brief 35 Naramachi at 4 p.m.: old merchant streets, sake, and a quiet hour after the day-trippers leave
 - [~] 2 Dec 07:43 CF12 · Nagoya · = D08 JR Nagoya Takashimaya food hall: Nagoya specialties and sweets on top of the station
-- [~] 2 Dec 07:43 CF13 · Hiroshima · Miyajima: the floating torii at high vs low tide (tide tables), ferry JR vs Matsudai, deer, momiji manju
+- [ ] CF13 · Hiroshima · Miyajima: the floating torii at high vs low tide (tide tables), ferry JR vs Matsudai, deer, momiji manju (2 Dec: skipped for now — tides + JR ferry already covered on hiroshima-miyajima-one-day; do it as a distinct on-the-island angle or an UPDATE of that page)
 - [ ] CF14 · Okinawa · Naha Airport to Kokusai-dori: Yui Rail, which station, IC cards, how long with luggage
 - [ ] CF15 · Nara · Todai-ji, Kasuga Taisha and Isuien: one walking loop from Kintetsu-Nara, how long, entry fees (official sites)
 - [ ] CF16 · Nagoya · Nagoya Castle and Osu shopping street: half a day from Nagoya Station, subway, tickets
-- [ ] CF17 · Hiroshima · Hiroshima Station: which exit (new station building, tram on the 2nd floor from 2025), lockers, food
+- [~] 2 Dec 07:50 CF17 · Hiroshima · Hiroshima Station: which exit (new station building, tram on the 2nd floor from 2025), lockers, food
 - [ ] CF18 · Okinawa · Churaumi Aquarium from Naha without a car: express bus, time, fare, tickets
 - [ ] CF19 · Nara · Nara in winter: Wakakusa-yama, Kasuga lanterns (Mantoro), what's on December–February (official calendar)
 - [ ] CF20 · Nagoya · Nagoya to Ghibli Park: Linimo or bus, time, tickets you must book ahead (official site)
