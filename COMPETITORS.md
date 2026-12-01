@@ -14,11 +14,11 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 | 5 | @paolofromtokyo | 167K | creator, Tokyo (1 Reel since Sept → candidate to drop) | 30 Nov |
 | 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check) | 30 Nov |
 | 7 | @visitjapanjp | 665K | official tourism (many Reels look boosted) | 30 Nov |
-| 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 26 Nov |
-| 9 | @japantravelcom | 393K | publisher + creator collabs | 26 Nov |
-| 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 26 Nov |
+| 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 1 Dec |
+| 9 | @japantravelcom | 393K | publisher + creator collabs | 1 Dec |
+| 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 1 Dec |
 | 11–12 | (find 2 more small fast-growing English accounts next run; @osakafinder checked 26 Nov = private, 0 posts → dropped) | | | |
-Next rotation (1 Dec): #8 @tokyo.explores, #9 @japantravelcom, #10 @mainichilatte + find 2 new small fast-growing English accounts (replace @paolofromtokyo/@abroadinjapan if they stay inactive). 2 Dec: #1–#3.
+Next rotation (2 Dec): #1 @japan.explores, #2 @tokyocheapo, #3 @tabimawari + find 2 new small fast-growing English accounts (not done 1 Dec: run time went to a slow stats webhook and a slow FB feed). 3 Dec: #4–#7.
 FB pages for text samples (found 30 Nov via FB page search, read-only): japan-guide.com (facebook.com/japanguidecom, 104K, active) is the best new one; Kyoto Japan Travel Guide, Japan Hoppers, JapanFor2 are dormant/dead (don't revisit).
 Handles marked "verify" come from web lists and haven't been opened yet; replace any that turn out non-English or inactive.
 
@@ -45,6 +45,10 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - 30 Nov · @paolofromtokyo (167K) · 1 new Reel since Sept: Thanksgiving + own soy-sauce product 36K (~1.8× his ~20K median) · no format learning.
 - 30 Nov · @abroadinjapan (456K) · no new Reels since the 25 Nov check.
 
+- 1 Dec · @japantravelcom (393K) · recent median ~14K · DgOjrYQt_ep 42K (~3×) = collab with the Tokyo Station operator: "4 vegan spots inside Tokyo Station", each pick with 📍 floor + "inside / outside the ticket gates", ends "save this for your next trip" · DgMnHEnz5-E (the @mainichilatte "10 things in a week" collab) grew 3.5K → 33.6K (~2.4×) in a week → young Reels keep growing · DgYbm13T5vf 600 (1 day, young) · learning: a STATION-INSIDE list with gate side for each pick = our niche (PERF E14).
+- 1 Dec · @tokyo.explores (1.5M) · recent median ~60K (3 pinned excluded) · DgRpereBz8c 402K (~6.5×) = reposted creator: Hokkaido winter clip at New Chitose Airport, caption "me, you & Hokkaido 2027? tag someone you'd share this winter with" · DgTfOLKTW2e 83.5K (~1.4×) · lowest: DgL9-B3sV_h 13.4K = "Where to go in Kamakura!" + hashtags only (generic opener) · learning: Hokkaido snow + "tag the person" CTA wins in late Nov/Dec on aggregators (2nd account after @japan_walker_); generic "where to go in X!" loses.
+- 1 Dec · @mainichilatte (28.8K) · recent median ~33K (newest young) · DgKCsjozStg 93.1K (~2.8×) = "POV: you're at <theme park> during <character> week" + full how-to-get-tickets block for overseas visitors (lottery dates, when you hear back) in the caption · DgZwh78tqzm 2.4K (hours old) · learning: POV opener + a dated special week + the practical "how foreigners actually get in" detail in the caption; matches "dated event wins" (now 3 accounts).
+
 ## Patterns seen (need ≥ 2 accounts before calling it a pattern)
 - Timely/seasonal "is back / this week / dates inside" beats evergreen (Tokyo Cheapo 2/2 top Reels + FB; mainichilatte dated event 3×; our own Christmas-markets Reel 817). PATTERN (26 Nov).
 - Selling / sponsored / lead-magnet Reels = lowest views on 6 accounts (29 Nov: + @japan.explores tag-list vlog; @tabimawari lead magnet again) (tabimawari, abroadinjapan, japan_walker_, tokyo.explores, mainichilatte). PATTERN (25–26 Nov).
@@ -52,5 +56,6 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - "Near the famous X, go to Y instead/as well" (30 Nov): @japan_walker_ Engyoji 2× + our own Shibuya Sky contrast Reel on FB 1,075 (5×) + Kuromon split 607 on IG in 6 h. Part of the crowd-contrast pattern.
 - FREE + hands-on activity (Katsuo-ji free daruma stamp rally) = 4.5–16× on 2 accounts (the same Reel, collab). Early.
 - Food-craft performance + "share this with <person>" CTA wins on the big aggregators (tokyo.explores 2 of top 2; japan.explores 24 Nov). 2 accounts, same network.
-- Winter/snow scenery wins in late November (japan_walker_ Hokkaido 5.5×; our own Sapporo Reels lead). 1 competitor + our early signal.
+- Winter/snow Hokkaido wins in late Nov–Dec: japan_walker_ Hokkaido 5.5×; tokyo.explores New Chitose winter repost ~6.5× (1 Dec); our own Otaru LIST 1,189 / 14 s watch. PATTERN (2 accounts + ours, 1 Dec).
+- Station-inside list with gate side (japantravelcom × Tokyo Station City 3×, 1 Dec) + japan-guide.com FB station-fee rule 25× (30 Nov): 2 accounts, 2 formats → station-specific practical detail wins. Early.
 - Specific surprising fact/number or a strong honest superlative in the first line beats generic "ready to see…?" openers (visitjapanjp, abroadinjapan). 2 accounts.

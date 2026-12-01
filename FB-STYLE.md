@@ -85,6 +85,16 @@ Progress (29 Nov): 56 usable samples from 15 pages (24–29 Nov). No new pages c
 - 30 Nov · JapanFor2 (11K; NEW, dormant since 2024) · history/background-first openers ("X has a long history dating back…") · 0–9 · dead
 Re-checks 30 Nov: JapanTravel overtourism 28K → 29.8K / 1.3K shares; "one stop early" 83 → 102; prison video 217 → 238; "no need to fly to Europe" 358 → 391.
 Progress (30 Nov): 68 usable samples from 19 pages (4 new pages today; 3 of them dormant/dead, which itself confirms the "never" list).
+- 1 Dec · japan-guide.com (104K, usual ~20–55) · timely status: Kyoto's autumn colours reaching peak "as of <date>", named areas, photos · 239 / 1 / 19 shares · ~6× usual
+- 1 Dec · japan-guide.com · 4-word status line "Tokyo is turning gold." + ginkgo photos (≈ 6 days old) · 269 / 6 / 28 · ~6× → a SHORT line works when it is a live, timely status, not just mood
+- 1 Dec · japan-guide.com · "Tokyo's autumn colours have reached overall peak!" + photos (hours old) · 17 / 2 · too young; re-check
+- 1 Dec · JapanTravel (212K) · "Planning a trip this December? Send this to your travel buddy and pick one" + 7-photo December events carousel · no reactions yet (very new); re-check 3 Dec → tests "send to a friend + pick one" CTA
+- 1 Dec · Tokyo Cheapo (141K, usual ~15–60) · "Let's keep things positive…" + "9 Tokyo things we're thankful for" carousel (1 day) · ~17 · usual
+- 1 Dec · Japan Cheapo (7.1K, usual 1–2) · "<city> doesn't skimp on Christmas": markets are back, clustered around 2 stations · 1 / 1 · usual
+- 1 Dec · Japan Cheapo · mood opener "'tis the season of light-ups, markets and snow" · 1 · usual
+Re-checks 1 Dec: JapanTravel prison video 238 → 261 / 29 shares; "no need to fly to Europe" 391 → 418 / 30 shares; "hate long travel days" 1.2K / 54 shares (flat); japan-guide Shuri Castle 54 (flat), November news roundup 24 / 6 (flat).
+Progress (1 Dec): 75 usable samples from 19 pages (7 new today from 4 pages; FB page feeds loaded only with real wheel-scrolling, so fewer than the 10–12 target). New learning: timely STATUS posts ("as of <date>, peak in <named place>") are japan-guide's 2nd and 3rd best posts this month (~6×) → supports hook B (timely/dated) and shows a very short first line is fine when it is news.
+
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.
 
@@ -110,6 +120,7 @@ STILL UNPROVEN (keep testing, don't treat as rules): length 40–120 words (rule
 - NEW candidate hook D = STATION RULE / "how it really works" surprise (japan-guide.com 996 / 124 shares, ~25× usual, video). Our niche exactly. 1 page so far → [E]; tested in PERF E11.
 - Encyclopedic or history-first openers and bare URLs: 0–9 on 3 more pages → rule 4 ("Never") now seen on 11 pages.
 - OWN PAGE, first real signal: the CONTRAST hook (style A) as an FB REEL ("Everyone goes to Shibuya Sky. Go here instead") = 1,075 views / 8 reactions, 5× any other FB item → rule 2A is now backed by competitors AND (n = 1) our own page. Style B text post fb-excursion-2 (no link) got 25 views (best text post since 24 Nov, still tiny).
+1 Dec OWN-PAGE UPDATE: Page 6 followers. The 3 biggest FB items are Reels (Shibuya Sky contrast 2,025 views; Tunnel of lights 388; Otaru 375); text posts 0–32 views (fb-excursion-2 32; fb-sapporo-2 10 views, 1 reaction, 2 clicks = first text-post clicks). Still no own-page verdict on text styles; Profile v1 stays the default. Candidate addition [E, 1 page]: a timely STATUS line ("as of <date>, <place> is at peak") as a hook-B variant for December (illumination status, first snow, market opening days).
 DECISION: Facebook writer uses style A by default, B for December dated items, C for video-led posts; ~70% no-link. Re-run the own-page A/B/C comparison only when the Page has ≥ 200 followers (text posts start reaching people). Until then FB effort goes into Reels (PERF E9, E10).
 
 ## Profile v1 (26 Nov; 46 samples / 14 pages + our own 22 posts) — the Facebook writer uses THIS from 27 Nov

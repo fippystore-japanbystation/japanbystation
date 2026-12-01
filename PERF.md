@@ -3,9 +3,9 @@ Snapshots: perf/<date>.json (from n8n read-only endpoint http://localhost:5678/w
 Rule: patterns need samples. Compare like with like (same format, similar posting slot, similar age ≥ 48 h). Call something a pattern only with ≥ 3 posts on each side; until then write "early signal".
 
 ## Goals (updated daily)
-- **30 Nov 20:17 MYT: FB Page followers 3 / 5,000 (29 Nov: 2 → +1) · website 104 visits in 24 h / 1,000 (29 Nov run: 36 → ×2.9; Cloudflare +189%)** · IG 25 followers (29 Nov 21 → +4).
-- 29 Nov: FB 2 · web 36 · IG 21. 26 Nov: FB 2 · web 65 · IG 15. 25 Nov: FB 1 · web 87 · IG 11. (No runs 27–28 Nov.)
-- Checkpoint 31 Dec: FB 500 · web 300/day. Needed pace: FB ≈ +16/day (actual +1/day) → OFF pace. Web: 104 incl. Malaysia 29 (likely own checks) → ~75 outside visits (best day so far; needs ×4) → OFF pace but moving.
+- **1 Dec 20:20 MYT: FB Page followers 6 / 5,000 (30 Nov: 3 → +3, best day so far) · website 94 visits in 24 h / 1,000 (30 Nov: 104 → −10%)** · IG 29 followers (30 Nov 25 → +4).
+- 30 Nov: FB 3 · web 104 · IG 25. 29 Nov: FB 2 · web 36 · IG 21. 26 Nov: FB 2 · web 65 · IG 15. 25 Nov: FB 1 · web 87 · IG 11.
+- Checkpoint 31 Dec: FB 500 · web 300/day. Needed pace: FB ≈ +16/day for 30 days (actual +3 today, +1/day before) → OFF pace. Web: 94 incl. Malaysia 27 (likely own checks) → ~67 outside visits (needs ×4.5) → OFF pace, flat vs yesterday.
 
 ## Status (26 Nov, 20:17 MYT snapshot perf/2026-11-26.json)
 - IG: 22 Reels, 15 followers. FB: 41 items (19 Reels, 22 text/photo posts), 2 followers.
@@ -14,6 +14,33 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - Website (Cloudflare, last 24 h, bots excluded): 65 visits, 69 page views. Referrers: direct 37, www.facebook.com 17, m.facebook.com 10, google 1. Top paths: / 16, kyoto-in-december-2026 8, osaka-christmas-markets-2026 6, tokyo-christmas-markets-2026 5, shinjuku-two-hours-before-dinner 4 (again = exactly the guides our newest FB posts link to). Countries: Malaysia 28, US 25, Ireland 6. Devices: Windows desktop 51 of 65.
 - ⚠ FB→web is still UNVERIFIED and now looks mostly non-human: 27 "facebook.com" visits in 24 h, while the FB API shows 0–3 views and 0 clicks on every link post. GA4 (28 days to 25 Nov): 124 sessions; Organic Social 56 sessions with ~1 s average engagement; Organic Search 5 sessions, 10 s. A 1-second "visit" is a link-preview/scan or a bounce, not a reader. Malaysia (28) is probably our own team checking pages. Honest reading: real human visits are a small fraction of 65.
 - Pinterest: no new data this run.
+
+## Snapshot 1 Dec 20:20 MYT (perf/2026-12-01.json, stats webhook 12:20 UTC — the webhook took ~2 min to answer today)
+New / changed since 30 Nov (age · IG reach · avg watch s · saves · shares · FB plays/views):
+| Reel | type | age | IG reach | watch | saves | shares | FB |
+|---|---|---|---|---|---|---|---|
+| Otaru, Japan: 5 things to know | LIST + winter | 16 h | **1,189** | **14.1** | **39** | 14 | 358 plays / 375 views, 2 reactions |
+| Everyone goes to Kuromon. Go here instead (SPLIT) | CONTRAST pairs | 30 h | **1,440** (+833) | 5.9 | **39** | 14 | 3 (stuck) |
+| Japan's Christmas chicken: 4 local picks | LIST + Christmas | 34 h | 1,273 | 8.0 | 12 | 10 | 21 (stuck) |
+| Tokyo Christmas cake: 5 things to know | LIST + Christmas | 40 h | 1,505 | 8.8 | 13 | 13 | 192 |
+| Sapporo in December: 4 things to know | LIST + winter | 10 h | 566 | **13.7** | 10 | 4 | 3 (stuck?) |
+| Kyoto in December: 4 dates to plan around | LIST + season | 28 h | 310 | 9.3 | 5 | 1 | 173 |
+| Japan's snow monkeys: 5 things to know | LIST + winter | 23 h | 264 | 13.9 | 4 | 1 | 261 |
+| Everyone goes to Kiyomizu-dera. Go here instead (SPLIT) | CONTRAST pairs | 13 h | 255 | 5.8 | 7 | 0 | 1 (stuck) |
+| Kyoto: 3 easy walks (ROUTE REEL) | route 9:16 | 19 h | 161 | 3.5 | 3 | 2 | 184 |
+| Christmas Eve in Osaka: no booking needed | single answer + Christmas | 21 h | 152 | 5.9 | 1 | 0 | 43 |
+| Japan's tunnel of lights: 5 things to know | LIST + season | 26 h | 131 | 4.0 | 4 | 0 | **360 / 388 views** |
+| Fukuoka street-food stalls: 5 things to know | LIST + food | 4 h | 140 | 6.7 | 2 | 0 | 77 |
+| Osaka Christmas cake: 5 things to know | LIST + Christmas | 2 h | 142 | 6.5 | 0 | 0 | 11 |
+| Near Tokyo: the biggest Christmas market | single place + Christmas | 6 h | 122 | 3.7 | 0 | 0 | 1 (stuck?) |
+- Best IG (24 h): Otaru "5 things to know" 1,189 reach / 39 saves / 14.1 s watch in 16 h = best watch time and best saves-per-hour we have had. Kuromon split grew to 1,440 / 39 saves. Worst ≥ 20 h: Tunnel of lights 131 (but 388 on FB), Christmas Eve Osaka 152, Kyoto walks 161.
+- Best FB: "Everyone goes to Shibuya Sky" keeps growing: 1,075 → 2,025 views (1,811 plays) in 43 h, 8 reactions, 1 share. Then Tunnel of lights 388 and Otaru 375 (both ~2× the usual ~200 test). Worst FB: Kiyomizu split 1, Kuromon split 3, Near-Tokyo market 1, Sapporo December 3.
+- FB text/photo posts: fb-excursion-2 (no link, "Going from Tokyo to Lake Kawaguchi?") 32 views (still our best text post); fb-sapporo-2 ("Sapporo in winter is magical… 4-step checklist", deep informative, no link) 10 views, 1 reaction, **2 clicks** (first clicks on a text post); fb-ropeway-2 ("The classic Hakone mistake?", mistake/fix, 7 h) 0; fb-inari-1 (Fushimi Inari dawn, 1 h) 0. fb-queue items still carry no "type"/"style" fields → tagged by hand (sapporo-2 / excursion-2 / ropeway-2 / inari-1 = deep informative, no link).
+- Website (Cloudflare, 24 h, bots excluded): 94 visits / 98 page views. Referrers: direct 44, m.facebook.com 26, www.facebook.com 18, l.facebook.com 1, google 3. Countries: US 34, Malaysia 27, Ireland 8, Sweden 8, Canada 7, Japan 5. Devices: desktop 50, mobile 40, tablet 4. Top paths: minoh-falls-to-katsuoji-walk-or-bus 11 (Kiyomizu→Katsuo-ji split Reel, "Comment DARUMA"), fushimi-inari-dawn-day-or-after-dark 10, osaka-christmas-food-2026 9 (chicken / Christmas Eve / cake Reels), sapporo-in-december-2026 8 (Sapporo December Reel), fukuoka-yatai-how-they-work 7 (Fukuoka Reel, 4 h old). 3rd day in a row the top pages = the newest Reels' topics, while FB post_clicks stay 0–2 → website visits come from Reels (likely IG comment-keyword DMs / bio + FB in-app), not from text posts. GA4 not checked this run.
+- Follows by post type (no per-post follow data): FB +3 on the day Shibuya Sky contrast went 1,075 → 2,025 and Otaru / Tunnel of lights reached ~380 each — the 3 biggest FB items. IG +4 while Otaru, Kuromon split and the Christmas LIST Reels each passed 1,000 reach. Likely, not proven.
+- FB "stuck" Reels: now 8 of 27 Reels ≥ 8 h old under 50 plays. NEW early signal 9 (below): 6 of 10 FB Reels posted 07:00–15:00 MYT got stuck vs 2 of 17 posted at other times. Music is NOT the common factor (stuck and unstuck Reels share the same tracks, e.g. m_tokyostroll on both Shibuya split 1,811 and Kiyomizu split 1) → E12 answered for music.
+- PACE TEST: KIX B 259 / 2 saves at 54 h vs A 162 final → B 1.6×. Kawaguchiko A 425 / 4 saves at 50 h vs B 1,394 / 38 → B 3.3×. 2 of 2 pairs favour B; Narita B not posted yet at snapshot (expected 21:35 MYT). Verdict 3 Dec.
+- SPLIT TEST (3 pairs now): Tokyo/Shibuya Sky IG 203 / 5 saves but FB 2,025; Osaka/Kuromon IG 1,440 / 39 saves / 14 shares but FB 3; Kansai/Kiyomizu IG 255 / 7 saves at 13 h, FB 1. On IG 2 of 3 are above our usual; on FB 1 of 3 is our best item ever and 2 of 3 are stuck (both posted 07:30–14:30 MYT, see signal 9).
 
 ## Snapshot 30 Nov 20:17 MYT (perf/2026-11-30.json, stats webhook 12:17 UTC)
 New / changed since 29 Nov (age at snapshot · IG reach · avg watch s · saves · shares · FB plays):
@@ -134,9 +161,16 @@ P3 (29 Nov, IG Reels, v4 format, posted 26–27 Nov, n = 3 LIST v 6 single-answe
 6. FB Reels: 4 of 19 stuck near 0 views (see FB). Unexplained. (30 Nov: 7 of 32 stuck + 2 young candidates.)
 7. (30 Nov) CONTRAST pair on FB: "Everyone goes to Shibuya Sky. Go here instead" = 1,075 FB views / 8 reactions vs ~200 for every other unstuck FB Reel (n = 1). Same idea is the strongest competitor pattern (4 accounts). The IG result of the same Reel was weak (196) → the platforms may reward different hooks.
 8. (30 Nov) LIST + Christmas keeps repeating on IG: 5 of 5 Christmas "N things / N picks" Reels at 769–1,345 reach (2 still < 24 h). Close to a pattern (P3 confound: topic and format move together).
+9. (1 Dec) FB Reel POSTING SLOT: 6 of 10 FB Reels posted 07:00–15:00 MYT got stuck under 50 plays (Kiyomizu split 1, Sapporo Dec 3, Kuromon split 3, chicken 21, Osaka lights 25, temple bell 49) vs 2 of 17 posted 15:00–07:00 MYT (Shinjuku tree 6, Christmas Eve 43). Music track is not the common factor. Confounds: 2 of the 6 are Ling's clips / splits; small n. Early signal only; tested in E13.
+10. (1 Dec) WINTER / HOKKAIDO LIST Reels hold attention best: Otaru 14.1 s, snow monkeys 13.9 s, Sapporo December 13.7 s avg watch vs 4–9 s for everything else (n = 3, all "N things to know" + snow). Reach still mixed (1,189 / 264 / 566 at 10 h). Competitor agrees (@tokyo.explores Hokkaido winter repost 402K ≈ 6.5×).
 
 ## Do more / Do less / Next experiments (read by the Reels and Facebook producers)
 LING DECISION (24 Nov evening, permanent): Reels go to FAST + STRONG HOOK v4 (PLAYBOOK 3): 20–30 s, 50–70 words, hook in the first second with the answer, a new shot every 1.5–2.5 s.
+Do more (1 Dec update first)
+- Winter/Hokkaido "N things to know" Reels: Otaru 1,189 reach / 39 saves / 14 s watch in 16 h; Sapporo December 13.7 s. Make 2 more this week (Hakodate, Asahikawa/Biei, Noboribetsu, Sapporo snow festival dates).
+- "Everyone goes to X. Go here instead": keep; IG Kuromon 1,440 / 39 saves, FB Shibuya Sky 2,025 (best FB item ever, still growing).
+- Cross-post Reels to FB in the evening/night slots (15:00–07:00 MYT) until E13 says otherwise: stuck rate 2/17 vs 6/10.
+- Station-inside lists: "N things inside <station>" with "inside / outside the ticket gates" on each pick (JapanTravel × Tokyo Station City vegan spots Reel 42K ≈ 3×). Our niche exactly → E14.
 Do more (30 Nov update first)
 - FB: "Everyone goes to X. Go here instead" CONTRAST Reels: 1,075 FB views (5× usual), our best FB item and the likely source of today's +1 follower. Make 2 more contrast-pair Reels this week (Kyoto, Sapporo) and post them to FB too.
 - Christmas LIST Reels keep winning on IG: cake 1,345 in 16 h, chicken 950 in 9.5 h (both "N things / N picks" + Christmas). Keep LIST-first through 25 Dec.
@@ -151,11 +185,15 @@ Do more (29 Nov update)
 - FREE things with a hands-on activity near Osaka/Kyoto (a competitor's free Katsuo-ji daruma stamp rally Reel = 292K, 4.5–16× usual on 2 accounts). We have fb-daruma / Minoh material: make a Reel of it.
 - Put the save-worthy payoff in the first 3 s (saves track watch time on every Reel).
 Do less
+- (1 Dec) Single-place Christmas Reels with no list ("Near Tokyo: the biggest Christmas market" 122 / 0 saves; Christmas Eve Osaka 152 / 1 save) — keep the LIST angle even for one place ("<place>: 4 things to know").
 - Famous-sight timing tips with no twist (Senso-ji ×2 at ~140).
 - Plain "where to stay in <area>" Reels with no problem in the hook; generic "First time in X?" openers (keep ~1 in 5 as a control).
 - FB: more text/photo posts will not grow the Page by themselves while it has 2 followers (P2). Keep the 70/30 queue running for the style test, but the growth lever on FB right now is Reels.
 - Selling / sponsored / "comment KEYWORD" / AI-sounding "Unlock the best…" openers: lowest on every account checked (5 accounts now).
 Next experiments
+- E13 (FB Reels, NEW 1 Dec): POSTING SLOT. For one week, cross-post every Reel to FB at 18:00–23:30 MYT only (IG can keep its slot); compare the stuck rate (< 50 plays at 8 h) with the 6/10 of the 07:00–15:00 slot. Judge 8 Dec. If the slot doesn't change it, check Meta Business Suite for notices on the stuck Reels.
+- E14 (Reels + FB, NEW 1 Dec): STATION-INSIDE LIST: "<Station>: 4 things inside (and which side of the gates)" — e.g. Tokyo Station, Kyoto Station, Osaka/Umeda, Hakata. Compare reach/saves with the "5 things to know" LIST median (~800) and post the FB version 18:00–23:30 MYT. Judge 48 h after posting.
+- E12 answered (1 Dec): music is not why FB Reels get stuck (same tracks on stuck and unstuck Reels) → folded into E13.
 - E11 (FB + Reels, NEW 30 Nov): STATION RULE posts — one surprising station rule/fee/exit fact with the answer in line 1 (e.g. "you can't walk through Tokyo Station's gates for free"). Facebook writer: 2 posts as FB Reels/video + 1 as photo text post. Compare FB views/reactions with the ~200 Reel baseline and the 1,075 contrast Reel. Judge 4 Dec.
 - E12 (FB, NEW 30 Nov): check the 2 new stuck candidates (Christmas chicken 1 play, Kuromon split 0) at the next run; if still ~0, list what the 9 stuck Reels share (music track? Christmas audio? length?) from reel/specs.
 - E9 (FB Reels, NEW 29 Nov): post Ling's next real clip to FB with original audio muted (voice/licensed track only); compare FB plays with the stuck Osaka lights (4) / Shinjuku tree (2) and with the usual ~200. Judge 2 Dec.
@@ -179,9 +217,9 @@ Next experiments
 | topic | variant | posted | reach 24h | watch 24h | saves | shares | reach 48h | watch 48h |
 |---|---|---|---|---|---|---|---|---|
 | kansai-airport-to-kyoto | A (-pa, "visitors pay less", 68 words) | expected 27 Nov ~01:15 MYT | | | | | | |
-| kansai-airport-to-kyoto | B (-pb, "3 ways", 59 words, stack + pauses) | 29 Nov 14:18 MYT (~85 h after A) | 168 (6 h) | 4.9 | 2 | 0 | 249 (30 h) | 5.5 |
+| kansai-airport-to-kyoto | B (-pb, "3 ways", 59 words, stack + pauses) | 29 Nov 14:18 MYT (~85 h after A) | 168 (6 h) | 4.9 | 2 | 0 | 259 (54 h) | 5.8 |
 | tokyo-to-kawaguchiko | B (-pb, "2 ways", 60 words, stack + pauses; posts FIRST) | 27 Nov 10:47 MYT | | | 38 | 11 | 1,390 | 9.4 |
-| tokyo-to-kawaguchiko | A (-pa, "bus for less than half", 68 words) | 29 Nov 18:01 MYT | 417 (26 h) | 6.3 | 4 | 1 | | |
+| tokyo-to-kawaguchiko | A (-pa, "bus for less than half", 68 words) | 29 Nov 18:01 MYT | 417 (26 h) | 6.3 | 4 | 1 | 425 (50 h) | 6.3 |
 
 | tokyo-airport-which-train (Narita) | A (-pa, "pick by hotel, not speed", 78 words; posts FIRST) | 29 Nov 21:39 MYT | 201 (23 h) | 6.8 | 2 | 0 | | |
 | tokyo-airport-which-train (Narita) | B (-pb, "3 ways", 56 words, stack + pauses) | queued 1 Dec ~04:15 MYT → expected 1 Dec 21:35 MYT (≈ 48 h after A) | | | | | | |
@@ -189,17 +227,17 @@ Next experiments
 ## SPLIT TEST ("Everyone goes to / Go here instead", started 26 Nov; key metric = shares)
 | slug | posted | reach 24h | watch 24h | saves | shares | reach 48h | shares 48h | same-day normal Reels avg shares |
 |---|---|---|---|---|---|---|---|---|
-| tokyo-everyone-vs-instead (4 pairs, Comment TOKYO) | 30 Nov 01:17 MYT | 196 (19 h; FB 1,075 views, 8 reactions) | 4.1 | 6 | 1 | | | ~3 (same-day list Reels 9–11) |
-| osaka-everyone-vs-instead (4 pairs, Kuromon → Kizu first, Comment MARKET) | 30 Nov 14:17 MYT | 607 (6 h; FB 0) | 4.6 | 15 | 8 | | | |
-| kansai-everyone-vs-instead (4 pairs, Kiyomizu → Katsuo-ji first, Comment DARUMA) | queued 30 Nov ~13:30 → expected ≈ 1 Dec 07:35 MYT (8th unposted) | | | | | | | |
+| tokyo-everyone-vs-instead (4 pairs, Comment TOKYO) | 30 Nov 01:17 MYT | 196 (19 h; FB 1,075 views, 8 reactions) | 4.1 | 6 | 1 | 203 (43 h; FB 2,025 views) | 1 | ~3 (same-day list Reels 9–11) |
+| osaka-everyone-vs-instead (4 pairs, Kuromon → Kizu first, Comment MARKET) | 30 Nov 14:17 MYT | 607 (6 h; FB 0) | 4.6 | 15 | 8 | 1,440 (30 h; 39 saves; FB 3) | 14 | |
+| kansai-everyone-vs-instead (4 pairs, Kiyomizu → Katsuo-ji first, Comment DARUMA) | 1 Dec 07:31 MYT | 255 (13 h; FB 1, stuck) | 5.8 | 7 | 0 | | | |
 
 
 ## ROUTE TEST (route-card carousels, started 26 Nov; key metrics = saves + shares)
 | slug | posted | reach 24h | saves | shares | reach 48h | saves 48h | shares 48h | same-day Reels avg saves/shares |
 |---|---|---|---|---|---|---|---|---|
 | tokyo-night-walks (4 routes, carousel) | 27 Nov 14:18 MYT | 4 | 1 | 0 | 5 | 1 | 0 | ~9 / ~9 |
-| osaka-food-walks (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment TAKOYAKI) | 30 Nov 07:35 MYT | 202 (13 h; FB 219) | 7 | 0 | | | | |
-| kyoto-station-and-around (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment INARI) | queued 30 Nov ~09:30 MYT → expected ≈ 1 Dec 01:15 MYT (7th unposted; 1st of this run is a SEASON Reel) | | | | | | | |
+| osaka-food-walks (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment TAKOYAKI) | 30 Nov 07:35 MYT | 202 (13 h; FB 219) | 7 | 0 | 276 (37 h; FB 225) | 9 | 0 | |
+| kyoto-station-and-around (3 routes, 9:16 ROUTE REEL, music only, 19 s, Comment INARI) | 1 Dec 01:11 MYT | 161 (19 h; FB 184) | 3 | 2 | | | | |
 
 ## VIRAL REPOSTS (started 1 Dec; compare reach/saves/shares with same-day own Reels)
 | slug | creator | posted | reach 24h | saves | shares | follows day |
