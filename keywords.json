@@ -439,9 +439,21 @@
   "url": "https://japanbystation.com/food-near-sapporo-station",
   "title": "Food Near Sapporo Station: 30 Places by Exit, From a 6:30 Breakfast to Gyoza at Midnight"
  },
+ "NAGASAKI": {
+  "url": "https://japanbystation.com/hakata-to-nagasaki-relay-kamome",
+  "title": "Hakata Station to Nagasaki: 1 Hour 20 by Train, One Easy Change, ¥3,400 If You Book a Week Ahead"
+ },
+ "KAMOME": {
+  "url": "https://japanbystation.com/hakata-to-nagasaki-relay-kamome",
+  "title": "Hakata Station to Nagasaki: 1 Hour 20 by Train, One Easy Change, ¥3,400 If You Book a Week Ahead"
+ },
  "ANAGO": {
   "url": "https://japanbystation.com/hiroshima-food-beyond-okonomiyaki",
   "title": "What to Eat in Hiroshima Besides Okonomiyaki: Fiery Tsukemen, Eel Rice, Fried Momiji and Winter Oysters"
+ },
+ "TEBASAKI": {
+  "url": "https://japanbystation.com/nagoya-odd-foods-how-locals-eat-them",
+  "title": "Nagoya's Odd Foods and How Locals Eat Them: Free Toast Before Noon, Wings You Snap, Eel in Three Rounds"
  },
  "SAKAE": {
   "url": "https://japanbystation.com/nagoya-worth-a-night-meieki-or-sakae",
@@ -450,6 +462,10 @@
  "KAKINOHA": {
   "url": "https://japanbystation.com/nara-local-food-chagayu-kakinoha",
   "title": "What to Eat in Nara: Tea Porridge From ¥1,485, Kuzu, Miwa Somen and Persimmon-Leaf Sushi"
+ },
+ "NARAPARK": {
+  "url": "https://japanbystation.com/nara-park-from-umeda-or-namba",
+  "title": "Nara Park from Osaka: Namba Wins by About 20 Minutes (41 Min, ¥680 on Kintetsu)"
  },
  "SOKI": {
   "url": "https://japanbystation.com/okinawa-food-beyond-taco-rice",
