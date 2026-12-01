@@ -235,12 +235,12 @@ except Exception: _ST={}
 _CL={}
 for _s,_m in GMETA.items():
     for _st in (_m.get("stations") or _ST.get(_s[:-5]) or []): _CL.setdefault(_st,[]).append(_s)
-# Ling 1 Dec 17:16: engagement first — food, events, things to do, then getting around; hotels/where-to-stay LAST
+# Ling 1 Dec 17:18: events first, then things to do, then food, getting around, where to stay LAST
 def _rank(sl):
     m=GMETA.get(sl,{}); t=(sl+" "+m.get("cat","")+" "+m.get("title","")).lower()
-    if any(w in t for w in ("food","eat","ramen","market","depachika","breakfast","sweets","cake","chicken")): return 0
-    if any(w in t for w in ("christmas","illumination","lights","festival","event","december","winter")): return 1
-    if any(w in t for w in ("things to do","walk","day trip","temple","park","view","museum")): return 2
+    if any(w in t for w in ("christmas","illumination","lights","festival","event","december","winter")): return 0
+    if any(w in t for w in ("things to do","walk","day trip","temple","park","view","museum","falls","snow")): return 1
+    if any(w in t for w in ("food","eat","ramen","market","depachika","breakfast","sweets","cake","chicken")): return 2
     if any(w in t for w in ("stay","hotel","room","ryokan","hostel","sleep","where to stay")): return 9
     return 4
 for _st in _CL: _CL[_st].sort(key=_rank)
@@ -283,8 +283,8 @@ for _s,_m in list(GMETA.items()):
     _chips=""
     if _pool:
         _lab=_sts[0] if any(w in _sts[0] for w in ("Airport","Station","Day trips")) else _sts[0]+" Station"
-        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips"><a class="y" href="hungry.html">🍜 Hungry? 3 picks</a>'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _pool[:5])
-        _chips+='</div>' 
+        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _pool[:5])
+        _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a></div>' 
     elif _same:
         _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
     if _chips:
