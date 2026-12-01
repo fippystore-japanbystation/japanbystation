@@ -16,7 +16,29 @@ def nav(active):
     links=a("home","index.html","Home")+"".join(a("city-"+sl,sl+".html",c) for c,sl,n in NAV_CITIES)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("about","about.html","About")
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="background:#FFD23F;color:#221D19;border:2px solid #221D19;border-radius:999px;padding:3px 10px;margin:0 8px 0 auto;flex:0 0 auto;font-weight:800;text-decoration:none;white-space:nowrap">🍜 Hungry?</a><span class="links">'+links+'</span></nav>'
-FOOT='''<footer>
+FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
+<div class="hbub" id="hbub" hidden role="status"><button type="button" class="hbub-x" aria-label="Close">×</button><b>Hungry near a station? 🍜</b><span>Tap for 3 food picks near you, open right now.</span><span class="hbub-ar" aria-hidden="true">👇</span></div>
+<style>
+.hfab{position:fixed;right:14px;bottom:16px;z-index:60;display:flex;align-items:center;gap:6px;background:#FFD23F;color:#221D19;border:2.5px solid #221D19;border-radius:999px;padding:10px 16px 10px 12px;font-weight:900;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #221D19;animation:hfab-pop .5s ease-out 1.2s both, hfab-wig 3.5s ease-in-out 3s infinite;transition:bottom .25s}
+.hfab-i{font-size:24px;line-height:1}
+.hfab:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #221D19}
+@keyframes hfab-pop{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes hfab-wig{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-8deg)}94%{transform:rotate(8deg)}97%{transform:rotate(-4deg)}}
+.hbub{position:fixed;right:14px;bottom:76px;z-index:61;max-width:250px;background:#fff;color:#221D19;border:2.5px solid #221D19;border-radius:16px;padding:12px 30px 12px 14px;box-shadow:4px 4px 0 #221D19;font-size:14px;line-height:1.35;display:flex;flex-direction:column;gap:3px;animation:hbub-in .35s ease-out both}
+.hbub[hidden]{display:none}
+.hbub b{font-size:15px}
+.hbub-x{position:absolute;top:4px;right:8px;background:none;border:0;font-size:20px;cursor:pointer;color:#221D19}
+.hbub-ar{position:absolute;bottom:-26px;right:34px;font-size:22px;animation:hbub-b 1s ease-in-out infinite}
+@keyframes hbub-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes hbub-b{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){.hfab,.hbub,.hbub-ar{animation:none}}
+</style>
+<script>(function(){try{var f=document.getElementById("hfab"),b=document.getElementById("hbub");if(!f)return;if(/hungry/.test(location.pathname)){f.remove();b.remove();return}
+var tt=document.getElementById("tiptoast");function lift(){var up=tt&&!tt.hidden;f.style.bottom=up?"104px":"16px";b.style.bottom=up?"164px":"76px"}setInterval(lift,700);
+var seen=false;try{seen=!!sessionStorage.getItem("jbs_hb")}catch(e){}
+if(!seen)setTimeout(function(){if(tt&&!tt.hidden)return;b.hidden=false;try{sessionStorage.setItem("jbs_hb","1")}catch(e){}try{gtag("event","hungry_bubble")}catch(e){}setTimeout(function(){b.hidden=true},9000)},12000);
+b.querySelector(".hbub-x").onclick=function(){b.hidden=true};b.onclick=function(e){if(e.target.className!=="hbub-x")location.href="hungry.html"}}catch(e){}})();</script>
+<footer>
   <div class="wrap">
     <p><b>Japan by Station</b> · Checked Japan travel answers, quick to read.</p>
     <p>Times are approximate, for the fastest regular train, and don't include waiting or walking inside big stations. We check them against operators and tourism bureaus and re-check every three months.</p>
@@ -309,7 +331,7 @@ def _cnt(c):
     n=sum(1 for g in ALLG if g["city"]==c); return f"{n} guide{'s' if n!=1 else ''} →"
 _cities=[]
 for _g in ALLG:
-    if _g["city"] not in _cities: _cities.append(_g["city"])
+    if _g["city"] not in _cities and _g["city"]!="Japan": _cities.append(_g["city"])
 _CITYIMG={"Osaka":"dotonbori","Tokyo":"tokyo","Kyoto":"kyoto","Hokkaido":"hokkaido","Nara":"nara"}
 _cc=""
 for _c,_sl,_n in sorted([(c,cslug(c),sum(1 for g in ALLG if g["city"]==c)) for c in _cities], key=lambda x:-x[2]):

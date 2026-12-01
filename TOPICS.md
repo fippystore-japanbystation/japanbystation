@@ -13,6 +13,34 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] HP8 UPDATE food-near-sapporo-station · ZANGI · page ✓ (1 Dec: 30 picks — 6 breakfast (all open by 8:00: Northern Terrace 6:30, Cafe de Crie 7:00, Marumi 7:30, PAUL/BOUL'ANGE/Cozy Corner 8:00; BOUL'ANGE 9:00 Sun), 20 lunch, 24 dinner, 13 open past 22:00 (Hakata Gyozaya 603 to 24:00/1:00 Fri–Sat, Saburo 24:00); 10 with a meal under ¥1,000; 23 new; photos on all 30, all "this dish" (Wikimedia Commons CC0/PD/CC BY/CC BY-SA; Matsuo, SAMURAI and Nemuro Hanamaru photos are other branches of the same shops, so labelled "this dish"). Hours from Tabelog EN shop pages (EN pages readable in the built-in browser; JP Tabelog 403). Left out after the Maps check: Ramen Kanke 3.5, Seiryu 3.3, Horyu APIA 3.4, Yayoiken 3.9, Matsunoya 3.9, Cafe Croissant 3.9, Ueshima APIA 3.9; Ramen Yoshiyama Stellar Place (Tabelog listing on hold)) — FB: none new (hungry-picks run)
 - [ ] HP9 UPDATE food-near-hakata-station · picks to 30 + photos (SEO 1 Dec: GSC 24 h "breakfast restaurants near hakata station fukuoka" 5 imp pos 21 — Google shows NOOICE Hakata 8:00, Tanya 7:00, Il Forno del Mignon, Yayoiken Chikushiguchi; aim for ≥6 breakfast picks open by 8:00)
 
+## CITY FILL (Ling, 1 Dec 09:33: "cities with few posts — Nara, Nagoya, Hiroshima, Okinawa, Fukuoka — get each to about 7–8 guides first") — take 1 line per run from HERE (2 when no HUNGRY PICKS line is left), before WORK ORDER and NEW REGIONS, rotating cities (never the same city twice in a row). Targets: Nara 8, Nagoya 8, Hiroshima 8, Okinawa 8, Fukuoka 8. Existing open lines for these cities (F02, F03, F07, F08, D06, D08, R14, B06, the Hakata→Nagasaki SEO line, briefs 34 and 35) count: take them from here first, then the new CF lines. Facts and photos as always (official sites; real CC photos first). Winter-true (December–February).
+- [ ] CF01 · Nara · = F08 Nara's own food: kakinoha-zushi, Miwa somen, chagayu, Yoshino kuzu
+- [ ] CF02 · Nagoya · = R14 Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, miso katsu, hitsumabushi)
+- [ ] CF03 · Hiroshima · = F07 Hiroshima beyond okonomiyaki: tsukemen with chilli, anago-meshi, age-momiji, oysters (winter is oyster season)
+- [ ] CF04 · Okinawa · = F03 Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi
+- [ ] CF05 · Fukuoka · = SEO Hakata Station to Nagasaki: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen
+- [ ] CF06 · Nara · = brief 34 Nara Park from Umeda vs Namba: Kintetsu or JR, time, fare, which exit for the deer
+- [ ] CF07 · Nagoya · = F02 Nagoya's odd ones: ankake spaghetti, tebasaki, morning-service coffee sets, hitsumabushi
+- [ ] CF08 · Hiroshima · Hiroshima Peace Memorial Park and Museum: how long, tickets, timed entry, the quiet way round (official museum site)
+- [ ] CF09 · Okinawa · Naha in winter: is December–February a good time? Weather, sea, what's open, whale watching season (official tourism bureau)
+- [ ] CF10 · Fukuoka · = B06 Half a day free in Fukuoka: Dazaifu, Yanagawa canal boats or Itoshima coast
+- [ ] CF11 · Nara · = brief 35 Naramachi at 4 p.m.: old merchant streets, sake, and a quiet hour after the day-trippers leave
+- [ ] CF12 · Nagoya · = D08 JR Nagoya Takashimaya food hall: Nagoya specialties and sweets on top of the station
+- [ ] CF13 · Hiroshima · Miyajima: the floating torii at high vs low tide (tide tables), ferry JR vs Matsudai, deer, momiji manju
+- [ ] CF14 · Okinawa · Naha Airport to Kokusai-dori: Yui Rail, which station, IC cards, how long with luggage
+- [ ] CF15 · Nara · Todai-ji, Kasuga Taisha and Isuien: one walking loop from Kintetsu-Nara, how long, entry fees (official sites)
+- [ ] CF16 · Nagoya · Nagoya Castle and Osu shopping street: half a day from Nagoya Station, subway, tickets
+- [ ] CF17 · Hiroshima · Hiroshima Station: which exit (new station building, tram on the 2nd floor from 2025), lockers, food
+- [ ] CF18 · Okinawa · Churaumi Aquarium from Naha without a car: express bus, time, fare, tickets
+- [ ] CF19 · Nara · Nara in winter: Wakakusa-yama, Kasuga lanterns (Mantoro), what's on December–February (official calendar)
+- [ ] CF20 · Nagoya · Nagoya to Ghibli Park: Linimo or bus, time, tickets you must book ahead (official site)
+- [ ] CF21 · Hiroshima · Hiroshima to Miyajima and back in winter: last ferries, sunset time, Itsukushima evening
+- [ ] CF22 · Okinawa · Where to eat in Naha's Makishi public market: the upstairs cook-your-fish system, prices, hours
+- [ ] CF23 · Nara · = D-line or new: Nara deer: crackers, bowing, what's actually allowed (Nara Deer Preservation Foundation)
+- [ ] CF24 · Nagoya · = Nabana no Sato already live; Nagoya in December: illuminations and winter events (official city tourism)
+- [ ] CF25 · Hiroshima · Hiroshima in a day from Osaka or Kyoto by shinkansen: times, JR Pass vs single tickets, what fits
+- [ ] CF26 · Okinawa · Shuri Castle after the fire: what you can see now, the reconstruction view, tickets
+
 ## CHRISTMAS FIRST (Ling, 26 Nov late: NO KFC or other international chains, and no plain everyday picks like ordinary karaage unless one is truly special — feature Japan-specific foods only. Ling, 26 Nov 20:45: "people search it right when they need it — write more Christmas: what to eat, and much more detailed Christmas market guides, official info, last year's if this year's isn't out, several versions") — take lines from HERE before WORK ORDER / NEW REGIONS (up to 3 per run) until this section is empty. Rules: PLAYBOOK 2 "CHRISTMAS DEPTH".
 - [x] X09 · tokyo-christmas-markets-2026 · GLUHWEIN · page ✓ (updated 26 Nov: 9 markets, Shin-Toyosu temp. closure noted)  (Tokyo · SEASON · UPDATE site/guides/tokyo-christmas-markets-2026.html ) · reel ✓ (KBYG -2 "2 markets, 1 evening" route, queued 29 Nov); Yokohama Red Brick KBYG "Near Tokyo: the biggest Christmas market" queued 30 Nov (yokohama-christmas-market-know-before)
 - [x] X10 · osaka-christmas-markets-2026 · TENSHIBA · page ✓ (updated 26 Nov)  (Osaka · SEASON · UPDATE site/guides/osaka-christmas-markets-2026.html )
