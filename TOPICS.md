@@ -18,9 +18,9 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] CF02 · Nagoya · = R14 · nagoya-worth-a-night-meieki-or-sakae · SAKAE · page ✓ (1 Dec: smartEX ¥14,520 straight vs ¥11,100+¥6,480 split (+¥3,060), stopover rule (JR Central), Meieki JR Gate Tower Hotel vs Sakae THE TOWER HOTEL NAGOYA, Yabaton Yabacho honten + Ramuchii, Horaiken Matsuzakaya + Hanaoka, 2026–27 illuminations (Aichi Now), MIRAI TOWER ¥1,300; one more = Konparu Osu morning service; 5 CC photos; Nagoya guides now 3)
 - [x] CF03 · Hiroshima · = F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (1 Dec, FOOD format B "reversed", place by place: Reimenya tsukemen, King-ken tantanmen, Kakifune Kanawa oysters + Yakigaki no Hayashi, Ueno anago-meshi, Momijido age-momiji, Mitchan + Yagenbori Hassho okonomiyaki; Bakudanya dropped <4.0; one more = Ueno bento on the ferry; 5 CC photos; Hiroshima guides now 2) · reel ✓ (1 Dec: "Hiroshima: 4 foods besides okonomiyaki", KBYG list)
 - [x] CF04 · Okinawa · = F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (1 Dec, FOOD format C classic vs local: Shuri Soba vs Kame Kame Soba, Gabusoka Genjiya vs Teianda, jushi, Yunangi vs Mikasa champuru, Ryugu vs Ayumi sata andagi, THE TACORICE HOUSE; Hanagasa dropped <4.0; one more = yafara jushi in winter (MAFF); 5 CC photos; Okinawa guides now 2)
-- [~] 1 Dec 19:42 CF05 · Fukuoka · = SEO Hakata Station to Nagasaki: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen
-- [~] 1 Dec 19:42 CF06 · Nara · = brief 34 Nara Park from Umeda vs Namba: Kintetsu or JR, time, fare, which exit for the deer
-- [~] 1 Dec 19:42 CF07 · Nagoya · = F02 Nagoya's odd ones: ankake spaghetti, tebasaki, morning-service coffee sets, hitsumabushi
+- [x] CF05 · Fukuoka · = SEO · hakata-to-nagasaki-relay-kamome · NAGASAKI (+KAMOME) · page ✓ (1 Dec: Relay Kamome + Kamome, cross-platform at Takeo-Onsen, fastest 1h20, 22/day (JR Kyushu); ¥6,490 regular vs Net Kippu ¥4,500 / Hayatoku 3 ¥3,850 / Hayatoku 7 ¥3,400 (JR Kyushu fare table PDF); Kyushu-go bus about ¥2,900/2h30 (booking-site timetables, 'about'); Northern Kyushu Rail Pass ¥15,000; tram ¥150, 1-day ¥600; one more = Takeo Onsen Horaiyu ¥500 (takeo-kk.net; all baths closed 16 Dec 2026); 4 CC photos; Fukuoka guides now 7)
+- [x] CF06 · Nara · = brief 34 · nara-park-from-umeda-or-namba · NARAPARK · page ✓ (1 Dec: Namba Kintetsu rapid express ~41 min ¥680 vs Umeda: JR Loop+Kintetsu via Tsuruhashi ¥790, Midosuji+Kintetsu ¥920, JR Yamatoji Rapid 51 min ¥840 + ~20 min walk (Jorudan 8 Dec samples); East Gates → Gyoki fountain walk from Kintetsu's station plan; C = stay in Nara for sunrise (NAOJ 6:45–7:03), Noborioji Hotel Nara; one more = Ukimido at first light; 4 CC photos; Nara guides now 4)
+- [x] CF07 · Nagoya · = F02 · nagoya-odd-foods-how-locals-eat-them · TEBASAKI · page ✓ (1 Dec, FOOD format A 'eat it differently': morning service (Komeda + Kissa Matsuba 1933), ankake spaghetti (Yokoi Sumiyoshi + So-Le), tebasaki (Furaibo Meieki Century Toyota Bldg 4.2 + Torishin Meieki = LING-PICKS), hitsumabushi (Maruya JR Nagoya + Shirakawa Joshin); left out <4.0: Furaibo Sakae 3.9 / Esca 3.3, Gomitori 3.8, Coffee House Kako 3.9; one more = Kishimen Sumiyoshi platforms 1–2; 4 CC photos; Nagoya guides now 4)
 - [ ] CF08 · Hiroshima · Hiroshima Peace Memorial Park and Museum: how long, tickets, timed entry, the quiet way round (official museum site)
 - [ ] CF09 · Okinawa · Naha in winter: is December–February a good time? Weather, sea, what's open, whale watching season (official tourism bureau)
 - [ ] CF10 · Fukuoka · = B06 Half a day free in Fukuoka: Dazaifu, Yanagawa canal boats or Itoshima coast
@@ -93,7 +93,7 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [ ] D07 · Hokkaido · DEPACHIKA · Daimaru Sapporo food hall: Hokkaido sweets, dairy and seafood counters by Sapporo Station
 - [ ] R13 · Kanazawa · Kanazawa basics: station area, Korinbo or Higashi Chaya? (Omicho Market, Kenrokuen early)
 - [x] R14 · nagoya-worth-a-night-meieki-or-sakae · SAKAE · page ✓ (via CF02) · Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, local food: miso katsu, hitsumabushi)
-- [ ] F02 · Nagoya · FOOD · Nagoya's odd ones: ankake spaghetti, tebasaki wings, "morning service" coffee sets, plus hitsumabushi as the classic
+- [x] F02 · Nagoya · FOOD · = CF07 · nagoya-odd-foods-how-locals-eat-them · TEBASAKI · page ✓ (1 Dec, format A)
 - [ ] D06 · Fukuoka · DEPACHIKA · Hakata Hankyu and Iwataya food halls: Fukuoka sweets, mentaiko counters, what to take home
 - [ ] R15 · Kyoto · Arashiyama without the crowds: what time, which order, where to eat
 - [x] F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (via CF04) · Okinawa · FOOD · Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi (and where locals eat them in Naha)
@@ -104,9 +104,10 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (via CF03) · Hiroshima · FOOD · Hiroshima beyond okonomiyaki: Hiroshima tsukemen with chilli, anago-meshi, age-momiji, oysters
 - [x] F08 · Nara · FOOD · Nara's own food: kakinoha-zushi, Miwa somen, chagayu, Yoshino kuzu · nara-local-food-chagayu-kakinoha · KAKINOHA · page ✓ (via CF01)
 - [ ] SEO · Hokkaido · Sapporo Station to Hakodate Station: Limited Express Hokuto time, fare, reserved seat, which side to sit, day trip or overnight (search phrase "sapporo station to hakodate station", Google autocomplete gl=us 30 Nov; no page)
-- [ ] SEO · Fukuoka · Hakata Station to Nagasaki Station: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen (search phrase "hakata station to nagasaki station", Google autocomplete gl=us 30 Nov; no page)
+- [x] SEO · Fukuoka · Hakata Station to Nagasaki Station = CF05 · hakata-to-nagasaki-relay-kamome · NAGASAKI · page ✓ (1 Dec)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- 1 Dec run (CITY FILL ×3): hakata-to-nagasaki-relay-kamome · NAGASAKI · page ✓ · FB fb-nagasaki-1 (fun, no link) | nara-park-from-umeda-or-namba · NARAPARK · page ✓ | nagoya-odd-foods-how-locals-eat-them · TEBASAKI · FOOD format A · page ✓ · FB fb-tebasaki-1 (fun, no link) | PHOTO BACKFILL: kiyosumi-shirakawa-base-7am-start (+3 CC), monzen-nakacho-market-day (+2 CC), yanaka-ginza-which-direction (+2 CC)
 - nagoya-worth-a-night-meieki-or-sakae · SAKAE · page (1 Dec, CF02/R14 Nagoya: we-ran-the-numbers smartEX table, stopover rule, Meieki vs Sakae bases, miso katsu + hitsumabushi famous/local, winter evening route; 5 CC photos) — FB: none new (max 2 fun posts)
 - hiroshima-food-beyond-okonomiyaki · ANAGO · page (1 Dec, CF03/F07 Hiroshima, FOOD format B; 5 CC photos) — FB fun post fb-anago-1
 - okinawa-food-beyond-taco-rice · SOKI · page (1 Dec, CF04/F03 Okinawa, FOOD format C; 5 CC photos) — FB fun post fb-soki-1
@@ -385,7 +386,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [ ] 31 Arashiyama overnight for first light  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 32 Komyo-ji, Nagaokakyo without a car  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 33 Amanohashidate same-day return  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [ ] 34 Nara Park from Umeda vs Namba  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [x] 34 Nara Park from Umeda vs Namba = CF06 · nara-park-from-umeda-or-namba · NARAPARK · page ✓ (1 Dec)
 - [ ] 35 Naramachi at 4 p.m.  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] F15 · Kansai · FOOD · Wakayama ramen (chuka soba with hayazushi) and Kuroshio tuna: the Wakayama food day
 - [ ] 36 Asuka four hours: walk, bike or e-bike  (Kansai trip · BRIEFS-KANSAI-40.md)
