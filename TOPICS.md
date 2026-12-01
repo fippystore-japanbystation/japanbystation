@@ -18,9 +18,9 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] CF02 · Nagoya · = R14 · nagoya-worth-a-night-meieki-or-sakae · SAKAE · page ✓ (1 Dec: smartEX ¥14,520 straight vs ¥11,100+¥6,480 split (+¥3,060), stopover rule (JR Central), Meieki JR Gate Tower Hotel vs Sakae THE TOWER HOTEL NAGOYA, Yabaton Yabacho honten + Ramuchii, Horaiken Matsuzakaya + Hanaoka, 2026–27 illuminations (Aichi Now), MIRAI TOWER ¥1,300; one more = Konparu Osu morning service; 5 CC photos; Nagoya guides now 3)
 - [x] CF03 · Hiroshima · = F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (1 Dec, FOOD format B "reversed", place by place: Reimenya tsukemen, King-ken tantanmen, Kakifune Kanawa oysters + Yakigaki no Hayashi, Ueno anago-meshi, Momijido age-momiji, Mitchan + Yagenbori Hassho okonomiyaki; Bakudanya dropped <4.0; one more = Ueno bento on the ferry; 5 CC photos; Hiroshima guides now 2) · reel ✓ (1 Dec: "Hiroshima: 4 foods besides okonomiyaki", KBYG list)
 - [x] CF04 · Okinawa · = F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (1 Dec, FOOD format C classic vs local: Shuri Soba vs Kame Kame Soba, Gabusoka Genjiya vs Teianda, jushi, Yunangi vs Mikasa champuru, Ryugu vs Ayumi sata andagi, THE TACORICE HOUSE; Hanagasa dropped <4.0; one more = yafara jushi in winter (MAFF); 5 CC photos; Okinawa guides now 2)
-- [ ] CF05 · Fukuoka · = SEO Hakata Station to Nagasaki: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen
-- [ ] CF06 · Nara · = brief 34 Nara Park from Umeda vs Namba: Kintetsu or JR, time, fare, which exit for the deer
-- [ ] CF07 · Nagoya · = F02 Nagoya's odd ones: ankake spaghetti, tebasaki, morning-service coffee sets, hitsumabushi
+- [~] 1 Dec 19:42 CF05 · Fukuoka · = SEO Hakata Station to Nagasaki: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen
+- [~] 1 Dec 19:42 CF06 · Nara · = brief 34 Nara Park from Umeda vs Namba: Kintetsu or JR, time, fare, which exit for the deer
+- [~] 1 Dec 19:42 CF07 · Nagoya · = F02 Nagoya's odd ones: ankake spaghetti, tebasaki, morning-service coffee sets, hitsumabushi
 - [ ] CF08 · Hiroshima · Hiroshima Peace Memorial Park and Museum: how long, tickets, timed entry, the quiet way round (official museum site)
 - [ ] CF09 · Okinawa · Naha in winter: is December–February a good time? Weather, sea, what's open, whale watching season (official tourism bureau)
 - [ ] CF10 · Fukuoka · = B06 Half a day free in Fukuoka: Dazaifu, Yanagawa canal boats or Itoshima coast
