@@ -347,10 +347,6 @@
   "url": "https://japanbystation.com/food-near-osaka-umeda-station",
   "title": "Food Near Osaka Station (Umeda): 30 Places to Eat, Breakfast from 7:00 to Sushi at 23:00"
  },
- "ZANGI": {
-  "url": "https://japanbystation.com/food-near-sapporo-station",
-  "title": "Food Near Sapporo Station: 7 Places From a 6:30 Hokkaido Breakfast to Zangi at 23:00"
- },
  "SLURP": {
   "url": "https://japanbystation.com/food-near-shinjuku-station",
   "title": "Food Near Shinjuku Station: 30 Places by Exit, From 6:20 Soba to Udon Until 8am"
@@ -438,6 +434,10 @@
  "TOFU": {
   "url": "https://japanbystation.com/food-near-kyoto-station",
   "title": "Food Near Kyoto Station: 30 Places by Exit, Ramen from 6:00 to 1:00"
+ },
+ "ZANGI": {
+  "url": "https://japanbystation.com/food-near-sapporo-station",
+  "title": "Food Near Sapporo Station: 30 Places by Exit, From a 6:30 Breakfast to Gyoza at Midnight"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
