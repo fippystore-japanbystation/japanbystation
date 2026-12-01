@@ -283,8 +283,13 @@ for _s,_m in list(GMETA.items()):
     _chips=""
     if _pool:
         _lab=_sts[0] if any(w in _sts[0] for w in ("Airport","Station","Day trips")) else _sts[0]+" Station"
-        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _pool[:5])
-        _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a></div>' 
+        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips">'
+        _hdone=False
+        for o in _pool[:5]:
+            if not _hdone and _rank(o)>=3: _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a>'; _hdone=True
+            _chips+=f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>'
+        if not _hdone: _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a>'
+        _chips+='</div>' 
     elif _same:
         _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
     if _chips:
