@@ -486,7 +486,7 @@ HUBMETA={  # Ling 25 Nov: hub snippets must answer straight away, no "Every Japa
  "Nara":("Nara Day Trip: Deer, Temples and Trains","Kintetsu from Osaka-Namba reaches Nara in about 40 min (¥680), a short walk from the deer park. Day trip or one night, temple closing times, deer rules."),
  "Okinawa":("Naha, Okinawa Guide: Where to Stay, Do You Need a Car?","Stay near Kokusai-dori and skip the car in Naha: the Yui Rail monorail reaches the airport in 13–16 min. Rent a car only for Churaumi and the north."),
  "Hiroshima":("Hiroshima and Miyajima in One Day: Base, Tram or Train","Yes, both fit in one day: the Peace Museum opens at 7:30, then JR and the ferry reach Miyajima in about 45 min. Walk to the torii below 100 cm of tide."),
- "Nagoya":("Nagoya Day Trips: Nabana no Sato Illumination 2026","Nabana no Sato's 2026–27 winter illumination: open 17 Oct to 31 May, December advance tickets ¥3,000, and the easy day trip from Nagoya or Osaka."),
+ "Nagoya":("Nagoya Travel Guide: Station Exits, Local Food, Nabana","At Nagoya Station, use the Sakura-dori exit for the subway, Meitetsu and Kintetsu. Plus free toast with a ¥500 coffee, Meieki or Sakae, Nabana no Sato."),  # SEO 1 Dec run 6: hub now 4 guides (exit, food, stopover, Nabana); was "Nagoya Day Trips: Nabana no Sato Illumination 2026"
  "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Christmas in Japan 2026: strawberry shortcake, jidori legs, Nagoya wings (25 for ¥3,300) and shanmeri. Konbini cakes are picked up 19–25 Dec."),
  "Fukuoka":("Fukuoka Travel Guide: Where to Stay, Yatai, Local Food","Stay in Hakata for trains or Tenjin for shopping, 6 min apart by subway; the airport subway reaches Hakata in 5 min. How yatai stalls work, what to eat."),
 }
