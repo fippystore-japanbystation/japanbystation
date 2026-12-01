@@ -124,6 +124,9 @@ Every route-card set (PLAYBOOK 3 ROUTE CARDS) gets ONE website page that the car
 ## FAVICON + SITE NAME IN GOOGLE (30 Nov, Ling: "most important")
 Google showed a grey globe and "japanbystation.com". Files and <link rel="icon"> tags were correct (48/96/192 px, crawlable). Fix: WebSite JSON-LD alternateName is ONLY "JapanByStation" (never the domain: Google may pick it as the site name), plain /favicon.ico link + 96 px PNG, homepage indexing requested 30 Nov 08:30. Google refreshes favicon/site name on its own crawl (days to a few weeks). SEO audit: check the brand result once a day; never add the domain back to alternateName, never change the favicon URLs.
 
+## 2i. THREE PAGES PER VISIT (Ling, 1 Dec: "focus: can people read 3 pages?")
+Baseline 24–30 Nov (GA4): 398 views / 220 users = 1.81 pages per user; most guides 1.0–1.3; /hungry 6.3; homepage 7 s. Built 1 Dec: station chips under the quick answer ("More for <Station> 👉" + 🍜 Hungry), one "Next up" photo card before the 3rd section, photo thumbs in "More around". Every new guide must sit in stations.json (or a city cluster) so these blocks fill. Performance task: report views per user weekly; target ≥ 3.
+
 ## 2h. HUNGRY TOOL + STATIONS HUB (built 29 Nov)
 /hungry ("Hungry at the station?", build.py _ST/_HST: nearest station by browser geolocation, meal chips, open-now, 3 random picks from the food pages' "picks", share link; GA hungry_locate/spin/map/share) and /stations (exit/food/luggage/stay per station, ItemList JSON-LD). A yellow "🍜 Hungry?" pill sits next to the logo on every page (GA hungry_click). New station food pages with ≥3 "picks" join automatically once added to _ST in build.py with the station centre lat/lng.
 
