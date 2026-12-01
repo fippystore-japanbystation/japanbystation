@@ -24,9 +24,9 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] CF08 · Hiroshima · hiroshima-peace-memorial-museum-how-long · PEACE · page ✓ (1 Dec: ¥200; Dec–Feb 7:30–18:00, WEB ticket only for 7:30–8:30 and 16:30–17:30; closed 30–31 Dec + 15–20 Feb 2027; audio guide ¥500/70 min; free English Legacy Successor talk 13:00 East Bldg Video Theater (from 1 Dec); volunteer park tours 10:45/14:00; Memorial Hall free 8:30–17:00; Orizuru Tower ¥2,200; one more = Rest House basement (Taishoya, 170 m, one survivor); 5 CC photos; Hiroshima guides now 3)
 - [x] CF09 · Okinawa · naha-okinawa-in-winter · WHALE · page ✓ · reel ✓ (2 Dec: "Okinawa in winter: 5 things to know") (1 Dec: JMA Naha normals Jan 17.3°C (19.8/14.9), sunshine 93 h vs Jul 227 h; sea ~23/22/21°C (OCVB); Zamami Whale Watching Assoc. late Dec–Apr ¥7,700; Queen Zamami ~50 min; kanhizakura mid-Jan–mid-Feb; NAHA Marathon 6 Dec 2026; one more = the north wind (JMA 5+ m/s); 5 CC photos; Okinawa guides now 3)
 - [x] CF10 · Fukuoka · = B06 · fukuoka-half-day-dazaifu-yanagawa-itoshima · YANAGAWA · page ✓ (1 Dec: Tenjin–Dazaifu 28–29 min ¥480; Yanagawa 49 min ¥960 + boat from ¥1,800, kotatsu-bune Dec–Feb; Nishitetsu D&Y pack ¥3,730/¥3,620 vs ~¥4,020; Itoshima oyster huts Oct–~Apr, Fukuyoshi port 12 min from JR Fukuyoshi (54–66 min ¥960); one more = Shineimaru Sasaki free weekday shuttle; 5 CC photos; Fukuoka guides now 8 ✓ target)
-- [ ] CF11 · Nara · = brief 35 Naramachi at 4 p.m.: old merchant streets, sake, and a quiet hour after the day-trippers leave
-- [ ] CF12 · Nagoya · = D08 JR Nagoya Takashimaya food hall: Nagoya specialties and sweets on top of the station
-- [ ] CF13 · Hiroshima · Miyajima: the floating torii at high vs low tide (tide tables), ferry JR vs Matsudai, deer, momiji manju
+- [~] 2 Dec 07:43 CF11 · Nara · = brief 35 Naramachi at 4 p.m.: old merchant streets, sake, and a quiet hour after the day-trippers leave
+- [~] 2 Dec 07:43 CF12 · Nagoya · = D08 JR Nagoya Takashimaya food hall: Nagoya specialties and sweets on top of the station
+- [~] 2 Dec 07:43 CF13 · Hiroshima · Miyajima: the floating torii at high vs low tide (tide tables), ferry JR vs Matsudai, deer, momiji manju
 - [ ] CF14 · Okinawa · Naha Airport to Kokusai-dori: Yui Rail, which station, IC cards, how long with luggage
 - [ ] CF15 · Nara · Todai-ji, Kasuga Taisha and Isuien: one walking loop from Kintetsu-Nara, how long, entry fees (official sites)
 - [ ] CF16 · Nagoya · Nagoya Castle and Osu shopping street: half a day from Nagoya Station, subway, tickets
