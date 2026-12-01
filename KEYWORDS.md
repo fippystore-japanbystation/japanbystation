@@ -1,6 +1,13 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 2 Dec 2026 (google.com en/US, first SEO run of the day)
+- nagoya station: map / luggage storage / to ghibli park / hotels / to kyoto station / to tokyo station / food / restaurants / lockers · med · nagoya-station-which-exit (map ✓); lockers/luggage none → NEW TOPICS line; Ghibli Park = CF20 open
+- hakata station: japan / fukuoka / to fukuoka airport / hotels / kyoto / to beppu station / shops / to nagasaki station / luggage storage / to nanzoin temple · med · to-airport none → NEW TOPICS line; lockers ✓, Nagasaki ✓
+- GSC 24 h real queries: kyoto station hachijo exit 3 (7.7) + hachijo exit / karasuma exit singles → kyoto-station-which-exit; SERP gl=us: AI Overview + WILLER, Apple Maps, kyotostation.com map, JR West PDF map, Navitime, japan-stations.com; ours not in the 7 organic results shown
+- BRAND (gl=us, no quotes): "japan by station" → #1 home, #5 /about; "japanbystation" → #1 home, #2 /guides, #3 /about, #4 Instagram, #5 Facebook, #6 /stations; site name still "japanbystation.com", favicon still default globe
+- Bing (data to 29 Nov): 8 imp, 0 clicks, all Shin-Osaka vs Osaka Station questions; 44 URLs (all pages added since 26 Nov + hubs) submitted 2 Dec
+
 ## Autocomplete refresh 1 Dec 2026 (google.com en/US, first SEO run of the day)
 - tokyo station luggage: storage / locker / storage service / service counter / delivery / storage size / forwarding · med · tokyo-station-coin-lockers (now with a "Which lockers?" card; covers staffed counter + same-day hotel delivery). SERP gl=us "luggage storage at tokyo station": Navitime guide, Reddit, Bounce, MATCHA, Sagawa, japantrain.net, ecbo cloak, Inside Kyoto; PAA "Can I leave luggage at Tokyo Station?" / "How much are storage lockers at Tokyo Station?" → FAQ 2 renamed to the PAA question; we're not top 8 (GSC 24 h pos 11–19).
 - tokyo station: hotel / map / to narita airport / to haneda airport / shinkansen / to kyoto station / character street / to shinjuku · high · tokyo-airport-which-train (airports), TOPICS W03 (Tokyo→Kyoto shinkansen) + SEO Character Street line already queued
