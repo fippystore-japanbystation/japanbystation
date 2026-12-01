@@ -15,9 +15,9 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 
 ## CITY FILL (Ling, 1 Dec 09:33: "cities with few posts — Nara, Nagoya, Hiroshima, Okinawa, Fukuoka — get each to about 7–8 guides first") — take 1 line per run from HERE (2 when no HUNGRY PICKS line is left), before WORK ORDER and NEW REGIONS, rotating cities (never the same city twice in a row). Targets: Nara 8, Nagoya 8, Hiroshima 8, Okinawa 8, Fukuoka 8. Existing open lines for these cities (F02, F03, F07, F08, D06, D08, R14, B06, the Hakata→Nagasaki SEO line, briefs 34 and 35) count: take them from here first, then the new CF lines. Facts and photos as always (official sites; real CC photos first). Winter-true (December–February).
 - [x] CF01 · Nara · = F08 · nara-local-food-chagayu-kakinoha · KAKINOHA · page ✓ (1 Dec, FOOD format D: chagayu at To no Chaya + Sabo Nonnon, Tenkyokudo kuzu, Miwa Yamamoto somen (made Dec–Mar, MAFF), Tanaka kakinoha-zushi + Izasa; Nara guides now 3)
-- [ ] CF02 · Nagoya · = R14 Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, miso katsu, hitsumabushi)
-- [ ] CF03 · Hiroshima · = F07 Hiroshima beyond okonomiyaki: tsukemen with chilli, anago-meshi, age-momiji, oysters (winter is oyster season)
-- [ ] CF04 · Okinawa · = F03 Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi
+- [~] 1 Dec 2026 16:43 JST CF02 · Nagoya · = R14 Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, miso katsu, hitsumabushi)
+- [~] 1 Dec 2026 16:43 JST CF03 · Hiroshima · = F07 Hiroshima beyond okonomiyaki: tsukemen with chilli, anago-meshi, age-momiji, oysters (winter is oyster season)
+- [~] 1 Dec 2026 16:43 JST CF04 · Okinawa · = F03 Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi
 - [ ] CF05 · Fukuoka · = SEO Hakata Station to Nagasaki: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen
 - [ ] CF06 · Nara · = brief 34 Nara Park from Umeda vs Namba: Kintetsu or JR, time, fare, which exit for the deer
 - [ ] CF07 · Nagoya · = F02 Nagoya's odd ones: ankake spaghetti, tebasaki, morning-service coffee sets, hitsumabushi
