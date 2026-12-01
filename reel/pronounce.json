@@ -204,13 +204,26 @@
   "age-momiji",
   "momiji",
   "Momofuku",
-  "Ando"
+  "Ando",
+  "Kissa",
+  "Matsuba",
+  "ankake",
+  "Mirakan",
+  "tebasaki",
+  "hitsumabushi",
+  "dashi",
+  "wasabi",
+  "Sakae",
+  "TEBASAKI",
+  "Tsuruhashi",
+  "Yamatoji"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",
   "NOEL": "noʊˈɛl",
   "Glühwein": "ɡlˈuːvaɪn",
   "Krapfen": "kɹˈɑːpfən",
-  "mentaiko": "mɛnˈtaɪkoʊ"
+  "mentaiko": "mɛnˈtaɪkoʊ",
+  "NARAPARK": "ˈnɑːɾɑː pˈɑːɹk"
  }
 }

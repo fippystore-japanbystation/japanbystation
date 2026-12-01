@@ -1,0 +1,257 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "nagoya-odd-foods-how-locals-eat-them",
+ "keyword": "TEBASAKI",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Nagoya",
+  "free",
+  "500",
+  "snap",
+  "four"
+ ],
+ "pronounce": [
+  "Nagoya",
+  "Kissa",
+  "Matsuba",
+  "ankake",
+  "Mirakan",
+  "tebasaki",
+  "hitsumabushi",
+  "dashi",
+  "wasabi",
+  "Sakae",
+  "TEBASAKI"
+ ],
+ "promise": "Nagoya eats four everyday foods its own way: a morning coffee that brings free toast and an egg, ankake spaghetti you mix before the first bite, chicken wings you snap in two, and eel rice eaten in four rounds.",
+ "hook_candidates": [
+  {
+   "hook": "Nagoya: 4 foods locals eat differently",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "In Nagoya, coffee comes with free toast",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Nagoya's chicken wings: snap them in two",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Eat this Nagoya eel rice 4 ways",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "What to eat in Nagoya",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO food list / small scene (free toast with your coffee first)",
+ "opening_type": "a small scene",
+ "hook": {
+  "tag": "NAGOYA, JAPAN · FOOD",
+  "lines": [
+   "Nagoya: 4 foods",
+   "locals eat differently"
+  ]
+ },
+ "cover": {
+  "title": "Nagoya: 4 foods|locals eat differently",
+  "category": "NAGOYA, JAPAN",
+  "color": "coral",
+  "clip": "cv_ny_02.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ny_02.jpg"
+    ],
+    [
+     "ny_07.jpg"
+    ],
+    [
+     "ny_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "In Nagoya, order a coffee in the morning, and toast and an egg come free. Here are four foods this city eats its own way.",
+     "In Nagoya, order a coffee in the morning, and toast and an egg come free. Here are four foods this city eats its own way."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ny_01.jpg"
+    ],
+    [
+     "ny_04.jpg"
+    ],
+    [
+     "ny_05.jpg"
+    ],
+    [
+     "ny_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: morning service. Don't order food, just the coffee. At Kissa Matsuba, open since 1933, a 500 yen coffee brings toast with sweet bean paste and an egg.",
+     "One: morning service. Don't order food, just the coffee. At Kissa Matsuba, open since 1933, a 500 yen coffee brings toast with sweet bean paste and an egg."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Free breakfast",
+    "small": "¥500 coffee + toast + egg, before noon"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ny_08.jpg"
+    ],
+    [
+     "ny_09.jpg"
+    ],
+    [
+     "ny_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: ankake spaghetti, thick noodles fried in lard under a peppery sauce. Mix the sauce right through first, and order Mirakan, the usual pick.",
+     "Two: ankake spaghetti, thick noodles fried in lard under a peppery sauce. Mix the sauce right through first, and order Mirakan, the usual pick."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Ankake spaghetti",
+    "small": "mix it first, order Mirakan"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ny_12.jpg"
+    ],
+    [
+     "ny_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: tebasaki, wings fried twice. Snap off the tip, split the rest in two, and eat the crispy tip too.",
+     "Three: tebasaki, wings fried twice. Snap off the tip, split the rest in two, and eat the crispy tip too."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Tebasaki wings",
+    "small": "snap them in two"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ny_14.jpg"
+    ],
+    [
+     "ny_15.jpg"
+    ],
+    [
+     "ny_17.jpg"
+    ],
+    [
+     "ny_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: hitsumabushi, grilled eel on rice. Split it into four. Eat one plain, one with wasabi and green onion, one in dashi broth, and the last your favourite way.",
+     "Four: hitsumabushi, grilled eel on rice. Split it into four. Eat one plain, one with wasabi and green onion, one in dashi broth, and the last your favourite way."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Eel rice in 4 rounds",
+    "small": "plain, toppings, broth, your pick"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ny_20.jpg"
+    ],
+    [
+     "ny_18.jpg"
+    ],
+    [
+     "ny_21.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment TEBASAKI for our free guide to Nagoya food, including where to eat each dish, near the station and in Sakae.",
+     "Comment TEBASAKI for our free guide to Nagoya food, including where to eat each dish, near the station and in Sakae."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nagoya: 4 foods locals eat differently 🍗\nThe city eats familiar food its own way.\nSave this for your Nagoya stop.\n\n1️⃣ Morning service\n☕ Order a coffee, not food.\n🍞 Toast and an egg come with it.\n💴 Kissa Matsuba: ¥500 coffee, until noon.\n\n2️⃣ Ankake spaghetti\n🍝 Thick noodles fried in lard.\n🌶️ A peppery, starchy sauce on top.\n✅ Mix it through, order Mirakan.\n\n3️⃣ Tebasaki wings\n🍗 Fried twice, sweet-savoury glaze.\n✋ Snap the tip off, split the rest in two.\n😋 The crispy tip is meant to be eaten.\n\n4️⃣ Hitsumabushi\n🍱 Grilled eel on rice in a wooden tub.\n🥢 Split it into four rounds:\nplain, toppings, dashi, your favourite.\n\n💬 Comment TEBASAKI for our free guide\nto Nagoya food, including where to eat\neach dish, near the station and in Sakae.\n\n👫 Send this to whoever you're eating with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#nagoya #nagoyafood #nagoyameshi #tebasaki #hitsumabushi #ankakespaghetti #japanesefood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/nagoya-odd-foods-how-locals-eat-them"
+}

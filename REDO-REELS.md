@@ -97,3 +97,7 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - No repost (2 already queued for 1 Dec).
 - Queued: hiroshima-food-beyond-okonomiyaki (new FOOD guide CF03, KBYG list, Comment ANAGO) + cup-noodles-museum-ikeda-v2 (re-cut above).
 - Media note: Wikimedia now 429s the container (robot policy) after a few files; use the browser bundle route for Commons files.
+
+## 1 Dec ~21:00 MYT run
+- Buffer 8 unposted → made 2. No SEASON Reel again (same block as the 13:00/17:00 runs: every live SEASON guide has 2–5 recent Reels; open angles need photos that don't exist or a new SEASON page X03/X04/X05). SEASON share of the last 7 queued is now 1/7 — a new SEASON page is the bottleneck. No repost (2 already for 1 Dec).
+- Queued (LIST Reels, new guides from today): nagoya-odd-foods-how-locals-eat-them (cover "Nagoya: 4 foods|locals eat differently", stack: free breakfast with a ¥500 coffee · ankake spaghetti, mix first, order Mirakan · tebasaki, snap in two · hitsumabushi in 4 rounds; Comment TEBASAKI) + nara-park-from-umeda-or-namba (cover "Osaka to|Nara's deer: 3 ways", stack: Namba Kintetsu rapid ~41 min ¥680 · Umeda JR to Tsuruhashi + Kintetsu ~1 h ¥790 · JR Yamatoji 51 min ¥840 with a JR Pass; tip East Gates → fountain → east; Comment NARAPARK). Both 57 s, Wikimedia photos (CLIPS ny_*/nk_*), Reel credits added to both pages' sources.

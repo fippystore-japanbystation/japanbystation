@@ -68,3 +68,5 @@ mt-takao-diamond-fuji: cv_tk_01 Diamond Fuji (sun on Fuji's summit) from Mt. Tak
 kitayama-log-raft-repost (REPOST): hook frame 1.0 s of @alikainwanderlust's clip (raftsmen on the log raft in rapids)
 hiroshima-food-beyond-okonomiyaki: cv_hi_am1 age-momiji on a skewer, portrait (Wikimedia, さえぼー, CC BY-SA 4.0)
 cup-noodles-museum-ikeda-v2: cv_cn_cup giant cutaway Cup Noodle at the Ikeda museum, portrait (Wikimedia, chee.hong, CC BY 2.0)
+nagoya-odd-foods-how-locals-eat-them: cv_ny_02 ogura toast + boiled egg morning set, portrait crop (Wikimedia, akira yamada, CC BY-SA 2.0)
+nara-park-from-umeda-or-namba: cv_nk_12 sika deer by a stone marker, Nara Park, portrait (Wikimedia, Martin Falbisoner, CC BY-SA 4.0)

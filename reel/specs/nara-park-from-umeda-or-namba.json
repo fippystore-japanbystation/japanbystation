@@ -1,0 +1,248 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "nara-park-from-umeda-or-namba",
+ "keyword": "NARAPARK",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "sentence_gap": 0.35,
+  "scene_gap": 1.0
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Namba",
+  "Umeda",
+  "680",
+  "deer",
+  "one train"
+ ],
+ "pronounce": [
+  "Nara",
+  "Namba",
+  "Umeda",
+  "Kintetsu",
+  "Tsuruhashi",
+  "Yamatoji",
+  "Kintetsu-Nara",
+  "NARAPARK"
+ ],
+ "promise": "To reach Nara's deer from Osaka, the base decides it: from Namba one Kintetsu rapid express (about 41 min, ¥680, no change) ends right by the park; from Umeda the cheapest way is JR to Tsuruhashi + Kintetsu (about an hour, ¥790); the direct JR train only pays off with a Japan Rail Pass.",
+ "hook_candidates": [
+  {
+   "hook": "Osaka to Nara's deer: 3 ways",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Nara's deer are one train from Namba",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most people take the wrong train to Nara",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Nara day trip from Osaka",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Umeda or Namba for Nara?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "N WAYS LIST (route list, 3 stacked options with time + fare)",
+ "opening_type": "a contrast",
+ "hook": {
+  "tag": "NARA PARK · FROM OSAKA",
+  "lines": [
+   "Osaka to Nara's deer:",
+   "3 ways"
+  ]
+ },
+ "cover": {
+  "title": "Osaka to|Nara's deer: 3 ways",
+  "category": "NARA PARK, NARA",
+  "color": "coral",
+  "clip": "cv_nk_12.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "c_31387609.mp4",
+     0.0
+    ],
+    [
+     "nk_12.jpg"
+    ],
+    [
+     "ng_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka to Nara's deer: from Namba it's one train, from Umeda it's about an hour. Here are three ways.",
+     "Osaka to Nara's deer: from Namba it's one train, from Umeda it's about an hour. Here are three ways."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_01.jpg"
+    ],
+    [
+     "nk_06.jpg"
+    ],
+    [
+     "nk_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: from Namba, the Kintetsu rapid express. About 41 minutes, 680 yen, no change, and the park starts right by the station.",
+     "One: from Namba, the Kintetsu rapid express. About 41 minutes, 680 yen, no change, and the park starts right by the station."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Namba: Kintetsu rapid",
+    "small": "about 41 min · ¥680 · no change"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nk_10.jpg"
+    ],
+    [
+     "nk_11.jpg"
+    ],
+    [
+     "nk_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: from Umeda, take the JR Loop Line to Tsuruhashi and change to Kintetsu. About an hour, 790 yen, the cheapest way from Umeda.",
+     "Two: from Umeda, take the JR Loop Line to Tsuruhashi and change to Kintetsu. About an hour, 790 yen, the cheapest way from Umeda."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Umeda: JR + Kintetsu",
+    "small": "about 1 h · ¥790 · 1 change"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nk_03.jpg"
+    ],
+    [
+     "c_37473036.mp4",
+     2.0
+    ],
+    [
+     "nk_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the JR Yamatoji Rapid from Osaka Station. 51 minutes, 840 yen, but it stops farther from the park. Take it if you have a Japan Rail Pass.",
+     "Three: the JR Yamatoji Rapid from Osaka Station. 51 minutes, 840 yen, but it stops farther from the park. Take it if you have a Japan Rail Pass."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Osaka Stn: JR Yamatoji",
+    "small": "51 min · ¥840 · JR Pass covers it"
+   }
+  },
+  {
+   "id": "tip",
+   "clips": [
+    [
+     "nk_07.jpg"
+    ],
+    [
+     "nk_02.jpg"
+    ],
+    [
+     "nk_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "At Kintetsu-Nara, use the East Gates, follow the signs up to the fountain, and walk east, uphill, to the deer.",
+     "At Kintetsu-Nara, use the East Gates, follow the signs up to the fountain, and walk east, uphill, to the deer."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nk_04.jpg"
+    ],
+    [
+     "nk_15.jpg"
+    ],
+    [
+     "nk_16.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NARAPARK for our free guide to Nara Park from Osaka, including the walk from the gate and a quiet pond pavilion at first light.",
+     "Comment NARAPARK for our free guide to Nara Park from Osaka, including the walk from the gate and a quiet pond pavilion at first light."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka to Nara's deer: 3 ways 🦌\nFrom Namba it's one train.\nFrom Umeda, plan about an hour.\n\n1️⃣ From Namba: Kintetsu rapid express\n🚆 About 41 min, ¥680, no change.\n🦌 The park starts right by the station.\n\n2️⃣ From Umeda: JR Loop + Kintetsu\n🔁 JR to Tsuruhashi, then Kintetsu.\n💴 About an hour, ¥790.\n✅ The cheapest way from Umeda.\n\n3️⃣ From Osaka Station: JR Yamatoji Rapid\n🚆 51 min, ¥840, no change.\n🎫 Worth it with a Japan Rail Pass.\n🚶 It stops farther from the park.\n\n💡 At Kintetsu-Nara, use the East Gates.\nFollow the signs up to the fountain,\nthen walk east, uphill.\n\n💬 Comment NARAPARK for our free guide\nto Nara Park from Osaka, including the walk\nfrom the gate and a quiet pond pavilion\nat first light.\n\n📌 Send this to your Osaka travel buddy.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#nara #narapark #naradeer #osaka #namba #umeda #kintetsu #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/nara-park-from-umeda-or-namba"
+}
