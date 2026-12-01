@@ -62,3 +62,5 @@ yokohama-christmas-market-know-before: cv_yk_c1 Yokohama Red Brick Warehouse Chr
 osaka-christmas-cake-know-before: cv_oc_21 Japanese Christmas cake counter (strawberry shortcakes, chocolate cakes), portrait crop (Wikimedia, Joharumi, CC BY 4.0; Fujisawa 2025 — generic cake shelf, no place shown)
 tokyo-airport-which-train-pb (queued 1 Dec): cv_nr_06 (see above)
 fukuoka-yatai-know-before: cv_fy_c2 Nakasu yatai ramen stall with lanterns at night, portrait crop (Wikimedia, Yoshikazu TAKADA, CC BY 2.0)
+tokyo-christmas-markets-2026-2: cv_tx_18 Roppongi Hills Christmas market hut with Santa + crowd, portrait crop (Wikimedia, ウィ貴公子, CC BY-SA 4.0)
+nabana-no-sato-illumination-2026-2: cv_nb_10 golden light tunnel with crowd silhouettes, portrait crop (Wikimedia, panoramiokobax, CC BY 3.0)

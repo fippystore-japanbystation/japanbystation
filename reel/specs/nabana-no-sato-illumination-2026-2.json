@@ -1,0 +1,239 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "nabana-no-sato-illumination-2026-2",
+ "keyword": "NABANA",
+ "music": "m_tokyostroll.mp3",
+ "season": true,
+ "pace": {
+  "sentence_gap": 0.35,
+  "scene_gap": 1.2
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "three",
+  "bus",
+  "set ticket",
+  "Osaka",
+  "NABANA"
+ ],
+ "pronounce": [
+  "Nagoya",
+  "Nabana",
+  "Meitetsu",
+  "Kintetsu",
+  "Namba",
+  "Osaka"
+ ],
+ "promise": "There are three ways to get to Nabana no Sato's winter lights, Japan's famous tunnel of lights: the direct Meitetsu bus from Nagoya (30–35 min, ¥1,200 until 13 Dec), Kintetsu's set ticket from Nagoya (train + bus both ways, entry and the ¥1,000 voucher, ¥4,170) and the same set ticket from Osaka-Namba (¥7,930, valid two days).",
+ "hook_candidates": [
+  {
+   "hook": "Japan's tunnel of lights: 3 ways to get there",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5,
+   "note": "the tunnel on screen at 0.0 s; a number + the comparison is the content (LIST FIRST: N-ways lists got 750–1,390 reach)"
+  },
+  {
+   "hook": "One ticket gets you to Japan's tunnel of lights and in",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Nagoya to Nabana no Sato for ¥1,200",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "From Osaka to Japan's tunnel of lights in one evening",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Don't take a taxi to Japan's tunnel of lights",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "N WAYS LIST (route list: how to get there, 3 stacked options with time + fare)",
+ "opening_type": "the answer itself (a list)",
+ "hook": {
+  "tag": "NABANA NO SATO, NEAR NAGOYA",
+  "lines": [
+   "Japan's tunnel of lights:",
+   "3 ways to get there"
+  ]
+ },
+ "cover": {
+  "title": "Japan's tunnel of lights:|3 ways to get there",
+  "category": "NABANA NO SATO, NEAR NAGOYA",
+  "color": "sun",
+  "clip": "cv_nb_10.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nb_10.jpg"
+    ],
+    [
+     "nb_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "This is Japan's famous tunnel of lights, near Nagoya. Here are three ways to get there.",
+     "This is Japan's famous tunnel of lights, near Nagoya. Here are three ways to get there."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ng_09.jpg"
+    ],
+    [
+     "ng_02.jpg"
+    ],
+    [
+     "ng_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the direct Meitetsu bus from Nagoya. About thirty minutes, no booking, and you can tap your IC card.",
+     "One: the direct Meitetsu bus from Nagoya. About thirty minutes, no booking, and you can tap your IC card."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Direct bus",
+    "small": "30–35 min · ¥1,200 to 13 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ng_14.jpg"
+    ],
+    [
+     "ng_08.jpg"
+    ],
+    [
+     "ng_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Kintetsu's set ticket. Train and bus both ways, your entry and the food voucher, all in one.",
+     "Two: Kintetsu's set ticket. Train and bus both ways, your entry and the food voucher, all in one."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Kintetsu set ticket",
+    "small": "ride + entry + voucher · ¥4,170"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ng_03.jpg"
+    ],
+    [
+     "ng_18.jpg"
+    ],
+    [
+     "ng_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: from Osaka, the same set ticket starts at Namba, and it's valid for two days.",
+     "Three: from Osaka, the same set ticket starts at Namba, and it's valid for two days."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "From Osaka",
+    "small": "set ticket from Namba · ¥7,930"
+   }
+  },
+  {
+   "id": "pick",
+   "clips": [
+    [
+     "nb_07.jpg"
+    ],
+    [
+     "nb_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Short on time in Nagoya? Take the bus.",
+     "Short on time in Nagoya? Take the bus."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nb_04.jpg"
+    ],
+    [
+     "nb_09.jpg"
+    ],
+    [
+     "nb_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NABANA for our free guide to Nabana no Sato, including this winter's prices and a one-evening plan.",
+     "Comment NABANA for our free guide to Nabana no Sato, including this winter's prices and a one-evening plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's tunnel of lights: 3 ways to get there ✨\nNabana no Sato's winter lights, to 31 May 2027.\nSave this before you go.\n\n1️⃣ The direct bus\n🚌 Meitetsu Bus Center, about 30–35 min.\n💴 ¥1,200 one way until 13 Dec, then fares rise.\n💳 No booking, IC cards work. Seated only.\n\n2️⃣ Kintetsu's Nabana set ticket\n🚆 Train + bus both ways from Kintetsu-Nagoya.\n🎟️ Entry and the ¥1,000 voucher included.\n💴 ¥4,170 (21 Nov–28 Feb).\n\n3️⃣ From Osaka\n🚆 The same set ticket from Osaka-Namba.\n💴 ¥7,930, valid two days.\n➕ Limited express surcharge extra.\n\n💡 Short on time in Nagoya? Take the bus.\n\n💬 Comment NABANA for our free guide\nto Nabana no Sato, including this winter's\nprices and a one-evening plan.\n\n👫 Send this to whoever you're travelling with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#nabananosato #nagoya #mie #japanillumination #winterilluminations #japanwinter #nagoyatravel #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/nabana-no-sato-illumination-2026"
+}

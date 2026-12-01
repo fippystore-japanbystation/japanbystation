@@ -555,3 +555,50 @@ VIRAL REPOSTS: 1 Dec ~05:00 MYT · @linds_wandering · https://www.instagram.com
 - bryan... · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E9%AE%AE%E4%B8%BC,_%E5%85%AB%E8%A7%92%E9%AD%9A%E7%94%9F%E9%AD%9A%E7%89%87,_%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82,_%E6%BB%9D%E6%B3%A2%E5%95%86%E5%BA%97,_%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B,_%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4,_%E5%B0%8F%E6%A8%BD,_%E5%8C%97%E6%B5%B7%E9%81%93,_%E6%97%A5%E6%9C%AC,_Otaru,_Hokkaido,_Japan,_%E3%81%8A%E3%81%9F%E3%82%8B%E3%81%97,_%E3%81%BB%E3%81%A3%E3%81%8B%E3%81%84%E3%81%A9%E3%81%86,_%E3%81%AB%E3%81%A3%E3%81%BD%E3%82%93,_%E3%81%AB%E3%81%BB%E3%82%93_(47026020624).jpg · used for Hyakuya, under the JR tracks
 - pelican from Tokyo, Japan · CC BY-SA 2.0 · this dish · https://commons.wikimedia.org/wiki/File:Japanese_style_hamburg_steak_(4735910468).jpg · used for Kitchen Shushu, Asty 45
 - Francesc Fort · CC BY-SA 4.0 · this dish · https://commons.wikimedia.org/wiki/File:Gyoza_-_Tora.jpg · used for Hakata Gyozaya 603, Sapporo Ekimae
+
+## Added 1 Dec (Reels run ~09:00 MYT: tokyo-christmas-markets-2026-2, nabana-no-sato-illumination-2026-2) — Wikimedia Commons, licence read from each file's extmetadata (Commons API in the built-in browser), 1280px thumbs bundled + downloaded to Ling's Downloads/jbs_media (meta_1201a.json there lists all)
+- tx_00.jpg · Linearcity · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Ygp-illumination2-20061228.jpg — not used
+- tx_01.jpg · Kakidai · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Baccarat_Chandelier_in_Tokyo.JPG — used: Ebisu
+- tx_02.jpg · kcomiida · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E6%81%B5%E6%AF%94%E5%AF%BF%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%90%E3%82%AB%E3%83%A9%E3%81%AE%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%87%E3%83%AA%E3%82%A2_-_panoramio.jpg — used: Ebisu
+- tx_03.jpg · kcomiida · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E6%81%B5%E6%AF%94%E5%AF%BF%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%90%E3%82%AB%E3%83%A9%E3%81%AE%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%87%E3%83%AA%E3%82%A2_-_panoramio_(1).jpg — used: cta
+- tx_04.jpg · kcomiida · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E6%81%B5%E6%AF%94%E5%AF%BF%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3_-_panoramio.jpg — used: Ebisu tree
+- tx_05.jpg · Indiana jo · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Illumination_for_Tokyo_Station_Marunouchi_Square_1.jpg — used: Tokyo Station + lights
+- tx_06.jpg · 掬茶 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Christmas_light_of_the_Marunouchi_Nakadori_Street_Dec_2019.jpg — used: cta
+- tx_07.jpg · Wpcpey · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Nakadori_Street_at_night_201912.jpg — not used
+- tx_08.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646011207).jpg — used: Marunouchi
+- tx_09.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646958335).jpg — used: hook
+- tx_10.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646959150).jpg — not used
+- tx_11.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646521766).jpg — not used
+- tx_12.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646998543).jpg — used: Marunouchi
+- tx_13.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646781419).jpg — used: Marunouchi Street Park sign
+- tx_14.jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646781944).jpg — used: cta
+- tx_15.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B411%E6%9C%8819%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202511192109_IMG_3865.jpg — not used
+- tx_16.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B411%E6%9C%8819%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202511192110_IMG_3868.jpg — not used
+- tx_17.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B412%E6%9C%8821%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202512211733_IMG_8927.jpg — not used
+- tx_18.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B412%E6%9C%8821%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202512211734_IMG_8932.jpg — used: cover cv_tx_18 + hook
+- tx_19.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B412%E6%9C%8822%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202512221639_IMG_9095.jpg — used: Roppongi
+- tx_20.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B412%E6%9C%8822%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202512221641_IMG_9103.jpg — used: Roppongi hut
+- tx_21.jpg · ウィ貴公子 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88_2025_2025%E5%B9%B412%E6%9C%8825%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202512251931_IMG_9628.jpg — used: Roppongi
+- tx_22.jpg · Wadakuramon · CC0 · https://commons.wikimedia.org/wiki/File:Baccarat_Chandelier_2026%E2%80%931-6.jpg — used: Ebisu
+- ng_00.jpg · Bakkai at Japanese Wikipedia · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Kintetsu-Nagashima_stn.jpg — not used
+- ng_01.jpg · JKT-c · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_Center_-_01.JPG — not used
+- ng_02.jpg · Umako · CC0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_Center_bus_entrance_110222.jpg — used: Meitetsu Bus Center
+- ng_03.jpg · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Osaka-Namba_Station_Sign_(Kintetsu).jpg — used: Osaka-Namba sign
+- ng_04.jpg · Oka21000 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:KINTETSU_Osaka-Namba_Station_20141120A.JPG — not used
+- ng_05.jpg · Kitakyushuhamojiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meitetsu-Bus_3603.jpg — not used
+- ng_06.jpg · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_20200424.jpg — used: bus
+- ng_07.jpg · Hiroaki Sakuma · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Kintetsu_80000_series_Namba_Station_(49703857972).jpg — used: Hinotori at Namba
+- ng_08.jpg · もんじゃ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kintetsu-Nagoya_station_platform_for_limited_express.jpg — used: Kintetsu-Nagoya platform
+- ng_09.jpg · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_Center_20200917-02.jpg — used: bus
+- ng_10.jpg · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_Center_20200917-01.jpg — not used
+- ng_11.jpg · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_Center_20200917-03.jpg — not used
+- ng_12.jpg · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meitetsu_Bus_Center_20200917-06.jpg — not used
+- ng_13.jpg · Gnsin · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Meitetsu-Bus-Center.jpg — not used
+- ng_14.jpg · HQA02330 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:KT-Kintetsu-Nagoya-station-name-board.jpg — used: Kintetsu-Nagoya sign
+- ng_15.jpg · HQA02330 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:KT-Kintetsu-Nagoya-station-platform-003.jpg — not used
+- ng_16.jpg · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Kintetsu_Osaka-Namba-STA_West-Gate.jpg — not used
+- ng_17.jpg · LMP 2001 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kintetsu_80000_Hinotori_Nagoya_2024-07-25.jpg — not used
+- ng_18.jpg · LMP 2001 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kintetsu_21000_series_Urban_Liner_plus_at_Osaka-Namba_(001)_2024-07-25.jpg — used: Urban Liner at Namba
+- ng_19.jpg · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Kintetsu-Nagashima-STA_Name-sign.jpg — used: Kintetsu-Nagashima sign
+- ng_20.jpg · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Kintetsu-Nagashima-STA_Platforms.jpg — not used
+AVOID: tx_17 (Roppongi arch reads 'Christmas Market 2025'), tx_15/tx_16 (huts still covered, pre-opening), tx_00 (2006). Nabana Reel also reused nb_10 (cover cv_nb_10 + hook), nb_11, nb_07, nb_05, nb_04, nb_09, nb_06 (see NABANA NO SATO above). No licensed photo of the Ueno Park, Skytree Town, Azabudai or Tokyo Tower Christmas markets on Commons/Flickr CC (checked 1 Dec), nor of Tenshiba/Hankyu 9F (Flickr CC search empty).

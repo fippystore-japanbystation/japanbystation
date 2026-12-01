@@ -1,0 +1,225 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-christmas-markets-2026-2",
+ "keyword": "GLUHWEIN",
+ "music": "m_kyotoriver.mp3",
+ "season": true,
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "free",
+  "Ebisu",
+  "Marunouchi",
+  "Roppongi",
+  "1.2"
+ ],
+ "pronounce": [
+  "Ebisu",
+  "Marunouchi",
+  "Roppongi"
+ ],
+ "promise": "Seven of the nine big Christmas markets in and around Tokyo are free to walk into (all until 25 Dec 2026); here are three free ones worth an evening: Ebisu Garden Place (a 10 m tree and the giant Baccarat chandelier, Westin food truck), Marunouchi right outside Tokyo Station (1.2 km of lit trees with market stalls and new food huts) and Roppongi Hills (20th year, German ornaments, Glühwein and pretzels).",
+ "hook_candidates": [
+  {
+   "hook": "Tokyo: 3 Christmas markets that are free",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5,
+   "note": "surprise: most people expect to pay (the famous Shiba Park market charges); 3 named markets with what to eat = saveable"
+  },
+  {
+   "hook": "Most Tokyo Christmas markets are free",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Tokyo's giant crystal chandelier is back",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "1.2 km of Christmas lights outside Tokyo Station",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Christmas in Tokyo without a ticket",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "SEASON LIST (surprising fact: free Christmas markets in Tokyo, 3 stacked picks)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "TOKYO · UNTIL 25 DECEMBER",
+  "lines": [
+   "Tokyo: 3 Christmas",
+   "markets that are free"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo: 3 Christmas|markets that are free",
+  "category": "EBISU · MARUNOUCHI · ROPPONGI, TOKYO",
+  "color": "coral",
+  "clip": "cv_tx_18.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tx_18.jpg"
+    ],
+    [
+     "tx_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Seven of the nine big Christmas markets in and around Tokyo are free to walk into. Here are three worth an evening.",
+     "Seven of the nine big Christmas markets in and around Tokyo are free to walk into. Here are three worth an evening."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tx_02.jpg"
+    ],
+    [
+     "tx_22.jpg"
+    ],
+    [
+     "tx_04.jpg"
+    ],
+    [
+     "tx_01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Ebisu Garden Place. A small market sits around a ten-metre tree and a giant Baccarat crystal chandelier, with borscht and hot wine from the Westin's food truck.",
+     "One: Ebisu Garden Place. A small market sits around a ten-metre tree and a giant Baccarat crystal chandelier, with borscht and hot wine from the Westin's food truck."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ebisu Garden Place",
+    "small": "giant crystal chandelier, to 25 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tx_13.jpg"
+    ],
+    [
+     "tx_05.jpg"
+    ],
+    [
+     "tx_08.jpg"
+    ],
+    [
+     "tx_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Marunouchi, right outside Tokyo Station. One point two kilometres of lit trees, with market stalls along the street and new food huts serving butter chicken curry and cocoa.",
+     "Two: Marunouchi, right outside Tokyo Station. One point two kilometres of lit trees, with market stalls along the street and new food huts serving butter chicken curry and cocoa."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Marunouchi",
+    "small": "1.2 km of lit trees, to 25 Dec"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tx_21.jpg"
+    ],
+    [
+     "tx_20.jpg"
+    ],
+    [
+     "tx_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Roppongi Hills, one of Japan's longest-running markets, now in its twentieth year. Think German ornaments, Glühwein, stollen and fresh pretzels.",
+     "Three: Roppongi Hills, one of Japan's longest-running markets, now in its twentieth year. Think German ornaments, Glühwein, stollen and fresh pretzels."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Roppongi Hills",
+    "small": "its 20th year, to 25 Dec"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tx_14.jpg"
+    ],
+    [
+     "tx_06.jpg"
+    ],
+    [
+     "tx_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment GLUHWEIN for our free guide to Tokyo's Christmas markets, including all nine with their dates, entry and what to eat.",
+     "Comment GLUHWEIN for our free guide to Tokyo's Christmas markets, including all nine with their dates, entry and what to eat."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo: 3 Christmas markets that are free 🎄\n7 of the 9 big markets in and around Tokyo\nare free to walk into.\nAll run until 25 Dec 2026. Save this.\n\n1️⃣ Ebisu Garden Place\n✨ A 10 m tree and the giant Baccarat chandelier.\n🍲 Borscht and hot wine from the Westin's truck.\n🕔 Weekdays 17:00–20:00, weekends from 12:00.\n\n2️⃣ Marunouchi, outside Tokyo Station\n🌳 1.2 km of lit trees on Naka-dori.\n🍛 New huts on Gyoko-dori: butter chicken curry.\n☕ And cocoa for the walk.\n\n3️⃣ Roppongi Hills\n🎉 Its 20th year: one of Japan's longest-running.\n🇩🇪 German ornaments, Glühwein, fresh pretzels.\n💙 After 17:00, walk down Keyakizaka's lights.\n\n💬 Comment GLUHWEIN for our free guide\nto Tokyo's Christmas markets, including\nall nine with dates, entry and what to eat.\n\n👫 Send this to whoever you're spending December in Tokyo with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#tokyochristmas #christmasmarket #ebisu #marunouchi #roppongihills #tokyowinter #japanwinter #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/tokyo-christmas-markets-2026"
+}
