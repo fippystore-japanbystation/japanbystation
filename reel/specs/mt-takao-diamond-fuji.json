@@ -1,0 +1,231 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mt-takao-diamond-fuji",
+ "keyword": "",
+ "noguide": true,
+ "scenic": true,
+ "nature": true,
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Diamond Fuji",
+  "hour",
+  "steepest",
+  "soba",
+  "hot spring"
+ ],
+ "promise": "About an hour from central Tokyo, Mt. Takao is where the setting sun can sit right on Mount Fuji's summit around the winter solstice (Diamond Fuji, seen from the summit on clear days); 4 things to know: Diamond Fuji, under an hour from Shinjuku on the Keio line with no reserved-seat fare, Japan's steepest cable car does most of the climb in about six minutes, and you finish with tororo soba and a hot spring right by the station.",
+ "hook_candidates": [
+  {
+   "hook": "1 hour from Tokyo: sunset on Fuji's peak",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Tokyo's easy mountain: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Most people miss Diamond Fuji, an hour from Tokyo",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Japan's steepest cable car is in Tokyo",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Fuji, a hike and a hot spring in one Tokyo day",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "surprising fact + number (KNOW BEFORE YOU GO list on a NATURE place, winter-only sight first)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "MT. TAKAO, TOKYO, JAPAN",
+  "lines": [
+   "1 hour from Tokyo:",
+   "sunset on",
+   "Fuji's peak"
+  ]
+ },
+ "cover": {
+  "title": "1 hour from Tokyo:|sunset on Fuji's peak",
+  "category": "MT. TAKAO, TOKYO",
+  "color": "coral",
+  "clip": "cv_tk_01.mp4",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tk_01.jpg"
+    ],
+    [
+     "tk_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "About an hour from Tokyo, the sun can set right on top of Mount Fuji. Here are four things to know about Mount Takao.",
+     "About an hour from Tokyo, the sun can set right on top of Mount Fuji. Here are four things to know about Mount Takao."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tk_42.jpg"
+    ],
+    [
+     "tk_40.jpg"
+    ],
+    [
+     "tk_41.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it's called Diamond Fuji. You see it from the summit around the winter solstice, if the sky is clear.",
+     "One: it's called Diamond Fuji. You see it from the summit around the winter solstice, if the sky is clear."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Diamond Fuji",
+    "small": "from the summit, around the winter solstice"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tk_43.jpg"
+    ],
+    [
+     "tk_30.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the Keio line gets you there from Shinjuku in under an hour, with no reserved-seat fare.",
+     "Two: the Keio line gets you there from Shinjuku in under an hour, with no reserved-seat fare."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Under an hour away",
+    "small": "Keio line from Shinjuku, no extra fare"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tk_08.jpg"
+    ],
+    [
+     "tk_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Japan's steepest cable car does most of the climb in about six minutes.",
+     "Three: Japan's steepest cable car does most of the climb in about six minutes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Japan's steepest cable car",
+    "small": "about 6 minutes up the mountain"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "tk_23.jpg"
+    ],
+    [
+     "tk_09.jpg"
+    ],
+    [
+     "tk_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: on the way down, have tororo soba, noodles with grated mountain yam, then a hot spring right next to the station.",
+     "Four: on the way down, have tororo soba, noodles with grated mountain yam, then a hot spring right next to the station."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Soba, then a hot spring",
+    "small": "the onsen is next to the station"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tk_24.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Follow us for one Japan place a day.",
+     "Follow us for one Japan place a day."
+    ]
+   ]
+  }
+ ],
+ "facts_source": "https://www.japan.travel/en/japan-magazine/a_sacred_escape_within_an_hour_of_central_tokyo/ (JNTO, Japan's official tourism site, Feb 2026; checked 1 Dec 2026): about an hour from central Tokyo; Keio Limited Express (not the reserved-seat supplementary-fare service) Shinjuku to Takaosanguchi in as little as 50 minutes; Fuji from the summit on clear days; Diamond Fuji around the winter solstice when conditions are favourable (2025 best period 17-28 Dec), setting sun on Fuji's summit; cable car with the steepest incline in Japan, mid-mountain in about six minutes, plus chair lifts; tororo soba at teahouses along the trails; Keio Takaosan Onsen Gokurakuyu right next to Takaosanguchi Station.",
+ "caption": "1 hour from Tokyo: sunset on Fuji's peak 🗻☀️\nMt. Takao, Tokyo. 4 things to know.\n\n1️⃣ Diamond Fuji\n☀️ Around the winter solstice,\nthe sun sets right on Fuji's summit.\n🏔️ Watch from Mt. Takao's summit,\non a clear evening.\n\n2️⃣ Under an hour from Shinjuku\n🚃 Keio line Limited Express,\nno reserved-seat fare.\n\n3️⃣ Japan's steepest cable car\n🚡 Most of the climb in about 6 minutes.\n🪑 There's a chair lift too.\n\n4️⃣ Soba, then a hot spring\n🍜 Tororo soba (grated mountain yam)\nat the teahouses on the trail.\n♨️ An onsen right next to the station.\n\n📌 Save this for a clear winter day.\n\n👫 Send it to your Tokyo trip buddy.\nFollow @japanbystation for one Japan place a day 🇯🇵\n\n📷 江戸村のとくぞう, Yuhei Mukoyama, Aapo Haapanen, jetalone, Thirteen-fri / Wikimedia Commons, CC BY + CC BY-SA\n\n#MtTakao #Takaosan #DiamondFuji #MountFuji #Tokyo #TokyoDayTrip #JapanWinter #JapanNature #JapanTravel #JapanTrip"
+}

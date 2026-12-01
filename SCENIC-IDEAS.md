@@ -26,7 +26,8 @@ Take the first unticked line. Rules: PLAYBOOK 3 "SCENIC REELS" and 2b "FB FORMAT
 - [ ] S21 · Takachiho Gorge (Miyazaki) — rowing under the Manai Falls between basalt cliffs
 - [ ] S22 · Nachi Falls and the red pagoda (Wakayama) — Japan's tallest single-drop waterfall
 - [ ] S23 · Lake Biwa's torii in the water at Shirahige Shrine (Shiga) — sunrise over the lake
-- [ ] S24 · Mt. Takao in winter (Tokyo) — an easy hike with a Fuji view on clear days, under an hour from Shinjuku
+- [x] S24 · mt-takao-diamond-fuji · reel ✓ (queued 1 Dec ~13:15 MYT, KBYG list: Diamond Fuji from the summit around the winter solstice · Keio line from Shinjuku under an hour, no reserved-seat fare · Japan's steepest cable car ~6 min · tororo soba + onsen next to Takaosanguchi; ending = follow line)
+  Sources (checked 1 Dec 2026): https://www.japan.travel/en/japan-magazine/a_sacred_escape_within_an_hour_of_central_tokyo/ (JNTO): ~1 h from central Tokyo, Keio Limited Express (no supplementary fare) Shinjuku → Takaosanguchi from 50 min, Fuji from the summit on clear days, Diamond Fuji around the winter solstice (2025 best 17–28 Dec), steepest cable car in Japan ~6 min + chair lift, tororo soba at trail teahouses, Keio Takaosan Onsen Gokurakuyu next to Takaosanguchi Station.
 - [ ] S25 · Yufuin's morning mist over Lake Kinrin (Oita) — best on cold mornings
 - [ ] S26 · Iya Valley vine bridge (Tokushima) — a swaying bridge over a deep green gorge
 - [ ] S27 · Kegon Falls in winter (Nikko, Tochigi) — partly frozen in the cold months
