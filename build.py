@@ -235,6 +235,15 @@ except Exception: _ST={}
 _CL={}
 for _s,_m in GMETA.items():
     for _st in (_m.get("stations") or _ST.get(_s[:-5]) or []): _CL.setdefault(_st,[]).append(_s)
+# Ling 1 Dec 17:16: engagement first — food, events, things to do, then getting around; hotels/where-to-stay LAST
+def _rank(sl):
+    m=GMETA.get(sl,{}); t=(sl+" "+m.get("cat","")+" "+m.get("title","")).lower()
+    if any(w in t for w in ("food","eat","ramen","market","depachika","breakfast","sweets","cake","chicken")): return 0
+    if any(w in t for w in ("christmas","illumination","lights","festival","event","december","winter")): return 1
+    if any(w in t for w in ("things to do","walk","day trip","temple","park","view","museum")): return 2
+    if any(w in t for w in ("stay","hotel","room","ryokan","hostel","sleep","where to stay")): return 9
+    return 4
+for _st in _CL: _CL[_st].sort(key=_rank)
 for _s,_m in GMETA.items():
     _blocks=""
     for _st in (_m.get("stations") or _ST.get(_s[:-5]) or [])[:2]:
@@ -251,7 +260,7 @@ for _s,_m in GMETA.items():
 # ---- KEEP READING (Ling, 1 Dec: "focus: can people read 3 pages?") — station chips under the quick answer + one photo "Next up" card mid-article + photo thumbs in "More around"
 def _emo(sl):
     sl=sl.lower()
-    for k,e in (("food","🍜"),("eat","🍜"),("locker","🧳"),("luggage","🧳"),("exit","🚪"),("which","🚪"),("stay","🛏"),("hotel","🛏"),("room","🛏"),("christmas","🎄"),("market","🎄"),("day-trip","🚆"),("airport","✈️"),("to-","🚆")):
+    for k,e in (("food","🍜"),("eat","🍜"),("local-market","🍢"),("depachika","🍡"),("food-hall","🍡"),("locker","🧳"),("luggage","🧳"),("exit","🚪"),("which","🚪"),("stay","🛏"),("hotel","🛏"),("room","🛏"),("christmas","🎄"),("market","🎄"),("day-trip","🚆"),("airport","✈️"),("to-","🚆")):
         if k in sl: return e
     return "📍"
 def _short(t):
@@ -270,18 +279,19 @@ for _s,_m in list(GMETA.items()):
         for o in _CL.get(_st,[]):
             if o!=_s and o not in _pool: _pool.append(o)
     _same=[k for k,g in sorted(GMETA.items(),key=lambda kv:kv[1].get("date",""),reverse=True) if g.get("city")==_m.get("city") and k!=_s and k not in _pool]
+    _pool.sort(key=_rank); _same.sort(key=_rank)
     _chips=""
     if _pool:
         _lab=_sts[0] if any(w in _sts[0] for w in ("Airport","Station","Day trips")) else _sts[0]+" Station"
-        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _pool[:5])
-        _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a></div>' 
+        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips"><a class="y" href="hungry.html">🍜 Hungry? 3 picks</a>'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _pool[:5])
+        _chips+='</div>' 
     elif _same:
         _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
     if _chips:
         _qm=re.search(r'<div class="quick-answer">.*?</div>',_b,re.S)
         _i=_qm.end() if _qm else (_b.find('</h1>')+5 if _b.find('</h1>')>0 else -1)
         if _i>0: _b=_b[:_i]+_chips+_b[_i:]
-    _nx=(_pool+_same)[:1]
+    _nx=[o for o in (_pool+_same) if _rank(o)<9][:1]
     if _nx:
         o=_nx[0]; g=GMETA[o]
         _card=f'<a class="kr-next" href="{o}"><img src="{_thumb(g)}" alt="{html.escape(g.get("hero_alt",g["title"]))}" width="96" height="96" loading="lazy"><span><small>Next up</small><b>{html.escape(g["title"])}</b><span>{html.escape((g.get("card") or g.get("desc",""))[:90])}</span></span></a>'
