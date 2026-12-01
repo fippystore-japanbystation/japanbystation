@@ -341,7 +341,7 @@
  },
  "MENTAIKO": {
   "url": "https://japanbystation.com/food-near-hakata-station",
-  "title": "Food Near Hakata Station: Seven Places From a 7am Beef-Tongue Breakfast to Midnight Ramen"
+  "title": "Food Near Hakata Station: 30 Places by Exit, From a 7am Croissant to Midnight Gyoza"
  },
  "EKIMAE": {
   "url": "https://japanbystation.com/food-near-osaka-umeda-station",
@@ -438,6 +438,10 @@
  "ZANGI": {
   "url": "https://japanbystation.com/food-near-sapporo-station",
   "title": "Food Near Sapporo Station: 30 Places by Exit, From a 6:30 Breakfast to Gyoza at Midnight"
+ },
+ "KAKINOHA": {
+  "url": "https://japanbystation.com/nara-local-food-chagayu-kakinoha",
+  "title": "What to Eat in Nara: Tea Porridge From ¥1,485, Kuzu, Miwa Somen and Persimmon-Leaf Sushi"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
