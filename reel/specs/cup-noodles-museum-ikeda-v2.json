@@ -1,0 +1,277 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "cup-noodles-museum-ikeda-v2",
+ "keyword": "NOODLES",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "replaces": "cup-noodles-museum-ikeda (posted, cover 'Cup Noodles Museum: which one to do?')",
+ "emph": [
+  "Osaka",
+  "500",
+  "free",
+  "Tuesdays",
+  "Cup Noodles"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Ikeda",
+  "Umeda",
+  "Hankyu"
+ ],
+ "promise": "At the Cup Noodles Museum in Ikeda, Osaka, where instant ramen was invented, you can design your own Cup Noodles for ¥500: know 5 things before you go: entry is free (with a copy of the 1958 Chicken Ramen shed), the ¥500 cup needs no booking, the 70-minute Chicken Ramen Factory must be booked ahead, it is about 20 minutes from Umeda on Hankyu, and it is closed on Tuesdays (on weekends come early for the same-day cup tickets).",
+ "hook_candidates": [
+  {
+   "hook": "Osaka: design your own Cup Noodles",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Instant ramen was invented in Osaka",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Osaka's Cup Noodles Museum: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "A ¥500 souvenir you make yourself in Osaka",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Don't go to Osaka's noodle museum on a Tuesday",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "PAYOFF / surprising experience (make your own) + KNOW BEFORE YOU GO list",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "IKEDA, OSAKA · CUP NOODLES MUSEUM",
+  "lines": [
+   "Osaka: design your",
+   "own Cup Noodles"
+  ]
+ },
+ "cover": {
+  "title": "Osaka: design your|own Cup Noodles",
+  "category": "CUPNOODLES MUSEUM, IKEDA, OSAKA",
+  "color": "coral",
+  "clip": "cv_cn_cup.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "cn_cup.jpg"
+    ],
+    [
+     "cn_f2.jpg"
+    ],
+    [
+     "cn_con.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "In Osaka, you can design your own Cup Noodles for 500 yen. Five things to know before you go.",
+     "In Osaka, you can design your own Cup Noodles for 500 yen. Five things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "cn_ext1.jpg"
+    ],
+    [
+     "cn_hut1.jpg"
+    ],
+    [
+     "cn_hut2.jpg"
+    ],
+    [
+     "cn_ext4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: getting in is free. Instant ramen was invented here, and you can walk through a copy of the shed where Chicken Ramen was made in 1958.",
+     "One: getting in is free. Instant ramen was invented here, and you can walk through a copy of the shed where Chicken Ramen was made in 1958."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Free to walk in",
+    "small": "see the shed where it began"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cn_f1.jpg"
+    ],
+    [
+     "cn_f5.jpg"
+    ],
+    [
+     "cn_f6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: your own cup costs 500 yen. You draw on it, pick a soup and four toppings, and the staff seal it for you to take home.",
+     "Two: your own cup costs 500 yen. You draw on it, pick a soup and four toppings, and the staff seal it for you to take home."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Your own cup, ¥500",
+    "small": "draw it, fill it, take it home"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "cn_lab2.jpg"
+    ],
+    [
+     "cn_lab3.jpg"
+    ],
+    [
+     "cn_bowl1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the Chicken Ramen Factory is a 70-minute class where you knead, steam and fry the noodles yourself, and it must be booked ahead.",
+     "Three: the Chicken Ramen Factory is a 70-minute class where you knead, steam and fry the noodles yourself, and it must be booked ahead."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Make ramen by hand",
+    "small": "70-minute class, book ahead"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "cn_hk3.jpg"
+    ],
+    [
+     "cn_hk2.jpg"
+    ],
+    [
+     "cn_ext3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: it's about 20 minutes from Umeda on the Hankyu line, then a short walk from Ikeda Station.",
+     "Four: it's about 20 minutes from Umeda on the Hankyu line, then a short walk from Ikeda Station."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "20 min from Umeda",
+    "small": "Hankyu line to Ikeda"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "cn_ext2.jpg"
+    ],
+    [
+     "cn_f4.jpg"
+    ],
+    [
+     "cn_f8.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: it's closed on Tuesdays. On weekends, come early, because the cup tickets are handed out on the day.",
+     "Five: it's closed on Tuesdays. On weekends, come early, because the cup tickets are handed out on the day."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "5",
+    "title": "Closed Tuesdays",
+    "small": "weekends: come early for tickets"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "cn_pm1.jpg"
+    ],
+    [
+     "cn_vend.jpg"
+    ],
+    [
+     "cn_f7.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NOODLES for our free guide to the Cup Noodles Museum, including how to book the ramen class and a free lookout over Osaka nearby.",
+     "Comment NOODLES for our free guide to the Cup Noodles Museum, including how to book the ramen class and a free lookout over Osaka nearby."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka: design your own Cup Noodles 🍜\nInstant ramen was invented here, in Ikeda.\nSave this before you go.\n\n1️⃣ Free to walk in\n🏠 See a copy of the shed\nwhere Chicken Ramen was invented in 1958.\n\n2️⃣ Your own cup, ¥500\n🖍️ Draw on it, pick a soup and 4 toppings.\n🎁 Staff seal it for you to take home.\n\n3️⃣ Make ramen by hand\n🍳 The Chicken Ramen Factory, 70 minutes.\n📅 It must be booked ahead.\n\n4️⃣ About 20 min from Umeda\n🚃 Hankyu line to Ikeda,\nthen a short walk.\n\n5️⃣ Closed on Tuesdays\n🎟️ Weekends: come early,\ncup tickets are handed out on the day.\n\n💬 Comment NOODLES for our free guide\nto the Cup Noodles Museum, including how to book\nthe ramen class and a free lookout nearby.\n\n👨‍👩‍👧 Tag the person you'd make a cup with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#osaka #cupnoodlesmuseum #ikeda #cupnoodles #osakatrip #instantramen #japanwithkids #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/cup-noodles-museum-ikeda"
+}

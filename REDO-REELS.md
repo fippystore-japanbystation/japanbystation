@@ -67,7 +67,7 @@ Rewrite ONLY the cover title, the hook tag/lines and the caption's first line so
 Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per STRANGER TEST STRICT and COVER + HOOK MUST STOP THE SCROLL, freshen 2–3 shots so it isn't a duplicate, keep the facts. Queue with `jbs.py add-reel <slug>-v2`. Tell Ling which old post each replaces so he can delete the old one in the IG/FB app once the new one is live. Do these AFTER the 4 unposted fixes above, max 3 per run, spread them so they don't post back to back.
 - [ ] namba  (was "What's near Namba?")
 - [ ] osaka-four-friends  (was "4 friends: apartment or 2 hotel rooms?")
-- [ ] cup-noodles-museum-ikeda  (was "Cup Noodles Museum: which one to do?")
+- [x] cup-noodles-museum-ikeda  (was "Cup Noodles Museum: which one to do?") → QUEUED 1 Dec ~17:20 MYT as cup-noodles-museum-ikeda-v2 (KBYG list: cover "Osaka: design your|own Cup Noodles", 5 stacked points: free + 1958 shed · ¥500 cup no booking · Chicken Ramen Factory 70 min book ahead · ~20 min from Umeda on Hankyu · closed Tuesdays, weekends come early; Comment NOODLES). Ling deletes the old post.
 - [ ] minoh-falls-autumn-afternoon  (was "Minoh Falls in an afternoon")
 - [ ] sapporo-where-to-stay-first-trip  (hook "Sleep in Odori")
 - [ ] shibuya-quiet-base-yoyogi  (was "Quiet mornings near Shibuya?")
@@ -91,3 +91,9 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 ## 1 Dec ~13:00 MYT run
 - No new SEASON angle made: every live SEASON guide already has 2–5 recent Reels; the open angles are still blocked by photos (Tenshiba market, Hankyu 9F market and Japanese Christmas sushi/matcha cake: Commons search again empty). Next SEASON slots need a new SEASON page (TOPICS X03 Osaka winter lights / X04 Tokyo illuminations / X05 New Year) or new licensed photos.
 - Queued instead: mt-takao-diamond-fuji (SCENIC NATURE KBYG, S24) + kitayama-log-raft-repost (VIRAL REPOST, @alikainwanderlust).
+
+## 1 Dec ~17:00 MYT run
+- Buffer 7 unposted → made 2. No SEASON Reel again: same block as the 13:00 run (every live SEASON guide has 2–5 recent Reels; open angles need photos that don't exist on Commons or a new SEASON page X03/X04/X05). SEASON share of the last 7 queued is now 2/7; the next run should make one as soon as a new SEASON page is live.
+- No repost (2 already queued for 1 Dec).
+- Queued: hiroshima-food-beyond-okonomiyaki (new FOOD guide CF03, KBYG list, Comment ANAGO) + cup-noodles-museum-ikeda-v2 (re-cut above).
+- Media note: Wikimedia now 429s the container (robot policy) after a few files; use the browser bundle route for Commons files.

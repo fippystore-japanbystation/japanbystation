@@ -1,0 +1,250 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "hiroshima-food-beyond-okonomiyaki",
+ "keyword": "ANAGO",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Hiroshima",
+  "okonomiyaki",
+  "250",
+  "oysters",
+  "bento"
+ ],
+ "pronounce": [
+  "Hiroshima",
+  "okonomiyaki",
+  "age-momiji",
+  "Miyajima",
+  "tsukemen",
+  "anago-meshi",
+  "ANAGO"
+ ],
+ "promise": "Most visitors eat only okonomiyaki in Hiroshima; try four more local foods: age-momiji (a maple-leaf cake deep-fried on a skewer, ¥250, Miyajima), chilli tsukemen downtown, winter oysters eaten cooked (even on a restaurant boat across from the Peace Park), and anago-meshi eel rice, bought as a bento before the Miyajima ferry because it tastes best about two hours later.",
+ "hook_candidates": [
+  {
+   "hook": "Hiroshima: 4 foods besides okonomiyaki",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Hiroshima's fried maple-leaf cake",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most visitors eat one dish in Hiroshima",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Eat this eel rice on the Miyajima ferry",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Hiroshima in winter: it's oyster season",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO food list / CONTRAST (besides the famous dish; most surprising first: fried maple-leaf cake)",
+ "opening_type": "the common mistake",
+ "hook": {
+  "tag": "HIROSHIMA, JAPAN · FOOD",
+  "lines": [
+   "Hiroshima: 4 foods",
+   "besides okonomiyaki"
+  ]
+ },
+ "cover": {
+  "title": "Hiroshima: 4 foods|besides okonomiyaki",
+  "category": "HIROSHIMA + MIYAJIMA",
+  "color": "coral",
+  "clip": "cv_hi_am1.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hi_okp.jpg"
+    ],
+    [
+     "hi_ok2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Most visitors eat okonomiyaki in Hiroshima twice and go home. Here are four more local foods to try.",
+     "Most visitors eat okonomiyaki in Hiroshima twice and go home. Here are four more local foods to try."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hi_am1.jpg"
+    ],
+    [
+     "hi_mm2.jpg"
+    ],
+    [
+     "hi_tor1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: age-momiji on Miyajima. It's the island's maple-leaf cake, dipped in batter and deep-fried to order on a skewer, for 250 yen.",
+     "One: age-momiji on Miyajima. It's the island's maple-leaf cake, dipped in batter and deep-fried to order on a skewer, for 250 yen."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Fried maple-leaf cake",
+    "small": "¥250 on Miyajima, fried to order"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hi_ts1.jpg"
+    ],
+    [
+     "hi_ts2.jpg"
+    ],
+    [
+     "hi_hon2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Hiroshima tsukemen, cold noodles you dip into a spicy chilli sauce. Start at the normal spice level, because there's more chilli on the table.",
+     "Two: Hiroshima tsukemen, cold noodles you dip into a spicy chilli sauce. Start at the normal spice level, because there's more chilli on the table."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Chilli tsukemen",
+    "small": "cold noodles, a fiery dip"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hi_oy2.jpg"
+    ],
+    [
+     "hi_oyb.jpg"
+    ],
+    [
+     "hi_oy1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: oysters. Winter is the season, and Hiroshima eats them cooked, even on a restaurant boat across from the Peace Park.",
+     "Three: oysters. Winter is the season, and Hiroshima eats them cooked, even on a restaurant boat across from the Peace Park."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Winter oysters",
+    "small": "cooked, even on a river boat"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "hi_an1.jpg"
+    ],
+    [
+     "hi_an2.jpg"
+    ],
+    [
+     "hi_mg1.jpg"
+    ],
+    [
+     "hi_mg2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: anago-meshi, grilled eel on rice cooked in the eel's own broth. Buy the bento before the Miyajima ferry: the shop says it's best about two hours later.",
+     "Four: anago-meshi, grilled eel on rice cooked in the eel's own broth. Buy the bento before the Miyajima ferry: the shop says it's best about two hours later."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Eel rice bento",
+    "small": "buy it before the Miyajima ferry"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hi_tor2.jpg"
+    ],
+    [
+     "hi_hon1.jpg"
+    ],
+    [
+     "hi_hon3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ANAGO for our free guide to Hiroshima food, including the named shops, from the oyster boat to the eel rice counter.",
+     "Comment ANAGO for our free guide to Hiroshima food, including the named shops, from the oyster boat to the eel rice counter."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hiroshima: 4 foods besides okonomiyaki 🦪\nMost visitors eat the famous pancake and go home.\nSave this for your Hiroshima day.\n\n1️⃣ Age-momiji on Miyajima\n🍁 The maple-leaf cake, battered and deep-fried.\n💴 ¥250, fried to order on a skewer.\n\n2️⃣ Hiroshima tsukemen\n🌶️ Cold noodles with a spicy chilli dip.\n✅ Start at the normal spice level.\n\n3️⃣ Winter oysters\n🦪 Winter is the season.\n🔥 Locals eat them cooked, even on a river boat.\n\n4️⃣ Anago-meshi, the eel rice\n🍱 Grilled eel on rice cooked in eel broth.\n⛴️ Buy the bento before the Miyajima ferry.\n⏳ The shop says it's best about 2 hours later.\n\n💬 Comment ANAGO for our free guide\nto Hiroshima food, including the named shops,\nfrom the oyster boat to the eel rice counter.\n\n🍜 Send this to the friend who travels for food.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#hiroshima #hiroshimafood #miyajima #okonomiyaki #anagomeshi #hiroshimaoysters #japanesefood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/hiroshima-food-beyond-okonomiyaki"
+}

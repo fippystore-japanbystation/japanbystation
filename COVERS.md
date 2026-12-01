@@ -66,3 +66,5 @@ tokyo-christmas-markets-2026-2: cv_tx_18 Roppongi Hills Christmas market hut wit
 nabana-no-sato-illumination-2026-2: cv_nb_10 golden light tunnel with crowd silhouettes, portrait crop (Wikimedia, panoramiokobax, CC BY 3.0)
 mt-takao-diamond-fuji: cv_tk_01 Diamond Fuji (sun on Fuji's summit) from Mt. Takao, portrait crop (Wikimedia, 江戸村のとくぞう, CC BY-SA 4.0)
 kitayama-log-raft-repost (REPOST): hook frame 1.0 s of @alikainwanderlust's clip (raftsmen on the log raft in rapids)
+hiroshima-food-beyond-okonomiyaki: cv_hi_am1 age-momiji on a skewer, portrait (Wikimedia, さえぼー, CC BY-SA 4.0)
+cup-noodles-museum-ikeda-v2: cv_cn_cup giant cutaway Cup Noodle at the Ikeda museum, portrait (Wikimedia, chee.hong, CC BY 2.0)
