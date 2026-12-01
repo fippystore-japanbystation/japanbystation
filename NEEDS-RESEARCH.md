@@ -7,3 +7,4 @@
 
 
 - 29 Nov · nagoya-station-which-exit: Meitetsu Bus Center closure (Mar 2026) and the temporary highway-bus stops (Nishiki-dori / Hirokoji-dori) are sourced only from Norimono News / Bus Magazine (2025). Confirm on Meitetsu Bus's own site and add the exact stop names to the page.
+- 1 Dec · N'EX fare Shinjuku–Narita disagrees across guides: shinjuku-which-station says ¥3,250 standard reserved (LIVE JAPAN/JRailPass), tokyo-airport-which-train says ¥3,330 to Shibuya/Shinjuku (JR East fares, updated 14 Mar 2026). JR East's English tickets page didn't show the fare table to the SEO auditor. Confirm on JR East's fare page and make both guides match.
