@@ -15,9 +15,9 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 
 ## CITY FILL (Ling, 1 Dec 09:33: "cities with few posts — Nara, Nagoya, Hiroshima, Okinawa, Fukuoka — get each to about 7–8 guides first") — take 1 line per run from HERE (2 when no HUNGRY PICKS line is left), before WORK ORDER and NEW REGIONS, rotating cities (never the same city twice in a row). Targets: Nara 8, Nagoya 8, Hiroshima 8, Okinawa 8, Fukuoka 8. Existing open lines for these cities (F02, F03, F07, F08, D06, D08, R14, B06, the Hakata→Nagasaki SEO line, briefs 34 and 35) count: take them from here first, then the new CF lines. Facts and photos as always (official sites; real CC photos first). Winter-true (December–February).
 - [x] CF01 · Nara · = F08 · nara-local-food-chagayu-kakinoha · KAKINOHA · page ✓ (1 Dec, FOOD format D: chagayu at To no Chaya + Sabo Nonnon, Tenkyokudo kuzu, Miwa Yamamoto somen (made Dec–Mar, MAFF), Tanaka kakinoha-zushi + Izasa; Nara guides now 3)
-- [~] 1 Dec 2026 16:43 JST CF02 · Nagoya · = R14 Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, miso katsu, hitsumabushi)
-- [~] 1 Dec 2026 16:43 JST CF03 · Hiroshima · = F07 Hiroshima beyond okonomiyaki: tsukemen with chilli, anago-meshi, age-momiji, oysters (winter is oyster season)
-- [~] 1 Dec 2026 16:43 JST CF04 · Okinawa · = F03 Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi
+- [x] CF02 · Nagoya · = R14 · nagoya-worth-a-night-meieki-or-sakae · SAKAE · page ✓ (1 Dec: smartEX ¥14,520 straight vs ¥11,100+¥6,480 split (+¥3,060), stopover rule (JR Central), Meieki JR Gate Tower Hotel vs Sakae THE TOWER HOTEL NAGOYA, Yabaton Yabacho honten + Ramuchii, Horaiken Matsuzakaya + Hanaoka, 2026–27 illuminations (Aichi Now), MIRAI TOWER ¥1,300; one more = Konparu Osu morning service; 5 CC photos; Nagoya guides now 3)
+- [x] CF03 · Hiroshima · = F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (1 Dec, FOOD format B "reversed", place by place: Reimenya tsukemen, King-ken tantanmen, Kakifune Kanawa oysters + Yakigaki no Hayashi, Ueno anago-meshi, Momijido age-momiji, Mitchan + Yagenbori Hassho okonomiyaki; Bakudanya dropped <4.0; one more = Ueno bento on the ferry; 5 CC photos; Hiroshima guides now 2)
+- [x] CF04 · Okinawa · = F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (1 Dec, FOOD format C classic vs local: Shuri Soba vs Kame Kame Soba, Gabusoka Genjiya vs Teianda, jushi, Yunangi vs Mikasa champuru, Ryugu vs Ayumi sata andagi, THE TACORICE HOUSE; Hanagasa dropped <4.0; one more = yafara jushi in winter (MAFF); 5 CC photos; Okinawa guides now 2)
 - [ ] CF05 · Fukuoka · = SEO Hakata Station to Nagasaki: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen
 - [ ] CF06 · Nara · = brief 34 Nara Park from Umeda vs Namba: Kintetsu or JR, time, fare, which exit for the deer
 - [ ] CF07 · Nagoya · = F02 Nagoya's odd ones: ankake spaghetti, tebasaki, morning-service coffee sets, hitsumabushi
@@ -92,21 +92,25 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [ ] B07 · Hokkaido · FROM-BASE · One extra day from Sapporo: Otaru, Jozankei Onsen or Asahikawa?
 - [ ] D07 · Hokkaido · DEPACHIKA · Daimaru Sapporo food hall: Hokkaido sweets, dairy and seafood counters by Sapporo Station
 - [ ] R13 · Kanazawa · Kanazawa basics: station area, Korinbo or Higashi Chaya? (Omicho Market, Kenrokuen early)
-- [ ] R14 · Nagoya · Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, local food: miso katsu, hitsumabushi)
+- [x] R14 · nagoya-worth-a-night-meieki-or-sakae · SAKAE · page ✓ (via CF02) · Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, local food: miso katsu, hitsumabushi)
 - [ ] F02 · Nagoya · FOOD · Nagoya's odd ones: ankake spaghetti, tebasaki wings, "morning service" coffee sets, plus hitsumabushi as the classic
 - [ ] D06 · Fukuoka · DEPACHIKA · Hakata Hankyu and Iwataya food halls: Fukuoka sweets, mentaiko counters, what to take home
 - [ ] R15 · Kyoto · Arashiyama without the crowds: what time, which order, where to eat
-- [ ] F03 · Okinawa · FOOD · Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi (and where locals eat them in Naha)
+- [x] F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (via CF04) · Okinawa · FOOD · Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi (and where locals eat them in Naha)
 - [ ] F04 · Kanazawa · FOOD · Hanton rice, Kanazawa curry and Kanazawa oden: what locals actually eat (Omicho Market seafood as the classic)
 - [ ] D08 · Nagoya · DEPACHIKA · JR Nagoya Takashimaya food hall: Nagoya specialties and sweets right on top of the station
 - [ ] F05 · Hokkaido · FOOD · Sapporo everyday eats: jingisukan, zangi, Hokkaido milk soft serve, miso ramen (where locals go)
 - [ ] F06 · Kyoto · FOOD · What Kyoto people eat: obanzai, nishin soba, saba-zushi, yudofu (classic vs local pick)
-- [ ] F07 · Hiroshima · FOOD · Hiroshima beyond okonomiyaki: Hiroshima tsukemen with chilli, anago-meshi, age-momiji, oysters
+- [x] F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (via CF03) · Hiroshima · FOOD · Hiroshima beyond okonomiyaki: Hiroshima tsukemen with chilli, anago-meshi, age-momiji, oysters
 - [x] F08 · Nara · FOOD · Nara's own food: kakinoha-zushi, Miwa somen, chagayu, Yoshino kuzu · nara-local-food-chagayu-kakinoha · KAKINOHA · page ✓ (via CF01)
 - [ ] SEO · Hokkaido · Sapporo Station to Hakodate Station: Limited Express Hokuto time, fare, reserved seat, which side to sit, day trip or overnight (search phrase "sapporo station to hakodate station", Google autocomplete gl=us 30 Nov; no page)
 - [ ] SEO · Fukuoka · Hakata Station to Nagasaki Station: Relay Kamome + Nishi-Kyushu Shinkansen, time, fare, change at Takeo-Onsen (search phrase "hakata station to nagasaki station", Google autocomplete gl=us 30 Nov; no page)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- nagoya-worth-a-night-meieki-or-sakae · SAKAE · page (1 Dec, CF02/R14 Nagoya: we-ran-the-numbers smartEX table, stopover rule, Meieki vs Sakae bases, miso katsu + hitsumabushi famous/local, winter evening route; 5 CC photos) — FB: none new (max 2 fun posts)
+- hiroshima-food-beyond-okonomiyaki · ANAGO · page (1 Dec, CF03/F07 Hiroshima, FOOD format B; 5 CC photos) — FB fun post fb-anago-1
+- okinawa-food-beyond-taco-rice · SOKI · page (1 Dec, CF04/F03 Okinawa, FOOD format C; 5 CC photos) — FB fun post fb-soki-1
+- photo backfill 1 Dec: itami-sky-park-without-a-car (+3 CC), hakone-big-suitcase-forward-carry-store (+2 CC), tokyo-disney-hotel-night-before-or-after (+2 CC); no facts changed
 - food-near-hakata-station · MENTAIKO · UPDATED 1 Dec (HP9: 30 hungry picks + Commons dish photos)
 - nara-local-food-chagayu-kakinoha · KAKINOHA · page (1 Dec, CF01/F08 Nara, FOOD format D: To no Chaya tencha chagayu 11:30–15:30 closed Tue from ¥3,000 cash; Sabo Nonnon 200-yr machiya, hojicha/azuki chagayu from ¥1,485, closed Mon, cash; Tenkyokudo Nara honten 1870, 10:00–19:30 closed Tue, hon-kuzu vs Yoshino kuzu; Miwa somen Dec–Mar only (MAFF), Miwa Yamamoto 1717, 11:00–15:00, JR Makimuku 10 min; Tanaka Nara honten 1903, 9:00–19:00, eat-in 11:00–16:00; Izasa-zushi Showa 30s; one more = Tanaka keeps luggage; 5 CC photos) — FB fun post fb-kakinoha-1
 - food-near-namba-station · TAKOYAKI · UPDATED 29 Nov (HP1: 30 hungry picks + Commons photos)
