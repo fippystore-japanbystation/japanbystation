@@ -1,0 +1,284 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "food-near-tokyo-station",
+ "keyword": "EKIBEN",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "150",
+  "inside",
+  "tuna",
+  "vegan",
+  "11 pm"
+ ],
+ "pronounce": [
+  "Ekibenya",
+  "Matsuri",
+  "Kindai",
+  "Hanare",
+  "Rokurinsha",
+  "tsukemen",
+  "Yaesu",
+  "Tantan",
+  "tantanmen",
+  "ekiben"
+ ],
+ "promise": "At Tokyo Station, know which side of the ticket gates your food is on: inside are Ekibenya Matsuri (150+ ekiben from 5:30) and Kindai Hanare (Kindai University's farmed tuna); just outside are Rokurinsha's morning-only tsukemen, T's Tantan's fully vegan tantanmen, and, out of the Yaesu North gate, sushi, tonkatsu and eel until 23:00.",
+ "hook_candidates": [
+  {
+   "hook": "Tokyo Station food: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Tokyo Station: 150 bentos inside the gates",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Eat at Tokyo Station before your bullet train",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Tokyo Station: from 5:30 bento to 11 pm sushi",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Most people eat at Tokyo Station the wrong side of the gates",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO / STATION-INSIDE LIST (E14: which side of the gates)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "TOKYO STATION, TOKYO",
+  "lines": [
+   "Tokyo Station food:",
+   "5 things to know",
+   "inside the gates and out"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo Station food:|5 things to know",
+  "category": "TOKYO STATION, TOKYO",
+  "color": "coral",
+  "clip": "cv_ts_04.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ts_01.jpg"
+    ],
+    [
+     "ts_16.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo Station food: five things to know, inside the ticket gates and out.",
+     "Tokyo Station food: five things to know, inside the ticket gates and out."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ts_02.jpg"
+    ],
+    [
+     "ts_03.jpg"
+    ],
+    [
+     "ts_23.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: inside the gates, Ekibenya Matsuri sells more than a hundred and fifty kinds of ekiben, train bento boxes from all over Japan, from 5:30 in the morning.",
+     "One: inside the gates, Ekibenya Matsuri sells more than a hundred and fifty kinds of ekiben, train bento boxes from all over Japan, from 5:30 in the morning."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ekibenya Matsuri",
+    "small": "inside the gates · 150+ ekiben from 5:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ts_11.jpg"
+    ],
+    [
+     "ts_12.jpg"
+    ],
+    [
+     "ts_18.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: also inside, Kindai Hanare serves fish farmed by Kindai University, the first to fully farm bluefin tuna.",
+     "Two: also inside, Kindai Hanare serves fish farmed by Kindai University, the first to fully farm bluefin tuna."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Kindai Hanare",
+    "small": "inside the gates · farmed bluefin tuna"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ts_04.jpg"
+    ],
+    [
+     "ts_06.jpg"
+    ],
+    [
+     "ts_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: just outside the Yaesu gates, Rokurinsha serves a morning tsukemen menu you only get at this branch.",
+     "Three: just outside the Yaesu gates, Rokurinsha serves a morning tsukemen menu you only get at this branch."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Rokurinsha",
+    "small": "outside the gates · morning-only tsukemen"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ts_07.jpg"
+    ],
+    [
+     "ts_19.jpg"
+    ],
+    [
+     "ts_21.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: T's Tantan, also outside the gates, is fully vegan. Order the golden sesame tantanmen.",
+     "Four: T's Tantan, also outside the gates, is fully vegan. Order the golden sesame tantanmen."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "4",
+    "title": "T's Tantan",
+    "small": "outside the gates · fully vegan ramen"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "ts_22.jpg"
+    ],
+    [
+     "ts_08.jpg"
+    ],
+    [
+     "ts_10.jpg"
+    ],
+    [
+     "ts_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: arriving late? Walk out of the Yaesu North gate. Standing sushi, tonkatsu and charcoal-grilled eel are served until 11 pm.",
+     "Five: arriving late? Walk out of the Yaesu North gate. Standing sushi, tonkatsu and charcoal-grilled eel are served until 11 pm."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Yaesu North gate",
+    "small": "sushi, tonkatsu, eel until 23:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ts_09.jpg"
+    ],
+    [
+     "ts_17.jpg"
+    ],
+    [
+     "ts_20.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment EKIBEN for our free guide to Tokyo Station food,",
+     "Comment EKIBEN for our free guide to Tokyo Station food,"
+    ],
+    [
+     "including all thirty places by gate, from a 5:30 breakfast to food after midnight.",
+     "including all thirty places by gate, from a 5:30 breakfast to food after midnight."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo Station food: 5 things to know 🍱\nInside the ticket gates and out.\nSave this before your bullet train.\n\n1️⃣ Ekibenya Matsuri, inside the gates\n🍱 150+ kinds of ekiben, the train bento.\n🌅 Open from 5:30 in the morning.\n\n2️⃣ Kindai Hanare, inside the gates\n🐟 Fish farmed by Kindai University,\nthe first to fully farm bluefin tuna.\n\n3️⃣ Rokurinsha, outside the Yaesu gates\n🍜 A morning tsukemen menu,\nonly at this branch.\n\n4️⃣ T's Tantan, outside the gates\n🌱 Fully vegan: no meat, fish, eggs or dairy.\n🥢 Order the golden sesame tantanmen.\n\n5️⃣ Arriving late? Yaesu North gate\n🍣 Standing sushi, tonkatsu, grilled eel.\n🌙 Served until 23:00.\n\n💬 Comment EKIBEN for our free guide\nto Tokyo Station food, including all\n30 places by gate, from a 5:30 breakfast\nto food after midnight.\n\n👫 Send this to whoever's catching the train with you.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#tokyostation #tokyofood #ekiben #shinkansen #tsukemen #tokyotravel #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/food-near-tokyo-station"
+}

@@ -1,0 +1,275 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "naha-okinawa-in-winter",
+ "keyword": "WHALE",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "whales",
+  "Zamami",
+  "17",
+  "cherry blossoms",
+  "windbreaker"
+ ],
+ "pronounce": [
+  "Okinawa",
+  "Naha",
+  "Zamami",
+  "Kerama"
+ ],
+ "promise": "Okinawa in winter is worth it if you know 5 things: humpback whales come to the Kerama Islands from late December (peak February), the tours leave from Zamami (¥7,700, about 50 min by fast ferry from Naha), Naha is about 17°C in January with the sea still about 22°C, Japan's first cherry blossoms open there in mid-January, and the north wind makes it feel colder, so pack a windbreaker.",
+ "hook_candidates": [
+  {
+   "hook": "Okinawa in winter: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Okinawa in January: 17°C and whales",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Skip the snow: Okinawa is 17°C in winter",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Whales near Okinawa from late December",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Is Okinawa worth it in winter?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO (winter list, surprise first: whales from late December)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "NAHA, OKINAWA · WINTER",
+  "lines": [
+   "Okinawa in winter:",
+   "5 things to know",
+   "before you go"
+  ]
+ },
+ "cover": {
+  "title": "Okinawa in winter:|5 things to know",
+  "category": "NAHA, OKINAWA",
+  "color": "sky",
+  "clip": "cv_ow_02.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ow_01.jpg"
+    ],
+    [
+     "ow_22.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Okinawa in winter, Japan's warm south: five things to know before you go.",
+     "Okinawa in winter, Japan's warm south: five things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ow_17.jpg"
+    ],
+    [
+     "ow_23.jpg"
+    ],
+    [
+     "ow_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: humpback whales come to the Kerama Islands, west of Naha, from late December to April. February is the peak.",
+     "One: humpback whales come to the Kerama Islands, west of Naha, from late December to April. February is the peak."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Whales from late Dec",
+    "small": "Kerama Islands · peak in February"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ow_08.jpg"
+    ],
+    [
+     "ow_20.jpg"
+    ],
+    [
+     "ow_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the whale tours leave from Zamami Island, about fifty minutes by fast ferry from Naha, and cost seven thousand seven hundred yen.",
+     "Two: the whale tours leave from Zamami Island, about fifty minutes by fast ferry from Naha, and cost seven thousand seven hundred yen."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Whale tours on Zamami",
+    "small": "¥7,700 · fast ferry about 50 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ow_03.jpg"
+    ],
+    [
+     "ow_06.jpg"
+    ],
+    [
+     "ow_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Naha averages seventeen degrees in January, and the sea is still about twenty-two.",
+     "Three: Naha averages seventeen degrees in January, and the sea is still about twenty-two."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "3",
+    "title": "17°C in January",
+    "small": "the sea is still about 22°C"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ow_14.jpg"
+    ],
+    [
+     "ow_13.jpg"
+    ],
+    [
+     "ow_05.jpg"
+    ],
+    [
+     "ow_15.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Japan's first cherry blossoms open here in mid-January, weeks before Tokyo's.",
+     "Four: Japan's first cherry blossoms open here in mid-January, weeks before Tokyo's."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "4",
+    "title": "Cherry blossoms in Jan",
+    "small": "weeks before Tokyo"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "ow_10.jpg"
+    ],
+    [
+     "ow_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: pack a windbreaker. The north wind makes it feel much colder than the number, above all on the whale boat.",
+     "Five: pack a windbreaker. The north wind makes it feel much colder than the number, above all on the whale boat."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "5",
+    "title": "Pack a windbreaker",
+    "small": "the north wind feels colder"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ow_07.jpg"
+    ],
+    [
+     "ow_18.jpg"
+    ],
+    [
+     "ow_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment WHALE for our free guide to Okinawa in winter,",
+     "Comment WHALE for our free guide to Okinawa in winter,"
+    ],
+    [
+     "including the whale tours from Zamami or Naha, and where the first cherry blossoms open.",
+     "including the whale tours from Zamami or Naha, and where the first cherry blossoms open."
+    ]
+   ]
+  }
+ ],
+ "caption": "Okinawa in winter: 5 things to know 🐋\nJapan's warm south, December to February.\nSave this before you go.\n\n1️⃣ Whales from late December\n🐋 Humpbacks come to the Kerama Islands.\n📅 Late December to April, peak in February.\n\n2️⃣ Whale tours on Zamami Island\n⛴️ About 50 min by fast ferry from Naha.\n🎟️ ¥7,700 for adults, 1–2 hours.\n\n3️⃣ 17°C in January\n☀️ Highs near 20°C in Naha.\n🌊 The sea is still about 22°C.\n\n4️⃣ Japan's first cherry blossoms\n🌸 Mid-January to mid-February.\n🗻 Weeks before Tokyo's.\n\n5️⃣ Pack a windbreaker\n💨 The north wind feels colder than 17°C.\n🚤 Above all on the whale boat.\n\n💬 Comment WHALE for our free guide\nto Okinawa in winter, including the whale\ntours from Zamami or Naha, and where\nthe first cherry blossoms open.\n\n👫 Send this to whoever you'd escape the cold with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#okinawa #naha #zamami #keramaislands #whalewatching #okinawatravel #japanwinter #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/naha-okinawa-in-winter"
+}
