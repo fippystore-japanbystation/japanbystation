@@ -251,7 +251,7 @@ for _s,_m in GMETA.items():
 # ---- KEEP READING (Ling, 1 Dec: "focus: can people read 3 pages?") — station chips under the quick answer + one photo "Next up" card mid-article + photo thumbs in "More around"
 def _emo(sl):
     sl=sl.lower()
-    for k,e in (("food","🍜"),("eat","🍜"),("locker","🧳"),("luggage","🧳"),("exit","🚪"),("which","🚪"),("stay","🛏"),("hotel","🛏"),("christmas","🎄"),("market","🎄"),("day-trip","🚆"),("airport","✈️"),("to-","🚆")):
+    for k,e in (("food","🍜"),("eat","🍜"),("locker","🧳"),("luggage","🧳"),("exit","🚪"),("which","🚪"),("stay","🛏"),("hotel","🛏"),("room","🛏"),("christmas","🎄"),("market","🎄"),("day-trip","🚆"),("airport","✈️"),("to-","🚆")):
         if k in sl: return e
     return "📍"
 def _short(t):
@@ -278,14 +278,15 @@ for _s,_m in list(GMETA.items()):
     elif _same:
         _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
     if _chips:
-        _i=_b.find('</header>')
+        _qm=re.search(r'<div class="quick-answer">.*?</div>',_b,re.S)
+        _i=_qm.end() if _qm else (_b.find('</h1>')+5 if _b.find('</h1>')>0 else -1)
         if _i>0: _b=_b[:_i]+_chips+_b[_i:]
     _nx=(_pool+_same)[:1]
     if _nx:
         o=_nx[0]; g=GMETA[o]
         _card=f'<a class="kr-next" href="{o}"><img src="{_thumb(g)}" alt="{html.escape(g.get("hero_alt",g["title"]))}" width="96" height="96" loading="lazy"><span><small>Next up</small><b>{html.escape(g["title"])}</b><span>{html.escape((g.get("card") or g.get("desc",""))[:90])}</span></span></a>'
         _hs=[mm.start() for mm in re.finditer(r'<h2[\s>]',_b)]
-        _hdr=_b.find('</header>')
+        _hdr=_b.find('kr-chips')
         _hs=[x for x in _hs if x>_hdr]
         if len(_hs)>=3: _b=_b[:_hs[2]]+_card+_b[_hs[2]:]
     # thumbs in "More around" lists
