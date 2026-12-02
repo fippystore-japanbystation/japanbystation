@@ -31,14 +31,14 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] CF15 · Nara · nara-todaiji-kasuga-isuien-walking-loop · TODAIJI (+ISUIEN, KASUGA) · page ✓ (2 Dec: Isuien ¥1,200 9:30–16:30 closed Tue + late Dec–mid Jan; Daibutsuden ¥800 cash 8–17 Nov–Mar; Nigatsudo free 24 h; Kasuga inner ¥700 9–16, closed 20 Dec–7 Jan; walks 15/21/15/25 min; Ninai Jyaya manyo-gayu + Sanshu-tei mugitoro (4★+); one more = Isuien borrows the Nandaimon roof; 5 CC photos; Nara guides now 6)
 - [x] CF16 · Nagoya · nagoya-castle-and-osu-half-day · OSU (+NAGOYAJO) · page ✓ (2 Dec: castle ¥1,000 from 1 Oct 2026, 9:00–16:30, palace last 16:00, keep closed, closed 29 Dec–1 Jan; Nagoya→Nagoya-jo 10 min ¥240, →Kamimaezu 8 min ¥210, Osu Kannon→Nagoya 7 min ¥210 = ¥660 vs 24 h ¥760 / Donichi ¥620; Sawaya taiyaki, Miyuki-tei, Kadoya (4★+; Shinsuzume 3.9, Oniten 3.8 out); one more = Osu Kannon antique market 18th/28th; 4 CC photos; Nagoya guides now 6)
 - [x] CF17 · Hiroshima · hiroshima-station-which-exit · MINAMOA · page ✓ + exit card (2 Dec: tram on 2F since 3 Aug 2025, same level as JR central gate, ~4 min faster (Hiroden); lines 2/6 Genbaku Domu-mae; lockers ekie 2F ¥400/500/700, 3 days (minamoa-ekie.jp); airport bus north exit ~50 min ¥1,500; floor hours; Musashi (7:00 minamoa / ekie 4★+), Hiko Ekimae Hiroba 10–23 (4★+); left out <4.0: Mitchan ekie 3.8, Kunimatsu 3.8, Kanawa ekie 3.7; Reichan closes 7 Dec 2026; one more = 9F Soramore rooftop; 3 CC photos; Hiroshima guides now 4)
-- [ ] CF18 · Okinawa · Churaumi Aquarium from Naha without a car: express bus, time, fare, tickets
-- [ ] CF19 · Nara · Nara in winter: Wakakusa-yama, Kasuga lanterns (Mantoro), what's on December–February (official calendar)
+- [~] 2026-12-02 run3 CF18 · Okinawa · Churaumi Aquarium from Naha without a car: express bus, time, fare, tickets
+- [~] 2026-12-02 run3 CF19 · Nara · Nara in winter: Wakakusa-yama, Kasuga lanterns (Mantoro), what's on December–February (official calendar)
 - [ ] CF20 · Nagoya · Nagoya to Ghibli Park: Linimo or bus, time, tickets you must book ahead (official site)
 - [ ] CF21 · Hiroshima · Hiroshima to Miyajima and back in winter: last ferries, sunset time, Itsukushima evening
 - [ ] CF22 · Okinawa · Where to eat in Naha's Makishi public market: the upstairs cook-your-fish system, prices, hours
 - [ ] CF23 · Nara · = D-line or new: Nara deer: crackers, bowing, what's actually allowed (Nara Deer Preservation Foundation)
 - [ ] CF24 · Nagoya · = Nabana no Sato already live; Nagoya in December: illuminations and winter events (official city tourism)
-- [ ] CF25 · Hiroshima · Hiroshima in a day from Osaka or Kyoto by shinkansen: times, JR Pass vs single tickets, what fits
+- [~] 2026-12-02 run3 CF25 · Hiroshima · Hiroshima in a day from Osaka or Kyoto by shinkansen: times, JR Pass vs single tickets, what fits
 - [ ] CF26 · Okinawa · Shuri Castle after the fire: what you can see now, the reconstruction view, tickets
 
 ## CHRISTMAS FIRST (Ling, 26 Nov late: NO KFC or other international chains, and no plain everyday picks like ordinary karaage unless one is truly special — feature Japan-specific foods only. Ling, 26 Nov 20:45: "people search it right when they need it — write more Christmas: what to eat, and much more detailed Christmas market guides, official info, last year's if this year's isn't out, several versions") — take lines from HERE before WORK ORDER / NEW REGIONS (up to 3 per run) until this section is empty. Rules: PLAYBOOK 2 "CHRISTMAS DEPTH".
