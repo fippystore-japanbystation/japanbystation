@@ -65,12 +65,12 @@ Rewrite ONLY the cover title, the hook tag/lines and the caption's first line so
 
 ## Already POSTED Reels with unclear titles (Ling, 25 Nov: "全都要修") — re-cut as NEW slugs
 Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per STRANGER TEST STRICT and COVER + HOOK MUST STOP THE SCROLL, freshen 2–3 shots so it isn't a duplicate, keep the facts. Queue with `jbs.py add-reel <slug>-v2`. Tell Ling which old post each replaces so he can delete the old one in the IG/FB app once the new one is live. Do these AFTER the 4 unposted fixes above, max 3 per run, spread them so they don't post back to back.
-- [ ] namba  (was "What's near Namba?")
+- [x] namba  (was "What's near Namba?") → QUEUED 2 Dec ~09:15 MYT as namba-v2 (KBYG list: cover "Namba, Osaka:|5 things to know", stacked = Namba Yasaka 12 m lion head, free · Doguyasuji knives + plastic food · Hozenji Yokocho mossy statue · Kuromon ~150 shops before noon · Dotonbori twice, daylight + after 7 pm; Comment NAMBA; Wikimedia photos nb_*, credits added to /namba). Ling deletes the old post.
 - [ ] osaka-four-friends  (was "4 friends: apartment or 2 hotel rooms?")
 - [x] cup-noodles-museum-ikeda  (was "Cup Noodles Museum: which one to do?") → QUEUED 1 Dec ~17:20 MYT as cup-noodles-museum-ikeda-v2 (KBYG list: cover "Osaka: design your|own Cup Noodles", 5 stacked points: free + 1958 shed · ¥500 cup no booking · Chicken Ramen Factory 70 min book ahead · ~20 min from Umeda on Hankyu · closed Tuesdays, weekends come early; Comment NOODLES). Ling deletes the old post.
 - [ ] minoh-falls-autumn-afternoon  (was "Minoh Falls in an afternoon")
 - [ ] sapporo-where-to-stay-first-trip  (hook "Sleep in Odori")
-- [ ] shibuya-quiet-base-yoyogi  (was "Quiet mornings near Shibuya?")
+- [x] shibuya-quiet-base-yoyogi  (was "Quiet mornings near Shibuya?") — already done: shibuya-quiet-base-yoyogi-v2 queued 26 Nov (READABLE section); ticked 2 Dec.
 - [x] fukuoka-where-to-stay-first-trip  (30 Nov ~21:00 MYT run: replaced by fukuoka-yatai-know-before — a where-to-stay hook fails the HOOK GATE, so the Fukuoka re-cut leads with the yatai as a KBYG list: cover "Fukuoka street stalls:|5 things to know", Comment YATAI; the old post was already deleted, nothing to remove) (DELETED from IG + FB on 25 Nov by Ling's request — "Sleep by the river stalls" was unclear. Re-cut later as slug fukuoka-where-to-stay-first-trip-v2 with a plain title, e.g. "Fukuoka: stay near the street food")
 - [ ] shibuya-crossing-view  (was "Shibuya Crossing: worth paying?" → add Tokyo)
 
@@ -105,3 +105,8 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 ## 2 Dec ~04:00 MYT run
 - Buffer 7 unposted → made 2. No (a) work left; no repost (2 reposts in the last 9). SEASON still blocked (same as the 1 Dec runs: every live SEASON guide has 2–5 Reels; open angles need photos that don't exist or a new SEASON page X03/X04/X05). SEASON share of the last 7 queued is now 0/7 — the website task's X03 (Osaka winter lights) / X04 (Tokyo illuminations) / X05 (New Year) pages are the bottleneck.
 - Queued (LIST Reels): naha-okinawa-in-winter (winter KBYG: whales from late Dec · Zamami tours ¥7,700, fast ferry ~50 min · 17°C in Jan, sea ~22°C · first cherry blossoms mid-Jan · pack a windbreaker; Comment WHALE) + food-near-tokyo-station (E14 station-inside list: Ekibenya Matsuri inside, 150+ ekiben from 5:30 · Kindai Hanare inside, farmed bluefin · Rokurinsha outside, morning-only tsukemen · T's Tantan outside, vegan · Yaesu North gate, sushi/tonkatsu/eel until 23:00; Comment EKIBEN). Reel credits added to both pages' sources and deployed.
+
+## 2 Dec ~09:00 MYT run
+- Buffer 7 unposted → made 2. No (a) work left. SEASON still blocked: no new SEASON page (X03/X04/X05 not live); CAKE page angles still lack photos (Commons "Christmas Sushi.jpg" is Portland, USA; shanmeri only 800x600). The repost below is Christmas-lights content, the closest to SEASON this run.
+- Queued: namba-v2 (re-cut, (c)) → ≈ 3 Dec 04:25 MYT; tokyo-keyakizaka-lights-repost (VIRAL REPOST, @tokyo.journal, Keyakizaka Christmas lights, Comment NIGHTWALKS) → ≈ 3 Dec 07:35 MYT.
+- repost_build.py: new optional spec keys "hook_src"/"travel_src" (a cropped still clip for the hook/travel card background, so the creator's burned-in text doesn't collide with our title; the creator's clip itself stays whole).

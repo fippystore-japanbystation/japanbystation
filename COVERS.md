@@ -72,3 +72,5 @@ nagoya-odd-foods-how-locals-eat-them: cv_ny_02 ogura toast + boiled egg morning 
 nara-park-from-umeda-or-namba: cv_nk_12 sika deer by a stone marker, Nara Park, portrait (Wikimedia, Martin Falbisoner, CC BY-SA 4.0)
 naha-okinawa-in-winter: cv_ow_02 Naminoue Beach + shrine from above, Naha, 4 Dec, portrait (Wikimedia, 663highland, CC BY 2.5)
 food-near-tokyo-station: cv_ts_04 Rokurinsha tsukemen at Tokyo Ramen Street, portrait crop (Wikimedia, Totti, CC BY-SA 4.0)
+namba-v2: cv_nb_20 Dotonbori canal + neon at night, portrait (Wikimedia, Martin Falbisoner, CC BY-SA 4.0)
+tokyo-keyakizaka-lights-repost (REPOST): hook = top crop of @tokyo.journal's clip at 8 s (Keyakizaka lights + Tokyo Tower)

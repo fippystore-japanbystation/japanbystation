@@ -244,3 +244,4 @@ Next experiments
 |---|---|---|---|---|---|---|
 | hakuba-alps-cafe-repost | @linds_wandering (IG, 12× outlier) | expected 1 Dec 23:25 MYT | | | | |
 | kitayama-log-raft-repost | @alikainwanderlust (IG, 16.8× outlier) | expected 2 Dec 10:45 MYT | | | | |
+| tokyo-keyakizaka-lights-repost | @tokyo.journal (IG, 30× outlier; Christmas lights, Keyakizaka) | expected 3 Dec 07:35 MYT | | | | |

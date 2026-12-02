@@ -699,3 +699,17 @@ TOKYO STATION (ts_*): ts_01 駅弁屋 祭 (CC0) · ts_02/03 Ekibenya ekiben (bry
 - Atre Ebisu station building Tokyo Japan 2021.jpg · Srgyu · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Atre_Ebisu_station_building_Tokyo_Japan_2021.jpg · shibuya-nightlife-quiet-room (backfill)
 - Owakudani Valley near Owakudani Station.JPG · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Owakudani_Valley_near_Owakudani_Station.JPG · hakone-private-onsen-which-booking (backfill)
 - Red train at Gora Station, Hakone, Kanagawa Prefecture, January 2014.jpg · Stephen Colebourne · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Red_train_at_Gora_Station,_Hakone,_Kanagawa_Prefecture,_January_2014.jpg · hakone-private-onsen-which-booking (backfill)
+
+VIRAL REPOSTS: 2 Dec ~09:00 MYT · @tokyo.journal · https://www.instagram.com/reel/DgRVts-yLkd/ (posted 28 Nov 2026, 59.6K views ≈ 30× median, vidIQ outlier) · Keyakizaka, Roppongi Hills Christmas lights with Tokyo Tower; POV, guards keep the crossing moving · raw ambient audio (street + megaphone, no music) kept whole, creator's burned-in text kept · queued as tokyo-keyakizaka-lights-repost (travel facts from our tokyo-night-walks / tokyo-christmas-markets-2026 pages + roppongihills.com "Roppongi Hills Christmas 2026: 5 Nov–25 Dec", read 2 Dec). Rejected same run: @jaystravelvlogs Christmas in Japan (21.6×) — audio is a "Let It Go" (Frozen) remix.
+
+## 2 Dec ~09:00 MYT Reels run: namba-v2 (prefix nb_, Wikimedia Commons 1600px thumbs via browser bundle; licence read from each file page's extmetadata)
+- nb_02 Namba-Yasaka-Shrine-lions head theater · Immanuelle · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Namba-Yasaka-Shrine-lions_head_theater.jpg (Aug 2024, people with parasols)
+- nb_03 Namba-Yasaka-Jinja-Lions head theater-15 · Immanuelle · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Namba-Yasaka-Jinja-Lions_head_theater-15.jpg
+- nb_04 Eye of the Lion at Namba Yasaka Shrine · Ethan Doyle White · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Eye_of_the_Lion_at_Namba_Yasaka_Shrine,_Osaka.jpg
+- nb_05 Sennichimae Doguyasuji Shopping Street (51769113871) · Dick Thomas Johnson · CC BY 2.0
+- nb_06 Doguyasuji South · BradBeattie · CC BY-SA 3.0 · nb_07 Sennichimae-doguya-suji in 201408 · Mc681 · CC BY-SA 4.0 · nb_08 Doguyasuji - panoramio · DVMG · CC BY 3.0
+- nb_09 Plastic yakisoba sample by Colin McMillen in Osaka · CC BY 2.0
+- nb_10 Hozenji Yokocho 2023-11 · Mr.ちゅらさん · CC BY-SA 4.0 · nb_11 Moss Covered Statue at Hozenji · Ethan Doyle White · CC BY-SA 4.0 · nb_12 Hozenji-yokocho1 · KENPEI · CC BY-SA 3.0 · nb_13 Hozenji Yokocho at night · Choi2451 · CC BY-SA 3.0
+- nb_14 Osaka Kuromon Ichiba Market 2017-12 (2) · Mr.ちゅらさん · CC BY-SA 4.0 · nb_15 Kuromon-ichiba in 201408 · Mc681 · CC BY-SA 4.0 · nb_16 Kuromon Market - panoramio · DVMG · CC BY 3.0
+- nb_17 Neon sign of Dotonbori daytime · Sakaori · CC BY-SA 3.0 · nb_18 Ebisubashi Bridge in 201408 · Mc681 · CC BY-SA 4.0 · nb_20 Dotonbori, Osaka, at night, November 2016 · Martin Falbisoner · CC BY-SA 4.0 (also cover) · nb_21 Glico Man Neon Sign and Ebisubashi Bridge at night · そらみみ · CC BY-SA 4.0 · nb_22 Dotonbori river night · Emma0mb · CC BY 4.0
+- Downloaded, unused: nb_01 lion head (close people in summer shorts), nb_19 Night in Ebisubashi 2025-11 (phone watermark bottom-left).
