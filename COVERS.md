@@ -77,3 +77,5 @@ tokyo-keyakizaka-lights-repost (REPOST): hook = top crop of @tokyo.journal's cli
 
 fukuoka-food-local-rules: cv_fk_15 goma saba (raw mackerel, sesame), portrait crop (Wikimedia, ayustety, CC BY-SA 2.0)
 lake-shikotsu-winter: cv_sk_44 Lake Shikotsu, open water + snowy Mt Eniwa, 31 Dec 2015, portrait (Wikimedia/500px, Inlet Masu, CC BY-SA 3.0)
+japan-udon-ice-cream-news (NEWS): cv_nw_02 Donbei kitsune cup with the fried tofu, portrait crop (Wikimedia, Corpse Reviver, CC BY 3.0)
+shibuya-crossing-view-v2: cv_sb_18 Shibuya Crossing from Scramble Square at night, portrait (Wikimedia, Dick Thomas Johnson, CC BY 2.0)

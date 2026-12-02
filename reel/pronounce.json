@@ -235,7 +235,14 @@
   "motsunabe",
   "champon",
   "kaedama",
-  "Shikotsu"
+  "Shikotsu",
+  "Donbei",
+  "Nissin",
+  "kitsune",
+  "Hachiko",
+  "Taro",
+  "Okamoto",
+  "Tsutaya"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",
@@ -243,6 +250,7 @@
   "Glühwein": "ɡlˈuːvaɪn",
   "Krapfen": "kɹˈɑːpfən",
   "mentaiko": "mɛnˈtaɪkoʊ",
-  "NARAPARK": "ˈnɑːɾɑː pˈɑːɹk"
+  "NARAPARK": "ˈnɑːɾɑː pˈɑːɹk",
+  "Donbei": "ˈdoʊmbeː"
  }
 }

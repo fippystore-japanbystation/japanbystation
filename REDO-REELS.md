@@ -72,7 +72,7 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - [ ] sapporo-where-to-stay-first-trip  (hook "Sleep in Odori")
 - [x] shibuya-quiet-base-yoyogi  (was "Quiet mornings near Shibuya?") — already done: shibuya-quiet-base-yoyogi-v2 queued 26 Nov (READABLE section); ticked 2 Dec.
 - [x] fukuoka-where-to-stay-first-trip  (30 Nov ~21:00 MYT run: replaced by fukuoka-yatai-know-before — a where-to-stay hook fails the HOOK GATE, so the Fukuoka re-cut leads with the yatai as a KBYG list: cover "Fukuoka street stalls:|5 things to know", Comment YATAI; the old post was already deleted, nothing to remove) (DELETED from IG + FB on 25 Nov by Ling's request — "Sleep by the river stalls" was unclear. Re-cut later as slug fukuoka-where-to-stay-first-trip-v2 with a plain title, e.g. "Fukuoka: stay near the street food")
-- [ ] shibuya-crossing-view  (was "Shibuya Crossing: worth paying?" → add Tokyo)
+- [x] shibuya-crossing-view  (was "Shibuya Crossing: worth paying?" → add Tokyo) → QUEUED 2 Dec ~21:15 MYT as shibuya-crossing-view-v2 (KBYG list: cover "Tokyo's Shibuya|Crossing: 5 views,|2 free", stacked = Mark City passage windows by Okamoto's 30 m mural, free · Hachiko Square, ~3,000 per green, free · Starbucks QFRONT 2F, a drink, standing window · MAG8 ¥1,800 with a drink · Shibuya Sky from ¥2,700, for the skyline; Comment SCRAMBLE; Wikimedia photos sb_*, credits added to /shibuya-crossing-view). Ling deletes the old post.
 
 ## Blocked SEASON Reels (30 Nov ~17:00 MYT run)
 - [ ] christmas-in-japan-what-to-eat (CAKE): no Reel yet. Angle planned = "Japan's Christmas: 4 foods you'll only find here" (Christmas sushi set, Morihan matcha cake at Lawson, shanmeri, the Tokyo market's matcha snow-dome drink + Hokkaido venison). Blocked: no licensed photo of a Japanese Christmas sushi set, of the matcha Christmas cake or of the market drinks (Commons/Openverse checked); shanmeri only 800x600. Make it when real photos exist, or with a different angle that avoids the cake/chicken facts already used on 29–30 Nov.
@@ -119,3 +119,9 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 
 ## 2 Dec ~17:00 MYT run
 - Nothing made. IG profile check: the 14:12 and 16:24 MYT posts today are REPEATS of queue items 31 (kansai-airport-to-kyoto-pb "Kansai Airport to Kyoto: 3 ways") and 32 (tokyo-christmas-market-know-before-2 "Tokyo: 2 Christmas markets…"). Both first posted 29 Nov at 14:18 and 16:23 (decoded from shortcodes: Dgb4fbUy8qj, DgcHlnVvTHo vs DgUKwYKzJoT, DgUZIenTXaL). The n8n Reel pointer looks rolled back to its 29 Nov state. Newest NEW post = kitayama-log-raft-repost (item 56); items 57–66 are still waiting. By the queue rule the buffer reads 34 (≥14), and (a)/(b) have no work (SEASON still blocked, see earlier runs), so nothing was made. Ling notified (push) to fix the n8n pointer (next = item 57) and delete the 2 repeats. We don't touch n8n.
+
+## 2 Dec ~21:00 MYT run
+- Buffer: newest live IG post = hiroshima-food-beyond-okonomiyaki → archived (main f147ceb); 8 unposted → made 2 (news + 1). SEASON still blocked (X03/X04/X05 not live). No repost (PERF signal 11: reposts weak, 1 already for 3 Dec).
+- Queued: japan-udon-ice-cream-news (first JAPAN FUN NEWS Reel: Nissin Donbei fried-tofu ice cream, 7-Eleven 8 Dec; sources Nissin release + SoraNews24; ends with a question) + shibuya-crossing-view-v2 (re-cut above).
+- FB fun news: fb-news-2026-12-02 (JR East NewDays soft serve, SoraNews24), order 13 = posts next after fb-asakusa-2 (newest FB text post on the Page at 21:00 MYT).
+- Only 1 regular Reel this run (rule says 2): the second slot ran out of time; next run should make 2.

@@ -1,0 +1,265 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japan-udon-ice-cream-news",
+ "format": "news",
+ "noguide": true,
+ "keyword": "",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "udon",
+  "fried tofu",
+  "broth",
+  "7-Eleven",
+  "can"
+ ],
+ "pronounce": [
+  "Donbei",
+  "Nissin",
+  "kitsune",
+  "udon",
+  "dashi"
+ ],
+ "sources": [
+  "https://www.nissin.com/jp/company/news/14005/",
+  "https://soranews24.com/2026/12/02/japan-is-getting-new-ice-cream-with-actual-fried-tofu-and-noodle-broth-flavor/"
+ ],
+ "promise": "Japan's 7-Eleven is getting an ice cream that tastes like kitsune udon: for Donbei's 50th year, Nissin made a dashi-flavoured vanilla bar with real crushed Donbei fried tofu and a broth-flavoured chocolate coat (8 Dec, ¥228 + tax, limited), and a hot canned Donbei broth (2 Dec, ¥158 + tax).",
+ "hook_candidates": [
+  {
+   "hook": "Japan just made udon ice cream",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Only in Japan: noodle-soup ice cream",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "7-Eleven Japan: ice cream with fried tofu inside",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Would you eat udon ice cream?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Japan's next ice cream tastes like soup",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "NEWS / SURPRISING FACT (Japan just …)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "7-ELEVEN, JAPAN",
+  "lines": [
+   "Japan just made",
+   "udon ice cream"
+  ]
+ },
+ "cover": {
+  "title": "Japan just made|udon ice cream",
+  "category": "7-ELEVEN, JAPAN",
+  "color": "coral",
+  "clip": "cv_nw_02.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nw_02.jpg"
+    ],
+    [
+     "nw_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan just made udon ice cream. It marks fifty years of Donbei, a favourite instant udon.",
+     "Japan just made udon ice cream. It marks fifty years of Donbei, a favourite instant udon."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nw_09.jpg"
+    ],
+    [
+     "nw_10.jpg"
+    ],
+    [
+     "nw_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: there's real fried tofu inside, the same tofu that sits on Donbei's kitsune udon.",
+     "One: there's real fried tofu inside, the same tofu that sits on Donbei's kitsune udon."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Real fried tofu inside",
+    "small": "the same as on Donbei's udon"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nw_05.jpg"
+    ],
+    [
+     "nw_08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the vanilla ice cream is flavoured with dashi, the bonito and kelp broth.",
+     "Two: the vanilla ice cream is flavoured with dashi, the bonito and kelp broth."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Broth in the vanilla",
+    "small": "bonito + kelp dashi"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nw_12.jpg"
+    ],
+    [
+     "nw_12b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the chocolate coat tastes of broth too, with cornflakes for crunch.",
+     "Three: the chocolate coat tastes of broth too, with cornflakes for crunch."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Broth chocolate coat",
+    "small": "cornflakes for the crunch"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "nw_14.jpg"
+    ],
+    [
+     "nw_15.jpg"
+    ],
+    [
+     "nw_16.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: it reaches 7-Eleven stores across Japan on December the eighth, for two hundred and twenty-eight yen before tax, in limited numbers.",
+     "Four: it reaches 7-Eleven stores across Japan on December the eighth, for two hundred and twenty-eight yen before tax, in limited numbers."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "7-Eleven, from 8 Dec",
+    "small": "¥228 + tax · limited"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "nw_07.jpg"
+    ],
+    [
+     "nw_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: not brave enough? There's also hot udon broth in a can, made to drink.",
+     "Five: not brave enough? There's also hot udon broth in a can, made to drink."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Hot broth in a can",
+    "small": "already out · ¥158 + tax"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nw_01.jpg"
+    ],
+    [
+     "nw_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Would you try it? Tell us in the comments.",
+     "Would you try it? Tell us in the comments."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan just made udon ice cream 🍦🍜\nIt marks 50 years of Donbei instant udon.\n\n1️⃣ Real fried tofu inside\n🥢 The same tofu as on Donbei's kitsune udon.\n\n2️⃣ Broth in the vanilla\n🐟 Flavoured with bonito and kelp dashi.\n\n3️⃣ A broth chocolate coat\n🍫 With cornflakes for crunch.\n\n4️⃣ At 7-Eleven from 8 Dec\n🏪 Stores across Japan, limited numbers.\n💴 ¥228 before tax.\n\n5️⃣ Not that brave? Drink the broth\n☕ Hot Donbei broth in a can, ¥158 before tax.\n\nWould you try it? 👇\n\nFollow @japanbystation for more Japan every day 🇯🇵\n\nSource: Nissin\n\n#Japan #JapanNews #OnlyInJapan #7Eleven #Konbini #JapaneseFood #Udon #KitsuneUdon #IceCream #JapanTravel #JapanTrip #Donbei"
+}

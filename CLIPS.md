@@ -758,3 +758,49 @@ LAKE SHIKOTSU (sk_*): sk_25 Lakeshikotsu-winter2012.JPG · Prosperosity · CC BY
 - Warning Deer Attack&Crossing.jpg · TR15336300101 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Warning_Deer_Attack%26Crossing.jpg · nara-deer-rules-crackers-bowing
 - Tobihino 20250829 171415.jpg · Taufik · CC0 · https://commons.wikimedia.org/wiki/File:Tobihino_20250829_171415.jpg · nara-deer-rules-crackers-bowing
 - Heroes Pexels: 28312342 (Ghibli Park tower), 20605370 (Heiwa-dori, Naha), 30251265 (deer with senbei, Nara Park). FB fun posts fb-ghibli-1, fb-senbei-1 use the Pexels heroes (no CC credit needed).
+
+## 2 Dec ~21:00 MYT Reels run (japan-udon-ice-cream-news + shibuya-crossing-view-v2) — Wikimedia Commons 1280px thumbs; licence read from each file's extmetadata (Commons API in the built-in browser); downloaded in the container with a descriptive User-Agent, 1.5 s apart (only nw_17 got 429 → skipped); all viewed on a contact sheet. nw_12b, sb_15b, sb_19b, sb_01b = our crops of nw_12, sb_15, sb_19, sb_01. Not used: nw_11 (yellow-coated bar), nw_17, nw_18 (covid sign), sb_08 (portrait billboard), sb_14 (temperature-check sign).
+- nw_01 · Nissin Donbei Kitsune for West Japan J09 2.jpg · Corpse Reviver · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Nissin_Donbei_Kitsune_for_West_Japan_J09_2.jpg
+- nw_02 · Nissin Donbei Kitsune for West Japan J09 5.jpg · Corpse Reviver · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Nissin_Donbei_Kitsune_for_West_Japan_J09_5.jpg
+- nw_03 · Nissin Donbei Kitsune for West Japan J09 9.jpg · Corpse Reviver · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Nissin_Donbei_Kitsune_for_West_Japan_J09_9.jpg
+- nw_04 · Nissin Donbei noodle stand, Shibuya Sta Tokyo 2011.jpg · Mr. Brian · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nissin_Donbei_noodle_stand,_Shibuya_Sta_Tokyo_2011.jpg
+- nw_05 · Udon (Kitsune udon) 2.jpg · MemColorLab · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Udon_(Kitsune_udon)_2.jpg
+- nw_06 · Bowl of Kitsune Udon.jpg · LingLass · CC0 · https://commons.wikimedia.org/wiki/File:Bowl_of_Kitsune_Udon.jpg
+- nw_07 · Kitsune udon of Nakau.jpg · 毒島みるく · CC0 · https://commons.wikimedia.org/wiki/File:Kitsune_udon_of_Nakau.jpg
+- nw_08 · Kitsune udon at Tennōji.jpg · ノボホショコロトソ · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kitsune_udon_at_Tennōji.jpg
+- nw_09 · 油揚げ.jpg · Northwalker · CC0 · https://commons.wikimedia.org/wiki/File:油揚げ.jpg
+- nw_10 · Aburaage 1.jpg · David Niergarth · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Aburaage_1.jpg
+- nw_11 · Artisanal chocolate coated ice cream bar 01.jpg · Sinikka Halme · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Artisanal_chocolate_coated_ice_cream_bar_01.jpg
+- nw_12 · Liat Portal for Foodie Disorder - Chocolate coated ice cream bar with bite taken.jpg · HaJunkiyada · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Chocolate_coated_ice_cream_bar_with_bite_taken.jpg
+- nw_13 · 7-Eleven store Toyosu store Tokyo Japan 20140319.jpg · LERK · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:7-Eleven_store_Toyosu_store_Tokyo_Japan_20140319.jpg
+- nw_14 · 7-Eleven store in Tokyo, Japan.jpg · Maksym Kozlenko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:7-Eleven_store_in_Tokyo,_Japan.jpg
+- nw_15 · 7-Eleven Itabashi Yotsuba Ni-chome branch 2022-10-23.jpg · Asanagi · CC0 · https://commons.wikimedia.org/wiki/File:7-Eleven_Itabashi_Yotsuba_Ni-chome_branch_2022-10-23.jpg
+- nw_16 · 7-Eleven Tokyu Capitol Tower branch 2022-09-22.jpg · Asanagi · CC0 · https://commons.wikimedia.org/wiki/File:7-Eleven_Tokyu_Capitol_Tower_branch_2022-09-22.jpg
+- nw_17 · Frozen food at a Seven-Eleven store (5524460242).jpg · nofrills · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Frozen_food_at_a_Seven-Eleven_store_(5524460242).jpg
+- nw_18 · Inside a convenience store - Tokyo area - May 23 2020 03-24PM.jpeg · Nesnad · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Inside_a_convenience_store_-_Tokyo_area_-_May_23_2020_03-24PM.jpeg
+- nw_19 · Liat Portal for Foodie Disorder - Chocolate coated ice cream bar with nuts.jpg · HaJunkiyada · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Chocolate_coated_ice_cream_bar_with_nuts.jpg
+- sb_01 · Shibuya Crossing, Aerial.jpg · David Kernan · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg
+- sb_02 · Tokyo Shibuya Scramble Crossing 2018-10-09.jpg · Benh LIEU SONG (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg
+- sb_03 · Shibuya crossing at night.jpg · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Shibuya_crossing_at_night.jpg
+- sb_04 · Shibuya Crossing 2026-01-17.jpg · Asanagi · CC0 · https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_2026-01-17.jpg
+- sb_05 · MAGNET by SHIBUYA109 Shibuya Crossing (49996927363).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:MAGNET_by_SHIBUYA109_Shibuya_Crossing_(49996927363).jpg
+- sb_06 · MAGNET by SHIBUYA109 Shibuya Crossing (49997700282).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:MAGNET_by_SHIBUYA109_Shibuya_Crossing_(49997700282).jpg
+- sb_07 · MAGNET by SHIBUYA109 Shibuya Crossing (49997446076).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:MAGNET_by_SHIBUYA109_Shibuya_Crossing_(49997446076).jpg
+- sb_08 · MAGNET by SHIBUYA109 (49996924528).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:MAGNET_by_SHIBUYA109_(49996924528).jpg
+- sb_09 · Starbucks Coffee Shibuya Tsutaya (53332645907).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Shibuya_Tsutaya_(53332645907).jpg
+- sb_10 · Starbucks Coffee Shibuya Tsutaya (53333893100).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Shibuya_Tsutaya_(53333893100).jpg
+- sb_11 · Starbucks Coffee Shibuya Tsutaya (53333980970).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Shibuya_Tsutaya_(53333980970).jpg
+- sb_12 · Scramble from above, SHIBUYA SKY (49367161357).jpg · Sei F · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Scramble_from_above,_SHIBUYA_SKY_(49367161357).jpg
+- sb_13 · Shibuya Scramble Square SHIBUYA SKY (53002237604).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_SHIBUYA_SKY_(53002237604).jpg
+- sb_14 · Shibuya Scramble Square SHIBUYA SKY (53083861869).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_SHIBUYA_SKY_(53083861869).jpg
+- sb_15 · Shibuya - Asu no Shinwa - 2016-05-06.jpg · MathieuMD · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Shibuya_-_Asu_no_Shinwa_-_2016-05-06.jpg
+- sb_16 · Hachiko square 2020-04-19.jpg · Asanagi · CC0 · https://commons.wikimedia.org/wiki/File:Hachiko_square_2020-04-19.jpg
+- sb_17 · Shibuya station Hachiko exit streetscape IMG 3287.jpg · Bject · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Shibuya_station_Hachiko_exit_streetscape_IMG_3287.jpg
+- sb_18 · Shibuya Scramble Square Shibuya Crossing (49997639572).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_Shibuya_Crossing_(49997639572).jpg
+- sb_19 · Shibuya crossing seen from Shibuya Stream, 2024.jpg · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Shibuya_crossing_seen_from_Shibuya_Stream,_2024.jpg
+- sb_20 · Shibuya Crossing at night (14738088849).jpg · nicelife_bs · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_at_night_(14738088849).jpg
+- FB fb-news-2026-12-02 photo: NewDays Ikebukuro Kitaguchi Store 2015.jpg · Comyu · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:NewDays_Ikebukuro_Kitaguchi_Store_2015.jpg (credited in the post)
+
+## NEWS (JAPAN FUN NEWS sources, logged per PLAYBOOK 3)
+- 2 Dec 2026 · japan-udon-ice-cream-news · https://www.nissin.com/jp/company/news/14005/ (Nissin press release, 30 Nov 2026: Donbei おあげ風アイス 8 Dec, ¥228 excl. tax, 90 ml, with Celia Roile; Seven-Eleven nationwide except some stores, limited quantity; dashi vanilla + crushed Donbei kitsune aburaage, dashi chocolate coat with cornflakes; 飲むどん兵衛 出汁缶 2 Dec, ¥158 excl. tax, 190 ml, hot, West-Japan broth; Donbei since 1976, 50th anniversary) + https://soranews24.com/2026/12/02/japan-is-getting-new-ice-cream-with-actual-fried-tofu-and-noodle-broth-flavor/ (read 2 Dec 2026)
+- 2 Dec 2026 · fb-news-2026-12-02 · https://soranews24.com/2026/12/02/hunting-for-east-japan-railways-elusive-convenience-store-soft-serve-ice-cream-taste-test/ (read 2 Dec 2026: NewDays soft serve ¥220, only known at Nishi-Chiba Station branch, ~45 min east of Tokyo, 500+ NewDays branches, small placard by the register, crisp cookie-like waffle cone)

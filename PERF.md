@@ -284,3 +284,9 @@ Next experiments
 | hakuba-alps-cafe-repost | @linds_wandering (IG, 12× outlier) | 1 Dec 23:25 MYT | 125 (21 h; FB 3 plays) | 1 | 2 | IG +7 that day (not from this) |
 | kitayama-log-raft-repost | @alikainwanderlust (IG, 16.8× outlier) | 2 Dec 10:44 MYT | 124 (10 h; FB 1 play) | 0 | 0 | |
 | tokyo-keyakizaka-lights-repost | @tokyo.journal (IG, 30× outlier; Christmas lights, Keyakizaka) | expected 3 Dec 07:35 MYT | | | | |
+
+## JAPAN FUN NEWS (started 2 Dec; 1 news Reel + 1 news FB text post a day; compare reach/saves/shares/comments with same-day own Reels)
+| slug | story | source | queued | posted | reach 24h | saves | shares | comments |
+|---|---|---|---|---|---|---|---|---|
+| japan-udon-ice-cream-news | Nissin Donbei fried-tofu ice cream at 7-Eleven (8 Dec, ¥228+tax) + hot canned Donbei broth | Nissin press release + SoraNews24 | 2 Dec ~21:15 MYT | expected ≈ 4 Dec 01:15 MYT | | | | |
+| fb-news-2026-12-02 (FB text) | JR East NewDays soft serve ¥220, only at Nishi-Chiba so far | SoraNews24 | 2 Dec ~21:15 MYT (order 13) | | | | | |
