@@ -108,6 +108,7 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] F08 · Nara · FOOD · Nara's own food: kakinoha-zushi, Miwa somen, chagayu, Yoshino kuzu · nara-local-food-chagayu-kakinoha · KAKINOHA · page ✓ (via CF01)
 - [ ] SEO · Hokkaido · Sapporo Station to Hakodate Station: Limited Express Hokuto time, fare, reserved seat, which side to sit, day trip or overnight (search phrase "sapporo station to hakodate station", Google autocomplete gl=us 30 Nov; no page)
 - [x] SEO · Fukuoka · Hakata Station to Nagasaki Station = CF05 · hakata-to-nagasaki-relay-kamome · NAGASAKI · page ✓ (1 Dec)
+- [ ] SEO · Fukuoka · Hakata Station to Beppu: Sonic limited express vs highway bus, time, fare, reserved seat, day trip or one night (search phrase "hakata station to beppu station", Google autocomplete 3 Dec)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
 - 3 Dec run 1 (CITY FILL Okinawa + Hiroshima, then the Hakata airport SEO line; Nagoya lockers flagged needs-research): shuri-castle-2026-seiden-reopened · SHURI · page ✓ · FB fb-shuri-1 | hiroshima-airport-to-city-limousine-bus · LIMOUSINE · page ✓ | hakata-station-to-fukuoka-airport · KUKO · page ✓ · FB fb-kuko-1 | PHOTO BACKFILL: nara-station-jr-or-kintetsu (+2 CC: Nakatanidou, Gurutto Bus), sapporo-station-which-exit (+2 CC: Daimaru, T38 night view), hiroshima-day-trip-from-osaka-or-kyoto (+1 CC: Sakura at Shin-Osaka); no facts changed
