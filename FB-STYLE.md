@@ -94,6 +94,18 @@ Progress (30 Nov): 68 usable samples from 19 pages (4 new pages today; 3 of them
 - 1 Dec · Japan Cheapo · mood opener "'tis the season of light-ups, markets and snow" · 1 · usual
 Re-checks 1 Dec: JapanTravel prison video 238 → 261 / 29 shares; "no need to fly to Europe" 391 → 418 / 30 shares; "hate long travel days" 1.2K / 54 shares (flat); japan-guide Shuri Castle 54 (flat), November news roundup 24 / 6 (flat).
 Progress (1 Dec): 75 usable samples from 19 pages (7 new today from 4 pages; FB page feeds loaded only with real wheel-scrolling, so fewer than the 10–12 target). New learning: timely STATUS posts ("as of <date>, peak in <named place>") are japan-guide's 2nd and 3rd best posts this month (~6×) → supports hook B (timely/dated) and shows a very short first line is fine when it is news.
+- 2 Dec · japan-guide.com (104K, usual ~20–55) · explainer opener "<food halls> are the underground floors of department stores…" + 37 s presenter video · 13 · below usual (definition-first opener again)
+- 2 Dec · Tokyo Cheapo (141K, usual ~15–60) · movie-quote joke opener + 7 dated Christmas markets with prices (Reel cross-post; same Reel = 20.6K on IG in 8 h) · 5 / 1 (<1 day) · below usual so far → re-check 4 Dec
+- 2 Dec · Tokyo Cheapo · live status "Tokyo is deep in peak autumn leaves" + 5 s clip (hours old) · 4 / 1 / 4 shares · shares already ≈ reactions (status posts get shared)
+- 2 Dec · Tokyo Cheapo · "New video!" + YouTube link card · 2 · dead (link card, 4th page)
+- 2 Dec · Tokyo Cheapo · reaction to mascot news ("I hope they don't forget <mascots>") (6 days) · 8 / 3 / 1 · below usual
+- 2 Dec · JapanTravel (212K, usual ~30–130) · "Autumn colours are taking over Japan!" status + photo set · 30 / 4 / 2 · usual
+- 2 Dec · JapanTravel · "Visiting <famous temple>? Another museum is a short walk away" (no pain named) · 17 / 1 / 1 · below usual → contrast WITHOUT a pain (crowds, queues, transfers) does not work like rule 2A
+- 2 Dec · Japan Cheapo (7.1K, usual 1–2) · "Want <famous bamboo grove> without being swept along by the crowds? 30 min up the road…" · 2 · top of its recent posts (pain-named contrast, again)
+- 2 Dec · Japan Cheapo · dated status "illuminations are switching on across Japan this week, from <A> to <B>" · 1 · usual
+Re-checks 2 Dec: JapanTravel "one stop early" 102 → 138 (still growing at 2+ weeks); Tokyo Cheapo "9 things we're thankful for" 17 (flat).
+Progress (2 Dec): 84 usable samples from 19 pages (9 today from 4 pages; Facebook feeds again loaded only 4–5 posts per page). New learning: contrast posts work only when the first line names a PAIN (crowds, swept along, transfers); "<famous place>? There's another one nearby" with no pain sat below usual (JapanTravel 17 vs ~30–130). Sharpens rule 2A.
+OWN PAGE 2 Dec: 9 followers (+3). Text posts still 0–12 views (fb-dinner-1 link 3, fb-naha-1 0 at 1 h); FB items that reach people are LIST Reels ("3 ways" 175–228 views). No own-page text-style verdict possible yet (DECISION of 29 Nov stands: re-run A/B/C at ≥ 200 followers).
 
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.

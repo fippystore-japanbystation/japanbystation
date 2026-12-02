@@ -7,9 +7,9 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 ## Accounts to watch (rotation: 3–4 a day, whole list about every 3 days)
 | # | Account | Size | Type | Last studied |
 |---|---|---|---|---|
-| 1 | @japan.explores | 2.5M | big aggregator (reposts creators, hotel links) | 29 Nov |
-| 2 | @tokyocheapo | 299K | Tokyo news/tips publisher | 29 Nov |
-| 3 | @tabimawari | 34K | small creator / trip planner (Osaka/Kansai often) | 29 Nov |
+| 1 | @japan.explores | 2.5M | big aggregator (reposts creators, hotel links) | 2 Dec |
+| 2 | @tokyocheapo | 299K | Tokyo news/tips publisher | 2 Dec |
+| 3 | @tabimawari | 34K | small creator / trip planner (Osaka/Kansai often) | 2 Dec |
 | 4 | @japan_walker_ | 2.1M | big visual account | 30 Nov |
 | 5 | @paolofromtokyo | 167K | creator, Tokyo (1 Reel since Sept → candidate to drop) | 30 Nov |
 | 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check) | 30 Nov |
@@ -17,8 +17,9 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 | 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 1 Dec |
 | 9 | @japantravelcom | 393K | publisher + creator collabs | 1 Dec |
 | 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 1 Dec |
-| 11–12 | (find 2 more small fast-growing English accounts next run; @osakafinder checked 26 Nov = private, 0 posts → dropped) | | | |
-Next rotation (2 Dec): #1 @japan.explores, #2 @tokyocheapo, #3 @tabimawari + find 2 new small fast-growing English accounts (not done 1 Dec: run time went to a slow stats webhook and a slow FB feed). 3 Dec: #4–#7.
+| 11 | @kfclovesyou | 23K | small creator (Kirstie), Japan food with prices; often collabs with @japan.explores | 2 Dec (NEW) |
+| 12 | (find 1 more small fast-growing English account; @osakafinder checked 26 Nov = private, 0 posts → dropped) | | | |
+Next rotation (3 Dec): #4 @japan_walker_, #5 @paolofromtokyo, #6 @abroadinjapan, #7 @visitjapanjp (+ find 1 new small account). 4 Dec: #8–#11.
 FB pages for text samples (found 30 Nov via FB page search, read-only): japan-guide.com (facebook.com/japanguidecom, 104K, active) is the best new one; Kyoto Japan Travel Guide, Japan Hoppers, JapanFor2 are dormant/dead (don't revisit).
 Handles marked "verify" come from web lists and haven't been opened yet; replace any that turn out non-English or inactive.
 
@@ -49,6 +50,11 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - 1 Dec · @tokyo.explores (1.5M) · recent median ~60K (3 pinned excluded) · DgRpereBz8c 402K (~6.5×) = reposted creator: Hokkaido winter clip at New Chitose Airport, caption "me, you & Hokkaido 2027? tag someone you'd share this winter with" · DgTfOLKTW2e 83.5K (~1.4×) · lowest: DgL9-B3sV_h 13.4K = "Where to go in Kamakura!" + hashtags only (generic opener) · learning: Hokkaido snow + "tag the person" CTA wins in late Nov/Dec on aggregators (2nd account after @japan_walker_); generic "where to go in X!" loses.
 - 1 Dec · @mainichilatte (28.8K) · recent median ~33K (newest young) · DgKCsjozStg 93.1K (~2.8×) = "POV: you're at <theme park> during <character> week" + full how-to-get-tickets block for overseas visitors (lottery dates, when you hear back) in the caption · DgZwh78tqzm 2.4K (hours old) · learning: POV opener + a dated special week + the practical "how foreigners actually get in" detail in the caption; matches "dated event wins" (now 3 accounts).
 
+- 2 Dec · @japan.explores (2.5M) · recent median ~30K · DgTfOLKTW2e 93K (~3×) and DgbJOmESCnq 47.5K in <1 day (~1.6×, rising) = reposted relatable-humour clips from one small creator (one-word/emoji captions, "relatable") · DgbvA0OxM1I 24.6K in hours = collab: one cheap chain meal with the exact price "¥740 ≈ $4.60" in line 2 · lowest: DgbYgxrv2Od 5K = "cinematic moments" autumn-temple mood clip · learning: humour and price-specific food beat cinematic mood again (3rd time on this account).
+- 2 Dec · @tokyocheapo (299K) · median ~72K · new DgbowHBTh9n 20.6K at ~8 h = movie-quote joke opener + 7 Christmas markets each with dates + price/free in the caption (same idea as our "Tokyo: 3 free Christmas markets", 420 reach) · too young; re-check 4 Dec. "Is back"/mascot meetup 162K still the recent top.
+- 2 Dec · @tabimawari (34K) · no new Reels since 29 Nov; Kifune "away from the busiest spots" grew 136K → 164K (~30× median ~5K).
+- 2 Dec · @kfclovesyou (23K, NEW, small creator) · median ~6K · Df0rlhgAz5f 43.4K (~7×) = one seasonal smoothie in Kyoto + "¥880 ($5.52)" + 📍 address; DgFwqgey1eJ 37K (~6×) = gyukatsu "must-eat" + 1-line how it works (you sear each slice yourself) · lowest 1.3–1.7K = birthday day-in-my-life and a history-first sweet ("<sweet> has roots going back centuries…") · learning: ONE dish + exact price (¥ and $) + pin beats personal vlogs and history-first openers → our food LISTs should show the price on every pick (PERF E15).
+
 ## Patterns seen (need ≥ 2 accounts before calling it a pattern)
 - Timely/seasonal "is back / this week / dates inside" beats evergreen (Tokyo Cheapo 2/2 top Reels + FB; mainichilatte dated event 3×; our own Christmas-markets Reel 817). PATTERN (26 Nov).
 - Selling / sponsored / lead-magnet Reels = lowest views on 6 accounts (29 Nov: + @japan.explores tag-list vlog; @tabimawari lead magnet again) (tabimawari, abroadinjapan, japan_walker_, tokyo.explores, mainichilatte). PATTERN (25–26 Nov).
@@ -58,4 +64,5 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - Food-craft performance + "share this with <person>" CTA wins on the big aggregators (tokyo.explores 2 of top 2; japan.explores 24 Nov). 2 accounts, same network.
 - Winter/snow Hokkaido wins in late Nov–Dec: japan_walker_ Hokkaido 5.5×; tokyo.explores New Chitose winter repost ~6.5× (1 Dec); our own Otaru LIST 1,189 / 14 s watch. PATTERN (2 accounts + ours, 1 Dec).
 - Station-inside list with gate side (japantravelcom × Tokyo Station City 3×, 1 Dec) + japan-guide.com FB station-fee rule 25× (30 Nov): 2 accounts, 2 formats → station-specific practical detail wins. Early.
+- Exact PRICE in the first lines of a food Reel (¥ + $): @kfclovesyou 6–7×, @japan.explores ¥740 gyudon collab 24.6K in hours, @tokyocheapo prices on every market (2 Dec). 2–3 accounts (same network partly) → early pattern.
 - Specific surprising fact/number or a strong honest superlative in the first line beats generic "ready to see…?" openers (visitjapanjp, abroadinjapan). 2 accounts.
