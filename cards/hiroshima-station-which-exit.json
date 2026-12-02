@@ -1,0 +1,14 @@
+{
+ "station": "Hiroshima Station",
+ "city": "Hiroshima",
+ "subtitle": "New building 2025 · JR gates + tram on the 2F",
+ "rows": [
+  {"to": "Peace Park · A-Bomb Dome", "sub": "Tram 2 or 6 to Genbaku Domu-mae", "line": "Hiroden tram", "line_color": "#2E8B57", "exit": "2F", "note": "Same floor as the JR gate"},
+  {"to": "Miyajima", "sub": "Stay inside: train to Miyajimaguchi", "line": "JR Sanyo Line", "line_color": "#0072BC", "exit": "Gate", "note": "About 25–30 min, then ferry"},
+  {"to": "Okonomiyaki street", "sub": "Ekimae Hiroba, 6F", "line": "On foot", "exit": "South", "note": "About 5 min · minamoa side"},
+  {"to": "Airport bus", "sub": "About 50 min · ¥1,500", "line": "Limousine bus", "exit": "North", "note": "Shinkansen (north) exit"},
+  {"to": "Lockers", "sub": "ekie 2F · minamoa 1F", "line": "¥400–700/day", "exit": "Both", "note": "Max 3 days"}
+ ],
+ "tips": ["Big case? Tram, gates and Shinkansen are all on the 2F"],
+ "checked": "2 Dec 2026"
+}
