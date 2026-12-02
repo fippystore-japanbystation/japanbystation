@@ -8,9 +8,9 @@ work = f'/root/jbs/studio/reel/work/{slug}'; out = '/root/jbs/studio/reel/out'
 subprocess.run(['mkdir', '-p', work, out])
 F = cover.F; CREAM=(255,250,243); STROKE=(40,28,70); CORAL=(255,125,94)
 # 1) hook card image = cover layout on the hook frame
-cover.make(V, spec['hook_t'], spec['hook_title'], spec['place'], 'coral', '', f'{work}/hook.jpg')
+cover.make(spec.get('hook_src', V), spec['hook_t'], spec['hook_title'], spec['place'], 'coral', '', f'{work}/hook.jpg')
 # 2) travel card
-b = subprocess.run(['ffmpeg','-loglevel','error','-ss',str(spec['end_t']),'-i',V,'-frames:v','1','-vf','scale=1080:1920','-f','image2pipe','-vcodec','png','-'],capture_output=True,check=True).stdout
+b = subprocess.run(['ffmpeg','-loglevel','error','-ss',str(spec['end_t']),'-i',spec.get('travel_src', V),'-frames:v','1','-vf','scale=1080:1920','-f','image2pipe','-vcodec','png','-'],capture_output=True,check=True).stdout
 im = Image.open(io.BytesIO(b)).convert('RGB'); im = ImageEnhance.Brightness(im).enhance(0.45).convert('RGBA')
 d = ImageDraw.Draw(im)
 def ctext(y, s, f, fill=CREAM, sw=6):

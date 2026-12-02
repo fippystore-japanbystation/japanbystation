@@ -1,0 +1,31 @@
+{
+ "slug": "tokyo-keyakizaka-lights-repost",
+ "format": "repost",
+ "source_url": "https://www.instagram.com/reel/DgRVts-yLkd/",
+ "creator": "@tokyo.journal",
+ "noguide": false,
+ "keyword": "NIGHTWALKS",
+ "season": true,
+ "hook_title": "Tokyo Christmas lights:|you get 2 seconds",
+ "hook_type": "surprise",
+ "place": "KEYAKIZAKA, ROPPONGI, TOKYO",
+ "clip_v": "/home/claude/reel/air/rp/tj_v.mp4",
+ "clip_a": "/home/claude/reel/air/rp/tj_a.mp4",
+ "hook_t": 0.2,
+ "hook_dur": 1.5,
+ "end_t": 0.2,
+ "travel_dur": 5.0,
+ "card_title": "Keyakizaka, Tokyo",
+ "card_lines": [
+  "Lit 5 pm to 10 pm, until 25 Dec",
+  "Tokyo Tower at the end",
+  "Roppongi Station, Exit 1C",
+  "Comment NIGHTWALKS for the walk"
+ ],
+ "travel_line": "Keyakizaka, Roppongi Hills, Tokyo: the Snow & Blue lights are on from 5 pm to 10 pm until 25 Dec, with Tokyo Tower at the end of the street; Roppongi Station, Hibiya Line Exit 1C.",
+ "facts_source": "Our guide tokyo-night-walks (Roppongi walk: Roppongi Hills Christmas Market + Keyakizaka 'Snow & Blue' after 17:00 until 22:00; Roppongi Station Hibiya Line Exit 1C; from tokyo-christmas-markets-2026, roppongihills.com, checked 26 Nov 2026) + roppongihills.com events menu 'Roppongi Hills Christmas 2026: 5 Nov (Thu)–25 Dec (Fri) 2026' (Mori Building official site, read 2 Dec 2026). Tokyo Tower is visible at the end of the street in the clip itself.",
+ "clip_check": "original 9.1 s, raw ambient audio (street + police megaphone, no music) kept whole; creator's burned-in POV text kept; Keyakizaka-dori at night with Tokyo Tower at the end (frames 0.3/2/4/6/8 s checked). Hook card 1.5 s (frame at 8 s) + travel card 5 s. Hook and travel cards use a 0.7x top crop of the clip frame so the creator's burned-in text sits below our text (the clip itself is untouched).",
+ "caption": "Tokyo Christmas lights: you get 2 seconds 🎄😂\nKeyakizaka in Roppongi, Tokyo.\nStaff keep the crossing moving,\nso nobody stops for the photo.\n\n✨ The Snow & Blue lights are on\nfrom 5 pm to 10 pm, until 25 Dec.\n\n🗼 Tokyo Tower sits at the end\nof the street.\n\n🚇 Roppongi Station,\nHibiya Line, Exit 1C.\n\n📌 Save this for December in Tokyo.\n\nComment NIGHTWALKS for our free guide\nto Tokyo night walks, including\nthe Roppongi walk with its Christmas market\nand where to eat on the way.\n\n🎥 @tokyo.journal\n\n#Tokyo #Roppongi #Keyakizaka #RoppongiHills #TokyoChristmas #ChristmasInJapan #TokyoTower #JapanWinter #Illumination #JapanTravel #TokyoTravel #VisitJapan",
+ "hook_src": "/home/claude/reel/air/rp/tj_crop8.mp4",
+ "travel_src": "/home/claude/reel/air/rp/tj_crop6.mp4"
+}

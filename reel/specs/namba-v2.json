@@ -1,0 +1,282 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "namba-v2",
+ "keyword": "NAMBA",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "lion",
+  "plastic food",
+  "moss",
+  "150",
+  "neon"
+ ],
+ "pronounce": [
+  "Namba",
+  "Yasaka",
+  "Doguyasuji",
+  "Hozenji",
+  "Yokocho",
+  "Kuromon",
+  "Dotonbori",
+  "takoyaki",
+  "kushikatsu",
+  "wagyu"
+ ],
+ "promise": "Namba, Osaka is all walkable, and these 5 things are worth knowing: Namba Yasaka Shrine's 12 m lion head that swallows bad luck (free), the Doguyasuji kitchen street of knives and plastic food, the moss-covered statue in the Hozenji Yokocho stone alley, Kuromon Market's ~150 shops best before noon, and Dotonbori seen twice, in daylight and after 7 pm.",
+ "replaces": "namba (posted 'What's near Namba?')",
+ "hook_candidates": [
+  {
+   "hook": "Namba, Osaka: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Osaka: a giant lion that eats bad luck",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "What's near Namba, Osaka?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Namba, Osaka: see Dotonbori twice",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most people in Namba miss the 12 m lion",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO / AREA LIST (-v2 re-cut, most surprising point first: the 12 m lion head)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "NAMBA, OSAKA",
+  "lines": [
+   "Namba, Osaka:",
+   "5 things to know",
+   "all on foot"
+  ]
+ },
+ "cover": {
+  "title": "Namba, Osaka:|5 things to know",
+  "category": "NAMBA, OSAKA",
+  "color": "coral",
+  "clip": "cv_nb_20.mp4",
+  "t": 0.3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nb_21.jpg"
+    ],
+    [
+     "nb_17.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Namba, Osaka: five things to know, all a short walk from the station.",
+     "Namba, Osaka: five things to know, all a short walk from the station."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nb_02.jpg"
+    ],
+    [
+     "nb_04.jpg"
+    ],
+    [
+     "nb_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Namba Yasaka Shrine has a stage shaped like a twelve-metre lion head, said to swallow bad luck. It's free, and quiet in the morning.",
+     "One: Namba Yasaka Shrine has a stage shaped like a twelve-metre lion head, said to swallow bad luck. It's free, and quiet in the morning."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Namba Yasaka Shrine",
+    "small": "a 12 m lion head · free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nb_08.jpg"
+    ],
+    [
+     "nb_09.jpg"
+    ],
+    [
+     "nb_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Doguyasuji is the kitchen-supply street, with knives, plastic food samples and every pot you can imagine.",
+     "Two: Doguyasuji is the kitchen-supply street, with knives, plastic food samples and every pot you can imagine."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Doguyasuji",
+    "small": "knives and plastic food"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nb_13.jpg"
+    ],
+    [
+     "nb_11.jpg"
+    ],
+    [
+     "nb_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Hozenji Yokocho is a narrow stone alley of old restaurants around a small, moss-covered temple statue.",
+     "Three: Hozenji Yokocho is a narrow stone alley of old restaurants around a small, moss-covered temple statue."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Hozenji Yokocho",
+    "small": "stone alley, mossy statue"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "nb_14.jpg"
+    ],
+    [
+     "nb_16.jpg"
+    ],
+    [
+     "nb_15.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Kuromon Market has about a hundred and fifty shops, with grilled seafood, wagyu skewers and fruit. Go before noon.",
+     "Four: Kuromon Market has about a hundred and fifty shops, with grilled seafood, wagyu skewers and fruit. Go before noon."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "4",
+    "title": "Kuromon Market",
+    "small": "about 150 shops · before noon"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "nb_18.jpg"
+    ],
+    [
+     "nb_20.jpg"
+    ],
+    [
+     "nb_22.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: see Dotonbori twice: once in daylight for the shops, and once after seven for the neon. It feels like a different city.",
+     "Five: see Dotonbori twice: once in daylight for the shops, and once after seven for the neon. It feels like a different city."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "5",
+    "title": "Dotonbori, twice",
+    "small": "in daylight, then after 7 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nb_07.jpg"
+    ],
+    [
+     "nb_12.jpg"
+    ],
+    [
+     "nb_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NAMBA for our free guide to Namba,",
+     "Comment NAMBA for our free guide to Namba,"
+    ],
+    [
+     "including where to eat takoyaki and kushikatsu, and how long each stop takes on foot.",
+     "including where to eat takoyaki and kushikatsu, and how long each stop takes on foot."
+    ]
+   ]
+  }
+ ],
+ "caption": "Namba, Osaka: 5 things to know 🏮\nAll a short walk from the station.\nSave this for your Osaka trip.\n\n1️⃣ Namba Yasaka Shrine\n🦁 A stage shaped like a 12 m lion head,\nsaid to swallow bad luck.\n🌅 Free, and quiet in the morning.\n\n2️⃣ Doguyasuji\n🔪 The kitchen-supply street:\nknives, plastic food samples, every pot.\n\n3️⃣ Hozenji Yokocho\n🪨 A narrow stone alley of old restaurants\naround a small, moss-covered statue.\n\n4️⃣ Kuromon Market\n🦀 About 150 shops: grilled seafood,\nwagyu skewers, fruit.\n⏰ Go before noon.\n\n5️⃣ Dotonbori, twice\n☀️ Once in daylight for the shops.\n🌙 Once after 7 pm for the neon.\n\n💬 Comment NAMBA for our free guide\nto Namba, including where to eat\ntakoyaki and kushikatsu, and how long\neach stop takes on foot.\n\n👫 Drop this in your Osaka group chat.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/namba\n\n#namba #dotonbori #osaka #kuromonmarket #osakafood #japantravel #japantrip #visitjapan"
+}
