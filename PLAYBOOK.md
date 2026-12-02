@@ -235,7 +235,7 @@ After 48 h, every list Reel (stacked pills + pauses: "<Place>: N things to know 
 No more Reels, posts or Pins about the Cup Noodles Museum (Ikeda or Yokohama). Other museums are fine.
 
 ### JAPAN FUN NEWS (Ling, 2 Dec 17:33: "doesn't need to be travel-related; 2 fun ones a day; no accidents; 9 a day plus one Japan fun-news")
-Two fun Japan news items a day: ONE as a Reel (on top of the 9 regular Reels; until n8n has a 10th slot it takes one of the 9) and ONE as a Facebook text post.
+Two fun Japan news items a day: ONE as a Reel (on top of the 9 regular Reels: n8n has a 10th slot at 12:25 MYT since 2 Dec 22:45) and ONE as a Facebook text post.
 - WHAT: light, surprising, smile-or-share stories from Japan in the last ~72 h: odd products and vending machines, animals, records, quirky rules, limited-edition food, robots and gadgets, viral moments, cute station or shop stories. Need NOT be travel-related.
 - NEVER: accidents, disasters, earthquakes, crime, deaths, illness, politics, war, scandals, anything that mocks a person or group, anything sexual.
 - FACTS: from a reputable source found this run (NHK World, Japan Times, Kyodo, Mainichi, Asahi, SoraNews24, Japan Today, the company's own press release); 2 sources if it sounds unbelievable. Write it in our own words; never copy the article's sentences or photos.
