@@ -1,0 +1,250 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "nara-in-winter-3-free-dates",
+ "keyword": "YAMAYAKI",
+ "season": true,
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "hill on fire",
+  "3,000",
+  "lanterns",
+  "free",
+  "Kintetsu"
+ ],
+ "pronounce": [
+  "Nara",
+  "Kasuga",
+  "Taisha",
+  "Setsubun",
+  "Wakakusa",
+  "Yamayaki",
+  "Onmatsuri",
+  "On-matsuri",
+  "Kintetsu",
+  "Todaiji"
+ ],
+ "promise": "Nara in winter has 3 free dates worth planning around: 23 Jan 2027 Wakakusa Yamayaki (fireworks 18:15, the hill is set on fire 18:30), 3 Feb Setsubun (Kasuga Taisha lights about 3,000 lanterns from 18:00), 17 Dec On-matsuri procession (891st year) — and on fire night no buses or taxis move from about 18:00 to 19:30, so come by Kintetsu and walk.",
+ "hook_candidates": [
+  {
+   "hook": "Nara in winter: 3 free dates to plan",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Nara sets a whole hill on fire in January",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Japan's winter fire festival in Nara",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Skip Nara in autumn, go in winter",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "3,000 lanterns in one night in Nara",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "SEASON LIST (number: 3 free dates, surprise first: a hill on fire)",
+ "opening_type": "a number / the list itself",
+ "hook": {
+  "tag": "NARA, JAPAN · WINTER",
+  "lines": [
+   "Nara in winter:",
+   "3 free dates",
+   "to plan"
+  ]
+ },
+ "cover": {
+  "title": "Nara in winter:|3 free dates to plan",
+  "category": "NARA, JAPAN",
+  "color": "coral",
+  "clip": "cv_nw_y1.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nw_t1.jpg"
+    ],
+    [
+     "nw_y4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Nara in winter has three free dates worth planning your trip around.",
+     "Nara in winter has three free dates worth planning your trip around."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nw_y1.jpg"
+    ],
+    [
+     "nw_y2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: on January the twenty-third, Nara sets a whole hill on fire, right after the fireworks.",
+     "One: on January the twenty-third, Nara sets a whole hill on fire, right after the fireworks."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "23 Jan: hill on fire",
+    "small": "fireworks 18:15, fire 18:30 · free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nw_s2.jpg"
+    ],
+    [
+     "nw_s3.jpg"
+    ],
+    [
+     "nw_s5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: on February the third, Kasuga Taisha lights about three thousand lanterns, from six in the evening.",
+     "Two: on February the third, Kasuga Taisha lights about three thousand lanterns, from six in the evening."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "3 Feb: 3,000 lanterns",
+    "small": "Kasuga Taisha, from 18:00 · free"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nw_o1.jpg"
+    ],
+    [
+     "nw_o1b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: on December the seventeenth, the On-matsuri procession crosses town, free to watch.",
+     "Three: on December the seventeenth, the On-matsuri procession crosses town, free to watch."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "17 Dec: the procession",
+    "small": "its 891st year · free from the street"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "nw_y4b.jpg"
+    ],
+    [
+     "nw_y2b.jpg"
+    ],
+    [
+     "nw_s6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: on fire night, no buses or taxis move from about six to seven thirty. Come by Kintetsu and walk, or sleep in Nara.",
+     "Four: on fire night, no buses or taxis move from about six to seven thirty. Come by Kintetsu and walk, or sleep in Nara."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Fire night: walk",
+    "small": "no buses 18:00–19:30 · come by Kintetsu"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nw_s1.jpg"
+    ],
+    [
+     "nw_s4.jpg"
+    ],
+    [
+     "nw_t1b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment YAMAYAKI for our free guide to Nara in winter,",
+     "Comment YAMAYAKI for our free guide to Nara in winter,"
+    ],
+    [
+     "including fire-night tickets and what closes over New Year.",
+     "including fire-night tickets and what closes over New Year."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nara in winter: 3 free dates to plan 🔥🏮\nSave this for a winter trip to Japan.\n\n1️⃣ 23 Jan 2027: a hill on fire\n🎆 Fireworks at 18:15.\n🔥 Wakakusa-yama is set alight at 18:30.\n\n2️⃣ 3 Feb 2027: 3,000 lanterns\n🏮 Kasuga Taisha lights them all for Setsubun.\n🕕 From 18:00, free to the grounds.\n\n3️⃣ 17 Dec 2026: the On-matsuri procession\n👘 A long costumed parade, its 891st year.\n👀 Free to watch from the street.\n\n💡 Fire night tip\n🚫 No buses or taxis from about 18:00 to 19:30.\n🚃 Come by Kintetsu and walk, or sleep in Nara.\n\n💬 Comment YAMAYAKI for our free guide\nto Nara in winter, including fire-night\ntickets and what closes over New Year.\n\n👫 Send this to whoever you'd go with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#nara #naratravel #wakakusayama #yamayaki #kasugataisha #setsubun #japanwinter #japantravel #japantrip #kansai\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/nara-in-winter-2026-2027"
+}

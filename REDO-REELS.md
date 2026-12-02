@@ -125,3 +125,10 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - Queued: japan-udon-ice-cream-news (first JAPAN FUN NEWS Reel: Nissin Donbei fried-tofu ice cream, 7-Eleven 8 Dec; sources Nissin release + SoraNews24; ends with a question) + shibuya-crossing-view-v2 (re-cut above).
 - FB fun news: fb-news-2026-12-02 (JR East NewDays soft serve, SoraNews24), order 13 = posts next after fb-asakusa-2 (newest FB text post on the Page at 21:00 MYT).
 - Only 1 regular Reel this run (rule says 2): the second slot ran out of time; next run should make 2.
+
+## 3 Dec ~04:00 MYT run
+- Buffer: newest live IG post = naha-okinawa-in-winter → archived nagoya-odd-foods / nara-park / naha (main 9a02f95); 7 unposted → made news + 2.
+- Queued: nara-in-winter-3-free-dates (SEASON list from nara-in-winter-2026-2027, which had no Reel: cover "Nara in winter:|3 free dates to plan", stack = 23 Jan hill on fire (fireworks 18:15, fire 18:30) · 3 Feb 3,000 lanterns at Kasuga Taisha from 18:00 · 17 Dec On-matsuri procession, 891st year · fire-night tip no buses 18:00–19:30, come by Kintetsu; Comment YAMAYAKI) + japan-doctor-yellow-retiring-news (JAPAN FUN NEWS, SoraNews24 + Jiji) + shuri-castle-open-again-know-before (CF26 page, timely KBYG: cover "Okinawa's Shuri Castle|is open again" on a reopening-day photo; open since 23 Nov · ¥1,000 + free timed slot · quiet 12–14 / after 17:00 · monorail + ~20 min uphill; Comment SHURI). Reel credits added to both guides' sources.
+- SEASON note: nara-in-winter-2026-2027 (live 2 Dec) was a SEASON guide with no Reel yet — check the NOREEL list (guides without a spec) before calling SEASON blocked. X03/X04/X05 still not live.
+- FB fun news: fb-news-2026-12-03 (Lawson ¥2,160 lucky bag, SoraNews24), order 13.5 = next after fb-news-2026-12-02 (assumed posted 2 Dec 21:40).
+- No repost (1 already for 3 Dec: tokyo-keyakizaka-lights-repost; PERF signal: reposts weak).

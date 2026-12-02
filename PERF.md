@@ -290,3 +290,5 @@ Next experiments
 |---|---|---|---|---|---|---|---|---|
 | japan-udon-ice-cream-news | Nissin Donbei fried-tofu ice cream at 7-Eleven (8 Dec, ¥228+tax) + hot canned Donbei broth | Nissin press release + SoraNews24 | 2 Dec ~21:15 MYT | expected ≈ 4 Dec 01:15 MYT | | | | |
 | fb-news-2026-12-02 (FB text) | JR East NewDays soft serve ¥220, only at Nishi-Chiba so far | SoraNews24 | 2 Dec ~21:15 MYT (order 13) | | | | | |
+| japan-doctor-yellow-retiring-news | Doctor Yellow (lucky yellow inspection Shinkansen) retiring: JR West's last set Jan 2027; Seiko 5,000-piece farewell watch | SoraNews24 + Jiji (nippon.com) | 3 Dec ~04:40 MYT | expected ≈ 3 Dec 23:25 MYT | | | | |
+| fb-news-2026-12-03 (FB text) | Lawson ¥2,160 overstuffed lucky bag, 16 items, 2 kg+ | SoraNews24 | 3 Dec ~04:40 MYT (order 13.5, posts next) | | | | | |

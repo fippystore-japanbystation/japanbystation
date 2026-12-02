@@ -79,3 +79,6 @@ fukuoka-food-local-rules: cv_fk_15 goma saba (raw mackerel, sesame), portrait cr
 lake-shikotsu-winter: cv_sk_44 Lake Shikotsu, open water + snowy Mt Eniwa, 31 Dec 2015, portrait (Wikimedia/500px, Inlet Masu, CC BY-SA 3.0)
 japan-udon-ice-cream-news (NEWS): cv_nw_02 Donbei kitsune cup with the fried tofu, portrait crop (Wikimedia, Corpse Reviver, CC BY 3.0)
 shibuya-crossing-view-v2: cv_sb_18 Shibuya Crossing from Scramble Square at night, portrait (Wikimedia, Dick Thomas Johnson, CC BY 2.0)
+nara-in-winter-3-free-dates: cv_nw_y1 Wakakusa Yamayaki 2011, the hill on fire + fireworks over Heijo Palace gate (Wikimedia, 名古屋太郎, CC BY-SA 4.0)
+japan-doctor-yellow-retiring-news (NEWS): cv_dy_01 Doctor Yellow T5 at Shin-Yokohama, 17 Oct 2026, crowd waving (Wikimedia, Takeshi Aida, CC BY-SA 4.0)
+shuri-castle-open-again-know-before: cv_sh_02 Hoshinmon gate on reopening day 23 Nov 2026, visitors walking in, Seiden seen through the gate (Wikimedia, 岩崎智宏, CC BY 4.0)

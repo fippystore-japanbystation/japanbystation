@@ -1,0 +1,235 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japan-doctor-yellow-retiring-news",
+ "format": "news",
+ "noguide": true,
+ "keyword": "",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Doctor Yellow",
+  "lucky",
+  "timetable",
+  "2027"
+ ],
+ "pronounce": [
+  "Shinkansen"
+ ],
+ "sources": [
+  "https://soranews24.com/2026/12/02/hello-kitty-bids-farewell-to-the-doctor-yellow-shinkansen-with-a-new-seiko-watch-in-japan/",
+  "https://www.nippon.com/en/news/yjj2026062200975/"
+ ],
+ "promise": "Doctor Yellow, the yellow Shinkansen that checks the tracks and that Japan calls lucky to spot (no public timetable), is retiring: JR Central's set made its last run in January 2025 and JR West's last set makes its final runs in January 2027; Seiko just made a 5,000-piece farewell watch.",
+ "hook_candidates": [
+  {
+   "hook": "Japan's lucky yellow bullet train is retiring",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Doctor Yellow is retiring",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Only in Japan: a bullet train that brings luck",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "You have until January to see Japan's yellow bullet train",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Japan's rarest bullet train: last runs in January",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  }
+ ],
+ "hook_type": "NEWS / IS LEAVING (Japan's … is retiring)",
+ "opening_type": "the answer itself",
+ "hook": {
+  "tag": "SHINKANSEN, JAPAN",
+  "lines": [
+   "Japan's lucky yellow",
+   "bullet train",
+   "is retiring"
+  ]
+ },
+ "cover": {
+  "title": "Japan's lucky yellow|bullet train|is retiring",
+  "category": "SHINKANSEN, JAPAN",
+  "color": "sun",
+  "clip": "cv_dy_01.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "dy_01.jpg"
+    ],
+    [
+     "dy_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Doctor Yellow, Japan's lucky yellow bullet train, is retiring. Four things to know.",
+     "Doctor Yellow, Japan's lucky yellow bullet train, is retiring. Four things to know."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "dy_05.jpg"
+    ],
+    [
+     "dy_08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it never carries passengers. It checks the rails, the overhead lines and the signals.",
+     "One: it never carries passengers. It checks the rails, the overhead lines and the signals."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "No passengers",
+    "small": "it checks rails, lines and signals"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "dy_02.jpg"
+    ],
+    [
+     "dy_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: it runs with no public timetable, so seeing it is said to bring luck.",
+     "Two: it runs with no public timetable, so seeing it is said to bring luck."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "No public timetable",
+    "small": "spotting it = good luck"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "dy_06.jpg"
+    ],
+    [
+     "dy_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: JR Central's Doctor Yellow already made its last run, in January 2025.",
+     "Three: JR Central's Doctor Yellow already made its last run, in January 2025."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "One is already gone",
+    "small": "last run January 2025"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "dy_10.jpg"
+    ],
+    [
+     "dy_03.jpg"
+    ],
+    [
+     "dy_03b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the last one, JR West's, makes its final runs in January 2027. Regular-looking trains with sensors take over.",
+     "Four: the last one, JR West's, makes its final runs in January 2027. Regular-looking trains with sensors take over."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "4",
+    "title": "The last: January 2027",
+    "small": "then normal trains do the checks"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "dy_09b.jpg"
+    ],
+    [
+     "dy_01b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Have you ever seen Doctor Yellow? Tell us in the comments.",
+     "Have you ever seen Doctor Yellow? Tell us in the comments."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's lucky yellow bullet train is retiring 💛🚄\nDoctor Yellow's last runs are in January 2027.\n\n1️⃣ No passengers, ever\n🔧 It checks the rails, overhead lines and signals.\n\n2️⃣ No public timetable\n🍀 So seeing it is said to bring luck.\n\n3️⃣ One is already gone\n🚄 JR Central's set made its last run in January 2025.\n\n4️⃣ The last one: January 2027\n📅 JR West's set makes its final runs.\n🛤️ Normal-looking trains with sensors take over.\n\n⌚ Seiko even made a farewell watch: 5,000 pieces.\n\nHave you ever seen it? 👇\n\nFollow @japanbystation for more Japan every day 🇯🇵\n\n📷 Wikimedia Commons: Takeshi Aida, nubobo,\nDr.yellow, T.Kiya, Takeshi Kuboki (CC BY / BY-SA)\nSource: SoraNews24, Jiji Press\n\n#Japan #JapanNews #DoctorYellow #Shinkansen #BulletTrain #JapanTrains #OnlyInJapan #JapanTravel #JapanTrip #TrainSpotting #Tokaido"
+}

@@ -1,0 +1,238 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shuri-castle-open-again-know-before",
+ "keyword": "SHURI",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "open again",
+  "¥1,000",
+  "free",
+  "quiet",
+  "monorail"
+ ],
+ "pronounce": [
+  "Shuri",
+  "Okinawa",
+  "Tamaudun",
+  "Seiden",
+  "Yui"
+ ],
+ "promise": "Shuri Castle's rebuilt main hall in Okinawa opened again on 23 Nov 2026, seven years after the 2019 fire; to see it: entry is ¥1,000 and going inside needs a free timed slot booked online, the quiet hours are 12–14 and after 17:00 (mornings are busiest), and it's the Yui Rail monorail to Shuri Station, then about 20 minutes uphill on foot.",
+ "hook_candidates": [
+  {
+   "hook": "Okinawa's Shuri Castle is open again",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Shuri Castle: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Japan's red castle is back, 7 years after the fire",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Okinawa: book this before you go",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Most people visit Shuri Castle at the wrong time",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "IS BACK + KNOW BEFORE YOU GO (4 things)",
+ "opening_type": "the answer itself",
+ "hook": {
+  "tag": "SHURI CASTLE, OKINAWA",
+  "lines": [
+   "Okinawa's Shuri Castle",
+   "is open again:",
+   "4 things to know"
+  ]
+ },
+ "cover": {
+  "title": "Okinawa's Shuri Castle|is open again",
+  "category": "NAHA, OKINAWA",
+  "color": "coral",
+  "clip": "cv_sh_02.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sh_01.jpg"
+    ],
+    [
+     "sh_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Okinawa's Shuri Castle is open again. Four things to know before you go.",
+     "Okinawa's Shuri Castle is open again. Four things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sh_11.jpg"
+    ],
+    [
+     "sh_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the red main hall reopened on November the twenty-third, seven years after the fire.",
+     "One: the red main hall reopened on November the twenty-third, seven years after the fire."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Open since 23 Nov",
+    "small": "7 years after the 2019 fire"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sh_04.jpg"
+    ],
+    [
+     "sh_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: entry is one thousand yen, and going inside the hall needs a free timed booking, made online.",
+     "Two: entry is one thousand yen, and going inside the hall needs a free timed booking, made online."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "¥1,000 + a free slot",
+    "small": "book the hall's interior online"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sh_05.jpg"
+    ],
+    [
+     "sh_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: mornings are the busiest. Aim for noon to two, or after five, the park's own quiet hours.",
+     "Three: mornings are the busiest. Aim for noon to two, or after five, the park's own quiet hours."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Go 12–14 or after 17:00",
+    "small": "mornings are the busiest"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sh_09.jpg"
+    ],
+    [
+     "sh_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: take the monorail to Shuri Station, then walk about twenty minutes uphill.",
+     "Four: take the monorail to Shuri Station, then walk about twenty minutes uphill."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Monorail, then walk",
+    "small": "Shuri Station · about 20 min uphill"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sh_08.jpg"
+    ],
+    [
+     "sh_07b.jpg"
+    ],
+    [
+     "sh_01v.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment SHURI for our free guide to Shuri Castle,",
+     "Comment SHURI for our free guide to Shuri Castle,"
+    ],
+    [
+     "including how the timed booking works, and a quieter royal tomb nearby.",
+     "including how the timed booking works, and a quieter royal tomb nearby."
+    ]
+   ]
+  }
+ ],
+ "caption": "Okinawa's Shuri Castle is open again 🏯\nSave this before you go.\n\n1️⃣ Open since 23 November\n🔥 The red main hall is back,\n7 years after the 2019 fire.\n\n2️⃣ ¥1,000, plus a free slot\n🎟️ Entry is ¥1,000 for adults.\n📱 Going inside the hall needs a\nfree timed booking, made online.\n\n3️⃣ Skip the morning\n🕛 Mornings are the busiest.\n😌 Aim for 12:00–14:00 or after 17:00.\n\n4️⃣ Monorail, then walk\n🚝 Yui Rail to Shuri Station.\n🚶 About 20 minutes uphill on foot.\n\n💬 Comment SHURI for our free guide\nto Shuri Castle, including how the timed\nbooking works, and a quieter royal tomb nearby.\n\n👫 Send this to whoever you're going to Okinawa with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#shuricastle #shurijo #okinawa #naha #okinawatravel #ryukyu #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/shuri-castle-2026-seiden-reopened"
+}

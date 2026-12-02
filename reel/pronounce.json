@@ -242,7 +242,21 @@
   "Hachiko",
   "Taro",
   "Okamoto",
-  "Tsutaya"
+  "Tsutaya",
+  "Kasuga",
+  "Todaiji",
+  "Setsubun",
+  "Wakakusa",
+  "Yamayaki",
+  "Onmatsuri",
+  "Shinkansen",
+  "Taisha",
+  "Shuri",
+  "Tamaudun",
+  "Seiden",
+  "Hoshinmon",
+  "Shureimon",
+  "Yui"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",
@@ -251,6 +265,8 @@
   "Krapfen": "kɹˈɑːpfən",
   "mentaiko": "mɛnˈtaɪkoʊ",
   "NARAPARK": "ˈnɑːɾɑː pˈɑːɹk",
-  "Donbei": "ˈdoʊmbeː"
+  "Donbei": "ˈdoʊmbeː",
+  "Taisha": "ˈtaɪʃɑː",
+  "On-matsuri": "ˈoːn mɑːˈtsuɾi"
  }
 }
