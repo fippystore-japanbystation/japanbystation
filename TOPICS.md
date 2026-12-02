@@ -24,13 +24,13 @@ PHOTOS per pick ("photos": up to 3 items {src, credit, licence, url, kind}): (1)
 - [x] CF08 · Hiroshima · hiroshima-peace-memorial-museum-how-long · PEACE · page ✓ (1 Dec: ¥200; Dec–Feb 7:30–18:00, WEB ticket only for 7:30–8:30 and 16:30–17:30; closed 30–31 Dec + 15–20 Feb 2027; audio guide ¥500/70 min; free English Legacy Successor talk 13:00 East Bldg Video Theater (from 1 Dec); volunteer park tours 10:45/14:00; Memorial Hall free 8:30–17:00; Orizuru Tower ¥2,200; one more = Rest House basement (Taishoya, 170 m, one survivor); 5 CC photos; Hiroshima guides now 3)
 - [x] CF09 · Okinawa · naha-okinawa-in-winter · WHALE · page ✓ · reel ✓ (2 Dec: "Okinawa in winter: 5 things to know") (1 Dec: JMA Naha normals Jan 17.3°C (19.8/14.9), sunshine 93 h vs Jul 227 h; sea ~23/22/21°C (OCVB); Zamami Whale Watching Assoc. late Dec–Apr ¥7,700; Queen Zamami ~50 min; kanhizakura mid-Jan–mid-Feb; NAHA Marathon 6 Dec 2026; one more = the north wind (JMA 5+ m/s); 5 CC photos; Okinawa guides now 3)
 - [x] CF10 · Fukuoka · = B06 · fukuoka-half-day-dazaifu-yanagawa-itoshima · YANAGAWA · page ✓ (1 Dec: Tenjin–Dazaifu 28–29 min ¥480; Yanagawa 49 min ¥960 + boat from ¥1,800, kotatsu-bune Dec–Feb; Nishitetsu D&Y pack ¥3,730/¥3,620 vs ~¥4,020; Itoshima oyster huts Oct–~Apr, Fukuyoshi port 12 min from JR Fukuyoshi (54–66 min ¥960); one more = Shineimaru Sasaki free weekday shuttle; 5 CC photos; Fukuoka guides now 8 ✓ target)
-- [~] 2 Dec 07:43 CF11 · Nara · = brief 35 Naramachi at 4 p.m.: old merchant streets, sake, and a quiet hour after the day-trippers leave
-- [~] 2 Dec 07:43 CF12 · Nagoya · = D08 JR Nagoya Takashimaya food hall: Nagoya specialties and sweets on top of the station
+- [x] CF11 · Nara · = brief 35 · naramachi-at-4pm-still-worth-it · NARAMACHI · page ✓ (2 Dec: Harushika tasting 5 sakes ¥700 L.O. 16:30, closed Tue; Gangoji ¥700, last entry 16:30; Koshi-no-Ie free 9–17, closed Mon + 26 Dec–5 Jan; Nakagawa Masashichi to 19:00; Nara Izumi Yusai to 20:00, closed Thu (4.4★ check); dinner Kitsune sukiyaki 17:00, closed Wed + Awa Naramachi 17:30, book, closed Tue (both 4★+); Shubo Kuranoma left out (11 reviews); A/B/C + reversed plan; one more = street names = old Gangoji grounds; 4 CC photos; Nara guides now 5)
+- [x] CF12 · Nagoya · = D08 · jr-nagoya-takashimaya-food-hall · TAKASHIMAYA · page ✓ (2 Dec, FOOD format B floor by floor: B1 renewed 30 Oct 2026 — Sakakaku Yukari gold-shachi box ¥1,383, Hanakikyo Piyodora ¥1,696, nama hanadora ¥320–450, Butter no Itoko + Kamakura Beniya first in Tokai, C3 tiramisu; Akafuku Chaya 26 seats 4★+; 1F bread zone 7:30–20:00 by Sakura-dori gate: Pompadour miso-katsu burger ¥497, Kayser uiro butter sandwich; B2 Meishu-koji kakuuchi, Wine Maison x2, Gourmet Street; markdowns: no published schedule (said so); one more = 7:30 Shinkansen breakfast; 4 CC photos; Nagoya guides now 5)
 - [ ] CF13 · Hiroshima · Miyajima: the floating torii at high vs low tide (tide tables), ferry JR vs Matsudai, deer, momiji manju (2 Dec: skipped for now — tides + JR ferry already covered on hiroshima-miyajima-one-day; do it as a distinct on-the-island angle or an UPDATE of that page)
 - [ ] CF14 · Okinawa · Naha Airport to Kokusai-dori: Yui Rail, which station, IC cards, how long with luggage
 - [ ] CF15 · Nara · Todai-ji, Kasuga Taisha and Isuien: one walking loop from Kintetsu-Nara, how long, entry fees (official sites)
 - [ ] CF16 · Nagoya · Nagoya Castle and Osu shopping street: half a day from Nagoya Station, subway, tickets
-- [~] 2 Dec 07:50 CF17 · Hiroshima · Hiroshima Station: which exit (new station building, tram on the 2nd floor from 2025), lockers, food
+- [x] CF17 · Hiroshima · hiroshima-station-which-exit · MINAMOA · page ✓ + exit card (2 Dec: tram on 2F since 3 Aug 2025, same level as JR central gate, ~4 min faster (Hiroden); lines 2/6 Genbaku Domu-mae; lockers ekie 2F ¥400/500/700, 3 days (minamoa-ekie.jp); airport bus north exit ~50 min ¥1,500; floor hours; Musashi (7:00 minamoa / ekie 4★+), Hiko Ekimae Hiroba 10–23 (4★+); left out <4.0: Mitchan ekie 3.8, Kunimatsu 3.8, Kanawa ekie 3.7; Reichan closes 7 Dec 2026; one more = 9F Soramore rooftop; 3 CC photos; Hiroshima guides now 4)
 - [ ] CF18 · Okinawa · Churaumi Aquarium from Naha without a car: express bus, time, fare, tickets
 - [ ] CF19 · Nara · Nara in winter: Wakakusa-yama, Kasuga lanterns (Mantoro), what's on December–February (official calendar)
 - [ ] CF20 · Nagoya · Nagoya to Ghibli Park: Linimo or bus, time, tickets you must book ahead (official site)
@@ -100,7 +100,7 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [ ] R15 · Kyoto · Arashiyama without the crowds: what time, which order, where to eat
 - [x] F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (via CF04) · Okinawa · FOOD · Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi (and where locals eat them in Naha)
 - [ ] F04 · Kanazawa · FOOD · Hanton rice, Kanazawa curry and Kanazawa oden: what locals actually eat (Omicho Market seafood as the classic)
-- [ ] D08 · Nagoya · DEPACHIKA · JR Nagoya Takashimaya food hall: Nagoya specialties and sweets right on top of the station
+- [x] D08 · Nagoya · DEPACHIKA · = CF12 · jr-nagoya-takashimaya-food-hall · TAKASHIMAYA · page ✓ (2 Dec)
 - [ ] F05 · Hokkaido · FOOD · Sapporo everyday eats: jingisukan, zangi, Hokkaido milk soft serve, miso ramen (where locals go)
 - [ ] F06 · Kyoto · FOOD · What Kyoto people eat: obanzai, nishin soba, saba-zushi, yudofu (classic vs local pick)
 - [x] F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (via CF03) · Hiroshima · FOOD · Hiroshima beyond okonomiyaki: Hiroshima tsukemen with chilli, anago-meshi, age-momiji, oysters
@@ -109,6 +109,7 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] SEO · Fukuoka · Hakata Station to Nagasaki Station = CF05 · hakata-to-nagasaki-relay-kamome · NAGASAKI · page ✓ (1 Dec)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- 2 Dec run (CITY FILL ×3; CF13 skipped as overlap with hiroshima-miyajima-one-day, CF17 taken instead): naramachi-at-4pm-still-worth-it · NARAMACHI · page ✓ · FB fb-naramachi-1 (fun, no link) | jr-nagoya-takashimaya-food-hall · TAKASHIMAYA · FOOD format B · page ✓ · FB fb-takashimaya-1 (fun, no link) | hiroshima-station-which-exit · MINAMOA · page ✓ + exit card | PHOTO BACKFILL: minoh-falls-to-katsuoji-walk-or-bus (+2 CC), shibuya-nightlife-quiet-room (+2 CC), hakone-private-onsen-which-booking (+2 CC); no facts changed
 - 1 Dec late run (CITY FILL ×3, no HUNGRY/CHRISTMAS lines left): hiroshima-peace-memorial-museum-how-long · PEACE · page ✓ | naha-okinawa-in-winter · WHALE · page ✓ · FB fb-whale-1 (fun, no link) | fukuoka-half-day-dazaifu-yanagawa-itoshima · YANAGAWA · page ✓ · FB fb-yanagawa-1 (fun, no link) | PHOTO BACKFILL: cup-noodles-museum-ikeda (+2 CC), nifrel-two-hours (+2 CC), sakai-watch-knife-making (+2 CC); no facts changed
 - 1 Dec run (CITY FILL ×3): hakata-to-nagasaki-relay-kamome · NAGASAKI · page ✓ · FB fb-nagasaki-1 (fun, no link) | nara-park-from-umeda-or-namba · NARAPARK · page ✓ | nagoya-odd-foods-how-locals-eat-them · TEBASAKI · FOOD format A · page ✓ · FB fb-tebasaki-1 (fun, no link) | PHOTO BACKFILL: kiyosumi-shirakawa-base-7am-start (+3 CC), monzen-nakacho-market-day (+2 CC), yanaka-ginza-which-direction (+2 CC)
 - nagoya-worth-a-night-meieki-or-sakae · SAKAE · page (1 Dec, CF02/R14 Nagoya: we-ran-the-numbers smartEX table, stopover rule, Meieki vs Sakae bases, miso katsu + hitsumabushi famous/local, winter evening route; 5 CC photos) — FB: none new (max 2 fun posts)
@@ -390,7 +391,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [ ] 32 Komyo-ji, Nagaokakyo without a car  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 33 Amanohashidate same-day return  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [x] 34 Nara Park from Umeda vs Namba = CF06 · nara-park-from-umeda-or-namba · NARAPARK · page ✓ (1 Dec)
-- [ ] 35 Naramachi at 4 p.m.  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [x] 35 Naramachi at 4 p.m. = CF11 · naramachi-at-4pm-still-worth-it · NARAMACHI · page ✓ (2 Dec)
 - [ ] F15 · Kansai · FOOD · Wakayama ramen (chuka soba with hayazushi) and Kuroshio tuna: the Wakayama food day
 - [ ] 36 Asuka four hours: walk, bike or e-bike  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 37 Lake Biwa: which station for the water  (Kansai trip · BRIEFS-KANSAI-40.md)
