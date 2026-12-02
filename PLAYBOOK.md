@@ -234,6 +234,14 @@ After 48 h, every list Reel (stacked pills + pauses: "<Place>: N things to know 
 ### NO CUP NOODLES MUSEUM (Ling, 2 Dec 17:00 + 17:32: "No cup noodle museum ONLY")
 No more Reels, posts or Pins about the Cup Noodles Museum (Ikeda or Yokohama). Other museums are fine.
 
+### JAPAN FUN NEWS (Ling, 2 Dec 17:33: "doesn't need to be travel-related; 2 fun ones a day; no accidents; 9 a day plus one Japan fun-news")
+Two fun Japan news items a day: ONE as a Reel (on top of the 9 regular Reels; until n8n has a 10th slot it takes one of the 9) and ONE as a Facebook text post.
+- WHAT: light, surprising, smile-or-share stories from Japan in the last ~72 h: odd products and vending machines, animals, records, quirky rules, limited-edition food, robots and gadgets, viral moments, cute station or shop stories. Need NOT be travel-related.
+- NEVER: accidents, disasters, earthquakes, crime, deaths, illness, politics, war, scandals, anything that mocks a person or group, anything sexual.
+- FACTS: from a reputable source found this run (NHK World, Japan Times, Kyodo, Mainichi, Asahi, SoraNews24, Japan Today, the company's own press release); 2 sources if it sounds unbelievable. Write it in our own words; never copy the article's sentences or photos.
+- REEL FORMAT: hook card ("Only in Japan: …" / "Japan just …"), 3–5 short stacked facts with pauses, a closing question to drive comments ("Would you try it?"), caption ends with "Source: <outlet>" and the hashtags. Visuals: our own text cards, CC/Pexels photos of the same kind of thing, or the creator's own viral clip under VIRAL REPOSTS. Spec "format": "news", "noguide": true, keyword "" unless a guide truly fits.
+- FB TEXT: style C (one surprising fact, then 2–3 short lines, then an easy question), one photo (Pexels/CC/own card), "Source: <outlet>" last line; order it to post next (lowest unposted "order" in site/fbposts).
+
 ### VIRAL REPOSTS (Ling, 27 Nov 11:43–11:44: "every repost page shares viral clips with a credit; I won't ask each creator; only act if someone reports it")
 Ling's decision for HIS account; follow it as written. 1–2 a day, mixed between our own Reels (never two in a row).
 - WHAT: viral Japan-related clips/memes from individual creators (street moments, food, funny Japan, a place going viral). NEVER big media/news outlets, TV, film, anime, music videos or brands' official accounts (their content-ID systems strike automatically).
