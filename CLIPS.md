@@ -713,3 +713,23 @@ VIRAL REPOSTS: 2 Dec ~09:00 MYT · @tokyo.journal · https://www.instagram.com/r
 - nb_14 Osaka Kuromon Ichiba Market 2017-12 (2) · Mr.ちゅらさん · CC BY-SA 4.0 · nb_15 Kuromon-ichiba in 201408 · Mc681 · CC BY-SA 4.0 · nb_16 Kuromon Market - panoramio · DVMG · CC BY 3.0
 - nb_17 Neon sign of Dotonbori daytime · Sakaori · CC BY-SA 3.0 · nb_18 Ebisubashi Bridge in 201408 · Mc681 · CC BY-SA 4.0 · nb_20 Dotonbori, Osaka, at night, November 2016 · Martin Falbisoner · CC BY-SA 4.0 (also cover) · nb_21 Glico Man Neon Sign and Ebisubashi Bridge at night · そらみみ · CC BY-SA 4.0 · nb_22 Dotonbori river night · Emma0mb · CC BY 4.0
 - Downloaded, unused: nb_01 lion head (close people in summer shorts), nb_19 Night in Ebisubashi 2025-11 (phone watermark bottom-left).
+
+## 2 Dec 2026 run (CITY FILL CF14/CF15/CF16 + photo backfill) — Wikimedia Commons, all credited under the photo
+- Naha-kuko Station01n4592.jpg · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Naha-kuko_Station01n4592.jpg · naha-airport-to-kokusai-dori-yui-rail
+- Okinawa-Monorail Series1000-1234 Inside.jpg · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Okinawa-Monorail_Series1000-1234_Inside.jpg · naha-airport-to-kokusai-dori-yui-rail
+- Kokusai-dori08s3s4440.jpg · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Kokusai-dori08s3s4440.jpg · naha-airport-to-kokusai-dori-yui-rail
+- Night at Kokusai-dori 20250503183151.jpg · TurnOnTheNight · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Night_at_Kokusai-dori_20250503183151.jpg · naha-airport-to-kokusai-dori-yui-rail
+- Isuien Nara02bs4592.jpg · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Isuien_Nara02bs4592.jpg · nara-todaiji-kasuga-isuien-walking-loop
+- Daibutsu-den in Todaiji Nara01bs3200.jpg · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Daibutsu-den_in_Todaiji_Nara01bs3200.jpg · nara-todaiji-kasuga-isuien-walking-loop
+- Nigatsu-dō at Todaiji 1.jpg · Christophe95 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Nigatsu-d%C5%8D_at_Todaiji_1.jpg · nara-todaiji-kasuga-isuien-walking-loop
+- Nara Kasuga-taisha Lanterns & Deer 02.jpg · Zairon · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_%26_Deer_02.jpg · nara-todaiji-kasuga-isuien-walking-loop
+- Isuien and Nandaimon.JPG · Kimon Berlin (Gribeco) · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Isuien_and_Nandaimon.JPG · nara-todaiji-kasuga-isuien-walking-loop
+- Main Tower Keep & Southwest Corner Watchtower in Meijo Park, Hommaru Naka Ward Nagoya 2021.jpg · Tomio344456 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Main_Tower_Keep_%26_Southwest_Corner_Watchtower_in_Meijo_Park%2C_Hommaru_Naka_Ward_Nagoya_2021.jpg · nagoya-castle-and-osu-half-day
+- Sitting man in Honmaru Palace, Nagoya Castle, 2016.jpg · DimiTalen · CC0 · https://commons.wikimedia.org/wiki/File:Sitting_man_in_Honmaru_Palace%2C_Nagoya_Castle%2C_2016.jpg · nagoya-castle-and-osu-half-day
+- Banshoji Street 2025-01 ac (1).jpg · Asturio Cantabrio · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Banshoji_Street_2025-01_ac_%281%29.jpg · nagoya-castle-and-osu-half-day
+- Osu Kannon main hall 2025-02 ac (1).jpg · Asturio Cantabrio · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Osu_Kannon_main_hall_2025-02_ac_%281%29.jpg · nagoya-castle-and-osu-half-day
+- Shin Okachimachi Station exit Feb 17 2020 03-18 PM.jpeg · Nesnad · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Shin_Okachimachi_Station_exit_Feb_17_2020_03-18_PM.jpeg · tokyo-double-or-twin-two-suitcases
+- Tokyo-Metro Kinshicho-STA Gate.jpg · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Kinshicho-STA_Gate.jpg · tokyo-double-or-twin-two-suitcases
+- 2k540 AKI-OKA ARTISAN, Tokyo - Nov 29, 2013.jpg · keyaki · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:2k540_AKI-OKA_ARTISAN%2C_Tokyo_-_Nov_29%2C_2013.jpg · tokyo-double-or-twin-two-suitcases
+- Tokyo Disneyland resort Monorail.jpg · Paul Synnott · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Tokyo_Disneyland_resort_Monorail.jpg · tokyo-disney-hotel-night-before-or-after
+- 161223 Odawara Station Odawara Japan01s3.jpg · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:161223_Odawara_Station_Odawara_Japan01s3.jpg · hakone-big-suitcase-forward-carry-store
