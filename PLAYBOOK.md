@@ -231,6 +231,9 @@ For EVERY new guide, also write TWO Facebook posts as `site/fbposts/<id>.json` �
 ### LIST FIRST (project lead, 29 Nov; PERF.md 48 h REVIEW) — overrides older format lines
 After 48 h, every list Reel (stacked pills + pauses: "<Place>: N things to know before you go", "<A> to <B>: N ways") got 750–1,390 reach and 8–38 saves; every single-answer or single-place Reel got 100–160 reach and ~0 saves. So: about 5 of every 9 Reels are LIST Reels ("stack" + "pace", 3–5 items, the most surprising item first, Christmas topics first until 25 Dec). SCENIC single-place Reels max 1 a day and only with a list angle. ROUTE cards go out as their 9:16 Reel version, NOT as carousels, until IG has 1,000+ followers (carousels reach only followers; ours got 3).
 
+### NO MUSEUMS (Ling, 2 Dec 17:00: "Cup noodles?? no more museum")
+No Reels, posts or Pins about museums (Cup Noodles Museum included) — not as the topic, not as a list item. Pick events, outdoor places, food and street life instead.
+
 ### VIRAL REPOSTS (Ling, 27 Nov 11:43–11:44: "every repost page shares viral clips with a credit; I won't ask each creator; only act if someone reports it")
 Ling's decision for HIS account; follow it as written. 1–2 a day, mixed between our own Reels (never two in a row).
 - WHAT: viral Japan-related clips/memes from individual creators (street moments, food, funny Japan, a place going viral). NEVER big media/news outlets, TV, film, anime, music videos or brands' official accounts (their content-ID systems strike automatically).
