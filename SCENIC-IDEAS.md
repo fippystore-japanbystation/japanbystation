@@ -31,6 +31,7 @@ Take the first unticked line. Rules: PLAYBOOK 3 "SCENIC REELS" and 2b "FB FORMAT
 - [ ] S25 · Yufuin's morning mist over Lake Kinrin (Oita) — best on cold mornings
 - [ ] S26 · Iya Valley vine bridge (Tokushima) — a swaying bridge over a deep green gorge
 - [ ] S27 · Kegon Falls in winter (Nikko, Tochigi) — partly frozen in the cold months
-- [ ] S28 · Lake Shikotsu (Hokkaido) — clear blue water that doesn't freeze, near New Chitose Airport
+- [x] S28 · lake-shikotsu-winter · reel ✓ (queued 2 Dec ~13:30 MYT, KBYG list: Japan's northernmost ice-free lake + one of the clearest · ice festival sprayed from lake water, blue by day · lit in colours after dark, 30 Jan–23 Feb 2027, lights to 8 pm · ~40 min by car from New Chitose Airport / 55-min bus from Chitose Station; ending = question)
+  Sources (checked 2 Dec 2026): https://www.mlit.go.jp/tagengo-db/en/H30-00055.html (JTA multilingual DB: almost never freezes, northernmost ice-free lake in Japan, one of the deepest, among the clearest) · https://visit-hokkaido.jp/en/event/detail_11029.html (Hokkaido Tourism Organization: Ice Festival 30 Jan–23 Feb 2027, 10:00–20:00, lights 16:30–20:00, sprayed lake water, 'Shikotsuko Blue' by day, ~40 min by car from New Chitose Airport, admission charged) · https://www.japan.travel/en/sports/snow/snow-travel/lake-shikotsu-hyoto-festival (JNTO: 55-min bus from Chitose Station to Shikotsu Onsen).
 - [ ] S29 · Owakudani's steaming valley and black eggs (Hakone) — Fuji behind on clear days
 - [ ] S30 · Kumano Kodo stone path through cedar forest (Wakayama) — a short walk from Daimon-zaka

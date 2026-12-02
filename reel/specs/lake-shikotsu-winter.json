@@ -1,0 +1,241 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "lake-shikotsu-winter",
+ "keyword": "",
+ "noguide": true,
+ "scenic": true,
+ "nature": true,
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Hokkaido",
+  "frozen",
+  "clearest",
+  "blue",
+  "40 minutes"
+ ],
+ "pronounce": [
+  "Shikotsu",
+  "Hokkaido",
+  "Chitose"
+ ],
+ "promise": "Hokkaido's Lake Shikotsu stays ice-free even in winter; 4 things to know: it's Japan's northernmost ice-free lake and one of its clearest, its winter ice festival is built from sprayed lake water that glows blue by day, the ice is lit in colours after dark (30 Jan–23 Feb 2027, lights 16:30–20:00), and it's about 40 minutes by car from New Chitose Airport or 55 minutes by bus from Chitose Station.",
+ "hook_candidates": [
+  {
+   "hook": "Hokkaido: the lake that doesn't freeze",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Hokkaido's ice festival made of lake water",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "40 minutes from Sapporo's airport: blue ice",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Japan's clearest lake, in winter",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Lake Shikotsu: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "CONTRAST / SURPRISING FACT (KNOW BEFORE YOU GO list on a NATURE place; winter-only sight in the body)",
+ "opening_type": "a small scene",
+ "hook": {
+  "tag": "LAKE SHIKOTSU, HOKKAIDO, JAPAN",
+  "lines": [
+   "Hokkaido: the lake",
+   "that doesn't freeze"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido: the lake|that doesn't freeze",
+  "category": "LAKE SHIKOTSU, HOKKAIDO",
+  "color": "coral",
+  "clip": "cv_sk_44.mp4",
+  "t": 1
+ },
+ "facts_source": "Checked 2 Dec 2026: MLIT Japan Tourism Agency multilingual database H30-00055 'Ice-Free All Year Round' (https://www.mlit.go.jp/tagengo-db/en/H30-00055.html): Lake Shikotsu almost never freezes, ice-free even in Hokkaido's winter, officially the northernmost ice-free lake in Japan, one of the deepest and among the clearest lakes in Japan. Hokkaido Tourism Organization, visit-hokkaido.jp/en/event/detail_11029.html: Chitose-Lake Shikotsu Ice Festival 30 Jan-23 Feb 2027, 10:00-20:00, illuminations 16:30-20:00, sculptures made by spraying Lake Shikotsu water onto frames, blue 'Shikotsuko Blue' by day, colourful lights in the evening, about 40 min by car from New Chitose Airport, admission charged (free for elementary age and under). JNTO japan.travel/en/sports/snow/snow-travel/lake-shikotsu-hyoto-festival: 55-min bus from Chitose Station to Shikotsu Onsen; ~40 min drive/taxi from New Chitose Airport.",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_44.jpg"
+    ],
+    [
+     "sk_43.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Snow on the mountains, and the lake still isn't frozen. Here are four things to know about Lake Shikotsu in Hokkaido.",
+     "Snow on the mountains, and the lake still isn't frozen. Here are four things to know about Lake Shikotsu in Hokkaido."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_25.jpg"
+    ],
+    [
+     "sk_42.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it's Japan's northernmost lake that stays free of ice in winter, and one of the clearest lakes in the country.",
+     "One: it's Japan's northernmost lake that stays free of ice in winter, and one of the clearest lakes in the country."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ice-free in winter",
+    "small": "Japan's northernmost ice-free lake"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_28.jpg"
+    ],
+    [
+     "sk_35.jpg"
+    ],
+    [
+     "sk_36.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: in winter, an ice festival grows on the shore. The ice is sprayed on from the lake itself, so by day it glows blue.",
+     "Two: in winter, an ice festival grows on the shore. The ice is sprayed on from the lake itself, so by day it glows blue."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Blue ice festival",
+    "small": "built from sprayed lake water"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk_30.jpg"
+    ],
+    [
+     "sk_38.jpg"
+    ],
+    [
+     "sk_40.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: after dark, the ice is lit up in every colour. It runs from the thirtieth of January to the twenty-third of February, with lights until eight.",
+     "Three: after dark, the ice is lit up in every colour. It runs from the thirtieth of January to the twenty-third of February, with lights until eight."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Lit up at night",
+    "small": "30 Jan–23 Feb 2027, lights to 8 pm"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sk_31.jpg"
+    ],
+    [
+     "sk_39.jpg"
+    ],
+    [
+     "sk_33.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: it's about forty minutes by car from New Chitose Airport, or fifty-five minutes by bus from Chitose Station.",
+     "Four: it's about forty minutes by car from New Chitose Airport, or fifty-five minutes by bus from Chitose Station."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "40 min from the airport",
+    "small": "or a 55-min bus from Chitose Station"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk_34.jpg"
+    ],
+    [
+     "sk_37.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Blue ice by day, or colours at night: which one would you go for?",
+     "Blue ice by day, or colours at night: which one would you go for?"
+    ]
+   ]
+  }
+ ],
+ "caption": "Hokkaido: the lake that doesn't freeze ❄️\nLake Shikotsu, Hokkaido. 4 things to know.\n\n1️⃣ Ice-free in winter\n🏔️ Japan's northernmost lake that stays free of ice.\n💧 And one of the clearest lakes in Japan.\n\n2️⃣ An ice festival on the shore\n🧊 The sculptures are sprayed with lake water.\n💙 By day the ice glows blue.\n\n3️⃣ Lit up after dark\n🌈 Colour lights on the ice until 8 pm.\n📅 30 Jan–23 Feb 2027.\n\n4️⃣ Close to the airport\n🚗 About 40 min by car from New Chitose Airport.\n🚌 Or a 55-min bus from Chitose Station.\n\n💬 Blue ice by day, or colours at night?\n\n👫 Send this to whoever you'd go to Hokkaido with.\nFollow @japanbystation for one Japan place a day 🇯🇵\n\n📷 t-konno, Inlet Masu, Prosperosity / Wikimedia Commons, CC BY-SA 3.0\n\n#lakeshikotsu #shikotsuko #hokkaido #chitose #icefestival #japanwinter #japannature #hokkaidotravel #japantravel #japantrip"
+}

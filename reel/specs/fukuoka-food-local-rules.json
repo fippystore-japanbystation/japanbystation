@@ -1,0 +1,246 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "fukuoka-food-local-rules",
+ "keyword": "GOMASABA",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Fukuoka",
+  "raw",
+  "soft",
+  "last",
+  "firm"
+ ],
+ "pronounce": [
+  "Fukuoka",
+  "goma saba",
+  "Makino",
+  "motsunabe",
+  "champon",
+  "kaedama",
+  "GOMASABA",
+  "Hakata"
+ ],
+ "guide": "fukuoka-food-beyond-tonkotsu-ramen",
+ "promise": "Fukuoka eats its food by its own rules: mackerel raw as goma saba (about ¥1,000 at lunch), udon soft on purpose with a kettle of extra broth, motsunabe hotpot finished with champon noodles, and ramen ordered by noodle firmness with a second serving (kaedama) one step softer.",
+ "hook_candidates": [
+  {
+   "hook": "Fukuoka food: 4 local rules",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Fukuoka: 4 foods besides ramen",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "In Fukuoka, mackerel is eaten raw",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Fukuoka's udon is soft on purpose",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "How to order ramen in Fukuoka",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "KNOW BEFORE YOU GO food list / NUMBER + RULES (most surprising first: mackerel eaten raw)",
+ "opening_type": "the answer itself (a rule list)",
+ "hook": {
+  "tag": "FUKUOKA, JAPAN · FOOD",
+  "lines": [
+   "Fukuoka food:",
+   "4 local rules"
+  ]
+ },
+ "cover": {
+  "title": "Fukuoka food:|4 local rules",
+  "category": "HAKATA + TENJIN, FUKUOKA",
+  "color": "coral",
+  "clip": "cv_fk_15.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fk_21.jpg"
+    ],
+    [
+     "fk_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fukuoka eats its food differently. Here are four food rules locals follow.",
+     "Fukuoka eats its food differently. Here are four food rules locals follow."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fk_15.jpg"
+    ],
+    [
+     "fk_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: goma saba, raw mackerel in sesame and soy. The fish here is fresh enough to eat it raw.",
+     "One: goma saba, raw mackerel in sesame and soy. The fish here is fresh enough to eat it raw."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Raw mackerel",
+    "small": "goma saba, about ¥1,000 at lunch"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fk_06.jpg"
+    ],
+    [
+     "fk_11.jpg"
+    ],
+    [
+     "fk_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the udon is soft on purpose. At Makino Udon, each bowl comes with a small kettle of extra broth, because the noodles keep drinking it up.",
+     "Two: the udon is soft on purpose. At Makino Udon, each bowl comes with a small kettle of extra broth, because the noodles keep drinking it up."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Soft udon",
+    "small": "top it up from the broth kettle"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fk_03.jpg"
+    ],
+    [
+     "fk_07.jpg"
+    ],
+    [
+     "fk_08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: motsunabe, a beef offal hotpot. The best part comes last: when the offal is gone, champon noodles go into the broth.",
+     "Three: motsunabe, a beef offal hotpot. The best part comes last: when the offal is gone, champon noodles go into the broth."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Noodles last",
+    "small": "champon into the hotpot broth"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "fk_22.jpg"
+    ],
+    [
+     "fk_17.jpg"
+    ],
+    [
+     "fk_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: ramen is ordered by how firm you want the noodles. Locals go a little firm, then order a second serving, called kaedama, one step softer.",
+     "Four: ramen is ordered by how firm you want the noodles. Locals go a little firm, then order a second serving, called kaedama, one step softer."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "4",
+    "title": "Order by firmness",
+    "small": "second serving one step softer"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fk_16.jpg"
+    ],
+    [
+     "fk_09.jpg"
+    ],
+    [
+     "fk_24.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment GOMASABA for our free guide to Fukuoka food, including a named shop for every dish and a ramen counter that opens at six in the morning.",
+     "Comment GOMASABA for our free guide to Fukuoka food, including a named shop for every dish and a ramen counter that opens at six in the morning."
+    ]
+   ]
+  }
+ ],
+ "caption": "Fukuoka food: 4 local rules 🍜\nFukuoka eats its food differently.\nSave this for your Fukuoka trip.\n\n1️⃣ Goma saba, raw mackerel\n🐟 Sesame and soy, with rice.\n✅ Go at lunch: about ¥1,000.\n\n2️⃣ Udon, soft on purpose\n🍲 Makino Udon brings a kettle of extra broth.\n✅ Top it up as the noodles drink it.\n\n3️⃣ Motsunabe, noodles last\n🔥 A beef offal hotpot with lots of vegetables.\n🍜 Champon noodles go into the broth at the end.\n\n4️⃣ Ramen, ordered by firmness\n🥢 Locals go a little firm.\n➕ Then a kaedama (second serving),\none step softer.\n\n💬 Comment GOMASABA for our free guide\nto Fukuoka food, including a named shop\nfor every dish and a ramen counter\nthat opens at 6 a.m.\n\n🍽️ Send this to the friend who plans the food stops.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#fukuoka #fukuokafood #hakata #gomasaba #hakataudon #motsunabe #hakataramen #japanesefood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/fukuoka-food-beyond-tonkotsu-ramen"
+}

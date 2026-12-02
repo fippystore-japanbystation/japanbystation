@@ -253,9 +253,10 @@ def render(spec, tj, wd, stills=False):
             if not K: a = 0   # SCENIC Reels: no keyword, no pill
             f1 = F(40); t1 = f"COMMENT {K}"; f2 = F(30, "Medium"); t2 = "  ·  free guide"   # Ling 25 Nov 23:44: endings = comment, never DM / link in bio
             w1 = f1.getlength(t1) + 40; w2 = f2.getlength(t2); w = w1 + w2 + 36; x0 = W/2 - w/2; y = 1690 + (1 - a) * 24
-            rr(d, (x0, y, x0 + w, y + 76), 38, al(CREAM, .93 * a))
-            rr(d, (x0 + 8, y + 8, x0 + 8 + w1, y + 68), 30, al(COL["coral"], a)); d.text((x0 + 28, y + 12), t1, font=f1, fill=al(INK, a))
-            d.text((x0 + 8 + w1 + 14, y + 20), t2, font=f2, fill=al(INK, a))
+            if K:   # 2 Dec: drawing the pill at alpha 0 erased the dark overlay and left a light "ghost" pill on SCENIC Reels
+                rr(d, (x0, y, x0 + w, y + 76), 38, al(CREAM, .93 * a))
+                rr(d, (x0 + 8, y + 8, x0 + 8 + w1, y + 68), 30, al(COL["coral"], a)); d.text((x0 + 28, y + 12), t1, font=f1, fill=al(INK, a))
+                d.text((x0 + 8 + w1 + 14, y + 20), t2, font=f2, fill=al(INK, a))
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
         if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int(70 * (1 - lt / 0.12))))   # quick flash on every new part

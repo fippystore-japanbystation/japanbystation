@@ -74,3 +74,6 @@ naha-okinawa-in-winter: cv_ow_02 Naminoue Beach + shrine from above, Naha, 4 Dec
 food-near-tokyo-station: cv_ts_04 Rokurinsha tsukemen at Tokyo Ramen Street, portrait crop (Wikimedia, Totti, CC BY-SA 4.0)
 namba-v2: cv_nb_20 Dotonbori canal + neon at night, portrait (Wikimedia, Martin Falbisoner, CC BY-SA 4.0)
 tokyo-keyakizaka-lights-repost (REPOST): hook = top crop of @tokyo.journal's clip at 8 s (Keyakizaka lights + Tokyo Tower)
+
+fukuoka-food-local-rules: cv_fk_15 goma saba (raw mackerel, sesame), portrait crop (Wikimedia, ayustety, CC BY-SA 2.0)
+lake-shikotsu-winter: cv_sk_44 Lake Shikotsu, open water + snowy Mt Eniwa, 31 Dec 2015, portrait (Wikimedia/500px, Inlet Masu, CC BY-SA 3.0)
