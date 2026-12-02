@@ -1,6 +1,18 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 3 Dec 2026 (google.com en/US, first SEO run of the day)
+- shin osaka station: to kyoto station / map / to namba / to dotonbori / to osaka station / address / to tokyo / vs osaka station / food / hotel · high · vs-osaka ✓, food ✓ (GSC "food shin osaka station" 8 imp pos 18–19), to-kyoto + to-namba = open TOPICS lines
+- namba station: osaka / to kyoto / to shin osaka / map / to dotonbori / to nara / to kansai airport / luggage storage / to kix / to osaka castle · high · which-namba ✓, dotonbori exit ✓, coin lockers ✓, nara-park-from-umeda-or-namba ✓, to-kyoto = open TOPICS line
+- kyoto station: map / to osaka / hotels / luggage storage / shinkansen / to nara / to tokyo / to arashiyama / shops / photos · med · which-exit ✓, coin lockers ✓, arashiyama ✓, nara-station-jr-or-kintetsu ✓
+- hakata station: … to beppu station … · med · none → NEW TOPICS line (Hakata → Beppu)
+- sapporo station: hotels / to new chitose / map / to otaru / to hakodate / luggage storage / lockers / stamp / restaurants · med · all ✓ except Hakodate (open TOPICS line)
+- nagoya station: map / luggage storage / to ghibli park / hotels / food / restaurants / lockers · med · Ghibli ✓ (new), lockers = open TOPICS line
+- christmas in japan: kfc / traditions / weather / reddit / food / 2026 / for kids / tokyo · high (seasonal) · christmas-in-japan-what-to-eat (food), Tokyo markets ✓; KFC = not covered by rule (no chains)
+- tokyo station: hotel / map / to haneda / to narita / shinkansen / character street / to kyoto / to shinjuku / restaurants / luggage storage · high · tokyo-airport-which-train ✓, coin lockers ✓, food-near-tokyo ✓, Character Street = open TOPICS line
+- BRAND: "japan by station" #1 home (about out of top 8); "japanbystation" #1 home, #2 /guides, #3 /about, #4 IG, #5 FB, #6 /stations; site name still "japanbystation.com", no favicon
+- Bing (data to 30 Nov): 11 imp, 0 clicks (Shin-Osaka vs Osaka questions); 19 URLs submitted 3 Dec
+
 ## Autocomplete refresh 2 Dec 2026 (google.com en/US, first SEO run of the day)
 - nagoya station: map / luggage storage / to ghibli park / hotels / to kyoto station / to tokyo station / food / restaurants / lockers · med · nagoya-station-which-exit (map ✓); lockers/luggage none → NEW TOPICS line; Ghibli Park = CF20 open
 - hakata station: japan / fukuoka / to fukuoka airport / hotels / kyoto / to beppu station / shops / to nagasaki station / luggage storage / to nanzoin temple · med · to-airport none → NEW TOPICS line; lockers ✓, Nagasaki ✓
