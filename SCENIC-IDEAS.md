@@ -17,6 +17,7 @@ Take the first unticked line. Rules: PLAYBOOK 3 "SCENIC REELS" and 2b "FB FORMAT
 - [ ] S15 · Biei's Blue Pond (Hokkaido) — lit up in winter
 - [ ] S16 · Nikko's Shinkyo bridge and shrines (Tochigi)
 - [ ] S17 · Tottori Sand Dunes — Japan's desert by the sea
+- [ ] S18 · Naoshima art island (Kagawa) — the yellow pumpkin and museums
 
 ## NATURE (Ling, 26 Nov: "people love nature now") — take these before the remaining town lines; facts only from the official tourism site, winter-true
 - [x] S19 · jigokudani-snow-monkeys · reel ✓ (queued 30 Nov, KBYG list: bath season Dec–Mar · 30-min unpaved walk, snow boots + crampons · no fences, don't touch/feed/stare · no selfie sticks/drones · check the daily monkey update; ending = question)
