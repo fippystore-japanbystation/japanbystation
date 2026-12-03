@@ -251,7 +251,7 @@ def render(spec, tj, wd, stills=False):
             # Ling 24 Nov: no big box over the footage at the end. One small pill at the bottom, video stays visible.
             a = ease(lt / .3); K = spec["keyword"]
             if not K: a = 0   # SCENIC Reels: no keyword, no pill
-            f1 = F(40); t1 = f"COMMENT {K}"; f2 = F(30, "Medium"); t2 = "  ·  free guide"   # Ling 25 Nov 23:44: endings = comment, never DM / link in bio
+            f1 = F(40); t1 = "COMMENT DM"; f2 = F(30, "Medium"); t2 = "  ·  free guide"   # Ling 3 Dec: every Reel says "Comment DM" (n8n maps the Reel to its guide)
             w1 = f1.getlength(t1) + 40; w2 = f2.getlength(t2); w = w1 + w2 + 36; x0 = W/2 - w/2; y = 1690 + (1 - a) * 24
             if K:   # 2 Dec: drawing the pill at alpha 0 erased the dark overlay and left a light "ghost" pill on SCENIC Reels
                 rr(d, (x0, y, x0 + w, y + 76), 38, al(CREAM, .93 * a))

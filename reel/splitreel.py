@@ -55,7 +55,7 @@ def overlay(spec, i, last):
     c = f"{i + 1}/{len(spec['pairs'])}"; fc = F(30); cw = d.textlength(c, font=fc)
     d.rounded_rectangle((W - 60 - cw - 36, 70, W - 60, 128), 29, fill=(0, 0, 0, 120)); d.text((W - 60 - cw - 18, 77), c, font=fc, fill=WHITE)
     if last and spec.get("keyword"):                                         # ending: small pill, video stays visible
-        f1 = F(40); t1 = f"COMMENT {spec['keyword']}"; f2 = F(30, "Medium"); t2 = "  ·  free guide"
+        f1 = F(40); t1 = "COMMENT DM"; f2 = F(30, "Medium"); t2 = "  ·  free guide"   # Ling 3 Dec
         w1 = d.textlength(t1, font=f1) + 40; w2 = d.textlength(t2, font=f2); ww = w1 + w2 + 36; x0 = W/2 - ww/2; y = H - 120
         d.rounded_rectangle((x0, y, x0 + ww, y + 76), 38, fill=CREAM + (238,))
         d.rounded_rectangle((x0 + 8, y + 8, x0 + 8 + w1, y + 68), 30, fill=CORAL); d.text((x0 + 28, y + 12), t1, font=f1, fill=INK)

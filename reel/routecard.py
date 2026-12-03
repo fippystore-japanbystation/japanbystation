@@ -156,7 +156,7 @@ def end_card(spec):
     cd = os.path.join(HERE, spec.get("clipdir", "air/"))
     im = photo(cd + spec["cover"]["media"], CW, CH).filter(ImageFilter.GaussianBlur(14)).convert("RGBA")
     im.alpha_composite(Image.new("RGBA", (CW, CH), (8, 12, 30, 170))); d = ImageDraw.Draw(im)
-    e = spec.get("ending", {}); lines = e.get("lines", [f"Comment {spec.get('keyword', '')}", "for our free guide"])
+    e = spec.get("ending", {}); lines = e.get("lines", ["Comment DM", "for our free guide"])   # Ling 3 Dec
     y = CH * 0.36
     f1 = F(84); t1 = lines[0]; w1 = d.textlength(t1, font=f1)
     d.rounded_rectangle((CW / 2 - w1 / 2 - 40, y, CW / 2 + w1 / 2 + 40, y + 124), 62, fill=COL["coral"]); d.text((CW / 2 - w1 / 2, y + 10), t1, font=f1, fill=INK)
