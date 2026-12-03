@@ -1,0 +1,266 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shinjuku-tokyo-4-meals-any-hour",
+ "keyword": "SLURP",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "600 yen",
+  "1,000 yen",
+  "eel",
+  "24 hours"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Tokyo",
+  "Kameya",
+  "Omoide",
+  "Yokocho",
+  "Fuunji",
+  "Unatetsu",
+  "Kabukicho",
+  "Nagi",
+  "tsukemen"
+ ],
+ "promise": "In Shinjuku, Tokyo, you can eat well at any hour: Kameya's ¥600 soba with tempura and a raw egg from 6:20 (Omoide Yokocho, eight seats, closed Sundays), Fuunji's ¥1,000 chicken-and-fish tsukemen at lunch (closes early when the soup runs out), grilled eel on rice at Unatetsu in Kabukicho until 23:30, and Nagi's dried-sardine ramen in Golden Gai 24 hours a day.",
+ "hook_candidates": [
+  {
+   "hook": "Shinjuku, Tokyo: 4 meals at any hour",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Tokyo: ramen at 4 a.m. in Shinjuku",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Shinjuku food: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Hungry at midnight in Tokyo?",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Shinjuku, Tokyo: ¥600 soba at 6 a.m.",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "TIME + NUMBER (around the clock)",
+ "opening_type": "the answer itself",
+ "hook": {
+  "tag": "SHINJUKU, TOKYO",
+  "lines": [
+   "Shinjuku, Tokyo:",
+   "4 meals",
+   "at any hour"
+  ]
+ },
+ "cover": {
+  "title": "Shinjuku, Tokyo:|4 meals at|any hour",
+  "category": "SHINJUKU, TOKYO",
+  "color": "coral",
+  "clip": "cv_sj_o03.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sj_o03.jpg"
+    ],
+    [
+     "sj_o04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shinjuku, Tokyo: four meals you can get at any hour.",
+     "Shinjuku, Tokyo: four meals you can get at any hour."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sj_o08.jpg"
+    ],
+    [
+     "sj_o01.jpg"
+    ],
+    [
+     "sj_o02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: breakfast from 6:20.",
+     "One: breakfast from six twenty."
+    ],
+    [
+     "Kameya, an eight-seat counter in Omoide Yokocho, serves soba with tempura and a raw egg for about 600 yen.",
+     "Kameya, an eight-seat counter in Omoide Yokocho, serves soba with tempura and a raw egg for about 600 yen."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "¥600 soba from 6:20",
+    "small": "Kameya · closed Sundays"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sj_f04.jpg"
+    ],
+    [
+     "sj_f01.jpg"
+    ],
+    [
+     "sj_f03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: lunch at Fuunji. You dip thick noodles into a chicken and fish broth, for 1,000 yen.",
+     "Two: lunch at Fuunji. You dip thick noodles into a chicken and fish broth, for 1,000 yen."
+    ],
+    [
+     "It closes early when the soup runs out.",
+     "It closes early when the soup runs out."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "¥1,000 dipping noodles",
+    "small": "Fuunji · until the soup runs out"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sj_u02.jpg"
+    ],
+    [
+     "sj_u04.jpg"
+    ],
+    [
+     "sj_u01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: dinner at Unatetsu in Kabukicho. Grilled eel on rice, served until 11:30 at night.",
+     "Three: dinner at Unatetsu in Kabukicho. Grilled eel on rice, served until half past eleven at night."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Grilled eel to 23:30",
+    "small": "Unatetsu · Kabukicho"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sj_g01.jpg"
+    ],
+    [
+     "sj_n02.jpg"
+    ],
+    [
+     "sj_n01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: after midnight, Nagi in Golden Gai serves dried-sardine ramen 24 hours a day.",
+     "Four: after midnight, Nagi in Golden Gai serves dried sardine ramen 24 hours a day."
+    ],
+    [
+     "It's up a steep staircase.",
+     "It's up a steep staircase."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Ramen 24 hours",
+    "small": "Nagi · Golden Gai, up the stairs"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sj_k01.jpg"
+    ],
+    [
+     "sj_o07.jpg"
+    ],
+    [
+     "sj_k02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment SLURP for our free guide to food near Shinjuku Station,",
+     "Comment SLURP for our free guide to food near Shinjuku Station,"
+    ],
+    [
+     "including thirty places by meal and exit, and udon until 8 in the morning.",
+     "including thirty places by meal and exit, and udon until eight in the morning."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shinjuku, Tokyo: 4 meals at any hour 🍜🌙\nSave this for your Tokyo nights (and mornings).\n\n1️⃣ ¥600 soba from 6:20\n🥢 Kameya, an 8-seat counter in Omoide Yokocho.\n🍳 Soba with tempura and a raw egg.\n📅 Closed on Sundays.\n\n2️⃣ ¥1,000 dipping noodles\n🍜 Fuunji: thick noodles, chicken-and-fish broth.\n⏳ It closes early when the soup runs out.\n\n3️⃣ Grilled eel until 23:30\n🍱 Unatetsu in Kabukicho.\n🔥 Eel on rice, from morning to late.\n\n4️⃣ Ramen 24 hours a day\n🐟 Nagi in Golden Gai, dried-sardine broth.\n🪜 Up a steep staircase.\n\n💬 Comment SLURP for our free guide\nto food near Shinjuku Station, including\n30 places by meal and exit,\nand udon until 8 in the morning.\n\n🌙 Send this to your late-night food buddy.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#shinjuku #tokyo #tokyofood #shinjukufood #omoideyokocho #goldengai #tsukemen #unagi #ramen #japanesefood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/food-near-shinjuku-station"
+}
