@@ -567,6 +567,10 @@
   "url": "https://japanbystation.com/hiroshima-airport-to-city-limousine-bus",
   "title": "Hiroshima Airport to Hiroshima Station: 45–50 Minutes, ¥1,500 by Limousine Bus"
  },
+ "HIRODEN": {
+  "url": "https://japanbystation.com/hiroshima-tram-day-pass-worth-it",
+  "title": "Hiroshima Tram Day Pass: Worth It? Only From the 3rd Ride (¥240 Flat, ¥700 a Day)"
+ },
  "TORII": {
   "url": "https://japanbystation.com/miyajima-at-night-last-ferry-winter",
   "title": "Miyajima at Night in Winter: Last Ferry 22:14 (Not 20:15), Torii Lit to 23:00"
@@ -575,6 +579,10 @@
   "url": "https://japanbystation.com/nagoya-christmas-lights-2026",
   "title": "Nagoya in December 2026: 7 Free or Cheap Christmas Lights, and a Market From 4 December"
  },
+ "TRANSFER": {
+  "url": "https://japanbystation.com/shin-osaka-to-osaka-station-transfer",
+  "title": "Shin-Osaka to Osaka Station: 4 Minutes, ¥180 on the JR Kyoto Line (Often Free on Your Shinkansen Ticket)"
+ },
  "SHURI": {
   "url": "https://japanbystation.com/shuri-castle-2026-seiden-reopened",
   "title": "Shuri Castle 2026: the Main Hall Is Open Again. Book the Interior, ¥1,000"
@@ -582,6 +590,10 @@
  "SEIDEN": {
   "url": "https://japanbystation.com/shuri-castle-2026-seiden-reopened",
   "title": "Shuri Castle 2026: the Main Hall Is Open Again. Book the Interior, ¥1,000"
+ },
+ "UMIKAJI": {
+  "url": "https://japanbystation.com/umikaji-terrace-from-naha-airport",
+  "title": "Umikaji Terrace from Naha Airport: ¥250 Bus, About 15 Minutes, Sunset Before Your Flight"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
