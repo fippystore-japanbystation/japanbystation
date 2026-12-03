@@ -104,8 +104,8 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (via CF04) · Okinawa · FOOD · Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi (and where locals eat them in Naha)
 - [x] F04 · kanazawa-local-food-hanton-curry-oden · HANTON (+OMICHO) · page ✓ (4 Dec run, FOOD format D: Grill Otsuka hanton ¥1,350 closed Wed + Jiyuken; Turban Curry honten 11–20:30 + Alba Naruwa; Miyuki + Kikuichi oden, kani-men early Nov–end Dec (season opens 6 Nov, Ishikawa Pref.); Iki-iki Tei 7:00; out <4.0: Akadama 3.4, Kuroyuri 3.8, Omicho Shokudo 3.9, Champion Omicho 3.9; one more = kani-men is the female crab; 5 CC photos (Turban = this shop)) · FB fb-hanton-1 (fun, no link, designed image)
 - [x] D08 · Nagoya · DEPACHIKA · = CF12 · jr-nagoya-takashimaya-food-hall · TAKASHIMAYA · page ✓ (2 Dec)
-- [ ] F05 · Hokkaido · FOOD · Sapporo everyday eats: jingisukan, zangi, Hokkaido milk soft serve, miso ramen (where locals go)
-- [ ] F06 · Kyoto · FOOD · What Kyoto people eat: obanzai, nishin soba, saba-zushi, yudofu (classic vs local pick)
+- [~] 4 Dec 2026 run F05 · Hokkaido · FOOD · Sapporo everyday eats: jingisukan, zangi, Hokkaido milk soft serve, miso ramen (where locals go)
+- [~] 4 Dec 2026 run F06 · Kyoto · FOOD · What Kyoto people eat: obanzai, nishin soba, saba-zushi, yudofu (classic vs local pick)
 - [x] F07 · hiroshima-food-beyond-okonomiyaki · ANAGO · page ✓ (via CF03) · Hiroshima · FOOD · Hiroshima beyond okonomiyaki: Hiroshima tsukemen with chilli, anago-meshi, age-momiji, oysters
 - [x] F08 · Nara · FOOD · Nara's own food: kakinoha-zushi, Miwa somen, chagayu, Yoshino kuzu · nara-local-food-chagayu-kakinoha · KAKINOHA · page ✓ (via CF01)
 - [ ] SEO · Hokkaido · Sapporo Station to Hakodate Station: Limited Express Hokuto time, fare, reserved seat, which side to sit, day trip or overnight (search phrase "sapporo station to hakodate station", Google autocomplete gl=us 30 Nov; no page)
@@ -289,7 +289,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [ ] WK2 · Osaka · WALK · osaka-food-walks — the page behind the Osaka food-walk route cards
 - [ ] WK3 · Kyoto · WALK · kyoto-station-and-around — the page behind the Kyoto route cards
 - [x] W01 · osaka-to-kyoto-which-train · KEIHAN (+KAWARAMACHI) · page ✓ (4 Dec run: Hankyu Umeda→Kawaramachi 43 min ¥410, JR Osaka→Kyoto 29 min ¥580, Keihan Yodoyabashi→Gion-Shijo 50 min ¥490, Shinkansen ¥1,450 (ekitan Tue 8 Dec samples); PRiVACE ¥500 car 4, Premium Car ¥500 car 6 (Oct 2025 fare table; limited express skips Fushimi-Inari/Kiyomizu-Gojo → change at Tambabashi); which train per hotel; one more = Kawaramachi↔Gion-Shijo 10-min walk, go one line back the other; 4 CC photos) — FB: none new
-- [ ] W02 · Osaka · USJ · Universal Studios Japan from Namba / Umeda: getting there, what time to arrive, Express Pass or not, Super Nintendo World entry — official USJ facts only — search "how to get to universal studios japan"
+- [~] 4 Dec 2026 run W02 · Osaka · USJ · Universal Studios Japan from Namba / Umeda: getting there, what time to arrive, Express Pass or not, Super Nintendo World entry — official USJ facts only — search "how to get to universal studios japan"
 - [ ] W03 · Tokyo · ROUTE · Tokyo to Kyoto / Osaka by shinkansen: which train, reserved or not, the Fuji side, the big-luggage seat rule — search "tokyo to kyoto shinkansen"
 - [ ] W04 · Osaka · SIGHT · Osaka Castle: go inside or just the park? Nearest station by where you come from, best time of day — search "osaka castle worth it"
 - [ ] W05 · Osaka · PASS · Osaka Amazing Pass: does it pay off? A one-day plan that beats the price, and when it doesn't — search "osaka amazing pass worth it"
