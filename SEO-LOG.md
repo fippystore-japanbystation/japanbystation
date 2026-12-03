@@ -15,6 +15,13 @@ AUDIT CURSOR: 2026-12-03 run 3 (09:29 MYT) → makishi-public-market-mochiage-ho
 
 
 
+## 2026-12-03 13:20 MYT (main session) — CTR CHECK of the 26 Nov "Exit Map" titles + exit cards (scheduled check)
+- GSC 7 days: site 3.22K impressions, 26 clicks, CTR 0.8%, avg pos 13 (7 d to 29 Nov: 2.81K / 19 / 0.7% / 12.4). Clicks led by isetan-shinjuku-food-hall (5, CTR 8.9%), tokyo-night-walks (3), shin-osaka, food-near-shinjuku, minoh-falls-autumn (2 each).
+- shin-osaka-vs-osaka-station: 585 imp / 2 clicks / 0.3% / pos 9.4 (26 Nov baseline 49 imp/24 h, 0 clicks, pos 8.0) → first clicks, KEEP title + exit card.
+- namba-station-which-namba: 256 / 0 / pos 12.0 (baseline 55/24 h, 0, 11.9) → no change in clicks; queries are broad navigational ("namba station"). Title protected to 10 Dec → KEEP, page needs position, not title.
+- osaka-station-vs-umeda: 174 / 0 / pos 9.9 (baseline 39/24 h, 0, 11.7). Top queries: "umeda station" 30 (13.1), "osaka umeda station" 24 (9.3), "is umeda station same as osaka station" 7 (10.1). Desc led with "Yes, one walkable hub…", which answers only the 'same?' queries → seo_desc now leads with "Umeda Station map: 6 station names in one walkable hub (JR Osaka, Hankyu, Hanshin, 3 Metro lines)…" (150 chars). Title kept (protected to 10 Dec). Judge 10 Dec together with the title.
+- CTR LOOP confirmed in every audit run today (runs 1–3).
+
 ## 2026-12-03 (scheduled SEO AUDIT run 3, 09:29 MYT; normal mode ~6 pages, no message to Ling)
 - GSC 24 h: 414 imp, 3 clicks, CTR 0.7%, pos 13.6 (run 2: 409 / 3 / 0.7% / 13.2). Clicks: shin-osaka-station-food-and-lockers 1 (28, 16.0), gora-to-lake-ashi 1 (18, 6.5), itami-sky-park 1 (1, 2.0). No clicks: christmas-in-japan-what-to-eat 50 (9.1; up from 29 → 15, seasonal riser), food-near-sapporo 21 (7.6), nagoya-station-which-exit 20 (13.6, down from 6.4), tokyo-station-coin-lockers 19 (22.8), isetan-shinjuku 17 (10.2), hakata-exit 15 (5.8), lake-kawaguchi-cycling 15 (9.0), tokyo-ic-card 14 (22.8), hakata-to-nagasaki 13 (9.8), namba-exit-dotonbori 11 (6.4), food-near-shinjuku 10 (19.5). Queries: "jr inn" "hakodate" 11 (6.4), "station" "chitose" 4 (4.8), food shin(-)osaka station 4+4 (18–19), nara station 4 (51.8), nagoya station taikodori exit 3 (7.0), kiyosumi garden entrance fee 3 (9.0), gora to lake ashi 2 (4.0), traditional christmas food in japan 2 (10.5), japanese food christmas 2 (12.0), lockers at tokyo station 2 (11.0); Christmas-food singles 6–9.
 - GSC 7 d unchanged (3.22K / 26 / 0.8% / 13.0; lag). Best 7 d query: minoh falls autumn 2 clicks / 9 (3.6).
