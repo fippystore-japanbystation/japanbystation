@@ -1,0 +1,281 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "hakone-ropeway-winter-know-before",
+ "keyword": "ROPEWAY",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "shuts",
+  "4:15",
+  "wind",
+  "910 yen",
+  "refunded"
+ ],
+ "pronounce": [
+  "Hakone",
+  "Owakudani",
+  "Sounzan",
+  "Gora",
+  "Togendai",
+  "Ashi",
+  "Tokyo"
+ ],
+ "promise": "Before you plan Hakone's ropeway this winter, know five things from our Gora-to-Lake-Ashi guide: the Sounzan–Owakudani section shuts 7–24 Dec 2026 (replacement buses for ticket holders), it runs only until 16:15 in December and January, wind can stop it any day (check Hakone Navi before leaving Tokyo), the Gora-to-Lake-Ashi bus takes 20–30 min for ¥910 and the Freepass covers it, and an unridden ropeway on your Freepass is refunded (¥1,640 on a 2-day digital pass).",
+ "hook_candidates": [
+  {
+   "hook": "Hakone ropeway, near Tokyo: 5 winter things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Hakone ropeway: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Japan's Hakone ropeway shuts in December",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most visitors miss Hakone's bus shortcut",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Near Tokyo: Hakone without the ropeway",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "NUMBER + TIMELY (winter closure first)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "HAKONE, NEAR TOKYO",
+  "lines": [
+   "Hakone ropeway,",
+   "near Tokyo:",
+   "5 winter things to know"
+  ]
+ },
+ "cover": {
+  "title": "Hakone ropeway,|near Tokyo:|5 winter things to know",
+  "category": "OWAKUDANI, HAKONE",
+  "color": "coral",
+  "clip": "cv_hk_r09.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hk_r09.jpg"
+    ],
+    [
+     "hk_o01.jpg"
+    ],
+    [
+     "hk_r01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hakone's ropeway, near Tokyo: five things to know before you ride it this winter.",
+     "Hakone's ropeway, near Tokyo: five things to know before you ride it this winter."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hk_s01.jpg"
+    ],
+    [
+     "hk_r07.jpg"
+    ],
+    [
+     "hk_r03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Sounzan to Owakudani section shuts from the seventh to the twenty-fourth of December. Ticket holders get replacement buses.",
+     "One: the Sounzan to Owakudani section shuts from the seventh to the twenty-fourth of December. Ticket holders get replacement buses."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Part of it shuts",
+    "small": "Sounzan–Owakudani · 7–24 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hk_t01.jpg"
+    ],
+    [
+     "hk_r10.jpg"
+    ],
+    [
+     "hk_r12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: in December and January, the ropeway runs only until four fifteen in the afternoon, so start early.",
+     "Two: in December and January, the ropeway runs only until four fifteen in the afternoon, so start early."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Runs to 4:15 pm",
+    "small": "in December and January"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hk_o02.jpg"
+    ],
+    [
+     "hk_r02.jpg"
+    ],
+    [
+     "hk_o04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: wind can stop the ropeway and the lake boats on any day. Check Hakone Navi before you leave Tokyo.",
+     "Three: wind can stop the ropeway and the lake boats on any day. Check Hakone Navi before you leave Tokyo."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Wind can stop it",
+    "small": "check Hakone Navi first"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "hk_b01.jpg"
+    ],
+    [
+     "hk_h01.jpg"
+    ],
+    [
+     "hk_b02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the bus most visitors never take. Gora to Lake Ashi in twenty to thirty minutes, for 910 yen, and the Freepass covers it.",
+     "Four: the bus most visitors never take. Gora to Lake Ashi in twenty to thirty minutes, for 910 yen, and the Freepass covers it."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "The bus shortcut",
+    "small": "Gora to Lake Ashi · ¥910"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "hk_g01.jpg"
+    ],
+    [
+     "hk_l01.jpg"
+    ],
+    [
+     "hk_r11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: if the ropeway stops and you never rode it, the unused part of your Freepass is refunded. That's 1,640 yen on a two-day digital pass.",
+     "Five: if the ropeway stops and you never rode it, the unused part of your Freepass is refunded. That's 1,640 yen on a two-day digital pass."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "5",
+    "title": "Money back",
+    "small": "unused Freepass part refunded"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hk_h02.jpg"
+    ],
+    [
+     "hk_l02.jpg"
+    ],
+    [
+     "hk_r04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ROPEWAY for our free guide to Gora and Lake Ashi,",
+     "Comment ROPEWAY for our free guide to Gora and Lake Ashi,"
+    ],
+    [
+     "including a lakeside bakery for lunch and our half-day route.",
+     "including a lakeside bakery for lunch and our half-day route."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hakone ropeway, near Tokyo: 5 winter things to know 🚡\nSave this before your Hakone day trip.\n\n1️⃣ Part of it shuts\n🚧 Sounzan–Owakudani: 7–24 Dec 2026.\n🚌 Ticket holders get replacement buses.\n\n2️⃣ It closes earlier in winter\n🕓 It runs only until 4:15 pm in Dec and Jan.\n\n3️⃣ Wind can stop it\n🌬️ The ropeway and the lake boats, any day.\n📱 Check Hakone Navi before you leave Tokyo.\n\n4️⃣ The bus shortcut\n🚌 Gora to Lake Ashi in 20–30 min, ¥910.\n🎫 The Freepass covers it.\n\n5️⃣ Money back\n💴 Never rode it? The unused part is refunded.\n🧾 ¥1,640 on a 2-day digital Freepass.\n\n💬 Comment ROPEWAY for our free guide\nto Gora and Lake Ashi, including a lakeside\nbakery for lunch and our half-day route.\n\n👫 Send this to whoever's planning your Hakone day.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#hakone #hakoneropeway #owakudani #lakeashi #hakonefreepass #japanwinter #tokyodaytrip #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/gora-to-lake-ashi-bus-or-ropeway"
+}

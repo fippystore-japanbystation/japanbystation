@@ -267,7 +267,20 @@
   "Rojiura",
   "Matsuo",
   "Osu",
-  "Zangi"
+  "Zangi",
+  "Owakudani",
+  "Sounzan",
+  "Togendai",
+  "Ashi",
+  "Honke",
+  "Daiichi",
+  "Asahi",
+  "Shinpuku",
+  "Saikan",
+  "yakimeshi",
+  "Koji",
+  "Sizuya",
+  "Moto-Hakone"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",
@@ -280,6 +293,7 @@
   "Taisha": "ˈtaɪʃɑː",
   "On-matsuri": "ˈoːn mɑːˈtsuɾi",
   "NAGOYAXMAS": "nɑːɡˈoʊjɑː ˈɛksmɑːs",
-  "ZANGI": "ˈzɑːŋɡi"
+  "ZANGI": "ˈzɑːŋɡi",
+  "Sizuya": "ʃizɯja"
  }
 }

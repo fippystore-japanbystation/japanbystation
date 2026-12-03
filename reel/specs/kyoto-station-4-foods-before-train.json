@@ -1,0 +1,253 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "kyoto-station-4-foods-before-train",
+ "keyword": "TOFU",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "6 a.m.",
+  "1938",
+  "ten",
+  "300 yen"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Honke",
+  "Daiichi",
+  "Asahi",
+  "Shinpuku",
+  "Saikan",
+  "yakimeshi",
+  "Koji",
+  "Sizuya"
+ ],
+ "promise": "Before your train at Kyoto Station, eat one of four things from our food-near-Kyoto-Station guide: ramen from 6:00 at Honke Daiichi Asahi (since 1947, closed Thursdays), Shinpuku Saikan next door (a 1938 street stall; ramen with dark yakimeshi fried rice, cash only), Kyoto Ramen Koji on the 10th floor (ten ramen shops, all take cards), or Sizuya's ¥300 Carnet roll by the Shinkansen Hachijo gate.",
+ "hook_candidates": [
+  {
+   "hook": "Kyoto Station: 4 foods before your train",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Kyoto Station food: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Kyoto Station: ramen at 6 a.m.?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Skip the konbini at Kyoto Station",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Kyoto: the ¥300 roll by the bullet train",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "SITUATION (before the train) + NUMBER",
+ "opening_type": "the answer itself",
+ "hook": {
+  "tag": "KYOTO STATION, KYOTO",
+  "lines": [
+   "Kyoto Station:",
+   "4 foods",
+   "before your train"
+  ]
+ },
+ "cover": {
+  "title": "Kyoto Station:|4 foods|before your train",
+  "category": "KYOTO STATION, KYOTO",
+  "color": "coral",
+  "clip": "cv_ky_a01.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ky_a01.jpg"
+    ],
+    [
+     "ky_t03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto Station: four foods worth eating before your train.",
+     "Kyoto Station: four foods worth eating before your train."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ky_a01b.jpg"
+    ],
+    [
+     "ky_t02.jpg"
+    ],
+    [
+     "ky_t01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: ramen for breakfast. Honke Daiichi Asahi has served it since 1947 and opens at 6 a.m. It's closed on Thursdays.",
+     "One: ramen for breakfast. Honke Daiichi Asahi has served it since 1947 and opens at 6 a.m. It's closed on Thursdays."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ramen at 6 a.m.",
+    "small": "Honke Daiichi Asahi · since 1947"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ky_s06.jpg"
+    ],
+    [
+     "ky_s02.jpg"
+    ],
+    [
+     "ky_s06b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: right next door, Shinpuku Saikan started as a street stall in 1938. Order the ramen with its dark yakimeshi fried rice, and bring cash.",
+     "Two: right next door, Shinpuku Saikan started as a street stall in 1938. Order the ramen with its dark yakimeshi fried rice, and bring cash."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Ramen + dark fried rice",
+    "small": "Shinpuku Saikan · cash only"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ky_k01.jpg"
+    ],
+    [
+     "ky_a02.jpg"
+    ],
+    [
+     "ky_k01b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Kyoto Ramen Koji, on the station building's tenth floor. Ten ramen shops in one place, and all of them take cards.",
+     "Three: Kyoto Ramen Koji, on the station building's tenth floor. Ten ramen shops in one place, and all of them take cards."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "10 ramen shops, 1 floor",
+    "small": "Kyoto Ramen Koji · cards OK"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ky_c01.jpg"
+    ],
+    [
+     "ky_g01.jpg"
+    ],
+    [
+     "ky_c01b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Kyoto's own bakery, Sizuya, right by the Shinkansen gate. Its Carnet, a ham and onion roll, is 300 yen.",
+     "Four: Kyoto's own bakery, Sizuya, right by the Shinkansen gate. Its Carnet, a ham and onion roll, is 300 yen."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "The ¥300 Carnet roll",
+    "small": "Sizuya · by the Shinkansen gate"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ky_g02.jpg"
+    ],
+    [
+     "ky_t02b.jpg"
+    ],
+    [
+     "ky_g01b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment TOFU for our free guide to food near Kyoto Station,",
+     "Comment TOFU for our free guide to food near Kyoto Station,"
+    ],
+    [
+     "including thirty places by meal and exit, from 6 a.m. ramen to a tofu dinner.",
+     "including thirty places by meal and exit, from 6 a.m. ramen to a tofu dinner."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto Station: 4 foods before your train 🍜\nSave this for your Kyoto day.\n\n1️⃣ Ramen at 6 a.m.\n🍜 Honke Daiichi Asahi, serving ramen since 1947.\n📅 Closed on Thursdays.\n\n2️⃣ Ramen + dark fried rice\n🏮 Shinpuku Saikan, next door: a 1938 street stall.\n💴 Order the yakimeshi too, and bring cash.\n\n3️⃣ 10 ramen shops, 1 floor\n🏢 Kyoto Ramen Koji, station building 10F.\n💳 All ten shops take cards.\n\n4️⃣ The ¥300 Carnet roll\n🥐 Sizuya, Kyoto's own bakery.\n🚄 Right by the Shinkansen Hachijo gate.\n\n💬 Comment TOFU for our free guide\nto food near Kyoto Station, including 30 places\nby meal and exit, from 6 a.m. ramen to a tofu dinner.\n\n👫 Tag whoever you're catching the train with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#kyoto #kyotostation #kyotofood #kyotoramen #ramen #japanfood #shinkansen #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/food-near-kyoto-station"
+}

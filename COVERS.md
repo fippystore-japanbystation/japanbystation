@@ -84,3 +84,5 @@ japan-doctor-yellow-retiring-news (NEWS): cv_dy_01 Doctor Yellow T5 at Shin-Yoko
 shuri-castle-open-again-know-before: cv_sh_02 Hoshinmon gate on reopening day 23 Nov 2026, visitors walking in, Seiden seen through the gate (Wikimedia, 岩崎智宏, CC BY 4.0)
 nagoya-christmas-lights-know-before: cv_nx_o2 MIRAI TOWER + lit sphere, SAKAE Christmas Memories 2026, portrait (Wikimedia, Kyu3a, CC BY-SA 4.0)
 sapporo-station-food-no-snow: cv_sf_u1 Murakami sea urchin bowl, portrait crop (Wikimedia, Totti, CC BY-SA 4.0)
+hakone-ropeway-winter-know-before: cv_hk_r09 Hakone Ropeway gondola over Owakudani's steam, Oct 2017 (Wikimedia, TLV and more, CC BY 2.0)
+kyoto-station-4-foods-before-train: cv_ky_a01 Honke Daiichi Asahi tokusei ramen, Takabashi main shop (Wikimedia, Kansai explorer, CC BY-SA 3.0)
