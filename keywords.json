@@ -571,6 +571,22 @@
   "url": "https://japanbystation.com/hiroshima-tram-day-pass-worth-it",
   "title": "Hiroshima Tram Day Pass: Worth It? Only From the 3rd Ride (¥240 Flat, ¥700 a Day)"
  },
+ "UJI": {
+  "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
+  "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)"
+ },
+ "FUSHIMI": {
+  "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
+  "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)"
+ },
+ "OHARA": {
+  "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
+  "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)"
+ },
+ "KURAMA": {
+  "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
+  "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)"
+ },
  "TORII": {
   "url": "https://japanbystation.com/miyajima-at-night-last-ferry-winter",
   "title": "Miyajima at Night in Winter: Last Ferry 22:14 (Not 20:15), Torii Lit to 23:00"
@@ -578,6 +594,18 @@
  "NAGOYAXMAS": {
   "url": "https://japanbystation.com/nagoya-christmas-lights-2026",
   "title": "Nagoya in December 2026: 7 Free or Cheap Christmas Lights, and a Market From 4 December"
+ },
+ "ASAHIKAWA": {
+  "url": "https://japanbystation.com/sapporo-extra-day-otaru-jozankei-asahikawa",
+  "title": "One Extra Day from Sapporo: Otaru for ¥1,600, Jozankei Onsen or Asahikawa's Penguins?"
+ },
+ "JOZANKEI": {
+  "url": "https://japanbystation.com/sapporo-extra-day-otaru-jozankei-asahikawa",
+  "title": "One Extra Day from Sapporo: Otaru for ¥1,600, Jozankei Onsen or Asahikawa's Penguins?"
+ },
+ "RAPID": {
+  "url": "https://japanbystation.com/shin-osaka-to-kyoto-station",
+  "title": "Shin-Osaka to Kyoto Station: 24 Minutes for ¥580, or 13 Minutes for ¥1,450"
  },
  "TRANSFER": {
   "url": "https://japanbystation.com/shin-osaka-to-osaka-station-transfer",
