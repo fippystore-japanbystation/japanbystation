@@ -132,3 +132,8 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - SEASON note: nara-in-winter-2026-2027 (live 2 Dec) was a SEASON guide with no Reel yet — check the NOREEL list (guides without a spec) before calling SEASON blocked. X03/X04/X05 still not live.
 - FB fun news: fb-news-2026-12-03 (Lawson ¥2,160 lucky bag, SoraNews24), order 13.5 = next after fb-news-2026-12-02 (assumed posted 2 Dec 21:40).
 - No repost (1 already for 3 Dec: tokyo-keyakizaka-lights-repost; PERF signal: reposts weak).
+
+## 3 Dec ~09:00 MYT run
+- Buffer: newest live IG post = namba-v2 → archived food-near-tokyo-station + namba-v2 (main 7490163); 8 unposted → made 2. Fun news for 3 Dec already queued (04:00 run).
+- Queued: nagoya-christmas-lights-know-before (SEASON list from the new nagoya-christmas-lights-2026 page: cover "Nagoya: 5 Christmas|lights, 4 free", stack = market 4–25 Dec free entry · Gate Tower tree show every 20 min from 17:00 · Sky Garden 100,000+ lights · MIRAI TOWER deck ¥1,800 (only paid) · Sakae street lights to midnight; Comment NAGOYAXMAS) + sapporo-station-food-no-snow (winter food list from food-near-sapporo-station: cover "Sapporo: 5 foods|without going outside", stack = soup curry Rojiura Curry SAMURAI (APIA) · miso ramen Ichiryuan (14 seats, book online) · jingisukan at Matsuo · sea urchin bowl Hakodate Uni Murakami · Nemuro Hanamaru conveyor sushi (take a ticket); Comment ZANGI). All photos real (Commons), credits on both pages.
+- Skipped: miyajima-at-night-last-ferry-winter (TORII) — Miyajima already in 4–5 FB/Reel items this week (PLACE COOLDOWN); make it after the cooldown. Ikeda Park "lit to 2:00" point dropped from the Nagoya Reel: no licensed night photo of it.
