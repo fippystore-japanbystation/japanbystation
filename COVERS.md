@@ -89,3 +89,5 @@ kyoto-station-4-foods-before-train: cv_ky_a01 Honke Daiichi Asahi tokusei ramen,
 sapporo-3-snowy-day-trips: cv_sx_17 king penguins + chick on the first penguin walk of 28 Dec 2019, Asahiyama Zoo (Wikimedia, なよろ, CC BY-SA 4.0)
 shin-osaka-to-kyoto-580-or-1450: cv_sk_08 N700 Shinkansen leaving Shin-Osaka, Jan 2020 (Wikimedia, brian25_tw, CC BY-SA 2.0)
 shinjuku-tokyo-4-meals-any-hour: cv_sj_o03 diners at an Omoide Yokocho counter at night, Shinjuku (Wikimedia, Dick Thomas Johnson, CC BY 2.0)
+osaka-umeda-4-meals-under-1000: cv_um_20 Shin-Umeda Shokudogai gate with diners walking in, Umeda (Wikimedia, Mr.ちゅらさん, CC BY-SA 3.0)
+japan-word-of-2026-ai-news (NEWS): cv_wd_01 Pepper robot in a PALO store, Kyobashi, Osaka (Wikimedia, Tokumeigakarinoaoshima, CC BY-SA 4.0)

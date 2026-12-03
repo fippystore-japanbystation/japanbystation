@@ -1,0 +1,267 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-umeda-4-meals-under-1000",
+ "keyword": "EKIMAE",
+ "guide": "food-near-osaka-umeda-station",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "200 yen",
+  "1,000 yen",
+  "ikayaki",
+  "cash"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Umeda",
+  "Hanshin",
+  "ikayaki",
+  "Kamatake",
+  "udon",
+  "Tachimachi",
+  "Hankyu",
+  "Kamitora"
+ ],
+ "promise": "Near Osaka Station in Umeda, four meals cost under ¥1,000: Hanshin's ikayaki (squid pressed into a thin pancake) under ¥200, eaten standing; Kamatake's cold chikutama-ten udon (fish-cake and soft-egg tempura), lunch only, until the noodles run out; Tachimachi Curry from 7:00 inside the Hankyu gates (you need a ticket); Kamitora's pork-bone ramen until 23:00. Several of the cheapest take cash only.",
+ "hook_candidates": [
+  {
+   "hook": "Osaka Umeda: 4 meals under ¥1,000",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Osaka's famous snack costs under ¥200",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Umeda food: 4 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Eating cheap in Osaka?",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Osaka Station: lunch for ¥1,000 or less",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "MONEY + NUMBER (4 meals under ¥1,000)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "UMEDA, OSAKA",
+  "lines": [
+   "Osaka Umeda:",
+   "4 meals",
+   "under ¥1,000"
+  ]
+ },
+ "cover": {
+  "title": "Osaka Umeda:|4 meals|under ¥1,000",
+  "category": "UMEDA, OSAKA",
+  "color": "coral",
+  "clip": "cv_um_20.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "um_20.jpg"
+    ],
+    [
+     "um_01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka Umeda: four meals for under 1,000 yen.",
+     "Osaka Umeda: 4 meals for under ¥1,000."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "um_01b.jpg"
+    ],
+    [
+     "um_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Hanshin's ikayaki, squid pressed into a thin pancake.",
+     "One: Hanshin's ikayaki, squid pressed into a thin pancake."
+    ],
+    [
+     "Under 200 yen, and you eat it standing.",
+     "Under ¥200, and you eat it standing."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Squid pancake under ¥200",
+    "small": "Hanshin ikayaki · eaten standing"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "um_03.jpg"
+    ],
+    [
+     "um_06.jpg"
+    ],
+    [
+     "um_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: cold udon at Kamatake, topped with fish-cake and soft-egg tempura.",
+     "Two: cold udon at Kamatake, topped with fish-cake and soft-egg tempura."
+    ],
+    [
+     "Lunch only, until the noodles run out.",
+     "Lunch only, until the noodles run out."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Cold tempura udon",
+    "small": "Kamatake · lunch, until sold out"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "um_09.jpg"
+    ],
+    [
+     "um_08.jpg"
+    ],
+    [
+     "um_16.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Tachimachi Curry, from 7 in the morning.",
+     "Three: Tachimachi Curry, from 7:00."
+    ],
+    [
+     "It's inside the Hankyu gates, so you need a ticket.",
+     "It's inside the Hankyu gates, so you need a ticket."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Curry from 7:00",
+    "small": "inside the Hankyu gates · ticket needed"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "um_11.jpg"
+    ],
+    [
+     "um_19.jpg"
+    ],
+    [
+     "um_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: rich pork-bone ramen at Kamitora, until 11 at night.",
+     "Four: rich pork-bone ramen at Kamitora, until 23:00."
+    ],
+    [
+     "And bring cash: several of the cheapest take cash only.",
+     "And bring cash: several of the cheapest take cash only."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Pork-bone ramen to 23:00",
+    "small": "Kamitora · bring cash for the cheapest"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "um_07.jpg"
+    ],
+    [
+     "um_14.jpg"
+    ],
+    [
+     "um_18.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to food near Osaka Station,",
+     "Comment DM for our free guide to food near Osaka Station,"
+    ],
+    [
+     "including thirty places by meal, and thirteen open after 10 at night.",
+     "including 30 places by meal, and 13 open after 22:00."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka Umeda: 4 meals under ¥1,000 🍜🦑\nSave this for your Osaka Station day.\n\n1️⃣ Squid pancake under ¥200\n🦑 Hanshin's ikayaki: squid pressed into a thin pancake.\n🧍 You eat it standing, in the B1 Snack Park.\n\n2️⃣ Cold tempura udon\n🍜 Kamatake: cold udon, fish-cake and soft-egg tempura.\n⏳ Lunch only, until the noodles run out.\n\n3️⃣ Curry from 7:00\n🍛 Tachimachi Curry, inside the Hankyu gates.\n🎫 You need a ticket or a platform ticket.\n\n4️⃣ Pork-bone ramen until 23:00\n🍥 Kamitora, in the Osaka Ekimae Buildings.\n💴 Bring cash: several of the cheapest are cash only.\n\n💬 Comment DM for our free guide\nto food near Osaka Station, including\n30 places by meal,\nand 13 open after 22:00.\n\n🍱 Send this to whoever you're eating Osaka with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#osaka #umeda #osakafood #osakastation #ikayaki #udon #japanesecurry #ramen #cheapeats #japanesefood #japantravel #japantrip\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/food-near-osaka-umeda-station"
+}

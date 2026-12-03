@@ -342,3 +342,5 @@ Next experiments
 | fb-news-2026-12-02 (FB text) | JR East NewDays soft serve ¥220, only at Nishi-Chiba so far | SoraNews24 | 2 Dec ~21:15 MYT (order 13) | | | | | |
 | japan-doctor-yellow-retiring-news | Doctor Yellow (lucky yellow inspection Shinkansen) retiring: JR West's last set Jan 2027; Seiko 5,000-piece farewell watch | SoraNews24 + Jiji (nippon.com) | 3 Dec ~04:40 MYT | expected ≈ 3 Dec 23:25 MYT | | | | |
 | fb-news-2026-12-03 (FB text) | Lawson ¥2,160 overstuffed lucky bag, 16 items, 2 kg+ | SoraNews24 | 3 Dec ~04:40 MYT (order 13.5, posts next) | | | | | |
+| japan-word-of-2026-ai-news | Sanseido's new word of 2026 "gyurareru" (= replaced by AI, from "singularity"); No. 2 doparu, No. 9 obondama | SoraNews24 + nippon.com | 4 Dec ~04:30 MYT | expected ≈ 4 Dec 21:35 MYT | | | | |
+| fb-news-2026-12-04 (FB text) | Tokyo DisneySea to open an all-capsule-toy shop (Lost River Delta, fall 2027) | SoraNews24 (Tokyo Disney Resort) | 4 Dec ~04:30 MYT (order 13.6, posts next) | | | | | |

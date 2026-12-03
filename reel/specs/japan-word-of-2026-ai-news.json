@@ -1,0 +1,254 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japan-word-of-2026-ai-news",
+ "format": "news",
+ "noguide": true,
+ "keyword": "",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "AI",
+  "gyurareru",
+  "doparu",
+  "obondama"
+ ],
+ "pronounce": [
+  "gyurareru",
+  "Sanseido",
+  "doparu",
+  "obondama",
+  "Obon"
+ ],
+ "sources": [
+  "https://soranews24.com/2026/12/03/japanese-dictionary-publisher-chooses-gyurareru-as-word-of-the-year/",
+  "https://www.nippon.com/ja/japan-topics/c03843/ (related-article headline 2026.12.02: 「ギュられる」 三省堂の辞書編集者が選ぶ2026年の新語)"
+ ],
+ "promise": "Sanseido, a Japanese dictionary publisher, chose gyurareru as its new word of 2026 (announced 1 Dec): it means an AI took your job, 'gyu' from English 'singularity' + passive '-rareru'; words are sent in at bookstores and the top 10 go into the dictionary; No. 2 doparu = to get a dopamine hit; No. 9 obondama = cash gifts for kids at Obon, a summer version of New Year money.",
+ "hook_candidates": [
+  {
+   "hook": "Japan's word of 2026 means 'an AI took your job'",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Japan just added 'gyurareru' to the dictionary",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Only in Japan: a word for being replaced by AI",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Japan's new words of 2026",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Japan's top word of 2026 comes from English",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "NEWS / SURPRISING FACT (Japan's word of 2026 means …)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "JAPAN, 2026",
+  "lines": [
+   "Japan's word of 2026",
+   "means:",
+   "an AI took your job"
+  ]
+ },
+ "cover": {
+  "title": "Japan's word of 2026:|an AI took|your job",
+  "category": "WORD OF THE YEAR, JAPAN",
+  "color": "sky",
+  "clip": "cv_wd_01.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "wd_01.jpg"
+    ],
+    [
+     "wd_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan's new word of twenty twenty-six means: an A.I. took your job.",
+     "Japan's new word of 2026 means: an AI took your job."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "wd_02.jpg"
+    ],
+    [
+     "wd_05.jpg"
+    ],
+    [
+     "wd_02b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the word is gyurareru, picked by the dictionary publisher Sanseido.",
+     "One: the word is gyurareru, picked by the dictionary publisher Sanseido."
+    ],
+    [
+     "People send in words at bookstores, and the top ten go into the dictionary.",
+     "People send in words at bookstores, and the top 10 go into the dictionary."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "GYURARERU",
+    "small": "Sanseido's new word of 2026"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "wd_11.jpg"
+    ],
+    [
+     "wd_01b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: gyu comes from the English word singularity.",
+     "Two: 'gyu' comes from the English word 'singularity'."
+    ],
+    [
+     "So it means, roughly, to be singularitied.",
+     "So it means, roughly, to be 'singularitied'."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "From 'singularity'",
+    "small": "= to be 'singularitied'"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "wd_13.jpg"
+    ],
+    [
+     "fx_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: number two on the list is doparu. It means to get a dopamine hit.",
+     "Three: No. 2 on the list is doparu. It means to get a dopamine hit."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "3",
+    "title": "No. 2: DOPARU",
+    "small": "to get a dopamine hit"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "wd_08.jpg"
+    ],
+    [
+     "wd_09.jpg"
+    ],
+    [
+     "wd_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: number nine is obondama, cash gifts for kids at Obon,",
+     "Four: No. 9 is obondama, cash gifts for kids at Obon,"
+    ],
+    [
+     "a summer version of the New Year money.",
+     "a summer version of the New Year money."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "4",
+    "title": "No. 9: OBONDAMA",
+    "small": "summer pocket money for kids"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "wd_10.jpg"
+    ],
+    [
+     "wd_15.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Would you use gyurareru? Tell us in the comments.",
+     "Would you use 'gyurareru'? Tell us in the comments."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's word of 2026 means \"an AI took your job\" 🤖📖\nDictionary publisher Sanseido picked it this week.\n\n1️⃣ The word: gyurareru\n📚 People send in words at bookstores.\n📖 The top 10 go into the dictionary.\n\n2️⃣ It comes from English\n🔤 \"Gyu\" is from \"singularity\".\n🤖 Roughly: to be \"singularitied\".\n\n3️⃣ No. 2: doparu\n🎮 To get a dopamine hit.\n\n4️⃣ No. 9: obondama\n🎐 Cash gifts for kids at Obon,\na summer version of New Year money.\n\nWould you use gyurareru? 👇\n\nFollow @japanbystation for more Japan every day 🇯🇵\n\n📷 Wikimedia Commons: Tokumeigakarinoaoshima, Nesnad,\nbfishadow, Aaroniidx, Ominae, Mr.ちゅらさん,\nLombroso, 電車(新幹線)でゴー！ (CC0 / PD / BY / BY-SA)\nSource: SoraNews24, nippon.com\n\n#Japan #JapanNews #OnlyInJapan #JapaneseLanguage #LearnJapanese #WordOfTheYear #Nihongo #AI #JapanCulture #JapanTravel #JapanTrip #Tokyo"
+}
