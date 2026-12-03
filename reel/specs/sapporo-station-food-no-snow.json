@@ -1,0 +1,275 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-station-food-no-snow",
+ "keyword": "ZANGI",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "snow",
+  "soup curry",
+  "14 seats",
+  "lamb",
+  "sea urchin"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hokkaido",
+  "Ichiryuan",
+  "Rojiura",
+  "Matsuo",
+  "Jingisukan",
+  "Hakodate",
+  "Murakami",
+  "Nemuro",
+  "Hanamaru"
+ ],
+ "promise": "At Sapporo Station you can eat five Hokkaido foods without stepping into the snow: soup curry at Rojiura Curry SAMURAI (APIA, connected), miso ramen at Ichiryuan (14 seats, book online), jingisukan lamb at Matsuo (connected to the subway), the raw sea urchin bowl at Hakodate Uni Murakami, and conveyor sushi at Nemuro Hanamaru in the station building (take a numbered ticket).",
+ "hook_candidates": [
+  {
+   "hook": "Sapporo: 5 foods without going outside",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Sapporo Station food: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Hungry in Sapporo's snow? Stay underground",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Most visitors miss Sapporo's underground food",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Sapporo: a 200-bowl-a-day ramen counter",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "SITUATION (snow) + NUMBER (food list, 5 things)",
+ "opening_type": "the answer itself",
+ "hook": {
+  "tag": "SAPPORO STATION, HOKKAIDO",
+  "lines": [
+   "Sapporo:",
+   "5 Hokkaido foods",
+   "without going outside"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo: 5 foods|without going outside",
+  "category": "SAPPORO STATION, HOKKAIDO",
+  "color": "coral",
+  "clip": "cv_sf_u1.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sf_c2.jpg"
+    ],
+    [
+     "sf_s1.jpg"
+    ],
+    [
+     "sf_a2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Station: five Hokkaido foods you can eat without ever stepping into the snow.",
+     "Sapporo Station: five Hokkaido foods you can eat without ever stepping into the snow."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sf_c1.jpg"
+    ],
+    [
+     "sf_a1.jpg"
+    ],
+    [
+     "sf_c1b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: soup curry at Rojiura Curry Samurai, in the APIA mall, directly connected to the station.",
+     "One: soup curry at Rojiura Curry Samurai, in the APIA mall, directly connected to the station."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Soup curry",
+    "small": "Rojiura Curry SAMURAI · APIA"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sf_r1.jpg"
+    ],
+    [
+     "sf_r3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: miso ramen at Ichiryuan. Just fourteen seats and about two hundred bowls a day, so book online.",
+     "Two: miso ramen at Ichiryuan. Just fourteen seats and about two hundred bowls a day, so book online."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Miso ramen",
+    "small": "Ichiryuan · 14 seats, book online"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sf_j1.jpg"
+    ],
+    [
+     "sf_j3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: jingisukan, Hokkaido's grilled lamb, cooked on a dome pan at Matsuo, connected to the subway.",
+     "Three: jingisukan, Hokkaido's grilled lamb, cooked on a dome pan at Matsuo, connected to the subway."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Jingisukan lamb",
+    "small": "Matsuo · grilled on a dome pan"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sf_u1.jpg"
+    ],
+    [
+     "sf_u1b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: a bowl of raw sea urchin, with no additives, at Hakodate Uni Murakami.",
+     "Four: a bowl of raw sea urchin, with no additives, at Hakodate Uni Murakami."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Sea urchin bowl",
+    "small": "Murakami · lunch ¥2,000–3,000"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "sf_n1.jpg"
+    ],
+    [
+     "sf_n2.jpg"
+    ],
+    [
+     "sf_n5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: Hokkaido sushi off the belt at Nemuro Hanamaru, inside the station building. Take a numbered ticket at the door.",
+     "Five: Hokkaido sushi off the belt at Nemuro Hanamaru, inside the station building. Take a numbered ticket at the door."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "5",
+    "title": "Conveyor sushi",
+    "small": "Nemuro Hanamaru · take a ticket"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sf_n3.jpg"
+    ],
+    [
+     "sf_n4.jpg"
+    ],
+    [
+     "sf_j2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ZANGI for our free guide to food near Sapporo Station,",
+     "Comment ZANGI for our free guide to food near Sapporo Station,"
+    ],
+    [
+     "including thirty places by meal, from a six-thirty breakfast to gyoza at midnight.",
+     "including thirty places by meal, from a six-thirty breakfast to gyoza at midnight."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo: 5 foods without going outside ❄️🍜\nAll reached from Sapporo Station, under the snow.\n\n1️⃣ Soup curry\n🍛 Rojiura Curry SAMURAI, in the APIA mall.\n🚉 Directly connected to the station.\n\n2️⃣ Miso ramen\n🍜 Ichiryuan: 14 seats, about 200 bowls a day.\n📱 Book a seat online.\n\n3️⃣ Jingisukan lamb\n🐑 Hokkaido's grilled lamb on a dome pan.\n🚇 Matsuo, connected to the subway.\n\n4️⃣ Sea urchin bowl\n🟠 Raw uni with no additives.\n🍚 Hakodate Uni Murakami, lunch ¥2,000–3,000.\n\n5️⃣ Conveyor sushi\n🍣 Nemuro Hanamaru, in the station building.\n🎫 Take a numbered ticket at the door.\n\n💬 Comment ZANGI for our free guide\nto food near Sapporo Station, including 30 places\nby meal, from a 6:30 breakfast to gyoza at midnight.\n\n👫 Send this to whoever you're going to Hokkaido with.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#sapporo #sapporofood #hokkaido #hokkaidofood #soupcurry #misoramen #jingisukan #japanwinter #japanfood #japantravel #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/food-near-sapporo-station"
+}

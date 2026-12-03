@@ -1,0 +1,265 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "nagoya-christmas-lights-know-before",
+ "keyword": "NAGOYAXMAS",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "season": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "free",
+  "every 20 minutes",
+  "100,000",
+  "¥1,800",
+  "midnight"
+ ],
+ "pronounce": [
+  "Nagoya",
+  "Hisaya",
+  "Sakae",
+  "Osu",
+  "Mirai"
+ ],
+ "promise": "Nagoya has five December lights worth an evening and four are free: the Christmas market in Hisaya-odori Park (4–25 Dec, free entry), the JR Gate Tower tree show every 20 minutes from 17:00, the Dai Nagoya Building Sky Garden with 100,000+ lights, the MIRAI TOWER star deck (¥1,800, the only paid one), and Sakae's street lights on until midnight.",
+ "hook_candidates": [
+  {
+   "hook": "Nagoya: 5 Christmas lights, 4 free",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Nagoya's Christmas market opens 4 December",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "Nagoya at Christmas: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "A Christmas tree show every 20 minutes",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  },
+  {
+   "hook": "Skip Tokyo: Japan's cheapest Christmas lights",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "NUMBER + FREE (season list, 5 things)",
+ "opening_type": "a surprising number or fact",
+ "hook": {
+  "tag": "NAGOYA, JAPAN",
+  "lines": [
+   "Nagoya:",
+   "5 Christmas lights,",
+   "4 of them free"
+  ]
+ },
+ "cover": {
+  "title": "Nagoya: 5 Christmas|lights, 4 free",
+  "category": "NAGOYA, JAPAN",
+  "color": "coral",
+  "clip": "cv_nx_o2.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nx_01.jpg"
+    ],
+    [
+     "nx_g1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Nagoya has five Christmas lights worth an evening, and four of them are free.",
+     "Nagoya has five Christmas lights worth an evening, and four of them are free."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nx_03.jpg"
+    ],
+    [
+     "nx_16.jpg"
+    ],
+    [
+     "nx_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Christmas market in Hisaya-odori Park opens on December the fourth. Entry is free; you pay for the glühwein and sausages.",
+     "One: the Christmas market in Hisaya-odori Park opens on December the fourth. Entry is free; you pay for the glühwein and sausages."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Christmas market",
+    "small": "4–25 Dec · free entry"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nx_g2.jpg"
+    ],
+    [
+     "nx_g3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: at Nagoya Station, the Gate Tower tree puts on a light show every twenty minutes from five p.m.",
+     "Two: at Nagoya Station, the Gate Tower tree puts on a light show every twenty minutes from five p.m."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Station tree show",
+    "small": "every 20 min from 17:00 · free"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nx_s1.jpg"
+    ],
+    [
+     "nx_s2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: a short walk away, the Dai Nagoya Building's Sky Garden turns into a white forest of a hundred thousand lights.",
+     "Three: a short walk away, the Dai Nagoya Building's Sky Garden turns into a white forest of a hundred thousand lights."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Sky Garden forest",
+    "small": "100,000+ lights · free"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "nx_m1.jpg"
+    ],
+    [
+     "nx_m2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the star show on the MIRAI TOWER deck is the only one you pay for, eighteen hundred yen.",
+     "Four: the star show on the MIRAI TOWER deck is the only one you pay for, eighteen hundred yen."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "MIRAI TOWER deck",
+    "small": "¥1,800 · the only paid one"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "nx_o1.jpg"
+    ],
+    [
+     "nx_o2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: in Sakae, the street lights stay on until midnight, all the way down to Osu.",
+     "Five: in Sakae, the street lights stay on until midnight, all the way down to Osu."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "5",
+    "title": "Sakae street lights",
+    "small": "free · on until midnight"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nx_14.jpg"
+    ],
+    [
+     "nx_s4.jpg"
+    ],
+    [
+     "nx_08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment NAGOYAXMAS for our free guide to Nagoya in December,",
+     "Comment NAGOYAXMAS for our free guide to Nagoya in December,"
+    ],
+    [
+     "including every date, the market food and a one-evening route.",
+     "including every date, the market food and a one-evening route."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nagoya: 5 Christmas lights, 4 of them free 🎄\nSave this for your December trip.\n\n1️⃣ Christmas market, 4–25 Dec\n🍷 Hisaya-odori Park, Sakae. Free entry.\n🌭 You pay for glühwein and sausages.\n\n2️⃣ The station tree show\n🎄 JR Gate Tower, at Nagoya Station.\n✨ A light show every 20 min from 17:00.\n\n3️⃣ A white forest in the sky\n❄️ Dai Nagoya Building's Sky Garden.\n💡 More than 100,000 lights. Free.\n\n4️⃣ MIRAI TOWER star deck\n🌠 Stars on the windows, 90 m up.\n🎟️ ¥1,800: the only paid one.\n\n5️⃣ Sakae's street lights\n🌙 On until midnight, down to Osu.\n\n💬 Comment NAGOYAXMAS for our free guide\nto Nagoya in December, including every date,\nthe market food and a one-evening route.\n\n👫 Tag who you'd take to Nagoya this month.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#nagoya #nagoyachristmas #nagoyatrip #sakae #aichi #christmasinjapan #japanchristmas #illumination #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/nagoya-christmas-lights-2026"
+}

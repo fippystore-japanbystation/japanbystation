@@ -256,7 +256,18 @@
   "Seiden",
   "Hoshinmon",
   "Shureimon",
-  "Yui"
+  "Yui",
+  "Hisaya",
+  "Mirai",
+  "Jingisukan",
+  "Murakami",
+  "Nemuro",
+  "Hanamaru",
+  "Ichiryuan",
+  "Rojiura",
+  "Matsuo",
+  "Osu",
+  "Zangi"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",
@@ -267,6 +278,8 @@
   "NARAPARK": "ˈnɑːɾɑː pˈɑːɹk",
   "Donbei": "ˈdoʊmbeː",
   "Taisha": "ˈtaɪʃɑː",
-  "On-matsuri": "ˈoːn mɑːˈtsuɾi"
+  "On-matsuri": "ˈoːn mɑːˈtsuɾi",
+  "NAGOYAXMAS": "nɑːɡˈoʊjɑː ˈɛksmɑːs",
+  "ZANGI": "ˈzɑːŋɡi"
  }
 }
