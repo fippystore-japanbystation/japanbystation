@@ -5,6 +5,8 @@
 Ling runs **Japan by Station**: japanbystation.com (Japan-only English travel guides) and Instagram **@japanbystation**.
 Each Reel answers ONE traveler question and gives the solution. Viewers comment "DM" and n8n DMs them that Reel's guide page.
 
+**MORE FOOD REELS (Ling, 3 Dec 21:02: food Reels about different places are doing well)**: at least 3 of the 10 daily Reels are food ("<Place>: 4 foods locals eat", "<Station> food: 5 things to know", food reposts), rotating cities so no city repeats within 2 days.
+
 **COMMENT DM ONLY (Ling, 3 Dec 21:02: "不要什么国家…直接放一个 comment DM…要的是方便")**: every Reel, carousel and repost ends with "Comment DM": spoken "Comment D M" (so the voice says the letters), on screen and in the caption "💬 Comment DM for our free guide to <place>, including …". Never a per-Reel word (YAMAYAKI, NIGHTWALKS, UMEDA…) in the voice, pill, ending card or caption. The spec still keeps its internal "keyword" (unique, in keywords.json): n8n's comment workflow finds the Reel's guide by matching the caption's first line to reels-queue.json (items + archive) and sends that keyword's page; old Reels' keywords keep working. reelkit/splitreel/routecard already draw "COMMENT DM". The 8 Reels already queued on 3 Dec keep their old ending (their source clips aren't in this workspace, so they can't be re-cut); both answers work on them.
 **The guide page must be live (and its keyword in keywords.json) before its Reel is queued** (except SCENIC Reels, section 3).
 
