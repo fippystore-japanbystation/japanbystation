@@ -100,9 +100,9 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] R14 · nagoya-worth-a-night-meieki-or-sakae · SAKAE · page ✓ (via CF02) · Nagoya: worth a night between Tokyo and Osaka? (Sakae vs Meieki, local food: miso katsu, hitsumabushi)
 - [x] F02 · Nagoya · FOOD · = CF07 · nagoya-odd-foods-how-locals-eat-them · TEBASAKI · page ✓ (1 Dec, format A)
 - [x] D06 · Fukuoka · hakata-hankyu-iwataya-food-halls · HANKYU (+IWATAYA) · FOOD format C-ish compare · page ✓ (3 Dec run3: Hakata Hankyu 10–20, 31 Dec B1 9:30–18, closed 1 Jan 2027; B1 Umachika 6 mentaiko makers; Shimamoto store-only wasabi/yuzu-kosho/basil mentai mayo; Fukutaro Premium Menbei (Hankyu-limited); Calbee Plus Hakata-only flavours; Iwataya 10–20, Annex 7F restaurants 11–22, tax-free 7F; B2 prices as of Dec 2024 labelled (Torimon ¥1,001, Suzukake ¥1,644, Kayanoya Hakata-only ¥1,890); Kisuimaru Hankyu branch 3.6 not recommended; one more = Houraku Manju fresh (4★+); 5 CC photos; Fukuoka guides now 9)
-- [ ] R15 · Kyoto · Arashiyama without the crowds: what time, which order, where to eat
+- [~] 2026-12-03 23:10  R15 · Kyoto · Arashiyama without the crowds: what time, which order, where to eat
 - [x] F03 · okinawa-food-beyond-taco-rice · SOKI · page ✓ (via CF04) · Okinawa · FOOD · Beyond taco rice: Okinawa soba vs soki soba, jushi, champuru, sata andagi (and where locals eat them in Naha)
-- [ ] F04 · Kanazawa · FOOD · Hanton rice, Kanazawa curry and Kanazawa oden: what locals actually eat (Omicho Market seafood as the classic)
+- [~] 2026-12-03 23:10  F04 · Kanazawa · FOOD · Hanton rice, Kanazawa curry and Kanazawa oden: what locals actually eat (Omicho Market seafood as the classic)
 - [x] D08 · Nagoya · DEPACHIKA · = CF12 · jr-nagoya-takashimaya-food-hall · TAKASHIMAYA · page ✓ (2 Dec)
 - [ ] F05 · Hokkaido · FOOD · Sapporo everyday eats: jingisukan, zangi, Hokkaido milk soft serve, miso ramen (where locals go)
 - [ ] F06 · Kyoto · FOOD · What Kyoto people eat: obanzai, nishin soba, saba-zushi, yudofu (classic vs local pick)
@@ -285,7 +285,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] WK1 · tokyo-night-walks · NIGHTWALKS · page ✓ (27 Nov: 4 routes with cards, eat-on-the-way from our food guides + Asakusa Imahan, 4 CC photos) — FB: none new (queue buffer)  (Tokyo · WALK · tokyo-night-walks — the page behind the "Tokyo after dark" route cards: each walk with its map card, where to eat on the way, links to every source guide
 - [ ] WK2 · Osaka · WALK · osaka-food-walks — the page behind the Osaka food-walk route cards
 - [ ] WK3 · Kyoto · WALK · kyoto-station-and-around — the page behind the Kyoto route cards
-- [ ] W01 · Osaka · ROUTE · Osaka to Kyoto: 4 ways (JR Special Rapid, Hankyu, Keihan, shinkansen) and which one fits your hotel and your first stop in Kyoto — search "osaka to kyoto" (DEMAND, 26 Nov: biggest Western gap; theluns' "Osaka to Kyoto: 4 ways" Reel 23K views)
+- [~] 2026-12-03 23:10  W01 · Osaka · ROUTE · Osaka to Kyoto: 4 ways (JR Special Rapid, Hankyu, Keihan, shinkansen) and which one fits your hotel and your first stop in Kyoto — search "osaka to kyoto" (DEMAND, 26 Nov: biggest Western gap; theluns' "Osaka to Kyoto: 4 ways" Reel 23K views)
 - [ ] W02 · Osaka · USJ · Universal Studios Japan from Namba / Umeda: getting there, what time to arrive, Express Pass or not, Super Nintendo World entry — official USJ facts only — search "how to get to universal studios japan"
 - [ ] W03 · Tokyo · ROUTE · Tokyo to Kyoto / Osaka by shinkansen: which train, reserved or not, the Fuji side, the big-luggage seat rule — search "tokyo to kyoto shinkansen"
 - [ ] W04 · Osaka · SIGHT · Osaka Castle: go inside or just the park? Nearest station by where you come from, best time of day — search "osaka castle worth it"
