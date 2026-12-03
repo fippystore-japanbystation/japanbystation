@@ -488,6 +488,7 @@ HUBMETA={  # Ling 25 Nov: hub snippets must answer straight away, no "Every Japa
  "Hiroshima":("Hiroshima and Miyajima in One Day: Base, Tram or Train","Yes, both fit in one day: the Peace Museum opens at 7:30, then JR and the ferry reach Miyajima in about 45 min. Walk to the torii below 100 cm of tide."),
  "Nagoya":("Nagoya Travel Guide: Station Exits, Local Food, Nabana","At Nagoya Station, use the Sakura-dori exit for the subway, Meitetsu and Kintetsu. Plus free toast with a ¥500 coffee, Meieki or Sakae, Nabana no Sato."),  # SEO 1 Dec run 6: hub now 4 guides (exit, food, stopover, Nabana); was "Nagoya Day Trips: Nabana no Sato Illumination 2026"
  "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Christmas in Japan 2026: strawberry shortcake, jidori legs, Nagoya wings (25 for ¥3,300) and shanmeri. Konbini cakes are picked up 19–25 Dec."),
+ "Kanazawa":("Kanazawa Travel Guide: Where to Stay, Kenrokuen, Omicho","Stay in Korinbo on a first trip: Kenrokuen is 7 min on foot and the station 10 min by ¥220 bus. Tokyo is 2 h 34 min away by Kagayaki; Kenrokuen is free before 8:00."),
  "Fukuoka":("Fukuoka Travel Guide: Where to Stay, Yatai, Local Food","Stay in Hakata for trains or Tenjin for shopping, 6 min apart by subway; the airport subway reaches Hakata in 5 min. How yatai stalls work, what to eat."),
 }
 for _c in _cities:
