@@ -854,7 +854,32 @@ for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.pa
         _p=_json.load(open(os.path.join(SRC,"fbposts",_f)))
         if _p.get("skip") or _p.get("rewrite"): continue  # Ling 24 Nov: retired posts (e.g. hotel/booking) stay on disk but never post
         _fbtxt=re.sub(r'(https://japanbystation\.com/[A-Za-z0-9\-./]*)(?=[\s)\]]|$)', lambda m: m.group(1)+("&" if "?" in m.group(1) else "?")+"utm_source=facebook&utm_medium=social&utm_campaign=fb_post", _p["text"])  # Ling 25 Nov: tell FB visits apart
-        _fb.append({"id":_p["id"],"order":_p.get("order",999),"guide":_p["guide"],"text":_fbtxt,
+        # Ling 3 Dec: after the title image, 3-5 more REAL photos of the place (taken from the guide page, already checked and credited)
+        _ex=[]; _cred=[]
+        _gp=os.path.join(OUT,(_p.get("guide") or "")+".html")
+        if _p.get("guide") and not _p.get("no_extra_photos") and os.path.exists(_gp):
+            _seen={str(_p.get("photo") or "")}
+            for _m in re.finditer(r'<figure class="photo(?: [^"]*)?"[^>]*>(.*?)</figure>', open(_gp).read(), flags=re.S):
+                _b=_m.group(1); _u=re.search(r'(?:srcset|src)="([^" ]+)', _b)
+                if not _u: continue
+                _u=_u.group(1)
+                if _u.startswith("/exitcards/") or _u.startswith("/carousels/"): continue
+                _pid=re.search(r'/photos/(\d+)/', _u)
+                _key=_pid.group(1) if _pid else _u
+                if _key in _seen: continue
+                _seen.add(_key)
+                if "pexels.com" in _u: _u=re.sub(r'\?.*$', '', _u)+"?auto=compress&cs=tinysrgb&w=1600"
+                elif not _u.startswith("http"): continue
+                _cap=re.search(r'<figcaption>(.*?)</figcaption>', _b, flags=re.S)
+                _cap=html.unescape(re.sub(r'<[^>]+>', '', _cap.group(1))).strip() if _cap else ""
+                _cm=re.search(r'Photo:\s*([^,]+),\s*(CC[^,]*|Public domain|CC0)', _cap)
+                if "wikimedia" in _u or "flickr" in _u:
+                    if not _cm: continue   # no credit we can repeat = don't use it
+                    _cred.append(f"{_cm.group(1).strip()} ({_cm.group(2).strip()})")
+                _ex.append({"url":_u, "caption":re.sub(r'\s*Photo:.*$', '', _cap).strip()})
+                if len(_ex)>=5: break
+            if _cred: _fbtxt+="\n\n📷 More photos: "+", ".join(_cred)+", via Wikimedia Commons; others Pexels"
+        _fb.append({"id":_p["id"],"order":_p.get("order",999),"guide":_p["guide"],"text":_fbtxt,"extra_photos":_ex,
                     "photo_url":(SITE+"/"+_p["image"]) if _p.get("image") else f"https://images.pexels.com/photos/{_p['photo']}/pexels-photo-{_p['photo']}.jpeg?auto=compress&cs=tinysrgb&w=1600"})
 _fb.sort(key=lambda x:(x["order"],x["id"]))
 open(f"{OUT}/fb-queue.json","w").write(_json.dumps({"items":_fb},ensure_ascii=False,indent=1))
