@@ -111,6 +111,8 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [ ] SEO · Hokkaido · Sapporo Station to Hakodate Station: Limited Express Hokuto time, fare, reserved seat, which side to sit, day trip or overnight (search phrase "sapporo station to hakodate station", Google autocomplete gl=us 30 Nov; no page)
 - [x] SEO · Fukuoka · Hakata Station to Nagasaki Station = CF05 · hakata-to-nagasaki-relay-kamome · NAGASAKI · page ✓ (1 Dec)
 - [ ] SEO · Fukuoka · Hakata Station to Beppu: Sonic limited express vs highway bus, time, fare, reserved seat, day trip or one night (search phrase "hakata station to beppu station", Google autocomplete 3 Dec)
+- [ ] SEO · Hiroshima · Hiroshima Station luggage storage and coin lockers: where the big lockers are (JR side vs ekie/Minamoa), sizes and prices, the staffed counter, same-day delivery to a hotel or to Miyajima ferry, before a Miyajima day trip (search phrase "hiroshima station luggage storage", Google autocomplete 4 Dec)
+- [ ] SEO · Kanazawa · Kanazawa Station food: what to eat inside the station before the Shinkansen (Anto/Hyakubangai, kaisendon, oden, ekiben), with hours and prices, and what to skip (search phrases "kanazawa station restaurants", "kanazawa station ekiben", Google autocomplete 4 Dec; check kanazawa-local-food first so it does not repeat)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
 - 4 Dec: osaka-to-kyoto-which-train · KEIHAN · page ✓ (W01) | arashiyama-without-the-crowds · ARASHIYAMA · page ✓ (R15) | kanazawa-local-food-hanton-curry-oden · HANTON · page ✓ (F04, FOOD format D) | photo backfill: none needed (every guide already has ≥3 photo figures)

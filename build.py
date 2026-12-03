@@ -485,10 +485,10 @@ HUBMETA={  # Ling 25 Nov: hub snippets must answer straight away, no "Every Japa
  "Hokkaido":("Sapporo Travel Guide: Where to Stay, Airport Train, Food","Stay in Odori on a first Sapporo trip, 10 min underground from the station. New Chitose Airport: JR Rapid Airport, 33 min, ¥1,230. Plus Otaru and food."),
  "Nara":("Nara Day Trip: Deer, Temples and Trains","Kintetsu from Osaka-Namba reaches Nara in about 40 min (¥680), a short walk from the deer park. Day trip or one night, temple closing times, deer rules."),
  "Okinawa":("Naha, Okinawa Guide: Where to Stay, Do You Need a Car?","Stay near Kokusai-dori and skip the car in Naha: the Yui Rail monorail reaches the airport in 13–16 min. Rent a car only for Churaumi and the north."),
- "Hiroshima":("Hiroshima and Miyajima in One Day: Base, Tram or Train","Yes, both fit in one day: the Peace Museum opens at 7:30, then JR and the ferry reach Miyajima in about 45 min. Walk to the torii below 100 cm of tide."),
+ "Hiroshima":("Hiroshima Travel Guide: Miyajima, Trams, Station Exits","Hiroshima Station trams now leave from 2F, ¥240 a ride or ¥700 a day. Miyajima: JR 25–30 min plus a 10-min ferry, last boat back 22:14. Museum ¥200."),  # SEO 4 Dec run 1: hub now 8 guides; was "Hiroshima and Miyajima in One Day: Base, Tram or Train"
  "Nagoya":("Nagoya Travel Guide: Station Exits, Local Food, Nabana","At Nagoya Station, use the Sakura-dori exit for the subway, Meitetsu and Kintetsu. Plus free toast with a ¥500 coffee, Meieki or Sakae, Nabana no Sato."),  # SEO 1 Dec run 6: hub now 4 guides (exit, food, stopover, Nabana); was "Nagoya Day Trips: Nabana no Sato Illumination 2026"
  "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Christmas in Japan 2026: strawberry shortcake, jidori legs, Nagoya wings (25 for ¥3,300) and shanmeri. Konbini cakes are picked up 19–25 Dec."),
- "Kanazawa":("Kanazawa Travel Guide: Where to Stay, Kenrokuen, Omicho","Stay in Korinbo on a first trip: Kenrokuen is 7 min on foot and the station 10 min by ¥220 bus. Tokyo is 2 h 34 min away by Kagayaki; Kenrokuen is free before 8:00."),
+ "Kanazawa":("Kanazawa Travel Guide: Where to Stay, Kenrokuen, Omicho","Stay in Korinbo: Kenrokuen is 7 min on foot, the station 10 min by ¥220 bus. Tokyo is 2 h 34 min by Kagayaki. Plus hanton rice and crab oden."),
  "Fukuoka":("Fukuoka Travel Guide: Where to Stay, Yatai, Local Food","Stay in Hakata for trains or Tenjin for shopping, 6 min apart by subway; the airport subway reaches Hakata in 5 min. How yatai stalls work, what to eat."),
 }
 for _c in _cities:
