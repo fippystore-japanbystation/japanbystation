@@ -3,9 +3,10 @@ Snapshots: perf/<date>.json (from n8n read-only endpoint http://localhost:5678/w
 Rule: patterns need samples. Compare like with like (same format, similar posting slot, similar age ≥ 48 h). Call something a pattern only with ≥ 3 posts on each side; until then write "early signal".
 
 ## Goals (updated daily)
-- **2 Dec 20:16 MYT: FB Page followers 9 / 5,000 (1 Dec: 6 → +3) · website: Cloudflare NOT read (dashboard signed out in the built-in browser; not signed in by the run) — GA4 1–2 Dec (2 Dec partial): 48 sessions ≈ 25–30/day / 1,000 (GA4 counts fewer than Cloudflare; 1 Dec Cloudflare 94 visits, not comparable)** · IG 36 followers (1 Dec 29 → +7, best day so far).
+- **3 Dec 20:15 MYT: FB Page followers 10 / 5,000 (2 Dec: 9 → +1) · website: Cloudflare NOT read (dashboard signed out again in the built-in browser) — GA4 2–3 Dec (3 Dec partial): 72 sessions ≈ 35–40/day / 1,000 (vs 48 for 1–2 Dec; GA4 counts fewer than Cloudflare)** · IG 45 followers (2 Dec 36 → +9, best day so far).
+- 2 Dec 20:16 MYT: FB Page followers 9 / 5,000 (1 Dec: 6 → +3) · website: Cloudflare NOT read (dashboard signed out in the built-in browser; not signed in by the run) — GA4 1–2 Dec (2 Dec partial): 48 sessions ≈ 25–30/day / 1,000 (GA4 counts fewer than Cloudflare; 1 Dec Cloudflare 94 visits, not comparable)** · IG 36 followers (1 Dec 29 → +7, best day so far).
 - 1 Dec: FB 6 · web 94 (CF) · IG 29. 30 Nov: FB 3 · web 104 · IG 25. 29 Nov: FB 2 · web 36 · IG 21. 26 Nov: FB 2 · web 65 · IG 15. 25 Nov: FB 1 · web 87 · IG 11.
-- Checkpoint 31 Dec: FB 500 · web 300/day. Needed FB pace ≈ +17/day for 29 days; actual +3/day for 3 days → OFF pace (but rising: +1, +3, +3). Web: OFF pace (~65–95/day incl. own checks; GA4 ~25–30 real sessions/day).
+- Checkpoint 31 Dec: FB 500 · web 300/day. 3 Dec: needed FB pace ≈ +17.5/day for 28 days; actual +1 today, +2.3/day over 4 days → OFF pace. Web OFF pace (~35–40 GA4 sessions/day). (2 Dec note:) Needed FB pace ≈ +17/day for 29 days; actual +3/day for 3 days → OFF pace (but rising: +1, +3, +3). Web: OFF pace (~65–95/day incl. own checks; GA4 ~25–30 real sessions/day).
 
 ## Status (26 Nov, 20:17 MYT snapshot perf/2026-11-26.json)
 - IG: 22 Reels, 15 followers. FB: 41 items (19 Reels, 22 text/photo posts), 2 followers.
@@ -14,6 +15,35 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - Website (Cloudflare, last 24 h, bots excluded): 65 visits, 69 page views. Referrers: direct 37, www.facebook.com 17, m.facebook.com 10, google 1. Top paths: / 16, kyoto-in-december-2026 8, osaka-christmas-markets-2026 6, tokyo-christmas-markets-2026 5, shinjuku-two-hours-before-dinner 4 (again = exactly the guides our newest FB posts link to). Countries: Malaysia 28, US 25, Ireland 6. Devices: Windows desktop 51 of 65.
 - ⚠ FB→web is still UNVERIFIED and now looks mostly non-human: 27 "facebook.com" visits in 24 h, while the FB API shows 0–3 views and 0 clicks on every link post. GA4 (28 days to 25 Nov): 124 sessions; Organic Social 56 sessions with ~1 s average engagement; Organic Search 5 sessions, 10 s. A 1-second "visit" is a link-preview/scan or a bounce, not a reader. Malaysia (28) is probably our own team checking pages. Honest reading: real human visits are a small fraction of 65.
 - Pinterest: no new data this run.
+
+## Snapshot 3 Dec 20:15 MYT (perf/2026-12-03.json, stats webhook 12:15 UTC, ~4 min to answer)
+New / changed since 2 Dec (age · IG reach · avg watch s · saves · shares · FB plays/views; slot = MYT):
+| Reel | type | age | IG reach | watch | saves | shares | FB |
+|---|---|---|---|---|---|---|---|
+| Namba, Osaka: 5 things to know | LIST (area, station) | 21 h | **1,288** | **13.7** | **68** | 19 | 223 plays / 238 views (07:33) |
+| Fukuoka food: 4 local rules | LIST + food "rules" | 8 h | **996** | **13.5** | 20 | 11 | **0** (stuck, 12:32) |
+| Kansai Airport to Kyoto: 3 ways (re-post) | LIST "N ways" | 30 h | 492 (+96) | 7.2 | 3 | 0 | – |
+| Narita to Tokyo: 3 ways (PACE B) | LIST "N ways" | 47 h | 543 (+181) | 8.2 | 15 | 5 | 212 / 234 |
+| Tokyo: 3 Christmas markets that are free | LIST + Christmas | 51 h | 551 (+131) | 8.7 | 15 | 6 | 43 |
+| Japan just made udon ice cream (FUN NEWS #1) | news | 4 h | 324 | 7.6 | 2 | 0 | 43 (16:22) |
+| Tokyo Station food: 5 things to know (E14 #1) | station-inside LIST | 24 h | 296 | 10.1 | 3 | 0 | 190 / 197 (04:23) |
+| Okinawa in winter: 5 things to know | LIST + winter | 27 h | 262 | 10.7 | 7 | 5 | 4 (stuck, 01:19) |
+| Nagoya: 4 foods locals eat differently | LIST + food | 31 h | 194 | 10.0 | 2 | 3 | **412 plays / 437 views, 7 clicks** (21:39) |
+| Osaka to Nara's deer: 3 ways | LIST "N ways" | 29 h | 170 | 7.5 | 4 | 3 | 128 (10:54) + duplicate 0 (13:24) |
+| Hokkaido: the lake that doesn't freeze | single place + winter | 6 h | 169 | 6.2 | 0 | 2 | 1 (stuck?, 14:16) |
+| Tokyo Christmas lights: you get 2 seconds (VIRAL REPOST #3, Keyakizaka) | repost | 18 h | 129 | 3.5 | 1 | 0 | 25 (FB posted 19:16, 1 h) |
+| Tokyo's Shibuya Crossing: 5 views, 2 free | LIST (views) | 2 h | 0 (API lag?) | – | – | – | 44 (18:01) |
+- Not yet on IG at snapshot: Doctor Yellow news Reel (expected 23:25 MYT).
+- Best IG (24 h): Namba "5 things to know" 1,288 reach / 68 saves / 13.7 s in 21 h (2nd-best saves ever after Otaru 100) and Fukuoka "4 local rules" 996 / 13.5 s in only 8 h. Both are LISTs with ~13.5 s watch → the 13–15 s watch club now has 5 members (Otaru, Sapporo Dec, snow monkeys, Namba, Fukuoka rules) and it is NOT only winter: 2 of 5 are city/food. Worst ≥ 6 h: Keyakizaka repost 129 / 3.5 s; Hokkaido lake 169 / 0 saves (single place, no list); Nara deer 170.
+- Best FB (24 h): Nagoya "4 foods locals eat differently" 437 views + **7 clicks** (most clicks of any FB item ever; its IG reach was only 194). Then Namba 238, Tokyo Station food 197. Worst FB: Fukuoka rules 0 (our 2nd-best IG Reel today), lake 1, Okinawa 4, Nara duplicate 0.
+- ⚠ PIPELINE: 2 items went to FB TWICE on 3 Dec: "Osaka to Nara's deer: 3 ways" Reel (10:54 and 13:24 MYT; the 2nd got 0 plays) and the JR East soft-serve news text post (10:54 and 13:24 MYT, 1 view each). Ling / the poster should check the FB step of the post-now flow (read-only note; nothing changed).
+- FB text/photo posts: fb-news-2026-12-02 (JR East soft serve, news, link) 1 + 1 view (duplicate); fb-news-2026-12-03 (Lawson lucky bag, news, link, 1 h) 0; fb-naha-1 3; fb-dinner-1 5; fb-sapporo-2 14 views / 2 clicks. P2 holds (~48 text posts, max 32 views).
+- Website: Cloudflare signed out → no visits/top pages. GA4 Traffic acquisition 2–3 Dec: 72 sessions: Organic Social 39 (1 s avg), Referral 14 (0 s), Direct 9, AI Assistant 8 (22 s), Unassigned 3, Organic Search 2 (38 s). By session campaign: **fb_reel 18 sessions, fb_post 0** (the date filter of that view may have covered 2 Dec only; GA4 page titles in the last days = Hiroshima food, Okinawa winter, Nagoya food, Namba, Tokyo Christmas markets, Tokyo Station food = the newest Reels' guides). 4th day in a row: website visits follow REELS, not text posts. Engagement is still ~1 s for social → most "visits" are link-preview/bounce.
+- Follows: IG +9 (best day) on the day Namba (+1,288) and Fukuoka rules (+996) were the fast-growing Reels → LISTs with 13+ s watch are the likely follow source (no per-post follow data). FB +1 on a day with only 1 FB item above 250 views (Nagoya 437).
+- PACE TEST VERDICT (due 3 Dec): B wins 3 of 3 pairs, all ≥ 47 h: Kawaguchiko B 1,390 / 38 saves vs A 429 / 4 (3.2×); Narita B 543 / 15 vs A 209 / 2 (2.6×); KIX B 263 / 2 vs A 162 (1.6×; B re-post 492). → PATTERN P5 (below).
+- VIRAL REPOSTS: 3 of 3 at 125–129 IG reach / 2.9–3.5 s watch vs same-day own LISTs 300–1,300 → stop (P6).
+- FUN NEWS #1 (udon ice cream): 324 reach / 7.6 s in 4 h — mid-pack, better than reposts; judge at 48 h.
+- E14 #1 (Tokyo Station food, station-inside LIST): 296 / 10.1 s / 3 saves at 24 h — below the LIST median (~800) on IG, fine on FB (197). n = 1.
 
 ## Snapshot 2 Dec 20:16 MYT (perf/2026-12-02.json, stats webhook 12:16 UTC, ~3 min to answer)
 New / changed since 1 Dec (age · IG reach · avg watch s · saves · shares · FB plays/views; slot = MYT):
@@ -178,6 +208,9 @@ P3 (29 Nov, IG Reels, v4 format, posted 26–27 Nov, n = 3 LIST v 6 single-answe
 
 P4 (2 Dec, FB Reels, weakest possible pattern, n = 5 v 9 Reels ≥ 48 h old in the API window): FB Reels cross-posted 07:00–15:00 MYT got stuck under 50 plays 3 of 5 times (Kuromon split 3, Christmas chicken 22, Osaka lights 31; KIX 186 and Osaka food walks 226 were fine) vs 1 of 9 posted 15:00–07:00 MYT (Shinjuku tree 6). Including younger Reels (≥ 8 h): 8 of 10 vs 4 of 19. Confounds: 2 of the stuck are Ling's street clips; 2 of the 4 "other-slot" stuck are reposts/young. E13 (evening-only FB posting) is the real test — it has NOT started yet: Fuji 07:38 and log-raft 10:44 MYT were posted in the bad slot on 2 Dec and both got 1 play.
 
+P5 (3 Dec, IG Reels, PACE TEST, n = 3 pairs, all ≥ 47 h): the B version (pauses + stacked list + "N ways" cover, 56–60 words) beat the A version (single answer, 68–78 words) 3 of 3 times: reach 1.6–3.2×, saves 2–10×. Same topic, so topic is controlled; posting slot and order differ (confound). → Transport/how-to Reels use the B format by default.
+P6 (3 Dec, IG + FB Reels, n = 3 reposts v ≥ 3 same-day own LIST Reels): viral reposts of other creators' clips got 125 / 126 / 129 IG reach and 2.9–3.5 s watch vs 300–1,300 for our own LISTs the same days; on FB 3–5 plays (stuck) for the first 2. → Stop reposts.
+
 ## Early signals (not patterns yet)
 1. WINTER / CHRISTMAS / SAPPORO is our strongest topic now: the 5 winter Reels posted 24–26 Nov got 250–817 reach (median 379); the 9 non-winter Reels of the same days (≥ 20 h old) got 124–253 (median 144). Only 1 winter Reel is ≥ 48 h old, so this is still an early signal, but a strong one. Competitors agree (japan_walker_ Hokkaido 5.5×; Tokyo Cheapo dated illumination list).
 2. TIMELY hook (E1) first result: "Christmas markets in Tokyo: free or paid?" = 817 reach, 13 saves, 9 shares in 16 h — our best Reel at that age. n = 1.
@@ -191,10 +224,21 @@ P4 (2 Dec, FB Reels, weakest possible pattern, n = 5 v 9 Reels ≥ 48 h old in t
 11. (2 Dec) VIRAL REPOSTS of other creators' clips: 2 of 2 at ~125 IG reach / ~3 s watch (vs 360–420 for same-day own LIST Reels) and both stuck on FB (3 and 1 plays). Possible FB "unoriginal content" filter on reposted footage. n = 2; the Keyakizaka repost (3 Dec) is the 3rd sample.
 12. (2 Dec) Re-posting a winning LIST Reel works: KIX→Kyoto "3 ways" re-post 396 reach in 6 h vs 260 for the same Reel's first post (n = 1).
 13. (2 Dec) GA4: AI-assistant referrals (8 sessions in 2 days, 71 s avg engagement) out-engage every other channel; Organic Social sessions average 5 s. n small.
+14. (3 Dec) WATCH TIME ≥ 13 s is not only winter: Namba "5 things" 13.7 s / 68 saves and Fukuoka "4 local rules" 13.5 s join Otaru, Sapporo Dec, snow monkeys. Common factor = LIST of practical "things to know / rules" for ONE place, 4–5 items. n = 5 (2 non-winter).
+15. (3 Dec) FB CLICKS come from FOOD LIST Reels: Nagoya foods 7 clicks, Hiroshima foods 1, Tunnel "3 ways" 2; every text post 0–2. GA4 3 Dec: fb_reel 18 sessions vs fb_post 0. Website visits = Reel links (n small, but 4 days in a row).
+16. (3 Dec) FB slot, more data: 3 of 4 FB Reels posted 07:00–15:00 MYT on 3 Dec at 0–1 plays (Fukuoka rules 8 h, lake 6 h, Nara duplicate 7 h; Nara first post 128 = fine) vs 1 of 6 in other slots (Okinawa 01:19 → 4). Running total ≥ 6 h old: 11 of 14 stuck in 07–15 vs 5 of 25 elsewhere. E13 (evening-only) has still NOT started.
 10. (1 Dec; 2 Dec: Sapporo 2,225 / 56 saves, Otaru 2,036 / 81 saves, both 14.6–14.9 s — now our 2 best Reels ever; snow monkeys 280 is the miss) WINTER / HOKKAIDO LIST Reels hold attention best: Otaru 14.1 s, snow monkeys 13.9 s, Sapporo December 13.7 s avg watch vs 4–9 s for everything else (n = 3, all "N things to know" + snow). Reach still mixed (1,189 / 264 / 566 at 10 h). Competitor agrees (@tokyo.explores Hokkaido winter repost 402K ≈ 6.5×).
 
 ## Do more / Do less / Next experiments (read by the Reels and Facebook producers)
 LING DECISION (24 Nov evening, permanent): Reels go to FAST + STRONG HOOK v4 (PLAYBOOK 3): 20–30 s, 50–70 words, hook in the first second with the answer, a new shot every 1.5–2.5 s.
+Do more (3 Dec update first)
+- One-place PRACTICAL LISTs ("<area/city>: 5 things to know", "<city> food: 4 local rules"): Namba 1,288 / 68 saves, Fukuoka rules 996 in 8 h, both 13.5+ s watch. Do Umeda, Shinjuku, Kyoto Station area, Hakata, Sapporo Station next ("rules" framing for food: Osaka kushikatsu, Kyoto, Tokyo ramen tickets).
+- Transport Reels: ALWAYS PACE B ("<A> to <B>: N ways", stacked list + pauses) — P5.
+- Food LIST Reels on FB with the guide link: Nagoya 437 views / 7 clicks = our best FB→website item.
+Do less (3 Dec)
+- STOP viral reposts (P6, 3 of 3 at ~125 reach).
+- Single-place scenic Reels without a list (Hokkaido lake 169 / 0 saves, Fuji sunset 134).
+- FB cross-posts 07:00–15:00 MYT (11 of 14 stuck); also stop the duplicate FB posts (2 doubles on 3 Dec).
 Do more (2 Dec update first)
 - HOKKAIDO / snow "N things to know" Reels are now our 2 best Reels ever (Sapporo December 2,225 reach / 36 shares; Otaru 2,036 / 81 saves; 14.6–14.9 s watch). Make at least 1 a day this week (Hakodate, Biei/Asahikawa, Noboribetsu, Lake Shikotsu is queued, Sapporo Snow Festival dates, Niseko without skiing).
 - "<A> to <B>: N ways" transport LISTs (PACE B style): 3 of 3 pairs beat the single-answer version; re-posting a winner works (KIX re-post 396 in 6 h).
@@ -228,6 +272,8 @@ Do less
 - FB: more text/photo posts will not grow the Page by themselves while it has 2 followers (P2). Keep the 70/30 queue running for the style test, but the growth lever on FB right now is Reels.
 - Selling / sponsored / "comment KEYWORD" / AI-sounding "Unlock the best…" openers: lowest on every account checked (5 accounts now).
 Next experiments
+- E17 (Reels, NEW 3 Dec): "<City> food: 4 local rules" series (Fukuoka rules 996 / 13.5 s in 8 h vs Fukuoka "5 things to know" stalls 212 / 9.8 s): make Osaka, Kyoto, Tokyo, Sapporo versions; compare reach/saves with the "4 foods" LISTs (Nagoya 194, Hiroshima 150). Judge 48 h after each.
+- E18 (FB, NEW 3 Dec): FIRST-PERSON CONCRETE line as FB Reel caption / text-post opener ("Walking from our hotel to dinner in <town> took us through…") — japan-guide.com's first-person Ozu post 108 reactions / 9 shares in 9 h (~3× usual), JapanTravel "one stop early" still growing (235). Use on 2 FB-only Reels 18:00–23:30 MYT; compare reactions per 100 views with the ~1/100 baseline. Judge 7 Dec.
 - E15 (Reels, NEW 2 Dec): PRICE-ON-SCREEN food LIST: "<City>: 4 foods under ¥1,000" with the yen price + station on each pick (competitor: @kfclovesyou single-dish + price 6–7× her median; @japan.explores cheap gyudon "¥740" repost 24.6K in hours). Compare with the Fukuoka/Hiroshima food LISTs (208 / 132). Judge 48 h after posting.
 - E16 (FB, NEW 2 Dec): FB-ONLY "N ways to get there" Reel (Tunnel of lights "3 ways" got 175 FB views as a FB-only post): make 2 more FB-only transport LISTs posted 18:00–23:30 MYT and compare with the ~200 baseline. Judge 5 Dec.
 - E13 (FB Reels, NEW 1 Dec): POSTING SLOT. For one week, cross-post every Reel to FB at 18:00–23:30 MYT only (IG can keep its slot); compare the stuck rate (< 50 plays at 8 h) with the 6/10 of the 07:00–15:00 slot. Judge 8 Dec. If the slot doesn't change it, check Meta Business Suite for notices on the stuck Reels.
@@ -261,7 +307,8 @@ Next experiments
 | tokyo-to-kawaguchiko | A (-pa, "bus for less than half", 68 words) | 29 Nov 18:01 MYT | 417 (26 h) | 6.3 | 4 | 1 | 425 (50 h) | 6.3 |
 
 | tokyo-airport-which-train (Narita) | A (-pa, "pick by hotel, not speed", 78 words; posts FIRST) | 29 Nov 21:39 MYT | 201 (23 h) | 6.8 | 2 | 0 | | |
-| tokyo-airport-which-train (Narita) | B (-pb, "3 ways", 56 words, stack + pauses) | 1 Dec 21:39 MYT | 362 (23 h; FB 228 views) | 8.2 | 10 | 1 | | |
+| tokyo-airport-which-train (Narita) | B (-pb, "3 ways", 56 words, stack + pauses) | 1 Dec 21:39 MYT | 362 (23 h; FB 228 views) | 8.2 | 10 | 1 | 543 (47 h; 15 saves, 5 shares; FB 234) | 8.2 |
+- PACE VERDICT 3 Dec: B wins 3/3 pairs (1.6×, 2.6×, 3.2× reach) → PERF P5: B is the default for transport Reels.
 
 ## SPLIT TEST ("Everyone goes to / Go here instead", started 26 Nov; key metric = shares)
 | slug | posted | reach 24h | watch 24h | saves | shares | reach 48h | shares 48h | same-day normal Reels avg shares |
@@ -283,7 +330,8 @@ Next experiments
 |---|---|---|---|---|---|---|
 | hakuba-alps-cafe-repost | @linds_wandering (IG, 12× outlier) | 1 Dec 23:25 MYT | 125 (21 h; FB 3 plays) | 1 | 2 | IG +7 that day (not from this) |
 | kitayama-log-raft-repost | @alikainwanderlust (IG, 16.8× outlier) | 2 Dec 10:44 MYT | 124 (10 h; FB 1 play) | 0 | 0 | |
-| tokyo-keyakizaka-lights-repost | @tokyo.journal (IG, 30× outlier; Christmas lights, Keyakizaka) | expected 3 Dec 07:35 MYT | | | | |
+| tokyo-keyakizaka-lights-repost | @tokyo.journal (IG, 30× outlier; Christmas lights, Keyakizaka) | 3 Dec 10:42 MYT | 129 (18 h; 3.5 s; FB 25 plays at 1 h, FB posted 19:16) | 1 | 0 | IG +9 that day (not from this) |
+- VERDICT 3 Dec: 3 of 3 reposts at 125–129 → STOP (PERF P6).
 
 - (3 Dec 17:00 run) queued sapporo-3-snowy-day-trips (Hokkaido LIST, playful-choice hook) and shin-osaka-to-kyoto-580-or-1450 (transport LIST, money-contrast hook): log 24 h reach/watch/saves.
 

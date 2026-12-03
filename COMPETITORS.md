@@ -10,16 +10,17 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 | 1 | @japan.explores | 2.5M | big aggregator (reposts creators, hotel links) | 2 Dec |
 | 2 | @tokyocheapo | 299K | Tokyo news/tips publisher | 2 Dec |
 | 3 | @tabimawari | 34K | small creator / trip planner (Osaka/Kansai often) | 2 Dec |
-| 4 | @japan_walker_ | 2.1M | big visual account | 30 Nov |
+| 4 | @japan_walker_ | 2.1M | big visual account | 3 Dec |
 | 5 | @paolofromtokyo | 167K | creator, Tokyo (1 Reel since Sept → candidate to drop) | 30 Nov |
-| 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check) | 30 Nov |
-| 7 | @visitjapanjp | 665K | official tourism (many Reels look boosted) | 30 Nov |
+| 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check; 3 Dec still none → check weekly only) | 3 Dec |
+| 7 | @visitjapanjp | 665K | official tourism (many Reels look boosted) | 3 Dec |
 | 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 1 Dec |
 | 9 | @japantravelcom | 393K | publisher + creator collabs | 1 Dec |
 | 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 1 Dec |
 | 11 | @kfclovesyou | 23K | small creator (Kirstie), Japan food with prices; often collabs with @japan.explores | 2 Dec (NEW) |
 | 12 | (find 1 more small fast-growing English account; @osakafinder checked 26 Nov = private, 0 posts → dropped) | | | |
-Next rotation (3 Dec): #4 @japan_walker_, #5 @paolofromtokyo, #6 @abroadinjapan, #7 @visitjapanjp (+ find 1 new small account). 4 Dec: #8–#11.
+Next rotation (4 Dec): #8 @tokyo.explores, #9 @japantravelcom, #10 @mainichilatte, #11 @kfclovesyou (+ re-check @tokyocheapo DgbowHBTh9n Christmas markets; still find 1 new small account — not done 3 Dec). 5 Dec: #1–#3. #5 @paolofromtokyo and #6 @abroadinjapan: weekly only (almost no new Reels).
+FB pages: Japan Wonder Travel dormant since 2025 (drop); GaijinPot posts are resident-focused news/promos with ~0 reactions (low value for our style).
 FB pages for text samples (found 30 Nov via FB page search, read-only): japan-guide.com (facebook.com/japanguidecom, 104K, active) is the best new one; Kyoto Japan Travel Guide, Japan Hoppers, JapanFor2 are dormant/dead (don't revisit).
 Handles marked "verify" come from web lists and haven't been opened yet; replace any that turn out non-English or inactive.
 
@@ -54,6 +55,11 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - 2 Dec · @tokyocheapo (299K) · median ~72K · new DgbowHBTh9n 20.6K at ~8 h = movie-quote joke opener + 7 Christmas markets each with dates + price/free in the caption (same idea as our "Tokyo: 3 free Christmas markets", 420 reach) · too young; re-check 4 Dec. "Is back"/mascot meetup 162K still the recent top.
 - 2 Dec · @tabimawari (34K) · no new Reels since 29 Nov; Kifune "away from the busiest spots" grew 136K → 164K (~30× median ~5K).
 - 2 Dec · @kfclovesyou (23K, NEW, small creator) · median ~6K · Df0rlhgAz5f 43.4K (~7×) = one seasonal smoothie in Kyoto + "¥880 ($5.52)" + 📍 address; DgFwqgey1eJ 37K (~6×) = gyukatsu "must-eat" + 1-line how it works (you sear each slice yourself) · lowest 1.3–1.7K = birthday day-in-my-life and a history-first sweet ("<sweet> has roots going back centuries…") · learning: ONE dish + exact price (¥ and $) + pin beats personal vlogs and history-first openers → our food LISTs should show the price on every pick (PERF E15).
+
+- 3 Dec · @japan_walker_ (2.1M) · recent median ~100K (3 pinned excluded) · no new outlier: newest Reels 71.5K–132K (≈ 0.7–1.3×); the Engyoji "next to the famous castle, add this temple" Reel grew 218K → 243K (still the recent top, ~2.4×) · learning: nothing new; the "near the famous X, add Y" winner keeps growing a week later.
+- 3 Dec · @visitjapanjp (665K) · grid views 148K–411K on most Reels (boosted look); newest DgcLxkzB-8O 18.9K (young) · no format learning (likes not read this run).
+- 3 Dec · @abroadinjapan (456K) · no new Reels since the 25 Nov check (top grid = old pinned hits) → weekly check only.
+- 3 Dec · OWN-ACCOUNT note for the producers: our Fukuoka "4 local rules" (996 / 13.5 s in 8 h) vs our Fukuoka "5 things to know" stalls (212 / 9.8 s) = same city/topic, "rules" framing ~4.7× faster (n = 1; E17).
 
 ## Patterns seen (need ≥ 2 accounts before calling it a pattern)
 - Timely/seasonal "is back / this week / dates inside" beats evergreen (Tokyo Cheapo 2/2 top Reels + FB; mainichilatte dated event 3×; our own Christmas-markets Reel 817). PATTERN (26 Nov).
