@@ -285,6 +285,8 @@ Next experiments
 | kitayama-log-raft-repost | @alikainwanderlust (IG, 16.8× outlier) | 2 Dec 10:44 MYT | 124 (10 h; FB 1 play) | 0 | 0 | |
 | tokyo-keyakizaka-lights-repost | @tokyo.journal (IG, 30× outlier; Christmas lights, Keyakizaka) | expected 3 Dec 07:35 MYT | | | | |
 
+- (3 Dec 17:00 run) queued sapporo-3-snowy-day-trips (Hokkaido LIST, playful-choice hook) and shin-osaka-to-kyoto-580-or-1450 (transport LIST, money-contrast hook): log 24 h reach/watch/saves.
+
 ## JAPAN FUN NEWS (started 2 Dec; 1 news Reel + 1 news FB text post a day; compare reach/saves/shares/comments with same-day own Reels)
 | slug | story | source | queued | posted | reach 24h | saves | shares | comments |
 |---|---|---|---|---|---|---|---|---|

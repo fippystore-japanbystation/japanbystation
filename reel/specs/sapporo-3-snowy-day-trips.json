@@ -1,0 +1,254 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-3-snowy-day-trips",
+ "keyword": "ASAHIKAWA",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "season": true,
+ "emph": [
+  "penguins",
+  "Otaru",
+  "Jozankei",
+  "booking",
+  "8 am"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Asahikawa",
+  "Asahiyama",
+  "Otaru",
+  "Jozankei",
+  "Hoheikyo",
+  "ASAHIKAWA"
+ ],
+ "guide": "sapporo-extra-day-otaru-jozankei-asahikawa",
+ "promise": "With one spare day in Sapporo this winter you can watch king penguins walk in the snow in Asahikawa, see Otaru's snowy canal light up, or soak in Jozankei's hot-spring valley; here is what each takes and the two rules (book the Jozankei bus the day before, start early for the zoo).",
+ "hook_candidates": [
+  {
+   "hook": "Sapporo: penguins, onsen or a snowy canal?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Sapporo: 3 snowy day trips",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Hokkaido: penguins walking in the snow",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "One extra day in Sapporo?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 2
+  },
+  {
+   "hook": "Sapporo day trip: most people miss Jozankei",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 3
+  }
+ ],
+ "hook_type": "PLAYFUL CHOICE (3 options) + WINTER",
+ "opening_type": "a question with the answer list right after",
+ "hook": {
+  "tag": "SAPPORO, HOKKAIDO",
+  "lines": [
+   "Sapporo: penguins,",
+   "onsen or",
+   "a snowy canal?"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo: penguins,|onsen or|a snowy canal?",
+  "category": "DAY TRIPS FROM SAPPORO",
+  "color": "sky",
+  "clip": "cv_sx_17.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sx_13.jpg"
+    ],
+    [
+     "sx_08.jpg"
+    ],
+    [
+     "sx_ot_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One spare day in Sapporo: penguins, a hot spring, or a snowy canal? Here's what each trip takes.",
+     "One spare day in Sapporo: penguins, a hot spring, or a snowy canal? Here's what each trip takes."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sx_17.jpg"
+    ],
+    [
+     "sx_11.jpg"
+    ],
+    [
+     "sx_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: in Asahikawa, king penguins walk through the snow at Asahiyama Zoo, from about late December. The Lilac train gets you there in eighty-five minutes.",
+     "One: in Asahikawa, king penguins walk through the snow at Asahiyama Zoo, from about late December. The Lilac train gets you there in eighty-five minutes."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Penguins in the snow",
+    "small": "Asahikawa · 85 min by train"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sx_05.jpg"
+    ],
+    [
+     "sx_ot_03.jpg"
+    ],
+    [
+     "sx_01.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Otaru is the easy yes. It's forty-one minutes and 800 yen by train, and the canal's gas lamps come on at dusk.",
+     "Two: Otaru is the easy yes. It's forty-one minutes and 800 yen by train, and the canal's gas lamps come on at dusk."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Otaru's snowy canal",
+    "small": "41 min · ¥800 by train"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sx_06.jpg"
+    ],
+    [
+     "sx_07.jpg"
+    ],
+    [
+     "sx_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Jozankei, a hot-spring valley about an hour south. The Kappa Liner bus runs only with a booking, so book by five p.m. the day before.",
+     "Three: Jozankei, a hot-spring valley about an hour south. The Kappa Liner bus runs only with a booking, so book by five p.m. the day before."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Jozankei hot springs",
+    "small": "book the bus the day before"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sx_12.jpg"
+    ],
+    [
+     "sx_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: in winter the zoo closes at three thirty, so take the 8 am train.",
+     "Four: in winter the zoo closes at three thirty, so take the 8 am train."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Zoo closes 3:30 pm",
+    "small": "take the 8 am train"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sx_ot_00.jpg"
+    ],
+    [
+     "sx_16.jpg"
+    ],
+    [
+     "sx_ot_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment ASAHIKAWA for our free guide to day trips from Sapporo,",
+     "Comment ASAHIKAWA for our free guide to day trips from Sapporo,"
+    ],
+    [
+     "including the zoo ticket that covers two days, and an onsen known for its curry.",
+     "including the zoo ticket that covers two days, and an onsen known for its curry."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo: penguins, onsen or a snowy canal? 🐧♨️❄️\nOne spare day? Save this.\n\n1️⃣ Penguins in the snow\n🐧 King penguins walk through the snow\nat Asahiyama Zoo, Asahikawa.\n📅 From about late December, 11:00 and 14:30.\n🚆 Lilac train: 85 min from Sapporo.\n\n2️⃣ Otaru's snowy canal\n🚆 41 min and ¥800 by train.\n🏮 The canal's gas lamps come on at dusk.\n🌙 Last train back after 23:00.\n\n3️⃣ Jozankei hot springs\n♨️ A hot-spring valley about an hour south.\n🚌 Kappa Liner bus, ¥1,700 one way.\n📲 Booking only: by 17:00 the day before.\n\n4️⃣ Zoo closes at 15:30 in winter\n⏰ Take the 8:00 train from Sapporo.\n\n💬 Comment ASAHIKAWA for our free guide\nto day trips from Sapporo, including\nthe zoo ticket that covers two days\nand an onsen known for its curry.\n\n👫 Send this to whoever's coming to Hokkaido with you.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#sapporo #hokkaido #asahikawa #asahiyamazoo #otaru #jozankei #hokkaidowinter #japanwinter #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/sapporo-extra-day-otaru-jozankei-asahikawa"
+}

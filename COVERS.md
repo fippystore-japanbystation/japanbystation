@@ -86,3 +86,5 @@ nagoya-christmas-lights-know-before: cv_nx_o2 MIRAI TOWER + lit sphere, SAKAE Ch
 sapporo-station-food-no-snow: cv_sf_u1 Murakami sea urchin bowl, portrait crop (Wikimedia, Totti, CC BY-SA 4.0)
 hakone-ropeway-winter-know-before: cv_hk_r09 Hakone Ropeway gondola over Owakudani's steam, Oct 2017 (Wikimedia, TLV and more, CC BY 2.0)
 kyoto-station-4-foods-before-train: cv_ky_a01 Honke Daiichi Asahi tokusei ramen, Takabashi main shop (Wikimedia, Kansai explorer, CC BY-SA 3.0)
+sapporo-3-snowy-day-trips: cv_sx_17 king penguins + chick on the first penguin walk of 28 Dec 2019, Asahiyama Zoo (Wikimedia, なよろ, CC BY-SA 4.0)
+shin-osaka-to-kyoto-580-or-1450: cv_sk_08 N700 Shinkansen leaving Shin-Osaka, Jan 2020 (Wikimedia, brian25_tw, CC BY-SA 2.0)

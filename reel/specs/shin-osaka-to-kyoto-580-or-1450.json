@@ -1,0 +1,283 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shin-osaka-to-kyoto-580-or-1450",
+ "keyword": "RAPID",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "580 yen",
+  "1,450",
+  "HARUKA",
+  "Karasuma",
+  "reserved"
+ ],
+ "pronounce": [
+  "Shin-Osaka",
+  "Kyoto",
+  "Karasuma",
+  "Hachijo",
+  "Nozomi",
+  "Hikari",
+  "Kodama",
+  "Haruka",
+  "Shinkansen"
+ ],
+ "guide": "shin-osaka-to-kyoto-station",
+ "promise": "Going from Shin-Osaka to Kyoto, most people should take the JR Special Rapid (24 min, ¥580); the Shinkansen is 11 minutes faster for ¥870 more, and there are three traps to know: limited expresses on the same line need an extra ticket, the two trains arrive on opposite sides of Kyoto Station, and every Nozomi seat is reserved 25 Dec–5 Jan.",
+ "hook_candidates": [
+  {
+   "hook": "Shin-Osaka to Kyoto: ¥580 or ¥1,450?",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Osaka to Kyoto in 13 minutes",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Kyoto: don't board this train on a ¥580 ticket",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Shin-Osaka to Kyoto: 5 things to know",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Kyoto by bullet train? Pay ¥870 to save 11 min",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  }
+ ],
+ "hook_type": "MONEY CONTRAST (two prices)",
+ "opening_type": "a contrast",
+ "hook": {
+  "tag": "SHIN-OSAKA TO KYOTO",
+  "lines": [
+   "Shin-Osaka to Kyoto:",
+   "¥580 or ¥1,450?"
+  ]
+ },
+ "cover": {
+  "title": "Shin-Osaka to Kyoto:|¥580 or ¥1,450?",
+  "category": "OSAKA TO KYOTO BY TRAIN",
+  "color": "coral",
+  "clip": "cv_sk_08.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_02.jpg"
+    ],
+    [
+     "sk_10.jpg"
+    ],
+    [
+     "sk_23.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shin-Osaka to Kyoto: 580 yen, or 1,450? Five things to know.",
+     "Shin-Osaka to Kyoto: 580 yen, or 1,450? Five things to know."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_06.jpg"
+    ],
+    [
+     "sk_04.jpg"
+    ],
+    [
+     "sk_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the JR Special Rapid takes twenty-four minutes, for 580 yen. Four an hour, just tap your IC card.",
+     "One: the JR Special Rapid takes twenty-four minutes, for 580 yen. Four an hour, just tap your IC card."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Special Rapid",
+    "small": "24 min · ¥580 · 4 an hour"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_08.jpg"
+    ],
+    [
+     "sk_09.jpg"
+    ],
+    [
+     "sk_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the Shinkansen takes about thirteen minutes, for 1,450 yen unreserved. Eleven minutes faster, for 870 yen more.",
+     "Two: the Shinkansen takes about thirteen minutes, for 1,450 yen unreserved. Eleven minutes faster, for 870 yen more."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Shinkansen",
+    "small": "13–14 min · ¥1,450 unreserved"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk_13.jpg"
+    ],
+    [
+     "sk_12.jpg"
+    ],
+    [
+     "sk_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the HARUKA and the Thunderbird use the same tracks, but need an extra ticket. Let them go.",
+     "Three: the HARUKA and the Thunderbird use the same tracks, but need an extra ticket. Let them go."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Don't board HARUKA",
+    "small": "needs an extra ticket"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sk_15.jpg"
+    ],
+    [
+     "sk_17.jpg"
+    ],
+    [
+     "sk_19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: the Special Rapid arrives on the Karasuma side, by the city buses. The Shinkansen arrives on the Hachijo side.",
+     "Four: the Special Rapid arrives on the Karasuma side, by the city buses. The Shinkansen arrives on the Hachijo side."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Opposite sides",
+    "small": "Rapid: Karasuma · Shinkansen: Hachijo"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "sk_20.jpg"
+    ],
+    [
+     "sk_21.jpg"
+    ],
+    [
+     "sk_22.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five: from the twenty-fifth of December to the fifth of January, every Nozomi seat is reserved.",
+     "Five: from the twenty-fifth of December to the fifth of January, every Nozomi seat is reserved."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "5",
+    "title": "Nozomi all reserved",
+    "small": "25 Dec–5 Jan"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk_03.jpg"
+    ],
+    [
+     "sk_05.jpg"
+    ],
+    [
+     "sk_18.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment RAPID for our free guide to Shin-Osaka to Kyoto,",
+     "Comment RAPID for our free guide to Shin-Osaka to Kyoto,"
+    ],
+    [
+     "including the 600-yen reclining seat on the Special Rapid.",
+     "including the 600-yen reclining seat on the Special Rapid."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shin-Osaka to Kyoto: ¥580 or ¥1,450? 🚆\nSave this before your Kyoto day.\n\n1️⃣ Special Rapid\n⏱️ 24 min for ¥580.\n🔁 Four an hour. Just tap your IC card.\n\n2️⃣ Shinkansen\n⚡ 13–14 min, ¥1,450 unreserved.\n💴 11 min faster for ¥870 more.\n\n3️⃣ Don't board the HARUKA\n🚫 HARUKA and Thunderbird use the same tracks.\n🎫 They need an extra limited express ticket.\n\n4️⃣ Opposite sides of Kyoto Station\n🚌 Special Rapid: Karasuma side, by the buses.\n🚄 Shinkansen: Hachijo side.\n\n5️⃣ Holiday rule\n📅 25 Dec–5 Jan: every Nozomi seat is reserved.\n🪑 Hikari and Kodama keep unreserved cars.\n\n💬 Comment RAPID for our free guide\nto Shin-Osaka to Kyoto, including the\n¥600 reclining seat on the Special Rapid.\n\n👫 Tag the friend who always books the bullet train.\nFollow @japanbystation for a new Japan tip every day 🇯🇵\n\n#shinosaka #kyoto #kyotostation #osaka #shinkansen #jrwest #kansai #japantrains #japantravel #japantrip #visitjapan\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/shin-osaka-to-kyoto-station"
+}
