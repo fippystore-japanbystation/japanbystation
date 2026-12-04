@@ -1,0 +1,164 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-8-japan-train-manners",
+ "keyword": "",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "phone calls",
+  "backpack",
+  "priority seats"
+ ],
+ "pronounce": [
+  "manner"
+ ],
+ "promise": "Three Japan train manners locals notice: no phone calls on the train (set your phone to silent, 'manner mode'); take your backpack off and hold it in front or put it on the rack; leave the priority seats for older, pregnant or disabled passengers and people with small children.",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #8",
+  "lines": [
+   "Japan trains:",
+   "3 rules locals",
+   "notice"
+  ]
+ },
+ "cover": {
+  "title": "Japan trains:|3 rules locals|notice",
+  "category": "JAPAN TRAVEL MISTAKES #8",
+  "color": "coral",
+  "clip": "l8_uff1bbd0b.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l8_uff1bbd0b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan trains: three rules locals notice.",
+     "Japan trains: 3 rules locals notice."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l8_ud2856802.jpg"
+    ],
+    [
+     "l8_ucbfd3653.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: no phone calls on the train.",
+     "One: no phone calls on the train."
+    ],
+    [
+     "Put your phone on silent. Locals call it manner mode.",
+     "Put your phone on silent. Locals call it manner mode."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "No phone calls",
+    "small": "silent = 'manner mode'"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l8_ue65d3751.jpg"
+    ],
+    [
+     "l8_ue65d3751_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take your backpack off.",
+     "Two: take your backpack off."
+    ],
+    [
+     "Hold it in front, or put it on the rack.",
+     "Hold it in front, or put it on the rack."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Backpack off",
+    "small": "in front, or on the rack"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l8_u15233e9c.jpg"
+    ],
+    [
+     "l8_u15233e9c_v2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: leave the priority seats free.",
+     "Three: leave the priority seats free."
+    ],
+    [
+     "They're for older or pregnant passengers, and small kids.",
+     "They're for older or pregnant passengers, and small kids."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Priority seats",
+    "small": "leave them for those who need them"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l8_ucbfd3653_v3.jpg"
+    ],
+    [
+     "l8_ucbfd3653_v3_v4.jpg"
+    ],
+    [
+     "l8_ucbfd3653_v3_v5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us. Your future self on that train says thank you.",
+     "Follow us. Your future self on that train says thank you."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan trains: 3 rules locals notice.\nJapan Travel Mistakes #8\n\n1️⃣ No phone calls on the train\n📵 Put your phone on silent (\"manner mode\").\n\n2️⃣ Take your backpack off\n🎒 Hold it in front, or put it on the rack.\n\n3️⃣ Leave the priority seats free\n💺 For older, pregnant or disabled passengers and people with small kids.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us. Your future self on that train says thank you.\n\n📷 Tim Adams (CC BY 3.0), MaedaAkihiko (CC BY-SA 4.0), Rsa (CC BY-SA 3.0), ja:user:STTrain (Public domain), Syced (CC0), via Wikimedia Commons\n\n#Tokyo #TokyoMetro #JapanTrains #Japan #JapanTravel #JapanTravelTips #JapanEtiquette #VisitJapan #TravelMistakes",
+ "noguide": true
+}

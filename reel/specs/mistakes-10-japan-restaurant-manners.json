@@ -1,0 +1,164 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-10-japan-restaurant-manners",
+ "keyword": "",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "no tipping",
+  "hands",
+  "chopsticks"
+ ],
+ "pronounce": [
+  "oshibori"
+ ],
+ "promise": "Three Japan restaurant mistakes: tipping (there is no tipping in Japan; good service is included); using the oshibori wet towel on your face (it's for your hands); standing chopsticks upright in rice or passing food chopstick to chopstick (both are funeral customs).",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #10",
+  "lines": [
+   "Japan restaurants:",
+   "3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Japan restaurants:|3 mistakes|to avoid",
+  "category": "JAPAN TRAVEL MISTAKES #10",
+  "color": "coral",
+  "clip": "l10_u9ec17925.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l10_u9ec17925.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan restaurants: three mistakes to avoid.",
+     "Japan restaurants: 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l10_u26ae1f89.jpg"
+    ],
+    [
+     "l10_u3df924bc.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't leave a tip.",
+     "One: don't leave a tip."
+    ],
+    [
+     "There's no tipping in Japan. Good service is included.",
+     "There's no tipping in Japan. Good service is included."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "No tipping",
+    "small": "service is included"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l10_u1c432fa6.jpg"
+    ],
+    [
+     "l10_u27200fe5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the wet towel is for your hands.",
+     "Two: the wet towel is for your hands."
+    ],
+    [
+     "It's called oshibori. Not for your face.",
+     "It's called oshibori. Not for your face."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Oshibori: hands only",
+    "small": "not for your face"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l10_u3df924bc_a.jpg"
+    ],
+    [
+     "l10_u3df924bc_b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: never stand chopsticks up in your rice.",
+     "Three: never stand chopsticks up in your rice."
+    ],
+    [
+     "Or pass food chopstick to chopstick. Both are funeral customs.",
+     "Or pass food chopstick to chopstick. Both are funeral customs."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Chopsticks never upright",
+    "small": "a funeral custom"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l10_ud8f12026.jpg"
+    ],
+    [
+     "l10_u9ec17925_c.jpg"
+    ],
+    [
+     "l10_u26ae1f89_d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us, or we'll be sad. Very politely sad.",
+     "Follow us, or we'll be sad. Very politely sad."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan restaurants: 3 mistakes to avoid.\nJapan Travel Mistakes #10\n\n1️⃣ Don't leave a tip\n💴 There's no tipping in Japan. Good service is included.\n\n2️⃣ The wet towel is for your hands\n🧻 It's called oshibori. Not for your face.\n\n3️⃣ Never stand chopsticks in your rice\n🥢 Or pass food chopstick to chopstick: both are funeral customs.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us, or we'll be sad. Very politely sad.\n\n📷 Mr.ちゅらさん (CC BY-SA 4.0), Geoffreyrabbit (CC BY-SA 4.0), syvwlch (CC BY 2.0), whity (CC BY 2.0), Chris 73 (CC BY-SA 3.0), Cassiopeia sweet (Public domain), Naha Mama Pavilionz (CC0), via Wikimedia Commons\n\n#JapaneseFood #JapanFood #Japan #JapanTravel #JapanTravelTips #JapanEtiquette #VisitJapan #TravelMistakes",
+ "noguide": true
+}

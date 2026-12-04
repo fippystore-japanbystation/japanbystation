@@ -1,0 +1,165 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-7-japan-street-rules",
+ "keyword": "",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "walking",
+  "bin",
+  "smoking areas"
+ ],
+ "pronounce": [
+  "Kamakura",
+  "Komachi"
+ ],
+ "promise": "Three Japan street rules tourists break: eating while walking (some towns, like Kamakura, ask visitors not to; eat where you bought it); looking for a bin (there are very few public bins, so carry a small bag for your rubbish); smoking on the street (many city areas only allow it in marked smoking areas).",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #7",
+  "lines": [
+   "Japan streets:",
+   "3 rules tourists",
+   "break"
+  ]
+ },
+ "cover": {
+  "title": "Japan streets:|3 rules tourists|break",
+  "category": "JAPAN TRAVEL MISTAKES #7",
+  "color": "coral",
+  "clip": "l7_u90cbc6c0.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l7_u90cbc6c0.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan streets: three rules tourists break.",
+     "Japan streets: 3 rules tourists break."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l7_u6b5fe774.jpg"
+    ],
+    [
+     "l7_u90cbc6c0_k.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't eat while you walk.",
+     "One: don't eat while you walk."
+    ],
+    [
+     "Eat where you bought it. Some towns, like Kamakura, ask you to.",
+     "Eat where you bought it. Some towns, like Kamakura, ask you to."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Don't eat while walking",
+    "small": "eat where you bought it"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l7_u45e40db7.jpg"
+    ],
+    [
+     "l7_ufd1c0691.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: public bins are rare.",
+     "Two: public bins are rare."
+    ],
+    [
+     "Carry a small bag for your rubbish.",
+     "Carry a small bag for your rubbish."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bins are rare",
+    "small": "carry a small rubbish bag"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l7_ub6ba2c53.jpg"
+    ],
+    [
+     "l7_ufb7d0d21.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't smoke on the street.",
+     "Three: don't smoke on the street."
+    ],
+    [
+     "Many areas only allow it in marked smoking spots.",
+     "Many areas only allow it in marked smoking spots."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Smoke only in smoking areas",
+    "small": "street smoking is banned in many areas"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l7_u50f1f9a6.jpg"
+    ],
+    [
+     "l7_uc6dce8cc.jpg"
+    ],
+    [
+     "l7_u66412e0c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow, or the next trap gets you first.",
+     "Follow, or the next trap gets you first."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan streets: 3 rules tourists break.\nJapan Travel Mistakes #7\n\n1️⃣ Don't eat while you walk\n🍡 Eat where you bought it. Some towns, like Kamakura, ask visitors not to.\n\n2️⃣ Public bins are rare\n🗑️ Carry a small bag and take your rubbish with you.\n\n3️⃣ Don't smoke on the street\n🚭 Many city areas only allow it in marked smoking areas.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow, or the next trap gets you first.\n\n📷 Urashimataro (Public domain), Guilhem Vellut from Annecy, France (CC BY 2.0), Syced (CC0), http://klarititemplateshop.com/ from Sha (CC BY 2.0), Ikusuki (CC BY 2.0), Nesnad (CC BY 4.0), Laurent Neyssensas from Nantes, France (CC BY 2.0), Jorge (CC BY 2.0), via Wikimedia Commons\n\n#Kamakura #Tokyo #Japan #JapanTravel #JapanTravelTips #JapanEtiquette #VisitJapan #TravelMistakes",
+ "noguide": true
+}

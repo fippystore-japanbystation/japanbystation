@@ -1,0 +1,165 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-9-japan-shrine-manners",
+ "keyword": "",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "middle",
+  "ladle",
+  "clap twice"
+ ],
+ "pronounce": [
+  "temizuya",
+  "Inari"
+ ],
+ "promise": "Three Japan shrine mistakes: walking down the middle of the path (the centre is said to be for the gods, so walk at the side); drinking from the purification ladle (rinse your left hand, right hand, then your mouth from your cupped palm); clapping at the wrong time (at a shrine: bow twice, clap twice, bow once).",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #9",
+  "lines": [
+   "Japan shrines:",
+   "3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Japan shrines:|3 mistakes|to avoid",
+  "category": "JAPAN TRAVEL MISTAKES #9",
+  "color": "coral",
+  "clip": "l9_u04983253.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l9_u04983253.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan shrines: three mistakes to avoid.",
+     "Japan shrines: 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l9_u9b37d0cf.jpg"
+    ],
+    [
+     "l9_u865fe14c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't walk down the middle of the path.",
+     "One: don't walk down the middle of the path."
+    ],
+    [
+     "The centre is said to be for the gods. Walk at the side.",
+     "The centre is said to be for the gods. Walk at the side."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Walk at the side",
+    "small": "the centre is for the gods"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l9_u22de5638.jpg"
+    ],
+    [
+     "l9_u4053b825.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: never drink from the water ladle.",
+     "Two: never drink from the water ladle."
+    ],
+    [
+     "Rinse your hands, then your mouth from your palm.",
+     "Rinse your hands, then your mouth from your palm."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Don't drink from the ladle",
+    "small": "hands first, then mouth from your palm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l9_ucca49383.jpg"
+    ],
+    [
+     "l9_uc5a871be.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: at a shrine, bow twice, clap twice, bow once.",
+     "Three: at a shrine, bow twice, clap twice, bow once."
+    ],
+    [
+     "At a temple, you don't clap.",
+     "At a temple, you don't clap."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Bow 2, clap 2, bow 1",
+    "small": "temples: no clapping"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l9_u264299b5.jpg"
+    ],
+    [
+     "l9_udb51a7d7.jpg"
+    ],
+    [
+     "l9_u0dc38783.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Not following yet? Even the fox statues look disappointed.",
+     "Not following yet? Even the fox statues look disappointed."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan shrines: 3 mistakes to avoid.\nJapan Travel Mistakes #9\n\n1️⃣ Walk at the side of the path\n⛩️ The centre is said to be for the gods.\n\n2️⃣ Never drink from the water ladle\n💧 Rinse your left hand, right hand, then your mouth from your palm.\n\n3️⃣ Bow twice, clap twice, bow once\n🙏 That's at a shrine. At a temple, you don't clap.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Not following yet? Even the fox statues look disappointed.\n\n📷 Basile Morin (CC BY-SA 4.0), Josep M. Gracia (CC BY-SA 4.0), foooomio (CC BY 2.0), Hyppolyte de Saint-Rambert (CC BY 4.0), Jakub Hałun (CC BY 4.0), Balon Greyjoy (CC0), Luka Peternel (CC BY-SA 4.0), via Wikimedia Commons\n\n#Kyoto #FushimiInari #Shrine #Japan #JapanTravel #JapanTravelTips #JapanEtiquette #VisitJapan #TravelMistakes",
+ "noguide": true
+}
