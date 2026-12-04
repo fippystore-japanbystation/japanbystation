@@ -1,0 +1,204 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "namba-osaka-4-classics-cash-ready",
+ "keyword": "TAKOYAKI",
+ "guide": "food-near-namba-station",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "500 yen",
+  "cash",
+  "no noodles",
+  "23:00"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Namba",
+  "takoyaki",
+  "Wanaka",
+  "Jiyuken",
+  "Chitose",
+  "nikusui",
+  "udon",
+  "okonomiyaki",
+  "Chibo",
+  "Dotonbori"
+ ],
+ "promise": "Near Namba Station, four Osaka classics, three of them cash only: Wanaka takoyaki from ¥500, open every day of the year; Jiyuken's curry mixed into the rice with a raw egg on top, under ¥1,000; Chitose's nikusui, beef and tofu in udon broth with no noodles, lunch only; Chibo okonomiyaki over four floors on Dotonbori, open to 23:00.",
+ "hook_type": "NUMBER + WARNING (4 classics, cash only)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "NAMBA, OSAKA",
+  "lines": [
+   "Osaka Namba:",
+   "4 classics,",
+   "bring cash"
+  ]
+ },
+ "cover": {
+  "title": "Osaka Namba:|4 classics,|bring cash",
+  "category": "NAMBA, OSAKA",
+  "color": "coral",
+  "clip": "nb_u52490960.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nb_u52490960.jpg"
+    ],
+    [
+     "nb_jiyukennam2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka Namba: four classics. Bring cash.",
+     "Osaka Namba: 4 classics. Bring cash."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nb_takoyakido0.jpg"
+    ],
+    [
+     "nb_takoyakido1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: takoyaki at Wanaka, from 500 yen.",
+     "One: takoyaki at Wanaka, from ¥500."
+    ],
+    [
+     "Open every day of the year, cash only.",
+     "Open every day of the year, cash only."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Takoyaki from ¥500",
+    "small": "Wanaka · cash only"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nb_jiyukennam0.jpg"
+    ],
+    [
+     "nb_jiyukennam1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Jiyuken's curry, mixed into the rice.",
+     "Two: Jiyuken's curry, mixed into the rice."
+    ],
+    [
+     "A raw egg on top, under 1,000 yen.",
+     "A raw egg on top, under ¥1,000."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Mixed curry, raw egg",
+    "small": "Jiyuken · cash only"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nb_chitosehon0.jpg"
+    ],
+    [
+     "nb_chitosehon1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: nikusui at Chitose.",
+     "Three: nikusui at Chitose."
+    ],
+    [
+     "Beef and tofu in udon broth, with no noodles.",
+     "Beef and tofu in udon broth, with no noodles."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Udon broth, no noodles",
+    "small": "Chitose · lunch only, cash"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "nb_chibodoton0.jpg"
+    ],
+    [
+     "nb_chibodoton1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: okonomiyaki at Chibo, on Dotonbori.",
+     "Four: okonomiyaki at Chibo, on Dotonbori."
+    ],
+    [
+     "Four floors, open until 11 p.m.",
+     "Four floors, open until 23:00."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Okonomiyaki to 23:00",
+    "small": "Chibo · Dotonbori"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nb_551horaieb0.jpg"
+    ],
+    [
+     "nb_dotonborii0.jpg"
+    ],
+    [
+     "nb_harijugril0.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to food near Namba Station,",
+     "Comment DM for our free guide to food near Namba Station,"
+    ],
+    [
+     "including thirty places, from breakfast at 7 to ramen at 4:30 a.m.",
+     "including 30 places, from breakfast at 7:00 to ramen at 4:30."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka Namba: 4 classics, bring cash 🐙💴\nSave this for your Osaka trip.\n\n1️⃣ Takoyaki from ¥500\n🐙 Wanaka, on the Sennichimae side.\n💴 Open every day of the year, cash only.\n\n2️⃣ Mixed curry, raw egg\n🍛 Jiyuken: curry mixed into the rice.\n💴 Under ¥1,000, cash only.\n\n3️⃣ Udon broth, no noodles\n🍲 Chitose's nikusui: beef and tofu in udon broth.\n⏰ Lunch only, cash only.\n\n4️⃣ Okonomiyaki until 23:00\n🍳 Chibo, four floors on Dotonbori.\n\n💬 Comment DM for our free guide\nto food near Namba Station, including\n30 places, from breakfast at 7:00\nto ramen at 4:30.\n\n📷 Choi2451 (CC BY-SA 3.0), nozawana (Flickr) (CC BY 2.0), Miyuki Meinaka (CC BY-SA 4.0), Ogiyoshisan (CC BY-SA 3.0), くろふね (CC BY-SA 4.0), 経済特区 (CC BY-SA 4.0), Mr.ちゅらさん (CC BY-SA 4.0), MIKI Yoshihito (Flickr) (CC BY 2.0), Tokumeigakarinoaoshima (CC BY-SA 4.0), Kiyonobu Ito (Flickr) (CC BY 2.0), 妖精書士 (CC0), via Wikimedia Commons\n\n#Namba #Osaka #OsakaFood #Takoyaki #Okonomiyaki #Dotonbori #JapaneseCurry #JapanFood #JapanTravel #OsakaTravel #VisitJapan"
+}

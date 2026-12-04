@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-station-4-breakfasts-before-8",
+ "keyword": "EKIBEN",
+ "guide": "food-near-tokyo-station",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "5:30",
+  "7:30",
+  "3:45",
+  "1,000 yen"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "ekiben",
+  "Ekibenya",
+  "Matsuri",
+  "Rokurinsha",
+  "tsukemen",
+  "Honnoriya",
+  "onigiri",
+  "karaage",
+  "Fuji",
+  "soba",
+  "Yaesu"
+ ],
+ "promise": "At Tokyo Station, four breakfasts before 8:00: ekiben from all over Japan at Ekibenya Matsuri from 5:30 inside the JR gates; Rokurinsha's morning tsukemen on Tokyo Ramen Street from 7:30; Honnoriya's two onigiri with karaage from 7:00, under ¥1,000; Fuji Soba's kake soba by the Yaesu North exit from 3:45, under ¥1,000.",
+ "hook_type": "TIME + NUMBER (4 breakfasts before 8:00)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "TOKYO STATION",
+  "lines": [
+   "Tokyo Station:",
+   "4 breakfasts",
+   "before 8:00"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo Station:|4 breakfasts|before 8:00",
+  "category": "TOKYO STATION",
+  "color": "coral",
+  "clip": "tb_px34883469.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tb_px34883469.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo Station: four breakfasts before 8 a.m.",
+     "Tokyo Station: 4 breakfasts before 8:00."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tb_101705fe.jpg"
+    ],
+    [
+     "tb_5214ab92.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: ekiben from all over Japan, at Ekibenya Matsuri.",
+     "One: ekiben from all over Japan, at Ekibenya Matsuri."
+    ],
+    [
+     "From 5:30, inside the JR gates.",
+     "From 5:30, inside the JR gates."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ekiben from 5:30",
+    "small": "Ekibenya Matsuri · inside the JR gates"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tb_345c8497.jpg"
+    ],
+    [
+     "tb_38364d43.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: morning tsukemen at Rokurinsha.",
+     "Two: morning tsukemen at Rokurinsha."
+    ],
+    [
+     "On Tokyo Ramen Street, from 7:30.",
+     "On Tokyo Ramen Street, from 7:30."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Dipping noodles at 7:30",
+    "small": "Rokurinsha · Tokyo Ramen Street"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tb_df401472.jpg"
+    ],
+    [
+     "tb_d2dfed8d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: two onigiri with karaage, at Honnoriya.",
+     "Three: two onigiri with karaage, at Honnoriya."
+    ],
+    [
+     "From 7 a.m., under 1,000 yen.",
+     "From 7:00, under ¥1,000."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Onigiri + karaage set",
+    "small": "Honnoriya · from 7:00"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "tb_977353f2.jpg"
+    ],
+    [
+     "tb_ccc93b30.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: standing soba at Fuji Soba.",
+     "Four: standing soba at Fuji Soba."
+    ],
+    [
+     "Open from 3:45 a.m., under 1,000 yen.",
+     "Open from 3:45, under ¥1,000."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Soba from 3:45",
+    "small": "Fuji Soba · Yaesu North exit"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tb_a31ffc90.jpg"
+    ],
+    [
+     "tb_d65f937a.jpg"
+    ],
+    [
+     "tb_993eccdd.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to food at Tokyo Station,",
+     "Comment DM for our free guide to food at Tokyo Station,"
+    ],
+    [
+     "including thirty places by gate, from 5:30 to 11 p.m.",
+     "including 30 places by gate, from 5:30 to 23:00."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo Station: 4 breakfasts before 8:00 🍱☕\nSave this for your early train.\n\n1️⃣ Ekiben from 5:30\n🍱 Ekibenya Matsuri: station bento from all over Japan.\n🎫 Inside the JR gates.\n\n2️⃣ Dipping noodles at 7:30\n🍜 Rokurinsha's morning tsukemen, Tokyo Ramen Street.\n\n3️⃣ Onigiri + karaage from 7:00\n🍙 Honnoriya × Marukome, Gransta B1, under ¥1,000.\n\n4️⃣ Soba from 3:45\n🥢 Fuji Soba by the Yaesu North exit, under ¥1,000.\n\n💬 Comment DM for our free guide\nto food at Tokyo Station, including\n30 places by gate,\nfrom 5:30 to 23:00.\n\n📷 電車(新幹線)でゴー！ (CC0), bryan... (Flickr) (CC BY-SA 2.0), Totti (CC BY-SA 4.0), Guilhem Vellut (Flickr) (CC BY 2.0), tednmiki (Flickr) (CC BY-SA 3.0), 毒島みるく (CC0), Ocdp (CC0), via Wikimedia Commons\n\n#TokyoStation #Tokyo #Ekiben #TokyoFood #Tsukemen #Onigiri #Soba #JapanFood #JapanTravel #TokyoTravel #VisitJapan"
+}

@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "hakata-fukuoka-4-meals-under-1000",
+ "keyword": "MENTAIKO",
+ "guide": "food-near-hakata-station",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "8 a.m.",
+  "midnight",
+  "1,000 yen",
+  "burdock"
+ ],
+ "pronounce": [
+  "Fukuoka",
+  "Hakata",
+  "Uchi",
+  "Tamago",
+  "goboten",
+  "udon",
+  "Maki",
+  "Shin-Shin",
+  "tonkotsu",
+  "Obama",
+  "champon",
+  "Nagasaki"
+ ],
+ "promise": "Near Hakata Station in Fukuoka, four meals under ¥1,000: Uchi no Tamago's raw farm egg over hot rice from 8:00; goboten udon (fried burdock) at Maki no Udon until 23:00; Shin-Shin's thin-noodle tonkotsu ramen until midnight; Nagasaki-style Obama champon at Tetsuzo from 9:00.",
+ "hook_type": "MONEY + NUMBER (4 meals under ¥1,000)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "HAKATA, FUKUOKA",
+  "lines": [
+   "Fukuoka Hakata:",
+   "4 meals",
+   "under ¥1,000"
+  ]
+ },
+ "cover": {
+  "title": "Fukuoka Hakata:|4 meals|under ¥1,000",
+  "category": "HAKATA, FUKUOKA",
+  "color": "coral",
+  "clip": "hk_px29989995.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hk_px29989995.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fukuoka Hakata: four meals under 1,000 yen.",
+     "Fukuoka Hakata: 4 meals under ¥1,000."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hk_dbffa7a7.jpg"
+    ],
+    [
+     "hk_dbffa7a7_b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: egg on rice at Uchi no Tamago, from 8 a.m.",
+     "One: egg on rice at Uchi no Tamago, from 8:00."
+    ],
+    [
+     "A raw farm egg over hot rice.",
+     "A raw farm egg over hot rice."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Egg on rice from 8:00",
+    "small": "Uchi no Tamago · under ¥1,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hk_21a30d27.jpg"
+    ],
+    [
+     "hk_b14135d6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: goboten udon at Maki no Udon.",
+     "Two: goboten udon at Maki no Udon."
+    ],
+    [
+     "Fried burdock on top, until 11 p.m.",
+     "Fried burdock on top, until 23:00."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Udon with fried burdock",
+    "small": "Maki no Udon · until 23:00"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hk_dfd35486.jpg"
+    ],
+    [
+     "hk_7d3ffaef.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Shin-Shin's thin-noodle tonkotsu ramen.",
+     "Three: Shin-Shin's thin-noodle tonkotsu ramen."
+    ],
+    [
+     "Under 1,000 yen, until midnight.",
+     "Under ¥1,000, until midnight."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Tonkotsu ramen to 24:00",
+    "small": "Shin-Shin · DEITOS"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "hk_a12cb59e.jpg"
+    ],
+    [
+     "hk_a12cb59e_b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Obama champon, from Nagasaki.",
+     "Four: Obama champon, from Nagasaki."
+    ],
+    [
+     "Seafood and pork noodles, from 9 a.m.",
+     "Seafood and pork noodles, from 9:00."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Champon from 9:00",
+    "small": "Tetsuzo · under ¥1,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hk_22a78f54.jpg"
+    ],
+    [
+     "hk_c1391182.jpg"
+    ],
+    [
+     "hk_71a0dc57.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to food near Hakata Station,",
+     "Comment DM for our free guide to food near Hakata Station,"
+    ],
+    [
+     "including thirty places, and fourteen open after 10 p.m.",
+     "including 30 places, and 14 open after 22:00."
+    ]
+   ]
+  }
+ ],
+ "caption": "Fukuoka Hakata: 4 meals under ¥1,000 🍜🥚\nSave this for your Fukuoka trip.\n\n1️⃣ Egg on rice from 8:00\n🥚 Uchi no Tamago: raw farm egg over hot rice.\n\n2️⃣ Udon with fried burdock\n🍜 Maki no Udon's goboten udon, until 23:00.\n\n3️⃣ Tonkotsu ramen until midnight\n🍥 Shin-Shin's thin noodles, in DEITOS.\n\n4️⃣ Champon from 9:00\n🍲 Nagasaki-style Obama champon at Tetsuzo.\n\n💬 Comment DM for our free guide\nto food near Hakata Station, including\n30 places,\nand 14 open after 22:00.\n\n📷 Ocdp (CC0), Nissy-KITAQ (CC BY-SA 3.0), Kyoww (Public domain), Warakush (CC BY 4.0), City Foodsters (CC BY 2.0), ノボホショコロトソ (CC BY 4.0), Hykw-a4 (CC BY-SA 3.0), 徳永涼 (CC BY-SA 3.0), nesnad (CC BY 3.0), via Wikimedia Commons\n\n#Hakata #Fukuoka #FukuokaFood #HakataRamen #Udon #Tonkotsu #Champon #JapanFood #JapanTravel #Kyushu #VisitJapan"
+}

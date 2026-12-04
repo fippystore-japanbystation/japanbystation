@@ -1,0 +1,201 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shin-osaka-4-eats-before-shinkansen",
+ "keyword": "SHINKANSEN",
+ "guide": "shin-osaka-station-food-and-lockers",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "9 a.m.",
+  "hot stone",
+  "escalator"
+ ],
+ "pronounce": [
+  "Shin-Osaka",
+  "Shinkansen",
+  "Yokoo",
+  "katsu",
+  "Horai",
+  "Katsugyu",
+  "okonomiyaki",
+  "Kyochabana",
+  "Osaka"
+ ],
+ "promise": "At Shin-Osaka Station, four things to eat before the Shinkansen: Yokoo's beef katsu sandwich inside the Shinkansen gates; 551 Horai pork buns to take away from 9:00 just outside the gates; Kyoto Katsugyu's beef katsu you finish on a small hot stone; Kyochabana okonomiyaki one escalator down from the Shinkansen central gate.",
+ "hook_type": "SITUATION + NUMBER (4 eats before your train)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "SHIN-OSAKA, OSAKA",
+  "lines": [
+   "Shin-Osaka:",
+   "4 eats before",
+   "the Shinkansen"
+  ]
+ },
+ "cover": {
+  "title": "Shin-Osaka:|4 eats before|the Shinkansen",
+  "category": "SHIN-OSAKA, OSAKA",
+  "color": "coral",
+  "clip": "so_u59453155.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "so_u59453155.jpg"
+    ],
+    [
+     "so_px30389540.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shin-Osaka: four things to eat before the Shinkansen.",
+     "Shin-Osaka: 4 things to eat before the Shinkansen."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "so_restaurant0.jpg"
+    ],
+    [
+     "so_restaurant1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a beef katsu sandwich at Yokoo.",
+     "One: a beef katsu sandwich at Yokoo."
+    ],
+    [
+     "It's inside the Shinkansen gates, made for the train.",
+     "It's inside the Shinkansen gates, made for the train."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Beef katsu sandwich",
+    "small": "Yokoo · inside the Shinkansen gates"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "so_551horaiar0.jpg"
+    ],
+    [
+     "so_px27666787.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: five-five-one Horai pork buns.",
+     "Two: 551 Horai pork buns."
+    ],
+    [
+     "Takeaway from 9 a.m., outside the gates.",
+     "Takeaway from 9:00, outside the gates."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Pork buns from 9:00",
+    "small": "551 Horai · takeaway"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "so_gyukatsuky0.jpg"
+    ],
+    [
+     "so_gyukatsuky1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: beef katsu at Katsugyu.",
+     "Three: beef katsu at Katsugyu."
+    ],
+    [
+     "You finish each slice on a small hot stone.",
+     "You finish each slice on a small hot stone."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Beef katsu, hot stone",
+    "small": "Katsugyu · 1 min from the gates"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "so_okonomiyak0.jpg"
+    ],
+    [
+     "so_okonomiyak1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: okonomiyaki at Kyochabana.",
+     "Four: okonomiyaki at Kyochabana."
+    ],
+    [
+     "One escalator down from the Shinkansen gate.",
+     "One escalator down from the Shinkansen gate."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Okonomiyaki on the hotplate",
+    "small": "Kyochabana · 1 escalator down"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "so_grillcapit0.jpg"
+    ],
+    [
+     "so_grillcapit1.jpg"
+    ],
+    [
+     "so_taishusoba0.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to Shin-Osaka Station,",
+     "Comment DM for our free guide to Shin-Osaka Station,"
+    ],
+    [
+     "including thirty places to eat, and where to leave your bags.",
+     "including 30 places to eat, and where to leave your bags."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shin-Osaka: 4 eats before the Shinkansen 🚄🍱\nSave this for your Osaka departure.\n\n1️⃣ Beef katsu sandwich\n🥪 Yokoo, inside the Shinkansen gates.\n🚄 Made to eat on the train.\n\n2️⃣ Pork buns from 9:00\n🥟 551 Horai, Osaka's famous butaman.\n🛍️ Takeaway, just outside the gates.\n\n3️⃣ Beef katsu on a hot stone\n🥩 Kyoto Katsugyu, 1 min from the gates.\n🔥 You finish each slice yourself.\n\n4️⃣ Okonomiyaki on the hotplate\n🍳 Kyochabana, one escalator down\nfrom the Shinkansen central gate.\n\n💬 Comment DM for our free guide\nto Shin-Osaka Station, including\n30 places to eat,\nand where to leave your bags.\n\n📷 brian25_tw (CC BY-SA 2.0), Kykk wiki (CC0), アイス (CC BY-SA 4.0), Gourmet police (CC BY-SA 4.0), RuinDig/Yuki Uchida (CC BY 4.0), Lianguanlun (CC BY 4.0), Dale Cruse (Flickr) (CC BY 2.0), pelican (Flickr) (CC BY-SA 2.0), MaedaAkihiko (CC BY-SA 4.0), jetalone (Flickr) (CC BY 2.0), via Wikimedia Commons\n\n#ShinOsaka #Osaka #Shinkansen #OsakaFood #Gyukatsu #Okonomiyaki #551Horai #JapanFood #JapanTravel #OsakaTravel #VisitJapan"
+}

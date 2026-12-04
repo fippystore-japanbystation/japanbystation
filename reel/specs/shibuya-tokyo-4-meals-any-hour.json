@@ -1,0 +1,205 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shibuya-tokyo-4-meals-any-hour",
+ "keyword": "HACHIKO",
+ "guide": "food-near-shibuya-station",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "7:00",
+  "24 hours",
+  "sweet soy",
+  "1,000 yen"
+ ],
+ "pronounce": [
+  "Shibuya",
+  "Sagatani",
+  "Ichiran",
+  "Niigata",
+  "katsudon",
+  "Tarekatsu",
+  "Bura",
+  "soba",
+  "tonkotsu"
+ ],
+ "promise": "Near Shibuya Station you can eat at any hour: Sagatani's 100% buckwheat soba from 7:00 on weekdays for under ¥1,000; Ichiran's tonkotsu ramen in a one-person booth, open 24 hours; Tarekatsu's Niigata katsudon (thin cutlets in sweet soy, no egg) to 22:30; Bura Bura's soupless abura soba until 7:00, eight seats, every bowl size the same price.",
+ "hook_type": "NUMBER + TIME (4 meals from 7:00 to 7:00)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "SHIBUYA, TOKYO",
+  "lines": [
+   "Tokyo Shibuya:",
+   "4 meals,",
+   "any hour"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo Shibuya:|4 meals,|any hour",
+  "category": "SHIBUYA, TOKYO",
+  "color": "coral",
+  "clip": "sb_px18413827.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sb_px18413827.jpg"
+    ],
+    [
+     "sb_chukamente0.jpg"
+    ],
+    [
+     "sb_chukamente1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo Shibuya: four meals, at any hour.",
+     "Tokyo Shibuya: 4 meals, at any hour."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sb_juwarisoba0.jpg"
+    ],
+    [
+     "sb_juwarisoba1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Sagatani's cold soba, pure buckwheat.",
+     "One: Sagatani's cold soba, pure buckwheat."
+    ],
+    [
+     "From 7 a.m. on weekdays, under 1,000 yen.",
+     "From 7:00 on weekdays, under ¥1,000."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Buckwheat soba from 7:00",
+    "small": "Sagatani · under ¥1,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sb_ichiranshi0.jpg"
+    ],
+    [
+     "sb_ichiranshi1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Ichiran's pork-bone ramen, in a solo booth.",
+     "Two: Ichiran's pork-bone ramen, in a solo booth."
+    ],
+    [
+     "Open 24 hours, across the crossing.",
+     "Open 24 hours, across the crossing."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Ramen in a solo booth",
+    "small": "Ichiran · open 24 hours"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sb_niigatakat0.jpg"
+    ],
+    [
+     "sb_niigatakat1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Tarekatsu's Niigata katsudon.",
+     "Three: Tarekatsu's Niigata katsudon."
+    ],
+    [
+     "Thin cutlets, dipped in sweet soy.",
+     "Thin cutlets, dipped in sweet soy."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Soy-glazed katsudon",
+    "small": "Tarekatsu · until 22:30"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sb_aburasobab0.jpg"
+    ],
+    [
+     "sb_aburasobab1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Bura Bura's soupless noodles.",
+     "Four: Bura Bura's soupless noodles."
+    ],
+    [
+     "Eight seats, open until 7 a.m.",
+     "Eight seats, open until 7:00."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Noodles until 7:00",
+    "small": "Bura Bura · 8 seats"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sb_ramenhayas0.jpg"
+    ],
+    [
+     "sb_ramenhayas1.jpg"
+    ],
+    [
+     "sb_ramenhayas2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to food near Shibuya Station,",
+     "Comment DM for our free guide to food near Shibuya Station,"
+    ],
+    [
+     "including thirty places by exit, and two open 24 hours.",
+     "including 30 places by exit, and 2 open 24 hours."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo Shibuya: 4 meals, any hour 🍜🌙\nSave this for your Shibuya day.\n\n1️⃣ Buckwheat soba from 7:00\n🥢 Sagatani: cold soba, 100% buckwheat.\n💴 Weekdays from 7:00, under ¥1,000.\n\n2️⃣ Ramen in a solo booth\n🍜 Ichiran: pork-bone ramen, one person per booth.\n🕐 Open 24 hours, across the crossing.\n\n3️⃣ Soy-glazed katsudon\n🍱 Tarekatsu: Niigata-style thin cutlets in sweet soy.\n🚉 1 min from the Inokashira Line West exit.\n\n4️⃣ Noodles until 7:00\n🍝 Bura Bura: soupless abura soba, 8 seats.\n🥣 Every bowl size costs the same.\n\n💬 Comment DM for our free guide\nto food near Shibuya Station, including\n30 places by exit,\nand 2 open 24 hours.\n\n📷 RuinDig/Yuki Uchida (CC BY 4.0), Ocdp (CC0), jetalone (CC BY 2.0), SkyChen (CC BY 2.0), Ajay Suresh (CC BY 2.0), Indiana jo (CC0), Totti (CC BY-SA 4.0), Douglas Perkins (CC0), Guilhem Vellut (CC BY 2.0), via Wikimedia Commons\n\n#Shibuya #Tokyo #TokyoFood #ShibuyaFood #Ramen #Soba #Katsudon #TokyoEats #JapanFood #JapanTravel #TokyoTravel #VisitJapan"
+}

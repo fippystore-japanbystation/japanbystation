@@ -11,7 +11,8 @@ INK = (59, 48, 96); CREAM = (255, 250, 243); WHITE = (255, 255, 255); STROKE = (
 COL = {"coral": (255, 125, 94), "mint": (51, 195, 161), "sky": (90, 174, 255), "sun": (255, 194, 61), "lilac": (168, 139, 255), "pink": (255, 141, 182)}
 
 def make(video, t, title, cat, color, kw, out):
-    b = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(t), "-i", video, "-frames:v", "1", "-vf",
+    seek = [] if video.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) else ["-ss", str(t)]   # 4 Dec: -ss on a still image returns no frame
+    b = subprocess.run(["ffmpeg", "-loglevel", "error", *seek, "-i", video, "-frames:v", "1", "-vf",
                         "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920", "-f", "image2pipe", "-vcodec", "png", "-"],
                        capture_output=True, check=True).stdout
     im = Image.open(io.BytesIO(b)).convert("RGB")

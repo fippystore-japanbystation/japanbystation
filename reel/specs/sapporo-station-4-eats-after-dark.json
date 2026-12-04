@@ -1,0 +1,198 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-station-4-eats-after-dark",
+ "keyword": "ZANGI",
+ "guide": "food-near-sapporo-station",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "midnight",
+  "lamb",
+  "under the tracks"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hokkaido",
+  "Matsuo",
+  "Jingisukan",
+  "Kushidori",
+  "yakitori",
+  "Hyakuya",
+  "Saburo",
+  "sashimi"
+ ],
+ "promise": "Near Sapporo Station, four places to eat after dark: Matsuo Jingisukan's marinated lamb on the dome pan until 22:30; Kushidori yakitori until 23:30, 3 min from the North exit; Hyakuya, sashimi and charcoal grill under the JR tracks until 23:30; Saburo's Hokkaido seafood plates until midnight.",
+ "hook_type": "TIME + NUMBER (4 eats after dark)",
+ "opening_type": "a surprising number",
+ "hook": {
+  "tag": "SAPPORO, HOKKAIDO",
+  "lines": [
+   "Sapporo Station:",
+   "4 eats",
+   "after dark"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo Station:|4 eats|after dark",
+  "category": "SAPPORO, HOKKAIDO",
+  "color": "coral",
+  "clip": "sp_px36464847.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sp_px36464847.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Station: four places to eat after dark.",
+     "Sapporo Station: 4 places to eat after dark."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sp_2c696441.jpg"
+    ],
+    [
+     "sp_525932fa.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Matsuo Jingisukan, lamb on a dome-shaped grill.",
+     "One: Matsuo Jingisukan, lamb on a dome-shaped grill."
+    ],
+    [
+     "Hokkaido's own barbecue, until 10:30 p.m.",
+     "Hokkaido's own barbecue, until 22:30."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Lamb on a dome grill",
+    "small": "Matsuo Jingisukan · until 22:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sp_fc4e1efd.jpg"
+    ],
+    [
+     "sp_f55959b4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: yakitori skewers at Kushidori.",
+     "Two: yakitori skewers at Kushidori."
+    ],
+    [
+     "Three minutes from the North exit, until 11:30 p.m.",
+     "3 min from the North exit, until 23:30."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Yakitori to 23:30",
+    "small": "Kushidori · North exit"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sp_0ac12c5b.jpg"
+    ],
+    [
+     "sp_28dfab39.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Hyakuya, right under the JR tracks.",
+     "Three: Hyakuya, right under the JR tracks."
+    ],
+    [
+     "Sashimi and charcoal-grilled plates.",
+     "Sashimi and charcoal-grilled plates."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Under the tracks",
+    "small": "Hyakuya · sashimi + charcoal"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "sp_077bacd8.jpg"
+    ],
+    [
+     "sp_077bacd8_b1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: Hokkaido seafood at Saburo.",
+     "Four: Hokkaido seafood at Saburo."
+    ],
+    [
+     "Scallops and more, until midnight.",
+     "Scallops and more, until midnight."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Seafood until midnight",
+    "small": "Saburo · west side"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sp_ce4aebb8.jpg"
+    ],
+    [
+     "sp_0af8597d.jpg"
+    ],
+    [
+     "sp_20a0620c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to food near Sapporo Station,",
+     "Comment DM for our free guide to food near Sapporo Station,"
+    ],
+    [
+     "including thirty places, from 6:30 breakfast to gyoza at midnight.",
+     "including 30 places, from 6:30 breakfast to gyoza at midnight."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Station: 4 eats after dark 🌙🐑\nSave this for your Hokkaido trip.\n\n1️⃣ Lamb on a dome grill\n🐑 Matsuo Jingisukan, until 22:30.\n\n2️⃣ Yakitori until 23:30\n🍢 Kushidori, 3 min from the North exit.\n\n3️⃣ Under the JR tracks\n🐟 Hyakuya: sashimi and charcoal-grilled plates.\n\n4️⃣ Seafood until midnight\n🦪 Saburo: Hokkaido scallops and more.\n\n💬 Comment DM for our free guide\nto food near Sapporo Station, including\n30 places, from 6:30 breakfast\nto gyoza at midnight.\n\n📷 Totti (CC BY-SA 4.0), Jesper Rautell Balle (CC BY 3.0), Yoshiko Kikuraku (CC BY-SA 4.0), 竹麦魚(Searobin) (CC BY-SA 3.0), Tomomarusan (CC BY 2.5), bryan... (CC BY-SA 2.0), Opqr (CC BY-SA 4.0), ノボホショコロトソ (CC BY 4.0), Sharon Ang (CC0), Francesc Fort (CC BY-SA 4.0), via Wikimedia Commons\n\n#Sapporo #Hokkaido #SapporoFood #Jingisukan #Yakitori #HokkaidoFood #JapanFood #JapanTravel #JapanWinter #VisitJapan"
+}
