@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-4-kyoto-station-wrong-exit",
+ "keyword": "KARASUMA",
+ "guide": "kyoto-station-which-exit",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "230 yen",
+  "2,800 yen",
+  "11 a.m."
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Karasuma",
+  "Hachijo",
+  "Kintetsu",
+  "Nara"
+ ],
+ "promise": "Kyoto Station exit mistakes: city buses (¥230 flat fare) leave from the Karasuma (north) side; airport buses (KIX ¥2,800, about 85–90 min) and Kintetsu trains to Nara are on the Hachijo (south) side; JR Central smart lockers on the Hachijo side start at ¥400 a day with same-day hotel delivery if you drop by 11:00.",
+ "hook_type": "MISTAKE / WARNING (series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #4",
+  "lines": [
+   "Kyoto Station:",
+   "the wrong exit",
+   "costs you"
+  ]
+ },
+ "cover": {
+  "title": "Kyoto Station:|the wrong exit|costs you",
+  "category": "JAPAN TRAVEL MISTAKES #4",
+  "color": "coral",
+  "clip": "m4_px39709091.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m4_px39709091.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto Station: the wrong exit costs you time.",
+     "Kyoto Station: the wrong exit costs you time."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m4_px17995400.jpg"
+    ],
+    [
+     "m4_px17995400_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: city buses leave from the Karasuma side, north.",
+     "One: city buses leave from the Karasuma side, north."
+    ],
+    [
+     "One flat fare, 230 yen.",
+     "One flat fare, ¥230."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Buses: Karasuma (north)",
+    "small": "flat fare ¥230"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m4_px36063417.jpg"
+    ],
+    [
+     "m4_px36063417_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the airport bus leaves from the south, Hachijo side.",
+     "Two: the airport bus leaves from the south, Hachijo side."
+    ],
+    [
+     "2,800 yen, about 90 minutes.",
+     "¥2,800, about 90 min."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Airport bus: Hachijo (south)",
+    "small": "¥2,800 · ~90 min · Nara trains too"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m4_px39709091_c.jpg"
+    ],
+    [
+     "m4_u9cac6778.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: smart lockers on the Hachijo side start at 400 yen.",
+     "Three: smart lockers on the Hachijo side start at ¥400."
+    ],
+    [
+     "Drop by 11 a.m. for same-day hotel delivery.",
+     "Drop by 11:00 for same-day hotel delivery."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Lockers from ¥400",
+    "small": "hotel delivery if dropped by 11:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m4_exit.jpg"
+    ],
+    [
+     "m4_px36968015.jpg"
+    ],
+    [
+     "m4_bus_v.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Kyoto Station exit map and guide.",
+     "Comment DM for our free Kyoto Station exit map and guide."
+    ],
+    [
+     "And follow: a new Japan travel mistake every day.",
+     "And follow: a new Japan travel mistake every day."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto Station: the wrong exit costs you time 🚉\nJapan Travel Mistakes #4\n\n1️⃣ City buses = Karasuma side (north)\n🚌 One flat fare, ¥230.\n\n2️⃣ Airport buses + Nara trains = Hachijo side (south)\n✈️ KIX bus ¥2,800, about 85–90 min.\n\n3️⃣ Lockers from ¥400 on the Hachijo side\n🧳 Drop by 11:00 for same-day hotel delivery.\n\n💬 Comment DM for our free Kyoto Station exit map and guide.\n➕ Follow: a new Japan travel mistake every day.\n\n\n#Kyoto #KyotoStation #KyotoTravel #JapanTravel #JapanTravelTips #JapanTrip #VisitJapan #TravelMistakes"
+}

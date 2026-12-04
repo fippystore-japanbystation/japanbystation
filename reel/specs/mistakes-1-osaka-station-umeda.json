@@ -1,0 +1,169 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-1-osaka-station-umeda",
+ "keyword": "UMEDA",
+ "guide": "osaka-station-vs-umeda",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "one hub",
+  "track 21",
+  "1,800 yen"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Umeda",
+  "Hankyu",
+  "Hanshin",
+  "HARUKA",
+  "Sanbangai"
+ ],
+ "promise": "Three Osaka Station mistakes: thinking Umeda is a different place (JR says Osaka Station, Hankyu and Hanshin say Osaka-umeda, Metro says Umeda; all one hub linked on foot); looking for the HARUKA anywhere but underground track 21 by the West Gate; missing the Kansai Airport bus from Hankyu Sanbangai (about 60 min, ¥1,800, no reservation).",
+ "hook_type": "MISTAKE / WARNING (series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #1",
+  "lines": [
+   "Osaka Station:",
+   "3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Osaka Station:|3 mistakes|to avoid",
+  "category": "JAPAN TRAVEL MISTAKES #1",
+  "color": "coral",
+  "clip": "m1_px20020111.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m1_px20020111.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka Station: three mistakes to avoid.",
+     "Osaka Station: 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m1_px1756245.jpg"
+    ],
+    [
+     "m1_px39113940.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Umeda and Osaka Station are the same hub.",
+     "One: Umeda and Osaka Station are the same hub."
+    ],
+    [
+     "JR says Osaka, Hankyu and Hanshin say Osaka-umeda.",
+     "JR says Osaka, Hankyu and Hanshin say Osaka-umeda."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "It's one hub",
+    "small": "JR Osaka = Umeda, linked on foot"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m1_px30037377.jpg"
+    ],
+    [
+     "m1_px1756245_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the HARUKA to the airport leaves from track 21.",
+     "Two: the HARUKA to the airport leaves from track 21."
+    ],
+    [
+     "Use the West Gate.",
+     "Use the West Gate."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "HARUKA: track 21",
+    "small": "nearest: the West Gate"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m1_px20020111_c.jpg"
+    ],
+    [
+     "m1_px39113940_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the airport bus leaves from Hankyu Sanbangai.",
+     "Three: the airport bus leaves from Hankyu Sanbangai."
+    ],
+    [
+     "About 60 minutes, 1,800 yen, no booking.",
+     "About 60 min, ¥1,800, no booking."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Airport bus ¥1,800",
+    "small": "Hankyu Sanbangai · ~60 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m1_exit.jpg"
+    ],
+    [
+     "m1_px29521282.jpg"
+    ],
+    [
+     "m1_px30037377_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Osaka Station exit map and guide.",
+     "Comment DM for our free Osaka Station exit map and guide."
+    ],
+    [
+     "And follow: a new Japan travel mistake every day.",
+     "And follow: a new Japan travel mistake every day."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka Station: 3 mistakes to avoid 🚉\nJapan Travel Mistakes #1\n\n1️⃣ Umeda and Osaka Station are one hub\n🗺️ JR says Osaka Station; Hankyu and Hanshin say Osaka-umeda; the Metro says Umeda. All linked on foot.\n\n2️⃣ HARUKA leaves from track 21\n✈️ Underground, nearest the West Gate.\n\n3️⃣ The airport bus is cheaper than you think\n🚌 From Hankyu Sanbangai: about 60 min, ¥1,800, no booking.\n\n💬 Comment DM for our free Osaka Station exit map and guide.\n➕ Follow: a new Japan travel mistake every day.\n\n\n#Osaka #OsakaStation #Umeda #KansaiAirport #JapanTravel #JapanTravelTips #JapanTrip #VisitJapan #TravelMistakes"
+}

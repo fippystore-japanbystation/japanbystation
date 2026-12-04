@@ -1,0 +1,169 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-5-tokyo-suica-subway-pass",
+ "keyword": "SUICA",
+ "guide": "tokyo-ic-card-or-subway-pass",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Suica",
+  "JR",
+  "209 yen"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Suica",
+  "PASMO",
+  "Shinjuku",
+  "Marunouchi",
+  "Yamanote"
+ ],
+ "promise": "Tokyo transport money mistakes: thinking you can't buy Suica (regular Suica/PASMO back on sale since 1 March 2025, plus a no-deposit Welcome Suica); assuming the Tokyo Subway Ticket (¥1,000 / ¥1,500 / ¥2,000 for 24/48/72 h) covers JR — it doesn't, and it pays off at about three subway rides a day; not checking the operator: Shinjuku to Tokyo Station is ¥253 on JR but ¥209 on the Marunouchi Line.",
+ "hook_type": "MISTAKE / WARNING (series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #2",
+  "lines": [
+   "Tokyo trains:",
+   "3 money",
+   "mistakes"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo trains:|3 money|mistakes",
+  "category": "JAPAN TRAVEL MISTAKES #2",
+  "color": "coral",
+  "clip": "m5_px29518210.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m5_px29518210.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo trains: three money mistakes.",
+     "Tokyo trains: 3 money mistakes."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m5_px5905655.jpg"
+    ],
+    [
+     "m5_px5905655_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: you can buy Suica again.",
+     "One: you can buy Suica again."
+    ],
+    [
+     "Visitors can also get a no-deposit Welcome Suica.",
+     "Visitors can also get a no-deposit Welcome Suica."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Suica is back",
+    "small": "Welcome Suica: no deposit"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m5_px31117066.jpg"
+    ],
+    [
+     "m5_px29518210_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the Tokyo Subway Ticket doesn't cover JR.",
+     "Two: the Tokyo Subway Ticket doesn't cover JR."
+    ],
+    [
+     "It pays off at three or more subway rides a day.",
+     "It pays off at 3+ subway rides a day."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Subway Ticket ≠ JR",
+    "small": "worth it at 3+ rides a day"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m5_px31117066_c.jpg"
+    ],
+    [
+     "m5_u2de7c3e6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Shinjuku to Tokyo Station.",
+     "Three: Shinjuku to Tokyo Station."
+    ],
+    [
+     "JR, 253 yen. The Metro, 209.",
+     "JR ¥253. The Metro, ¥209."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "¥253 vs ¥209",
+    "small": "same trip, JR vs Metro"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m5_u17e21bc8.jpg"
+    ],
+    [
+     "m5_ua1e08b9c.jpg"
+    ],
+    [
+     "m5_px34883469.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free guide to getting around Tokyo.",
+     "Comment DM for our free guide to getting around Tokyo."
+    ],
+    [
+     "And follow: a new Japan travel mistake every day.",
+     "And follow: a new Japan travel mistake every day."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo trains: 3 money mistakes 🚇\nJapan Travel Mistakes #2\n\n1️⃣ You can buy Suica again\n💳 Regular Suica and PASMO are back; visitors can get a no-deposit Welcome Suica.\n\n2️⃣ The Subway Ticket doesn't cover JR\n🎫 ¥1,000 / ¥1,500 / ¥2,000 for 24 / 48 / 72 h. Worth it at about 3+ subway rides a day.\n\n3️⃣ Same trip, different price\n💴 Shinjuku → Tokyo Station: ¥253 on JR, ¥209 on the Marunouchi Line.\n\n💬 Comment DM for our free guide to getting around Tokyo.\n➕ Follow: a new Japan travel mistake every day.\n\n\n#Tokyo #Suica #TokyoSubway #TokyoTravel #JapanTravel #JapanTravelTips #JapanTrip #VisitJapan #TravelMistakes"
+}

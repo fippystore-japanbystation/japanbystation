@@ -1,0 +1,170 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-2-namba-four-stations",
+ "keyword": "NANKAI",
+ "guide": "namba-station-which-namba",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "four",
+  "34 minutes",
+  "Exit 14"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Namba",
+  "Nankai",
+  "Kintetsu",
+  "Hanshin",
+  "Dotonbori",
+  "rapi:t"
+ ],
+ "promise": "Namba mistakes: there are four stations called Namba (Osaka Metro Namba, Nankai Namba, Osaka-Namba for Kintetsu and Hanshin, and JR Namba); for Kansai Airport take Nankai from Nankai Namba (rapi:t 34 min at the fastest); for Dotonbori use Osaka Metro Exit 14, a 3–5 minute walk.",
+ "hook_type": "MISTAKE / WARNING (series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #3",
+  "lines": [
+   "Osaka Namba:",
+   "4 stations,",
+   "one name"
+  ]
+ },
+ "cover": {
+  "title": "Osaka Namba:|4 stations,|one name",
+  "category": "JAPAN TRAVEL MISTAKES #3",
+  "color": "coral",
+  "clip": "m2_px33554500.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m2_px33554500.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka Namba: four stations, one name.",
+     "Osaka Namba: 4 stations, one name."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m2_px31218426.jpg"
+    ],
+    [
+     "m2_px15924876.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Metro, Nankai, Kintetsu and JR each have a Namba.",
+     "One: Metro, Nankai, Kintetsu and JR each have a Namba."
+    ],
+    [
+     "Check which one your ticket says.",
+     "Check which one your ticket says."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "4 stations called Namba",
+    "small": "check your ticket"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m2_px32054837.jpg"
+    ],
+    [
+     "m2_px32054837_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: for Kansai Airport, take Nankai from Nankai Namba.",
+     "Two: for Kansai Airport, take Nankai from Nankai Namba."
+    ],
+    [
+     "The rapi:t takes 34 minutes at the fastest.",
+     "The rapi:t takes 34 min at the fastest."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Airport: Nankai Namba",
+    "small": "rapi:t · 34 min fastest"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m2_px35183439.jpg"
+    ],
+    [
+     "m2_px35183439_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: for Dotonbori, use Metro Exit 14.",
+     "Three: for Dotonbori, use Metro Exit 14."
+    ],
+    [
+     "It's a 3 to 5 minute walk.",
+     "It's a 3–5 minute walk."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Dotonbori: Exit 14",
+    "small": "3–5 min walk"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m2_exit.jpg"
+    ],
+    [
+     "m2_px33554500_c.jpg"
+    ],
+    [
+     "m2_px31218426_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Namba Station exit map and guide.",
+     "Comment DM for our free Namba Station exit map and guide."
+    ],
+    [
+     "And follow: a new Japan travel mistake every day.",
+     "And follow: a new Japan travel mistake every day."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka Namba: 4 stations, one name 🚉\nJapan Travel Mistakes #3\n\n1️⃣ Four stations are called Namba\n🗺️ Osaka Metro, Nankai, Kintetsu/Hanshin (Osaka-Namba) and JR. Check which one your ticket says.\n\n2️⃣ Kansai Airport = Nankai Namba\n✈️ The rapi:t takes 34 min at the fastest.\n\n3️⃣ Dotonbori = Metro Exit 14\n🚶 A 3–5 minute walk.\n\n💬 Comment DM for our free Namba Station exit map and guide.\n➕ Follow: a new Japan travel mistake every day.\n\n\n#Osaka #Namba #Dotonbori #KansaiAirport #JapanTravel #JapanTravelTips #JapanTrip #VisitJapan #TravelMistakes"
+}

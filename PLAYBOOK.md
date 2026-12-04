@@ -5,6 +5,14 @@
 Ling runs **Japan by Station**: japanbystation.com (Japan-only English travel guides) and Instagram **@japanbystation**.
 Each Reel answers ONE traveler question and gives the solution. Viewers comment "DM" and n8n DMs them that Reel's guide page.
 
+**SERIES PLAN (Ling, 4 Dec 10:11, from his plan with ChatGPT, reviewed by the project lead)**: goal = people planning a Japan trip follow us months before they go. Every Reel belongs to one of 4 named series, shown as the hook pill / cover category "<SERIES> #n" and in the caption's 2nd line:
+  1. JAPAN TRAVEL MISTAKES (follows): 3 mistakes per Reel from our station/exit/transport guides, exact facts (track, exit, price, minutes) + the exit card as a CTA frame. Started 4 Dec with #1–#6.
+  2. HIDDEN JAPAN / WHERE LOCALS EAT (reach): the station food pages' picks (4 picks, real photos).
+  3. JAPAN REAL COSTS (saves + shares): "What ¥1,000 gets you near <station>", "<City> day for two", always our checked prices.
+  4. WHERE TO STAY (future bookers): area A vs B from the where-to-stay guides, max 1 a day, never a hotel push first (Ling 1 Dec: don't open with the ¥5,000 room).
+  Each episode is complete on its own (no cliffhangers). Ending = "Comment DM for our free <guide>" + "And follow: a new <series> every day." (the only 2nd CTA allowed). Rotate series through the day; never 2 Reels of the same city in a row.
+  KPI: new followers per day (account follower_count delta, daily in PERF.md) and, per Reel, saves + shares per 1,000 reach (the IG API gives no per-Reel follows). Pin 3 best series Reels on the profile (Ling, in the app). Not automated: commenting on other accounts (Ling may do it by hand); never buy followers or follow/unfollow.
+
 **MORE FOOD REELS (Ling, 3 Dec 21:02: food Reels about different places are doing well)**: at least 3 of the 10 daily Reels are food ("<Place>: 4 foods locals eat", "<Station> food: 5 things to know", food reposts), rotating cities so no city repeats within 2 days.
 
 **COMMENT DM ONLY (Ling, 3 Dec 21:02: "不要什么国家…直接放一个 comment DM…要的是方便")**: every Reel, carousel and repost ends with "Comment DM": spoken "Comment D M" (so the voice says the letters), on screen and in the caption "💬 Comment DM for our free guide to <place>, including …". Never a per-Reel word (YAMAYAKI, NIGHTWALKS, UMEDA…) in the voice, pill, ending card or caption. The spec still keeps its internal "keyword" (unique, in keywords.json): n8n's comment workflow finds the Reel's guide by matching the caption's first line to reels-queue.json (items + archive) and sends that keyword's page; old Reels' keywords keep working. reelkit/splitreel/routecard already draw "COMMENT DM". The 8 Reels already queued on 3 Dec keep their old ending (their source clips aren't in this workspace, so they can't be re-cut); both answers work on them.

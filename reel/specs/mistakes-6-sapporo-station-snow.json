@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-6-sapporo-station-snow",
+ "keyword": "CHIKAHO",
+ "guide": "sapporo-station-which-exit",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "underground",
+  "closed",
+  "1,230 yen"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Chi-Ka-Ho",
+  "Chitose",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo Station winter mistakes: walking to Odori in the snow when the Chi-Ka-Ho underground walkway takes about 10 min (open 5:45–24:30); looking for the bus terminal (closed 30 Sep 2023; buses use street stops around the South exit); missing the Rapid Airport train to New Chitose (¥1,230, about 33–37 min).",
+ "hook_type": "MISTAKE / WARNING (series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #6",
+  "lines": [
+   "Sapporo Station:",
+   "3 winter",
+   "mistakes"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo Station:|3 winter|mistakes",
+  "category": "JAPAN TRAVEL MISTAKES #6",
+  "color": "coral",
+  "clip": "m6_px36464606.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m6_px36464606.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Station: three winter mistakes.",
+     "Sapporo Station: 3 winter mistakes."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m6_u607384cd.jpg"
+    ],
+    [
+     "m6_px12884931.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't walk to Odori in the snow.",
+     "One: don't walk to Odori in the snow."
+    ],
+    [
+     "Take the Chi-Ka-Ho underground walkway, about 10 minutes.",
+     "Take the Chi-Ka-Ho underground walkway, about 10 min."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Odori: go underground",
+    "small": "Chi-Ka-Ho · ~10 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m6_px36448550.jpg"
+    ],
+    [
+     "m6_px36448550_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the station bus terminal is closed.",
+     "Two: the station bus terminal is closed."
+    ],
+    [
+     "Buses use street stops around the South exit.",
+     "Buses use street stops around the South exit."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "No bus terminal",
+    "small": "street stops by the South exit"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m6_px36464606_c.jpg"
+    ],
+    [
+     "m6_uc719a2fe.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: to the airport, take the Rapid Airport train.",
+     "Three: to the airport, take the Rapid Airport train."
+    ],
+    [
+     "1,230 yen, about 35 minutes.",
+     "¥1,230, about 33–37 min."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Airport train ¥1,230",
+    "small": "Rapid Airport · ~35 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m6_exit.jpg"
+    ],
+    [
+     "m6_px12884931_c.jpg"
+    ],
+    [
+     "m6_u8130a9b3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Sapporo Station exit map and guide.",
+     "Comment DM for our free Sapporo Station exit map and guide."
+    ],
+    [
+     "And follow: a new Japan travel mistake every day.",
+     "And follow: a new Japan travel mistake every day."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Station: 3 winter mistakes ❄️\nJapan Travel Mistakes #6\n\n1️⃣ Don't walk to Odori in the snow\n🚶 The Chi-Ka-Ho underground walkway takes about 10 min (open 5:45–24:30).\n\n2️⃣ The station bus terminal is closed\n🚌 Buses use street stops around the South exit.\n\n3️⃣ Airport: the Rapid Airport train\n✈️ ¥1,230, about 33–37 min to New Chitose.\n\n💬 Comment DM for our free Sapporo Station exit map and guide.\n➕ Follow: a new Japan travel mistake every day.\n\n📷 663highland (CC BY 2.5), 掬茶 (CC BY-SA 4.0), via Wikimedia Commons\n\n#Sapporo #Hokkaido #SapporoStation #JapanWinter #JapanTravel #JapanTravelTips #JapanTrip #VisitJapan #TravelMistakes"
+}

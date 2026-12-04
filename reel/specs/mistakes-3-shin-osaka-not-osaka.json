@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-3-shin-osaka-not-osaka",
+ "keyword": "SHINOSAKA",
+ "guide": "shin-osaka-vs-osaka-station",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Shin-Osaka",
+  "4 minutes",
+  "11 minutes"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Shin-Osaka",
+  "Shinkansen",
+  "Tokaido",
+  "Sanyo",
+  "Midosuji"
+ ],
+ "promise": "Shinkansen mistakes in Osaka: the Shinkansen only stops at Shin-Osaka, never at Osaka Station (one JR stop, about 4 min apart); Tokaido trains use platforms 23–27 and Sanyo trains 20–22; JR West says allow 11 minutes to change to the Midosuji subway.",
+ "hook_type": "MISTAKE / WARNING (series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #5",
+  "lines": [
+   "Shin-Osaka is not",
+   "Osaka Station"
+  ]
+ },
+ "cover": {
+  "title": "Shin-Osaka is not|Osaka Station",
+  "category": "JAPAN TRAVEL MISTAKES #5",
+  "color": "coral",
+  "clip": "m3_px35077449.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "m3_px35077449.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shin-Osaka is not Osaka Station.",
+     "Shin-Osaka is not Osaka Station."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m3_px36820227.jpg"
+    ],
+    [
+     "m3_px9601570.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Shinkansen stops at Shin-Osaka, never at Osaka Station.",
+     "One: the Shinkansen stops at Shin-Osaka, never at Osaka Station."
+    ],
+    [
+     "They're one JR stop apart, about 4 minutes.",
+     "They're one JR stop apart, about 4 min."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Shinkansen = Shin-Osaka",
+    "small": "Osaka Station: 1 stop, ~4 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "m3_px36576161.jpg"
+    ],
+    [
+     "m3_px36576161_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: check your platform before you ride up.",
+     "Two: check your platform before you ride up."
+    ],
+    [
+     "Tokaido, 23 to 27. Sanyo, 20 to 22.",
+     "Tokaido 23–27. Sanyo 20–22."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Platforms 20–27",
+    "small": "Tokaido 23–27 · Sanyo 20–22"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "m3_px35077449_c.jpg"
+    ],
+    [
+     "m3_px36820227_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: changing to the subway? Allow 11 minutes.",
+     "Three: changing to the subway? Allow 11 minutes."
+    ],
+    [
+     "That's JR West's own advice.",
+     "That's JR West's own advice."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Subway change: 11 min",
+    "small": "JR West's advice"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "m3_exit.jpg"
+    ],
+    [
+     "m3_px9601570_c.jpg"
+    ],
+    [
+     "m3_px31321820.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Shin-Osaka exit map and guide.",
+     "Comment DM for our free Shin-Osaka exit map and guide."
+    ],
+    [
+     "And follow: a new Japan travel mistake every day.",
+     "And follow: a new Japan travel mistake every day."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shin-Osaka is not Osaka Station 🚄\nJapan Travel Mistakes #5\n\n1️⃣ The Shinkansen only stops at Shin-Osaka\n🚉 Osaka Station is one JR stop away, about 4 min.\n\n2️⃣ Check your platform first\n🔢 Tokaido trains 23–27, Sanyo trains 20–22.\n\n3️⃣ Changing to the subway? Allow 11 minutes\n⏱️ JR West's own advice for the Midosuji Line.\n\n💬 Comment DM for our free Shin-Osaka exit map and guide.\n➕ Follow: a new Japan travel mistake every day.\n\n\n#ShinOsaka #Osaka #Shinkansen #JapanTrains #JapanTravel #JapanTravelTips #JapanTrip #VisitJapan #TravelMistakes"
+}
