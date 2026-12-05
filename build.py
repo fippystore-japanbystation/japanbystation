@@ -341,6 +341,17 @@ for _s,_m in list(GMETA.items()):
         if _fi<0: _fi=_b.rfind('</main>')
         if _fi>0: _b=_b[:_fi]+_kh+_b[_fi:]
     pages[_s]=(_h,_c,_b+_KR_CSS)
+_CITYK={"city-osaka":"Osaka","city-tokyo":"Tokyo","city-kyoto":"Kyoto","city-kanazawa":"Kanazawa","city-sapporo":"Sapporo","city-fukuoka":"Fukuoka"}
+for _s,(_h,_c,_b) in list(pages.items()):
+    if 'keep-reading' in _b or _s.split('.')[0] in ("osaka","tokyo","kyoto","kanazawa","sapporo","fukuoka","hokkaido","hiroshima","nagoya","nara","okinawa","japan","index","guides","stations","hungry","about","privacy","disclosure","data-deletion","404"): continue
+    _cy=_CITYK.get(_c) or (GMETA.get(_s,{}).get("city"))
+    if not _cy: continue
+    _kr=[k for k,g in sorted(GMETA.items(),key=lambda kv:_rank(kv[0])) if g.get("city")==_cy and k!=_s][:6]
+    if len(_kr)<3: _kr+=[k for k in sorted(GMETA,key=_rank) if k!=_s and k not in _kr][:6-len(_kr)]
+    _kh='<div class="wrap sec keep-reading"><h2>Keep reading: more '+html.escape(_cy)+' guides</h2><div class="kgrid">'+"".join(f'<a href="{o}"><img src="{_thumb(GMETA[o])}" alt="{html.escape(GMETA[o].get("hero_alt") or GMETA[o]["title"])}" width="400" height="250" loading="lazy"><b>{html.escape(GMETA[o]["title"])}</b></a>' for o in _kr)+'</div></div>'
+    _fi=_b.find('<div class="wrap sec follow-us"')
+    if _fi<0: _fi=_b.rfind('</main>')
+    if _fi>0: pages[_s]=(_h,_c,_b[:_fi]+_kh+_b[_fi:])
 # ---- Follow block (Ling 25 Nov: grow FB to 5,000 followers; turn website readers into followers)
 _FOLLOW=('<section class="wrap sec follow-us" aria-label="Follow Japan by Station"><p><b>Planning Japan?</b> We share one useful station tip a day, plus December markets and lights. '
          '<a class="fb" href="https://www.facebook.com/1512969825226649" target="_blank" rel="noopener">Follow on Facebook</a> '
