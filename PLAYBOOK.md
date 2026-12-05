@@ -481,3 +481,10 @@ EVERY SEO RUN:
 - The Reels and Facebook producers READ PERF.md before writing: do more of what wins, less of what loses, but always keep ~20% experiments (new hook types, new topics) so we keep learning.
 - Facebook TEXT posts too: each day also sample 6–10 text posts from Japan-travel FB pages/creators (first line paraphrased, length, structure, reactions/comments/shares vs that page's usual) into FB-STYLE.md "Samples", and update its "Profile" once there are enough samples (≥ 20 posts from ≥ 5 pages before calling it more than v0).
 - Competitor formats (Ling, 24 Nov: daily, not weekly): EVERY DAY study 3–4 accounts from the COMPETITORS.md list in rotation (the whole list is covered about every 3 days; add new accounts as you find them). Same method as before: open 8–12 English Japan-travel accounts' Reels/pages in the built-in browser (public pages), note which posts clearly beat the account's usual numbers and WHY (hook, structure, length, on-screen text), in COMPETITORS.md. Patterns only — never copy captions, scripts, footage or photos.
+
+## CALM DESIGN (Ling 5 Dec)
+- Headings small (h1 max 40px, h2 max 28px), body 16.5px. No bright box backgrounds: white boxes, thin border, one coloured left edge.
+- Every in-text link is coral, bold and underlined; booking links are coral buttons with ↗. Never `color:inherit` on content links.
+- Hub pages: 4 cards per row on desktop, 150px photos, 2-line blurbs. A whole city should fit in a few screens.
+- No floating pop-ups (hfab, bubble, tip toast). Every guide ends with "Keep reading" (6 related guides with photos).
+- Next: full redesign mockup after the Sunday reset; shorter paragraphs and more subheads on dense pages.
