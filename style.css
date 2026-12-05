@@ -183,6 +183,9 @@ html body .related a{border:1px solid var(--rule);border-radius:12px;background:
 .kgrid a:hover{border-color:#C9553E}
 .kgrid img{width:100%;height:120px;object-fit:cover;display:block}
 .kgrid b{display:block;padding:9px 11px 11px;font-size:14.5px;line-height:1.35}
+html body .steps3{padding:0!important;margin:0!important}
+html body .steps3 li{margin:0!important}
+html body .b3d,html body .ccred{font-size:11.5px!important;line-height:1.4!important}
 
 /* finder */
 .finder{margin-top:36px}
