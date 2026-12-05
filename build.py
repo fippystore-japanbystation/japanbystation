@@ -96,7 +96,7 @@ def body_of(fn):
     return fiximg(s[a:b])
 def relink(s):
     return s.replace('href="index.html#','href="osaka-where-to-stay.html#').replace('href="index.html"','href="osaka-where-to-stay.html"')
-CSSV = "23"
+CSSV = "24"
 pages={}
 # ---- Osaka where to stay with traveller filter
 osaka=relink(body_of("index.html"))
@@ -331,6 +331,15 @@ for _s,_m in list(GMETA.items()):
         o=mm.group(1)
         return f'<li><a href="{o}"><img src="{_thumb(GMETA[o],200)}" alt="{html.escape(GMETA[o].get("hero_alt") or GMETA[o]["title"])}" width="64" height="64" loading="lazy">' if o in GMETA else mm.group(0)
     _b=re.sub(r'<li><a href="([a-z0-9-]+\.html)">',_addimg,_b)
+    # Ling 5 Dec: more related reading at the end of every guide
+    _used=set(_pool[:5] if _pool else _same[:5])|set(_nx)
+    _kr=[o for o in dict.fromkeys(_pool+_same) if o not in _used and o in GMETA][:6]
+    if len(_kr)<6: _kr+=[o for o in dict.fromkeys(_pool+_same) if o in GMETA and o not in _kr][:6-len(_kr)]
+    if len(_kr)>=3 and 'keep-reading' not in _b:
+        _kh='<div class="wrap sec keep-reading"><h2>Keep reading: more '+html.escape(_m.get("city","") or "Japan")+' guides</h2><div class="kgrid">'+"".join(f'<a href="{o}"><img src="{_thumb(GMETA[o])}" alt="{html.escape(GMETA[o].get("hero_alt") or GMETA[o]["title"])}" width="400" height="250" loading="lazy"><b>{html.escape(GMETA[o]["title"])}</b></a>' for o in _kr)+'</div></div>'
+        _fi=_b.find('<div class="wrap sec follow-us"')
+        if _fi<0: _fi=_b.rfind('</main>')
+        if _fi>0: _b=_b[:_fi]+_kh+_b[_fi:]
     pages[_s]=(_h,_c,_b+_KR_CSS)
 # ---- Follow block (Ling 25 Nov: grow FB to 5,000 followers; turn website readers into followers)
 _FOLLOW=('<section class="wrap sec follow-us" aria-label="Follow Japan by Station"><p><b>Planning Japan?</b> We share one useful station tip a day, plus December markets and lights. '

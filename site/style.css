@@ -175,3 +175,15 @@ html body .hfab,html body .hbub,html body .tiptoast{display:none!important}
   html body .hubsec .posts{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important}
   html body .hub-tips .posts{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
+/* in-text links on every template */
+html body p a:not([class]),html body li a:not([class]){color:#C9553E;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+html body footer a,html body .nav a,html body header a{color:inherit!important;font-weight:inherit;text-decoration:none}
+html body .related a{border:1px solid var(--rule);border-radius:12px;background:#fff;color:#C9553E!important}
+/* keep reading grid */
+.keep-reading h2{margin-bottom:12px}
+.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:900px){.kgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.kgrid a{display:block;background:#fff;border:1px solid var(--rule);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.kgrid a:hover{border-color:#C9553E}
+.kgrid img{width:100%;height:120px;object-fit:cover;display:block}
+.kgrid b{display:block;padding:9px 11px 11px;font-size:14.5px;line-height:1.35}
