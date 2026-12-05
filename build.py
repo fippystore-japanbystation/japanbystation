@@ -268,6 +268,28 @@ def _short(t):
 def _thumb(m,w=400):
     h=str(m.get("hero",""));return h if h.startswith("http") else f'https://images.pexels.com/photos/{h}/pexels-photo-{h}.jpeg?auto=compress&cs=tinysrgb&w={w}'
 _KR_CSS='<style>.kr-chips{display:flex;gap:8px;overflow-x:auto;max-width:calc(100vw - 40px);min-width:0;scrollbar-width:none;margin:14px 0 2px;padding-bottom:4px}.kr-chips::-webkit-scrollbar{display:none}.kr-chips a{flex:0 0 auto;background:#fff;border:2px solid #221D19;border-radius:999px;padding:7px 12px;font-weight:800;font-size:14px;color:#221D19;text-decoration:none;box-shadow:2px 2px 0 #221D19;white-space:nowrap}.kr-chips a.y{background:#FFD23F}.kr-lab{font-size:13px;font-weight:700;opacity:.7;margin:12px 0 0}.kr-next{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #221D19;border-radius:18px;padding:10px;margin:26px 0;text-decoration:none;color:#221D19;box-shadow:4px 4px 0 #F0806A}.kr-next img{width:96px;height:96px;object-fit:cover;border-radius:12px;flex:0 0 auto}.kr-next small{display:block;font-weight:800;color:#C9553E;font-size:12px;letter-spacing:.04em;text-transform:uppercase}.kr-next b{display:block;font-size:16px;line-height:1.3;margin:3px 0}.kr-next span{font-size:13px;opacity:.8}.around-list img{width:64px;height:64px;object-fit:cover;border-radius:10px;float:left;margin:0 12px 4px 0}.around-list li{overflow:hidden}</style>'
+# ---- HOW TO BOOK boxes (Ling 5 Dec, research report: plain wording, links only where the page is about something people book ahead,
+# placed after the first section, disclosure next to the links; Klook links are switched to tracked links by the Travelpayouts Drive script)
+_KS=lambda q:"https://www.klook.com/en-US/search/result/?query="+q.replace(" ","%20")
+BOOK={
+ "kansai-airport-to-kyoto.html":[("HARUKA tickets on Klook","Buy online and pick up at the airport, or just use the ticket machines at Kansai Airport station.",_KS("haruka")),
+   ("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
+ "tokyo-airport-which-train.html":[("Narita Express (N'EX) tickets on Klook","Handy if you want a reserved seat sorted before you land.",_KS("narita express")),
+   ("Keisei Skyliner tickets on Klook","The fastest train from Narita to Ueno.",_KS("skyliner")),
+   ("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
+ "tokyo-to-kyoto-osaka-shinkansen.html":[("Shinkansen tickets on Klook","Compare e-tickets before your trip; station ticket machines also sell them on the day.",_KS("shinkansen tokyo osaka"))],
+ "new-chitose-airport-to-sapporo.html":[("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
+ "haneda-late-arrival-first-night.html":[("Japan eSIM on Klook","Set it up before you fly, so you can call a taxi or check the last train the moment you land.",_KS("japan esim"))],
+}
+_BOOK_CSS='<style>.howbook{background:#FFF8EC;border:2px solid #221D19;border-radius:18px;padding:14px 16px;margin:24px 0;box-shadow:4px 4px 0 #FFD23F}.howbook b.t{display:block;font-size:17px;margin-bottom:6px}.howbook ul{list-style:none;padding:0;margin:0}.howbook li{padding:8px 0;border-top:1px dashed #d8cbb5}.howbook li:first-child{border-top:0}.howbook a{font-weight:800;color:#C9553E}.howbook span{display:block;font-size:14px;opacity:.85}.howbook small{display:block;font-size:12px;opacity:.7;margin-top:8px}</style>'
+for _s,_rows in BOOK.items():
+    if _s not in pages: continue
+    _h,_c,_b=pages[_s]
+    if 'class="howbook"' in _b: continue
+    _box='<div class="howbook"><b class="t">🎫 How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div>'
+    _hs=[mm.start() for mm in re.finditer(r'<h2[\s>]',_b)]
+    _i=_hs[1] if len(_hs)>1 else (_hs[0] if _hs else -1)
+    if _i>0: pages[_s]=(_h,_c,_b[:_i]+_box+_b[_i:]+_BOOK_CSS)
 _HUNG={x["food"]+".html" for x in (_HST if "_HST" in dir() else [])}
 for _s,_m in list(GMETA.items()):
     if _s not in pages: continue
