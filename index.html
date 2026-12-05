@@ -126,7 +126,7 @@ function cols(){return getComputedStyle(grid).gridTemplateColumns.split(' ').fil
 function place(card){ // put the answer right under the row of the tapped card
  var n=cols(),i=cards.indexOf(card),end=Math.min(cards.length-1,Math.floor(i/n)*n+n-1);
  cards[end].insertAdjacentElement('afterend',box);}
-function show(k,card,focus){var d=D[k];if(!d)return;
+function show(k,card,focus){var d=D[k];if(!d)return;box.style.display='';
  cards.forEach(function(t){t.setAttribute('aria-expanded',t===card?'true':'false')});
  box.className='reply '+card.className.split(' ')[1];
  document.getElementById('reply-q').textContent=card.querySelector('b').textContent;
@@ -135,7 +135,7 @@ function show(k,card,focus){var d=D[k];if(!d)return;
  place(card);
  if(focus){var r=box.getBoundingClientRect();if(r.bottom>innerHeight||r.top<0)box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'});}}
 cards.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.k,t,true)})});
-var first=cards[0];show('stay',first,false);
+var first=cards[0];if(innerWidth>=700){show('stay',first,false)}else{box.style.display='none'}
 addEventListener('resize',function(){var c=cards.filter(function(t){return t.getAttribute('aria-expanded')==='true'})[0];if(c)place(c)});
 })();
 </script>
