@@ -494,6 +494,70 @@ _body=_body.replace('<h2 id="h-posts">Latest guides</h2></div>','<h2 id="h-posts
 _body=re.sub(r'<p>Every guide starts with the quick answer.*?</p>\s*<p>Some links.*?</p>','<p class="short">Quick answer first, every time and price checked with the train company, shop or tourism bureau, and the check date on the page. Some links earn us a small commission; it never changes what we tell you.</p>',_body,count=1,flags=re.S)
 _body=_body.replace('<main>','<main>'+_spot,1)+_hcss
 pages["index.html"]=(_h[0],_h[1],_body)
+# HOME v3 (Ling 5 Dec 14:01): cities higher with photos people recognise, a visible "Book before you go", a stronger Start here
+_CITYLOCAL={"Nagoya":"nagoya","Sapporo":"sapporo","Fukuoka":"fukuoka","Hiroshima":"hiroshima","Hokkaido":"hokkaido","Kanazawa":"kanazawa"}
+_CITYCRED="City photos: Nagoya Castle by Tomio344456 (CC BY-SA 4.0), Sapporo TV Tower by LR0725 (CC BY-SA 4.0), Nakasu yatai by Yoshikazu Takada (CC BY 2.0), Itsukushima torii by Bernard Gagnon (CC BY-SA 3.0), Otaru Canal by Suicasmo (CC BY-SA 4.0), Kenrokuen by そらみみ (CC BY-SA 4.0), all via Wikimedia Commons; others Pexels."
+_b=pages["index.html"][2]
+for _c,_f in _CITYLOCAL.items():
+    _b=re.sub(r'(<a class="city2 live" href="[^"]*"><img src=")[^"]*(" alt="Travel guides for '+_c+r', Japan")', r'\g<1>/img/cities/'+_f+r'.jpg\g<2>', _b)
+_cm=re.search(r'<section class="wrap sec" aria-labelledby="h-cities">.*?</section>',_b,re.S)
+_sm=re.search(r'<section class="wrap sec" aria-labelledby="h-sit">.*?</section>',_b,re.S)
+if _cm:
+    _citysec=_cm.group(0).replace("Where we've written about","Pick a city").replace('</div>\n  </section>','</div><p class="ccred">'+html.escape(_CITYCRED)+'</p>\n  </section>')
+    _b=_b.replace(_cm.group(0),'',1)
+    if _sm: _b=_b.replace(_sm.group(0),'',1)
+    def _gl(sl,lab): return f'<a href="{sl}">{lab}</a>' if (sl+".html") in GMETA or (sl+".html") in pages else ''
+    def _gimg(sl):
+        g=GMETA.get(sl+".html"); return _thumb(g,500) if g else purl("tokyo",500)
+    _steps=[("tokyo-where-to-stay-first-trip","Pick where to sleep","Stay near the right station and everything is 15 minutes away.",[("tokyo-where-to-stay-first-trip","Tokyo"),("osaka-where-to-stay","Osaka"),("kyoto-where-to-stay-first-trip","Kyoto")]),
+            ("tokyo-airport-which-train","Airport to your hotel","Which train goes to your area, so you don't change with luggage.",[("tokyo-airport-which-train","Tokyo"),("kansai-airport-to-osaka","Osaka"),("kansai-airport-to-kyoto","Kyoto")]),
+            ("tokyo-ic-card-or-subway-pass","Card or pass?","When a Suica is enough and when a pass actually saves money.",[("tokyo-ic-card-or-subway-pass","Tokyo: IC card or pass")]),
+            ("tokyo-to-kyoto-osaka-shinkansen","Tokyo to Kyoto and Osaka","Which Shinkansen, which seat side for Fuji, and what it costs.",[("tokyo-to-kyoto-osaka-shinkansen","Shinkansen guide")])]
+    _st='<section class="wrap sec start3" aria-labelledby="h-start"><div class="sec-h"><span class="tape t-coral">Start here</span><h2 id="h-start">First trip? Do these 4 things in order</h2></div><ol class="steps3">'
+    for _i,(_sl,_t,_d,_ls) in enumerate(_steps,1):
+        _lk=" ".join(x for x in (_gl(a,b) for a,b in _ls) if x)
+        _st+=f'<li><a class="s3img" href="{_sl}"><img src="{_gimg(_sl)}" alt="{html.escape(_t)}" loading="lazy"><span class="s3n">{_i}</span></a><div class="s3tx"><b>{html.escape(_t)}</b><p>{html.escape(_d)}</p><div class="s3l">{_lk}</div></div></li>'
+    _st+='</ol>'
+    if _sit: _st+='<p class="s3or">Or start from your situation: '+" · ".join(f'<a href="{s}">{html.escape(q)}</a>' for s,q,_a,_b2,_c2 in _sit)+'</p>'
+    _st+='</section>'
+    _bk=[("📶","Japan eSIM","Set it up before you fly so maps work the moment you land.",_KS("japan esim"),None),
+         ("🚄","Shinkansen tickets","Tokyo to Kyoto or Osaka, reserved seats.",_KS("shinkansen"),"tokyo-to-kyoto-osaka-shinkansen"),
+         ("✈️","Tokyo airport trains","Narita Express or Skyliner into the city.",_KS("narita express"),"tokyo-airport-which-train"),
+         ("🚆","Kansai Airport HARUKA","Kansai Airport to Kyoto or Shin-Osaka.",_KS("haruka"),"kansai-airport-to-kyoto")]
+    _bks='<section class="wrap sec book3" aria-labelledby="h-book"><div class="sec-h"><span class="tape t-sun">Book</span><h2 id="h-book">Book before you go</h2></div><div class="book3g">'
+    for _e,_t,_d,_u,_g in _bk:
+        _gg=f'<a class="b3g" href="{_g}">Which one? Our guide</a>' if _g and ((_g+".html") in GMETA or (_g+".html") in pages) else ''
+        _bks+=f'<div class="b3"><span class="b3e">{_e}</span><b>{_t}</b><p>{_d}</p><a class="b3go" rel="sponsored noopener" target="_blank" href="{_u}">See prices on Klook</a>{_gg}</div>'
+    _bks+='</div><p class="b3d">We may earn a commission if you book through these links. It doesn\'t change your price.</p></section>'
+    _h3css='''<style>
+.cities2{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+.city2{position:relative!important;display:block!important;border:0!important;border-radius:12px!important;overflow:hidden!important;height:112px!important;box-shadow:none!important;padding:0!important;background:#ddd!important}
+.city2 img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;border:0!important;border-radius:0!important;margin:0!important}
+.city2 span{position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;background:linear-gradient(transparent,rgba(0,0,0,.75))!important;padding:20px 9px 7px!important;margin:0!important;border-radius:0!important;width:auto!important;box-shadow:none!important;backdrop-filter:none!important}
+.city2 b{color:#fff!important;font-size:15px!important;line-height:1.15!important;display:block!important}
+.city2 small{color:#fff!important;opacity:.9;font-size:11.5px!important;display:block!important}
+.ccred{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.4}
+@media(min-width:900px){.cities2{grid-template-columns:repeat(6,minmax(0,1fr))!important}.city2{height:140px!important}}
+.steps3{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr;gap:12px;counter-reset:none}
+.steps3 li{display:flex;gap:12px;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:10px;align-items:flex-start}
+.s3img{position:relative;flex:0 0 96px;height:96px;border-radius:10px;overflow:hidden;display:block}
+.s3img img{width:100%;height:100%;object-fit:cover;display:block}
+.s3n{position:absolute;top:6px;left:6px;background:#C9553E;color:#fff;font-weight:800;width:26px;height:26px;border-radius:50%;text-align:center;line-height:26px;font-size:15px}
+.s3tx b{display:block;font-size:17px;line-height:1.25}.s3tx p{font-size:14px;line-height:1.45;margin:3px 0 6px;color:var(--muted)}
+.s3l{display:flex;flex-wrap:wrap;gap:6px}.s3l a{background:#FBEDE8;color:#C9553E!important;font-weight:800;font-size:13.5px;padding:4px 10px;border-radius:999px;text-decoration:none!important}
+.s3or{font-size:14px;margin-top:12px}
+@media(min-width:900px){.steps3{grid-template-columns:1fr 1fr}}
+.book3g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.b3{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.b3e{font-size:24px}.b3 b{font-size:15.5px;line-height:1.25}.b3 p{font-size:13px;line-height:1.4;color:var(--muted);margin:0 0 6px;flex:1}
+.b3 a.b3go{background:#C9553E;color:#fff!important;font-weight:800;font-size:13.5px;text-align:center;padding:8px 6px;border-radius:10px;text-decoration:none!important;display:block}
+.b3 a.b3go::after{content:" ↗"}
+.b3 a.b3g{font-size:12.5px;color:#C9553E!important;font-weight:700;text-align:center;margin-top:4px}
+.b3d{font-size:11.5px;color:var(--muted);margin-top:8px}
+@media(min-width:900px){.book3g{grid-template-columns:repeat(4,1fr)}}
+</style>'''
+    _b=_b.replace('<main>','<main>'+_citysec+_bks+_st,1)+_h3css
+pages["index.html"]=(_h[0],_h[1],_b)
 # all-guides index grouped by city
 _cities=[]
 for g in ALLG:
@@ -890,6 +954,7 @@ if os.path.isdir(os.path.join(SRC,"pinimg")): _sh.copytree(os.path.join(SRC,"pin
 if os.path.isdir(os.path.join(SRC,"icons")):
     _sh.copytree(os.path.join(SRC,"icons"), os.path.join(OUT,"icons"), dirs_exist_ok=True); _sh.copy(os.path.join(SRC,"icons","favicon.ico"), os.path.join(OUT,"favicon.ico"))
 if os.path.isdir(os.path.join(SRC,"exitcards")): _sh.copytree(os.path.join(SRC,"exitcards"), os.path.join(OUT,"exitcards"), dirs_exist_ok=True)  # Ling 25 Nov: saveable "Which exit?" cheat sheets
+if os.path.isdir(os.path.join(SRC,"img","cities")): _sh.copytree(os.path.join(SRC,"img","cities"), os.path.join(OUT,"img","cities"), dirs_exist_ok=True)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:
