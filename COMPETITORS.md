@@ -14,12 +14,12 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 | 5 | @paolofromtokyo | 167K | creator, Tokyo (1 Reel since Sept → candidate to drop) | 30 Nov |
 | 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check; 3 Dec still none → check weekly only) | 3 Dec |
 | 7 | @visitjapanjp | 665K | official tourism (many Reels look boosted) | 3 Dec |
-| 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 1 Dec |
-| 9 | @japantravelcom | 393K | publisher + creator collabs | 1 Dec |
-| 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 1 Dec |
-| 11 | @kfclovesyou | 23K | small creator (Kirstie), Japan food with prices; often collabs with @japan.explores | 2 Dec (NEW) |
+| 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 6 Dec |
+| 9 | @japantravelcom | 393K | publisher + creator collabs | 6 Dec |
+| 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 6 Dec |
+| 11 | @kfclovesyou | 23K | small creator (Kirstie), Japan food with prices; often collabs with @japan.explores | 6 Dec |
 | 12 | (find 1 more small fast-growing English account; @osakafinder checked 26 Nov = private, 0 posts → dropped) | | | |
-Next rotation (4 Dec): #8 @tokyo.explores, #9 @japantravelcom, #10 @mainichilatte, #11 @kfclovesyou (+ re-check @tokyocheapo DgbowHBTh9n Christmas markets; still find 1 new small account — not done 3 Dec). 5 Dec: #1–#3. #5 @paolofromtokyo and #6 @abroadinjapan: weekly only (almost no new Reels).
+Next rotation (7 Dec): #1 @japan.explores, #2 @tokyocheapo, #3 @tabimawari, #4 @japan_walker_ (overdue: no runs 4–5 Dec); 8 Dec: #7 @visitjapanjp + find 1 new small account. (Old note, done 6 Dec:) Next rotation (4 Dec): #8 @tokyo.explores, #9 @japantravelcom, #10 @mainichilatte, #11 @kfclovesyou (+ re-check @tokyocheapo DgbowHBTh9n Christmas markets; still find 1 new small account — not done 3 Dec). 5 Dec: #1–#3. #5 @paolofromtokyo and #6 @abroadinjapan: weekly only (almost no new Reels).
 FB pages: Japan Wonder Travel dormant since 2025 (drop); GaijinPot posts are resident-focused news/promos with ~0 reactions (low value for our style).
 FB pages for text samples (found 30 Nov via FB page search, read-only): japan-guide.com (facebook.com/japanguidecom, 104K, active) is the best new one; Kyoto Japan Travel Guide, Japan Hoppers, JapanFor2 are dormant/dead (don't revisit).
 Handles marked "verify" come from web lists and haven't been opened yet; replace any that turn out non-English or inactive.
@@ -60,6 +60,11 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - 3 Dec · @visitjapanjp (665K) · grid views 148K–411K on most Reels (boosted look); newest DgcLxkzB-8O 18.9K (young) · no format learning (likes not read this run).
 - 3 Dec · @abroadinjapan (456K) · no new Reels since the 25 Nov check (top grid = old pinned hits) → weekly check only.
 - 3 Dec · OWN-ACCOUNT note for the producers: our Fukuoka "4 local rules" (996 / 13.5 s in 8 h) vs our Fukuoka "5 things to know" stalls (212 / 9.8 s) = same city/topic, "rules" framing ~4.7× faster (n = 1; E17).
+
+- 6 Dec · @tokyo.explores (1.5M) · recent median ~70K, no big outlier this week (max ~1.8×) · DgbJOmESCnq 126K = collab repost of a small creator's RELATABLE emotion clip ("the sadness of leaving Japan"), caption 1 line + hashtags; comments full of people listing their own "worst days" → relatable feeling + easy comment prompt. Not our lane (no practical info), noted only.
+- 6 Dec · @japantravelcom (393K) · median ~16–24K · DgOjrYQt_ep (collab with the Tokyo Station City account: 4 vegan spots inside Tokyo Station, each with floor + "inside/outside the ticket gates") 42K on 1 Dec → 68.7K now (~3–4×, still growing) → station-inside LIST with gate side keeps compounding; matches our Tokyo Station breakfasts 1,695.
+- 6 Dec · @mainichilatte (28.8K) · solo median ~7–9K · DgKCsjozStg 105K (~11×), 3.3K shares = "POV: you're at <character theme park> during <character> week" + a practical ticket rule in the caption (overseas lottery window, notification, pay deadline). Why: fandom + limited-time event + share-to-a-friend; the practical rule sits in the caption, not the video. Pattern for us: limited-time event + one hard practical rule (how to get tickets) in caption.
+- 6 Dec · @kfclovesyou (23K) · solo median ~1.5–5K; all 4 Reels above 40K are COLLABS with big aggregators (gyudon ¥740 with @japan.explores 61K; others 41–54K) → for small accounts the outliers are collab distribution, not format. Single dish + exact yen + chain name still the formula.
 
 ## Patterns seen (need ≥ 2 accounts before calling it a pattern)
 - Timely/seasonal "is back / this week / dates inside" beats evergreen (Tokyo Cheapo 2/2 top Reels + FB; mainichilatte dated event 3×; our own Christmas-markets Reel 817). PATTERN (26 Nov).
