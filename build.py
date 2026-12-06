@@ -284,12 +284,21 @@ BOOK={ "japan-what-to-book-before-you-go.html":[("Shinkansen tickets on Klook","
  "new-chitose-airport-to-sapporo.html":[("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
  "haneda-late-arrival-first-night.html":[("Japan eSIM on Klook","Set it up before you fly, so you can call a taxi or check the last train the moment you land.",_KS("japan esim"))],
 }
-_BOOK_CSS='<style>.howbook{background:#FFF8EC;border:2px solid #221D19;border-radius:18px;padding:14px 16px;margin:24px 0;box-shadow:4px 4px 0 #FFD23F}.howbook b.t{display:block;font-size:17px;margin-bottom:6px}.howbook ul{list-style:none;padding:0;margin:0}.howbook li{padding:8px 0;border-top:1px dashed #d8cbb5}.howbook li:first-child{border-top:0}.howbook a{font-weight:800;color:#C9553E}.howbook span{display:block;font-size:14px;opacity:.85}.howbook small{display:block;font-size:12px;opacity:.7;margin-top:8px}</style>'
+_BOOK_CSS='<style>.howbook{background:#FFF8EC;border:2px solid #221D19;border-radius:18px;padding:14px 16px;margin:24px 0;box-shadow:4px 4px 0 #FFD23F}.howbook b.t{display:block;font-size:17px;margin-bottom:6px}.howbook ul{list-style:none;padding:0;margin:0}.howbook li{padding:8px 0;border-top:1px dashed #d8cbb5}.howbook li:first-child{border-top:0}.howbook a{font-weight:800;color:#C9553E}.howbook span{display:block;font-size:14px;opacity:.85}.howbook small{display:block;font-size:12px;opacity:.7;margin-top:8px}.howbook.top{margin:18px 0 8px;background:#fff;border-color:#C9553E;box-shadow:4px 4px 0 #C9553E}.howbook.top b.t{font-size:19px}.howbook a.bk{display:inline-block;background:#C9553E;color:#fff!important;text-decoration:none!important;padding:9px 14px;border-radius:12px;font-size:15.5px;margin-bottom:4px}.howbook.top li{padding:10px 0}</style>'
+TOPBOOK={"japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
 for _s,_rows in BOOK.items():
     if _s not in pages: continue
     _h,_c,_b=pages[_s]
     if 'class="howbook"' in _b: continue
     _box='<div class="howbook"><b class="t">🎫 How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div>'
+    if _s in TOPBOOK:
+        # Ling 6 Dec: strong booking box at the top (right under the lede) and again at the end
+        _top='<div class="wrap"><div class="howbook top"><b class="t">🎫 Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)} ↗</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div></div>'
+        _bi=_b.find('<p class="byline wrap">'); _be=_b.find('</p>',_bi)+4 if _bi>=0 else -1
+        _end=_b.rfind('</main>')
+        if _be>4 and _end>0:
+            _b=_b[:_be]+_top+_b[_be:_end]+'<div class="wrap">'+_box.replace('🎫 How to book','🎫 Ready to book?')+'</div>'+_b[_end:]
+            pages[_s]=(_h,_c,_b+_BOOK_CSS); continue
     _hs=[mm.start() for mm in re.finditer(r'<h2[\s>]',_b)]
     _i=_hs[1] if len(_hs)>1 else (_hs[0] if _hs else -1)
     if _i>0: pages[_s]=(_h,_c,_b[:_i]+_box+_b[_i:]+_BOOK_CSS)
