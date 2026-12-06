@@ -687,6 +687,10 @@
   "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
   "title": "Hakata to Beppu: About 2 Hours on the Sonic, ¥2,950 Online or ¥6,910 at the Station, and When the Bus Is Smarter"
  },
+ "ESIM": {
+  "url": "https://japanbystation.com/japan-esim-before-you-fly",
+  "title": "Japan eSIM: What to Check Before You Fly"
+ },
  "OSAKAJO": {
   "url": "https://japanbystation.com/osaka-castle-inside-or-just-the-park",
   "title": "Osaka Castle: Go Inside or Just the Park? ¥1,200 for an 8-Floor Museum, a 50 m View and Toyotomi's Buried Walls"
@@ -698,6 +702,14 @@
  "HOKUTO": {
   "url": "https://japanbystation.com/sapporo-to-hakodate-hokuto",
   "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip"
+ },
+ "USJ": {
+  "url": "https://japanbystation.com/usj-tickets-what-to-book",
+  "title": "Universal Studios Japan Tickets: What to Book Before You Go"
+ },
+ "UNIVERSAL": {
+  "url": "https://japanbystation.com/usj-tickets-what-to-book",
+  "title": "Universal Studios Japan Tickets: What to Book Before You Go"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
