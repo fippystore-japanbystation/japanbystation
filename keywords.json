@@ -699,6 +699,10 @@
   "url": "https://japanbystation.com/japan-what-to-book-before-you-go",
   "title": "Japan: What to Book Before You Go (and What You Don't Need)"
  },
+ "HYAKUBANGAI": {
+  "url": "https://japanbystation.com/kanazawa-station-food-before-the-shinkansen",
+  "title": "Kanazawa Station Food: 9 Places Inside the Station, From 6:00 Onigiri to 23:00 Crab"
+ },
  "OGURA": {
   "url": "https://japanbystation.com/nagoya-station-breakfast-morning-service",
   "title": "Breakfast Near Nagoya Station: Morning Service From 6:30, Toast Free With Your Coffee"
@@ -710,6 +714,14 @@
  "OSAKAJO": {
   "url": "https://japanbystation.com/osaka-castle-inside-or-just-the-park",
   "title": "Osaka Castle: Go Inside or Just the Park? ¥1,200 for an 8-Floor Museum, a 50 m View and Toyotomi's Buried Walls"
+ },
+ "MIDOSUJI": {
+  "url": "https://japanbystation.com/osaka-winter-lights-2026",
+  "title": "Osaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening Route"
+ },
+ "HIKARI": {
+  "url": "https://japanbystation.com/osaka-winter-lights-2026",
+  "title": "Osaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening Route"
  },
  "OSAKAWINTER": {
   "url": "https://japanbystation.com/osaka-winter-unique-things-to-book",
@@ -726,6 +738,14 @@
  "HOKUTO": {
   "url": "https://japanbystation.com/sapporo-to-hakodate-hokuto",
   "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip"
+ },
+ "SHINSEKAI": {
+  "url": "https://japanbystation.com/shinsekai-kushikatsu-where-to-eat",
+  "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143"
+ },
+ "KUSHIKATSU": {
+  "url": "https://japanbystation.com/shinsekai-kushikatsu-where-to-eat",
+  "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143"
  },
  "USJ": {
   "url": "https://japanbystation.com/usj-tickets-what-to-book",

@@ -1965,6 +1965,27 @@
    "photo_url": "https://images.pexels.com/photos/19036713/pexels-photo-19036713.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
+   "id": "fb-midosuji-1",
+   "order": 160.5,
+   "guide": "osaka-winter-lights-2026",
+   "text": "Osaka's best winter lights are free,\nand three of them sit on one subway line. ✨\n\n🌳 Midosuji Illumination\nAbout 4 km of lit ginkgo trees,\nfrom Umeda down to Namba.\nEvery night to 31 Dec, about 17:00–25:00.\n\n🏛️ Nakanoshima projection mapping\nA 100-year-old red-brick hall\nbecomes a screen, 11–25 Dec only.\nShows every 12 minutes, 17:30–21:30.\n\n🏯 The one you pay for:\nOsaka Castle Illuminage, ¥2,000.\nTickets at the gate are cash only.\n\nCity lights or castle lights: which first? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/osaka-winter-lights-2026\n\n#Osaka #OsakaTravel #JapanTravel\n\n📷 More photos: Tokumeigakarinoaoshima (CC BY-SA 4.0), Oilstreet (CC BY 2.5), Mr.ちゅらさん (CC BY 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/MIDOSUJI_ILLUMINATION_2019_%289%29.jpg/1280px-MIDOSUJI_ILLUMINATION_2019_%289%29.jpg",
+     "caption": "Midosuji Illumination (2019)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/OSAKA_Hikari-Renaissance02.jpg/1280px-OSAKA_Hikari-Renaissance02.jpg",
+     "caption": "Projection mapping on Osaka City Central Public Hall during OSAKA Hikari no Renaissance (an earlier year; the 2026 show is new)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg/1280px-Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg",
+     "caption": "Tsutenkaku in its Christmas-tree colours, November 2026."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-midosuji-1.jpg"
+  },
+  {
    "id": "fb-slurp-2",
    "order": 161,
    "guide": "food-near-shinjuku-station",
@@ -2809,6 +2830,27 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-hiroshimalocker-1.jpg"
+  },
+  {
+   "id": "fb-shinsekai-1",
+   "order": 195,
+   "guide": "shinsekai-kushikatsu-where-to-eat",
+   "text": "In Shinsekai, you get one dip.\nNot two. Not \"just a little more\". 🍢\n\n🥢 The sauce pot is shared.\nDip each skewer once, before you bite.\nWant more sauce? Scoop it\nwith a leaf of the free cabbage.\n\n💴 Skewers start at ¥143\nat Daruma's main shop,\nwhere kushikatsu says it began in 1929.\nOnly 12 seats, and cash only.\n\n📅 Going on a Thursday?\nYaekatsu and Omiya are both closed.\nDaruma is open until 22:30.\n\nBeef, shrimp or cheese: what's your first skewer? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/shinsekai-kushikatsu-where-to-eat\n\n#Shinsekai #Osaka #JapanFood\n\n📷 More photos: そらみみ (CC BY-SA 4.0), Ajay Suresh (CC BY 2.0), Dick Thomas Johnson (CC BY 2.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/North_entrance_of_Janjan-Yokocho_Shopping_Street.jpg/1280px-North_entrance_of_Janjan-Yokocho_Shopping_Street.jpg",
+     "caption": "Janjan Yokocho: about 130 m and about 50 shops, kushikatsu counters next to shogi clubs."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Kushikatsu_-_Shinsekai_%2828289215848%29.jpg/1280px-Kushikatsu_-_Shinsekai_%2828289215848%29.jpg",
+     "caption": "The whole set-up in one photo: skewers, the shared sauce pot, cabbage for scooping and a dish of doteyaki."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Kushikatsu_Daruma_%2849252548502%29.jpg/1280px-Kushikatsu_Daruma_%2849252548502%29.jpg",
+     "caption": "A Kushikatsu Daruma counter (the chain, branch not named)."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-shinsekai-1.jpg"
   }
  ]
 }
