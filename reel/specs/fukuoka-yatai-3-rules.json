@@ -1,0 +1,165 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "fukuoka-yatai-3-rules",
+ "keyword": "YATAI",
+ "guide": "fukuoka-yatai-how-they-work",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "cash",
+  "drink",
+  "rain"
+ ],
+ "pronounce": [
+  "yatai",
+  "Fukuoka"
+ ],
+ "promise": "Three rules at Fukuoka's yatai street-food stalls: bring cash (only about 1 in 10 stalls takes cards); order at least one drink and one dish each; go from about 7 pm (most open 18:30–19:00 and many close when it rains).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Local food rules",
+ "hook": {
+  "tag": "LOCAL FOOD RULES",
+  "lines": [
+   "Fukuoka yatai:",
+   "3 rules before",
+   "you sit down"
+  ]
+ },
+ "cover": {
+  "title": "Fukuoka yatai:|3 rules before|you sit down",
+  "category": "LOCAL FOOD RULES",
+  "color": "coral",
+  "clip": "g6_px28283544.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g6_px28283544.jpg"
+    ],
+    [
+     "g6_px28283544_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fukuoka street-food stalls: three rules before you sit down.",
+     "Fukuoka yatai: 3 rules before you sit down."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g6_px41157614.jpg"
+    ],
+    [
+     "g6_px28283544_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: bring cash.",
+     "One: bring cash."
+    ],
+    [
+     "Only about one stall in ten takes cards.",
+     "Only about one stall in ten takes cards."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Bring cash",
+    "small": "~1 in 10 take cards"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g6_px19943229.jpg"
+    ],
+    [
+     "g6_px19856561.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: order a drink and a dish each.",
+     "Two: order a drink and a dish each."
+    ],
+    [
+     "That's the rule at most stalls.",
+     "That's the rule at most stalls."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "1 drink + 1 dish each",
+    "small": "per person"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g6_px28283544_v2.jpg"
+    ],
+    [
+     "g6_px41157614_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: go from about 7 p.m.",
+     "Three: go from about 7 p.m."
+    ],
+    [
+     "Most open 6:30 to 7, and many close when it rains.",
+     "Most open 6:30 to 7, and many close when it rains."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "From about 7 pm",
+    "small": "closed in rain"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g6_px19856561_v1.jpg"
+    ],
+    [
+     "g6_px19943229_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Fukuoka yatai: 3 rules before you sit down.\nLocal food rules\n\n1️⃣ Bring cash\n💴 Only about 1 stall in 10 takes cards.\n\n2️⃣ Order a drink and a dish each\n🍢 That's the rule at most stalls.\n\n3️⃣ Go from about 7 pm\n🌧️ Most open 18:30–19:00, and many close when it rains.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us for more Japan tips.\n\n\n#Fukuoka #Yatai #Hakata #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

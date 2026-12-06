@@ -1,0 +1,159 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-14-japan-taxis",
+ "keyword": "",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "by itself",
+  "seat belts",
+  "no tipping"
+ ],
+ "pronounce": [],
+ "promise": "Three Japan taxi surprises: the back door opens and closes by itself (the driver controls it, so don't pull or slam it); seat belts are required in the back seat too; there's no tipping, just pay the meter.",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #14",
+  "lines": [
+   "Japan taxis:",
+   "3 things that",
+   "surprise tourists"
+  ]
+ },
+ "cover": {
+  "title": "Japan taxis:|3 things that|surprise tourists",
+  "category": "JAPAN TRAVEL MISTAKES #14",
+  "color": "coral",
+  "clip": "l14_u9d6eefb5.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l14_u9d6eefb5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan taxis: three things that surprise tourists.",
+     "Japan taxis: 3 things that surprise tourists."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l14_u3867691e.jpg"
+    ],
+    [
+     "l14_uca9951dc.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the door opens by itself.",
+     "One: the door opens by itself."
+    ],
+    [
+     "The driver controls it. Don't pull it or slam it.",
+     "The driver controls it. Don't pull it or slam it."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Automatic door",
+    "small": "don't pull or slam it"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l14_u453e3ed0.jpg"
+    ],
+    [
+     "l14_udb2fd0d5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: wear your seat belt in the back.",
+     "Two: wear your seat belt in the back."
+    ],
+    [
+     "It's required in the back seat too.",
+     "It's required in the back seat too."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Back seat belt",
+    "small": "required by law"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l14_u96212757.jpg"
+    ],
+    [
+     "l14_u6797eb35.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: no tipping.",
+     "Three: no tipping."
+    ],
+    [
+     "Just pay what's on the meter.",
+     "Just pay what's on the meter."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "No tipping",
+    "small": "pay the meter"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l14_ua7d44371.jpg"
+    ],
+    [
+     "l14_u873dd526.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us. The taxi door already opened for you.",
+     "Follow us. The taxi door already opened for you."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan taxis: 3 things that surprise tourists.\nJapan Travel Mistakes #14\n\n1️⃣ The door opens by itself\n🚕 The driver controls it. Don't pull or slam it.\n\n2️⃣ Wear your seat belt in the back\n🔒 It's required in the back seat too.\n\n3️⃣ No tipping\n💴 Just pay what's on the meter.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us. The taxi door already opened for you.\n\n📷 Comyu (CC0), User:VVVN (Public domain), Mr.ちゅらさん (CC BY-SA 4.0), Nord794ub (CC BY-SA 4.0), Sketyl none (CC BY 2.0), Sergiy Galyonkin from Raleigh, USA (CC BY-SA 2.0), Comyu (CC BY-SA 4.0), Jonashtand (CC BY-SA 4.0), via Wikimedia Commons\n\n#JapanTaxi #Tokyo #Kyoto #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

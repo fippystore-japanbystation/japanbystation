@@ -1,0 +1,164 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "kyoto-crowds-3-smarter-moves",
+ "keyword": "",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Yotsutsuji",
+  "before 8",
+  "6 am"
+ ],
+ "pronounce": [
+  "Fushimi Inari",
+  "Yotsutsuji",
+  "Arashiyama",
+  "Kiyomizu-dera"
+ ],
+ "promise": "Three ways to beat Kyoto crowds: at Fushimi Inari, don't stop at the first gates, keep walking about 30 to 45 minutes up to the Yotsutsuji crossing where crowds thin and you can see over Kyoto; visit the Arashiyama bamboo grove before 8 am; go to Kiyomizu-dera when it opens at 6 am.",
+ "hook_type": "DON'T GO HERE, GO HERE INSTEAD",
+ "opening_type": "a surprising number",
+ "series": "Don't go here, go here instead",
+ "hook": {
+  "tag": "DON'T GO HERE, GO HERE",
+  "lines": [
+   "Kyoto crowds:",
+   "3 smarter",
+   "moves"
+  ]
+ },
+ "cover": {
+  "title": "Kyoto crowds:|3 smarter|moves",
+  "category": "DON'T GO HERE, GO HERE",
+  "color": "coral",
+  "clip": "l17_udf407245.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l17_udf407245.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto crowds: three smarter moves.",
+     "Kyoto crowds: 3 smarter moves."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l17_u7a6809ba.jpg"
+    ],
+    [
+     "l17_uc4fc1c19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fushimi Inari: don't stop at the first gates.",
+     "Fushimi Inari: don't stop at the first gates."
+    ],
+    [
+     "Walk up to Yotsutsuji. Fewer people, and a view over Kyoto.",
+     "Walk up to Yotsutsuji. Fewer people, and a view over Kyoto."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Inari: go to Yotsutsuji",
+    "small": "30–45 min up, crowds thin"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l17_u33dd7f23.jpg"
+    ],
+    [
+     "l17_u5c81a34b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Arashiyama bamboo grove: go before 8 a.m.",
+     "Arashiyama bamboo grove: go before 8 am."
+    ],
+    [
+     "By 10, the path is packed.",
+     "By 10, the path is packed."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bamboo: before 8 am",
+    "small": "packed by 10"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l17_u9202b0ee.jpg"
+    ],
+    [
+     "l17_u287d47d7.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kiyomizu-dera: go when it opens.",
+     "Kiyomizu-dera: go when it opens."
+    ],
+    [
+     "It opens at 6 a.m. Early light, almost empty.",
+     "It opens at 6 am. Early light, almost empty."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Kiyomizu: 6 am",
+    "small": "early light, few people"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l17_u9b3957b2.jpg"
+    ],
+    [
+     "l17_u0eef66fc.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto crowds: 3 smarter moves.\nDon't go here, go here instead\n\n1️⃣ Fushimi Inari: don't stop at the first gates\n⛩️ Walk 30–45 min up to Yotsutsuji. Fewer people, and a view over Kyoto.\n\n2️⃣ Arashiyama bamboo grove: go before 8 am\n🎋 By 10, the path is packed.\n\n3️⃣ Kiyomizu-dera: go when it opens\n🌅 It opens at 6 am. Early light, almost empty.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us for more Japan tips.\n\n📷 Francisco Anzola (CC BY 3.0), myself (CC BY-SA 3.0), Dick Thomas Johnson from Tokyo, Japan (CC BY 2.0), Basile Morin (CC BY-SA 4.0), HAGAT hOMSZE (CC0), Bjørn Christian Tørrissen (CC BY-SA 4.0), via Wikimedia Commons\n\n#Kyoto #FushimiInari #Arashiyama #Kiyomizudera #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

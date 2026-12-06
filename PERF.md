@@ -344,3 +344,12 @@ Next experiments
 | fb-news-2026-12-03 (FB text) | Lawson ¥2,160 overstuffed lucky bag, 16 items, 2 kg+ | SoraNews24 | 3 Dec ~04:40 MYT (order 13.5, posts next) | | | | | |
 | japan-word-of-2026-ai-news | Sanseido's new word of 2026 "gyurareru" (= replaced by AI, from "singularity"); No. 2 doparu, No. 9 obondama | SoraNews24 + nippon.com | 4 Dec ~04:30 MYT | expected ≈ 4 Dec 21:35 MYT | | | | |
 | fb-news-2026-12-04 (FB text) | Tokyo DisneySea to open an all-capsule-toy shop (Lost River Delta, fall 2027) | SoraNews24 (Tokyo Disney Resort) | 4 Dec ~04:30 MYT (order 13.6, posts next) | | | | | |
+
+## SNAPSHOT 6 Dec 09:45 MYT (IG API, last 45 posts; followers 106, was ~50 on 1 Dec)
+- Best: Otaru 5 things (2,513 reach / 116 saves / 51 shares), Sapporo in December (2,535 / 68 / 41), Namba 5 things (2,104 / 113 / 28), Osaka Station mistakes (1,837 / 51 / 17), Shin-Osaka→Kyoto ¥580 or ¥1,450 (1,662, watch 13.8 s), Fukuoka food rules (1,637), Dr Yellow news (1,503), Umeda 4 meals (1,485), Hakone ropeway (1,308, watch 17.1 s).
+- Mistakes series: Osaka ones win (1,837 / 1,019 / 843); Kyoto 266, Tokyo trains 189 → more Osaka/Hokkaido mistakes, fewer Tokyo/Kyoto.
+- Food "4 meals": Umeda 1,485 > Shin-Osaka 928 > Shibuya 785 > Hakata 449 > Shinjuku 263 > Kyoto 154.
+- Weak: reposts (~130), Christmas lights (132–173), log raft / Alps café (~130), AI word news (164).
+- Price-contrast hooks ("¥X or ¥Y?") keep people watching longest → use them for transport.
+- Follow-line test: IG gives no per-Reel follows; the rotating fun/plain lines start with Mistakes #7 (queued). Judge by daily follower change vs which Reel posted.
+- 6 Dec: made 10 Reels from this: Mistakes #17–20 (Nara deer, cloudy Fuji, Namba exit, Shinkansen), Osaka→Kyoto ¥410/¥490/¥580, New Chitose ¥1,230 or ¥1,500, Fukuoka yatai rules, Sapporo 3 foods, Sapporo where locals eat, Tenma.

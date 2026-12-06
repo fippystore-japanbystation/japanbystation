@@ -1,0 +1,159 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-16-japan-hotels",
+ "keyword": "",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "3 pm",
+  "key card",
+  "tax"
+ ],
+ "pronounce": [],
+ "promise": "Three Japan hotel surprises: check-in is usually from 3 pm, but the front desk will keep your bags if you arrive early; the room power only works when the key card is in the slot by the door; some cities, like Tokyo and Kyoto, add a small accommodation tax, often paid at check-in.",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #16",
+  "lines": [
+   "Japan hotels:",
+   "3 things that",
+   "catch tourists"
+  ]
+ },
+ "cover": {
+  "title": "Japan hotels:|3 things that|catch tourists",
+  "category": "JAPAN TRAVEL MISTAKES #16",
+  "color": "coral",
+  "clip": "l16_uedade96e.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l16_uedade96e.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan hotels: three things that catch tourists.",
+     "Japan hotels: 3 things that catch tourists."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l16_u3e1ebd63.jpg"
+    ],
+    [
+     "l16_u12a12488.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: check-in is usually from 3 p.m.",
+     "One: check-in is usually from 3 pm."
+    ],
+    [
+     "Arrive early? The front desk will keep your bags.",
+     "Arrive early? The front desk will keep your bags."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Check-in from 3 pm",
+    "small": "they'll hold your bags"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l16_u601c21a9.jpg"
+    ],
+    [
+     "l16_u3f2830e8.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: no power in the room?",
+     "Two: no power in the room?"
+    ],
+    [
+     "Put your key card in the slot by the door.",
+     "Put your key card in the slot by the door."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Key card = power",
+    "small": "slot by the door"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l16_u2a99cf51.jpg"
+    ],
+    [
+     "l16_u07d51e29.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: a small extra charge at check-in?",
+     "Three: a small extra charge at check-in?"
+    ],
+    [
+     "Tokyo and Kyoto add a city accommodation tax.",
+     "Tokyo and Kyoto add a city accommodation tax."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "City tax",
+    "small": "Tokyo, Kyoto and more"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l16_uedade96e_v1.jpg"
+    ],
+    [
+     "l16_u193c1236.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Not following yet? Your hotel key card is judging you.",
+     "Not following yet? Your hotel key card is judging you."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan hotels: 3 things that catch tourists.\nJapan Travel Mistakes #16\n\n1️⃣ Check-in is usually from 3 pm\n🧳 Arrive early? The front desk will keep your bags.\n\n2️⃣ No power in the room?\n💡 Put your key card in the slot by the door.\n\n3️⃣ A small extra charge at check-in?\n🧾 Tokyo, Kyoto and some other cities add an accommodation tax.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Not following yet? Your hotel key card is judging you.\n\n📷 Another Believer (CC BY-SA 4.0), Wpcpey (CC BY 4.0), MKFI (Public domain), HQA02330 (CC BY-SA 4.0), Razgrad (CC BY-SA 4.0), via Wikimedia Commons\n\n#JapanHotel #Tokyo #Kyoto #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

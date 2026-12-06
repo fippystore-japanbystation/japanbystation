@@ -1,0 +1,165 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-where-locals-eat",
+ "keyword": "SOUPCURRY",
+ "guide": "sapporo-where-locals-eat",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Curb Market",
+  "soup curry",
+  "17"
+ ],
+ "pronounce": [
+  "Nijo",
+  "Garaku",
+  "Susukino",
+  "Keyaki",
+  "Yokocho"
+ ],
+ "promise": "Where Sapporo locals eat: a seafood breakfast at the Curb Market (about 60 shops, 6:00–17:00, next to the central wholesale market) instead of crowded Nijo Market; soup curry, Sapporo's own spiced broth curry, at Garaku near Odori; Ganso Ramen Yokocho in Susukino (17 miso ramen shops), or Keyaki, open 10:00–2:00.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "What locals eat",
+ "hook": {
+  "tag": "WHAT LOCALS EAT",
+  "lines": [
+   "Sapporo:",
+   "where locals",
+   "actually eat"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo:|where locals|actually eat",
+  "category": "WHAT LOCALS EAT",
+  "color": "coral",
+  "clip": "g9_px31416918.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g9_px31416918.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo: where locals actually eat.",
+     "Sapporo: where locals actually eat."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g9_px31416918_v1.jpg"
+    ],
+    [
+     "g9_px11759687.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Seafood breakfast? Skip the Nijo Market crowds.",
+     "Seafood breakfast? Skip the Nijo Market crowds."
+    ],
+    [
+     "Locals go to the Curb Market, from 6 a.m.",
+     "Locals go to the Curb Market, from 6 a.m."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Curb Market",
+    "small": "from 6 am"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g9_px31872339.jpg"
+    ],
+    [
+     "g9_px31872339_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Soup curry: Sapporo's own curry.",
+     "Soup curry: Sapporo's own curry."
+    ],
+    [
+     "Try Garaku, near Odori.",
+     "Try Garaku, near Odori."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Soup curry",
+    "small": "Garaku, Odori"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g9_px40689959.jpg"
+    ],
+    [
+     "g9_px40689959_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Ramen Alley in Susukino: 17 miso ramen shops.",
+     "Ramen Alley in Susukino: 17 miso ramen shops."
+    ],
+    [
+     "Or Keyaki, open until 2 a.m.",
+     "Or Keyaki, open until 2 a.m."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Ramen Alley",
+    "small": "or Keyaki till 2 am"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g9_px31872339_v1.jpg"
+    ],
+    [
+     "g9_px40689959_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Not following yet? The crabs are judging you.",
+     "Not following yet? The crabs are judging you."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo: where locals actually eat.\nWhat locals eat\n\n1️⃣ Seafood breakfast: skip the Nijo Market crowds\n🦀 Locals go to the Curb Market (about 60 shops, from 6:00).\n\n2️⃣ Soup curry, Sapporo's own curry\n🍛 Try Garaku, near Odori.\n\n3️⃣ Ramen Alley in Susukino: 17 miso ramen shops\n🍜 Or Keyaki, open until 2:00.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Not following yet? The crabs are judging you.\n\n\n#Sapporo #Hokkaido #SoupCurry #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

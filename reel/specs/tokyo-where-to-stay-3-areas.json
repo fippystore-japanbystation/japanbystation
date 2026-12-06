@@ -1,0 +1,165 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-where-to-stay-3-areas",
+ "keyword": "STAY",
+ "guide": "tokyo-where-to-stay-first-trip",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Shinjuku",
+  "Ueno",
+  "Tokyo Station"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Ueno",
+  "Ginza",
+  "Skyliner",
+  "Narita"
+ ],
+ "promise": "Where to stay in Tokyo on a first trip: Shinjuku (trains to almost everywhere, food and nightlife late); Ueno (the Keisei Skyliner from Narita Airport arrives here, and hotels are often cheaper); Tokyo Station or Ginza (best if you're taking the Shinkansen to Kyoto or Osaka).",
+ "hook_type": "WHERE TO STAY",
+ "opening_type": "a surprising number",
+ "series": "Where to stay in Tokyo",
+ "hook": {
+  "tag": "WHERE TO STAY",
+  "lines": [
+   "First time in Tokyo?",
+   "Stay in one",
+   "of these 3"
+  ]
+ },
+ "cover": {
+  "title": "First time in Tokyo?|Stay in one|of these 3",
+  "category": "WHERE TO STAY",
+  "color": "coral",
+  "clip": "l19_u73818ea1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l19_u73818ea1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "First time in Tokyo? Stay in one of these three.",
+     "First time in Tokyo? Stay in one of these 3."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l19_u4cc0c7bf.jpg"
+    ],
+    [
+     "l19_u73818ea1_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shinjuku: trains to almost everywhere.",
+     "Shinjuku: trains to almost everywhere."
+    ],
+    [
+     "Food and nightlife until late.",
+     "Food and nightlife until late."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Shinjuku",
+    "small": "trains + late food"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l19_u77caa429.jpg"
+    ],
+    [
+     "l19_u7807677d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Ueno: the Skyliner from Narita Airport arrives here.",
+     "Ueno: the Skyliner from Narita Airport arrives here."
+    ],
+    [
+     "Hotels are often cheaper too.",
+     "Hotels are often cheaper too."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Ueno",
+    "small": "Narita Skyliner, cheaper hotels"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l19_u656dd665.jpg"
+    ],
+    [
+     "l19_ub1dd316b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo Station or Ginza: best for the Shinkansen.",
+     "Tokyo Station or Ginza: best for the Shinkansen."
+    ],
+    [
+     "Easy for Kyoto and Osaka day one.",
+     "Easy for Kyoto and Osaka day one."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Tokyo Station / Ginza",
+    "small": "Shinkansen days"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l19_ub1dd316b_v1.jpg"
+    ],
+    [
+     "l19_udcf8d727.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full Tokyo guide.",
+     "Comment DM and we'll send you the full Tokyo guide."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "First time in Tokyo? Stay in one of these 3.\nWhere to stay in Tokyo\n\n1️⃣ Shinjuku\n🚉 Trains to almost everywhere. Food and nightlife until late.\n\n2️⃣ Ueno\n✈️ The Skyliner from Narita Airport arrives here. Hotels are often cheaper.\n\n3️⃣ Tokyo Station or Ginza\n🚄 Best if you're taking the Shinkansen to Kyoto or Osaka.\n\n💬 Comment DM and we'll send you the full Tokyo guide.\n➕ Follow us for more Japan tips.\n\n📷 Martin Falbisoner (CC BY-SA 3.0), Basile Morin (CC BY-SA 4.0), MaedaAkihiko (CC BY-SA 4.0), via Wikimedia Commons\n\n#Tokyo #WhereToStay #Shinjuku #Ueno #Ginza #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

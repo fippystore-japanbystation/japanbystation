@@ -1,0 +1,162 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-17-nara-deer",
+ "keyword": "SENBEI",
+ "guide": "nara-deer-rules-crackers-bowing",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "shika senbei",
+  "110",
+  "bow"
+ ],
+ "pronounce": [
+  "shika senbei",
+  "Nara"
+ ],
+ "promise": "Three Nara deer mistakes: feeding them anything except shika senbei (deer crackers, ¥200 for 10); teasing them with the crackers (Nara Prefecture counted 110 deer-related injuries in nine months, April to December 2025, 80 of them visitors from abroad); thinking the bow is a greeting (they bow when they want a cracker).",
+ "hook_type": "MISTAKE / WARNING",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #17",
+  "lines": [
+   "Nara deer:",
+   "3 mistakes that",
+   "get you bitten"
+  ]
+ },
+ "cover": {
+  "title": "Nara deer:|3 mistakes that|get you bitten",
+  "category": "JAPAN TRAVEL MISTAKES #17",
+  "color": "coral",
+  "clip": "g1_px30251265.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g1_px30251265.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Nara deer: three mistakes that get you bitten.",
+     "Nara deer: 3 mistakes that get you bitten."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g1_ue353c46b.jpg"
+    ],
+    [
+     "g1_px30251265_k1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: only feed them shika senbei.",
+     "One: only feed them shika senbei."
+    ],
+    [
+     "Deer crackers, ¥200 for ten. Nothing else.",
+     "Deer crackers, ¥200 for ten. Nothing else."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Only shika senbei",
+    "small": "¥200 for 10"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g1_u625b3806.jpg"
+    ],
+    [
+     "g1_u52226623.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't tease them with the crackers.",
+     "Two: don't tease them with the crackers."
+    ],
+    [
+     "110 people got hurt in nine months last year.",
+     "110 people got hurt in nine months last year."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Don't tease them",
+    "small": "110 hurt in 9 months"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g1_px30251265_v1.jpg"
+    ],
+    [
+     "g1_u52226623_k3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the bow isn't a greeting.",
+     "Three: the bow isn't a greeting."
+    ],
+    [
+     "They bow when they want a cracker.",
+     "They bow when they want a cracker."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "The bow = 'cracker, please'",
+    "small": "not a hello"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g1_u52226623_v1.jpg"
+    ],
+    [
+     "g1_ue353c46b_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow, or the deer get your crackers first.",
+     "Follow, or the deer get your crackers first."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nara deer: 3 mistakes that get you bitten.\nJapan Travel Mistakes #17\n\n1️⃣ Only feed them shika senbei\n🦌 Deer crackers, ¥200 for 10. Nothing else.\n\n2️⃣ Don't tease them with the crackers\n⚠️ Nara Prefecture counted 110 deer-related injuries in nine months (Apr–Dec 2025), 80 of them visitors from abroad.\n\n3️⃣ The bow isn't a greeting\n🙇 They bow when they want a cracker.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow, or the deer get your crackers first.\n\n📷 shankar s. (CC BY 2.0), TR15336300101 (CC BY-SA 4.0), Taufik (CC0), via Wikimedia Commons\n\n#Nara #NaraDeer #NaraPark #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

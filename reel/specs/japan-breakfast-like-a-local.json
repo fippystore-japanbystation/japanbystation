@@ -1,0 +1,163 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japan-breakfast-like-a-local",
+ "keyword": "",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "breakfast set",
+  "free",
+  "onigiri"
+ ],
+ "pronounce": [
+  "gyudon",
+  "kissaten",
+  "onigiri"
+ ],
+ "promise": "Three Japan breakfasts locals actually eat: a gyudon chain breakfast set (rice, miso soup and a small main for around 500 yen); a Nagoya-style 'morning' at a kissaten café (order a coffee and toast and an egg come free); konbini onigiri (rice balls from the convenience store, peel the wrapper 1, 2, 3).",
+ "hook_type": "WHAT LOCALS EAT",
+ "opening_type": "a surprising number",
+ "series": "What locals eat",
+ "hook": {
+  "tag": "WHAT LOCALS EAT",
+  "lines": [
+   "Breakfast in Japan:",
+   "3 picks",
+   "locals use"
+  ]
+ },
+ "cover": {
+  "title": "Breakfast in Japan:|3 picks|locals use",
+  "category": "WHAT LOCALS EAT",
+  "color": "coral",
+  "clip": "l18_ua64a56b6.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l18_ua64a56b6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Breakfast in Japan: three picks locals use.",
+     "Breakfast in Japan: 3 picks locals use."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l18_ue88adbeb.jpg"
+    ],
+    [
+     "l18_ue88adbeb_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a gyudon chain breakfast set.",
+     "One: a gyudon chain breakfast set."
+    ],
+    [
+     "Rice, miso soup and a small main, for around 500 yen.",
+     "Rice, miso soup and a small main, for around ¥500."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Gyudon breakfast set",
+    "small": "around ¥500"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l18_u2e03b040.jpg"
+    ],
+    [
+     "l18_ua64a56b6_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: a Nagoya-style morning at a kissaten café.",
+     "Two: a Nagoya-style morning at a kissaten café."
+    ],
+    [
+     "Order a coffee, and toast and an egg come free.",
+     "Order a coffee, and toast and an egg come free."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Kissaten 'morning'",
+    "small": "coffee = free toast"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l18_u07ebfc2c.jpg"
+    ],
+    [
+     "l18_u11726981.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: konbini onigiri.",
+     "Three: konbini onigiri."
+    ],
+    [
+     "Pull the wrapper tabs one, two, three.",
+     "Pull the wrapper tabs 1, 2, 3."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Konbini onigiri",
+    "small": "tabs 1, 2, 3"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l18_u11726981_v1.jpg"
+    ],
+    [
+     "l18_u2e03b040_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us, or eat breakfast alone. Sad toast.",
+     "Follow us, or eat breakfast alone. Sad toast."
+    ]
+   ]
+  }
+ ],
+ "caption": "Breakfast in Japan: 3 picks locals use.\nWhat locals eat\n\n1️⃣ A gyudon chain breakfast set\n🍚 Rice, miso soup and a small main, for around ¥500.\n\n2️⃣ A Nagoya-style \"morning\" at a kissaten café\n☕ Order a coffee, and toast and an egg come free.\n\n3️⃣ Konbini onigiri\n🍙 Pull the wrapper tabs 1, 2, 3.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us, or eat breakfast alone. Sad toast.\n\n📷 nakashi from Chofu, Tokyo, JAPAN (CC BY-SA 2.0), Brice Argenson from Paris, France (CC BY-SA 2.0), akira yamada (CC BY-SA 2.0), 円周率３パーセント (CC BY-SA 4.0), typester from Kamakura, Kanagawa (CC BY-SA 2.0), user:Amagase (CC BY-SA 2.5), via Wikimedia Commons\n\n#JapaneseFood #Nagoya #Onigiri #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

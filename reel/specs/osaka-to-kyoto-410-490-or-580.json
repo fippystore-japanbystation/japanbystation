@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-to-kyoto-410-490-or-580",
+ "keyword": "KEIHAN",
+ "guide": "osaka-to-kyoto-which-train",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "¥410",
+  "¥490",
+  "¥580"
+ ],
+ "pronounce": [
+  "Hankyu",
+  "Keihan",
+  "Kawaramachi",
+  "Yodoyabashi",
+  "Gion-Shijo"
+ ],
+ "promise": "Three trains from Osaka to Kyoto: Hankyu (¥410, 43 minutes, Umeda to Kawaramachi near Gion); Keihan (¥490, 50 minutes, Yodoyabashi to Gion-Shijo); JR Special Rapid (¥580, 29 minutes, Osaka Station to Kyoto Station, the fastest). Pick the one nearest your hotel.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Which train?",
+ "hook": {
+  "tag": "WHICH TRAIN?",
+  "lines": [
+   "Osaka to Kyoto:",
+   "¥410, ¥490",
+   "or ¥580?"
+  ]
+ },
+ "cover": {
+  "title": "Osaka to Kyoto:|¥410, ¥490|or ¥580?",
+  "category": "WHICH TRAIN?",
+  "color": "coral",
+  "clip": "g5_px33840855.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g5_px33840855.jpg"
+    ],
+    [
+     "g5_px33840855_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka to Kyoto: 410, 490 or 580 yen?",
+     "Osaka to Kyoto: ¥410, ¥490 or ¥580?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g5_uac833557.jpg"
+    ],
+    [
+     "g5_u99fb6605.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hankyu: ¥410, 43 minutes.",
+     "Hankyu: ¥410, 43 minutes."
+    ],
+    [
+     "Umeda to Kawaramachi, near Gion.",
+     "Umeda to Kawaramachi, near Gion."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Hankyu ¥410",
+    "small": "Umeda → Kawaramachi"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g5_ubaf2a4df.jpg"
+    ],
+    [
+     "g5_ue42499ac.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Keihan: ¥490, 50 minutes.",
+     "Keihan: ¥490, 50 minutes."
+    ],
+    [
+     "Yodoyabashi straight to Gion-Shijo.",
+     "Yodoyabashi straight to Gion-Shijo."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Keihan ¥490",
+    "small": "→ Gion-Shijo"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g5_u99fb6605_v1.jpg"
+    ],
+    [
+     "g5_px33840855_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "JR: ¥580, 29 minutes. The fastest.",
+     "JR: ¥580, 29 minutes. The fastest."
+    ],
+    [
+     "Osaka Station to Kyoto Station.",
+     "Osaka Station to Kyoto Station."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "JR ¥580",
+    "small": "fastest, 29 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g5_px33840855_v2.jpg"
+    ],
+    [
+     "g5_uac833557_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow, and spend the change on coffee in Kyoto.",
+     "Follow, and spend the change on coffee in Kyoto."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka to Kyoto: ¥410, ¥490 or ¥580?\nWhich train?\n\n1️⃣ Hankyu: ¥410, 43 min\n🚃 Osaka-umeda to Kyoto-kawaramachi, near Gion.\n\n2️⃣ Keihan: ¥490, 50 min\n🚃 Yodoyabashi straight to Gion-Shijo.\n\n3️⃣ JR Special Rapid: ¥580, 29 min\n🚄 Osaka Station to Kyoto Station. The fastest.\n\nPick the one nearest your hotel.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow, and spend the change on coffee in Kyoto.\n\n📷 MaedaAkihiko (CC0), MaedaAkihiko (CC BY-SA 4.0), Cheng-en Cheng (Flickr) (CC BY-SA 2.0), Hahifuheho (CC0), via Wikimedia Commons\n\n#Osaka #Kyoto #Hankyu #Keihan #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

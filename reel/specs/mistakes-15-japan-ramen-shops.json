@@ -1,0 +1,161 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-15-japan-ramen-shops",
+ "keyword": "",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "ticket machine",
+  "cash",
+  "queue"
+ ],
+ "pronounce": [
+  "ramen"
+ ],
+ "promise": "Three Japan ramen shop mistakes: sitting down to order (many shops use a ticket machine by the door: buy first, hand the ticket over); bringing only a card (many small ramen shops are cash only, often small notes); lingering after eating when there's a queue (eat, then give up your seat). Slurping is fine.",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #15",
+  "lines": [
+   "Japan ramen shops:",
+   "3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Japan ramen shops:|3 mistakes|to avoid",
+  "category": "JAPAN TRAVEL MISTAKES #15",
+  "color": "coral",
+  "clip": "l15_uf8ae5bd0.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l15_uf8ae5bd0.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan ramen shops: three mistakes to avoid.",
+     "Japan ramen shops: 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l15_ufedc05ed.jpg"
+    ],
+    [
+     "l15_u6f3a7d74.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: buy a ticket first.",
+     "One: buy a ticket first."
+    ],
+    [
+     "Many shops have a ticket machine by the door.",
+     "Many shops have a ticket machine by the door."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ticket machine first",
+    "small": "then hand it over"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l15_u6f3a7d74_v1.jpg"
+    ],
+    [
+     "l15_uf0135480.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: bring cash.",
+     "Two: bring cash."
+    ],
+    [
+     "Many small ramen shops are cash only.",
+     "Many small ramen shops are cash only."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bring cash",
+    "small": "small notes help"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l15_uf044e09e.jpg"
+    ],
+    [
+     "l15_ue84cc3f5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: queue outside? Don't linger.",
+     "Three: queue outside? Don't linger."
+    ],
+    [
+     "Eat, then give up your seat. And yes, slurping is fine.",
+     "Eat, then give up your seat. And yes, slurping is fine."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Don't linger",
+    "small": "slurping is fine"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l15_uf0135480_v1.jpg"
+    ],
+    [
+     "l15_ufa0e670b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan ramen shops: 3 mistakes to avoid.\nJapan Travel Mistakes #15\n\n1️⃣ Buy a ticket first\n🎫 Many shops have a ticket machine by the door.\n\n2️⃣ Bring cash\n💴 Many small ramen shops are cash only.\n\n3️⃣ Queue outside? Don't linger\n🍜 Eat, then give up your seat. And yes, slurping is fine.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us for more Japan tips.\n\n📷 ngader from Tsukiji fish market, Tokyo (CC BY 2.0), Nikos Roussos from Athens, Greece (CC BY-SA 2.0), MsSaraKelly (CC BY 2.0), GiveMeMollusks (CC0), Joli Rumi (CC BY-SA 4.0), The Other View from Onomichi, Hiroshima (CC BY-SA 2.0), Andy Li (CC0), via Wikimedia Commons\n\n#Ramen #JapaneseFood #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

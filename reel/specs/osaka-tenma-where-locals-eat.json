@@ -1,0 +1,163 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-tenma-where-locals-eat",
+ "keyword": "TENMA",
+ "guide": "tenma-tenjinbashisuji-local-guide",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "one stop",
+  "2.6 km",
+  "¥100"
+ ],
+ "pronounce": [
+  "Tenma",
+  "Tenjinbashisuji",
+  "Harukoma"
+ ],
+ "promise": "Tenma, where Osaka locals eat: one stop from Osaka Station on the JR Loop Line (JR Pass valid); Tenjinbashisuji, about 2.6 km of covered shopping street, said to be Japan's longest; Harukoma sushi from about ¥100 a plate (closed Tuesdays, go mid-afternoon for the shortest queue).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "What locals eat",
+ "hook": {
+  "tag": "WHAT LOCALS EAT",
+  "lines": [
+   "One stop from",
+   "Osaka Station:",
+   "where locals eat"
+  ]
+ },
+ "cover": {
+  "title": "One stop from|Osaka Station:|where locals eat",
+  "category": "WHAT LOCALS EAT",
+  "color": "coral",
+  "clip": "g10_px31337540.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g10_px31337540.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One stop from Osaka Station: where locals eat.",
+     "One stop from Osaka Station: where locals eat."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g10_px36655787.jpg"
+    ],
+    [
+     "g10_px31337540_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tenma: one stop from Osaka Station.",
+     "Tenma: one stop from Osaka Station."
+    ],
+    [
+     "On the JR Loop Line. JR Pass valid.",
+     "On the JR Loop Line. JR Pass valid."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Tenma",
+    "small": "1 stop, Loop Line"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g10_px31337540_v2.jpg"
+    ],
+    [
+     "g10_px31337540_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tenjinbashisuji: about 2.6 km of covered shopping street.",
+     "Tenjinbashisuji: about 2.6 km of covered shopping street."
+    ],
+    [
+     "Said to be Japan's longest.",
+     "Said to be Japan's longest."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Tenjinbashisuji",
+    "small": "2.6 km, covered"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g10_px33269326.jpg"
+    ],
+    [
+     "g10_px33269326_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sushi from about ¥100 a plate at Harukoma.",
+     "Sushi from about ¥100 a plate at Harukoma."
+    ],
+    [
+     "Go mid-afternoon for the shortest queue.",
+     "Go mid-afternoon for the shortest queue."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Harukoma sushi",
+    "small": "from ~¥100 a plate"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g10_px36655787_v1.jpg"
+    ],
+    [
+     "g10_px33269326_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "One stop from Osaka Station: where locals eat.\nWhat locals eat\n\n1️⃣ Tenma: one stop from Osaka Station\n🚃 On the JR Loop Line. JR Pass valid.\n\n2️⃣ Tenjinbashisuji\n🏮 About 2.6 km of covered shopping street, said to be Japan's longest.\n\n3️⃣ Harukoma sushi from about ¥100 a plate\n🍣 Closed Tuesdays. Go mid-afternoon for the shortest queue.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us for more Japan tips.\n\n\n#Osaka #Tenma #OsakaFood #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

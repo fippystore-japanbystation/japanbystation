@@ -1,0 +1,162 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-12-japan-escalators",
+ "keyword": "",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "left",
+  "right",
+  "both sides"
+ ],
+ "pronounce": [
+  "Saitama",
+  "Nagoya"
+ ],
+ "promise": "Japan escalator etiquette changes by city: in Tokyo people stand on the left; in Osaka they stand on the right; and some cities, like Nagoya and Saitama, now ask everyone to stand still on both sides and not walk.",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #12",
+  "lines": [
+   "Japan escalators:",
+   "the rule changes",
+   "by city"
+  ]
+ },
+ "cover": {
+  "title": "Japan escalators:|the rule changes|by city",
+  "category": "JAPAN TRAVEL MISTAKES #12",
+  "color": "coral",
+  "clip": "l12_u42f6f945.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l12_u42f6f945.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan escalators: the rule changes by city.",
+     "Japan escalators: the rule changes by city."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l12_udb98c927.jpg"
+    ],
+    [
+     "l12_u7226e4c0.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo: stand on the left.",
+     "Tokyo: stand on the left."
+    ],
+    [
+     "The right side is for people walking.",
+     "The right side is for people walking."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Tokyo: stand left",
+    "small": "walkers pass on the right"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l12_udc7f41f6.jpg"
+    ],
+    [
+     "l12_u71f3856d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka: stand on the right.",
+     "Osaka: stand on the right."
+    ],
+    [
+     "Yes, it's the opposite.",
+     "Yes, it's the opposite."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Osaka: stand right",
+    "small": "the opposite of Tokyo"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l12_u9e4e908e.jpg"
+    ],
+    [
+     "l12_u59d1f7b2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Nagoya and Saitama: stand still on both sides.",
+     "Nagoya and Saitama: stand still on both sides."
+    ],
+    [
+     "Walking on escalators is discouraged there.",
+     "Walking on escalators is discouraged there."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Nagoya, Saitama",
+    "small": "stand still, both sides"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l12_uee703583.jpg"
+    ],
+    [
+     "l12_udc7f41f6_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow, or stand on the wrong side forever.",
+     "Follow, or stand on the wrong side forever."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan escalators: the rule changes by city.\nJapan Travel Mistakes #12\n\n1️⃣ Tokyo: stand on the left\n🚶 The right side is for people walking.\n\n2️⃣ Osaka: stand on the right\n🔁 Yes, it's the opposite.\n\n3️⃣ Nagoya and Saitama: stand still on both sides\n🛑 Walking on escalators is discouraged there.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow, or stand on the wrong side forever.\n\n📷 Basile Morin (CC BY-SA 4.0), contri from Yonezawa-Shi, Yamagata, Japa (CC BY-SA 2.0), Hykw-a4 (CC BY-SA 3.0), GoToVan (CC BY 2.0), Suikotei (CC BY-SA 4.0), LERK (CC BY 3.0), Paul Evans - User: (WT-shared) Snave at (Public domain), Syced (CC0), via Wikimedia Commons\n\n#Tokyo #Osaka #Nagoya #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

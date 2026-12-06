@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-3-foods-locals-eat",
+ "keyword": "JINGISUKAN",
+ "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "miso ramen",
+  "jingisukan",
+  "soft serve"
+ ],
+ "pronounce": [
+  "Sumire",
+  "Daruma",
+  "Susukino",
+  "Kinotoya",
+  "jingisukan"
+ ],
+ "promise": "Three foods Sapporo eats every day: miso ramen (Sumire's Nakanoshima main shop, closed Wednesdays); jingisukan grilled mutton (Daruma's main branch in Susukino, about ¥1,280 a plate, open 17:00–5:00); soft serve, even in the snow (Kinotoya by Odori Park, 9:00–20:00).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "What locals eat",
+ "hook": {
+  "tag": "WHAT LOCALS EAT",
+  "lines": [
+   "Sapporo:",
+   "3 foods locals",
+   "eat every day"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo:|3 foods locals|eat every day",
+  "category": "WHAT LOCALS EAT",
+  "color": "coral",
+  "clip": "g8_px36464847.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g8_px36464847.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo: three foods locals eat every day.",
+     "Sapporo: 3 foods locals eat every day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g8_ude164fff.jpg"
+    ],
+    [
+     "g8_u64b9292e.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Miso ramen.",
+     "Miso ramen."
+    ],
+    [
+     "Sumire's main shop. Closed Wednesdays.",
+     "Sumire's main shop. Closed Wednesdays."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Miso ramen",
+    "small": "Sumire, closed Wed"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g8_u1482e541.jpg"
+    ],
+    [
+     "g8_px36464847_v1.jpg"
+    ],
+    [
+     "g8_u1482e541_ck22.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Jingisukan, grilled mutton.",
+     "Jingisukan, grilled mutton."
+    ],
+    [
+     "Daruma in Susukino: about ¥1,280 a plate, open until 5 a.m.",
+     "Daruma in Susukino: about ¥1,280 a plate, open until 5 a.m."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Jingisukan",
+    "small": "Daruma, ~¥1,280"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g8_ue698d71b.jpg"
+    ],
+    [
+     "g8_ue698d71b_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Soft serve, even in the snow.",
+     "Soft serve, even in the snow."
+    ],
+    [
+     "Kinotoya by Odori Park, from 9 a.m.",
+     "Kinotoya by Odori Park, from 9 a.m."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Soft serve",
+    "small": "Kinotoya, Odori"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g8_u64b9292e_v1.jpg"
+    ],
+    [
+     "g8_ude164fff_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo: 3 foods locals eat every day.\nWhat locals eat\n\n1️⃣ Miso ramen\n🍜 Sumire's Nakanoshima main shop. Closed Wednesdays.\n\n2️⃣ Jingisukan (grilled mutton)\n🐑 Daruma's main branch in Susukino: about ¥1,280 a plate, 17:00–5:00.\n\n3️⃣ Soft serve, even in the snow\n🍦 Kinotoya by Odori Park, 9:00–20:00.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us for more Japan tips.\n\n📷 ノボホショコロトソ (CC BY 4.0), Keith Blayney (CC BY-SA 3.0), Raita Futo (CC BY 2.0), 欅 (CC BY-SA 3.0), via Wikimedia Commons\n\n#Sapporo #Hokkaido #MisoRamen #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

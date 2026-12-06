@@ -1,0 +1,163 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-18-cloudy-fuji",
+ "keyword": "CLOUDS",
+ "guide": "kawaguchiko-cloudy-fuji-forecast",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "live",
+  "free",
+  "second morning"
+ ],
+ "pronounce": [
+  "Fujisan",
+  "Fujikyu",
+  "Kawaguchiko"
+ ],
+ "promise": "Three mistakes when the Mount Fuji forecast is cloudy: trusting the forecast alone (check the live Fuji cameras on Yamanashi's Fujisan Watcher page); wasting your JR ticket (JR East lets you change an unused ticket once for free); only doing a day trip (the Fujikyu 2-day bus pass is ¥2,000, only ¥500 more than one day, so a night gives a second morning).",
+ "hook_type": "MISTAKE / WARNING",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #18",
+  "lines": [
+   "Cloudy Fuji",
+   "forecast?",
+   "3 mistakes"
+  ]
+ },
+ "cover": {
+  "title": "Cloudy Fuji|forecast?|3 mistakes",
+  "category": "JAPAN TRAVEL MISTAKES #18",
+  "color": "coral",
+  "clip": "g2_px37438006.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g2_px37438006.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Cloudy forecast for Mount Fuji? Three mistakes to avoid.",
+     "Cloudy forecast for Mount Fuji? 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g2_px37438006_v1.jpg"
+    ],
+    [
+     "g2_px37307625.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't trust the forecast alone.",
+     "One: don't trust the forecast alone."
+    ],
+    [
+     "Check the live Fuji cameras on the Fujisan Watcher page.",
+     "Check the live Fuji cameras on the Fujisan Watcher page."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Check live cameras",
+    "small": "Fujisan Watcher"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g2_px40294735.jpg"
+    ],
+    [
+     "g2_px36182017.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't waste your JR ticket.",
+     "Two: don't waste your JR ticket."
+    ],
+    [
+     "JR East lets you change an unused ticket once, free.",
+     "JR East lets you change an unused ticket once, free."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Change your ticket",
+    "small": "once, free"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g2_px37307625_v1.jpg"
+    ],
+    [
+     "g2_px36182017_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't just do a day trip.",
+     "Three: don't just do a day trip."
+    ],
+    [
+     "The 2-day bus pass is only ¥500 more. A second morning, a second chance.",
+     "The 2-day bus pass is only ¥500 more. A second morning, a second chance."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Stay one night",
+    "small": "2-day pass, +¥500"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g2_px40294735_v1.jpg"
+    ],
+    [
+     "g2_px37438006_v2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Cloudy forecast for Mount Fuji? 3 mistakes to avoid.\nJapan Travel Mistakes #18\n\n1️⃣ Don't trust the forecast alone\n📹 Check the live Fuji cameras on Yamanashi's Fujisan Watcher page.\n\n2️⃣ Don't waste your JR ticket\n🎫 JR East lets you change an unused ticket once, free.\n\n3️⃣ Don't just do a day trip\n🗻 The Fujikyu 2-day bus pass is ¥2,000, only ¥500 more. A second morning, a second chance.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us for more Japan tips.\n\n\n#MtFuji #Kawaguchiko #Fuji #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

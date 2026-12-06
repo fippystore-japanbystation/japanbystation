@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "new-chitose-to-sapporo-1230-or-1500",
+ "keyword": "CHITOSE",
+ "guide": "new-chitose-airport-to-sapporo",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "¥1,230",
+  "¥1,500",
+  "¥17,000"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Susukino"
+ ],
+ "promise": "New Chitose Airport to Sapporo: JR Rapid Airport train (¥1,230, 33–43 minutes, station under the domestic terminal); airport bus (¥1,500, about 65 minutes, to Susukino and major hotels, no Suica); taxi (from about ¥17,000, about 60 minutes, only worth it for snow days or onward trips).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Which one?",
+ "hook": {
+  "tag": "WHICH ONE?",
+  "lines": [
+   "New Chitose to Sapporo:",
+   "¥1,230",
+   "or ¥1,500?"
+  ]
+ },
+ "cover": {
+  "title": "New Chitose to Sapporo:|¥1,230|or ¥1,500?",
+  "category": "WHICH ONE?",
+  "color": "coral",
+  "clip": "g7_px35837219.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g7_px35837219.jpg"
+    ],
+    [
+     "g7_px35837219_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "New Chitose Airport to Sapporo: 1,230 or 1,500 yen?",
+     "New Chitose to Sapporo: ¥1,230 or ¥1,500?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g7_px36595976.jpg"
+    ],
+    [
+     "g7_px35837217.jpg"
+    ],
+    [
+     "g7_px36595976_ck12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Train: ¥1,230, 33 to 43 minutes.",
+     "Train: ¥1,230, 33 to 43 minutes."
+    ],
+    [
+     "The JR Rapid Airport leaves from under the domestic terminal.",
+     "The JR Rapid Airport leaves from under the domestic terminal."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Train ¥1,230",
+    "small": "33–43 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g7_px36595972.jpg"
+    ],
+    [
+     "g7_px41087679.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Bus: ¥1,500, about 65 minutes.",
+     "Bus: ¥1,500, about 65 minutes."
+    ],
+    [
+     "Straight to Susukino and big hotels. No Suica.",
+     "Straight to Susukino and big hotels. No Suica."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bus ¥1,500",
+    "small": "to Susukino, no Suica"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g7_px19267311.jpg"
+    ],
+    [
+     "g7_px35837219_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Taxi: from about ¥17,000.",
+     "Taxi: from about ¥17,000."
+    ],
+    [
+     "Only worth it on snow days or for onward trips.",
+     "Only worth it on snow days or for onward trips."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Taxi ~¥17,000",
+    "small": "snow days only"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g7_px41087679_v1.jpg"
+    ],
+    [
+     "g7_px36595976_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us, or wait for the bus in the snow.",
+     "Follow us, or wait for the bus in the snow."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Chitose to Sapporo: ¥1,230 or ¥1,500?\nWhich one?\n\n1️⃣ Train: ¥1,230, 33–43 min\n🚆 JR Rapid Airport, from the station under the domestic terminal.\n\n2️⃣ Bus: ¥1,500, about 65 min\n🚌 Straight to Susukino and big hotels. No Suica.\n\n3️⃣ Taxi: from about ¥17,000\n🚕 Only worth it on snow days or for onward trips.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us, or wait for the bus in the snow.\n\n\n#Sapporo #Hokkaido #NewChitose #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

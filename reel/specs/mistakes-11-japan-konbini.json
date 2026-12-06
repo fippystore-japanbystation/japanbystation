@@ -1,0 +1,162 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-11-japan-konbini",
+ "keyword": "",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "tray",
+  "heat",
+  "ATM"
+ ],
+ "pronounce": [
+  "bento",
+  "konbini"
+ ],
+ "promise": "Three Japan convenience store mistakes: handing cash straight to the cashier (put it in the small tray on the counter); saying no when they offer to heat your bento (say yes, they microwave it for you); skipping the ATM (7-Eleven ATMs accept most foreign cards).",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #11",
+  "lines": [
+   "Japan convenience",
+   "stores: 3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Japan convenience|stores: 3 mistakes|to avoid",
+  "category": "JAPAN TRAVEL MISTAKES #11",
+  "color": "coral",
+  "clip": "l11_uebaacb3a.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l11_uebaacb3a.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan convenience stores: three mistakes to avoid.",
+     "Japan convenience stores: 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l11_u4895a44e.jpg"
+    ],
+    [
+     "l11_u3cbd2ceb.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't hand cash to the cashier.",
+     "One: don't hand cash to the cashier."
+    ],
+    [
+     "Put it in the small tray on the counter.",
+     "Put it in the small tray on the counter."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Cash goes in the tray",
+    "small": "not in their hand"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l11_u20231b1a.jpg"
+    ],
+    [
+     "l11_u062e72ba.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: say yes when they offer to heat your bento.",
+     "Two: say yes when they offer to heat your bento."
+    ],
+    [
+     "They'll microwave it for you, free.",
+     "They'll microwave it for you, free."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Say yes to heating",
+    "small": "free microwave at the till"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l11_ueb430d5b.jpg"
+    ],
+    [
+     "l11_ueb430d5b_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: need cash? Use a 7-Eleven ATM.",
+     "Three: need cash? Use a 7-Eleven ATM."
+    ],
+    [
+     "They accept most foreign cards.",
+     "They accept most foreign cards."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "7-Eleven ATMs",
+    "small": "most foreign cards work"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l11_uebaacb3a_v1.jpg"
+    ],
+    [
+     "l11_ufdae3aa3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan convenience stores: 3 mistakes to avoid.\nJapan Travel Mistakes #11\n\n1️⃣ Don't hand cash to the cashier\n💴 Put it in the small tray on the counter.\n\n2️⃣ Say yes when they offer to heat your bento\n🍱 They microwave it for you, free.\n\n3️⃣ Need cash? Use a 7-Eleven ATM\n🏧 They accept most foreign cards.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us for more Japan tips.\n\n📷 Japanexperterna (CC BY-SA 3.0), Nesnad (CC BY 4.0), Kojach (CC BY 2.0), Martin Lewison (CC BY-SA 2.0), Su Yin Khoo from Auckland, New Zealand (CC BY-SA 2.0), Rebirth10 (CC BY-SA 4.0), NORTLAUKAU 26088 JP (CC0), via Wikimedia Commons\n\n#Konbini #7Eleven #JapanFood #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

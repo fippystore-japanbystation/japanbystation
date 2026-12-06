@@ -1,0 +1,161 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-13-japan-onsen",
+ "keyword": "",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "wash",
+  "towel",
+  "tattoos"
+ ],
+ "pronounce": [
+  "onsen"
+ ],
+ "promise": "Three Japan onsen (hot spring) mistakes: getting in before washing (wash at the shower stools first); putting your small towel in the water (fold it on your head or leave it at the side); assuming tattoos are fine (many onsen still refuse tattoos, so check first or book a private bath).",
+ "hook_type": "MISTAKE / WARNING (life tips series)",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #13",
+  "lines": [
+   "Japan onsen:",
+   "3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Japan onsen:|3 mistakes|to avoid",
+  "category": "JAPAN TRAVEL MISTAKES #13",
+  "color": "coral",
+  "clip": "l13_u0f787094.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "l13_u0f787094.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan onsen: three mistakes to avoid.",
+     "Japan onsen: 3 mistakes to avoid."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "l13_ue717ea10.jpg"
+    ],
+    [
+     "l13_u664c0c98.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: wash before you get in.",
+     "One: wash before you get in."
+    ],
+    [
+     "Use the shower stools first. Rinse everything off.",
+     "Use the shower stools first. Rinse everything off."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Wash first",
+    "small": "shower stools, then the bath"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "l13_u13c89f38.jpg"
+    ],
+    [
+     "l13_uc79121b1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: your small towel never goes in the water.",
+     "Two: your small towel never goes in the water."
+    ],
+    [
+     "Fold it on your head, or leave it at the side.",
+     "Fold it on your head, or leave it at the side."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Towel stays out",
+    "small": "on your head is fine"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "l13_uc79121b1_v1.jpg"
+    ],
+    [
+     "l13_u664c0c98_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: tattoos? Check first.",
+     "Three: tattoos? Check first."
+    ],
+    [
+     "Many onsen still refuse them. A private bath is the easy fix.",
+     "Many onsen still refuse them. A private bath is the easy fix."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Tattoos: check first",
+    "small": "or book a private bath"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "l13_u0f787094_v1.jpg"
+    ],
+    [
+     "l13_ue717ea10_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our free Japan guides.",
+     "Comment DM and we'll send you our free Japan guides."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan onsen: 3 mistakes to avoid.\nJapan Travel Mistakes #13\n\n1️⃣ Wash before you get in\n🚿 Use the shower stools first.\n\n2️⃣ Your small towel never goes in the water\n🧖 Fold it on your head, or leave it at the side.\n\n3️⃣ Tattoos? Check first\n♨️ Many onsen still refuse them. A private bath is the easy fix.\n\n💬 Comment DM and we'll send you our free Japan guides.\n➕ Follow us for more Japan tips.\n\n📷 RickardA (Public domain), Jeremy Hall (CC BY 2.0), C.K. Tse (CC BY-SA 2.0), David Monniaux (CC BY-SA 3.0), via Wikimedia Commons\n\n#Onsen #HotSpring #JapanEtiquette #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "noguide": true
+}

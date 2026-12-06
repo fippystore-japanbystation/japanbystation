@@ -1,0 +1,166 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-19-namba-dotonbori-exit",
+ "keyword": "DOTONBORI",
+ "guide": "namba-station-exit-for-dotonbori",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Exit 14",
+  "Exit 25",
+  "15-B"
+ ],
+ "pronounce": [
+  "Namba",
+  "Dotonbori",
+  "Midosuji"
+ ],
+ "promise": "The right Namba Station exit for Dotonbori: Exit 14 on the Osaka Metro Midosuji Line (about 3 minutes on foot); Exit 25 on the west side, also signed for Dotonbori; with bags or a stroller, Exit 15-B and the lift in the Namba HIPS building.",
+ "hook_type": "MISTAKE / WARNING",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #19",
+  "lines": [
+   "Namba Station:",
+   "the right exit",
+   "for Dotonbori"
+  ]
+ },
+ "cover": {
+  "title": "Namba Station:|the right exit|for Dotonbori",
+  "category": "JAPAN TRAVEL MISTAKES #19",
+  "color": "coral",
+  "clip": "g3_u705cc039.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g3_u705cc039.jpg"
+    ],
+    [
+     "g3_u705cc039_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Namba Station: don't take the wrong exit for Dotonbori.",
+     "Namba Station: don't take the wrong exit for Dotonbori."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g3_u00483a0f.jpg"
+    ],
+    [
+     "g3_u705cc039_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Take Exit 14 on the Midosuji Line.",
+     "Take Exit 14 on the Midosuji Line."
+    ],
+    [
+     "Dotonbori is about 3 minutes on foot.",
+     "Dotonbori is about 3 minutes on foot."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Exit 14",
+    "small": "about 3 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g3_px37832017.jpg"
+    ],
+    [
+     "g3_ufb4f4af5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Exit 25 works too, on the west side.",
+     "Exit 25 works too, on the west side."
+    ],
+    [
+     "It's signed for Dotonbori.",
+     "It's signed for Dotonbori."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Exit 25",
+    "small": "west side"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g3_ufb4f4af5_v1.jpg"
+    ],
+    [
+     "g3_ufb4f4af5_v1_ck31.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Bags or a stroller? Use Exit 15-B.",
+     "Bags or a stroller? Use Exit 15-B."
+    ],
+    [
+     "Then the lift in the Namba HIPS building.",
+     "Then the lift in the Namba HIPS building."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Exit 15-B",
+    "small": "lift at Namba HIPS"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g3_u705cc039_v2.jpg"
+    ],
+    [
+     "g3_u00483a0f_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us. We find the exits so you don't have to.",
+     "Follow us. We find the exits so you don't have to."
+    ]
+   ]
+  }
+ ],
+ "caption": "Namba Station: don't take the wrong exit for Dotonbori.\nJapan Travel Mistakes #19\n\n1️⃣ Take Exit 14 on the Midosuji Line\n🚇 Dotonbori is about 3 minutes on foot.\n\n2️⃣ Exit 25 works too\n➡️ West side of Midosuji, signed for Dotonbori.\n\n3️⃣ Bags or a stroller? Exit 15-B\n🛗 Then the lift in the Namba HIPS building.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us. We find the exits so you don't have to.\n\n📷 Martin Falbisoner (CC BY-SA 4.0), そらみみ (Soramimi) (CC BY-SA 4.0), そらみみ (CC BY-SA 4.0), via Wikimedia Commons\n\n#Osaka #Namba #Dotonbori #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

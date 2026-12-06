@@ -1,0 +1,166 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-20-shinkansen",
+ "keyword": "TOKAIDO",
+ "guide": "tokyo-to-kyoto-osaka-shinkansen",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "160",
+  "seat E",
+  "Hayatoku"
+ ],
+ "pronounce": [
+  "Hayatoku",
+  "smartEX",
+  "Shinkansen"
+ ],
+ "promise": "Three Tokaido Shinkansen mistakes: bringing a bag over 160 cm (length + width + height) without reserving an oversized-baggage seat (or pay ¥1,000 on board); sitting on the wrong side for Mount Fuji (JR Central says seat E, or D in the Green Car); paying full price (Hayatoku 21 on smartEX is about ¥1,500 less to Kyoto: ¥12,430 vs ¥13,970).",
+ "hook_type": "MISTAKE / WARNING",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #20",
+  "lines": [
+   "Shinkansen:",
+   "3 mistakes",
+   "that cost you"
+  ]
+ },
+ "cover": {
+  "title": "Shinkansen:|3 mistakes|that cost you",
+  "category": "JAPAN TRAVEL MISTAKES #20",
+  "color": "coral",
+  "clip": "g4_px30936433.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g4_px30936433.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shinkansen: three mistakes that cost you.",
+     "Shinkansen: 3 mistakes that cost you."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "g4_ub54cf05f.jpg"
+    ],
+    [
+     "g4_u21c83caf.jpg"
+    ],
+    [
+     "g4_ub54cf05f_ck12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a big suitcase, no seat booking.",
+     "One: a big suitcase, no seat booking."
+    ],
+    [
+     "Over 160 centimetres? Book an oversized baggage seat, or pay ¥1,000 on board.",
+     "Over 160 centimetres? Book an oversized baggage seat, or pay ¥1,000 on board."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Bag over 160 cm",
+    "small": "book the baggage seat"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "g4_uddd22301.jpg"
+    ],
+    [
+     "g4_px30936433_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the wrong side for Mount Fuji.",
+     "Two: the wrong side for Mount Fuji."
+    ],
+    [
+     "Book seat E. In the Green Car, seat D.",
+     "Book seat E. In the Green Car, seat D."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Fuji = seat E",
+    "small": "Green Car: seat D"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "g4_u3b37975d.jpg"
+    ],
+    [
+     "g4_u21c83caf_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: paying full price.",
+     "Three: paying full price."
+    ],
+    [
+     "Hayatoku 21 on smartEX is about ¥1,500 less to Kyoto.",
+     "Hayatoku 21 on smartEX is about ¥1,500 less to Kyoto."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Book Hayatoku 21",
+    "small": "about ¥1,500 less"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "g4_uddd22301_v1.jpg"
+    ],
+    [
+     "g4_ub54cf05f_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full guide.",
+     "Comment DM and we'll send you the full guide."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shinkansen: 3 mistakes that cost you.\nJapan Travel Mistakes #20\n\n1️⃣ A big suitcase, no seat booking\n🧳 Over 160 cm (length + width + height)? Book an oversized-baggage seat, or pay ¥1,000 on board.\n\n2️⃣ The wrong side for Mount Fuji\n🗻 JR Central says seat E. In the Green Car, seat D.\n\n3️⃣ Paying full price\n💴 Hayatoku 21 on smartEX: ¥12,430 to Kyoto vs ¥13,970.\n\n💬 Comment DM and we'll send you the full guide.\n➕ Follow us for more Japan tips.\n\n📷 Indiana jo (CC BY-SA 4.0), Syced (CC0), jessedyck (CC0), MaedaAkihiko (CC BY-SA 4.0), via Wikimedia Commons\n\n#Shinkansen #Tokyo #Kyoto #Osaka #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}
