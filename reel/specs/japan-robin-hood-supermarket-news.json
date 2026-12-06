@@ -1,0 +1,253 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japan-robin-hood-supermarket-news",
+ "format": "news",
+ "noguide": true,
+ "keyword": "",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "Robin Hood",
+  "No Regrets",
+  "¥84",
+  "¥600",
+  "Tokyo"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Kita-Shinjuku",
+  "Okubo",
+  "Aichi",
+  "dashi",
+  "bento"
+ ],
+ "sources": [
+  "https://soranews24.com/2026/12/05/don-quijotes-new-supermarket-robin-hood-is-poised-to-fight-inflation-and-fill-our-stomachs/ (SoraNews24, 5 Dec 2026, read 7 Dec 2026)",
+  "https://www.watch.impress.co.jp/docs/news/2157403.html (Impress Watch, 18 Nov 2026, read 7 Dec 2026: opened 1 Dec 9:00, first Tokyo-area store, 5 stores, started in Chubu in April)"
+ ],
+ "promise": "The company behind Don Quijote opened a supermarket called Robin Hood (SoraNews24: operator UNY, PPIH subsidiary) whose 'No Regrets Declaration' lets majica app members return nearly any food or non-food purchase they aren't satisfied with (SoraNews24); No.1 seller dashi onigiri ¥84, all bentos under ¥600 (SoraNews24); chain started in Ama, Aichi in April 2026, first Tokyo store in Kita-Shinjuku near JR Okubo Station, opened 1 Dec (SoraNews24, Impress).",
+ "hook_candidates": [
+  {
+   "hook": "Japan's 'Robin Hood' supermarket takes food back",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Don Quijote opened a 'Robin Hood' in Tokyo",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Only in Japan: return food you didn't like",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Tokyo's new supermarket: ¥84 rice balls",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Japan's cheapest new supermarket?",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "NEWS / SURPRISING FACT (Japan's 'Robin Hood' supermarket takes food back)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "JAPAN, THIS WEEK",
+  "lines": [
+   "Japan's",
+   "\"Robin Hood\" supermarket",
+   "takes food back"
+  ]
+ },
+ "cover": {
+  "title": "Japan's|\"Robin Hood\" supermarket|takes food back",
+  "category": "ONLY IN JAPAN",
+  "color": "coral",
+  "clip": "rh_02.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "rh_02.jpg"
+    ],
+    [
+     "rh_11.jpg"
+    ],
+    [
+     "rh_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan has a new supermarket called Robin Hood, and it takes back food you didn't like.",
+     "Japan has a new supermarket called Robin Hood, and it takes back food you didn't like."
+    ],
+    [
+     "From the company behind Don Quijote.",
+     "From the company behind Don Quijote."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "rh_09.jpg"
+    ],
+    [
+     "rh_08b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the No Regrets promise.",
+     "One: the No Regrets promise."
+    ],
+    [
+     "App members can return almost anything they're not happy with, even food.",
+     "App members can return almost anything they're not happy with, even food."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "\"NO REGRETS\"",
+    "small": "app members can return food"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "rh_06.jpg"
+    ],
+    [
+     "rh_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the best seller is a dashi rice ball, for eighty-four yen.",
+     "Two: the best seller is a dashi rice ball, for ¥84."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "¥84 rice ball",
+    "small": "the No. 1 best seller"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "rh_08.jpg"
+    ],
+    [
+     "rh_09b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: every bento costs under six hundred yen.",
+     "Three: every bento costs under ¥600."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Bento under ¥600",
+    "small": "every single one"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "rh_01.jpg"
+    ],
+    [
+     "rh_02b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: it started in Aichi in April.",
+     "Four: it started in Aichi in April."
+    ],
+    [
+     "Now the first Tokyo store is open in Kita-Shinjuku, near Okubo Station.",
+     "Now the first Tokyo store is open in Kita-Shinjuku, near Okubo Station."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "4",
+    "title": "Now in Tokyo",
+    "small": "Kita-Shinjuku, near Okubo"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "rh_04.jpg"
+    ],
+    [
+     "rh_06b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Would you shop here on your Japan trip? Tell us in the comments.",
+     "Would you shop here on your Japan trip? Tell us in the comments."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's \"Robin Hood\" supermarket takes food back 🏹🍙\nIt's new, and it's from the company behind Don Quijote.\n\n1️⃣ \"No Regrets\"\n🙅 App members can return almost anything they're not happy with, even food.\n\n2️⃣ The best seller\n🍙 A dashi rice ball for ¥84.\n\n3️⃣ Bento\n🍱 Every bento is under ¥600.\n\n4️⃣ Where\n📍 Started in Aichi in April. The first Tokyo store is in Kita-Shinjuku, near Okubo Station.\n\nWould you shop here on your Japan trip? 👇\n\nFollow @japanbystation for more Japan every day 🇯🇵\n\n📷 Wikimedia Commons: ブルーノ・プラス, Dick Thomas Johnson, Ocdp, 些細な日常,\nKKPCW, Kyu3a, Kakidai, Ray Tsang (CC0 / BY / BY-SA)\nSource: SoraNews24, Impress Watch\n\n#Japan #JapanNews #OnlyInJapan #Tokyo #Shinjuku #DonQuijote #Donki #JapaneseFood #Onigiri #Bento #JapanTravel #TokyoFood"
+}

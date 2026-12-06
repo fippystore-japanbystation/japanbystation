@@ -409,6 +409,8 @@ Next experiments
 | fb-news-2026-12-04 (FB text) | Tokyo DisneySea to open an all-capsule-toy shop (Lost River Delta, fall 2027) | SoraNews24 (Tokyo Disney Resort) | 4 Dec ~04:30 MYT (order 13.6, posts next) | | | | | |
 | kfc-japan-quitting-christmas-news | KFC Japan ads 'We're quitting Christmas' = wordplay for 'starting early'; Flying Christmas packs to 18 Dec | SoraNews24 + Watch Impress | 6 Dec ~13:15 MYT (moved to 3rd in queue) | expected ≈ 6 Dec 18:05 MYT | | | | |
 | fb-news-2026-12-06 (FB text) | Starbucks Japan Strawberry Rouge Frappuccino (red glaze, macarons) | SoraNews24 | 6 Dec ~13:15 MYT (order 12.9, posts next) | | | | | |
+| japan-robin-hood-supermarket-news | Don Quijote's parent opens 'Robin Hood' supermarket in Tokyo (Kita-Shinjuku): app members can return food, ¥84 dashi onigiri, bentos under ¥600 | SoraNews24 + Impress Watch | 7 Dec ~04:20 MYT (3rd → 1st unposted after archive) | expected ≈ 7 Dec 07:35 MYT | | | | |
+| fb-news-2026-12-07 (FB text) | Reversible kabuki-phoenix haori from 1925–39 programme covers (¥20,460, from 18 Dec) | SoraNews24 | 7 Dec ~04:20 MYT (order 12.8, posts next) | | | | | |
 
 ## SNAPSHOT 6 Dec 09:45 MYT (IG API, last 45 posts; followers 106, was ~50 on 1 Dec)
 - Best: Otaru 5 things (2,513 reach / 116 saves / 51 shares), Sapporo in December (2,535 / 68 / 41), Namba 5 things (2,104 / 113 / 28), Osaka Station mistakes (1,837 / 51 / 17), Shin-Osaka→Kyoto ¥580 or ¥1,450 (1,662, watch 13.8 s), Fukuoka food rules (1,637), Dr Yellow news (1,503), Umeda 4 meals (1,485), Hakone ropeway (1,308, watch 17.1 s).

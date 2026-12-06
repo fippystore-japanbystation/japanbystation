@@ -159,3 +159,8 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - FB fun news: fb-news-2026-12-04 (Tokyo DisneySea all-capsule-toy shop, fall 2027, SoraNews24), order 13.6 = next after fb-news-2026-12-03.
 - Only 1 regular Reel this run (rule says 2): no SEASON angle with licensed photos found quickly (same blockers as 3 Dec), and the run's time went to Commons 429s. SEASON share of the queue is low — the next run should prefer a SEASON/winter LIST.
 - Queue order note: shinjuku food → news → Umeda food (two food Reels with the news between them; different cities).
+
+## 7 Dec ~04:00 MYT run
+- Buffer: newest live IG post = tokyo-winter-4-unique-things → archived osaka/tokyo winter (main 54d3cca); 26 unposted (≥14) → only the day's JAPAN FUN NEWS.
+- Queued: japan-robin-hood-supermarket-news (cover "Japan's \"Robin Hood\" supermarket takes food back", stack = No Regrets returns for app members · ¥84 dashi rice ball No.1 · every bento under ¥600 · started in Aichi, first Tokyo store Kita-Shinjuku near Okubo; question "Would you shop here on your Japan trip?"; SoraNews24 + Impress Watch). Placed first in items (timely; KFC news is 3 items later).
+- FB fun news: fb-news-2026-12-07 (reversible kabuki-phoenix haori, SoraNews24), order 12.8 = posts next.
