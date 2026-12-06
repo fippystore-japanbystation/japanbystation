@@ -1,6 +1,17 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 7 Dec 2026 (google.com en/US, first SEO run of the day)
+- shin osaka to: kyoto / tokyo / hiroshima / tokyo shinkansen / shinagawa / kyoto station / namba station / shinagawa shinkansen · high · kyoto ✓ (shin-osaka-to-kyoto-station), tokyo ✓ (tokyo-to-kyoto-osaka-shinkansen), namba = NEW TOPICS line (WORK ORDER), hiroshima = NEW TOPICS line (NEW REGIONS)
+- osaka to kyoto: train / bullet train / train time / shinkansen / distance / bullet train time / train cost / time · high · osaka-to-kyoto-which-train ✓ (GSC 24 h "osaka to kyoto" 6 / 16.5, "osaka to kyoto train" 5 / 22.8)
+- kyoto station: map / to osaka station / hotels / to arashiyama / luggage storage / shinkansen / to nara station / to tokyo station · med · all covered (which-exit, coin lockers, arashiyama, nara-station-jr-or-kintetsu)
+- namba station: osaka / to kyoto / to shin osaka / to nara / to kix / to dotonbori / map / to kansai airport · high · covered except to-shin-osaka (same new TOPICS line)
+- sapporo station: hotels / to otaru / map / to new chitose / luggage storage / to hakodate / lockers / stamp · med · all ✓ (stamp: no page, low value)
+- tokyo station: hotel / map / to haneda / to narita / to kyoto / shinkansen / character street / luggage storage · high · all ✓ (character street new 6 Dec)
+- GSC 24 h: "shin osaka to osaka station" 3 / 4.3, "shin osaka station to osaka station" 3 / 12.0, "nara deer biscuits" 2 / 9.0, "daimaru sapporo food court" 1 / 4.0
+- Bing (3 M, data to 4 Dec): 21 imp, 0 clicks, all Shin-Osaka vs Osaka questions
+- BRAND: "japanbystation" #1 home, #2 /guides, #3 IG, #4 /about, #5 FB; "japan by station" #3 home; site name still the domain, favicon still generic
+
 ## Autocomplete refresh 6 Dec 2026 (google.com en/US, first SEO run of the day)
 - osaka to kyoto: train / bullet train / train time / distance / shinkansen / bullet train time / train cost / time / train price / shinkansen price · high · osaka-to-kyoto-which-train ✓ (FAQ now says "bullet train (Shinkansen)"; GSC "osaka to kyoto" 3 imp pos 8.0, "osaka to kyoto train" 2 / 10.0)
 - osaka castle: tickets / park / photos / japan / hours / museum / history / tours / inside / price · high · osaka-castle-inside-or-just-the-park ✓ (new 6 Dec: ¥1,200, 9:00–18:00, free park)
