@@ -369,6 +369,11 @@ def _first_sents(t,n=2,maxc=230):
     for x in ss[:n]:
         if len(out)+len(x)>maxc and out: break
         out=(out+' '+x).strip()
+    # never end the quick answer on a question with its answer cut off (SEO audit 6 Dec)
+    if out.endswith('?') and len(ss)>n and ss[n-1] in out:
+        nxt=ss[n]
+        if len(out)+len(nxt)<=maxc+140: out=(out+' '+nxt).strip()
+        else: out=out[:out.rfind(ss[n-1])].strip() or out
     return out
 for _s,_m in GMETA.items():
     _h,_c,_b=pages[_s]
@@ -500,6 +505,11 @@ _CITYCRED="City photos: Nagoya Castle by Tomio344456 (CC BY-SA 4.0), Sapporo TV 
 _b=pages["index.html"][2]
 for _c,_f in _CITYLOCAL.items():
     _b=re.sub(r'(<a class="city2 live" href="[^"]*"><img src=")[^"]*(" alt="Travel guides for '+_c+r', Japan")', r'\g<1>/img/cities/'+_f+r'.jpg\g<2>', _b)
+    try:   # explicit width/height for the local city photos (SEO audit 6 Dec: CLS + image SEO)
+        from PIL import Image as _PI
+        _cw,_ch=_PI.open(os.path.join(HERE,"site","img","cities",_f+".jpg")).size
+        _b=re.sub(r'(<img src="/img/cities/'+_f+r'\.jpg" alt="[^"]*")(?![^>]*width=)', r'\g<1> width="'+str(_cw)+'" height="'+str(_ch)+'"', _b)
+    except Exception: pass
 _cm=re.search(r'<section class="wrap sec" aria-labelledby="h-cities">.*?</section>',_b,re.S)
 _sm=re.search(r'<section class="wrap sec" aria-labelledby="h-sit">.*?</section>',_b,re.S)
 if _cm:

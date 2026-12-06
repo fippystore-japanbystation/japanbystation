@@ -1,6 +1,12 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 6 Dec 2026 (google.com en/US, first SEO run of the day)
+- osaka to kyoto: train / bullet train / train time / distance / shinkansen / bullet train time / train cost / time / train price / shinkansen price · high · osaka-to-kyoto-which-train ✓ (FAQ now says "bullet train (Shinkansen)"; GSC "osaka to kyoto" 3 imp pos 8.0, "osaka to kyoto train" 2 / 10.0)
+- osaka castle: tickets / park / photos / japan / hours / museum / history / tours / inside / price · high · osaka-castle-inside-or-just-the-park ✓ (new 6 Dec: ¥1,200, 9:00–18:00, free park)
+- GSC 24 h new: "shin osaka to osaka station" 3 / pos 5.0 (shin-osaka-to-osaka-station-transfer ranks #3 gl=us, title "Shin-Osaka to Osaka Station: 4 Min, ¥180"); "nabana no sato winter illumination 2026" / "2026 theme" pos 58–60 (nabana page too low → page work, no new topic); "breakfast places in nagoya near station" 2 / pos 43 (no page → TOPICS line exists? see TOPICS)
+- Bing (3 M to 2 Dec): 20 imp, 0 clicks; all Shin-Osaka vs Osaka questions ("is osaka and shin-osaka the same thing" 3 / 6.0) → shin-osaka-vs-osaka-station ✓
+
 ## Autocomplete refresh 4 Dec 2026 (google.com en/US, first SEO run of the day)
 - osaka station: hotel / hotel autograph collection / to kyoto station / city / map / to nara / to dotonbori / luggage storage / to kansai airport · high · osaka-station-vs-umeda ✓, osaka-to-kyoto-which-train ✓, osaka-station-coin-lockers ✓, nara-park-from-umeda-or-namba ✓
 - umeda station: osaka / to kyoto station / map / to namba station / to umeda sky building / luggage storage / stamp / to osaka castle / lockers / to kansai airport · med · covered by the Umeda cluster; Sky Building = no page (Christmas market page mentions it)
