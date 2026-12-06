@@ -1,0 +1,193 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "mistakes-21-usj-wasted-day",
+ "keyword": "USJ",
+ "guide": "usj-tickets-what-to-book",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "entry time",
+  "can't come back",
+  "early",
+  "Twilight"
+ ],
+ "pronounce": [],
+ "promise": "Four things to know before Universal Studios Japan: the Mario area needs an entry time, free in the official app but only once you're inside, so get it first; once you leave the park you can't come back in; buy your ticket early, because from September 2026 the price for your date can go up as it sells (from ¥8,400); only want the evening? The Twilight Pass lets you in from 3 pm for less.",
+ "hook_type": "MISTAKE / WARNING",
+ "opening_type": "a surprising number",
+ "series": "Japan Travel Mistakes",
+ "hook": {
+  "tag": "JAPAN TRAVEL MISTAKES #21",
+  "lines": [
+   "Going to USJ?",
+   "4 things so you",
+   "don't waste the day"
+  ]
+ },
+ "cover": {
+  "title": "Going to USJ?|4 things so you|don't waste the day",
+  "category": "JAPAN TRAVEL MISTAKES #21",
+  "color": "coral",
+  "clip": "p2_u2afb0e49.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "p2_u2afb0e49.jpg"
+    ],
+    [
+     "p2_u2afb0e49_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Universal Studios Japan? Four things to know, so you don't waste the day.",
+     "Going to Universal Studios Japan? 4 things to know, so you don't waste the day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "p2_udf522014.jpg"
+    ],
+    [
+     "p2_uc78d7f27.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Mario area needs an entry time.",
+     "One: the Mario area needs an entry time."
+    ],
+    [
+     "It's free in the official app, but only after you're inside. Get it first, before they're gone.",
+     "It's free in the official app, but only after you're inside. Get it first, before they're gone."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Mario area: get an entry time",
+    "small": "free in the app, once inside"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "p2_uf0993da7.jpg"
+    ],
+    [
+     "p2_u2afb0e49_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: once you leave the park, you can't come back in.",
+     "Two: once you leave the park, you can't come back in."
+    ],
+    [
+     "So eat inside. Don't go back to the hotel for lunch.",
+     "So eat inside. Don't go back to the hotel for lunch."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "No coming back in",
+    "small": "eat inside the park"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "p2_u0822b186.jpg"
+    ],
+    [
+     "p2_u97a32558.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: buy your ticket early.",
+     "Three: buy your ticket early."
+    ],
+    [
+     "The price for your date can go up as it sells. It starts at eight thousand four hundred yen.",
+     "The price for your date can go up as it sells. It starts at ¥8,400."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Buy early",
+    "small": "from ¥8,400, can go up"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "p2_uc78d7f27_v1.jpg"
+    ],
+    [
+     "p2_udf522014_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: only want the evening?",
+     "Four: only want the evening?"
+    ],
+    [
+     "The Twilight Pass lets you in from 3 p.m., for less.",
+     "The Twilight Pass lets you in from 3 pm, for less."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "Evening only: Twilight Pass",
+    "small": "in from 3 pm, cheaper"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "p2_u2afb0e49_v2.jpg"
+    ],
+    [
+     "p2_u0822b186_v1.jpg"
+    ],
+    [
+     "p2_u2afb0e49_v2_ccta2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our full guide to Universal Studios Japan.",
+     "Comment DM and we'll send you our full guide to Universal Studios Japan."
+    ],
+    [
+     "Follow, so your USJ day isn't wasted.",
+     "Follow, so your USJ day isn't wasted."
+    ]
+   ]
+  }
+ ],
+ "caption": "Going to Universal Studios Japan? 4 things to know, so you don't waste the day.\nJapan Travel Mistakes #21\n\n1️⃣ The Mario area needs an entry time\n🎟️ It's free in the official USJ app, but only after you're inside the park. Get it first, before they're gone.\n\n2️⃣ Once you leave, you can't come back in\n🚪 Eat inside. Don't go back to the hotel for lunch.\n\n3️⃣ Buy your ticket early\n📈 From September 2026 the price for your date can go up as it sells (adult 1-Day from ¥8,400).\n\n4️⃣ Only want the evening?\n🌙 The Twilight Pass lets you in from 3 pm, for less.\n\n💬 Comment DM and we'll send you our full guide to Universal Studios Japan.\n➕ Follow, so your USJ day isn't wasted.\n\n📷 Tokumeigakarinoaoshima (CC0), archive 2025 ark (CC0), Tokumeigakarinoaoshima (CC BY-SA 4.0), Terence Ong (CC BY 2.5), そらみみ (CC BY-SA 4.0), Rsa (CC BY-SA 3.0), via Wikimedia Commons\n\n#UniversalStudiosJapan #USJ #SuperNintendoWorld #Osaka #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

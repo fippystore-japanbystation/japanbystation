@@ -488,3 +488,5 @@ EVERY SEO RUN:
 - Hub pages: 4 cards per row on desktop, 150px photos, 2-line blurbs. A whole city should fit in a few screens.
 - No floating pop-ups (hfab, bubble, tip toast). Every guide ends with "Keep reading" (6 related guides with photos).
 - Next: full redesign mockup after the Sunday reset; shorter paragraphs and more subheads on dense pages.
+
+**PRONOUNCE LIST = JAPANESE WORDS ONLY (6 Dec, Ling: "Universal" said wrong)**: a spec's "pronounce" list turns every word into Japanese-style romaji sounds. Never put English or brand words in it (Universal, Super Nintendo World, smartEX, Skyliner, eSIM…): they come out wrong. Don't say "USJ" in the voice (it reads as "udge"): say "Universal Studios Japan" and show "USJ" on screen only.

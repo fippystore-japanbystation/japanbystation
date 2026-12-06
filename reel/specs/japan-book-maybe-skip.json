@@ -1,0 +1,173 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "japan-book-maybe-skip",
+ "keyword": "BOOK",
+ "guide": "japan-what-to-book-before-you-go",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "skip",
+  "maybe",
+  "must"
+ ],
+ "pronounce": [
+  "Nozomi",
+  "Shinkansen",
+  "Kyoto",
+  "Osaka"
+ ],
+ "promise": "Before a Japan trip: skip the JR Pass if you only do Tokyo, Kyoto and Osaka (the 7-day pass is ¥50,000; single tickets come to about ¥28,800); maybe book Shinkansen seats, only on peak dates such as 25 December to 5 January, when every Nozomi seat is reserved; must: an eSIM, installed at home on Wi-Fi so maps work the moment you land.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Before you go",
+ "hook": {
+  "tag": "BEFORE YOU GO",
+  "lines": [
+   "Japan trip?",
+   "Book this. Consider this.",
+   "Skip this."
+  ]
+ },
+ "cover": {
+  "title": "Japan trip?|Book this. Consider this.|Skip this.",
+  "category": "BEFORE YOU GO",
+  "color": "coral",
+  "clip": "p1_px30936433.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "p1_px30936433.jpg"
+    ],
+    [
+     "p1_px30936433_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Japan? What you can skip, what to consider, and what you should book before you fly.",
+     "Going to Japan? What you can skip, what to consider, and what you should book before you fly."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "p1_u3b37975d.jpg"
+    ],
+    [
+     "p1_u21c83caf.jpg"
+    ],
+    [
+     "p1_u3b37975d_ck12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "You can skip this: the JR Pass, if you only do Tokyo, Kyoto and Osaka.",
+     "You can skip this: the JR Pass, if you only do Tokyo, Kyoto and Osaka."
+    ],
+    [
+     "It costs fifty thousand yen. Normal tickets for that trip are about twenty-eight thousand.",
+     "It costs ¥50,000. Normal tickets for that trip are about ¥28,800."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "✕",
+    "title": "You can skip: JR Pass",
+    "small": "¥50,000 vs ~¥28,800 in tickets"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "p1_u21c83caf_v1.jpg"
+    ],
+    [
+     "p1_px30936433_v1.jpg"
+    ],
+    [
+     "p1_u21c83caf_v1_ck22.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Maybe consider this: booking Shinkansen seats.",
+     "Maybe consider this: booking Shinkansen seats."
+    ],
+    [
+     "From Christmas to New Year, every Nozomi seat must be booked. Other days, buy at the station.",
+     "From Christmas to New Year, every Nozomi seat must be booked. Other days, buy at the station."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "?",
+    "title": "Maybe consider: Shinkansen seats",
+    "small": "book for Christmas–New Year"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "p1_u2b7af4f2.jpg"
+    ],
+    [
+     "p1_px35837217.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "You should book this: an e-SIM.",
+     "You should book this: an eSIM."
+    ],
+    [
+     "Install it at home on Wi-Fi, so your maps work the moment you land.",
+     "Install it at home on Wi-Fi, so your maps work the moment you land."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "✓",
+    "title": "You should book: eSIM",
+    "small": "install it at home"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "p1_uddd22301.jpg"
+    ],
+    [
+     "p1_u2b7af4f2_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the full list.",
+     "Comment DM and we'll send you the full list."
+    ],
+    [
+     "Follow us for more Japan tips.",
+     "Follow us for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Going to Japan? What you can skip, what to consider, and what you should book before you fly.\nBefore you go\n\n❌ You can skip: the JR Pass (Tokyo–Kyoto–Osaka trips)\n🎫 The 7-day pass is ¥50,000; single tickets come to about ¥28,800.\n\n🤔 Maybe consider: booking Shinkansen seats\n🚄 25 Dec – 5 Jan every Nozomi seat must be booked. Other days, buy at the station.\n\n✅ You should book: an eSIM\n📶 Install it at home on Wi-Fi, so your maps work the moment you land.\n\n💬 Comment DM and we'll send you the full list.\n➕ Follow us for more Japan tips.\n\n📷 MaedaAkihiko (CC BY-SA 4.0), Syced (CC0), Fotointheworld (CC BY 4.0), jessedyck (CC0), via Wikimedia Commons\n\n#JRPass #Shinkansen #eSIM #JapanTrip #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}
