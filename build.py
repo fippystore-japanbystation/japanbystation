@@ -19,7 +19,7 @@ def nav(active):
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
     links="".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
-    return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="margin:0 0 0 auto">Food near me</a><span class="links">'+links+'</span></nav>'
+    return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
 <div class="hbub" id="hbub" hidden role="status"><button type="button" class="hbub-x" aria-label="Close">×</button><b>Hungry near a station?</b><span>Tap for 3 food picks near you, open right now.</span><span class="hbub-ar" aria-hidden="true">👇</span></div>
 <style>
@@ -165,7 +165,7 @@ pages["kansai-airport-to-osaka.html"]=(head("Kansai Airport to Osaka: Which Trai
 import re as _re
 home=open(os.path.join(HERE,"home.html")).read()
 home=_re.sub(r"\{img:([a-z_]+):(\d+)\}", lambda m: purl(m.group(1), int(m.group(2))), home)
-pages["index.html"]=(head("Japan by Station: Checked Japan Travel Guides That Save Time","100+ Japan trip questions answered in the first line: Shin-Osaka to Osaka Station is 4 min (¥180); Kyoto's Shinkansen is on the Hachijo side. Fares dated."),"home",home)
+pages["index.html"]=(head("Japan by Station: Where to Stay, Which Train, What to Book","Planning Japan? Quick, checked answers: where to stay in Tokyo, Osaka and Kyoto, which airport train, which station exit, and what to book before you go."),"home",home)
 def simple(title,h1,inner):
     return f'''
 <main class="wrap doc">
