@@ -1,0 +1,10 @@
+# Decisions (newest first). Format: date · decision · why · (approved / rejected)
+
+- 2026-12-07 · Nightly review at ~03:00 MYT writes 3–5 proposals; Ling replies with the numbers he approves · keep Ling in control while improving every day · approved
+- 2026-12-07 · Evals order: Reels first, then website pages, then DM replies · Ling's priority · approved
+- 2026-12-07 · Home Google title "Japan by Station: Independent Guide to What to Do, Eat & Stay" · Ling wants "independent guide" + what to do / eat / stay · approved
+- 2026-12-06 · No separate "Italy by Station" brand · Ling · approved (where Italy content lives: open)
+- 2026-12-06 · Header "Food near me" + floating Hungry button replaced by "What to book" · nobody uses near-me; booking helps monetise · approved
+- 2026-12-06 · Editorial design refresh (serif + sans, one accent colour, no stickers/emoji icons), not a full redesign · research report · approved
+- 2026-12-06 · No Meta Verified blue tick for now · ~RM61/month, no reach benefit at 135 followers · Ling asked, advised to wait
+- 2026-12-06 · DMs are answered by Ling himself; agents only draft · real conversations convert better · approved
