@@ -1986,6 +1986,35 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-midosuji-1.jpg"
   },
   {
+   "id": "fb-marunouchi-1",
+   "order": 161,
+   "guide": "tokyo-winter-illuminations-2026",
+   "text": "Five of Tokyo's six big winter light-ups are free.\nThe trick is knowing which ones end on 25 Dec. ✨\n\n🌟 Marunouchi Illumination\nChampagne-gold trees along Naka-dori,\n1 minute from Tokyo Station.\nLit 16:00–24:00 in December,\nand it stays up until 14 February.\n\n💙 Ao no Dokutsu, Shibuya\nAbout 500,000 blue lights\nfrom Koen-dori to Yoyogi Park.\nOnly 17 nights: 11–27 December.\n\n🎢 The paid one: Yomiuriland\nAbout 6.5 million bulbs in a hilltop park.\nA train, then a gondola ride up.\n\nGold or blue: which one is your Tokyo? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/tokyo-winter-illuminations-2026\n\n#Tokyo #TokyoTravel #JapanTravel\n\n📷 More photos: Dick Thomas Johnson (CC BY 2.0), 掬茶 (CC BY-SA 3.0), Dick Thomas Johnson (CC BY 2.0), ITA-ATU (CC BY-SA 4.0), lumoplank (CC0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Marunouchi_Illumination_2022_%2852646959150%29.jpg/1280px-Marunouchi_Illumination_2022_%2852646959150%29.jpg",
+     "caption": "Marunouchi Illumination (2022)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tokyo_Midtown_Garden_Christmas_Illumination_20131225-1.jpg/1280px-Tokyo_Midtown_Garden_Christmas_Illumination_20131225-1.jpg",
+     "caption": "Tokyo Midtown's garden lights in an earlier year (2013; the 2026 design is new)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Blue_Cave_SHIBUYA_%2852652887408%29.jpg/1280px-Blue_Cave_SHIBUYA_%2852652887408%29.jpg",
+     "caption": "A queue sign for the Blue Cave on Koen-dori in an earlier year."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Tokyo_Dome_City_Winter_Illumination_160213-1.JPG/1280px-Tokyo_Dome_City_Winter_Illumination_160213-1.JPG",
+     "caption": "Tokyo Dome City winter illumination (2016)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+     "caption": "Yomiuriland during Jewellumination."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-marunouchi-1.jpg"
+  },
+  {
    "id": "fb-slurp-2",
    "order": 161,
    "guide": "food-near-shinjuku-station",
@@ -2346,6 +2375,27 @@
     }
    ],
    "photo_url": "https://images.pexels.com/photos/29188996/pexels-photo-29188996.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-hatsumode-1",
+   "order": 175,
+   "guide": "new-year-in-tokyo-2026-2027",
+   "text": "Tokyo's New Year is quiet, not wild.\nBut the trains run all night. 🎍\n\n🚃 31 December\nThe Yamanote Line runs all night,\nabout every 10–30 minutes.\nMeiji Jingu stays open until morning.\n\n🍜 Before midnight\nEat toshikoshi soba, \"year-crossing\" noodles.\nLong noodles for a long life.\nFinish them before the new year starts!\n\n💴 Keep some cash\nBanks close from 31 Dec to 3 Jan.\nConvenience-store ATMs still work.\n\n⛩️ Want a calmer shrine visit?\nGo from 4 January.\nIt still counts as your first visit.\n\nShrine at midnight, or sunrise at 6:50? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n📷 Photos: Wikimedia Commons contributors, credits at japanbystation.com/new-year-in-tokyo-2026-2027\n\n#Tokyo #NewYearInJapan #JapanTravel\n\n📷 More photos: Yoshikazu Takada (CC BY 2.0), Dick Thomas Johnson (CC BY 2.0), Nesnad (CC0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Hatsumoude%2C_New_Year%27s_visits_to_a_shrine.jpg/1280px-Hatsumoude%2C_New_Year%27s_visits_to_a_shrine.jpg",
+     "caption": "Meiji Jingu at about 2:00 on 1 January."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hatsumode_at_Sensoji_%2851875536543%29.jpg/1280px-Hatsumode_at_Sensoji_%2851875536543%29.jpg",
+     "caption": "Queues managed in waves at Senso-ji on 1 January 2022."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Fukubukuro_-_PD_-_2026_Jan_3_various_1.jpg/1280px-Fukubukuro_-_PD_-_2026_Jan_3_various_1.jpg",
+     "caption": "Lucky-bag shoppers, 3 January 2026."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-hatsumode-1.jpg"
   },
   {
    "id": "fb-osu-1",
