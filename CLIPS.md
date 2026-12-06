@@ -906,3 +906,17 @@ FB news photo: sb_02 Starbucks Coffee Kyoto Ninenzaka Yasaka Chaya · Choi2451 �
 - Super_Nintendo_World_Entrance_5th_Anniversary_decoration_at_Universal_Studios_Japan.jpg · archive 2025 ark · CC0
 - Universal_City_Station_Sign.jpg · そらみみ · CC BY-SA 4.0 (usj + esim)
 - KIX_Level_1_Arrival_Lobby_Atrium_2025.JPG · Fotointheworld · CC BY 4.0 (esim hero) — credit shown via hero? add caption credit if hero credits are rendered
+- 6 Dec 2026 run2 (guides):
+- Dotonbori_river_cruise.JPG · Tokumeigakarinoaoshima · CC0 · https://commons.wikimedia.org/wiki/File:Dotonbori_river_cruise.JPG (osaka-amazing-pass-worth-it hero)
+- Umeda_Sky_Building,_Osaka,_November_2016_-01.jpg · Martin Falbisoner · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-01.jpg (amazing pass)
+- Tsutenkaku_2023-11.jpg · Mr.ちゅらさん · CC0 · https://commons.wikimedia.org/wiki/File:Tsutenkaku_2023-11.jpg (amazing pass)
+- Osaka_Business_Park_and_Osaka-jo_Hall_view_from_Osaka_Castle_Keep_Tower.jpg · MN5 · CC0 (reused, amazing pass)
+- Nagoya_Station_JR_Central_Towers_and_JR_Gate_Tower.jpg · FZHS · CC0 · https://commons.wikimedia.org/wiki/File:Nagoya_Station_JR_Central_Towers_and_JR_Gate_Tower.jpg (nagoya breakfast hero)
+- Nagoya_"morning_set"_小倉トースト.jpg · Hajime NAKANO · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nagoya_%22morning_set%22_%E5%B0%8F%E5%80%89%E3%83%88%E3%83%BC%E3%82%B9%E3%83%88.jpg (nagoya breakfast)
+- Ogura_Toast_(Toast_with_Sweet_Red_Bean_Paste)_(6639292463).jpg · Naotake Murayama · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Ogura_Toast_(Toast_with_Sweet_Red_Bean_Paste)_(6639292463).jpg (nagoya breakfast)
+- JR_Gate_Tower_and_JR_Central_Towers_at_night.jpg · Christophe95 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_Gate_Tower_and_JR_Central_Towers_at_night.jpg (nagoya breakfast)
+- JRW_Hiroshima-STA_JR-Line_Concourse.jpg · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:JRW_Hiroshima-STA_JR-Line_Concourse.jpg (hiroshima luggage hero)
+- JRW_Hiroshima-STA_Concourse.jpg · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JRW_Hiroshima-STA_Concourse.jpg (hiroshima luggage)
+- Miyajimaguchi_Ferry_Terminal_001.jpg · Naokijp · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Miyajimaguchi_Ferry_Terminal_001.jpg (hiroshima luggage)
+- JR_Ferry,_Miyajima_Maru_001.jpg · Naokijp · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_Ferry,_Miyajima_Maru_001.jpg (hiroshima luggage)
+- Backfill: JR_Series-N700S-J30_Nozomi-4.jpg · MaedaAkihiko · CC BY-SA 4.0; Taking_In_the_View,_Shibuya_Sky_Observation_Deck_(53416648301).jpg · Stephen Kelly · CC BY 2.0; Ghibli_Museum_sign,_Mitaka_2014-04-23.jpg · Thibaut120094 · CC BY 4.0 (japan-what-to-book-before-you-go); Narita_International_Airport_Terminal2_Arrival_Gate.jpg · Chihaya Sta · CC BY 4.0; Narita_Terminal_2_Arrivals_Lobby_B_information_screen_2023-06-30.jpg · LMP 2001 · CC BY-SA 4.0 (japan-esim-before-you-fly)
