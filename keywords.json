@@ -679,6 +679,26 @@
   "url": "https://japanbystation.com/tokyo-to-kyoto-osaka-shinkansen",
   "title": "Tokyo to Kyoto by Shinkansen: 2 h 15, ¥13,970 on the Nozomi. Which Train, Which Seat, Big Bags"
  },
+ "BEPPU": {
+  "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
+  "title": "Hakata to Beppu: About 2 Hours on the Sonic, ¥2,950 Online or ¥6,910 at the Station, and When the Bus Is Smarter"
+ },
+ "SONIC": {
+  "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
+  "title": "Hakata to Beppu: About 2 Hours on the Sonic, ¥2,950 Online or ¥6,910 at the Station, and When the Bus Is Smarter"
+ },
+ "OSAKAJO": {
+  "url": "https://japanbystation.com/osaka-castle-inside-or-just-the-park",
+  "title": "Osaka Castle: Go Inside or Just the Park? ¥1,200 for an 8-Floor Museum, a 50 m View and Toyotomi's Buried Walls"
+ },
+ "HAKODATE": {
+  "url": "https://japanbystation.com/sapporo-to-hakodate-hokuto",
+  "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip"
+ },
+ "HOKUTO": {
+  "url": "https://japanbystation.com/sapporo-to-hakodate-hokuto",
+  "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
   "title": "All our Tokyo guides"
