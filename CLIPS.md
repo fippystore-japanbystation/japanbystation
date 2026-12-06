@@ -899,3 +899,10 @@ GUIDE PHOTOS 6 Dec (Wikimedia Commons, credited under each photo; all commons.wi
 ## 6 Dec ~13:00 MYT Reels run (kfc-japan-quitting-christmas-news + fb-news-2026-12-06) — Wikimedia Commons 1280px thumbs (960/500px for small files; originals 429); licence read from each file's extmetadata (Commons API from the container, slow); all viewed on a contact sheet; non-Japan bucket photos (BrokenSphere, Willis Lam) dropped. b files = our crops.
 KFC XMAS (kf_*): kf_01 Christmas in Japan- KFC · Syced · CC0 (kf_01b crop) · kf_02 Colonel Sanders Santa (4137712229) · rumpleteaser (Nagoya) · CC BY 2.0 (cover; kf_02b crop) · kf_03 Colonel Sanders with Santa Claus costumes and UN WFP sash · Robert Sanzalone · CC BY 2.0 · kf_04 Harland David Sanders PFC at LaLaport Kadoma · Mr.ちゅらさん · CC BY-SA 4.0 · kf_05 KFC Japan Self-Order Sep 2026 · Chacmool · CC BY-SA 4.0 · kf_06 KFC Nagata Higashi-Osaka · Mr.ちゅらさん · CC0 · kf_08 KFC Tokyo dome city LaQua · Daraku K. · CC BY-SA 4.0 · kf_09 KFC interior in Japan Christmas 2015 · kennejima · CC BY 2.0 (kf_09b crop) · kf_11 Queue outside KFC in Tokyo Christmas 2010 · Danny Choo · CC BY-SA 2.0 (500px, used once briefly)
 FB news photo: sb_02 Starbucks Coffee Kyoto Ninenzaka Yasaka Chaya · Choi2451 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Kyoto_Ninenzaka_Yasaka_Chaya.jpg (credited in the post)
+
+## 6 Dec 2026 · USJ tickets + Japan eSIM guides (Wikimedia Commons)
+- UNIVERSAL_STUDIOS_JAPAN_ENTRANCE.jpg · Tokumeigakarinoaoshima · CC0 · https://commons.wikimedia.org/wiki/File:UNIVERSAL_STUDIOS_JAPAN_ENTRANCE.jpg (usj hero)
+- UNIVERSAL_STUDIOS_JAPAN_GATE.jpg · Tokumeigakarinoaoshima · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:UNIVERSAL_STUDIOS_JAPAN_GATE.jpg
+- Super_Nintendo_World_Entrance_5th_Anniversary_decoration_at_Universal_Studios_Japan.jpg · archive 2025 ark · CC0
+- Universal_City_Station_Sign.jpg · そらみみ · CC BY-SA 4.0 (usj + esim)
+- KIX_Level_1_Arrival_Lobby_Atrium_2025.JPG · Fotointheworld · CC BY 4.0 (esim hero) — credit shown via hero? add caption credit if hero credits are rendered
