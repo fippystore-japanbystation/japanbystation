@@ -13,7 +13,7 @@ Key facts:
 - Beppu: 7 hells ¥2,400 common ticket, 8:00–17:00 daily; Takegawara Onsen ¥300, sand bath ¥1,500. Checked 6 December 2026.
 
 Take the Sonic, but don't buy at the station: the same reserved seat that costs ¥6,910 at the counter is ¥3,500 on JR Kyushu's site on the day, or ¥2,950 booked three days ahead. The trip is about two hours, with 31 trains a day, so Beppu works fine as a day trip from Hakata.
-About a 5-minute read · facts checked 6 December 2026
+About a 5-minute read · facts checked 6 December 2026 · How we check
 We ran the numbers: Hakata to Beppu
 One adult, one way, checked 6 December 2026:
 TicketPriceTimeCatch
@@ -79,7 +79,7 @@ Key facts:
 - Same-day delivery: Crosta sends bags to 65 Hiroshima city hotels for ¥1,500 (hand in by 14:00) and to 23 Miyajima-area hotels for ¥2,300–2,500 (by 13:00, Fri–Sun and holidays).
 
 A large coin locker at Hiroshima Station costs ¥700 a day, in the ekie building on the Shinkansen side. If the lockers are full, the staffed Crosta desk by the Shinkansen gate takes any bag for ¥1,000, 9:00–20:00. For ¥1,500 it will deliver the bag to your city hotel the same day (hand it in by 14:00), and at weekends it goes all the way to Miyajima for ¥2,500.
-About a 4-minute read · facts checked 6 December 2026
+About a 4-minute read · facts checked 6 December 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 A Hiroshima day stop between Osaka and Fukuoka by Shinkansen
@@ -150,8 +150,8 @@ Key facts:
 - Many 'unlimited' plans slow down after a daily full-speed allowance, often about 3 GB.
 
 A Japan tourist eSIM is the easiest way to be online from the moment you land, but it's data-only: no Japanese phone number. Check that your phone is unlocked and supports eSIM, install it on Wi-Fi at home, and read what "unlimited" really means before you pay.
-About a 3-minute read · facts checked 6 December 2026 · Top photo: Fotointheworld, CC BY 4.0, via Wikimedia Commons
-🎫 Book before you goJapan eSIM plans on KlookData-only plans you install at home on Wi-Fi; check the network and the daily full-speed amount.
+About a 3-minute read · facts checked 6 December 2026 · Top photo: Fotointheworld, CC BY 4.0, via Wikimedia Commons · How we check
+Book before you goJapan eSIM plans on KlookData-only plans you install at home on Wi-Fi; check the network and the daily full-speed amount.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 The 4 checks before you buy
 Your phone is unlocked and eSIM-ready. A phone tied to your home carrier may refuse a foreign eSIM. Most recent iPhones and many Android phones support eSIM; look for "Add eSIM" in your settings.
@@ -174,7 +174,7 @@ Someone's phone is locked or too old for eSIM
 You're happy to pick it up and drop it off at the airport
 Landing at Kansai or Narita? Our Kansai Airport to Osaka and Tokyo airport trains guides tell you which train to take once you're connected.
 Arrivals Lobby B at Narita Airport Terminal 2. Photo: LMP 2001, CC BY-SA 4.0, via Wikimedia Commons
-🎫 Ready to book?Japan eSIM plans on KlookData-only plans you install at home on Wi-Fi; check the network and the daily full-speed amount.
+Ready to book?Japan eSIM plans on KlookData-only plans you install at home on Wi-Fi; check the network and the daily full-speed amount.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Keep reading: more Japan guides
 Christmas in Japan 2026: The Japanese Foods to Try and Where to Get ThemJapanese Christmas Chicken 2026: Nagoya Wings, Jidori Roasts and Where to OrderJapan: What to Book Before You Go (and What You Don't Need)
@@ -190,8 +190,8 @@ Key facts:
 - Install a data-only eSIM at home on Wi-Fi before you fly.
 
 Skip the JR Pass if you're only doing Tokyo, Kyoto and Osaka: ¥50,000 against about ¥28,800 in single tickets. Book Shinkansen seats ahead only on peak dates, and USJ as soon as your date is fixed. Book early: your hotel for cherry blossom or autumn leaves, Shibuya Sky for sunset, the Ghibli Museum, and an eSIM before you fly.
-About a 3-minute read · facts checked 6 December 2026
-🎫 Book before you goShinkansen tickets on KlookWorth it for peak dates, big suitcases or a Fuji-side seat; otherwise the station is fine.
+About a 3-minute read · facts checked 6 December 2026 · How we check
+Book before you goShinkansen tickets on KlookWorth it for peak dates, big suitcases or a Fuji-side seat; otherwise the station is fine.
 Shibuya Sky tickets on KlookPick your time slot; sunset goes first. The official site sells them too.
 Universal Studios Japan tickets on KlookOnly if USJ is in your plan; earlier is usually cheaper for your date.
 Japan eSIM plans on KlookData-only plans you install at home on Wi-Fi before you fly.
@@ -241,7 +241,7 @@ Install it at home on Wi-Fi a day or two before you fly; on most plans the days 
 Tourist eSIMs are data-only: no Japanese number. Calls go through WhatsApp or LINE.
 "Unlimited" often means a daily full-speed amount (often about 3 GB), then slower.
 More in Japan eSIM: what to check before you fly.
-🎫 Ready to book?Shinkansen tickets on KlookWorth it for peak dates, big suitcases or a Fuji-side seat; otherwise the station is fine.
+Ready to book?Shinkansen tickets on KlookWorth it for peak dates, big suitcases or a Fuji-side seat; otherwise the station is fine.
 Shibuya Sky tickets on KlookPick your time slot; sunset goes first. The official site sells them too.
 Universal Studios Japan tickets on KlookOnly if USJ is in your plan; earlier is usually cheaper for your date.
 Japan eSIM plans on KlookData-only plans you install at home on Wi-Fi before you fly.
@@ -260,7 +260,7 @@ Key facts:
 - Latest: Hatchoya Eki no Kura (Anto West 3F) to 23:00; winter kobako crab ¥1,980.
 
 You can eat well at Kanazawa Station from 6:00 to 23:00 without leaving the building: onigiri at 6:00, Ishikawa sake from 8:30, seafood bowls and Toyama Bay sushi from 11:00, and winter kobako crab for ¥1,980 until 23:00. All nine picks are in the Hyakubangai mall (Anto, Anto West, Rinto) and were 4★+ on Google Maps when we checked (6 December 2026).
-About a 4-minute read · facts checked 6 December 2026
+About a 4-minute read · facts checked 6 December 2026 · How we check
 By time of day
 OpensWhereBuildingWhy go
 6:00Musubi (onigiri)inside Heart-inHandmade rice balls, under ¥1,000
@@ -325,7 +325,7 @@ Key facts:
 - To take on the train: Pompadour at JR Nagoya Takashimaya 1F, by the Sakura-dori gate, from 7:30.
 
 The earliest sit-down breakfast at Nagoya Station starts at 6:30, 15 floors above the platforms at THE GATEHOUSE. For the real Nagoya habit, "morning service" (toast and egg free with your drink), walk 8–12 minutes to BUCYO Coffee from 7:15, or take the Sun Road underground mall to Konparu from 8:00. All five picks were 4★+ on Google Maps when we checked (6 December 2026).
-About a 3-minute read · facts checked 6 December 2026
+About a 3-minute read · facts checked 6 December 2026 · How we check
 By opening time, with the walk from the gates
 OpensWhereWalkWhy go
 6:30THE GATEHOUSE, JR Gate Tower Hotel 15Fin the buildingBuffet of Nagoya ingredients, Nagoya Cochin egg sandwich
@@ -364,7 +364,7 @@ Key facts:
 - Ticket: digital only, bought in the SURUTTO QRtto app with a credit card; show the live QR code, screenshots are not accepted.
 
 Buy it only for a full day: the ¥3,500 Osaka Amazing Pass pays off once you use two of its ¥1,800–2,000 rides or views, such as the castle boat, the Tombori cruise or Umeda Sky Building before 15:00. Our sample day uses ¥7,000 of entries plus about ¥820 of subway rides. A slow day of the castle and Tsutenkaku saves you ¥320 at most.
-About a 5-minute read · facts checked 6 December 2026
+About a 5-minute read · facts checked 6 December 2026 · How we check
 We ran the numbers: three Osaka days
 One adult on a weekday in December, using the official reference prices on the pass site and Osaka Metro's own day ticket (checked 6 December 2026):
 DayPay as you goWith the passVerdict
@@ -437,7 +437,7 @@ Key facts:
 - Free: the park and the keep's outside; light-up from sunset to 00:30. Checked 6 December 2026.
 
 Go inside if you have 90 minutes: ¥1,200 buys eight floors of samurai history, an open deck 50 m up, and, since 2025, a walk underground to the real stone wall of Hideyoshi's castle that most older guides don't mention. Only after photos? The park and the outside of the keep are free, and the castle is lit after dark until 00:30.
-About a 5-minute read · facts checked 6 December 2026
+About a 5-minute read · facts checked 6 December 2026 · How we check
 We ran the numbers: inside or outside?
 One adult, checked 6 December 2026 on the castle's and the park's own sites:
 OptionPriceTimeYou get
@@ -510,7 +510,7 @@ Key facts:
 - Paid: Osaka Castle Illuminage, 20 Nov 2026–14 Feb 2027, 17:00–22:00 (last entry 21:00), adults ¥2,000.
 
 Four of Osaka's five big winter light-ups are free, and three of them sit on one subway line. Midosuji Illumination lights about 4 km of boulevard until 31 December; Nakanoshima adds a free projection mapping on 11–25 December; Namba runs to 14 February. Only Osaka Castle Illuminage charges (¥2,000). Our pick for one evening: Nakanoshima at 17:30, then south along Midosuji to Namba.
-About a 5-minute read · Updated 6 December 2026 · dates from the City of Osaka and official event pages
+About a 5-minute read · Updated 6 December 2026 · dates from the City of Osaka and official event pages · How we check
 All five at a glance (checked 6 December 2026)
 Light-upDatesHoursEntryStation
 Midosuji Illumination3 Nov–31 Decabout 17:00–25:00freeany Midosuji Line stop, Umeda to Namba
@@ -593,8 +593,8 @@ Key facts:
 - Mochi pounding class: about an hour, US$30, a Japanese year-end tradition.
 
 For a winter day in Osaka: watch former sumo wrestlers fight up close in Shinsekai, take a day trip for snow and a hot spring at Mt Rokko and Arima Onsen, eat 12 dishes on a guided food night, or pound your own mochi, a Japanese year-end tradition. All four can be booked online, often for the next day.
-About a 4-minute read · prices and ratings checked on Klook 6 December 2026 · Top photo: Pet, CC BY-SA 3.0, via Wikimedia Commons
-🎫 Book before you goOsaka Sumo Show in Shinsekai on KlookFormer sumo wrestlers, step into the ring, snacks and a drink included.
+About a 4-minute read · prices and ratings checked on Klook 6 December 2026 · Top photo: Pet, CC BY-SA 3.0, via Wikimedia Commons · How we check
+Book before you goOsaka Sumo Show in Shinsekai on KlookFormer sumo wrestlers, step into the ring, snacks and a drink included.
 Mt Rokko snow + Arima Onsen day trip on KlookAbout 10 hours from Osaka; snow play, sledding or a beginner ski lesson, then a hot spring.
 Osaka food tour, 12 dishes + 2 drinks, on KlookSmall group, 12:00 or 17:30, free cancellation up to 24 hours before.
 Mochi pounding class on KlookAbout an hour, indoors; eat it fresh with five toppings.
@@ -629,7 +629,7 @@ Good for: rainy days and anyone who wants a hands-on hour that isn't shopping.
 Mochitsuki: pounding steamed rice into mochi. Photo: JoshBerglund19, CC BY 2.0, via Wikimedia Commons
 One more, for a slow afternoon: a short walking tour that ends with a boat ride on the Dotonbori canal (5.0/5 from 52 reviews, about US$35). Prices on this page are what Klook showed on 6 December 2026 and change by date.
 Planning the rest of the trip? See where to stay in Osaka and Universal Studios Japan tickets.
-🎫 Ready to book?Osaka Sumo Show in Shinsekai on KlookFormer sumo wrestlers, step into the ring, snacks and a drink included.
+Ready to book?Osaka Sumo Show in Shinsekai on KlookFormer sumo wrestlers, step into the ring, snacks and a drink included.
 Mt Rokko snow + Arima Onsen day trip on KlookAbout 10 hours from Osaka; snow play, sledding or a beginner ski lesson, then a hot spring.
 Osaka food tour, 12 dishes + 2 drinks, on KlookSmall group, 12:00 or 17:30, free cancellation up to 24 hours before.
 Mochi pounding class on KlookAbout an hour, indoors; eat it fresh with five toppings.
@@ -648,7 +648,7 @@ Key facts:
 - Hakodate: ropeway ¥1,800 return, last ride up 20:30 Oct–Apr; morning market 1 min from the station. Checked 6 December 2026.
 
 Take the Hokuto and stay one night: the train is 3h29 at best, ¥9,770 at the station or from ¥6,830 booked online, and the last one back leaves Hakodate at 18:43, right when the night view is at its best. Every seat is reserved, so get your seat ticket before you board.
-About a 5-minute read · facts checked 6 December 2026
+About a 5-minute read · facts checked 6 December 2026 · How we check
 We ran the numbers: Sapporo to Hakodate
 One adult, one way, checked 6 December 2026 (timetable for Tuesday 15 December):
 TicketPriceTimeCatch
@@ -715,8 +715,8 @@ Key facts:
 - Free: Sapporo White Illumination in Odori Park and the Munich Christmas Market, both 20 November to 25 December 2026.
 
 From Sapporo this winter: watch king penguins walk through the snow at Asahiyama Zoo and see the Blue Pond, spend a day in Otaru with a snow park, or go south to the steaming Hell Valley at Noboribetsu and Lake Toya. All three are 10-hour day tours you can book online. And until 25 December, the White Illumination and Christmas market in Odori Park are free.
-About a 4-minute read · prices and ratings checked on Klook 6 December 2026 · Top photo: t-konno, CC BY-SA 3.0, via Wikimedia Commons
-🎫 Book before you goAsahiyama Zoo penguins + Blue Pond tour on Klook10 hours from Sapporo; penguin walk once there's snow, Biei snow fields.
+About a 4-minute read · prices and ratings checked on Klook 6 December 2026 · Top photo: t-konno, CC BY-SA 3.0, via Wikimedia Commons · How we check
+Book before you goAsahiyama Zoo penguins + Blue Pond tour on Klook10 hours from Sapporo; penguin walk once there's snow, Biei snow fields.
 Otaru Canal + Bibai Snow Park tour on Klook10 hours; snow play, Otaru, Shiroi Koibito Park. Needs 4+ people to run.
 Noboribetsu Hell Valley + Lake Toya tour on Klook10 hours, English/Chinese guide, meets at Odori Park or Sapporo Station.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
@@ -746,7 +746,7 @@ No booking needed. After dark, Odori Park is lit up for the Sapporo White Illumi
 Sapporo White Illumination in Odori Park. Photo: Sorah Fukumori, CC BY 3.0, via Wikimedia Commons
 Prices on this page are what Klook showed on 6 December 2026 and change by date. Dress for −5 °C: shoes with grip matter more than a thick coat.
 Planning the rest of the trip? See Sapporo in December 2026, where to stay in Sapporo and New Chitose Airport to Sapporo.
-🎫 Ready to book?Asahiyama Zoo penguins + Blue Pond tour on Klook10 hours from Sapporo; penguin walk once there's snow, Biei snow fields.
+Ready to book?Asahiyama Zoo penguins + Blue Pond tour on Klook10 hours from Sapporo; penguin walk once there's snow, Biei snow fields.
 Otaru Canal + Bibai Snow Park tour on Klook10 hours; snow play, Otaru, Shiroi Koibito Park. Needs 4+ people to run.
 Noboribetsu Hell Valley + Lake Toya tour on Klook10 hours, English/Chinese guide, meets at Odori Park or Sapporo Station.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
@@ -764,7 +764,7 @@ Key facts:
 - After dinner: Tsutenkaku observation deck ¥1,500 (to 21:45, last entry 21:15), timed tickets.
 
 Kushikatsu in Shinsekai costs ¥143–308 a skewer at Daruma, the counter that says it invented the dish here in 1929, and the shared sauce pot means one dip per skewer, no second chances. Our pick: Daruma's 12-seat main shop for the original, Yaekatsu on Janjan Yokocho for a bigger counter and beef-tendon doteyaki. Bring cash; all three of our picks are cash only.
-About a 4-minute read · facts checked 6 December 2026
+About a 4-minute read · facts checked 6 December 2026 · How we check
 Who Shinsekai suits, and who it doesn't
 Good fit
 Anyone who wants Osaka's cheap, loud, old-school side in one evening
@@ -833,8 +833,8 @@ Key facts:
 - For two: a 90-minute yakatabune houseboat cruise with sukiyaki and live shamisen, plus Tokyo Tower, from about US$89 per person.
 
 For a winter day in Tokyo: watch sumo wrestlers up close in Shinjuku, take a day trip to play in the snow at the foot of Mt Fuji, eat 15 dishes in Shinjuku's back alleys with a local guide, or, for two of you, a dinner cruise on a traditional houseboat. All four can be booked online, often for the next day.
-About a 4-minute read · prices and ratings checked on Klook 6 December 2026 · Top photo: Ski Mania, public domain, via Wikimedia Commons
-🎫 Book before you goTokyo Sumo Live Show in Shinjuku on KlookLive bouts, rituals explained in English, a lottery to step into the ring, photo included.
+About a 4-minute read · prices and ratings checked on Klook 6 December 2026 · Top photo: Ski Mania, public domain, via Wikimedia Commons · How we check
+Book before you goTokyo Sumo Live Show in Shinjuku on KlookLive bouts, rituals explained in English, a lottery to step into the ring, photo included.
 Mt Fuji snow day (Yeti) from Shinjuku on KlookSledding, a beginner ski lesson or skiing, round-trip bus included.
 Shinjuku food tour, 15 dishes, on Klook4 local eateries, small group, English-speaking local guide.
 Yakatabune dinner cruise + Tokyo Tower on Klook90 minutes on Tokyo Bay, sukiyaki and live shamisen; good for two.
@@ -869,7 +869,7 @@ Good for: couples, a birthday or anniversary, parents who are hard to impress. I
 A yakatabune on the Sumida River at dusk. Photo: Nurg, CC BY-SA 4.0, via Wikimedia Commons
 Cheaper idea for two: make matching rings from vintage coins at a one-hour workshop in Asakusa (5.0/5 from 1.8K reviews, from about US$18 each), and take them home the same day. Prices on this page are what Klook showed on 6 December 2026 and change by date.
 Planning the rest of the trip? See where to stay in Tokyo, what to book before you go and, if you're heading west too, 4 unique things to book in Osaka this winter.
-🎫 Ready to book?Tokyo Sumo Live Show in Shinjuku on KlookLive bouts, rituals explained in English, a lottery to step into the ring, photo included.
+Ready to book?Tokyo Sumo Live Show in Shinjuku on KlookLive bouts, rituals explained in English, a lottery to step into the ring, photo included.
 Mt Fuji snow day (Yeti) from Shinjuku on KlookSledding, a beginner ski lesson or skiing, round-trip bus included.
 Shinjuku food tour, 15 dishes, on Klook4 local eateries, small group, English-speaking local guide.
 Yakatabune dinner cruise + Tokyo Tower on Klook90 minutes on Tokyo Bay, sukiyaki and live shamisen; good for two.
@@ -888,8 +888,8 @@ Key facts:
 - Osaka Station to Universal City Station: JR Yumesaki Line, about 12 min, about ¥200, JR Pass valid.
 
 Buy your Studio Pass as soon as your date is fixed. From 1 September 2026 an adult 1-Day pass starts at ¥8,400, but each date's price can go up after sales start as it gets busier. Then decide how you'll get into Super Nintendo World: the timed-entry ticket is free, but you only get it in the app once you're inside, and on busy days it runs out.
-About a 4-minute read · facts checked 6 December 2026
-🎫 Book before you goUniversal Studios Japan tickets on KlookE-tickets for your date. USJ's own web store sells them too; either way, earlier is usually cheaper.
+About a 4-minute read · facts checked 6 December 2026 · How we check
+Book before you goUniversal Studios Japan tickets on KlookE-tickets for your date. USJ's own web store sells them too; either way, earlier is usually cheaper.
 USJ Express Pass on KlookSome Express Passes come with a set entry time for Super Nintendo World.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 The ticket: buy early, it only gets dearer
@@ -919,7 +919,7 @@ Hanshin Namba Line to Nishikujo, then the JR Yumesaki Line two stops to Universa
 Universal City Station, the stop for the park. Photo: そらみみ, CC BY-SA 4.0, via Wikimedia Commons
 Going this winter? Universal Holiday Wonders runs from 13 November 2026 to 17 January 2027, so expect busier days around Christmas and New Year, and book further ahead for those dates.
 Staying in the city instead of at the park? Our where to stay in Osaka guide compares Namba and Umeda, both an easy ride from Universal City.
-🎫 Ready to book?Universal Studios Japan tickets on KlookE-tickets for your date. USJ's own web store sells them too; either way, earlier is usually cheaper.
+Ready to book?Universal Studios Japan tickets on KlookE-tickets for your date. USJ's own web store sells them too; either way, earlier is usually cheaper.
 USJ Express Pass on KlookSome Express Passes come with a set entry time for Super Nintendo World.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Keep reading: more Osaka guides
@@ -935,7 +935,7 @@ Key facts:
 - Obanzai: Kyosaimi Nomura's Nishiki shop serves Kyoto home cooking from 8:00, about ¥1,000–2,000. Checked 4 December 2026.
 
 Nishin soba was invented at Matsuba in Gion in 1882, and a bowl there still costs ¥1,300 before tax. That's the first of Kyoto's own four. The others: mackerel sushi from a house that started in 1781, tofu simmered in a clay pot, and obanzai, Kyoto home cooking, which you can eat from 8:00 by Nishiki Market for about ¥1,000–2,000.
-About a 4-minute read · facts checked 4 December 2026
+About a 4-minute read · facts checked 4 December 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 Anyone with two or three days in Kyoto who wants more than temple-town snacks
@@ -994,7 +994,7 @@ Key facts:
 - Soft serve: Kinotoya by Odori Park, 9:00–20:00; its soft serve topped the rich category of New Chitose Airport's 2026 soft-serve poll, seven years running. Checked 4 December 2026.
 
 Grilled mutton at Daruma costs about ¥1,280 a plate and the main branch stays open until 5 a.m. That's Sapporo's dinner. Before it: a soft serve by Odori Park and chicken fried three times. For ramen, ride a few subway stops south to Sumire's main shop, or stay in Susukino for Shingen, open until 1:00.
-About a 4-minute read · facts checked 4 December 2026
+About a 4-minute read · facts checked 4 December 2026 · How we check
 Who this food day suits, and who it doesn't
 Good fit
 A first or second day in Sapporo with no plans beyond eating well
@@ -1053,7 +1053,7 @@ Key facts:
 - Mount Fuji: JR Central says seat E in standard class, seat D in Green.
 
 Take the Nozomi: Tokyo to Kyoto in 2 hours 15 minutes, ¥13,970 for a reserved seat on smartEX, or ¥12,430 if you book 21 days ahead. Sit in seat E for Mount Fuji. If your suitcase measures more than 160 cm (length + width + height), reserve the right seat or pay ¥1,000 on board.
-About a 4-minute read · facts checked 4 December 2026
+About a 4-minute read · facts checked 4 December 2026 · How we check
 We ran the numbers: Tokyo to Kyoto and Shin-Osaka
 One adult, one way, regular season. smartEX prices from JR Central's fare tables; times from our Jorudan search for Tuesday 8 December 2026.
 TicketTo KyotoTo Shin-OsakaTime to Kyoto
@@ -1065,7 +1065,7 @@ Nozomi, Green car, smartEX¥18,840¥19,3902 h 15
 JR Pass holder: Nozomi special ticket¥4,960 extra¥4,960 extra2 h 15
 At a ticket machine, our 8 December Nozomi came to the same ¥13,970 (¥8,360 fare + ¥5,610 seat). Reserved prices move by ¥200–400 with JR's off-peak, peak and top-peak calendar.
 We suggest: a reserved Nozomi seat booked on smartEX, and Hayatoku 21 if your dates are fixed three weeks out. It saves ¥1,540 to Kyoto for the same 2 h 15 ride.
-🎫 How to bookShinkansen tickets on KlookCompare e-tickets before your trip; station ticket machines also sell them on the day.
+How to bookShinkansen tickets on KlookCompare e-tickets before your trip; station ticket machines also sell them on the day.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Who the Nozomi suits, and who should look elsewhere
 Good fit
@@ -1121,7 +1121,7 @@ Key facts:
 - Jojakko-ji: 9:00–17:00 (last entry 16:30), ¥500. Yudofu Sagano opens 11:00; Shigetsu (Tenryu-ji's Zen restaurant) 11:00–14:00, closed Thursdays, book ahead.
 
 Be in the bamboo grove before Tenryu-ji opens at 8:30, then walk north to Okochi Sanso (¥1,000 with matcha) while the crowds fill the main street. Most visitors do it the other way round: bridge, shops, bamboo at noon. Eat at 11:00, when the restaurants open, and you're on the train by early afternoon.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 Who this plan suits, and who it doesn't
 Good fit
 Photographers and anyone who wants the bamboo path almost to themselves
@@ -1181,7 +1181,7 @@ Key facts:
 - Every Thursday: fresh-food sale and a tuna-cutting show at 13:00 at Uo no Hokushin; every Friday: deli sale; not on 24, 25 and 31 Dec 2026.
 
 LeTAO's ¥1,620 Galenatti is sold only at Daimaru Sapporo, and the store's own 2026 figures say Sapporo bought 114,500 boxes of Blue Pond's caramel crispies here between January and October. Come on a Thursday and you'll catch the 13:00 tuna-cutting show downstairs. The food hall, called Hoppe Town, sits on B1 of Daimaru, about 3 minutes from the JR West gate, open 10:00–20:00.
-About a 5-minute read · facts checked 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · How we check
 The quick list: what to buy, how much
 WhatCounterPriceWhy
 Galenatti nut-caramel galettesLeTAO¥1,620 (5)Only at this store
@@ -1254,7 +1254,7 @@ Key facts:
 - Shimamoto at Hakata Hankyu sells wasabi, yuzu-kosho and basil mentai mayonnaise only at this shop.
 
 Buy your mentaiko at Hakata Hankyu: six mentaiko makers share one basement on top of Hakata Station, and one of them sells three mentai mayonnaise flavours you can't get anywhere else. Go to Iwataya in Tenjin for Fukuoka sweets, Kyushu sake and a sit-down dinner floor. Both open 10:00–20:00, and only one is on your way to the train.
-About a 5-minute read · facts checked 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · How we check
 The quick comparison
 Hakata HankyuIwataya Main Store
 WhereHakata Station buildingTenjin, Main Building
@@ -1325,7 +1325,7 @@ Key facts:
 - Domestic security opens at 6:00 and the airport says it gets very crowded after 6:30.
 
 Take the subway: two stops, about 5 minutes and ¥260 from Hakata, and the train stops right under the domestic terminal. Flying international? Add the free shuttle bus, about 10 minutes, and leave a little earlier than the short ride makes you think.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: subway, bus or taxi
 Adult fares and times, checked 3 December 2026:
 OptionTo domesticTo internationalCost
@@ -1384,7 +1384,7 @@ Key facts:
 - The airport is about 50 km east of the city, so a metered taxi costs about ¥13,000–18,000.
 
 Take the limousine bus: ¥1,500 and 45–50 minutes from stop 2 to Hiroshima Station, with the last one at 21:55. Staying downtown near the Peace Park? Take the Bus Center bus from stop 1 instead, same fare. Tap your Suica, ICOCA or a contactless credit card on board; no ticket needed.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: bus, train or taxi
 Adult fares from the airport's own timetables (valid 25 October 2026 to 31 January 2027), checked 3 December 2026:
 OptionTimeCostBest for
@@ -1447,7 +1447,7 @@ Key facts:
 - Since 1 July 2026 IC cards such as ICOCA and Suica work on the trams: tap on boarding and again when you get off. Get off and re-board at the same stop, going onward, within 60 minutes and the second ride is free.
 
 Skip the ¥700 day pass unless you'll ride three times: every Hiroden tram costs a flat ¥240. Going to Miyajima? The ¥1,000 tram + ferry pass wins. Just the Peace Park and back on a weekday? A ¥440 digital pass, or a Suica, is cheaper still.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: three typical days
 Adult prices, checked on Hiroden's own pages on 3 December 2026:
 Your dayPay per ride¥700 day passBetter buy
@@ -1504,7 +1504,7 @@ Key facts:
 - Kani-men oden: a female snow crab packed back into its shell, only in the crab season that opens on 6 November and runs to about the end of December. Checked 3 December 2026.
 
 Hanton rice costs ¥1,350 at Grill Otsuka, the Katamachi diner where it was first served: ketchup rice under an omelette, fried fish and tartar sauce. It sounds odd and it's Kanazawa's comfort food. Add a curry darker than you've seen, oden with a whole crab packed into its shell (only until about the end of December), and the classic: a seafood bowl at Omicho Market from 7:00.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 A Kanazawa stop between Tokyo and Kyoto with two or three meals to fill
@@ -1564,7 +1564,7 @@ Key facts:
 - Kanazawa Loop Bus ¥220 a ride; ONE DAY PASS ¥800, not sold on board (Kanazawa tourism).
 
 Stay in Korinbo: Kenrokuen is 7 minutes on foot, the 21st Century Museum 6, and the station 10 minutes away by ¥220 bus. Kanazawa Station is the pick only for one night or an early Shinkansen; Higashi Chaya is for travellers who want the teahouse lanes after dark. Times from each hotel's official page and Kanazawa's tourism office, checked 3 December 2026.
-About a 5-minute read · facts checked 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: what each base is close to
 Base (sample hotel)KenrokuenOmicho MarketHigashi ChayaShinkansen
 Korinbo (Kanazawa Tokyu Hotel)7 min walk13 min walk5 min by car10 min bus, ¥220
@@ -1640,7 +1640,7 @@ Key facts:
 - Sanzen-in ¥700, 9:00–16:30 in Dec–Feb; Kurama-dera ¥500, cable car ¥200 one way (closed 21–25 Dec); Kifune Shrine free, 6:00–18:00 (Dec–Apr).
 
 Go to Uji: 24 minutes and ¥240 from Kyoto Station, the Phoenix Hall on the ¥700 ticket, and matcha a minute from the station. Only two hours? Fushimi's sake district is 10 minutes away. Ohara and Kurama–Kibune need most of a day.
-About a 5-minute read · facts checked 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: four half days from Kyoto Station
 One adult, fares and times from a Tuesday morning sample (8 December 2026), entry fees from each place's official site:
 EscapeOne wayRound trip + entryTime you need
@@ -1717,7 +1717,7 @@ Key facts:
 - The Great Torii, the shrine and the five-storey pagoda are lit from 30 minutes after sunset until 23:00 (Miyajima Tourist Association).
 
 Stay for the lights: the JR ferry leaves Miyajima until 22:14, two hours after the other line's last boat at 20:15. In December the sun sets at about 17:00, the torii lights come on half an hour later and stay on until 23:00, so a winter evening gives you sunset, the lit shrine and dinner, with time to spare.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: the two ferries after dark
 JR Miyajima FerryMatsudai Kisen
 Evening boats from Miyajima19:00, 19:30, 20:00, 20:42, 21:25, 22:1419:00, 19:15, 19:45, 20:15
@@ -1794,7 +1794,7 @@ Key facts:
 - Sakae Minami–Osu street illumination: 13 Nov 2026–21 Feb 2027, 17:00–24:00, free.
 
 Six of Nagoya's seven big December lights are free, and the Nagoya Christmas Market opens in Hisaya-odori Park on 4 December 2026 and runs to Christmas Day. Start at the JR Gate Tower tree, which puts on a light show every 20 minutes from 17:00, then take the subway two stops to Sakae for the market, the lit-up MIRAI TOWER and the street lights that stay on until midnight.
-About a 5-minute read · facts checked 3 December 2026 · Updated 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · Updated 3 December 2026 · How we check
 The quick table: what's on, when, and what it costs
 WhatDates (2026–27)Lights onEntryStation
 Nagoya Christmas Market4–25 Decweekdays 16:00–21:00freeHisaya-odori / Sakae
@@ -1878,7 +1878,7 @@ Key facts:
 - Last connection: Midosuji 23:38 from Namba → Umeda, Special Rapid 00:00 from Osaka → Kyoto 00:30 (Jorudan, 8 Dec 2026).
 
 Take the red Midosuji Line to Umeda, then the JR Special Rapid: about 50 minutes, ¥820. The Shinkansen route costs ¥1,740 and, in our timetable check, reached Kyoto at exactly the same minute. Times and fares from Jorudan for Tuesday 8 December 2026, checked 3 December 2026.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: four ways from Namba
 One adult leaving the Midosuji Line platform at Namba around 10:00 on Tuesday 8 December 2026:
 RouteTimeFareArrives at
@@ -1934,7 +1934,7 @@ Key facts:
 - Reserved seats: Hankyu PRiVACE ¥500 (car 4, book from 0:00 14 days ahead); Keihan Premium Car ¥500 from Yodoyabashi to Gion-Shijo (car 6 from the Kyoto end).
 
 Hankyu is the cheapest: ¥410 and 43 minutes from Umeda to Kawaramachi, no change. JR is the fastest regular train: 29 minutes for ¥580 to Kyoto Station. Keihan takes you to Gion for ¥490. The Shinkansen saves minutes, not money. Timetables from a dated sample, checked 3 December 2026.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: four trains, one late morning
 One adult, Tuesday 8 December 2026, trains leaving around 10:00 (ekitan route search):
 TrainFrom → toTimeFareLands you near
@@ -1995,7 +1995,7 @@ Key facts:
 - Asahiyama Zoo winter: 11 Nov 2026–7 Apr 2027, 10:30–15:30 (last entry 15:00), closed 30 Dec–1 Jan, ¥1,000 (junior high and under free); penguin walk from about late Dec to mid-Mar at 11:00 and 14:30.
 
 Otaru is the easy yes: 41 minutes and ¥800 each way, a snowy canal lit from dusk, last train back after 23:00. Jozankei is the onsen day, but the bus must be booked by 17:00 the day before. Asahikawa means an 8:00 train for the zoo.
-About a 5-minute read · facts checked 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: three extra days from Sapporo Station
 One adult, December weekday samples, fees from each place's official site:
 Day outOne wayRound trip + the main thingWatch out for
@@ -2062,7 +2062,7 @@ Key facts:
 - The Special Rapid arrives on the Karasuma (north) side of Kyoto Station; the Shinkansen on the Hachijo (south) side.
 
 Take the JR Special Rapid: 24 minutes, ¥580, four an hour, and it drops you on the Karasuma side where the city buses leave. The Shinkansen is 11 minutes faster for ¥870 more. Timetables and fares from Jorudan and JR, checked 3 December 2026.
-About a 3-minute read · facts checked 3 December 2026
+About a 3-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: Special Rapid vs Shinkansen
 One adult, Tuesday 8 December 2026, late morning sample:
 TrainTimeFareTrains / hourArrives on
@@ -2102,7 +2102,7 @@ Key facts:
 - smartEX / EX bookings cover the Shinkansen only: the ¥180 is charged separately (from the IC card balance if you ride on a linked IC card).
 
 Take the JR Kyoto Line: one stop, 4 minutes, ¥180, with about 10 trains an hour. Coming from Tokyo on a regular JR ticket? It says "Osaka City Zone", so the ride to Osaka Station is already paid. smartEX riders pay the ¥180 on top.
-About a 3-minute read · facts checked 3 December 2026
+About a 3-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: three ways to Osaka / Umeda
 Adult fares and times for a Tuesday morning (8 December 2026), checked 3 December 2026:
 OptionTimeFareArrives at
@@ -2152,7 +2152,7 @@ Key facts:
 - December–March hours: paid area 8:30–18:00 (last entry 17:30), free area 8:00–18:30.
 
 The red Seiden is back: Shuri Castle's rebuilt main hall opened on 23 November 2026, seven years after the fire. Entry is now ¥1,000, and going inside the hall needs a timed booking that costs nothing extra. Book it, then aim for 12:00–14:00 or after 17:00, the park's own quiet hours.
-About a 5-minute read · facts checked 3 December 2026
+About a 5-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: which ticket you need
 Adult prices from 23 November 2026, from the castle park's own ticket page (checked 3 December 2026):
 OptionPriceWhat you seeBooking
@@ -2222,7 +2222,7 @@ Key facts:
 - Umikaji Terrace: open daily 10:00–21:00; restaurants 11:00–21:00 (last orders 20:30), shops 10:00–20:00. Naha sunset in December 2026: 17:37 (1 Dec) to 17:48 (31 Dec), NAOJ.
 
 ¥250 and about 15–20 minutes: the Umikaji Liner bus runs from Naha Airport's stop 6 to Umikaji Terrace on Senaga Island. Bring coins or a credit card, not Suica. In December the sun sets at about 17:40, and the last bus back leaves at 20:53 on weekdays.
-About a 4-minute read · facts checked 3 December 2026
+About a 4-minute read · facts checked 3 December 2026 · How we check
 We ran the numbers: bus, rail + bus or taxi
 Adult fares from Naha Airport to the Senagajima Hotel / Umikaji Terrace stop, checked 3 December 2026:
 OptionTimeFareNotes
@@ -2289,7 +2289,7 @@ Key facts:
 - Whale shark feeding in the Kuroshio Sea: 15:00 and 17:00. Free dolphin show at Okichan Theater: 10:30, 11:30, 13:00, 15:00, 17:00.
 
 ¥2,000 and about 2 hours 15 minutes: that's the Yanbaru Express bus from Naha to Churaumi Aquarium, with no booking and your Suica accepted on board. Board at Kencho-kitaguchi on Kokusai-dori at 8:40, arrive at 10:45, and catch the 16:15 back after the 15:00 whale shark feeding. The one time to watch is the last bus: 17:15.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: which bus
 Naha to Kinen-koen-mae, the stop for Ocean Expo Park and the aquarium, one way for an adult. Fares and times from each operator's own timetable, checked 2 December 2026:
 BusTimeFareLast bus back
@@ -2359,7 +2359,7 @@ Key facts:
 - Last train back on a weekday: Mizuho 22:12 from Hiroshima, Shin-Osaka 23:37.
 
 Hiroshima is 1 hour 21 minutes from Shin-Osaka on the Nozomi, so a day trip works. Buy the ¥17,000 Kansai-Hiroshima Area Pass rather than two ¥9,890 tickets, and you save ¥2,780 before the Miyajima train and ferry, which the pass also covers. The last train back leaves at 22:12, but in December Miyajima's light is gone by 17:00, so plan the island first and dinner last.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: tickets or a pass
 Adult fares, non-reserved seats, from a sample weekday search for 9 December 2026 (Yahoo! Transit) and JR West's pass page:
 OptionFrom Shin-OsakaFrom KyotoCovers
@@ -2424,7 +2424,7 @@ Key facts:
 - minamoa restaurant floor 6F: 11:00–22:00; ekie DINING 1F: 11:00–22:00.
 
 Since 3 August 2025, Hiroshima's trams leave from the 2nd floor of the new station building, a few steps from the JR central gate, so there are no stairs between train and tram. For the Peace Park, take tram 2 or 6 to Genbaku Domu-mae. Lockers in ekie cost ¥400–700 a day. The okonomiyaki floor is about 5 minutes away on the south side.
-About a 5-minute read · facts checked 2 December 2026
+About a 5-minute read · facts checked 2 December 2026 · How we check
 📌 Save this: the tram for the Peace Park, the train for Miyajima, the airport bus side and the lockers. Tap the image to download it (checked 2 December 2026).
 📶 Landing and heading straight for the tram? A Japan eSIM from Airalo puts maps and timetables on your phone before you reach the station.
 We ran the numbers: from the JR gate to where you're going
@@ -2494,7 +2494,7 @@ Key facts:
 - Akafuku Chaya, B1: 26 seats, 10:00–20:00 (last order 19:30).
 
 Buy the ¥1,383 box of Sakakaku shrimp senbei with a gold shachi on the lid: it's sold only here. Then go up for a ¥497 miso-katsu burger from the bread zone by the Sakura-dori gate, which opens at 7:30, hours before the rest of the store. JR Nagoya Takashimaya sits right above the station, its sweets floor was rebuilt on 30 October 2026, and it even has a 26-seat tea room for Ise's Akafuku rice cakes.
-About a 5-minute read · facts checked 2 December 2026
+About a 5-minute read · facts checked 2 December 2026 · How we check
 The quick list: what to buy, where, how much
 WhatCounterFloorPrice
 "Yukari" shrimp senbei, gold-shachi box (store-only)Sakakaku SohonpoB1¥1,383 (8 × 2)
@@ -2570,7 +2570,7 @@ Key facts:
 - Yui Rail Makishi Station 9 minutes on foot, Miebashi 10 minutes.
 
 Pick a fish on the ground floor, pay the fishmonger, and a restaurant upstairs cooks it for a separate fee. That's mochiage, and the last order is 19:45. It suits two or more people who want sashimi and one cooked dish from the same fish. Alone, skip it and order a set meal upstairs; we name the counters that passed our check below.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: three ways to eat here
 From the market's own pages and the sources listed at the bottom, checked 2 December 2026:
 OptionWhat you payTimeBest for
@@ -2635,7 +2635,7 @@ Key facts:
 - Day tickets: subway 24-hour ¥760, bus + subway 1-day ¥870, Donichi Eco ¥620 on weekends, holidays and the 8th of each month (Nagoya City Transportation Bureau).
 
 Be at Nagoya Castle when it opens at 9:00 (¥1,000; the keep itself is closed, the rebuilt palace is the reason to go). Then take the Meijo Line 8 minutes to Kamimaezu for lunch in Osu, and you're back at Nagoya Station by mid-afternoon. All three rides come to ¥660, so on a weekday skip the ¥760 pass.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: rides, fares and passes
 Adult IC fares, checked 2 December 2026 on Ekitan and Jorudan; passes from the Nagoya City Transportation Bureau:
 RideLineTimeFare
@@ -2699,7 +2699,7 @@ Key facts:
 - Closed 30 Nov–8 Dec 2026, most Tuesdays, and 28 Dec 2026–3 Jan 2027 (park calendar).
 
 Take the Higashiyama subway to Fujigaoka, then the Linimo to Ai·Chikyuhaku-Kinen-Koen: about 45 minutes and ¥710, and your Suica or ICOCA works. The journey is the easy part. Ghibli Park sells no tickets at the gate, and each month goes on sale on the 10th, two months ahead. Sort the ticket first, then the train.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: train or shuttle bus
 Nagoya Station to the park, adult one-way fares checked 2 December 2026 on the operators' own pages:
 OptionTimeCostGood to know
@@ -2770,7 +2770,7 @@ Key facts:
 - Taxi to Kokusai-dori: about 20 minutes and about ¥1,700 (ANA airport guide).
 
 Take the Yui Rail monorail and get off at Kenchomae: 13 minutes and ¥290 to the west end of Kokusai-dori. Heading for the east end? Stay on to Makishi, 16 minutes and ¥320. The Suica or ICOCA you already have works at the gate. A taxi only pays off for three or four people with big suitcases.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: monorail or taxi
 From Naha Airport, adult fares checked 2 December 2026 on Yui Rail's own fare table:
 OptionTimeCostBest for
@@ -2837,7 +2837,7 @@ Key facts:
 - Free deer calling at Tobihino: 1–14 December 2026 (not 13 Dec), 10:00, no booking.
 
 Feed Nara's deer only the ¥200 shika senbei, one at a time, and hand it over the moment a deer bows. Teasing is what gets people hurt: Nara Prefecture counted 110 injuries in nine months of 2025, and 80 were visitors from abroad. The 1,687 deer are wild, protected animals, not a petting zoo.
-About a 4-minute read · facts checked 2 December 2026
+About a 4-minute read · facts checked 2 December 2026 · How we check
 The rules, in one table
 From the Nara Deer Preservation Foundation and the Nara City Tourism Association, checked 2 December 2026:
 AllowedNot allowed
@@ -2905,7 +2905,7 @@ Key facts:
 - Kasuga Taisha's paid inner area closes 20 December–7 January; Isuien garden closes late December to mid-January.
 
 Nara's winter comes down to three evenings: the On-matsuri procession on 17 December, Wakakusa Yamayaki on Saturday 23 January 2027, when the whole hill is set alight at 18:30, and Setsubun on 3 February, when Kasuga Taisha lights about 3,000 lanterns. All three are free to watch. Between them, Nara is quiet, cold and easy, as long as you know what shuts over New Year.
-About a 5-minute read · facts checked 2 December 2026
+About a 5-minute read · facts checked 2 December 2026 · How we check
 The winter dates at a glance
 EventDateTimeCost to watch
 Kasuga Wakamiya On-matsuri: the processionThu 17 Dec 2026from about 11:50free; seats ¥2,000–10,000
@@ -2976,7 +2976,7 @@ Key facts:
 - Walking: Kintetsu-Nara → Isuien about 15 min; Isuien → Daibutsuden → Nigatsudo about 21 min; Nigatsudo → Kasuga Taisha about 15 min; Kasuga Taisha → Kintetsu-Nara about 25 min.
 
 Walk it as one loop of about 4 hours: Isuien garden (¥1,200), Todai-ji's Great Buddha (¥800, cash only), free Nigatsudo, then Kasuga Taisha (¥700 for the inner shrine). Start at Isuien when it opens at 9:30 and you're at Kasuga for lunch. Two catches in winter: Isuien shuts on Tuesdays and over New Year, and Kasuga's inner shrine closes 20 December–7 January.
-About a 5-minute read · facts checked 2 December 2026
+About a 5-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: time and fees
 Winter hours and adult fees from each place's own site, checked 2 December 2026; walking times from the sites and Google Maps:
 StopWalk to itTime thereFeeWinter hours
@@ -3043,7 +3043,7 @@ Key facts:
 - Nakagawa Masashichi Shoten Nara main store: 10:00–19:00; Nara Izumi Yusai sake shop: 11:00–20:00, closed Thursdays.
 
 Yes, the detour still works at 4 p.m., but only in the right order. Harushika's five-sake tasting (¥700) and Gangoji Temple (¥700) both stop letting people in at 16:30. Do those first. Then you get the shops that stay open until 19:00 and 20:00, and quiet lanes as Nara Park empties out. Dinner starts at 17:00.
-About a 5-minute read · facts checked 2 December 2026
+About a 5-minute read · facts checked 2 December 2026 · How we check
 We ran the numbers: what's still open at 16:00
 Naramachi on a winter weekday, checked 2 December 2026 on each place's own page:
 StopLast entry or closingCostClosed
@@ -3113,7 +3113,7 @@ Key facts:
 - Late: Daiichi Asahi and Aiyo! to 1:00, Tsujiya to 24:00; Seppourai, Kyo Chabana, Ichiba Koji, Manten and Yakiniku Hiro to 23:00. All 30 picks 4★+ on Google Maps when checked (26 Nov and 1 Dec 2026).
 
 Kyoto Station feeds you from 6:00 to 1:00: Honke Daiichi Asahi's ramen opens at 6:00 and closes at 1:00, and 11 of our 30 picks serve breakfast. Around it are a Kyoto bakery's ¥300 roll by the Shinkansen gate, ten ramen shops on the station's 10th floor, tonkatsu, obanzai and charcoal skewers until midnight. Here they are by meal and by exit, with hours and prices from the station building's, Porta's and the shops' own pages, plus Tabelog, Retty and Gurunavi.
-About a 7-minute read · updated 1 December 2026 (23 new places to eat) · facts checked 26 November–1 December 2026
+About a 7-minute read · updated 1 December 2026 (23 new places to eat) · facts checked 26 November–1 December 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Early trains: 11 picks serve breakfast, seven by 7:00
@@ -3216,7 +3216,7 @@ Key facts:
 - Late: Hakata Gyozaya 603 to 24:00 (1:00 Fri–Sat), Saburo to 24:00, Kitatora, Tecchan, Kushidori, Hyakuya, Sengyoten, Fudo and Zangi Honpo to 23:30. All 30 picks 4★+ on Google Maps when checked (26 Nov and 1 Dec 2026).
 
 Sapporo Station feeds you from 6:30 to midnight, and 13 of our 30 picks are still open after 22:00. You can eat soup curry, jingisukan lamb and a sea urchin bowl without stepping into the snow, because the APIA mall, the subway concourse and the Chi-Ka-Ho walkway connect to them underground. Breakfast is the station's weak spot, so we found six places open by 8:00. Hours and prices come from the shops' own listings, Tabelog and Sapporo's tourism site.
-About a 7-minute read · updated 1 December 2026 (23 new places to eat) · facts checked 26 November–1 December 2026
+About a 7-minute read · updated 1 December 2026 (23 new places to eat) · facts checked 26 November–1 December 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Snowy days: 12 picks are in the station building or along the underground malls
@@ -3316,7 +3316,7 @@ Key facts:
 - Itoshima oyster huts: October to about April; Fukuyoshi port huts 12 min walk from JR Fukuyoshi, about 10:00–17:00.
 
 Go to Dazaifu: it's 28 minutes and ¥480 from Tenjin, the shrine is free, and you're back for dinner with time to spare. Yanagawa is the better story in winter, with canal boats that come with a heated kotatsu table from December to February. But it needs about four hours door to door. Itoshima is the lunch choice: its oyster huts run from October to about April and close around 17:00.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 We ran the numbers: three half days from Tenjin
 One adult, from Nishitetsu Fukuoka (Tenjin) or Tenjin subway station, IC fares, weekday sample on 9 December 2026:
 EscapeOne wayRound trip + the thingTime you need
@@ -3379,7 +3379,7 @@ Key facts:
 - In Nagasaki: trams are ¥150 a ride, 1-day pass ¥600 in the app (Nagasaki Electric Tramway). Checked 1 December 2026.
 
 Take the train: Hakata to Nagasaki is from 1 hour 20 minutes, and the same seat costs ¥6,490 at the counter or ¥3,400 if you book JR Kyushu's online ticket a week ahead. You ride the Relay Kamome limited express to Takeo-Onsen, step across the platform onto the Kamome Shinkansen, and arrive in central Nagasaki. The bus is cheaper on the day but takes about 2½ hours.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 We ran the numbers: what Hakata to Nagasaki costs
 One adult, one way, regular season, checked 1 December 2026:
 TicketPriceTimeCatch
@@ -3448,7 +3448,7 @@ Key facts:
 - Oysters: Kakifune Kanawa, a restaurant boat 5 min from Genbaku Dome-mae tram stop, lunch kamameshi set ¥4,950. Peak oyster season January–February (Hiroshima City). Checked 1 December 2026.
 
 A ¥250 fried maple-leaf cake and an eel rice first sold as a station bento in 1901 are as Hiroshima as the famous pancake. Most visitors eat okonomiyaki twice and go home. This page goes the other way, in the order you'd meet the dishes on a day out: chilli tsukemen and soupless tantanmen downtown, oysters on a boat by the Peace Park, anago-meshi at Miyajimaguchi, age-momiji on the island, and okonomiyaki at the end, because it still deserves a place.
-About a 4-minute read · facts checked 1 December 2026
+About a 4-minute read · facts checked 1 December 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 A Hiroshima and Miyajima day with three proper meals
@@ -3513,7 +3513,7 @@ Key facts:
 - Free English talk by an A-bomb Legacy Successor daily 13:00–14:00 in the East Building 1F Video Theater, no reservation.
 
 Plan about 90 minutes inside and an hour in the park. The ticket is ¥200 at the door between 8:30 and 16:30. Only two winter time slots need an online WEB ticket: 7:30–8:30 and 16:30–17:30. Then stay for the free English talk at 13:00. A trained "Legacy Successor" tells one survivor's story in an hour, and it's the part of Hiroshima most visitors never hear.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 We ran the numbers: what a Peace Park visit costs
 One adult, December to February, checked 1 December 2026:
 WhatPriceTime it takesWinter hours
@@ -3589,7 +3589,7 @@ Key facts:
 - Hitsumabushi: Maruya Honten in JR Nagoya Station, 11:00–22:00, no closing day, ¥5,250 (mini ¥3,350). Checked 1 December 2026.
 
 In Nagoya a ¥500 coffee can come with free toast and a boiled egg, if you order it before noon. That's the city's food in one habit: familiar things, eaten in a way nobody else does. Here are four, from breakfast to a late beer, with one famous place and one smaller place for each, and the exact way to eat them.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 1. Morning service: order coffee, get breakfast
 What it is: in Nagoya's cafés, a drink ordered in the morning comes with food at no extra charge, usually toast and an egg. Why it's different: Aichi's tourism site traces it to the textile town of Ichinomiya in the mid-1950s, when looms were so loud that businessmen held their meetings in cafés, and one owner started adding an egg and peanuts for the regulars.
 Eat it differently: don't order food. Order the coffee and wait to see what arrives. The local favourite topping is ogura toast: buttered toast spread with sweet red bean paste.
@@ -3645,7 +3645,7 @@ Key facts:
 - Food: Atsuta Horaiken hitsumabushi ¥4,950 (Matsuzakaya branch in Sakae, closed Tuesdays); Yabaton Yabacho main shop 11:00–21:00, no closing day. Checked 1 December 2026.
 
 Book Tokyo to Nagoya and Nagoya to Osaka as two smartEX trips and you pay ¥3,060 more than going straight through. That's the only real cost of a night in Nagoya, and it's easy to shrink. For everything else the stop is good value: about 1 hour 35 minutes from Tokyo, about 50 minutes on to Shin-Osaka, and a city that does two dinners better than anywhere else, miso katsu and hitsumabushi. Our pick: one night, in Sakae if you want the evening, at the station if you want the easy morning.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 We ran the numbers: straight through or a night in Nagoya
 One adult, reserved seat on a Nozomi, regular season, booked on smartEX (JR Central's online booking), fares checked 1 December 2026:
 How you travelFareOn the train
@@ -3722,7 +3722,7 @@ Key facts:
 - Humpback whales are off the Kerama Islands from late December to April; Zamami Whale Watching Association tours cost ¥7,700 for adults (Ministry of the Environment national parks site).
 
 Yes, for sightseeing: Naha averages 17.3°C in January, with highs near 20°C, and the sea is still about 22°C. December to February is also humpback whale season off the Kerama Islands, from late December, and Okinawa's cherry blossoms open in mid-January, weeks before Tokyo's. What winter doesn't give you is the postcard beach day: January gets less than half of July's sunshine, and a north wind makes it feel cooler than the number.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 We ran the numbers: Naha's winter vs summer
 Japan Meteorological Agency normals for Naha (1991–2020); sea temperatures from Visit Okinawa Japan:
 MonthAverageHigh / lowSunshineSea
@@ -3782,7 +3782,7 @@ Key facts:
 - Kakinoha-zushi: Tanaka's Nara honten is 1 minute from Kintetsu-Nara, 9:00–19:00 every day, with an eat-in corner 11:00–16:00. Checked 1 December 2026.
 
 Nara's oldest breakfast is rice simmered in tea, and a 200-year-old townhouse in Naramachi serves it from ¥1,485. Most visitors eat near the deer and leave without trying anything that comes from here. Nara's own four are chagayu (tea porridge), sweets made from pure kudzu root, Miwa somen, which is only made in winter, and kakinoha-zushi wrapped in persimmon leaves. We start with the one that sounds strangest and finish with the one everybody likes.
-About a 4-minute read · facts checked 1 December 2026
+About a 4-minute read · facts checked 1 December 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 A day in Nara with a lunch you can only have here
@@ -3849,7 +3849,7 @@ Key facts:
 - Early light: sunrise in Nara is 6:45 on 1 Dec and 7:03 on 31 Dec; the park is open 24 hours; Todaiji's Great Buddha Hall opens at 8:00 (Nov–Mar). Checked 1 December 2026.
 
 Namba wins: one Kintetsu rapid express takes about 41 minutes and ¥680 to Kintetsu-Nara, and the first deer are about 5 minutes' walk from the gate. From Umeda, every route is about an hour, because you either change trains or walk 20 minutes from JR Nara. If you want the park at sunrise before the crowds, skip both and sleep one night in Nara.
-About a 5-minute read · facts checked 1 December 2026
+About a 5-minute read · facts checked 1 December 2026 · How we check
 We ran the numbers: hotel station to Nara Park
 One adult, one way, a weekday morning (Jorudan route search for 8 December 2026, around 9:00), plus the walk to Kofukuji at the edge of the park:
 FromRouteFareTrain timeThen walk
@@ -3913,7 +3913,7 @@ Key facts:
 - Sata andagi: Ayumi, Daiichi Makishi Public Market 2F, from 11:00 until sold out, closed Wed and Sun. Checked 1 December 2026.
 
 Okinawa soba contains no buckwheat, and in 1976 Japan's fair-trade regulator said it couldn't be called soba. The island's noodle makers fought back, won the name on 17 October 1978, and that date is now Okinawa Soba Day. It's the first thing to eat in Naha, under ¥1,000 a bowl. Here are five everyday Okinawan foods, each with the well-known place and a local one near the Yui Rail monorail, plus where taco rice really came from.
-About a 4-minute read · facts checked 1 December 2026
+About a 4-minute read · facts checked 1 December 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 A Naha stay without a car: everything here is near a monorail station
@@ -3979,7 +3979,7 @@ Key facts:
 - Cash only: Kiraku, Torifuku, Chatei Hatou, Zuicho and Ramen Hayashi. All 30 picks 4★+ on Google Maps when checked (26 and 30 Nov 2026).
 
 Two ramen shops near Shibuya Station never close: Ichiran, 3 minutes from Hachiko, and Makotoya on Center-gai. Around them are 28 more places to eat, from 100% buckwheat soba at 7:00 to a 1932 yakitori counter, with six where a meal costs under ¥1,000 and fifteen still serving after 22:00. Here they are by meal and by exit, with hours and prices from the shops' own listings and Tabelog.
-About a 7-minute read · updated 30 November 2026 (22 new places to eat) · facts checked 26–30 November 2026
+About a 7-minute read · updated 30 November 2026 (22 new places to eat) · facts checked 26–30 November 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Rainy days: seven picks are inside Mark City, Hikarie or Shibuya Fukuras
@@ -4084,7 +4084,7 @@ Key facts:
 - Late: Ramen Kio on Dotonbori to 2:30 (4:30 Fri–Sun), Shinkawa Nishiya to 5:00 (closed Wed, Thu). Facts checked 29 November 2026.
 
 Two cafés by Namba Station open at 7:00, and ramen on Dotonbori runs to 2:30, or 4:30 on weekend nights. In between sit Osaka's own lunches: nikusui, mixed curry with a raw egg, kitsune udon. These 30 places are all within about 10 minutes of the gates, each had 4★+ on Google Maps when we checked, and the hours come from Tabelog or the shops' own pages.
-About a 6-minute read · updated 29 November 2026 (22 new picks) · facts checked 29 November 2026
+About a 6-minute read · updated 29 November 2026 (22 new picks) · facts checked 29 November 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Staying around Namba, or arriving on the Nankai line from Kansai Airport
@@ -4187,7 +4187,7 @@ Key facts:
 - Staffed: a bag counter at KITTE Hakata (Marui 2F), 10:00–21:00, from ¥500 for a bag up to 100 cm in total.
 
 Hakata Station has 649 standard JR Kyushu coin lockers, but only 5 extra-large ones (¥1,200 a day); the shopping floors above add 8 more. A large locker costs ¥1,000. For a big case, book a SPACER or Multi E-Cube locker, or head for AMU Plaza 3F, which has 64 large lockers by the ticket gate. Everything full? A staffed counter at KITTE Hakata takes a big case for ¥1,300.
-About a 4-minute read · facts checked 29 November 2026
+About a 4-minute read · facts checked 29 November 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 Arriving by Shinkansen or from the airport before check-in
@@ -4259,7 +4259,7 @@ Key facts:
 - Kintetsu ↔ JR: about 5 min platform to JR line; to the Higashiyama Line about 8 min (Kintetsu map, 1 Aug 2026).
 
 Use the Sakura-dori exit for the city: the subway to Sakae, and the Meitetsu airport train (28 minutes, ¥1,340). Use Taiko-dori, the Shinkansen side, for JR Highway Buses and the Aonami Line. Kintetsu and Meitetsu sit just south-east of JR, through the Hirokoji gate; Kintetsu says its platform is about 5 minutes from the JR lines.
-About a 5-minute read · facts checked 29 November 2026
+About a 5-minute read · facts checked 29 November 2026 · How we check
 📌 Save this: Nagoya Station exit cheat sheet. Tap the image to download it to your phone (checked 29 Nov 2026).
 🚄 Riding on to Kyoto or Osaka? Shinkansen tickets on Klook can be booked in English before you reach the gate.
 Who a stop at Nagoya Station suits, and who it doesn't
@@ -4337,7 +4337,7 @@ Key facts:
 - From Nankai Namba: about 370 m north up the covered Ebisubashi-suji street, from Takashimaya to Ebisubashi Bridge on the canal.
 
 Use Exit 14 at Osaka Metro Namba: Osaka Metro puts Dotonbori about 3 minutes' walk from it. Exit 25, on the west side of Midosuji, is also signed "Dotonbori". With a suitcase or a pushchair, take Exit 15-B and the Namba HIPS lift right next door.
-About a 3-minute read · facts checked 29 November 2026, from Osaka Metro's station map of 2 November 2026
+About a 3-minute read · facts checked 29 November 2026, from Osaka Metro's station map of 2 November 2026 · How we check
 📌 Save this: our Namba exit cheat sheet, Dotonbori on the top row. Tap the image to download it (checked 26 Nov 2026).
 From the Midosuji Line gate to Dotonbori
 The red Midosuji Line is the one most visitors arrive on, from Shin-Osaka, Umeda or Tennoji. These steps follow Osaka Metro's own station map. We built them from the map; we did not walk them with a stopwatch.
@@ -4382,7 +4382,7 @@ Key facts:
 - Trains: Kintetsu from Osaka-Namba about 40 min; JR from Kyoto 45 min, ¥720, covered by the Japan Rail Pass; checked 27 Nov 2026.
 
 Get off at Kintetsu-Nara. It sits underground at the edge of Nara Park: leave by the East Gates, come up by the fountain, and Todaiji's Great Buddha is about 20 minutes' walk away. JR Nara is a 15–20 minute walk further west, so take JR only if your Japan Rail Pass covers the ride. Kintetsu-Nara also has 551 coin lockers, 49 of them big enough for a large suitcase.
-About a 4-minute read · facts checked 27 November 2026
+About a 4-minute read · facts checked 27 November 2026 · How we check
 📌 Save this: Kintetsu-Nara, which gate for what. Tap the image to download it (checked 27 Nov 2026).
 🦌 Doing Osaka, Nara and Kyoto on Kintetsu? A Kintetsu Rail Pass (1 day ¥1,900) also covers the Nara buses as far as Horyuji, so the ride from Namba and the bus to Todaiji are both on one ticket.
 JR Nara or Kintetsu-Nara: which one is yours?
@@ -4459,7 +4459,7 @@ Key facts:
 - Markets: Tenshiba and Umeda Sky run to 25 Dec, free entry.
 
 Same city, four deadlines: Osaka's department stores stop taking Christmas cake orders anywhere from 13 December (Takashimaya in Namba) to 20 December (Hankyu Umeda, in store). If you'll be in Osaka on Christmas Eve, we suggest an Osaka-made cake from Daimaru Umeda (orders to 18 December, pick-up 23–25) or Hankyu Umeda, which keeps taking orders longest. Booked nothing? Hankyu's food hall sells a whole roast chicken on 20–25 December, and Tenshiba's market stalls need no reservation.
-About a 6-minute read · facts checked 26–27 November 2026 · we re-check Christmas pages every few days until 25 December
+About a 6-minute read · facts checked 26–27 November 2026 · we re-check Christmas pages every few days until 25 December · How we check
 Who this suits, and who it doesn't
 This is for you if
 You're in Osaka between 19 and 25 December with a room to eat in.
@@ -4528,7 +4528,7 @@ Key facts:
 - Full by noon: on event weekends the station's lockers are often all taken by about noon; JR Sapporo has no staffed baggage room (tourist information centre, updated 28 Oct 2026).
 
 Sapporo Station's lockers fill up early. On weekends with events, the station's own tourist information centre says there's often no free locker by about noon, and JR Sapporo has no staffed baggage room. So arrive in the morning, or book one of the 36 Multi E-Cube lockers by the 1F East gate (¥400–700, plus ¥500 to reserve). A large locker costs about ¥600–700 a day. If they're all full, Yamato's office a few blocks away holds a bag for ¥500 if you collect it the same day.
-About a 4-minute read · facts checked 27 November 2026
+About a 4-minute read · facts checked 27 November 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 Arriving on the airport train before check-in
@@ -4602,7 +4602,7 @@ Key facts:
 - No booking: Lawson's 3-gō mini cakes (¥896 / ¥950) from 15 Dec.
 
 The most common mistake with a Tokyo Christmas cake is leaving it until you land: the department stores close their orders between 12 and 15 December, and you collect on 24 or 25 December. If you're in Tokyo for Christmas Eve, order a 12 cm cake from Takashimaya or Ginza Mitsukoshi now; if you're too late, Lawson's mini Christmas cakes go on sale with no booking from 15 December. We suggest a 12 cm Takashimaya cake for two to four people, collected on the 24th.
-About a 5-minute read · facts checked 26–27 November 2026 · we re-check Christmas pages every few days until 25 December
+About a 5-minute read · facts checked 26–27 November 2026 · we re-check Christmas pages every few days until 25 December · How we check
 Who this suits, and who it doesn't
 Order one if
 You'll be in Tokyo on 24 or 25 December and can get to the store.
@@ -4666,7 +4666,7 @@ Key facts:
 - Paid extra: MAG8 rooftop over Shibuya Crossing ¥1,800 with one drink, last entry 21:30; checked 27 Nov 2026.
 
 Pick Shinjuku for a free view of the city lights from 202 m, and Asakusa for lit gates and quiet temple paths. Shibuya is for feeling the crowd at the crossing, and Roppongi is the quick one this December: a free Christmas market and a street of lit trees side by side. All four start free, none needs more than about 30 minutes of walking, and each ends near dinner.
-About a 5-minute read · facts checked 27 November 2026
+About a 5-minute read · facts checked 27 November 2026 · How we check
 Who these walks suit, and who they don't
 Good fit
 A first evening in Tokyo, when you want the city to feel like Tokyo
@@ -4745,7 +4745,7 @@ Key facts:
 - Christmas markets in Tokyo and Osaka run until 25 Dec, most free to enter.
 
 Christmas in Japan tastes of strawberry shortcake: a light sponge, whipped cream and strawberries, bought from a convenience store or a department store and eaten on Christmas Eve. Around it sit Japan's own Christmas foods: Nagoya-style chicken wings by the barrel, roast legs of local jidori chicken, a Christmas sushi set, and shanmeri for the kids. We suggest a small cake you can buy on the day, a barrel of Nagoya wings or a jidori roast leg, and a Christmas market for the Japanese twists on Glühwein food.
-About a 5-minute read · facts checked 26 November 2026
+About a 5-minute read · facts checked 26 November 2026 · How we check
 Who this suits, and who it doesn't
 Join in if
 You're in Japan on 22–25 December and want to eat what families here eat.
@@ -4813,7 +4813,7 @@ Key facts:
 - Under ¥1,000: goboten udon at Daichi no Udon or Maki no Udon, ramen at Shin-Shin, Ikkousha or Kouchan, champon at Tetsuzo. All 30 picks 4★+ on Google Maps when checked, 26 Nov–1 Dec 2026.
 
 Six places at Hakata Station serve breakfast by 8:00, and 14 of our 30 picks are still open after 22:00. Most of the good food sits in five spots: Hakata 1bangai (B1 of JR Hakata City), DEITOS by the Hakata exit, KITTE Hakata across the plaza, the Kuten floors on 9F–10F and the bus terminal basement. The rest are a short walk out of the Hakata or Chikushi exit. Hours and prices come from each shop's own listing.
-About a 7-minute read · updated 1 December 2026 (23 new places to eat) · facts checked 26 November–1 December 2026
+About a 7-minute read · updated 1 December 2026 (23 new places to eat) · facts checked 26 November–1 December 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Early Shinkansen or airport subway: three picks open at 7:00
@@ -4913,7 +4913,7 @@ Key facts:
 - Late: 13 of the 30 serve past 22:00, including Uoya Stand Fujiko in LUCUA B2 to midnight. Hours from Tabelog, checked 30 November 2026.
 
 Kamo to Negi serves duck ramen one minute from JR Osaka's West Gate, from 10:00 to 23:00. That's typical of Umeda: 30 good places to eat within about 10 minutes, 13 of them open past 22:00 and 10 under ¥1,000. Here they are by meal, each rated 4★+ on Google Maps when we checked, with hours and prices from Tabelog.
-About a 6-minute read · updated 30 November 2026 (23 new places to eat) · facts checked 26–30 November 2026
+About a 6-minute read · updated 30 November 2026 (23 new places to eat) · facts checked 26–30 November 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Anyone staying around Osaka Station, Umeda or Kitashinchi
@@ -5014,7 +5014,7 @@ Key facts:
 - Late: 16 of the 30 picks serve past 22:00. Nagi in Golden Gai is open 24 hours; Tsurutontan serves udon until 08:00 Monday to Saturday. Checked 30 November 2026.
 
 Kameya serves ¥600 soba from 6:20am two minutes from the West Exit, and Tsurutontan's udon runs until 8am. In between are 28 more places, 16 of them open past 22:00 and 8 under about ¥1,000. Here they are by meal and exit, each rated 4★+ on Google Maps when we checked, with hours and prices from Tabelog and the shops' own pages.
-About a 7-minute read · updated 30 November 2026 (23 new places to eat) · facts checked 26–30 November 2026
+About a 7-minute read · updated 30 November 2026 (23 new places to eat) · facts checked 26–30 November 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Anyone staying near Shinjuku or changing trains here
@@ -5119,7 +5119,7 @@ Key facts:
 - Late: 20 of the 30 picks serve past 22:00; Fuji Soba by the Yaesu North Exit runs 3:45 to 3:00 the next night. Checked 30 November 2026.
 
 Ekibenya Matsuri sells 150+ station bentos inside the JR gates from 5:30, and the Yaesu North side serves sushi, tonkatsu and eel until 23:00. In between are 28 more places, 20 of them open past 22:00 and 7 where a meal costs about ¥1,000 or less. Here they are by meal and by gate, each rated 4★+ on Google Maps when we checked, with hours and prices from Gransta's shop pages and Tabelog.
-About a 7-minute read · updated 30 November 2026 (23 new places to eat) · facts checked 26–30 November 2026
+About a 7-minute read · updated 30 November 2026 (23 new places to eat) · facts checked 26–30 November 2026 · How we check
 Who this list suits, and who it doesn't
 Good fit
 Catching a Shinkansen or Narita Express and wanting food for the ride
@@ -5229,7 +5229,7 @@ Key facts:
 - No booking? Hankyu Umeda's B1 deli sells a whole Satsuma-chicken roast (¥3,980) from 20 to 25 Dec.
 
 Twenty-five wings for ¥3,300: that's Sekai no Yamachan's Teba Barrel, Nagoya's peppery tebasaki packed for Christmas and collected on 20–25 December. Japan eats chicken at Christmas, and the most interesting versions are regional: a whole roast of Nagoya Cochin, a leg of Tokushima's Awaodori jidori from FamilyMart, and roasts of named brand chickens in Tokyo and Osaka food halls. We suggest the Teba Barrel if you're anywhere near a Yamachan branch, and Hankyu Umeda's whole roast if you can't book ahead.
-About a 5-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December
+About a 5-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December · How we check
 Who this suits, and who it doesn't
 Order one if
 You're in Japan on 20–25 December with a room to eat in.
@@ -5301,7 +5301,7 @@ Key facts:
 - Plan B: same-day hotel delivery in Kyoto if you drop the case by 14:00 (Crosta Kyoto, pikuraku lockers); checked 26 Nov 2026.
 
 Head for the Hachijo side, where the Shinkansen stops: that's where most of the big suitcase lockers are, about ¥700 a day for a large one. Most people look by the main Karasuma exit first. In autumn and cherry blossom weeks the large ones go first, so you'll also find plan B here: a staffed counter, a live map of free lockers, and sending the case to your hotel by 14:00.
-About a 4-minute read · facts checked 26 November 2026
+About a 4-minute read · facts checked 26 November 2026 · How we check
 📌 Save this: Kyoto Station exit cheat sheet; the big suitcase lockers are on the Hachijo side. Tap the image to download it (checked 25 Nov 2026).
 Who this page suits, and who it doesn't
 Good fit
@@ -5380,7 +5380,7 @@ Key facts:
 - Calmer: subway Karasuma + Tozai lines to Uzumasa Tenjingawa, then the Randen tram to Arashiyama: about 45 minutes, ¥510, two changes. Checked 26 Nov 2026.
 
 Take the JR Sagano Line. From Kyoto Station it's 11 minutes to Saga-Arashiyama on a rapid train, ¥240, no change, and the bamboo grove is about a 10-minute walk from the exit. The bus costs ¥10 less and takes about four times as long. The one good reason to go slower is the subway plus the little Randen tram: about 45 minutes, but calmer, and it stops on Arashiyama's main street, five minutes from Tenryu-ji.
-About a 4-minute read · facts checked 26 November 2026
+About a 4-minute read · facts checked 26 November 2026 · How we check
 Which way suits you
 JR Sagano Line suits
 Anyone starting at Kyoto Station who wants the bamboo grove early
@@ -5469,7 +5469,7 @@ Key facts:
 - Book ahead: only the blue lockers at the Kintetsu/Hanshin East gate can be reserved, up to 24 hours ahead in the SPACER app.
 
 Namba's two biggest train stations list just 16 extra-large coin lockers between them: 8 at Nankai Namba, where the airport trains arrive, and 8 at the Kintetsu/Hanshin East gate. A regular large locker (about ¥600–800) fits most checked suitcases. If yours is bigger, or everything is full, the n·e·s·t counter on Nankai's 2nd floor stores it for ¥800 a day, or sends it ahead to Kansai Airport for your flight.
-About a 4-minute read · facts checked 26 November 2026
+About a 4-minute read · facts checked 26 November 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 Landing at Kansai Airport and reaching Namba before check-in
@@ -5547,7 +5547,7 @@ Key facts:
 - Plan B: JR West's ICOCA Locker Search shows free lockers live; Crosta Osaka stores bags for ¥1,000 or delivers to Osaka city hotels for ¥2,000 (9:00–20:00). Checked 26 Nov 2026.
 
 A large, suitcase-size locker at JR Osaka Station costs about ¥700 a day, and you can tap any Japanese IC card to pay. Most people queue for the Central Gate lockers. The Sakurabashi side, at the south-west corner, has more than a hundred large lockers too and far fewer people. If every locker is taken, check JR West's live locker map, or hand the case to Crosta Osaka for ¥1,000.
-About a 4-minute read · facts checked 26 November 2026
+About a 4-minute read · facts checked 26 November 2026 · How we check
 📌 Save this: Osaka Station (Umeda) gate cheat sheet for the airport train and station hotels. Tap the image to download it (checked 26 Nov 2026).
 Who this page suits, and who it doesn't
 Good fit
@@ -5629,7 +5629,7 @@ Key facts:
 - Lockers: 9 banks, about 200 large lockers but only 4 extra-large, all by the JR East exit (south side); about ¥400–1,000 a day. Crosta Shin-Osaka keeps bags 9:00–20:00 for ¥1,000, or delivers to your hotel for ¥2,000.
 
 Shin-Osaka has 30 good places to eat within 10 minutes but only 4 extra-large lockers. Breakfast starts at 6:00, 15 picks serve after 22:00, and the old food hall at the subway gate closed on 30 November 2026. One normal suitcase fits a large locker (about ¥700 a day); two cases, or one very big one, belong at Crosta Shin-Osaka: ¥1,000 a day, or ¥2,000 to have it waiting at your Osaka hotel tonight.
-About a 6-minute read · updated 30 November 2026 (27 new places to eat) · facts checked 29–30 November 2026
+About a 6-minute read · updated 30 November 2026 (27 new places to eat) · facts checked 29–30 November 2026 · How we check
 📌 Save this: Shin-Osaka Station exit cheat sheet; the extra-large lockers are by the JR East exit. Tap the image to download it (checked 26 Nov 2026).
 Who this page suits, and who it doesn't
 Good fit
@@ -5741,7 +5741,7 @@ Key facts:
 - Book ahead: Multi ecube lockers can be reserved up to a month ahead for ¥500; same-day hotel delivery if you book by 9:30 and drop off by 11:00.
 
 Forty-two large lockers sit inside the gates on the passage to Platforms 5 and 6, where the Narita Express stops, and JR East itself calls that spot less crowded. That's our first stop with a big case at Shinjuku. A large locker costs ¥900–1,000 for the day, you can pay with Suica, and if every door is shut, a staffed counter or same-day hotel delivery takes over.
-About a 4-minute read · facts checked 26 November 2026
+About a 4-minute read · facts checked 26 November 2026 · How we check
 Who this page suits, and who it doesn't
 Good fit
 Arriving on the Narita Express before hotel check-in
@@ -5820,7 +5820,7 @@ Key facts:
 - Several nights: the staffed Baggage Storage Center keeps bags for ¥420 per piece per night (¥840 from night six), 8:00–20:00.
 
 Tokyo Station's biggest locker room, on B1 inside the gates by GRANSTA, has 728 small lockers, 152 medium and just 40 large. That is the whole problem in one number. A large locker costs about ¥900–1,000 a day, and by late morning the big ones are often gone. So book one ahead, or use the staffed counter that keeps bags for several nights at ¥420 a night, or send the case to your hotel before 11:00.
-About a 4-minute read · facts checked 26 November 2026
+About a 4-minute read · facts checked 26 November 2026 · How we check
 📌 Save this: which Tokyo Station lockers to try first, by the train you arrive on. Tap the image to download it (checked 26 Nov 2026).
 Who this page suits, and who it doesn't
 Good fit
@@ -5900,7 +5900,7 @@ Key facts:
 - Evening markdowns: no store publishes a time; Time Out Tokyo suggests going 30 to 60 minutes before closing, when most ready-to-eat food is marked down, and each counter sets its own cut.
 
 If you only do one food thing in a Japanese city that isn't a restaurant, make it the basement of a big department store. A depachika is dozens of separate counters under one roof: a famous yokan maker next to a bento kitchen next to a wine cellar. Walk it in the order below, go in the last hour if you want deals, and keep your receipts if anything is going home in your suitcase.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Floor by floor: what's actually down there
 We'll use Isetan Shinjuku's B1 as the model, because its floor guide spells it out. Most big stores follow the same pattern.
 Sweets first. Western pâtisseries on one side, wagashi and tea on the other. This is where the gift boxes live. At Nihonbashi Mitsukoshi, Toraya's bamboo-wrapped yokan "Yoru no Ume" is ¥3,024 and a Mon Cher Dojima Roll is ¥1,782.
@@ -5962,7 +5962,7 @@ Key facts:
 - Ramen: order kaedama (a noodle refill) one step softer than your first bowl; Ganso Nagahamaya opens at 6:00.
 
 If you only try one unusual thing in Fukuoka, make it goma saba: raw mackerel in sesame-soy, something most of Japan doesn't eat raw because mackerel spoils so fast. Then eat the familiar things the local way: udon soft, hotpot finished with noodles, ramen ordered by firmness. Here are six dishes, with a well-known place and a smaller one for each.
-About a 4-minute read · facts checked 25 November 2026 · eating at the street stalls? See how Fukuoka's yatai work
+About a 4-minute read · facts checked 25 November 2026 · eating at the street stalls? See how Fukuoka's yatai work · How we check
 1. Udon, soft on purpose
 Visitors expect firm, chewy udon. Hakata udon is soft and tender, in a clear broth of flying fish, dried anchovy, bonito and kelp, and the standard topping is goboten, burdock tempura (Go Fukuoka). Hakata even claims the dish's origin: Jotenji temple has a stone marking it as the birthplace of udon and soba in Japan. The local order adds kashiwa meshi, rice cooked with chicken.
 Well-known: Makino Udon, Hakata Bus Terminal B1F, 2 minutes from Hakata Station. 10:00–23:00, about ¥1,000 or less, cash only. Each bowl arrives with a small kettle of extra broth, because the noodles keep drinking it up (Japan Guide Map). Waiting for a train? Our food near Hakata Station picks run from a 7:00 breakfast to midnight ramen.
@@ -6016,7 +6016,7 @@ Key facts:
 - What to order: tonkotsu ramen, yakitori and oden are the standards; yaki-ramen (stir-fried ramen) and mentaiko tamagoyaki are the local favourites. No yatai serves raw food.
 
 For a first yatai night, we'd start in Tenjin: the most variety, a short walk from the station, and stalls like Kokinchan that are famous for yaki-ramen. Go to Nakasu if you want the classic picture of lanterns on the river, and to Nagahama if you want ramen with fewer people. Wherever you go, bring cash, arrive around 18:00 to 19:00, and plan to visit two or three stalls, not one.
-About a 5-minute read · facts checked 24 November 2026
+About a 5-minute read · facts checked 24 November 2026 · How we check
 Who yatai suit, and who they don't
 Good fit
 Solo travellers and pairs: groups of two or three are ideal, and solo is fine
@@ -6110,7 +6110,7 @@ Key facts:
 - Lockers: JR Kyushu lockers ¥400–1,200 by size; Multi E-Cube lockers with same-day hotel delivery. Checked 25 November 2026.
 
 Hakata Station has two faces. The Hakata exit (west) is the city side: Hakata Bus Terminal a minute away, Canal City about 10 minutes on foot, the department stores, and the road towards Tenjin. The Chikushi exit (east) is the other side, with Yodobashi and a row of business hotels. For the airport you need neither: the subway is under the station, and Fukuoka Airport is two stops and about 5 minutes away, for ¥260.
-About a 4-minute read · facts checked 25 November 2026
+About a 4-minute read · facts checked 25 November 2026 · How we check
 📌 Save this: Hakata Station exit cheat sheet. Tap the image to download it to your phone (checked 25 Nov 2026).
 📶 Landing at Fukuoka Airport? A Japan eSIM set up before you fly means maps work the moment you step off the subway at Hakata, before you've found a single sign.
 Which exit for where you're going
@@ -6178,7 +6178,7 @@ Key facts:
 - Rooftop: I-Garden, free, Nov–Feb 10:00–18:00, Mar–Oct 10:00–19:00, eating allowed.
 
 Isetan Shinjuku's B1 food hall opens at 10:00, and if you only buy one unusual thing there, make it something with a date on it: Sasaya Iori's dorayaki (20th to 22nd only), Keito Shindo's shrimp crackers (twice a month), or Tokyo Kitcho's fried prawn heads (mornings, if at all). The famous cakes are there every day. These aren't, so plan around them, then fill the bag with the Isetan-only sweets below.
-About a 4-minute read · facts checked 25 November 2026 · new to depachika? Start with Depachika 101
+About a 4-minute read · facts checked 25 November 2026 · new to depachika? Start with Depachika 101 · How we check
 Would you try it? Six things, strangest first
 1. Kuruma prawn heads, fried to a crunch
 Tokyo Kitcho fries the heads of kuruma prawns until they crack like crisps. It's the part most people throw away, and in Japan it's a prized drinking snack. Isetan's own list of under-the-radar picks says they're "available in the morning, if at all" (Isetan, October 2026). Go at opening time, 10:00.
@@ -6232,7 +6232,7 @@ Key facts:
 - 31 Dec: Chion-in bell watch-only, by advance application, ¥3,000; Kodaiji lets 108 groups ring it (tickets from 22:00). Checked 25 Nov 2026.
 
 December in Kyoto is quiet and local: radish stew at Senbon Shakado on 7–8 December, the year's last flea markets at Toji (21st) and Kitano Tenmangu (25th), and temple bells you can ring yourself on New Year's Eve. If an older guide promised you the Arashiyama Hanatouro lantern path, skip it: Kyoto Prefecture ended it after 2021, and this year's bamboo light-up finished on 8 November. For most visitors we'd plan around one market day and 31 December.
-About a 5-minute read · facts checked 25 November 2026
+About a 5-minute read · facts checked 25 November 2026 · How we check
 December 2026 calendar
 DateWhatWhereCost
 Until 6 DecLast autumn openings and light-upsTofukuji, Hogon-in and othersVaries
@@ -6302,7 +6302,7 @@ Key facts:
 - Takashimaya Kyoto 10:30–20:00, food on B1; Tsuruya Yoshinobu's Kyoto-only yokan 3 bars ¥1,274, keeps about a year.
 
 If you only have half an hour before the Shinkansen, go down to JR Kyoto Isetan's B1. It's inside the station, and you'll find the famous yatsuhashi makers next to Kyoto sweet shops whose cakes only arrive on certain days. Go on a Saturday after 11:00 and you can carry home what Kyoto people actually line up for.
-About a 4-minute read · facts checked 24 November 2026 · new to depachika? Start with Depachika 101
+About a 4-minute read · facts checked 24 November 2026 · new to depachika? Start with Depachika 101 · How we check
 Five pairs: the classic, and the local pick
 1. Yatsuhashi vs Saturday ohagi
 Classic: baked yatsuhashi, the crisp cinnamon cracker shaped like a koto harp. All three big makers, Izutsu, Shogoin and Honke Nishio, have counters on JR Kyoto Isetan B1. At Daimaru, Shogoin's box of 48 is ¥1,296. Local: Isetan's B1 lists set days for famous Kyoto shops. Imanishiken's ohagi (rice cakes wrapped in red-bean paste, made with the shop's own lightly sweet bean paste) come in on Saturdays from 11:00, ¥721 for three (store list, November 2026).
@@ -6360,7 +6360,7 @@ Key facts:
 - Luggage: JR Central smart lockers on the Hachijo side from ¥400 a day; same-day hotel delivery if dropped by 11:00. Checked 25 November 2026.
 
 Kyoto Station has two faces. The Karasuma side (north, the Central exit) is where the city buses, Kyoto Tower, the taxi rank and the Karasuma subway are. The Hachijo side (south) is the Shinkansen side, with Kintetsu trains to Nara and the airport buses. Know which side you need before you tap out, and you skip the long walk across the building with your suitcase.
-About a 4-minute read · facts checked 25 November 2026
+About a 4-minute read · facts checked 25 November 2026 · How we check
 📌 Save this: Kyoto Station exit cheat sheet. Tap the image to download it to your phone (checked 25 Nov 2026).
 🚆 Flying into Kansai Airport? A Haruka ticket booked ahead takes you straight to this station with no change.
 Which exit for where you're going
@@ -6432,7 +6432,7 @@ Key facts:
 - Katsuo-ji: ¥500 adults, 8:00–17:00 weekdays (Saturdays to 18:00). Checked 25 November 2026.
 
 Walk, but flip the direction. There has been no bus between Minoh Falls and Katsuo-ji since Minoh City's weekend trial bus ended in March 2025, so the choice is the trail (about 80 minutes), the road, or a taxi. Our pick: ride Hankyu Bus 30 up to Katsuo-ji from Minoh-Kayano Station, see the daruma temple while you're fresh, then walk downhill past the falls to Hankyu Minoh Station. You climb nothing you don't have to, and you never wait for a bus on a mountain road.
-About a 4-minute read · facts checked 25 November 2026
+About a 4-minute read · facts checked 25 November 2026 · How we check
 Who this walk suits, and who it doesn't
 Good fit
 Walkers who want forest, a waterfall and a temple in one day out of Osaka
@@ -6517,7 +6517,7 @@ Key facts:
 - From Nagoya: direct Meitetsu bus from Meitetsu Bus Center, about 30–35 min, ¥1,200 one way until 13 Dec 2026. Checked 25 November 2026.
 
 Nabana no Sato's winter lights run from 17 October 2026 to 31 May 2027, so any evening this winter works except 6–7 January. In December a ticket is ¥3,000 in advance (¥3,200 at the gate), and ¥1,000 of that comes back as a voucher for food and shopping inside. From Nagoya it is a 30–35 minute direct bus; from Osaka it's a long but doable evening with Kintetsu's set ticket. If you can, go on a weekday and skip 23–25 December, when prices rise to ¥5,500.
-About a 4-minute read · facts checked 25 November 2026
+About a 4-minute read · facts checked 25 November 2026 · How we check
 2026–27 dates and prices at a glance
 DatesAdvance / gateIncluded
 17 Oct–20 Nov 2026¥2,500 / ¥2,700¥1,000 voucher, Begonia Garden
@@ -6580,7 +6580,7 @@ Key facts:
 - Hankyu Umeda Christmas Market: 18 Nov–25 Dec, 9F; the event hall ends 20 Dec; store 10:00–20:00.
 
 All three of Osaka's Christmas markets are free to walk into in 2026, and all three run until 25 December. Tenshiba, in Tennoji Park, is the big one: 15 food stalls, three giant trees and a tunnel of lights framing Abeno Harukas. Umeda Sky Building pairs a ten-hut market with a 25 m LED tree that puts on a light show every half hour. Hankyu Umeda brings about 120 brands indoors to its 9th floor. We suggest Tenshiba for the full market night, and Umeda Sky if you only have one evening near Osaka Station.
-About a 7-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December
+About a 7-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December · How we check
 The three markets compared
 Market2026 datesHoursEntryMugBest for
 Tenshiba, Tennoji20 Nov–25 Dec11:00–21:00 (21:30 from 19 Dec)Free¥1,000The full market night
@@ -6684,7 +6684,7 @@ Key facts:
 - Sankaku Market: 1 min from JR Otaru, 6:00–17:00; Takinami Shokudo 7:00–17:00, closed 1 Jan.
 
 From December to February we'd do Otaru as a half day: leave Sapporo after lunch, and the canal's gas lamps are lit by about four. From late spring to early autumn sunset comes after seven, so the lit canal, a proper sushi dinner and an unhurried market breakfast make a night worth it. The train is only 41 minutes and ¥800, so the question is really about light and dinner, not distance.
-About a 5-minute read · facts checked 25 November 2026
+About a 5-minute read · facts checked 25 November 2026 · How we check
 Who each plan suits
 Half day works if…
 You're visiting in winter: Sapporo's sunset is about 16:00 all December
@@ -6765,7 +6765,7 @@ Key facts:
 - Checked 25 November 2026.
 
 December is when Sapporo's Odori Park does two things at once: the Sapporo White Illumination (its 46th year) lights the park, and the Munich Christmas Market (its 25th) fills the first two blocks with wooden huts and hot wine. Both run from 20 November to 25 December 2026, so a trip before Christmas gets you both in one walk. After the 25th the market packs up, but the street lights carry on into February and March.
-About a 4-minute read · facts checked 25 November 2026
+About a 4-minute read · facts checked 25 November 2026 · How we check
 2026 dates at a glance
 WhatDatesWhere
 Munich Christmas Market20 Nov–25 Dec, 11:00–21:00Odori Park 1- and 2-chome
@@ -6841,7 +6841,7 @@ Key facts:
 - Buses: the station bus terminal closed on 30 Sep 2023; buses use temporary street stops around the South exit. Checked 25 November 2026.
 
 Most travellers want the South exit: it faces the city, Daimaru and Stellar Place, and leads down to Chi-Ka-Ho, the underground walkway that takes you to Odori in about 10 minutes without stepping into the snow. The North exit is for Hokkaido University and the tour buses. One thing has changed for good: the station bus terminal closed in 2023, so buses now leave from street stops around the South exit.
-About a 4-minute read · facts checked 25 November 2026
+About a 4-minute read · facts checked 25 November 2026 · How we check
 📌 Save this: Sapporo Station exit cheat sheet. Tap the image to download it to your phone (checked 25 Nov 2026).
 🚆 Arriving at New Chitose? A reserved seat on the Rapid Airport saves standing with your suitcase for 37 minutes on a busy afternoon train.
 Which exit for where you're going
@@ -6913,7 +6913,7 @@ Key facts:
 - Stay by traveller: early Shinkansen → remm Shin-Osaka (directly connected to the Shinkansen Central gate); families → Courtyard by Marriott Shin-Osaka Station (1 min, rooms from 30 m²); budget with a bath → Via Inn Shin-Osaka (3 min from the JR East Exit).
 
 They are not the same station: every Shinkansen stops at Shin-Osaka, none at Osaka Station (Umeda), and the JR hop between them takes 4 minutes and costs ¥180. Our rule: sleep at Shin-Osaka for one night and an early Shinkansen; sleep at Osaka Station (Umeda) for three nights or more, when your evenings and day trips matter more than the bullet train.
-About a 5-minute read · facts checked 25 November 2026
+About a 5-minute read · facts checked 25 November 2026 · How we check
 📌 Save this: Shin-Osaka Station exit cheat sheet. Tap the image to download it to your phone (checked 26 Nov 2026).
 Who a base at Shin-Osaka suits, and who it doesn't
 Good fit
@@ -7002,7 +7002,7 @@ Key facts:
 - Every market here ends on 25 December (Ebisu's lights stay until 11 Jan 2027).
 
 Seven of the nine big Christmas markets in and around Tokyo are free to walk into this year; you pay only for what you eat and drink. The two that charge are the Tokyo Christmas Market, which opens at Shiba Park on 4 December under Tokyo Tower and is the most German of them all, and Yokohama Red Brick. For one evening we'd pair Shiba Park with the free markets at Tokyo Tower and Azabudai Hills, all in one corner of Minato. Every market on this page ends on 25 December.
-About a 7-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December
+About a 7-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December · How we check
 Latest (26 Nov): the organisers have temporarily closed the Shin-Toyosu venue of the Tokyo Christmas Market while a permit issue for on-site equipment is checked. Tickets for 26 November are refunded, and the reopening date will be posted on tokyochristmas.net. The Shiba Park venue is still due to open on 4 December.
 All nine markets at a glance
 Market2026 datesHoursEntryBest for
@@ -7112,7 +7112,7 @@ Key facts:
 - Sample prices: Booking.com, one room for two adults, Wednesday 13 January 2027, taxes included, checked 24 November 2026.
 
 For about ¥12,000 a night for two, you can sleep in Osaka with a free hot-spring bath and a free bowl of ramen at 9:30 pm, or a free breakfast every morning, or a lounge that pours free drinks until 9 pm. Spend about ¥18,000 and you get a rooftop bath or a hotel three minutes from JR Osaka Station. Below are the eight we'd book, what makes each one different, and what we saw them cost on a real night.
-About a 6-minute read · facts and sample prices checked 24 November 2026
+About a 6-minute read · facts and sample prices checked 24 November 2026 · How we check
 Pick in 10 seconds
 If you want…BookSample night
 Free drinks, low priceHotel Elcient Osaka Umeda≈ ¥9,600
@@ -7243,7 +7243,7 @@ Key facts:
 - Taxi: about 60 min and from about ¥17,000 (JR Hokkaido); only worth it for onward trips or snow days. Checked 24 Nov 2026.
 
 Take the JR Rapid Airport train: it's 33 to 43 minutes to Sapporo Station for ¥1,230, runs six times an hour in the daytime, and you just tap Suica at the gate. The airport bus (¥1,500) is the better pick when it stops outside your hotel in Odori or Susukino and you'd rather not drag a suitcase through a station. A car or taxi only makes sense if Sapporo isn't your final stop, or on a snow day when trains stop.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who the train suits, and who it doesn't
 Train is right for
 Hotels near Sapporo Station, Shin-Sapporo or along the subway
@@ -7253,7 +7253,7 @@ Think about the bus or a car if
 Your hotel is a named bus stop in Odori or Susukino
 You have more than two big bags each (the train limit)
 You're driving on to Niseko, Furano or the countryside anyway
-🎫 How to bookJapan eSIM on KlookSet it up before you fly so maps work the moment you land.
+How to bookJapan eSIM on KlookSet it up before you fly so maps work the moment you land.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Three ways into the city
 A · JR Rapid Airport
@@ -7334,7 +7334,7 @@ Key facts:
 - Yatai: about 100 street stalls, mainly in Nakasu and Tenjin, open from about 6 pm, most seat about 10, and may stay shut in stormy weather.
 
 For most first trips we'd stay in Hakata: the airport is 5 minutes away by subway and Kyushu's biggest station is downstairs for day trips. Pick Tenjin if shopping and Dazaifu are the plan, and Nakasu-Kawabata, between the two, if your evenings will be spent at the yatai food stalls by the river. All three sit on one subway line, so the choice is about your mornings and nights, not about being stuck.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who Fukuoka suits, and who it doesn't
 Good fit
 Short trips: almost no time lost between plane and hotel
@@ -7408,7 +7408,7 @@ Key facts:
 - Hakone Yuryo, about 3 minutes by free shuttle from Hakone-Yumoto Station: 19 private open-air bath rooms, from ¥10,400 for two for 120 minutes on weekdays.
 
 If what you want is hot-spring water with nobody else in it, don't assume the "room with open-air bath" is the answer. At one Gora ryokan we checked, that room costs ¥12,600 more for two and its bath is heated tap water, while the inn's real onsen private bath is ¥3,600 for 50 minutes. Our pick for most couples: a standard ryokan room plus a booked private bath, or a two-hour private bath room in Yumoto if the bath matters more than the room.
-About a 5-minute read · facts checked 24 November 2026 · sample prices for Wednesday 16 December 2026, 2 adults
+About a 5-minute read · facts checked 24 November 2026 · sample prices for Wednesday 16 December 2026, 2 adults · How we check
 Who this suits, and who it doesn't
 Good fit
 Couples or families who want to bathe together (shared baths are split by gender)
@@ -7495,7 +7495,7 @@ Key facts:
 - Benten Bridge: a flat 389 m walk from the shore to the island.
 
 Yes, Enoshima works for someone who walks happily but hates long stair climbs, as long as you plan it in one direction. Our pick: ride the Escar escalators up (¥500), walk on across the top and down to the rocks at Chigogafuchi, then take the little Benten-maru boat back to the bridge, so you never climb back over the island. If the sea is rough and the boat isn't running, keep it to the lower island and the shore instead.
-About a 6-minute read · facts checked 24 November 2026
+About a 6-minute read · facts checked 24 November 2026 · How we check
 Who this plan suits, and who it doesn't
 Good fit
 Parents or partners who can walk an hour on the flat but tire on long stairways
@@ -7579,7 +7579,7 @@ Key facts:
 - Light: sunrise in Kyoto is about 6:40 in late November and about 7:05 at the end of December; sunset about 16:45–16:55.
 
 Go at dawn. The grounds never close and entry is free, the first JR local leaves Kyoto Station at 5:33 on weekdays, and the gates are far quieter before the day crowds build from around nine. Climb to Yotsutsuji, about 30–45 minutes up, for the view over southern Kyoto, then come down for breakfast at the gate. The afternoon works only if you're willing to climb past the crowds, and after dark is for the lit lower torii, not the mountain.
-About a 6-minute read · facts checked 24 November 2026
+About a 6-minute read · facts checked 24 November 2026 · How we check
 Who a dawn visit suits, and who it doesn't
 Good fit
 Photographers who want torii without people in them
@@ -7665,7 +7665,7 @@ Key facts:
 - Ropeway works: Owakudani–Sounzan suspended 7–24 December 2026 and Togendai–Owakudani 12 January–26 February 2027; it also stops in strong wind.
 
 Ride the Hakone Ropeway once, for the views over Owakudani's steam vents, and use the bus for everything else. From Gora Station, two short Tozan bus rides reach Moto-Hakone on Lake Ashi in 20 to 30 minutes for ¥910, a short walk from Hakone Shrine's lakeside torii, and the Freepass covers them. Most visitors only know the cable car, ropeway and boat loop; knowing the bus lets you do the views one way and come back fast.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who the ropeway suits, and who should just take the bus
 Ride the ropeway if
 It's your first Hakone visit and you want Owakudani's steam and the high views
@@ -7755,7 +7755,7 @@ Key facts:
 - Every Miyajima visitor pays a ¥100 visitor tax; Itsukushima Shrine entry is ¥300.
 
 Sleep near Hiroshima Station and be at the Peace Memorial Museum when it opens at 7:30 (book that slot online). Then hop on the JR Sanyo Line and the JR ferry. You're on Miyajima about 45 minutes after leaving the station, and the JR Pass covers both. Skip the tram this time: it's only ¥240, but it takes over an hour. One last thing before you fix the day: open the Miyajima tide table. Below about 100 cm, you can walk out to the torii. Above about 250 cm, it floats.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who the one-day plan suits, and who it doesn't
 Good fit
 First visits on a Kansai–Kyushu trip with one day to spare
@@ -7847,7 +7847,7 @@ Key facts:
 - Tsurugaoka Hachimangu keeps its gates open until 20:00, so it works as the last stop.
 
 Yes, a noon start works if you stay in one area: take the 11:36 from Tokyo and you're in Kamakura at 12:33, no change. Do the Great Buddha and Hasedera first, because both stop letting people in around 16:30–16:45, then ride the Enoden to Inamuragasaki for sunset. Finish at Tsurugaoka Hachimangu, which keeps its gates open until 20:00. Trying to fit in Kita-Kamakura's temples as well is what turns a relaxed afternoon into a rush.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who a noon start suits, and who it doesn't
 Good fit
 A slow morning in Tokyo, then one well-paced afternoon
@@ -7941,7 +7941,7 @@ Key facts:
 - Cheapest: Nankai, Sakaisuji subway and the Hankyu Kyoto Line to Karasuma or Kyoto-kawaramachi, about ¥1,670 and 1 h 50 min, best for light packers staying near Shijo.
 
 For most first-time arrivals we'd take the JR Haruka: about 75 to 80 minutes from the airport to Kyoto Station with no change, and ¥2,700 on the visitor one-way ticket. Pick the limousine bus (¥2,800) if you land late, because it runs until 23:20 while the last Haruka leaves at 22:16, or if you want your suitcases in the hold. Go via Osaka on ordinary trains only if your hotel is near Shijo or Kawaramachi and you travel light: it's the cheapest, but it means changes.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who the Haruka suits, and who it doesn't
 Haruka is right for
 Hotels around Kyoto Station, or anywhere you'll reach by taxi or subway from there
@@ -7951,7 +7951,7 @@ Think about the bus or Hankyu if
 Your flight lands after about 21:30 and immigration is slow
 You have more cases than hands: the bus takes them in the hold
 Your hotel is on Shijo-dori and you'd rather not change at Kyoto Station
-🎫 How to bookHARUKA tickets on KlookBuy online and pick up at the airport, or just use the ticket machines at Kansai Airport station.
+How to bookHARUKA tickets on KlookBuy online and pick up at the airport, or just use the ticket machines at Kansai Airport station.
 Japan eSIM on KlookSet it up before you fly so maps work the moment you land.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 The three ways in
@@ -8027,7 +8027,7 @@ Key facts:
 - Suits: 2–4 night trips centred on Naha, Shuri and the markets; families changing hotels often or beach-focused trips do better with a car. Checked 24 Nov 2026.
 
 For most first trips we'd stay near Kokusai-dori, between Prefectural Office and Makishi stations, and skip the car while you're in Naha. The Yui Rail monorail gets you from the airport in 13 to 16 minutes (¥290–¥320) and on to Shuri Castle in 11 more. Rent a car only for the days you head north. Churaumi Aquarium is about two hours by car from the airport, against about three by express bus.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who a car-free Naha base suits, and who it doesn't
 Good fit
 Short trips of 2–4 nights centred on Naha, Shuri and the markets
@@ -8101,7 +8101,7 @@ Key facts:
 - Stay by traveller: airport by train → Swissotel Nankai Osaka (on top of Nankai Namba); airport bus, Nara or Kobe → Hotel Monterey Grasmere Osaka (1 min from JR Namba); nights out → Cross Hotel Osaka (3 min from Exit 14); rainy days and laundry → Namba Oriental Hotel (30 s from Namba Walk B21).
 
 "Namba Station" is really four stations: Osaka Metro Namba (the subway), Nankai Namba (trains to Kansai Airport), Osaka-Namba (Kintetsu to Nara and Hanshin to Kobe) and JR Namba. They are linked on foot, mostly underground, so pick by your train line, then by the exit for where you are going. For your hotel, match it to how you will reach the airport: rapi:t people sleep near Nankai, bus people near JR Namba.
-About a 5-minute read · facts checked 24 November 2026
+About a 5-minute read · facts checked 24 November 2026 · How we check
 📌 Save this: Namba Station exit cheat sheet. Tap the image to download it to your phone (checked 26 Nov 2026).
 Who a base at Namba Station suits, and who it doesn't
 Good fit
@@ -8193,7 +8193,7 @@ Key facts:
 - Evening: Nara's official evening course goes Nigatsudo for sunset → Sarusawa Pond → The Bar at Nara Hotel (18:00–23:00).
 
 A day trip is enough for Nara's big three: Todaiji's Great Buddha, Kasuga Taisha and the deer park are all a walk from Kintetsu-Nara Station, and in winter they close around 17:00. Stay one night if you want what a day trip misses: sunset from the free hillside veranda of Nigatsudo, Naramachi's old streets in the evening, and the park again the next morning, unhurried. Our pick for a first visit: Kintetsu from Osaka or Kyoto, out early, and one night if you're moving between the two cities anyway.
-About a 6-minute read · facts checked 24 November 2026
+About a 6-minute read · facts checked 24 November 2026 · How we check
 Who a night in Nara suits, and who it doesn't
 Good fit
 Travellers moving Kyoto → Osaka (or back): Nara sits between them on Kintetsu
@@ -8282,7 +8282,7 @@ Key facts:
 - Stay by traveller: HARUKA arrivals → Osaka Station Hotel (West Gate); early trains → Hotel Granvia Osaka (Central Gate); families → Hotel Hankyu RESPIRE (3 min from the 3rd-floor bridge gate); budget → Nakazakicho, 800 m east.
 
 Yes, it is the same place. JR calls its station Osaka Station; the private railways and the subway call theirs Umeda or Osaka-umeda. They form one hub you can walk across, so the station you need depends only on your train line. For your hotel, the side matters more than the name: pick the side your trains and airport bus use, and you skip the maze with your luggage.
-About a 5-minute read · facts checked 24 November 2026
+About a 5-minute read · facts checked 24 November 2026 · How we check
 📌 Save this: Osaka Station / Umeda gate cheat sheet. Tap the image to download it to your phone (checked 26 Nov 2026).
 Who a base at Osaka Station suits, and who it doesn't
 Good fit
@@ -8370,7 +8370,7 @@ Key facts:
 - Ganso Ramen Yokocho in Susukino is a 42-metre alley with 17 miso ramen shops; Keyaki, 3 minutes from Susukino Station, is open 10:00 to 2:00 every day.
 
 For a seafood breakfast, we'd go to the Curb Market, next to Sapporo's central wholesale market and about 20 minutes from Odori, rather than the better-known Nijo Market downtown. For soup curry, head to a basement off Odori (Garaku) or ride out to Kotoni, where people actually live. For ramen, do what Susukino does: finish the night with a bowl, in the famous alley or at Keyaki around the corner, open until 2 a.m.
-About a 4-minute read · facts checked 24 November 2026
+About a 4-minute read · facts checked 24 November 2026 · How we check
 Who this food plan suits, and who it doesn't
 Good fit
 Food-first travellers with two or three days in Sapporo
@@ -8465,7 +8465,7 @@ Key facts:
 - Kyoto accommodation tax from 1 Mar 2026: ¥200–¥10,000 per person per night by room price.
 
 For most first trips we'd stay around Shijo-Karasuma: the subway reaches Kyoto Station in 3 minutes (¥220), Kawaramachi and Nishiki Market are one stop or a short walk away, and Hankyu runs to Arashiyama in about 27 minutes. Choose Kyoto Station if you'll do JR day trips or arrive late with luggage. Choose Kawaramachi/Gion if evening walks in old Kyoto are the reason you came.
-About a 4-minute read · facts checked 23 November 2026
+About a 4-minute read · facts checked 23 November 2026 · How we check
 Before you choose: buses or trains?
 A city bus is a flat ¥230, but Kyoto's own tourism site warns that routes like the 205 (to Kinkaku-ji) and 206 (towards Kiyomizu-dera) get very crowded in season, and it recommends trains and the subway. So we'd base yourself near the lines you'll actually use. A Subway 1-Day Pass is ¥800; the Subway & Bus 1-Day Pass is ¥1,100 and covers only the calendar day you start it, not 24 hours.
 Rail-first suits
@@ -8542,7 +8542,7 @@ Key facts:
 - Sapporo Snow Festival 2027 runs 4–11 February in Odori Park and Susukino, so those areas book up first.
 
 For most first trips we'd stay in Odori: it sits in the middle, about 10 minutes underground from Sapporo Station and one subway stop from Susukino, next to Odori Park and Nijo Market. Pick Sapporo Station if you have early trains, day trips or big luggage (the airport train is 33 minutes at the fastest). Pick Susukino if dinner and a late drink are the point of the trip.
-About a 4-minute read · facts checked 23 November 2026
+About a 4-minute read · facts checked 23 November 2026 · How we check
 The short version
 Easy wins
 The centre is small: Sapporo Station to Susukino is about 1.5 km
@@ -8617,7 +8617,7 @@ Key facts:
 - December 2026: Owakudani–Sounzan runs as a replacement bus 7–24 Dec; the Freepass is valid on it.
 
 If your Hakone night is really about the ryokan, skip the Freepass. Shinjuku to Gora and back, plus a short hop to the Open-Air Museum, costs ¥3,662 in single fares. The pass is ¥7,100. It only pays when you add the ropeway and the Lake Ashi boat to your two days: that loop costs ¥8,272 in singles, so the pass saves about ¥1,170 and gets you into Gora Park free. Arriving by Shinkansen? Buy the cheaper Odawara version, or none at all.
-About a 4-minute read · fares for Wed 16 Dec 2026, adult IC fares · facts checked 23 November 2026
+About a 4-minute read · fares for Wed 16 Dec 2026, adult IC fares · facts checked 23 November 2026 · How we check
 Who the pass suits, and who it doesn't
 Buy the Freepass
 You'll ride the ropeway and the pirate ship on day two
@@ -8702,7 +8702,7 @@ Key facts:
 - Who each suits: Yumoto for late arrivals and early departures with luggage; Gora if the day is the Open-Air Museum or the ropeway; Lake Ashi for a morning on the water.
 
 For one car-free night we suggest Hakone-Yumoto if you arrive after about 17:00 or leave early: the Romancecar ends there, our sample hotel is 150 m from the platform (¥16,800 for two) and dinner runs to a 21:30 last order. Choose Gora (¥18,540 with breakfast, 100 m from the station) if your day is the Open-Air Museum or the ropeway side. Choose Lake Ashi (¥18,225 with breakfast and a lake view) only if you'll be there by mid-afternoon: the last weekday bus up from Yumoto is 20:48 and lakeside kitchens close early.
-Booking.com, Hakone Navi timetables, Odakyu Hakone and Jorudan · sample night Wed 16–Thu 17 Dec 2026, 2 adults · checked 23 November 2026
+Booking.com, Hakone Navi timetables, Odakyu Hakone and Jorudan · sample night Wed 16–Thu 17 Dec 2026, 2 adults · checked 23 November 2026 · How we check
 Answer A · Hakone-Yumoto
 Off the train and into the room in minutes
 ¥16,800 · 150 m
@@ -8773,7 +8773,7 @@ Key facts:
 - Late arrival: Kinosuke, 2 minutes from Hakone-Yumoto Station, serves dinner 17:30–22:00 (last order 21:30), closed Mondays.
 
 For a ryokan in Gora whose check-in closes at 18:00, we suggest the 15:00 Romancecar from Shinjuku: it reaches Gora at 17:03 with one change and leaves about an hour to spare. Want a stop first? Take the 10:00 Romancecar, spend the afternoon at the Hakone Open-Air Museum and leave it by 16:50. Can't leave Tokyo until evening? Skip the dinner plan: book a room-only hotel by Hakone-Yumoto Station and eat at a grill 2 minutes away, last orders 21:30.
-Booking.com, Jalan, Jorudan timetables, the museum and Hakone Navi · sample day Wed 16 Dec 2026, 2 adults · checked 23 November 2026
+Booking.com, Jalan, Jorudan timetables, the museum and Hakone Navi · sample day Wed 16 Dec 2026, 2 adults · checked 23 November 2026 · How we check
 Answer A · Go straight there
 The 15:00 Romancecar, and the ryokan collects you
 Gora 17:03 · ¥2,871
@@ -8844,7 +8844,7 @@ Key facts:
 - The Fujikyu sightseeing bus 2DAYPASS is ¥2,000, only ¥500 more than the 1-day pass, so a night at the lake gives a second morning to see Fuji.
 
 If you have a spare day and refundable bookings, we suggest moving the trip: decide the evening before, using the forecast and Yamanashi's official live Fuji cameras. An unused JR reserved ticket can be changed once for free before departure, and the lakeside hotel we checked cancels free until the day before. No spare day? Go anyway with a plan that doesn't need the mountain: the Itchiku Kubota Art Museum (¥1,500) and a bowl of hoto (¥1,210). Already booked a night? Keep it: you get the next morning as a second chance.
-Yamanashi Tourism Organization, JR East, kosokubus.com, Booking.com, the museum and Yamanashi's tourism site · sample night Wed 16 Dec 2026 · checked 23 November 2026
+Yamanashi Tourism Organization, JR East, kosokubus.com, Booking.com, the museum and Yamanashi's tourism site · sample night Wed 16 Dec 2026 · checked 23 November 2026 · How we check
 Answer A · Flexible date
 Move it, but only if the bookings let you
 Decide the evening before
@@ -8917,7 +8917,7 @@ Key facts:
 - The Red Line sightseeing bus reaches Oishi Park in 27 minutes and runs every 15 minutes.
 
 Half a day gets you one stretch of shore and lunch. Not the whole lake: that's about 20 km around, just under 2 hours of riding before you stop for anything. On the 14:58 Fuji Excursion back? We'd ride from the station to the Kawaguchiko Ohashi Bridge and back, then eat. Catching the 16:48 instead? Then you have time to ride the north shore to Oishi Park and have lunch there. And if it's windy, wet or tight on time, leave the bike. The Red Line bus gets to Oishi Park in 27 minutes and comes every 15 minutes.
-Q-BIKE (Fujikyu Railway), Fujikyu Bus, Fujikyu Railway, Yamanashi Tourism Organization · December 2026 weekday times · checked 23 November 2026
+Q-BIKE (Fujikyu Railway), Fujikyu Bus, Fujikyu Railway, Yamanashi Tourism Organization · December 2026 weekday times · checked 23 November 2026 · How we check
 Answer A · Short ride
 Station to the bridge and back, then lunch
 About 2 hours · ¥2,200
@@ -8986,7 +8986,7 @@ Key facts:
 - Our pick: the bus with one big case each; the train when you must arrive by a set time.
 
 With one big suitcase each, we suggest the highway bus from Busta Shinjuku: ¥2,000 online, the case rides free in the hold, and buses run from 6:45 to 22:25. Take the Fuji Excursion train (¥4,200) when you must arrive by a set time, such as a weekend, a holiday or a booked tour, because trains do not sit in traffic. If its seats are gone, or you leave after 10:30, the Kaiji to Otsuki plus a Fujikyu local runs all day with one change.
-Fujikyu Bus, Fujikyu Railway, JR East · December 2026 weekday timetables · checked 23 November 2026
+Fujikyu Bus, Fujikyu Railway, JR East · December 2026 weekday timetables · checked 23 November 2026 · How we check
 Answer A · Highway bus
 Busta Shinjuku: the case goes under the bus
 ¥2,000 · about 1 h 45 min
@@ -9055,7 +9055,7 @@ Key facts:
 - Free option: a ¥14,910 lakeside twin and a dawn walk to the Kawaguchiko Ohashi Bridge and Ubuyagasaki, about 1.6 km north of Kawaguchiko Station.
 
 Only one thing guarantees Fuji from your bed: a room type whose name says "Mt. Fuji View". The hotel's name does not, and neither does a room "selected at check-in". On Wed 16 Dec 2026 the named Fuji room at Fuji View Hotel cost ¥8,280 more than the same-size garden-view room. If the view matters more than the bed, we suggest a ¥14,910 twin by the lake and a walk to the Kawaguchiko Ohashi Bridge at first light, which costs nothing.
-Booking.com, Jalan, Ikyu, Toyoko Inn and the Fujikawaguchiko Tourism Association · sample night Wed 16 Dec 2026, 2 adults · checked 23 November 2026
+Booking.com, Jalan, Ikyu, Toyoko Inn and the Fujikawaguchiko Tourism Association · sample night Wed 16 Dec 2026, 2 adults · checked 23 November 2026 · How we check
 Answer A · The room view
 Buy the room type, not the hotel name
 +¥8,280 for two
@@ -9126,7 +9126,7 @@ Key facts:
 - Dawn without a car: the 05:49 Fujikyu train from Kawaguchiko reaches Shimoyoshida at 06:03; Chureito Pagoda is about a 10-min walk plus 398 steps. Checked 23 Nov 2026.
 
 Without a car, we suggest one of two ends, not the middle. If the budget allows, book a lakeside ryokan with dinner and a room sold as "Mt. Fuji view": dinner is in the building and Fuji is outside the window at dawn (¥57,200 for two with both meals on our sample night). On a budget, sleep by Kawaguchiko Station (¥13,200), eat by about 18:00, and take the 05:49 train to the pagoda viewpoint. The north shore on its own is the hard one: the last bus out there leaves the station at 17:45.
-Booking.com, Fujikyu Bus, JR East and Tabelog · sample night Wed 16 Dec 2026, 2 adults · checked 23 November 2026
+Booking.com, Fujikyu Bus, JR East and Tabelog · sample night Wed 16 Dec 2026, 2 adults · checked 23 November 2026 · How we check
 Answer A · Station area
 Sleep by the station, eat early, take the first train
 ¥13,200 · dinner by 19:00
@@ -9198,7 +9198,7 @@ Key facts:
 - Our pick: forward Tokyo → Kyoto and spend the Hakone night with a small bag; you never touch the case between the two cities.
 
 For a one-night stop, we suggest sending the suitcase straight from Tokyo to your Kyoto hotel and travelling through Hakone with a small overnight bag. Yamato's own search shows a case sent from Shinjuku on Tue 15 Dec arriving in central Kyoto on Wed 16 Dec, and a large case up to 160 cm costs ¥3,160. If you must have it in Hakone, hand it to the luggage desk at Hakone-Yumoto by noon (¥1,500–2,500). If you change trains at Odawara both ways, a large locker there is about ¥1,600 for the night.
-Yamato Transport, Hakone Tozan Bus and JR East locker pages · sample trip Tokyo 15 Dec → Hakone → Kyoto 16 Dec 2026 · checked 23 November 2026
+Yamato Transport, Hakone Tozan Bus and JR East locker pages · sample trip Tokyo 15 Dec → Hakone → Kyoto 16 Dec 2026 · checked 23 November 2026 · How we check
 Answer A · Forward it
 Send it from Tokyo to Kyoto, skip Hakone entirely
 ¥3,160 · next day
@@ -9267,7 +9267,7 @@ Key facts:
 - Thu 17 Dec 2026, 2 adults + child of 6 (Booking.com, checked 23 Nov 2026): Sheraton Grande Tokyo Bay ¥40,000, Hilton Tokyo Bay ¥43,505, Hotel Okura Tokyo Bay ¥40,117.
 
 If the room is at one of the six Disney hotels, we suggest the night before: their early entry, Happy Entry, works on every day of your stay except the day you check in. If it is an Official Hotel such as the Hilton or Sheraton, there is no early entry either way, so we'd spend the night after, when the park closes at 21:00 and a tired child is one monorail ride and a free shuttle from bed. And if your Tokyo hotel is near the Keiyo Line, keeping it can cost about the same.
-Tokyo Disney Resort official pages and Booking.com · park day Thu 17 Dec 2026, 2 adults + 1 child aged 6 · checked 23 November 2026
+Tokyo Disney Resort official pages and Booking.com · park day Thu 17 Dec 2026, 2 adults + 1 child aged 6 · checked 23 November 2026 · How we check
 Answer A · The night before
 Sleep there first, if it's a Disney hotel
 Happy Entry: 15 min early
@@ -9338,7 +9338,7 @@ Key facts:
 - Kiyosumi Gardens opens at 9:00 (last entry 16:30, ¥150).
 
 Yes, it works as a base for 7 a.m. starts, if you pick the right hotel. The famous coffee does not open early: Blue Bottle opens at 8:00. For a fixed 7:00 departure we suggest a hotel above the station with breakfast from 6:30, then the 07:05 train, which starts at Kiyosumi-Shirakawa and reaches Shibuya at 07:28. Want a café breakfast at 7:00? The riverside CLANN opens then, but it is a 10-minute walk from the station.
-Sample weekday Wed 16 Dec 2026 · official café, garden and hotel pages, Booking.com, Jorudan · checked 23 November 2026
+Sample weekday Wed 16 Dec 2026 · official café, garden and hotel pages, Booking.com, Jorudan · checked 23 November 2026 · How we check
 Answer A · A named place serving at seven
 CLANN BY THE RIVER
 Opens 7:00 · 10 min from Exit A3
@@ -9409,7 +9409,7 @@ Key facts:
 - Ueno: JR East lists 13 locker sites inside JR Ueno, incl. 20 LL and 56 L lockers outside the Shinobazu gate and 119 L in the Shinobazu gate passage.
 
 If you land early, we suggest booking a hotel with a 24-hour front desk that says in its FAQ it keeps bags before check-in: you drop them at 8 a.m. and walk away. A self check-in apartment usually cannot take them; the one we checked opens its doors at 16:00. Then a station locker is the fallback: a large one at a JR station costs about ¥900–1,000 a day, and Ueno alone has hundreds.
-Hotel FAQ, Booking.com listing and JR East locker guides · sample stay Wed 16 Dec 2026 · checked 23 November 2026
+Hotel FAQ, Booking.com listing and JR East locker guides · sample stay Wed 16 Dec 2026 · checked 23 November 2026 · How we check
 Answer A · A staffed hotel
 Drop the bags at the front desk
 Free · 24-hour desk
@@ -9478,7 +9478,7 @@ Key facts:
 - Our pick for two people living out of two big suitcases: the bigger room one area farther out.
 
 For two people opening two suitcases, we suggest the bigger room farther out. On Wed 16 Dec 2026 a 25 m² flat in Kinshicho was ¥10,968 for 2 adults, while the only room under budget at our Ueno hotel was a 13.8 m² double at ¥15,250. The twin at the same hotel was 18.4 m² but ¥19,650, and its second bed takes most of the extra space. Kinshicho added no time to Shinjuku or Shibuya.
-Wed 16 – Thu 17 Dec 2026, 2 adults, prices including taxes on Booking.com · floor plans from the hotel's official site · checked 23 November 2026
+Wed 16 – Thu 17 Dec 2026, 2 adults, prices including taxes on Booking.com · floor plans from the hotel's official site · checked 23 November 2026 · How we check
 Answer A · The double: what the plan really shows
 ICI HOTEL Ueno Shin Okachimachi, double
 ¥15,250 · 13.80 m²
@@ -9550,7 +9550,7 @@ Key facts:
 - First Skyliner: Nippori 05:25, Terminal 1 06:03. The 9h nine hours capsule hotel connected to Terminal 2 started at ¥7,000 per person.
 
 For an 08:30 arrival at Narita, stay in Shinjuku: leave at 07:13, change once at Nippori, and Skyliner 15 has you at Terminal 1 at 08:27. Moving to Nippori lets you board that same train at 07:45, only 32 minutes more sleep, and the move costs about that much the evening before. Sleep at the airport only when you need to be there before the first Skyliner arrives at 06:03.
-Sample departure morning Thu 17 Dec 2026, last night Wed 16 Dec · Jorudan, nine hours, Narita Airport and Booking.com, checked 23 November 2026
+Sample departure morning Thu 17 Dec 2026, last night Wed 16 Dec · Jorudan, nine hours, Narita Airport and Booking.com, checked 23 November 2026 · How we check
 Answer A · Stay put in Shinjuku
 Out of the hotel by about 7:00
 07:13 → 08:27 · ¥2,840
@@ -9620,7 +9620,7 @@ Key facts:
 - Getting home: the last JR Yamanote train left Shibuya at 00:48 for Ebisu (¥160); a taxi is about 2.7 km, roughly ¥1,300 before surcharges.
 
 You do not need to pay more. On Wed 16 Dec 2026 a double for 2 adults at Shibuya Granbell, on a side street in Sakuragaoka that reviewers keep calling quiet, was ¥23,800, about a 9-minute walk from a late dinner in central Shibuya. A hotel in the Udagawacho nightlife area was ¥29,045 and an Ebisu hotel ¥31,293, all including taxes. In the nightlife-area hotel, the noise reviewers mentioned came from the lift and the neighbours, not the street.
-Wed 16 – Thu 17 Dec 2026, 2 adults, Booking.com · late-dinner reference: ICHIRAN Shibuya (open 24 hours) · checked 23 November 2026
+Wed 16 – Thu 17 Dec 2026, 2 adults, Booking.com · late-dinner reference: ICHIRAN Shibuya (open 24 hours) · checked 23 November 2026 · How we check
 Answer A · Same hotel: which rooms are actually loud?
 Shibuya Tobu Hotel, Udagawacho
 ¥29,045 · ≈320 m from dinner
@@ -9693,7 +9693,7 @@ Key facts:
 - Lift: the Ginza Line's Asakusa Exit 1 has a lift.
 
 From Narita you arrive at the Toei Asakusa Line station: Keisei's Access Express runs straight through, 70 minutes for ¥1,380 with no change. A hotel advertised "3 minutes from Asakusa Station" may mean the Tsukuba Express station instead, which no Narita train reaches directly. For the TX-side hotel we traced, that is about 670 m with your bags on day one, then a genuinely handy base for the next two mornings.
-Traced for Hotel Trend Asakusa Annex, Mon 14 – Thu 17 Dec 2026, 2 adults · Jorudan, Jalan, Booking.com and OpenStreetMap, checked 23 November 2026
+Traced for Hotel Trend Asakusa Annex, Mon 14 – Thu 17 Dec 2026, 2 adults · Jorudan, Jalan, Booking.com and OpenStreetMap, checked 23 November 2026 · How we check
 Answer A · Match your airport train to its station
 📌 Save this: Asakusa Station exit cheat sheet. Tap the image to download it to your phone (checked 25 Nov 2026).
 📶 Want maps working the moment you land at Narita? A Japan eSIM you set up before you fly saves hunting for Wi-Fi at the airport.
@@ -9766,7 +9766,7 @@ Key facts:
 - Step-free subway option: Marunouchi Line Shinjuku has lifts from the East Gate to Exits B11 and A6, 6:00–23:00; Exit B11 is about 450 m from Hotel Gracery.
 
 "Five minutes" starts at one exit, not at your train. Hotel Gracery Shinjuku says 5 minutes from JR Shinjuku's East Exit, but with a suitcase from the Narita Express the lift route comes out at the south gates, about 1 km and 15–20 minutes from reception. The Narita Limousine Bus to Tokyu Kabukicho Tower stops about 200 m away: slower to Shinjuku, but almost no walk.
-Traced for Hotel Gracery Shinjuku (Kabukicho) on Wed 16 Dec 2026 · operator pages and Jorudan, checked 23 November 2026
+Traced for Hotel Gracery Shinjuku (Kabukicho) on Wed 16 Dec 2026 · operator pages and Jorudan, checked 23 November 2026 · How we check
 Answer A · Narita Express, platform to reception
 From the N'EX platform
 ≈1 km with lifts
@@ -9828,7 +9828,7 @@ Key facts:
 - Taxi from Haneda to Shinjuku at night: about ¥9,800 plus tolls (20% surcharge 22:00–5:00).
 
 If you land at 23:00 and have checked bags, we suggest sleeping at the airport the first night: Villa Fontaine Grand Haneda Airport, connected to Terminal 3, cost about ¥18,700 for two on our sample Wednesday, the same as a central business hotel. Book central Tokyo only if your hotel is on the Tokyo Monorail side (last train 00:10) or on the late-night bus route to Shinjuku.
-Last trains for Wed 16 Dec 2026 from Jorudan · bus times from Airport Limousine · Booking.com prices for 2 adults, 16–17 Dec 2026, checked 23 November 2026
+Last trains for Wed 16 Dec 2026 from Jorudan · bus times from Airport Limousine · Booking.com prices for 2 adults, 16–17 Dec 2026, checked 23 November 2026 · How we check
 Answer A · Train, if you are out fast
 The last workable trains
 23:37 to 00:10
@@ -9849,7 +9849,7 @@ After midnight the Monorail is the last train standing: 00:10 from Terminal 3.
 Then add the walk from the station and check-in. A hotel near Hamamatsucho, such as HOTEL MYSTAYS Hamamatsucho (about ¥19,900 for two that night), is the safest central pick, because the Monorail ends right there at 00:26 with no change.
 Suits: hand luggage only, a hotel on the Monorail side, or a flight that lands early. Not for: Asakusa hotels, or anyone who still needs to buy an IC card at midnight (see IC card or subway pass).
 Answer B · After the trains, or two people sharing
-🎫 How to bookJapan eSIM on KlookSet it up before you fly, so you can call a taxi or check the last train the moment you land.
+How to bookJapan eSIM on KlookSet it up before you fly, so you can call a taxi or check the last train the moment you land.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Late-night bus or fixed-fare taxi
 ¥2,800 per person or ≈¥9,800 per car
@@ -9898,7 +9898,7 @@ Key facts:
 - Shinagawa suits trips centred on Shibuya and the west side: 13 minutes to Shibuya on the Yamanote Line.
 
 For most travellers we suggest Ueno. The Skyliner runs there from Narita in as little as 41 minutes, three nights for two cost about ¥41,000–50,000 on our sample dates, and departure morning only adds about 13 minutes on the way to Kyoto. Tokyo Station saves those minutes but cost about twice as much. Shinagawa wins when your sightseeing days are around Shibuya and the west side.
-Booking.com prices for 2 adults, Mon 14–Thu 17 Dec 2026 (3 nights), checked 23 November 2026 · train times from Keisei, JR East and Jorudan
+Booking.com prices for 2 adults, Mon 14–Thu 17 Dec 2026 (3 nights), checked 23 November 2026 · train times from Keisei, JR East and Jorudan · How we check
 Answer A · Best value for this exact trip
 Ueno
 3 nights from ≈¥41,000
@@ -9970,7 +9970,7 @@ Key facts:
 - Museum of Contemporary Art Tokyo (MOT): its two big paid shows end on 6 and 13 December 2026; the MOT Collection is ¥500.
 
 The one thing worth paying for on a sunny morning is Kiyosumi Gardens. It costs ¥150, opens at 9:00 and is 3 minutes from Exit A3. A full loop of the pond takes about 40 minutes. After it, walk free to Kiba Park. On a rainy afternoon, pick the Museum of Contemporary Art Tokyo (MOT), but check the date first. Its two big paid shows end on 6 and 13 December 2026. On our sample date, Wednesday 16 December, only the ¥500 MOT Collection is on, and it is free for visitors aged 65 and over because it is the third Wednesday of the month.
-Prices, hours and exhibitions from the Tokyo Metropolitan Park Association, MOT and GO TOKYO · sample date Wed 16 December 2026 · checked 23 November 2026
+Prices, hours and exhibitions from the Tokyo Metropolitan Park Association, MOT and GO TOKYO · sample date Wed 16 December 2026 · checked 23 November 2026 · How we check
 Answer A · Worth the ¥150
 Kiyosumi Gardens, once round the pond
 9:00–17:00 · last entry 16:30
@@ -10036,7 +10036,7 @@ Key facts:
 - A taxi from Hankyu Itami to the park (about 2.1 km) is about ¥1,100; no taxi rank is listed at the park.
 
 Yes, and it's cheap. Take the Hankyu line from Osaka-umeda to Itami (21 minutes, ¥240), then Itami City Bus route 25 for 8 minutes (¥250) to the "Itami Sky Park / Kamisuko" stop. The park is free and open 9:00–21:00 in winter. We suggest a loop, though. Go out via Hotarugaike and the monorail to the free observation deck at Osaka Airport. Then ride the same route 25 bus 8 minutes from the airport to Sky Park, and head back to Umeda through Hankyu Itami. You see planes from both sides for ¥1,180 in total, with no backtracking.
-Fares and timetables from Hankyu, Itami City Bus, Osaka Monorail, Osaka Airport and Itami Sky Park · sample date Wed 16 December 2026 · checked 23 November 2026
+Fares and timetables from Hankyu, Itami City Bus, Osaka Monorail, Osaka Airport and Itami Sky Park · sample date Wed 16 December 2026 · checked 23 November 2026 · How we check
 Answer A · Cheapest
 Hankyu to Itami, then city bus 25
 ¥490 each way
@@ -10101,7 +10101,7 @@ Key facts:
 - Step-free option: start and finish at Sendagi and turn round before the steps.
 
 Start at JR Nippori and finish at Sendagi. From Nippori you reach the Yuyake Dandan steps first and walk down them into the shopping street. GO TOKYO calls them the staircase "leading down" to the street. Then stroll the 170 m street and carry on to Tokyo Metro Sendagi Station, which has a lift down to the platform. If you walk the other way, the same steps come at the very end, going up. If anyone in your group should avoid stairs completely, start and finish at Sendagi and turn round before the steps.
-Routes and facilities from the Yanaka Ginza association, GO TOKYO, the Tokyo Metropolitan Government, Tokyo Metro and Toei · checked 23 November 2026
+Routes and facilities from the Yanaka Ginza association, GO TOKYO, the Tokyo Metropolitan Government, Tokyo Metro and Toei · checked 23 November 2026 · How we check
 Answer A · Start at Nippori
 Down the steps first, then the whole street
 about 5 min to the street
@@ -10167,7 +10167,7 @@ Key facts:
 - Lunch: Fukagawa Juku (fukagawa-meshi) inside the shrine grounds opens at 11:00 and is closed on Mondays. Checked 23 Nov 2026.
 
 For a quiet morning, skip market day. Come on a Tuesday to Friday that isn't the 1st, 15th or 28th. Those three dates are fair days at both the shrine and the temple, and Koto City calls them very busy. Sundays bring the antique market to Tomioka Hachimangu: 6, 13 and 27 December 2026. Go on a market day only if browsing antiques is the reason for your visit. Mondays are quiet too, but the shrine-grounds lunch spot, Fukagawa Juku, is closed.
-Times and dates from Fukagawa Fudoson, Koto City, GO TOKYO, the market organiser and Koto tourism · checked 23 November 2026
+Times and dates from Fukagawa Fudoson, Koto City, GO TOKYO, the market organiser and Koto tourism · checked 23 November 2026 · How we check
 Answer A · Market morning
 Sunday antique market at Tomioka Hachimangu
 6, 13, 27 Dec · from 6:00
@@ -10233,7 +10233,7 @@ Key facts:
 - From central Osaka: about an hour of trains round trip from Umeda (≈50 min inside in a 2-hour window); from Namba under 30 min inside. Checked 23 Nov 2026.
 
 If you are already at Expo City, two hours is more than enough. NIFREL itself suggests 1 to 1.5 hours, so you can take it slowly. If your two hours have to cover the whole trip from central Osaka, it gets tight. From Umeda, the trains take about an hour there and back, which leaves roughly 50 minutes inside. From Namba, you would get less than 30 minutes, which is not worth a ¥2,400 ticket. In that case, we suggest the Osaka Museum of Housing and Living, three minutes from Higashi-Umeda (¥600).
-Hours and prices from NIFREL's official site · routes and fares from Ekitan · checked 23 November 2026
+Hours and prices from NIFREL's official site · routes and fares from Ekitan · checked 23 November 2026 · How we check
 Answer A · Already at Expo City
 Two hours inside: enough to go slowly
 ¥2,400 · 1–1.5 h suggested
@@ -10299,7 +10299,7 @@ Key facts:
 - Who wins: Namba for evenings around Dotonbori; Tennoji when evenings are in Tennoji, Abeno or Shinsekai, or it is clearly cheaper on your dates.
 
 For three evenings around Dotonbori, we suggest Namba. On the weeknights we checked, a well-rated private room near Tennoji was ¥1,403 cheaper. Once we added the airport trains and the subway to Dotonbori and back each evening, Namba came out ¥217 cheaper: ¥16,681 against ¥16,898. You also walk home after dinner instead of watching the clock for a 00:17 last train. Both bases leave more than ¥13,000 of a ¥30,000 budget. Tennoji wins when your evenings are not in Dotonbori, or when it is clearly cheaper on your dates.
-Booking.com prices for 1 adult, Mon 14–Thu 17 Dec 2026 (3 nights), taxes included, checked 23 November 2026 · fares and train times from Nankai and Ekitan
+Booking.com prices for 1 adult, Mon 14–Thu 17 Dec 2026 (3 nights), taxes included, checked 23 November 2026 · fares and train times from Nankai and Ekitan · How we check
 Answer A · Built around the airport
 Tennoji: the cheapest room, a direct JR line
 ¥13,338 · 3 nights
@@ -10367,7 +10367,7 @@ Key facts:
 - Iidabashi Station's B3 exit is about a 4-minute walk from Tonkatsu Sakura.
 
 With little time, eat on the main street. Tonkatsu Kagurazaka Sakura on Kagurazaka-dori is open all day and has weekday lunch sets from ¥990. For the alley atmosphere Kagurazaka is known for, book a table at Kagurazaka Oishinbo, an old house on a stone-paved lane (last lunch order 14:00, closed Sundays). If your schedule is flexible, walk the lanes first and eat later. Le Bretagne serves its lunch menu after 14:00 too, and is closed on Mondays.
-Hours and prices from the restaurants' own listings · alley information from GLTJP · walks from Google Maps · checked 23 November 2026
+Hours and prices from the restaurants' own listings · alley information from GLTJP · walks from Google Maps · checked 23 November 2026 · How we check
 Answer A · Main street, no planning
 A weekday set on Kagurazaka-dori
 from ¥990 · L.O. 22:00
@@ -10433,7 +10433,7 @@ Key facts:
 - Suits: the west bank for early Senso-ji mornings; the bridge side for Skytree views when it's cheaper on your dates; Oshiage for budget travellers fine with a shared bathroom.
 
 Crossing the river didn't save money on the December weeknights we checked. A double at SORA Kaminarimon Hotel, 190 m from Kaminarimon gate, was ¥36,845 for three nights. Just over Azumabashi bridge, a similar double at Tabist Urban Stays Asakusa was ¥37,350: ¥505 more, for an 8-minute walk. You only really save farther into Sumida, near Oshiage: ¥7,585 less over three nights, but you share a bathroom and walk 28 minutes to the temple. So we suggest you price the west bank first, and cross only if the gap on your dates is real.
-Booking.com prices for 2 adults, Mon 14–Thu 17 Dec 2026 (3 nights), taxes included, checked 23 November 2026 · walks from Google Maps
+Booking.com prices for 2 adults, Mon 14–Thu 17 Dec 2026 (3 nights), taxes included, checked 23 November 2026 · walks from Google Maps · How we check
 Answer A · West bank, by the temple
 Three minutes home from dinner
 ¥36,845 · 190 m
@@ -10500,7 +10500,7 @@ Key facts:
 - Museum and its shop of knives from 24 Sakai makers: free, 10:00–17:00, closed the third Tuesday of the month and 29 Dec–3 Jan. Checked 23 November 2026.
 
 Yes, if you go on a Friday. Sakai Traditional Crafts Museum holds a free sharpening demonstration by a knife craftsman every Friday from 13:30 to 15:00, with no booking. Sharpening is the step that gives a Sakai blade its edge. Watching the forging itself is different: the workshops listed by Sakai's tourism bureau ask for a booking 10 to 15 days ahead. On other weekdays, the museum's free knife exhibit and its shop of 24 Sakai makers are what you can see without planning.
-Times and rules from Sakai Traditional Crafts Museum and the Sakai Tourism and Convention Bureau · route from Google Maps · checked 23 November 2026
+Times and rules from Sakai Traditional Crafts Museum and the Sakai Tourism and Convention Bureau · route from Google Maps · checked 23 November 2026 · How we check
 Answer A · No booking, Friday afternoon
 Watch a craftsman sharpen a blade
 Fri 13:30–15:00 · free
@@ -10566,7 +10566,7 @@ Key facts:
 - Station hotel: Hotel Granvia Osaka was ¥49,243 for the same three nights, worth it only for early trains on most mornings.
 
 Sleep near Nakazakicho and you save about ¥3,160 a night. That's what a well-rated double cost us over three weeknights in December, against a similar room by Osaka Station: ¥9,474 back in your pocket. The catch is the walk, 800 m or about 12 minutes from Osaka Station. Small bag? We'd walk it. Heavy suitcase? Take a taxi on arrival for about ¥600 to ¥800 and you still keep most of the saving.
-Booking.com prices for 1 adult, Mon 14–Thu 17 Dec 2026 (3 nights), checked 23 November 2026 · routes from Google Maps · taxi fares from the Kinki District Transport Bureau
+Booking.com prices for 1 adult, Mon 14–Thu 17 Dec 2026 (3 nights), checked 23 November 2026 · routes from Google Maps · taxi fares from the Kinki District Transport Bureau · How we check
 Answer A · With a small bag
 Walk from Osaka Station
 800 m · ≈12 min
@@ -10629,7 +10629,7 @@ Key facts:
 - Breakfast nearby: MISOJYU at 1-7-5 Asakusa serves a ¥850 miso soup morning set from 8:00 to 10:00, 3 minutes from Ginza Line Asakusa Exit 1.
 
 Senso-ji's grounds never close, so both quiet times work, but they show you different things. Come early if you want to step inside the main hall: it opens at 6:30 from October to March (6:00 from April). Come after dinner for photos: the gates, the pagoda and the main hall stay lit until about 23:00, but the hall itself is shut after 17:00. Midday is for Nakamise's shops, and for crowds.
-Checked 23 November 2026 · hours from GO TOKYO, japan-guide.com, the Asakusa tourist centre and MISOJYU
+Checked 23 November 2026 · hours from GO TOKYO, japan-guide.com, the Asakusa tourist centre and MISOJYU · How we check
 Answer A · Before breakfast
 Early morning: inside the main hall
 hall from 6:30 (Oct to Mar)
@@ -10692,7 +10692,7 @@ Key facts:
 - Rule of thumb: the garden only works in winter if your two hours start by about 14:00.
 
 From October to mid-March Shinjuku Gyoen stops letting people in at 16:00 and closes at 16:30, so the garden only works if your two hours start by about 14:00. Later than that, take the free Tokyo Metropolitan Government observatory, open to 22:00. If it rains, stay in Shinjuku-sanchome, where a big bookstore connects straight to the subway.
-Checked 23 November 2026 · hours from the Ministry of the Environment, the Tokyo Metropolitan Government and GO TOKYO
+Checked 23 November 2026 · hours from the Ministry of the Environment, the Tokyo Metropolitan Government and GO TOKYO · How we check
 Answer A · For an early start
 Shinjuku Gyoen
 last entry 16:00 (Oct to mid-Mar)
@@ -10753,7 +10753,7 @@ Key facts:
 - Yoyogi Park is 6 minutes' walk from Yoyogi-Hachiman Station, open 24 hours and free; Katane Bakery near Yoyogi-Uehara opens at 7:00, Wednesday to Saturday.
 
 For three nights with evenings out in Shibuya, we would stay in central Shibuya. Both "quiet" neighbours need a change of train every night, and on our dates they were not cheaper: about ¥61,300 for three nights near Yoyogi-Hachiman against about ¥57,900 for the cheapest central hotel rated 8+. Yoyogi-Hachiman wins only on the morning walk, with Yoyogi Park 6 minutes from the station.
-Booking.com prices for 2 adults, Wed 16–Sat 19 Dec 2026 (3 nights), checked 23 November 2026 · routes from Yahoo! Transit for the same Wednesday
+Booking.com prices for 2 adults, Wed 16–Sat 19 Dec 2026 (3 nights), checked 23 November 2026 · routes from Yahoo! Transit for the same Wednesday · How we check
 Answer A · For morning walks in the park
 Yoyogi-Hachiman
 ≈¥61,300 for 3 nights
@@ -10821,7 +10821,7 @@ Key facts:
 - Autumn light-up 14 November–6 December 2026, sunset to 21:30; weekends in leaf season are packed, so leave Umeda by 11:00. Checked 23 November 2026.
 
 Yes, on a weekday. Leave Osaka-umeda at 13:00, reach Minoh at 13:26, walk about 45 minutes uphill and you are at the falls around 14:15. Spend 20 minutes there, walk down, and you are back at the station around 15:30, more than an hour before the 16:48 sunset. At weekends in the leaf season the path is packed, so leave by 11:00 instead.
-Timed for Thursday 26 November 2026 · walking times from the Minoh Park office · checked 23 November 2026
+Timed for Thursday 26 November 2026 · walking times from the Minoh Park office · checked 23 November 2026 · How we check
 Answer A · The full outing from Umeda
 Station to the falls and back
 ≈2 h 30 min door to door
@@ -10891,7 +10891,7 @@ Key facts:
 - Shibuya Sky is 229 m up; adult web tickets cost ¥2,700 before 15:00 and ¥3,400 from 15:00, and suit the skyline more than the crossing.
 
 If the crossing is what you came for, you don't need Shibuya Sky. Watching one light change from Hachiko Square is free, and the best paid view of the scramble itself is the MAG8 rooftop right above it at ¥1,800 with a drink. Shibuya Sky (from ¥2,700) is worth it for the skyline, not for the crossing.
-Prices and hours from MAGNET by SHIBUYA109, SHIBUYA SKY and GO TOKYO, checked 23 November 2026
+Prices and hours from MAGNET by SHIBUYA109, SHIBUYA SKY and GO TOKYO, checked 23 November 2026 · How we check
 Answer A · Free
 Street level: Hachiko Square
 ¥0
@@ -10968,7 +10968,7 @@ Key facts:
 - Higashi-shinjuku catch: Fukutoshin Line express trains don't stop there; for Roppongi on the Oedo Line change at Tochomae.
 
 For most trips, book near Shinjuku-sanchome: on the same Wednesday night a double rated 7+ was about ¥15,000 there, against usually over ¥22,000 right by JR Shinjuku, and its subways run straight to Shibuya and Ginza. Only got an early Narita Express? Then pay for JR Shinjuku. Higashi-shinjuku was cheapest, from about ¥13,000.
-Booking.com prices for 2 adults, Wed 16–Thu 17 Dec 2026, checked 23 November 2026 · routes from Tokyo Metro, Toei and JR East
+Booking.com prices for 2 adults, Wed 16–Thu 17 Dec 2026, checked 23 November 2026 · routes from Tokyo Metro, Toei and JR East · How we check
 Answer A · For an early train out
 Near JR Shinjuku
 from ≈¥22,000 (rated 8+)
@@ -11011,7 +11011,7 @@ Key facts:
 - From Osaka-umeda: Hankyu Takarazuka Line express to Ikeda in about 20 min, then about 5 min on foot. Checked 23 November 2026.
 
 Getting in is free, and you're about 20 minutes from Umeda. Only the two hands-on experiences cost money, and one of them needs booking. Short visit? We suggest designing your own cup: ¥500, no booking. Book the Chicken Ramen workshop only if you want 70 minutes of real cooking.
-Hours, prices and booking rules checked 23 November 2026 against the museum's official site and osaka-info.jp
+Hours, prices and booking rules checked 23 November 2026 against the museum's official site and osaka-info.jp · How we check
 Answer A · For a short visit
 My CUPNOODLES Factory
 ¥500 per cup
@@ -11076,7 +11076,7 @@ Key facts:
 - Radius: only places within 1 km of Osaka Namba Station, an easy walk back from Dotonbori.
 
 Midweek, ¥5,000 does buy you your own room near Namba. On the Wednesday we checked, ¥2,998 got a private room with a shared toilet, and ¥5,015 got one with its own bathroom, just ¥15 over. On the Saturday, the cheapest private room cost more than twice that. We searched the same two nights in December 2026 for one adult, total price with taxes, and only counted places within 1 km of Osaka Namba Station, an easy walk back from Dotonbori.
-Prices from Booking.com, checked 23 November 2026 for Wed 16 Dec and Sat 19 Dec 2026 · 1 adult · within 1 km of Namba Station
+Prices from Booking.com, checked 23 November 2026 for Wed 16 Dec and Sat 19 Dec 2026 · 1 adult · within 1 km of Namba Station · How we check
 Compare the nights we checked
 Documented prices on Booking.com for those two nights only · 1 adult · total incl. taxes and fees · within 1 km of Osaka Namba Station · checked 23 Nov 2026
 Wed 16 Dec 2026
@@ -11150,7 +11150,7 @@ Key facts:
 - Namba suits groups of four: many apartment hotels and twin rooms close together, food at every budget on foot and a direct airport train.
 
 Staying 2–3 nights? Book two twin rooms near the station: you get two bathrooms, daily cleaning and easy cancellation. For 4 nights or more, an apartment hotel usually wins, because a washing machine and a living room start to matter. A private apartment can work too. Just check it's legal first, and count the bathrooms.
-Checked 23 November 2026
+Checked 23 November 2026 · How we check
 The quick comparison
 🏠 Private apartment
 Good: one shared living space, a kitchen, a washing machine.Watch: often one bathroom for four, cleaning fees, self check-in, and some have a minimum stay.
@@ -11203,7 +11203,7 @@ Key facts:
 - Missed the last train: Spa World in Shinsekai is open 24 hours (extra charge overnight), about 1 min from Dobutsuen-mae Station Exit 5.
 
 Out late in Osaka? Sleep in Namba, or in Tenma for a more local night. The city stays up late, but its trains don't: most subway lines stop around midnight, and a taxi across town adds up fast. So we'd choose the hotel by where you'll be at 1am, not at noon.
-Checked 23 November 2026 against Osaka Metro timetables
+Checked 23 November 2026 against Osaka Metro timetables · How we check
 Our pick · Most nights out
 Namba
 walk home from everything
@@ -11266,7 +11266,7 @@ Key facts:
 - Suits second trips, food lovers and stays of four nights or more; for a first trip of 2–3 nights we suggest Namba or Umeda. Checked 23 November 2026.
 
 Namba and Umeda are the easy choices, and for a first trip we still suggest them. But if you want to buy dinner where locals buy it, drink where office workers drink and wake up to a quiet street, these two neighbourhoods give you that without making the sights hard to reach.
-Times checked 23 November 2026 · train times are approximate
+Times checked 23 November 2026 · train times are approximate · How we check
 Our pick · Tenma and Tenjinbashisuji
 Tenma
 1 stop from Osaka Station
@@ -11336,7 +11336,7 @@ Key facts:
 - Osaka Central Wholesale Market is not a retail market, but its restaurants are open to everyone, including Endo sushi (since 1907). Checked 23 November 2026.
 
 Go to Kizu Market, Tsuruhashi or Tenjinbashisuji when you've done Kuromon or want to skip its crowds. Kizu is a chefs' wholesale market, Tsuruhashi a post-war maze of Korean food stalls, and Tenjinbashisuji a 2.6 km covered street locals use every day. Each one is a short subway or Loop Line ride from Namba or Umeda.
-Hours and access checked 23 November 2026 against osaka-info.jp and the markets' own sites
+Hours and access checked 23 November 2026 against osaka-info.jp and the markets' own sites · How we check
 Market 1 · For a seafood breakfast
 Kizu Wholesale Market
 3 min from Daikokucho
@@ -11421,7 +11421,7 @@ Key facts:
 - Evenings: the standing bars of Ura-Tenma, north of JR Tenma, fill up after six.
 
 Most visitors eat in Dotonbori and never see this side of Osaka. One stop from Osaka Station, Tenma is where office workers drink after work and families do their daily shopping, under a roof that runs for about 2.6 km. If you have one free evening in Osaka and you care about food, we'd spend it here.
-About a 4-minute read · facts checked 23 November 2026
+About a 4-minute read · facts checked 23 November 2026 · How we check
 Who Tenma suits, and who it doesn't
 Good fit
 Food-first travellers who want local prices and fewer tour groups
@@ -11503,7 +11503,7 @@ Key facts:
 - Narita fixed taxi fares to central Tokyo: ¥29,000–32,500 plus tolls, with a surcharge from 22:00 to 5:00.
 
 From Haneda, take Keikyu if you stay in Shinagawa, Asakusa or Yokohama, and the Tokyo Monorail for Hamamatsucho, Tokyo Station and the east side. From Narita, take the Skyliner (about ¥2,470) for Ueno and Asakusa (which Asakusa station from Narita), and the Narita Express (¥3,140–3,330) for Tokyo Station, Shibuya and Shinjuku. The Limousine Bus wins with heavy bags to a hotel it stops at, and after the last train.
-Times and fares from the operators' official pages, checked 23 November 2026 · adult fares
+Times and fares from the operators' official pages, checked 23 November 2026 · adult fares · How we check
 Answer A · Landing at Haneda
 Keikyu or Tokyo Monorail
 11–34 min to most bases
@@ -11524,7 +11524,7 @@ Monorail
 Keikyu suits Shinagawa, Ginza (Higashi-ginza 23 min), Asakusa and Yokohama hotels. The Monorail suits Hamamatsucho, Tokyo Station and Odaiba-side stays.
 Keikyu's red trains run from Haneda straight into the city.
 Answer B · Landing at Narita
-🎫 How to bookNarita Express (N'EX) tickets on KlookHandy if you want a reserved seat sorted before you land.
+How to bookNarita Express (N'EX) tickets on KlookHandy if you want a reserved seat sorted before you land.
 Keisei Skyliner tickets on KlookThe fastest train from Narita to Ueno.
 Japan eSIM on KlookSet it up before you fly so maps work the moment you land.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
@@ -11573,7 +11573,7 @@ Key facts:
 - Same trip, different company: Shinjuku to Tokyo Station is ¥253 on JR (14 min) but ¥209 on the Marunouchi Line (18 min).
 
 Get a Suica or PASMO when you land and tap it on every train, subway and bus. Visitors can pick up a no-deposit Welcome Suica or a TOURIST PASMO, or add Suica to Apple Wallet on an iPhone. The Tokyo Subway Ticket is an extra: ¥1,000 for 24 hours up to ¥2,000 for 72 hours since March 2026. It only pays off if you ride Tokyo Metro and Toei about three times a day or more, because it doesn't cover JR.
-Fares from JR East, Tokyo Metro and Toei official pages, checked 23 November 2026 · adult IC fares
+Fares from JR East, Tokyo Metro and Toei official pages, checked 23 November 2026 · adult IC fares · How we check
 Answer A · The card everyone should have
 Suica or PASMO, card or phone
 no deposit for visitor cards
@@ -11640,7 +11640,7 @@ Key facts:
 - Across town: Asakusa to Shinjuku takes about 26–28 minutes with one change.
 
 For most first trips, we'd pick Shinjuku. It has the most train lines, the Narita Express and food until late, and a well-rated double for two started around ¥12,500 on our sample weeknight. Taking the Shinkansen two or more times? Stay near Tokyo Station. Keeping it under about ¥16,000 a night for two, or landing at Narita and riding the Skyliner? Pick Asakusa.
-Booking.com prices for 2 adults, Wed 16–Thu 17 Dec 2026, hotels rated 7+, checked 23 November 2026 · train times from Ekitan and JR East
+Booking.com prices for 2 adults, Wed 16–Thu 17 Dec 2026, hotels rated 7+, checked 23 November 2026 · train times from Ekitan and JR East · How we check
 Answer A · For nightlife, shopping and the most trains
 Shinjuku (or Shibuya)
 middle ≈¥18,000 for two
