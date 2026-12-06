@@ -687,6 +687,10 @@
   "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
   "title": "Hakata to Beppu: About 2 Hours on the Sonic, ¥2,950 Online or ¥6,910 at the Station, and When the Bus Is Smarter"
  },
+ "HIROSHIMALOCKER": {
+  "url": "https://japanbystation.com/hiroshima-station-luggage-storage",
+  "title": "Hiroshima Station Luggage Storage: Lockers From ¥400, a ¥1,000 Desk, Bags Sent to Miyajima for ¥2,500"
+ },
  "ESIM": {
   "url": "https://japanbystation.com/japan-esim-before-you-fly",
   "title": "Japan eSIM: What to Check Before You Fly"
@@ -694,6 +698,14 @@
  "BOOK": {
   "url": "https://japanbystation.com/japan-what-to-book-before-you-go",
   "title": "Japan: What to Book Before You Go (and What You Don't Need)"
+ },
+ "OGURA": {
+  "url": "https://japanbystation.com/nagoya-station-breakfast-morning-service",
+  "title": "Breakfast Near Nagoya Station: Morning Service From 6:30, Toast Free With Your Coffee"
+ },
+ "AMAZING": {
+  "url": "https://japanbystation.com/osaka-amazing-pass-worth-it",
+  "title": "Osaka Amazing Pass: Worth It? Yes If You Ride Two Boats (¥3,500 vs ¥7,800 of Tickets)"
  },
  "OSAKAJO": {
   "url": "https://japanbystation.com/osaka-castle-inside-or-just-the-park",
