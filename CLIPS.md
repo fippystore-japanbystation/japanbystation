@@ -920,3 +920,21 @@ FB news photo: sb_02 Starbucks Coffee Kyoto Ninenzaka Yasaka Chaya · Choi2451 �
 - Miyajimaguchi_Ferry_Terminal_001.jpg · Naokijp · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Miyajimaguchi_Ferry_Terminal_001.jpg (hiroshima luggage)
 - JR_Ferry,_Miyajima_Maru_001.jpg · Naokijp · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_Ferry,_Miyajima_Maru_001.jpg (hiroshima luggage)
 - Backfill: JR_Series-N700S-J30_Nozomi-4.jpg · MaedaAkihiko · CC BY-SA 4.0; Taking_In_the_View,_Shibuya_Sky_Observation_Deck_(53416648301).jpg · Stephen Kelly · CC BY 2.0; Ghibli_Museum_sign,_Mitaka_2014-04-23.jpg · Thibaut120094 · CC BY 4.0 (japan-what-to-book-before-you-go); Narita_International_Airport_Terminal2_Arrival_Gate.jpg · Chihaya Sta · CC BY 4.0; Narita_Terminal_2_Arrivals_Lobby_B_information_screen_2023-06-30.jpg · LMP 2001 · CC BY-SA 4.0 (japan-esim-before-you-fly)
+
+### CC photos, 6 Dec 2026 run (website: osaka-winter-lights-2026, shinsekai-kushikatsu-where-to-eat, kanazawa-station-food-before-the-shinkansen)
+- Midosuji illumination 2022.jpg · Tokumeigakarinoaoshima · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Midosuji_illumination_2022.jpg · osaka-winter-lights-2026 (hero, strip), fb-midosuji-1 image
+- MIDOSUJI ILLUMINATION 2019 (9).jpg · Tokumeigakarinoaoshima · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(9).jpg · osaka-winter-lights-2026
+- The night illumination on Osaka City Hall Main Building.jpg · Tokumeigakarinoaoshima · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:The_night_illumination_on_Osaka_City_Hall_Main_Building.jpg · osaka-winter-lights-2026
+- OSAKA Hikari-Renaissance02.jpg · Oilstreet · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance02.jpg · osaka-winter-lights-2026
+- Night of Tsutenkaku & Shinsekai Osaka 2026-11.jpg · Mr.ちゅらさん · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg · osaka-winter-lights-2026, shinsekai-kushikatsu-where-to-eat (hero)
+- Tsutenkaku at night 3.jpg · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Tsutenkaku_at_night_3.jpg · osaka-winter-lights-2026, shinsekai-kushikatsu-where-to-eat
+- Gate of Osaka Shinsekai near Ebisucho Station at night.jpg · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Gate_of_Osaka_Shinsekai_near_Ebisucho_Station_at_night.jpg · shinsekai-kushikatsu-where-to-eat
+- North entrance of Janjan-Yokocho Shopping Street.jpg · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:North_entrance_of_Janjan-Yokocho_Shopping_Street.jpg · shinsekai-kushikatsu-where-to-eat
+- Kushikatsu - Shinsekai (28289215848).jpg · Ajay Suresh (Flickr) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Kushikatsu_-_Shinsekai_(28289215848).jpg · shinsekai-kushikatsu-where-to-eat, fb-shinsekai-1 image
+- Kushikatsu Daruma (49252548502).jpg · Dick Thomas Johnson (Flickr) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Kushikatsu_Daruma_(49252548502).jpg · shinsekai-kushikatsu-where-to-eat
+- Doteyaki.jpg · ayustety (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Doteyaki.jpg · shinsekai-kushikatsu-where-to-eat
+- Tsuzumimon Gate in front of Kanazawa Station at night 20150120.JPG · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tsuzumimon_Gate_in_front_of_Kanazawa_Station_at_night_20150120.JPG · kanazawa-station-food-before-the-shinkansen (hero)
+- Anto 100bangai Kanazawa.jpg · Rebirth10 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Anto_100bangai_Kanazawa.jpg · kanazawa-station-food-before-the-shinkansen
+- Japanese rice balls (onigiri).jpg · tednmiki · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Japanese_rice_balls_(onigiri).jpg · kanazawa-station-food-before-the-shinkansen
+- Box lunch sold at Kanazawa station (27865979835).jpg · pelican (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Box_lunch_sold_at_Kanazawa_station_(27865979835).jpg · kanazawa-station-food-before-the-shinkansen
+- Kobako crab sushi (32301286552).jpg · pelican (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Kobako_crab_sushi_(32301286552).jpg · kanazawa-station-food-before-the-shinkansen
