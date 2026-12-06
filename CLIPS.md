@@ -938,3 +938,17 @@ FB news photo: sb_02 Starbucks Coffee Kyoto Ninenzaka Yasaka Chaya · Choi2451 �
 - Japanese rice balls (onigiri).jpg · tednmiki · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Japanese_rice_balls_(onigiri).jpg · kanazawa-station-food-before-the-shinkansen
 - Box lunch sold at Kanazawa station (27865979835).jpg · pelican (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Box_lunch_sold_at_Kanazawa_station_(27865979835).jpg · kanazawa-station-food-before-the-shinkansen
 - Kobako crab sushi (32301286552).jpg · pelican (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Kobako_crab_sushi_(32301286552).jpg · kanazawa-station-food-before-the-shinkansen
+- (6 Dec run4) Tokyo station "Ichibangai - Character Street".jpg · Dr.yellow · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo_station_%22Ichibangai_-_Character_Street%22.jpg · tokyo-station-character-street
+- Pokemon store in Tokyo Station 01.jpg · 電車(新幹線)でゴー！ · CC0 · https://commons.wikimedia.org/wiki/File:Pokemon_store_in_Tokyo_Station_01.jpg · tokyo-station-character-street
+- Tokyo Ramen Street in First Avenue Tokyo Station 01.jpg · 電車(新幹線)でゴー！ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo_Ramen_Street_in_First_Avenue_Tokyo_Station_01.jpg · tokyo-station-character-street (reuse)
+- Roppongi Hills Keyakizaka Illumination 2024 (1).jpg · Kakidai · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Roppongi_Hills_Keyakizaka_Illumination_2024_(1).jpg · tokyo-winter-illuminations-2026 (hero)
+- Marunouchi Illumination 2022 (52646959150).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646959150).jpg · tokyo-winter-illuminations-2026 + fb-marunouchi-1
+- Tokyo Midtown Garden Christmas Illumination 20131225-1.jpg · 掬茶 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Tokyo_Midtown_Garden_Christmas_Illumination_20131225-1.jpg · tokyo-winter-illuminations-2026
+- Blue Cave SHIBUYA (52652887408).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Blue_Cave_SHIBUYA_(52652887408).jpg · tokyo-winter-illuminations-2026
+- Tokyo Dome City Winter Illumination 160213-1.JPG · ITA-ATU · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo_Dome_City_Winter_Illumination_160213-1.JPG · tokyo-winter-illuminations-2026
+- Yomiuriland and Tokyo City Keiba Illuminations - Yomiuriland 11093.jpg · lumoplank · CC0 · https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg · tokyo-winter-illuminations-2026
+- Meiji jingu gate minami 20150101.JPG · Ccgxk · CC0 · https://commons.wikimedia.org/wiki/File:Meiji_jingu_gate_minami_20150101.JPG · new-year-in-tokyo-2026-2027 (hero) + fb-hatsumode-1
+- Hatsumoude, New Year's visits to a shrine.jpg · Yoshikazu Takada · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Hatsumoude,_New_Year%27s_visits_to_a_shrine.jpg · new-year-in-tokyo-2026-2027
+- Hatsumode at Sensoji (51875536543).jpg · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Hatsumode_at_Sensoji_(51875536543).jpg · new-year-in-tokyo-2026-2027
+- Japanese Osechi.jpg · (uploader) · Public domain · https://commons.wikimedia.org/wiki/File:Japanese_Osechi.jpg · new-year-in-tokyo-2026-2027
+- Fukubukuro - PD - 2026 Jan 3 various 1.jpg · Nesnad · CC0 · https://commons.wikimedia.org/wiki/File:Fukubukuro_-_PD_-_2026_Jan_3_various_1.jpg · new-year-in-tokyo-2026-2027
