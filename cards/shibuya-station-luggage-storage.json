@@ -1,0 +1,16 @@
+{
+ "station": "Shibuya Station",
+ "city": "Tokyo",
+ "subtitle": "36 extra-large lockers · no cash",
+ "rows": [
+  {"to": "Big case, best odds", "sub": "B2F, beside the locker counter", "line": "Tokyu", "line_color": "#DA0442", "exit": "F", "note": "12 extra-large · ¥900"},
+  {"to": "Center-gai · 109", "sub": "B1F, SHIBUYA109 entrance", "line": "Tokyu", "line_color": "#DA0442", "exit": "A1", "note": "7 extra-large"},
+  {"to": "Dogenzaka", "sub": "Opposite the Dogenzaka gate", "line": "Tokyu", "line_color": "#DA0442", "exit": "A2", "note": "6 extra-large"},
+  {"to": "Hikarie side", "sub": "B3F, in front of Hikarie", "line": "Tokyu", "line_color": "#DA0442", "exit": "K · L", "note": "5 extra-large · go fast"},
+  {"to": "Lockers full?", "sub": "shibuya-san, Fukuras 1F", "line": "Staffed", "line_color": "#0067C0", "exit": "JR West", "note": "¥1,000 · 10:00–19:30"}
+ ],
+ "tips": ["Shibuya Sky: no suitcases on the roof"],
+ "checked": "7 Dec 2026",
+ "heading": "WHICH LOCKERS?",
+ "badge": "AT"
+}
