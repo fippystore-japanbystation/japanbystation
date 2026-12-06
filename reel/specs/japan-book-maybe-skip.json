@@ -14,8 +14,8 @@
  "readable_v": 1,
  "emph": [
   "skip",
-  "maybe",
-  "must"
+  "consider",
+  "book"
  ],
  "pronounce": [
   "Nozomi",
@@ -23,7 +23,7 @@
   "Kyoto",
   "Osaka"
  ],
- "promise": "Before a Japan trip: skip the JR Pass if you only do Tokyo, Kyoto and Osaka (the 7-day pass is ¥50,000; single tickets come to about ¥28,800); maybe book Shinkansen seats, only on peak dates such as 25 December to 5 January, when every Nozomi seat is reserved; must: an eSIM, installed at home on Wi-Fi so maps work the moment you land.",
+ "promise": "Before a Japan trip: you can skip the JR Pass if you only do Tokyo, Kyoto and Osaka (¥50,000 vs about ¥28,800 in tickets); maybe consider booking Shinkansen seats (from Christmas to New Year every Nozomi seat must be booked); you should book your hotel for cherry blossom or autumn leaves, Shibuya Sky for sunset, the Ghibli Museum (no tickets at the door, on sale on the 10th for the next month) and an eSIM before you fly.",
  "hook_type": "LIST",
  "opening_type": "a surprising number",
  "series": "Before you go",
@@ -55,8 +55,8 @@
    ],
    "clauses": [
     [
-     "Going to Japan? What you can skip, what to consider, and what you should book before you fly.",
-     "Going to Japan? What you can skip, what to consider, and what you should book before you fly."
+     "Going to Japan? What you can skip, what to consider, and what you should book early.",
+     "Going to Japan? What you can skip, what to consider, and what you should book early."
     ]
    ]
   },
@@ -75,8 +75,8 @@
    ],
    "clauses": [
     [
-     "You can skip this: the JR Pass, if you only do Tokyo, Kyoto and Osaka.",
-     "You can skip this: the JR Pass, if you only do Tokyo, Kyoto and Osaka."
+     "You can skip: the JR Pass, if you only do Tokyo, Kyoto and Osaka.",
+     "You can skip: the JR Pass, if you only do Tokyo, Kyoto and Osaka."
     ],
     [
      "It costs fifty thousand yen. Normal tickets for that trip are about twenty-eight thousand.",
@@ -85,7 +85,7 @@
    ],
    "card": {
     "color": "coral",
-    "kicker": "✕",
+    "kicker": "1",
     "title": "You can skip: JR Pass",
     "small": "¥50,000 vs ~¥28,800 in tickets"
    }
@@ -98,30 +98,108 @@
     ],
     [
      "p1_px30936433_v1.jpg"
-    ],
-    [
-     "p1_u21c83caf_v1_ck22.jpg"
     ]
    ],
    "clauses": [
     [
-     "Maybe consider this: booking Shinkansen seats.",
-     "Maybe consider this: booking Shinkansen seats."
+     "Maybe consider: booking Shinkansen seats.",
+     "Maybe consider: booking Shinkansen seats."
     ],
     [
-     "From Christmas to New Year, every Nozomi seat must be booked. Other days, buy at the station.",
-     "From Christmas to New Year, every Nozomi seat must be booked. Other days, buy at the station."
+     "From Christmas to New Year, every Nozomi seat must be booked.",
+     "From Christmas to New Year, every Nozomi seat must be booked."
     ]
    ],
    "card": {
     "color": "sun",
-    "kicker": "?",
+    "kicker": "2",
     "title": "Maybe consider: Shinkansen seats",
     "small": "book for Christmas–New Year"
    }
   },
   {
    "id": "k3",
+   "clips": [
+    [
+     "p1_px40884563.jpg"
+    ],
+    [
+     "p1_px40884563_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "You should book: your hotel, for cherry blossom or autumn leaves.",
+     "You should book: your hotel, for cherry blossom or autumn leaves."
+    ],
+    [
+     "Kyoto hotels fill up early. Book one with free cancellation.",
+     "Kyoto hotels fill up early. Book one with free cancellation."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "You should book: peak-season hotel",
+    "small": "free cancellation"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "p1_u6b4e76c9.jpg"
+    ],
+    [
+     "p1_u8eb27606.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Book: Shibuya Sky, if you want the sunset.",
+     "Book: Shibuya Sky, if you want the sunset."
+    ],
+    [
+     "Sunset slots sell out first, and online is three hundred yen cheaper than at the counter.",
+     "Sunset slots sell out first, and online is ¥300 cheaper than at the counter."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "You should book: Shibuya Sky sunset",
+    "small": "online ¥300 cheaper"
+   }
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "p1_u22c78b7b.jpg"
+    ],
+    [
+     "p1_u22c78b7b_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Book: the Ghibli Museum.",
+     "Book: the Ghibli Museum."
+    ],
+    [
+     "There are no tickets at the door. They go on sale on the tenth of each month, for the next month.",
+     "There are no tickets at the door. They go on sale on the 10th of each month, for the next month."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "5",
+    "title": "You should book: Ghibli Museum",
+    "small": "on sale the 10th, for next month"
+   }
+  },
+  {
+   "id": "k6",
    "clips": [
     [
      "p1_u2b7af4f2.jpg"
@@ -132,8 +210,8 @@
    ],
    "clauses": [
     [
-     "You should book this: an e-SIM.",
-     "You should book this: an eSIM."
+     "And book this before you fly: an e-SIM.",
+     "And book this before you fly: an eSIM."
     ],
     [
      "Install it at home on Wi-Fi, so your maps work the moment you land.",
@@ -142,7 +220,7 @@
    ],
    "card": {
     "color": "mint",
-    "kicker": "✓",
+    "kicker": "6",
     "title": "You should book: eSIM",
     "small": "install it at home"
    }
@@ -151,7 +229,7 @@
    "id": "cta",
    "clips": [
     [
-     "p1_uddd22301.jpg"
+     "p1_u6b4e76c9_v1.jpg"
     ],
     [
      "p1_u2b7af4f2_v1.jpg"
@@ -169,5 +247,5 @@
    ]
   }
  ],
- "caption": "Going to Japan? What you can skip, what to consider, and what you should book before you fly.\nBefore you go\n\n❌ You can skip: the JR Pass (Tokyo–Kyoto–Osaka trips)\n🎫 The 7-day pass is ¥50,000; single tickets come to about ¥28,800.\n\n🤔 Maybe consider: booking Shinkansen seats\n🚄 25 Dec – 5 Jan every Nozomi seat must be booked. Other days, buy at the station.\n\n✅ You should book: an eSIM\n📶 Install it at home on Wi-Fi, so your maps work the moment you land.\n\n💬 Comment DM and we'll send you the full list.\n➕ Follow us for more Japan tips.\n\n📷 MaedaAkihiko (CC BY-SA 4.0), Syced (CC0), Fotointheworld (CC BY 4.0), jessedyck (CC0), via Wikimedia Commons\n\n#JRPass #Shinkansen #eSIM #JapanTrip #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+ "caption": "Going to Japan? What you can skip, what to consider, and what you should book early.\nBefore you go\n\n❌ You can skip: the JR Pass (Tokyo–Kyoto–Osaka trips)\n🎫 ¥50,000, while normal tickets for that trip are about ¥28,800.\n\n🤔 Maybe consider: booking Shinkansen seats\n🚄 25 Dec – 5 Jan every Nozomi seat must be booked. Other days, buy at the station.\n\n✅ You should book:\n🏨 Your hotel for cherry blossom or autumn leaves (Kyoto fills up early; pick free cancellation)\n🌇 Shibuya Sky for sunset (sunset slots sell out first; online ¥2,700/¥3,400 vs ¥3,000/¥3,700 at the counter)\n🏛️ The Ghibli Museum (no tickets at the door; on sale 10:00 JST on the 10th for the next month)\n📶 An eSIM, installed at home before you fly\n\n💬 Comment DM and we'll send you the full list.\n➕ Follow us for more Japan tips.\n\n📷 MaedaAkihiko (CC BY-SA 4.0), Syced (CC0), jessedyck (CC0), Joli Rumi (CC BY-SA 4.0), lumoplank (CC0), Fotointheworld (CC BY 4.0), via Wikimedia Commons\n\n#JRPass #Shinkansen #ShibuyaSky #GhibliMuseum #JapanTrip #Japan #JapanTravel #JapanTravelTips #VisitJapan"
 }
