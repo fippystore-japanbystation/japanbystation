@@ -293,7 +293,7 @@ for _s,_rows in BOOK.items():
     _box='<div class="howbook"><b class="t">🎫 How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div>'
     if _s in TOPBOOK:
         # Ling 6 Dec: strong booking box at the top (right under the lede) and again at the end
-        _top='<div class="wrap"><div class="howbook top"><b class="t">🎫 Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)} ↗</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div></div>'
+        _top='<div class="wrap"><div class="howbook top"><b class="t">🎫 Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div></div>'
         _bi=_b.find('<p class="byline wrap">'); _be=_b.find('</p>',_bi)+4 if _bi>=0 else -1
         _end=_b.rfind('</main>')
         if _be>4 and _end>0:
