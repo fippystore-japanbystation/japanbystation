@@ -45,7 +45,7 @@ b.querySelector(".hbub-x").onclick=function(){b.hidden=true};b.onclick=function(
   <div class="wrap">
     <p><b>Japan by Station</b> · Checked Japan travel answers, quick to read.</p>
     <p>Times are approximate, for the fastest regular train, and don't include waiting or walking inside big stations. We check them against operators and tourism bureaus and re-check every three months.</p>
-    <p>Some links earn us a commission if you book, at no extra cost to you. <a href="disclosure.html">How we make money</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></p>
+    <p>Some links earn us a commission if you book, at no extra cost to you. <a href="disclosure.html">How we make money</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></p>
     <p>Photos: Pexels contributors and Wikimedia Commons / Flickr photographers (CC licences), credited on each page.</p>
   </div>
 </footer>
@@ -191,6 +191,11 @@ pages["disclosure.html"]=(head("How We Make Money","Japan by Station earns commi
   <p>Commissions never decide which area we recommend. We recommend areas based on train times, walking distances and who is travelling. If an area isn't a good fit for you, we say so, even when it would be easier to sell.</p>
   <p>These commissions pay for keeping our guides checked and up to date.</p>
 '''))
+pages["credits.html"]=(head("Photo credits","Credits and licences for the photos used on Japan by Station: the city photos on the home page, from Wikimedia Commons photographers and Pexels contributors."),"",simple("","Photo credits",'''
+  <p>Thank you to the photographers whose work we use. Photos inside each guide are credited under the photo or in the byline.</p>
+  <h2>Home page</h2>
+  <p>@@CITYCRED@@</p>
+'''))
 pages["privacy.html"]=(head("Privacy Policy","How Japan by Station handles your data on japanbystation.com and on Instagram: site analytics, booking-site cookies, Instagram comments and messages."),"",simple("","Privacy Policy",'''
   <p><i>Last updated 25 November 2026.</i> Japan by Station runs japanbystation.com and the Instagram account <b>@japanbystation</b>. This policy explains what data we handle and why.</p>
   <h2>On this website</h2>
@@ -296,10 +301,10 @@ for _s,_rows in BOOK.items():
     if _s not in pages: continue
     _h,_c,_b=pages[_s]
     if 'class="howbook"' in _b: continue
-    _box='<div class="howbook"><b class="t">🎫 How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div>'
+    _box='<div class="howbook"><b class="t">🎫 How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</small></div>'
     if _s in TOPBOOK:
         # Ling 6 Dec: strong booking box at the top (right under the lede) and again at the end
-        _top='<div class="wrap"><div class="howbook top"><b class="t">🎫 Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>We may earn a commission if you book through these links. It doesn\'t change your price.</small></div></div>'
+        _top='<div class="wrap"><div class="howbook top"><b class="t">🎫 Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</small></div></div>'
         _bi=_b.find('<p class="byline wrap">'); _be=_b.find('</p>',_bi)+4 if _bi>=0 else -1
         _end=_b.rfind('</main>')
         if _be>4 and _end>0:
@@ -437,9 +442,9 @@ def _card(g):
     return (f'<a class="post" href="{g["slug"]}"><div class="post-img"><img src="{img}" alt="{html.escape(g.get("hero_alt",g["title"]))}" loading="lazy"></div>'
             f'<div class="post-tx"><span class="tag tag-{g.get("tag","coral")}">{html.escape(g["cat"])}</span><h3>{html.escape(g["title"])}</h3><p>{html.escape(g["card"])}</p><small>{g["city"]} · checked {dd}</small></div></a>')
 # home: "Start with your situation" (3 hand-picked guides) + latest 6 (excluding those 3) + city counts
-SITUATIONS=[("namba-5000-yen-private-room.html","I have ¥5,000 a night.",31728406,"A compact hotel room","What ¥5,000 really buys near Namba on a weeknight vs a Saturday."),
-            ("osaka-night-owls.html","I want to walk home after midnight.",37619882,"People walking through an Osaka izakaya street at night","Where to sleep so the last train doesn't matter."),
-            ("osaka-four-friends.html","There are four of us.",11062799,"Three beds in one apartment room","One apartment or two hotel rooms: how we'd decide.")]
+SITUATIONS=[("namba-5000-yen-private-room.html","My hotel budget is ¥5,000 a night.",31728406,"A compact hotel room","What ¥5,000 really buys near Namba on a weeknight vs a Saturday."),
+            ("osaka-night-owls.html","We'll be out late and want to walk back to the hotel.",37619882,"People walking through an Osaka izakaya street at night","Where to sleep so the last train doesn't matter."),
+            ("osaka-four-friends.html","We're 4 friends. Can we all stay together?",11062799,"Three beds in one apartment room","One apartment or two hotel rooms: how we'd decide.")]
 _live=set(GMETA)|{g["slug"] for g in LEGACY}
 _sit=[x for x in SITUATIONS if x[0] in _live]
 _sith=""
@@ -520,6 +525,7 @@ pages["index.html"]=(_h[0],_h[1],_body)
 # HOME v3 (Ling 5 Dec 14:01): cities higher with photos people recognise, a visible "Book before you go", a stronger Start here
 _CITYLOCAL={"Nagoya":"nagoya","Sapporo":"sapporo","Fukuoka":"fukuoka","Hiroshima":"hiroshima","Hokkaido":"hokkaido","Kanazawa":"kanazawa"}
 _CITYCRED="City photos: Nagoya Castle by Tomio344456 (CC BY-SA 4.0), Sapporo TV Tower by LR0725 (CC BY-SA 4.0), Nakasu yatai by Yoshikazu Takada (CC BY 2.0), Itsukushima torii by Bernard Gagnon (CC BY-SA 3.0), Otaru Canal by Suicasmo (CC BY-SA 4.0), Kenrokuen by そらみみ (CC BY-SA 4.0), all via Wikimedia Commons; others Pexels."
+_pc=pages["credits.html"]; pages["credits.html"]=(_pc[0],_pc[1],_pc[2].replace("@@CITYCRED@@",html.escape(_CITYCRED)))
 _b=pages["index.html"][2]
 for _c,_f in _CITYLOCAL.items():
     _b=re.sub(r'(<a class="city2 live" href="[^"]*"><img src=")[^"]*(" alt="Travel guides for '+_c+r', Japan")', r'\g<1>/img/cities/'+_f+r'.jpg\g<2>', _b)
@@ -531,7 +537,7 @@ for _c,_f in _CITYLOCAL.items():
 _cm=re.search(r'<section class="wrap sec" aria-labelledby="h-cities">.*?</section>',_b,re.S)
 _sm=re.search(r'<section class="wrap sec" aria-labelledby="h-sit">.*?</section>',_b,re.S)
 if _cm:
-    _citysec=_cm.group(0).replace("Where we've written about","Pick a city").replace('</div>\n  </section>','</div><p class="ccred">'+html.escape(_CITYCRED)+'</p>\n  </section>')
+    _citysec=_cm.group(0).replace("Where we've written about","Pick a city")
     _b=_b.replace(_cm.group(0),'',1)
     if _sm: _b=_b.replace(_sm.group(0),'',1)
     def _gl(sl,lab): return f'<a href="{sl}">{lab}</a>' if (sl+".html") in GMETA or (sl+".html") in pages else ''
@@ -556,7 +562,7 @@ if _cm:
     for _e,_t,_d,_u,_g in _bk:
         _gg=f'<a class="b3g" href="{_g}">Which one? Our guide</a>' if _g and ((_g+".html") in GMETA or (_g+".html") in pages) else ''
         _bks+=f'<div class="b3"><span class="b3e">{_e}</span><b>{_t}</b><p>{_d}</p><a class="b3go" rel="sponsored noopener" target="_blank" href="{_u}">See prices on Klook</a>{_gg}</div>'
-    _bks+='</div><p class="b3d">We may earn a commission if you book through these links. It doesn\'t change your price.</p></section>'
+    _bks+='</div><p class="b3d">Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</p></section>'
     _h3css='''<style>
 .cities2{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
 .city2{position:relative!important;display:block!important;border:0!important;border-radius:12px!important;overflow:hidden!important;height:112px!important;box-shadow:none!important;padding:0!important;background:#ddd!important}

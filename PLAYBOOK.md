@@ -490,3 +490,8 @@ EVERY SEO RUN:
 - Next: full redesign mockup after the Sunday reset; shorter paragraphs and more subheads on dense pages.
 
 **PRONOUNCE LIST = JAPANESE WORDS ONLY (6 Dec, Ling: "Universal" said wrong)**: a spec's "pronounce" list turns every word into Japanese-style romaji sounds. Never put English or brand words in it (Universal, Super Nintendo World, smartEX, Skyliner, eSIM…): they come out wrong. Don't say "USJ" in the voice (it reads as "udge"): say "Universal Studios Japan" and show "USJ" on screen only.
+
+### HOME + BOOKING WORDING (Ling, 6 Dec 22:28)
+- No photo-credit text blocks on the home page. Home photo credits live on /credits.html (footer link "Photo credits"); guides keep their credit under each photo/byline.
+- Booking-box note is friendly, not legalistic: "Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!" (keep a short note near affiliate links; the footer + disclosure.html carry the full version).
+- Any "start from your situation" line must be how a traveller would actually say it: "My hotel budget is ¥5,000 a night.", "We'll be out late and want to walk back to the hotel.", "We're 4 friends. Can we all stay together?" Never a bare fragment like "I have ¥5,000 a night."
