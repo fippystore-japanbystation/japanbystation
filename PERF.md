@@ -344,6 +344,8 @@ Next experiments
 | fb-news-2026-12-03 (FB text) | Lawson ¥2,160 overstuffed lucky bag, 16 items, 2 kg+ | SoraNews24 | 3 Dec ~04:40 MYT (order 13.5, posts next) | | | | | |
 | japan-word-of-2026-ai-news | Sanseido's new word of 2026 "gyurareru" (= replaced by AI, from "singularity"); No. 2 doparu, No. 9 obondama | SoraNews24 + nippon.com | 4 Dec ~04:30 MYT | expected ≈ 4 Dec 21:35 MYT | | | | |
 | fb-news-2026-12-04 (FB text) | Tokyo DisneySea to open an all-capsule-toy shop (Lost River Delta, fall 2027) | SoraNews24 (Tokyo Disney Resort) | 4 Dec ~04:30 MYT (order 13.6, posts next) | | | | | |
+| kfc-japan-quitting-christmas-news | KFC Japan ads 'We're quitting Christmas' = wordplay for 'starting early'; Flying Christmas packs to 18 Dec | SoraNews24 + Watch Impress | 6 Dec ~13:15 MYT (moved to 3rd in queue) | expected ≈ 6 Dec 18:05 MYT | | | | |
+| fb-news-2026-12-06 (FB text) | Starbucks Japan Strawberry Rouge Frappuccino (red glaze, macarons) | SoraNews24 | 6 Dec ~13:15 MYT (order 12.9, posts next) | | | | | |
 
 ## SNAPSHOT 6 Dec 09:45 MYT (IG API, last 45 posts; followers 106, was ~50 on 1 Dec)
 - Best: Otaru 5 things (2,513 reach / 116 saves / 51 shares), Sapporo in December (2,535 / 68 / 41), Namba 5 things (2,104 / 113 / 28), Osaka Station mistakes (1,837 / 51 / 17), Shin-Osaka→Kyoto ¥580 or ¥1,450 (1,662, watch 13.8 s), Fukuoka food rules (1,637), Dr Yellow news (1,503), Umeda 4 meals (1,485), Hakone ropeway (1,308, watch 17.1 s).
