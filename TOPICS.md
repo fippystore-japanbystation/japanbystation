@@ -328,7 +328,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] 15 · itami-sky-park-without-a-car · PLANES · page ✓  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [x] 80 · kiyosumi-shirakawa-what-to-pay-for · KIYOSUMI · page ✓  (Tokyo · BRIEFS-TOKYO-71-80.md)
 - [x] SEO · minoh-falls-to-katsuoji-walk-or-bus · DARUMA · page ✓  (Osaka · Minoh Falls to Katsuo-ji: no bus since Mar 2025 → bus 30 up from Minoh-Kayano, walk down; linked both ways with minoh-falls-autumn-afternoon) — FB posts queued with images
-- [ ] SEO · Tokyo · Tokyo Character Street at Tokyo Station: which exit/gate (verify on the official site; believed Yaesu side, Tokyo Station First Avenue B1), hours, which shops, how long to allow before a Shinkansen · searches: "tokyo station character street", "tokyo character street hours" (Google autocomplete 26 Nov, #7 for "tokyo station "; no page; G03/H01 don't cover it)
+- [~] 6 Dec 23:40 run4 SEO · Tokyo · Tokyo Character Street at Tokyo Station: which exit/gate (verify on the official site; believed Yaesu side, Tokyo Station First Avenue B1), hours, which shops, how long to allow before a Shinkansen · searches: "tokyo station character street", "tokyo character street hours" (Google autocomplete 26 Nov, #7 for "tokyo station "; no page; G03/H01 don't cover it)
 
 ## Finished briefs
 - [x] 01 · namba-5000-yen-private-room · PRIVACY · page ✓ · reel ✓
@@ -369,8 +369,8 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] X03 · osaka-winter-lights-2026 · MIDOSUJI (+HIKARI) · page ✓ (6 Dec run3: City of Osaka Hikari no Kyoen 2026 PDFs: Midosuji 3 Nov–31 Dec ~17–25, 4 km, 5 colour areas, Kitamido art off 17–24 Nov + 11 Dec; Nakanoshima facade + 150 m tunnel to 31 Dec, Public Hall mapping 11–25 Dec 17:30–21:30 last 21:20, Light Market 16–22; Namba Hikari Tabi 13 Nov–14 Feb, Tsutenkaku tree to 25 Dec; UMEDA MEETS HEART 21 Nov–25 Dec; Osaka Castle Illuminage 20 Nov–14 Feb ¥2,000 cash at gate (osaka-info), Klook 98072; one more = Umeda intake tower 8.5 s colour cycle; 7 CC photos) · FB fb-midosuji-1 (fun, no link, order 160.5 = timely) · Osaka · SEASON · Osaka winter lights 2026: Osaka Hikari Renaissance (Nakanoshima), Midosuji illumination, Namba Hikari Tabi, Umeda — dates, free or paid, a one-evening route
 - [x] G03 · food-near-tokyo-station · EKIBEN · page ✓ · reel ✓ (2 Dec: "Tokyo Station food: 5 things to know", E14) — FB fun post fb-ekiben-1 queued  (Tokyo · GROUND · Food at and near Tokyo Station (inside the gates vs Y)
 - [x] G04 · tokyo-station-coin-lockers · GRANSTA · page ✓ — FB fun post fb-gransta-1 queued  (Tokyo · GROUND · Luggage at Tokyo Station)
-- [ ] X04 · Tokyo · SEASON · Tokyo winter illuminations 2026: Marunouchi, Roppongi Keyakizaka, Tokyo Dome City, Yomiuriland Jewellumination, Sumida bamboo lanterns — dates, free or paid, one evening plan
-- [ ] X05 · Tokyo · SEASON · New Year in Japan for visitors: what closes 31 Dec–3 Jan, hatsumode (where it is calm vs packed), fukubukuro lucky bags, New Year food
+- [~] 6 Dec 23:40 run4 X04 · Tokyo · SEASON · Tokyo winter illuminations 2026: Marunouchi, Roppongi Keyakizaka, Tokyo Dome City, Yomiuriland Jewellumination, Sumida bamboo lanterns — dates, free or paid, one evening plan
+- [~] 6 Dec 23:40 run4 X05 · Tokyo · SEASON · New Year in Japan for visitors: what closes 31 Dec–3 Jan, hatsumode (where it is calm vs packed), fukubukuro lucky bags, New Year food
 - [x] G05 · food-near-shibuya-station · HACHIKO · page ✓ — FB: none new (queue buffer)  (Tokyo · GROUND · Food near Shibuya Station by exit)
 - [ ] G06 · Tokyo · GROUND · Luggage storage at Shibuya Station (lockers, Mark City / Scramble Square, before Shibuya Sky) · searches: "luggage storage shibuya station", "luggage storage shibuya sky"
 - [ ] G07 · Tokyo · GROUND · Food near Ueno Station (Ameyoko, inside the station, open early) · searches: "food near ueno station", "restaurants near ueno station"
