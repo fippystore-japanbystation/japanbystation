@@ -495,3 +495,11 @@ EVERY SEO RUN:
 - No photo-credit text blocks on the home page. Home photo credits live on /credits.html (footer link "Photo credits"); guides keep their credit under each photo/byline.
 - Booking-box note is friendly, not legalistic: "Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!" (keep a short note near affiliate links; the footer + disclosure.html carry the full version).
 - Any "start from your situation" line must be how a traveller would actually say it: "My hotel budget is ¥5,000 a night.", "We'll be out late and want to walk back to the hotel.", "We're 4 friends. Can we all stay together?" Never a bare fragment like "I have ¥5,000 a night."
+
+### EDITORIAL DESIGN v1 (Ling 6 Dec 23:13, after the design research report)
+- Design system lives in editorial.css (appended last to style.css; rules prefixed "html body" so they beat old inline styles). Fonts self-hosted in site/fonts: Source Serif 4 (headings 600/700) + Source Sans 3 (text 400/600/700). No Google Fonts/Nunito.
+- Colours: near-black ink #1c1c1e, muted #5c5e66, warm white bg #fcfbf8, soft band #f4f1eb, hairline #e4dfd5. ONE accent: coral #b8452e, only for links and booking buttons. No purple headings, no pastel card fills, no dotted background.
+- Shapes: radius 6px, hairline borders, no drop/offset shadows, nothing rotated. Labels = small uppercase text in coral (no tilted tape, no pill badges). No emoji as icons or in labels/headings.
+- Guide pages: one 760px reading column, breadcrumb (Home / City / Category) above the hero, byline ends with "How we check".
+- Trust layer: /how-we-check (sources, check dates, honest AI-use note, photos, money, corrections), footer links How we check · How we make money · About · Privacy · Photo credits. Never invent authors/reviews. Author name/photo only after Ling agrees.
+- GA4 (G-G13XXKV55G): affiliate_click {partner, block, link_text} and next_step_click {block, link_text}; content_group = city from the kicker. Custom dimensions "Affiliate partner" (partner) and "Click block" (block) created 6 Dec. Main KPI = affiliate clicks per session, by channel; secondary = views per session (target 1.8–2.2).

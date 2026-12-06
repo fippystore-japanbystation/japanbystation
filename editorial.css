@@ -1,0 +1,148 @@
+
+/* ===== EDITORIAL v1 (Ling 6 Dec 2026 23:13) =====================================
+   A quiet, editorial design system on top of the old playful theme.
+   One serif for headings, one clean sans for text, near-black ink, ONE accent (coral)
+   kept for links and booking buttons, small radii, no tilted stickers, no emoji icons,
+   no dotted background. Rules use "html body" so they win over the older inline styles. */
+@font-face{font-family:"JBS Serif";src:url(/fonts/source-serif-4-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"JBS Serif";src:url(/fonts/source-serif-4-latin-700-normal.woff2) format("woff2");font-weight:700 900;font-style:normal;font-display:swap}
+@font-face{font-family:"JBS Sans";src:url(/fonts/source-sans-3-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"JBS Sans";src:url(/fonts/source-sans-3-latin-600-normal.woff2) format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
+@font-face{font-family:"JBS Sans";src:url(/fonts/source-sans-3-latin-700-normal.woff2) format("woff2");font-weight:700 900;font-style:normal;font-display:swap}
+@font-face{font-family:"JBS Sans Fallback";src:local("Arial");size-adjust:93%;ascent-override:110%;descent-override:31%;line-gap-override:0%}
+@font-face{font-family:"JBS Serif Fallback";src:local("Georgia");size-adjust:97%;ascent-override:98%;descent-override:30%;line-gap-override:0%}
+
+html:root{
+  --bg:#fcfbf8; --soft:#f4f1eb; --card:#ffffff; --ink:#1c1c1e; --muted:#5c5e66; --rule:#e4dfd5;
+  --coral:#b8452e; --coral-t:#f7ece8; --accent:#b8452e;
+  --mint:#2e6b5f; --mint-t:#f4f1eb; --sun:#1c1c1e; --sun-t:#f4f1eb; --sky:#2e5a86; --sky-t:#f4f1eb;
+  --pink:#5c5e66; --pink-t:#f4f1eb; --lilac:#5c5e66; --lilac-t:#f4f1eb;
+  --namba:var(--coral); --namba-t:var(--soft); --umeda:var(--mint); --umeda-t:var(--soft); --tennoji:#8a6a1f; --tennoji-t:var(--soft);
+  --shadow:none; --r:6px;
+  --display:"JBS Serif","JBS Serif Fallback",Georgia,"Times New Roman",serif;
+  --body:"JBS Sans","JBS Sans Fallback",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+html body{background:var(--bg);background-image:none;color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.65;font-weight:400}
+html body h1,html body h2,html body h3,html body h4{font-family:var(--display);font-weight:600;letter-spacing:-.012em;color:inherit;line-height:1.2}
+html body h1{font-size:clamp(30px,5.4vw,46px)}
+html body h2{font-size:clamp(23px,3.6vw,30px)}
+html body h3{font-size:19px}
+html body main p a,html body main li a,html body .lede a,html body .byline a{color:var(--coral);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+html body b,html body strong{font-weight:600}
+html body mark{background:none;color:inherit}
+
+/* labels: flat small caps instead of tilted tape and pills */
+html body .tape,html body .kicker,html body .tag,html body .tag2,html body .spot .sl-b,html body .kr-next small,html body .quick-answer>b,html body .concerns-hint{
+  transform:none!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;
+  font-family:var(--body)!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.09em;text-transform:uppercase;color:var(--coral)!important;opacity:1}
+html body .hero .kicker{color:inherit!important;opacity:.85}
+html body .tag{display:block;margin-bottom:4px}
+html body .sec-h{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:18px}
+html body .squiggle{display:none}
+
+/* emoji used as icons: gone (the words carry the meaning) */
+html body .ico,html body .b3e,html body .tool-i,html body .hfab-i,html body .hbub-ar{display:none!important}
+
+/* nav */
+html body .nav{border-bottom:1px solid var(--rule);padding-top:12px;padding-bottom:12px;gap:6px 16px}
+html body .nav .brand{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:-.01em;color:var(--ink)}
+html body .nav .brand i{color:var(--muted);font-style:italic;font-weight:600}
+html body .nav .links{font-size:15px;color:var(--muted);gap:14px}
+html body .nav .links a{text-decoration:none}
+html body .nav .links b{color:var(--ink);font-weight:600}
+html body .hungry-pill{background:none!important;border:1px solid var(--rule)!important;border-radius:6px!important;padding:3px 10px!important;color:var(--ink)!important;font-weight:600!important;font-size:14px;text-decoration:none}
+@media (max-width:700px){html body .nav .links{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:2px}html body .nav .links::-webkit-scrollbar{display:none}html body .nav .links a{white-space:nowrap}}
+
+/* breadcrumb + byline */
+html body .crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--muted);padding-top:14px;padding-bottom:2px}
+html body .crumbs a{color:var(--muted);text-decoration:none}
+html body .crumbs a:hover{color:var(--coral);text-decoration:underline}
+html body .crumbs span[aria-hidden]{opacity:.5}
+html body .byline{font-size:14px;color:var(--muted)}
+html body .lede{font-size:20px;line-height:1.55;color:var(--ink)}
+
+/* hero: photo with no tilt, clean corners */
+html body .hero img,html body .hello-photos img{transform:none!important;border-radius:var(--r);box-shadow:none!important;border:0!important}
+html body .hero h1{letter-spacing:-.015em}
+html body .hello h1{font-size:clamp(32px,6vw,52px);max-width:16ch}
+html body .hello-sub{color:var(--muted);font-size:19px}
+
+/* cards, boxes and panels: white, hairline border, small radius, no shadow */
+html body .card,html body .post,html body .b3,html body .tool,html body .rt,html body .deal,html body .mini-deal,html body .two div,html body .related a,html body .kgrid a,html body .s3,html body .sit,html body .concern,html body .team-card,html body .quick-answer,html body .kr-next,html body .tip,html body .faq details,html body .ticket{
+  background:var(--card)!important;border:1px solid var(--rule)!important;border-radius:var(--r)!important;box-shadow:none!important;transform:none!important}
+html body .post:hover,html body .kgrid a:hover,html body .city2:hover{transform:none}
+html body .tip{background:var(--soft)!important}
+html body .team-card{background:var(--soft)!important;padding:28px}
+html body .quick-answer{border-left:3px solid var(--ink)!important}
+html body .quick-answer p{color:var(--ink)!important;font-size:17px}
+html body .concern{color:var(--ink)!important;text-align:left}
+html body .concern b{font-family:var(--display);font-weight:600;font-size:18px}
+html body .concern[aria-expanded="true"]{border-color:var(--ink)!important}
+html body .card .big,html body .card.withimg .big{font-family:var(--display);font-size:28px!important;font-weight:600;line-height:1.15;color:var(--ink)}
+html body .card h4{font-family:var(--body);font-size:15px;font-weight:600;color:var(--muted)}
+html body .city2{border-radius:var(--r);box-shadow:none!important}
+html body .city2 span{border-radius:4px}
+html body .city2 b{font-family:var(--display);font-weight:600}
+html body .spot .sl{border-radius:var(--r)}
+html body .spot .sl-b{color:#fff!important;opacity:.9}
+html body .s3n{background:var(--ink)!important;color:#fff!important;border-radius:4px!important}
+html body .post h3,html body .kgrid b,html body .kr-next b{font-family:var(--display);font-weight:600}
+
+/* in-page jump links: a quiet "On this page" row instead of colour pills */
+html body .jump{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:14px}
+html body .jump a{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;border-radius:0!important;color:inherit!important;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+html body .hubjump a{background:none!important;box-shadow:none!important;border:1px solid var(--rule)!important;border-radius:var(--r)!important;font-weight:600}
+
+/* "More in…" chips */
+html body .kr-chips a{background:var(--card)!important;border:1px solid var(--rule)!important;border-radius:var(--r)!important;box-shadow:none!important;color:var(--ink)!important;font-weight:600!important}
+html body .kr-chips a.y{background:var(--card)!important}
+html body .kr-lab{font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:600;opacity:1;color:var(--muted)}
+
+/* buttons: ink for site actions, coral only for booking */
+html body .pill,html body .sl-go,html body .tool-go{background:var(--ink)!important;color:#fff!important;border:0!important;border-radius:var(--r)!important;box-shadow:none!important;font-weight:600!important}
+html body .pill.ghost{background:transparent!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--ink)!important}
+html body .tool-go{background:none!important;color:var(--coral)!important;padding:0!important}
+html body a[rel~=sponsored],html body .howbook a.bk,html body .b3go{background:var(--coral)!important;color:#fff!important;border:0!important;border-radius:var(--r)!important;box-shadow:none!important;font-weight:600!important;text-decoration:none!important}
+
+/* booking boxes */
+html body .howbook,html body .howbook.top{background:var(--card)!important;border:1px solid var(--rule)!important;border-top:3px solid var(--coral)!important;border-radius:var(--r)!important;box-shadow:none!important}
+html body .howbook b.t{font-family:var(--display);font-weight:600;font-size:19px}
+html body .howbook small,html body .b3d{font-size:12.5px;color:var(--muted);opacity:1}
+
+/* follow block + footer */
+html body .follow-us p{background:var(--soft)!important;color:var(--ink)!important;border:1px solid var(--rule);border-radius:var(--r)!important}
+html body .follow-us a{border-radius:var(--r)!important;font-weight:600}
+html body .follow-us a.ig{background:var(--ink)!important;color:#fff!important}
+html body .follow-us a.fb{background:var(--card)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--ink)}
+html body footer{background:var(--soft)!important;border-top:1px solid var(--rule);color:var(--muted)}
+html body footer b{color:var(--ink);font-family:var(--display);font-weight:600}
+
+/* floating "Hungry?" button: quieter */
+html body .hfab{background:var(--ink)!important;color:#fff!important;border:0!important;border-radius:var(--r)!important;box-shadow:0 2px 10px rgba(0,0,0,.15)!important;animation:none!important}
+html body .hbub{border-radius:var(--r)!important;border:1px solid var(--rule)!important;box-shadow:0 4px 18px rgba(0,0,0,.12)!important;background:#fff!important;color:var(--ink)!important}
+
+/* --- guide pages: one calm reading column (desktop had a two-column hero + offset text) --- */
+html body .crumbs{max-width:760px;margin:0 auto}
+html body:has(.crumbs) .hero{grid-template-columns:1fr!important;max-width:760px;padding:0 20px;gap:18px}
+html body:has(.crumbs) .hero .wrap{max-width:none;padding-top:8px}
+html body:has(.crumbs) .hero img{order:2;aspect-ratio:16/9;transform:none!important}
+html body:has(.crumbs) main .wrap,html body:has(.crumbs) main .wrap.sec,html body:has(.crumbs) main .sec{max-width:760px;margin-left:auto;margin-right:auto}
+html body:has(.crumbs) main .sec>p,html body:has(.crumbs) main .sec>ul,html body:has(.crumbs) main .sec>ol,html body:has(.crumbs) main .sec>h2,html body:has(.crumbs) main .sec>h3,html body:has(.crumbs) main .sec>.photo{max-width:none}
+html body:has(.crumbs) .lede,html body:has(.crumbs) .byline{max-width:760px}
+html body .photo img{border-radius:var(--r)}
+html body .photo figcaption{font-size:13px;color:var(--muted)}
+
+/* --- nav on phones: brand + "Food near me" on row 1, links scroll on row 2 --- */
+html body .nav{flex-wrap:wrap}
+html body .hungry-pill{white-space:nowrap;flex:0 0 auto}
+@media (max-width:700px){html body .nav .links{order:3;flex:0 0 100%}}
+
+/* --- home: one calm photo instead of the collage; tidy question cards --- */
+html body .hello-photos{position:relative}
+html body .hello-photos .p2,html body .hello-photos .p3{display:none!important}
+html body .hello-photos .p1{position:static!important;width:100%!important;height:auto!important;aspect-ratio:4/3;object-fit:cover}
+html body .concern{position:relative;padding-right:38px!important}
+html body .s3l a{background:none!important;border:1px solid var(--rule);color:var(--ink)!important;font-weight:600!important;border-radius:var(--r)!important}
+html body .hello-photos{height:auto!important}
+@media (max-width:700px){html body .hello-photos{order:2!important}}
+html body .concern b{font-size:17px}

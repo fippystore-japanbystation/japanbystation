@@ -16,11 +16,12 @@ NAV_CITIES=[]   # filled after guides are discovered: [(city, slug, count)]
 def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
-    links=a("home","index.html","Home")+"".join(a("city-"+sl,sl+".html",c) for c,sl,n in NAV_CITIES)
-    links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("about","about.html","About")
-    return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="background:#FFD23F;color:#221D19;border:2px solid #221D19;border-radius:999px;padding:3px 10px;margin:0 8px 0 auto;flex:0 0 auto;font-weight:800;text-decoration:none;white-space:nowrap">🍜 Hungry?</a><span class="links">'+links+'</span></nav>'
+    _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
+    links="".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
+    links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
+    return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="hungry.html" class="hungry-pill" onclick="try{gtag(\'event\',\'hungry_click\')}catch(e){}" style="margin:0 0 0 auto">Food near me</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
-<div class="hbub" id="hbub" hidden role="status"><button type="button" class="hbub-x" aria-label="Close">×</button><b>Hungry near a station? 🍜</b><span>Tap for 3 food picks near you, open right now.</span><span class="hbub-ar" aria-hidden="true">👇</span></div>
+<div class="hbub" id="hbub" hidden role="status"><button type="button" class="hbub-x" aria-label="Close">×</button><b>Hungry near a station?</b><span>Tap for 3 food picks near you, open right now.</span><span class="hbub-ar" aria-hidden="true">👇</span></div>
 <style>
 .hfab{position:fixed;right:14px;bottom:16px;z-index:60;display:flex;align-items:center;gap:6px;background:#FFD23F;color:#221D19;border:2.5px solid #221D19;border-radius:999px;padding:10px 16px 10px 12px;font-weight:900;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #221D19;animation:hfab-pop .5s ease-out 1.2s both, hfab-wig 3.5s ease-in-out 3s infinite;transition:bottom .25s}
 .hfab-i{font-size:24px;line-height:1}
@@ -45,7 +46,7 @@ b.querySelector(".hbub-x").onclick=function(){b.hidden=true};b.onclick=function(
   <div class="wrap">
     <p><b>Japan by Station</b> · Checked Japan travel answers, quick to read.</p>
     <p>Times are approximate, for the fastest regular train, and don't include waiting or walking inside big stations. We check them against operators and tourism bureaus and re-check every three months.</p>
-    <p>Some links earn us a commission if you book, at no extra cost to you. <a href="disclosure.html">How we make money</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></p>
+    <p>Some links earn us a commission if you book, at no extra cost to you. <a href="how-we-check.html">How we check</a> · <a href="disclosure.html">How we make money</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></p>
     <p>Photos: Pexels contributors and Wikimedia Commons / Flickr photographers (CC licences), credited on each page.</p>
   </div>
 </footer>
@@ -65,11 +66,8 @@ def head(title,desc):
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.pexels.com">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/source-serif-4-latin-600-normal.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/fonts/source-sans-3-latin-400-normal.woff2" crossorigin>
 <style>@font-face{{font-family:"Nunito Fallback";src:local("Arial");size-adjust:101.5%;ascent-override:99.6%;descent-override:34.8%;line-gap-override:0%}}.hero{{position:relative;overflow:hidden}}.hero>img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}</style>
 <link rel="stylesheet" href="style.css?v={CSSV}">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
@@ -99,7 +97,7 @@ def body_of(fn):
     return fiximg(s[a:b])
 def relink(s):
     return s.replace('href="index.html#','href="osaka-where-to-stay.html#').replace('href="index.html"','href="osaka-where-to-stay.html"')
-CSSV = "25"
+CSSV = "26"
 pages={}
 # ---- Osaka where to stay with traveller filter
 osaka=relink(body_of("index.html"))
@@ -191,8 +189,23 @@ pages["disclosure.html"]=(head("How We Make Money","Japan by Station earns commi
   <p>Commissions never decide which area we recommend. We recommend areas based on train times, walking distances and who is travelling. If an area isn't a good fit for you, we say so, even when it would be easier to sell.</p>
   <p>These commissions pay for keeping our guides checked and up to date.</p>
 '''))
+pages["how-we-check.html"]=(head("How We Check and Update Our Japan Guides","How we check Japan train times, prices and dates: official sources first, the check date on every page, how we use AI tools, photos, and how we make money."),"check",simple("","How we check and update our guides",'''
+  <p class="lede">Every guide on Japan by Station answers one real trip question, and the answer is only useful if it's right on the day you travel. This is how we make sure of that.</p>
+  <h2>1. Official sources first</h2>
+  <p>Train times and fares come from the operators themselves (JR companies, Tokyo Metro, Osaka Metro, private railways), airports and city tourism bureaus. Opening hours, ticket prices and event dates come from the venue's or organiser's own site. Every guide lists its sources at the bottom of the page. When we can only find a figure in a travel guide or on a booking site, we say so.</p>
+  <h2>2. The check date is on every page</h2>
+  <p>Each guide shows the date we last checked it. Seasonal pages (lights, festivals, Christmas markets, snow) are re-checked every season, and everything else at least every three months. Prices and ratings from booking sites change daily, so we show them as "about" and name the day we saw them.</p>
+  <h2>3. How we use AI tools</h2>
+  <p>We're a small independent site, and we use AI tools to help us research, draft and lay out pages. A guide only goes up after its times, prices and dates have been checked against the sources listed on it. We never invent authors, reviews or first-hand stories.</p>
+  <h2>4. Photos</h2>
+  <p>Photos come from Wikimedia Commons and Flickr photographers under Creative Commons licences (credited under each photo) and from Pexels. We don't use AI-generated pictures of real places.</p>
+  <h2>5. How we make money</h2>
+  <p>Some links to booking sites (for example Klook, hotels and eSIMs) earn us a small commission if you book, at no extra cost to you. Nobody pays to be included, and if a ticket or an area isn't worth it for most people, we say so. More in <a href="disclosure.html">How we make money</a>.</p>
+  <h2>6. Found a mistake?</h2>
+  <p>Tell us on <a href="https://www.instagram.com/japanbystation/">Instagram @japanbystation</a> or <a href="https://www.facebook.com/1512969825226649">Facebook</a>. We fix it, and the check date on the page changes when we do.</p>
+'''))
 pages["credits.html"]=(head("Photo credits","Credits and licences for the photos used on Japan by Station: the city photos on the home page, from Wikimedia Commons photographers and Pexels contributors."),"",simple("","Photo credits",'''
-  <p>Thank you to the photographers whose work we use. Photos inside each guide are credited under the photo or in the byline.</p>
+  <p>Thank you to the photographers whose work we use. Photos inside each guide are credited under the photo or in the byline.</p>\n  <h2>Pexels</h2>\n  <p>Home page photos on Pexels: Royce Ho, Talha Resitoglu, Julien, MacroLingo LLC, Glen Zi, Imani Williams, Arnaud Audoin, Iban Lopez Luna.</p>
   <h2>Home page</h2>
   <p>@@CITYCRED@@</p>
 '''))
@@ -301,14 +314,14 @@ for _s,_rows in BOOK.items():
     if _s not in pages: continue
     _h,_c,_b=pages[_s]
     if 'class="howbook"' in _b: continue
-    _box='<div class="howbook"><b class="t">🎫 How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</small></div>'
+    _box='<div class="howbook"><b class="t">How to book</b><ul>'+"".join(f'<li><a href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</small></div>'
     if _s in TOPBOOK:
         # Ling 6 Dec: strong booking box at the top (right under the lede) and again at the end
-        _top='<div class="wrap"><div class="howbook top"><b class="t">🎫 Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</small></div></div>'
+        _top='<div class="wrap"><div class="howbook top"><b class="t">Book before you go</b><ul>'+"".join(f'<li><a class="bk" href="{u}" rel="sponsored noopener" target="_blank">{html.escape(t)}</a><span>{html.escape(n)}</span></li>' for t,n,u in _rows)+'</ul><small>Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!</small></div></div>'
         _bi=_b.find('<p class="byline wrap">'); _be=_b.find('</p>',_bi)+4 if _bi>=0 else -1
         _end=_b.rfind('</main>')
         if _be>4 and _end>0:
-            _b=_b[:_be]+_top+_b[_be:_end]+'<div class="wrap">'+_box.replace('🎫 How to book','🎫 Ready to book?')+'</div>'+_b[_end:]
+            _b=_b[:_be]+_top+_b[_be:_end]+'<div class="wrap">'+_box.replace('How to book','Ready to book?')+'</div>'+_b[_end:]
             pages[_s]=(_h,_c,_b+_BOOK_CSS); continue
     _hs=[mm.start() for mm in re.finditer(r'<h2[\s>]',_b)]
     _i=_hs[1] if len(_hs)>1 else (_hs[0] if _hs else -1)
@@ -328,15 +341,15 @@ for _s,_m in list(GMETA.items()):
     _chips=""
     if _pool:
         _lab=_sts[0] if any(w in _sts[0] for w in ("Airport","Station","Day trips")) else _sts[0]+" Station"
-        _chips='<p class="kr-lab">More for '+html.escape(_lab)+' 👉</p><div class="kr-chips">'
+        _chips='<p class="kr-lab">More for '+html.escape(_lab)+'</p><div class="kr-chips">'
         _hdone=False
         for o in _pool[:5]:
-            if not _hdone and _rank(o)>=3: _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a>'; _hdone=True
-            _chips+=f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>'
-        if not _hdone: _chips+='<a class="y" href="hungry.html">🍜 Hungry? 3 picks</a>'
+            if not _hdone and _rank(o)>=3: _chips+='<a class="y" href="hungry.html">Food near the station</a>'; _hdone=True
+            _chips+=f'<a href="{o}">{html.escape(_short(GMETA[o]["title"]))}</a>'
+        if not _hdone: _chips+='<a class="y" href="hungry.html">Food near the station</a>'
         _chips+='</div>' 
     elif _same:
-        _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+' 👉</p><div class="kr-chips">'+"".join(f'<a href="{o}">{_emo(o)} {html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
+        _chips='<p class="kr-lab">More in '+html.escape(_m.get("city",""))+'</p><div class="kr-chips">'+"".join(f'<a href="{o}">{html.escape(_short(GMETA[o]["title"]))}</a>' for o in _same[:5])+'</div>'
     if _chips:
         _qm=re.search(r'<div class="quick-answer">.*?</div>',_b,re.S)
         _i=_qm.end() if _qm else (_b.find('</h1>')+5 if _b.find('</h1>')>0 else -1)
@@ -420,7 +433,7 @@ for _s,_m in GMETA.items():
 
     if _q:
         _more='<a href="#h-v">Why we say this ↓</a>' if 'id="h-v"' in _b else ''
-        _card=f'<div class="quick-answer"><b>💡 The quick answer</b><p>{html.escape(_q)}</p>{_more}</div>'
+        _card=f'<div class="quick-answer"><b>Short answer</b><p>{html.escape(_q)}</p>{_more}</div>'
         _i=_b.find('</h1>')
         if 0<_i<_b.find('</header>'):
             _b=_b[:_i+5]+_card+_b[_i+5:]
@@ -486,7 +499,7 @@ _spot=""
 if _sp:
     _slides="".join(f'<a class="sl" href="{g["slug"]}" style="background-image:linear-gradient(180deg,rgba(20,14,30,0) 30%,rgba(20,14,30,.88) 100%),url(\'{_himg(g,1100)}\')"><span class="sl-b">{html.escape(b)}</span><b class="sl-t">{html.escape(g["title"])}</b><span class="sl-p">{html.escape(g.get("card",""))}</span><span class="sl-go">Read in 2 min →</span></a>' for g,b in _sp)
     _dots="".join(f'<i data-i="{i}"></i>' for i in range(len(_sp)))
-    _spot=f'''<section class="wrap sec spot" aria-label="This month in Japan"><div class="sec-h"><span class="tape t-sun">🔥 Right now</span><h2>This month in Japan</h2></div><div class="slides" id="slides">{_slides}</div><div class="dots" id="dots">{_dots}</div></section>
+    _spot=f'''<section class="wrap sec spot" aria-label="This month in Japan"><div class="sec-h"><span class="tape t-sun">December in Japan</span><h2>This month in Japan</h2></div><div class="slides" id="slides">{_slides}</div><div class="dots" id="dots">{_dots}</div></section>
 <section class="wrap sec tools" aria-label="Quick tools"><a class="tool t1" href="hungry.html"><span class="tool-i">🍜</span><b>Hungry at the station?</b><small>3 food picks near you, right now</small><span class="tool-go">Show me →</span></a><a class="tool t2" href="stations.html"><span class="tool-i">🚉</span><b>Station cheat sheets</b><small>Which exit, food and lockers</small><span class="tool-go">Open →</span></a></section>'''
 _hcss='''<style>
 .spot .slides{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 2px 8px}
@@ -859,7 +872,14 @@ if len(_hubst)>=4:
 for _fn in ("stations.html","hungry.html"):  # SEO 30 Nov: these were added after the OGIMG loop and had no og/twitter image
     if _fn in pages: OGIMG.setdefault(_fn,"glico")
 urls=[]
+_CITYHUB={c:fn for fn,c in _HUBS.items() if fn in pages}
 for fn,(h,active,b) in pages.items():
+    # EDITORIAL v1 (Ling 6 Dec): breadcrumb above every guide + "How we check" in the byline (trust layer)
+    if fn in GMETA and '<header class="hero' in b and 'class="crumbs' not in b:
+        _c=GMETA[fn].get("city",""); _cat=GMETA[fn].get("cat","Guide"); _hb=_CITYHUB.get(_c)
+        _cr='<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span>'+(f'<a href="{_hb}">{html.escape(_c)}</a><span aria-hidden="true">/</span>' if _hb else '')+f'<span>{html.escape(_cat)}</span></nav>'
+        b=b.replace('<header class="hero',_cr+'<header class="hero',1)
+        b=_re.sub(r'(<p class="byline wrap"[^>]*>)(.*?)(</p>)', lambda m: m.group(1)+m.group(2)+(' · <a href="how-we-check.html">How we check</a>' if 'how-we-check' not in m.group(2) else '')+m.group(3), b, count=1, flags=_re.S)
     h,url=seo(fn,h); urls.append((url,fn))
     _page=h+nav(active)+b+FOOT
     # Clean internal URLs (25 Nov): Cloudflare Pages 308-redirects /x.html -> /x, so link straight to /x (no redirect hop)
@@ -962,6 +982,7 @@ footer a{color:var(--muted)}
 img{height:auto}
 '''
 css+=open(os.path.join(HERE,"theme.css")).read()
+css+=open(os.path.join(HERE,"editorial.css")).read()   # EDITORIAL v1 (Ling 6 Dec 23:13): quiet editorial design system
 open(f"{OUT}/style.css","w").write(css)
 for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 
@@ -991,6 +1012,7 @@ if os.path.isdir(os.path.join(SRC,"pinimg")): _sh.copytree(os.path.join(SRC,"pin
 if os.path.isdir(os.path.join(SRC,"icons")):
     _sh.copytree(os.path.join(SRC,"icons"), os.path.join(OUT,"icons"), dirs_exist_ok=True); _sh.copy(os.path.join(SRC,"icons","favicon.ico"), os.path.join(OUT,"favicon.ico"))
 if os.path.isdir(os.path.join(SRC,"exitcards")): _sh.copytree(os.path.join(SRC,"exitcards"), os.path.join(OUT,"exitcards"), dirs_exist_ok=True)  # Ling 25 Nov: saveable "Which exit?" cheat sheets
+if os.path.isdir(os.path.join(SRC,"fonts")): _sh.copytree(os.path.join(SRC,"fonts"), os.path.join(OUT,"fonts"), dirs_exist_ok=True)
 if os.path.isdir(os.path.join(SRC,"img","cities")): _sh.copytree(os.path.join(SRC,"img","cities"), os.path.join(OUT,"img","cities"), dirs_exist_ok=True)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
@@ -1043,7 +1065,7 @@ for _r,_d,_fs in os.walk(OUT):
 open(os.path.join(OUT, "_redirects"), "w").write("/guides/:slug /:slug 301\n/guides/:slug.html /:slug.html 301\n/hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301\n/hakone-ropeway-closed-plan-b.html /gora-to-lake-ashi-bus-or-ropeway.html 301\n")
 
 # Google Analytics 4 (Ling, 24 Nov; property "Japan by Station", same Google account as Search Console) on every page
-_GA='<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G");</script>'
+_GA='<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:(function(){try{var k=document.querySelector(".kicker");return k?k.textContent.split("·")[0].trim():(location.pathname=="/"?"Home":"Other")}catch(e){return "Other"}})()});document.addEventListener("click",function(e){try{var a=e.target.closest("a");if(!a)return;var h=a.href||"";if(/klook|emrldtp|booking\\.com|agoda|airalo|saily|getyourguide|tp\\.st|travelpayouts/i.test(h)||/sponsored/.test(a.rel)){var bl=a.closest(".howbook.top")?"top_box":a.closest(".howbook")?"bottom_box":a.closest(".book3")?"home_book":a.closest(".card")?"card":"inline";var pt=/klook|emrldtp/i.test(h)?"klook":/booking/i.test(h)?"booking":/agoda/i.test(h)?"agoda":/airalo|saily/i.test(h)?"esim":"other";gtag("event","affiliate_click",{partner:pt,block:bl,link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host){var b2=a.closest(".kgrid")?"keep_reading":a.closest(".kr-next")?"next_up":a.closest(".kr-chips")?"chips":a.closest(".crumbs")?"breadcrumb":a.closest(".nav")?"nav":a.closest(".city2")?"city_tile":a.closest(".quick-answer")?"quick_answer":a.closest("main")?"in_text":"";if(b2)gtag("event","next_step_click",{block:b2,link_text:(a.textContent||"").trim().slice(0,80)})}}catch(_){}},true);</script>'
 for _r,_d,_fs in os.walk(OUT):
     for _f in _fs:
         if _f.endswith(".html"):
