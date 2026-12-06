@@ -229,11 +229,8 @@ You should book these early
 Your hotel, for cherry blossom or autumn leaves
 Late March to early April and the autumn-leaves weeks are when good-location hotels go first, and Kyoto has far fewer rooms than Tokyo. Book as soon as your dates are fixed, and choose a rate with free cancellation so you can still move if the bloom forecast shifts. Two things matter more than the hotel itself: being a short walk from a station on the line you'll use most, and the cancellation deadline (write it in your calendar). Not sure where? Start with where to stay in Kyoto or where to stay in Tokyo.
 Shibuya Sky, if you want the sunset
-Entry is by time slot, and the sunset slots go first. Booking online is also cheaper: ¥2,700 before 15:00 and ¥3,400 from 15:00, against ¥3,000 and ¥3,700 at the 14th-floor counter. If adult tickets are sold out online, the counter won't have them either.
-Shibuya Sky's open-air roof deck: the sunset time slots sell first. Photo: Stephen Kelly, CC BY 2.0, via Wikimedia Commons
-=======
 Entry is by time slot, and the sunset slots go first. Booking online is also cheaper: ¥2,700 before 15:00 and ¥3,400 from 15:00, against ¥3,000 and ¥3,700 at the 14th-floor counter. If adult tickets are sold out online, the counter won't have them either. Pick a slot that starts about an hour before sunset: you get daylight, the sunset and the city lights in one visit. In December the sun sets around 4:30 pm in Tokyo.
->>>>>>> 67366bd (Strong booking boxes top + bottom on booking pages; timeline table [CF-Pages-Skip])
+Shibuya Sky's open-air roof deck: the sunset time slots sell first. Photo: Stephen Kelly, CC BY 2.0, via Wikimedia Commons
 The Ghibli Museum (no commission, just useful)
 There are no tickets at the door. Tickets go on sale at 10:00 Japan time on the 10th of each month for the whole of the next month, through Lawson Ticket, and good dates go fast. Set an alarm for 10:00 JST and create your Lawson Ticket account before the day.
 The Ghibli Museum in Mitaka: no tickets at the door. Photo: Thibaut120094, CC BY 4.0, via Wikimedia Commons
