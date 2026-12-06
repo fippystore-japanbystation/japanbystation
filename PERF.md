@@ -418,3 +418,8 @@ Next experiments
 - Price-contrast hooks ("¥X or ¥Y?") keep people watching longest → use them for transport.
 - Follow-line test: IG gives no per-Reel follows; the rotating fun/plain lines start with Mistakes #7 (queued). Judge by daily follower change vs which Reel posted.
 - 6 Dec: made 10 Reels from this: Mistakes #17–20 (Nara deer, cloudy Fuji, Namba exit, Shinkansen), Osaka→Kyoto ¥410/¥490/¥580, New Chitose ¥1,230 or ¥1,500, Fukuoka yatai rules, Sapporo 3 foods, Sapporo where locals eat, Tenma.
+
+## 3-city winter activity test (started 6 Dec 2026)
+Pages (Klook via Travelpayouts, links auto-tracked by emrldtp): osaka-winter-unique-things-to-book (OSAKAWINTER/SUMO), tokyo-winter-unique-things-to-book (TOKYOWINTER/TOKYOSUMO), sapporo-winter-day-trips-to-book (SAPPOROWINTER/HOKKAIDOWINTER).
+Reels: osaka-winter-4-unique-things, tokyo-winter-4-unique-things, sapporo-winter-3-day-trips (all Comment DM -> page).
+Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per activity. Rule (Ling): clicks + conversions -> keep rotating Japan activities by season; then Italy.

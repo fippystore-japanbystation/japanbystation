@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-winter-4-unique-things",
+ "keyword": "TOKYOWINTER",
+ "guide": "tokyo-winter-unique-things-to-book",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "sumo",
+  "snow",
+  "15 dishes",
+  "for two"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "sukiyaki",
+  "shamisen",
+  "sumo",
+  "yakatabune"
+ ],
+ "promise": "Four unique things to book in Tokyo this winter: a sumo show in Shinjuku (there's no tournament in December) with a lottery to step into the ring; a snow day at the foot of Mt Fuji from Shinjuku, with sledding, a beginner ski lesson or skiing; a Shinjuku food night with 15 dishes at 4 local eateries and a guide who orders for you; for two, a dinner cruise on a traditional yakatabune boat with sukiyaki, live shamisen and Tokyo Tower after.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Tokyo this winter",
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "In Tokyo this winter?",
+   "4 unique things",
+   "to book"
+  ]
+ },
+ "cover": {
+  "title": "In Tokyo this winter?|4 unique things|to book",
+  "category": "TOKYO THIS WINTER",
+  "color": "coral",
+  "clip": "p4_u192f5830.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "p4_u192f5830.jpg"
+    ],
+    [
+     "p4_u192f5830_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "In Tokyo this winter? Four unique things to book, and why they're worth it.",
+     "In Tokyo this winter? 4 unique things to book, and why they're worth it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "p4_ue1b06872.jpg"
+    ],
+    [
+     "p4_u0738f380.jpg"
+    ],
+    [
+     "p4_ue1b06872_ck12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a sumo show in Shinjuku.",
+     "One: a sumo show in Shinjuku."
+    ],
+    [
+     "There's no tournament in December, so this is how you see sumo up close. You might even get to step into the ring.",
+     "There's no tournament in December, so this is how you see sumo up close. You might even get to step into the ring."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Sumo show, Shinjuku",
+    "small": "no tournament in Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "p4_u62a99dde.jpg"
+    ],
+    [
+     "p4_u192f5830_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: a snow day under Mount Fuji.",
+     "Two: a snow day under Mount Fuji."
+    ],
+    [
+     "A day trip from Shinjuku to sled, ski, or take a beginner lesson.",
+     "A day trip from Shinjuku to sled, ski, or take a beginner lesson."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Snow day under Fuji",
+    "small": "sled, ski or a lesson"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "p4_u66bebfd8.jpg"
+    ],
+    [
+     "p4_u0738f380_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: a food night in Shinjuku.",
+     "Three: a food night in Shinjuku."
+    ],
+    [
+     "Fifteen dishes at four local spots, with a guide who orders for you.",
+     "15 dishes at 4 local spots, with a guide who orders for you."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Shinjuku food night",
+    "small": "15 dishes, 4 local spots"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "p4_uc134ceb8.jpg"
+    ],
+    [
+     "p4_ue7db74bd.jpg"
+    ],
+    [
+     "p4_uc7724afc.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four, for the two of you: a dinner cruise on a traditional boat.",
+     "Four, for the two of you: a dinner cruise on a traditional boat."
+    ],
+    [
+     "Sukiyaki, live shamisen music, and Tokyo Tower after.",
+     "Sukiyaki, live shamisen music, and Tokyo Tower after."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "4",
+    "title": "For two: houseboat dinner cruise",
+    "small": "sukiyaki + Tokyo Tower"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "p4_uc134ceb8_v1.jpg"
+    ],
+    [
+     "p4_u62a99dde_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you prices and how to book.",
+     "Comment DM and we'll send you prices and how to book."
+    ],
+    [
+     "Follow us. Winter Tokyo is better with a plan.",
+     "Follow us. Winter Tokyo is better with a plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "In Tokyo this winter? 4 unique things to book, and why they're worth it.\nTokyo this winter\n\n1️⃣ A sumo show in Shinjuku\n🤼 Live bouts, the rituals explained in English, and a lottery to step into the ring. (Tokyo's tournaments are in January, May and September.)\n\n2️⃣ A snow day under Mt Fuji\n❄️🗻 A day trip from Shinjuku: sledding, a beginner ski lesson, or skiing. The snow is machine-made, so it's open even when Tokyo is dry.\n\n3️⃣ A Shinjuku food night\n🍢 15 dishes at 4 local spots, with a guide who orders for you.\n\n4️⃣ For two: a dinner cruise on a traditional boat\n🏮 90 minutes on Tokyo Bay, sukiyaki and live shamisen, then Tokyo Tower.\n\n💬 Comment DM and we'll send you prices and how to book.\n➕ Follow us. Winter Tokyo is better with a plan.\n\n📷 Ski Mania (public domain), Pet (CC BY-SA 3.0), Basile Morin (CC BY-SA 4.0), Ahia (CC BY 2.0), Joli Rumi (CC BY-SA 4.0), Nurg (CC BY-SA 4.0), Nesnad (CC BY 4.0), Nesnad (CC BY 3.0), via Wikimedia Commons\n\n#Tokyo #TokyoTravel #Sumo #MtFuji #JapanWinter #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}

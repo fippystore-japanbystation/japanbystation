@@ -1,0 +1,198 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-winter-3-day-trips",
+ "keyword": "SAPPOROWINTER",
+ "guide": "sapporo-winter-day-trips-to-book",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.5,
+  "sentence_gap": 0.15
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "penguins",
+  "Otaru",
+  "Hell Valley",
+  "free"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Asahiyama",
+  "Biei",
+  "Otaru",
+  "Noboribetsu",
+  "Toya",
+  "Odori"
+ ],
+ "promise": "Sapporo this winter: a day trip to Asahiyama Zoo's penguin walk (once there's snow, usually from mid to late December), the Blue Pond and Biei's snow fields; Otaru Canal with a snow park; Noboribetsu's steaming Hell Valley and Lake Toya; and for free, the White Illumination and Munich Christmas Market in Odori Park until 25 December.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Sapporo this winter",
+ "hook": {
+  "tag": "SAPPORO THIS WINTER",
+  "lines": [
+   "In Sapporo this winter?",
+   "3 day trips",
+   "+ 1 free night out"
+  ]
+ },
+ "cover": {
+  "title": "In Sapporo this winter?|3 day trips|+ 1 free night out",
+  "category": "SAPPORO THIS WINTER",
+  "color": "coral",
+  "clip": "p5_uc2336855.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "p5_uc2336855.jpg"
+    ],
+    [
+     "p5_uc2336855_chook1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "In Sapporo this winter? Three day trips worth booking, plus one free night out.",
+     "In Sapporo this winter? 3 day trips worth booking, plus 1 free night out."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "p5_u49704abd.jpg"
+    ],
+    [
+     "p5_u10b7636b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: penguins walking in the snow.",
+     "One: penguins walking in the snow."
+    ],
+    [
+     "Asahiyama Zoo, the Blue Pond and the white hills of Biei, in one day trip.",
+     "Asahiyama Zoo, the Blue Pond and the white hills of Biei, in one day trip."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Penguins + Blue Pond",
+    "small": "Asahiyama Zoo · Biei"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "p5_u9ddc132a.jpg"
+    ],
+    [
+     "p5_uc2336855_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Otaru Canal and a snow park.",
+     "Two: Otaru Canal and a snow park."
+    ],
+    [
+     "Sleds in the morning, the canal in the afternoon. An easy day.",
+     "Sleds in the morning, the canal in the afternoon. An easy day."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Otaru + snow park",
+    "small": "the easy day"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "p5_u2d7b73e5.jpg"
+    ],
+    [
+     "p5_u925bb024.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: a steaming volcanic valley.",
+     "Three: a steaming volcanic valley."
+    ],
+    [
+     "The Hell Valley in Noboribetsu, then Lake Toya.",
+     "The Hell Valley in Noboribetsu, then Lake Toya."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Hell Valley + Lake Toya",
+    "small": "volcanoes, south of Sapporo"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "p5_u52d40b0a.jpg"
+    ],
+    [
+     "p5_u337e0c2a.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "And tonight, for free: the White Illumination.",
+     "And tonight, for free: the White Illumination."
+    ],
+    [
+     "Lights and a German Christmas market in Odori Park, until December twenty-fifth.",
+     "Lights and a German Christmas market in Odori Park, until 25 December."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "FREE",
+    "title": "Free: lights + Xmas market",
+    "small": "Odori Park, to 25 Dec"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "p5_u52d40b0a_v1.jpg"
+    ],
+    [
+     "p5_u9ddc132a_v1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you prices and how to book.",
+     "Comment DM and we'll send you prices and how to book."
+    ],
+    [
+     "Follow us for more Hokkaido tips.",
+     "Follow us for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "In Sapporo this winter? 3 day trips worth booking, plus 1 free night out.\nSapporo this winter\n\n1️⃣ Penguins walking in the snow\n🐧 Asahiyama Zoo, the Blue Pond and Biei's snow fields in one day trip. (The penguin walk starts once there's snow, usually mid–late December, at 11:00 and 14:30.)\n\n2️⃣ Otaru Canal + a snow park\n⛄ Sleds in the morning, the canal in the afternoon. The easy day.\n\n3️⃣ Noboribetsu's Hell Valley + Lake Toya\n♨️ Steaming volcanic vents, then the lake.\n\n🆓 Tonight, free: the White Illumination\n✨ Lights and the Munich Christmas Market in Odori Park, until 25 December.\n\n💬 Comment DM and we'll send you prices and how to book.\n➕ Follow us for more Hokkaido tips.\n\n📷 t-konno (CC BY-SA 3.0), 欅 (Keyaki) (CC BY-SA 3.0), bryan... from Taipei, Taiwan (CC BY-SA 2.0), Calistemon (CC BY-SA 4.0), \nSorah Fukumori (CC BY 3.0), via Wikimedia Commons\n\n#Sapporo #Hokkaido #Otaru #AsahiyamaZoo #JapanWinter #Japan #JapanTravel #JapanTravelTips #VisitJapan"
+}
