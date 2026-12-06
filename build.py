@@ -3,7 +3,10 @@ HERE=os.path.dirname(os.path.abspath(__file__)); SRC=os.path.join(HERE,"site"); 
 P={"hero":28608380,"dotonbori":34729040,"shinsaibashi":32459950,"kuromon":2450697,"yasaka":27516858,"umeda_head":30037377,
    "umeda_sky":39459443,"station_city":20020111,"tennoji_head":34924739,"harukas":30944530,"zoo":32733152,"shinsekai":30999644,
    "glico":35183439,"crab":7631463,"takoyaki":12759815,"kix":32108257,"izumisano":39466513,"tokyo":5905666,"kyoto":40884563,"hokkaido":36595972,"nara":31047839}
-def purl(k,w=1200): i=P[k]; return f"https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w={w}"
+def purl(k,w=1200):
+    i=P[k]
+    if str(i).startswith("http"): return str(i)  # 6 Dec SEO: Wikimedia hero URLs (og:image, JSON-LD) stay as they are
+    return f"https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w={w}"
 def fiximg(s):
     s=re.sub(r'src="pexels:(\d+)(?::(\d+))?"', lambda m: f'src="https://images.pexels.com/photos/{m.group(1)}/pexels-photo-{m.group(1)}.jpeg?auto=compress&cs=tinysrgb&w={m.group(2) or 1200}"', s)
     s=re.sub(r'src="img/([a-z_]+)\.jpg"', lambda m: f'src="{purl(m.group(1), 1600 if m.group(1) in ("hero","glico","kix") else 1000)}"', s)
@@ -423,7 +426,7 @@ LEGACY=[{"slug":"osaka-where-to-stay.html","title":"Where to stay in Osaka: Namb
         {"slug":"kansai-airport-to-osaka.html","title":"Kansai Airport to Osaka: which train for your hotel","card":"Nankai or JR? Pick the line that stops at your hotel and skip the transfer.","city":"Osaka","cat":"Getting there","tag":"sky","hero":39466513,"date":"2026-11-22","keyword":"AIRPORT"}]
 ALLG=sorted(list(GMETA.values())+LEGACY, key=lambda g:(g.get("date",""),g.get("order",0)), reverse=True)
 def _card(g):
-    img=f'https://images.pexels.com/photos/{g["hero"]}/pexels-photo-{g["hero"]}.jpeg?auto=compress&cs=tinysrgb&w=900'
+    img=_thumb(g,900)  # 6 Dec SEO: hero can be a full URL (Wikimedia), not only a Pexels id
     d=g.get("date",""); 
     try:
         import datetime as __d; dd=__d.date.fromisoformat(d).strftime("%-d %b %Y")
@@ -659,6 +662,8 @@ _HUBS={cslug(c)+".html":c for c in {g["city"] for g in ALLG}}
 # IMAGE SEO (25 Nov): real Pexels sizes (pexels-dims.json) -> width/height, og:image size, ImageObject, image sitemap
 try: _DIM={k:v for k,v in _jj.load(open(os.path.join(HERE,"pexels-dims.json")))["w1200"].items()}
 except Exception: _DIM={}
+try: _URLDIM=_jj.load(open(os.path.join(HERE,"pexels-dims.json"))).get("urls",{})
+except Exception: _URLDIM={}
 def _imgh(pid,w=1200):
     d=_DIM.get(str(pid)); return round(w*d[1]/d[0]) if d else None
 def _page_imgs(body):
@@ -687,7 +692,7 @@ def _ldimgs(fn):
     hero=purl(OGIMG.get(fn,"hero"),1200)
     lst=_page_imgs(pages[fn][2]) if fn in pages else []
     lst=[x for x in lst if x[0]==hero]+[x for x in lst if x[0]!=hero]
-    if not lst or lst[0][0]!=hero: lst=[(hero,1200,_imgh(P[OGIMG.get(fn,"hero")]),(GMETA.get(fn,{}).get("hero_alt") or ""))]+lst
+    if not lst or lst[0][0]!=hero: lst=[(hero,*(_URLDIM.get(hero) or (1200,_imgh(P[OGIMG.get(fn,"hero")])))[:2],(GMETA.get(fn,{}).get("hero_alt") or ""))]+lst
     return [{"@type":"ImageObject","url":u,"contentUrl":u,"width":w,**({"height":h} if h else {}),**({"caption":c} if c else {})} for u,w,h,c in lst[:12]]
 def seo(fn,h):
     url=SITE+"/" if fn=="index.html" else SITE+"/"+fn[:-5]
@@ -695,8 +700,9 @@ def seo(fn,h):
     desc=_re.search(r'<meta name="description" content="(.*?)">',h).group(1)
     tags=f'<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">\n<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n<meta property="og:type" content="{"article" if fn in GUIDES else "website"}">\n'
     if fn in OGIMG:
-        _ou=purl(OGIMG[fn],1200); _oh=_imgh(P[OGIMG[fn]])
-        tags+=f'<meta property="og:image" content="{_ou}">\n<meta property="og:image:secure_url" content="{_ou}">\n<meta property="og:image:type" content="image/jpeg">\n<meta property="og:image:width" content="1200">\n'
+        _ou=purl(OGIMG[fn],1200); _oh=_imgh(P[OGIMG[fn]]); _ow=1200
+        if _ou in _URLDIM: _ow,_oh=_URLDIM[_ou]  # 6 Dec SEO: real size of full-URL heroes
+        tags+=f'<meta property="og:image" content="{_ou}">\n<meta property="og:image:secure_url" content="{_ou}">\n<meta property="og:image:type" content="image/jpeg">\n<meta property="og:image:width" content="{_ow}">\n'
         if _oh: tags+=f'<meta property="og:image:height" content="{_oh}">\n'
         tags+=f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{_ou}">\n'
     if fn in GMETA and GMETA[fn].get("hero_alt"): tags+=f'<meta property="og:image:alt" content="{html.escape(GMETA[fn]["hero_alt"])}">\n<meta name="twitter:image:alt" content="{html.escape(GMETA[fn]["hero_alt"])}">\n'
@@ -1053,7 +1059,9 @@ def _wh(m):
     tag=m.group(0)
     if re.search(r"\swidth=",tag): return tag
     u=re.search(r'src="https://images\.pexels\.com/photos/(\d+)/[^"]*?&w=(\d+)"',tag)
-    if not u: return tag
+    if not u:  # 6 Dec SEO: full-URL heroes (Wikimedia) measured into pexels-dims.json "urls"
+        s2=re.search(r'src="([^"]+)"',tag); dd=_URLDIM.get(s2.group(1)) if s2 else None
+        return tag.replace("<img ",f'<img width="{dd[0]}" height="{dd[1]}" ',1) if dd else tag
     h=_imgh(u.group(1),int(u.group(2)))
     return tag.replace("<img ",f'<img width="{u.group(2)}" height="{h}" ',1) if h else tag
 for _r,_d,_fs in os.walk(OUT):
