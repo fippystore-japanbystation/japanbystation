@@ -271,7 +271,9 @@ _KR_CSS='<style>.kr-chips{display:flex;gap:8px;overflow-x:auto;max-width:calc(10
 # ---- HOW TO BOOK boxes (Ling 5 Dec, research report: plain wording, links only where the page is about something people book ahead,
 # placed after the first section, disclosure next to the links; Klook links are switched to tracked links by the Travelpayouts Drive script)
 _KS=lambda q:"https://www.klook.com/en-US/search/result/?query="+q.replace(" ","%20")
-BOOK={
+BOOK={ "usj-tickets-what-to-book.html":[("Universal Studios Japan tickets on Klook","E-tickets for your date. USJ's own web store sells them too; either way, earlier is usually cheaper.",_KS("universal studios japan")),("USJ Express Pass on Klook","Some Express Passes come with a set entry time for Super Nintendo World.",_KS("universal studios japan express pass"))],
+ "japan-esim-before-you-fly.html":[("Japan eSIM plans on Klook","Data-only plans you install at home on Wi-Fi; check the network and the daily full-speed amount.",_KS("japan esim"))],
+
  "kansai-airport-to-kyoto.html":[("HARUKA tickets on Klook","Buy online and pick up at the airport, or just use the ticket machines at Kansai Airport station.",_KS("haruka")),
    ("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
  "tokyo-airport-which-train.html":[("Narita Express (N'EX) tickets on Klook","Handy if you want a reserved seat sorted before you land.",_KS("narita express")),
@@ -530,7 +532,7 @@ if _cm:
     _st+='</ol>'
     if _sit: _st+='<p class="s3or">Or start from your situation: '+" · ".join(f'<a href="{s}">{html.escape(q)}</a>' for s,q,_a,_b2,_c2 in _sit)+'</p>'
     _st+='</section>'
-    _bk=[("📶","Japan eSIM","Set it up before you fly so maps work the moment you land.",_KS("japan esim"),None),
+    _bk=[("📶","Japan eSIM","Set it up before you fly so maps work the moment you land.",_KS("japan esim"),"japan-esim-before-you-fly"),
          ("🚄","Shinkansen tickets","Tokyo to Kyoto or Osaka, reserved seats.",_KS("shinkansen"),"tokyo-to-kyoto-osaka-shinkansen"),
          ("✈️","Tokyo airport trains","Narita Express or Skyliner into the city.",_KS("narita express"),"tokyo-airport-which-train"),
          ("🚆","Kansai Airport HARUKA","Kansai Airport to Kyoto or Shin-Osaka.",_KS("haruka"),"kansai-airport-to-kyoto")]
