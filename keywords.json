@@ -791,6 +791,14 @@
   "url": "https://japanbystation.com/food-near-ueno-station",
   "title": "Food Near Ueno Station: Soba From 6:00, Eel by the Pond, Skewers Until 23:30"
  },
+ "HALFDAY": {
+  "url": "https://japanbystation.com/osaka-half-day-free-4-escapes",
+  "title": "Half a Day Free in Osaka? 4 Easy Escapes and How Long Each Takes"
+ },
+ "EXTRADAY": {
+  "url": "https://japanbystation.com/osaka-one-extra-day-kobe-nara-kyoto-himeji",
+  "title": "One Extra Day in Osaka: Kobe, Nara, Kyoto or Himeji? Which Suits You"
+ },
  "SAPPOROTIPS": {
   "url": "https://japanbystation.com/sapporo-winter-things-i-wish-i-knew",
   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip"
@@ -818,6 +826,10 @@
  "SHINJUKUEXIT": {
   "url": "https://japanbystation.com/shinjuku-station-which-exit",
   "title": "Shinjuku Station: Which Exit? New South for Buses and the N'EX, East for Kabukicho, West for the Skyscrapers"
+ },
+ "TENNOJI": {
+  "url": "https://japanbystation.com/tennoji-station-which-exit",
+  "title": "Tennoji Station: Which Exit? Central for Abeno Harukas, Park for the Zoo, East for Lifts"
  },
  "YAESU": {
   "url": "https://japanbystation.com/tokyo-station-which-exit",
