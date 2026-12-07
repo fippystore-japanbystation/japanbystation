@@ -522,3 +522,11 @@ EVERY SEO RUN:
 - Ling 7 Dec 10:54: each point = the point + up to 3 sentences explaining it. Example: not just "bring cash." but "Bring cash. Most stalls don't take cards, and an 8-seat stall can't wait while you look for an ATM. Carry ¥1,000 notes, not a ¥10,000." 2–3 points with real content, then a short ending with "Comment DM ...".
 - Website rule: the guide page the Reel points to must give MORE than the Reel — at least 2 extra points/tips beyond what the Reel says (that's the reason to DM / click).
 - Grader Q10–Q14 check this (opening ≤4.5 s, content ≥20 s and > opening+ending, every point ≥3 lines, ending ≤6 s, 2–3 points).
+
+## WEBSITE DEPTH — Ling 7 Dec 11:03
+- Goal: an in-depth travel page, not a list of one-liners.
+- Every point gets real elaboration: what it is, why it matters, what exactly to do (times, prices, where to stand/sit/queue), and one honest heads-up ("watch out for…", "we'd skip…", "what surprised us…").
+- Share genuine first-hand points where we have them (Ling's own experience, e.g. nearly slipping on icy Otaru pavements; Ningle Terrace at dusk). Never invent experiences.
+- No point ends after 1–2 sentences. If there's nothing more useful to say about a point, cut the point.
+- The page must give more than the Reel: at least 2 extra points beyond the Reel's.
+- Website eval (to build): per guide, count points with < 3 sentences of explanation = fail; Reel-to-page extra points >= 2.

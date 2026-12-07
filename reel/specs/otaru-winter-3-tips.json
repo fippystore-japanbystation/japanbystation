@@ -1,0 +1,211 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "otaru-winter-3-tips",
+ "keyword": "OTARU",
+ "guide": "otaru-from-sapporo-half-day-or-overnight",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "afternoon",
+  "right",
+  "Sankaku Market",
+  "Snow Light Path"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo",
+  "Sankaku"
+ ],
+ "promise": "Otaru in winter, four tips: go in the afternoon (it's dark by about 4 pm and 63 gas lamps light the canal); take the train from Sapporo (about 41 minutes, ¥800) and sit on the right for the sea; eat at Sankaku Market, a minute from the station (6:00–17:00); and in February, the Snow Light Path fills the canal with candles (6–13 Feb 2027).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Otaru in winter:",
+   "3 tips",
+   "before you go"
+  ]
+ },
+ "cover": {
+  "title": "Otaru in winter:|3 tips|before you go",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ot_31415727.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150391.mp4"
+    ],
+    [
+     "ot_31415727_h.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Otaru this winter? Three tips first.",
+     "Going to Otaru this winter? 3 tips first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ot_35505746.jpg"
+    ],
+    [
+     "ot_31415727.jpg"
+    ],
+    [
+     "ot_35505746_v2.jpg"
+    ],
+    [
+     "ot_35505746_v3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go after lunch, and stay until dark.",
+     "One: go after lunch, and stay until dark."
+    ],
+    [
+     "In December it gets dark by about four.",
+     "In December it gets dark by about 4 pm."
+    ],
+    [
+     "That's when sixty-three gas lamps light up the canal and the snow turns gold.",
+     "That's when 63 gas lamps light up the canal and the snow turns gold."
+    ],
+    [
+     "Leave before that, and you miss the best part.",
+     "Leave before that, and you miss the best part."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Stay until dark",
+    "small": "canal lamps from about 4 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ot_31415386.jpg"
+    ],
+    [
+     "ot_39083416.jpg"
+    ],
+    [
+     "ot_31415386_c.jpg"
+    ],
+    [
+     "ot_39083416_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the train, and sit on the right.",
+     "Two: take the train, and sit on the right."
+    ],
+    [
+     "It's about forty-one minutes from Sapporo, and costs eight hundred yen.",
+     "It's about 41 minutes from Sapporo, and costs ¥800."
+    ],
+    [
+     "After Zenibako, the line runs right along the sea.",
+     "After Zenibako, the line runs right along the sea."
+    ],
+    [
+     "Not every train goes all the way, so check the board says Otaru.",
+     "Not every train goes all the way, so check the board says Otaru."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Train: sit on the right",
+    "small": "41 min, ¥800, sea view"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ot_35559968.jpg"
+    ],
+    [
+     "ot_35559968_c.jpg"
+    ],
+    [
+     "ot_35559968_v2.jpg"
+    ],
+    [
+     "ot_35559968_v3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: have lunch at Sankaku Market.",
+     "Three: have lunch at Sankaku Market."
+    ],
+    [
+     "It's a one-minute walk from Otaru Station.",
+     "It's a one-minute walk from Otaru Station."
+    ],
+    [
+     "Small counters serve fresh seafood bowls with crab, salmon roe and sea urchin.",
+     "Small counters serve fresh seafood bowls with crab, salmon roe and sea urchin."
+    ],
+    [
+     "It closes at five, so eat there first, then walk to the canal.",
+     "It closes at 5 pm, so eat there first, then walk to the canal."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Seafood lunch by the station",
+    "small": "Sankaku Market, closes 5 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "v_spk_31150436.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Otaru guide.",
+     "Comment DM for our full Otaru guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru in winter: 3 tips before you go ❄️🏮\nHokkaido this winter\n\n1️⃣ Go after lunch, stay until dark\nIn December it's dark by about 4 pm. That's when 63 gas lamps light up the canal and the snow turns gold.\n\n2️⃣ Take the train, sit on the right\nAbout 41 min from Sapporo, ¥800. After Zenibako the line runs along the sea. Check the board says Otaru, not every train goes all the way.\n\n3️⃣ Seafood lunch at Sankaku Market\n1 min from JR Otaru. Seafood bowls with crab, salmon roe and sea urchin. Open 6:00–17:00, so eat first, then walk to the canal.\n\n💬 Comment DM and we'll send you our full Otaru guide (canal cruise, music box museum and the February Snow Light Path).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels.\n\n#Otaru #Hokkaido #Sapporo #OtaruCanal #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}
