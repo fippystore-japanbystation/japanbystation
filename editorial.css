@@ -199,3 +199,8 @@ html body .side-rail .sr-toc a.on{color:var(--ink)!important;font-weight:700}
 html body .side-rail a.sr-top{color:var(--ink)!important;font-weight:600}
 html body:has(.crumbs) .hero h1{max-width:none}
 html body:has(.crumbs) .hero .wrap h1{max-width:none!important}
+/* Reading size (Ling 7 Dec 13:09): a little bigger on desktop, same airy spacing */
+@media (min-width:900px){
+  html body:has(.crumbs) main .sec p,html body:has(.crumbs) main .sec li,html body:has(.crumbs) .lede{font-size:19px;line-height:1.72}
+  html body:has(.crumbs) main .sec p{margin-bottom:1.05em}
+}

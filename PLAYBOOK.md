@@ -555,3 +555,9 @@ EVERY SEO RUN:
 - Remake proven topics in v3 (new angle, never a repost): Sapporo Station, Otaru, Sapporo in December, Namba, Osaka Station.
 - Optimise saves (exact times/prices/where to stand), shares (caption line "Send this to whoever you're going with"), watch time (moving first second, plain number hook, no slow intro).
 - Avoid: Christmas-lights lists, scenic-only, "things to book" lists, news.
+
+## HOME v4 + AUTHOR — Ling 7 Dec 13:09
+- No real name / real photo anywhere (the site may be automated / run by others later). Byline stays brand-level ("Japan by Station", check date, read time).
+- Home: "Popular right now" right under the hero (1 big + 4 small). Edit FEATURED in build.py each season (first = big card), following the Reels data.
+- Guide body text 19px on desktop, line-height 1.72, short paragraphs. Never dense walls of text.
+- Next: designed covers (same style as Reel covers) for article thumbnails — Ling OK'd.

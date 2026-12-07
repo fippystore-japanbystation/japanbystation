@@ -97,7 +97,7 @@ def body_of(fn):
     return fiximg(s[a:b])
 def relink(s):
     return s.replace('href="index.html#','href="osaka-where-to-stay.html#').replace('href="index.html"','href="osaka-where-to-stay.html"')
-CSSV = "27"
+CSSV = "28"
 pages={}
 # ---- Osaka where to stay with traveller filter
 osaka=relink(body_of("index.html"))
@@ -607,6 +607,41 @@ if _cm:
 </style>'''
     _b=_b.replace('<main>','<main>'+_citysec+_bks+_st,1)+_h3css
 pages["index.html"]=(_h[0],_h[1],_b)
+# HOME v4 (Ling 7 Dec 13:09): the seasonal highlights straight under the hero (one big + 4 small), the old swipe carousel removed.
+# Edit FEATURED each season: the first one is the big card. Picks follow the Reels data (Hokkaido winter + "things to know" lead).
+FEATURED=[("sapporo-winter-things-i-wish-i-knew","Sapporo this winter"),("otaru-from-sapporo-half-day-or-overnight","Hokkaido"),("sapporo-in-december-2026","Until 25 Dec"),("sapporo-winter-day-trips-to-book","Day trips"),("osaka-christmas-markets-2026","Osaka in December")]
+_fe=[(GMETA[s+".html"],lab) for s,lab in FEATURED if (s+".html") in GMETA]
+if len(_fe)>=3:
+    _b=pages["index.html"][2]
+    _b=re.sub(r'<section class="wrap sec spot".*?</section>','',_b,count=1,flags=re.S)
+    _g0,_l0=_fe[0]
+    _fh=('<section class="wrap feat" aria-labelledby="h-feat"><div class="sec-h"><span class="tape t-sun">This month</span><h2 id="h-feat">Popular right now</h2></div><div class="feat-g">'
+         f'<a class="feat-big" href="{_g0["slug"]}"><img src="{_himg(_g0,1200)}" alt="{html.escape(_g0.get("hero_alt",_g0["title"]))}" loading="lazy"><span class="feat-tx"><small>{html.escape(_l0)}</small><b>{html.escape(_g0["title"])}</b><span>{html.escape(_g0.get("card",""))}</span></span></a><div class="feat-side">')
+    for _g,_l in _fe[1:5]:
+        _fh+=f'<a class="feat-s" href="{_g["slug"]}"><img src="{_himg(_g,400)}" alt="{html.escape(_g.get("hero_alt",_g["title"]))}" loading="lazy"><span><small>{html.escape(_l)}</small><b>{html.escape(_g["title"])}</b></span></a>'
+    _fh+='</div></div></section>'
+    _fh+='''<style>
+.feat{margin-top:26px}
+.feat-g{display:grid;grid-template-columns:1fr;gap:14px}
+.feat-big{display:block;position:relative;border-radius:var(--r,6px);overflow:hidden;min-height:320px;color:#fff!important;text-decoration:none!important;background:#222}
+.feat-big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat-big .feat-tx{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.feat-big small,.feat-s small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f3c9bd;margin-bottom:6px}
+.feat-big b{display:block;font-family:var(--display);font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin-bottom:6px}
+.feat-big .feat-tx>span{display:block;font-size:15.5px;opacity:.92;max-width:52ch}
+.feat-side{display:grid;grid-template-columns:1fr;gap:10px}
+.feat-s{display:flex;gap:12px;align-items:center;text-decoration:none!important;color:var(--ink)!important;background:#fff;border:1px solid var(--rule);border-radius:var(--r,6px);padding:8px}
+.feat-s img{width:92px;height:72px;object-fit:cover;border-radius:4px;flex:0 0 auto}
+.feat-s small{color:var(--coral)}
+.feat-s b{font-size:15.5px;line-height:1.3;font-weight:600}
+@media(min-width:900px){.feat-g{grid-template-columns:1.45fr 1fr}.feat-big{min-height:100%}.feat-side{grid-template-rows:repeat(4,1fr)}}
+</style>'''
+    _b=_b.replace('<div class="wrap">\n    <p class="concerns-hint"','</div><div class="wrap">'+_fh+'</div><div class="wrap">\n    <p class="concerns-hint"',1) if False else _b
+    _ci=_b.find('<p class="concerns-hint"')
+    if _ci>0:
+        _wi=_b.rfind('<div class="wrap">',0,_ci)
+        _b=_b[:_wi]+_fh+_b[_wi:]
+    pages["index.html"]=(_h[0],_h[1],_b)
 # all-guides index grouped by city
 _cities=[]
 for g in ALLG:
