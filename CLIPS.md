@@ -1031,3 +1031,20 @@ FB news photo: Kabuki-za Theatre 2013 1125 · Tak1701d · Public domain · https
 - Ukimido Pavilion Nara park · Ian G Shingler · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Ukimido_Pavilion_Nara_park.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji (reused)
 - Weathercock House Kobe Kitano Ijinkan · Manish Prabhune · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Weathercock_House_Kobe_Kitano_Ijinkan_%E9%A2%A8%E8%A6%8B%E9%B6%8F%E3%81%AE%E9%A4%A8%EF%BC%88%E6%97%A7%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E4%BD%8F%E5%AE%85%EF%BC%89.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji
 - Himeji Koko-en Garden NIK 0898 · Netnet1000 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Himeji_Koko-en_Garden_NIK_0898.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji
+
+- Kurazukuri Street in Little Edo · Dandy1022 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kurazukuri_Street_in_Little_Edo.jpg · tokyo-half-day-kamakura-yokohama-kawagoe-odaiba (hero) + fb-kawagoe-1 image
+- Kawagoe Toki no Kane 1 · Zairon · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kawagoe_Toki_no_Kane_1.jpg · tokyo-half-day-kamakura-yokohama-kawagoe-odaiba
+- Minato-mirai from Yamashita Park at night · Takuro1202 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Minato-mirai_from_Yamashita_Park_at_night.jpg · tokyo-half-day-kamakura-yokohama-kawagoe-odaiba
+- Daibutsu of Kotoku-in · あかれぎ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Daibutsu_of_Kotoku-in.jpg · tokyo-half-day-kamakura-yokohama-kawagoe-odaiba
+- Rainbow Bridge by night seen from Odaiba side · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg · tokyo-half-day-kamakura-yokohama-kawagoe-odaiba
+- Nikko toshogu yomeimon gate ver1 · Koichi Sato · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Nikko_toshogu_yomeimon_gate_ver1.jpg · tokyo-one-extra-day-nikko-hakone-fuji-kamakura (hero)
+- Shinkyo (Nikko) -2 · Saigen Jiro · CC0 · https://commons.wikimedia.org/wiki/File:Shinkyo_(Nikko)_-2.JPG · tokyo-one-extra-day-nikko-hakone-fuji-kamakura
+- Lake Ashi & Mt Fuji & Hakone Shrine · Charlie fong · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Lake_Ashi_%26_Mt_Fuji_%26_Hakone_Shrine.jpg · tokyo-one-extra-day-nikko-hakone-fuji-kamakura
+- 12-Chureito-pagoda-and-Mount-Fuji-Japan (29677439878) · Dang Son · CC0 · https://commons.wikimedia.org/wiki/File:12-Chureito-pagoda-and-Mount-Fuji-Japan_(29677439878).jpg · tokyo-one-extra-day-nikko-hakone-fuji-kamakura
+- Guandimiao Temple in Yokohama Chinatown at night · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Guandimiao_Temple_in_Yokohama_Chinatown_at_night.JPG · yokohama-chinatown-dinner-from-tokyo (hero)
+- Mapo tofu (麻婆豆腐) (4281565846) · pelican · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Mapo_tofu_(%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90)_(4281565846).jpg · yokohama-chinatown-dinner-from-tokyo (this dish)
+- Osanbashi Pier Yokohama 220604a · 江戸村のとくぞう · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Osanbashi_Pier_Yokohama_220604a.jpg · yokohama-chinatown-dinner-from-tokyo
+- The night view of Minato Mirai 21 · Kakidai · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:The_night_view_of_Minato_Mirai_21.jpg · yokohama-chinatown-dinner-from-tokyo
+- Christmas Market in Yokohama Red Brick Warehouse 2022 (52647019078) · Dick Thomas Johnson · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Christmas_Market_in_Yokohama_Red_Brick_Warehouse_2022_(52647019078).jpg · yokohama-chinatown-dinner-from-tokyo
+- DCMI (1115) · William.q.trang · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:DCMI_(1115).jpg · osaka-amazing-pass-worth-it (backfill)
+- Aqualiner - panoramio · DVMG · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Aqualiner_-_panoramio.jpg · osaka-amazing-pass-worth-it (backfill)
