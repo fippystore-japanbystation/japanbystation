@@ -97,7 +97,7 @@ def body_of(fn):
     return fiximg(s[a:b])
 def relink(s):
     return s.replace('href="index.html#','href="osaka-where-to-stay.html#').replace('href="index.html"','href="osaka-where-to-stay.html"')
-CSSV = "28"
+CSSV = "29"
 pages={}
 # ---- Osaka where to stay with traveller filter
 osaka=relink(body_of("index.html"))
@@ -605,7 +605,7 @@ if _cm:
 .b3d{font-size:11.5px;color:var(--muted);margin-top:8px}
 @media(min-width:900px){.book3g{grid-template-columns:repeat(4,1fr)}}
 </style>'''
-    _b=_b.replace('<main>','<main>'+_citysec+_bks+_st,1)+_h3css
+    _b=_b.replace('<main>','<main>'+_st+_citysec+_bks,1)+_h3css   # Ling 7 Dec 13:14: Start here first, Book lower
 pages["index.html"]=(_h[0],_h[1],_b)
 # HOME v4 (Ling 7 Dec 13:09): the seasonal highlights straight under the hero (one big + 4 small), the old swipe carousel removed.
 # Edit FEATURED each season: the first one is the big card. Picks follow the Reels data (Hokkaido winter + "things to know" lead).
