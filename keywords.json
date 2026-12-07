@@ -803,6 +803,10 @@
   "url": "https://japanbystation.com/shibuya-station-luggage-storage",
   "title": "Shibuya Station Luggage Storage: 36 Extra-Large Lockers From ¥900, and Where to Leave a Case for Shibuya Sky"
  },
+ "SHIBUYAEXIT": {
+  "url": "https://japanbystation.com/shibuya-station-which-exit",
+  "title": "Shibuya Station: Which Exit? Hachiko for the Crossing, Central for SHIBUYA SKY, New South for Sakura Stage"
+ },
  "SAKURA": {
   "url": "https://japanbystation.com/shin-osaka-to-hiroshima-shinkansen",
   "title": "Shin-Osaka to Hiroshima by Shinkansen: Nozomi 1 h 25, or the Sakura for ¥530 Less and a Wider Seat"
@@ -810,6 +814,10 @@
  "SHINNAMBA": {
   "url": "https://japanbystation.com/shin-osaka-to-namba-station",
   "title": "Shin-Osaka to Namba Station: 16 Minutes, ¥290, No Change on the Midosuji Line"
+ },
+ "SHINJUKUEXIT": {
+  "url": "https://japanbystation.com/shinjuku-station-which-exit",
+  "title": "Shinjuku Station: Which Exit? New South for Buses and the N'EX, East for Kabukicho, West for the Skyscrapers"
  },
  "YAESU": {
   "url": "https://japanbystation.com/tokyo-station-which-exit",
@@ -822,6 +830,10 @@
  "UENOLOCKER": {
   "url": "https://japanbystation.com/ueno-station-coin-lockers",
   "title": "Ueno Station Coin Lockers: 119 Large Lockers in One Passage, 20 Extra-Large, and a Skyliner Bag Counter"
+ },
+ "UENOEXIT": {
+  "url": "https://japanbystation.com/ueno-station-which-exit",
+  "title": "Ueno Station: Which Exit? Park for the Museums, Shinobazu for Ameyoko and the Skyliner, Central for Lifts"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
