@@ -10,3 +10,5 @@
 - 2026-12-06 · DMs are answered by Ling himself; agents only draft · real conversations convert better · approved
 
 - 2026-12-07 10:52 — FB Reel cross-post step ("FB reel" node in n8n YK10HTWzrsIIs2eJ) DISABLED with Ling's OK. Cause: it ran past 300 s on every post (task-runner timeout) and once crashed n8n out of memory, freezing all later posts. IG posting unchanged. To do: rebuild FB cross-post as a separate light workflow. Temporary 7 Dec slots removed from Run code + cron.
+
+- 2026-12-07 12:49 — Ling: no other countries (Italy etc.) until Japan by Station actually makes money. Selling the IG/site is only a "later, if there's stable income" idea. Focus now: engagement (follows, comments, DMs) → clicks → first affiliate income.
