@@ -883,6 +883,19 @@ for fn,(h,active,b) in pages.items():
         _cr='<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span>'+(f'<a href="{_hb}">{html.escape(_c)}</a><span aria-hidden="true">/</span>' if _hb else '')+f'<span>{html.escape(_cat)}</span></nav>'
         b=b.replace('<header class="hero',_cr+'<header class="hero',1)
         b=_re.sub(r'(<p class="byline wrap"[^>]*>)(.*?)(</p>)', lambda m: m.group(1)+m.group(2)+(' · <a href="how-we-check.html">How we check</a>' if 'how-we-check' not in m.group(2) else '')+m.group(3), b, count=1, flags=_re.S)
+    # SIDE RAIL (Ling 7 Dec 12:31: too much empty space left/right on desktop, and no way back up after scrolling):
+    # a sticky "On this page" list + more guides from the same city, shown only on wide screens (CSS hides it below 1240px).
+    if fn in GMETA and '<header class="hero' in b and 'side-rail' not in b:
+        _toc=[(mm.group(1),_re.sub(r'<[^>]+>','',mm.group(2)).strip()) for mm in _re.finditer(r'<h2[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>',b,_re.S)]
+        _toc=[(i,_re.sub(r'^\s*\d+\s*·\s*','',t)) for i,t in _toc if t and i not in ('h-more','h-faq','h-book') and not t.startswith(('Keep planning','More around','📅'))][:9]
+        _cty=GMETA[fn].get("city","")
+        _rel=[k for k,g in sorted(GMETA.items(),key=lambda kv:kv[1].get("date",""),reverse=True) if g.get("city")==_cty and k!=fn and k in pages][:5]
+        _rail='<aside class="side-rail" aria-label="On this page">'
+        if len(_toc)>=2: _rail+='<p class="sr-lab">On this page</p><ol class="sr-toc">'+''.join(f'<li><a href="#{i}">{html.escape(t)}</a></li>' for i,t in _toc)+'</ol>'
+        if _rel: _rail+='<p class="sr-lab">More in '+html.escape(_cty)+'</p><ul class="sr-more">'+''.join(f'<li><a href="{k}">{html.escape(_short(GMETA[k]["title"]))}</a></li>' for k in _rel)+'</ul>'
+        _rail+='<a class="sr-top" href="#" onclick="window.scrollTo({top:0,behavior:\'smooth\'});return false">↑ Back to top</a></aside>'
+        _rail+='<script>(function(){var r=document.querySelector(".side-rail");if(!r||!("IntersectionObserver" in window))return;var ls=[].slice.call(r.querySelectorAll(".sr-toc a"));var m={};ls.forEach(function(a){var t=document.getElementById(a.getAttribute("href").slice(1));if(t)m[t.id]=a});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&m[e.target.id]){ls.forEach(function(a){a.classList.remove("on")});m[e.target.id].classList.add("on")}})},{rootMargin:"0px 0px -70% 0px"});Object.keys(m).forEach(function(id){io.observe(document.getElementById(id))});var f=document.querySelector("footer");if(f)new IntersectionObserver(function(es){r.classList.toggle("hide",es[0].isIntersecting)}).observe(f)})();</script>'
+        b=b+_rail
     h,url=seo(fn,h); urls.append((url,fn))
     _page=h+nav(active)+b+FOOT
     # Clean internal URLs (25 Nov): Cloudflare Pages 308-redirects /x.html -> /x, so link straight to /x (no redirect hop)

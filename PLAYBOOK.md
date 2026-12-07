@@ -537,3 +537,8 @@ EVERY SEO RUN:
 - Ling's first-hand notes (use only what he told us): nearly slipped on icy Otaru/Hokkaido pavements; loves Ningle Terrace (Furano) at dusk and Shiroi Koibito Park; has NOT been to Noboribetsu (friends recommended).
 - Ling first-hand (7 Dec 11:15): Chateau Furano = a really good experience; likes Asahiyama Zoo; heads-up: in Furano and the smaller towns outside the cities, apart from chains most eateries are small — not suitable for big groups; Château Furano: many wines to taste for wine lovers, kids enjoy looking around too, beautiful views; Otaru Aquarium is good if you have kids.
 - 7 Dec: ALWAYS run 'jbs.py save' before 'deploy-site' — a parallel session's deploy builds from the pushed studio branch and drops unsaved new pages.
+
+## LAYOUT v2 — Ling 7 Dec 12:31
+- Guide pages on wide screens (≥1240px): content column shifted left + sticky side rail ("On this page" from the h2s, "More in <city>", Back to top). Built in build.py write loop; CSS in editorial.css. Hidden on smaller screens.
+- One width for everything in a guide column (quick answer, chips wrap, hero text).
+- Home: shorter hero h1 (2 lines), answer panel = text left + buttons right. "Pick by who's travelling" → "Best area for your group".

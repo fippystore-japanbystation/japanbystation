@@ -151,3 +151,51 @@ html body .hfab,html body .hbub{display:none!important}
 html body .book-pill{background:var(--coral)!important;color:#fff!important;border-color:var(--coral)!important}
 html body .nav a.book-pill,html body .nav a.book-pill:visited{color:#fff!important;font-size:14px;padding:4px 10px!important}
 @media (max-width:420px){html body .nav .brand{font-size:18px}html body .nav .brand-ic{width:28px;height:28px}}
+
+/* ===== LAYOUT FIX v2 (Ling 7 Dec 12:31): guide pages looked messy (different widths) and too empty on wide screens ===== */
+/* one column width for everything in a guide */
+html body:has(.crumbs) .quick-answer{max-width:none!important}
+html body:has(.crumbs) .quick-answer p{max-width:none}
+html body:has(.crumbs) .hero .wrap>p{max-width:none}
+html body:has(.crumbs) .kr-chips{flex-wrap:wrap;overflow:visible;max-width:none}
+html body:has(.crumbs) .kr-chips a{box-shadow:none;border:1px solid var(--rule);font-weight:600;background:#fff}
+html body:has(.crumbs) .kr-chips a.y{background:var(--soft)}
+/* side rail: only on wide screens */
+.side-rail{display:none}
+@media (min-width:1240px){
+  html body:has(.side-rail) .crumbs,
+  html body:has(.side-rail) .hero,
+  html body:has(.side-rail) main .wrap,
+  html body:has(.side-rail) main .wrap.sec,
+  html body:has(.side-rail) main .sec,
+  html body:has(.side-rail) .lede,
+  html body:has(.side-rail) .byline{margin-left:calc(50% - 540px)!important;margin-right:auto!important}
+  .side-rail{display:block;position:fixed;top:150px;left:calc(50% + 260px);width:270px;max-height:calc(100vh - 180px);overflow:auto;
+    padding:4px 0 4px 22px;border-left:1px solid var(--rule);font-size:14.5px;line-height:1.4;transition:opacity .2s}
+  .side-rail.hide{opacity:0;pointer-events:none}
+  .sr-lab{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#b8452e)}
+  .sr-toc,.sr-more{list-style:none;margin:0 0 22px;padding:0}
+  .sr-toc li,.sr-more li{margin:0 0 8px}
+  .sr-toc a,.sr-more a{color:var(--muted,#555);text-decoration:none}
+  .sr-toc a:hover,.sr-more a:hover{color:var(--ink);text-decoration:underline}
+  .sr-toc a.on{color:var(--ink);font-weight:700}
+  .sr-top{display:inline-block;font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:6px;padding:6px 10px;background:#fff}
+}
+html{scroll-padding-top:20px}
+
+/* ===== HOME: less empty space (Ling 7 Dec 12:31) ===== */
+@media (min-width:900px){
+  html body .hello h1{max-width:none;font-size:clamp(36px,4.2vw,50px)}
+  html body .hello-grid{grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  html body .hello{padding-bottom:0}
+  html body .reply{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:48px;align-items:center}
+  html body .reply .reply-who,html body .reply h2,html body .reply p{grid-column:1}
+  html body .reply .reply-links{grid-column:2;grid-row:1 / span 3;flex-direction:column;align-items:stretch;margin-top:0}
+  html body .reply .reply-links .pill{text-align:center;justify-content:center}
+}
+html body .side-rail a{text-decoration:none!important;color:var(--muted)!important;font-weight:500}
+html body .side-rail a:hover{color:var(--ink)!important;text-decoration:underline!important}
+html body .side-rail .sr-toc a.on{color:var(--ink)!important;font-weight:700}
+html body .side-rail a.sr-top{color:var(--ink)!important;font-weight:600}
+html body:has(.crumbs) .hero h1{max-width:none}
+html body:has(.crumbs) .hero .wrap h1{max-width:none!important}
