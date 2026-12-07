@@ -646,7 +646,7 @@ if len(_fe)>=3:
 _cities=[]
 for g in ALLG:
     if g["city"] not in _cities: _cities.append(g["city"])
-_gi='<header class="hero hero-lite"><div class="wrap"><span class="kicker">All guides</span><h1>Every Japan by Station guide</h1><p>Where to stay, how to get around and what is worth your time, city by city. Newest first.</p></div></header><main>'
+_gi=f'<header class="hero hero-lite"><div class="wrap"><span class="kicker">All guides</span><h1>Every Japan by Station guide</h1><p>{len(ALLG)} guides in {len(_cities)} cities: where to stay, airport trains with fares, free station exit maps, local food and day trips. Each one answers its question first. Newest first.</p></div></header><main>'  # SEO 8 Dec: Google used this line as the brand-query snippet
 for c in _cities:
     _gi+=f'<section class="wrap sec" id="{c.lower()}" aria-labelledby="h-{c.lower()}"><div class="sec-h"><h2 id="h-{c.lower()}">{c}</h2></div><div class="posts">'+''.join(_card(g) for g in ALLG if g["city"]==c)+'</div></section>'
 _gi+='</main>'
