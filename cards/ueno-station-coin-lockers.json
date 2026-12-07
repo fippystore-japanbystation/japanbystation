@@ -1,0 +1,16 @@
+{
+ "station": "Ueno Station",
+ "city": "Tokyo",
+ "subtitle": "21 locker banks · almost all cashless",
+ "rows": [
+  {"to": "Big case, most lockers", "sub": "Shinobazu passage, inside gates", "line": "JR", "line_color": "#9ACD32", "exit": "Shinobazu", "note": "119 large · IC card"},
+  {"to": "Oversized case", "sub": "Outside the gate, turn right", "line": "JR", "line_color": "#9ACD32", "exit": "Shinobazu", "note": "20 extra-large (LL)"},
+  {"to": "Ueno Park · museums", "sub": "North-south passage, inside", "line": "JR", "line_color": "#9ACD32", "exit": "Park", "note": "100 large"},
+  {"to": "Off the Joban line", "sub": "By platform 17, inside", "line": "JR", "line_color": "#9ACD32", "exit": "Central", "note": "45 large"},
+  {"to": "Skyliner arrivals", "sub": "Staffed counter, outside gates", "line": "Keisei", "line_color": "#005AAA", "exit": "Keisei Ueno", "note": "9:00–18:00 daily"}
+ ],
+ "tips": ["Tokyo National Museum: no suitcases since 1 Aug 2026"],
+ "checked": "7 Dec 2026",
+ "heading": "WHICH LOCKERS?",
+ "badge": "AT"
+}

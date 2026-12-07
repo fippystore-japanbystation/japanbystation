@@ -1,0 +1,14 @@
+{
+ "station": "Tokyo Station",
+ "city": "Tokyo",
+ "subtitle": "2 sides · Marunouchi west, Yaesu east",
+ "rows": [
+  {"to": "Imperial Palace · KITTE", "sub": "Red-brick side, Gyoko-dori", "line": "JR lines", "line_color": "#9ACD32", "exit": "Marunouchi", "note": "Palace 1 min via Central"},
+  {"to": "Shinkansen", "sub": "Blue gates = Tokaido 14–19", "line": "Shinkansen", "line_color": "#0067C0", "exit": "Yaesu side", "note": "Tohoku etc. 20–23"},
+  {"to": "Narita Express", "sub": "Underground platforms 3–4, B5F", "line": "N'EX", "line_color": "#C9242F", "exit": "Marunouchi Central", "note": "Allow 15 min from Shinkansen"},
+  {"to": "Airport bus to Narita", "sub": "Bus stops 7–8", "line": "Bus", "line_color": "#E07B00", "exit": "Yaesu South", "note": "¥1,500 · from 65 min"},
+  {"to": "Keiyo Line · Disney", "sub": "Long underground walk", "line": "JR Keiyo", "line_color": "#C9242F", "exit": "Inside gates", "note": "Allow 20 min from Shinkansen"}
+ ],
+ "tips": ["Marunouchi to Yaesu inside: about 10 minutes on foot"],
+ "checked": "7 Dec 2026"
+}

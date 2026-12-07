@@ -755,7 +755,8 @@ def seo(fn,h):
     return h.replace('<link rel="stylesheet"',tags+'<link rel="stylesheet"',1), url
 # HUNGRY TOOL + STATIONS HUB (Ling 25 Nov: in-Japan travellers, food + luggage near stations; built 29 Nov)
 # Station centres: approximate WGS84 coordinates of each station (Wikipedia), used only in the reader's browser for "nearest station".
-_ST=[("tokyo","Tokyo Station","Tokyo",35.6812,139.7671,"food-near-tokyo-station","tokyo-station-coin-lockers",None,"tokyo-where-to-stay-first-trip"),
+_ST=[("tokyo","Tokyo Station","Tokyo",35.6812,139.7671,"food-near-tokyo-station","tokyo-station-coin-lockers","tokyo-station-which-exit","tokyo-where-to-stay-first-trip"),
+ ("ueno","Ueno Station","Tokyo",35.7138,139.7773,"food-near-ueno-station","ueno-station-coin-lockers",None,"tokyo-where-to-stay-first-trip"),
  ("shinjuku","Shinjuku Station","Tokyo",35.6896,139.7006,"food-near-shinjuku-station","shinjuku-station-coin-lockers","shinjuku-which-station","tokyo-where-to-stay-first-trip"),
  ("shibuya","Shibuya Station","Tokyo",35.6580,139.7016,"food-near-shibuya-station",None,None,None),
  ("kyoto","Kyoto Station","Kyoto",34.9858,135.7588,"food-near-kyoto-station","kyoto-station-coin-lockers","kyoto-station-which-exit","kyoto-where-to-stay-first-trip"),

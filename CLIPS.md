@@ -976,3 +976,20 @@ FB news photo: Kabuki-za Theatre 2013 1125 · Tak1701d · Public domain · https
 - Tokyu Plaza Shibuya 200124b (Shibuya Fukuras) · 江戸村のとくぞう · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyu_Plaza_Shibuya_200124b.jpg · shibuya-station-luggage-storage
 - Tokyo station "Ichibangai - Character Street" · Dr.yellow · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo_station_%22Ichibangai_-_Character_Street%22.jpg · tokyo-station-character-street (backfill)
 - Tokyo-STA First-Avenue-Tokyo-Station · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo-STA_First-Avenue-Tokyo-Station.jpg · tokyo-station-character-street (backfill)
+- Ameyoko June 2022 · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Ameyoko_June_2022.jpg · food-near-ueno-station (hero) + fb-ueno-1 image
+- JR East Ueno Station Shinobazu Gate, Tokyo 20230212 · Mister0124 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_East_Ueno_Station_Shinobazu_Gate,_Tokyo_20230212.jpg · food-near-ueno-station
+- Omurice by Taimeiken · Kanesue · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Omurice_by_Taimeiken.jpg · food-near-ueno-station (page + pick photo)
+- Unaju (7371636026) · Jun Seita · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Unaju_(7371636026).jpg · food-near-ueno-station (page + pick photo)
+- Ueno Ameya-Yokocho shops under track 2015 · Wpcpey · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Ueno_Ameya-Yokocho_shops_under_track_2015.jpg · food-near-ueno-station
+- Dorayaki 004 · Ocdp · CC0 · https://commons.wikimedia.org/wiki/File:Dorayaki_004.jpg · food-near-ueno-station
+- Pick photos (this dish): Tempura soba by shibainu (CC BY 2.0), Zaru soba at kiraku nakashi (CC BY-SA 2.0), Tonkatsu Plate Douglas Perkins (CC0), Motsu-nikomi 001 Ocdp (CC0), Mince cutlets pelican (CC BY-SA 2.0), Hayashi-rice 001 Ocdp (CC0) · Wikimedia Commons · food-near-ueno-station picks
+- Night at JR Ueno station Shinobazu entrance - June 2014 · Nesnad · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Night_at_JR_Ueno_station_Shinobazu_entrance_-_June_2014.jpg · ueno-station-coin-lockers (hero)
+- Osaka Station baggage coin lockers June 2026 N13P 01 · TKdows 2026 · CC0 · https://commons.wikimedia.org/wiki/File:JP_日本_Japan_大阪_Osaka_Station_行李暫寄存箱_baggage_coin_lockers_June_2026_N13P_01.jpg · ueno-station-coin-lockers (captioned as Osaka)
+- Keisei-Ueno-STA Gate · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Keisei-Ueno-STA_Gate.jpg · ueno-station-coin-lockers
+- Keisei-Type-AE · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Keisei-Type-AE.jpg · ueno-station-coin-lockers
+- Tokyo Station (Marunouchi Building) · Alexandr3126 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo_Station_(Marunouchi_Building).jpg · tokyo-station-which-exit (hero)
+- Tokyo-STA Yaesu-Entrance 2025 · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Tokyo-STA_Yaesu-Entrance_2025.jpg · tokyo-station-which-exit
+- N'EX The Narita Express · 名無し野電車区 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:N%E2%80%99EX_%EF%BC%9BThe_Narita_Express.JPG · tokyo-station-which-exit
+- Tokyo-Station Yaesu-Bus-stop · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo-Station_Yaesu-Bus-stop.jpg · tokyo-station-which-exit
+- Gyoko-dori or Miyuki-dori street, Tokyo 2011-11-23 · ウィキ太郎 (WikiTaro) · Public domain · https://commons.wikimedia.org/wiki/File:Gyoko-dori_or_Miyuki-dori_street,_Tokyo_2011-11-23_東京_行幸通り.jpg · tokyo-station-which-exit
+- Ceiling dome at the north exit of Tokyo Station (52901473059) · Khronos-dolls · CC0 · https://commons.wikimedia.org/wiki/File:Ceiling_dome_at_the_north_exit_of_Tokyo_Station_(52901473059).jpg · tokyo-station-which-exit
