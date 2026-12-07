@@ -21,6 +21,7 @@ Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand 
 ## Autocomplete refresh 4 Dec 2026 (google.com en/US, first SEO run of the day)
 - osaka station: hotel / hotel autograph collection / to kyoto station / city / map / to nara / to dotonbori / luggage storage / to kansai airport · high · osaka-station-vs-umeda ✓, osaka-to-kyoto-which-train ✓, osaka-station-coin-lockers ✓, nara-park-from-umeda-or-namba ✓
 - umeda station: osaka / to kyoto station / map / to namba station / to umeda sky building / luggage storage / stamp / to osaka castle / lockers / to kansai airport · med · covered by the Umeda cluster; Sky Building = no page (Christmas market page mentions it)
+- hiroshima airport to: hiroshima station / hilton hiroshima / city center / onomichi / miyajima / saijo station · med (autocomplete gl=us 8 Dec) · hiroshima-airport-to-city-limousine-bus ✓
 - hiroshima station: to miyajima island / to peace memorial park / luggage storage / to miyajimaguchi / hotels / to atomic bomb dome / to airport / map · med · miyajima ✓, exit ✓ (lockers ¥400–700 in keyfacts), airport bus ✓; luggage storage = NEW TOPICS line
 - kanazawa station: map / hotels / to tokyo / restaurants / to kyoto / shinkansen / ekiben / food / luggage storage / lockers · med · where-to-stay ✓, local food ✓ (town, not station); station food = NEW TOPICS line
 - kyoto to osaka: train / bullet train / train time / shinkansen / train cost / distance / day trip · high · osaka-to-kyoto-which-train ✓ (new 4 Dec), shin-osaka-to-kyoto ✓
