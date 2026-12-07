@@ -542,3 +542,9 @@ EVERY SEO RUN:
 - Guide pages on wide screens (≥1240px): content column shifted left + sticky side rail ("On this page" from the h2s, "More in <city>", Back to top). Built in build.py write loop; CSS in editorial.css. Hidden on smaller screens.
 - One width for everything in a guide column (quick answer, chips wrap, hero text).
 - Home: shorter hero h1 (2 lines), answer panel = text left + buttons right. "Pick by who's travelling" → "Best area for your group".
+
+## VOLUME + PURPOSE — Ling 7 Dec 12:43
+- 8 Reels a day: new-style at 04:20 / 10:40 / 18:00 / 23:20, old queue at 07:30 / 12:25 / 16:15 / 21:30 (was 10; a few unfollows from flooding 148 followers).
+- Purpose = STRONG ENGAGEMENT (followers, comments, DMs). Booking/"things to book" Reels get weak engagement: never back to back; mix them between engagement series.
+- Engagement series to lean on: Japan travel mistakes, local food rules, first-hand "things I wish I knew" (like Otaru v3 / Sapporo v3).
+- No more "fun news" Reels (KFC deleted by Ling 7 Dec: off-niche, doesn't help trip planning).
