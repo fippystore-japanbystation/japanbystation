@@ -404,5 +404,14 @@
  ],
  "tokyo-station-which-exit": [
   "Tokyo Station"
+ ],
+ "shinjuku-station-which-exit": [
+  "Shinjuku"
+ ],
+ "shibuya-station-which-exit": [
+  "Shibuya"
+ ],
+ "ueno-station-which-exit": [
+  "Ueno"
  ]
 }
