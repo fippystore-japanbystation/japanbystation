@@ -8,3 +8,5 @@
 - 2026-12-06 · Editorial design refresh (serif + sans, one accent colour, no stickers/emoji icons), not a full redesign · research report · approved
 - 2026-12-06 · No Meta Verified blue tick for now · ~RM61/month, no reach benefit at 135 followers · Ling asked, advised to wait
 - 2026-12-06 · DMs are answered by Ling himself; agents only draft · real conversations convert better · approved
+
+- 2026-12-07 10:52 — FB Reel cross-post step ("FB reel" node in n8n YK10HTWzrsIIs2eJ) DISABLED with Ling's OK. Cause: it ran past 300 s on every post (task-runner timeout) and once crashed n8n out of memory, freezing all later posts. IG posting unchanged. To do: rebuild FB cross-post as a separate light workflow. Temporary 7 Dec slots removed from Run code + cron.
