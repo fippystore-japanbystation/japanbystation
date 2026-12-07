@@ -536,3 +536,4 @@ EVERY SEO RUN:
 - Queue: new Reels get "v3": true. Slots 04:20/10:40/18:00/23:20 take v3 first; if none ready they fall back to old (Ling 11:10). Other slots take old first. Keep making new ones continuously.
 - Ling's first-hand notes (use only what he told us): nearly slipped on icy Otaru/Hokkaido pavements; loves Ningle Terrace (Furano) at dusk and Shiroi Koibito Park; has NOT been to Noboribetsu (friends recommended).
 - Ling first-hand (7 Dec 11:15): Chateau Furano = a really good experience; likes Asahiyama Zoo; heads-up: in Furano and the smaller towns outside the cities, apart from chains most eateries are small — not suitable for big groups; Château Furano: many wines to taste for wine lovers, kids enjoy looking around too, beautiful views; Otaru Aquarium is good if you have kids.
+- 7 Dec: ALWAYS run 'jbs.py save' before 'deploy-site' — a parallel session's deploy builds from the pushed studio branch and drops unsaved new pages.
