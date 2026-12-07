@@ -136,6 +136,24 @@ Re-checks 6 Dec: JapanTravel "one stop early" 235 → 509 / 11 / 11 (still growi
 Progress (6 Dec): 105 usable samples from 21 pages (12 today from 4 pages; runs of 4–5 Dec did not happen). New learning: (1) the SAME seasonal news does 30× better with a named place + date + several photos (japan-guide 242–271 vs Tokyo Cheapo 8); (2) "no need to fly to <Europe>" is a new contrast flavour (~4×); (3) teaser + link and weekend roundups stay low on a 3rd page (Time Out). Profile v1 stands; add rule 2a-bis "contrast with a famous place abroad" [E] and rule 3-bis "seasonal status = place + date + 3–4 photos" [P, 2 pages].
 OWN PAGE 6 Dec: 14 followers (+4 in 3 days). Deep-informative no-link text posts 3–6 Dec: 0–6 views (fb-otaru-1 6 views / 1 reaction / 1 click). FB items that reach people are still only Reels (~190–290 views each). DECISION of 29 Nov stands (re-run A/B/C at ≥ 200 followers). The faster route to a text-style verdict: E19 in PERF (FB-native captions on FB-only Reel re-posts).
 
+- 7 Dec · japan-guide.com (104K, usual ~20–55) · honest dated status: a park's leaves are past their best, but a few good spots remain near the station end + photos · 115 / 1 / 8 · ~3× usual → status works even when the news is "past peak", if it says WHERE it's still good (station-anchored)
+- 7 Dec · Tokyo Cheapo (141K, usual ~15–60) · "the results are in": schoolgirls' top words of the year · 33 / 7 · top of its recent text posts → ranking/results curiosity (2nd page after Time Out ranking 54 on 6 Dec)
+- 7 Dec · Tokyo Cheapo · vague teaser "OK, so we jumped on the bandwagon" · 14 / 3 · low-usual
+- 7 Dec · Tokyo Cheapo · 3-word teaser "flock to it" · 2 · dead (vague teaser, rule 4 again)
+- 7 Dec · Time Out Tokyo (243K, usual ~10–50) · "keep this in mind when planning your holidays next year" + link · 2 · dead (vague teaser)
+- 7 Dec · Time Out Tokyo · Christmas-in-Japan explainer (fried chicken, cake, date night) + link · 4 / 1 · low (evergreen explainer + link)
+- 7 Dec · Time Out Tokyo · camera brand product roundup + link · 7 · low (promo)
+- 7 Dec · Time Out Tokyo · dated "is back": comic convention returns on <dates> + link · 14 / 2 · usual
+- 7 Dec · Time Out Tokyo · new city mascot "everything you need to know, including how to name it" + link · 16 / 19 comments / 1 · comments ~5× its usual → an invitation to take part (name it, pick one) drives comments even on a link post
+- 7 Dec · Japan Cheapo (7.1K, usual 1–2) · Osaka Christmas markets are back, most cluster around two stations + link · 1 / 1 · usual
+- 7 Dec · Japan Cheapo · weekly news roundup + link · 0 · dead (roundup)
+- 7 Dec · Japan Cheapo · "advent calendar" of December events across cities + link · 0 · dead (roundup)
+- 7 Dec · Japan Cheapo · niche craft events (needle memorial + handmade fair) + link · 0 · dead
+- 7 Dec · Japan Cheapo · seasonal mood opener ("'tis the season of light-ups…") + link · 1 · usual-low (mood-first)
+Re-checks 7 Dec: japan-guide Ozu first-person 108 → 163 / 13 (~4×, still growing at 4 days); depachika video 260 → 280 / 22; JapanTravel "one stop early" 509 → 521 / 11 / 12 (flattening at ~4 weeks); prison 317 / 31 / 36; JapanTravel "send this to your travel buddy" still ~0; Tokyo Cheapo bakeries 15 → 17; Christmas film-quote Reel 59 → 70 / 12. JapanTravel had no new post since 2 Dec in the loaded feed.
+Progress (7 Dec): 119 usable samples from 21 pages (14 today from 4 pages; Facebook feeds again loaded only 5–7 posts per page, wheel-scroll worked after a screenshot). New learning: (1) RANKING / "the results are in" is the top recent text post on 2 pages (Time Out 54, Tokyo Cheapo 33) → candidate rule [P, 2 pages]; (2) an explicit invitation to take part ("how to name it") gave 19 comments vs ~1–3 usual (1 page, [E]); (3) vague teasers / roundups / promo links: 0–7 on 3 more pages (rule 4 now seen on 14 pages). Profile v1 stands; E24 in PERF tests ranking + pick question on our page.
+OWN PAGE 7 Dec: 16 followers (+2). Text posts 0–7 views (fb-gomasaba-1 7, fb-ekimae-2 6, fb-otaru-1 6 / 1 click). FB items that reach people are still only Reels (~190–300 views each). DECISION of 29 Nov stands (re-run A/B/C at ≥ 200 followers).
+
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.
 
