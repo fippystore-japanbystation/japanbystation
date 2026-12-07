@@ -831,6 +831,22 @@
   "url": "https://japanbystation.com/tennoji-station-which-exit",
   "title": "Tennoji Station: Which Exit? Central for Abeno Harukas, Park for the Zoo, East for Lifts"
  },
+ "KAWAGOE": {
+  "url": "https://japanbystation.com/tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
+  "title": "Half a Day Free in Tokyo? Kamakura, Yokohama, Kawagoe or Odaiba"
+ },
+ "ODAIBA": {
+  "url": "https://japanbystation.com/tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
+  "title": "Half a Day Free in Tokyo? Kamakura, Yokohama, Kawagoe or Odaiba"
+ },
+ "NIKKO": {
+  "url": "https://japanbystation.com/tokyo-one-extra-day-nikko-hakone-fuji-kamakura",
+  "title": "One Extra Day From Tokyo: Nikko, Hakone, Mount Fuji or Kamakura?"
+ },
+ "TOSHOGU": {
+  "url": "https://japanbystation.com/tokyo-one-extra-day-nikko-hakone-fuji-kamakura",
+  "title": "One Extra Day From Tokyo: Nikko, Hakone, Mount Fuji or Kamakura?"
+ },
  "YAESU": {
   "url": "https://japanbystation.com/tokyo-station-which-exit",
   "title": "Tokyo Station: Which Exit? Marunouchi for the Palace, Yaesu for the Shinkansen, 10 Minutes Apart"
@@ -846,6 +862,14 @@
  "UENOEXIT": {
   "url": "https://japanbystation.com/ueno-station-which-exit",
   "title": "Ueno Station: Which Exit? Park for the Museums, Shinobazu for Ameyoko and the Skyliner, Central for Lifts"
+ },
+ "YOKOHAMA": {
+  "url": "https://japanbystation.com/yokohama-chinatown-dinner-from-tokyo",
+  "title": "Yokohama Just for Dinner From Tokyo: Worth It? Yes, If You Leave by 17:30"
+ },
+ "CHINATOWN": {
+  "url": "https://japanbystation.com/yokohama-chinatown-dinner-from-tokyo",
+  "title": "Yokohama Just for Dinner From Tokyo: Worth It? Yes, If You Leave by 17:30"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
