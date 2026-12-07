@@ -1016,3 +1016,18 @@ FB news photo: Kabuki-za Theatre 2013 1125 · Tak1701d · Public domain · https
 - Hiroden Hiroshima-STA Platforms · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Hiroden_Hiroshima-STA_Platforms.jpg · hiroshima-station-luggage-storage (backfill)
 - Golden clock in Nagoya Station (JR) 20150124 · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Golden_clock_in_Nagoya_Station_(JR)_20150124.JPG · nagoya-station-breakfast-morning-service (backfill)
 - Komeda's Morning Set 20200805 · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Komeda's_Morning_Set_20200805.jpg · nagoya-station-breakfast-morning-service (backfill)
+- Tennoji Station and Abeno-suji Street · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tennoji_Station_and_Abeno-suji_Street.jpg · tennoji-station-which-exit (hero)
+- KINTETSU Osaka-Abenobashi Station · Oka21000 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:KINTETSU_Osaka-Abenobashi_Station.JPG · tennoji-station-which-exit
+- Hankai Tramway Tennoji-Ekimae Station · KishujiRapid · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Hankai_Tramway_Tennoji-Ekimae_Station.jpg · tennoji-station-which-exit
+- Tenshiba Light-Up 2025-03 1 · Mr.ちゅらさん · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tenshiba_Light-Up_2025-03_1.jpg · tennoji-station-which-exit
+- View of Abeno Harukas and Shitennō-ji five-storied pagoda at dusk (9978) · Laitche · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:View_of_Abeno_Harukas_and_Shitenn%C5%8D-ji_five-storied_pagoda_at_dusk,_January_2024_(clone_version)_-_9978.jpg · tennoji-station-which-exit + fb-tennoji-1
+- Kobe Meriken Park01bs3200 · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Kobe_Meriken_Park01bs3200.jpg · osaka-half-day-free-4-escapes (hero)
+- Minoh Falls Minoh Osaka pref Japan05s5 · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Minoh_Falls_Minoh_Osaka_pref_Japan05s5.jpg · osaka-half-day-free-4-escapes + fb-halfday-1
+- Kobe Port Tower and Maritime Museum, November 2016 · Martin Falbisoner · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Maritime_Museum,_November_2016.jpg · osaka-half-day-free-4-escapes
+- 003 Nara deer in Japan - deer of Nara Park under autumn leaves · Marek Ślusarczyk (Tupungato) · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:003_Nara_deer_in_Japan_-_deer_of_Nara_Park_under_autumn_leaves.jpg · osaka-half-day-free-4-escapes
+- OsakaCastleOtemonGate · Markus Leupold-Löwenthal · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:OsakaCastleOtemonGate.jpg · osaka-half-day-free-4-escapes (reused)
+- Himeji Castle Japan · Gilles Desjardins · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Himeji_Castle_Japan.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji (hero)
+- Torii, Fushimi Inari-Taisha · Marco Almbauer · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Torii,_Fushimi_Inari-Taisha.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji
+- Ukimido Pavilion Nara park · Ian G Shingler · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Ukimido_Pavilion_Nara_park.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji (reused)
+- Weathercock House Kobe Kitano Ijinkan · Manish Prabhune · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Weathercock_House_Kobe_Kitano_Ijinkan_%E9%A2%A8%E8%A6%8B%E9%B6%8F%E3%81%AE%E9%A4%A8%EF%BC%88%E6%97%A7%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E4%BD%8F%E5%AE%85%EF%BC%89.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji
+- Himeji Koko-en Garden NIK 0898 · Netnet1000 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Himeji_Koko-en_Garden_NIK_0898.jpg · osaka-one-extra-day-kobe-nara-kyoto-himeji

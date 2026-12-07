@@ -1,0 +1,14 @@
+{
+ "station": "Tennoji Station",
+ "city": "Osaka",
+ "subtitle": "JR · Metro · Kintetsu · destination first",
+ "rows": [
+  {"to": "Abeno Harukas · observatory", "sub": "Across the road, underground path", "line": "JR", "line_color": "#F37321", "exit": "Central", "note": "Deck 9:00–22:00 · ¥2,000"},
+  {"to": "Tennoji Zoo · Tenshiba lawn", "sub": "Zoo's Tenshiba gate", "line": "JR", "line_color": "#F37321", "exit": "Park", "note": "5–10 min · ¥800"},
+  {"to": "Kintetsu to Asuka · Yoshino", "sub": "Kintetsu Osaka-Abenobashi", "line": "JR", "line_color": "#F37321", "exit": "South", "note": "Underground to West gate"},
+  {"to": "Shinsekai · Tsutenkaku", "sub": "Dobutsuen-mae, 1 stop", "line": "Midosuji", "line_color": "#E5171F", "exit": "1 stop", "note": "Tower ~6 min walk"},
+  {"to": "Big case, lifts", "sub": "Closest to the JR lifts", "line": "JR", "line_color": "#F37321", "exit": "East", "note": "Lifts to platforms"}
+ ],
+ "tips": ["Shitennoji: Tanimachi Line 1 stop, then 5 min on foot"],
+ "checked": "7 Dec 2026"
+}
