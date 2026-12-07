@@ -1,0 +1,14 @@
+{
+ "station": "Shinjuku Station",
+ "city": "Tokyo",
+ "subtitle": "JR gates · destination first",
+ "rows": [
+  {"to": "Busta Shinjuku buses", "sub": "Escalator straight up to 4F", "line": "JR", "line_color": "#9ACD32", "exit": "New South", "note": "About 2 min"},
+  {"to": "Narita Express", "sub": "Platforms 5–6", "line": "N'EX", "line_color": "#C9242F", "exit": "New South · Koshu-kaido", "note": "Or Miraina Tower gate"},
+  {"to": "Kabukicho · Godzilla", "sub": "Hotel Gracery side", "line": "JR", "line_color": "#9ACD32", "exit": "East", "note": "About 5 min"},
+  {"to": "Omoide Yokocho · Tocho", "sub": "Skyscraper side", "line": "JR", "line_color": "#9ACD32", "exit": "West", "note": "Alley 2 min · Tocho 10"},
+  {"to": "Shinjuku Gyoen", "sub": "Shinjuku gate of the garden", "line": "JR", "line_color": "#9ACD32", "exit": "South", "note": "About 10 min"}
+ ],
+ "tips": ["East to West without a ticket: the free passage (since 2020)"],
+ "checked": "7 Dec 2026"
+}

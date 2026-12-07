@@ -1,0 +1,51 @@
+{
+ "station": "Shibuya Station",
+ "city": "Tokyo",
+ "subtitle": "JR gates · destination first",
+ "rows": [
+  {
+   "to": "Scramble crossing",
+   "sub": "Hachiko statue, street level",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "Hachiko",
+   "note": "Square about 50 m"
+  },
+  {
+   "to": "SHIBUYA SKY",
+   "sub": "Scramble Square, then 14F",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "Central",
+   "note": "Toward East exit"
+  },
+  {
+   "to": "Sakura Stage · Stream",
+   "sub": "Direct, under cover",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "New South",
+   "note": "Stream hotel 1–2 min"
+  },
+  {
+   "to": "Ginza Line",
+   "sub": "Platform over Meiji-dori",
+   "line": "Ginza",
+   "line_color": "#F39700",
+   "exit": "Scramble Sq. side",
+   "note": "Metro's JR transfer gate"
+  },
+  {
+   "to": "Haneda bus · Mark City",
+   "sub": "Bus terminal 5F, west side",
+   "line": "Bus",
+   "line_color": "#E07B00",
+   "exit": "Central",
+   "note": "¥1,300 to Haneda"
+  }
+ ],
+ "tips": [
+  "Saikyo Line now stops beside the Yamanote (since 2020)"
+ ],
+ "checked": "7 Dec 2026"
+}

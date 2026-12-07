@@ -1,0 +1,51 @@
+{
+ "station": "Ueno Station",
+ "city": "Tokyo",
+ "subtitle": "JR gates · destination first",
+ "rows": [
+  {
+   "to": "Ueno Park · zoo · museums",
+   "sub": "Gate moved 100 m north in 2020",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "Park",
+   "note": "Zoo 5 min · TNM 10"
+  },
+  {
+   "to": "Ameyoko market",
+   "sub": "Across the road, under the tracks",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "Shinobazu",
+   "note": "No step-free route"
+  },
+  {
+   "to": "Skyliner · Keisei Ueno",
+   "sub": "About 300 m",
+   "line": "Keisei",
+   "line_color": "#005AAA",
+   "exit": "Shinobazu",
+   "note": "Allow 10 min"
+  },
+  {
+   "to": "Big case, lifts",
+   "sub": "Asakusa exit side",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "Central",
+   "note": "Lifts to every platform"
+  },
+  {
+   "to": "Hotels east side",
+   "sub": "Panda Bridge",
+   "line": "JR",
+   "line_color": "#9ACD32",
+   "exit": "Iriya",
+   "note": "Escalators down"
+  }
+ ],
+ "tips": [
+  "Big case? Use Central, Park or Iriya: they have lifts"
+ ],
+ "checked": "7 Dec 2026"
+}

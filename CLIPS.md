@@ -993,3 +993,26 @@ FB news photo: Kabuki-za Theatre 2013 1125 · Tak1701d · Public domain · https
 - Tokyo-Station Yaesu-Bus-stop · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Tokyo-Station_Yaesu-Bus-stop.jpg · tokyo-station-which-exit
 - Gyoko-dori or Miyuki-dori street, Tokyo 2011-11-23 · ウィキ太郎 (WikiTaro) · Public domain · https://commons.wikimedia.org/wiki/File:Gyoko-dori_or_Miyuki-dori_street,_Tokyo_2011-11-23_東京_行幸通り.jpg · tokyo-station-which-exit
 - Ceiling dome at the north exit of Tokyo Station (52901473059) · Khronos-dolls · CC0 · https://commons.wikimedia.org/wiki/File:Ceiling_dome_at_the_north_exit_of_Tokyo_Station_(52901473059).jpg · tokyo-station-which-exit
+- JR-Shinjuku-Station-East---2024-03-27 13 · RuinDig/Yuki Uchida · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:JR-Shinjuku-Station-East---2024-03-27_13.jpg · shinjuku-station-which-exit
+- JR Shinjuku Station new south exit 2024 Nov 1 various · Nesnad · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:JR_Shinjuku_Station_new_south_exit_2024_Nov_1_various.jpeg · shinjuku-station-which-exit
+- JR Shinjuku Station Platform 5・6 · Mister0124 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_Shinjuku_Station_Platform_5・6.jpg · shinjuku-station-which-exit
+- Shinjuku Expressway Bus Terminal 2020 · 江戸前鰻 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Shinjuku_Expressway_Bus_Terminal_2020.JPG · shinjuku-station-which-exit
+- Shinjuku-West Omoide-Yokocho · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Shinjuku-West_Omoide-Yokocho.jpg · shinjuku-station-which-exit
+- Shinjuku Station East ⇔ West Free Passage 01 · 番記者 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Shinjuku_Station_East_⇔_West_Free_Passage_01.jpg · shinjuku-station-which-exit
+- Shibuya Scramble Square building · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_building.jpg · shibuya-station-which-exit
+- Shibuya station Hachiko exit streetscape IMG 3287 · Bject · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Shibuya_station_Hachiko_exit_streetscape_IMG_3287.jpg · shibuya-station-which-exit
+- JRE Shibuya-STA New-South-Gate 2024 · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:JRE_Shibuya-STA_New-South-Gate_2024.jpg · shibuya-station-which-exit
+- Shibuya Sakura Stage 2 · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Shibuya_Sakura_Stage_2.jpg · shibuya-station-which-exit
+- Ginza line's new Shibuya station platform · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Ginza_line's_new_Shibuya_station_platform.jpg · shibuya-station-which-exit
+- UenoStation-CentralExit-may5-2019-distant · Nesnad · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:UenoStation-CentralExit-may5-2019-distant.jpg · ueno-station-which-exit
+- Ueno Station Shinobazu exit may 5 2019 420pm · Nesnad · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Ueno_Station_Shinobazu_exit_may_5_2019_420pm.jpeg · ueno-station-which-exit
+- Keisei-Ueno-STA Gate · MaedaAkihiko · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Keisei-Ueno-STA_Gate.jpg · ueno-station-which-exit
+- 201801 Shinkansen Platform of Ueno Station · MNXANL · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:201801_Shinkansen_Platform_of_Ueno_Station.jpg · ueno-station-which-exit
+- Ameyoko June 2022 · Syced · CC0 · https://commons.wikimedia.org/wiki/File:Ameyoko_June_2022.jpg · ueno-station-which-exit
+- Snow on the streets of Sapporo at night · Fumikas Sagisavas · CC0 · https://commons.wikimedia.org/wiki/File:Snow_on_the_streets_of_Sapporo_at_night.jpg · sapporo-winter-things-i-wish-i-knew (backfill)
+- Walking Ohsama-Penguin at Asahiyama Zoo · 青子守歌 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Walking_Ohsama-Penguin_at_Asahiyama_Zoo.JPG · sapporo-winter-things-i-wish-i-knew (backfill)
+- Otaru aquarium 201909 · 切干大根 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Otaru_aquarium_201909.jpg · sapporo-winter-things-i-wish-i-knew (backfill)
+- Hiroshima Station minamoa ticket gate · Sashimiteishoku · CC0 · https://commons.wikimedia.org/wiki/File:Hiroshima_Station_minamoa_ticket_gate.jpg · hiroshima-station-luggage-storage (backfill)
+- Hiroden Hiroshima-STA Platforms · MaedaAkihiko · CC0 · https://commons.wikimedia.org/wiki/File:Hiroden_Hiroshima-STA_Platforms.jpg · hiroshima-station-luggage-storage (backfill)
+- Golden clock in Nagoya Station (JR) 20150124 · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Golden_clock_in_Nagoya_Station_(JR)_20150124.JPG · nagoya-station-breakfast-morning-service (backfill)
+- Komeda's Morning Set 20200805 · 円周率３パーセント · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Komeda's_Morning_Set_20200805.jpg · nagoya-station-breakfast-morning-service (backfill)
