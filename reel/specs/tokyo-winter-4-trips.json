@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-winter-4-trips",
+ "keyword": "TOKYOWINTER",
+ "guide": "tokyo-winter-unique-things-to-book",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "snow monsters",
+  "Mount Fuji",
+  "Hakone",
+  "for the two of you"
+ ],
+ "pronounce": [
+  "Ginzan",
+  "Onsen",
+  "Zao",
+  "Kawaguchi",
+  "Hakone",
+  "Ashi",
+  "sukiyaki",
+  "shamisen",
+  "Shinjuku"
+ ],
+ "promise": "Four winter trips from Tokyo worth booking: Ginzan Onsen's snowy hot-spring street and Mount Zao's snow monsters on a 2-day tour; a Mt Fuji day trip, when winter skies are clearest; Hakone, with the pirate ship on Lake Ashi, the ropeway over Owakudani and black eggs; and, for two, a dinner cruise on a traditional yakatabune boat on Tokyo Bay.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Tokyo this winter",
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Tokyo this winter:",
+   "4 trips",
+   "worth booking"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo this winter:|4 trips|worth booking",
+  "category": "TOKYO THIS WINTER",
+  "color": "coral",
+  "clip": "t3_31046945.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_fuji2.mp4"
+    ],
+    [
+     "t3_31046945.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Staying in Tokyo this winter? Four trips that are really worth booking.",
+     "Staying in Tokyo this winter? 4 trips that are really worth booking."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "t3_31046981.jpg"
+    ],
+    [
+     "t3_31365952.jpg"
+    ],
+    [
+     "t3_31046964.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a snowy hot-spring town, and the snow monsters.",
+     "One: a snowy hot-spring town, and the snow monsters."
+    ],
+    [
+     "Ginzan Onsen and the frozen trees of Mount Zao, on a two-day trip from Tokyo.",
+     "Ginzan Onsen and the frozen trees of Mt Zao, on a 2-day trip from Tokyo."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Ginzan Onsen + snow monsters",
+    "small": "2-day trip from Tokyo"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_fuji1.mp4"
+    ],
+    [
+     "t3_34801814.jpg"
+    ],
+    [
+     "v_fuji_pagoda.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Mount Fuji, at its clearest.",
+     "Two: Mount Fuji, at its clearest."
+    ],
+    [
+     "Winter skies are the clearest of the year. A day tour from Tokyo covers Lake Kawaguchi and the best views.",
+     "Winter skies are the clearest of the year. A day tour from Tokyo covers Lake Kawaguchi and the best views."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Mt Fuji day trip",
+    "small": "clearest in winter"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "t3_31266605.jpg"
+    ],
+    [
+     "t3_37194562.jpg"
+    ],
+    [
+     "t3_37194591.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Hakone, in one day.",
+     "Three: Hakone, in one day."
+    ],
+    [
+     "A pirate ship on Lake Ashi, a ropeway over a steaming volcanic valley, and black eggs.",
+     "A pirate ship on Lake Ashi, a ropeway over a steaming volcanic valley, and black eggs."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Hakone day trip",
+    "small": "pirate ship + ropeway"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "t3_30982559.jpg"
+    ],
+    [
+     "v_rainbow_boat.mp4"
+    ],
+    [
+     "p4_ue7db74bd.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four, for the two of you: dinner on a traditional boat.",
+     "Four, for the two of you: dinner on a traditional boat."
+    ],
+    [
+     "Sukiyaki and live shamisen music on Tokyo Bay, with the city lights all around.",
+     "Sukiyaki and live shamisen music on Tokyo Bay, with the city lights all around."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "4",
+    "title": "For two: dinner cruise",
+    "small": "Tokyo Bay at night"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_skytree_night.mp4"
+    ],
+    [
+     "t3_31088570.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you prices and how to book.",
+     "Comment DM and we'll send you prices and how to book."
+    ],
+    [
+     "Follow us. Winter Tokyo is better with a plan.",
+     "Follow us. Winter Tokyo is better with a plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo this winter: 4 trips worth booking ❄️\nTokyo this winter\n\n1️⃣ Ginzan Onsen + the snow monsters\n♨️❄️ A snowy hot-spring street that looks like a film set, and Mt Zao's frozen \"snow monster\" trees from the ropeway. A 2-day tour from Tokyo.\n\n2️⃣ Mt Fuji, at its clearest\n🗻 Winter skies are the clearest of the year. A day tour from Tokyo covers Lake Kawaguchi and the classic views.\n\n3️⃣ Hakone in one day\n🏴‍☠️ The pirate ship on Lake Ashi, the ropeway over steaming Owakudani, and black eggs.\n\n4️⃣ For two: dinner on a traditional boat\n🏮 Sukiyaki and live shamisen on Tokyo Bay, city lights all around.\n\n💬 Comment DM and we'll send you prices and how to book.\n➕ Follow us. Winter Tokyo is better with a plan.\n\n📷🎥 Photos and video clips: Pexels; Nesnad (CC BY 4.0) via Wikimedia Commons.\n\n#Tokyo #GinzanOnsen #MtFuji #Hakone #JapanWinter #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "speed": 1.1,
+ "sharp_fit": true
+}
