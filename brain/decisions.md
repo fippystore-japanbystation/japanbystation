@@ -12,3 +12,5 @@
 - 2026-12-07 10:52 — FB Reel cross-post step ("FB reel" node in n8n YK10HTWzrsIIs2eJ) DISABLED with Ling's OK. Cause: it ran past 300 s on every post (task-runner timeout) and once crashed n8n out of memory, freezing all later posts. IG posting unchanged. To do: rebuild FB cross-post as a separate light workflow. Temporary 7 Dec slots removed from Run code + cron.
 
 - 2026-12-07 12:49 — Ling: no other countries (Italy etc.) until Japan by Station actually makes money. Selling the IG/site is only a "later, if there's stable income" idea. Focus now: engagement (follows, comments, DMs) → clicks → first affiliate income.
+
+- 2026-12-07 21:23 — Ling: a direct affiliate link in a DM is OK ONLY when the person asks for something bookable (e.g. Niza asked for an airport transfer quote). Otherwise DMs keep sending our own page. Use Travelpayouts-generated links (klook.tpx.lu, Sub ID "igdm"), never Klook app share links (no tracking). New Chitose transfers: https://klook.tpx.lu/gQYXhzQh. Make other links only when Ling asks.
