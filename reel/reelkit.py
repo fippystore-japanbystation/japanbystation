@@ -147,6 +147,18 @@ def render(spec, tj, wd, stills=False):
         if f.lower().endswith(IMG):    # still photo: slow push-in (Ken Burns)
             N = max(1, int(round(d * 30)))
             inputs += ["-i", cd + f]
+            # SHARPNESS (Ling, 7 Dec: "the photos are blurry, nobody wants to click"): a small landscape photo cropped to
+            # 9:16 gets blown up 2-3x. If filling the frame needs more than 1.45x, show the WHOLE photo sharp across the
+            # width over a blurred, darkened copy of itself instead of cropping and enlarging it.
+            from PIL import Image as _I
+            _w, _h = _I.open(cd + f).size
+            if max(1080 / _w, 1920 / _h) > 1.45:
+                fh = int(round(1080 * _h / _w / 2)) * 2
+                flt.append(f"[{n}:v]split=2[bg{n}][fg{n}];"
+                           f"[bg{n}]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.10:saturation=0.9,zoompan=z=1:d={N}:s=1080x1920:fps=30[bgz{n}];"
+                           f"[fg{n}]scale=2160:-2,zoompan=z='1+0.06*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s=1080x{fh}:fps=30[fgz{n}];"
+                           f"[bgz{n}][fgz{n}]overlay=0:(H-h)/2-10,setsar=1,trim=duration={d:.3f},setpts=PTS-STARTPTS[v{n}]")
+                continue
             flt.append(f"[{n}:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='1+0.10*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s=1080x1920:fps=30,setsar=1,trim=duration={d:.3f},setpts=PTS-STARTPTS[v{n}]")
             continue
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", cd + f],

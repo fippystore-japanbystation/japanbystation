@@ -1,0 +1,12 @@
+{
+ "slug": "osaka-winter-4-unique-things",
+ "spec": "reel/specs/osaka-winter-4-unique-things.json",
+ "video": "reel/out/osaka-winter-4-unique-things.mp4",
+ "why_in_set": "Ling 7 Dec: sumo first + flat photos, few views/shares; photos blurry",
+ "judge": {
+  "J1 the most seasonal / exciting thing comes first": {
+   "pass": false,
+   "why": "sumo first, Ling wants snow first"
+  }
+ }
+}

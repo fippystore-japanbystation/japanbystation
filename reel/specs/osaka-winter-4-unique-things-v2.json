@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-winter-4-unique-things-v2",
+ "keyword": "OSAKAWINTER",
+ "guide": "osaka-winter-unique-things-to-book",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "snow",
+  "hot spring",
+  "12 dishes",
+  "mochi",
+  "sumo"
+ ],
+ "pronounce": [
+  "Shinsekai",
+  "Rokko",
+  "Arima",
+  "mochi",
+  "sumo"
+ ],
+ "promise": "Four unique things to book in Osaka this winter: a day trip for snow at Mt Rokko and a hot spring at Arima Onsen; a guided food night with 12 dishes and 2 drinks; pounding your own mochi, a Japanese year-end tradition; and a sumo show in Shinsekai where former sumo wrestlers fight up close and you can step into the ring.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Osaka this winter",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "In Osaka this winter?",
+   "4 unique things",
+   "to book"
+  ]
+ },
+ "cover": {
+  "title": "In Osaka this winter?|4 unique things|to book",
+  "category": "OSAKA THIS WINTER",
+  "color": "coral",
+  "clip": "p3_ufd5720f2.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_ski1.mp4"
+    ],
+    [
+     "v_ski2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "In Osaka this winter? Four unique things to book, and why they're worth it.",
+     "In Osaka this winter? 4 unique things to book, and why they're worth it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_ski3.mp4"
+    ],
+    [
+     "p3_ufd5720f2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: snow in the morning, a hot spring after.",
+     "One: snow in the morning, a hot spring after."
+    ],
+    [
+     "A day trip to Mount Rokko's snow park, then Arima Onsen.",
+     "A day trip to Mount Rokko's snow park, then Arima Onsen."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Snow + Arima Onsen",
+    "small": "winter-only day trip"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_dotonbori_eve.mp4"
+    ],
+    [
+     "v_stall.mp4"
+    ],
+    [
+     "v_takoyaki.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: a guided food night.",
+     "Two: a guided food night."
+    ],
+    [
+     "Twelve dishes and two drinks, in a small group.",
+     "12 dishes and 2 drinks, in a small group."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Guided food night",
+    "small": "12 dishes + 2 drinks"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_mochi.mp4"
+    ],
+    [
+     "p3_u4810c75d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: pound your own mochi.",
+     "Three: pound your own mochi."
+    ],
+    [
+     "It's a Japanese year-end tradition, and it takes about an hour.",
+     "It's a Japanese year-end tradition, and it takes about an hour."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Pound your own mochi",
+    "small": "year-end tradition, ~1 hr"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "p3_ue1b06872_v1.jpg"
+    ],
+    [
+     "v_shinsekai.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "And four: a sumo show in Shinsekai.",
+     "And four: a sumo show in Shinsekai."
+    ],
+    [
+     "Former sumo wrestlers fight up close, and you can step into the ring.",
+     "Former sumo wrestlers fight up close, and you can step into the ring."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "4",
+    "title": "Sumo show, Shinsekai",
+    "small": "former wrestlers, up close"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_dotonbori_boat.mp4"
+    ],
+    [
+     "p3_uedd8eb6e.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you prices and how to book.",
+     "Comment DM and we'll send you prices and how to book."
+    ],
+    [
+     "Follow us. Winter Osaka is better with a plan.",
+     "Follow us. Winter Osaka is better with a plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "In Osaka this winter? 4 unique things to book, and why they're worth it.\nOsaka this winter\n\n1️⃣ Snow in the morning, a hot spring after\n❄️♨️ A day trip to Mt Rokko's snow park, then Arima Onsen, one of Japan's oldest hot-spring towns.\n\n2️⃣ A guided food night\n🍢 12 dishes and 2 drinks, in a small group.\n\n3️⃣ Pound your own mochi\n🍡 A Japanese year-end tradition, about an hour.\n\n4️⃣ A sumo show in Shinsekai\n🤼 Former sumo wrestlers fight up close, and you can step into the ring. (Osaka's official tournament is only in March.)\n\n💬 Comment DM and we'll send you prices and how to book.\n➕ Follow us. Winter Osaka is better with a plan.\n\n📷 Pet (CC BY-SA 3.0), Wpcpey (CC BY-SA 4.0), 663highland (CC BY 2.5), Mr.ちゅらさん (CC BY 4.0), JoshBerglund19 (CC BY 2.0), Chris 73 (CC BY-SA 3.0), via Wikimedia Commons. 🎥 Video clips: Pexels.\n\n#Osaka #OsakaTravel #ArimaOnsen #Sumo #JapanWinter #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "speed": 1.1,
+ "sharp_fit": true
+}

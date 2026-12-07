@@ -503,3 +503,12 @@ EVERY SEO RUN:
 - Guide pages: one 760px reading column, breadcrumb (Home / City / Category) above the hero, byline ends with "How we check".
 - Trust layer: /how-we-check (sources, check dates, honest AI-use note, photos, money, corrections), footer links How we check · How we make money · About · Privacy · Photo credits. Never invent authors/reviews. Author name/photo only after Ling agrees.
 - GA4 (G-G13XXKV55G): affiliate_click {partner, block, link_text} and next_step_click {block, link_text}; content_group = city from the kicker. Custom dimensions "Affiliate partner" (partner) and "Click block" (block) created 6 Dec. Main KPI = affiliate clicks per session, by channel; secondary = views per session (target 1.8–2.2).
+
+### REELS v2 (Ling, 7 Dec 2026 08:06–08:21) — overrides older pace/photo rules above where they differ
+- PLAIN WORDS in hook lines and card titles. Say exactly what it is: "4 foods" / "4 places to eat", not "4 meals at any hour"; "Kyoto Station: use the right exit", not "the wrong exit costs you". No idioms, no clever phrasing a non-native reader has to decode.
+- FASTER: spec "speed": 1.1 and "pace": {"scene_gap": 0.3, "sentence_gap": 0.08}. (Replaces the 26 Nov B RHYTHM pauses.)
+- MOVEMENT FIRST: the hook should be real video where a fitting licensed clip exists (Pexels video, or CC/public-domain video on Wikimedia Commons with credit). Mix video and photos; finding video for every scene is not required. Never crop or reuse videos from other creators, TV, YouTube or Instagram.
+- SHARP PHOTOS: never blow up a small photo. Fetch Commons photos at 1920 px (mk.py now does), and reelkit shows any still that would need > 1.45x enlargement in full width over a blurred copy ("sharp_fit": true). Prefer photos ≥ 1600 px tall.
+- SEASON FIRST: in "things to do this season" Reels, open with the most seasonal, most exciting item (snow in winter); a nice-to-have like a sumo show goes last.
+- One card at a time ("stack": false) so cards don't cover half the picture.
+- Before a Reel goes into reels-queue.json, run `python3 brain/evals/reels/grader.py <slug>` (after adding a case folder) and fix every ✗.

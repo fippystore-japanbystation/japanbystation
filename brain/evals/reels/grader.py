@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Reels eval for Japan by Station (Ling, 7 Dec 2026). Pass/fail questions, run on a reel spec (+ its rendered mp4).
+Usage: python3 brain/evals/reels/grader.py [slug ...]   (no slug = every case in brain/evals/reels/cases/)
+Each question is PASS/FAIL; a reel passes only if every automatic question passes. Questions marked (judge) are
+answered by the agent looking at the contact sheet, and recorded in the case's verdict.json."""
+import json, os, re, sys, subprocess, glob
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+REEL = os.path.join(ROOT, "reel")
+# words that made Ling say "I don't understand it" (7 Dec): use plain, concrete words in hook lines and card titles
+UNCLEAR = [r"\bmeals?\b", r"costs? you", r"\btimed[- ]out\b", r"\bat any hour\b", r"\bkbyg\b", r"\bpro tip\b"]
+ENGLISH = {"park","station","exit","tour","show","snow","food","night","day","trip","market","lights","tower","pass","ticket",
+           "hotel","area","universal","studios","express","winter","bay","canal","zoo","pond","valley","lake","hot","spring",
+           "the","and","sumo_show"}
+def frames_sharpness(mp4, n=8):
+    import cv2
+    cap = cv2.VideoCapture(mp4); tot = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0); vals = []
+    for i in range(n):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(tot * (i + 0.5) / n)); ok, f = cap.read()
+        if not ok: continue
+        g = cv2.cvtColor(f, cv2.COLOR_BGR2GRAY)[300:1500, :]     # the photo area, without the top card and subtitles
+        vals.append(cv2.Laplacian(g, cv2.CV_64F).var())
+    return sorted(vals)
+def grade(slug):
+    sp = os.path.join(REEL, "specs", slug + ".json"); s = json.load(open(sp)); R = []
+    def q(name, ok, why=""): R.append((name, bool(ok), why))
+    S = s["scenes"]; hook = [x for x in S if x["id"] == "hook"][0]
+    titles = list(s["hook"]["lines"]) + [x.get("card", {}).get("title", "") for x in S]
+    bad = [t for t in titles for p in UNCLEAR if re.search(p, t, re.I)]
+    q("Q1 hook + card titles use plain, clear words", not bad, ", ".join(bad))
+    sp_ = s.get("speed", 1.05); gap = (s.get("pace") or {}).get("scene_gap", 0.5)
+    q("Q2 fast enough (voice speed >= 1.08, scene gap <= 0.35 s)", sp_ >= 1.08 and gap <= 0.35, f"speed {sp_}, gap {gap}")
+    # Q3 sharpness, measured on the sources: a still that must be enlarged more than 1.45x to fill 9:16 looks blurry,
+    # unless the reel was rendered with the sharp "fit" layout (reelkit SHARPNESS, 7 Dec; spec "sharp_fit": true).
+    from PIL import Image
+    cd = os.path.join(REEL, s.get("clipdir", "air/")); blurry = []
+    for x in S:
+        for c in (x.get("clips") or [x.get("clip")]):
+            f = c[0]
+            if f.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) and os.path.exists(cd + f):
+                w, h = Image.open(cd + f).size; up = max(1080 / w, 1920 / h)
+                if up > 1.45: blurry.append(f"{f} x{up:.1f}")
+    q("Q3 sharp pictures (no still enlarged > 1.45x)", s.get("sharp_fit") or not blurry, ", ".join(blurry[:4]) + (" …" if len(blurry) > 4 else ""))
+    mp4 = os.path.join(REEL, s.get("outdir", "out/"), slug + ".mp4")
+    q("Q3b rendered video exists", os.path.exists(mp4), "")
+    hc = [c[0] for c in (hook.get("clips") or [hook.get("clip")])]
+    q("Q4 the hook moves (real video in the first scene)", any(c.lower().endswith(".mp4") for c in hc), ", ".join(hc))
+    pron = [w for w in s.get("pronounce", []) if w.lower() in ENGLISH]
+    spoken = " ".join(c[0] for x in S for c in x["clauses"])
+    q("Q5 only Japanese words in the pronounce list", not pron, ", ".join(pron))
+    q("Q6 never says 'USJ' out loud", not re.search(r"\bUSJ\b", spoken), "")
+    cta = [x for x in S if x["id"] == "cta"]
+    q("Q7 ends with Comment DM (voice and caption)", cta and "comment d m" in " ".join(c[0] for c in cta[0]["clauses"]).lower() and "Comment DM" in s.get("caption", ""), "")
+    cap = s.get("caption", "")
+    q("Q8 no links or affiliate words in the caption", not re.search(r"https?://|klook\.com|booking\.com|affiliate|commission|link in bio", cap, re.I), "")
+    usesphotos = any(c[0].lower().endswith((".jpg", ".png", ".jpeg")) for x in S for c in (x.get("clips") or [x.get("clip")]))
+    q("Q9 photo credits in the caption when photos are used", (not usesphotos) or ("📷" in cap or "Photo" in cap), "")
+    v = os.path.join(HERE, "cases", slug, "verdict.json")
+    if os.path.exists(v):
+        J = json.load(open(v))
+        for k, val in J.get("judge", {}).items(): q(k + " (judge)", val.get("pass"), val.get("why", ""))
+    return R
+if __name__ == "__main__":
+    slugs = sys.argv[1:] or sorted(os.path.basename(p) for p in glob.glob(os.path.join(HERE, "cases", "*")) if os.path.isdir(p))
+    passed = 0; rows = []
+    for sl in slugs:
+        R = grade(sl); ok = all(r[1] for r in R); passed += ok
+        rows.append(f"{'PASS' if ok else 'FAIL'}  {sl}")
+        for name, good, why in R:
+            if not good: rows.append(f"      ✗ {name}  {why}")
+    print("\n".join(rows)); print(f"\nPass rate: {passed}/{len(slugs)} = {round(100*passed/max(1,len(slugs)))}%")

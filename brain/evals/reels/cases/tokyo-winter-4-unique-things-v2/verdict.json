@@ -1,0 +1,12 @@
+{
+ "slug": "tokyo-winter-4-unique-things-v2",
+ "spec": "reel/specs/tokyo-winter-4-unique-things-v2.json",
+ "video": "reel/out/tokyo-winter-4-unique-things-v2.mp4",
+ "why_in_set": "remake",
+ "judge": {
+  "J1 the most seasonal / exciting thing comes first": {
+   "pass": true,
+   "why": "snow first"
+  }
+ }
+}

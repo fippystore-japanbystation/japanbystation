@@ -1,0 +1,12 @@
+{
+ "slug": "tokyo-winter-4-unique-things",
+ "spec": "reel/specs/tokyo-winter-4-unique-things.json",
+ "video": "reel/out/tokyo-winter-4-unique-things.mp4",
+ "why_in_set": "same notes as Osaka",
+ "judge": {
+  "J1 the most seasonal / exciting thing comes first": {
+   "pass": false,
+   "why": "sumo first"
+  }
+ }
+}
