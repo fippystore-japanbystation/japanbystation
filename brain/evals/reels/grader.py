@@ -54,6 +54,18 @@ def grade(slug):
     q("Q8 no links or affiliate words in the caption", not re.search(r"https?://|klook\.com|booking\.com|affiliate|commission|link in bio", cap, re.I), "")
     usesphotos = any(c[0].lower().endswith((".jpg", ".png", ".jpeg")) for x in S for c in (x.get("clips") or [x.get("clip")]))
     q("Q9 photo credits in the caption when photos are used", (not usesphotos) or ("📷" in cap or "Photo" in cap), "")
+    # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
+    # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
+    wps = 2.6 * sp_
+    def secs(x): return len(" ".join(c[0] for c in x["clauses"]).split()) / wps + gap
+    pts = [x for x in S if re.fullmatch(r"k\d+", x["id"])]
+    th = secs(hook); tc = sum(secs(x) for x in pts); te = sum(secs(x) for x in cta)
+    q("Q10 opening is short (about 3–4 s, max 4.5 s)", th <= 4.5, f"opening ~{th:.1f}s")
+    q("Q11 content is 20 s or more and longer than opening + ending", tc >= 20 and tc > th + te, f"content ~{tc:.1f}s vs opening+ending ~{th+te:.1f}s")
+    thin = [x["id"] for x in pts if len(x["clauses"]) < 3]
+    q("Q12 every point is explained (point + 2–3 sentences: why it matters / what to do)", not thin, "thin: " + ", ".join(thin))
+    q("Q13 ending is short (about 5 s, max 6 s)", te <= 6, f"ending ~{te:.1f}s")
+    q("Q14 2–3 points, so each one gets room", 2 <= len(pts) <= 3, f"{len(pts)} points")
     v = os.path.join(HERE, "cases", slug, "verdict.json")
     if os.path.exists(v):
         J = json.load(open(v))

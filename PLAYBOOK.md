@@ -519,3 +519,6 @@ EVERY SEO RUN:
 - Plain words on screen: no Japanese terms the viewer doesn't know ("yatai" -> "food stalls").
 - Visuals must show what the voice says (talking about food stalls = show food stalls). Generic city streets are not OK.
 - Grader must check these before anything goes into the queue; old-style items still in the queue get re-checked.
+- Ling 7 Dec 10:54: each point = the point + up to 3 sentences explaining it. Example: not just "bring cash." but "Bring cash. Most stalls don't take cards, and an 8-seat stall can't wait while you look for an ATM. Carry ¥1,000 notes, not a ¥10,000." 2–3 points with real content, then a short ending with "Comment DM ...".
+- Website rule: the guide page the Reel points to must give MORE than the Reel — at least 2 extra points/tips beyond what the Reel says (that's the reason to DM / click).
+- Grader Q10–Q14 check this (opening ≤4.5 s, content ≥20 s and > opening+ending, every point ≥3 lines, ending ≤6 s, 2–3 points).
