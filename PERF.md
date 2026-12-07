@@ -425,3 +425,9 @@ Next experiments
 Pages (Klook via Travelpayouts, links auto-tracked by emrldtp): osaka-winter-unique-things-to-book (OSAKAWINTER/SUMO), tokyo-winter-unique-things-to-book (TOKYOWINTER/TOKYOSUMO), sapporo-winter-day-trips-to-book (SAPPOROWINTER/HOKKAIDOWINTER).
 Reels: osaka-winter-4-unique-things, tokyo-winter-4-unique-things, sapporo-winter-3-day-trips (all Comment DM -> page).
 Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per activity. Rule (Ling): clicks + conversions -> keep rotating Japan activities by season; then Italy.
+
+## Reels data, 7 Dec 12:55 (97 Reels, 22 Nov – 6 Dec, IG insights)
+- Median 343 views (first week 260 → last 7 days 554). Best: Sapporo Station 3 winter mistakes 3,733 (123 saves, 60 shares, 12.4 s avg watch); Otaru 5 things to know 3,137; Sapporo in December 4 things 3,033; Namba 5 things 2,383 (113 saves).
+- By format: "mistakes / rules / things to know" 19× median 1,445 · food lists 15× median 1,155 · Hokkaido 12× median 554 · Christmas/lights 16× median 340 · "things to book" 3× median 266.
+- By hour (MYT, confounded with content): 12:00 med 1,835 · 10:00 1,413 · 04:00 1,207 · 23:00 1,155 · 18:00 209 · 01:00 255. → new-style slots moved to 04:20/10:40/12:25/23:20.
+- Top Reels: 12–16 s average watch, 100+ saves, 50+ shares, 18–24 comments. Saves + shares + watch time = what to optimise.

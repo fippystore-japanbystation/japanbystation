@@ -548,3 +548,10 @@ EVERY SEO RUN:
 - Purpose = STRONG ENGAGEMENT (followers, comments, DMs). Booking/"things to book" Reels get weak engagement: never back to back; mix them between engagement series.
 - Engagement series to lean on: Japan travel mistakes, local food rules, first-hand "things I wish I knew" (like Otaru v3 / Sapporo v3).
 - No more "fun news" Reels (KFC deleted by Ling 7 Dec: off-niche, doesn't help trip planning).
+
+## ROAD TO 10K VIEWS — 7 Dec 12:55 (from PERF.md data)
+- Back to 10/day (Ling 12:51, peak season). New-style slots: 04:20 / 10:40 / 12:25 / 23:20.
+- Default format for new Reels: "<City/Station>: 3 mistakes / 3 things to know" (median 4× the rest). Hokkaido winter first in peak season.
+- Remake proven topics in v3 (new angle, never a repost): Sapporo Station, Otaru, Sapporo in December, Namba, Osaka Station.
+- Optimise saves (exact times/prices/where to stand), shares (caption line "Send this to whoever you're going with"), watch time (moving first second, plain number hook, no slow intro).
+- Avoid: Christmas-lights lists, scenic-only, "things to book" lists, news.
