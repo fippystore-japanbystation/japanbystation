@@ -530,3 +530,8 @@ EVERY SEO RUN:
 - No point ends after 1–2 sentences. If there's nothing more useful to say about a point, cut the point.
 - The page must give more than the Reel: at least 2 extra points beyond the Reel's.
 - Website eval (to build): per guide, count points with < 3 sentences of explanation = fail; Reel-to-page extra points >= 2.
+
+## REFERENCE REEL — Ling 7 Dec 11:10: "这一类型的…以后我要看到这种"
+- reel/specs/otaru-winter-3-tips.json is THE template: hook ~3 s (real video + one plain line), 3 points × (point + 3 sentences), ~35 s content, cards with plain titles + one small fact, real photos/video that match each sentence, ending ~4 s "Comment DM for our full … guide" + follow. Speed 1.1, sharp_fit.
+- Queue: new Reels get "v3": true. Slots 04:20/10:40/18:00/23:20 take v3 first; if none ready they fall back to old (Ling 11:10). Other slots take old first. Keep making new ones continuously.
+- Ling's first-hand notes (use only what he told us): nearly slipped on icy Otaru/Hokkaido pavements; loves Ningle Terrace (Furano) at dusk and Shiroi Koibito Park; has NOT been to Noboribetsu (friends recommended).
