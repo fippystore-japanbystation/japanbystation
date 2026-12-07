@@ -512,3 +512,10 @@ EVERY SEO RUN:
 - SEASON FIRST: in "things to do this season" Reels, open with the most seasonal, most exciting item (snow in winter); a nice-to-have like a sumo show goes last.
 - One card at a time ("stack": false) so cards don't cover half the picture.
 - Before a Reel goes into reels-queue.json, run `python3 brain/evals/reels/grader.py <slug>` (after adding a case folder) and fix every ✗.
+
+## REELS v3 — Ling 7 Dec 10:46 (after the Fukuoka yatai Reel)
+- Time split: opening 3–4 s, content 20 s or more, ending about 5 s. Content must be longer than opening + ending together.
+- Every point gets explained: what it is, why it matters, what to do (2–3 short sentences), not one line.
+- Plain words on screen: no Japanese terms the viewer doesn't know ("yatai" -> "food stalls").
+- Visuals must show what the voice says (talking about food stalls = show food stalls). Generic city streets are not OK.
+- Grader must check these before anything goes into the queue; old-style items still in the queue get re-checked.

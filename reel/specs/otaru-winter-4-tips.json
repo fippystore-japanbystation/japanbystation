@@ -1,0 +1,196 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "otaru-winter-4-tips",
+ "keyword": "OTARU",
+ "guide": "otaru-from-sapporo-half-day-or-overnight",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "afternoon",
+  "right",
+  "Sankaku Market",
+  "Snow Light Path"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo",
+  "Sankaku"
+ ],
+ "promise": "Otaru in winter, four tips: go in the afternoon (it's dark by about 4 pm and 63 gas lamps light the canal); take the train from Sapporo (about 41 minutes, ¥800) and sit on the right for the sea; eat at Sankaku Market, a minute from the station (6:00–17:00); and in February, the Snow Light Path fills the canal with candles (6–13 Feb 2027).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Otaru in winter:",
+   "4 tips",
+   "before you go"
+  ]
+ },
+ "cover": {
+  "title": "Otaru in winter:|4 tips|before you go",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ot_31415727.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150391.mp4"
+    ],
+    [
+     "ot_31415727_h.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Otaru this winter? Four tips before you go.",
+     "Going to Otaru this winter? 4 tips before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ot_35505746.jpg"
+    ],
+    [
+     "ot_35505746_v.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go in the afternoon.",
+     "One: go in the afternoon."
+    ],
+    [
+     "It's dark by about four, and sixty-three gas lamps light up the canal.",
+     "It's dark by about 4 pm, and 63 gas lamps light up the canal."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Go after lunch",
+    "small": "canal lamps from dusk"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ot_31415386.jpg"
+    ],
+    [
+     "ot_39083416.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the train, and sit on the right.",
+     "Two: take the train, and sit on the right."
+    ],
+    [
+     "About forty-one minutes from Sapporo, eight hundred yen, and the line runs right along the sea.",
+     "About 41 minutes from Sapporo, ¥800, and the line runs right along the sea."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Train: sit on the right",
+    "small": "sea view, ¥800"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ot_35559968.jpg"
+    ],
+    [
+     "ot_35559968_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: lunch at Sankaku Market.",
+     "Three: lunch at Sankaku Market."
+    ],
+    [
+     "It's a minute from the station, with fresh seafood bowls, but it closes at five.",
+     "It's a minute from the station, with fresh seafood bowls, but it closes at 5 pm."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Seafood at Sankaku Market",
+    "small": "1 min from JR Otaru"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ot_31415727.jpg"
+    ],
+    [
+     "ot_31415727_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: in February, the Snow Light Path.",
+     "Four: in February, the Snow Light Path."
+    ],
+    [
+     "From the sixth to the thirteenth, the canal fills with candles in the snow.",
+     "From 6 to 13 February, the canal fills with candles in the snow."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "4",
+    "title": "Snow Light Path",
+    "small": "6–13 Feb 2027"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "v_spk_31150436.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our Otaru guide.",
+     "Comment DM and we'll send you our Otaru guide."
+    ],
+    [
+     "Follow us for more Hokkaido tips.",
+     "Follow us for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru in winter: 4 tips before you go ❄️🏮\nHokkaido this winter\n\n1️⃣ Go in the afternoon\nIt's dark by about 4 pm in December, and 63 gas lamps light up the canal.\n\n2️⃣ Take the train, sit on the right\nAbout 41 min from Sapporo, ¥800. After Zenibako the line runs right along the sea.\n\n3️⃣ Lunch at Sankaku Market\n1 min from JR Otaru, fresh seafood bowls. Open 6:00–17:00, so don't leave it too late.\n\n4️⃣ February: the Snow Light Path\n6–13 Feb 2027, the canal and old railway fill with candles in the snow.\n\n💬 Comment DM and we'll send you our Otaru guide.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels.\n\n#Otaru #Hokkaido #Sapporo #OtaruCanal #JapanWinter #Japan #JapanTravel #JapanTravelTips #VisitJapan",
+ "speed": 1.1,
+ "sharp_fit": true
+}

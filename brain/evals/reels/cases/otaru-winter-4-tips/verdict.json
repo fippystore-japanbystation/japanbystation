@@ -1,0 +1,12 @@
+{
+ "slug": "otaru-winter-4-tips",
+ "spec": "reel/specs/otaru-winter-4-tips.json",
+ "video": "reel/out/otaru-winter-4-tips.mp4",
+ "why_in_set": "first Hokkaido Reel made under REELS v2 rules",
+ "judge": {
+  "J1 the most seasonal / exciting thing comes first": {
+   "pass": true,
+   "why": "snowy canal lights + candles hook"
+  }
+ }
+}

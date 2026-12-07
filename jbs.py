@@ -116,7 +116,7 @@ def add_reel(slugs):
                 q["items"].append({"slug": s, "keyword": sp.get("keyword") or "",
                                    "video_url": f"https://media.japanbystation-web.pages.dev/{s}.mp4",
                                    "cover_url": f"https://japanbystation.com/covers/{s}.jpg", "caption": sp["caption"]})
-    keep = [i["slug"] for i in q["items"][-45:]]
+    keep = [i["slug"] for i in q["items"]]   # 7 Dec: keep EVERY queued item (items moved to the front were being dropped)
     # media branch: rebuilt as a single orphan commit holding only recent videos (no git bloat)
     pull(MEDIA, "media")
     for s, ig in igs.items(): shutil.copy(ig, os.path.join(MEDIA, s + ".mp4"))
