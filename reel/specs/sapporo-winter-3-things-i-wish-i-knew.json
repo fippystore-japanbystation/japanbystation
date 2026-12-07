@@ -1,0 +1,213 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-winter-3-things-i-wish-i-knew",
+ "keyword": "SAPPOROTIPS",
+ "guide": "sapporo-winter-things-i-wish-i-knew",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "ice",
+  "four",
+  "Odori Park",
+  "penguins",
+  "Asahiyama"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hokkaido",
+  "Odori",
+  "Asahiyama"
+ ],
+ "promise": "Sapporo this winter, three things: the ice you can't see on clear pavements (clip-on grips about ¥1,000 at convenience stores/drugstores; Ling nearly fell); it's dark by about 4 pm in December, so do day trips early and spend evenings at the Odori Park lights (to 25 Dec) or the Snow Festival (4–11 Feb 2027); Asahiyama Zoo's penguin walk once there's snow (usually mid–late Dec, 11:00 and 14:30).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo this winter:",
+   "3 things",
+   "I wish I knew"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo this winter:|3 things|I wish I knew",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_spk_31150442.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150441.mp4"
+    ],
+    [
+     "v_spk_31150442.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Sapporo this winter? Three things I wish I knew.",
+     "Going to Sapporo this winter? 3 things I wish I knew."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_walk_20794791.mp4"
+    ],
+    [
+     "v_spk_31150385.mp4"
+    ],
+    [
+     "v_walk_41288794.mp4"
+    ],
+    [
+     "v_walk_10362627.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the ice you can't see.",
+     "One: the ice you can't see."
+    ],
+    [
+     "Snow is easy to walk on, but pavements that look clear often have a thin layer of ice.",
+     "Snow is easy to walk on, but pavements that look clear often have a thin layer of ice."
+    ],
+    [
+     "I almost fell myself.",
+     "I almost fell myself."
+    ],
+    [
+     "No need for new shoes: clip-on grips cost about a thousand yen at convenience stores and drugstores.",
+     "No need for new shoes: clip-on grips cost about ¥1,000 at convenience stores and drugstores."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The ice you can't see",
+    "small": "clip-on grips, about ¥1,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_spk_31150437.mp4"
+    ],
+    [
+     "v_spk_31150436.mp4"
+    ],
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "v_walk_31148478.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: it's dark by four.",
+     "Two: it's dark by four."
+    ],
+    [
+     "In December the sun sets around four in the afternoon, so start day trips early.",
+     "In December the sun sets around 4 pm, so start day trips early."
+    ],
+    [
+     "Then spend the evening at the lights in Odori Park, on until the twenty-fifth.",
+     "Then spend the evening at the lights in Odori Park, on until 25 December."
+    ],
+    [
+     "Coming in February? The Snow Festival runs from the fourth to the eleventh.",
+     "Coming in February? The Snow Festival runs 4–11 Feb."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Dark by 4 pm",
+    "small": "Odori Park lights until 25 Dec"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_peng_38709048.mp4"
+    ],
+    [
+     "v_peng_38709050.mp4"
+    ],
+    [
+     "v_peng_38709048b.mp4"
+    ],
+    [
+     "v_peng_38709050b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the penguin walk at Asahiyama Zoo.",
+     "Three: the penguin walk at Asahiyama Zoo."
+    ],
+    [
+     "Once there's enough snow, usually mid to late December, king penguins walk right past you.",
+     "Once there's enough snow, usually mid to late December, king penguins walk right past you."
+    ],
+    [
+     "It runs at eleven and two-thirty.",
+     "It runs at 11:00 and 14:30."
+    ],
+    [
+     "It was our favourite day in Hokkaido.",
+     "It was our favourite day in Hokkaido."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Penguins in the snow",
+    "small": "Asahiyama Zoo, 11:00 and 14:30"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150391.mp4"
+    ],
+    [
+     "v_walk_41288794b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo winter guide.",
+     "Comment DM for our full Sapporo winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo this winter: 3 things I wish I knew ❄️🐧\nHokkaido this winter\n\n1️⃣ The ice you can't see\nSnow is easy to walk on. It's the clear-looking pavements and stone paths with a thin layer of ice that get you (I almost fell myself). No need for new shoes: clip-on grips are about ¥1,000 at convenience stores and drugstores.\n\n2️⃣ It's dark by 4 pm\nIn December the sun sets around 4 pm, so start day trips early. Evenings: the lights in Odori Park, on until 25 Dec. In February, the Snow Festival runs 4–11 Feb 2027.\n\n3️⃣ Penguins in the snow\nAsahiyama Zoo's penguin walk starts once there's enough snow, usually mid–late December, at 11:00 and 14:30. Our favourite day in Hokkaido.\n\n💬 Comment DM and we'll send you our full Sapporo winter guide (5 more tips, incl. eating out as a group and the airport train).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels.\n\n#Sapporo #Hokkaido #SapporoWinter #JapanWinter #HokkaidoTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}
