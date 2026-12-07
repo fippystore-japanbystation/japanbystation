@@ -706,8 +706,8 @@ for _s,_g in GMETA.items(): P["g_"+_s]=_g["hero"]; OGIMG[_s]="g_"+_s
 for _fn in list(pages):  # SEO 25 Nov: hubs get their own hero as og:image; about/guides the home photo
     if _fn in OGIMG: continue
     _mm=re.search(r'<img\b[^>]*?(?:pexels:|photos/)(\d+)',pages[_fn][2])
-    if _mm and _fn not in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html"): P["p_"+_fn]=int(_mm.group(1)); OGIMG[_fn]="p_"+_fn
-    elif _fn in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html"): OGIMG[_fn]="glico"
+    if _mm and _fn not in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html"): P["p_"+_fn]=int(_mm.group(1)); OGIMG[_fn]="p_"+_fn
+    elif _fn in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html"): OGIMG[_fn]="glico"
 GUIDES={"osaka-where-to-stay.html","namba.html","kansai-airport-to-osaka.html"}|set(GMETA)
 _MON={m:i+1 for i,m in enumerate(["January","February","March","April","May","June","July","August","September","October","November","December"])}
 def _mod(fn):
