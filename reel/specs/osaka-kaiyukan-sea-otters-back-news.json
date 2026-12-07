@@ -1,0 +1,257 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-kaiyukan-sea-otters-back-news",
+ "format": "news",
+ "noguide": true,
+ "keyword": "",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.8
+ },
+ "stack": true,
+ "readable_v": 1,
+ "emph": [
+  "sea otters",
+  "9 years",
+  "4 pups",
+  "Kaiyukan",
+  "122",
+  "Osaka"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Kaiyukan",
+  "Toba"
+ ],
+ "sources": [
+  "https://mainichi.jp/english/articles/20261207/p2g/00m/0na/012000c (Kyodo via The Mainichi, 7 Dec 2026, read 8 Dec 2026: four pups on display at Osaka Aquarium Kaiyukan from Monday 7 Dec, first sea otters there in nine years; orphaned, rescued on Alaska's coast May-Oct 2025, from the Alaska SeaLife Center; two males Nipi and Imaq, two females Un'a and Cali, names from Alaska Indigenous languages; before them Japan's only sea otters were at Toba Aquarium; 122 sea otters in Japanese aquariums at the 1994 peak; Kaiyukan's last otter Pata 2017)",
+  "https://news.web.nhk/newsweb/na/nd-20261125de81415 (NHK, 25 Nov 2026, headline read 8 Dec 2026: 大阪の水族館 来月７日から４頭のラッコを公開へ)"
+ ],
+ "promise": "Osaka Aquarium Kaiyukan has sea otters again for the first time in nine years (Kyodo/Mainichi): four pups rescued as orphans on Alaska's coast, from the Alaska SeaLife Center (Kyodo); two boys and two girls with names from Alaska Indigenous languages (Kyodo); before them only Toba Aquarium in Japan had sea otters, versus 122 at the 1994 peak (Kyodo); on show since 7 December (Kyodo, NHK).",
+ "hook_candidates": [
+  {
+   "hook": "Osaka's aquarium has sea otters again, after 9 years",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 5
+  },
+  {
+   "hook": "Japan almost ran out of sea otters. Osaka just got 4",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 1,
+    "saveable_body": 0
+   },
+   "score": 4
+  },
+  {
+   "hook": "4 baby sea otters just moved to Osaka",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 1,
+    "specific": 1,
+    "tension": 0,
+    "saveable_body": 1
+   },
+   "score": 4
+  },
+  {
+   "hook": "Only in Japan: sea otters flown in from Alaska",
+   "checks": {
+    "related": 1,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 3
+  },
+  {
+   "hook": "Japan's cutest new arrivals",
+   "checks": {
+    "related": 0,
+    "payoff_2s": 0,
+    "specific": 0,
+    "tension": 1,
+    "saveable_body": 1
+   },
+   "score": 2
+  }
+ ],
+ "hook_type": "NEWS / SURPRISING FACT (Osaka's aquarium has sea otters again, after 9 years)",
+ "opening_type": "a surprising fact",
+ "hook": {
+  "tag": "JAPAN, THIS WEEK",
+  "lines": [
+   "Osaka's aquarium",
+   "has sea otters again",
+   "after 9 years"
+  ]
+ },
+ "cover": {
+  "title": "Osaka's aquarium|has sea otters again|after 9 years",
+  "category": "JAPAN NEWS",
+  "color": "coral",
+  "clip": "ko_02.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ko_02.jpg"
+    ],
+    [
+     "ko_09.jpg"
+    ],
+    [
+     "ko_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "The Osaka aquarium Kaiyukan has sea otters again, for the first time in nine years.",
+     "The Osaka aquarium Kaiyukan has sea otters again, for the first time in nine years."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ko_01.jpg"
+    ],
+    [
+     "ko_05.jpg"
+    ],
+    [
+     "ko_01b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: four rescued pups.",
+     "One: four rescued pups."
+    ],
+    [
+     "They were found as orphans on the coast of Alaska, and came from a rescue center there.",
+     "They were found as orphans on the coast of Alaska, and came from a rescue center there."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "4 pups",
+    "small": "rescued as orphans in Alaska"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ko_04.jpg"
+    ],
+    [
+     "ko_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: two boys and two girls.",
+     "Two: two boys and two girls."
+    ],
+    [
+     "Their names come from Alaska Native languages.",
+     "Their names come from Alaska Native languages."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Nipi, Imaq, Un'a, Cali",
+    "small": "2 boys, 2 girls"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ko_02b.jpg"
+    ],
+    [
+     "ko_04b.jpg"
+    ],
+    [
+     "ko_05b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: before them, only Toba Aquarium in Japan had sea otters.",
+     "Three: before them, only Toba Aquarium in Japan had sea otters."
+    ],
+    [
+     "In 1994, Japan had one hundred and twenty-two.",
+     "In 1994, Japan had 122."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "From 122 to almost none",
+    "small": "sea otters in Japan, 1994 vs now"
+   }
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ko_13.jpg"
+    ],
+    [
+     "ko_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four: they're on show now, since the seventh of December.",
+     "Four: they're on show now, since 7 December."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "4",
+    "title": "On show now",
+    "small": "Kaiyukan, Osaka"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ko_08.jpg"
+    ],
+    [
+     "ko_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Would you visit Kaiyukan to meet them? Tell us in the comments.",
+     "Would you visit Kaiyukan to meet them? Tell us in the comments."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka's aquarium has sea otters again, after 9 years 🦦🌊\nOsaka Aquarium Kaiyukan put 4 pups on show on 7 December.\n\n1️⃣ Rescued\n🦦 Found as orphans on Alaska's coast, cared for at the Alaska SeaLife Center.\n\n2️⃣ Names\n💙 Nipi and Imaq (boys), Un'a and Cali (girls), from Alaska Native languages.\n\n3️⃣ Rare\n📉 Japan had 122 sea otters in 1994. Before these pups, only Toba Aquarium still had any.\n\n4️⃣ Where\n📍 Osaka Aquarium Kaiyukan, their first sea otters since 2017.\n\nWould you visit Kaiyukan to meet them? 👇\n\nFollow @japanbystation for more Japan every day 🇯🇵\n\n📷 Wikimedia Commons: KQuhen (sea otters at Toba Aquarium, 2010), Sakai Yayoi, そらみみ, Dick Thomas Johnson, At by At, TenSafeFrogs, 663highland (CC0 / BY / BY-SA)\nSource: Kyodo via The Mainichi, NHK\n\n#Japan #JapanNews #Osaka #Kaiyukan #SeaOtter #Otters #Aquarium #OsakaTravel #JapanTravel #CuteAnimals #Kansai"
+}

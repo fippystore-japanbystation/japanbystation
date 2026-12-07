@@ -91,3 +91,5 @@ shin-osaka-to-kyoto-580-or-1450: cv_sk_08 N700 Shinkansen leaving Shin-Osaka, Ja
 shinjuku-tokyo-4-meals-any-hour: cv_sj_o03 diners at an Omoide Yokocho counter at night, Shinjuku (Wikimedia, Dick Thomas Johnson, CC BY 2.0)
 osaka-umeda-4-meals-under-1000: cv_um_20 Shin-Umeda Shokudogai gate with diners walking in, Umeda (Wikimedia, Mr.ちゅらさん, CC BY-SA 3.0)
 japan-word-of-2026-ai-news (NEWS): cv_wd_01 Pepper robot in a PALO store, Kyobashi, Osaka (Wikimedia, Tokumeigakarinoaoshima, CC BY-SA 4.0)
+
+- 8 Dec · osaka-kaiyukan-sea-otters-back-news · "Osaka's aquarium | has sea otters again | after 9 years" · JAPAN NEWS · coral · ko_02 (Toba Aquarium sea otters, KQuhen CC BY-SA 4.0)
