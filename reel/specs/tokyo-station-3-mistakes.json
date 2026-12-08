@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-station-3-mistakes",
+ "keyword": "YAESU",
+ "guide": "tokyo-station-which-exit",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "wrong side",
+  "fifteen",
+  "twenty"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Marunouchi",
+  "Yaesu",
+  "Keiyo",
+  "Maihama",
+  "Narita"
+ ],
+ "promise": "Tokyo Station, three mistakes: going out the wrong side (Marunouchi = Imperial Palace and the red-brick facade; Yaesu = Shinkansen and airport/highway buses; about 10 minutes to cross inside); leaving 5 minutes for the Narita Express (platforms 3–4 on B5F, JR East allows 15 min from the Shinkansen, deep escalators); thinking the Keiyo Line to Disney is close (long underground passage, allow 20 min from the Shinkansen, Maihama about 15 min).",
+ "hook_type": "MISTAKES",
+ "opening_type": "a plain number",
+ "series": "Station mistakes",
+ "hook": {
+  "tag": "TOKYO STATION",
+  "lines": [
+   "Tokyo Station:",
+   "3 mistakes",
+   "to avoid"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo Station:|3 mistakes|to avoid",
+  "category": "TOKYO STATION",
+  "color": "coral",
+  "clip": "tk_p_31356870.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tk_v_30383468.mp4"
+    ],
+    [
+     "tk_p_31356870.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Changing trains at Tokyo Station? Avoid these three mistakes.",
+     "Changing trains at Tokyo Station? Avoid these 3 mistakes."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tk_p_19888188.jpg"
+    ],
+    [
+     "tk_c_gyoko.jpg"
+    ],
+    [
+     "tk_c_yaesu.jpg"
+    ],
+    [
+     "tk_p_37722592.jpg"
+    ],
+    [
+     "tk_v_7251544.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: going out on the wrong side.",
+     "One: going out on the wrong side."
+    ],
+    [
+     "Marunouchi is the sightseeing side, for the Imperial Palace and the red-brick station.",
+     "Marunouchi is the sightseeing side, for the Imperial Palace and the red-brick station."
+    ],
+    [
+     "Yaesu is the travel side, for the Shinkansen and the airport buses.",
+     "Yaesu is the travel side, for the Shinkansen and the airport buses."
+    ],
+    [
+     "Crossing inside takes about ten minutes, so pick your side before you tap out.",
+     "Crossing inside takes about 10 minutes, so pick your side before you tap out."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Pick the right side",
+    "small": "Marunouchi = sights, Yaesu = travel"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tk_p_37877845.jpg"
+    ],
+    [
+     "tk_c_under34.jpg"
+    ],
+    [
+     "tk_c_nex.jpg"
+    ],
+    [
+     "tk_c_yokopass.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: leaving five minutes for the Narita Express.",
+     "Two: leaving 5 minutes for the Narita Express."
+    ],
+    [
+     "It leaves from platforms three and four, five floors underground.",
+     "It leaves from platforms 3 and 4, five floors underground."
+    ],
+    [
+     "J R East says to allow fifteen minutes from the Shinkansen.",
+     "JR East says to allow 15 minutes from the Shinkansen."
+    ],
+    [
+     "The escalators down take a few minutes on their own, so add more with big bags.",
+     "The escalators down take a few minutes on their own, so add more with big bags."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Narita Express: allow 15 min",
+    "small": "platforms 3–4, five floors down"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tk_c_keiyopass.jpg"
+    ],
+    [
+     "tk_c_keiyoplat.jpg"
+    ],
+    [
+     "tk_c_keiyosign.jpg"
+    ],
+    [
+     "tk_v_39762166.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: thinking the train to Disney is close.",
+     "Three: thinking the train to Disney is close."
+    ],
+    [
+     "The Keiyo Line is at the end of a long underground walk.",
+     "The Keiyo Line is at the end of a long underground walk."
+    ],
+    [
+     "Allow twenty minutes from the Shinkansen, and more with kids or bags.",
+     "Allow 20 minutes from the Shinkansen, and more with kids or bags."
+    ],
+    [
+     "Once you're on, Maihama is only about fifteen minutes away.",
+     "Once you're on, Maihama is only about 15 minutes away."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Disney train: allow 20 min",
+    "small": "a long walk underground"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tk_p_33116145.jpg"
+    ],
+    [
+     "tk_p_35601986.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo Station guide.",
+     "Comment DM for our full Tokyo Station guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo Station: 3 mistakes to avoid 🚄\nStation mistakes\n\n1️⃣ Going out on the wrong side\nMarunouchi is the sightseeing side: the Imperial Palace and the red-brick station. Yaesu is the travel side: the Shinkansen and the airport buses. Crossing inside takes about 10 minutes, so pick your side before you tap out.\n\n2️⃣ Leaving 5 minutes for the Narita Express\nIt leaves from platforms 3 and 4, five floors underground. JR East says to allow 15 minutes from the Shinkansen, and the escalators down take a few minutes on their own. Add more with big bags.\n\n3️⃣ Thinking the train to Disney is close\nThe Keiyo Line is at the end of a long underground walk. Allow 20 minutes from the Shinkansen, more with kids or bags. Once you're on, Maihama is about 15 minutes away.\n\n💬 Comment DM and we'll send you our full Tokyo Station guide (the ¥1,500 Narita bus stop, which Shinkansen gates, and where the lockers are).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#TokyoStation #Tokyo #Shinkansen #JapanTravel #JapanTips",
+ "speed": 1.1,
+ "sharp_fit": true
+}

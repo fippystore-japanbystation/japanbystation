@@ -1,0 +1,210 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-to-hakodate-3-things",
+ "keyword": "HAKODATE",
+ "guide": "sapporo-to-hakodate-hokuto",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "online",
+  "left",
+  "one night"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hakodate",
+  "Hokuto"
+ ],
+ "promise": "Sapporo to Hakodate by train, three things: book the Hokuto seat online by the day before (all seats reserved; ¥9,770 at the station, online Tokudane from ¥6,830, limited); sit on the left for Uchiura Bay (Komagatake on the right near the end), 3h29–3h59, buy food in Sapporo; stay one night rather than a day trip (7–8 h of trains, last train back 18:43), night view from Mount Hakodate, morning market by the station next morning.",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo to Hakodate:",
+   "3 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo to Hakodate:|3 things|to know",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "hk_36053253.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hk_v_31150441.mp4"
+    ],
+    [
+     "hk_v_31150437.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo to Hakodate by train? Three things to know first.",
+     "Sapporo to Hakodate by train? 3 things to know first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hk_39083406.jpg"
+    ],
+    [
+     "hk_hokuto_in.jpg"
+    ],
+    [
+     "hk_tkmachine.jpg"
+    ],
+    [
+     "hk_phone.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book your seat online, by the day before.",
+     "One: book your seat online, by the day before."
+    ],
+    [
+     "Every seat on the Hokuto is reserved: no seat ticket, no ride.",
+     "Every seat on the Hokuto is reserved: no seat ticket, no ride."
+    ],
+    [
+     "At the station, it's nine thousand seven hundred and seventy yen.",
+     "At the station, it's ¥9,770."
+    ],
+    [
+     "Online, it's from six thousand eight hundred and thirty, but those seats are limited.",
+     "Online, it's from ¥6,830, but those seats are limited."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Book your seat online",
+    "small": "every seat reserved, from ¥6,830"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hk_hokuto_sea.jpg"
+    ],
+    [
+     "hk_hokuto_sea_c.jpg"
+    ],
+    [
+     "hk_koma.jpg"
+    ],
+    [
+     "hk_bento.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: sit on the left side.",
+     "Two: sit on the left side."
+    ],
+    [
+     "Going to Hakodate, the sea runs along the left side for long stretches.",
+     "Going to Hakodate, the sea runs along the left side for long stretches."
+    ],
+    [
+     "Near the end, a snowy volcano appears on the right.",
+     "Near the end, a snowy volcano appears on the right."
+    ],
+    [
+     "The ride takes up to four hours, so buy food in Sapporo before you board.",
+     "The ride takes up to 4 hours, so buy food in Sapporo before you board."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Sit on the left for the sea",
+    "small": "up to 4 hours from Sapporo"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hk_36053253.jpg"
+    ],
+    [
+     "hk_40016535.jpg"
+    ],
+    [
+     "hk_30157836.jpg"
+    ],
+    [
+     "hk_asaichi.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: stay one night, not a day trip.",
+     "Three: stay one night, not a day trip."
+    ],
+    [
+     "A day trip is seven to eight hours on trains, and the last one back is at six forty-three p m.",
+     "A day trip is 7–8 hours on trains, and the last one back is at 6:43 pm."
+    ],
+    [
+     "Stay, and enjoy the night view from Mount Hakodate without rushing.",
+     "Stay, and enjoy the night view from Mount Hakodate without rushing."
+    ],
+    [
+     "Next morning, eat a seafood bowl at the market by the station.",
+     "Next morning, eat a seafood bowl at the market by the station."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Stay one night",
+    "small": "night view + morning market"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hk_36053244.jpg"
+    ],
+    [
+     "hk_baykoma.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hakodate guide.",
+     "Comment DM for our full Hakodate guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo to Hakodate: 3 things to know 🚆❄️\nHokkaido this winter\n\n1️⃣ Book your seat online, by the day before\nEvery seat on the Hokuto express is reserved: no seat ticket, no ride. At the station it's ¥9,770 one way. Online it starts at ¥6,830, but those seats are limited and close the day before.\n\n2️⃣ Sit on the left\nGoing to Hakodate, the sea runs along the left side for long stretches, and a snowy volcano appears on the right near the end. The ride takes up to 4 hours, so buy food in Sapporo before you board.\n\n3️⃣ Stay one night\nA day trip means 7–8 hours on trains, and the last train back is at 6:43 pm. Stay, see the night view from Mount Hakodate without rushing, then have a seafood bowl at the morning market, 1 minute from the station.\n\n💬 Comment DM and we'll send you our full Hakodate guide (the cheaper bus, the rail pass maths, ropeway times and the Christmas fireworks).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos: Pexels and Wikimedia Commons (credits on our guide page).\n\n#Hakodate #Hokkaido #Sapporo #JapanTrain #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

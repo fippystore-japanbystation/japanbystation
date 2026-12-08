@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-castle-3-things",
+ "spec": "reel/specs/osaka-castle-3-things.json",
+ "video": "reel/out/osaka-castle-3-things.mp4",
+ "why_in_set": "v3 run 8 Dec 09:43 UTC: Osaka 3-things (museum inside, go at 9:00, free park + lights)",
+ "judge": {
+  "J1 visuals match each sentence (keep, lift shaft, deck view, crowds, Otemon gate, night light-up)": {
+   "pass": true,
+   "why": "all Osaka Castle; '8 floors of samurai history' shows the keep from outside (no licensed interior photo)"
+  },
+  "J2 facts from the guide checked 6 Dec 2026 (castle official site)": {
+   "pass": true,
+   "why": "1931 concrete, lift, ¥1,200, 9:00, last entry 17:30, lit to 00:30"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "two women from behind, distant visitors at the gate"
+  }
+ }
+}

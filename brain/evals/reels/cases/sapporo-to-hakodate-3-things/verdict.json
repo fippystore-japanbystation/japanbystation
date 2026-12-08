@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-to-hakodate-3-things",
+ "spec": "reel/specs/sapporo-to-hakodate-3-things.json",
+ "video": "reel/out/sapporo-to-hakodate-3-things.mp4",
+ "why_in_set": "v3 run 8 Dec 09:43 UTC: Hokkaido winter, transport 3-things (Hokuto seats/side/stay a night)",
+ "judge": {
+  "J1 visuals match each sentence (Hokuto board, seats, sea, volcano, night view, market)": {
+   "pass": true,
+   "why": "checked shot sheet + final frames; volcano line has the train for ~0.3 s then Komagatake"
+  },
+  "J2 facts from the guide checked 6 Dec 2026 (JR Hokkaido, Yahoo Transit, ropeway, Visit Hokkaido)": {
+   "pass": true,
+   "why": "¥9,770 / from ¥6,830 / 3h29–3h59 / last 18:43 / bay on the left"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "backs at the viewpoint, distant market shoppers, phone user without face"
+  }
+ }
+}

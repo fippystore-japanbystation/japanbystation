@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-station-3-mistakes",
+ "spec": "reel/specs/tokyo-station-3-mistakes.json",
+ "video": "reel/out/tokyo-station-3-mistakes.mp4",
+ "why_in_set": "v3 run 8 Dec 09:43 UTC: Tokyo station mistakes (sides, N'EX 15 min, Keiyo 20 min)",
+ "judge": {
+  "J1 visuals match each sentence (facade, Gyoko-dori, Gran Roof, N'EX sign/platform 3-4 B5, Keiyo passage/platform/board)": {
+   "pass": true,
+   "why": "real Tokyo Station photos for every point; hook video is a busy JR East station (atre), 2nd hook shot the facade"
+  },
+  "J2 facts from the guide checked 7 Dec 2026 (JR East transfer times, Tokyo Station City)": {
+   "pass": true,
+   "why": "10 min cross, B5F platforms 3-4, 15 / 20 min, Maihama ~15 min"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds blurred/distant"
+  }
+ }
+}

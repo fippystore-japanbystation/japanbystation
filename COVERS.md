@@ -93,3 +93,6 @@ osaka-umeda-4-meals-under-1000: cv_um_20 Shin-Umeda Shokudogai gate with diners 
 japan-word-of-2026-ai-news (NEWS): cv_wd_01 Pepper robot in a PALO store, Kyobashi, Osaka (Wikimedia, Tokumeigakarinoaoshima, CC BY-SA 4.0)
 
 - 8 Dec · osaka-kaiyukan-sea-otters-back-news · "Osaka's aquarium | has sea otters again | after 9 years" · JAPAN NEWS · coral · ko_02 (Toba Aquarium sea otters, KQuhen CC BY-SA 4.0)
+- 8 Dec · sapporo-to-hakodate-3-things · "Sapporo to Hakodate: | 3 things | to know" · HOKKAIDO THIS WINTER · sky · hk_36053253 (Hakodate winter night view, Pexels 36053253)
+- 8 Dec · tokyo-station-3-mistakes · "Tokyo Station: | 3 mistakes | to avoid" · TOKYO STATION · coral · tk_p_31356870 (Marunouchi facade + towers, Pexels 31356870)
+- 8 Dec · osaka-castle-3-things · "Osaka Castle: | 3 things | to know" · OSAKA CASTLE, OSAKA · mint · oc_p_35170646 (keep in autumn, Pexels 35170646)

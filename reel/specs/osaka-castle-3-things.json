@@ -1,0 +1,201 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-castle-3-things",
+ "keyword": "OSAKAJO",
+ "guide": "osaka-castle-inside-or-just-the-park",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "museum",
+  "nine",
+  "free"
+ ],
+ "pronounce": [
+  "Osaka"
+ ],
+ "promise": "Osaka Castle, three things: inside is a modern museum (keep rebuilt in concrete in 1931, lifts to the top; ¥1,200 for 8 floors of samurai history; lift up, walk down); go at the 9:00 opening (upper floors narrow and very crowded per the museum; 8F open deck ~50 m up, most photographed spot; last entry 17:30, queue can close earlier); short on time, the park is free (in through the Otemon Gate, keep from outside, lit after dark until 00:30).",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Osaka things to know",
+ "hook": {
+  "tag": "OSAKA",
+  "lines": [
+   "Osaka Castle:",
+   "3 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Osaka Castle:|3 things|to know",
+  "category": "OSAKA CASTLE, OSAKA",
+  "color": "mint",
+  "clip": "oc_p_35170646.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "oc_v_31980668.mp4"
+    ],
+    [
+     "oc_p_35170646.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Osaka Castle? Three things to know first.",
+     "Going to Osaka Castle? 3 things to know first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "oc_p_22469321.jpg"
+    ],
+    [
+     "oc_c_elev.jpg"
+    ],
+    [
+     "oc_p_39043052.jpg"
+    ],
+    [
+     "oc_p_32658950.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: inside, it's a modern museum.",
+     "One: inside, it's a modern museum."
+    ],
+    [
+     "The tower was rebuilt in concrete in nineteen thirty-one, and it even has a lift.",
+     "The tower was rebuilt in concrete in 1931, and it even has a lift."
+    ],
+    [
+     "One thousand two hundred yen gets you eight floors of samurai history.",
+     "¥1,200 gets you 8 floors of samurai history."
+    ],
+    [
+     "Take the lift to the top, then walk down floor by floor.",
+     "Take the lift to the top, then walk down floor by floor."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Inside is a museum",
+    "small": "¥1,200, 8 floors, lift to the top"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "oc_p_37427834.jpg"
+    ],
+    [
+     "oc_p_37427834_c.jpg"
+    ],
+    [
+     "oc_c_deck.jpg"
+    ],
+    [
+     "oc_p_30957218.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go at nine, when it opens.",
+     "Two: go at 9:00, when it opens."
+    ],
+    [
+     "The upper floors are narrow, and the museum itself says they get very crowded.",
+     "The upper floors are narrow, and the museum itself says they get very crowded."
+    ],
+    [
+     "The top deck is an open walkway fifty metres up, the most photographed spot inside.",
+     "The top deck is an open walkway 50 m up, the most photographed spot inside."
+    ],
+    [
+     "Last entry is five thirty p m, and the ticket queue can close earlier.",
+     "Last entry is 5:30 pm, and the ticket queue can close earlier."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Go at 9:00, when it opens",
+    "small": "last entry 5:30 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "oc_c_otemon.jpg"
+    ],
+    [
+     "oc_v_14184237.mp4"
+    ],
+    [
+     "oc_p_31218434.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: short on time? The park is free.",
+     "Three: short on time? The park is free."
+    ],
+    [
+     "Walk in through the main gate and see the tower from outside, no ticket needed.",
+     "Walk in through the main gate and see the tower from outside, no ticket needed."
+    ],
+    [
+     "Then come back after dark: the castle is lit until half past midnight.",
+     "Then come back after dark: the castle is lit until 00:30."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Short on time? The park is free",
+    "small": "lit after dark until 00:30"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "oc_p_31261317.jpg"
+    ],
+    [
+     "oc_p_30813051.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka Castle guide.",
+     "Comment DM for our full Osaka Castle guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka Castle: 3 things to know 🏯\nOsaka things to know\n\n1️⃣ Inside, it's a modern museum\nThe tower was rebuilt in concrete in 1931, and it even has a lift. ¥1,200 gets you 8 floors of samurai history. Take the lift to the top, then walk down floor by floor.\n\n2️⃣ Go at 9:00, when it opens\nThe upper floors are narrow, and the museum itself says they get very crowded. The top deck is an open walkway 50 m up, the most photographed spot inside. Last entry is 5:30 pm, and the ticket queue can close earlier.\n\n3️⃣ Short on time? The park is free\nWalk in through the main gate and see the tower from outside, no ticket needed. Then come back after dark: the castle is lit until 00:30.\n\n💬 Comment DM and we'll send you our full Osaka Castle guide (the underground wall most guides miss, the ¥300 garden view, and which station to use).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Osaka tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#OsakaCastle #Osaka #Kansai #JapanTravel #JapanTips",
+ "speed": 1.1,
+ "sharp_fit": true
+}
