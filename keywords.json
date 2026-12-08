@@ -883,6 +883,10 @@
   "url": "https://japanbystation.com/kawagoe-with-parents-which-station",
   "title": "Kawagoe With Parents: Which Station? Hon-Kawagoe, Then a 4-Minute Bus"
  },
+ "KITAHAMA": {
+  "url": "https://japanbystation.com/kitahama-sunday-breakfast-by-the-river",
+  "title": "Kitahama on a Sunday: Breakfast by the River From 8:00, 1 Minute From the Station"
+ },
  "TAKAO": {
   "url": "https://japanbystation.com/mount-takao-cable-car-split-the-group",
   "title": "Mount Takao After the Cable Car: Summit in 40 Minutes, or an Easy 20-Minute Temple Walk"
@@ -895,6 +899,14 @@
   "url": "https://japanbystation.com/nikko-and-lake-chuzenji-in-one-day",
   "title": "Nikko Shrines + Lake Chuzenji in One Day: Possible, If You're on a Lake Bus by 13:30"
  },
+ "SETTSUKYO": {
+  "url": "https://japanbystation.com/settsukyo-half-day-from-osaka",
+  "title": "Settsukyo Gorge From Osaka: Worth Half a Day? Yes, 35 Minutes and ¥510 Each Way"
+ },
+ "TAKATSUKI": {
+  "url": "https://japanbystation.com/settsukyo-half-day-from-osaka",
+  "title": "Settsukyo Gorge From Osaka: Worth Half a Day? Yes, 35 Minutes and ¥510 Each Way"
+ },
  "MITSUKOSHI": {
   "url": "https://japanbystation.com/tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
   "title": "Tokyo Station Food Halls: GranSta, Daimaru or Mitsukoshi Before the Shinkansen? GranSta From 5:30"
@@ -906,6 +918,14 @@
  "MONJA": {
   "url": "https://japanbystation.com/tsukishima-monjayaki-how-to-cook",
   "title": "Monjayaki in Tsukishima: How to Cook It at Your Table, and 2 Shops (Since 1950, or Staff-Cooked)"
+ },
+ "IKAYAKI": {
+  "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
+  "title": "Hankyu or Hanshin Umeda Food Hall? Hanshin for ¥187 Ikayaki, Hankyu for This Week's Sweets"
+ },
+ "HANSHIN": {
+  "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
+  "title": "Hankyu or Hanshin Umeda Food Hall? Hanshin for ¥187 Ikayaki, Hankyu for This Week's Sweets"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
