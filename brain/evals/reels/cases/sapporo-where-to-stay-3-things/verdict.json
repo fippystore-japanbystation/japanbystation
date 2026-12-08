@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-where-to-stay-3-things",
+ "spec": "reel/specs/sapporo-where-to-stay-3-things.json",
+ "video": "reel/out/sapporo-where-to-stay-3-things.mp4",
+ "why_in_set": "v3 run 9 Dec ~04:00 UTC: Sapporo where to stay in winter (Odori / Station / Susukino), the run's one booking-type topic",
+ "judge": {
+  "J1 visuals match each sentence (Odori Park + TV Tower in snow, underground walkway, icy steps, Sapporo Station night/day, train in snow, Susukino neon, jingisukan, Snow Festival)": {
+   "pass": true,
+   "why": "all Sapporo; the underground photo is the Odori concourse, not captioned as Chi-Ka-Ho"
+  },
+  "J2 facts: Chi-Ka-Ho ~520 m / ~10 min (sapporo.travel, checked 9 Dec), airport train 33 min (JR Hokkaido, 9 Dec), Snow Festival 4–11 Feb 2027 (facts.md); 'nearly slipped' = Ling's first-hand note in PLAYBOOK": {
+   "pass": true,
+   "why": "no other numbers"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "tiny figures in Odori Park only"
+  }
+ }
+}

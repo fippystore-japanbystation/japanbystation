@@ -1,0 +1,20 @@
+{
+ "slug": "new-chitose-airport-3-things",
+ "spec": "reel/specs/new-chitose-airport-3-things.json",
+ "video": "reel/out/new-chitose-airport-3-things.mp4",
+ "why_in_set": "v3 run 9 Dec ~04:00 UTC: New Chitose arrival, 3 things (ramen 3F, Suica + car 4, snow-day check)",
+ "judge": {
+  "J1 visuals match each sentence (ramen street map + bowls, JR station under terminal, gates/platform, u-seat cars, ticket counter, snowing airport, trains in snow)": {
+   "pass": true,
+   "why": "all New Chitose / JR Hokkaido photos except the hook (generic snowy landing, Pexels) and two Sapporo snowy-street clips for 'roads are slow' + CTA"
+  },
+  "J2 facts from sources checked this run (JR Hokkaido airport page, hokkaido-airports Ajisai, Anadolu 26 Jan 2026) or facts.md (¥1,230)": {
+   "pass": true,
+   "why": "33/37/43 min, car 4 reserved, cash-only machines, 3F ramen ~9:00, ~7,000 stranded 25 Jan 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant travellers in station photos only"
+  }
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "new-chitose-airport-3-things",
+ "keyword": "CHITOSE",
+ "guide": "new-chitose-airport-to-sapporo",
+ "music": "m_petals.mp3",
+ "emph": [
+  "ramen",
+  "car 4",
+  "snowy day"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Sapporo",
+  "Hakodate",
+  "Suica"
+ ],
+ "promise": "Landing at New Chitose in winter, three things: eat first at the 3F ramen street of the Domestic Terminal (shrimp ramen, Hakodate salt ramen; shops ~9:00–21:00, station directly below); train to Sapporo ¥1,230, 33–43 min, tap Suica, car 4 = reserved u-seat (extra), others unreserved, regular ticket machines cash only; on a snowy day check JR Hokkaido service status before leaving baggage claim (25 Jan 2026 storm: ~7,000 people stranded overnight), bus/taxi backup but roads slow too. Sources checked 9 Dec 2026: JR Hokkaido airport page, hokkaido-airports.com Ajisai, Anadolu Agency 26 Jan 2026; fare from brain/facts.md.",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "New Chitose",
+   "Airport:",
+   "3 things to know"
+  ]
+ },
+ "cover": {
+  "title": "New Chitose|Airport:|3 things to know",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nc_13.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_ap_35036440.mp4",
+     3.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at New Chitose this winter? Three things first.",
+     "Landing at New Chitose this winter? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nr_03.jpg"
+    ],
+    [
+     "nr_00.jpg"
+    ],
+    [
+     "nr_02.jpg"
+    ],
+    [
+     "nr_05.jpg"
+    ],
+    [
+     "nc_04.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: eat before you get on the train.",
+     "One: eat before you get on the train."
+    ],
+    [
+     "The third floor of the domestic terminal has ramen shops from all over Hokkaido.",
+     "The 3rd floor of the domestic terminal has ramen shops from all over Hokkaido."
+    ],
+    [
+     "Try shrimp ramen, or Hakodate's clear salt ramen. Shops open at about nine in the morning.",
+     "Try shrimp ramen, or Hakodate's clear salt ramen. Shops open at about 9 am."
+    ],
+    [
+     "The station is right below, so you lose almost no time.",
+     "The station is right below, so you lose almost no time."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Eat ramen before the train",
+    "small": "Domestic Terminal, 3rd floor"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nc_03.jpg"
+    ],
+    [
+     "nc_14.jpg"
+    ],
+    [
+     "nc_05.jpg"
+    ],
+    [
+     "nc_09.jpg"
+    ],
+    [
+     "nc_10.jpg"
+    ],
+    [
+     "nc_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: tap your Suica, and pick the right car.",
+     "Two: tap your Suica, and pick the right car."
+    ],
+    [
+     "The train to Sapporo is one thousand two hundred thirty yen, and takes thirty-three to forty-three minutes.",
+     "The train to Sapporo is ¥1,230, and takes 33 to 43 minutes."
+    ],
+    [
+     "Car four is reserved and costs extra. The other cars are free seating.",
+     "Car 4 is reserved and costs extra. The other cars are free seating."
+    ],
+    [
+     "No Suica? The normal ticket machines take cash only.",
+     "No Suica? The normal ticket machines take cash only."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Train: car 4 is reserved",
+    "small": "¥1,230, 33–43 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nc_13.jpg"
+    ],
+    [
+     "nc_12.jpg"
+    ],
+    [
+     "nc_11.jpg"
+    ],
+    [
+     "v_spk_31150437.mp4",
+     0.5
+    ],
+    [
+     "nc_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: on a snowy day, check the trains before you leave baggage claim.",
+     "Three: on a snowy day, check the trains before you leave baggage claim."
+    ],
+    [
+     "In January 2026, a big storm stopped the trains, and about seven thousand people spent the night at this airport.",
+     "In January 2026, a big storm stopped the trains, and about 7,000 people spent the night at this airport."
+    ],
+    [
+     "Look up JR Hokkaido's service status as soon as you land.",
+     "Look up JR Hokkaido's service status as soon as you land."
+    ],
+    [
+     "A bus or taxi is the backup, but the roads are slow too.",
+     "A bus or taxi is the backup, but the roads are slow too."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Snow day: check trains first",
+    "small": "JR Hokkaido service status"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150441.mp4",
+     0.0
+    ],
+    [
+     "v_spk_31150440.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full New Chitose guide.",
+     "Comment DM for our full New Chitose guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Chitose Airport: 3 things to know ✈️❄️\nHokkaido this winter\n\n1️⃣ Eat ramen before the train\nThe 3rd floor of the Domestic Terminal is lined with ramen shops from all over Hokkaido: shrimp ramen, Hakodate's clear salt ramen and more. Most open around 9:00 and take last orders around 20:00. The JR station is right underneath, so you lose almost no time.\n\n2️⃣ Tap Suica, and know car 4 is reserved\nThe train to Sapporo is ¥1,230 and takes 33–43 minutes. Car 4 is the reserved car and costs extra; every other car is free seating. No IC card? The normal ticket machines take cash only.\n\n3️⃣ Snowy day? Check trains before you leave baggage claim\nIn January 2026 a big storm stopped the trains and about 7,000 people spent the night at the airport. Look up JR Hokkaido's service status as soon as you land. The airport bus or a taxi is the backup, but the roads are slow too.\n\n💬 Comment DM and we'll send you our full guide (when the bus beats the train, the luggage limit, and the trains that go straight to Otaru).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#NewChitose #Hokkaido #Sapporo #JapanWinter #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

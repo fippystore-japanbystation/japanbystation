@@ -1,0 +1,230 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "shibuya-station-3-things",
+ "keyword": "SHIBUYAEXIT",
+ "guide": "shibuya-station-which-exit",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "Hachiko",
+  "Central",
+  "go up"
+ ],
+ "pronounce": [
+  "Shibuya",
+  "Hachiko",
+  "Ginza",
+  "Fukutoshin",
+  "Tokyu"
+ ],
+ "promise": "Shibuya Station, three things: for the scramble crossing use the JR Hachiko gate (ground floor, Hachiko Square ~50 m, crossing beside it; other gates go upstairs or to the far south side); SHIBUYA SKY = Central gate, Scramble Square sits on the station, lifts from 14F, online ¥2,700 before 15:00 vs ¥3,000 counter, last entry 21:20, roof can close in strong wind; Ginza Line = go up: elevated platform above Meiji-dori since 3 Jan 2020, 12 m island under an arched roof; Fukutoshin/Tokyu deep underground, allow longer. Sources checked 9 Dec 2026: GO TOKYO Shibuya Sky (updated Apr 2026), GLTJP crossing access, Railway Gazette (Ginza Line Shibuya); guide checked 7 Dec (JR East).",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Tokyo stations",
+ "hook": {
+  "tag": "TOKYO",
+  "lines": [
+   "Shibuya Station:",
+   "3 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Shibuya Station:|3 things|to know",
+  "category": "SHIBUYA, TOKYO",
+  "color": "coral",
+  "clip": "v_sb_30077560.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_sb_30077560.mp4",
+     1.0
+    ],
+    [
+     "v_sb_37570319.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Shibuya Station: three things to know before you go.",
+     "Shibuya Station: 3 things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sbh_03.jpg"
+    ],
+    [
+     "sbh_02.jpg"
+    ],
+    [
+     "sbh_00.jpg"
+    ],
+    [
+     "v_sb_31053919.mp4",
+     2.0
+    ],
+    [
+     "v_sb_16626218.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "One: for the crossing, use the Hachiko gate.",
+     "One: for the crossing, use the Hachiko gate."
+    ],
+    [
+     "It's on the ground floor. Walk out, and the square with the dog statue is about fifty meters away.",
+     "It's on the ground floor. Walk out, and the square with the dog statue is about 50 m away."
+    ],
+    [
+     "The crossing is right next to it.",
+     "The crossing is right next to it."
+    ],
+    [
+     "Other gates take you upstairs, or to the far side of the station.",
+     "Other gates take you upstairs, or to the far side of the station."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Crossing: Hachiko gate",
+    "small": "the dog statue, about 50 m"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sbs_09.jpg"
+    ],
+    [
+     "sbs_08.jpg"
+    ],
+    [
+     "sbs_03.jpg"
+    ],
+    [
+     "sbs_07.jpg"
+    ],
+    [
+     "sbs_04.jpg"
+    ],
+    [
+     "sbs_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: for Shibuya Sky, use the Central gate.",
+     "Two: for Shibuya Sky, use the Central gate."
+    ],
+    [
+     "The tower sits right on top of the station, and the lifts start on the fourteenth floor.",
+     "The tower sits right on top of the station, and the lifts start on the 14th floor."
+    ],
+    [
+     "Book online: it's two thousand seven hundred yen before 3 pm, three hundred less than at the counter.",
+     "Book online: it's ¥2,700 before 3 pm, ¥300 less than at the counter."
+    ],
+    [
+     "Last entry is 9:20 pm, and the roof can close in strong wind.",
+     "Last entry is 9:20 pm, and the roof can close in strong wind."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Shibuya Sky: Central gate",
+    "small": "online from ¥2,700"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "gz_03.jpg"
+    ],
+    [
+     "gz_00.jpg"
+    ],
+    [
+     "gz_05.jpg"
+    ],
+    [
+     "gz_02.jpg"
+    ],
+    [
+     "gz_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: for the Ginza Line, go up, not down.",
+     "Three: for the Ginza Line, go up, not down."
+    ],
+    [
+     "Tokyo's oldest subway stops above the street here, on a platform over a main road.",
+     "Tokyo's oldest subway stops above the street here, on a platform over a main road."
+    ],
+    [
+     "Since 2020, it has a wide new platform under a curved roof.",
+     "Since 2020, it has a wide new platform under a curved roof."
+    ],
+    [
+     "But the Fukutoshin and Tokyu lines are deep underground, so allow extra time for those.",
+     "But the Fukutoshin and Tokyu lines are deep underground, so allow extra time for those."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Ginza Line: go up",
+    "small": "platform above the street"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_sb_28883548.mp4",
+     1.0
+    ],
+    [
+     "v_sb_41366564.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shibuya Station guide.",
+     "Comment DM for our full Shibuya Station guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shibuya Station: 3 things to know 🚉\nTokyo stations\n\n1️⃣ For the crossing, use the Hachiko gate\nIt's the JR gate on the ground floor. Walk out and Hachiko Square, with the dog statue, is about 50 m away; the scramble crossing is right next to it. Other gates take you upstairs or to the far side of the station.\n\n2️⃣ For Shibuya Sky, use the Central gate\nShibuya Scramble Square sits right on top of the station, and the lifts start on 14F. Online tickets are ¥2,700 before 15:00 (¥3,000 at the counter). Last entry 21:20, and the rooftop can close in strong wind.\n\n3️⃣ For the Ginza Line, go up, not down\nTokyo's oldest subway stops above the street at Shibuya, on a wide platform under a curved roof (new since 2020). The Fukutoshin and Tokyu lines are deep underground, so allow extra time for those changes.\n\n💬 Comment DM and we'll send you our full Shibuya Station guide (the Haneda bus stop, the new South gate, and where to eat by each exit).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#Shibuya #ShibuyaStation #Tokyo #JapanTravel #TokyoTips",
+ "speed": 1.1,
+ "sharp_fit": true
+}

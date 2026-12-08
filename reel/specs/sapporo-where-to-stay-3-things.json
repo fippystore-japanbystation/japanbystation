@@ -1,0 +1,226 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "sapporo-where-to-stay-3-things",
+ "keyword": "SAPPORO",
+ "guide": "sapporo-where-to-stay-first-trip",
+ "music": "m_petals.mp3",
+ "emph": [
+  "Odori",
+  "Sapporo Station",
+  "Susukino"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Susukino",
+  "Otaru"
+ ],
+ "promise": "Where to stay in Sapporo in winter, three things: Odori is the easiest base (middle; Chi-Ka-Ho underground walkway ~520 m, ~10 min to Sapporo Station, so you can stay indoors in a snowstorm; Ling's first-hand: nearly slipped on icy Hokkaido pavements); Sapporo Station for early trains and big bags (Special Rapid to New Chitose 33 min, no change; day-trip base e.g. Otaru; evenings quieter, Susukino ~1.5 km / 20 min walk); Susukino for late dinners (night district, jingisukan and bars late; light sleepers ask for a high floor; Snow Festival 4–11 Feb 2027, Odori and Susukino sites fill first). Sources checked 9 Dec 2026: sapporo.travel Chi-Ka-Ho, JR Hokkaido airport page; Snow Festival dates brain/facts.md; guide checked 23 Nov / 25 Nov.",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo:",
+   "where to stay",
+   "in winter"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo:|where to stay|in winter",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sp_05.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150440.mp4",
+     0.5
+    ],
+    [
+     "sp_06.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "First winter trip to Sapporo? Where to stay, in three tips.",
+     "First winter trip to Sapporo? Where to stay, in 3 tips."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sp_05.jpg"
+    ],
+    [
+     "sp_03.jpg"
+    ],
+    [
+     "v_spk_31150442.mp4",
+     0.5
+    ],
+    [
+     "sp_04.jpg"
+    ],
+    [
+     "v_spk_31150385.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Odori is the easiest base.",
+     "One: Odori is the easiest base."
+    ],
+    [
+     "It's in the middle, about ten minutes from Sapporo Station along an underground walkway.",
+     "It's in the middle, about 10 minutes from Sapporo Station along an underground walkway."
+    ],
+    [
+     "So in a snowstorm, you can reach the park, the station and the subway without going outside.",
+     "So in a snowstorm, you can reach the park, the station and the subway without going outside."
+    ],
+    [
+     "That matters: we nearly slipped on the icy pavements ourselves.",
+     "That matters: we nearly slipped on the icy pavements ourselves."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Odori: the easy middle",
+    "small": "10 min underground to the station"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sp_00.jpg"
+    ],
+    [
+     "sp_01.jpg"
+    ],
+    [
+     "v_spk_31150436.mp4",
+     0.5
+    ],
+    [
+     "nc_13.jpg"
+    ],
+    [
+     "sp_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: stay by Sapporo Station for early trains and big bags.",
+     "Two: stay by Sapporo Station for early trains and big bags."
+    ],
+    [
+     "The airport train takes thirty-three minutes at the fastest, with no change.",
+     "The airport train takes 33 minutes at the fastest, with no change."
+    ],
+    [
+     "It's also the easy base for day trips, like Otaru.",
+     "It's also the easy base for day trips, like Otaru."
+    ],
+    [
+     "But evenings are quieter, and the night district is a twenty-minute walk away.",
+     "But evenings are quieter, and the night district is a 20-minute walk away."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Station: early trains, big bags",
+    "small": "airport train from 33 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sp_09.jpg"
+    ],
+    [
+     "sp_13.jpg"
+    ],
+    [
+     "sp_11.jpg"
+    ],
+    [
+     "sp_10.jpg"
+    ],
+    [
+     "sp_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Susukino is for late dinners, and it's loud.",
+     "Three: Susukino is for late dinners, and it's loud."
+    ],
+    [
+     "It's Sapporo's night district, with grilled-mutton restaurants and bars open late.",
+     "It's Sapporo's night district, with grilled-mutton restaurants and bars open late."
+    ],
+    [
+     "Light sleepers should ask for a high floor, or stay a few blocks away.",
+     "Light sleepers should ask for a high floor, or stay a few blocks away."
+    ],
+    [
+     "And in Snow Festival week, the fourth to the eleventh of February, Susukino and Odori fill up first.",
+     "And in Snow Festival week, 4 to 11 February, Susukino and Odori fill up first."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Susukino: food and nights",
+    "small": "Snow Festival 4–11 Feb 2027"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150441.mp4",
+     0.0
+    ],
+    [
+     "v_spk_31150437.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo guide.",
+     "Comment DM for our full Sapporo guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo in winter: where to stay, 3 things to know ❄️🏨\nHokkaido this winter\n\n1️⃣ Odori is the easiest base\nIt's in the middle, about 10 minutes from Sapporo Station along the Chi-Ka-Ho underground walkway. In a snowstorm you can reach the park, the station and the subway without going outside. That matters: we nearly slipped on the icy pavements ourselves.\n\n2️⃣ Sapporo Station for early trains and big bags\nThe airport train is 33 minutes at the fastest, with no change, and it's the easy base for day trips like Otaru. Evenings are quieter, and Susukino is about a 20-minute walk.\n\n3️⃣ Susukino for late dinners (and noise)\nSapporo's night district: grilled-mutton restaurants and bars open late. Light sleepers: ask for a high floor or stay a few blocks away. In Snow Festival week (4–11 Feb 2027), Susukino and Odori fill up first.\n\n💬 Comment DM and we'll send you our full Sapporo stay guide (an early seafood breakfast near Odori, a rice-ball shop that never closes, and when to book for the festival).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#Sapporo #Hokkaido #SapporoSnowFestival #JapanWinter #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}
