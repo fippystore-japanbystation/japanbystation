@@ -1,0 +1,210 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "jozankei-from-sapporo-3-things",
+ "keyword": "JOZANKEI",
+ "guide": "sapporo-extra-day-otaru-jozankei-asahikawa",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "day before",
+  "last stop",
+  "stay the night"
+ ],
+ "pronounce": [
+  "Jozankei",
+  "Sapporo",
+  "Hoheikyo"
+ ],
+ "promise": "Jozankei hot springs from Sapporo, three things: the direct bus (Kappa Liner, stop 27, ~60 min, up to ¥1,700) is reservation-only, booking closes 17:00 the day before, otherwise only if seats are left; ride to the last stop, Hoheikyo Onsen: one of Japan's biggest outdoor baths, source-flowing, ¥1,300, 10:00–22:30, Indian curry restaurant; Yukitoro 2027 lights 20 Jan–28 Feb 18:00–21:30 free, shrine part only for overnight guests with a hotel ticket, so stay the night. Sources: GLTJP Kappa Liner page, visit-hokkaido Hoheikyo, All About, sapporo.travel Yukitoro 2027 (checked 8 Dec 2026).",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Hot springs",
+   "near Sapporo:",
+   "3 things to know"
+  ]
+ },
+ "cover": {
+  "title": "Hot springs|near Sapporo:|3 things to know",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "jz_p_12.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150441.mp4"
+    ],
+    [
+     "jz_p_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to the Jozankei hot springs from Sapporo? Three things first.",
+     "Going to the Jozankei hot springs from Sapporo? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "jz_p_09.jpg"
+    ],
+    [
+     "jz_p_09c.jpg"
+    ],
+    [
+     "v_spk_31150437.mp4"
+    ],
+    [
+     "jz_p_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book the bus the day before.",
+     "One: book the bus the day before."
+    ],
+    [
+     "The direct bus from Sapporo Station, stop twenty-seven, takes about an hour.",
+     "The direct bus from Sapporo Station, stop 27, takes about an hour."
+    ],
+    [
+     "Booking closes at five pm the day before.",
+     "Booking closes at 5 pm the day before."
+    ],
+    [
+     "Without one, you only get on if seats are left.",
+     "Without one, you only get on if seats are left."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Book the bus the day before",
+    "small": "stop 27, booking closes 5 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "jz_p_25.jpg"
+    ],
+    [
+     "jz_p_08.jpg"
+    ],
+    [
+     "jz_p_25c.jpg"
+    ],
+    [
+     "jz_px_38464133.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: ride to the last stop.",
+     "Two: ride to the last stop."
+    ],
+    [
+     "Hoheikyo hot spring has one of Japan's biggest outdoor baths, in the forest.",
+     "Hoheikyo hot spring has one of Japan's biggest outdoor baths, in the forest."
+    ],
+    [
+     "It's one thousand three hundred yen, open until ten-thirty pm.",
+     "It's ¥1,300, open until 10:30 pm."
+    ],
+    [
+     "And it's famous for its Indian curry.",
+     "And it's famous for its Indian curry."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Big outdoor bath at the last stop",
+    "small": "¥1,300, 10:00–22:30"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "jz_p_15.jpg"
+    ],
+    [
+     "jz_p_24.jpg"
+    ],
+    [
+     "jz_p_16.jpg"
+    ],
+    [
+     "jz_p_11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: for the winter lights, stay the night.",
+     "Three: for the winter lights, stay the night."
+    ],
+    [
+     "From twenty January to twenty-eight February, lights fill the riverside, six to nine-thirty pm, free.",
+     "From 20 January to 28 February, lights fill the riverside, 6 to 9:30 pm, free."
+    ],
+    [
+     "The shrine part is only for hotel guests.",
+     "The shrine part is only for hotel guests."
+    ],
+    [
+     "So book a room in town.",
+     "So book a room in town."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Winter lights: stay the night",
+    "small": "20 Jan–28 Feb, 18:00–21:30, free"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150442.mp4"
+    ],
+    [
+     "v_spk_31150440.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Jozankei guide.",
+     "Comment DM for our full Jozankei guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hot springs near Sapporo: 3 things to know before Jozankei ♨️❄️\nHokkaido this winter\n\n1️⃣ Book the bus the day before\nThe direct bus leaves Sapporo Station from stop 27 and takes about an hour. It runs on bookings, and booking closes at 5 pm the day before. Without one, you only get on if seats are left.\n\n2️⃣ Ride to the last stop for the big outdoor bath\nHoheikyo hot spring, at the end of the line, has one of Japan's biggest outdoor baths, in the forest, with water straight from the source. ¥1,300, open 10:00–22:30 (last entry 21:45). Stay for dinner: it's known for its Indian curry and naan.\n\n3️⃣ For the winter lights, stay the night\n20 Jan–28 Feb 2027, lights fill the riverside park and bridge, 18:00–21:30, free. The shrine part is only for hotel guests, with a ticket from the hotel.\n\n💬 Comment DM and we'll send you our full guide (what the day costs, and when Otaru or the penguin zoo is the better day out).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#Jozankei #Sapporo #Hokkaido #Onsen #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

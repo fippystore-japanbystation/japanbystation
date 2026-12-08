@@ -1,0 +1,20 @@
+{
+ "slug": "jozankei-from-sapporo-3-things",
+ "spec": "reel/specs/jozankei-from-sapporo-3-things.json",
+ "video": "reel/out/jozankei-from-sapporo-3-things.mp4",
+ "why_in_set": "v3 run 8 Dec 13:00 UTC: Jozankei hot springs from Sapporo (book bus by 17:00, Hoheikyo last stop, Yukitoro 2027 stay the night)",
+ "judge": {
+  "J1 visuals match each sentence (Sapporo snow video, Jotetsu bus in snowy Jozankei, Jozankei Spa sign, Hoheikyo outdoor bath, curry, red bridge + river in snow, lit trees at night, town street)": {
+   "pass": true,
+   "why": "all Jozankei/Sapporo real photos (MIKI Yoshihito CC BY 2.0, Soica2001 PD) + Pexels Sapporo snow video; Hoheikyo bath photo is summer (only licensed one), curry = Pexels dish shot for the curry line"
+  },
+  "J2 facts checked this run (GLTJP Kappa Liner: reservation, 17:00 day before, stop 27, ~60 min, ¥1,700; visit-hokkaido + All About: Hoheikyo ¥1,300, 10:00–22:30; sapporo.travel: Yukitoro 2027 20 Jan–28 Feb 18:00–21:30 free, shrine for overnight guests)": {
+   "pass": true,
+   "why": "all checked 8 Dec 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "one distant pedestrian on the town street only"
+  }
+ }
+}

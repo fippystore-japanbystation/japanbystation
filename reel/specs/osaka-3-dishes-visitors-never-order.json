@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-3-dishes-visitors-never-order",
+ "keyword": "KITSUNE",
+ "guide": "osaka-dishes-visitors-never-order",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "1893",
+  "crisp",
+  "first"
+ ],
+ "pronounce": [
+  "Osaka",
+  "kitsune",
+  "Matsubaya",
+  "Kasu",
+  "Kasuya",
+  "Doteyaki",
+  "Shinsekai",
+  "udon"
+ ],
+ "promise": "Osaka, three dishes visitors never order: kitsune udon (sweet fried tofu, born 1893 at Matsubaya in Senba per the agriculture ministry; still served ~¥650, cash only; let the tofu soak); kasu udon (crisp slow-fried beef intestine; eat some crisp, let the rest melt; KASUYA Hozenji 2 min from Namba, ~¥800); doteyaki (beef tendon in miso; order it the moment you sit at a kushikatsu counter, it comes at once; Yaekatsu in Shinsekai, cash only, closed Thu). Facts from the guide, sources checked 8 Dec 2026.",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "What locals eat",
+ "hook": {
+  "tag": "OSAKA FOOD",
+  "lines": [
+   "Osaka:",
+   "3 dishes visitors",
+   "never order"
+  ]
+ },
+ "cover": {
+  "title": "Osaka:|3 dishes visitors|never order",
+  "category": "OSAKA FOOD",
+  "color": "sun",
+  "clip": "os_p_04.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_os_39438148.mp4"
+    ],
+    [
+     "v_os_29006525.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka: three dishes visitors never order.",
+     "Osaka: 3 dishes visitors never order."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "os_p_04.jpg"
+    ],
+    [
+     "os_p_01.jpg"
+    ],
+    [
+     "os_p_05.jpg"
+    ],
+    [
+     "os_p_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: udon with sweet fried tofu.",
+     "One: udon with sweet fried tofu."
+    ],
+    [
+     "Kitsune udon was born in Osaka in 1893, at a shop called Matsubaya.",
+     "Kitsune udon was born in Osaka in 1893, at a shop called Matsubaya."
+    ],
+    [
+     "It still serves it, for about six hundred and fifty yen, cash only.",
+     "It still serves it, for about ¥650, cash only."
+    ],
+    [
+     "Let the tofu soak for a minute before you bite.",
+     "Let the tofu soak for a minute before you bite."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Udon with sweet fried tofu",
+    "small": "born in Osaka in 1893"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "os_p_06.jpg"
+    ],
+    [
+     "os_p_06c.jpg"
+    ],
+    [
+     "os_p_06v.jpg"
+    ],
+    [
+     "os_p_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: udon with crispy beef.",
+     "Two: udon with crispy beef."
+    ],
+    [
+     "Kasu udon is topped with slow-fried beef intestine, crisp and chewy.",
+     "Kasu udon is topped with slow-fried beef intestine, crisp and chewy."
+    ],
+    [
+     "Eat some while it's crisp, then let the rest melt into the soup.",
+     "Eat some while it's crisp, then let the rest melt into the soup."
+    ],
+    [
+     "Kasuya, near Namba Station, does a bowl for about eight hundred yen.",
+     "Kasuya, near Namba Station, does a bowl for about ¥800."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Udon with crispy beef",
+    "small": "about ¥800, near Namba"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "os_p_11.jpg"
+    ],
+    [
+     "os_p_12.jpg"
+    ],
+    [
+     "os_p_13.jpg"
+    ],
+    [
+     "os_p_12c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: beef stewed in miso.",
+     "Three: beef stewed in miso."
+    ],
+    [
+     "Doteyaki is beef tendon, cooked for hours in sweet miso.",
+     "Doteyaki is beef tendon, cooked for hours in sweet miso."
+    ],
+    [
+     "Order it first at a skewer bar: it's ready, so it comes while your skewers fry.",
+     "Order it first at a skewer bar: it's ready, so it comes while your skewers fry."
+    ],
+    [
+     "Shinsekai's old skewer bars are the place to try it.",
+     "Shinsekai's old skewer bars are the place to try it."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Beef stewed in miso",
+    "small": "order it first at skewer bars"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "os_p_14.jpg"
+    ],
+    [
+     "os_p_10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka food guide.",
+     "Comment DM for our full Osaka food guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka: 3 dishes visitors never order 🍜\nWhat locals eat\n\n1️⃣ Udon with sweet fried tofu (kitsune udon)\nBorn in Osaka in 1893, at an udon shop called Matsubaya. It still serves it, about ¥650, cash only. Let the tofu soak in the broth for a minute before you bite.\n\n2️⃣ Udon with crispy beef (kasu udon)\nTopped with slow-fried beef intestine, crisp outside, chewy inside. Eat a few pieces while they're crisp, then let the rest melt into the soup. KASUYA, 2 min from Namba Station, about ¥800.\n\n3️⃣ Beef stewed in miso (doteyaki)\nBeef tendon cooked for hours in sweet miso. Order it the moment you sit down at a skewer bar: it's already cooked, so it comes while your skewers fry. In Shinsekai, Yaekatsu is known for it (cash only, closed Thursdays).\n\n💬 Comment DM and we'll send you our full guide (3 more dishes, incl. the sushi you eat without soy sauce, plus opening hours).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Osaka tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#Osaka #OsakaFood #Udon #JapanFood #Shinsekai",
+ "speed": 1.1,
+ "sharp_fit": true
+}

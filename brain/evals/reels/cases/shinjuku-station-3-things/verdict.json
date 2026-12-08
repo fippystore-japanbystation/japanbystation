@@ -1,0 +1,20 @@
+{
+ "slug": "shinjuku-station-3-things",
+ "spec": "reel/specs/shinjuku-station-3-things.json",
+ "video": "reel/out/shinjuku-station-3-things.mp4",
+ "why_in_set": "v3 run 8 Dec 13:00 UTC: Shinjuku Station (sides before gates, New South gate for Busta, free Tocho view from the West gate)",
+ "judge": {
+  "J1 visuals match each sentence (Shinjuku neon video, JR Shinjuku sign, concourse, east street video, New South gate, Busta escalators, waiting room, bus platform C7, West side, Tocho, view from above day/night)": {
+   "pass": true,
+   "why": "real Shinjuku photos (Commons: MaedaAkihiko, Wpcpey, pcs34560, Thomas Woodtli, Stephen Kelly, Asanagi, Daderot, Real Estate Japan) + Pexels Shinjuku videos"
+  },
+  "J2 facts checked this run (JR East media: New South gate escalator ~2 min to Busta 4F, gate 5:45–24:00; GO TOKYO: Tocho decks free 9:30–22:00, South closed 1st/3rd Tue, North 2nd/4th Mon; guide: 10 JR gates)": {
+   "pass": true,
+   "why": "checked 8 Dec 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds distant or motion-blurred"
+  }
+ }
+}

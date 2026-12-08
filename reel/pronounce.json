@@ -311,7 +311,13 @@
   "Aichi",
   "Kita-Shinjuku",
   "Kita",
-  "Toba"
+  "Toba",
+  "Busta",
+  "Kasu",
+  "Kasuya",
+  "Matsubaya",
+  "Doteyaki",
+  "Yaekatsu"
  ],
  "override": {
   "Cochin": "ˈkoːtʃin",

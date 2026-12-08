@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shinjuku-station-3-things",
+ "keyword": "SHINJUKUEXIT",
+ "guide": "shinjuku-station-which-exit",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "side",
+  "New South",
+  "free"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Busta"
+ ],
+ "promise": "Shinjuku Station, three things: think in sides before gates (JR has 10 gates; south = Busta + Narita Express, east = Kabukicho, west = skyscraper hotels); highway buses = New South gate, escalator in front goes straight up to the Busta waiting room ~2 min, all buses 4F, gate 5:45–24:00 else South gate + cross Koshu-kaido; free view from the Tokyo Metropolitan Government Building, ~10 min from the West gate, 9:30–22:00 (last 21:30), each deck closes some Mondays/Tuesdays, the other stays open. Sources: JR East media (Busta route, checked 8 Dec 2026), GO TOKYO spot 74 (checked 8 Dec 2026), guide checked 7 Dec.",
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "series": "Tokyo stations",
+ "hook": {
+  "tag": "TOKYO",
+  "lines": [
+   "Shinjuku Station:",
+   "3 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Shinjuku Station:|3 things|to know",
+  "category": "SHINJUKU, TOKYO",
+  "color": "coral",
+  "clip": "v_sj_32287884.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_sj_32287884.mp4"
+    ],
+    [
+     "v_sj_39553580.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shinjuku Station: three things to know before you go.",
+     "Shinjuku Station: 3 things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sj_p_16.jpg"
+    ],
+    [
+     "sj_p_09.jpg"
+    ],
+    [
+     "v_sj_37402931.mp4"
+    ],
+    [
+     "sj_p_17.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: pick the side, then the gate.",
+     "One: pick the side, then the gate."
+    ],
+    [
+     "JR Shinjuku has ten ticket gates, and the wrong one means a long walk.",
+     "JR Shinjuku has 10 ticket gates, and the wrong one means a long walk."
+    ],
+    [
+     "South for buses and the airport train, east for nightlife, west for skyscraper hotels.",
+     "South for buses and the airport train, east for nightlife, west for skyscraper hotels."
+    ],
+    [
+     "Check the side before you tap out.",
+     "Check the side before you tap out."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Pick the side first",
+    "small": "10 JR gates: south, east, west"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sj_p_01.jpg"
+    ],
+    [
+     "sj_p_04.jpg"
+    ],
+    [
+     "sj_p_05.jpg"
+    ],
+    [
+     "sj_p_06.jpg"
+    ],
+    [
+     "sj_p_08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: for highway buses, use the New South gate.",
+     "Two: for highway buses, use the New South gate."
+    ],
+    [
+     "The escalator in front of it goes straight up to the bus terminal in about two minutes.",
+     "The escalator in front of it goes straight up to the bus terminal in about 2 minutes."
+    ],
+    [
+     "Every bus leaves from the fourth floor, so you never go outside.",
+     "Every bus leaves from the 4th floor, so you never go outside."
+    ],
+    [
+     "The gate is open five forty-five am to midnight. Otherwise, use the South gate.",
+     "The gate is open 5:45 am to midnight. Otherwise, use the South gate."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Highway bus: New South gate",
+    "small": "2 min up, every bus on 4F"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sj_p_12.jpg"
+    ],
+    [
+     "sj_p_14.jpg"
+    ],
+    [
+     "v_tk_18467491.mp4"
+    ],
+    [
+     "v_tk_31024383.mp4"
+    ],
+    [
+     "sj_p_13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: a free view, ten minutes from the West gate.",
+     "Three: a free view, 10 minutes from the West gate."
+    ],
+    [
+     "The Tokyo government building has two free observation decks.",
+     "The Tokyo government building has two free observation decks."
+    ],
+    [
+     "They're open nine-thirty am to ten pm.",
+     "They're open 9:30 am to 10 pm."
+    ],
+    [
+     "If one deck is closed that day, the other one is open.",
+     "If one deck is closed that day, the other one is open."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Free view: West gate",
+    "small": "2 decks, 9:30–22:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_sj_36777800.mp4"
+    ],
+    [
+     "v_sj_38788065.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shinjuku Station guide.",
+     "Comment DM for our full Shinjuku Station guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shinjuku Station: 3 things to know 🚉\nTokyo stations\n\n1️⃣ Pick the side first, then the gate\nJR Shinjuku has 10 ticket gates, and the wrong one means a long walk underground. South = long-distance buses and the airport train. East = the nightlife side (Kabukicho). West = the skyscraper hotels.\n\n2️⃣ Highway bus? Use the New South gate\nThe escalator right in front of it goes straight up to Busta Shinjuku in about 2 minutes, and every bus leaves from 4F. The gate is open 5:45–24:00; outside those hours, use the South gate and cross the road.\n\n3️⃣ A free view, 10 min from the West gate\nThe Tokyo Metropolitan Government Building has two free observation decks, 9:30–22:00 (last entry 21:30). Each one closes on two Mondays or Tuesdays a month, but the other stays open.\n\n💬 Comment DM and we'll send you our full Shinjuku Station guide (which gate for Omoide Yokocho, the Godzilla head and the Hakone train).\n📲 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos and video clips: Pexels and Wikimedia Commons (credits on our guide page).\n\n#Shinjuku #ShinjukuStation #Tokyo #JapanTravel #TokyoTips",
+ "speed": 1.1,
+ "sharp_fit": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-3-dishes-visitors-never-order",
+ "spec": "reel/specs/osaka-3-dishes-visitors-never-order.json",
+ "video": "reel/out/osaka-3-dishes-visitors-never-order.mp4",
+ "why_in_set": "v3 run 8 Dec 13:00 UTC: Osaka dishes (kitsune udon 1893 Matsubaya, kasu udon Kasuya, doteyaki at skewer bars)",
+ "judge": {
+  "J1 visuals match each sentence (Dotonbori videos, kitsune udon bowls, kasu udon incl. Kasuya Hozenji's own bowl, doteyaki skewers at a Shinsekai kushikatsu counter)": {
+   "pass": true,
+   "why": "real dish photos from Commons (ノボホショコロトソ, LingLass, MemColorLab, pelican, OiMax, 経済特区, Nesnad); Shinsekai street video dropped (child in frame); last line names no shop because the doteyaki photo is from a different Shinsekai bar"
+  },
+  "J2 facts from the guide checked 8 Dec 2026 (MAFF origin 1893 Matsubaya, ~¥650 cash only; Kasuya Hozenji ~¥800; doteyaki at kushikatsu counters, Shinsekai)": {
+   "pass": true,
+   "why": "from osaka-dishes-visitors-never-order sources"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "hands/torsos only at the counter, Dotonbori boat crowd distant"
+  }
+ }
+}
