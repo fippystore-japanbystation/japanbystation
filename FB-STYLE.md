@@ -154,6 +154,22 @@ Re-checks 7 Dec: japan-guide Ozu first-person 108 → 163 / 13 (~4×, still grow
 Progress (7 Dec): 119 usable samples from 21 pages (14 today from 4 pages; Facebook feeds again loaded only 5–7 posts per page, wheel-scroll worked after a screenshot). New learning: (1) RANKING / "the results are in" is the top recent text post on 2 pages (Time Out 54, Tokyo Cheapo 33) → candidate rule [P, 2 pages]; (2) an explicit invitation to take part ("how to name it") gave 19 comments vs ~1–3 usual (1 page, [E]); (3) vague teasers / roundups / promo links: 0–7 on 3 more pages (rule 4 now seen on 14 pages). Profile v1 stands; E24 in PERF tests ranking + pick question on our page.
 OWN PAGE 7 Dec: 16 followers (+2). Text posts 0–7 views (fb-gomasaba-1 7, fb-ekimae-2 6, fb-otaru-1 6 / 1 click). FB items that reach people are still only Reels (~190–300 views each). DECISION of 29 Nov stands (re-run A/B/C at ≥ 200 followers).
 
+- 8 Dec · japan-guide.com (104K, usual ~20–55) · dated status "Kyoto's autumn leaves reached the LAST day of their overall best viewing today" + photos (~2 days) · 103 / 4 / 7 · ~3× usual → "last day / ending now" is a strong flavour of the dated-status hook (3rd status hit this week on this page)
+- 8 Dec · Tokyo Cheapo (141K, usual ~15–60) · "Move over <famous drink>, <lesser-known one> is here" + 5-s clips (hours old) · no count yet · re-check 10 Dec (contrast with a famous thing, food)
+- 8 Dec · Tokyo Cheapo · "New video!" + YouTube card (skip tourist traps, real recommendations) · no visible count · dead (link card, 5th time)
+- 8 Dec · Tokyo Weekender (272K; first sample since 24 Nov) · newest visible posts are from Sept: sponsored "best things to do in <valley>, 90 min from Tokyo" link card 49; sponsored gift list 362 / 10 (probably boosted); news obituary 13 · page posts rarely now → drop from sampling
+- 8 Dec · JRailPass (11K; NEW page, rail-pass seller) · dated practical "<Snow Festival> is <dates>, and for those 8 days hotels go fast" · ~0 visible reactions
+- 8 Dec · JRailPass · rule hook "Shopping tax-free? Don't open that bag before the airport" + 31 s video + link · ~0
+- 8 Dec · JRailPass · "If your last trip was before <year>, some rules have changed" + 56 s video · ~0
+- 8 Dec · JRailPass · "Waiting for the blossom forecast before you book? That's how people end up without a hotel" (labelled AI content) · ~0
+- 8 Dec · JRailPass · pain contrast "Came for the leaves. Got 47 strangers in the photo." (labelled AI content) · ~0
+- 8 Dec · Time Out Tokyo (243K, usual ~10–50) · PRICE CONTRAST: Tokyo coffee is pricey → cheaper foreign chains as the alternative (3 h) · no count yet · re-check 10 Dec
+- 8 Dec · Time Out Tokyo · character teaser "Catch <3 characters>" + link (7 h) · no count yet (teaser style, rule 4 predicts low)
+- 8 Dec · Time Out Tokyo · carol-line teaser "O Christmas tree…" + link (9 h) · no count yet
+Re-checks 8 Dec: japan-guide Minoh "past best but good near the station" 115 → 119 / 8; depachika video 280 → 289 / 22; Time Out comic-con "is back" 14 → 37 (~1.5× usual after 2 days); Tokyo Cheapo Christmas film-quote Reel 70 → 77 / 13; "the results are in" 33 (flat); JapanTravel "one stop early" 521 → 523 (flat at ~4 weeks), prison 317 → 320 / 31 / 36; JapanTravel no new post since 2 Dec.
+Progress (8 Dec): 131 usable samples from 22 pages (12 today from 5 pages; 1 new page, JRailPass). New learning: (1) the JRailPass page writes in almost exactly our Profile v1 hook styles (pain contrast, dated "hotels go fast", "don't do X before the airport") and gets ~0 on all 5 → on a small, seller-type Page the hook style does not create reach; distribution (Reels, followers) comes first. This matches our own P2 (≈ 69 text posts, 0–32 views). (2) "last day of best viewing" = urgency flavour of the dated status (japan-guide ~3×). Profile v1 stands; no new rule promoted.
+OWN PAGE 8 Dec: 16 followers (+0, first flat day since 29 Nov). No FB Reel since 7 Dec 10:44 MYT (cross-post step disabled 7 Dec). New text posts 0–2 views. DECISION of 29 Nov stands (re-run A/B/C at ≥ 200 followers); the text-style test cannot move while the Page gets no Reels.
+
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.
 

@@ -11,10 +11,10 @@ Method note: IG grids only render in the built-in browser after a screenshot; vi
 | 2 | @tokyocheapo | 299K | Tokyo news/tips publisher | 7 Dec |
 | 3 | @tabimawari | 34K | small creator / trip planner (Osaka/Kansai often) | 7 Dec |
 | 4 | @japan_walker_ | 2.1M | big visual account | 7 Dec |
-| 5 | @paolofromtokyo | 167K | creator, Tokyo (1 Reel since Sept → candidate to drop) | 30 Nov |
-| 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check; 3 Dec still none → check weekly only) | 3 Dec |
-| 7 | @visitjapanjp | 665K | official tourism (many Reels look boosted) | 3 Dec |
-| 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 6 Dec |
+| 5 | @paolofromtokyo | 167K | creator, Tokyo (1 Reel since Sept; 8 Dec grid would not render → DROP from rotation unless Ling wants it) | 8 Dec (not loaded) |
+| 6 | @abroadinjapan | 456K | creator (no new Reel since 25 Nov check; 3 + 8 Dec still none → check weekly only) | 8 Dec |
+| 7 | @visitjapanjp | 668K | official tourism (many Reels look boosted) | 8 Dec |
+| 8 | @tokyo.explores | 1.5M | aggregator, Tokyo (same network as @japan.explores, shares reposts) | 8 Dec |
 | 9 | @japantravelcom | 393K | publisher + creator collabs | 6 Dec |
 | 10 | @mainichilatte | 28.8K | small creator (Jess), Tokyo/Osaka cute + food | 6 Dec |
 | 11 | @kfclovesyou | 23K | small creator (Kirstie), Japan food with prices; often collabs with @japan.explores | 6 Dec |
@@ -70,6 +70,12 @@ Handles marked "verify" come from web lists and haven't been opened yet; replace
 - 7 Dec · @japan_walker_ (2.1M) · recent median ~115K (3 pinned excluded) · DgeXip4x7pF 358K (~3×) = the SAME lesser-known temple (Kyorinbo, Shiga) at peak, place name + one line + "please follow / share" · DgjKVEDRL7w 250K (~2.2×) · newest DgpRJ5GRiHw 15.9K (young) · learning: the same little-known place won on 2 big accounts in the same week → a dated "peak right now" for a place most people haven't heard of (PERF E23).
 - 7 Dec · @tokyocheapo (299K) · median ~72K · Christmas-markets Reel DgbowHBTh9n 20.6K → 43.7K (~0.6×, still below usual) · new DgpMZLiSXiA 12.3K (hours old) = "Sometimes Tokyo is unexpected" + a weekend-only art balloon explained (what, where, which dates, why) + "did you spot it?" · too young to judge.
 - 7 Dec · @tabimawari (34K) · median ~5K · no new outlier: newest DghwjzVt1iI 1.7K, DgX7Ky2onZ1 5.4K; Kifune "away from the busiest spots" now 166K (~30×).
+
+- 8 Dec · @visitjapanjp (668K) · grid median ~260K, newest 3 below it (29.9K young, 131K, 105K) · top DgKKISiwYpH 394K = "Did you know Japan has one of Asia's largest <festival>?" + 2-line what/where + 📍 + photo credit, but only ~716 likes on 394K views (≈ 0.2%) → reach looks paid/boosted; no format learning beyond "did you know + superlative fact".
+- 8 Dec · @abroadinjapan (456K) · still no new Reel since the 25 Nov check (grid = pinned old hits 9.8M / 1.9M / 657K) → weekly only.
+- 8 Dec · @tokyo.explores (1.5M) · recent median ~64K · Dgo1l8ZCq8- 116K (~1.8×, 2 days) = AI-made "what <video game> would look like in Tokyo" + "have you played it? tell us in the comments" (pop-culture mashup + easy comment prompt; not our lane) · lowest DgnIWAePfEC 16K. No practical-format outlier this week.
+- 8 Dec · @paolofromtokyo · Reels grid did not render (2 tries) → skipped; propose dropping from rotation (1 Reel since Sept).
+- 8 Dec · OWN-ACCOUNT note for the producers: "Otaru in winter: 3 tips before you go" 7,364 / 323 saves / 301 shares in 21 h (our #1 by 2×) and "Sapporo this winter: 3 things I wish I knew" 18.2 s watch. Both = ONE winter place + 3 tips; the second adds first-person. Nothing a competitor did this week beat that formula in our lane.
 
 ## Patterns seen (need ≥ 2 accounts before calling it a pattern)
 - Timely/seasonal "is back / this week / dates inside" beats evergreen (Tokyo Cheapo 2/2 top Reels + FB; mainichilatte dated event 3×; our own Christmas-markets Reel 817). PATTERN (26 Nov).
