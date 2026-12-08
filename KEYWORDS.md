@@ -2,6 +2,7 @@
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
 ## Autocomplete refresh 7 Dec 2026 (google.com en/US, first SEO run of the day)
+- 9 Dec autocomplete gl=us: "shin osaka to" → kyoto / tokyo shinkansen / tokyo / hiroshima / namba station / kyoto station / shinagawa shinkansen / hakata shinkansen / dotonbori · high · all covered except hakata shinkansen = NEW TOPICS line (NEW REGIONS). "hiroshima station" → to miyajima island / to peace memorial park / to atomic bomb dome / luggage storage / hotels / to airport / to miyajimaguchi / shops / map / to tokyo · med · covered by hiroshima-station-which-exit, -luggage-storage, hiroshima-miyajima-one-day, hiroshima-airport-to-city-limousine-bus
 - shin osaka to: kyoto / tokyo / hiroshima / tokyo shinkansen / shinagawa / kyoto station / namba station / shinagawa shinkansen · high · kyoto ✓ (shin-osaka-to-kyoto-station), tokyo ✓ (tokyo-to-kyoto-osaka-shinkansen), namba = NEW TOPICS line (WORK ORDER), hiroshima = NEW TOPICS line (NEW REGIONS)
 - osaka to kyoto: train / bullet train / train time / shinkansen / distance / bullet train time / train cost / time · high · osaka-to-kyoto-which-train ✓ (GSC 24 h "osaka to kyoto" 6 / 16.5, "osaka to kyoto train" 5 / 22.8)
 - kyoto station: map / to osaka station / hotels / to arashiyama / luggage storage / shinkansen / to nara station / to tokyo station · med · all covered (which-exit, coin lockers, arashiyama, nara-station-jr-or-kintetsu)
