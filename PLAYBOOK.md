@@ -561,3 +561,7 @@ EVERY SEO RUN:
 - Home: "Popular right now" right under the hero (1 big + 4 small). Edit FEATURED in build.py each season (first = big card), following the Reels data.
 - Guide body text 19px on desktop, line-height 1.72, short paragraphs. Never dense walls of text.
 - Next: designed covers (same style as Reel covers) for article thumbnails — Ling OK'd.
+
+## KLOOK WHERE IT HELPS — Ling 8 Dec 12:52
+- Every NEW or updated guide (and every page a v3 Reel points to) gets a BOOK entry in build.py with 2–4 Klook options that match what the reader is deciding on that page (day tour, transfer, lift ticket/lesson, hotels in that area, eSIM). Plain Klook URLs (Drive switches them). Honest one-line reason each. Never in IG/FB captions or Reel videos.
+- Travelpayouts Drive: Switch Links ON; Targeted Offers, keyword links, inserted recommendations OFF (brand). Never press "Enable all".
