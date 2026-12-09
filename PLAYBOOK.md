@@ -582,4 +582,5 @@ EVERY SEO RUN:
   - Lake Shikaribetsu igloo village (ice bar, open-air bath on the ice) — 2027 dates not out yet (2026: 24 Jan–15 Mar); check first.
   - Otaru Snow Light Path 6–13 Feb 2027; Sapporo Snow Festival 4–11 Feb 2027 (Reel mid-January).
   - Ice fishing for smelt on frozen Lake Abashiri (gear and tempura kit for rent).
+  - Every page made for these (Ling 9 Dec 11:32) gets Klook options in build.py BOOK, e.g. Yoichi distillery tour, Tomamu shuttle bus (activity 82816), Shikotsu ice festival day tour, drift ice tour from Sapporo, Niseko shuttle bus (activity 82391), lift + rental. On the page only, never in Reels or captions.
   - Still to check before use: Royce Chocolate World at New Chitose, Sapporo Beer Museum, Shiroi Koibito Park (Ling's favourite), Lake Toya winter illumination tunnel.
