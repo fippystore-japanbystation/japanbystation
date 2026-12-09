@@ -115,3 +115,11 @@ Relative interest: osaka station ≈ 50 (falling from 100 to ~30 over the year) 
 
 ## Autocomplete 26 Nov (SEO audit 26 Nov run 3)
 - tokyo station hotel / map / to narita airport / to haneda airport / shinkansen / to kyoto station / character street / to shinjuku station / restaurants / luggage storage · autocomplete · high · tokyo-airport-which-train (Narita/Haneda), G03 food + G04 luggage + H01 hub queued; character street → TOPICS SEO line added
+
+## Autocomplete 10 Dec (SEO audit 10 Dec run 1, gl=us)
+- tokyo station marunouchi north exit / south exit / central exit / north exit map · autocomplete + GSC (pos 7–31) · med · tokyo-station-which-exit (FAQ 5 added 10 Dec) · watch
+- tokyo station exit map / exit for imperial palace / exit for shinkansen / exit with elevator · autocomplete · high · tokyo-station-which-exit (map, palace, Shinkansen ✓); elevator = none → TOPICS SEO line
+- arima onsen day trip from osaka / or overnight / itinerary / from kobe · autocomplete · med · arima-onsen-day-bath-or-overnight ✓
+- akashi fish market / opening hours / osaka · autocomplete · med · akashi-uonotana-at-2pm (seo_title now leads "Akashi Fish Market")
+- mt rokko night view / kobe night view / entrance fee · autocomplete · low-med · mount-rokko-night-view-back-to-osaka ✓
+- new year in tokyo 2026 / 2027 / or osaka / what to do · autocomplete · med (seasonal) · new-year-in-tokyo-2026-2027 ✓
