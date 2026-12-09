@@ -959,6 +959,10 @@
   "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
   "title": "Hankyu or Hanshin Umeda Food Hall? Hanshin for ¥187 Ikayaki, Hankyu for This Week's Sweets"
  },
+ "AKASHI": {
+  "url": "https://japanbystation.com/akashiyaki-vs-osaka-takoyaki",
+  "title": "Akashiyaki vs Osaka Takoyaki: Same Octopus, Opposite Idea (Dip It in Broth, 15 Min from Kobe)"
+ },
  "FURANO": {
   "url": "https://japanbystation.com/furano-in-winter-from-sapporo",
   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk"
@@ -983,9 +987,17 @@
   "url": "https://japanbystation.com/kishiwada-half-day-from-namba",
   "title": "Kishiwada From Namba: Worth Half a Day? Yes, 26 Minutes and ¥540 to a Castle Town"
  },
+ "KOBEBEEF": {
+  "url": "https://japanbystation.com/kobe-beef-8000-yen-lunch-or-dinner",
+  "title": "Kobe Beef for ¥8,000: Lunch or Dinner? Same Shop, 120 g at Lunch or 150 g at Dinner"
+ },
  "KITANO": {
   "url": "https://japanbystation.com/kobe-kitano-and-waterfront-in-one-day",
   "title": "Kobe Kitano and the Waterfront in One Day: Yes, If Lunch Starts by Noon (Downhill All the Way, Back in Osaka in 25 Minutes)"
+ },
+ "NADA": {
+  "url": "https://japanbystation.com/nada-sake-two-breweries-after-lunch",
+  "title": "Nada Sake: Two Breweries After Lunch? Yes, If You're in Sumiyoshi by 14:30 (Not on a Tuesday)"
  },
  "OTEMON": {
   "url": "https://japanbystation.com/osaka-castle-which-side-to-stay",
