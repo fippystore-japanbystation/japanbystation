@@ -1,0 +1,14 @@
+{
+ "station": "Shin-Osaka Station",
+ "city": "Osaka",
+ "subtitle": "Shinkansen · JR · Midosuji · destination first",
+ "rows": [
+  {"to": "Midosuji to Umeda · Namba", "sub": "Metro North-east gate", "line": "Shinkansen", "line_color": "#F08300", "exit": "Central", "note": "183 m · about 4 min · lift"},
+  {"to": "Midosuji, step-free", "sub": "Slope down to Metro Naka gate", "line": "Shinkansen", "line_color": "#F08300", "exit": "South", "note": "About 260 m · lift + slope"},
+  {"to": "JR Kyoto Line · Haruka", "sub": "Stay inside, no exit needed", "line": "Shinkansen", "line_color": "#F08300", "exit": "Transfer", "note": "Ticket covers it? check"},
+  {"to": "JR Highway Bus stop", "sub": "Under the Shinkansen tracks", "line": "Midosuji", "line_color": "#E5171F", "exit": "6", "note": "From Metro Naka gate"},
+  {"to": "Washington Plaza · MyStays", "sub": "Metro South gate side", "line": "Midosuji", "line_color": "#E5171F", "exit": "7", "note": "Hotels south of station"}
+ ],
+ "tips": ["Shinkansen gates + JR East exit: 3F · Midosuji gates: 2F"],
+ "checked": "9 Dec 2026"
+}
