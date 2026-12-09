@@ -1,0 +1,213 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "furano-winter-3-stops",
+ "keyword": "FURANO",
+ "guide": "furano-in-winter-from-sapporo",
+ "emph": [
+  "Furano Winery",
+  "butter",
+  "ice cream",
+  "Ningle Terrace",
+  "dusk"
+ ],
+ "pronounce": [
+  "Furano",
+  "Ningle",
+  "Hokkaido",
+  "Sapporo"
+ ],
+ "promise": "Furano in winter, three stops: Furano Winery (free tasting 20+, Furano No. 2 red and wild mountain grape wine, grape juice for kids, views over the snowy town; Ling: a really good stop); Furano Cheese Factory (make butter or ice cream in a short class, wood-fired pizza with their own mozzarella, closes 16:00 in winter); Ningle Terrace at dusk (wooden craft shops in a forest by the New Furano Prince Hotel, lights on as it gets dark around 4 pm; one of our favourite spots).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Furano this winter:",
+   "3 stops",
+   "we loved"
+  ]
+ },
+ "cover": {
+  "title": "Furano this winter:|3 stops|we loved",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_fur_6507556.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_fur_28946797.mp4"
+    ],
+    [
+     "v_fur_15686403.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Furano this winter? Three stops we loved.",
+     "Going to Furano this winter? 3 stops we loved."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_fur_2611444.mp4"
+    ],
+    [
+     "v_fur_5537823.mp4"
+    ],
+    [
+     "v_fur_8764999.mp4"
+    ],
+    [
+     "v_fur_6356806.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Furano Winery.",
+     "One: Furano Winery."
+    ],
+    [
+     "On a hill above the town, you can taste local wines for free if you're twenty or over.",
+     "On a hill above the town, you can taste local wines for free if you're 20 or over."
+    ],
+    [
+     "Try their own Furano Number Two red, and the wild mountain grape wine.",
+     "Try their own Furano No. 2 red, and the wild mountain grape wine."
+    ],
+    [
+     "Kids get grape juice, and the view over the snowy town is beautiful. It was a really good stop for us.",
+     "Kids get grape juice, and the view over the snowy town is beautiful. It was a really good stop for us."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Furano Winery",
+    "small": "free tasting (20+), 9:00–17:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_fur_15897585.mp4"
+    ],
+    [
+     "v_fur_5060079.mp4"
+    ],
+    [
+     "v_fur_6221682.mp4"
+    ],
+    [
+     "v_fur_10802656.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Furano Cheese Factory.",
+     "Two: Furano Cheese Factory."
+    ],
+    [
+     "Five minutes by taxi from the station, you can make your own butter or ice cream in a short class.",
+     "Five minutes by taxi from the station, you can make your own butter or ice cream in a short class."
+    ],
+    [
+     "Then have a wood-fired pizza made with their own mozzarella.",
+     "Then have a wood-fired pizza made with their own mozzarella."
+    ],
+    [
+     "In winter it closes at four, so go early in the day.",
+     "In winter it closes at 4 pm, so go early in the day."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Cheese Factory",
+    "small": "make butter or ice cream, until 16:00"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_fur_6498270.mp4"
+    ],
+    [
+     "v_fur_5127886.mp4"
+    ],
+    [
+     "v_fur_6507556.mp4"
+    ],
+    [
+     "v_fur_6650228.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Ningle Terrace at dusk.",
+     "Three: Ningle Terrace at dusk."
+    ],
+    [
+     "Little wooden craft shops along a path in the forest, next to the New Furano Prince Hotel.",
+     "Little wooden craft shops along a path in the forest, next to the New Furano Prince Hotel."
+    ],
+    [
+     "It's dark by four, and that's when the lights come on.",
+     "It's dark by 4 pm, and that's when the lights come on."
+    ],
+    [
+     "It's one of our favourite spots in Hokkaido.",
+     "It's one of our favourite spots in Hokkaido."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Ningle Terrace at dusk",
+    "small": "shops about 12:00–20:45"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_fur_14461071.mp4"
+    ],
+    [
+     "v_fur_29263635.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Furano winter guide.",
+     "Comment DM for our full Furano winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Furano this winter: 3 stops we loved 🍷🧀🌲\nHokkaido this winter\n\n1️⃣ Furano Winery\nFree tasting on a hill above town (20+ only). Try their own Furano No. 2 red and the wild mountain grape wine. Grape juice for kids and drivers. 9:00–17:00.\n\n2️⃣ Furano Cheese Factory\n5 min by taxi from Furano Station. Make your own butter or ice cream in a short class, then have a wood-fired pizza with their own mozzarella. Closes 16:00 in winter.\n\n3️⃣ Ningle Terrace at dusk\nWooden craft shops on a forest path by the New Furano Prince Hotel. It's dark by about 4 pm, and that's when the lights come on.\n\n💬 Comment DM and we'll send you our full Furano winter guide (getting there without a direct train, eating with a group, year-end closures).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Video clips: Pexels.\n\n#Furano #Hokkaido #Sapporo #JapanWinter #NingleTerrace"
+}

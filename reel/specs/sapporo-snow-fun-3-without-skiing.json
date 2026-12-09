@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-snow-fun-3-without-skiing",
+ "keyword": "SNOWFUN",
+ "guide": "sapporo-snow-fun-without-skiing",
+ "emph": [
+  "snow park",
+  "snowmobile",
+  "free",
+  "Takino"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Fukuzumi",
+  "Takino",
+  "Makomanai",
+  "Hokkaido"
+ ],
+ "promise": "Don't ski? Three ways to play in Sapporo's snow: Dome Snow Zone at Sapporo Dome (from 19 Dec 2026 to 28 Feb 2027, 10:00–16:00, 10 min walk from Fukuzumi Station, entry ¥2,200 incl. sledding, snow rafting ¥1,000, snow wear rental); a snowmobile tour (hotel pick-up, jacket/boots/helmet provided, no licence needed, lamb BBQ option); Takino Snow World (free entry, free snowshoes, 30 min bus from Makomanai, 200 m tube course opens once there's enough snow).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Don't ski?",
+   "3 ways to play",
+   "in Sapporo's snow"
+  ]
+ },
+ "cover": {
+  "title": "Don't ski?|3 ways to play|in Sapporo's snow",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_snow_30242862.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_snow_30242862.mp4"
+    ],
+    [
+     "v_snow_35041282.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Don't ski? Three ways to play in Sapporo's snow.",
+     "Don't ski? 3 ways to play in Sapporo's snow."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_snow_30242847.mp4"
+    ],
+    [
+     "v_snow_30242854.mp4"
+    ],
+    [
+     "v_snow_19948476.mp4"
+    ],
+    [
+     "v_snow_30242858.mp4"
+    ],
+    [
+     "v_snow_30242854b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a snow park in the city.",
+     "One: a snow park in the city."
+    ],
+    [
+     "From the nineteenth of December, Sapporo Dome opens a snow park, a ten-minute walk from Fukuzumi subway station.",
+     "From 19 December, Sapporo Dome opens a snow park, a 10-minute walk from Fukuzumi subway station."
+    ],
+    [
+     "Entry is about two thousand yen, and sledding is included.",
+     "Entry is about ¥2,200, and sledding is included."
+    ],
+    [
+     "Add a snow rafting ride for a thousand yen. You can rent snow wear there too.",
+     "Add a snow rafting ride for ¥1,000. You can rent snow wear there too."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Snow park in the city",
+    "small": "Dome Snow Zone, from 19 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_snow_6178161.mp4"
+    ],
+    [
+     "v_snow_6741285.mp4"
+    ],
+    [
+     "v_snow_15493485.mp4"
+    ],
+    [
+     "v_snow_4586155.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: ride a snowmobile.",
+     "Two: ride a snowmobile."
+    ],
+    [
+     "Tours pick you up from your Sapporo hotel and lend you the jacket, boots and helmet.",
+     "Tours pick you up from your Sapporo hotel and lend you the jacket, boots and helmet."
+    ],
+    [
+     "You follow a guide through the snowy hills, and you don't need a licence.",
+     "You follow a guide through the snowy hills, and you don't need a licence."
+    ],
+    [
+     "Hungry? Add the lamb barbecue in the snow.",
+     "Hungry? Add the lamb barbecue in the snow."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Snowmobile",
+    "small": "hotel pick-up, gear included"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_snow_30144011.mp4"
+    ],
+    [
+     "v_snow_35975722.mp4"
+    ],
+    [
+     "v_snow_10663698.mp4"
+    ],
+    [
+     "v_snow_30242864.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Takino Snow World, for free.",
+     "Three: Takino Snow World, for free."
+    ],
+    [
+     "A big park with tube slides, about thirty minutes by bus from Makomanai Station.",
+     "A big park with tube slides, about 30 minutes by bus from Makomanai Station."
+    ],
+    [
+     "Entry is free, and you can borrow snowshoes for free.",
+     "Entry is free, and you can borrow snowshoes for free."
+    ],
+    [
+     "The long two hundred metre slide opens once there's enough snow, so check before you go.",
+     "The long 200 m slide opens once there's enough snow, so check before you go."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Takino Snow World",
+    "small": "free entry, 9:00–16:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_snow_6975813.mp4"
+    ],
+    [
+     "v_snow_11272975.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo snow guide.",
+     "Comment DM for our full Sapporo snow guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Don't ski? 3 ways to play in Sapporo's snow ❄️🛷\nHokkaido this winter\n\n1️⃣ A snow park in the city\nDome Snow Zone at Sapporo Dome, 19 Dec – 28 Feb, 10:00–16:00. 10 min walk from Fukuzumi Station (Toho Line). Entry about ¥2,200 with sledding; snow rafting ¥1,000 a ride; snow wear rental on site.\n\n2️⃣ Ride a snowmobile\nTours pick you up from your Sapporo hotel and lend you the jacket, boots and helmet. No licence needed. Add the lamb barbecue in the snow.\n\n3️⃣ Takino Snow World, free\nAbout 30 min by bus from Makomanai Station. Free entry, free snowshoes, tube slides. The long 200 m slide opens once there's enough snow.\n\n💬 Comment DM and we'll send you our full Sapporo snow guide (what to wear, which one for small kids, the new ski shuttle bus).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Video clips: Pexels.\n\n#Sapporo #Hokkaido #JapanWinter #Snowmobile #HokkaidoWinter"
+}
