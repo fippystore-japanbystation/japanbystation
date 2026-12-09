@@ -1,0 +1,20 @@
+{
+ "slug": "ueno-station-3-things",
+ "spec": "reel/specs/ueno-station-3-things.json",
+ "video": "reel/out/ueno-station-3-things.mp4",
+ "why_in_set": "v3 run 9 Dec ~18:00 MYT: Ueno Station 3 things (Park gate for zoo/museums, Skyliner = separate Keisei station 300 m, suitcase = Central gate)",
+ "judge": {
+  "J1 visuals match each sentence (Ameyoko by the station, Park exit, zoo entrance, museum interior, Keisei Ueno entrance/crossing/gates, Skyliner train, Central gate, Shinobazu entrance, platform, Park exit building)": {
+   "pass": true,
+   "why": "all Ueno; clip-to-words map checked on the final render"
+  },
+  "J2 facts from sources checked this run (GO TOKYO Ueno Zoo, Keisei Skyliner Ueno page) + guide (JR East station maps, 7 Dec)": {
+   "pass": true,
+   "why": "zoo ~5 min from Park exit, ¥600, closed Mondays; Skyliner 41 min ¥2,470; Keisei ~300 m, Shinobazu no step-free route, Central/Park/Iriya lifts (guide)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds at distance / backs; walker at Keisei entrance small, side-on"
+  }
+ }
+}

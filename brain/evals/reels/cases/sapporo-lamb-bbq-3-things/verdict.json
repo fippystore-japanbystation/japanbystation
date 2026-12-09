@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-lamb-bbq-3-things",
+ "spec": "reel/specs/sapporo-lamb-bbq-3-things.json",
+ "video": "reel/out/sapporo-lamb-bbq-3-things.mp4",
+ "why_in_set": "v3 run 9 Dec ~18:00 MYT: Sapporo jingisukan 3 things (Daruma at 17:00 opening, meat on top / veg on rim + smoky, 4·4 branch at lunch)",
+ "judge": {
+  "J1 visuals match each sentence (Daruma counter, Susukino at night, jingisukan dome pans with meat on top and veg on rim, smoke, Susukino street for the 4·4 branch, lamb set)": {
+   "pass": true,
+   "why": "hook = snowy Sapporo night video then raw lamb on the pan; no generic city footage"
+  },
+  "J2 facts from sources checked this run (GLTJP Daruma main: 17:00–5:00 daily, ¥1,280, cards, queue at opening; Tabelog Daruma 4·4: 11:30–23:00 daily, cards) + guide (4 Dec)": {
+   "pass": true,
+   "why": "'since 1954' and '1 min from Susukino Station' from the guide (Visit Sapporo)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "diners in Daruma photo far and blurred; pedestrians at distance"
+  }
+ }
+}

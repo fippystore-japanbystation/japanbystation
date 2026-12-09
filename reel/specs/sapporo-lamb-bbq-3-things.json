@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "slug": "sapporo-lamb-bbq-3-things",
+ "keyword": "JINGISUKAN",
+ "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+ "music": "m_japansnacks.mp3",
+ "emph": [
+  "opens",
+  "on top",
+  "lunch"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Susukino",
+  "Daruma"
+ ],
+ "promise": "Sapporo jingisukan (grilled mutton/lamb), three things: go to Daruma's main branch in Susukino at 17:00 opening (mutton since 1954, ¥1,280 a plate, open to 5:00 every day, popular so queues: line up at opening); eat it right: meat on top of the domed pan, onions and bean sprouts round the rim catch the juices, dip in the sauce; it's smoky; queue too long: Daruma 4·4 branch a minute from Susukino Station, 11:30–23:00 every day, cards accepted at both. Sources checked 9 Dec 2026: GLTJP Daruma main branch listing (17:00–5:00, no closing days, ¥1,280, cards, queue at opening), Tabelog Daruma 4·4 (11:30–23:00, open daily, cards); guide checked 4 Dec (Visit Sapporo).",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo's lamb BBQ:",
+   "3 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo's lamb BBQ:|3 things|to know",
+  "category": "SAPPORO FOOD",
+  "color": "sun",
+  "clip": "jg_pel.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150441.mp4",
+     0.5
+    ],
+    [
+     "jg_tsuki.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Eating Sapporo's famous lamb barbecue? Three things first.",
+     "Eating Sapporo's famous lamb barbecue? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "jg_daruma.jpg"
+    ],
+    [
+     "jg_susu2.jpg"
+    ],
+    [
+     "jg_susu5.jpg"
+    ],
+    [
+     "jg_rf1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go at five, when Daruma opens.",
+     "One: go at 5 pm, when Daruma opens."
+    ],
+    [
+     "Daruma's main branch in Susukino has grilled mutton since nineteen fifty-four, about twelve hundred and eighty yen a plate.",
+     "Daruma's main branch in Susukino has grilled mutton since 1954, about ¥1,280 a plate."
+    ],
+    [
+     "It's open until five in the morning, but it's popular, so expect a queue.",
+     "It's open until 5 am, but it's popular, so expect a queue."
+    ],
+    [
+     "Line up when it opens for the shortest wait.",
+     "Line up when it opens for the shortest wait."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Go at 5 pm, when it opens",
+    "small": "Daruma, about ¥1,280 a plate"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "jg_pel.jpg"
+    ],
+    [
+     "jg_kane.jpg"
+    ],
+    [
+     "jg_dp.jpg"
+    ],
+    [
+     "jg_senbon.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: meat on top, vegetables round the edge.",
+     "Two: meat on top, vegetables round the edge."
+    ],
+    [
+     "The pan is a dome, so the meat juices run down into the onions and bean sprouts.",
+     "The pan is a dome, so the meat juices run down into the onions and bean sprouts."
+    ],
+    [
+     "Then dip everything in the sauce.",
+     "Then dip everything in the sauce."
+    ],
+    [
+     "Heads-up: it gets smoky, so don't wear your best coat.",
+     "Heads-up: it gets smoky, so don't wear your best coat."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Meat on top, veg on the edge",
+    "small": "it gets smoky"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "jg_susu4.jpg"
+    ],
+    [
+     "jg_susu3.jpg"
+    ],
+    [
+     "jg_rf2.jpg"
+    ],
+    [
+     "jg_matsuo.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: queue too long? Go at lunch instead.",
+     "Three: queue too long? Go at lunch instead."
+    ],
+    [
+     "Daruma's four-four branch, a minute from Susukino Station, opens at eleven thirty.",
+     "Daruma's 4·4 branch, a minute from Susukino Station, opens at 11:30."
+    ],
+    [
+     "It's open until eleven at night, every day.",
+     "It's open until 11 pm, every day."
+    ],
+    [
+     "Both branches take cards, so you don't need cash.",
+     "Both branches take cards, so you don't need cash."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Long queue? Go at lunch",
+    "small": "4·4 branch, 11:30–23:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150437.mp4",
+     0.5
+    ],
+    [
+     "jg_susu1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo food guide.",
+     "Comment DM for our full Sapporo food guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo's lamb BBQ: 3 things to know 🐑🔥\nHokkaido this winter\n\n1️⃣ Go at 5 pm, when Daruma opens\nDaruma's main branch in Susukino has grilled mutton since 1954, about ¥1,280 a plate. Open until 5 am every day, but expect a queue. Line up at opening for the shortest wait.\n\n2️⃣ Meat on top, vegetables round the edge\nThe pan is a dome, so the juices run down into the onions and bean sprouts. Dip everything in the sauce. It gets smoky, so skip your best coat.\n\n3️⃣ Queue too long? Go at lunch\nDaruma's 4·4 branch, a minute from Susukino Station, is open 11:30–23:00 every day. Both branches take cards.\n\n📲 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo food guide (miso ramen worth a subway ride, triple-fried chicken, soft serve in the snow and the late-night parfait).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video: Pexels. 📷 Photos via Wikimedia Commons: Savannah Rivka (CC BY-SA 4.0), Raita Futo (CC BY 2.0), Douglas Perkins (CC0), Gpx-evo (CC0 / CC BY-SA 3.0), pelican (CC BY-SA 2.0), Miyuki Meinaka (CC BY-SA 4.0), Totti (CC BY-SA 4.0), sodai gomi (CC BY 2.0), Choi2451 (CC BY-SA 4.0), Masoud Akbari (CC BY-SA 3.0), Purity Standard (CC BY 2.0).\n\n#Sapporo #Hokkaido #Jingisukan #SapporoFood #JapanWinter"
+}

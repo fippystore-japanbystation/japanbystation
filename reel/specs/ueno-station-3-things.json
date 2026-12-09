@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain number",
+ "slug": "ueno-station-3-things",
+ "keyword": "UENOEXIT",
+ "guide": "ueno-station-which-exit",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "Park",
+  "Skyliner",
+  "Central"
+ ],
+ "pronounce": [
+  "Ueno",
+  "Keisei",
+  "Shinobazu",
+  "Iriya",
+  "Narita"
+ ],
+ "promise": "Ueno Station, three things: zoo and museums = JR Park gate (zoo ~5 min, 9:30–17:00, last entry 1 h before, closed Mondays, ¥600; Tokyo National Museum ~10 min, closed Mondays); the Skyliner leaves from Keisei Ueno, a separate station ~300 m across the road, allow 10 min, 41 min to Narita T2·3 for ¥2,470; big suitcase = Central gate (lifts to every platform; Shinobazu gate nearest Keisei has no step-free route; Park and Iriya gates also have lifts). Sources checked 9 Dec 2026: GO TOKYO Ueno Zoo, Keisei Skyliner access page; guide checked 7 Dec (JR East station maps).",
+ "series": "Tokyo stations",
+ "hook": {
+  "tag": "TOKYO",
+  "lines": [
+   "Ueno Station:",
+   "3 things",
+   "to know"
+  ]
+ },
+ "cover": {
+  "title": "Ueno Station:|3 things|to know",
+  "category": "UENO, TOKYO",
+  "color": "mint",
+  "clip": "ue_park4.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_ue_35302624.mp4",
+     1.0
+    ],
+    [
+     "ue_park4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Ueno Station: three things to know before you go.",
+     "Ueno Station: 3 things to know before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ue_park1.jpg"
+    ],
+    [
+     "ue_zoo1.jpg"
+    ],
+    [
+     "ue_tnm2.jpg"
+    ],
+    [
+     "ue_park2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: for the zoo and the museums, use the Park gate.",
+     "One: for the zoo and the museums, use the Park gate."
+    ],
+    [
+     "The zoo is about five minutes away, and costs six hundred yen.",
+     "The zoo is about 5 minutes away, and costs ¥600."
+    ],
+    [
+     "The Tokyo National Museum is about ten minutes on foot.",
+     "The Tokyo National Museum is about 10 minutes on foot."
+    ],
+    [
+     "Both close on Mondays, so check the day before you go.",
+     "Both close on Mondays, so check the day before you go."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Zoo and museums: Park gate",
+    "small": "zoo 5 min, closed Mondays"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ue_ks2.jpg"
+    ],
+    [
+     "ue_ks3.jpg"
+    ],
+    [
+     "ue_ks1.jpg"
+    ],
+    [
+     "ue_ks5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the Skyliner leaves from a different station.",
+     "Two: the Skyliner leaves from a different station."
+    ],
+    [
+     "Keisei Ueno is about three hundred metres from JR, across the road.",
+     "Keisei Ueno is about 300 m from JR, across the road."
+    ],
+    [
+     "So allow ten minutes for the change, not two.",
+     "So allow 10 minutes for the change, not 2."
+    ],
+    [
+     "From there, the Skyliner reaches Narita Airport in forty-one minutes, for two thousand four hundred and seventy yen.",
+     "From there, the Skyliner reaches Narita Airport in 41 minutes, for ¥2,470."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Skyliner: a separate station",
+    "small": "300 m away, allow 10 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ue_cen1.jpg"
+    ],
+    [
+     "ue_shin2.jpg"
+    ],
+    [
+     "ue_shin1.jpg"
+    ],
+    [
+     "ue_plat.jpg"
+    ],
+    [
+     "ue_park3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: with a big suitcase, use the Central gate.",
+     "Three: with a big suitcase, use the Central gate."
+    ],
+    [
+     "The Shinobazu gate is the closest to the Skyliner, but it has no step-free route.",
+     "The Shinobazu gate is the closest to the Skyliner, but it has no step-free route."
+    ],
+    [
+     "The Central gate has lifts to every platform.",
+     "The Central gate has lifts to every platform."
+    ],
+    [
+     "So do the Park and Iriya gates, if you're going that way.",
+     "So do the Park and Iriya gates, if you're going that way."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Big suitcase: Central gate",
+    "small": "lifts to every platform"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ue_cen4.jpg"
+    ],
+    [
+     "ue_cen5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Ueno guide.",
+     "Comment DM for our full Ueno guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ueno Station: 3 things to know 🚉🐼\nTokyo stations\n\n1️⃣ Zoo and museums: use the Park gate\nUeno Zoo is about 5 min away (¥600, last entry an hour before closing). The Tokyo National Museum is about 10 min. Both close on Mondays.\n\n2️⃣ The Skyliner leaves from a different station\nKeisei Ueno is about 300 m from JR, across the road. Allow 10 min for the change. Skyliner to Narita Airport: 41 min, ¥2,470.\n\n3️⃣ Big suitcase? Use the Central gate\nThe Shinobazu gate is nearest the Skyliner but has no step-free route. Central, Park and Iriya gates have lifts to every platform.\n\n📲 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Ueno guide (Ameyoko, the deep Shinkansen platforms, lockers and food by each exit).\n➕ Follow us for more Tokyo tips.\n\n🎥 Video: Pexels. 📷 Photos via Wikimedia Commons: Nesnad (CC BY 4.0), 江戸村のとくぞう (CC BY-SA 4.0), Sahaib (CC BY 4.0), Kestrel (CC BY-SA 4.0), MaedaAkihiko (CC BY-SA 4.0 / CC0), WhisperToMe (CC0), E176 (CC BY-SA 4.0), Nick Richards (CC BY-SA 2.0), MNXANL (CC BY-SA 4.0), Syced (CC0).\n\n#Ueno #Tokyo #UenoStation #TokyoTravel #JapanTravel"
+}

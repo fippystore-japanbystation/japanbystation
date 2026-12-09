@@ -317,6 +317,9 @@ BOOK={
  "usj-tickets-what-to-book.html":[("Universal Studios Japan tickets on Klook","E-tickets for your date. USJ's own web store sells them too; either way, earlier is usually cheaper.",_KS("universal studios japan")),("USJ Express Pass on Klook","Some Express Passes come with a set entry time for Super Nintendo World.",_KS("universal studios japan express pass"))],
  "japan-esim-before-you-fly.html":[("Japan eSIM plans on Klook","Data-only plans you install at home on Wi-Fi; check the network and the daily full-speed amount.",_KS("japan esim"))],
 
+ "ueno-station-which-exit.html":[("Keisei Skyliner tickets on Klook","The fast train from Narita to Keisei Ueno, booked in English; the station counter sells it too.",_KS("skyliner")),("Hotels in Ueno on Klook","Pick the side first: Asakusa exit for the Skyliner and lifts, Park side for the museums.","https://www.klook.com/en-US/search/result/?query=ueno%20hotel"),("Japan eSIM on Klook","JR and Keisei are separate stations; live maps make the 300 m change easy.",_KS("japan esim"))],
+ "sapporo-everyday-eats-jingisukan-miso-ramen.html":[("Sapporo food tours on Klook","A Susukino evening with someone who orders the lamb barbecue and ramen with you.",_KS("sapporo food tour")),("Hotels in Sapporo on Klook","Stay near Susukino or Odori and Daruma is a short walk, even in snow.","https://www.klook.com/en-US/search/result/?query=sapporo%20hotel"),("Japan eSIM on Klook","Install it at home so maps work on Susukino's side streets.",_KS("japan esim"))],
+
  "kansai-airport-to-kyoto.html":[("HARUKA tickets on Klook","Buy online and pick up at the airport, or just use the ticket machines at Kansai Airport station.",_KS("haruka")),
    ("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
  "tokyo-airport-which-train.html":[("Narita Express (N'EX) tickets on Klook","Handy if you want a reserved seat sorted before you land.",_KS("narita express")),
