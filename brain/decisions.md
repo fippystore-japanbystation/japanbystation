@@ -14,3 +14,5 @@
 - 2026-12-07 12:49 — Ling: no other countries (Italy etc.) until Japan by Station actually makes money. Selling the IG/site is only a "later, if there's stable income" idea. Focus now: engagement (follows, comments, DMs) → clicks → first affiliate income.
 
 - 2026-12-07 21:23 — Ling: a direct affiliate link in a DM is OK ONLY when the person asks for something bookable (e.g. Niza asked for an airport transfer quote). Otherwise DMs keep sending our own page. Use Travelpayouts-generated links (klook.tpx.lu, Sub ID "igdm"), never Klook app share links (no tracking). New Chitose transfers: https://klook.tpx.lu/gQYXhzQh. Make other links only when Ling asks.
+- 2026-12-09 · GA4: our own visits are excluded by a browser flag, not an IP rule (home IP changes). Open https://japanbystation.com/?team=1 once on each of our devices/browsers → GA is disabled there (localStorage jbs_team); ?team=0 turns it back on. Also: hidden Hungry bubble / tip toast no longer send GA events while hidden (CSS display:none). Ling OK'd proposals 1–5 on 9 Dec ("好的都可以").
+- 2026-12-09 · Old-style Reels parked (reels-queue.json "parked"), only v3 posts (Ling 9 Dec).
