@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "shinkansen-tokyo-kyoto-3-things",
+ "keyword": "TOKAIDO",
+ "guide": "tokyo-to-kyoto-osaka-shinkansen",
+ "emph": [
+  "reserved",
+  "oversized",
+  "seat E"
+ ],
+ "pronounce": [
+  "Nozomi",
+  "Hikari",
+  "Kodama",
+  "Kyoto",
+  "Tokyo",
+  "Fuji",
+  "Shin-Fuji"
+ ],
+ "promise": "Tokyo to Kyoto by Shinkansen, three things: over New Year (25 Dec–5 Jan) every Nozomi is reserved-only, unreserved tickets can only stand on the deck, Hikari/Kodama keep unreserved cars; a suitcase over 160 cm (L+W+H) needs a seat with an oversized baggage area, same price as a reserved seat, ¥1,000 on board without; seat E (Green: seat D) for Mount Fuji, on the right heading west, around Shin-Fuji, if clear.",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Japan trains",
+ "hook": {
+  "tag": "JAPAN TRAINS",
+  "lines": [
+   "Tokyo to Kyoto",
+   "by bullet train:",
+   "3 things first"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo to Kyoto|by bullet train:|3 things first",
+  "category": "JAPAN TRAINS",
+  "color": "sky",
+  "clip": "sk_03.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_sk_41365481.mp4"
+    ],
+    [
+     "sk_07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Taking the bullet train from Tokyo to Kyoto? Three things first.",
+     "Taking the bullet train from Tokyo to Kyoto? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_06.jpg"
+    ],
+    [
+     "sk_08.jpg"
+    ],
+    [
+     "v_sk_41207267.mp4"
+    ],
+    [
+     "sk_05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: over New Year, book a seat.",
+     "One: over New Year, book a seat."
+    ],
+    [
+     "From twenty-five December to five January, every Nozomi is reserved seats only.",
+     "From 25 December to 5 January, every Nozomi is reserved seats only."
+    ],
+    [
+     "With an unreserved ticket, you can only stand between the cars.",
+     "With an unreserved ticket, you can only stand between the cars."
+    ],
+    [
+     "The slower Hikari and Kodama keep their unreserved cars.",
+     "The slower Hikari and Kodama keep their unreserved cars."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "New Year: book a seat",
+    "small": "Nozomi all reserved 25 Dec–5 Jan"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_sk_41365481b.mp4"
+    ],
+    [
+     "sk_01.jpg"
+    ],
+    [
+     "sk_01_c.jpg"
+    ],
+    [
+     "v_sk_41207267b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: a big suitcase needs the right seat.",
+     "Two: a big suitcase needs the right seat."
+    ],
+    [
+     "Add length, width and height. Over a hundred and sixty centimetres, book a seat with an oversized baggage area.",
+     "Add length, width and height. Over 160 cm, book a seat with an oversized baggage area."
+    ],
+    [
+     "It costs the same as any reserved seat.",
+     "It costs the same as any reserved seat."
+    ],
+    [
+     "Without one, you pay one thousand yen on board.",
+     "Without one, you pay ¥1,000 on board."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Big suitcase: book the right seat",
+    "small": "over 160 cm, or ¥1,000 on board"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk_03.jpg"
+    ],
+    [
+     "sk_02.jpg"
+    ],
+    [
+     "sk_04.jpg"
+    ],
+    [
+     "sk_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: for Mount Fuji, book seat E.",
+     "Three: for Mount Fuji, book seat E."
+    ],
+    [
+     "It's the window on the right as you head west. In the Green Car, it's seat D.",
+     "It's the window on the right as you head west. In the Green Car, it's seat D."
+    ],
+    [
+     "On a clear day, it appears around Shin-Fuji Station.",
+     "On a clear day, it appears around Shin-Fuji Station."
+    ],
+    [
+     "Clouds often hide it, so treat it as a bonus.",
+     "Clouds often hide it, so treat it as a bonus."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Mount Fuji: seat E",
+    "small": "seat D in the Green Car"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_sk_41365481c.mp4"
+    ],
+    [
+     "sk_12.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo to Kyoto train guide.",
+     "Comment DM for our full Tokyo to Kyoto train guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo to Kyoto by bullet train: 3 things first 🚄🗻\nJapan trains\n\n1️⃣ New Year: book a seat\n25 Dec–5 Jan every Nozomi is reserved seats only. With an unreserved ticket you can only stand between the cars. The slower Hikari and Kodama keep their unreserved cars.\n\n2️⃣ Big suitcase: book the right seat\nLength + width + height over 160 cm? Book a seat with an oversized baggage area. Same price as any reserved seat. Without one: ¥1,000 on board.\n\n3️⃣ Mount Fuji: seat E\nThe right-hand window heading west (seat D in the Green Car). On a clear day it appears around Shin-Fuji. Clouds often hide it, so treat it as a bonus.\n\n💬 Comment DM and we'll send you our full Tokyo to Kyoto train guide (fares, the 21-day discount, and why Shinagawa costs the same as Tokyo).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan tips.\n\n📷🎥 Photos via Wikimedia Commons (Indiana jo CC BY-SA 4.0, jessedyck CC0, Kuroshiononeko CC0, MaedaAkihiko CC BY-SA 4.0, Syced CC0, Nesnad CC BY 4.0, Dr.yellow CC BY-SA 4.0); video: Pexels.\n\n#Shinkansen #Tokyo #Kyoto #MountFuji #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

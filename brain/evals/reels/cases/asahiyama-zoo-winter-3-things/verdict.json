@@ -1,0 +1,20 @@
+{
+ "slug": "asahiyama-zoo-winter-3-things",
+ "spec": "reel/specs/asahiyama-zoo-winter-3-things.json",
+ "video": "reel/out/asahiyama-zoo-winter-3-things.mp4",
+ "why_in_set": "v3 run 9 Dec ~21:00 MYT: Asahiyama Zoo in winter (penguin walk needs snow, mid–late Dec, 11:00/14:30; short day 10:30–15:30, closed 30 Dec–1 Jan, Lilac 85 min + zoo bus 41/47 ~40 min; cash for bus ¥670 no Suica, entry ¥1,000, snow boots)",
+ "judge": {
+  "J1 visuals match each sentence (Asahiyama penguin walk photos, Asahiyama wolves in snow, Lilac at Asahikawa, Asahikawa Station gates, Asahikawa Denki Kido buses, Asahiyama polar bear, snowy zoo path)": {
+   "pass": true,
+   "why": "all Asahiyama/Asahikawa Commons photos; hook video = snowy JR Hokkaido rail yard (Pexels), CTA = snowy Sapporo street; checked frame by frame at every clause"
+  },
+  "J2 facts from sources checked this run (watabi.org Asahiyama guide Jun 2026; Walkerplus spot data; guide page Asahiyama Zoo/Jorudan 3 Dec; brain/facts.md penguin walk)": {
+   "pass": true,
+   "why": "winter 10:30–15:30 last entry 15:00, closed 30 Dec–1 Jan, walk late Dec–mid Mar 11:00/14:30, cancelled without snow, bus 41/47 ~40 min ¥670 no Suica, ¥1,000 adults, junior high free, Lilac 85 min"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant passers-by and staff seen from behind/side; no close-up faces"
+  }
+ }
+}

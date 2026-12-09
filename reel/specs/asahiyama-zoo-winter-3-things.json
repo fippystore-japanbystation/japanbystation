@@ -1,0 +1,213 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "asahiyama-zoo-winter-3-things",
+ "keyword": "ASAHIYAMA",
+ "guide": "asahiyama-zoo-in-winter-from-sapporo",
+ "emph": [
+  "penguin walk",
+  "snow",
+  "3:30",
+  "cash"
+ ],
+ "pronounce": [
+  "Asahiyama",
+  "Asahikawa",
+  "Sapporo",
+  "Hokkaido",
+  "Suica"
+ ],
+ "promise": "Asahiyama Zoo in winter, three things: the penguin walk needs snow (usually from mid to late December, 11:00 and 14:30, cancelled on the day without enough snow, arrive 20 min early); the zoo day is short (10:30–15:30, last entry 15:00, closed 30 Dec–1 Jan; Lilac 85 min from Sapporo, then zoo bus 41/47 about 40 min); bring cash and dress for snow (zoo bus ¥670, no Suica; entry ¥1,000, free for junior high and under).",
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Asahiyama Zoo",
+   "in winter:",
+   "3 things first"
+  ]
+ },
+ "cover": {
+  "title": "Asahiyama Zoo|in winter:|3 things first",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "as_03.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_as_37564964.mp4"
+    ],
+    [
+     "as_14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Asahiyama Zoo this winter? Three things first.",
+     "Going to Asahiyama Zoo this winter? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "as_01.jpg"
+    ],
+    [
+     "as_05.jpg"
+    ],
+    [
+     "as_04.jpg"
+    ],
+    [
+     "as_03.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the penguin walk needs snow.",
+     "One: the penguin walk needs snow."
+    ],
+    [
+     "It usually starts in mid to late December, at eleven and two thirty.",
+     "It usually starts in mid to late December, at 11:00 and 14:30."
+    ],
+    [
+     "If there isn't enough snow, it's cancelled that day, so check the zoo's notices.",
+     "If there isn't enough snow, it's cancelled that day, so check the zoo's notices."
+    ],
+    [
+     "Get there twenty minutes early for a spot at the front.",
+     "Get there 20 minutes early for a spot at the front."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Penguin walk: needs snow",
+    "small": "11:00 and 14:30, from mid–late Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "as_06.jpg"
+    ],
+    [
+     "as_07.jpg"
+    ],
+    [
+     "as_10.jpg"
+    ],
+    [
+     "as_15.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go early, because the zoo closes at three thirty.",
+     "Two: go early, because the zoo closes at 3:30 pm."
+    ],
+    [
+     "Last entry is three, and it's closed from thirty December to one January.",
+     "Last entry is 3 pm, and it's closed from 30 December to 1 January."
+    ],
+    [
+     "From Sapporo, the Lilac express takes eighty-five minutes to Asahikawa.",
+     "From Sapporo, the Lilac express takes 85 minutes to Asahikawa."
+    ],
+    [
+     "Then the zoo bus, number forty-one or forty-seven, takes about forty minutes.",
+     "Then the zoo bus, number 41 or 47, takes about 40 minutes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Go early: it closes 3:30 pm",
+    "small": "Lilac 85 min + bus 40 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "as_12.jpg"
+    ],
+    [
+     "as_13.jpg"
+    ],
+    [
+     "as_08.jpg"
+    ],
+    [
+     "as_02.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: bring cash, and dress for snow.",
+     "Three: bring cash, and dress for snow."
+    ],
+    [
+     "The zoo bus doesn't take Suica. It's six hundred and seventy yen, paid as you get off.",
+     "The zoo bus doesn't take Suica. It's ¥670, paid as you get off."
+    ],
+    [
+     "Entry is one thousand yen, and free for junior high age and under.",
+     "Entry is ¥1,000, and free for junior high age and under."
+    ],
+    [
+     "Paths are packed snow, so wear boots with grip.",
+     "Paths are packed snow, so wear boots with grip."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Bring cash, wear snow boots",
+    "small": "bus ¥670, no Suica"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_as_31150441.mp4"
+    ],
+    [
+     "as_09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Asahiyama Zoo guide.",
+     "Comment DM for our full Asahiyama Zoo guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Asahiyama Zoo in winter: 3 things first 🐧❄️\nHokkaido this winter\n\n1️⃣ The penguin walk needs snow\nIt usually starts mid to late December, at 11:00 and 14:30 (11:00 only in March). Not enough snow = cancelled that day, so check the zoo's notices. Get there 20 min early for the front.\n\n2️⃣ Go early: it closes at 3:30 pm\nWinter hours 10:30–15:30, last entry 15:00. Closed 30 Dec–1 Jan. Lilac express from Sapporo 85 min, then zoo bus 41 or 47, about 40 min.\n\n3️⃣ Bring cash, dress for snow\nThe zoo bus doesn't take Suica: ¥670, paid as you get off. Entry ¥1,000 (junior high and under free). Paths are packed snow, wear boots with grip.\n\n💬 Comment DM and we'll send you our full Asahiyama Zoo guide (the bus times to watch, the February late nights, and the cheaper bus from Sapporo).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons (青子守歌 CC BY-SA 3.0, 欅 Keyaki CC BY-SA 3.0, なよろ CC BY-SA 4.0, Lionel Leong CC BY-SA 2.0, Mister0124 CC BY-SA 4.0, MaedaAkihiko CC BY-SA 4.0, Rsa CC BY-SA 3.0, senryuto CC BY 3.0, LR0725 CC BY-SA 4.0); video: Pexels.\n\n#AsahiyamaZoo #Asahikawa #Hokkaido #PenguinWalk #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}
