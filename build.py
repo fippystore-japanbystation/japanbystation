@@ -40,7 +40,7 @@ FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 f
 <script>(function(){try{var f=document.getElementById("hfab"),b=document.getElementById("hbub");if(!f)return;if(/hungry/.test(location.pathname)){f.remove();b.remove();return}
 var tt=document.getElementById("tiptoast");function lift(){var up=tt&&!tt.hidden;f.style.bottom=up?"104px":"16px";b.style.bottom=up?"164px":"76px"}setInterval(lift,700);
 var seen=false;try{seen=!!sessionStorage.getItem("jbs_hb")}catch(e){}
-if(!seen)setTimeout(function(){if(tt&&!tt.hidden)return;b.hidden=false;try{sessionStorage.setItem("jbs_hb","1")}catch(e){}try{gtag("event","hungry_bubble")}catch(e){}setTimeout(function(){b.hidden=true},9000)},12000);
+if(!seen)setTimeout(function(){if(tt&&!tt.hidden)return;b.hidden=false;try{sessionStorage.setItem("jbs_hb","1")}catch(e){}try{if(getComputedStyle(b).display!=="none")gtag("event","hungry_bubble")}catch(e){}setTimeout(function(){b.hidden=true},9000)},12000);
 b.querySelector(".hbub-x").onclick=function(){b.hidden=true};b.onclick=function(e){if(e.target.className!=="hbub-x")location.href="hungry.html"}}catch(e){}})();</script>
 <footer>
   <div class="wrap">
@@ -421,7 +421,7 @@ for _s in GMETA:
     _i=_b.find('<section class="wrap sec faq"')
     pages[_s]=(_h,_c,(_b[:_i]+_FOLLOW+_b[_i:]) if _i>=0 else _b+_FOLLOW)
 # ---- First-screen value + tip toast + scroll tracking (Ling 25 Nov: avg engagement ~1 s from social clicks)
-_TTJS='<script>(function(){try{var t=document.getElementById("tiptoast");if(t){var shown=false;function show(){if(shown)return;shown=true;try{if(sessionStorage.getItem("jbs_tt"))return}catch(e){}t.hidden=false;try{sessionStorage.setItem("jbs_tt","1")}catch(e){};if(window.gtag)gtag("event","tip_shown")}setTimeout(function(){if((document.documentElement.scrollTop||0)<200)show()},7000);window.addEventListener("scroll",function(){if(shown&&(document.documentElement.scrollTop||0)>600)t.hidden=true},{passive:true});t.querySelector(".tt-x").onclick=function(){t.hidden=true}}var marks=[25,50,75],done={};window.addEventListener("scroll",function(){var h=document.documentElement,p=(h.scrollTop+innerHeight)/h.scrollHeight*100;marks.forEach(function(m){if(p>=m&&!done[m]){done[m]=1;if(window.gtag)gtag("event","scroll_depth",{percent:m})}})},{passive:true});setTimeout(function(){if(window.gtag)gtag("event","engaged_15s")},15000)}catch(e){}})();</script>'
+_TTJS='<script>(function(){try{var t=document.getElementById("tiptoast");if(t){var shown=false;function show(){if(shown)return;shown=true;try{if(sessionStorage.getItem("jbs_tt"))return}catch(e){}t.hidden=false;try{sessionStorage.setItem("jbs_tt","1")}catch(e){};if(window.gtag&&getComputedStyle(t).display!=="none")gtag("event","tip_shown")}setTimeout(function(){if((document.documentElement.scrollTop||0)<200)show()},7000);window.addEventListener("scroll",function(){if(shown&&(document.documentElement.scrollTop||0)>600)t.hidden=true},{passive:true});t.querySelector(".tt-x").onclick=function(){t.hidden=true}}var marks=[25,50,75],done={};window.addEventListener("scroll",function(){var h=document.documentElement,p=(h.scrollTop+innerHeight)/h.scrollHeight*100;marks.forEach(function(m){if(p>=m&&!done[m]){done[m]=1;if(window.gtag)gtag("event","scroll_depth",{percent:m})}})},{passive:true});setTimeout(function(){if(window.gtag)gtag("event","engaged_15s")},15000)}catch(e){}})();</script>'
 def _plain(x): return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>','',x))).strip()
 def _first_sents(t,n=2,maxc=230):
     ss=re.split(r'(?<=[.!?])\s+',t); out=''
