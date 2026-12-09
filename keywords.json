@@ -971,6 +971,10 @@
   "url": "https://japanbystation.com/furano-in-winter-from-sapporo",
   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk"
  },
+ "KAIYUKAN": {
+  "url": "https://japanbystation.com/kaiyukan-dinner-after-the-aquarium",
+  "title": "Dinner After Kaiyukan: Skip the Mall at 8pm, Walk 5 Minutes to Chikko (Last Order 22:30)"
+ },
  "KISHIWADA": {
   "url": "https://japanbystation.com/kishiwada-half-day-from-namba",
   "title": "Kishiwada From Namba: Worth Half a Day? Yes, 26 Minutes and ¥540 to a Castle Town"
@@ -986,6 +990,18 @@
  "SNOWPARK": {
   "url": "https://japanbystation.com/sapporo-snow-fun-without-skiing",
   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides"
+ },
+ "FOODSHOW": {
+  "url": "https://japanbystation.com/shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+  "title": "Shibuya and Ikebukuro Food Halls: Seibu for Sweets (181 Shops), Shibuya After 8pm, Tobu for Dinner"
+ },
+ "IKEBUKURO": {
+  "url": "https://japanbystation.com/shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+  "title": "Shibuya and Ikebukuro Food Halls: Seibu for Sweets (181 Shops), Shibuya After 8pm, Tobu for Dinner"
+ },
+ "SHINOSAKAEXIT": {
+  "url": "https://japanbystation.com/shin-osaka-station-which-exit",
+  "title": "Shin-Osaka Station: Which Exit? Central Gate for the Subway (183 m), the Transfer Gate for JR"
  },
  "MIZUHO": {
   "url": "https://japanbystation.com/shin-osaka-to-hakata-shinkansen",
