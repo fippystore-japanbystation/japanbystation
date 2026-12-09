@@ -122,7 +122,7 @@
 <script>(function(){try{var f=document.getElementById("hfab"),b=document.getElementById("hbub");if(!f)return;if(/hungry/.test(location.pathname)){f.remove();b.remove();return}
 var tt=document.getElementById("tiptoast");function lift(){var up=tt&&!tt.hidden;f.style.bottom=up?"104px":"16px";b.style.bottom=up?"164px":"76px"}setInterval(lift,700);
 var seen=false;try{seen=!!sessionStorage.getItem("jbs_hb")}catch(e){}
-if(!seen)setTimeout(function(){if(tt&&!tt.hidden)return;b.hidden=false;try{sessionStorage.setItem("jbs_hb","1")}catch(e){}try{gtag("event","hungry_bubble")}catch(e){}setTimeout(function(){b.hidden=true},9000)},12000);
+if(!seen)setTimeout(function(){if(tt&&!tt.hidden)return;b.hidden=false;try{sessionStorage.setItem("jbs_hb","1")}catch(e){}try{if(getComputedStyle(b).display!=="none")gtag("event","hungry_bubble")}catch(e){}setTimeout(function(){b.hidden=true},9000)},12000);
 b.querySelector(".hbub-x").onclick=function(){b.hidden=true};b.onclick=function(e){if(e.target.className!=="hbub-x")location.href="/hungry"}}catch(e){}})();</script>
 <footer>
   <div class="wrap">
