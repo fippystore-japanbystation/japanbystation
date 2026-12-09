@@ -118,6 +118,10 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] SEO · Fukuoka · shin-osaka-to-hakata-shinkansen · MIZUHO · page ✓ (9 Dec run1: Nozomi/Mizuho 2 h 28 ¥16,020 reserved, Sakura 2 h 39 ¥15,280, unreserved ¥14,750 all year, off-peak −200 / peak +400 (Jorudan 4 dates); EX Hayatoku 7 ¥13,600 (smartEX PDF); JR Pass Nozomi/Mizuho ticket ¥5,390; first Mizuho 601 6:00, last Nozomi 59 21:23→23:51; Nozomi all-reserved 25 Dec–5 Jan, 9–11 Jan, 20–22 Mar (JR Central); 8-car unreserved 1–3, 2+2 in 4–8, oversized seats rear except car 7 (JR West); one more = Kokura same ¥13,600; 4 CC photos) — FB: none (queue buffer)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- arima-onsen-day-bath-or-overnight · ARIMA (brief 24, 10 Dec run1)
+- mount-rokko-night-view-back-to-osaka · ROKKO (brief 25, 10 Dec run1)
+- akashi-uonotana-at-2pm · UONOTANA (brief 26, 10 Dec run1)
+- Photo backfill 10 Dec run1: none needed (every guide has ≥3 photo figures); no HUNGRY/CHRISTMAS/NEW REGIONS lines, CITY FILL only CF13, WK2/WK3 cards 404 → WORK ORDER 24, 25, 26. FB: none new (fb-queue 142 unposted, buffer rule)
 - osaka-castle-which-side-to-stay · OTEMON (brief 10, 9 Dec run3)
 - kansai-airport-8am-flight-where-to-sleep · RINKU (brief 20, 9 Dec run3)
 - kobe-kitano-and-waterfront-in-one-day · KITANO (brief 21, 9 Dec run3)
@@ -471,9 +475,9 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] 22 · kobe-beef-8000-yen-lunch-or-dinner · KOBEBEEF · page ✓ (9 Dec run4: A/B/C + verdict; Mouriya official menus: Honten lunch thigh 120 g ¥8,020 all sides vs dinner A set 120 g ¥6,940 / 150 g ¥8,050 (starter + veg only), B course ¥9,090; Dining Mouriya one menu all day: thigh 100/140/170 g ¥5,700/¥6,950/¥7,900; Mouriya selected (Tajima-line, not Kobe) A5 sirloin 140 g ¥8,260; New Year 10% service 1–3 Jan, Jan closed days; Honten/Sannomiya 4★+, Dining not confirmed (Google search 429); one more = BMS 6+ definition; 4 CC photos (hero = this shop)) — FB: none (queue buffer)  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [x] F12 · akashiyaki-vs-osaka-takoyaki · AKASHI · page ✓ (9 Dec run4, FOOD format C classic vs local: Funamachi 20 for ¥900, closed Thu–Fri; Honke Kimuraya ¥1,300 (2026), closed Mon + some Tue; Shochiku 11:00–20:30 closed Wed (Akashi Tourism); Wanaka Sennichimae + Kogaryu Amerikamura (net-pattern mayo origin); Aizuya 1935 origin story (Nissyoku 2014), Aizuya 3.9 / Yoshikawa 3.8 / Akashi Tako 3.5 out; JR Osaka–Akashi 38 min ¥960; one more = Kimuraya frozen mail order; 4 CC photos) — FB: none (queue buffer)
 - [x] 23 · nada-sake-two-breweries-after-lunch · NADA · page ✓ (9 Dec run4: A/B/C + verdict; Hakutsuru museum 9:30–16:30, entry to 16:00, free, closed 28 Dec–4 Jan; Kiku-Masamune 9:30–16:30 free, closed Tuesdays since Apr 2026; Hanshin Umeda–Sumiyoshi 29 min ¥320, Uozaki–Umeda 25 min ¥300; Shushinkan paid tour 16:30 ¥3,300, shop free tasting to 18:30; Sakabayashi dinner 17:30–21:00 closed Wed, sakaya-nabe ¥4,900; all 4★+; one more = Fukuju at Nobel Prize events; 6 CC photos) — FB: none (queue buffer)  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [~] 2026-12-09 23:42 24 Arima Onsen: day bath vs overnight  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [~] 2026-12-09 23:42 25 Mount Rokko night view and getting back  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [~] 2026-12-09 23:42 26 Akashi Uonotana at 2 p.m.  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [x] 24 · arima-onsen-day-bath-or-overnight · ARIMA · page ✓ (10 Dec: Kin no Yu ¥650/¥800, Hyoe Koyokaku day plan ¥7,920, Gosho-so Hanamusubi ¥88,330 for 2 on Wed 13 Jan 2027; train ¥1,050 / bus ¥1,400)
+- [x] 25 · mount-rokko-night-view-back-to-osaka · ROKKO · page ✓ (10 Dec: Tenrandai closed 10 Dec 2026–Jul 2027; Garden Terrace last bus 18:35 weekdays / 20:45 weekends to 11 Jan; last cable 21:10; no IC cards)
+- [x] 26 · akashi-uonotana-at-2pm · UONOTANA · page ✓ (10 Dec: hiruami 11:30 auction angle; Hayaki, Nonbee, Mitsuboshi, Takoiso)
 - [ ] F13 · Tokyo · FOOD · Tokyo sweets locals queue for: taiyaki in Ningyocho/Azabu-Juban, ningyo-yaki, anmitsu (classic + niche)
 - [ ] 27 Himeji castle + garden, back in Osaka by six  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 28 Takarazuka without a theatre ticket  (Kansai trip · BRIEFS-KANSAI-40.md)
