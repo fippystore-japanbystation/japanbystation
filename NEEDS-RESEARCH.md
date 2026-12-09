@@ -17,3 +17,6 @@
 - Izumisano Gyokyo Aozora Ichiba: hours differ — Osaka Info 10:00–17:00 (noon auction closed Wed/Sun) vs Osaka Prefecture page 10:00–18:00, closed Wednesdays. Need the co-op's own current hours.
 - Eateries: Yutaro Sushi 3.8 on Google (fails floor; Gurunavi hours Mon/Tue/Thu/Fri 11–16, Sat/Sun/hol 10–17, closed Wed). Kokoumi Shokudo Nakatoku 4.0 (82 reviews) but only a 2020 Walker+ article gives hours (11–15, weekends 10–, closed Wed). Tabelog blocked our browser (Cloudflare 403).
 - Have already: KIX Yamato storage 1F/4F 6:30–22:30 ¥500/1,000/1,500 (osaka-info hands-free page); Izumisano↔KIX 9 min ¥520 (Jorudan 12 Jan 2027); taxi from Izumisano/Rinku Town about ¥700, 5 min; ~16–17 min walk from Nankai Izumisano.
+
+## Weathercock House hours conflict (9 Dec 2026)
+- City of Kobe page: 9:00–17:00, last entry 16:45, combo ¥800 from 1 Apr 2026. osaka-half-day-free-4-escapes and osaka-one-extra-day-kobe-nara-kyoto-himeji still say 9:00–18:00 (Hyogo Tourism) and combo ¥650: SEO audit please re-check with the operator site and correct.
