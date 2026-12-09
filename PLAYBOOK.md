@@ -573,3 +573,13 @@ EVERY SEO RUN:
 - Reels v3 task makes up to 4 per run (buffer <8 → 4, 8–15 → 3, 16+ → 1).
 - Done (don't repeat the angle): Otaru 3 tips; Sapporo 3 things I wish I knew; Furano 3 stops (winery, cheese factory, Ningle Terrace); Sapporo snow fun without skiing (Dome Snow Zone, snowmobile, Takino); Jozankei; New Chitose; Sapporo where to stay; Sapporo lamb BBQ; Sapporo to Hakodate; Tokyo/Shinjuku/Shibuya/Ueno station; Osaka Castle; Osaka 3 dishes.
 - Topic ideas still open: Asahiyama Zoo in winter (penguin walk once there's snow, 11:00/14:30; zoo 10:30–15:30, closed 30 Dec–1 Jan; combine with Biei/Blue Pond tour); Nijo Market vs Curb Market (Sapporo food markets); Sapporo Station after dark: 3 eats (remake of parked); Nara deer 3 things (remake; page nara-deer-rules-crackers-bowing); Namba: which exit for Dotonbori (remake; page namba-station-exit-for-dotonbori); Shinkansen 3 things (remake); Cloudy Fuji plan B (remake); Tokyo where to stay (remake); Niseko from Sapporo (if a page exists); Shikotsu Lake Ice Festival (late Jan, once 2027 dates are out); Otaru Aquarium with kids (12 Dec–23 Feb); Shiroi Koibito Park (Ling's favourite).
+- SPECIAL EXPERIENCES survey (Ling 9 Dec 11:30: "don't keep to the same few places; find other special things like cheese, snow play, winery"). One Reel each, "3 things to know before you go" style, timed so the Reel goes out 2–6 weeks before it starts. Facts in brain/facts.md (9 Dec):
+  - Nikka Yoichi Distillery (whisky): free guided tour with 3 tastings, reservation required (walk-ins refused), museum + paid tasting bar free entry 9:15–16:15, tours in Japanese, 20+ to taste; ~8 min walk from Yoichi Station. Pairs with Otaru.
+  - Tomamu Ice Village: 20 Dec 2026–10 Mar 2027 (planned), 17:00–22:00, ¥600 (7+); ice bar, ice chapel, rink; Ice Hotel 20 Jan–20 Feb 2027, ¥28,000/person, one party a night. Make NOW (opens 20 Dec).
+  - Lake Shikotsu Ice Festival: 30 Jan–23 Feb 2027, 10:00–20:00, lights from 16:30; near New Chitose. Make early January.
+  - Sounkyo Onsen Ice Waterfall Festival: 23 Jan–7 Mar 2027 (hot-spring stay + ice). Make early January.
+  - Drift ice: cruises from Abashiri, Monbetsu, Rausu (late Jan–Mar); drift-ice walk in a dry suit in Shiretoko (late Jan–Mar). Make early-mid January.
+  - Lake Shikaribetsu igloo village (ice bar, open-air bath on the ice) — 2027 dates not out yet (2026: 24 Jan–15 Mar); check first.
+  - Otaru Snow Light Path 6–13 Feb 2027; Sapporo Snow Festival 4–11 Feb 2027 (Reel mid-January).
+  - Ice fishing for smelt on frozen Lake Abashiri (gear and tempura kit for rent).
+  - Still to check before use: Royce Chocolate World at New Chitose, Sapporo Beer Museum, Shiroi Koibito Park (Ling's favourite), Lake Toya winter illumination tunnel.
