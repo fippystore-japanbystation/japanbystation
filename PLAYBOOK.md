@@ -565,3 +565,11 @@ EVERY SEO RUN:
 ## KLOOK WHERE IT HELPS — Ling 8 Dec 12:52
 - Every NEW or updated guide (and every page a v3 Reel points to) gets a BOOK entry in build.py with 2–4 Klook options that match what the reader is deciding on that page (day tour, transfer, lift ticket/lesson, hotels in that area, eSIM). Plain Klook URLs (Drive switches them). Honest one-line reason each. Never in IG/FB captions or Reel videos.
 - Travelpayouts Drive: Switch Links ON; Targeted Offers, keyword links, inserted recommendations OFF (brand). Never press "Enable all".
+
+## ALL NEW STYLE — Ling 9 Dec 10:49
+- Only v3 Reels post now. The 11 unposted old-style items were moved to reels-queue.json "parked" (not deleted). Every n8n slot takes v3 (old items are gone from "items", so the old-slot fallback also picks v3).
+- Peak season: push more, but never the same content twice. Each Reel needs a NEW angle and specific recommendations (e.g. Furano Winery: Furano No. 2 red, wild mountain grape wine, grape juice for kids).
+- Klook activities are good topics when framed as "3 ways to…" with real how-to detail (where, price, opening dates, the catch). Booking-type: never back to back.
+- Reels v3 task makes up to 4 per run (buffer <8 → 4, 8–15 → 3, 16+ → 1).
+- Done (don't repeat the angle): Otaru 3 tips; Sapporo 3 things I wish I knew; Furano 3 stops (winery, cheese factory, Ningle Terrace); Sapporo snow fun without skiing (Dome Snow Zone, snowmobile, Takino); Jozankei; New Chitose; Sapporo where to stay; Sapporo lamb BBQ; Sapporo to Hakodate; Tokyo/Shinjuku/Shibuya/Ueno station; Osaka Castle; Osaka 3 dishes.
+- Topic ideas still open: Asahiyama Zoo in winter (penguin walk once there's snow, 11:00/14:30; zoo 10:30–15:30, closed 30 Dec–1 Jan; combine with Biei/Blue Pond tour); Nijo Market vs Curb Market (Sapporo food markets); Sapporo Station after dark: 3 eats (remake of parked); Nara deer 3 things (remake; page nara-deer-rules-crackers-bowing); Namba: which exit for Dotonbori (remake; page namba-station-exit-for-dotonbori); Shinkansen 3 things (remake); Cloudy Fuji plan B (remake); Tokyo where to stay (remake); Niseko from Sapporo (if a page exists); Shikotsu Lake Ice Festival (late Jan, once 2027 dates are out); Otaru Aquarium with kids (12 Dec–23 Feb); Shiroi Koibito Park (Ling's favourite).
