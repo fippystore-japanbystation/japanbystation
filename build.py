@@ -512,7 +512,8 @@ for _g in ALLG:
 _CITYIMG={"Osaka":"dotonbori","Tokyo":"tokyo","Kyoto":"kyoto","Hokkaido":"hokkaido","Nara":"nara"}
 _cc=""
 for _c,_sl,_n in sorted([(c,cslug(c),sum(1 for g in ALLG if g["city"]==c)) for c in _cities], key=lambda x:-x[2]):
-    _im=purl(_CITYIMG[_c],800) if _c in _CITYIMG else f'https://images.pexels.com/photos/{next(g["hero"] for g in ALLG if g["city"]==_c)}/pexels-photo-{next(g["hero"] for g in ALLG if g["city"]==_c)}.jpeg?auto=compress&cs=tinysrgb&w=800'
+    _hh=str(next(g["hero"] for g in ALLG if g["city"]==_c))
+    _im=purl(_CITYIMG[_c],800) if _c in _CITYIMG else (_hh if _hh.startswith("http") else f'https://images.pexels.com/photos/{_hh}/pexels-photo-{_hh}.jpeg?auto=compress&cs=tinysrgb&w=800')
     _cc+=f'<a class="city2 live" href="{_sl}.html"><img src="{_im}" alt="Travel guides for {_c}, Japan" loading="lazy"><span><b>{_c}</b><small>{_cnt(_c)}</small></span></a>'
 for _c,_lab in (("Kyoto","Up next"),("Hokkaido","On our list")):
     if _c not in _cities: _cc+=f'<div class="city2"><img src="{purl(_CITYIMG[_c],800)}" alt="Travel guides for {_c}, Japan" loading="lazy"><span><b>{_c}</b><small>{_lab}</small></span></div>'
@@ -709,6 +710,7 @@ HUBMETA={  # Ling 25 Nov: hub snippets must answer straight away, no "Every Japa
  "Nagoya":("Nagoya Travel Guide: Station Exits, Local Food, Nabana","At Nagoya Station, use the Sakura-dori exit for the subway, Meitetsu and Kintetsu. Plus free toast with a ¥500 coffee, Meieki or Sakae, Nabana no Sato."),  # SEO 1 Dec run 6: hub now 4 guides (exit, food, stopover, Nabana); was "Nagoya Day Trips: Nabana no Sato Illumination 2026"
  "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Christmas in Japan 2026: strawberry shortcake, jidori legs, Nagoya wings (25 for ¥3,300) and shanmeri. Konbini cakes are picked up 19–25 Dec."),
  "Kanazawa":("Kanazawa Travel Guide: Where to Stay, Kenrokuen, Omicho","Stay in Korinbo: Kenrokuen is 7 min on foot, the station 10 min by ¥220 bus. Tokyo is 2 h 34 min by Kagayaki. Plus hanton rice and crab oden."),
+ "Kobe":("Kobe Day Trip from Osaka: Kitano and the Harbour","Kobe is 22 min from JR Osaka (¥420) or 28 min by Hankyu (¥330). See Kitano's old houses by noon, have lunch, then walk downhill to the harbour."),  # SEO 9 Dec run 5: new hub (1 guide); was the generic fallback
  "Fukuoka":("Fukuoka Travel Guide: Where to Stay, Yatai, Local Food","Stay in Hakata for trains or Tenjin for shopping, 6 min apart by subway; the airport subway reaches Hakata in 5 min. How yatai stalls work, what to eat."),
 }
 for _c in _cities:
@@ -733,11 +735,15 @@ import json as _json, datetime as _dt
 SITE="https://japanbystation.com"
 OGIMG={"index.html":"glico","osaka-where-to-stay.html":"hero","namba.html":"glico","kansai-airport-to-osaka.html":"kix"}
 for _s,_g in GMETA.items(): P["g_"+_s]=_g["hero"]; OGIMG[_s]="g_"+_s
+_HUBSET={cslug(c)+".html" for c in {g["city"] for g in ALLG}}
 for _fn in list(pages):  # SEO 25 Nov: hubs get their own hero as og:image; about/guides the home photo
     if _fn in OGIMG: continue
     _mm=re.search(r'<img\b[^>]*?(?:pexels:|photos/)(\d+)',pages[_fn][2])
     if _mm and _fn not in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html"): P["p_"+_fn]=int(_mm.group(1)); OGIMG[_fn]="p_"+_fn
     elif _fn in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html"): OGIMG[_fn]="glico"
+    elif _fn in _HUBSET:  # SEO 9 Dec run 5: hubs whose first photo is a Wikimedia hero (Kobe) had no og:image
+        _wm=re.search(r'<img\b[^>]*?src="(https://upload\.wikimedia\.org/[^"]+)"',pages[_fn][2])
+        if _wm: P["p_"+_fn]=_wm.group(1); OGIMG[_fn]="p_"+_fn
 GUIDES={"osaka-where-to-stay.html","namba.html","kansai-airport-to-osaka.html"}|set(GMETA)
 _MON={m:i+1 for i,m in enumerate(["January","February","March","April","May","June","July","August","September","October","November","December"])}
 def _mod(fn):
