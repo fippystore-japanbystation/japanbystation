@@ -1,0 +1,20 @@
+{
+ "slug": "yoichi-distillery-3-things",
+ "spec": "reel/specs/yoichi-distillery-3-things.json",
+ "video": "reel/out/yoichi-distillery-3-things.mp4",
+ "why_in_set": "v3 run 9 Dec ~16:30 MYT: Yoichi whisky distillery 3 things (free tour booking-only ~70 min up to 4 weeks ahead, Japanese; closed 23 Dec–7 Jan, walk-ins to 15:30; train ~30 min from Otaru, few trains, finish at Otaru canal)",
+ "judge": {
+  "J1 visuals match each sentence (whisky glass, kiln tower, main gate, pot stills, coal stoking, vatting house, visitor center, museum still, Taketsuru house, snowy line, Yoichi sign, Yoichi Station, Otaru canal at dusk)": {
+   "pass": true,
+   "why": "all Yoichi distillery/station Commons photos except the whisky glass video (generic) and Otaru canal; checked on final render"
+  },
+  "J2 facts from sources checked this run (nikka.com access + facilities + FAQ; Banzoku 2026 visitor guide; japan-guide for Japanese-only tours)": {
+   "pass": true,
+   "why": "free tour, tastings, reservation-only, 4 weeks, ~70 min, closed 23 Dec–7 Jan, 15:30 last walk-in, ~30 min Otaru–Yoichi, 5-min walk, few trains"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "one distillery worker stoking coal, masked and helmeted, side-on"
+  }
+ }
+}

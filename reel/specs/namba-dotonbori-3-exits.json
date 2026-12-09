@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "namba-dotonbori-3-exits",
+ "keyword": "DOTONBORI",
+ "guide": "namba-station-exit-for-dotonbori",
+ "series": "Osaka things to know",
+ "emph": [
+  "Exit 14",
+  "Exit 15-B",
+  "airport train"
+ ],
+ "pronounce": [
+  "Namba",
+  "Dotonbori",
+  "Midosuji",
+  "Umeda",
+  "Takashimaya"
+ ],
+ "promise": "Namba Station to Dotonbori, three exits: Midosuji Line → Umeda end of the platform, north gates, Exit 14, about 3 min (Osaka Metro); suitcase → Exit 14 is stairs, Exit 15-B next to it has a lift via Namba HIPS; Nankai airport train → stay above ground, by Takashimaya, walk north up the covered shopping street about 370 m to Ebisu Bridge.",
+ "hook": {
+  "tag": "OSAKA THINGS TO KNOW",
+  "lines": [
+   "Namba to Dotonbori:",
+   "use the",
+   "right exit"
+  ]
+ },
+ "cover": {
+  "title": "Namba to Dotonbori:|use the|right exit",
+  "category": "OSAKA THINGS TO KNOW",
+  "color": "sun",
+  "clip": "nb_c14.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_nb_39438148.mp4"
+    ],
+    [
+     "v_nb_29006525.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Namba Station to Dotonbori? Use the right exit.",
+     "Namba Station to Dotonbori? Use the right exit."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nb_c01.jpg"
+    ],
+    [
+     "nb_c02.jpg"
+    ],
+    [
+     "nb_c16.jpg"
+    ],
+    [
+     "nb_c05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: on the red Midosuji Line, use Exit 14.",
+     "One: on the red Midosuji Line, use Exit 14."
+    ],
+    [
+     "Walk to the Umeda end of the platform, and leave by the north gates.",
+     "Walk to the Umeda end of the platform, and leave by the north gates."
+    ],
+    [
+     "Keep walking north underground, to Exit 14.",
+     "Keep walking north underground, to Exit 14."
+    ],
+    [
+     "Up the stairs, Dotonbori is about three minutes on foot.",
+     "Up the stairs, Dotonbori is about 3 minutes on foot."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Midosuji Line: Exit 14",
+    "small": "about 3 min to Dotonbori"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nb_c06.jpg"
+    ],
+    [
+     "nb_c04.jpg"
+    ],
+    [
+     "nb_c07.jpg"
+    ],
+    [
+     "nb_c08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: with a suitcase, use Exit 15-B.",
+     "Two: with a suitcase, use Exit 15-B."
+    ],
+    [
+     "Exit 14 is stairs only.",
+     "Exit 14 is stairs only."
+    ],
+    [
+     "Exit 15-B, right next to it, has a lift up through the Namba HIPS building.",
+     "Exit 15-B, right next to it, has a lift up through the Namba HIPS building."
+    ],
+    [
+     "You come out a few steps from Exit 14.",
+     "You come out a few steps from Exit 14."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Suitcase: Exit 15-B",
+    "small": "lift through Namba HIPS"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nb_c15.jpg"
+    ],
+    [
+     "nb_c10.jpg"
+    ],
+    [
+     "nb_c11.jpg"
+    ],
+    [
+     "nb_c12.jpg"
+    ],
+    [
+     "nb_c14.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: off the airport train, stay above ground.",
+     "Three: off the airport train, stay above ground."
+    ],
+    [
+     "Nankai trains from Kansai Airport stop at their own Namba station, by Takashimaya.",
+     "Nankai trains from Kansai Airport stop at their own Namba station, by Takashimaya."
+    ],
+    [
+     "Go down to the street, and walk north up the covered shopping street.",
+     "Go down to the street, and walk north up the covered shopping street."
+    ],
+    [
+     "It's about three hundred and seventy metres to Ebisu Bridge. No subway needed.",
+     "It's about 370 m to Ebisu Bridge. No subway needed."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Airport train: walk north",
+    "small": "about 370 m, no subway"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_nb_39438148b.mp4"
+    ],
+    [
+     "v_nb_31387679.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Namba exit guide.",
+     "Comment DM for our full Namba exit guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Namba to Dotonbori: use the right exit 🚇🦀\nOsaka things to know\n\n1️⃣ Midosuji Line: Exit 14\nWalk to the Umeda end of the platform, leave by the north gates and keep going north underground to Exit 14. Dotonbori is about 3 minutes on foot.\n\n2️⃣ Suitcase: Exit 15-B\nExit 14 is stairs only. Exit 15-B, right next to it, has a lift up through the Namba HIPS building, and you come out a few steps from Exit 14.\n\n3️⃣ Airport train: walk north\nNankai trains from Kansai Airport stop at their own Namba station by Takashimaya. Go down to the street and walk north up the covered shopping street, about 370 m to Ebisu Bridge.\n\n💬 Comment DM and we'll send you our full Namba exit guide (Kintetsu and JR Namba, late-night lifts, a quieter station 7 minutes away).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Osaka tips.\n\n📷🎥 Photos via Wikimedia Commons (NatsuTV CC0, そらみみ CC BY-SA, 663highland CC BY 2.5, Dick Thomas Johnson CC BY 2.0, 蘇育群 CC BY-SA 2.0, JEXP CC BY-SA 3.0); video: Pexels.\n\n#Osaka #Namba #Dotonbori #OsakaTravel #JapanTravel"
+}

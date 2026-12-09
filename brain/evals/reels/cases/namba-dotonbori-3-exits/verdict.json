@@ -1,0 +1,20 @@
+{
+ "slug": "namba-dotonbori-3-exits",
+ "spec": "reel/specs/namba-dotonbori-3-exits.json",
+ "video": "reel/out/namba-dotonbori-3-exits.mp4",
+ "why_in_set": "v3 run 9 Dec ~16:30 MYT: Namba to Dotonbori 3 exits (Midosuji → Umeda end, north gates, Exit 14 ~3 min; suitcase → Exit 15-B lift via Namba HIPS; Nankai airport train → street, north up covered street ~370 m to Ebisu Bridge)",
+ "judge": {
+  "J1 visuals match each sentence (Dotonbori canal, Namba Midosuji sign, platform, concourse, Exit 14/25 stairs, 15-B passage, Exit 14 entrance, 15-B exit, Namba HIPS, Rapi:t, Nankai platform, Takashimaya, Ebisubashi-suji, Ebisu Bridge)": {
+   "pass": true,
+   "why": "all Namba photos (NatsuTV CC0 exit set etc.); checked on final render"
+  },
+  "J2 facts from sources checked this run (Osaka Metro NiNE Dotonbori page: Exit 14 ~3 min) + guide (Osaka Metro station map 2 Nov 2026: Exit 15-B/Namba HIPS lift; GLTJP: ~370 m Takashimaya→Ebisubashi)": {
+   "pass": true,
+   "why": "matches"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "commuters at distance / backs; boat passengers small"
+  }
+ }
+}

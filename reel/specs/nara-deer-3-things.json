@@ -1,0 +1,210 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "nara-deer-3-things",
+ "keyword": "DEER",
+ "guide": "nara-deer-rules-crackers-bowing",
+ "series": "Nara things to know",
+ "emph": [
+  "deer crackers",
+  "bows",
+  "empty hands",
+  "maps"
+ ],
+ "pronounce": [
+  "Nara",
+  "Kasuga Taisha"
+ ],
+ "promise": "Nara deer, three things: only feed the ¥200 deer crackers (10 per pack; two vending machines near Kasuga Taisha after the stalls close); when a deer bows, give the cracker quickly, one at a time, and show empty hands when you run out (holding it back makes them bite); put maps and bags away because deer eat paper, feed with children beside you, males are more aggressive in autumn.",
+ "hook": {
+  "tag": "NARA THINGS TO KNOW",
+  "lines": [
+   "Nara's deer:",
+   "3 things",
+   "to know first"
+  ]
+ },
+ "cover": {
+  "title": "Nara's deer:|3 things|to know first",
+  "category": "NARA THINGS TO KNOW",
+  "color": "sun",
+  "clip": "nara_31348481.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_nara_35228416.mp4"
+    ],
+    [
+     "v_nara_31387609.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to see the deer in Nara? Three things first.",
+     "Going to see the deer in Nara? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nara_senbei.jpg"
+    ],
+    [
+     "nara_kiosk.jpg"
+    ],
+    [
+     "nara_30950714.jpg"
+    ],
+    [
+     "nara_33390925.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: only feed them deer crackers.",
+     "One: only feed them deer crackers."
+    ],
+    [
+     "A pack of ten costs two hundred yen, from stalls all over the park.",
+     "A pack of 10 costs ¥200, from stalls all over the park."
+    ],
+    [
+     "Bread, fruit and snacks are bad for the deer, so keep your own food away.",
+     "Bread, fruit and snacks are bad for the deer, so keep your own food away."
+    ],
+    [
+     "After the stalls close in the evening, two vending machines near Kasuga Taisha still sell them.",
+     "After the stalls close in the evening, two vending machines near Kasuga Taisha still sell them."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Deer crackers only",
+    "small": "¥200 for 10"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nara_30251265.jpg"
+    ],
+    [
+     "nara_29213233.jpg"
+    ],
+    [
+     "nara_31348481.jpg"
+    ],
+    [
+     "v_nara_16972586.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: when a deer bows, give it the cracker.",
+     "Two: when a deer bows, give it the cracker."
+    ],
+    [
+     "Hold one up, and many deer dip their heads. That's the famous Nara bow.",
+     "Hold one up, and many deer dip their heads. That's the famous Nara bow."
+    ],
+    [
+     "Hand it over quickly, one at a time. Holding it back for a photo is when they bite.",
+     "Hand it over quickly, one at a time. Holding it back for a photo is when they bite."
+    ],
+    [
+     "When you run out, show your empty hands, and they'll move on.",
+     "When you run out, show your empty hands, and they'll move on."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "A deer bows: give it fast",
+    "small": "one cracker at a time"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nara_warning.jpg"
+    ],
+    [
+     "nara_32660564.jpg"
+    ],
+    [
+     "v_nara_35228415.mp4"
+    ],
+    [
+     "nara_37694547.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: put away maps and bags.",
+     "Three: put away maps and bags."
+    ],
+    [
+     "Deer will try to eat paper: maps, leaflets, even plastic bags.",
+     "Deer will try to eat paper: maps, leaflets, even plastic bags."
+    ],
+    [
+     "Zip your bag before you buy crackers, and feed together with your children.",
+     "Zip your bag before you buy crackers, and feed together with your children."
+    ],
+    [
+     "Males with antlers can turn aggressive, especially in autumn, so give them space.",
+     "Males with antlers can turn aggressive, especially in autumn, so give them space."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Put maps and bags away",
+    "small": "deer eat paper"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_nara_35228416b.mp4"
+    ],
+    [
+     "nara_31257440.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Nara deer guide.",
+     "Comment DM for our full Nara deer guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nara's deer: 3 things to know first 🦌🍘\nNara things to know\n\n1️⃣ Deer crackers only\n¥200 for a pack of 10, sold at stalls across the park. Bread, fruit and snacks are bad for the deer. After the stalls close, two vending machines near Kasuga Taisha still sell crackers.\n\n2️⃣ A deer bows: give it fast\nHold one up and many deer dip their heads. Give it quickly, one at a time; holding it back for a photo is when they bite. Out of crackers? Show your empty hands.\n\n3️⃣ Put maps and bags away\nDeer try to eat paper and plastic bags. Zip your bag first, feed together with your kids, and give males with antlers space (autumn is when they're most aggressive).\n\n💬 Comment DM and we'll send you our full Nara deer guide (free morning deer calling, the seasons to keep your distance, which station to use).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan tips.\n\n📷🎥 Photos and video: Pexels; crackers, stall and sign photos via Wikimedia Commons (Travis CC BY 2.0, shankar s. CC BY 2.0, CC BY-SA 4.0).\n\n#Nara #NaraPark #NaraDeer #Japan #JapanTravel"
+}

@@ -10,10 +10,15 @@
 - Rapid Airport Sapporo–New Chitose: ¥1,230, about 33–37 min · JR Hokkaido (page sources) · checked 2026-11-25 · re-check 2027-02-25 · sapporo-station-which-exit, Reel mistakes-6
 - Sapporo Station bus terminal closed 30 Sep 2023; buses use street stops around the South exit until about FY2028 · page sources · checked 2026-11-25 · re-check 2027-02-25
 
+- Nikka Yoichi Distillery (added 2026-12-09): closed 23 Dec–7 Jan; all facilities close 16:15, last walk-in 15:30; guided tour free, reservation-only (reserva.be), ends with complimentary tasting incl. Single Malt Yoichi; Otaru–Yoichi ~30 min JR Hakodate Main Line, few trains; 5-min walk; bus Otaru Ekimae → Yoichi Ekimae Jujigai ~40 min · nikka.com access/facilities/FAQ · checked 2026-12-09 · re-check 2027-01-08 · yoichi-whisky-distillery-from-otaru, reel yoichi-distillery-3-things
+- Yoichi tour detail: ~70 min (50 + 20 tasting), groups 1–9 incl. children, booking up to 4 weeks ahead (slots released 9:15), starts 9:30–14:30; paid bar 30+ drinks from ¥100; guided tours in Japanese (japan-guide, Apr 2025) · Banzoku blog (updated Jun 2026) · checked 2026-12-09 · re-check 2027-03-09
+
 ## Klook activity prices (USD, as shown on Klook; change by date)
 - Checked 2026-12-06, re-check 2026-12-20 (prices and ratings drift): Osaka sumo show Shinsekai from ~US$41; Rokko snow + Arima ~US$54; Osaka 12-dish food tour ~US$67; mochi pounding ~US$30; Tokyo Shinjuku sumo show ~US$45 (5.0, 5.1K); Yeti snow day ~US$41; Shinjuku 15-dish food tour ~US$82; yakatabune cruise ~US$89; coin ring workshop ~US$18; Asahiyama/Blue Pond tour ~US$44 (4.8, 3.9K); Otaru + Bibai snow park ~US$53; Noboribetsu + Toya ~US$44 · used on the three *-winter-* pages and sapporo-station-which-exit
 
 ## Tokyo / Osaka / general
+- Nara deer: crackers ¥200 for 10 (2024 price); vending machines since 2022 at ROKUEN + Kasuga Taisha car park rest area; feed only crackers, one at a time quickly, spread empty hands when out, keep bags/maps away, feed with children, antlered males aggressive esp. autumn · narashikanko.or.jp/en/deer · checked 2026-12-09 · re-check 2027-03-09 · nara-deer-rules-crackers-bowing, reel nara-deer-3-things
+- Namba → Dotonbori: Osaka Metro Namba Exit 14 about 3 min (Nippombashi Exit 2 ~7, Shinsaibashi 4-B ~8) · Osaka Metro NiNE Dotonbori page · checked 2026-12-09 · step-free Exit 15-B / Namba HIPS lift (Osaka Metro map 2 Nov 2026) and Nankai → Ebisubashi ~370 m (GLTJP) from the guide, checked 2026-11-29 · re-check 2027-03-01 · namba-station-exit-for-dotonbori, reel namba-dotonbori-3-exits
 - Grand Sumo tournaments: Tokyo Jan, May, Sep; Osaka March · Japan Sumo Association schedule · checked 2026-12-06 · re-check 2027-06-01
 - Shibuya Sky: online ¥2,700 / ¥3,400 vs counter ¥3,000 / ¥3,700 · official site · checked 2026-12-06 · re-check 2027-03-06 · japan-what-to-book-before-you-go
 - Ghibli Museum tickets: on sale the 10th of each month at 10:00 JST for the next month, via Lawson Ticket; no door sales · official · checked 2026-12-06 · re-check 2027-03-06

@@ -1,0 +1,211 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "yoichi-distillery-3-things",
+ "keyword": "YOICHI",
+ "guide": "yoichi-whisky-distillery-from-otaru",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "free tour",
+  "booking",
+  "closed",
+  "train back"
+ ],
+ "pronounce": [
+  "Yoichi",
+  "Otaru",
+  "Hokkaido"
+ ],
+ "promise": "Yoichi whisky distillery, three things: book the free guided tour (about 70 min, tastings at the end, reservation only, up to 4 weeks ahead, in Japanese); it's closed 23 Dec–7 Jan and walk-ins get in until 15:30 for the museum, shop and paid tasting bar; go by train, about 30 min from Otaru plus a 5-min walk, few trains so check the return, pair with Otaru canal at dusk.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Yoichi whisky distillery:",
+   "3 things",
+   "to know first"
+  ]
+ },
+ "cover": {
+  "title": "Yoichi whisky|distillery:|3 things to know",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "yo_c06.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_yo_7255094.mp4"
+    ],
+    [
+     "yo_c05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to the whisky distillery in Yoichi? Three things first.",
+     "Going to the whisky distillery in Yoichi? 3 things first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "yo_c01.jpg"
+    ],
+    [
+     "yo_c06.jpg"
+    ],
+    [
+     "yo_c03.jpg"
+    ],
+    [
+     "yo_c08.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book the free tour ahead.",
+     "One: book the free tour ahead."
+    ],
+    [
+     "The guided tour is free, about seventy minutes, with whisky tastings at the end.",
+     "The guided tour is free, about 70 minutes, with whisky tastings at the end."
+    ],
+    [
+     "It's reservation only, and slots open up to four weeks ahead.",
+     "It's reservation only, and slots open up to 4 weeks ahead."
+    ],
+    [
+     "It's in Japanese, but you see the coal-fired stills up close.",
+     "It's in Japanese, but you see the coal-fired stills up close."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Book the free tour",
+    "small": "about 70 min, booking only"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "yo_c09.jpg"
+    ],
+    [
+     "yo_c04.jpg"
+    ],
+    [
+     "yo_c11.jpg"
+    ],
+    [
+     "yo_c10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: it's closed over New Year.",
+     "Two: it's closed over New Year."
+    ],
+    [
+     "The distillery shuts from the twenty-third of December to the seventh of January.",
+     "The distillery shuts from 23 December to 7 January."
+    ],
+    [
+     "On open days, walk-ins get in until three thirty, for the museum, the shop and a paid tasting bar.",
+     "On open days, walk-ins get in until 3:30 pm, for the museum, the shop and a paid tasting bar."
+    ],
+    [
+     "So go before Christmas, or after the seventh.",
+     "So go before Christmas, or after the seventh."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Closed 23 Dec–7 Jan",
+    "small": "walk-ins until 15:30"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_yo_31284553.mp4"
+    ],
+    [
+     "yo_c15.jpg"
+    ],
+    [
+     "yo_c12.jpg"
+    ],
+    [
+     "yo_ot_35505746.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: go by train, and check the train back.",
+     "Three: go by train, and check the train back."
+    ],
+    [
+     "Yoichi is about thirty minutes past Otaru, and the distillery is a five-minute walk from the station.",
+     "Yoichi is about 30 minutes past Otaru, and the distillery is a 5-minute walk from the station."
+    ],
+    [
+     "Few trains run on this line, so look up your return before the tour.",
+     "Few trains run on this line, so look up your return before the tour."
+    ],
+    [
+     "Then finish in Otaru, when the canal lamps come on at dusk.",
+     "Then finish in Otaru, when the canal lamps come on at dusk."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Train: check the way back",
+    "small": "30 min from Otaru, few trains"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_yo_7255094b.mp4"
+    ],
+    [
+     "v_yo_31150391.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Yoichi guide.",
+     "Comment DM for our full Yoichi guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Yoichi whisky distillery: 3 things to know first 🥃❄️\nHokkaido this winter\n\n1️⃣ Book the free tour\nThe guided tour is free, about 70 minutes, with tastings at the end (20+). Reservation only, slots open up to 4 weeks ahead. It's in Japanese, but you see the coal-fired stills up close.\n\n2️⃣ Closed 23 Dec–7 Jan\nOn open days, walk-ins get in until 15:30 for the museum, the shop and a paid tasting bar. Going over New Year? Go before the 23rd or from 8 January.\n\n3️⃣ Train: check the way back\nAbout 30 min from Otaru, then a 5-minute walk. Few trains run on this line, so look up your return first. Finish in Otaru when the canal lamps come on at dusk.\n\n💬 Comment DM and we'll send you our full Yoichi guide (what the tour shows you, the bus backup, how to plan the day with Otaru).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons (663highland CC BY 2.5, さかおり CC BY-SA 4.0, Koichi Oda CC BY-SA 2.0, MaedaAkihiko CC0, スミス1919 CC BY 4.0); video and other photos: Pexels.\n\n#Yoichi #Hokkaido #Otaru #JapaneseWhisky #JapanWinter"
+}
