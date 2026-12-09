@@ -1118,3 +1118,18 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - KIX 8am flight (9 Dec): "Kansai Airport Station01s5s3200.jpg" (663highland, CC BY 2.5, hero); "Nankai Namba-STA Platforms.jpg" (MaedaAkihiko, CC0); "Rinku Gate Tower Building02s3200.jpg" (663highland, CC BY 2.5); "KIX T1 Departure.jpg" (AirportTerminalGuy, CC BY 4.0); "Nankai 50000 series 50002F.jpg" (日根野, CC BY-SA 4.0, card).
 - Kobe Kitano + waterfront (9 Dec): "Weathercock House Kobe Kitano Ijinkan 風見鶏の館（旧トーマス住宅）.jpg" (Manish Prabhune, CC BY 4.0, hero); "Thomas House 20150920.jpg" (そらみみ, CC BY-SA 4.0); "View of Nankinmachi, Kobe 20150920.JPG" (そらみみ, CC BY-SA 4.0); "Kobe Port Tower and Maritime Museum, November 2016.jpg" (Martin Falbisoner, CC BY-SA 4.0, strip); "Kobe beef meal served in a steakhouse in Kobe.jpeg" (ZhengZhou, CC BY-SA 4.0); "Kobe Meriken Park01bs3200.jpg" (663highland, CC BY 2.5).
 - Backfill 9 Dec run: sapporo-snow-fun-without-skiing + Pexels 20612287 (snowmobile line, Japan) and 36503307 (snowy poplar avenue, Sapporo); looked at both.
+
+## 9 Dec 2026 run (guides: kobe-beef-8000-yen-lunch-or-dinner, nada-sake-two-breweries-after-lunch, akashiyaki-vs-osaka-takoyaki)
+- Jiashiang Wang · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:JP-28_Kobe_Kobe-Beef.jpg · kobe-beef-8000 (hero; Kobe beef at Mouriya)
+- sailko · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Kobe_steak_preparation,_in_kobe,_02.jpg · kobe-beef-8000
+- Orlando G. Calvo · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:4_Kobe_Beef,_Kobe_Japan.jpg · kobe-beef-8000
+- ZhengZhou · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kobe_beef_meal_served_in_a_steakhouse_in_Kobe.jpeg · kobe-beef-8000 (reused)
+- 桂鷺淵 · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Kikumasamune_Sake_brewery_museum_2025_a.jpg · nada-sake (hero + strip)
+- 桂鷺淵 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Hakutsuru_Sake_Brewery_Museum_2018_a.jpg · nada-sake (strip)
+- hslo · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:A_Hakutsuru_Sake_Brewery_Museum_exhibit.jpg · nada-sake
+- Mandm · CC0 · https://commons.wikimedia.org/wiki/File:Shushinkan_sugitama.JPG · nada-sake
+- Hideyuki KAMON · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Kikichoko.jpg · nada-sake (strip + figure)
+- Midori · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Akashiyaki_Tamagoyaki.JPG · akashiyaki (hero)
+- City Foodsters · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Honkeohtako%27s_takoyaki,_Osaka;_December_2013_(04).jpg · akashiyaki
+- m-louis .® · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Uonotana_shopping_arcade,_Akashi,_Hyogo_2021-11-28.jpg · akashiyaki
+- 松岡明芳 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Octopus-Uontana_Akashi_Honmachi_明石本町魚の棚のタコ_DSCF2146.jpg · akashiyaki
