@@ -959,9 +959,17 @@
   "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
   "title": "Hankyu or Hanshin Umeda Food Hall? Hanshin for ¥187 Ikayaki, Hankyu for This Week's Sweets"
  },
+ "UONOTANA": {
+  "url": "https://japanbystation.com/akashi-uonotana-at-2pm",
+  "title": "Akashi Uonotana at 2 p.m.: Too Late? No, That's When the Midday Catch Is In"
+ },
  "AKASHI": {
   "url": "https://japanbystation.com/akashiyaki-vs-osaka-takoyaki",
   "title": "Akashiyaki vs Osaka Takoyaki: Same Octopus, Opposite Idea (Dip It in Broth, 15 Min from Kobe)"
+ },
+ "ARIMA": {
+  "url": "https://japanbystation.com/arima-onsen-day-bath-or-overnight",
+  "title": "Arima Onsen: Day Bath or Overnight? ¥650 Bath, ¥7,920 Ryokan Lunch, or ¥44,000 a Night"
  },
  "ASAHIYAMA": {
   "url": "https://japanbystation.com/asahiyama-zoo-in-winter-from-sapporo",
@@ -1006,6 +1014,10 @@
  "KITANO": {
   "url": "https://japanbystation.com/kobe-kitano-and-waterfront-in-one-day",
   "title": "Kobe Kitano and the Waterfront in One Day: Yes, If Lunch Starts by Noon (Downhill All the Way, Back in Osaka in 25 Minutes)"
+ },
+ "ROKKO": {
+  "url": "https://japanbystation.com/mount-rokko-night-view-back-to-osaka",
+  "title": "Mount Rokko Night View: Can You Get Back to Osaka? Yes, Last Cable 21:10 (Last Bus 18:35 on Weekdays)"
  },
  "NADA": {
   "url": "https://japanbystation.com/nada-sake-two-breweries-after-lunch",
