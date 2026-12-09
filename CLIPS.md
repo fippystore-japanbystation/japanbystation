@@ -1133,3 +1133,13 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - City Foodsters · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Honkeohtako%27s_takoyaki,_Osaka;_December_2013_(04).jpg · akashiyaki
 - m-louis .® · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Uonotana_shopping_arcade,_Akashi,_Hyogo_2021-11-28.jpg · akashiyaki
 - 松岡明芳 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Octopus-Uontana_Akashi_Honmachi_明石本町魚の棚のタコ_DSCF2146.jpg · akashiyaki
+
+## 10 Dec 2026 run (guides: arima-onsen-day-bath-or-overnight, mount-rokko-night-view-back-to-osaka, akashi-uonotana-at-2pm) — Wikimedia Commons photos used on pages
+- 663highland, CC BY 2.5: File:Arima_Onsen_Yumotozaka01s3200.jpg (hero), File:Kin-no-yu_Arima_Onsen01s3200.jpg, File:Arima_Onsen_Kobe05s5s3200.jpg — arima-onsen-day-bath-or-overnight
+- Mass Ave 975, CC BY-SA 3.0: File:Kinsen01.JPG — arima-onsen-day-bath-or-overnight
+- Mugu-shisai, CC BY-SA 3.0: File:Night_View_from_Mount_Rokko_2008-02.JPG (hero) — mount-rokko-night-view-back-to-osaka
+- そらみみ, CC BY-SA 4.0: File:Funicular_of_Rokko_Cable_Line_at_night.jpg, File:Rokko-Shidare_Observatory_from_Rokko_View_Palace.JPG, File:View_from_Miharashi_Tower_in_Rokko_Garden_Terrace_at_dusk_20141008-1.JPG — mount-rokko-night-view-back-to-osaka
+- jim212jim, CC BY 2.0: File:Uonotana_Market_by_jim212jim_in_Akashi,_Hyogo.jpg (hero) — akashi-uonotana-at-2pm
+- m-louis .®, CC BY-SA 2.0: File:Uonotana_shopping_arcade_2,_Akashi,_Hyogo_2021-11-28.jpg — akashi-uonotana-at-2pm
+- Mti, CC BY-SA 3.0: File:Akashi_Octopus_fried.JPG — akashi-uonotana-at-2pm
+- 松岡明芳, CC BY-SA 3.0: File:Akashi-uontana,2010年末-魚の棚商店街_DSCF0215.JPG — akashi-uonotana-at-2pm
