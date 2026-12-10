@@ -17,7 +17,7 @@ def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
-    links="".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
+    links=a("home","index.html","Home")+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
@@ -960,6 +960,94 @@ for _fn in ("stations.html","hungry.html"):  # SEO 30 Nov: these were added afte
     if _fn in pages: OGIMG.setdefault(_fn,"glico")
 urls=[]
 _CITYHUB={c:fn for fn,c in _HUBS.items() if fn in pages}
+# ===== SITE ORGANISATION v1 (Ling 10 Dec 13:12): Home link, organised All-guides page, latest by city, IG banner between sections, no text over busy photos =====
+_CITY_ORDER=["Tokyo","Osaka","Hokkaido","Kyoto","Fukuoka","Hiroshima","Kobe","Nagoya","Nara","Okinawa","Kanazawa","Japan"]
+def _corder(c): return _CITY_ORDER.index(c) if c in _CITY_ORDER else 50
+_TOPICS=[("stay","Where to stay",("Where to stay","Budget stays","Groups")),
+         ("trains","Airports & trains",("Getting there","Getting around","Station guide","Luggage")),
+         ("food","Food",("Food","Local food","Eat and explore")),
+         ("trips","Day trips",("Day trips","Day trip","Day plans")),
+         ("do","Things to do",("Things to do","Nightlife","Neighbourhood guide")),
+         ("season","Seasonal",("Season","Seasonal"))]
+def _topic(g):
+    for k,lab,cats in _TOPICS:
+        if g.get("cat") in cats: return k
+    return "do"
+def _fcard(g):
+    c=_card(g); return c.replace('<a class="post" ',f'<a class="post" data-city="{cslug(g["city"])}" data-topic="{_topic(g)}" data-t="{html.escape(g["title"].lower())}" ',1)
+_IGBAN=('<div class="wrap"><aside class="igban" aria-label="Ask us on Instagram"><div><b>Planning a trip and stuck on something?</b>'
+        '<span>DM us on Instagram. We love to chat Japan and read every message.</span></div>'
+        '<a href="https://www.instagram.com/japanbystation/" target="_blank" rel="noopener" onclick="try{gtag(\'event\',\'ig_banner_click\')}catch(e){}">💬 Message @japanbystation</a></aside></div>')
+_ORGCSS='''<style>
+.igban{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0 8px;padding:18px 22px;border-radius:12px;background:linear-gradient(90deg,#fff1ec,#eef6ff);border:1px solid #f1d9cf}
+.igban b{display:block;font-family:var(--display);font-size:19px;margin-bottom:2px}.igban span{font-size:15px;opacity:.85}
+.igban a{background:#221D19;color:#fff!important;text-decoration:none!important;padding:11px 16px;border-radius:999px;font-weight:700;font-size:14.5px;white-space:nowrap}
+.gfilter{position:sticky;top:0;z-index:20;background:rgba(250,248,244,.97);backdrop-filter:blur(6px);border-bottom:1px solid #ece6dd;padding:12px 0 10px}
+.gfilter .wrap{max-width:1100px}.gf-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 0 8px;border:0;margin:0}.gf-row::-webkit-scrollbar{display:none}@media(min-width:900px){.gf-row{flex-wrap:wrap;overflow:visible}}
+.gfilter button{flex:0 0 auto;border:1px solid #ddd3c7;background:#fff;border-radius:999px;padding:7px 13px;font-size:14px;cursor:pointer;color:#221D19}
+.gfilter button small{opacity:.6;margin-left:4px}
+.gfilter button.on{background:#221D19;color:#fff;border-color:#221D19}
+.gfilter input{width:100%;max-width:360px;border:1px solid #ddd3c7;border-radius:999px;padding:8px 14px;font-size:15px;margin-top:2px;background:#fff}
+.gsec .sec-h{display:flex;align-items:baseline;gap:12px}.gsec .sec-h a{font-size:14px;margin-left:auto}
+.gsec:not(.filt) .post.more-hide{display:none}
+.gshow{margin:14px 0 0;border:1px solid #221D19;background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
+.gnone{display:none;padding:30px 0;font-size:16px}
+.lat-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px}.lat-chips::-webkit-scrollbar{display:none}
+.lat-chips button{flex:0 0 auto;border:1px solid #ddd3c7;background:#fff;border-radius:999px;padding:7px 13px;font-size:14px;cursor:pointer}
+.lat-chips button.on{background:#221D19;color:#fff;border-color:#221D19}
+.latest2 .posts{display:grid!important;grid-template-columns:1fr;gap:16px}
+@media(min-width:700px){.latest2 .posts{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.latest2 .posts{grid-template-columns:1fr 1fr 1fr}}
+.latest2 .post.lhide{display:none}
+.latest2 .allg{display:inline-block;margin-top:16px;font-weight:700}
+.feat-big .feat-tx{background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.62) 32%,rgba(0,0,0,.9))!important;padding-top:70px!important}
+.feat-big .feat-tx b,.feat-big .feat-tx span,.feat-big small{text-shadow:0 1px 3px rgba(0,0,0,.6)}
+@media(max-width:699px){.feat-big{min-height:0!important;display:flex!important;flex-direction:column;background:#221D19}.feat-big img{position:static!important;height:210px!important}.feat-big .feat-tx{position:static!important;background:#221D19!important;padding:16px 18px 18px!important}}
+</style>'''
+# 1) All guides page
+_gcs=sorted({g["city"] for g in ALLG},key=_corder)
+_cnt_c={c:sum(1 for g in ALLG if g["city"]==c) for c in _gcs}
+_cnt_t={k:sum(1 for g in ALLG if _topic(g)==k) for k,_l,_c in _TOPICS}
+_gi=(f'<header class="hero hero-lite"><div class="wrap"><span class="kicker">All guides</span><h1>Every Japan by Station guide</h1><p>{len(ALLG)} guides in {len(_gcs)} areas: where to stay, airport trains with fares, free station exit maps, local food and day trips. Pick a city or a topic below, or search.</p></div></header>'
+     '<div class="gfilter"><div class="wrap"><div class="gf-row" id="gcity"><button class="on" data-v="">All cities</button>'+''.join(f'<button data-v="{cslug(c)}">{"Japan-wide" if c=="Japan" else c}<small>{_cnt_c[c]}</small></button>' for c in _gcs)+'</div>'
+     '<div class="gf-row" id="gtopic"><button class="on" data-v="">All topics</button>'+''.join(f'<button data-v="{k}">{l}<small>{_cnt_t[k]}</small></button>' for k,l,_c in _TOPICS if _cnt_t[k])+'</div>'
+     '<input id="gq" type="search" placeholder="Search guides, e.g. Narita, ramen, Kyoto Station" aria-label="Search guides"></div></div><main>')
+for i,c in enumerate(_gcs):
+    _gs=[g for g in ALLG if g["city"]==c]
+    _cards=''.join(_fcard(g).replace('<a class="post" ','<a class="post more-hide" ',1) if j>=6 else _fcard(g) for j,g in enumerate(_gs))
+    _hub=f'<a href="{cslug(c)}.html">{c} guide hub →</a>' if c!="Japan" else ''
+    _gi+=(f'<section class="wrap sec gsec" id="{cslug(c)}" data-city="{cslug(c)}" aria-labelledby="h-{cslug(c)}"><div class="sec-h"><h2 id="h-{cslug(c)}">{"Japan-wide" if c=="Japan" else c} <small style="font-size:15px;opacity:.6">{len(_gs)} guides</small></h2>{_hub}</div>'
+          f'<div class="posts">{_cards}</div>'+(f'<button class="gshow" type="button">Show all {len(_gs)} {"Japan-wide" if c=="Japan" else c} guides</button>' if len(_gs)>6 else '')+'</section>')
+    if i==1: _gi+=_IGBAN
+_gi+='<div class="wrap"><p class="gnone" id="gnone">No guide matches yet. Try another word, or DM us on Instagram and we will point you to the right one.</p></div></main>'
+_gi+='''<script>(function(){var city="",topic="",q="";function sel(id,cb){var r=document.getElementById(id);r.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(r.children,function(x){x.classList.toggle("on",x===b)});cb(b.getAttribute("data-v"));apply()})}
+sel("gcity",function(v){city=v});sel("gtopic",function(v){topic=v});
+var qi=document.getElementById("gq");qi.addEventListener("input",function(){q=qi.value.trim().toLowerCase();apply()});
+[].forEach.call(document.querySelectorAll(".gshow"),function(b){b.addEventListener("click",function(){var s=b.closest("section");s.classList.add("open");[].forEach.call(s.querySelectorAll(".post.more-hide"),function(p){p.classList.remove("more-hide")});b.remove()})});
+function apply(){var any=false,filt=city||topic||q;[].forEach.call(document.querySelectorAll(".gsec"),function(s){var n=0;s.classList.toggle("filt",!!filt);[].forEach.call(s.querySelectorAll(".post"),function(p){var ok=(!city||p.dataset.city===city)&&(!topic||p.dataset.topic===topic)&&(!q||p.dataset.t.indexOf(q)>-1||p.textContent.toLowerCase().indexOf(q)>-1);p.style.display=ok?"":"none";if(ok)n++});s.style.display=n?"":"none";var b=s.querySelector(".gshow");if(b)b.style.display=filt?"none":"";if(n)any=true});document.getElementById("gnone").style.display=any?"none":"block";try{if(filt)gtag("event","guides_filter",{city:city,topic:topic})}catch(e){}}
+var h=location.hash.slice(1);if(h){var bb=document.querySelector('#gcity button[data-v="'+h+'"]');if(bb){bb.click();}}})();</script>'''
+pages["guides.html"]=(pages["guides.html"][0],"guides",_gi+_ORGCSS)
+# 2) Home: latest guides by city
+_hb=pages["index.html"][2]
+_lm=re.search(r'<section class="wrap sec home-rail"[^>]*>.*?</section>',_hb,re.S)
+if _lm:
+    _lat=[g for g in ALLG][:30]
+    _lcs=[c for c in ["Tokyo","Osaka","Hokkaido","Kyoto"] if any(g["city"]==c for g in _lat)]
+    _lsec=('<section class="wrap sec latest2" aria-labelledby="h-posts"><div class="sec-h"><span class="kicker">Fresh from us</span><h2 id="h-posts">Latest guides</h2></div>'
+           '<div class="lat-chips" id="latc"><button class="on" data-v="">All</button>'+''.join(f'<button data-v="{cslug(c)}">{c}</button>' for c in _lcs)+'<button data-v="more">Other cities</button></div>'
+           '<div class="posts">'+''.join(_fcard(g) for g in _lat)+'</div><a class="allg" href="guides.html">See all guides, by city and topic →</a></section>'
+           '<script>(function(){var r=document.getElementById("latc");if(!r)return;var main=["tokyo","osaka","hokkaido","kyoto"];function show(v){var n=0;[].forEach.call(document.querySelectorAll(".latest2 .post"),function(p){var c=p.dataset.city;var ok=!v||(v==="more"?main.indexOf(c)<0:c===v);if(ok&&n<6){p.classList.remove("lhide");n++}else p.classList.add("lhide")})}r.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(r.children,function(x){x.classList.toggle("on",x===b)});show(b.getAttribute("data-v"))});show("")})();</script>')
+    _hb=_hb.replace(_lm.group(0),_lsec,1)
+pages["index.html"]=(pages["index.html"][0],pages["index.html"][1],_hb+_ORGCSS)
+# 3) Hubs: IG banner after the first section
+for _c in _gcs:
+    _sl=cslug(_c)+".html"
+    if _sl in pages:
+        _p=pages[_sl]; _b=_p[2]
+        _i=_b.find('</section>',_b.find('class="wrap sec hubsec'))
+        if _i>0 and 'class="igban"' not in _b: _b=_b[:_i+10]+_IGBAN+_b[_i+10:]
+        pages[_sl]=(_p[0],_p[1],_b+_ORGCSS)
+
 for fn,(h,active,b) in pages.items():
     # EDITORIAL v1 (Ling 6 Dec): breadcrumb above every guide + "How we check" in the byline (trust layer)
     if fn in GMETA and '<header class="hero' in b and 'class="crumbs' not in b:
