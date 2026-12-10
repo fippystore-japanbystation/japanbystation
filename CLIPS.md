@@ -1156,3 +1156,17 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - Alexandr3126, CC BY-SA 4.0: File:Tokyo_Station_(Marunouchi_Building).jpg — tokyo-station-step-free-lifts
 - MaedaAkihiko, CC BY-SA 4.0: File:JR-East-Tokyo-STA_Marunouchi-south-Gate.jpg — tokyo-station-step-free-lifts
 - MaedaAkihiko, CC BY-SA 4.0: File:JR-East-Tokyo-STA_Yaesu-central-Gate.jpg — tokyo-station-step-free-lifts
+- 663highland, CC BY 2.5: File:Takarazuka_grand_theater03s3200.jpg — takarazuka-half-day-without-a-theatre-ticket
+- MASA, CC BY-SA 3.0: File:Hananomichi_Street_at_Takarazuka_(2).jpg — takarazuka-half-day-without-a-theatre-ticket
+- Asturio Cantabrio, CC BY-SA 4.0: File:Osamu_Tezuka_Manga_Museum_ac_(1).jpg — takarazuka-half-day-without-a-theatre-ticket
+- Oilstreet, CC BY 2.5: File:Takarazuka_Arts_Center_Takarazuka_Japan01-r.jpg — takarazuka-half-day-without-a-theatre-ticket
+- ganden, CC BY 4.0: File:Kyoto-Byodoin_Phoenix_Hall-xl.jpg — uji-noon-start-byodoin-or-matcha-first
+- Dick Thomas Johnson, CC BY 2.0: File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910195053).jpg — uji-noon-start-byodoin-or-matcha-first
+- 掬茶, CC BY-SA 4.0: File:View_of_Uji_River_from_Uji_Bridge_20260922a.jpg — uji-noon-start-byodoin-or-matcha-first
+- Kuroshio no Neko, CC BY 4.0: File:Kisen_Bridge,_Uji_River_at_sunset_-_December_2025.jpg — uji-noon-start-byodoin-or-matcha-first
+- Saigen Jiro, CC0: File:Ujigami-jinja,_honden.jpg — uji-noon-start-byodoin-or-matcha-first
+- Luka Peternel, CC BY-SA 4.0: File:Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg — fushimi-inari-and-sake-district-which-order
+- 663highland, CC BY 2.5: File:Gekkeikan_Okura_Sake_Museum01nt3200.jpg — fushimi-inari-and-sake-district-which-order
+- 663highland, CC BY 2.5: File:Kyoto_Fushimi_Horikawa06st3200.jpg — fushimi-inari-and-sake-district-which-order
+- Ichii-ya, CC BY-SA 4.0: File:Torisei.jpg — fushimi-inari-and-sake-district-which-order
+- Dick Thomas Johnson, CC BY 2.0: File:Fushimi_Inari_Taisha_(50911021012).jpg — fushimi-inari-and-sake-district-which-order
