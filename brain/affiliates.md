@@ -34,3 +34,11 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - One partner per need on a page (don't show Klook AND Viator for the same tour). Max one BOOK box per page (2–4 options) + at most one in-text link where it answers the question.
 - No affiliate links or wording in IG/FB posts, captions, Reels. DMs: only when the person asks for something bookable (Ling 9 Dec allowed it for Gigi's Niseko shuttle).
 - Track: every new program gets a Sub ID / click_block so the nightly review can see clicks per program.
+
+## 2026-12-10 14:30 Involve Asia status
+- Property "Japan by Station" approved (email 13:24). Publisher ACCOUNT still under review: Apply/Promote show "only available to approved publishers, allow up to 48h". No links can be made yet.
+- Already Pending in IA (Travel): Booking.com (up to 2.8%), Trip.com (up to 5.6%), Rakuten Travel (4.2%), Tiqets (7%).
+- Ready once account approved: KKday Global (up to 14%, shows Promote), Pelago (up to 5.6%).
+- byFood: NOT in IA directory (MY + International searched). Use byFood's own affiliate form instead if wanted.
+- Plan when approved: hotels (Booking/Trip.com/Rakuten) on where-to-stay pages as a 2nd option next to existing box; one partner per need, one BOOK box per page; Sub ID per page / igdm.
+- Re-check: scheduled 12 Dec 13:33.
