@@ -184,7 +184,7 @@ pages["about.html"]=(head("About Japan by Station (japanbystation.com)","100+ Ja
   <h2>Contact</h2>
   <p>Spotted a wrong time or a closed attraction? Send us a message on Instagram at <b>@japanbystation</b> and we'll fix it.</p>
 '''))
-pages["disclosure.html"]=(head("How We Make Money","Japan by Station earns commissions from some booking links (Booking.com, Agoda, Klook, Trip.com, Rakuten Travel). How it works, and why it never changes your price or our picks."),"",simple("","How we make money",'''
+pages["disclosure.html"]=(head("How We Make Money","Japan by Station earns commissions from some hotel and ticket booking links. How it works, and why it never changes your price or our picks."),"",simple("","How we make money",'''
   <p>Some links on Japan by Station go to booking sites such as Agoda, Booking.com, Klook, KKday, Trip.com and Rakuten Travel. If you book through one of those links, we may earn a small commission. You pay the same price either way.</p>
   <p>Commissions never decide which area we recommend. We recommend areas based on train times, walking distances and who is travelling. If an area isn't a good fit for you, we say so, even when it would be easier to sell.</p>
   <p>These commissions pay for keeping our guides checked and up to date.</p>
