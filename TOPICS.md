@@ -485,9 +485,9 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] 26 · akashi-uonotana-at-2pm · UONOTANA · page ✓ (10 Dec: hiruami 11:30 auction angle; Hayaki, Nonbee, Mitsuboshi, Takoiso)
 - [x] F13 · tokyo-sweets-taiyaki-ningyo-yaki-anmitsu · TAIYAKI (+NINGYOYAKI) · page ✓ (10 Dec run2, FOOD format A 'eat it differently': tennen vs yoshoku (nippon.com), Naniwaya 1909, Yanagiya 1916 12:30–18:00 Tue–Sat cash ¥200, Wakaba 1953 closed Wed/Sun; Shigemori Eishindo ¥130 + Itakuraya 1907 until sold out; Hatsune 1837 closed Tue, Mihashi Ueno to 21:00 weekdays, Umezono awa-zenzai ~¥900; all 8 4★+; Ningyocho afternoon route; one more = Naniwaya's 8-hour bean paste + upstairs café; 5 CC photos) · FB fb-taiyaki-1 (fun, no link, designed image)
 - [x] 27 · himeji-castle-and-garden-back-in-osaka-by-six · HIMEJI · page ✓ (10 Dec run2: A/B/C + verdict; castle ¥2,500 (non-residents since 1 Mar 2026), ¥2,600 with Koko-en, 9–17 last entry 16:00, closed 29–30 Dec, shoes off/no lifts (himejicastle.jp); Koko-en ¥400 last entry 16:30; Kassui-ken 10–16 L.O. 15:30 from ¥1,680 (4★+); Jorudan Wed 13 Jan 2027: Osaka 9:06→10:08, Himeji 16:41→Osaka 17:43 ¥1,460, Nozomi 16:59 + JR → 17:42 ¥3,220; decide on garden by 14:45; Maneki ekisoba up-platform 4★+ (down 3.9 out); C = Shiromidai Park + garden; one more = station castle-view deck; 5 CC photos) · FB fb-himeji-1 (fun, no link, designed image)
-- [ ] 28 Takarazuka without a theatre ticket  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [ ] 29 Uji: temple or matcha first (noon start)  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [ ] 30 Fushimi Inari vs sake district order  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [~] 10 Dec 11:42 28 Takarazuka without a theatre ticket  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [~] 10 Dec 11:42 29 Uji: temple or matcha first (noon start)  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [~] 10 Dec 11:42 30 Fushimi Inari vs sake district order  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] F14 · Kyoto · FOOD · Uji and Kyoto tea sweets beyond matcha ice cream: warabi mochi, chazuke, Uji matcha soba
 - [ ] 31 Arashiyama overnight for first light  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 32 Komyo-ji, Nagaokakyo without a car  (Kansai trip · BRIEFS-KANSAI-40.md)
