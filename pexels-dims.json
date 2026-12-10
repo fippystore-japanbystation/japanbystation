@@ -1768,6 +1768,62 @@
   "20612287": [
    1200,
    1500
+  ],
+  "721480": [
+   1200,
+   795
+  ],
+  "884596": [
+   1200,
+   801
+  ],
+  "2070028": [
+   1200,
+   800
+  ],
+  "4224212": [
+   1200,
+   1800
+  ],
+  "4518697": [
+   1200,
+   1800
+  ],
+  "5320072": [
+   1200,
+   800
+  ],
+  "5720903": [
+   1200,
+   1803
+  ],
+  "6038919": [
+   1200,
+   800
+  ],
+  "7966511": [
+   1200,
+   1800
+  ],
+  "15205208": [
+   1200,
+   1600
+  ],
+  "16736216": [
+   1200,
+   800
+  ],
+  "17959149": [
+   1200,
+   1600
+  ],
+  "19915911": [
+   1200,
+   904
+  ],
+  "31227086": [
+   1200,
+   2133
   ]
  },
  "urls": {
@@ -2062,6 +2118,26 @@
   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Night_View_from_Mount_Rokko_2008-02.JPG/1280px-Night_View_from_Mount_Rokko_2008-02.JPG": [
    1280,
    960
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg/1280px-Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg": [
+   1280,
+   853
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Naniwaya_Sohonten1.JPG/1280px-Naniwaya_Sohonten1.JPG": [
+   1280,
+   960
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Takarazuka_grand_theater03s3200.jpg/1280px-Takarazuka_grand_theater03s3200.jpg": [
+   1280,
+   853
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Himeji_Castle%2C_November_2016_-02.jpg/1280px-Himeji_Castle%2C_November_2016_-02.jpg": [
+   1280,
+   664
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kyoto-Byodoin_Phoenix_Hall-xl.jpg/1280px-Kyoto-Byodoin_Phoenix_Hall-xl.jpg": [
+   1280,
+   853
   ]
  }
 }
