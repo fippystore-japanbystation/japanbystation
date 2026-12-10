@@ -13,6 +13,23 @@ Read this before adding any booking link. Ling signs up / sets payout himself; w
 - Arigato Travel (food tours): 10% reported, $150 min payout (unverified).
 - airKitchen (cooking classes): 10% reported, payout terms not public (unverified).
 
+## Involve Asia (Malaysian network) — property "Japan by Station" approved 10 Dec 2026 (property id 1570507)
+Links: Deeplink Generator (app.involve.asia/v2/publisher/deeplink-generator) → invl.me short links. Sub ID 1 = page slug (or "igdm" for DMs). Put site links in brain/aff-links.json (plain URL → invl.me); build.py swaps them and tags data-partner for GA.
+Applied 10 Dec (Ling: "申请。所有适合的都做"):
+- KKday Global — APPROVED instantly. Up to 14% (category-based), 30-day cookie, DMs/social allowed. Use ONLY where Klook doesn't sell the product (Klook stays the activities partner).
+- Rakuten Travel — pending (ETA 2 working days). 4.2% on Japan hotels booked on travel.rakuten.com (English) after check-out; 0.7% if a Rakuten coupon is used. 30-day cookie, banners + DMs allowed. Best for ryokan / onsen pages.
+- Trip.com — pending. Hotels up to 5.6%, trains 1.8%, airport transfer 3.5%, tours 2.5%; web cookie 30 days (app 7). Banners + DMs allowed.
+- Booking.com (via IA) — pending. Hotels 2.8%, IN-SESSION only (no cookie), commission ONLY for visitors from Asian countries (MY, SG, PH, HK, TW, KR, TH, ID, VN, IN… not US/UK/EU/AU). NOT allowed: banners, social, DMs. Use only to wrap the existing booking.com buttons on pages.
+- Tiqets — pending. 7% on all products, 30-day cookie, banners + DMs allowed. Backup for museum/attraction tickets Klook lacks.
+- byFood is NOT on Involve Asia (checked 10 Dec) → only via Impact.
+- Skipped: Agoda EU (EU-only), Hotels.com/Expedia/Traveloka (country sites), Go City (1.4%), Klook via IA (already via Travelpayouts), Pelago (overlaps Klook).
+
+## Placement plan (10 Dec, project lead)
+- Hotels: the booking.com buttons on ~127 guides get wrapped with the IA Booking.com link once approved (earns from Asian visitors; today they earn nothing). The "also check hotels in CITY" line moves from Klook to Trip.com once approved (higher hotel rate, 30-day cookie). Ryokan / onsen / one-night pages (Hakone, Arima, Jozankei, Kawaguchiko Fuji-view, Ginzan, Kinosaki-type) get Rakuten Travel instead of Trip.com.
+- Activities, passes, tickets: Klook stays. KKday/Tiqets only for a product Klook doesn't have.
+- Banners: only partners that allow Display Banner (Rakuten, Trip.com, Tiqets, KKday); IA creatives only; one banner max per page, in the existing BOOK box area, never mid-story.
+- DMs: rule unchanged (link only when the person asks for something bookable). Allowed in DMs: Klook (igdm), KKday, Trip.com, Rakuten, Tiqets. NOT Booking.com (IA forbids messenger traffic). Default DM reply still sends our guide page, which now carries the tracked links.
+
 ## Rules
 - One partner per need on a page (don't show Klook AND Viator for the same tour). Max one BOOK box per page (2–4 options) + at most one in-text link where it answers the question.
 - No affiliate links or wording in IG/FB posts, captions, Reels. DMs: only when the person asks for something bookable (Ling 9 Dec allowed it for Gigi's Niseko shuttle).

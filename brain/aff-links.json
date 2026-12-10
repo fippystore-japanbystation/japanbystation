@@ -1,0 +1,4 @@
+{
+ "note": "Plain partner URL used in pages -> tracked Involve Asia short link (invl.me, made in the IA Deeplink Generator with Sub ID 1 = page slug). build.py swaps them at build time and adds data-partner for GA. Leave 'to' empty until the program is approved.",
+ "links": {}
+}
