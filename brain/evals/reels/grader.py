@@ -54,7 +54,13 @@ def grade(slug):
     q("Q8 no links or affiliate words in the caption", not re.search(r"https?://|klook\.com|booking\.com|affiliate|commission|link in bio", cap, re.I), "")
     usesphotos = any(c[0].lower().endswith((".jpg", ".png", ".jpeg")) for x in S for c in (x.get("clips") or [x.get("clip")]))
     q("Q9 photo credits in the caption when photos are used", (not usesphotos) or ("📷" in cap or "Photo" in cap), "")
-    # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
+    # Q15 (Ling 10 Dec): hook says what the viewer gains, not what others don't know / not a bare "3 things to know"
+    _hk = " ".join(c[0] for x in S if x["id"] == "hook" for c in x["clauses"]).lower()
+    _cap1 = cap.split("\n")[0].lower()
+    _bad = re.search(r"(visitors|tourists|most people|people)\s+(never|don't|do not|always miss|miss)", _hk + " " + _cap1)
+    _bare = re.search(r"(three|3) things( to know)?( first| before you go)?[.!?]?\s*$", _hk.strip()) and not re.search(r"(save|skip|best|easy|cheap|free|wish|so you|without|how to|that |stops|loved)", _hk)
+    q("Q15 hook names the viewer's payoff (not others' mistakes, not a bare '3 things to know')", not _bad and not _bare, _hk[:80])
+# Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
     # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
     wps = 2.6 * sp_
     def secs(x): return len(" ".join(c[0] for c in x["clauses"]).split()) / wps + gap

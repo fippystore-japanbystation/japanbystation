@@ -584,3 +584,12 @@ EVERY SEO RUN:
   - Ice fishing for smelt on frozen Lake Abashiri (gear and tempura kit for rent).
   - Every page made for these (Ling 9 Dec 11:32) gets Klook options in build.py BOOK, e.g. Yoichi distillery tour, Tomamu shuttle bus (activity 82816), Shikotsu ice festival day tour, drift ice tour from Sapporo, Niseko shuttle bus (activity 82391), lift + rental. On the page only, never in Reels or captions.
   - Still to check before use: Royce Chocolate World at New Chitose, Sapporo Beer Museum, Shiroi Koibito Park (Ling's favourite), Lake Toya winter illumination tunnel.
+
+## HOOKS v2 — Ling 10 Dec 10:01 (applies to every new Reel; part of ALL NEW STYLE)
+Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody needs to know what others don't order. Say what THE VIEWER should know or do. And "Osaka Castle: 3 things to know" is too plain.
+- Frame it as the viewer's gain: what to eat / do / book, how to save time, money or a wasted day, the best view, the easy way. Never "visitors never…", "tourists don't know…", "most people miss…" as the main idea.
+- Name the payoff in the hook (spoken line, on-screen title AND caption first line): "Osaka: 3 dishes to eat besides takoyaki", "Osaka Castle: the view most people never climb to" is still other-people framing → "Osaka Castle: the best view (and it's free)".
+- "3 things to know" alone is not a hook. Keep the number if useful, but add the reason: "Sapporo to Hakodate by train: 3 things that save you hours".
+- Patterns that work for us: "Going to <place> this winter? <specific promise>." (Otaru 13K views) · "<Place> this winter: 3 things I wish I knew" (3.7K) · "<Place>: how to <get X / skip Y / do Z the easy way>" · "The seat / exit / time that <payoff>".
+- Topic matters as much as wording (9 Dec data): Hokkaido winter trip topics 2,000–13,000 views; Tokyo/Osaka station and landmark topics 400–800. Station topics only with a concrete pain ("Lost in Shinjuku Station? Use these 3 exits").
+- The 7 waiting Reels made before this rule got new caption first lines on 10 Dec (spoken hooks unchanged).
