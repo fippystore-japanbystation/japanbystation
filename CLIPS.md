@@ -1182,3 +1182,17 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - Washing Machine, CC0: File:Gyokuro-after-steeping.jpg — uji-tea-food-beyond-matcha-ice-cream
 - 京都東, CC BY-SA 4.0: File:Uji-Bridge.jpg — uji-tea-food-beyond-matcha-ice-cream
 - Marcel Montes, CC BY-SA 2.5: File:Matcha_warabimochi.jpg — uji-tea-food-beyond-matcha-ice-cream + fbimg/fb-warabi-1.jpg
+- 663highland, CC BY 2.5: File:Amanohashidate_view_from_Kasamatsu_Park01s3s4410.jpg — amanohashidate-day-trip-from-osaka-how-much-time (hero) + fbimg/fb-hashidate-1.jpg (https://commons.wikimedia.org/wiki/File:Amanohashidate_view_from_Kasamatsu_Park01s3s4410.jpg)
+- 663highland, CC BY 2.5: File:Amanohashidate_View_Land06n4592.jpg — amanohashidate-day-trip-from-osaka-how-much-time
+- Kykk wiki, CC0: File:Chie-no-Mochi.jpg — amanohashidate-day-trip-from-osaka-how-much-time
+- Asturio Cantabrio, CC BY-SA 4.0: File:Amanohashidate_Sightseeing_Boat_Ichinomiya_Station_2021-04_ac_(2).jpg — amanohashidate-day-trip-from-osaka-how-much-time
+- inunami (Flickr), CC BY 2.0: File:Chionji_Monjudō,_Miyazu,_Kyoto_pref.,_20211008163415_(51812017278).jpg — amanohashidate-day-trip-from-osaka-how-much-time
+- 663highland, CC BY 2.5: File:Ishibutai-kofun_Asuka_Nara_pref03n4592.jpg — asuka-four-hours-walk-bike-or-ebike (hero) + fbimg/fb-asuka-1.jpg
+- KENPEI, CC BY-SA 3.0: File:Takamatsuzuka_Hekigagan.jpg — asuka-four-hours-walk-bike-or-ebike
+- pelican, CC BY-SA 4.0: File:Asuka_Daibutsu,_Asuka-dera_temple_-_Jul_25,_2026.jpg — asuka-four-hours-walk-bike-or-ebike
+- Hikomi Moneru, CC BY 3.0: File:The_Ancient_Turtle_Rock,_Asuka_Nara_-_panoramio.jpg — asuka-four-hours-walk-bike-or-ebike
+- Sakumata, CC0: File:Yamatame_shokudo_chashumen_set_20240520.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna (hero)
+- Sakumata, CC0: File:Ide_Shouten_20240415.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
+- Sakumata, CC0: File:Yamatame_shokudo_20240509.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
+- Sakumata, CC0: File:Marui_junibancho_ramen_20240506.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
+- Yanajin33, CC BY-SA 3.0: File:Porto_Europe_-_Kuroshio-Ichiba_-_Inside.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
