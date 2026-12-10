@@ -503,9 +503,9 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] 35 Naramachi at 4 p.m. = CF11 · naramachi-at-4pm-still-worth-it · NARAMACHI · page ✓ (2 Dec)
 - [x] F15 · wakayama-ramen-hayazushi-and-kuroshio-tuna · WAKAYAMA (+HAYAZUSHI) · page ✓ (10 Dec run5, new city hub Wakayama, FOOD format E 'one dish, deep': chuka soba + hayazushi honour-system payment (ANA); Yamatame Shokudo 1953, thick noodles default, Mon–Sat 11–17 or soup out + Ramen Marui Junibancho daily (both 4★+); Ide Shoten 3.8 / Arochi Marutaka 3.9 named as history, not picks; Kuroshio Market tuna show daily 12:30/15:00 (+11:00 weekends), maguro ramen at Akebono, BBQ; market itself 3.7 on Maps, said honestly; Nankai Namba 09:45 → Wakayamashi 10:45 ¥970, bus 42 ¥520 / bus 121 to Kainan; one more = thick-or-thin at Yamatame; 5 CC/CC0 photos incl. 3 'this shop') — FB: none (max 2 fun posts) — Wakayama ramen and Kuroshio tuna: the Wakayama food day
 - [x] 36 · asuka-four-hours-walk-bike-or-ebike · ASUKA (+ISHIBUTAI) · page ✓ (10 Dec run5, city Nara: verdict ¥1,200 bike; Abenobashi 09:20 → Asuka 10:03 ¥850 / ltd exp 09:10 → 09:49 ¥1,370, back 13:56 or 14:10 (Yahoo Transit Wed 13 Jan 2027); Asuka Rent-a-Cycle bike ¥1,200 / e-bike ¥1,700, 9–17, cash only, drop-off ¥200 incl. Kashihara branch by Kashiharajingu-mae; shop course station → Ishibutai about 4.3 km; Takamatsuzuka Mural Hall ¥300, Ishibutai ¥500 (joint ¥650 with Kamegata), Asuka-dera ¥500, Oka-dera ¥500 (no inner hall Jan–Mar), Kitora Shijin no Yakata free (Dec–Feb to 16:30) 2 km beyond; Akakame bus hourly, day ¥750; Yumeichi Chaya lunch (4★+); one more = Kameishi faces SW legend; 4 CC photos) · FB fb-asuka-1 (fun, no link, designed image)  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [ ] 37 Lake Biwa: which station for the water  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [ ] 38 Omihachiman canal boats in half a day  (Kansai trip · BRIEFS-KANSAI-40.md)
-- [ ] 39 Wakayama Castle + Kuroshio Market without a car  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [~] 10 Dec 23:43 37 Lake Biwa: which station for the water  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [~] 10 Dec 23:43 38 Omihachiman canal boats in half a day  (Kansai trip · BRIEFS-KANSAI-40.md)
+- [~] 10 Dec 23:43 39 Wakayama Castle + Kuroshio Market without a car  (Kansai trip · BRIEFS-KANSAI-40.md)
 - [ ] 40 Koyasan day trip vs temple stay  (Kansai trip · BRIEFS-KANSAI-40.md)
 
 ## PRIORITY 4 — other Tokyo ideas not covered by the briefs
