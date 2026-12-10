@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "hakone-freepass-when-it-pays",
+ "keyword": "FREEPASS",
+ "guide": "hakone-freepass-ryokan-one-night",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "Buy the pass",
+  "Skip it",
+  "Odawara"
+ ],
+ "pronounce": [
+  "Hakone",
+  "Yumoto",
+  "Odawara",
+  "Owakudani",
+  "Shinjuku",
+  "Suica"
+ ],
+ "promise": "Hakone Freepass (2 days from Shinjuku ¥7,100, from Odawara ¥6,000; hakonenavi.jp, checked 11 Dec 2026): buy it when you ride the ropeway (¥2,000 one way, Oct 2025 fare notice) and the pirate ship (¥1,700, Odakyu Hakone release Jul 2026) — with Shinjuku–Hakone-Yumoto both ways (¥1,270 each, ekitan Aug 2026) and the cable car (¥430, GLTJP Oct 2026) that's ¥6,670 before the mountain train and bus; skip it for a ryokan-only night (¥2,540 return); coming by Shinkansen buy the Odawara version; Owakudani–Sounzan ropeway section replaced by a bus 7–24 Dec 2026 (Hakone Navi notice, pass valid).",
+ "hook_type": "PRICE-CHOICE",
+ "opening_type": "a direct question",
+ "series": "Tokyo day trips",
+ "hook": {
+  "tag": "TOKYO DAY TRIPS",
+  "lines": [
+   "Hakone Freepass:",
+   "when the ¥7,100",
+   "pass pays off"
+  ]
+ },
+ "cover": {
+  "title": "Hakone Freepass:|when the ¥7,100|pass pays off",
+  "category": "TOKYO DAY TRIPS",
+  "color": "sky",
+  "clip": "hk_31384128.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hk_v10451691.mp4"
+    ],
+    [
+     "hk_31384128.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Hakone? Here's when the Freepass pays off.",
+     "Going to Hakone? Here's when the Freepass pays off."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hk_4107400.jpg"
+    ],
+    [
+     "hk_31133221.jpg"
+    ],
+    [
+     "hk_36549283.jpg"
+    ],
+    [
+     "hk_31418958.jpg"
+    ],
+    [
+     "hk_33326915.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: riding the ropeway and the pirate ship? Buy the pass.",
+     "One: riding the ropeway and the pirate ship? Buy the pass."
+    ],
+    [
+     "The ropeway is two thousand yen one way, and the boat is seventeen hundred.",
+     "The ropeway is ¥2,000 one way, and the boat is ¥1,700."
+    ],
+    [
+     "Add the train from Shinjuku and back, and the cable car, and you're at six thousand six hundred and seventy yen.",
+     "Add the train from Shinjuku and back, and the cable car, and you're at ¥6,670."
+    ],
+    [
+     "That's before the mountain train and the bus. The two-day pass covers all of it.",
+     "That's before the mountain train and the bus. The 2-day pass covers all of it."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Ropeway + boat: buy it",
+    "small": "¥6,670 before the bus"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hk_37194592.jpg"
+    ],
+    [
+     "hk_37067835.jpg"
+    ],
+    [
+     "hk_37194563.jpg"
+    ],
+    [
+     "hk_32027904.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: just a night at a ryokan? Skip it.",
+     "Two: just a night at a ryokan? Skip it."
+    ],
+    [
+     "Shinjuku to Hakone-Yumoto is twelve hundred and seventy yen each way.",
+     "Shinjuku to Hakone-Yumoto is ¥1,270 each way."
+    ],
+    [
+     "That's about two and a half thousand there and back, against seven thousand one hundred for the pass.",
+     "That's about ¥2,540 there and back, against ¥7,100 for the pass."
+    ],
+    [
+     "Tap your Suica, and spend the difference on dinner.",
+     "Tap your Suica, and spend the difference on dinner."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Ryokan night only: skip it",
+    "small": "¥2,540 return vs ¥7,100"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hk_36576161.jpg"
+    ],
+    [
+     "hk_33313974.jpg"
+    ],
+    [
+     "hk_33326934.jpg"
+    ],
+    [
+     "hk_v27132823.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: coming by bullet train? Buy the pass from Odawara.",
+     "Three: coming by bullet train? Buy the pass from Odawara."
+    ],
+    [
+     "It's six thousand yen, and leaves out the Shinjuku train you won't use.",
+     "It's ¥6,000, and leaves out the Shinjuku train you won't use."
+    ],
+    [
+     "Heads-up: until the twenty-fourth of December, a bus replaces the ropeway near Owakudani.",
+     "Heads-up: until 24 December, a bus replaces the ropeway near Owakudani."
+    ],
+    [
+     "The pass covers the bus, but allow extra time.",
+     "The pass covers the bus, but allow extra time."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "By bullet train: Odawara pass",
+    "small": "¥6,000 for 2 days"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hk_v14989699b.mp4"
+    ],
+    [
+     "hk_37194590.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hakone guide.",
+     "Comment DM for our full Hakone guide."
+    ],
+    [
+     "Follow for more Tokyo trip tips.",
+     "Follow for more Tokyo trip tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hakone Freepass: when the ¥7,100 pass pays off 🚡🏴‍☠️\nTokyo day trips\n\n1️⃣ Ropeway + pirate ship? Buy it\nRopeway ¥2,000 one way, boat ¥1,700. Add Shinjuku–Hakone-Yumoto both ways and the cable car: ¥6,670, before the mountain train and the bus. The 2-day pass from Shinjuku (¥7,100) covers all of it.\n\n2️⃣ Just a ryokan night? Skip it\nShinjuku–Hakone-Yumoto is ¥1,270 each way, about ¥2,540 return. Tap your Suica and spend the difference on dinner.\n\n3️⃣ Coming by Shinkansen? Odawara pass\n¥6,000 for 2 days, without the Shinjuku train you won't use. Until 24 Dec a bus replaces the ropeway near Owakudani (pass valid), so allow extra time.\n\nRomancecar seats cost extra either way. Adult fares, checked 11 Dec 2026.\n\n🔁 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Hakone guide (the Tozan train day pass, Gora Park twice on one ticket, and where to sleep).\n➕ Follow us for more Tokyo trip tips.\n\n📷🎥 Photos and video clips: Pexels.\n\n#Hakone #HakoneFreepass #LakeAshi #TokyoDayTrip #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "biei-blue-pond-winter-plan",
+ "keyword": "BIEI",
+ "guide": "biei-blue-pond-winter-from-sapporo",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "after dark",
+  "free",
+  "last bus",
+  "6:05"
+ ],
+ "pronounce": [
+  "Biei",
+  "Sapporo",
+  "Asahikawa",
+  "Dohoku",
+  "Hokkaido"
+ ],
+ "promise": "Biei Blue Pond in winter (WaTabi guide updated 27 Nov 2026, citing Biei Town / Dohoku Bus): lights 22 Oct 2026–21 Apr 2027, December 16:30–21:00, free, no booking, cycle about 15 min; once snow settles the blue water can't be seen; Sapporo–Biei about 2 h by train via Asahikawa (JR Hokkaido course page); Dohoku bus Biei Station → Blue Pond about 22 min, ¥800; last bus out 17:15 (pond 17:37), last bus back from the pond 18:05; evening tours from Sapporo end at the pond and return about 20:30–22:00.",
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Biei's Blue Pond",
+   "this winter:",
+   "plan it like this"
+  ]
+ },
+ "cover": {
+  "title": "Biei's Blue Pond|this winter:|plan it like this",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "bi_c_n19.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "bi_v31257746.mp4"
+    ],
+    [
+     "bi_29366013.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Biei's Blue Pond this winter? Plan it like this.",
+     "Going to Biei's Blue Pond this winter? Plan it like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "bi_c_n13.jpg"
+    ],
+    [
+     "bi_c_n08.jpg"
+    ],
+    [
+     "bi_c_n21.jpg"
+    ],
+    [
+     "bi_c_n29.jpg"
+    ],
+    [
+     "bi_c_n19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go after dark.",
+     "One: go after dark."
+    ],
+    [
+     "In December the lights come on at four thirty and stay on until nine. It's free, and there's nothing to book.",
+     "In December the lights come on at 4:30 pm and stay on until 9. It's free, and there's nothing to book."
+    ],
+    [
+     "Heads-up: once snow settles on the pond, you won't see blue water.",
+     "Heads-up: once snow settles on the pond, you won't see blue water."
+    ],
+    [
+     "You see blue light on snow and white trees. The light show repeats every fifteen minutes, so half an hour is enough.",
+     "You see blue light on snow and white trees. The light show repeats every 15 minutes, so half an hour is enough."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Go after dark",
+    "small": "4:30–9 pm in December, free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "bi_v37564964.mp4"
+    ],
+    [
+     "bi_c_station.jpg"
+    ],
+    [
+     "bi_v36017336.mp4"
+    ],
+    [
+     "bi_30490313.jpg"
+    ],
+    [
+     "bi_35803280.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the bus, and know the last one back.",
+     "Two: take the bus, and know the last one back."
+    ],
+    [
+     "Biei is about two hours from Sapporo by train, changing at Asahikawa.",
+     "Biei is about 2 hours from Sapporo by train, changing at Asahikawa."
+    ],
+    [
+     "From Biei Station, the Dohoku bus takes about twenty-two minutes and costs eight hundred yen.",
+     "From Biei Station, the Dohoku bus takes about 22 minutes and costs ¥800."
+    ],
+    [
+     "The last bus back leaves the pond at six oh five, so the five fifteen from the station gives you about half an hour.",
+     "The last bus back leaves the pond at 6:05 pm, so the 5:15 from the station gives you about half an hour."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Bus: know the last one",
+    "small": "22 min, ¥800, last back 6:05 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "bi_v36017469.mp4"
+    ],
+    [
+     "bi_v36017473.mp4"
+    ],
+    [
+     "bi_39045476.jpg"
+    ],
+    [
+     "bi_36053209.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't want to watch the clock? Take an evening tour from Sapporo.",
+     "Three: don't want to watch the clock? Take an evening tour from Sapporo."
+    ],
+    [
+     "The tours stop at the pond last, after dark, and someone else drives on the snowy roads.",
+     "The tours stop at the pond last, after dark, and someone else drives on the snowy roads."
+    ],
+    [
+     "Expect to be back in Sapporo between about eight thirty and ten pm.",
+     "Expect to be back in Sapporo between about 8:30 and 10 pm."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Or an evening tour",
+    "small": "back in Sapporo ~8:30–10 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "bi_31110867.jpg"
+    ],
+    [
+     "bi_31416865.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Biei guide.",
+     "Comment DM for our full Biei guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Biei's Blue Pond this winter: plan it like this ❄️💙\nHokkaido this winter\n\n1️⃣ Go after dark\nIn December the lights are on 16:30–21:00, free, no booking. Once snow settles on the pond you won't see blue water: it's blue light on snow and white trees. The light show repeats every 15 min, so 30 min is enough.\n\n2️⃣ Take the bus, know the last one back\nSapporo → Biei about 2 h by train, change at Asahikawa. Dohoku bus from Biei Station about 22 min, ¥800. Last bus back from the pond 18:05, so the 17:15 from the station gives you about half an hour.\n\n3️⃣ Or an evening tour from Sapporo\nTours stop at the pond last, after dark, and someone else drives on the snow. Back in Sapporo about 20:30–22:00.\n\nTimes for winter 2026–27, checked 11 Dec 2026.\n\n🔁 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Biei guide (the lit-up waterfall two stops on, the weekend light-up bus, and New Year bus times).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Night photos of the pond via Wikimedia Commons: Calistemon (CC BY-SA 4.0); Biei Station: 姒姓賢寧 (CC BY 4.0). Other photos and video clips: Pexels.\n\n#Biei #BluePond #Hokkaido #HokkaidoWinter #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

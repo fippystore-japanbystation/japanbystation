@@ -1,0 +1,11 @@
+{
+ "slug": "biei-blue-pond-winter-plan",
+ "spec": "reel/specs/biei-blue-pond-winter-plan.json",
+ "video": "reel/out/biei-blue-pond-winter-plan.mp4",
+ "why_in_set": "v3 run 11 Dec ~04:00 MYT: Hokkaido winter (special experience), new page biei-blue-pond-winter-from-sapporo; booking-type (evening tour point)",
+ "judge": {
+  "J1 visuals match each sentence (Biei lone-tree video, Blue Pond in winter by day, Blue Pond lit at night, snowy Hokkaido train, Biei Station, snowy road, Biei river, Shirahige Falls in winter)": {"pass": true, "why": "checked every 4 s; night pond photos are April (water) but show the lights and white trees the voice describes; the 'won't see blue water' line runs over the darkest photo with only trees visible"},
+  "J2 facts checked this run": {"pass": true, "why": "WaTabi Biei Blue Pond guide (updated 27 Nov 2026, from Biei Town / Dohoku Bus): lights 16:30–21:00 in Dec, free, ~15-min cycle, blue water not visible once snow settles, bus ~22 min ¥800, last out 17:15 (pond 17:37), last back 18:05, tours back 20:30–22:00; JR Hokkaido course page: Biei–Sapporo ~2 h via Asahikawa"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "one walker seen from behind in the birch-row clip; no faces"}
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "himeji-castle-from-osaka-3-things",
+ "spec": "reel/specs/himeji-castle-from-osaka-3-things.json",
+ "video": "reel/out/himeji-castle-from-osaka-3-things.mp4",
+ "why_in_set": "v3 run 11 Dec ~04:00 MYT: Kansai day trip from Osaka, page himeji-castle-and-garden-back-in-osaka-by-six",
+ "judge": {
+  "J1 visuals match each sentence (Himeji keep video, JR 223 Special Rapid, Shinkansen, castle gate video, keep interior, view from the keep, Koko-en buildings and garden, castle grounds)": {"pass": true, "why": "checked every 3-4 s after re-ordering k1 so the Shinkansen shows under the bullet-train line; Shinkansen photo is generic (Nagoya), not claimed as Shin-Osaka"},
+  "J2 facts checked this run": {"pass": true, "why": "himejicastle.jp/en: ¥2,500 adults 18+, under 18 free, combined ¥2,600, last entry 16:00, closed 29-30 Dec, shoes off, 'like climbing a small mountain', no lifts; Koko-en official: ¥400, last entry 16:30, closed 29-30 Dec; ekitan Apr 2026: Special Rapid 60-65 min ~¥1,490 IC (said as 'under ¥1,500'), Shinkansen unreserved ~¥3,520 (said 'about ¥3,500')"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people visible except tiny figures far off"}
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "himeji-castle-from-osaka-3-things",
+ "keyword": "HIMEJI",
+ "guide": "himeji-castle-and-garden-back-in-osaka-by-six",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "plain train",
+  "thick socks",
+  "¥100 more",
+  "29 and 30 December"
+ ],
+ "pronounce": [
+  "Himeji",
+  "Shin-Osaka",
+  "Koko-en"
+ ],
+ "promise": "Himeji Castle from Osaka: take the JR Special Rapid from Osaka Station (about 60–65 min, ~¥1,460–1,490, unreserved; ekitan Apr 2026 / page) not the Shinkansen from Shin-Osaka (~¥3,520 unreserved); shoes off in the keep, steep stairs, no lifts ('like climbing a small mountain'), adults 18+ ¥2,500, under 18 free, 9:00–17:00, last entry 16:00 (himejicastle.jp, checked 11 Dec 2026); Koko-en ¥400 alone, combined ticket ¥2,600, last entry 16:30, both closed 29–30 Dec (official sites).",
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "series": "Day trips from Osaka",
+ "hook": {
+  "tag": "DAY TRIPS FROM OSAKA",
+  "lines": [
+   "Himeji Castle",
+   "from Osaka:",
+   "3 things that save your day"
+  ]
+ },
+ "cover": {
+  "title": "Himeji Castle|from Osaka:|3 things that save your day",
+  "category": "DAY TRIPS FROM OSAKA",
+  "color": "sky",
+  "clip": "hm_31962875.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hm_v7418362.mp4"
+    ],
+    [
+     "hm_31962875.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Himeji Castle from Osaka? Three things that save your day.",
+     "Himeji Castle from Osaka? 3 things that save your day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hm_c_223.jpg"
+    ],
+    [
+     "hm_c_223b.jpg"
+    ],
+    [
+     "hm_35644915.jpg"
+    ],
+    [
+     "hm_35644915b.jpg"
+    ],
+    [
+     "hm_v7418358.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: take the plain train, not the bullet train.",
+     "One: take the plain train, not the bullet train."
+    ],
+    [
+     "The JR Special Rapid from Osaka Station takes about an hour, for under fifteen hundred yen.",
+     "The JR Special Rapid from Osaka Station takes about an hour, for under ¥1,500."
+    ],
+    [
+     "The bullet train leaves from Shin-Osaka and costs about three and a half thousand yen.",
+     "The bullet train leaves from Shin-Osaka and costs about ¥3,500."
+    ],
+    [
+     "Once you add the trip to Shin-Osaka, it barely saves you any time.",
+     "Once you add the trip to Shin-Osaka, it barely saves you any time."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Take the plain train",
+    "small": "about 1 hour, under ¥1,500"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hm_c_keep3.jpg"
+    ],
+    [
+     "hm_c_keep1.jpg"
+    ],
+    [
+     "hm_v35010494.mp4"
+    ],
+    [
+     "hm_v7418360.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: bring thick socks.",
+     "Two: bring thick socks."
+    ],
+    [
+     "Shoes come off inside the main keep, and the wooden stairs are steep and narrow.",
+     "Shoes come off inside the main keep, and the wooden stairs are steep and narrow."
+    ],
+    [
+     "There are no lifts. The castle says it's like climbing a small mountain.",
+     "There are no lifts. The castle says it's like climbing a small mountain."
+    ],
+    [
+     "Tickets are twenty-five hundred yen for adults, free under eighteen, and last entry is 4 pm.",
+     "Tickets are ¥2,500 for adults, free under 18, and last entry is 4 pm."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bring thick socks",
+    "small": "shoes off, steep stairs, no lifts"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hm_39597968.jpg"
+    ],
+    [
+     "hm_41044539.jpg"
+    ],
+    [
+     "hm_37819597.jpg"
+    ],
+    [
+     "hm_38928779.jpg"
+    ],
+    [
+     "hm_30326075.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: get the garden on the same ticket.",
+     "Three: get the garden on the same ticket."
+    ],
+    [
+     "Koko-en next door is four hundred yen on its own, but only one hundred more on the combined ticket.",
+     "Koko-en next door is ¥400 on its own, but only ¥100 more on the combined ticket."
+    ],
+    [
+     "Its last entry is four thirty, half an hour after the castle's.",
+     "Its last entry is 4:30 pm, half an hour after the castle's."
+    ],
+    [
+     "Heads-up: both are closed on the twenty-ninth and thirtieth of December.",
+     "Heads-up: both are closed on 29 and 30 December."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Add the garden for ¥100",
+    "small": "combined ticket ¥2,600"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hm_v7418365.mp4"
+    ],
+    [
+     "hm_36285559.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Himeji guide.",
+     "Comment DM for our full Himeji guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Himeji Castle from Osaka: 3 things that save your day 🏯\nDay trips from Osaka\n\n1️⃣ Take the plain train\nThe JR Special Rapid from Osaka Station: about an hour, under ¥1,500, nothing to book. The Shinkansen leaves from Shin-Osaka and costs about ¥3,500, and once you get to Shin-Osaka it barely saves time.\n\n2️⃣ Bring thick socks\nShoes come off inside the main keep, the wooden stairs are steep and narrow, and there are no lifts. Adults ¥2,500, under 18 free, last entry 16:00.\n\n3️⃣ Add the garden for ¥100\nKoko-en next door is ¥400 alone, or ¥2,600 for castle + garden. Last entry 16:30. Both are closed 29–30 December.\n\nChecked against the castle's and garden's own sites, 11 Dec 2026.\n\n🔁 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Himeji guide (the train to be back in Osaka by six, lunch in the garden, and when to skip it).\n➕ Follow us for more Osaka tips.\n\n📷🎥 Photos via Wikimedia Commons: Zairon (CC BY 4.0), Himeji-Higashi11184 (CC BY-SA 4.0). Other photos and video clips: Pexels.\n\n#HimejiCastle #Himeji #OsakaDayTrip #Kansai #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}
