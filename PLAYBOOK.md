@@ -599,3 +599,8 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - No text on top of busy photos on phones (feature card text sits under the photo ≤699px).
 - Every guide needs its OWN hero photo: never reuse another guide's hero (10 Dec: 18 duplicates replaced). Check `grep '"hero"'` before choosing one.
 - City names: use "Hokkaido" for Sapporo/Otaru/Furano guides (no separate "Sapporo" city).
+
+## SKI HOTEL PAGES (Ling 10 Dec 2026)
+- One hotel per page, ski-focused, photo-first (hotel's official Instagram embeds + licensed photos), short captions, room table, booking button at the end.
+- Ski trips = families with KIDS or couples. Never write "skiing with parents" / "bring your parents" — Ling: it sounds strange.
+- IG promotion is indirect: start with the stay/problem (ski valet, onsen in room, night skiing), name the hotel at the end; no affiliate links in IG.
