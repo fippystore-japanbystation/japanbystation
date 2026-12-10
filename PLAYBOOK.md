@@ -593,3 +593,9 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - Patterns that work for us: "Going to <place> this winter? <specific promise>." (Otaru 13K views) · "<Place> this winter: 3 things I wish I knew" (3.7K) · "<Place>: how to <get X / skip Y / do Z the easy way>" · "The seat / exit / time that <payoff>".
 - Topic matters as much as wording (9 Dec data): Hokkaido winter trip topics 2,000–13,000 views; Tokyo/Osaka station and landmark topics 400–800. Station topics only with a concrete pain ("Lost in Shinjuku Station? Use these 3 exits").
 - The 7 waiting Reels made before this rule got new caption first lines on 10 Dec (spoken hooks unchanged).
+
+## SITE ORGANISATION v1 — Ling 10 Dec 13:12 (keep these; build.py block "SITE ORGANISATION v1")
+- Nav starts with "Home". All guides page: sticky filter (city chips with counts, topic chips, search), city sections in fixed order Tokyo, Osaka, Hokkaido, Kyoto, then the rest; 6 cards per city + "Show all N". Home "Latest guides": chips All / Tokyo / Osaka / Hokkaido / Kyoto / Other cities, 6 cards, link to All guides. One Instagram DM banner between sections (hubs after "Start here", All guides after the 2nd city).
+- No text on top of busy photos on phones (feature card text sits under the photo ≤699px).
+- Every guide needs its OWN hero photo: never reuse another guide's hero (10 Dec: 18 duplicates replaced). Check `grep '"hero"'` before choosing one.
+- City names: use "Hokkaido" for Sapporo/Otaru/Furano guides (no separate "Sapporo" city).
