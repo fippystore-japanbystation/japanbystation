@@ -42,3 +42,4 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - byFood: NOT in IA directory (MY + International searched). Use byFood's own affiliate form instead if wanted.
 - Plan when approved: hotels (Booking/Trip.com/Rakuten) on where-to-stay pages as a 2nd option next to existing box; one partner per need, one BOOK box per page; Sub ID per page / igdm.
 - Re-check: scheduled 12 Dec 13:33.
+- 2026-12-10 15:20: new page hokkaido-luxury-hotels-winter (5 luxury hotels). BOOK box uses Klook for now (Windsor hotel 270679, Risonare/Park Hyatt search, Niseko bus). When Trip.com is approved: swap the 3 hotel links to Trip.com hotel pages (Ling 10 Dec: Trip.com is the main hotel partner; Rakuten for ryokan/onsen like Akan Tsuruga). Photos: Wikimedia Commons, credited; hotel-owned photos are NOT used.
