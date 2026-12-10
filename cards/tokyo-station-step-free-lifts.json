@@ -1,0 +1,14 @@
+{
+ "station": "Tokyo Station",
+ "city": "Tokyo",
+ "subtitle": "Step-free gates · suitcase, stroller, wheelchair",
+ "rows": [
+  {"to": "Marunouchi · KITTE", "sub": "Lift to B1F outside the gate", "line": "JR lines", "line_color": "#9ACD32", "exit": "Marunouchi South", "note": "Wheelchair waiting room"},
+  {"to": "Marunouchi underground · Oazo", "sub": "Lift B1F to 1F outside", "line": "JR lines", "line_color": "#9ACD32", "exit": "Marunouchi North", "note": "On the step-free route"},
+  {"to": "Highway buses", "sub": "Lift B1F-1F-2F by the bus area", "line": "JR lines", "line_color": "#9ACD32", "exit": "Yaesu South", "note": "On the step-free route"},
+  {"to": "Yaesu · Nihonbashi side", "sub": "Shinkansen side of the station", "line": "JR lines", "line_color": "#9ACD32", "exit": "Yaesu Central", "note": "On the step-free route"},
+  {"to": "Marunouchi subway line", "sub": "Lifts in front of Marunouchi Bldg / Oazo", "line": "Marunouchi", "line_color": "#F62E36", "exit": "Street lifts", "note": "No booking needed"}
+ ],
+ "tips": ["Platform lifts: South and North passages inside the gates"],
+ "checked": "10 Dec 2026"
+}

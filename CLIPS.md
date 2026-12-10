@@ -1143,3 +1143,16 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - m-louis .®, CC BY-SA 2.0: File:Uonotana_shopping_arcade_2,_Akashi,_Hyogo_2021-11-28.jpg — akashi-uonotana-at-2pm
 - Mti, CC BY-SA 3.0: File:Akashi_Octopus_fried.JPG — akashi-uonotana-at-2pm
 - 松岡明芳, CC BY-SA 3.0: File:Akashi-uontana,2010年末-魚の棚商店街_DSCF0215.JPG — akashi-uonotana-at-2pm
+- Martin Falbisoner, CC BY-SA 4.0: File:Himeji_Castle,_November_2016_-02.jpg — himeji-castle-and-garden-back-in-osaka-by-six (+ fb-himeji-1)
+- ノボホショコロトソ, CC BY 4.0: File:View_of_Himeji_Castle_from_Himeji_Station_2025.jpg — himeji-castle-and-garden-back-in-osaka-by-six
+- 663highland, CC BY 2.5: File:Himeji_Koukoen32n4592.jpg — himeji-castle-and-garden-back-in-osaka-by-six
+- Chacmool, CC BY-SA 4.0: File:Tempura-soba_of_Maneki_Apr_2026.jpg — himeji-castle-and-garden-back-in-osaka-by-six
+- DimiTalen, CC0: File:Throngs_of_people_walking_towards_Himeji_Castle,_Himeji,_2016.jpg — himeji-castle-and-garden-back-in-osaka-by-six
+- 江戸村のとくぞう, CC BY-SA 4.0: File:Naniwaya_Sohonten1.JPG — tokyo-sweets-taiyaki-ningyo-yaki-anmitsu (+ fb-taiyaki-1)
+- Kentin, CC BY-SA 4.0: File:Taiyaki_yanagiya_ningyocho_2014.jpg — tokyo-sweets-taiyaki-ningyo-yaki-anmitsu
+- Marko Kudjerski, CC BY 2.0: File:やきたて_人形焼_(5372940924).jpg — tokyo-sweets-taiyaki-ningyo-yaki-anmitsu
+- S_e_i, CC BY 2.0: File:Apricot_anmitsu_by_S_e_i_in_Asakusa,_Tokyo.jpg — tokyo-sweets-taiyaki-ningyo-yaki-anmitsu
+- Kentin, CC BY-SA 4.0: File:Amazake_yokocho_street_overview_2014.jpg — tokyo-sweets-taiyaki-ningyo-yaki-anmitsu
+- Alexandr3126, CC BY-SA 4.0: File:Tokyo_Station_(Marunouchi_Building).jpg — tokyo-station-step-free-lifts
+- MaedaAkihiko, CC BY-SA 4.0: File:JR-East-Tokyo-STA_Marunouchi-south-Gate.jpg — tokyo-station-step-free-lifts
+- MaedaAkihiko, CC BY-SA 4.0: File:JR-East-Tokyo-STA_Yaesu-central-Gate.jpg — tokyo-station-step-free-lifts
