@@ -123,3 +123,9 @@ Relative interest: osaka station ≈ 50 (falling from 100 to ~30 over the year) 
 - akashi fish market / opening hours / osaka · autocomplete · med · akashi-uonotana-at-2pm (seo_title now leads "Akashi Fish Market")
 - mt rokko night view / kobe night view / entrance fee · autocomplete · low-med · mount-rokko-night-view-back-to-osaka ✓
 - new year in tokyo 2026 / 2027 / or osaka / what to do · autocomplete · med (seasonal) · new-year-in-tokyo-2026-2027 ✓
+- shinjuku station exit for godzilla / exits how many / exit map · autocomplete 11 Dec · high · shinjuku-station-which-exit (FAQ 2 now names the Godzilla head; FAQ 5 how many exits)
+- ueno station exit with elevator / exit to ueno park / exit to ameyoko · autocomplete 11 Dec · med · ueno-station-which-exit (FAQ 5 elevator added; park + Ameyoko ✓)
+- sapporo / kyoto / hakata station exit with elevator · autocomplete 11 Dec · med · Sapporo: no page → TOPICS SEO line; Kyoto/Hakata pages mention lifts only briefly
+- hakata station chikushi exit / chikushi exit bus stop · autocomplete 11 Dec · med · hakata-station-which-exit (Chikushi FAQ still on hold)
+- shin osaka to namba station jr pass / price · autocomplete 11 Dec · med · shin-osaka-to-namba-station ✓
+- ginza food court / food hall / food alley · autocomplete 11 Dec · med · ginza-food-halls ✓ (FAQ 4 = food court)
