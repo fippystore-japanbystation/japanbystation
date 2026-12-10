@@ -1,0 +1,20 @@
+{
+ "slug": "narita-to-tokyo-which-train",
+ "spec": "reel/specs/narita-to-tokyo-which-train.json",
+ "video": "reel/out/narita-to-tokyo-which-train.mp4",
+ "why_in_set": "v3 run 10 Dec ~10:15 MYT: Tokyo price-choice topic (format proven by New Chitose ¥1,230 or ¥1,500); new angle vs ueno-station-3-things (pick the train by hotel area)",
+ "judge": {
+  "J1 visuals match each sentence (plane at a Japanese airport gate, Keisei Narita T2·3 gates/platform, Keisei 3100 Access Express, Asakusa street with Skytree, Skyliner AE + cabin, Keisei Ueno gates/entrance, N'EX E259, Tokyo Station)": {
+   "pass": true,
+   "why": "old AE-100 Skyliner photo not used; checked frame by frame"
+  },
+  "J2 facts from sources checked this run (keisei.co.jp Ueno + Asakusa pages, jreast.co.jp N'EX fares + round trip ticket)": {
+   "pass": true,
+   "why": "¥1,276 by IC / 50 min; ¥2,470 / ~41 min; ¥3,140 / ¥3,330; ¥5,200 14 days non-Japanese passports"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "CTA clip with people walking toward the camera replaced by an aerial Tokyo Station clip; remaining people distant/from behind"
+  }
+ }
+}

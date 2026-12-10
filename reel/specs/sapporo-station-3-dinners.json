@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-station-3-dinners",
+ "keyword": "ZANGI",
+ "guide": "food-near-sapporo-station",
+ "emph": [
+  "APIA",
+  "numbered ticket",
+  "11:30 pm"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Rojiura",
+  "Nemuro",
+  "Hanamaru",
+  "Kitatora",
+  "Hokkaido",
+  "Suica"
+ ],
+ "promise": "Sapporo Station, three dinners close to the gates: soup curry at Rojiura Curry SAMURAI in APIA West B1 (about ¥1,000–2,000, cards and Suica); Hokkaido conveyor-belt sushi at Nemuro Hanamaru, Stellar Place 6F, 11:00–22:00, no bookings, take a numbered ticket first; landing late: Kitatora on the north side, Hokkaido seafood to 23:30 (food last order 22:30), private rooms.",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo Station:",
+   "3 dinners",
+   "close to the gates"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo Station:|3 dinners|close to the gates",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sp_curry1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150441.mp4"
+    ],
+    [
+     "sp_stpx.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing late in Sapporo? Three dinners right by the station.",
+     "Landing late in Sapporo? 3 dinners right by the station."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sp_curry1.jpg"
+    ],
+    [
+     "sp_apia2.jpg"
+    ],
+    [
+     "sp_curry2.jpg"
+    ],
+    [
+     "sp_apia1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: soup curry, without going outside.",
+     "One: soup curry, without going outside."
+    ],
+    [
+     "Rojiura Curry Samurai is in the APIA mall, right under the station.",
+     "Rojiura Curry Samurai is in the APIA mall, right under the station."
+    ],
+    [
+     "Big bowls of vegetables in spicy broth, about one to two thousand yen.",
+     "Big bowls of vegetables in spicy broth, about ¥1,000–2,000."
+    ],
+    [
+     "Cards and Suica both work.",
+     "Cards and Suica both work."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Soup curry, underground",
+    "small": "APIA B1, about ¥1,000–2,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_sushi_31387727.mp4"
+    ],
+    [
+     "sp_stp6.jpg"
+    ],
+    [
+     "v_sushi_31387725.mp4"
+    ],
+    [
+     "sp_hm4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Hokkaido sushi on the sixth floor.",
+     "Two: Hokkaido sushi on the sixth floor."
+    ],
+    [
+     "Nemuro Hanamaru, in Stellar Place, is conveyor-belt sushi until ten pm.",
+     "Nemuro Hanamaru, in Stellar Place, is conveyor-belt sushi until 10 pm."
+    ],
+    [
+     "No bookings: take a numbered ticket at the door first.",
+     "No bookings: take a numbered ticket at the door first."
+    ],
+    [
+     "Dinner waits are long, so shop while you wait.",
+     "Dinner waits are long, so shop while you wait."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Sushi: get a ticket first",
+    "small": "Stellar Place 6F, last order 9:30 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_spk_31150442.mp4"
+    ],
+    [
+     "sp_uni.jpg"
+    ],
+    [
+     "sp_jaga.jpg"
+    ],
+    [
+     "sp_zangi.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: landing late? Go to the north side.",
+     "Three: landing late? Go to the north side."
+    ],
+    [
+     "Kitatora serves Hokkaido seafood until eleven thirty pm.",
+     "Kitatora serves Hokkaido seafood until 11:30 pm."
+    ],
+    [
+     "Try potatoes with butter and salted squid.",
+     "Try potatoes with butter and salted squid."
+    ],
+    [
+     "Private rooms make it easy for groups.",
+     "Private rooms make it easy for groups."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Late: Kitatora, north side",
+    "small": "open to 11:30 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "sp_hm1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo Station food guide.",
+     "Comment DM for our full Sapporo Station food guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Station: 3 dinners close to the gates 🍛🍣🌙\nHokkaido this winter\n\n1️⃣ Soup curry, without going outside\nRojiura Curry SAMURAI is in APIA West B1, right under the station. Big bowls of vegetables in a spicy broth, about ¥1,000–2,000. Cards and Suica work.\n\n2️⃣ Hokkaido sushi on the 6th floor\nNemuro Hanamaru, conveyor-belt sushi in Stellar Place. 11:00–22:00, last order 21:30. No bookings: take a numbered ticket at the door first, then shop while you wait.\n\n3️⃣ Landing late? Go to the north side\nKitatora: Hokkaido seafood until 23:30 (food last order 22:30). Try potatoes with butter and salted squid. Private rooms for groups.\n\n💬 Comment DM and we'll send you our full Sapporo Station food guide (30 places by exit, breakfast from 6:30 and 13 picks open after 22:00).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons (Savannah Rivka CC BY-SA 4.0, Koichi Oda CC BY-SA 2.0, Wpcpey CC BY/BY-SA 4.0, Braveheart CC BY-SA 4.0, Sorah Fukumori CC BY 3.0, 切干大根 CC BY-SA 4.0, Ishimochi CC BY-SA 3.0, ノボホショコロトソ CC BY 4.0); video: Pexels.\n\n#Sapporo #Hokkaido #SapporoStation #SoupCurry #JapanWinter"
+}

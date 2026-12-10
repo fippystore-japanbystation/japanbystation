@@ -1,0 +1,20 @@
+{
+ "slug": "cloudy-fuji-3-ways-to-save-the-day",
+ "spec": "reel/specs/cloudy-fuji-3-ways-to-save-the-day.json",
+ "video": "reel/out/cloudy-fuji-3-ways-to-save-the-day.mp4",
+ "why_in_set": "v3 run 10 Dec ~10:15 MYT: remake of parked mistakes-18-cloudy-fuji with a new script (live cameras + one free JR change, hoto + Itchiku Kubota with the winter Sat–Mon calendar, overnight + 2-day bus pass)",
+ "judge": {
+  "J1 visuals match each sentence (Fuji in clouds time-lapses at Lake Kawaguchi, Kawaguchiko Station, hoto, Itchiku Kubota museum gate/garden/buildings, lake at sunset, Fujiyoshida street)": {
+   "pass": true,
+   "why": "checked frame by frame; museum photos are autumn (2018), acceptable for a building/garden"
+  },
+  "J2 facts from sources checked this run (Fujisan Watcher page, JR East ticket changes, itchiku-museum.com hours/fee/calendar, Jorudan Fujikyu pass)": {
+   "pass": true,
+   "why": "one free change before departure; ¥1,500, 10:00–16:30, winter mostly Sat–Mon; 2-day pass ¥2,000 vs ¥1,500; hoto price left out (not re-confirmed)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "hoto photo shows hands only; museum visitors small and from behind"
+  }
+ }
+}

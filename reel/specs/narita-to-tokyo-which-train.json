@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "narita-to-tokyo-which-train",
+ "keyword": "ARRIVE",
+ "guide": "tokyo-airport-which-train",
+ "emph": [
+  "Access Express",
+  "Skyliner",
+  "¥5,200"
+ ],
+ "pronounce": [
+  "Narita",
+  "Asakusa",
+  "Ueno",
+  "Keisei",
+  "Shinjuku",
+  "Shibuya",
+  "Suica"
+ ],
+ "promise": "Narita to Tokyo, pick the train by your hotel: Asakusa = Access Express, ¥1,276 by IC card, about 50 min, many trains straight through, no reserved seats; Ueno = Skyliner, about 41 min, ¥2,470, all reserved, Keisei Ueno is separate from JR Ueno (allow 10 min); Tokyo Station/Shinjuku/Shibuya = Narita Express ¥3,140 / ¥3,330, round trip ticket ¥5,200 within 14 days for non-Japanese passports.",
+ "series": "Tokyo first trip",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "Narita to Tokyo:",
+   "¥1,276, ¥2,470",
+   "or ¥3,140?"
+  ]
+ },
+ "cover": {
+  "title": "Narita to Tokyo:|¥1,276, ¥2,470|or ¥3,140?",
+  "category": "TOKYO FIRST TRIP",
+  "color": "sky",
+  "clip": "nr_nex3.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_nrt_17371023.mp4"
+    ],
+    [
+     "nr_t2gate.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at Narita? Pick your train by where you're staying.",
+     "Landing at Narita? Pick your train by where you're staying."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nr_3100.jpg"
+    ],
+    [
+     "nr_t2plat.jpg"
+    ],
+    [
+     "v_asa_18714606.mp4"
+    ],
+    [
+     "v_asa_18714606b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: staying in Asakusa? Take the Access Express.",
+     "One: staying in Asakusa? Take the Access Express."
+    ],
+    [
+     "About fifty minutes, and many trains run straight to Asakusa.",
+     "About 50 minutes, and many trains run straight to Asakusa."
+    ],
+    [
+     "With Suica it's twelve seventy-six yen, the cheapest.",
+     "With Suica it's ¥1,276, the cheapest."
+    ],
+    [
+     "No reserved seats, but it starts at the airport.",
+     "No reserved seats, but it starts at the airport."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Asakusa: Access Express",
+    "small": "¥1,276 by IC card, about 50 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nr_ae1.jpg"
+    ],
+    [
+     "nr_ae2.jpg"
+    ],
+    [
+     "nr_kup.jpg"
+    ],
+    [
+     "nr_kup2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: staying in Ueno? Take the Skyliner.",
+     "Two: staying in Ueno? Take the Skyliner."
+    ],
+    [
+     "The fastest: about forty-one minutes to Keisei Ueno, twenty-four seventy yen.",
+     "The fastest: about 41 minutes to Keisei Ueno, ¥2,470."
+    ],
+    [
+     "Every seat is reserved.",
+     "Every seat is reserved."
+    ],
+    [
+     "Keisei Ueno isn't JR Ueno, so allow ten minutes to change.",
+     "Keisei Ueno isn't JR Ueno, so allow 10 minutes to change."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Ueno: Skyliner",
+    "small": "about 41 min, ¥2,470"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nr_nex3.jpg"
+    ],
+    [
+     "nr_nex1.jpg"
+    ],
+    [
+     "v_tks_10690428.mp4"
+    ],
+    [
+     "v_tks_34918920.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Tokyo Station or Shinjuku? Take the Narita Express.",
+     "Three: Tokyo Station or Shinjuku? Take the Narita Express."
+    ],
+    [
+     "Thirty-one forty yen to Tokyo Station, thirty-three thirty to Shinjuku.",
+     "¥3,140 to Tokyo Station, ¥3,330 to Shinjuku."
+    ],
+    [
+     "Flying home from Narita too? The round trip is fifty-two hundred yen, within fourteen days.",
+     "Flying home from Narita too? The round trip is ¥5,200, within 14 days."
+    ],
+    [
+     "Non-Japanese passports only.",
+     "Non-Japanese passports only."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Tokyo Stn / Shinjuku: N'EX",
+    "small": "round trip ¥5,200, 14 days"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_tks_34918920b.mp4"
+    ],
+    [
+     "v_nrt_17371023b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo airport train guide.",
+     "Comment DM for our full Tokyo airport train guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Narita to Tokyo: ¥1,276, ¥2,470 or ¥3,140? Pick by your hotel 🚆✈️\nTokyo first trip\n\n1️⃣ Asakusa: Access Express\nAbout 50 min, many trains run straight through to Asakusa. ¥1,276 with Suica or PASMO, the cheapest of the three. No reserved seats, but it starts at the airport.\n\n2️⃣ Ueno: Skyliner\nThe fastest: about 41 min to Keisei Ueno, ¥2,470, every seat reserved. Keisei Ueno is a separate station from JR Ueno, so allow 10 min to change.\n\n3️⃣ Tokyo Station, Shinjuku, Shibuya: Narita Express\n¥3,140 to Tokyo Station, ¥3,330 to Shinjuku or Shibuya. Flying home from Narita too? The N'EX round-trip ticket is ¥5,200 for both rides within 14 days (non-Japanese passports only).\n\n💬 Comment DM and we'll send you our full Tokyo airport train guide (Haneda trains, the late-night bus, and when a taxi makes sense).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons (MaedaAkihiko CC BY-SA 4.0, Mister0124 CC BY-SA 4.0, Real Estate Japan CC BY 2.0, PekePON CC BY-SA 3.0, Syced CC0, Sui-setz public domain); video: Pexels.\n\n#Tokyo #Narita #NaritaAirport #TokyoTravel #JapanTravel"
+}

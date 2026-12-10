@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-station-3-dinners",
+ "spec": "reel/specs/sapporo-station-3-dinners.json",
+ "video": "reel/out/sapporo-station-3-dinners.mp4",
+ "why_in_set": "v3 run 10 Dec ~10:15 MYT: remake of parked sapporo-station-4-eats-after-dark with a new script (soup curry under the station, Hanamaru numbered ticket, late seafood north side); new angle vs sapporo-lamb-bbq",
+ "judge": {
+  "J1 visuals match each sentence (snowy Sapporo night video, station building, soup curry photos incl. Rojiura Curry SAMURAI, APIA mall, Stellar Place, conveyor-belt sushi video + Hanamaru sushi photos, potato with shiokara and butter, uni, zangi)": {
+   "pass": true,
+   "why": "checked frame by frame; no chef close-up (Hanamaru photo with staff not used)"
+  },
+  "J2 facts from sources checked this run (Tabelog SAMURAI APIA + Hanamaru, GLTJP Hanamaru, LIVE JAPAN Kitatora)": {
+   "pass": true,
+   "why": "APIA West B1, ¥1,000–1,999, cards + Suica; Stellar Place 6F, 11:00–22:00, no reservations, numbered ticket; Kitatora to 23:30, private rooms"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant shoppers in APIA/Stellar Place photos"
+  }
+ }
+}

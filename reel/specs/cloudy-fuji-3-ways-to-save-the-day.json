@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a surprising number",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "cloudy-fuji-3-ways-to-save-the-day",
+ "keyword": "CLOUDS",
+ "guide": "kawaguchiko-cloudy-fuji-forecast",
+ "emph": [
+  "live cameras",
+  "Saturday to Monday",
+  "¥2,000"
+ ],
+ "pronounce": [
+  "Fuji",
+  "Yamanashi",
+  "Fujisan",
+  "Itchiku",
+  "Kubota",
+  "Hoto",
+  "Kawaguchiko"
+ ],
+ "promise": "Cloudy Fuji forecast, three ways to save the day: check Yamanashi's Fujisan Watcher live cameras the night before and move the trip if you can (JR: one free change of an unused ticket, reserved seats only before departure); no spare day: hoto lunch + Itchiku Kubota Art Museum (¥1,500; this winter open mostly Sat–Mon, check the calendar); stay a night for a second morning (2-day bus pass ¥2,000 vs ¥1,500), free-cancellation room.",
+ "series": "Tokyo day trips",
+ "hook": {
+  "tag": "TOKYO DAY TRIPS",
+  "lines": [
+   "Cloudy Fuji forecast?",
+   "3 ways to",
+   "save the day"
+  ]
+ },
+ "cover": {
+  "title": "Cloudy Fuji forecast?|3 ways to|save the day",
+  "category": "TOKYO DAY TRIPS",
+  "color": "sky",
+  "clip": "fj_ik_c.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_fuji_5510394.mp4"
+    ],
+    [
+     "v_fuji_40231440.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Cloudy forecast for Mount Fuji? Here's how to save the day.",
+     "Cloudy forecast for Mt Fuji? Here's how to save the day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_fuji_5510388.mp4"
+    ],
+    [
+     "v_fuji_5510400.mp4"
+    ],
+    [
+     "fj_sta.jpg"
+    ],
+    [
+     "v_fuji_5510394b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: check the live cameras the night before.",
+     "One: check the live cameras the night before."
+    ],
+    [
+     "Yamanashi's Fujisan Watcher site streams live views of Fuji.",
+     "Yamanashi's Fujisan Watcher site streams live views of Fuji."
+    ],
+    [
+     "Hidden, and you have a spare day? Move the trip.",
+     "Hidden, and you have a spare day? Move the trip."
+    ],
+    [
+     "JR lets you change an unused ticket once, free, before the train leaves.",
+     "JR lets you change an unused ticket once, free, before the train leaves."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Check the live Fuji cameras",
+    "small": "Fujisan Watcher, the night before"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fj_hoto1.jpg"
+    ],
+    [
+     "fj_ik_c.jpg"
+    ],
+    [
+     "fj_ik_b.jpg"
+    ],
+    [
+     "fj_ik_e.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: no spare day? Plan things that don't need the mountain.",
+     "Two: no spare day? Plan things that don't need the mountain."
+    ],
+    [
+     "Hoto for lunch: thick noodles in miso soup.",
+     "Hoto for lunch: thick noodles in miso soup."
+    ],
+    [
+     "Then the Itchiku Kubota Art Museum: kimono art and a stone garden, fifteen hundred yen.",
+     "Then the Itchiku Kubota Art Museum: kimono art and a stone garden, ¥1,500."
+    ],
+    [
+     "This winter it opens mostly Saturday to Monday, so check first.",
+     "This winter it opens mostly Saturday to Monday, so check first."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Hoto lunch + kimono art",
+    "small": "museum ¥1,500, winter: mostly Sat–Mon"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_fuji_41317179.mp4"
+    ],
+    [
+     "v_fuji_41356100.mp4"
+    ],
+    [
+     "v_fuji_39890998.mp4"
+    ],
+    [
+     "v_fuji_19757024.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: stay one night for a second chance.",
+     "Three: stay one night for a second chance."
+    ],
+    [
+     "Check the cameras again at sunrise.",
+     "Check the cameras again at sunrise."
+    ],
+    [
+     "A two-day lake bus pass is two thousand yen, just five hundred more than one day.",
+     "A 2-day lake bus pass is ¥2,000, just ¥500 more than 1 day."
+    ],
+    [
+     "And book a room you can cancel for free.",
+     "And book a room you can cancel for free."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Stay a night: 2 chances",
+    "small": "2-day bus pass ¥2,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_fuji_5510388b.mp4"
+    ],
+    [
+     "fj_ik_d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kawaguchiko guide.",
+     "Comment DM for our full Kawaguchiko guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Cloudy Fuji forecast? 3 ways to save the day 🗻☁️\nTokyo day trips\n\n1️⃣ Check the live cameras the night before\nYamanashi's tourism site (Fujisan Watcher) streams live cameras pointed at Fuji. Mountain hidden and you have a spare day? Move the trip: JR lets you change an unused ticket once for free, reserved seats only before the train leaves.\n\n2️⃣ No spare day? Plan things that don't need the mountain\nHoto for lunch (thick flat noodles in miso soup with pumpkin), then the Itchiku Kubota Art Museum: kimono art and a stone garden, ¥1,500. This winter it opens mostly Saturday to Monday, so check its calendar first.\n\n3️⃣ Stay one night for a second chance\nLake this afternoon, cameras again at sunrise. The 2-day pass for the lake sightseeing buses is ¥2,000, only ¥500 more than 1 day. Book a free-cancellation room.\n\n💬 Comment DM and we'll send you our full Kawaguchiko cloudy-day guide (what each ticket lets you change, a sample room price, and a matcha tea room by a waterfall).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons (江戸村のとくぞう CC BY-SA 4.0, GiveMeMollusks CC0); video: Pexels.\n\n#MtFuji #Kawaguchiko #Fujikawaguchiko #TokyoDayTrip #JapanTravel"
+}
