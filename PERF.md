@@ -3,6 +3,8 @@ Snapshots: perf/<date>.json (from n8n read-only endpoint http://localhost:5678/w
 Rule: patterns need samples. Compare like with like (same format, similar posting slot, similar age ≥ 48 h). Call something a pattern only with ≥ 3 posts on each side; until then write "early signal".
 
 ## Goals (updated daily)
+- **10 Dec 20:30 MYT: FB Page followers 19 / 5,000 (9 Dec: 16 → +3, first rise in 3 days = first day FB Reels ran again) · website: Cloudflare NOT read (signed out again) — GA4 9 Dec (full day): 55 sessions / 1,000 (8 Dec: 37 → +18)** · IG 338 followers (9 Dec 247 → **+91, best day ever**).
+- Pace 10 Dec: 31 Dec checkpoint (FB 500) needs ≈ +23/day for 21 days; actual +3 → OFF pace (×8 short). FB Reels back since 9 Dec 20:56 (light cross-post workflow): 10 new FB Reels in 24 h, evening/night ones all 144–197 plays, 07:00–15:00 MYT ones stuck again. Web 55 GA4 sessions/day → OFF pace (needs 300). IG +91/day is the only steep curve.
 - **9 Dec 20:30 MYT: FB Page followers 16 / 5,000 (8 Dec: 16 → +0, 2nd flat day in a row) · website: Cloudflare NOT read (signed out again) — GA4 8 Dec (full day): 37 sessions / 1,000 (7 Dec: 44 → −7)** · IG 247 followers (8 Dec 200 → +47, new best day).
 - Pace 9 Dec: 31 Dec checkpoint (FB 500) needs ≈ +22/day for 22 days; actual +0 for 2 days → OFF pace. Same cause as 8 Dec: no FB Reel since 7 Dec 10:44 MYT (cross-post step disabled); 3 new text posts today got 0–1 views. Web 37 GA4 sessions/day → OFF pace (needs 300). IG is the only channel growing (+45, +47).
 - **8 Dec 20:30 MYT: FB Page followers 16 / 5,000 (7 Dec: 16 → +0, first flat day since 29 Nov) · website: Cloudflare NOT read (signed out again; run did not sign in) — GA4 7 Dec (full day): 44 sessions / 1,000 (6 Dec read ≈ 40–50/day); 8 Dec not processed yet** · IG 200 followers (7 Dec 155 → **+45, best day ever**).
@@ -28,6 +30,31 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - What worked: one-place practical LISTs on IG — station "mistakes" (Osaka Station 1,842, Sapporo Station 1,862 in 9 h), station food/"4 meals" (Tokyo Station breakfasts 1,695, Shin-Osaka 1,526, Umeda 1,520), price-choice transport ("¥580 or ¥1,450?" 1,690 / 14 s watch; "¥410, ¥490 or ¥580?" 1,507 in 8 h), Namba 5 things 2,113 / 113 saves. What didn't: Kyoto topics (4 of 4 under 300), news/AI-word (166), Tokyo trains (191), reposts (stopped), every FB text post (0–6 views, ~60 posts now).
 - Lever 1 next week — FB Reel DISTRIBUTION: every unstuck FB Reel gets a flat ~190–290-view test and none broke out this week, and 8 of 12 cross-posted 07:00–15:00 MYT got stuck (12:00–14:30 slot 6 of 6 stuck since 4 Dec). E13 (evening-only FB cross-posting) still has not started after 6 days — start it now; this alone recovers ~1/3 of FB Reels.
 - Lever 2 next week — CONVERT IG momentum: IG gains ~30 followers/day but GA4 shows only 8 "ig/social" users in 7 days and FB +1–2/day. Put the Page name + "full map on japanbystation.com" on the end card and in the first caption line of the winning series (station mistakes, station eats, price-choice transport), and keep making those series (2–3/day), Osaka/Sapporo/Tokyo Station first, Kyoto last.
+
+## Snapshot 10 Dec 20:30 MYT (perf/2026-12-10.json, stats webhook 12:15 UTC, ~4 min to answer; JSON transcribed in compact form)
+New Reels since 9 Dec snapshot + big movers (posted MYT · age · IG reach · watch s · saves · shares · FB plays):
+| Reel | type | posted | age | IG reach | watch | saves | shares | FB plays |
+|---|---|---|---|---|---|---|---|---|
+| New Chitose Airport: 3 things to know | ONE-PLACE LIST (Hokkaido airport) | 9 Dec 21:33 | 23 h | **8,826** | **21.6** | 384 | 338 | 144 |
+| Don't ski? 3 ways to play in Sapporo's snow | LIST, "don't X?" problem opener (Hokkaido winter) | 10 Dec 07:38 | 13 h | **2,626** | 12.3 | 85 | 54 | 192 |
+| Sapporo in winter: where to stay, 3 things to know | ONE-PLACE LIST (Hokkaido) | 10 Dec 01:13 | 19 h | 1,653 | 12.2 | 29 | 19 | 149 |
+| Sapporo's lamb BBQ: how to skip the long queue | QUESTION/PROBLEM → HOW (v3, food) | 10 Dec 10:44 | 9.5 h | 1,458 | 10.0 | 46 | 22 | 64 (part-stuck) |
+| Ueno Station: 3 things to know | STATION LIST | 10 Dec 04:27 | 16 h | 1,374 | **14.1** | 29 | 3 | 197 |
+| Feeding Nara's deer? Do this so they don't mob you | QUESTION → RULE (v3) | 10 Dec 12:34 | 7.7 h | 1,128 | 12.0 | 20 | 7 | 3 (stuck) |
+| Want to see the penguin walk in Hokkaido? Plan it like this | QUESTION → PLAN (v3, Hokkaido) | 10 Dec 18:10 | 2 h | 614 | 11.1 | 20 | 0 | 45 (young) |
+| Going to Dotonbori? Exit 14 is the one you want | QUESTION → ANSWER (v3, station exit) | 10 Dec 16:21 | 4 h | 207 | 6.3 | 6 | 0 | 84 |
+| Free whisky tasting near Otaru? Book this first | QUESTION → BOOK (v3, booking hook) | 10 Dec 14:15 | 6 h | **116** | 5.1 | 0 | 0 | 0 (stuck) |
+| Shibuya Station: 3 things to know | STATION LIST | 9 Dec 23:24 | 21 h | **157** | 7.5 | 2 | 0 | 191 |
+| Shinjuku Station: 3 things to know (mover) | STATION LIST | 9 Dec 16:25 | 28 h | 1,648 (+1,307) | 12.5 | 59 | 14 | – |
+| Jozankei (mover) | ONE-PLACE LIST (Hokkaido) | 9 Dec 12:29 | 32 h | 2,930 (+1,160) | 14.0 | 84 | 41 | – |
+| Otaru in winter (mover) | TIPS LIST | 7 Dec 23:25 | 69 h | 13,949 (+1,388) | 16.1 | 540 | 569 | – |
+- Best IG (24 h): **New Chitose Airport: 3 things to know 8,826 in 23 h, 21.6 s avg watch = our longest watch ever** (old record Sapporo "wish I knew" 19.4 s), 384 saves / 338 shares → 2nd Reel over 8K, both Hokkaido winter "one place, 3 things". Runner-up "Don't ski? 3 ways to play in Sapporo's snow" 2,626 in 13 h.
+- Worst IG: whisky tasting "Book this first" 116 at 6 h (5.1 s) → booking hook again (now 6 of 6 "book" hooks under 610); Shibuya Station 157 at 21 h vs Shinjuku 1,648 / Ueno 1,374 / Tokyo Station 1,526 → same frame, same week; Shibuya is the odd one (n = 1, cause unknown: cover? first shot?).
+- Best FB (24 h): FB Reels are BACK (10 since 9 Dec 21:33). Ueno Station 197 plays / 7.9 s, "Don't ski?" 192, Shibuya 191, Sapporo stay 149, New Chitose 144 → the usual flat ~150–200 test, no breakout yet. Worst FB: whisky Reel 0 (14:15 MYT), Nara deer 3 (12:34 MYT) = both in the 07:00–15:00 window (P4 again: 2 stuck + 1 part-stuck of 3; all 6 posted 16:00–08:00 got 84–197).
+- FB text posts (type): fb-chikaho-1 Clock Tower (place card) 0 at 7 h · fb-hakata-2 "Arriving at Hakata Station?" (practical-with-link, 5 things) 0 at 9 h · fb-chikaho-2 Sapporo Station 5 things (practical-with-link) 0 at 1 h · fb-naha-2 0 at 33 h. P2 holds (~75 text posts, max 32 views ever).
+- Follows: IG **+91** (247 → 338) on the day New Chitose Airport went 0 → 8,826 and Jozankei/Shinjuku added 1,100–1,300 each. FB **+3** (16 → 19) on the first day with FB Reels again after 2 flat days without them → "FB follows come from Reels" now fits 3 of 3 days (+0, +0 without Reels; +3 with) — still an early signal (n = 3 days).
+- Website: Cloudflare signed out → no visits/top pages/referrers. GA4 9 Dec full day: **55 sessions** (8 Dec 37): Organic Social 33 (avg 2 s), Direct 12 (11 s), AI Assistant 5 (1 m 03 s), Referral 3, Organic Search 2, Unassigned 2. By campaign: fb_reel 17 (avg 1 s = mostly previews/bounces), fb_post 1. 7-day first-user source: instagram.com/referral 28 users (+460% vs the week before) → the IG bio/caption link is starting to send people (E20 direction). Honest: ~20–25 real reader sessions a day.
+- Verdicts: E25 (Hokkaido "<place>: 3 things/tips") now 5 of 6 hits (Otaru, Sapporo→Hakodate, Jozankei, Sapporo stay, New Chitose Airport; miss = Furano "we loved") → promote to P8 once ≥ 48 h on 3 (Jozankei and Hakodate pass 48 h tomorrow). New v3 "Question? Do this" hooks: 3 of 5 over 600 in < 10 h (lamb, Nara, penguin at 2 h), 2 misses are a booking hook and an exit-number answer.
 
 ## Snapshot 9 Dec 20:30 MYT (perf/2026-12-09.json, stats webhook 12:14 UTC, ~4 min to answer)
 New Reels since 8 Dec snapshot + big movers (posted MYT · age · IG reach · watch s · saves · shares; FB plays = none, no FB cross-post since 7 Dec):
@@ -375,6 +402,14 @@ P6 (3 Dec, IG + FB Reels, n = 3 reposts v ≥ 3 same-day own LIST Reels): viral 
 10. (1 Dec; 2 Dec: Sapporo 2,225 / 56 saves, Otaru 2,036 / 81 saves, both 14.6–14.9 s — now our 2 best Reels ever; snow monkeys 280 is the miss) WINTER / HOKKAIDO LIST Reels hold attention best: Otaru 14.1 s, snow monkeys 13.9 s, Sapporo December 13.7 s avg watch vs 4–9 s for everything else (n = 3, all "N things to know" + snow). Reach still mixed (1,189 / 264 / 566 at 10 h). Competitor agrees (@tokyo.explores Hokkaido winter repost 402K ≈ 6.5×).
 
 ## Do more / Do less / Next experiments (read by the Reels and Facebook producers)
+Do more (10 Dec update first)
+- HOKKAIDO "<one place>: 3 things to know" keeps winning (New Chitose Airport 8,826 / 21.6 s; Sapporo stay 1,653; "Don't ski? 3 ways" 2,626). Next: Hakodate, Noboribetsu, Biei/Asahikawa, Lake Shikotsu ice festival, Asahiyama Zoo penguin walk (as "3 things", not "plan it like this"), Sapporo Snow Festival 4–11 Feb.
+- Airports + big stations as "3 things to know": New Chitose 8,826, Shinjuku 1,648, Ueno 1,374 (14.1 s). Next: Kansai Airport, Haneda, Narita, Hakodate airport, Osaka Station, Hakata.
+- FB Reels: post the FB copy only 16:00–08:00 MYT (P4, again 2 of 3 daytime stuck today). First FB re-runs for the IG winners: Otaru winter, New Chitose Airport, Sapporo "wish I knew".
+Do less (10 Dec)
+- "Book this first" / "worth booking" hooks: whisky 116 (6 of 6 booking hooks < 610). Put booking on the page, not in the hook.
+- Bare exit-number answer as the whole hook ("Exit 14 is the one you want" 207): give the problem first ("Dotonbori from Namba: 3 exits, 1 right one").
+- FB text posts: still 0 views (P2). Keep them at the minimum; FB growth comes from Reels.
 Do more (9 Dec update first)
 - HOKKAIDO WINTER "3 things to know" for one place or one trip (Sapporo→Hakodate 2,063, Jozankei 1,770 in 8 h; Otaru now 12,561). Next: Noboribetsu, Asahikawa/Biei, Lake Shikotsu ice festival, Hakodate night view, Sapporo Snow Festival dates (4–11 Feb).
 - PRICE-CHOICE in every A-to-B transport hook (now P7). Next: Kansai Airport→Namba, Narita→Ueno, Haneda→Shinjuku, Sapporo→Otaru, Hakodate airport→town.
@@ -451,6 +486,8 @@ Do less
 - FB: more text/photo posts will not grow the Page by themselves while it has 2 followers (P2). Keep the 70/30 queue running for the style test, but the growth lever on FB right now is Reels.
 - Selling / sponsored / "comment KEYWORD" / AI-sounding "Unlock the best…" openers: lowest on every account checked (5 accounts now).
 Next experiments
+- E29 (Reels, NEW 10 Dec, from @colorcrrush "Japan winter itinerary + 2027 winter festival dates" ~100K likes / 62K saves-shares, and @aii.japan "take a screenshot and show it to the staff" pharmacy card 17K saves): SAVE-ME REFERENCE CARD: "Hokkaido winter festivals 2027: dates + nearest station" and "Show this to the staff: <ramen ticket machine / pharmacy / IC card top-up> phrases" — one 20 s Reel each, last frame is a readable card ("screenshot this"). Measure saves/reach vs our list average (~3%); win = saves ≥ 5% of reach.
+- E30 (FB text, NEW 10 Dec, from Time Out Tokyo "Meet Robin Hood, Donki's new grocery store" 135 / 8 / 20 shares ≈ 3–10× its usual, and our own Robin Hood Reel 1,767 IG / 246 FB): USEFUL CHEAP-STORE NEWS on FB as a short native video or photo + 2 lines "what it is · where · price example" — 1 test this week, compare with our ~0-view text posts.
 - E27 (Reels, NEW 9 Dec, from @kfclovesyou vending-machine corn soup "side quest, part 1" with a score /10 = ~2–3× her usual in 1 day, and @mainichilatte's numbered series 3×): a RANKED SERIES, one item a day with a score ("Station ekiben ranked, part 1: <name>, ¥X, 8/10"; "Hokkaido soft-serve ranked"). Same item format each day so people follow for the next part. Compare follows/day and saves with the LIST median (~1,300); judge after 3 parts.
 - E28 (FB text, NEW 9 Dec, from Tabimawari FB: "beyond Kyoto's centre" video 44 reactions / 2 shares vs "comment GAIDO / PLAN JAPAN" lead magnets 1–7 on the same page, and Time Out's "look ma, no hands" ticket-gate post 8 / 3 shares): when FB Reels return, write FB captions as a "beyond the famous centre" contrast (style A) for Kyoto/Osaka Reels; never a comment-keyword CTA. Judge on reactions per 100 views vs the ~1/100 baseline.
 - E25 (Reels, NEW 8 Dec, from our Otaru 7,364 + Sapporo "wish I knew" 18.2 s): HOKKAIDO "<place> in winter: 3 tips before you go" ×3 (Hakodate, Biei, Noboribetsu) plus 1 first-person "<city>: 3 things I wish I knew" outside Hokkaido (Osaka Station). Compare reach/saves/shares with the LIST median (~1,250); judge 48 h after each.
