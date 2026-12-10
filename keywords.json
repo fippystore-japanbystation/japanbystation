@@ -1075,9 +1075,21 @@
   "url": "https://japanbystation.com/yoichi-whisky-distillery-from-otaru",
   "title": "Yoichi Whisky Distillery from Otaru: Free Tour, Winter Closure and Trains"
  },
+ "GEKKEIKAN": {
+  "url": "https://japanbystation.com/fushimi-inari-and-sake-district-which-order",
+  "title": "Fushimi Inari and the Sake District: Which Order? Shrine First Before 11, Sake First After"
+ },
+ "SAKE": {
+  "url": "https://japanbystation.com/fushimi-inari-and-sake-district-which-order",
+  "title": "Fushimi Inari and the Sake District: Which Order? Shrine First Before 11, Sake First After"
+ },
  "HIMEJI": {
   "url": "https://japanbystation.com/himeji-castle-and-garden-back-in-osaka-by-six",
   "title": "Himeji Castle and Koko-en, Back in Osaka by Six? Yes, on the 16:41 Train"
+ },
+ "TAKARAZUKA": {
+  "url": "https://japanbystation.com/takarazuka-half-day-without-a-theatre-ticket",
+  "title": "Takarazuka Without a Theatre Ticket: Worth It? Yes, but Not on a Monday"
  },
  "STEPFREE": {
   "url": "https://japanbystation.com/tokyo-station-step-free-lifts",
@@ -1090,6 +1102,14 @@
  "NINGYOYAKI": {
   "url": "https://japanbystation.com/tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
   "title": "Tokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and Anmitsu"
+ },
+ "BYODOIN": {
+  "url": "https://japanbystation.com/uji-noon-start-byodoin-or-matcha-first",
+  "title": "Uji From Osaka at Noon: Byodoin First, Matcha Second (Here's Why)"
+ },
+ "MATCHA": {
+  "url": "https://japanbystation.com/uji-noon-start-byodoin-or-matcha-first",
+  "title": "Uji From Osaka at Noon: Byodoin First, Matcha Second (Here's Why)"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
