@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-3-markets-instead-of-kuromon",
+ "keyword": "MARKET",
+ "guide": "osaka-local-markets",
+ "music": "m_japansnacks.mp3",
+ "emph": [
+  "Kizu Market",
+  "Tsuruhashi",
+  "Tenjinbashisuji"
+ ],
+ "pronounce": [
+  "Kuromon",
+  "Kizu",
+  "Namba",
+  "Daikokucho",
+  "Tsuruhashi",
+  "Sennichimae",
+  "Tenjinbashisuji",
+  "Minami-morimachi"
+ ],
+ "promise": "Osaka markets instead of Kuromon: Kizu Market for a seafood breakfast (Daikokucho Exit 1, ~3 min walk, one stop from Namba; chefs' market 300+ years; restaurants with market food; 7:00–13:00, closed Sun, holidays, some Wed, 31 Dec–4 Jan); Tsuruhashi for Korean barbecue (JR Loop, Kintetsu, Sennichimae Line from Namba; post-war market, ~800 stores, yakiniku, Korean food stores, fish); Tenjinbashisuji for a rainy day (2.6 km roofed shopping street, stations along it incl. Minami-morimachi). Sources: osaka-info.jp Kizu + Tsuruhashi pages, JR West Tenjinbashisuji page, checked 10 Dec 2026.",
+ "series": "Osaka food",
+ "hook": {
+  "tag": "OSAKA FOOD",
+  "lines": [
+   "Kuromon too crowded?",
+   "Eat at these",
+   "3 instead"
+  ]
+ },
+ "cover": {
+  "title": "Kuromon too crowded?|Eat at these|3 instead",
+  "category": "OSAKA FOOD",
+  "color": "sky",
+  "clip": "c_kz3.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_kz_30683350.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kuromon Market too crowded? Eat at these three instead.",
+     "Kuromon Market too crowded? Eat at these 3 instead."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "c_kz1.jpg"
+    ],
+    [
+     "v_kz_30683352.mp4"
+    ],
+    [
+     "c_kz1b.jpg"
+    ],
+    [
+     "c_kz4.jpg"
+    ],
+    [
+     "c_kz2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a seafood breakfast at Kizu Market.",
+     "One: a seafood breakfast at Kizu Market."
+    ],
+    [
+     "It's one stop from Namba: Daikokucho Station, Exit 1, then three minutes on foot.",
+     "It's one stop from Namba: Daikokucho Station, Exit 1, then 3 minutes on foot."
+    ],
+    [
+     "Chefs shop here, and the restaurants cook with what the market sells.",
+     "Chefs shop here, and the restaurants cook with what the market sells."
+    ],
+    [
+     "Go early: most shops close by one, and it's shut on Sundays and holidays.",
+     "Go early: most shops close by 1 pm, and it's shut on Sundays and holidays."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Breakfast: Kizu Market",
+    "small": "1 stop from Namba, go early"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_yk_33338733.mp4"
+    ],
+    [
+     "c_ts5.jpg"
+    ],
+    [
+     "c_ts3.jpg"
+    ],
+    [
+     "c_ts1.jpg"
+    ],
+    [
+     "c_ts6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Korean barbecue at Tsuruhashi.",
+     "Two: Korean barbecue at Tsuruhashi."
+    ],
+    [
+     "The Sennichimae line runs straight there from Namba, and the market is around the station.",
+     "The Sennichimae line runs straight there from Namba, and the market is around the station."
+    ],
+    [
+     "Its narrow lanes grew from a post-war market, full of grill restaurants, Korean food shops and fish stalls.",
+     "Its narrow lanes grew from a post-war market, full of grill restaurants, Korean food shops and fish stalls."
+    ],
+    [
+     "Go hungry, and take some Korean side dishes home from the food shops.",
+     "Go hungry, and take some Korean side dishes home from the food shops."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Korean BBQ: Tsuruhashi",
+    "small": "direct from Namba"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_tj_36549266.mp4"
+    ],
+    [
+     "c_tj2.jpg"
+    ],
+    [
+     "c_tj5.jpg"
+    ],
+    [
+     "c_tj4.jpg"
+    ],
+    [
+     "c_tj1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: on a rainy day, walk Tenjinbashisuji.",
+     "Three: on a rainy day, walk Tenjinbashisuji."
+    ],
+    [
+     "It's a shopping street with a roof the whole way, two point six kilometres long.",
+     "It's a shopping street with a roof the whole way, 2.6 km long."
+    ],
+    [
+     "Start at Minami-morimachi Station and walk north, snacking as you go.",
+     "Start at Minami-morimachi Station and walk north, snacking as you go."
+    ],
+    [
+     "Tired? There are stations along the way, so you can stop anywhere.",
+     "Tired? There are stations along the way, so you can stop anywhere."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Rainy day: Tenjinbashisuji",
+    "small": "2.6 km, roofed all the way"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_yk_31387611.mp4"
+    ],
+    [
+     "v_tj_36549266c.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka markets guide.",
+     "Comment DM for our full Osaka markets guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kuromon too crowded? Eat at these 3 Osaka markets instead 🐟🔥\nOsaka food\n\n1️⃣ Seafood breakfast: Kizu Market\nOne stop from Namba: Daikokucho Station Exit 1, then 3 min on foot. A chefs' market with 300+ years of history and restaurants cooking what it sells. Go early: shops run about 7:00–13:00, closed Sundays, holidays and some Wednesdays.\n\n2️⃣ Korean barbecue: Tsuruhashi\nThe Sennichimae Line runs straight from Namba (JR Loop Line and Kintetsu stop here too). Narrow lanes from a post-war market, now grill restaurants, Korean food shops and fish stalls.\n\n3️⃣ Rainy day: Tenjinbashisuji\nA 2.6 km shopping street with a roof all the way. Start at Minami-morimachi and walk north; stations along the way let you stop anywhere.\n\n💬 Comment DM and we'll send you our full Osaka markets guide (one more market for sushi at breakfast, and Koreatown).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Osaka tips.\n\n📷🎥 Photos via Wikimedia Commons (KENPEI CC BY-SA 3.0, m-louis CC BY-SA 2.0, Tokumeigakarinoaoshima CC0, Oilstreet CC BY 2.5, ほっきー CC BY-SA 4.0, Ethan Doyle White CC BY-SA 4.0, 日根野 CC BY-SA 4.0, Mc681 CC BY-SA 4.0, Nesnad CC BY 4.0, andyket CC BY 2.0); video: Pexels.\n\n#Osaka #OsakaFood #Tsuruhashi #OsakaTravel #JapanTravel"
+}

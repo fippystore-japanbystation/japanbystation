@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-3-markets-instead-of-kuromon",
+ "spec": "reel/specs/osaka-3-markets-instead-of-kuromon.json",
+ "video": "reel/out/osaka-3-markets-instead-of-kuromon.mp4",
+ "why_in_set": "v3 run 10 Dec ~16:30 MYT: new Osaka engagement topic from osaka-local-markets (Kizu breakfast, Tsuruhashi Korean BBQ, Tenjinbashisuji rainy day)",
+ "judge": {
+  "J1 visuals match each sentence (market tuna cutting video, Kizu Market building/gate/shop/inside, yakiniku video, Tsuruhashi lanes + kimchi shop + station-front yakiniku, Tenjinbashi 7-chome arcade video, Tenjinbashisuji photos)": {
+   "pass": true,
+   "why": "checked every 2 s; hook shows only the tuna video, not the Kizu gate, so Kuromon isn't mislabelled"
+  },
+  "J2 facts from sources checked this run (osaka-info Kizu + Tsuruhashi, JR West Tenjinbashisuji)": {
+   "pass": true,
+   "why": "Kizu 7:00–13:00, closed Sun/holidays/some Wed, Daikokucho Exit 1 ~3 min; Tsuruhashi Sennichimae/JR/Kintetsu, post-war market; Tenjinbashisuji 2.6 km roofed"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "market workers in the tuna clip at medium distance; shoppers small"
+  }
+ }
+}

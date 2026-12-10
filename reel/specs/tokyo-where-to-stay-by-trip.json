@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-where-to-stay-by-trip",
+ "keyword": "STAY",
+ "guide": "tokyo-where-to-stay-first-trip",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "Shinjuku",
+  "Tokyo Station",
+  "Asakusa"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Asakusa",
+  "Senso-ji",
+  "Shibuya",
+  "Narita",
+  "Chuo"
+ ],
+ "promise": "First trip to Tokyo, pick the hotel area by the trip: mixed first trip = Shinjuku (JR, Keio, Odakyu, Metro and Toei meet; Narita Express stops; Tokyo Station ~14 min on the Chuo Rapid; huge station, book near your exit); bullet-train day trips = Tokyo Station (Tokaido Shinkansen to Kyoto/Osaka starts here; N'EX too; office streets quiet after dinner); landing at Narita on a budget = Asakusa (Access Express ~50 min, ¥1,276 by IC; Senso-ji early before crowds; longer ride back from Shibuya/Shinjuku nights). Sources: mileasia.com (Chuo Rapid 14 min, Jun 2026), keisei.co.jp + jreast.co.jp via brain/facts.md (10 Dec 2026); guide checked 23 Nov 2026.",
+ "series": "Tokyo first trip",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "First trip to Tokyo?",
+   "Pick your hotel",
+   "area like this"
+  ]
+ },
+ "cover": {
+  "title": "First trip to Tokyo?|Pick your hotel|area like this",
+  "category": "TOKYO FIRST TRIP",
+  "color": "sky",
+  "clip": "c_tk1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_sj_32287884.mp4"
+    ],
+    [
+     "v_sj_31310968.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "First trip to Tokyo? Pick your hotel area like this.",
+     "First trip to Tokyo? Pick your hotel area like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_sj_18672145.mp4"
+    ],
+    [
+     "c_sj1.jpg"
+    ],
+    [
+     "c_sj1b.jpg"
+    ],
+    [
+     "v_sj_30383468.mp4"
+    ],
+    [
+     "c_sj2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: for a mixed first trip, stay in Shinjuku.",
+     "One: for a mixed first trip, stay in Shinjuku."
+    ],
+    [
+     "Five railway companies meet here, and the Narita Express stops here too.",
+     "Five railway companies meet here, and the Narita Express stops here too."
+    ],
+    [
+     "Tokyo Station is about fourteen minutes away on the Chuo Rapid line.",
+     "Tokyo Station is about 14 minutes away on the Chuo Rapid line."
+    ],
+    [
+     "Heads-up: it's a huge station, so book a hotel near the exit you'll use.",
+     "Heads-up: it's a huge station, so book a hotel near the exit you'll use."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Mixed trip: Shinjuku",
+    "small": "Tokyo Station about 14 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "p_33701671.jpg"
+    ],
+    [
+     "v_sk_41365481.mp4"
+    ],
+    [
+     "p_33116145.jpg"
+    ],
+    [
+     "c_tk2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: planning bullet train day trips? Stay near Tokyo Station.",
+     "Two: planning bullet train day trips? Stay near Tokyo Station."
+    ],
+    [
+     "The Shinkansen to Kyoto and Osaka starts here, so an early train is a short walk.",
+     "The Shinkansen to Kyoto and Osaka starts here, so an early train is a short walk."
+    ],
+    [
+     "The catch: the office streets around it go quiet after dinner.",
+     "The catch: the office streets around it go quiet after dinner."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Day trips: Tokyo Station",
+    "small": "bullet trains start here"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_as_37605915.mp4"
+    ],
+    [
+     "v_as_37605915b.mp4"
+    ],
+    [
+     "v_as_37688848.mp4"
+    ],
+    [
+     "v_as_37688859.mp4"
+    ],
+    [
+     "v_as_18688462.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: landing at Narita on a budget? Stay in Asakusa.",
+     "Three: landing at Narita on a budget? Stay in Asakusa."
+    ],
+    [
+     "The Access Express from Narita takes about fifty minutes, for twelve seventy-six yen by I C card.",
+     "The Access Express from Narita takes about 50 minutes, for ¥1,276 by IC card."
+    ],
+    [
+     "And you can walk to Senso-ji early, before the crowds arrive.",
+     "And you can walk to Senso-ji early, before the crowds arrive."
+    ],
+    [
+     "The trade-off: nights out in Shibuya or Shinjuku mean a longer ride back.",
+     "The trade-off: nights out in Shibuya or Shinjuku mean a longer ride back."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Budget + Narita: Asakusa",
+    "small": "Access Express ¥1,276 by IC"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_sj_31310968b.mp4"
+    ],
+    [
+     "v_sk_37738769.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo where-to-stay guide.",
+     "Comment DM for our full Tokyo where-to-stay guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "First trip to Tokyo? Pick your hotel area like this 🏨🗼\nTokyo first trip\n\n1️⃣ Mixed first trip: Shinjuku\nJR, Keio, Odakyu, Tokyo Metro and Toei all meet here, and the Narita Express stops here. Tokyo Station is about 14 min on the Chuo Rapid. It's a huge station, so book a hotel near the exit you'll actually use.\n\n2️⃣ Bullet-train day trips: Tokyo Station\nThe Shinkansen to Kyoto and Osaka starts here, so a 7 am train is a short walk. The catch: the office streets go quiet after dinner.\n\n3️⃣ Landing at Narita on a budget: Asakusa\nThe Keisei Access Express takes about 50 min, ¥1,276 by IC card. Walk to Senso-ji early, before the crowds. Trade-off: Shibuya and Shinjuku nights mean a longer ride back.\n\n💬 Comment DM and we'll send you our full Tokyo where-to-stay guide (prices for two on the same night, and the hotels we'd look at first).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons (MaedaAkihiko CC BY-SA 4.0, 掬茶 CC BY-SA 4.0, Dick Thomas Johnson CC BY 2.0); other photos and video: Pexels.\n\n#Tokyo #TokyoTravel #Shinjuku #Asakusa #JapanTravel"
+}

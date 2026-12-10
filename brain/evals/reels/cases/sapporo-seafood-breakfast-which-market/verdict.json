@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-seafood-breakfast-which-market",
+ "spec": "reel/specs/sapporo-seafood-breakfast-which-market.json",
+ "video": "reel/out/sapporo-seafood-breakfast-which-market.mp4",
+ "why_in_set": "v3 run 10 Dec ~16:30 MYT: remake of parked sapporo-where-locals-eat with a new script (which market for a seafood breakfast: Curb Market from 7 am, Nijo later in the day, taste + heavy crab); new angle vs sapporo-3-foods-locals-eat / sapporo-station-3-dinners",
+ "judge": {
+  "J1 visuals match each sentence (snowy Sapporo video, Hokkaido crab display, Curb Market street, seafood stall, seafood/uni/ikura bowls, Nijo Market exterior, snowy avenue, ikura tasting cup, cooked crabs, hairy crabs)": {
+   "pass": true,
+   "why": "checked every 2 s on the full render; Nijo photos with a child (SAKURAKO set) not used"
+  },
+  "J2 facts from sources checked this run (sapporo.travel Nijo + Curb Market feature)": {
+   "pass": true,
+   "why": "Curb 6:00–17:00, restaurants from 7:00, ~20 restaurants, Tozai ~10 min + 7 min walk, avoid lunch; Nijo restaurants 6:00–21:00, by Bus Center-mae; samples; live crab cooked; heavy crab"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only a stall worker small in the background of one Pexels photo; hands only in the tasting shot"
+  }
+ }
+}

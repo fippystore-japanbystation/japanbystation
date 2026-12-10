@@ -1,0 +1,220 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-seafood-breakfast-which-market",
+ "keyword": "SOUPCURRY",
+ "guide": "sapporo-where-locals-eat",
+ "music": "m_petals.mp3",
+ "emph": [
+  "Curb Market",
+  "Nijo Market",
+  "heavy"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Nijo",
+  "Odori",
+  "Tozai"
+ ],
+ "promise": "Seafood breakfast in Sapporo: go to the Curb Market (next to the central wholesale market, Tozai Line from Odori ~10 min + 7 min walk, about 60 shops, ~20 restaurants from 7:00, most inside fish shops; skip lunchtime, locals fill it); Nijo Market downtown by Bus Center-mae (restaurants 6:00–21:00, shops 7:00–18:00) for later in the day since the Curb Market closes at 17:00; taste before you buy (samples at most stalls), live crab cooked fresh, pick the crab that feels heavy. Source: sapporo.travel Nijo/Curb feature, checked 10 Dec 2026.",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Seafood breakfast",
+   "in Sapporo:",
+   "which market?"
+  ]
+ },
+ "cover": {
+  "title": "Seafood breakfast|in Sapporo:|which market?",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "p_31416918.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "p_31416918.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Seafood breakfast in Sapporo? Here's which market to pick.",
+     "Seafood breakfast in Sapporo? Here's which market to pick."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "c_cb1.jpg"
+    ],
+    [
+     "v_spk_31150437.mp4"
+    ],
+    [
+     "p_36315292.jpg"
+    ],
+    [
+     "p_6140621.jpg"
+    ],
+    [
+     "c_ik2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: for breakfast, go to the Curb Market.",
+     "One: for breakfast, go to the Curb Market."
+    ],
+    [
+     "It's next to the city's wholesale market: ten minutes on the Tozai line from Odori, then a seven-minute walk.",
+     "It's next to the city's wholesale market: ten minutes on the Tozai line from Odori, then a seven-minute walk."
+    ],
+    [
+     "About twenty restaurants open from seven, most inside fish shops, so you eat what you pick.",
+     "About 20 restaurants open from 7 am, most inside fish shops, so you eat what you pick."
+    ],
+    [
+     "Skip lunchtime: that's when local workers fill the seats.",
+     "Skip lunchtime: that's when local workers fill the seats."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Breakfast: Curb Market",
+    "small": "restaurants open from 7 am"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "c_nj1.jpg"
+    ],
+    [
+     "p_36464542.jpg"
+    ],
+    [
+     "c_ik1.jpg"
+    ],
+    [
+     "p_37996936.jpg"
+    ],
+    [
+     "v_spk_31150441.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: later in the day? Go to Nijo Market.",
+     "Two: later in the day? Go to Nijo Market."
+    ],
+    [
+     "It's downtown, by Bus Center-mae Station, a short walk from Odori.",
+     "It's downtown, by Bus Center-mae Station, a short walk from Odori."
+    ],
+    [
+     "Its restaurants open from six in the morning to nine at night.",
+     "Its restaurants open from 6 am to 9 pm."
+    ],
+    [
+     "The Curb Market closes at five, so in the afternoon, Nijo is your pick.",
+     "The Curb Market closes at 5 pm, so in the afternoon, Nijo is your pick."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Later: Nijo Market",
+    "small": "restaurants 6 am to 9 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "c_ik3.jpg"
+    ],
+    [
+     "p_30910439.jpg"
+    ],
+    [
+     "p_32330087.jpg"
+    ],
+    [
+     "c_cr3.jpg"
+    ],
+    [
+     "c_cr3b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: taste before you buy.",
+     "Three: taste before you buy."
+    ],
+    [
+     "Most stalls give samples, so try a few kinds of salmon roe first.",
+     "Most stalls give samples, so try a few kinds of salmon roe first."
+    ],
+    [
+     "Live crabs can be picked from the tank and cooked fresh for you.",
+     "Live crabs can be picked from the tank and cooked fresh for you."
+    ],
+    [
+     "Pick the crab that feels heavy: it's packed with meat.",
+     "Pick the crab that feels heavy: it's packed with meat."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Taste before you buy",
+    "small": "pick the heavier crab"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150440b.mp4"
+    ],
+    [
+     "p_36464606.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo food guide.",
+     "Comment DM for our full Sapporo food guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Seafood breakfast in Sapporo: which market to pick 🦀🍣\nHokkaido this winter\n\n1️⃣ Breakfast: the Curb Market\nNext to Sapporo's central wholesale market. Tozai Line from Odori to Nijuyonken (about 10 min), then 7 min on foot. About 20 restaurants open from 7:00, most inside fish shops, so you eat what you pick. Avoid lunchtime, when local workers fill the seats.\n\n2️⃣ Later in the day: Nijo Market\nDowntown by Bus Center-mae Station, a short walk from Odori. Restaurants 6:00–21:00. The Curb Market closes at 17:00, so in the afternoon Nijo is the easy one.\n\n3️⃣ Taste before you buy\nMost stalls offer samples, so try a few salmon roes first. Live crabs can be cooked fresh, and the heavier crab has more meat.\n\n💬 Comment DM and we'll send you our full Sapporo food guide (soup curry, late-night ramen, and a free shuttle to the market).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons (Toshihiro Matsui CC BY-SA 3.0, Wing1990hk CC BY 3.0, Douglas P. Perkins CC BY 3.0, ノボホショコロトソ CC BY 4.0, City Foodsters CC BY 2.0, Midori CC BY 3.0); other photos and video: Pexels.\n\n#Sapporo #Hokkaido #NijoMarket #SapporoFood #JapanWinter"
+}
