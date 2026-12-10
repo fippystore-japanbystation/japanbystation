@@ -1,0 +1,206 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kobe-beef-8000-lunch-or-dinner",
+ "keyword": "KOBE",
+ "guide": "kobe-beef-8000-yen-lunch-or-dinner",
+ "music": "m_japansnacks.mp3",
+ "emph": [
+  "lunch",
+  "dinner",
+  "Dining Mouriya"
+ ],
+ "pronounce": [
+  "Kobe",
+  "Mouriya"
+ ],
+ "promise": "Kobe beef for ~¥8,000 at Mouriya (official menus, checked 10 Dec 2026): Honten lunch round steak 120 g ¥8,020 incl. soup, salad, grilled vegetables, bread or rice, coffee or tea (garlic rice +¥1,100); dinner Set A round 150 g ¥8,050 with appetizer + grilled vegetables only; Dining Mouriya (same company, table seats) round 170 g ¥7,900 with soup, salad, vegetables, rice/bread, coffee/tea, one Lunch & Dinner menu.",
+ "series": "Kansai food",
+ "hook": {
+  "tag": "KANSAI FOOD",
+  "lines": [
+   "Kobe beef for ¥8,000:",
+   "lunch",
+   "or dinner?"
+  ]
+ },
+ "cover": {
+  "title": "Kobe beef for ¥8,000:|lunch|or dinner?",
+  "category": "KANSAI FOOD",
+  "color": "sun",
+  "clip": "cv_kb_mouriya.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_kb_harbor.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kobe beef for eight thousand yen: lunch or dinner?",
+     "Kobe beef for ¥8,000: lunch or dinner?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kb_prep1.jpg"
+    ],
+    [
+     "kb_mouriya.jpg"
+    ],
+    [
+     "kb_prep2_c.jpg"
+    ],
+    [
+     "v_kb_39895887.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: lunch gets you the whole meal.",
+     "One: lunch gets you the whole meal."
+    ],
+    [
+     "At Mouriya's main shop, eight thousand and twenty yen buys a hundred and twenty grams of Kobe beef round steak.",
+     "At Mouriya's main shop, ¥8,020 buys 120 g of Kobe beef round steak."
+    ],
+    [
+     "Soup, salad, grilled vegetables, rice and coffee are all included.",
+     "Soup, salad, grilled vegetables, rice and coffee are all included."
+    ],
+    [
+     "Heads-up: garlic rice is eleven hundred yen more.",
+     "Heads-up: garlic rice is ¥1,100 more."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Lunch: sides included",
+    "small": "120 g for ¥8,020"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_kb_39895883.mp4"
+    ],
+    [
+     "kb_prep3_c.jpg"
+    ],
+    [
+     "v_kb_39895889.mp4"
+    ],
+    [
+     "kb_mouriya_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: dinner gets you more beef.",
+     "Two: dinner gets you more beef."
+    ],
+    [
+     "The dinner A set is eight thousand and fifty yen for a hundred and fifty grams, thirty grams more.",
+     "The dinner A set is ¥8,050 for 150 g, 30 g more."
+    ],
+    [
+     "But it only comes with a starter and grilled vegetables.",
+     "But it only comes with a starter and grilled vegetables."
+    ],
+    [
+     "Order a drink, and you're well past eight thousand yen.",
+     "Order a drink, and you're well past ¥8,000."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Dinner: more beef",
+    "small": "150 g for ¥8,050"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_kb_39895889b.mp4"
+    ],
+    [
+     "v_kb_35517037.mp4"
+    ],
+    [
+     "v_kb_35517037b.mp4"
+    ],
+    [
+     "kb_mouriya_c2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: want the most beef? Go to Dining Mouriya.",
+     "Three: want the most beef? Go to Dining Mouriya."
+    ],
+    [
+     "It's the same company, with table seats instead of a chef's counter.",
+     "It's the same company, with table seats instead of a chef's counter."
+    ],
+    [
+     "Seven thousand nine hundred yen gets you a hundred and seventy grams, with soup, salad, rice and coffee.",
+     "¥7,900 gets you 170 g, with soup, salad, rice and coffee."
+    ],
+    [
+     "And it's one menu, at lunch and dinner.",
+     "And it's one menu, at lunch and dinner."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Most beef: Dining Mouriya",
+    "small": "170 g for ¥7,900"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_kb_harborb.mp4"
+    ],
+    [
+     "v_kb_29561953.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kobe beef guide.",
+     "Comment DM for our full Kobe beef guide."
+    ],
+    [
+     "Follow for more Kansai tips.",
+     "Follow for more Kansai tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kobe beef for ¥8,000: lunch or dinner? 🥩\nKansai food\n\n1️⃣ Lunch: sides included\nMouriya's main shop: 120 g of Kobe beef round steak for ¥8,020, with soup, salad, grilled vegetables, rice or bread and coffee or tea. Garlic rice is ¥1,100 more.\n\n2️⃣ Dinner: more beef\nDinner A set: 150 g for ¥8,050, but only a starter and grilled vegetables. A drink takes you well past ¥8,000.\n\n3️⃣ Most beef: Dining Mouriya\nSame company, table seats. 170 g of round steak for ¥7,900 with soup, salad, rice and coffee. One menu at lunch and dinner.\n\nTax included, from Mouriya's menus (checked 10 Dec 2026).\n\n🔁 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Kobe beef guide (marbled beef for less, and the train back to Osaka).\n➕ Follow us for more Kansai tips.\n\n📷🎥 Photos via Wikimedia Commons: Jiashiang Wang (CC BY 2.0), sailko (CC BY-SA 3.0). Video clips: Pexels.\n\n#KobeBeef #Kobe #Wagyu #KansaiTravel #JapanFood"
+}

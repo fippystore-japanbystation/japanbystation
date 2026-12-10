@@ -1,0 +1,20 @@
+{
+ "slug": "kobe-beef-8000-lunch-or-dinner",
+ "spec": "reel/specs/kobe-beef-8000-lunch-or-dinner.json",
+ "video": "reel/out/kobe-beef-8000-lunch-or-dinner.mp4",
+ "why_in_set": "v3 run 10 Dec ~21:00 MYT: price-choice food topic (Kansai), page kobe-beef-8000-yen-lunch-or-dinner",
+ "judge": {
+  "J1 visuals match each sentence (Kobe Harborland night video, Kobe teppan photos, Mouriya Kobe beef photo, plated steak videos)": {
+   "pass": true,
+   "why": "checked every 2.5 s; steak videos are generic plated beef, not claimed as Mouriya"
+  },
+  "J2 facts from Mouriya's official menus checked this run": {
+   "pass": true,
+   "why": "Honten lunch round 120 g ¥8,020 incl. soup/salad/veg/rice/coffee, garlic rice +¥1,100; dinner Set A 150 g ¥8,050 appetizer+veg; Dining Mouriya round 170 g ¥7,900, Lunch & Dinner menu"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no faces up close; Kobe teppan photos cropped below the diners' faces; masked chef at medium distance in the last 2 s; pedestrians in Sapporo/Kobe clips tiny"
+  }
+ }
+}

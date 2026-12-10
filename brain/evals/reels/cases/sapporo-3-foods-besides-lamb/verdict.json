@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-3-foods-besides-lamb",
+ "spec": "reel/specs/sapporo-3-foods-besides-lamb.json",
+ "video": "reel/out/sapporo-3-foods-besides-lamb.mp4",
+ "why_in_set": "v3 run 10 Dec ~21:00 MYT: Hokkaido food topic, new angle after the lamb BBQ Reel (Sumire miso ramen, Hotei zangi, shime parfait)",
+ "judge": {
+  "J1 visuals match each sentence (snowy Sapporo video, Sapporo miso ramen photos, Namboku Line Nakanoshima platform, zangi photos, Red Brick Terrace, parfait photos, Susukino at night)": {
+   "pass": true,
+   "why": "checked every 2.5 s; parfait photos are generic Japanese parfaits (caption doesn't name a shop)"
+  },
+  "J2 facts from sources checked this run (sapporo.travel Sumire, Tabelog Hotei, Visit Sapporo shime parfait)": {
+   "pass": true,
+   "why": "Sumire winter 10–18 weekdays, closed Wed; Hotei RBT 3F, open daily, cards/IC; shime parfait a Sapporo food culture, 10+ years"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no faces up close; Kobe teppan photos cropped below the diners' faces; masked chef at medium distance in the last 2 s; pedestrians in Sapporo/Kobe clips tiny"
+  }
+ }
+}

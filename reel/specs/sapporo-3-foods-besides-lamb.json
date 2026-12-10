@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-3-foods-besides-lamb",
+ "keyword": "SAPPORO",
+ "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+ "music": "m_petals.mp3",
+ "emph": [
+  "Sumire",
+  "zangi",
+  "parfait"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Sumire",
+  "Susukino",
+  "Nakanoshima",
+  "Namboku",
+  "zangi",
+  "Hotei",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo this winter, 3 foods besides lamb BBQ: miso ramen at Sumire's main shop (Namboku Line 3 stops south of Susukino to Nakanoshima; winter Nov–Mar 10:00–18:00 weekdays, to 20:00 weekends/holidays, closed Wednesdays — sapporo.travel); zangi at Hotei, Red Brick Terrace 3F near Sapporo Station (open daily 11:00–14:30, 17:00–21:30, cards/IC/QR — Tabelog); shime parfait, a Sapporo after-dinner habit for a little over ten years (Visit Sapporo). Checked 10 Dec 2026.",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo this winter:",
+   "3 foods to try",
+   "besides lamb BBQ"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo this winter:|3 foods to try|besides lamb BBQ",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "cv_sp_miso1.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150437.mp4"
+    ],
+    [
+     "v_spk_31150436.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Eating in Sapporo this winter? Three foods to try besides lamb.",
+     "Eating in Sapporo this winter? 3 foods to try besides lamb."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sp_miso1.jpg"
+    ],
+    [
+     "sp_naka.jpg"
+    ],
+    [
+     "sp_miso3.jpg"
+    ],
+    [
+     "sp_miso1_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: miso ramen at Sumire's main shop.",
+     "One: miso ramen at Sumire's main shop."
+    ],
+    [
+     "Take the Namboku Line three stops south of Susukino, to Nakanoshima.",
+     "Take the Namboku Line 3 stops south of Susukino, to Nakanoshima."
+    ],
+    [
+     "The soup is thick and rich, made for a cold day.",
+     "The soup is thick and rich, made for a cold day."
+    ],
+    [
+     "Heads-up: in winter it closes at six on weekdays, and it's shut on Wednesdays.",
+     "Heads-up: in winter it closes at 6 pm on weekdays, and it's shut on Wednesdays."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Miso ramen at Sumire",
+    "small": "closed Wednesdays"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sp_zangi2.jpg"
+    ],
+    [
+     "sp_akarenga.jpg"
+    ],
+    [
+     "sp_zangi1.jpg"
+    ],
+    [
+     "sp_zangi1_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: zangi, Hokkaido's fried chicken.",
+     "Two: zangi, Hokkaido's fried chicken."
+    ],
+    [
+     "Try the big zangi at Hotei, on the third floor of Red Brick Terrace, near Sapporo Station.",
+     "Try the big zangi at Hotei, on the 3rd floor of Red Brick Terrace, near Sapporo Station."
+    ],
+    [
+     "The chicken is marinated before frying, so the flavour goes all the way through.",
+     "The chicken is marinated before frying, so the flavour goes all the way through."
+    ],
+    [
+     "It's open every day, and cards and Suica both work.",
+     "It's open every day, and cards and Suica both work."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Fried chicken: zangi",
+    "small": "Hotei, Red Brick Terrace 3F"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sp_parf1.jpg"
+    ],
+    [
+     "sp_susu2.jpg"
+    ],
+    [
+     "sp_susu.jpg"
+    ],
+    [
+     "sp_parf3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: end the night with a parfait.",
+     "Three: end the night with a parfait."
+    ],
+    [
+     "In Sapporo, a tall parfait after dinner and drinks is a local habit, instead of one last bowl of ramen.",
+     "In Sapporo, a tall parfait after dinner and drinks is a local habit, instead of one last bowl of ramen."
+    ],
+    [
+     "Look for the dessert bars around Susukino.",
+     "Look for the dessert bars around Susukino."
+    ],
+    [
+     "Sapporo's tourism office calls it a food culture that started here.",
+     "Sapporo's tourism office calls it a food culture that started here."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "End with a parfait",
+    "small": "a Sapporo night habit"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150441.mp4"
+    ],
+    [
+     "v_spk_31150440.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo food guide.",
+     "Comment DM for our full Sapporo food guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo this winter: 3 foods to try besides lamb BBQ 🍜🍗🍨\nHokkaido this winter\n\n1️⃣ Miso ramen at Sumire's main shop\nNamboku Line 3 stops south of Susukino, to Nakanoshima. Thick, rich soup for a cold day. Winter hours: weekdays to 6 pm, weekends to 8 pm, closed Wednesdays.\n\n2️⃣ Zangi, Hokkaido's fried chicken\nThe big zangi at Hotei, Red Brick Terrace 3F, near Sapporo Station. Marinated before frying. Open every day, cards and Suica OK.\n\n3️⃣ End the night with a parfait\nA tall parfait after dinner and drinks is a Sapporo habit, instead of one last ramen. Look for the dessert bars around Susukino.\n\n🔁 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo food guide (late-night miso ramen, soft serve and a liqueur ice cream bar).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons: ノボホショコロトソ (CC BY 4.0), Chuoterminal 02 (CC BY-SA 4.0), 欅 (CC BY-SA 3.0), アルトクール (CC BY-SA 4.0), 先従隗始 (CC0), Keith Blayney (CC BY-SA 3.0), Chatama (public domain). Video clips: Pexels.\n\n#Sapporo #Hokkaido #SapporoFood #MisoRamen #JapanWinter"
+}
