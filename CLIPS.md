@@ -1196,3 +1196,8 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - Sakumata, CC0: File:Yamatame_shokudo_20240509.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
 - Sakumata, CC0: File:Marui_junibancho_ramen_20240506.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
 - Yanajin33, CC BY-SA 3.0: File:Porto_Europe_-_Kuroshio-Ichiba_-_Inside.jpg — wakayama-ramen-hayazushi-and-kuroshio-tuna
+
+## Website photos 11 Dec run1 (Wikimedia Commons)
+- lake-biwa-which-station-for-the-water: File:Michigan_-_Lake_Biwa,_Japan_-_DSC06935.JPG (Daderot, CC0) · File:Snow,Hamaotsu_(24510229985).jpg (nobu3withfoxy/Flickr, CC BY 2.0) · File:Landscape_from_Yanagasaki_Lakeside_Park_1.JPG (そらみみ, CC BY-SA 3.0) · File:Biwako_Otsukan12n.jpg (663highland, CC BY 2.5)
+- omihachiman-canal-boat-half-day: File:Hachiman-bori_Canal_ac_(6).jpg (Asturio Cantabrio, CC BY-SA 4.0) · File:Exploring_hachimanbori_waterway_(10301250366).jpg (Takashi Hososhima/Flickr, CC BY-SA 2.0) · File:近江八幡水郷巡り_(229932450).jpg (m-louis/Flickr, CC BY-SA 2.0) · File:Shinmachi_Street_ac_(2).jpg (Asturio Cantabrio, CC BY-SA 4.0)
+- wakayama-castle-and-kuroshio-market-without-a-car: File:Wakayama_Castle,_Tenshu_and_Ohashi-rouka.jpg (Saigen Jiro, CC0) · File:Porto_Europe_-_Kuroshio-Ichiba.jpg (Yanajin33, CC BY-SA 3.0) · File:Wakayama_Castle_Nishinomaru_Garden-1.jpg (Saigen Jiro, CC0) · File:Wakayama_Castle,_tenshu-1.jpg (Saigen Jiro, CC0)
