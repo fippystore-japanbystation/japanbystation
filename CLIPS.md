@@ -1170,3 +1170,15 @@ FB news photo: Shimoda-Kaichu-Suizokukan.JPG · キッコーマソ · public dom
 - 663highland, CC BY 2.5: File:Kyoto_Fushimi_Horikawa06st3200.jpg — fushimi-inari-and-sake-district-which-order
 - Ichii-ya, CC BY-SA 4.0: File:Torisei.jpg — fushimi-inari-and-sake-district-which-order
 - Dick Thomas Johnson, CC BY 2.0: File:Fushimi_Inari_Taisha_(50911021012).jpg — fushimi-inari-and-sake-district-which-order
+## 10 Dec 2026 run4 (guides BAMBOO, KOMYOJI, WARABI) — all Wikimedia Commons, upload.wikimedia.org 1280px thumbs
+- Naokijp, CC BY-SA 4.0: File:2021_Sagano_Bamboo_forest_in_Arashiyama,_Kyoto,_Japan.jpg — arashiyama-overnight-for-first-light (hero) + fbimg/fb-bamboo-1.jpg
+- Mti, CC BY-SA 3.0: File:Saga-Arashiyama_Station_in_2012.JPG — arashiyama-overnight-for-first-light
+- Scott Mattoon, CC BY 2.0: File:Arashiyama_Kimono_Forest_2023-01-03_2.jpg — arashiyama-overnight-for-first-light
+- ttshr1970, CC BY 3.0: File:Arashiyama,_Togetsu-kyo_Bridge_-1_(December_2015)_-_panoramio.jpg — arashiyama-overnight-for-first-light
+- 663highland, CC BY 2.5: File:131130_Komyoji_Nagaokakyo_Kyoto_pref_Japan06s3.jpg — komyo-ji-nagaokakyo-without-a-car (hero)
+- 江戸村のとくぞう, CC BY-SA 4.0: File:Komyo-ji-1.jpg, File:Komyo-ji-2.jpg — komyo-ji-nagaokakyo-without-a-car
+- Toshiyuki IMAI, CC BY-SA 2.0: File:長岡天満宮八条ヶ池_Feb_1,_2014.jpg — komyo-ji-nagaokakyo-without-a-car
+- Miya.m, CC BY-SA 4.0: File:Tea_restrant_Tuu-en_01.jpg — uji-tea-food-beyond-matcha-ice-cream (hero)
+- Washing Machine, CC0: File:Gyokuro-after-steeping.jpg — uji-tea-food-beyond-matcha-ice-cream
+- 京都東, CC BY-SA 4.0: File:Uji-Bridge.jpg — uji-tea-food-beyond-matcha-ice-cream
+- Marcel Montes, CC BY-SA 2.5: File:Matcha_warabimochi.jpg — uji-tea-food-beyond-matcha-ice-cream + fbimg/fb-warabi-1.jpg
