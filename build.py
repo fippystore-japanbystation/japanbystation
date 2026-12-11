@@ -1199,6 +1199,27 @@ css+=open(os.path.join(HERE,"editorial.css")).read()   # EDITORIAL v1 (Ling 6 De
 open(f"{OUT}/style.css","w").write(css)
 for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 
+# DMBOOK (Ling 11 Dec: "December must monetize; balance spam and affiliate"): ONE bookable line added to the keyword DM,
+# only for guides with a real ticket/tour/stay to book. Tracked Travelpayouts short links, Sub ID igdm-<topic>. Never in posts or captions.
+DMBOOK={
+ "kansai-airport-to-kyoto.html":("If it helps, here's where you can book HARUKA tickets:","https://klook.tpx.lu/w4hQIzX0"),
+ "new-chitose-airport-to-sapporo.html":("If it helps, here's where you can book a private van from the airport:","https://klook.tpx.lu/AoS4YEPb"),
+ "usj-tickets-what-to-book.html":("If it helps, here's where you can book USJ tickets and Express Passes:","https://klook.tpx.lu/LTHKC5Ug"),
+ "japan-esim-before-you-fly.html":("If it helps, here's where you can compare Japan eSIM plans:","https://klook.tpx.lu/LSRU3Zbv"),
+ "hiroshima-day-trip-from-osaka-or-kyoto.html":("If it helps, here's where you can book the Osaka to Hiroshima bullet train:","https://klook.tpx.lu/xiJebZN8"),
+ "hiroshima-miyajima-one-day.html":("If it helps, here's where you can book the Kansai-Hiroshima pass (covers the Miyajima train and ferry):","https://klook.tpx.lu/CS8pOCzP"),
+ "sapporo-snow-fun-without-skiing.html":("If it helps, here's where you can book DOME Snow Zone tickets:","https://klook.tpx.lu/bKVHxE7V"),
+ "asahiyama-zoo-in-winter-from-sapporo.html":("If it helps, here's a day tour that does the zoo and the Blue Pond without a car:","https://klook.tpx.lu/aFC9Hrzb"),
+ "furano-in-winter-from-sapporo.html":("If it helps, here's a winter day tour to Furano and Biei from Sapporo:","https://klook.tpx.lu/aFC9Hrzb"),
+ "sapporo-winter-day-trips-to-book.html":("If it helps, here's where you can book the penguins + Blue Pond day tour:","https://klook.tpx.lu/aFC9Hrzb"),
+ "yoichi-whisky-distillery-from-otaru.html":("If it helps, here's where you can book an Otaru + Yoichi day tour:","https://klook.tpx.lu/A4AZKrnF"),
+ "kaiyukan-dinner-after-the-aquarium.html":("If it helps, here's where you can book Kaiyukan tickets:","https://klook.tpx.lu/wt64QsrT"),
+ "himeji-castle-and-garden-back-in-osaka-by-six.html":("If it helps, here's where you can book Himeji Castle tickets:","https://klook.tpx.lu/9LvogwsA"),
+ "otaru-from-sapporo-half-day-or-overnight.html":("If it helps, here's where you can book an Otaru day tour from Sapporo:","https://klook.tpx.lu/RUKcyS8N"),
+ "park-hyatt-niseko-hanazono-ski-stay.html":("If it helps, here's where you can check Park Hyatt Niseko rooms and prices:","https://klook.tpx.lu/OqufHuNR"),
+ "biei-blue-pond-winter-from-sapporo.html":("If it helps, here's where you can book the Blue Pond night tour:","https://klook.tpx.lu/ytKp5f26"),
+ "tokyo-to-kyoto-osaka-shinkansen.html":("If it helps, here's where you can book Shinkansen tickets:","https://klook.tpx.lu/ytdg4nXP"),
+}
 # keywords.json for the Instagram comment -> DM workflow (one unique keyword per guide)
 _kw={}
 for g in sorted(ALLG,key=lambda g:g.get("date","")):
@@ -1206,6 +1227,7 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     if not k: continue
     assert k not in _kw, f"duplicate keyword {k}"
     _kw[k]={"url":"https://japanbystation.com/"+g["slug"][:-5],"title":g["title"]}
+    if g["slug"] in DMBOOK: _kw[k]["book"]={"text":DMBOOK[g["slug"]][0],"url":DMBOOK[g["slug"]][1]}
     for _al in (g.get("keyword_aliases") or []):   # Ling 25 Nov: area words like SHIBUYA can also trigger the guide
         assert _al not in _kw, f"duplicate keyword alias {_al}"
         _kw[_al]=_kw[k]
