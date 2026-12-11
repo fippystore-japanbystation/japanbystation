@@ -80,6 +80,27 @@
    "photo_url": "https://images.pexels.com/photos/36464855/pexels-photo-36464855.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
+   "id": "fb-clouds-1",
+   "order": 0.11,
+   "guide": "kawaguchiko-cloudy-fuji-forecast",
+   "text": "Kawaguchiko day booked, but the forecast says cloud?\nDon't cancel yet.\nHere's how we'd decide 👇\n\n🔎 The evening before\nCheck the forecast first.\nThen check the live Fuji cameras:\nsearch \"Fujisan Watcher\" by Yamanashi Tourism.\nThey show the real cloud over Fuji, right now.\n\n🅰️ Move the date (if you can)\n🎫 JR East lets you change an unused ticket\nonce, for free. A reserved seat must be\nchanged before the train leaves.\n🚌 Highway buses are stricter.\nYou cancel and rebook, and fees vary.\nDay buses: cancel by 17:00 the day before.\n🏨 The lakeside hotel we checked\ncancels free until the day before.\n\n🅱️ Go anyway\n🎨 Visit the Itchiku Kubota Art Museum:\ndyed kimono landscapes in a lava-stone garden.\n¥1,500, open 10:00 to 16:30 in winter.\nAbout 20 minutes by Red Line bus.\n🍲 Then warm up with hoto noodles at Hoto Fudo.\nOpen 11:00 to 19:00 daily, ¥1,210 a bowl.\n\n🅲 Stay the night\n🌅 An overnight gives you two chances to see Fuji.\nThe 2-day bus pass is ¥2,000,\nonly ¥500 more than one day.\n\n✅ Our take\nSpare day and refundable bookings? Move it.\nNo spare day? Go, with the museum and hoto.\nNight already booked? Keep it,\nand check the cameras when you wake up.\n\nWould you move the trip, or go anyway? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Kawaguchiko #Mountfuji #Fujifivelakes",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/40294735/pexels-photo-40294735.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Kawaguchiko Station: moving the day only works if your tickets allow it."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36182017/pexels-photo-36182017.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The lakeside path: worth walking even when Fuji stays behind the clouds."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37307625/pexels-photo-37307625.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Stay the night and you get a second morning to see this."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-clouds-1.jpg"
+  },
+  {
    "id": "fb-soupcurry-1",
    "order": 0.11,
    "guide": "sapporo-where-locals-eat",
@@ -130,8 +151,33 @@
    "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
-   "id": "fb-daimaru-1",
+   "id": "fb-slurp-1",
    "order": 0.13,
+   "guide": "food-near-shinjuku-station",
+   "text": "Two minutes from Shinjuku's West Exit,\nan eight-seat soba counter\nstarts serving at 6:20 a.m. 🍜\n\nCommuters stand shoulder to shoulder.\nHot soba, tempura, a raw egg.\nFive minutes, and they're gone.\n\nBreakfast here, or a late drink?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Shinjuku #OmoideYokocho #Tokyo\n\n📷 More photos: MaedaAkihiko (CC BY-SA 4.0), Guilhem Vellut (CC BY 2.0), Guilhem Vellut (CC BY 2.0), Guilhem Vellut (CC BY 2.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku-West_Omoide-Yokocho.jpg/1280px-Shinjuku-West_Omoide-Yokocho.jpg",
+     "caption": "Omoide Yokocho by the West Exit: Kameya's soba counter and Sasamoto's skewers are both in these lanes."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chicken_Gyokai_Tsukemen_%40_Fuunji_%40_Shinjuku_%2811324203954%29.jpg/1280px-Chicken_Gyokai_Tsukemen_%40_Fuunji_%40_Shinjuku_%2811324203954%29.jpg",
+     "caption": "The real thing: Fuunji's chicken-and-fish tsukemen."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Unaju_%28Grilled_eel_on_rice_in_box%29_%40_Unatetsu_%40_Kabukicho_%2813893953154%29.jpg/1280px-Unaju_%28Grilled_eel_on_rice_in_box%29_%40_Unatetsu_%40_Kabukicho_%2813893953154%29.jpg",
+     "caption": "Unaju at Unatetsu in Kabukicho, four minutes from the East Exit."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Niboshi_Shoyu_Ramen_%40_Ramen_Nagi_Golden_Gai_%289876876073%29.jpg/1280px-Niboshi_Shoyu_Ramen_%40_Ramen_Nagi_Golden_Gai_%289876876073%29.jpg",
+     "caption": "Nagi's dried-sardine ramen in Golden Gai, served 24 hours."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/16781771/pexels-photo-16781771.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-daimaru-1",
+   "order": 0.14,
    "guide": "daimaru-sapporo-food-hall",
    "text": "Every Thursday at 13:00,\na whole tuna gets cut up\nin a department store basement. 🐟\n\nIt happens at Daimaru Sapporo,\nright next to Sapporo Station.\n\nAfter the show, lean, medium-fatty\nand fatty tuna sell at the same price.\nSo the fatty cuts are the deal.\n\nThe same counter does\n2 packs of fish or sushi for ¥1,000\non Thursdays.\n\nWould you eat it in your hotel room,\nor save it for a picnic in the snow? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Sapporo #Depachika #JapanTravel\n\n📷 More photos: Braveheart (CC BY-SA 4.0), Ocdp (CC0), Gpx-evo (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
    "extra_photos": [
@@ -172,6 +218,23 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-soupcurry-2.jpg"
   },
   {
+   "id": "fb-depachika-1",
+   "order": 0.15,
+   "guide": "depachika-japan-food-halls-how-they-work",
+   "text": "Under almost every big department store in Japan there's a basement with dozens of food counters, free tastings and price stickers that come out in the last hour. Here's how to walk one like a regular 👇\n\n🤔 Guess first: which counters get the discount stickers first? The answer is here 👉 https://japanbystation.com/depachika-japan-food-halls-how-they-work?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWe took our time with this one and checked the hours, prices and the new tax rules against the stores' own pages and Japan's tourism agency.\n\n🍡 WHAT'S DOWN THERE\n\n1️⃣ Sweets first. Pâtisseries on one side, wagashi and tea on the other. At Nihonbashi Mitsukoshi, Toraya's bamboo-wrapped yokan is ¥3,024, the kind of box people carry home with both hands.\n\n2️⃣ Bento and deli. Isetan Shinjuku has about 50 deli and bento shops. Daimaru Tokyo, right on top of Tokyo Station, says it brings in about 1,000 new bento a year. That's your Shinkansen lunch sorted.\n\n3️⃣ The fresh market. Fruit, fish and wagyu sold like jewellery. Free samples pop up here, from ham to oden.\n\n⏰ THE LAST HOUR\n\nNo store publishes a time, but Time Out Tokyo suggests going 30 to 60 minutes before closing, when most ready-to-eat food is marked down. Sweets keep longer, so they rarely drop.\n\n🍽️ AND UPSTAIRS\n\nTake the lift to the top: Isetan's Eat Paradise on 7F runs to 22:00, and Daimaru Tokyo's 13F to 23:00.\n\nOur take: sweets and gifts in the morning when the shelves are full, dinner in the last hour.\n\n👉 The cult sweets that only arrive on certain days, plus where you can actually sit down and eat:\nhttps://japanbystation.com/depachika-japan-food-halls-how-they-work?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich would you head for first: the sweets or the bento? 🍱\n\n#Depachika #IsetanShinjuku #Mitsukoshi",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37800467/pexels-photo-37800467.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Sweets keep longer, so their prices rarely drop at closing time."
+    },
+    {
+     "url": "https://images.pexels.com/photos/39692081/pexels-photo-39692081.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "One perfect wagashi, the kind of thing you buy by the piece downstairs."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-depachika-1.jpg"
+  },
+  {
    "id": "fb-odori-1",
    "order": 0.15,
    "guide": "sapporo-in-december-2026",
@@ -197,50 +260,8 @@
    "photo_url": "https://images.pexels.com/photos/31415732/pexels-photo-31415732.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
-   "id": "fb-otaru-1",
-   "order": 0.16,
-   "guide": "otaru-from-sapporo-half-day-or-overnight",
-   "text": "Otaru is 41 minutes from Sapporo, and in winter the canal's 63 gas lamps come on by about four in the afternoon. That one fact decides whether you need a hotel there at all 👇\n\n🤔 Half day or overnight? Guess first, then check our answer 👉 https://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n❄️ HALF DAY (our pick, December to February)\n\nSapporo's sunset is about 16:00 all December. Leave after lunch, eat a seafood bowl at Sankaku Market next to the station, walk the canal and Sakaimachi street, and you're back at the water as the lamps light up. The last direct train back left Otaru at 23:08 on our sample weekday.\n\n🌅 OVERNIGHT (our pick in summer)\n\nIn June sunset is after 19:00, so the lamps come on late. Staying means a sushi dinner without watching the clock, and Isezushi takes phone bookings up to two months ahead.\n\n🚆 THE SEAT TRICK\n\nSit on the right leaving Sapporo. After Zenibako the line runs right along Ishikari Bay. Coming back, sit on the left.\n\n🛶 THE HOT TICKET\n\nThe 40-minute night canal cruise sails from 16:30 to 18:30, ¥2,000. Tickets are online only; the counter doesn't sell them.\n\n📅 WORTH KNOWING\n\nThe Otaru Snow Light Path runs 6–13 February 2027, the same week as the Sapporo Snow Festival.\n\n👉 Otaru's free bank museum (a warm half hour before the lamps), plus the full route and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWould you do Otaru in an afternoon, or stay the night? 🏮\n\n#Otaru #OtaruCanal #Sapporo",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/15498787/pexels-photo-15498787.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Winter on the line west of Sapporo. Grab a right-hand window seat for the bay."
-    },
-    {
-     "url": "https://images.pexels.com/photos/29989984/pexels-photo-29989984.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "A seafood bowl for breakfast is the Sankaku Market habit. Queues start early."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37141564/pexels-photo-37141564.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The former Temiya Line: Hokkaido's first railway, now a walk through town."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-otaru-1.jpg"
-  },
-  {
-   "id": "fb-odori-2",
-   "order": 0.17,
-   "guide": "sapporo-in-december-2026",
-   "text": "Sapporo's winter lights began in 1981\nwith about 1,000 bulbs.\nThis December they share Odori Park\nwith a German Christmas market 👇\n\n🤔 Guess what's new this year, then check 👉 https://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🎄 The Munich Christmas Market, 25th year.\n11:00–21:00 daily, last order 20:45.\nEvery stall takes cards.\n\n✨ Odori Park is lit until 25 December.\nEkimae-dori stays lit until 11 February.\n\n🆕 From 9 to 28 January,\nNakajima Park gets light creatures\nyou can walk inside.\n\n❄️ Our take: come before the 25th to get both.\n\n👉 The order that beats the crowds:\nhttps://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSapporo's lights or Tokyo's? ❄️\n\n#Sapporo #OdoriPark #SapporoWhiteIllumination #MunichChristmasMarket #Susukino #Hokkaido #HokkaidoTravel #JapanInWinter #ChristmasInJapan #JapanTravel #TravelJapan #JapanTrip #VisitJapan #JapanGuide",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37411869/pexels-photo-37411869.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Clear, cold and snowy: a typical December afternoon in central Sapporo."
-    },
-    {
-     "url": "https://images.pexels.com/photos/10408337/pexels-photo-10408337.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Red Brick Office: new to the illumination in 2026, lit in blue after dark."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36477214/pexels-photo-36477214.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Snow on the hills and the streets: dress for it before the evening walk."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-odori-2.jpg"
-  },
-  {
    "id": "fb-chitose-1",
-   "order": 0.18,
+   "order": 0.16,
    "guide": "new-chitose-airport-to-sapporo",
    "text": "Just landed at New Chitose Airport?\nThe train to Sapporo takes 33 minutes,\nand Suica just works.\nBut sometimes the bus is the smarter ride 👇\n\n🤔 Full guide 👉 https://japanbystation.com/new-chitose-airport-to-sapporo?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🚆 Option A: JR Rapid Airport train\nSix trains an hour in the daytime.\n33 to 43 minutes, depending on the train.\n💴 ¥1,230, no booking needed.\n💺 Car 4 has reserved u-seats, ¥1,000 extra\n(¥800 if you book online).\n\n🚌 Option B: the airport bus\n💴 ¥1,500 to Sapporo Station or Susukino.\n🏨 It also stops at some big hotels,\nlike Keio Plaza Hotel Sapporo\nand Grand Mercure Sapporo Odori Koen.\nPay when you get off. No Suica.\n\n🚗 Option C: taxi or rental car\nA taxi takes about 60 minutes\nand costs from about ¥17,000.\nRent a car only if you're driving\non into the countryside.\n\n💭 Our take\nTake the train,\nunless your hotel is a bus stop.\nThen the bus drops you at the door.\n\n❄️ Heavy snow can stop trains.\nIn January 2026, JR Hokkaido cancelled\n1,145 trains in two days.\n\n👉 A seafood bowl upstairs, before you leave the airport:\nhttps://japanbystation.com/new-chitose-airport-to-sapporo?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nTrain or bus after a long flight? 👇\n\n#Sapporo #NewChitose #NewChitoseAirport",
    "extra_photos": [
@@ -268,8 +289,75 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-chitose-1.jpg"
   },
   {
+   "id": "fb-otaru-1",
+   "order": 0.16,
+   "guide": "otaru-from-sapporo-half-day-or-overnight",
+   "text": "Otaru is 41 minutes from Sapporo, and in winter the canal's 63 gas lamps come on by about four in the afternoon. That one fact decides whether you need a hotel there at all 👇\n\n🤔 Half day or overnight? Guess first, then check our answer 👉 https://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n❄️ HALF DAY (our pick, December to February)\n\nSapporo's sunset is about 16:00 all December. Leave after lunch, eat a seafood bowl at Sankaku Market next to the station, walk the canal and Sakaimachi street, and you're back at the water as the lamps light up. The last direct train back left Otaru at 23:08 on our sample weekday.\n\n🌅 OVERNIGHT (our pick in summer)\n\nIn June sunset is after 19:00, so the lamps come on late. Staying means a sushi dinner without watching the clock, and Isezushi takes phone bookings up to two months ahead.\n\n🚆 THE SEAT TRICK\n\nSit on the right leaving Sapporo. After Zenibako the line runs right along Ishikari Bay. Coming back, sit on the left.\n\n🛶 THE HOT TICKET\n\nThe 40-minute night canal cruise sails from 16:30 to 18:30, ¥2,000. Tickets are online only; the counter doesn't sell them.\n\n📅 WORTH KNOWING\n\nThe Otaru Snow Light Path runs 6–13 February 2027, the same week as the Sapporo Snow Festival.\n\n👉 Otaru's free bank museum (a warm half hour before the lamps), plus the full route and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWould you do Otaru in an afternoon, or stay the night? 🏮\n\n#Otaru #OtaruCanal #Sapporo",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/15498787/pexels-photo-15498787.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Winter on the line west of Sapporo. Grab a right-hand window seat for the bay."
+    },
+    {
+     "url": "https://images.pexels.com/photos/29989984/pexels-photo-29989984.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "A seafood bowl for breakfast is the Sankaku Market habit. Queues start early."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37141564/pexels-photo-37141564.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The former Temiya Line: Hokkaido's first railway, now a walk through town."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-otaru-1.jpg"
+  },
+  {
+   "id": "fb-ekimae-1",
+   "order": 0.17,
+   "guide": "food-near-osaka-umeda-station",
+   "text": "A food alley under Osaka's railway tracks. 🏮\n\nIt opened in 1950,\nso former railway workers could earn a living.\n\nToday about 200 tiny shops fill two floors.\nOne coffee shop has poured since 1968.\nMost people walk straight past it.\n\nFollow Japan by Station\nfor one Japan place a day.\n\n#Osaka #Umeda #OsakaFood\n\n📷 More photos: Mr.ちゅらさん (CC BY-SA 3.0), 経済特区 (CC BY-SA 4.0), KishujiRapid (CC BY-SA 4.0), Ajay Suresh (CC BY 2.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Shin-Umeda_Food_Court_Street_2026-07.jpg/1280px-Shin-Umeda_Food_Court_Street_2026-07.jpg",
+     "caption": "Shin-Umeda Shokudogai under the tracks: YC, Okonomiyaki Sakura and Kamatake Udon are all in here."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg/1280px-%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg",
+     "caption": "The real thing: Hanshin's ikayaki, under ¥200 for a plain one."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Osaka_Ekimae_Building_No.3_20191023.jpg/1280px-Osaka_Ekimae_Building_No.3_20191023.jpg",
+     "caption": "The Ekimae Dai-3 Building: its two basements hold Sunshine, Espanola, Odoru Udon and Kinga."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Kushikatsu_-_Shinsekai_%2828289215848%29.jpg/1280px-Kushikatsu_-_Shinsekai_%2828289215848%29.jpg",
+     "caption": "Kushikatsu in Shinsekai; Ittoku brings the same style to Hankyu Sanbangai (not this shop)."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/20020111/pexels-photo-20020111.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-odori-2",
+   "order": 0.17,
+   "guide": "sapporo-in-december-2026",
+   "text": "Sapporo's winter lights began in 1981\nwith about 1,000 bulbs.\nThis December they share Odori Park\nwith a German Christmas market 👇\n\n🤔 Guess what's new this year, then check 👉 https://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🎄 The Munich Christmas Market, 25th year.\n11:00–21:00 daily, last order 20:45.\nEvery stall takes cards.\n\n✨ Odori Park is lit until 25 December.\nEkimae-dori stays lit until 11 February.\n\n🆕 From 9 to 28 January,\nNakajima Park gets light creatures\nyou can walk inside.\n\n❄️ Our take: come before the 25th to get both.\n\n👉 The order that beats the crowds:\nhttps://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSapporo's lights or Tokyo's? ❄️\n\n#Sapporo #OdoriPark #SapporoWhiteIllumination #MunichChristmasMarket #Susukino #Hokkaido #HokkaidoTravel #JapanInWinter #ChristmasInJapan #JapanTravel #TravelJapan #JapanTrip #VisitJapan #JapanGuide",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37411869/pexels-photo-37411869.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Clear, cold and snowy: a typical December afternoon in central Sapporo."
+    },
+    {
+     "url": "https://images.pexels.com/photos/10408337/pexels-photo-10408337.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Red Brick Office: new to the illumination in 2026, lit in blue after dark."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36477214/pexels-photo-36477214.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Snow on the hills and the streets: dress for it before the evening walk."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-odori-2.jpg"
+  },
+  {
    "id": "fb-otaru-2",
-   "order": 0.2,
+   "order": 0.18,
    "guide": "otaru-from-sapporo-half-day-or-overnight",
    "text": "Your Otaru afternoon, in six steps 👇\n\n1️⃣ Rapid Airport train from Sapporo.\nAbout 41 minutes, ¥800.\nCheck it says Otaru.\n\n2️⃣ Eat first at Sankaku Market.\nTakinami Shokudo gives out numbered tickets.\nGo early.\n\n3️⃣ Walk about 10 minutes down to the canal.\n\n4️⃣ Sakaimachi street.\nThe Music Box Museum is free to enter.\n\n5️⃣ Back at the canal by about 16:00 in winter,\nwhen the gas lamps come on.\n\n6️⃣ Sushi-ya-dori for dinner.\nMasazushi: last order 20:30, closed Wednesdays.\n\n👉 Times, prices and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSeafood bowl or sushi counter? 🦀\n\n#Otaru #SankakuMarket #OtaruCanal",
    "extra_photos": [
@@ -287,6 +375,56 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-otaru-2.jpg"
+  },
+  {
+   "id": "fb-tofu-1",
+   "order": 0.19,
+   "guide": "food-near-kyoto-station",
+   "text": "Same street, two ramen legends. 🍜\n\nOne opened as a street stall in 1938.\nThe other in 1947.\nThey sit side by side,\nfive minutes from Kyoto Station.\n\nDaiichi Asahi opens at 6:00.\nIt serves until 1:00 at night.\n\nHave you queued for either of them?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Kyoto #KyotoStation #KyotoRamen\n\n📷 More photos: Kykk wiki (CC0), Kansai explorer (CC BY-SA 3.0), Fotointheworld (CC BY 4.0), Franklin Heijnen (CC BY-SA 2.0), Schellack (CC BY 3.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Carnet_Sizuya.jpg/500px-Carnet_Sizuya.jpg",
+     "caption": "Sizuya's Carnet, ¥300 at the Hachijo-side shop."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Kyoto-Daiichiasahi.JPG/960px-Kyoto-Daiichiasahi.JPG",
+     "caption": "Tokusei ramen at Honke Daiichi Asahi (2006)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG/960px-JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG",
+     "caption": "Kyoto Ramen Koji, 10F (2025)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg/960px-%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg",
+     "caption": "Obanzai, Kyoto's small home-style dishes (not a photo of a pick)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg/960px-Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg",
+     "caption": "Tsukune and negi skewers (not a photo of a pick)."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/30389539/pexels-photo-30389539.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-sapporolocker-1",
+   "order": 0.2,
+   "guide": "sapporo-station-coin-lockers",
+   "text": "Sapporo Station has coin lockers\nthat turn free in a disaster. 🧳\n\nSince July 2025, JR Sapporo has had\n\"disaster-response\" lockers.\nIf people must evacuate, you can lock your bags\naway at no cost and leave with empty hands.\n\nDid you know Japan had these? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoStation #Hokkaido\n\n📷 More photos: Wpcpey (CC BY 4.0), ノボホショコロトソ (CC BY 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sapporo_Station_West_Concourse_201406.jpg/1280px-Sapporo_Station_West_Concourse_201406.jpg",
+     "caption": "The West Concourse, home of the tourist information centre (2014 photo; the station is being renovated)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sapporo_Station_at_night.jpg/1280px-Sapporo_Station_at_night.jpg",
+     "caption": "The South side at night. Lockers inside the gates save you a second trip through the concourse."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36489677/pexels-photo-36489677.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The case is waiting somewhere warm; you're out in the snow with empty hands."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
    "id": "fb-chikaho-1",
@@ -312,6 +450,73 @@
     }
    ],
    "photo_url": "https://images.pexels.com/photos/36053233/pexels-photo-36053233.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-takoyaki-1",
+   "order": 0.21,
+   "guide": "food-near-namba-station",
+   "text": "Namba has breakfast after all.\nTwo cafés by the station open at 7:00.\n\n🐙 Then it eats until very late.\nNikusui and mixed curry for lunch.\nRamen on Dotonbori until 2:30.\n\nEarly coffee or late ramen: which are you? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Namba #Osaka #Takoyaki\n\n📷 More photos: くろふね (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), Choi2451 (CC BY-SA 3.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/34008392/pexels-photo-34008392.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Namba by day: most of the breakfast cafés sit on the quieter streets west of the station."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/%E5%90%8D%E7%89%A9%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E8%87%AA%E7%94%B1%E8%BB%92%EF%BC%89.jpg/1280px-%E5%90%8D%E7%89%A9%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E8%87%AA%E7%94%B1%E8%BB%92%EF%BC%89.jpg",
+     "caption": "Jiyuken's mixed curry, a raw egg on top."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Okonomiyaki_CHIBO._%286363555075%29.jpg/1280px-Okonomiyaki_CHIBO._%286363555075%29.jpg",
+     "caption": "Okonomiyaki at Chibo."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Hozenji_Yokocho_at_night.jpg/1280px-Hozenji_Yokocho_at_night.jpg",
+     "caption": "Hozenji Yokocho after dark."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/38004081/pexels-photo-38004081.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-hachijo-1",
+   "order": 0.22,
+   "guide": "kyoto-station-coin-lockers",
+   "text": "Most people hunt for a locker\nby Kyoto Station's main Karasuma exit. 🧳\n\nBut the biggest cluster of suitcase lockers\nis on the other side.\nThe Hachijo side, where the Shinkansen stops.\n\nWould you hunt for a locker,\nor send the case to your hotel? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#KyotoStation #Kyoto #JapanTravelTips",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/17950276/pexels-photo-17950276.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The main concourse: the lockers you see first here aren't always where the big ones are."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36063417/pexels-photo-36063417.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Coming back for a train? Lockers inside the gates save a second trip through the crowds."
+    },
+    {
+     "url": "https://images.pexels.com/photos/39709091/pexels-photo-39709091.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Your case is at the hotel by evening; you're still out under Kyoto Tower."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/30215354/pexels-photo-30215354.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-ropeway-1",
+   "order": 0.23,
+   "guide": "gora-to-lake-ashi-bus-or-ropeway",
+   "text": "Everyone rides the ropeway to Lake Ashi in Hakone.\nFrom Gora, a ¥910 bus gets you there too 👇\n\n🤔 Which is quicker from Gora to Togendai?\n\n🚡 Option A: the ropeway loop\nCable car to Sounzan, then the gondola.\nAbout 30 minutes over Owakudani's steam vents.\n💴 ¥2,000 one way, included in the Freepass.\n\n🚌 Option B: the bus\nThe \"S\" bus to Kowakien, then the H line.\nTwo short rides, 20 to 30 minutes.\n💴 ¥910 to Moto-Hakone, on the Freepass too.\nYou get off a short walk from Hakone Shrine's torii.\n\n🔁 Option C: mix them\nRopeway and boat out in the morning.\nThen the bus home from Moto-Hakone.\n\n💭 Our take\nFirst visit with a Freepass? Do C.\nWindy or misty, or done the ropeway before?\nBus both ways, and spend the saved hour in an onsen.\n\nWhich would you pick: the views or the shortcut?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Hakone #LakeAshi #HakoneRopeway",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/33326934/pexels-photo-33326934.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Tozan buses: the quiet shortcut between Gora and the lake."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37194569/pexels-photo-37194569.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Moto-Hakone and the shrine torii: 20 to 30 minutes from Gora by bus."
+    },
+    {
+     "url": "https://images.pexels.com/photos/35969051/pexels-photo-35969051.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Two stops below Gora: the stained-glass tower at the Open-Air Museum, open every day."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-ropeway-1.jpg"
   },
   {
    "id": "fb-sapporo-2",
@@ -343,25 +548,33 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-sapporo-2.jpg"
   },
   {
-   "id": "fb-sapporolocker-1",
+   "id": "fb-tofu-2",
    "order": 0.24,
-   "guide": "sapporo-station-coin-lockers",
-   "text": "Sapporo Station has coin lockers\nthat turn free in a disaster. 🧳\n\nSince July 2025, JR Sapporo has had\n\"disaster-response\" lockers.\nIf people must evacuate, you can lock your bags\naway at no cost and leave with empty hands.\n\nDid you know Japan had these? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoStation #Hokkaido\n\n📷 More photos: Wpcpey (CC BY 4.0), ノボホショコロトソ (CC BY 4.0), via Wikimedia Commons; others Pexels",
+   "guide": "food-near-kyoto-station",
+   "text": "A whole day of eating at Kyoto Station.\nBreakfast inside the gates, dinner on 11F 👇\n\n🌅 6:00\nHonke Daiichi Asahi opens. Ramen since 1947.\n9:00 to 10:00 is calmer. Closed Thursdays.\n\n🚆 6:30\nShiokoji Cafe, inside the JR Central gate.\nA Japanese breakfast set under ¥1,000.\n\n🍜 9:00\nShinpuku Saikan, next door, since 1938.\nChuka soba ¥950. Cash only.\n\n🍵 Evening\nIsetan 11F: dashi chazuke at Kyoto Obuya.\nOr tofu and yuba from Fujino.\n\n⚠️ From 14 Dec 2026, three other\nIsetan 11F restaurants close for works.\n\n👉 Every pick, hour by hour:\nhttps://japanbystation.com/food-near-kyoto-station?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich meal would you plan your day around?\n\n#KyotoStation #Kyoto #KyotoFood\n\n📷 More photos: Kykk wiki (CC0), Kansai explorer (CC BY-SA 3.0), Fotointheworld (CC BY 4.0), Franklin Heijnen (CC BY-SA 2.0), Schellack (CC BY 3.0), via Wikimedia Commons; others Pexels",
    "extra_photos": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sapporo_Station_West_Concourse_201406.jpg/1280px-Sapporo_Station_West_Concourse_201406.jpg",
-     "caption": "The West Concourse, home of the tourist information centre (2014 photo; the station is being renovated)."
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Carnet_Sizuya.jpg/500px-Carnet_Sizuya.jpg",
+     "caption": "Sizuya's Carnet, ¥300 at the Hachijo-side shop."
     },
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sapporo_Station_at_night.jpg/1280px-Sapporo_Station_at_night.jpg",
-     "caption": "The South side at night. Lockers inside the gates save you a second trip through the concourse."
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Kyoto-Daiichiasahi.JPG/960px-Kyoto-Daiichiasahi.JPG",
+     "caption": "Tokusei ramen at Honke Daiichi Asahi (2006)."
     },
     {
-     "url": "https://images.pexels.com/photos/36489677/pexels-photo-36489677.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The case is waiting somewhere warm; you're out in the snow with empty hands."
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG/960px-JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG",
+     "caption": "Kyoto Ramen Koji, 10F (2025)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg/960px-%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg",
+     "caption": "Obanzai, Kyoto's small home-style dishes (not a photo of a pick)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg/960px-Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg",
+     "caption": "Tsukune and negi skewers (not a photo of a pick)."
     }
    ],
-   "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
+   "photo_url": "https://japanbystation.com/fbimg/fb-tofu-2.jpg"
   },
   {
    "id": "fb-chikaho-2",
@@ -387,6 +600,543 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-chikaho-2.jpg"
+  },
+  {
+   "id": "fb-ekiben-1",
+   "order": 0.25,
+   "guide": "food-near-tokyo-station",
+   "text": "Tokyo Station's first meal is at 5:30.\nThat's before the first bullet train leaves. 🍱\n\nOne shop inside the gates\nsells more than 150 kinds of ekiben,\nthe boxed meals made for train rides.\n\nOn a Shinkansen: bento or a snack? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#TokyoStation #Ekiben #Tokyo\n\n📷 More photos: 電車(新幹線)でゴー！ (CC0), 電車(新幹線)でゴー！ (CC BY-SA 4.0), 電車(新幹線)でゴー！ (CC BY-SA 4.0), RuinDig/Yuki Uchida (CC0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%E9%A7%85%E5%BC%81%E5%B1%8B_%E7%A5%AD.jpg/1280px-%E9%A7%85%E5%BC%81%E5%B1%8B_%E7%A5%AD.jpg",
+     "caption": "Ekibenya Matsuri, inside the gates: 150+ ekiben from 5:30."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tokyo_Ramen_Street_in_First_Avenue_Tokyo_Station_01.jpg/1280px-Tokyo_Ramen_Street_in_First_Avenue_Tokyo_Station_01.jpg",
+     "caption": "Tokyo Ramen Street, just outside the Yaesu gates: Rokurinsha is here."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/GRANSTA_YAEKITA_04.jpg/1280px-GRANSTA_YAEKITA_04.jpg",
+     "caption": "Kurobei Yokocho, one floor below the Yaesu North gate: eel, monja and Nagoya Cochin until 23:00."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Edomaezushi-Hinatomaru---2025-08-28_015.jpg/1280px-Edomaezushi-Hinatomaru---2025-08-28_015.jpg",
+     "caption": "Hinatomaru in Yaekita Shokudo, a minute from the Yaesu North gate, serves until 23:00."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/34883469/pexels-photo-34883469.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-nambalocker-1",
+   "order": 0.26,
+   "guide": "namba-station-coin-lockers",
+   "text": "Namba has hundreds of coin lockers.\nOnly 16 take a really big suitcase. 🧳\n\nNankai has 8.\nKintetsu has 8.\nMany still want ¥100 coins.\n\nBig case or carry-on only:\nhow do you travel in Japan? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Namba #Osaka #JapanTravelTips",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/31218426/pexels-photo-31218426.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Namba by day: a FamilyMart near each gate is the quickest place to break a note into coins."
+    },
+    {
+     "url": "https://images.pexels.com/photos/33554500/pexels-photo-33554500.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Namba's streets: much easier to enjoy once the suitcase is in a locker."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36878349/pexels-photo-36878349.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "After dark in Namba: the case is already waiting at the airport or the hotel."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/32054837/pexels-photo-32054837.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-cycle-2",
+   "order": 0.27,
+   "guide": "lake-kawaguchi-half-day-cycling",
+   "text": "Lake Kawaguchi: bike or bus?\nA bike for ¥2,200, or a ¥1,500 bus pass?\nHere's what each really gives you 👇\n\n📸 Best photo timing 👉 https://japanbystation.com/lake-kawaguchi-half-day-cycling?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🅰️ The bike\n🚲 Q-BIKE is Fujikyu Railway's bike share.\nIn the app: ¥1,100 an hour, max ¥3,300 a day.\nYou need a credit card and a phone for SMS.\n🎫 No card? Buy the ¥4,400 day pass\nat the station's baggage storage, from 10:00.\nBring the bike back by 17:00.\n🌬️ The best part: stop anywhere on the shore.\nWorried about hills? Try an electric bike.\n📍 Return it in the Kawaguchiko area.\nLeave it elsewhere and you keep paying.\n\n🅱️ The bus\n🚌 The Red Line runs every 15 minutes from 9:00.\nIt loops the east and north shores.\n🗻 Music and Forest Museum: 19 minutes.\nOishi Park: 27 minutes.\nNear the museums, a brick path\nkeeps Fuji in view the whole way.\n⏰ Buses back run every 15 minutes too,\nso catching your train home is easy.\n\n✅ Our take\nClear, calm day and the 16:48 train? Bike.\nWind, rain or the 14:58 train? Bus,\nthen walk the lakeside path.\n\n👉 The tourism office's pick for \"THE\" Fuji photo:\nhttps://japanbystation.com/lake-kawaguchi-half-day-cycling?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich would you pick, A or B? 👇\n\n#Kawaguchiko #Fujikawaguchiko #Bikejapan",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/8551382/pexels-photo-8551382.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Kawaguchiko Ohashi Bridge: the turnaround point for the short ride."
+    },
+    {
+     "url": "https://images.pexels.com/photos/19853984/pexels-photo-19853984.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "No bike? The Red Line bus covers the same shore."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-cycle-2.jpg"
+  },
+  {
+   "id": "fb-mentaiko-1",
+   "order": 0.28,
+   "guide": "food-near-hakata-station",
+   "text": "Breakfast at Hakata Station, 7:30 a.m. 🍚\n\nOrder any set meal at one basement counter,\nand the mentaiko is all you can eat.\n\nSpicy fish roe, Fukuoka's signature,\nbefore your first train of the day.\n\nWould you have it for breakfast? 🌶️\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Hakata #Fukuoka #Mentaiko\n\n📷 More photos: Ocdp (CC0), Nissy-KITAQ (CC BY-SA 3.0), Hykw-a4 (CC BY-SA 3.0), veroyama (CC BY 2.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tamagokake-gohan_001.jpg/500px-Tamagokake-gohan_001.jpg",
+     "caption": "Tamago kake gohan: raw egg stirred into hot rice (photo of the dish, not Uchi no Tamago's)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Maki_no_Udon_Goboten.JPG/500px-Maki_no_Udon_Goboten.JPG",
+     "caption": "Goboten udon at Maki no Udon (photo from one of the chain's other branches)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Motsunabe.jpg/500px-Motsunabe.jpg",
+     "caption": "Motsunabe: offal, cabbage and chives in a simmering broth (photo of the dish, not of these shops)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%E6%97%AD%E8%BB%92%E3%81%AE%E9%A4%83%E5%AD%90_%283791695730%29.jpg/500px-%E6%97%AD%E8%BB%92%E3%81%AE%E9%A4%83%E5%AD%90_%283791695730%29.jpg",
+     "caption": "Asahi-Ken's small gyoza (photo from Flickr; the branch isn't named)."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/11986230/pexels-photo-11986230.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-gransta-1",
+   "order": 0.29,
+   "guide": "tokyo-station-coin-lockers",
+   "text": "Did you know? 🧳\n\nTokyo Station's biggest locker room\nhas more than 900 lockers.\n\nOnly 40 of them fit a big suitcase.\n\nTravel day in Tokyo:\nlocker, hotel desk, or carry it all day? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#TokyoStation #Tokyo #JapanTravel",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/22882017/pexels-photo-22882017.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Bag gone, hands free: the ekiben counters are right there inside the gates."
+    },
+    {
+     "url": "https://images.pexels.com/photos/23345456/pexels-photo-23345456.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Over 160 cm in total? On the Tokaido Shinkansen that case needs a reserved oversized-baggage seat."
+    },
+    {
+     "url": "https://images.pexels.com/photos/18867890/pexels-photo-18867890.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Bag sorted? Look up under the Marunouchi domes on your way out."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/31593756/pexels-photo-31593756.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-sagano-1",
+   "order": 0.3,
+   "guide": "kyoto-station-to-arashiyama",
+   "text": "Kyoto Station to the bamboo grove:\n11 minutes on the train, ¥240. 🎋\n\nThe bus costs ¥10 less\nand takes about 47 minutes.\n\nTrain there, little Randen tram back.\nOr would you take the bus? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Arashiyama #Kyoto #BambooForest",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/33229947/pexels-photo-33229947.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The river side of Arashiyama: Randen Arashiyama is a 4-minute walk from the bridge."
+    },
+    {
+     "url": "https://images.pexels.com/photos/38531755/pexels-photo-38531755.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Togetsukyo in winter: fewer people, and the walk from the station is the same."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/35073294/pexels-photo-35073294.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-haruka-2",
+   "order": 0.31,
+   "guide": "kansai-airport-to-kyoto",
+   "text": "Landing at Kansai Airport at 21:30, staying in Kyoto?\nBy the time you clear immigration,\nthe last Haruka (22:16) may be gone.\nThe bus keeps running until 23:20 👇\n\n⏰ Step 1: check the clock, not just the price\nThe Haruka is faster, about 75–80 minutes.\nBut on weekdays the last one leaves at 22:16.\nThe last bus leaves Terminal 1 at 23:20.\n\n🚌 Step 2: know how the bus works\n💴 ¥2,800, cash or ICOCA on board.\nNo reservations: first come, first seated.\nBuses run roughly every 20 minutes.\n\n🏨 Step 3: sleep near the Hachijo Exit\nThe bus stops opposite Kyoto Station's south exit.\nA short walk to bed, not a taxi queue at 1 a.m.\n\n🎫 Flying in earlier?\nThen the Haruka wins.\nOn 1 November 2026, the visitor one-way ticket\nwent up from ¥2,200 to ¥2,700.\n\nWhat time does your flight land?\nTell us in the comments,\nand we'll say which one we'd take.\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Kyoto #KansaiAirport #Haruka",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/32108257/pexels-photo-32108257.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The JR and Nankai platforms are right outside arrivals at Kansai Airport."
+    },
+    {
+     "url": "https://images.pexels.com/photos/30215354/pexels-photo-30215354.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Kyoto Station: the Haruka arrives inside, the bus stops on the south side."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36968015/pexels-photo-36968015.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "A first bowl of ramen without leaving the station building."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-haruka-2.jpg"
+  },
+  {
+   "id": "fb-haruka-1",
+   "order": 0.32,
+   "guide": "kansai-airport-to-kyoto",
+   "text": "Landing at Kansai Airport with a Kyoto hotel?\nThe Haruka takes about 75–80 minutes, no change.\nBut there's one landing time\nwhen the bus is the only smart choice 👇\n\n👉 Guess which landing time, then check:\nhttps://japanbystation.com/kansai-airport-to-kyoto?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🚄 Option A: the JR Haruka\nThe last train leaves the airport at 22:16.\n💴 Visitors pay ¥2,700 to Kyoto\nwith the HARUKA One-way Ticket,\nif bought from 1 November 2026.\n\n🚌 Option B: the limousine bus\n💴 ¥2,800, about 85–90 minutes to Kyoto Station.\n🧳 Suitcases go in the hold.\n🌙 The last bus leaves Terminal 1 at 23:20,\nmore than an hour after the last Haruka.\n\n🚃 Option C: ordinary trains via Osaka\nNankai, the subway, then Hankyu to Kawaramachi.\n💴 About ¥1,670, about 1 hour 50 minutes.\n\n💭 Our take\nThe Haruka, for most people.\nLanding late, or a hotel south of Kyoto Station?\nTake the bus.\nTravelling light to Shijo? Take Hankyu.\n\n👉 The free Kyoto Tower view from inside the station:\nhttps://japanbystation.com/kansai-airport-to-kyoto?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich would you pick after a long flight:\ntrain, bus or the cheap way?\n\n#Kyoto #KansaiAirport #Haruka",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/32108257/pexels-photo-32108257.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The JR and Nankai platforms are right outside arrivals at Kansai Airport."
+    },
+    {
+     "url": "https://images.pexels.com/photos/30215354/pexels-photo-30215354.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Kyoto Station: the Haruka arrives inside, the bus stops on the south side."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36968015/pexels-photo-36968015.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "A first bowl of ramen without leaving the station building."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-haruka-1.jpg"
+  },
+  {
+   "id": "fb-kintetsu-1",
+   "order": 0.33,
+   "guide": "nara-station-jr-or-kintetsu",
+   "text": "Nara has two stations.\nOnly one drops you at the deer. 🦌\n\nKintetsu-Nara sits at the edge of Nara Park.\nJR Nara is a 15–20 minute walk further west.\nTodaiji's Great Buddha? About 20 minutes on foot\nfrom the Kintetsu side.\n\nKintetsu or JR: which one did you take? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Nara #NaraPark #NaraDeer\n\n📷 More photos: Degueulasse (CC BY 3.0), marufish (CC BY-SA 2.0), Degueulasse (CC BY 3.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Kintetsu_Nara_station_20140902.jpg/1280px-Kintetsu_Nara_station_20140902.jpg",
+     "caption": "Kintetsu-Nara: the trains run underground; the park is a few minutes east."
+    },
+    {
+     "url": "https://images.pexels.com/photos/32660564/pexels-photo-32660564.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "About 20 minutes from the East Gates: Todaiji's great south gate and its regulars."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sanjodori_Nakatanido.jpg/1280px-Sanjodori_Nakatanido.jpg",
+     "caption": "Nakatanidou's fast mochi-pounding on Sanjo-dori."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Gurutto_Bus_of_Nara_Kotsu.jpg/1280px-Gurutto_Bus_of_Nara_Kotsu.jpg",
+     "caption": "The Gurutto Bus loop, here at the Nara Prefectural Office stop (2014 photo)."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-miyajima-1",
+   "order": 0.34,
+   "guide": "hiroshima-miyajima-one-day",
+   "text": "The Miyajima torii doesn't always float.\nBelow about 100 cm of tide, you can walk up to it.\nAbove about 250 cm, it seems to rise out of the sea.\nSome days you get both 👇\n\n👉 How to get the day you want:\nhttps://japanbystation.com/hiroshima-miyajima-one-day?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🌅 Start at 7:30 in Hiroshima\nThe Peace Memorial Museum opens at 7:30\nif you book the early slot online.\nSee the Peace Park and A-Bomb Dome\nbefore the tour groups.\n\n🚆 Then the fast way to the island\nJR to Miyajimaguchi in about 25–30 minutes.\nThen a 10-minute ferry for ¥200.\nThe JR Pass covers it all.\nThe tram is ¥240, but takes about 70–75 minutes.\n\n🌊 Let the tide plan your afternoon\nThe Tourist Association's tide table shows\nwhen it's below 100 cm or above 250 cm.\nPick a day with both in daylight.\n\n👉 The ferries that pass right by the torii:\nhttps://japanbystation.com/hiroshima-miyajima-one-day?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nFloating or walkable: which torii would you choose?\n\n#Miyajima #Itsukushima #ItsukushimaShrine",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/38462469/pexels-photo-38462469.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Ten minutes on the JR ferry, and the island fills the windows."
+    },
+    {
+     "url": "https://images.pexels.com/photos/29241426/pexels-photo-29241426.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Above about 250 cm, this is the view. Below 100 cm, you can walk to its feet."
+    },
+    {
+     "url": "https://images.pexels.com/photos/38034362/pexels-photo-38034362.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "On Omotesando the deer shop too. Eat your snacks inside, not on the street."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-miyajima-1.jpg"
+  },
+  {
+   "id": "fb-miyajima-2",
+   "order": 0.35,
+   "guide": "hiroshima-miyajima-one-day",
+   "text": "Hiroshima and Miyajima really do fit in one day.\nStart at 7:30, and check one table before you book 👇\n\n1️⃣ Open the tide table first\nBelow 100 cm you can walk to the torii.\nAbove 250 cm it floats.\nChoose the date, then the hotel.\n\n2️⃣ Book the early museum slot\nThe Peace Memorial Museum opens at 7:30.\nThe first hour needs an online reservation.\n\n3️⃣ Take JR, not the tram\nAbout 25–30 minutes to Miyajimaguchi by JR,\nagainst about 70–75 by tram.\nThat's an extra hour on the island.\n\n4️⃣ Catch a JR ferry between 9:10 and 16:10\nThose sailings pass close to the Great Torii.\nStand on the right-hand side, facing forward.\n\n5️⃣ Keep ¥100 for the island\nThe visitor tax is in normal tickets and IC taps.\nJR Pass holders buy it at the terminal.\n\nWhich step would you have skipped without knowing? 😄\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Miyajima #Itsukushima #ItsukushimaShrine",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/38462469/pexels-photo-38462469.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Ten minutes on the JR ferry, and the island fills the windows."
+    },
+    {
+     "url": "https://images.pexels.com/photos/29241426/pexels-photo-29241426.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Above about 250 cm, this is the view. Below 100 cm, you can walk to its feet."
+    },
+    {
+     "url": "https://images.pexels.com/photos/38034362/pexels-photo-38034362.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "On Omotesando the deer shop too. Eat your snacks inside, not on the street."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-miyajima-2.jpg"
+  },
+  {
+   "id": "fb-enoshima-1",
+   "order": 0.36,
+   "guide": "enoshima-without-the-stairs",
+   "text": "Enoshima has a paid escalator to the top of the island: ¥500 for three sections that replace about 20 minutes of stone steps. What nobody tells you is that it only goes up 👇\n\nWe put this together for anyone travelling with a parent or partner who walks happily on the flat but tires on long stairways. We checked every price and time against the operators' own pages before writing a word.\n\n🏝️ THREE WAYS TO DO IT\n\n1️⃣ Lower island only. Walk the flat 389 m Benten Bridge, stroll the shop street, and make a long shirasu lunch the goal. No climbing at all, and Fuji can show up over the water from the bridge on clear days.\n\n2️⃣ Escalator up, boat back. Ride the Escar to the Samuel Cocking Garden and the Sea Candle, walk on to the rocks at Chigogafuchi, then take the little Benten-maru boat back to the bridge in about 10 minutes. Kanagawa's own tourism page suggests the boat for the way back to save energy.\n\n3️⃣ Stay on the shore. The walk from Katase-Enoshima Station to the aquarium was checked by Kanagawa's tourism board and is usable even by powered wheelchair. Add Katase West Beach, one of the official Fuji viewpoints.\n\n🌊 OUR TAKE\n\nPlan 2 on a calm day. The boat has no timetable and stops in rough seas, so phone before 10:00 on the morning you go. If it's not running, plan 1 or 3 still makes a lovely half day from Tokyo.\n\nWhich would your travel partner choose: escalator and boat, or a long lunch by the bridge? 🍚\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Enoshima #Fujisawa #Shonan",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37735401/pexels-photo-37735401.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Enoden is covered by the Freepass, so you can head on to Kamakura afterwards."
+    },
+    {
+     "url": "https://images.pexels.com/photos/7340359/pexels-photo-7340359.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The shrine gate where the steps begin."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37585678/pexels-photo-37585678.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Sea Candle: the Escar's last section drops you at its garden."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-enoshima-1.jpg"
+  },
+  {
+   "id": "fb-kamakura-2",
+   "order": 0.37,
+   "guide": "kamakura-from-noon-temples-or-sunset",
+   "text": "The mistake almost every Kamakura day-tripper makes?\nBig shrine first, then a race to the Great Buddha.\nFlip it, and you get both without the rush 👇\n\n👉 One opening time here surprised even us:\nhttps://japanbystation.com/kamakura-from-noon-temples-or-sunset?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n❌ The usual order\nTsurugaoka Hachimangu first,\nbecause it's 10 minutes from the station.\nThen lunch and the shopping street.\nSuddenly it's 16:00, and Hase's temples\nare about to stop letting people in.\n\n✅ The better order\nGo straight to Hase on the Enoden.\nFrom October to March, the Great Buddha's\nlast entry is 16:45. Hasedera's is 16:30.\n\n🌅 The payoff\nHachimangu is open 6:00 to 20:00, every day, free.\nClimb its main steps after sunset,\nwhen most of the crowd is on the train home.\n\n📌 Save this order\nHase temples, then sunset at Inamuragasaki,\nthen Hachimangu and dinner near the station.\nThree short Enoden rides: ¥200, ¥200 and ¥220.\n\n👉 The cape where Fuji shows up on windy winter days:\nhttps://japanbystation.com/kamakura-from-noon-temples-or-sunset?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nOn day trips, are you an early starter\nor a noon starter?\n\n#Kamakura #TsurugaokaHachimangu #KamakuraDaibutsu",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37679917/pexels-photo-37679917.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Enoden: three short rides cover the whole afternoon."
+    },
+    {
+     "url": "https://images.pexels.com/photos/9901226/pexels-photo-9901226.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Great Buddha at Kotoku-in: last entry 16:45 in winter."
+    },
+    {
+     "url": "https://images.pexels.com/photos/35008795/pexels-photo-35008795.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Winter sunsets come around 16:30, right after the temples close."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-kamakura-2.jpg"
+  },
+  {
+   "id": "fb-enoshima-2",
+   "order": 0.38,
+   "guide": "enoshima-without-the-stairs",
+   "text": "The mistake we'd warn every Enoshima first-timer about: you ride the ¥500 Escar to the top, love the view, and only then find out the escalator runs one way. The way down is stairs 👇\n\n📌 SAVE THIS CHECKLIST FOR A STAIR-LIGHT ENOSHIMA DAY\n\n1️⃣ Before 10:00, phone the Benten-maru boat (0466-22-4141). It runs between Chigogafuchi and the foot of Benten Bridge, takes about 10 minutes and costs about ¥400, but it stops when the sea is rough.\n\n2️⃣ If it's running: Escar up (¥500, 8:50 to 19:05), then on foot across the top to Chigogafuchi, and the boat back. You never climb back over the island.\n\n3️⃣ If it's not: ride up, enjoy the Samuel Cocking Garden (free until 17:00) and the Sea Candle (¥800), then come back the way you came, slowly.\n\n4️⃣ Lunch on the lower island. Tobicchi Honten, right after the bridge, is the shirasu-don place, and it hands out numbered tickets before opening at weekends. No credit cards.\n\n5️⃣ Strollers have to be folded on the Escar, so a shore day on the mainland is the easier choice with a baby.\n\nIt feels like such a small detail, but it's the difference between a happy day out and a sore pair of knees on the train home.\n\nHave you been to Enoshima? Did you take the escalator or the stairs? 🚶\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Enoshima #EnoshimaSeaCandle #Shonan",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37735401/pexels-photo-37735401.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Enoden is covered by the Freepass, so you can head on to Kamakura afterwards."
+    },
+    {
+     "url": "https://images.pexels.com/photos/7340359/pexels-photo-7340359.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The shrine gate where the steps begin."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37585678/pexels-photo-37585678.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Sea Candle: the Escar's last section drops you at its garden."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-enoshima-2.jpg"
+  },
+  {
+   "id": "fb-deer-2",
+   "order": 0.39,
+   "guide": "nara-day-trip-or-one-night",
+   "text": "Nara Park counted about 1,465 deer in July 2025, the most since 1953. They're wild, they're quick, and a few first-timers learn the rules the hard way 👇\n\n🦌 4 DEER RULES FROM NARA'S VISITOR BUREAU\n\n1️⃣ Crackers only. Feed the deer the deer crackers sold in the park (¥200 a pack), never your own snacks.\n\n2️⃣ One at a time. Hand them over one by one, not the whole stack at once.\n\n3️⃣ Show empty hands. When you're out, open your arms and hands so they can see there's nothing left.\n\n4️⃣ Bags and maps away. The bureau asks you to keep bags and maps out of reach of curious noses.\n\n⚠️ AND TWO TIMES TO BE EXTRA CAREFUL\n\n🍂 Autumn: the bureau warns that stags can turn aggressive, especially in this season.\n\n🌱 Early summer: about 200 fawns are born each year at the Rokuen enclosure, and mothers are protective. Give them space.\n\nThey're wild animals that happen to be very used to people, and that's what makes walking among them so special. A little respect goes a long way.\n\nTell us: would you be brave enough to hold out the cracker? 😄\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Nara #NaraPark #NaraDeer",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/38309270/pexels-photo-38309270.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Todaiji's Great Buddha Hall: 8:00 to 17:00 from November to March."
+    },
+    {
+     "url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Kasuga Taisha's stone lanterns. Its grounds open at 7:00 in winter."
+    },
+    {
+     "url": "https://images.pexels.com/photos/40041375/pexels-photo-40041375.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "In Nara the deer wander well beyond the park."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-deer-2.jpg"
+  },
+  {
+   "id": "fb-sumiyoshi-1",
+   "order": 0.4,
+   "guide": "new-year-in-osaka-2026-2027",
+   "text": "New Year's Eve in Osaka?\nCheck your train home first. 🚃\n\n🚇 The Osaka Metro does not run all night\non 31 December 2026.\nThe Midosuji Line stops at its normal last train.\n\n🔄 The JR Loop Line keeps going\nuntil about 3:00, every 10 minutes or so.\nKeihan runs all night to Kyoto.\n\n⛩️ Sumiyoshi Taisha, Osaka's big New Year shrine,\nopens at 22:00 on the 31st.\nNankai has no late trains there,\nso the morning of 2 or 3 January is easier.\n\n🌅 The first sunrise of 2027\nis at 7:05 in Osaka.\n\nMidnight at the shrine, or a calm morning visit? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Osaka #NewYearJapan #JapanTravel\n\n📷 Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0\n\n📷 More photos: Saigen Jiro (CC0), Ogiyoshisan (CC BY 4.0), Mixtribe Photo (CC BY 2.0), Saigen Jiro (CC0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Sumiyoshi-taisha%2C_Sorihashi-2.jpg/1280px-Sumiyoshi-taisha%2C_Sorihashi-2.jpg",
+     "caption": "The Sorihashi bridge, the steep arch most visitors cross on the way in."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Japanese_New_Year_of_Sumiyoshi_Station_Osaka_%2801%29_IMG_8733_R_20150103.JPG/1280px-Japanese_New_Year_of_Sumiyoshi_Station_Osaka_%2801%29_IMG_8733_R_20150103.JPG",
+     "caption": "The Hankai tram near Sumiyoshi Taisha on 3 January 2015."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Imamiya_Ebisu_Festival%2C_Osaka_Prefecture%3B_January_2013_%2801%29.jpg/1280px-Imamiya_Ebisu_Festival%2C_Osaka_Prefecture%3B_January_2013_%2801%29.jpg",
+     "caption": "Toka Ebisu at Imamiya Ebisu, January 2013."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sumiyoshi-taisha%2C_keidai.jpg/1280px-Sumiyoshi-taisha%2C_keidai.jpg",
+     "caption": "Sumiyoshi Taisha's main halls on a quiet day; at New Year the courtyard fills from gate to gate."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-sumiyoshi-1.jpg"
+  },
+  {
+   "id": "fb-depachika-2",
+   "order": 0.41,
+   "guide": "depachika-japan-food-halls-how-they-work",
+   "text": "Buying gift boxes in Japan to take home? Since 1 November 2026, tax-free shopping works differently: you pay the tax at the till and get it back at the airport, and eating one sweet can cost you the whole refund 👇\n\n✅ THE NEW TAX-FREE CHECKLIST\n\n1️⃣ Spend at least ¥5,000 before tax in the same store on the same day. Food and other items now count together.\n\n2️⃣ Register the purchase at the store's tax-free counter. Some stores take a cut: Takashimaya deducts 23% of the tax amount as a fee.\n\n3️⃣ Keep the boxes together and unopened. If anything from that purchase is missing or eaten when customs checks, nothing on it is refunded.\n\n4️⃣ At the airport, scan your passport at customs before you check your bags, within 90 days of buying. Then the refund is paid out.\n\n5️⃣ Eat the rest. Food you finish in Japan never counted anyway, so the taiyaki for the train is just a taiyaki.\n\nThe old sealed plastic bags are gone, which makes the food halls friendlier for gift shopping than before. The catch is simply: don't open the gift box.\n\nDid you know about the change, or is this news to you? 👀\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Depachika #TaxFreeJapan #JapanTaxRefund",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/29518226/pexels-photo-29518226.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Ready-to-eat counters like this are where the evening stickers appear first."
+    },
+    {
+     "url": "https://images.pexels.com/photos/39692081/pexels-photo-39692081.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "One perfect wagashi, the kind of thing you buy by the piece downstairs."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-depachika-2.jpg"
+  },
+  {
+   "id": "fb-deer-1",
+   "order": 0.42,
+   "guide": "nara-day-trip-or-one-night",
+   "text": "In winter, Todaiji's Great Buddha Hall closes at 17:00 and Kasuga Taisha's inner area at 16:00. That's why most people see Nara in a rush and leave, and why one night there changes the whole visit 👇\n\n🤔 Day trip or one night: which would you choose? Here's how we'd decide 👉 https://japanbystation.com/nara-day-trip-or-one-night?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWe checked every train time, fare and closing hour against Nara's visitor bureau, the temples and the railways before writing this.\n\n🚆 THE TRAIN QUESTION\n\nKintetsu wins for most people. Osaka-Namba to Kintetsu-Nara takes about 40 minutes for ¥680, and the station is about 7 minutes' walk from Kofukuji. JR suits Rail Pass holders (the pass doesn't cover Kintetsu), but JR Nara is a longer walk from the park.\n\n🦌 A DAY TRIP GIVES YOU\n\nThe big three on foot: Todaiji (¥800), the deer park and Kasuga Taisha, with kakinoha-zushi, sushi wrapped in persimmon leaves, for lunch near Todaiji. Arrive by 9:00 and it all fits before the gates close.\n\n🌇 ONE NIGHT GIVES YOU\n\nSunset from Nigatsudo on the hill above the Great Buddha. Nara's own evening walking course goes from there down to Sarusawa Pond and ends with a drink at the bar of the Nara Hotel, open since 1909. Then a slow second morning in Isuien Garden and the old Naramachi streets.\n\n💭 OUR TAKE\n\nIf you're moving between Kyoto and Osaka anyway, stay the night. Nara sits right between them on Kintetsu. With one base and only three or four nights, a day trip does the job.\n\n👉 The hillside hall where we'd watch the sunset, plus the full one-night route with times:\nhttps://japanbystation.com/nara-day-trip-or-one-night?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nHave you been to Nara? Day trip or overnight? 🦌\n\n#Nara #NaraPark #Todaiji",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/38309270/pexels-photo-38309270.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Todaiji's Great Buddha Hall: 8:00 to 17:00 from November to March."
+    },
+    {
+     "url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Kasuga Taisha's stone lanterns. Its grounds open at 7:00 in winter."
+    },
+    {
+     "url": "https://images.pexels.com/photos/40041375/pexels-photo-40041375.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "In Nara the deer wander well beyond the park."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-deer-1.jpg"
+  },
+  {
+   "id": "fb-isetan-1",
+   "order": 0.43,
+   "guide": "isetan-shinjuku-food-hall-what-to-buy",
+   "text": "Tokyo's most famous food basement sells prawn heads fried to a crunch, but only in the morning, \"if at all\". Isetan Shinjuku's B1 is full of things that only appear on certain days. Here's what to plan your visit around 👇\n\nWe took our time with this one and checked every price and set day against Isetan's own pages before writing it.\n\n🍤 THE MORNING-ONLY ONE\n\nTokyo Kitcho fries the heads of kuruma prawns until they crack like crisps. Isetan's own list says they're there in the morning, if at all. Opening is 10:00, so that's when we'd go.\n\n🦐 THE TWICE-A-MONTH ONE\n\nKeito Shindo's \"Shurimpo\" shrimp crackers appear on just two days a month. Ask at the counter which days are next. A great gift for someone who doesn't like sweets.\n\n🥞 THE THREE-DAYS-A-MONTH ONE\n\nSasaya Iori, a Kyoto maker founded in 1716, sells its dorayaki as one long roll, only on the 20th, 21st and 22nd. If your Tokyo dates include one of those, put Isetan on that day.\n\n🍮 THE ONLY-HERE ONES\n\nIsetan lists sweets you can't buy anywhere else in 2026: CUSTA custard pudding for ¥432, a Finnish Ekberg cinnamon roll for ¥540, and a lemon cookie box from POMOLOGY for ¥1,944.\n\n🌿 OUR TAKE\n\nArrive at 10:00, buy lunch downstairs, and eat it on the free rooftop garden on the 7th floor (open to 18:00 in winter).\n\nWhich one would you hunt down first: the prawn heads or the long-roll dorayaki? 🤔\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#IsetanShinjuku #Isetan #Shinjuku",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/35470288/pexels-photo-35470288.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Wagashi counters fill one side of B1. Several makers only send certain sweets on set days."
+    },
+    {
+     "url": "https://images.pexels.com/photos/31987438/pexels-photo-31987438.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Dorayaki two ways on B1: with butter at Nakamata, as a long roll at Sasaya Iori."
+    },
+    {
+     "url": "https://images.pexels.com/photos/26870536/pexels-photo-26870536.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Cookie tins are the gift that survives a suitcase. Several on B1 are Isetan-only."
+    },
+    {
+     "url": "https://images.pexels.com/photos/34996889/pexels-photo-34996889.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Fruit in a Japanese food hall is sold like jewellery. Event weeks bring producers from one region."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-isetan-1.jpg"
+  },
+  {
+   "id": "fb-yatai-2",
+   "order": 0.44,
+   "guide": "fukuoka-yatai-how-they-work",
+   "text": "Most first-timers walk up to a Fukuoka yatai with a big group, a card and an empty stomach, and get turned away or stuck. Five small things the city's own guide tells you to do instead 👇\n\n✅ YATAI CHECKLIST\n\n1️⃣ Go in twos or threes. Groups of 2 to 3 are ideal, and solo is fine. With about ten seats, five people rarely fit.\n\n2️⃣ Bring cash. Most stalls are cash only; only about 10% take credit cards.\n\n3️⃣ Leave the suitcase. Stalls are tiny, so drop bags at the hotel or a locker first.\n\n4️⃣ Ask, then order. Say \"two people, OK?\", check the prices, and order at least one drink and one dish each. Pay when you leave.\n\n5️⃣ Check the weather. There are no fixed holidays, and many stalls stay closed in rain or wind.\n\n🍢 What to order: tonkotsu ramen, yakitori and oden are standard everywhere. Yaki-ramen and mentaiko tamagoyaki are the local favourites, and no stall serves raw food.\n\nThe best part isn't on the menu: you sit elbow to elbow with whoever's there, and the cook is part of the conversation.\n\nWhat would you order first: ramen or yakitori? 🍜\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Fukuoka #FukuokaFood #Yatai",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/41157614/pexels-photo-41157614.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Ten seats, one cook and your neighbours' elbows: the whole point of a yatai."
+    },
+    {
+     "url": "https://images.pexels.com/photos/19856561/pexels-photo-19856561.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Tonkotsu ramen: the yatai standard, best as your last stop."
+    },
+    {
+     "url": "https://images.pexels.com/photos/19943229/pexels-photo-19943229.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Oden: point at what looks good in the pot."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-yatai-2.jpg"
+  },
+  {
+   "id": "fb-inari-2",
+   "order": 0.45,
+   "guide": "fushimi-inari-dawn-day-or-after-dark",
+   "text": "Most people at Fushimi Inari walk the first stretch of red gates, take the photo and turn back. The view of Kyoto is about 30 to 45 minutes further up, at a junction called Yotsutsuji 👇\n\n🎯 Can you guess how long the full mountain loop takes? The answer's here 👉 https://japanbystation.com/fushimi-inari-dawn-day-or-after-dark?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n⛰️ HOW FAR UP IS WORTH IT\n\n1️⃣ The bottom: the main gate and the Senbon Torii, the double row of gates built up by donations since the Edo period. Beautiful, and also where everyone is.\n\n2️⃣ Okusha hall: behind it on the right are the omokaru stones. Make a wish and lift one. If it feels lighter than you expected, the shrine says your wish is likely to come true.\n\n3️⃣ Yotsutsuji (about 30 to 45 minutes up): our turning point. The path opens to a view over southern Kyoto, and the teahouse Nishimura-tei serves udon and sweets, last orders around 14:00.\n\n4️⃣ The summit loop: Inariyama is 233 m, and the whole loop over the top takes about 2 to 3 hours. Lovely for keen walkers, and quiet.\n\n💡 OUR TAKE\n\nYotsutsuji gives you most of the magic for half the effort. Go at first light if you can; if not, go mid-afternoon and keep climbing past the crowd at the bottom.\n\n👉 Why you should clap your hands at a pond halfway up (it's an old custom), plus where to stay for a dawn start:\nhttps://japanbystation.com/fushimi-inari-dawn-day-or-after-dark?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWould you stop at the viewpoint or go all the way to the top? ⛰️\n\n#FushimiInari #Inariyama #Yotsutsuji",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/20751494/pexels-photo-20751494.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The main gate, a few steps from JR Inari Station. By mid-morning this square is full."
+    },
+    {
+     "url": "https://images.pexels.com/photos/39483795/pexels-photo-39483795.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "After dark the lower gates glow. The mountain above them doesn't."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37332346/pexels-photo-37332346.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Inari sushi: the snack this shrine gave its name to."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-inari-2.jpg"
+  },
+  {
+   "id": "fb-isetan-2",
+   "order": 0.46,
+   "guide": "isetan-shinjuku-food-hall-what-to-buy",
+   "text": "A dorayaki with butter inside, sold only at Isetan Shinjuku. Would you try it? Tokyo's most famous food basement has a whole row of things like this, and most visitors walk straight past them 👇\n\n🥞 WOULD YOU TRY IT?\n\nNakamata, a dorayaki maker from Maebashi, opened its first permanent Tokyo shop in Isetan's basement in 2022. Its fluffy dorayaki with sweet bean paste AND butter is sold only here. Sweet and salty together, best eaten the same day.\n\n⚠️ THE MISTAKE TO AVOID\n\nExpecting free samples everywhere. At Isetan, free tastings happen at events and fairs, not every day. The regular tasting counters (a weekly drink, a spirits tasting at the wine shop, a charcuterie bar) are paid.\n\n✅ WHAT TO DO INSTEAD\n\n1️⃣ Come at 10:00 for the items that sell out.\n\n2️⃣ Check the date: Sasaya Iori's long-roll dorayaki only appears on the 20th to 22nd of each month.\n\n3️⃣ Look for the Kitchen Stage, where guest chefs change the menu every two to three weeks and hand out the recipe.\n\n4️⃣ Take your bento up to the rooftop garden. It's free, and you're allowed to eat there.\n\nIf it's your first depachika, our Depachika 101 explains how these food halls work, from markdowns to the new tax-free rules.\n\nSweet and salty dorayaki: yes or no? 🧈\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#IsetanShinjuku #Dorayaki #Shinjuku",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/35470288/pexels-photo-35470288.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Wagashi counters fill one side of B1. Several makers only send certain sweets on set days."
+    },
+    {
+     "url": "https://images.pexels.com/photos/26870536/pexels-photo-26870536.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Cookie tins are the gift that survives a suitcase. Several on B1 are Isetan-only."
+    },
+    {
+     "url": "https://images.pexels.com/photos/34996889/pexels-photo-34996889.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Fruit in a Japanese food hall is sold like jewellery. Event weeks bring producers from one region."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-isetan-2.jpg"
+  },
+  {
+   "id": "fb-gomasaba-2",
+   "order": 0.47,
+   "guide": "fukuoka-food-beyond-tonkotsu-ramen",
+   "text": "Fukuoka ramen has seven noodle levels.\nMost first-timers just say \"normal\" 👇\n\n🍜 Hardest to softest\nNama · Harigane · Barikata · Kata\nFutsu · Yawa · Bariyawa\n\nLocals tend to go a little firm.\nThe thin noodles soften fast.\n\n🔁 The refill\nKeep the soup, order kaedama:\na second serving of noodles.\n\n💡 The tip\nOrder the refill one step softer.\nThe soup has cooled by then.\n\n🌅 Ganso Nagahamaya opens at 6:00.\n\nBarikata or futsu: what's your order?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Fukuoka #Hakata #HakataRamen",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37678377/pexels-photo-37678377.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Fukuoka's everyday food lives behind curtains like these, not on tourist menus."
+    },
+    {
+     "url": "https://images.pexels.com/photos/20121102/pexels-photo-20121102.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Mackerel has to be this fresh to be eaten raw. That's why goma saba is a Fukuoka thing."
+    },
+    {
+     "url": "https://images.pexels.com/photos/39396659/pexels-photo-39396659.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Hakata Bay and the Genkai Sea are why Fukuoka's fish can be eaten raw."
+    },
+    {
+     "url": "https://images.pexels.com/photos/29398691/pexels-photo-29398691.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Central Fukuoka from the river. Ramen here is ordered by firmness, so decide before you sit down."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-gomasaba-2.jpg"
+  },
+  {
+   "id": "fb-omiyage-1",
+   "order": 0.48,
+   "guide": "kyoto-station-depachika-gifts",
+   "text": "Most visitors leave Kyoto with a box of yatsuhashi. The food hall inside Kyoto Station keeps something else for Saturday mornings: ohagi from a Kyoto sweet shop that arrive once a week, three for ¥721 👇\n\n🎯 Classic or local? Bet you can't guess all five pairs 👉 https://japanbystation.com/kyoto-station-depachika-gifts?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWe went through the three department-store food halls (JR Kyoto Isetan, Daimaru and Takashimaya) and checked every price and arrival day against the stores' own lists.\n\n🍡 THREE PAIRS FROM THE GUIDE\n\n1️⃣ Yatsuhashi vs Saturday ohagi. All three big yatsuhashi makers have counters in JR Kyoto Isetan's B1, inside the station. On Saturdays from 11:00, the same floor gets Imanishiken's ohagi.\n\n2️⃣ Matcha everything vs a Kyoto-only yokan. Tsuruya Yoshinobu's Kyoto-limited yokan (3 bars ¥1,274) is sold only in Kyoto and keeps for about a year. A gift that survives a long flight.\n\n3️⃣ Station bento vs a Kyoto restaurant's box. Isetan's B2 carries bento from about 27 long-established restaurants, and Izuu's mackerel sushi is there too.\n\n🚄 OUT OF TIME?\n\nASTY Square sits right in front of the Shinkansen central gate, with 551 Horai and Kyoto dango.\n\nOur take: go down to Isetan B1 before your train, on a Saturday if you can, and buy one box to travel and one to eat today.\n\n👉 The weekly mochi calendar Kyoto keeps for itself, plus the other two pairs:\nhttps://japanbystation.com/kyoto-station-depachika-gifts?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nTeam yatsuhashi or team ohagi? 😄\n\n#Kyoto #KyotoStation #KyotoFood",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/34610317/pexels-photo-34610317.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Fresh mochi sweets keep for a day or two. The baked boxes are the ones that fly home."
+    },
+    {
+     "url": "https://images.pexels.com/photos/31416136/pexels-photo-31416136.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Matcha is the classic. The Kyoto-only boxes are what make the gift."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37937042/pexels-photo-37937042.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Many of these makers still have their old shops across town. The station counters save you the trip."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-omiyage-1.jpg"
+  },
+  {
+   "id": "fb-daruma-2",
+   "order": 0.49,
+   "guide": "minoh-falls-to-katsuoji-walk-or-bus",
+   "text": "Minoh Falls and Katsuo-ji: no bus links them\nsince March 2025.\nThe fix: do the day backwards 👇\n\n🚌 Up by bus\nMidosuji Line to Minoh-Kayano,\nthen Hankyu Bus 30 to Katsuo-ji.\nAbout 20 minutes, ¥800.\nNo cash on that bus: tap an IC card.\n\n🔴 The daruma temple\nKatsuo-ji opens at 8:00. ¥500.\nDaruma on walls, rocks and roofs.\n\n🌲 Down on foot\nAbout 80 minutes to the 33 m falls.\nThen about 40 along the river to Minoh Station.\n\n⏰ Last bus down from Katsuo-ji: 17:05.\n\nHike down, or bus both ways? 🥾\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Minoh #MinohFalls #KatsuoJi\n\n📷 More photos: Suikotei (CC BY 4.0), Fred Cherrygarden (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Minoh-Kayano_Station_20240502_02.jpg/1280px-Minoh-Kayano_Station_20240502_02.jpg",
+     "caption": "Minoh-Kayano, the end of the Midosuji Line since March 2024, where bus 30 starts."
+    },
+    {
+     "url": "https://images.pexels.com/photos/16774031/pexels-photo-16774031.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Shelves of daruma left by visitors who came back after their wish worked."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Momiji_no_Tempura.jpg/1280px-Momiji_no_Tempura.jpg",
+     "caption": "Momiji tempura: a whole maple leaf fried in sweet batter."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-daruma-2.jpg"
   },
   {
    "id": "fb-market-1",
@@ -1262,756 +2012,6 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-hakata-2.jpg"
-  },
-  {
-   "id": "fb-clouds-1",
-   "order": 123,
-   "guide": "kawaguchiko-cloudy-fuji-forecast",
-   "text": "Kawaguchiko day booked, but the forecast says cloud?\nDon't cancel yet.\nHere's how we'd decide 👇\n\n🔎 The evening before\nCheck the forecast first.\nThen check the live Fuji cameras:\nsearch \"Fujisan Watcher\" by Yamanashi Tourism.\nThey show the real cloud over Fuji, right now.\n\n🅰️ Move the date (if you can)\n🎫 JR East lets you change an unused ticket\nonce, for free. A reserved seat must be\nchanged before the train leaves.\n🚌 Highway buses are stricter.\nYou cancel and rebook, and fees vary.\nDay buses: cancel by 17:00 the day before.\n🏨 The lakeside hotel we checked\ncancels free until the day before.\n\n🅱️ Go anyway\n🎨 Visit the Itchiku Kubota Art Museum:\ndyed kimono landscapes in a lava-stone garden.\n¥1,500, open 10:00 to 16:30 in winter.\nAbout 20 minutes by Red Line bus.\n🍲 Then warm up with hoto noodles at Hoto Fudo.\nOpen 11:00 to 19:00 daily, ¥1,210 a bowl.\n\n🅲 Stay the night\n🌅 An overnight gives you two chances to see Fuji.\nThe 2-day bus pass is ¥2,000,\nonly ¥500 more than one day.\n\n✅ Our take\nSpare day and refundable bookings? Move it.\nNo spare day? Go, with the museum and hoto.\nNight already booked? Keep it,\nand check the cameras when you wake up.\n\nWould you move the trip, or go anyway? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Kawaguchiko #Mountfuji #Fujifivelakes",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/40294735/pexels-photo-40294735.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Kawaguchiko Station: moving the day only works if your tickets allow it."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36182017/pexels-photo-36182017.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The lakeside path: worth walking even when Fuji stays behind the clouds."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37307625/pexels-photo-37307625.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Stay the night and you get a second morning to see this."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-clouds-1.jpg"
-  },
-  {
-   "id": "fb-slurp-1",
-   "order": 124,
-   "guide": "food-near-shinjuku-station",
-   "text": "Two minutes from Shinjuku's West Exit,\nan eight-seat soba counter\nstarts serving at 6:20 a.m. 🍜\n\nCommuters stand shoulder to shoulder.\nHot soba, tempura, a raw egg.\nFive minutes, and they're gone.\n\nBreakfast here, or a late drink?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Shinjuku #OmoideYokocho #Tokyo\n\n📷 More photos: MaedaAkihiko (CC BY-SA 4.0), Guilhem Vellut (CC BY 2.0), Guilhem Vellut (CC BY 2.0), Guilhem Vellut (CC BY 2.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku-West_Omoide-Yokocho.jpg/1280px-Shinjuku-West_Omoide-Yokocho.jpg",
-     "caption": "Omoide Yokocho by the West Exit: Kameya's soba counter and Sasamoto's skewers are both in these lanes."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chicken_Gyokai_Tsukemen_%40_Fuunji_%40_Shinjuku_%2811324203954%29.jpg/1280px-Chicken_Gyokai_Tsukemen_%40_Fuunji_%40_Shinjuku_%2811324203954%29.jpg",
-     "caption": "The real thing: Fuunji's chicken-and-fish tsukemen."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Unaju_%28Grilled_eel_on_rice_in_box%29_%40_Unatetsu_%40_Kabukicho_%2813893953154%29.jpg/1280px-Unaju_%28Grilled_eel_on_rice_in_box%29_%40_Unatetsu_%40_Kabukicho_%2813893953154%29.jpg",
-     "caption": "Unaju at Unatetsu in Kabukicho, four minutes from the East Exit."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Niboshi_Shoyu_Ramen_%40_Ramen_Nagi_Golden_Gai_%289876876073%29.jpg/1280px-Niboshi_Shoyu_Ramen_%40_Ramen_Nagi_Golden_Gai_%289876876073%29.jpg",
-     "caption": "Nagi's dried-sardine ramen in Golden Gai, served 24 hours."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/16781771/pexels-photo-16781771.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-depachika-1",
-   "order": 125,
-   "guide": "depachika-japan-food-halls-how-they-work",
-   "text": "Under almost every big department store in Japan there's a basement with dozens of food counters, free tastings and price stickers that come out in the last hour. Here's how to walk one like a regular 👇\n\n🤔 Guess first: which counters get the discount stickers first? The answer is here 👉 https://japanbystation.com/depachika-japan-food-halls-how-they-work?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWe took our time with this one and checked the hours, prices and the new tax rules against the stores' own pages and Japan's tourism agency.\n\n🍡 WHAT'S DOWN THERE\n\n1️⃣ Sweets first. Pâtisseries on one side, wagashi and tea on the other. At Nihonbashi Mitsukoshi, Toraya's bamboo-wrapped yokan is ¥3,024, the kind of box people carry home with both hands.\n\n2️⃣ Bento and deli. Isetan Shinjuku has about 50 deli and bento shops. Daimaru Tokyo, right on top of Tokyo Station, says it brings in about 1,000 new bento a year. That's your Shinkansen lunch sorted.\n\n3️⃣ The fresh market. Fruit, fish and wagyu sold like jewellery. Free samples pop up here, from ham to oden.\n\n⏰ THE LAST HOUR\n\nNo store publishes a time, but Time Out Tokyo suggests going 30 to 60 minutes before closing, when most ready-to-eat food is marked down. Sweets keep longer, so they rarely drop.\n\n🍽️ AND UPSTAIRS\n\nTake the lift to the top: Isetan's Eat Paradise on 7F runs to 22:00, and Daimaru Tokyo's 13F to 23:00.\n\nOur take: sweets and gifts in the morning when the shelves are full, dinner in the last hour.\n\n👉 The cult sweets that only arrive on certain days, plus where you can actually sit down and eat:\nhttps://japanbystation.com/depachika-japan-food-halls-how-they-work?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich would you head for first: the sweets or the bento? 🍱\n\n#Depachika #IsetanShinjuku #Mitsukoshi",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37800467/pexels-photo-37800467.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Sweets keep longer, so their prices rarely drop at closing time."
-    },
-    {
-     "url": "https://images.pexels.com/photos/39692081/pexels-photo-39692081.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "One perfect wagashi, the kind of thing you buy by the piece downstairs."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-depachika-1.jpg"
-  },
-  {
-   "id": "fb-ekimae-1",
-   "order": 126,
-   "guide": "food-near-osaka-umeda-station",
-   "text": "A food alley under Osaka's railway tracks. 🏮\n\nIt opened in 1950,\nso former railway workers could earn a living.\n\nToday about 200 tiny shops fill two floors.\nOne coffee shop has poured since 1968.\nMost people walk straight past it.\n\nFollow Japan by Station\nfor one Japan place a day.\n\n#Osaka #Umeda #OsakaFood\n\n📷 More photos: Mr.ちゅらさん (CC BY-SA 3.0), 経済特区 (CC BY-SA 4.0), KishujiRapid (CC BY-SA 4.0), Ajay Suresh (CC BY 2.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Shin-Umeda_Food_Court_Street_2026-07.jpg/1280px-Shin-Umeda_Food_Court_Street_2026-07.jpg",
-     "caption": "Shin-Umeda Shokudogai under the tracks: YC, Okonomiyaki Sakura and Kamatake Udon are all in here."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg/1280px-%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg",
-     "caption": "The real thing: Hanshin's ikayaki, under ¥200 for a plain one."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Osaka_Ekimae_Building_No.3_20191023.jpg/1280px-Osaka_Ekimae_Building_No.3_20191023.jpg",
-     "caption": "The Ekimae Dai-3 Building: its two basements hold Sunshine, Espanola, Odoru Udon and Kinga."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Kushikatsu_-_Shinsekai_%2828289215848%29.jpg/1280px-Kushikatsu_-_Shinsekai_%2828289215848%29.jpg",
-     "caption": "Kushikatsu in Shinsekai; Ittoku brings the same style to Hankyu Sanbangai (not this shop)."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/20020111/pexels-photo-20020111.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-tofu-1",
-   "order": 127,
-   "guide": "food-near-kyoto-station",
-   "text": "Same street, two ramen legends. 🍜\n\nOne opened as a street stall in 1938.\nThe other in 1947.\nThey sit side by side,\nfive minutes from Kyoto Station.\n\nDaiichi Asahi opens at 6:00.\nIt serves until 1:00 at night.\n\nHave you queued for either of them?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Kyoto #KyotoStation #KyotoRamen\n\n📷 More photos: Kykk wiki (CC0), Kansai explorer (CC BY-SA 3.0), Fotointheworld (CC BY 4.0), Franklin Heijnen (CC BY-SA 2.0), Schellack (CC BY 3.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Carnet_Sizuya.jpg/500px-Carnet_Sizuya.jpg",
-     "caption": "Sizuya's Carnet, ¥300 at the Hachijo-side shop."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Kyoto-Daiichiasahi.JPG/960px-Kyoto-Daiichiasahi.JPG",
-     "caption": "Tokusei ramen at Honke Daiichi Asahi (2006)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG/960px-JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG",
-     "caption": "Kyoto Ramen Koji, 10F (2025)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg/960px-%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg",
-     "caption": "Obanzai, Kyoto's small home-style dishes (not a photo of a pick)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg/960px-Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg",
-     "caption": "Tsukune and negi skewers (not a photo of a pick)."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/30389539/pexels-photo-30389539.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-takoyaki-1",
-   "order": 129,
-   "guide": "food-near-namba-station",
-   "text": "Namba has breakfast after all.\nTwo cafés by the station open at 7:00.\n\n🐙 Then it eats until very late.\nNikusui and mixed curry for lunch.\nRamen on Dotonbori until 2:30.\n\nEarly coffee or late ramen: which are you? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Namba #Osaka #Takoyaki\n\n📷 More photos: くろふね (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), Choi2451 (CC BY-SA 3.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/34008392/pexels-photo-34008392.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Namba by day: most of the breakfast cafés sit on the quieter streets west of the station."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/%E5%90%8D%E7%89%A9%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E8%87%AA%E7%94%B1%E8%BB%92%EF%BC%89.jpg/1280px-%E5%90%8D%E7%89%A9%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E8%87%AA%E7%94%B1%E8%BB%92%EF%BC%89.jpg",
-     "caption": "Jiyuken's mixed curry, a raw egg on top."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Okonomiyaki_CHIBO._%286363555075%29.jpg/1280px-Okonomiyaki_CHIBO._%286363555075%29.jpg",
-     "caption": "Okonomiyaki at Chibo."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Hozenji_Yokocho_at_night.jpg/1280px-Hozenji_Yokocho_at_night.jpg",
-     "caption": "Hozenji Yokocho after dark."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/38004081/pexels-photo-38004081.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-hachijo-1",
-   "order": 130,
-   "guide": "kyoto-station-coin-lockers",
-   "text": "Most people hunt for a locker\nby Kyoto Station's main Karasuma exit. 🧳\n\nBut the biggest cluster of suitcase lockers\nis on the other side.\nThe Hachijo side, where the Shinkansen stops.\n\nWould you hunt for a locker,\nor send the case to your hotel? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#KyotoStation #Kyoto #JapanTravelTips",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/17950276/pexels-photo-17950276.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The main concourse: the lockers you see first here aren't always where the big ones are."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36063417/pexels-photo-36063417.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Coming back for a train? Lockers inside the gates save a second trip through the crowds."
-    },
-    {
-     "url": "https://images.pexels.com/photos/39709091/pexels-photo-39709091.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Your case is at the hotel by evening; you're still out under Kyoto Tower."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/30215354/pexels-photo-30215354.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-ropeway-1",
-   "order": 131,
-   "guide": "gora-to-lake-ashi-bus-or-ropeway",
-   "text": "Everyone rides the ropeway to Lake Ashi in Hakone.\nFrom Gora, a ¥910 bus gets you there too 👇\n\n🤔 Which is quicker from Gora to Togendai?\n\n🚡 Option A: the ropeway loop\nCable car to Sounzan, then the gondola.\nAbout 30 minutes over Owakudani's steam vents.\n💴 ¥2,000 one way, included in the Freepass.\n\n🚌 Option B: the bus\nThe \"S\" bus to Kowakien, then the H line.\nTwo short rides, 20 to 30 minutes.\n💴 ¥910 to Moto-Hakone, on the Freepass too.\nYou get off a short walk from Hakone Shrine's torii.\n\n🔁 Option C: mix them\nRopeway and boat out in the morning.\nThen the bus home from Moto-Hakone.\n\n💭 Our take\nFirst visit with a Freepass? Do C.\nWindy or misty, or done the ropeway before?\nBus both ways, and spend the saved hour in an onsen.\n\nWhich would you pick: the views or the shortcut?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Hakone #LakeAshi #HakoneRopeway",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/33326934/pexels-photo-33326934.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Tozan buses: the quiet shortcut between Gora and the lake."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37194569/pexels-photo-37194569.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Moto-Hakone and the shrine torii: 20 to 30 minutes from Gora by bus."
-    },
-    {
-     "url": "https://images.pexels.com/photos/35969051/pexels-photo-35969051.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Two stops below Gora: the stained-glass tower at the Open-Air Museum, open every day."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-ropeway-1.jpg"
-  },
-  {
-   "id": "fb-tofu-2",
-   "order": 132,
-   "guide": "food-near-kyoto-station",
-   "text": "A whole day of eating at Kyoto Station.\nBreakfast inside the gates, dinner on 11F 👇\n\n🌅 6:00\nHonke Daiichi Asahi opens. Ramen since 1947.\n9:00 to 10:00 is calmer. Closed Thursdays.\n\n🚆 6:30\nShiokoji Cafe, inside the JR Central gate.\nA Japanese breakfast set under ¥1,000.\n\n🍜 9:00\nShinpuku Saikan, next door, since 1938.\nChuka soba ¥950. Cash only.\n\n🍵 Evening\nIsetan 11F: dashi chazuke at Kyoto Obuya.\nOr tofu and yuba from Fujino.\n\n⚠️ From 14 Dec 2026, three other\nIsetan 11F restaurants close for works.\n\n👉 Every pick, hour by hour:\nhttps://japanbystation.com/food-near-kyoto-station?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich meal would you plan your day around?\n\n#KyotoStation #Kyoto #KyotoFood\n\n📷 More photos: Kykk wiki (CC0), Kansai explorer (CC BY-SA 3.0), Fotointheworld (CC BY 4.0), Franklin Heijnen (CC BY-SA 2.0), Schellack (CC BY 3.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Carnet_Sizuya.jpg/500px-Carnet_Sizuya.jpg",
-     "caption": "Sizuya's Carnet, ¥300 at the Hachijo-side shop."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Kyoto-Daiichiasahi.JPG/960px-Kyoto-Daiichiasahi.JPG",
-     "caption": "Tokusei ramen at Honke Daiichi Asahi (2006)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG/960px-JR_Kyoto_Isetan_Level_10_Kyoto_Ramen_Koji_2025.JPG",
-     "caption": "Kyoto Ramen Koji, 10F (2025)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg/960px-%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84_%2818583680633%29.jpg",
-     "caption": "Obanzai, Kyoto's small home-style dishes (not a photo of a pick)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg/960px-Kushiyaki-_tsukune%2C_scallion_and_pork_belly.jpg",
-     "caption": "Tsukune and negi skewers (not a photo of a pick)."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-tofu-2.jpg"
-  },
-  {
-   "id": "fb-ekiben-1",
-   "order": 133,
-   "guide": "food-near-tokyo-station",
-   "text": "Tokyo Station's first meal is at 5:30.\nThat's before the first bullet train leaves. 🍱\n\nOne shop inside the gates\nsells more than 150 kinds of ekiben,\nthe boxed meals made for train rides.\n\nOn a Shinkansen: bento or a snack? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#TokyoStation #Ekiben #Tokyo\n\n📷 More photos: 電車(新幹線)でゴー！ (CC0), 電車(新幹線)でゴー！ (CC BY-SA 4.0), 電車(新幹線)でゴー！ (CC BY-SA 4.0), RuinDig/Yuki Uchida (CC0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%E9%A7%85%E5%BC%81%E5%B1%8B_%E7%A5%AD.jpg/1280px-%E9%A7%85%E5%BC%81%E5%B1%8B_%E7%A5%AD.jpg",
-     "caption": "Ekibenya Matsuri, inside the gates: 150+ ekiben from 5:30."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tokyo_Ramen_Street_in_First_Avenue_Tokyo_Station_01.jpg/1280px-Tokyo_Ramen_Street_in_First_Avenue_Tokyo_Station_01.jpg",
-     "caption": "Tokyo Ramen Street, just outside the Yaesu gates: Rokurinsha is here."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/GRANSTA_YAEKITA_04.jpg/1280px-GRANSTA_YAEKITA_04.jpg",
-     "caption": "Kurobei Yokocho, one floor below the Yaesu North gate: eel, monja and Nagoya Cochin until 23:00."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Edomaezushi-Hinatomaru---2025-08-28_015.jpg/1280px-Edomaezushi-Hinatomaru---2025-08-28_015.jpg",
-     "caption": "Hinatomaru in Yaekita Shokudo, a minute from the Yaesu North gate, serves until 23:00."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/34883469/pexels-photo-34883469.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-nambalocker-1",
-   "order": 134,
-   "guide": "namba-station-coin-lockers",
-   "text": "Namba has hundreds of coin lockers.\nOnly 16 take a really big suitcase. 🧳\n\nNankai has 8.\nKintetsu has 8.\nMany still want ¥100 coins.\n\nBig case or carry-on only:\nhow do you travel in Japan? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Namba #Osaka #JapanTravelTips",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/31218426/pexels-photo-31218426.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Namba by day: a FamilyMart near each gate is the quickest place to break a note into coins."
-    },
-    {
-     "url": "https://images.pexels.com/photos/33554500/pexels-photo-33554500.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Namba's streets: much easier to enjoy once the suitcase is in a locker."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36878349/pexels-photo-36878349.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "After dark in Namba: the case is already waiting at the airport or the hotel."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/32054837/pexels-photo-32054837.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-cycle-2",
-   "order": 135,
-   "guide": "lake-kawaguchi-half-day-cycling",
-   "text": "Lake Kawaguchi: bike or bus?\nA bike for ¥2,200, or a ¥1,500 bus pass?\nHere's what each really gives you 👇\n\n📸 Best photo timing 👉 https://japanbystation.com/lake-kawaguchi-half-day-cycling?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🅰️ The bike\n🚲 Q-BIKE is Fujikyu Railway's bike share.\nIn the app: ¥1,100 an hour, max ¥3,300 a day.\nYou need a credit card and a phone for SMS.\n🎫 No card? Buy the ¥4,400 day pass\nat the station's baggage storage, from 10:00.\nBring the bike back by 17:00.\n🌬️ The best part: stop anywhere on the shore.\nWorried about hills? Try an electric bike.\n📍 Return it in the Kawaguchiko area.\nLeave it elsewhere and you keep paying.\n\n🅱️ The bus\n🚌 The Red Line runs every 15 minutes from 9:00.\nIt loops the east and north shores.\n🗻 Music and Forest Museum: 19 minutes.\nOishi Park: 27 minutes.\nNear the museums, a brick path\nkeeps Fuji in view the whole way.\n⏰ Buses back run every 15 minutes too,\nso catching your train home is easy.\n\n✅ Our take\nClear, calm day and the 16:48 train? Bike.\nWind, rain or the 14:58 train? Bus,\nthen walk the lakeside path.\n\n👉 The tourism office's pick for \"THE\" Fuji photo:\nhttps://japanbystation.com/lake-kawaguchi-half-day-cycling?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich would you pick, A or B? 👇\n\n#Kawaguchiko #Fujikawaguchiko #Bikejapan",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/8551382/pexels-photo-8551382.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Kawaguchiko Ohashi Bridge: the turnaround point for the short ride."
-    },
-    {
-     "url": "https://images.pexels.com/photos/19853984/pexels-photo-19853984.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "No bike? The Red Line bus covers the same shore."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-cycle-2.jpg"
-  },
-  {
-   "id": "fb-mentaiko-1",
-   "order": 136,
-   "guide": "food-near-hakata-station",
-   "text": "Breakfast at Hakata Station, 7:30 a.m. 🍚\n\nOrder any set meal at one basement counter,\nand the mentaiko is all you can eat.\n\nSpicy fish roe, Fukuoka's signature,\nbefore your first train of the day.\n\nWould you have it for breakfast? 🌶️\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Hakata #Fukuoka #Mentaiko\n\n📷 More photos: Ocdp (CC0), Nissy-KITAQ (CC BY-SA 3.0), Hykw-a4 (CC BY-SA 3.0), veroyama (CC BY 2.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tamagokake-gohan_001.jpg/500px-Tamagokake-gohan_001.jpg",
-     "caption": "Tamago kake gohan: raw egg stirred into hot rice (photo of the dish, not Uchi no Tamago's)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Maki_no_Udon_Goboten.JPG/500px-Maki_no_Udon_Goboten.JPG",
-     "caption": "Goboten udon at Maki no Udon (photo from one of the chain's other branches)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Motsunabe.jpg/500px-Motsunabe.jpg",
-     "caption": "Motsunabe: offal, cabbage and chives in a simmering broth (photo of the dish, not of these shops)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%E6%97%AD%E8%BB%92%E3%81%AE%E9%A4%83%E5%AD%90_%283791695730%29.jpg/500px-%E6%97%AD%E8%BB%92%E3%81%AE%E9%A4%83%E5%AD%90_%283791695730%29.jpg",
-     "caption": "Asahi-Ken's small gyoza (photo from Flickr; the branch isn't named)."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/11986230/pexels-photo-11986230.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-gransta-1",
-   "order": 137,
-   "guide": "tokyo-station-coin-lockers",
-   "text": "Did you know? 🧳\n\nTokyo Station's biggest locker room\nhas more than 900 lockers.\n\nOnly 40 of them fit a big suitcase.\n\nTravel day in Tokyo:\nlocker, hotel desk, or carry it all day? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#TokyoStation #Tokyo #JapanTravel",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/22882017/pexels-photo-22882017.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Bag gone, hands free: the ekiben counters are right there inside the gates."
-    },
-    {
-     "url": "https://images.pexels.com/photos/23345456/pexels-photo-23345456.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Over 160 cm in total? On the Tokaido Shinkansen that case needs a reserved oversized-baggage seat."
-    },
-    {
-     "url": "https://images.pexels.com/photos/18867890/pexels-photo-18867890.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Bag sorted? Look up under the Marunouchi domes on your way out."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/31593756/pexels-photo-31593756.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-sagano-1",
-   "order": 139,
-   "guide": "kyoto-station-to-arashiyama",
-   "text": "Kyoto Station to the bamboo grove:\n11 minutes on the train, ¥240. 🎋\n\nThe bus costs ¥10 less\nand takes about 47 minutes.\n\nTrain there, little Randen tram back.\nOr would you take the bus? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Arashiyama #Kyoto #BambooForest",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/33229947/pexels-photo-33229947.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The river side of Arashiyama: Randen Arashiyama is a 4-minute walk from the bridge."
-    },
-    {
-     "url": "https://images.pexels.com/photos/38531755/pexels-photo-38531755.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Togetsukyo in winter: fewer people, and the walk from the station is the same."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/35073294/pexels-photo-35073294.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-haruka-2",
-   "order": 140,
-   "guide": "kansai-airport-to-kyoto",
-   "text": "Landing at Kansai Airport at 21:30, staying in Kyoto?\nBy the time you clear immigration,\nthe last Haruka (22:16) may be gone.\nThe bus keeps running until 23:20 👇\n\n⏰ Step 1: check the clock, not just the price\nThe Haruka is faster, about 75–80 minutes.\nBut on weekdays the last one leaves at 22:16.\nThe last bus leaves Terminal 1 at 23:20.\n\n🚌 Step 2: know how the bus works\n💴 ¥2,800, cash or ICOCA on board.\nNo reservations: first come, first seated.\nBuses run roughly every 20 minutes.\n\n🏨 Step 3: sleep near the Hachijo Exit\nThe bus stops opposite Kyoto Station's south exit.\nA short walk to bed, not a taxi queue at 1 a.m.\n\n🎫 Flying in earlier?\nThen the Haruka wins.\nOn 1 November 2026, the visitor one-way ticket\nwent up from ¥2,200 to ¥2,700.\n\nWhat time does your flight land?\nTell us in the comments,\nand we'll say which one we'd take.\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Kyoto #KansaiAirport #Haruka",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/32108257/pexels-photo-32108257.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The JR and Nankai platforms are right outside arrivals at Kansai Airport."
-    },
-    {
-     "url": "https://images.pexels.com/photos/30215354/pexels-photo-30215354.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Kyoto Station: the Haruka arrives inside, the bus stops on the south side."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36968015/pexels-photo-36968015.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "A first bowl of ramen without leaving the station building."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-haruka-2.jpg"
-  },
-  {
-   "id": "fb-haruka-1",
-   "order": 142,
-   "guide": "kansai-airport-to-kyoto",
-   "text": "Landing at Kansai Airport with a Kyoto hotel?\nThe Haruka takes about 75–80 minutes, no change.\nBut there's one landing time\nwhen the bus is the only smart choice 👇\n\n👉 Guess which landing time, then check:\nhttps://japanbystation.com/kansai-airport-to-kyoto?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🚄 Option A: the JR Haruka\nThe last train leaves the airport at 22:16.\n💴 Visitors pay ¥2,700 to Kyoto\nwith the HARUKA One-way Ticket,\nif bought from 1 November 2026.\n\n🚌 Option B: the limousine bus\n💴 ¥2,800, about 85–90 minutes to Kyoto Station.\n🧳 Suitcases go in the hold.\n🌙 The last bus leaves Terminal 1 at 23:20,\nmore than an hour after the last Haruka.\n\n🚃 Option C: ordinary trains via Osaka\nNankai, the subway, then Hankyu to Kawaramachi.\n💴 About ¥1,670, about 1 hour 50 minutes.\n\n💭 Our take\nThe Haruka, for most people.\nLanding late, or a hotel south of Kyoto Station?\nTake the bus.\nTravelling light to Shijo? Take Hankyu.\n\n👉 The free Kyoto Tower view from inside the station:\nhttps://japanbystation.com/kansai-airport-to-kyoto?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWhich would you pick after a long flight:\ntrain, bus or the cheap way?\n\n#Kyoto #KansaiAirport #Haruka",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/32108257/pexels-photo-32108257.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The JR and Nankai platforms are right outside arrivals at Kansai Airport."
-    },
-    {
-     "url": "https://images.pexels.com/photos/30215354/pexels-photo-30215354.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Kyoto Station: the Haruka arrives inside, the bus stops on the south side."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36968015/pexels-photo-36968015.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "A first bowl of ramen without leaving the station building."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-haruka-1.jpg"
-  },
-  {
-   "id": "fb-kintetsu-1",
-   "order": 143,
-   "guide": "nara-station-jr-or-kintetsu",
-   "text": "Nara has two stations.\nOnly one drops you at the deer. 🦌\n\nKintetsu-Nara sits at the edge of Nara Park.\nJR Nara is a 15–20 minute walk further west.\nTodaiji's Great Buddha? About 20 minutes on foot\nfrom the Kintetsu side.\n\nKintetsu or JR: which one did you take? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Nara #NaraPark #NaraDeer\n\n📷 More photos: Degueulasse (CC BY 3.0), marufish (CC BY-SA 2.0), Degueulasse (CC BY 3.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Kintetsu_Nara_station_20140902.jpg/1280px-Kintetsu_Nara_station_20140902.jpg",
-     "caption": "Kintetsu-Nara: the trains run underground; the park is a few minutes east."
-    },
-    {
-     "url": "https://images.pexels.com/photos/32660564/pexels-photo-32660564.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "About 20 minutes from the East Gates: Todaiji's great south gate and its regulars."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sanjodori_Nakatanido.jpg/1280px-Sanjodori_Nakatanido.jpg",
-     "caption": "Nakatanidou's fast mochi-pounding on Sanjo-dori."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Gurutto_Bus_of_Nara_Kotsu.jpg/1280px-Gurutto_Bus_of_Nara_Kotsu.jpg",
-     "caption": "The Gurutto Bus loop, here at the Nara Prefectural Office stop (2014 photo)."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-miyajima-1",
-   "order": 145,
-   "guide": "hiroshima-miyajima-one-day",
-   "text": "The Miyajima torii doesn't always float.\nBelow about 100 cm of tide, you can walk up to it.\nAbove about 250 cm, it seems to rise out of the sea.\nSome days you get both 👇\n\n👉 How to get the day you want:\nhttps://japanbystation.com/hiroshima-miyajima-one-day?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🌅 Start at 7:30 in Hiroshima\nThe Peace Memorial Museum opens at 7:30\nif you book the early slot online.\nSee the Peace Park and A-Bomb Dome\nbefore the tour groups.\n\n🚆 Then the fast way to the island\nJR to Miyajimaguchi in about 25–30 minutes.\nThen a 10-minute ferry for ¥200.\nThe JR Pass covers it all.\nThe tram is ¥240, but takes about 70–75 minutes.\n\n🌊 Let the tide plan your afternoon\nThe Tourist Association's tide table shows\nwhen it's below 100 cm or above 250 cm.\nPick a day with both in daylight.\n\n👉 The ferries that pass right by the torii:\nhttps://japanbystation.com/hiroshima-miyajima-one-day?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nFloating or walkable: which torii would you choose?\n\n#Miyajima #Itsukushima #ItsukushimaShrine",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/38462469/pexels-photo-38462469.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Ten minutes on the JR ferry, and the island fills the windows."
-    },
-    {
-     "url": "https://images.pexels.com/photos/29241426/pexels-photo-29241426.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Above about 250 cm, this is the view. Below 100 cm, you can walk to its feet."
-    },
-    {
-     "url": "https://images.pexels.com/photos/38034362/pexels-photo-38034362.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "On Omotesando the deer shop too. Eat your snacks inside, not on the street."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-miyajima-1.jpg"
-  },
-  {
-   "id": "fb-miyajima-2",
-   "order": 146,
-   "guide": "hiroshima-miyajima-one-day",
-   "text": "Hiroshima and Miyajima really do fit in one day.\nStart at 7:30, and check one table before you book 👇\n\n1️⃣ Open the tide table first\nBelow 100 cm you can walk to the torii.\nAbove 250 cm it floats.\nChoose the date, then the hotel.\n\n2️⃣ Book the early museum slot\nThe Peace Memorial Museum opens at 7:30.\nThe first hour needs an online reservation.\n\n3️⃣ Take JR, not the tram\nAbout 25–30 minutes to Miyajimaguchi by JR,\nagainst about 70–75 by tram.\nThat's an extra hour on the island.\n\n4️⃣ Catch a JR ferry between 9:10 and 16:10\nThose sailings pass close to the Great Torii.\nStand on the right-hand side, facing forward.\n\n5️⃣ Keep ¥100 for the island\nThe visitor tax is in normal tickets and IC taps.\nJR Pass holders buy it at the terminal.\n\nWhich step would you have skipped without knowing? 😄\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Miyajima #Itsukushima #ItsukushimaShrine",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/38462469/pexels-photo-38462469.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Ten minutes on the JR ferry, and the island fills the windows."
-    },
-    {
-     "url": "https://images.pexels.com/photos/29241426/pexels-photo-29241426.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Above about 250 cm, this is the view. Below 100 cm, you can walk to its feet."
-    },
-    {
-     "url": "https://images.pexels.com/photos/38034362/pexels-photo-38034362.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "On Omotesando the deer shop too. Eat your snacks inside, not on the street."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-miyajima-2.jpg"
-  },
-  {
-   "id": "fb-enoshima-1",
-   "order": 147,
-   "guide": "enoshima-without-the-stairs",
-   "text": "Enoshima has a paid escalator to the top of the island: ¥500 for three sections that replace about 20 minutes of stone steps. What nobody tells you is that it only goes up 👇\n\nWe put this together for anyone travelling with a parent or partner who walks happily on the flat but tires on long stairways. We checked every price and time against the operators' own pages before writing a word.\n\n🏝️ THREE WAYS TO DO IT\n\n1️⃣ Lower island only. Walk the flat 389 m Benten Bridge, stroll the shop street, and make a long shirasu lunch the goal. No climbing at all, and Fuji can show up over the water from the bridge on clear days.\n\n2️⃣ Escalator up, boat back. Ride the Escar to the Samuel Cocking Garden and the Sea Candle, walk on to the rocks at Chigogafuchi, then take the little Benten-maru boat back to the bridge in about 10 minutes. Kanagawa's own tourism page suggests the boat for the way back to save energy.\n\n3️⃣ Stay on the shore. The walk from Katase-Enoshima Station to the aquarium was checked by Kanagawa's tourism board and is usable even by powered wheelchair. Add Katase West Beach, one of the official Fuji viewpoints.\n\n🌊 OUR TAKE\n\nPlan 2 on a calm day. The boat has no timetable and stops in rough seas, so phone before 10:00 on the morning you go. If it's not running, plan 1 or 3 still makes a lovely half day from Tokyo.\n\nWhich would your travel partner choose: escalator and boat, or a long lunch by the bridge? 🍚\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Enoshima #Fujisawa #Shonan",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37735401/pexels-photo-37735401.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Enoden is covered by the Freepass, so you can head on to Kamakura afterwards."
-    },
-    {
-     "url": "https://images.pexels.com/photos/7340359/pexels-photo-7340359.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The shrine gate where the steps begin."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37585678/pexels-photo-37585678.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Sea Candle: the Escar's last section drops you at its garden."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-enoshima-1.jpg"
-  },
-  {
-   "id": "fb-kamakura-2",
-   "order": 148,
-   "guide": "kamakura-from-noon-temples-or-sunset",
-   "text": "The mistake almost every Kamakura day-tripper makes?\nBig shrine first, then a race to the Great Buddha.\nFlip it, and you get both without the rush 👇\n\n👉 One opening time here surprised even us:\nhttps://japanbystation.com/kamakura-from-noon-temples-or-sunset?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n❌ The usual order\nTsurugaoka Hachimangu first,\nbecause it's 10 minutes from the station.\nThen lunch and the shopping street.\nSuddenly it's 16:00, and Hase's temples\nare about to stop letting people in.\n\n✅ The better order\nGo straight to Hase on the Enoden.\nFrom October to March, the Great Buddha's\nlast entry is 16:45. Hasedera's is 16:30.\n\n🌅 The payoff\nHachimangu is open 6:00 to 20:00, every day, free.\nClimb its main steps after sunset,\nwhen most of the crowd is on the train home.\n\n📌 Save this order\nHase temples, then sunset at Inamuragasaki,\nthen Hachimangu and dinner near the station.\nThree short Enoden rides: ¥200, ¥200 and ¥220.\n\n👉 The cape where Fuji shows up on windy winter days:\nhttps://japanbystation.com/kamakura-from-noon-temples-or-sunset?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nOn day trips, are you an early starter\nor a noon starter?\n\n#Kamakura #TsurugaokaHachimangu #KamakuraDaibutsu",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37679917/pexels-photo-37679917.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Enoden: three short rides cover the whole afternoon."
-    },
-    {
-     "url": "https://images.pexels.com/photos/9901226/pexels-photo-9901226.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Great Buddha at Kotoku-in: last entry 16:45 in winter."
-    },
-    {
-     "url": "https://images.pexels.com/photos/35008795/pexels-photo-35008795.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Winter sunsets come around 16:30, right after the temples close."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-kamakura-2.jpg"
-  },
-  {
-   "id": "fb-enoshima-2",
-   "order": 149,
-   "guide": "enoshima-without-the-stairs",
-   "text": "The mistake we'd warn every Enoshima first-timer about: you ride the ¥500 Escar to the top, love the view, and only then find out the escalator runs one way. The way down is stairs 👇\n\n📌 SAVE THIS CHECKLIST FOR A STAIR-LIGHT ENOSHIMA DAY\n\n1️⃣ Before 10:00, phone the Benten-maru boat (0466-22-4141). It runs between Chigogafuchi and the foot of Benten Bridge, takes about 10 minutes and costs about ¥400, but it stops when the sea is rough.\n\n2️⃣ If it's running: Escar up (¥500, 8:50 to 19:05), then on foot across the top to Chigogafuchi, and the boat back. You never climb back over the island.\n\n3️⃣ If it's not: ride up, enjoy the Samuel Cocking Garden (free until 17:00) and the Sea Candle (¥800), then come back the way you came, slowly.\n\n4️⃣ Lunch on the lower island. Tobicchi Honten, right after the bridge, is the shirasu-don place, and it hands out numbered tickets before opening at weekends. No credit cards.\n\n5️⃣ Strollers have to be folded on the Escar, so a shore day on the mainland is the easier choice with a baby.\n\nIt feels like such a small detail, but it's the difference between a happy day out and a sore pair of knees on the train home.\n\nHave you been to Enoshima? Did you take the escalator or the stairs? 🚶\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Enoshima #EnoshimaSeaCandle #Shonan",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37735401/pexels-photo-37735401.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Enoden is covered by the Freepass, so you can head on to Kamakura afterwards."
-    },
-    {
-     "url": "https://images.pexels.com/photos/7340359/pexels-photo-7340359.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The shrine gate where the steps begin."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37585678/pexels-photo-37585678.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Sea Candle: the Escar's last section drops you at its garden."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-enoshima-2.jpg"
-  },
-  {
-   "id": "fb-deer-2",
-   "order": 150,
-   "guide": "nara-day-trip-or-one-night",
-   "text": "Nara Park counted about 1,465 deer in July 2025, the most since 1953. They're wild, they're quick, and a few first-timers learn the rules the hard way 👇\n\n🦌 4 DEER RULES FROM NARA'S VISITOR BUREAU\n\n1️⃣ Crackers only. Feed the deer the deer crackers sold in the park (¥200 a pack), never your own snacks.\n\n2️⃣ One at a time. Hand them over one by one, not the whole stack at once.\n\n3️⃣ Show empty hands. When you're out, open your arms and hands so they can see there's nothing left.\n\n4️⃣ Bags and maps away. The bureau asks you to keep bags and maps out of reach of curious noses.\n\n⚠️ AND TWO TIMES TO BE EXTRA CAREFUL\n\n🍂 Autumn: the bureau warns that stags can turn aggressive, especially in this season.\n\n🌱 Early summer: about 200 fawns are born each year at the Rokuen enclosure, and mothers are protective. Give them space.\n\nThey're wild animals that happen to be very used to people, and that's what makes walking among them so special. A little respect goes a long way.\n\nTell us: would you be brave enough to hold out the cracker? 😄\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Nara #NaraPark #NaraDeer",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/38309270/pexels-photo-38309270.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Todaiji's Great Buddha Hall: 8:00 to 17:00 from November to March."
-    },
-    {
-     "url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Kasuga Taisha's stone lanterns. Its grounds open at 7:00 in winter."
-    },
-    {
-     "url": "https://images.pexels.com/photos/40041375/pexels-photo-40041375.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "In Nara the deer wander well beyond the park."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-deer-2.jpg"
-  },
-  {
-   "id": "fb-sumiyoshi-1",
-   "order": 150,
-   "guide": "new-year-in-osaka-2026-2027",
-   "text": "New Year's Eve in Osaka?\nCheck your train home first. 🚃\n\n🚇 The Osaka Metro does not run all night\non 31 December 2026.\nThe Midosuji Line stops at its normal last train.\n\n🔄 The JR Loop Line keeps going\nuntil about 3:00, every 10 minutes or so.\nKeihan runs all night to Kyoto.\n\n⛩️ Sumiyoshi Taisha, Osaka's big New Year shrine,\nopens at 22:00 on the 31st.\nNankai has no late trains there,\nso the morning of 2 or 3 January is easier.\n\n🌅 The first sunrise of 2027\nis at 7:05 in Osaka.\n\nMidnight at the shrine, or a calm morning visit? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Osaka #NewYearJapan #JapanTravel\n\n📷 Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0\n\n📷 More photos: Saigen Jiro (CC0), Ogiyoshisan (CC BY 4.0), Mixtribe Photo (CC BY 2.0), Saigen Jiro (CC0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Sumiyoshi-taisha%2C_Sorihashi-2.jpg/1280px-Sumiyoshi-taisha%2C_Sorihashi-2.jpg",
-     "caption": "The Sorihashi bridge, the steep arch most visitors cross on the way in."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Japanese_New_Year_of_Sumiyoshi_Station_Osaka_%2801%29_IMG_8733_R_20150103.JPG/1280px-Japanese_New_Year_of_Sumiyoshi_Station_Osaka_%2801%29_IMG_8733_R_20150103.JPG",
-     "caption": "The Hankai tram near Sumiyoshi Taisha on 3 January 2015."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Imamiya_Ebisu_Festival%2C_Osaka_Prefecture%3B_January_2013_%2801%29.jpg/1280px-Imamiya_Ebisu_Festival%2C_Osaka_Prefecture%3B_January_2013_%2801%29.jpg",
-     "caption": "Toka Ebisu at Imamiya Ebisu, January 2013."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sumiyoshi-taisha%2C_keidai.jpg/1280px-Sumiyoshi-taisha%2C_keidai.jpg",
-     "caption": "Sumiyoshi Taisha's main halls on a quiet day; at New Year the courtyard fills from gate to gate."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-sumiyoshi-1.jpg"
-  },
-  {
-   "id": "fb-depachika-2",
-   "order": 151,
-   "guide": "depachika-japan-food-halls-how-they-work",
-   "text": "Buying gift boxes in Japan to take home? Since 1 November 2026, tax-free shopping works differently: you pay the tax at the till and get it back at the airport, and eating one sweet can cost you the whole refund 👇\n\n✅ THE NEW TAX-FREE CHECKLIST\n\n1️⃣ Spend at least ¥5,000 before tax in the same store on the same day. Food and other items now count together.\n\n2️⃣ Register the purchase at the store's tax-free counter. Some stores take a cut: Takashimaya deducts 23% of the tax amount as a fee.\n\n3️⃣ Keep the boxes together and unopened. If anything from that purchase is missing or eaten when customs checks, nothing on it is refunded.\n\n4️⃣ At the airport, scan your passport at customs before you check your bags, within 90 days of buying. Then the refund is paid out.\n\n5️⃣ Eat the rest. Food you finish in Japan never counted anyway, so the taiyaki for the train is just a taiyaki.\n\nThe old sealed plastic bags are gone, which makes the food halls friendlier for gift shopping than before. The catch is simply: don't open the gift box.\n\nDid you know about the change, or is this news to you? 👀\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Depachika #TaxFreeJapan #JapanTaxRefund",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/29518226/pexels-photo-29518226.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Ready-to-eat counters like this are where the evening stickers appear first."
-    },
-    {
-     "url": "https://images.pexels.com/photos/39692081/pexels-photo-39692081.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "One perfect wagashi, the kind of thing you buy by the piece downstairs."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-depachika-2.jpg"
-  },
-  {
-   "id": "fb-deer-1",
-   "order": 152,
-   "guide": "nara-day-trip-or-one-night",
-   "text": "In winter, Todaiji's Great Buddha Hall closes at 17:00 and Kasuga Taisha's inner area at 16:00. That's why most people see Nara in a rush and leave, and why one night there changes the whole visit 👇\n\n🤔 Day trip or one night: which would you choose? Here's how we'd decide 👉 https://japanbystation.com/nara-day-trip-or-one-night?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWe checked every train time, fare and closing hour against Nara's visitor bureau, the temples and the railways before writing this.\n\n🚆 THE TRAIN QUESTION\n\nKintetsu wins for most people. Osaka-Namba to Kintetsu-Nara takes about 40 minutes for ¥680, and the station is about 7 minutes' walk from Kofukuji. JR suits Rail Pass holders (the pass doesn't cover Kintetsu), but JR Nara is a longer walk from the park.\n\n🦌 A DAY TRIP GIVES YOU\n\nThe big three on foot: Todaiji (¥800), the deer park and Kasuga Taisha, with kakinoha-zushi, sushi wrapped in persimmon leaves, for lunch near Todaiji. Arrive by 9:00 and it all fits before the gates close.\n\n🌇 ONE NIGHT GIVES YOU\n\nSunset from Nigatsudo on the hill above the Great Buddha. Nara's own evening walking course goes from there down to Sarusawa Pond and ends with a drink at the bar of the Nara Hotel, open since 1909. Then a slow second morning in Isuien Garden and the old Naramachi streets.\n\n💭 OUR TAKE\n\nIf you're moving between Kyoto and Osaka anyway, stay the night. Nara sits right between them on Kintetsu. With one base and only three or four nights, a day trip does the job.\n\n👉 The hillside hall where we'd watch the sunset, plus the full one-night route with times:\nhttps://japanbystation.com/nara-day-trip-or-one-night?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nHave you been to Nara? Day trip or overnight? 🦌\n\n#Nara #NaraPark #Todaiji",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/38309270/pexels-photo-38309270.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Todaiji's Great Buddha Hall: 8:00 to 17:00 from November to March."
-    },
-    {
-     "url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Kasuga Taisha's stone lanterns. Its grounds open at 7:00 in winter."
-    },
-    {
-     "url": "https://images.pexels.com/photos/40041375/pexels-photo-40041375.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "In Nara the deer wander well beyond the park."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-deer-1.jpg"
-  },
-  {
-   "id": "fb-isetan-1",
-   "order": 153,
-   "guide": "isetan-shinjuku-food-hall-what-to-buy",
-   "text": "Tokyo's most famous food basement sells prawn heads fried to a crunch, but only in the morning, \"if at all\". Isetan Shinjuku's B1 is full of things that only appear on certain days. Here's what to plan your visit around 👇\n\nWe took our time with this one and checked every price and set day against Isetan's own pages before writing it.\n\n🍤 THE MORNING-ONLY ONE\n\nTokyo Kitcho fries the heads of kuruma prawns until they crack like crisps. Isetan's own list says they're there in the morning, if at all. Opening is 10:00, so that's when we'd go.\n\n🦐 THE TWICE-A-MONTH ONE\n\nKeito Shindo's \"Shurimpo\" shrimp crackers appear on just two days a month. Ask at the counter which days are next. A great gift for someone who doesn't like sweets.\n\n🥞 THE THREE-DAYS-A-MONTH ONE\n\nSasaya Iori, a Kyoto maker founded in 1716, sells its dorayaki as one long roll, only on the 20th, 21st and 22nd. If your Tokyo dates include one of those, put Isetan on that day.\n\n🍮 THE ONLY-HERE ONES\n\nIsetan lists sweets you can't buy anywhere else in 2026: CUSTA custard pudding for ¥432, a Finnish Ekberg cinnamon roll for ¥540, and a lemon cookie box from POMOLOGY for ¥1,944.\n\n🌿 OUR TAKE\n\nArrive at 10:00, buy lunch downstairs, and eat it on the free rooftop garden on the 7th floor (open to 18:00 in winter).\n\nWhich one would you hunt down first: the prawn heads or the long-roll dorayaki? 🤔\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#IsetanShinjuku #Isetan #Shinjuku",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/35470288/pexels-photo-35470288.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Wagashi counters fill one side of B1. Several makers only send certain sweets on set days."
-    },
-    {
-     "url": "https://images.pexels.com/photos/31987438/pexels-photo-31987438.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Dorayaki two ways on B1: with butter at Nakamata, as a long roll at Sasaya Iori."
-    },
-    {
-     "url": "https://images.pexels.com/photos/26870536/pexels-photo-26870536.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Cookie tins are the gift that survives a suitcase. Several on B1 are Isetan-only."
-    },
-    {
-     "url": "https://images.pexels.com/photos/34996889/pexels-photo-34996889.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Fruit in a Japanese food hall is sold like jewellery. Event weeks bring producers from one region."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-isetan-1.jpg"
-  },
-  {
-   "id": "fb-yatai-2",
-   "order": 154,
-   "guide": "fukuoka-yatai-how-they-work",
-   "text": "Most first-timers walk up to a Fukuoka yatai with a big group, a card and an empty stomach, and get turned away or stuck. Five small things the city's own guide tells you to do instead 👇\n\n✅ YATAI CHECKLIST\n\n1️⃣ Go in twos or threes. Groups of 2 to 3 are ideal, and solo is fine. With about ten seats, five people rarely fit.\n\n2️⃣ Bring cash. Most stalls are cash only; only about 10% take credit cards.\n\n3️⃣ Leave the suitcase. Stalls are tiny, so drop bags at the hotel or a locker first.\n\n4️⃣ Ask, then order. Say \"two people, OK?\", check the prices, and order at least one drink and one dish each. Pay when you leave.\n\n5️⃣ Check the weather. There are no fixed holidays, and many stalls stay closed in rain or wind.\n\n🍢 What to order: tonkotsu ramen, yakitori and oden are standard everywhere. Yaki-ramen and mentaiko tamagoyaki are the local favourites, and no stall serves raw food.\n\nThe best part isn't on the menu: you sit elbow to elbow with whoever's there, and the cook is part of the conversation.\n\nWhat would you order first: ramen or yakitori? 🍜\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Fukuoka #FukuokaFood #Yatai",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/41157614/pexels-photo-41157614.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Ten seats, one cook and your neighbours' elbows: the whole point of a yatai."
-    },
-    {
-     "url": "https://images.pexels.com/photos/19856561/pexels-photo-19856561.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Tonkotsu ramen: the yatai standard, best as your last stop."
-    },
-    {
-     "url": "https://images.pexels.com/photos/19943229/pexels-photo-19943229.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Oden: point at what looks good in the pot."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-yatai-2.jpg"
-  },
-  {
-   "id": "fb-inari-2",
-   "order": 155,
-   "guide": "fushimi-inari-dawn-day-or-after-dark",
-   "text": "Most people at Fushimi Inari walk the first stretch of red gates, take the photo and turn back. The view of Kyoto is about 30 to 45 minutes further up, at a junction called Yotsutsuji 👇\n\n🎯 Can you guess how long the full mountain loop takes? The answer's here 👉 https://japanbystation.com/fushimi-inari-dawn-day-or-after-dark?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n⛰️ HOW FAR UP IS WORTH IT\n\n1️⃣ The bottom: the main gate and the Senbon Torii, the double row of gates built up by donations since the Edo period. Beautiful, and also where everyone is.\n\n2️⃣ Okusha hall: behind it on the right are the omokaru stones. Make a wish and lift one. If it feels lighter than you expected, the shrine says your wish is likely to come true.\n\n3️⃣ Yotsutsuji (about 30 to 45 minutes up): our turning point. The path opens to a view over southern Kyoto, and the teahouse Nishimura-tei serves udon and sweets, last orders around 14:00.\n\n4️⃣ The summit loop: Inariyama is 233 m, and the whole loop over the top takes about 2 to 3 hours. Lovely for keen walkers, and quiet.\n\n💡 OUR TAKE\n\nYotsutsuji gives you most of the magic for half the effort. Go at first light if you can; if not, go mid-afternoon and keep climbing past the crowd at the bottom.\n\n👉 Why you should clap your hands at a pond halfway up (it's an old custom), plus where to stay for a dawn start:\nhttps://japanbystation.com/fushimi-inari-dawn-day-or-after-dark?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWould you stop at the viewpoint or go all the way to the top? ⛰️\n\n#FushimiInari #Inariyama #Yotsutsuji",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/20751494/pexels-photo-20751494.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The main gate, a few steps from JR Inari Station. By mid-morning this square is full."
-    },
-    {
-     "url": "https://images.pexels.com/photos/39483795/pexels-photo-39483795.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "After dark the lower gates glow. The mountain above them doesn't."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37332346/pexels-photo-37332346.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Inari sushi: the snack this shrine gave its name to."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-inari-2.jpg"
-  },
-  {
-   "id": "fb-isetan-2",
-   "order": 156,
-   "guide": "isetan-shinjuku-food-hall-what-to-buy",
-   "text": "A dorayaki with butter inside, sold only at Isetan Shinjuku. Would you try it? Tokyo's most famous food basement has a whole row of things like this, and most visitors walk straight past them 👇\n\n🥞 WOULD YOU TRY IT?\n\nNakamata, a dorayaki maker from Maebashi, opened its first permanent Tokyo shop in Isetan's basement in 2022. Its fluffy dorayaki with sweet bean paste AND butter is sold only here. Sweet and salty together, best eaten the same day.\n\n⚠️ THE MISTAKE TO AVOID\n\nExpecting free samples everywhere. At Isetan, free tastings happen at events and fairs, not every day. The regular tasting counters (a weekly drink, a spirits tasting at the wine shop, a charcuterie bar) are paid.\n\n✅ WHAT TO DO INSTEAD\n\n1️⃣ Come at 10:00 for the items that sell out.\n\n2️⃣ Check the date: Sasaya Iori's long-roll dorayaki only appears on the 20th to 22nd of each month.\n\n3️⃣ Look for the Kitchen Stage, where guest chefs change the menu every two to three weeks and hand out the recipe.\n\n4️⃣ Take your bento up to the rooftop garden. It's free, and you're allowed to eat there.\n\nIf it's your first depachika, our Depachika 101 explains how these food halls work, from markdowns to the new tax-free rules.\n\nSweet and salty dorayaki: yes or no? 🧈\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#IsetanShinjuku #Dorayaki #Shinjuku",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/35470288/pexels-photo-35470288.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Wagashi counters fill one side of B1. Several makers only send certain sweets on set days."
-    },
-    {
-     "url": "https://images.pexels.com/photos/26870536/pexels-photo-26870536.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Cookie tins are the gift that survives a suitcase. Several on B1 are Isetan-only."
-    },
-    {
-     "url": "https://images.pexels.com/photos/34996889/pexels-photo-34996889.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Fruit in a Japanese food hall is sold like jewellery. Event weeks bring producers from one region."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-isetan-2.jpg"
-  },
-  {
-   "id": "fb-gomasaba-2",
-   "order": 157,
-   "guide": "fukuoka-food-beyond-tonkotsu-ramen",
-   "text": "Fukuoka ramen has seven noodle levels.\nMost first-timers just say \"normal\" 👇\n\n🍜 Hardest to softest\nNama · Harigane · Barikata · Kata\nFutsu · Yawa · Bariyawa\n\nLocals tend to go a little firm.\nThe thin noodles soften fast.\n\n🔁 The refill\nKeep the soup, order kaedama:\na second serving of noodles.\n\n💡 The tip\nOrder the refill one step softer.\nThe soup has cooled by then.\n\n🌅 Ganso Nagahamaya opens at 6:00.\n\nBarikata or futsu: what's your order?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Fukuoka #Hakata #HakataRamen",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37678377/pexels-photo-37678377.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Fukuoka's everyday food lives behind curtains like these, not on tourist menus."
-    },
-    {
-     "url": "https://images.pexels.com/photos/20121102/pexels-photo-20121102.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Mackerel has to be this fresh to be eaten raw. That's why goma saba is a Fukuoka thing."
-    },
-    {
-     "url": "https://images.pexels.com/photos/39396659/pexels-photo-39396659.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Hakata Bay and the Genkai Sea are why Fukuoka's fish can be eaten raw."
-    },
-    {
-     "url": "https://images.pexels.com/photos/29398691/pexels-photo-29398691.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Central Fukuoka from the river. Ramen here is ordered by firmness, so decide before you sit down."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-gomasaba-2.jpg"
-  },
-  {
-   "id": "fb-omiyage-1",
-   "order": 158,
-   "guide": "kyoto-station-depachika-gifts",
-   "text": "Most visitors leave Kyoto with a box of yatsuhashi. The food hall inside Kyoto Station keeps something else for Saturday mornings: ohagi from a Kyoto sweet shop that arrive once a week, three for ¥721 👇\n\n🎯 Classic or local? Bet you can't guess all five pairs 👉 https://japanbystation.com/kyoto-station-depachika-gifts?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWe went through the three department-store food halls (JR Kyoto Isetan, Daimaru and Takashimaya) and checked every price and arrival day against the stores' own lists.\n\n🍡 THREE PAIRS FROM THE GUIDE\n\n1️⃣ Yatsuhashi vs Saturday ohagi. All three big yatsuhashi makers have counters in JR Kyoto Isetan's B1, inside the station. On Saturdays from 11:00, the same floor gets Imanishiken's ohagi.\n\n2️⃣ Matcha everything vs a Kyoto-only yokan. Tsuruya Yoshinobu's Kyoto-limited yokan (3 bars ¥1,274) is sold only in Kyoto and keeps for about a year. A gift that survives a long flight.\n\n3️⃣ Station bento vs a Kyoto restaurant's box. Isetan's B2 carries bento from about 27 long-established restaurants, and Izuu's mackerel sushi is there too.\n\n🚄 OUT OF TIME?\n\nASTY Square sits right in front of the Shinkansen central gate, with 551 Horai and Kyoto dango.\n\nOur take: go down to Isetan B1 before your train, on a Saturday if you can, and buy one box to travel and one to eat today.\n\n👉 The weekly mochi calendar Kyoto keeps for itself, plus the other two pairs:\nhttps://japanbystation.com/kyoto-station-depachika-gifts?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nTeam yatsuhashi or team ohagi? 😄\n\n#Kyoto #KyotoStation #KyotoFood",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/34610317/pexels-photo-34610317.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Fresh mochi sweets keep for a day or two. The baked boxes are the ones that fly home."
-    },
-    {
-     "url": "https://images.pexels.com/photos/31416136/pexels-photo-31416136.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Matcha is the classic. The Kyoto-only boxes are what make the gift."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37937042/pexels-photo-37937042.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Many of these makers still have their old shops across town. The station counters save you the trip."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-omiyage-1.jpg"
-  },
-  {
-   "id": "fb-daruma-2",
-   "order": 159,
-   "guide": "minoh-falls-to-katsuoji-walk-or-bus",
-   "text": "Minoh Falls and Katsuo-ji: no bus links them\nsince March 2025.\nThe fix: do the day backwards 👇\n\n🚌 Up by bus\nMidosuji Line to Minoh-Kayano,\nthen Hankyu Bus 30 to Katsuo-ji.\nAbout 20 minutes, ¥800.\nNo cash on that bus: tap an IC card.\n\n🔴 The daruma temple\nKatsuo-ji opens at 8:00. ¥500.\nDaruma on walls, rocks and roofs.\n\n🌲 Down on foot\nAbout 80 minutes to the 33 m falls.\nThen about 40 along the river to Minoh Station.\n\n⏰ Last bus down from Katsuo-ji: 17:05.\n\nHike down, or bus both ways? 🥾\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Minoh #MinohFalls #KatsuoJi\n\n📷 More photos: Suikotei (CC BY 4.0), Fred Cherrygarden (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Minoh-Kayano_Station_20240502_02.jpg/1280px-Minoh-Kayano_Station_20240502_02.jpg",
-     "caption": "Minoh-Kayano, the end of the Midosuji Line since March 2024, where bus 30 starts."
-    },
-    {
-     "url": "https://images.pexels.com/photos/16774031/pexels-photo-16774031.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Shelves of daruma left by visitors who came back after their wish worked."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Momiji_no_Tempura.jpg/1280px-Momiji_no_Tempura.jpg",
-     "caption": "Momiji tempura: a whole maple leaf fried in sweet batter."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-daruma-2.jpg"
   },
   {
    "id": "fb-karasuma-2",
