@@ -7,87 +7,115 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hokkaido in Winter: The Trip Pack · Japan by Station</title>
-<meta name="description" content="One PDF for a snowy Hokkaido trip: winter survival, getting around, where to stay, crab, day trips and ready-made 3, 5 and 7-day plans. Checked December 2026.">
-<meta name="robots" content="noindex">
+<meta name="description" content="A 60-page PDF for a snowy Hokkaido trip: winter survival, getting around, where to stay, the crab guide, day trips and ready-made 3, 5 and 7-day plans. Checked December 2026.">
 <meta property="og:title" content="Hokkaido in Winter: The Trip Pack">
-<meta property="og:description" content="Snow, crab, night lights and no guesswork. One PDF, ready on your phone.">
-<meta property="og:image" content="https://japanbystation.com/shop/hokkaido-winter/img/hero.jpg">
+<meta property="og:description" content="Snow, lights and steaming crab, without the guesswork. One PDF, ready on your phone.">
+<meta property="og:image" content="https://japanbystation.com/shop/hokkaido-winter/img/gumroad-cover.jpg">
+<link rel="canonical" href="https://japanbystation.com/shop/hokkaido-winter/">
 <link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"S3";src:url(/fonts/source-sans-3-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"S3";src:url(/fonts/source-sans-3-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"S3";src:url(/fonts/source-sans-3-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"S4";src:url(/fonts/source-serif-4-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--night:#0c1a2e;--ink:#14253d;--snow:#f6f8fb;--ice:#cfe3f5;--warm:#ffcf6b;--coral:#e8664a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:400 18px/1.6 "S3",system-ui,sans-serif;color:var(--ink);background:var(--snow)}
-h1,h2,h3{font-family:"S4",Georgia,serif;line-height:1.12;margin:0}
+:root{--night:#07111d;--deep:#0b1828;--panel:#112238;--line:rgba(200,222,245,.14);--ice:#eaf2fa;--mute:#9db2c8;--gold:#f2c46d;--gold2:#ffd98f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--night)}
+body{margin:0;font:400 17.5px/1.65 Inter,system-ui,sans-serif;color:var(--ice);background:var(--night);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:400;color:var(--gold2)}
 img{display:block;max-width:100%}
 a{color:inherit}
-#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--night)}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:drift 18s ease-out forwards}
-@keyframes drift{to{transform:scale(1)}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,26,46,.15) 30%,rgba(12,26,46,.86) 85%)}
-.hero .in{position:relative;z-index:2;padding:0 22px 56px;max-width:760px;margin:0 auto;width:100%}
-.brand{position:absolute;top:18px;left:22px;z-index:3;font:700 12px "S3";letter-spacing:.18em;background:rgba(255,255,255,.9);color:var(--ink);padding:7px 13px;border-radius:20px;text-decoration:none}
-.kicker{font:700 13px "S3";letter-spacing:.2em;text-transform:uppercase;color:var(--warm)}
-.hero h1{font-size:clamp(44px,11vw,84px);margin:10px 0 14px;text-shadow:0 3px 18px rgba(0,0,0,.35)}
-.hero p{font-size:20px;max-width:560px;margin:0 0 26px;opacity:.95}
-.buy{display:inline-flex;align-items:center;gap:12px;background:var(--warm);color:#2b1d00;font:700 19px "S3";padding:16px 26px;border-radius:40px;text-decoration:none;box-shadow:0 10px 30px rgba(255,207,107,.35);transition:transform .2s}
-.buy:hover{transform:translateY(-2px)}
-.buy small{font-weight:600;opacity:.75}
-.buy.off{background:#cdd6e1;color:#425267;box-shadow:none;pointer-events:none}
-.trust{margin-top:16px;font-size:15px;opacity:.85}
-.scrollhint{position:absolute;bottom:14px;left:50%;z-index:2;width:22px;height:34px;border:2px solid rgba(255,255,255,.7);border-radius:12px;transform:translateX(-50%)}
-.scrollhint:after{content:"";position:absolute;left:50%;top:7px;width:4px;height:7px;margin-left:-2px;background:#fff;border-radius:2px;animation:sh 1.6s infinite}
-@keyframes sh{to{transform:translateY(10px);opacity:0}}
-section{padding:72px 22px}
-.wrap{max-width:860px;margin:0 auto}
-.eyebrow{font:700 13px "S3";letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
-h2{font-size:clamp(30px,6.5vw,46px);margin-bottom:16px}
-.lead{font-size:20px;color:#3b4a5e;max-width:640px}
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:50}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.label{display:flex;gap:14px;align-items:center;font:600 12px Inter;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+.label b{color:var(--gold);font-weight:700}
+.label:after{content:"";flex:1;height:1px;background:var(--line);max-width:120px}
+h2{font-size:clamp(34px,6.4vw,60px);margin-bottom:18px}
+.lead{font-size:19px;color:var(--mute);max-width:620px;margin:0}
+section{padding:96px 0;position:relative}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
 .reveal.on{opacity:1;transform:none}
-.moments{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin-top:30px}
-.m{position:relative;border-radius:18px;overflow:hidden;min-height:260px;background:#222}
-.m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
-.m:hover img{transform:scale(1.05)}
-.m span{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;color:#fff;font:600 17px/1.3 "S3";background:linear-gradient(transparent,rgba(0,0,0,.7))}
-.m.tall{grid-row:span 2;min-height:536px}
-.peek{background:var(--night);color:#fff;overflow:hidden}
-.peek .lead{color:#c9d7e8}
-.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 22px 34px;margin:0 -22px;-webkit-overflow-scrolling:touch}
+.btn{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2a1a00;font:700 17px Inter;padding:17px 28px;border-radius:999px;text-decoration:none;box-shadow:0 12px 34px rgba(242,196,109,.28),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(242,196,109,.38)}
+.btn small{font-weight:600;opacity:.7}
+.tlink{font:600 16px Inter;color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(234,242,250,.35);padding-bottom:2px}
+.tlink:hover{border-color:var(--gold)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.1);animation:drift 20s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,29,.25) 0%,rgba(7,17,29,.1) 35%,rgba(7,17,29,.92) 88%,var(--night) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:70px;width:100%}
+.brand{position:absolute;top:20px;left:22px;z-index:3;font:700 11.5px Inter;letter-spacing:.22em;color:var(--ice);text-decoration:none;border:1px solid rgba(234,242,250,.4);padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px);background:rgba(7,17,29,.25)}
+.kick{font:600 12.5px Inter;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(52px,12vw,118px);margin:14px 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero p{font-size:20px;max-width:560px;color:#d5e1ee;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.note{margin-top:18px;font-size:14px;color:var(--mute)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:12px;margin-top:44px}
+.tile{position:relative;border-radius:18px;overflow:hidden;background:var(--panel)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.06)}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 14px;font:500 16px/1.3 Fraunces,serif;background:linear-gradient(transparent,rgba(5,12,22,.8))}
+.t1{grid-column:span 3;grid-row:span 3}.t2{grid-column:span 3;grid-row:span 2}.t3{grid-column:span 2;grid-row:span 2}.t4{grid-column:span 1;grid-row:span 2}
+.t5{grid-column:span 2;grid-row:span 2}.t6{grid-column:span 2;grid-row:span 2}.t7{grid-column:span 2;grid-row:span 2}
+.peek{background:radial-gradient(1200px 500px at 50% 0%,#14304d 0%,var(--deep) 60%,var(--night) 100%)}
+.stage{position:relative;margin-top:44px}
+.strip{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px calc(50vw - 150px) 40px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
-.pg{flex:0 0 min(62vw,300px);scroll-snap-align:center;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.45);transform:perspective(900px) rotateY(-9deg);transition:transform .6s}
-.pg.on{transform:perspective(900px) rotateY(0)}
+.pg{flex:0 0 300px;scroll-snap-align:center;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.55);transform:scale(.86);opacity:.5;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s;cursor:pointer}
+.pg.cur{transform:none;opacity:1}
 .pg img{width:100%;aspect-ratio:148/210;object-fit:cover}
-.swipe{font-size:15px;color:#8fa6c2;text-align:center}
-.inside{counter-reset:n;list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
-.inside li{counter-increment:n;display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:16px;padding:18px 18px;box-shadow:0 4px 18px rgba(20,37,61,.06)}
-.inside li:before{content:counter(n,decimal-leading-zero);font:700 26px "S4";color:var(--coral);min-width:40px;line-height:1}
-.inside b{display:block;font-size:19px;margin-bottom:2px}
-.inside span{color:#4a5a6e;font-size:16.5px}
-.pick{margin:40px 0 0;background:#fff4cc;border-left:6px solid #e0a800;border-radius:14px;padding:20px 22px;font-size:19px}
-.pick b{color:#8a5a00}
-.split{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center}
-.split img{border-radius:18px;width:100%;height:100%;max-height:460px;object-fit:cover}
-.checks{list-style:none;padding:0;margin:18px 0 0}
-.checks li{padding:8px 0 8px 34px;position:relative;font-size:18px}
-.checks li:before{content:"❄";position:absolute;left:4px;top:7px;color:#5b8fc7}
-.final{background:linear-gradient(180deg,#0c1a2e,#1d3557);color:#fff;text-align:center}
-.final h2{color:#fff}.final .lead{color:#c9d7e8;margin:0 auto 28px}
-.price{font:700 54px "S4";margin:6px 0 20px}
-.price s{font-size:24px;opacity:.5;margin-right:10px}
-.faq{max-width:700px;margin:30px auto 0}
-.faq details{background:#fff;border-radius:14px;padding:16px 18px;margin-bottom:10px}
-.faq summary{font-weight:700;cursor:pointer}
-.faq p{margin:10px 0 0;color:#4a5a6e}
-footer{padding:30px 22px 50px;font-size:13px;color:#6b7a8c;text-align:center;background:var(--snow)}
-footer a{color:#6b7a8c}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:none}
-.sticky .buy{width:100%;justify-content:center}
-@media (max-width:700px){.moments{grid-template-columns:1fr}.m.tall{grid-row:auto;min-height:360px}.split{grid-template-columns:1fr}section{padding:60px 20px}.sticky.show{display:block}}
+.nav{display:flex;justify-content:center;align-items:center;gap:18px;font:600 14px Inter;color:var(--mute)}
+.nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ice);font-size:20px;cursor:pointer}
+.nav button:hover{border-color:var(--gold);color:var(--gold)}
+.cap{text-align:center;color:var(--ice);font:italic 400 19px Fraunces,serif;margin:6px 0 14px;min-height:28px}
+.rows{margin-top:40px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.row .n{font:400 30px Fraunces,serif;color:var(--gold)}
+.row h3{font-size:24px;margin-bottom:6px}
+.row p{margin:0;color:var(--mute)}
+.pick{margin-top:34px;padding:22px 24px;border:1px solid rgba(242,196,109,.35);border-radius:16px;background:rgba(242,196,109,.07);font-size:18px}
+.pick b{color:var(--gold)}
+.why{background:linear-gradient(180deg,var(--night),var(--deep))}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:40px}
+.feat{display:grid;gap:22px}
+.f{display:grid;grid-template-columns:44px 1fr;gap:14px}
+.f i{font:italic 400 22px Fraunces,serif;color:var(--gold)}
+.f h3{font-size:21px;margin-bottom:4px}.f p{margin:0;color:var(--mute);font-size:16.5px}
+.shot{border-radius:20px;overflow:hidden;position:relative}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot span{position:absolute;left:14px;bottom:14px;right:14px;font-size:14px;color:#dfe9f3;background:rgba(5,12,22,.7);padding:10px 12px;border-radius:10px}
+.price{background:radial-gradient(900px 500px at 50% 100%,#1b3a5c 0%,var(--night) 70%)}
+.card{max-width:520px;margin:44px auto 0;padding:38px 30px;border-radius:26px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(242,196,109,.35);box-shadow:0 40px 90px rgba(0,0,0,.45),0 0 0 6px rgba(242,196,109,.04);text-align:center}
+.card .amt{font:500 64px Fraunces,serif;margin:6px 0 2px}
+.card .amt sup{font-size:26px;vertical-align:28px;margin-right:4px;color:var(--mute)}
+.card ul{list-style:none;padding:0;margin:22px 0 28px;text-align:left}
+.card li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}
+.card li:before{content:"❄";position:absolute;left:4px;color:var(--gold)}
+.fine{font-size:13px;color:var(--mute);margin-top:16px}
+.faq{max-width:720px;margin:40px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{cursor:pointer;font:500 20px Fraunces,serif;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--gold);font-size:24px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin:12px 0 0;color:var(--mute)}
+.close{min-height:80vh;display:flex;align-items:center;text-align:center;overflow:hidden}
+.close>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.close:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,var(--night) 0%,rgba(7,17,29,.35) 40%,rgba(7,17,29,.35) 60%,var(--night) 100%)}
+.close .wrap{position:relative;z-index:2;width:100%}
+footer{padding:40px 22px 110px;font-size:12.5px;color:#7489a0;text-align:center;border-top:1px solid var(--line)}
+footer a{color:#9db2c8}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(140%);transition:transform .4s}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;justify-content:center}
+@media (min-width:821px){.sticky{display:none}}
+@media (max-width:820px){
+ section{padding:72px 0}
+ .bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:120px;gap:10px}
+ .t1{grid-column:span 2;grid-row:span 3}.t2,.t5,.t6,.t7{grid-column:span 2;grid-row:span 2}.t3,.t4{grid-column:span 1;grid-row:span 2}
+ .grid2{grid-template-columns:1fr}
+ .pg{flex-basis:240px}.strip{padding:20px calc(50vw - 120px) 34px}
+ .row{grid-template-columns:48px 1fr}.row h3{font-size:21px}
+}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero>img{animation:none}}
 </style>
 </head>
@@ -95,126 +123,173 @@ footer a{color:#6b7a8c}
 <canvas id="snow"></canvas>
 
 <header class="hero">
-  <img fetchpriority="high" decoding="async" src="img/hero.jpg" alt="Otaru Canal on a snowy winter evening, gas lamps lit along the water">
+  <img fetchpriority="high" decoding="async" src="img/h_canal.jpg" alt="Snow falling over Otaru Canal and its old stone warehouses">
   <a class="brand" href="/">JAPAN BY STATION</a>
-  <div class="in">
-    <div class="kicker">The Trip Pack · checked December 2026</div>
-    <h1>Hokkaido in Winter</h1>
-    <p>Lantern-lit canals, steaming crab, little log cabins glowing in a snowy forest. Everything you need to enjoy it calmly, in one PDF on your phone.</p>
-    <a class="buy" data-buy href="#">Get the Trip Pack <small>US$4.99</small></a>
-    <div class="trust">Instant download · reads offline on your phone · written by people who've been</div>
+  <div class="wrap">
+    <div class="kick">The Trip Pack · checked December 2026</div>
+    <h1>Hokkaido <em>in Winter</em></h1>
+    <p>Snow falling on old canals, lights in the forest, crab steaming at the market. Everything you need to enjoy it calmly, in one PDF on your phone.</p>
+    <div class="ctas">
+      <a class="btn" data-buy href="#price">Get the Trip Pack <small>US$5.80</small></a>
+      <a class="tlink" href="#inside">Look inside →</a>
+    </div>
+    <div class="note">60 pages · 100+ HD photos · instant download</div>
   </div>
-  <div class="scrollhint"></div>
 </header>
 
 <section>
-  <div class="wrap reveal">
-    <div class="eyebrow">Picture this</div>
-    <h2>The winter trip you've been dreaming of</h2>
-    <p class="lead">Hokkaido in December is magic. It's also dark by 4pm, icy underfoot, and full of choices that are easy to get wrong. This pack walks you through it, step by step.</p>
-    <div class="moments">
-      <div class="m tall reveal"><img src="img/ningle.jpg" alt="Log-cabin craft shops lit up in the snowy forest at Ningle Terrace, Furano" loading="lazy"><span>Ningle Terrace after dark: tiny craft cabins glowing in the snow</span></div>
-      <div class="m reveal"><img src="img/crab.jpg" alt="Boiled hairy crabs at a Hokkaido market" loading="lazy"><span>Which crab to order, and where</span></div>
-      <div class="m reveal"><img src="img/penguins.jpg" alt="King penguins walking in the snow" loading="lazy"><span>The penguin walk at Asahiyama Zoo</span></div>
-      <div class="m reveal"><img src="img/cruise.jpg" alt="Small boat on Otaru Canal in winter" loading="lazy"><span>Otaru Canal, from the water</span></div>
-      <div class="m reveal"><img src="img/yoichi.jpg" alt="Red-roofed still house at Nikka Yoichi Distillery" loading="lazy"><span>A whisky detour to Yoichi</span></div>
+  <div class="wrap">
+    <div class="label reveal"><b>01</b> / 06 · The feeling</div>
+    <h2 class="reveal">Snow, lights <em>and steaming crab</em></h2>
+    <p class="lead reveal">Hokkaido in December is pure magic. It also gets dark by 4pm and the pavements turn to ice. This pack helps you enjoy the magic and skip the stress.</p>
+    <div class="bento">
+      <div class="tile t1 reveal"><img src="img/ningle.jpg" alt="Log-cabin craft shops lit up in the snowy forest at Ningle Terrace" loading="lazy"><span>Ningle Terrace, after dark</span></div>
+      <div class="tile t2 reveal"><img src="img/m_illum.jpg" alt="Sapporo White Illumination light sculptures at night" loading="lazy"><span>Sapporo's winter lights</span></div>
+      <div class="tile t3 reveal"><img src="img/m_snowcrab.jpg" alt="Boiled snow crab on a plate" loading="lazy"><span>Which crab to order</span></div>
+      <div class="tile t4 reveal"><img src="img/m_ski.jpg" alt="Skier in deep powder snow in Niseko" loading="lazy"><span>Niseko powder</span></div>
+      <div class="tile t5 reveal"><img src="img/penguins.jpg" alt="King penguins walking in the snow" loading="lazy"><span>The penguin walk</span></div>
+      <div class="tile t6 reveal"><img src="img/cruise.jpg" alt="Small boat on Otaru Canal in winter" loading="lazy"><span>Otaru, from the water</span></div>
+      <div class="tile t7 reveal"><img src="img/m_onsen.jpg" alt="Jozankei Onsen in the snow" loading="lazy"><span>A hot-spring night</span></div>
     </div>
   </div>
 </section>
 
-<section class="peek">
-  <div class="wrap reveal">
-    <div class="eyebrow" style="color:var(--warm)">Look inside</div>
-    <h2 style="color:#fff">Big text. Real photos. Point by point.</h2>
-    <p class="lead">Made to read easily on a phone, even on a moving train. No walls of text.</p>
+<section class="peek" id="inside">
+  <div class="wrap">
+    <div class="label reveal"><b>02</b> / 06 · Look inside</div>
+    <h2 class="reveal">Big text. Real photos. <em>Point by point.</em></h2>
+    <p class="lead reveal">Made to read easily on a phone, even on a moving train. Swipe through a few pages.</p>
   </div>
-  <div class="strip" id="strip">
-    <div class="pg"><img src="img/page1.jpg" alt="Cover of the Hokkaido in Winter Trip Pack" loading="lazy"></div><div class="pg"><img src="img/page4.jpg" alt="Winter survival section opener" loading="lazy"></div><div class="pg"><img src="img/page8.jpg" alt="The IC card page" loading="lazy"></div><div class="pg"><img src="img/page16.jpg" alt="Road-edge arrows page with photo" loading="lazy"></div><div class="pg"><img src="img/page22.jpg" alt="Ningle Terrace after dark page" loading="lazy"></div><div class="pg"><img src="img/page30.jpg" alt="Hairy crab page with Our pick note" loading="lazy"></div><div class="pg"><img src="img/page36.jpg" alt="Soup curry page with Google Maps links" loading="lazy"></div><div class="pg"><img src="img/page40.jpg" alt="Otaru day trip page" loading="lazy"></div><div class="pg"><img src="img/page42.jpg" alt="Yoichi whisky page" loading="lazy"></div>
+  <div class="stage">
+    <div class="strip" id="strip">
+      <div class="pg" data-cap="The cover"><img src="img/page1.jpg" alt="Cover of the Trip Pack" loading="lazy"></div>
+      <div class="pg" data-cap="Winter survival, made simple"><img src="img/page4.jpg" alt="Winter survival section" loading="lazy"></div>
+      <div class="pg" data-cap="The IC card, explained"><img src="img/page8.jpg" alt="IC card page" loading="lazy"></div>
+      <div class="pg" data-cap="Snow-road safety"><img src="img/page16.jpg" alt="Road-edge arrows page" loading="lazy"></div>
+      <div class="pg" data-cap="Ningle Terrace after dark"><img src="img/page22.jpg" alt="Ningle Terrace page" loading="lazy"></div>
+      <div class="pg" data-cap="The crab guide"><img src="img/page30.jpg" alt="Hairy crab page" loading="lazy"></div>
+      <div class="pg" data-cap="Soup curry, with map links"><img src="img/page36.jpg" alt="Soup curry page" loading="lazy"></div>
+      <div class="pg" data-cap="A day in Otaru"><img src="img/page40.jpg" alt="Otaru page" loading="lazy"></div>
+      <div class="pg" data-cap="Whisky in Yoichi"><img src="img/page42.jpg" alt="Yoichi page" loading="lazy"></div>
+    </div>
+    <div class="cap" id="cap">The cover</div>
+    <div class="nav"><button id="prev" aria-label="Previous page">←</button><span id="count">1 / 9</span><button id="next" aria-label="Next page">→</button></div>
   </div>
-  <div class="swipe">← swipe to flip through →</div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="reveal">
-      <div class="eyebrow">What's inside</div>
-      <h2>In the order you'll need it</h2>
-      <p class="lead">From what to pack, to the airport, to that last bowl of ramen.</p>
+    <div class="label reveal"><b>03</b> / 06 · What's inside</div>
+    <h2 class="reveal">In the order <em>you'll need it</em></h2>
+    <div class="rows">
+      <div class="row reveal"><div class="n">01</div><div><h3>Winter survival, made simple</h3><p>Shoe grips, layers, early darkness, cash, and the IC card explained: what it is, where it works, where to get it.</p></div></div>
+      <div class="row reveal"><div class="n">02</div><div><h3>Getting around without stress</h3><p>Airport train, subway and the ski bus first. Then private cars. Then, if you drive, the snow-road rules most visitors never hear about.</p></div></div>
+      <div class="row reveal"><div class="n">03</div><div><h3>Where to stay, and why</h3><p>Odori, Sapporo Station, Susukino and Niseko, explained in plain words.</p></div></div>
+      <div class="row reveal"><div class="n">04</div><div><h3>Our favourite winter moments</h3><p>Ningle Terrace, Shiroi Koibito Park, Furano Winery and the penguins.</p></div></div>
+      <div class="row reveal"><div class="n">05</div><div><h3>The crab guide</h3><p>King, snow, hairy and hanasaki crab, with photos, and how to order without a shock at the till.</p></div></div>
+      <div class="row reveal"><div class="n">06</div><div><h3>Eat like a local</h3><p>Soup curry, miso ramen, jingisukan and the markets, each with a Google Maps link.</p></div></div>
+      <div class="row reveal"><div class="n">07</div><div><h3>Day trips and ready-made plans</h3><p>Otaru, Yoichi, Biei and Furano, plus 3, 5 and 7-day plans you can just follow.</p></div></div>
     </div>
-    <ol class="inside">
-      <li class="reveal"><div><b>Winter survival, made simple</b><span>Shoe grips, layers, early darkness, cash, and the IC card explained (what it is, where it works, where to get it).</span></div></li>
-      <li class="reveal"><div><b>Getting around without stress</b><span>Airport train, subway and ski buses first. Then private cars. Then, if you drive, the snow-road rules most visitors never hear about.</span></div></li>
-      <li class="reveal"><div><b>Where to stay, and why</b><span>Odori, Sapporo Station, Susukino and Niseko, explained in plain words.</span></div></li>
-      <li class="reveal"><div><b>Our favourite winter moments</b><span>Ningle Terrace, Shiroi Koibito Park, Château Furano and the penguins.</span></div></li>
-      <li class="reveal"><div><b>The crab guide</b><span>King, snow, hairy and hanasaki crab with photos, plus how to order without a shock at the till.</span></div></li>
-      <li class="reveal"><div><b>Eat like a local</b><span>Soup curry, miso ramen, jingisukan and the markets, each with a Google Maps link.</span></div></li>
-      <li class="reveal"><div><b>Day trips and ready-made plans</b><span>Otaru, Yoichi, Biei and Furano, plus 3, 5 and 7-day plans you can just follow.</span></div></li>
-    </ol>
-    <div class="pick reveal"><b>Our pick:</b> if you try only one crab properly, make it hairy crab (kegani). The pack shows you where.</div>
+    <div class="pick reveal"><b>Our pick:</b> if you try only one crab properly, make it hairy crab. The pack shows you where.</div>
   </div>
 </section>
 
-<section style="background:#fff">
-  <div class="wrap split">
-    <div class="reveal">
-      <div class="eyebrow">Safety first</div>
-      <h2>The little things that keep you safe</h2>
-      <p class="lead">Like the red-and-white arrows above Hokkaido's roads. They mark where the road ends when snow hides it. Stay inside them.</p>
-      <ul class="checks">
-        <li>When it gets dark, and how to plan around it</li>
-        <li>What to wear on ice (and where to buy grips)</li>
-        <li>Storm buffers, last trains, New Year closures</li>
+<section class="why">
+  <div class="wrap">
+    <div class="label reveal"><b>04</b> / 06 · Why this pack</div>
+    <h2 class="reveal">Small details that <em>save your trip</em></h2>
+    <div class="grid2">
+      <div class="feat">
+        <div class="f reveal"><i>i.</i><div><h3>Checked this winter</h3><p>Every time, price and date was checked in December 2026.</p></div></div>
+        <div class="f reveal"><i>ii.</i><div><h3>Easy on the eyes</h3><p>Big text, short points, a photo on almost every page.</p></div></div>
+        <div class="f reveal"><i>iii.</i><div><h3>Safety, said plainly</h3><p>Like the red-and-white arrows above Hokkaido's roads: they show where the road ends when snow hides it.</p></div></div>
+        <div class="f reveal"><i>iv.</i><div><h3>Tap to go</h3><p>Every restaurant and market has a Google Maps link.</p></div></div>
+      </div>
+      <div class="shot reveal"><img src="img/arrows.jpg" alt="Red and white arrow signs above a snowy Hokkaido road" loading="lazy"><span>Stay inside the arrows. Beyond them there can be a ditch you can't see.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="label reveal" style="justify-content:center"><b>05</b> / 06 · Get it</div>
+    <h2 class="reveal" style="text-align:center">Make this winter <em>the one you remember</em></h2>
+    <div class="card reveal">
+      <div class="kick">Hokkaido in Winter · The Trip Pack</div>
+      <div class="amt"><sup>US$</sup>5.80</div>
+      <div style="color:var(--mute)">One-time price · yours to keep</div>
+      <ul>
+        <li>60-page PDF, A5, big easy-to-read text</li>
+        <li>100+ HD photos</li>
+        <li>3, 5 and 7-day plans you can just follow</li>
+        <li>Google Maps link for every place to eat</li>
+        <li>Reads offline on your phone, or print it</li>
       </ul>
+      <a class="btn" data-buy href="#">Get the Trip Pack</a>
+      <div class="fine">Instant download, and we email you the link too. Digital product: all sales are final and non-refundable.</div>
     </div>
-    <img class="reveal" src="img/arrows.jpg" alt="Red and white arrow signs above a snowy Hokkaido road marking the road edge" loading="lazy">
   </div>
 </section>
 
-<section class="final">
-  <div class="wrap reveal">
-    <h2>Make this winter the one you remember</h2>
-    <p class="lead">One PDF. Every detail checked. Yours for less than a coffee in Sapporo.</p>
-    <div class="price">US$4.99</div>
-    <a class="buy" data-buy href="#">Get the Trip Pack</a>
-    <div class="faq" style="text-align:left">
-      <details><summary>What do I get?</summary><p>A PDF trip pack (A5 size, big text) you can read on your phone or print. Download it right after checkout.</p></details>
-      <details><summary>Is it up to date?</summary><p>Yes, every opening time, price and date in it was checked in December 2026 for this winter.</p></details>
-      <details><summary>Do I need internet to read it?</summary><p>No. Once it's downloaded, it opens offline.</p></details>
+<section>
+  <div class="wrap">
+    <div class="label reveal"><b>06</b> / 06 · Questions</div>
+    <h2 class="reveal">Good <em>to know</em></h2>
+    <div class="faq">
+      <details><summary>How do I get the PDF?</summary><p>Right after checkout you can download it, and we email you the download link so you can find it again anytime.</p></details>
+      <details><summary>Do I need internet to read it?</summary><p>No. Save it to your phone once, and it opens offline.</p></details>
+      <details><summary>Is it up to date?</summary><p>Yes. Every opening time, price and date in it was checked in December 2026 for this winter.</p></details>
+      <details><summary>Can I get a refund?</summary><p>Because it's a digital download you get instantly, all sales are final. If you have any trouble downloading, DM us on Instagram @japanbystation and we'll help.</p></details>
     </div>
+  </div>
+</section>
+
+<section class="close">
+  <img src="img/m_night.jpg" alt="Snowy street with warm shop lights at night in Hokkaido" loading="lazy">
+  <div class="wrap">
+    <h2 class="reveal">The snow is <em>already falling</em></h2>
+    <p class="lead reveal" style="margin:0 auto 30px">Plan it tonight. Enjoy it calmly.</p>
+    <div class="reveal"><a class="btn" data-buy href="#price">Get the Trip Pack <small>US$5.80</small></a></div>
   </div>
 </section>
 
 <footer>
   Japan by Station is an independent travel guide. Some links in the pack are affiliate links: if you book through them we may earn a small commission at no extra cost to you.<br><br>
-  Photos: Pexels; "Kegani Kushiro" by Midori, CC BY 3.0; "Otaru Canal Cruise (20240223)" by Fumikas Sagisavas, CC0; "Nikka Whisky Yoichi Distillery. Still House" by さかおり, CC BY-SA 4.0; "Snow poles in Japan" by MiNe, CC BY 2.0 (all via Wikimedia Commons).<br><br>
+  Photos: Pexels; via Wikimedia Commons: "Sapporo White Illumination 2016" by Sorah Fukumori, CC BY 3.0; "Boiled Echizen crab (snow crab) male and female" by さかおり, CC BY-SA 4.0; "Otaru Canal Cruise (20240223)" by Fumikas Sagisavas, CC0; "Jozankei Onsen, January 2018 (15)" by MIKI Yoshihito, CC BY 2.0; "Snow poles in Japan" by MiNe, CC BY 2.0.<br><br>
   <a href="/">japanbystation.com</a> · <a href="https://www.instagram.com/japanbystation/">@japanbystation</a>
 </footer>
-<div class="sticky" id="sticky"><a class="buy" data-buy href="#">Get the Trip Pack <small>US$4.99</small></a></div>
+<div class="sticky" id="sticky"><a class="btn" data-buy href="#price">Get the Trip Pack <small>US$5.80</small></a></div>
 
 <script>
-var BUY = "";  // Gumroad product link, set once the product is published
-document.querySelectorAll('[data-buy]').forEach(function(a){
-  if (BUY) { a.href = BUY; } else { a.classList.add('off'); a.firstChild.textContent = 'Coming soon '; }
-});
-// snowfall
+var BUY = "https://fippystore.gumroad.com/l/hokkaido-winter";  // Gumroad product link
+document.querySelectorAll('[data-buy]').forEach(function(a){ if (BUY) { a.href = BUY; } });
 (function(){
-  var c=document.getElementById('snow'),x=c.getContext('2d'),W,H,f=[],R=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function rs(){W=c.width=innerWidth*devicePixelRatio;H=c.height=innerHeight*devicePixelRatio;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'}
+  var c=document.getElementById('snow'),x=c.getContext('2d'),W,H,f=[],R=matchMedia('(prefers-reduced-motion: reduce)').matches,d=devicePixelRatio||1;
+  function rs(){W=c.width=innerWidth*d;H=c.height=innerHeight*d;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'}
   rs();addEventListener('resize',rs);
-  var n=Math.min(140,Math.round(innerWidth/7));
-  for(var i=0;i<n;i++)f.push({x:Math.random(),y:Math.random(),r:Math.random()*2.4+.6,s:Math.random()*.0009+.0004,w:Math.random()*6.28,o:Math.random()*.5+.35});
-  function d(){x.clearRect(0,0,W,H);
+  var n=Math.min(130,Math.round(innerWidth/8));
+  for(var i=0;i<n;i++)f.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.5,s:Math.random()*.0008+.0003,w:Math.random()*6.28,o:Math.random()*.45+.3});
+  function draw(){x.clearRect(0,0,W,H);
     for(var i=0;i<f.length;i++){var p=f[i];p.y+=p.s;p.w+=.01;p.x+=Math.sin(p.w)*.0004;if(p.y>1.02){p.y=-.02;p.x=Math.random()}
-      x.beginPath();x.arc(p.x*W,p.y*H,p.r*devicePixelRatio,0,6.283);x.fillStyle='rgba(255,255,255,'+p.o+')';x.fill()}
-    if(!R)requestAnimationFrame(d)}
-  d();
+      x.beginPath();x.arc(p.x*W,p.y*H,p.r*d,0,6.283);x.fillStyle='rgba(255,255,255,'+p.o+')';x.fill()}
+    if(!R)requestAnimationFrame(draw)}
+  draw();
 })();
-// reveal on scroll
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
-document.querySelectorAll('.reveal,.pg').forEach(function(el){io.observe(el)});
-// sticky buy button on phones, after the hero
-var hero=document.querySelector('.hero'),st=document.getElementById('sticky'),fin=document.querySelector('.final');
-addEventListener('scroll',function(){var a=hero.getBoundingClientRect().bottom<0,b=fin.getBoundingClientRect().top<innerHeight;st.classList.toggle('show',a&&!b)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+(function(){
+  var s=document.getElementById('strip'),pgs=[].slice.call(s.children),cap=document.getElementById('cap'),cnt=document.getElementById('count'),cur=-1;
+  function mark(){var mid=s.scrollLeft+s.clientWidth/2,best=0,bd=1e9;
+    pgs.forEach(function(p,i){var c=p.offsetLeft+p.offsetWidth/2,dd=Math.abs(c-mid);if(dd<bd){bd=dd;best=i}});
+    if(best!==cur){pgs.forEach(function(p,i){p.classList.toggle('cur',i===best)});cur=best;cap.textContent=pgs[best].dataset.cap;cnt.textContent=(best+1)+' / '+pgs.length}}
+  function go(i){i=Math.max(0,Math.min(pgs.length-1,i));var p=pgs[i];s.scrollTo({left:p.offsetLeft-(s.clientWidth-p.offsetWidth)/2,behavior:'smooth'})}
+  s.addEventListener('scroll',function(){requestAnimationFrame(mark)},{passive:true});
+  document.getElementById('prev').onclick=function(){go(cur-1)};document.getElementById('next').onclick=function(){go(cur+1)};
+  pgs.forEach(function(p,i){p.addEventListener('click',function(){go(i)})});
+  mark();
+})();
+var hero=document.querySelector('.hero'),st=document.getElementById('sticky'),hide=[document.getElementById('price'),document.querySelector('.close')];
+addEventListener('scroll',function(){var a=hero.getBoundingClientRect().bottom<0,b=hide.some(function(el){var r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0});st.classList.toggle('show',a&&!b)},{passive:true});
 </script>
 </body>
 </html>
