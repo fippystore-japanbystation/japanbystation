@@ -1,0 +1,211 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "hokkaido-rail-pass-when-it-pays",
+ "keyword": "RAILPASS",
+ "guide": "hokkaido-rail-pass-which-one-pays",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "Skip the pass",
+  "Sapporo–Furano",
+  "day one"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Otaru",
+  "Asahikawa",
+  "Furano",
+  "Hokkaido"
+ ],
+ "promise": "Hokkaido rail passes this winter: Sapporo + Otaru + airport only → skip (airport ¥1,230, Otaru ¥800 each way, ~¥4,000, tap Suica); Asahikawa or Furano day trip → Sapporo–Furano Area Pass ¥11,000 for 4 days bought ahead (Sapporo–Asahikawa ¥5,440 each way, + airport = over ¥13,000); since March 2026 every JR Hokkaido limited express is reserved-only, book all seats at Sapporo on day one, passport needed.",
+ "hook_type": "QUESTION → WHEN IT PAYS (price-choice)",
+ "opening_type": "a question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Hokkaido by train:",
+   "when the pass",
+   "pays off"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido by train:|when the pass|pays off",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "mint",
+  "clip": "hp_41306842.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hr_train.mp4"
+    ],
+    [
+     "hp_37821077.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hokkaido by train this winter? Here's when the pass pays.",
+     "Hokkaido by train this winter? Here's when the pass pays."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hp_35837219.jpg"
+    ],
+    [
+     "hp_35837235.jpg"
+    ],
+    [
+     "hr_canal.mp4"
+    ],
+    [
+     "hp_39083416.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: just Sapporo, Otaru and the airport? Skip the pass.",
+     "One: just Sapporo, Otaru and the airport? Skip the pass."
+    ],
+    [
+     "The airport train is one thousand two hundred thirty yen, and Otaru is eight hundred, each way.",
+     "The airport train is ¥1,230, and Otaru is ¥800, each way."
+    ],
+    [
+     "That's about four thousand yen for all of it, so just tap a Suica card.",
+     "That's about ¥4,000 for all of it, so just tap a Suica card."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Sapporo and Otaru only: skip it",
+    "small": "about ¥4,000 by IC card"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hp_41306842.jpg"
+    ],
+    [
+     "hp_41306871.jpg"
+    ],
+    [
+     "hp_41306984.jpg"
+    ],
+    [
+     "hp_31090876.jpg"
+    ],
+    [
+     "hp_41306872.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: going to Asahikawa or Furano? Get the Sapporo–Furano pass.",
+     "Two: going to Asahikawa or Furano? Get the Sapporo–Furano pass."
+    ],
+    [
+     "Sapporo to Asahikawa is five thousand four hundred forty yen each way by express.",
+     "Sapporo to Asahikawa is ¥5,440 each way by express."
+    ],
+    [
+     "With the airport train, that's over thirteen thousand.",
+     "With the airport train, that's over ¥13,000."
+    ],
+    [
+     "The pass is eleven thousand for four days in a row, bought before you arrive.",
+     "The pass is ¥11,000 for 4 days in a row, bought before you arrive."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Asahikawa or Furano: get it",
+    "small": "4-day pass ¥11,000"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hp_40016535.jpg"
+    ],
+    [
+     "hp_35837242.jpg"
+    ],
+    [
+     "hp_32970318.jpg"
+    ],
+    [
+     "hp_31415386.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: book all your seats on day one.",
+     "Three: book all your seats on day one."
+    ],
+    [
+     "Since March, every express train in Hokkaido has reserved seats only.",
+     "Since March, every express train in Hokkaido has reserved seats only."
+    ],
+    [
+     "Seats are free with the pass, so book every trip at Sapporo Station on your first day.",
+     "Seats are free with the pass, so book every trip at Sapporo Station on your first day."
+    ],
+    [
+     "Bring your passport: the pass is for foreign visitors only.",
+     "Bring your passport: the pass is for foreign visitors only."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "3",
+    "title": "Book every seat on day one",
+    "small": "express trains: reserved only"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hr_night.mp4"
+    ],
+    [
+     "hr_night2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido rail pass guide.",
+     "Comment DM for our full Hokkaido rail pass guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hokkaido by train this winter: when the ¥11,000 pass pays off 🚆❄️\nHokkaido this winter\n\n1️⃣ Only Sapporo, Otaru and the airport? Skip the pass\nAirport train ¥1,230, Sapporo–Otaru ¥800, each way. About ¥4,000 for all of it: just tap Suica (it works on the airport and Otaru trains).\n\n2️⃣ Asahikawa or Furano? Get the Sapporo–Furano Area Pass\nSapporo–Asahikawa is ¥5,440 each way by express. Add the airport train and you're over ¥13,000. The pass: 4 days in a row, ¥11,000 bought before you arrive (¥12,000 at the station).\n\n3️⃣ Book every seat on day one\nSince March 2026 every JR Hokkaido express train is reserved seats only. Seats are free with the pass: book all your trips at Sapporo Station on your first day. Passport needed, foreign visitors only.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Hokkaido rail pass guide (the Hakodate maths, the Noboribetsu pass, what's not covered, and what to do when a train is full).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels.\n\n#Hokkaido #HokkaidoRailPass #Sapporo #Asahikawa #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

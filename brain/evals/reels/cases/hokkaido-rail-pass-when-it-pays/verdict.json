@@ -1,0 +1,11 @@
+{
+ "slug": "hokkaido-rail-pass-when-it-pays",
+ "spec": "reel/specs/hokkaido-rail-pass-when-it-pays.json",
+ "video": "reel/out/hokkaido-rail-pass-when-it-pays.mp4",
+ "why_in_set": "v3 run 11 Dec ~21:00 MYT: Hokkaido winter price-choice topic (new: which JR pass pays), NEW page hokkaido-rail-pass-which-one-pays",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "checked every 2 s: snowy JR Hokkaido rail yard with an H100 train (hook), plane at snowy New Chitose (airport), JR Hokkaido 733 airport-type train in snow (airport train fare), Otaru canal in snow (Otaru), Otaru Station platform at night (tap Suica), green and blue limited expresses + H100 at Asahikawa Station (Asahikawa fares), red DMU in a snowy Hokkaido station (pass days), Hakodate platform with an express (book seats), JR clock in snow, Sapporo city at dusk (book at Sapporo), night train at Otaru (passport), Sapporo snowy night street (ending). Three near-identical Asahikawa photos cut to one."},
+  "J2 facts checked this run": {"pass": true, "why": "JR Hokkaido rail pass page (opened this run): Sapporo–Furano Area Pass ¥11,000 ahead / ¥12,000 station, 4 consecutive days, area incl. airport/Otaru/Furano/Biei/Asahikawa, non-Japanese passport only; Ekitan Kamui: Sapporo–Asahikawa ¥5,440 reserved; WaTabi (Jul 2026): Sapporo–Otaru ¥800; Hokkaido Shimbun: all limited expresses all-reserved from the March 2026 timetable; JR Hokkaido airport page: Suica/Kitaca OK airport–Sapporo–Otaru; airport ¥1,230 from facts.md (JR Hokkaido, 25 Nov)."},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "only small travellers at a distance on the Hakodate platform; no faces close"}
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "shin-osaka-bullet-train-to-your-hotel",
+ "spec": "reel/specs/shin-osaka-bullet-train-to-your-hotel.json",
+ "video": "reel/out/shin-osaka-bullet-train-to-your-hotel.mp4",
+ "why_in_set": "v3 run 11 Dec ~21:00 MYT: Osaka station topic with a concrete pain (arriving by Shinkansen), remake of the archived mistakes-3 idea with a new angle (by hotel area); page shin-osaka-vs-osaka-station (585 search impressions)",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "checked every 1–2 s: N700 arriving at a Nozomi/Hikari platform (hook), Shinkansen central gate + N700 at the platform (Shin-Osaka), Osaka Station City with a JR train (Osaka Station/Umeda), Shinkansen south gate (going home), JR transfer gate + platforms 7/8 (JR one stop), Osaka Station concourse and roof (Osaka Station), Midosuji 30000 train (red subway), Namba Midosuji platform, Namba streets at night (Namba), Shin-Osaka Midosuji platform (follow the signs), Dotonbori canal + Osaka skyline (ending)."},
+  "J2 facts checked this run": {"pass": true, "why": "Ekitan (opened this run): Shin-Osaka→Osaka-Umeda JR ¥180 via Osaka; Shin-Osaka→Namba Midosuji ¥290, 0 changes; JR-only route to JR Namba 2 transfers, 31–34 min; Shin-Osaka→Tennoji Midosuji 22 min (Namba is before Tennoji → 'under 20 minutes'). 4 min / Osaka City Zone ticket rule from our page sources (JR West, 3 Dec) — stable rule."},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "platform and street people at a distance or from behind only"}
+ }
+}

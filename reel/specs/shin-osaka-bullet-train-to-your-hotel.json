@@ -1,0 +1,213 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shin-osaka-bullet-train-to-your-hotel",
+ "keyword": "SHINOSAKA",
+ "guide": "shin-osaka-vs-osaka-station",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "Shin-Osaka",
+  "one stop",
+  "red subway"
+ ],
+ "pronounce": [
+  "Shin-Osaka",
+  "Umeda",
+  "Namba",
+  "Midosuji"
+ ],
+ "promise": "Bullet train to Osaka: you arrive at Shin-Osaka, not Osaka Station; for Umeda take any JR local or rapid one stop (4 min, ¥180, covered by a regular JR ticket from Tokyo, skip the limited expresses); for Namba take the red Midosuji Line, no change, under 20 min, ¥290, faster than JR even with a JR Pass.",
+ "hook_type": "QUESTION/PROBLEM → HOW",
+ "opening_type": "a question",
+ "series": "Osaka things to know",
+ "hook": {
+  "tag": "OSAKA THINGS TO KNOW",
+  "lines": [
+   "Bullet train to Osaka:",
+   "the easy way",
+   "to your hotel"
+  ]
+ },
+ "cover": {
+  "title": "Bullet train to Osaka:|the easy way|to your hotel",
+  "category": "OSAKA THINGS TO KNOW",
+  "color": "sky",
+  "clip": "so_hook.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "so_hook.mp4"
+    ],
+    [
+     "so_p36820227.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Bullet train to Osaka? Here's the easy way to your hotel.",
+     "Bullet train to Osaka? Here's the easy way to your hotel."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "so_c_central.jpg"
+    ],
+    [
+     "so_arr.mp4"
+    ],
+    [
+     "so_osk.mp4"
+    ],
+    [
+     "so_c_south.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: you get off at Shin-Osaka, not Osaka Station.",
+     "One: you get off at Shin-Osaka, not Osaka Station."
+    ],
+    [
+     "Every bullet train stops there. Osaka Station, in Umeda, is one more stop on a regular train.",
+     "Every bullet train stops there. Osaka Station, in Umeda, is one more stop on a regular train."
+    ],
+    [
+     "So going home, type Shin-Osaka into your map.",
+     "So going home, type Shin-Osaka into your map."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "You get off at Shin-Osaka",
+    "small": "not Osaka Station"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "so_c_transfer.jpg"
+    ],
+    [
+     "so_c_home78.jpg"
+    ],
+    [
+     "so_p9601570.jpg"
+    ],
+    [
+     "so_p9601565.jpg"
+    ],
+    [
+     "so_p9601572.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: hotel near Osaka Station? Take JR, one stop.",
+     "Two: hotel near Osaka Station? Take JR, one stop."
+    ],
+    [
+     "Use the JR transfer gate, then any local or rapid train to Osaka.",
+     "Use the JR transfer gate, then any local or rapid train to Osaka."
+    ],
+    [
+     "Four minutes, one hundred eighty yen, and a JR ticket from Tokyo already covers it.",
+     "4 minutes, ¥180, and a JR ticket from Tokyo already covers it."
+    ],
+    [
+     "Skip the HARUKA and other limited expresses: they cost extra.",
+     "Skip the HARUKA and other limited expresses: they cost extra."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Umeda: JR, one stop",
+    "small": "4 min, ¥180"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "so_c_30000.jpg"
+    ],
+    [
+     "so_c_nambaplat.jpg"
+    ],
+    [
+     "so_namba.mp4"
+    ],
+    [
+     "so_nambab.mp4"
+    ],
+    [
+     "so_c_metroplat.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: hotel in Namba? Take the red subway.",
+     "Three: hotel in Namba? Take the red subway."
+    ],
+    [
+     "The Midosuji Line goes straight there in under twenty minutes, for two hundred ninety yen.",
+     "The Midosuji Line goes straight there in under 20 minutes, for ¥290."
+    ],
+    [
+     "It beats the JR-only way, even with a JR Pass.",
+     "It beats the JR-only way, even with a JR Pass."
+    ],
+    [
+     "After the bullet train gates, follow the red subway signs.",
+     "After the bullet train gates, follow the red subway signs."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Namba: the red subway",
+    "small": "no change, ¥290"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "so_doto.mp4"
+    ],
+    [
+     "so_oskb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shin-Osaka guide.",
+     "Comment DM for our full Shin-Osaka guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Bullet train to Osaka: the easy way to your hotel 🚄🏨\nOsaka things to know\n\n1️⃣ You get off at Shin-Osaka, not Osaka Station\nEvery bullet train stops at Shin-Osaka. Osaka Station (the Umeda area) is one more stop on a regular JR train. Going home? Type Shin-Osaka into your map, not Osaka.\n\n2️⃣ Hotel near Osaka Station / Umeda? JR, one stop\nJR transfer gate, then any local or rapid train to Osaka: 4 min, ¥180. A JR ticket from Tokyo already covers it. Skip the HARUKA and other limited expresses (they cost extra).\n\n3️⃣ Hotel in Namba? The red subway\nMidosuji Line, no change, under 20 min, ¥290. It beats the JR-only way (2 changes), even with a JR Pass. After the bullet train gates, follow the red subway signs.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Shin-Osaka guide (which gate to use, the Kyoto train from Shin-Osaka, and where to sleep before an early bullet train).\n➕ Follow us for more Osaka tips.\n\n📷🎥 Photos via Wikimedia Commons: Mister0124 (CC BY-SA 4.0), MaedaAkihiko (CC BY-SA 4.0 / CC0), S5A-0043 (CC BY 2.0), そらみみ (CC BY-SA 4.0). Photos and video clips: Pexels.\n\n#Osaka #ShinOsaka #Shinkansen #JapanTravel #OsakaTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}
