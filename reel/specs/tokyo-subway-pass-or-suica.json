@@ -1,0 +1,219 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "tokyo-subway-pass-or-suica",
+ "keyword": "SUICA",
+ "guide": "tokyo-ic-card-or-subway-pass",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "Suica",
+  "JR",
+  "three"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Shibuya",
+  "Ueno",
+  "Asakusa",
+  "Ginza",
+  "Narita",
+  "Haneda",
+  "Toei",
+  "Yamanote"
+ ],
+ "promise": "Suica or the Tokyo Subway Ticket: get a Suica/PASMO first (Welcome Suica at Narita/Haneda T3, no deposit, 28 days, balance not refunded); the pass covers Tokyo Metro + Toei only, not JR (Yamanote loop is JR); it pays off at about 3 subway rides a day (72 h ¥2,000 ≈ ¥667/day; IC fares ¥178–¥252 for most rides). Sources checked 11 Dec 2026: Tokyo Metro ticket + fare pages, JR East Welcome Suica page.",
+ "hook_type": "QUESTION → HOW (v3)",
+ "opening_type": "a direct question",
+ "series": "Tokyo first trip",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "Tokyo trains:",
+   "Suica or",
+   "the subway pass?"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo trains:|Suica or|the subway pass?",
+  "category": "TOKYO FIRST TRIP",
+  "color": "mint",
+  "clip": "tm_41206980.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tm_41206980.mp4"
+    ],
+    [
+     "tm_c_yam2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Suica or the Tokyo subway pass? Here's the easy way to pick.",
+     "Suica or the Tokyo subway pass? Here's the easy way to pick."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tm_c_gate2.jpg"
+    ],
+    [
+     "tm_c_ginza2.jpg"
+    ],
+    [
+     "tm_c_wsuica.jpg"
+    ],
+    [
+     "tm_c_wsuica_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: start with a Suica or PASMO card.",
+     "One: start with a Suica or PASMO card."
+    ],
+    [
+     "Tap it on every train, subway and bus in Tokyo.",
+     "Tap it on every train, subway and bus in Tokyo."
+    ],
+    [
+     "Visitors can buy a Welcome Suica at Narita or Haneda: no deposit, and it works for twenty-eight days.",
+     "Visitors can buy a Welcome Suica at Narita or Haneda: no deposit, and it works for 28 days."
+    ],
+    [
+     "Leftover money isn't refunded, so load a little at a time.",
+     "Leftover money isn't refunded, so load a little at a time."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Get a Suica first",
+    "small": "Welcome Suica: no deposit, 28 days"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tm_c_72h.jpg"
+    ],
+    [
+     "tm_c_ginza1.jpg"
+    ],
+    [
+     "tm_c_yam3.jpg"
+    ],
+    [
+     "tm_c_yam1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the subway pass doesn't cover J R.",
+     "Two: the subway pass doesn't cover JR."
+    ],
+    [
+     "It's for Tokyo Metro and Toei lines only.",
+     "It's for Tokyo Metro and Toei lines only."
+    ],
+    [
+     "The green Yamanote loop through Shinjuku, Shibuya and Ueno is J R.",
+     "The green Yamanote loop through Shinjuku, Shibuya and Ueno is JR."
+    ],
+    [
+     "If your hotel is by a J R station, you'll mostly pay with your Suica anyway.",
+     "If your hotel is by a JR station, you'll mostly pay with your Suica anyway."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "The pass skips JR",
+    "small": "Yamanote Line not included"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tm_c_72h_c.jpg"
+    ],
+    [
+     "tm_c_maru.jpg"
+    ],
+    [
+     "tm_c_toei.jpg"
+    ],
+    [
+     "tm_p36698833.jpg"
+    ],
+    [
+     "tm_c_asaplat.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the pass pays off at about three subway rides a day.",
+     "Three: the pass pays off at about 3 subway rides a day."
+    ],
+    [
+     "The seventy-two hour ticket is two thousand yen, about six hundred sixty-seven a day.",
+     "The 72-hour ticket is ¥2,000, about ¥667 a day."
+    ],
+    [
+     "Most subway rides cost one seventy-eight to two fifty-two yen by card.",
+     "Most subway rides cost ¥178 to ¥252 by card."
+    ],
+    [
+     "Staying in Asakusa or Ginza and out all day? Then buy it.",
+     "Staying in Asakusa or Ginza and out all day? Then buy it."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Pass: 3+ rides a day",
+    "small": "72 h ¥2,000 ≈ ¥667 a day"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tm_38214997b.mp4"
+    ],
+    [
+     "tm_38214997.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo trains guide.",
+     "Comment DM for our full Tokyo trains guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo trains: Suica or the ¥2,000 subway pass? 🚇💳\nTokyo first trip\n\n1️⃣ Start with a Suica or PASMO\nTap it on every train, subway and bus. Visitors can buy a Welcome Suica at Narita or Haneda: no deposit, works for 28 days. Leftover money isn't refunded, so load a little at a time.\n\n2️⃣ The subway pass doesn't cover JR\nIt's for Tokyo Metro and Toei lines only. The green Yamanote loop through Shinjuku, Shibuya and Ueno is JR. Hotel by a JR station? You'll mostly use your Suica anyway.\n\n3️⃣ It pays off at about 3 subway rides a day\n72 hours = ¥2,000, about ¥667 a day. Most subway rides are ¥178–¥252 by card. Staying in Asakusa or Ginza and out all day? Buy it.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Tokyo trains guide (why the same trip costs less on the subway, Suica on your phone, and Tokyo's last old tram).\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons: MaedaAkihiko (CC BY-SA 4.0), Ravi Dwivedi (CC BY-SA 4.0), Kanesue (CC BY 4.0), S5A-0043 (CC BY 4.0), Vlchang (CC BY-SA 4.0), Cheng-en Cheng (CC BY-SA 2.0). Other photos and video clips: Pexels.\n\n#Tokyo #TokyoTravel #Suica #TokyoMetro #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

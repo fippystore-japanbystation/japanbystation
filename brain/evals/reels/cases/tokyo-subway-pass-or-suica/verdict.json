@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-subway-pass-or-suica",
+ "spec": "reel/specs/tokyo-subway-pass-or-suica.json",
+ "video": "reel/out/tokyo-subway-pass-or-suica.mp4",
+ "why_in_set": "v3 run 11 Dec ~10:00 MYT: Tokyo price-choice (proven format), page tokyo-ic-card-or-subway-pass; engagement/how-to, not booking-type",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo station concourse, Tokyo Metro gates, Welcome Suica card, Tokyo Subway 72-hour ticket, Ginza/Toei subway trains, green Yamanote E235 at Shibuya, subway map, Asakusa Ginza Line platform)": {
+   "pass": true,
+   "why": "checked every 3 s; non-Tokyo Pexels clips (17371342 Keihan/Fukuoka poster, 39685624 Mexico turnstile) left out; close-up commuter clip 6574291 removed from the hook"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Tokyo Metro Tokyo Subway Ticket page (¥1,000/1,500/2,000, Metro + Toei), Tokyo Metro regular fares (IC ¥178/209/252…), JR East Welcome Suica page (no deposit, 28 days, no refund, sold at Narita/Haneda T3)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "map photo shows hands only; station people at a distance"
+  }
+ }
+}

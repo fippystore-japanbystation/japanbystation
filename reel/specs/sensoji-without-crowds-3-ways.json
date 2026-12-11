@@ -1,0 +1,209 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sensoji-without-crowds-3-ways",
+ "keyword": "SENSOJI",
+ "guide": "sensoji-morning-or-evening",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "6:30",
+  "after dinner",
+  "for free"
+ ],
+ "pronounce": [
+  "Senso-ji",
+  "Asakusa"
+ ],
+ "promise": "Senso-ji without the crowds, 3 easy ways: go at 6:30 am (main hall opens 6:30 Oct–Mar, grounds never close, walk the shopping street before stalls open); go after dinner (gates, pagoda and hall lit sunset to about 23:00, hall shut after 17:00); see it from above for free (Asakusa Culture Tourist Information Center 8F terrace across from the big lantern gate, open to 22:00). Sources checked 11 Dec 2026: Japan47GO, JNTO, Time Out Tokyo; page facts 23 Nov 2026.",
+ "hook_type": "QUESTION → HOW (v3)",
+ "opening_type": "a direct question",
+ "series": "Tokyo things to know",
+ "hook": {
+  "tag": "TOKYO THINGS TO KNOW",
+  "lines": [
+   "Senso-ji",
+   "without the crowds:",
+   "3 easy ways"
+  ]
+ },
+ "cover": {
+  "title": "Senso-ji|without the crowds:|3 easy ways",
+  "category": "TOKYO THINGS TO KNOW",
+  "color": "sun",
+  "clip": "sj_18688462.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sj_34183481.mp4"
+    ],
+    [
+     "sj_18688462b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Want Senso-ji without the crowds? Here are three easy ways.",
+     "Want Senso-ji without the crowds? Here are 3 easy ways."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sj_p41068409.jpg"
+    ],
+    [
+     "sj_p21759449.jpg"
+    ],
+    [
+     "sj_p41068409c.jpg"
+    ],
+    [
+     "sj_37605915.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go at six thirty in the morning.",
+     "One: go at 6:30 in the morning."
+    ],
+    [
+     "From October to March, that's when the main hall opens.",
+     "From October to March, that's when the main hall opens."
+    ],
+    [
+     "The grounds never close, so you can walk the shopping street before the stalls open.",
+     "The grounds never close, so you can walk the shopping street before the stalls open."
+    ],
+    [
+     "The stalls open later, so come back in the day for snacks.",
+     "The stalls open later, so come back in the day for snacks."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Go at 6:30 am",
+    "small": "main hall opens 6:30 (Oct–Mar)"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sj_18688462.mp4"
+    ],
+    [
+     "sj_p38738804.jpg"
+    ],
+    [
+     "sj_p8508506.jpg"
+    ],
+    [
+     "sj_p25526694.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: or go after dinner.",
+     "Two: or go after dinner."
+    ],
+    [
+     "The gates, the pagoda and the main hall are lit from sunset until about eleven.",
+     "The gates, the pagoda and the main hall are lit from sunset until about 11 pm."
+    ],
+    [
+     "The day crowds have gone home, and the photos are better.",
+     "The day crowds have gone home, and the photos are better."
+    ],
+    [
+     "The hall itself shuts at five, so you only see it from outside.",
+     "The hall itself shuts at 5 pm, so you only see it from outside."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Go after dinner",
+    "small": "lit until about 11 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sj_c_ticn.jpg"
+    ],
+    [
+     "sj_c_naka1.jpg"
+    ],
+    [
+     "sj_c_naka2.jpg"
+    ],
+    [
+     "sj_p35896325.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: see it from above, for free.",
+     "Three: see it from above, for free."
+    ],
+    [
+     "The tourist center across from the big lantern gate has a terrace on the eighth floor.",
+     "The tourist center across from the big lantern gate has a terrace on the 8th floor."
+    ],
+    [
+     "From there you look straight down the shopping street to the temple.",
+     "From there you look straight down the shopping street to the temple."
+    ],
+    [
+     "It's open until ten at night, so go up before or after your walk.",
+     "It's open until 10 pm, so go up before or after your walk."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Free view from above",
+    "small": "8th floor, open to 10 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sj_30423148.mp4"
+    ],
+    [
+     "sj_p19592986.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Senso-ji guide.",
+     "Comment DM for our full Senso-ji guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Senso-ji without the crowds: 3 easy ways 🏮⛩️\nTokyo things to know\n\n1️⃣ Go at 6:30 am\nFrom October to March the main hall opens at 6:30. The grounds never close, so you can walk the shopping street before the stalls open. Come back later in the day for snacks.\n\n2️⃣ Or go after dinner\nThe gates, the pagoda and the main hall are lit from sunset until about 11 pm. The crowds have gone home. The hall itself shuts at 5 pm, so you see it from outside.\n\n3️⃣ See it from above, for free\nThe Asakusa Culture Tourist Information Center, across from the big lantern gate, has a free 8th-floor terrace, open until 10 pm. You look straight down the shopping street to the temple.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Senso-ji guide (a ¥850 miso soup breakfast nearby, the painted shutters you only see at night, and comic storytelling after dark).\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons: DXR (CC BY-SA 4.0), DarkNight0917 (CC BY-SA 4.0). Other photos and video clips: Pexels.\n\n#Sensoji #Asakusa #Tokyo #TokyoTravel #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

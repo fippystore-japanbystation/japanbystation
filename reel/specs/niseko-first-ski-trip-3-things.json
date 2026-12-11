@@ -1,0 +1,210 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "niseko-first-ski-trip-3-things",
+ "keyword": "NISEKO",
+ "guide": "niseko-first-ski-trip-from-new-chitose",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "before you fly",
+  "¥13,500",
+  "after dark"
+ ],
+ "pronounce": [
+  "Niseko",
+  "Chitose",
+  "Hirafu"
+ ],
+ "promise": "Niseko first ski trip, 3 things: book the reserved airport bus (New Chitose → Hirafu ~3.5 h, ¥6,000; English form closes noon the day before; no ski boots on board, skis in a case); check the All Mountain pass price for your dates (one pass for the four resorts; ¥12,600 now, ¥13,500 from 24 Dec; non-transferable, patrol checks); night skiing at Grand Hirafu 16:00–19:00 on 12 trails, the day ticket covers it. Sources checked 11 Dec 2026: Hokkaido Chuo Bus, niseko.ne.jp, grand-hirafu.jp.",
+ "hook_type": "QUESTION → HOW (v3)",
+ "opening_type": "a direct question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Niseko ski trip:",
+   "3 things that",
+   "make it easy"
+  ]
+ },
+ "cover": {
+  "title": "Niseko ski trip:|3 things that|make it easy",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nk_35803567.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nk_35803567.mp4"
+    ],
+    [
+     "nk_p31416900.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Skiing Niseko this winter? Three things that make it easy.",
+     "Skiing Niseko this winter? 3 things that make it easy."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_c_chuo.jpg"
+    ],
+    [
+     "nk_p31112561.jpg"
+    ],
+    [
+     "nk_c_welc.jpg"
+    ],
+    [
+     "nk_c_welc2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book the airport bus before you fly.",
+     "One: book the airport bus before you fly."
+    ],
+    [
+     "It's about three and a half hours from New Chitose Airport to Hirafu, for six thousand yen.",
+     "It's about 3.5 hours from New Chitose Airport to Hirafu, for ¥6,000."
+    ],
+    [
+     "Every seat needs a booking, and the English form closes at noon the day before.",
+     "Every seat needs a booking, and the English form closes at noon the day before."
+    ],
+    [
+     "And no ski boots on the bus: skis and boards go in a case.",
+     "And no ski boots on the bus: skis and boards go in a case."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Book the bus ahead",
+    "small": "3.5 h, ¥6,000, by noon the day before"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nk_c_gondola.jpg"
+    ],
+    [
+     "nk_c_united.jpg"
+    ],
+    [
+     "nk_35803565.mp4"
+    ],
+    [
+     "nk_c_ski18.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: check what the lift pass costs on your dates.",
+     "Two: check what the lift pass costs on your dates."
+    ],
+    [
+     "One All Mountain pass covers all four Niseko resorts.",
+     "One All Mountain pass covers all 4 Niseko resorts."
+    ],
+    [
+     "It's twelve thousand six hundred yen a day now, and thirteen thousand five hundred from Christmas Eve.",
+     "It's ¥12,600 a day now, and ¥13,500 from Christmas Eve."
+    ],
+    [
+     "Lift patrol checks the pass belongs to you, so never swap passes in your group.",
+     "Lift patrol checks the pass belongs to you, so never swap passes in your group."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "All Mountain pass",
+    "small": "¥13,500 a day from 24 Dec"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nk_30974925.mp4"
+    ],
+    [
+     "nk_30975004.mp4"
+    ],
+    [
+     "nk_30974925b.mp4"
+    ],
+    [
+     "nk_p2031687.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: save some energy for night skiing.",
+     "Three: save some energy for night skiing."
+    ],
+    [
+     "At Grand Hirafu, twelve trails stay lit from four to seven p m.",
+     "At Grand Hirafu, 12 trails stay lit from 4 to 7 pm."
+    ],
+    [
+     "Your day ticket already covers it, so there's nothing extra to buy.",
+     "Your day ticket already covers it, so there's nothing extra to buy."
+    ],
+    [
+     "It's colder after dark, so stick to runs you skied that afternoon.",
+     "It's colder after dark, so stick to runs you skied that afternoon."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Ski after dark",
+    "small": "Hirafu, 4–7 pm, same ticket"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nk_p31676525.jpg"
+    ],
+    [
+     "nk_p35837225.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Niseko guide.",
+     "Comment DM for our full Niseko guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Niseko ski trip: 3 things that make it easy ⛷️❄️\nHokkaido this winter\n\n1️⃣ Book the airport bus before you fly\nNew Chitose Airport to Hirafu takes about 3.5 hours, ¥6,000. Every seat needs a booking, and the English form closes at noon the day before. No ski boots on the bus; skis and boards go in a case.\n\n2️⃣ Check the lift pass price for your dates\nOne All Mountain pass covers all 4 Niseko resorts: ¥12,600 a day now, ¥13,500 from 24 December. Lift patrol checks the pass belongs to you, so never swap passes.\n\n3️⃣ Save energy for night skiing\nAt Grand Hirafu, 12 trails stay lit from 4 to 7 pm, and your day ticket already covers it. It's colder after dark, so stick to runs you skied that afternoon.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Niseko guide (the bus + pass deal, why multi-day passes punish a rest day, and booking dinner in peak weeks).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons: Rsa (CC BY-SA 3.0), Excellent moniteur de ski (CC BY-SA 4.0), BATACHAN (CC BY-SA 4.0), Alisterio1010 (CC BY-SA 4.0), Lasthib (CC BY-SA 3.0). Other photos and video clips: Pexels.\n\n#Niseko #Hokkaido #JapanSki #HokkaidoWinter #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "niseko-first-ski-trip-3-things",
+ "spec": "reel/specs/niseko-first-ski-trip-3-things.json",
+ "video": "reel/out/niseko-first-ski-trip-3-things.mp4",
+ "why_in_set": "v3 run 11 Dec ~10:00 MYT: Hokkaido winter (ski), new page niseko-first-ski-trip-from-new-chitose; how-to (bus/pass/night skiing), not framed as booking",
+ "judge": {
+  "J1 visuals match each sentence (Japanese ski slope + Mt Yotei hook, Hokkaido Chuo Bus in snow + road to Yotei for the bus, Hirafu Welcome Center for the stop, Hirafu gondola/Niseko aerial/slope for the pass, lit night ski trails + Niseko evening for night skiing)": {
+   "pass": true,
+   "why": "checked every 3 s. Honest note: the night-trail clips are Pexels footage from Poland (no signs visible) because no licensed Niseko night footage exists; hook clip is a Japanese resort, not confirmed Niseko"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Hokkaido Chuo Bus Niseko line page (¥6,000, 3 h 33 to Hirafu, reservations, noon deadline on the English form, no boots), niseko.ne.jp lift page (¥12,600 / ¥13,500, non-transferable, day tickets valid into night skiing), grand-hirafu.jp maps (16:00–19:00, 12 trails)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "skiers at a distance; the powder rider in the end shot wears goggles and a helmet, face not visible"
+  }
+ }
+}

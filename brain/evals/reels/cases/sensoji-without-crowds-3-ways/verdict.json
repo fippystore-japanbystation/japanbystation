@@ -1,0 +1,20 @@
+{
+ "slug": "sensoji-without-crowds-3-ways",
+ "spec": "reel/specs/sensoji-without-crowds-3-ways.json",
+ "video": "reel/out/sensoji-without-crowds-3-ways.mp4",
+ "why_in_set": "v3 run 11 Dec ~10:00 MYT: Tokyo landmark with a concrete payoff (no crowds), page sensoji-morning-or-evening; engagement, not booking-type",
+ "judge": {
+  "J1 visuals match each sentence (crowd at the pagoda for the hook, quiet Nakamise + empty main hall for the 6:30 point, lit pagoda/gates/hall at night, tourist-center building + Nakamise seen from its terrace for the free view)": {
+   "pass": true,
+   "why": "checked every 3 s on the full render; terrace sentence runs over DXR's photos taken from that terrace"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Japan47GO listing (hall opens 6:30 Oct–Mar), JNTO japan.travel spot 1691 (lit sunset to ~23:00, Nakamise 250 m), Time Out Tokyo (deck 9:00–22:00, free); hall closing 17:00 from the same listing"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds only at a distance; the close Kaminarimon crowd clip 34183486 was not used"
+  }
+ }
+}
