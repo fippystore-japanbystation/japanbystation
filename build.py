@@ -1439,6 +1439,8 @@ if os.path.isdir(os.path.join(SRC,"icons")):
 if os.path.isdir(os.path.join(SRC,"exitcards")): _sh.copytree(os.path.join(SRC,"exitcards"), os.path.join(OUT,"exitcards"), dirs_exist_ok=True)  # Ling 25 Nov: saveable "Which exit?" cheat sheets
 if os.path.isdir(os.path.join(SRC,"fonts")): _sh.copytree(os.path.join(SRC,"fonts"), os.path.join(OUT,"fonts"), dirs_exist_ok=True)
 if os.path.isdir(os.path.join(SRC,"img","cities")): _sh.copytree(os.path.join(SRC,"img","cities"), os.path.join(OUT,"img","cities"), dirs_exist_ok=True)
+# Ling 12 Dec: standalone snowy sales page for the paid Trip Pack (site/shop/<slug>/index.html + images)
+if os.path.isdir(os.path.join(SRC,"shop")): _sh.copytree(os.path.join(SRC,"shop"), os.path.join(OUT,"shop"), dirs_exist_ok=True)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:
