@@ -615,3 +615,8 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - One hotel per page, ski-focused, photo-first (hotel's official Instagram embeds + licensed photos), short captions, room table, booking button at the end.
 - Ski trips = families with KIDS or couples. Never write "skiing with parents" / "bring your parents" — Ling: it sounds strange.
 - IG promotion is indirect: start with the stay/problem (ski valet, onsen in room, night skiing), name the hotel at the end; no affiliate links in IG.
+
+## HOTEL LINKS = EXPEDIA (11 Dec)
+- Expedia Creator approved 11 Dec. Area/city hotel links ("Hotels in X on Klook") are switched to Expedia at build time (EXPEDIA map in build.py). New hotel areas: make the link in creator.expediagroup.com/app/products/link-builder (Hotel-Search?destination=Area, City, Japan) and add it to the map.
+- Klook stays for tours, tickets, passes, transfers, eSIM. Named single hotels (Windsor Toya, Risonare Tomamu, Park Hyatt Niseko) stay on Klook until checked on Expedia.
+- pack/ (paid trip packs) is gitignored: the repo is public. Never commit pack files.
