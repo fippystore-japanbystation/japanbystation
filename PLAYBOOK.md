@@ -636,3 +636,8 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - Featured first on /links; soft .packcard on every Hokkaido guide before FAQ/keep-reading. No pack links in IG/FB captions.
 - PDF source: pack/hokkaido (gitignored!) content_v6.md + photo_plan_v6.json: CONTENT=content_v6.md PLANF=photo_plan_v6.json python3 build_pack.py
 - PDF files are uploaded by Ling in the Gumroad editor (never host the paid PDF on a public URL).
+
+## HOKKAIDO FOCUS (Ling, 12 Dec 01:01) — until told otherwise
+- Hakone / Kuromon / Tokyo posts were slow on 11–12 Dec. New Reels, carousels, FB posts and guides lead with SAPPORO / HOKKAIDO, especially WHAT TO EAT (soup curry, miso ramen, jingisukan, seafood bowls, crab, zangi, sweets, markets), plus Otaru, Furano/Biei, Niseko, Asahiyama, Jozankei, Yoichi.
+- No beef-centred content for now (Kobe beef Reel moved to "parked"). A passing mention inside a wider food post is fine; never make beef the topic.
+- Queue order (12 Dec): Hokkaido Reels first (food first), Hokkaido FB posts order 0.10–0.25. Keep new Hokkaido items at the front.
