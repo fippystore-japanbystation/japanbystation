@@ -213,35 +213,37 @@ pages["credits.html"]=(head("Photo credits","Credits and licences for the photos
 # main site (the home page already lists the cities). Standalone page: no site nav, no footer, no Hungry button.
 # TRIP_PACK_URL stays empty until the Gumroad product exists; the pack button only shows once it is set.
 TRIP_PACK_URL=""
-def _lb(href,title,sub="",cls="",ext=True):
+def _lb(href,title,sub="",cls="",ext=True,ic=""):
     rel=' target="_blank" rel="sponsored noopener"' if ext else ''
-    return (f'<a class="lb {cls}" href="{href}"{rel}><span class="lbt"><b>{title}</b>'+(f'<i>{sub}</i>' if sub else '')
-            +'</span><span class="lba" aria-hidden="true">&rsaquo;</span></a>')
-_LB_CSS=("<style>html,body{background:#f6f7f9!important}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important;color:#1d2430}"
- ".lbw{max-width:440px;margin:0 auto;padding:40px 20px 36px;text-align:center}"
- ".lbw .lg{width:72px;height:72px;border-radius:50%;display:block;margin:0 auto 12px}"
- ".lbw h1{font-size:22px;margin:0;font-weight:700;letter-spacing:-.01em;color:#1d2430}"
- ".lbw .lead{font-size:15px;line-height:1.45;color:#5d6675;margin:6px 0 26px}"
- ".lbw a.lb{display:flex!important;align-items:center!important;justify-content:space-between!important;width:auto!important;text-align:left!important;"
- "background:#fff!important;color:#1d2430!important;border:1px solid #e3e6eb!important;border-radius:14px!important;padding:16px 18px!important;margin:0 0 12px!important;"
- "box-shadow:0 1px 2px rgba(16,24,40,.05)!important;text-decoration:none!important;font-weight:400!important;transition:transform .1s}"
+    return (f'<a class="lb {cls}" href="{href}"{rel}><span class="lbi" aria-hidden="true">{ic}</span><span class="lbt"><b>{title}</b>'
+            +(f'<i>{sub}</i>' if sub else '')+'</span></a>')
+# v3 (Ling 22:34): soft green background that stands out, guides first, lively descriptions, an icon on every button.
+_LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 100%)!important;min-height:100%}"
+ "body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important;color:#1f2a24}"
+ ".lbw{max-width:440px;margin:0 auto;padding:30px 18px 28px;text-align:center}"
+ ".lbw .lg{width:76px;height:76px;border-radius:50%;display:block;margin:0 auto 10px;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}"
+ ".lbw h1{font-size:23px;margin:0;font-weight:800;color:#163a26}"
+ ".lbw .lead{font-size:15px;line-height:1.4;color:#2f5a41;margin:4px 0 20px}"
+ ".lbw a.lb{display:flex!important;align-items:center!important;gap:12px;width:auto!important;text-align:left!important;"
+ "background:#fff!important;color:#1f2a24!important;border:2.5px solid #163a26!important;border-radius:22px!important;padding:10px 14px 10px 10px!important;margin:0 0 13px!important;"
+ "box-shadow:4px 4px 0 #163a26!important;text-decoration:none!important;font-weight:400!important}"
  ".lbw a.lb::after,.lbw a.lb::before{content:none!important;display:none!important}"
- ".lbw a.lb:active{transform:scale(.98)}"
- ".lbw .lbt b{display:block;font-size:17px;font-weight:600;color:#1d2430}.lbw .lbt i{display:block;font-style:normal;font-size:13.5px;color:#6b7482;margin-top:2px}"
- ".lbw .lba{font-size:26px;color:#c8553d;line-height:1;margin-left:12px}"
- ".lbw a.lb.pack{background:#fff8e6!important;border-color:#f1d48a!important}"
- ".lbw a.lb.main{background:#1d2430!important;border-color:#1d2430!important}.lbw a.lb.main b{color:#fff}.lbw a.lb.main i{color:#c9ced6}.lbw a.lb.main .lba{color:#fff}"
- ".lbw .gap{height:14px}.lbw .fine{font-size:12.5px;color:#8a919c;margin-top:22px;line-height:1.5}.lbw .fine a{color:#5d6675}</style>")
-_lb_pack=(_lb(TRIP_PACK_URL,"Hokkaido in Winter: The Trip Pack","42-page PDF with day plans · RM49",cls="pack") if TRIP_PACK_URL else "")
-_links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="72" height="72">'
- +'<h1>Japan by Station</h1><p class="lead">Checked Japan travel tips. The sites we use to book:</p>'
- +_lb("https://expedia.com/affiliate/hfHYLXQ","Hotels in Japan","Compare prices on Expedia")
- +_lb("https://www.klook.com/en-US/search/result/?query=japan","Tours, tickets and day trips","On Klook")
- +_lb("https://www.klook.com/en-US/search/result/?query=japan%20esim","Japan eSIM","Data from the moment you land")
- +_lb("https://www.welcomepickups.com/","Airport pick-up","Driver waiting at arrivals, fixed price")
- +_lb_pack+'<div class="gap"></div>'
- +_lb("/","Free travel guides","Tokyo, Osaka, Kyoto, Hokkaido and more",cls="main",ext=False)
- +'<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">Message us on Instagram</a><br>Some links earn us a small commission at no extra cost to you.</p></main></body></html>')
+ ".lbw a.lb:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #163a26!important}"
+ ".lbw .lbi{flex:0 0 48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:25px;background:#eaf6ee}"
+ ".lbw .lbt b{display:block;font-size:16.5px;font-weight:700;color:#163a26;line-height:1.25}.lbw .lbt i{display:block;font-style:normal;font-size:13.5px;color:#4d6457;margin-top:2px;line-height:1.35}"
+ ".lbw a.lb.main{background:#ffe27a!important}.lbw a.lb.main .lbi{background:#fff}"
+ ".lbw a.lb.pack{background:#fff4d6!important}"
+ ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
+_lb_pack=(_lb(TRIP_PACK_URL,"Hokkaido in Winter: The Trip Pack","Everything for a snow trip in one PDF: plans, crab, driving, day trips · RM49",cls="pack",ic="🗻") if TRIP_PACK_URL else "")
+_links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
+ +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
+ +_lb("/","Free Travel Guides","Which exit, which train, where to stay: answered in the first line",cls="main",ext=False,ic="📖")
+ +_lb("https://expedia.com/affiliate/hfHYLXQ","Hotels in Japan","Sleep near the right station. Compare prices on Expedia",ic="🏨")
+ +_lb("https://www.klook.com/en-US/search/result/?query=japan","Tours, Tickets & Day Trips","Mt Fuji, Kyoto temples, snow days: booked in a few taps on Klook",ic="🎟️")
+ +_lb("https://www.klook.com/en-US/search/result/?query=japan%20esim","Japan eSIM","Land, switch on, you're online. No hunting for Wi-Fi",ic="📶")
+ +_lb("https://www.welcomepickups.com/","Airport Pick-up","A driver with your name at arrivals. Fixed price, no taxi queue",ic="🚖")
+ +_lb_pack
+ +'<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">DM us on Instagram</a>, we read every message<br>Some links earn us a small commission at no extra cost to you.</p></main></body></html>')
 pages["links.html"]=(head("Japan by Station · Links","Book Japan hotels, tours, eSIM and airport pick-ups with the sites we use, or read our free checked travel guides for Tokyo, Osaka, Kyoto and Hokkaido."),"",_links_inner)
 pages["privacy.html"]=(head("Privacy Policy","How Japan by Station handles your data on japanbystation.com and on Instagram: site analytics, booking-site cookies, Instagram comments and messages."),"",simple("","Privacy Policy",'''
   <p><i>Last updated 25 November 2026.</i> Japan by Station runs japanbystation.com and the Instagram account <b>@japanbystation</b>. This policy explains what data we handle and why.</p>
