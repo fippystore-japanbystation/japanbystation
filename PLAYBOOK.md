@@ -629,3 +629,10 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - The "Ready to book?" box goes at the END of a guide (before FAQ / keep reading), with a lead-in line. Never mid-article after section 1 (felt random). No second end button.
 - The top "In short" card is soft (light green tint, no thick bar).
 - Travelpayouts Drive "Smart Previews" shows Klook pop-ups with "Act now / Deal may end" wording (fake urgency). Turned OFF 11 Dec 23:03; Ling: never turn it on again ("不要再开"). Same for Targeted Offers and "Enable all".
+
+## TRIP PACK (Gumroad) — live 12 Dec 2026
+- Product: https://fippystore.gumroad.com/l/hokkaido-winter (permalink paessb), US$5.80, no refunds (product refund policy = No refunds allowed), Travel category.
+- Sales page: /shop/hokkaido-winter/ (site/shop/, dark night theme + snowfall; every photo used once; BUY var = Gumroad link).
+- Featured first on /links; soft .packcard on every Hokkaido guide before FAQ/keep-reading. No pack links in IG/FB captions.
+- PDF source: pack/hokkaido (gitignored!) content_v6.md + photo_plan_v6.json: CONTENT=content_v6.md PLANF=photo_plan_v6.json python3 build_pack.py
+- PDF files are uploaded by Ling in the Gumroad editor (never host the paid PDF on a public URL).
