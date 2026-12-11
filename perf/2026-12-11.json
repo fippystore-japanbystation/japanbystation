@@ -1,0 +1,903 @@
+{
+ "at": "2026-12-11T12:16:22.021Z",
+ "note": "Transcribed from the stats webhook page (compact: IG ids/total_interactions and FB ids/total_watch_ms dropped; FB first lines shortened; FB items older than 7 Dec 03:00 UTC and Reels without new data omitted). Times UTC.",
+ "ig": [
+  {
+   "t": "2026-12-11T10:09",
+   "first": "Kuromon too crowded? Eat at these 3 Osaka markets instead 🐟🔥",
+   "likes": 2,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DgzeskgROwR/",
+   "reach": 281,
+   "views": 341,
+   "saved": 8,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 7679
+  },
+  {
+   "t": "2026-12-11T08:24",
+   "first": "First trip to Tokyo? Pick your hotel area like this 🏨🗼",
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgzStq2hTYW/",
+   "reach": 306,
+   "views": 353,
+   "saved": 4,
+   "shares": 1,
+   "ig_reels_avg_watch_time": 9910
+  },
+  {
+   "t": "2026-12-11T06:11",
+   "first": "Seafood breakfast in Sapporo: which market to pick 🦀🍣",
+   "likes": 34,
+   "comments": 6,
+   "url": "https://www.instagram.com/reel/DgzDYuFhi1t/",
+   "reach": 1980,
+   "views": 2373,
+   "saved": 102,
+   "shares": 59,
+   "ig_reels_avg_watch_time": 12932
+  },
+  {
+   "t": "2026-12-10T23:32",
+   "first": "Narita to Tokyo: ¥1,276, ¥2,470 or ¥3,140? Pick by your hotel 🚆✈️",
+   "likes": 19,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgyV3PyBkyP/",
+   "reach": 1119,
+   "views": 1266,
+   "saved": 42,
+   "shares": 4,
+   "ig_reels_avg_watch_time": 13204
+  },
+  {
+   "t": "2026-12-10T20:30",
+   "first": "Cloudy Fuji forecast? 3 ways to save the day 🗻☁️",
+   "likes": 5,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgyA-Z8qH4f/",
+   "reach": 636,
+   "views": 718,
+   "saved": 11,
+   "shares": 7,
+   "ig_reels_avg_watch_time": 9469
+  },
+  {
+   "t": "2026-12-10T17:11",
+   "first": "Sapporo Station: 3 dinners close to the gates 🍛🍣🌙",
+   "likes": 54,
+   "comments": 8,
+   "url": "https://www.instagram.com/reel/DgxqIkFB56m/",
+   "reach": 2480,
+   "views": 2854,
+   "saved": 81,
+   "shares": 25,
+   "ig_reels_avg_watch_time": 12279
+  },
+  {
+   "t": "2026-12-10T15:25",
+   "first": "Osaka Station to the airport: the easy way 🚉✈️",
+   "likes": 35,
+   "comments": 6,
+   "url": "https://www.instagram.com/reel/DgxeAkBh51z/",
+   "reach": 2572,
+   "views": 2888,
+   "saved": 109,
+   "shares": 39,
+   "ig_reels_avg_watch_time": 14587
+  },
+  {
+   "t": "2026-12-10T13:38",
+   "first": "Tokyo to Kyoto by bullet train: the seat that shows Mt Fuji 🚄🗻",
+   "likes": 11,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DgxR0U3BYXH/",
+   "reach": 1182,
+   "views": 1313,
+   "saved": 14,
+   "shares": 5,
+   "ig_reels_avg_watch_time": 11543
+  },
+  {
+   "t": "2026-12-10T10:10",
+   "first": "Want to see the penguin walk in Hokkaido? Plan it like this 🐧❄️",
+   "likes": 69,
+   "comments": 13,
+   "url": "https://www.instagram.com/reel/Dgw6AAWhSud/",
+   "reach": 6039,
+   "views": 6934,
+   "saved": 173,
+   "shares": 154,
+   "ig_reels_avg_watch_time": 14642
+  },
+  {
+   "t": "2026-12-10T08:21",
+   "first": "Going to Dotonbori? Exit 14 is the one you want 🚇🦀",
+   "likes": 10,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DgwtmYAAGQL/",
+   "reach": 1185,
+   "views": 1360,
+   "saved": 41,
+   "shares": 10,
+   "ig_reels_avg_watch_time": 11597
+  },
+  {
+   "t": "2026-12-10T06:15",
+   "first": "Free whisky tasting near Otaru? Book this first 🥃❄️",
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgwfGmHhLPq/",
+   "reach": 197,
+   "views": 216,
+   "saved": 1,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 5147
+  },
+  {
+   "t": "2026-12-10T04:34",
+   "first": "Feeding Nara's deer? Do this so they don't mob you 🦌🍘",
+   "likes": 17,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgwTnajC1V-/",
+   "reach": 1416,
+   "views": 1530,
+   "saved": 23,
+   "shares": 12,
+   "ig_reels_avg_watch_time": 11895
+  },
+  {
+   "t": "2026-12-10T02:44",
+   "first": "Sapporo's lamb BBQ: how to skip the long queue 🐑🔥",
+   "likes": 20,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgwG_zborS8/",
+   "reach": 2264,
+   "views": 2547,
+   "saved": 71,
+   "shares": 38,
+   "ig_reels_avg_watch_time": 10962
+  },
+  {
+   "t": "2026-12-09T23:38",
+   "first": "Don't ski? 3 ways to play in Sapporo's snow ❄️🛷",
+   "likes": 79,
+   "comments": 34,
+   "url": "https://www.instagram.com/reel/DgvxsgZtPAZ/",
+   "reach": 5941,
+   "views": 6854,
+   "saved": 220,
+   "shares": 207,
+   "ig_reels_avg_watch_time": 15292
+  },
+  {
+   "t": "2026-12-09T20:27",
+   "first": "Ueno Station: 3 things to know 🚉🐼",
+   "likes": 26,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgvbypYT3-T/",
+   "reach": 1675,
+   "views": 1841,
+   "saved": 41,
+   "shares": 4,
+   "ig_reels_avg_watch_time": 14129
+  },
+  {
+   "t": "2026-12-09T17:13",
+   "first": "Sapporo in winter: where to stay, 3 things to know ❄️🏨",
+   "likes": 39,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DgvFqdmBmu3/",
+   "reach": 2070,
+   "views": 2286,
+   "saved": 40,
+   "shares": 30,
+   "ig_reels_avg_watch_time": 12915
+  },
+  {
+   "t": "2026-12-09T15:24",
+   "first": "Shibuya Station: 3 things to know 🚉",
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/Dgu5Gl2vRRv/",
+   "reach": 187,
+   "views": 198,
+   "saved": 2,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 7343
+  },
+  {
+   "t": "2026-12-09T13:33",
+   "first": "New Chitose Airport: 3 things to know ✈️❄️",
+   "likes": 233,
+   "comments": 57,
+   "url": "https://www.instagram.com/reel/Dgusa0dh7Cx/",
+   "reach": 12250,
+   "views": 14168,
+   "saved": 499,
+   "shares": 555,
+   "ig_reels_avg_watch_time": 21836
+  },
+  {
+   "t": "2026-12-09T10:01",
+   "first": "Osaka: 3 dishes visitors never order 🍜",
+   "likes": 17,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DguUMypuQZI/",
+   "reach": 1223,
+   "views": 1373,
+   "saved": 27,
+   "shares": 6,
+   "ig_reels_avg_watch_time": 10546
+  },
+  {
+   "t": "2026-12-09T08:25",
+   "first": "Shinjuku Station: 3 things to know 🚉",
+   "likes": 21,
+   "comments": 10,
+   "url": "https://www.instagram.com/reel/DguJMZ9ukea/",
+   "reach": 1705,
+   "views": 1943,
+   "saved": 62,
+   "shares": 14,
+   "ig_reels_avg_watch_time": 12348
+  },
+  {
+   "t": "2026-12-09T06:17",
+   "first": "Furano this winter: 3 stops we loved 🍷🧀🌲",
+   "likes": 9,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/Dgt6ks6BVVt/",
+   "reach": 501,
+   "views": 566,
+   "saved": 11,
+   "shares": 6,
+   "ig_reels_avg_watch_time": 8579
+  },
+  {
+   "t": "2026-12-09T04:29",
+   "first": "Hot springs near Sapporo: 3 things to know before Jozankei ♨️❄️",
+   "likes": 44,
+   "comments": 9,
+   "url": "https://www.instagram.com/reel/DgtuM01Takd/",
+   "reach": 3079,
+   "views": 3452,
+   "saved": 90,
+   "shares": 45,
+   "ig_reels_avg_watch_time": 14067
+  },
+  {
+   "t": "2026-12-09T02:44",
+   "first": "Osaka Castle: 3 things to know 🏯",
+   "likes": 15,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgtiOefK5ud/",
+   "reach": 1169,
+   "views": 1341,
+   "saved": 32,
+   "shares": 5,
+   "ig_reels_avg_watch_time": 11555
+  },
+  {
+   "t": "2026-12-08T23:36",
+   "first": "Japan onsen: 3 mistakes to avoid.",
+   "likes": 8,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgtMqvBBt6x/",
+   "reach": 731,
+   "views": 793,
+   "saved": 5,
+   "shares": 3,
+   "ig_reels_avg_watch_time": 8426
+  },
+  {
+   "t": "2026-12-08T20:23",
+   "first": "Sapporo to Hakodate: 3 things to know 🚆❄️",
+   "likes": 33,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/Dgs2meJh-tX/",
+   "reach": 2501,
+   "views": 2828,
+   "saved": 47,
+   "shares": 28,
+   "ig_reels_avg_watch_time": 13192
+  },
+  {
+   "t": "2026-12-08T17:12",
+   "first": "One stop from Osaka Station: where locals eat.",
+   "likes": 0,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgsgvoIpT9a/",
+   "reach": 264,
+   "views": 295,
+   "saved": 10,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 8032
+  },
+  {
+   "t": "2026-12-08T15:23",
+   "first": "Tokyo Station: 3 mistakes to avoid 🚄",
+   "likes": 18,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgsUS5RiBcj/",
+   "reach": 1541,
+   "views": 1709,
+   "saved": 56,
+   "shares": 20,
+   "ig_reels_avg_watch_time": 11450
+  },
+  {
+   "t": "2026-12-08T13:33",
+   "first": "Japan escalators: the rule changes by city.",
+   "likes": 8,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgsHpGwPB2z/",
+   "reach": 1518,
+   "views": 1691,
+   "saved": 11,
+   "shares": 28,
+   "ig_reels_avg_watch_time": 8149
+  },
+  {
+   "t": "2026-12-08T10:11",
+   "first": "Kyoto crowds: 3 smarter moves.",
+   "likes": 11,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/Dgrwf_bq7L8/",
+   "reach": 1426,
+   "views": 1584,
+   "saved": 34,
+   "shares": 15,
+   "ig_reels_avg_watch_time": 7333
+  },
+  {
+   "t": "2026-12-08T04:25",
+   "first": "Japan convenience stores: 3 mistakes to avoid.",
+   "likes": 11,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DgrI_xapnIM/",
+   "reach": 1434,
+   "views": 1620,
+   "saved": 21,
+   "shares": 12,
+   "ig_reels_avg_watch_time": 9100
+  },
+  {
+   "t": "2026-12-08T02:50",
+   "first": "Osaka's aquarium has sea otters again, after 9 years 🦦🌊",
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/Dgq-F57Qdip/",
+   "reach": 245,
+   "views": 274,
+   "saved": 1,
+   "shares": 4,
+   "ig_reels_avg_watch_time": 9633
+  },
+  {
+   "t": "2026-12-07T23:33",
+   "first": "Sapporo: 3 foods locals eat every day.",
+   "likes": 22,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DgqnkNHABH8/",
+   "reach": 1428,
+   "views": 1620,
+   "saved": 51,
+   "shares": 24,
+   "ig_reels_avg_watch_time": 9064
+  },
+  {
+   "t": "2026-12-07T20:26",
+   "first": "Sapporo this winter: 3 things I wish I knew ❄️🐧",
+   "likes": 56,
+   "comments": 9,
+   "url": "https://www.instagram.com/reel/DgqSLUOBZEB/",
+   "reach": 3712,
+   "views": 4217,
+   "saved": 69,
+   "shares": 99,
+   "ig_reels_avg_watch_time": 19466
+  },
+  {
+   "t": "2026-12-07T17:19",
+   "first": "Japan restaurants: 3 mistakes to avoid.",
+   "likes": 7,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/Dgp8w9egoLd/",
+   "reach": 887,
+   "views": 983,
+   "saved": 7,
+   "shares": 1,
+   "ig_reels_avg_watch_time": 11061
+  },
+  {
+   "t": "2026-12-07T15:25",
+   "first": "Otaru in winter: 3 tips before you go ❄️🏮",
+   "likes": 284,
+   "comments": 36,
+   "url": "https://www.instagram.com/reel/DgpvpT7xrEZ/",
+   "reach": 14689,
+   "views": 16945,
+   "saved": 568,
+   "shares": 584,
+   "ig_reels_avg_watch_time": 16127
+  },
+  {
+   "t": "2026-12-07T13:33",
+   "first": "Osaka Namba: 4 classics, bring cash 🐙💴",
+   "likes": 28,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/Dgpi2pBPBvy/",
+   "reach": 1493,
+   "views": 1708,
+   "saved": 54,
+   "shares": 15,
+   "ig_reels_avg_watch_time": 10810
+  },
+  {
+   "t": "2026-12-07T10:02",
+   "first": "Japan shrines: 3 mistakes to avoid.",
+   "likes": 5,
+   "comments": 0,
+   "url": "https://www.instagram.com/reel/DgpKrdqzam_/",
+   "reach": 276,
+   "views": 297,
+   "saved": 7,
+   "shares": 1,
+   "ig_reels_avg_watch_time": 6817
+  },
+  {
+   "t": "2026-12-07T08:20",
+   "first": "New Chitose to Sapporo: ¥1,230 or ¥1,500?",
+   "likes": 34,
+   "comments": 12,
+   "url": "https://www.instagram.com/reel/Dgo_D-pss4I/",
+   "reach": 3061,
+   "views": 3524,
+   "saved": 51,
+   "shares": 37,
+   "ig_reels_avg_watch_time": 12909
+  },
+  {
+   "t": "2026-12-07T06:19",
+   "first": "Japan trains: 3 rules locals notice.",
+   "likes": 9,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgoxRN0B7vD/",
+   "reach": 1154,
+   "views": 1271,
+   "saved": 5,
+   "shares": 2,
+   "ig_reels_avg_watch_time": 8682
+  },
+  {
+   "t": "2026-12-07T02:44",
+   "first": "Fukuoka yatai: 3 rules before you sit down.",
+   "likes": 21,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DgoYkg_y58T/",
+   "reach": 1791,
+   "views": 2067,
+   "saved": 35,
+   "shares": 14,
+   "ig_reels_avg_watch_time": 9892
+  }
+ ],
+ "fb_posts": [
+  {
+   "t": "2026-12-11T11:13",
+   "first": "Soup curry or miso ramen for your first night in Sapporo?",
+   "reactions": 0,
+   "post_media_view": 3,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122108517531568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-11T10:10",
+   "first": "Kuromon too crowded? Eat at these 3 Osaka markets instead",
+   "reactions": 0,
+   "post_media_view": 45,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1786891575732274",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-11T08:25",
+   "first": "First trip to Tokyo? Pick your hotel area like this",
+   "reactions": 0,
+   "post_media_view": 77,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/4363396223915753",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-11T06:11",
+   "first": "Seafood breakfast in Sapporo: which market to pick",
+   "reactions": 0,
+   "post_media_view": 1,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/2151092522948072",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T23:33",
+   "first": "Narita to Tokyo: ¥1,276, ¥2,470 or ¥3,140?",
+   "reactions": 0,
+   "post_media_view": 153,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/4508869925997393",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T20:31",
+   "first": "Cloudy Fuji forecast? 3 ways to save the day",
+   "reactions": 0,
+   "post_media_view": 48,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1685052833261106",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T17:11",
+   "first": "Sapporo Station: 3 dinners close to the gates",
+   "reactions": 1,
+   "post_media_view": 203,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1774720651112336",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T13:39",
+   "first": "Tokyo to Kyoto by bullet train: the seat that shows Mt Fuji",
+   "reactions": 1,
+   "post_media_view": 261,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1786565142421291",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T11:16",
+   "first": "In Sapporo you can walk from the station to Odori in about 10 minutes",
+   "reactions": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122107540017568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-10T10:11",
+   "first": "Want to see the penguin walk in Hokkaido?",
+   "reactions": 0,
+   "post_media_view": 171,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1147957421527082",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T08:22",
+   "first": "Going to Dotonbori? Exit 14",
+   "reactions": 0,
+   "post_media_view": 244,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1858298408720432",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T06:15",
+   "first": "Free whisky tasting near Otaru? Book this first",
+   "reactions": 0,
+   "post_media_view": 3,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/1162027210088125",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T05:29",
+   "first": "Sapporo's little wooden Clock Tower",
+   "reactions": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122107328931568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-10T04:35",
+   "first": "Feeding Nara's deer?",
+   "reactions": 0,
+   "post_media_view": 33,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/2354380038696052",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-10T03:19",
+   "first": "Arriving at Hakata Station in Fukuoka?",
+   "reactions": 0,
+   "post_media_view": 2,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122107234749568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-10T02:45",
+   "first": "Sapporo's lamb BBQ",
+   "reactions": 0,
+   "post_media_view": 81,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/2334452114072363",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-09T23:39",
+   "first": "Don't ski? 3 ways to play in Sapporo's snow",
+   "reactions": 1,
+   "post_media_view": 220,
+   "post_clicks": 1,
+   "url": "https://www.facebook.com/reel/2271204210464597",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-09T20:27",
+   "first": "Ueno Station: 3 things to know",
+   "reactions": 2,
+   "post_media_view": 208,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/989467923922341",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-09T17:14",
+   "first": "Sapporo in winter: where to stay",
+   "reactions": 0,
+   "post_media_view": 176,
+   "post_clicks": 2,
+   "url": "https://www.facebook.com/reel/1115173598243955",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-09T15:24",
+   "first": "Shibuya Station: 3 things to know",
+   "reactions": 1,
+   "post_media_view": 209,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/2524007591341964",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-09T13:34",
+   "first": "New Chitose Airport: 3 things to know",
+   "reactions": 0,
+   "post_media_view": 159,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/reel/29449412928053350",
+   "kind": "reel"
+  },
+  {
+   "t": "2026-12-09T11:12",
+   "first": "In Naha's main market you can buy a fish downstairs",
+   "reactions": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122106511845568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-09T05:30",
+   "first": "From Hakata Station to Fukuoka Airport: two subway stops",
+   "reactions": 0,
+   "post_media_view": 1,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122106257121568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-09T03:12",
+   "first": "Half a day at Lake Kawaguchi by bike?",
+   "reactions": 0,
+   "post_media_view": 1,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122106169149568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-08T11:19",
+   "first": "First time at a Fukuoka yatai?",
+   "reactions": 0,
+   "post_media_view": 2,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122105426535568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-08T03:15",
+   "first": "Every day this month, Santa skips the chimney",
+   "reactions": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122105097621568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-07T11:12",
+   "first": "Most people's first sight of Kyoto isn't a temple",
+   "reactions": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122104486767568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-07T05:26",
+   "first": "Shelf after shelf of little red daruma",
+   "reactions": 0,
+   "post_media_view": 2,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122104265271568622",
+   "kind": "text"
+  },
+  {
+   "t": "2026-12-07T03:11",
+   "first": "Japan just turned kabuki programmes into a jacket",
+   "reactions": 0,
+   "post_media_view": 2,
+   "post_clicks": 0,
+   "url": "https://www.facebook.com/posts/122104181085568622",
+   "kind": "text"
+  }
+ ],
+ "fb_reels": [
+  {
+   "t": "2026-12-11T10:09",
+   "first": "Kuromon too crowded?",
+   "plays": 43,
+   "avg_watch_ms": 3015
+  },
+  {
+   "t": "2026-12-11T08:24",
+   "first": "First trip to Tokyo? hotel area",
+   "plays": 71,
+   "avg_watch_ms": 5399
+  },
+  {
+   "t": "2026-12-11T06:11",
+   "first": "Seafood breakfast in Sapporo",
+   "plays": 1,
+   "avg_watch_ms": 7374
+  },
+  {
+   "t": "2026-12-10T23:33",
+   "first": "Narita to Tokyo price-choice",
+   "plays": 142,
+   "avg_watch_ms": 5077
+  },
+  {
+   "t": "2026-12-10T20:30",
+   "first": "Cloudy Fuji forecast",
+   "plays": 45,
+   "avg_watch_ms": 2500
+  },
+  {
+   "t": "2026-12-10T17:11",
+   "first": "Sapporo Station: 3 dinners",
+   "plays": 190,
+   "avg_watch_ms": 4311
+  },
+  {
+   "t": "2026-12-10T13:38",
+   "first": "Tokyo to Kyoto Fuji seat",
+   "plays": 250,
+   "avg_watch_ms": 4648
+  },
+  {
+   "t": "2026-12-10T10:10",
+   "first": "Penguin walk",
+   "plays": 158,
+   "avg_watch_ms": 3721
+  },
+  {
+   "t": "2026-12-10T08:22",
+   "first": "Dotonbori Exit 14",
+   "plays": 227,
+   "avg_watch_ms": 6296
+  },
+  {
+   "t": "2026-12-10T06:15",
+   "first": "Whisky Otaru book",
+   "plays": 3,
+   "avg_watch_ms": 3774
+  },
+  {
+   "t": "2026-12-10T04:35",
+   "first": "Nara deer",
+   "plays": 30,
+   "avg_watch_ms": 6468
+  },
+  {
+   "t": "2026-12-10T02:44",
+   "first": "Sapporo lamb BBQ",
+   "plays": 74,
+   "avg_watch_ms": 3148
+  },
+  {
+   "t": "2026-12-09T23:38",
+   "first": "Don't ski? Sapporo snow",
+   "plays": 199,
+   "avg_watch_ms": 5193
+  },
+  {
+   "t": "2026-12-09T20:27",
+   "first": "Ueno Station",
+   "plays": 200,
+   "avg_watch_ms": 7861
+  },
+  {
+   "t": "2026-12-09T17:13",
+   "first": "Sapporo where to stay",
+   "plays": 154,
+   "avg_watch_ms": 7661
+  },
+  {
+   "t": "2026-12-09T15:24",
+   "first": "Shibuya Station",
+   "plays": 194,
+   "avg_watch_ms": 7114
+  },
+  {
+   "t": "2026-12-09T13:33",
+   "first": "New Chitose Airport",
+   "plays": 145,
+   "avg_watch_ms": 6190
+  },
+  {
+   "t": "2026-12-07T02:44",
+   "first": "Fukuoka yatai rules",
+   "plays": 5,
+   "avg_watch_ms": 4601
+  },
+  {
+   "t": "2026-12-06T23:37",
+   "first": "Sapporo 3 day trips booking",
+   "plays": 201,
+   "avg_watch_ms": 4377
+  },
+  {
+   "t": "2026-12-06T20:30",
+   "first": "Robin Hood supermarket",
+   "plays": 229,
+   "avg_watch_ms": 6617
+  },
+  {
+   "t": "2026-12-06T13:31",
+   "first": "Osaka 4 things to book",
+   "plays": 232,
+   "avg_watch_ms": 2448
+  },
+  {
+   "t": "2026-12-06T08:20",
+   "first": "USJ 4 things",
+   "plays": 280,
+   "avg_watch_ms": 3854
+  },
+  {
+   "t": "2026-12-06T02:47",
+   "first": "Sapporo Station 3 winter mistakes",
+   "plays": 214,
+   "avg_watch_ms": 4925
+  },
+  {
+   "t": "2026-12-05T23:33",
+   "first": "Tokyo Station 4 breakfasts",
+   "plays": 274,
+   "avg_watch_ms": 1848
+  }
+ ],
+ "ig_account": {
+  "followers_count": 431,
+  "media_count": 139
+ },
+ "fb_page": {
+  "followers_count": 20,
+  "fan_count": 20
+ }
+}
