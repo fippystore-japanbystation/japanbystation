@@ -543,6 +543,10 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 ## LATER (Ling will name other regions; these are placeholders)
 - Kyoto where to stay, Kyoto buses, Hiroshima + Miyajima, Kanazawa, Shirakawa-go, Takayama, Fukuoka, Sapporo (11 Dec: Kyoto buses, Shirakawa-go light-up, Takayama from Nagoya, Osaka New Year, Tomamu Ice Village, Kenrokuen in winter done; every other section is empty or needs research — Ling/SEO task, please add new lines)
 
+- [~] 11 Dec 23:50 · Nagano · SEO · jigokudani-snow-monkeys-from-tokyo · SNOWMONKEY · Snow monkeys from Tokyo in winter: Shinkansen + Ex24 express bus (ticket required from 5 Dec 2026) vs Nagaden train + local bus; new park fees from 1 Dec 2026
+- [~] 11 Dec 23:50 · Sapporo · SEASON · sapporo-snow-festival-2027 · SNOWFESTIVAL · Sapporo Snow Festival 2027 (4–11 Feb): three sites, hours, free entry, what to wear, one-day plan
+- [~] 11 Dec 23:50 · Kanazawa · SEO · osaka-to-kanazawa-thunderbird-tsuruga · THUNDERBIRD · Osaka to Kanazawa since the Tsuruga change: Thunderbird + Shinkansen vs Special Rapid + Tsurugi vs local trains vs bus; the 7-day ticketless fare
+
 ## SEO STATION HUBS (SEO task, Ling 24 Nov)
 - [x] SEO · osaka-station-vs-umeda · UMEDA · page ✓  (Osaka Station vs Umeda hub, 24 Nov; HARUKA West Gate, KIX bus ¥1,800, Granvia/RESPIRE/Osaka Station Hotel/Nakazakicho picks, Kushikatsu Matsuba)
 - [x] SEO · shin-osaka-vs-osaka-station · SHINOSAKA · page ✓  (Shin-Osaka vs Osaka Station hub, 25 Nov; platforms 20–27, Kyoto ¥580 from both, 11-min JR→Midosuji, remm/Courtyard/Via Inn/Toyoko Inn, Jukusei Udon Nakaya, Crosta same-day delivery; no FB posts yet)
