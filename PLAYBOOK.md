@@ -620,3 +620,7 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - Expedia Creator approved 11 Dec. Area/city hotel links ("Hotels in X on Klook") are switched to Expedia at build time (EXPEDIA map in build.py). New hotel areas: make the link in creator.expediagroup.com/app/products/link-builder (Hotel-Search?destination=Area, City, Japan) and add it to the map.
 - Klook stays for tours, tickets, passes, transfers, eSIM. Named single hotels (Windsor Toya, Risonare Tomamu, Park Hyatt Niseko) stay on Klook until checked on Expedia.
 - pack/ (paid trip packs) is gitignored: the repo is public. Never commit pack files.
+
+## DM OPENERS (Ling 11 Dec 22:35)
+- When someone just commented a keyword or messaged us first, open with a friendly greeting: "Hi <name>, thanks for the comment!", "Hey <name>! Thanks for stopping by.", "Hi <name>! Nice to hear from you."
+- Never open with "ohh good one", "Done haha", "Glad you asked" or "thanks for asking" unless they actually asked a question. These read as weird to someone who only commented a word. Applies to keyword auto-DMs (n8n Run node openers) and to manual replies.
