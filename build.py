@@ -97,7 +97,7 @@ def body_of(fn):
     return fiximg(s[a:b])
 def relink(s):
     return s.replace('href="index.html#','href="osaka-where-to-stay.html#').replace('href="index.html"','href="osaka-where-to-stay.html"')
-CSSV = "29"
+CSSV = "30"
 pages={}
 # ---- Osaka where to stay with traveller filter
 osaka=relink(body_of("index.html"))
@@ -435,14 +435,18 @@ for _s,_rows in BOOK.items():
         if _be>4 and _end>0:
             _b=_b[:_be]+_top+_b[_be:_end]+'<div class="wrap">'+_box.replace('How to book','Ready to book?')+'</div>'+_b[_end:]
             pages[_s]=(_h,_c,_b+_BOOK_CSS); continue
-    _hs=[mm.start() for mm in re.finditer(r'<h2[\s>]',_b)]
-    _i=_hs[1] if len(_hs)>1 else (_hs[0] if _hs else -1)
+    # Ling 11 Dec 22:54: the box after section 1 felt random ("突然跳出 how to book"). It now sits at the END of the
+    # article, after the reader has the full picture, with a lead-in line; before the FAQ / keep-reading blocks.
+    _box=_box.replace('<b class="t">How to book</b>','<b class="t">Ready to book?</b><p class="lead-in">If you\'d rather have it sorted before you fly, these are the ones we\'d pick for this trip:</p>')
+    _cands=[mm.start() for mm in re.finditer(r'<section[^>]*aria-labelledby="h-(?:faq|more)"|<h2[^>]*id="h-(?:faq|more)"',_b)]
+    _i=min(_cands) if _cands else _b.rfind('</main>')
     if _i>0:
         _b=_b[:_i]+_box+_b[_i:]
+        _rows_end_button=False
         # Ling 11 Dec "December must monetize": ONE clear button at the end, where the reader has finished deciding.
         # Only the first (best) option; pages that already end with their own button (ctabook) are left alone.
         _end=_b.rfind('</main>')
-        if 'class="ctabook' not in _b and _end>0:
+        if False and 'class="ctabook' not in _b and _end>0:   # box is at the end now; no second button
             _t,_n,_u=_rows[0]
             _b=_b[:_end]+f'<div class="wrap endbook"><a class="ctabook" href="{_u}" rel="sponsored noopener" target="_blank">{html.escape(_t)} →<small>{html.escape(_n)}</small></a><p class="ctanote">Booking through this link helps keep our guides free, at no extra cost to you.</p></div>'+_b[_end:]
         pages[_s]=(_h,_c,_b+_BOOK_CSS)
@@ -553,7 +557,7 @@ for _s,_m in GMETA.items():
 
     if _q:
         _more='<a href="#h-v">Why we say this ↓</a>' if 'id="h-v"' in _b else ''
-        _card=f'<div class="quick-answer"><b>Short answer</b><p>{html.escape(_q)}</p>{_more}</div>'
+        _card=f'<div class="quick-answer"><b>In short</b><p>{html.escape(_q)}</p>{_more}</div>'
         _i=_b.find('</h1>')
         if 0<_i<_b.find('</header>'):
             _b=_b[:_i+5]+_card+_b[_i+5:]
