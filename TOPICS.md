@@ -119,6 +119,10 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] SEO · sapporo-station-step-free-lifts · SAPPOROLIFT · page ✓ + exit card (11 Dec web-run: every JR platform has a lift to the gates, step-free street–gate–platform (Eco-Mo); taxis via West gate → North exit slope / South exit left; Namboku via Stellar Place 1F lift to B1 + lift at the Namboku gates (sapporo.travel); Toho street lifts exits 14/23/24 (+15), exits 4–5 closed since 3 Aug 2024, Toho north escalator off to ~1 Feb 2027 (city subway map Feb 2026); Chi-Ka-Ho barrier-free; JR staff ramp + weekday form 9:00–17:50; one more = subway barrier-free route by lift icons; 4 CC photos) — FB: none (queue buffer) · was: Sapporo Station step-free exits
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi · TSUKIJI · page ✓ (11 Dec, PRIORITY 4)
+- tokyo-with-kids-winter-indoor-days · TOKYOKIDS · page ✓ (11 Dec, PRIORITY 4)
+- tokyo-four-friends-two-rooms-or-apartment · TOKYOGROUP · page ✓ (11 Dec, PRIORITY 4)
+- Photo backfill 11 Dec (Tokyo markets/kids/friends run): none needed (only the SKI HOTEL photo-first page has <3 photo figures, left as is); no HUNGRY/CHRISTMAS/NEW REGIONS lines, CITY FILL only CF13, WK2/WK3 cards 404, WORK ORDER briefs done → PRIORITY 4 lines (the kids/rainy/friends line split; rainy day held for spring). FB: none new (queue buffer)
 - sapporo-station-step-free-lifts · SAPPOROLIFT · page ✓ + exit card (11 Dec)
 - koyasan-day-trip-or-temple-stay · KOYASAN (+SHUKUBO) · page ✓ (11 Dec, brief 40)
 - tokyo-last-train-times-and-where-to-stay · LASTTRAIN · page ✓ (11 Dec)
@@ -518,9 +522,9 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 
 ## PRIORITY 4 — other Tokyo ideas not covered by the briefs
 - [x] tokyo-last-train-times-and-where-to-stay · LASTTRAIN · page ✓ (11 Dec web-run: last trains Tue 15 Dec 2026 (Yahoo Transit): Shibuya→Asakusa 23:51, Roppongi→Asakusa 23:55, Shinjuku→Asakusa 23:57, Ginza→Asakusa 00:07, Shibuya→Shinjuku 00:33, Shinjuku→Shibuya 00:41, Roppongi→Shinjuku 00:37; first 04:37; taxi from 20 Apr 2026 ¥500/1.0 km + ¥100/232 m (Tokyo Hire-Taxi Assoc.), +20% 22–5; capsules Shinjuku ¥3,300–4,160 (Booking 15 Dec); where to stay Shinjuku/Shibuya vs Asakusa/Ueno; one more = Ginza is 16 min later than Shibuya for Asakusa; 4 CC photos) — FB: none (queue buffer) · was: Tokyo late nights: last trains and where to stay
-- [~] 11 Dec 06:40 Tokyo local markets and shopping streets (Ameyoko, Togoshi Ginza, Sunamachi, Tsukiji Outer Market timing)
-- [~] 11 Dec 06:40 Tokyo with kids (winter: indoor/warm options, split from the line below)
-- [~] 11 Dec 06:40 Four friends in Tokyo (split from the line below)
+- [x] tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi · TSUKIJI (+AMEYOKO, TOGOSHI, SUNAMACHI) · page ✓ (11 Dec run: Tsukiji official calendar Dec 2026–Feb 2027 (closed Sun/holidays/most Wed; open 27–30 Dec, closed 31 Dec–4 Jan), 9–13 best (Go Tokyo), Ameyoko daily + year-end rush (JTA), Togoshi 1.3 km 400+ (official), Sunamachi 670 m ~180 shops bus 07 (Koto City); 3 CC photos + CC hero) · Tokyo local markets and shopping streets
+- [x] tokyo-with-kids-winter-indoor-days · TOKYOKIDS · page ✓ (11 Dec run: family of 4 Ueno Zoo + Kahaku ¥2,460, Sumida Aquarium ¥8,200, Toy Museum ¥5,200/¥4,200; Miraikan closed 1 Oct 2026–22 Apr 2027; zoo year-end + no pandas; 4 CC photos) · Tokyo with kids
+- [x] tokyo-four-friends-two-rooms-or-apartment · TOKYOGROUP · page ✓ (11 Dec run: Booking.com Asakusa 12–15 Jan 2027, 4 adults: tatami ¥32,760, house ¥43,350, quad ¥62,445, 2 twins ¥71,277, 2-bath house ¥81,439; Shinjuku minpaku Fri noon–Mon noon rule; 3 CC photos) · Four friends in Tokyo
 - [ ] Tokyo rainy day (split 11 Dec: held for spring/June, PLAYBOOK winter rule "no rain angles" Dec–Feb)
 
 ## LATER (Ling will name other regions; these are placeholders)
