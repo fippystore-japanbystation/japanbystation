@@ -118,10 +118,14 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] SEO · Fukuoka · shin-osaka-to-hakata-shinkansen · MIZUHO · page ✓ (9 Dec run1: Nozomi/Mizuho 2 h 28 ¥16,020 reserved, Sakura 2 h 39 ¥15,280, unreserved ¥14,750 all year, off-peak −200 / peak +400 (Jorudan 4 dates); EX Hayatoku 7 ¥13,600 (smartEX PDF); JR Pass Nozomi/Mizuho ticket ¥5,390; first Mizuho 601 6:00, last Nozomi 59 21:23→23:51; Nozomi all-reserved 25 Dec–5 Jan, 9–11 Jan, 20–22 Mar (JR Central); 8-car unreserved 1–3, 2+2 in 4–8, oversized seats rear except car 7 (JR West); one more = Kokura same ¥13,600; 4 CC photos) — FB: none (queue buffer)
 - [x] SEO · sapporo-station-step-free-lifts · SAPPOROLIFT · page ✓ + exit card (11 Dec web-run: every JR platform has a lift to the gates, step-free street–gate–platform (Eco-Mo); taxis via West gate → North exit slope / South exit left; Namboku via Stellar Place 1F lift to B1 + lift at the Namboku gates (sapporo.travel); Toho street lifts exits 14/23/24 (+15), exits 4–5 closed since 3 Aug 2024, Toho north escalator off to ~1 Feb 2027 (city subway map Feb 2026); Chi-Ka-Ho barrier-free; JR staff ramp + weekday form 9:00–17:50; one more = subway barrier-free route by lift icons; 4 CC photos) — FB: none (queue buffer) · was: Sapporo Station step-free exits
 
-- [~] 11 Dec 16:10 SEO · Kanazawa · Shirakawa-go winter light-up 2027: dates, reservation system, bus from Kanazawa/Takayama, viewpoint shuttle (from LATER list; queue otherwise empty)
-- [~] 11 Dec 16:10 SEO · Kyoto · Kyoto buses: which pass now (bus 1-day pass gone), ¥230 fare, EX100/EX101 sightseeing express, subway+bus pass, crowd tips (from LATER list)
-- [~] 11 Dec 16:10 FROM-BASE · Nagoya · Takayama from Nagoya: Hida limited express or highway bus, morning markets, old town, Hida beef, day trip or one night (from LATER list)
+- [x] SEO · shirakawa-go-light-up-2027 · SHIRAKAWAGO (+GASSHO) · page ✓ (11 Dec run: 41st light-up 11/17/24/31 Jan 2027 17:30–19:30, booking only, gate 15:30, regular bus by 15:20; parking ¥6,000–10,000 both rounds sold out 1 Dec, extra rooms sold out 26 Nov; deck only via village stay or Nohi Course B ¥16,000 (A ¥13,000 Minkaen+zenzai, C ¥14,000 onsen), no waitlist; Meitetsu Kanko Bus from Nagoya ¥26,000 English staff; day bus Kanazawa/Takayama ¥2,900; one more = trail behind Wada House 15–20 min; 4 CC photos; city Kanazawa) — FB: none new (queue buffer 150) · was: Shirakawa-go winter light-up 2027: dates, reservation system, bus from Kanazawa/Takayama, viewpoint shuttle (from LATER list; queue otherwise empty)
+- [x] SEO · kyoto-bus-pass-which-ticket · KYOTOBUS · page ✓ (11 Dec run: ¥230 flat, ¥1,100 Subway & Bus pass pays from 5th ride (dated table), EX100/EX101 ¥500 D1 weekends/holidays, ticket books, citizen-priority fare plan ¥200 / ~¥350–400 FY2027 pending approval; one more = omotenashi concierge at Kyoto Station bus stops + Pokeloke plus+ app; 4 CC photos) — FB: none new · was: Kyoto buses: which pass now (bus 1-day pass gone), ¥230 fare, EX100/EX101 sightseeing express, subway+bus pass, crowd tips (from LATER list)
+- [x] FROM-BASE · takayama-day-trip-from-nagoya-train-or-bus · TAKAYAMA (+HIDA) · page ✓ (11 Dec run: Hida ¥6,140 res / ¥5,610 / Green ¥8,410, 8:43→10:58, back 16:33→19:06, last 18:48; bus ¥3,600 / web ¥3,300, 7:45→10:20, last 19:00; Miyagawa 8–12 Dec–Mar, Jinya-mae 6:00 Dec / 7:00 Jan–Mar; Jinya ¥500, no slippers/heating, closed 26 Jan 2027; Kotte-ushi + Menya Shirakawa 4★+; one more = Jinya-mae opens an hour earlier; 7 CC photos; city Nagoya) — FB: none new · was: Takayama from Nagoya: Hida limited express or highway bus, morning markets, old town, Hida beef, day trip or one night (from LATER list)
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- shirakawa-go-light-up-2027 · SHIRAKAWAGO · page ✓ (11 Dec, from LATER list)
+- kyoto-bus-pass-which-ticket · KYOTOBUS · page ✓ (11 Dec, from LATER list)
+- takayama-day-trip-from-nagoya-train-or-bus · TAKAYAMA · page ✓ (11 Dec, from LATER list)
+- Photo backfill 11 Dec 16:10 run: none needed (only park-hyatt-niseko-hanazono-ski-stay <3, Instagram-embed page)
 - tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi · TSUKIJI · page ✓ (11 Dec, PRIORITY 4)
 - tokyo-with-kids-winter-indoor-days · TOKYOKIDS · page ✓ (11 Dec, PRIORITY 4)
 - tokyo-four-friends-two-rooms-or-apartment · TOKYOGROUP · page ✓ (11 Dec, PRIORITY 4)
@@ -531,7 +535,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [ ] Tokyo rainy day (split 11 Dec: held for spring/June, PLAYBOOK winter rule "no rain angles" Dec–Feb)
 
 ## LATER (Ling will name other regions; these are placeholders)
-- Kyoto where to stay, Kyoto buses, Hiroshima + Miyajima, Kanazawa, Shirakawa-go, Takayama, Fukuoka, Sapporo
+- Kyoto where to stay, Kyoto buses, Hiroshima + Miyajima, Kanazawa, Shirakawa-go, Takayama, Fukuoka, Sapporo (11 Dec: Kyoto buses, Shirakawa-go light-up, Takayama from Nagoya done; every other section is empty or needs research — Ling/SEO task, please add new lines)
 
 ## SEO STATION HUBS (SEO task, Ling 24 Nov)
 - [x] SEO · osaka-station-vs-umeda · UMEDA · page ✓  (Osaka Station vs Umeda hub, 24 Nov; HARUKA West Gate, KIX bus ¥1,800, Granvia/RESPIRE/Osaka Station Hotel/Nakazakicho picks, Kushikatsu Matsuba)
