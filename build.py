@@ -213,9 +213,9 @@ pages["credits.html"]=(head("Photo credits","Credits and licences for the photos
 # main site (the home page already lists the cities). Standalone page: no site nav, no footer, no Hungry button.
 # TRIP_PACK_URL stays empty until the Gumroad product exists; the pack button only shows once it is set.
 TRIP_PACK_URL=""
-def _lb(href,title,sub="",cls="",ext=True,ic=""):
+def _lb(href,title,sub="",cls="",ext=True,ic="",tag=""):
     rel=' target="_blank" rel="sponsored noopener"' if ext else ''
-    return (f'<a class="lb {cls}" href="{href}"{rel}><span class="lbi" aria-hidden="true">{ic}</span><span class="lbt"><b>{title}</b>'
+    return (f'<a class="lb {cls}" href="{href}"{rel}><span class="lbi" aria-hidden="true">{ic}</span><span class="lbt">'+(f'<em>{tag}</em>' if tag else '')+f'<b>{title}</b>'
             +(f'<i>{sub}</i>' if sub else '')+'</span></a>')
 # v3 (Ling 22:34): soft green background that stands out, guides first, lively descriptions, an icon on every button.
 _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 100%)!important;min-height:100%}"
@@ -232,16 +232,16 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .lbi{flex:0 0 48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:25px;background:#eaf6ee}"
  ".lbw .lbt b{display:block;font-size:16.5px;font-weight:700;color:#163a26;line-height:1.25}.lbw .lbt i{display:block;font-style:normal;font-size:13.5px;color:#4d6457;margin-top:2px;line-height:1.35}"
  ".lbw a.lb.main{background:#ffe27a!important}.lbw a.lb.main .lbi{background:#fff}"
- ".lbw a.lb.pack{background:#fff4d6!important}"
+ ".lbw a.lb.pack{background:#fff4d6!important}.lbw .lbt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2f7a4f;margin-bottom:1px}"
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
 _lb_pack=(_lb(TRIP_PACK_URL,"Hokkaido in Winter: The Trip Pack","Everything for a snow trip in one PDF: plans, crab, driving, day trips · RM49",cls="pack",ic="🗻") if TRIP_PACK_URL else "")
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
- +_lb("/","Free Travel Guides","Which exit, which train, where to stay: answered in the first line",cls="main",ext=False,ic="📖")
- +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨")
- +_lb("https://www.klook.com/en-US/search/result/?query=japan","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️")
- +_lb("https://www.klook.com/en-US/search/result/?query=japan%20esim","Stay Connected Instantly","Get your Japan eSIM: online the moment you land, no Wi-Fi hunting",ic="📶")
- +_lb("https://www.welcomepickups.com/","Pre-book Your Airport Transfer","Hassle-free from the gate to your hotel door, fixed price",ic="🚖")
+ +_lb("/","Our Complete Japan Travel Guides","Free on our website: which exit, which train, where to stay",cls="main",ext=False,ic="📖",tag="japanbystation.com")
+ +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨",tag="Hotels")
+ +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
+ +_lb("https://klook.tpx.lu/8HEpdIOt","Stay Connected Instantly","Online the moment you land, no Wi-Fi hunting",ic="📶",tag="eSIM")
+ +_lb("https://tpx.lu/zuoweYi4","Pre-book Your Airport Transfer","Hassle-free from the gate to your hotel door, fixed price",ic="🚖",tag="Airport")
  +_lb_pack
  +'<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">DM us on Instagram</a>, we read every message<br>Some links earn us a small commission at no extra cost to you.</p></main></body></html>')
 pages["links.html"]=(head("Japan by Station · Links","Book Japan hotels, tours, eSIM and airport pick-ups with the sites we use, or read our free checked travel guides for Tokyo, Osaka, Kyoto and Hokkaido."),"",_links_inner)
