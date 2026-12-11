@@ -1,6 +1,15 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 12 Dec 2026 (google.com en/US, first SEO run of the day)
+- sapporo station to new chitose airport / to otaru / to hakodate / map / lockers / luggage storage · autocomplete 12 Dec · high · new-chitose-airport-to-sapporo, sapporo-station-coin-lockers, sapporo-to-hakodate-hokuto, sapporo-station-which-exit ✓
+- sapporo station to jozankei onsen · autocomplete 12 Dec · med · only a section in sapporo-extra-day → TOPICS SEO line
+- new chitose airport to niseko / niseko bus / furano / otaru · autocomplete 12 Dec · med · niseko-first-ski-trip ✓; Furano: none → TOPICS SEO line
+- kyoto station hachijo exit / gate / east exit / hachijoguchi bus stop · autocomplete 12 Dec · high · kyoto-station-which-exit (title+desc rewritten 12 Dec)
+- sapporo station east exit / north exit · GSC 12 Dec (pos 32 / 8) · low · sapporo-station-which-exit (East concourse FAQ added 12 Dec)
+- otaru from sapporo station / train / bus / canal · autocomplete 12 Dec · high · otaru-from-sapporo-half-day-or-overnight ✓
+- sapporo in december weather / temperature / what to do / with kids · autocomplete 12 Dec · high · sapporo-in-december-2026 ✓
+
 ## Autocomplete refresh 7 Dec 2026 (google.com en/US, first SEO run of the day)
 - 9 Dec autocomplete gl=us: "shin osaka to" → kyoto / tokyo shinkansen / tokyo / hiroshima / namba station / kyoto station / shinagawa shinkansen / hakata shinkansen / dotonbori · high · all covered except hakata shinkansen = NEW TOPICS line (NEW REGIONS). "hiroshima station" → to miyajima island / to peace memorial park / to atomic bomb dome / luggage storage / hotels / to airport / to miyajimaguchi / shops / map / to tokyo · med · covered by hiroshima-station-which-exit, -luggage-storage, hiroshima-miyajima-one-day, hiroshima-airport-to-city-limousine-bus
 - shin osaka to: kyoto / tokyo / hiroshima / tokyo shinkansen / shinagawa / kyoto station / namba station / shinagawa shinkansen · high · kyoto ✓ (shin-osaka-to-kyoto-station), tokyo ✓ (tokyo-to-kyoto-osaka-shinkansen), namba = NEW TOPICS line (WORK ORDER), hiroshima = NEW TOPICS line (NEW REGIONS)
