@@ -432,6 +432,22 @@ BOOK={
  "haneda-late-arrival-first-night.html":[("Japan eSIM on Klook","Set it up before you fly, so you can call a taxi or check the last train the moment you land.",_KS("japan esim"))],
 }
 _BOOK_CSS='<style>.ctabook{display:block!important;width:100%!important;max-width:640px;margin:18px auto 6px!important;box-sizing:border-box;background:#C9553E;color:#fff!important;text-decoration:none!important;text-align:center;font-weight:800;font-size:17px!important;line-height:1.3!important;padding:15px 14px;border-radius:14px}.ctabook::after{content:none!important;display:none!important}.ctabook small{display:block;font-weight:600;font-size:13px!important;opacity:.9;margin-top:3px}.ctanote{font-size:12px;opacity:.7;text-align:center;margin:0 0 18px}.howbook{background:#FFF8EC;border:2px solid #221D19;border-radius:18px;padding:14px 16px;margin:24px 0;box-shadow:4px 4px 0 #FFD23F}.howbook b.t{display:block;font-size:17px;margin-bottom:6px}.howbook ul{list-style:none;padding:0;margin:0}.howbook li{padding:8px 0;border-top:1px dashed #d8cbb5}.howbook li:first-child{border-top:0}.howbook a{font-weight:800;color:#C9553E}.howbook span{display:block;font-size:14px;opacity:.85}.howbook small{display:block;font-size:12px;opacity:.7;margin-top:8px}.howbook.top{margin:18px 0 8px;background:#fff;border-color:#C9553E;box-shadow:4px 4px 0 #C9553E}.howbook.top b.t{font-size:19px}.howbook a.bk{display:inline-block;background:#C9553E;color:#fff!important;text-decoration:none!important;padding:9px 14px;border-radius:12px;font-size:15.5px;margin-bottom:4px}.howbook.top li{padding:10px 0}</style>'
+# Ling 12 Dec: soft Trip Pack card at the end of every Hokkaido guide (before FAQ / keep-reading). No hard sell.
+_HKD=("sapporo","otaru","niseko","hokkaido","furano","biei","asahiyama","yoichi","jozankei","chitose","hakodate")
+_PACKCARD=('<div class="packcard"><a href="/shop/hokkaido-winter/"><img src="/shop/hokkaido-winter/img/feat.jpg" alt="Hokkaido in Winter: The Trip Pack" width="900" height="506" loading="lazy">'
+ '<span><em>Going to Hokkaido this winter?</em><b>Hokkaido in Winter: The Trip Pack</b><i>Everything from this site and more in one PDF for your phone: survival tips, getting around, the crab guide and ready-made plans.</i><u>See inside · US$5.80 →</u></span></a></div>'
+ '<style>.packcard{max-width:680px;margin:26px auto}.packcard a{display:block;background:#0b1828;color:#eaf2fa!important;border-radius:18px;overflow:hidden;text-decoration:none!important;box-shadow:4px 4px 0 #FFD23F;border:2px solid #221D19}'
+ '.packcard a::after{content:none!important;display:none!important}.packcard img{display:block;width:100%;height:auto;margin:0;border-radius:0}.packcard span{display:block;padding:14px 18px 18px}'
+ '.packcard em{display:block;font-style:normal;font-size:13px;color:#f2c46d;font-weight:700}.packcard b{display:block;font-size:19px;color:#fff;margin:2px 0 4px}.packcard i{display:block;font-style:normal;font-size:14.5px;color:#b9cadb;line-height:1.45}'
+ '.packcard u{display:inline-block;text-decoration:none;background:#f2c46d;color:#2a1a00;font-weight:800;border-radius:999px;padding:8px 15px;margin-top:12px;font-size:15px}</style>')
+if TRIP_PACK_URL:
+    for _s in list(pages):
+        if not any(k in _s for k in _HKD) or _s=="hokkaido.html" and False: continue
+        _h,_c,_b=pages[_s]
+        if 'class="packcard"' in _b: continue
+        _cands=[mm.start() for mm in re.finditer(r'<section[^>]*aria-labelledby="h-(?:faq|more)"|<h2[^>]*id="h-(?:faq|more)"',_b)]
+        _i=min(_cands) if _cands else _b.rfind('</main>')
+        if _i>0: pages[_s]=(_h,_c,_b[:_i]+_PACKCARD+_b[_i:])
 TOPBOOK={"osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
 for _s,_rows in BOOK.items():
     if _s not in pages: continue
