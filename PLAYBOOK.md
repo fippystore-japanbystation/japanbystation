@@ -216,7 +216,7 @@ For EVERY new guide, also write TWO Facebook posts as `site/fbposts/<id>.json` �
 - DM REPLIES TO REAL QUESTIONS (Ling, 11 Dec 15:07). Style for every reply to someone who asked something specific (not the keyword auto-DM):
   * Ling approves each batch in chat before anything is sent (he replies "发" / "全部发" / numbers). Claude drafts, never sends unapproved.
   * Don't reply within seconds: the first message goes at least 3–5 minutes after theirs. Send in several SHORT messages, 30 seconds to 2 minutes apart depending on length (Ling 11 Dec 15:09), like a person typing; never one long block.
-  * Relaxed, natural tone; as few emoji as possible (none unless really needed).
+  * Relaxed, natural tone; as few emoji as possible (none unless really needed). Never write "honestly" (Ling 11 Dec 15:13: "no honestly allowed").
   * Lead with real help (2–3 concrete tips from our checked guides). When giving a link, say it softly: "we wrote about this here, have a look if you're interested".
   * After sending, wait for them to read and reply. No "did that help?" follow-ups (Ling 11 Dec 15:09).
   * NO Klook link in the first reply, unless they asked about exactly that thing (tickets, hotel, lift pass…). Klook comes later, one line, "if it helps" style.
