@@ -1337,6 +1337,9 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     if not k: continue
     assert k not in _kw, f"duplicate keyword {k}"
     _kw[k]={"url":"https://japanbystation.com/"+g["slug"][:-5],"title":g["title"]}
+    # TEASER (Ling 11 Dec 16:19): one short line between the guide link and the booking line, saying what's in the guide, so the DM isn't a hard sell.
+    _card=(g.get("card") or "").strip()
+    if _card: _kw[k]["teaser"]={"lines":[f"{_l} {_card}" for _l in ("In short:","Quick look at what's inside:","The short version:","What's in it:")]}
     if g["slug"] in DMBOOK:
         _lines=DMBOOK_CUSTOM.get(g["slug"]) or [t.replace("{x}",DMBOOK[g["slug"]][0]) for t in DMBOOK_LINES]
         _kw[k]["book"]={"text":_lines[0],"lines":_lines,"url":DMBOOK[g["slug"]][1]}
