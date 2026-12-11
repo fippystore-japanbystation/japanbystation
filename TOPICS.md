@@ -518,8 +518,10 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 
 ## PRIORITY 4 — other Tokyo ideas not covered by the briefs
 - [x] tokyo-last-train-times-and-where-to-stay · LASTTRAIN · page ✓ (11 Dec web-run: last trains Tue 15 Dec 2026 (Yahoo Transit): Shibuya→Asakusa 23:51, Roppongi→Asakusa 23:55, Shinjuku→Asakusa 23:57, Ginza→Asakusa 00:07, Shibuya→Shinjuku 00:33, Shinjuku→Shibuya 00:41, Roppongi→Shinjuku 00:37; first 04:37; taxi from 20 Apr 2026 ¥500/1.0 km + ¥100/232 m (Tokyo Hire-Taxi Assoc.), +20% 22–5; capsules Shinjuku ¥3,300–4,160 (Booking 15 Dec); where to stay Shinjuku/Shibuya vs Asakusa/Ueno; one more = Ginza is 16 min later than Shibuya for Asakusa; 4 CC photos) — FB: none (queue buffer) · was: Tokyo late nights: last trains and where to stay
-- [ ] Tokyo local markets and shopping streets (Ameyoko, Togoshi Ginza, Sunamachi, Tsukiji Outer Market timing)
-- [ ] Tokyo with kids / rainy day / four friends in Tokyo
+- [~] 11 Dec 06:40 Tokyo local markets and shopping streets (Ameyoko, Togoshi Ginza, Sunamachi, Tsukiji Outer Market timing)
+- [~] 11 Dec 06:40 Tokyo with kids (winter: indoor/warm options, split from the line below)
+- [~] 11 Dec 06:40 Four friends in Tokyo (split from the line below)
+- [ ] Tokyo rainy day (split 11 Dec: held for spring/June, PLAYBOOK winter rule "no rain angles" Dec–Feb)
 
 ## LATER (Ling will name other regions; these are placeholders)
 - Kyoto where to stay, Kyoto buses, Hiroshima + Miyajima, Kanazawa, Shirakawa-go, Takayama, Fukuoka, Sapporo
