@@ -637,7 +637,8 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - PDF source: pack/hokkaido (gitignored!) content_v6.md + photo_plan_v6.json: CONTENT=content_v6.md PLANF=photo_plan_v6.json python3 build_pack.py
 - PDF files are uploaded by Ling in the Gumroad editor (never host the paid PDF on a public URL).
 
-## HOKKAIDO FOCUS (Ling, 12 Dec 01:01) — until told otherwise
-- Hakone / Kuromon / Tokyo posts were slow on 11–12 Dec. New Reels, carousels, FB posts and guides lead with SAPPORO / HOKKAIDO, especially WHAT TO EAT (soup curry, miso ramen, jingisukan, seafood bowls, crab, zangi, sweets, markets), plus Otaru, Furano/Biei, Niseko, Asahiyama, Jozankei, Yoichi.
-- No beef-centred content for now (Kobe beef Reel moved to "parked"). A passing mention inside a wider food post is fine; never make beef the topic.
-- Queue order (12 Dec): Hokkaido Reels first (food first), Hokkaido FB posts order 0.10–0.25. Keep new Hokkaido items at the front.
+## HOKKAIDO FOCUS (Ling, 12 Dec 01:10) — until about 26 Dec
+- NOT "everything Hokkaido". MIX: about 1 Hokkaido item in every 2 (Reels and FB posts). HARD FLOOR: never 3 in a row without a Hokkaido one. Food first (soup curry, miso ramen, jingisukan, seafood bowls, crab, zangi, sweets, markets), then Otaru, Furano/Biei, Niseko, Asahiyama, Jozankei, Yoichi.
+- Hakone / Kuromon / Tokyo were slow on 11–12 Dec; other places still fill the other half.
+- No beef-centred content for now (Kobe beef Reel is in "parked"). A passing mention in a wider food post is fine.
+- 12 Dec: queues interleaved H,o,H,o (Reels: 16 Hokkaido; FB: only 6 unposted Hokkaido posts left). PRODUCERS: every run, write new Hokkaido Reels/FB posts first (2 Hokkaido FB posts per run from live Hokkaido guides that have none yet: Asahiyama, Biei, Furano, Niseko, Yoichi, Jozankei, Snow Festival, Otaru aquarium, Hakodate, Tomamu) and insert them so the 1-in-2 mix holds.
