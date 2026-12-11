@@ -628,4 +628,4 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 ## BOOKING BOX PLACEMENT (Ling 11 Dec 22:54)
 - The "Ready to book?" box goes at the END of a guide (before FAQ / keep reading), with a lead-in line. Never mid-article after section 1 (felt random). No second end button.
 - The top "In short" card is soft (light green tint, no thick bar).
-- Travelpayouts Drive "Smart Previews" shows Klook pop-ups with "Act now / Deal may end" wording (fake urgency). Keep it OFF if Ling agrees.
+- Travelpayouts Drive "Smart Previews" shows Klook pop-ups with "Act now / Deal may end" wording (fake urgency). Turned OFF 11 Dec 23:03; Ling: never turn it on again ("不要再开"). Same for Targeted Offers and "Enable all".
