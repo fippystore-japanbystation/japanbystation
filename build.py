@@ -231,7 +231,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw a.lb:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #163a26!important}"
  ".lbw .lbi{flex:0 0 48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:25px;background:#eaf6ee}"
  ".lbw .lbt b{display:block;font-size:16.5px;font-weight:700;color:#163a26;line-height:1.25}.lbw .lbt i{display:block;font-style:normal;font-size:13.5px;color:#4d6457;margin-top:2px;line-height:1.35}"
- ".lbw a.lb.main{background:#ffe27a!important}.lbw a.lb.main .lbi{background:#fff}"
+ ".lbw a.lb.main{background:#ffe27a!important}.lbw a.lb.main .lbi{background:#fff}.lbw a.lb.main .lbt em{display:inline-block;font-size:13px;letter-spacing:.04em;text-transform:none;color:#fff;background:#c8553d;border-radius:999px;padding:2px 10px;margin-bottom:5px}"
  ".lbw a.lb.pack{background:#fff4d6!important}.lbw .lbt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2f7a4f;margin-bottom:1px}"
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
 _lb_pack=(_lb(TRIP_PACK_URL,"Hokkaido in Winter: The Trip Pack","Everything for a snow trip in one PDF: plans, crab, driving, day trips · RM49",cls="pack",ic="🗻") if TRIP_PACK_URL else "")
