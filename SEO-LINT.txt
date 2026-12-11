@@ -1,1 +1,3 @@
-
+niseko-first-ski-trip-from-new-chitose.html	title 67 chars (aim <=60; add "seo_title" to the guide meta)
+niseko-first-ski-trip-from-new-chitose.html	description 169 chars (aim 120-160; add "seo_desc")
+sensoji-morning-or-evening.html	title 339 chars (aim <=60; add "seo_title" to the guide meta)
