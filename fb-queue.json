@@ -1746,6 +1746,31 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-deer-2.jpg"
   },
   {
+   "id": "fb-sumiyoshi-1",
+   "order": 150,
+   "guide": "new-year-in-osaka-2026-2027",
+   "text": "New Year's Eve in Osaka?\nCheck your train home first. 🚃\n\n🚇 The Osaka Metro does not run all night\non 31 December 2026.\nThe Midosuji Line stops at its normal last train.\n\n🔄 The JR Loop Line keeps going\nuntil about 3:00, every 10 minutes or so.\nKeihan runs all night to Kyoto.\n\n⛩️ Sumiyoshi Taisha, Osaka's big New Year shrine,\nopens at 22:00 on the 31st.\nNankai has no late trains there,\nso the morning of 2 or 3 January is easier.\n\n🌅 The first sunrise of 2027\nis at 7:05 in Osaka.\n\nMidnight at the shrine, or a calm morning visit? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Osaka #NewYearJapan #JapanTravel\n\n📷 Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0\n\n📷 More photos: Saigen Jiro (CC0), Ogiyoshisan (CC BY 4.0), Mixtribe Photo (CC BY 2.0), Saigen Jiro (CC0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Sumiyoshi-taisha%2C_Sorihashi-2.jpg/1280px-Sumiyoshi-taisha%2C_Sorihashi-2.jpg",
+     "caption": "The Sorihashi bridge, the steep arch most visitors cross on the way in."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Japanese_New_Year_of_Sumiyoshi_Station_Osaka_%2801%29_IMG_8733_R_20150103.JPG/1280px-Japanese_New_Year_of_Sumiyoshi_Station_Osaka_%2801%29_IMG_8733_R_20150103.JPG",
+     "caption": "The Hankai tram near Sumiyoshi Taisha on 3 January 2015."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Imamiya_Ebisu_Festival%2C_Osaka_Prefecture%3B_January_2013_%2801%29.jpg/1280px-Imamiya_Ebisu_Festival%2C_Osaka_Prefecture%3B_January_2013_%2801%29.jpg",
+     "caption": "Toka Ebisu at Imamiya Ebisu, January 2013."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sumiyoshi-taisha%2C_keidai.jpg/1280px-Sumiyoshi-taisha%2C_keidai.jpg",
+     "caption": "Sumiyoshi Taisha's main halls on a quiet day; at New Year the courtyard fills from gate to gate."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-sumiyoshi-1.jpg"
+  },
+  {
    "id": "fb-depachika-2",
    "order": 151,
    "guide": "depachika-japan-food-halls-how-they-work",
@@ -3162,6 +3187,31 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-takao-1.jpg"
+  },
+  {
+   "id": "fb-kenrokuen-1",
+   "order": 205,
+   "guide": "kenrokuen-in-winter-yukitsuri-hours",
+   "text": "Kenrokuen is free in winter,\nif you come before breakfast. ❄️\n\n🌅 From November to February,\ntwo gates open at 6:00:\nRenchimon and Zuishinzaka.\nYou just have to be out by 7:45.\n\n🎟️ From 8:00 it's ¥320,\ncash only at the gate.\n\n🪢 All winter the pines wear rope tents\ncalled yukitsuri.\nThe Karasaki pine alone has about 800 ropes,\nto stop heavy snow snapping the branches.\n\nWould you get up at 6 for an empty garden? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Kenrokuen #Kanazawa #JapanTravel\n\n📷 yosi.nakao / Wikimedia Commons, CC BY-SA 2.1 JP\n\n📷 More photos: Akimoto (CC BY-SA 3.0), tab2_dawa (CC BY 2.0), Aspere (CC0), Winniepix (CC BY 2.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yukitsuri.jpg",
+     "caption": "Yukitsuri at Kenrokuen after snowfall."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Mayumizaka_Entrance%2C_Kenrokuen_-_Dec_24%2C_2005.jpg/1280px-Mayumizaka_Entrance%2C_Kenrokuen_-_Dec_24%2C_2005.jpg",
+     "caption": "Kenrokuen's Mayumizaka entrance in a December snowfall."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Kanazawa_Castle_260123_01.jpg/1280px-Kanazawa_Castle_260123_01.jpg",
+     "caption": "Kanazawa Castle after snow, 23 January 2026."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Kenrokuen_Garden%2C_Kanazawa_%2853621201294%29.jpg/1280px-Kenrokuen_Garden%2C_Kanazawa_%2853621201294%29.jpg",
+     "caption": "Even without snow the ropes make the picture."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-kenrokuen-1.jpg"
   },
   {
    "id": "fb-kitsune-1",
