@@ -1417,7 +1417,7 @@ for _r,_d,_fs in os.walk(OUT):
 open(os.path.join(OUT, "_redirects"), "w").write("/guides/:slug /:slug 301\n/guides/:slug.html /:slug.html 301\n/hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301\n/hakone-ropeway-closed-plan-b.html /gora-to-lake-ashi-bus-or-ropeway.html 301\n/park-hyatt-niseko-vs-hilton-niseko-village /park-hyatt-niseko-hanazono-ski-stay 301\n/park-hyatt-niseko-vs-hilton-niseko-village.html /park-hyatt-niseko-hanazono-ski-stay.html 301\n")
 
 # Google Analytics 4 (Ling, 24 Nov; property "Japan by Station", same Google account as Search Console) on every page
-_GA='<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>\n<script>try{if(/[?&]team=(1|0)/.test(location.search)){if(/team=1/.test(location.search))localStorage.setItem("jbs_team","1");else localStorage.removeItem("jbs_team")}if(localStorage.getItem("jbs_team"))window["ga-disable-G-G13XXKV55G"]=true}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:(function(){try{var k=document.querySelector(".kicker");return k?k.textContent.split("·")[0].trim():(location.pathname=="/"?"Home":"Other")}catch(e){return "Other"}})()});document.addEventListener("click",function(e){try{var a=e.target.closest("a");if(!a)return;var h=a.href||"";if(/klook|emrldtp|booking\\.com|agoda|airalo|saily|getyourguide|tp\\.st|travelpayouts|invl\\.me|kkday|tiqets|rakuten|trip\\.com/i.test(h)||/sponsored/.test(a.rel)){var bl=a.closest(".endbook")?"end_button":a.closest(".howbook.top")?"top_box":a.closest(".howbook")?"bottom_box":a.closest(".book3")?"home_book":a.closest(".card")?"card":"inline";var pt=a.getAttribute("data-partner")||(/klook|emrldtp/i.test(h)?"klook":/booking/i.test(h)?"booking":/agoda/i.test(h)?"agoda":/airalo|saily/i.test(h)?"esim":/kkday/i.test(h)?"kkday":/tiqets/i.test(h)?"tiqets":/rakuten/i.test(h)?"rakuten":/trip\\.com/i.test(h)?"tripcom":"other");gtag("event","affiliate_click",{partner:pt,block:bl,link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host){var b2=a.closest(".kgrid")?"keep_reading":a.closest(".kr-next")?"next_up":a.closest(".kr-chips")?"chips":a.closest(".crumbs")?"breadcrumb":a.closest(".nav")?"nav":a.closest(".city2")?"city_tile":a.closest(".quick-answer")?"quick_answer":a.closest("main")?"in_text":"";if(b2)gtag("event","next_step_click",{block:b2,link_text:(a.textContent||"").trim().slice(0,80)})}}catch(_){}},true);</script>'
+_GA='<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>\n<script>try{if(/[?&]team=(1|0)/.test(location.search)){if(/team=1/.test(location.search))localStorage.setItem("jbs_team","1");else localStorage.removeItem("jbs_team")}if(localStorage.getItem("jbs_team"))window["ga-disable-G-G13XXKV55G"]=true}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:(function(){try{var k=document.querySelector(".kicker");return k?k.textContent.split("·")[0].trim():(location.pathname=="/"?"Home":"Other")}catch(e){return "Other"}})()});document.addEventListener("click",function(e){try{var a=e.target.closest("a");if(!a)return;var h=a.href||"";if(/klook|emrldtp|booking\\.com|agoda|airalo|saily|getyourguide|tp\\.st|travelpayouts|invl\\.me|kkday|tiqets|rakuten|trip\\.com|expedia/i.test(h)||/sponsored/.test(a.rel)){var bl=a.closest(".endbook")?"end_button":a.closest(".howbook.top")?"top_box":a.closest(".howbook")?"bottom_box":a.closest(".book3")?"home_book":a.closest(".card")?"card":"inline";var pt=a.getAttribute("data-partner")||(/klook|emrldtp/i.test(h)?"klook":/booking/i.test(h)?"booking":/agoda/i.test(h)?"agoda":/airalo|saily/i.test(h)?"esim":/kkday/i.test(h)?"kkday":/tiqets/i.test(h)?"tiqets":/rakuten/i.test(h)?"rakuten":/trip\\.com/i.test(h)?"tripcom":/expedia/i.test(h)?"expedia":"other");gtag("event","affiliate_click",{partner:pt,block:bl,link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host){var b2=a.closest(".kgrid")?"keep_reading":a.closest(".kr-next")?"next_up":a.closest(".kr-chips")?"chips":a.closest(".crumbs")?"breadcrumb":a.closest(".nav")?"nav":a.closest(".city2")?"city_tile":a.closest(".quick-answer")?"quick_answer":a.closest("main")?"in_text":"";if(b2)gtag("event","next_step_click",{block:b2,link_text:(a.textContent||"").trim().slice(0,80)})}}catch(_){}},true);</script>'
 for _r,_d,_fs in os.walk(OUT):
     for _f in _fs:
         if _f.endswith(".html"):
@@ -1425,6 +1425,41 @@ for _r,_d,_fs in os.walk(OUT):
             if "G-G13XXKV55G" not in _t and "<head>" in _t:
                 open(_pth,"w",encoding="utf-8").write(_t.replace("<head>","<head>\n"+_GA,1))
 
+
+# EXPEDIA HOTELS (Ling 11 Dec 18:07, Expedia Creator approved): hotel/area links go to Expedia (hotel specialist,
+# trusted by US/EU readers); Klook stays for tours, tickets, passes and transfers. Links made in the Creator Hub
+# link builder (Hotel-Search?destination=...), tracking checked (affcid=US.DIRECT.PHG...). Named single hotels stay on Klook.
+EXPEDIA={"osaka":"3QjdegA","tokyo":"gxL9qRg","kyoto":"NOe3Qyf","fukuoka":"D3ZV3T3","hiroshima":"3dilqBW","nara":"wlYboth",
+ "nagoya":"oy0pO7T","okinawa":"obzguVm","sapporo":"seFpGKP","hakone":"sQqQTeQ","kawaguchiko":"E029956","takayama":"WKdcLUY",
+ "kamakura":"bakpKxN","amanohashidate":"Jrwfnsf","kanazawa":"D8dhdWz","otaru":"08tWCMt","kobe":"npNBSau","hakodate":"lFFrcDq",
+ "ueno":"yl0VNqG","asakusa":"QqWx7qY","niseko":"YLMASar","asahikawa":"kUz5OLo","shinjuku":"IM1wdAM","tokyo station":"vWniMwN",
+ "furano":"IuvjQ14","shibuya":"46Y99Jo","odori":"MmYs4nV","sapporo station":"dh1Z5Dm","kyoto station":"7FbwaSV",
+ "osaka station":"IWfUmPR","umeda":"IWfUmPR","nara park":"ISZYWYq","namba":"SgEPmsB"}
+_EXK=sorted(EXPEDIA,key=len,reverse=True)
+def _exp_key(text,href):
+    t=text.lower(); h=href.lower().replace("%20"," ").replace("-"," ")
+    for k in _EXK:
+        if re.search(r"\b"+k+r"\b",t): return k
+    for k in _EXK:
+        if re.search(r"\b"+k+r"\b",h): return k
+    if "lake kawaguchi" in h: return "kawaguchiko"
+    return None
+_exp_n=[0]
+def _to_expedia(m):
+    a,href,mid,text,end=m.group(1),m.group(2),m.group(3),m.group(4),m.group(5)
+    if "klook" not in href: return m.group(0)
+    if not re.match(r"\s*(hotels?|stays|hotels and ryokan)\b",text,re.I) or "on Klook" not in text: return m.group(0)
+    k=_exp_key(text,href)
+    if not k: return m.group(0)
+    _exp_n[0]+=1
+    return a+"https://expedia.com/affiliate/"+EXPEDIA[k]+mid.replace('target="_blank"','target="_blank" data-partner="expedia"')+text.replace("on Klook","on Expedia")+end
+for _r,_d,_fs in os.walk(OUT):
+    for _f in _fs:
+        if not _f.endswith(".html"): continue
+        _pth=os.path.join(_r,_f); _t=open(_pth,encoding="utf-8").read(); _o=_t
+        _t=re.sub(r'(<a\b[^>]*?href=")([^"]+)("[^>]*>)([^<]{0,120})(</a>)',_to_expedia,_t)
+        if _t!=_o: open(_pth,"w",encoding="utf-8").write(_t)
+print("expedia hotel links:",_exp_n[0])
 
 # SEO/GEO pass (24 Nov): faster first image (Core Web Vitals LCP p90 was ~7.8 s), responsive Pexels images,
 # a full-text llms-full.txt for AI answer engines, and an IndexNow key so Bing (which feeds ChatGPT search) can be pinged.
