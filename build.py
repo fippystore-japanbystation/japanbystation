@@ -1108,6 +1108,15 @@ for fn,(h,active,b) in pages.items():
     _page=_re.sub(r'"([a-z0-9][a-z0-9-]*)\.html(#[^"]*)?"', lambda m: '"/'+m.group(1)+(m.group(2) or '')+'"', _page)   # link targets inside inline scripts
     # AFFILIATE LINK MAP (10 Dec, Involve Asia approved): brain/aff-links.json maps a plain partner URL used in a page
     # (e.g. a booking.com search link) to its tracked Involve Asia short link; partner is kept in data-partner for GA.
+    # Ling 11 Dec: hotels on Klook for now (Klook hotels 8% until 31 Dec; Booking/Trip.com/Agoda not open to us yet: Travelpayouts
+    # needs 3 months of traffic, Involve Asia rejected). Every Booking.com area search becomes the same Klook search "<area> hotel".
+    def _bk2kl(m):
+        from urllib.parse import unquote_plus, quote
+        q=unquote_plus(m.group(1)).replace(",", " ")
+        q=_re.sub(r"\s+"," ",q).strip()+" hotel"
+        return 'href="https://www.klook.com/en-US/search/result/?query='+quote(q)+'" data-partner="klook"'
+    _page=_re.sub(r'href="https://www\.booking\.com/searchresults\.html\?ss=([^"&]+)[^"]*"',_bk2kl,_page)
+    _page=_page.replace(">Opens Booking.com, already searched. Pick your dates.<",">Opens Klook, already searched. Pick your dates.<").replace("on Booking.com</a>","on Klook</a>")
     for _o,_t in AFF.items():
         if _o in _page: _page=_page.replace(f'href="{_o}"',f'href="{_t["to"]}" data-partner="{_t["p"]}"')
     open(f"{OUT}/{fn}","w").write(_page)
