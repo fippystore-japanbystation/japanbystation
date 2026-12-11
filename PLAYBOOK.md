@@ -624,3 +624,8 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 ## DM OPENERS (Ling 11 Dec 22:35)
 - When someone just commented a keyword or messaged us first, open with a friendly greeting: "Hi <name>, thanks for the comment!", "Hey <name>, thanks for checking out the post!", "Hi <name>! Thanks so much for the comment." (Ling dropped "thanks for stopping by" and "nice to hear from you")
 - Never open with "ohh good one", "Done haha", "Glad you asked" or "thanks for asking" unless they actually asked a question. These read as weird to someone who only commented a word. Applies to keyword auto-DMs (n8n Run node openers) and to manual replies.
+
+## BOOKING BOX PLACEMENT (Ling 11 Dec 22:54)
+- The "Ready to book?" box goes at the END of a guide (before FAQ / keep reading), with a lead-in line. Never mid-article after section 1 (felt random). No second end button.
+- The top "In short" card is soft (light green tint, no thick bar).
+- Travelpayouts Drive "Smart Previews" shows Klook pop-ups with "Act now / Deal may end" wording (fake urgency). Keep it OFF if Ling agrees.
