@@ -209,6 +209,37 @@ pages["credits.html"]=(head("Photo credits","Credits and licences for the photos
   <h2>Home page</h2>
   <p>@@CITYCRED@@</p>
 '''))
+# LINK-IN-BIO PAGE (Ling 11 Dec): one link for the IG bio and the FB Page. Free help first, the paid pack in the middle,
+# booking tools after. TRIP_PACK_URL stays empty until the Gumroad product exists; the pack card only shows once it is set.
+TRIP_PACK_URL=""
+def _lb(href,title,sub="",cls="",ext=False):
+    rel=' target="_blank" rel="sponsored noopener"' if ext else ''
+    return f'<a class="lb {cls}" href="{href}"{rel}><b>{title}</b>'+(f'<span>{sub}</span>' if sub else '')+'</a>'
+_LB_CSS=("<style>.lbw{max-width:520px;margin:0 auto;text-align:center}"
+ ".lbw h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin:28px 0 10px;color:#6b5f55}"
+ ".lbw a.lb{display:block!important;width:auto!important;text-align:left!important;background:#fff!important;color:#221D19!important;border:2.5px solid #221D19!important;border-radius:14px!important;padding:13px 16px!important;margin:10px 0!important;box-shadow:3px 3px 0 #221D19!important;text-decoration:none!important;font-weight:400!important}.lbw a.lb::after,.lbw a.lb::before{content:none!important;display:none!important}"
+ ".lbw a.lb b{display:block;font-size:17px;color:#221D19!important}.lbw a.lb span{display:block;font-size:14px;color:#5b5048!important;margin-top:2px}"
+ ".lb:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #221D19}"
+ ".lbw a.lb.pack{background:#FFD23F!important}.lbg{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}"
+ ".lbw .lead{font-size:17px;margin:6px 0 0}.lbw .fine{font-size:13px;color:#6b5f55;margin-top:24px}</style>")
+_lb_cities="".join(_lb(u,t) for u,t in [("tokyo.html","Tokyo"),("osaka.html","Osaka"),("kyoto.html","Kyoto"),("hokkaido.html","Hokkaido"),("nara.html","Nara"),("fukuoka.html","Fukuoka")])
+_lb_winter=(_lb("sapporo-winter-things-i-wish-i-knew.html","Sapporo in winter: what we wish we knew","Ice, daylight, what to wear, what to book")
+ +_lb("niseko-first-ski-trip-from-new-chitose.html","First ski trip to Niseko","From the airport to your first lesson")
+ +_lb("sapporo-winter-day-trips-to-book.html","Day trips from Sapporo","Otaru, Asahiyama Zoo, Biei and more")
+ +_lb("tokyo-winter-illuminations-2026.html","Tokyo winter lights 2026","Where, when and how to get there")
+ +_lb("osaka-winter-lights-2026.html","Osaka winter lights 2026"))
+_lb_hotels="".join(_lb(u,t,"on Expedia",ext=True) for u,t in [("https://expedia.com/affiliate/gxL9qRg","Tokyo hotels"),("https://expedia.com/affiliate/3QjdegA","Osaka hotels"),("https://expedia.com/affiliate/NOe3Qyf","Kyoto hotels"),("https://expedia.com/affiliate/seFpGKP","Sapporo hotels")])
+_lb_pack=(("<h2>Planning Hokkaido this winter?</h2>"+_lb(TRIP_PACK_URL,"Hokkaido in Winter: The Trip Pack · RM49","42-page PDF: where to stay, crab and food, day trips, driving rules, ready-made 3, 5 and 7-day plans",cls="pack",ext=True)) if TRIP_PACK_URL else "")
+_links_inner=(_LB_CSS+'<div class="lbw"><p class="lead">Free Japan trip guides, checked by us. Quick answers: which exit, which train, where to stay.</p>'
+ +'<h2>Pick your city</h2><div class="lbg">'+_lb_cities+'</div>'+_lb("okinawa.html","Okinawa")+_lb("guides.html","All guides","Every guide on one page")
+ +'<h2>Winter right now</h2>'+_lb_winter+_lb_pack
+ +'<h2>Book with the tools we use</h2><div class="lbg">'+_lb_hotels+'</div>'
+ +_lb("https://www.klook.com/en-US/search/result/?query=japan","Tours, tickets and day trips","on Klook",ext=True)
+ +_lb("japan-esim-before-you-fly.html","Japan eSIM: what to buy before you fly","Our guide, with the options we'd pick")
+ +_lb("https://www.welcomepickups.com/","Airport pick-ups","Driver waiting at arrivals, fixed price",ext=True)
+ +'<h2>Questions?</h2>'+_lb("https://www.instagram.com/japanbystation/","Message us on Instagram","@japanbystation · we read every message")
+ +'<p class="fine">Some links earn us a small commission if you book, at no extra cost to you. <a href="disclosure.html">How we make money</a></p></div>')
+pages["links.html"]=(head("Japan by Station · Links","Free Japan trip guides by city (Tokyo, Osaka, Kyoto, Hokkaido and more), what to see and book this winter, and the hotel and tour sites we use."),"",simple("","Japan by Station",_links_inner))
 pages["privacy.html"]=(head("Privacy Policy","How Japan by Station handles your data on japanbystation.com and on Instagram: site analytics, booking-site cookies, Instagram comments and messages."),"",simple("","Privacy Policy",'''
   <p><i>Last updated 25 November 2026.</i> Japan by Station runs japanbystation.com and the Instagram account <b>@japanbystation</b>. This policy explains what data we handle and why.</p>
   <h2>On this website</h2>
