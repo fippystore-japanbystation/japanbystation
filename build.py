@@ -861,8 +861,8 @@ _HUBSET={cslug(c)+".html" for c in {g["city"] for g in ALLG}}
 for _fn in list(pages):  # SEO 25 Nov: hubs get their own hero as og:image; about/guides the home photo
     if _fn in OGIMG: continue
     _mm=re.search(r'<img\b[^>]*?(?:pexels:|photos/)(\d+)',pages[_fn][2])
-    if _mm and _fn not in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html"): P["p_"+_fn]=int(_mm.group(1)); OGIMG[_fn]="p_"+_fn
-    elif _fn in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html"): OGIMG[_fn]="glico"
+    if _mm and _fn not in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html","links.html"): P["p_"+_fn]=int(_mm.group(1)); OGIMG[_fn]="p_"+_fn
+    elif _fn in ("about.html","guides.html","privacy.html","disclosure.html","data-deletion.html","how-we-check.html","credits.html","links.html"): OGIMG[_fn]="glico"
     elif _fn in _HUBSET:  # SEO 9 Dec run 5: hubs whose first photo is a Wikimedia hero (Kobe) had no og:image
         _wm=re.search(r'<img\b[^>]*?src="(https://upload\.wikimedia\.org/[^"]+)"',pages[_fn][2])
         if _wm: P["p_"+_fn]=_wm.group(1); OGIMG[_fn]="p_"+_fn
