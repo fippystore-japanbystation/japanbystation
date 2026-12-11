@@ -51,6 +51,344 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-local-1b.jpg"
   },
   {
+   "id": "fb-zangi-1",
+   "order": 0.1,
+   "guide": "food-near-sapporo-station",
+   "text": "In Hokkaido, fried chicken has its own name:\nzangi. 🍗\n\nNear Sapporo Station's North exit,\none shop fries it in about ten flavours,\nevery night until 23:30.\n\nFollow Japan by Station\nfor one Japan tip a day.\n\n#Sapporo #Zangi #Hokkaido\n\n📷 More photos: se7en (CC BY 2.0), Savannah Rivka (CC BY-SA 4.0), 切干大根 (CC BY-SA 4.0), Totti (CC BY-SA 4.0), ノボホショコロトソ (CC BY 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E5%96%AB%E8%8C%B6%E5%BA%97%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%82_%287072356845%29.jpg/500px-%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E5%96%AB%E8%8C%B6%E5%BA%97%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%82_%287072356845%29.jpg",
+     "caption": "A classic kissaten morning, the kind Cozy Corner serves (photo from another coffee shop)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Curry_dish_at_Rojiura_Curry_SAMURAI_in_Sapporo%2C_Japan_%28242%29.jpg/500px-Curry_dish_at_Rojiura_Curry_SAMURAI_in_Sapporo%2C_Japan_%28242%29.jpg",
+     "caption": "Soup curry at a Rojiura Curry SAMURAI branch in Sapporo; the APIA shop is 3 minutes from the gates."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Uni_don_in_shakotan.jpg/500px-Uni_don_in_shakotan.jpg",
+     "caption": "Uni-don, a bowl of raw sea urchin on rice (photo from Shakotan, not Murakami's own bowl)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Matsuo_Jingisukan.jpg/500px-Matsuo_Jingisukan.jpg",
+     "caption": "Jingisukan at Matsuo Jingisukan (not necessarily the Sapporo Ekimae shop)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Zangi_of_Katsuten_02.jpg/500px-Zangi_of_Katsuten_02.jpg",
+     "caption": "Zangi, Hokkaido's fried chicken (photo from another Hokkaido shop)."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/36464855/pexels-photo-36464855.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-soupcurry-1",
+   "order": 0.11,
+   "guide": "sapporo-where-locals-eat",
+   "text": "Most visitors eat their Sapporo seafood bowl at Nijo Market downtown. The market next to the city's wholesale market is about 20 minutes from Odori, has around 60 shops and 20 or so restaurants, and fills with local workers at lunch 👇\n\nWe put this together from Sapporo's official tourism pages and checked every opening time.\n\n🦀 BREAKFAST: CURB MARKET\n\nTozai Line from Odori to Nijuyonken, about 10 minutes, then a 7-minute walk. It's open 6:00 to 17:00 (restaurants from 7:00), every day. Most fish shops have a dining room, so you eat what you just picked. Go between 8:00 and 11:00, when the stock is best.\n\n🐟 SHORT ON TIME: NIJO MARKET\n\nDowntown by Bus Center-mae, with shops over 100 years old. Restaurants open 6:00 to 21:00, so it also works for an early dinner.\n\n🍛 SOUP CURRY\n\nGaraku, in a basement near Odori, simmers its broth for two days and closes when it runs out. Or ride out to Kotoni, where Picante cooks each curry in its own small pot under the JR station.\n\n🍜 RAMEN\n\nThe famous alley in Susukino has 17 miso ramen shops, and it's where locals end a night out. Keyaki, around the corner, serves until 2 a.m. every day.\n\nSeafood bowl, soup curry or miso ramen: which comes first for you?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #Hokkaido #SapporoFood",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/11759687/pexels-photo-11759687.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Downtown Sapporo: Nijo Market is a short walk from the Tanukikoji arcade."
+    },
+    {
+     "url": "https://images.pexels.com/photos/31872339/pexels-photo-31872339.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Thin broth, big vegetables, rice on the side: the soup curry format."
+    },
+    {
+     "url": "https://images.pexels.com/photos/40689959/pexels-photo-40689959.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Sweetcorn, egg and a rich broth: what a cold Sapporo night calls for."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-soupcurry-1.jpg"
+  },
+  {
+   "id": "fb-jingisukan-1",
+   "order": 0.12,
+   "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+   "text": "In Sapporo, dinner is grilled mutton.\nAnd one famous counter stays open until 5 a.m. 👇\n\n🔥 Jingisukan\nMutton on a domed iron pan,\nvegetables round the edge.\nDaruma in Susukino has served it since 1954.\nA plate is about ¥1,280.\nGo at 17:00, when it opens, for the shortest wait.\n\n🍜 Miso ramen\nThick, rich and made for winter.\nSumire's main shop is a few subway stops\nsouth of Susukino. Closed Wednesdays.\n\n🍦 Soft serve, even in snow\nKinotoya by Odori Park won the rich category\nof New Chitose Airport's 2026 soft-serve poll.\nSeven years in a row.\n\nMutton, miso ramen or soft serve:\nwhat would you have first in Sapporo? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Sapporo #HokkaidoFood #JapanTravel\n\n📷 More photos: ノボホショコロトソ (CC BY 4.0), 欅 (CC BY-SA 3.0), ノボホショコロトソ (CC BY 4.0), Raita Futo (CC BY 2.0), Keith Blayney (CC BY-SA 3.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Nishiokoppe_Soft_serve_at_Hokkaido_University_Museum_01.jpg/960px-Nishiokoppe_Soft_serve_at_Hokkaido_University_Museum_01.jpg",
+     "caption": "Hokkaido milk soft serve, Sapporo (the dish, not Kinotoya's)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Zangi_20120527.JPG/1280px-Zangi_20120527.JPG",
+     "caption": "Zangi (the dish, not Hotei's)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Miso_ramen_of_Sapporo_01.jpg/1280px-Miso_ramen_of_Sapporo_01.jpg",
+     "caption": "Sapporo miso ramen (the dish, not Sumire's or Shingen's)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Jingisukan_%2832663955448%29.jpg/1280px-Jingisukan_%2832663955448%29.jpg",
+     "caption": "Jingisukan on its domed pan (the dish, not Daruma's)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Susukino-night_from_TV_Tower.JPG/1280px-Susukino-night_from_TV_Tower.JPG",
+     "caption": "Susukino at night from the Sapporo TV Tower."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-daimaru-1",
+   "order": 0.13,
+   "guide": "daimaru-sapporo-food-hall",
+   "text": "Every Thursday at 13:00,\na whole tuna gets cut up\nin a department store basement. 🐟\n\nIt happens at Daimaru Sapporo,\nright next to Sapporo Station.\n\nAfter the show, lean, medium-fatty\nand fatty tuna sell at the same price.\nSo the fatty cuts are the deal.\n\nThe same counter does\n2 packs of fish or sushi for ¥1,000\non Thursdays.\n\nWould you eat it in your hotel room,\nor save it for a picnic in the snow? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Sapporo #Depachika #JapanTravel\n\n📷 More photos: Braveheart (CC BY-SA 4.0), Ocdp (CC0), Gpx-evo (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/001_Daimaru_Sapporo.jpg/1280px-001_Daimaru_Sapporo.jpg",
+     "caption": "Daimaru Sapporo, joined to the west end of Sapporo Station; the food hall is in the basement."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Mitarashi_dango_001.jpg/1280px-Mitarashi_dango_001.jpg",
+     "caption": "Soy-glazed dango like these (the dish, not Ikkyu Daifukudo's own)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Mori-ikameshi.JPG/1280px-Mori-ikameshi.JPG",
+     "caption": "Ikameshi from Ikameshi Abe Shoten, at the event stall 2–8 December 2026."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/36503366/pexels-photo-36503366.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-soupcurry-2",
+   "order": 0.14,
+   "guide": "sapporo-where-locals-eat",
+   "text": "Soup curry or miso ramen for your first night in Sapporo? We'd say both, just not at the same time: soup curry for dinner, then ramen around 1 a.m. That's how Susukino ends its nights 👇\n\n🤔 A or B: soup curry in a basement downtown, or out in a residential neighbourhood? Pick one, then see where we'd go 👉 https://japanbystation.com/sapporo-where-locals-eat?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🅰️ SOUP CURRY DOWNTOWN\n\nGaraku sits in a basement near Odori. The pork-bone and herb broth simmers for two days, with kelp and bonito added, and the shop closes when it runs out. Go early.\n\n🅱️ SOUP CURRY WHERE PEOPLE LIVE\n\nKotoni is a few stops west on JR or the Tozai Line. Picante cooks each curry in its own small pot under the JR station, and Sapporo Rakkyo nearby is a gentle first try (closed the third Wednesday of the month).\n\n🍜 AND THE LATE BOWL\n\nGanso Ramen Yokocho is a 42-metre alley of 17 miso ramen shops, crowded from morning to night. Keyaki, three minutes from Susukino Station, is open 10:00 to 2:00, every day of the year.\n\n💡 HOW TO ORDER SOUP CURRY\n\nPick the spice level, the rice size and one or two toppings. Two is plenty, because the bowl already has big pieces of Hokkaido vegetables.\n\n👉 Plus a free shuttle to a seafood breakfast and a bath inside the market:\nhttps://japanbystation.com/sapporo-where-locals-eat?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSo which is it, A or B?\n\n#Sapporo #Susukino #SoupCurry",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/11759687/pexels-photo-11759687.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Downtown Sapporo: Nijo Market is a short walk from the Tanukikoji arcade."
+    },
+    {
+     "url": "https://images.pexels.com/photos/31872339/pexels-photo-31872339.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Thin broth, big vegetables, rice on the side: the soup curry format."
+    },
+    {
+     "url": "https://images.pexels.com/photos/40689959/pexels-photo-40689959.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Sweetcorn, egg and a rich broth: what a cold Sapporo night calls for."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-soupcurry-2.jpg"
+  },
+  {
+   "id": "fb-odori-1",
+   "order": 0.15,
+   "guide": "sapporo-in-december-2026",
+   "text": "Snow, lights and hot wine\nunder the TV Tower ❄️\n\nThis is Sapporo's Odori Park in December.\nThe White Illumination (46 years running)\nand the Munich Christmas Market\nshare the same park.\n\nThe market's mug has a new design every year.\n\nFollow Japan by Station for one Japan place a day.\n\n#Sapporo #Hokkaido #OdoriPark #JapanInWinter #JapanTravel",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37411869/pexels-photo-37411869.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Clear, cold and snowy: a typical December afternoon in central Sapporo."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36053234/pexels-photo-36053234.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The market sits right below the TV Tower, at the east end of Odori Park."
+    },
+    {
+     "url": "https://images.pexels.com/photos/10408337/pexels-photo-10408337.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Red Brick Office: new to the illumination in 2026, lit in blue after dark."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36477214/pexels-photo-36477214.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Snow on the hills and the streets: dress for it before the evening walk."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/31415732/pexels-photo-31415732.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-otaru-1",
+   "order": 0.16,
+   "guide": "otaru-from-sapporo-half-day-or-overnight",
+   "text": "Otaru is 41 minutes from Sapporo, and in winter the canal's 63 gas lamps come on by about four in the afternoon. That one fact decides whether you need a hotel there at all 👇\n\n🤔 Half day or overnight? Guess first, then check our answer 👉 https://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n❄️ HALF DAY (our pick, December to February)\n\nSapporo's sunset is about 16:00 all December. Leave after lunch, eat a seafood bowl at Sankaku Market next to the station, walk the canal and Sakaimachi street, and you're back at the water as the lamps light up. The last direct train back left Otaru at 23:08 on our sample weekday.\n\n🌅 OVERNIGHT (our pick in summer)\n\nIn June sunset is after 19:00, so the lamps come on late. Staying means a sushi dinner without watching the clock, and Isezushi takes phone bookings up to two months ahead.\n\n🚆 THE SEAT TRICK\n\nSit on the right leaving Sapporo. After Zenibako the line runs right along Ishikari Bay. Coming back, sit on the left.\n\n🛶 THE HOT TICKET\n\nThe 40-minute night canal cruise sails from 16:30 to 18:30, ¥2,000. Tickets are online only; the counter doesn't sell them.\n\n📅 WORTH KNOWING\n\nThe Otaru Snow Light Path runs 6–13 February 2027, the same week as the Sapporo Snow Festival.\n\n👉 Otaru's free bank museum (a warm half hour before the lamps), plus the full route and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWould you do Otaru in an afternoon, or stay the night? 🏮\n\n#Otaru #OtaruCanal #Sapporo",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/15498787/pexels-photo-15498787.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Winter on the line west of Sapporo. Grab a right-hand window seat for the bay."
+    },
+    {
+     "url": "https://images.pexels.com/photos/29989984/pexels-photo-29989984.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "A seafood bowl for breakfast is the Sankaku Market habit. Queues start early."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37141564/pexels-photo-37141564.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The former Temiya Line: Hokkaido's first railway, now a walk through town."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-otaru-1.jpg"
+  },
+  {
+   "id": "fb-odori-2",
+   "order": 0.17,
+   "guide": "sapporo-in-december-2026",
+   "text": "Sapporo's winter lights began in 1981\nwith about 1,000 bulbs.\nThis December they share Odori Park\nwith a German Christmas market 👇\n\n🤔 Guess what's new this year, then check 👉 https://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🎄 The Munich Christmas Market, 25th year.\n11:00–21:00 daily, last order 20:45.\nEvery stall takes cards.\n\n✨ Odori Park is lit until 25 December.\nEkimae-dori stays lit until 11 February.\n\n🆕 From 9 to 28 January,\nNakajima Park gets light creatures\nyou can walk inside.\n\n❄️ Our take: come before the 25th to get both.\n\n👉 The order that beats the crowds:\nhttps://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSapporo's lights or Tokyo's? ❄️\n\n#Sapporo #OdoriPark #SapporoWhiteIllumination #MunichChristmasMarket #Susukino #Hokkaido #HokkaidoTravel #JapanInWinter #ChristmasInJapan #JapanTravel #TravelJapan #JapanTrip #VisitJapan #JapanGuide",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37411869/pexels-photo-37411869.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Clear, cold and snowy: a typical December afternoon in central Sapporo."
+    },
+    {
+     "url": "https://images.pexels.com/photos/10408337/pexels-photo-10408337.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Red Brick Office: new to the illumination in 2026, lit in blue after dark."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36477214/pexels-photo-36477214.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Snow on the hills and the streets: dress for it before the evening walk."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-odori-2.jpg"
+  },
+  {
+   "id": "fb-chitose-1",
+   "order": 0.18,
+   "guide": "new-chitose-airport-to-sapporo",
+   "text": "Just landed at New Chitose Airport?\nThe train to Sapporo takes 33 minutes,\nand Suica just works.\nBut sometimes the bus is the smarter ride 👇\n\n🤔 Full guide 👉 https://japanbystation.com/new-chitose-airport-to-sapporo?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🚆 Option A: JR Rapid Airport train\nSix trains an hour in the daytime.\n33 to 43 minutes, depending on the train.\n💴 ¥1,230, no booking needed.\n💺 Car 4 has reserved u-seats, ¥1,000 extra\n(¥800 if you book online).\n\n🚌 Option B: the airport bus\n💴 ¥1,500 to Sapporo Station or Susukino.\n🏨 It also stops at some big hotels,\nlike Keio Plaza Hotel Sapporo\nand Grand Mercure Sapporo Odori Koen.\nPay when you get off. No Suica.\n\n🚗 Option C: taxi or rental car\nA taxi takes about 60 minutes\nand costs from about ¥17,000.\nRent a car only if you're driving\non into the countryside.\n\n💭 Our take\nTake the train,\nunless your hotel is a bus stop.\nThen the bus drops you at the door.\n\n❄️ Heavy snow can stop trains.\nIn January 2026, JR Hokkaido cancelled\n1,145 trains in two days.\n\n👉 A seafood bowl upstairs, before you leave the airport:\nhttps://japanbystation.com/new-chitose-airport-to-sapporo?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nTrain or bus after a long flight? 👇\n\n#Sapporo #NewChitose #NewChitoseAirport",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/35837217/pexels-photo-35837217.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "New Chitose Airport in winter, where most Hokkaido trips begin."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36595976/pexels-photo-36595976.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Sapporo trains run in deep snow most days, but big storms can stop them."
+    },
+    {
+     "url": "https://images.pexels.com/photos/19267311/pexels-photo-19267311.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Eat first, then head down to the trains: the station is right under the terminal."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36595972/pexels-photo-36595972.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Heavy snow days are when the train plan changes."
+    },
+    {
+     "url": "https://images.pexels.com/photos/41087679/pexels-photo-41087679.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Odori Park and the TV Tower: the centre of the city you're heading for."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-chitose-1.jpg"
+  },
+  {
+   "id": "fb-otaru-2",
+   "order": 0.2,
+   "guide": "otaru-from-sapporo-half-day-or-overnight",
+   "text": "Your Otaru afternoon, in six steps 👇\n\n1️⃣ Rapid Airport train from Sapporo.\nAbout 41 minutes, ¥800.\nCheck it says Otaru.\n\n2️⃣ Eat first at Sankaku Market.\nTakinami Shokudo gives out numbered tickets.\nGo early.\n\n3️⃣ Walk about 10 minutes down to the canal.\n\n4️⃣ Sakaimachi street.\nThe Music Box Museum is free to enter.\n\n5️⃣ Back at the canal by about 16:00 in winter,\nwhen the gas lamps come on.\n\n6️⃣ Sushi-ya-dori for dinner.\nMasazushi: last order 20:30, closed Wednesdays.\n\n👉 Times, prices and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSeafood bowl or sushi counter? 🦀\n\n#Otaru #SankakuMarket #OtaruCanal",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/15498787/pexels-photo-15498787.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Winter on the line west of Sapporo. Grab a right-hand window seat for the bay."
+    },
+    {
+     "url": "https://images.pexels.com/photos/29989984/pexels-photo-29989984.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "A seafood bowl for breakfast is the Sankaku Market habit. Queues start early."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37141564/pexels-photo-37141564.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The former Temiya Line: Hokkaido's first railway, now a walk through town."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-otaru-2.jpg"
+  },
+  {
+   "id": "fb-chikaho-1",
+   "order": 0.21,
+   "guide": "sapporo-station-which-exit",
+   "text": "Sapporo's little wooden Clock Tower, glowing on a snowy night ❄️\n\nIt sits among the office towers about 10 minutes on foot from Sapporo Station's South exit. Daytime visits run 8:45–17:10, entry ¥350.\n\nWould you visit Sapporo in winter or summer? 🕰️\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoClockTower #Hokkaido\n\n📷 More photos: 663highland (CC BY 2.5), 掬茶 (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/12884931/pexels-photo-12884931.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Clock Tower is about 10 minutes on foot from the South exit."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Winter nights around the station: buses and taxis now wait on the streets outside."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daimaru_JR_Sapporo_Sta01n4272.jpg/1280px-Daimaru_JR_Sapporo_Sta01n4272.jpg",
+     "caption": "Daimaru Sapporo, at the station: its B1 food floor is Hoppe Town."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Night_cityscape_from_JR_Tower_%28south_side%29.jpg/1280px-Night_cityscape_from_JR_Tower_%28south_side%29.jpg",
+     "caption": "The view south from T38 after dark."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/36053233/pexels-photo-36053233.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-sapporo-2",
+   "order": 0.23,
+   "guide": "sapporo-where-to-stay-first-trip",
+   "text": "Sapporo in winter is magical.\nIt's also slippery.\nPavements freeze from mid-December to February.\nSave this 4-step checklist before you book 👇\n\n1️⃣ Stay near an underground entrance\nSapporo Station, Odori and Susukino\nare linked by underground walkways.\nLess walking on ice.\n\n2️⃣ Pack boots with good grip\nTake small steps, with your weight low.\nMost convenience stores sell anti-slip spikes.\n\n3️⃣ Tap Suica at the airport\nThe Rapid Airport train needs no booking.\nOnly car 4 is reserved.\nFastest trip: 33 minutes, ¥1,230.\n\n4️⃣ Check the Snow Festival dates\nIt runs 4 to 11 February 2027,\nin Odori Park and on Susukino's main street.\nHotels there fill first.\nGoing that week? Book early, with a flexible rate.\n\n💬 Our take\nFirst winter trip? Stay in Odori.\nAbout 10 minutes underground to the JR station,\nand one stop to Susukino's lamb barbecue grills.\n\nWho are you sending this to?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoSnowFestival #Hokkaido",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/37316683/pexels-photo-37316683.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Odori Park and the TV Tower sit right in the middle of the compact centre."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36464542/pexels-photo-36464542.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Snowy pavements in winter: one more reason to sleep close to your train."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36503307/pexels-photo-36503307.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Sapporo in deep winter: beautiful, and slippery. The underground walkways are why Odori works so well."
+    },
+    {
+     "url": "https://images.pexels.com/photos/37437791/pexels-photo-37437791.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Snow, neon and the tram: Sapporo after dark."
+    },
+    {
+     "url": "https://images.pexels.com/photos/32970318/pexels-photo-32970318.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Central Sapporo at dusk: the three bases are all within this view."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-sapporo-2.jpg"
+  },
+  {
+   "id": "fb-sapporolocker-1",
+   "order": 0.24,
+   "guide": "sapporo-station-coin-lockers",
+   "text": "Sapporo Station has coin lockers\nthat turn free in a disaster. 🧳\n\nSince July 2025, JR Sapporo has had\n\"disaster-response\" lockers.\nIf people must evacuate, you can lock your bags\naway at no cost and leave with empty hands.\n\nDid you know Japan had these? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoStation #Hokkaido\n\n📷 More photos: Wpcpey (CC BY 4.0), ノボホショコロトソ (CC BY 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sapporo_Station_West_Concourse_201406.jpg/1280px-Sapporo_Station_West_Concourse_201406.jpg",
+     "caption": "The West Concourse, home of the tourist information centre (2014 photo; the station is being renovated)."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sapporo_Station_at_night.jpg/1280px-Sapporo_Station_at_night.jpg",
+     "caption": "The South side at night. Lockers inside the gates save you a second trip through the concourse."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36489677/pexels-photo-36489677.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The case is waiting somewhere warm; you're out in the snow with empty hands."
+    }
+   ],
+   "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+   "id": "fb-chikaho-2",
+   "order": 0.25,
+   "guide": "sapporo-station-which-exit",
+   "text": "In Sapporo you can walk from the station to Odori in about 10 minutes without touching the snow. 5 things to know about Sapporo Station before your first winter trip 👇\n\n1️⃣ Go underground. Chi-Ka-Ho, the walkway under the main avenue, is about 520 m long and open 5:45–24:30. With a suitcase on icy pavements, it changes everything.\n\n2️⃣ South for the city, North for the university. The South exit side leads to Daimaru, Odori and the Clock Tower (about 10 minutes on foot). The North exit is for Hokkaido University and the tour buses.\n\n3️⃣ The bus terminal is gone. It closed in September 2023; buses now use street stops around the South exit, expected until about 2028. Older guides still send you to the old terminal.\n\n4️⃣ The airport train is easy. The Rapid Airport to New Chitose costs ¥1,230 and takes about 37 minutes. Car 4 is the reserved u-seat car, ¥1,000 extra.\n\n5️⃣ Lockers by the hundred. 818 JR lockers since 2025, from ¥400 a day, plus five sized for skis and snowboards.\n\n🌃 And the night view: T38, on the 38th floor of JR Tower, is open until 22:00, entered from Stellar Place.\n\nSnow walk or underground walk: which would you choose? ❄️\n\nFollow Japan by Station for one Japan tip a day.\n\n#Sapporo #SapporoStation #Odori\n\n📷 More photos: 663highland (CC BY 2.5), 掬茶 (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
+   "extra_photos": [
+    {
+     "url": "https://images.pexels.com/photos/12884931/pexels-photo-12884931.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "The Clock Tower is about 10 minutes on foot from the South exit."
+    },
+    {
+     "url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600",
+     "caption": "Winter nights around the station: buses and taxis now wait on the streets outside."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daimaru_JR_Sapporo_Sta01n4272.jpg/1280px-Daimaru_JR_Sapporo_Sta01n4272.jpg",
+     "caption": "Daimaru Sapporo, at the station: its B1 food floor is Hoppe Town."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Night_cityscape_from_JR_Tower_%28south_side%29.jpg/1280px-Night_cityscape_from_JR_Tower_%28south_side%29.jpg",
+     "caption": "The view south from T38 after dark."
+    }
+   ],
+   "photo_url": "https://japanbystation.com/fbimg/fb-chikaho-2.jpg"
+  },
+  {
    "id": "fb-market-1",
    "order": 2,
    "guide": "osaka-local-markets",
@@ -405,31 +743,6 @@
    "photo_url": "https://images.pexels.com/photos/30037377/pexels-photo-30037377.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
-   "id": "fb-odori-1",
-   "order": 18,
-   "guide": "sapporo-in-december-2026",
-   "text": "Snow, lights and hot wine\nunder the TV Tower ❄️\n\nThis is Sapporo's Odori Park in December.\nThe White Illumination (46 years running)\nand the Munich Christmas Market\nshare the same park.\n\nThe market's mug has a new design every year.\n\nFollow Japan by Station for one Japan place a day.\n\n#Sapporo #Hokkaido #OdoriPark #JapanInWinter #JapanTravel",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37411869/pexels-photo-37411869.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Clear, cold and snowy: a typical December afternoon in central Sapporo."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36053234/pexels-photo-36053234.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The market sits right below the TV Tower, at the east end of Odori Park."
-    },
-    {
-     "url": "https://images.pexels.com/photos/10408337/pexels-photo-10408337.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Red Brick Office: new to the illumination in 2026, lit in blue after dark."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36477214/pexels-photo-36477214.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Snow on the hills and the streets: dress for it before the evening walk."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/31415732/pexels-photo-31415732.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
    "id": "fb-gluhwein-2",
    "order": 19,
    "guide": "tokyo-christmas-markets-2026",
@@ -512,27 +825,6 @@
     }
    ],
    "photo_url": "https://images.pexels.com/photos/16774286/pexels-photo-16774286.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-odori-2",
-   "order": 23,
-   "guide": "sapporo-in-december-2026",
-   "text": "Sapporo's winter lights began in 1981\nwith about 1,000 bulbs.\nThis December they share Odori Park\nwith a German Christmas market 👇\n\n🤔 Guess what's new this year, then check 👉 https://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🎄 The Munich Christmas Market, 25th year.\n11:00–21:00 daily, last order 20:45.\nEvery stall takes cards.\n\n✨ Odori Park is lit until 25 December.\nEkimae-dori stays lit until 11 February.\n\n🆕 From 9 to 28 January,\nNakajima Park gets light creatures\nyou can walk inside.\n\n❄️ Our take: come before the 25th to get both.\n\n👉 The order that beats the crowds:\nhttps://japanbystation.com/sapporo-in-december-2026?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSapporo's lights or Tokyo's? ❄️\n\n#Sapporo #OdoriPark #SapporoWhiteIllumination #MunichChristmasMarket #Susukino #Hokkaido #HokkaidoTravel #JapanInWinter #ChristmasInJapan #JapanTravel #TravelJapan #JapanTrip #VisitJapan #JapanGuide",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37411869/pexels-photo-37411869.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Clear, cold and snowy: a typical December afternoon in central Sapporo."
-    },
-    {
-     "url": "https://images.pexels.com/photos/10408337/pexels-photo-10408337.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Red Brick Office: new to the illumination in 2026, lit in blue after dark."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36477214/pexels-photo-36477214.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Snow on the hills and the streets: dress for it before the evening walk."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-odori-2.jpg"
   },
   {
    "id": "fb-tenshiba-1",
@@ -630,35 +922,6 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-excursion-2.jpg"
-  },
-  {
-   "id": "fb-sapporo-2",
-   "order": 101,
-   "guide": "sapporo-where-to-stay-first-trip",
-   "text": "Sapporo in winter is magical.\nIt's also slippery.\nPavements freeze from mid-December to February.\nSave this 4-step checklist before you book 👇\n\n1️⃣ Stay near an underground entrance\nSapporo Station, Odori and Susukino\nare linked by underground walkways.\nLess walking on ice.\n\n2️⃣ Pack boots with good grip\nTake small steps, with your weight low.\nMost convenience stores sell anti-slip spikes.\n\n3️⃣ Tap Suica at the airport\nThe Rapid Airport train needs no booking.\nOnly car 4 is reserved.\nFastest trip: 33 minutes, ¥1,230.\n\n4️⃣ Check the Snow Festival dates\nIt runs 4 to 11 February 2027,\nin Odori Park and on Susukino's main street.\nHotels there fill first.\nGoing that week? Book early, with a flexible rate.\n\n💬 Our take\nFirst winter trip? Stay in Odori.\nAbout 10 minutes underground to the JR station,\nand one stop to Susukino's lamb barbecue grills.\n\nWho are you sending this to?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoSnowFestival #Hokkaido",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/37316683/pexels-photo-37316683.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Odori Park and the TV Tower sit right in the middle of the compact centre."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36464542/pexels-photo-36464542.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Snowy pavements in winter: one more reason to sleep close to your train."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36503307/pexels-photo-36503307.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Sapporo in deep winter: beautiful, and slippery. The underground walkways are why Odori works so well."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37437791/pexels-photo-37437791.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Snow, neon and the tram: Sapporo after dark."
-    },
-    {
-     "url": "https://images.pexels.com/photos/32970318/pexels-photo-32970318.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Central Sapporo at dusk: the three bases are all within this view."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-sapporo-2.jpg"
   },
   {
    "id": "fb-excursion-1",
@@ -785,48 +1048,6 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-kamakura-1.jpg"
-  },
-  {
-   "id": "fb-soupcurry-1",
-   "order": 108,
-   "guide": "sapporo-where-locals-eat",
-   "text": "Most visitors eat their Sapporo seafood bowl at Nijo Market downtown. The market next to the city's wholesale market is about 20 minutes from Odori, has around 60 shops and 20 or so restaurants, and fills with local workers at lunch 👇\n\nWe put this together from Sapporo's official tourism pages and checked every opening time.\n\n🦀 BREAKFAST: CURB MARKET\n\nTozai Line from Odori to Nijuyonken, about 10 minutes, then a 7-minute walk. It's open 6:00 to 17:00 (restaurants from 7:00), every day. Most fish shops have a dining room, so you eat what you just picked. Go between 8:00 and 11:00, when the stock is best.\n\n🐟 SHORT ON TIME: NIJO MARKET\n\nDowntown by Bus Center-mae, with shops over 100 years old. Restaurants open 6:00 to 21:00, so it also works for an early dinner.\n\n🍛 SOUP CURRY\n\nGaraku, in a basement near Odori, simmers its broth for two days and closes when it runs out. Or ride out to Kotoni, where Picante cooks each curry in its own small pot under the JR station.\n\n🍜 RAMEN\n\nThe famous alley in Susukino has 17 miso ramen shops, and it's where locals end a night out. Keyaki, around the corner, serves until 2 a.m. every day.\n\nSeafood bowl, soup curry or miso ramen: which comes first for you?\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #Hokkaido #SapporoFood",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/11759687/pexels-photo-11759687.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Downtown Sapporo: Nijo Market is a short walk from the Tanukikoji arcade."
-    },
-    {
-     "url": "https://images.pexels.com/photos/31872339/pexels-photo-31872339.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Thin broth, big vegetables, rice on the side: the soup curry format."
-    },
-    {
-     "url": "https://images.pexels.com/photos/40689959/pexels-photo-40689959.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Sweetcorn, egg and a rich broth: what a cold Sapporo night calls for."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-soupcurry-1.jpg"
-  },
-  {
-   "id": "fb-otaru-1",
-   "order": 109,
-   "guide": "otaru-from-sapporo-half-day-or-overnight",
-   "text": "Otaru is 41 minutes from Sapporo, and in winter the canal's 63 gas lamps come on by about four in the afternoon. That one fact decides whether you need a hotel there at all 👇\n\n🤔 Half day or overnight? Guess first, then check our answer 👉 https://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n❄️ HALF DAY (our pick, December to February)\n\nSapporo's sunset is about 16:00 all December. Leave after lunch, eat a seafood bowl at Sankaku Market next to the station, walk the canal and Sakaimachi street, and you're back at the water as the lamps light up. The last direct train back left Otaru at 23:08 on our sample weekday.\n\n🌅 OVERNIGHT (our pick in summer)\n\nIn June sunset is after 19:00, so the lamps come on late. Staying means a sushi dinner without watching the clock, and Isezushi takes phone bookings up to two months ahead.\n\n🚆 THE SEAT TRICK\n\nSit on the right leaving Sapporo. After Zenibako the line runs right along Ishikari Bay. Coming back, sit on the left.\n\n🛶 THE HOT TICKET\n\nThe 40-minute night canal cruise sails from 16:30 to 18:30, ¥2,000. Tickets are online only; the counter doesn't sell them.\n\n📅 WORTH KNOWING\n\nThe Otaru Snow Light Path runs 6–13 February 2027, the same week as the Sapporo Snow Festival.\n\n👉 Otaru's free bank museum (a warm half hour before the lamps), plus the full route and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nWould you do Otaru in an afternoon, or stay the night? 🏮\n\n#Otaru #OtaruCanal #Sapporo",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/15498787/pexels-photo-15498787.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Winter on the line west of Sapporo. Grab a right-hand window seat for the bay."
-    },
-    {
-     "url": "https://images.pexels.com/photos/29989984/pexels-photo-29989984.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "A seafood bowl for breakfast is the Sankaku Market habit. Queues start early."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37141564/pexels-photo-37141564.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The former Temiya Line: Hokkaido's first railway, now a walk through town."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-otaru-1.jpg"
   },
   {
    "id": "fb-omiyage-2",
@@ -1043,77 +1264,6 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-hakata-2.jpg"
   },
   {
-   "id": "fb-chikaho-1",
-   "order": 120,
-   "guide": "sapporo-station-which-exit",
-   "text": "Sapporo's little wooden Clock Tower, glowing on a snowy night ❄️\n\nIt sits among the office towers about 10 minutes on foot from Sapporo Station's South exit. Daytime visits run 8:45–17:10, entry ¥350.\n\nWould you visit Sapporo in winter or summer? 🕰️\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoClockTower #Hokkaido\n\n📷 More photos: 663highland (CC BY 2.5), 掬茶 (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/12884931/pexels-photo-12884931.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Clock Tower is about 10 minutes on foot from the South exit."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Winter nights around the station: buses and taxis now wait on the streets outside."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daimaru_JR_Sapporo_Sta01n4272.jpg/1280px-Daimaru_JR_Sapporo_Sta01n4272.jpg",
-     "caption": "Daimaru Sapporo, at the station: its B1 food floor is Hoppe Town."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Night_cityscape_from_JR_Tower_%28south_side%29.jpg/1280px-Night_cityscape_from_JR_Tower_%28south_side%29.jpg",
-     "caption": "The view south from T38 after dark."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/36053233/pexels-photo-36053233.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-chikaho-2",
-   "order": 121,
-   "guide": "sapporo-station-which-exit",
-   "text": "In Sapporo you can walk from the station to Odori in about 10 minutes without touching the snow. 5 things to know about Sapporo Station before your first winter trip 👇\n\n1️⃣ Go underground. Chi-Ka-Ho, the walkway under the main avenue, is about 520 m long and open 5:45–24:30. With a suitcase on icy pavements, it changes everything.\n\n2️⃣ South for the city, North for the university. The South exit side leads to Daimaru, Odori and the Clock Tower (about 10 minutes on foot). The North exit is for Hokkaido University and the tour buses.\n\n3️⃣ The bus terminal is gone. It closed in September 2023; buses now use street stops around the South exit, expected until about 2028. Older guides still send you to the old terminal.\n\n4️⃣ The airport train is easy. The Rapid Airport to New Chitose costs ¥1,230 and takes about 37 minutes. Car 4 is the reserved u-seat car, ¥1,000 extra.\n\n5️⃣ Lockers by the hundred. 818 JR lockers since 2025, from ¥400 a day, plus five sized for skis and snowboards.\n\n🌃 And the night view: T38, on the 38th floor of JR Tower, is open until 22:00, entered from Stellar Place.\n\nSnow walk or underground walk: which would you choose? ❄️\n\nFollow Japan by Station for one Japan tip a day.\n\n#Sapporo #SapporoStation #Odori\n\n📷 More photos: 663highland (CC BY 2.5), 掬茶 (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/12884931/pexels-photo-12884931.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The Clock Tower is about 10 minutes on foot from the South exit."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Winter nights around the station: buses and taxis now wait on the streets outside."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daimaru_JR_Sapporo_Sta01n4272.jpg/1280px-Daimaru_JR_Sapporo_Sta01n4272.jpg",
-     "caption": "Daimaru Sapporo, at the station: its B1 food floor is Hoppe Town."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Night_cityscape_from_JR_Tower_%28south_side%29.jpg/1280px-Night_cityscape_from_JR_Tower_%28south_side%29.jpg",
-     "caption": "The view south from T38 after dark."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-chikaho-2.jpg"
-  },
-  {
-   "id": "fb-soupcurry-2",
-   "order": 122,
-   "guide": "sapporo-where-locals-eat",
-   "text": "Soup curry or miso ramen for your first night in Sapporo? We'd say both, just not at the same time: soup curry for dinner, then ramen around 1 a.m. That's how Susukino ends its nights 👇\n\n🤔 A or B: soup curry in a basement downtown, or out in a residential neighbourhood? Pick one, then see where we'd go 👉 https://japanbystation.com/sapporo-where-locals-eat?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🅰️ SOUP CURRY DOWNTOWN\n\nGaraku sits in a basement near Odori. The pork-bone and herb broth simmers for two days, with kelp and bonito added, and the shop closes when it runs out. Go early.\n\n🅱️ SOUP CURRY WHERE PEOPLE LIVE\n\nKotoni is a few stops west on JR or the Tozai Line. Picante cooks each curry in its own small pot under the JR station, and Sapporo Rakkyo nearby is a gentle first try (closed the third Wednesday of the month).\n\n🍜 AND THE LATE BOWL\n\nGanso Ramen Yokocho is a 42-metre alley of 17 miso ramen shops, crowded from morning to night. Keyaki, three minutes from Susukino Station, is open 10:00 to 2:00, every day of the year.\n\n💡 HOW TO ORDER SOUP CURRY\n\nPick the spice level, the rice size and one or two toppings. Two is plenty, because the bowl already has big pieces of Hokkaido vegetables.\n\n👉 Plus a free shuttle to a seafood breakfast and a bath inside the market:\nhttps://japanbystation.com/sapporo-where-locals-eat?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSo which is it, A or B?\n\n#Sapporo #Susukino #SoupCurry",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/11759687/pexels-photo-11759687.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Downtown Sapporo: Nijo Market is a short walk from the Tanukikoji arcade."
-    },
-    {
-     "url": "https://images.pexels.com/photos/31872339/pexels-photo-31872339.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Thin broth, big vegetables, rice on the side: the soup curry format."
-    },
-    {
-     "url": "https://images.pexels.com/photos/40689959/pexels-photo-40689959.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Sweetcorn, egg and a rich broth: what a cold Sapporo night calls for."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-soupcurry-2.jpg"
-  },
-  {
    "id": "fb-clouds-1",
    "order": 123,
    "guide": "kawaguchiko-cloudy-fuji-forecast",
@@ -1229,27 +1379,6 @@
     }
    ],
    "photo_url": "https://images.pexels.com/photos/30389539/pexels-photo-30389539.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-otaru-2",
-   "order": 128,
-   "guide": "otaru-from-sapporo-half-day-or-overnight",
-   "text": "Your Otaru afternoon, in six steps 👇\n\n1️⃣ Rapid Airport train from Sapporo.\nAbout 41 minutes, ¥800.\nCheck it says Otaru.\n\n2️⃣ Eat first at Sankaku Market.\nTakinami Shokudo gives out numbered tickets.\nGo early.\n\n3️⃣ Walk about 10 minutes down to the canal.\n\n4️⃣ Sakaimachi street.\nThe Music Box Museum is free to enter.\n\n5️⃣ Back at the canal by about 16:00 in winter,\nwhen the gas lamps come on.\n\n6️⃣ Sushi-ya-dori for dinner.\nMasazushi: last order 20:30, closed Wednesdays.\n\n👉 Times, prices and where to stay:\nhttps://japanbystation.com/otaru-from-sapporo-half-day-or-overnight?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nSeafood bowl or sushi counter? 🦀\n\n#Otaru #SankakuMarket #OtaruCanal",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/15498787/pexels-photo-15498787.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Winter on the line west of Sapporo. Grab a right-hand window seat for the bay."
-    },
-    {
-     "url": "https://images.pexels.com/photos/29989984/pexels-photo-29989984.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "A seafood bowl for breakfast is the Sankaku Market habit. Queues start early."
-    },
-    {
-     "url": "https://images.pexels.com/photos/37141564/pexels-photo-37141564.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The former Temiya Line: Hokkaido's first railway, now a walk through town."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-otaru-2.jpg"
   },
   {
    "id": "fb-takoyaki-1",
@@ -1457,35 +1586,6 @@
    "photo_url": "https://images.pexels.com/photos/31593756/pexels-photo-31593756.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
-   "id": "fb-chitose-1",
-   "order": 138,
-   "guide": "new-chitose-airport-to-sapporo",
-   "text": "Just landed at New Chitose Airport?\nThe train to Sapporo takes 33 minutes,\nand Suica just works.\nBut sometimes the bus is the smarter ride 👇\n\n🤔 Full guide 👉 https://japanbystation.com/new-chitose-airport-to-sapporo?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\n🚆 Option A: JR Rapid Airport train\nSix trains an hour in the daytime.\n33 to 43 minutes, depending on the train.\n💴 ¥1,230, no booking needed.\n💺 Car 4 has reserved u-seats, ¥1,000 extra\n(¥800 if you book online).\n\n🚌 Option B: the airport bus\n💴 ¥1,500 to Sapporo Station or Susukino.\n🏨 It also stops at some big hotels,\nlike Keio Plaza Hotel Sapporo\nand Grand Mercure Sapporo Odori Koen.\nPay when you get off. No Suica.\n\n🚗 Option C: taxi or rental car\nA taxi takes about 60 minutes\nand costs from about ¥17,000.\nRent a car only if you're driving\non into the countryside.\n\n💭 Our take\nTake the train,\nunless your hotel is a bus stop.\nThen the bus drops you at the door.\n\n❄️ Heavy snow can stop trains.\nIn January 2026, JR Hokkaido cancelled\n1,145 trains in two days.\n\n👉 A seafood bowl upstairs, before you leave the airport:\nhttps://japanbystation.com/new-chitose-airport-to-sapporo?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nTrain or bus after a long flight? 👇\n\n#Sapporo #NewChitose #NewChitoseAirport",
-   "extra_photos": [
-    {
-     "url": "https://images.pexels.com/photos/35837217/pexels-photo-35837217.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "New Chitose Airport in winter, where most Hokkaido trips begin."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36595976/pexels-photo-36595976.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Sapporo trains run in deep snow most days, but big storms can stop them."
-    },
-    {
-     "url": "https://images.pexels.com/photos/19267311/pexels-photo-19267311.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Eat first, then head down to the trains: the station is right under the terminal."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36595972/pexels-photo-36595972.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Heavy snow days are when the train plan changes."
-    },
-    {
-     "url": "https://images.pexels.com/photos/41087679/pexels-photo-41087679.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "Odori Park and the TV Tower: the centre of the city you're heading for."
-    }
-   ],
-   "photo_url": "https://japanbystation.com/fbimg/fb-chitose-1.jpg"
-  },
-  {
    "id": "fb-sagano-1",
    "order": 139,
    "guide": "kyoto-station-to-arashiyama",
@@ -1522,35 +1622,6 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-haruka-2.jpg"
-  },
-  {
-   "id": "fb-zangi-1",
-   "order": 141,
-   "guide": "food-near-sapporo-station",
-   "text": "In Hokkaido, fried chicken has its own name:\nzangi. 🍗\n\nNear Sapporo Station's North exit,\none shop fries it in about ten flavours,\nevery night until 23:30.\n\nFollow Japan by Station\nfor one Japan tip a day.\n\n#Sapporo #Zangi #Hokkaido\n\n📷 More photos: se7en (CC BY 2.0), Savannah Rivka (CC BY-SA 4.0), 切干大根 (CC BY-SA 4.0), Totti (CC BY-SA 4.0), ノボホショコロトソ (CC BY 4.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E5%96%AB%E8%8C%B6%E5%BA%97%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%82_%287072356845%29.jpg/500px-%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E5%96%AB%E8%8C%B6%E5%BA%97%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%82_%287072356845%29.jpg",
-     "caption": "A classic kissaten morning, the kind Cozy Corner serves (photo from another coffee shop)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Curry_dish_at_Rojiura_Curry_SAMURAI_in_Sapporo%2C_Japan_%28242%29.jpg/500px-Curry_dish_at_Rojiura_Curry_SAMURAI_in_Sapporo%2C_Japan_%28242%29.jpg",
-     "caption": "Soup curry at a Rojiura Curry SAMURAI branch in Sapporo; the APIA shop is 3 minutes from the gates."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Uni_don_in_shakotan.jpg/500px-Uni_don_in_shakotan.jpg",
-     "caption": "Uni-don, a bowl of raw sea urchin on rice (photo from Shakotan, not Murakami's own bowl)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Matsuo_Jingisukan.jpg/500px-Matsuo_Jingisukan.jpg",
-     "caption": "Jingisukan at Matsuo Jingisukan (not necessarily the Sapporo Ekimae shop)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Zangi_of_Katsuten_02.jpg/500px-Zangi_of_Katsuten_02.jpg",
-     "caption": "Zangi, Hokkaido's fried chicken (photo from another Hokkaido shop)."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/36464855/pexels-photo-36464855.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
    "id": "fb-haruka-1",
@@ -1597,27 +1668,6 @@
     }
    ],
    "photo_url": "https://images.pexels.com/photos/33390927/pexels-photo-33390927.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
-   "id": "fb-sapporolocker-1",
-   "order": 144,
-   "guide": "sapporo-station-coin-lockers",
-   "text": "Sapporo Station has coin lockers\nthat turn free in a disaster. 🧳\n\nSince July 2025, JR Sapporo has had\n\"disaster-response\" lockers.\nIf people must evacuate, you can lock your bags\naway at no cost and leave with empty hands.\n\nDid you know Japan had these? 👇\n\nFollow Japan by Station for one useful Japan tip a day 🇯🇵\n\n#Sapporo #SapporoStation #Hokkaido\n\n📷 More photos: Wpcpey (CC BY 4.0), ノボホショコロトソ (CC BY 4.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sapporo_Station_West_Concourse_201406.jpg/1280px-Sapporo_Station_West_Concourse_201406.jpg",
-     "caption": "The West Concourse, home of the tourist information centre (2014 photo; the station is being renovated)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sapporo_Station_at_night.jpg/1280px-Sapporo_Station_at_night.jpg",
-     "caption": "The South side at night. Lockers inside the gates save you a second trip through the concourse."
-    },
-    {
-     "url": "https://images.pexels.com/photos/36489677/pexels-photo-36489677.jpeg?auto=compress&cs=tinysrgb&w=1600",
-     "caption": "The case is waiting somewhere warm; you're out in the snow with empty hands."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
    "id": "fb-miyajima-1",
@@ -2694,27 +2744,6 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-uji-1.jpg"
   },
   {
-   "id": "fb-daimaru-1",
-   "order": 186,
-   "guide": "daimaru-sapporo-food-hall",
-   "text": "Every Thursday at 13:00,\na whole tuna gets cut up\nin a department store basement. 🐟\n\nIt happens at Daimaru Sapporo,\nright next to Sapporo Station.\n\nAfter the show, lean, medium-fatty\nand fatty tuna sell at the same price.\nSo the fatty cuts are the deal.\n\nThe same counter does\n2 packs of fish or sushi for ¥1,000\non Thursdays.\n\nWould you eat it in your hotel room,\nor save it for a picnic in the snow? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Sapporo #Depachika #JapanTravel\n\n📷 More photos: Braveheart (CC BY-SA 4.0), Ocdp (CC0), Gpx-evo (CC BY-SA 4.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/001_Daimaru_Sapporo.jpg/1280px-001_Daimaru_Sapporo.jpg",
-     "caption": "Daimaru Sapporo, joined to the west end of Sapporo Station; the food hall is in the basement."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Mitarashi_dango_001.jpg/1280px-Mitarashi_dango_001.jpg",
-     "caption": "Soy-glazed dango like these (the dish, not Ikkyu Daifukudo's own)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Mori-ikameshi.JPG/1280px-Mori-ikameshi.JPG",
-     "caption": "Ikameshi from Ikameshi Abe Shoten, at the event stall 2–8 December 2026."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/36503366/pexels-photo-36503366.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  {
    "id": "fb-kanazawa-1",
    "order": 187,
    "guide": "kanazawa-where-to-stay-station-korinbo-higashi-chaya",
@@ -2771,35 +2800,6 @@
     }
    ],
    "photo_url": "https://japanbystation.com/fbimg/fb-hanton-1.jpg"
-  },
-  {
-   "id": "fb-jingisukan-1",
-   "order": 189,
-   "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
-   "text": "In Sapporo, dinner is grilled mutton.\nAnd one famous counter stays open until 5 a.m. 👇\n\n🔥 Jingisukan\nMutton on a domed iron pan,\nvegetables round the edge.\nDaruma in Susukino has served it since 1954.\nA plate is about ¥1,280.\nGo at 17:00, when it opens, for the shortest wait.\n\n🍜 Miso ramen\nThick, rich and made for winter.\nSumire's main shop is a few subway stops\nsouth of Susukino. Closed Wednesdays.\n\n🍦 Soft serve, even in snow\nKinotoya by Odori Park won the rich category\nof New Chitose Airport's 2026 soft-serve poll.\nSeven years in a row.\n\nMutton, miso ramen or soft serve:\nwhat would you have first in Sapporo? 👇\n\nFollow Japan by Station for one useful Japan tip a day.\n\n#Sapporo #HokkaidoFood #JapanTravel\n\n📷 More photos: ノボホショコロトソ (CC BY 4.0), 欅 (CC BY-SA 3.0), ノボホショコロトソ (CC BY 4.0), Raita Futo (CC BY 2.0), Keith Blayney (CC BY-SA 3.0), via Wikimedia Commons; others Pexels",
-   "extra_photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Nishiokoppe_Soft_serve_at_Hokkaido_University_Museum_01.jpg/960px-Nishiokoppe_Soft_serve_at_Hokkaido_University_Museum_01.jpg",
-     "caption": "Hokkaido milk soft serve, Sapporo (the dish, not Kinotoya's)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Zangi_20120527.JPG/1280px-Zangi_20120527.JPG",
-     "caption": "Zangi (the dish, not Hotei's)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Miso_ramen_of_Sapporo_01.jpg/1280px-Miso_ramen_of_Sapporo_01.jpg",
-     "caption": "Sapporo miso ramen (the dish, not Sumire's or Shingen's)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Jingisukan_%2832663955448%29.jpg/1280px-Jingisukan_%2832663955448%29.jpg",
-     "caption": "Jingisukan on its domed pan (the dish, not Daruma's)."
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Susukino-night_from_TV_Tower.JPG/1280px-Susukino-night_from_TV_Tower.JPG",
-     "caption": "Susukino at night from the Sapporo TV Tower."
-    }
-   ],
-   "photo_url": "https://images.pexels.com/photos/36448550/pexels-photo-36448550.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   {
    "id": "fb-obanzai-1",
