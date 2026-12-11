@@ -622,5 +622,5 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - pack/ (paid trip packs) is gitignored: the repo is public. Never commit pack files.
 
 ## DM OPENERS (Ling 11 Dec 22:35)
-- When someone just commented a keyword or messaged us first, open with a friendly greeting: "Hi <name>, thanks for the comment!", "Hey <name>! Thanks for stopping by.", "Hi <name>! Nice to hear from you."
+- When someone just commented a keyword or messaged us first, open with a friendly greeting: "Hi <name>, thanks for the comment!", "Hey <name>, thanks for checking out the post!", "Hi <name>! Thanks so much for the comment." (Ling dropped "thanks for stopping by" and "nice to hear from you")
 - Never open with "ohh good one", "Done haha", "Glad you asked" or "thanks for asking" unless they actually asked a question. These read as weird to someone who only commented a word. Applies to keyword auto-DMs (n8n Run node openers) and to manual replies.

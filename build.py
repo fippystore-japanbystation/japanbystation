@@ -238,10 +238,10 @@ _lb_pack=(_lb(TRIP_PACK_URL,"Hokkaido in Winter: The Trip Pack","Everything for 
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/","Free Travel Guides","Which exit, which train, where to stay: answered in the first line",cls="main",ext=False,ic="📖")
- +_lb("https://expedia.com/affiliate/hfHYLXQ","Hotels in Japan","Sleep near the right station. Compare prices on Expedia",ic="🏨")
- +_lb("https://www.klook.com/en-US/search/result/?query=japan","Tours, Tickets & Day Trips","Mt Fuji, Kyoto temples, snow days: booked in a few taps on Klook",ic="🎟️")
+ +_lb("https://expedia.com/affiliate/hfHYLXQ","Browse the Perfect Stay","Cosy ryokan, city views, ski lodges: wake up right where you want to be",ic="🏨")
+ +_lb("https://www.klook.com/en-US/search/result/?query=japan","Days You'll Never Forget","Mt Fuji views, Kyoto temples, snowy adventures: pick a day and just go",ic="🎟️")
  +_lb("https://www.klook.com/en-US/search/result/?query=japan%20esim","Japan eSIM","Land, switch on, you're online. No hunting for Wi-Fi",ic="📶")
- +_lb("https://www.welcomepickups.com/","Airport Pick-up","A driver with your name at arrivals. Fixed price, no taxi queue",ic="🚖")
+ +_lb("https://www.welcomepickups.com/","Your Ride Is Waiting","Walk out of arrivals and someone is holding your name. Bags in, relax, you're on your way",ic="🚖")
  +_lb_pack
  +'<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">DM us on Instagram</a>, we read every message<br>Some links earn us a small commission at no extra cost to you.</p></main></body></html>')
 pages["links.html"]=(head("Japan by Station · Links","Book Japan hotels, tours, eSIM and airport pick-ups with the sites we use, or read our free checked travel guides for Tokyo, Osaka, Kyoto and Hokkaido."),"",_links_inner)
