@@ -1205,9 +1205,12 @@ for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 # link, only for guides with something real to book. Tracked Travelpayouts short links, Sub ID igdm-<topic>. Never in posts or captions.
 # n8n picks one of DMBOOK_LINES at random, so repeat followers don't get the same sentence.
 DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
- "One less thing to sort on the day: you can book {x} on Klook here:",
- "P.S. If you'd rather lock in {x} now, this is the Klook link we'd use:",
- "The easiest way we've found to book {x} is Klook, here's the link:"]
+ "Some people like to book {x} in advance, so here's the Klook link in case that's you:",
+ "In case you'd rather sort out {x} before the trip, this is the Klook link we'd use:",
+ "Not a must, but if you like having things booked ahead, {x} is on Klook here:",
+ "A small tip from us: booking {x} in advance means one less thing to figure out on the day. Here's the Klook link:",
+ "We get asked where to book {x} a lot, so here's the Klook link:",
+ "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
  "kansai-airport-to-kyoto.html":("your HARUKA tickets","https://klook.tpx.lu/w4hQIzX0"),
  "new-chitose-airport-to-sapporo.html":("a private van from the airport","https://klook.tpx.lu/AoS4YEPb"),
