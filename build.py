@@ -232,7 +232,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .lbi{flex:0 0 48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:25px;background:#eaf6ee}"
  ".lbw .lbt b{display:block;font-size:16.5px;font-weight:700;color:#163a26;line-height:1.25}.lbw .lbt i{display:block;font-style:normal;font-size:13.5px;color:#4d6457;margin-top:2px;line-height:1.35}"
  ".lbw a.lb.main{background:#ffe27a!important}.lbw a.lb.main .lbi{background:#fff}.lbw a.lb.main .lbt em{display:inline-block;font-size:13px;letter-spacing:.04em;text-transform:none;color:#fff;background:#c8553d;border-radius:999px;padding:2px 10px;margin-bottom:5px}"
- ".lbw a.lb.pack{background:#fff4d6!important}.lbw .lbt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2f7a4f;margin-bottom:1px}"
+ ".lbw a.lb.pack{background:#0b1828!important}.lbw a.lb.pack .lbi{background:#1d3550}.lbw a.lb.pack .lbt b{color:#fff}.lbw a.lb.pack .lbt i{color:#b9cadb}.lbw a.lb.pack .lbt em{color:#f2c46d}.lbw .lbt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2f7a4f;margin-bottom:1px}"
  ".lbw a.feat{display:block;text-decoration:none!important;background:#0b1828;color:#eaf2fa!important;border:2.5px solid #163a26;border-radius:22px;overflow:hidden;margin:0 0 18px;box-shadow:4px 4px 0 #163a26;text-align:left}"
  ".lbw a.feat::after,.lbw a.feat::before{content:none!important;display:none!important}.lbw a.feat:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #163a26}"
  ".lbw .fimg img{display:block;width:100%;height:auto}.lbw .fbody{display:block;padding:12px 16px 16px}"
@@ -240,13 +240,12 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .fbody b{display:block;font-size:18px;font-weight:800;line-height:1.25;color:#fff}.lbw .fbody i{display:block;font-style:normal;font-size:13.5px;color:#b9cadb;margin:4px 0 12px;line-height:1.4}"
  ".lbw .fbtn{display:inline-block;background:#f2c46d;color:#2a1a00;font-weight:800;font-size:15px;border-radius:999px;padding:9px 16px}"
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
-_lb_pack=('<a class="feat" href="'+TRIP_PACK_URL+'"><span class="fimg"><img src="/shop/hokkaido-winter/img/feat.jpg" alt="Hokkaido in Winter: The Trip Pack" width="400" height="225"></span>'
- '<span class="fbody"><em>❄ New · Winter 2026–27</em><b>Hokkaido in Winter: The Trip Pack</b><i>Snow, lights and steaming crab, without the guesswork. 60 pages, 100+ photos, ready-made plans.</i>'
- '<span class="fbtn">See inside · US$5.80 →</span></span></a>') if TRIP_PACK_URL else ""
+# Ling 12 Dec 00:50: the big card was too big. Now a normal-size button right under the main-site button, in its own colour.
+_lb_pack=(_lb(TRIP_PACK_URL,"Detailed Hokkaido Winter Trip Guide","60 pages, 100+ photos and ready-made plans, in one PDF",cls="pack",ext=False,ic="❄️",tag="Trip Pack · US$5.80") if TRIP_PACK_URL else "")
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
- +_lb_pack
  +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
+ +_lb_pack
  +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨",tag="Hotels")
  +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
  +_lb("https://klook.tpx.lu/8HEpdIOt","Stay Connected Instantly","Online the moment you land, no Wi-Fi hunting",ic="📶",tag="eSIM")
