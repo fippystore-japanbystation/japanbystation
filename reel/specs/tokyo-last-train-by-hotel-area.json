@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-last-train-by-hotel-area",
+ "keyword": "LASTTRAIN",
+ "guide": "tokyo-last-train-times-and-where-to-stay",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "11:51",
+  "Shinjuku",
+  "20%"
+ ],
+ "pronounce": [
+  "Asakusa",
+  "Shibuya",
+  "Shinjuku",
+  "Ginza",
+  "Ueno",
+  "Tokyo"
+ ],
+ "promise": "Tokyo last trains (Yahoo Transit, Tue 15 Dec 2026): Shibuya→Asakusa Ginza Line 23:51, Shinjuku→Asakusa 23:57, Ginza→Asakusa 00:07 · Shinjuku→Shibuya Yamanote 00:41 → late nights = stay Shinjuku/Shibuya; Asakusa/Ueno if evenings end by 23:00 · taxi ¥500 first 1.0 km (from 20 Apr 2026), +20% 22:00–5:00; shared by 3–4 fair; capsule bed as plan B; first Shibuya→Shinjuku 04:37. Checked 11 Dec 2026.",
+ "hook_type": "NUMBER → ANSWER (v3)",
+ "opening_type": "a surprising number",
+ "series": "Tokyo first trip",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "Tokyo nights:",
+   "when the",
+   "last train goes"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo nights:|when the|last train goes",
+  "category": "TOKYO FIRST TRIP",
+  "color": "lilac",
+  "clip": "lt_v_shinjuku.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "lt_v_plat.mp4"
+    ],
+    [
+     "lt_v_yellow.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Staying in Asakusa? Last train from Shibuya: eleven fifty-one.",
+     "Staying in Asakusa? Last train from Shibuya: 11:51 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "lt_c_kmn.jpg"
+    ],
+    [
+     "lt_c_ginza.jpg"
+    ],
+    [
+     "lt_c_ginza_c.jpg"
+    ],
+    [
+     "lt_v_shinjuku.mp4"
+    ],
+    [
+     "lt_v_ginza.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Asakusa's last trains leave first.",
+     "One: Asakusa's last trains leave first."
+    ],
+    [
+     "On a December weeknight, the last Ginza Line train from Shibuya to Asakusa left at eleven fifty-one p m.",
+     "On a December weeknight, the last Ginza Line train from Shibuya to Asakusa left at 11:51 pm."
+    ],
+    [
+     "From Shinjuku, the last connection left at eleven fifty-seven.",
+     "From Shinjuku, the last connection left at 11:57."
+    ],
+    [
+     "Out in Ginza instead? You get until seven past midnight.",
+     "Out in Ginza instead? You get until 12:07."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "1",
+    "title": "Asakusa: gone before midnight",
+    "small": "Shibuya to Asakusa 23:51"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "lt_v_shinjukub.mp4"
+    ],
+    [
+     "lt_v_metro.mp4"
+    ],
+    [
+     "lt_v_metrob.mp4"
+    ],
+    [
+     "lt_v_sensoji.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: love late nights? Stay in Shinjuku or Shibuya.",
+     "Two: love late nights? Stay in Shinjuku or Shibuya."
+    ],
+    [
+     "The last loop-line train from Shinjuku to Shibuya left at twelve forty-one a m.",
+     "The last loop-line train from Shinjuku to Shibuya left at 12:41 am."
+    ],
+    [
+     "Asakusa and Ueno are lovely and quieter, if your evenings end by eleven.",
+     "Asakusa and Ueno are lovely and quieter, if your evenings end by 11."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Late nights? Stay on the loop",
+    "small": "Shinjuku to Shibuya 00:41"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "lt_c_taxi.jpg"
+    ],
+    [
+     "lt_v_taxi.mp4"
+    ],
+    [
+     "lt_c_capsule.jpg"
+    ],
+    [
+     "lt_c_capsule_c.jpg"
+    ],
+    [
+     "lt_v_yellowb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: missed it? Do the taxi maths.",
+     "Three: missed it? Do the taxi maths."
+    ],
+    [
+     "Tokyo taxis start at five hundred yen for the first kilometre, and cost twenty percent more from ten p m.",
+     "Tokyo taxis start at ¥500 for the first km, and cost 20% more from 10 pm."
+    ],
+    [
+     "Shared by three or four, that's fair. Alone across the city, a capsule hotel bed can cost less.",
+     "Shared by 3 or 4, that's fair. Alone across the city, a capsule hotel bed can cost less."
+    ],
+    [
+     "The first trains run again from about four thirty.",
+     "The first trains run again from about 4:30."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Missed it? Taxi or capsule",
+    "small": "+20% from 10 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "lt_v_ginzab.mp4"
+    ],
+    [
+     "lt_v_platb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo late-night guide.",
+     "Comment DM for our full Tokyo late-night guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo nights: when the last train goes 🚇🌙\nTokyo first trip\n\n1️⃣ Asakusa's last trains leave first\nOn a December weeknight: Shibuya → Asakusa (Ginza Line) 23:51, Shinjuku → Asakusa 23:57. Out in Ginza instead? You get until 00:07.\n\n2️⃣ Love late nights? Stay in Shinjuku or Shibuya\nThe last Yamanote loop train Shinjuku → Shibuya left at 00:41. Asakusa and Ueno are lovely and quieter, if your evenings end by 23:00.\n\n3️⃣ Missed it? Do the taxi maths\nTokyo taxis start at ¥500 for the first km and cost 20% more from 22:00 to 5:00. Shared by 3 or 4, fair. Alone across the city, a capsule bed can cost less. First trains from about 4:30.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Tokyo late-night guide (every last train we checked, the taxi fare by distance, and where to stay if you like late nights).\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons: Maarten Heerlien (CC BY 2.0), Dick Thomas Johnson (CC BY 2.0), Basile Morin (CC BY-SA 4.0), Dan Nevill (CC BY 2.0). Video clips: Pexels.\n\n#Tokyo #TokyoTravel #TokyoNight #JapanTravel #TokyoTrains"
+}

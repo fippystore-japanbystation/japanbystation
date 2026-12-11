@@ -1,0 +1,20 @@
+{
+ "slug": "tsukiji-market-right-day",
+ "spec": "reel/specs/tsukiji-market-right-day.json",
+ "video": "reel/out/tsukiji-market-right-day.mp4",
+ "why_in_set": "v3 run 11 Dec ~16:00 MYT: Tokyo food engagement topic, page tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: market stall video (hook), closed shutters at Tsukiji + closed shop at night under the closing-days lines, Tsukiji street scenes under the hours lines, Yamachou tamagoyaki maker (Commons, the actual shop) under the omelette line, donburi street / eel on a stick on a paper plate / stall displays under eat-at-the-shop and cash lines, tuna nigiri at Tsukiji in the ending. Tuna-slicing clip (Chicago, worker's face) dropped."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "tsukiji.or.jp calendar (Dec 2026 closed 2,6,9,13,16,20,23,31; Jan 2027 closed 1–4 …) and visitor rules (pros' hours 6–9, public 9–14, no eating while walking, ask before photos); Go Tokyo Tsukiji guide: best 9:00–13:00, Yamachou since 1949 on a stick, most stores cash only"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street crowds are mid-distance only; close-face crowd photos (Aimaimyi -02, -08) and the chef close-up clip were not used; Yamachou worker shown from the neck down"
+  }
+ }
+}

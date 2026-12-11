@@ -1,0 +1,218 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "otaru-aquarium-winter-with-kids",
+ "keyword": "OTARUAQUARIUM",
+ "guide": "otaru-aquarium-in-winter-with-kids",
+ "music": "m_petals.mp3",
+ "emph": [
+  "penguins",
+  "¥1,300",
+  "bus 10"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo"
+ ],
+ "promise": "Otaru Aquarium in winter (12 Dec 2026–23 Feb 2027): penguin walk on the snow at 11:30, 12:40, 13:30, 14:40 (~10 min, can be cancelled for weather/animal health); open daily incl. New Year 10:00–16:00, last entry 15:30, adults ¥1,300, school kids ¥500; indoor dolphin + sea lion show 11:00/13:00/15:00, outdoor sea park closed; bus 10 from Otaru Station stop 3, ~20 min, ¥240, winter timetable from 11 Dec. Sources checked 11 Dec 2026: otaru-aq.jp, WaTabi (updated 30 Nov 2026). Ling first-hand: Otaru Aquarium is good if you have kids.",
+ "hook_type": "QUESTION → PLAN (v3, Hokkaido)",
+ "opening_type": "a direct question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Otaru with kids:",
+   "the winter",
+   "aquarium plan"
+  ]
+ },
+ "cover": {
+  "title": "Otaru with kids:|the winter|aquarium plan",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "oa_v_pen1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "oa_v_canal.mp4"
+    ],
+    [
+     "oa_v_snowot.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Otaru with kids this winter? Plan the aquarium like this.",
+     "Otaru with kids this winter? Plan the aquarium like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "oa_v_pen1.mp4"
+    ],
+    [
+     "oa_v_pen2.mp4"
+    ],
+    [
+     "oa_v_pen1b.mp4"
+    ],
+    [
+     "oa_v_pen3b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: time it for the penguin walk.",
+     "One: time it for the penguin walk."
+    ],
+    [
+     "In winter, the penguins walk on the snow four times a day: eleven thirty, twelve forty, one thirty and two forty.",
+     "In winter, the penguins walk on the snow 4 times a day: 11:30, 12:40, 1:30 and 2:40."
+    ],
+    [
+     "Each walk takes about ten minutes, so get there a little early for a front spot.",
+     "Each walk takes about 10 minutes, so get there a little early for a front spot."
+    ],
+    [
+     "Bad weather can cancel it, so check the board at the entrance.",
+     "Bad weather can cancel it, so check the board at the entrance."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Penguins walk on the snow",
+    "small": "11:30 · 12:40 · 13:30 · 14:40"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "oa_c_front.jpg"
+    ],
+    [
+     "oa_c_fish.jpg"
+    ],
+    [
+     "oa_c_turtle.jpg"
+    ],
+    [
+     "oa_c_turtle_c.jpg"
+    ],
+    [
+     "oa_v_dol1.mp4"
+    ],
+    [
+     "oa_v_dol1b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: it's open every day, ten to four.",
+     "Two: it's open every day, 10 to 4."
+    ],
+    [
+     "The winter season runs to February twenty-three, even over New Year.",
+     "The winter season runs to 23 Feb, even over New Year."
+    ],
+    [
+     "Tickets are cheaper than in summer: thirteen hundred yen for adults, five hundred for school kids.",
+     "Tickets are cheaper than in summer: ¥1,300 for adults, ¥500 for school kids."
+    ],
+    [
+     "The dolphin and sea lion show is indoors at eleven, one and three, but the outdoor sea park is closed.",
+     "The dolphin and sea lion show is indoors at 11, 1 and 3, but the outdoor sea park is closed."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Open daily, 10:00–16:00",
+    "small": "adults ¥1,300, school kids ¥500"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "oa_c_bus.jpg"
+    ],
+    [
+     "oa_v_town.mp4"
+    ],
+    [
+     "oa_c_bus_c.jpg"
+    ],
+    [
+     "oa_v_townb.mp4"
+    ],
+    [
+     "oa_v_canalb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: take bus ten from Otaru Station.",
+     "Three: take bus 10 from Otaru Station."
+    ],
+    [
+     "It leaves from stop three at the station bus terminal, takes about twenty minutes, and costs two hundred and forty yen.",
+     "It leaves from stop 3 at the station bus terminal, takes about 20 minutes, and costs ¥240."
+    ],
+    [
+     "Winter times changed on December eleven, so check the bus times before you go.",
+     "Winter times changed on 11 Dec, so check the bus times before you go."
+    ],
+    [
+     "Two hours inside is plenty. Then ride back for the canal before dark.",
+     "Two hours inside is plenty. Then ride back for the canal before dark."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Bus 10, about 20 min",
+    "small": "¥240 from stop 3"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "oa_v_pen2b.mp4"
+    ],
+    [
+     "oa_v_pen3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Otaru aquarium guide.",
+     "Comment DM for our full Otaru aquarium guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru with kids this winter: the aquarium plan 🐧❄️\nHokkaido this winter\n\n1️⃣ Time it for the penguin walk\nIn winter the penguins walk on the snow 4 times a day: 11:30, 12:40, 13:30 and 14:40, about 10 min each. Get there a little early for a front spot. Bad weather can cancel it.\n\n2️⃣ Open every day, 10:00–16:00\nWinter season 12 Dec–23 Feb, even over New Year, last entry 15:30. Adults ¥1,300, school kids ¥500, ages 3+ ¥300. The dolphin and sea lion show is indoors at 11:00, 13:00 and 15:00; the outdoor sea park is closed in winter.\n\n3️⃣ Bus 10 from Otaru Station\nStop 3 at the station bus terminal, about 20 min, ¥240. Winter times changed on 11 Dec, so check before you go. About 2 hours inside, then back for the canal before dark.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Otaru aquarium guide (seal time, the touch pool, a timed family plan and the winter-only keeper walk).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos via Wikimedia Commons: 切干大根 (CC BY-SA 4.0), Totti (CC BY-SA 4.0), T DMY (CC BY 3.0), Cassiopeia sweet (public domain). Video clips: Pexels.\n\n#Otaru #Hokkaido #OtaruAquarium #JapanWithKids #JapanWinter"
+}

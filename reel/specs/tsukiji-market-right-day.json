@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tsukiji-market-right-day",
+ "keyword": "TSUKIJI",
+ "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "Sunday",
+  "Wednesdays",
+  "nine",
+  "cash"
+ ],
+ "pronounce": [
+  "Tsukiji",
+  "Yamachou",
+  "Tokyo"
+ ],
+ "promise": "Tsukiji Outer Market: pick the day (closed Sundays, holidays, most Wednesdays; Dec 2026 closed Wed 16 + 23; closed 31 Dec–4 Jan) · go 9:00–13:00 (pros first until 9; counters close by mid-afternoon), start with Yamachou's hand-made tamagoyaki on a stick (since 1949) · eat at the shop not while walking, use the shop's bin, most stalls cash only, ask before photos. Sources checked 11 Dec 2026: tsukiji.or.jp calendar + rules, Go Tokyo.",
+ "hook_type": "QUESTION → HOW (v3)",
+ "opening_type": "a direct question",
+ "series": "Tokyo food",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Tsukiji Market:",
+   "the right day",
+   "and hour"
+  ]
+ },
+ "cover": {
+  "title": "Tsukiji Market:|the right day|and hour",
+  "category": "TOKYO FOOD",
+  "color": "coral",
+  "clip": "ts_c_kw1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ts_v_grill.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Tsukiji Market? Pick the right day and hour first.",
+     "Going to Tsukiji Market? Pick the right day and hour first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ts_c_waka.jpg"
+    ],
+    [
+     "ts_c_night.jpg"
+    ],
+    [
+     "ts_c_01.jpg"
+    ],
+    [
+     "ts_c_aw1.jpg"
+    ],
+    [
+     "ts_c_waka_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't go on a Sunday, or most Wednesdays.",
+     "One: don't go on a Sunday, or most Wednesdays."
+    ],
+    [
+     "The market's own calendar marks Sundays, holidays and most Wednesdays as closing days, and many shutters stay down.",
+     "The market's own calendar marks Sundays, holidays and most Wednesdays as closing days, and many shutters stay down."
+    ],
+    [
+     "In December, that includes Wednesday the sixteenth and the twenty-third.",
+     "In December, that includes Wednesday the 16th and the 23rd."
+    ],
+    [
+     "Over New Year, it's closed from December thirty-one to January four.",
+     "Over New Year, it's closed from 31 Dec to 4 Jan."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Not Sunday or most Wednesdays",
+    "small": "closed 31 Dec–4 Jan"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ts_c_03.jpg"
+    ],
+    [
+     "ts_c_06.jpg"
+    ],
+    [
+     "ts_c_07.jpg"
+    ],
+    [
+     "ts_c_kw1.jpg"
+    ],
+    [
+     "ts_c_kw1_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go between nine and one.",
+     "Two: go between 9 and 1."
+    ],
+    [
+     "Until nine, professional buyers come first.",
+     "Until 9, professional buyers come first."
+    ],
+    [
+     "By mid-afternoon, most counters are closing.",
+     "By mid-afternoon, most counters are closing."
+    ],
+    [
+     "Start with the sweet rolled omelette at Yamachou, made by hand since nineteen forty-nine and sold on a stick.",
+     "Start with the sweet rolled omelette at Yamachou, made by hand since 1949 and sold on a stick."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Go 9:00–13:00",
+    "small": "pros first until 9 am"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ts_c_donst.jpg"
+    ],
+    [
+     "ts_c_eel.jpg"
+    ],
+    [
+     "ts_c_aw2.jpg"
+    ],
+    [
+     "ts_c_kw2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: eat at the shop, and bring cash.",
+     "Three: eat at the shop, and bring cash."
+    ],
+    [
+     "The market asks you not to eat while walking: eat in front of the shop, and use its bin.",
+     "The market asks you not to eat while walking: eat in front of the shop, and use its bin."
+    ],
+    [
+     "Most stalls only take cash.",
+     "Most stalls only take cash."
+    ],
+    [
+     "And ask before you take photos of a stall.",
+     "And ask before you take photos of a stall."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Eat at the stall, pay cash",
+    "small": "no eating while walking"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ts_v_grillb.mp4"
+    ],
+    [
+     "ts_c_nigiri.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo markets guide.",
+     "Comment DM for our full Tokyo markets guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tsukiji Market: the right day and hour 🐟🍳\nTokyo food\n\n1️⃣ Not on a Sunday, or most Wednesdays\nThe market's own calendar marks Sundays, holidays and most Wednesdays as closing days. In December that includes Wed 16 and 23. Over New Year it's closed 31 Dec–4 Jan (open 27–30 Dec).\n\n2️⃣ Go between 9:00 and 13:00\nUntil 9 the professional buyers come first; by mid-afternoon most counters are closing. Start with the sweet rolled omelette at Yamachou, made by hand since 1949 and sold on a stick.\n\n3️⃣ Eat at the shop, bring cash\nNo eating while walking: eat in front of the shop and use its bin. Most stalls are cash only. Ask before you photograph a stall.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Tokyo markets guide (the food court that opens at 7, where to go on a Wednesday, and two local shopping streets with ¥100 snacks).\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons: 経済特区 (CC BY-SA 4.0), Tyuvc (CC BY-SA 3.0), Aw1805 (CC BY-SA 3.0), Aimaimyi (CC BY-SA 3.0), Kent Wang (CC BY-SA 2.0), huichen89 (CC BY 2.0), Gatorfan252525 (CC BY-SA 4.0), Christophe95 (CC BY-SA 4.0). Video clips: Pexels.\n\n#Tsukiji #Tokyo #TokyoFood #TsukijiMarket #JapanTravel"
+}

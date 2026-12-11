@@ -1,0 +1,20 @@
+{
+ "slug": "otaru-aquarium-winter-with-kids",
+ "spec": "reel/specs/otaru-aquarium-winter-with-kids.json",
+ "video": "reel/out/otaru-aquarium-winter-with-kids.mp4",
+ "why_in_set": "v3 run 11 Dec ~16:00 MYT: Hokkaido winter with kids, NEW page otaru-aquarium-in-winter-with-kids (season opens 12 Dec)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: Otaru canal in snow + snowy Otaru building (hook), penguins on snow / gentoo penguins under the penguin-walk lines (generic Pexels penguins, not claimed as Otaru's), Otaru Aquarium entrance + its own fish and turtle (Commons, Otaru Aquarium) under hours/prices, dolphin show video under the show line, Hokkaido Chuo bus in Otaru under the bus lines, snowy town, canal for 'back to the canal'"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "otaru-aq.jp (winter notice, fees, event time, access, 10 Dec news): 12 Dec–23 Feb daily incl. New Year, 10:00–16:00, last entry 15:30, ¥1,300/¥500/¥300, penguin walk 11:30/12:40/13:30/14:40 ~10 min, show 11/13/15 indoor, Kaiju Park closed; WaTabi (updated 30 Nov 2026): bus 10 ~20 min ¥240 from stop 3, winter timetable from 11 Dec, ~2 h visit. Ling first-hand: Otaru Aquarium is good with kids."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no people up close (the dolphin trainer is seen from behind/feet only; SAKURAKO child photos never used)"
+  }
+ }
+}

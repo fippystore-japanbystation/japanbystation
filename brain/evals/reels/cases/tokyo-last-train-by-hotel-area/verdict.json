@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-last-train-by-hotel-area",
+ "spec": "reel/specs/tokyo-last-train-by-hotel-area.json",
+ "video": "reel/out/tokyo-last-train-by-hotel-area.mp4",
+ "why_in_set": "v3 run 11 Dec ~16:00 MYT: Tokyo first-trip engagement topic, page tokyo-last-train-times-and-where-to-stay",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 1–2 s: subway platform + yellow Ginza-Line-style platform (hook), Kaminarimon at night (Asakusa), Ginza Line Shibuya station (Commons), Shinjuku neon, Ginza night street, Tokyo metro platform for the loop-line line, Senso-ji at night for Asakusa/Ueno, Tokyo taxis, capsule hotel (Commons), platform for first trains. Kabukicho clip with a man's face close dropped."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Yahoo Transit (opened this run): Shibuya→Asakusa last 23:51, Shinjuku→Asakusa 23:57, Ginza→Asakusa 00:07, Shinjuku→Shibuya 00:41 (Tue 15 Dec 2026), first Shibuya→Shinjuku 04:37 (Wed 16 Dec); Tokyo Hire-Taxi Association PDF: ¥500 first 1.0 km from 20 Apr 2026; pricey.jp: 20% surcharge 22:00–5:00 unchanged. No capsule price said (not re-checked)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "pedestrians only at a distance or from behind; no close faces"
+  }
+ }
+}
