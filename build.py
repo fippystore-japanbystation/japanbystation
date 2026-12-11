@@ -1227,6 +1227,12 @@ for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 # DMBOOK (Ling 11 Dec: "December must monetize; balance spam and affiliate"; 08:17 "更有趣、人化"): ONE booking line after the guide
 # link, only for guides with something real to book. Tracked Travelpayouts short links, Sub ID igdm-<topic>. Never in posts or captions.
 # n8n picks one of DMBOOK_LINES at random, so repeat followers don't get the same sentence.
+# Custom booking lines for tours (Ling 11 Dec 15:47): describe the trip and the planning it saves first, then the link. Facts only from the Klook product page.
+DMBOOK_CUSTOM={
+ "asahiyama-zoo-in-winter-from-sapporo.html":[
+  "Btw if you'd rather not deal with trains and buses: there's a day tour from Sapporo that does the zoo in the morning, then the snow fields at Shikisai-no-Oka, the Biei Christmas tree, the Blue Pond and Ningle Terrace before heading back. Doing all of that on your own in winter is pretty tricky without a car, so it saves a lot of planning. It's on Klook here if it helps:",
+  "If you want the easy way: there's a day tour from Sapporo that covers the zoo, the Blue Pond, the Biei snow fields and Ningle Terrace in one go. No working out buses in the snow. It's on Klook here if it helps:"],
+}
 DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "Some people like to book {x} in advance, so here's the Klook link in case that's you:",
  "In case you'd rather sort out {x} before the trip, this is the Klook link we'd use:",
@@ -1261,7 +1267,9 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     if not k: continue
     assert k not in _kw, f"duplicate keyword {k}"
     _kw[k]={"url":"https://japanbystation.com/"+g["slug"][:-5],"title":g["title"]}
-    if g["slug"] in DMBOOK: _kw[k]["book"]={"text":DMBOOK_LINES[0].replace("{x}",DMBOOK[g["slug"]][0]),"lines":[t.replace("{x}",DMBOOK[g["slug"]][0]) for t in DMBOOK_LINES],"url":DMBOOK[g["slug"]][1]}
+    if g["slug"] in DMBOOK:
+        _lines=DMBOOK_CUSTOM.get(g["slug"]) or [t.replace("{x}",DMBOOK[g["slug"]][0]) for t in DMBOOK_LINES]
+        _kw[k]["book"]={"text":_lines[0],"lines":_lines,"url":DMBOOK[g["slug"]][1]}
     for _al in (g.get("keyword_aliases") or []):   # Ling 25 Nov: area words like SHIBUYA can also trigger the guide
         assert _al not in _kw, f"duplicate keyword alias {_al}"
         _kw[_al]=_kw[k]
