@@ -1,0 +1,51 @@
+{
+ "station": "Sapporo Station",
+ "city": "Hokkaido",
+ "subtitle": "Step-free way out · suitcase, stroller, wheelchair",
+ "rows": [
+  {
+   "to": "Taxi · north side",
+   "sub": "Turn right after the gate",
+   "line": "JR lines",
+   "line_color": "#3AAA35",
+   "exit": "West gate → North",
+   "note": "Slope by the taxi stand"
+  },
+  {
+   "to": "Taxi · south side",
+   "sub": "Out of the South exit, then left",
+   "line": "JR lines",
+   "line_color": "#3AAA35",
+   "exit": "West gate → South",
+   "note": "Step-free"
+  },
+  {
+   "to": "Namboku subway",
+   "sub": "Stellar Place 1F lift down to B1",
+   "line": "Namboku",
+   "line_color": "#008F46",
+   "exit": "Stellar Place lift",
+   "note": "2nd lift at the gates"
+  },
+  {
+   "to": "Odori on foot",
+   "sub": "Chi-Ka-Ho walkway, past the gates",
+   "line": "Underground",
+   "line_color": "#6B6B6B",
+   "exit": "B1 south",
+   "note": "Flat, about 10 min"
+  },
+  {
+   "to": "Toho subway · street",
+   "sub": "Also exits 23, 24 · Kita 3-4 Nishi 1-2",
+   "line": "Toho",
+   "line_color": "#0079C2",
+   "exit": "14",
+   "note": "Street lifts"
+  }
+ ],
+ "tips": [
+  "Every JR platform has a lift down to the gates"
+ ],
+ "checked": "11 Dec 2026"
+}
