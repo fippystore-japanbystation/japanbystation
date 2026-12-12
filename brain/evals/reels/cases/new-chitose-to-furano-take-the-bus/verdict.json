@@ -1,0 +1,20 @@
+{
+ "slug": "new-chitose-to-furano-take-the-bus",
+ "spec": "reel/specs/new-chitose-to-furano-take-the-bus.json",
+ "video": "reel/out/new-chitose-to-furano-take-the-bus.mp4",
+ "why_in_set": "v3 run 12 Dec ~10:00 MYT: Hokkaido slot, TIPS FIRST (airport), page new-chitose-airport-to-furano-winter (12 Dec) gives the cheapest train+bus way (¥3,930), return times, luggage rules, evening trains = more than the Reel. Klook BOOK added this run.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: snowy Hokkaido road with a bus ahead (hook, direct bus), Furano town + ski slopes (hook), snowy New Chitose apron and ANA plane at snowy New Chitose (airport, bus times), Lilac limited express in snow + Takikawa platform (train, two changes), hands booking on a phone (book / pay online), Furano slopes (room for skis), snowy road (stop on the way), forest lift + Ningle Terrace by the New Furano Prince at night (ski hotel), Furano Station (taxi from the station), JR train in snow (train plan B). Dropped: summer JAL plane, Turkish/Romanian/Canadian ski and road clips, Biei building under the plan-B line."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Hokkaido Bus winter flyer (furanotourism.com news 5 Nov 2026, PDF read this run): 12 Dec 2026–31 Mar 2027, domestic terminal stop 23, 10:30/11:45/14:30/18:10 → Furano Stn 13:00/14:15/17:00/20:40, Kitanomine +10, Prince +25, ¥5,000, ~30 passengers in winter for ski gear, booking 2 months ahead on Hassha Orai Net, online payment, no toilet + one ~10 min break. Ekitan New Chitose→Furano: 3 h 46 with 2 changes, other routes ~4 h with 3–4 changes ('over 3½ hours, at least two changes'). Taxi/local bus from Furano Station: page (12 Dec) + plain geography (bus continues, train ends)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "hands only on the phone clips; Ningle Terrace woman seen from behind; no faces"
+  }
+ }
+}

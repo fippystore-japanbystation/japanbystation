@@ -1,0 +1,225 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "snow-monkeys-from-tokyo-bus-pass",
+ "keyword": "JIGOKUDANI",
+ "guide": "jigokudani-snow-monkeys-from-tokyo",
+ "music": "m_petals.mp3",
+ "emph": [
+  "bus pass",
+  "Kagayaki",
+  "boots",
+  "no refund"
+ ],
+ "pronounce": [
+  "Nagano",
+  "Kagayaki"
+ ],
+ "promise": "Snow monkeys (Jigokudani) from Tokyo this winter: since 5 Dec 2026 the Ex24 express from Nagano Station East Exit takes only Snow Monkey Pass for Bus holders (¥6,800 adult incl. return bus + 1 park entry; online until the day before, same-day machine 'aruyo' only if the online quota isn't reached) (nagadenbus.co.jp, checked 12 Dec); Kagayaki Tokyo–Nagano ~80 min (Ekitan); buses from stop 24 every 20–30 min, first come first seated, full = next bus (Nagaden winter timetable notice 30 Oct 2026); park 9:00–16:00 in winter, last entry 15:30, ~2 km walk from the bus stop, icy, crampons advised (jigokudani-yaenkoen.co.jp); no refund if monkeys don't come (Nagaden).",
+ "hook_type": "QUESTION → DO THIS FIRST (v3)",
+ "opening_type": "a rule change",
+ "series": "Japan this winter",
+ "hook": {
+  "tag": "JAPAN THIS WINTER",
+  "lines": [
+   "Snow monkeys this winter:",
+   "buy this ticket",
+   "first"
+  ]
+ },
+ "cover": {
+  "title": "Snow monkeys this winter:|buy this ticket|first",
+  "category": "JAPAN THIS WINTER",
+  "color": "sky",
+  "clip": "jm_18384680.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "jm_17623715.mp4"
+    ],
+    [
+     "jm_18384680.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Seeing the snow monkeys this winter? Buy this ticket first.",
+     "Seeing the snow monkeys this winter? Buy this ticket first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "jm_17621620.mp4"
+    ],
+    [
+     "jm_17583854.mp4"
+    ],
+    [
+     "jm_17608456.mp4"
+    ],
+    [
+     "jm_17621614.mp4"
+    ],
+    [
+     "jm_17621618.mp4"
+    ],
+    [
+     "jm_17583806.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: buy the snow monkey bus pass online.",
+     "One: buy the Snow Monkey bus pass online."
+    ],
+    [
+     "Since December fifth, the express bus from Nagano only takes people who hold it.",
+     "Since 5 December, the express bus from Nagano only takes people who hold it."
+    ],
+    [
+     "It's six thousand eight hundred yen, with the bus both ways and your park entry included.",
+     "It's ¥6,800, with the bus both ways and your park entry included."
+    ],
+    [
+     "Buy it by the day before. On busy days, the station machine stops selling.",
+     "Buy it by the day before. On busy days, the station machine stops selling."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Bus pass before you go",
+    "small": "¥6,800: bus both ways + entry"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "jm_41092399a.mp4"
+    ],
+    [
+     "jm_41092399b.mp4"
+    ],
+    [
+     "jm_nagano_east.jpg"
+    ],
+    [
+     "jm_17621611.mp4"
+    ],
+    [
+     "jm_17583857.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take an early bullet train to Nagano.",
+     "Two: take an early bullet train to Nagano."
+    ],
+    [
+     "The Kagayaki gets there in about eighty minutes from Tokyo.",
+     "The Kagayaki gets there in about 80 minutes from Tokyo."
+    ],
+    [
+     "Buses leave the East Exit, stop twenty-four, every twenty to thirty minutes. If one is full, you take the next.",
+     "Buses leave the East Exit, stop 24, every 20 to 30 minutes. If one is full, you take the next."
+    ],
+    [
+     "The park is open from nine to four in winter, last entry three thirty.",
+     "The park is open 9:00 to 16:00 in winter, last entry 15:30."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Early train, bus stop 24",
+    "small": "Tokyo to Nagano ~80 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "jm_10765946.mp4"
+    ],
+    [
+     "jm_31032421.mp4"
+    ],
+    [
+     "jm_29472693.mp4"
+    ],
+    [
+     "jm_35744087.mp4"
+    ],
+    [
+     "jm_17621616.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: wear boots with grip.",
+     "Three: wear boots with grip."
+    ],
+    [
+     "From the bus stop it's about two kilometres on a forest trail, and it's often icy.",
+     "From the bus stop it's about 2 km on a forest trail, and it's often icy."
+    ],
+    [
+     "The park asks you to bring simple crampons.",
+     "The park asks you to bring simple crampons."
+    ],
+    [
+     "And check the park's website first: if the monkeys don't come down, there's no refund.",
+     "And check the park's website first: if the monkeys don't come down, there's no refund."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Boots with grip",
+    "small": "~2 km icy forest trail"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "jm_17621614b.mp4"
+    ],
+    [
+     "jm_18384682.mp4"
+    ],
+    [
+     "jm_17608461.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full snow monkey guide.",
+     "Comment DM for our full snow monkey guide."
+    ],
+    [
+     "Follow for more Japan winter tips.",
+     "Follow for more Japan winter tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Snow monkeys from Tokyo this winter? Buy this ticket first 🐒❄️\nJapan this winter\n\n1️⃣ Buy the Snow Monkey bus pass online\nSince 5 Dec the express bus from Nagano only takes pass holders. ¥6,800: bus both ways + park entry. Sold online until the day before; on busy days the station machine stops selling.\n\n2️⃣ Early bullet train, then bus stop 24\nKagayaki Tokyo to Nagano about 80 min. Buses leave the East Exit, stop 24, every 20–30 min, first come first seated. Park open 9:00–16:00 in winter, last entry 15:30.\n\n3️⃣ Boots with grip\nAbout 2 km on a forest trail from the bus stop, often icy. The park asks for simple crampons. Check its website first: no refund if the monkeys don't come down.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full snow monkey guide (a timed day from Tokyo, the cheaper train pass, park rules).\n➕ Follow us for more Japan winter tips.\n\n📷🎥 Video clips: Pexels. Photo: くろふね, CC BY-SA 4.0, via Wikimedia Commons.\n\n#SnowMonkeys #Jigokudani #Nagano #JapanWinter #JapanTravel"
+}

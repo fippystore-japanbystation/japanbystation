@@ -1,0 +1,20 @@
+{
+ "slug": "snow-monkeys-from-tokyo-bus-pass",
+ "spec": "reel/specs/snow-monkeys-from-tokyo-bus-pass.json",
+ "video": "reel/out/snow-monkeys-from-tokyo-bus-pass.mp4",
+ "why_in_set": "v3 run 12 Dec ~10:00 MYT: 'other' slot (1 Hokkaido in 3), winter special experience with a real rule change (since 5 Dec the Nagano express bus takes only Snow Monkey Pass holders); page jigokudani-snow-monkeys-from-tokyo (checked 11 Dec) gives timed day, train pass alternative, park rules, entry price, where to stay = more than the Reel. New angle vs the Nov 'snow monkeys: 5 things' Reel (that one was about the monkeys, this one is how to get there now).",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: snow monkeys in the hot spring/snow (hook, pass + entry lines), E7 Hokuriku Shinkansen at Tokyo Station (bullet train to Nagano, Kagayaki), Nagano Station East Exit bus area (stop 24 line), monkeys at the pool (park hours), snowy forest trail (2 km trail), boots in deep snow (grip/crampons), monkeys in the pool (check the website). Dropped: snowshoe clip under 'crampons', a clip with a visitor's hand reaching toward monkeys (CTA), Tokaido N700/E5/Tokaido interior clips (wrong line), a clip with a child far in the background."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "nagadenbus.co.jp Snow Monkey Pass for Bus page (from 5 Dec 2026 no boarding without it; winter ¥6,800 adult; online 90 days to the day before; same-day machine 'aruyo' not sold when online quota reached at busy times; no refund if no monkeys) + Nagaden winter timetable notice 30 Oct 2026 (Ex24 every 20–30 min, stop 24, first come, full → next bus); jigokudani-yaenkoen.co.jp (winter 9:00–16:00, last entry 15:30, ~2 km walk, crampons); Ekitan (Kagayaki ~80 min)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no faces; Shinkansen platform people tiny and far; boots clips show legs only"
+  }
+ }
+}

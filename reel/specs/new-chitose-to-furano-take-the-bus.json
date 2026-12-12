@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "new-chitose-to-furano-take-the-bus",
+ "keyword": "FURANOBUS",
+ "guide": "new-chitose-airport-to-furano-winter",
+ "music": "m_petals.mp3",
+ "emph": [
+  "stop twenty-three",
+  "thirty",
+  "ski hotel",
+  "plan B"
+ ],
+ "pronounce": [
+  "Furano",
+  "Kitanomine",
+  "Hokkaido",
+  "Chitose"
+ ],
+ "promise": "New Chitose Airport → Furano this winter (Hokkaido Bus 'Bus Gori Liner Furano' winter timetable flyer 12 Dec 2026–31 Mar 2027, via furanotourism.com, checked 12 Dec): domestic terminal stop 23, 10:30/11:45/14:30/18:10 → Furano Station 13:00/14:15/17:00/20:40 (2 h 30), Kisen (Kitanomine) +10 min, New Furano Prince Hotel +25 min; ¥5,000 adult; winter ~30 passengers per bus for ski gear; booking 2 months ahead on Hassha Orai Net, paid online; walk-on if seats, cash / IC (not SAPICA) / contactless card; no toilet, one ~10-min break. Train: 3 h 46 with 2 changes or ~4 h with 3–4 (Ekitan New Chitose→Furano).",
+ "hook_type": "QUESTION → DO THIS (v3, Hokkaido tips first: airport)",
+ "opening_type": "a plain answer",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Airport to Furano:",
+   "take the bus,",
+   "not the train"
+  ]
+ },
+ "cover": {
+  "title": "Airport to Furano:|take the bus,|not the train",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "fu_36017336a.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fu_36017336a.mp4"
+    ],
+    [
+     "fu_furano_town.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Flying into Hokkaido to ski Furano? Take the bus, not the train.",
+     "Flying into Hokkaido to ski Furano? Take the bus, not the train."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fu_36017336b.mp4"
+    ],
+    [
+     "fu_cts_snow.jpg"
+    ],
+    [
+     "fu_lilac.jpg"
+    ],
+    [
+     "fu_takikawa.jpg"
+    ],
+    [
+     "fu_ana.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: take the direct bus from stop twenty-three.",
+     "One: take the direct bus from stop 23."
+    ],
+    [
+     "It leaves outside domestic arrivals and reaches Furano Station in about two and a half hours, for five thousand yen.",
+     "It leaves outside domestic arrivals and reaches Furano Station in about 2½ hours, for ¥5,000."
+    ],
+    [
+     "The train takes over three and a half hours, with at least two changes.",
+     "The train takes over 3½ hours, with at least two changes."
+    ],
+    [
+     "This winter the bus runs four times a day: ten thirty, eleven forty-five, two thirty and six ten.",
+     "This winter the bus runs four times a day: 10:30, 11:45, 14:30 and 18:10."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Direct bus from stop 23",
+    "small": "about 2½ h, ¥5,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fu_6186015.mp4"
+    ],
+    [
+     "fu_furano_slopes.jpg"
+    ],
+    [
+     "fu_8551164.mp4"
+    ],
+    [
+     "fu_36017336c.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book a seat as soon as your flight is fixed.",
+     "Two: book a seat as soon as your flight is fixed."
+    ],
+    [
+     "In winter each bus takes only about thirty people, to leave room for skis and boards.",
+     "In winter each bus takes only about 30 people, to leave room for skis and boards."
+    ],
+    [
+     "Seats go on sale two months ahead, and you pay online.",
+     "Seats go on sale two months ahead, and you pay online."
+    ],
+    [
+     "Heads-up: there's no toilet on board, just one ten-minute stop on the way.",
+     "Heads-up: there's no toilet on board, just one 10-minute stop on the way."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Book when your flight is set",
+    "small": "only ~30 seats per bus in winter"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fu_29715106.mp4"
+    ],
+    [
+     "fu_36017470.mp4"
+    ],
+    [
+     "fu_furano_stn.jpg"
+    ],
+    [
+     "fu_37564964.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: stay on to your ski hotel.",
+     "Three: stay on to your ski hotel."
+    ],
+    [
+     "After Furano Station, the bus stops at Kitanomine and then at the New Furano Prince Hotel.",
+     "After Furano Station, the bus stops at Kitanomine and then at the New Furano Prince Hotel."
+    ],
+    [
+     "By train, you'd still need a taxi or a local bus from the station.",
+     "By train, you'd still need a taxi or a local bus from the station."
+    ],
+    [
+     "Landing too late for the six ten bus? Then the train is your plan B.",
+     "Landing too late for the 18:10 bus? Then the train is your plan B."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Straight to your ski hotel",
+    "small": "Kitanomine + New Furano Prince"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fu_36017466.mp4"
+    ],
+    [
+     "fu_37564964b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Furano guide.",
+     "Comment DM for our full Furano guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Flying into Hokkaido for Furano? Take the bus, not the train 🚌❄️\nHokkaido this winter\n\n1️⃣ Direct bus from stop 23\nOutside domestic arrivals at New Chitose. About 2½ h to Furano Station, ¥5,000, no changes. The train takes over 3½ h with at least two changes. This winter: 10:30, 11:45, 14:30, 18:10.\n\n2️⃣ Book as soon as your flight is set\nIn winter each bus takes only about 30 people, to leave room for skis and boards. Seats go on sale 2 months ahead, paid online. No toilet on board, one 10-min stop.\n\n3️⃣ Stay on to your ski hotel\nAfter Furano Station it stops at Kitanomine and the New Furano Prince Hotel. Landing too late for the 18:10? The train is your plan B.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Furano guide (the cheapest way in, return times, evening trains).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels; Wikimedia Commons: wakimasa (public domain), aokomoriuta CC BY-SA 3.0, 掬茶 CC BY-SA 3.0, Rsa CC BY-SA 3.0, Kentaro Ohno CC0.\n\n#Furano #Hokkaido #NewChitose #JapanSki #JapanWinter"
+}
