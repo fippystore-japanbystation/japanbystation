@@ -51,6 +51,14 @@
    "photo_url": "https://japanbystation.com/fbimg/fb-local-1b.jpg"
   },
   {
+   "id": "fb-planner-1",
+   "order": 0.05,
+   "guide": "hokkaido",
+   "text": "Planning Hokkaido this winter? We built something for you ❄️\n\nA free trip planner: pick your days, how you'll get around, where to stay, what you want to eat and your must-do day.\n\n✅ For every choice we show the good part and the catch\n🗓️ Then you get your own day-by-day plan from Sapporo\n🔗 Every stop links to our checked guides\n\nTry it here 👉 https://japanbystation.com/plan/hokkaido-winter/?utm_source=facebook&utm_medium=social&utm_campaign=fb_post\n\nIt's brand new, so tell us: what would make it more useful for your trip?",
+   "extra_photos": [],
+   "photo_url": "https://images.pexels.com/photos/39045643/pexels-photo-39045643.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
    "id": "fb-chitose-1",
    "order": 0.1,
    "guide": "new-chitose-airport-to-sapporo",
