@@ -1239,3 +1239,16 @@ HAKATA STATION STEP-FREE (Commons, 12 Dec, hakata-station-step-free-lifts): Kyus
 UMEDA SKY BUILDING (Commons, 12 Dec, umeda-sky-building-from-osaka-station): Umeda Sky Building, Osaka, November 2016 -02.jpg, Martin Falbisoner CC BY-SA 4.0 (hero) · 20100715 Osaka Umeda Sky Building escalator 1855.jpg, Jakub Hałun CC BY-SA 4.0 · Osaka Umeda Sky Building Aussichtsplattform 1.jpg, Zairon CC BY-SA 4.0 · Umeda Sky Building Rooftop View.jpg, Shkrimm CC BY-SA 4.0
 ## OPENERS USED (log every Reel's first clip; no repeat within 7 days)
 - 07 Dec sapporo-winter-3-things-i-wish-i-knew v_spk_31150441 · 09 Dec jozankei-from-sapporo-3-things v_spk_31150441 · 09 Dec sapporo-where-to-stay-3-things v_spk_31150440 · 10 Dec sapporo-lamb-bbq-3-things v_spk_31150441 · 10 Dec sapporo-station-3-dinners v_spk_31150441 · 11 Dec sapporo-seafood-breakfast-which-market v_spk_31150440 · queued (last) sapporo-3-foods-besides-lamb v_spk_31150437 (source photos lost with the container, couldn't re-cut; moved to the end of the queue)
+
+## CC photos, 12 Dec 2026 run (guides MOIWA, TEAMLAB, KIYOMIZU)
+- 掬茶, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703a.jpg and …20260703b.jpg (mount-moiwa-ropeway-night-view)
+- Route275, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Moiwayama_Ropeway_(4thgen).JPG (mount-moiwa-ropeway-night-view)
+- Drivephotographer, CC0 — https://commons.wikimedia.org/wiki/File:Moiwa-yama_Ropeway.jpg (mount-moiwa-ropeway-night-view)
+- ブルーノ・プラス, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Moiwayama_Morris_Car3.jpg (mount-moiwa-ropeway-night-view)
+- Sasa0403, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Photos_at_teamlab_planets_tokyo.jpg (teamlab-planets-or-borderless, hero)
+- Syced, CC0 — https://commons.wikimedia.org/wiki/File:Teamlab_toyosu.jpg + https://commons.wikimedia.org/wiki/File:Azabudai_Hills,_opening_day_67.jpg (teamlab-planets-or-borderless)
+- DannyWithLove, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:TeamLab_Borderless_Azabudai_Hills.jpg (teamlab-planets-or-borderless)
+- 애콜라이트, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Kiyomizudera_Snow.JPG (kiyomizu-dera-from-kyoto-station, hero)
+- CoCreatr, CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:茶わん坂_Chawanzaka_street,_Kyoto_-_Oct_31._2012_(cropped).jpg (kiyomizu)
+- そらみみ, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:View_of_Otowa_Waterfall_and_Okunoin_from_stage_of_Kiyomizudera_Temple.jpg (kiyomizu)
+- Hu Totya, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Otowa_waterfall_at_Kiyomizu-dera.jpg (kiyomizu)
