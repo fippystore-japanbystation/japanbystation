@@ -1451,6 +1451,14 @@ for _hub in ("tokyo","osaka","kyoto","hokkaido","fukuoka","nara","okinawa","hiro
     _K=_hub.upper()
     if _K not in _kw and os.path.exists(f"{OUT}/{_hub}.html"):
         _kw[_K]={"url":"https://japanbystation.com/"+_hub,"title":f"All our {_hub.capitalize()} guides"}
+# Ling 12 Dec 10:28: the free Hokkaido planner is the current lead. Comment DM on a planner Reel -> the planner link,
+# a line about the website, and a soft ask for feedback (no booking line).
+_kw["PLANNER"]={"url":"https://japanbystation.com/plan/hokkaido-winter/","title":"Free Hokkaido Winter Trip Planner",
+ "teaser":{"lines":[
+  "It's free: a few quick choices and you get your own day-by-day plan. All our Hokkaido guides are on japanbystation.com/hokkaido too. If anything could be better, or if it helped, just reply here and tell us, we read every message.",
+  "Takes about a minute, and every stop links to our checked guide on japanbystation.com. We'd love to hear what you think: if something's missing or it helped your trip, reply here anytime.",
+  "Pick your days, pace and food, and it builds your plan. More Hokkaido guides at japanbystation.com/hokkaido. Tell us how it went: any idea to make it better, or if it helped, just reply here."]}}
+for _a in ("HOKKAIDOPLAN","PLAN","TRIPPLAN"): _kw.setdefault(_a,_kw["PLANNER"])
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
