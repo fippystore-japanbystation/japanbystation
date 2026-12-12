@@ -10,6 +10,7 @@ F = os.path.join(HERE, "..", "fonts", "Poppins-Bold.ttf"); M = os.path.join(HERE
 L = "/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf"
 
 # step: (values to tap, seconds to linger after the last tap so the viewer can read "Our take")
+COVER = {"free": "Hokkaido this winter:|your free|trip planner", "drive": "Renting a car|in Hokkaido?|Read the catch first", "family": "Hokkaido with kids:|plan it|in a minute", "ski": "Niseko AND Sapporo:|the right order|for one trip", "stay": "Where to stay|in Sapporo:|3 areas compared"}
 R = {
  "free": dict(slug="hokkaido-free-trip-planner", bg="p39045643.jpg", music="m_tokyostroll.mp3",
    title=["Planning Hokkaido", "this winter?"],
@@ -123,7 +124,9 @@ def compose(c, marks, work, out):
                     "-af", f"afade=t=in:d=0.5,afade=t=out:st={dur-0.6:.2f}:d=0.6,volume=0.85",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, out)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "1.2", "-i", out, "-frames:v", "1", "-q:v", "3", out[:-4] + ".jpg"], check=True)
+    # cover in the shared title style (Ling 12 Dec: the screen-frame cover had no title)
+    import cover
+    cover.make(os.path.join(HERE, 'work', 'dreamy', c['bg']), 0, COVER[[k for k in R if R[k] is c][0]], 'HOKKAIDO THIS WINTER', 'sky', 'PLANNER', out[:-4] + '.jpg')
     return dur
 
 if __name__ == "__main__":
