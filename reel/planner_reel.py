@@ -10,7 +10,7 @@ F = os.path.join(HERE, "..", "fonts", "Poppins-Bold.ttf"); M = os.path.join(HERE
 L = "/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf"
 
 # step: (values to tap, seconds to linger after the last tap so the viewer can read "Our take")
-COVER = {"free": "Planning Hokkaido?|A few choices,|your [day-by-day plan]", "drive": "Renting a car|in Hokkaido?|Read [the catch] first", "family": "Hokkaido with kids:|plan it|[in a minute]", "ski": "Niseko AND Sapporo:|[the right order]|for one trip", "stay": "Where to stay|in Sapporo:|[3 areas] compared"}
+COVER = {"free": "Planning Hokkaido?|A few choices,|your day-by-day [plan]", "drive": "Renting a car?|Read the catch,|then [plan]", "family": "Hokkaido with kids:|[plan] it|in a minute", "ski": "Niseko AND Sapporo:|[plan] the right order|for one trip", "stay": "Where to stay|in Sapporo?|3 areas, one [plan]"}
 R = {
  "free": dict(slug="hokkaido-free-trip-planner", bg="p39045643.jpg", music="m_tokyostroll.mp3",
    title=["Planning Hokkaido", "this winter?"],
