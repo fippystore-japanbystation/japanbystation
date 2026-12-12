@@ -4747,6 +4747,42 @@
    ]
   }
  },
+ "SANYO": {
+  "url": "https://japanbystation.com/hakata-to-hiroshima-shinkansen-or-bus",
+  "title": "Hakata to Hiroshima: 62 Minutes by Nozomi, ¥8,570 Unreserved, or ¥6,810 Each for Two by Kodama",
+  "teaser": {
+   "lines": [
+    "In short: Nozomi 62 min, Sakura 69 min, ¥8,570 unreserved. Two of you with a day's notice? The Kodama ticket is ¥6,810 each.",
+    "Quick look at what's inside: Nozomi 62 min, Sakura 69 min, ¥8,570 unreserved. Two of you with a day's notice? The Kodama ticket is ¥6,810 each.",
+    "The short version: Nozomi 62 min, Sakura 69 min, ¥8,570 unreserved. Two of you with a day's notice? The Kodama ticket is ¥6,810 each.",
+    "What's in it: Nozomi 62 min, Sakura 69 min, ¥8,570 unreserved. Two of you with a day's notice? The Kodama ticket is ¥6,810 each."
+   ]
+  }
+ },
+ "FURANOBUS": {
+  "url": "https://japanbystation.com/new-chitose-airport-to-furano-winter",
+  "title": "New Chitose Airport to Furano in Winter: Direct Bus 2 h 30 for ¥5,000, Beats the Train",
+  "teaser": {
+   "lines": [
+    "In short: Direct Bus Gori Liner from stop 23: about 2 h 30, ¥5,000, 4 a day this winter. The train takes about an hour longer and costs more.",
+    "Quick look at what's inside: Direct Bus Gori Liner from stop 23: about 2 h 30, ¥5,000, 4 a day this winter. The train takes about an hour longer and costs more.",
+    "The short version: Direct Bus Gori Liner from stop 23: about 2 h 30, ¥5,000, 4 a day this winter. The train takes about an hour longer and costs more.",
+    "What's in it: Direct Bus Gori Liner from stop 23: about 2 h 30, ¥5,000, 4 a day this winter. The train takes about an hour longer and costs more."
+   ]
+  }
+ },
+ "KAPPA": {
+  "url": "https://japanbystation.com/sapporo-station-to-jozankei-onsen-bus",
+  "title": "Sapporo Station to Jozankei Onsen in Winter: Kappa Liner, About 1 Hour, ¥1,460 Booked Online",
+  "teaser": {
+   "lines": [
+    "In short: Kappa Liner from Sapporo Station stop 27: about 1 hour, ¥1,460 booked online. Missed the 17:06 back? Bus to Makomanai until 21:50.",
+    "Quick look at what's inside: Kappa Liner from Sapporo Station stop 27: about 1 hour, ¥1,460 booked online. Missed the 17:06 back? Bus to Makomanai until 21:50.",
+    "The short version: Kappa Liner from Sapporo Station stop 27: about 1 hour, ¥1,460 booked online. Missed the 17:06 back? Bus to Makomanai until 21:50.",
+    "What's in it: Kappa Liner from Sapporo Station stop 27: about 1 hour, ¥1,460 booked online. Missed the 17:06 back? Bus to Makomanai until 21:50."
+   ]
+  }
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
   "title": "All our Tokyo guides"
