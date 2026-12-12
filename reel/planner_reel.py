@@ -10,7 +10,7 @@ F = os.path.join(HERE, "..", "fonts", "Poppins-Bold.ttf"); M = os.path.join(HERE
 L = "/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf"
 
 # step: (values to tap, seconds to linger after the last tap so the viewer can read "Our take")
-COVER = {"free": "[FREE] trip planner:|your Hokkaido days|in [8 taps]", "drive": "Renting a car|in Hokkaido?|Read the catch first", "family": "Hokkaido with kids:|plan it|in a minute", "ski": "Niseko AND Sapporo:|the right order|for one trip", "stay": "Where to stay|in Sapporo:|3 areas compared"}
+COVER = {"free": "Planning Hokkaido?|A few choices,|your [day-by-day plan]", "drive": "Renting a car|in Hokkaido?|Read [the catch] first", "family": "Hokkaido with kids:|plan it|[in a minute]", "ski": "Niseko AND Sapporo:|[the right order]|for one trip", "stay": "Where to stay|in Sapporo:|[3 areas] compared"}
 R = {
  "free": dict(slug="hokkaido-free-trip-planner", bg="p39045643.jpg", music="m_tokyostroll.mp3",
    title=["Planning Hokkaido", "this winter?"],
@@ -126,7 +126,7 @@ def compose(c, marks, work, out):
     os.replace(tmp, out)
     # cover in the shared title style (Ling 12 Dec: the screen-frame cover had no title)
     import cover
-    _k=[k for k in R if R[k] is c][0]; cover.make(os.path.join(HERE, 'air', 'v_spk_31150440.mp4') if _k == 'free' else os.path.join(HERE, 'work', 'dreamy', c['bg']), 1 if _k == 'free' else 0, COVER[[k for k in R if R[k] is c][0]], 'HOKKAIDO THIS WINTER', 'sky', 'PLANNER', out[:-4] + '.jpg')
+    _k=[k for k in R if R[k] is c][0]; cover.make(os.path.join(HERE, 'air', 'v_fur_29263635.mp4') if _k == 'free' else os.path.join(HERE, 'work', 'dreamy', c['bg']), 1 if _k == 'free' else 0, COVER[[k for k in R if R[k] is c][0]], 'HOKKAIDO THIS WINTER', 'sky', 'PLANNER', out[:-4] + '.jpg')
     return dur
 
 if __name__ == "__main__":
