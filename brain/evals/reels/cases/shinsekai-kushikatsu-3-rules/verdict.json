@@ -1,0 +1,11 @@
+{
+ "slug": "shinsekai-kushikatsu-3-rules",
+ "spec": "reel/specs/shinsekai-kushikatsu-3-rules.json",
+ "video": "reel/out/shinsekai-kushikatsu-3-rules.mp4",
+ "why_in_set": "v3 run 12 Dec ~00:00 MYT (13 Dec): 'other' slot (queue already 4 Hokkaido of 10 waiting), local food rules series PERF.md names 'Osaka kushikatsu' as the next rules topic; never made before. Page shinsekai-kushikatsu-where-to-eat gives a third counter (Omiya), stations, Tsutenkaku deck + slider, history = more than the Reel. No overlap with osaka-3-dishes (doteyaki not used).",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "checked every 2–3 s in the full render: Shinsekai street with Tsutenkaku (hook), skewer dipped into the sauce pot at Yaekatsu (dip once), Daruma tray with the '二度付け禁止' pot (shared pot), cabbage bowl + sauce pot (cabbage scoop), sauce pot close (never dip again), Tsutenkaku at night (Shinsekai/Daruma near the tower), Daruma skewer display + Daruma counter tray (main shop, ¥143), skewers on a tray (meal price), Janjan Yokocho arcade (Yaekatsu in the covered lane), Shinsekai signs street + Tsutenkaku night (CTA). Dropped: Pexels 37606282 street segments (faces close), Commons 'Osaka Shinsekai yoru' bottom (crowd cropped off), '串かつ85円' sign photo (price contradicts ¥143), Tokyo/other-shop counters."},
+  "J2 facts checked this run": {"pass": true, "why": "gltjp Daruma Shinsekai page (updated 2 Apr 2026): founded 1929, 12 counter seats, skewers from ¥143, budget ¥1,500–2,500, no credit cards, no double dipping, free cabbage, open daily 11:00/10:30–22:30; gurunavi (same hours, open year-round); retty Yaekatsu: closed Thursdays (+3rd Wed), no credit cards, Dobutsuen-mae ~2 min. Checked 12 Dec 2026."},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street people only small and far in the hook/CTA videos and the Janjan arcade photo; crowd cropped off the night photo; no faces in food photos (one hand only)"}
+ }
+}

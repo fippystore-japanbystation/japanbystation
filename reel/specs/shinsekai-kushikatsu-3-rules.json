@@ -1,0 +1,204 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "shinsekai-kushikatsu-3-rules",
+ "keyword": "SHINSEKAI",
+ "guide": "shinsekai-kushikatsu-where-to-eat",
+ "music": "m_petals.mp3",
+ "emph": [
+  "once",
+  "cabbage",
+  "1929",
+  "cash",
+  "Thursday"
+ ],
+ "pronounce": [
+  "Shinsekai",
+  "Daruma",
+  "Tsutenkaku",
+  "Yaekatsu",
+  "Dobutsuen-mae"
+ ],
+ "promise": "Osaka fried skewers (kushikatsu) in Shinsekai: the shared sauce pot means one dip per skewer, before the first bite; scoop more sauce with the free cabbage (gltjp Daruma page updated 2 Apr 2026: no double dipping, cabbage free refills); Daruma Shinsekai main shop founded 1929, about 12 counter seats, skewers from ¥143, budget ¥1,500–2,500, no credit cards, open daily weekdays 11:00–22:30, weekends 10:30–22:30 (gltjp + gurunavi, checked 12 Dec 2026); Yaekatsu on the covered Janjan Yokocho lane, ~2 min from Dobutsuen-mae, closed Thursdays (and 3rd Wednesday), no credit cards (retty, checked 12 Dec 2026).",
+ "hook_type": "QUESTION → 3 RULES (v3, local food rules)",
+ "opening_type": "a question",
+ "series": "Osaka food",
+ "hook": {
+  "tag": "OSAKA FOOD",
+  "lines": [
+   "Osaka's fried skewers:",
+   "3 rules before",
+   "you sit down"
+  ]
+ },
+ "cover": {
+  "title": "Osaka's fried skewers:|3 rules before|you sit down",
+  "category": "OSAKA FOOD",
+  "color": "coral",
+  "clip": "kk_v_tower.mp4",
+  "t": 2.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kk_v_tower.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fried skewers in Osaka? Three rules before you sit down.",
+     "Fried skewers in Osaka? 3 rules before you sit down."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kk_yae_fry.jpg"
+    ],
+    [
+     "kk_nidozuke.jpg"
+    ],
+    [
+     "kk_cabbage.jpg"
+    ],
+    [
+     "kk_sauce.jpg"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Dip once, before you bite",
+    "small": "the sauce pot is shared"
+   },
+   "clauses": [
+    [
+     "One: dip each skewer once, before your first bite.",
+     "One: dip each skewer once, before your first bite."
+    ],
+    [
+     "The sauce pot on the counter is shared by everyone at the bar.",
+     "The sauce pot on the counter is shared by everyone at the bar."
+    ],
+    [
+     "Need more sauce? Scoop it up with a leaf of the free cabbage.",
+     "Need more sauce? Scoop it up with a leaf of the free cabbage."
+    ],
+    [
+     "And never dip anything you've already bitten.",
+     "And never dip anything you've already bitten."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kk_yoru_top.jpg"
+    ],
+    [
+     "kk_daruma_cy.jpg"
+    ],
+    [
+     "kk_daruma_front.jpg"
+    ],
+    [
+     "kk_yae_katsu.jpg"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Start at the original",
+    "small": "Daruma, Shinsekai, since 1929"
+   },
+   "clauses": [
+    [
+     "Two: go to Shinsekai, and start at the original.",
+     "Two: go to Shinsekai, and start at the original."
+    ],
+    [
+     "Daruma opened here in nineteen twenty-nine, near the Tsutenkaku tower.",
+     "Daruma opened here in 1929, near the Tsutenkaku tower."
+    ],
+    [
+     "Its main shop has about twelve counter seats, and skewers start at a hundred and forty-three yen.",
+     "Its main shop has about 12 counter seats, and skewers start at ¥143."
+    ],
+    [
+     "A full meal is usually fifteen hundred to twenty-five hundred yen.",
+     "A full meal is usually ¥1,500 to ¥2,500."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "kk_janjan.jpg"
+    ],
+    [
+     "kk_janjan_n.jpg"
+    ],
+    [
+     "kk_ajay.jpg"
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Bring cash",
+    "small": "Yaekatsu: closed Thursdays"
+   },
+   "clauses": [
+    [
+     "Three: bring cash, and check the day.",
+     "Three: bring cash, and check the day."
+    ],
+    [
+     "Daruma and Yaekatsu don't take credit cards.",
+     "Daruma and Yaekatsu don't take credit cards."
+    ],
+    [
+     "Yaekatsu, in the covered lane next door, has a bigger counter, but it's closed every Thursday.",
+     "Yaekatsu, in the covered lane next door, has a bigger counter, but it's closed every Thursday."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kk_v_signs.mp4"
+    ],
+    [
+     "kk_night26c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shinsekai guide.",
+     "Comment DM for our full Shinsekai guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka's fried skewers: 3 rules before you sit down 🍢🔥\nOsaka food\n\n1️⃣ Dip once, before you bite\nThe sauce pot on the counter is shared. Want more sauce? Scoop it with a leaf of the free cabbage, and never dip anything you've bitten.\n\n2️⃣ Start at the original\nDaruma opened in Shinsekai in 1929. The main shop has about 12 counter seats, skewers from ¥143, a full meal usually ¥1,500–2,500.\n\n3️⃣ Bring cash, check the day\nDaruma and Yaekatsu don't take credit cards. Yaekatsu (covered lane next door, bigger counter) is closed every Thursday.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Shinsekai guide (a third counter we like, the nearest stations, and the tower deck after dinner).\n➕ Follow us for more Osaka tips.\n\n📷🎥 Video clips: Pexels. Photos: Ajay Suresh, Dick Thomas Johnson, C.楊, Kiyonobu Ito (CC BY 2.0); 中岑 范姜, ながいの, nakashi (CC BY-SA 2.0); そらみみ (CC BY-SA 4.0); Sakai Yayoi (CC0), via Wikimedia Commons.\n\n#Osaka #Shinsekai #Kushikatsu #OsakaFood #JapanTravel"
+}
