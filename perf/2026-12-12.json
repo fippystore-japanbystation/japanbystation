@@ -1,0 +1,833 @@
+{
+ "at": "2026-12-12T12:16:35.015Z",
+ "source": "stats webhook jbs-stats-r2x, read in built-in browser 12 Dec 20:16 MYT; compact transcription",
+ "note": "ig=[t_utc,first,reach,views,saved,shares,likes,comments,avg_watch_s]; fb_text=[t_utc,first,views,reactions,comments,clicks]; fb_reels=[t_utc,first,plays,avg_watch_s,reactions,post_media_view,clicks]",
+ "ig_account": {
+  "followers_count": 486,
+  "media_count": 148
+ },
+ "fb_page": {
+  "followers_count": 22,
+  "fan_count": 22
+ },
+ "ig": [
+  [
+   "12-12T10:05",
+   "Renting a car in Hokkaido this winter? Read the catch first",
+   131,
+   145,
+   0,
+   0,
+   0,
+   0,
+   1.5
+  ],
+  [
+   "12-12T08:23",
+   "Odori, Sapporo Station or Susukino? Where to sleep in Sapporo",
+   149,
+   163,
+   2,
+   0,
+   1,
+   0,
+   2.7
+  ],
+  [
+   "12-12T06:14",
+   "Planning Hokkaido this winter? We built a free trip planner",
+   150,
+   160,
+   0,
+   0,
+   1,
+   0,
+   1.7
+  ],
+  [
+   "12-12T04:31",
+   "Senso-ji without the crowds: 3 easy ways",
+   145,
+   159,
+   0,
+   0,
+   0,
+   0,
+   4.4
+  ],
+  [
+   "12-12T02:48",
+   "Himeji Castle from Osaka: 3 things that save your day",
+   164,
+   191,
+   1,
+   1,
+   0,
+   0,
+   6.2
+  ],
+  [
+   "12-11T23:40",
+   "Niseko ski trip: 3 things that make it easy",
+   1459,
+   1676,
+   16,
+   23,
+   16,
+   0,
+   13.2
+  ],
+  [
+   "12-11T20:28",
+   "Hokkaido by train this winter: when the ¥11,000 pass pays off",
+   3601,
+   4154,
+   115,
+   39,
+   47,
+   25,
+   15.8
+  ],
+  [
+   "12-11T17:12",
+   "Sapporo this winter: 3 foods to try besides lamb BBQ",
+   1294,
+   1498,
+   38,
+   10,
+   23,
+   2,
+   14.6
+  ],
+  [
+   "12-11T15:21",
+   "Hakone Freepass: when the ¥7,100 pass pays off",
+   180,
+   192,
+   0,
+   0,
+   2,
+   0,
+   4.8
+  ],
+  [
+   "12-11T13:39",
+   "Kobe beef for ¥8,000: lunch or dinner?",
+   172,
+   200,
+   2,
+   1,
+   1,
+   0,
+   6.1
+  ],
+  [
+   "12-11T10:09",
+   "Kuromon too crowded? Eat at these 3 Osaka markets instead",
+   1505,
+   1720,
+   42,
+   8,
+   10,
+   10,
+   13.4
+  ],
+  [
+   "12-11T08:24",
+   "First trip to Tokyo? Pick your hotel area like this",
+   1436,
+   1605,
+   41,
+   5,
+   16,
+   2,
+   12.7
+  ],
+  [
+   "12-11T06:11",
+   "Seafood breakfast in Sapporo: which market to pick",
+   4127,
+   4831,
+   224,
+   148,
+   61,
+   16,
+   17.4
+  ],
+  [
+   "12-10T23:32",
+   "Narita to Tokyo: ¥1,276, ¥2,470 or ¥3,140? Pick by your hotel",
+   1337,
+   1548,
+   49,
+   5,
+   23,
+   2,
+   13.1
+  ],
+  [
+   "12-10T20:30",
+   "Cloudy Fuji forecast? 3 ways to save the day",
+   872,
+   980,
+   19,
+   8,
+   7,
+   0,
+   9.4
+  ],
+  [
+   "12-10T17:11",
+   "Sapporo Station: 3 dinners close to the gates",
+   3054,
+   3514,
+   106,
+   43,
+   57,
+   8,
+   12.8
+  ],
+  [
+   "12-10T15:25",
+   "Osaka Station to the airport: the easy way",
+   2864,
+   3216,
+   119,
+   39,
+   38,
+   7,
+   16.9
+  ],
+  [
+   "12-10T13:38",
+   "Tokyo to Kyoto by bullet train: the seat that shows Mt Fuji",
+   1312,
+   1444,
+   17,
+   5,
+   13,
+   2,
+   11.4
+  ],
+  [
+   "12-10T10:10",
+   "Want to see the penguin walk in Hokkaido? Plan it like this",
+   6869,
+   7860,
+   191,
+   186,
+   71,
+   13,
+   15.1
+  ],
+  [
+   "12-10T08:21",
+   "Going to Dotonbori? Exit 14 is the one you want",
+   1279,
+   1470,
+   44,
+   12,
+   10,
+   4,
+   11.5
+  ],
+  [
+   "12-10T06:15",
+   "Free whisky tasting near Otaru? Book this first",
+   208,
+   227,
+   2,
+   0,
+   2,
+   0,
+   5.1
+  ],
+  [
+   "12-10T04:34",
+   "Feeding Nara's deer? Do this so they don't mob you",
+   1444,
+   1561,
+   25,
+   12,
+   18,
+   0,
+   11.8
+  ],
+  [
+   "12-10T02:44",
+   "Sapporo's lamb BBQ: how to skip the long queue",
+   2332,
+   2639,
+   76,
+   40,
+   21,
+   0,
+   11.3
+  ],
+  [
+   "12-09T23:38",
+   "Don't ski? 3 ways to play in Sapporo's snow",
+   6700,
+   7734,
+   239,
+   233,
+   88,
+   40,
+   15.9
+  ],
+  [
+   "12-09T20:27",
+   "Ueno Station: 3 things to know",
+   1690,
+   1857,
+   41,
+   4,
+   26,
+   0,
+   14.0
+  ],
+  [
+   "12-09T17:13",
+   "Sapporo in winter: where to stay, 3 things to know",
+   2107,
+   2330,
+   41,
+   34,
+   39,
+   4,
+   13.0
+  ],
+  [
+   "12-09T15:24",
+   "Shibuya Station: 3 things to know",
+   193,
+   204,
+   2,
+   0,
+   2,
+   0,
+   7.6
+  ],
+  [
+   "12-09T13:33",
+   "New Chitose Airport: 3 things to know",
+   13057,
+   15109,
+   527,
+   594,
+   242,
+   60,
+   22.0
+  ],
+  [
+   "12-09T10:01",
+   "Osaka: 3 dishes visitors never order",
+   1234,
+   1386,
+   28,
+   6,
+   17,
+   3,
+   10.5
+  ],
+  [
+   "12-09T08:25",
+   "Shinjuku Station: 3 things to know",
+   1717,
+   1955,
+   62,
+   14,
+   21,
+   10,
+   12.3
+  ],
+  [
+   "12-09T06:17",
+   "Furano this winter: 3 stops we loved",
+   543,
+   619,
+   11,
+   7,
+   10,
+   2,
+   9.3
+  ],
+  [
+   "12-09T04:29",
+   "Hot springs near Sapporo: 3 things to know before Jozankei",
+   3146,
+   3535,
+   92,
+   47,
+   44,
+   9,
+   14.2
+  ],
+  [
+   "12-09T02:44",
+   "Osaka Castle: 3 things to know",
+   1180,
+   1355,
+   32,
+   5,
+   15,
+   0,
+   11.6
+  ],
+  [
+   "12-08T23:36",
+   "Japan onsen: 3 mistakes to avoid.",
+   742,
+   808,
+   5,
+   3,
+   8,
+   0,
+   8.5
+  ],
+  [
+   "12-08T20:23",
+   "Sapporo to Hakodate: 3 things to know",
+   2531,
+   2864,
+   47,
+   28,
+   33,
+   2,
+   13.2
+  ],
+  [
+   "12-08T17:12",
+   "One stop from Osaka Station: where locals eat.",
+   267,
+   304,
+   10,
+   0,
+   1,
+   0,
+   8.1
+  ],
+  [
+   "12-08T15:23",
+   "Tokyo Station: 3 mistakes to avoid",
+   1545,
+   1721,
+   56,
+   20,
+   18,
+   0,
+   11.4
+  ],
+  [
+   "12-08T13:33",
+   "Japan escalators: the rule changes by city.",
+   1528,
+   1703,
+   12,
+   28,
+   8,
+   0,
+   8.2
+  ],
+  [
+   "12-08T10:11",
+   "Kyoto crowds: 3 smarter moves.",
+   1442,
+   1594,
+   35,
+   15,
+   11,
+   0,
+   7.3
+  ],
+  [
+   "12-08T04:25",
+   "Japan convenience stores: 3 mistakes to avoid.",
+   1450,
+   1635,
+   21,
+   12,
+   11,
+   4,
+   9.1
+  ]
+ ],
+ "fb_text": [
+  [
+   "12-12T11:13",
+   "Kawaguchiko day booked, but the forecast says cloud?",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-12T05:21",
+   "Just landed at New Chitose Airport?",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-12T03:17",
+   "Planning Hokkaido this winter? We built something",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-11T11:13",
+   "Soup curry or miso ramen for your first night in Sapporo?",
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-10T11:16",
+   "In Sapporo you can walk from the station to Odori",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-10T05:29",
+   "Sapporo's little wooden Clock Tower, glowing on a snowy night",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-10T03:19",
+   "Arriving at Hakata Station in Fukuoka?",
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-09T11:12",
+   "In Naha's main market you can buy a fish downstairs",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-09T05:30",
+   "From Hakata Station to Fukuoka Airport: two subway stops",
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-09T03:12",
+   "Half a day at Lake Kawaguchi by bike?",
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-08T11:19",
+   "First time at a Fukuoka yatai?",
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-08T03:15",
+   "Every day this month, Santa skips the chimney",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-07T11:12",
+   "Most people's first sight of Kyoto isn't a temple.",
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "fb_reels": [
+  [
+   "12-12T10:05",
+   "Renting a car in Hokkaido this winter? Read the catch first",
+   26,
+   1.7,
+   0,
+   27,
+   0
+  ],
+  [
+   "12-12T08:24",
+   "Odori, Sapporo Station or Susukino? Where to sleep",
+   55,
+   1.5,
+   0,
+   56,
+   0
+  ],
+  [
+   "12-12T06:14",
+   "Planning Hokkaido this winter? We built a free trip planner",
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-12T04:31",
+   "Senso-ji without the crowds: 3 easy ways",
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "12-12T02:48",
+   "Himeji Castle from Osaka: 3 things that save your day",
+   1,
+   3.5,
+   0,
+   1,
+   0
+  ],
+  [
+   "12-11T23:40",
+   "Niseko ski trip: 3 things that make it easy",
+   4,
+   1.5,
+   0,
+   4,
+   0
+  ],
+  [
+   "12-11T20:28",
+   "Hokkaido by train this winter: when the ¥11,000 pass pays off",
+   193,
+   5.6,
+   6,
+   208,
+   0
+  ],
+  [
+   "12-11T17:12",
+   "Sapporo this winter: 3 foods to try besides lamb BBQ",
+   202,
+   5.3,
+   2,
+   211,
+   0
+  ],
+  [
+   "12-11T15:21",
+   "Hakone Freepass: when the ¥7,100 pass pays off",
+   13,
+   2.7,
+   0,
+   13,
+   0
+  ],
+  [
+   "12-11T13:39",
+   "Kobe beef for ¥8,000: lunch or dinner?",
+   39,
+   4.0,
+   0,
+   41,
+   0
+  ],
+  [
+   "12-11T10:09",
+   "Kuromon too crowded? Eat at these 3 Osaka markets",
+   86,
+   4.8,
+   0,
+   89,
+   0
+  ],
+  [
+   "12-11T08:24",
+   "First trip to Tokyo? Pick your hotel area like this",
+   159,
+   7.0,
+   0,
+   171,
+   0
+  ],
+  [
+   "12-11T06:11",
+   "Seafood breakfast in Sapporo: which market to pick",
+   3,
+   4.5,
+   0,
+   3,
+   0
+  ],
+  [
+   "12-10T23:33",
+   "Narita to Tokyo: ¥1,276, ¥2,470 or ¥3,140?",
+   144,
+   5.1,
+   0,
+   155,
+   0
+  ],
+  [
+   "12-10T20:30",
+   "Cloudy Fuji forecast? 3 ways to save the day",
+   46,
+   2.8,
+   0,
+   49,
+   0
+  ],
+  [
+   "12-10T17:11",
+   "Sapporo Station: 3 dinners close to the gates",
+   194,
+   4.3,
+   1,
+   207,
+   0
+  ],
+  [
+   "12-10T13:38",
+   "Tokyo to Kyoto by bullet train: the seat that shows Mt Fuji",
+   253,
+   4.6,
+   1,
+   264,
+   0
+  ],
+  [
+   "12-10T10:10",
+   "Want to see the penguin walk in Hokkaido? Plan it like this",
+   159,
+   3.7,
+   0,
+   172,
+   0
+  ],
+  [
+   "12-10T08:22",
+   "Going to Dotonbori? Exit 14 is the one you want",
+   228,
+   6.3,
+   0,
+   245,
+   0
+  ],
+  [
+   "12-10T06:15",
+   "Free whisky tasting near Otaru? Book this first",
+   3,
+   3.8,
+   0,
+   3,
+   0
+  ],
+  [
+   "12-10T04:35",
+   "Feeding Nara's deer? Do this so they don't mob you",
+   32,
+   7.7,
+   0,
+   35,
+   0
+  ],
+  [
+   "12-10T02:44",
+   "Sapporo's lamb BBQ: how to skip the long queue",
+   75,
+   3.1,
+   0,
+   82,
+   0
+  ],
+  [
+   "12-09T23:38",
+   "Don't ski? 3 ways to play in Sapporo's snow",
+   203,
+   5.5,
+   1,
+   227,
+   1
+  ],
+  [
+   "12-09T20:27",
+   "Ueno Station: 3 things to know",
+   202,
+   7.8,
+   2,
+   210,
+   0
+  ],
+  [
+   "12-09T17:13",
+   "Sapporo in winter: where to stay, 3 things to know",
+   154,
+   7.7,
+   0,
+   176,
+   2
+  ],
+  [
+   "12-09T15:24",
+   "Shibuya Station: 3 things to know",
+   196,
+   7.1,
+   1,
+   211,
+   0
+  ],
+  [
+   "12-09T13:33",
+   "New Chitose Airport: 3 things to know",
+   146,
+   6.2,
+   0,
+   160,
+   0
+  ],
+  [
+   "12-07T02:44",
+   "Fukuoka yatai: 3 rules before you sit down.",
+   5,
+   4.6,
+   0,
+   null,
+   null
+  ],
+  [
+   "12-07T02:25",
+   "Osaka this winter: 4 unique things to book",
+   17,
+   8.6,
+   0,
+   null,
+   null
+  ],
+  [
+   "12-07T01:45",
+   "Tokyo this winter: 4 trips worth booking",
+   6,
+   2.7,
+   0,
+   null,
+   null
+  ]
+ ]
+}

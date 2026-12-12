@@ -217,6 +217,22 @@ OWN PAGE 11 Dec: 20 followers (+1). FB Reels ran all day (7 new; 142–250 plays
 Caveat (25 Nov): most winning "text" posts are photo + text, not plain text. Pure text-only posts are rare on these pages. Profile v1 should cover "caption over one strong photo", which is what our FB posts are anyway.
 Watch-out: engagement on ALL these pages is tiny compared with their follower counts (< 0.1%), so "vs page usual" matters more than absolute numbers.
 
+- 12 Dec · JapanTravel (217K, usual ~30–500) · "There's a reason <port city> feels different from other Japanese cities" (curiosity, no fact in line 1) · 11 (≤ 1 day) · low so far, re-check
+- 12 Dec · Time Out Tokyo (243K, usual ~10–50) · merch unboxing video (selling) · 3 · dead (rule 7)
+- 12 Dec · Time Out Tokyo · "Enjoy the most sparkly time of year" + illumination photo (mood opener, no where/when in line 1) · 7 / 1 / 1 · low
+- 12 Dec · Time Out Tokyo · "Catch <famous director>'s first exhibition in Japan in almost a decade" (event news) · 3 / 1 · low
+- 12 Dec · Tokyo Cheapo (141K, usual ~15–60) · "Move over matcha, <other tea> is here" + short food clips · count not rendered · note only
+- 12 Dec · Tabimawari FB (17K, usual ~0–10) · "Looking for a fun traditional experience in Tokyo? Add this to your list!" (generic question opener, posted 3×) · ~0 each · dead (rule 7)
+- 12 Dec · Tabimawari FB · "Why would you pay someone to plan your Japan trip…?" (sells her own guide) · ~0 · dead
+- 12 Dec · Tabimawari FB · "Anyone else wishing they were in Japan right now?" (mood question) · ~0 · dead
+- 12 Dec · Japan Travel Tips (34K, usual ~2–15) · safety how-to: get English audio on Japanese TV during an earthquake (re-share) · 2 / 1 · usual (an older version of the same tip is a featured post)
+- 12 Dec · Japan Travel Tips · quake news headline (M5.6, Fuji Five Lakes, no tsunami) · 2 · usual
+- 12 Dec · Japan Travel Tips · bullet-train "new top class" YouTube link card · 0 · dead (link card, rule 6)
+- 12 Dec · Japan Travel Tips · first-person castle visit in a group post · 1 · low
+Re-checks 12 Dec: japan-guide "walk behind a waterfall right next to <big station>" 11 → 27 / 4 at ~1.5 days (low-usual for japan-guide; station + surprising fact is not enough without a strong visual moment?); JapanTravel Shinjuku Station "a city of its own" 83 → **171 / 16 comments** (now mid-usual: station posts are slow burners, like "one stop early" 83 → 526 over 4 weeks); Tabimawari "Kyoto beyond the centre" 44 → **128 / 10** (~10× her other posts; crowd-contrast first-person again); Tokyo Cheapo Christmas film-quote 143 → 149 / 30 shares; Time Out Tokyo fare-hike news 18 / 3 / 1 (usual).
+Progress (12 Dec): 174 usable samples from 23 pages (12 new today from 5 pages: JapanTravel, Time Out Tokyo, Tokyo Cheapo, Tabimawari, Japan Travel Tips; 8 pages visited incl. japan-guide re-check; Tokyo Weekender FB = dormant since June 2026 → drop; Japan Cheapo FB showed only posts ≤ 6 Nov in this view). New learning: today's 12 contain NO winner — every new post was a mood opener, a generic question, a sale or a link card, and all sit at 0–11. The only posts that moved are the slow burners with a traveller pain or a concrete place fact (Kyoto beyond the centre 128, Shinjuku "city of its own" 171). Confirms rule 7 (never generic openers) and that "judge at ~7 days" holds for place posts.
+OWN PAGE 12 Dec: 22 followers (+2). FB text posts: "Just landed at New Chitose Airport?" 5 views at 7 h, "Kawaguchiko day booked, but the forecast says cloud?" 0 at 1 h, Hokkaido planner post 0, soup curry 3 at 25 h → P2 unchanged (~80 text posts, max 32 views). DECISION of 29 Nov stands.
+
 ## Profile v0.2 additions (25 Nov, 34 samples / 11 pages — v1 on 26 Nov)
 9. The biggest winners on 2 pages are CONTRAST hooks that take the reader's side against a pain: overtourism/crowds → a quiet place (JapanTravel 19.6K and 345, both far above usual; Japan Cheapo 24 Nov page-high). Seen on 3 pages.
 10. A dated seasonal LIST ("this December: these spots, these dates") gets extreme SHARES (Tokyo Cheapo 493 shares; 14 shares on 24 Nov). 2 pages.
