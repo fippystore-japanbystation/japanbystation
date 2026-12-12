@@ -115,6 +115,8 @@ footer a{color:#9db2c8}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero>img{animation:none}}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>
+<script>try{if(localStorage.getItem("jbs_team"))window["ga-disable-G-G13XXKV55G"]=true}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:"Shop"});</script>
 </head>
 <body>
 <canvas id="snow"></canvas>
@@ -258,7 +260,8 @@ footer a{color:#9db2c8}
 
 <script>
 var BUY = "https://fippystore.gumroad.com/l/hokkaido-winter";  // Gumroad product link
-document.querySelectorAll('[data-buy]').forEach(function(a){ if (BUY) { a.href = BUY; } });
+document.querySelectorAll('[data-buy]').forEach(function(a){ if (BUY) { a.href = BUY; } a.addEventListener('click',function(){try{gtag('event','pack_buy_click',{block:a.closest('.card')?'price_card':a.closest('.close')?'closing':'other',transport_type:'beacon'})}catch(e){}}); });
+document.querySelectorAll('.sticky .btn,.hero .btn').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','pack_scroll_click',{block:a.closest('.sticky')?'sticky':'hero'})}catch(e){}})});
 (function(){
   var c=document.getElementById('snow'),x=c.getContext('2d'),W,H,f=[],R=matchMedia('(prefers-reduced-motion: reduce)').matches,d=devicePixelRatio||1;
   function rs(){W=c.width=innerWidth*d;H=c.height=innerHeight*d;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'}
