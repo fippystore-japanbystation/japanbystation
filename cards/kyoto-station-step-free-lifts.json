@@ -1,0 +1,14 @@
+{
+ "station": "Kyoto Station",
+ "city": "Kyoto",
+ "subtitle": "Step-free way to each line · suitcase, stroller, wheelchair",
+ "rows": [
+  {"to": "Shinkansen · from JR", "sub": "Platform lift up to the 2F west bridge", "line": "Shinkansen", "line_color": "#1F4E9C", "exit": "Central Transfer gate", "note": "Lift to 11–12 / 13–14"},
+  {"to": "Shinkansen · from street", "sub": "South side, ground floor", "line": "Shinkansen", "line_color": "#1F4E9C", "exit": "Hachijo gate", "note": "Lift is outside the gate"},
+  {"to": "Subway · north side", "sub": "Street lift down to Central 1 gate", "line": "Karasuma", "line_color": "#2E9A3A", "exit": "5", "note": "Lift to the platform"},
+  {"to": "Subway · south side", "sub": "Avanti passage lift to South gate", "line": "Karasuma", "line_color": "#2E9A3A", "exit": "Avanti", "note": "Lift to the platform"},
+  {"to": "Buses · taxis", "sub": "JR gate at street level", "line": "JR lines", "line_color": "#0072BC", "exit": "Central gate", "note": "No lift needed"}
+ ],
+ "tips": ["JR platforms: lifts up to the level 2F west bridge"],
+ "checked": "12 Dec 2026"
+}
