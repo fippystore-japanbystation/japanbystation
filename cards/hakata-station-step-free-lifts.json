@@ -1,0 +1,14 @@
+{
+ "station": "Hakata Station",
+ "city": "Fukuoka",
+ "subtitle": "Step-free way to each line · suitcase, stroller, wheelchair",
+ "rows": [
+  {"to": "Shinkansen", "sub": "Step-free from the gates to every platform", "line": "Shinkansen", "line_color": "#1F4E9C", "exit": "Any gate", "note": "Follow the lift signs"},
+  {"to": "JR Kyushu trains", "sub": "Lifts are via the North gate", "line": "JR Kyushu", "line_color": "#E60012", "exit": "North gate", "note": "Staff help to the platform"},
+  {"to": "Airport subway", "sub": "Lift in the JR central concourse", "line": "Kuko", "line_color": "#F08300", "exit": "Naka-1", "note": "Central gate · lift to platform"},
+  {"to": "Airport subway · east", "sub": "Chikushi side lifts", "line": "Kuko", "line_color": "#F08300", "exit": "E3 / E7", "note": "Chikushi gate · lift to platform"},
+  {"to": "Nanakuma Line", "sub": "Lift to B1, then concourse lift to B4", "line": "Nanakuma", "line_color": "#00A73C", "exit": "W15/19", "note": "Two lifts"}
+ ],
+ "tips": ["JR Kyushu: ask staff to change platforms"],
+ "checked": "12 Dec 2026"
+}
