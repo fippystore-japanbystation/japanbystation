@@ -1,0 +1,224 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-new-years-eve-plan",
+ "keyword": "OSAKANEWYEAR",
+ "guide": "new-year-in-osaka-2026-2027",
+ "music": "m_japansnacks.mp3",
+ "emph": [
+  "3 am",
+  "Sumiyoshi",
+  "10 pm",
+  "closed"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Sumiyoshi Taisha",
+  "Keihan",
+  "Nankai",
+  "Temma",
+  "Tennoji",
+  "Kyoto"
+ ],
+ "promise": "New Year's Eve in Osaka 2026–27: Osaka Metro no all-night trains; JR Loop Line extra trains ~0:00–3:00 every ~10 min; Keihan all night 18:00 31 Dec–7:00 1 Jan (keihan.co.jp) → stay near a Loop Line station; Sumiyoshi Taisha open from 22:00 on 31 Dec to 20:00 on 1 Jan, 6:00–19:00 on 2–3 Jan, ~1.5 million visitors (Jorudan 2027 listing); Nankai no all-night trains; Osaka Castle Main Tower closed 28 Dec–1 Jan (GLTJP); many small restaurants close in early January → book dinner 31 Dec/1 Jan, station food courts and chains as backup. Checked 12 Dec 2026.",
+ "hook_type": "QUESTION → PLAN (v3)",
+ "opening_type": "a question",
+ "series": "Osaka this winter",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "New Year's Eve",
+   "in Osaka:",
+   "plan it like this"
+  ]
+ },
+ "cover": {
+  "title": "New Year's Eve|in Osaka:|plan it like this",
+  "category": "OSAKA THIS WINTER",
+  "color": "coral",
+  "clip": "ny_v_canal.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ny_v_canal.mp4"
+    ],
+    [
+     "ny_v_doto.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "New Year's Eve in Osaka? Plan your night like this.",
+     "New Year's Eve in Osaka? Plan your night like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ny_v_jr.mp4"
+    ],
+    [
+     "ny_v_sub.mp4"
+    ],
+    [
+     "ny_v_keihan.mp4"
+    ],
+    [
+     "ny_v_jrplat.mp4"
+    ],
+    [
+     "ny_v_jrb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: stay near a train that runs late.",
+     "One: stay near a train that runs late."
+    ],
+    [
+     "On New Year's Eve, Osaka's subway stops at its normal last train.",
+     "On New Year's Eve, Osaka's subway stops at its normal last train."
+    ],
+    [
+     "But the J R Loop Line adds trains until about three a m, and Keihan runs all night to Kyoto.",
+     "But the JR Loop Line adds trains until about 3 am, and Keihan runs all night to Kyoto."
+    ],
+    [
+     "So pick a hotel near a Loop Line station, like Osaka, Temma or Tennoji.",
+     "So pick a hotel near a Loop Line station, like Osaka, Temma or Tennoji."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Stay near a late train",
+    "small": "JR Loop Line to about 3 am"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ny_v_sumi.mp4"
+    ],
+    [
+     "ny_v_miko.mp4"
+    ],
+    [
+     "ny_v_shide.mp4"
+    ],
+    [
+     "ny_v_nankai.mp4"
+    ],
+    [
+     "ny_v_mikob.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Sumiyoshi Taisha, Osaka's big New Year shrine.",
+     "Two: Sumiyoshi Taisha, Osaka's big New Year shrine."
+    ],
+    [
+     "It opens at ten p m on the thirty-first, and about one and a half million people come over New Year.",
+     "It opens at 10 pm on 31 Dec, and about 1.5 million people come over New Year."
+    ],
+    [
+     "Heads-up: Nankai, the line there, has no late-night trains, so plan a taxi back.",
+     "Heads-up: Nankai, the line there, has no late-night trains, so plan a taxi back."
+    ],
+    [
+     "Easier: go on the morning of the second or third, from six a m.",
+     "Easier: go on the morning of 2 or 3 Jan, from 6 am."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Sumiyoshi Taisha",
+    "small": "open from 10 pm on 31 Dec"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ny_v_castle.mp4"
+    ],
+    [
+     "ny_v_castleb.mp4"
+    ],
+    [
+     "ny_v_noren.mp4"
+    ],
+    [
+     "ny_v_norenb.mp4"
+    ],
+    [
+     "ny_v_dotob.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: know what's closed.",
+     "Three: know what's closed."
+    ],
+    [
+     "Osaka Castle's tower is closed from the twenty-eighth to the first, and opens again on the second.",
+     "Osaka Castle's tower is closed 28 Dec–1 Jan, and opens again on 2 Jan."
+    ],
+    [
+     "Many small restaurants close for the first days of January, so book dinner for the thirty-first and the first.",
+     "Many small restaurants close for the first days of January, so book dinner for 31 Dec and 1 Jan."
+    ],
+    [
+     "No booking? Station food courts and chains are the safe bet.",
+     "No booking? Station food courts and chains are the safe bet."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Know what's closed",
+    "small": "castle tower shut 28 Dec–1 Jan"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ny_v_tram.mp4"
+    ],
+    [
+     "ny_v_canalb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka New Year guide.",
+     "Comment DM for our full Osaka New Year guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Year's Eve in Osaka: plan your night like this 🎍🚃\nOsaka this winter\n\n1️⃣ Stay near a train that runs late\nOn 31 Dec Osaka's subway stops at its normal last train. The JR Loop Line adds trains until about 3 am, and Keihan runs all night to Kyoto. Pick a hotel near a Loop Line station: Osaka, Temma, Tennoji.\n\n2️⃣ Sumiyoshi Taisha\nOsaka's big New Year shrine opens at 22:00 on 31 Dec; about 1.5 million people come over New Year. Nankai, the line there, has no late-night trains, so plan a taxi back. Easier: the morning of 2 or 3 Jan, from 6:00.\n\n3️⃣ Know what's closed\nOsaka Castle's tower is closed 28 Dec–1 Jan (open again 2 Jan). Many small restaurants close for the first days of January: book dinner for 31 Dec and 1 Jan, or use station food courts and chains.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Osaka New Year guide (every operator's late trains, a central shrine for midnight, the first sales and Osaka's own New Year festival on 9–11 Jan).\n➕ Follow us for more Osaka tips.\n\n🎥 Video clips: Pexels.\n\n#Osaka #OsakaTravel #NewYearJapan #SumiyoshiTaisha #JapanTravel"
+}

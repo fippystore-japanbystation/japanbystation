@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-new-years-eve-plan",
+ "spec": "reel/specs/osaka-new-years-eve-plan.json",
+ "video": "reel/out/osaka-new-years-eve-plan.mp4",
+ "why_in_set": "v3 run 12 Dec ~08:10 MYT: Osaka holiday-season practical topic (non-Hokkaido 2 of 3 in the H,o,o mix), page new-year-in-osaka-2026-2027",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2.2 s: Dotonbori at night (hook), JR Osaka Station with a train (Loop Line lines), empty night platform for 'subway stops at its last train', Keihan green train for Keihan, JR platform, Sumiyoshi Taisha main hall + shrine maidens at Sumiyoshi (Pexels 'Osaka' set by the same author, sumiyoshi-zukuri roofs), shide paper, Nankai train at night for Nankai, Osaka Castle keep, noren curtain for small restaurants, Dotonbori with the Ohsho chain sign for chains, Hankai tram + Dotonbori canal for CTA. Dropped: Osaka subway interior with an ad model's face."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "fetched this run: Keihan official year-end page (all-night 18:00 31 Dec–7:00 1 Jan); pondaichi-act2 summary updated 7 Dec 2026 of official notices (JR West Loop Line extra trains ~0:00–3:00 every ~10 min, Osaka Metro/Nankai/Hankyu/Hanshin no all-night); Jorudan 2027 listing (Sumiyoshi 22:00 31 Dec–20:00 1 Jan, 6:00–19:00 2–3 Jan, ~1.5 million visitors); GLTJP (Osaka Castle Main Tower closed 28 Dec–1 Jan). 'Many small restaurants close' = guide page wording, no number."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people only at a distance or from behind; Keihan clip cut before the close passer-by"
+  }
+ }
+}

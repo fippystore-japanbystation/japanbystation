@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-winter-what-to-wear",
+ "spec": "reel/specs/sapporo-winter-what-to-wear.json",
+ "video": "reel/out/sapporo-winter-what-to-wear.mp4",
+ "why_in_set": "v3 run 12 Dec ~08:10 MYT: Hokkaido TIPS FIRST (HOKKAIDO FOCUS: what to wear at -10°C), page sapporo-winter-things-i-wish-i-knew (section 6 extended this run)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: Sapporo snowy night streets (hook, -7°C line), zipping a puffer jacket (no face) for layers, snowy train platform + Japanese mall escalators + underground walkway for 'well heated', snow boots and feet in snow for shoes, Sapporo crossing with slush, mittens (no face) for gloves, Sapporo snowfall at night for wind, snowy road/street for trousers, red-brick Hokkaido government office for CTA. Dropped: model clips with close faces, an Osaka subway clip (PiTaPa sign + ad face)."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "sapporo.travel 'What to wear in Sapporo in winter' fetched this run: Dec 2.1/-4.1, Jan -0.6/-7.0, Feb 0.1/-6.6 °C; buildings well heated → layers; non-slip boots/soles, small steps whole sole, slip-prevention soles ¥1,000–2,000 at convenience and shoe stores; knit hat, gloves, scarf (north wind); windproof or fleece-lined pants Jan–Feb. 'Slush piles up at crossings' and 'jeans get cold' are plain-sense advice, no numbers."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no faces close; jacket and mittens clips cropped/trimmed to torso and hands; pedestrians only small and far"
+  }
+ }
+}

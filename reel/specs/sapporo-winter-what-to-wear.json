@@ -1,0 +1,213 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-winter-what-to-wear",
+ "keyword": "SAPPOROTIPS",
+ "guide": "sapporo-winter-things-i-wish-i-knew",
+ "music": "m_petals.mp3",
+ "emph": [
+  "−7°C",
+  "layers",
+  "grip",
+  "hat"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hokkaido"
+ ],
+ "promise": "What to wear in Sapporo in winter (sapporo.travel, checked 12 Dec 2026): Jan averages −0.6°C high / −7°C low; buildings well heated → thermal layer + sweater + long warm coat you can open; non-slip waterproof boots or shoes, small steps with the whole sole down, slip-on grips ¥1,000–2,000 at convenience/shoe stores; knit hat, gloves, scarf (cold north wind), windproof or fleece-lined trousers Jan–Feb.",
+ "hook_type": "QUESTION → HOW (v3, Hokkaido tips first)",
+ "opening_type": "a surprising number",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo this winter:",
+   "what to wear",
+   "at −7°C"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo this winter:|what to wear|at −7°C",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sw_v_hook2.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sw_v_hook1.mp4"
+    ],
+    [
+     "sw_v_hook2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo this winter? Here's what to wear at minus seven.",
+     "Sapporo this winter? Here's what to wear at −7°C."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sw_v_zip.mp4"
+    ],
+    [
+     "sw_v_night.mp4"
+    ],
+    [
+     "sw_v_train.mp4"
+    ],
+    [
+     "sw_v_mall.mp4"
+    ],
+    [
+     "sw_v_under.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: layers you can take off.",
+     "One: layers you can take off."
+    ],
+    [
+     "January nights average minus seven, and days stay just below zero.",
+     "January nights average −7°C, and days stay just below zero."
+    ],
+    [
+     "But trains, shops and restaurants are well heated.",
+     "But trains, shops and restaurants are well heated."
+    ],
+    [
+     "So wear a thermal layer, a sweater and a long warm coat you can open, not one thick jumper.",
+     "So wear a thermal layer, a sweater and a long warm coat you can open, not one thick jumper."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Layers you can take off",
+    "small": "January nights about −7°C"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sw_v_boots.mp4"
+    ],
+    [
+     "sw_v_slush.mp4"
+    ],
+    [
+     "sw_v_feet.mp4"
+    ],
+    [
+     "sw_v_feet2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: shoes that grip and stay dry.",
+     "Two: shoes that grip and stay dry."
+    ],
+    [
+     "Slush piles up at the crossings, so wear boots or shoes with waterproof, non-slip soles.",
+     "Slush piles up at the crossings, so wear boots or shoes with waterproof, non-slip soles."
+    ],
+    [
+     "Take small steps, with your whole sole on the ground.",
+     "Take small steps, with your whole sole on the ground."
+    ],
+    [
+     "Smooth soles? Slip-on grips cost about one to two thousand yen at convenience stores.",
+     "Smooth soles? Slip-on grips cost about ¥1,000–2,000 at convenience stores."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Shoes that grip and stay dry",
+    "small": "grips about ¥1,000–2,000"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sw_v_mitt.mp4"
+    ],
+    [
+     "sw_v_snow.mp4"
+    ],
+    [
+     "sw_v_road.mp4"
+    ],
+    [
+     "sw_v_street.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: cover your head and hands.",
+     "Three: cover your head and hands."
+    ],
+    [
+     "Bring a knit hat, gloves and a scarf, because a cold north wind can blow.",
+     "Bring a knit hat, gloves and a scarf, because a cold north wind can blow."
+    ],
+    [
+     "In January and February, add windproof or fleece-lined trousers.",
+     "In January and February, add windproof or fleece-lined trousers."
+    ],
+    [
+     "Jeans alone get cold fast when you stand outside.",
+     "Jeans alone get cold fast when you stand outside."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Hat, gloves, scarf",
+    "small": "+ lined trousers Jan–Feb"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sw_v_brick.mp4"
+    ],
+    [
+     "sw_v_steps.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo winter guide.",
+     "Comment DM for our full Sapporo winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo this winter: what to wear at −7°C 🧤❄️\nHokkaido this winter\n\n1️⃣ Layers you can take off\nJanuary averages about −7°C at night and just below zero by day, but trains, shops and restaurants are well heated. Wear a thermal layer, a sweater and a long warm coat you can open, not one thick jumper.\n\n2️⃣ Shoes that grip and stay dry\nSlush piles up at the crossings: boots or shoes with waterproof, non-slip soles. Small steps, whole sole on the ground. Smooth soles? Slip-on grips cost about ¥1,000–2,000 at convenience stores.\n\n3️⃣ Hat, gloves, scarf\nA cold north wind can blow. In January and February add windproof or fleece-lined trousers; jeans alone get cold fast when you stand outside for the lights.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo winter guide (December vs February, what we'd skip packing, the ice you can't see and why it's dark by 4 pm).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. Temperatures: Sapporo tourism office averages.\n\n#Sapporo #Hokkaido #SapporoWinter #JapanWinter #HokkaidoTravel"
+}
