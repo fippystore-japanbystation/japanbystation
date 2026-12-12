@@ -643,3 +643,8 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - Hakone / Kuromon / Tokyo were slow on 11–12 Dec; other places still fill the other half.
 - No beef-centred content for now (Kobe beef Reel is in "parked"). A passing mention in a wider food post is fine.
 - 12 Dec: queues interleaved H,o,o (Reels: 16 Hokkaido; FB: only 6 unposted Hokkaido posts left). PRODUCERS: every run, write new Hokkaido Reels/FB posts first (2 Hokkaido FB posts per run from live Hokkaido guides that have none yet: Asahiyama, Biei, Furano, Niseko, Yoichi, Jozankei, Snow Festival, Otaru aquarium, Hakodate, Tomamu) and insert them so the 1-in-3 mix holds.
+
+## DREAMY SCENIC REELS (Ling, 12 Dec 09:04)
+- Made with our own HTML/canvas renderer (reel/work/dreamy/dreamy2.html → frames → ffmpeg), NOT vidIQ (Ling doesn't use or like vidIQ, incl. its AI video). No drawn/cartoon "how to dress" animation (rejected).
+- Each dreamy Reel needs ONE clear point (Ling: v1 "没有一个重点"): a numbered theme, e.g. "4 places in Hokkaido that glow after dark" → 01–04, place name + one checked practical line (time / until date / free). Real licensed photos (Pexels high-res h=2600, Commons with credit), slow push-in, soft bloom, depth snowfall, Lora italic text, m_petals music, ends "Save this for your winter trip" + COMMENT DM.
+- Rejected 12 Dec: putting a booking link in the "In short" card / at the start of articles. No links at the top of articles; booking stays in the end box.
