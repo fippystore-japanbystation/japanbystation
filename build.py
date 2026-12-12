@@ -1464,6 +1464,7 @@ if os.path.isdir(os.path.join(SRC,"fonts")): _sh.copytree(os.path.join(SRC,"font
 if os.path.isdir(os.path.join(SRC,"img","cities")): _sh.copytree(os.path.join(SRC,"img","cities"), os.path.join(OUT,"img","cities"), dirs_exist_ok=True)
 # Ling 12 Dec: standalone snowy sales page for the paid Trip Pack (site/shop/<slug>/index.html + images)
 if os.path.isdir(os.path.join(SRC,"shop")): _sh.copytree(os.path.join(SRC,"shop"), os.path.join(OUT,"shop"), dirs_exist_ok=True)
+if os.path.isdir(os.path.join(SRC,"plan")): _sh.copytree(os.path.join(SRC,"plan"), os.path.join(OUT,"plan"), dirs_exist_ok=True)  # Ling 12 Dec: interactive trip planner page
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:

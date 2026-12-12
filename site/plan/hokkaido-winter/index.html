@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hokkaido Winter Trip Planner: Your Plan in 10 Seconds · Japan by Station</title>
+<meta name="description" content="Tell us how many days and who's coming, and get a day-by-day Hokkaido winter plan from Sapporo: Otaru, the penguin walk, Biei, Furano, onsen or Niseko.">
+<meta property="og:title" content="Build your Hokkaido winter trip in 10 seconds">
+<meta property="og:description" content="Two taps, and you get a day-by-day plan with our checked guides.">
+<meta property="og:image" content="https://japanbystation.com/shop/hokkaido-winter/img/h_canal.jpg">
+<link rel="canonical" href="https://japanbystation.com/plan/hokkaido-winter/">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>
+<script>try{if(localStorage.getItem("jbs_team"))window["ga-disable-G-G13XXKV55G"]=true}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:"Planner"});</script>
+<style>
+:root{--night:#07111d;--deep:#0b1828;--panel:#112238;--line:rgba(200,222,245,.16);--ice:#eaf2fa;--mute:#9db2c8;--gold:#f2c46d;--gold2:#ffd98f}
+*{box-sizing:border-box}html{background:var(--night);scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 Inter,system-ui,sans-serif;color:var(--ice);min-height:100vh;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 600px at 50% -10%,#1b3a5c 0%,var(--deep) 55%,var(--night) 100%) fixed}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+em{font-family:Fraunces,serif;font-style:italic;color:var(--gold2)}
+a{color:inherit}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:40}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+.brand{display:inline-block;margin:20px 0 0 20px;font:700 11.5px Inter;letter-spacing:.22em;text-decoration:none;border:1px solid rgba(234,242,250,.4);padding:8px 14px;border-radius:999px;position:relative;z-index:3}
+.kick{font:600 12.5px Inter;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.step{display:none;padding:46px 0 80px;animation:in .7s cubic-bezier(.2,.7,.2,1)}
+.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(40px,9.5vw,68px);margin:14px 0 14px}
+.lead{color:var(--mute);font-size:18.5px;margin:0 0 30px;max-width:520px}
+.dots{display:flex;gap:8px;margin-bottom:22px}.dots i{width:34px;height:4px;border-radius:2px;background:var(--line)}.dots i.a{background:var(--gold)}
+.opts{display:grid;gap:14px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{position:relative;display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel);color:var(--ice);cursor:pointer;padding:0;font:inherit;min-height:150px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.opt:hover,.opt:focus-visible{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.4);outline:none}
+.opt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;transition:transform 1.2s,opacity .3s}
+.opt:hover img{transform:scale(1.06);opacity:.75}
+.opt:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,29,.1),rgba(7,17,29,.85))}
+.opt span{position:absolute;left:16px;right:16px;bottom:14px;z-index:2}
+.opt b{display:block;font:500 26px/1.1 Fraunces,serif}
+.opt small{display:block;color:#d5e1ee;font-size:14.5px;margin-top:3px}
+.back{background:none;border:0;color:var(--mute);font:600 14px Inter;cursor:pointer;margin-top:22px;padding:6px 0}
+/* result */
+.sum{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.chip{font:600 13px Inter;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:#d5e1ee}
+.tl{position:relative;margin:0;padding:0 0 0 30px;list-style:none}
+.tl:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--gold),rgba(242,196,109,.1))}
+.day{position:relative;margin:0 0 22px;opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.day.on{opacity:1;transform:none}
+.day:before{content:"";position:absolute;left:-27px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(242,196,109,.18)}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02))}
+.card .ph{position:relative;height:170px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,24,40,.95))}
+.card .ph b{position:absolute;left:16px;bottom:10px;z-index:2;font:600 12.5px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.card .bd{padding:6px 18px 18px}
+.card h3{font-size:25px;margin-bottom:8px}
+.card ul{margin:0;padding-left:18px;color:#d5e1ee}
+.card li{margin:4px 0}
+.tip{margin-top:12px;padding:10px 12px;border-left:3px solid var(--gold);background:rgba(242,196,109,.08);border-radius:0 10px 10px 0;font-size:15px}
+.tip b{color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{font:600 13.5px Inter;text-decoration:none;border:1px solid rgba(234,242,250,.3);border-radius:999px;padding:7px 12px}
+.links a:hover{border-color:var(--gold);color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2a1a00;font:700 16.5px Inter;padding:15px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 12px 34px rgba(242,196,109,.25)}
+.ghost{background:none;border:1px solid rgba(234,242,250,.35);color:var(--ice);box-shadow:none}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 34px}
+.pack{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;border:1px solid rgba(242,196,109,.4);border-radius:22px;padding:18px;background:rgba(242,196,109,.06);text-decoration:none;opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.pack.on{opacity:1;transform:none}
+.pack img{width:100%;border-radius:8px;box-shadow:0 14px 30px rgba(0,0,0,.5);transform:rotate(-3deg)}
+.pack b{display:block;font:500 23px/1.15 Fraunces,serif;margin:4px 0 6px}
+.pack span{color:#d5e1ee;font-size:15.5px}
+.pack u{display:inline-block;text-decoration:none;margin-top:10px;font:700 14.5px Inter;color:var(--gold2)}
+.foot{color:#7489a0;font-size:12.5px;text-align:center;padding:40px 20px 60px;position:relative;z-index:2}
+.foot a{color:#9db2c8}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:#fff;color:#14253d;font:600 14.5px Inter;padding:11px 18px;border-radius:999px;z-index:60;transition:transform .35s}
+#toast.on{transform:translate(-50%,0)}
+@media (max-width:560px){.opts.two{grid-template-columns:1fr}.opt{min-height:128px}.pack{grid-template-columns:96px 1fr}}
+@media (prefers-reduced-motion:reduce){.step,.day,.pack{animation:none;transition:none}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+<a class="brand" href="/">JAPAN BY STATION</a>
+
+<div class="wrap">
+  <section class="step on" id="s1">
+    <div class="kick">Hokkaido · Winter 2026–27</div>
+    <h1>Build your snow trip <em>in 10 seconds</em></h1>
+    <p class="lead">Two taps. You get a day-by-day plan from Sapporo, with our checked guides for every stop.</p>
+    <div class="dots"><i class="a"></i><i></i></div>
+    <h2 style="font-size:26px;margin-bottom:16px">How many days do you have?</h2>
+    <div class="opts">
+      <button class="opt" data-days="3"><img src="/shop/hokkaido-winter/img/h_canal.jpg" alt=""><span><b>3 days</b><small>Sapporo and Otaru</small></span></button>
+      <button class="opt" data-days="5"><img src="/shop/hokkaido-winter/img/penguins.jpg" alt=""><span><b>5 days</b><small>Add the penguin walk and the snow country</small></span></button>
+      <button class="opt" data-days="7"><img src="/shop/hokkaido-winter/img/m_onsen.jpg" alt=""><span><b>7 days</b><small>Add an onsen night, or skiing</small></span></button>
+    </div>
+  </section>
+
+  <section class="step" id="s2">
+    <div class="kick">Almost there</div>
+    <h1 style="font-size:clamp(34px,8vw,54px)">Who's <em>coming?</em></h1>
+    <div class="dots"><i class="a"></i><i class="a"></i></div>
+    <div class="opts two">
+      <button class="opt" data-who="first"><img src="/shop/hokkaido-winter/img/m_illum.jpg" alt=""><span><b>First time</b><small>The classics, at an easy pace</small></span></button>
+      <button class="opt" data-who="family"><img src="/shop/hokkaido-winter/img/biei.jpg" alt=""><span><b>Family with kids</b><small>Snow play and animals</small></span></button>
+      <button class="opt" data-who="couple"><img src="/shop/hokkaido-winter/img/ningle.jpg" alt=""><span><b>Couple</b><small>Lights, onsen, slow evenings</small></span></button>
+      <button class="opt" data-who="ski"><img src="/shop/hokkaido-winter/img/m_ski.jpg" alt=""><span><b>We want to ski</b><small>Niseko powder, then the city</small></span></button>
+    </div>
+    <button class="back" id="b1">← Change days</button>
+  </section>
+
+  <section class="step" id="s3">
+    <div class="kick">Your plan</div>
+    <h1 id="rt" style="font-size:clamp(34px,8vw,56px)"></h1>
+    <div class="sum" id="sum"></div>
+    <ol class="tl" id="tl"></ol>
+    <div class="acts">
+      <button class="btn" id="share">Save or share this plan</button>
+      <button class="btn ghost" id="again">Start again</button>
+    </div>
+    <a class="pack" id="pack" href="/shop/hokkaido-winter/">
+      <img src="/shop/hokkaido-winter/img/page1.jpg" alt="Hokkaido in Winter: The Trip Pack" loading="lazy">
+      <div><div class="kick">Want every detail?</div><b>Hokkaido in Winter: The Trip Pack</b><span>This plan in full, with times, the crab guide, winter survival tips and 100+ photos, in one PDF for your phone.</span><br><u>See inside →</u></div>
+    </a>
+  </section>
+</div>
+<div class="foot">Plans follow our own checked guides (December 2026). Trains and tours can change in bad weather, so check on the day.<br><br><a href="/hokkaido">All our Hokkaido guides</a> · <a href="https://www.instagram.com/japanbystation/">@japanbystation</a></div>
+<div id="toast"></div>
+
+<script>
+var IMG='/shop/hokkaido-winter/img/';
+var G={air:['Airport to Sapporo','/new-chitose-airport-to-sapporo'],tips:['7 winter tips','/sapporo-winter-things-i-wish-i-knew'],stay:['Where to stay','/sapporo-where-to-stay-first-trip'],
+ eat:['Where locals eat','/sapporo-where-locals-eat'],dec:['Sapporo in December','/sapporo-in-december-2026'],jin:['Jingisukan and ramen','/sapporo-everyday-eats-jingisukan-miso-ramen'],
+ snow:['Snow fun without skiing','/sapporo-snow-fun-without-skiing'],otaru:['Otaru: half day or overnight','/otaru-from-sapporo-half-day-or-overnight'],aq:['Otaru Aquarium with kids','/otaru-aquarium-in-winter-with-kids'],
+ zoo:['Asahiyama Zoo in winter','/asahiyama-zoo-in-winter-from-sapporo'],biei:['Blue Pond in winter','/biei-blue-pond-winter-from-sapporo'],fur:['Furano in winter','/furano-in-winter-from-sapporo'],
+ joz:['Jozankei Onsen bus','/sapporo-station-to-jozankei-onsen-bus'],nis:['Niseko first ski trip','/niseko-first-ski-trip-from-new-chitose'],trips:['Day trips worth booking','/sapporo-winter-day-trips-to-book'],
+ yoichi:['Yoichi whisky','/yoichi-whisky-distillery-from-otaru']};
+var D={
+ arrive:{img:'m_illum.jpg',t:'Land, warm up, see the lights',li:['Airport train to Sapporo, drop your bags','Buy clip-on shoe grips (about ¥1,000 at convenience stores)','Soup curry, then the Odori or Ekimae-dori lights'],g:['air','tips','stay']},
+ city:{img:'m_snowcrab.jpg',t:'Seafood, sweets and lamb',li:['Morning: seafood bowl at Nijo Market','Then Shiroi Koibito Park (about 2 hours)','Afternoon: a snow park, or sweets','Jingisukan dinner (go early, around 17:00)'],g:['eat','jin','snow']},
+ otaru:{img:'h_canal.jpg',t:'Otaru, for the canal at dusk',li:['Morning free in Sapporo','Midday train to Otaru for a half day','Stay for the gas lamps on the canal, lit around 4 pm'],g:['otaru','yoichi']},
+ zoo:{img:'penguins.jpg',t:'Asahiyama Zoo and the penguin walk',li:['Train from Sapporo around 8:00','Penguin walk at 11:00 (check the zoo\'s notice on the day)','Crab dinner back in Sapporo'],g:['zoo','trips']},
+ biei:{img:'biei.jpg',t:'Biei and Furano snow country',li:['Easiest as a day tour from Sapporo','Ends at the Blue Pond, lit up after dark','Back in Sapporo between about 20:30 and 22:00'],g:['biei','fur'],alt:'Prefer a rest? Swap this day for Jozankei Onsen.'},
+ jozN:{img:'m_onsen.jpg',t:'A slow night at Jozankei Onsen',li:['Bus from Sapporo Station to the hot-spring valley','Soak, eat, sleep','Nothing else planned, on purpose'],g:['joz']},
+ back:{img:'tv.jpg',t:'Back to Sapporo, last night in the city',li:['Return by late morning','Last shopping and one more bowl of ramen','Sleep near the airport train for an easy flight day'],g:['jin','air']},
+ nisA:{img:'niseko.jpg',t:'Straight to Niseko',li:['Ski bus from the airport to Niseko (reserve ahead)','Check in, sort out rentals and lessons','Early night'],g:['nis']},
+ ski:{img:'m_ski.jpg',t:'Ski day',li:['Lessons in the morning if you\'re new','Stay on the runs near your base at first','Hot ramen after the last lift'],g:['nis']},
+ toSap:{img:'m_illum.jpg',t:'Niseko to Sapporo',li:['Travel to Sapporo, drop your bags','Soup curry, then the city lights'],g:['stay','eat','dec']}
+};
+var WHY='End your trip in Sapporo, close to the airport train, so a snowy day can\'t make you miss your flight.';
+function plan(days,who){
+  var p;
+  if(who==='ski'&&days>=5){ p=['nisA','ski','ski','toSap']; p=p.concat(days===5?['otaru']:['city','otaru','zoo']); }
+  else { p=['arrive','city','otaru']; if(days>=5)p=p.concat(['zoo','biei']); if(days===7)p=p.concat(['jozN','back']); }
+  return p;
+}
+function tipFor(key,who,days){
+  if(who==='family'){ if(key==='city')return 'Make the snow park the main event of the day.'; if(key==='zoo')return 'With kids, a day tour to the zoo is easier than the train.'; if(key==='otaru')return 'Kids love Otaru Aquarium in winter.'; if(key==='biei')return 'Keep one afternoon free every two or three days.'; }
+  if(who==='couple'){ if(key==='otaru')return 'If you can, stay the night in Otaru: the canal is quietest after the day trippers leave.'; if(key==='biei')return 'In Furano, see Ningle Terrace after dark and the winery next morning.'; }
+  if(who==='ski'&&days===3&&key==='arrive')return 'With 3 days, pick one: Niseko or the city. This is the city plan; for skiing see our Niseko guide.';
+  if(key==='biei')return null;
+  return null;
+}
+var st={days:null,who:null}, $=function(i){return document.getElementById(i)};
+function show(n){['s1','s2','s3'].forEach(function(s){$(s).classList.toggle('on',s===n)});window.scrollTo({top:0,behavior:'smooth'})}
+var WN={first:'First time',family:'Family with kids',couple:'Couple',ski:'Skiing'};
+function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
+function render(){
+  var p=plan(st.days,st.who);
+  $('rt').innerHTML=st.days+' days in <em>snowy Hokkaido</em>';
+  $('sum').innerHTML='<span class="chip">'+st.days+' days</span><span class="chip">'+WN[st.who]+'</span><span class="chip">Based in Sapporo</span>';
+  var h='';
+  p.forEach(function(k,i){var d=D[k],tip=tipFor(k,st.who,st.days),g=d.g.slice();
+    if(st.who==='family'&&k==='otaru')g.unshift('aq'); if(st.who==='ski'&&st.days===3&&k==='arrive')g.push('nis');
+    h+='<li class="day"><div class="card"><div class="ph"><img src="'+IMG+d.img+'" alt="" loading="lazy"><b>Day '+(i+1)+'</b></div><div class="bd"><h3>'+d.t+'</h3><ul>'+d.li.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'
+      +(tip?'<div class="tip"><b>Tip:</b> '+tip+'</div>':'')+(d.alt&&!tip?'<div class="tip"><b>Or:</b> '+d.alt+'</div>':'')
+      +(i===p.length-1?'<div class="tip"><b>Why this order:</b> '+WHY+'</div>':'')
+      +'<div class="links">'+g.map(function(x){return '<a href="'+G[x][1]+'" data-g="'+x+'">'+G[x][0]+' →</a>'}).join('')+'</div></div></div></li>';});
+  $('tl').innerHTML=h; $('pack').classList.remove('on');
+  show('s3');
+  var els=[].slice.call(document.querySelectorAll('.day')).concat([$('pack')]);
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(el,i){setTimeout(function(){io.observe(el)},120*Math.min(i,3))});
+  try{history.replaceState(null,'','#'+st.days+'-'+st.who)}catch(e){}
+  ev('planner_result',{days:String(st.days),who:st.who});
+}
+document.querySelectorAll('[data-days]').forEach(function(b){b.onclick=function(){st.days=+b.dataset.days;ev('planner_start',{days:String(st.days)});show('s2')}});
+document.querySelectorAll('[data-who]').forEach(function(b){b.onclick=function(){st.who=b.dataset.who;render()}});
+$('b1').onclick=function(){show('s1')}; $('again').onclick=function(){try{history.replaceState(null,'',location.pathname)}catch(e){}show('s1')};
+$('tl').addEventListener('click',function(e){var a=e.target.closest('a[data-g]');if(a)ev('planner_guide_click',{guide:a.dataset.g})});
+$('pack').addEventListener('click',function(){ev('pack_click',{block:'planner',from_page:location.pathname,transport_type:'beacon'})});
+function toast(t){var el=$('toast');el.textContent=t;el.classList.add('on');setTimeout(function(){el.classList.remove('on')},2200)}
+$('share').onclick=function(){var u=location.href,t='My '+st.days+'-day Hokkaido winter plan';ev('planner_share');
+  if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){toast('Link copied. Paste it anywhere to keep your plan.')})}
+  else toast('Copy the address bar to keep your plan.')};
+(function(){var m=location.hash.match(/^#(3|5|7)-(first|family|couple|ski)$/);if(m){st.days=+m[1];st.who=m[2];render()}})();
+// snowfall
+(function(){var c=$('snow'),x=c.getContext('2d'),W,H,f=[],R=matchMedia('(prefers-reduced-motion: reduce)').matches,d=devicePixelRatio||1;
+  function rs(){W=c.width=innerWidth*d;H=c.height=innerHeight*d;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'}rs();addEventListener('resize',rs);
+  var n=Math.min(120,Math.round(innerWidth/8));for(var i=0;i<n;i++)f.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.5,s:Math.random()*.0008+.0003,w:Math.random()*6.28,o:Math.random()*.45+.3});
+  function draw(){x.clearRect(0,0,W,H);for(var i=0;i<f.length;i++){var p=f[i];p.y+=p.s;p.w+=.01;p.x+=Math.sin(p.w)*.0004;if(p.y>1.02){p.y=-.02;p.x=Math.random()}
+    x.beginPath();x.arc(p.x*W,p.y*H,p.r*d,0,6.283);x.fillStyle='rgba(255,255,255,'+p.o+')';x.fill()}if(!R)requestAnimationFrame(draw)}draw();})();
+</script>
+</body>
+</html>
