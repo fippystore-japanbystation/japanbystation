@@ -1,6 +1,15 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 13 Dec 2026 (google.com en/US, first SEO run of the day)
+- "best breakfast near kanazawa station" · autocomplete + GSC 7 d ("kanazawa breakfast places near station" 3 imp pos 26, "breakfast near kanazawa station" 3 imp pos 36) · med · kanazawa-station-food-before-the-shinkansen · FAQ now "near" + Iki-iki Tei (Omicho 7:00) line, 13 Dec
+- "hakodate morning market" · autocomplete "hakodate " #6 · med-high · none (one line in sapporo-to-hakodate-hokuto) · TOPICS SEO line added 13 Dec
+- "new chitose airport to niseko bus" · autocomplete #3 · med · niseko-first-ski-trip-from-new-chitose · keep
+- "sapporo station to otaru station", "sapporo station luggage storage/lockers", "sapporo station map" · autocomplete · high · otaru-from-sapporo / sapporo-station-coin-lockers / sapporo-station-which-exit · keep
+- "kanazawa station to kyoto station", "kanazawa station ekiben" · autocomplete · med · osaka-to-kanazawa-thunderbird-tsuruga (Osaka only) / kanazawa-station-food · later
+- "christmas in japan kfc / food / what to do" · autocomplete · high (seasonal) · christmas-in-japan-what-to-eat (KFC FAQ 12 Dec) · re-check 19 Dec
+- "sapporo in december weather / snow / with kids" · autocomplete · med · sapporo-in-december-2026 + sapporo-winter-things-i-wish-i-knew · keep
+
 ## Autocomplete refresh 12 Dec 2026 (google.com en/US, first SEO run of the day)
 - sapporo station to new chitose airport / to otaru / to hakodate / map / lockers / luggage storage · autocomplete 12 Dec · high · new-chitose-airport-to-sapporo, sapporo-station-coin-lockers, sapporo-to-hakodate-hokuto, sapporo-station-which-exit ✓
 - sapporo station to jozankei onsen · autocomplete 12 Dec · med · only a section in sapporo-extra-day → TOPICS SEO line
