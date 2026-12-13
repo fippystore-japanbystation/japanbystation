@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-new-years-eve-3-things",
+ "spec": "reel/specs/tokyo-new-years-eve-3-things.json",
+ "video": "reel/out/tokyo-new-years-eve-3-things.mp4",
+ "why_in_set": "v3 run 14 Dec ~03:50 MYT: Tokyo holiday-season practical topic (queue already Hokkaido-heavy), page new-year-in-tokyo-2026-2027, keyword HATSUMODE",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every ~2–7 s: Senso-ji pagoda at night with Skytree + Hozomon at night (hook, Tokyo), zaru soba + hot soba bowl + a soba/udon stand from behind (soba lines), noren for restaurants, FamilyMart at night for convenience-store ATMs, Kaminarimon/Hozomon at night with the big lantern (Senso-ji bell line), snowy Meiji Jingu approach and hall (Meiji Jingu lines), green E235 Yamanote train at a platform + green train from above (Yamanote lines), Shinjuku skyline at night (Shinjuku/Shibuya/Ueno line), Shinjuku night + Senso-ji pagoda later offset (CTA). Not used: red-signal clip (back of a sign at 9:16), izakaya clip."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "fetched 14 Dec: Travel Watch 23 Oct 2026 (JR East release: Yamanote both ways ~1:00–4:50 every 10–30 min on 31 Dec 2026–1 Jan 2027); GO TOKYO Meiji Jingu hatsumode page updated 1 Dec 2026 (open all night 31 Dec, several million 31 Dec–3 Jan, to mid-January); Jorudan 2027 Senso-ji page (bell at 0:00 at Bentenyama, cheer in the main hall); tabimaniajapan New Year closures 2026-27 (banks 31 Dec–3 Jan, convenience-store ATMs 24/7, many independent restaurants close); Wikipedia toshikoshi soba (long noodles = long life). 'Millions' kept vague (source: several million)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds only at a distance/from behind; passengers inside the moving train are motion-blurred; soba stand customers from behind"
+  }
+ }
+}
