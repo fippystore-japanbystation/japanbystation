@@ -1,1 +1,2 @@
-
+sapporo-teine-ski-snowboard-or-sled.html	title 68 chars (aim <=60; add "seo_title" to the guide meta)
+sapporo-teine-ski-snowboard-or-sled.html	description 172 chars (aim 120-160; add "seo_desc")
