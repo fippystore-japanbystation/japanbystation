@@ -1,0 +1,51 @@
+{
+ "station": "Kanazawa Station",
+ "city": "Kanazawa",
+ "subtitle": "Where to eat in Anto, the station mall",
+ "rows": [
+  {
+   "to": "Ekiben for the train",
+   "sub": "Ootomo-ro · Masu no Sushi Gen",
+   "line": "Takeaway",
+   "line_color": "#C0392B",
+   "exit": "East",
+   "note": "Anto's East Gate · by the Shinkansen gates"
+  },
+  {
+   "to": "Ishikawa sake",
+   "sub": "Kanazawa Jizake Gura, Anto",
+   "line": "From 8:30",
+   "line_color": "#8E44AD",
+   "exit": "Anto",
+   "note": "Mid-mall, on the west-exit side"
+  },
+  {
+   "to": "Sushi + seafood bowls",
+   "sub": "Maimon Sushi · Sakanaya",
+   "line": "From 11:00",
+   "line_color": "#0072BC",
+   "exit": "Anto",
+   "note": "Ajiwai Koji, far end from the concourse"
+  },
+  {
+   "to": "Crab + sake till 23:00",
+   "sub": "Hatchoya 3F · SAKE bar 1F",
+   "line": "Anto West",
+   "line_color": "#2E8B57",
+   "exit": "West",
+   "note": "Out Anto's West Gate, toward the west exit"
+  },
+  {
+   "to": "Drop your bag first",
+   "sub": "Coin lockers A, 24 h",
+   "line": "Lockers",
+   "line_color": "#555555",
+   "exit": "East",
+   "note": "Bag counter 9:30–19:00, same corner"
+  }
+ ],
+ "tips": [
+  "Buy your bento before the gates: the counters are in the mall"
+ ],
+ "checked": "14 Dec 2026"
+}
