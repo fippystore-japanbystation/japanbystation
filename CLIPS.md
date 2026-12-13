@@ -1264,3 +1264,18 @@ UMEDA SKY BUILDING (Commons, 12 Dec, umeda-sky-building-from-osaka-station): Ume
 - 14 Dec 2026 · gion-kyoto-rules-where-to-walk: Streets of Gion, Kyoto - Gion7709 (lumoplank, CC0, hero) · JP Kyoto Gion Hanamikoji Dori June 2026 N13P 07 (HAGAT hOMSZE, CC0) · Kagizen kuzukiri (Kykk wiki, CC0) · 2014-08-17 Kyoto Gion Corner (tjabeljan, CC BY 2.0) · Paper lanterns Yasaka-shrine, Kyoto - panoramio (ccfarmer, CC BY 3.0)
 - 14 Dec 2026 · PHOTO BACKFILL ice-fishing-near-sapporo-wakasagi: Hypomesus nipponensis Tempura (shrk, CC BY 2.0) · Hokkaido-Pond smelt fishing at Abashiri lake-xl (kkawamura, CC BY 4.0); osaka-winter-drives-kobe-omihachiman-nara: 110122 Wakakusayama yamayaki (名古屋太郎, CC BY-SA 4.0)
 - 14 Dec 2026 · FB fb-kitaca-1 source photo: Pexels 36503307 (snowy poplar avenue, Sapporo)
+
+## CC photos, 14 Dec 2026 run (guides SNOWLIGHT, SHIBUYASKY, NIJO)
+- otaru-snow-light-path-2027 (hero + FB fb-snowlight-1): Otaru yukiakari no michi.jpg · 欅 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Otaru_yukiakari_no_michi.jpg
+- otaru-snow-light-path-2027: 小樽雪あかりの路（Otaru Snow Light Path Festival） - panoramio (2).jpg · t-konno · CC BY-SA 3.0 · commons File page
+- otaru-snow-light-path-2027: 小樽雪あかりの路2013（Otaru Snow Light Path 2013） - panoramio.jpg · t-konno · CC BY-SA 3.0
+- otaru-snow-light-path-2027: 小樽雪あかりの路（Otaru Snow Light Path Festival） - panoramio (4).jpg · t-konno · CC BY-SA 3.0
+- otaru-snow-light-path-2027: Otaru Canal Night.jpg · Haha169 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Otaru_Canal_Night.jpg
+- shibuya-sky-tickets-sunset (hero): Shibuya Scramble Square - SHIBUYA SKY 10.jpg · Kakidai · CC BY-SA 4.0
+- shibuya-sky-tickets-sunset: Shibuya Scramble Square - SHIBUYA SKY 4.jpg · Kakidai · CC BY-SA 4.0
+- shibuya-sky-tickets-sunset: Shibuya Scramble Square building, taken from Shibuya Stream.jpg · Syced · CC0
+- shibuya-sky-tickets-sunset: Shibuya Crossing, Aerial.jpg · David Kernan · CC BY 4.0
+- nijo-castle-kyoto-hours-tickets (hero): Ninomaru Palace, November 2016.jpg · Martin Falbisoner · CC BY-SA 4.0
+- nijo-castle-kyoto-hours-tickets: Kyoto, castello nijo, porta karamon, 01.jpg · Sailko · CC BY 3.0
+- nijo-castle-kyoto-hours-tickets: Ninomaru Garden of Nijo Castle 2.JPG · そらみみ (Soramimi) · CC BY-SA 4.0
+- nijo-castle-kyoto-hours-tickets: Nijo-jo Ninomaru-goten 2009.jpg · Wiiii · CC BY-SA 3.0
