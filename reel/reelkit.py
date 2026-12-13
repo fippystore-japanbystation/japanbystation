@@ -269,7 +269,7 @@ def render(spec, tj, wd, stills=False):
                 r = back((lt + .45 - i * .12) / .45) if lt < 1.2 else 1.0
                 otext(d, ((W - f.getlength(l)) / 2, 500 + i * int(f.size * 1.12) + (1 - r) * 40), l, f, al(WHITE, min(1, r * 1.2)), sw=10)
             if spec.get("empty_list"):
-                for j in range(len(CARDS)): empty_pill(d, j, 900 + j * 120, min(1, lt / .25))
+                for j in range(len(CARDS)): empty_pill(d, j, 1000 + j * 120, min(1, lt / .25))
         elif s == order[-1]:
             # Ling 24 Nov: no big box over the footage at the end. One small pill at the bottom, video stays visible.
             a = ease(lt / .3); K = spec["keyword"]

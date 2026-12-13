@@ -1,0 +1,190 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": true,
+ "readable_v": 1,
+ "hook_type": "A_TO_B",
+ "opening_type": "a route question",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-to-otaru-3-ways",
+ "keyword": "OTARU",
+ "guide": "otaru-from-sapporo-half-day-or-overnight",
+ "emph": [
+  "bus",
+  "local",
+  "Rapid Airport",
+  "¥730",
+  "¥800",
+  "41",
+  "best"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo",
+  "Ekimae",
+  "Teine",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo to Otaru (our Otaru guide, Jorudan 16 Dec 2026): Kosoku Otaru highway bus from Sapporo Ekimae Terminal stop 1, ¥730, about an hour; JR local 46 min ¥800; JR Rapid Airport 41 min ¥800, right-hand seat for the bay, some Rapid Airports end at Teine so check the board; last train back 23:08.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo",
+   "to Otaru:",
+   "3 ways"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo|to Otaru:|[3 ways]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ot_35505746.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ot_35505746_v.jpg"
+    ],
+    [
+     "v_spk_31150442.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo to Otaru, three ways. The best one is last.",
+     "Sapporo to Otaru: 3 ways. The best one is last."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Highway bus",
+    "small": "¥730 · about 1 hour"
+   },
+   "clips": [
+    [
+     "v_spk_31150436.mp4"
+    ],
+    [
+     "m6_px36464606.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the highway bus.",
+     "One: the highway bus."
+    ],
+    [
+     "It leaves Sapporo Ekimae Terminal from stop one, for seven hundred and thirty yen.",
+     "It leaves Sapporo Ekimae Terminal from stop 1, for ¥730."
+    ],
+    [
+     "But it takes about an hour.",
+     "But it takes about an hour."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Local train",
+    "small": "46 min · ¥800"
+   },
+   "clips": [
+    [
+     "hp_32970318.jpg"
+    ],
+    [
+     "hp_35837242.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the local train.",
+     "Two: the local train."
+    ],
+    [
+     "Forty-six minutes, eight hundred yen, and you can tap your Suica.",
+     "46 minutes, ¥800, and you can tap your Suica."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Rapid Airport",
+    "small": "41 min · ¥800 · sit on the right"
+   },
+   "clips": [
+    [
+     "hp_37821077.jpg"
+    ],
+    [
+     "ot_31415727.jpg"
+    ],
+    [
+     "ot_35559968.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three, the best: the Rapid Airport.",
+     "Three, the best: the Rapid Airport."
+    ],
+    [
+     "Same price, forty-one minutes, and sit on the right for the sea.",
+     "Same price, 41 minutes, and sit on the right for the sea."
+    ],
+    [
+     "Just check the board, some only go as far as Teine.",
+     "Just check the board, some only go as far as Teine."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ot_39083416.jpg"
+    ],
+    [
+     "ot_40016550.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Otaru guide.",
+     "Comment DM for our full Otaru guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo to Otaru: 3 ways, the best one last 🚌🚆\nHokkaido this winter\n\n1️⃣ Highway bus: Kosoku Otaru from Sapporo Ekimae Terminal, stop 1. ¥730, about an hour\n2️⃣ Local train: 46 min, ¥800, tap your Suica\n3️⃣ Rapid Airport train: same ¥800, 41 min. Sit on the right for the sea. Check the board, some end at Teine\n\n💬 Comment DM and we'll send you our full Otaru guide: half day or overnight, the canal lamps, market breakfast and the last train back.\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos: Pexels.\n\n#Otaru #Sapporo #Hokkaido #JapanWinter #HokkaidoWinter",
+ "test": {
+  "type": "a_to_b_emptylist",
+  "note": "new-Reels batch 13 Dec"
+ },
+ "empty_list": true
+}
