@@ -658,3 +658,13 @@ Ling: "Osaka: 3 dishes visitors never order" has no strong point — nobody need
 - HOKKAIDO MORE (Ling, 12 Dec 14:37): Hokkaido Reels/posts should come out more often than 1 in 3; producers make more Hokkaido tips + planner Reels and slot them in ahead of other places. Covers: done, don't change them again.
 - HOKKAIDO DM 2nd MESSAGE (Ling, 12 Dec 14:39): after every auto-DM for a Hokkaido guide, send a 2nd message: the planner link https://japanbystation.com/plan/hokkaido-winter/ + a feedback ask. TODO when n8n login is available: add it to the comment-DM workflow (qFv4OoQMfBe0PVat) for Hokkaido URLs (send staticData back on PATCH). Until then Ling sends it by hand.
 - PLANNER REELS (Ling, 12 Dec 18:46): not too many, not never: 1 planner Reel per day (one every ~9 slots), the rest normal tips Reels. Planner also stays on /links and in DMs.
+
+## HOOK FORMATS FROM 4 REFERENCE REELS (Ling, 13 Dec 13:01, "主要说hook 让人看更多的")
+References: robertmckeaveney "Content Strat tier list" (25K likes), loganforsyth "Get more views with lists" (incomplete list keeps people to the end), jacbasc "MrBeast really is a genius" (title/cover sets the promise, the first seconds must confirm it), prestonchinbuilds "One walk, 9 videos" (write many hooks for one body).
+Apply to Japan by Station (faceless, footage + text; positioning: carefully checked, time-saving answers, less-mainstream picks; no clickbait, no fake urgency, facts only from our guides):
+1. EMPTY LIST ON SCREEN FROM SECOND 0. Show the numbered slots (or an S/A/B/C tier board) empty in the first frame, fill them one by one, best one LAST ("#1 at the end"). People stay to see the list filled. E.g. "Sapporo winter foods, ranked", "Hokkaido day trips from Sapporo: worth it or skip", "Otaru in winter: 4 tips" with 4 empty rows.
+2. TIER-LIST REELS (new series, ~1 in 4 Reels): rank 5–6 real places/foods/passes into tiers with one-line reasons from our checked guides. Fits "we checked it so you save time". Keep tier words neutral (Worth it / Good / Only if… / Skip).
+3. MATCH THE COVER IN THE FIRST 1–2 s. The cover promise ("3 tips…") must appear as the first frame, then tip 1 by ~1.5 s. No brand intro, no scenic warm-up before the point.
+4. SEVERAL HOOKS PER BODY. For each new Reel write 3 hook lines and render 2 versions of the same body with different first 2 seconds; queue them days apart and keep the hook that wins (log in brain/hook-tests.md).
+5. Hook text: big 2-line overlay at the top, under ~8 words, a specific number or place.
+Start date: from 13 Dec 1pm. Hokkaido share and 1 planner Reel/day rules still apply.
