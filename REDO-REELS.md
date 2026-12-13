@@ -14,6 +14,15 @@ re-render, check the stills sheet, then `jbs.py add-reel` them (same slug). Tick
 
 
 
+## RENDER CHECK — 1.7–2.8 s AVERAGE WATCH (perf run 13 Dec 20:20 MYT, sent straight to the Reels team at Ling's request) — DO THIS FIRST
+5 Reels in a row posted 12 Dec 14:14 → 13 Dec 01:19 MYT average only 1.7–2.8 s watch (every other Reel this week 4–22 s; from Biei 13 Dec 04:27 MYT it is back to 9–15 s). Data: PERF.md "Snapshot 13 Dec", signal 40.
+- [ ] planner promo "Planning Hokkaido this winter? We built a free trip planner" (IG 164 / 2.0 s)
+- [ ] "Odori, Sapporo Station or Susukino? Where to sleep in Sapporo" (171 / 2.8 s)
+- [ ] "Renting a car in Hokkaido this winter? Read the catch first" (148 / 2.6 s)
+- [ ] "Hokkaido with kids this winter? Plan it in a minute" (159 / 1.7 s)
+- [ ] "Niseko AND Sapporo in one trip? Here's the right order" (144 / 2.3 s; FB 0 plays)
+For each: open the posted video (or its render in reel/out / Ling's hold folder) and compare seconds 0–2 with Biei Blue Pond and Tsukiji (11.6 / 14.3 s): first frame black/blank or a static title card? Hook text late or missing? Audio silent or starting late? Wrong aspect/crop? Write what you find under this section and in brain/decisions.md if it is a pipeline bug; fix the template/renderer before the next render. If the renders look normal, say so here (then the cause is the hook/topic: promo + "read the catch" + route-order).
+
 ## XMAS KNOW BEFORE YOU GO (Ling, 26 Nov 20:48: "things to know before you go — Osaka / Tokyo Christmas market; useful info straight in the Reel; quality posts that get 1–2K likes") — DO THESE FIRST
 Make them AFTER the market page shows "Updated 26 Nov" or later (website task X09/X10 tonight); if a run comes first, skip to the next section. Format (PLAYBOOK 3, KNOW BEFORE YOU GO):
 - [x] tokyo-christmas-market-know-before — QUEUED 27 Nov 04:40 MYT run (cover "Tokyo Christmas Market:|5 things to know", place SHIBA PARK, TOKYO; 5 stacked points = not free ¥1,000/¥1,500 · timed tickets · red mug with advance adult ticket · Onarimon not Shibakoen · weekday afternoon, 24–25 Dec ¥2,000; real photos of the Tokyo Christmas Market in Shiba Park 2019 (Flickr fri13th, CC BY 2.0), cover = the pyramid with Tokyo Tower, cropped to hide a small "2019" sign; Comment GLUHWEIN). Was: "Tokyo Christmas market: 5 things to know before you go" (the biggest/most-searched market first, e.g. the Tokyo Christmas Market's ticket / timed entry, the mug deposit, cash or IC, the quietest hour, the station + exit, the one drink/food to get). Keyword GLUHWEIN.
