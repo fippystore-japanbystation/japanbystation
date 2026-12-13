@@ -205,6 +205,8 @@ def render(spec, tj, wd, stills=False):
     def stack(d, cur, lt):
         upto = CARDS.index(cur) if cur in CARDS else (len(CARDS) - 1 if order.index(cur) > order.index(CARDS[-1]) else
                max([i for i, k in enumerate(CARDS) if order.index(k) < order.index(cur)], default=-1))
+        if spec.get("empty_list"):
+            for j in range(upto + 1, len(CARDS)): empty_pill(d, j, 300 + j * 120)
         for i in range(upto + 1):
             c = S[CARDS[i]]["card"]; new = (CARDS[i] == cur)
             sc_ = back(lt / .45) if new else 1.0; a = ease(lt / .25) if new else 1.0
@@ -222,6 +224,13 @@ def render(spec, tj, wd, stills=False):
                 fs = F(26, "Medium")
                 while fs.getlength(sm) > pw - 140: fs = F(fs.size - 1)
                 d.text((x0 + 112, y0 + 62), sm, font=fs, fill=al((124, 115, 152), a))
+    # EMPTY LIST (Ling 13 Dec test): all numbered slots show empty ("?") from frame 1 and fill one by one, best last.
+    def empty_pill(d, i, y0, a=1.0):
+        pw, ph = 900, 104; x0 = W/2 - pw/2
+        rr(d, (x0, y0, x0 + pw, y0 + ph), 30, al(CREAM, .45 * a))
+        cx, cy = x0 + 56, y0 + ph/2; d.ellipse((cx - 32, cy - 32, cx + 32, cy + 32), fill=al((150, 140, 170), .9 * a))
+        fn = F(36); n = str(i + 1); d.text((cx - fn.getlength(n)/2, cy - 25), n, font=fn, fill=al(WHITE, a))
+        fq = F(44); d.text((x0 + 110, y0 + 24), "?", font=fq, fill=al(INK, .55 * a))
     def caption(d, t):
         for c in tj["clauses"]:
             if c["s"] - 0.05 <= t < c["e"] + 0.12:
@@ -259,6 +268,8 @@ def render(spec, tj, wd, stills=False):
             for i, l in enumerate(hk["lines"]):
                 r = back((lt + .45 - i * .12) / .45) if lt < 1.2 else 1.0
                 otext(d, ((W - f.getlength(l)) / 2, 500 + i * int(f.size * 1.12) + (1 - r) * 40), l, f, al(WHITE, min(1, r * 1.2)), sw=10)
+            if spec.get("empty_list"):
+                for j in range(len(CARDS)): empty_pill(d, j, 900 + j * 120, min(1, lt / .25))
         elif s == order[-1]:
             # Ling 24 Nov: no big box over the footage at the end. One small pill at the bottom, video stays visible.
             a = ease(lt / .3); K = spec["keyword"]
