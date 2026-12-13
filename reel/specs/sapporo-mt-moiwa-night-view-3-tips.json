@@ -1,0 +1,218 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-mt-moiwa-night-view-3-tips",
+ "keyword": "MOIWA",
+ "guide": "mount-moiwa-ropeway-night-view",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "four",
+  "free shuttle",
+  "an hour",
+  "nine-thirty"
+ ],
+ "pronounce": [
+  "Moiwa",
+  "Susukino",
+  "Sapporo",
+  "Ropeway-iriguchi"
+ ],
+ "promise": "Mount Moiwa night view, Sapporo, December 2026: be at the top by about 16:00 (official site 12 Dec: sunset 16:00, night view from 16:20); ropeway + mini cable car return ¥2,100 adult (¥1,050 child); streetcar Susukino → Ropeway-iriguchi ~27 min, ¥230, then free shuttle bus every 15 min (2 min; weekdays from 17:17, weekends/holidays from 10:47 in winter) or ~8–10 min walk uphill; right after sunset the wait for the mini cable car down can reach about 1 hour (round trip 2 h+ in night-view hours); winter 11:00–22:00, last ropeway up 21:30; closed 31 Dec 2026 and 1 Jan 2027 (mt-moiwa.jp read 12 Dec 2026 for our guide; re-checked 13 Dec 2026 via japan-guide.com (¥1,400 + ¥700, 11:00–22:00 Dec–Mar, tram ¥230, shuttle every 15 min) and walkerplus (冬期 11:00〜22:00, 上り最終 21:30)).",
+ "hook_type": "QUESTION → 3 TIPS (v3, Hokkaido TIPS)",
+ "opening_type": "a question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Mount Moiwa night view:",
+   "3 tips that save",
+   "you an hour"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo night view:|3 tips that save|you an hour",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "mo_nb.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_mo_snow.mp4"
+    ],
+    [
+     "mo_nb.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Mount Moiwa night view? Three tips that save you an hour.",
+     "Mount Moiwa night view? 3 tips that save you an hour."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "mo_na.jpg"
+    ],
+    [
+     "mo_na_l.jpg"
+    ],
+    [
+     "mo_pano.jpg"
+    ],
+    [
+     "mo_rw2.jpg"
+    ],
+    [
+     "mo_morris.jpg"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Be at the top by 4 pm",
+    "small": "city lights from about 4:20 pm"
+   },
+   "clauses": [
+    [
+     "One: be at the top by four pm.",
+     "One: be at the top by four pm."
+    ],
+    [
+     "In mid-December the sun sets around four, and the city lights come on about twenty minutes later.",
+     "In mid-December the sun sets around 4, and the city lights come on about 20 minutes later."
+    ],
+    [
+     "So you see Sapporo in daylight, at sunset and lit up, on one ticket.",
+     "So you see Sapporo in daylight, at sunset and lit up, on one ticket."
+    ],
+    [
+     "The ropeway and the mini cable car together are two thousand one hundred yen return.",
+     "The ropeway and the mini cable car together are ¥2,100 return."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "mo_tram2.jpg"
+    ],
+    [
+     "mo_tram2_c.jpg"
+    ],
+    [
+     "mo_iri.jpg"
+    ],
+    [
+     "mo_rw0_bus.jpg"
+    ],
+    [
+     "mo_rw0_st.jpg"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tram, then the free bus",
+    "small": "¥230 from Susukino, about 27 min"
+   },
+   "clauses": [
+    [
+     "Two: take the tram, then the free shuttle bus.",
+     "Two: take the tram, then the free shuttle bus."
+    ],
+    [
+     "Ride the streetcar from Susukino to Ropeway-iriguchi: twenty-seven minutes, two hundred and thirty yen.",
+     "Ride the streetcar from Susukino to Ropeway-iriguchi: 27 minutes, ¥230."
+    ],
+    [
+     "A free shuttle bus goes on to the ropeway every fifteen minutes.",
+     "A free shuttle bus goes on to the ropeway every 15 minutes."
+    ],
+    [
+     "On weekdays it starts at five-seventeen pm. Before that, walk about eight minutes uphill.",
+     "On weekdays it starts at 5:17 pm. Before that, walk about 8 minutes uphill."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "mo_nb_r.jpg"
+    ],
+    [
+     "mo_mid.jpg"
+    ],
+    [
+     "mo_na_r.jpg"
+    ],
+    [
+     "mo_rw4.jpg"
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Plan the ride down",
+    "small": "the wait can reach about 1 hour"
+   },
+   "clauses": [
+    [
+     "Three: plan your ride down, not just the ride up.",
+     "Three: plan your ride down, not just the ride up."
+    ],
+    [
+     "Right after sunset, the queue for the mini cable car down can reach about an hour.",
+     "Right after sunset, the queue for the mini cable car down can reach about an hour."
+    ],
+    [
+     "So go down before the rush, or stay up longer and let it pass.",
+     "So go down before the rush, or stay up longer and let it pass."
+    ],
+    [
+     "The last ropeway up is at nine-thirty pm, and it's closed on New Year's Eve and New Year's Day.",
+     "The last ropeway up is at 9:30 pm, and it's closed on New Year's Eve and New Year's Day."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_mo_cta1.mp4"
+    ],
+    [
+     "v_mo_cta2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Mount Moiwa guide.",
+     "Comment DM for our full Mount Moiwa guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo's night view from Mount Moiwa: 3 tips that save you an hour 🌃❄️\nHokkaido this winter\n\n1️⃣ Be at the top by 4 pm\nIn mid-December the sun sets around 4 and the city lights come on about 20 minutes later: daylight, sunset and night view on one ticket. Ropeway + mini cable car: ¥2,100 return (children ¥1,050).\n\n2️⃣ Tram, then the free shuttle bus\nStreetcar from Susukino to Ropeway-iriguchi, 27 min, ¥230. Free shuttle every 15 min from there. On weekdays it starts at 5:17 pm; before that it's about an 8-min walk uphill.\n\n3️⃣ Plan the ride down\nRight after sunset the wait for the mini cable car down can reach about an hour. Go down before the rush or stay longer. Last ropeway up 9:30 pm; closed 31 Dec and 1 Jan.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Mount Moiwa guide (the live camera to check for cloud, the busiest weeks, and the step-free route).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Video clips: Pexels. Photos: 掬茶 (CC BY-SA 4.0), ブルーノ・プラス (CC BY 4.0), 100yen, Mugu-shisai (CC BY-SA 3.0), Route275 (CC BY-SA 4.0), Drivephotographer (CC0), via Wikimedia Commons.\n\n#Sapporo #Hokkaido #MountMoiwa #SapporoNightView #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-mt-moiwa-night-view-3-tips",
+ "spec": "reel/specs/sapporo-mt-moiwa-night-view-3-tips.json",
+ "video": "reel/out/sapporo-mt-moiwa-night-view-3-tips.mp4",
+ "why_in_set": "v3 run 13 Dec ~16:00 MYT: Hokkaido TIPS slot (Sapporo evening plan), never made before (REDO 'dropped' earlier only because no page; page mount-moiwa-ropeway-night-view live since 12 Dec). Page gives more: live summit camera for cloud, Snow Festival/Lunar New Year rush, step-free route, Happiness Bell, restaurant priority boarding, JR bus option.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "full render checked every 2.5 s: hook = snowy Sapporo night street (Pexels 31150437) then night view from Moiwa; point 1 = Moiwa night views (掬茶 2026) + panorama + ropeway cabin 'MOIWA' + mini cable car track for the ¥2,100 line; point 2 = Sapporo tram in snow (SWIMO) + Ropeway-iriguchi stop + base station with the green shuttle bus + base station; point 3 = night view, mid-slope station (where the mini cable car starts), ropeway cabin for the last ride up; CTA = Sapporo snowy illuminated street (Pexels). Ropeway photos are summer (no winter licensed ones); no sentence claims snow on them. Dropped: Snow Miku trams (character livery), snowplough tram."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "13 Dec 2026: japan-guide.com Mt Moiwa (ropeway ¥1,400 + mini cable car ¥700 = ¥2,100; Dec–Mar 11:00–22:00; tram Susukino → Ropeway-iriguchi ¥230; free shuttle every 15 min); walkerplus 藻岩山 (冬期 11:00〜22:00, 上り最終 21:30). Sunset 16:00 / night view 16:20, shuttle weekday start 17:17, ~1 h wait down after sunset, closed 31 Dec–1 Jan: official mt-moiwa.jp pages read 12 Dec 2026 for the live guide (facts.md)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only tiny figures in the ropeway cabin window and far pedestrians in the street clips"
+  }
+ }
+}

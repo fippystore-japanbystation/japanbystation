@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "umeda-sky-from-osaka-station-3-tips",
+ "keyword": "FLOATING",
+ "guide": "umeda-sky-building-from-osaka-station",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "four-thirty",
+  "open-air roof",
+  "tunnel",
+  "no re-entry"
+ ],
+ "pronounce": [
+  "Umeda"
+ ],
+ "promise": "Umeda Sky Building Kuchu Teien Observatory, Osaka, December 2026: adults ¥2,000; open 9:30–22:30, last admission 22:00; December sunset in Osaka 16:47–16:57 (NAOJ) → arrive ~16:30 for daylight, sunset and night view on one ticket; open-air rooftop on top; walk from JR Osaka Station via the north side, along Grand Front Osaka South Building, then a 40 m underground walkway with stairs at each end; strollers/wheelchairs follow the green-arrow route; no luggage storage in the observatory, coin lockers in Takimi-koji B1F ¥300/¥400/¥700; no re-entry (skybldg.co.jp read 12 Dec 2026 for our guide; ¥2,000 and 9:30–22:30 / last entry 22:00 re-checked 13 Dec 2026 via travelcontentsapp.com Osaka listing).",
+ "hook_type": "QUESTION → 3 TIPS (v3, Osaka)",
+ "opening_type": "a question",
+ "series": "Osaka things to know",
+ "hook": {
+  "tag": "OSAKA THINGS TO KNOW",
+  "lines": [
+   "Umeda Sky Building:",
+   "3 tips for",
+   "the best view"
+  ]
+ },
+ "cover": {
+  "title": "Umeda Sky Building:|3 tips for|the best view",
+  "category": "OSAKA THINGS TO KNOW",
+  "color": "coral",
+  "clip": "v_um_sky.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_um_sky.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Umeda Sky Building in Osaka? Three tips for the best view.",
+     "Umeda Sky Building in Osaka? 3 tips for the best view."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "um_sy.jpg"
+    ],
+    [
+     "um_view.jpg"
+    ],
+    [
+     "um_nv.jpg"
+    ],
+    [
+     "um_nv_l.jpg"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Get there around 4:30 pm",
+    "small": "sunset about 4:50 pm in December"
+   },
+   "clauses": [
+    [
+     "One: get there around four-thirty pm.",
+     "One: get there around 4:30 pm."
+    ],
+    [
+     "In December the sun sets just before five.",
+     "In December the sun sets just before five."
+    ],
+    [
+     "So one two-thousand-yen ticket gives you daylight, the sunset and the city lights from the open-air roof.",
+     "So one ¥2,000 ticket gives you daylight, the sunset and the city lights from the open-air roof."
+    ],
+    [
+     "It's open until ten-thirty pm, and the last entry is at ten.",
+     "It's open until 10:30 pm, and the last entry is at 10."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_um_osk.mp4"
+    ],
+    [
+     "v_um_osk_b.mp4"
+    ],
+    [
+     "um_gfs.jpg"
+    ],
+    [
+     "um_dllu.jpg"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Walk from Osaka Station",
+    "small": "the last part is a short tunnel"
+   },
+   "clauses": [
+    [
+     "Two: it's a walk from Osaka Station, not a train ride.",
+     "Two: it's a walk from Osaka Station, not a train ride."
+    ],
+    [
+     "Leave by the north side and walk along the Grand Front Osaka South Building.",
+     "Leave by the north side and walk along the Grand Front Osaka South Building."
+    ],
+    [
+     "The last part is a short underground tunnel, with stairs at both ends.",
+     "The last part is a short underground tunnel, with stairs at both ends."
+    ],
+    [
+     "With a stroller or a wheelchair, follow the building's green arrows instead.",
+     "With a stroller or a wheelchair, follow the building's green arrows instead."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "um_esc.jpg"
+    ],
+    [
+     "um_b.jpg"
+    ],
+    [
+     "um_deck.jpg"
+    ],
+    [
+     "um_view_r.jpg"
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Lockers first, no re-entry",
+    "small": "basement lockers ¥300–700"
+   },
+   "clauses": [
+    [
+     "Three: leave your bags downstairs, and eat after.",
+     "Three: leave your bags downstairs, and eat after."
+    ],
+    [
+     "There's nowhere to keep luggage in the observatory, so use the coin lockers in the basement, from three hundred yen.",
+     "There's nowhere to keep luggage in the observatory, so use the coin lockers in the basement, from ¥300."
+    ],
+    [
+     "And there's no re-entry, so don't go down for dinner and plan to go back up.",
+     "And there's no re-entry, so don't go down for dinner and plan to go back up."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_um_sky_b.mp4"
+    ],
+    [
+     "um_sy_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Umeda Sky guide.",
+     "Comment DM for our full Umeda Sky guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Umeda Sky Building: 3 tips for the best view 🌇🏙️\nOsaka things to know\n\n1️⃣ Get there around 4:30 pm\nIn December the sun sets just before 5. One ¥2,000 ticket = daylight, sunset and the city lights from the open-air roof. Open until 10:30 pm, last entry 10 pm.\n\n2️⃣ Walk from Osaka Station\nLeave by the north side and walk along Grand Front Osaka South Building. The last part is a short underground tunnel with stairs at both ends. With a stroller or wheelchair, follow the building's green arrows.\n\n3️⃣ Bags downstairs, dinner after\nNo luggage storage in the observatory: use the basement coin lockers (from ¥300). No re-entry, so eat after.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Umeda Sky guide (the step-by-step route from the gate, when a pass gets you in free, and the Christmas market below).\n➕ Follow us for more Osaka tips.\n\n📷🎥 Video clips: Pexels. Photos: Jakub Hałun, Martin Falbisoner, Zairon, Calvinkulit, DXR, Daniel Lu (CC BY-SA 4.0), Sakai Yayoi, Tokumeigakarinoaoshima (CC0), via Wikimedia Commons.\n\n#Osaka #UmedaSkyBuilding #Umeda #OsakaTravel #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

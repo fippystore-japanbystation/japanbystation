@@ -1,0 +1,20 @@
+{
+ "slug": "umeda-sky-from-osaka-station-3-tips",
+ "spec": "reel/specs/umeda-sky-from-osaka-station-3-tips.json",
+ "video": "reel/out/umeda-sky-from-osaka-station-3-tips.mp4",
+ "why_in_set": "v3 run 13 Dec ~16:00 MYT: 'other' slot, Osaka Station area (station topics did well: Osaka Station 1,842); never made. Page umeda-sky-building-from-osaka-station gives more: the 11-step route from the Renrakubashi gate, Amazing Pass free before 15:00, Christmas market below, rain/umbrella rule, café on 40F.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "full render checked every 2.5 s: hook = Pexels 37958905 Umeda Sky Building (real video); point 1 = the towers, view from the top by day and at night; point 2 = Pexels 39334669 JR Osaka Station / Osaka Station City with a train, Grand Front Osaka, the building from Umekita park; point 3 = the escalator tube up, the ring, the deck, the view; CTA = building video + tower. Escalator-tube photo used once only (a near-identical second tube photo removed). No locker photo exists (lines are generic building shots)."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "13 Dec 2026: travelcontentsapp Umeda Sky listing (adult ¥2,000, 9:30–22:30, last admission 22:00). Route (north side, Grand Front Osaka South Building, 40 m underground walkway with stairs, green-arrow route), lockers B1F ¥300–700, no luggage, no re-entry: skybldg.co.jp read 12 Dec 2026 for the live guide; sunset 16:47–16:57 NAOJ (facts.md)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people only small and far in the deck and Grand Front photos"
+  }
+ }
+}
