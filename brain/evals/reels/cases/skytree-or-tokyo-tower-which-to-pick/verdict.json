@@ -1,0 +1,20 @@
+{
+ "slug": "skytree-or-tokyo-tower-which-to-pick",
+ "spec": "reel/specs/skytree-or-tokyo-tower-which-to-pick.json",
+ "video": "reel/out/skytree-or-tokyo-tower-which-to-pick.mp4",
+ "why_in_set": "v3 run 13 Dec ~21:00 MYT: Tokyo engagement slot (A-or-B money/time choice, like Suica-or-pass 1,995 views), never made before; page tokyo-skytree-or-tokyo-tower (live 13 Dec, keyword SKYTREE, Klook BOOK) gives more: 450 m Galleria (¥3,000 combo / ¥1,400 add-on), Top Deck ¥3,300/¥3,500, nearest stations, Skytree quiet hours, Shibuya Sky comparison, Christmas market, Feb 2027 price change.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "full render checked every 2.5 s + k1 at 1 s: hook = Skytree at night over the river (Pexels 31013035) then Tokyo Tower close-up (31387595); point 1 = Skytree in daylight from the river, Tembo Deck views (Dick Thomas Johnson 2023, Fuji visible), Skytree from below, Skytree at night for 'city lights'; point 2 = Tokyo night skyline with the tower, tower top, tower close-up (b copy); point 3 = Tokyo Tower stairs photos (Tokumeigakarinoaoshima CC0, DTJ 2023, Raita Futo); CTA = Skytree at night (later offset) + Tokyo Tower aerial. Not used: Skytree ticket-counter photo (faces up close), DTJ entrance photo with a child."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "13 Dec 2026: artvisitguide (2026) Tembo Deck from ¥1,800 online, +¥500 per ticket same day at the 4F counter/machines; japan-guide Tokyo Tower: 9:00–23:00, last entry 22:30, Main Deck ¥1,500; thegate12 (updated 2023): open-air stairs ~600 steps, weekends/holidays only, same ticket as the lift, completion certificate. Official TOKYO SKYTREE / TOKYO TOWER pages read 13 Dec 2026 for the live guide: counter can stop selling on busy days, Main Deck same price at the counter, stairs daily 26 Dec–3 Jan (facts.md). Mid-Dec Tokyo sunset ~16:30."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no identifiable people up close; city clips and empty stairs only"
+  }
+ }
+}

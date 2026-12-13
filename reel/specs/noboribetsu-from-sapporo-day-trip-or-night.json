@@ -1,0 +1,220 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "noboribetsu-from-sapporo-day-trip-or-night",
+ "keyword": "NOBORIBETSU",
+ "guide": "noboribetsu-onsen-from-sapporo-day-trip-or-night",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "train",
+  "Hell Valley",
+  "free",
+  "highway bus",
+  "once"
+ ],
+ "pronounce": [
+  "Noboribetsu",
+  "Sapporo"
+ ],
+ "promise": "Noboribetsu from Sapporo: for a day trip take the limited express (about 1 h 15 min, ¥4,890 reserved) to Noboribetsu Station, then the bus up; Hell Valley is free, always open, 10 min from the bus stop, see it before dark (~4 pm); for one night take the ¥3,800 highway bus (online only, once a day each way on most days: 13:40 out, 9:20 back).",
+ "hook_type": "CHOICE",
+ "opening_type": "a question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Noboribetsu from Sapporo:",
+   "the easy day trip",
+   "(or one night)"
+  ]
+ },
+ "cover": {
+  "title": "Noboribetsu:|the easy [day trip]|from Sapporo",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nb_j05.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_nb_train.mp4"
+    ],
+    [
+     "nb_j10.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Noboribetsu from Sapporo? The easy day trip, or one night.",
+     "Noboribetsu from Sapporo? The easy day trip, or one night."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nb_hokuto.jpg"
+    ],
+    [
+     "nb_sign.jpg"
+    ],
+    [
+     "nb_stn.jpg"
+    ],
+    [
+     "nb_bus_snow.jpg"
+    ],
+    [
+     "nb_term.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: for a day trip, take the train, then the bus.",
+     "One: for a day trip, take the train, then the bus."
+    ],
+    [
+     "The limited express takes about an hour and a quarter.",
+     "The limited express takes about an hour and a quarter."
+    ],
+    [
+     "Get off at Noboribetsu Station. The hot spring town is eight kilometres up the hill.",
+     "Get off at Noboribetsu Station. The hot spring town is 8 km up the hill."
+    ],
+    [
+     "A local bus gets you there in about fifteen minutes.",
+     "A local bus gets you there in about 15 minutes."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Day trip: train, then bus",
+    "small": "about 1 h 15 min, ¥4,890 reserved"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nb_j01.jpg"
+    ],
+    [
+     "nb_ko1.jpg"
+    ],
+    [
+     "nb_j25.jpg"
+    ],
+    [
+     "nb_ko3.jpg"
+    ],
+    [
+     "nb_taki.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: see Hell Valley first.",
+     "Two: see Hell Valley first."
+    ],
+    [
+     "It's a steaming crater, ten minutes on foot from the bus stop.",
+     "It's a steaming crater, 10 minutes on foot from the bus stop."
+    ],
+    [
+     "It's free, always open, and the loop takes about twenty minutes.",
+     "It's free, always open, and the loop takes about 20 minutes."
+    ],
+    [
+     "It's dark soon after four in winter, so go in daylight, then have a bath.",
+     "It's dark soon after 4 pm in winter, so go in daylight, then have a bath."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Hell Valley is free",
+    "small": "10 min walk, about 20 min loop"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nb_bus_spk.jpg"
+    ],
+    [
+     "nb_bus.jpg"
+    ],
+    [
+     "nb_term2.jpg"
+    ],
+    [
+     "nb_grand.jpg"
+    ],
+    [
+     "nb_mansei.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: staying one night? Take the highway bus.",
+     "Three: staying one night? Take the highway bus."
+    ],
+    [
+     "It's three thousand eight hundred yen each way, booked and paid online only.",
+     "It's ¥3,800 each way, booked and paid online only."
+    ],
+    [
+     "On most days it runs once each way: one forty pm out, nine twenty am back.",
+     "On most days it runs once each way: 1:40 pm out, 9:20 am back."
+    ],
+    [
+     "Bath in the evening, breakfast, and you're in Sapporo before noon.",
+     "Bath in the evening, breakfast, and you're in Sapporo before noon."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "One night: highway bus",
+    "small": "¥3,800 each way, book online"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_nb_cta1.mp4"
+    ],
+    [
+     "v_nb_cta2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Noboribetsu guide.",
+     "Comment DM for our full Noboribetsu guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Noboribetsu from Sapporo: the easy day trip (or one night) ♨️❄️\nHokkaido this winter\n\n1️⃣ Day trip: train, then a short bus\nLimited express about 1 h 15 min, ¥4,890 with a reserved seat. Get off at Noboribetsu Station: the hot spring town is about 8 km up the hill, a local bus takes about 15 min. Leave Sapporo by 9 and you get about 5 hours there.\n\n2️⃣ Walk up to Hell Valley first\nA steaming volcanic crater about 10 min on foot from the bus stop. Free, never closes, the loop takes about 20 min. It's dark soon after 4 pm in winter, so see it in daylight, then go for a bath.\n\n3️⃣ One night: take the highway bus\n¥3,800 each way (Dec–Mar), booked and paid online only. On most days it runs once each way: 1:40 pm from Sapporo, 9:20 am back. Evening bath, breakfast, back in Sapporo before noon.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Noboribetsu guide (day baths from ¥550, the lantern path after dark, the extra bus dates and the bus straight from the airport).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Video clips: Pexels. Photos: 掬茶, Mister0124, Psjk2106, Calistemon, Bubblefish 49, 663highland (CC BY-SA 4.0), S5A-0043 (CC BY 4.0), Kentaro Ohno, Jiashiang (CC BY 2.0), 221.20 (public domain), Totti (CC0), via Wikimedia Commons.\n\n#Noboribetsu #Hokkaido #Sapporo #HellValley #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}

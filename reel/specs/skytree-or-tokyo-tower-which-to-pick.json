@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "skytree-or-tokyo-tower-which-to-pick",
+ "keyword": "SKYTREE",
+ "guide": "tokyo-skytree-or-tokyo-tower",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "4 pm",
+  "after dinner",
+  "same ticket",
+  "certificate"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Roppongi"
+ ],
+ "promise": "Skytree or Tokyo Tower: Skytree for the highest view (350 m deck from ¥1,800 online, +¥500 per ticket on the day, book a 4 pm slot in December for day, sunset and lights); Tokyo Tower for a night view after dinner (150 m Main Deck ¥1,500, last entry 22:30, same price at the counter); on weekends walk up ~600 open-air steps on the same ticket, certificate at the top.",
+ "hook_type": "CHOICE",
+ "opening_type": "a question",
+ "series": "Tokyo first trip",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "Skytree or Tokyo Tower?",
+   "which one to pick",
+   "(and pay less)"
+  ]
+ },
+ "cover": {
+  "title": "Skytree or|Tokyo Tower?|which [view] to pick",
+  "category": "TOKYO FIRST TRIP",
+  "color": "sun",
+  "clip": "st_t1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_st_night.mp4"
+    ],
+    [
+     "v_tt_close.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Skytree or Tokyo Tower? Here's which one to pick.",
+     "Skytree or Tokyo Tower? Here's which one to pick."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_st_cloud.mp4"
+    ],
+    [
+     "st_t1.jpg"
+    ],
+    [
+     "st_t4.jpg"
+    ],
+    [
+     "v_st_sunset.mp4"
+    ],
+    [
+     "v_st_night_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Skytree, for the highest view.",
+     "One: Skytree, for the highest view."
+    ],
+    [
+     "The three-hundred-and-fifty-metre deck starts at eighteen hundred yen online.",
+     "The 350 m deck starts at ¥1,800 online."
+    ],
+    [
+     "On the day it's five hundred yen more, and on busy days the counter can stop selling.",
+     "On the day it's ¥500 more, and on busy days the counter can stop selling."
+    ],
+    [
+     "In December, book a four pm slot for sunset and the city lights.",
+     "In December, book a 4 pm slot for sunset and the city lights."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Skytree: book online",
+    "small": "from ¥1,800, ¥500 more on the day"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_tt_city.mp4"
+    ],
+    [
+     "v_tt_top.mp4"
+    ],
+    [
+     "v_tt_city_b.mp4"
+    ],
+    [
+     "v_tt_close_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Tokyo Tower, for a night view after dinner.",
+     "Two: Tokyo Tower, for a night view after dinner."
+    ],
+    [
+     "The main deck is fifteen hundred yen, and the last entry is ten thirty pm.",
+     "The main deck is ¥1,500, and the last entry is 10:30 pm."
+    ],
+    [
+     "It's lower, so the city lights feel closer.",
+     "It's lower, so the city lights feel closer."
+    ],
+    [
+     "And no time slot: it costs the same at the counter.",
+     "And no time slot: it costs the same at the counter."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tokyo Tower: after dinner",
+    "small": "¥1,500, last entry 10:30 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tt_stairway.jpg"
+    ],
+    [
+     "tt_d2.jpg"
+    ],
+    [
+     "tt_stairs.jpg"
+    ],
+    [
+     "tt_d3.jpg"
+    ],
+    [
+     "tt_d1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: on a weekend, take Tokyo Tower's stairs.",
+     "Three: on a weekend, take Tokyo Tower's stairs."
+    ],
+    [
+     "About six hundred open-air steps, on the same ticket.",
+     "About 600 open-air steps, on the same ticket."
+    ],
+    [
+     "They're open on weekends and holidays, and every day over New Year.",
+     "They're open on weekends and holidays, and every day over New Year."
+    ],
+    [
+     "Everyone who climbs gets a free certificate at the top.",
+     "Everyone who climbs gets a free certificate at the top."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Weekend: take the stairs",
+    "small": "about 600 steps, same ticket"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_st_night_c.mp4"
+    ],
+    [
+     "v_tt_aerial.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Skytree and Tokyo Tower guide.",
+     "Comment DM for our full Skytree and Tokyo Tower guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Skytree or Tokyo Tower? Which one to pick (and pay less) 🗼🌃\nTokyo first trip\n\n1️⃣ Skytree, for the highest view\nThe 350 m deck starts at ¥1,800 online. On the day it's ¥500 more per ticket, and on busy days the counter can stop selling. In December book a 4 pm slot: daylight, sunset and city lights in one visit.\n\n2️⃣ Tokyo Tower, for a night view after dinner\nMain deck at 150 m, ¥1,500, last entry 10:30 pm. Lower down, the lights feel closer. No time slot needed: the main deck costs the same at the counter.\n\n3️⃣ On a weekend, take Tokyo Tower's stairs\nAbout 600 open-air steps up to the main deck, same ticket. Open weekends and holidays, and every day 26 Dec–3 Jan. Free certificate at the top.\n\n📌 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Skytree and Tokyo Tower guide (the 450 m and 250 m upper decks, the nearest stations, and where Shibuya Sky fits in).\n➕ Follow us for more Tokyo tips.\n\n📷🎥 Video clips: Pexels. Photos: Dick Thomas Johnson, Raita Futo (CC BY 2.0), Tokumeigakarinoaoshima (CC0), via Wikimedia Commons.\n\n#TokyoSkytree #TokyoTower #Tokyo #TokyoNightView #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

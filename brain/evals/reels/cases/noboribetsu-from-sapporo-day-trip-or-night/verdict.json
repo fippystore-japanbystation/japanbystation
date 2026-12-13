@@ -1,0 +1,20 @@
+{
+ "slug": "noboribetsu-from-sapporo-day-trip-or-night",
+ "spec": "reel/specs/noboribetsu-from-sapporo-day-trip-or-night.json",
+ "video": "reel/out/noboribetsu-from-sapporo-day-trip-or-night.mp4",
+ "why_in_set": "v3 run 13 Dec ~21:00 MYT: Hokkaido TIPS slot (day trip from Sapporo), never made before; page noboribetsu-onsen-from-sapporo-day-trip-or-night (live 13 Dec, keyword NOBORIBETSU, Klook BOOK) gives more: day baths ¥550–¥2,500 with names and hours, Onibi no Michi lantern path to 21:30, extra highway-bus dates, airport bus from New Chitose, luggage storage, Oyunuma winter caveat, rail pass maths.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "full render checked every 2.5 s: hook = snowy JR Hokkaido train (Pexels 37564964) then Hell Valley; point 1 = KiHa 261 Hokuto (掬茶 2026), Noboribetsu station sign, Noboribetsu Station 2026, Donan local bus in snow (Feb 2025), Noboribetsu Onsen bus terminal; point 2 = Hell Valley photos (Calistemon Apr 2023, Kentaro Ohno), Dai-ichi Takimotokan for 'then have a bath'; point 3 = Donan highway coach at Sapporo Station (S5A-0043 2026), Donan coach, onsen bus terminal, Noboribetsu Grand Hotel + Manseikaku in snow (Totti, Jan 2024) for the night stay; CTA = snowy Sapporo street (Pexels). No lantern photo exists, so the Reel does not voice the lantern path (caption/guide only)."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "13 Dec 2026: domingo.ne.jp (Apr 2026) Hokuto/Suzuran Sapporo–Noboribetsu ~1 h 14 min, ¥4,890 reserved; Onsen-go reservation + advance payment required, ¥2,800–3,800; visit-hokkaido access page: train to Noboribetsu Station then Donan bus to the onsen town, highway bus needs reservation; visit-hokkaido Onibi no Michi sunset–21:30 free. Once-a-day timetable (13:40 / 9:20), ¥3,800 Dec–Mar fare, 10-min walk, 20-min loop, free/always open, 8 km, ~15-min bus: Donan Bus timetable + fare calendar and Noboribetsu tourism association read 13 Dec 2026 for the live guide (facts.md)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no faces: only tiny far figures on the Hell Valley boardwalk; bus drivers not identifiable"
+  }
+ }
+}
