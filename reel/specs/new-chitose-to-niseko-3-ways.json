@@ -1,0 +1,198 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": true,
+ "readable_v": 1,
+ "hook_type": "A_TO_B",
+ "opening_type": "a route question",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "new-chitose-to-niseko-3-ways",
+ "keyword": "NISEKO",
+ "guide": "niseko-first-ski-trip-from-new-chitose",
+ "emph": [
+  "bus",
+  "train",
+  "drive",
+  "Kutchan",
+  "noon",
+  "¥6,000",
+  "easiest"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Niseko",
+  "Kutchan",
+  "Otaru",
+  "Hirafu",
+  "Bifue",
+  "Hokkaido"
+ ],
+ "promise": "New Chitose Airport to Niseko in winter, 3 ways (from our Niseko guide, checked 11 Dec 2026): train via Otaru to Kutchan Station, then about 20 min by taxi or local bus to Hirafu; drive about 112 km / 2 h over Bifue Pass only if used to snow, slow in heavy snow; Hokkaido Chuo Bus reserved ski bus 12 Dec 2026–22 Mar 2027, about 3.5 h to Hirafu Welcome Center, ¥6,000, English form closes noon the day before, no ski boots on the bus.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "New Chitose",
+   "to Niseko:",
+   "3 ways"
+  ]
+ },
+ "cover": {
+  "title": "New Chitose|to Niseko:|[3 ways]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "g7_px35837219.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "g7_px35837219.jpg"
+    ],
+    [
+     "v_ski2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at New Chitose and heading to Niseko? Here are three ways, easiest one last.",
+     "Landing at New Chitose and heading to Niseko? 3 ways, easiest one last."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Train",
+    "small": "via Otaru to Kutchan + 20 min"
+   },
+   "clips": [
+    [
+     "hp_37821077.jpg"
+    ],
+    [
+     "hp_31090876.jpg"
+    ],
+    [
+     "hp_35837242.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the train.",
+     "One: the train."
+    ],
+    [
+     "Go via Otaru to Kutchan Station.",
+     "Go via Otaru to Kutchan Station."
+    ],
+    [
+     "Then it's about twenty minutes by taxi or local bus to Hirafu.",
+     "Then it's about 20 minutes by taxi or local bus to Hirafu."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Drive",
+    "small": "about 2 hours, only if you know snow"
+   },
+   "clips": [
+    [
+     "v_fur_29263635.mp4"
+    ],
+    [
+     "v_spk_31150441.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: drive.",
+     "Two: drive."
+    ],
+    [
+     "It's about two hours over Bifue Pass, but only if you're used to driving in snow.",
+     "It's about 2 hours over Bifue Pass, but only if you're used to driving in snow."
+    ],
+    [
+     "In heavy snow, the road can be slow.",
+     "In heavy snow, the road can be slow."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Airport ski bus",
+    "small": "about 3.5 h · ¥6,000 · book ahead"
+   },
+   "clips": [
+    [
+     "g7_px36595976.jpg"
+    ],
+    [
+     "v_ski1.mp4"
+    ],
+    [
+     "v_ski3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three, the easiest: the airport ski bus.",
+     "Three, the easiest: the airport ski bus."
+    ],
+    [
+     "About three and a half hours to Hirafu, for six thousand yen.",
+     "About 3.5 hours to Hirafu, for ¥6,000."
+    ],
+    [
+     "Book it by noon the day before, and don't wear your ski boots on the bus.",
+     "Book it by noon the day before, and don't wear your ski boots on the bus."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hp_35837235.jpg"
+    ],
+    [
+     "nk_p38501641.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Niseko guide.",
+     "Comment DM for our full Niseko guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Chitose to Niseko this winter: 3 ways 🚆🚗🚌\nHokkaido this winter\n\n1️⃣ Train\nVia Otaru to Kutchan Station, then about 20 min by taxi or local bus to Hirafu.\n\n2️⃣ Drive\nAbout 112 km and 2 hours over Bifue Pass, only if you're used to snow. Slow in heavy snow.\n\n3️⃣ Airport ski bus (the easiest)\nHokkaido Chuo Bus, 12 Dec – 22 Mar. About 3.5 h to the Hirafu Welcome Center, ¥6,000. The English form closes at noon the day before. No ski boots on the bus.\n\n💬 Comment DM and we'll send you our full Niseko guide (lift pass, night skiing, where the bus stops).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and clips: Pexels.\n\n#Niseko #Hokkaido #JapanWinter #NewChitose #HokkaidoWinter",
+ "test": {
+  "type": "a_to_b",
+  "note": "Ling 13 Dec: theluns-style A-to-B ways Reel, best (easiest) last"
+ }
+}
