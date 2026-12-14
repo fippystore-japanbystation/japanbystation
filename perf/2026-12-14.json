@@ -1,0 +1,1132 @@
+{
+ "at": "2026-12-14T12:15:55.378Z",
+ "note": "Transcribed in compact form from the stats webhook page (n8n jbs-stats-r2x); FB post ids/urls and IG ids omitted; fb_posts 'type' tagged by hand (Reel or text post).",
+ "ig": [
+  {
+   "t": "2026-12-14T10:09:06+0000",
+   "type": "REELS",
+   "first": "Want this shot at Ningle Terrace? Don't wait until dark ✨",
+   "url": "https://www.instagram.com/reel/Dg7ND2STYQ6/",
+   "reach": 197,
+   "views": 248,
+   "saved": 2,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 3144
+  },
+  {
+   "t": "2026-12-14T08:21:01+0000",
+   "type": "REELS",
+   "first": "Asahiyama Zoo this winter: 3 things before you go 🐧",
+   "url": "https://www.instagram.com/reel/Dg7Ar7sBmnD/",
+   "reach": 206,
+   "views": 228,
+   "saved": 0,
+   "shares": 1,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2915
+  },
+  {
+   "t": "2026-12-14T02:44:41+0000",
+   "type": "REELS",
+   "first": "Skytree or Tokyo Tower? Which one to pick (and pay less) 🗼🌃",
+   "url": "https://www.instagram.com/reel/Dg6aMg4Tsdv/",
+   "reach": 673,
+   "views": 845,
+   "saved": 11,
+   "shares": 3,
+   "likes": 6,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 7332
+  },
+  {
+   "t": "2026-12-13T23:37:06+0000",
+   "type": "REELS",
+   "first": "One snow day in Sapporo: which ride are you picking? ⛷️🏂🛷",
+   "url": "https://www.instagram.com/reel/Dg6EuxFoqvw/",
+   "reach": 187,
+   "views": 203,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 4463
+  },
+  {
+   "t": "2026-12-13T20:23:39+0000",
+   "type": "REELS",
+   "first": "Sapporo this winter: what to wear at −7°C 🧤❄️",
+   "url": "https://www.instagram.com/reel/Dg5ujUMhoHJ/",
+   "reach": 2855,
+   "views": 3429,
+   "saved": 29,
+   "shares": 74,
+   "likes": 68,
+   "comments": 6,
+   "ig_reels_avg_watch_time": 17284
+  },
+  {
+   "t": "2026-12-13T17:13:36+0000",
+   "type": "REELS",
+   "first": "New Chitose to Niseko this winter: 3 ways 🚆🚗🚌",
+   "url": "https://www.instagram.com/reel/Dg5Y1ryOG4J/",
+   "reach": 1424,
+   "views": 1643,
+   "saved": 13,
+   "shares": 9,
+   "likes": 7,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 8907
+  },
+  {
+   "t": "2026-12-13T15:29:32+0000",
+   "type": "REELS",
+   "first": "Otaru with kids this winter: the aquarium plan 🐧❄️",
+   "url": "https://www.instagram.com/reel/Dg5M3o2BD4i/",
+   "reach": 2573,
+   "views": 2962,
+   "saved": 73,
+   "shares": 68,
+   "likes": 38,
+   "comments": 7,
+   "ig_reels_avg_watch_time": 11299
+  },
+  {
+   "t": "2026-12-13T13:37:23+0000",
+   "type": "REELS",
+   "first": "3 snow activities in Sapporo, no skiing needed (best one last)",
+   "url": "https://www.instagram.com/reel/Dg5AEFfqmM-/",
+   "reach": 2587,
+   "views": 3014,
+   "saved": 59,
+   "shares": 53,
+   "likes": 32,
+   "comments": 4,
+   "ig_reels_avg_watch_time": 11464
+  },
+  {
+   "t": "2026-12-13T08:24:05+0000",
+   "type": "REELS",
+   "first": "Snow monkeys from Tokyo this winter? Buy this ticket first 🐒❄️",
+   "url": "https://www.instagram.com/reel/Dg4cO4GzrFi/",
+   "reach": 1779,
+   "views": 1974,
+   "saved": 29,
+   "shares": 35,
+   "likes": 15,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 8716
+  },
+  {
+   "t": "2026-12-13T06:20:04+0000",
+   "type": "REELS",
+   "first": "Bullet train to Osaka: the easy way to your hotel 🚄🏨",
+   "url": "https://www.instagram.com/reel/Dg4OBt2Nc1-/",
+   "reach": 1575,
+   "views": 1741,
+   "saved": 24,
+   "shares": 4,
+   "likes": 9,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 9894
+  },
+  {
+   "t": "2026-12-13T04:34:07+0000",
+   "type": "REELS",
+   "first": "Tokyo nights: when the last train goes 🚇🌙",
+   "url": "https://www.instagram.com/reel/Dg4B46OCQvf/",
+   "reach": 1119,
+   "views": 1232,
+   "saved": 7,
+   "shares": 11,
+   "likes": 10,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 10535
+  },
+  {
+   "t": "2026-12-13T02:47:03+0000",
+   "type": "REELS",
+   "first": "New Year's Eve in Osaka: plan your night like this 🎍🚃",
+   "url": "https://www.instagram.com/reel/Dg31oBdCd0X/",
+   "reach": 1510,
+   "views": 1710,
+   "saved": 8,
+   "shares": 15,
+   "likes": 9,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 9505
+  },
+  {
+   "t": "2026-12-12T23:35:08+0000",
+   "type": "REELS",
+   "first": "Tsukiji Market: the right day and hour 🐟🍳",
+   "url": "https://www.instagram.com/reel/Dg3fuM6BdyR/",
+   "reach": 3560,
+   "views": 4209,
+   "saved": 108,
+   "shares": 78,
+   "likes": 35,
+   "comments": 6,
+   "ig_reels_avg_watch_time": 15501
+  },
+  {
+   "t": "2026-12-12T20:27:39+0000",
+   "type": "REELS",
+   "first": "Biei's Blue Pond this winter: plan it like this ❄️💙",
+   "url": "https://www.instagram.com/reel/Dg3KOEuz98P/",
+   "reach": 1510,
+   "views": 1698,
+   "saved": 26,
+   "shares": 17,
+   "likes": 20,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 11811
+  },
+  {
+   "t": "2026-12-12T17:19:48+0000",
+   "type": "REELS",
+   "first": "Niseko AND Sapporo in one trip? Here's the right order ⛷️🏙️",
+   "url": "https://www.instagram.com/reel/Dg20wn1goqV/",
+   "reach": 157,
+   "views": 176,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2412
+  },
+  {
+   "t": "2026-12-12T15:23:46+0000",
+   "type": "REELS",
+   "first": "Tokyo trains: Suica or the ¥2,000 subway pass? 🚇💳",
+   "url": "https://www.instagram.com/reel/Dg2ndPgBiCv/",
+   "reach": 2110,
+   "views": 2428,
+   "saved": 73,
+   "shares": 13,
+   "likes": 23,
+   "comments": 12,
+   "ig_reels_avg_watch_time": 15863
+  },
+  {
+   "t": "2026-12-12T13:32:55+0000",
+   "type": "REELS",
+   "first": "Hokkaido with kids this winter? Plan it in a minute 👨‍👩‍👧❄️",
+   "url": "https://www.instagram.com/reel/Dg2av_iBm2v/",
+   "reach": 171,
+   "views": 180,
+   "saved": 1,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 1955
+  },
+  {
+   "t": "2026-12-12T10:05:14+0000",
+   "type": "REELS",
+   "first": "Renting a car in Hokkaido this winter? Read the catch first 🚗❄️",
+   "url": "https://www.instagram.com/reel/Dg2DBZzh4Qk/",
+   "reach": 157,
+   "views": 177,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2509
+  },
+  {
+   "t": "2026-12-12T08:23:56+0000",
+   "type": "REELS",
+   "first": "Odori, Sapporo Station or Susukino? Where to sleep in Sapporo 🏨❄️",
+   "url": "https://www.instagram.com/reel/Dg13cRFBOZe/",
+   "reach": 183,
+   "views": 197,
+   "saved": 3,
+   "shares": 0,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 2961
+  },
+  {
+   "t": "2026-12-12T06:14:30+0000",
+   "type": "REELS",
+   "first": "Planning Hokkaido this winter? We built a free trip planner ❄️🗾",
+   "url": "https://www.instagram.com/reel/Dg1onzzhad6/",
+   "reach": 171,
+   "views": 182,
+   "saved": 0,
+   "shares": 0,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 1926
+  },
+  {
+   "t": "2026-12-12T04:31:39+0000",
+   "type": "REELS",
+   "first": "Senso-ji without the crowds: 3 easy ways 🏮⛩️",
+   "url": "https://www.instagram.com/reel/Dg1c3H-R7PK/",
+   "reach": 168,
+   "views": 188,
+   "saved": 2,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 5921
+  },
+  {
+   "t": "2026-12-12T02:48:40+0000",
+   "type": "REELS",
+   "first": "Himeji Castle from Osaka: 3 things that save your day 🏯",
+   "url": "https://www.instagram.com/reel/Dg1RBvFu_QN/",
+   "reach": 189,
+   "views": 220,
+   "saved": 1,
+   "shares": 1,
+   "likes": 0,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 6542
+  },
+  {
+   "t": "2026-12-11T23:40:05+0000",
+   "type": "REELS",
+   "first": "Niseko ski trip: 3 things that make it easy ⛷️❄️",
+   "url": "https://www.instagram.com/reel/Dg07cQwPYj2/",
+   "reach": 2325,
+   "views": 2574,
+   "saved": 26,
+   "shares": 30,
+   "likes": 25,
+   "comments": 3,
+   "ig_reels_avg_watch_time": 14632
+  },
+  {
+   "t": "2026-12-11T20:28:36+0000",
+   "type": "REELS",
+   "first": "Hokkaido by train this winter: when the ¥11,000 pass pays off 🚆❄️",
+   "url": "https://www.instagram.com/reel/Dg0liGKqBOk/",
+   "reach": 5381,
+   "views": 6080,
+   "saved": 191,
+   "shares": 63,
+   "likes": 75,
+   "comments": 43,
+   "ig_reels_avg_watch_time": 16457
+  },
+  {
+   "t": "2026-12-11T17:12:48+0000",
+   "type": "REELS",
+   "first": "Sapporo this winter: 3 foods to try besides lamb BBQ 🍜🍗🍨",
+   "url": "https://www.instagram.com/reel/Dg0PHhCJifw/",
+   "reach": 1547,
+   "views": 1777,
+   "saved": 43,
+   "shares": 14,
+   "likes": 28,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 14773
+  },
+  {
+   "t": "2026-12-11T15:21:17+0000",
+   "type": "REELS",
+   "first": "Hakone Freepass: when the ¥7,100 pass pays off 🚡🏴‍☠️",
+   "url": "https://www.instagram.com/reel/Dg0CZUqBDGd/",
+   "reach": 198,
+   "views": 217,
+   "saved": 0,
+   "shares": 0,
+   "likes": 2,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 5365
+  },
+  {
+   "t": "2026-12-11T13:39:15+0000",
+   "type": "REELS",
+   "first": "Kobe beef for ¥8,000: lunch or dinner? 🥩",
+   "url": "https://www.instagram.com/reel/Dgz2svOORw5/",
+   "reach": 190,
+   "views": 221,
+   "saved": 2,
+   "shares": 1,
+   "likes": 1,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 6263
+  },
+  {
+   "t": "2026-12-11T10:09:18+0000",
+   "type": "REELS",
+   "first": "Kuromon too crowded? Eat at these 3 Osaka markets instead 🐟🔥",
+   "url": "https://www.instagram.com/reel/DgzeskgROwR/",
+   "reach": 1626,
+   "views": 1860,
+   "saved": 52,
+   "shares": 9,
+   "likes": 10,
+   "comments": 10,
+   "ig_reels_avg_watch_time": 13699
+  },
+  {
+   "t": "2026-12-11T08:24:47+0000",
+   "type": "REELS",
+   "first": "First trip to Tokyo? Pick your hotel area like this 🏨🗼",
+   "url": "https://www.instagram.com/reel/DgzStq2hTYW/",
+   "reach": 1492,
+   "views": 1659,
+   "saved": 41,
+   "shares": 5,
+   "likes": 16,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 12715
+  },
+  {
+   "t": "2026-12-11T06:11:02+0000",
+   "type": "REELS",
+   "first": "Seafood breakfast in Sapporo: which market to pick 🦀🍣",
+   "url": "https://www.instagram.com/reel/DgzDYuFhi1t/",
+   "reach": 4848,
+   "views": 5806,
+   "saved": 262,
+   "shares": 173,
+   "likes": 76,
+   "comments": 22,
+   "ig_reels_avg_watch_time": 17656
+  },
+  {
+   "t": "2026-12-10T23:32:55+0000",
+   "type": "REELS",
+   "first": "Narita to Tokyo: ¥1,276, ¥2,470 or ¥3,140? Pick by your hotel 🚆✈️",
+   "url": "https://www.instagram.com/reel/DgyV3PyBkyP/",
+   "reach": 1349,
+   "views": 1564,
+   "saved": 49,
+   "shares": 5,
+   "likes": 23,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 13110
+  },
+  {
+   "t": "2026-12-10T20:30:21+0000",
+   "type": "REELS",
+   "first": "Cloudy Fuji forecast? 3 ways to save the day 🗻☁️",
+   "url": "https://www.instagram.com/reel/DgyA-Z8qH4f/",
+   "reach": 887,
+   "views": 996,
+   "saved": 19,
+   "shares": 8,
+   "likes": 7,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 9394
+  },
+  {
+   "t": "2026-12-10T17:11:09+0000",
+   "type": "REELS",
+   "first": "Sapporo Station: 3 dinners close to the gates 🍛🍣🌙",
+   "url": "https://www.instagram.com/reel/DgxqIkFB56m/",
+   "reach": 3216,
+   "views": 3717,
+   "saved": 113,
+   "shares": 44,
+   "likes": 60,
+   "comments": 8,
+   "ig_reels_avg_watch_time": 12877
+  },
+  {
+   "t": "2026-12-10T15:25:43+0000",
+   "type": "REELS",
+   "first": "Osaka Station to the airport: the easy way 🚉✈️",
+   "url": "https://www.instagram.com/reel/DgxeAkBh51z/",
+   "reach": 2991,
+   "views": 3362,
+   "saved": 128,
+   "shares": 40,
+   "likes": 40,
+   "comments": 9,
+   "ig_reels_avg_watch_time": 17016
+  },
+  {
+   "t": "2026-12-10T13:38:26+0000",
+   "type": "REELS",
+   "first": "Tokyo to Kyoto by bullet train: the seat that shows Mt Fuji 🚄🗻",
+   "url": "https://www.instagram.com/reel/DgxR0U3BYXH/",
+   "reach": 1322,
+   "views": 1453,
+   "saved": 17,
+   "shares": 5,
+   "likes": 13,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 11330
+  },
+  {
+   "t": "2026-12-10T10:10:22+0000",
+   "type": "REELS",
+   "first": "Want to see the penguin walk in Hokkaido? Plan it like this 🐧❄️",
+   "url": "https://www.instagram.com/reel/Dgw6AAWhSud/",
+   "reach": 7508,
+   "views": 8712,
+   "saved": 204,
+   "shares": 211,
+   "likes": 76,
+   "comments": 17,
+   "ig_reels_avg_watch_time": 15221
+  },
+  {
+   "t": "2026-12-10T08:21:59+0000",
+   "type": "REELS",
+   "first": "Going to Dotonbori? Exit 14 is the one you want 🚇🦀",
+   "url": "https://www.instagram.com/reel/DgwtmYAAGQL/",
+   "reach": 1299,
+   "views": 1494,
+   "saved": 44,
+   "shares": 12,
+   "likes": 11,
+   "comments": 4,
+   "ig_reels_avg_watch_time": 11448
+  },
+  {
+   "t": "2026-12-10T06:15:07+0000",
+   "type": "REELS",
+   "first": "Free whisky tasting near Otaru? Book this first 🥃❄️",
+   "url": "https://www.instagram.com/reel/DgwfGmHhLPq/",
+   "reach": 215,
+   "views": 236,
+   "saved": 2,
+   "shares": 0,
+   "likes": 2,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 5291
+  },
+  {
+   "t": "2026-12-10T04:34:54+0000",
+   "type": "REELS",
+   "first": "Feeding Nara's deer? Do this so they don't mob you 🦌🍘",
+   "url": "https://www.instagram.com/reel/DgwTnajC1V-/",
+   "reach": 1451,
+   "views": 1569,
+   "saved": 25,
+   "shares": 12,
+   "likes": 18,
+   "comments": 0,
+   "ig_reels_avg_watch_time": 11797
+  },
+  {
+   "t": "2026-12-10T02:44:28+0000",
+   "type": "REELS",
+   "first": "Sapporo's lamb BBQ: how to skip the long queue 🐑🔥",
+   "url": "https://www.instagram.com/reel/DgwG_zborS8/",
+   "reach": 2341,
+   "views": 2683,
+   "saved": 78,
+   "shares": 40,
+   "likes": 23,
+   "comments": 2,
+   "ig_reels_avg_watch_time": 11453
+  }
+ ],
+ "fb_posts": [
+  {
+   "t": "2026-12-14T11:13:55+0000",
+   "first": "Your Otaru afternoon, in six steps 👇",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 0,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-14T10:09:41+0000",
+   "first": "Want this shot at Ningle Terrace? Don't wait until dark ✨",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 24,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-14T08:21:42+0000",
+   "first": "Asahiyama Zoo this winter: 3 things before you go 🐧",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 75,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-14T03:20:08+0000",
+   "first": "A food alley under Osaka's railway tracks. 🏮",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 1,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-14T02:45:20+0000",
+   "first": "Skytree or Tokyo Tower? Which one to pick (and pay less) 🗼🌃",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 2,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T23:37:51+0000",
+   "first": "One snow day in Sapporo: which ride are you picking? ⛷️🏂🛷",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 4,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T20:24:17+0000",
+   "first": "Sapporo this winter: what to wear at −7°C 🧤❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 203,
+   "reactions": 2,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T17:14:10+0000",
+   "first": "New Chitose to Niseko this winter: 3 ways 🚆🚗🚌",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 153,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T15:30:21+0000",
+   "first": "Otaru with kids this winter: the aquarium plan 🐧❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 5,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T13:38:09+0000",
+   "first": "3 snow activities in Sapporo, no skiing needed (best one last)",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 136,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T11:18:01+0000",
+   "first": "Under almost every big department store in Japan there's a basement with dozens of food counters…",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 1,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T10:11:05+0000",
+   "first": "Free wine tasting, butter you make, a forest at dusk: 3 Furano stops we loved",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 197,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T08:24:47+0000",
+   "first": "Snow monkeys from Tokyo this winter? Buy this ticket first 🐒❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 93,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T06:20:49+0000",
+   "first": "Bullet train to Osaka: the easy way to your hotel 🚄🏨",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 2,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T05:25:43+0000",
+   "first": "Sapporo Station has coin lockers",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 0,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T04:35:06+0000",
+   "first": "Tokyo nights: when the last train goes 🚇🌙",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 1,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T03:14:04+0000",
+   "first": "Two minutes from Shinjuku's West Exit,",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 0,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-13T02:48:06+0000",
+   "first": "New Year's Eve in Osaka: plan your night like this 🎍🚃",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 4,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T23:35:52+0000",
+   "first": "Tsukiji Market: the right day and hour 🐟🍳",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 4,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T20:28:21+0000",
+   "first": "Biei's Blue Pond this winter: plan it like this ❄️💙",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 158,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T17:20:23+0000",
+   "first": "Niseko AND Sapporo in one trip? Here's the right order ⛷️🏙️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 1,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T15:24:34+0000",
+   "first": "Tokyo trains: Suica or the ¥2,000 subway pass? 🚇💳",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 205,
+   "reactions": 1,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T13:33:28+0000",
+   "first": "Hokkaido with kids this winter? Plan it in a minute 👨‍👩‍👧❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 19,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T11:13:42+0000",
+   "first": "Kawaguchiko day booked, but the forecast says cloud?",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 1,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T10:05:47+0000",
+   "first": "Renting a car in Hokkaido this winter? Read the catch first 🚗❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 60,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T08:24:36+0000",
+   "first": "Odori, Sapporo Station or Susukino? Where to sleep in Sapporo 🏨❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 63,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T06:15:07+0000",
+   "first": "Planning Hokkaido this winter? We built a free trip planner ❄️🗾",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 0,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T05:21:05+0000",
+   "first": "Just landed at New Chitose Airport?",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 8,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T04:32:13+0000",
+   "first": "Senso-ji without the crowds: 3 easy ways 🏮⛩️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 0,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T03:17:34+0000",
+   "first": "Planning Hokkaido this winter? We built something for you ❄️",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 0,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-12T02:49:31+0000",
+   "first": "Himeji Castle from Osaka: 3 things that save your day 🏯",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 1,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T23:40:44+0000",
+   "first": "Niseko ski trip: 3 things that make it easy ⛷️❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 7,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T20:29:16+0000",
+   "first": "Hokkaido by train this winter: when the ¥11,000 pass pays off 🚆❄️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 213,
+   "reactions": 4,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T17:13:32+0000",
+   "first": "Sapporo this winter: 3 foods to try besides lamb BBQ 🍜🍗🍨",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 219,
+   "reactions": 2,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T15:21:58+0000",
+   "first": "Hakone Freepass: when the ¥7,100 pass pays off 🚡🏴‍☠️",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 15,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T13:40:04+0000",
+   "first": "Kobe beef for ¥8,000: lunch or dinner? 🥩",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 43,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T11:13:12+0000",
+   "first": "Soup curry or miso ramen for your first night in Sapporo? …",
+   "kind": "post",
+   "type": null,
+   "post_media_view": 3,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T10:10:06+0000",
+   "first": "Kuromon too crowded? Eat at these 3 Osaka markets instead 🐟🔥",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 92,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T08:25:31+0000",
+   "first": "First trip to Tokyo? Pick your hotel area like this 🏨🗼",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 172,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  },
+  {
+   "t": "2026-12-11T06:11:37+0000",
+   "first": "Seafood breakfast in Sapporo: which market to pick 🦀🍣",
+   "kind": "reel",
+   "type": "Reel",
+   "post_media_view": 5,
+   "reactions": 0,
+   "comments": 0,
+   "post_clicks": 0
+  }
+ ],
+ "fb_reels": [
+  {
+   "t": "2026-12-14T10:09:14+0000",
+   "first": "Ningle Terrace",
+   "plays": 24,
+   "avg_watch_ms": 1430
+  },
+  {
+   "t": "2026-12-14T08:21:11+0000",
+   "first": "Asahiyama Zoo",
+   "plays": 75,
+   "avg_watch_ms": 2648
+  },
+  {
+   "t": "2026-12-14T02:44:51+0000",
+   "first": "Skytree or Tokyo Tower",
+   "plays": 2,
+   "avg_watch_ms": 19902
+  },
+  {
+   "t": "2026-12-13T23:37:15+0000",
+   "first": "One snow day in Sapporo",
+   "plays": 2,
+   "avg_watch_ms": 37755
+  },
+  {
+   "t": "2026-12-13T20:23:47+0000",
+   "first": "Sapporo what to wear −7°C",
+   "plays": 191,
+   "avg_watch_ms": 7882
+  },
+  {
+   "t": "2026-12-13T17:13:45+0000",
+   "first": "New Chitose to Niseko 3 ways",
+   "plays": 150,
+   "avg_watch_ms": 3617
+  },
+  {
+   "t": "2026-12-13T15:29:41+0000",
+   "first": "Otaru with kids aquarium plan",
+   "plays": 5,
+   "avg_watch_ms": 2739
+  },
+  {
+   "t": "2026-12-13T13:37:31+0000",
+   "first": "3 snow activities in Sapporo",
+   "plays": 129,
+   "avg_watch_ms": 4133
+  },
+  {
+   "t": "2026-12-13T10:10:29+0000",
+   "first": "3 Furano stops we loved",
+   "plays": 189,
+   "avg_watch_ms": 2173
+  },
+  {
+   "t": "2026-12-13T08:24:14+0000",
+   "first": "Snow monkeys ticket",
+   "plays": 85,
+   "avg_watch_ms": 5383
+  },
+  {
+   "t": "2026-12-13T06:20:14+0000",
+   "first": "Bullet train to Osaka hotel",
+   "plays": 2,
+   "avg_watch_ms": 2144
+  },
+  {
+   "t": "2026-12-13T04:34:14+0000",
+   "first": "Tokyo nights last train",
+   "plays": 1,
+   "avg_watch_ms": 2603
+  },
+  {
+   "t": "2026-12-13T02:47:10+0000",
+   "first": "NYE Osaka",
+   "plays": 4,
+   "avg_watch_ms": 4420
+  },
+  {
+   "t": "2026-12-12T23:35:15+0000",
+   "first": "Tsukiji right day and hour",
+   "plays": 4,
+   "avg_watch_ms": 1497
+  },
+  {
+   "t": "2026-12-12T20:27:48+0000",
+   "first": "Biei Blue Pond",
+   "plays": 146,
+   "avg_watch_ms": 2713
+  },
+  {
+   "t": "2026-12-12T17:19:57+0000",
+   "first": "Niseko AND Sapporo order",
+   "plays": 1,
+   "avg_watch_ms": 10389
+  },
+  {
+   "t": "2026-12-12T15:23:55+0000",
+   "first": "Suica or ¥2,000 pass",
+   "plays": 201,
+   "avg_watch_ms": 3792
+  },
+  {
+   "t": "2026-12-12T13:33:02+0000",
+   "first": "Hokkaido kids planner",
+   "plays": 19,
+   "avg_watch_ms": 1344
+  },
+  {
+   "t": "2026-12-12T10:05:23+0000",
+   "first": "Car rental Hokkaido",
+   "plays": 57,
+   "avg_watch_ms": 1483
+  },
+  {
+   "t": "2026-12-12T08:24:05+0000",
+   "first": "Odori/Station/Susukino",
+   "plays": 62,
+   "avg_watch_ms": 1402
+  },
+  {
+   "t": "2026-12-12T06:14:36+0000",
+   "first": "Free trip planner",
+   "plays": 0,
+   "avg_watch_ms": 0
+  },
+  {
+   "t": "2026-12-12T04:31:46+0000",
+   "first": "Senso-ji 3 ways",
+   "plays": 0,
+   "avg_watch_ms": 0
+  },
+  {
+   "t": "2026-12-12T02:48:48+0000",
+   "first": "Himeji from Osaka",
+   "plays": 1,
+   "avg_watch_ms": 3545
+  },
+  {
+   "t": "2026-12-11T23:40:15+0000",
+   "first": "Niseko 3 things",
+   "plays": 7,
+   "avg_watch_ms": 2170
+  },
+  {
+   "t": "2026-12-11T20:28:46+0000",
+   "first": "Hokkaido rail pass ¥11,000",
+   "plays": 198,
+   "avg_watch_ms": 5512
+  },
+  {
+   "t": "2026-12-11T17:12:58+0000",
+   "first": "Sapporo 3 foods",
+   "plays": 210,
+   "avg_watch_ms": 5248
+  },
+  {
+   "t": "2026-12-11T15:21:26+0000",
+   "first": "Hakone Freepass",
+   "plays": 15,
+   "avg_watch_ms": 2966
+  },
+  {
+   "t": "2026-12-11T13:39:23+0000",
+   "first": "Kobe beef ¥8,000",
+   "plays": 41,
+   "avg_watch_ms": 4975
+  },
+  {
+   "t": "2026-12-11T10:09:26+0000",
+   "first": "Kuromon 3 markets",
+   "plays": 89,
+   "avg_watch_ms": 4671
+  },
+  {
+   "t": "2026-12-11T08:24:55+0000",
+   "first": "Tokyo hotel area",
+   "plays": 160,
+   "avg_watch_ms": 6930
+  }
+ ],
+ "ig_account": {
+  "followers_count": 565,
+  "media_count": 165
+ },
+ "fb_page": {
+  "followers_count": 23,
+  "fan_count": 23
+ },
+ "website": {
+  "cloudflare": "NOT read: dashboard signed out in the built-in browser (not signed in by the run)",
+  "ga4_2026_12_13_full_day": {
+   "sessions": 59,
+   "engaged": 34,
+   "organic_social": 22,
+   "direct": 21,
+   "ai_assistant": 11,
+   "unassigned": 4,
+   "organic_search": 3,
+   "referral": 2,
+   "key_events": 2
+  }
+ }
+}
