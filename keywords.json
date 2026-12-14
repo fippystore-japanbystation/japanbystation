@@ -5455,6 +5455,37 @@
    ]
   }
  },
+ "LIGHTSDRIVES": {
+  "url": "https://japanbystation.com/osaka-winter-drives-cruise-ramen-lights",
+  "title": "3 Winter Drives from Osaka: a Lake Cruise, a Ramen Surprise, a Tunnel of Lights",
+  "teaser": {
+   "lines": [
+    "In short: A paddle-wheel cruise on Lake Biwa, Wakayama ramen with sushi already on the table, or a 200-metre tunnel of lights. Pick one for the day.",
+    "Quick look at what's inside: A paddle-wheel cruise on Lake Biwa, Wakayama ramen with sushi already on the table, or a 200-metre tunnel of lights. Pick one for the day.",
+    "The short version: A paddle-wheel cruise on Lake Biwa, Wakayama ramen with sushi already on the table, or a 200-metre tunnel of lights. Pick one for the day.",
+    "What's in it: A paddle-wheel cruise on Lake Biwa, Wakayama ramen with sushi already on the table, or a 200-metre tunnel of lights. Pick one for the day."
+   ]
+  }
+ },
+ "KIDSDRIVES": {
+  "url": "https://japanbystation.com/osaka-winter-drives-with-kids",
+  "title": "3 Winter Drives from Osaka with Kids: Cup Noodles, Planes, a Castle of Lights",
+  "teaser": {
+   "lines": [
+    "In short: Design your own cup of noodles, watch jets land beside the runway, or see a castle light up to music. Pick one for the day.",
+    "Quick look at what's inside: Design your own cup of noodles, watch jets land beside the runway, or see a castle light up to music. Pick one for the day.",
+    "The short version: Design your own cup of noodles, watch jets land beside the runway, or see a castle light up to music. Pick one for the day.",
+    "What's in it: Design your own cup of noodles, watch jets land beside the runway, or see a castle light up to music. Pick one for the day."
+   ]
+  },
+  "book": {
+   "text": "If Hirakata is the one: you can get the park entry e-ticket in English before you go. It's on Klook here if it helps:",
+   "lines": [
+    "If Hirakata is the one: you can get the park entry e-ticket in English before you go. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/yzv99Uz1"
+  }
+ },
  "SNOWLIGHT": {
   "url": "https://japanbystation.com/otaru-snow-light-path-2027",
   "title": "Otaru Snow Light Path 2027: 6–13 February, Free, Candles From 17:00",
@@ -5512,6 +5543,37 @@
     "Quick look at what's inside: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate.",
     "The short version: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate.",
     "What's in it: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate."
+   ]
+  }
+ },
+ "FUJIDRIVES": {
+  "url": "https://japanbystation.com/tokyo-winter-drives-fuji-hakone-nikko",
+  "title": "3 Winter Drives from Tokyo: Fuji, Lake Ashi, Kegon Falls in Ice",
+  "teaser": {
+   "lines": [
+    "In short: A clear morning at Lake Kawaguchi, a cloudy-day boat on Lake Ashi, or Kegon Falls edged in blue ice. Pick one for the day.",
+    "Quick look at what's inside: A clear morning at Lake Kawaguchi, a cloudy-day boat on Lake Ashi, or Kegon Falls edged in blue ice. Pick one for the day.",
+    "The short version: A clear morning at Lake Kawaguchi, a cloudy-day boat on Lake Ashi, or Kegon Falls edged in blue ice. Pick one for the day.",
+    "What's in it: A clear morning at Lake Kawaguchi, a cloudy-day boat on Lake Ashi, or Kegon Falls edged in blue ice. Pick one for the day."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather not drive the Fuji day yourself: there are Mt Fuji day tours from Tokyo, book once the forecast looks clearer. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd rather not drive the Fuji day yourself: there are Mt Fuji day tours from Tokyo, book once the forecast looks clearer. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/JvSsmMdx"
+  }
+ },
+ "SUNSETDRIVES": {
+  "url": "https://japanbystation.com/tokyo-winter-drives-kawagoe-atami-kamakura",
+  "title": "3 Winter Drives from Tokyo: Kawagoe Snacks, an Atami Footbath, a Kamakura Sunset",
+  "teaser": {
+   "lines": [
+    "In short: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day.",
+    "Quick look at what's inside: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day.",
+    "The short version: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day.",
+    "What's in it: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day."
    ]
   }
  },
