@@ -1292,3 +1292,20 @@ UMEDA SKY BUILDING (Commons, 12 Dec, umeda-sky-building-from-osaka-station): Ume
 - ginkakuji-philosophers-path-winter: Philosopher’s Walk and Biwako Canal from Ginkakujibashi Bridge.JPG · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Philosopher%E2%80%99s_Walk_and_Biwako_Canal_from_Ginkakujibashi_Bridge.JPG
 - ginkakuji-philosophers-path-winter: Gate, Hōnen-in temple, Kyoto - Oct 14, 2016.jpg · Tetsuhiro Terada · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Gate,_H%C5%8Dnen-in_temple,_Kyoto_-_Oct_14,_2016.jpg
 - ginkakuji-philosophers-path-winter: View of Ginshadan, Kogetsudai and the Silver Pavilion, Ginkaku-ji, Kyoto, 2016.jpg · DimiTalen · CC0 · https://commons.wikimedia.org/wiki/File:View_of_Ginshadan,_Kogetsudai_and_the_Silver_Pavilion,_Ginkaku-ji,_Kyoto,_2016.jpg
+- japan-cherry-blossom-2027-when-and-where (hero): Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg · Luka Peternel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg
+- japan-cherry-blossom-2027-when-and-where: Ueno Sakura Festival @ Ueno Park (13581930363).jpg · Guilhem Vellut · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Ueno_Sakura_Festival_@_Ueno_Park_(13581930363).jpg
+- japan-cherry-blossom-2027-when-and-where: Cherry blossom viewing in Maruyama Park - panoramio.jpg · ccfarmer · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Cherry_blossom_viewing_in_Maruyama_Park_-_panoramio.jpg
+- japan-cherry-blossom-2027-when-and-where: Hokkaido-Goryokaku Fort in Cherry blossom-xl.jpg · Goryokaku-Tower · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Hokkaido-Goryokaku_Fort_in_Cherry_blossom-xl.jpg
+- tokyo-cherry-blossom-spots-by-station (hero): Cherry blossoms in Chidorigafuchi.jpg · Kirin7739 · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Cherry_blossoms_in_Chidorigafuchi.jpg
+- tokyo-cherry-blossom-spots-by-station: 千鳥ヶ淵の夜桜 (Night Cherry Blossoms at Chidorigafuchi) 26 Mar, 2013 - panoramio.jpg · Hiroaki Kaneko · CC BY-SA 3.0
+- tokyo-cherry-blossom-spots-by-station: Cherry blossoms @ Meguro River (13592700445).jpg · Guilhem Vellut · CC BY 2.0
+- tokyo-cherry-blossom-spots-by-station: Cherry Blossoms in Shinjuku Gyoen(Shinjuku Imperial Garden) - 新宿御苑の桜 - panoramio (6).jpg · Carbonium · CC BY 3.0
+- tokyo-cherry-blossom-spots-by-station: Cherry blossom at Ueno park, near JR entrance.jpg · Syced · CC0
+- tokyo-cherry-blossom-spots-by-station: Sumida Park Cherry Blossom Festival @ Sumida Park (13582285743).jpg · Guilhem Vellut · CC BY 2.0
+- kyoto-cherry-blossom-spots-by-station (hero): Sakura at Night in Maruyama Park, Kyoto - panoramio.jpg · dres2222 · CC BY-SA 3.0
+- kyoto-cherry-blossom-spots-by-station: Cherry blossoms at Keage Incline 01.jpg · Kirin7739 · CC BY 4.0
+- kyoto-cherry-blossom-spots-by-station: Kyoto, 桜, sakura, Philosophers Walk - panoramio.jpg · josef knecht · CC BY 3.0
+- kyoto-cherry-blossom-spots-by-station: Heian Jingu Garden (3484424121).jpg · KimonBerlin · CC BY-SA 2.0
+- kyoto-cherry-blossom-spots-by-station: Hirano Shrine Cherry Blossoms April 2010.JPG · BrianAdler · Public domain
+- tokyo-winter-drives-kawagoe-atami-kamakura (backfill): Kawagoe Toki no Kane 3.jpg · Zairon · CC BY-SA 4.0; Atami Iyeyasu hot spring.jpg · Drivephotographer · CC0; The Great Buddha of Kamakura (Daibutsu).jpg · Ray in Manila · CC BY 2.0
+- otaru-snow-light-path-2027 (backfill): Otaru Snow Light Path 2013 - panoramio.jpg · t-konno · CC BY-SA 3.0
