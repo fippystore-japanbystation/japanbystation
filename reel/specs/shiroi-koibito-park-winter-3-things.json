@@ -1,0 +1,185 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": true,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "empty_list": true,
+ "slug": "shiroi-koibito-park-winter-3-things",
+ "keyword": "KOIBITO",
+ "guide": "shiroi-koibito-park-winter-illumination-2026",
+ "music": "m_japansnacks.mp3",
+ "hook_type": "LIST",
+ "opening_type": "a topic statement",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "2:30",
+  "4:30",
+  "free",
+  "23 minutes",
+  "¥1,200"
+ ],
+ "pronounce": [
+  "Shiroi Koibito",
+  "Sapporo",
+  "Miyanosawa",
+  "Hokkaido"
+ ],
+ "promise": "shiroi-koibito-park-winter-illumination-2026 (official site, checked 12 Dec 2026): Sweet Illumination 1 Dec 2026–31 Mar 2027, 16:00–19:00, free; paid factory area ¥1,200, last admission 16:30, so arrive by 14:30 for both; heart sparkles at 15 and 45 past each hour; Sapporo Station → Miyanosawa by subway 23 min, then about 7 min on foot.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Shiroi Koibito Park",
+   "this winter:",
+   "3 things to know"
+  ]
+ },
+ "cover": {
+  "title": "Shiroi Koibito Park|this winter:|[3 things to know]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "pink",
+  "clip": "ko_clock_snow.jpg",
+  "t": 0
+ },
+ "test": {
+  "type": "emptylist_n_things",
+  "note": "new-Reels batch 14 Dec"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ko_clock_snow.jpg"
+    ],
+    [
+     "ko_tudor.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shiroi Koibito Park this winter: three things to know.",
+     "Shiroi Koibito Park this winter: 3 things to know."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ko_park4.jpg"
+    ],
+    [
+     "ko_tudor_l.jpg"
+    ],
+    [
+     "ko_park4_r.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: arrive by two thirty.",
+     "One: arrive by 2:30."
+    ],
+    [
+     "The cookie factory takes its last visitors at four thirty, and the lights come on at four, so you get both.",
+     "The cookie factory takes its last visitors at 4:30, and the lights come on at 4, so you get both."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Arrive by 2:30",
+    "small": "factory last entry 4:30 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ko_clock_t.jpg"
+    ],
+    [
+     "ko_park4_l.jpg"
+    ],
+    [
+     "ko_tudor_r.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the lights are free.",
+     "Two: the lights are free."
+    ],
+    [
+     "Four to seven pm, until the end of March. The big heart sparkles at quarter past and quarter to every hour.",
+     "4 to 7 pm, until the end of March. The big heart sparkles at quarter past and quarter to every hour."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "The lights are free",
+    "small": "4–7 pm · until 31 March"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ko_softserve.jpg"
+    ],
+    [
+     "ko_clock_b.jpg"
+    ],
+    [
+     "ko_softserve_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: it's twenty-three minutes by subway from Sapporo Station to Miyanosawa, then a seven-minute walk.",
+     "Three: it's 23 minutes by subway from Sapporo Station to Miyanosawa, then a 7-minute walk."
+    ],
+    [
+     "The factory ticket is one thousand two hundred yen.",
+     "The factory ticket is ¥1,200."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Subway to Miyanosawa",
+    "small": "23 min + 7 min walk · factory ¥1,200"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ko_park4_c.jpg"
+    ],
+    [
+     "ko_tudor_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shiroi Koibito Park guide.",
+     "Comment DM for our full Shiroi Koibito Park guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shiroi Koibito Park this winter: 3 things to know 🍪❄️\nHokkaido this winter\n\n1️⃣ Arrive by 2:30 pm: the cookie factory takes its last visitors at 4:30, the lights start at 4, so you get both\n2️⃣ The lights are free: 4–7 pm until 31 March. The big heart sparkles at :15 and :45 every hour\n3️⃣ Subway from Sapporo Station to Miyanosawa, 23 min, then a 7-min walk. Factory ticket ¥1,200\n\n💬 Comment DM and we'll send you our full guide: what's inside the factory, the cookie workshops and the holiday closing days.\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: Emma (CC BY 2.0), Toshihiro Matsui, chinnian (CC BY-SA 2.0) and others, credited in our guide.\n\n#ShiroiKoibito #Sapporo #Hokkaido #JapanWinter #HokkaidoWinter"
+}

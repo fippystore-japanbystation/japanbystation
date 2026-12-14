@@ -1,0 +1,190 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": true,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "empty_list": true,
+ "slug": "sapporo-where-to-sleep-3-areas-planner",
+ "keyword": "PLANNER",
+ "guide": "sapporo-where-to-stay-first-trip",
+ "music": "m_petals.mp3",
+ "hook_type": "LIST",
+ "opening_type": "a direct question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "Sapporo Station",
+  "Odori",
+  "Susukino",
+  "33 minutes",
+  "10 minutes"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Susukino",
+  "Hokkaido",
+  "Nijo"
+ ],
+ "promise": "sapporo-where-to-stay-first-trip (checked 23 Nov 2026): Odori our pick, about 10 min underground from Sapporo Station, next to Odori Park and Nijo Market; Sapporo Station for early trains, day trips and big luggage, JR Rapid Airport 33 min at the fastest; Susukino for late dinners, one subway stop from Odori.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Where to sleep",
+   "in Sapporo:",
+   "3 areas"
+  ]
+ },
+ "cover": {
+  "title": "Where to sleep|in Sapporo:|[3 areas]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sa_36053234.jpg",
+  "t": 0
+ },
+ "test": {
+  "type": "planner_as_v3",
+  "note": "Ling 14 Dec 09:01: planner Reel as a normal tip Reel, planner only in the CTA; compare with planner_screen Reels"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "hp_32970318.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Where to sleep in Sapporo? Three areas.",
+     "Where to sleep in Sapporo? 3 areas."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hp_35837235.jpg"
+    ],
+    [
+     "m6_u607384cd.jpg"
+    ],
+    [
+     "hp_35837242.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Sapporo Station.",
+     "One: Sapporo Station."
+    ],
+    [
+     "Pick it for early trains, day trips and big bags.",
+     "Pick it for early trains, day trips and big bags."
+    ],
+    [
+     "The airport train is thirty-three minutes at the fastest.",
+     "The airport train is 33 minutes at the fastest."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Sapporo Station",
+    "small": "early trains · big bags · 33 min to the airport"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sa_36053234.jpg"
+    ],
+    [
+     "v_spk_31150441.mp4"
+    ],
+    [
+     "sa_36503307.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Odori, our pick for a first trip.",
+     "Two: Odori, our pick for a first trip."
+    ],
+    [
+     "It's about ten minutes underground from the station, next to Odori Park and Nijo Market.",
+     "It's about 10 minutes underground from the station, next to Odori Park and Nijo Market."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Odori",
+    "small": "our pick · 10 min underground from the station"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sa_37437791.jpg"
+    ],
+    [
+     "sp_px36464847.jpg"
+    ],
+    [
+     "sp_2c696441.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Susukino, if dinner and a late drink are the point.",
+     "Three: Susukino, if dinner and a late drink are the point."
+    ],
+    [
+     "It's one subway stop from Odori.",
+     "It's one subway stop from Odori."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Susukino",
+    "small": "late dinners · 1 subway stop from Odori"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150442.mp4"
+    ],
+    [
+     "sa_36464542.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Hokkaido trip planner.",
+     "Comment DM for our free Hokkaido trip planner."
+    ],
+    [
+     "Pick your area, and it plans the whole trip.",
+     "Pick your area, and it plans the whole trip."
+    ]
+   ]
+  }
+ ],
+ "caption": "Where to sleep in Sapporo: 3 areas 🏨❄️\nHokkaido this winter\n\n1️⃣ Sapporo Station: early trains, day trips and big bags. The airport train is 33 min at the fastest\n2️⃣ Odori (our pick for a first trip): about 10 min underground from the station, next to Odori Park and Nijo Market\n3️⃣ Susukino: late dinners and drinks, one subway stop from Odori\n\n💬 Comment DM and we'll send you our free Hokkaido trip planner: pick your area, days and pace, and it builds your day-by-day plan (no sign-up).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos: Pexels.\n\n#Sapporo #Hokkaido #JapanWinter #HokkaidoWinter #SapporoHotel"
+}

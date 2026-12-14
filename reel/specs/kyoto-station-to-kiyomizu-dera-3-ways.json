@@ -1,0 +1,185 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": true,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "empty_list": true,
+ "slug": "kyoto-station-to-kiyomizu-dera-3-ways",
+ "keyword": "KIYOMIZU",
+ "guide": "kiyomizu-dera-from-kyoto-station",
+ "music": "m_kyotoriver.mp3",
+ "hook_type": "A_TO_B",
+ "opening_type": "a route question",
+ "series": "Kyoto this winter",
+ "emph": [
+  "206",
+  "100",
+  "¥230",
+  "EX100",
+  "¥500",
+  "¥330",
+  "6:00"
+ ],
+ "pronounce": [
+  "Kiyomizu-dera",
+  "Gojozaka",
+  "Keihan",
+  "Kiyomizu-Gojo",
+  "Kyoto"
+ ],
+ "promise": "kiyomizu-dera-from-kyoto-station (checked 12 Dec 2026): city bus 206 or 100 to Gojozaka ¥230 then about 10 min on foot; weekends/holidays EX100 from stop D1 ¥500 about 12 min non-stop; JR Nara Line + Keihan to Kiyomizu-Gojo ¥330 then about 25 min on foot; open 6:00–18:00 in winter, ¥500.",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto Station",
+   "to Kiyomizu-dera:",
+   "3 ways"
+  ]
+ },
+ "cover": {
+  "title": "Kyoto Station|to Kiyomizu-dera:|[3 ways]",
+  "category": "KYOTO THIS WINTER",
+  "color": "sun",
+  "clip": "kz_snow.jpg",
+  "t": 0
+ },
+ "test": {
+  "type": "a_to_b_emptylist",
+  "note": "new-Reels batch 14 Dec"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kz_snow.jpg"
+    ],
+    [
+     "kz_chawanzaka.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto Station to Kiyomizu-dera: three ways to get there.",
+     "Kyoto Station to Kiyomizu-dera: 3 ways to get there."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kz_busterm.jpg"
+    ],
+    [
+     "kz_px17995400.jpg"
+    ],
+    [
+     "kz_bus3511.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: city bus two-oh-six or one hundred to Gojozaka.",
+     "One: city bus 206 or 100 to Gojozaka."
+    ],
+    [
+     "Two hundred thirty yen, then about ten minutes uphill on foot.",
+     "¥230, then about 10 minutes uphill on foot."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "City bus 206 or 100",
+    "small": "¥230 · then 10 min uphill"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kz_busterm_night.jpg"
+    ],
+    [
+     "kz_px10618948.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: at weekends, the E X one hundred express from stop D one.",
+     "Two: at weekends, the EX100 express from stop D1."
+    ],
+    [
+     "About twelve minutes non-stop, for five hundred yen.",
+     "About 12 minutes non-stop, for ¥500."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "EX100 express",
+    "small": "weekends · 12 min non-stop · ¥500"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "kz_px40566362.jpg"
+    ],
+    [
+     "kz_px36063417.jpg"
+    ],
+    [
+     "kz_chawanzaka_z.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the J R Nara Line and Keihan to Kiyomizu-Gojo.",
+     "Three: the JR Nara Line and Keihan to Kiyomizu-Gojo."
+    ],
+    [
+     "Three hundred thirty yen, then about twenty-five minutes on foot. Good for early starts: the gates open at six.",
+     "¥330, then about 25 minutes on foot. Good for early starts: the gates open at 6."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Train + walk",
+    "small": "¥330 · 25 min walk · opens 6:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kz_stageview.jpg"
+    ],
+    [
+     "kz_otowa.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kiyomizu-dera guide.",
+     "Comment DM for our full Kiyomizu-dera guide."
+    ],
+    [
+     "Follow for more Kyoto tips.",
+     "Follow for more Kyoto tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto Station to Kiyomizu-dera: 3 ways to get there 🚌🚆\nKyoto this winter\n\n1️⃣ City bus 206 or 100 to Gojozaka: ¥230, then about 10 min uphill on foot\n2️⃣ Weekends: the EX100 express from stop D1, about 12 min non-stop, ¥500\n3️⃣ JR Nara Line + Keihan to Kiyomizu-Gojo: ¥330, then about 25 min on foot. Good for early starts, the gates open at 6:00\n\n💬 Comment DM and we'll send you our full guide: the quiet hour, the winter closing time and the queue-skipping bus trick.\n📤 Send this to whoever you're going with.\n➕ Follow us for more Kyoto tips.\n\n📷 Photos: Pexels, and via Wikimedia Commons: CoCreatr (CC BY-SA 2.0), そらみみ (CC BY-SA 4.0), Hu Totya (CC BY-SA 3.0), 애콜라이트 (CC BY-SA 3.0), Hide1228 (CC BY-SA 4.0), ドルフィン大佐 (CC BY-SA 4.0).\n\n#Kyoto #KiyomizuDera #KyotoTravel #JapanWinter #KyotoTrip"
+}

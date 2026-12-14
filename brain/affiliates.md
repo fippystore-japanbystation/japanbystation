@@ -44,3 +44,8 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - Re-check: scheduled 12 Dec 13:33.
 - 2026-12-10 15:20: new page hokkaido-luxury-hotels-winter (5 luxury hotels). BOOK box uses Klook for now (Windsor hotel 270679, Risonare/Park Hyatt search, Niseko bus). When Trip.com is approved: swap the 3 hotel links to Trip.com hotel pages (Ling 10 Dec: Trip.com is the main hotel partner; Rakuten for ryokan/onsen like Akan Tsuruga). Photos: Wikimedia Commons, credited; hotel-owned photos are NOT used.
 - 2026-12-11 11:56–11:57 (Ling's email screenshots): Involve Asia REJECTED Booking.com, Trip.com, Rakuten Travel, Tiqets — "property channel/promotional method unsuitable" (generic). byFood not in IA. Plan: apply Trip.com (5%) + Agoda (6%) via Travelpayouts (account 810053 already approved); Booking via TP only 4% one-session cookie. Awin logged out 10 Dec 23:40 → MagicalTrip status unknown until Ling signs in.
+
+## Sakura Mobile (eSIM / pocket Wi-Fi) — APPROVED 14 Dec 2026 09:15 (Ling's email)
+- Direct program, dashboard p.sakuramobile.jp/login.php (username lingcwei90; Ling signs in himself, never type the password).
+- Their email: affiliate links will come in a SEPARATE email "in a few days"; do NOT use the links shown in the dashboard until then. Banners: Dashboard → Marketing Materials → Banners.
+- Plan once links arrive: japan-esim-before-you-fly (2nd option next to Klook eSIM, or swap if better terms) + DM booking line for ESIM; check commission/cookie in the dashboard first.
