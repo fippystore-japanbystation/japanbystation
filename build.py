@@ -1324,6 +1324,8 @@ for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 # n8n picks one of DMBOOK_LINES at random, so repeat followers don't get the same sentence.
 # Custom booking lines for tours (Ling 11 Dec 15:47): describe the trip and the planning it saves first, then the link. Facts only from the Klook product page.
 DMBOOK_CUSTOM={
+ "osaka-winter-drives-with-kids.html":["If Hirakata is the one: you can get the park entry e-ticket in English before you go. It's on Klook here if it helps:"],
+ "tokyo-winter-drives-fuji-hakone-nikko.html":["If you'd rather not drive the Fuji day yourself: there are Mt Fuji day tours from Tokyo, book once the forecast looks clearer. It's on Klook here if it helps:"],
  "osaka-winter-drives-kobe-omihachiman-nara.html":["If Kobe is the one: you can get the Rokkosan Snow Park ticket ahead, with a sled, ski or snowboard rental plan included. It's on Klook here if it helps:"],
  "ice-fishing-near-sapporo-wakasagi.html":["If you'd rather not sort transport and gear: there's a half-day ice fishing tour with hotel pick-up in Sapporo, a tent on the ice, a guide, and your catch fried as tempura on the spot. It's on Klook here if it helps:"],
  "sapporo-teine-ski-snowboard-or-sled.html":["If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:"],
@@ -1443,6 +1445,8 @@ DMBOOK={
  "sapporo-teine-ski-snowboard-or-sled.html":("a Teine ski day","https://klook.tpx.lu/Z8XaHKfv"),
  "ice-fishing-near-sapporo-wakasagi.html":("an ice fishing half-day","https://klook.tpx.lu/dpLazXVx"),
  "osaka-winter-drives-kobe-omihachiman-nara.html":("a Rokko Snow Park ticket","https://klook.tpx.lu/GzGQ8R6Y"),
+ "osaka-winter-drives-with-kids.html":("Hirakata Park e-tickets","https://klook.tpx.lu/yzv99Uz1"),
+ "tokyo-winter-drives-fuji-hakone-nikko.html":("a Mt Fuji day tour","https://klook.tpx.lu/JvSsmMdx"),
  "asahiyama-zoo-in-winter-from-sapporo.html":("the penguin zoo + Blue Pond day tour","https://klook.tpx.lu/aFC9Hrzb"),
  "furano-in-winter-from-sapporo.html":("the Furano + Biei winter day tour","https://klook.tpx.lu/aFC9Hrzb"),
  "sapporo-winter-day-trips-to-book.html":("the penguins + Blue Pond day tour","https://klook.tpx.lu/aFC9Hrzb"),
