@@ -695,3 +695,8 @@ Fix for Ling's pipeline: send the video files inside the kit (zip had none).
 
 ## HUMAN-PACED AUTO REPLY (Ling 14 Dec 08:32)
 n8n qFv4OoQMfBe0PVat now: DM keyword -> mark_seen (2-5 s) -> wait 30-60 s -> 2-3 messages with typing_on 3-6 s each: (1) greeting "thanks for the message" + guide title + link, (2) light hint (+ Hokkaido planner / ice fishing line), (3) soft booking line + open-offer closer. Comment keyword -> wait 30-60 s -> the ONE private reply Instagram allows per comment (can't split; more only after they reply). Sends run in parallel; schedule changed to every 3 min so a run with delays (~100 s) never overlaps the next (overlap = staticData not saved = double send).
+
+## 14 Dec 09:01 Ling
+- FB: keep posting in the daytime too ("FB 白天也发") → nightly proposal #4 (hold daytime FB Reels for the evening) REJECTED. Don't re-propose.
+- Planner: Ling asks if planner Reels help and how to adjust. Data 14 Dec: 5 planner_screen Reels 161–185 views, 1.7–2.8 s watch, 0 PLANNER DMs; /plan 12 views in 7 d; 3 people stepped through (12 Dec). Adjustment (test, keeps 1 planner Reel/day): make the planner Reel as a NORMAL v3 tip Reel (real Hokkaido winter footage, 3 numbered tips from our guides, hook names the topic), and only the CTA offers the planner ("Comment DM and we'll send our free planner"), keyword PLANNER. First one in the 14 Dec new-Reels batch; mark TEST, compare with the screen-recording ones in the daily report.
+- Ling: "明天我们再看看今天这种format result如何" → 15 Dec report: compare the new formats (external videos, empty list, A-to-B, v3 planner) vs normal v3.
