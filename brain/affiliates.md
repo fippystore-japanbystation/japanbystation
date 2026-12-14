@@ -47,5 +47,6 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 
 ## Sakura Mobile (eSIM / pocket Wi-Fi) — APPROVED 14 Dec 2026 09:15 (Ling's email)
 - Direct program, dashboard p.sakuramobile.jp/login.php (username lingcwei90; Ling signs in himself, never type the password).
-- Their email: affiliate links will come in a SEPARATE email "in a few days"; do NOT use the links shown in the dashboard until then. Banners: Dashboard → Marketing Materials → Banners.
+- 14 Dec 09:17 link email arrived: https://www.sakuramobile.jp/lingcwei90-top (top page; one link). Added as 2nd option in the japan-esim-before-you-fly BOOK box. DM ESIM line stays Klook until we know Sakura's commission (check the dashboard).
+- (earlier) Their email: affiliate links will come in a SEPARATE email "in a few days"; do NOT use the links shown in the dashboard until then. Banners: Dashboard → Marketing Materials → Banners.
 - Plan once links arrive: japan-esim-before-you-fly (2nd option next to Klook eSIM, or swap if better terms) + DM booking line for ESIM; check commission/cookie in the dashboard first.
