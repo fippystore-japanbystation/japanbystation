@@ -709,3 +709,13 @@ n8n here is 2.25: a PATCH to /rest/workflows/:id only saves a DRAFT. The schedul
 
 ## JBS AI QUESTION REPLY (n8n 1YIDnDuxqTgsSAcX, 14 Dec)
 Every 3 min: Collect (comments on newest 25 posts + DMs that ask a real question and have NO keyword/DM) → Gemini (gemini-3.6-flash, Ling's existing Google Gemini credential; there is NO OpenAI credential in n8n) → Send (validates: guide_url from matched guides, confidence ≥0.8, 2–3 messages, guide link present, no honestly/in short/official, no other links, ≤1 emoji; DM threads where Ling wrote by hand in 48 h are queued). staticData: seen, queue (for Ling, show in daily report), drafts, log, dry (true = drafts only), test (inject test questions, dry). Comments: 30–60 s wait, ONE private reply + public "Good question! Sent you the details in DM". DMs: seen → 30–60 s → 2–3 messages with typing.
+
+## PINTEREST RESET (Ling 14 Dec 14:32: "你帮我做…我们已经做好的那一些都开始推。现在日本还可以开始先推几个 winter 的，但后续我就真的要开始做樱花了")
+Why: 30 days = 543 impressions, 19 engagements, 1 outbound click, 0 saves, 71 people (199 Pins, ~3 impressions/Pin, 0 followers). New account + many automated Pins in 3 weeks + guide-question titles that nobody searches.
+Rules from now (override older section-7 volume rules):
+- VOLUME: 2 runs a day (09:17, 19:17), 2 Pins per run = 4/day. Never bursts.
+- PUSH WHAT WE HAVE: Pins for our existing guides, new image + new keyword angle (a 2nd/3rd Pin for a strong guide is fine; never the same image twice).
+- SEASON MIX (moderate, never all-or-nothing): until end of Dec ~3 of 4 Pins winter (Hokkaido snow, Sapporo, Niseko, onsen, illuminations, winter day trips, New Year), 1 evergreen. Sakura starts as soon as the first SAKURA guide is live (TOPICS "SAKURA 2027"): Jan ~1 in 4, Feb ~half, Mar most. Create a board "Japan Cherry Blossom (Sakura)" when the first sakura guide is live; add it to pin/boards.json.
+- KEYWORD TITLES: start the title with what people type on Pinterest ("Hokkaido winter itinerary", "Sapporo in winter: what to do", "Japan cherry blossom spots Tokyo", "Osaka travel tips"), then the hook from the guide; ≤100 chars. Description: 2–3 natural sentences with those words + 2–3 concrete highlights from the page + 3–4 hashtags. Image text stays short (pinimg3 rules).
+- VIDEO PIN TEST: 1 a day max, from a Reel already posted on IG (hosted mp4 from reels-queue.json media / reel/out), uploaded via Pinterest's web Pin builder in the built-in browser (fetch the mp4 in page JS → File → DataTransfer into the upload input). If the upload can't be done, note why here once and stop trying.
+- Report: one short Chinese line per day (evening run) + weekly impressions/outbound clicks vs the 14 Dec baseline.
