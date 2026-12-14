@@ -1,0 +1,11 @@
+{
+ "slug": "kansai-airport-to-osaka-pick-by-hotel",
+ "spec": "reel/specs/kansai-airport-to-osaka-pick-by-hotel.json",
+ "video": "reel/out/kansai-airport-to-osaka-pick-by-hotel.mp4",
+ "why_in_set": "v3 run 14 Dec ~21:00 MYT: Osaka first-trip price/time choice (like Narita ¥1,276/¥2,470/¥3,140, 1,119 views); not booking-type; page kansai-airport-to-osaka extended (4 'catch people out' sections)",
+ "judge": {
+  "J1 visuals match each sentence (plane landing for 'landing at Kansai Airport', KIX Terminal 2 building, Nankai trains at Kansai Airport Station, Rapi:t, Nankai Namba platforms, Dotonbori canal, plain-livery Haruka 281s (no Hello Kitty wraps), Tennoji Station + Abeno Harukas, Osaka Station crossing, AEROPLAZA bus stop + footbridge, T2/AEROPLAZA sign at the station concourse)": {"pass": true, "why": "checked frames at 0.3/1.5/3/5/9/18.5/22/27/34.5/37.5/39.5/41/44/47/49.5/52/54.5 s; Pexels pink plane (looked like a Vietnamese airport/livery) dropped; plane clip is a generic JAL landing, no place shown"},
+  "J2 facts checked this run": {"pass": true, "why": "Nankai Rapi:t page (¥700 seat, 34 min), Ekitan Rapi:t guide (¥970 base, IC pays base fare only), Kansai Airport access-by-train page (43/30/50 min, T2 shuttle 7–9 min to AEROPLAZA), JR-WEST HARUKA One-way Ticket page (foreign temporary visitors, sold online/overseas only; price not quoted because it changed 1 Nov 2026); brain/facts.md 2026-12-14"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "Osaka Station crossing clip: pedestrians at mid distance, small faces; station concourse photo: one person from behind; no children; Osaka crossing b-copy with closer walkers removed from the ending"}
+ }
+}

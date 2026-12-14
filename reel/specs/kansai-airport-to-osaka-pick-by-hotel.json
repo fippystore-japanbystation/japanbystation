@@ -1,0 +1,228 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "kansai-airport-to-osaka-pick-by-hotel",
+ "keyword": "AIRPORT",
+ "guide": "kansai-airport-to-osaka",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "Airport Express",
+  "Haruka",
+  "Terminal 2"
+ ],
+ "pronounce": [
+  "Nankai",
+  "Namba",
+  "Umeda",
+  "Tennoji",
+  "Shin-Osaka",
+  "Osaka",
+  "Kansai"
+ ],
+ "promise": "Kansai Airport to Osaka by hotel area: (1) Namba: Nankai Airport Express, base fare ¥970, ~43 min, tap an IC card; Rapi:t only 4–9 min faster (34/39 min) and adds a ¥700 seat charge (Nankai official) → only for big suitcases / a guaranteed seat. (2) Umeda, Tennoji, Shin-Osaka: JR Haruka, no change, Tennoji 30 min, Shin-Osaka 50, stops at Osaka Station; foreign passport holders: HARUKA One-way Ticket sold online before arrival, not in Japan (westjr.co.jp). (3) Terminal 2 has no station: free shuttle bus to AEROPLAZA 7–9 min, then walk to Kansai Airport Station (kansai-airport.or.jp) → allow ~15 min. All checked 14 Dec 2026 (brain/facts.md).",
+ "hook_type": "QUESTION → DO THIS (v3)",
+ "opening_type": "a plain question",
+ "series": "Osaka first trip",
+ "hook": {
+  "tag": "OSAKA FIRST TRIP",
+  "lines": [
+   "Kansai Airport to Osaka:",
+   "pick your train",
+   "by your hotel"
+  ]
+ },
+ "cover": {
+  "title": "Kansai Airport to Osaka:|pick your [train]|by your hotel",
+  "category": "OSAKA FIRST TRIP",
+  "color": "sky",
+  "clip": "kx2_rapit.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_kx_jal.mp4",
+     1.0
+    ],
+    [
+     "kx2_t2b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at Kansai Airport? Pick your train by your hotel.",
+     "Landing at Kansai Airport? Pick your train by your hotel."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kx2_nankai_plat.jpg"
+    ],
+    [
+     "kx2_station.jpg"
+    ],
+    [
+     "kx2_rapit.jpg"
+    ],
+    [
+     "kx2_namba_plat.jpg"
+    ],
+    [
+     "v_kx_dtbv.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "One: staying in Namba? Take Nankai's Airport Express.",
+     "One: staying in Namba? Take Nankai's Airport Express."
+    ],
+    [
+     "It's nine hundred and seventy yen, about forty-three minutes, and you just tap your I C card.",
+     "It's ¥970, about 43 minutes, and you just tap your IC card."
+    ],
+    [
+     "The Rah-peet is only four to nine minutes faster, and adds a seven-hundred-yen seat.",
+     "The Rapi:t is only 4 to 9 minutes faster, and adds a ¥700 seat."
+    ],
+    [
+     "Pay for it only if you have big suitcases and want a seat for sure.",
+     "Pay for it only if you have big suitcases and want a seat for sure."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Namba: Airport Express",
+    "small": "¥970, 43 min, tap your IC card"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kx2_281_2017.jpg"
+    ],
+    [
+     "kx2_tennoji_night.jpg"
+    ],
+    [
+     "v_kx_osk.mp4",
+     0.0
+    ],
+    [
+     "kx2_haruka_shinosaka.jpg"
+    ],
+    [
+     "kx2_281_2008.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: staying in Umeda, Tennoji or Shin-Osaka? Take the J R Haruka.",
+     "Two: staying in Umeda, Tennoji or Shin-Osaka? Take the JR Haruka."
+    ],
+    [
+     "There's no change: thirty minutes to Tennoji, fifty to Shin-Osaka, and it stops at Osaka Station too.",
+     "There's no change: 30 minutes to Tennoji, 50 to Shin-Osaka, and it stops at Osaka Station too."
+    ],
+    [
+     "With a foreign passport, buy the cheaper Haruka ticket online before you fly.",
+     "With a foreign passport, buy the cheaper HARUKA ticket online before you fly."
+    ],
+    [
+     "It isn't sold once you're in Japan.",
+     "It isn't sold once you're in Japan."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Umeda, Tennoji: JR Haruka",
+    "small": "no change, Tennoji 30 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_kx_jal_b.mp4",
+     0.0
+    ],
+    [
+     "kx2_aero_busstop.jpg"
+    ],
+    [
+     "kx2_aero_bridge.jpg"
+    ],
+    [
+     "kx2_gates.jpg"
+    ],
+    [
+     "kx2_jrplat.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: landing at Terminal 2? There's no train station there.",
+     "Three: landing at Terminal 2? There's no train station there."
+    ],
+    [
+     "Take the free shuttle bus to the Aero Plaza. It takes seven to nine minutes.",
+     "Take the free shuttle bus to the AEROPLAZA. It takes 7 to 9 minutes."
+    ],
+    [
+     "Then walk across to Kansai Airport Station.",
+     "Then walk across to Kansai Airport Station."
+    ],
+    [
+     "Add about fifteen minutes before a reserved seat.",
+     "Add about 15 minutes before a reserved seat."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Terminal 2: bus first",
+    "small": "free shuttle, 7–9 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_kx_dtbv_b.mp4",
+     0.0
+    ],
+    [
+     "kx2_plat1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kansai Airport guide.",
+     "Comment DM for our full Kansai Airport guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kansai Airport to Osaka: pick your train by your hotel 🚆✈️\nOsaka first trip\n\n1️⃣ Staying in Namba? Nankai Airport Express\n¥970, about 43 minutes, just tap your IC card. The Rapi:t is only 4–9 minutes faster and adds a ¥700 seat charge. Worth it only with big suitcases or if you want a seat for sure.\n\n2️⃣ Umeda, Tennoji or Shin-Osaka? JR Haruka\nNo change: about 30 minutes to Tennoji, 50 to Shin-Osaka, and it stops at Osaka Station too. With a foreign passport, buy the cheaper HARUKA one-way ticket online before you fly. It isn't sold once you're in Japan.\n\n3️⃣ Landing at Terminal 2? Bus first\nThere's no station at Terminal 2. Take the free shuttle bus to the AEROPLAZA (7–9 minutes), then walk to Kansai Airport Station. Add about 15 minutes before a reserved seat.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Kansai Airport guide (Rapi:t seat tips, the slow-but-simple JR Airport Rapid, the Universal Studios route and a sunset one stop from the airport).\n➕ Follow us for more Osaka tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Niiryoku2910 (CC BY-SA 4.0), airlines470 (CC BY-SA 2.0), MaedaAkihiko (CC0, CC BY-SA 4.0), kazokuda (CC0), Sui-setz (public domain), そらみみ Soramimi (CC BY-SA 4.0), Cheng-en Cheng (CC BY-SA 2.0), Kirakirameister (CC BY-SA 3.0), もんじゃ (CC BY-SA 4.0), TKdows 2026 (CC0).\n\n#KansaiAirport #Osaka #Namba #OsakaTravel #JapanTrains",
+ "speed": 1.1,
+ "sharp_fit": true
+}
