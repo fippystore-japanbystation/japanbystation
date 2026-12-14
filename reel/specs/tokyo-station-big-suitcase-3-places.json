@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-station-big-suitcase-3-places",
+ "keyword": "GRANSTA",
+ "guide": "tokyo-station-coin-lockers",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "40",
+  "book",
+  "hotel"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Suica"
+ ],
+ "promise": "Tokyo Station with a big suitcase: (1) the biggest locker room, B1 inside the gates by GRANSTA, has 728 small, 152 medium and only 40 large lockers; L about ¥900–1,000 a day; most touch-panel lockers take Suica/PASMO and the card is the key (JRE Media article 680, updated 20 Oct 2025; jasumo.com 2 Dec 2026). (2) Multi ecube lockers: book up to a month ahead, ¥500 booking fee; live availability; M/L +¥100–200 in busy periods (JRE Media 680; MATCHA 25733). (3) Same-day delivery to the hotel: book by 9:30, drop in the locker by 11:00, at the hotel by 18:00; ¥2,500/2,600/2,700 (S/M/L, campaign price) for Tokyo 23 wards + Urayasu (MATCHA 25733, JRE Media 4630 via our guide). Checked 14 Dec 2026.",
+ "hook_type": "QUESTION → 3 PLACES (v3)",
+ "opening_type": "a question",
+ "series": "Tokyo first trip",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "Big suitcase at",
+   "Tokyo Station?",
+   "3 places it can wait"
+  ]
+ },
+ "cover": {
+  "title": "Big suitcase at|Tokyo Station?|3 places it can [wait]",
+  "category": "TOKYO FIRST TRIP",
+  "color": "sky",
+  "clip": "tl_v_dome.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tl_v_dome.mp4"
+    ],
+    [
+     "tl_v_lug.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Big suitcase at Tokyo Station? Three places it can wait.",
+     "Big suitcase at Tokyo Station? 3 places it can wait."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tl_gr1.jpg"
+    ],
+    [
+     "tl_gr2.jpg"
+    ],
+    [
+     "tl_hay2.jpg"
+    ],
+    [
+     "tl_suica.jpg"
+    ],
+    [
+     "tl_conv.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the big locker room on B1, by GRANSTA.",
+     "One: the big locker room on B1, by GRANSTA."
+    ],
+    [
+     "It's inside the gates: over nine hundred lockers, but only forty fit a big suitcase.",
+     "It's inside the gates: over 900 lockers, but only 40 fit a big suitcase."
+    ],
+    [
+     "A large one is about nine hundred to a thousand yen a day, and most take Suica.",
+     "A large one is about ¥900–1,000 a day, and most take Suica."
+    ],
+    [
+     "On busy days they can be gone by late morning, so drop the case early.",
+     "On busy days they can be gone by late morning, so drop the case early."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Big lockers: B1 by GRANSTA",
+    "small": "only 40 of 900+ fit a big case"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tl_v_phone.mp4"
+    ],
+    [
+     "tl_hay3.jpg"
+    ],
+    [
+     "tl_ocampo.jpg"
+    ],
+    [
+     "tl_hay1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book a locker before you arrive.",
+     "Two: book a locker before you arrive."
+    ],
+    [
+     "Multi e cube lockers can be booked up to a month ahead, for five hundred yen plus the locker fee.",
+     "Multi ecube lockers can be booked up to a month ahead, for ¥500 plus the locker fee."
+    ],
+    [
+     "Their site shows which lockers are free right now, no sign-up.",
+     "Their site shows which lockers are free right now, no sign-up."
+    ],
+    [
+     "In busy seasons, medium and large cost up to two hundred yen more.",
+     "In busy seasons, medium and large cost up to ¥200 more."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Book a locker ahead",
+    "small": "¥500, up to a month ahead"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tl_v_maru.mp4"
+    ],
+    [
+     "tl_lobby.jpg"
+    ],
+    [
+     "tl_lobbyb.jpg"
+    ],
+    [
+     "tl_v_plaza.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: or send the case to your hotel.",
+     "Three: or send the case to your hotel."
+    ],
+    [
+     "Book by nine thirty a m, drop it in the locker by eleven, and it's at your hotel by six p m.",
+     "Book by 9:30 am, drop it in the locker by 11:00, and it's at your hotel by 6 pm."
+    ],
+    [
+     "It's about two thousand five hundred yen, for hotels in Tokyo's twenty-three wards.",
+     "It's about ¥2,500, for hotels in Tokyo's 23 wards."
+    ],
+    [
+     "Then you walk out and see Tokyo with nothing to pull.",
+     "Then you walk out and see Tokyo with nothing to pull."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Send it to your hotel",
+    "small": "drop by 11:00, there by 6 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tl_v_night.mp4"
+    ],
+    [
+     "tl_v_domeb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo Station luggage guide.",
+     "Comment DM for our full Tokyo Station luggage guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Big suitcase at Tokyo Station? 3 places it can wait 🧳🚉\nTokyo first trip\n\n1️⃣ The big locker room on B1, by GRANSTA\nInside the gates, over 900 lockers, but only 40 take a big suitcase. A large one is about ¥900–1,000 a day, and most take Suica (your card is the key). On busy days they can be gone by late morning, so drop the case early.\n\n2️⃣ Book a locker before you arrive\nMulti ecube lockers can be booked up to a month ahead for ¥500 plus the locker fee, and their site shows which lockers are free right now, no sign-up. Medium and large cost ¥100–200 more in busy seasons.\n\n3️⃣ Or send the case to your hotel\nBook by 9:30, drop it in the locker by 11:00, and it's at your hotel by 18:00. About ¥2,500 for hotels in Tokyo's 23 wards.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Tokyo Station luggage guide (the quieter locker banks, the staffed counter for several nights, which transfer gates have no lift, and the big-suitcase rule on the bullet train).\n➕ Follow us for more Tokyo tips.\n\n🎥📷 Video clips and photos: Pexels. 📷 Photos via Wikimedia Commons: Mister0124 (CC BY-SA 4.0), mrhayata (CC BY-SA 2.0), sodai gomi (CC BY 2.0), Crispin Semmens (CC BY-SA 2.0), Michael Ocampo (CC BY 2.0).\n\n#TokyoStation #Tokyo #TokyoTravel #JapanTravelTips #JapanTravel"
+}

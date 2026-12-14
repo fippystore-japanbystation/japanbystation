@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-station-big-suitcase-3-places",
+ "spec": "reel/specs/tokyo-station-big-suitcase-3-places.json",
+ "video": "reel/out/tokyo-station-big-suitcase-3-places.mp4",
+ "why_in_set": "v3 run 14 Dec ~10:00 MYT: Tokyo practical pain (big suitcase, only 40 large lockers), page tokyo-station-coin-lockers, keyword GRANSTA",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: Tokyo Station Marunouchi dome interior (hook) + suitcases rolling (feet only); GRANSTA underground north gates + GRANSTA concourse under the B1/GRANSTA lines; locker corridor (mrhayata, Tokyo) under the 900/40 line; Suica locker under the price/Suica line; JR coin-locker row under 'gone by late morning'; phone under 'book a locker'; locker corridor + open locker with bags under Multi ecube lines; Tokyo Station Marunouchi front under 'send the case'; Tokyo hotel lobby under the hotel lines; station plaza under 'nothing to pull'; Tokyo Station at night in the ending."
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "JRE Media article 680 (locker counts B1 GRANSTA S728 M152 L40, prices SS ¥300 / S ¥500 / M ¥700–800 / L ¥900–1,000, Multi ecube +¥100–200 busy periods, booking up to a month ahead), jasumo.com 2 Dec 2026 (same counts and prices, ¥500 booking fee), MATCHA 25733 (same-day hotel delivery: book by 9:30, drop 2:05–11:00, hotel by 18:00, ¥2,500/2,600/2,700 Tokyo, ¥500 booking fee, 23 wards + Urayasu)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds mid-distance only; suitcase clip shows legs only; hay1 cropped to the lockers (people removed); hotel receptionist clip (identifiable) and the woman-at-locker photo not used"
+  }
+ }
+}

@@ -444,6 +444,7 @@ BOOK={
 
  "kansai-airport-to-kyoto.html":[("HARUKA tickets on Klook","Buy online and pick up at the airport, or just use the ticket machines at Kansai Airport station.",_KS("haruka")),
    ("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
+ "tokyo-station-coin-lockers.html":[("Narita or Haneda airport transfers on Klook","A car from the airport straight to your hotel, so the big case never needs a locker at all.",_KS("tokyo airport transfer")),("Narita Express (N'EX) tickets on Klook","If you are coming in from Narita: a reserved seat with luggage space, arriving on the underground platforms where the quieter B4 lockers are.",_KS("narita express")),("Japan eSIM on Klook","Check live locker availability and book the hotel delivery from the platform.",_KS("japan esim"))],
  "tokyo-airport-which-train.html":[("Narita Express (N'EX) tickets on Klook","Handy if you want a reserved seat sorted before you land.",_KS("narita express")),
    ("Keisei Skyliner tickets on Klook","The fastest train from Narita to Ueno.",_KS("skyliner")),
    ("Japan eSIM on Klook","Set it up before you fly so maps work the moment you land.",_KS("japan esim"))],
