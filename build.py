@@ -160,7 +160,7 @@ HANDFAQ={"namba.html":[
 ]}
 _NAMBA_FAQ='<section class="wrap sec faq" aria-labelledby="h-faq"><h2 id="h-faq">Quick answers</h2>'+''.join(f'<details><summary>{html.escape(q)}</summary><p>{a}</p></details>' for q,a in HANDFAQ["namba.html"])+'</section>'
 pages["namba.html"]=(head("Things to Do Near Namba Station, Osaka: All Walkable","From Namba Station Exit 14, Dotonbori is 3–5 minutes on foot, Kuromon Market about 8, and the Shinsaibashi-suji arcade starts right at the canal."),"city-osaka",relink(body_of("namba.html")).replace('<div class="wrap"><section class="more"',_NAMBA_FAQ+'<div class="wrap"><section class="more"',1))
-pages["kansai-airport-to-osaka.html"]=(head("Kansai Airport to Osaka: Which Train for Your Hotel","Namba: Nankai rapi:t, 34–39 min, ¥970 + ¥700 seat. Osaka Station (Umeda): JR Haruka direct, 45–50 min. Tennoji: Haruka, 30 min, ¥1,820. Terminal 2: shuttle bus first. Pick by hotel."),"city-osaka",relink(body_of("kansai-airport-to-osaka.html")))
+pages["kansai-airport-to-osaka.html"]=(head("Kansai Airport to Osaka: Which Train for Your Hotel","Namba: Nankai Airport Express, ¥970, 43 min. Umeda, Tennoji, Shin-Osaka: JR Haruka, no change. Terminal 2: shuttle bus first."),"city-osaka",relink(body_of("kansai-airport-to-osaka.html")))
 # ---- Home
 import re as _re
 home=open(os.path.join(HERE,"home.html")).read()
