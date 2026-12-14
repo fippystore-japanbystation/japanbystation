@@ -1,0 +1,209 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-beer-museum-which-ticket",
+ "keyword": "BEER",
+ "guide": "sapporo-beer-museum-and-beer-garden",
+ "music": "m_petals.mp3",
+ "emph": [
+  "¥1,000",
+  "Sapporo Classic",
+  "lamb"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Kaitakushikan"
+ ],
+ "promise": "Sapporo Beer Museum after the July 2026 renewal: (1) self-guided entry ¥1,000 with an audio guide in 5 languages incl. English at 15 points; the ¥2,000 guided tour is about 55 min with 2 beers (Walkerplus 1408325, LIVE JAPAN a1000630, read 14 Dec 2026); museum 11:00–18:00. (2) Tasting hall 11:00–18:30: Sapporo Classic / Black Label ¥450, Kaitakushi ¥550, 3-beer set ¥1,200, up to 30 min, under-20s can't drink (Walkerplus); Sapporo Classic is sold only in Hokkaido (Hokkaido Shimbun 831552). (3) Kaitakushikan winter courses from 1 Dec: 120 min all-you-can-eat, 'Teiban' ¥4,500 / ¥5,000 / ¥8,000, drinks ¥2,000 extra, whole group same course, 11:30–21:00, closed 31 Dec (sapporobiergarten-kaitakushikan.com/course, read 14 Dec 2026).",
+ "hook_type": "PROBLEM → DO THIS (v3)",
+ "opening_type": "a change people don't know about",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo Beer Museum",
+   "isn't free anymore:",
+   "do it like this"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo [Beer Museum]|isn't free anymore:|do it like this",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sun",
+  "clip": "bm_erm.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "bm_v_snow40.mp4"
+    ],
+    [
+     "bm_erm.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Beer Museum isn't free anymore. Do it like this.",
+     "Sapporo Beer Museum isn't free anymore. Do it like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "bm_bm.jpg"
+    ],
+    [
+     "bm_bm8.jpg"
+    ],
+    [
+     "bm_aj_exh.jpg"
+    ],
+    [
+     "bm_bmn.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the thousand-yen ticket is enough.",
+     "One: the ¥1,000 ticket is enough."
+    ],
+    [
+     "Since July, entry is a thousand yen, with an English audio guide at fifteen stops.",
+     "Since July, entry is ¥1,000, with an English audio guide at 15 stops."
+    ],
+    [
+     "The two-thousand-yen guided tour takes about an hour and comes with two beers.",
+     "The ¥2,000 guided tour takes about an hour and comes with 2 beers."
+    ],
+    [
+     "Just want a look and a taste? Skip the tour and buy beer instead.",
+     "Just want a look and a taste? Skip the tour and buy beer instead."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Take the ¥1,000 ticket",
+    "small": "English audio guide, open 11:00–18:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "bm_aj_taste_top.jpg"
+    ],
+    [
+     "bm_v_pour.mp4"
+    ],
+    [
+     "bm_classic.jpg"
+    ],
+    [
+     "bm_v_pour_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: buy your beer in the tasting hall.",
+     "Two: buy your beer in the tasting hall."
+    ],
+    [
+     "A set of three beers is twelve hundred yen.",
+     "A set of 3 beers is ¥1,200."
+    ],
+    [
+     "Order Sapporo Classic: it's only sold in Hokkaido.",
+     "Order Sapporo Classic: it's only sold in Hokkaido."
+    ],
+    [
+     "Seats are limited to thirty minutes, and you must be twenty to drink.",
+     "Seats are limited to 30 minutes, and you must be 20 to drink."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tasting hall: 3 beers ¥1,200",
+    "small": "try Sapporo Classic, Hokkaido only"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "bm_kz.jpg"
+    ],
+    [
+     "bm_pel.jpg"
+    ],
+    [
+     "bm_ghdish.jpg"
+    ],
+    [
+     "bm_v_snow42.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: book lamb barbecue next door for dinner.",
+     "Three: book lamb barbecue next door for dinner."
+    ],
+    [
+     "At Kaitakushikan, the brick hall, it's two hours of all-you-can-eat lamb from four thousand five hundred yen.",
+     "At Kaitakushikan, the brick hall, it's 2 hours of all-you-can-eat lamb from ¥4,500."
+    ],
+    [
+     "Everyone at the table orders the same course, and drinks are extra.",
+     "Everyone at the table orders the same course, and drinks are extra."
+    ],
+    [
+     "It's closed on December thirty-first, so pick another night.",
+     "It's closed on December 31, so pick another night."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Lamb BBQ dinner next door",
+    "small": "120 min, from ¥4,500"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "bm_v_snow41.mp4"
+    ],
+    [
+     "bm_aj_fac.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo Beer Museum guide.",
+     "Comment DM for our full Sapporo Beer Museum guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Beer Museum isn't free anymore: do it like this 🍺❄️\nHokkaido this winter\n\n1️⃣ The ¥1,000 ticket is enough\nSince July 2026 entry is ¥1,000, with an English audio guide at 15 stops (11:00–18:00). The ¥2,000 guided tour takes about an hour and comes with 2 beers. Just want a look and a taste? Skip the tour and buy beer instead.\n\n2️⃣ Buy your beer in the tasting hall\nA set of 3 beers is ¥1,200 (about ¥450 a glass). Order Sapporo Classic: it's only sold in Hokkaido. Seats are limited to 30 minutes, and you must be 20 to drink.\n\n3️⃣ Book lamb BBQ next door for dinner\nKaitakushikan, the brick hall, does 2 hours of all-you-can-eat lamb from ¥4,500. Everyone at the table orders the same course, and drinks are extra. Closed on 31 December.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo Beer Museum guide (the bus from Sapporo Station, how to book the guided tour, the bigger lamb courses and the crab add-on you must book a day ahead).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Ermell (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), Adam Jones (CC BY-SA 2.0), Ninosan (CC0), Kzaral (CC BY 2.0), pelican (CC BY-SA 2.0), Douglas Perkins (CC0), Sgroey (CC BY-SA 4.0).\n\n#Sapporo #Hokkaido #SapporoBeer #JapanWinter #HokkaidoTravel"
+}

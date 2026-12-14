@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-beer-museum-which-ticket",
+ "spec": "reel/specs/sapporo-beer-museum-which-ticket.json",
+ "video": "reel/out/sapporo-beer-museum-which-ticket.mp4",
+ "why_in_set": "v3 run 14 Dec ~16:00 MYT: Hokkaido winter, new angle (museum no longer free since July 2026: which ticket, tasting hall, lamb dinner next door), page sapporo-beer-museum-and-beer-garden (13 Dec, gives bus 188, Perfect Tour, Poplar Hall reopening, crab add-on, booking rules beyond the Reel), keyword BEER",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "checked every 2 s: snowy Sapporo night street (Pexels 31150440) + the museum's red-brick facade at night under the hook; facade (day) under 'the ¥1,000 ticket'; museum interior hall + exhibition panels under entry/audio guide/tour lines; tasting-hall beer-bottle chandeliers under 'tasting hall'; beer pouring (Pexels 2356468, two offsets) under the 3-beer set and the seat/age line; Sapporo Classic can under 'Order Sapporo Classic'; Sapporo Beer Garden brick buildings + chimney at night under 'lamb barbecue next door'; lamb on the domed grill + raw jingisukan plate under the course lines; snowy Sapporo night under 'pick another night'; snowy street + museum chimney in the ending"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Walkerplus 1408325 (¥1,000/¥2,000, audio guide languages + 15 points, ~55 min tour with 2 beers, hours, tasting prices, 3-beer ¥1,200, 30 min, under-20), LIVE JAPAN a1000630 (English audio guide, fees), Hokkaido Shimbun 831552 (Classic Hokkaido-only), Kaitakushikan official course page read 14 Dec (120 min, ¥4,500 / ¥5,000 / ¥8,000, drinks extra, same course for the group, closed 31 Dec). Tour language not claimed (could not re-check: official museum site in maintenance)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "tasting-room photo cropped to the chandeliers (seated guests removed); one visitor seen from behind at mid distance in the exhibition; grill photo shows hands only; street video has cars, no faces"
+  }
+ }
+}
