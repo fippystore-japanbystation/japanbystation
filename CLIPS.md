@@ -1279,3 +1279,16 @@ UMEDA SKY BUILDING (Commons, 12 Dec, umeda-sky-building-from-osaka-station): Ume
 - nijo-castle-kyoto-hours-tickets: Kyoto, castello nijo, porta karamon, 01.jpg · Sailko · CC BY 3.0
 - nijo-castle-kyoto-hours-tickets: Ninomaru Garden of Nijo Castle 2.JPG · そらみみ (Soramimi) · CC BY-SA 4.0
 - nijo-castle-kyoto-hours-tickets: Nijo-jo Ninomaru-goten 2009.jpg · Wiiii · CC BY-SA 3.0
+- abashiri-drift-ice-cruise-aurora (hero): Hokkaido-Abashiri Drift Icebreaker Ship Aurora-xl.jpg · kkawamura · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Hokkaido-Abashiri_Drift_Icebreaker_Ship_Aurora-xl.jpg
+- abashiri-drift-ice-cruise-aurora: Ryuhyo abashiri oki.JPG · Muramasa (ja) · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Ryuhyo_abashiri_oki.JPG
+- abashiri-drift-ice-cruise-aurora: Abashiri Michinoeki05.JPG · 221.20 · public domain · https://commons.wikimedia.org/wiki/File:Abashiri_Michinoeki05.JPG
+- abashiri-drift-ice-cruise-aurora: Aboard Aurora Icebreaker at Sea of Okhost.jpg · Lkj12344321 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Aboard_Aurora_Icebreaker_at_Sea_of_Okhost.jpg
+- meiji-jingu-harajuku-hours-how-long (hero): Meiji-jingu Torii 1.jpg · Zairon · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Meiji-jingu_Torii_1.jpg
+- meiji-jingu-harajuku-hours-how-long: Meiji Jingu Shrine @ Yoyogi (11931297683).jpg · Guilhem Vellut · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Shrine_@_Yoyogi_(11931297683).jpg
+- meiji-jingu-harajuku-hours-how-long: Meiji Jingu sake barrels 2016-12-04.jpg · Ilkka Simomaa · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Meiji_Jingu_sake_barrels_2016-12-04.jpg
+- meiji-jingu-harajuku-hours-how-long: Takeshita Street in December 2018.jpg · Intforce · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Takeshita_Street_in_December_2018.jpg
+- meiji-jingu-harajuku-hours-how-long: Japanese pan fried gyoza.jpg · Adryan R. Villanueva · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Japanese_pan_fried_gyoza.jpg
+- ginkakuji-philosophers-path-winter (hero): Ginkakuji temple in snow - Feb 14, 2014 (1).jpg · Norihiro Kataoka · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Ginkakuji_temple_in_snow_-_Feb_14,_2014_(1).jpg
+- ginkakuji-philosophers-path-winter: Philosopher’s Walk and Biwako Canal from Ginkakujibashi Bridge.JPG · そらみみ · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Philosopher%E2%80%99s_Walk_and_Biwako_Canal_from_Ginkakujibashi_Bridge.JPG
+- ginkakuji-philosophers-path-winter: Gate, Hōnen-in temple, Kyoto - Oct 14, 2016.jpg · Tetsuhiro Terada · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Gate,_H%C5%8Dnen-in_temple,_Kyoto_-_Oct_14,_2016.jpg
+- ginkakuji-philosophers-path-winter: View of Ginshadan, Kogetsudai and the Silver Pavilion, Ginkaku-ji, Kyoto, 2016.jpg · DimiTalen · CC0 · https://commons.wikimedia.org/wiki/File:View_of_Ginshadan,_Kogetsudai_and_the_Silver_Pavilion,_Ginkaku-ji,_Kyoto,_2016.jpg
