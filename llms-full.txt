@@ -19756,7 +19756,7 @@ URL: https://japanbystation.com/kansai-airport-to-osaka
 City: Osaka · Facts checked: 2026-11-22
 
 The short version: Nankai trains go to Namba. JR trains go to Tennoji, Osaka Station and Shin-Osaka. Both leave from Kansai Airport Station, across the walkway from Terminal 1 (Terminal 2 passengers take a shuttle bus first). Choose by where you're sleeping.
-Times from Kansai Airport's official access page · checked 22 November 2026
+Times from Kansai Airport's official access page · checked 22 November 2026 · fares re-checked 14 December 2026
 Which train for your hotel
 To NambaNankai Rapi:t
 34–39 min
@@ -19769,7 +19769,7 @@ about ¥970The best value if you're travelling light.
 To TennojiJR Haruka
 30 min
 Reserved and unreserved cars. Also stops at Osaka Station and Shin-Osaka.
-about ¥1,840Base fare plus the unreserved express charge.
+¥1,820 unreservedBase fare plus the unreserved express charge.
 To Osaka Station (Umeda)JR Haruka
 45–50 min
 Direct, no change. Haruka now stops at Osaka Station, on the underground platforms by the West Gate: which side of the station for your hotel.
@@ -19783,6 +19783,18 @@ To Shin-OsakaJR Haruka
 For a bullet train connection, stay on Haruka to the end of its Osaka stops.
 check fare
 Going straight to Universal Studios?Take the JR Airport Rapid to Nishikujo and change to the line for Universal City, 65–75 minutes in total. Or take the direct airport bus, about 50–70 minutes.
+Before you pick a train: 4 things that catch people out
+1. Namba: the Airport Express is usually enough
+Nankai's Airport Express costs the base fare only, ¥970, and takes about 43 minutes to Namba. There's no seat to book: tap an IC card (ICOCA, or a Suica from Tokyo) at the gate and get on. The Rapi:t is only 4 to 9 minutes faster (34 minutes for the α, 39 for the β) and adds a reserved-seat charge of ¥700 (Super Seat ¥910).
+The Rapi:t is worth it when you have big suitcases and want a guaranteed seat with luggage racks. Heads-up: your IC card only pays the ¥970 fare, not the seat charge. Buy the seat at the machine or ticket office first; bought on board it costs ¥300 more, and Nankai's online ticketless service takes ¥150 off.
+2. Umeda, Tennoji or Shin-Osaka: the Haruka, with no change
+JR's Haruka takes about 30 minutes to Tennoji, 45–50 to Osaka Station and 50 to Shin-Osaka. The regular unreserved fare to Tennoji is ¥1,820 (¥1,060 fare + ¥760 express charge).
+With a foreign passport and a temporary-visitor stamp, the discounted HARUKA One-way Ticket is cheaper. It's sold only before you arrive (online through JR-WEST or an overseas travel agency, not in Japan); you collect it at a station machine with your passport and the card you paid with. JR West changed its prices for tickets sold from 1 November 2026, so check the current price on the JR-WEST page when you book.
+3. Terminal 2: take the shuttle bus first
+There's no train station at Terminal 2, where many low-cost flights (Peach, for example) arrive. Take the free inter-terminal shuttle bus to the AEROPLAZA, about 7–9 minutes, then walk across to Kansai Airport Station next to Terminal 1. Allow about 15 extra minutes before a reserved Rapi:t or Haruka seat.
+4. Going to Osaka Station cheaply: the JR Airport Rapid
+No seat charge and no change: about 65 minutes to Osaka Station, 45 to Tennoji. It's the slow but simple option if you're travelling light and not in a hurry; IC cards work.
+Sources: Nankai Railway Rapi:t page (seat charges, on-board +¥300, ticketless −¥150, 34 min); Ekitan Rapi:t and Haruka guides (2026: base fare ¥970, ICOCA pays the base fare only; Haruka Tennoji ¥1,060 + ¥760); Kansai Airport "Access by train" page (times, Terminal 2 shuttle 7–9 min to AEROPLAZA); JR-WEST HARUKA One-way Ticket page (who can buy, online only, price change 1 Nov 2026). Checked 14 December 2026.
 📶 Picking Nankai or JR is easier with maps working. A Japan eSIM set up before you fly works from the arrival hall.
 Sort it before you land
 Staying in Namba?Reserve your Rapi:t seat before you fly, and walk straight onto the train.
