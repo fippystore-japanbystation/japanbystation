@@ -125,6 +125,10 @@
     [
      "It's about ten minutes underground from the station, next to Odori Park and Nijo Market.",
      "It's about 10 minutes underground from the station, next to Odori Park and Nijo Market."
+    ],
+    [
+     "In a blizzard, you can walk it all underground.",
+     "In a blizzard, you can walk it all underground."
     ]
    ],
    "card": {
@@ -153,6 +157,10 @@
      "Three: Susukino, if dinner and a late drink are the point."
     ],
     [
+     "The jingisukan grills and bars are right there, about one and a half kilometres from the station.",
+     "The jingisukan grills and bars are right there, about 1.5 km from the station."
+    ],
+    [
      "It's one subway stop from Odori.",
      "It's one subway stop from Odori."
     ]
@@ -178,10 +186,6 @@
     [
      "Comment D M for our free Hokkaido trip planner.",
      "Comment DM for our free Hokkaido trip planner."
-    ],
-    [
-     "Pick your area, and it plans the whole trip.",
-     "Pick your area, and it plans the whole trip."
     ]
    ]
   }

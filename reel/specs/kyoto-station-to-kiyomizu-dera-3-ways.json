@@ -59,10 +59,10 @@
    "id": "hook",
    "clips": [
     [
-     "kz_snow.jpg"
+     "c_20666735.mp4"
     ],
     [
-     "kz_chawanzaka.jpg"
+     "kz_snow.jpg"
     ]
    ],
    "clauses": [
@@ -93,6 +93,10 @@
     [
      "Two hundred thirty yen, then about ten minutes uphill on foot.",
      "¥230, then about 10 minutes uphill on foot."
+    ],
+    [
+     "It's the route the temple itself gives first, from the bus terminal outside the Central exit.",
+     "It's the route the temple itself gives first, from the bus terminal outside the Central exit."
     ]
    ],
    "card": {
@@ -110,6 +114,9 @@
     ],
     [
      "kz_px10618948.jpg"
+    ],
+    [
+     "kz_busterm_z.jpg"
     ]
    ],
    "clauses": [
@@ -120,6 +127,10 @@
     [
      "About twelve minutes non-stop, for five hundred yen.",
      "About 12 minutes non-stop, for ¥500."
+    ],
+    [
+     "It also runs on holidays, about every seven to eight minutes in the morning.",
+     "It also runs on holidays, about every 7 to 8 minutes in the morning."
     ]
    ],
    "card": {
@@ -148,8 +159,12 @@
      "Three: the JR Nara Line and Keihan to Kiyomizu-Gojo."
     ],
     [
-     "Three hundred thirty yen, then about twenty-five minutes on foot. Good for early starts: the gates open at six.",
-     "¥330, then about 25 minutes on foot. Good for early starts: the gates open at 6."
+     "Three hundred thirty yen, then about twenty-five minutes on foot.",
+     "¥330, then about 25 minutes on foot."
+    ],
+    [
+     "Good for early starts: the gates open at six.",
+     "Good for early starts: the gates open at 6."
     ]
    ],
    "card": {
@@ -173,10 +188,6 @@
     [
      "Comment D M for our full Kiyomizu-dera guide.",
      "Comment DM for our full Kiyomizu-dera guide."
-    ],
-    [
-     "Follow for more Kyoto tips.",
-     "Follow for more Kyoto tips."
     ]
    ]
   }
