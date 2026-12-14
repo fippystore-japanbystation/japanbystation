@@ -1324,6 +1324,18 @@ for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 # n8n picks one of DMBOOK_LINES at random, so repeat followers don't get the same sentence.
 # Custom booking lines for tours (Ling 11 Dec 15:47): describe the trip and the planning it saves first, then the link. Facts only from the Klook product page.
 DMBOOK_CUSTOM={
+ "kansai-airport-to-kyoto.html":["If you're taking the HARUKA: you can buy the ticket in English before you land, so there's one less queue at the airport after a long flight. It's on Klook here if it helps:"],
+ "new-chitose-airport-to-sapporo.html":["If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:"],
+ "usj-tickets-what-to-book.html":["If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:"],
+ "japan-esim-before-you-fly.html":["If you go with an eSIM: you install it at home before you fly, and maps work the moment you land. No SIM swap and no pocket Wi-Fi to return. It's on Klook here if it helps:"],
+ "hiroshima-day-trip-from-osaka-or-kyoto.html":["If you're doing it as a day trip: you can book the Shin-Osaka to Hiroshima bullet train in English ahead and pick your train. It's on Klook here if it helps:"],
+ "hiroshima-miyajima-one-day.html":["If you're also doing Kyoto or Osaka trips: the Kansai-Hiroshima Area Pass covers the bullet train to Hiroshima and the JR ferry to Miyajima, so one pass does the whole day. It's on Klook here if it helps:"],
+ "park-hyatt-niseko-hanazono-ski-stay.html":["If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:"],
+ "tokyo-to-kyoto-osaka-shinkansen.html":["If you're taking the bullet train: you can book your Shinkansen seat in English ahead and pick your train, handy around weekends and holidays when seats go fast. It's on Klook here if it helps:"],
+ "shin-osaka-vs-osaka-station.html":["If you're taking the bullet train: you can book your Shinkansen seat in English ahead and pick your train, handy around weekends and holidays when seats go fast. It's on Klook here if it helps:"],
+ "hokkaido-rail-pass-which-one-pays.html":["If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:"],
+ "tokyo-ic-card-or-subway-pass.html":["If you'll ride the subway 4 or more times a day: the Tokyo Subway Ticket gives you unlimited Tokyo Metro and Toei rides for 24, 48 or 72 hours (not JR), and there's a QR e-ticket option. It's on Klook here if it helps:"],
+ "sapporo-in-december-2026.html":["If you want one easy day out of the city: there's a full-day tour from Sapporo with the Asahiyama Zoo, the Blue Pond, the Biei snow fields and Ningle Terrace, and the bus does the snowy roads for you. It's on Klook here if it helps:"],
  "osaka-winter-drives-with-kids.html":["If Hirakata is the one: you can get the park entry e-ticket in English before you go. It's on Klook here if it helps:"],
  "tokyo-winter-drives-fuji-hakone-nikko.html":["If you'd rather not drive the Fuji day yourself: there are Mt Fuji day tours from Tokyo, book once the forecast looks clearer. It's on Klook here if it helps:"],
  "osaka-winter-drives-kobe-omihachiman-nara.html":["If Kobe is the one: you can get the Rokkosan Snow Park ticket ahead, with a sled, ski or snowboard rental plan included. It's on Klook here if it helps:"],
@@ -1392,6 +1404,10 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "hokkaido-rail-pass-which-one-pays.html":("the Sapporo-Furano Area Pass","https://klook.tpx.lu/qqpA7lK9"),
+ "tokyo-ic-card-or-subway-pass.html":("the Tokyo Subway Ticket","https://klook.tpx.lu/rGXFlBSM"),
+ "shin-osaka-vs-osaka-station.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),
+ "sapporo-in-december-2026.html":("the penguin zoo + Blue Pond day tour","https://klook.tpx.lu/aFC9Hrzb"),
  "sapporo-where-to-stay-first-trip.html":("a room","https://expedia.com/affiliate/seFpGKP"),
  "tokyo-where-to-stay-first-trip.html":("a room","https://expedia.com/affiliate/gxL9qRg"),
  "kyoto-where-to-stay-first-trip.html":("a room","https://expedia.com/affiliate/NOe3Qyf"),
