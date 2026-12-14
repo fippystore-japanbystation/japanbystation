@@ -1,0 +1,223 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "suica-in-hokkaido-3-things",
+ "keyword": "KITACA",
+ "guide": "suica-in-hokkaido-where-it-works",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "Furano",
+  "seat ticket",
+  "bank card"
+ ],
+ "pronounce": [
+  "Suica",
+  "Sapporo",
+  "Furano",
+  "Biei",
+  "Niseko",
+  "Noboribetsu",
+  "Asahikawa",
+  "Otaru",
+  "Hokkaido"
+ ],
+ "promise": "Suica in Hokkaido: (1) works on JR around Sapporo (airport, Otaru, Asahikawa) and the city subway, but not to Furano, Biei, Niseko, Noboribetsu: buy a ticket before boarding (JR Hokkaido Kitaca page); (2) on a limited express the card pays only the basic fare: Sapporo-Asahikawa ¥3,080 + ¥2,360 reserved seat (JR Hokkaido example), all expresses all-reserved since 14 Mar 2026; (3) no Suica: contactless bank card at all 49 Sapporo subway stations (since 26 Apr 2025), daily cap ¥830 weekdays / ¥520 weekends+holidays since 26 Mar 2026, adult fare only, subway only, phone and plastic card count separately (Impress Watch 18 Mar 2026). Checked 15 Dec 2026.",
+ "hook_type": "QUESTION → DO THIS (v3)",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Suica in Hokkaido:",
+   "3 things to know",
+   "before you tap"
+  ]
+ },
+ "cover": {
+  "title": "Suica in Hokkaido:|3 things to know|before you [tap]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "mint",
+  "clip": "kc_h17.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_kc_h100.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Taking your Suica to Hokkaido? Three things before you tap.",
+     "Taking your Suica to Hokkaido? 3 things before you tap."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_kc_sap.mp4",
+     1.0
+    ],
+    [
+     "kc_h17.jpg"
+    ],
+    [
+     "kc_kitaca.jpg"
+    ],
+    [
+     "kc_furano.jpg"
+    ],
+    [
+     "kc_etvm.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it works around Sapporo, but not on day trips to Furano, Biei or Niseko.",
+     "One: it works around Sapporo, but not on day trips to Furano, Biei or Niseko."
+    ],
+    [
+     "You can tap for the airport train, Otaru, Asahikawa and the city subway.",
+     "You can tap for the airport train, Otaru, Asahikawa and the city subway."
+    ],
+    [
+     "But Furano, Biei, Niseko and Noboribetsu can't read your card at the other end.",
+     "But Furano, Biei, Niseko and Noboribetsu can't read your card at the other end."
+    ],
+    [
+     "So buy a paper ticket before you get on.",
+     "So buy a paper ticket before you get on."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Furano, Biei: buy a ticket",
+    "small": "Suica: airport, Otaru, Asahikawa"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kc_lilac1.jpg"
+    ],
+    [
+     "kc_lilac2.jpg"
+    ],
+    [
+     "kc_789in.jpg"
+    ],
+    [
+     "v_kc_win.mp4",
+     0.0
+    ],
+    [
+     "kc_furtvm_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: on a limited express, your card only pays the basic fare.",
+     "Two: on a limited express, your card only pays the basic fare."
+    ],
+    [
+     "Sapporo to Asahikawa is three thousand and eighty yen on the card.",
+     "Sapporo to Asahikawa is ¥3,080 on the card."
+    ],
+    [
+     "Plus two thousand three hundred and sixty for the reserved seat, bought separately.",
+     "Plus ¥2,360 for the reserved seat, bought separately."
+    ],
+    [
+     "Expresses here are reserved seats only, so buy the seat ticket first.",
+     "Expresses here are reserved seats only, so buy the seat ticket first."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Express: seat ticket extra",
+    "small": "¥3,080 card + ¥2,360 seat"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "kc_sgate.jpg"
+    ],
+    [
+     "kc_ngate.jpg"
+    ],
+    [
+     "kc_nplat.jpg"
+    ],
+    [
+     "kc_odori.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: no Suica? Tap your bank card on the Sapporo subway.",
+     "Three: no Suica? Tap your bank card on the Sapporo subway."
+    ],
+    [
+     "All forty-nine stations take contactless cards.",
+     "All 49 stations take contactless cards."
+    ],
+    [
+     "After eight hundred and thirty yen in a day, or five hundred and twenty on weekends, the rest is free.",
+     "After ¥830 in a day, or ¥520 on weekends, the rest is free."
+    ],
+    [
+     "Use one card or one phone all day: the two don't add up.",
+     "Use one card or one phone all day: the two don't add up."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "No Suica? Tap your bank card",
+    "small": "subway: max ¥830 a day"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_kc_sap2.mp4",
+     0.5
+    ],
+    [
+     "kc_h44.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Suica in Hokkaido guide.",
+     "Comment DM for our full Suica in Hokkaido guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Taking your Suica to Hokkaido? 3 things before you tap 🚆❄️\nHokkaido this winter\n\n1️⃣ Furano, Biei, Niseko: buy a ticket\nSuica works for the airport train, Otaru, Asahikawa and Sapporo's subway. But stations like Furano, Biei, Niseko and Noboribetsu can't read it at the other end, so buy a paper ticket before you get on.\n\n2️⃣ Limited express: the seat is extra\nThe card only pays the basic fare. Sapporo to Asahikawa is ¥3,080 on the card + ¥2,360 for the reserved seat. Every limited express is reserved seats only now, so get the seat ticket first.\n\n3️⃣ No Suica? Tap your bank card on the subway\nAll 49 Sapporo subway stations take contactless cards. Once you've paid ¥830 in a day (¥520 on weekends and holidays), the rest is free. Use the same card or phone all day: they count as two different cards.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Suica in Hokkaido guide (Hakodate, the airport bus, topping up and Sapporo to Hakodate).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: 光朝 (CC BY-SA 3.0), 掬茶 (CC BY-SA 3.0), MaedaAkihiko (CC0, CC BY-SA 4.0), Takeshi Aida (CC BY-SA 4.0), Rsa (CC BY-SA 3.0), Chuoterminal 02 (CC BY-SA 4.0), 663highland (CC BY 2.5), Mister0124 (CC BY-SA 4.0).\n\n#Hokkaido #Sapporo #Suica #HokkaidoTravel #JapanTrains",
+ "speed": 1.1,
+ "sharp_fit": true
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "suica-in-hokkaido-3-things",
+ "spec": "reel/specs/suica-in-hokkaido-3-things.json",
+ "video": "reel/out/suica-in-hokkaido-3-things.mp4",
+ "why_in_set": "v3 run 15 Dec ~04:00 MYT: Hokkaido practical tip (HOKKAIDO FOCUS 'IC card' tips-first list), queue tail was Osaka/beer museum so Hokkaido next; not booking-type; page suica-in-hokkaido-where-it-works (14 Dec) gives Hakodate area, Sapporo–Hakodate never, airport bus, no auto-charge, SAPICA shops = 5 extra points; Klook BOOK added",
+ "judge": {
+  "J1 visuals match each sentence (JR Hokkaido H100 local train in snow for the hook, snowy Sapporo street for 'around Sapporo', H100 for day trips, Kitaca IC gates for 'tap', Furano Station for Furano, Sapporo Station JR ticket machines for 'buy a paper ticket', 789 Lilac expresses for limited express + Sapporo–Asahikawa, 789 interior for the reserved seat, Furano Station ticket machine for 'buy the seat ticket', Sapporo subway gates/platform/train for the bank-card tip, snowy Sapporo + H100 for the ending)": {"pass": true, "why": "checked frames at 0.3/1.5/3/5.5/8/11/14/17.5/21/25/29/33/35.5/38/42/46/50/53/56 s; clip slots aligned to sentence timing; Pexels gate clip 7251544 dropped (European station, man close up)"},
+  "J2 facts checked this run": {"pass": true, "why": "JR Hokkaido Kitaca page (two IC areas, Furano/Biei/Niseko/Noboribetsu list, limited express basic fare only, Sapporo–Asahikawa ¥3,080 + ¥2,360 = ¥5,440); Impress Watch 18 Mar 2026 (cap ¥830 weekday / ¥520 weekends+holidays from 26 Mar, adult only, subway only, different media not combined) and 9 Apr 2025 (all 49 stations from 26 Apr 2025); all-reserved expresses from brain/facts.md (11 Dec, Hokkaido Shimbun); brain/facts.md 2026-12-15"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "Kitaca gate photo: one blurred person far behind the gates; subway photos: tiny distant figures; street video: cars and lights only"}
+ }
+}
