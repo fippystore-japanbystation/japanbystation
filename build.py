@@ -249,6 +249,8 @@ _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.
  +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨",tag="Hotels")
  +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
  +_lb("https://klook.tpx.lu/8HEpdIOt","Stay Connected Instantly","Online the moment you land, no Wi-Fi hunting",ic="📶",tag="eSIM")
+ # Sakura Mobile direct affiliate (approved 14 Dec); Ling 15 Dec 19:11 asked for it on the links page
+ +_lb("https://www.sakuramobile.jp/lingcwei90-top","Sakura Mobile: eSIM, SIM or Pocket Wi-Fi","Japan-based company, docomo network, English support",ic="🌸",tag="Japan data plans")
  +_lb("https://tpx.lu/zuoweYi4","Pre-book Your Airport Transfer","Hassle-free from the gate to your hotel door, fixed price",ic="🚖",tag="Airport")
  +'<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">DM us on Instagram</a>, we read every message<br>Some links earn us a small commission at no extra cost to you.</p></main></body></html>')
 pages["links.html"]=(head("Japan by Station · Links","Book Japan hotels, tours, eSIM and airport pick-ups with the sites we use, or read our free checked travel guides for Tokyo, Osaka, Kyoto and Hokkaido."),"",_links_inner)
@@ -1336,6 +1338,11 @@ for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 # n8n picks one of DMBOOK_LINES at random, so repeat followers don't get the same sentence.
 # Custom booking lines for tours (Ling 11 Dec 15:47): describe the trip and the planning it saves first, then the link. Facts only from the Klook product page.
 DMBOOK_CUSTOM={
+ "shiroi-koibito-park-winter-illumination-2026.html":["If you want to go inside: the park ticket covers the paid area with the factory and the chocolate exhibits, and the winter lights outside are free anyway. It's on Klook here if it helps:"],
+ "mount-moiwa-ropeway-night-view.html":["If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"],
+ "shibuya-sky-tickets-sunset.html":["If you want a sunset slot: Shibuya Sky tickets are for a set entry time and the sunset ones go first, so book once your date is fixed. Bring your passport, they check it at the door now. It's on Klook here if it helps:"],
+ "namba-station-which-namba.html":["If you're flying into Kansai and staying around Namba: the Rapi:t is the reserved-seat train straight to Namba in about 35 minutes, with space for your bags. It's on Klook here if it helps:"],
+ "osaka-castle-inside-or-just-the-park.html":["If you decide to go inside: with a ticket bought ahead you walk past the ticket counter queue, which gets long on busy days. It's on Klook here if it helps:"],
  "kansai-airport-to-kyoto.html":["If you're taking the HARUKA: you can buy the ticket in English before you land, so there's one less queue at the airport after a long flight. It's on Klook here if it helps:"],
  "new-chitose-airport-to-sapporo.html":["If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:"],
  "usj-tickets-what-to-book.html":["If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:"],
@@ -1498,6 +1505,12 @@ DMBOOK={
  "noboribetsu-onsen-from-sapporo-day-trip-or-night.html":("the Noboribetsu + Lake Toya day tour","https://klook.tpx.lu/qxxaLJV2"),
  "umeda-sky-building-from-osaka-station.html":("Umeda Sky Building tickets","https://klook.tpx.lu/MO1IcfRw"),
  "kansai-airport-to-osaka.html":("your HARUKA tickets","https://klook.tpx.lu/K3CSvt1a"),
+ # Ling 15 Dec 19:08: every bookable guide gets a booking line, cheap tickets too (Reel keywords first)
+ "shiroi-koibito-park-winter-illumination-2026.html":("the Shiroi Koibito Park ticket","https://klook.tpx.lu/UQF29uhx"),
+ "mount-moiwa-ropeway-night-view.html":("the Mt. Moiwa ropeway ticket","https://klook.tpx.lu/krokaDnF"),
+ "shibuya-sky-tickets-sunset.html":("Shibuya Sky tickets","https://klook.tpx.lu/LPNifjyt"),
+ "namba-station-which-namba.html":("the Rapi:t airport train ticket","https://klook.tpx.lu/IPIxOBQm"),
+ "osaka-castle-inside-or-just-the-park.html":("the Osaka Castle ticket","https://klook.tpx.lu/JCJshOOY"),
 }
 
 # keywords.json for the Instagram comment -> DM workflow (one unique keyword per guide)
