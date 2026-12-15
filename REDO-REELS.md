@@ -14,7 +14,8 @@ re-render, check the stills sheet, then `jbs.py add-reel` them (same slug). Tick
 
 
 
-## RENDER CHECK — 1.7–2.8 s AVERAGE WATCH (perf run 13 Dec 20:20 MYT, sent straight to the Reels team at Ling's request) — DO THIS FIRST
+## RENDER CHECK — 1.7–2.8 s AVERAGE WATCH (perf run 13 Dec 20:20 MYT) — CLOSED 15 Dec, nothing to do
+**Answer (perf run 15 Dec):** all 5 Reels are format planner_screen (screen recordings); final 165–190 reach, 1.9–3.0 s watch at 67–78 h (PERF P10). The v3 Reels of the same two days are normal (median ~1,590). No v3 renderer fault found → no need to check the files. Old request, kept for the record:
 5 Reels in a row posted 12 Dec 14:14 → 13 Dec 01:19 MYT average only 1.7–2.8 s watch (every other Reel this week 4–22 s; from Biei 13 Dec 04:27 MYT it is back to 9–15 s). Data: PERF.md "Snapshot 13 Dec", signal 40.
 - [ ] planner promo "Planning Hokkaido this winter? We built a free trip planner" (IG 164 / 2.0 s)
 - [ ] "Odori, Sapporo Station or Susukino? Where to sleep in Sapporo" (171 / 2.8 s)

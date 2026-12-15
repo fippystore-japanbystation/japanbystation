@@ -3,6 +3,9 @@ Snapshots: perf/<date>.json (from n8n read-only endpoint http://localhost:5678/w
 Rule: patterns need samples. Compare like with like (same format, similar posting slot, similar age ≥ 48 h). Call something a pattern only with ≥ 3 posts on each side; until then write "early signal".
 
 ## Goals (updated daily)
+- **15 Dec 20:16 MYT: FB Page followers 24 / 5,000 (14 Dec: 23 → +1) · website: Cloudflare NOT read (signed out; the run does not sign in) — GA4 14 Dec (full day): 62 sessions / 1,000 (13 Dec: 59 → +3) — Organic Social 26 (92 % engaged, 24 s), Direct 21, AI Assistant 15, Organic Search 0** · IG 599 followers (14 Dec 565 → +34).
+- Pace 15 Dec: 31 Dec checkpoint (FB 500) needs ≈ +30/day for 16 days; actual +1 → OFF pace. Web 62 GA4 sessions → OFF pace (needs 300). IG +34 = slowest day since 7 Dec (no Reel of the last 24 h is above 1,124 yet).
+- December earnings goal ($50, Ling 15 Dec): $13.50 pending as logged in brain/decisions.md (first Klook booking, from a keyword DM); not re-read by this run.
 - **14 Dec 20:15 MYT: FB Page followers 23 / 5,000 (13 Dec: 22 → +1) · website: Cloudflare NOT read (dashboard signed out again in the built-in browser; the run does not sign in) — GA4 13 Dec (full day): 59 sessions / 1,000 (10 Dec full day 58; 11–12 Dec not read) — Organic Social 22 (86 % engaged), Direct 21, AI Assistant 11, Organic Search 3** · IG 565 followers (13 Dec 524 → +41).
 - Pace 14 Dec: 31 Dec checkpoint (FB 500) needs ≈ +28/day for 17 days; actual +1 → OFF pace. 9 FB Reels in 24 h: the 3 night ones (21:37, 01:13, 04:23 MYT) got 129–191 plays, the 2 daytime ones (07:37, 10:44) 2 each — and for the first time an EVENING one got stuck (Otaru with kids 23:29 MYT → 5 plays while it did 2,573 on IG). Web ~59 GA4 sessions/day → OFF pace (needs 300). IG +41/day.
 - **13 Dec 20:20 MYT: FB Page followers 22 / 5,000 (12 Dec: 22 → +0) · website: Cloudflare READ (signed in): 84 visits / 99 page views in the last 24 h (bots excluded) / 1,000 (12 Dec: 113 → −29) — GA4 not read this run** · IG 524 followers (12 Dec 486 → +38).
@@ -44,6 +47,39 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - What worked: one-place practical LISTs on IG — station "mistakes" (Osaka Station 1,842, Sapporo Station 1,862 in 9 h), station food/"4 meals" (Tokyo Station breakfasts 1,695, Shin-Osaka 1,526, Umeda 1,520), price-choice transport ("¥580 or ¥1,450?" 1,690 / 14 s watch; "¥410, ¥490 or ¥580?" 1,507 in 8 h), Namba 5 things 2,113 / 113 saves. What didn't: Kyoto topics (4 of 4 under 300), news/AI-word (166), Tokyo trains (191), reposts (stopped), every FB text post (0–6 views, ~60 posts now).
 - Lever 1 next week — FB Reel DISTRIBUTION: every unstuck FB Reel gets a flat ~190–290-view test and none broke out this week, and 8 of 12 cross-posted 07:00–15:00 MYT got stuck (12:00–14:30 slot 6 of 6 stuck since 4 Dec). E13 (evening-only FB cross-posting) still has not started after 6 days — start it now; this alone recovers ~1/3 of FB Reels.
 - Lever 2 next week — CONVERT IG momentum: IG gains ~30 followers/day but GA4 shows only 8 "ig/social" users in 7 days and FB +1–2/day. Put the Page name + "full map on japanbystation.com" on the end card and in the first caption line of the winning series (station mistakes, station eats, price-choice transport), and keep making those series (2–3/day), Osaka/Sapporo/Tokyo Station first, Kyoto last.
+
+## Snapshot 15 Dec 20:16 MYT (perf/2026-12-15.json, stats webhook 12:16 UTC; JSON transcribed in compact form)
+Reels since the 14 Dec snapshot + movers (format from reel/specs · posted MYT · age · IG reach · watch s · saves · shares · FB plays):
+| Reel | format | posted | age | IG reach | watch | saves | shares | FB plays |
+|---|---|---|---|---|---|---|---|---|
+| Osaka's fried skewers: 3 rules before you sit down | v3 (place rules) | 14 Dec 23:26 | 21 h | **1,124** | 12.4 | 23 | 2 | 143 |
+| Flying into Hokkaido for Furano? Take the bus, not the train | v3 (question → answer) | 15 Dec 04:24 | 16 h | 734 | 11.7 | 10 | 4 | **240** (7.1 s; 251 views, 1 share = best FB) |
+| One free day in Sapporo: which trip wins? | external | 15 Dec 01:16 | 19 h | 731 | 6.0 | 16 | 2 | 146 |
+| Hokkaido without skiing: which one would you try? | external | 15 Dec 07:33 | 13 h | 577 | 6.2 | 9 | 5 | 1 |
+| Where to sleep in Sapporo: 3 areas | planner topic as a normal tip Reel (TEST) | 15 Dec 16:16 | 4 h | 560 | 8.0 | 9 | 1 | 0 |
+| Sapporo to Otaru: 3 ways | A-to-B + empty list | 15 Dec 14:16 | 6 h | 553 | 10.1 | 17 | 0 | 1 |
+| Umeda Sky Building: 3 tips for the best view | v3 (one place) | 15 Dec 10:47 | 9.5 h | 523 | **18.6** | 20 | 9 | 1 |
+| Noboribetsu from Sapporo: day trip (or one night) | v3 | 15 Dec 12:27 | 8 h | 352 | 9.1 | 5 | 5 | 1 |
+| Shiroi Koibito Park: factory + free lights | empty list | 15 Dec 18:05 | 2 h | 320 | 6.0 | 7 | 0 | 27 (young) |
+| It's snowing in Hokkaido: what are you eating first? | external | 14 Dec 21:33 | 23 h | **233** | 5.1 | 3 | 0 | 47 |
+| Movers: what to wear at −7°C / Otaru with kids / Skytree or Tower / Ningle Terrace / 3 snow activities | v3 / v3 / v3 / external / empty list | 13–14 Dec | 26–47 h | **4,173 (+1,318)** / 3,595 (+1,022) / 1,187 (+514) / 749 (+552) / 2,988 (+401) | 19.1 / 11.9 / 7.5 / 4.6 / 12.4 | 43 / 105 / 16 / 8 / 77 | 98 / 84 / 5 / 3 / 66 | 193 / 5 / 11 / 55 / 130 |
+| Stuck: Asahiyama ext / Teine ext | external | 14 Dec | 28 / 37 h | 276 / 259 | 3.1 / 4.5 | 0 / 1 | 1 / 0 | 133 / 2 |
+| Final ≥ 48 h: Tsukiji 3,764 / 116 saves · Suica or ¥2,000 pass 2,147 / 73 · snow monkeys 1,885 · bullet train 1,619 · NYE Osaka 1,545 · Biei 1,533 · Tokyo nights 1,223 · rail pass 5,487 / 196 · seafood breakfast 5,257 / 284 | | | | | | | | |
+- Posted 14 Dec: best = what to wear 4,173 / 19.1 s / 98 shares (more shares than its 85 likes); worst = "It's snowing in Hokkaido: what are you eating first?" 233 / 5.1 s at 23 h.
+- **FORMAT REPORT (asked by Ling 14 Dec 09:01: new formats vs normal v3)**:
+| Format | n | age | IG reach | avg watch | verdict |
+|---|---|---|---|---|---|
+| Normal v3 (posted 14 Dec 04:23 → 15 Dec 04:24, plus Otaru with kids) | 5 | 16–45 h | 734–4,173, median 1,187 | 7.5–19.1 s, median 11.9 | baseline |
+| External videos | 6 | 13–37 h | 233–749, median ~427 | 3.1–6.2 s, median ~4.8 | clearly weaker: the best external watch time is below the worst v3 one. None ≥ 48 h yet. Agrees with Ling's 15 Dec decision to stop them |
+| Planner screen recording | 5 | 67–78 h | 165–190, median 176 | 1.9–3.0 s | FAILED (pattern P10) |
+| Planner topic as a normal tip Reel | 1 | 4 h | 560 | 8.0 s | already 3× the screen-recording version's final reach; n = 1, young |
+| Empty list | 1 mature (+ 1 at 2 h) | 47 h | 2,988 | 12.4 s | promising, n = 1 |
+| A-to-B "3 ways" | 2 | 43 h / 6 h | 1,727 / 553 | 8.9 / 10.1 s | as good as normal v3, n = 2 |
+- FB Reels: evening/night 14 Dec 16:21 → 15 Dec 04:24 = 47–240 plays (6 of 6 moved); 15 Dec 07:33–14:16 = 1 play each (4 of 4); "Where to sleep" posted 16:16 still 0 at 4 h. For the record only: Ling decided on 14 Dec to keep daytime FB posting → not a to-do.
+- FB text posts (type · fb-queue id): fried chicken "zangi" (deep informative · fb-zangi-1) 0 at 1 h · Namba breakfast (deep informative · fb-takoyaki-1) 0 at 7 h · two ramen legends (place card · fb-tofu-1) 0 at 9 h · Otaru six steps (practical-with-link · fb-otaru-2) 0 at 25 h · food alley (place card · fb-ekimae-1) 3 at 33 h. P2 unchanged. Clicks 0 on every post and Reel in the API.
+- Follows: IG +34, most likely from the what-to-wear and Otaru-with-kids movers (+2,340 reach together; inferred, Instagram doesn't give follows per Reel here). FB +1 on a day with 4 Reels at 143+ plays; text posts 0 views, so they can't have brought it.
+- Website (GA4 14 Dec, 62 sessions): Instagram 15 (instagram.com 8 · ig/social 4 · l.instagram 3), Facebook 11 (fb_reel 9 at 2 s average, fb_post 2 at 55 s), ChatGPT 13 + Perplexity 2. Landing pages: Otaru from Sapporo 6, Hokkaido planner 5 (31 s), /links 3 (1 min 56), **sapporo-winter-day-trips-to-book 3 sessions with 5 of the day's 7 key events**. Reading: Instagram sends the visitors who read; FB Reel visitors leave after ~2 s. One day, small n.
+- CORRECTION to 13 Dec: the "render/opening alarm" is explained. All 5 Reels with 1.7–2.8 s watch are format planner_screen (screen recordings), not normal v3; the two 14 Dec suspects (Asahiyama, Ningle Terrace) are external videos. No sign of a fault in the v3 renderer.
 
 ## Snapshot 14 Dec 20:15 MYT (perf/2026-12-14.json, stats webhook 12:15 UTC, ~4 min to answer; JSON transcribed in compact form)
 New Reels since 13 Dec snapshot + movers (posted MYT · age · IG reach · watch s · saves · shares · FB plays):
@@ -484,7 +520,14 @@ P6 (3 Dec, IG + FB Reels, n = 3 reposts v ≥ 3 same-day own LIST Reels): viral 
 P8 (11 Dec, IG Reels, n = 6 v 5, all ≥ 48 h): HOKKAIDO WINTER one-place "<place>: 3 things / tips" (Otaru 14,689 · Sapporo "wish I knew" 3,712 · Jozankei 3,079 · Sapporo→Hakodate 2,501 · Sapporo 3 foods 1,428 · Furano "stops we loved" 501) vs non-Hokkaido one-place lists of the same days (Shinjuku Station 1,705 · Tokyo Station mistakes 1,541 · Osaka 3 dishes 1,223 · Osaka Castle 1,169 · Japan onsen 731): median ~2,800 v ~1,220 reach, saves 47–568 v 5–62, shares 24–584 v 3–20. Confounds: slot and day differ; Furano (diary frame) is the miss inside Hokkaido. New Chitose Airport (12,250 at 47 h) would join tomorrow. → Keep 1–2 Hokkaido one-place "3 things" Reels a day while winter lasts; the frame must be "things to know/tips", not "stops we loved".
 P9 (11 Dec, IG Reels, n = 4 v 5, all ≥ 48 h): PLACE-SPECIFIC mistakes/rules (Sapporo Station 3,7xx · Osaka Station ~1,850 · Fukuoka yatai 1,791 / 35 saves · Tokyo Station 1,541 / 56 saves) beat GENERIC "Japan <thing>: 3 mistakes/rules" (convenience stores 1,434 / 21 · trains 1,154 / 5 · restaurants 887 / 7 · onsen 731 / 5 · shrines 276 / 7): median ~1,820 v 887 reach and saves 35–152 v 5–21. → Always name a station/city in a mistakes/rules hook.
 
+P10 (15 Dec, IG Reels, n = 5 v 12, all ≥ 48 h, posted 12–13 Dec): PLANNER SCREEN RECORDINGS (165 · 166 · 176 · 180 · 190 reach; 1.9–3.0 s watch; 0–3 saves) vs the v3 Reels of the same two days (177–5,487, median ~1,590; 5.8–16.4 s watch). → No screen-recording Reels; the planner lives in the CTA of a normal tip Reel.
+P11 (15 Dec, IG Reels, n = 4 v 3, all ≥ 48 h): TOKYO with a money/time answer (Tsukiji right day and hour 3,764 / 116 saves · Suica or ¥2,000 pass 2,147 / 73 · hotel area 1,497 / 41 · last train 1,223 / 8) vs Tokyo without a specific job (Shibuya Station 196 · Tokyo trains mistakes 191 · Senso-ji crowds 177). Confound: two of the three weak ones are older (early Dec). → For Tokyo, the hook gives the day, hour or price that saves a wasted trip.
+
 ## Early signals (not patterns yet)
+45. (15 Dec) EXTERNAL list-overlay videos: 6 of 6 at 3.1–6.2 s watch vs 7.5–19.1 s for the 5 v3 Reels of the same days; median reach ~427 vs 1,187 (13–45 h). Confound: 4 of the 6 also use a "which one would you…?" hook (signal 41). Pattern check on 17 Dec when all are ≥ 48 h.
+46. (15 Dec) PACKING / WHAT TO WEAR = sends, now on 4 accounts: ours 98 shares v 85 likes (4,173 reach); @sho.luxuwell.japan 170K (~20× its usual) with 2,837 sends v 2,083 likes; @1hourtravelguides 2,022 sends v 1,101 likes; FB page Let's Explore 265 shares (~7× its usual). Our own n is still 1 → the practical winter series is the test.
+47. (15 Dec) Umeda Sky "3 tips": 18.6 s watch and 20 saves on only 523 reach (9.5 h, daytime) = our 2nd-best watch time this week. Osaka v3 one-place tips hold attention; re-check reach tomorrow.
+48. (15 Dec) HOKKAIDO SHARE: 12 of the 15 Reels since 14 Dec 04:00 MYT are Hokkaido, and none of the 10 newest passed 1,124 at 2–23 h. Could be format (4 external), age or topic fatigue; unproven. Watch whether Tokyo/Osaka v3 Reels of 16–17 Dec do better.
 41. (14 Dec) AUDIENCE-QUESTION hooks with no promised answer sink: "One snow day in Sapporo: which ride are you picking?" 187 / 4.5 s / 0 saves (12.6 h) — same family as "Hokkaido with kids? Plan it in a minute" 171 and the competitor "Ready to see…?" openers (visitjapanjp low). Our winning questions promise the answer ("Want to see the penguin walk? Plan it like this" 7,508). n = 1 own + competitor support.
 42. (14 Dec) PACKING / WHAT-TO-WEAR = shares engine: "Sapporo: what to wear at −7°C" 74 shares v 29 saves, 17.3 s watch (our 3rd-longest ever), and FB 191 plays with 7.9 s avg FB watch (FB Reels usually 1.4–5.5 s). Shares > saves = people send it to the person they travel with. n = 1 (16 h).
 43. (14 Dec) First EVENING FB stick since 6 Dec: Otaru with kids (23:29 MYT) 5 FB plays vs 2,573 IG. P4 still holds overall (today daytime 2 of 2 stuck, night 3 of 4 fine), but the slot is not the only cause — watch whether family/kids Reels get a weaker FB test (Hokkaido-kids planner 19 plays, also evening). n = 2.
@@ -531,6 +574,18 @@ P9 (11 Dec, IG Reels, n = 4 v 5, all ≥ 48 h): PLACE-SPECIFIC mistakes/rules (S
 10. (1 Dec; 2 Dec: Sapporo 2,225 / 56 saves, Otaru 2,036 / 81 saves, both 14.6–14.9 s — now our 2 best Reels ever; snow monkeys 280 is the miss) WINTER / HOKKAIDO LIST Reels hold attention best: Otaru 14.1 s, snow monkeys 13.9 s, Sapporo December 13.7 s avg watch vs 4–9 s for everything else (n = 3, all "N things to know" + snow). Reach still mixed (1,189 / 264 / 566 at 10 h). Competitor agrees (@tokyo.explores Hokkaido winter repost 402K ≈ 6.5×).
 
 ## Do more / Do less / Next experiments (read by the Reels and Facebook producers)
+Do more (15 Dec update first)
+- PRACTICAL WINTER SERIES (already Ling's rule, ~1 in 3): what to wear keeps climbing (4,173 / 98 shares). Best next from the PLAYBOOK list: Tokyo what to wear + dark by 4:30 pm, heat packs: where to buy and how to use, 3 things to pack.
+- Tokyo day/hour/price answers (now P11) and Osaka one-place "3 tips" (Umeda Sky 18.6 s watch) between the Hokkaido Reels.
+- Normal v3 with the topic and the gain in line 1; empty-list opening is fine (2,988).
+- Booking goal: Reels whose guide leads to a day tour (sapporo-winter-day-trips-to-book: 5 key events from 3 sessions on 14 Dec).
+Do less (15 Dec)
+- Screen-recording Reels (P10) and external list-overlay videos (signal 45; already stopped by Ling).
+- "Which one would you…?" hooks: 4 more misses or half-misses (233–731).
+- NOTE: older lines below that say "move FB copies to the evening" are OVERRULED (Ling 14 Dec: keep daytime FB posting).
+Next experiments (15 Dec)
+- E38 (Reels, from @nomadishclub / @japan.pocket.guide / FB Let's Explore, who all correct "one winter wardrobe for all Japan"): "Tokyo and Sapporo in one trip: what changes in your suitcase", 2 columns, real January temperatures from JMA, 3 items. Key metric: shares ÷ likes (what to wear = 1.15).
+- E39 (FB, from Let's Explore packing card 265 shares, Hokkaido itinerary posts 66–86 shares on tiny reactions): ONE reference-card post (our own calm design, "what to wear in Japan in January, city by city", everything on the image, no link). Compare shares with our text posts at 7 days. Expect little until the Page has reach (P2).
 Do more (14 Dec update first)
 - Hokkaido winter PRACTICAL answers that people forward: "what to wear at −7°C" 2,855 / 74 shares, "3 snow activities, no skiing needed" 2,587, "Otaru with kids: the aquarium plan" 2,573 / 73 saves. Next: "Sapporo Snow Festival: what to wear at night", "Niseko: what to pack (and rent there)", "Hakodate in winter: shoes that won't slip", "Tokyo in late December: what to wear".
 - Keep Tokyo money/time answers (signal 38): Tsukiji 3,560 / 108 saves at 45 h; Suica/¥2,000 pass 2,110 final. → If Tsukiji holds ≥ 3,000 tomorrow (≥ 48 h) signal 38 becomes a pattern (3 v 3).

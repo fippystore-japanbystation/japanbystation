@@ -263,6 +263,26 @@ Re-checks 14 Dec: japan-guide Hikari unreserved-car RULE CHANGE 88 / 2 / 15 → 
 Progress (14 Dec): 190 usable samples from 23 pages (8 new today from 2 pages: Time Out Tokyo 6, JapanTravel 2; 4 pages visited incl. japan-guide + Tokyo Cheapo re-checks — below the 10–12 target: the pages posted little and FB only renders counts in view, so each page costs ~6 calls). New learning: (1) a REPEAT of a winning news story (2nd Robin Hood store) gets ~1–2 % of the first one's reactions so far → news wins once; (2) "send this to your travel buddy" CTA lifts shares relative to reactions (6 of 11) but not reach — same as our own "what to wear" Reel (74 shares > 29 saves): forwarding is driven by a practical item for two people, not by the CTA words. Profile v1 unchanged.
 OWN PAGE 14 Dec: 23 followers (+1). 9 FB Reels in 24 h: 3 night ones 129–191 (what to wear 191 / 7.9 s avg watch = our best FB watch), daytime 2 of 2 stuck, and Otaru with kids stuck at 23:29 MYT (5). Text posts: fb-ekimae-1 (place card) 1 view at 9 h, fb-otaru-2 (practical-with-link) 0 at 1 h. DECISION of 29 Nov stands (A/B/C restart at ~200 followers).
 
+- 15 Dec · Let's Explore (NEW page, 35K, Japan tips, AI-made poster images; usual ~40–100 reactions) · packing for winter: corrects one mistake (dressing for Tokyo when the route has other cities) + full card in the image · 572 / 71 / **265 shares** · ~7× usual (date not visible, found by search)
+- 15 Dec · Let's Explore · socks, not shoes ("everyone talks about X, almost nobody about Y") · 103 / 118 / 17 · above usual, most comments
+- 15 Dec · Let's Explore · sightseeing outfit that looks good until 20,000 steps · 76 / 49 / 11 · usual
+- 15 Dec · Let's Explore · 14 shopping mistakes tourists don't notice · 75 / 112 / 15 · usual, many comments
+- 15 Dec · Let's Explore · mini scene: alone in a big Tokyo station at 11 pm, phone almost dead, last train leaving · 37 / 41 / 16 · below usual on reactions, shares normal
+- 15 Dec · Let's Explore · clothing brands beyond the famous one · 17 / 29 / 4 · low
+- 15 Dec · 1 Hour Travel Guides (NEW on FB) · winter packing carousel, one card per city · 31 / 30 / **32 shares** · usual not checked; shares = reactions
+- 15 Dec · Japan Free & Easy (NEW) · 10 Osaka mistakes · 90 / 1 / **36** · usual not checked
+- 15 Dec · Japan Free & Easy · 10 things never to do on a train platform · 40 / 1 / 11 · usual not checked
+- 15 Dec · DocSammy Travels (NEW, creator) · 8-day Sapporo + Hokkaido itinerary with costs/photos · 67 / 2 / **86 shares** · shares > reactions
+- 15 Dec · Luisa Oliver (NEW, creator) · Hokkaido winter guide + 7-day itinerary · 36 / – / **66 shares** · shares > reactions
+- 15 Dec · JP in Japan (NEW, creator) · first time landing at New Chitose: what to do · 28 / – / 14 · shares = half of reactions
+- 15 Dec · Time Out Tokyo (243K, usual ~10–50) · character café/anniversary news · 10 / – / 1 · low-usual
+- 15 Dec · Time Out Tokyo · digital-art exhibition · 1 · low
+- 15 Dec · Tokyo Cheapo (141K, usual ~15–60) · odd news: artist living in a bottle until Saturday · 4 / – / 1 · low (quirky one-off again)
+- 15 Dec · JapanTravel (217K, usual ~30–500) · three spots, one prefecture (prefecture not named in the visible line) · 3 · low so far, re-check
+Re-checks 15 Dec: japan-guide Hikari car change 99 / 6 / 17 (flat = final); JapanTravel Shinjuku Station 205 → **231 / 12 / 26** (still growing at ~4–5 days); Nagasaki opener 18 → 22 / 5 shares; "Lucky day for travellers" 3 → 11 (low); Yamanote driverless 23; hojicha 4 / 1; bakeries 19 / 1 / 2. No new post on japan-guide, Japan Travel Tips or Japan Cheapo.
+Progress (15 Dec): 206 usable samples from 29 pages (16 new, 6 new pages). METHOD: FB post search (facebook.com/search/posts?q=<topic>) surfaces English posts from many small creators in one view, but it favours posts that already did well and hides dates → use it for "what does the winner look like", not for averages. New learning [E, 5 pages]: REFERENCE posts (packing card, full itinerary, mistakes list) get SHARES at or above reactions, while news and mood posts get neither. The first line corrects one wrong assumption, and the whole answer is on the image. Candidate hook F, tested in PERF E39.
+OWN PAGE 15 Dec: 24 followers (+1). Text posts 0 / 0 / 0 views (zangi, Namba breakfast, two ramen shops), food alley 3 at 33 h. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own page (too little reach); A/B/C restarts at ~200 followers.
+
 ## Profile v1 — PROVEN STATUS (29 Nov, deadline) — the DEFAULT for every FB post from 30 Nov
 Basis: 56 competitor samples / 15 pages (24–29 Nov) + our own 31 text/photo posts and 30 Reels. Honest summary: our OWN page could not prove or disprove any text style — every text/photo post in all 3 styles (A/B/C, link or not) got 0–6 views because the Page has 2 followers. So "proven" below = repeated on ≥ 2 competitor pages over ≥ 2 days AND not contradicted by our Reels. Nothing is proven on our own page yet.
 PROVEN (use always):
