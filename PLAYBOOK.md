@@ -762,3 +762,8 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 ## DM TEST: KLOOK vs GETYOURGUIDE (Ling 15 Dec 19:34, started 15 Dec)
 - 17 Hokkaido keywords (book.alt in keywords.json from DMBOOK_GYG): each DM randomly gets the Klook OR the GYG line (50/50), still ONE booking line. n8n qFv4 counts sends in staticData S.ab {klook, gyg}.
 - Compare after ~2 weeks (or ~40 sends each): clicks (Travelpayouts igdm-* vs GYG cmp=igdm-*) and bookings per send. Report it in the daily report. Ling's hypothesis: some people trust GYG more (Western planners), others Klook.
+
+## EMPTY-LIST "1·2·3" FORMAT ON PROBATION (Ling 15 Dec 21:16)
+- Ling: the 3-slot "1 2 3" empty-list Reels look weak; the earlier cover/opening style is best. If still weak on 16 Dec → stop the format.
+- Data 15 Dec 21:15 (posts only hours old): empty-list Sapporo→Otaru 699 views/10.0 s, Where to sleep 711/8.1 s, Shiroi Koibito 449/6.8 s. Earlier style 13–15 Dec: Umeda Sky 643/18.2 s, kushikatsu 1,250/12.4 s, Skytree 1,361/7.5 s, Furano bus 873/11.7 s, what-to-wear 4,832/19.1 s.
+- 16 Dec daily report: compare again at the same age. If empty-list is still below → re-render the queued empty_list Reels with the earlier opening (empty_list:false, normal cover.py cover) and stop making new ones.
