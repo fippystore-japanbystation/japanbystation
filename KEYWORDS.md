@@ -1,6 +1,16 @@
 # Keyword demand (what people search)
 Filled by the SEO task (PLAYBOOK 8, KEYWORD DEMAND). phrase · source · demand (high/med/low) · our page or "none" · next action
 
+## Autocomplete refresh 16 Dec 2026 (gl=us, first SEO run of the day)
+- "osaka in january" (+ weather, 2027) · autocomplete · high (seasonal) · none → TOPICS SEO line added 16 Dec
+- "tokyo in january" (+ 2027, things to do, what to wear) · autocomplete · high (seasonal) · none → TOPICS SEO line added 16 Dec
+- "sapporo in january" (+ weather, 2027, what to do) · autocomplete · high · sapporo-snow-fun / sapporo-winter-things (no January page; regions paused) · watch
+- "nabana no sato winter illumination / tickets / illumination 2026 / light show" · autocomplete + GSC "2026 theme" · med · nabana-no-sato-illumination-2026 (theme FAQ added 16 Dec) · re-check 23 Dec
+- "mt moiwa ropeway hours / ticket / winter" · autocomplete · med · mount-moiwa-ropeway-night-view ✓
+- "mount takao cable car / day trip from tokyo / new year" · autocomplete · med · mount-takao-cable-car (New Year all-night cable car added 16 Dec)
+- "umeda station to osaka castle", "shin osaka station to dotonbori" · autocomplete · med · osaka-castle page / shin-osaka-to-namba-station · keep
+- "japan new year 2027 / holiday" · autocomplete · high · new-year-in-osaka + new-year-in-tokyo ✓
+
 ## Autocomplete refresh 13 Dec 2026 (google.com en/US, first SEO run of the day)
 - "best breakfast near kanazawa station" · autocomplete + GSC 7 d ("kanazawa breakfast places near station" 3 imp pos 26, "breakfast near kanazawa station" 3 imp pos 36) · med · kanazawa-station-food-before-the-shinkansen · FAQ now "near" + Iki-iki Tei (Omicho 7:00) line, 13 Dec
 - "hakodate morning market" · autocomplete "hakodate " #6 · med-high · none (one line in sapporo-to-hakodate-hokuto) · TOPICS SEO line added 13 Dec
