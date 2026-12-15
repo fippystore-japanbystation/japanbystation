@@ -1,0 +1,51 @@
+{
+ "station": "Ikebukuro Station",
+ "city": "Tokyo",
+ "subtitle": "JR gates · destination first",
+ "rows": [
+  {
+   "to": "Sunshine City · Pokémon",
+   "sub": "Central 1 gate, turn right",
+   "line": "East",
+   "line_color": "#E5171F",
+   "exit": "35",
+   "note": "3 + 8 min"
+  },
+  {
+   "to": "Animate",
+   "sub": "North gate, right, past the owl",
+   "line": "East",
+   "line_color": "#E5171F",
+   "exit": "22",
+   "note": "East Exit (North)"
+  },
+  {
+   "to": "Chinatown",
+   "sub": "North gate, turn left",
+   "line": "West",
+   "line_color": "#005AAA",
+   "exit": "20a",
+   "note": "Was “North Exit”"
+  },
+  {
+   "to": "Theatre · Lumine",
+   "sub": "South gate, turn right",
+   "line": "West",
+   "line_color": "#005AAA",
+   "exit": "4",
+   "note": "Lift 6:10–23:00"
+  },
+  {
+   "to": "Haneda Airport bus",
+   "sub": "Station West Exit stop",
+   "line": "West",
+   "line_color": "#005AAA",
+   "exit": "C10",
+   "note": "¥1,400"
+  }
+ ],
+ "tips": [
+  "Seibu is on the EAST side, Tobu on the WEST side"
+ ],
+ "checked": "15 Dec 2026"
+}

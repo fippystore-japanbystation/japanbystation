@@ -609,7 +609,8 @@
   "Shibuya"
  ],
  "kawagoe-with-parents-which-station": [
-  "Day trips from Tokyo"
+  "Day trips from Tokyo",
+  "Ikebukuro"
  ],
  "nikko-and-lake-chuzenji-in-one-day": [
   "Day trips from Tokyo"
@@ -647,7 +648,11 @@
   "Namba"
  ],
  "shibuya-ikebukuro-food-halls-tokyu-seibu-tobu": [
-  "Shibuya"
+  "Shibuya",
+  "Ikebukuro"
+ ],
+ "ikebukuro-station-which-exit": [
+  "Ikebukuro"
  ],
  "osaka-castle-which-side-to-stay": [
   "Umeda",
