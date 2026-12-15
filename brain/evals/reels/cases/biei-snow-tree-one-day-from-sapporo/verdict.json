@@ -1,0 +1,20 @@
+{
+ "slug": "biei-snow-tree-one-day-from-sapporo",
+ "spec": "reel/specs/biei-snow-tree-one-day-from-sapporo.json",
+ "video": "reel/out/biei-snow-tree-one-day-from-sapporo.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~04:00 MYT: DAY TRIP: Biei Christmas tree (road closed by day, Liner bus), Shikisai-no-Oka, Ningle Terrace; DM = Blue Pond/Ningle night tour",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "all Hokkaido Pexels clips (the tree itself, larch hill, Ningle entrance, H100 train) + Commons photo of Biei Station in snow; the snowmobile clip is generic and the caption says illustrative"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "Biei Town road notice, WaTabi 5 Dec 2026, Hokkaido Shimbun 4 Dec 2026, shikisainooka.jp, Klook 130175"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "walkers shown from behind or small in the distance, no minors"
+  }
+ }
+}

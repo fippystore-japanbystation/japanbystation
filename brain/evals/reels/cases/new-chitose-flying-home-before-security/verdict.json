@@ -1,0 +1,20 @@
+{
+ "slug": "new-chitose-flying-home-before-security",
+ "spec": "reel/specs/new-chitose-flying-home-before-security.json",
+ "video": "reel/out/new-chitose-flying-home-before-security.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~04:00 MYT: AIRPORT: New Chitose before the flight home; new guide",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real New Chitose photos (shopping area, Kinotoya tarts, intl terminal, Oasis Park, hall); plane wing, chocolate and bath clips are generic and the caption says illustrative"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "hokkaido-airports.com Jul + Nov 2026, Visit Hokkaido, guide.cotaru.co Nov 2026, shiroishi-cc.com Oct 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant travellers from above"
+  }
+ }
+}

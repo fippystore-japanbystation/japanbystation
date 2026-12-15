@@ -1,0 +1,20 @@
+{
+ "slug": "hiroshima-miyajima-one-day-check-the-tide",
+ "spec": "reel/specs/hiroshima-miyajima-one-day-check-the-tide.json",
+ "video": "reel/out/hiroshima-miyajima-one-day-check-the-tide.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~04:00 MYT: DAY TRIP: Hiroshima + Miyajima, winter tide decides the order; DM = Kansai-Hiroshima pass",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Great Torii, shrine, JR ferry, Miyajimaguchi, 227 series, Hiroshima tram street, museum, cenotaph, dome: all the real places"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "JMA 2027 tide table Hiroshima Port; our guide (JR Miyajima Ferry, museum official hours, checked 24 Nov + 1 Dec 2026)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant walkers"
+  }
+ }
+}
