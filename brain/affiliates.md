@@ -63,3 +63,4 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - Agoda Global (CJ, advertiser 7865252, 4%): PENDING — CJ shows "Applied 11-12-2026", no active relationship. (CJ itself: Ling logged in 16 Dec.) Trip.com (Global) on CJ: not applied (we use Trip.com direct).
 - GetYourGuide direct: UNDER REVIEW (see above). Expedia Creator: approved 11 Dec (email), browser needs Ling's sign-in. Partnerize (Marriott): browser needs Ling's sign-in.
 - 16 Dec 00:22: Ling signed in to Trip.com partners (deeplink tool works), Expedia Creator, Partnerize. Partnerize: Marriott International + Homes & Villas by Marriott = "Pending request" (not joined; "Your campaigns" empty).
+- Trip.com direct live 16 Dec 00:40: TRIPBOOK in build.py adds "<City> hotels on Trip.com" right after the hotel row on 9 where-to-stay pages (Sapporo 2, Osaka 3, Tokyo 3, Kyoto 1). Link = _TRIP(path, "web-<slug>"), AID 11688076, SID 338285263. GA4 partner "tripcom".
