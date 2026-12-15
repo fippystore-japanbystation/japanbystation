@@ -1360,6 +1360,17 @@ for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f"{OUT}/{f}"))
 # link, only for guides with something real to book. Tracked Travelpayouts short links, Sub ID igdm-<topic>. Never in posts or captions.
 # n8n picks one of DMBOOK_LINES at random, so repeat followers don't get the same sentence.
 # Custom booking lines for tours (Ling 11 Dec 15:47): describe the trip and the planning it saves first, then the link. Facts only from the Klook product page.
+# Ling 15 Dec 19:34: GetYourGuide DM lines for the Klook-vs-GYG test (facts from the GYG listing; same pattern: what it is + why, then the link)
+DMBOOK_GYG={
+ "asahiyama-zoo-in-winter-from-sapporo.html":(["If you'd rather not drive on the snowy roads: there's a small-group winter bus day from Sapporo with the Asahiyama Zoo and Ningle Terrace, about 10 hours. It's on GetYourGuide here if it helps:"],'/sapporo-l32644/sapporo-biei-and-furano-flower-fields-and-blue-pond-tour-t695416/'),
+ "sapporo-winter-day-trips-to-book.html":(["If you'd rather not drive on the snowy roads: there's a small-group winter bus day from Sapporo with the Asahiyama Zoo and Ningle Terrace, about 10 hours. It's on GetYourGuide here if it helps:"],'/sapporo-l32644/sapporo-biei-and-furano-flower-fields-and-blue-pond-tour-t695416/'),
+ "sapporo-in-december-2026.html":(["If you'd rather not drive on the snowy roads: there's a small-group winter bus day from Sapporo with the Asahiyama Zoo and Ningle Terrace, about 10 hours. It's on GetYourGuide here if it helps:"],'/sapporo-l32644/sapporo-biei-and-furano-flower-fields-and-blue-pond-tour-t695416/'),
+ "furano-in-winter-from-sapporo.html":(["If you'd rather not drive on the snowy roads: there's a small-group winter bus day from Sapporo with the Asahiyama Zoo and Ningle Terrace, about 10 hours. It's on GetYourGuide here if it helps:"],'/sapporo-l32644/sapporo-biei-and-furano-flower-fields-and-blue-pond-tour-t695416/'),
+ "sapporo-winter-things-i-wish-i-knew.html":(["If you'd rather not drive on the snowy roads: there's a small-group winter bus day from Sapporo with the Asahiyama Zoo and Ningle Terrace, about 10 hours. It's on GetYourGuide here if it helps:"],'/sapporo-l32644/sapporo-biei-and-furano-flower-fields-and-blue-pond-tour-t695416/'),
+ "biei-blue-pond-winter-from-sapporo.html":(["Btw getting to Biei in winter takes a bit of planning. There's a day tour from Sapporo that covers Biei's best-known photo spots in about 10 hours, so no winter buses to work out. It's on GetYourGuide here if it helps:"],"/sapporo-l32644/sapporo-hokkaido-biei-best-5-photo-spots-day-tour-t1175046/"),
+ "noboribetsu-onsen-from-sapporo-day-trip-or-night.html":(["If you'd rather not juggle the train and the onsen bus in the snow: there's a day tour from Sapporo with Noboribetsu's Hell Valley, Lake Toya and a snowmobile stop. It's on GetYourGuide here if it helps:"],"/sapporo-l32644/hokkaido-seasonal-lake-toya-noboribetsu-jigokudani-valley-t912174/"),
+ "otaru-from-sapporo-half-day-or-overnight.html":(["If you'd rather have it guided: there's a day trip from Sapporo that does Otaru and Hokkaido Shrine with the transport sorted. It's on GetYourGuide here if it helps:"],"/sapporo-l32644/from-sapporo-otaru-and-hokkaido-shrine-day-trip-t1263702/"),
+}
 DMBOOK_CUSTOM={
  "shiroi-koibito-park-winter-illumination-2026.html":["If you want to go inside: the park ticket covers the paid area with the factory and the chocolate exhibits, and the winter lights outside are free anyway. It's on Klook here if it helps:"],
  "mount-moiwa-ropeway-night-view.html":["If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"],
@@ -1549,6 +1560,9 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     if g["slug"] in DMBOOK:
         _lines=DMBOOK_CUSTOM.get(g["slug"]) or [t.replace("{x}",DMBOOK[g["slug"]][0]) for t in DMBOOK_LINES]
         _kw[k]["book"]={"text":_lines[0],"lines":_lines,"url":DMBOOK[g["slug"]][1]}
+        if g["slug"] in DMBOOK_GYG:   # Ling 15 Dec 19:34: A/B test, half the DMs get the GetYourGuide line instead of Klook
+            _gl,_gp=DMBOOK_GYG[g["slug"]]
+            _kw[k]["book"]["alt"]={"partner":"gyg","lines":_gl,"url":_GYG(_gp,"igdm-"+g["slug"][:-5][:40])}
     for _al in (g.get("keyword_aliases") or []):   # Ling 25 Nov: area words like SHIBUYA can also trigger the guide
         assert _al not in _kw, f"duplicate keyword alias {_al}"
         _kw[_al]=_kw[k]
