@@ -746,3 +746,10 @@ Topic list (pick, rotate places — Hokkaido about half, then Osaka, Tokyo, Kyot
 EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 posted externals got 260–740 views with 3–5 s watch. The 6 unposted ones are in reels-queue.json "parked" (not deleted). Their guide pages + DM keywords stay live.
 - AI REPLY, COMMENTS (Ling 15 Dec 11:22): a comment reply can't carry a link, so for comments the AI workflow now ONLY posts a public reply = one short hint (≤18 words, no link/price/time, never "we sent you a DM") + "DM us "<KEYWORD>" and we'll send you our guide 📩" (the Reel's own keyword when the guide matches it). No private reply; the keyword workflow sends the guide when they DM. DMs: unchanged (2–3 messages). Still dry until Ling says go. NOTE: PATCHing staticData while a run is in progress gets overwritten at the end of that run — wait until no execution is running.
 - AI REPLY, COMMENTS v2 (Ling 15 Dec 11:36: "有DM的 直接写DM就可以，不要 OSAKANEWYEAR 什么那么难"): public reply = short hint + "DM us and we'll send you the guide 📩" — NO keywords. The drafted guide messages are stored in staticData.promised[username]; when that person DMs us anything within 7 days, the AI workflow sends them those 2–3 messages (seen → 30–60 s → typing). If their DM contains a keyword, the keyword workflow answers instead (no double). Still dry (Ling: "不要" = not switched on yet).
+
+
+## DECEMBER $50 GOAL (Ling 15 Dec 19:00)
+- First booking 15 Dec came from Reel → keyword DM → Klook Hokkaido day tour (~$13 commission each). Goal: $50 pot. earnings from Dec bookings → then Italy opens.
+- Need ~3 more tour-sized bookings by 31 Dec ≈ roughly double DM-driven Klook clicks (now ~2–4/day).
+- Priority: keywords that point to high-ticket day tours (Hokkaido winter tours, Fuji/Hakone, Nikko) get a DMBOOK line first; Reels whose keyword leads to a tour go first in the queue (moderate, not all-or-nothing).
+- Daily report: show Dec pot. earnings vs $50.
