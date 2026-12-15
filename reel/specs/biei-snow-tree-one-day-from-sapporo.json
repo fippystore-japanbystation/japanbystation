@@ -1,0 +1,227 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "biei-snow-tree-one-day-from-sapporo",
+ "keyword": "BIEI",
+ "guide": "biei-blue-pond-winter-from-sapporo",
+ "emph": [
+  "walkers only",
+  "Shikisai-no-Oka",
+  "Ningle Terrace",
+  "private farms"
+ ],
+ "pronounce": [
+  "Biei",
+  "Sapporo",
+  "Shikisai-no-Oka",
+  "Ningle",
+  "Furano",
+  "Hokkaido"
+ ],
+ "promise": "Biei's Christmas tree in one day from Sapporo, winter 2026-27: the road in front of the tree is pedestrian-only 9:00-16:00 from 28 Nov 2026 to 14 Mar 2027, so use the Christmas Tree Liner bus from Biei Station; the fields are private, play at Shikisai-no-Oka; end at Ningle Terrace after dark; DIY vs day tour trade-off.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Biei's snow tree",
+   "in one day",
+   "from Sapporo"
+  ]
+ },
+ "cover": {
+  "title": "Biei's [snow tree]|in one day|from Sapporo",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "bi_tree2.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "bi_tree1.mp4"
+    ],
+    [
+     "bi_tree5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Biei's famous snow tree, in one day from Sapporo. Here's how.",
+     "Biei's famous snow tree, in one day from Sapporo. Here's how."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "bi_road.mp4"
+    ],
+    [
+     "bi_tree4.mp4"
+    ],
+    [
+     "bi_kiha.jpg"
+    ],
+    [
+     "bi_road2.mp4"
+    ],
+    [
+     "bi_tree2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: you can't drive up to the tree by day.",
+     "One: you can't drive up to the tree by day."
+    ],
+    [
+     "This winter the road in front is for walkers only, from nine to four, until March fourteenth.",
+     "This winter the road in front is for walkers only, 9:00 to 16:00, until 14 March."
+    ],
+    [
+     "Take the small bus from Biei Station: two thousand yen, three times a day, booked online.",
+     "Take the small bus from Biei Station: ¥2,000, 3 times a day, booked online."
+    ],
+    [
+     "You get about twenty minutes there. There's no toilet, so go before you leave.",
+     "You get about 20 minutes there. There's no toilet, so go before you leave."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The road is closed by day",
+    "small": "bus from Biei Station, ¥2,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "bi_hillA.mp4"
+    ],
+    [
+     "bi_field.mp4"
+    ],
+    [
+     "bi_farm.mp4"
+    ],
+    [
+     "bi_hillB.mp4"
+    ],
+    [
+     "bi_smob.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: stay on the road, and play somewhere else.",
+     "Two: stay on the road, and play somewhere else."
+    ],
+    [
+     "The white hills are private farms, with wheat growing under the snow.",
+     "The white hills are private farms, with wheat growing under the snow."
+    ],
+    [
+     "To play, go to Shikisai-no-Oka, a flower farm that turns into a snow park in winter.",
+     "To play, go to Shikisai-no-Oka, a flower farm that turns into a snow park in winter."
+    ],
+    [
+     "Snow raft rides are twelve hundred yen, and snowmobiles start at fifteen thousand.",
+     "Snow raft rides are ¥1,200, and snowmobiles start at ¥15,000."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Play at Shikisai-no-Oka",
+    "small": "snow raft ¥1,200, until 16:30"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "bi_ning.mp4"
+    ],
+    [
+     "bi_walk.mp4"
+    ],
+    [
+     "bi_h100.mp4"
+    ],
+    [
+     "bi_trees.mp4"
+    ],
+    [
+     "bi_rail.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: finish at Ningle Terrace after dark.",
+     "Three: finish at Ningle Terrace after dark."
+    ],
+    [
+     "It's a path of little wooden craft shops in the Furano forest, and one of our favourite spots.",
+     "It's a path of little wooden craft shops in the Furano forest, and one of our favourite spots."
+    ],
+    [
+     "Doing all three by train and bus in one day is hard.",
+     "Doing all three by train and bus in one day is hard."
+    ],
+    [
+     "A day tour from Sapporo takes about ten hours.",
+     "A day tour from Sapporo takes about 10 hours."
+    ],
+    [
+     "But ask first: with the road closed, some tours only drive past the tree.",
+     "But ask first: with the road closed, some tours only drive past the tree."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "End at Ningle Terrace",
+    "small": "lights on from about 4 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "bi_tree3.mp4"
+    ],
+    [
+     "bi_birch.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Biei guide.",
+     "Comment DM for our full Biei guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Biei's snow tree in one day from Sapporo: plan it like this 🎄❄️\nHokkaido this winter\n\n1️⃣ You can't drive up to the tree by day\nFrom 28 Nov 2026 to 14 Mar 2027 the road in front is for walkers only, 9:00–16:00. Take the Christmas Tree Liner bus from Biei Station: 10:45, 13:20 or 14:50, ¥2,000, booked online (1 Dec–28 Feb, not 31 Dec–5 Jan). About 20 min at the tree, no toilet there.\n\n2️⃣ Stay on the road, play at Shikisai-no-Oka\nThe white hills are private farms with wheat under the snow. At Shikisai-no-Oka a snow raft ride is ¥1,200 and snowmobiles start at ¥15,000.\n\n3️⃣ Finish at Ningle Terrace after dark\nLittle wooden craft shops in the Furano forest. All three by train and bus in one day is hard; a day tour takes about 10 hours, but ask if it really stops at the tree.\n\n💬 Comment DM and we'll send you our full Biei guide (Blue Pond lights, the last bus back, the frozen waterfall).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (snowmobile clip: illustrative). 📷 Photo: Olegushka, CC BY-SA 4.0, via Wikimedia Commons.\n\n#Biei #Hokkaido #Furano #Sapporo #JapanWinter"
+}

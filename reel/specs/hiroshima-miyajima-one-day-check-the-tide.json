@@ -1,0 +1,219 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "series": "Japan day trips",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "hiroshima-miyajima-one-day-check-the-tide",
+ "keyword": "MIYAJIMA",
+ "guide": "hiroshima-miyajima-one-day",
+ "emph": [
+  "island first",
+  "after dark",
+  "on the right",
+  "before"
+ ],
+ "pronounce": [
+  "Hiroshima",
+  "Miyajima"
+ ],
+ "promise": "Hiroshima and Miyajima in one day in January 2027: high tide (gate floats above ~250 cm) falls in the morning or around midday on most January days, so do the island first; JR train + JR ferry about 45 min ~¥620, ferry passes the gate 9:10-16:10; Peace Museum in the afternoon, ¥200, before 16:30, closed 30-31 December.",
+ "hook": {
+  "tag": "JAPAN DAY TRIPS",
+  "lines": [
+   "Hiroshima + Miyajima",
+   "in one day:",
+   "check the tide"
+  ]
+ },
+ "cover": {
+  "title": "Hiroshima +|Miyajima in one day:|check the [tide]",
+  "category": "JAPAN DAY TRIPS",
+  "color": "coral",
+  "clip": "hm_t1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hm_t4.mp4"
+    ],
+    [
+     "hm_t2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hiroshima and Miyajima in one day? Check the tide first.",
+     "Hiroshima + Miyajima in one day? Check the tide first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hm_t1.mp4"
+    ],
+    [
+     "hm_t5.mp4"
+    ],
+    [
+     "hm_t3.mp4"
+    ],
+    [
+     "hm_t6.mp4"
+    ],
+    [
+     "hm_isl.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: in January, do the island first.",
+     "One: in January, do the island first."
+    ],
+    [
+     "The big red gate floats when the tide is high, and on most January days that's in the morning or around noon.",
+     "The big red gate floats when the tide is high, and on most January days that's in the morning or around noon."
+    ],
+    [
+     "Want to walk out to it instead? In January, the tide is low enough mostly after dark.",
+     "Want to walk out to it instead? In January, the tide is low enough mostly after dark."
+    ],
+    [
+     "So look up your date in the Miyajima tide table before you plan the day.",
+     "So look up your date in the Miyajima tide table before you plan the day."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "January: island first",
+    "small": "gate floats above about 250 cm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hm_227.jpg"
+    ],
+    [
+     "hm_stn.jpg"
+    ],
+    [
+     "hm_maru.jpg"
+    ],
+    [
+     "hm_sea.mp4"
+    ],
+    [
+     "hm_city.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the JR train, then the JR ferry.",
+     "Two: take the JR train, then the JR ferry."
+    ],
+    [
+     "It's about forty-five minutes from Hiroshima Station, for about six hundred twenty yen.",
+     "It's about 45 minutes from Hiroshima Station, for about ¥620."
+    ],
+    [
+     "From ten past nine to ten past four, the JR boat passes close to the gate. Stand on the right.",
+     "From 9:10 to 16:10, the JR boat passes close to the gate. Stand on the right."
+    ],
+    [
+     "The tram is cheaper, but it takes over an hour.",
+     "The tram is cheaper, but it takes over an hour."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "JR train + JR ferry",
+    "small": "45 min, about ¥620"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hm_mus3.jpg"
+    ],
+    [
+     "hm_cen.jpg"
+    ],
+    [
+     "hm_d1.mp4"
+    ],
+    [
+     "hm_mus4.jpg"
+    ],
+    [
+     "hm_d2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: save the Peace Museum for the afternoon.",
+     "Three: save the Peace Museum for the afternoon."
+    ],
+    [
+     "It's two hundred yen. Plan about ninety minutes, and an hour for the park and the dome.",
+     "It's ¥200. Plan about 90 minutes, and an hour for the park and the dome."
+    ],
+    [
+     "Walk in before four thirty. After that, you need a time slot booked online.",
+     "Walk in before 16:30. After that, you need a time slot booked online."
+    ],
+    [
+     "And skip December thirtieth and thirty-first. It's closed.",
+     "And skip 30 and 31 December. It's closed."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Peace Museum after lunch",
+    "small": "¥200, winter hours to 18:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hm_shr.mp4"
+    ],
+    [
+     "hm_t7.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hiroshima guide.",
+     "Comment DM for our full Hiroshima guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hiroshima + Miyajima in one day: check the tide first ⛩️🌊\nJapan day trips\n\n1️⃣ In January, do the island first\nThe gate looks like it floats above about 250 cm of tide. On most January days that's in the morning or around noon. Low enough to walk out (under 100 cm) is mostly after dark. Look up your date in the Miyajima tide table.\n\n2️⃣ JR train + JR ferry\nAbout 45 min and ¥620 from Hiroshima Station (plus a ¥100 island tax). From 9:10 to 16:10 the JR boat passes close to the gate: stand on the right.\n\n3️⃣ Peace Museum in the afternoon\n¥200, about 90 min inside. Walk in before 16:30; later slots are booked online. Closed 30–31 December.\n\n💬 Comment DM and we'll send you our full Hiroshima guide (January + February tide times, which pass pays, where to eat).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: khws4v1 (CC BY-SA 2.0), Naokijp, そらみみ (CC BY-SA 4.0), Sarah Stierch (CC BY 4.0), lumoplank (CC0).\n\n#Hiroshima #Miyajima #Itsukushima #JapanTravel #JapanWinter"
+}

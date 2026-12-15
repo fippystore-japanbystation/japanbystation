@@ -1,0 +1,232 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "series": "Tokyo day trips",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "mt-fuji-kawaguchiko-one-day-from-tokyo",
+ "keyword": "FUJIDAY",
+ "guide": "mt-fuji-lake-kawaguchi-one-day-from-tokyo",
+ "emph": [
+  "red pagoda",
+  "Shimoyoshida",
+  "Oishi Park",
+  "before you go"
+ ],
+ "pronounce": [
+  "Shimoyoshida",
+  "Shinjuku",
+  "Kawaguchiko",
+  "Oishi"
+ ],
+ "promise": "Mt Fuji and Lake Kawaguchi in one day from Tokyo: Chureito Pagoda first (Shimoyoshida Station, 398 steps, free), Oishi Park after lunch by Red Line bus, book the return (last direct train 17:41 weekdays, ¥4,200; bus ¥2,000-2,200), day tour trade-off, live cameras the night before.",
+ "hook": {
+  "tag": "TOKYO DAY TRIPS",
+  "lines": [
+   "Mt Fuji in one day",
+   "from Tokyo:",
+   "go in this order"
+  ]
+ },
+ "cover": {
+  "title": "Mt Fuji in|[one day]|from Tokyo",
+  "category": "TOKYO DAY TRIPS",
+  "color": "sun",
+  "clip": "fj_lk2.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fj_sil.mp4"
+    ],
+    [
+     "fj_tr.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Mount Fuji in one day from Tokyo? Go in this order.",
+     "Mt Fuji in one day from Tokyo? Go in this order."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fj_pag4.mp4"
+    ],
+    [
+     "fj_sta2.jpg"
+    ],
+    [
+     "fj_sta3.jpg"
+    ],
+    [
+     "fj_pag2.mp4"
+    ],
+    [
+     "fj_pag1.mp4"
+    ],
+    [
+     "fj_pag3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: start at the red pagoda, not the lake.",
+     "One: start at the red pagoda, not the lake."
+    ],
+    [
+     "Get off at Shimoyoshida, three stops before the lake. The direct train from Shinjuku stops there.",
+     "Get off at Shimoyoshida, 3 stops before the lake. The direct train from Shinjuku stops there."
+    ],
+    [
+     "It's ten to twenty minutes on foot, then three hundred ninety-eight steps.",
+     "It's 10 to 20 minutes on foot, then 398 steps."
+    ],
+    [
+     "It's free and always open.",
+     "It's free and always open."
+    ],
+    [
+     "Go early. Fuji is more likely to be clear in the morning than in the afternoon.",
+     "Go early. Fuji is more likely to be clear in the morning than in the afternoon."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Red pagoda first",
+    "small": "Shimoyoshida Station, 398 steps"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fj_lk1.mp4"
+    ],
+    [
+     "fj_lk2.mp4"
+    ],
+    [
+     "fj_lk3.mp4"
+    ],
+    [
+     "fj_oi1.jpg"
+    ],
+    [
+     "fj_lk5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: after lunch, cross to the far side of the lake.",
+     "Two: after lunch, cross to the far side of the lake."
+    ],
+    [
+     "Take the Red Line bus from Kawaguchiko Station to Oishi Park, the last stop, about thirty minutes.",
+     "Take the Red Line bus from Kawaguchiko Station to Oishi Park, the last stop, about 30 minutes."
+    ],
+    [
+     "From there, you see Fuji right across the water.",
+     "From there, you see Fuji right across the water."
+    ],
+    [
+     "The last bus back to the station leaves at six twenty-seven.",
+     "The last bus back to the station leaves at 18:27."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Oishi Park, across the lake",
+    "small": "Red Line bus, about 30 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fj_ex.jpg"
+    ],
+    [
+     "fj_rail.mp4"
+    ],
+    [
+     "fj_busta.jpg"
+    ],
+    [
+     "fj_busta2.jpg"
+    ],
+    [
+     "fj_cl.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: book your way back before you go.",
+     "Three: book your way back before you go."
+    ],
+    [
+     "On weekdays the last direct train leaves at five forty-one. Every seat is reserved, and they sell out.",
+     "On weekdays the last direct train leaves at 17:41. Every seat is reserved, and they sell out."
+    ],
+    [
+     "The bus is about half the price, but it can get stuck in traffic.",
+     "The bus is about half the price, but it can get stuck in traffic."
+    ],
+    [
+     "A day tour does the driving, with a set time at each stop.",
+     "A day tour does the driving, with a set time at each stop."
+    ],
+    [
+     "Either way, check the live Fuji cameras the night before.",
+     "Either way, check the live Fuji cameras the night before."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Book the way back",
+    "small": "train ¥4,200, bus ¥2,000–2,200"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fj_big.mp4"
+    ],
+    [
+     "fj_lk4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Mount Fuji day guide.",
+     "Comment DM for our full Mt Fuji day guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Mt Fuji in one day from Tokyo: go in this order 🗻🚆\nTokyo day trips\n\n1️⃣ Red pagoda first\nGet off at Shimoyoshida Station (the direct train from Shinjuku stops there). 10–20 min on foot, then 398 steps. Free, always open. Fuji is clearer in the morning than in the afternoon.\n\n2️⃣ After lunch: Oishi Park\nRed Line bus from Kawaguchiko Station to the last stop, about 30 min, for Fuji across the water. Last bus back 18:27.\n\n3️⃣ Book your way back before you go\nLast direct train on weekdays: 17:41, ¥4,200, reserved seats only. The bus is ¥2,000–2,200 but can sit in traffic. Check the live Fuji cameras the night before.\n\n💬 Comment DM and we'll send you our full Mt Fuji day guide (hour-by-hour plan, ropeway, what to do if it's cloudy).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Suikotei, MaedaAkihiko (CC BY-SA 4.0), 江戸前鰻 (CC BY 3.0), DimiTalen, lumoplank (CC0).\n\n#MtFuji #Kawaguchiko #ChureitoPagoda #Tokyo #JapanWinter"
+}

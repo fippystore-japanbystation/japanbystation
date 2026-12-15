@@ -1,0 +1,230 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "new-chitose-flying-home-before-security",
+ "keyword": "FLYHOME",
+ "guide": "new-chitose-airport-before-your-flight-home",
+ "emph": [
+  "before security",
+  "chocolate factory",
+  "hot spring",
+  "tattoos"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Hokkaido",
+  "Kinotoya",
+  "Jaga Pokkuru",
+  "Nama"
+ ],
+ "promise": "Flying home from New Chitose Airport: buy Hokkaido sweets before security (domestic terminal 2F, mostly until 20:00), see Royce' Chocolate World free (3F, factory 8:30-17:30), take a hot spring bath (domestic 4F, ¥2,600 with towels, 10:00-9:00, +¥2,000 after 1 am, no tattoos).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Flying home from",
+   "New Chitose?",
+   "Do this first"
+  ]
+ },
+ "cover": {
+  "title": "Flying home from|New Chitose?|Do [this] first",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "px_35837217.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ap_wing.mp4"
+    ],
+    [
+     "px_35837219.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Flying home from New Chitose? Do these before security.",
+     "Flying home from New Chitose? Do these before security."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ap_koi.jpg"
+    ],
+    [
+     "ap_shop.jpg"
+    ],
+    [
+     "ap_intl.jpg"
+    ],
+    [
+     "ap_tart.jpg"
+    ],
+    [
+     "ap_jaga.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: buy your Hokkaido sweets before security.",
+     "One: buy your Hokkaido sweets before security."
+    ],
+    [
+     "Most shops are on the second floor of the domestic terminal, and many close at eight in the evening.",
+     "Most shops are on the 2nd floor of the domestic terminal, and many close at 8 pm."
+    ],
+    [
+     "On an international flight? Walk over there first.",
+     "On an international flight? Walk over there first."
+    ],
+    [
+     "Eat a cheese tart from Kinotoya while you shop.",
+     "Eat a cheese tart from Kinotoya while you shop."
+    ],
+    [
+     "And take home Jaga Pokkuru, Hokkaido's potato sticks. They keep for about five months.",
+     "And take home Jaga Pokkuru, Hokkaido's potato sticks. They keep for about 5 months."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Sweets before security",
+    "small": "domestic terminal, 2nd floor"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ap_ch1.mp4"
+    ],
+    [
+     "ap_ch2.mp4"
+    ],
+    [
+     "ap_ch3.mp4"
+    ],
+    [
+     "ap_ch4.mp4"
+    ],
+    [
+     "ap_royce.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: see the chocolate factory inside the airport.",
+     "Two: see the chocolate factory inside the airport."
+    ],
+    [
+     "It's Royce' Chocolate World, on the third floor between the two terminals.",
+     "It's Royce' Chocolate World, on the 3rd floor between the two terminals."
+    ],
+    [
+     "It's free, and you watch through the glass.",
+     "It's free, and you watch through the glass."
+    ],
+    [
+     "The factory stops at five thirty, so go there first.",
+     "The factory stops at 17:30, so go there first."
+    ],
+    [
+     "Buying the soft Nama chocolate? It has to stay cold, so get it last.",
+     "Buying the soft Nama chocolate? It has to stay cold, so get it last."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Free chocolate factory",
+    "small": "3rd floor, 8:30–17:30"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ap_bath.mp4"
+    ],
+    [
+     "ap_oasis.jpg"
+    ],
+    [
+     "ap_a1.jpg"
+    ],
+    [
+     "px_19267311.jpg"
+    ],
+    [
+     "ap_a4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: long wait? Take a hot spring bath.",
+     "Three: long wait? Take a hot spring bath."
+    ],
+    [
+     "It's on the fourth floor of the domestic terminal. Twenty-six hundred yen, towels included.",
+     "It's on the 4th floor of the domestic terminal. ¥2,600, towels included."
+    ],
+    [
+     "It stays open all night, so you can also sleep there before an early flight.",
+     "It stays open all night, so you can also sleep there before an early flight."
+    ],
+    [
+     "After one a.m. it costs two thousand yen more. And they don't allow tattoos.",
+     "After 1 am it costs ¥2,000 more. And they don't allow tattoos."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Hot spring in the airport",
+    "small": "4th floor, ¥2,600"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ap_snow.mp4"
+    ],
+    [
+     "ap_h100.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full New Chitose guide.",
+     "Comment DM for our full New Chitose guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Flying home from New Chitose? Do this before security ✈️🍫♨️\nHokkaido this winter\n\n1️⃣ Buy your Hokkaido sweets first\nMost shops are on the 2nd floor of the domestic terminal, before security, and many close at 20:00. On an international flight, walk over there first. Try Kinotoya's cheese tart; Jaga Pokkuru potato sticks keep for about 5 months.\n\n2️⃣ See the chocolate factory\nRoyce' Chocolate World, 3rd floor between the two terminals. Free, factory 8:30–17:30. Nama chocolate has to stay cold, so buy it last.\n\n3️⃣ Long wait? Hot spring bath\n4th floor of the domestic terminal, ¥2,600 with towels, 10:00 to 9:00 the next day. After 1 am it's ¥2,000 more. No tattoos.\n\n💬 Comment DM and we'll send you our full New Chitose guide (when to leave Sapporo, what to buy where, sleeping at the airport).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (plane, chocolate and bath clips: illustrative). 📷 Photos: Pexels; via Wikimedia Commons: Abasaa (public domain), bryan... (CC BY-SA 2.0), 耕太郎 (CC BY-SA 3.0), Antonio733, 些細な日常 (CC BY-SA 4.0), inunami (CC BY 2.0).\n\n#NewChitose #Hokkaido #Sapporo #JapanAirport #JapanWinter"
+}

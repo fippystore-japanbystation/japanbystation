@@ -340,6 +340,8 @@ try: AFF={k:v for k,v in _json_aff.load(open(os.path.join(os.path.dirname(os.pat
 except Exception: AFF={}
 _KS=lambda q:"https://www.klook.com/en-US/search/result/?query="+q.replace(" ","%20")
 BOOK={
+ "mt-fuji-lake-kawaguchi-one-day-from-tokyo.html":[("Mt Fuji day tour from Tokyo on Klook","Usually the red pagoda, Oishi Park and Oshino Hakkai with the driving done; meets at Tokyo or Shinjuku Station.","https://www.klook.com/en-US/activity/93901-mtfuji-one-day-tour-tokyo/"),("Mt Fuji Panoramic Ropeway on Klook","The return ticket ahead, if you swap the lake park for the ropeway.","https://www.klook.com/activity/89462-mt-fuji-panoramic-ropeway-round-trip-ticket-yamanashi/"),("Hotels in Kawaguchiko on Klook","One night gives you a second morning if Fuji hides.",_KS("kawaguchiko hotel")),("Japan eSIM on Klook","Check the live Fuji cameras from the train.",_KS("japan esim"))],
+ "new-chitose-airport-before-your-flight-home.html":[("Private airport van on Klook","For a group with big bags: hotel door to airport, no suitcases through the snow. Enter people AND cases.","https://www.klook.com/en-US/airport-transfers/service/cts-new-chitose-airport/"),("Hotels near New Chitose Airport on Klook","For an early winter flight, a bed close to the terminal beats the first train.",_KS("new chitose airport hotel")),("Lake Shikotsu tours on Klook","If you have a whole last day: the lake is under an hour from the airport.",_KS("lake shikotsu"))],
  "japan-cherry-blossom-2027-when-and-where.html":[("Japan eSIM on Klook","Data from the airport, for checking the bloom forecasts and park notices each morning.",_KS("japan esim")),("Shinkansen tickets on Klook","Tokyo first, Kyoto and Osaka next: the bullet train between them, booked in English.",_KS("shinkansen ticket"))],
  "tokyo-cherry-blossom-spots-by-station.html":[("Tokyo Subway Ticket on Klook","24, 48 or 72 hours of Tokyo Metro and Toei lines: Kudanshita, Naka-Meguro, Shinjuku-Gyoemmae and Asakusa on one pass.",_KS("tokyo subway ticket")),("Tokyo cherry blossom tours on Klook","A guided hanami walk or river cruise, if you'd rather someone else plans the route.",_KS("tokyo cherry blossom"))],
  "osaka-cherry-blossom-spots-by-station.html":[("Osaka Amazing Pass on Klook","A day of unlimited subway rides: Tenmabashi for the river and the Mint, Tanimachi 4-chome for the castle.",_KS("osaka amazing pass")),("Osaka cherry blossom cruises and tours on Klook","See the Okawa riverside trees from the water, if you'd rather not walk the crowded banks.",_KS("osaka cherry blossom"))],
@@ -1389,6 +1391,7 @@ DMBOOK_GYG={
  "otaru-from-sapporo-half-day-or-overnight.html":(["If you'd rather have it guided: there's a day trip from Sapporo that does Otaru and Hokkaido Shrine with the transport sorted. It's on GetYourGuide here if it helps:"],"/sapporo-l32644/from-sapporo-otaru-and-hokkaido-shrine-day-trip-t1263702/"),
 }
 DMBOOK_CUSTOM={
+ "mt-fuji-lake-kawaguchi-one-day-from-tokyo.html":["If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"],
  "shiroi-koibito-park-winter-illumination-2026.html":["If you want to go inside: the park ticket covers the paid area with the factory and the chocolate exhibits, and the winter lights outside are free anyway. It's on Klook here if it helps:"],
  "mount-moiwa-ropeway-night-view.html":["If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"],
  "shibuya-sky-tickets-sunset.html":["If you want a sunset slot: Shibuya Sky tickets are for a set entry time and the sunset ones go first, so book once your date is fixed. Bring your passport, they check it at the door now. It's on Klook here if it helps:"],
@@ -1480,6 +1483,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "mt-fuji-lake-kawaguchi-one-day-from-tokyo.html":("a Mt Fuji day tour","https://klook.tpx.lu/JvSsmMdx"),
  "suica-in-hokkaido-where-it-works.html":("the Sapporo-Furano Area Pass","https://klook.tpx.lu/qqpA7lK9"),
  "hokkaido-rail-pass-which-one-pays.html":("the Sapporo-Furano Area Pass","https://klook.tpx.lu/qqpA7lK9"),
  "tokyo-ic-card-or-subway-pass.html":("the Tokyo Subway Ticket","https://klook.tpx.lu/rGXFlBSM"),
