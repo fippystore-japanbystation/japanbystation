@@ -1404,6 +1404,11 @@ DMBOOK_CUSTOM={
  "tokyo-winter-unique-things-to-book.html":["The one we'd look at: a 2-day trip with Ginzan Onsen's snowy hot-spring street, the frozen snow monster trees from the Zao ropeway and a night at a hot-spring hotel. Hard to plan yourself in winter. It's on Klook here if it helps:"],
  "kaiyukan-dinner-after-the-aquarium.html":["You can pick a Kaiyukan entry time that fits your dinner plan, so no queue at the gate. It's on Klook here if it helps:"],
  "himeji-castle-and-garden-back-in-osaka-by-six.html":["You can get the Himeji Castle ticket ahead and skip the counter line in the morning. It's on Klook here if it helps:"],
+ "tokyo-skytree-or-tokyo-tower.html":["If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:"],
+ "jigokudani-snow-monkeys-from-tokyo.html":["If you'd rather skip the bullet train, the bus pass and the icy trail planning: there's a day coach tour from Shinjuku with an English guide that includes the park ticket, about 2 hours with the monkeys and a beef sukiyaki lunch, back in Shinjuku around 20:00. It's on Klook here if it helps:"],
+ "noboribetsu-onsen-from-sapporo-day-trip-or-night.html":["If you'd rather not juggle the train and the onsen bus in the snow: there's a one-day bus tour from Sapporo that does Noboribetsu's Hell Valley and Lake Toya with the snowy view of Mt Yotei, back the same evening. It's on Klook here if it helps:"],
+ "umeda-sky-building-from-osaka-station.html":["If you're going for sunset: you can get the Kuchu Teien Observatory ticket ahead (the building's own site points to this one), so you go straight up instead of queuing at the counter. It's on Klook here if it helps:"],
+ "kansai-airport-to-osaka.html":["If your hotel is in Umeda, Tennoji or near Shin-Osaka: the HARUKA gets you there with no change, and you can buy the ticket in English before you land, so there's one less queue after the flight. It's on Klook here if it helps:"],
  "asahiyama-zoo-in-winter-from-sapporo.html":[
   "Btw if you'd rather not deal with trains and buses: there's a day tour from Sapporo that does the zoo in the morning, then the snow fields at Shikisai-no-Oka, the Biei Christmas tree, the Blue Pond and Ningle Terrace before heading back. Doing all of that on your own in winter is pretty tricky without a car, so it saves a lot of planning. It's on Klook here if it helps:",
   "If you want the easy way: there's a day tour from Sapporo that covers the zoo, the Blue Pond, the Biei snow fields and Ningle Terrace in one go. No working out buses in the snow. It's on Klook here if it helps:"],
@@ -1486,6 +1491,12 @@ DMBOOK={
  "park-hyatt-niseko-hanazono-ski-stay.html":("a room at Park Hyatt Niseko","https://klook.tpx.lu/OqufHuNR"),
  "biei-blue-pond-winter-from-sapporo.html":("the Blue Pond night tour","https://klook.tpx.lu/ytKp5f26"),
  "tokyo-to-kyoto-osaka-shinkansen.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),
+ # 15 Dec 2026 (nightly review #3, Ling OK): Reel keywords that had no booking line. OTARUAQUARIUM + MOIWA skipped: no exact product on Klook.
+ "tokyo-skytree-or-tokyo-tower.html":("Tokyo Skytree tickets","https://klook.tpx.lu/dOiYqvdV"),
+ "jigokudani-snow-monkeys-from-tokyo.html":("the snow monkey day tour from Tokyo","https://klook.tpx.lu/6AiFUnBd"),
+ "noboribetsu-onsen-from-sapporo-day-trip-or-night.html":("the Noboribetsu + Lake Toya day tour","https://klook.tpx.lu/qxxaLJV2"),
+ "umeda-sky-building-from-osaka-station.html":("Umeda Sky Building tickets","https://klook.tpx.lu/MO1IcfRw"),
+ "kansai-airport-to-osaka.html":("your HARUKA tickets","https://klook.tpx.lu/K3CSvt1a"),
 }
 
 # keywords.json for the Instagram comment -> DM workflow (one unique keyword per guide)
