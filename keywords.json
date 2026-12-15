@@ -5935,6 +5935,18 @@
    ]
   }
  },
+ "IKEBUKUROEXIT": {
+  "url": "https://japanbystation.com/ikebukuro-station-which-exit",
+  "title": "Ikebukuro Station: Which Exit? 35 for Sunshine City, 4 for the Hotel Metropolitan Side, 20a for Chinatown",
+  "teaser": {
+   "lines": [
+    "In short: Exit 35 for Sunshine City, 20a for Chinatown, 4 for the lift. Ikebukuro's exits were renamed in 2019, so old maps and new signs disagree.",
+    "Quick look at what's inside: Exit 35 for Sunshine City, 20a for Chinatown, 4 for the lift. Ikebukuro's exits were renamed in 2019, so old maps and new signs disagree.",
+    "The short version: Exit 35 for Sunshine City, 20a for Chinatown, 4 for the lift. Ikebukuro's exits were renamed in 2019, so old maps and new signs disagree.",
+    "What's in it: Exit 35 for Sunshine City, 20a for Chinatown, 4 for the lift. Ikebukuro's exits were renamed in 2019, so old maps and new signs disagree."
+   ]
+  }
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
   "title": "All our Tokyo guides"
