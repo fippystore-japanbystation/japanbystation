@@ -1,0 +1,208 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "hokkaido-train-cancelled-by-snow-3-steps",
+ "keyword": "CHITOSE",
+ "guide": "new-chitose-airport-to-sapporo",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "early",
+  "ticket",
+  "refunded"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo",
+  "Chitose"
+ ],
+ "promise": "Snow-cancelled trains in Hokkaido: JR Hokkaido status page in English, airport bus 70–90 min ~¥1,500 / taxi from ~¥17,000, paper ticket full refund, limited express 2 h+ late = express charge back; JR pays no hotel/taxi. JR Hokkaido disruption page + FAQ, jr-group.jp, Hokkaido Shimbun 27 Jan 2026, checked 15 Dec 2026.",
+ "hook_type": "PRACTICAL WINTER SERIES (problem → 3 steps), empty list",
+ "opening_type": "a plain question",
+ "series": "Practical winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Train cancelled",
+   "by snow? How to",
+   "save your day"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido train|[cancelled] by snow?|Save your day",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "tc_snowtr.jpg",
+  "t": 0
+ },
+ "speed": 1.1,
+ "sharp_fit": true,
+ "empty_list": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tc_hook.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Train cancelled by snow? Here's how to save your day.",
+     "Train cancelled by snow? Here's how to save your day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tc_yard.mp4"
+    ],
+    [
+     "tc_plow.jpg"
+    ],
+    [
+     "tc_cts_conc.jpg"
+    ],
+    [
+     "tc_win.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: check the trains before you leave your hotel.",
+     "One: check the trains before you leave your hotel."
+    ],
+    [
+     "Last January, heavy snow cancelled over eleven hundred trains in two days.",
+     "Last January, heavy snow cancelled over 1,100 trains in 2 days."
+    ],
+    [
+     "About seven thousand people got stuck at New Chitose Airport.",
+     "About 7,000 people got stuck at New Chitose Airport."
+    ],
+    [
+     "JR Hokkaido has an English status page for Sapporo Station. Save it now.",
+     "JR Hokkaido has an English status page for Sapporo Station. Save it now."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Check before you leave",
+    "small": "JR Hokkaido status page, in English"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tc_bus.mp4"
+    ],
+    [
+     "tc_bus_h.jpg"
+    ],
+    [
+     "tc_city.mp4"
+    ],
+    [
+     "tc_night.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: move to the airport bus early.",
+     "Two: move to the airport bus early."
+    ],
+    [
+     "It takes about seventy to ninety minutes, and costs about fifteen hundred yen.",
+     "It takes about 70 to 90 minutes, and costs about ¥1,500."
+    ],
+    [
+     "Everyone else has the same idea, and bad snow can stop the bus too.",
+     "Everyone else has the same idea, and bad snow can stop the bus too."
+    ],
+    [
+     "A taxi is about seventeen thousand yen, so share it with other travellers.",
+     "A taxi is about ¥17,000, so share it with other travellers."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Take the airport bus, early",
+    "small": "70–90 min, about ¥1,500"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tc_cts_gate.jpg"
+    ],
+    [
+     "tc_sap_w.jpg"
+    ],
+    [
+     "tc_snowtr.jpg"
+    ],
+    [
+     "tc_cts_tc.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: keep your ticket.",
+     "Three: keep your ticket."
+    ],
+    [
+     "If your train is cancelled and you don't travel, a paper ticket is refunded in full.",
+     "If your train is cancelled and you don't travel, a paper ticket is refunded in full."
+    ],
+    [
+     "Limited express two hours late? You get the express fee back.",
+     "Limited express 2 hours late? You get the express fee back."
+    ],
+    [
+     "But JR won't pay for your hotel or taxi, so sleep near the airport the night before you fly.",
+     "But JR won't pay for your hotel or taxi, so sleep near the airport the night before you fly."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Keep your ticket",
+    "small": "cancelled = full refund"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tc_nightb.mp4"
+    ],
+    [
+     "tc_busb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo airport guide.",
+     "Comment DM for our full Sapporo airport guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hokkaido train cancelled by snow? 3 steps to save your day 🚆❄️\nHokkaido this winter\n\n1️⃣ Check the trains before you leave your hotel\nOn 25–26 January this year, heavy snow cancelled 1,145 trains and about 7,000 people got stuck at New Chitose Airport. JR Hokkaido has a train status page in English for Sapporo Station. Save it before you fly.\n\n2️⃣ Move to the airport bus early\nAbout 70–90 min, about ¥1,500. It fills up fast, and bad snow can stop it too. A taxi starts at about ¥17,000 per car, so share it.\n\n3️⃣ Keep your ticket\nTrain cancelled and you don't travel? A paper ticket is refunded in full at a JR station. Limited express 2 hours or more late? The express fee comes back. JR doesn't pay for hotels or taxis, so sleep near the airport the night before you fly.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo airport guide (what happens to a rail pass, the Otaru bus, the delay certificate and how long you have to claim).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Travis Rigel Lukas Hornung (CC BY 2.0), iyoupapa (CC BY-SA 2.0), Mister0124 (CC BY-SA 4.0), 221.20 (public domain).\n\n#Hokkaido #Sapporo #NewChitoseAirport #JapanWinter #HokkaidoTravel"
+}

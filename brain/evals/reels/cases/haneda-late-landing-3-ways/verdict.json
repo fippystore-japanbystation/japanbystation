@@ -1,0 +1,20 @@
+{
+ "slug": "haneda-late-landing-3-ways",
+ "spec": "reel/specs/haneda-late-landing-3-ways.json",
+ "video": "reel/out/haneda-late-landing-3-ways.mp4",
+ "why_in_set": "v3 run 15 Dec ~16:00 MYT: Tokyo first-trip practical; dropped 5 times before because facts were stale, now re-confirmed and page fares updated; page gives airport hotel, Asakusa/Shibuya last trains, first trains, 24 h hot spring. Not booking-type.",
+ "judge": {
+  "J1 visuals match each sentence (plane window and Haneda at night, Haneda T3 monorail ticket area/platform/arrivals, Tokyo Station at night, Airport Limousine buses, Shinjuku at night, Tokyo taxis and night drive)": {
+   "pass": true,
+   "why": "contact sheet of rendered frames every 2.6 s viewed; mismatched clips replaced before the final render"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Airport Limousine late-night page, Ekitan + Funliday Monorail 0:10, Asuka Kotsu fixed fares from 20 Apr 2026; brain/facts.md 2026-12-15"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant or back-view figures only"
+  }
+ }
+}

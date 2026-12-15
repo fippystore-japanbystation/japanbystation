@@ -1,0 +1,205 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "shibuya-sky-sunset-for-less-3-tips",
+ "keyword": "SHIBUYASKY",
+ "guide": "shibuya-sky-tickets-sunset",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "emph": [
+  "before",
+  "midnight",
+  "hood"
+ ],
+ "pronounce": [
+  "Shibuya"
+ ],
+ "promise": "Shibuya Sky: on sale midnight JST 2 weeks ahead; ¥2,700 entry before 15:00 / ¥3,400 from 15:00 online; no time limit, no re-entry; December sunset ~16:30; no hats/bags/tripods on the roof, no suitcases. GO TOKYO spot page + trvlogue re-checked 15 Dec 2026; official page read 14 Dec 2026.",
+ "hook_type": "PRICE → HOW",
+ "opening_type": "a plain question",
+ "series": "Tokyo things to know",
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Shibuya Sky",
+   "at sunset:",
+   "how to pay less"
+  ]
+ },
+ "cover": {
+  "title": "Shibuya Sky sunset:|how to [pay less]|and get a slot",
+  "category": "TOKYO THIS WINTER",
+  "color": "sun",
+  "clip": "sk_ssset2.jpg",
+  "t": 0
+ },
+ "speed": 1.1,
+ "sharp_fit": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_dusk.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Want the sunset at Shibuya Sky? Here's how to pay less.",
+     "Want the sunset at Shibuya Sky? Here's how to pay less."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_ss14f_c.jpg"
+    ],
+    [
+     "sk_bld.mp4"
+    ],
+    [
+     "sk_x2.mp4"
+    ],
+    [
+     "sk_scr.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book two weeks ahead.",
+     "One: book two weeks ahead."
+    ],
+    [
+     "Tickets open at midnight Japan time, exactly two weeks before.",
+     "Tickets open at midnight Japan time, exactly 2 weeks before."
+    ],
+    [
+     "Sunset slots go first, and if a slot sells out online, the counter can't sell it either.",
+     "Sunset slots go first, and if a slot sells out online, the counter can't sell it either."
+    ],
+    [
+     "Nothing left? Keep checking, because cancelled tickets come back online.",
+     "Nothing left? Keep checking, because cancelled tickets come back online."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Book 2 weeks ahead",
+    "small": "opens at midnight, Japan time"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_x.mp4"
+    ],
+    [
+     "sk_ss10.jpg"
+    ],
+    [
+     "sk_ssset.jpg"
+    ],
+    [
+     "sk_ssw2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go in before three.",
+     "Two: go in before 3 pm."
+    ],
+    [
+     "It's twenty-seven hundred yen before three, and thirty-four hundred after.",
+     "It's ¥2,700 before 3 pm, and ¥3,400 after."
+    ],
+    [
+     "There's no time limit, and the December sun sets around four thirty.",
+     "There's no time limit, and the December sun sets around 4:30 pm."
+    ],
+    [
+     "So take the last cheaper slot and stay. You can't come back in once you leave.",
+     "So take the last cheaper slot and stay. You can't come back in once you leave."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Go in before 3 pm",
+    "small": "¥2,700 instead of ¥3,400"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk_ss13.jpg"
+    ],
+    [
+     "sk_ssw1.jpg"
+    ],
+    [
+     "sk_tilt.mp4"
+    ],
+    [
+     "sk_lock.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: wear a coat with a hood.",
+     "Three: wear a coat with a hood."
+    ],
+    [
+     "It's an open roof, two hundred twenty-nine metres up, and loose hats aren't allowed.",
+     "It's an open roof, 229 m up, and loose hats aren't allowed."
+    ],
+    [
+     "Bags, tripods and selfie sticks go in a locker too. Your phone is fine.",
+     "Bags, tripods and selfie sticks go in a locker too. Your phone is fine."
+    ],
+    [
+     "Leave your suitcase at the station. It can't go in at all.",
+     "Leave your suitcase at the station. It can't go in at all."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Wear a coat with a hood",
+    "small": "no hats or bags on the roof"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk_night.mp4"
+    ],
+    [
+     "sk_nightb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shibuya Sky guide.",
+     "Comment DM for our full Shibuya Sky guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shibuya Sky at sunset: how to pay ¥2,700, not ¥3,400 🌇🏙️\nTokyo this winter\n\n1️⃣ Book 2 weeks ahead\nTickets open at midnight Japan time, exactly 2 weeks before. Sunset slots go first, and the counter can't sell a slot that's sold out online. Nothing left? Keep checking: cancelled tickets come back.\n\n2️⃣ Go in before 3 pm\n¥2,700 online before 15:00, ¥3,400 from 15:00. There's no time limit and the December sun sets around 4:30 pm, so take the last cheaper slot and stay. No re-entry, so it's a long wait if it's cold.\n\n3️⃣ Wear a coat with a hood\nThe roof is open air, 229 m up. Loose hats, bags, tripods and selfie sticks go in a locker. Phones are fine. Suitcases can't go in at all.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Shibuya Sky guide (what to do if wind closes the roof, children's tickets, New Year hours and the free views nearby).\n➕ Follow us for more Tokyo tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Syced (CC0), Kakidai (CC BY-SA 4.0), Joli Rumi (CC BY-SA 4.0), Wei-Te Wong (CC BY-SA 2.0), Tennen-Gas (CC BY-SA 3.0).\n\n#ShibuyaSky #Tokyo #Shibuya #TokyoTravel #JapanTravelTips"
+}
