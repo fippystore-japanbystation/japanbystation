@@ -793,3 +793,4 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 ## GETYOURGUIDE OFF UNTIL APPROVED (Ling 16 Dec 00:11, urgent)
 - GYG application is still under review (partner.getyourguide.com/en-us/opportunities banner). build.py GYG_ON=False: no GYG rows on the website, no GYG DM line (Klook-vs-GYG DM test paused). Code, GYGBOOK and DMBOOK_GYG are kept (Ling: don't delete). When the affiliate monitor reports GYG approved: set GYG_ON=True, save, deploy-site, and restart the DM test.
 - Rule: "approved" only when the partner says so (banner gone / approval email), never because a dashboard or link builder opens.
+- NO FOOD REELS (Ling 16 Dec 00:41: "美食吃什么这个不需要"): stop "what to eat / food" Reels. The non-day-trip slots go to other activities and TRANSPORT (airports, trains/buses/passes, getting around in snow, station how-tos) and practical winter answers (what to wear etc.). Already-queued food Reels may still go out; make no new ones.
