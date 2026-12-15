@@ -57,3 +57,8 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - Travelpayouts GYG connection request: DECLINED (link generator says so).
 - Direct GYG Partner Program (partner.getyourguide.com, login fippystore@gmail.com, signed up 11 Dec): STILL UNDER REVIEW as of 16 Dec 00:11 (Opportunities page: "Your application is under review"). I wrongly called it active on 15 Dec because the dashboard and link builder open. Partner ID T68PPNS. Link format: https://www.getyourguide.com/<page>?partner_id=T68PPNS&utm_medium=online_publisher&cmp=<campaign>
 - Ling 15 Dec 19:22: GYG for Japan too — Western trip planners use it (he does). Use on the WEBSITE (BOOK boxes, planner, day-trip guides) as the option next to Klook; DMs keep the one Klook line.
+
+## Status check 16 Dec 00:20 (from the partners' own pages/emails)
+- Trip.com direct: APPROVED — welcome email 11 Dec "start earning from TODAY", Alliance ID (AID) 11688076. Partner site not signed in in the built-in browser yet (Ling to log in).
+- Agoda Global (CJ, advertiser 7865252, 4%): PENDING — CJ shows "Applied 11-12-2026", no active relationship. (CJ itself: Ling logged in 16 Dec.) Trip.com (Global) on CJ: not applied (we use Trip.com direct).
+- GetYourGuide direct: UNDER REVIEW (see above). Expedia Creator: approved 11 Dec (email), browser needs Ling's sign-in. Partnerize (Marriott): browser needs Ling's sign-in.
