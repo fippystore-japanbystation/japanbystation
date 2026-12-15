@@ -6108,6 +6108,30 @@
    ]
   }
  },
+ "OSAKAWEATHER": {
+  "url": "https://japanbystation.com/osaka-winter-what-to-wear",
+  "title": "What to Wear in Osaka in Winter: December, January and February",
+  "teaser": {
+   "lines": [
+    "In short: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
+    "Quick look at what's inside: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
+    "The short version: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
+    "What's in it: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month."
+   ]
+  }
+ },
+ "OSAKACOAT": {
+  "url": "https://japanbystation.com/osaka-winter-what-to-wear",
+  "title": "What to Wear in Osaka in Winter: December, January and February",
+  "teaser": {
+   "lines": [
+    "In short: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
+    "Quick look at what's inside: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
+    "The short version: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
+    "What's in it: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month."
+   ]
+  }
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo",
   "title": "All our Tokyo guides"
