@@ -521,8 +521,8 @@ TRIPBOOK={"sapporo-where-to-stay-first-trip.html":"sapporo","sapporo-in-december
 for _s,_c in TRIPBOOK.items():
     _nm,_pp=_TRIPCITY[_c]
     _row=(f"{_nm} hotels on Trip.com",f"One more place to compare {_nm} hotels, with prices and guest reviews; handy if you already use Trip.com.",_TRIP(_pp,"web-"+_s[:-5][:40]))
-    if _s in BOOK: BOOK[_s]=list(BOOK[_s])+[_row]
-    else: BOOK[_s]=[_row]
+    _rs=list(BOOK.get(_s,[])); _hi=[i for i,r in enumerate(_rs) if re.search(r'\b(hotels?|stays?|rooms?)\b',r[0],re.I)]
+    _rs.insert((_hi[0]+1) if _hi else len(_rs),_row); BOOK[_s]=_rs   # right after the first hotel row
 for _s,_rows in BOOK.items():
     if _s not in pages: continue
     _h,_c,_b=pages[_s]
