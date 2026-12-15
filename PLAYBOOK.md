@@ -753,3 +753,8 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - Need ~3 more tour-sized bookings by 31 Dec ≈ roughly double DM-driven Klook clicks (now ~2–4/day).
 - Priority: keywords that point to high-ticket day tours (Hokkaido winter tours, Fuji/Hakone, Nikko) get a DMBOOK line first; Reels whose keyword leads to a tour go first in the queue (moderate, not all-or-nothing).
 - Daily report: show Dec pot. earnings vs $50.
+
+## GETYOURGUIDE DIRECT (Ling 15 Dec 19:29)
+- GYG direct partner T68PPNS (TP request declined). build.py GYGBOOK + _GYG(path, cmp="web-<slug>") puts a GYG row 2nd in the website booking box. GA4 affiliate_click partner="gyg".
+- Done 15 Dec: 14 Hokkaido pages. Next: Tokyo (Nikko/Hakone/Fuji/Kamakura extra day, snow monkeys, Tsukiji/Ueno food), Kansai (extra-day, Hiroshima, Nara, Osaka food, Kyoto walks), then the Hokkaido planner results. Product URLs from GYG location pages (sapporo-l32644, tokyo-l193, osaka-l1204, kyoto-l96826, nara-l1707, hiroshima-l32662, hakone-l1875, nikko-l89510, kamakura-l32206, fujikawaguchiko-l145166) in the built-in browser; WebFetch is blocked by GYG robots.
+- DMs stay one Klook line.
