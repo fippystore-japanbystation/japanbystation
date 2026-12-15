@@ -727,3 +727,19 @@ Rules from now (override older section-7 volume rules):
 
 ## 15 Dec Ling — external videos
 - The external (ChatGPT-pipeline) Reels already in reels-queue.json post as queued ("upload 完就好了"): no parking, no reordering. After they're out, if they stay weak (14 Dec: 3 of 3 at 203–248 views, 2.9–4.5 s watch vs v3 median ~1,700), go back to the normal v3 format that got the strong views (Hokkaido winter one-place "3 tips/things", money/time answers). Question hooks ("which would you pick?") were the weakest; v3 hooks name the topic and the gain.
+
+## PRACTICAL WINTER SERIES (Ling 15 Dec 08:42: "穿什么这个很不错…平均看了19秒。同一类型的，不要只是说穿什么，还有其他的…你可以做决定…全部让你自己 automate")
+Why: "Sapporo this winter: what to wear at −7°C" = 4,601 views, 97 shares, 40 saves, 19 s average watch (best of 14 Dec; v3 median ~1,700 / 8–12 s). People send practical "survive the weather" tips to their travel buddy.
+Rule for the Reels producer: about 1 in 3 new Reels (moderate, never all) from this series until end of February. Hook = "<Place> this winter: <practical problem> at <a real number>" (the number is the hook: −7°C, 4:00 pm sunset, 2 cm of ice…), empty_list opening, 3 points, each with the exact thing to do/buy/where. Facts from official sources checked that run (JMA climate normals / tenki.jp for temperatures and daylight, JR operators for snow delays, shop official pages for products) and added to brain/facts.md with source + date. Never the same place+topic twice; never back-to-back with another series Reel.
+Topic list (pick, rotate places — Hokkaido about half, then Osaka, Tokyo, Kyoto):
+- Walking on Sapporo ice: 3 things that stop you slipping (shoes/grips, where the slippery spots are, Chikaho underground route)
+- Sapporo this winter: 3 things to pack you'll wish you had
+- Staying warm in Japan this winter: heat packs (kairo) and heat-tech — where to buy, how to use
+- Osaka this winter: what to wear (Osaka temperatures Dec–Feb, wind by the river, indoors is hot)
+- Tokyo this winter: what to wear + it gets dark by about 4:30 pm (plan sights before sunset)
+- Kyoto this winter: colder mornings than Osaka — what to wear for temples at 8 am (cold floors: socks!)
+- Hokkaido snow days: what to do when trains are delayed (JR Hokkaido info, buffer time to the airport)
+- Your phone in −10°C: battery drains — 3 fixes
+- Hokkaido sunset about 4 pm: how to plan a winter day
+- Onsen in the snow: 3 things first-timers get wrong (only facts we can source)
+EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 posted externals got 260–740 views with 3–5 s watch. The 6 unposted ones are in reels-queue.json "parked" (not deleted). Their guide pages + DM keywords stay live.
