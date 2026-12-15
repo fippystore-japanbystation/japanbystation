@@ -241,7 +241,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .fbtn{display:inline-block;background:#f2c46d;color:#2a1a00;font-weight:800;font-size:15px;border-radius:999px;padding:9px 16px}"
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
 # Ling 12 Dec 00:50: the big card was too big. Now a normal-size button right under the main-site button, in its own colour.
-_lb_pack=(_lb("/shop/hokkaido-winter/","Hokkaido in Winter: The Trip Pack","Our full winter plan in one PDF for your phone: getting around, food, ready-made day plans",cls="pack",ext=False,ic="❄️",tag="US$5.80") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:43: no more free planner; say plainly we have a paid plan and link its page
+_lb_pack=(_lb("/plan/hokkaido-winter/","Plan Your Hokkaido Winter Trip","A few quick choices, and you get your own day-by-day plan",cls="pack",ext=False,ic="❄️",tag="Free trip planner") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:52: bio links keep the free planner (no Trip Pack button there)
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
@@ -1575,11 +1575,13 @@ for _hub in ("tokyo","osaka","kyoto","hokkaido","fukuoka","nara","okinawa","hiro
         _kw[_K]={"url":"https://japanbystation.com/"+_hub,"title":f"All our {_hub.capitalize()} guides"}
 # Ling 12 Dec 10:28: the free Hokkaido planner is the current lead. Comment DM on a planner Reel -> the planner link,
 # a line about the website, and a soft ask for feedback (no booking line).
-# Ling 15 Dec 22:43: the free planner is dropped from promotion. PLANNER/PLAN keywords now send the Trip Pack page (US$5.80).
-_kw["PLANNER"]={"url":"https://japanbystation.com/shop/hokkaido-winter/","title":"Hokkaido in Winter: The Trip Pack (US$5.80)",
+# Ling 12 Dec 10:28: Comment DM on a planner Reel -> the planner link + a soft ask for feedback (no booking line).
+# Ling 15 Dec 22:52: anyone who asks for the planner still gets the FREE planner (never swap it for the paid pack).
+_kw["PLANNER"]={"url":"https://japanbystation.com/plan/hokkaido-winter/","title":"Free Hokkaido Winter Trip Planner",
  "teaser":{"lines":[
-  "It's our full Hokkaido winter plan in one PDF for your phone: getting around, food and ready-made day plans. US$5.80, and the page shows what's inside before you buy.",
-  "One PDF with everything from our Hokkaido guides and more, made to use on your phone on the trip. It's US$5.80, you can see what's inside on the page first."]}}
+  "It's free: a few quick choices and you get your own day-by-day plan. All our Hokkaido guides are on japanbystation.com/hokkaido too. If anything could be better, or if it helped, just reply here and tell us, we read every message.",
+  "Takes about a minute, and every stop links to our checked guide on japanbystation.com. We'd love to hear what you think: if something's missing or it helped your trip, reply here anytime.",
+  "Pick your days, pace and food, and it builds your plan. More Hokkaido guides at japanbystation.com/hokkaido. Tell us how it went: any idea to make it better, or if it helped, just reply here."]}}
 for _a in ("HOKKAIDOPLAN","PLAN","TRIPPLAN"): _kw.setdefault(_a,_kw["PLANNER"])
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
