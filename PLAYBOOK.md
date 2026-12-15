@@ -758,3 +758,7 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - GYG direct partner T68PPNS (TP request declined). build.py GYGBOOK + _GYG(path, cmp="web-<slug>") puts a GYG row 2nd in the website booking box. GA4 affiliate_click partner="gyg".
 - Done 15 Dec: 14 Hokkaido pages. Next: Tokyo (Nikko/Hakone/Fuji/Kamakura extra day, snow monkeys, Tsukiji/Ueno food), Kansai (extra-day, Hiroshima, Nara, Osaka food, Kyoto walks), then the Hokkaido planner results. Product URLs from GYG location pages (sapporo-l32644, tokyo-l193, osaka-l1204, kyoto-l96826, nara-l1707, hiroshima-l32662, hakone-l1875, nikko-l89510, kamakura-l32206, fujikawaguchiko-l145166) in the built-in browser; WebFetch is blocked by GYG robots.
 - DMs stay one Klook line.
+
+## DM TEST: KLOOK vs GETYOURGUIDE (Ling 15 Dec 19:34, started 15 Dec)
+- 17 Hokkaido keywords (book.alt in keywords.json from DMBOOK_GYG): each DM randomly gets the Klook OR the GYG line (50/50), still ONE booking line. n8n qFv4 counts sends in staticData S.ab {klook, gyg}.
+- Compare after ~2 weeks (or ~40 sends each): clicks (Travelpayouts igdm-* vs GYG cmp=igdm-*) and bookings per send. Report it in the daily report. Ling's hypothesis: some people trust GYG more (Western planners), others Klook.
