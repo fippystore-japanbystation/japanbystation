@@ -486,6 +486,8 @@ if TRIP_PACK_URL:
 TOPBOOK={"osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
 # Ling 15 Dec 19:29 "直接做 getyourguide direct": GYG direct partner (T68PPNS; the Travelpayouts GYG request was declined).
 # Western trip planners book on GYG, so it sits second in the website booking box, next to Klook. DMs keep the one Klook line.
+# Ling 16 Dec 00:11: GYG application is STILL UNDER REVIEW (my mistake on 15 Dec). Keep everything, but OFF until approved.
+GYG_ON=False
 def _GYG(path,cmp): return f"https://www.getyourguide.com{path}?partner_id=T68PPNS&utm_medium=online_publisher&cmp={cmp}"
 GYGBOOK={
  "asahiyama-zoo-in-winter-from-sapporo.html":("Asahiyama Zoo + Ningle Terrace winter bus tour on GetYourGuide","The same kind of day on GetYourGuide: about 10 hours from Sapporo in a small group, with the zoo and Furano's Ningle Terrace.","/sapporo-l32644/sapporo-biei-and-furano-flower-fields-and-blue-pond-tour-t695416/"),
@@ -503,7 +505,7 @@ GYGBOOK={
  "sapporo-where-locals-eat.html":("Sapporo guided food tour on GetYourGuide","About 4 hours in a small group with 10+ dishes and drinks, then you know where to go back on your own.","/sapporo-l32644/sapporo-guided-food-tour-with-10-dishes-and-drinks-t1122901/"),
  "sapporo-everyday-eats-jingisukan-miso-ramen.html":("Sapporo ramen tasting tour on GetYourGuide","Three mini bowls of ramen with a guide, an easy way to try more than one style.","/sapporo-l32644/sapporo-ramen-tasting-tour-with-3-mini-bowls-of-ramen-t1206513/"),
 }
-for _s,(_t,_n,_p) in GYGBOOK.items():
+for _s,(_t,_n,_p) in (GYGBOOK.items() if GYG_ON else []):
     _row=(_t,_n,_GYG(_p,"web-"+_s[:-5][:40]))
     if _s in BOOK: BOOK[_s]=list(BOOK[_s][:1])+[_row]+list(BOOK[_s][1:])
     else: BOOK[_s]=[_row]
@@ -1561,7 +1563,7 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     if g["slug"] in DMBOOK:
         _lines=DMBOOK_CUSTOM.get(g["slug"]) or [t.replace("{x}",DMBOOK[g["slug"]][0]) for t in DMBOOK_LINES]
         _kw[k]["book"]={"text":_lines[0],"lines":_lines,"url":DMBOOK[g["slug"]][1]}
-        if g["slug"] in DMBOOK_GYG:   # Ling 15 Dec 19:34: A/B test, half the DMs get the GetYourGuide line instead of Klook
+        if GYG_ON and g["slug"] in DMBOOK_GYG:   # Ling 15 Dec 19:34: A/B test, half the DMs get the GetYourGuide line instead of Klook
             _gl,_gp=DMBOOK_GYG[g["slug"]]
             _kw[k]["book"]["alt"]={"partner":"gyg","lines":_gl,"url":_GYG(_gp,"igdm-"+g["slug"][:-5][:40])}
     for _al in (g.get("keyword_aliases") or []):   # Ling 25 Nov: area words like SHIBUYA can also trigger the guide
