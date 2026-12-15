@@ -1,0 +1,20 @@
+{
+ "slug": "penguins-and-blue-pond-from-sapporo-3-ways",
+ "spec": "reel/specs/penguins-and-blue-pond-from-sapporo-3-ways.json",
+ "video": "reel/out/penguins-and-blue-pond-from-sapporo-3-ways.mp4",
+ "why_in_set": "v3 run 15 Dec ~21:00 MYT: N WAYS, Hokkaido, the run's one booking-type Reel; keyword leads to the day tour (Dec goal) but the Reel gives the full do-it-yourself timetable and warns about tour routes. Page has the 8-step table, cash bus, cheaper bus, February nights.",
+ "judge": {
+  "J1 visuals match each sentence (real Asahiyama penguins, Lilac/Kamui, H100 train in snow, Biei Station, Blue Pond at night, Asahikawa Station, zoo bus, snowy Hokkaido road, Ningle Terrace)": {
+   "pass": true,
+   "why": "contact sheet of rendered frames every 1.6 s viewed; weak clips replaced before the final render"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Yahoo Transit 22 Dec 2026, WaTabi 27 Nov 2026, Klook page; brain/facts.md 2026-12-15"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, back-view or hands-only figures"
+  }
+ }
+}

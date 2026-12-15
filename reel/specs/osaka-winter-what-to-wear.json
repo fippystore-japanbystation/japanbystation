@@ -1,0 +1,207 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "osaka-winter-what-to-wear",
+ "keyword": "OSAKAWEATHER",
+ "guide": "osaka-winter-what-to-wear",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "empty_list": true,
+ "emph": [
+  "coat",
+  "pack",
+  "boots"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Uniqlo"
+ ],
+ "promise": "What to wear in Osaka in winter: JMA normals 1991-2020 (Jan high 9.7 / low 3.0, annual snowfall 1 cm), Uniqlo HEATTECH crew neck 1,290 yen (uniqlo.com/jp, 15 Dec 2026), stick-on kairo ~14 h, never on bare skin or asleep (Yamada media, Iwate Pref. PDF), konbini sell kairo (MATCHA). Checked 15 Dec 2026.",
+ "hook_type": "PRACTICAL WINTER SERIES (what to wear), empty list",
+ "opening_type": "a plain question",
+ "series": "Practical winter",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "Osaka in winter:",
+   "what to wear",
+   "at 3°C"
+  ]
+ },
+ "cover": {
+  "title": "Osaka in winter:|[what to wear]|at 3°C",
+  "category": "OSAKA THIS WINTER",
+  "color": "coral",
+  "clip": "ow_v_doton.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ow_v_shin.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka this winter: what to wear at three degrees.",
+     "Osaka this winter: what to wear at 3°C."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ow_v_coat.mp4"
+    ],
+    [
+     "ow_v_river.mp4"
+    ],
+    [
+     "ow_v_seat.mp4"
+    ],
+    [
+     "ow_uniqlo2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: bring one warm coat you can open.",
+     "One: bring one warm coat you can open."
+    ],
+    [
+     "January is about ten degrees by day, and three at night.",
+     "January is about 10°C by day, and 3°C at night."
+    ],
+    [
+     "But trains and shops are heated, so wear thin layers, not one thick jumper.",
+     "But trains and shops are heated, so wear thin layers, not one thick jumper."
+    ],
+    [
+     "Need a thermal top? Uniqlo sells them for thirteen hundred yen.",
+     "Need a thermal top? Uniqlo sells them for about ¥1,300."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "A coat you can open",
+    "small": "thin layers under it"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ow_v_doton.mp4"
+    ],
+    [
+     "ow_v_lawson.mp4"
+    ],
+    [
+     "ow_v_hands.mp4"
+    ],
+    [
+     "ow_v_handsb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: carry a heat pack after dark.",
+     "Two: carry a heat pack after dark."
+    ],
+    [
+     "The sun sets around five, and it gets cold fast by the canal.",
+     "The sun sets around 5 pm, and it gets cold fast by the canal."
+    ],
+    [
+     "Convenience stores and drugstores sell heat packs you shake or stick on.",
+     "Convenience stores and drugstores sell heat packs you shake or stick on."
+    ],
+    [
+     "Stick it on your shirt, never on bare skin, and take it off before you sleep.",
+     "Stick it on your shirt, never on bare skin, and take it off before you sleep."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "A heat pack after dark",
+    "small": "from a convenience store"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ow_v_sneak.mp4"
+    ],
+    [
+     "ow_v_wheel.mp4"
+    ],
+    [
+     "ow_v_lace.mp4"
+    ],
+    [
+     "ow_v_off.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: leave the snow boots at home.",
+     "Three: leave the snow boots at home."
+    ],
+    [
+     "Osaka gets about one centimetre of snow in a whole winter.",
+     "Osaka gets about 1 cm of snow in a whole winter."
+    ],
+    [
+     "Normal trainers are fine. Pick a pair that slips off easily.",
+     "Normal trainers are fine. Pick a pair that slips off easily."
+    ],
+    [
+     "Temples and some restaurants ask you to take your shoes off, so wear good socks.",
+     "Temples and some restaurants ask you to take your shoes off, so wear good socks."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Trainers, not snow boots",
+    "small": "easy to slip off + warm socks"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ow_v_taxi.mp4"
+    ],
+    [
+     "ow_v_canal.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka winter guide.",
+     "Comment DM for our full Osaka winter guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka this winter: what to wear at 3°C 🧥🧦\nOsaka this winter\n\n1️⃣ One warm coat you can open\nJanuary averages 9.7°C by day and 3.0°C at night. Trains, shops and restaurants are heated, so wear thin layers, not one thick jumper. Forgot a thermal top? Uniqlo's basic Heattech is ¥1,290.\n\n2️⃣ A heat pack after dark\nSunset is around 5 pm and it gets cold fast by the canal. Convenience stores and drugstores sell heat packs (\"kairo\"); the stick-on kind stays warm for about 10 to 14 hours. Stick it on your shirt, never on bare skin, and take it off before you sleep.\n\n3️⃣ Trainers, not snow boots\nOsaka gets about 1 cm of snow in a whole winter. Pick shoes that slip off easily and warm socks: temples and some restaurants ask you to take your shoes off.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Osaka winter guide (December, January and February side by side, when a day trip does need boots, what to skip packing and where to warm up).\n➕ Follow us for more Osaka tips.\n\n🎥 Video clips: Pexels. 📷 Photo: Mr.ちゅらさん (CC BY-SA 4.0), via Wikimedia Commons. Temperatures: Japan Meteorological Agency averages 1991–2020.\n\n#Osaka #OsakaWinter #OsakaTravel #JapanWinter #JapanTravelTips",
+ "speed": 1.1,
+ "sharp_fit": true
+}

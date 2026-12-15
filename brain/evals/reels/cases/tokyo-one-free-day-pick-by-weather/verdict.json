@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-one-free-day-pick-by-weather",
+ "spec": "reel/specs/tokyo-one-free-day-pick-by-weather.json",
+ "video": "reel/out/tokyo-one-free-day-pick-by-weather.mp4",
+ "why_in_set": "v3 run 15 Dec ~21:00 MYT: Choice Reel for Tokyo first-timers: decide by weather, not by list. New angle v the Nov 'one extra day' posts (Fuji City visibility record). Page adds Hakone closures, NIKKO PASS maths, bus option, who each day suits.",
+ "judge": {
+  "J1 visuals match each sentence (Fuji and pampas, Lake Kawaguchi, Fuji City road, Fuji Excursion train, cloudy Chureito, Shinkyo, Yomeimon, SPACIA X, Great Buddha, Enoden, Yuigahama sunset)": {
+   "pass": true,
+   "why": "contact sheet of rendered frames every 1.6 s viewed; weak clips replaced before the final render"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Yahoo Transit 22 Dec 2026, Fuji City PDF, JRE Media; brain/facts.md 2026-12-15"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, back-view or hands-only figures"
+  }
+ }
+}

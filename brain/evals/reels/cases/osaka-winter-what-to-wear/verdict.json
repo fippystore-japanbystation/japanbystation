@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-winter-what-to-wear",
+ "spec": "reel/specs/osaka-winter-what-to-wear.json",
+ "video": "reel/out/osaka-winter-what-to-wear.mp4",
+ "why_in_set": "v3 run 15 Dec ~21:00 MYT: PRACTICAL WINTER SERIES: same format as the Sapporo what-to-wear Reel (4,832 views, 19 s), new city, Osaka numbers. New page with month table, day-trip extras, free warm places, what to leave at home. Not booking-type.",
+ "judge": {
+  "J1 visuals match each sentence (coats in Shinsekai, coat belt, river by day, heated train seat, Uniqlo Namba Walk, Dotonbori at dusk, Lawson at night, gloved hands, trainers, laces, shoe off)": {
+   "pass": true,
+   "why": "contact sheet of rendered frames every 1.6 s viewed; weak clips replaced before the final render"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "JMA normals, uniqlo.com/jp, MATCHA, Yamada, Iwate Pref., explore.osaka; brain/facts.md 2026-12-15"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, back-view or hands-only figures"
+  }
+ }
+}

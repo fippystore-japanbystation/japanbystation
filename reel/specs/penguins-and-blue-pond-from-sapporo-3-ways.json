@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "penguins-and-blue-pond-from-sapporo-3-ways",
+ "keyword": "ASAHIYAMA",
+ "guide": "asahiyama-zoo-in-winter-from-sapporo",
+ "music": "m_japansnacks.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "empty_list": true,
+ "emph": [
+  "penguin",
+  "pond",
+  "route"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Asahikawa",
+  "Biei",
+  "Ningle"
+ ],
+ "promise": "Asahiyama Zoo penguin walk + Biei Blue Pond lights from Sapporo, 3 ways: trains+buses in one day (Yahoo Transit 22 Dec 2026: Lilac 8:00-9:25, Furano Line 16:30-17:03, Dohoku Bus 17:15-17:37 / 18:05-18:30, 18:40-19:13, Kamui 20:00-21:25; 15,380 yen fares), one night in Asahikawa, or a day tour (check the route names both). Checked 15 Dec 2026.",
+ "hook_type": "A-TO-B / N WAYS (booking-type), empty list",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Penguins and",
+   "the Blue Pond:",
+   "3 ways"
+  ]
+ },
+ "cover": {
+  "title": "Penguins and|[Blue Pond]|3 ways to see both",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "pb_pen1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "pb_v_hill.mp4"
+    ],
+    [
+     "pb_pen2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Penguins and the Blue Pond this winter? Three ways to see both.",
+     "Penguins and the Blue Pond this winter? 3 ways to see both."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "pb_lilac.jpg"
+    ],
+    [
+     "pb_pen1.jpg"
+    ],
+    [
+     "pb_v_train.mp4"
+    ],
+    [
+     "pb_biei.jpg"
+    ],
+    [
+     "pb_pond13.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: train and bus, both in one day.",
+     "One: train and bus, both in one day."
+    ],
+    [
+     "Take the eight o'clock train from Sapporo, in time for the eleven o'clock penguin walk.",
+     "Take the 8:00 train from Sapporo, in time for the 11:00 penguin walk."
+    ],
+    [
+     "Then the four thirty train to Biei, and the last bus to the pond at a quarter past five.",
+     "Then the 16:30 train to Biei, and the last bus to the pond at 17:15."
+    ],
+    [
+     "You get half an hour at the lights, for about fifteen thousand yen in fares.",
+     "You get half an hour at the lights, for about ¥15,400 in fares."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Train + bus, one long day",
+    "small": "8:00 out, back about 21:25"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "pb_asa.jpg"
+    ],
+    [
+     "pb_v_birch.mp4"
+    ],
+    [
+     "pb_bus.jpg"
+    ],
+    [
+     "pb_pen3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: sleep one night in Asahikawa.",
+     "Two: sleep one night in Asahikawa."
+    ],
+    [
+     "See the pond lights on the first evening, and the penguins the next morning.",
+     "See the pond lights on the first evening, and the penguins the next morning."
+    ],
+    [
+     "The zoo is forty minutes by bus from the station, so you can skip the early train.",
+     "The zoo is 40 minutes by bus from the station, so you can skip the early train."
+    ],
+    [
+     "Bring coins. That bus doesn't take Suica.",
+     "Bring coins. That bus doesn't take Suica."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "One night in Asahikawa",
+    "small": "pond first, penguins next day"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "pb_v_road.mp4"
+    ],
+    [
+     "pb_v_snowcar.mp4"
+    ],
+    [
+     "pb_v_ningle.mp4"
+    ],
+    [
+     "pb_pond19.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: a day tour from Sapporo.",
+     "Three: a day tour from Sapporo."
+    ],
+    [
+     "Someone else drives on the snow, and there's no last bus to watch.",
+     "Someone else drives on the snow, and there's no last bus to watch."
+    ],
+    [
+     "But read the route. Some winter tours go to the zoo and Ningle Terrace, and skip the pond.",
+     "But read the route. Some winter tours go to the zoo and Ningle Terrace, and skip the pond."
+    ],
+    [
+     "In December the pond lights up at four thirty, so pick one that gets there after dark.",
+     "In December the pond lights up at 16:30, so pick one that gets there after dark."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "A day tour from Sapporo",
+    "small": "check the route has both"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "pb_v_tree.mp4"
+    ],
+    [
+     "pb_v_win.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full penguin zoo guide.",
+     "Comment DM for our full penguin zoo guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Penguins and the Blue Pond this winter: 3 ways to see both 🐧💙\nHokkaido this winter\n\n1️⃣ Train + bus, one long day\n8:00 Lilac from Sapporo, zoo bus, 11:00 penguin walk. Then the 16:30 train from Asahikawa to Biei and the 17:15 bus to the Blue Pond (the last one). Back on the 18:05 bus, Sapporo about 21:25. About ¥15,400 in fares.\n\n2️⃣ One night in Asahikawa\nPond lights on the first evening, penguins the next morning. The zoo is 40 min by bus from the station (¥670, coins or ¥1,000 notes, no Suica).\n\n3️⃣ A day tour from Sapporo\nSomeone else drives on the snow. Read the route first: some winter tours do the zoo and Ningle Terrace and skip the pond. The pond lights up at 16:30 in December, 17:00 in January, 17:30 in February.\n\n⚠️ The penguin walk only starts once there's enough snow (18 December last winter), and the zoo is closed 30 Dec–1 Jan. Once snow settles, the pond is blue light on white, not blue water.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Asahiyama Zoo guide (the whole one-day timetable, the cheaper bus from Sapporo, the February late nights and what to wear).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Mister0124 (CC BY-SA 4.0), 青子守歌 (CC BY-SA 3.0), 姒姓賢寧 (CC BY 4.0), Calistemon (CC BY-SA 4.0), Rsa (CC BY-SA 3.0), なよろ (CC BY-SA 4.0).\n\n#Hokkaido #AsahiyamaZoo #BluePond #Biei #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true
+}
