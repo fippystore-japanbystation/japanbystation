@@ -62,3 +62,4 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - Trip.com direct: APPROVED — welcome email 11 Dec "start earning from TODAY", Alliance ID (AID) 11688076. Partner site not signed in in the built-in browser yet (Ling to log in).
 - Agoda Global (CJ, advertiser 7865252, 4%): PENDING — CJ shows "Applied 11-12-2026", no active relationship. (CJ itself: Ling logged in 16 Dec.) Trip.com (Global) on CJ: not applied (we use Trip.com direct).
 - GetYourGuide direct: UNDER REVIEW (see above). Expedia Creator: approved 11 Dec (email), browser needs Ling's sign-in. Partnerize (Marriott): browser needs Ling's sign-in.
+- 16 Dec 00:22: Ling signed in to Trip.com partners (deeplink tool works), Expedia Creator, Partnerize. Partnerize: Marriott International + Homes & Villas by Marriott = "Pending request" (not joined; "Your campaigns" empty).
