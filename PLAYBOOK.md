@@ -789,3 +789,7 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - PLANNER (Ling 22:52): bio links keep the free planner; anyone who asks for the planner gets the free planner (never swap it for the paid pack — don't mislead). Hokkaido guide DMs add the plain Trip Pack line (US$5.80).
 - Bio links (Ling 15 Dec 22:59): the planner slot is now the paid pack, named "First-Timer Hokkaido Trip Pack" (US$5.80, /shop/hokkaido-winter/). No "free planner" wording on /links. People who ask for the free planner by keyword still get the free planner.
 - DMs (Ling 15 Dec 23:24, "也不需要dm人写那么长"): NO Trip Pack line and no planner line in guide DMs (removed from n8n qFv4). Keep DMs short: greeting + guide link, short hint, one booking line, closer. Only the no-skis guide keeps its ice fishing line.
+
+## GETYOURGUIDE OFF UNTIL APPROVED (Ling 16 Dec 00:11, urgent)
+- GYG application is still under review (partner.getyourguide.com/en-us/opportunities banner). build.py GYG_ON=False: no GYG rows on the website, no GYG DM line (Klook-vs-GYG DM test paused). Code, GYGBOOK and DMBOOK_GYG are kept (Ling: don't delete). When the affiliate monitor reports GYG approved: set GYG_ON=True, save, deploy-site, and restart the DM test.
+- Rule: "approved" only when the partner says so (banner gone / approval email), never because a dashboard or link builder opens.

@@ -55,5 +55,5 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 
 ## GetYourGuide (15 Dec)
 - Travelpayouts GYG connection request: DECLINED (link generator says so).
-- Direct GYG Partner Program (partner.getyourguide.com, login fippystore@gmail.com, signed up 11 Dec): ACTIVE. Partner ID T68PPNS. Link format: https://www.getyourguide.com/<page>?partner_id=T68PPNS&utm_medium=online_publisher&cmp=<campaign>
+- Direct GYG Partner Program (partner.getyourguide.com, login fippystore@gmail.com, signed up 11 Dec): STILL UNDER REVIEW as of 16 Dec 00:11 (Opportunities page: "Your application is under review"). I wrongly called it active on 15 Dec because the dashboard and link builder open. Partner ID T68PPNS. Link format: https://www.getyourguide.com/<page>?partner_id=T68PPNS&utm_medium=online_publisher&cmp=<campaign>
 - Ling 15 Dec 19:22: GYG for Japan too — Western trip planners use it (he does). Use on the WEBSITE (BOOK boxes, planner, day-trip guides) as the option next to Klook; DMs keep the one Klook line.
