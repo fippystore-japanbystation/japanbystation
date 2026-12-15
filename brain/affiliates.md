@@ -24,6 +24,8 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - byFood is NOT on Involve Asia (checked 10 Dec) → only via Impact.
 - Skipped: Agoda EU (EU-only), Hotels.com/Expedia/Traveloka (country sites), Go City (1.4%), Klook via IA (already via Travelpayouts), Pelago (overlaps Klook).
 
+- STATUS 15 Dec: Rakuten Travel, Trip.com, Booking.com and Tiqets were all REJECTED on 11 Dec ("Property channel/promotional method is unsuitable for offer"; property = Blog, japanbystation.com). Reapply allowed from 19 Dec 2026. KKday is the only live IA program (3.5% base; 7% tours/experiences/transfers and 14% SIM for buyers from MY/SG/PH/TH/ID/VN/AU/NZ until 31 Dec) — not better than Klook overall, so no links placed yet.
+
 ## Placement plan (10 Dec, project lead)
 - Hotels: the booking.com buttons on ~127 guides get wrapped with the IA Booking.com link once approved (earns from Asian visitors; today they earn nothing). The "also check hotels in CITY" line moves from Klook to Trip.com once approved (higher hotel rate, 30-day cookie). Ryokan / onsen / one-night pages (Hakone, Arima, Jozankei, Kawaguchiko Fuji-view, Ginzan, Kinosaki-type) get Rakuten Travel instead of Trip.com.
 - Activities, passes, tickets: Klook stays. KKday/Tiqets only for a product Klook doesn't have.
