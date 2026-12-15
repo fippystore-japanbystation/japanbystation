@@ -246,6 +246,7 @@ _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
  +_lb_pack
+ +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
  +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨",tag="Hotels")
  +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
  +_lb("https://klook.tpx.lu/8HEpdIOt","Stay Connected Instantly","Online the moment you land, no Wi-Fi hunting",ic="📶",tag="eSIM")
@@ -1391,6 +1392,7 @@ DMBOOK_GYG={
  "otaru-from-sapporo-half-day-or-overnight.html":(["If you'd rather have it guided: there's a day trip from Sapporo that does Otaru and Hokkaido Shrine with the transport sorted. It's on GetYourGuide here if it helps:"],"/sapporo-l32644/from-sapporo-otaru-and-hokkaido-shrine-day-trip-t1263702/"),
 }
 DMBOOK_CUSTOM={
+ "tokyo-one-extra-day-nikko-hakone-fuji-kamakura.html":["If Mt Fuji is your pick and you'd rather not work out the trains and buses: there are day tours from Tokyo that do the driving. Check the forecast and the free cancellation deadline before you book. It's on Klook here if it helps:"],
  "mt-fuji-lake-kawaguchi-one-day-from-tokyo.html":["If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"],
  "shiroi-koibito-park-winter-illumination-2026.html":["If you want to go inside: the park ticket covers the paid area with the factory and the chocolate exhibits, and the winter lights outside are free anyway. It's on Klook here if it helps:"],
  "mount-moiwa-ropeway-night-view.html":["If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"],
@@ -1483,6 +1485,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "tokyo-one-extra-day-nikko-hakone-fuji-kamakura.html":("a Mt Fuji day tour","https://klook.tpx.lu/JvSsmMdx"),  # Ling 16 Dec: nightly review #4 (keyword NIKKO)
  "mt-fuji-lake-kawaguchi-one-day-from-tokyo.html":("a Mt Fuji day tour","https://klook.tpx.lu/JvSsmMdx"),
  "suica-in-hokkaido-where-it-works.html":("the Sapporo-Furano Area Pass","https://klook.tpx.lu/qqpA7lK9"),
  "hokkaido-rail-pass-which-one-pays.html":("the Sapporo-Furano Area Pass","https://klook.tpx.lu/qqpA7lK9"),
