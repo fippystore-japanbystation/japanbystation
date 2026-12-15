@@ -509,6 +509,20 @@ for _s,(_t,_n,_p) in (GYGBOOK.items() if GYG_ON else []):
     _row=(_t,_n,_GYG(_p,"web-"+_s[:-5][:40]))
     if _s in BOOK: BOOK[_s]=list(BOOK[_s][:1])+[_row]+list(BOOK[_s][1:])
     else: BOOK[_s]=[_row]
+# Ling 16 Dec 00:31 ("也可以，多一个选择"): Trip.com direct (approved 11 Dec, AID 11688076, SID 338285263) as one more hotel
+# option on where-to-stay pages, after the Expedia/Klook rows. Link format from the Trip.com deeplink tool.
+def _TRIP(path,sub): return f"https://www.trip.com{path}?Allianceid=11688076&SID=338285263&trip_sub1={sub}&trip_sub3=D22233514"
+_TRIPCITY={"sapporo":("Sapporo","/hotels/sapporo-hotels-list-641/"),"osaka":("Osaka","/hotels/osaka-hotels-list-219/"),
+ "tokyo":("Tokyo","/hotels/tokyo-hotels-list-228/"),"kyoto":("Kyoto","/hotels/kyoto-hotels-list-734/")}
+TRIPBOOK={"sapporo-where-to-stay-first-trip.html":"sapporo","sapporo-in-december-2026.html":"sapporo",
+ "osaka-hotels-by-budget.html":"osaka","nakazakicho-vs-umeda-hotel.html":"osaka","noda-osaka-base-for-umeda.html":"osaka",
+ "tokyo-where-to-stay-first-trip.html":"tokyo","shibuya-quiet-base-yoyogi.html":"tokyo","tokyo-last-train-times-and-where-to-stay.html":"tokyo",
+ "kyoto-where-to-stay-first-trip.html":"kyoto"}
+for _s,_c in TRIPBOOK.items():
+    _nm,_pp=_TRIPCITY[_c]
+    _row=(f"{_nm} hotels on Trip.com",f"One more place to compare {_nm} hotels, with prices and guest reviews; handy if you already use Trip.com.",_TRIP(_pp,"web-"+_s[:-5][:40]))
+    if _s in BOOK: BOOK[_s]=list(BOOK[_s])+[_row]
+    else: BOOK[_s]=[_row]
 for _s,_rows in BOOK.items():
     if _s not in pages: continue
     _h,_c,_b=pages[_s]
