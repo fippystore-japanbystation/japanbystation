@@ -788,3 +788,4 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - CHECK: if day-trip Reels stay well under the 3,000 target after 3–4 days, swing back to the high-view topics above (moderately).
 - PLANNER (Ling 22:52): bio links keep the free planner; anyone who asks for the planner gets the free planner (never swap it for the paid pack — don't mislead). Hokkaido guide DMs add the plain Trip Pack line (US$5.80).
 - Bio links (Ling 15 Dec 22:59): the planner slot is now the paid pack, named "First-Timer Hokkaido Trip Pack" (US$5.80, /shop/hokkaido-winter/). No "free planner" wording on /links. People who ask for the free planner by keyword still get the free planner.
+- DMs (Ling 15 Dec 23:24, "也不需要dm人写那么长"): NO Trip Pack line and no planner line in guide DMs (removed from n8n qFv4). Keep DMs short: greeting + guide link, short hint, one booking line, closer. Only the no-skis guide keeps its ice fishing line.
