@@ -241,7 +241,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .fbtn{display:inline-block;background:#f2c46d;color:#2a1a00;font-weight:800;font-size:15px;border-radius:999px;padding:9px 16px}"
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
 # Ling 12 Dec 00:50: the big card was too big. Now a normal-size button right under the main-site button, in its own colour.
-_lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="US$5.80") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
+_lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="For first-timers") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
