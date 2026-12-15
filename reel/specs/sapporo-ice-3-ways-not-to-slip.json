@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "slug": "sapporo-ice-3-ways-not-to-slip",
+ "keyword": "SAPPOROTIPS",
+ "guide": "sapporo-winter-things-i-wish-i-knew",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "empty_list": true,
+ "emph": [
+  "clear ice",
+  "sand",
+  "underground"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Susukino",
+  "Hokkaido"
+ ],
+ "promise": "Walking on Sapporo ice (sapporo.travel winter walking tips + sand page + Chi-Ka-Ho page, checked 15 Dec 2026; our guide sapporo-winter-things-i-wish-i-knew; Ling's own near-fall): clear refrozen ice on crossings, slopes and outside shop doors looks like wet pavement → small flat steps, weight low; free grit bins of sand near intersections, anyone may scatter it, return empties, not a trash bin; Sapporo Ekimae-dori underground walkway ~520 m, ~10 min, Sapporo Station–Odori, links on to Susukino underground, 5:45–24:30.",
+ "hook_type": "PRACTICAL WINTER SERIES (problem → 3 fixes), empty list",
+ "opening_type": "a plain question",
+ "series": "Practical winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo ice:",
+   "3 ways",
+   "not to slip"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo ice:|3 ways|not to [slip]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "si_v_wet.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "si_v_hook.mp4"
+    ],
+    [
+     "si_v_wet.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Walking in Sapporo this winter? Three ways not to slip.",
+     "Walking in Sapporo this winter? 3 ways not to slip."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "si_v_cross.mp4"
+    ],
+    [
+     "si_walk.jpg"
+    ],
+    [
+     "si_v_wet_b.mp4"
+    ],
+    [
+     "si_v_steps.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: watch for the ice you can't see.",
+     "One: watch for the ice you can't see."
+    ],
+    [
+     "Snow melts by day and freezes again at night, leaving clear ice on crossings, slopes and right outside shop doors.",
+     "Snow melts by day and freezes again at night, leaving clear ice on crossings, slopes and right outside shop doors."
+    ],
+    [
+     "It looks like wet pavement. That's where I nearly fell myself.",
+     "It looks like wet pavement. That's where I nearly fell myself."
+    ],
+    [
+     "Take small, flat steps, and keep your weight low.",
+     "Take small, flat steps, and keep your weight low."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Watch for clear ice",
+    "small": "crossings, slopes, shop doors"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "si_sand.jpg"
+    ],
+    [
+     "si_v_bus.mp4"
+    ],
+    [
+     "si_sand_c.jpg"
+    ],
+    [
+     "si_v_cross2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: use the free sand.",
+     "Two: use the free sand."
+    ],
+    [
+     "Near many crossings there's a box with bags or bottles of sand inside.",
+     "Near many crossings there's a box with bags or bottles of sand inside."
+    ],
+    [
+     "Anyone can scatter it on an icy patch, any time, for free.",
+     "Anyone can scatter it on an icy patch, any time, for free."
+    ],
+    [
+     "Put the empty bag back in the box. It's not a bin.",
+     "Put the empty bag back in the box. It's not a bin."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Free sand at the crossings",
+    "small": "scatter it on icy spots"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "si_ch3.jpg"
+    ],
+    [
+     "si_ch1.jpg"
+    ],
+    [
+     "si_ch2.jpg"
+    ],
+    [
+     "si_ch4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: walk underground.",
+     "Three: walk underground."
+    ],
+    [
+     "From Sapporo Station to Odori, a five-hundred-twenty-metre walkway runs under the main street.",
+     "From Sapporo Station to Odori, a 520 m walkway runs under the main street."
+    ],
+    [
+     "It takes about ten minutes, and the underground route carries on to Susukino.",
+     "It takes about 10 minutes, and the underground route carries on to Susukino."
+    ],
+    [
+     "It's open from five forty-five in the morning until after midnight.",
+     "It's open from 5:45 am until after midnight."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Walk underground",
+    "small": "Station to Odori, 520 m"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "si_v_old.mp4"
+    ],
+    [
+     "si_v_stairs.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo winter guide.",
+     "Comment DM for our full Sapporo winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo ice: 3 ways not to slip 🧊👣\nHokkaido this winter\n\n1️⃣ Watch for the ice you can't see\nSnow melts by day and refreezes at night, leaving clear ice on crossings, slopes and right outside shop doors. It looks like wet pavement. Small, flat steps, weight low.\n\n2️⃣ Use the free sand\nNear many crossings there's a box of sand in bags or bottles. Anyone can scatter it on an icy patch, any time. Put the empty back in the box: it's not a bin.\n\n3️⃣ Walk underground\nSapporo Station to Odori is a 520 m walkway under the main street, about 10 min, and the underground route carries on to Susukino. Open 5:45 am until after midnight.\n\n👫 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo winter guide (the clip-on grips to buy on day one, why it's dark by 4 pm, what to wear and the penguin walk).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: mxmstryo (CC BY 2.0), daita saru (CC BY 2.0), 663highland (CC BY 2.5), Chuoterminal_02 (CC BY 3.0), Wpcpey (CC BY-SA 4.0). Tips: Sapporo tourism office.\n\n#Sapporo #Hokkaido #SapporoWinter #JapanWinter #HokkaidoTravel",
+ "speed": 1.1,
+ "sharp_fit": true
+}

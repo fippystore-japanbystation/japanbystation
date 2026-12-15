@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-ice-3-ways-not-to-slip",
+ "spec": "reel/specs/sapporo-ice-3-ways-not-to-slip.json",
+ "video": "reel/out/sapporo-ice-3-ways-not-to-slip.mp4",
+ "why_in_set": "v3 run 15 Dec ~10:00 MYT: PRACTICAL WINTER SERIES topic #1 (walking on Sapporo ice), not booking-type; placed away from the other Sapporo items. Page sapporo-winter-things-i-wish-i-knew gives clip-on grips (¥1,000, where), dark by 4 pm, penguin walk, airport train, what to wear by month = 5+ extra points.",
+ "judge": {
+  "J1 visuals match each sentence (snowy Sapporo crossing at night for the hook, wet-looking icy Sapporo street + Susukino pavement for clear ice, footprints/slide marks on a snowy pavement for small steps, the Susukino sand box (mxmstryo) for the free sand, snowy Sapporo crossings, Sapporo underground walkway entrance with 'For Odori & Susukino' sign + the walkway + seating area for 'walk underground', former Hokkaido Government Office in snow + snowy steps for the ending)": {"pass": true, "why": "full render checked at 0.3/1.5/3.5/5.5/9/12/15/18/21/24/27/30/33/36/39/42/45/48.5 s; card arrow glyph fixed ('Station to Odori')"},
+  "J2 facts checked this run": {"pass": true, "why": "sapporo.travel winter walking tips (slippery mid-Dec–Feb, small sliding steps, low centre of gravity), 'sand scattered over Sapporo roads' (grit bins near intersections, bags/bottles, free for anyone, any time, not a trash bin), Chi-Ka-Ho page (~520 m, ~10 min, Sapporo Station–Odori, links to Susukino, 5:45–24:30), read 15 Dec 2026; refreeze/clear ice + Ling's near-fall from our guide (PLAYBOOK first-hand list)"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "walkway photos: small distant walkers; seating photo: one seated person far away; street videos: cars and lights only"}
+ }
+}
