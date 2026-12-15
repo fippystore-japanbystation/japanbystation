@@ -721,25 +721,6 @@
    "url": "https://expedia.com/affiliate/3QjdegA"
   }
  },
- "CHITOSE": {
-  "url": "https://japanbystation.com/new-chitose-airport-to-sapporo",
-  "title": "New Chitose Airport to Sapporo: Train, Bus or Car?",
-  "teaser": {
-   "lines": [
-    "In short: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
-    "Quick look at what's inside: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
-    "The short version: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
-    "What's in it: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop."
-   ]
-  },
-  "book": {
-   "text": "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:",
-   "lines": [
-    "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:"
-   ],
-   "url": "https://klook.tpx.lu/AoS4YEPb"
-  }
- },
  "FUKUOKA": {
   "url": "https://japanbystation.com/fukuoka-where-to-stay-first-trip",
   "title": "First Trip to Fukuoka: Hakata, Tenjin or Nakasu?",
@@ -5921,6 +5902,25 @@
     "The short version: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day.",
     "What's in it: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day."
    ]
+  }
+ },
+ "CHITOSE": {
+  "url": "https://japanbystation.com/new-chitose-airport-to-sapporo",
+  "title": "New Chitose Airport to Sapporo: Train, Bus or Car?",
+  "teaser": {
+   "lines": [
+    "In short: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
+    "Quick look at what's inside: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
+    "The short version: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
+    "What's in it: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop."
+   ]
+  },
+  "book": {
+   "text": "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:",
+   "lines": [
+    "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/AoS4YEPb"
   }
  },
  "QUIETSAKURA": {
