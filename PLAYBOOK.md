@@ -852,3 +852,8 @@ The SPLIT / contrast Reels ("Everyone goes to Kuromon. Go here instead") stopped
 - 3 swaps, each = ❌ what most people do → ✅ what to do instead + 1–2 sentences why (time, crowds, price, a better view), real footage of BOTH (top/bottom split via splitreel.py, or cut X then Y). Facts only from guides/facts.md.
 - Works for winter now and for spring/summer too (e.g. "Don't queue at X for sakura, go to Y"). Guide page with ≥2 more points + DMBOOK line if a product fits.
 - Self-review compares contrast vs list Reels at the same age; keep or drop after ~5 of them.
+
+
+## FORMATS LEDGER — NOTHING DROPPED SILENTLY (Ling 16 Dec 19:34)
+brain/formats.md is the single list of every Reel format, its status, daily target and results. The Reels producer reads it and sets "format" in each spec; the daily mix there (2 spring + 2 summer + 9 winter in rotating formats: daytrip 3, contrast 1, gohere 1, list 2, transport 1, food 1) is binding. The self-review fills its RESULTS table every run and flags any ACTIVE format with no Reel in 48 h as a failure (first line of its message, first in MAKE NEXT). The nightly review audits the same coverage. A format changes status only with a dated reason in that file.
+13 A DAY FIXED 16 Dec 19:40: the n8n Run slot list now has all 13 times (02:45, 09:05, 19:45 were missing, so only 10 posted).
