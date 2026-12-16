@@ -3684,7 +3684,7 @@ URL: https://japanbystation.com/umeda-sky-building-from-osaka-station
 City: Osaka · Facts checked: 2026-12-12
 
 Key facts:
-- Kuchu Teien Observatory: 9:30–22:30, last entry 22:00; adults ¥2,000, ages 4–12 ¥500, under 4 free (skybldg.co.jp, checked 12 Dec 2026).
+- Kuchu Teien Observatory: 9:30–22:30, last entry 22:00; adults ¥2,000, ages 4–12 ¥500, under 4 free; on 24–25 Dec 2026 open to 23:00, last entry 22:30 (skybldg.co.jp, checked 17 Dec 2026).
 - Osaka Amazing Pass / e-Pass: free entry 9:30–15:00, 10% off from 15:00 to 22:00.
 - From JR Osaka Station: 3F Renrakubashi gate → Central North exit → between the Grand Front Osaka buildings → 40 m underground walkway (stairs) → the building; strollers and wheelchairs: follow the green arrows and use the white phone at the counter.
 - Sunset in Osaka (NAOJ): 16:47 on 1 Dec, 16:50 on 20 Dec, 16:57 on 31 Dec 2026.
@@ -3695,7 +3695,7 @@ We ran the numbers: which ticket, which hour
 WhoBest timeCost (adult)
 Sunset and night view (our pick in winter)Arrive ~16:30 (sunset 16:47–16:57 in December)¥2,000
 Osaka Amazing Pass holderEnter by 15:00Free (10% off after 15:00, so ¥1,800)
-Late after dinnerLast entry 22:00¥2,000
+Late after dinnerLast entry 22:00 (22:30 on 24–25 December 2026)¥2,000
 Family, 2 adults + 2 children aged 4–12Any time¥5,000
 Prices and pass rules: Umeda Sky Building official site; sunset: NAOJ, Osaka, December 2026. Checked 12 December 2026.
 Who it suits, and who it doesn't
@@ -13859,7 +13859,7 @@ Takashimaya Osaka (Namba): Kansai chefs, Christmas Eve only
 Takashimaya's Kansai cakes are a different list from Tokyo's, made by Kansai pastry chefs. Orders closed on 13 December (online at 10:00); if you ordered, collect on 24 December. Besides Namba, consider the shop behind one of them: Patisserie Crochet is in Osaka's Fukushima ward, one stop from Osaka Station, a neighbourhood of small restaurants and a calmer alternative to Namba for an evening out. Its Takashimaya cake, Holy Night (12 cm, ¥5,670), is hazelnut, caramelised nuts and chestnut mousse with orange. Also on the list: Patissier Es Koyama's Marron Vanille (12 cm, ¥4,806) and Gâteau des Bois's Le Bourgeois Rouge (12 cm, ¥6,264) by Hayashi Masahiko, the first Japanese winner of the Coupe du Monde de la Pâtisserie.
 What to eat at Osaka's Christmas markets
 Tenshiba, Tennoji Park (to 25 December, 11:00–21:30 from 19 December): Hiroshima oysters at Berlin Haus, as a cream risotto (¥1,500) or an oyster-and-mushroom ajillo (¥1,300); goulash in a bread bowl (¥1,600); Glühwein from ¥800, ¥100 less in the ¥1,000 mug. Many stalls take cash only; meal tickets are sold by card at the information booth.
-Umeda Sky Building (to 25 December, stalls 12:00–22:00): ten huts, from the Glühwein & Wurst Haus to Schick, which bakes 100 doughnut pretzels a day, first come, first served.
+Umeda Sky Building (to 25 December, stalls 12:00–22:00, and to 22:30 from 18 December): ten huts, from the Glühwein & Wurst Haus to Schick, which bakes 100 doughnut pretzels a day, first come, first served.
 Abeno Harukas above Tennoji Park, home of the Tenshiba market.
 Dates, mugs and passes: Osaka Christmas markets 2026.
 Christmas Eve with no restaurant booking
@@ -14118,7 +14118,7 @@ Key facts:
 - KFC at Christmas: KFC Japan's first Christmas campaign, "Kentucky for Christmas", ran in 1974; 24 Dec is its busiest day, about 10× a normal day (KFC global, checked 12 Dec 2026).
 - Christmas markets in Tokyo and Osaka run until 25 Dec, most free to enter.
 
-Christmas in Japan tastes of strawberry shortcake: a light sponge, whipped cream and strawberries, bought from a convenience store or a department store and eaten on Christmas Eve. Around it sit Japan's own Christmas foods: Nagoya-style chicken wings by the barrel, roast legs of local jidori chicken, a Christmas sushi set, and shanmeri for the kids. Haven't ordered anything? You still can join in: Lawson's mini Christmas cakes (from ¥896) are in stores now with no booking. We suggest one of those, a barrel of Nagoya wings (book online by 17 December) or a jidori roast leg (order by 9:00 on 20 December), and a Christmas market for the Japanese twists on Glühwein food.
+On Christmas Eve, many families in Japan eat fried chicken, often from KFC, and then a strawberry shortcake: light sponge, whipped cream and strawberries, from a convenience store or a department store. Around them sit Japan's own Christmas foods: Nagoya-style chicken wings by the barrel, roast legs of local jidori chicken, a Christmas sushi set, and shanmeri for the kids. Haven't ordered anything? You can still join in: Lawson's mini Christmas cakes (from ¥896) are in stores now with no booking. We suggest one of those, a barrel of Nagoya wings (online bookings end on 17 December; after that, phone or ask in store) or a jidori roast leg (order by 9:00 on 20 December), and a Christmas market for the Japanese twists on Glühwein food.
 About a 5-minute read · facts checked 26 November 2026, order deadlines updated 16 December 2026 · How we check
 Who this suits, and who it doesn't
 Join in if
@@ -14159,7 +14159,7 @@ Dates, entry and full menus: Tokyo Christmas markets 2026 and Osaka Christmas ma
 A Christmas market night in Tokyo: German huts, with matcha and Hokkaido produce on the menu.
 A Christmas Eve plan that needs no restaurant booking
 Restaurants sell their Christmas courses by reservation (Umeda Sky Building's 39th-floor restaurants, for example, run them on 23–25 December from ¥17,000 a person, for two or more). Here's an evening that works without one:
-By 17 Dec Book a Sekai no Yamachan Teba Barrel online (or by phone later) at the branch nearest your hotel, for pick-up on the 24th.
+By 17 Dec Book a Sekai no Yamachan Teba Barrel online (after the 17th, by phone or in store) at the branch nearest your hotel, for pick-up on the 24th.
 Afternoon Christmas market for Glühwein and the Japanese-twist dishes while it's light; most are free to enter.
 Early evening Collect the chicken, then a Lawson mini cake and a bottle of shanmeri on the way back.
 Night Eat in your room, then go out for the illuminations, which run late.
@@ -15963,15 +15963,15 @@ City: Osaka · Facts checked: 2026-11-26
 
 Key facts:
 - Christmas Market in Osaka Tenshiba 2026: 20 Nov–25 Dec, Tennoji Park, free entry; 11:00–21:00 (to 21:30 from 19 Dec); mug ¥1,000, hot drinks ¥100 cheaper in it (checked 26 Nov 2026).
-- Umeda Sky Building, Wonder Christmas Marche: 13 Nov–25 Dec, 12:00–22:00 (L.O. 21:30), free entry; mug ¥900; passes ¥1,600–8,000; 25 m LED tree shows every 30 minutes.
+- Umeda Sky Building, Wonder Christmas Marche: 13 Nov–25 Dec, 12:00–22:00 (L.O. 21:30), longer on 18–25 Dec: to 22:30 (L.O. 22:00); free entry; mug ¥900 (mint sold out at the stalls); passes ¥1,600–8,000; 25 m LED tree shows every 30 minutes.
 - Hankyu Umeda Christmas Market: 18 Nov–25 Dec, 9F; the event hall ends 20 Dec; store 10:00–20:00.
 
 All three of Osaka's Christmas markets are free to walk into in 2026, and all three run until 25 December. Tenshiba, in Tennoji Park, is the big one: 15 food stalls, three giant trees and a tunnel of lights framing Abeno Harukas. Umeda Sky Building pairs a ten-hut market with a 25 m LED tree that puts on a light show every half hour. Hankyu Umeda brings about 120 brands indoors to its 9th floor. We suggest Tenshiba for the full market night, and Umeda Sky if you only have one evening near Osaka Station.
-About a 7-minute read · facts checked 26 November 2026 · we re-check Christmas pages every few days until 25 December · How we check
+About a 7-minute read · facts checked 26 November 2026, hours re-checked 17 December 2026 · we re-check Christmas pages every few days until 25 December · How we check
 The three markets compared
 Market2026 datesHoursEntryMugBest for
 Tenshiba, Tennoji20 Nov–25 Dec11:00–21:00 (21:30 from 19 Dec)Free¥1,000The full market night
-Umeda Sky Building13 Nov–25 Dec12:00–22:00Free (passes optional)¥900Light shows, one evening
+Umeda Sky Building13 Nov–25 Dec12:00–22:00 (22:30 from 18 Dec)Free (passes optional)¥900Light shows, one evening
 Hankyu Umeda 9F18 Nov–25 Dec*10:00–20:00Free–Rain, small kids, ornaments
 *Hankyu's event hall ends on 20 December (17:00 that day); the Festival Square part with the tree stays until 25 December (17:00 that day).
 Tenshiba, Tennoji: the big free one
@@ -15990,11 +15990,11 @@ Sweet: Santa, reindeer and snowman crêpes (¥1,500 each), Christmas churros (¥
 Quietest time: weekday afternoons. You can't reserve seats and saving tables with bags isn't allowed, so on December weekend evenings come by late afternoon.
 Abeno Harukas towers over Tennoji Park, and the market's light tunnel is lined up to frame it.
 Next upOsaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening RouteMidosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the Umeda Sky Building: the tree and the light shows
-This year's theme is THE STARLIGHT TOWN, the story of a black cat called Noël. The Wonder Christmas Marche fills Wonder Square, the plaza at the foot of the building, 13 November–25 December: stalls 12:00–22:00 (last orders 21:30), tree lit 12:00–23:00. Entry is free. JR Osaka is about 7 minutes on foot.
+This year's theme is THE STARLIGHT TOWN, the story of a black cat called Noël. The Wonder Christmas Marche fills Wonder Square, the plaza at the foot of the building, 13 November–25 December: stalls 12:00–22:00 (last orders 21:30), and to 22:30 (last orders 22:00) from 18 December. The tree is lit 12:00–23:00. Entry is free. JR Osaka is about 7 minutes on foot.
 The tree and its shows: about 25 m and about 130,000 LEDs, one of Japan's largest LED-mapping trees. From 1 to 25 December the main 6-minute story show runs on the hour and half hour, 17:00–21:30.
 What to eat and drink: ten huts, A to J. Champagne and small plates at Jacquart Champagne Terrace; the official Glühwein & Wurst Haus (house Glühwein, sausages, pretzels, sugared almonds); a long waffle "tree" and smoked turkey at M's Kitchen; a cheese soup in bread at Cheese Melt House; a 40 cm churro and a fresh-chocolate hot chocolate at Schick, which also bakes 100 doughnut pretzels a day, first come, first served.
-The mug: ¥900 each, in mint (the town by day) or grey (by night), sold at the market service centre.
-Passes: Trial Pass ¥1,600 (a Glühwein and a sausage); Enjoy-It-All Pass ¥3,200 for one or ¥4,600 for two (adds both mugs); Premium Pass ¥5,000 / ¥8,000 (adds the Kuchu Teien observatory). Collect them at booth C.
+The mug: ¥900 each at the market service centre. The grey one (the town by night) is the one to look for: the mint one sold out at the market on 8 December, and now comes only in the web-sold ticket sets with both mugs.
+Passes: Trial Pass ¥1,600 (a Glühwein and a sausage); Enjoy-It-All Pass ¥3,200 for one or ¥4,600 for two (adds both mugs); Premium Pass ¥5,000 / ¥8,000 (adds the Kuchu Teien observatory). Collect them at booth C. On 24 and 25 December the observatory stays open to 23:00 (last entry 22:30).
 Umeda Sky Building: the tree stands on the plaza between the two towers' feet.
 Hankyu Umeda: the indoor one
 Hankyu's flagship store turns its 9th-floor event hall and Festival Square (Shukusai Hiroba) into a market from 18 November, themed "Tie the Magic". About 120 brands take part, led by Käthe Wohlfahrt with wooden ornaments and advent calendars from its Rothenburg shop, plus European sweets, eat-in dishes and character-shaped gelato made only for the market.
@@ -16104,7 +16104,7 @@ A winter half day, with times
 14:30 Sakaimachi street: Kitaichi Glass Sangokan (9:00–18:00), where 167 oil lamps are lit by hand each morning, then the Otaru Music Box Museum at the Märchen crossroads (9:00–18:00, free entry).
 16:00 Back at the canal as the 63 gas lamps come on at dusk.
 16:30 Night canal cruise, 40 minutes, ¥2,000 (departures to 18:30).
-17:30 Sushi on Sushi-ya-dori, then a train back. In summer, shift everything two to three hours later or stay over.
+17:30 Sushi on Sushi-ya-dori, then a train back. In summer, shift everything two to three hours later or stay over; June, July or August in Hokkaido helps you pick the month.
 Afternoon: the canal path in snow
 Mid-afternoon: Sakaimachi's old shopfronts
 After dark: Otaru by lamplight
@@ -16539,33 +16539,33 @@ Atami Lunch Stop Between Tokyo and Kyoto: Worth It With 2 Hours, for About ¥1,9
 
 ## Where to Stay in Osaka by Budget: 8 Easy Hotels With Real Perks
 URL: https://japanbystation.com/osaka-hotels-by-budget
-City: Osaka · Facts checked: 2026-11-24
+City: Osaka · Facts checked: 2026-12-17
 
 Key facts:
-- Free drinks, low price: Hotel Elcient Osaka Umeda, about ¥9,600 on our sample night; free guest lounge 11:00–21:00 with alcoholic drinks from 17:30, plus a public bath.
-- Free breakfast: Comfort Hotel Osaka Shinsaibashi, from about ¥10,400; bread and onigiri 6:30–9:30, 5 min from Shinsaibashi Station exits 5 and 6.
-- Hot spring + free ramen: Dormy Inn Premium Namba, about ¥14,800; free yonaki soba 21:30–23:00, 3 min from Dotonbori.
-- Rooftop baths: Candeo Hotels Osaka Namba (about ¥18,700, SkySpa free for guests) and Candeo Hotels Osaka The Tower (31st-floor Sky Spa, 135 m up).
-- Sample prices: Booking.com, one room for two adults, Wednesday 13 January 2027, taxes included, checked 24 November 2026.
+- Free drinks, low price: Hotel Elcient Osaka Umeda, about ¥10,600 on our sample night; free guest lounge 11:00–21:00 with alcoholic drinks from 17:30, plus a public bath.
+- Free breakfast: Comfort Hotel Osaka Shinsaibashi, about ¥9,400; bread and onigiri 6:30–9:30, 5 min from Shinsaibashi Station exits 5 and 6.
+- Hot spring + free ramen: Dormy Inn Premium Namba, about ¥15,500; free yonaki soba 21:30–23:00, 3 min from Dotonbori.
+- Rooftop baths: Candeo Hotels Osaka Namba (about ¥15,800, SkySpa free for guests) and Candeo Hotels Osaka The Tower (31st-floor Sky Spa, 135 m up).
+- Sample prices: Booking.com, one room for two adults, Wednesday 13 January 2027, checked 17 December 2026.
 
-For about ¥12,000 a night for two, you can sleep in Osaka with a free hot-spring bath and a free bowl of ramen at 9:30 pm, or a free breakfast every morning, or a lounge that pours free drinks until 9 pm. Spend about ¥18,000 and you get a rooftop bath or a hotel three minutes from JR Osaka Station. Below are the eight we'd book, what makes each one different, and what we saw them cost on a real night.
-About a 6-minute read · facts and sample prices checked 24 November 2026 · How we check
+About ¥10,000 a night for two gets you a free breakfast every morning in Shinsaibashi, or a lounge in Umeda that pours free drinks until 9 pm. Around ¥15,500 buys a hot-spring bath and a free bowl of ramen at 9:30 pm, or a rooftop bath in Namba. Closer to ¥18,000, you can sleep three to five minutes from JR Osaka Station. Below are the eight we'd book, what makes each one different, and what we saw them cost on a real night.
+About a 6-minute read · facts checked 24 November 2026 · sample prices checked 17 December 2026 · How we check
 Pick in 10 seconds
 If you want…BookSample night
-Free drinks, low priceHotel Elcient Osaka Umeda≈ ¥9,600
-Free breakfastComfort Hotel Osaka Shinsaibashifrom ≈ ¥10,400
-Hot spring + free ramenDormy Inn Premium Namba≈ ¥14,800
-Day trips on JRHotel Vischio Osaka≈ ¥16,300
-Rooftop bath in NambaCandeo Hotels Osaka Namba≈ ¥18,700
-Family of fourHotel Hankyu RESPIRE Osaka≈ ¥18,800
-A bath 135 m upCandeo Hotels Osaka The Tower≈ ¥18,300*
-Wake up on DotonboriCross Hotel Osaka≈ ¥27,800
-Sample night: Booking.com, one room for two adults, Wednesday 13 January 2027, taxes included, checked 24 November 2026. *Black Friday deal. Prices change daily and jump at weekends, cherry blossom season and holidays, so treat these as a guide to which hotel sits in which bracket.
+Free breakfastComfort Hotel Osaka Shinsaibashi≈ ¥9,400
+Free drinks in the eveningHotel Elcient Osaka Umeda≈ ¥10,600*
+Hot spring + free ramenDormy Inn Premium Namba≈ ¥15,500
+Rooftop bath in NambaCandeo Hotels Osaka Namba≈ ¥15,800
+Day trips on JRHotel Vischio Osaka≈ ¥17,200
+Family of fourHotel Hankyu RESPIRE Osaka≈ ¥18,800 in November, now sold out
+A bath 135 m upCandeo Hotels Osaka The Tower≈ ¥21,700
+Wake up by DotonboriCross Hotel Osaka≈ ¥26,900*
+Sample night: Booking.com, one room for two adults, Wednesday 13 January 2027, checked 17 December 2026; local tax may be added. *Members-only price. Prices change daily and jump at weekends, cherry blossom season and holidays, so treat these as a guide to which hotel sits in which bracket.
 Same city, very different nights: the bracket decides the view and the extras.
 Around ¥12,000 a night: the three that give you the most
-≈ ¥10,000–15,000 a night for two
+≈ ¥9,400–15,500 a night for two
 At this price most Osaka hotels give you a clean, small room and nothing else. These three throw in something you'd otherwise pay for every day. Travelling solo on far less? On a weeknight you can still get a private room near Namba Station for about ¥5,000.
-1 · Free lounge≈ ¥9,600
+1 · Free lounge≈ ¥10,600
 Hotel Elcient Osaka Umeda
 Umeda · 5 min to JR Kitashinchi, 7 min to Higashi-Umeda (Tanimachi Line), 12 min to JR Osaka
 ☕ Free lounge 11:00–21:00
@@ -16576,7 +16576,7 @@ This is the one that feels like more than you paid for. The guest lounge is free
 Cleanser, face wash and toner sit in a lobby amenity buffet, so you can pack lighter.
 Good to know: breakfast is extra (listed at ¥1,980 per person). JR Osaka is 12 minutes on foot, so with big suitcases use JR Kitashinchi (5 minutes) or a short taxi.
 See your dates at Elcient Umeda →
-2 · Free breakfastfrom ≈ ¥10,400
+2 · Free breakfast≈ ¥9,400
 Comfort Hotel Osaka Shinsaibashi
 Shinsaibashi · 5 min from Shinsaibashi Station exits 5 and 6 (Midosuji Line), 5 min to Dotonbori
 🍳 Free breakfast 6:30–9:30
@@ -16584,9 +16584,9 @@ Shinsaibashi · 5 min from Shinsaibashi Station exits 5 and 6 (Midosuji Line), 5
 🚭 Fully non-smoking
 🧺 Laundry + ice machine
 Breakfast is included in the room price, every morning: fresh bread and Japanese rice balls (onigiri) from 6:30 to 9:30. Hot coffee and lemon water are free in the Library Café, and guests say the coffee and tea flow all day. You're five minutes from Dotonbori, so you can eat your way through Osaka at night and still have breakfast sorted.
-Good to know: simple, compact business-hotel rooms, not a design hotel. It was sold out on our sample night (the price shown is the night before), so book early.
+Good to know: simple, compact business-hotel rooms, not a design hotel. It showed as sold out on our sample night in November and was back on sale in December, so if it's full, look again closer to your trip.
 Check free-breakfast nights at Comfort Shinsaibashi →
-3 · Hot spring + ramen≈ ¥14,800
+3 · Hot spring + ramen≈ ¥15,500
 Dormy Inn Premium Namba
 Namba / Nippombashi · 3 min to Dotonbori, 5 min to Nippombashi Station, 7 min to Kuromon Market
 ♨️ Natural hot-spring bath
@@ -16599,8 +16599,8 @@ See if the onsen-and-ramen nights are open →
 Prices can differ between sites, so also check hotels in Osaka on Expedia.
 Next upOsaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening RouteMidosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the Around ¥18,000 a night: easier days, bigger rooms
 ≈ ¥16,000–19,000 a night for two
-The extra ¥5,000 or so buys you one of two things: a station on your doorstep for day trips, or a proper bath on the roof.
-1 · Day trips≈ ¥16,300
+The extra few thousand yen buys you one of two things: a station on your doorstep for day trips, or a proper bath on the roof.
+1 · Day trips≈ ¥17,200
 Hotel Vischio Osaka by Granvia
 Umeda · 5 min to JR Osaka Station, about 5 min to Hankyu Osaka-Umeda
 🚉 5 min to JR Osaka
@@ -16608,9 +16608,9 @@ Umeda · 5 min to JR Osaka Station, about 5 min to Hankyu Osaka-Umeda
 🛁 Deep soaking tub
 🗣️ Multilingual staff
 Run by Hotel Granvia, the hotel inside Osaka Station, with the same class of linens and amenities at a lower price. JR Osaka is five minutes away, which makes Kyoto, Nara, Kobe and Himeji easy day trips. Guests say the rooms are big for Japan: two 28-inch suitcases open at once. One guest notes you pick the toiletries you need from the lobby instead of finding a full set in the room.
-Good to know: breakfast buffet is extra (about ¥3,000 per adult). Coin laundry on site. Our sample price was a Black Friday deal (normally about ¥23,200).
+Good to know: breakfast buffet is extra (about ¥3,000 per adult). Coin laundry on site.
 Make JR Osaka your front door →
-2 · Rooftop bath≈ ¥18,700
+2 · Rooftop bath≈ ¥15,800
 Candeo Hotels Osaka Namba
 Namba · about 8 min on foot to the Glico sign, 10 min to Dotonbori and Kuromon Market
 ♨️ Free rooftop SkySpa
@@ -16618,7 +16618,7 @@ Namba · about 8 min on foot to the Glico sign, 10 min to Dotonbori and Kuromon 
 ✅ Tattoos welcome
 🪥 Free toothbrushes & toiletries
 The rooftop SkySpa is free for hotel guests and stays open from 15:00 until 11:00 the next morning, so you can soak after dinner and again before checkout. Men get an open-air bath, indoor bath, cold plunge and dry sauna; women get an open-air bath, indoor bath and a mist sauna, plus skincare in the powder room. Candeo says guests with tattoos are welcome, which is still rare for a Japanese bath.
-Good to know: bring the towel from your room; the spa doesn't hand them out. The sauna closes from 2:00 to 6:00. Our sample price was about ¥15,400 plus ¥3,200 tax.
+Good to know: bring the towel from your room; the spa doesn't hand them out. The sauna closes from 2:00 to 6:00.
 End every Namba night on the roof →
 3 · Families≈ ¥18,800
 Hotel Hankyu RESPIRE Osaka
@@ -16628,31 +16628,31 @@ Umeda · 3 min to JR Osaka, 5 min to Hankyu Osaka-Umeda and Midosuji Line Umeda
 🗣️ English, Chinese, Korean
 🕛 Noon check-out
 Quad rooms are rare in Japan, which makes this one of the easiest picks for a family of four, and families rate it highly on Agoda. Check-out is at noon, an hour later than most Osaka hotels, so the last morning isn't a rush. Staff speak English, Chinese and Korean, and Grand Front Osaka's shops and restaurants are next door for rainy days.
-Good to know: breakfast buffet is extra. There's a small gym and a garden terrace. Four friends rather than a family? Read one apartment or two hotel rooms for four in Osaka first.
+Good to know: breakfast buffet is extra. It was sold out on our sample night when we looked again on 17 December (¥18,800 in November), so book this one early. There's a small gym and a garden terrace. Four friends rather than a family? Read one apartment or two hotel rooms for four in Osaka first.
 Find a room that fits all four of you →
 Umeda at dusk: the station-side brackets put this on your doorstep.
 Special nights: a birthday, a honeymoon, the last night
-≈ ¥18,000–28,000 a night for two
+≈ ¥22,000–27,000 a night for two
 Not for every night of the trip. For one night, these are the stays people still talk about at home.
-Bath in the sky≈ ¥18,300*
+Bath in the sky≈ ¥21,700
 Candeo Hotels Osaka The Tower
 Yodoyabashi / Kitahama · 6 min on foot to Yodoyabashi Station (Midosuji Line)
 🏆 Guinness-record bath
 🌃 Every room on floors 18–31
 ✅ No tattoo restriction
 ♨️ 31st floor, 135 m up
-Its Sky Spa is on the 31st floor, 135 m above the street, and holds the Guinness World Record as the highest open-air infinity-edge public bath. Every guest room is between the 18th and 31st floors, so there's no such thing as a bad view here. Go at dusk, when the city lights come on below you.
-Good to know: the open-air bath closes when wind reaches 8 m/s, so check the forecast and don't save it for your only night. *Our sample was a Black Friday deal; the normal price that night was about ¥30,500.
+Its Sky Spa is on the 31st floor, 135 m above the street, and holds the Guinness World Record as the highest open-air infinity-edge public bath. Every guest room is between the 18th and 31st floors, so you're high above the street whichever room you get. Go at dusk, when the city lights come on below you.
+Good to know: the open-air bath closes when wind reaches 8 m/s, so check the forecast and don't save it for your only night. The same night was about ¥18,300 in a Black Friday deal, so this one is worth watching for a sale.
 Book the night you'll show everyone photos of →
-On Dotonbori≈ ¥27,800
+On Dotonbori≈ ¥26,900
 Cross Hotel Osaka
 Dotonbori / Shinsaibashi · 1 min to Dotonbori, 3 min to Namba Station
 📍 1 min to the Glico sign
 🌉 Dotonbori View rooms
 🥂 Guest lounge
 🗣️ English-speaking staff
-You can't sleep closer to Dotonbori: the Glico Running Man is a minute's walk, and you can book a Dotonbori View room and watch the canal light up from bed. Guests mention a lounge with snacks and an all-you-can-drink hour in the afternoon, and reviewers keep saying the staff speak English well.
-Good to know: the priciest pick here (about ¥27,800 on our sample night, with the members' price). Breakfast is extra.
+The Glico Running Man is a minute's walk away. You can book a Dotonbori View room and watch the canal light up from bed. Guests mention a lounge with snacks and an all-you-can-drink hour in the afternoon, and reviewers keep saying the staff speak English well.
+Good to know: the priciest pick here (about ¥26,900 on our sample night, with the members' price). Breakfast is extra.
 Wake up above the canal →
 For one special night, the view is part of what you pay for.
 How we picked
@@ -20613,17 +20613,18 @@ Nara Park from Osaka: Namba Wins by About 20 Minutes (41 Min, ¥680 on Kintetsu)
 
 ## Four Friends in Osaka: One Apartment or Two Hotel Rooms?
 URL: https://japanbystation.com/osaka-four-friends
-City: Osaka · Facts checked: 2026-11-23
+City: Osaka · Facts checked: 2026-12-17
 
 Key facts:
+- Sample prices for four adults, 13–18 January 2027 (Booking.com, checked 17 December 2026): two rooms at Comfort Hotel Osaka Shinsaibashi ¥110,700 with breakfast; apartment hotels around Namba ¥95,600–268,000; private flats rated 8+ from about ¥28,000 including fees.
 - For four people in Osaka for 2–3 nights, two twin rooms near the station are usually easiest: two bathrooms, daily cleaning, easy cancellation.
-- For 4 nights or more, an apartment hotel often wins: real beds for four, a kitchenette, a washing machine and staff on site.
+- For 4 nights or more, an apartment hotel often wins on comfort, not on price: one shared space for four, a kitchenette, a washing machine and staff on site.
 - Legal short-term rentals in Japan show a registration or special-zone certification number, and hosts must record your passport at check-in.
 - Osaka City stopped taking new special-zone rental applications on 29 May 2026 and inspects rentals more closely.
 - Namba suits groups of four: many apartment hotels and twin rooms close together, food at every budget on foot and a direct airport train.
 
-Staying 2–3 nights? Book two twin rooms near the station: you get two bathrooms, daily cleaning and easy cancellation. For 4 nights or more, an apartment hotel usually wins, because a washing machine and a living room start to matter. A private apartment can work too. Just check it's legal first, and count the bathrooms.
-Checked 23 November 2026 · How we check
+Staying 2–3 nights? Book two twin rooms near the station: you get two bathrooms, daily cleaning and easy cancellation. For 4 nights or more, we'd take an apartment hotel, because a washing machine and a place to sit together start to matter. Don't expect it to be cheaper: for five nights in January, it cost about the same as two hotel rooms. Only a private flat was far cheaper. Check it's legal first, and count the bathrooms.
+Checked 23 November 2026 · sample prices checked 17 December 2026 · How we check
 The quick comparison
 🏠 Private apartment
 Good: one shared living space, a kitchen, a washing machine.Watch: often one bathroom for four, cleaning fees, self check-in, and some have a minimum stay.
@@ -20632,6 +20633,16 @@ Good: real beds for four, a kitchenette, a laundry machine, and staff if somethi
 🛏️ Two twin rooms
 Good: two bathrooms, daily cleaning, easy cancellation, often right by the station.Watch: rooms are compact and there's no common space to hang out.
 Our suggestion: for 2–3 nights, two twin rooms near the station are usually the easiest. For 4 nights or more, an apartment hotel often wins, because laundry and a living room start to matter.
+We ran the numbers: four people, five nights in January
+What you bookTotal for fourBeds
+Two hotel rooms, Comfort Hotel Osaka Shinsaibashi¥110,700, breakfast included2 doubles
+Two hotel rooms, Hotel Elcient Osaka Umeda¥129,0002 queens
+Apartment hotel, Ostay Namba South¥95,6002 doubles
+Apartment hotel, WELLSTAY Namba Coco Chill¥115,4001 double, 2 bunks
+Apartment hotel, MIMARU Osaka Namba Station¥268,0002 twins, 2 futons
+Private flat, the cheapest rated 8 or higherabout ¥28,000Often 2 doubles, one bathroom
+Booking.com, 4 adults, Wednesday 13 to Monday 18 January 2027, rounded to the nearest ¥100, checked 17 December 2026. Some were member deals, and local tax may be added. January is a quiet month, so use these to compare types, not to set your budget.
+Three things to take from it. The cheapest hotel rooms are small doubles, so if nobody wants to share a bed, search for twins. The cheap flats we saw were a subway ride from Namba, around places like Hanazonocho and Awaza. And for only two nights (13–15 January), none of those apartment hotels had a room for four on Booking.com, while two rooms at Comfort Hotel came to ¥38,250. More on that hotel and seven others: Osaka hotels by budget.
 Four people, one dinner: a shared base makes evenings like this easy to plan.
 Before you book an apartment
 How to check a rental is legal
@@ -20656,7 +20667,7 @@ Lots of apartment hotels and twin rooms close together
 See places for 4 in Namba →Opens Booking.com, searched for 4 adults. Check the bed layout in the photos.
 Namba: easy to split up by day and meet again for dinner.
 Prices can differ between sites, so also check hotels in Osaka on Expedia.
-🚐 Four people, four suitcases? A pre-booked airport pickup to the door can cost about the same as four train tickets plus a taxi at the end.
+🚐 Four people, four suitcases? A pre-booked airport pickup takes you to the door, so nobody drags a case through Namba Station. Compare it with four train tickets first.
 Next upOsaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening RouteMidosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the One more thing: a takoyaki party in your apartment
 If you take the apartment, do what Osaka families do at home and throw a takoyaki party. A three-minute walk from Namba, Sennichimae Doguyasuji is a 150 m covered street of shops that supply Osaka's restaurants, and several sell takoyaki pans in every size. Buy one there, pick up octopus and batter mix at a supermarket, and four people turning dough balls with picks is a better night than any restaurant.
 Sennichimae Doguyasuji Shotengai, Namba-Sennichimae; about 3 min from Namba Station. Hours vary by shop (many roughly 9:00–18:30). Some shops also run food-sample-making workshops. Check that your apartment has a hob the pan works on. Sources: Osaka Convention & Tourism Bureau (osaka-info.jp), Mapple.
