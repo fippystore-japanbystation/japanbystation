@@ -6148,6 +6148,105 @@
    ]
   }
  },
+ "NOCAR": {
+  "url": "https://japanbystation.com/hokkaido-without-a-car-in-winter",
+  "title": "Hokkaido Without a Car in Winter: Train, Highway Bus or Day Tour",
+  "teaser": {
+   "lines": [
+    "In short: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "Quick look at what's inside: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "The short version: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "What's in it: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ],
+    [
+     "Sapporo-Furano rail pass, if you go by train",
+     "https://klook.tpx.lu/qqpA7lK9"
+    ]
+   ]
+  }
+ },
+ "WITHOUTCAR": {
+  "url": "https://japanbystation.com/hokkaido-without-a-car-in-winter",
+  "title": "Hokkaido Without a Car in Winter: Train, Highway Bus or Day Tour",
+  "teaser": {
+   "lines": [
+    "In short: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "Quick look at what's inside: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "The short version: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "What's in it: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ],
+    [
+     "Sapporo-Furano rail pass, if you go by train",
+     "https://klook.tpx.lu/qqpA7lK9"
+    ]
+   ]
+  }
+ },
+ "NODRIVING": {
+  "url": "https://japanbystation.com/hokkaido-without-a-car-in-winter",
+  "title": "Hokkaido Without a Car in Winter: Train, Highway Bus or Day Tour",
+  "teaser": {
+   "lines": [
+    "In short: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "Quick look at what's inside: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "The short version: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan.",
+    "What's in it: Trains between the cities, highway buses for half the price, and a day tour for the places in between. With a 5-day plan."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ],
+    [
+     "Sapporo-Furano rail pass, if you go by train",
+     "https://klook.tpx.lu/qqpA7lK9"
+    ]
+   ]
+  }
+ },
  "FUJIDAY": {
   "url": "https://japanbystation.com/mt-fuji-lake-kawaguchi-one-day-from-tokyo",
   "title": "Mt Fuji and Lake Kawaguchi in One Day From Tokyo: Red Pagoda First, Then the Lake",
