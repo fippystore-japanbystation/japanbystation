@@ -64,3 +64,7 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 - GetYourGuide direct: UNDER REVIEW (see above). Expedia Creator: approved 11 Dec (email), browser needs Ling's sign-in. Partnerize (Marriott): browser needs Ling's sign-in.
 - 16 Dec 00:22: Ling signed in to Trip.com partners (deeplink tool works), Expedia Creator, Partnerize. Partnerize: Marriott International + Homes & Villas by Marriott = "Pending request" (not joined; "Your campaigns" empty).
 - Trip.com direct live 16 Dec 00:40: TRIPBOOK in build.py adds "<City> hotels on Trip.com" right after the hotel row on 9 where-to-stay pages (Sapporo 2, Osaka 3, Tokyo 3, Kyoto 1). Link = _TRIP(path, "web-<slug>"), AID 11688076, SID 338285263. GA4 partner "tripcom".
+
+## Agoda (CJ) — APPROVED 16 Dec 2026 20:15 MYT
+Welcome email from CJ "Agoda Global" to fippystore@gmail.com. Commission on DEPARTED accommodation bookings: 4% (up to 50/month), 4.5% (51–300), 5% (301+). Cookie only 1 DAY (Expedia 7 days). Brand bidding on search ads prohibited.
+Links need CJ deep links (Ling signed out of CJ in the built-in browser on 16 Dec; he must sign in once). Use Agoda as an extra hotel option where Asian travellers book (Agoda is strong in Asia), not to replace Trip.com/Expedia lines.
