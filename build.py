@@ -247,6 +247,7 @@ _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.
  +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
  +_lb_pack
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
+ +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips","Penguins, Otaru with a snow park, or Noboribetsu: the three we compared",ext=False,ic="🚌",tag="From Sapporo")  # nightly review 16 Dec #1
  +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨",tag="Hotels")
  +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
  +_lb("https://klook.tpx.lu/8HEpdIOt","Stay Connected Instantly","Online the moment you land, no Wi-Fi hunting",ic="📶",tag="eSIM")
@@ -1392,6 +1393,14 @@ DMBOOK_GYG={
  "otaru-from-sapporo-half-day-or-overnight.html":(["If you'd rather have it guided: there's a day trip from Sapporo that does Otaru and Hokkaido Shrine with the transport sorted. It's on GetYourGuide here if it helps:"],"/sapporo-l32644/from-sapporo-otaru-and-hokkaido-shrine-day-trip-t1263702/"),
 }
 # Ling 16 Dec 08:40: different tour per place (not one tour everywhere); Klook 111119 routes checked 16 Dec (zoo+Ningle / zoo+Blue Pond / late lighting).
+# Ling 16 Dec 08:47 ("multiple choice…一日游的可以有几个配套"): guides that compare day trips get a few options in one booking block.
+_OI="If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+DMBOOK_OPTS={
+ "sapporo-winter-day-trips-to-book.html":(_OI,[("Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)","https://klook.tpx.lu/aFC9Hrzb"),("Snow park + Otaru canal + Shiroi Koibito Park","https://klook.tpx.lu/RUKcyS8N"),("Noboribetsu Hell Valley + Lake Toya","https://klook.tpx.lu/qxxaLJV2")]),
+ "sapporo-extra-day-otaru-jozankei-asahikawa.html":(_OI,[("Otaru + Yoichi whisky day tour","https://klook.tpx.lu/A4AZKrnF"),("Asahiyama Zoo penguins day tour","https://klook.tpx.lu/aFC9Hrzb"),("Snow park + Otaru canal + Shiroi Koibito Park","https://klook.tpx.lu/RUKcyS8N")]),
+ "tokyo-one-extra-day-nikko-hakone-fuji-kamakura.html":(_OI,[("Mt Fuji + Lake Kawaguchiko day tour","https://klook.tpx.lu/JvSsmMdx"),("Snow monkeys day tour from Tokyo","https://klook.tpx.lu/6AiFUnBd"),("Hakone Freepass, if you go on your own","https://klook.tpx.lu/QWSt8hvG")]),
+ "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
+}
 DMBOOK_CUSTOM={
  "tokyo-one-extra-day-nikko-hakone-fuji-kamakura.html":["If Mt Fuji is your pick and you'd rather not work out the trains and buses: there are day tours from Tokyo that do the driving. Check the forecast and the free cancellation deadline before you book. It's on Klook here if it helps:"],
  "mt-fuji-lake-kawaguchi-one-day-from-tokyo.html":["If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"],
@@ -1586,6 +1595,9 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
         if GYG_ON and g["slug"] in DMBOOK_GYG:   # Ling 15 Dec 19:34: A/B test, half the DMs get the GetYourGuide line instead of Klook
             _gl,_gp=DMBOOK_GYG[g["slug"]]
             _kw[k]["book"]["alt"]={"partner":"gyg","lines":_gl,"url":_GYG(_gp,"igdm-"+g["slug"][:-5][:40])}
+    if g["slug"] in DMBOOK_OPTS:   # Ling 16 Dec 08:47: day-trip guides offer a few options (n8n renders book.opts)
+        _i,_o=DMBOOK_OPTS[g["slug"]]
+        _kw[k]["book"]={"text":_i,"lines":[_i],"url":_o[0][1],"opts":[list(x) for x in _o]}
     for _al in (g.get("keyword_aliases") or []):   # Ling 25 Nov: area words like SHIBUYA can also trigger the guide
         assert _al not in _kw, f"duplicate keyword alias {_al}"
         _kw[_al]=_kw[k]
