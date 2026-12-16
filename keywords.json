@@ -4671,26 +4671,40 @@
  },
  "SHIRAKAWAGO": {
   "url": "https://japanbystation.com/shirakawa-go-light-up-2027",
-  "title": "Shirakawa-go Light-Up 2027: 4 Evenings, Booking Only (What's Still Possible)",
+  "title": "Shirakawa-go in Winter: One-Day Trip, Buses and the 4 Light-Up Evenings",
   "teaser": {
    "lines": [
-    "In short: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work.",
-    "Quick look at what's inside: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work.",
-    "The short version: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work.",
-    "What's in it: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work."
+    "In short: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January.",
+    "Quick look at what's inside: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January.",
+    "The short version: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January.",
+    "What's in it: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January."
    ]
+  },
+  "book": {
+   "text": "If you'd rather not plan the buses: there's a day tour from Nagoya that does Takayama's old town and Shirakawa-go in about 10 hours, and some routes stop at the viewpoint. Check which option you pick. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd rather not plan the buses: there's a day tour from Nagoya that does Takayama's old town and Shirakawa-go in about 10 hours, and some routes stop at the viewpoint. Check which option you pick. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/9CAkv7vJ"
   }
  },
  "GASSHO": {
   "url": "https://japanbystation.com/shirakawa-go-light-up-2027",
-  "title": "Shirakawa-go Light-Up 2027: 4 Evenings, Booking Only (What's Still Possible)",
+  "title": "Shirakawa-go in Winter: One-Day Trip, Buses and the 4 Light-Up Evenings",
   "teaser": {
    "lines": [
-    "In short: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work.",
-    "Quick look at what's inside: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work.",
-    "The short version: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work.",
-    "What's in it: Only 4 evenings in January 2027, booking only. Parking is gone; here's which bus tours and day visits still work."
+    "In short: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January.",
+    "Quick look at what's inside: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January.",
+    "The short version: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January.",
+    "What's in it: One day in the snow village by bus or tour, how to get back, and the 4 booking-only light-up evenings in January."
    ]
+  },
+  "book": {
+   "text": "If you'd rather not plan the buses: there's a day tour from Nagoya that does Takayama's old town and Shirakawa-go in about 10 hours, and some routes stop at the viewpoint. Check which option you pick. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd rather not plan the buses: there's a day tour from Nagoya that does Takayama's old town and Shirakawa-go in about 10 hours, and some routes stop at the viewpoint. Check which option you pick. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/9CAkv7vJ"
   }
  },
  "TAKAYAMA": {
@@ -6268,6 +6282,105 @@
    ]
   }
  },
+ "JRPASS": {
+  "url": "https://japanbystation.com/japan-rail-pass-when-it-pays",
+  "title": "Japan Rail Pass: When ¥50,000 Pays Off (and When to Skip It)",
+  "teaser": {
+   "lines": [
+    "In short: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "Quick look at what's inside: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "The short version: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "What's in it: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back."
+   ]
+  },
+  "book": {
+   "text": "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/ytdg4nXP",
+   "opts": [
+    [
+     "Single Shinkansen tickets, booked in English",
+     "https://klook.tpx.lu/ytdg4nXP"
+    ],
+    [
+     "Kansai-Hiroshima Area Pass (Miyajima ferry included)",
+     "https://klook.tpx.lu/CS8pOCzP"
+    ],
+    [
+     "Sapporo-Furano Area Pass, for Hokkaido",
+     "https://klook.tpx.lu/qqpA7lK9"
+    ]
+   ]
+  }
+ },
+ "RAILPASSJAPAN": {
+  "url": "https://japanbystation.com/japan-rail-pass-when-it-pays",
+  "title": "Japan Rail Pass: When ¥50,000 Pays Off (and When to Skip It)",
+  "teaser": {
+   "lines": [
+    "In short: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "Quick look at what's inside: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "The short version: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "What's in it: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back."
+   ]
+  },
+  "book": {
+   "text": "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/ytdg4nXP",
+   "opts": [
+    [
+     "Single Shinkansen tickets, booked in English",
+     "https://klook.tpx.lu/ytdg4nXP"
+    ],
+    [
+     "Kansai-Hiroshima Area Pass (Miyajima ferry included)",
+     "https://klook.tpx.lu/CS8pOCzP"
+    ],
+    [
+     "Sapporo-Furano Area Pass, for Hokkaido",
+     "https://klook.tpx.lu/qqpA7lK9"
+    ]
+   ]
+  }
+ },
+ "JAPANRAILPASS": {
+  "url": "https://japanbystation.com/japan-rail-pass-when-it-pays",
+  "title": "Japan Rail Pass: When ¥50,000 Pays Off (and When to Skip It)",
+  "teaser": {
+   "lines": [
+    "In short: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "Quick look at what's inside: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "The short version: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back.",
+    "What's in it: Five routes added up: skip it for Tokyo, Kyoto and Osaka; it starts to pay around Fukuoka and back."
+   ]
+  },
+  "book": {
+   "text": "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/ytdg4nXP",
+   "opts": [
+    [
+     "Single Shinkansen tickets, booked in English",
+     "https://klook.tpx.lu/ytdg4nXP"
+    ],
+    [
+     "Kansai-Hiroshima Area Pass (Miyajima ferry included)",
+     "https://klook.tpx.lu/CS8pOCzP"
+    ],
+    [
+     "Sapporo-Furano Area Pass, for Hokkaido",
+     "https://klook.tpx.lu/qqpA7lK9"
+    ]
+   ]
+  }
+ },
  "FUJIDAY": {
   "url": "https://japanbystation.com/mt-fuji-lake-kawaguchi-one-day-from-tokyo",
   "title": "Mt Fuji and Lake Kawaguchi in One Day From Tokyo: Red Pagoda First, Then the Lake",
@@ -6371,6 +6484,63 @@
     "The short version: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
     "What's in it: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book."
    ]
+  }
+ },
+ "FLYSAPPORO": {
+  "url": "https://japanbystation.com/tokyo-to-sapporo-plane-or-train",
+  "title": "Tokyo to Sapporo: Plane or Bullet Train?",
+  "teaser": {
+   "lines": [
+    "In short: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "Quick look at what's inside: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "The short version: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "What's in it: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter."
+   ]
+  },
+  "book": {
+   "text": "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  }
+ },
+ "TOKYOSAPPORO": {
+  "url": "https://japanbystation.com/tokyo-to-sapporo-plane-or-train",
+  "title": "Tokyo to Sapporo: Plane or Bullet Train?",
+  "teaser": {
+   "lines": [
+    "In short: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "Quick look at what's inside: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "The short version: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "What's in it: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter."
+   ]
+  },
+  "book": {
+   "text": "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  }
+ },
+ "PLANEORTRAIN": {
+  "url": "https://japanbystation.com/tokyo-to-sapporo-plane-or-train",
+  "title": "Tokyo to Sapporo: Plane or Bullet Train?",
+  "teaser": {
+   "lines": [
+    "In short: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "Quick look at what's inside: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "The short version: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter.",
+    "What's in it: About 4 hours by plane or 8 by train for ¥29,920. Which to take, and the spare day you need in winter."
+   ]
+  },
+  "book": {
+   "text": "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
   }
  },
  "TOKYO": {
