@@ -1,0 +1,20 @@
+{
+ "slug": "shirakawa-go-snow-village-one-day",
+ "spec": "reel/specs/shirakawa-go-snow-village-one-day.json",
+ "video": "reel/out/shirakawa-go-snow-village-one-day.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~16:00 MYT: DAY TRIP: snow village by bus, both-way seats, tour trade-off, viewpoint; SHIRAKAWAGO",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Real Shirakawa-go in snow throughout (farmhouses, main street, suspension bridge, view from the deck, light-up), Takayama bus centre and Gifu Bus coach at the bus sentences, boots at the boots sentence (illustrative)"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "Meitetsu Bus timetable, Nohi Bus page, shirakawago.org fares, Tourist Association light-up dates, Klook 200465"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street photo shows people from behind; others small in the distance"
+  }
+ }
+}

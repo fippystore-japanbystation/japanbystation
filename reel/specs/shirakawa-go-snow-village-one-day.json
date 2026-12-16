@@ -1,0 +1,219 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening_type": "a practical plan",
+ "slug": "shirakawa-go-snow-village-one-day",
+ "keyword": "SHIRAKAWAGO",
+ "guide": "shirakawa-go-light-up-2027",
+ "series": "Japan day trips",
+ "emph": [
+  "one day",
+  "fifty",
+  "Nagoya",
+  "both ways",
+  "boots"
+ ],
+ "pronounce": [
+  "Shirakawa-go",
+  "Takayama",
+  "Kanazawa",
+  "Nagoya"
+ ],
+ "promise": "Shirakawa-go in the snow in one day: base (Takayama 50 min or Kanazawa 75 min by bus ¥2,900, Nagoya about 2 h 45 direct), book the bus both ways a month ahead and leave slack for snow delays, tour trade-off (Takayama too, about 90 min in the village), viewpoint walk or shuttle, light-up only 4 booked evenings.",
+ "hook": {
+  "tag": "JAPAN DAY TRIPS",
+  "lines": [
+   "Japan's",
+   "snow village",
+   "in one day"
+  ]
+ },
+ "cover": {
+  "title": "Japan's|[snow village]|in one day",
+  "category": "SHIRAKAWA-GO",
+  "color": "sky",
+  "clip": "sg_snow.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sg_snow.mp4"
+    ],
+    [
+     "sg_deck.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan's snow village, Shirakawa-go: how to see it in one day.",
+     "Japan's snow village, Shirakawa-go: how to see it in one day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sg_nohi.jpg"
+    ],
+    [
+     "sg_sign.jpg"
+    ],
+    [
+     "sg_farm.jpg"
+    ],
+    [
+     "sg_redbus.jpg"
+    ],
+    [
+     "sg_street.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go by bus, because there's no train.",
+     "One: go by bus, because there's no train."
+    ],
+    [
+     "It's fifty minutes from Takayama, or seventy-five from Kanazawa, for two thousand nine hundred yen.",
+     "It's 50 minutes from Takayama, or 75 from Kanazawa, for ¥2,900."
+    ],
+    [
+     "From Nagoya, the direct bus takes about two hours and forty-five minutes.",
+     "From Nagoya, the direct bus takes about 2 hours 45 minutes."
+    ],
+    [
+     "Take one before nine, and you get about five hours in the village.",
+     "Take one before nine, and you get about five hours in the village."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Go by bus",
+    "small": "50 min from Takayama, ¥2,900"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sg_farm2.jpg"
+    ],
+    [
+     "sg_bridge.jpg"
+    ],
+    [
+     "sg_gas.jpg"
+    ],
+    [
+     "sg_walk.jpg"
+    ],
+    [
+     "sg_bridge2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book your seat both ways.",
+     "Two: book your seat both ways."
+    ],
+    [
+     "Seats open a month ahead, and the afternoon buses back fill up first.",
+     "Seats open a month ahead, and the afternoon buses back fill up first."
+    ],
+    [
+     "Snow can delay them by two hours or more, so don't book a bullet train that evening.",
+     "Snow can delay them by 2 hours or more, so don't book a bullet train that evening."
+    ],
+    [
+     "A day tour from Nagoya adds Takayama, but you only get about ninety minutes in the village.",
+     "A day tour from Nagoya adds Takayama, but you only get about 90 minutes in the village."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Book both ways",
+    "small": "seats open 1 month ahead"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sg_deck2.jpg"
+    ],
+    [
+     "sg_deck3.jpg"
+    ],
+    [
+     "sg_boots2.mp4"
+    ],
+    [
+     "sg_night.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: go up to the viewpoint.",
+     "Three: go up to the viewpoint."
+    ],
+    [
+     "It's about twenty minutes on foot, or three hundred yen by shuttle bus.",
+     "It's about 20 minutes on foot, or ¥300 by shuttle bus."
+    ],
+    [
+     "Wear boots with grip, because the path is snow, and it can close after heavy snow.",
+     "Wear boots with grip, because the path is snow, and it can close after heavy snow."
+    ],
+    [
+     "The evening lights are only on four nights in January, and you need a booking.",
+     "The evening lights are only on 4 nights in January, and you need a booking."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "The view from above",
+    "small": "20 min walk or ¥300 shuttle"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sg_snow_b.mp4"
+    ],
+    [
+     "sg_farm3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Shirakawa-go guide.",
+     "Comment DM for our full Shirakawa-go guide."
+    ],
+    [
+     "Follow for more Japan winter tips.",
+     "Follow for more Japan winter tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's snow village, Shirakawa-go: how to see it in one day ❄️🏠\nJapan day trips\n\n1️⃣ Go by bus (there's no train)\n50 min from Takayama or 75 min from Kanazawa, ¥2,900 each way. Direct from Nagoya about 2 h 45 min, ¥3,600–4,700 depending on the date. Leave before 9:00 and you get about 5 hours in the village.\n\n2️⃣ Book your seat both ways\nSeats open a month ahead and the afternoon buses back fill first. Snow can delay buses by 2 hours or more, so no bullet train that evening. Day tours from Nagoya add Takayama, but only give you about 90 minutes in the village.\n\n3️⃣ Go up to the viewpoint\nAbout 20 min on foot or ¥300 by shuttle (last one up 15:40). Boots with grip: the path is snowy and can close after heavy snow. The evening light-up is only on 11, 17, 24 and 31 January 2027, with a booking.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Shirakawa-go guide (bus times there and back, tour or by yourself, and what's left for the light-up evenings).\n➕ Follow us for more Japan winter tips.\n\n🎥 Video clips: Pexels (boots: illustrative). 📷 Photos via Wikimedia Commons: 雷太 (CC BY 2.0), Ippukucho, 百合の國 (CC BY 3.0), Masaki Ikeda (CC BY-SA 3.0), tsuda, 迷惘的人生 (CC BY-SA 2.0), Tbatb (CC BY-SA 4.0).\n\n#Shirakawago #Takayama #Nagoya #JapanWinter #JapanTravelTips"
+}

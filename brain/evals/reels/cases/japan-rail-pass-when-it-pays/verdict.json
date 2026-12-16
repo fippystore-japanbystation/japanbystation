@@ -1,0 +1,20 @@
+{
+ "slug": "japan-rail-pass-when-it-pays",
+ "spec": "reel/specs/japan-rail-pass-when-it-pays.json",
+ "video": "reel/out/japan-rail-pass-when-it-pays.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~16:00 MYT: TRANSPORT/PASS decision, test len30 (#3, 42 s): skip for Tokyo-Kyoto-Osaka, pays for Fukuoka and back, regional pass; JRPASS",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Shinkansen arriving, Tokyo Station, Kyoto, Osaka, Hakata Station building and bullet train gates, Nozomi-type train at the Nozomi sentence, Hiroshima dome, map, JR Miyajima ferry and torii"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "japanrailpass.net price page, Yahoo! Transit 19 Jan 2027, JR West Kansai-Hiroshima pass page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "Dotonbori crowd from behind, no close faces"
+  }
+ }
+}

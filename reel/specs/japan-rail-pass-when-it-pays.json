@@ -1,0 +1,206 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening_type": "a practical plan",
+ "slug": "japan-rail-pass-when-it-pays",
+ "test": "len30",
+ "keyword": "JRPASS",
+ "guide": "japan-rail-pass-when-it-pays",
+ "series": "Japan first trip",
+ "emph": [
+  "worth it",
+  "skip it",
+  "Fukuoka",
+  "regional pass",
+  "seven days"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Kyoto",
+  "Osaka",
+  "Hiroshima",
+  "Fukuoka",
+  "Nozomi",
+  "Kansai",
+  "Miyajima"
+ ],
+ "promise": "Japan Rail Pass 7 days ¥50,000: Tokyo-Kyoto-Osaka-Tokyo in single tickets ¥27,770 so skip it (Hiroshima added ¥42,470 still cheaper); Tokyo-Kyoto-Hiroshima-Fukuoka-Tokyo ¥54,880 pays inside 7 days, Nozomi extra; one area = regional pass (Kansai-Hiroshima 5 days ¥17,000 vs Osaka-Hiroshima return ¥19,780).",
+ "hook": {
+  "tag": "JAPAN FIRST TRIP",
+  "lines": [
+   "Japan Rail Pass",
+   "¥50,000:",
+   "worth it?"
+  ]
+ },
+ "cover": {
+  "title": "Japan Rail Pass|[¥50,000]:|worth it?",
+  "category": "JAPAN FIRST TRIP",
+  "color": "sun",
+  "clip": "jr_side.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "jr_nozomi.mp4"
+    ],
+    [
+     "jr_arr.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan Rail Pass, fifty thousand yen: is it worth it?",
+     "Japan Rail Pass, ¥50,000: is it worth it?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "jr_tokyo.mp4"
+    ],
+    [
+     "jr_kyoto.mp4"
+    ],
+    [
+     "jr_dot.mp4"
+    ],
+    [
+     "jr_fuji.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: for Tokyo, Kyoto and Osaka, skip it.",
+     "One: for Tokyo, Kyoto and Osaka, skip it."
+    ],
+    [
+     "Single tickets for the whole loop are about twenty-eight thousand yen.",
+     "Single tickets for the whole loop are about ¥28,000."
+    ],
+    [
+     "Even if you add Hiroshima, single tickets are still cheaper.",
+     "Even if you add Hiroshima, single tickets are still cheaper."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Tokyo, Kyoto, Osaka: skip it",
+    "small": "tickets about ¥28,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "jr_hkt.jpg"
+    ],
+    [
+     "jr_hktgate.jpg"
+    ],
+    [
+     "jr_seat.mp4"
+    ],
+    [
+     "jr_side.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: going as far as Fukuoka and back? Then it pays.",
+     "Two: going as far as Fukuoka and back? Then it pays."
+    ],
+    [
+     "With stops in Kyoto and Hiroshima, tickets come to about fifty-five thousand yen.",
+     "With stops in Kyoto and Hiroshima, tickets come to about ¥55,000."
+    ],
+    [
+     "But finish it within seven days, and the fastest trains, called Nozomi, cost extra.",
+     "But finish it within 7 days, and the fastest trains, called Nozomi, cost extra."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Fukuoka and back: it pays",
+    "small": "tickets about ¥55,000"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "jr_hiro.mp4"
+    ],
+    [
+     "jr_pass2.jpg"
+    ],
+    [
+     "jr_ferry.jpg"
+    ],
+    [
+     "jr_tory.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: staying in one area? Get a regional pass.",
+     "Three: staying in one area? Get a regional pass."
+    ],
+    [
+     "Osaka to Hiroshima and back is almost twenty thousand yen.",
+     "Osaka to Hiroshima and back is almost ¥20,000."
+    ],
+    [
+     "The five-day pass for that area is seventeen thousand, with the ferry to Miyajima.",
+     "The 5-day pass for that area is ¥17,000, with the ferry to Miyajima."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "One area: regional pass",
+    "small": "Kansai–Hiroshima, 5 days ¥17,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "jr_dep.mp4"
+    ],
+    [
+     "jr_view.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Japan Rail Pass guide.",
+     "Comment DM for our full Japan Rail Pass guide."
+    ],
+    [
+     "Follow for more Japan travel tips.",
+     "Follow for more Japan travel tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan Rail Pass, ¥50,000: when it pays off and when to skip it 🚄💴\nJapan first trip\n\n1️⃣ Tokyo, Kyoto and Osaka: skip it\nSingle tickets for the loop are about ¥28,000. Even with Hiroshima (Tokyo–Kyoto–Hiroshima–Tokyo) it's about ¥42,500, still less than the 7-day pass.\n\n2️⃣ Fukuoka and back: it starts to pay\nTokyo–Kyoto–Hiroshima–Fukuoka–Tokyo is about ¥55,000 in tickets. You have to do it inside 7 days, and the fastest trains (Nozomi) cost extra with the pass.\n\n3️⃣ One area only: get a regional pass\nOsaka–Hiroshima and back is ¥19,780. The 5-day Kansai–Hiroshima pass is ¥17,000 and includes the JR ferry to Miyajima. Hokkaido has its own passes.\n\nBuying the big one? It's ¥50,000 on the official website and ¥53,000 from overseas agencies.\nFares: unreserved seats, checked 16 December 2026.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Japan Rail Pass guide (5 routes added up, regional passes side by side and a 2-minute check for your own trip).\n➕ Follow us for more Japan travel tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Emile Donzel, MaedaAkihiko, Hirho, そらみみ (CC BY-SA 4.0).\n\n#JapanRailPass #Shinkansen #JapanTravelTips #FirstTimeJapan #JRPass"
+}

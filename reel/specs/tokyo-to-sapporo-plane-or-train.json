@@ -1,0 +1,209 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening_type": "a practical plan",
+ "slug": "tokyo-to-sapporo-plane-or-train",
+ "test": "len30",
+ "keyword": "FLYSAPPORO",
+ "guide": "tokyo-to-sapporo-plane-or-train",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "plane",
+  "four hours",
+  "eight hours",
+  "Hakodate",
+  "spare day"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Sapporo",
+  "Hakodate",
+  "Haneda",
+  "Chitose"
+ ],
+ "promise": "Tokyo to Sapporo: plane about 4 h door to door (1 h 35 flight, about 50 a day from Haneda, from about ¥8,000-14,000 early, over ¥30,000 late), train about 8 h ¥29,920 with one change and worth it with a Hakodate stop, and keep a spare day in winter (7,000 people stuck overnight at New Chitose, 25 Jan 2026).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Tokyo to",
+   "Sapporo: plane",
+   "or bullet train?"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo to Sapporo:|[plane or]|[bullet train?]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ts_shh.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ts_haya.mp4"
+    ],
+    [
+     "ts_jal.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo to Sapporo this winter: plane or bullet train?",
+     "Tokyo to Sapporo this winter: plane or bullet train?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ts_ana.mp4"
+    ],
+    [
+     "ts_wing.mp4"
+    ],
+    [
+     "ts_rapid.jpg"
+    ],
+    [
+     "ts_sap1.mp4"
+    ],
+    [
+     "ts_jal_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: fly, if you just want to get there.",
+     "One: fly, if you just want to get there."
+    ],
+    [
+     "There are about fifty flights a day from Haneda, and it's four hours door to door.",
+     "There are about 50 flights a day from Haneda, and it's 4 hours door to door."
+    ],
+    [
+     "Book early for around ten thousand yen, because late seats can pass thirty thousand.",
+     "Book early for around ¥10,000, because late seats can pass ¥30,000."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Plane: about 4 hours",
+    "small": "from around ¥10,000 booked early"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ts_haya_b.mp4"
+    ],
+    [
+     "ts_hok3.jpg"
+    ],
+    [
+     "ts_snowwin.mp4"
+    ],
+    [
+     "ts_hak.jpg"
+    ],
+    [
+     "ts_hok1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the train, if you want to stop on the way.",
+     "Two: take the train, if you want to stop on the way."
+    ],
+    [
+     "It's eight hours and twenty-nine thousand nine hundred yen, with one change.",
+     "It's 8 hours and ¥29,920, with 1 change."
+    ],
+    [
+     "The bullet train ends near Hakodate, so spend a night there and split the ride.",
+     "The bullet train ends near Hakodate, so spend a night there and split the ride."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Train: about 8 hours",
+    "small": "¥29,920, stop in Hakodate"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ts_snowrail.mp4"
+    ],
+    [
+     "ts_sap3.mp4"
+    ],
+    [
+     "ts_snowap.mp4"
+    ],
+    [
+     "jr_tokyo.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: keep a spare day before your flight home.",
+     "Three: keep a spare day before your flight home."
+    ],
+    [
+     "Last January, about seven thousand people were stuck overnight at Sapporo's airport.",
+     "Last January, about 7,000 people were stuck overnight at Sapporo's airport."
+    ],
+    [
+     "So spend your last night in Tokyo, not in Sapporo.",
+     "So spend your last night in Tokyo, not in Sapporo."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Keep a spare day",
+    "small": "snow stops planes and trains"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ts_sap4.mp4"
+    ],
+    [
+     "ts_plat.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo to Sapporo guide.",
+     "Comment DM for our full Tokyo to Sapporo guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo to Sapporo this winter: plane or bullet train? ✈️🚄❄️\nHokkaido this winter\n\n1️⃣ Fly, if you just want to get there\nAbout 50 flights a day from Haneda, 1 h 35 min in the air, about 4 hours door to door. Booked early it's around ¥10,000; close to the date it can pass ¥30,000.\n\n2️⃣ Train, if you want to stop on the way\nAbout 8 hours, ¥29,920, one change. The bullet train ends near Hakodate, so stay a night there and split the ride. The last train that gets you to Sapporo the same day leaves Tokyo at 14:20.\n\n3️⃣ Keep a spare day before your flight home\nSnow stops planes and trains. On 25 January 2026 about 7,000 people were stuck overnight at New Chitose Airport. Spend your last night in Tokyo.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full guide (door-to-door times, which pass reaches Sapporo, and a 7-day plan: train up, plane back).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (airport and plane window clips: illustrative). 📷 Photos via Wikimedia Commons: 掬茶 (CC BY-SA 4.0), スミス1919 (CC BY 4.0), MIKI Yoshihito (CC BY 2.0), MaedaAkihiko (CC0).\n\n#Hokkaido #Sapporo #Tokyo #Shinkansen #JapanWinter"
+}
