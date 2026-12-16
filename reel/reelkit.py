@@ -189,7 +189,7 @@ def render(spec, tj, wd, stills=False):
 
     EMPH = {x.lower() for x in spec.get("emph", [])}
     ev = [(0.02, "impact")]
-    PUNCH = [B[k][0] for k in order[1:-1]] if spec.get("punch") else []   # test "punch": impact at each point start
+    PUNCH = [B[k][0] for k in order[1:-1]] if spec.get("punch", True) else []   # Ling 16 Dec 20:56: default ON ("每当进去另一个重点就这样一下"): impact at each point start
     for k in order[1:]:
         if B[k][0] in PUNCH: ev.append((B[k][0], "hit"))
         elif S[k].get("card"): ev += [(B[k][0], "whoosh"), (B[k][0] + .05, "pop")]
@@ -300,7 +300,7 @@ def render(spec, tj, wd, stills=False):
                 d.text((x0 + 8 + w1 + 14, y + 20), t2, font=f2, fill=al(INK, a))
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
-        if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch") and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
+        if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch", True) and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
         caption(d, t)
         fade = min(1, (END - t) / .35)   # Ling 24 Nov: no fade-in, so the first frame (FB thumbnail) is never black
         if fade < 1: d.rectangle((0, 0, W, H), fill=(0, 0, 0, int(255 * (1 - max(0, fade)))))

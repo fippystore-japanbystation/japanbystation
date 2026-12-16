@@ -872,3 +872,5 @@ Measured on the rendered files: the winners reach "One:" at ~3 s (Don't ski 287 
 
 ## ZOOM-IN TEST (Ling 16 Dec 20:45–20:49: "加一个 impact…直接以zoom in…sound soft一些，叮一声也可以")
 reelkit option "punch": true = when each point starts: ONLY the footage does a quick zoom-in (to 108 % in 0.18 s, then eases back) — titles, cards and subtitles never move (Ling 20:51) — no shake, no flash, and a soft high "ding" instead of the whoosh/pop. Test: set "punch": true on every OTHER new Reel (half), tag "test":"zoom" in the spec; the self-review compares avg watch time and views of zoom vs no-zoom at the same age and logs it in brain/formats.md. Keep or drop after ~8 of each.
+
+ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去另一个重点就这样一下"): every new Reel gets the footage-only zoom-in + soft ding at EACH point start (reelkit default punch=True; titles/cards/subtitles never move). No A/B split any more; the self-review still logs watch time before/after 17 Dec.
