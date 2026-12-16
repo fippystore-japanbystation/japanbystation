@@ -839,8 +839,16 @@ A city directory ("All our Tokyo guides") leaves people not knowing where to sta
 
 ## SPRING + SUMMER START (Ling 16 Dec 19:29)
 Volume stays at 13 Reels a day (API limit is 50/24 h, but more near-identical automated Reels risk lower reach; quality first). Inside those 13, shift slowly to spring/summer ACTIVITIES (what to do/see/book — NOT where to stay):
-- From 17 Dec: 1 spring + 1 summer Reel a day (winter keeps the rest).
-- From 1 Jan: 2 spring + 1 summer. From 15 Jan: 3 spring + 1–2 summer. February: about half spring/summer. March: most spring. Moderate steps, never all-or-nothing; adjust by the self-review numbers.
+- From 17 Dec (Ling 16 Dec 19:32): 2 spring + 2 summer Reels a day (winter keeps the other 9).
+- From 1 Jan: 3 spring + 2 summer. From 15 Jan: 4 spring + 2 summer. February: about half spring/summer. March: most spring. Moderate steps, never all-or-nothing; adjust by the self-review numbers.
 - Spring ideas: sakura spots by city (pages exist: tokyo/osaka/kyoto cherry-blossom-spots-by-station, japan-cherry-blossom-2027-when-and-where, quiet spots, night illuminations, Kawazu early bloom, Hokkaido May), sakura day trips on Klook (Mt Fuji + Kawaguchiko, Arashiyama, Himeji, Yoshino), boat/rickshaw rides, strawberry picking, tulips/nemophila.
 - Summer ideas: Furano lavender + Biei (Klook day tours from Sapporo), Hokkaido summer festivals and Odori beer garden, fireworks, Gion Matsuri, Mt Fuji climbing season, Okinawa snorkelling/boat tours, Shirakawa-go, hydrangea in June.
 - Every spring/summer Reel needs a live guide page with ≥2 more points (write it first if missing; facts from official sources; last year's dates labelled as such) and, where a Klook product exists, a DMBOOK line.
+
+
+## CONTRAST "DON'T X, DO Y" BACK (Ling 16 Dec 19:32)
+The SPLIT / contrast Reels ("Everyone goes to Kuromon. Go here instead") stopped only because the 8 Dec "only v3 style" rule left them out, not because they failed: Kuromon split 1,440 reach / 39 saves / 14 shares (our best IG at the time), Shibuya Sky contrast 2,025 views on FB. Bring them back IN V3 STYLE as a test: 1 a day (inside the 13), tag "test":"contrast".
+- Hook names the conflict plainly: "Don't do X in Sapporo. Do this instead" / "Everyone goes to X. Go here instead" (no clickbait teasers).
+- 3 swaps, each = ❌ what most people do → ✅ what to do instead + 1–2 sentences why (time, crowds, price, a better view), real footage of BOTH (top/bottom split via splitreel.py, or cut X then Y). Facts only from guides/facts.md.
+- Works for winter now and for spring/summer too (e.g. "Don't queue at X for sakura, go to Y"). Guide page with ≥2 more points + DMBOOK line if a product fits.
+- Self-review compares contrast vs list Reels at the same age; keep or drop after ~5 of them.
