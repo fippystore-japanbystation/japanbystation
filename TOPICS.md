@@ -650,3 +650,12 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] SEO · osaka-station-vs-umeda · UMEDA · page ✓  (Osaka Station vs Umeda hub, 24 Nov; HARUKA West Gate, KIX bus ¥1,800, Granvia/RESPIRE/Osaka Station Hotel/Nakazakicho picks, Kushikatsu Matsuba)
 - [x] SEO · shin-osaka-vs-osaka-station · SHINOSAKA · page ✓  (Shin-Osaka vs Osaka Station hub, 25 Nov; platforms 20–27, Kyoto ¥580 from both, 11-min JR→Midosuji, remm/Courtyard/Via Inn/Toyoko Inn, Jukusei Udon Nakaya, Crosta same-day delivery; no FB posts yet)
 - [x] SEO · namba-station-which-namba · NANKAI · page ✓  (Namba Station hub, 24 Nov; 4 stations, exits 14/4/15-B/27, rapi:t vs Airport Express vs OCAT bus, Swissotel/Monterey Grasmere/Cross/Namba Oriental, Jiyuken + Marufuku Coffee, n·e·s·t luggage counter)
+
+## SUMMER 2027 ACTIVITIES (Ling 16 Dec 19:29: start spring + summer slowly; activities, not where to stay) — 1 line per run after SAKURA 2027
+- [ ] Hokkaido · Furano lavender + Biei Blue Pond day trip from Sapporo: when it blooms (last year's dates), Farm Tomita, tour vs train (LAVENDER)
+- [ ] Hokkaido · Sapporo in summer: Odori beer garden, Summer Festival dates, day trips (SAPPOROSUMMER)
+- [ ] Tokyo · Summer fireworks near Tokyo: biggest shows, where to watch, last trains (FIREWORKS)
+- [ ] Kyoto · Gion Matsuri: which days to go, Yoiyama nights, heat tips (GIONMATSURI)
+- [ ] Tokyo · Climbing Mt Fuji: season dates, Yoshida trail booking/fee, tour vs DIY (FUJICLIMB)
+- [ ] Okinawa · Blue Cave snorkel + boat tours from Naha: what to book, season, sea conditions (BLUECAVE)
+- [ ] Japan · Hydrangea season in June: Kamakura and Kyoto spots by station (HYDRANGEA)

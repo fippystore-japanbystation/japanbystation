@@ -835,3 +835,12 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 
 ## CITY KEYWORDS → ONE STARTER GUIDE (Ling 16 Dec 16:16)
 A city directory ("All our Tokyo guides") leaves people not knowing where to start. City keywords (TOKYO, HOKKAIDO, FUKUOKA, OKINAWA, NARA, NAGOYA, HIROSHIMA) now send ONE starter guide with its short teaser and booking line (HUBSTART in build.py). Hub page only for a city with no starter guide. New Reels/route cards: point the DM at a specific guide, never a city directory.
+
+
+## SPRING + SUMMER START (Ling 16 Dec 19:29)
+Volume stays at 13 Reels a day (API limit is 50/24 h, but more near-identical automated Reels risk lower reach; quality first). Inside those 13, shift slowly to spring/summer ACTIVITIES (what to do/see/book — NOT where to stay):
+- From 17 Dec: 1 spring + 1 summer Reel a day (winter keeps the rest).
+- From 1 Jan: 2 spring + 1 summer. From 15 Jan: 3 spring + 1–2 summer. February: about half spring/summer. March: most spring. Moderate steps, never all-or-nothing; adjust by the self-review numbers.
+- Spring ideas: sakura spots by city (pages exist: tokyo/osaka/kyoto cherry-blossom-spots-by-station, japan-cherry-blossom-2027-when-and-where, quiet spots, night illuminations, Kawazu early bloom, Hokkaido May), sakura day trips on Klook (Mt Fuji + Kawaguchiko, Arashiyama, Himeji, Yoshino), boat/rickshaw rides, strawberry picking, tulips/nemophila.
+- Summer ideas: Furano lavender + Biei (Klook day tours from Sapporo), Hokkaido summer festivals and Odori beer garden, fireworks, Gion Matsuri, Mt Fuji climbing season, Okinawa snorkelling/boat tours, Shirakawa-go, hydrangea in June.
+- Every spring/summer Reel needs a live guide page with ≥2 more points (write it first if missing; facts from official sources; last year's dates labelled as such) and, where a Klook product exists, a DMBOOK line.
