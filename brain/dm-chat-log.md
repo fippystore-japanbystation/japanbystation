@@ -1,0 +1,7 @@
+# DM casual chat log
+Ling 16 Dec 17:28: casual-chat DM replies are sent automatically by the hourly DM check; max 2–3 casual replies per person, then stop; one soft affiliate line per person ever, only if it fits.
+
+- 2026-12-16 16:46 @mushroomsuccubus — (no reply yet) — sent beer garden buffet line (Ling approved) — link: yes (bNJYHrEh) — casual: 0
+- 2026-12-16 16:46 @dryckeskultursthlm (Sebastian) — going to Hokkaido late July 2027 — sent beer garden buffet line (Ling approved) — link: yes (bNJYHrEh)
+- 2026-12-16 17:21 @dryckeskultursthlm — "sounds delicious haha" — "beer and lamb is the Sapporo combo" + Odori Park summer festival beer garden tip — link: no — casual: 2
+- 2026-12-16 17:29 @dryckeskultursthlm — "perfect timing, later half of July" — closing "if you need anything for the trip just message us here" — link: no — casual: 3 (STOP casual replies; questions only)
