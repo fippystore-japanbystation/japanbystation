@@ -20,6 +20,14 @@
    "note": "900+ lockers · only 40 large"
   },
   {
+   "to": "Marunouchi side",
+   "sub": "B1, outside the gates, Dorin Square",
+   "line": "JR lines",
+   "line_color": "#008803",
+   "exit": "B1 South",
+   "note": "Large lockers · bookable"
+  },
+  {
    "to": "Disney · Keiyo Line",
    "sub": "Keiyo underground passage",
    "line": "Keiyo",
@@ -37,9 +45,9 @@
   }
  ],
  "tips": [
-  "Away a few nights? Staffed storage ¥420/night"
+  "Over 3 days? Staffed, Yaesu South: ¥1,000 a day"
  ],
- "checked": "26 Nov 2026",
+ "checked": "16 Dec 2026",
  "heading": "WHICH LOCKERS?",
  "badge": "AT"
 }
