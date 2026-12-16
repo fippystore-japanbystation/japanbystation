@@ -1,0 +1,220 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "new-chitose-late-landing-3-ways",
+ "keyword": "CHITOSE",
+ "guide": "new-chitose-airport-to-sapporo",
+ "opening_type": "a question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "last train",
+  "last airport bus",
+  "at the airport"
+ ],
+ "pronounce": [
+  "New Chitose",
+  "Sapporo",
+  "Susukino",
+  "Suica"
+ ],
+ "promise": "Landing late at New Chitose: last train 23:21 (Sapporo 23:54, ¥1,230), last airport bus 22:55 from the domestic terminal (¥1,500, Susukino 0:00, Sapporo Station 0:06), taxi about 1 h from about ¥17,000, or sleep at the airport: Air Terminal Hotel joined to the domestic terminal or the all-night hot spring ¥4,600.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Landing at",
+   "New Chitose",
+   "after 10 pm?"
+  ]
+ },
+ "cover": {
+  "title": "New Chitose|[after 10 pm]:|3 ways to bed",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "cl_sap1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "cl_wing.mp4"
+    ],
+    [
+     "cl_air.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at New Chitose after ten pm? Here's your plan.",
+     "Landing at New Chitose after 10 pm? Here's your plan."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "cl_gate.jpg"
+    ],
+    [
+     "cl_ap3.jpg"
+    ],
+    [
+     "cl_nagi.jpg"
+    ],
+    [
+     "cl_ap2.jpg"
+    ],
+    [
+     "cl_sap1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: catch the last train.",
+     "One: catch the last train."
+    ],
+    [
+     "It leaves the airport at eleven twenty-one, and gets to Sapporo at eleven fifty-four.",
+     "It leaves the airport at 23:21, and gets to Sapporo at 23:54."
+    ],
+    [
+     "It's one thousand two hundred thirty yen, and you can just tap your Suica.",
+     "It's ¥1,230, and you can just tap your Suica."
+    ],
+    [
+     "After heavy snow, it can be cancelled, so check the train status as soon as you land.",
+     "After heavy snow, it can be cancelled, so check the train status as soon as you land."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The last train: 23:21",
+    "small": "Sapporo 23:54, ¥1,230"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cl_bus1.jpg"
+    ],
+    [
+     "cl_bus3.jpg"
+    ],
+    [
+     "cl_sap2.mp4"
+    ],
+    [
+     "cl_sap3.mp4"
+    ],
+    [
+     "cl_sap4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the last airport bus.",
+     "Two: take the last airport bus."
+    ],
+    [
+     "It leaves the domestic terminal at ten fifty-five, for one thousand five hundred yen.",
+     "It leaves the domestic terminal at 22:55, for ¥1,500."
+    ],
+    [
+     "It stops in Susukino at midnight, so it's the easy one if your hotel is there.",
+     "It stops in Susukino at midnight, so it's the easy one if your hotel is there."
+    ],
+    [
+     "Missed both? A taxi takes about an hour, and costs from around seventeen thousand yen.",
+     "Missed both? A taxi takes about an hour, and costs from around ¥17,000."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "The last bus: 22:55",
+    "small": "¥1,500, Susukino at midnight"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "cl_term.jpg"
+    ],
+    [
+     "cl_bed.mp4"
+    ],
+    [
+     "cl_oasis.jpg"
+    ],
+    [
+     "cl_in2.jpg"
+    ],
+    [
+     "cl_in1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: sleep at the airport.",
+     "Three: sleep at the airport."
+    ],
+    [
+     "There's a hotel joined to the domestic terminal, five minutes from the train station.",
+     "There's a hotel joined to the domestic terminal, five minutes from the train station."
+    ],
+    [
+     "Or stay in the hot spring on the fourth floor: four thousand six hundred yen for the night, in a reclining chair.",
+     "Or stay in the hot spring on the 4th floor: ¥4,600 for the night, in a reclining chair."
+    ],
+    [
+     "You can't sleep on the benches, because the terminal closes at night.",
+     "You can't sleep on the benches, because the terminal closes at night."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Sleep at the airport",
+    "small": "hotel, or hot spring ¥4,600"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nc_brick.mp4"
+    ],
+    [
+     "nc_chuo.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full New Chitose guide.",
+     "Comment DM for our full New Chitose guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Landing at New Chitose after 10 pm? 3 ways to get to bed ✈️🌙❄️\nHokkaido this winter\n\n1️⃣ The last train: 23:21\nSapporo Station at 23:54, ¥1,230, tap your Suica. After heavy snow it can be cancelled or moved earlier, so check the status as soon as you land.\n\n2️⃣ The last airport bus: 22:55\nFrom the domestic terminal (23:01 from the international one), ¥1,500. Susukino at midnight, Sapporo Station at 0:06. Missed both? A taxi takes about an hour, from around ¥17,000 per car.\n\n3️⃣ Sleep at the airport\nAir Terminal Hotel is joined to the domestic terminal. The hot spring on the 4th floor stays open all night: ¥4,600 with a reclining chair (no tattoos). You can't sleep on the benches.\n\nTimes: winter timetables, December 2026.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full New Chitose guide (the last subway to your hotel, snow-day steps and where to stay).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (plane and hotel room clips: illustrative). 📷 Photos via Wikimedia Commons: MaedaAkihiko (CC0), ZKang123, Kylely1 (CC BY-SA 4.0), nagi usano (CC BY 4.0), 221.20, Abasaa (public domain), inunami (CC BY 2.0).\n\n#NewChitose #Hokkaido #Sapporo #JapanAirport #JapanWinter"
+}

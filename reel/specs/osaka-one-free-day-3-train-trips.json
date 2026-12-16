@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-one-free-day-3-train-trips",
+ "keyword": "EXTRADAY",
+ "guide": "osaka-one-extra-day-kobe-nara-kyoto-himeji",
+ "test": "len30",
+ "opening_type": "a question",
+ "series": "Osaka day trips",
+ "emph": [
+  "Nara",
+  "Kobe",
+  "Himeji",
+  "cash only"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Nara",
+  "Namba",
+  "Kobe",
+  "Himeji"
+ ],
+ "promise": "One free day in Osaka: Nara with kids (Kintetsu from Namba, 41 min, ¥680, Great Buddha Hall cash only), Kobe for an easy day (JR from Osaka Station, 21 min, ¥420, hill first, harbour at night), Himeji for the castle (JR, about an hour, about ¥1,500, last entry 16:00, closed 29-30 Dec).",
+ "hook": {
+  "tag": "OSAKA DAY TRIPS",
+  "lines": [
+   "One free day",
+   "in Osaka?",
+   "3 trips by train"
+  ]
+ },
+ "cover": {
+  "title": "[One free day]|in Osaka?|3 trips by train",
+  "category": "OSAKA DAY TRIPS",
+  "color": "coral",
+  "clip": "od_him1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "od_deer1.mp4"
+    ],
+    [
+     "od_tower.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One free day in Osaka? Three easy trips by train.",
+     "One free day in Osaka? Three easy trips by train."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "od_deer2.mp4"
+    ],
+    [
+     "od_kin.jpg"
+    ],
+    [
+     "od_todai.mp4"
+    ],
+    [
+     "od_deer3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "With kids: go to Nara, for the deer.",
+     "With kids: go to Nara, for the deer."
+    ],
+    [
+     "It's forty-one minutes from Namba, for six hundred eighty yen.",
+     "It's 41 minutes from Namba, for ¥680."
+    ],
+    [
+     "Bring cash: the Great Buddha Hall is cash only.",
+     "Bring cash: the Great Buddha Hall is cash only."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Nara: deer, good for kids",
+    "small": "41 min from Namba, ¥680"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "od_tower2.mp4"
+    ],
+    [
+     "od_ship.mp4"
+    ],
+    [
+     "od_kitano.jpg"
+    ],
+    [
+     "od_wheel.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "For an easy day: go to Kobe.",
+     "For an easy day: go to Kobe."
+    ],
+    [
+     "It's twenty-one minutes from Osaka Station, for four hundred twenty yen.",
+     "It's 21 minutes from Osaka Station, for ¥420."
+    ],
+    [
+     "Do the old houses on the hill first, then the harbour lights.",
+     "Do the old houses on the hill first, then the harbour lights."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Kobe: the easy day",
+    "small": "21 min from Osaka, ¥420"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "od_him3.mp4"
+    ],
+    [
+     "od_him4.mp4"
+    ],
+    [
+     "od_him2.mp4"
+    ],
+    [
+     "od_him5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "For the best castle: go to Himeji.",
+     "For the best castle: go to Himeji."
+    ],
+    [
+     "It's about an hour by JR, for around fifteen hundred yen.",
+     "It's about an hour by JR, for around ¥1,500."
+    ],
+    [
+     "Last entry is four pm, and it's closed on December twenty-ninth and thirtieth.",
+     "Last entry is 4 pm, and it's closed on 29 and 30 December."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Himeji: the white castle",
+    "small": "about 1 hour, last entry 4 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "od_him1.mp4"
+    ],
+    [
+     "od_china.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka day trip guide.",
+     "Comment DM for our full Osaka day trip guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "One free day in Osaka? 3 easy trips by train 🚆🦌🏯\nOsaka day trips\n\n1️⃣ With kids: Nara\n41 min from Osaka-Namba on the Kintetsu line, ¥680. Free deer, big park. The Great Buddha Hall (¥800) is cash only.\n\n2️⃣ For an easy day: Kobe\n21 min from JR Osaka, ¥420. Walk up to the old foreign houses first, then finish at the harbour when the lights come on.\n\n3️⃣ For the castle: Himeji\nAbout 1 hour by JR, around ¥1,500. Castle ¥2,500, last entry 16:00, closed 29–30 December.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Osaka day trip guide (when Kyoto is the better pick, the castle's night show, and which station to leave from).\n➕ Follow us for more Osaka tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: MaedaAkihiko (CC0), Manish Prabhune (CC BY 4.0).\n\n#Osaka #Nara #Kobe #HimejiCastle #JapanTravelTips"
+}

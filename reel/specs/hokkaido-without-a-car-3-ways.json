@@ -1,0 +1,223 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "hokkaido-without-a-car-3-ways",
+ "keyword": "NOCAR",
+ "guide": "hokkaido-without-a-car-in-winter",
+ "opening_type": "a practical plan",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "without a car",
+  "half the price",
+  "before you go",
+  "day tour"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo",
+  "Asahikawa",
+  "Otaru",
+  "Furano",
+  "Ningle"
+ ],
+ "promise": "Hokkaido without a car in winter, 3 ways: JR trains (Sapporo-Asahikawa 85 min ¥5,440, all express seats reserved since March 2026), Chuo highway buses (Asahikawa ¥2,500 2 h 25, Furano ¥2,700 about 3 h, 6 a day), day tours for places trains and buses don't join up; and why not to rent if you've never driven on ice.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Hokkaido",
+   "without a car:",
+   "3 ways around"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido|[without a car]|this winter",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nc_h100.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nc_h100.mp4"
+    ],
+    [
+     "nc_car.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hokkaido without a car this winter: three easy ways to get around.",
+     "Hokkaido without a car this winter: three easy ways to get around."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nc_lilac.jpg"
+    ],
+    [
+     "nc_lk.jpg"
+    ],
+    [
+     "nc_win.mp4"
+    ],
+    [
+     "nc_lilac2.jpg"
+    ],
+    [
+     "nc_brick.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: take the train between the big cities.",
+     "One: take the train between the big cities."
+    ],
+    [
+     "Sapporo to Asahikawa takes an hour and twenty-five minutes, for five thousand four hundred forty yen.",
+     "Sapporo to Asahikawa takes 1 hour 25 minutes, for ¥5,440."
+    ],
+    [
+     "It's warm, it's fast, and you don't have to look at an icy road.",
+     "It's warm, it's fast, and you don't have to look at an icy road."
+    ],
+    [
+     "Since March, every express seat is reserved, so book yours before you go.",
+     "Since March 2026, every express seat is reserved, so book yours before you go."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Train: city to city",
+    "small": "Sapporo–Asahikawa 85 min, ¥5,440"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nc_chuo.mp4"
+    ],
+    [
+     "cl_bus2.jpg"
+    ],
+    [
+     "nc_birch.mp4"
+    ],
+    [
+     "nc_bridge.mp4"
+    ],
+    [
+     "cl_sap2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the highway bus, and pay half the price.",
+     "Two: take the highway bus, and pay half the price."
+    ],
+    [
+     "Sapporo to Asahikawa is two thousand five hundred yen, in about two and a half hours.",
+     "Sapporo to Asahikawa is ¥2,500, in about 2 and a half hours."
+    ],
+    [
+     "Furano is two thousand seven hundred, with no change, in three hours.",
+     "Furano is ¥2,700, with no change, in 3 hours."
+    ],
+    [
+     "There are only six Furano buses a day, so check the way back first.",
+     "There are only 6 Furano buses a day, so check the way back first."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Highway bus: half the price",
+    "small": "Asahikawa ¥2,500, Furano ¥2,700"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nc_peng.jpg"
+    ],
+    [
+     "nc_tree.mp4"
+    ],
+    [
+     "nc_ning.mp4"
+    ],
+    [
+     "nc_pond.jpg"
+    ],
+    [
+     "nc_hill.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: book a day tour for the places in between.",
+     "Three: book a day tour for the places in between."
+    ],
+    [
+     "The penguin zoo, the snowy hills and Ningle Terrace are far apart, and the buses don't join up well.",
+     "The penguin zoo, the snowy hills and Ningle Terrace are far apart, and the buses don't join up well."
+    ],
+    [
+     "On a tour, someone else drives on the ice.",
+     "On a tour, someone else drives on the ice."
+    ],
+    [
+     "Read the route before you pay, because not every tour stops at every place.",
+     "Read the route before you pay, because not every tour stops at every place."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Day tour: the places in between",
+    "small": "zoo, snowy hills, Ningle Terrace"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nc_drive.mp4"
+    ],
+    [
+     "cl_sap1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido no-car guide.",
+     "Comment DM for our full Hokkaido no-car guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hokkaido without a car this winter: 3 easy ways to get around 🚆🚌❄️\nHokkaido this winter\n\n1️⃣ Train, for city to city\nSapporo–Asahikawa 1 h 25 min, ¥5,440. Sapporo–Otaru ¥800. Since March 2026 every JR Hokkaido express is reserved seats only, so book before you go.\n\n2️⃣ Highway bus, for half the price\nSapporo–Asahikawa ¥2,500, about 2 h 25 min. Sapporo–Furano ¥2,700, about 3 hours, no change, 6 buses a day. There's a special timetable 29 Dec–3 Jan.\n\n3️⃣ Day tour, for the places in between\nAsahiyama Zoo, Biei's hills and Ningle Terrace are far apart and the buses don't join up well. Read the route before you pay: not every tour stops at every place.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full no-car guide (which places need a tour, a 5-day plan without a car, and when renting makes sense).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Takeshi Aida, Mister0124, Calistemon (CC BY-SA 4.0), 青子守歌 (CC BY-SA 3.0), 221.20 (public domain).\n\n#Hokkaido #Sapporo #Furano #Asahikawa #JapanWinter"
+}
