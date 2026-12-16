@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Japan by Station · Discovery prototype</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">Japan <span>by Station</span></a>
+  <button class="sbtn" id="openSearch" aria-label="Search">🔍 <span>Search Japan…</span></button>
+  <button class="navab" id="navab" title="Switch navigation version">A</button>
+</header>
+<main id="view"></main>
+<nav class="bottom" id="bottom"></nav>
+<button class="demo" id="demoBtn">Journeys</button>
+<div class="sheet hidden" id="demo"></div>
+<div class="toast hidden" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
