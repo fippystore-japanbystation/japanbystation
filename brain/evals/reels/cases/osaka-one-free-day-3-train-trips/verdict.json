@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-one-free-day-3-train-trips",
+ "spec": "reel/specs/osaka-one-free-day-3-train-trips.json",
+ "video": "reel/out/osaka-one-free-day-3-train-trips.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~10:00 MYT: DAY TRIPS from Osaka, 3 options by train (Nara/Kobe/Himeji); len30 test; DM = 3 Klook options",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Nara deer + Great Buddha Hall, Kintetsu 8A train, Kobe Port Tower/harbour/Kitano house, Himeji Castle: every clip is the place named"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "Yahoo! Transit 16 Dec (Osaka-Sannomiya 21 min 420); Kintetsu, Himeji Castle and Todaiji from our guide checked 1-7 Dec and facts.md 11 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant or turned-away visitors"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "hokkaido-without-a-car-3-ways",
+ "spec": "reel/specs/hokkaido-without-a-car-3-ways.json",
+ "video": "reel/out/hokkaido-without-a-car-3-ways.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~10:00 MYT: first-timer TRANSPORT decision: train / highway bus / day tour; new guide + NOCAR keyword with 3 Klook options",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Lilac express, Asahikawa Station, Chuo buses, Asahiyama penguin walk, Biei tree, Ningle Terrace, Blue Pond; snowy bridge and birch walk are general winter scenes"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "Chuo Bus winter timetable 11 Dec 2026, JR fares in facts.md (11 Dec), Asahiyama/Biei facts 15-16 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "walkers from behind, zoo keeper's face cropped/small"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "new-chitose-late-landing-3-ways",
+ "spec": "reel/specs/new-chitose-late-landing-3-ways.json",
+ "video": "reel/out/new-chitose-late-landing-3-ways.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~10:00 MYT: AIRPORT: landing after 10 pm, last train / last bus + taxi / sleep at the airport; CHITOSE",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "New Chitose station gates and platforms, Hokuto airport buses, Sapporo snowy streets, terminal building, Oasis Park floor with the hot spring; plane and hotel room clips marked illustrative in the caption"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "Yahoo! Transit 22 Dec 2026, Chuo Bus winter timetable 11 Dec 2026, Hokkaido Government late-flight page, hokkaido-airports.com"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "passengers small in the distance"
+  }
+ }
+}
