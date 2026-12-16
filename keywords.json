@@ -2084,11 +2084,25 @@
    ]
   },
   "book": {
-   "text": "For Jozankei, if you'd rather not book the bus yourself: there are day tours from Sapporo with the onsen included. It's on Klook here if it helps:",
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
-    "For Jozankei, if you'd rather not book the bus yourself: there are day tours from Sapporo with the onsen included. It's on Klook here if it helps:"
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://klook.tpx.lu/CoMCi6GP"
+   "url": "https://klook.tpx.lu/A4AZKrnF",
+   "opts": [
+    [
+     "Otaru + Yoichi whisky day tour",
+     "https://klook.tpx.lu/A4AZKrnF"
+    ],
+    [
+     "Asahiyama Zoo penguins day tour",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ]
+   ]
   }
  },
  "JOZANKEI": {
@@ -2103,11 +2117,25 @@
    ]
   },
   "book": {
-   "text": "For Jozankei, if you'd rather not book the bus yourself: there are day tours from Sapporo with the onsen included. It's on Klook here if it helps:",
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
-    "For Jozankei, if you'd rather not book the bus yourself: there are day tours from Sapporo with the onsen included. It's on Klook here if it helps:"
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://klook.tpx.lu/CoMCi6GP"
+   "url": "https://klook.tpx.lu/A4AZKrnF",
+   "opts": [
+    [
+     "Otaru + Yoichi whisky day tour",
+     "https://klook.tpx.lu/A4AZKrnF"
+    ],
+    [
+     "Asahiyama Zoo penguins day tour",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ]
+   ]
   }
  },
  "RAPID": {
@@ -2464,11 +2492,25 @@
    ]
   },
   "book": {
-   "text": "If the zoo day is the one: the tour from Sapporo has a few routes, zoo + Ningle Terrace or zoo + the Blue Pond, so pick the one you want when you book. It's on Klook here if it helps:",
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
-    "If the zoo day is the one: the tour from Sapporo has a few routes, zoo + Ningle Terrace or zoo + the Blue Pond, so pick the one you want when you book. It's on Klook here if it helps:"
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://klook.tpx.lu/aFC9Hrzb"
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ]
+   ]
   }
  },
  "HOKKAIDOWINTER": {
@@ -2483,11 +2525,25 @@
    ]
   },
   "book": {
-   "text": "If the zoo day is the one: the tour from Sapporo has a few routes, zoo + Ningle Terrace or zoo + the Blue Pond, so pick the one you want when you book. It's on Klook here if it helps:",
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
-    "If the zoo day is the one: the tour from Sapporo has a few routes, zoo + Ningle Terrace or zoo + the Blue Pond, so pick the one you want when you book. It's on Klook here if it helps:"
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://klook.tpx.lu/aFC9Hrzb"
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ]
+   ]
   }
  },
  "SHINSEKAI": {
@@ -2660,6 +2716,27 @@
     "The short version: Kyoto for a first trip, Nara for the deer and the Great Buddha, Kobe for an easy harbour day, Himeji if you want Japan's great original castle: times, fares and tickets compared.",
     "What's in it: Kyoto for a first trip, Nara for the deer and the Great Buddha, Kobe for an easy harbour day, Himeji if you want Japan's great original castle: times, fares and tickets compared."
    ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/iXjpRfzo",
+   "opts": [
+    [
+     "Nara day tour",
+     "https://klook.tpx.lu/iXjpRfzo"
+    ],
+    [
+     "Kobe day tour",
+     "https://klook.tpx.lu/eXIEXdnK"
+    ],
+    [
+     "Himeji Castle tickets",
+     "https://klook.tpx.lu/9LvogwsA"
+    ]
+   ]
   }
  },
  "SAPPOROTIPS": {
@@ -2815,11 +2892,25 @@
    ]
   },
   "book": {
-   "text": "If Mt Fuji is your pick and you'd rather not work out the trains and buses: there are day tours from Tokyo that do the driving. Check the forecast and the free cancellation deadline before you book. It's on Klook here if it helps:",
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
-    "If Mt Fuji is your pick and you'd rather not work out the trains and buses: there are day tours from Tokyo that do the driving. Check the forecast and the free cancellation deadline before you book. It's on Klook here if it helps:"
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://klook.tpx.lu/JvSsmMdx"
+   "url": "https://klook.tpx.lu/JvSsmMdx",
+   "opts": [
+    [
+     "Mt Fuji + Lake Kawaguchiko day tour",
+     "https://klook.tpx.lu/JvSsmMdx"
+    ],
+    [
+     "Snow monkeys day tour from Tokyo",
+     "https://klook.tpx.lu/6AiFUnBd"
+    ],
+    [
+     "Hakone Freepass, if you go on your own",
+     "https://klook.tpx.lu/QWSt8hvG"
+    ]
+   ]
   }
  },
  "TOSHOGU": {
@@ -2834,11 +2925,25 @@
    ]
   },
   "book": {
-   "text": "If Mt Fuji is your pick and you'd rather not work out the trains and buses: there are day tours from Tokyo that do the driving. Check the forecast and the free cancellation deadline before you book. It's on Klook here if it helps:",
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
-    "If Mt Fuji is your pick and you'd rather not work out the trains and buses: there are day tours from Tokyo that do the driving. Check the forecast and the free cancellation deadline before you book. It's on Klook here if it helps:"
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://klook.tpx.lu/JvSsmMdx"
+   "url": "https://klook.tpx.lu/JvSsmMdx",
+   "opts": [
+    [
+     "Mt Fuji + Lake Kawaguchiko day tour",
+     "https://klook.tpx.lu/JvSsmMdx"
+    ],
+    [
+     "Snow monkeys day tour from Tokyo",
+     "https://klook.tpx.lu/6AiFUnBd"
+    ],
+    [
+     "Hakone Freepass, if you go on your own",
+     "https://klook.tpx.lu/QWSt8hvG"
+    ]
+   ]
   }
  },
  "YAESU": {
