@@ -1,0 +1,3878 @@
+{
+"JR Abashiri Station": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+]
+]
+},
+"Memanbetsu Airport": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+]
+]
+},
+"Abashiri Station": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+]
+]
+},
+"JR Pass": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora",
+"asahiyama-zoo-in-winter-from-sapporo",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"sapporo-extra-day-otaru-jozankei-asahikawa"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+],
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-cash"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-train"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-fit"
+]
+]
+},
+"Hokkaido Rail Pass": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora",
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"hokkaido-rail-pass-which-one-pays",
+"new-chitose-airport-to-sapporo",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"sapporo-to-hakodate-hokuto"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-maru"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"top"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"top"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-hakodate"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-winter"
+]
+]
+},
+"Prison Museum": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+]
+]
+},
+"Okhotsk Drift Ice Museum": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-get"
+]
+]
+},
+"Sounkyo Ice Waterfall Festival": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora",
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-more"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"top"
+]
+]
+},
+"Sapporo Snow Festival": {
+"guides": [
+"abashiri-drift-ice-cruise-aurora",
+"lake-shikotsu-ice-festival-2027",
+"mount-moiwa-ropeway-night-view",
+"otaru-from-sapporo-half-day-or-overnight",
+"otaru-snow-light-path-2027",
+"sapporo-snow-festival-2027",
+"sapporo-station-to-jozankei-onsen-bus",
+"sapporo-station-which-exit",
+"sapporo-where-to-stay-first-trip",
+"sapporo-winter-things-i-wish-i-knew",
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"abashiri-drift-ice-cruise-aurora",
+"h-more"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-more"
+],
+[
+"mount-moiwa-ropeway-night-view",
+"h-more"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-book"
+],
+[
+"otaru-snow-light-path-2027",
+"top"
+],
+[
+"otaru-snow-light-path-2027",
+"h-plan"
+]
+]
+},
+"Asahiyama Zoo": {
+"guides": [
+"asahiyama-zoo-in-winter-from-sapporo",
+"biei-blue-pond-winter-from-sapporo",
+"furano-in-winter-from-sapporo",
+"hokkaido-rail-pass-which-one-pays",
+"hokkaido-without-a-car-in-winter",
+"new-chitose-airport-to-furano-winter",
+"new-chitose-airport-to-sapporo",
+"otaru-aquarium-in-winter-with-kids",
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sapporo-snow-fun-without-skiing",
+"sapporo-station-which-exit",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew",
+"sounkyo-ice-waterfall-festival-2027",
+"suica-in-hokkaido-where-it-works"
+],
+"secs": [
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"top"
+],
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"top"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-tour"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-more"
+],
+[
+"furano-in-winter-from-sapporo",
+"h-plan"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-skip"
+]
+]
+},
+"Asahikawa Station": {
+"guides": [
+"asahiyama-zoo-in-winter-from-sapporo",
+"hokkaido-rail-pass-which-one-pays",
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"top"
+],
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-cash"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-furano"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-asa"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-there"
+]
+]
+},
+"Biei's Blue Pond": {
+"guides": [
+"asahiyama-zoo-in-winter-from-sapporo",
+"biei-blue-pond-winter-from-sapporo",
+"hokkaido-rail-pass-which-one-pays",
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-pond"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"top"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-more"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-there"
+]
+]
+},
+"Blue Pond": {
+"guides": [
+"asahiyama-zoo-in-winter-from-sapporo",
+"biei-blue-pond-winter-from-sapporo",
+"daimaru-sapporo-food-hall",
+"furano-in-winter-from-sapporo",
+"hokkaido-without-a-car-in-winter",
+"sapporo-station-which-exit",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-pond"
+],
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-pond"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"top"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-oneday"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-oneday"
+],
+[
+"daimaru-sapporo-food-hall",
+"top"
+]
+]
+},
+"Ningle Terrace": {
+"guides": [
+"asahiyama-zoo-in-winter-from-sapporo",
+"biei-blue-pond-winter-from-sapporo",
+"furano-in-winter-from-sapporo",
+"hokkaido-without-a-car-in-winter",
+"new-chitose-airport-to-furano-winter",
+"sapporo-station-which-exit",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-pond"
+],
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-pond"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-oneday"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-oneday"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-oneday"
+],
+[
+"furano-in-winter-from-sapporo",
+"top"
+]
+]
+},
+"Biei Blue Pond": {
+"guides": [
+"asahiyama-zoo-in-winter-from-sapporo",
+"new-chitose-airport-to-furano-winter",
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"asahiyama-zoo-in-winter-from-sapporo",
+"h-day"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-more"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-more"
+]
+]
+},
+"Biei Station": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-tree"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-tree"
+]
+]
+},
+"Shirogane Onsen": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-falls"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-falls"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-falls"
+]
+]
+},
+"JR Biei Station": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-bus"
+]
+]
+},
+"Sapporo Station": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo",
+"daimaru-sapporo-food-hall",
+"food-near-sapporo-station",
+"furano-in-winter-from-sapporo",
+"hokkaido-rail-pass-which-one-pays",
+"hokkaido-without-a-car-in-winter",
+"mount-moiwa-ropeway-night-view",
+"new-chitose-airport-before-your-flight-home",
+"new-chitose-airport-to-sapporo",
+"niseko-first-ski-trip-from-new-chitose",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-beer-museum-and-beer-garden",
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sapporo-in-december-2026",
+"sapporo-snow-festival-2027",
+"sapporo-snow-fun-without-skiing",
+"sapporo-station-coin-lockers",
+"sapporo-station-step-free-lifts",
+"sapporo-station-to-jozankei-onsen-bus",
+"sapporo-station-which-exit",
+"sapporo-teine-ski-snowboard-or-sled",
+"sapporo-to-hakodate-hokuto",
+"sapporo-where-locals-eat",
+"sapporo-where-to-stay-first-trip",
+"sapporo-winter-things-i-wish-i-knew",
+"shiroi-koibito-park-winter-illumination-2026",
+"suica-in-hokkaido-where-it-works",
+"tokyo-to-sapporo-plane-or-train"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-tour"
+],
+[
+"daimaru-sapporo-food-hall",
+"top"
+],
+[
+"daimaru-sapporo-food-hall",
+"h-fit"
+],
+[
+"daimaru-sapporo-food-hall",
+"h-fit"
+],
+[
+"daimaru-sapporo-food-hall",
+"h-only"
+],
+[
+"daimaru-sapporo-food-hall",
+"h-top"
+]
+]
+},
+"Leaves Biei Station": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-tree"
+]
+]
+},
+"Shirahige Falls": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-oneday"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-falls"
+],
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-falls"
+]
+]
+},
+"Shirogane Bridge": {
+"guides": [
+"biei-blue-pond-winter-from-sapporo"
+],
+"secs": [
+[
+"biei-blue-pond-winter-from-sapporo",
+"h-falls"
+]
+]
+},
+"Food Daimaru Sapporo Food Hall": {
+"guides": [
+"daimaru-sapporo-food-hall"
+],
+"secs": [
+[
+"daimaru-sapporo-food-hall",
+"top"
+]
+]
+},
+"Caramel Crispy Blue Pond": {
+"guides": [
+"daimaru-sapporo-food-hall"
+],
+"secs": [
+[
+"daimaru-sapporo-food-hall",
+"h-quick"
+]
+]
+},
+"Machimura Farm": {
+"guides": [
+"daimaru-sapporo-food-hall"
+],
+"secs": [
+[
+"daimaru-sapporo-food-hall",
+"h-local"
+]
+]
+},
+"New Chitose Airport": {
+"guides": [
+"daimaru-sapporo-food-hall",
+"food-near-sapporo-station",
+"hakodate-morning-market-breakfast",
+"hokkaido-luxury-hotels-winter",
+"hokkaido-rail-pass-which-one-pays",
+"hokkaido-without-a-car-in-winter",
+"lake-shikotsu-ice-festival-2027",
+"new-chitose-airport-before-your-flight-home",
+"new-chitose-airport-to-furano-winter",
+"new-chitose-airport-to-sapporo",
+"niseko-first-ski-trip-from-new-chitose",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"otaru-from-sapporo-half-day-or-overnight",
+"park-hyatt-niseko-hanazono-ski-stay",
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"sapporo-in-december-2026",
+"sapporo-snow-festival-2027",
+"sapporo-station-coin-lockers",
+"sapporo-station-step-free-lifts",
+"sapporo-station-to-jozankei-onsen-bus",
+"sapporo-station-which-exit",
+"sapporo-to-hakodate-hokuto",
+"sapporo-where-locals-eat",
+"sapporo-where-to-stay-first-trip",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew",
+"shiroi-koibito-park-winter-illumination-2026",
+"suica-in-hokkaido-where-it-works",
+"tokyo-to-sapporo-plane-or-train",
+"tomamu-ice-village-2026-2027"
+],
+"secs": [
+[
+"daimaru-sapporo-food-hall",
+"h-local"
+],
+[
+"food-near-sapporo-station",
+"h-near"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-more"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-niseko"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-hilton"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+]
+]
+},
+"Kawashima Ryokan": {
+"guides": [
+"daimaru-sapporo-food-hall"
+],
+"secs": [
+[
+"daimaru-sapporo-food-hall",
+"h-deals"
+]
+]
+},
+"JR Sapporo Station": {
+"guides": [
+"daimaru-sapporo-food-hall",
+"sapporo-station-which-exit",
+"sapporo-where-locals-eat",
+"sapporo-winter-day-trips-to-book"
+],
+"secs": [
+[
+"daimaru-sapporo-food-hall",
+"h-top"
+],
+[
+"sapporo-station-which-exit",
+"h-trips"
+],
+[
+"sapporo-where-locals-eat",
+"h-one"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-nob"
+]
+]
+},
+"Food Near Sapporo Station": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"top"
+]
+]
+},
+"Sapporo Grand Hotel": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-fit"
+],
+[
+"food-near-sapporo-station",
+"h-nums"
+]
+]
+},
+"Northern Terrace": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-nums"
+],
+[
+"food-near-sapporo-station",
+"h-bf"
+]
+]
+},
+"Sapporo Grand Hotel East Building": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-bf"
+]
+]
+},
+"JR Inn": {
+"guides": [
+"food-near-sapporo-station",
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-bf"
+],
+[
+"sapporo-station-which-exit",
+"h-stay"
+]
+]
+},
+"Sapporo Kokusai Building": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-bf"
+]
+]
+},
+"Daido Life Building": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-bf"
+]
+]
+},
+"Hokuren Building": {
+"guides": [
+"food-near-sapporo-station",
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-lunch"
+],
+[
+"food-near-sapporo-station",
+"h-lunch"
+],
+[
+"sapporo-where-locals-eat",
+"h-curry"
+]
+]
+},
+"Nippon Life Building": {
+"guides": [
+"food-near-sapporo-station",
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-lunch"
+],
+[
+"food-near-sapporo-station",
+"h-dinner"
+],
+[
+"sapporo-station-which-exit",
+"h-eat"
+]
+]
+},
+"Sapporo TR Building": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-dinner"
+],
+[
+"food-near-sapporo-station",
+"h-late"
+]
+]
+},
+"Susukino Ramen": {
+"guides": [
+"food-near-sapporo-station"
+],
+"secs": [
+[
+"food-near-sapporo-station",
+"h-stay"
+]
+]
+},
+"Cheese Factory": {
+"guides": [
+"furano-in-winter-from-sapporo",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"furano-in-winter-from-sapporo",
+"top"
+],
+[
+"furano-in-winter-from-sapporo",
+"h-cheese"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-peng"
+],
+[
+"sapporo-winter-things-i-wish-i-knew",
+"h-group"
+]
+]
+},
+"Furano Station": {
+"guides": [
+"furano-in-winter-from-sapporo",
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"furano-in-winter-from-sapporo",
+"h-winery"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"top"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-num"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-bus"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-bus"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-bus"
+]
+]
+},
+"New Furano Prince Hotel": {
+"guides": [
+"furano-in-winter-from-sapporo",
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"furano-in-winter-from-sapporo",
+"h-ningle"
+],
+[
+"furano-in-winter-from-sapporo",
+"h-getthere"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-num"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-fit"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-bus"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-one"
+]
+]
+},
+"Sapporo Prince Hotel": {
+"guides": [
+"furano-in-winter-from-sapporo",
+"new-chitose-airport-to-sapporo"
+],
+"secs": [
+[
+"furano-in-winter-from-sapporo",
+"h-getthere"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-abc"
+]
+]
+},
+"See New Chitose Airport": {
+"guides": [
+"furano-in-winter-from-sapporo",
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"furano-in-winter-from-sapporo",
+"h-plan"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-there"
+]
+]
+},
+"Hakodate Morning Market": {
+"guides": [
+"hakodate-morning-market-breakfast",
+"sapporo-to-hakodate-hokuto"
+],
+"secs": [
+[
+"hakodate-morning-market-breakfast",
+"top"
+],
+[
+"hakodate-morning-market-breakfast",
+"top"
+],
+[
+"sapporo-to-hakodate-hokuto",
+"h-one"
+],
+[
+"sapporo-to-hakodate-hokuto",
+"h-one"
+],
+[
+"sapporo-to-hakodate-hokuto",
+"h-more"
+]
+]
+},
+"JR Hakodate Station": {
+"guides": [
+"hakodate-morning-market-breakfast"
+],
+"secs": [
+[
+"hakodate-morning-market-breakfast",
+"top"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-get"
+]
+]
+},
+"Ekini Market": {
+"guides": [
+"hakodate-morning-market-breakfast"
+],
+"secs": [
+[
+"hakodate-morning-market-breakfast",
+"top"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-numbers"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-numbers"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-get"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-get"
+],
+[
+"hakodate-morning-market-breakfast",
+"h-squid"
+]
+]
+},
+"Hakodate Airport": {
+"guides": [
+"hakodate-morning-market-breakfast"
+],
+"secs": [
+[
+"hakodate-morning-market-breakfast",
+"h-get"
+]
+]
+},
+"Inside Ekini Market": {
+"guides": [
+"hakodate-morning-market-breakfast"
+],
+"secs": [
+[
+"hakodate-morning-market-breakfast",
+"h-one"
+]
+]
+},
+"Maruyama Park": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"top"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-numbers"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-numbers"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-maru"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-one"
+]
+]
+},
+"Goryokaku Tower": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"top"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-gory"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-gory"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-book"
+]
+]
+},
+"Goryokaku Park": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-numbers"
+]
+]
+},
+"Matsumae Park Festival": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-numbers"
+]
+]
+},
+"Hokkaido Shrine": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-numbers"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-maru"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-maru"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-one"
+]
+]
+},
+"Hakodate Station": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"hokkaido-rail-pass-which-one-pays",
+"sapporo-to-hakodate-hokuto"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-gory"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-hakodate"
+],
+[
+"sapporo-to-hakodate-hokuto",
+"h-bus"
+]
+]
+},
+"Matsumae Sakura Festival": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-matsu"
+]
+]
+},
+"Matsumae Castle": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-matsu"
+],
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-matsu"
+]
+]
+},
+"Maruyama-koen Station": {
+"guides": [
+"hokkaido-cherry-blossom-may-goryokaku-matsumae"
+],
+"secs": [
+[
+"hokkaido-cherry-blossom-may-goryokaku-matsumae",
+"h-maru"
+]
+]
+},
+"Niseko Lake Toya Tomamu Lake": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"top"
+]
+]
+},
+"Hilton Niseko Village": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"niseko-first-ski-trip-from-new-chitose"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"top"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-pick"
+],
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-bus"
+]
+]
+},
+"Windsor Hotel": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"top"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-pick"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-toya"
+]
+]
+},
+"Niseko Village": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"niseko-first-ski-trip-from-new-chitose"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-hilton"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-hilton"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-hilton"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-hilton"
+],
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-pass"
+]
+]
+},
+"Kutchan Station": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"niseko-first-ski-trip-from-new-chitose"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-hilton"
+],
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-bus"
+]
+]
+},
+"Shikotsu-Toya National Park": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-toya"
+]
+]
+},
+"Toya Station": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-toya"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-tips"
+]
+]
+},
+"Ice Village": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"hokkaido-rail-pass-which-one-pays",
+"tomamu-ice-village-2026-2027"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+],
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-furano"
+],
+[
+"tomamu-ice-village-2026-2027",
+"h-one"
+],
+[
+"tomamu-ice-village-2026-2027",
+"h-one"
+]
+]
+},
+"Tomamu Ice Village": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"lake-shikotsu-ice-festival-2027",
+"sounkyo-ice-waterfall-festival-2027",
+"tomamu-ice-village-2026-2027"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-more"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-more"
+],
+[
+"tomamu-ice-village-2026-2027",
+"top"
+],
+[
+"tomamu-ice-village-2026-2027",
+"top"
+]
+]
+},
+"Ice Hotel": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+]
+]
+},
+"Tomamu The Tower": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"tomamu-ice-village-2026-2027"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+],
+[
+"tomamu-ice-village-2026-2027",
+"h-there"
+]
+]
+},
+"Unkai Terrace": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+]
+]
+},
+"Tomamu Station": {
+"guides": [
+"hokkaido-luxury-hotels-winter",
+"tomamu-ice-village-2026-2027"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-tomamu"
+],
+[
+"tomamu-ice-village-2026-2027",
+"h-there"
+],
+[
+"tomamu-ice-village-2026-2027",
+"h-there"
+]
+]
+},
+"Kushiro Airport": {
+"guides": [
+"hokkaido-luxury-hotels-winter"
+],
+"secs": [
+[
+"hokkaido-luxury-hotels-winter",
+"h-akan"
+]
+]
+},
+"Furano Area Pass": {
+"guides": [
+"hokkaido-rail-pass-which-one-pays",
+"hokkaido-without-a-car-in-winter"
+],
+"secs": [
+[
+"hokkaido-rail-pass-which-one-pays",
+"top"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-furano"
+],
+[
+"hokkaido-without-a-car-in-winter",
+"h-train"
+]
+]
+},
+"Noboribetsu Area Pass": {
+"guides": [
+"hokkaido-rail-pass-which-one-pays",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night"
+],
+"secs": [
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-skip"
+],
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-noboribetsu"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-train"
+]
+]
+},
+"New Chitose Airport Station": {
+"guides": [
+"hokkaido-rail-pass-which-one-pays"
+],
+"secs": [
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-seats"
+]
+]
+},
+"Hell Valley": {
+"guides": [
+"hokkaido-rail-pass-which-one-pays",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"sapporo-winter-day-trips-to-book"
+],
+"secs": [
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-noboribetsu"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"top"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-toya"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-toya"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-bus"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-see"
+]
+]
+},
+"Noboribetsu Onsen": {
+"guides": [
+"hokkaido-rail-pass-which-one-pays",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night"
+],
+"secs": [
+[
+"hokkaido-rail-pass-which-one-pays",
+"h-noboribetsu"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"top"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-train"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-train"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-bus"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-one"
+]
+]
+},
+"Sapporo Rapid Airport": {
+"guides": [
+"hokkaido-without-a-car-in-winter"
+],
+"secs": [
+[
+"hokkaido-without-a-car-in-winter",
+"h-plan"
+]
+]
+},
+"Rapid Airport": {
+"guides": [
+"hokkaido-without-a-car-in-winter",
+"lake-shikotsu-ice-festival-2027",
+"new-chitose-airport-to-furano-winter",
+"new-chitose-airport-to-sapporo",
+"otaru-from-sapporo-half-day-or-overnight",
+"otaru-snow-light-path-2027",
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sapporo-in-december-2026",
+"sapporo-station-step-free-lifts",
+"sapporo-station-which-exit",
+"sapporo-where-to-stay-first-trip",
+"sapporo-winter-things-i-wish-i-knew",
+"shiroi-koibito-park-winter-illumination-2026"
+],
+"secs": [
+[
+"hokkaido-without-a-car-in-winter",
+"h-plan"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-there"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-num"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-train"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-winter"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-stay"
+]
+]
+},
+"Shinshinotsu Village": {
+"guides": [
+"ice-fishing-near-sapporo-wakasagi"
+],
+"secs": [
+[
+"ice-fishing-near-sapporo-wakasagi",
+"h-where"
+],
+[
+"ice-fishing-near-sapporo-wakasagi",
+"h-tour"
+]
+]
+},
+"Lake Shikotsu Ice Festival": {
+"guides": [
+"lake-shikotsu-ice-festival-2027",
+"new-chitose-airport-before-your-flight-home",
+"new-chitose-airport-to-sapporo",
+"sapporo-snow-festival-2027",
+"sounkyo-ice-waterfall-festival-2027",
+"tomamu-ice-village-2026-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"top"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"top"
+],
+[
+"new-chitose-airport-before-your-flight-home",
+"h-more"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-near"
+],
+[
+"sapporo-snow-festival-2027",
+"h-more"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-more"
+]
+]
+},
+"Marukoma Onsen": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-numbers"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-stay"
+]
+]
+},
+"Blue Tower": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-what"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-what"
+]
+]
+},
+"Ice Kitchen": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-what"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-what"
+]
+]
+},
+"JR Chitose Station": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-there"
+]
+]
+},
+"Shikotsuko Onsen": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-there"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-stay"
+]
+]
+},
+"Chitose Station": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-there"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-there"
+],
+[
+"lake-shikotsu-ice-festival-2027",
+"h-there"
+]
+]
+},
+"Shikotsu Ice Festival": {
+"guides": [
+"lake-shikotsu-ice-festival-2027"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-stay"
+]
+]
+},
+"Shiroi Koibito Park": {
+"guides": [
+"lake-shikotsu-ice-festival-2027",
+"mount-moiwa-ropeway-night-view",
+"new-chitose-airport-before-your-flight-home",
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-in-december-2026",
+"sapporo-station-which-exit",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew",
+"shiroi-koibito-park-winter-illumination-2026"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-more"
+],
+[
+"mount-moiwa-ropeway-night-view",
+"h-more"
+],
+[
+"new-chitose-airport-before-your-flight-home",
+"h-more"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-snowpark"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-snowpark"
+],
+[
+"sapporo-in-december-2026",
+"h-more"
+]
+]
+},
+"Jozankei Onsen": {
+"guides": [
+"lake-shikotsu-ice-festival-2027",
+"new-chitose-airport-to-furano-winter",
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sapporo-snow-fun-without-skiing",
+"sapporo-station-to-jozankei-onsen-bus",
+"suica-in-hokkaido-where-it-works"
+],
+"secs": [
+[
+"lake-shikotsu-ice-festival-2027",
+"h-more"
+],
+[
+"new-chitose-airport-to-furano-winter",
+"h-more"
+],
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-more"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"top"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-which"
+],
+[
+"sapporo-station-to-jozankei-onsen-bus",
+"top"
+]
+]
+},
+"Mount Moiwa Ropeway": {
+"guides": [
+"mount-moiwa-ropeway-night-view"
+],
+"secs": [
+[
+"mount-moiwa-ropeway-night-view",
+"top"
+]
+]
+},
+"Sapporo Mount Moiwa Ropeway": {
+"guides": [
+"mount-moiwa-ropeway-night-view"
+],
+"secs": [
+[
+"mount-moiwa-ropeway-night-view",
+"top"
+],
+[
+"mount-moiwa-ropeway-night-view",
+"h-one"
+]
+]
+},
+"Snow Festival": {
+"guides": [
+"mount-moiwa-ropeway-night-view",
+"otaru-snow-light-path-2027",
+"sapporo-station-coin-lockers",
+"tokyo-to-sapporo-plane-or-train"
+],
+"secs": [
+[
+"mount-moiwa-ropeway-night-view",
+"h-fit"
+],
+[
+"otaru-snow-light-path-2027",
+"h-fit"
+],
+[
+"otaru-snow-light-path-2027",
+"h-book"
+],
+[
+"sapporo-station-coin-lockers",
+"h-fit"
+],
+[
+"sapporo-station-coin-lockers",
+"h-stay"
+],
+[
+"sapporo-station-coin-lockers",
+"h-book"
+]
+]
+},
+"Mt": {
+"guides": [
+"mount-moiwa-ropeway-night-view"
+],
+"secs": [
+[
+"mount-moiwa-ropeway-night-view",
+"h-top"
+]
+]
+},
+"Moiwa Ropeway": {
+"guides": [
+"mount-moiwa-ropeway-night-view"
+],
+"secs": [
+[
+"mount-moiwa-ropeway-night-view",
+"h-top"
+]
+]
+},
+"Airport New Chitose Airport": {
+"guides": [
+"new-chitose-airport-before-your-flight-home"
+],
+"secs": [
+[
+"new-chitose-airport-before-your-flight-home",
+"top"
+]
+]
+},
+"JR Rapid Airport": {
+"guides": [
+"new-chitose-airport-before-your-flight-home",
+"new-chitose-airport-to-sapporo",
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"new-chitose-airport-before-your-flight-home",
+"h-time"
+],
+[
+"new-chitose-airport-to-sapporo",
+"top"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-abc"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-late"
+],
+[
+"sapporo-where-to-stay-first-trip",
+"h-a"
+]
+]
+},
+"What Shop": {
+"guides": [
+"new-chitose-airport-before-your-flight-home"
+],
+"secs": [
+[
+"new-chitose-airport-before-your-flight-home",
+"h-sweets"
+]
+]
+},
+"Snow Shop": {
+"guides": [
+"new-chitose-airport-before-your-flight-home"
+],
+"secs": [
+[
+"new-chitose-airport-before-your-flight-home",
+"h-sweets"
+]
+]
+},
+"New Chitose Airport Onsen": {
+"guides": [
+"new-chitose-airport-before-your-flight-home"
+],
+"secs": [
+[
+"new-chitose-airport-before-your-flight-home",
+"h-bath"
+]
+]
+},
+"Oasis Park": {
+"guides": [
+"new-chitose-airport-before-your-flight-home"
+],
+"secs": [
+[
+"new-chitose-airport-before-your-flight-home",
+"h-bath"
+]
+]
+},
+"Takikawa Station": {
+"guides": [
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"new-chitose-airport-to-furano-winter",
+"h-train"
+]
+]
+},
+"Nihon Seimei Building": {
+"guides": [
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"new-chitose-airport-to-furano-winter",
+"h-train"
+]
+]
+},
+"Prince Hotel": {
+"guides": [
+"new-chitose-airport-to-furano-winter"
+],
+"secs": [
+[
+"new-chitose-airport-to-furano-winter",
+"h-there"
+]
+]
+},
+"Noboribetsu's Hell Valley": {
+"guides": [
+"new-chitose-airport-to-sapporo",
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-snow-fun-without-skiing",
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-fit"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-abc"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-fit"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-dome"
+],
+[
+"sapporo-station-which-exit",
+"h-trips"
+]
+]
+},
+"Domestic Terminal": {
+"guides": [
+"new-chitose-airport-to-sapporo"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-abc"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-get"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-eat"
+],
+[
+"new-chitose-airport-to-sapporo",
+"h-one"
+]
+]
+},
+"Keio Plaza Hotel": {
+"guides": [
+"new-chitose-airport-to-sapporo",
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-abc"
+],
+[
+"sapporo-station-which-exit",
+"h-stay"
+]
+]
+},
+"Grand Mercure Sapporo Odori": {
+"guides": [
+"new-chitose-airport-to-sapporo"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-abc"
+]
+]
+},
+"Air Terminal Hotel": {
+"guides": [
+"new-chitose-airport-to-sapporo"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-late"
+]
+]
+},
+"Otaru Station": {
+"guides": [
+"new-chitose-airport-to-sapporo",
+"otaru-aquarium-in-winter-with-kids",
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-winter"
+],
+[
+"otaru-aquarium-in-winter-with-kids",
+"top"
+],
+[
+"otaru-aquarium-in-winter-with-kids",
+"h-bus"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-near"
+],
+[
+"sapporo-winter-things-i-wish-i-knew",
+"h-kids"
+],
+[
+"sapporo-winter-things-i-wish-i-knew",
+"h-kids"
+]
+]
+},
+"Odori Park": {
+"guides": [
+"new-chitose-airport-to-sapporo",
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"sapporo-in-december-2026",
+"sapporo-snow-festival-2027",
+"sapporo-station-which-exit",
+"sapporo-where-locals-eat",
+"sapporo-where-to-stay-first-trip",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-near"
+],
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"top"
+],
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-odori"
+],
+[
+"sapporo-in-december-2026",
+"h-quick"
+],
+[
+"sapporo-in-december-2026",
+"h-mkt"
+],
+[
+"sapporo-snow-festival-2027",
+"h-quick"
+]
+]
+},
+"TV Tower": {
+"guides": [
+"new-chitose-airport-to-sapporo",
+"sapporo-in-december-2026",
+"sapporo-snow-festival-2027",
+"sapporo-station-which-exit",
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-near"
+],
+[
+"sapporo-in-december-2026",
+"h-mkt"
+],
+[
+"sapporo-snow-festival-2027",
+"h-plan"
+],
+[
+"sapporo-snow-festival-2027",
+"h-plan"
+],
+[
+"sapporo-station-which-exit",
+"h-exits"
+],
+[
+"sapporo-where-to-stay-first-trip",
+"h-fit"
+]
+]
+},
+"Kikuyo Shokudo": {
+"guides": [
+"new-chitose-airport-to-sapporo"
+],
+"secs": [
+[
+"new-chitose-airport-to-sapporo",
+"h-one"
+]
+]
+},
+"Hirafu Welcome Center": {
+"guides": [
+"niseko-first-ski-trip-from-new-chitose"
+],
+"secs": [
+[
+"niseko-first-ski-trip-from-new-chitose",
+"top"
+],
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-bus"
+],
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-bus"
+]
+]
+},
+"All Mountain": {
+"guides": [
+"niseko-first-ski-trip-from-new-chitose",
+"park-hyatt-niseko-hanazono-ski-stay"
+],
+"secs": [
+[
+"niseko-first-ski-trip-from-new-chitose",
+"top"
+],
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-pass"
+],
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-ski"
+]
+]
+},
+"Bifue Pass": {
+"guides": [
+"niseko-first-ski-trip-from-new-chitose"
+],
+"secs": [
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-bus"
+]
+]
+},
+"Niseko United All Mountain": {
+"guides": [
+"niseko-first-ski-trip-from-new-chitose"
+],
+"secs": [
+[
+"niseko-first-ski-trip-from-new-chitose",
+"h-pass"
+]
+]
+},
+"Noboribetsu Station": {
+"guides": [
+"noboribetsu-onsen-from-sapporo-day-trip-or-night"
+],
+"secs": [
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-train"
+]
+]
+},
+"Park Service Center": {
+"guides": [
+"noboribetsu-onsen-from-sapporo-day-trip-or-night"
+],
+"secs": [
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-see"
+]
+]
+},
+"Wikimedia Commons Lake": {
+"guides": [
+"noboribetsu-onsen-from-sapporo-day-trip-or-night"
+],
+"secs": [
+[
+"noboribetsu-onsen-from-sapporo-day-trip-or-night",
+"h-see"
+]
+]
+},
+"Otaru Aquarium": {
+"guides": [
+"otaru-aquarium-in-winter-with-kids",
+"otaru-from-sapporo-half-day-or-overnight",
+"otaru-snow-light-path-2027",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"otaru-aquarium-in-winter-with-kids",
+"top"
+],
+[
+"otaru-aquarium-in-winter-with-kids",
+"h-bus"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-near"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-near"
+],
+[
+"otaru-snow-light-path-2027",
+"h-more"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-otaru"
+]
+]
+},
+"See Asahiyama Zoo": {
+"guides": [
+"otaru-aquarium-in-winter-with-kids"
+],
+"secs": [
+[
+"otaru-aquarium-in-winter-with-kids",
+"h-penguins"
+]
+]
+},
+"Kaiju Park": {
+"guides": [
+"otaru-aquarium-in-winter-with-kids"
+],
+"secs": [
+[
+"otaru-aquarium-in-winter-with-kids",
+"h-hours"
+]
+]
+},
+"Hamanoya Shokudo": {
+"guides": [
+"otaru-aquarium-in-winter-with-kids"
+],
+"secs": [
+[
+"otaru-aquarium-in-winter-with-kids",
+"h-plan"
+]
+]
+},
+"JR Otaru Station": {
+"guides": [
+"otaru-aquarium-in-winter-with-kids",
+"otaru-from-sapporo-half-day-or-overnight",
+"otaru-snow-light-path-2027"
+],
+"secs": [
+[
+"otaru-aquarium-in-winter-with-kids",
+"h-bus"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-eat"
+],
+[
+"otaru-snow-light-path-2027",
+"h-venues"
+]
+]
+},
+"Sapporo Ekimae Terminal": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-get"
+]
+]
+},
+"Sankaku Market": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-extra-day-otaru-jozankei-asahikawa"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-eat"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-eat"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-route"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-stay"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-book"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-ota"
+]
+]
+},
+"Donburiya Takinami Shokudo": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-eat"
+]
+]
+},
+"Otaru Music Box Museum": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-route"
+]
+]
+},
+"Otaru Canal": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight",
+"otaru-snow-light-path-2027",
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sapporo-station-which-exit",
+"sapporo-winter-day-trips-to-book"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-route"
+],
+[
+"otaru-snow-light-path-2027",
+"top"
+],
+[
+"otaru-snow-light-path-2027",
+"h-fit"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-ota"
+],
+[
+"sapporo-station-which-exit",
+"h-trips"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-otaru"
+]
+]
+},
+"Bibai Snow Park": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight",
+"sapporo-snow-fun-without-skiing",
+"sapporo-winter-day-trips-to-book"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-snowpark"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-which"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-otaru"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-otaru"
+]
+]
+},
+"Otaru Station Market": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-stay"
+]
+]
+},
+"Dormy Inn": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-stay"
+]
+]
+},
+"Takinami Shokudo": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-book"
+]
+]
+},
+"Tenguyama Ropeway": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-near"
+]
+]
+},
+"Japan Otaru Museum": {
+"guides": [
+"otaru-from-sapporo-half-day-or-overnight"
+],
+"secs": [
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-one"
+],
+[
+"otaru-from-sapporo-half-day-or-overnight",
+"h-one"
+]
+]
+},
+"Official Park": {
+"guides": [
+"park-hyatt-niseko-hanazono-ski-stay"
+],
+"secs": [
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-ski"
+],
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-ski"
+],
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-rooms"
+],
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-rooms"
+],
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-rooms"
+],
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-after"
+]
+]
+},
+"Instagram The Onsen": {
+"guides": [
+"park-hyatt-niseko-hanazono-ski-stay"
+],
+"secs": [
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-rooms"
+]
+]
+},
+"Instagram China Kitchen": {
+"guides": [
+"park-hyatt-niseko-hanazono-ski-stay"
+],
+"secs": [
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-after"
+]
+]
+},
+"Yes Park": {
+"guides": [
+"park-hyatt-niseko-hanazono-ski-stay"
+],
+"secs": [
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-book"
+]
+]
+},
+"Niseko Hanazono Resort": {
+"guides": [
+"park-hyatt-niseko-hanazono-ski-stay"
+],
+"secs": [
+[
+"park-hyatt-niseko-hanazono-ski-stay",
+"h-book"
+]
+]
+},
+"Sapporo Beer Museum": {
+"guides": [
+"sapporo-beer-museum-and-beer-garden",
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-beer-museum-and-beer-garden",
+"top"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"top"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-garden"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-one"
+],
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-night"
+],
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-more"
+]
+]
+},
+"Sapporo Beer Garden": {
+"guides": [
+"sapporo-beer-museum-and-beer-garden",
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-beer-museum-and-beer-garden",
+"top"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-get"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-get"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-garden"
+],
+[
+"sapporo-in-december-2026",
+"h-mkt"
+]
+]
+},
+"Beer Garden": {
+"guides": [
+"sapporo-beer-museum-and-beer-garden",
+"sapporo-everyday-eats-jingisukan-miso-ramen"
+],
+"secs": [
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-fit"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-get"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-book"
+],
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-more"
+]
+]
+},
+"Sapporo Garden Park": {
+"guides": [
+"sapporo-beer-museum-and-beer-garden"
+],
+"secs": [
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-get"
+]
+]
+},
+"Poplar Hall": {
+"guides": [
+"sapporo-beer-museum-and-beer-garden"
+],
+"secs": [
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-garden"
+],
+[
+"sapporo-beer-museum-and-beer-garden",
+"h-book"
+]
+]
+},
+"Miso Ramen": {
+"guides": [
+"sapporo-everyday-eats-jingisukan-miso-ramen"
+],
+"secs": [
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"top"
+]
+]
+},
+"Odori Station": {
+"guides": [
+"sapporo-everyday-eats-jingisukan-miso-ramen"
+],
+"secs": [
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-odori"
+]
+]
+},
+"Red Brick Terrace": {
+"guides": [
+"sapporo-everyday-eats-jingisukan-miso-ramen"
+],
+"secs": [
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-odori"
+]
+]
+},
+"Nakanoshima Station": {
+"guides": [
+"sapporo-everyday-eats-jingisukan-miso-ramen"
+],
+"secs": [
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-ramen"
+]
+]
+},
+"Susukino Station": {
+"guides": [
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"sapporo-where-locals-eat",
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-ramen"
+],
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-night"
+],
+[
+"sapporo-where-locals-eat",
+"h-ramen"
+],
+[
+"sapporo-where-to-stay-first-trip",
+"h-c"
+]
+]
+},
+"Sapporo TV Tower": {
+"guides": [
+"sapporo-everyday-eats-jingisukan-miso-ramen"
+],
+"secs": [
+[
+"sapporo-everyday-eats-jingisukan-miso-ramen",
+"h-night"
+]
+]
+},
+"Hoheikyo Onsen": {
+"guides": [
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"sapporo-station-to-jozankei-onsen-bus"
+],
+"secs": [
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-num"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-num"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-joz"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-joz"
+],
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-joz"
+],
+[
+"sapporo-station-to-jozankei-onsen-bus",
+"h-kappa"
+]
+]
+},
+"Jozankei Gensen Park": {
+"guides": [
+"sapporo-extra-day-otaru-jozankei-asahikawa"
+],
+"secs": [
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-joz"
+]
+]
+},
+"Tsukimi Bridge": {
+"guides": [
+"sapporo-extra-day-otaru-jozankei-asahikawa"
+],
+"secs": [
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-joz"
+]
+]
+},
+"Jozankei Shrine": {
+"guides": [
+"sapporo-extra-day-otaru-jozankei-asahikawa"
+],
+"secs": [
+[
+"sapporo-extra-day-otaru-jozankei-asahikawa",
+"h-joz"
+]
+]
+},
+"Christmas Market": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"top"
+]
+]
+},
+"Sapporo's Odori Park": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"top"
+]
+]
+},
+"Munich Christmas Market": {
+"guides": [
+"sapporo-in-december-2026",
+"sapporo-winter-day-trips-to-book",
+"sapporo-winter-things-i-wish-i-knew"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"top"
+],
+[
+"sapporo-in-december-2026",
+"h-one"
+],
+[
+"sapporo-winter-day-trips-to-book",
+"h-free"
+],
+[
+"sapporo-winter-things-i-wish-i-knew",
+"h-dark"
+]
+]
+},
+"Dates Where Munich Christmas Market": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-quick"
+]
+]
+},
+"Dec Odori Park": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-quick"
+]
+]
+},
+"Former Hokkaido Government Office Station": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-quick"
+]
+]
+},
+"Around Sapporo Station": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-quick"
+]
+]
+},
+"Odori Nakajima Park": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-quick"
+]
+]
+},
+"Nakajima Park": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-quick"
+],
+[
+"sapporo-in-december-2026",
+"h-ill"
+],
+[
+"sapporo-in-december-2026",
+"h-book"
+]
+]
+},
+"Today Odori": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-ill"
+]
+]
+},
+"Nakajima Park Ramen": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-stay"
+]
+]
+},
+"January's Nakajima Park": {
+"guides": [
+"sapporo-in-december-2026"
+],
+"secs": [
+[
+"sapporo-in-december-2026",
+"h-stay"
+]
+]
+},
+"Seasonal Sapporo Snow Festival": {
+"guides": [
+"sapporo-snow-festival-2027"
+],
+"secs": [
+[
+"sapporo-snow-festival-2027",
+"top"
+]
+]
+},
+"Sapporo International Art Festival": {
+"guides": [
+"sapporo-snow-festival-2027"
+],
+"secs": [
+[
+"sapporo-snow-festival-2027",
+"h-odori"
+]
+]
+},
+"Sapporo Community Dome": {
+"guides": [
+"sapporo-snow-festival-2027"
+],
+"secs": [
+[
+"sapporo-snow-festival-2027",
+"h-tsu"
+]
+]
+},
+"Wikimedia Commons Odori": {
+"guides": [
+"sapporo-snow-festival-2027"
+],
+"secs": [
+[
+"sapporo-snow-festival-2027",
+"h-plan"
+]
+]
+},
+"Sapporo Snow Sports Park": {
+"guides": [
+"sapporo-snow-festival-2027"
+],
+"secs": [
+[
+"sapporo-snow-festival-2027",
+"h-book"
+]
+]
+},
+"Daiwa House Premist Dome": {
+"guides": [
+"sapporo-snow-festival-2027",
+"sapporo-snow-fun-without-skiing"
+],
+"secs": [
+[
+"sapporo-snow-festival-2027",
+"h-book"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-dome"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-dome"
+]
+]
+},
+"Sapporo Dome": {
+"guides": [
+"sapporo-snow-fun-without-skiing",
+"sapporo-station-step-free-lifts"
+],
+"secs": [
+[
+"sapporo-snow-fun-without-skiing",
+"top"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-dome"
+],
+[
+"sapporo-snow-fun-without-skiing",
+"h-dome"
+],
+[
+"sapporo-station-step-free-lifts",
+"h-sub"
+]
+]
+},
+"Suzuran Hillside National Government Park": {
+"guides": [
+"sapporo-snow-fun-without-skiing"
+],
+"secs": [
+[
+"sapporo-snow-fun-without-skiing",
+"h-takino"
+]
+]
+},
+"Takino Suzuran Hillside Park": {
+"guides": [
+"sapporo-snow-fun-without-skiing"
+],
+"secs": [
+[
+"sapporo-snow-fun-without-skiing",
+"h-takino"
+]
+]
+},
+"Sun Memoria Building": {
+"guides": [
+"sapporo-station-coin-lockers"
+],
+"secs": [
+[
+"sapporo-station-coin-lockers",
+"h-full"
+]
+]
+},
+"Tokyo Station": {
+"guides": [
+"sapporo-station-coin-lockers",
+"sapporo-station-step-free-lifts"
+],
+"secs": [
+[
+"sapporo-station-coin-lockers",
+"h-more"
+],
+[
+"sapporo-station-step-free-lifts",
+"h-more"
+]
+]
+},
+"Kyoto Station": {
+"guides": [
+"sapporo-station-step-free-lifts"
+],
+"secs": [
+[
+"sapporo-station-step-free-lifts",
+"h-more"
+]
+]
+},
+"Leave Sapporo Station": {
+"guides": [
+"sapporo-station-to-jozankei-onsen-bus"
+],
+"secs": [
+[
+"sapporo-station-to-jozankei-onsen-bus",
+"h-kappa"
+]
+]
+},
+"Tokyu Department Store": {
+"guides": [
+"sapporo-station-to-jozankei-onsen-bus"
+],
+"secs": [
+[
+"sapporo-station-to-jozankei-onsen-bus",
+"h-kappa"
+]
+]
+},
+"Clock Tower": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-exits"
+],
+[
+"sapporo-station-which-exit",
+"h-exits"
+]
+]
+},
+"JR Tower": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-exits"
+],
+[
+"sapporo-station-which-exit",
+"h-one"
+],
+[
+"sapporo-station-which-exit",
+"h-one"
+]
+]
+},
+"Sapporo Station Bus Terminal": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-bus"
+]
+]
+},
+"Sapporo Ramen": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-bus"
+]
+]
+},
+"JR Tower Hotel": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-stay"
+]
+]
+},
+"Sky Resort": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-stay"
+]
+]
+},
+"Tourist Information Center": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-near"
+]
+]
+},
+"Stellar Place's Center": {
+"guides": [
+"sapporo-station-which-exit"
+],
+"secs": [
+[
+"sapporo-station-which-exit",
+"h-one"
+]
+]
+},
+"Magic Carpet Pass": {
+"guides": [
+"sapporo-teine-ski-snowboard-or-sled"
+],
+"secs": [
+[
+"sapporo-teine-ski-snowboard-or-sled",
+"h-ski"
+]
+]
+},
+"Snow Play Pass": {
+"guides": [
+"sapporo-teine-ski-snowboard-or-sled"
+],
+"secs": [
+[
+"sapporo-teine-ski-snowboard-or-sled",
+"h-ski"
+]
+]
+},
+"Teine Station": {
+"guides": [
+"sapporo-teine-ski-snowboard-or-sled"
+],
+"secs": [
+[
+"sapporo-teine-ski-snowboard-or-sled",
+"h-get"
+]
+]
+},
+"Dusk Mount Hakodate Ropeway": {
+"guides": [
+"sapporo-to-hakodate-hokuto"
+],
+"secs": [
+[
+"sapporo-to-hakodate-hokuto",
+"h-day"
+]
+]
+},
+"Curb Market": {
+"guides": [
+"sapporo-where-locals-eat",
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"top"
+],
+[
+"sapporo-where-locals-eat",
+"h-fit"
+],
+[
+"sapporo-where-locals-eat",
+"h-mk"
+],
+[
+"sapporo-where-locals-eat",
+"h-mk"
+],
+[
+"sapporo-where-locals-eat",
+"h-mk"
+],
+[
+"sapporo-where-locals-eat",
+"h-mk"
+]
+]
+},
+"Nijo Market": {
+"guides": [
+"sapporo-where-locals-eat",
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"top"
+],
+[
+"sapporo-where-locals-eat",
+"h-mk"
+],
+[
+"sapporo-where-locals-eat",
+"h-mk"
+],
+[
+"sapporo-where-locals-eat",
+"h-route"
+],
+[
+"sapporo-where-locals-eat",
+"h-book"
+],
+[
+"sapporo-where-to-stay-first-trip",
+"top"
+]
+]
+},
+"Bus Center-mae Station": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-mk"
+]
+]
+},
+"JR Kotoni Station": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-curry"
+]
+]
+},
+"Ganso Ramen": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-ramen"
+]
+]
+},
+"Bus Center": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-route"
+],
+[
+"sapporo-where-locals-eat",
+"h-stay"
+]
+]
+},
+"Nijuyonken The Curb Market": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-stay"
+]
+]
+},
+"See Sapporo Station": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-stay"
+]
+]
+},
+"Two Curb Market": {
+"guides": [
+"sapporo-where-locals-eat"
+],
+"secs": [
+[
+"sapporo-where-locals-eat",
+"h-one"
+]
+]
+},
+"Sapporo Station Odori": {
+"guides": [
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-where-to-stay-first-trip",
+"top"
+]
+]
+},
+"Pick Sapporo Station": {
+"guides": [
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-where-to-stay-first-trip",
+"top"
+]
+]
+},
+"February Snow Festival": {
+"guides": [
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-where-to-stay-first-trip",
+"h-fit"
+]
+]
+},
+"Susukino Market": {
+"guides": [
+"sapporo-where-to-stay-first-trip"
+],
+"secs": [
+[
+"sapporo-where-to-stay-first-trip",
+"h-one"
+]
+]
+},
+"Noboribetsu Hell Valley": {
+"guides": [
+"sapporo-winter-day-trips-to-book"
+],
+"secs": [
+[
+"sapporo-winter-day-trips-to-book",
+"h-nob"
+]
+]
+},
+"Shiroikoibito Factory": {
+"guides": [
+"shiroi-koibito-park-winter-illumination-2026"
+],
+"secs": [
+[
+"shiroi-koibito-park-winter-illumination-2026",
+"h-paid"
+]
+]
+},
+"Dream Kitchen": {
+"guides": [
+"shiroi-koibito-park-winter-illumination-2026"
+],
+"secs": [
+[
+"shiroi-koibito-park-winter-illumination-2026",
+"h-paid"
+]
+]
+},
+"Bus Stop Garden": {
+"guides": [
+"shiroi-koibito-park-winter-illumination-2026"
+],
+"secs": [
+[
+"shiroi-koibito-park-winter-illumination-2026",
+"h-lights"
+]
+]
+},
+"Bake Shop": {
+"guides": [
+"shiroi-koibito-park-winter-illumination-2026"
+],
+"secs": [
+[
+"shiroi-koibito-park-winter-illumination-2026",
+"h-eat"
+]
+]
+},
+"Sounkyo Onsen Ice Waterfall Festival": {
+"guides": [
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"sounkyo-ice-waterfall-festival-2027",
+"top"
+]
+]
+},
+"Kurodake Ropeway": {
+"guides": [
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"sounkyo-ice-waterfall-festival-2027",
+"top"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-day"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-day"
+]
+]
+},
+"Sounkyo Onsen": {
+"guides": [
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-what"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-there"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-there"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-there"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-stay"
+]
+]
+},
+"Kamikawa Station": {
+"guides": [
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-there"
+]
+]
+},
+"Taisetsu Dam Lake": {
+"guides": [
+"sounkyo-ice-waterfall-festival-2027"
+],
+"secs": [
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-one"
+],
+[
+"sounkyo-ice-waterfall-festival-2027",
+"h-one"
+]
+]
+},
+"Changes Airport": {
+"guides": [
+"tokyo-to-sapporo-plane-or-train"
+],
+"secs": [
+[
+"tokyo-to-sapporo-plane-or-train",
+"h-table"
+]
+]
+},
+"South Hokkaido Rail Pass": {
+"guides": [
+"tokyo-to-sapporo-plane-or-train"
+],
+"secs": [
+[
+"tokyo-to-sapporo-plane-or-train",
+"h-train"
+]
+]
+},
+"Japan Rail Pass": {
+"guides": [
+"tokyo-to-sapporo-plane-or-train"
+],
+"secs": [
+[
+"tokyo-to-sapporo-plane-or-train",
+"h-train"
+]
+]
+},
+"Yoichi Whisky Distillery": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"top"
+]
+]
+},
+"Tasting Hall": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-tour"
+]
+]
+},
+"Nikka Museum": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-closed"
+]
+]
+},
+"Rita's Kitchen": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-closed"
+],
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-day"
+]
+]
+},
+"Yoichi Station": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-closed"
+],
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-day"
+]
+]
+},
+"JR Yoichi Station": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-train"
+]
+]
+},
+"Otaru's Sankaku Market": {
+"guides": [
+"yoichi-whisky-distillery-from-otaru"
+],
+"secs": [
+[
+"yoichi-whisky-distillery-from-otaru",
+"h-day"
+]
+]
+}
+}
