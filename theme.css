@@ -342,3 +342,8 @@ main .sec>h2{margin-top:6px}
 
 /* brand icon in the nav (25 Nov) */
 .brand{display:inline-flex;align-items:center;gap:8px}.brand-ic{width:34px;height:34px;flex:none}
+/* SEO audit 16 Dec: the home tool's .quick{display:flex} leaked onto <table class="quick">, so the header row no longer lined up with its columns (185 pages). Tables are tables again. */
+table.quick{display:table;padding:0;gap:0;max-width:760px}
+table.quick thead{display:table-header-group}table.quick tbody{display:table-row-group}
+@media(max-width:600px){table.quick{font-size:13.5px}table.quick td b,table.quick th,table.quick td{white-space:normal}table.quick th,table.quick td{padding:9px 6px;overflow-wrap:break-word;hyphens:auto}table.quick th{font-size:12.5px}table.quick th:first-child,table.quick td:first-child{padding-left:10px}}
+@media(max-width:600px){table.quick:has(th:nth-child(5)){display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13px}table.quick:has(th:nth-child(5)) th,table.quick:has(th:nth-child(5)) td{padding:8px 5px}} /* 5+ columns: swipe sideways only if the words do not fit */
