@@ -1,0 +1,224 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "list",
+ "slug": "sapporo-snow-festival-3-sites-in-order",
+ "keyword": "SNOWFESTIVAL",
+ "guide": "sapporo-snow-festival-2027",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "free",
+  "ten",
+  "eleven",
+  "grips"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Susukino",
+  "Tsudome",
+  "Sakaemachi",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo Snow Festival 4-11 Feb 2027, three free sites in order: Odori Park before dark (sunset just before 17:00, lit to 22:00), Susukino ice last (lit to 23:00, final night 22:00), Tsudome slides only with kids (10:00-16:00).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo Snow Festival?",
+   "3 sites,",
+   "in this order"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo|Snow Festival:|[which site first?]",
+  "color": "sky",
+  "clip": "sf_a1.jpg",
+  "t": 0,
+  "category": "HOKKAIDO THIS WINTER"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sf_h.mp4"
+    ],
+    [
+     "sf_a1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Snow Festival? Three sites, in this order.",
+     "Sapporo Snow Festival? 3 sites, in this order."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sf_a3.jpg"
+    ],
+    [
+     "sf_a6.jpg"
+    ],
+    [
+     "sf_a2.jpg"
+    ],
+    [
+     "sf_a4.jpg"
+    ],
+    [
+     "sf_a5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Odori Park, before dark.",
+     "One: Odori Park, before dark."
+    ],
+    [
+     "It's on from the fourth to the eleventh of February, and it's free.",
+     "It's on from 4 to 11 February, and it's free."
+    ],
+    [
+     "Five giant snow sculptures stand along one and a half kilometres. Come by four, see the detail in daylight, then stay for the lights.",
+     "5 giant snow sculptures stand along 1.5 km. Come by 4 pm, see the detail in daylight, then stay for the lights."
+    ],
+    [
+     "They're lit until ten at night.",
+     "They're lit until 10 pm."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Odori Park before dark",
+    "small": "free, lit until 22:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sf_b5.jpg"
+    ],
+    [
+     "sf_b1.jpg"
+    ],
+    [
+     "sf_b2.jpg"
+    ],
+    [
+     "sf_b6.jpg"
+    ],
+    [
+     "sf_b4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: finish with the ice in Susukino.",
+     "Two: finish with the ice in Susukino."
+    ],
+    [
+     "It's one subway stop south, and the lights stay on until eleven, an hour longer.",
+     "It's one subway stop south, and the lights stay on until 11 pm, an hour longer."
+    ],
+    [
+     "Last winter there were sixty ice sculptures, some with real fish frozen inside.",
+     "Last winter there were 60 ice sculptures, some with real fish frozen inside."
+    ],
+    [
+     "Only on the final night, the lights go off at ten.",
+     "Only on the final night, the lights go off at 10 pm."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Susukino last",
+    "small": "ice lit until 23:00"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sf_c1.jpg"
+    ],
+    [
+     "sf_tr.mp4"
+    ],
+    [
+     "sf_tu.mp4"
+    ],
+    [
+     "sf_tv.mp4"
+    ],
+    [
+     "sf_bt.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: got kids? Add the snow slides.",
+     "Three: got kids? Add the snow slides."
+    ],
+    [
+     "The third site, Tsudome, has tube slides and snow rafts, from ten to four.",
+     "The third site, Tsudome, has tube slides and snow rafts, from 10 am to 4 pm."
+    ],
+    [
+     "Walk fifteen minutes from Sakaemachi Station, and go at opening. Last winter, weekend slides needed a ticket.",
+     "Walk 15 minutes from Sakaemachi Station, and go at opening. Last winter, weekend slides needed a ticket."
+    ],
+    [
+     "And buy slip-on grips for your shoes, about a thousand yen. The paths are icy.",
+     "And buy slip-on grips for your shoes, about ¥1,000. The paths are icy."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "With kids: the snow slides",
+    "small": "Tsudome, 10:00–16:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sf_n2.mp4"
+    ],
+    [
+     "sf_n1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Snow Festival guide.",
+     "Comment DM for our full Snow Festival guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Snow Festival: 3 sites, and which one to see first ❄️🏯\nHokkaido this winter · 4–11 February 2027 · free\n\n1️⃣ Odori Park, before dark\n5 giant snow sculptures along 1.5 km. Come by 4 pm for the detail in daylight, stay for the lights (until 22:00).\n\n2️⃣ Finish in Susukino\nOne subway stop south. The ice is lit until 23:00, an hour longer than Odori (22:00 on the final night). Last winter: about 60 sculptures, some with real fish inside.\n\n3️⃣ With kids: the snow slides at Tsudome\n10:00–16:00, 15 min walk from Sakaemachi Station or by shuttle bus. Hats and gloves are required. Go at opening: in 2026 the weekend tube slide needed a ticket.\n\nThe 2027 sculpture list wasn't out yet on 17 December.\n\n💬 Comment DM and we'll send you our full Snow Festival guide (a timed one-day plan, what to wear, where to stay that week, and the second ice festival nearby).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos from earlier festivals via Wikimedia Commons: Cesar I. Martins (CC BY 2.0), T DMY (CC BY 3.0), t-konno (CC BY-SA 3.0), Chiranthi W., Ominae, 禁樹なずな (CC BY-SA 4.0). 🎥 Video clips: Pexels (snow tube and boots: illustrative).\n\n#SapporoSnowFestival #Sapporo #Hokkaido #JapanWinter #JapanInFebruary"
+}

@@ -1,0 +1,224 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "spring",
+ "slug": "hokkaido-cherry-blossom-after-tokyo-3-places",
+ "keyword": "HOKKAIDOSAKURA",
+ "guide": "hokkaido-cherry-blossom-may-goryokaku-matsumae",
+ "series": "Japan spring 2027",
+ "emph": [
+  "star",
+  "tower",
+  "weekday",
+  "250"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Hakodate",
+  "Sapporo",
+  "Maruyama",
+  "Matsumae",
+  "Kikonai"
+ ],
+ "promise": "Cherry blossoms in Hokkaido after Tokyo's are over: Goryokaku in Hakodate (1,500 trees, free, normal full bloom 2 May, 20 Apr in 2026, tower 1,500 yen from April 2027), Hokkaido Shrine + Maruyama in Sapporo (normal 6 May, 24 Apr 2026), Matsumae (10,000 trees, 250 kinds, 2026 festival to 10 May).",
+ "hook": {
+  "tag": "JAPAN SPRING 2027",
+  "lines": [
+   "Too late for Tokyo's",
+   "cherry blossoms?",
+   "Try Hokkaido"
+  ]
+ },
+ "cover": {
+  "title": "Too late for|Tokyo's blossoms?|[Try Hokkaido]",
+  "color": "pink",
+  "clip": "hb_moat.jpg",
+  "t": 0,
+  "category": "JAPAN SPRING 2027"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hb_h.mp4"
+    ],
+    [
+     "hb_dbl.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Too late for Tokyo's cherry blossoms? Try Hokkaido.",
+     "Too late for Tokyo's cherry blossoms? Try Hokkaido."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hb_moat.jpg"
+    ],
+    [
+     "hb_weep.jpg"
+    ],
+    [
+     "hb_tow2.jpg"
+    ],
+    [
+     "hb_tow.jpg"
+    ],
+    [
+     "hb_fort.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the star fort in Hakodate.",
+     "One: the star fort in Hakodate."
+    ],
+    [
+     "About fifteen hundred cherry trees around the moat, and the park is free.",
+     "About 1,500 cherry trees around the moat, and the park is free."
+    ],
+    [
+     "Full bloom is usually around the second of May. In 2026 it came early, on the twentieth of April.",
+     "Full bloom is usually around 2 May. In 2026 it came early, on 20 April."
+    ],
+    [
+     "You only see the star from the tower next door, fifteen hundred yen from April.",
+     "You only see the star from the tower next door, ¥1,500 from April."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Hakodate's star fort",
+    "small": "about 1,500 trees, free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hb_sh2.jpg"
+    ],
+    [
+     "hb_walk.jpg"
+    ],
+    [
+     "hb_beer.jpg"
+    ],
+    [
+     "hb_walk3.jpg"
+    ],
+    [
+     "hb_sh1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the shrine walk in Sapporo.",
+     "Two: the shrine walk in Sapporo."
+    ],
+    [
+     "About a thousand cherry trees at Hokkaido Shrine, next to Maruyama Park.",
+     "About 1,000 cherry trees at Hokkaido Shrine, next to Maruyama Park."
+    ],
+    [
+     "The usual full bloom is the sixth of May, a month after Tokyo.",
+     "The usual full bloom is 6 May, a month after Tokyo."
+    ],
+    [
+     "Come on a weekday morning. In the early May holidays, it's packed from ten to two.",
+     "Come on a weekday morning. In the early May holidays, it's packed from 10 am to 2 pm."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Sapporo's shrine walk",
+    "small": "Maruyama-koen Station, 5 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hb_cas.jpg"
+    ],
+    [
+     "hb_cas2.jpg"
+    ],
+    [
+     "hb_aiz.jpg"
+    ],
+    [
+     "hb_tree.jpg"
+    ],
+    [
+     "hb_cas3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Matsumae, for the longest season.",
+     "Three: Matsumae, for the longest season."
+    ],
+    [
+     "Ten thousand trees around a castle, about two hundred and fifty kinds, so they don't all bloom at once.",
+     "10,000 trees around a castle, about 250 kinds, so they don't all bloom at once."
+    ],
+    [
+     "The 2026 festival ran until the tenth of May.",
+     "The 2026 festival ran until 10 May."
+    ],
+    [
+     "It's far, ninety minutes by bus from Kikonai Station, so give it a full day.",
+     "It's far, 90 minutes by bus from Kikonai Station, so give it a full day."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Matsumae, the longest season",
+    "small": "about 10,000 trees, 250 kinds"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hb_sun.jpg"
+    ],
+    [
+     "hb_walk2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido blossom guide.",
+     "Comment DM for our full Hokkaido blossom guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Too late for Tokyo's cherry blossoms? Try these 3 places in Hokkaido 🌸\nJapan spring 2027\n\n1️⃣ Hakodate's star fort (Goryokaku)\nAbout 1,500 trees, free. Full bloom is usually around 2 May; in 2026 it was 20 April. The star shape only shows from the tower next door (¥1,500 from April 2027).\n\n2️⃣ Sapporo: Hokkaido Shrine and Maruyama Park\nAbout 1,000 trees at the shrine, 5 min from Maruyama-koen Station. Usual full bloom 6 May (24 April in 2026). Go on a weekday morning.\n\n3️⃣ Matsumae\nAbout 10,000 trees of 250 kinds around a castle. The 2026 festival ran 18 April – 10 May. 90 min by bus from Kikonai Station.\n\nThe 2027 forecast comes out in January–February, so pick your exact days after that.\n\n💬 Comment DM and we'll send you our full Hokkaido blossom guide (light-up times, the barbecue rules that changed in 2026, and which place to pick for your dates).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: Iso10970, Hiroshi0311, 掬茶 (CC BY-SA 4.0), Goryokaku-Tower, Alexander Klink (CC BY 4.0), pakku, Nicolas Fischer (CC BY 3.0), MIKI Yoshihito (CC BY 2.0 / 4.0; some show other blossom spots in Sapporo). 🎥 Opening clip: Pexels (illustrative).\n\n#Hokkaido #CherryBlossom #Sakura2027 #Hakodate #JapanSpring"
+}

@@ -1,0 +1,224 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "summer",
+ "slug": "hokkaido-june-july-or-august-pick",
+ "keyword": "HOKKAIDOSUMMER",
+ "guide": "hokkaido-in-summer-june-july-or-august",
+ "series": "Japan this summer",
+ "emph": [
+  "dry",
+  "lavender",
+  "free",
+  "fireworks"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo",
+  "Furano",
+  "Tomita",
+  "Toya",
+  "Odori"
+ ],
+ "promise": "Hokkaido in June, July or August: June = about 60 mm of rain (Tokyo 168), 22 C, Yosakoi 9-13 June 2027, no lavender yet; July = lavender, Farm Tomita full bloom about 12 July 2026, free, summer train tickets one month ahead; August = beer gardens to 18 Aug 2026, Lake Toya fireworks nightly 20:45, 26 C vs 31 C in Tokyo.",
+ "hook": {
+  "tag": "JAPAN THIS SUMMER",
+  "lines": [
+   "Hokkaido in June,",
+   "July or August?",
+   "Pick your month"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido in|June, July or August?|[Pick your month]",
+  "color": "lilac",
+  "clip": "hs_hill.jpg",
+  "t": 0,
+  "category": "JAPAN THIS SUMMER"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hs_h.mp4"
+    ],
+    [
+     "hs_hill.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hokkaido in June, July or August? Pick your month.",
+     "Hokkaido in June, July or August? Pick your month."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hs_pond.jpg"
+    ],
+    [
+     "hs_park.mp4"
+    ],
+    [
+     "hs_fan.jpg"
+    ],
+    [
+     "hs_yo2.jpg"
+    ],
+    [
+     "hs_lup.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: June, for cool, dry days.",
+     "One: June, for cool, dry days."
+    ],
+    [
+     "Sapporo gets about sixty millimetres of rain. Tokyo gets almost three times that.",
+     "Sapporo gets about 60 mm of rain. Tokyo gets almost three times that."
+    ],
+    [
+     "From the ninth to the thirteenth, dance teams take over the city centre.",
+     "From 9 to 13 June 2027, dance teams take over the city centre."
+    ],
+    [
+     "The catch: the lavender isn't out yet.",
+     "The catch: the lavender isn't out yet."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "June: cool and dry",
+    "small": "about 22°C, little rain"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hs_tom.jpg"
+    ],
+    [
+     "hs_mt2.jpg"
+    ],
+    [
+     "hs_train.jpg"
+    ],
+    [
+     "hs_strip.jpg"
+    ],
+    [
+     "hs_mt.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: July, for the lavender.",
+     "Two: July, for the lavender."
+    ],
+    [
+     "In 2026, Farm Tomita in Furano was in full bloom around the twelfth of July, and it's free.",
+     "In 2026, Farm Tomita in Furano was in full bloom around 12 July, and it's free."
+    ],
+    [
+     "Tickets for the summer train from Sapporo go on sale one month ahead, so be ready in mid-June.",
+     "Tickets for the summer train from Sapporo go on sale one month ahead, so be ready in mid-June."
+    ],
+    [
+     "Go on a weekday. July weekends are the busiest of the year.",
+     "Go on a weekday. July weekends are the busiest of the year."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "July: the lavender",
+    "small": "full bloom about 12 July in 2026"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hs_beer.jpg"
+    ],
+    [
+     "hs_bon.jpg"
+    ],
+    [
+     "hs_towr.jpg"
+    ],
+    [
+     "hs_toya.jpg"
+    ],
+    [
+     "hs_fw2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: August, for nights outside.",
+     "Three: August, for nights outside."
+    ],
+    [
+     "In 2026, beer gardens filled Odori Park until the eighteenth of August.",
+     "In 2026, beer gardens filled Odori Park until 18 August."
+    ],
+    [
+     "It's about twenty-six degrees. Tokyo is at thirty-one.",
+     "It's about 26 degrees. Tokyo is at 31."
+    ],
+    [
+     "And at Lake Toya there are free fireworks every night at eight forty-five. Stay over, it's two hours from Sapporo.",
+     "And at Lake Toya there are free fireworks every night at 8:45 pm. Stay over, it's 2 hours from Sapporo."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "August: warm nights outside",
+    "small": "about 26°C, Tokyo 31°C"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hs_strip2.jpg"
+    ],
+    [
+     "hs_pond2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido summer guide.",
+     "Comment DM for our full Hokkaido summer guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hokkaido in June, July or August? Pick your month 💜🍺🎆\nJapan this summer\n\n1️⃣ June: cool and dry\nSapporo averages 60 mm of rain, Tokyo 168 mm. Highs around 22°C. The Yosakoi Soran dance festival is on 9–13 June 2027. No lavender yet.\n\n2️⃣ July: the lavender\nFarm Tomita in Furano was in full bloom around 12 July in 2026. Free, no booking. Summer train tickets go on sale one month ahead. Go on a weekday.\n\n3️⃣ August: nights outside\nBeer gardens in Odori Park (23 July – 18 August in 2026, 12:00–21:00). Lake Toya has free fireworks every night at 20:45 (late April – 31 October in 2026), a bit over 2 hours from Sapporo, so sleep there.\n\nThe 2027 beer garden, train and fireworks dates come out in spring.\n\n💬 Comment DM and we'll send you our full Hokkaido summer guide (the three months side by side, a 5-day plan for each, and which week in August to avoid).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: T-konno, MaedaAkihiko, LR0725, 掬茶 (CC BY-SA 4.0), MIKI Yoshihito (CC BY 4.0 / 2.0), 663highland (CC BY 2.5), Big Ben in Japan, bryan..., Kousuke Sekidou (CC BY-SA 2.0). 🎥 Video clips: Pexels (lavender close-up and fireworks: illustrative).\n\n#Hokkaido #Furano #JapanSummer #Lavender #Sapporo"
+}

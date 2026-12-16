@@ -1,0 +1,20 @@
+{
+ "slug": "hokkaido-june-july-or-august-pick",
+ "spec": "reel/specs/hokkaido-june-july-or-august-pick.json",
+ "video": "reel/out/hokkaido-june-july-or-august-pick.mp4",
+ "why_in_set": "v3 run 17 Dec ~04:00 MYT: SUMMER, first-timer decision (which month; self-review MAKE NEXT #4); NEW page gives month table, 5-day plans, Obon, Lake Toya how-to.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Blue Pond (June photo), Sapporo park, Yosakoi 2026, Farm Tomita, Lavender Express, Odori beer garden + bon dance, Lake Toya; lavender close-up and fireworks video illustrative and labelled; rendered frames every 2.7 s viewed, order fixed"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "JMA normals, sapporo.travel 2027 event list, Walkerplus + Visit Hokkaido 2026 dates, lavender facts from 16 Dec; 2026 dates said as 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, back-view or costumed figures only"
+  }
+ }
+}

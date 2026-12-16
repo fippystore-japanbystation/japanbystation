@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-snow-festival-3-sites-in-order",
+ "spec": "reel/specs/sapporo-snow-festival-3-sites-in-order.json",
+ "video": "reel/out/sapporo-snow-festival-3-sites-in-order.mp4",
+ "why_in_set": "v3 run 17 Dec ~04:00 MYT: LIST, first-timer decision (which festival site first); page gives timed day plan, clothing, hotels, 2026 prices, Lake Shikotsu festival.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Odori/Susukino/Tsudome photos from earlier festivals, real Sapporo night snow video; tube ride + boots illustrative and labelled; rendered frames every 2.7 s viewed, order fixed"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "snowfes.com outline, Odori, Susukino and Tsudome pages read this run; 2026 details said as 'last winter'; sunset calculated"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, back-view or costumed figures only"
+  }
+ }
+}
