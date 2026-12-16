@@ -6353,28 +6353,104 @@
   }
  },
  "TOKYO": {
-  "url": "https://japanbystation.com/tokyo",
-  "title": "All our Tokyo guides"
+  "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
+  "title": "First Trip to Tokyo: Which Area Should You Stay In?",
+  "teaser": {
+   "lines": [
+    "In short: Shinjuku, Tokyo Station or Asakusa/Ueno? Same-night prices for two and the trips each base makes easy.",
+    "Quick look at what's inside: Shinjuku, Tokyo Station or Asakusa/Ueno? Same-night prices for two and the trips each base makes easy.",
+    "The short version: Shinjuku, Tokyo Station or Asakusa/Ueno? Same-night prices for two and the trips each base makes easy.",
+    "What's in it: Shinjuku, Tokyo Station or Asakusa/Ueno? Same-night prices for two and the trips each base makes easy."
+   ]
+  },
+  "book": {
+   "text": "Once you know which area suits you, you can compare rooms there for your dates in one search, and the map view shows how far each one is from the station. It's on Expedia here if it helps:",
+   "lines": [
+    "Once you know which area suits you, you can compare rooms there for your dates in one search, and the map view shows how far each one is from the station. It's on Expedia here if it helps:"
+   ],
+   "url": "https://expedia.com/affiliate/gxL9qRg"
+  }
  },
  "HOKKAIDO": {
-  "url": "https://japanbystation.com/hokkaido",
-  "title": "All our Hokkaido guides"
+  "url": "https://japanbystation.com/sapporo-winter-things-i-wish-i-knew",
+  "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
+  "teaser": {
+   "lines": [
+    "In short: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
+    "Quick look at what's inside: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
+    "The short version: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
+    "What's in it: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter."
+   ]
+  },
+  "book": {
+   "text": "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:",
+   "lines": [
+    "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qxxaLJV2"
+  }
  },
  "NARA": {
-  "url": "https://japanbystation.com/nara",
-  "title": "All our Nara guides"
+  "url": "https://japanbystation.com/nara-day-trip-or-one-night",
+  "title": "Nara: Day Trip or One Night? Deer, Trains and a Quiet Evening",
+  "teaser": {
+   "lines": [
+    "In short: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds.",
+    "Quick look at what's inside: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds.",
+    "The short version: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds.",
+    "What's in it: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds."
+   ]
+  }
  },
  "OKINAWA": {
-  "url": "https://japanbystation.com/okinawa",
-  "title": "All our Okinawa guides"
+  "url": "https://japanbystation.com/naha-where-to-stay-do-you-need-a-car",
+  "title": "Naha First Trip: Where to Stay and Do You Need a Car?",
+  "teaser": {
+   "lines": [
+    "In short: Stay near Kokusai-dori and ride the monorail in Naha. Rent a car only for the days you head north.",
+    "Quick look at what's inside: Stay near Kokusai-dori and ride the monorail in Naha. Rent a car only for the days you head north.",
+    "The short version: Stay near Kokusai-dori and ride the monorail in Naha. Rent a car only for the days you head north.",
+    "What's in it: Stay near Kokusai-dori and ride the monorail in Naha. Rent a car only for the days you head north."
+   ]
+  },
+  "book": {
+   "text": "Once you know whether you're driving, you can compare rooms for your dates in one search and check parking in the filters. It's on Expedia here if it helps:",
+   "lines": [
+    "Once you know whether you're driving, you can compare rooms for your dates in one search and check parking in the filters. It's on Expedia here if it helps:"
+   ],
+   "url": "https://expedia.com/affiliate/obzguVm"
+  }
  },
  "HIROSHIMA": {
-  "url": "https://japanbystation.com/hiroshima",
-  "title": "All our Hiroshima guides"
+  "url": "https://japanbystation.com/hiroshima-miyajima-one-day",
+  "title": "Hiroshima and Miyajima in One Day: Where to Base, Tram or Train, and the Tides",
+  "teaser": {
+   "lines": [
+    "In short: Museum at 7:30, JR and ferry to the island by late morning, and one tide-table check that decides whether the torii floats or you can walk to it.",
+    "Quick look at what's inside: Museum at 7:30, JR and ferry to the island by late morning, and one tide-table check that decides whether the torii floats or you can walk to it.",
+    "The short version: Museum at 7:30, JR and ferry to the island by late morning, and one tide-table check that decides whether the torii floats or you can walk to it.",
+    "What's in it: Museum at 7:30, JR and ferry to the island by late morning, and one tide-table check that decides whether the torii floats or you can walk to it."
+   ]
+  },
+  "book": {
+   "text": "If you're also doing Kyoto or Osaka trips: the Kansai-Hiroshima Area Pass covers the bullet train to Hiroshima and the JR ferry to Miyajima, so one pass does the whole day. It's on Klook here if it helps:",
+   "lines": [
+    "If you're also doing Kyoto or Osaka trips: the Kansai-Hiroshima Area Pass covers the bullet train to Hiroshima and the JR ferry to Miyajima, so one pass does the whole day. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/CS8pOCzP"
+  }
  },
  "NAGOYA": {
-  "url": "https://japanbystation.com/nagoya",
-  "title": "All our Nagoya guides"
+  "url": "https://japanbystation.com/nagoya-worth-a-night-meieki-or-sakae",
+  "title": "Nagoya Between Tokyo and Osaka: Worth a Night? Yes, If You Book It as One Ticket",
+  "teaser": {
+   "lines": [
+    "In short: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more.",
+    "Quick look at what's inside: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more.",
+    "The short version: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more.",
+    "What's in it: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more."
+   ]
+  }
  },
  "PLANNER": {
   "url": "https://japanbystation.com/plan/hokkaido-winter/",
