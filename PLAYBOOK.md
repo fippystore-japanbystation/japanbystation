@@ -814,3 +814,4 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 
 ## SELF-REVIEW LOG (newest first; the Reels producer follows the newest entry)
 - 16 Dec 08:20 (start): mix = day trips/activities ~4–5, first-timer decisions + transport/airport ~4, "from <base>" routes ~2, practical/food ~2 (13/day). 30-s test: 3 Reels. Priorities: broad first-timer decisions with numbers.
+- DM BOOKING LINES (Ling 16 Dec 08:40): different places get different tours, not one tour everywhere. Asahiyama/penguin + Sapporo day-trips page = Klook 111119 (say "zoo + Ningle Terrace or zoo + Blue Pond, pick the route"); Furano/Ningle = 171966 Blue Pond + Ningle evening tour; Sapporo winter tips = Noboribetsu + Lake Toya; Odori/Sapporo in December = Bibai snow park + Otaru + Shiroi Koibito from the TV Tower. Self-guided topics (e.g. Tokyo one free day) get no booking line.
