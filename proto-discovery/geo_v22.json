@@ -1,0 +1,154 @@
+{
+"geo": {
+"otaru-station": [
+43.19725,
+140.99419
+],
+"sakaimachi": [
+43.19435,
+141.00607
+],
+"kitaichi-glass": [
+43.19231,
+141.00732
+],
+"music-box-museum": [
+43.19058,
+141.00779
+],
+"canal-cruise": [
+43.19998,
+141.00179
+],
+"masazushi": [
+43.19417,
+141.00016
+],
+"isezushi": [
+43.20058,
+140.99549
+],
+"letao": [
+43.19072,
+141.00752
+],
+"tenguyama": [
+43.17794,
+140.97516
+],
+"boj-otaru": [
+43.19627,
+141.00033
+],
+"otaru-art-base": [
+43.1974,
+141.00151
+],
+"omo5-otaru": [
+43.19868,
+141.00004
+],
+"hotel-nord-otaru": [
+43.19942,
+141.00105
+],
+"dormy-inn-otaru": [
+43.19828,
+140.99486
+],
+"yoichi-station": [
+43.18698,
+140.79454
+],
+"hokkaido-shrine": [
+43.05458,
+141.3092
+],
+"maruyama-park": [
+43.05143,
+141.3073
+],
+"nakajima-park": [
+43.04393,
+141.3542
+],
+"t38": [
+43.06822,
+141.35258
+],
+"red-brick-office": [
+43.06397,
+141.34802
+],
+"susukino": [
+43.05544,
+141.353
+],
+"ramen-yokocho": [
+43.05463,
+141.35433
+],
+"daruma": [
+43.05486,
+141.35246
+],
+"sumire": [
+43.03264,
+141.36171
+],
+"royce-world": [
+42.78745,
+141.67956
+],
+"airport-onsen": [
+42.78798,
+141.68042
+],
+"shikisai": [
+43.52809,
+142.46605
+],
+"farm-tomita": [
+43.4173,
+142.42548
+],
+"hinode-park": [
+43.46278,
+142.47961
+],
+"kurodake": [
+43.71755,
+142.9436
+],
+"lake-toya": [
+42.60197,
+140.89569
+],
+"oyunuma": [
+42.50258,
+141.14718
+],
+"noboribetsu-onsen": [
+42.49478,
+141.14514
+],
+"prison-museum": [
+43.99677,
+144.2296
+],
+"drift-ice-museum": [
+44.0006,
+144.23966
+],
+"kanemori": [
+41.76618,
+140.71645
+]
+},
+"approx": {
+"letao": "Pin at the Märchen crossroads, where our guide places the main shop",
+"lake-toya": "Pin at the middle of the lake",
+"kurodake": "Pin at the ropeway, approximate"
+},
+"source": "OpenStreetMap via Photon/Nominatim, 17 Dec 2026"
+}

@@ -29,8 +29,8 @@ const IC = {
   book: '<path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-4a2 2 0 0 0-2 2"/>',
 };
 const HEARTP = '<path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/>', LISTP = '<path d="M4 6h16M4 12h16M4 18h10"/>';
-const TYCOL = { sight: "#8B5E3C", nature: "#2F7D5B", onsen: "#C0573C", food: "#C27C0E", family: "#3D6FB6", event: "#2C8DB5", views: "#6A4FA0", stay: "#7A6A55" };
-const TYNAME = { sight: "Sight", nature: "Nature", onsen: "Onsen", food: "Food", family: "Family", event: "Winter event", views: "View", stay: "Stay" };
+const TYCOL = { station: "#45505C", experience: "#B23A6B", sight: "#8B5E3C", nature: "#2F7D5B", onsen: "#C0573C", food: "#C27C0E", family: "#3D6FB6", event: "#2C8DB5", views: "#6A4FA0", stay: "#7A6A55" };
+const TYNAME = { station: "Station", experience: "Experience", sight: "Sight", nature: "Nature", onsen: "Onsen", food: "Food", family: "Family", event: "Winter event", views: "View", stay: "Stay" };
 
 // ---------- distance, time ----------
 function km(a, b) { const R = 6371, r = x => x * Math.PI / 180; const dLa = r(b[0] - a[0]), dLo = r(b[1] - a[1]); const h = Math.sin(dLa / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)) }
@@ -38,7 +38,9 @@ const fmtKm = d => d < 1 ? Math.round(d * 1000) + " m" : (d < 10 ? d.toFixed(1) 
 const fmtMin = m => m < 60 ? m + " min" : (Math.floor(m / 60) + "h" + (m % 60 ? " " + String(m % 60).padStart(2, "0") + "m" : ""));
 const isDay = p => p.t && p.t >= 40 && p.area !== "Sapporo";
 const VISIT = v => /overnight|stay/i.test(v) ? 9999 : /evening/i.test(v) ? 180 : /half day/i.test(v) ? 180 : /30 min/.test(v) ? 30 : /1–2/.test(v) ? 90 : /2–3/.test(v) ? 150 : /3–4/.test(v) ? 210 : /2 hours/.test(v) ? 120 : /1 hour/.test(v) ? 60 : 120;
-const START = { "st-sapporo": "Sapporo Station", "st-otaru": "Otaru Station", "st-asahikawa": "Asahikawa Station", "st-hakodate": "Hakodate Station", "st-chitose": "New Chitose Airport" };
+const START = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-asahikawa": "Asahikawa", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport" };
+const CITY = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-asahikawa": "Asahikawa", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport", "st-yoichi": "Yoichi", "st-biei": "Biei", "st-furano": "Furano", "st-noboribetsu": "Noboribetsu", "st-susukino": "Susukino" };
+const cityName = id => CITY[id] || stName(id);
 const stName = id => (D.stations[id] || {}).n || START[id] || "";
 const startLL = id => D.stations[id].ll;
 function nearestStation(p) { let b = null; for (const [id, s] of Object.entries(D.stations)) { const d = km(p.ll, s.ll); if (!b || d < b[1]) b = [id, d] } return b }
@@ -53,18 +55,56 @@ const TODAY = new Date(); TODAY.setHours(0, 0, 0, 0);
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const fmtD = d => d.getDate() + " " + MON[d.getMonth()];
 function fmtRange(a, b) { if (!b || +a === +b) return fmtD(a); return a.getMonth() === b.getMonth() ? a.getDate() + "–" + fmtD(b) : fmtD(a) + " – " + fmtD(b) }
+// ---------- availability: ONE source (p.av) for every page ----------
+// av.kind: place | experience | event | stay | station. Events at a place (av.events) never change whether the place is open.
+function dayStatus(p, d) {
+  const a = p.av; if (!a) return "unknown";
+  for (const c of a.closed || []) { const ca = day0(c[0]), cb = c[1] ? day0(c[1]) : new Date(8.64e15); if (d >= ca && d <= cb) return "closed" }
+  for (const w of a.weekly || []) { if (d.getDay() === w[0] && (!w[1] || d >= day0(w[1])) && (!w[2] || d <= day0(w[2]))) return "closed" }
+  if (a.open) { if (a.open.some(o => d >= day0(o[0]) && d <= day0(o[1]))) return "open"; return a.outside === "closed" ? "closed" : "unknown" }
+  return a.status === "unverified" ? "unknown" : "open";
+}
+const MAXD = 62;
+function availR(p, R) {
+  // returns { st: on | part | off | unv, open: [[a,b]...] (date runs when open) }
+  const a = p.av; if (!R) return { st: "none" };
+  const days = []; for (let d = new Date(R[0]), n = 0; d <= R[1] && n < MAXD; d.setDate(d.getDate() + 1), n++) days.push([new Date(d), dayStatus(p, d)]);
+  const op = days.filter(x => x[1] === "open").length, cl = days.filter(x => x[1] === "closed").length, un = days.length - op - cl;
+  const runs = []; let cur = null; for (const [d, s] of days) { if (s === "open") { if (!cur) cur = [d, d]; else cur[1] = d } else if (cur) { runs.push(cur); cur = null } } if (cur) runs.push(cur);
+  if (cl === days.length) return { st: "off", open: [] };
+  if (un === days.length || (!op && un)) return { st: "unv", open: [] };
+  if (op === days.length) return { st: "on", open: runs };
+  return { st: cl ? "part" : "unv", open: runs };
+}
+const runTxt = runs => runs.map(r => fmtRange(r[0], r[1])).join(", ");
+// the main event of a place (or the place itself when it is an event), for date badges and seasons
 function evInfo(p) {
-  const e = p.ot && p.ot.ev; if (!e) return null;
-  const a = day0(e[0]), b = day0(e[1]); const same = a.getFullYear() === b.getFullYear();
-  const txt = (a.getMonth() === b.getMonth() && same ? a.getDate() + "–" + b.getDate() + " " + MON[a.getMonth()] : a.getDate() + " " + MON[a.getMonth()] + (same ? "" : " " + a.getFullYear()) + " – " + b.getDate() + " " + MON[b.getMonth()]) + " " + b.getFullYear();
-  const days = (a - TODAY) / 864e5; const st = b < TODAY ? "past" : a <= TODAY ? "now" : days <= 62 ? "soon" : "ahead";
-  return { a, b, txt: (p.ot.evapprox ? "About " : "") + txt, st, name: p.ot.evname || "" };
+  const a = p.av || {}; let name = "", d = null, approx = false;
+  if (a.kind === "event" && a.open) { d = [a.open[0][0], a.open[a.open.length - 1][1]] }
+  else if (a.kind === "experience" && a.open) { d = [a.open[0][0], a.open[0][1]]; name = "Season" }
+  else { const ev = (a.events || []).filter(e => day0(e.d[1]) >= TODAY).sort((x, y) => day0(x.d[0]) - day0(y.d[0]))[0];
+    if (ev) { d = ev.d; name = ev.name; approx = ev.approx }
+    else if (a.open) { const o = a.open.find(o => day0(o[1]) >= TODAY); if (!o) return null; d = o; name = "Open" }
+    else return null }
+  const A0 = day0(d[0]), B = day0(d[1]); const same = A0.getFullYear() === B.getFullYear();
+  const txt = (A0.getMonth() === B.getMonth() && same ? A0.getDate() + "–" + B.getDate() + " " + MON[A0.getMonth()] : A0.getDate() + " " + MON[A0.getMonth()] + (same ? "" : " " + A0.getFullYear()) + " – " + B.getDate() + " " + MON[B.getMonth()]) + " " + B.getFullYear();
+  const days = (A0 - TODAY) / 864e5; const st = B < TODAY ? "past" : A0 <= TODAY ? "now" : days <= 62 ? "soon" : "ahead";
+  return { a: A0, b: B, txt: (approx ? "About " : "") + txt, st, name, isEvent: a.kind === "event" };
 }
 const ST_LABEL = { now: "On now", soon: "Coming soon", ahead: "Plan ahead", past: "Finished" };
+const AV_LABEL = { on: "Available during your dates", part: "Open on some of your dates", off: "Closed on your dates", unv: "Opening not verified" };
+function availBadge(p, R) {
+  if (!R) return "";
+  const r = availR(p, R); if (r.st === "none") return "";
+  if (r.st === "on") return p.av && p.av.kind === "event" ? `<span class="date now">${SV(IC.cal, 13)} On during your dates</span>` : (p.av && p.av.status === "verified" ? `<span class="date now">${SV(IC.cal, 13)} Open during your dates</span>` : "");
+  if (r.st === "part") return `<span class="date soon">${SV(IC.warn, 13)} Open ${esc(runTxt(r.open))} only</span>`;
+  if (r.st === "off") return `<span class="date off">${SV(IC.warn, 13)} Closed on your dates</span>`;
+  return `<span class="date unv">${SV(IC.cal, 13)} Opening not verified</span>`;
+}
 function dateBadge(p, R) {
+  if (R) { const b = availBadge(p, R); if (b) return b }
   const e = evInfo(p); if (!e) return "";
-  if (R) { const a = avail(p, R); if (a === "off") return `<span class="date off">${SV(IC.cal, 13)} Not on your dates · ${esc(e.txt)}</span>`; if (a === "on") return `<span class="date now">${SV(IC.cal, 13)} On during your dates · ${esc(e.txt)}</span>` }
-  return `<span class="date ${e.st}">${SV(IC.cal, 13)} ${e.name ? esc(e.name) + " · " : ""}${esc(e.txt)} · ${ST_LABEL[e.st]}</span>`;
+  return `<span class="date ${e.st}">${SV(IC.cal, 13)} ${e.name ? esc(e.name) + " · " : ""}${esc(e.txt)}${e.st === "now" ? " · On now" : e.st === "soon" ? " · Soon" : ""}</span>`;
 }
 // date range from a "when" value: today | tomorrow | weekend | trip | d:YYYY-MM-DD | flex
 function whenRange(w) {
@@ -77,19 +117,17 @@ function whenRange(w) {
   return null;
 }
 function whenLabel(w) { const R = whenRange(w); if (!R) return "Any date"; const n = { today: "Today", tomorrow: "Tomorrow", weekend: "This weekend", trip: "Your dates" }[w] || ""; return (n ? n + " · " : "") + fmtRange(R[0], R[1]) }
-// "on" event running on the dates, "off" not running / closed all of it, "part" closed some days, "open" not an event (opening days not checked)
-function avail(p, R) {
-  if (!R) return "open"; const [a, b] = R; const e = p.ot && p.ot.ev;
-  if (e && (day0(e[1]) < a || day0(e[0]) > b)) return "off";
-  for (const c of p.closed || []) { const ca = day0(c[0]), cb = day0(c[1]); if (ca <= a && cb >= b) return "off"; if (!(cb < a || ca > b)) return "part" }
-  return e ? "on" : "open";
-}
+const avail = (p, R) => { const r = availR(p, R); return r.st === "none" ? "open" : r.st };
+const tripR = () => { const T = trip(); return T.d1 ? [day0(T.d1), day0(T.d2 || T.d1)] : null };
+// family ranking: suitable first, adult-oriented later; never excluded
+const ADULT = ["nikka-yoichi", "beer-museum", "beer-garden", "isezushi", "masazushi", "susukino", "ramen-yokocho", "daruma", "park-hyatt-niseko"];
+function prefScore(p) { const T = trip(); let s = 0; if (T.with === "family") { if (p.tags.includes("kids")) s -= 30; if (ADULT.includes(p.id)) s += 30 } if (T.with === "couple" && p.tags.includes("romantic")) s -= 15; if (T.car === "nocar" && p.car) s += 40; return s }
 
 // ---------- your trip (shared by every page) ----------
 const trip = () => store.get("trip", {});
 const setTrip = o => { const t = Object.assign(trip(), o); Object.keys(t).forEach(k => { if (t[k] === "" || t[k] == null) delete t[k] }); store.set("trip", t); tripBtn() };
 const WITH = { solo: "Solo", couple: "Couple", family: "Family with kids", friends: "Friends" };
-function tripSummary(T = trip()) { const a = []; if (T.st) a.push(stName(T.st)); if (T.d1) a.push(fmtRange(day0(T.d1), day0(T.d2 || T.d1))); if (T.car) a.push(T.car === "nocar" ? "No car" : "With a car"); if (T.with) a.push(WITH[T.with]); return a.join(" · ") }
+function tripSummary(T = trip()) { const a = []; if (T.st) a.push("Staying in " + cityName(T.st)); if (T.d1) a.push(fmtRange(day0(T.d1), day0(T.d2 || T.d1))); if (T.car) a.push(T.car === "nocar" ? "No car" : "With a car"); if (T.with) a.push(WITH[T.with]); return a.join(" · ") }
 function tripBtn() { const T = trip(), n = Object.keys(T).length; const b = $("#tripBtn"); if (!b) return; b.classList.toggle("set", n > 0); b.innerHTML = SV(IC.bag, 17) + `<span>${n ? "My trip" : "Your trip"}</span>` }
 function tripBar() { const T = trip(); if (!Object.keys(T).length) return ""; return `<a class="tripbar" href="#/trip">${SV(IC.bag, 16)}<span><b>Your trip</b> ${esc(tripSummary(T)) || "Hokkaido"}</span><em>Edit</em></a>` }
 
@@ -126,7 +164,7 @@ const withImg = ps => ps.filter(p => p.img);
 
 // ---------- cards ----------
 const phImg = p => p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="" onerror="this.style.visibility='hidden'">` : `<div class="noimg" style="background:${TYCOL[p.ty]}">${SV(IC[p.ty], 30)}<small>No photo yet</small></div>`;
-function travelFact(p, from) { from = from || trip().st || "st-sapporo"; const t = timeFrom(p, from); if (t) return [from === "st-sapporo" ? "From Sapporo" : "From " + stName(from).replace(" Station", ""), fmtMin(t[0])]; return ["Straight line", fmtKm(km(startLL(from), p.ll))] }
+function travelFact(p, from) { from = from || trip().st || "st-sapporo"; const t = timeFrom(p, from); if (t) return ["From " + cityName(from), fmtMin(t[0])]; if (p.t && from !== "st-sapporo") return ["From Sapporo", fmtMin(p.t)]; if (!p.ll) return ["Where", p.area]; const d = km(startLL(from), p.ll); return d <= 6 ? ["From " + cityName(from), fmtKm(d)] : ["Where", p.area] }
 function card(p, from, inMap, R) {
   const [tl, tv] = travelFact(p, from);
   return `<article class="pc" data-id="${p.id}"><a class="ph" href="#/place/${p.id}">${phImg(p)}<span class="ty" style="--c:${TYCOL[p.ty]}">${SV(IC[p.ty], 12)} ${TYNAME[p.ty]}</span></a>${heart("places", p.id)}
@@ -161,8 +199,8 @@ function home() {
    <button class="sarrow l" aria-label="Previous" onclick="slide(-1)">‹</button><button class="sarrow r" aria-label="Next" onclick="slide(1)">›</button></section>
   <div class="dots" id="dots">${stories.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>
   <div class="quick"><a href="#/inspire">${SV(IC.spark)} <span>Inspire me<small>Swipe through places</small></span></a><a href="#/explore">${SV(IC.pin)} <span>Explore nearby<small>What fits your time</small></span></a><a href="#/map">${SV(IC.map)} <span>Open map<small>Every place we've checked</small></span></a></div>
-  <section class="sec station-sec"><div class="stbox"><div class="sthead"><span class="kick red">Japan by Station</span><h2>Where are you staying?</h2><p class="sub">Pick your station and see what's within 30, 60 or 120 minutes.</p></div>
-   <div class="chips" id="stChips">${Object.entries(START).map(([k, n]) => `<button data-st="${k}">${SV(IC.station, 14)} ${n}</button>`).join("")}</div>
+  <section class="sec station-sec"><div class="stbox"><div class="sthead"><h2>Where are you staying?</h2><p class="sub">Pick your city and see what's within 30, 60 or 120 minutes.</p></div>
+   <div class="chips" id="stChips">${Object.entries(START).map(([k, n]) => `<button data-st="${k}">${SV(IC.pin, 14)} ${n}</button>`).join("")}</div>
    <div class="tabs" id="minTabs">${[30, 60, 120].map(m => `<button data-m="${m}">${m} min</button>`).join("")}</div><div id="stRes"></div></div></section>
   <section class="sec"><div class="sh2"><h2>What do you feel like?</h2></div>${row(feel.map(c => tile(c)).join(""), "tiles")}
    <div class="intent"><a href="#/plan">First time in Japan</a><a href="#/c/nocar">Without a car</a><a href="#/c/oneday">Only one day</a><a href="#/explore?time=180&when=today">A few hours free today</a></div></section>
@@ -177,14 +215,17 @@ function home() {
   let stSel = T.st || "st-sapporo", mSel = 60;
   const stFill = () => {
     $$("#stChips button").forEach(b => b.classList.toggle("on", b.dataset.st === stSel)); $$("#minTabs button").forEach(b => b.classList.toggle("on", +b.dataset.m === mSel));
-    const ck = D.places.map(p => [p, timeFrom(p, stSel)]).filter(x => x[1] && x[1][0] <= mSel).sort((a, b) => a[1][0] - b[1][0]);
-    const near = D.places.filter(p => !timeFrom(p, stSel) && km(startLL(stSel), p.ll) <= 3);
-    let h = ck.length ? `<p class="note">Checked one-way times from ${esc(stName(stSel))}, from our guides.</p>${row(ck.map(([p, t]) => `<div class="tw"><div class="tot">${SV(IC.clock, 13)} ${fmtMin(t[0])} one way</div>${card(p, stSel)}</div>`).join(""))}` : `<div class="empty">We haven't checked travel times from ${esc(stName(stSel))} for ${mSel} minutes yet.</div>`;
-    if (near.length) h += `<div class="grp">Also close to the station · straight line</div>${near.slice(0, 5).map(p => lrow(p, fmtKm(km(startLL(stSel), p.ll)) + " away · " + p.v)).join("")}`;
-    h += `<div class="btns pad0"><a class="pri" href="#/explore?from=${stSel}&go=1">Everything from ${esc(stName(stSel))} ${SV(IC.arrow, 15)}</a><a href="#/map?from=${stSel}">${SV(IC.map, 15)} Map</a></div>`;
+    const R = tripR(); const ok = p => !R || avail(p, R) !== "off";
+    const ck = D.places.filter(p => p.ll && p.kind !== "station" && p.kind !== "stay" && ok(p)).map(p => [p, timeFrom(p, stSel)]).filter(x => x[1] && x[1][0] <= mSel && x[1][0] >= 0).sort((a, b) => (a[1][0] + prefScore(a[0]) / 3) - (b[1][0] + prefScore(b[0]) / 3));
+    const near = D.places.filter(p => p.ll && !timeFrom(p, stSel) && p.kind !== "station" && p.kind !== "stay" && km(startLL(stSel), p.ll) <= 2.5 && ok(p)).sort((a, b) => km(startLL(stSel), a.ll) - km(startLL(stSel), b.ll));
+    const city = cityName(stSel);
+    let h = ck.length ? `<p class="note">One-way times from ${esc(city)}, as checked in our guides.</p>${row(ck.map(([p, t]) => `<div class="tw"><div class="tot">${SV(IC.clock, 13)} ${fmtMin(t[0])} one way</div>${card(p, stSel, false, R)}</div>`).join(""))}` : "";
+    if (near.length) h += `<div class="grp">In ${esc(city)}, walkable from the centre</div><p class="note">Straight-line distance from ${esc(city)} station; walking time not checked.</p>${row(withImg(near).slice(0, 8).map(p => card(p, stSel, false, R)).join(""))}${near.filter(p => !p.img).slice(0, 6).map(p => lrow(p, fmtKm(km(startLL(stSel), p.ll)) + " · " + p.v, R)).join("")}`;
+    if (!ck.length) h = `<p class="note">We haven't checked travel times from ${esc(city)} to other towns yet, so here's what's in ${esc(city)} itself.</p>` + (near.length ? h : `<div class="empty">Nothing from our guides in ${esc(city)} yet.</div>`);
+    h += `<div class="btns pad0"><a class="pri" href="#/explore?from=${stSel}&go=1">Everything from ${esc(city)} ${SV(IC.arrow, 15)}</a>${["st-otaru", "st-sapporo"].includes(stSel) ? `<a href="#/dest/${city.toLowerCase()}">${esc(city)} guide</a>` : ""}<a href="#/map?from=${stSel}">${SV(IC.map, 15)} Map</a></div>`;
     $("#stRes").innerHTML = h;
   };
-  $$("#stChips button").forEach(b => b.onclick = () => { stSel = b.dataset.st; setTrip({ st: stSel, dest: "hokkaido" }); toast("Staying near " + stName(stSel) + " · saved to your trip"); stFill() });
+  $$("#stChips button").forEach(b => b.onclick = () => { stSel = b.dataset.st; setTrip({ st: stSel, dest: "hokkaido" }); toast("Staying in " + cityName(stSel) + " · saved to your trip"); stFill() });
   $$("#minTabs button").forEach(b => b.onclick = () => { mSel = +b.dataset.m; stFill() }); stFill();
   const sc = $("#story"); window.slide = d => sc.scrollBy({ left: d * sc.clientWidth, behavior: "smooth" });
   sc.onscroll = () => { const i = Math.round(sc.scrollLeft / sc.clientWidth); $$("#dots i").forEach((d, j) => d.classList.toggle("on", i === j)) };
@@ -198,7 +239,7 @@ function tripPage() {
   V().innerHTML = `<div class="pad narrow"><span class="kick red">Your trip</span><h1>Tell us about your trip</h1><p class="loc">Every page uses this: Discover, Explore, Map, Saved, Plan and Search. Skip anything. It stays on this device.</p></div>
   <div class="q narrow">
    <h3>Where are you going?</h3><div class="chips wrap">${ch("dest", "hokkaido", "Hokkaido")}<span class="chip-off">Tokyo, Osaka, Kyoto: places coming next</span></div>
-   <h3>Where are you staying?</h3><div class="chips wrap">${Object.entries(START).map(([k, n]) => ch("st", k, n)).join("")}</div>
+   <h3>Which city are you staying in?</h3><div class="chips wrap">${Object.entries(START).map(([k, n]) => ch("st", k, n)).join("")}</div>
    <h3>When are you there?</h3><div class="dates"><label>From<input type="date" id="d1" value="${T.d1 || ""}" min="${iso(TODAY)}"></label><label>To<input type="date" id="d2" value="${T.d2 || ""}" min="${iso(TODAY)}"></label></div>
    <div class="chips wrap"><button onclick="setTrip({d1:'${nx(0)}',d2:'${nx(0)}'});route()">Just today</button><button onclick="setTrip({d1:'${nx(1)}',d2:'${nx(1)}'});route()">Tomorrow</button><button onclick="setTrip({d1:'',d2:''});route()">Flexible / not sure</button></div>
    <h3>Who's travelling?</h3><div class="chips wrap">${Object.entries(WITH).map(([k, n]) => ch("with", k, n)).join("")}</div>
@@ -249,41 +290,73 @@ function groupMentions(p) {
   for (const m of p.mentions) { const g = D.guides[m[0]] || {}; if (m[0] === start && !G.start.length) G.start.push(m); else if (g.k === "transport") G.get.push(m); else if (g.k === "daytrip") G.day.push(m); else G.more.push(m) }
   return G;
 }
+const WD = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
+function availBlock(p) {
+  const a = p.av; if (!a) return "";
+  const R = tripR(); const rows = [];
+  if (a.hours) rows.push(["Hours", esc(a.hours)]);
+  if (a.price) rows.push(["Price", esc(a.price)]);
+  if (a.open) rows.push([a.kind === "event" ? "Dates" : "Season", a.open.map(o => fmtRange(day0(o[0]), day0(o[1]))).join(", ") + (a.kind !== "event" && a.outside === "closed" ? " · closed outside" : "")]);
+  if ((a.closed || []).length) rows.push(["Closed", a.closed.map(c => c[1] ? fmtRange(day0(c[0]), day0(c[1])) : "from " + fmtD(day0(c[0]))).join(" · ")]);
+  if ((a.weekly || []).length) rows.push(["Weekly", a.weekly.map(w => "Closed " + WD[w[0]] + (w[1] ? " (" + fmtRange(day0(w[1]), day0(w[2])) + ")" : "")).join(", ")]);
+  if (a.reserve) rows.push([a.reserve === "required" ? "Booking needed" : "Book ahead", esc(a.rnote || "")]);
+  else if (a.rnote) rows.push(["Booking", esc(a.rnote)]);
+  (a.events || []).forEach(e => rows.push([esc(e.name), (e.approx ? "About " : "") + fmtRange(day0(e.d[0]), day0(e.d[1])) + (e.note ? " · " + esc(e.note) : "")]));
+  let mine = "";
+  if (R) { const r = availR(p, R); mine = `<div class="avmine ${r.st}">${r.st === "on" ? (a.kind === "event" ? "On during your trip dates" : "Open during your trip dates") : r.st === "part" ? "Open on " + runTxt(r.open) + " of your trip only" : r.st === "off" ? "Closed for your whole trip (" + fmtRange(R[0], R[1]) + ")" : "We haven't verified opening for your dates"}</div>` }
+  const stl = { verified: "Opening info checked", partial: "Partly checked", unverified: "Opening info not verified yet" }[a.status] || "";
+  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src ? ` · <a href="${gurl(a.src)}" target="_blank" rel="noopener">source guide</a>` : ""}</div></section>`;
+}
+function glance(p) {
+  const a = p.av || {}; const T = trip(); const t = []; const st = T.st && T.st !== "st-sapporo" ? T.st : null;
+  const mt = st ? timeFrom(p, st) : null;
+  if (mt) t.push(["From " + cityName(st), fmtMin(mt[0])]); else if (p.t && p.kind !== "station") t.push(["From Sapporo", fmtMin(p.t)]);
+  t.push(["Visit", p.v]);
+  if (a.price) t.push(["Price", a.price.split(" · ")[0]]);
+  if (a.hours) t.push(["Hours", a.hours.split(" (")[0].split(" · ")[0]]);
+  if (!a.hours && !a.price && p.season && p.season !== "All year") t.push(["When", p.season]);
+  t.push(["Access", p.car ? "Car or tour" : "No car needed"]);
+  return `<div class="glance">${t.slice(0, 5).map(x => `<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div>`;
+}
 function place(id) {
   const p = PL[id]; if (!p) return notFound(); recent(id);
-  const ot = p.ot || {}; const ns = nearestStation(p); const acc = ot.acc; const accSt = acc && acc[0] ? stName(acc[0]) : null; const T = trip();
-  const sim = D.places.filter(x => x.id !== id && x.tags.filter(t => p.tags.includes(t)).length >= 2).slice(0, 8);
+  const ot = p.ot || {}; const ns = p.ll ? nearestStation(p) : null; const acc = ot.acc; const accSt = acc && acc[0] ? cityName(acc[0]) : null; const R = tripR();
+  const sim = D.places.filter(x => x.id !== id && x.img && x.kind !== "station" && x.tags.filter(t => p.tags.includes(t)).length >= 2).slice(0, 8);
   const G = groupMentions(p);
   const rowsOT = [["worth", "Worth it?"], ["best", "Best time"], ["long", "How long"], ["combo", "Combine with"], ["watch", "Watch out for"]].filter(([k]) => ot[k]);
-  const nearFood = D.places.filter(x => x.id !== id && x.ty === "food" && km(p.ll, x.ll) <= 3), nearSee = D.places.filter(x => x.id !== id && x.ty !== "food" && km(p.ll, x.ll) <= 3);
-  const getG = G.get[0] || null; const R = T.d1 ? whenRange("trip") : null;
-  const myT = T.st && T.st !== "st-sapporo" ? timeFrom(p, T.st) : null;
-  V().innerHTML = `<div class="phero"><div class="ph2">${phImg(p)}${heart("places", id)}</div>${p.credit ? `<div class="credit">${esc(p.credit)}${/credited in our guide/.test(p.credit) ? ` · <a href="${gurl(p.g)}" target="_blank" rel="noopener">see guide</a>` : ""}</div>` : ""}</div>
+  const nearAll = p.ll ? D.places.filter(x => x.id !== id && x.ll).map(x => [x, km(p.ll, x.ll)]).sort((a, b) => a[1] - b[1]) : [];
+  const nearFood = nearAll.filter(x => x[0].ty === "food" && x[1] <= 1.5).map(x => x[0]), nearSee = nearAll.filter(x => !["food", "stay", "station"].includes(x[0].ty) && x[1] <= 2).map(x => x[0]);
+  const getG = G.get[0] || null; const e = evInfo(p);
+  V().innerHTML = `<div class="phero2">${p.img ? `<img src="${esc(p.img)}" alt="" onerror="this.style.display='none'">` : `<div class="noimg" style="background:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 44)}</div>`}${heart("places", id)}
+   <div class="pcap"><div class="badges"><span class="badge" style="color:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 13)} ${TYNAME[p.ty] || "Place"}</span>${dateBadge(p, R)}</div><h1>${esc(p.n)}</h1><div class="ploc">${SV(IC.pin, 14)} ${esc(p.area)}, Hokkaido${p.approx ? " · map pin approximate" : ""}</div></div></div>
+  ${p.credit ? `<div class="credit">${esc(p.credit)}</div>` : ""}
+  ${glance(p)}
   <div class="pgrid"><div class="pmain">
-  <div class="pad"><div class="badges"><span class="badge" style="color:${TYCOL[p.ty]}">${SV(IC[p.ty], 13)} ${TYNAME[p.ty]}</span>${dateBadge(p, R)}</div><h1>${esc(p.n)}</h1><div class="loc">${esc(p.area)}, Hokkaido${p.approx ? " · map pin is approximate" : ""}</div>
-  <p class="big">${esc(p.why)}</p>
-  ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">From our guide <a href="${gurl(ot.src)}" target="_blank" rel="noopener">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}</div>
-  <div class="grp">In our guides</div>
+  <p class="lead">${esc(p.intro || p.why)}</p>
+  ${(p.hl || []).length ? `<ul class="hl">${p.hl.map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
+  ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">From our guide <a href="${gurl(ot.src)}" target="_blank" rel="noopener">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
+  ${availBlock(p)}
+  <div class="grp">Read it in our guides</div>
   ${G.start.length ? `<div class="sub2">Start here</div><div class="glist">${G.start.map(m => glink(...m)).join("")}</div>` : ""}
   ${G.get.length ? `<div class="sub2">How to get there</div><div class="glist">${G.get.slice(0, 2).map(m => glink(...m)).join("")}</div>` : ""}
   ${G.day.length ? `<div class="sub2">Make it a day</div><div class="glist">${G.day.slice(0, 2).map(m => glink(...m)).join("")}</div>` : ""}
-  ${p.mentions.length > 3 ? `<details class="all"><summary>View all ${p.mentions.length} guides that mention it</summary><div class="glist">${p.mentions.map(m => glink(...m)).join("")}</div></details>` : ""}
+  ${p.mentions.length > 3 ? `<details class="all"><summary>All ${p.mentions.length} guides that mention it</summary><div class="glist">${p.mentions.map(m => glink(...m)).join("")}</div></details>` : ""}
   </div><aside class="paside">
+  <div class="btns">${heart("places", id, "pri", 1)}${p.ll ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a>` : ""}</div>
   <div class="kv">${acc ? `<div><b>Getting there</b><span>${accSt ? `<strong>${esc(accSt)}</strong> · ` : ""}${esc(acc[1])}</span></div>` : ""}
-   ${myT ? `<div><b>From ${esc(stName(T.st))}</b><span>${fmtMin(myT[0])} one way · ${esc(myT[1])}</span></div>` : ""}
-   ${p.t ? `<div><b>From Sapporo</b><span>${fmtMin(p.t)} one way · ${esc(p.tt || "")}</span></div>` : ""}
-   <div><b>Visit</b><span>${esc(p.v)}</span></div><div><b>When</b><span>${esc(p.season)}</span></div>${(p.closed || []).map(c => `<div><b>Closed</b><span>${fmtRange(day0(c[0]), day0(c[1]))}</span></div>`).join("")}<div><b>Access</b><span>${p.car ? "Car needed" : "Train / bus, no car needed"}</span></div></div>
-  <p class="note p0">Closest station on the map: ${esc(stName(ns[0]))}, ${fmtKm(ns[1])} in a straight line${acc && acc[0] && acc[0] !== ns[0] ? " (not the one to use)" : ""}.</p>
-  <div class="btns">${heart("places", id, "pri", 1)}<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a></div>
-  ${(nearFood.length || nearSee.length || getG) ? `<div class="grp">Build around this place</div><div class="build">
+   ${p.t && p.kind !== "station" ? `<div><b>From Sapporo</b><span>${fmtMin(p.t)} one way · ${esc(p.tt || "")}</span></div>` : ""}
+   <div><b>Access</b><span>${p.car ? "Car or tour needed" : "Train / bus / walk, no car needed"}</span></div>
+   ${ns && !acc ? `<div><b>Nearest station</b><span>${esc(stName(ns[0]))}, ${fmtKm(ns[1])} (straight line)</span></div>` : ""}
+   ${!p.ll ? `<div><b>Map</b><span>Location still being verified</span></div>` : ""}</div>
+  ${p.ll ? `<div class="mini side"><div id="pMap" class="fill"></div></div>` : ""}
+  ${(nearFood.length || nearSee.length || getG) ? `<div class="grp">Build around it</div><div class="build">
    ${getG ? `<a href="${gurl(getG[0], getG[1])}" target="_blank" rel="noopener"><b>How to get there</b><span>${esc(shortT(getG[0]))}</span></a>` : ""}
-   ${nearFood.length ? `<a href="#/map?p=${id}&ty=food"><b>Food nearby</b><span>${nearFood.map(x => esc(x.n)).join(" · ")}</span></a>` : ""}
-   ${nearSee.length ? `<a href="#/map?p=${id}"><b>Also within 3 km</b><span>${nearSee.map(x => esc(x.n)).join(" · ")}</span></a>` : ""}</div>` : ""}
-  <div class="grp">What's around here?</div><div class="chips" id="rad">${[0.5, 1, 3, 5, 10, 30].map(r => `<button data-r="${r}" class="${r === 5 ? "on" : ""}">${r < 1 ? "500 m" : r + " km"}</button>`).join("")}</div><div id="near"></div>
-  <p class="note">Straight-line distances, not walking or driving routes.</p></aside></div>
-  ${withImg(sim).length ? `<section class="sec"><div class="sh2"><h2>Similar places</h2></div>${row(withImg(sim).map(x => card(x)).join(""))}</section>` : ""}`;
-  const near = r => { const n = D.places.filter(x => x.id !== id).map(x => [x, km(p.ll, x.ll)]).filter(x => x[1] <= r).sort((a, b) => a[1] - b[1]); $("#near").innerHTML = n.length ? n.map(([x, d]) => lrow(x, (d < 0.06 ? "Same place" : fmtKm(d) + " away") + " · " + x.v)).join("") : `<div class="empty">Nothing else from our guides within ${r < 1 ? "500 m" : r + " km"} yet.</div>`; $$("#rad button").forEach(b => b.classList.toggle("on", +b.dataset.r === r)) };
-  $$("#rad button").forEach(b => b.onclick = () => near(+b.dataset.r)); near(5);
+   ${nearFood.length ? `<a href="#/map?p=${id}&ty=food"><b>Eat nearby</b><span>${nearFood.slice(0, 4).map(x => esc(x.n)).join(" · ")}</span></a>` : ""}
+   ${nearSee.length ? `<a href="#/map?p=${id}"><b>Also within 2 km</b><span>${nearSee.slice(0, 5).map(x => esc(x.n)).join(" · ")}</span></a>` : ""}</div>` : ""}
+  ${p.ll ? `<div class="grp">Closest from our guides</div>${nearAll.filter(x => x[0].kind !== "station").slice(0, 4).map(([x, d]) => lrow(x, (d < 0.06 ? "Same place" : fmtKm(d) + " away") + " · " + x.v, R)).join("")}<p class="note">Straight-line distances.</p>` : ""}
+  </aside></div>
+  ${sim.length ? `<section class="sec"><div class="sh2"><h2>You might also like</h2></div>${row(sim.map(x => card(x, null, false, R)).join(""))}</section>` : ""}`;
+  if (p.ll) miniMap("pMap", [p].concat(nearAll.filter(x => x[1] <= 3 && x[0].kind !== "station").slice(0, 8).map(x => x[0])));
 }
 
 // ---------- EXPLORE ----------
@@ -294,12 +367,13 @@ function exOpts(q) { const T = trip(); return { from: q.get("from") || T.st || "
 function exploreResults(o) {
   const from = o.from || "st-sapporo", av = o.time ? +o.time : 0, R = whenRange(o.when); const res = { ok: [], tight: [], near: [], unv: [], no: [], off: [] };
   for (const p of D.places) {
-    const e = evInfo(p); if (e && e.st === "past") continue;
+    if (!p.ll || p.kind === "station" || p.kind === "stay") continue;
+    const e = evInfo(p); if (e && e.isEvent && e.st === "past") continue;
     if (o.area && AREA_OF(p) !== o.area) continue;
     if (o.i.length && !o.i.some(i => p.tags.includes(i) || p.ty === i)) continue;
     if (o.how === "transit" && p.car) continue;
     const a = avail(p, R); if (a === "off") { res.off.push([p, 0]); continue }
-    if (!R && e && e.st === "ahead") { res.off.push([p, 0]); continue }
+    if (!R && p.av && (p.av.kind === "event" || p.av.kind === "experience") && p.av.open && dayStatus(p, TODAY) === "closed") { res.off.push([p, 0]); continue }
     const d = km(startLL(from), p.ll), vis = VISIT(p.v), t = timeFrom(p, from);
     if (o.how === "walk" && d > 2.5) continue;
     if (!av || av === 9999) { (t ? res.ok : d < 3 ? res.near : res.unv).push([p, d]); continue }
@@ -309,11 +383,12 @@ function exploreResults(o) {
     else if (2 * (d / 80 * 60) + vis > av) res.no.push([p, d]);
     else res.unv.push([p, d]);
   }
-  const byT = (a, b) => ((timeFrom(a[0], from) || [999])[0]) - ((timeFrom(b[0], from) || [999])[0]);
-  res.ok.sort(byT); res.tight.sort(byT); res.near.sort((a, b) => a[1] - b[1]); res.unv.sort((a, b) => a[1] - b[1]);
+  const vr = p => (R && avail(p, R) === "unv" ? 25 : 0) + (R && avail(p, R) === "part" ? 10 : 0) + prefScore(p);
+  const byT = (a, b) => ((timeFrom(a[0], from) || [999])[0] + vr(a[0])) - ((timeFrom(b[0], from) || [999])[0] + vr(b[0]));
+  res.ok.sort(byT); res.tight.sort(byT); res.near.sort((a, b) => a[1] * 10 + vr(a[0]) - b[1] * 10 - vr(b[0])); res.unv.sort((a, b) => a[1] + vr(a[0]) - b[1] - vr(b[0]));
   return res;
 }
-const exSummary = o => [o.from ? START[o.from] : "Sapporo Station", whenLabel(o.when), TL[o.time] || "Any length", HL[o.how] || "Any transport", o.area ? AREAS[o.area] : "", o.i.length ? o.i.length + " interests" : ""].filter(Boolean).join(" · ");
+const exSummary = o => ["From " + (o.from ? START[o.from] : "Sapporo"), whenLabel(o.when), TL[o.time] || "Any length", HL[o.how] || "Any transport", o.area ? AREAS[o.area] : "", o.i.length ? o.i.length + " interests" : ""].filter(Boolean).join(" · ");
 function explore() {
   const q = qs(); const o = exOpts(q); const view = q.get("v") || "cards", go = q.get("go");
   window.__set = (k, v) => { const n = qs(); if (v) n.set(k, v); else n.delete(k); if (k === "from" && v) setTrip({ st: v }); location.hash = "#/explore?" + n.toString() };
@@ -326,19 +401,19 @@ function explore() {
     const totTxt = x => { const t = timeFrom(x[0], from); return x[2] ? `${fmtMin(t[0])} each way · ${fmtMin(x[2])} in total` : (t ? fmtMin(t[0]) + " one way" : "") };
     const plain = s => s.replace(/<[^>]+>/g, "").trim();
     const sec = (title, arr, note, mk) => arr.length ? `<div class="grp">${title} (${arr.length})</div>${note ? `<p class="note">${note}</p>` : ""}${view === "list" ? arr.map(x => lrow(x[0], plain(mk(x)), R)).join("") : `<div class="list">${arr.filter(x => x[0].img).map(x => `<div class="tw">${mk(x) ? `<div class="tot">${mk(x)}</div>` : ""}${card(x[0], from, false, R)}</div>`).join("")}</div>${arr.filter(x => !x[0].img).map(x => lrow(x[0], plain(mk(x)), R)).join("")}`}` : "";
-    html += sec(`<span class="lvl g"></span>Comfortable`, res.ok, av && av < 9999 ? `Fits ${fmtMin(av)} with at least an hour to spare for waiting and changes.` : `Checked travel times from ${esc(stName(from))}.`, totTxt);
+    html += sec(`<span class="lvl g"></span>Comfortable`, res.ok, av && av < 9999 ? `Fits ${fmtMin(av)} with at least an hour to spare for waiting and changes.` : `Checked travel times from ${esc(cityName(from))}.`, totTxt);
     html += sec(`<span class="lvl o"></span>Possible but tight`, res.tight, `Fits on paper, with under an hour to spare: plan around the timetable.`, x => `${SV(IC.warn, 13)} ${totTxt(x)} · tight for ${fmtMin(av)}`);
-    html += sec(`Close to ${esc(stName(from))}`, res.near, `Within 3 km in a straight line. Walking time not checked.`, x => fmtKm(x[1]) + " straight line · " + x[0].v);
-    html += sec(`<span class="lvl w"></span>Travel time not checked`, res.unv, `No checked journey time from ${esc(stName(from))} yet${o.how === "drive" ? " (driving times aren't in our guides yet)" : ""}. Shown by straight-line distance.`, x => fmtKm(x[1]) + " straight line · " + x[0].v);
+    html += sec(`Close to ${esc(cityName(from))}`, res.near, `Within 3 km in a straight line. Walking time not checked.`, x => fmtKm(x[1]) + " straight line · " + x[0].v);
+    html += sec(`<span class="lvl w"></span>Travel time not checked`, res.unv, `No checked journey time from ${esc(cityName(from))} yet${o.how === "drive" ? " (driving times aren't in our guides yet)" : ""}. Shown by straight-line distance.`, x => fmtKm(x[1]) + " straight line · " + x[0].v);
     if (res.no.length) html += `<details class="all"><summary>Doesn't fit this time (${res.no.length})</summary><p class="note p0">Checked travel times, or too far even at 80 km/h in a straight line.</p>${res.no.map(x => lrow(x[0], (timeFrom(x[0], from) ? fmtMin(timeFrom(x[0], from)[0]) + " each way · " : fmtKm(x[1]) + " away · ") + x[0].v)).join("")}</details>`;
     if (res.off.length) html += `<details class="all"><summary>${R ? "Not on your dates" : "Later in the season"} (${res.off.length})</summary>${res.off.map(x => lrow(x[0], x[0].area + " · " + x[0].v, R)).join("")}</details>`;
-    if (R) html += `<p class="note">Dates are checked for events and for closures our guides list. Other places: check opening days before you go.</p>`;
+    if (R) html += `<p class="note">Every place uses the same opening data: seasons, closed days and weekly closures from our guides. “Opening not verified” means our guide doesn't list its days yet.</p>`;
     if (!res.ok.length && !res.tight.length && !res.near.length && !res.unv.length) html += `<div class="empty">Nothing matches all of that. Try more time, another date, or remove an interest.</div>`;
     V().innerHTML = html; return;
   }
   const W = { flex: "Flexible", today: "Today", tomorrow: "Tomorrow", weekend: "This weekend" }; if (trip().d1) W.trip = "My trip dates";
   V().innerHTML = `<div class="pad narrow"><h1>Explore</h1><p class="loc">Answer what you like, skip the rest.${trip().st ? " Filled in from your trip." : ""}</p></div>
-  <div class="q narrow"><h3>Where are you starting from?</h3><div class="chips wrap">${Object.entries(START).map(([k, n]) => chip("from", k, n, o.from === k)).join("")}</div>
+  <div class="q narrow"><h3>Which city are you starting from?</h3><div class="chips wrap">${Object.entries(START).map(([k, n]) => chip("from", k, n, o.from === k)).join("")}</div>
   <h3>When are you visiting?</h3><div class="chips wrap">${Object.entries(W).map(([v, n]) => chip("when", v, n, o.when === v)).join("")}<label class="dpick ${o.when.startsWith("d:") ? "on" : ""}">${SV(IC.cal, 14)} <input type="date" min="${iso(TODAY)}" value="${o.when.startsWith("d:") ? o.when.slice(2) : ""}" onchange="__set('when','d:'+this.value)"></label></div>
   <h3>How much time do you have in total?</h3><div class="chips wrap">${Object.entries(TL).map(([v, n]) => chip("time", v, n, o.time === v)).join("")}</div>
   <h3>How are you travelling?</h3><div class="chips wrap">${Object.entries(HL).map(([v, n]) => chip("how", v, n, o.how === v)).join("")}</div>
@@ -349,49 +424,97 @@ function explore() {
 
 // ---------- SEARCH (intent first) ----------
 const REG = [["Hokkaido", /\b(hokkaido|sapporo|otaru|hakodate|biei|furano|asahikawa|niseko|noboribetsu|jozankei|chitose|tomamu|sounkyo|abashiri|yoichi|shikotsu|teine|moiwa|susukino|odori)\b/], ["Tokyo", /\b(tokyo|shibuya|shinjuku|asakusa|ueno|ginza|akihabara|narita|haneda)\b/], ["Osaka", /\b(osaka|namba|umeda|dotonbori|shinsaibashi|kansai|usj)\b/], ["Kyoto", /\b(kyoto|arashiyama|gion|fushimi)\b/], ["Fukuoka", /\b(fukuoka|hakata|tenjin)\b/], ["Nara", /\bnara\b/], ["Hiroshima", /\b(hiroshima|miyajima)\b/], ["Nagoya", /\bnagoya\b/], ["Okinawa", /\b(okinawa|naha)\b/], ["Kobe", /\bkobe\b/]];
-const AREA_WORDS = { sapporo: "Sapporo", otaru: "Otaru", yoichi: "Yoichi", biei: "Biei", furano: "Furano", asahikawa: "Asahikawa", sounkyo: "Sounkyo", noboribetsu: "Noboribetsu", jozankei: "Jozankei", hakodate: "Hakodate", niseko: "Niseko", tomamu: "Tomamu", abashiri: "Abashiri", shikotsu: "Lake Shikotsu", matsumae: "Matsumae" };
-const ORIGIN = { sapporo: "st-sapporo", otaru: "st-otaru", asahikawa: "st-asahikawa", hakodate: "st-hakodate", chitose: "st-chitose", airport: "st-chitose" };
+const AREA_WORDS = { sapporo: "Sapporo", otaru: "Otaru", yoichi: "Yoichi", biei: "Biei", furano: "Furano", asahikawa: "Asahikawa", sounkyo: "Sounkyo", noboribetsu: "Noboribetsu", jozankei: "Jozankei", hakodate: "Hakodate", niseko: "Niseko", tomamu: "Tomamu", abashiri: "Abashiri", shikotsu: "Lake Shikotsu", matsumae: "Matsumae", susukino: "Sapporo" };
+const ORIGIN = { sapporo: "st-sapporo", otaru: "st-otaru", asahikawa: "st-asahikawa", hakodate: "st-hakodate", chitose: "st-chitose", airport: "st-chitose", yoichi: "st-yoichi", susukino: "st-susukino", biei: "st-biei", furano: "st-furano", noboribetsu: "st-noboribetsu" };
+// verified one-direction route facts from our guides; reverse directions are NOT inferred
+const LOC = { airport: "chitose", "new chitose": "chitose", "new chitose airport": "chitose", chitose: "chitose", "the airport": "chitose", sapporo: "sapporo", "sapporo station": "sapporo", otaru: "otaru", "otaru station": "otaru", hakodate: "hakodate", asahikawa: "asahikawa", furano: "furano", jozankei: "jozankei", noboribetsu: "noboribetsu", niseko: "niseko", yoichi: "yoichi", "hell valley": "noboribetsu" };
+const LOCN = { chitose: "New Chitose Airport", sapporo: "Sapporo", otaru: "Otaru", hakodate: "Hakodate", asahikawa: "Asahikawa", furano: "Furano", jozankei: "Jozankei", noboribetsu: "Noboribetsu", niseko: "Niseko", yoichi: "Yoichi" };
+const ROUTES = [
+  { a: "chitose", b: "sapporo", facts: ["JR Rapid Airport to Sapporo, about 37 minutes, ¥1,230; car 4 is the reserved u-seat (+¥1,000)", "Airport bus: no reservations; pay when you get off", "Late arrivals: the airport onsen is open all night"], g: "new-chitose-airport-to-sapporo", sid: "h-get" },
+  { a: "sapporo", b: "chitose", facts: ["Airport train from Sapporo Station: 33 minutes at the fastest, six an hour 9:00–16:00", "Suica accepted; reserved seats in car 4 only"], g: "sapporo-where-to-stay-first-trip", sid: "h-a", also: ["new-chitose-airport-before-your-flight-home", "sapporo-station-which-exit"] },
+  { a: "sapporo", b: "otaru", facts: ["JR Rapid Airport about 41 minutes, a local about 46, both ¥800", "Sit on the right for Ishikari Bay", "Highway bus Kosoku Otaru from Sapporo Ekimae stop 1: ¥730, about an hour"], g: "otaru-from-sapporo-half-day-or-overnight", sid: "h-get" },
+  { a: "otaru", b: "sapporo", facts: ["JR back to Sapporo, ¥800: 21:16 → 22:03 on our Saturday 6 Feb 2027 sample", "Last train 23:08 → 23:53 on that sample", "Coming back, sit on the left for the bay"], g: "otaru-snow-light-path-2027", sid: "h-numbers", also: ["otaru-from-sapporo-half-day-or-overnight"], place: "otaru-station" },
+  { a: "sapporo", b: "hakodate", facts: ["Limited express Hokuto: 3 hours 29 at best, ¥9,770, every seat reserved"], g: "sapporo-to-hakodate-hokuto", sid: "h-train" },
+  { a: "sapporo", b: "asahikawa", facts: ["Lilac or Kamui limited express about 85 minutes, ¥5,440 with a reserved seat", "Kosoku Asahikawa highway bus about 2h05, ¥2,500"], g: "sapporo-extra-day-otaru-jozankei-asahikawa", sid: "h-asa" },
+  { a: "sapporo", b: "jozankei", facts: ["Kappa Liner bus about 1 hour; reservations close at 17:00 the day before"], g: "sapporo-station-to-jozankei-onsen-bus", sid: "h-kappa" },
+  { a: "sapporo", b: "noboribetsu", facts: ["JR Hokuto + Donan bus: 08:43 → about 10:39 in our sample", "Highway bus Onsen-go: online reservation only, ¥3,800 each way December–March"], g: "noboribetsu-onsen-from-sapporo-day-trip-or-night", sid: "h-train" },
+  { a: "otaru", b: "yoichi", facts: ["JR Hakodate Main Line local, about 30 minutes", "Backup bus from Otaru Ekimae, about 40 minutes", "Few trains: look up your return first"], g: "yoichi-whisky-distillery-from-otaru", sid: "h-train", place: "yoichi-station" },
+  { a: "chitose", b: "furano", facts: ["Bus Gori Liner direct, about 2h30, ¥5,000", "Train with two changes: about 3h30, ¥5,660"], g: "new-chitose-airport-to-furano-winter", sid: "h-bus" },
+  { a: "chitose", b: "niseko", facts: ["Reserved ski bus to Hirafu, about 3½ hours, ¥6,000, 12 Dec–22 Mar", "The English booking form closes at noon the day before"], g: "niseko-first-ski-trip-from-new-chitose", sid: "h-bus" },
+];
+function parseRoute(l) {
+  const keys = Object.keys(LOC).sort((a, b) => b.length - a.length).map(k => k.replace(/ /g, "\\s+")).join("|");
+  const m = l.match(new RegExp("(?:from\\s+)?\\b(" + keys + ")\\b(?:\\s+station)?\\s+(?:to|→|->)\\s+(?:the\\s+)?\\b(" + keys + ")\\b"));
+  if (m) return [LOC[m[1].replace(/\s+/g, " ")], LOC[m[2].replace(/\s+/g, " ")]];
+  return null;
+}
 function parseQ(q) {
-  const l = " " + q.toLowerCase().replace(/[’']/g, "'") + " "; const c = { region: null, area: null, from: null, it: new Set(), cond: [], place: null };
+  const l = " " + q.toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, " ") + " "; const c = { region: null, area: null, from: null, it: new Set(), cond: [], place: null, near: null, route: parseRoute(l) };
   for (const [r, re] of REG) if (re.test(l)) { c.region = r; break }
+  if (c.route) { c.it.add("transport"); c.region = c.region || "Hokkaido"; return c }
   const aw = Object.keys(AREA_WORDS).filter(w => new RegExp("\\b" + w + "\\b").test(l));
-  let best = null; for (const p of D.places) { for (const a of [p.n, ...(p.al || [])]) { const x = a.toLowerCase().replace(/ \(.*\)/, ""); if (x.length > 3 && l.includes(x) && (!best || x.length > best[1])) best = [p, x.length] } } c.place = best && best[0];
-  const GENERIC = /^(food|market|markets|onsen|kids|snow|park|parks|museum|night|view|views|trip|days|hotel|hotels|winter|summer|things|places|activities|free|lights|festival|without)$/;
-  if (!c.place) { const toks = l.trim().split(/\s+/).filter(t => t.length > 3 && !AREA_WORDS[t] && !GENERIC.test(t)); if (toks.length && toks.length <= 2) for (const p of D.places) { const n = p.n.toLowerCase(); if (toks.every(t => n.includes(t))) { c.place = p; break } } }
-  if (/\b(airport|how to get|get to|getting (to|from|around)|train|bus|jr|subway|transfer|ferry|shinkansen|limousine|taxi|ic card|suica|luggage)\b/.test(l) || (/\b\w+ to \w+\b/.test(l) && /\bto (sapporo|otaru|hakodate|asahikawa|furano|niseko|tokyo|osaka|kyoto)\b/.test(l))) c.it.add("transport");
+  let best = null; for (const p of D.places) { for (const a of [p.n, ...(p.al || [])]) { const x = a.toLowerCase().replace(/ \(.*\)/, ""); if (x.length > 3 && l.includes(x) && (!best || x.length > best[1])) best = [p, x.length] } }
+  const nm = l.match(/\b(?:near|around|nearby|close to|walking distance (?:of|from)|walk from)\s+(?:the\s+)?([a-z' -]+?)(?:\s+station)?\s*$/) || l.match(/\b(?:near|around|close to)\s+(?:the\s+)?([a-z' -]+?)(?:\s+station)?\s+(?:with|for|without|in)\b/);
+  if (nm) { const w = nm[1].trim(); const st = ORIGIN[w]; if (st) c.near = { ll: startLL(st), name: stName(st), st } ; else { const p = D.places.find(p => p.ll && [p.n, ...(p.al || [])].some(a => a.toLowerCase() === w || a.toLowerCase().startsWith(w + " ") || w.startsWith(a.toLowerCase()))); if (p) c.near = { ll: p.ll, name: p.n, pid: p.id } } }
+  if (c.near && best && c.near.pid === best[0].id) best = null;
+  if (c.near && best && best[0].kind === "station") best = null;
+  c.place = best && best[0];
+  const GENERIC = /^(food|market|markets|onsen|kids|snow|park|parks|museum|night|view|views|trip|days|hotel|hotels|winter|summer|things|places|activities|free|lights|festival|without|breakfast|lunch|dinner|near|station)$/;
+  if (!c.place && !c.near) { const toks = l.trim().split(/\s+/).filter(t => t.length > 3 && !AREA_WORDS[t] && !GENERIC.test(t)); if (toks.length && toks.length <= 2) for (const p of D.places) { const n = p.n.toLowerCase(); if (toks.every(t => n.includes(t))) { c.place = p; break } } }
+  if (/\b(airport|how to get|get to|getting (to|from|around)|train|bus|jr|subway|transfer|ferry|shinkansen|limousine|taxi|ic card|suica|luggage)\b/.test(l)) c.it.add("transport");
   if (/(where to stay|stay in|staying in|hotel|hotels|ryokan|accommodation|where should i stay|area to stay)/.test(l)) c.it.add("stay");
   if ((/\b\d+\s*(?:-|to|or)?\s*\d*\s*(day|days|night|nights)\b/.test(l) && !/day trip/.test(l)) || /itinerary|how many days|route/.test(l)) c.it.add("itinerary");
   if (/(worth it|worth\b|\bvs\b|versus|which (one|pass|ticket)|\bpass\b|or not)/.test(l)) c.it.add("compare");
   if (/(day trip|day-trip|half day|one day|1 day)/.test(l)) c.it.add("daytrip");
-  if (/\b(near|around|nearby|close to|things to do)\b/.test(l)) c.it.add("nearby");
-  const fromM = l.match(/\bfrom (sapporo|otaru|asahikawa|hakodate|chitose|the airport|airport)\b/) || l.match(/\b(sapporo|otaru|asahikawa|hakodate) (?=day trip|half day)/) || (c.it.has("nearby") && l.match(/\b(?:near|around) (sapporo|otaru|asahikawa|hakodate)\b/));
+  if (c.near || /\b(near|around|nearby|close to|things to do)\b/.test(l)) c.it.add("nearby");
+  const fromM = l.match(/\bfrom (sapporo|otaru|asahikawa|hakodate|chitose|the airport|airport)\b/) || l.match(/\b(sapporo|otaru|asahikawa|hakodate) (?=day trip|half day)/);
   if (fromM && !c.it.has("transport")) c.from = ORIGIN[fromM[1].replace("the ", "")];
-  if (!c.from && (c.it.has("daytrip") || c.it.has("nearby")) && c.region === "Hokkaido" && trip().st && !aw.length) c.from = trip().st;
-  if (aw.length && !c.from) c.area = AREA_WORDS[aw[0]];
+  if (!c.from && !c.near && c.it.has("daytrip") && c.region === "Hokkaido" && trip().st && !aw.length) c.from = trip().st;
+  if (aw.length && !c.from && !c.near) c.area = AREA_WORDS[aw[0]];
   if (/(without (a )?car|no car|car[- ]free|by train|public transport)/.test(l)) c.cond.push(["nocar", "No car"]);
   if (/(kid|child|family|families)/.test(l)) c.cond.push(["kids", "With kids"]);
   if (/(onsen|hot spring)/.test(l)) c.cond.push(["onsen", "Onsen"]);
   if (/(snow|sled|tubing)/.test(l)) c.cond.push(["snowplay", "Snow"]);
-  if (/(food|eat|market|seafood|breakfast|ramen|lamb|sushi|dinner|lunch)/.test(l)) { c.cond.push(["food", "Food"]); c.it.add("food") }
+  if (/(food|eat|market|seafood|breakfast|ramen|lamb|sushi|dinner|lunch|sweets|cafe|coffee)/.test(l)) { c.cond.push(["food", "Food"]); c.it.add("food") }
+  if (/\bbreakfast\b/.test(l)) c.breakfast = true;
   if (/\bfree\b/.test(l)) c.cond.push(["free", "Free"]);
   if (c.cond.some(x => ["kids", "onsen", "snowplay", "free"].includes(x[0]))) c.it.add("activity");
   if (c.place && !c.it.has("transport") && !c.it.has("stay")) c.it.add("place");
   return c;
 }
 const GK_FOR = { transport: "transport", stay: "stay", daytrip: "daytrip", food: "food", itinerary: "plan", activity: "todo", nearby: "todo" };
+function routeAnswer(rt) {
+  const [a, b] = rt; const exact = ROUTES.find(r => r.a === a && r.b === b), rev = ROUTES.find(r => r.a === b && r.b === a);
+  let h = "";
+  if (exact) {
+    const g = D.guides[exact.g] || {};
+    h += `<a class="answer route" href="${gurl(exact.g, exact.sid)}" target="_blank" rel="noopener">${g.img ? `<img src="${esc(g.img)}" alt="">` : ""}<div><span class="kick">${esc(LOCN[a])} → ${esc(LOCN[b])} · checked in our guide</span><h3>${esc(LOCN[a])} to ${esc(LOCN[b])}</h3><ul>${exact.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul><em>From: ${esc(shortT(exact.g))} ${SV(IC.arrow, 15)}</em></div></a>`;
+    if (exact.place && PL[exact.place]) h += `<div class="grp">Where you start</div>${lrow(PL[exact.place], PL[exact.place].why)}`;
+    const more = (exact.also || []).filter(s => D.guides[s]); if (more.length) h += `<div class="grp">More on this route</div><div class="glist">${more.map(s => glink(s)).join("")}</div>`;
+    if (rev) h += `<div class="grp">Going the other way</div><div class="glist">${glink(rev.g, rev.sid, "Getting there")}</div>`;
+  } else if (rev) {
+    h += `<div class="notice">${SV(IC.warn, 16)} <span>We've checked <b>${esc(LOCN[b])} → ${esc(LOCN[a])}</b>, not ${esc(LOCN[a])} → ${esc(LOCN[b])}. It's usually the same line in reverse, but times and fares for your direction aren't in our guide yet, so check the timetable.</span></div><div class="glist">${glink(rev.g, rev.sid, "Getting there")}</div>`;
+  }
+  return h;
+}
 function search() {
-  const q = decodeURIComponent((location.hash.split("q=")[1] || "")).trim(); const c = parseQ(q);
-  const STOP = ["the", "to", "in", "a", "an", "of", "and", "for", "from", "with", "what", "where", "how", "can", "do", "is", "my", "without", "no", "car", "day", "days", "trip", "near", "best", "things", "worth", "it", "get", "stay", "go"];
+  const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); const c = parseQ(q); const qsr = qs();
+  const STOP = ["the", "to", "in", "a", "an", "of", "and", "for", "from", "with", "what", "where", "how", "can", "do", "is", "my", "without", "no", "car", "day", "days", "trip", "near", "best", "things", "worth", "it", "get", "stay", "go", "station"];
   const toks = q.toLowerCase().split(/[^\w']+/).filter(t => t.length > 1 && !STOP.includes(t));
   const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; for (const t of toks) { if (title.includes(t)) s += 5; else if (txt.includes(t)) s += 2; else s -= 3 } return s };
-  let html = `<div class="narrow"><form class="search-in" onsubmit="location.hash='#/search?q='+encodeURIComponent(this.q.value);return false">${SV(IC.search, 18)}<input name="q" value="${esc(q)}" placeholder="Try: airport to Sapporo" ${q ? "" : "autofocus"}><button class="addb">Search</button></form>`;
-  if (!q) { html += `<div class="grp">Try</div><div class="intent">${["airport to Sapporo", "Sapporo food", "Sapporo day trip without car", "day trips from Otaru without a car", "Otaru Canal", "snow activities for kids", "Hokkaido 5 days", "Hokkaido rail pass worth it", "where to stay in Sapporo", "Osaka day trips"].map(x => `<a href="#/search?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>`; V().innerHTML = html; return }
+  const R = tripR();
+  let html = `<div class="narrow"><form class="search-in" onsubmit="location.hash='#/search?q='+encodeURIComponent(this.q.value);return false">${SV(IC.search, 18)}<input name="q" value="${esc(q)}" placeholder="Try: food near Otaru Station" ${q ? "" : "autofocus"}><button class="addb">Search</button></form>`;
+  if (!q) { html += `<div class="grp">Try</div><div class="intent">${["airport to Sapporo", "Sapporo to airport", "Otaru to Sapporo", "food near Otaru Station", "breakfast near Otaru Station", "Sapporo food", "day trips from Otaru without a car", "Otaru Canal", "snow activities for kids", "Hokkaido 5 days", "Hokkaido rail pass worth it", "where to stay in Osaka"].map(x => `<a href="#/search?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>`; V().innerHTML = html; return }
   const condTags = c.cond.map(x => x[0]); const it = c.it;
-  const chips = []; if (c.from) chips.push(SV(IC.station, 13) + " From " + stName(c.from)); else if (c.area) chips.push(SV(IC.pin, 13) + " " + c.area); else if (c.region) chips.push(SV(IC.pin, 13) + " " + c.region);
-  const IT = { transport: "Getting there", stay: "Where to stay", itinerary: "Trip length", compare: "Is it worth it", daytrip: "Day trip", place: "Place", nearby: "Nearby" };
-  [...it].filter(x => IT[x]).forEach(x => chips.push(IT[x])); c.cond.forEach(x => chips.push(x[1]));
+  const chips = [];
+  if (c.route) chips.push(SV(IC.arrow, 13) + " " + LOCN[c.route[0]] + " → " + LOCN[c.route[1]]);
+  else if (c.near) chips.push(SV(IC.pin, 13) + " Near " + c.near.name); else if (c.from) chips.push(SV(IC.pin, 13) + " From " + cityName(c.from)); else if (c.area) chips.push(SV(IC.pin, 13) + " " + c.area); else if (c.region) chips.push(SV(IC.pin, 13) + " " + c.region);
+  const IT = { transport: "Getting there", stay: "Where to stay", itinerary: "Trip length", compare: "Is it worth it", daytrip: "Day trip", place: "Place" };
+  [...it].filter(x => IT[x] && !(c.route && x === "transport")).forEach(x => chips.push(IT[x])); c.cond.forEach(x => chips.push(x[1]));
+  if (trip().with === "family" && !condTags.includes("kids")) chips.push("Family-first (your trip)");
   if (chips.length) html += `<div class="chips">${chips.map(x => `<span class="cchip">${x}</span>`).join("")}</div>`;
   html += `</div>`;
+  // ---- guides
   const regRe = c.region ? REG.find(r => r[0] === c.region)[1] : null;
   const inReg = (s, g) => !c.region || g.city === c.region || regRe.test(s.replace(/-/g, " "));
   const want = new Set([...it].map(x => GK_FOR[x]).filter(Boolean)); if (it.has("compare")) want.add("transport");
@@ -399,58 +522,111 @@ function search() {
   const gall = Object.entries(D.guides).filter(([s, g]) => inReg(s, g)).map(([s, g]) => [s, g, gscore(s, g)]).filter(x => x[2] > 0).sort((a, b) => b[2] - a[2]);
   const top = gall.length ? gall[0][2] : 0; const gIn = gall.filter(x => x[2] >= Math.min(top - 9, 6) || x[2] >= 10);
   const gOut = c.region ? Object.entries(D.guides).filter(([s, g]) => !inReg(s, g)).map(([s, g]) => [s, g, gscore(s, g)]).filter(x => x[2] >= 8).sort((a, b) => b[2] - a[2]) : [];
-  let pls = [], foodX = [], plTitle = "Recommended places", plNote = "";
-  const answerIntent = it.has("transport") || it.has("stay") || it.has("itinerary") || it.has("compare");
-  if ((!c.region || c.region === "Hokkaido") && (!answerIntent || c.place)) {
-    const from = c.from;
-    let cand = D.places.filter(p => (!evInfo(p) || evInfo(p).st !== "past"));
-    if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; cand = cand.filter(p => p.area === c.area || (sl && km(p.ll, sl) <= 12)) }
-    for (const t of condTags) cand = cand.filter(p => t === "nocar" ? !p.car : t === "food" ? (p.ty === "food" || p.tags.includes("food")) : (p.tags.includes(t) || p.ty === t));
-    if (it.has("daytrip") && from) cand = cand.filter(p => km(startLL(from), p.ll) > 3 && (timeFrom(p, from) ? timeFrom(p, from)[0] <= 150 : km(startLL(from), p.ll) <= 130));
-    if (!condTags.length && !c.area && !from && !it.has("daytrip") && !it.has("nearby")) cand = cand.filter(p => sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) > 0);
-    if (c.place && !condTags.length && !it.has("daytrip")) cand = cand.filter(p => p !== c.place && km(p.ll, c.place.ll) <= 3);
-    const key = p => { let k = 0; if (condTags.includes("food")) k += p.ty === "food" ? 0 : 500; if (from) { const t = timeFrom(p, from); k += t ? t[0] : 200 + km(startLL(from), p.ll) } else if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; k += sl ? km(p.ll, sl) : 0 } else k += -sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n); if (trip().with === "family" && p.tags.includes("kids")) k -= 5; return k };
-    pls = cand.sort((a, b) => key(a) - key(b));
-    if (condTags.includes("food")) { foodX = pls.filter(p => p.ty !== "food"); pls = pls.filter(p => p.ty === "food") }
-    if (from) { plTitle = it.has("daytrip") ? `Day trips from ${stName(from)}` : `From ${stName(from)}`; plNote = from === "st-sapporo" ? "Checked one-way times from Sapporo Station." : `Times shown only where our guides give them from ${stName(from)}; the rest by straight-line distance.` }
-    else if (c.area) plTitle = (condTags.includes("food") ? "Food in " : "Places in and around ") + c.area;
-    if (c.place) plTitle = "Also within 3 km";
-  }
-  const sub = p => { const from = c.from; if (from) { const t = timeFrom(p, from); const sn = stName(from).replace(" Station", ""); return (t ? fmtMin(t[0]) + " from " + sn : fmtKm(km(startLL(from), p.ll)) + " from " + sn + " · time not checked") + " · " + p.v } return p.area + " · " + TYNAME[p.ty] + " · " + p.v };
-  const plBlock = () => pls.length ? `<div class="grp">${esc(plTitle)} (${pls.length})</div>${plNote ? `<p class="note">${esc(plNote)}</p>` : ""}${pls.slice(0, 8).map(p => lrow(p, sub(p))).join("")}${pls.length > 8 ? `<details class="all"><summary>${pls.length - 8} more</summary>${pls.slice(8).map(p => lrow(p, sub(p))).join("")}</details>` : ""}` : "";
-  const fxBlock = () => foodX.length ? `<div class="grp">Food and drink experiences (${foodX.length})</div>${foodX.map(p => lrow(p, sub(p))).join("")}` : "";
   const gBlock = (skip = 0, title) => gIn.length > skip ? `<div class="grp">${title || "Guides" + (c.region ? " for " + c.region : "")} (${gIn.length - skip})</div><div class="glist">${gIn.slice(skip, skip + 6).map(([s]) => glink(s)).join("")}</div>${gIn.length > skip + 6 ? `<details class="all"><summary>Show ${gIn.length - skip - 6} more guides</summary><div class="glist">${gIn.slice(skip + 6, skip + 40).map(([s]) => glink(s)).join("")}</div></details>` : ""}` : "";
-  const cls = (!c.region || c.region === "Hokkaido") ? COLS.filter(x => !x.reel).map(x => [x, condTags.filter(t => ({ nocar: "nocar", kids: "kids", onsen: "relax", food: "eat", snowplay: "snow-no-ski" })[t] === x.id).length * 6 + (it.has("daytrip") && !c.from && ["nocar", "oneday"].includes(x.id) ? 6 : 0)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]) : [];
-  const clBlock = () => cls.length ? `<div class="grp">Collections</div>${row(cls.slice(0, 4).map(([x]) => tile(x)).join(""), "tiles")}` : "";
+  // ---- places
+  const candBase = () => { let cand = D.places.filter(p => (!evInfo(p) || evInfo(p).st !== "past" || !p.av || p.av.kind !== "event")); for (const t of condTags) cand = cand.filter(p => t === "nocar" ? !p.car : t === "food" ? (p.ty === "food" || p.tags.includes("food")) : (p.tags.includes(t) || p.ty === t)); if (c.breakfast) cand = cand.filter(p => p.tags.includes("breakfast") || /\b([5-7]:\d\d|from about 7:00)/.test((p.av && p.av.hours || "") + " " + p.why)); return cand.filter(p => !["station"].includes(p.kind) && (it.has("stay") || p.kind !== "stay")) };
+  const sub = (p, from) => { if (from) { const t = timeFrom(p, from); const sn = cityName(from); return (t ? fmtMin(t[0]) + " from " + sn : (p.ll ? fmtKm(km(startLL(from), p.ll)) + " from " + sn + " · time not checked" : "location being verified")) + " · " + p.v } return p.area + " · " + (TYNAME[p.ty] || "") + " · " + p.v };
+  const avOrder = p => (R ? { on: 0, part: 8, unv: 15, off: 60 }[avail(p, R)] || 0 : 0);
   let body = "";
-  if (c.place && !answerIntent && !condTags.length && !it.has("daytrip")) {
-    const p = c.place; body += `<div class="grp">Best match</div><div class="list one">${card(p)}</div><div class="grp">In our guides</div><div class="glist">${p.mentions.slice(0, 4).map(m => glink(...m)).join("")}</div>` + plBlock();
-  } else if (answerIntent) {
+  if (c.route) {
+    body += routeAnswer(c.route) || (gIn.length ? answerCard(gIn[0][0]) : "");
+    if (gIn.length) body += gBlock(0, "Other transport guides");
+  } else if (c.near) {
+    // nearby: honest radius, never filled with distant places
+    const def = (condTags.includes("food") || c.breakfast) ? 1 : 2; const r = +(qsr.get("r") || def);
+    const cand = candBase().filter(p => p.ll && (!c.place || p !== c.place) && (condTags.includes("food") || c.breakfast || !['food', 'stay'].includes(p.ty))).map(p => [p, km(c.near.ll, p.ll)]).sort((a, b) => (a[1] + prefScore(a[0]) / 60 + avOrder(a[0]) / 20) - (b[1] + prefScore(b[0]) / 60 + avOrder(b[0]) / 20));
+    const inR = cand.filter(x => x[1] <= r), further = cand.filter(x => x[1] > r && x[1] <= Math.max(r * 4, 8));
+    const base = "#/search?q=" + encodeURIComponent(q);
+    body += `<div class="radius"><span>${SV(IC.pin, 14)} Within <b>${r < 1 ? r * 1000 + " m" : r + " km"}</b> of ${esc(c.near.name)} · straight line</span><div class="chips">${[0.5, 1, 2, 5, 10].map(x => `<a class="${x === r ? "on" : ""}" href="${base}&r=${x}">${x < 1 ? "500 m" : x + " km"}</a>`).join("")}</div></div>`;
+    body += inR.length ? `<div class="grp">${inR.length === 1 ? "The one place within " + (r < 1 ? r * 1000 + " m" : r + " km") : inR.length + " places within " + (r < 1 ? r * 1000 + " m" : r + " km")}</div>${inR.map(([p, d]) => lrow(p, fmtKm(d) + " away · " + p.v + (p.av && p.av.hours ? " · " + p.av.hours.split(" (")[0] : ""), R)).join("")}` : `<div class="empty">Nothing from our guides within ${r < 1 ? r * 1000 + " m" : r + " km"} yet.</div>`;
+    if (further.length) body += `<details class="all"><summary>Further away (${further.length}), not walking distance</summary>${further.map(([p, d]) => lrow(p, fmtKm(d) + " away · " + p.v, R)).join("")}</details>`;
+    body += `<div class="btns pad0"><a href="#/map?p=${c.near.pid || ""}${c.near.st ? "&from=" + c.near.st : ""}">${SV(IC.map, 15)} See it on the map</a></div>`;
+    if (gIn.length) body += gBlock(0, "Guides that help here");
+  } else if (c.place && !(it.has("transport") || it.has("stay") || it.has("itinerary") || it.has("compare")) && !condTags.length && !it.has("daytrip")) {
+    const p = c.place; const near = D.places.filter(x => x !== p && x.ll && p.ll && x.kind !== "station" && km(x.ll, p.ll) <= 2).sort((a, b) => km(a.ll, p.ll) - km(b.ll, p.ll));
+    body += `<div class="grp">Best match</div><div class="list one">${card(p, null, false, R)}</div><div class="grp">In our guides</div><div class="glist">${p.mentions.slice(0, 4).map(m => glink(...m)).join("")}</div>${near.length ? `<div class="grp">Within 2 km of ${esc(p.n)}</div>${near.slice(0, 8).map(x => lrow(x, fmtKm(km(x.ll, p.ll)) + " away · " + x.v, R)).join("")}` : ""}`;
+  } else if (it.has("transport") || it.has("stay") || it.has("itinerary") || it.has("compare")) {
     if (gIn.length) body += answerCard(gIn[0][0]) + gBlock(1, "More guides on this");
-    if (pls.length && c.place) body += plBlock();
-  } else {
-    body += plBlock() + fxBlock() + clBlock() + gBlock();
-  }
-  if (gOut.length) body += `<details class="all"><summary>Similar in other regions (${gOut.length})</summary><div class="glist">${gOut.slice(0, 8).map(([s]) => glink(s)).join("")}</div></details>`;
+  } else if (!c.region || c.region === "Hokkaido") {
+    const from = c.from; let cand = candBase();
+    if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; cand = cand.filter(p => p.area === c.area || (sl && p.ll && km(p.ll, sl) <= 8)) }
+    if (it.has("daytrip") && from) cand = cand.filter(p => p.ll && km(startLL(from), p.ll) > 3 && (timeFrom(p, from) ? timeFrom(p, from)[0] <= 150 : km(startLL(from), p.ll) <= 130));
+    if (!condTags.length && !c.area && !from && !it.has("daytrip")) cand = cand.filter(p => sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) > 0);
+    const key = p => { let k = 0; if (condTags.includes("food")) k += p.ty === "food" ? 0 : 500; if (from) { const t = timeFrom(p, from); k += t ? t[0] : (p.ll ? 200 + km(startLL(from), p.ll) : 900) } else if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; k += sl && p.ll ? km(p.ll, sl) * 3 : 0 } else k += -sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n); return k + prefScore(p) + avOrder(p) * 3 };
+    let pls = cand.sort((a, b) => key(a) - key(b)); let fx = [];
+    if (condTags.includes("food")) { fx = pls.filter(p => p.ty !== "food"); pls = pls.filter(p => p.ty === "food") }
+    let title = from ? (it.has("daytrip") ? `Day trips from ${cityName(from)}` : `From ${cityName(from)}`) : c.area ? (condTags.includes("food") ? "Food in " : "Places in and around ") + c.area : "Recommended places";
+    const note = from ? (from === "st-sapporo" ? "Checked one-way times from Sapporo." : `Times only where our guides give them from ${cityName(from)}; the rest by straight-line distance.`) : "";
+    if (pls.length) body += `<div class="grp">${esc(title)} (${pls.length})</div>${note ? `<p class="note">${esc(note)}</p>` : ""}${pls.slice(0, 8).map(p => lrow(p, sub(p, from), R)).join("")}${pls.length > 8 ? `<details class="all"><summary>${pls.length - 8} more</summary>${pls.slice(8).map(p => lrow(p, sub(p, from), R)).join("")}</details>` : ""}`;
+    if (fx.length) body += `<div class="grp">Food and drink experiences (${fx.length})</div>${fx.map(p => lrow(p, sub(p, from), R)).join("")}`;
+    const cls = COLS.filter(x => !x.reel).map(x => [x, condTags.filter(t => ({ nocar: "nocar", kids: "kids", onsen: "relax", food: "eat", snowplay: "snow-no-ski" })[t] === x.id).length * 6 + (it.has("daytrip") && !from && ["nocar", "oneday"].includes(x.id) ? 6 : 0)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+    if (cls.length) body += `<div class="grp">Collections</div>${row(cls.slice(0, 4).map(([x]) => tile(x)).join(""), "tiles")}`;
+    body += gBlock();
+  } else body += gBlock();
+  if (gOut.length && !c.route && !c.near) body += `<details class="all"><summary>Similar in other regions (${gOut.length})</summary><div class="glist">${gOut.slice(0, 8).map(([s]) => glink(s)).join("")}</div></details>`;
   if (!body.trim()) body = `<div class="empty">Nothing matches “${esc(q)}” yet. Try fewer words, or <a class="lnk" href="#/explore">explore by interest</a>.</div>`;
-  html += `<div class="narrow">${body}<p class="note">Searching ${Object.keys(D.guides).length} guides and ${D.places.length} Hokkaido places (other regions: guides only, for now).</p></div>`;
+  html += `<div class="narrow">${body}<p class="note">Searching ${Object.keys(D.guides).length} guides and ${D.places.length} Hokkaido places, events and stations (other regions: guides only, for now).</p></div>`;
   V().innerHTML = html;
 }
 
 // ---------- DESTINATIONS ----------
+const HUBS = {
+  otaru: { city: "Otaru", st: "st-otaru", hero: "otaru-canal", back: ["otaru", "sapporo"], also: [["sapporo", "otaru"], ["otaru", "yoichi"]], intro: "41 minutes from Sapporo by train. Everything below is measured from Otaru Station and uses the same opening data as the rest of the site." },
+  sapporo: { city: "Sapporo", st: "st-sapporo", hero: "odori-park", back: ["sapporo", "chitose"], also: [["chitose", "sapporo"], ["sapporo", "otaru"]], intro: "Hokkaido's capital and the base for most day trips. Measured from Sapporo Station." },
+};
+function cityHub(key) {
+  const H = HUBS[key]; const q = qs(); const dsel = q.get("d") || iso(TODAY); const D0 = day0(dsel); const R1 = [D0, D0];
+  const st = startLL(H.st); const inCity = p => p.ll && (p.area === H.city || km(p.ll, st) <= 4);
+  const ps = D.places.filter(p => inCity(p) && p.kind !== "station");
+  const dist = p => km(p.ll, st); const open = p => dayStatus(p, D0) !== "closed" && !(p.av && p.av.kind === "event" && dayStatus(p, D0) !== "open");
+  const L = (arr, f) => arr.length ? arr.map(p => lrow(p, f ? f(p) : fmtKm(dist(p)) + " from the station · " + p.v, R1)).join("") : `<div class="empty">Nothing in our guides for this yet. <span class="gap">Content gap</span></div>`;
+  const hrs = p => (p.av && p.av.hours ? p.av.hours.split(" (")[0] : "Hours not verified");
+  const bfastAll = ps.filter(p => p.ty === "food" && (/\b([5-8]:\d\d)/.test((p.av && p.av.hours || "").split("–")[0]) || p.tags.includes("breakfast")) && dist(p) <= 1.5); const bfast = bfastAll.filter(open);
+  const walk = ps.filter(p => !["food", "stay"].includes(p.ty) && p.kind !== "event" && dist(p) <= 1.6 && open(p)).sort((a, b) => dist(a) - dist(b));
+  const kids = D.places.filter(p => p.ll && p.tags.includes("kids") && open(p) && (inCity(p) || timeFrom(p, H.st))).sort((a, b) => (timeFrom(a, H.st) || [dist(a) * 12])[0] - (timeFrom(b, H.st) || [dist(b) * 12])[0]);
+  const night = ps.filter(p => open(p) && (p.tags.includes("night") || p.tags.includes("romantic") || p.tags.includes("illumination")) && p.kind !== "stay");
+  const closed = ps.filter(p => p.av && p.av.status !== "unverified" && dayStatus(p, D0) === "closed" && !["stay", "event"].includes(p.kind));
+  const unv = ps.filter(p => p.av && p.av.status === "unverified" && p.kind !== "stay");
+  const resv = ps.filter(p => p.av && p.av.reserve).concat(D.places.filter(p => p.av && p.av.reserve && !inCity(p) && timeFrom(p, H.st))).filter((p, i, a) => a.indexOf(p) === i);
+  const combine = D.places.filter(p => p.ll && !inCity(p) && p.kind !== "station" && timeFrom(p, H.st)).sort((a, b) => timeFrom(a, H.st)[0] - timeFrom(b, H.st)[0]);
+  const eat = ps.filter(p => p.ty === "food" && open(p)).sort((a, b) => dist(a) - dist(b));
+  const stays = ps.filter(p => p.kind === "stay");
+  const evs = ps.filter(p => { const e = evInfo(p); return e && e.st !== "past" });
+  const Qs = [
+    ["breakfast", "Where can I have breakfast nearby?", bfast.length ? L(bfast, p => fmtKm(dist(p)) + " · opens " + hrs(p).split("–")[0]) : bfastAll.length ? `<div class="notice">${SV(IC.warn, 16)} <span>The breakfast places we've checked are closed on ${fmtD(D0)}: ${bfastAll.map(p => esc(p.n)).join(", ")}.</span></div>` : L([])],
+    ["walk", "What can I visit within walking distance?", L(walk) + `<p class="note">Straight-line distance from the station; walking times aren't in our guides yet.</p>`],
+    ["kids", "What can I do with children?", L(kids, p => (timeFrom(p, H.st) ? fmtMin(timeFrom(p, H.st)[0]) + " from the station" : fmtKm(dist(p)) + " from the station") + " · " + p.v)],
+    ["afternoon", "What's worth it this afternoon?", L(walk.filter(p => p.ph >= 2 || p.tags.includes("photo")).concat(eat.filter(p => p.tags.includes("sweets"))).slice(0, 6), p => hrs(p) + " · " + p.v) + `<p class="note">In winter it's dark by about 16:00: save the canal and the lamps for last.</p>`],
+    ["night", "What's worth staying for after sunset?", L(night, p => hrs(p) + " · " + p.v)],
+    ["closed", `Which places are closed on ${fmtD(D0)}?`, (closed.length ? L(closed, p => { const a = p.av; const c = (a.closed || []).find(c => D0 >= day0(c[0]) && (!c[1] || D0 <= day0(c[1]))); return c ? "Closed " + (c[1] ? fmtRange(day0(c[0]), day0(c[1])) : "from " + fmtD(day0(c[0]))) : (a.weekly || []).some(w => w[0] === D0.getDay()) ? "Closed " + WD[D0.getDay()] : a.open ? "Out of season (open " + a.open.map(o => fmtRange(day0(o[0]), day0(o[1]))).join(", ") + ")" : "Closed" }) : `<div class="empty">Nothing we've checked is closed on ${fmtD(D0)}.</div>`) + (unv.length ? `<p class="note">Not verified yet: ${unv.map(p => esc(p.n)).join(", ")}.</p>` : "")],
+    ["book", "What needs booking ahead?", L(resv, p => (p.av.reserve === "required" ? "Booking needed: " : "Book ahead: ") + (p.av.rnote || ""))],
+    ["back", key === "otaru" ? "How do I get back to Sapporo?" : "How do I get to the airport?", routeAnswer(H.back)],
+    ["combine", "What can I combine it with?", L(combine, p => fmtMin(timeFrom(p, H.st)[0]) + " from " + H.city + " · " + p.v) + H.also.map(r => routeAnswer(r) ? `<details class="all"><summary>${LOCN[r[0]]} → ${LOCN[r[1]]}</summary>${routeAnswer(r)}</details>` : "").join("")],
+  ];
+  const hp = PL[H.hero];
+  V().innerHTML = `<div class="hub">${hp && hp.img ? `<img src="${esc(hp.img)}" alt="">` : ""}<div class="hubin"><span class="kick">Destination · Hokkaido</span><h1>${H.city}</h1><div class="hs">${esc(H.intro)}</div></div></div>
+  <div class="narrow">${tripBar()}<div class="sumbar"><span>${SV(IC.cal, 15)} Showing ${fmtD(D0)}${dsel === iso(TODAY) ? " (today)" : ""}</span><label class="dpick">${SV(IC.cal, 14)} <input type="date" value="${dsel}" min="${iso(TODAY)}" onchange="location.hash='#/dest/${key}?d='+this.value"></label></div>
+  <div class="grp">Just arrived in ${H.city}?</div><div class="qnav">${Qs.map(([k, t]) => `<a href="javascript:void(0)" onclick="document.getElementById('q-${k}').scrollIntoView({behavior:'smooth'})">${esc(t)}</a>`).join("")}</div>
+  ${Qs.map(([k, t, h]) => `<section class="qsec" id="q-${k}"><h3>${esc(t)}</h3>${h}</section>`).join("")}
+  ${evs.length ? `<section class="qsec"><h3>Events in ${H.city}</h3>${L(evs, p => evInfo(p).txt + (evInfo(p).name ? " · " + evInfo(p).name : ""))}</section>` : ""}
+  ${eat.length ? `<section class="qsec"><h3>Where to eat</h3>${L(eat, p => fmtKm(dist(p)) + " · " + hrs(p))}</section>` : ""}
+  ${stays.length ? `<section class="qsec"><h3>Where to stay</h3>${L(stays, p => p.why)}</section>` : ""}
+  <div class="btns pad0"><a class="pri" href="#/map?from=${H.st}">${SV(IC.map, 15)} ${H.city} on the map</a><a href="#/explore?from=${H.st}&go=1">What fits my time</a></div></div>`;
+}
 function hub(slug) {
+  if (HUBS[slug]) return cityHub(slug);
   if (slug !== "hokkaido") return cityLite(slug);
   const hk = Object.entries(D.guides).filter(([, g]) => g.city === "Hokkaido");
   const firstG = ["sapporo-winter-things-i-wish-i-knew", "hokkaido-winter-3-5-or-7-days", "new-chitose-airport-to-sapporo", "sapporo-where-to-stay-first-trip", "hokkaido-without-a-car-in-winter"].filter(s => D.guides[s]);
   const day = withImg(D.places.filter(isDay)).sort((a, b) => a.t - b.t);
   const by = k => hk.filter(([s, g]) => g.k === k).map(([s]) => s);
-  const S = [["first", "First time"], ["season", "This winter"], ["day", "Day trips"], ["nocar", "No car"], ["kids", "Kids"], ["eat", "Food"], ["stay", "Stay"], ["move", "Getting around"]];
+  const S = [["first", "First time"], ["cities", "Cities"], ["season", "This winter"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food"], ["stay", "Stay"], ["move", "Getting around"]];
   V().innerHTML = `<div class="hub"><img src="${esc(PL["otaru-canal"].img)}" alt=""><div class="hubin"><span class="kick">Destination</span><h1>Hokkaido</h1><div class="hs">${hk.length} guides · ${D.places.length} places on the map</div></div></div>
   <div class="chips">${S.map(([a, n]) => `<button onclick="document.getElementById('${a}').scrollIntoView({behavior:'smooth'})">${n}</button>`).join("")}<a href="#/map">${SV(IC.map, 14)} Map</a></div>
   <section class="sec" id="first"><div class="sh2"><h2>First time in Hokkaido</h2><p class="sub">Start with these.</p></div><div class="glist">${firstG.map(s => glink(s)).join("")}</div></section>
+  <section class="sec" id="cities"><div class="sh2"><h2>City guides</h2><p class="sub">Arrived? Breakfast, what's walkable, what's closed today and how to get back.</p></div>${row(Object.entries(HUBS).map(([k, H]) => `<a class="tile dcard" href="#/dest/${k}"><img src="${esc(PL[H.hero].img)}" alt=""><span>${H.city}<small>${D.places.filter(p => p.area === H.city).length} places</small></span></a>`).join(""), "tiles")}</section>
   <section class="sec" id="season"><div class="sh2"><h2>Hokkaido this winter</h2></div>${row(withImg(D.places.filter(p => { const e = evInfo(p); return e && (e.st === "now" || e.st === "soon") })).map(p => card(p)).join(""))}</section>
-  <section class="sec" id="day"><div class="sh2"><h2>Day trips from Sapporo</h2><p class="sub">Sorted by checked travel time from Sapporo Station.</p></div>${row(day.map(p => card(p, "st-sapporo")).join(""))}</section>
-  <section class="sec" id="nocar"><div class="sh2"><h2>No car? No problem.</h2></div>${row(withImg(colPlaces(COL("nocar"))).map(p => card(p)).join(""))}</section>
+  <section class="sec" id="day"><div class="sh2"><h2>Day trips from Sapporo</h2><p class="sub">Sorted by checked travel time from Sapporo.</p></div>${row(day.map(p => card(p, "st-sapporo")).join(""))}</section>
   <section class="sec" id="kids"><div class="sh2"><h2>With kids</h2></div>${row(withImg(colPlaces(COL("kids"))).map(p => card(p)).join(""))}</section>
   <section class="sec" id="eat"><div class="sh2"><h2>Eat like a local</h2></div><div class="list">${colPlaces(COL("eat")).filter(p => p.img).map(p => card(p)).join("")}</div>${colPlaces(COL("eat")).filter(p => !p.img).map(p => lrow(p)).join("")}</section>
   <section class="sec" id="stay"><div class="sh2"><h2>Where to stay</h2></div><div class="glist">${by("stay").map(s => glink(s)).join("")}</div></section>
@@ -490,7 +666,7 @@ function plan() {
   V().innerHTML = `<div class="pad narrow"><span class="kick red">Hokkaido</span><h1>Plan your Hokkaido trip</h1><p class="loc">${done.length} of ${STEPS.length} done · tick each step when it's sorted</p><div class="prog"><i style="width:${done.length / STEPS.length * 100}%"></i></div></div>
   <div class="narrow">${tripBar() || `<a class="tripbar empty" href="#/trip">${SV(IC.bag, 16)}<span><b>Add your dates and station</b> so every step fits your trip</span><em>Add</em></a>`}
   ${STEPS.map(([k, t, ans, gs, col], i) => `<section class="step ${done.includes(k) ? "done" : ""}"><div class="sh"><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><button onclick="tick('${k}')">${done.includes(k) ? "Done ✓" : "Mark done"}</button></div>
-   ${k === "when" && R ? `<p class="ans mine">Your dates: <b>${fmtRange(R[0], R[1])}</b>. ${evs.length ? "On then: " + evs.map(p => `<a class="lnk" href="#/place/${p.id}">${esc(p.n)}</a>`).join(", ") + "." : "None of the events in our guides run on those dates."}</p>` : ""}
+   ${k === "when" && R ? `<p class="ans mine">Your dates: <b>${fmtRange(R[0], R[1])}</b>. ${evs.length ? "On then: " + evs.map(p => `<a class="lnk" href="#/place/${p.id}">${esc(p.n)}</a>`).join(", ") + "." : "None of the events in our guides run on those dates."}${(() => { const sv = saved().places.map(i => PL[i]).filter(Boolean); const off = sv.filter(p => avail(p, R) === "off"), part = sv.filter(p => avail(p, R) === "part"); return off.length || part.length ? `<br>${off.length ? "<b>Saved but closed then:</b> " + off.map(p => `<a class="lnk" href="#/place/${p.id}">${esc(p.n)}</a>`).join(", ") + ". " : ""}${part.length ? "<b>Open only part of your trip:</b> " + part.map(p => esc(p.n) + " (" + runTxt(availR(p, R).open) + ")").join(", ") + "." : ""}` : "" })()}</p>` : ""}
    <p class="ans">${esc(ans || (D.guides[gs[0]] || {}).c || "")}</p><div class="glist">${gs.filter(s => D.guides[s]).map(s => glink(s)).join("")}</div>${col ? `<a class="lnk sm" href="#/c/${col}">See the places: ${esc(COL(col).t)} ${SV(IC.arrow, 13)}</a>` : ""}</section>`).join("")}</div>`;
 }
 window.tick = k => { const d = store.get("planDone", []); const i = d.indexOf(k); i >= 0 ? d.splice(i, 1) : d.push(k); store.set("planDone", d); route() };
@@ -499,19 +675,20 @@ window.tick = k => { const d = store.get("planDone", []); const i = d.indexOf(k)
 function savedPage() {
   const s = saved(); const ps = s.places.map(i => PL[i]).filter(Boolean); const tab = qs().get("t") || "places"; const T = trip(); const st = T.st || "st-sapporo";
   const cols = store.get("cols", {});
-  const near = D.places.filter(p => !s.places.includes(p.id) && ps.some(x => km(x.ll, p.ll) <= 10));
+  const near = D.places.filter(p => p.ll && p.kind !== "station" && !s.places.includes(p.id) && ps.some(x => x.ll && km(x.ll, p.ll) <= 10));
   const tagc = {}; ps.forEach(p => p.tags.forEach(t => tagc[t] = (tagc[t] || 0) + 1)); const topT = Object.entries(tagc).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]);
   const like = D.places.filter(p => !s.places.includes(p.id) && !near.includes(p) && topT.some(t => p.tags.includes(t)));
-  const tsub = p => { const t = timeFrom(p, st); const sn = stName(st).replace(" Station", ""); return p.v + " · " + (t ? fmtMin(t[0]) + " from " + sn : fmtKm(km(startLL(st), p.ll)) + " from " + sn) };
-  let html = `<div class="pad narrow"><h1>My Japan</h1><p class="loc">Saved on this device · no account needed${T.st ? " · times from " + esc(stName(st)) : ""}</p></div>
+  const tsub = p => { const t = timeFrom(p, st); const sn = cityName(st); return p.v + " · " + (t ? fmtMin(t[0]) + " from " + sn : p.ll ? fmtKm(km(startLL(st), p.ll)) + " from " + sn : "location being verified") };
+  let html = `<div class="pad narrow"><h1>My Japan</h1><p class="loc">Saved on this device · no account needed${T.st ? " · times from " + esc(cityName(st)) : ""}</p></div>
   <div class="narrow"><div class="seg">${[["places", "Places " + ps.length], ["lists", "My lists"], ["recent", "Recent"]].map(([k, n]) => `<button class="${tab === k ? "on" : ""}" onclick="location.hash='#/saved?t=${k}'">${n}</button>`).join("")}</div>`;
   if (tab === "places") {
     if (!ps.length) html += `<div class="empty">Tap the heart on any place to keep it here. <a class="lnk" href="#/inspire">Get inspired</a></div>`;
     else {
+      const RR = tripR(); if (RR) { const off = ps.filter(p => avail(p, RR) === "off"), part = ps.filter(p => avail(p, RR) === "part"); if (off.length || part.length) html += `<div class="notice">${SV(IC.warn, 16)} <span>${off.length ? `<b>Closed for your whole trip:</b> ${off.map(p => esc(p.n)).join(", ")}. ` : ""}${part.length ? `<b>Open only some days:</b> ${part.map(p => esc(p.n) + " (" + runTxt(availR(p, RR).open) + ")").join(", ")}.` : ""} They stay saved.</span></div>` }
       html += `<div class="btns pad0"><a class="pri" href="#/map?saved=1">${SV(IC.map, 16)} My places on the map</a></div>`;
       const by = {}; ps.forEach(p => (by[p.area] = by[p.area] || []).push(p));
       for (const [a, l] of Object.entries(by)) html += `<div class="grp">${esc(a)} · ${l.length}</div>${l.map(p => lrow(p, tsub(p), T.d1 ? whenRange("trip") : null)).join("")}`;
-      const first = ps[0]; const fn = D.places.filter(x => x.id !== first.id && km(first.ll, x.ll) <= 3);
+      const first = ps.find(x => x.ll) || ps[0]; const fn = first.ll ? D.places.filter(x => x.id !== first.id && x.ll && x.kind !== "station" && km(first.ll, x.ll) <= 3) : [];
       if (fn.length) html += `<section class="sec"><div class="sh2"><h2>Build around ${esc(first.n)}</h2><p class="sub">Within 3 km, from our guides.</p></div>${fn.map(x => lrow(x, fmtKm(km(first.ll, x.ll)) + " · " + TYNAME[x.ty] + " · " + x.v)).join("")}<a class="lnk sm" href="#/place/${first.id}">How to get there and Our Take ${SV(IC.arrow, 13)}</a></section>`;
     }
   } else if (tab === "lists") {
@@ -538,13 +715,60 @@ function guide(slug) {
   ${nxt.length ? `<section class="sec"><div class="sh2"><h2>What to do next</h2></div>${row(nxt.map(p => card(p)).join(""))}</section>` : ""}`;
   if (ps.length) miniMap("gMap", ps);
 }
+// ---------- DATA REPORT (live numbers for reviewers) ----------
+let REP = null;
+async function dataPage() {
+  if (!REP) REP = await fetch("report.json?v=7").then(r => r.json());
+  const P = D.places, n = f => P.filter(f).length;
+  const kinds = {}; P.forEach(p => kinds[p.kind] = (kinds[p.kind] || 0) + 1);
+  const resolved = REP.cands.filter(c => c.cls === "existing alias" || c.cls === "added this round" || c.cls === "part of an existing place").length;
+  const M = [
+    ["Hokkaido guides analysed", REP.guides],
+    ["Raw name mentions extracted", REP.raw],
+    ["Extraction sources", Object.entries(REP.sources).map(([k, v]) => k + " " + v).join(" · ") + " · Google Maps links 0 (none in our guides)"],
+    ["Unique candidate names", REP.cands.length],
+    ["Names resolved to a listed place (aliases, parts, duplicates merged)", resolved],
+    ["Rejected as noise", REP.counts.noise + " (" + Object.entries(REP.noise).map(([k, v]) => k + " " + v).join(", ") + ")"],
+    ["Places on the platform now", P.length + " (" + Object.entries(kinds).map(([k, v]) => v + " " + k + (v > 1 ? "s" : "")).join(", ") + ")"],
+    ["Verified coordinates", n(p => p.ll && !p.approx) + " exact · " + n(p => p.ll && p.approx) + " approximate · " + n(p => !p.ll) + " still to verify"],
+    ["Licensed photos", n(p => p.img) + " of " + P.length],
+    ["Opening info", n(p => p.av && p.av.status === "verified") + " verified · " + n(p => p.av && p.av.status === "partial") + " partly · " + n(p => !p.av || p.av.status === "unverified") + " not yet"],
+    ["Transport info", n(p => p.t || (p.ot && p.ot.acc) || Object.values(D.fromt).some(f => f[p.id]) || p.kind === "station") + " with checked times or access"],
+    ["Searchable", P.length + " (every place, alias and event)"],
+    ["On the map", n(p => p.ll)],
+    ["Queued for the next batch", ["food place", "place or experience", "accommodation", "station or transport", "seasonal event"].map(k => (REP.counts[k] || 0) + " " + k).join(" · ")],
+  ];
+  const tbl = (rows, cols) => `<div class="tblw"><table class="tbl"><tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr>${rows.join("")}</table></div>`;
+  const oldRows = REP.old.map(o => `<tr><td>${esc(o.name)}</td><td><span class="cls ${o.cls.replace(/\W/g, "")}">${esc(o.cls)}</span></td><td>${esc(o.note || "")}</td><td>${o.guides}</td><td>${o.mentions}</td></tr>`);
+  const queue = REP.cands.filter(c => ["food place", "place or experience", "seasonal event", "accommodation"].includes(c.cls)).sort((a, b) => b.guides - a.guides || b.mentions - a.mentions);
+  const gaps = [
+    ["Breakfast nearby", "Only 2 places (Sankaku Market 6:00, Takinami 7:00). No café or bakery checked near Otaru Station."],
+    ["Walking distance", "Distances are straight lines; walking times from the station aren't in our guides (only “about 10 minutes downhill to the canal”)."],
+    ["Children", "Aquarium, Music Box Museum and LeTAO only. No indoor play area or snow play inside Otaru checked."],
+    ["This afternoon", "Good coverage for winter; summer timings are only a note (“shift everything two to three hours later”)."],
+    ["After sunset", "Canal, cruise and Tenguyama are covered; Tenguyama access from the station (bus) isn't in our guide."],
+    ["Closed today", `Exact for ${P.filter(p => p.area === "Otaru" && p.av && p.av.status === "verified").length} of ${P.filter(p => p.area === "Otaru").length} Otaru places. Not verified: ${P.filter(p => p.area === "Otaru" && p.av && p.av.status === "unverified").map(p => p.n).join(", ") || "none"}; locations still to verify: ${P.filter(p => p.area === "Otaru" && !p.ll).map(p => p.n).join(", ") || "none"}.`],
+    ["Booking", "Canal cruise, Nikka tour and Isezushi covered. Canal cruise New Year closure start date not given."],
+    ["Back to Sapporo", "Sample evening times and last train are covered; a regular daytime frequency isn't."],
+    ["Combine", "Yoichi (30 min) and the aquarium (20 min) have checked times; Shakotan and Niseko from Otaru don't."],
+    ["Stays", "3 hotels with location only; no prices or check-in details."],
+  ];
+  V().innerHTML = `<div class="pad narrow"><span class="kick red">Live data report</span><h1>Hokkaido place database</h1><p class="loc">Generated from the same data the site uses. Updated ${fmtD(TODAY)} ${TODAY.getFullYear()}.</p></div>
+  <div class="narrow">${tbl(M.map(([k, v]) => `<tr><td>${esc(k)}</td><td><b>${esc(String(v))}</b></td></tr>`), ["Measure", "Now"])}
+  <div class="grp">Classification of all ${REP.cands.length} extracted names</div>${tbl(Object.entries(REP.counts).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<tr><td>${esc(k)}</td><td><b>${v}</b></td></tr>`), ["Class", "Names"])}
+  <div class="grp">The 103 candidates from the V2.1 audit</div><p class="note p0">${Object.entries(REP.oldcounts).map(([k, v]) => v + " " + k).join(" · ")}</p>
+  <details class="all"><summary>Show all 103 with their class</summary>${tbl(oldRows, ["Name", "Class", "Note", "Guides", "Mentions"])}</details>
+  <div class="grp">Otaru test: what a visitor at Otaru Station can answer</div>${tbl(gaps.map(g => `<tr><td>${esc(g[0])}</td><td>${esc(g[1])}</td></tr>`), ["Question", "Gap"])}
+  <p class="note p0">See it working: <a class="lnk" href="#/dest/otaru">Otaru city guide</a></p>
+  <div class="grp">Next batch to verify (${queue.length}), most mentioned first</div><details class="all"><summary>Show the queue</summary>${tbl(queue.map(c => `<tr><td>${esc(c.name)}</td><td>${esc(c.cls)}</td><td>${c.guides}</td><td>${esc(c.g)}</td></tr>`), ["Name", "Class", "Guides", "First guide"])}</details></div>`;
+}
 function notFound() { V().innerHTML = `<div class="empty">Not found. <a class="lnk" href="#/">Back to Discover</a></div>` }
 
 // ---------- MAPS: clustered points; MapLibre places the labels so they never collide ----------
 const STYLE = "https://tiles.openfreemap.org/styles/liberty";
 const FONT = ["Noto Sans Bold"], FONT_R = ["Noto Sans Regular"];
 function pinLabel(p, from) { if (!from) return p.t ? fmtMin(p.t) + " from Sapporo" : ""; const t = timeFrom(p, from); return t ? fmtMin(t[0]) + " away" : fmtKm(km(startLL(from), p.ll)) + " away" }
-const fc = (ps, from) => ({ type: "FeatureCollection", features: ps.map((p, i) => ({ type: "Feature", id: i + 1, geometry: { type: "Point", coordinates: [p.ll[1], p.ll[0]] }, properties: { id: p.id, n: p.n.replace(/ \(.*\)/, ""), lab: pinLabel(p, from), c: TYCOL[p.ty], sv: isSaved("places", p.id) ? 1 : 0 } })) });
+const fc = (ps, from) => ({ type: "FeatureCollection", features: ps.filter(p => p.ll).map((p, i) => ({ type: "Feature", id: i + 1, geometry: { type: "Point", coordinates: [p.ll[1], p.ll[0]] }, properties: { id: p.id, n: p.n.replace(/ \(.*\)/, ""), lab: pinLabel(p, from), c: TYCOL[p.ty], sv: isSaved("places", p.id) ? 1 : 0 } })) });
 function addPlaceLayers(map, ps, opts = {}) {
   map.addSource("pl", { type: "geojson", data: fc(ps, opts.from), cluster: true, clusterRadius: 46, clusterMaxZoom: 12 });
   map.addSource("sel", { type: "geojson", data: fc([], opts.from) });
@@ -560,8 +784,8 @@ function addPlaceLayers(map, ps, opts = {}) {
   ["cl", "pt", "pt-l", "sel-c"].forEach(l => { map.on("mouseenter", l, () => map.getCanvas().style.cursor = "pointer"); map.on("mouseleave", l, () => map.getCanvas().style.cursor = "") });
 }
 const selectOn = (map, p, from) => { const s = map.getSource("sel"); s && s.setData(fc(p ? [p] : [], from)) };
-function fit(map, ps, from, pad) { const pts = ps.map(p => p.ll); if (from) pts.push(startLL(from)); if (!pts.length) return; const b = new maplibregl.LngLatBounds(); pts.forEach(l => b.extend([l[1], l[0]])); map.fitBounds(b, { padding: pad || 50, maxZoom: 13, duration: 0 }) }
-function stationPin(map, id) { const el = document.createElement("div"); el.className = "stpin"; el.innerHTML = `${SV(IC.station, 14)}<span>${esc(stName(id))}</span>`; new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([startLL(id)[1], startLL(id)[0]]).addTo(map) }
+function fit(map, ps, from, pad) { const pts = ps.filter(p => p.ll).map(p => p.ll); if (from) pts.push(startLL(from)); if (!pts.length) return; const b = new maplibregl.LngLatBounds(); pts.forEach(l => b.extend([l[1], l[0]])); map.fitBounds(b, { padding: pad || 50, maxZoom: 13, duration: 0 }) }
+function stationPin(map, id) { const el = document.createElement("div"); el.className = "stpin"; el.innerHTML = `${SV(IC.station, 14)}<span>${esc(cityName(id))}</span>`; new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([startLL(id)[1], startLL(id)[0]]).addTo(map) }
 function miniMap(elId, ps, from) {
   const el = document.getElementById(elId); if (!el || !window.maplibregl) return;
   const m = new maplibregl.Map({ container: el, style: STYLE, center: [141.35, 43.06], zoom: 6, interactive: false, attributionControl: { compact: true } });
@@ -569,12 +793,12 @@ function miniMap(elId, ps, from) {
 }
 function circle(c, r) { const pts = []; for (let i = 0; i <= 64; i++) { const a = i / 64 * 2 * Math.PI; pts.push([c[1] + r / (111.32 * Math.cos(c[0] * Math.PI / 180)) * Math.cos(a), c[0] + r / 110.57 * Math.sin(a)]) } return { type: "Feature", geometry: { type: "Polygon", coordinates: [pts] } } }
 function mapPage() {
-  const q = qs(); const T = trip(); let ctx = D.places.filter(p => { const e = evInfo(p); return !e || e.st !== "past" }), extra = [], title = "All places", center = null, from = q.get("from") || null, summary = "", fitTo = null;
+  const q = qs(); const T = trip(); let ctx = D.places.filter(p => p.ll && p.kind !== "station" && !(p.av && p.av.kind === "event" && evInfo(p) && evInfo(p).st === "past")), extra = [], title = "All places", center = null, from = q.get("from") || null, summary = "", fitTo = null;
   if (q.get("c")) { const c = COL(q.get("c")); ctx = colPlaces(c); if (q.get("s")) ctx = ctx.filter(p => p.tags.includes(q.get("s")) || p.ty === q.get("s")); title = c.t }
-  else if (q.get("saved")) { ctx = saved().places.map(i => PL[i]).filter(Boolean); title = "My saved places" }
+  else if (q.get("saved")) { ctx = saved().places.map(i => PL[i]).filter(p => p && p.ll); title = "My saved places" }
   else if (q.get("g")) { ctx = D.places.filter(p => p.mentions.some(m => m[0] === q.get("g"))); title = shortT(q.get("g")) }
   else if (q.get("ex")) { const e = new URLSearchParams(q.get("ex")); const o = exOpts(e); const res = exploreResults(o); ctx = [...res.ok, ...res.tight, ...res.near].map(x => x[0]); extra = res.unv.map(x => x[0]); from = o.from || "st-sapporo"; summary = exSummary(o); title = "Fits your time" }
-  else if (!q.get("p") && (from || T.st)) { from = from || T.st; const near = ctx.filter(p => km(startLL(from), p.ll) <= 60); fitTo = near.length >= 2 ? near : null; title = "Around " + stName(from) }
+  else if (!q.get("p") && (from || T.st)) { from = from || T.st; const near = ctx.filter(p => km(startLL(from), p.ll) <= 60); fitTo = near.length >= 2 ? near : null; title = "Around " + cityName(from) }
   if (q.get("p")) { center = PL[q.get("p")]; title = "Around " + center.n }
   const ty = q.get("ty") || ""; const showU = q.get("u") === "1";
   const list0 = (showU ? ctx.concat(extra) : ctx); const list = ty ? list0.filter(p => p.ty === ty) : list0;
@@ -590,17 +814,17 @@ function mapPage() {
   const pad = () => { const mb = $("#mapbar").offsetHeight; return WIDE() ? { top: mb + 40, bottom: 50, left: 60, right: 170 } : { top: mb + 30, bottom: 280, left: 40, right: 110 } };
   $("#area").style.top = ($("#mapbar").offsetHeight + 18) + "px";
   map.on("load", () => {
-    const all = center ? D.places : list; addPlaceLayers(map, all, { onPick: p => pick(p), from }); if (from) stationPin(map, from);
+    const all = center ? D.places.filter(p => p.ll && p.kind !== "station") : list; addPlaceLayers(map, all, { onPick: p => pick(p), from }); if (from) stationPin(map, from);
     if (center) {
       const draw = r => { const src = map.getSource("rad"); const f = circle(center.ll, r); src ? src.setData(f) : (map.addSource("rad", { type: "geojson", data: f }), map.addLayer({ id: "rad", type: "fill", source: "rad", paint: { "fill-color": "#C8102E", "fill-opacity": .06 } }, "cl"), map.addLayer({ id: "radl", type: "line", source: "rad", paint: { "line-color": "#C8102E", "line-width": 1.5, "line-dasharray": [2, 2] } }, "cl"));
-        const inR = D.places.filter(p => km(center.ll, p.ll) <= r && (!ty || p.ty === ty)).sort((a, b) => km(center.ll, a.ll) - km(center.ll, b.ll)); showCards(inR);
+        const inR = D.places.filter(p => p.ll && p.kind !== "station" && km(center.ll, p.ll) <= r && (!ty || p.ty === ty)).sort((a, b) => km(center.ll, a.ll) - km(center.ll, b.ll)); showCards(inR);
         const b = new maplibregl.LngLatBounds(); f.geometry.coordinates[0].forEach(c => b.extend(c)); map.fitBounds(b, { padding: pad(), duration: 400 }); $$("[data-r]").forEach(x => x.classList.toggle("on", +x.dataset.r === r)) };
       $(".mapbar .chips").innerHTML = `<span class="ctitle">What's around ${esc(center.n)}?</span>` + [0.5, 1, 3, 5, 10].map(r => `<button data-r="${r}">${r < 1 ? "500 m" : r + " km"}</button>`).join("") + `<span class="ctitle soft">straight line</span>`;
       $$("[data-r]").forEach(x => x.onclick = () => draw(+x.dataset.r)); draw(ty ? 3 : 5); selectOn(map, center, from);
     } else { fit(map, fitTo || list, from, pad()); showCards(fitTo ? fitTo.concat(list.filter(p => !fitTo.includes(p))) : list) }
     setTimeout(() => map.on("moveend", () => $("#area").classList.remove("hidden")), 600);
   });
-  $("#area").onclick = () => { const b = map.getBounds(); const vis = (center ? D.places : list).filter(p => b.contains([p.ll[1], p.ll[0]])); showCards(vis); $("#area").classList.add("hidden"); toast(vis.length + " places in this area") };
+  $("#area").onclick = () => { const b = map.getBounds(); const vis = (center ? D.places.filter(p => p.ll) : list).filter(p => b.contains([p.ll[1], p.ll[0]])); showCards(vis); $("#area").classList.add("hidden"); toast(vis.length + " places in this area") };
 }
 
 // ---------- navigation ----------
@@ -628,7 +852,7 @@ function route() {
   document.body.classList.toggle("feedmode", p[0] === "inspire"); document.body.classList.toggle("mapmode", p[0] === "map");
   window.scrollTo(0, 0); nav(); tripBtn();
   if (p[0] === "" || h === "#/") return home();
-  const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage };
+  const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=6").then(r => r.json()).then(d => { D = d; D.places.forEach(p => PL[p.id] = p); D.fromt = D.fromt || {}; window.addEventListener("hashchange", route); route() });
+fetch("data.json?v=7").then(r => r.json()).then(d => { D = d; D.places.forEach(p => PL[p.id] = p); D.fromt = D.fromt || {}; window.addEventListener("hashchange", route); route() });
