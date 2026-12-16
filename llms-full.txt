@@ -8051,7 +8051,7 @@ Atami Lunch Stop Between Tokyo and Kyoto: Worth It With 2 Hours, for About ¥1,9
 
 ## Ueno Station Coin Lockers: 119 Large Lockers in One Passage, 20 Extra-Large, and a Skyliner Bag Counter
 URL: https://japanbystation.com/ueno-station-coin-lockers
-City: Tokyo · Facts checked: 2026-12-07
+City: Tokyo · Facts checked: 2026-12-16
 
 Key facts:
 - Ueno has 21 locker banks: 13 JR, 5 Tokyo Metro, 3 Keisei (JR East, Oct 2026 data).
@@ -8094,6 +8094,7 @@ Prices from JR East, LIVE JAPAN and Impress Watch reports of the JR East and Kei
 Off the Skyliner: Keisei Ueno's lockers and bag counter
 Keisei Ueno is a separate station from JR Ueno. Its ticket gates are one floor below the street (B1F) and the platforms one floor lower. Keisei's three locker banks are all along the way from the ticket gates towards the Keisei Ueno car park and the taxi stand.
 If the lockers are full, or you'd rather not search, the Keisei Ueno baggage counter is outside the gates, open 9:00–18:00 with no regular closing day. The Tokyo Tourist Information Center Keisei Ueno is next to it (9:30–18:30) for maps and questions.
+Already inside JR Ueno, or leaving a bag for days? JR East has its own staffed counter on the 3F concourse, inside the Park gate, open 10:00–20:00 daily. It keeps bags for up to 30 days: ¥500 a day for a small one, ¥1,000 for a suitcase up to 200 cm in total, ¥2,000 above that.
 From the ticket gate to JR: Keisei Ueno and JR Ueno aren't connected inside. You walk about 300 m, outdoors or through the underground passage under Ueno's main street, about 5–8 minutes; allow 10 with a suitcase. The JR Shinobazu gate is the closest JR gate, which is also where the biggest lockers are.
 Keisei Ueno's ticket gates, where the Skyliner arrives. Photo: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
 Coming the other way on your last day? Keisei now sends suitcases from Keisei Ueno to Narita Airport the same day: drop the case at the counter by 12:00 and collect it at the JAL ABC counter in Terminal 1 (North Wing) or Terminal 2 between 16:00 and 21:00. It costs ¥4,000 for a suitcase up to 200 cm (three sides) and 30 kg. Our Tokyo airport train guide compares the Skyliner (41 minutes from Narita Terminal 2·3, ¥2,470) with the other trains.
@@ -8109,7 +8110,7 @@ The Skyliner: every car has a space for big luggage. Photo: MaedaAkihiko, CC BY-
 🧳 If the station lockers are full, or you're staying near Ueno but out late, Radical Storage lists shops around Ueno that hold bags, booked in English.
 📅 Good to know before you bookThe Keisei Ueno counter closes at 18:00; for an evening pick-up, use a locker.
 The Keisei → Narita same-day service needs the case at the counter by 12:00.
-Lockers are emptied after a few days (LIVE JAPAN gives 3 days at Ueno); for longer, use a staffed service.
+Lockers are emptied after a few days (LIVE JAPAN gives 3 days at Ueno); for longer, use the JR counter on 3F inside the Park gate (up to 30 days).
 Most hotels will hold your bag before check-in for free; ask them first if your hotel is close.
 One more thing: Narita's same-day delivery, if you skip Ueno's lockers
 If you land at Narita and know you won't need the big case until the evening, you can send it from the airport instead. At Narita, Sagawa and JAL ABC take bags for same-day delivery to central Tokyo hotels until 14:00, and Yamato until 10:30; none of them deliver to unstaffed rentals. Then you ride the Skyliner to Ueno with only a day bag, and the lockers don't matter at all.
@@ -12137,23 +12138,24 @@ Takayama From Nagoya: Hida Train 2 h 15 (¥6,140) or Bus ¥3,300?JR Nagoya Takas
 
 ## Okinawa in Winter: Worth It? Yes, at 17°C, With Whales From Late December
 URL: https://japanbystation.com/naha-okinawa-in-winter
-City: Okinawa · Facts checked: 2026-12-01
+City: Okinawa · Facts checked: 2026-12-16
 
 Key facts:
 - Naha climate normals 1991–2020 (JMA): January mean 17.3°C, high 19.8°C, low 14.9°C; December mean 19.0°C; February mean 17.5°C.
 - Sunshine: about 93 hours in January and February vs 227 in July (JMA).
 - Sea temperature averages about 23°C in December, 22°C in January and 21°C in February (Visit Okinawa Japan, checked 1 Dec 2026).
+- 2027 cherry blossom festivals: Motobu Yaedake 16–31 January, Nago 30–31 January (Motobu Town and Nago Tourism Association, checked 16 Dec 2026).
 - Humpback whales are off the Kerama Islands from late December to April; Zamami Whale Watching Association tours cost ¥7,700 for adults (Ministry of the Environment national parks site).
 
-Yes, for sightseeing: Naha averages 17.3°C in January, with highs near 20°C, and the sea is still about 22°C. December to February is also humpback whale season off the Kerama Islands, from late December, and Okinawa's cherry blossoms open in mid-January, weeks before Tokyo's. What winter doesn't give you is the postcard beach day: January gets less than half of July's sunshine, and a north wind makes it feel cooler than the number.
-About a 5-minute read · facts checked 1 December 2026 · How we check
+Yes, for sightseeing: Naha averages 19°C (66°F) in December and 17°C (63°F) in January, and the sea is still about 22°C (72°F). December to February is also humpback whale season off the Kerama Islands, from late December, and Okinawa's cherry blossoms open in mid-January, weeks before Tokyo's. What winter doesn't give you is the postcard beach day: January gets less than half of July's sunshine, and a north wind makes it feel cooler than the number.
+About a 5-minute read · facts checked 1 December 2026, cherry blossom dates and cold records added 16 December 2026 · How we check
 We ran the numbers: Naha's winter vs summer
 Japan Meteorological Agency normals for Naha (1991–2020); sea temperatures from Visit Okinawa Japan:
 MonthAverageHigh / lowSunshineSea
-December19.0°C21.5 / 16.8°C107 habout 23°C
-January17.3°C19.8 / 14.9°C93 habout 22°C
-February17.5°C20.2 / 15.1°C93 habout 21°C
-July, for comparison29.1°C31.9 / 27.0°C227 hnearly 30°C (Aug)
+December19.0°C (66°F)21.5 / 16.8°C107 habout 23°C
+January17.3°C (63°F)19.8 / 14.9°C93 habout 22°C
+February17.5°C (64°F)20.2 / 15.1°C93 habout 21°C
+July, for comparison29.1°C (84°F)31.9 / 27.0°C227 hnearly 30°C (Aug)
 We suggest: go in winter for whales, castles, markets and walking weather, and bring a windbreaker. If a swim in warm water is the point of the trip, wait for March, when many resort beaches open for the season.
 Who winter Okinawa suits, and who it doesn't
 Good fit
@@ -12175,17 +12177,20 @@ A humpback breaching, the behaviour Kerama tours hope for (this photo was taken 
 Our take: if you have a full day, take the ferry and do it from Zamami. You get the island and its viewpoints too, and the association's boats follow its own whale-protection rules. With half a day, go from Naha.
 Zamami Island in December, from its Takatsuki viewpoint. Photo: hashi photo, CC BY 3.0, via Wikimedia Commons
 Japan's first cherry blossoms
-Okinawa's deep-pink kanhizakura bloom from mid-January to mid-February, weeks before mainland Japan. They open in the north first, around Mt. Yaedake near Motobu and the Nakijin Castle ruins, then move south. In Naha itself, Yogi Park holds the Naha cherry blossom festival in February.
+Okinawa's deep-pink kanhizakura bloom from mid-January to mid-February, weeks before mainland Japan. They open in the north first, around Mt. Yaedake near Motobu and the Nakijin Castle ruins, then move south. Two festivals up north have their 2027 dates out:
+Motobu Yaedake Sakura Matsuri: 16–31 January 2027, on Mt. Yaedake and in Yaedake Sakura no Mori Park.
+Nago Sakura Matsuri: the weekend of 30–31 January 2027, around Nago Castle Park and the main crossroads in town.
+Staying in Naha? Yogi Park holds the city's own cherry blossom festival in February, so you don't have to go north at all.
 Kanhizakura in Yogi Park, Naha, on 14 February. Photo: 663highland, CC BY 2.5, via Wikimedia Commons
-December in Naha: lights and a marathon
-December is outside the peak season, so tours and hotels are, in Visit Okinawa Japan's words, "reasonably priced". Malls and resorts put up holiday lights; the Southeast Botanical Gardens are lit with millions of bulbs. On Sunday 6 December 2026 the 40th NAHA Marathon runs down Kokusai Street, so expect road closures in central Naha that morning. On rainy days, Churaumi Aquarium and the Okinawa Prefectural Museum are the indoor picks. Our Naha where-to-stay guide covers whether you need a car for them, and Okinawa food beyond taco rice has the winter version of jushi rice.
+December in Naha: lights and off-season prices
+December is outside the peak season, so tours and hotels are, in Visit Okinawa Japan's words, "reasonably priced". Malls and resorts put up holiday lights; the Southeast Botanical Gardens are lit with millions of bulbs. One day to know about if you come in early December: the NAHA Marathon runs down Kokusai Street (it was 6 December this year). On rainy days, Churaumi Aquarium and the Okinawa Prefectural Museum are the indoor picks. Our Naha where-to-stay guide covers whether you need a car for them, our airport to Kokusai-dori by monorail page gets you to your hotel, and Okinawa food beyond taco rice has the winter version of jushi rice.
 Sleep a short walk from Kokusai Street and the ferry port →
 Prices can differ between sites, so also check hotels in Okinawa on Expedia.
 🐋 Only half a day for whales? Whale watching tours from Naha on Klook can be booked in English, so you don't have to sort out the ferry to Zamami.
 📅 Good to know before you book
 Zamami ferries can be booked from two months ahead (online 55 days ahead) through Zamami Village.
 Whale season is fixed by nature: late December to April every year, with February as the peak.
-6 December 2026: NAHA Marathon morning in central Naha.
+Late January up north: the two cherry blossom festivals overlap on 30–31 January 2027, and Nago closes its main streets to cars on both days from 11:00. Going by rental car? Leave extra time.
 One more thing: the wind is the real temperature
 The thermometer says 17°C, but the JMA normals show Naha's average wind at over 5 metres a second in December to February, mostly from the north and north-northeast. On a boat or a sea wall that feels much colder. Visit Okinawa Japan says the same: northerly winds make it feel colder than it is. Pack a windbreaker for the whale boat even on a sunny day.
 Kokusai Street, Naha. Photo: Zairon, CC BY 4.0, via Wikimedia Commons
@@ -14256,16 +14261,16 @@ Tokyo After Dark: 4 Night Walks (With Maps)Depachika 101: How Japan's Department
 
 ## Luggage at Tokyo Station: Coin Lockers, Staffed Storage for Several Days, and the Quiet Lockers
 URL: https://japanbystation.com/tokyo-station-coin-lockers
-City: Tokyo · Facts checked: 2026-11-26
+City: Tokyo · Facts checked: 2026-12-16
 
 Key facts:
 - Prices: JR East lockers at Tokyo Station cost about ¥300 (SS), ¥500 (S), ¥700–800 (M) and ¥900–1,000 (L) a day; checked 26 Nov 2026.
 - Big lockers are scarce: the largest bank, inside the gates on B1 by GRANSTA, has 728 small, 152 medium and only 40 large lockers.
-- Several nights: the staffed Baggage Storage Center keeps bags for ¥420 per piece per night (¥840 from night six), 8:00–20:00.
+- Several nights: the staffed JR East counter outside the Yaesu South gate keeps bags up to 30 days: ¥500 small, ¥1,000 for a suitcase (to 200 cm in total), ¥2,000 larger, per calendar day, 9:30–20:00; checked 16 Dec 2026.
 
-Tokyo Station's biggest locker room, on B1 inside the gates by GRANSTA, has 728 small lockers, 152 medium and just 40 large. That is the whole problem in one number. A large locker costs about ¥900–1,000 a day, and by late morning the big ones are often gone. So book one ahead, or use the staffed counter that keeps bags for several nights at ¥420 a night, or send the case to your hotel before 11:00.
-About a 4-minute read · facts checked 26 November 2026 · How we check
-📌 Save this: which Tokyo Station lockers to try first, by the train you arrive on. Tap the image to download it (checked 26 Nov 2026).
+Tokyo Station's biggest locker room, on B1 inside the gates by GRANSTA, has 728 small lockers, 152 medium and just 40 large. That is the whole problem in one number. A large locker costs about ¥900–1,000 a day, and by late morning the big ones are often gone. So book one ahead, or hand it to a staffed counter (¥1,000 a day for a suitcase, up to 30 days), or send the case to your hotel before 11:00.
+About a 4-minute read · facts checked 26 November 2026, staffed storage prices corrected 16 December 2026 · How we check
+📌 Save this: which Tokyo Station lockers to try first, by the train you arrive on. Tap the image to download it (checked 16 Dec 2026).
 Who this page suits, and who it doesn't
 Good fit
 Arriving by Shinkansen or Narita Express before check-in
@@ -14275,7 +14280,7 @@ Think twice
 Leaving the case more than 3 days: lockers won't do, use the staffed counter
 Late-night pick-ups: staffed counters close by 20:00–21:00
 Hotels outside the 23 wards: same-day locker delivery won't reach you
-We suggest: book a large Multi ecube locker the day before (¥500 plus the locker fee), or hand the case to the Baggage Storage Center if you'll be away for a night or more. Off the Narita Express? Try the quiet lockers on B4 first (see the end of this page).
+We suggest: book a large Multi ecube locker the day before (¥500 plus the locker fee), or hand the case to the staffed counter outside the Yaesu South gate if you'll be away more than 3 days. Off the Narita Express? Try the quiet lockers on B4 first (see the end of this page).
 Prices: what fits, what it costs
 SizeFitsJR East price per day
 SSA handbagabout ¥300
@@ -14287,13 +14292,14 @@ Bag gone, hands free: the ekiben counters are right there inside the gates.
 Next upCherry Blossom in February? Kawazu-zakura: Festival 6 Feb–7 Mar 2027, 2h40 From Tokyo, Plus Atami's January TreesPink cherries in February, 2 h 40 from Tokyo: Kawazu's festival runs 6 Feb–7 Mar 2027 withWhere to leave it, by where you're going
 Getting off the Shinkansen? The lockers by the Yaesu North gate are the closest, on the same floor as the Shinkansen gates. They are also the first to fill, so book them if you can.
 Changing to JR lines inside the gates? Go down to B1 by GRANSTA. It's the biggest locker space in the station, with over 900 lockers, but only 40 of them are large.
-Heading out the Marunouchi side, towards the Imperial Palace? There are lockers inside the Marunouchi Central gate and outside the North gate, in the North free passage. Neither bank has large lockers in JR East's list.
+Heading out the Marunouchi side, towards the Imperial Palace? There are lockers inside the Marunouchi Central gate and outside the North gate, in the North free passage. Neither bank has large lockers in JR East's list. The big ones on this side are downstairs: B1, outside the Marunouchi Underground South exit, by the Dorin Square. Multi ecube's site showed 38 large ones free there on the morning of 16 December.
 Going to Disney or Makuhari on the Keiyo Line? The Keiyo underground passage has its own bank. JR East says it is often quieter because it's far from the other lines. Staying at a Disney hotel? See night before or after your park day.
 Lifts matter with a big case. The south transfer gate of the Tohoku and Hokuriku Shinkansen has no lift, and neither does the central transfer gate of the Tokaido Shinkansen. Use the north and south gates instead.
 Over 160 cm in total? On the Tokaido Shinkansen that case needs a reserved oversized-baggage seat.
 All full? Plan B, C and D
 Look Check live availability. Multi ecube's site shows which of its lockers are free right now, by size, with no sign-up. Booking a locker costs ¥500 and opens a month ahead.
-Hand it over Staffed storage. The Baggage Storage Center, outside the gates, keeps bags for several nights at ¥420 per piece per night (¥840 from the sixth night), 8:00–20:00, tel. 03-3231-0804. Same-day storage is ¥600 per piece and ends at 20:30. GRANSTA Cloak on B1, inside the gates, is open 8:30–21:00.
+Hand it over Staffed storage. JR East's counter outside the Yaesu South gate keeps bags for up to 30 days, 9:30–20:00. You pay per calendar day: ¥500 for a small bag (to 100 cm in total), ¥1,000 for a suitcase (to 200 cm), ¥2,000 for anything bigger. So three nights is four days, ¥4,000. It's a little hidden: from the gate, walk past the bus ticket office, take the lift down to B1, then a second lift down to the desk.
+Inside Already through the gates? The same prices apply at the counter in front of the Shinkansen south transfer gate (9:00–21:00), at the one inside the Marunouchi Central gate (10:00–20:00), and at GRANSTA on B1 by the north gate (9:30–20:00). The GRANSTA Cloak, also on B1, is open 8:30–21:00 but is for the same day only.
 Ask JR EAST Travel Service Center, just left of the Marunouchi North gate on 1F, 8:30–19:00. It also holds bags for the day.
 Send it To your hotel the same day. Book a Multi ecube delivery by 9:30, drop the case in the locker by 11:00, and it reaches your hotel by 18:00. It delivers to hotels in Tokyo's 23 wards and Urayasu (over 1,000 hotels across the service), at about ¥2,500–2,700 (current campaign price).
 Bag sorted? Look up under the Marunouchi domes on your way out.
@@ -14318,7 +14324,7 @@ Prices can differ between sites, so also check hotels in Tokyo on Expedia.
 📅 Good to know before you go
 Large lockers first: on busy days the suitcase-size lockers fill by late morning. Multi ecube bookings open a month ahead and cover up to 3 days.
 Shinkansen with a big case: 161–250 cm in total needs a reserved seat with an oversized baggage area on the Tokaido Shinkansen. Book it with the ticket.
-Several nights away: lockers stop at 3 days; the Baggage Storage Center keeps bags by the night.
+Several nights away: lockers stop at 3 days; the staffed counter outside the Yaesu South gate goes up to 30, at ¥1,000 a day for a suitcase. Collect before it closes at 20:00, because bags can't be handed back after hours.
 Nearby, once the bag is gone
 Food at and near Tokyo Station, from ekiben to standing sushi.
 How Japan's basement food halls work, with Daimaru Tokyo next door.
@@ -16463,7 +16469,7 @@ Your trip is mostly beaches and the north: base yourself up there with a car
 Families with several suitcases changing hotels often: a car is easier
 Light sleepers right on Kokusai-dori: pick a side street
 Getting around: the monorail
-The Yui Rail runs from Naha Airport through the city to Shuri and on to Tedako-Uranishi. Single fares start at ¥250. From the airport it's 11 minutes to Asahibashi (¥290), 13 to Prefectural Office (¥290), 16 to Makishi (¥320), 19 to Omoromachi (¥320) and 27 to Shuri (¥360).
+The Yui Rail runs from Naha Airport through the city to Shuri and on to Tedako-Uranishi. Single fares start at ¥250. From the airport it's 11 minutes to Asahibashi (¥290), 13 to Prefectural Office (¥290), 16 to Makishi (¥320), 19 to Omoromachi (¥320) and 27 to Shuri (¥360). Arriving with big cases? Our Naha Airport to Kokusai-dori guide shows which of the three stations is nearest your hotel and when a taxi wins.
 Tap in with Suica, ICOCA, PASMO or any of Japan's national IC cards. You can top them up at Yui Rail stations, but you can't buy a Suica there. The 1-day ticket costs ¥1,000 and the 2-day ¥1,800. Both count 24 or 48 hours from purchase, not calendar days.
 Pass maths: airport to Makishi (¥320) plus a Shuri round trip from Makishi (¥290 each way) comes to ¥900, so a 1-day ticket only pays off once you add a fourth ride, such as Omoromachi (¥250). Because it runs for 24 hours, buy it on arrival in the afternoon and it still covers the next morning.
 Naha is compact: most of what you'll want is along one monorail line.
@@ -16490,7 +16496,7 @@ In Naha: no. The monorail covers the airport, Kokusai-dori, Omoromachi and Shuri
 The neat answer for most trips is to split it: spend your Naha nights car-free, then pick up a rental for the days you go north, or stay up there a night or two and keep the car.
 Naha has its own small beach; the famous ones are further north, where a car pays off.
 Eat like a local: the Makishi Public Market
-Turn off Kokusai-dori halfway along and follow the covered market street to the Makishi Public Market, Naha's kitchen since 1950, rebuilt on the same spot and reopened in March 2023. It's about 10 minutes on foot from Makishi or Miebashi station, open roughly 8:00 to 22:00 (hours vary by shop).
+Turn off Kokusai-dori halfway along and follow the covered market street to the Makishi Public Market, Naha's kitchen since 1950, rebuilt on the same spot and reopened in March 2023. It's about 10 minutes on foot from Makishi or Miebashi station, open roughly 8:00 to 22:00 (hours vary by shop). Our Makishi market guide walks you through buying and ordering.
 Downstairs: 75 shops selling fish from local waters, Okinawan pork and beef, island vegetables, sea grapes and shima rakkyo (small island shallots).
 Upstairs: 12 eateries serving Okinawan dishes such as soki soba, champuru and rafute (slow-braised pork belly), plus sata andagi doughnuts. The city notes the upstairs restaurants stay open fairly late, so it works for dinner too.
 Ask for "shiibun": the Okinawan word for the little extra a stallholder sometimes adds to your bag.
@@ -16504,7 +16510,7 @@ Line up your Naha nights before the car days →
 Nearby, if you have more time
 Shuri Castle: Shuri Station, 11 minutes from Makishi (¥290). The grounds outside the paid area are free to walk.
 Naminoue Shrine: Naha's seaside shrine, on the coast west of Kokusai-dori.
-The north by car: Churaumi Aquarium is about two hours' drive; make it a night up there rather than a rushed round trip.
+The north by car: Churaumi Aquarium is about two hours' drive; make it a night up there rather than a rushed round trip. No car? Here's how to reach Churaumi by bus.
 Umikaji Terrace: white terraced shops and cafés on Senaga Island, at the end of the airport runway. The Umikaji Liner bus from Naha Airport's stop 6 takes about 15–20 minutes and costs ¥250, so it fits a last evening before a flight; times and the last bus back are in our Umikaji Terrace from Naha Airport guide.
 One more thing: have your market fish cooked upstairs
 The market's best trick is "mochiage", running since 1990. Buy fish, lobster or meat at a stall on the ground floor, and one of the eateries upstairs will cook it for you as sashimi, grilled or as a steak. You pay for the ingredients at the stall and a cooking fee at the restaurant. Ask the stallholder which upstairs place suits what you bought. They'll point you to the right counter, and many people add a drink or a bowl of noodles while they wait.
@@ -18772,11 +18778,11 @@ To the airport
 JR Kansai Airport Rapid
 No change of train. About 48 min. First direct train 05:25 on 17 Dec.
 Shinsekai and Tsutenkaku are a short walk from Tennoji Station, the natural evening out from this base.
-Suits: days spent around Tennoji, Abeno and Shinsekai, and evenings that end before midnight. Not for: late nights in Dotonbori. After the 00:17 last train, the only way back is a taxi.
+Eating in Shinsekai? See where to eat kushikatsu. Got a suitcase? Check which Tennoji Station exit you need. Suits: days spent around Tennoji, Abeno and Shinsekai, and evenings that end before midnight. Not for: late nights in Dotonbori. After the 00:17 last train, the only way back is a taxi.
 Answer B · Evenings around Dotonbori
 Namba: walk home, cheapest airport train
 ¥14,741 · 3 nights
-Using the same filters near Osaka Namba Station, the cheapest room was an economy single at Toho Hotel Namba Motomachi. It costs ¥12,184 plus ¥2,557 in taxes and fees, so ¥14,741 for three nights. It is 0.6 km from the station and rated 8.4 from 1,816 reviews. If you want a double bed, APA Hotel Namba Shinsaibashi Higashi was ¥17,918 (0.9 km, 8.3). Nankai's Airport Express from Namba costs ¥970 and needs no change. Our sample journey took about 43 minutes. On 17 December the first train reaches the airport at 05:58. The Rapi:t limited express is faster, from 34 minutes, and adds a ¥700 seat ticket (¥550 if you buy it through Nankai's online ticketless service).
+Using the same filters near Osaka Namba Station, the cheapest room was an economy single at Toho Hotel Namba Motomachi. It costs ¥12,184 plus ¥2,557 in taxes and fees, so ¥14,741 for three nights. It is 0.6 km from the station and rated 8.4 from 1,816 reviews. If you want a double bed, APA Hotel Namba Shinsaibashi Higashi was ¥17,918 (0.9 km, 8.3). Nankai's Airport Express from Namba costs ¥970 and needs no change. Our sample journey took about 43 minutes. On 17 December the first train reaches the airport at 05:58. The Rapi:t limited express is faster, from 34 minutes, and adds a ¥700 seat ticket (¥550 if you buy it through Nankai's online ticketless service). Both are compared in our Kansai Airport to Osaka train guide.
 Room, 3 nights
 ¥14,741
 Toho Hotel Namba Motomachi
@@ -19024,12 +19030,12 @@ Key facts:
 - Taxi: Osaka city fares start at ¥600 for the first 1.2 km, so expect about ¥600–800 for this ride.
 - Station hotel: Hotel Granvia Osaka was ¥49,243 for the same three nights, worth it only for early trains on most mornings.
 
-Sleep near Nakazakicho and you save about ¥3,160 a night. That's what a well-rated double cost us over three weeknights in December, against a similar room by Osaka Station: ¥9,474 back in your pocket. The catch is the walk, 800 m or about 12 minutes from Osaka Station. Small bag? We'd walk it. Heavy suitcase? Take a taxi on arrival for about ¥600 to ¥800 and you still keep most of the saving.
+Sleep near Nakazakicho and you save about ¥3,160 a night. That was the gap on three weeknights in December between a well-rated double there and one by Osaka Station: ¥9,474 back in your pocket. The catch is the walk, 800 m or about 12 minutes from Osaka Station. Small bag? We'd walk it. Heavy suitcase? Take a taxi on arrival for about ¥600 to ¥800 and you still keep most of the saving.
 Booking.com prices for 1 adult, Mon 14–Thu 17 Dec 2026 (3 nights), checked 23 November 2026 · routes from Google Maps · taxi fares from the Kinki District Transport Bureau · How we check
 Answer A · With a small bag
 Walk from Osaka Station
 800 m · ≈12 min
-Our sample hotel was Quintessa Hotel Osaka Umeda Comic & Books, about 400 m from Nakazakicho Station: ¥24,920 for three nights in a double room, taxes included. Google Maps puts it 800 m and about 12 minutes on foot from Osaka Station. Add a few minutes to get from your platform out to the street, because Osaka Station is big. If you'd rather not walk, Nakazakicho Station is one stop from Higashi-Umeda on the Tanimachi subway line.
+Our sample hotel was Quintessa Hotel Osaka Umeda Comic & Books, about 400 m from Nakazakicho Station: ¥24,920 for three nights in a double room, taxes included. Google Maps puts it 800 m and about 12 minutes on foot from Osaka Station. Add a few minutes to get from your platform out to the street, because Osaka Station is big (here's which gate to use). If you'd rather not walk, Nakazakicho Station is one stop from Higashi-Umeda on the Tanimachi subway line.
 3 nights
 ¥24,920
 Near Nakazakicho
@@ -19052,7 +19058,7 @@ Saving left
 ≈¥7,900
 After two taxis
 ¥9,474 cheaper over three nights than Hotel Monterey Osaka.
-Suits: a big suitcase on arrival and departure days only. Our Umeda comparison: Hotel Monterey Osaka, about 400 m from Osaka Station, ¥34,394 for the same three nights.
+Only the first or last day is heavy? Osaka Station's coin lockers can hold the case while you look around. Suits: a big suitcase on arrival and departure days only. Our Umeda comparison: Hotel Monterey Osaka, about 400 m from Osaka Station, ¥34,394 for the same three nights.
 Outside Osaka Station: the short taxi ride is worth it on suitcase days.
 Answer C · With early trains
 Next upChristmas in Japan 2026: The Japanese Foods to Try and Where to Get ThemStrawberry shortcake, Nagoya wings, jidori legs, Christmas sushi and shanmeri: Japan's ownA hotel on top of the station
@@ -19062,7 +19068,7 @@ If you're catching an early train most mornings, a hotel right by the platforms 
 ¥49,243
 Hotel Granvia Osaka
 Comfort Single, rated 8.3, 100 m from Osaka Station.
-Suits: early starts on most days, or travellers who don't want any walk at all. Not for: a trip where only one morning is early.
+Suits: early starts on most days, or travellers who don't want any walk at all. Not for: a trip where only one morning is early. Want more choice at each price? See Osaka hotels by budget.
 Osaka Station City: hotels here put you minutes from the platforms.
 🎟️ Planning a full sightseeing day from Umeda? The Osaka Amazing Pass bundles the subway with many attractions.
 Our verdict
@@ -19584,7 +19590,7 @@ Namba by day: small business hotels hide on the side streets a few minutes from 
 Answer B · A capsule closer to your last stop
 Next upOsaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening RouteMidosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the Capsule hotels near Dotonbori and Shinsaibashi
 300–600 m
-Capsules within 1 km started at about ¥3,200 on the Wednesday (Cabin & Capsule Hotel J-SHIP Osaka Namba, male lower bunk) and about ¥5,000 on the Saturday (Capsule Hotel Asahi Plaza Shinsaibashi). Several are men-only or have separate floors, so check before booking.
+Capsules within 1 km started at about ¥3,200 on the Wednesday (Cabin & Capsule Hotel J-SHIP Osaka Namba, male lower bunk) and about ¥5,000 on the Saturday (Capsule Hotel Asahi Plaza Shinsaibashi). Several are men-only or have separate floors, so check before booking. Out past the last train? Our Osaka late-night guide has the times.
 Suits: a Friday or Saturday night out when you just need a bed, a locker and a shower close to where you finish.
 Capsule country: the lights of Dotonbori are a short walk from the pods.
 Answer C · The price of privacy
@@ -19600,7 +19606,7 @@ Capsule to cheapest room
 Same streets, same budget: the difference is the room you go back to.
 🚆 Flying into Kansai Airport? Nankai Rapi:t tickets take you straight to Namba with a reserved seat.
 Our verdict
-We suggest: on a weeknight like the Wednesday we checked, ¥5,000 gets you a private room (with a shared toilet) or, for ¥15 more, a room with its own bathroom. On a Saturday like the one we checked, ¥5,000 buys a capsule, so take the capsule or move your Namba nights midweek. These were the two nights we sampled; prices change daily, so check your own dates.
+We suggest: on a weeknight like the Wednesday we checked, ¥5,000 gets you a private room (with a shared toilet) or, for ¥15 more, a room with its own bathroom. On a Saturday like the one we checked, ¥5,000 buys a capsule, so take the capsule or move your Namba nights midweek. Staying three nights? Namba or Tennoji on ¥30,000 adds up the trains too. These were the two nights we sampled; prices change daily, so check your own dates.
 One more thing: the mossy statue you splash
 Two minutes from the capsule hotels is a quiet stone lane, Hozenji Yokocho, and at its end the Mizukake Fudo: a statue so covered in moss that you can't see its face, because people have splashed it with water for luck since just after the war. Scoop water from the well and throw it gently, three times on Fudo in the centre, once on each attendant, then once more on Fudo. It's free, open all day, and lovely late at night when the lane is lit.
 Hozenji, Namba 1-2-16, Chuo-ku; about 5–10 min from Namba Station. Open all day, free. The lane is about 80 m of stone paving lined with old restaurants and bars. Sources: Osaka Convention & Tourism Bureau (osaka-info.jp), GLTJP (supervised by Hozenji).
