@@ -246,8 +246,8 @@ _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
  +_lb_pack
+ +_lb("/discover/hokkaido/","Explore Hokkaido on a Map","Search places, food and day plans, and see what's open on your dates",ext=False,ic="🗺️",tag="New · Beta")  # Ling 17 Dec 07:40: a place people can click straight into the Beta
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
- +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips","Penguins, Otaru with a snow park, or Noboribetsu: the three we compared",ext=False,ic="🚌",tag="From Sapporo")  # nightly review 16 Dec #1
  +_lb("https://expedia.com/affiliate/hfHYLXQ","Book a Stay You'll Love","Comfort and convenience, at a price that fits",ic="🏨",tag="Hotels")
  +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
  +_lb("https://klook.tpx.lu/8HEpdIOt","Stay Connected Instantly","Online the moment you land, no Wi-Fi hunting",ic="📶",tag="eSIM")
@@ -1318,7 +1318,7 @@ def _smimg(f):
 open(f"{OUT}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{_mod(f) if f in GUIDES else today}</lastmod>{_smimg(f)}</url>\n' for u,f in urls)+'</urlset>\n')
 # GEO: say plainly that search and AI-answer crawlers are welcome (Ling wants to be cited by ChatGPT, Claude, Perplexity, Gemini)
 _bots=["Googlebot","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","DuckDuckBot"]
-open(f"{OUT}/robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in _bots)+"User-agent: *\nAllow: /\n\nSitemap: https://japanbystation.com/sitemap.xml\n")
+open(f"{OUT}/robots.txt","w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in _bots)+"User-agent: *\nAllow: /\n\nSitemap: https://japanbystation.com/sitemap.xml\nSitemap: https://japanbystation.com/discover/sitemap.xml\n")
 _ll="# Japan by Station\n\n> Carefully checked English guides to Japan travel, quick answer first: where to stay, what is within walking distance, local markets, nightlife, and how many minutes it takes to reach the airport, day trips and sights. Every time and price is checked against operators, airports and tourism bureaus, with the check date shown on each page.\n"
 # GEO (24 Nov): station hubs first, with their key facts, so answer engines find the direct answers
 _hubs=[g for g in ALLG if g.get("keyfacts") and "station" in g["slug"]]
@@ -1693,14 +1693,22 @@ for _f in os.listdir(OUT):
     _pth=os.path.join(OUT,_f); _t=open(_pth,encoding="utf-8").read()
     if '<span class="kicker">Hokkaido' not in _t or "/discover/" in _t: continue
     _sl=_f[:-5]; _o=_t
-    _chip=f'<a href="/discover/#/dest/hokkaido" class="disc-chip" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'top\'}})}}catch(e){{}}">🗺️ Hokkaido map (Beta)</a>'
+    _chip=f'<a href="/discover/hokkaido/" class="disc-chip" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'top\'}})}}catch(e){{}}">🗺️ Hokkaido map (Beta)</a>'
     _t=re.sub(r'(<p class="kr-lab">[^<]*</p><div class="kr-chips">)', lambda m: m.group(1)+_chip, _t, count=1)
-    _line=f'<p class="disc-line">New: <a href="/discover/#/dest/hokkaido" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'bottom\'}})}}catch(e){{}}">explore Hokkaido on a map (Beta)</a>: search places, food and day plans, and see what\'s open on your dates.</p>'
+    _line=f'<p class="disc-line">New: <a href="/discover/hokkaido/" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'bottom\'}})}}catch(e){{}}">explore Hokkaido on a map (Beta)</a>: search places, food and day plans, and see what\'s open on your dates.</p>'
     _t=re.sub(r'(<section class="more" aria-labelledby="h-more"><h2 id="h-more">[^<]*</h2>)', lambda m: m.group(1)+_line, _t, count=1)
     if _t!=_o:
         _t=_t.replace("</head>","<style>.disc-chip{background:#FFF4EA!important;border-color:#F3C9A5!important}.disc-line{margin:0 0 10px}</style></head>",1)
         open(_pth,"w",encoding="utf-8").write(_t); _DISC_N[0]+=1
 print("discover beta entry links on Hokkaido guides:",_DISC_N[0])
+# Hokkaido hub page: one calm card under the jump links
+_hp=os.path.join(OUT,"hokkaido.html")
+if os.path.exists(_hp):
+    _t=open(_hp,encoding="utf-8").read()
+    if "/discover/" not in _t:
+        _t=_t.replace('<a href="#tips">Small questions</a></nav>','<a href="#tips">Small questions</a></nav><a class="disc-hub" href="/discover/hokkaido/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'hokkaido-hub\',pos:\'top\'})}catch(e){}"><b>🗺️ New: explore Hokkaido on a map (Beta)</b><span>132 places, food and ready-made day plans, with what\'s open on your dates</span></a>',1)
+        _t=_t.replace("</head>","<style>.disc-hub{display:block;margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff;color:#1d1d1b!important;text-decoration:none!important;border:1.5px solid #e2d6c6;max-width:560px}.disc-hub b{display:block;font-size:16px}.disc-hub span{display:block;font-size:13.5px;color:#6b6257;margin-top:2px}</style></head>",1)
+        open(_hp,"w",encoding="utf-8").write(_t)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:
