@@ -283,6 +283,35 @@ Re-checks 15 Dec: japan-guide Hikari car change 99 / 6 / 17 (flat = final); Japa
 Progress (15 Dec): 206 usable samples from 29 pages (16 new, 6 new pages). METHOD: FB post search (facebook.com/search/posts?q=<topic>) surfaces English posts from many small creators in one view, but it favours posts that already did well and hides dates → use it for "what does the winner look like", not for averages. New learning [E, 5 pages]: REFERENCE posts (packing card, full itinerary, mistakes list) get SHARES at or above reactions, while news and mood posts get neither. The first line corrects one wrong assumption, and the whole answer is on the image. Candidate hook F, tested in PERF E39.
 OWN PAGE 15 Dec: 24 followers (+1). Text posts 0 / 0 / 0 views (zangi, Namba breakfast, two ramen shops), food alley 3 at 33 h. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own page (too little reach); A/B/C restarts at ~200 followers.
 
+- 16 Dec · METHOD: found by FB post search, so strong posts are over-represented and dates are mostly hidden. Figures = reactions / comments / shares as shown. Use for "what does a winner look like", never for averages.
+- 16 Dec · Let's Explore (35K, usual ~40–100) · a mistake visitors only notice on day 2; the answer (shoes, 20,000+ steps) comes a few lines down · **742 / 79 / 244** · ~10× usual, its best we have seen
+- 16 Dec · Let's Explore · one simple mistake that gets travellers stopped · 256 / 154 / 107 · ~3×
+- 16 Dec · Let's Explore · airport-to-city transfer: first-timers lose time and money · 238 / 54 / 62 · ~3×
+- 16 Dec · Let's Explore · read this before you pack for 2026 · 191 / 47 / 52 · ~2–3×
+- 16 Dec · Let's Explore · one luggage mistake costs you ¥1,000 · 161 / 67 / 55 · ~2×
+- 16 Dec · Let's Explore · what most tourists walk past in Asakusa · 135 / 35 / 41 · ~2×
+- 16 Dec · Let's Explore · people pack the wrong things, not too many · 131 / 42 / 37 · above usual
+- 16 Dec · Let's Explore · first-timer mistakes that ruin half the plan by day 3 · 110 / 51 / 27 · above usual
+- 16 Dec · Let's Explore · a mistake made before landing, with no hint of what it is · 82 / 50 / 17 · usual (pure tease)
+- 16 Dec · DiTour Japan (NEW) · skip the crowds: a lesser-known sunset spot in Shibuya · **509 / 41 / 133** · usual not checked · crowd contrast again
+- 16 Dec · Adam Rifi (NEW, creator) · asks people to skip one famous thrift area, then ranks the alternatives by value · 52 / 10 / 25 · usual not checked; shares = half of reactions
+- 16 Dec · Hidden Gems in Japan (NEW, group) · a city is still holding first place (ranking) · 926 / 77 / 81 · group post, not comparable with a page
+- 16 Dec · Horiguchi Mia (NEW, creator) · one mistake can cost $100 just to get home (last train) · 96 / 71 / 10 · usual not checked
+- 16 Dec · Japan Free & Easy · 10 mistakes on Kyoto buses · 14 / 1 / 7 · low v its Osaka mistakes (90 / 1 / 36)
+- 16 Dec · Jamimoy (NEW, creator) · Sapporo quick guide · 14 / 1 / **41 shares** · shares 3× reactions
+- 16 Dec · Nino Contreras Kalaw (NEW, creator) · Hokkaido guide · 12 / 4 / 10 · shares ≈ reactions
+- 16 Dec · Mel, Scenic Wanders (NEW, creator) · 9 Sapporo spots + 3-day plan · 11 / 4 / 2 · low
+- 16 Dec · DocSammy Travels · back in Sapporo, third visit (mood) · 116 / 21 / 7 · likes yes, shares no; its itinerary had 67 / 2 / 86
+- 16 Dec · Japantokyoofficial (NEW, group) · your suitcase needn't follow you around Tokyo · 25 / 11 (second figure may be shares) · usual not checked
+- 16 Dec · Japan Travel Tips (34K, usual ~2–15) · tax-refund rule starts today, FAQ shared again · 4 / – / 1 · usual (the first FAQ post had 15 shares)
+- 16 Dec · Tabimawari FB (17K, usual ~0–10) · anime exhibition praise · 2 / 1 · dead
+- 16 Dec · Time Out Tokyo (243K, usual ~10–50) · make the weekend before Christmas count · 4 · low (mood opener)
+- 16 Dec · Tokyo Cheapo (141K, usual ~15–60) · what a Nikko day trip really cost, total in yen · 6 / 1 / 2 at ~1 day · low so far; a commenter asked a real planning question · re-check
+- 16 Dec · Tokyo Cheapo · update on the city's famous "retirees" (teaser, subject not named) · 7 / 2 at hours · low so far
+Re-checks 16 Dec: JapanTravel Nagasaki opener 22 → **109 / 2 / 8** and "three spots, one prefecture" 3 → 34 (both late climbers: judge at 7 days, again); Shinjuku Station 231 → 261 / 13 / 26; "one stop early" 528 / 19 / 15; "Lucky day" 11 → 17; Tokyo Cheapo Yamanote 23 → 25, bottle artist 4 → 5. No new post on japan-guide since the Hikari card.
+Progress (16 Dec): 230 usable samples from 37 pages/groups (24 new, 8 new sources). New learning [E, 3 sources]: "ONE mistake" beats a list of mistakes when line 1 gives its price or its moment (day 2: 742; ¥1,000: 161; $100: 96) while a mistake with no hint at all stays at usual (82). The winner still hides the answer for several lines; we don't copy that (STRATEGY 4: never tease) → our version answers in line 2. Guides/itineraries keep getting shares ≥ reactions (Jamimoy 41 v 14). Candidate hook G, tested in PERF E42. Many of these pages use AI images; we keep real photos.
+OWN PAGE 16 Dec: 27 followers (+3). Text posts: zangi 10 views at 25 h (best this week), Kyoto lockers 4, Namba 4, ramen 4, Hakone 0 at 1 h; 0 reactions. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; A/B/C restarts at ~200 followers.
+
 ## Profile v1 — PROVEN STATUS (29 Nov, deadline) — the DEFAULT for every FB post from 30 Nov
 Basis: 56 competitor samples / 15 pages (24–29 Nov) + our own 31 text/photo posts and 30 Reels. Honest summary: our OWN page could not prove or disprove any text style — every text/photo post in all 3 styles (A/B/C, link or not) got 0–6 views because the Page has 2 followers. So "proven" below = repeated on ≥ 2 competitor pages over ≥ 2 days AND not contradicted by our Reels. Nothing is proven on our own page yet.
 PROVEN (use always):
