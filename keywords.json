@@ -893,10 +893,10 @@
   "title": "Osaka Station vs Umeda: Same Place? Which Side for Your Hotel",
   "teaser": {
    "lines": [
-    "In short: Six stations, one hub: which one your train uses, where the airport bus stops, and the right side for your hotel.",
-    "Quick look at what's inside: Six stations, one hub: which one your train uses, where the airport bus stops, and the right side for your hotel.",
-    "The short version: Six stations, one hub: which one your train uses, where the airport bus stops, and the right side for your hotel.",
-    "What's in it: Six stations, one hub: which one your train uses, where the airport bus stops, and the right side for your hotel."
+    "In short: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel.",
+    "Quick look at what's inside: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel.",
+    "The short version: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel.",
+    "What's in it: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel."
    ]
   }
  },
@@ -6483,6 +6483,30 @@
     "Quick look at what's inside: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
     "The short version: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
     "What's in it: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book."
+   ]
+  }
+ },
+ "HATSUBASHO": {
+  "url": "https://japanbystation.com/tokyo-in-january-2027",
+  "title": "Tokyo in January 2027: Weather, Sumo, What's Open After New Year, and the Dates to Plan Around",
+  "teaser": {
+   "lines": [
+    "In short: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
+    "Quick look at what's inside: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
+    "The short version: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
+    "What's in it: The sunniest month, sumo from the 10th to the 24th, and which days things are shut."
+   ]
+  }
+ },
+ "TOKYOJANUARY": {
+  "url": "https://japanbystation.com/tokyo-in-january-2027",
+  "title": "Tokyo in January 2027: Weather, Sumo, What's Open After New Year, and the Dates to Plan Around",
+  "teaser": {
+   "lines": [
+    "In short: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
+    "Quick look at what's inside: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
+    "The short version: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
+    "What's in it: The sunniest month, sumo from the 10th to the 24th, and which days things are shut."
    ]
   }
  },
