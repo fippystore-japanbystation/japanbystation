@@ -1,0 +1,232 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "cherry-blossom-2027-3-dates",
+ "keyword": "SAKURA2027",
+ "guide": "japan-cherry-blossom-2027-when-and-where",
+ "format": "spring",
+ "punch": true,
+ "test": "zoom",
+ "series": "Japan spring 2027",
+ "emph": [
+  "Tokyo",
+  "Kyoto",
+  "Osaka",
+  "Hokkaido",
+  "star"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Kyoto",
+  "Osaka",
+  "Hakodate",
+  "Sapporo",
+  "Goryokaku",
+  "Heian"
+ ],
+ "promise": "Cherry blossoms 2027, three date windows: 28 Mar-5 Apr for Tokyo+Kyoto+Osaka in one trip; 6-15 Apr for Kyoto's later trees; late Apr-early May for Hokkaido. 2026 full-bloom dates from the JMA.",
+ "hook": {
+  "tag": "JAPAN SPRING 2027",
+  "lines": [
+   "Cherry blossoms",
+   "in 2027?",
+   "Save these 3 dates"
+  ]
+ },
+ "cover": {
+  "title": "Cherry blossoms|in [2027]:|3 dates to save",
+  "category": "JAPAN SPRING 2027",
+  "color": "pink",
+  "clip": "sk_osa.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_tower.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Cherry blossoms next spring? Save these three dates.",
+     "Cherry blossoms next spring? Save these 3 dates."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_ueno.mp4"
+    ],
+    [
+     "sk_osa.jpg"
+    ],
+    [
+     "sk_meg2.jpg"
+    ],
+    [
+     "sk_canal.mp4"
+    ],
+    [
+     "sk_osa2.jpg"
+    ],
+    [
+     "sk_train.mp4"
+    ],
+    [
+     "sk_pic.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: March twenty-eighth to April fifth.",
+     "One: 28 March to 5 April."
+    ],
+    [
+     "That's the week for Tokyo, Kyoto and Osaka in one trip.",
+     "That's the week for Tokyo, Kyoto and Osaka in one trip."
+    ],
+    [
+     "In twenty twenty-six, Tokyo peaked on March twenty-eighth, Kyoto on the thirtieth, and Osaka on April third.",
+     "In 2026, Tokyo peaked on 28 March, Kyoto on the 30th, and Osaka on 3 April."
+    ],
+    [
+     "Start in Tokyo, then go west.",
+     "Start in Tokyo, then go west."
+    ],
+    [
+     "The first forecasts come out in January, so keep a night or two flexible.",
+     "The first forecasts come out in January, so keep a night or two flexible."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "1",
+    "title": "28 March – 5 April",
+    "small": "Tokyo, then Kyoto + Osaka"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_hei3.jpg"
+    ],
+    [
+     "sk_hei4.jpg"
+    ],
+    [
+     "sk_canalb.mp4"
+    ],
+    [
+     "sk_hei2.jpg"
+    ],
+    [
+     "sk_hir.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: April sixth to the fifteenth.",
+     "Two: 6 to 15 April."
+    ],
+    [
+     "Can't come earlier? Go to Kyoto.",
+     "Can't come earlier? Go to Kyoto."
+    ],
+    [
+     "Some of its trees bloom late. The weeping cherries in the garden of Heian Shrine carry on into mid-April.",
+     "Some of its trees bloom late. The weeping cherries in the garden of Heian Shrine carry on into mid-April."
+    ],
+    [
+     "By then, Tokyo is usually past its peak.",
+     "By then, Tokyo is usually past its peak."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "6 – 15 April",
+    "small": "Kyoto's late trees"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk_gor2.jpg"
+    ],
+    [
+     "sk_gor.jpg"
+    ],
+    [
+     "sk_gor3.jpg"
+    ],
+    [
+     "sk_gor2b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: late April to early May, in Hokkaido.",
+     "Three: late April to early May, in Hokkaido."
+    ],
+    [
+     "In Hakodate, the cherry trees grow around a moat shaped like a star.",
+     "In Hakodate, the cherry trees grow around a moat shaped like a star."
+    ],
+    [
+     "A normal year peaks around May second there, and May sixth in Sapporo.",
+     "A normal year peaks around 2 May there, and 6 May in Sapporo."
+    ],
+    [
+     "But in twenty twenty-six, both were about twelve days early.",
+     "But in 2026, both were about 12 days early."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Late April – early May",
+    "small": "Hakodate and Sapporo"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk_shrine.mp4"
+    ],
+    [
+     "sk_bough.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full cherry blossom guide.",
+     "Comment DM for our full cherry blossom guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Cherry blossoms in 2027: 3 dates to save 🌸🗓️\nJapan spring 2027\n\n1️⃣ 28 March – 5 April: Tokyo, then Kyoto + Osaka\nIn 2026 full bloom was 28 March in Tokyo, 30 March in Kyoto and 3 April in Osaka. The first 2027 forecasts come out in January, so keep a night or two flexible.\n\n2️⃣ 6 – 15 April: Kyoto's late trees\nThe weeping cherries in Heian Shrine's garden carry on into mid-April, when Tokyo is usually past its peak.\n\n3️⃣ Late April – early May: Hokkaido\nHakodate's star-shaped moat is lined with cherry trees. A normal year peaks around 2 May there and 6 May in Sapporo, but 2026 was about 12 days early.\n\n💬 Comment DM and we'll send you our full cherry blossom guide (bloom dates for 9 cities, how to read the forecast, and where to see blossom as early as January).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Goryokaku-Tower (CC BY 4.0), Iso10970, Luka Peternel (CC BY-SA 4.0), KimonBerlin (CC BY-SA 2.0), Reginald Pentinio, Guilhem Vellut (CC BY 2.0).\n\n#CherryBlossom #Sakura2027 #Tokyo #Kyoto #Hokkaido"
+}

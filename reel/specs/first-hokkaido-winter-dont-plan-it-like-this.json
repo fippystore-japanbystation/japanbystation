@@ -1,0 +1,230 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "first-hokkaido-winter-dont-plan-it-like-this",
+ "keyword": "HOKKAIDODAYS",
+ "guide": "hokkaido-winter-3-5-or-7-days",
+ "format": "contrast",
+ "test": "contrast",
+ "punch": true,
+ "series": "Hokkaido this winter",
+ "emph": [
+  "Otaru",
+  "one hotel",
+  "Niseko",
+  "Hakodate"
+ ],
+ "pronounce": [
+  "Hakodate",
+  "Sapporo",
+  "Otaru",
+  "Asahiyama",
+  "Niseko",
+  "Biei",
+  "Hokkaido"
+ ],
+ "promise": "First winter in Hokkaido, 3 swaps: don't squeeze Hakodate into 3 days (3.5 h each way, 9,770 yen), do Sapporo + Otaru; don't change hotels every night, keep one Sapporo base with 2 day trips in 5 days; don't ski last, do Niseko first and finish in Sapporo (37 min from the airport).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "First winter in Hokkaido?",
+   "Don't plan it",
+   "like this"
+  ]
+ },
+ "cover": {
+  "title": "First winter in|Hokkaido? [Don't]|plan it like this",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "coral",
+  "clip": "hd_snow.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hd_h100.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "First winter in Hokkaido? Don't plan it like this.",
+     "First winter in Hokkaido? Don't plan it like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hd_kane.jpg"
+    ],
+    [
+     "hd_hok.jpg"
+    ],
+    [
+     "hd_win.mp4"
+    ],
+    [
+     "hd_hako.jpg"
+    ],
+    [
+     "ot_canal.jpg"
+    ],
+    [
+     "ot_lamps.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: only three days? Skip Hakodate.",
+     "One: only 3 days? Skip Hakodate."
+    ],
+    [
+     "From Sapporo, the fastest train takes three and a half hours, each way. It costs nine thousand, seven hundred seventy yen.",
+     "From Sapporo, the fastest train takes 3.5 hours, each way. It costs ¥9,770."
+    ],
+    [
+     "There and back, that's your whole day gone.",
+     "There and back, that's your whole day gone."
+    ],
+    [
+     "Do this instead: stay in Sapporo, and go to Otaru. Its snowy canal is forty-one minutes away.",
+     "Do this instead: stay in Sapporo, and go to Otaru. Its snowy canal is 41 minutes away."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "3 days? Skip Hakodate",
+    "small": "do Sapporo + Otaru instead"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hd_bus.mp4"
+    ],
+    [
+     "hd_case.jpg"
+    ],
+    [
+     "hd_brick.mp4"
+    ],
+    [
+     "hd_peng.jpg"
+    ],
+    [
+     "hd_hill.mp4"
+    ],
+    [
+     "hd_ning.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't change hotels every night.",
+     "Two: don't change hotels every night."
+    ],
+    [
+     "You'd drag your suitcase through the snow each morning.",
+     "You'd drag your suitcase through the snow each morning."
+    ],
+    [
+     "Do this instead: with five days, keep one hotel in Sapporo, and take two day trips.",
+     "Do this instead: with 5 days, keep one hotel in Sapporo, and take 2 day trips."
+    ],
+    [
+     "See the penguins at Asahiyama Zoo one day, and the white hills of Biei or Furano another.",
+     "See the penguins at Asahiyama Zoo one day, and the white hills of Biei or Furano another."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "5 days? Keep one hotel",
+    "small": "Sapporo base + 2 day trips"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hd_ski.mp4"
+    ],
+    [
+     "hd_nis.jpg"
+    ],
+    [
+     "hd_yroad.jpg"
+    ],
+    [
+     "hd_sap2.mp4"
+    ],
+    [
+     "hd_733.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't leave the ski resort for last.",
+     "Three: don't leave the ski resort for last."
+    ],
+    [
+     "The bus from Niseko to the airport takes about three and a half hours, and snow can make it slower.",
+     "The bus from Niseko to the airport takes about 3.5 hours, and snow can make it slower."
+    ],
+    [
+     "Do this instead: with a week, ski first, and finish in Sapporo.",
+     "Do this instead: with a week, ski first, and finish in Sapporo."
+    ],
+    [
+     "From there, the airport train takes about thirty-seven minutes.",
+     "From there, the airport train takes about 37 minutes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "7 days? Ski first",
+    "small": "finish in Sapporo, 37 min to CTS"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hd_snow.mp4"
+    ],
+    [
+     "hd_sap.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido day plans.",
+     "Comment DM for our full Hokkaido day plans."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "First winter in Hokkaido? Don't plan it like this ❄️🚆\nHokkaido this winter\n\n1️⃣ 3 days: don't squeeze in Hakodate\n❌ 3.5 hours each way by the fastest train, ¥9,770 a ride.\n✅ Stay in Sapporo and go to Otaru, 41 minutes away.\n\n2️⃣ 5 days: don't change hotels every night\n❌ A suitcase through the snow each morning.\n✅ One hotel in Sapporo + two day trips: the penguins at Asahiyama Zoo, then Biei or Furano.\n\n3️⃣ 7 days: don't leave the ski resort for last\n❌ Niseko to the airport is about 3.5 hours by bus, longer in heavy snow.\n✅ Ski first, finish in Sapporo. The airport train takes about 37 minutes.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full 3, 5 and 7 day plans (day by day, what it costs to get around, and when Hakodate does fit).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos: Pexels, and via Wikimedia Commons: 掬茶, MaedaAkihiko (CC BY-SA 4.0), 青子守歌 (CC BY-SA 3.0), Sachikaze (CC BY 2.5).\n\n#Hokkaido #Sapporo #Niseko #Otaru #JapanWinter"
+}

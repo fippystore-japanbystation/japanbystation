@@ -652,7 +652,7 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] SEO · namba-station-which-namba · NANKAI · page ✓  (Namba Station hub, 24 Nov; 4 stations, exits 14/4/15-B/27, rapi:t vs Airport Express vs OCAT bus, Swissotel/Monterey Grasmere/Cross/Namba Oriental, Jiyuken + Marufuku Coffee, n·e·s·t luggage counter)
 
 ## SUMMER 2027 ACTIVITIES (Ling 16 Dec 19:29: start spring + summer slowly; activities, not where to stay) — 1 line per run after SAKURA 2027
-- [ ] Hokkaido · Furano lavender + Biei Blue Pond day trip from Sapporo: when it blooms (last year's dates), Farm Tomita, tour vs train (LAVENDER)
+- [x] (page ✓ + reel ✓ 16 Dec: furano-lavender-biei-blue-pond-from-sapporo) Hokkaido · Furano lavender + Biei Blue Pond day trip from Sapporo: when it blooms (last year's dates), Farm Tomita, tour vs train (LAVENDER)
 - [ ] Hokkaido · Sapporo in summer: Odori beer garden, Summer Festival dates, day trips (SAPPOROSUMMER)
 - [ ] Tokyo · Summer fireworks near Tokyo: biggest shows, where to watch, last trains (FIREWORKS)
 - [ ] Kyoto · Gion Matsuri: which days to go, Yoiyama nights, heat tips (GIONMATSURI)

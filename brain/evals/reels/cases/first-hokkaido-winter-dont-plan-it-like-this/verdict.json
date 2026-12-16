@@ -1,0 +1,20 @@
+{
+ "slug": "first-hokkaido-winter-dont-plan-it-like-this",
+ "spec": "reel/specs/first-hokkaido-winter-dont-plan-it-like-this.json",
+ "video": "reel/out/first-hokkaido-winter-dont-plan-it-like-this.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~21:00 MYT: CONTRAST test (don't X, do Y): 3/5/7 days in Hokkaido; new guide; zoom test",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Hakodate warehouses and Hakodate from the ropeway, Hokuto express (summer shot), Otaru canal and lanterns, Sapporo streets, Asahiyama penguins, Biei hill, Ningle Terrace, Niseko village, Mt Yotei; ski clip = Japanese resort without a named place, suitcase photo generic"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "our checked guides: Hakodate 6 Dec, Niseko 11 Dec, zoo 9 Dec, no-car 16 Dec, New Chitose"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people only from behind, small or blurred; number plate cropped out"
+  }
+ }
+}

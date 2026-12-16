@@ -1,0 +1,20 @@
+{
+ "slug": "cherry-blossom-2027-3-dates",
+ "spec": "reel/specs/cherry-blossom-2027-3-dates.json",
+ "video": "reel/out/cherry-blossom-2027-3-dates.mp4",
+ "why_in_set": "v3 run 16 Dec 2026 ~21:00 MYT: SPRING: 3 date windows for cherry blossom 2027 (zoom test); DM = date guide + Shinkansen tickets",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Tokyo Tower, Ueno, Meguro River (Tokyo), Okazaki canal and Heian Shrine garden (Kyoto), Osaka Castle day/night, Goryokaku from the tower; one train-and-blossom clip with no place named, two close-up blossom clips"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "JMA 2026 full-bloom dates and normals from our 14 Dec page; Heian Shrine late weeping cherries from the same page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "picnic clip blurred and from behind; no faces"
+  }
+ }
+}

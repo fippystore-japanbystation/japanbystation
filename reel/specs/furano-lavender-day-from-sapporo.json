@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "furano-lavender-day-from-sapporo",
+ "keyword": "LAVENDER",
+ "guide": "furano-lavender-biei-blue-pond-from-sapporo",
+ "format": "summer",
+ "series": "Hokkaido summer 2027",
+ "emph": [
+  "July",
+  "Farm Tomita",
+  "free",
+  "Blue Pond"
+ ],
+ "pronounce": [
+  "Furano",
+  "Tomita",
+  "Sapporo",
+  "Biei",
+  "Asahikawa",
+  "Hokkaido"
+ ],
+ "promise": "Lavender in Hokkaido, one day from Sapporo: aim for mid-July (2026: ~12 July early purple, ~23 July late field), start at Farm Tomita (free, 8:30), train for the fields or a ~10 h day tour for fields + Blue Pond; new sightseeing train from 1 July 2027.",
+ "hook": {
+  "tag": "HOKKAIDO SUMMER 2027",
+  "lines": [
+   "Lavender in Hokkaido?",
+   "Plan the day",
+   "like this"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido's|[lavender] day:|plan it like this",
+  "category": "HOKKAIDO SUMMER 2027",
+  "color": "lilac",
+  "clip": "lv_choib.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "lv_sway.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Lavender in Hokkaido? Plan the day like this.",
+     "Lavender in Hokkaido? Plan the day like this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "lv_choi.jpg"
+    ],
+    [
+     "lv_f3.jpg"
+    ],
+    [
+     "lv_jy.jpg"
+    ],
+    [
+     "lv_rows.jpg"
+    ],
+    [
+     "lv_hino.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go in the middle of July.",
+     "One: go in the middle of July."
+    ],
+    [
+     "In twenty twenty-six, the dark purple fields at Farm Tomita peaked around July twelfth, and the late field around the twenty-third.",
+     "In 2026, the dark purple fields at Farm Tomita peaked around 12 July, and the late field around the 23rd."
+    ],
+    [
+     "By August, they start cutting it.",
+     "By August, they start cutting it."
+    ],
+    [
+     "Dates move every year, so give yourself two or three days, not one.",
+     "Dates move every year, so give yourself 2 or 3 days, not one."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "1",
+    "title": "Go in mid-July",
+    "small": "2026 peak: 12 to 23 July"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "lv_naka.jpg"
+    ],
+    [
+     "lv_f1.jpg"
+    ],
+    [
+     "lv_tf.jpg"
+    ],
+    [
+     "lv_soft.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: be at Farm Tomita when it opens.",
+     "Two: be at Farm Tomita when it opens."
+    ],
+    [
+     "It's free, and you don't need a booking. In summer it opens at half past eight.",
+     "It's free, and you don't need a booking. In summer it opens at 8:30."
+    ],
+    [
+     "July weekends are the busiest, so pick a weekday.",
+     "July weekends are the busiest, so pick a weekday."
+    ],
+    [
+     "And get the lavender ice cream.",
+     "And get the lavender ice cream."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Farm Tomita at opening",
+    "small": "free, no booking, from 8:30"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "lv_exp2.jpg"
+    ],
+    [
+     "lv_exp.jpg"
+    ],
+    [
+     "lv_sta.jpg"
+    ],
+    [
+     "lv_pond.jpg"
+    ],
+    [
+     "lv_pond2.jpg"
+    ],
+    [
+     "lv_pond3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: pick train or tour by the Blue Pond.",
+     "Three: pick train or tour by the Blue Pond."
+    ],
+    [
+     "Only want the fields? A direct train ran from Sapporo last summer: two hours, five thousand four hundred forty yen.",
+     "Only want the fields? A direct train ran from Sapporo last summer: 2 hours, ¥5,440."
+    ],
+    [
+     "The Blue Pond is in Biei, one more train and a bus away.",
+     "The Blue Pond is in Biei, one more train and a bus away."
+    ],
+    [
+     "A day tour does both in about ten hours, but you can't choose how long you stay.",
+     "A day tour does both in about 10 hours, but you can't choose how long you stay."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Train or day tour?",
+    "small": "want the Blue Pond too? Tour"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "lv_hinob.jpg"
+    ],
+    [
+     "lv_swayb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full lavender guide.",
+     "Comment DM for our full lavender guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Lavender in Hokkaido: plan the day like this 💜🚆\nHokkaido summer 2027\n\n1️⃣ Go in mid-July\nIn 2026 the dark purple fields at Farm Tomita peaked around 12 July and the late field around 23 July. They start cutting in August. Dates move every year, so give yourself 2 or 3 days.\n\n2️⃣ Farm Tomita when it opens\nFree, no booking. In summer 2026 it opened at 8:30. July weekends are the busiest, so pick a weekday.\n\n3️⃣ Train or day tour?\nOnly the fields: the direct train from Sapporo took about 2 hours in summer 2026, ¥5,440. Fields + Blue Pond in one day: a tour does both in about 10 hours.\n\n💬 Comment DM and we'll send you our full lavender guide (the new sightseeing train from 1 July 2027, the quieter field nearby, and a plan by train).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Lavender close-up clips: Pexels (illustrative). 📷 Photos via Wikimedia Commons: Choi2451, Jolly Yau (CC BY-SA 3.0), 663highland (CC BY 2.5), titanium22 (CC BY-SA 2.0), Maga-chan (CC BY-SA 2.1 JP), Blondinrikard Fröberg (CC BY 2.0), Douglas Perkins (CC BY 4.0), Totti, 掬茶, Yuutann1123, LR0725, MaedaAkihiko (CC BY-SA 4.0), AndyLeungHK (CC0).\n\n#Hokkaido #Furano #Lavender #Biei #JapanSummer"
+}
