@@ -1685,6 +1685,22 @@ if os.path.isdir(os.path.join(SRC,"img")): _sh.copytree(os.path.join(SRC,"img"),
 # Ling 12 Dec: standalone snowy sales page for the paid Trip Pack (site/shop/<slug>/index.html + images)
 if os.path.isdir(os.path.join(SRC,"shop")): _sh.copytree(os.path.join(SRC,"shop"), os.path.join(OUT,"shop"), dirs_exist_ok=True)
 if os.path.isdir(os.path.join(SRC,"plan")): _sh.copytree(os.path.join(SRC,"plan"), os.path.join(OUT,"plan"), dirs_exist_ok=True)  # Ling 12 Dec: interactive trip planner page
+if os.path.isdir(os.path.join(SRC,"discover")): _sh.copytree(os.path.join(SRC,"discover"), os.path.join(OUT,"discover"), dirs_exist_ok=True)  # Ling 17 Dec 07:29: Hokkaido discovery Beta at /discover/ (source: proto-discovery, make_beta.py)
+# Entry points into the Beta from every Hokkaido guide: one chip in the top "More for…" row and one line in "Keep planning Hokkaido". No pop-ups.
+_DISC_N=[0]
+for _f in os.listdir(OUT):
+    if not _f.endswith(".html"): continue
+    _pth=os.path.join(OUT,_f); _t=open(_pth,encoding="utf-8").read()
+    if '<span class="kicker">Hokkaido' not in _t or "/discover/" in _t: continue
+    _sl=_f[:-5]; _o=_t
+    _chip=f'<a href="/discover/#/dest/hokkaido" class="disc-chip" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'top\'}})}}catch(e){{}}">🗺️ Hokkaido map (Beta)</a>'
+    _t=re.sub(r'(<p class="kr-lab">[^<]*</p><div class="kr-chips">)', lambda m: m.group(1)+_chip, _t, count=1)
+    _line=f'<p class="disc-line">New: <a href="/discover/#/dest/hokkaido" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'bottom\'}})}}catch(e){{}}">explore Hokkaido on a map (Beta)</a>: search places, food and day plans, and see what\'s open on your dates.</p>'
+    _t=re.sub(r'(<section class="more" aria-labelledby="h-more"><h2 id="h-more">[^<]*</h2>)', lambda m: m.group(1)+_line, _t, count=1)
+    if _t!=_o:
+        _t=_t.replace("</head>","<style>.disc-chip{background:#FFF4EA!important;border-color:#F3C9A5!important}.disc-line{margin:0 0 10px}</style></head>",1)
+        open(_pth,"w",encoding="utf-8").write(_t); _DISC_N[0]+=1
+print("discover beta entry links on Hokkaido guides:",_DISC_N[0])
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:

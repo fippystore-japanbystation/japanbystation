@@ -147,7 +147,7 @@ function prefScore(p) { const T = trip(); let s = 0; if (T.with === "family") { 
 
 // ---------- your trip (shared by every page) ----------
 const trip = () => store.get("trip", {});
-const setTrip = o => { const t = Object.assign(trip(), o); Object.keys(t).forEach(k => { if (t[k] === "" || t[k] == null) delete t[k] }); store.set("trip", t); tripBtn() };
+const setTrip = o => { const t = Object.assign(trip(), o); Object.keys(t).forEach(k => { if (t[k] === "" || t[k] == null) delete t[k] }); store.set("trip", t); tripBtn(); ev("discover_trip_set", { fields: Object.keys(o).join(",") }) };
 const WITH = { solo: "Solo", couple: "Couple", family: "Family with kids", friends: "Friends" };
 function tripSummary(T = trip()) { const a = []; if (T.st) a.push("Staying in " + cityName(T.st)); if (T.d1) a.push(fmtRange(day0(T.d1), day0(T.d2 || T.d1))); if (T.car) a.push(T.car === "nocar" ? "No car" : "With a car"); if (T.with) a.push(WITH[T.with]); return a.join(" · ") }
 function tripBtn() { const T = trip(), n = Object.keys(T).length; const b = $("#tripBtn"); if (!b) return; b.classList.toggle("set", n > 0); b.innerHTML = SV(IC.bag, 17) + `<span>${n ? "My trip" : "Your trip"}</span>` }
@@ -157,7 +157,7 @@ function tripBar() { const T = trip(); if (!Object.keys(T).length) return ""; re
 const saved = () => store.get("saved", { places: [], guides: [] });
 function isSaved(kind, id) { return saved()[kind].includes(id) }
 const heartSvg = on => `<svg width="18" height="18" viewBox="0 0 24 24" fill="${on ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" aria-hidden="true">${HEARTP}</svg>`;
-function toggleSave(kind, id, quiet) { const s = saved(); const i = s[kind].indexOf(id); if (i >= 0) { s[kind].splice(i, 1); quiet || toast("Removed from My Japan") } else { s[kind].unshift(id); quiet || toast("Saved to My Japan") } store.set("saved", s); $$(`[data-save="${kind}:${id}"]`).forEach(b => { b.classList.toggle("on", i < 0); b.innerHTML = heartSvg(i < 0) + (b.dataset.lbl ? " " + (i < 0 ? "Saved" : "Save") : "") }) }
+function toggleSave(kind, id, quiet) { const s = saved(); const i = s[kind].indexOf(id); if (i >= 0) { s[kind].splice(i, 1); quiet || toast("Removed from My Japan") } else { s[kind].unshift(id); quiet || toast("Saved to My Japan") } store.set("saved", s); ev(i < 0 ? "discover_save" : "discover_unsave", { kind, item: id }); $$(`[data-save="${kind}:${id}"]`).forEach(b => { b.classList.toggle("on", i < 0); b.innerHTML = heartSvg(i < 0) + (b.dataset.lbl ? " " + (i < 0 ? "Saved" : "Save") : "") }) }
 const heart = (kind, id, cls = "heart", lbl) => { const on = isSaved(kind, id); return `<button class="${cls} ${on ? "on" : ""}" data-save="${kind}:${id}" ${lbl ? 'data-lbl="1"' : ""} aria-label="Save">${heartSvg(on)}${lbl ? " " + (on ? "Saved" : "Save") : ""}</button>` };
 function recent(id) { const r = store.get("recent", []).filter(x => x !== id); r.unshift(id); store.set("recent", r.slice(0, 12)) }
 document.addEventListener("click", e => { const b = e.target.closest("[data-save]"); if (b) { e.preventDefault(); e.stopPropagation(); const [k, id] = b.dataset.save.split(":"); toggleSave(k, id) } });
@@ -611,6 +611,7 @@ function search() {
   const sub = (p, from) => { if (from) { const t = timeFrom(p, from); const sn = cityName(from); return (t ? fmtMin(t[0]) + " from " + sn : (p.ll ? fmtKm(km(startLL(from), p.ll)) + " from " + sn + " · time not checked" : "location being verified")) + " · " + p.v } return p.area + " · " + (TYNAME[p.ty] || "") + " · " + p.v };
   const avOrder = p => (R ? { on: 0, part: 8, unv: 15, off: 60 }[avail(p, R)] || 0 : 0);
   let body = ""; const fq = c.route ? null : foodQ(q);
+  if (q && q !== _lastQ) { _lastQ = q; ev("discover_search", { search_term: q.slice(0, 80), kind: fq ? "food" : c.route ? "route" : "general" }) }
   if (fq) {
     body += foodAnswer(fq, R);
     if (gIn.length) body += gBlock(0, "Food guides");
@@ -979,12 +980,22 @@ $("#demoBtn").onclick = () => { const d = $("#demo"); d.classList.toggle("hidden
  <button class="go" onclick="hideDemo()">Close</button>` };
 window.hideDemo = () => $("#demo").classList.add("hidden");
 
+// ---------- ANALYTICS (GA4 tag is added by the site build; team visits excluded via ?team=1) ----------
+const ev = (n, p) => { try { if (window.gtag) gtag("event", n, Object.assign({ section: "discover" }, p || {})) } catch (e) {} };
+let _pv = 0, _lastQ = "";
+document.addEventListener("click", e => { const a = e.target.closest && e.target.closest("a[href]"); if (!a) return; const u = a.getAttribute("href");
+  if (u.includes("google.com/maps")) ev("discover_directions", {});
+  else if (u.startsWith(LIVE)) ev("discover_guide_click", { link_url: u.slice(0, 150), from_view: (location.hash || "#/").split("?")[0] });
+  else if (/^https?:/.test(u)) ev("discover_outbound", { link_url: u.slice(0, 150), from_view: (location.hash || "#/").split("?")[0] });
+}, true);
 function route() {
   document.documentElement.style.setProperty("--toph", $(".top").offsetHeight + "px");
   const h = location.hash || "#/"; const p = h.slice(2).split("?")[0].split("/");
   if (MAP && p[0] !== "map") { MAP.remove(); MAP = null }
   document.body.classList.toggle("feedmode", p[0] === "inspire"); document.body.classList.toggle("mapmode", p[0] === "map");
   window.scrollTo(0, 0); nav(); tripBtn();
+  if (_pv++) ev("page_view", { page_location: location.href, page_title: "Discover " + (p[0] || "home") });
+  ev("discover_view", { view: p[0] || "home", item: (p[1] || "").slice(0, 60) });
   if (p[0] === "" || h === "#/") return home();
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
