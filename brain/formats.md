@@ -41,3 +41,6 @@ only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROP
 | spring | none yet (start 17 Dec) | — |
 | summer | none yet (start 17 Dec) | — |
 | len30 | 1 of 3 made, 0 posted | 16 Dec 16:15 |
+
+## Opening speed log
+- 16 Dec 20:40: winners reach point 1 at ~3 s (hook 9 words); 16 Dec Reels ~4 s (10–12 words, empty pills) with lower watch time. Rule: hook ≤ 9 words (grader Q10/Q16). 12 of 14 waiting Reels re-cut.

@@ -66,7 +66,11 @@ def grade(slug):
     def secs(x): return len(" ".join(c[0] for c in x["clauses"]).split()) / wps + gap
     pts = [x for x in S if re.fullmatch(r"k\d+", x["id"])]
     th = secs(hook); tc = sum(secs(x) for x in pts); te = sum(secs(x) for x in cta)
-    q("Q10 opening is short (about 3–4 s, max 4.5 s)", th <= 4.5, f"opening ~{th:.1f}s")
+    # Ling 16 Dec 20:33 ("opening太慢"): winners (Don't ski 9 words, New Chitose 9 words) reach point 1 at ~3 s; the 16 Dec Reels
+    # (11–12-word hooks, empty 1?/2?/3? pills) reached it at ~4 s and lost viewers. Hook max 9 spoken words, point 1 by ~3 s.
+    _hw = len(" ".join(c[0] for c in hook["clauses"]).split())
+    q("Q10 opening is fast: hook ≤ 9 spoken words, point 1 starts by ~3 s", _hw <= 9 and th <= 3.5, f"hook {_hw} words, opening ~{th:.1f}s")
+    q("Q16 no empty-list teaser (1?/2?/3? pills) in the opening", not s.get("empty_list"), "empty_list on" if s.get("empty_list") else "")
     q("Q11 content is 20 s or more and longer than opening + ending", tc >= 20 and tc > th + te, f"content ~{tc:.1f}s vs opening+ending ~{th+te:.1f}s")
     thin = [x["id"] for x in pts if len(x["clauses"]) < 3]
     q("Q12 every point is explained (point + 2–3 sentences: why it matters / what to do)", not thin, "thin: " + ", ".join(thin))

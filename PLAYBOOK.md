@@ -861,3 +861,10 @@ brain/formats.md is the single list of every Reel format, its status, daily targ
 STAY VIDEOS CLARIFIED (Ling 16 Dec 19:47): "no where-to-stay" only means no plain "where to stay in spring/summer" Reels yet. A focused stay CONTRAST is fine any season: "Most people stay in X. You're better off in Y, because <2–3 concrete reasons>. Another good option: Z." ONE clear point per video (format id "staycontrast" in brain/formats.md), facts from the guide, booking line in the DM only.
 
 STAY CONTRAST, HOW TO SAY IT (Ling 16 Dec 19:48): never call X bad — X stays the fine second choice. Shape: "Most people stay in X. We'd pick Y, because <ONE concrete reason, e.g. 3 min to the airport train / quiet at night / breakfast markets at the door>. X works too if <when X suits>." CTA: "Comment DM for our full comparison of X and Y." Each such Reel needs its OWN in-depth comparison page on the website (X vs Y: who each suits, walking times to stations, price for the same night, food nearby, noise, luggage) with hotel booking lines for BOTH areas (Trip.com/Expedia/Klook hotel), because people book from these pages. Write the page first, then the Reel.
+
+
+## FAST OPENING (Ling 16 Dec 20:33: "现在视频opening太慢…之前这视频进重点很快，save和repost都很多")
+Measured on the rendered files: the winners reach "One:" at ~3 s (Don't ski 287 saves / 265 shares; New Chitose 17.8k views), the 16 Dec Reels at ~4 s (hooks of 10–12 words, some with empty 1?/2?/3? pills). From now on:
+- Spoken hook ≤ 9 words, plain: "<situation>? <N> <payoff>." e.g. "Don't ski? Three ways to play in Sapporo's snow." No "Here's how", no "this winter" padding, no second clause.
+- Point 1 starts by ~3 s; the first point line is short (≤ 8 words) and its first detail sentence carries a number or a place.
+- Never empty_list pills. Grader Q10 (hook ≤ 9 words + opening ≤ ~3.5 s) and Q16 (no empty list) enforce it.
