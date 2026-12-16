@@ -9,7 +9,7 @@
    "line": "JR",
    "line_color": "#9ACD32",
    "exit": "Hachiko",
-   "note": "Square about 50 m"
+   "note": "From the subway: Exit A8"
   },
   {
    "to": "SHIBUYA SKY",
@@ -45,7 +45,7 @@
   }
  ],
  "tips": [
-  "Saikyo Line now stops beside the Yamanote (since 2020)"
+  "The JR Hachiko gate moved 60 m east in 2025: follow the signs"
  ],
- "checked": "7 Dec 2026"
+ "checked": "16 Dec 2026"
 }
