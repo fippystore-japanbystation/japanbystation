@@ -68,3 +68,4 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 ## Agoda (CJ) — APPROVED 16 Dec 2026 20:15 MYT
 Welcome email from CJ "Agoda Global" to fippystore@gmail.com. Commission on DEPARTED accommodation bookings: 4% (up to 50/month), 4.5% (51–300), 5% (301+). Cookie only 1 DAY (Expedia 7 days). Brand bidding on search ads prohibited.
 Links need CJ deep links (Ling signed out of CJ in the built-in browser on 16 Dec; he must sign in once). Use Agoda as an extra hotel option where Asian travellers book (Agoda is strong in Asia), not to replace Trip.com/Expedia lines.
+Agoda live 16 Dec 20:40: CJ PID 101956438, evergreen deep link 17364407, format https://www.kqzyfj.com/click-101956438-17364407?url=<encoded agoda URL>&sid=<sub>. On 13 where-to-stay pages (AGODABOOK in build.py), row order Expedia → Agoda → Trip.com. DMs keep Expedia (7-day cookie). Commission paid only on DEPARTED (completed) stays.

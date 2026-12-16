@@ -529,11 +529,24 @@ TRIPBOOK={"sapporo-where-to-stay-first-trip.html":"sapporo","sapporo-in-december
  "osaka-hotels-by-budget.html":"osaka","nakazakicho-vs-umeda-hotel.html":"osaka","noda-osaka-base-for-umeda.html":"osaka",
  "tokyo-where-to-stay-first-trip.html":"tokyo","shibuya-quiet-base-yoyogi.html":"tokyo","tokyo-last-train-times-and-where-to-stay.html":"tokyo",
  "kyoto-where-to-stay-first-trip.html":"kyoto"}
+# Ling 16 Dec 20:21 ("也可以开始放agoda了，priority agoda / expedia"): Agoda via CJ (approved 16 Dec; PID 101956438, evergreen
+# deep link 17364407; 4% on departed stays, 1-day cookie). Website hotel rows: Expedia first, Agoda second, Trip.com after.
+# DMs keep Expedia (7-day cookie suits people who book days after reading).
+from urllib.parse import quote as _q
+def _AGODA(path,sub): return "https://www.kqzyfj.com/click-101956438-17364407?url="+_q("https://www.agoda.com"+path,safe="")+"&sid="+_q(sub,safe="")
+_AGCITY={"sapporo":"Sapporo","osaka":"Osaka","tokyo":"Tokyo","kyoto":"Kyoto","fukuoka":"Fukuoka","naha":"Naha","kanazawa":"Kanazawa","hakone":"Hakone"}
+AGODABOOK=dict(TRIPBOOK); AGODABOOK.update({"fukuoka-where-to-stay-first-trip.html":"fukuoka","naha-where-to-stay-do-you-need-a-car.html":"naha",
+ "kanazawa-where-to-stay-station-korinbo-higashi-chaya.html":"kanazawa","hakone-base-yumoto-gora-lake-ashi.html":"hakone"})
 for _s,_c in TRIPBOOK.items():
     _nm,_pp=_TRIPCITY[_c]
     _row=(f"{_nm} hotels on Trip.com",f"One more place to compare {_nm} hotels, with prices and guest reviews; handy if you already use Trip.com.",_TRIP(_pp,"web-"+_s[:-5][:40]))
     _rs=list(BOOK.get(_s,[])); _hi=[i for i,r in enumerate(_rs) if re.search(r'\b(hotels?|stays?|rooms?)\b',r[0],re.I)]
     _rs.insert((_hi[0]+1) if _hi else len(_rs),_row); BOOK[_s]=_rs   # right after the first hotel row
+for _s,_c in AGODABOOK.items():
+    _nm=_AGCITY[_c]
+    _row=(f"{_nm} hotels on Agoda",f"Compare {_nm} hotels and apartments with guest reviews; Agoda often has good rates for Asian travellers.",_AGODA(f"/city/{_c}-jp.html","web-"+_s[:-5][:40]))
+    _rs=list(BOOK.get(_s,[])); _hi=[i for i,r in enumerate(_rs) if re.search(r'\b(hotels?|stays?|rooms?|ryokan)\b',r[0],re.I) and "Trip.com" not in r[0]]
+    _rs.insert((_hi[0]+1) if _hi else len(_rs),_row); BOOK[_s]=_rs   # Expedia row, then Agoda, then Trip.com
 for _s,_rows in BOOK.items():
     if _s not in pages: continue
     _h,_c,_b=pages[_s]
