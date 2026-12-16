@@ -21,7 +21,7 @@ only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROP
 | food | food / practical answers (what to wear, etc.) | ACTIVE | 1 | Ling 16 Dec 00:45 |
 | spring | spring activities (sakura spots, sakura day trips…) | ACTIVE | 2 | Ling 16 Dec 19:32 |
 | summer | summer activities (lavender, festivals, fireworks, Fuji climb…) | ACTIVE | 2 | Ling 16 Dec 19:32 |
-| staycontrast | "Most people stay in X. Better stay in Y, because … (2–3 concrete reasons). Another good option: Z." One clear point per video, not a list of areas. Any season; Trip.com/Expedia line in the DM if the guide has one | ACTIVE (allowed, no fixed target; can fill the contrast slot) | 0–1 | Ling 16 Dec 19:47 |
+| staycontrast | "Most people stay in X. We'd pick Y, because <one concrete reason>. X works too if …" — never call X bad; CTA "DM for our full comparison"; needs an in-depth X-vs-Y web page with booking lines for both One clear point per video, not a list of areas. Any season; Trip.com/Expedia line in the DM if the guide has one | ACTIVE (allowed, no fixed target; can fill the contrast slot) | 0–1 | Ling 16 Dec 19:47 |
 | len30 | 30-s version of any of the above (test flag "test":"len30") | TEST | 3 total | self-review 16 Dec |
 | planner | planner screen Reels | DROPPED | 0 | Ling 15 Dec 22:43 (nobody clicked affiliate) |
 | pick123 | "pick 1/2/3" engagement Reels | DROPPED | 0 | Ling 15 Dec 21:17 (all looked worse) |
