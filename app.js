@@ -75,7 +75,7 @@ function lrow(p, sub) { return `<a class="lrow" href="#/place/${p.id}"><div clas
 function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = colPlaces(c).find(x => x.img); return `<a class="tile" href="#/c/${c.id}">${p && p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : ""}<span>${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
 const gimg = s => D.guides[s] && D.guides[s].img;
 const shortT = s => { const t = (D.guides[s] || {}).t || s; return t.split(/[:?]/)[0] };
-function glink(s, sid, sec) { const g = D.guides[s] || {}; return `<a href="${LIVE}${s}${sid ? "#" + sid : ""}" target="_blank" rel="noopener">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : `<div class="gi"></div>`}<div><div class="gt">${esc(g.t || s)}</div><div class="gs">${sec ? "Section: " + esc(sec) : esc((g.c || "").slice(0, 90))}</div></div></a>` }
+function glink(s, sid, sec) { const g = D.guides[s] || {}; return `<a href="${LIVE}${s}${sid ? "#" + sid : ""}" target="_blank" rel="noopener">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : `<div class="gi"></div>`}<div><div class="gt">${esc(g.t || s)}</div><div class="gs">${sec ? "Section: " + esc(sec === "Top" ? "Intro" : sec) : esc((g.c || "").slice(0, 90))}</div></div></a>` }
 
 // ---------- pages ----------
 function home() {
