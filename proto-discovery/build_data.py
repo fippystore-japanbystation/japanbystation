@@ -97,7 +97,69 @@ for q in N:
     places.append(dict(id=q["id"],n=q["n"],al=q["al"],ty=q["ty"],area=q["area"],ll=ll,approx=q["id"] in GV["approx"] or (q["geo"] is not None and q["ty"]=="event"),approxnote=GV["approx"].get(q["id"],""),
         why=q["why"],t=q["t"],tt=q["tt"],v=q["v"],car=q["car"],tags=q["tags"],st=None,season=q["season"],img=(IM.get(q["id"]) or [None,None])[0],credit=(IM.get(q["id"]) or [None,None])[1],g=q["g"],mentions=gs,nment=len(ment),
         ot={},hook=q["why"],ph=PH2.get(q["id"],1) if q["id"] in IM else 0,closed=[],av=q["av"],intro=q["intro"],hl=q["hl"],kind=q["av"]["kind"],new=True))
+from food_v23 import F as FOOD
+from hakodate_v23 import HN, HOL_HK
+from avail_def import A as AA
+GEO3=json.load(open("/home/claude/proto/geo_v23.json"))
+MEALN={"b":"breakfast","l":"lunch","d":"dinner","n":"late night"}
+def mentions_for(names, g):
+    ment=[]
+    for s_,L in secs.items():
+        seen=set()
+        for (sid,stt),t in L:
+            if any(re.search(r'\b'+re.escape(a)+r'\b',t) for a in names if len(a)>3) and (s_,sid) not in seen:
+                seen.add((s_,sid)); ment.append([s_,sid,stt])
+    gs=[]
+    for s_,sid,stt in ment:
+        if s_ not in [x[0] for x in gs]: gs.append([s_,sid,stt])
+    if g not in [x[0] for x in gs]: gs.insert(0,[g,"",""])
+    else: gs.sort(key=lambda x: x[0]!=g)
+    return gs,len(ment)
+PIDX={p["id"]:p for p in places}
+def llof(k):
+    if k in GEO3: return GEO3[k]
+    if k in GV["geo"]: return GV["geo"][k]
+    return PIDX[k]["ll"] if k in PIDX else None
+for x in FOOD:
+    ml=", ".join(MEALN[c] for c in x["meals"])
+    rv="required" if x["reserve"] and ("book" in x["reserve"].lower() and "no book" not in x["reserve"].lower()) and x["id"] in ("ichiryuan",) else ("recommended" if x["reserve"] and "book" in x["reserve"].lower() and "no book" not in x["reserve"].lower() else None)
+    av=AA(hours=x["hours"], price=x["price"], closed=x["closed"], weekly=x["weekly"], reserve=rv, rnote=x["reserve"], status="verified" if x["hours"] else "unverified", checked=x["chk"] if x["hours"] else "", src=x["g"], note=x["note"])
+    if x["hol"]: av["hol"]=x["hol"]
+    if x["holnote"]: av["holnote"]=x["holnote"]
+    why=x["dishes"]+"."+(" "+x["hours"]+"." if x["hours"] else "")
+    intro=f'{x["cuisine"]} at {x["where"]}. {x["dishes"]}.'+(f' Open {x["hours"]}.' if x["hours"] else " Hours aren't in our guide yet.")+(f' {x["price"]}.' if x["price"] else "")+(f' {x["note"]}' if x["note"] else "")
+    hl=[h for h in [x["dishes"], ("Hours: "+x["hours"]) if x["hours"] else "", ("Price: "+x["price"]) if x["price"] else "", ("Payment: "+x["pay"]) if x["pay"] else "", x["reserve"], ("Good for: "+ml)] if h]
+    gs,nm=mentions_for([x["n"].split(" (")[0]],x["g"])
+    ll=GEO3.get(x["id"]); area="Hakodate" if x["nbh"].startswith("Hakodate") else "Sapporo"
+    tags=["nocar","food"]+x["tags"]+(["breakfast"] if "b" in x["meals"] and "breakfast" not in x["tags"] else [])+(["late"] if "n" in x["meals"] else [])
+    places.append(dict(id=x["id"],n=x["n"],al=[x["ja"]],ty="food",area=area,ll=ll,approx=False,why=why,t=None,tt=None,v="45 min",car=False,tags=tags,st=None,season="All year",img=None,credit=None,g=x["g"],
+        mentions=gs,nment=nm,ot={},hook=x["dishes"],ph=0,closed=[],av=av,intro=intro,hl=hl,kind="place",new=True,
+        food=dict(ja=x["ja"],cz=x["cz"],cuisine=x["cuisine"],dishes=x["dishes"],meals=x["meals"],nbh=x["nbh"],where=x["where"],lo=x["lo"],pay=x["pay"],reserve=x["reserve"],fam=x["fam"],chk=x["chk"])))
+for q in HN:
+    gs,nm=mentions_for([q["n"]]+q["al"],q["g"]); ll=llof(q["geo"] or q["id"])
+    places.append(dict(id=q["id"],n=q["n"],al=q["al"],ty=q["ty"],area="Hakodate",ll=ll,approx=bool(q["geo"]) and q["ty"]!="station",why=q["why"],t=q["t"],tt=q["tt"],v=q["v"],car=False,tags=q["tags"],st=None,season="All year",
+        img=None,credit=None,g=q["g"],mentions=gs,nment=nm,ot={},hook=q["why"],ph=0,closed=[],av=q["av"],intro=q["intro"],hl=q["hl"],kind=q["av"]["kind"],new=True,**({"food":q["food"]} if q["food"] else {})))
+from hol_def import H as HOL, CHK as HCHK
+HOL.update(HOL_HK)
+for p in places:
+    h=HOL.get(p["id"]); a=p["av"]
+    if not a: continue
+    if a["kind"] in ("stay","station"): a["na"]=True
+    if not h: continue
+    if h.get("na"): a["na"]=True
+    a["closed"]=a["closed"]+[c for c in h.get("closed",[]) if c[:2] not in [x[:2] for x in a["closed"]]]
+    for k in ("weekly","special"): a[k]=(a.get(k) or [])+h.get(k,[])
+    for k in ("status","hours","src_url"):
+        if h.get(k): a[k]=h[k]
+    if h.get("hol"): a["hol"]=h["hol"]
+    if h.get("holnote"): a["holnote"]=h["holnote"]
+    a["holchk"]=HCHK
+    if h.get("src_url") or h.get("hol"): a["checked"]=HCHK
 st={k:dict(n=v,ll=G[k]) for k,v in STATIONS.items()}
-json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
+from hakodate_v23 import GAPS_HK
+from ourtake_v23 import OT2
+for p in places:
+    if p["id"] in OT2 and not p.get("ot"): p["ot"]=dict(OT2[p["id"]],ed=True)
+json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK}),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
-for p in places: print(p["id"],len(p["mentions"]),p["nment"])
+
