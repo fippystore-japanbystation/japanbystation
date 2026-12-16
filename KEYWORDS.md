@@ -157,3 +157,15 @@ Relative interest: osaka station ≈ 50 (falling from 100 to ~30 over the year) 
 - hakata station chikushi exit / chikushi exit bus stop · autocomplete 11 Dec · med · hakata-station-which-exit (Chikushi FAQ still on hold)
 - shin osaka to namba station jr pass / price · autocomplete 11 Dec · med · shin-osaka-to-namba-station ✓
 - ginza food court / food hall / food alley · autocomplete 11 Dec · med · ginza-food-halls ✓ (FAQ 4 = food court)
+
+## Autocomplete 17 Dec (SEO audit 17 Dec run 1, gl=us)
+- tokyo in february 2027 / weather / what to wear / snow · autocomplete · high (seasonal) · none → TOPICS SEO line
+- osaka in february 2027 / weather / things to do · autocomplete · high (seasonal) · none → TOPICS SEO line
+- kyoto in january 2027 / weather / snow / what to do · autocomplete · high (seasonal) · none → TOPICS SEO line
+- mt fuji climbing season 2027 / climbing mt fuji in april, may, june, october… · autocomplete · high · climb-mt-fuji-from-tokyo-gate-hut-gear (season table + FAQ 3 ✓; month by month not answered) · watch
+- osaka castle which station / which entrance / which gate / is it worth visiting / is it free · autocomplete · med · osaka-castle-inside-or-just-the-park ✓
+- osaka castle cherry blossom / illumination / night · autocomplete · med (spring) · osaka-cherry-blossom-spots-by-station ✓ (turret openings 2027 added)
+- omihachiman day trip from kyoto / ropeway / la collina / things to do · autocomplete · med · omihachiman-canal-boat-half-day (Kyoto train added 17 Dec; ropeway + La Collina = not covered)
+- osaka amazing pass 2027 / official website / attractions / aquarium · autocomplete · high · osaka-amazing-pass-worth-it ✓
+- kanazawa station restaurants / ekiben / food / breakfast · autocomplete + GSC (27) · med · kanazawa-station-food-before-the-shinkansen ✓ (sit-down breakfast added 17 Dec)
+- osaka station to shin osaka / kyoto / usj / nara deer park / dotonbori · autocomplete · high · first three + Nara have pages; to USJ: usj-tickets only
