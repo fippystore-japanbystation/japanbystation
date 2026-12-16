@@ -299,7 +299,8 @@ function addPins(map, ps, opts = {}) {
   }
   return mk;
 }
-function fit(map, ps, from) { const pts = ps.map(p => p.ll); if (from) pts.push(startLL(from)); if (!pts.length) return; const b = new maplibregl.LngLatBounds(); pts.forEach(l => b.extend([l[1], l[0]])); map.fitBounds(b, { padding: 50, maxZoom: 13, duration: 0 }) }
+function fit(map, ps, from, pad) { const pts = ps.map(p => p.ll); if (from) pts.push(startLL(from)); if (!pts.length) return; const b = new maplibregl.LngLatBounds(); pts.forEach(l => b.extend([l[1], l[0]])); map.fitBounds(b, { padding: pad || 50, maxZoom: 13, duration: 0 }) }
+const MPAD = { top: 80, bottom: 300, left: 40, right: 110 };
 function stationPin(map, id) { const el = document.createElement("div"); el.className = "pin st"; el.innerHTML = `<i>🚉</i><span>${esc(D.stations[id].n)}</span>`; new maplibregl.Marker({ element: el, anchor: "left" }).setLngLat([startLL(id)[1], startLL(id)[0]]).addTo(map) }
 function miniMap(elId, ps, from, interactive) {
   const el = document.getElementById(elId); if (!el || !window.maplibregl) return;
@@ -330,11 +331,11 @@ function mapPage() {
     if (center) {
       const draw = r => { const src = map.getSource("rad"); const f = circle(center.ll, r); src ? src.setData(f) : (map.addSource("rad", { type: "geojson", data: f }), map.addLayer({ id: "rad", type: "fill", source: "rad", paint: { "fill-color": "#C8102E", "fill-opacity": .08 } }), map.addLayer({ id: "radl", type: "line", source: "rad", paint: { "line-color": "#C8102E", "line-width": 1.5, "line-dasharray": [2, 2] } }));
         const inR = D.places.filter(p => km(center.ll, p.ll) <= r).sort((a, b) => km(center.ll, a.ll) - km(center.ll, b.ll)); showCards(inR);
-        const b = new maplibregl.LngLatBounds(); f.geometry.coordinates[0].forEach(c => b.extend(c)); map.fitBounds(b, { padding: 30, duration: 400 });
+        const b = new maplibregl.LngLatBounds(); f.geometry.coordinates[0].forEach(c => b.extend(c)); map.fitBounds(b, { padding: MPAD, duration: 400 });
         document.querySelectorAll("[data-r]").forEach(x => x.classList.toggle("on", +x.dataset.r === r)) };
       $(".mapbar .chips").innerHTML = `<button class="on" style="background:var(--ink);border-color:var(--ink)">What's around ${esc(center.n)}?</button>` + [0.5, 1, 3, 5, 10].map(r => `<button data-r="${r}">${r < 1 ? "500 m" : r + " km"}</button>`).join("") + `<button disabled style="opacity:.7">straight line</button>`;
       document.querySelectorAll("[data-r]").forEach(x => x.onclick = () => draw(+x.dataset.r)); draw(5); pick(center);
-    } else { fit(map, list); showCards(list) }
+    } else { fit(map, list, null, MPAD); showCards(list) }
     map.on("moveend", () => $("#area").classList.remove("hidden"));
   });
   $("#area").onclick = () => { const b = map.getBounds(); const vis = (center ? D.places : list).filter(p => b.contains([p.ll[1], p.ll[0]])); showCards(vis); $("#area").classList.add("hidden"); toast(vis.length + " places in this area") };
