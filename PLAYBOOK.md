@@ -868,3 +868,7 @@ Measured on the rendered files: the winners reach "One:" at ~3 s (Don't ski 287 
 - Spoken hook ≤ 9 words, plain: "<situation>? <N> <payoff>." e.g. "Don't ski? Three ways to play in Sapporo's snow." No "Here's how", no "this winter" padding, no second clause.
 - Point 1 starts by ~3 s; the first point line is short (≤ 8 words) and its first detail sentence carries a number or a place.
 - Never empty_list pills. Grader Q10 (hook ≤ 9 words + opening ≤ ~3.5 s) and Q16 (no empty list) enforce it.
+
+
+## ZOOM-IN TEST (Ling 16 Dec 20:45–20:49: "加一个 impact…直接以zoom in…sound soft一些，叮一声也可以")
+reelkit option "punch": true = when each point starts: a clean zoom-in (to 108 % in 0.18 s, then eases back), no shake, no flash, and a soft high "ding" instead of the whoosh/pop. Test: set "punch": true on every OTHER new Reel (half), tag "test":"zoom" in the spec; the self-review compares avg watch time and views of zoom vs no-zoom at the same age and logs it in brain/formats.md. Keep or drop after ~8 of each.

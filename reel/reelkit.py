@@ -86,6 +86,17 @@ def voice(spec, wd):
     json.dump(tj, open(wd + "timing.json", "w"), indent=1); return tj
 
 # ---------------- render ----------------
+def _punch_vf(ts):
+    """Ling 16 Dec 20:49 ZOOM test: when a point starts, a clean zoom-in (ease to 108 % in 0.18 s, hold 0.12 s,
+    ease back over 0.9 s). No shake, no flash."""
+    if not ts: return ""
+    def zt(t):
+        return (f"(0.08*(1-pow(1-(t-{t:.3f})/0.18,3))*between(t,{t:.3f},{t+0.18:.3f})"
+                f"+0.08*between(t,{t+0.18:.3f},{t+0.3:.3f})"
+                f"+0.08*(1-(t-{t+0.3:.3f})/0.9)*between(t,{t+0.3:.3f},{t+1.2:.3f}))")
+    z = "+".join(zt(t) for t in ts)
+    return f",scale=w='2*trunc(1080*(1+{z})/2)':h='2*trunc(1920*(1+{z})/2)':eval=frame,crop=1080:1920"
+
 # ---- sound effects (Ling, 24 Nov: key words get a sound + visual hit). All synthesised here: no licensed audio.
 def _sfx_track(path, events, END, sr=44100):
     n = int((END + 1.5) * sr); a = np.zeros(n, dtype=np.float32); rng = np.random.default_rng(7)
@@ -97,6 +108,11 @@ def _sfx_track(path, events, END, sr=44100):
             tt = np.arange(int(.45 * sr)) / sr
             x = .55 * np.sin(2 * np.pi * (90 - 50 * tt / .45) * tt) * np.exp(-tt * 9)
             x[:int(.06 * sr)] += .25 * rng.standard_normal(int(.06 * sr)) * np.exp(-np.arange(int(.06 * sr)) / (.012 * sr))
+            put(t, x)
+        elif k == "hit":       # Ling 16 Dec 20:49 ZOOM test: soft high "ding" when a point starts (not harsh)
+            tt = np.arange(int(.9 * sr)) / sr
+            x = (.09 * np.sin(2 * np.pi * 1568 * tt) + .04 * np.sin(2 * np.pi * 2349 * tt) + .02 * np.sin(2 * np.pi * 3136 * tt)) * np.exp(-tt * 6)
+            r = int(.004 * sr); x[:r] *= np.linspace(0, 1, r)
             put(t, x)
         elif k == "whoosh":    # card in: soft filtered-noise swoosh
             L = int(.32 * sr); env = np.sin(np.linspace(0, np.pi, L)) ** 2
@@ -173,8 +189,10 @@ def render(spec, tj, wd, stills=False):
 
     EMPH = {x.lower() for x in spec.get("emph", [])}
     ev = [(0.02, "impact")]
+    PUNCH = [B[k][0] for k in order[1:-1]] if spec.get("punch") else []   # test "punch": impact at each point start
     for k in order[1:]:
-        if S[k].get("card"): ev += [(B[k][0], "whoosh"), (B[k][0] + .05, "pop")]
+        if B[k][0] in PUNCH: ev.append((B[k][0], "hit"))
+        elif S[k].get("card"): ev += [(B[k][0], "whoosh"), (B[k][0] + .05, "pop")]
     ev.append((B[order[-1]][0] + .2, "ding"))
     last = -9
     for wd_ in tj["words"]:
@@ -282,7 +300,7 @@ def render(spec, tj, wd, stills=False):
                 d.text((x0 + 8 + w1 + 14, y + 20), t2, font=f2, fill=al(INK, a))
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
-        if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int(70 * (1 - lt / 0.12))))   # quick flash on every new part
+        if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch") and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
         caption(d, t)
         fade = min(1, (END - t) / .35)   # Ling 24 Nov: no fade-in, so the first frame (FB thumbnail) is never black
         if fade < 1: d.rectangle((0, 0, W, H), fill=(0, 0, 0, int(255 * (1 - max(0, fade)))))
@@ -302,7 +320,7 @@ def render(spec, tj, wd, stills=False):
         "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-i", wd + "voice.wav", "-stream_loop", "-1", "-i", music, "-i", wd + "sfx.wav",
         "-filter_complex",
-        f"[0:v][1:v]overlay=0:0:format=auto[v];[3:a]volume=0.32,afade=t=in:d=0.6,afade=t=out:st={END-1.4}:d=1.4[m];"
+        f"[0:v][1:v]overlay=0:0:format=auto{_punch_vf(PUNCH)}[v];[3:a]volume=0.32,afade=t=in:d=0.6,afade=t=out:st={END-1.4}:d=1.4[m];"
         f"[2:a]asplit=2[vo][sc];[m][sc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=350[md];[4:a]volume=0.9[fx];[vo][md][fx]amix=inputs=3:duration=first:normalize=0,apad[a]",
         "-map", "[v]", "-map", "[a]", "-t", str(END), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out + ".tmp.mp4"], stdin=subprocess.PIPE)
