@@ -1,0 +1,201 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a practical plan",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "otaru-snow-park-one-day-from-sapporo",
+ "keyword": "OTARU",
+ "guide": "otaru-from-sapporo-half-day-or-overnight",
+ "emph": [
+  "sleds and tubes",
+  "real grip",
+  "four people",
+  "cookie factory"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo",
+  "Bibai",
+  "Hokkaido"
+ ],
+ "promise": "Otaru canal plus a snow park in one day from Sapporo: snow play at Bibai first (waterproof trousers), then the canal (icy pavements, grip), and when the 10-hour tour makes sense versus the 41-minute train.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Otaru canal",
+   "+ a snow park",
+   "in one day"
+  ]
+ },
+ "cover": {
+  "title": "Otaru canal|+ a [snow park]|in one day",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ob_39078416.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ob_canal.mp4"
+    ],
+    [
+     "t_e.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Otaru and a snow park in one day from Sapporo? Here's how.",
+     "Otaru and a snow park in one day from Sapporo? Here's how."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "q_b.mp4"
+    ],
+    [
+     "t_d.mp4"
+    ],
+    [
+     "t_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: play in the snow first.",
+     "One: play in the snow first."
+    ],
+    [
+     "The day tours start at a snow park in Bibai, with sleds and tubes. No skiing needed.",
+     "The day tours start at a snow park in Bibai, with sleds and tubes. No skiing needed."
+    ],
+    [
+     "Wear waterproof trousers and gloves. Jeans get soaked fast.",
+     "Wear waterproof trousers and gloves. Jeans get soaked fast."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Snow park first",
+    "small": "sleds and tubes, no skiing"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ot1.jpg"
+    ],
+    [
+     "ob_39045643.jpg"
+    ],
+    [
+     "ob_35837239.jpg"
+    ],
+    [
+     "ot2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: then walk Otaru's canal and the old shopping street.",
+     "Two: then walk Otaru's canal and the old shopping street."
+    ],
+    [
+     "The pavements look normal, but a lot of them have ice you can't see. I nearly fell here myself.",
+     "The pavements look normal, but a lot of them have ice you can't see. I nearly fell here myself."
+    ],
+    [
+     "Wear shoes with real grip, and take small steps.",
+     "Wear shoes with real grip, and take small steps."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Then Otaru canal",
+    "small": "wear shoes with grip"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "r_h.mp4"
+    ],
+    [
+     "r_a.mp4"
+    ],
+    [
+     "q_c.mp4"
+    ],
+    [
+     "r_c.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: take a tour, or do it yourself?",
+     "Three: take a tour, or do it yourself?"
+    ],
+    [
+     "Only want Otaru? Go by train: forty-one minutes, eight hundred yen.",
+     "Only want Otaru? Go by train: 41 minutes, ¥800."
+    ],
+    [
+     "A tour makes sense if you want the snow park and the cookie factory too. That's about ten hours.",
+     "A tour makes sense if you want the snow park and the cookie factory too. That's about 10 hours."
+    ],
+    [
+     "It needs at least four people to run, so book a few days ahead.",
+     "It needs at least 4 people to run, so book a few days ahead."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Tour or by yourself?",
+    "small": "train to Otaru: 41 min, ¥800"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ob_39078416.jpg"
+    ],
+    [
+     "r_d.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Otaru guide.",
+     "Comment DM for our full Otaru guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru canal + a snow park in one day from Sapporo: how it works 🛷❄️\nHokkaido this winter\n\n1️⃣ Snow park first\nThe day tours start at a snow park in Bibai: sleds and tubes, no skiing needed. Wear waterproof trousers and gloves, jeans get soaked fast.\n\n2️⃣ Then Otaru's canal and old shopping street\nA lot of the pavements have ice you can't see (I nearly fell here myself). Shoes with real grip, small steps.\n\n3️⃣ Tour or by yourself?\nOnly Otaru: the train is 41 min and ¥800. Snow park + Otaru + the Shiroi Koibito cookie factory: a day tour, about 10 hours. It needs at least 4 people to run, so book a few days ahead.\n\n💬 Comment DM and we'll send you our full Otaru guide (a winter half day with times, the canal lamps, how to do the snow part without a tour).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (snow tubing clips: illustrative). 📷 Photos: Pexels; Fumikas Sagisavas (CC0), Yamaguchi Yoshiaki (CC BY-SA 2.0), via Wikimedia Commons.\n\n#Otaru #Sapporo #Hokkaido #JapanWinter #HokkaidoWinter"
+}

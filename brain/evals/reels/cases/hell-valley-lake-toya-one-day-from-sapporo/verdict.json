@@ -1,0 +1,20 @@
+{
+ "slug": "hell-valley-lake-toya-one-day-from-sapporo",
+ "spec": "reel/specs/hell-valley-lake-toya-one-day-from-sapporo.json",
+ "video": "reel/out/hell-valley-lake-toya-one-day-from-sapporo.mp4",
+ "why_in_set": "DAY TRIP: Hell Valley + Lake Toya (Ling 16 Dec, nightly review #3); DM = Noboribetsu + Lake Toya day tour",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Hell Valley in snow (2012, 2016) and Lake Toya photos, Hokkaido road/train clips; no Western-looking houses (two Pexels clips removed)"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "our guide pages (Jorudan / Yahoo Transit samples), MLIT tagengo-db read 16 Dec; Klook tour stops from the 6 Dec check, NOT re-opened (page refused)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people small, masked or from far away"
+  }
+ }
+}
