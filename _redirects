@@ -1,3 +1,5 @@
+/discover/hokkaido/* /discover/ 302
+/discover/hokkaido /discover/ 302
 /guides/:slug /:slug 301
 /guides/:slug.html /:slug.html 301
 /hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301
