@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "contrast",
+ "test": "contrast",
+ "slug": "cherry-blossoms-without-crowds-3-swaps",
+ "keyword": "QUIETSAKURA",
+ "guide": "cherry-blossom-japan-quiet-spots-no-crowds",
+ "series": "Japan this spring",
+ "emph": [
+  "free",
+  "weekday",
+  "picnics"
+ ],
+ "pronounce": [
+  "Ueno",
+  "Harimazaka",
+  "Myogadani",
+  "Maruyama",
+  "Gyoen",
+  "Kyoto",
+  "Osaka",
+  "Hamadera",
+  "Namba"
+ ],
+ "promise": "Cherry blossoms without the crowds, 3 swaps from 2026 Weathernews crowd ratings: Ueno -> Harimazaka (Tokyo, about 120 trees, free), Maruyama Park -> Kyoto Gyoen (about 1,000 trees, free), Osaka Castle -> Hamadera Park (20 min from Namba, 370 yen). Weekdays.",
+ "hook": {
+  "tag": "JAPAN THIS SPRING",
+  "lines": [
+   "Cherry blossoms",
+   "without the crowds:",
+   "3 easy swaps"
+  ]
+ },
+ "cover": {
+  "title": "Cherry blossoms|[without the crowds]|3 easy swaps",
+  "category": "TOKYO, KYOTO, OSAKA",
+  "color": "pink",
+  "clip": "ck_c.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ck_v1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Cherry blossoms without the crowds? Three easy swaps.",
+     "Cherry blossoms without the crowds? 3 easy swaps."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ck_v3.mp4"
+    ],
+    [
+     "ck_hari.jpg"
+    ],
+    [
+     "ck_v2.mp4"
+    ],
+    [
+     "ck_hari2.jpg"
+    ],
+    [
+     "ck_v7.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One, Tokyo: Ueno is busy, try Harimazaka.",
+     "One, Tokyo: Ueno is busy, try Harimazaka."
+    ],
+    [
+     "It's a quiet slope with about a hundred and twenty cherry trees, and it's free.",
+     "It's a quiet slope with about 120 cherry trees, and it's free."
+    ],
+    [
+     "In 2026, Ueno was rated crowded even on weekdays. This street wasn't.",
+     "In 2026, Ueno was rated crowded even on weekdays. This street wasn't."
+    ],
+    [
+     "Get off at Myogadani, twelve minutes from Tokyo Station by subway.",
+     "Get off at Myogadani, 12 minutes from Tokyo Station by subway."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "1",
+    "title": "Harimazaka, not Ueno",
+    "small": "Tokyo, 120 trees, free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ck_c.jpg"
+    ],
+    [
+     "ck_e.jpg"
+    ],
+    [
+     "ck_k.jpg"
+    ],
+    [
+     "ck_f.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two, Kyoto: skip Maruyama Park, try Kyoto Gyoen.",
+     "Two, Kyoto: skip Maruyama Park, try Kyoto Gyoen."
+    ],
+    [
+     "The park around the old palace has about a thousand cherry trees, and it's free.",
+     "The park around the old palace has about 1,000 cherry trees, and it's free."
+    ],
+    [
+     "From Kyoto Station it's seven minutes by subway, then a five-minute walk.",
+     "From Kyoto Station it's 7 minutes by subway, then a 5-minute walk."
+    ],
+    [
+     "Its weeping cherries open in mid-March. Just no picnics there.",
+     "Its weeping cherries open in mid-March. Just no picnics there."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Kyoto Gyoen, not Maruyama",
+    "small": "Kyoto, 1,000 trees, free"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ck_i.jpg"
+    ],
+    [
+     "ck_h.jpg"
+    ],
+    [
+     "ck_l.jpg"
+    ],
+    [
+     "ck_g.jpg"
+    ],
+    [
+     "ck_v6.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three, Osaka: swap the castle for Hamadera Park.",
+     "Three, Osaka: swap the castle for Hamadera Park."
+    ],
+    [
+     "It's twenty minutes from Namba, for three hundred seventy yen, and the station is next door.",
+     "It's 20 minutes from Namba, for ¥370, and the station is next door."
+    ],
+    [
+     "Over a thousand cherry trees grow around an old pine forest, and here you can have a picnic.",
+     "Over 1,000 cherry trees grow around an old pine forest, and here you can have a picnic."
+    ],
+    [
+     "Go on a weekday. On a sunny weekend, every park fills up.",
+     "Go on a weekday. On a sunny weekend, every park fills up."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Hamadera, not the castle",
+    "small": "20 min from Namba, ¥370"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ck_v4.mp4"
+    ],
+    [
+     "ck_v5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full quiet blossom guide.",
+     "Comment DM for our full quiet blossom guide."
+    ],
+    [
+     "Follow for more Japan spring tips.",
+     "Follow for more Japan spring tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Cherry blossoms without the crowds: 3 easy swaps 🌸\nTokyo, Kyoto and Osaka this spring\n\n1️⃣ Tokyo: Ueno Park → Harimazaka\nA quiet slope with about 120 cherry trees, free. Myogadani Station, 12 min from Tokyo Station by subway.\n\n2️⃣ Kyoto: Maruyama Park → Kyoto Gyoen\nAbout 1,000 cherry trees around the old palace, free and always open. 7 min by subway from Kyoto Station, then a 5 min walk. The weeping cherries open from mid-March. No picnic parties here.\n\n3️⃣ Osaka: Osaka Castle → Hamadera Park\nOver 1,000 cherry trees around an old pine forest, 20 min and ¥370 from Namba. Picnics are fine.\n\nThe famous spots are still beautiful. If you go, go early on a weekday. (Crowd levels: Weathernews ratings, 2026 season.)\n\n💬 Comment DM and we'll send you our full quiet blossom guide (the one Tokyo garden that stayed calm even at weekends, an Arashiyama temple, and where to go if you arrive early or late).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan spring tips.\n\n🎥 Ueno Park and blossom clips: Pexels. 📷 Photos via Wikimedia Commons: Nesnad, Smiley.toerist (CC BY-SA 4.0), Raita Futo, Reginald Pentinio (CC BY 2.0), Takuya Ichihara (CC BY-SA 3.0), 加茂川の民, Sakai Yayoi (CC0).\n\n#CherryBlossom #Sakura #Tokyo #Kyoto #Osaka"
+}

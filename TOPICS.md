@@ -656,6 +656,6 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [ ] Hokkaido · Sapporo in summer: Odori beer garden, Summer Festival dates, day trips (SAPPOROSUMMER)
 - [ ] Tokyo · Summer fireworks near Tokyo: biggest shows, where to watch, last trains (FIREWORKS)
 - [ ] Kyoto · Gion Matsuri: which days to go, Yoiyama nights, heat tips (GIONMATSURI)
-- [ ] Tokyo · Climbing Mt Fuji: season dates, Yoshida trail booking/fee, tour vs DIY (FUJICLIMB)
+- [x] Tokyo · climb-mt-fuji-from-tokyo-gate-hut-gear · FUJICLIMB · page ✓ (16 Dec, 2026 rules; re-check 20 Mar 2027)
 - [ ] Okinawa · Blue Cave snorkel + boat tours from Naha: what to book, season, sea conditions (BLUECAVE)
 - [ ] Japan · Hydrangea season in June: Kamakura and Kyoto spots by station (HYDRANGEA)

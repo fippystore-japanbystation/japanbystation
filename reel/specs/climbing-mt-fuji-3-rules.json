@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "summer",
+ "slug": "climbing-mt-fuji-3-rules",
+ "keyword": "FUJICLIMB",
+ "guide": "climb-mt-fuji-from-tokyo-gate-hut-gear",
+ "series": "Japan this summer",
+ "emph": [
+  "closes",
+  "hut",
+  "three things",
+  "freezing"
+ ],
+ "pronounce": [
+  "Fuji",
+  "Shinjuku",
+  "Yoshida"
+ ],
+ "promise": "Climbing Mt Fuji, 3 rules (2026 rules, 2027 dates out in spring): gate closed 14:00-3:00 without a hut booking, 4,000 yen; book the hut first, most opened in May, about 15,000 yen with two meals; gear check = warm clothes, two-piece rain suit, hiking shoes; summit near freezing at sunrise.",
+ "hook": {
+  "tag": "JAPAN THIS SUMMER",
+  "lines": [
+   "Climbing Mt Fuji?",
+   "3 rules",
+   "before you go"
+  ]
+ },
+ "cover": {
+  "title": "Climbing Mt Fuji?|[3 rules]|before you go",
+  "category": "JAPAN THIS SUMMER",
+  "color": "sky",
+  "clip": "fc_b.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fc_v1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Climbing Mount Fuji? Three rules before you go.",
+     "Climbing Mt Fuji? 3 rules before you go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fc_i.jpg"
+    ],
+    [
+     "fc_l.jpg"
+    ],
+    [
+     "fc_bus.jpg"
+    ],
+    [
+     "fc_o.jpg"
+    ],
+    [
+     "fc_d.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the gate closes at two.",
+     "One: the gate closes at 2 pm."
+    ],
+    [
+     "From two in the afternoon to three in the morning, you can't start, unless you've booked a mountain hut.",
+     "From 2 pm to 3 am, you can't start, unless you've booked a mountain hut."
+    ],
+    [
+     "So take a morning bus. From Shinjuku it's about two and a half hours.",
+     "So take a morning bus. From Shinjuku it's about 2.5 hours."
+    ],
+    [
+     "The trail fee is four thousand yen. These are the 2026 rules, so check again in spring.",
+     "The trail fee is ¥4,000. These are the 2026 rules, so check again in spring."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The gate closes at 2 pm",
+    "small": "¥4,000 trail fee (2026)"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fc_a.jpg"
+    ],
+    [
+     "fc_q.jpg"
+    ],
+    [
+     "fc_v2.mp4"
+    ],
+    [
+     "fc_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book the mountain hut first.",
+     "Two: book the mountain hut first."
+    ],
+    [
+     "A bed with two meals was about fifteen thousand yen, and many huts opened booking in May.",
+     "A bed with two meals was about ¥15,000, and many huts opened booking in May."
+    ],
+    [
+     "Sleep at the eighth station, and the top is about ninety minutes away for sunrise.",
+     "Sleep at the 8th station, and the top is about 90 minutes away for sunrise."
+    ],
+    [
+     "Pick a weekday in early July. August and Saturdays are the busiest.",
+     "Pick a weekday in early July. August and Saturdays are the busiest."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Book the hut first",
+    "small": "about ¥15,000 with two meals"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fc_j.jpg"
+    ],
+    [
+     "fc_v4.mp4"
+    ],
+    [
+     "fc_v3.mp4"
+    ],
+    [
+     "fc_b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: pack for freezing weather.",
+     "Three: pack for freezing weather."
+    ],
+    [
+     "At sunrise the top is close to zero degrees, even in August.",
+     "At sunrise the top is close to 0°C, even in August."
+    ],
+    [
+     "Staff check three things: warm clothes, a rain jacket with rain trousers, and hiking shoes.",
+     "Staff check 3 things: warm clothes, a rain jacket with rain trousers, and hiking shoes."
+    ],
+    [
+     "If one is missing, they won't let you up. You can rent gear near the start.",
+     "If one is missing, they won't let you up. You can rent gear near the start."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Pack for 0°C",
+    "small": "warm clothes, rain suit, shoes"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fc_h.jpg"
+    ],
+    [
+     "fc_n.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Mount Fuji guide.",
+     "Comment DM for our full Mt Fuji guide."
+    ],
+    [
+     "Follow for more Japan summer tips.",
+     "Follow for more Japan summer tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Climbing Mt Fuji? 3 rules before you go 🗻🥾\nJapan this summer\n\n1️⃣ The gate closes at 2 pm\nFrom 14:00 to 3:00 you can't start the climb unless you've booked a mountain hut. Take a morning bus: about 2.5 hours from Shinjuku. Trail fee ¥4,000.\n\n2️⃣ Book the mountain hut first\nAbout ¥15,000 with two meals in 2026, and many huts opened booking in May. From the 8th station the top is about 90 minutes away. A weekday in early July is calmer than August.\n\n3️⃣ Pack for 0°C\nStaff check 3 things at the start of the Yoshida Trail: warm clothes, a rain jacket with rain trousers, and hiking shoes. Missing one? You can't go up.\n\nThese are the 2026 rules (season 1 July – 10 September). The 2027 dates come out in spring, so check again before you book.\n\n💬 Comment DM and we'll send you our full Mt Fuji guide (a two-day plan with times, which trail to pick, what a tour includes, and what to do if you feel sick).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan summer tips.\n\n📷 Photos via Wikimedia Commons: Fabio Achilli (CC BY 2.0), Alpsdake, Flittergreeze (CC BY-SA 4.0), 江戸前鰻 (CC BY 4.0). 🎥 Video clips: Pexels (gloves and boots: illustrative).\n\n#MtFuji #MountFuji #FujiClimbing #JapanSummer #JapanTravel"
+}

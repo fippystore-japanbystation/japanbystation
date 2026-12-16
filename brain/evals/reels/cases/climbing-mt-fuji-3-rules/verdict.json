@@ -1,0 +1,20 @@
+{
+ "slug": "climbing-mt-fuji-3-rules",
+ "spec": "reel/specs/climbing-mt-fuji-3-rules.json",
+ "video": "reel/out/climbing-mt-fuji-3-rules.mp4",
+ "why_in_set": "v3 run 16 Dec ~21:00 MYT: SUMMER activity, first-timer decision; NEW page gives two-day plan, trail table, tour conditions, altitude advice.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Yoshida Trail photos (5th Station, huts, climbers), Fuji timelapse with hut lights, Keio bus to the 5th Station; gloves + boots illustrative; rendered frames every 2.6 s viewed, mismatches replaced"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "YAMAP interview with Yamanashi Prefecture, japan-guide, watabi, hut list; all 2026 rules, said so in voice and caption"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, blurred or back/side-view figures only"
+  }
+ }
+}

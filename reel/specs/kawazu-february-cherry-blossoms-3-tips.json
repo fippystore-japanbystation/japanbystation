@@ -1,0 +1,217 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "spring",
+ "slug": "kawazu-february-cherry-blossoms-3-tips",
+ "keyword": "KAWAZU",
+ "guide": "kawazu-zakura-early-cherry-blossom-february",
+ "series": "Japan this spring",
+ "emph": [
+  "February",
+  "reserve",
+  "lights"
+ ],
+ "pronounce": [
+  "Kawazu",
+  "Odoriko",
+  "Izu"
+ ],
+ "promise": "Kawazu early cherry blossoms from Tokyo: go mid-February (2026 full bloom 19 Feb; festival 6 Feb-7 Mar 2027); one direct Odoriko, Tokyo 9:00 -> Kawazu 11:27, about 6,400 yen reserved; stay for the lights 18:00-21:00, last connection back to Tokyo 20:40 (Yahoo! Transit 16 Feb 2027); the Klook day tour leaves the river at 15:30.",
+ "hook": {
+  "tag": "JAPAN IN FEBRUARY",
+  "lines": [
+   "Japan in February?",
+   "3 tips to see",
+   "cherry blossoms"
+  ]
+ },
+ "cover": {
+  "title": "Japan in February?|See [cherry blossoms]|already",
+  "category": "DAY TRIP FROM TOKYO",
+  "color": "pink",
+  "clip": "kz_a.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kz_v1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan in February? Three tips to see cherry blossoms.",
+     "Japan in February? 3 tips to see cherry blossoms."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kz_a.jpg"
+    ],
+    [
+     "kz_v3.mp4"
+    ],
+    [
+     "kz_d.jpg"
+    ],
+    [
+     "kz_m.jpg"
+    ],
+    [
+     "kz_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go in the middle of February.",
+     "One: go in the middle of February."
+    ],
+    [
+     "In Kawazu, south of Tokyo, the trees were in full bloom on the nineteenth of February in 2026.",
+     "In Kawazu, south of Tokyo, the trees were in full bloom on 19 February in 2026."
+    ],
+    [
+     "The 2027 festival runs from the sixth of February to the seventh of March.",
+     "The 2027 festival runs from 6 February to 7 March."
+    ],
+    [
+     "But the trees don't follow the calendar, so check the bloom report before you go.",
+     "But the trees don't follow the calendar, so check the bloom report before you go."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "1",
+    "title": "Go in mid-February",
+    "small": "2026 full bloom: 19 February"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kz_f.jpg"
+    ],
+    [
+     "kz_n.jpg"
+    ],
+    [
+     "kz_l.jpg"
+    ],
+    [
+     "kz_g.jpg"
+    ],
+    [
+     "kz_b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the direct train.",
+     "Two: take the direct train."
+    ],
+    [
+     "The nine o'clock Odoriko leaves Tokyo Station, and you're there at eleven twenty-seven.",
+     "The 9:00 Odoriko leaves Tokyo Station, and you're there at 11:27."
+    ],
+    [
+     "It's about six thousand four hundred yen one way. Reserve early for a weekend.",
+     "It's about ¥6,400 one way. Reserve early for a weekend."
+    ],
+    [
+     "The river is three minutes from the station. Don't drive, the roads jam even on weekdays.",
+     "The river is 3 minutes from the station. Don't drive, the roads jam even on weekdays."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Take the direct train",
+    "small": "Tokyo 9:00, Kawazu 11:27"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "kz_i.jpg"
+    ],
+    [
+     "kz_k.jpg"
+    ],
+    [
+     "kz_j.jpg"
+    ],
+    [
+     "kz_e.jpg"
+    ],
+    [
+     "kz_v4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: stay for the evening lights.",
+     "Three: stay for the evening lights."
+    ],
+    [
+     "The trees by the bridge are lit from six to nine, every festival night.",
+     "The trees by the bridge are lit from 6 to 9 pm, every festival night."
+    ],
+    [
+     "The day tour we checked leaves the river at three thirty, so you'd miss them.",
+     "The day tour we checked leaves the river at 3:30 pm, so you'd miss them."
+    ],
+    [
+     "By train, go back at seven thirty-eight. The last one that reaches Tokyo is at eight forty.",
+     "By train, go back at 7:38 pm. The last one that reaches Tokyo is at 8:40 pm."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Stay for the lights",
+    "small": "18:00–21:00, last train 20:40"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kz_v2.mp4"
+    ],
+    [
+     "kz_h.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kawazu guide.",
+     "Comment DM for our full Kawazu guide."
+    ],
+    [
+     "Follow for more Japan spring tips.",
+     "Follow for more Japan spring tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan in February? See cherry blossoms already 🌸🚆\nDay trip from Tokyo\n\n1️⃣ Go in mid-February\nKawazu's early pink cherries were in full bloom on 19 February in 2026. The 2027 festival runs 6 February – 7 March, but the trees don't follow the calendar, so check the bloom report before you go.\n\n2️⃣ Take the direct train\nOdoriko, Tokyo Station 9:00 → Kawazu 11:27, about ¥6,400 one way with a reserved seat. The river is 3 min from the station. Don't drive: roads jam even on weekdays.\n\n3️⃣ Stay for the evening lights\nLit 18:00–21:00 every festival night. Going back: 19:38 is the easy one, 20:40 is the last that reaches Tokyo the same night (weekday timetable, February 2027).\n\n💬 Comment DM and we'll send you our full Kawazu guide (where to walk, the original tree, train or day tour, and where the blossoms open in January).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan spring tips.\n\n📷 Photos of Kawazu and the Odoriko via Wikimedia Commons: 9689tatsuya, Takao-Mii, Nesnad (CC BY 4.0), 雷太 (CC BY 2.0), MaedaAkihiko, Asturio Cantabrio (CC BY-SA 4.0), Koichi Shibata (CC BY-SA 3.0). 🎥 Blossom close-ups: Pexels (illustrative); the night photo shows the same cherries on another line.\n\n#Kawazu #CherryBlossom #Sakura #TokyoDayTrip #JapanTravel"
+}

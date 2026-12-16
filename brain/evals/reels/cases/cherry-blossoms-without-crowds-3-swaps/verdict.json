@@ -1,0 +1,20 @@
+{
+ "slug": "cherry-blossoms-without-crowds-3-swaps",
+ "spec": "reel/specs/cherry-blossoms-without-crowds-3-swaps.json",
+ "video": "reel/out/cherry-blossoms-without-crowds-3-swaps.mp4",
+ "why_in_set": "v3 run 16 Dec ~21:00 MYT: CONTRAST test in spring (Ueno/Harimazaka, Maruyama/Kyoto Gyoen, Osaka Castle/Hamadera), self-review #2 MAKE NEXT (2); page gives Kyu-Furukawa, botanical garden, Jojakko-ji, early/late arrivals.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Ueno Park video, frames of a Harimazaka video, Maruyama weeping cherry, Kyoto Gyoen + palace, Osaka Castle, Hamadera station + park; rendered frames every 2.6 s viewed, mismatches replaced"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "guide facts checked 15 Dec (Weathernews 2026 ratings, Yahoo! Transit); tree totals re-added: 710+330+200"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant, blurred or back/side-view figures only"
+  }
+ }
+}
