@@ -33,15 +33,15 @@ only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROP
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
 | format | latest numbers | updated |
 |---|---|---|
-| list | first-timer decisions 2,368 views · 13.7 s watch · 4.0 comments/1k (n 9) | 16 Dec 21:30 |
-| daytrip | Hokkaido 2,593 · 12.6 s · 2.5/1k (n 11); outside Hokkaido (sights + day trips) 1,153 · 9.2 s · 0.0/1k (n 6) | 16 Dec 21:30 |
-| transport | 1,546 · 10.9 s · 2.6/1k (n 12; New Chitose 17.9k is most of it, under 3.5 days old only 1.0/1k) | 16 Dec 21:30 |
-| contrast | old split (Nov–Dec): Kuromon 1,440 reach · 39 saves · 14 shares; Kiyomizu 255; Shibuya Sky FB 2,025 views (n 3); v3 version: none posted; 1 spec made (first-hokkaido-winter-dont-plan-it-like-this), not queued at 21:22 | 16 Dec 21:30 |
-| gohere | v3: none posted yet; tokyo-one-free-day and osaka-one-free-day waiting | 16 Dec 21:30 |
-| food | food 2,258 · 12.7 s · 1.2/1k (n 4); practical 1,792 · 11.5 s · 1.4/1k (n 5) | 16 Dec 21:30 |
-| spring | none posted; 1 spec made (cherry-blossom-2027-3-dates), not queued at 21:22 | 16 Dec 21:30 |
-| summer | none posted; 1 spec made (furano-lavender-day-from-sapporo), not queued at 21:22 | 16 Dec 21:30 |
-| len30 | 3 of 3 made and waiting, 0 posted | 16 Dec 21:30 |
+| list | first-timer decisions 2,368 views · 13.7 s watch · 4.0 comments/1k (n 9) | 16 Dec 21:23 |
+| daytrip | Hokkaido 2,593 · 12.6 s · 2.5/1k (n 11); outside Hokkaido (sights + day trips) 1,153 · 9.2 s · 0.0/1k (n 6) | 16 Dec 21:23 |
+| transport | 1,546 · 10.9 s · 2.6/1k (n 12; New Chitose 17.9k is most of it, under 3.5 days old only 1.0/1k) | 16 Dec 21:23 |
+| contrast | old split (Nov–Dec): Kuromon 1,440 reach · 39 saves · 14 shares; Kiyomizu 255; Shibuya Sky FB 2,025 views (n 3); v3 version: none posted; 1 spec made (first-hokkaido-winter-dont-plan-it-like-this), not queued at 21:22 | 16 Dec 21:23 |
+| gohere | v3: none posted yet; tokyo-one-free-day and osaka-one-free-day waiting | 16 Dec 21:23 |
+| food | food 2,258 · 12.7 s · 1.2/1k (n 4); practical 1,792 · 11.5 s · 1.4/1k (n 5) | 16 Dec 21:23 |
+| spring | none posted; 1 spec made (cherry-blossom-2027-3-dates), not queued at 21:22 | 16 Dec 21:23 |
+| summer | none posted; 1 spec made (furano-lavender-day-from-sapporo), not queued at 21:22 | 16 Dec 21:23 |
+| len30 | 3 of 3 made and waiting, 0 posted | 16 Dec 21:23 |
 
 ## Opening speed log
 - 16 Dec 20:40: winners reach point 1 at ~3 s (hook 9 words); 16 Dec Reels ~4 s (10–12 words, empty pills) with lower watch time. Rule: hook ≤ 9 words (grader Q10/Q16). 12 of 14 waiting Reels re-cut.

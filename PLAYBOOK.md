@@ -813,7 +813,7 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - A scheduled SELF-REVIEW runs twice a day (13:13 and 21:17 MYT). It reads the numbers and ADJUSTS on its own (Ling wants this automated): writes the current mix + priorities into "SELF-REVIEW LOG" below (the Reels producer follows the newest entry), reorders/parks waiting Reels, adds DM booking lines where a Reel's guide lacks one. It never posts, never changes n8n or scheduled tasks, never turns GetYourGuide on, never deletes.
 
 ## SELF-REVIEW LOG (newest first; the Reels producer follows the newest entry)
-- 16 Dec 21:30 MYT (automatic self-review #2; small samples, early signals only):
+- 16 Dec 21:23 MYT (automatic self-review #2; small samples, early signals only):
   - Numbers: 638 followers (634 at 16:15). DMs last 12 h 13 (includes 3 that waited through the 13:03–16:00 outage), last 24 h 17; 16 Dec so far 15 (15 Dec: 14). qFv4 last 50 runs all OK. Klook Dec still $13.50 pending of $50 (1 customer, no SubID), nothing new since 15 Dec.
   - 19:45 slot posted for the first time (19:46), so the 13-a-day fix works there; 02:45 and 09:05 get their first real test tonight.
   - By type (≥12 h old; median views · avg watch · comments per 1,000 views, all comments of the group / all views; planner + external left out): first-timer decisions 2,368 · 13.7 s · 4.0 (n 9) | Hokkaido day trips/activities 2,593 · 12.6 s · 2.5 (n 11) | transport/airport 1,546 · 10.9 s · 2.6 (n 12; New Chitose is most of it, Reels under 3.5 days old only 1.0) | practical 1,792 · 11.5 s · 1.4 (n 5) | food 2,258 · 12.7 s · 1.2 (n 4) | sights/day trips OUTSIDE Hokkaido 1,153 · 9.2 s · 0.0 (n 6).
