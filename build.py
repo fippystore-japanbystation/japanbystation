@@ -1427,6 +1427,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "otaru-aquarium-in-winter-with-kids.html":["If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:"],
  "furano-lavender-biei-blue-pond-from-sapporo.html":["If you want the lavender and the Blue Pond on the same day: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond. It's on Klook here if it helps:"],
  "japan-cherry-blossom-2027-when-and-where.html":["If you're doing Tokyo first, then Kyoto and Osaka: you can get the bullet train tickets in English ahead, and it's worth doing for blossom weekends. They're on Klook here if it helps:"],
  "sapporo-beer-museum-and-beer-garden.html":["If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:"],
@@ -1523,6 +1524,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "otaru-aquarium-in-winter-with-kids.html":("the snow park + Otaru day tour","https://klook.tpx.lu/RUKcyS8N"),
  "furano-lavender-biei-blue-pond-from-sapporo.html":("the Furano, Biei and Blue Pond day tour","https://klook.tpx.lu/GQ9TiXJJ"),   # 16 Dec, igdm-lavender (Klook 89271)
  "japan-cherry-blossom-2027-when-and-where.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),
  "hokkaido-winter-3-5-or-7-days.html":("the Asahiyama Zoo day tour","https://klook.tpx.lu/aFC9Hrzb"),
