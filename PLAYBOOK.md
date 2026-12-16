@@ -831,3 +831,7 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - GSC daily (28 d): 2 Dec 426 · 3 Dec 413 · 4 Dec 282 · 5 Dec 315 · 6 Dec 393 · 7 Dec 300 · 8 Dec 270 · 9 Dec 319 · 10 Dec 299 · 11 Dec 415 · 12 Dec 530 (highest, 6 clicks) · 13 Dec 65 (partial). 14–15 Dec not in the report yet (3-day lag). 24 h view now: 20 impressions (was 380–460 before 13 Dec), last update 4 h ago → looks like a real dip from ~13 Dec, not proven until the daily rows land.
 - Context: December 2026 spam update started 8 Dec (up to a week); December 2026 core update pre-announced 24 Nov, not reported live at last check. Organic search ≈ 4% of sessions (7 d: 14 of 379); AI assistants 55 (+31%), IG 162.
 - Do: no title rewrites in panic; keep 2 deep guides/day (Osaka/Tokyo/sakura); re-check 18–19 Dec when 13–15 Dec daily + page rows exist; if a core update starts, wait 7 days after it ends before judging.
+
+
+## CITY KEYWORDS → ONE STARTER GUIDE (Ling 16 Dec 16:16)
+A city directory ("All our Tokyo guides") leaves people not knowing where to start. City keywords (TOKYO, HOKKAIDO, FUKUOKA, OKINAWA, NARA, NAGOYA, HIROSHIMA) now send ONE starter guide with its short teaser and booking line (HUBSTART in build.py). Hub page only for a city with no starter guide. New Reels/route cards: point the DM at a specific guide, never a city directory.

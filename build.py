@@ -1607,10 +1607,14 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
         _kw[_al]=_kw[k]
 # City hubs (26 Nov, route-card carousels: "Comment TOKYO for our free guides to all 4 walks" -> the city's hub page with
 # every guide). Only where the city word isn't already a guide keyword (OSAKA/KYOTO stay on their guides).
+HUBSTART={"tokyo":"tokyo-where-to-stay-first-trip","hokkaido":"sapporo-winter-things-i-wish-i-knew","fukuoka":"fukuoka-where-to-stay-first-trip","okinawa":"naha-where-to-stay-do-you-need-a-car","nara":"nara-day-trip-or-one-night","nagoya":"nagoya-worth-a-night-meieki-or-sakae","hiroshima":"hiroshima-miyajima-one-day"}
 for _hub in ("tokyo","osaka","kyoto","hokkaido","fukuoka","nara","okinawa","hiroshima","nagoya"):
     _K=_hub.upper()
     if _K not in _kw and os.path.exists(f"{OUT}/{_hub}.html"):
-        _kw[_K]={"url":"https://japanbystation.com/"+_hub,"title":f"All our {_hub.capitalize()} guides"}
+        # Ling 16 Dec 16:16: a city directory leaves people not knowing where to start -> send ONE starter guide
+        # (with its teaser + booking line); the hub page only if no starter guide exists.
+        _st=[v for v in _kw.values() if v.get("url")=="https://japanbystation.com/"+HUBSTART.get(_hub,"-")]
+        _kw[_K]=_st[0] if _st else {"url":"https://japanbystation.com/"+_hub,"title":f"All our {_hub.capitalize()} guides"}
 # Ling 12 Dec 10:28: the free Hokkaido planner is the current lead. Comment DM on a planner Reel -> the planner link,
 # a line about the website, and a soft ask for feedback (no booking line).
 # Ling 12 Dec 10:28: Comment DM on a planner Reel -> the planner link + a soft ask for feedback (no booking line).
