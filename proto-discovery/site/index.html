@@ -4,22 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF7F2">
 <title>Japan by Station · Discovery prototype</title>
+<link rel="preconnect" href="https://tiles.openfreemap.org">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="app.css?v=3">
+<link rel="stylesheet" href="app.css?v=6">
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#/">Japan <span>by Station</span></a>
-  <button class="sbtn" id="openSearch" aria-label="Search">🔍 <span>Search Japan…</span></button>
-  <button class="navab" id="navab" title="Switch navigation version">A</button>
-</header>
+<header class="top"><div class="topin">
+  <a class="brand" href="#/"><span class="logo">JbS</span><span class="bt">Japan <em>by Station</em></span></a>
+  <nav class="topnav" id="topnav"></nav>
+  <button class="sbtn" id="openSearch" aria-label="Search Japan"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Search Japan</span></button>
+  <button class="tripbtn" id="tripBtn" aria-label="Your trip"></button>
+</div></header>
 <main id="view"></main>
 <nav class="bottom" id="bottom"></nav>
 <button class="demo" id="demoBtn">Journeys</button>
 <div class="sheet hidden" id="demo"></div>
 <div class="toast hidden" id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
