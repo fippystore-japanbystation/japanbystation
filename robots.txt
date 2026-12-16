@@ -44,3 +44,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://japanbystation.com/sitemap.xml
+Sitemap: https://japanbystation.com/discover/sitemap.xml
