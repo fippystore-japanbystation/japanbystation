@@ -1,0 +1,52 @@
+{
+ "station": "Tenma",
+ "city": "Osaka",
+ "heading": "WHICH STATION + EXIT?",
+ "subtitle": "Destination first",
+ "rows": [
+  {
+   "to": "Osaka Tenmangu Shrine",
+   "sub": "Minamimorimachi Station, turn right",
+   "line": "Tanimachi · Sakaisuji",
+   "line_color": "#522886",
+   "exit": "4",
+   "note": "2nd street left"
+  },
+  {
+   "to": "Osaka Tenmangu by JR",
+   "sub": "Osakatemmangu Station, turn left",
+   "line": "JR Tozai Line",
+   "line_color": "#D6336C",
+   "exit": "7",
+   "note": "2nd street left"
+  },
+  {
+   "to": "Kids Plaza Osaka",
+   "sub": "Ogimachi Station",
+   "line": "Sakaisuji Line",
+   "line_color": "#814721",
+   "exit": "2",
+   "note": "Lift at this exit"
+  },
+  {
+   "to": "JR Temma from the subway",
+   "sub": "Ogimachi Station",
+   "line": "Sakaisuji Line",
+   "line_color": "#814721",
+   "exit": "1",
+   "note": "Stairs"
+  },
+  {
+   "to": "Housing + Living museum",
+   "sub": "Tenjimbashisuji 6-chome Station",
+   "line": "Tanimachi · Sakaisuji",
+   "line_color": "#522886",
+   "exit": "3",
+   "note": "Opens 6 Jan 2027"
+  }
+ ],
+ "tips": [
+  "Here to eat? JR Temma, one stop from Osaka Station."
+ ],
+ "checked": "16 Dec 2026"
+}
