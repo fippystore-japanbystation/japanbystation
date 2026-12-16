@@ -72,7 +72,7 @@ function card(p, from) {
   <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a><a href="#/map?p=${p.id}">Map</a><button data-save="places:${p.id}" class="${sv ? "on" : ""}">${sv ? "♥" : "♡"}</button></div></div></div>`;
 }
 function lrow(p, sub) { return `<a class="lrow" href="#/place/${p.id}"><div class="li">${phImg(p)}</div><div class="lt"><b>${esc(p.n)}</b><small>${esc(sub || (p.area + " · " + p.v))}</small></div><button class="heart ${isSaved("places", p.id) ? "on" : ""}" style="position:static" data-save="places:${p.id}">${isSaved("places", p.id) ? "♥" : "♡"}</button></a>` }
-function tile(c) { const p = PL[c.img]; return `<a class="tile" href="#/c/${c.id}">${p && p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : ""}<span>${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
+function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = colPlaces(c).find(x => x.img); return `<a class="tile" href="#/c/${c.id}">${p && p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : ""}<span>${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
 const gimg = s => D.guides[s] && D.guides[s].img;
 const shortT = s => { const t = (D.guides[s] || {}).t || s; return t.split(/[:?]/)[0] };
 function glink(s, sid, sec) { const g = D.guides[s] || {}; return `<a href="${LIVE}${s}${sid ? "#" + sid : ""}" target="_blank" rel="noopener">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : `<div class="gi"></div>`}<div><div class="gt">${esc(g.t || s)}</div><div class="gs">${sec ? "Section: " + esc(sec) : esc((g.c || "").slice(0, 90))}</div></div></a>` }
