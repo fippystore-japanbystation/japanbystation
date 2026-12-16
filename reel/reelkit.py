@@ -320,7 +320,7 @@ def render(spec, tj, wd, stills=False):
         "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-i", wd + "voice.wav", "-stream_loop", "-1", "-i", music, "-i", wd + "sfx.wav",
         "-filter_complex",
-        f"[0:v][1:v]overlay=0:0:format=auto{_punch_vf(PUNCH)}[v];[3:a]volume=0.32,afade=t=in:d=0.6,afade=t=out:st={END-1.4}:d=1.4[m];"
+        f"[0:v]null{_punch_vf(PUNCH)}[bz];[bz][1:v]overlay=0:0:format=auto[v];[3:a]volume=0.32,afade=t=in:d=0.6,afade=t=out:st={END-1.4}:d=1.4[m];"
         f"[2:a]asplit=2[vo][sc];[m][sc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=350[md];[4:a]volume=0.9[fx];[vo][md][fx]amix=inputs=3:duration=first:normalize=0,apad[a]",
         "-map", "[v]", "-map", "[a]", "-t", str(END), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out + ".tmp.mp4"], stdin=subprocess.PIPE)
