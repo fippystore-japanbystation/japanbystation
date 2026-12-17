@@ -23,7 +23,7 @@ LBL = {(r, c): l for r, v in MORE.items() for _, c, l in v}
 BANNER_IMG = {"hokkaido": "/discover/img/hero-hokkaido-m.jpg", "osaka": "/discover/img/hero-osaka-m.jpg", "tokyo": "/discover/img/hero-tokyo-m.jpg", None: "/discover/img/hero-tokyo-m.jpg"}
 
 CSS = """<style>
-.dtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;margin-bottom:2px;font:500 13px/1.3 Inter,system-ui,sans-serif}
+.dtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;margin-bottom:-4px;font:500 13px/1.3 Inter,system-ui,sans-serif}
 .dtop .dpill{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:#1d1b18;color:#fff!important;text-decoration:none!important;font-weight:700}
 .dtop .dcr{color:#6b655c}.dtop .dcr a{color:#6b655c!important}.dtop .dcr i{font-style:normal;margin:0 5px;opacity:.6}
 .dplaces h2,.dmore h2{margin-bottom:4px}.dplaces .dsub,.dmore .dsub{color:#6b655c;margin:0 0 12px;font-size:15px}
@@ -61,7 +61,8 @@ def _a(href, txt, ev="guide_to_discover", block="", cls=""):
 
 
 def run(OUT):
-    D = json.load(open(DATA))
+    dp = os.path.join(OUT, "discover", "data.json")
+    D = json.load(open(dp if os.path.exists(dp) else DATA))
     P = [p for p in D["places"] if not p.get("rest") and p.get("kind") not in ("station",)]
     byg = {}
     for p in P:
@@ -76,7 +77,7 @@ def run(OUT):
     for f in sorted(os.listdir(OUT)):
         if not f.endswith(".html"): continue
         pth = os.path.join(OUT, f); t = open(pth, encoding="utf-8").read()
-        if '<header class="hero' not in t or 'class="kicker"' not in t or "dtop" in t or '<section class="more"' not in t: continue
+        if '<header class="hero' not in t or 'class="kicker"' not in t or "dtop" in t or "</main>" not in t or 'hero-lite' in t: continue
         sl = f[:-5]
         city = (D["guides"].get(sl) or {}).get("city") or ""
         if not city:
@@ -91,23 +92,26 @@ def run(OUT):
         if r: crumb += f'<i>→</i>{_a(dsc + "#/", html.escape(RNAME[r]), block="crumb")}'
         if r and area and area != RNAME[r]: crumb += f'<i>→</i>{_a(dsc + "#/search?q=" + quote(area), html.escape(area), block="crumb")}'
         crumb += "</span>"
+        if not r: crumb = ""
         top = f'<nav class="dtop wrap" aria-label="Discover">{_a("/discover/" + (f"?r={r}" if r else ""), "← Discover Japan", block="top", cls="dpill")}{crumb}</nav>'
-        t2 = re.sub(r'<nav class="crumbs wrap"[^>]*>.*?</nav>', top, t, count=1, flags=re.S)
-        if t2 == t: t2 = t.replace('<header class="hero', top + '<header class="hero', 1)
-        t = t2
+        # keep the original Home / City / Topic crumbs (internal links to city hubs matter for SEO); Discover row goes above them
+        if '<nav class="crumbs wrap"' in t: t = t.replace('<nav class="crumbs wrap"', top + '<nav class="crumbs wrap"', 1)
+        else: t = t.replace('<header class="hero', top + '<header class="hero', 1)
         # 2) places in this guide
         blk = ""
         if own:
             cards = ""
             for p in own:
-                img = f'<img src="{html.escape(p["img"])}" alt="{html.escape(p["n"])}" loading="lazy" onerror="this.style.visibility=\'hidden\'">' if p.get("img") else '<div class="dno"></div>'
+                img = f'<img src="{html.escape(p["img"])}" alt="{html.escape(p["n"] + ", " + p["area"] + ", " + RNAME.get(p["region"], "Japan"))}" loading="lazy" onerror="this.style.visibility=\'hidden\'">' if p.get("img") else '<div class="dno"></div>'
                 ttl = html.escape(p.get("xt") or p["n"]); sub = (html.escape(p["n"]) + " · " if p.get("xt") else "") + html.escape(p["area"]) + (" · " + html.escape(p.get("v") or "") if p.get("v") else "")
                 acts = _a(f'{dsc}#/place/{p["id"]}', "View details", block="places") + f'<button class="dsv" data-id="{p["id"]}">♡ Save</button>'
                 if p.get("ll"): acts += _a(f'{dsc}#/map?p={p["id"]}', "View on map", ev="guide_map_open", block="places")
                 cards += f'<div class="dcard">{img}<div class="dt"><b>{ttl}</b><small>{sub}</small><p>{html.escape(p.get("why") or "")}</p><div class="dact">{acts}</div></div></div>'
             sa = f'<button class="dsaveall" data-ids="{",".join(p["id"] for p in own)}">♡ Save all {len(own)} places</button>' if len(own) > 1 else ""
             blk = f'<section class="wrap sec dplaces" id="d-places"><h2>Explore the places in this guide</h2><p class="dsub">Save them to your list, see them on the map, or open more details in Discover.</p><div class="dgrid">{cards}</div>{sa}</section>'
-        t = t.replace('<section class="more"', blk + '<section class="more"', 1)
+        if '<section class="more"' in t: t = t.replace('<section class="more"', blk + '<section class="more"', 1)
+        elif '<div class="wrap sec keep-reading"' in t: t = t.replace('<div class="wrap sec keep-reading"', blk + '<div class="wrap sec keep-reading"', 1)
+        else: t = t.replace("</main>", blk + "</main>", 1)
         # 3) bottom: You might also enjoy (existing related guides), More to discover, Explore more like this, banner
         t = re.sub(r'(<div class="wrap sec keep-reading"><h2>)Keep reading: more [^<]*(</h2>)', r'\1You might also enjoy\2', t, count=1)
         bot = ""
@@ -119,7 +123,7 @@ def run(OUT):
             if more:
                 bot += f'<section class="wrap sec dmore"><h2>More to discover in {RNAME[r]}</h2><p class="dsub">Picked from places our guides have checked.</p><div class="dgrid">'
                 for p in more:
-                    bot += f'<div class="dcard"><img src="{html.escape(p["img"])}" alt="{html.escape(p["n"])}" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div class="dt"><b>{html.escape(p["xt"])}</b><small>{html.escape(p["n"])} · {html.escape(p["area"])}</small><p>{html.escape(p.get("why") or "")}</p><div class="dact">{_a(dsc + "#/place/" + p["id"], "View details", block="more")}<button class="dsv" data-id="{p["id"]}">♡ Save</button></div></div></div>'
+                    bot += f'<div class="dcard"><img src="{html.escape(p["img"])}" alt="{html.escape(p["n"] + ", " + p["area"] + ", " + RNAME.get(p["region"], "Japan"))}" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div class="dt"><b>{html.escape(p["xt"])}</b><small>{html.escape(p["n"])} · {html.escape(p["area"])}</small><p>{html.escape(p.get("why") or "")}</p><div class="dact">{_a(dsc + "#/place/" + p["id"], "View details", block="more")}<button class="dsv" data-id="{p["id"]}">♡ Save</button></div></div></div>'
                 bot += "</div></section>"
             cols = []
             for tg, c, l in MORE[r]:
@@ -133,4 +137,5 @@ def run(OUT):
         t = t.replace("</main>", bot + "</main>", 1)
         t = t.replace("</head>", CSS + "</head>", 1).replace("</body>", JS + "</body>", 1)
         open(pth, "w", encoding="utf-8").write(t); n[0] += 1; n[1] += bool(own)
-    print(f"discover preview integration: {n[0]} guides, {n[1]} with a places block")
+    print(f"discover integration: {n[0]} guides, {n[1]} with a places block")
+    return n

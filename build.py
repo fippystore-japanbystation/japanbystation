@@ -17,7 +17,7 @@ def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
-    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Hokkaido</a>'+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
+    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Japan <small class="nd-b">Beta</small></a>'+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
@@ -258,9 +258,9 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
 _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="For first-timers") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
- +_lb("/","Our Complete Japan Travel Guides","Step-by-step guides with every detail checked, from landing to leaving",cls="main",ext=False,ic="📖",tag="japanbystation.com")
+ +_lb("/discover/","Discover Japan","Find things to do in Hokkaido, Osaka and Tokyo, save the ones you like and open our checked guides",cls="main",ext=False,ic="✨",tag="New · Beta")
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
- +_lb("/discover/","Discover Hokkaido","Search places and food, save them and plan your days",ext=False,ic="✨",tag="New · Beta")  # Ling 17 Dec 07:40: a place people can click straight into the Beta
+   # Ling 17 Dec 07:40: a place people can click straight into the Beta
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
  +_lb("https://klook.tpx.lu/p5bSJwgi","Experience the Real Japan","Hands-on tours and activities that turn a trip into memories",ic="🎟️",tag="Tours & activities")
  +_lb("https://tpx.lu/zuoweYi4","Pre-book Your Airport Transfer","Hassle-free from the gate to your hotel door, fixed price",ic="🚖",tag="Airport")
@@ -889,7 +889,7 @@ if len(_fe)>=3:
     _g0,_l0=_fe[0]
     # Ling 17 Dec 10:34: the home page must lead into Discover (until Discover becomes the home page itself)
     _disc=('<section class="wrap"><a class="disc-home" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
-           '<span class="dh-tag">New · Beta</span><b>Discover Hokkaido</b><span class="dh-sub">Search places and food, save the ones you like and plan your days. Tokyo and Osaka are next.</span>'
+           '<span class="dh-tag">New · Beta</span><b>Discover Japan</b><span class="dh-sub">Things to do in Hokkaido, Osaka and Tokyo: day trips, snow, onsen, rainy-day ideas and more. Save the ones you like and open the full guides.</span>'
            '<span class="dh-btn">Open Discover →</span></a></section>'
            '<style>.disc-home{display:block;margin:6px 0 26px;padding:22px 22px 20px;border-radius:20px;text-decoration:none!important;color:#fff!important;'
            'background:radial-gradient(120% 90% at 85% 0%,rgba(255,255,255,.18),rgba(255,255,255,0) 55%),linear-gradient(135deg,#1f3b57 0%,#2f5f82 55%,#6f9cbd 100%);box-shadow:0 8px 24px rgba(31,59,87,.22)}'
@@ -1748,6 +1748,7 @@ _DISC_N=[0]
 for _f in os.listdir(OUT):
     if not _f.endswith(".html"): continue
     _pth=os.path.join(OUT,_f); _t=open(_pth,encoding="utf-8").read()
+    continue  # 17 Dec launch: replaced by discover_preview.run (Discover Japan integration)
     if '<span class="kicker">Hokkaido' not in _t or "/discover/" in _t: continue
     _sl=_f[:-5]; _o=_t
     _chip=f'<a href="/discover/" class="disc-chip" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'top\'}})}}catch(e){{}}">✨ Discover Hokkaido (Beta)</a>'
@@ -1763,12 +1764,11 @@ _hp=os.path.join(OUT,"hokkaido.html")
 if os.path.exists(_hp):
     _t=open(_hp,encoding="utf-8").read()
     if "/discover/" not in _t:
-        _t=_t.replace('<a href="#tips">Small questions</a></nav>','<a href="#tips">Small questions</a></nav><a class="disc-hub" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'hokkaido-hub\',pos:\'top\'})}catch(e){}"><b>✨ New: Discover Hokkaido (Beta)</b><span>Search places and food, save them and plan your days</span></a>',1)
+        _t=_t.replace('<a href="#tips">Small questions</a></nav>','<a href="#tips">Small questions</a></nav><a class="disc-hub" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'hokkaido-hub\',pos:\'top\'})}catch(e){}"><b>✨ New: Discover Japan (Beta)</b><span>Things to do across Hokkaido, save them and open the guides</span></a>',1)
         _t=_t.replace("</head>","<style>.disc-hub{display:block;margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff;color:#1d1d1b!important;text-decoration:none!important;border:1.5px solid #e2d6c6;max-width:560px}.disc-hub b{display:block;font-size:16px}.disc-hub span{display:block;font-size:13.5px;color:#6b6257;margin-top:2px}</style></head>",1)
         open(_hp,"w",encoding="utf-8").write(_t)
-# Preview only (Ling 17 Dec 19:04): guide <-> Discover integration. Never runs in deploy-site (flag unset).
-if os.environ.get("JBS_PREVIEW")=="1":
-    import discover_preview; discover_preview.run(OUT)
+# 17 Dec 19:52 Ling approved launch: Discover Japan (Beta) integration now runs on every build.
+import discover_preview; discover_preview.run(OUT)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:

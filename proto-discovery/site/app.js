@@ -655,7 +655,7 @@ function search() {
   const sub = (p, from) => { if (from) { const t = timeFrom(p, from); const sn = cityName(from); return (t ? fmtMin(t[0]) + " from " + sn : (p.ll ? fmtKm(km(startLL(from), p.ll)) + " from " + sn + " · time not checked" : "location being verified")) + " · " + p.v } return p.area + " · " + (TYNAME[p.ty] || "") + " · " + p.v };
   const avOrder = p => (R ? { on: 0, part: 8, unv: 15, off: 60 }[avail(p, R)] || 0 : 0);
   let body = ""; const fq = c.route ? null : foodQ(q);
-  if (q && q !== _lastQ) { _lastQ = q; ev("discover_search", { search_term: q.slice(0, 80), kind: fq ? "food" : c.route ? "route" : "general" }) }
+  if (q && q !== _lastQ) { _lastQ = q; const _k = fq ? "food" : c.route ? "route" : "general"; setTimeout(() => { const n = $$("#view .pc, #view .lrow").length, g = $$("#view .glist a").length; ev("discover_search", { search_term: q.slice(0, 80), kind: _k, results: n, guide_results: g, no_results: n + g ? 0 : 1 }) }, 400) }
   if (fq) {
     body += foodAnswer(fq, R);
     if (gIn.length) body += gBlock(0, "Food guides");
@@ -906,7 +906,7 @@ function guide(slug) {
 // ---------- DATA REPORT (live numbers for reviewers) ----------
 let REP = null;
 async function dataPage() {
-  if (!REP) REP = await fetch("report.json?v=14").then(r => r.json());
+  if (!REP) REP = await fetch("report.json?v=15").then(r => r.json());
   const P = D.places, n = f => P.filter(f).length;
   const kinds = {}; P.forEach(p => kinds[p.kind] = (kinds[p.kind] || 0) + 1);
   const resolved = REP.cands.filter(c => c.cls === "existing alias" || c.cls === "added this round" || c.cls === "part of an existing place").length;
@@ -1148,7 +1148,7 @@ function setRegion(r) {
   const b = $("#rgnBtn"); if (b) b.textContent = RC.name;
 }
 
-const ev = (n, p) => { try { if (window.gtag) gtag("event", n, Object.assign({ section: "discover" }, p || {})) } catch (e) {} };
+const ev = (n, p) => { try { if (window.gtag) gtag("event", n, Object.assign({ section: "discover", region: typeof RGN === "string" ? RGN : "" }, p || {})) } catch (e) {} };
 let _pv = 0, _lastQ = "";
 document.addEventListener("click", e => { const a = e.target.closest && e.target.closest("a[href]"); if (!a) return; const u = a.getAttribute("href");
   if (u.includes("google.com/maps")) ev("discover_directions", {});
@@ -1172,6 +1172,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=14").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=15").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
