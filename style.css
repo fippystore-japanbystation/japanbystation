@@ -613,6 +613,7 @@ background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.85) 5
 @keyframes ndGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,190,90,.45)}50%{box-shadow:0 0 12px 3px rgba(255,190,90,.55)}}
 @keyframes ndShine{0%,55%{left:-60%}85%,100%{left:130%}}
 @media (prefers-reduced-motion:reduce){.nav .links a.nav-disc,.nav .links a.nav-disc::after{animation:none}}
+.nav .links a.nav-disc .nd-b{font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:#fff;color:#9a4a00;border-radius:999px;padding:2px 6px;margin-left:5px;position:relative;z-index:1}
 
 /* ===== EDITORIAL v1 (Ling 6 Dec 2026 23:13) =====================================
    A quiet, editorial design system on top of the old playful theme.
