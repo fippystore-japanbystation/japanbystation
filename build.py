@@ -213,8 +213,10 @@ pages["credits.html"]=(head("Photo credits","Credits and licences for the photos
 # main site (the home page already lists the cities). Standalone page: no site nav, no footer, no Hungry button.
 # TRIP_PACK_URL stays empty until the Gumroad product exists; the pack button only shows once it is set.
 TRIP_PACK_URL="/shop/hokkaido-winter/"  # Ling 12 Dec: published on Gumroad (US$5.80); the links page features it first
+_LBN=[0]  # Ling 17 Dec 08:00: every links-page button gets its own bright colour so it's easy to tap
 def _lb(href,title,sub="",cls="",ext=True,ic="",tag=""):
     rel=' target="_blank" rel="sponsored noopener"' if ext else ''
+    cls=(cls+f" c{_LBN[0]%9}").strip(); _LBN[0]+=1
     return (f'<a class="lb {cls}" href="{href}"{rel}><span class="lbi" aria-hidden="true">{ic}</span><span class="lbt">'+(f'<em>{tag}</em>' if tag else '')+f'<b>{title}</b>'
             +(f'<i>{sub}</i>' if sub else '')+'</span></a>')
 # v3 (Ling 22:34): soft green background that stands out, guides first, lively descriptions, an icon on every button.
@@ -233,6 +235,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .lbt b{display:block;font-size:16.5px;font-weight:700;color:#163a26;line-height:1.25}.lbw .lbt i{display:block;font-style:normal;font-size:13.5px;color:#4d6457;margin-top:2px;line-height:1.35}"
  ".lbw a.lb.main{background:#ffe27a!important}.lbw a.lb.main .lbi{background:#fff}.lbw a.lb.main .lbt em{display:inline-block;font-size:13px;letter-spacing:.04em;text-transform:none;color:#fff;background:#c8553d;border-radius:999px;padding:2px 10px;margin-bottom:5px}"
  ".lbw a.lb.pack{background:#d6ebfb!important}.lbw a.lb.pack .lbi{background:#fff}.lbw a.lb.pack .lbt b{color:#123a5c}.lbw a.lb.pack .lbt i{color:#3d5f7c}.lbw a.lb.pack .lbt em{color:#1f6fb0}.lbw .lbt em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2f7a4f;margin-bottom:1px}"
+ ".lbw a.lb.c0{background:#E63946!important}.lbw a.lb.c1{background:#F77F00!important}.lbw a.lb.c2{background:#7B2CBF!important}.lbw a.lb.c3{background:#0077B6!important}.lbw a.lb.c4{background:#06A77D!important}.lbw a.lb.c5{background:#FF006E!important}.lbw a.lb.c6{background:#00A8C6!important}.lbw a.lb.c7{background:#FFBE0B!important}.lbw a.lb.c8{background:#3D348B!important}.lbw a.lb[class*=' c'] .lbt b{color:#fff!important}.lbw a.lb[class*=' c'] .lbt i{color:rgba(255,255,255,.92)!important}.lbw a.lb[class*=' c'] .lbt em{display:inline-block!important;color:#1f2a24!important;background:rgba(255,255,255,.92)!important;border-radius:999px;padding:2px 9px!important;margin-bottom:4px;font-size:10.5px!important}.lbw a.lb[class*=' c'] .lbi{background:#fff!important}.lbw a.lb.c7 .lbt b{color:#2a1a00!important}.lbw a.lb.c7 .lbt i{color:#4a3600!important}"
  ".lbw a.feat{display:block;text-decoration:none!important;background:#0b1828;color:#eaf2fa!important;border:2.5px solid #163a26;border-radius:22px;overflow:hidden;margin:0 0 18px;box-shadow:4px 4px 0 #163a26;text-align:left}"
  ".lbw a.feat::after,.lbw a.feat::before{content:none!important;display:none!important}.lbw a.feat:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #163a26}"
  ".lbw .fimg img{display:block;width:100%;height:auto}.lbw .fbody{display:block;padding:12px 16px 16px}"
