@@ -36,6 +36,7 @@ const TYNAME = { station: "Station", experience: "Experience", sight: "Sight", n
 function km(a, b) { const R = 6371, r = x => x * Math.PI / 180; const dLa = r(b[0] - a[0]), dLo = r(b[1] - a[1]); const h = Math.sin(dLa / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)) }
 const fmtKm = d => d < 1 ? Math.round(d * 1000) + " m" : (d < 10 ? d.toFixed(1) : Math.round(d)) + " km";
 const fmtMin = m => m < 60 ? m + " min" : (Math.floor(m / 60) + "h" + (m % 60 ? " " + String(m % 60).padStart(2, "0") + "m" : ""));
+const gmq = p => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([p.n.replace(/\s*\(.*?\)\s*/g, " ").trim(), p.food && p.food.ja, p.food ? p.food.nbh : p.area, (REGIONS[p.region] || RC).name].filter(Boolean).join(" "));
 const isDay = p => p.t && p.t >= 40 && !(RC.cityAreas || []).includes(p.area);
 const VISIT = v => /overnight|stay/i.test(v) ? 9999 : /evening/i.test(v) ? 180 : /half day/i.test(v) ? 180 : /30 min/.test(v) ? 30 : /1–2/.test(v) ? 90 : /2–3/.test(v) ? 150 : /3–4/.test(v) ? 210 : /2 hours/.test(v) ? 120 : /1 hour/.test(v) ? 60 : 120;
 const START_HK = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-asahikawa": "Asahikawa", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport" };
@@ -188,7 +189,7 @@ function card(p, from, inMap, R) {
   <div class="bd">${dateBadge(p, R)}<h3><a href="#/place/${p.id}">${esc(p.n)}</a></h3><div class="loc">${esc(p.area)}, ${esc((REGIONS[p.region] || RC).name)}</div>
   <div class="facts"><div><b>${tl}</b>${tv}</div><div><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div></div>
   <p class="why">${esc(p.why)}</p>
-  <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a>${inMap ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a>` : `<a href="#/map?p=${p.id}">On the map</a>`}</div></div></article>`;
+  <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a>${inMap ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a>` : p.ll ? `<a href="#/map?p=${p.id}">On the map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}</div></div></article>`;
 }
 function lrow(p, sub, R) { return `<a class="lrow" href="#/place/${p.id}"><div class="li">${phImg(p)}</div><div class="lt"><b>${esc(p.n)}</b><small>${esc(sub || (p.area + " · " + p.v))}</small>${dateBadge(p, R)}</div>${heart("places", p.id, "hbtn sm")}</a>` }
 const visual = ps => ({ cards: withImg(ps), rest: ps.filter(p => !p.img) });
@@ -205,7 +206,10 @@ const gimg = s => (D.guides[s] || {}).img || "";
 const pimg = (pid, g) => (PL[pid] && PL[pid].img) || gimg(g);
 function home() {
   const T = trip();
-  const stories = RC.stories.map(s => ({ ...s, s: typeof s.s === "function" ? s.s() : s.s, img: (s.g && gimg(s.g)) || pimg(s.p) })).filter(s => s.img);
+  const mo = new Date().getMonth() + 1;
+  const live = s => { if (s.months && !s.months.includes(mo)) return false; const c = COL(s.c); if (!c) return false; const ps = colPlaces(c); if (s.events) return ps.filter(p => { const e = evInfo(p); return e && (e.st === "now" || e.st === "soon") }).length >= 3; return ps.length >= 3 };
+  const stories = RC.stories.filter(live).map(s => ({ ...s, href: "#/c/" + s.c, s: typeof s.s === "function" ? s.s() : s.s, img: (s.g && gimg(s.g)) || pimg(s.p) })).filter(s => s.img);
+  const H0 = RC.hero; stories.unshift({ href: "#/dest/" + RGN, kick: "Discover Japan · " + RC.name, t: H0.t, s: H0.s, more: H0.cta, img: H0.img, imgM: H0.imgM, credit: H0.credit, pos: H0.pos, posM: H0.posM, hero: 1 });
   let feelIds = RC.feel.slice(); if (T.with === "family") feelIds = ["kids", ...feelIds.filter(x => x !== "kids")];
   const feel = feelIds.map(COL).filter(c => c && colPlaces(c).length >= 3);
   const cnt = c => Object.values(D.guides).filter(g => g.city === c).length;
@@ -213,7 +217,7 @@ function home() {
   const reels = COLS.filter(c => c.reel);
   const beyond = (RC.beyond || []).map(COL).filter(Boolean); const bps = withImg(beyond.flatMap(c => colPlaces(c))).filter((p, i, a) => a.indexOf(p) === i);
   V().innerHTML = `${regionTabs()}${tripBar()}
-  <section class="story" id="story">${stories.map((s, i) => `<a class="slide" href="#/c/${s.c}"><img src="${esc(s.img)}" alt="" ${i ? 'loading="lazy"' : ""}><div class="cap"><span class="kick">${esc(s.kick)}</span><h1>${esc(s.t)}</h1><p>${esc(s.s)}</p><span class="more">Explore the collection ${SV(IC.arrow, 16)}</span></div></a>`).join("")}
+  <section class="story" id="story">${stories.map((s, i) => `<a class="slide${s.hero ? " hero0" : ""}" href="${s.href}">${s.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(s.imgM)}"><img src="${esc(s.img)}" alt="" style="--pos:${s.pos || "50% 50%"};--posm:${s.posM || s.pos || "50% 50%"}"></picture>` : `<img src="${esc(s.img)}" alt="" ${i ? 'loading="lazy"' : ""}>`}<div class="cap"><span class="kick">${esc(s.kick)}</span><h1>${esc(s.t)}</h1><p>${esc(s.s)}</p><span class="more">${esc(s.more || "Explore the collection")} ${SV(IC.arrow, 16)}</span></div>${s.credit ? `<small class="hcred">${esc(s.credit)}</small>` : ""}</a>`).join("")}
    <button class="sarrow l" aria-label="Previous" onclick="slide(-1)">‹</button><button class="sarrow r" aria-label="Next" onclick="slide(1)">›</button></section>
   <div class="dots" id="dots">${stories.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>
   <div class="quick"><a href="#/inspire">${SV(IC.spark)} <span>Inspire me<small>Swipe through places</small></span></a><a href="#/explore">${SV(IC.pin)} <span>Explore nearby<small>What fits your time</small></span></a><a href="#/map">${SV(IC.map)} <span>Open map<small>Every place we've checked</small></span></a></div>
@@ -372,7 +376,7 @@ function place(id) {
   ${G.day.length ? `<div class="sub2">Make it a day</div><div class="glist">${G.day.slice(0, 2).map(m => glink(...m)).join("")}</div>` : ""}
   ${p.mentions.length > 3 ? `<details class="all"><summary>All ${p.mentions.length} guides that mention it</summary><div class="glist">${p.mentions.map(m => glink(...m)).join("")}</div></details>` : ""}
   </div><aside class="paside">
-  <div class="btns">${heart("places", id, "pri", 1)}${p.ll ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a>` : ""}</div>
+  <div class="btns">${heart("places", id, "pri", 1)}${p.ll ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}${p.kind === "foodgroup" ? `<a class="pri2" href="${LIVE + p.g}">View food guide</a>` : ""}</div>
   <div class="kv">${acc ? `<div><b>Getting there</b><span>${accSt ? `<strong>${esc(accSt)}</strong> · ` : ""}${esc(acc[1])}</span></div>` : ""}
    ${p.t && p.kind !== "station" ? `<div><b>From ${esc(RC.city)}</b><span>${fmtMin(p.t)} one way · ${esc(p.tt || "")}</span></div>` : ""}
    <div><b>Access</b><span>${p.car ? "Car or tour needed" : "Train / bus / walk, no car needed"}</span></div>
@@ -556,7 +560,7 @@ const MEALW = { b: "breakfast", l: "lunch", d: "dinner", n: "late night (after 2
 function fdMeal(p, m) { if (p.food) return p.food.meals.includes(m); if (m === "b") return p.tags.includes("breakfast") || /^\D*([5-8]):\d\d/.test((p.av && p.av.hours) || "") ? true : null; return null }
 function fdCz(p, k) { if (p.food) return p.food.cz.includes(k); const t = (p.n + " " + p.why + " " + p.tags.join(" ")).toLowerCase(); return t.includes(k) ? true : null }
 function foodAnswer(f, R) {
-  const all = D.places.filter(p => p.ty === "food" && p.kind !== "stay" && p.kind !== "event");
+  const all = D.places.concat(D.rest || []).filter(p => p.ty === "food" && p.kind !== "stay" && p.kind !== "event");
   const crit = [];
   if (f.loc) crit.push(["near " + f.loc[0], p => f.loc[2](p) ? true : false]);
   if (f.meal) crit.push([MEALW[f.meal], p => fdMeal(p, f.meal)]);
@@ -704,10 +708,10 @@ function cityHub(key) {
   const H = HUBS[key]; const q = qs(); const inCityR = H.r || 4; const dsel = q.get("d") || iso(TODAY); const D0 = day0(dsel); const R1 = [D0, D0];
   const st = startLL(H.st); const inCity = p => p.ll && (p.area === H.city || km(p.ll, st) <= inCityR);
   const ps = D.places.filter(p => inCity(p) && p.kind !== "station");
-  const dist = p => km(p.ll, st); const open = p => !isOff(dayStatus(p, D0)) && !(p.av && p.av.kind === "event" && dayStatus(p, D0) !== "open");
+  const dist = p => p.ll ? km(p.ll, st) : 0; const FD = (D.rest || []).filter(p => p.stref === H.st || (p.ll && km(p.ll, st) <= 1.5)); const wtxt = p => p.ll ? fmtKm(km(p.ll, st)) : (p.food && p.food.where ? p.food.where : "Near " + H.city + " Station"); const open = p => !isOff(dayStatus(p, D0)) && !(p.av && p.av.kind === "event" && dayStatus(p, D0) !== "open");
   const L = (arr, f) => arr.length ? arr.map(p => lrow(p, f ? f(p) : fmtKm(dist(p)) + " from the station · " + p.v, R1)).join("") : `<div class="empty">Nothing in our guides for this yet. <span class="gap">Content gap</span></div>`;
   const hrs = p => (p.av && p.av.hours ? p.av.hours.split(" (")[0] : "Hours not verified");
-  const bfastAll = ps.filter(p => p.ty === "food" && (/\b([5-8]:\d\d)/.test((p.av && p.av.hours || "").split("–")[0]) || p.tags.includes("breakfast")) && dist(p) <= 1.5); const bfast = bfastAll.filter(open);
+  const bfastAll = ps.concat(FD).filter(p => p.ty === "food" && (/\b([5-8]:\d\d)/.test((p.av && p.av.hours || "").split("–")[0]) || p.tags.includes("breakfast")) && dist(p) <= 1.5); const bfast = bfastAll.filter(open);
   const walk = ps.filter(p => !["food", "stay"].includes(p.ty) && p.kind !== "event" && dist(p) <= 1.6 && open(p)).sort((a, b) => dist(a) - dist(b));
   const kids = D.places.filter(p => p.ll && p.tags.includes("kids") && open(p) && (inCity(p) || timeFrom(p, H.st))).sort((a, b) => (timeFrom(a, H.st) || [dist(a) * 12])[0] - (timeFrom(b, H.st) || [dist(b) * 12])[0]);
   const night = ps.filter(p => open(p) && (p.tags.includes("night") || p.tags.includes("romantic") || p.tags.includes("illumination")) && p.kind !== "stay");
@@ -715,11 +719,11 @@ function cityHub(key) {
   const unv = ps.filter(p => p.av && p.av.status === "unverified" && p.kind !== "stay");
   const resv = ps.filter(p => p.av && p.av.reserve).concat(D.places.filter(p => p.av && p.av.reserve && !inCity(p) && timeFrom(p, H.st))).filter((p, i, a) => a.indexOf(p) === i);
   const combine = D.places.filter(p => p.ll && !inCity(p) && p.kind !== "station" && timeFrom(p, H.st)).sort((a, b) => timeFrom(a, H.st)[0] - timeFrom(b, H.st)[0]);
-  const eat = ps.filter(p => p.ty === "food" && open(p)).sort((a, b) => dist(a) - dist(b));
+  const eat = ps.concat(FD).filter(p => p.ty === "food" && open(p)).sort((a, b) => dist(a) - dist(b));
   const stays = ps.filter(p => p.kind === "stay");
   const evs = ps.filter(p => { const e = evInfo(p); return e && e.st !== "past" });
   const Qs = [
-    ["breakfast", "Where can I have breakfast nearby?", bfast.length ? L(bfast, p => fmtKm(dist(p)) + " · opens " + hrs(p).split("–")[0]) : bfastAll.length ? `<div class="notice">${SV(IC.warn, 16)} <span>The breakfast places we've checked are closed on ${fmtD(D0)}: ${bfastAll.map(p => esc(p.n)).join(", ")}.</span></div>` : L([])],
+    ["breakfast", "Where can I have breakfast nearby?", bfast.length ? L(bfast, p => wtxt(p) + ((hrs(p).match(/\b\d{1,2}:\d{2}/) || [])[0] ? " · opens " + hrs(p).match(/\b\d{1,2}:\d{2}/)[0] : "")) : bfastAll.length ? `<div class="notice">${SV(IC.warn, 16)} <span>The breakfast places we've checked are closed on ${fmtD(D0)}: ${bfastAll.map(p => esc(p.n)).join(", ")}.</span></div>` : L([])],
     ["walk", "What can I visit within walking distance?", L(walk) + `<p class="note">Straight-line distance from the station; walking times aren't in our guides yet.</p>`],
     ["kids", "What can I do with children?", L(kids, p => (timeFrom(p, H.st) ? fmtMin(timeFrom(p, H.st)[0]) + " from the station" : fmtKm(dist(p)) + " from the station") + " · " + p.v)],
     ["afternoon", "What's worth it this afternoon?", L(walk.filter(p => p.ph >= 2 || p.tags.includes("photo")).concat(eat.filter(p => p.tags.includes("sweets"))).slice(0, 6), p => hrs(p) + " · " + p.v) + `<p class="note">In winter it's dark by about 16:00: save the canal and the lamps for last.</p>`],
@@ -768,7 +772,7 @@ function regionHub(slug) {
   const r = REGIONS[slug]; const gsAll = Object.entries(D.guides).filter(([, g]) => g.city === r.name);
   const by = k => gsAll.filter(([s, g]) => g.k === k).map(([s]) => s);
   const day = withImg(D.places.filter(p => p.tags.includes("daytrip") || isDay(p)));
-  const S = [["first", "First time"], ["areas", "Areas"], ["season", "This season"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food"], ["stay", "Stay"], ["move", "Getting around"]];
+  const S = [["first", "First time"], ["areas", "Areas"], ["season", "This season"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food experiences"], ["stay", "Stay"], ["move", "Getting around"]];
   V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(gimg(r.heroG))}" alt=""><div class="hubin"><span class="kick">Destination · Beta</span><h1>${esc(r.name)}</h1><div class="hs">${gsAll.length} guides · ${D.places.length} places on the map</div></div></div>
   <div class="chips">${S.map(([a, n]) => `<button onclick="document.getElementById('${a}').scrollIntoView({behavior:'smooth'})">${n}</button>`).join("")}<a href="#/map">${SV(IC.map, 14)} Map</a></div>
   <section class="sec" id="first"><div class="sh2"><h2>First time in ${esc(r.name)}</h2><p class="sub">Start with these.</p></div><div class="glist">${r.first.filter(s => D.guides[s]).map(s => glink(s)).join("")}</div></section>
@@ -776,7 +780,7 @@ function regionHub(slug) {
   <section class="sec" id="season"><div class="sh2"><h2>${esc(r.name)} this season</h2></div>${row(D.places.filter(p => { const e = evInfo(p); return e && (e.st === "now" || e.st === "soon") }).map(p => card(p)).join("")) || '<div class="empty">Nothing on right now in our guides.</div>'}</section>
   <section class="sec" id="day"><div class="sh2"><h2>Day trips from ${esc(r.city)}</h2></div>${row(day.map(p => card(p)).join(""))}</section>
   <section class="sec" id="kids"><div class="sh2"><h2>With kids</h2></div>${row(colPlaces(COL("kids")).map(p => card(p)).join(""))}</section>
-  <section class="sec" id="eat"><div class="sh2"><h2>Eat like a local</h2><p class="sub">${colPlaces(COL("eat")).length} places from our food guides. Try the food finder in Search.</p></div><div class="list">${withImg(colPlaces(COL("eat"))).slice(0, 12).map(p => card(p)).join("")}</div><a class="lnk sm" href="#/c/eat">All ${colPlaces(COL("eat")).length} ${SV(IC.arrow, 13)}</a></section>
+  <section class="sec" id="eat"><div class="sh2"><h2>Food experiences</h2><p class="sub">Markets, food streets and dishes worth the trip. Restaurant picks live in our station food guides.</p></div>${row(colPlaces(COL("eat")).map(p => card(p)).join(""))}<div class="glist">${(D.fg || []).map(f => glink(f.g)).join("")}</div></section>
   <section class="sec" id="stay"><div class="sh2"><h2>Where to stay</h2></div><div class="glist">${by("stay").map(s => glink(s)).join("")}</div></section>
   <section class="sec" id="move"><div class="sh2"><h2>Getting around</h2></div><div class="glist">${by("transport").slice(0, 8).map(s => glink(s)).join("")}</div></section>
   <section class="sec"><div class="sh2"><h2>All ${esc(r.name)} guides</h2></div><details class="all"><summary>Show all ${gsAll.length}</summary><div class="glist">${gsAll.map(([s]) => glink(s)).join("")}</div></details></section>`;
@@ -953,7 +957,7 @@ function miniMap(elId, ps, from) {
 }
 function circle(c, r) { const pts = []; for (let i = 0; i <= 64; i++) { const a = i / 64 * 2 * Math.PI; pts.push([c[1] + r / (111.32 * Math.cos(c[0] * Math.PI / 180)) * Math.cos(a), c[0] + r / 110.57 * Math.sin(a)]) } return { type: "Feature", geometry: { type: "Polygon", coordinates: [pts] } } }
 function mapPage() {
-  const q = qs(); const T = trip(); let ctx = D.places.filter(p => p.ll && p.kind !== "station" && !(p.av && p.av.kind === "event" && evInfo(p) && evInfo(p).st === "past")), extra = [], title = "All places", center = null, from = q.get("from") || null, summary = "", fitTo = null;
+  const q = qs(); const T = trip(); let ctx = D.places.concat(D.fg || [], q.get("ty") === "food" ? (D.rest || []).filter(p => p.ll) : []).filter(p => p.ll && p.kind !== "station" && !(p.av && p.av.kind === "event" && evInfo(p) && evInfo(p).st === "past")), extra = [], title = "All places", center = null, from = q.get("from") || null, summary = "", fitTo = null;
   if (q.get("c")) { const c = COL(q.get("c")); ctx = colPlaces(c); if (q.get("s")) ctx = ctx.filter(p => p.tags.includes(q.get("s")) || p.ty === q.get("s")); title = c.t }
   else if (q.get("saved")) { ctx = saved().places.map(i => PL[i]).filter(p => p && p.ll); title = "My saved places" }
   else if (q.get("g")) { ctx = D.places.filter(p => p.mentions.some(m => m[0] === q.get("g"))); title = shortT(q.get("g")) }
@@ -1011,8 +1015,8 @@ window.hideDemo = () => $("#demo").classList.add("hidden");
 const TAGF = (...t) => p => t.some(x => p.tags.includes(x));
 const COLS_OS = [
   { id: "lights", t: "Lights & Christmas Markets", kick: "Osaka this winter", s: "Free light-ups, markets and the castle after dark", f: TAGF("illumination", "xmas"), img: "nakanoshima-lights" },
-  { id: "eat", t: "Eat Like a Local", s: "Kuromon, kushikatsu, okonomiyaki and late ramen", f: p => p.ty === "food", img: "kuromon" },
-  { id: "late", t: "Still Hungry at Midnight", s: "Food that's open late", f: p => p.ty === "food" && p.tags.includes("late"), img: "dotonbori" },
+  { id: "eat", t: "Food Experiences", s: "Markets, food streets and a guided food night", f: p => p.ty === "food" || p.tags.includes("food") && p.ty !== "station", img: "kuromon" },
+  { id: "local", t: "Osaka Beyond Dotonbori", s: "Markets, shopping streets and shrines where Osaka actually lives", f: p => p.id !== "dotonbori" && (p.tags.includes("local") || p.tags.includes("market") || ["Tenma", "Kitahama", "Sumiyoshi"].includes(p.area)) && p.ty !== "station", img: "tenjinbashisuji" },
   { id: "views", t: "Views & Night", s: "Rooftops, towers and the city lit up", f: TAGF("views"), img: "umeda-sky" },
   { id: "kids", t: "Travel with Kids", s: "Aquariums, cup noodles and planes", f: TAGF("kids"), img: "kaiyukan" },
   { id: "rainy", t: "Rainy-Day Osaka", s: "Indoors and still worth it", f: TAGF("rainy", "indoor"), img: "cup-noodles" },
@@ -1023,8 +1027,8 @@ const COLS_OS = [
 ];
 const COLS_TK = [
   { id: "lights", t: "Lights & Christmas Markets", kick: "Tokyo this winter", s: "Free light-ups and the markets, to 25 December", f: TAGF("illumination", "xmas"), img: "ao-no-dokutsu" },
-  { id: "eat", t: "Eat Like a Local", s: "Station food, old Edo dishes and markets", f: p => p.ty === "food", img: "tsukiji" },
-  { id: "late", t: "Still Hungry at Midnight", s: "Food that's open late", f: p => p.ty === "food" && p.tags.includes("late"), img: "monja-street" },
+  { id: "eat", t: "Food Experiences", s: "Markets, monjayaki, old Edo dishes and sweets", f: p => p.ty === "food" || p.tags.includes("food") && p.ty !== "station", img: "tsukiji" },
+  { id: "local", t: "A Different Side of Tokyo", s: "Old shopping streets, temple markets and quiet gardens", f: p => p.tags.includes("local") || ["Yanaka", "Kiyosumi", "Monzen-Nakacho", "Ningyocho", "Togoshi", "Tsukishima", "Ryogoku"].includes(p.area), img: "yanaka-ginza" },
   { id: "views", t: "Views & Night", s: "Towers, rooftops and the crossing", f: TAGF("views"), img: "shibuya-sky" },
   { id: "temples", t: "Temples & Shrines", s: "Old Tokyo, morning and night", f: TAGF("temple"), img: "sensoji" },
   { id: "kids", t: "Travel with Kids", s: "Zoo, dinosaurs, aquariums and digital art", f: TAGF("kids"), img: "ueno-zoo" },
@@ -1036,9 +1040,10 @@ const COLS_TK = [
 const REGIONS = {
   hokkaido: { name: "Hokkaido", city: "Sapporo", hub: "st-sapporo", heroG: "otaru-from-sapporo-half-day-or-overnight", cityAreas: ["Sapporo"], walkKm: 2.5,
     get START() { return START_HK }, get AREAS() { return AREAS_HK }, get AREA_OF() { return AREA_OF_HK }, get COLS() { return COLS_HK }, get SUBS() { return SUBS_HK }, get STEPS() { return STEPS_HK }, get HUBS() { return HUBS_HK },
-    stories: [{ c: "snow-no-ski", kick: "Winter in Japan", t: "Snow Without Skiing", s: () => `${colPlaces(COL("snow-no-ski")).length} winter experiences beyond the slopes.`, p: "asahiyama-zoo" },
-      { c: "unreal", kick: "Beyond the ordinary", t: "Japan That Feels Unreal", s: () => `${colPlaces(COL("unreal")).length} places that don't look real in winter.`, p: "blue-pond" },
-      { c: "nocar", kick: "Hokkaido by train", t: "No Car? No Problem.", s: () => `${colPlaces(COL("nocar")).length} day trips from Sapporo by train and bus.`, p: "otaru-canal" }],
+    hero: { t: "Discover Hokkaido", s: "From volcanic lakes and flower fields to snowy towns and quiet coastal escapes.", cta: "Explore Hokkaido", img: "https://images.unsplash.com/photo-1694155011869-6ec870281cfa?auto=format&q=75&w=1800", imgM: "https://images.unsplash.com/photo-1694155011869-6ec870281cfa?auto=format&q=75&w=900&h=1300&fit=crop", credit: "Photo: Zion C, Unsplash (Shikisai-no-Oka, Biei)", pos: "50% 55%" },
+    stories: [{ c: "nocar", kick: "Hokkaido by train", t: "Hokkaido Without a Car", s: () => `${colPlaces(COL("nocar")).length} day trips from Sapporo by train and bus.`, p: "otaru-canal" },
+      { c: "snow-no-ski", kick: "This winter", t: "Snow Without Skiing", s: () => `${colPlaces(COL("snow-no-ski")).length} winter experiences beyond the slopes.`, p: "asahiyama-zoo", months: [12, 1, 2, 3] },
+      { c: "unreal", kick: "Beyond the ordinary", t: "Japan That Feels Unreal", s: () => `${colPlaces(COL("unreal")).length} places that don't look real.`, p: "blue-pond" }],
     feel: ["relax", "snow-no-ski", "nature", "eat", "views", "kids", "special"], beyond: ["beyond", "unreal"],
     intents: [["#/plan", "First time in Japan"], ["#/c/nocar", "Without a car"], ["#/c/oneday", "Only one day"], ["#/explore?time=180&when=today", "A few hours free today"]],
     stSub: "Pick your city and see what's within 30, 60 or 120 minutes.", planSub: "When to go · How many days · Where to stay · From the airport · Car or not · Which pass · What to book",
@@ -1048,7 +1053,7 @@ const REGIONS = {
     START: { "st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji" },
     AREAS: { "": "All of Osaka", kita: "Umeda & Kita", minami: "Namba & Minami", castle: "Castle, Tenma & Kitahama", south: "Tennoji & south", bay: "Bay area & USJ", out: "Day trips" },
     AREA_OF: p => ({ Umeda: "kita", "Shin-Osaka": "kita", Nakanoshima: "kita", Namba: "minami", "Osaka Castle": "castle", Tenma: "castle", Kitahama: "castle", Tennoji: "south", Sumiyoshi: "south", "Bay Area": "bay" })[p.area] || "out",
-    COLS: COLS_OS, SUBS: [["illumination", "Lights"], ["xmas", "Christmas"], ["food", "Food"], ["late", "Late"], ["views", "Views"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["market", "Markets"], ["daytrip", "Day trips"]],
+    COLS: COLS_OS, SUBS: [["illumination", "Lights"], ["xmas", "Christmas"], ["food", "Food"], ["views", "Views"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["market", "Markets"], ["daytrip", "Day trips"]],
     STEPS: [["when", "When should I go?", "Winter is lights and markets; cherry blossom peaks in early April.", ["osaka-in-january-2027", "osaka-winter-lights-2026", "osaka-cherry-blossom-spots-by-station"]],
       ["days", "How many days do I need?", "", ["osaka-one-extra-day-kobe-nara-kyoto-himeji", "osaka-half-day-free-4-escapes"], "daytrip"],
       ["stay", "Where should I stay?", "", ["osaka-hotels-by-budget", "namba-or-tennoji-30000-yen", "nakazakicho-vs-umeda-hotel", "osaka-night-owls"]],
@@ -1059,11 +1064,13 @@ const REGIONS = {
       ["plan", "Ready-made day plans", "", ["osaka-castle-inside-or-just-the-park", "kaiyukan-dinner-after-the-aquarium", "minoh-falls-autumn-afternoon"]]],
     HUBS: { namba: { city: "Namba", st: "st-namba", hero: "dotonbori", heroG: "namba-station-exit-for-dotonbori", r: 1.6, intro: "Dotonbori, Kuromon and the trains to Kansai Airport and Nara. Distances below are straight-line from Namba Station, not door to door." },
       umeda: { city: "Umeda", st: "st-osaka", hero: "umeda-sky", heroG: "osaka-station-vs-umeda", r: 1.6, intro: "Osaka Station and the Umeda stations around it. Distances below are straight-line from Osaka Station, not door to door." } },
-    stories: [{ c: "lights", kick: "Osaka this winter", t: "Lights, Markets & Late Nights", s: () => `${colPlaces(COL("lights")).length} free light-ups and Christmas markets from our guides.`, p: "nakanoshima-lights", g: "osaka-winter-lights-2026" },
-      { c: "eat", kick: "Osaka is for eating", t: "Eat Like a Local", s: () => `${colPlaces(COL("eat")).length} places with hours, days off and what to order.`, p: "kuromon", g: "kuromon-market-osaka-worth-it" },
-      { c: "daytrip", kick: "Half a day out", t: "Escape the City", s: () => `${colPlaces(COL("daytrip")).length} waterfalls, valleys and castles by train.`, p: "minoh-falls", g: "minoh-falls-autumn-afternoon" }],
-    feel: ["eat", "lights", "views", "kids", "rainy", "free", "markets", "late"], beyond: ["daytrip"], beyondT: "Half a day out of the city", beyondS: "Waterfalls, valleys and castles by train.",
-    intents: [["#/plan?d=osaka", "First time in Osaka"], ["#/c/late", "Hungry at midnight"], ["#/c/rainy", "It's raining"], ["#/explore?time=180&when=today", "A few hours free today"]],
+    hero: { t: "Discover Osaka", s: "Vibrant streets, historic neighbourhoods and unforgettable escapes beyond the city.", cta: "Explore Osaka", img: "https://images.pexels.com/photos/34438939/pexels-photo-34438939.jpeg?auto=compress&cs=tinysrgb&w=1800", imgM: "https://images.pexels.com/photos/34438939/pexels-photo-34438939.jpeg?auto=compress&cs=tinysrgb&w=1000", credit: "Photo: Vishnu Murali, Pexels (Dotonbori)", pos: "50% 62%" },
+    stories: [{ c: "daytrip", kick: "Half a day out", t: "Beyond Osaka", s: () => `${colPlaces(COL("daytrip")).length} waterfalls, valleys, castles and crafts by train.`, p: "minoh-falls", g: "minoh-falls-autumn-afternoon" },
+      { c: "lights", kick: "Osaka this winter", t: "Lights & Christmas Markets", s: () => `${colPlaces(COL("lights")).length} free light-ups and markets from our guides.`, p: "nakanoshima-lights", g: "osaka-winter-lights-2026", months: [11, 12, 1, 2], events: 1 },
+      { c: "sakura", kick: "Osaka in spring", t: "Cherry Blossom", s: () => `${colPlaces(COL("sakura")).length} spots, by station.`, p: "kema-sakura", g: "osaka-cherry-blossom-spots-by-station", months: [3, 4] },
+      { c: "local", kick: "Where Osaka lives", t: "Osaka Beyond Dotonbori", s: () => `${colPlaces(COL("local")).length} markets, shopping streets and shrines.`, p: "tenjinbashisuji", g: "tenma-tenjinbashisuji-local-guide" }],
+    feel: ["local", "eat", "views", "kids", "rainy", "free", "lights", "markets"], beyond: ["daytrip"], beyondT: "Half a day out of the city", beyondS: "Waterfalls, valleys and castles by train.",
+    intents: [["#/plan?d=osaka", "First time in Osaka"], ["#/c/daytrip", "Half a day out of the city"], ["#/c/rainy", "It's raining"], ["#/explore?time=180&when=today", "A few hours free today"]],
     stSub: "Pick your base and see what's around it, open on your dates.", planSub: "When to go · Where to stay · Which station · From the airport · Which pass · What to book",
     tryQ: ["breakfast near Namba", "late-night ramen in Namba", "food near Osaka Station", "okonomiyaki in Umeda", "kushikatsu in Shinsekai", "things to do with kids", "rainy day", "Kuromon Market"],
     first: ["osaka-station-vs-umeda", "namba-station-which-namba", "osaka-hotels-by-budget", "osaka-castle-inside-or-just-the-park", "food-near-namba-station"] },
@@ -1071,7 +1078,7 @@ const REGIONS = {
     START: { "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-asakusa": "Asakusa", "st-ikebukuro": "Ikebukuro" },
     AREAS: { "": "All of Tokyo", west: "Shinjuku, Shibuya & Harajuku", central: "Tokyo Station, Marunouchi & Tsukiji", east: "Asakusa, Ueno & Yanaka", river: "Kiyosumi, Ryogoku & Tsukishima", south: "Roppongi, Shiba & Toyosu", out: "Day trips" },
     AREA_OF: p => ({ Shinjuku: "west", Shibuya: "west", Harajuku: "west", Setagaya: "west", "Naka-Meguro": "west", "Tokyo Station": "central", Marunouchi: "central", Tsukiji: "central", Kudanshita: "central", Ningyocho: "central", Yotsuya: "central", Suidobashi: "central", Asakusa: "east", Ueno: "east", Yanaka: "east", Komagome: "east", Oshiage: "east", Kiyosumi: "river", "Monzen-Nakacho": "river", Ryogoku: "river", Tsukishima: "river", Roppongi: "south", Shiba: "south", Toyosu: "south", Azabudai: "south", "Tokyo Bay": "south", Togoshi: "south" })[p.area] || "out",
-    COLS: COLS_TK, SUBS: [["illumination", "Lights"], ["xmas", "Christmas"], ["food", "Food"], ["late", "Late"], ["views", "Views"], ["temple", "Temples"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["daytrip", "Day trips"]],
+    COLS: COLS_TK, SUBS: [["illumination", "Lights"], ["xmas", "Christmas"], ["food", "Food"], ["views", "Views"], ["temple", "Temples"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["daytrip", "Day trips"]],
     STEPS: [["when", "When should I go?", "Winter is clear skies, lights and Fuji views; cherry blossom peaks in late March.", ["tokyo-in-january-2027", "tokyo-winter-illuminations-2026", "tokyo-cherry-blossom-spots-by-station"]],
       ["days", "How many days do I need?", "", ["tokyo-one-extra-day-nikko-hakone-fuji-kamakura", "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba"], "daytrip"],
       ["stay", "Where should I stay?", "", ["tokyo-where-to-stay-first-trip", "shinjuku-which-station", "tokyo-last-train-times-and-where-to-stay"]],
@@ -1085,11 +1092,13 @@ const REGIONS = {
       "tokyo-station": { city: "Tokyo Station", st: "st-tokyo", hero: "marunouchi-lights", heroG: "tokyo-station-which-exit", r: 1.5, intro: "Ekiben, Ramen Street and the Marunouchi lights. Distances below are straight-line from Tokyo Station." },
       ueno: { city: "Ueno", st: "st-ueno", hero: "ueno-zoo", heroG: "ueno-station-which-exit", r: 1.5, intro: "The park, the museums, the zoo and Ameyoko. Distances below are straight-line from Ueno Station." },
       asakusa: { city: "Asakusa", st: "st-asakusa", hero: "sensoji", heroG: "sensoji-morning-or-evening", r: 1.5, intro: "Senso-ji morning or night, old Edo food and the river. Distances below are straight-line from Asakusa Station." } },
-    stories: [{ c: "lights", kick: "Tokyo this winter", t: "Lights & Christmas Markets", s: () => `${colPlaces(COL("lights")).length} light-ups and markets from our guides.`, p: "ao-no-dokutsu", g: "tokyo-winter-illuminations-2026" },
-      { c: "daytrip", kick: "One more day", t: "Day Trips from Tokyo", s: () => `${colPlaces(COL("daytrip")).length} day trips: Fuji, Kamakura, Hakone, Nikko.`, p: "chureito", g: "mt-fuji-lake-kawaguchi-one-day-from-tokyo" },
-      { c: "eat", kick: "Station food, done right", t: "Eat Like a Local", s: () => `${colPlaces(COL("eat")).length} places with hours, days off and what to order.`, p: "tsukiji", g: "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi" }],
-    feel: ["eat", "lights", "views", "temples", "kids", "rainy", "free", "late"], beyond: ["daytrip"], beyondT: "One more day out of Tokyo", beyondS: "Fuji, Kamakura, Hakone and Nikko.",
-    intents: [["#/plan?d=tokyo", "First time in Tokyo"], ["#/c/late", "Hungry at midnight"], ["#/c/rainy", "It's raining"], ["#/explore?time=180&when=today", "A few hours free today"]],
+    hero: { t: "Discover Tokyo", s: "Iconic skylines, hidden neighbourhoods and remarkable day trips beyond the city.", cta: "Explore Tokyo", img: "https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=1800", imgM: "https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=1400", credit: "Photo: Nick Kwan, Pexels (Tokyo Tower)", pos: "50% 50%", posM: "77% 50%" },
+    stories: [{ c: "daytrip", kick: "One more day", t: "Beyond Tokyo", s: () => `${colPlaces(COL("daytrip")).length} day trips: Fuji, Kamakura, Hakone, Nikko and more.`, p: "chureito", g: "mt-fuji-lake-kawaguchi-one-day-from-tokyo" },
+      { c: "lights", kick: "Tokyo this winter", t: "Lights & Christmas Markets", s: () => `${colPlaces(COL("lights")).length} light-ups and markets from our guides.`, p: "ao-no-dokutsu", g: "tokyo-winter-illuminations-2026", months: [11, 12, 1, 2], events: 1 },
+      { c: "sakura", kick: "Tokyo in spring", t: "Cherry Blossom", s: () => `${colPlaces(COL("sakura")).length} spots, by station.`, p: "chidorigafuchi", g: "tokyo-cherry-blossom-spots-by-station", months: [3, 4] },
+      { c: "local", kick: "Old Tokyo", t: "A Different Side of Tokyo", s: () => `${colPlaces(COL("local")).length} old shopping streets, temple markets and gardens.`, p: "yanaka-ginza", g: "yanaka-ginza-which-direction" }],
+    feel: ["local", "temples", "views", "eat", "kids", "rainy", "free", "lights"], beyond: ["daytrip"], beyondT: "One more day out of Tokyo", beyondS: "Fuji, Kamakura, Hakone and Nikko.",
+    intents: [["#/plan?d=tokyo", "First time in Tokyo"], ["#/c/daytrip", "One day out of Tokyo"], ["#/c/rainy", "It's raining"], ["#/explore?time=180&when=today", "A few hours free today"]],
     stSub: "Pick your base and see what's around it, open on your dates.", planSub: "When to go · Where to stay · From the airport · IC card or pass · Which exit · What to book",
     tryQ: ["breakfast near Tokyo Station", "late-night ramen in Shinjuku", "food near Shibuya", "sushi near Tokyo Station", "things to do with kids", "rainy day", "Senso-ji", "day trip to Mt Fuji"],
     first: ["tokyo-where-to-stay-first-trip", "tokyo-airport-which-train", "tokyo-ic-card-or-subway-pass", "sensoji-morning-or-evening", "food-near-tokyo-station"] },
@@ -1098,7 +1107,7 @@ let ALLP = [], RGN = "hokkaido", RC = REGIONS.hokkaido, START = {}, AREAS = {}, 
 function setRegion(r) {
   if (!REGIONS[r]) r = "hokkaido"; RGN = r; RC = REGIONS[r];
   START = RC.START; AREAS = RC.AREAS; AREA_OF = RC.AREA_OF; COLS = RC.COLS; SUBS = RC.SUBS; STEPS = RC.STEPS; HUBS = RC.HUBS;
-  if (D) D.places = ALLP.filter(p => p.region === r);
+  if (D) { const rp = ALLP.filter(p => p.region === r); D.places = rp.filter(p => !p.rest && p.kind !== "foodgroup"); D.rest = rp.filter(p => p.rest); D.fg = rp.filter(p => p.kind === "foodgroup") }
   store.set("rgn", r); document.body.dataset.region = r;
   const b = $("#rgnBtn"); if (b) b.textContent = RC.name;
 }
