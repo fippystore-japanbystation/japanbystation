@@ -92,7 +92,9 @@ def collage(srcs, labels, title, kicker, out):
         can.alpha_composite(sh, (x, y + ch - 190))
         d = ImageDraw.Draw(can)
         d.ellipse((x + 18, y + ch - 96, x + 90, y + ch - 24), fill=CORAL + (255,))
-        fn = F(44); n = str(i + 1); d.text((x + 54 - fn.getlength(n) / 2, y + ch - 92), n, font=fn, fill=WHITE)
+        fn = F(44); n = str(i + 1)
+        if "~" in lab: n, lab = lab.split("~", 1)  # "5~days: Biei" puts 5 in the circle instead of 1-4
+        d.text((x + 54 - fn.getlength(n) / 2, y + ch - 92), n, font=fn, fill=WHITE)
         fl = F(44)
         while fl.getlength(lab) > cw - 120: fl = F(fl.size - 1)
         d.text((x + 104, y + ch - 88), lab, font=fl, fill=WHITE, stroke_width=3, stroke_fill=STROKE)
