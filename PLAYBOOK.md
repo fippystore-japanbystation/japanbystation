@@ -943,4 +943,4 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - Follow-ups scheduled in this chat: 18 Dec 20:23 (24h), 24 Dec (7d), 31 Dec (14d), 14 Jan (28d) MYT.
 - DM ANSWERS TO REAL QUESTIONS (Ling 17 Dec 20:34, after the Nur Azra Haneda reply): share LESS. 2–3 short messages max, just the direct answer + the useful link/booking line. No "the catch is…" caveats, no "worth calling them to check", no splitting into many messages. (The 7-message Haneda reply was too long.)
 - DM PACING (Ling 17 Dec 20:36): when sending several DM messages by hand, wait 10–30 s between them depending on length (short ~10 s, long ~30 s), like a person typing. (n8n auto-DMs already use typing_on + delays.)
-- DM AFFILIATE LINKS (Ling 17 Dec 20:35): never paste raw affiliate URLs (kqzyfj.com, long trip.com query strings) in DMs. Add a short link to GO in build.py → japanbystation.com/go/<name> (302 via _redirects) and send that.
+- DM AFFILIATE LINKS (Ling 17 Dec 20:40): do NOT build pages/redirects on our site for one DM (the /go/ links were removed). Send the affiliate link itself, or shorten it with a normal shortener (bitly/TinyURL) if it is very long.
