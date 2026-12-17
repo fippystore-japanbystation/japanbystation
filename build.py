@@ -97,7 +97,9 @@ def body_of(fn):
     return fiximg(s[a:b])
 def relink(s):
     return s.replace('href="index.html#','href="osaka-where-to-stay.html#').replace('href="index.html"','href="osaka-where-to-stay.html"')
-CSSV = "31"
+# CSS version = hash of the CSS sources, so phones never keep an old style.css after a change (Ling 17 Dec: "手机没变动")
+import hashlib as _hl
+CSSV = "31-"+_hl.md5(b"".join(open(os.path.join(HERE,_f),"rb").read() for _f in ("site/style.css","theme.css","editorial.css") if os.path.exists(os.path.join(HERE,_f)))+open(__file__,"rb").read()).hexdigest()[:8]
 pages={}
 # ---- Osaka where to stay with traveller filter
 osaka=relink(body_of("index.html"))
