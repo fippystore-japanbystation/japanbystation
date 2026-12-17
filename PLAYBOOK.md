@@ -213,8 +213,15 @@ For EVERY new guide, also write TWO Facebook posts as `site/fbposts/<id>.json` �
   * ROUTE EXCEPTION (both versions of these test Reels only): each option may show its rounded travel time and one fare on the card/pill ("75–80 min · ¥2,700"), because comparing them IS the content. Still no clock times, dates, exits or walking minutes.
   * A = our current style on the SAME topic (default pace, big cards, current cover rules incl. HOOK GATE). Same facts in both; different cover photo and clip order. Slugs <guide>-pa / <guide>-pb, spec "variant": "A"/"B".
   * Posting order alternates (topic 1 A first, topic 2 B first, topic 3 A first), the pair about 48 h apart in a similar time slot. PERF.md section "PACE TEST": reach, average watch, saves, shares at 24 h and 48 h per Reel. Verdict only after all 6 are ≥ 48 h old.
+- DM + COMMENT REPLIES, UPDATED (Ling 17 Dec 21:00 — this overrides the older lines below where they differ):
+  * Claude now SENDS replies to real questions itself (no approval needed), in DMs and in comments, and monitors both (scheduled task "JBS DM check").
+  * Short: 2–3 messages, just the answer + the useful link. If the person asks a lot / asks for detail, a bit more detail is fine.
+  * Never: "the catch is…" caveats, "call them / phone them to check". We are online: everything by link (our guide page, the official website, a booking link).
+  * Links: our guide, official sites, affiliate links (Klook/Expedia/Agoda/Trip.com). Long affiliate URLs → shorten with TinyURL (https://tinyurl.com/api-create.php?url=…); never build /go/ pages on our site.
+  * Pacing: 10–30 s between messages depending on length.
+  * COMMENTS (public, no links possible): answer the question directly in one line (e.g. name the place), then "DM us and we'll send you our guide 📩". Casual comments/tips: one short friendly thanks. Reply via the official Graph API (comment_id/replies) with the token from n8n staticData read in browser JS only; never print it.
 - DM REPLIES TO REAL QUESTIONS (Ling, 11 Dec 15:07). Style for every reply to someone who asked something specific (not the keyword auto-DM):
-  * Ling approves each batch in chat before anything is sent (he replies "发" / "全部发" / numbers). Claude drafts, never sends unapproved.
+  * (Superseded 17 Dec 21:00: Claude sends without approval.) Ling approves each batch in chat before anything is sent (he replies "发" / "全部发" / numbers). Claude drafts, never sends unapproved.
   * Don't reply within seconds: the first message goes at least 3–5 minutes after theirs. Send in several SHORT messages, 30 seconds to 2 minutes apart depending on length (Ling 11 Dec 15:09), like a person typing; never one long block.
   * Relaxed, natural tone; as few emoji as possible (none unless really needed). Never write "honestly" (Ling 11 Dec 15:13: "no honestly allowed"). Use casual filler words to sound human and friendly (Ling 11 Dec 15:14): "haha", "yeah", "yes", "ohh", "oh nice", "ah", "btw" — one or two per reply, varied, never the same opener twice in a row.
   * Lead with real help (2–3 concrete tips from our checked guides). When giving a link, say it softly: "we wrote about this here, have a look if you're interested".
