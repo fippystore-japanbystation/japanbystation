@@ -1,0 +1,14 @@
+{
+ "station": "Dotonbori",
+ "city": "Osaka",
+ "subtitle": "Walk times from Osaka Metro",
+ "rows": [
+  {"to": "Canal + Ebisubashi Bridge", "sub": "First visit: take this one", "line": "Namba", "line_color": "#E5171F", "exit": "14", "note": "about 3 min · stairs"},
+  {"to": "With a suitcase or pushchair", "sub": "Through Namba HIPS, next to Exit 14", "line": "Namba", "line_color": "#E5171F", "exit": "15-B", "note": "lift to the street"},
+  {"to": "West side of Midosuji", "sub": "Also marked: Korean Consulate General", "line": "Namba", "line_color": "#E5171F", "exit": "25", "note": "stairs"},
+  {"to": "East end + Kuromon Market", "line": "Nippombashi", "line_color": "#814721", "exit": "2", "note": "about 7 min"},
+  {"to": "Down the shopping arcade", "line": "Shinsaibashi", "line_color": "#E5171F", "exit": "4-B", "note": "about 8 min"}
+ ],
+ "tips": ["From Umeda or Shin-Osaka, ride in car 9"],
+ "checked": "17 Dec 2026"
+}
