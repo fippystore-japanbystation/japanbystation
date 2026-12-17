@@ -1459,6 +1459,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "new-chitose-airport-before-your-flight-home.html":["If you're a family or a group with big bags: there's a private van from your hotel door in Sapporo to New Chitose Airport, so no dragging suitcases through snow or busy trains. Just pick \"Airport drop-off\" when you book. It's on Klook here if it helps:"],
  "sapporo-odori-beer-garden-summer.html":["If your dates don't match the summer weeks: the Sapporo Beer Garden by the beer museum is open all year, with all-you-can-eat lamb BBQ (some plans with free-flow beer) and a table you can book ahead. It's on Klook here if it helps:"],
  "tokyo-night-sakura-illuminations.html":["If you're doing two or three light-ups in one evening: the Tokyo Subway Ticket covers Naka-Meguro, Kudanshita and Roppongi, so you can just hop on. It's on Klook here if it helps:"],
  "sapporo-half-day-winter-ski-jump-sleigh-skiing.html":["If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"],
@@ -1628,6 +1629,7 @@ DMBOOK={
  "tokyo-winter-unique-things-to-book.html":("the Zao snow monsters trip","https://klook.tpx.lu/Edfgp4Xw"),
  "kansai-airport-to-kyoto.html":("your HARUKA tickets","https://klook.tpx.lu/w4hQIzX0"),
  "new-chitose-airport-to-sapporo.html":("a private van from the airport","https://klook.tpx.lu/AoS4YEPb"),
+ "new-chitose-airport-before-your-flight-home.html":("a private van to the airport","https://klook.tpx.lu/AoS4YEPb"),   # 17 Dec self-review, same link as CHITOSE (Klook New Chitose transfers: pick-up and drop-off)
  "usj-tickets-what-to-book.html":("USJ tickets and Express Passes","https://klook.tpx.lu/LTHKC5Ug"),
  "japan-esim-before-you-fly.html":("a Japan eSIM","https://klook.tpx.lu/LSRU3Zbv"),
  "hiroshima-day-trip-from-osaka-or-kyoto.html":("the Osaka to Hiroshima bullet train","https://klook.tpx.lu/xiJebZN8"),
