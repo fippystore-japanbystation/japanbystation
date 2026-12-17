@@ -1545,10 +1545,10 @@
   "title": "Namba Station Exit for Dotonbori: Exit 14, About 3 Minutes",
   "teaser": {
    "lines": [
-    "In short: Exit 14, about 3 minutes. Plus the step-free exit and the walk from the Nankai, Kintetsu and JR gates.",
-    "Quick look at what's inside: Exit 14, about 3 minutes. Plus the step-free exit and the walk from the Nankai, Kintetsu and JR gates.",
-    "The short version: Exit 14, about 3 minutes. Plus the step-free exit and the walk from the Nankai, Kintetsu and JR gates.",
-    "What's in it: Exit 14, about 3 minutes. Plus the step-free exit and the walk from the Nankai, Kintetsu and JR gates."
+    "In short: Exit 14, about 3 minutes. Plus the lift, the right train car, and what's covered up until spring 2027.",
+    "Quick look at what's inside: Exit 14, about 3 minutes. Plus the lift, the right train car, and what's covered up until spring 2027.",
+    "The short version: Exit 14, about 3 minutes. Plus the lift, the right train car, and what's covered up until spring 2027.",
+    "What's in it: Exit 14, about 3 minutes. Plus the lift, the right train car, and what's covered up until spring 2027."
    ]
   },
   "book": {
@@ -7664,6 +7664,42 @@
    "short": "ice fishing near Sapporo",
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
+  }
+ },
+ "OSAKAFEBRUARY": {
+  "url": "https://japanbystation.com/osaka-in-february-2027",
+  "title": "Osaka in February 2027: Plum Blossom Dates, Weather, and the Days to Plan Around",
+  "teaser": {
+   "lines": [
+    "In short: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "Quick look at what's inside: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "The short version: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "What's in it: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th."
+   ]
+  }
+ },
+ "OSAKAPLUM": {
+  "url": "https://japanbystation.com/osaka-in-february-2027",
+  "title": "Osaka in February 2027: Plum Blossom Dates, Weather, and the Days to Plan Around",
+  "teaser": {
+   "lines": [
+    "In short: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "Quick look at what's inside: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "The short version: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "What's in it: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th."
+   ]
+  }
+ },
+ "EHOMAKI": {
+  "url": "https://japanbystation.com/osaka-in-february-2027",
+  "title": "Osaka in February 2027: Plum Blossom Dates, Weather, and the Days to Plan Around",
+  "teaser": {
+   "lines": [
+    "In short: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "Quick look at what's inside: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "The short version: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
+    "What's in it: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th."
+   ]
   }
  },
  "SAPPOROHALFDAY": {
