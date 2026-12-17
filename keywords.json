@@ -6812,6 +6812,27 @@
     "What's in it: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08."
    ]
   },
+  "book": {
+   "text": "If you have another day free that week, these day tours from Sapporo are on Klook, pick the one that fits:",
+   "lines": [
+    "If you have another day free that week, these day tours from Sapporo are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ],
+    [
+     "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ]
+   ]
+  },
   "region": "hokkaido"
  },
  "YUKIAKARI": {
@@ -6823,6 +6844,27 @@
     "Quick look at what's inside: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08.",
     "The short version: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08.",
     "What's in it: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08."
+   ]
+  },
+  "book": {
+   "text": "If you have another day free that week, these day tours from Sapporo are on Klook, pick the one that fits:",
+   "lines": [
+    "If you have another day free that week, these day tours from Sapporo are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/aFC9Hrzb",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://klook.tpx.lu/qxxaLJV2"
+    ],
+    [
+     "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ]
    ]
   },
   "region": "hokkaido"
@@ -8688,6 +8730,131 @@
     "What's in it: Eight years of bloom records point to 8–9 April. The route, the food, and when to do Nara Park instead."
    ]
   }
+ },
+ "HOKKAIDONEW": {
+  "url": "https://japanbystation.com/hokkaido-what-changed-this-winter",
+  "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+  "teaser": {
+   "lines": [
+    "In short: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "Quick look at what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "The short version: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "What's in it: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+   ]
+  },
+  "book": {
+   "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "what changed in Hokkaido",
+   "pick": "at the airport, do the tax kiosk first and check in your bags after.",
+   "label": "Trains, tax-free, hotel tax"
+  },
+  "region": "hokkaido"
+ },
+ "WHATSNEW": {
+  "url": "https://japanbystation.com/hokkaido-what-changed-this-winter",
+  "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+  "teaser": {
+   "lines": [
+    "In short: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "Quick look at what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "The short version: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "What's in it: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+   ]
+  },
+  "book": {
+   "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "what changed in Hokkaido",
+   "pick": "at the airport, do the tax kiosk first and check in your bags after.",
+   "label": "Trains, tax-free, hotel tax"
+  },
+  "region": "hokkaido"
+ },
+ "TAXFREE": {
+  "url": "https://japanbystation.com/hokkaido-what-changed-this-winter",
+  "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+  "teaser": {
+   "lines": [
+    "In short: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "Quick look at what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "The short version: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "What's in it: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+   ]
+  },
+  "book": {
+   "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "what changed in Hokkaido",
+   "pick": "at the airport, do the tax kiosk first and check in your bags after.",
+   "label": "Trains, tax-free, hotel tax"
+  },
+  "region": "hokkaido"
+ },
+ "HOTELTAX": {
+  "url": "https://japanbystation.com/hokkaido-what-changed-this-winter",
+  "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+  "teaser": {
+   "lines": [
+    "In short: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "Quick look at what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "The short version: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "What's in it: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+   ]
+  },
+  "book": {
+   "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "what changed in Hokkaido",
+   "pick": "at the airport, do the tax kiosk first and check in your bags after.",
+   "label": "Trains, tax-free, hotel tax"
+  },
+  "region": "hokkaido"
+ },
+ "HOKKAIDOTAX": {
+  "url": "https://japanbystation.com/hokkaido-what-changed-this-winter",
+  "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+  "teaser": {
+   "lines": [
+    "In short: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "Quick look at what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "The short version: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
+    "What's in it: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+   ]
+  },
+  "book": {
+   "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
+   "lines": [
+    "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "what changed in Hokkaido",
+   "pick": "at the airport, do the tax kiosk first and check in your bags after.",
+   "label": "Trains, tax-free, hotel tax"
+  },
+  "region": "hokkaido"
  },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
