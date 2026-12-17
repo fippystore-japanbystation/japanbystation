@@ -990,10 +990,10 @@
   "title": "Where Sapporo Locals Eat: Markets, Soup Curry and Ramen",
   "teaser": {
    "lines": [
-    "In short: Curb Market for breakfast if you can get there early, soup curry in a basement off Odori, and ramen at 1 a.m. like Susukino does.",
-    "Quick look at what's inside: Curb Market for breakfast if you can get there early, soup curry in a basement off Odori, and ramen at 1 a.m. like Susukino does.",
-    "The short version: Curb Market for breakfast if you can get there early, soup curry in a basement off Odori, and ramen at 1 a.m. like Susukino does.",
-    "What's in it: Curb Market for breakfast if you can get there early, soup curry in a basement off Odori, and ramen at 1 a.m. like Susukino does."
+    "In short: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does.",
+    "Quick look at what's inside: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does.",
+    "The short version: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does.",
+    "What's in it: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does."
    ]
   },
   "book": {
@@ -6068,6 +6068,32 @@
     "The short version: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed.",
     "What's in it: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed."
    ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "One day from Sapporo: icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Two days from Sapporo: Aurora icebreaker + Asahiyama Zoo",
+     "https://klook.tpx.lu/Gg87fsQ7"
+    ],
+    [
+     "Only the Aurora icebreaker ticket in Abashiri",
+     "https://klook.tpx.lu/OIDyjkSW"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "drift ice",
+   "pick": "go from mid-February to early March, and don't plan it for your last day.",
+   "label": "All 3 ways from Sapporo"
   }
  },
  "DRIFTICE": {
@@ -6080,6 +6106,32 @@
     "The short version: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed.",
     "What's in it: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed."
    ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "One day from Sapporo: icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Two days from Sapporo: Aurora icebreaker + Asahiyama Zoo",
+     "https://klook.tpx.lu/Gg87fsQ7"
+    ],
+    [
+     "Only the Aurora icebreaker ticket in Abashiri",
+     "https://klook.tpx.lu/OIDyjkSW"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "drift ice",
+   "pick": "go from mid-February to early March, and don't plan it for your last day.",
+   "label": "All 3 ways from Sapporo"
   }
  },
  "ABASHIRI": {
@@ -6092,6 +6144,32 @@
     "The short version: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed.",
     "What's in it: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed."
    ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "One day from Sapporo: icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Two days from Sapporo: Aurora icebreaker + Asahiyama Zoo",
+     "https://klook.tpx.lu/Gg87fsQ7"
+    ],
+    [
+     "Only the Aurora icebreaker ticket in Abashiri",
+     "https://klook.tpx.lu/OIDyjkSW"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "drift ice",
+   "pick": "go from mid-February to early March, and don't plan it for your last day.",
+   "label": "All 3 ways from Sapporo"
   }
  },
  "GINKAKU": {
@@ -7560,6 +7638,158 @@
    "label": "Full guide"
   }
  },
+ "WINTERFESTIVAL": {
+  "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
+  "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+  "teaser": {
+   "lines": [
+    "In short: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "Quick look at what's inside: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "The short version: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "What's in it: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "Hokkaido winter festivals",
+   "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
+   "label": "9 festivals compared"
+  }
+ },
+ "ICEFESTIVAL": {
+  "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
+  "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+  "teaser": {
+   "lines": [
+    "In short: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "Quick look at what's inside: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "The short version: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "What's in it: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "Hokkaido winter festivals",
+   "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
+   "label": "9 festivals compared"
+  }
+ },
+ "ASAHIKAWAFESTIVAL": {
+  "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
+  "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+  "teaser": {
+   "lines": [
+    "In short: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "Quick look at what's inside: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "The short version: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "What's in it: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "Hokkaido winter festivals",
+   "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
+   "label": "9 festivals compared"
+  }
+ },
+ "WINTERFEST": {
+  "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
+  "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+  "teaser": {
+   "lines": [
+    "In short: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "Quick look at what's inside: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "The short version: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo.",
+    "What's in it: Nine snow, ice and candle festivals in one table: dates, prices, and how far each one is from Sapporo."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
+   ],
+   "url": "https://klook.tpx.lu/CDMZs6hR",
+   "opts": [
+    [
+     "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+     "https://klook.tpx.lu/CDMZs6hR"
+    ],
+    [
+     "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://klook.tpx.lu/aFC9Hrzb"
+    ],
+    [
+     "Snow park + Otaru canal + Shiroi Koibito Park",
+     "https://klook.tpx.lu/RUKcyS8N"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "Hokkaido winter festivals",
+   "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
+   "label": "9 festivals compared"
+  }
+ },
  "ICEFISH": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
   "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
@@ -7981,6 +8211,102 @@
   "dm": {
    "short": "Sapporo Snow Festival",
    "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
+   "label": "Full guide"
+  }
+ },
+ "GARAKU": {
+  "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
+  "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+  "teaser": {
+   "lines": [
+    "In short: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "Quick look at what's inside: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "The short version: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "What's in it: Garaku has moved. The new address, how to order without guessing, and five shops to choose from."
+   ]
+  },
+  "book": {
+   "text": "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo soup curry",
+   "pick": "go at about half past five, the first rush is already seated.",
+   "label": "Full guide"
+  }
+ },
+ "SUAGE": {
+  "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
+  "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+  "teaser": {
+   "lines": [
+    "In short: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "Quick look at what's inside: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "The short version: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "What's in it: Garaku has moved. The new address, how to order without guessing, and five shops to choose from."
+   ]
+  },
+  "book": {
+   "text": "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo soup curry",
+   "pick": "go at about half past five, the first rush is already seated.",
+   "label": "Full guide"
+  }
+ },
+ "CURRYSOUP": {
+  "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
+  "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+  "teaser": {
+   "lines": [
+    "In short: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "Quick look at what's inside: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "The short version: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "What's in it: Garaku has moved. The new address, how to order without guessing, and five shops to choose from."
+   ]
+  },
+  "book": {
+   "text": "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo soup curry",
+   "pick": "go at about half past five, the first rush is already seated.",
+   "label": "Full guide"
+  }
+ },
+ "SOUPCURRYGUIDE": {
+  "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
+  "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+  "teaser": {
+   "lines": [
+    "In short: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "Quick look at what's inside: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "The short version: Garaku has moved. The new address, how to order without guessing, and five shops to choose from.",
+    "What's in it: Garaku has moved. The new address, how to order without guessing, and five shops to choose from."
+   ]
+  },
+  "book": {
+   "text": "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
+   ],
+   "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo soup curry",
+   "pick": "go at about half past five, the first rush is already seated.",
    "label": "Full guide"
   }
  },
