@@ -1,0 +1,863 @@
+{
+ "at": "2026-12-17T12:35:00Z",
+ "source": "Facebook Business Dashboard > Content Library (read-only, ~20:31-20:39 MYT). The n8n stats webhook gave no readable answer 20:15-20:46 MYT (opened several times; n8n health = ok), so saves and shares are missing today.",
+ "note": "views/reach/follows/comments/avg watch as shown in the dashboard; its 'Impressions' column = our 'reach' for IG (matches the API trend). Saves and shares are NOT in this view. t_myt = Malaysia time. IG list = all Reels since 16 Dec 01:20 + the top ones by views of the last 30 days.",
+ "ig": [
+  {
+   "first": "Sapporo Snow Festival: 3 sites, and which one to see first",
+   "t_myt": "2026-12-17T19:54",
+   "views": 112,
+   "reach": 20,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 3
+  },
+  {
+   "first": "Climbing Mt Fuji? 3 rules before you go",
+   "t_myt": "2026-12-17T18:01",
+   "views": 180,
+   "reach": 156,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 8
+  },
+  {
+   "first": "Half a day in Sapporo? 3 places to go, no car needed",
+   "t_myt": "2026-12-17T16:20",
+   "views": 779,
+   "reach": 660,
+   "follows": 0,
+   "comments": 1,
+   "avg_watch_s": 10
+  },
+  {
+   "first": "Flying home from New Chitose? Do this before security",
+   "t_myt": "2026-12-17T14:12",
+   "views": 3057,
+   "reach": 2635,
+   "follows": 2,
+   "comments": 10,
+   "avg_watch_s": 14
+  },
+  {
+   "first": "Japan in February? See cherry blossoms already",
+   "t_myt": "2026-12-17T12:27",
+   "views": 255,
+   "reach": 224,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 7
+  },
+  {
+   "first": "First winter in Hokkaido? Don't plan it like this",
+   "t_myt": "2026-12-17T10:48",
+   "views": 812,
+   "reach": 713,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 15
+  },
+  {
+   "first": "One free day in Tokyo this winter? Pick your trip",
+   "t_myt": "2026-12-17T09:11",
+   "views": 203,
+   "reach": 184,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 8
+  },
+  {
+   "first": "Lavender in Hokkaido: plan the day like this",
+   "t_myt": "2026-12-17T07:34",
+   "views": 416,
+   "reach": 381,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "One free day in Osaka? 3 easy trips by train",
+   "t_myt": "2026-12-17T04:21",
+   "views": 212,
+   "reach": 192,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 6
+  },
+  {
+   "first": "Cherry blossoms in 2027: 3 dates to save",
+   "t_myt": "2026-12-17T02:47",
+   "views": 338,
+   "reach": 309,
+   "follows": 0,
+   "comments": 2,
+   "avg_watch_s": 6
+  },
+  {
+   "first": "Taking your Suica to Hokkaido? 3 things before you tap",
+   "t_myt": "2026-12-17T01:16",
+   "views": 3383,
+   "reach": 2934,
+   "follows": 7,
+   "comments": 16,
+   "avg_watch_s": 17
+  },
+  {
+   "first": "Biei's snow tree in one day from Sapporo",
+   "t_myt": "2026-12-16T23:30",
+   "views": 1590,
+   "reach": 1454,
+   "follows": 1,
+   "comments": 2,
+   "avg_watch_s": 11
+  },
+  {
+   "first": "Japan Rail Pass, 50,000 yen: when it pays off",
+   "t_myt": "2026-12-16T21:36",
+   "views": 565,
+   "reach": 517,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 9
+  },
+  {
+   "first": "Penguins and the Blue Pond this winter",
+   "t_myt": "2026-12-16T19:46",
+   "views": 226,
+   "reach": 196,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "Kansai Airport to Osaka: pick your train by your hotel",
+   "t_myt": "2026-12-16T18:04",
+   "views": 1567,
+   "reach": 1387,
+   "follows": 6,
+   "comments": 8,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Hokkaido without a car this winter: 3 easy ways",
+   "t_myt": "2026-12-16T16:15",
+   "views": 1482,
+   "reach": 1304,
+   "follows": 1,
+   "comments": 0,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Hiroshima + Miyajima in one day",
+   "t_myt": "2026-12-16T12:25",
+   "views": 197,
+   "reach": 179,
+   "follows": 0,
+   "comments": 0,
+   "avg_watch_s": 7
+  },
+  {
+   "first": "Sapporo Beer Museum isn't free anymore",
+   "t_myt": "2026-12-16T10:42",
+   "views": 10489,
+   "reach": 9419,
+   "follows": 19,
+   "comments": 19,
+   "avg_watch_s": 17
+  },
+  {
+   "first": "Big suitcase at Tokyo Station? 3 places",
+   "t_myt": "2026-12-16T07:40",
+   "views": 1129,
+   "reach": 1023,
+   "follows": 2,
+   "comments": 2,
+   "avg_watch_s": 10
+  },
+  {
+   "first": "Sapporo ice: 3 ways not to slip",
+   "t_myt": "2026-12-16T04:25",
+   "views": 2840,
+   "reach": 2491,
+   "follows": 3,
+   "comments": 4,
+   "avg_watch_s": 16
+  },
+  {
+   "first": "New Year's Eve in Tokyo: 3 things to plan",
+   "t_myt": "2026-12-16T01:20",
+   "views": 2361,
+   "reach": 2105,
+   "follows": 3,
+   "comments": 4,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Sapporo's night view from Mount Moiwa",
+   "t_myt": "2026-12-15T23:28",
+   "views": 2921,
+   "reach": 2588,
+   "follows": 5,
+   "comments": 2,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Sapporo this winter: what to wear at -7C",
+   "t_myt": "2026-12-14T04:23",
+   "views": 5226,
+   "reach": 4587,
+   "follows": 15,
+   "comments": 8,
+   "avg_watch_s": 20
+  },
+  {
+   "first": "New Chitose to Niseko this winter: 3 ways",
+   "t_myt": "2026-12-14T01:13",
+   "views": 1995,
+   "reach": 1765,
+   "follows": 2,
+   "comments": 4,
+   "avg_watch_s": 9
+  },
+  {
+   "first": "Otaru with kids this winter",
+   "t_myt": "2026-12-13T23:29",
+   "views": 4406,
+   "reach": 3955,
+   "follows": 13,
+   "comments": 11,
+   "avg_watch_s": 12
+  },
+  {
+   "first": "3 snow activities in Sapporo, no skiing needed",
+   "t_myt": "2026-12-13T21:37",
+   "views": 3586,
+   "reach": 3166,
+   "follows": 3,
+   "comments": 10,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Snow monkeys from Tokyo this winter?",
+   "t_myt": "2026-12-13T16:24",
+   "views": 2118,
+   "reach": 1920,
+   "follows": 2,
+   "comments": 0,
+   "avg_watch_s": 9
+  },
+  {
+   "first": "Tsukiji Market: the right day and hour",
+   "t_myt": "2026-12-13T07:35",
+   "views": 4631,
+   "reach": 3990,
+   "follows": 13,
+   "comments": 12,
+   "avg_watch_s": 16
+  },
+  {
+   "first": "Tokyo trains: Suica or the 2,000 yen subway pass?",
+   "t_myt": "2026-12-12T23:23",
+   "views": 2479,
+   "reach": 2199,
+   "follows": 8,
+   "comments": 12,
+   "avg_watch_s": 16
+  },
+  {
+   "first": "Niseko ski trip: 3 things that make it easy",
+   "t_myt": "2026-12-12T07:40",
+   "views": 2598,
+   "reach": 2349,
+   "follows": 5,
+   "comments": 3,
+   "avg_watch_s": 15
+  },
+  {
+   "first": "Hokkaido by train: when the 11,000 yen pass pays off",
+   "t_myt": "2026-12-12T04:28",
+   "views": 6323,
+   "reach": 5595,
+   "follows": 10,
+   "comments": 43,
+   "avg_watch_s": 16
+  },
+  {
+   "first": "Seafood breakfast in Sapporo: which market",
+   "t_myt": "2026-12-11T14:11",
+   "views": 6941,
+   "reach": 6016,
+   "follows": 30,
+   "comments": 30,
+   "avg_watch_s": 18
+  },
+  {
+   "first": "Sapporo Station: 3 dinners close to the gates",
+   "t_myt": "2026-12-11T01:11",
+   "views": 3791,
+   "reach": 3386,
+   "follows": 10,
+   "comments": 8,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Osaka Station to the airport: the easy way",
+   "t_myt": "2026-12-10T23:25",
+   "views": 3543,
+   "reach": 3146,
+   "follows": 14,
+   "comments": 9,
+   "avg_watch_s": 17
+  },
+  {
+   "first": "Penguin walk in Hokkaido? Plan it like this",
+   "t_myt": "2026-12-10T18:10",
+   "views": 9305,
+   "reach": 8144,
+   "follows": 32,
+   "comments": 17,
+   "avg_watch_s": 15
+  },
+  {
+   "first": "Sapporo's lamb BBQ: how to skip the long queue",
+   "t_myt": "2026-12-10T10:44",
+   "views": 2726,
+   "reach": 2429,
+   "follows": 3,
+   "comments": 2,
+   "avg_watch_s": 11
+  },
+  {
+   "first": "Don't ski? 3 ways to play in Sapporo's snow",
+   "t_myt": "2026-12-10T07:38",
+   "views": 9347,
+   "reach": 8097,
+   "follows": 29,
+   "comments": 44,
+   "avg_watch_s": 16
+  },
+  {
+   "first": "Sapporo in winter: where to stay",
+   "t_myt": "2026-12-10T01:13",
+   "views": 2372,
+   "reach": 2150,
+   "follows": 2,
+   "comments": 4,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "New Chitose Airport: 3 things to know",
+   "t_myt": "2026-12-09T21:33",
+   "views": 18173,
+   "reach": 15782,
+   "follows": 90,
+   "comments": 70,
+   "avg_watch_s": 22
+  },
+  {
+   "first": "Shinjuku Station: 3 things to know",
+   "t_myt": "2026-12-09T16:25",
+   "views": 1985,
+   "reach": 1746,
+   "follows": 7,
+   "comments": 10,
+   "avg_watch_s": 12
+  },
+  {
+   "first": "Hot springs near Sapporo: Jozankei",
+   "t_myt": "2026-12-09T12:29",
+   "views": 3699,
+   "reach": 3291,
+   "follows": 7,
+   "comments": 13,
+   "avg_watch_s": 14
+  },
+  {
+   "first": "Sapporo to Hakodate: 3 things to know",
+   "t_myt": "2026-12-09T04:23",
+   "views": 2929,
+   "reach": 2590,
+   "follows": 7,
+   "comments": 2,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Sapporo this winter: 3 things I wish I knew",
+   "t_myt": "2026-12-08T04:26",
+   "views": 4727,
+   "reach": 4135,
+   "follows": 8,
+   "comments": 9,
+   "avg_watch_s": 19
+  },
+  {
+   "first": "Otaru in winter: 3 tips before you go",
+   "t_myt": "2026-12-07T23:25",
+   "views": 19960,
+   "reach": 17272,
+   "follows": 71,
+   "comments": 57,
+   "avg_watch_s": 16
+  },
+  {
+   "first": "New Chitose to Sapporo: 1,230 or 1,500 yen?",
+   "t_myt": "2026-12-07T16:20",
+   "views": 3810,
+   "reach": 3296,
+   "follows": 5,
+   "comments": 14,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Fukuoka yatai: 3 rules",
+   "t_myt": "2026-12-07T10:44",
+   "views": 2092,
+   "reach": 1812,
+   "follows": 0,
+   "comments": 4,
+   "avg_watch_s": 10
+  },
+  {
+   "first": "Japan's Robin Hood supermarket",
+   "t_myt": "2026-12-07T04:30",
+   "views": 2141,
+   "reach": 1892,
+   "follows": 1,
+   "comments": 0,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Going to Universal Studios Japan? 4 things",
+   "t_myt": "2026-12-06T16:20",
+   "views": 1946,
+   "reach": 1723,
+   "follows": 1,
+   "comments": 14,
+   "avg_watch_s": 15
+  },
+  {
+   "first": "Osaka to Kyoto: 410, 490 or 580 yen?",
+   "t_myt": "2026-12-06T12:34",
+   "views": 2222,
+   "reach": 1967,
+   "follows": 12,
+   "comments": 9,
+   "avg_watch_s": 9
+  },
+  {
+   "first": "Sapporo Station: 3 winter mistakes",
+   "t_myt": "2026-12-06T10:47",
+   "views": 4943,
+   "reach": 4171,
+   "follows": 19,
+   "comments": 32,
+   "avg_watch_s": 13
+  },
+  {
+   "first": "Tokyo Station: 4 breakfasts before 8:00",
+   "t_myt": "2026-12-06T07:33",
+   "views": 2072,
+   "reach": 1880,
+   "follows": 3,
+   "comments": 0,
+   "avg_watch_s": 9
+  },
+  {
+   "first": "Shin-Osaka to Kyoto: 580 or 1,450 yen?",
+   "t_myt": "2026-12-04T23:23",
+   "views": 1945,
+   "reach": 1760,
+   "follows": 9,
+   "comments": 0,
+   "avg_watch_s": 14
+  },
+  {
+   "first": "Osaka Station: 3 mistakes to avoid",
+   "t_myt": "2026-12-04T10:48",
+   "views": 2124,
+   "reach": 1918,
+   "follows": 10,
+   "comments": 2,
+   "avg_watch_s": 10
+  },
+  {
+   "first": "Namba, Osaka: 5 things to know",
+   "t_myt": "2026-12-03T07:33",
+   "views": 2501,
+   "reach": 2216,
+   "follows": 6,
+   "comments": 4,
+   "avg_watch_s": 15
+  },
+  {
+   "first": "Sapporo in December: 4 things to know",
+   "t_myt": "2026-12-01T10:41",
+   "views": 3307,
+   "reach": 2834,
+   "follows": 9,
+   "comments": 20,
+   "avg_watch_s": 15
+  },
+  {
+   "first": "Otaru, Japan: 5 things to know",
+   "t_myt": "2026-12-01T04:22",
+   "views": 3620,
+   "reach": 3077,
+   "follows": 11,
+   "comments": 22,
+   "avg_watch_s": 17
+  },
+  {
+   "first": "Osaka's 4 km street of Christmas lights is FREE",
+   "t_myt": "2026-11-29T07:37",
+   "views": 2543,
+   "reach": 2025,
+   "follows": 5,
+   "comments": 0,
+   "avg_watch_s": 6
+  }
+ ],
+ "fb_posts_browser": [
+  {
+   "first": "Sapporo Snow Festival",
+   "t_myt": "2026-12-17T19:55",
+   "type": "Reel",
+   "views": 0,
+   "viewers": 0,
+   "follows": 0,
+   "avg_watch_s": 0
+  },
+  {
+   "first": "Tokyo Station's first meal is at 5:30",
+   "t_myt": "2026-12-17T19:12",
+   "type": "place card (no link)",
+   "views": 1,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 0,
+   "fb_queue_id": "fb-ekiben-1"
+  },
+  {
+   "first": "Climbing Mt Fuji?",
+   "t_myt": "2026-12-17T18:02",
+   "type": "Reel",
+   "views": 0,
+   "viewers": 0,
+   "follows": 0,
+   "avg_watch_s": 0
+  },
+  {
+   "first": "Half a day in Sapporo?",
+   "t_myt": "2026-12-17T16:21",
+   "type": "Reel",
+   "views": 41,
+   "viewers": 33,
+   "follows": 0,
+   "avg_watch_s": 3
+  },
+  {
+   "first": "Flying home from New Chitose?",
+   "t_myt": "2026-12-17T14:13",
+   "type": "Reel",
+   "views": 5,
+   "viewers": 3,
+   "follows": 0,
+   "avg_watch_s": 43
+  },
+  {
+   "first": "A whole day of eating at Kyoto Station",
+   "t_myt": "2026-12-17T13:20",
+   "type": "practical-with-link",
+   "views": 2,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 0,
+   "fb_queue_id": "fb-tofu-2"
+  },
+  {
+   "first": "Japan in February?",
+   "t_myt": "2026-12-17T12:28",
+   "type": "Reel",
+   "views": 1,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 0
+  },
+  {
+   "first": "In Sapporo, dinner is grilled mutton",
+   "t_myt": "2026-12-17T11:12",
+   "type": "deep informative (no link)",
+   "views": 2,
+   "viewers": 2,
+   "follows": 0,
+   "avg_watch_s": 0,
+   "fb_queue_id": "fb-jingisukan-1"
+  },
+  {
+   "first": "First winter in Hokkaido?",
+   "t_myt": "2026-12-17T10:48",
+   "type": "Reel",
+   "views": 1,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 2
+  },
+  {
+   "first": "One free day in Tokyo",
+   "t_myt": "2026-12-17T09:11",
+   "type": "Reel",
+   "views": 2,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 4
+  },
+  {
+   "first": "Lavender in Hokkaido",
+   "t_myt": "2026-12-17T07:35",
+   "type": "Reel",
+   "views": 1,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "One free day in Osaka?",
+   "t_myt": "2026-12-17T04:22",
+   "type": "Reel",
+   "views": 3,
+   "viewers": 2,
+   "follows": 0,
+   "avg_watch_s": 2
+  },
+  {
+   "first": "Cherry blossoms in 2027",
+   "t_myt": "2026-12-17T02:47",
+   "type": "Reel",
+   "views": 3,
+   "viewers": 2,
+   "follows": 0,
+   "avg_watch_s": 3
+  },
+  {
+   "first": "Taking your Suica to Hokkaido?",
+   "t_myt": "2026-12-17T01:16",
+   "type": "Reel",
+   "views": 209,
+   "viewers": 196,
+   "follows": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "Biei's snow tree",
+   "t_myt": "2026-12-16T23:31",
+   "type": "Reel",
+   "views": 145,
+   "viewers": 133,
+   "follows": 0,
+   "avg_watch_s": 6
+  },
+  {
+   "first": "Japan Rail Pass",
+   "t_myt": "2026-12-16T21:37",
+   "type": "Reel",
+   "views": 201,
+   "viewers": 192,
+   "follows": 1,
+   "avg_watch_s": 4
+  },
+  {
+   "first": "Penguins and the Blue Pond",
+   "t_myt": "2026-12-16T19:47",
+   "type": "Reel",
+   "views": 79,
+   "viewers": 71,
+   "follows": 0,
+   "avg_watch_s": 3
+  },
+  {
+   "first": "Everyone rides the ropeway to Lake Ashi",
+   "t_myt": "2026-12-16T19:17",
+   "type": "A/B/C comparison (no link)",
+   "views": 3,
+   "viewers": 1,
+   "follows": 0,
+   "avg_watch_s": 0,
+   "fb_queue_id": "fb-ropeway-1"
+  },
+  {
+   "first": "Kansai Airport to Osaka",
+   "t_myt": "2026-12-16T18:05",
+   "type": "Reel",
+   "views": 53,
+   "viewers": 50,
+   "follows": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "Hokkaido without a car",
+   "t_myt": "2026-12-16T16:16",
+   "type": "Reel",
+   "views": 189,
+   "viewers": 179,
+   "follows": 0,
+   "avg_watch_s": 8
+  },
+  {
+   "first": "Hiroshima + Miyajima",
+   "t_myt": "2026-12-16T12:26",
+   "type": "Reel",
+   "views": 2,
+   "viewers": 2,
+   "follows": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "Most people hunt for a locker",
+   "t_myt": "2026-12-16T11:11",
+   "type": "deep informative (no link)",
+   "views": 6,
+   "viewers": 3,
+   "follows": 0,
+   "avg_watch_s": 0,
+   "fb_queue_id": "fb-hachijo-1"
+  },
+  {
+   "first": "Sapporo Beer Museum",
+   "t_myt": "2026-12-16T10:43",
+   "type": "Reel",
+   "views": 7,
+   "viewers": 3,
+   "follows": 0,
+   "avg_watch_s": 5
+  },
+  {
+   "first": "Big suitcase at Tokyo Station?",
+   "t_myt": "2026-12-16T07:40",
+   "type": "Reel",
+   "views": 5,
+   "viewers": 2,
+   "follows": 0,
+   "avg_watch_s": 2
+  },
+  {
+   "first": "Sapporo ice",
+   "t_myt": "2026-12-16T04:26",
+   "type": "Reel",
+   "views": 221,
+   "viewers": 195,
+   "follows": 0,
+   "avg_watch_s": 9
+  },
+  {
+   "first": "New Year's Eve in Tokyo",
+   "t_myt": "2026-12-16T01:21",
+   "type": "Reel",
+   "views": 46,
+   "viewers": 40,
+   "follows": 0,
+   "avg_watch_s": 5
+  }
+ ],
+ "fb_follows_30d": {
+  "note": "Follows per FB item, from the 26 most-viewed FB items of the last 30 days (14 of the 28 follows; no text post is among the 26)",
+  "items": {
+   "Shibuya Station: 3 things (9 Dec)": 3,
+   "Otaru 5 things (1 Dec)": 2,
+   "Shibuya Crossing 5 views (3 Dec)": 2,
+   "Tokyo Christmas lights 2 seconds (3 Dec)": 2,
+   "Nagoya 4 foods (2 Dec)": 1,
+   "Tunnel of lights (30 Nov)": 1,
+   "Osaka 3 food walks (30 Nov)": 1,
+   "Sapporo Station mistakes (6 Dec)": 1,
+   "Dotonbori Exit 14 (10 Dec)": 1
+  }
+ },
+ "fb_page": {
+  "followers_count": 28,
+  "views_30d": 24000,
+  "engagement_30d": 122,
+  "follows_30d": 28,
+  "unfollows_30d": 1,
+  "visits_30d": 87,
+  "view_sources": {
+   "reels": 94.2,
+   "feed": 2.2,
+   "page": 0.3,
+   "other": 3.3
+  }
+ },
+ "ig_account": {
+  "followers_count": 683,
+  "media_count": 198
+ },
+ "website": {
+  "cloudflare_last_24h": {
+   "visits": 170,
+   "page_views": 242,
+   "bots_excluded": true,
+   "referrers": {
+    "direct": 87,
+    "www.facebook.com": 34,
+    "m.facebook.com": 30,
+    "l.instagram.com": 13,
+    "instagram.com": 4
+   },
+   "paths": {
+    "/": 16,
+    "/links": 15,
+    "/suica-in-hokkaido-where-it-works": 10,
+    "/kawazu-zakura-early-cherry-blossom-february": 10,
+    "/climb-mt-fuji-from-tokyo-gate-hut-gear": 10
+   },
+   "countries": {
+    "Malaysia": 66,
+    "United States": 48,
+    "Japan": 17,
+    "Sweden": 14,
+    "Singapore": 5,
+    "Canada": 5,
+    "Ireland": 4
+   },
+   "devices": {
+    "mobile": 87,
+    "desktop": 83
+   }
+  },
+  "ga4_2026_12_16_full_day": {
+   "sessions": 73,
+   "engaged": 54,
+   "avg_engagement_s": 24,
+   "key_events": 2,
+   "source_medium": {
+    "facebook / social": 28,
+    "(direct)": 17,
+    "chatgpt.com": 11,
+    "ig / social": 7,
+    "(not set)": 4,
+    "instagram.com": 4,
+    "l.instagram.com": 2,
+    "members.cj.com": 1,
+    "perplexity.ai": 1
+   },
+   "avg_engagement_by_source_s": {
+    "facebook / social": 0,
+    "(direct)": 7,
+    "chatgpt.com": 54,
+    "ig / social": 121,
+    "instagram.com": 6,
+    "l.instagram.com": 10
+   },
+   "landing": {
+    "/links": 7,
+    "/": 5,
+    "kawazu-zakura-early-cherry-blossom-february": 5,
+    "suica-in-hokkaido-where-it-works": 5,
+    "osaka-one-extra-day-kobe-nara-kyoto-himeji": 4,
+    "tokyo-one-extra-day-nikko-hakone-fuji-kamakura": 4,
+    "/guides": 3,
+    "japan-cherry-blossom-2027-when-and-where": 3,
+    "osaka-in-january-2027": 3
+   }
+  }
+ }
+}

@@ -312,6 +312,33 @@ Re-checks 16 Dec: JapanTravel Nagasaki opener 22 → **109 / 2 / 8** and "three 
 Progress (16 Dec): 230 usable samples from 37 pages/groups (24 new, 8 new sources). New learning [E, 3 sources]: "ONE mistake" beats a list of mistakes when line 1 gives its price or its moment (day 2: 742; ¥1,000: 161; $100: 96) while a mistake with no hint at all stays at usual (82). The winner still hides the answer for several lines; we don't copy that (STRATEGY 4: never tease) → our version answers in line 2. Guides/itineraries keep getting shares ≥ reactions (Jamimoy 41 v 14). Candidate hook G, tested in PERF E42. Many of these pages use AI images; we keep real photos.
 OWN PAGE 16 Dec: 27 followers (+3). Text posts: zangi 10 views at 25 h (best this week), Kyoto lockers 4, Namba 4, ramen 4, Hakone 0 at 1 h; 0 reactions. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; A/B/C restarts at ~200 followers.
 
+- 17 Dec · METHOD: two FB post searches (strong posts over-represented) + 4 pages read directly. Figures = reactions / comments / shares; where only two numbers were visible the second may be shares.
+- 17 Dec · Hokkaido Local Guide (NEW, 3.2K, Page 8 days old; usual ~50–350; most of its posts are Reels) · you're overpaying for the city's subway; your bank card already works as a day pass · 131 / 17 / 13
+- 17 Dec · Hokkaido Local Guide · winter storms break trips here every year; mistakes that strand people · 140 / 6 / 13 · usual
+- 17 Dec · Hokkaido Local Guide · everything shuts on 1 January, except three things · **333 / 20 / 31** · above usual
+- 17 Dec · Hokkaido Local Guide · booking the snow festival wrong: go early, not on the last days · 190 / 6 / 22 · usual
+- 17 Dec · Hokkaido Local Guide · a frozen pond at noon is the wrong time · 53 / 4 · low-usual
+- 17 Dec · Hokkaido Local Guide · two transport passes compared, which saves money · 85 / 8 · usual
+- 17 Dec · Hokkaido Local Guide · leaving the underground walkway at the wrong exit · 56 / 5 at ~1 day · usual so far
+- 17 Dec · Hokkaido Local Guide · what one hotel budget buys · 48 / 3 · low-usual
+- 17 Dec · Hokkaido Local Guide · tax-free shopping changed (no hint of the consequence in line 1) · 15 / 2 at hours · re-check
+- 17 Dec · Hokkaido Local Guide · best eSIM, link in line 1 (selling) · 1 · dead (rule 7)
+- 17 Dec · Let's Explore (35K, usual ~40–100) · comfortable sneakers until it rains · **341 / 44 / 106** · ~4×
+- 17 Dec · Let's Explore · first person: thought I had packed perfectly, until I arrived · **281 / 76 / 118** · ~3–4×
+- 17 Dec · Let's Explore · the wrong shoes cut your day short · 66 / 79 / 13 · usual (older)
+- 17 Dec · Global & Beyond (NEW) · the one stop you'd regret skipping (Kanazawa) · 432 / 44 / 47 · usual not checked
+- 17 Dec · JOC Japan Travel (NEW) · dated status: the city's first big snowfall today, with autumn colour still there · **583 / 6 / 11** · usual not checked; likes, few shares
+- 17 Dec · Roaming In The Know (NEW) · don't only day-trip to Mt Fuji + "comment guide" · 19 · usual not checked
+- 17 Dec · Eva Wang (NEW, creator) · 3-day Kyoto blossom route; the mistake of packed buses · 14 / 2 · usual not checked
+- 17 Dec · DocSammy Travels · 8-day DIY winter itinerary · 10 / 12 (second figure likely shares) · shares ≥ reactions again
+- 17 Dec · Pinoy AdvenTurista + Waddle Wanders (NEW, creators) · winter-wonderland / snowy-night mood · 13 / 2 and 12 / 2 · low (rule 4: mood)
+- 17 Dec · Time Out Tokyo (243K, usual ~10–50) · character anniversary: what opens where in 2027 · **10.8K / 241 / 1.4K** · > 200×, its biggest we have seen (fandom + concrete news)
+- 17 Dec · Time Out Tokyo · name-dropping art exhibition roundup · 51 / 2 · upper-usual
+- 17 Dec · Time Out Tokyo · 300 pairs of train-coloured earphones · 3 · low
+Re-checks 17 Dec: japan-guide Hikari cars 99 → 100 / 7 / 17 (final), depachika 370 → 392 / 2 / 26, waterfall by the station 30 → 34 / 4; Tokyo Cheapo Nikko day-trip cost 6 → still ~6 at 2 days (low: a total cost alone doesn't hook), bakeries 19. JapanTravel's posts did not load this time. No new post on japan-guide or Tokyo Cheapo.
+Progress (17 Dec): 253 usable samples from 44 pages/groups (23 new, 7 new sources). New learning: hook G ("ONE mistake", E42) has a 2nd strong source: Hokkaido Local Guide + Let's Explore now give about a dozen such posts at or above usual [P on competitor pages]. It works when line 1 also names the place or the thing (subway, shoes, 1 January) and stays at usual or below when the consequence is missing (tax-free 15). Fandom news can explode, but it is not our topic.
+OWN PAGE 17 Dec: 28 followers (+1). Text posts 1–6 views, 0 reactions; 94 % of the Page's views in 30 days come from Reels, 2 % from the feed. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; hook G joins as a Reel hook and Reel-caption first line (PERF E43/E44); A/B/C restarts at ~200 followers.
+
 ## Profile v1 — PROVEN STATUS (29 Nov, deadline) — the DEFAULT for every FB post from 30 Nov
 Basis: 56 competitor samples / 15 pages (24–29 Nov) + our own 31 text/photo posts and 30 Reels. Honest summary: our OWN page could not prove or disprove any text style — every text/photo post in all 3 styles (A/B/C, link or not) got 0–6 views because the Page has 2 followers. So "proven" below = repeated on ≥ 2 competitor pages over ≥ 2 days AND not contradicted by our Reels. Nothing is proven on our own page yet.
 PROVEN (use always):
