@@ -157,9 +157,18 @@ for p in places:
     if h.get("src_url") or h.get("hol"): a["checked"]=HCHK
 st={k:dict(n=v,ll=G[k]) for k,v in STATIONS.items()}
 from hakodate_v23 import GAPS_HK
+# booking lines already approved for the DMs (keywords.json "book"), keyed by guide slug (Ling 17 Dec 09:51: affiliate in Discover)
+_KW=json.load(open("/root/jbs/main/keywords.json")); BOOKS={}
+for _v in _KW.values():
+    if isinstance(_v,dict) and _v.get("book"):
+        _b=_v["book"]; _s=_v["url"].rstrip("/").split("/")[-1]
+        if _s in BOOKS: continue
+        _t=re.sub(r"\s*(It's|They're|these are|It is)?\s*on (Klook|Expedia|Agoda|Trip\.com)[^:]*:\s*$","",_b["text"]).strip().rstrip(",:")
+        _t=re.sub(r"^(Btw|BTW|By the way|Oh,? and|Also|And)[,:]?\s+","",_t); _t=_t[:1].upper()+_t[1:]
+        BOOKS[_s]={"t":_t,"opts":_b.get("opts") or [["Book it", _b["url"]]]}
 from ourtake_v23 import OT2
 for p in places:
     if p["id"] in OT2 and not p.get("ot"): p["ot"]=dict(OT2[p["id"]],ed=True)
-json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK}),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
+json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 

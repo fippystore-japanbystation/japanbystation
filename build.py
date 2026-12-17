@@ -1694,6 +1694,22 @@ if os.path.isdir(os.path.join(SRC,"img")): _sh.copytree(os.path.join(SRC,"img"),
 if os.path.isdir(os.path.join(SRC,"shop")): _sh.copytree(os.path.join(SRC,"shop"), os.path.join(OUT,"shop"), dirs_exist_ok=True)
 if os.path.isdir(os.path.join(SRC,"plan")): _sh.copytree(os.path.join(SRC,"plan"), os.path.join(OUT,"plan"), dirs_exist_ok=True)  # Ling 12 Dec: interactive trip planner page
 if os.path.isdir(os.path.join(SRC,"discover")): _sh.copytree(os.path.join(SRC,"discover"), os.path.join(OUT,"discover"), dirs_exist_ok=True)  # Ling 17 Dec 07:29: Hokkaido discovery Beta at /discover/ (source: proto-discovery, make_beta.py)
+# Ling 17 Dec 09:51: coming from Discover to a guide must be easy to go back from. Guides opened from Discover (?from=discover, or
+# later pages in the same tab) show a small "Back to Discover" pill that returns to the exact Discover view the reader left.
+_BACK=('<style>.dback{position:fixed;left:14px;bottom:18px;z-index:60;display:none;align-items:center;gap:6px;background:#1d1b18;color:#fff!important;'
+ 'text-decoration:none!important;font:700 14px/1 Inter,system-ui,sans-serif;padding:11px 15px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.22)}</style>'
+ '<a class="dback" id="dback" href="/discover/">← Back to Discover</a><script>(function(){try{var q=/[?&]from=discover/.test(location.search);'
+ 'if(q)sessionStorage.setItem("jbs_in_disc","1");if(!sessionStorage.getItem("jbs_in_disc"))return;var b=document.getElementById("dback");'
+ 'var u=sessionStorage.getItem("jbs_disc_back");if(u&&u.indexOf("/discover/")>-1)b.href=u;b.style.display="inline-flex";'
+ 'b.onclick=function(){try{gtag("event","discover_back",{from:location.pathname})}catch(e){}};'
+ 'if(q&&history.replaceState)history.replaceState(null,"",location.pathname+location.hash)}catch(e){}})();</script>')
+_BN=[0]
+for _f in os.listdir(OUT):
+    if not _f.endswith(".html") or _f in ("links.html","404.html"): continue
+    _pth=os.path.join(OUT,_f); _t=open(_pth,encoding="utf-8").read()
+    if 'id="dback"' in _t or "</body>" not in _t: continue
+    open(_pth,"w",encoding="utf-8").write(_t.replace("</body>",_BACK+"</body>",1)); _BN[0]+=1
+print("back-to-discover pill on pages:",_BN[0])
 # Entry points into the Beta from every Hokkaido guide: one chip in the top "More for…" row and one line in "Keep planning Hokkaido". No pop-ups.
 _DISC_N=[0]
 for _f in os.listdir(OUT):

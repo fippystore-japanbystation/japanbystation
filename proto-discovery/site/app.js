@@ -194,9 +194,9 @@ function lrow(p, sub, R) { return `<a class="lrow" href="#/place/${p.id}"><div c
 const visual = ps => ({ cards: withImg(ps), rest: ps.filter(p => !p.img) });
 function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = withImg(colPlaces(c))[0]; return `<a class="tile" href="#/c/${c.id}">${p ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : ""}<span>${c.reel ? `<em>${esc(c.reel)}</em>` : ""}${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
 const shortT = s => { const t = (D.guides[s] || {}).t || s; return t.split(/[:?]/)[0] };
-const gurl = (s, sid) => LIVE + s + (sid ? "#" + sid : "");
-function glink(s, sid, sec) { const g = D.guides[s] || {}; return `<a class="gl" href="${gurl(s, sid)}" target="_blank" rel="noopener">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : `<div class="gi">${SV(IC.book, 22)}</div>`}<div><div class="gt">${esc(g.t || s)}</div><div class="gs">${sec && sec !== "Top" ? "Jumps to: " + esc(sec) : esc((g.c || "").slice(0, 110))}</div></div></a>` }
-function answerCard(s) { const g = D.guides[s] || {}; return `<a class="answer" href="${gurl(s)}" target="_blank" rel="noopener">${g.img ? `<img src="${esc(g.img)}" alt="">` : ""}<div><span class="kick">Best answer · ${esc(g.cat || "Guide")}</span><h3>${esc(g.t)}</h3><p>${esc(g.c || "")}</p><em>Read the answer ${SV(IC.arrow, 15)}</em></div></a>` }
+const gurl = (s, sid) => LIVE + s + "?from=discover" + (sid ? "#" + sid : "");
+function glink(s, sid, sec) { const g = D.guides[s] || {}; return `<a class="gl" href="${gurl(s, sid)}">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : `<div class="gi">${SV(IC.book, 22)}</div>`}<div><div class="gt">${esc(g.t || s)}</div><div class="gs">${sec && sec !== "Top" ? "Jumps to: " + esc(sec) : esc((g.c || "").slice(0, 110))}</div></div></a>` }
+function answerCard(s) { const g = D.guides[s] || {}; return `<a class="answer" href="${gurl(s)}">${g.img ? `<img src="${esc(g.img)}" alt="">` : ""}<div><span class="kick">Best answer · ${esc(g.cat || "Guide")}</span><h3>${esc(g.t)}</h3><p>${esc(g.c || "")}</p><em>Read the answer ${SV(IC.arrow, 15)}</em></div></a>` }
 const row = (html, cls = "") => `<div class="row ${cls}">${html}</div>`;
 
 // ---------- HOME ----------
@@ -308,6 +308,14 @@ function groupMentions(p) {
   return G;
 }
 const WD = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
+// ---------- BOOKING (Ling 17 Dec 09:51): the same booking options our DMs use, shown after the useful part, never at the top ----------
+const partnerOf = u => /expedia/.test(u) ? "Expedia" : /agoda/.test(u) ? "Agoda" : /trip\.com/.test(u) ? "Trip.com" : "Klook";
+function bookFor(slugs) { for (const s of slugs) { const b = (D.books || {})[s]; if (b) return [s, b] } return null }
+function bookBox(slugs, title, from) {
+  const hit = bookFor(slugs); if (!hit) return ""; const [s, b] = hit;
+  const opts = b.opts.map(([l, u]) => `<a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'${from}'})"><b>${esc(l === "Book it" ? "See it on " + partnerOf(u) : l)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a>`).join("");
+  return `<section class="bookbox"><div class="th">${esc(title || "Rather book it?")}</div><p>${esc(b.t)}</p>${opts}<p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
+}
 function availBlock(p) {
   const a = p.av; if (!a) return "";
   const R = tripR(); const rows = []; const F = p.food;
@@ -323,7 +331,7 @@ function availBlock(p) {
   let mine = "";
   if (R && !a.na) { const r = availR(p, R); if (r.st === "off") mine = `<div class="avmine off">Closed for your whole trip (${fmtRange(R[0], R[1])})</div>`; else if (r.st === "part") mine = `<div class="avmine part">Open on ${runTxt(r.open)} of your trip only</div>`; else if (a.kind === "event") mine = `<div class="avmine on">On during your trip dates</div>` }
   const stl = "";
-  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}${a.na || a.kind === "event" ? "" : `<p class="avnote">These are the usual hours. Holidays and New Year can change them, so check with the place before you go.</p>`}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src_url ? ` · <a href="${esc(a.src_url)}" target="_blank" rel="noopener">official source</a>` : ""}${a.src ? ` · <a href="${gurl(a.src)}" target="_blank" rel="noopener">source guide</a>` : ""}</div></section>`;
+  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}${a.na || a.kind === "event" ? "" : `<p class="avnote">These are the usual hours. Holidays and New Year can change them, so check with the place before you go.</p>`}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src_url ? ` · <a href="${esc(a.src_url)}" target="_blank" rel="noopener">official source</a>` : ""}${a.src ? ` · <a href="${gurl(a.src)}">source guide</a>` : ""}</div></section>`;
 }
 function glance(p) {
   const a = p.av || {}; const T = trip(); const t = []; const st = T.st && T.st !== "st-sapporo" ? T.st : null;
@@ -352,8 +360,9 @@ function place(id) {
   <div class="pgrid"><div class="pmain">
   <p class="lead">${esc(p.intro || p.why)}</p>
   ${(p.hl || []).length ? `<ul class="hl">${p.hl.map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
-  ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}" target="_blank" rel="noopener">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
+  ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
   ${availBlock(p)}
+  ${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.g], "Rather book it?", "place")}
   <div class="grp">Read it in our guides</div>
   ${G.start.length ? `<div class="sub2">Start here</div><div class="glist">${G.start.map(m => glink(...m)).join("")}</div>` : ""}
   ${G.get.length ? `<div class="sub2">How to get there</div><div class="glist">${G.get.slice(0, 2).map(m => glink(...m)).join("")}</div>` : ""}
@@ -368,7 +377,7 @@ function place(id) {
    ${!p.ll ? `<div><b>Map</b><span>Location still being verified</span></div>` : ""}</div>
   ${p.ll ? `<div class="mini side"><div id="pMap" class="fill"></div></div>` : ""}
   ${(nearFood.length || nearSee.length || getG) ? `<div class="grp">Build around it</div><div class="build">
-   ${getG ? `<a href="${gurl(getG[0], getG[1])}" target="_blank" rel="noopener"><b>How to get there</b><span>${esc(shortT(getG[0]))}</span></a>` : ""}
+   ${getG ? `<a href="${gurl(getG[0], getG[1])}"><b>How to get there</b><span>${esc(shortT(getG[0]))}</span></a>` : ""}
    ${nearFood.length ? `<a href="#/map?p=${id}&ty=food"><b>Eat nearby</b><span>${nearFood.slice(0, 4).map(x => esc(x.n)).join(" · ")}</span></a>` : ""}
    ${nearSee.length ? `<a href="#/map?p=${id}"><b>Also within 2 km</b><span>${nearSee.slice(0, 5).map(x => esc(x.n)).join(" · ")}</span></a>` : ""}</div>` : ""}
   ${p.ll ? `<div class="grp">Closest from our guides</div>${nearAll.filter(x => x[0].kind !== "station").slice(0, 4).map(([x, d]) => lrow(x, (d < 0.06 ? "Same place" : fmtKm(d) + " away") + " · " + x.v, R)).join("")}<p class="note">Straight-line distances.</p>` : ""}
@@ -671,11 +680,11 @@ function qplan(id) {
   const prob = []; 
   const rows = steps.map((x, i) => { const st = dayStatus(x.p, D0); const lab = DS_LABEL[st]; if (isOff(st) || st === "check" || st === "unknown") prob.push([x.p, st]);
     const cls = isOff(st) ? "off" : st === "open" ? "now" : st === "usual" ? "usual" : st === "na" ? "" : st === "check" ? "chk" : "unv";
-    return `<li class="qs ${isOff(st) ? "bad" : ""}"><div class="qt">${esc(x.time)}</div><div class="qn">${i + 1}</div><div class="qb"><a href="#/place/${x.p.id}"><b>${esc(x.p.n)}</b></a>${x.dur ? ` <small>· ${esc(x.dur)}</small>` : ""}${isOff(st) ? ` <span class="date off">Closed</span>` : ""}<p>${esc(x.how)}</p>${x.p.av && x.p.av.hours ? `<small class="hrs">${esc(x.p.av.hours)}</small>` : ""}${x.alt && !isOff(dayStatus(x.alt, D0)) ? `<small class="hrs">Alternative: <a class="lnk" href="#/place/${x.alt.id}">${esc(x.alt.n)}</a></small>` : ""}</div></li>` }).join("");
+    return `<li class="qs ${isOff(st) ? "bad" : ""}"><div class="qt">${esc(x.time)}</div><div class="qn">${i + 1}</div><div class="qb"><a href="#/place/${x.p.id}"><b>${esc(x.p.n)}</b></a>${x.dur ? ` <small>· ${esc(x.dur)}</small>` : ""}${isOff(st) ? ` <span class="date off">Closed</span>` : ""}<p>${esc(x.how)}</p>${x.p.av && x.p.av.hours ? `<small class="hrs">${esc(x.p.av.hours)}</small>` : ""}${!P.g.includes(x.p.g) && bookFor([x.p.g]) ? (() => { const [bs, bb] = bookFor([x.p.g]); const [l, u] = bb.opts[0]; return `<a class="bkin" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${bs}',from:'plan-stop'})">${esc(l === "Book it" ? "Book on " + partnerOf(u) : l)} ${SV(IC.arrow, 12)}</a>` })() : ""}${x.alt && !isOff(dayStatus(x.alt, D0)) ? `<small class="hrs">Alternative: <a class="lnk" href="#/place/${x.alt.id}">${esc(x.alt.n)}</a></small>` : ""}</div></li>` }).join("");
   V().innerHTML = `<div class="narrow"><a class="back" href="#/dest/${P.city}">${SV(IC.back || IC.arrow, 14)} ${esc(HUBS[P.city].city)}</a><h1 class="ph1">${esc(P.t)}</h1><p class="lead">${esc(P.sub)}.</p>
    <div class="qdate"><label>Your date <input type="date" value="${iso(D0)}" onchange="location.hash='#/route/${id}?d='+this.value"></label></div>
    ${prob.length ? `<div class="notice">${SV(IC.warn, 16)} <span>On ${fmtD(D0)}: ${prob.map(([p, st]) => `<b>${esc(p.n)}</b> ${isOff(st) ? "is closed" : st === "check" ? "has no New Year schedule (check before going)" : "has unverified opening"}`).join("; ")}.</span></div>` : `<div class="notice ok">${SV(IC.cal, 16)} <span>No stop has a published closure on ${fmtD(D0)}. Usual hours shown; check holiday hours with each place.</span></div>`}
-   <ol class="qsteps">${rows}</ol><div id="qmap" class="mini side"></div>
+   <ol class="qsteps">${rows}</ol>${bookBox(P.g, "Rather have the day done for you?", "plan")}<div id="qmap" class="mini side"></div>
    <p class="note">${esc(P.timed)} Walking and transport times only where our guides give them.</p><div class="grp">From our guides</div><div class="glist">${P.g.map(g => glink(g)).join("")}</div></div>`;
   const ps = steps.map(x => x.p).filter((p, i, a) => p.ll && a.indexOf(p) === i);
   if (window.maplibregl && ps.length) { const m = miniMap("qmap", ps); m.on("load", () => { m.addSource("qline", { type: "geojson", data: { type: "Feature", geometry: { type: "LineString", coordinates: steps.filter(x => x.p.ll).map(x => [x.p.ll[1], x.p.ll[0]]) } } }); m.addLayer({ id: "qline", type: "line", source: "qline", paint: { "line-color": "#C2410C", "line-width": 3, "line-dasharray": [2, 1.5] } }) }) }
@@ -832,7 +841,7 @@ function guide(slug) {
 // ---------- DATA REPORT (live numbers for reviewers) ----------
 let REP = null;
 async function dataPage() {
-  if (!REP) REP = await fetch("report.json?v=9").then(r => r.json());
+  if (!REP) REP = await fetch("report.json?v=11").then(r => r.json());
   const P = D.places, n = f => P.filter(f).length;
   const kinds = {}; P.forEach(p => kinds[p.kind] = (kinds[p.kind] || 0) + 1);
   const resolved = REP.cands.filter(c => c.cls === "existing alias" || c.cls === "added this round" || c.cls === "part of an existing place").length;
@@ -976,7 +985,7 @@ const ev = (n, p) => { try { if (window.gtag) gtag("event", n, Object.assign({ s
 let _pv = 0, _lastQ = "";
 document.addEventListener("click", e => { const a = e.target.closest && e.target.closest("a[href]"); if (!a) return; const u = a.getAttribute("href");
   if (u.includes("google.com/maps")) ev("discover_directions", {});
-  else if (u.startsWith(LIVE)) ev("discover_guide_click", { link_url: u.slice(0, 150), from_view: (location.hash || "#/").split("?")[0] });
+  else if (u.startsWith(LIVE)) { try { sessionStorage.setItem("jbs_disc_back", location.href) } catch (e) {} ; ev("discover_guide_click", { link_url: u.slice(0, 150), from_view: (location.hash || "#/").split("?")[0] }) }
   else if (/^https?:/.test(u)) ev("discover_outbound", { link_url: u.slice(0, 150), from_view: (location.hash || "#/").split("?")[0] });
 }, true);
 function route() {
@@ -991,4 +1000,4 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=9").then(r => r.json()).then(d => { D = d; D.places.forEach(p => PL[p.id] = p); D.fromt = D.fromt || {}; window.addEventListener("hashchange", route); route() });
+fetch("data.json?v=11").then(r => r.json()).then(d => { D = d; D.places.forEach(p => PL[p.id] = p); D.fromt = D.fromt || {}; window.addEventListener("hashchange", route); route() });
