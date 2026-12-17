@@ -932,3 +932,12 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - discover_preview.py = guide <-> Discover blocks (top pill + crumb, places in this guide, More to discover, Explore more like this, banner, GA4 events). Only runs with JBS_PREVIEW=1; deploy-site never sets it. SEO-LINT.txt is not written in preview builds.
 - Production bug noted: since the Back-to-Discover pill (contains /discover/), the old Hokkaido-guide Discover chip/line is skipped. Fix at launch by switching to the new integration.
 - Acceptance report artifact: https://claude.ai/artifact/EiCgmZm6y5CT8QLRrNL3f8
+
+## 17 Dec ~19:59 MYT — Discover Japan (Beta) LAUNCHED (Ling approved 19:52)
+- Production commit c544d18b. Rollback: branch backup-pre-discover-japan (a5f38ce7) + /root/jbs/main-backup-pre-discover-japan.tgz; or Cloudflare Pages → roll back to previous deployment.
+- discover_preview.run(OUT) now runs on every build (313 guides, 191 with places block). Reads OUT/discover/data.json. Keeps old crumbs (SEO), adds Discover row above.
+- Nav = "Discover Japan · Beta"; links page main button = /discover/ (Hokkaido button removed); homepage card = Discover Japan. Homepage NOT redirected (SEO) — Ling can ask for a redirect.
+- /discover/ stays "noindex, follow" (same as before launch).
+- GA4 custom dimensions added 17 Dec: search_term, no_results, view, item, region, guide, place, from (+ partner, block). Launch test traffic: 1 user, utm_campaign=launch_test, ~20:15 MYT.
+- Baseline 10–16 Dec: 432 sessions, 379 users, 549 views, 64.35% engaged, 20 key events.
+- Follow-ups scheduled in this chat: 18 Dec 20:23 (24h), 24 Dec (7d), 31 Dec (14d), 14 Jan (28d) MYT.
