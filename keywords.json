@@ -9,7 +9,9 @@
     "The short version: Three areas on one red subway line. What's outside each door, and who each one suits.",
     "What's in it: Three areas on one red subway line. What's outside each door, and who each one suits."
    ]
-  }
+  },
+  "region": "osaka",
+  "hub": 1
  },
  "NAMBA": {
   "url": "https://japanbystation.com/namba",
@@ -26,7 +28,8 @@
    "short": "Namba",
    "pick": "start from Exit 14, everything is within a 15-minute walk.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "AIRPORT": {
   "url": "https://japanbystation.com/kansai-airport-to-osaka",
@@ -50,7 +53,8 @@
    "short": "Kansai Airport to Osaka",
    "pick": "take the line that stops at your hotel, not the fastest one.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "KYOTO": {
   "url": "https://japanbystation.com/kyoto-where-to-stay-first-trip",
@@ -93,7 +97,8 @@
    "short": "where to stay in Sapporo",
    "pick": "Odori works best for most first trips.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "FREEPASS": {
   "url": "https://japanbystation.com/hakone-freepass-ryokan-one-night",
@@ -117,7 +122,8 @@
    "short": "Hakone Freepass",
    "pick": "only doing the ryokan and one short outing? Skip the pass.",
    "label": "When it pays"
-  }
+  },
+  "region": "tokyo"
  },
  "BASE": {
   "url": "https://japanbystation.com/hakone-base-yumoto-gora-lake-ashi",
@@ -136,7 +142,8 @@
     "Once you know which part of Hakone suits you, you can compare ryokan and hotels there for your dates in one search. Worth filtering for rooms with a private bath if that matters to you. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/sQqQTeQ"
-  }
+  },
+  "region": "tokyo"
  },
  "DINNER": {
   "url": "https://japanbystation.com/hakone-ryokan-dinner-leave-tokyo",
@@ -148,7 +155,8 @@
     "The short version: For an 18:00 ryokan check-in in Gora, take the 15:00 Romancecar; add the Open-Air Museum on the 10:00; or go room-only in Yumoto and eat out by 21:30.",
     "What's in it: For an 18:00 ryokan check-in in Gora, take the 15:00 Romancecar; add the Open-Air Museum on the 10:00; or go room-only in Yumoto and eat out by 21:30."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CLOUDS": {
   "url": "https://japanbystation.com/kawaguchiko-cloudy-fuji-forecast",
@@ -172,7 +180,8 @@
    "short": "cloudy Fuji days",
    "pick": "keep the night if you can, mornings are often clearer.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "CYCLE": {
   "url": "https://japanbystation.com/lake-kawaguchi-half-day-cycling",
@@ -184,7 +193,8 @@
     "The short version: Catching the 14:58 train? Ride to the bridge and back. Got until 16:48? Take the north shore to Oishi Park. Windy? The Red Line bus does it in 27 minutes.",
     "What's in it: Catching the 14:58 train? Ride to the bridge and back. Got until 16:48? Take the north shore to Oishi Park. Windy? The Red Line bus does it in 27 minutes."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "EXCURSION": {
   "url": "https://japanbystation.com/tokyo-to-kawaguchiko-big-suitcase-bus-or-train",
@@ -201,7 +211,8 @@
    "short": "Tokyo to Kawaguchiko",
    "pick": "with a big suitcase, take the bus, it goes in the hold.",
    "label": "Bus or train"
-  }
+  },
+  "region": "tokyo"
  },
  "FUJIVIEW": {
   "url": "https://japanbystation.com/kawaguchiko-fuji-view-room-what-you-buy",
@@ -213,7 +224,8 @@
     "The short version: Only a room type that says Mt. Fuji View is a promise. A Fuji name or a room picked at check-in is not. The free option: a ¥14,910 twin and the bridge at dawn.",
     "What's in it: Only a room type that says Mt. Fuji View is a promise. A Fuji name or a room picked at check-in is not. The free option: a ¥14,910 twin and the bridge at dawn."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "KAWAGUCHI": {
   "url": "https://japanbystation.com/lake-kawaguchi-station-or-lake-view",
@@ -225,7 +237,8 @@
     "The short version: Station inn ¥13,200 and dinner by 19:00, north shore with a 17:45 last bus, or a lakeside ryokan where Fuji view and dinner cost extra.",
     "What's in it: Station inn ¥13,200 and dinner by 19:00, north shore with a 17:45 last bus, or a lakeside ryokan where Fuji view and dinner cost extra."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "HAKONE": {
   "url": "https://japanbystation.com/hakone-big-suitcase-forward-carry-store",
@@ -237,7 +250,8 @@
     "The short version: Send it straight to Kyoto for ¥3,160, hand it to Hakone's luggage desk at Yumoto, or lock it at Odawara for two days.",
     "What's in it: Send it straight to Kyoto for ¥3,160, hand it to Hakone's luggage desk at Yumoto, or lock it at Odawara for two days."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "MAIHAMA": {
   "url": "https://japanbystation.com/tokyo-disney-hotel-night-before-or-after",
@@ -249,7 +263,8 @@
     "The short version: Disney hotel: the night before (Happy Entry). Official hotel: the night after. Same-date prices vs a Hatchobori base.",
     "What's in it: Disney hotel: the night before (Happy Entry). Official hotel: the night after. Same-date prices vs a Hatchobori base."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "MORNING": {
   "url": "https://japanbystation.com/kiyosumi-shirakawa-base-7am-start",
@@ -261,7 +276,8 @@
     "The short version: Breakfast by 7:00, a slow 8:00 coffee, or a 6:30 buffet above the station: which morning fits a 7 a.m. start.",
     "What's in it: Breakfast by 7:00, a slow 8:00 coffee, or a 6:30 buffet above the station: which morning fits a 7 a.m. start."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "LUGGAGE": {
   "url": "https://japanbystation.com/tokyo-early-arrival-luggage",
@@ -273,7 +289,8 @@
     "The short version: Hotel front desk vs self check-in flat vs Ueno lockers: what really happens to your bags at 8 a.m.",
     "What's in it: Hotel front desk vs self check-in flat vs Ueno lockers: what really happens to your bags at 8 a.m."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "SPACE": {
   "url": "https://japanbystation.com/tokyo-double-or-twin-two-suitcases",
@@ -285,7 +302,8 @@
     "The short version: Floor plans and same-night prices: double vs twin vs a 25 m² flat one area farther out.",
     "What's in it: Floor plans and same-night prices: double vs twin vs a 25 m² flat one area farther out."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NIPPORI": {
   "url": "https://japanbystation.com/last-night-shinjuku-or-nippori",
@@ -297,7 +315,8 @@
     "The short version: Stay in Shinjuku, move to Nippori, or sleep at Narita: the morning timings and what the move really costs.",
     "What's in it: Stay in Shinjuku, move to Nippori, or sleep at Narita: the morning timings and what the move really costs."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "QUIET": {
   "url": "https://japanbystation.com/shibuya-nightlife-quiet-room",
@@ -309,7 +328,8 @@
     "The short version: Same-night prices, room reviews and the walk home: nightlife hotel vs side street vs Ebisu.",
     "What's in it: Same-night prices, room reviews and the walk home: nightlife hotel vs side street vs Ebisu."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "ASAKUSA": {
   "url": "https://japanbystation.com/asakusa-which-station-from-narita",
@@ -321,7 +341,8 @@
     "The short version: Asakusa's four stations, the direct Narita train, and the real walk to a 'near Asakusa Station' hotel.",
     "What's in it: Asakusa's four stations, the direct Narita train, and the real walk to a 'near Asakusa Station' hotel."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "SUITCASE": {
   "url": "https://japanbystation.com/shinjuku-five-minutes-with-a-suitcase",
@@ -333,7 +354,8 @@
     "The short version: A '5 minutes from Shinjuku' hotel traced from the N'EX platform, the subway lift and the airport bus stop.",
     "What's in it: A '5 minutes from Shinjuku' hotel traced from the N'EX platform, the subway lift and the airport bus stop."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "LANDING": {
   "url": "https://japanbystation.com/haneda-late-arrival-first-night",
@@ -350,7 +372,8 @@
    "short": "Haneda late landing",
    "pick": "check the last train before you book your hotel.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "BULLET": {
   "url": "https://japanbystation.com/narita-three-nights-then-shinkansen",
@@ -362,7 +385,8 @@
     "The short version: Ueno, Tokyo Station or Shinagawa before the Shinkansen? Three-night prices, airport train and Kyoto ride compared.",
     "What's in it: Ueno, Tokyo Station or Shinagawa before the Shinkansen? Three-night prices, airport train and Kyoto ride compared."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "KIYOSUMI": {
   "url": "https://japanbystation.com/kiyosumi-shirakawa-what-to-pay-for",
@@ -374,7 +398,8 @@
     "The short version: Sunny morning: Kiyosumi Gardens ¥150 from 9:00. Rainy afternoon: MOT Collection ¥500 (16 Dec 2026).",
     "What's in it: Sunny morning: Kiyosumi Gardens ¥150 from 9:00. Rainy afternoon: MOT Collection ¥500 (16 Dec 2026)."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "PLANES": {
   "url": "https://japanbystation.com/itami-sky-park-without-a-car",
@@ -386,7 +411,8 @@
     "The short version: Hankyu to Itami + city bus 25 = ¥490 each way. Best day: go out via the airport deck, back via the bus.",
     "What's in it: Hankyu to Itami + city bus 25 = ¥490 each way. Best day: go out via the airport deck, back via the bus."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "YANAKA": {
   "url": "https://japanbystation.com/yanaka-ginza-which-direction",
@@ -398,7 +424,8 @@
     "The short version: Nippori → down the Yuyake Dandan steps → Sendagi. Reverse it and the steps come last, uphill.",
     "What's in it: Nippori → down the Yuyake Dandan steps → Sendagi. Reverse it and the steps come last, uphill."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "FUKAGAWA": {
   "url": "https://japanbystation.com/monzen-nakacho-market-day",
@@ -410,7 +437,8 @@
     "The short version: Quiet morning: a Tuesday–Friday that isn't the 1st, 15th or 28th. Antiques: Sunday 27 Dec, then 10, 24 and 31 Jan 2027.",
     "What's in it: Quiet morning: a Tuesday–Friday that isn't the 1st, 15th or 28th. Antiques: Sunday 27 Dec, then 10, 24 and 31 Jan 2027."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NIFREL": {
   "url": "https://japanbystation.com/nifrel-two-hours",
@@ -422,7 +450,8 @@
     "The short version: Two hours inside: plenty. Two hours door to door: about 50 min inside from Umeda, under 30 from Namba.",
     "What's in it: Two hours inside: plenty. Two hours door to door: about 50 min inside from Umeda, under 30 from Namba."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "BUDGET": {
   "url": "https://japanbystation.com/namba-or-tennoji-30000-yen",
@@ -434,7 +463,8 @@
     "The short version: Room + airport trains + three evenings out: Namba ¥15,408, Tennoji ¥16,214 on our dates. Both leave over ¥13,000 of the budget.",
     "What's in it: Room + airport trains + three evenings out: Namba ¥15,408, Tennoji ¥16,214 on our dates. Both leave over ¥13,000 of the budget."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "LANES": {
   "url": "https://japanbystation.com/kagurazaka-lunch-main-street-or-lanes",
@@ -446,7 +476,8 @@
     "The short version: Main street from ¥990 (weekdays), alley yuba lunch to 14:00 L.O., or walk the lanes and eat after 2 p.m.",
     "What's in it: Main street from ¥990 (weekdays), alley yuba lunch to 14:00 L.O., or walk the lanes and eat after 2 p.m."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "RIVER": {
   "url": "https://japanbystation.com/asakusa-across-the-river",
@@ -458,7 +489,8 @@
     "The short version: On our dates a double by the temple gate was ¥6,604 cheaper than the hotel across the bridge.",
     "What's in it: On our dates a double by the temple gate was ¥6,604 cheaper than the hotel across the bridge."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "KNIFE": {
   "url": "https://japanbystation.com/sakai-watch-knife-making",
@@ -470,7 +502,8 @@
     "The short version: Free sharpening demo every Friday 13:30–15:00, no booking. Forges want 10–15 days' notice.",
     "What's in it: Free sharpening demo every Friday 13:30–15:00, no booking. Forges want 10–15 days' notice."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "NAKAZAKI": {
   "url": "https://japanbystation.com/nakazakicho-vs-umeda-hotel",
@@ -489,7 +522,8 @@
     "Whichever side you pick, you can compare rooms around Umeda for your dates in one search, with the map to check the walk to your train. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/IWfUmPR"
-  }
+  },
+  "region": "osaka"
  },
  "SENSOJI": {
   "url": "https://japanbystation.com/sensoji-morning-or-evening",
@@ -513,7 +547,8 @@
    "short": "Senso-ji",
    "pick": "go early for the main hall, after dinner for the lit-up photos.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "GARDEN": {
   "url": "https://japanbystation.com/shinjuku-two-hours-before-dinner",
@@ -525,7 +560,8 @@
     "The short version: Gyoen's last entry is 16:00 in winter. After that, the free observatory or Shinjuku-sanchome.",
     "What's in it: Gyoen's last entry is 16:00 in winter. After that, the free observatory or Shinjuku-sanchome."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "YOYOGI": {
   "url": "https://japanbystation.com/shibuya-quiet-base-yoyogi",
@@ -544,7 +580,8 @@
     "If you want to compare the quieter side with central Shibuya for your dates, the map view in one search shows both. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/46Y99Jo"
-  }
+  },
+  "region": "tokyo"
  },
  "SHIBUYA": {
   "url": "https://japanbystation.com/shibuya-quiet-base-yoyogi",
@@ -563,7 +600,8 @@
     "If you want to compare the quieter side with central Shibuya for your dates, the map view in one search shows both. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/46Y99Jo"
-  }
+  },
+  "region": "tokyo"
  },
  "MINOH": {
   "url": "https://japanbystation.com/minoh-falls-autumn-afternoon",
@@ -575,7 +613,8 @@
     "The short version: Umeda at 13:00 works: falls by 14:15, back before dark. The shorter walk, and the Christmas light-up on 24–27 December.",
     "What's in it: Umeda at 13:00 works: falls by 14:15, back before dark. The shorter walk, and the Christmas light-up on 24–27 December."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SCRAMBLE": {
   "url": "https://japanbystation.com/shibuya-crossing-view",
@@ -587,7 +626,8 @@
     "The short version: Free from Hachiko Square, a drink for the Starbucks window, ¥1,800 for the MAG8 rooftop or ¥2,700+ for Shibuya Sky. Which view fits you.",
     "What's in it: Free from Hachiko Square, a drink for the Starbucks window, ¥1,800 for the MAG8 rooftop or ¥2,700+ for Shibuya Sky. Which view fits you."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "SHINJUKU": {
   "url": "https://japanbystation.com/shinjuku-which-station",
@@ -604,7 +644,8 @@
    "short": "Shinjuku stations",
    "pick": "check which Shinjuku your hotel really uses before you book.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "NOODLES": {
   "url": "https://japanbystation.com/cup-noodles-museum-ikeda",
@@ -616,7 +657,8 @@
     "The short version: ¥500 cup on the day, a 70-minute noodle workshop you must book, or the free museum. Which one fits your visit.",
     "What's in it: ¥500 cup on the day, a 70-minute noodle workshop you must book, or the free museum. Which one fits your visit."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "PRIVACY": {
   "url": "https://japanbystation.com/namba-5000-yen-private-room",
@@ -628,7 +670,8 @@
     "The short version: Wednesday: a private room from ¥2,998. Saturday: ¥5,000 buys a capsule. Real prices for two sampled nights.",
     "What's in it: Wednesday: a private room from ¥2,998. Saturday: ¥5,000 buys a capsule. Real prices for two sampled nights."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "GROUP": {
   "url": "https://japanbystation.com/osaka-four-friends",
@@ -640,7 +683,8 @@
     "The short version: Apartment, apartment hotel or two twins? What changes for four people, and how to check a rental is legal.",
     "What's in it: Apartment, apartment hotel or two twins? What changes for four people, and how to check a rental is legal."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "NIGHT": {
   "url": "https://japanbystation.com/osaka-night-owls",
@@ -652,7 +696,8 @@
     "The short version: The subway stops around midnight. Stay where you can walk home: Namba, Ura-Namba or Tenma.",
     "What's in it: The subway stops around midnight. Stay where you can walk home: Namba, Ura-Namba or Tenma."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "LOCAL": {
   "url": "https://japanbystation.com/osaka-live-like-a-local",
@@ -664,7 +709,8 @@
     "The short version: Tenma and Tsuruhashi: shopping streets, izakaya alleys and quiet mornings, still a few stops from Namba and Umeda.",
     "What's in it: Tenma and Tsuruhashi: shopping streets, izakaya alleys and quiet mornings, still a few stops from Namba and Umeda."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "MARKET": {
   "url": "https://japanbystation.com/osaka-local-markets",
@@ -688,7 +734,8 @@
    "short": "Osaka markets",
    "pick": "go to Kizu Market in the morning, before the stalls start closing.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "TENMA": {
   "url": "https://japanbystation.com/tenma-tenjinbashisuji-local-guide",
@@ -705,7 +752,8 @@
    "short": "Tenma",
    "pick": "come after six for the standing bars.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "ARRIVE": {
   "url": "https://japanbystation.com/tokyo-airport-which-train",
@@ -722,7 +770,8 @@
    "short": "Tokyo airport trains",
    "pick": "pick the train by where your hotel is, not by the airport.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "SUICA": {
   "url": "https://japanbystation.com/tokyo-ic-card-or-subway-pass",
@@ -746,7 +795,8 @@
    "short": "Tokyo getting around",
    "pick": "a Suica on your phone covers JR and the Metro in one tap.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "STAY": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
@@ -770,7 +820,8 @@
    "short": "where to stay in Tokyo",
    "pick": "pick your base by the day trips you plan.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "HOTELS": {
   "url": "https://japanbystation.com/osaka-hotels-by-budget",
@@ -789,7 +840,8 @@
     "When you've got your budget and area, you can compare rooms for your dates in one search and sort by price. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/3QjdegA"
-  }
+  },
+  "region": "osaka"
  },
  "FUKUOKA": {
   "url": "https://japanbystation.com/fukuoka-where-to-stay-first-trip",
@@ -820,7 +872,8 @@
     "The short version: Book a standard room plus the inn's private onsen bath (¥3,600 for 50 min at a Gora inn): some 'open-air bath' rooms use heated tap water.",
     "What's in it: Book a standard room plus the inn's private onsen bath (¥3,600 for 50 min at a Gora inn): some 'open-air bath' rooms use heated tap water."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "ENOSHIMA": {
   "url": "https://japanbystation.com/enoshima-without-the-stairs",
@@ -832,7 +885,8 @@
     "The short version: What the paid escalator really covers, the boat that saves the climb back, and a flat shore day with an island view.",
     "What's in it: What the paid escalator really covers, the boat that saves the climb back, and a flat shore day with an island view."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "INARI": {
   "url": "https://japanbystation.com/fushimi-inari-dawn-day-or-after-dark",
@@ -856,7 +910,8 @@
     "The short version: The ropeway is the view; the bus is the shortcut. From Gora, Lake Ashi and the shrine torii are only 20–30 minutes away by bus. Here's how to mix the two.",
     "What's in it: The ropeway is the view; the bus is the shortcut. From Gora, Lake Ashi and the shrine torii are only 20–30 minutes away by bus. Here's how to mix the two."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "MIYAJIMA": {
   "url": "https://japanbystation.com/hiroshima-miyajima-one-day",
@@ -892,7 +947,8 @@
     "The short version: Hase's temples close around 16:30, the sun sets around then in winter and Hachimangu stays open to 20:00. Do them in that order.",
     "What's in it: Hase's temples close around 16:30, the sun sets around then in winter and Hachimangu stays open to 20:00. Do them in that order."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "HARUKA": {
   "url": "https://japanbystation.com/kansai-airport-to-kyoto",
@@ -949,7 +1005,8 @@
     "If you're flying into Kansai and staying around Namba: the Rapi:t is the reserved-seat train straight to Namba in about 35 minutes, with space for your bags. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/IPIxOBQm"
-  }
+  },
+  "region": "osaka"
  },
  "DEER": {
   "url": "https://japanbystation.com/nara-day-trip-or-one-night",
@@ -983,7 +1040,8 @@
    "short": "Osaka Station and Umeda",
    "pick": "pick your hotel side first, the walk between them is long.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "SOUPCURRY": {
   "url": "https://japanbystation.com/sapporo-where-locals-eat",
@@ -1007,7 +1065,8 @@
    "short": "Sapporo food",
    "pick": "do soup curry for lunch and the Curb Market for breakfast.",
    "label": "Where locals eat"
-  }
+  },
+  "region": "hokkaido"
  },
  "DEPACHIKA": {
   "url": "https://japanbystation.com/depachika-japan-food-halls-how-they-work",
@@ -1019,7 +1078,8 @@
     "The short version: What's on each counter, when the stickers go on, where you can eat it, and the tax rule that changed in November 2026.",
     "What's in it: What's on each counter, when the stickers go on, where you can eat it, and the tax rule that changed in November 2026."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "GOMASABA": {
   "url": "https://japanbystation.com/fukuoka-food-beyond-tonkotsu-ramen",
@@ -1072,7 +1132,8 @@
     "The short version: Prawn heads fried to a crunch, crackers sold twice a month, an Isetan-only pudding: Tokyo's most famous food basement, oddest first.",
     "What's in it: Prawn heads fried to a crunch, crackers sold twice a month, an Isetan-only pudding: Tokyo's most famous food basement, oddest first."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "JOYA": {
   "url": "https://japanbystation.com/kyoto-in-december-2026",
@@ -1132,7 +1193,8 @@
     "The short version: No bus links the falls and the daruma temple. Ride up to Katsuo-ji, walk 80 minutes downhill past the falls instead.",
     "What's in it: No bus links the falls and the daruma temple. Ride up to Katsuo-ji, walk 80 minutes downhill past the falls instead."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "NABANA": {
   "url": "https://japanbystation.com/nabana-no-sato-illumination-2026",
@@ -1156,7 +1218,8 @@
     "The short version: Tenshiba, Umeda Sky Building or Hankyu Umeda: 2026 dates, food, mugs, passes and which Osaka Christmas market to pick.",
     "What's in it: Tenshiba, Umeda Sky Building or Hankyu Umeda: 2026 dates, food, mugs, passes and which Osaka Christmas market to pick."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "OTARU": {
   "url": "https://japanbystation.com/otaru-from-sapporo-half-day-or-overnight",
@@ -1180,7 +1243,8 @@
    "short": "Otaru",
    "pick": "go after lunch and stay until the canal lamps come on at about four.",
    "label": "Full route from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "ODORI": {
   "url": "https://japanbystation.com/sapporo-in-december-2026",
@@ -1204,7 +1268,8 @@
    "short": "Sapporo in December",
    "pick": "see the Odori lights and the Christmas market on the same evening, both end 25 Dec.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "CHIKAHO": {
   "url": "https://japanbystation.com/sapporo-station-which-exit",
@@ -1221,7 +1286,8 @@
    "short": "Sapporo Station exits",
    "pick": "use the underground Chi-Ka-Ho walkway to Odori, no ice and no snow.",
    "label": "Exit by exit"
-  }
+  },
+  "region": "hokkaido"
  },
  "SHINOSAKA": {
   "url": "https://japanbystation.com/shin-osaka-vs-osaka-station",
@@ -1245,7 +1311,8 @@
    "short": "Shin-Osaka vs Osaka Station",
    "pick": "only stay at Shin-Osaka if your trip is mostly bullet trains.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "GLUHWEIN": {
   "url": "https://japanbystation.com/tokyo-christmas-markets-2026",
@@ -1257,7 +1324,8 @@
     "The short version: Nine Tokyo-area Christmas markets for 2026 with dates, entry, mugs, food and a three-market evening route.",
     "What's in it: Nine Tokyo-area Christmas markets for 2026 with dates, entry, mugs, food and a three-market evening route."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CHRISTMAS": {
   "url": "https://japanbystation.com/tokyo-christmas-markets-2026",
@@ -1269,7 +1337,8 @@
     "The short version: Nine Tokyo-area Christmas markets for 2026 with dates, entry, mugs, food and a three-market evening route.",
     "What's in it: Nine Tokyo-area Christmas markets for 2026 with dates, entry, mugs, food and a three-market evening route."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CAKE": {
   "url": "https://japanbystation.com/christmas-in-japan-what-to-eat",
@@ -1305,7 +1374,8 @@
     "The short version: Hungry at Osaka Station? 30 Umeda picks by meal, from 7:00 onigiri to standing sushi at 23:00, with hours and walking times.",
     "What's in it: Hungry at Osaka Station? 30 Umeda picks by meal, from 7:00 onigiri to standing sushi at 23:00, with hours and walking times."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SLURP": {
   "url": "https://japanbystation.com/food-near-shinjuku-station",
@@ -1317,7 +1387,8 @@
     "The short version: Hungry at Shinjuku Station? 30 picks by exit and meal, from 6:20 soba to udon served until 8am, with hours and prices.",
     "What's in it: Hungry at Shinjuku Station? 30 picks by exit and meal, from 6:20 soba to udon served until 8am, with hours and prices."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "EKIBEN": {
   "url": "https://japanbystation.com/food-near-tokyo-station",
@@ -1329,7 +1400,8 @@
     "The short version: Hungry at Tokyo Station? 30 picks by gate and meal, from 5:30 ekiben to sushi and eel at 23:00, with hours and prices.",
     "What's in it: Hungry at Tokyo Station? 30 picks by gate and meal, from 5:30 ekiben to sushi and eel at 23:00, with hours and prices."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "JIDORI": {
   "url": "https://japanbystation.com/japanese-christmas-chicken-2026",
@@ -1377,7 +1449,8 @@
     "The short version: Big airport case at Namba? Where the extra-large lockers are, what they cost, and the counter that sends your case to the airport.",
     "What's in it: Big airport case at Namba? Where the extra-large lockers are, what they cost, and the counter that sends your case to the airport."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SAKURABASHI": {
   "url": "https://japanbystation.com/osaka-station-coin-lockers",
@@ -1389,7 +1462,8 @@
     "The short version: Big case at Osaka Station? Where the large lockers are, which side is quieter, and where the case goes when they're full.",
     "What's in it: Big case at Osaka Station? Where the large lockers are, which side is quieter, and where the case goes when they're full."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SHINKANSEN": {
   "url": "https://japanbystation.com/shin-osaka-station-food-and-lockers",
@@ -1401,7 +1475,8 @@
     "The short version: Changing trains at Shin-Osaka? 30 places to eat by meal, where the big lockers are, staffed storage and hotel delivery.",
     "What's in it: Changing trains at Shin-Osaka? 30 places to eat by meal, where the big lockers are, staffed storage and hotel delivery."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "LOCKER": {
   "url": "https://japanbystation.com/shinjuku-station-coin-lockers",
@@ -1413,7 +1488,8 @@
     "The short version: Big case at Shinjuku? 42 large lockers by the Narita Express platforms, prices by size, and plan B when they're full.",
     "What's in it: Big case at Shinjuku? 42 large lockers by the Narita Express platforms, prices by size, and plan B when they're full."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "GRANSTA": {
   "url": "https://japanbystation.com/tokyo-station-coin-lockers",
@@ -1430,7 +1506,8 @@
    "short": "Tokyo Station lockers",
    "pick": "large lockers go first, use the staffed counter for big cases.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "KINTETSU": {
   "url": "https://japanbystation.com/nara-station-jr-or-kintetsu",
@@ -1454,7 +1531,8 @@
     "The short version: Four Umeda and Namba food halls, four cake deadlines, plus market food and a Christmas Eve with no booking.",
     "What's in it: Four Umeda and Namba food halls, four cake deadlines, plus market food and a Christmas Eve with no booking."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "NOEL": {
   "url": "https://japanbystation.com/osaka-christmas-food-2026",
@@ -1466,7 +1544,8 @@
     "The short version: Four Umeda and Namba food halls, four cake deadlines, plus market food and a Christmas Eve with no booking.",
     "What's in it: Four Umeda and Namba food halls, four cake deadlines, plus market food and a Christmas Eve with no booking."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SAPPOROLOCKER": {
   "url": "https://japanbystation.com/sapporo-station-coin-lockers",
@@ -1478,7 +1557,8 @@
     "The short version: Where the lockers are, what they cost, the 36 you can book ahead, and what to do when they're full by noon.",
     "What's in it: Where the lockers are, what they cost, the 36 you can book ahead, and what to do when they're full by noon."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "SHORTCAKE": {
   "url": "https://japanbystation.com/tokyo-christmas-cake-2026",
@@ -1490,7 +1570,8 @@
     "The short version: Takashimaya, Ginza Mitsukoshi, Isetan and the konbini: Tokyo's 2026 Christmas cake deadlines, standouts and no-booking options.",
     "What's in it: Takashimaya, Ginza Mitsukoshi, Isetan and the konbini: Tokyo's 2026 Christmas cake deadlines, standouts and no-booking options."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NIGHTWALKS": {
   "url": "https://japanbystation.com/tokyo-night-walks",
@@ -1502,7 +1583,8 @@
     "The short version: Asakusa, Shinjuku, Shibuya and Roppongi after dark: four short walks with maps, times and dinner on the way.",
     "What's in it: Asakusa, Shinjuku, Shibuya and Roppongi after dark: four short walks with maps, times and dinner on the way."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TAKOYAKI": {
   "url": "https://japanbystation.com/food-near-namba-station",
@@ -1514,7 +1596,8 @@
     "The short version: Hungry at Namba? 30 picks: breakfast from 7:00, ramen inside the Kintetsu gates, sukiyaki above Exit 11, ramen to 2:30.",
     "What's in it: Hungry at Namba? 30 picks: breakfast from 7:00, ramen inside the Kintetsu gates, sukiyaki above Exit 11, ramen to 2:30."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "HAKATALOCKER": {
   "url": "https://japanbystation.com/hakata-station-coin-lockers",
@@ -1562,7 +1645,8 @@
    "short": "Namba to Dotonbori",
    "pick": "take Exit 14, it's about 3 minutes.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "HACHIKO": {
   "url": "https://japanbystation.com/food-near-shibuya-station",
@@ -1574,7 +1658,8 @@
     "The short version: Hungry at Shibuya Station? 30 picks by exit: 24-hour ramen, soba from 7am, Mark City sit-downs and noodles until 5am.",
     "What's in it: Hungry at Shibuya Station? 30 picks by exit: 24-hour ramen, soba from 7am, Mark City sit-downs and noodles until 5am."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TOFU": {
   "url": "https://japanbystation.com/food-near-kyoto-station",
@@ -1610,7 +1695,8 @@
    "short": "Sapporo Station food",
    "pick": "the gyoza and zangi spots by the North exit stay open late.",
    "label": "30 places by exit"
-  }
+  },
+  "region": "hokkaido"
  },
  "YANAGAWA": {
   "url": "https://japanbystation.com/fukuoka-half-day-dazaifu-yanagawa-itoshima",
@@ -1982,7 +2068,8 @@
     "The short version: LeTAO's Galenatti sold only here, a ¥162 dango that sold 96,000 sticks, and a tuna cut up every Thursday at 13:00.",
     "What's in it: LeTAO's Galenatti sold only here, a ¥162 dango that sold 96,000 sticks, and a tuna cut up every Thursday at 13:00."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HOPPETOWN": {
   "url": "https://japanbystation.com/daimaru-sapporo-food-hall",
@@ -1994,7 +2081,8 @@
     "The short version: LeTAO's Galenatti sold only here, a ¥162 dango that sold 96,000 sticks, and a tuna cut up every Thursday at 13:00.",
     "What's in it: LeTAO's Galenatti sold only here, a ¥162 dango that sold 96,000 sticks, and a tuna cut up every Thursday at 13:00."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HANKYU": {
   "url": "https://japanbystation.com/hakata-hankyu-iwataya-food-halls",
@@ -2181,7 +2269,8 @@
     "The short version: Subway to Umeda, then the JR Special Rapid: about 50 minutes, ¥820. Going to Gion or Arashiyama? A different train is cheaper.",
     "What's in it: Subway to Umeda, then the JR Special Rapid: about 50 minutes, ¥820. Going to Gion or Arashiyama? A different train is cheaper."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KEIHAN": {
   "url": "https://japanbystation.com/osaka-to-kyoto-which-train",
@@ -2198,7 +2287,8 @@
    "short": "Osaka to Kyoto",
    "pick": "pick the train by where you sleep, Hankyu is the cheapest at ¥410.",
    "label": "All 4 ways"
-  }
+  },
+  "region": "osaka"
  },
  "KAWARAMACHI": {
   "url": "https://japanbystation.com/osaka-to-kyoto-which-train",
@@ -2215,7 +2305,8 @@
    "short": "Osaka to Kyoto",
    "pick": "pick the train by where you sleep, Hankyu is the cheapest at ¥410.",
    "label": "All 4 ways"
-  }
+  },
+  "region": "osaka"
  },
  "ASAHIKAWA": {
   "url": "https://japanbystation.com/sapporo-extra-day-otaru-jozankei-asahikawa",
@@ -2253,7 +2344,8 @@
    "short": "one extra day from Sapporo",
    "pick": "Asahikawa only works with an 8:00 start for the zoo.",
    "label": "Compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "JOZANKEI": {
   "url": "https://japanbystation.com/sapporo-extra-day-otaru-jozankei-asahikawa",
@@ -2291,7 +2383,8 @@
    "short": "one extra day from Sapporo",
    "pick": "Otaru is the easy yes, Jozankei if you want an onsen day.",
    "label": "Compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "RAPID": {
   "url": "https://japanbystation.com/shin-osaka-to-kyoto-station",
@@ -2303,7 +2396,8 @@
     "The short version: ¥580 and 24 minutes on the Special Rapid, or 11 minutes faster on the Shinkansen for ¥870 more.",
     "What's in it: ¥580 and 24 minutes on the Special Rapid, or 11 minutes faster on the Shinkansen for ¥870 more."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "TRANSFER": {
   "url": "https://japanbystation.com/shin-osaka-to-osaka-station-transfer",
@@ -2315,7 +2409,8 @@
     "The short version: One stop, 4 minutes, ¥180, and often already paid for on your Shinkansen ticket.",
     "What's in it: One stop, 4 minutes, ¥180, and often already paid for on your Shinkansen ticket."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SHURI": {
   "url": "https://japanbystation.com/shuri-castle-2026-seiden-reopened",
@@ -2399,7 +2494,8 @@
    "short": "Sapporo everyday eats",
    "pick": "go for jingisukan late, some grills stay open until 5 a.m.",
    "label": "Place by place"
-  }
+  },
+  "region": "hokkaido"
  },
  "TOKAIDO": {
   "url": "https://japanbystation.com/tokyo-to-kyoto-osaka-shinkansen",
@@ -2423,7 +2519,8 @@
    "short": "Tokyo to Kyoto by Shinkansen",
    "pick": "book seat E for the Fuji view.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "BEPPU": {
   "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
@@ -2536,7 +2633,8 @@
    "short": "New Year in Tokyo",
    "pick": "Meiji Jingu is open all night on New Year's Eve.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "AMAZING": {
   "url": "https://japanbystation.com/osaka-amazing-pass-worth-it",
@@ -2548,7 +2646,8 @@
     "The short version: ¥3,500 pays off with two boat or view tickets; a castle-and-tower day barely breaks even.",
     "What's in it: ¥3,500 pays off with two boat or view tickets; a castle-and-tower day barely breaks even."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "OSAKAJO": {
   "url": "https://japanbystation.com/osaka-castle-inside-or-just-the-park",
@@ -2572,7 +2671,8 @@
    "short": "Osaka Castle",
    "pick": "short on time? The park is free and the walls are the best part.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "MIDOSUJI": {
   "url": "https://japanbystation.com/osaka-winter-lights-2026",
@@ -2584,7 +2684,8 @@
     "The short version: Midosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the one paid show: dates, hours and a route.",
     "What's in it: Midosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the one paid show: dates, hours and a route."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "HIKARI": {
   "url": "https://japanbystation.com/osaka-winter-lights-2026",
@@ -2596,7 +2697,8 @@
     "The short version: Midosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the one paid show: dates, hours and a route.",
     "What's in it: Midosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the one paid show: dates, hours and a route."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "OSAKAWINTER": {
   "url": "https://japanbystation.com/osaka-winter-unique-things-to-book",
@@ -2615,7 +2717,8 @@
     "The fun one: a sumo show in Shinsekai with former sumo wrestlers, you can step into the ring, and snacks and a drink are included. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/WC8kJzNI"
-  }
+  },
+  "region": "osaka"
  },
  "SUMO": {
   "url": "https://japanbystation.com/osaka-winter-unique-things-to-book",
@@ -2634,7 +2737,8 @@
     "The fun one: a sumo show in Shinsekai with former sumo wrestlers, you can step into the ring, and snacks and a drink are included. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/WC8kJzNI"
-  }
+  },
+  "region": "osaka"
  },
  "HAKODATE": {
   "url": "https://japanbystation.com/sapporo-to-hakodate-hokuto",
@@ -2651,7 +2755,8 @@
    "short": "Sapporo to Hakodate",
    "pick": "stay one night, the night view is the best part.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKUTO": {
   "url": "https://japanbystation.com/sapporo-to-hakodate-hokuto",
@@ -2668,7 +2773,8 @@
    "short": "Sapporo to Hakodate",
    "pick": "stay one night, the night view is the best part.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAPPOROWINTER": {
   "url": "https://japanbystation.com/sapporo-winter-day-trips-to-book",
@@ -2706,7 +2812,8 @@
    "short": "Sapporo winter day trips",
    "pick": "if you only book one, make it the penguins and the Blue Pond in one day.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOWINTER": {
   "url": "https://japanbystation.com/sapporo-winter-day-trips-to-book",
@@ -2744,7 +2851,8 @@
    "short": "Sapporo winter day trips",
    "pick": "if you only book one, make it the penguins and the Blue Pond in one day.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "SHINSEKAI": {
   "url": "https://japanbystation.com/shinsekai-kushikatsu-where-to-eat",
@@ -2761,7 +2869,8 @@
    "short": "Shinsekai kushikatsu",
    "pick": "dip once only, the sauce is shared.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "KUSHIKATSU": {
   "url": "https://japanbystation.com/shinsekai-kushikatsu-where-to-eat",
@@ -2778,7 +2887,8 @@
    "short": "Shinsekai kushikatsu",
    "pick": "dip once only, the sauce is shared.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "CHARACTER": {
   "url": "https://japanbystation.com/tokyo-station-character-street",
@@ -2790,7 +2900,8 @@
     "The short version: B1 outside the Yaesu gates, 10:00–20:30, 33 shops: where Tokyo Character Street is and how long to allow before your train.",
     "What's in it: B1 outside the Yaesu gates, 10:00–20:30, 33 shops: where Tokyo Character Street is and how long to allow before your train."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "MARUNOUCHI": {
   "url": "https://japanbystation.com/tokyo-winter-illuminations-2026",
@@ -2802,7 +2913,8 @@
     "The short version: Marunouchi's gold to 14 Feb, Roppongi's blue to 25 Dec, Shibuya's Blue Cave for 17 nights: dates, hours, free vs paid, one evening route.",
     "What's in it: Marunouchi's gold to 14 Feb, Roppongi's blue to 25 Dec, Shibuya's Blue Cave for 17 nights: dates, hours, free vs paid, one evening route."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TOKYOLIGHTS": {
   "url": "https://japanbystation.com/tokyo-winter-illuminations-2026",
@@ -2814,7 +2926,8 @@
     "The short version: Marunouchi's gold to 14 Feb, Roppongi's blue to 25 Dec, Shibuya's Blue Cave for 17 nights: dates, hours, free vs paid, one evening route.",
     "What's in it: Marunouchi's gold to 14 Feb, Roppongi's blue to 25 Dec, Shibuya's Blue Cave for 17 nights: dates, hours, free vs paid, one evening route."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TOKYOWINTER": {
   "url": "https://japanbystation.com/tokyo-winter-unique-things-to-book",
@@ -2833,7 +2946,8 @@
     "The one we'd look at: a 2-day trip with Ginzan Onsen's snowy hot-spring street, the frozen snow monster trees from the Zao ropeway and a night at a hot-spring hotel. Hard to plan yourself in winter. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Edfgp4Xw"
-  }
+  },
+  "region": "tokyo"
  },
  "TOKYOSUMO": {
   "url": "https://japanbystation.com/tokyo-winter-unique-things-to-book",
@@ -2852,7 +2966,8 @@
     "The one we'd look at: a 2-day trip with Ginzan Onsen's snowy hot-spring street, the frozen snow monster trees from the Zao ropeway and a night at a hot-spring hotel. Hard to plan yourself in winter. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Edfgp4Xw"
-  }
+  },
+  "region": "tokyo"
  },
  "USJ": {
   "url": "https://japanbystation.com/usj-tickets-what-to-book",
@@ -2876,7 +2991,8 @@
    "short": "USJ tickets",
    "pick": "buy your Studio Pass early, prices only go up as a date sells.",
    "label": "What to book"
-  }
+  },
+  "region": "osaka"
  },
  "UNIVERSAL": {
   "url": "https://japanbystation.com/usj-tickets-what-to-book",
@@ -2900,7 +3016,8 @@
    "short": "USJ tickets",
    "pick": "buy your Studio Pass early, prices only go up as a date sells.",
    "label": "What to book"
-  }
+  },
+  "region": "osaka"
  },
  "UENO": {
   "url": "https://japanbystation.com/food-near-ueno-station",
@@ -2912,7 +3029,8 @@
     "The short version: ¥560 soba from 6:00 at the Iriya exit, Ameyoko lunches, eel by the pond and skewers under the tracks until 23:30.",
     "What's in it: ¥560 soba from 6:00 at the Iriya exit, Ameyoko lunches, eel by the pond and skewers under the tracks until 23:30."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "HALFDAY": {
   "url": "https://japanbystation.com/osaka-half-day-free-4-escapes",
@@ -2924,7 +3042,8 @@
     "The short version: Minoh Falls from Umeda, Kobe harbour by JR, the Nara deer from Namba, or Osaka Castle park for free: what four hours buys you.",
     "What's in it: Minoh Falls from Umeda, Kobe harbour by JR, the Nara deer from Namba, or Osaka Castle park for free: what four hours buys you."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "EXTRADAY": {
   "url": "https://japanbystation.com/osaka-one-extra-day-kobe-nara-kyoto-himeji",
@@ -2962,7 +3081,8 @@
    "short": "one extra day from Osaka",
    "pick": "first trip? Make it Kyoto.",
    "label": "Compared"
-  }
+  },
+  "region": "osaka"
  },
  "SAPPOROTIPS": {
   "url": "https://japanbystation.com/sapporo-winter-things-i-wish-i-knew",
@@ -2986,7 +3106,8 @@
    "short": "Sapporo winter tips",
    "pick": "get cheap shoe spikes from a convenience store on day one.",
    "label": "All 7 tips"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAPPOROWINTERTIPS": {
   "url": "https://japanbystation.com/sapporo-winter-things-i-wish-i-knew",
@@ -3010,7 +3131,8 @@
    "short": "Sapporo winter tips",
    "pick": "get cheap shoe spikes from a convenience store on day one.",
    "label": "All 7 tips"
-  }
+  },
+  "region": "hokkaido"
  },
  "SHIBUYALOCKER": {
   "url": "https://japanbystation.com/shibuya-station-luggage-storage",
@@ -3022,7 +3144,8 @@
     "The short version: 36 extra-large lockers on the Tokyu side (¥900, no cash), a ¥1,000 desk by the airport bus, and Shibuya Sky takes no suitcases.",
     "What's in it: 36 extra-large lockers on the Tokyu side (¥900, no cash), a ¥1,000 desk by the airport bus, and Shibuya Sky takes no suitcases."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "SHIBUYAEXIT": {
   "url": "https://japanbystation.com/shibuya-station-which-exit",
@@ -3046,7 +3169,8 @@
    "short": "Shibuya Station exits",
    "pick": "Hachiko gate for the crossing.",
    "label": "Exit by exit"
-  }
+  },
+  "region": "tokyo"
  },
  "SAKURA": {
   "url": "https://japanbystation.com/shin-osaka-to-hiroshima-shinkansen",
@@ -3070,7 +3194,8 @@
     "The short version: 16 minutes and ¥290 on the red Midosuji Line, no change. JR Pass holders can stay on JR, but it takes twice as long.",
     "What's in it: 16 minutes and ¥290 on the red Midosuji Line, no change. JR Pass holders can stay on JR, but it takes twice as long."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SHINJUKUEXIT": {
   "url": "https://japanbystation.com/shinjuku-station-which-exit",
@@ -3087,7 +3212,8 @@
    "short": "Shinjuku Station exits",
    "pick": "New South gate for the buses and the N'EX.",
    "label": "Exit by exit"
-  }
+  },
+  "region": "tokyo"
  },
  "TENNOJI": {
   "url": "https://japanbystation.com/tennoji-station-which-exit",
@@ -3099,7 +3225,8 @@
     "The short version: JR Central gate for Abeno Harukas and Kintetsu, the Park exit for the zoo, the East gate for lifts, and one stop on the Midosuji Line for Shinsekai.",
     "What's in it: JR Central gate for Abeno Harukas and Kintetsu, the Park exit for the zoo, the East gate for lifts, and one stop on the Midosuji Line for Shinsekai."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KAWAGOE": {
   "url": "https://japanbystation.com/tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
@@ -3111,7 +3238,8 @@
     "The short version: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo.",
     "What's in it: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "ODAIBA": {
   "url": "https://japanbystation.com/tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
@@ -3123,7 +3251,8 @@
     "The short version: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo.",
     "What's in it: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NIKKO": {
   "url": "https://japanbystation.com/tokyo-one-extra-day-nikko-hakone-fuji-kamakura",
@@ -3161,7 +3290,8 @@
    "short": "one extra day from Tokyo",
    "pick": "Kamakura is the easy one if you start late.",
    "label": "Compared"
-  }
+  },
+  "region": "tokyo"
  },
  "TOSHOGU": {
   "url": "https://japanbystation.com/tokyo-one-extra-day-nikko-hakone-fuji-kamakura",
@@ -3199,7 +3329,8 @@
    "short": "one extra day from Tokyo",
    "pick": "Kamakura is the easy one if you start late.",
    "label": "Compared"
-  }
+  },
+  "region": "tokyo"
  },
  "YAESU": {
   "url": "https://japanbystation.com/tokyo-station-which-exit",
@@ -3216,7 +3347,8 @@
    "short": "Tokyo Station exits",
    "pick": "Yaesu side for the Shinkansen and the airport buses.",
    "label": "Exit by exit"
-  }
+  },
+  "region": "tokyo"
  },
  "MARUNOUCHIEXIT": {
   "url": "https://japanbystation.com/tokyo-station-which-exit",
@@ -3233,7 +3365,8 @@
    "short": "Tokyo Station exits",
    "pick": "Yaesu side for the Shinkansen and the airport buses.",
    "label": "Exit by exit"
-  }
+  },
+  "region": "tokyo"
  },
  "UENOLOCKER": {
   "url": "https://japanbystation.com/ueno-station-coin-lockers",
@@ -3245,7 +3378,8 @@
     "The short version: 119 large lockers in one passage inside the Shinobazu gate, the only 20 extra-large ones just outside it, and a Keisei bag counter for Skyliner arrivals.",
     "What's in it: 119 large lockers in one passage inside the Shinobazu gate, the only 20 extra-large ones just outside it, and a Keisei bag counter for Skyliner arrivals."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "UENOEXIT": {
   "url": "https://japanbystation.com/ueno-station-which-exit",
@@ -3262,7 +3396,8 @@
    "short": "Ueno Station exits",
    "pick": "with a suitcase, use the Central gate for the lifts.",
    "label": "Exit by exit"
-  }
+  },
+  "region": "tokyo"
  },
  "YOKOHAMA": {
   "url": "https://japanbystation.com/yokohama-chinatown-dinner-from-tokyo",
@@ -3274,7 +3409,8 @@
     "The short version: Chinatown is 37 minutes from Shibuya. Three dinners with last orders, a 24-hour rooftop pier, and the last direct train back at 22:51.",
     "What's in it: Chinatown is 37 minutes from Shibuya. Three dinners with last orders, a 24-hour rooftop pier, and the last direct train back at 22:51."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CHINATOWN": {
   "url": "https://japanbystation.com/yokohama-chinatown-dinner-from-tokyo",
@@ -3286,7 +3422,8 @@
     "The short version: Chinatown is 37 minutes from Shibuya. Three dinners with last orders, a 24-hour rooftop pier, and the last direct train back at 22:51.",
     "What's in it: Chinatown is 37 minutes from Shibuya. Three dinners with last orders, a 24-hour rooftop pier, and the last direct train back at 22:51."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "ATAMI": {
   "url": "https://japanbystation.com/atami-lunch-stop-tokyo-to-kyoto",
@@ -3298,7 +3435,8 @@
     "The short version: Two hours in Atami cost about ¥1,970 extra between Tokyo and Kyoto. Lunch by the station is easy; the sea needs a taxi back up the hill.",
     "What's in it: Two hours in Atami cost about ¥1,970 extra between Tokyo and Kyoto. Lunch by the station is easy; the sea needs a taxi back up the hill."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "GINZA": {
   "url": "https://japanbystation.com/ginza-food-halls-mitsukoshi-matsuya-ginza-six",
@@ -3317,7 +3455,8 @@
     "If you'd like a guide to pick the snacks: there are Tokyo food tours that tell you what you're eating as you go. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Gvz0p9Ds"
-  }
+  },
+  "region": "tokyo"
  },
  "HIRAKATA": {
   "url": "https://japanbystation.com/hirakata-park-after-lunch-pass-or-pay-per-ride",
@@ -3336,7 +3475,8 @@
     "You can get the entry e-ticket in English before you go (ride tickets are still bought inside on the day). It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/yzv99Uz1"
-  }
+  },
+  "region": "osaka"
  },
  "HIRAPA": {
   "url": "https://japanbystation.com/hirakata-park-after-lunch-pass-or-pay-per-ride",
@@ -3355,7 +3495,8 @@
     "You can get the entry e-ticket in English before you go (ride tickets are still bought inside on the day). It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/yzv99Uz1"
-  }
+  },
+  "region": "osaka"
  },
  "HONKAWAGOE": {
   "url": "https://japanbystation.com/kawagoe-with-parents-which-station",
@@ -3367,7 +3508,8 @@
     "The short version: Hon-Kawagoe plus a 4-minute bus beats a 25-minute walk from Kawagoe Station. Then walk the old street one way and ride home from the far end.",
     "What's in it: Hon-Kawagoe plus a 4-minute bus beats a 25-minute walk from Kawagoe Station. Then walk the old street one way and ride home from the far end."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "KOEDO": {
   "url": "https://japanbystation.com/kawagoe-with-parents-which-station",
@@ -3379,7 +3521,8 @@
     "The short version: Hon-Kawagoe plus a 4-minute bus beats a 25-minute walk from Kawagoe Station. Then walk the old street one way and ride home from the far end.",
     "What's in it: Hon-Kawagoe plus a 4-minute bus beats a 25-minute walk from Kawagoe Station. Then walk the old street one way and ride home from the far end."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "KITAHAMA": {
   "url": "https://japanbystation.com/kitahama-sunday-breakfast-by-the-river",
@@ -3391,7 +3534,8 @@
     "The short version: Yes, even on a Sunday: a bakery café opens at 8:00 inside the hotel at Kitahama Exit 3, and two riverside coffee bars follow at 9:00 and 11:00.",
     "What's in it: Yes, even on a Sunday: a bakery café opens at 8:00 inside the hotel at Kitahama Exit 3, and two riverside coffee bars follow at 9:00 and 11:00."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "TAKAO": {
   "url": "https://japanbystation.com/mount-takao-cable-car-split-the-group",
@@ -3403,7 +3547,8 @@
     "The short version: Split at the top of the cable car: hikers reach the summit in about 40 minutes, everyone else takes the gentle slope to Yakuoin temple. Meet for soba by the station.",
     "What's in it: Split at the top of the cable car: hikers reach the summit in about 40 minutes, everyone else takes the gentle slope to Yakuoin temple. Meet for soba by the station."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NAMBAFOOD": {
   "url": "https://japanbystation.com/namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
@@ -3415,7 +3560,8 @@
     "The short version: Takashimaya for sweets from all over Japan and a sake brewery in the basement; Daimaru for dinner until 22:00 and Osaka-only treats.",
     "What's in it: Takashimaya for sweets from all over Japan and a sake brewery in the basement; Daimaru for dinner until 22:00 and Osaka-only treats."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "DOBUROKU": {
   "url": "https://japanbystation.com/namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
@@ -3427,7 +3573,8 @@
     "The short version: Takashimaya for sweets from all over Japan and a sake brewery in the basement; Daimaru for dinner until 22:00 and Osaka-only treats.",
     "What's in it: Takashimaya for sweets from all over Japan and a sake brewery in the basement; Daimaru for dinner until 22:00 and Osaka-only treats."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "CHUZENJI": {
   "url": "https://japanbystation.com/nikko-and-lake-chuzenji-in-one-day",
@@ -3439,7 +3586,8 @@
     "The short version: Yes in one day: 7:50 from Asakusa, Toshogu by 10:00, a lake bus by 13:30, Kegon Falls, and the 17:44 SPACIA X home. Here's when to drop the lake.",
     "What's in it: Yes in one day: 7:50 from Asakusa, Toshogu by 10:00, a lake bus by 13:30, Kegon Falls, and the 17:44 SPACIA X home. Here's when to drop the lake."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "KEGON": {
   "url": "https://japanbystation.com/nikko-and-lake-chuzenji-in-one-day",
@@ -3451,7 +3599,8 @@
     "The short version: Yes in one day: 7:50 from Asakusa, Toshogu by 10:00, a lake bus by 13:30, Kegon Falls, and the 17:44 SPACIA X home. Here's when to drop the lake.",
     "What's in it: Yes in one day: 7:50 from Asakusa, Toshogu by 10:00, a lake bus by 13:30, Kegon Falls, and the 17:44 SPACIA X home. Here's when to drop the lake."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NODA": {
   "url": "https://japanbystation.com/noda-osaka-base-for-umeda",
@@ -3470,7 +3619,8 @@
     "If you want to compare Noda with Umeda for your dates, one search on the map shows both side by side. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/IWfUmPR"
-  }
+  },
+  "region": "osaka"
  },
  "KITSUNE": {
   "url": "https://japanbystation.com/osaka-dishes-visitors-never-order",
@@ -3494,7 +3644,8 @@
    "short": "Osaka local dishes",
    "pick": "try kitsune udon where it was born in 1893.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "SETTSUKYO": {
   "url": "https://japanbystation.com/settsukyo-half-day-from-osaka",
@@ -3506,7 +3657,8 @@
     "The short version: Settsukyo is 35 minutes and ¥510 from Osaka Station. Buses back run every few minutes; in winter, plan around the 16:50 sunset instead.",
     "What's in it: Settsukyo is 35 minutes and ¥510 from Osaka Station. Buses back run every few minutes; in winter, plan around the 16:50 sunset instead."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "TAKATSUKI": {
   "url": "https://japanbystation.com/settsukyo-half-day-from-osaka",
@@ -3518,7 +3670,8 @@
     "The short version: Settsukyo is 35 minutes and ¥510 from Osaka Station. Buses back run every few minutes; in winter, plan around the 16:50 sunset instead.",
     "What's in it: Settsukyo is 35 minutes and ¥510 from Osaka Station. Buses back run every few minutes; in winter, plan around the 16:50 sunset instead."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SHINSAIBASHI": {
   "url": "https://japanbystation.com/shinsaibashi-15000-yen-room-two-suitcases",
@@ -3530,7 +3683,8 @@
     "The short version: ¥15,000 is enough on a weeknight. What you need is 19 m² or more, and a double rather than a twin, so the floor isn't split in two.",
     "What's in it: ¥15,000 is enough on a weeknight. What you need is 19 m² or more, and a double rather than a twin, so the floor isn't split in two."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "MITSUKOSHI": {
   "url": "https://japanbystation.com/tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
@@ -3542,7 +3696,8 @@
     "The short version: A self-heating beef-tongue bento, a potato snack made with Tokyo Banana, a ¥378 bean daifuku: three food halls around Tokyo Station, and which one fits your train.",
     "What's in it: A self-heating beef-tongue bento, a potato snack made with Tokyo Banana, a ¥378 bean daifuku: three food halls around Tokyo Station, and which one fits your train."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "GRANSTAFOOD": {
   "url": "https://japanbystation.com/tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
@@ -3554,7 +3709,8 @@
     "The short version: A self-heating beef-tongue bento, a potato snack made with Tokyo Banana, a ¥378 bean daifuku: three food halls around Tokyo Station, and which one fits your train.",
     "What's in it: A self-heating beef-tongue bento, a potato snack made with Tokyo Banana, a ¥378 bean daifuku: three food halls around Tokyo Station, and which one fits your train."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "MONJA": {
   "url": "https://japanbystation.com/tsukishima-monjayaki-how-to-cook",
@@ -3566,7 +3722,8 @@
     "The short version: If you only eat one Tokyo-born dish, make it monja: cook it yourself at the table in Tsukishima, at a shop from 1950 or one where staff do it for you.",
     "What's in it: If you only eat one Tokyo-born dish, make it monja: cook it yourself at the table in Tsukishima, at a shop from 1950 or one where staff do it for you."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "IKAYAKI": {
   "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
@@ -3578,7 +3735,8 @@
     "The short version: Hanshin is where you eat: ¥187 ikayaki and a standing food court to 22:00. Hankyu is where you shop: sweets pop-ups that change every week.",
     "What's in it: Hanshin is where you eat: ¥187 ikayaki and a standing food court to 22:00. Hankyu is where you shop: sweets pop-ups that change every week."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "HANSHIN": {
   "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
@@ -3590,7 +3748,8 @@
     "The short version: Hanshin is where you eat: ¥187 ikayaki and a standing food court to 22:00. Hankyu is where you shop: sweets pop-ups that change every week.",
     "What's in it: Hanshin is where you eat: ¥187 ikayaki and a standing food court to 22:00. Hankyu is where you shop: sweets pop-ups that change every week."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "UONOTANA": {
   "url": "https://japanbystation.com/akashi-uonotana-at-2pm",
@@ -3657,7 +3816,8 @@
    "short": "Asahiyama Zoo",
    "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "PENGUIN": {
   "url": "https://japanbystation.com/asahiyama-zoo-in-winter-from-sapporo",
@@ -3681,7 +3841,8 @@
    "short": "Asahiyama Zoo",
    "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "PENGUINS": {
   "url": "https://japanbystation.com/asahiyama-zoo-in-winter-from-sapporo",
@@ -3705,7 +3866,8 @@
    "short": "Asahiyama Zoo",
    "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "FURANO": {
   "url": "https://japanbystation.com/furano-in-winter-from-sapporo",
@@ -3729,7 +3891,8 @@
    "short": "Furano in winter",
    "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
    "label": "Full route from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "FURANOWINTER": {
   "url": "https://japanbystation.com/furano-in-winter-from-sapporo",
@@ -3753,7 +3916,8 @@
    "short": "Furano in winter",
    "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
    "label": "Full route from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "NINGLE": {
   "url": "https://japanbystation.com/furano-in-winter-from-sapporo",
@@ -3777,7 +3941,8 @@
    "short": "Furano in winter",
    "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
    "label": "Full route from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "KAIYUKAN": {
   "url": "https://japanbystation.com/kaiyukan-dinner-after-the-aquarium",
@@ -3801,7 +3966,8 @@
    "short": "Kaiyukan",
    "pick": "walk 5 minutes to Chikko for dinner, the mall food court shuts at 8.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "RINKU": {
   "url": "https://japanbystation.com/kansai-airport-8am-flight-where-to-sleep",
@@ -3813,7 +3979,8 @@
     "The short version: Namba means a 4:35 alarm for an 8 a.m. flight. Rinku Town gives you 30 more minutes for less money.",
     "What's in it: Namba means a 4:35 alarm for an 8 a.m. flight. Rinku Town gives you 30 more minutes for less money."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KISHIWADA": {
   "url": "https://japanbystation.com/kishiwada-half-day-from-namba",
@@ -3825,7 +3992,8 @@
     "The short version: Kishiwada is 26 minutes and ¥540 from Namba: a ¥300 castle, the danjiri float museum for rainy days, and kashimin-yaki for lunch.",
     "What's in it: Kishiwada is 26 minutes and ¥540 from Namba: a ¥300 castle, the danjiri float museum for rainy days, and kashimin-yaki for lunch."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KOBEBEEF": {
   "url": "https://japanbystation.com/kobe-beef-8000-yen-lunch-or-dinner",
@@ -3913,7 +4081,8 @@
     "You can get the castle keep ticket in English before your morning walk, so no queue at the ticket office. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/3MGm7wI3"
-  }
+  },
+  "region": "osaka"
  },
  "SNOWFUN": {
   "url": "https://japanbystation.com/sapporo-snow-fun-without-skiing",
@@ -3937,7 +4106,8 @@
    "short": "Sapporo snow fun",
    "pick": "the free 200 m tube slide is the one most people miss.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SNOWMOBILE": {
   "url": "https://japanbystation.com/sapporo-snow-fun-without-skiing",
@@ -3961,7 +4131,8 @@
    "short": "Sapporo snow fun",
    "pick": "the free 200 m tube slide is the one most people miss.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SNOWPARK": {
   "url": "https://japanbystation.com/sapporo-snow-fun-without-skiing",
@@ -3985,7 +4156,8 @@
    "short": "Sapporo snow fun",
    "pick": "the free 200 m tube slide is the one most people miss.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "FOODSHOW": {
   "url": "https://japanbystation.com/shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
@@ -3997,7 +4169,8 @@
     "The short version: Seibu Ikebukuro for sweets and gifts, Shibuya's two Tokyu food halls for deli after 8pm, Tobu for a sit-down dinner upstairs.",
     "What's in it: Seibu Ikebukuro for sweets and gifts, Shibuya's two Tokyu food halls for deli after 8pm, Tobu for a sit-down dinner upstairs."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "IKEBUKURO": {
   "url": "https://japanbystation.com/shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
@@ -4009,7 +4182,8 @@
     "The short version: Seibu Ikebukuro for sweets and gifts, Shibuya's two Tokyu food halls for deli after 8pm, Tobu for a sit-down dinner upstairs.",
     "What's in it: Seibu Ikebukuro for sweets and gifts, Shibuya's two Tokyu food halls for deli after 8pm, Tobu for a sit-down dinner upstairs."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "SHINOSAKAEXIT": {
   "url": "https://japanbystation.com/shin-osaka-station-which-exit",
@@ -4021,7 +4195,8 @@
     "The short version: Central gate for the subway (183 m), the Transfer gate for JR trains, exit 6 for the JR highway bus and exit 7 for the south-side hotels.",
     "What's in it: Central gate for the subway (183 m), the Transfer gate for JR trains, exit 6 for the JR highway bus and exit 7 for the south-side hotels."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "MIZUHO": {
   "url": "https://japanbystation.com/shin-osaka-to-hakata-shinkansen",
@@ -4045,7 +4220,8 @@
     "The short version: Whole loaches in a shallow pot since 1801, horse meat dipped in raw egg, clams poured over rice and the sumo wrestlers' hot pot: old Edo, strangest first.",
     "What's in it: Whole loaches in a shallow pot since 1801, horse meat dipped in raw egg, clams poured over rice and the sumo wrestlers' hot pot: old Edo, strangest first."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CHANKO": {
   "url": "https://japanbystation.com/tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
@@ -4057,7 +4233,8 @@
     "The short version: Whole loaches in a shallow pot since 1801, horse meat dipped in raw egg, clams poured over rice and the sumo wrestlers' hot pot: old Edo, strangest first.",
     "What's in it: Whole loaches in a shallow pot since 1801, horse meat dipped in raw egg, clams poured over rice and the sumo wrestlers' hot pot: old Edo, strangest first."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "YOICHI": {
   "url": "https://japanbystation.com/yoichi-whisky-distillery-from-otaru",
@@ -4081,7 +4258,8 @@
    "short": "Yoichi distillery",
    "pick": "book the free tour ahead, it's booking-only.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "NIKKA": {
   "url": "https://japanbystation.com/yoichi-whisky-distillery-from-otaru",
@@ -4105,7 +4283,8 @@
    "short": "Yoichi distillery",
    "pick": "book the free tour ahead, it's booking-only.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "WHISKY": {
   "url": "https://japanbystation.com/yoichi-whisky-distillery-from-otaru",
@@ -4129,7 +4308,8 @@
    "short": "Yoichi distillery",
    "pick": "book the free tour ahead, it's booking-only.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HASHIDATE": {
   "url": "https://japanbystation.com/amanohashidate-day-trip-from-osaka-how-much-time",
@@ -4284,7 +4464,8 @@
     "The short version: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan.",
     "What's in it: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "LUXURY": {
   "url": "https://japanbystation.com/hokkaido-luxury-hotels-winter",
@@ -4296,7 +4477,8 @@
     "The short version: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan.",
     "What's in it: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOHOTEL": {
   "url": "https://japanbystation.com/hokkaido-luxury-hotels-winter",
@@ -4308,7 +4490,8 @@
     "The short version: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan.",
     "What's in it: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "KOMYOJI": {
   "url": "https://japanbystation.com/komyo-ji-nagaokakyo-without-a-car",
@@ -4411,7 +4594,8 @@
     "If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/OqufHuNR"
-  }
+  },
+  "region": "hokkaido"
  },
  "NISEKOHOTEL": {
   "url": "https://japanbystation.com/park-hyatt-niseko-hanazono-ski-stay",
@@ -4430,7 +4614,8 @@
     "If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/OqufHuNR"
-  }
+  },
+  "region": "hokkaido"
  },
  "HANAZONO": {
   "url": "https://japanbystation.com/park-hyatt-niseko-hanazono-ski-stay",
@@ -4449,7 +4634,8 @@
     "If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/OqufHuNR"
-  }
+  },
+  "region": "hokkaido"
  },
  "TAKARAZUKA": {
   "url": "https://japanbystation.com/takarazuka-half-day-without-a-theatre-ticket",
@@ -4473,7 +4659,8 @@
     "The short version: Every JR platform has a lift route. Use Marunouchi South/North or Yaesu South/Central, and the passages with lifts to platforms 1–10.",
     "What's in it: Every JR platform has a lift route. Use Marunouchi South/North or Yaesu South/Central, and the passages with lifts to platforms 1–10."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TAIYAKI": {
   "url": "https://japanbystation.com/tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
@@ -4492,7 +4679,8 @@
     "Fun one after tasting them: you can make Japanese sweets yourself at a wagashi class in Tokyo. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/khgEaBCb"
-  }
+  },
+  "region": "tokyo"
  },
  "NINGYOYAKI": {
   "url": "https://japanbystation.com/tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
@@ -4511,7 +4699,8 @@
     "Fun one after tasting them: you can make Japanese sweets yourself at a wagashi class in Tokyo. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/khgEaBCb"
-  }
+  },
+  "region": "tokyo"
  },
  "BYODOIN": {
   "url": "https://japanbystation.com/uji-noon-start-byodoin-or-matcha-first",
@@ -4659,7 +4848,8 @@
    "short": "Biei Blue Pond",
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "BLUEPOND": {
   "url": "https://japanbystation.com/biei-blue-pond-winter-from-sapporo",
@@ -4683,7 +4873,8 @@
    "short": "Biei Blue Pond",
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "AOIIKE": {
   "url": "https://japanbystation.com/biei-blue-pond-winter-from-sapporo",
@@ -4707,7 +4898,8 @@
    "short": "Biei Blue Pond",
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "SNOWTREE": {
   "url": "https://japanbystation.com/biei-blue-pond-winter-from-sapporo",
@@ -4731,7 +4923,8 @@
    "short": "Biei Blue Pond",
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "NOZOMI": {
   "url": "https://japanbystation.com/hiroshima-day-trip-from-osaka-or-kyoto",
@@ -4774,7 +4967,8 @@
    "short": "Hokkaido Rail Pass",
    "pick": "only staying in Sapporo and Otaru? Skip the pass.",
    "label": "When it pays"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOPASS": {
   "url": "https://japanbystation.com/hokkaido-rail-pass-which-one-pays",
@@ -4798,7 +4992,8 @@
    "short": "Hokkaido Rail Pass",
    "pick": "only staying in Sapporo and Otaru? Skip the pass.",
    "label": "When it pays"
-  }
+  },
+  "region": "hokkaido"
  },
  "SNOWMONKEY": {
   "url": "https://japanbystation.com/jigokudani-snow-monkeys-from-tokyo",
@@ -4923,7 +5118,8 @@
    "short": "New Year in Osaka",
    "pick": "the subway stops at midnight, the Loop Line runs to 3 a.m.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "OSAKANEWYEAR": {
   "url": "https://japanbystation.com/new-year-in-osaka-2026-2027",
@@ -4940,7 +5136,8 @@
    "short": "New Year in Osaka",
    "pick": "the subway stops at midnight, the Loop Line runs to 3 a.m.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "NISEKO": {
   "url": "https://japanbystation.com/niseko-first-ski-trip-from-new-chitose",
@@ -4964,7 +5161,8 @@
    "short": "Niseko first ski trip",
    "pick": "book the airport bus by noon the day before.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HIRAFU": {
   "url": "https://japanbystation.com/niseko-first-ski-trip-from-new-chitose",
@@ -4988,7 +5186,8 @@
    "short": "Niseko first ski trip",
    "pick": "book the airport bus by noon the day before.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "THUNDERBIRD": {
   "url": "https://japanbystation.com/osaka-to-kanazawa-thunderbird-tsuruga",
@@ -5036,7 +5235,8 @@
    "short": "Otaru Aquarium",
    "pick": "time it for a penguin walk, they run four times a day.",
    "label": "Times, prices and the bus"
-  }
+  },
+  "region": "hokkaido"
  },
  "AQUARIUM": {
   "url": "https://japanbystation.com/otaru-aquarium-in-winter-with-kids",
@@ -5060,7 +5260,8 @@
    "short": "Otaru Aquarium",
    "pick": "time it for a penguin walk, they run four times a day.",
    "label": "Times, prices and the bus"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAPPOROLIFT": {
   "url": "https://japanbystation.com/sapporo-station-step-free-lifts",
@@ -5072,7 +5273,8 @@
     "The short version: Every JR platform at Sapporo has a lift down to the gates. Use the West gate for both taxi stands, and the Stellar Place 1F lift for the subway and Chi-Ka-Ho.",
     "What's in it: Every JR platform at Sapporo has a lift down to the gates. Use the West gate for both taxi stands, and the Stellar Place 1F lift for the subway and Chi-Ka-Ho."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "SHIRAKAWAGO": {
   "url": "https://japanbystation.com/shirakawa-go-light-up-2027",
@@ -5156,7 +5358,8 @@
     "The short version: Same 3 nights in Asakusa for 4: two twins ¥71,277, a four-bed quad ¥62,445, a two-bedroom house ¥43,350. What each one trades away.",
     "What's in it: Same 3 nights in Asakusa for 4: two twins ¥71,277, a four-bed quad ¥62,445, a two-bedroom house ¥43,350. What each one trades away."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "LASTTRAIN": {
   "url": "https://japanbystation.com/tokyo-last-train-times-and-where-to-stay",
@@ -5180,7 +5383,8 @@
    "short": "Tokyo last trains",
    "pick": "staying in Asakusa? Your last train from Shibuya is 23:51.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "TSUKIJI": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5204,7 +5408,8 @@
    "short": "Tokyo markets",
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "AMEYOKO": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5228,7 +5433,8 @@
    "short": "Tokyo markets",
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "TOGOSHI": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5252,7 +5458,8 @@
    "short": "Tokyo markets",
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "SUNAMACHI": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5276,7 +5483,8 @@
    "short": "Tokyo markets",
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "TOKYOKIDS": {
   "url": "https://japanbystation.com/tokyo-with-kids-winter-indoor-days",
@@ -5295,7 +5503,8 @@
     "Handy with tired kids: you can get Sumida Aquarium tickets ahead and skip the counter. It's in the Skytree complex, so the two make one afternoon. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qtrBvtIw"
-  }
+  },
+  "region": "tokyo"
  },
  "TOMAMU": {
   "url": "https://japanbystation.com/tomamu-ice-village-2026-2027",
@@ -5307,7 +5516,8 @@
     "The short version: Ice bar, ice church, an ice hotel and fireworks every night, 17:00–22:00 from 20 December. By train it's a 2½-hour visit unless you stay.",
     "What's in it: Ice bar, ice church, an ice hotel and fireworks every night, 17:00–22:00 from 20 December. By train it's a 2½-hour visit unless you stay."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "ICEVILLAGE": {
   "url": "https://japanbystation.com/tomamu-ice-village-2026-2027",
@@ -5319,7 +5529,8 @@
     "The short version: Ice bar, ice church, an ice hotel and fireworks every night, 17:00–22:00 from 20 December. By train it's a 2½-hour visit unless you stay.",
     "What's in it: Ice bar, ice church, an ice hotel and fireworks every night, 17:00–22:00 from 20 December. By train it's a 2½-hour visit unless you stay."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HAKATALIFT": {
   "url": "https://japanbystation.com/hakata-station-step-free-lifts",
@@ -5418,7 +5629,8 @@
     "The short version: Go on a weekday: entry is ¥1,000 instead of ¥3,000. Book the Blue Liner bus, or you'll leave before the lights are at their best.",
     "What's in it: Go on a weekday: entry is ¥1,000 instead of ¥3,000. Book the Blue Liner bus, or you'll leave before the lights are at their best."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HYOTO": {
   "url": "https://japanbystation.com/lake-shikotsu-ice-festival-2027",
@@ -5430,7 +5642,8 @@
     "The short version: Go on a weekday: entry is ¥1,000 instead of ¥3,000. Book the Blue Liner bus, or you'll leave before the lights are at their best.",
     "What's in it: Go on a weekday: entry is ¥1,000 instead of ¥3,000. Book the Blue Liner bus, or you'll leave before the lights are at their best."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "MOIWA": {
   "url": "https://japanbystation.com/mount-moiwa-ropeway-night-view",
@@ -5454,7 +5667,8 @@
    "short": "Mount Moiwa",
    "pick": "be at the top by 16:00 in December for the sunset.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "MOIWAYAMA": {
   "url": "https://japanbystation.com/mount-moiwa-ropeway-night-view",
@@ -5478,7 +5692,8 @@
    "short": "Mount Moiwa",
    "pick": "be at the top by 16:00 in December for the sunset.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "FURANOBUS": {
   "url": "https://japanbystation.com/new-chitose-airport-to-furano-winter",
@@ -5495,7 +5710,8 @@
    "short": "New Chitose to Furano",
    "pick": "take the direct bus, it beats the train by about an hour.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "KAPPA": {
   "url": "https://japanbystation.com/sapporo-station-to-jozankei-onsen-bus",
@@ -5507,7 +5723,8 @@
     "The short version: Kappa Liner from Sapporo Station stop 27: about 1 hour, ¥1,460 booked online. Missed the 17:06 back? Bus to Makomanai until 21:50.",
     "What's in it: Kappa Liner from Sapporo Station stop 27: about 1 hour, ¥1,460 booked online. Missed the 17:06 back? Bus to Makomanai until 21:50."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "KOIBITO": {
   "url": "https://japanbystation.com/shiroi-koibito-park-winter-illumination-2026",
@@ -5531,7 +5748,8 @@
    "short": "Shiroi Koibito Park",
    "pick": "come at 14:30, not at dusk, to get the factory and the lights.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SOUNKYO": {
   "url": "https://japanbystation.com/sounkyo-ice-waterfall-festival-2027",
@@ -5543,7 +5761,8 @@
     "The short version: 23 Jan–7 Mar 2027 by the river at Sounkyo Onsen: ¥1,000, lit until 21:30. Asahikawa bus ~110 min, so stay the night.",
     "What's in it: 23 Jan–7 Mar 2027 by the river at Sounkyo Onsen: ¥1,000, lit until 21:30. Asahikawa bus ~110 min, so stay the night."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HYOBAKU": {
   "url": "https://japanbystation.com/sounkyo-ice-waterfall-festival-2027",
@@ -5555,7 +5774,8 @@
     "The short version: 23 Jan–7 Mar 2027 by the river at Sounkyo Onsen: ¥1,000, lit until 21:30. Asahikawa bus ~110 min, so stay the night.",
     "What's in it: 23 Jan–7 Mar 2027 by the river at Sounkyo Onsen: ¥1,000, lit until 21:30. Asahikawa bus ~110 min, so stay the night."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "TEAMLAB": {
   "url": "https://japanbystation.com/teamlab-planets-or-borderless",
@@ -5567,7 +5787,8 @@
     "The short version: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket.",
     "What's in it: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "PLANETS": {
   "url": "https://japanbystation.com/teamlab-planets-or-borderless",
@@ -5579,7 +5800,8 @@
     "The short version: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket.",
     "What's in it: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "BORDERLESS": {
   "url": "https://japanbystation.com/teamlab-planets-or-borderless",
@@ -5591,7 +5813,8 @@
     "The short version: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket.",
     "What's in it: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "FLOATING": {
   "url": "https://japanbystation.com/umeda-sky-building-from-osaka-station",
@@ -5615,7 +5838,8 @@
    "short": "Umeda Sky Building",
    "pick": "arrive about 16:30 for sunset and then the lights.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "KUCHUTEIEN": {
   "url": "https://japanbystation.com/umeda-sky-building-from-osaka-station",
@@ -5639,7 +5863,8 @@
    "short": "Umeda Sky Building",
    "pick": "arrive about 16:30 for sunset and then the lights.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "ASAICHI": {
   "url": "https://japanbystation.com/hakodate-morning-market-breakfast",
@@ -5651,7 +5876,8 @@
     "The short version: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case.",
     "What's in it: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "HAKODATEMARKET": {
   "url": "https://japanbystation.com/hakodate-morning-market-breakfast",
@@ -5663,7 +5889,8 @@
     "The short version: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case.",
     "What's in it: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "IKATSURI": {
   "url": "https://japanbystation.com/hakodate-morning-market-breakfast",
@@ -5675,7 +5902,8 @@
     "The short version: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case.",
     "What's in it: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "KINKAKU": {
   "url": "https://japanbystation.com/kinkakuji-from-kyoto-station",
@@ -5759,7 +5987,8 @@
    "short": "Noboribetsu Onsen",
    "pick": "go by train for a day trip, the cheap bus suits a night.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HELLVALLEY": {
   "url": "https://japanbystation.com/noboribetsu-onsen-from-sapporo-day-trip-or-night",
@@ -5783,7 +6012,8 @@
    "short": "Noboribetsu Onsen",
    "pick": "go by train for a day trip, the cheap bus suits a night.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "DRIVES": {
   "url": "https://japanbystation.com/osaka-winter-drives-kobe-omihachiman-nara",
@@ -5802,7 +6032,8 @@
     "If Kobe is the one: you can get the Rokkosan Snow Park ticket ahead, with a sled, ski or snowboard rental plan included. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GzGQ8R6Y"
-  }
+  },
+  "region": "osaka"
  },
  "WINTERDRIVES": {
   "url": "https://japanbystation.com/osaka-winter-drives-kobe-omihachiman-nara",
@@ -5821,7 +6052,8 @@
     "If Kobe is the one: you can get the Rokkosan Snow Park ticket ahead, with a sled, ski or snowboard rental plan included. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GzGQ8R6Y"
-  }
+  },
+  "region": "osaka"
  },
  "DRIVE": {
   "url": "https://japanbystation.com/osaka-winter-drives-kobe-omihachiman-nara",
@@ -5840,7 +6072,8 @@
     "If Kobe is the one: you can get the Rokkosan Snow Park ticket ahead, with a sled, ski or snowboard rental plan included. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GzGQ8R6Y"
-  }
+  },
+  "region": "osaka"
  },
  "BEER": {
   "url": "https://japanbystation.com/sapporo-beer-museum-and-beer-garden",
@@ -5864,7 +6097,8 @@
    "short": "Sapporo Beer Museum",
    "pick": "pay ¥2,000 for the guided tour, two beers are included.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAPPOROBEER": {
   "url": "https://japanbystation.com/sapporo-beer-museum-and-beer-garden",
@@ -5888,7 +6122,8 @@
    "short": "Sapporo Beer Museum",
    "pick": "pay ¥2,000 for the guided tour, two beers are included.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "BIERGARTEN": {
   "url": "https://japanbystation.com/sapporo-beer-museum-and-beer-garden",
@@ -5912,7 +6147,8 @@
    "short": "Sapporo Beer Museum",
    "pick": "pay ¥2,000 for the guided tour, two beers are included.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SKI": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -5936,7 +6172,8 @@
    "short": "Sapporo Teine",
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "TEINE": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -5960,7 +6197,8 @@
    "short": "Sapporo Teine",
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SLED": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -5984,7 +6222,8 @@
    "short": "Sapporo Teine",
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SNOWBOARD": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -6008,7 +6247,8 @@
    "short": "Sapporo Teine",
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SKYTREE": {
   "url": "https://japanbystation.com/tokyo-skytree-or-tokyo-tower",
@@ -6032,7 +6272,8 @@
    "short": "Skytree or Tokyo Tower",
    "pick": "book Skytree online for the higher view.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "TOKYOTOWER": {
   "url": "https://japanbystation.com/tokyo-skytree-or-tokyo-tower",
@@ -6056,7 +6297,8 @@
    "short": "Skytree or Tokyo Tower",
    "pick": "book Skytree online for the higher view.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "RYUHYO": {
   "url": "https://japanbystation.com/abashiri-drift-ice-cruise-aurora",
@@ -6094,7 +6336,8 @@
    "short": "drift ice",
    "pick": "go from mid-February to early March, and don't plan it for your last day.",
    "label": "All 3 ways from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "DRIFTICE": {
   "url": "https://japanbystation.com/abashiri-drift-ice-cruise-aurora",
@@ -6132,7 +6375,8 @@
    "short": "drift ice",
    "pick": "go from mid-February to early March, and don't plan it for your last day.",
    "label": "All 3 ways from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "ABASHIRI": {
   "url": "https://japanbystation.com/abashiri-drift-ice-cruise-aurora",
@@ -6170,7 +6414,8 @@
    "short": "drift ice",
    "pick": "go from mid-February to early March, and don't plan it for your last day.",
    "label": "All 3 ways from Sapporo"
-  }
+  },
+  "region": "hokkaido"
  },
  "GINKAKU": {
   "url": "https://japanbystation.com/ginkakuji-philosophers-path-winter",
@@ -6247,7 +6492,8 @@
    "short": "Hokkaido cherry blossom",
    "pick": "missed Tokyo's bloom? Hakodate flowers 3 to 5 weeks later.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "GORYOKAKU": {
   "url": "https://japanbystation.com/hokkaido-cherry-blossom-may-goryokaku-matsumae",
@@ -6264,7 +6510,8 @@
    "short": "Hokkaido cherry blossom",
    "pick": "missed Tokyo's bloom? Hakodate flowers 3 to 5 weeks later.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "MATSUMAE": {
   "url": "https://japanbystation.com/hokkaido-cherry-blossom-may-goryokaku-matsumae",
@@ -6281,7 +6528,8 @@
    "short": "Hokkaido cherry blossom",
    "pick": "missed Tokyo's bloom? Hakodate flowers 3 to 5 weeks later.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAKURA2027": {
   "url": "https://japanbystation.com/japan-cherry-blossom-2027-when-and-where",
@@ -6353,7 +6601,8 @@
    "short": "Kawazu cherry blossom",
    "pick": "go on an evening, the trees are lit 18:00 to 21:00.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "ITOKAWA": {
   "url": "https://japanbystation.com/kawazu-zakura-early-cherry-blossom-february",
@@ -6377,7 +6626,8 @@
    "short": "Kawazu cherry blossom",
    "pick": "go on an evening, the trees are lit 18:00 to 21:00.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "KUROMON": {
   "url": "https://japanbystation.com/kuromon-market-osaka-worth-it",
@@ -6389,7 +6639,8 @@
     "The short version: Go Monday to Saturday before noon: many fishmongers close by 16:00–17:00 and on Sundays. Eat at the shop or in the free rest area.",
     "What's in it: Go Monday to Saturday before noon: many fishmongers close by 16:00–17:00 and on Sundays. Eat at the shop or in the free rest area."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "NIPPOMBASHI": {
   "url": "https://japanbystation.com/kuromon-market-osaka-worth-it",
@@ -6401,7 +6652,8 @@
     "The short version: Go Monday to Saturday before noon: many fishmongers close by 16:00–17:00 and on Sundays. Eat at the shop or in the free rest area.",
     "What's in it: Go Monday to Saturday before noon: many fishmongers close by 16:00–17:00 and on Sundays. Eat at the shop or in the free rest area."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KYOTOSAKURA": {
   "url": "https://japanbystation.com/kyoto-cherry-blossom-spots-by-station",
@@ -6449,7 +6701,8 @@
     "The short version: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road.",
     "What's in it: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "HARAJUKU": {
   "url": "https://japanbystation.com/meiji-jingu-harajuku-hours-how-long",
@@ -6461,7 +6714,8 @@
     "The short version: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road.",
     "What's in it: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TAKESHITA": {
   "url": "https://japanbystation.com/meiji-jingu-harajuku-hours-how-long",
@@ -6473,7 +6727,8 @@
     "The short version: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road.",
     "What's in it: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "NIJO": {
   "url": "https://japanbystation.com/nijo-castle-kyoto-hours-tickets",
@@ -6497,7 +6752,8 @@
     "The short version: The Okawa riverside 2 minutes from Sakuranomiya Station in the morning, Osaka Castle's Nishinomaru Garden at night, and the Mint's free, booked cherry tunnel a week later for the double blossoms.",
     "What's in it: The Okawa riverside 2 minutes from Sakuranomiya Station in the morning, Osaka Castle's Nishinomaru Garden at night, and the Mint's free, booked cherry tunnel a week later for the double blossoms."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KEMA": {
   "url": "https://japanbystation.com/osaka-cherry-blossom-spots-by-station",
@@ -6509,7 +6765,8 @@
     "The short version: The Okawa riverside 2 minutes from Sakuranomiya Station in the morning, Osaka Castle's Nishinomaru Garden at night, and the Mint's free, booked cherry tunnel a week later for the double blossoms.",
     "What's in it: The Okawa riverside 2 minutes from Sakuranomiya Station in the morning, Osaka Castle's Nishinomaru Garden at night, and the Mint's free, booked cherry tunnel a week later for the double blossoms."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "LIGHTSDRIVES": {
   "url": "https://japanbystation.com/osaka-winter-drives-cruise-ramen-lights",
@@ -6521,7 +6778,8 @@
     "The short version: A paddle-wheel cruise on Lake Biwa, Wakayama ramen with sushi already on the table, or a 200-metre tunnel of lights. Pick one for the day.",
     "What's in it: A paddle-wheel cruise on Lake Biwa, Wakayama ramen with sushi already on the table, or a 200-metre tunnel of lights. Pick one for the day."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "KIDSDRIVES": {
   "url": "https://japanbystation.com/osaka-winter-drives-with-kids",
@@ -6540,7 +6798,8 @@
     "If Hirakata is the one: you can get the park entry e-ticket in English before you go. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/yzv99Uz1"
-  }
+  },
+  "region": "osaka"
  },
  "SNOWLIGHT": {
   "url": "https://japanbystation.com/otaru-snow-light-path-2027",
@@ -6552,7 +6811,8 @@
     "The short version: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08.",
     "What's in it: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "YUKIAKARI": {
   "url": "https://japanbystation.com/otaru-snow-light-path-2027",
@@ -6564,7 +6824,8 @@
     "The short version: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08.",
     "What's in it: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08."
    ]
-  }
+  },
+  "region": "hokkaido"
  },
  "SHIBUYASKY": {
   "url": "https://japanbystation.com/shibuya-sky-tickets-sunset",
@@ -6588,7 +6849,8 @@
    "short": "Shibuya Sky",
    "pick": "book a slot before 15:00 online, it's ¥700 cheaper.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo"
  },
  "KITACA": {
   "url": "https://japanbystation.com/suica-in-hokkaido-where-it-works",
@@ -6612,7 +6874,8 @@
    "short": "Suica in Hokkaido",
    "pick": "Suica works around Sapporo and Otaru, but not to Furano or Niseko.",
    "label": "Where it works"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAPICA": {
   "url": "https://japanbystation.com/suica-in-hokkaido-where-it-works",
@@ -6636,7 +6899,8 @@
    "short": "Suica in Hokkaido",
    "pick": "Suica works around Sapporo and Otaru, but not to Furano or Niseko.",
    "label": "Where it works"
-  }
+  },
+  "region": "hokkaido"
  },
  "TOKYOSAKURA": {
   "url": "https://japanbystation.com/tokyo-cherry-blossom-spots-by-station",
@@ -6648,7 +6912,8 @@
     "The short version: Chidorigafuchi from Kudanshita Exit 2, Meguro River from Naka-Meguro, Shinjuku Gyoen (¥500, timed booking at peak), Ueno and Sumida Park: what each is best for, with 2026 dates.",
     "What's in it: Chidorigafuchi from Kudanshita Exit 2, Meguro River from Naka-Meguro, Shinjuku Gyoen (¥500, timed booking at peak), Ueno and Sumida Park: what each is best for, with 2026 dates."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CHIDORIGAFUCHI": {
   "url": "https://japanbystation.com/tokyo-cherry-blossom-spots-by-station",
@@ -6660,7 +6925,8 @@
     "The short version: Chidorigafuchi from Kudanshita Exit 2, Meguro River from Naka-Meguro, Shinjuku Gyoen (¥500, timed booking at peak), Ueno and Sumida Park: what each is best for, with 2026 dates.",
     "What's in it: Chidorigafuchi from Kudanshita Exit 2, Meguro River from Naka-Meguro, Shinjuku Gyoen (¥500, timed booking at peak), Ueno and Sumida Park: what each is best for, with 2026 dates."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "MEGURO": {
   "url": "https://japanbystation.com/tokyo-cherry-blossom-spots-by-station",
@@ -6672,7 +6938,8 @@
     "The short version: Chidorigafuchi from Kudanshita Exit 2, Meguro River from Naka-Meguro, Shinjuku Gyoen (¥500, timed booking at peak), Ueno and Sumida Park: what each is best for, with 2026 dates.",
     "What's in it: Chidorigafuchi from Kudanshita Exit 2, Meguro River from Naka-Meguro, Shinjuku Gyoen (¥500, timed booking at peak), Ueno and Sumida Park: what each is best for, with 2026 dates."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "YOZAKURA": {
   "url": "https://japanbystation.com/tokyo-night-sakura-illuminations",
@@ -6696,7 +6963,8 @@
    "short": "Tokyo night cherry blossom",
    "pick": "do the Meguro River first, its lanterns go off at eight.",
    "label": "Times and last trains"
-  }
+  },
+  "region": "tokyo"
  },
  "FUJIDRIVES": {
   "url": "https://japanbystation.com/tokyo-winter-drives-fuji-hakone-nikko",
@@ -6715,7 +6983,8 @@
     "If you'd rather not drive the Fuji day yourself: there are Mt Fuji day tours from Tokyo, book once the forecast looks clearer. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/JvSsmMdx"
-  }
+  },
+  "region": "tokyo"
  },
  "SUNSETDRIVES": {
   "url": "https://japanbystation.com/tokyo-winter-drives-kawagoe-atami-kamakura",
@@ -6727,7 +6996,8 @@
     "The short version: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day.",
     "What's in it: Snack through an old warehouse town, warm your feet at a free station footbath, or race the winter sunset by the sea. Pick one for the day."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "CHITOSE": {
   "url": "https://japanbystation.com/new-chitose-airport-to-sapporo",
@@ -6751,7 +7021,8 @@
    "short": "New Chitose Airport",
    "pick": "take the train if you have a Suica, it's the fastest way in.",
    "label": "Train, bus or car, compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "QUIETSAKURA": {
   "url": "https://japanbystation.com/cherry-blossom-japan-quiet-spots-no-crowds",
@@ -6780,7 +7051,8 @@
     "The short version: Exit 35 for Sunshine City, 20a for Chinatown, 4 for the lift. Ikebukuro's exits were renamed in 2019, so old maps and new signs disagree.",
     "What's in it: Exit 35 for Sunshine City, 20a for Chinatown, 4 for the lift. Ikebukuro's exits were renamed in 2019, so old maps and new signs disagree."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "OSAKAWEATHER": {
   "url": "https://japanbystation.com/osaka-winter-what-to-wear",
@@ -6797,7 +7069,8 @@
    "short": "Osaka winter clothes",
    "pick": "one coat you can open, plus a heat pack for after dark.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "OSAKACOAT": {
   "url": "https://japanbystation.com/osaka-winter-what-to-wear",
@@ -6814,7 +7087,8 @@
    "short": "Osaka winter clothes",
    "pick": "one coat you can open, plus a heat pack for after dark.",
    "label": "Full guide"
-  }
+  },
+  "region": "osaka"
  },
  "FUJICLIMB": {
   "url": "https://japanbystation.com/climb-mt-fuji-from-tokyo-gate-hut-gear",
@@ -6838,7 +7112,8 @@
    "short": "climbing Mt Fuji",
    "pick": "be through the gate before 14:00.",
    "label": "Full plan"
-  }
+  },
+  "region": "tokyo"
  },
  "CLIMBFUJI": {
   "url": "https://japanbystation.com/climb-mt-fuji-from-tokyo-gate-hut-gear",
@@ -6862,7 +7137,8 @@
    "short": "climbing Mt Fuji",
    "pick": "be through the gate before 14:00.",
    "label": "Full plan"
-  }
+  },
+  "region": "tokyo"
  },
  "YOSHIDATRAIL": {
   "url": "https://japanbystation.com/climb-mt-fuji-from-tokyo-gate-hut-gear",
@@ -6886,7 +7162,8 @@
    "short": "climbing Mt Fuji",
    "pick": "be through the gate before 14:00.",
    "label": "Full plan"
-  }
+  },
+  "region": "tokyo"
  },
  "LAVENDER": {
   "url": "https://japanbystation.com/furano-lavender-biei-blue-pond-from-sapporo",
@@ -6910,7 +7187,8 @@
    "short": "Furano lavender",
    "pick": "check last year's bloom dates before you book.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "FARMTOMITA": {
   "url": "https://japanbystation.com/furano-lavender-biei-blue-pond-from-sapporo",
@@ -6934,7 +7212,8 @@
    "short": "Furano lavender",
    "pick": "check last year's bloom dates before you book.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "FURANOSUMMER": {
   "url": "https://japanbystation.com/furano-lavender-biei-blue-pond-from-sapporo",
@@ -6958,7 +7237,8 @@
    "short": "Furano lavender",
    "pick": "check last year's bloom dates before you book.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDODAYS": {
   "url": "https://japanbystation.com/hokkaido-winter-3-5-or-7-days",
@@ -6996,7 +7276,8 @@
    "short": "Hokkaido in winter",
    "pick": "three days is Sapporo and Otaru, five adds two day trips.",
    "label": "Day by day"
-  }
+  },
+  "region": "hokkaido"
  },
  "FIRSTWINTER": {
   "url": "https://japanbystation.com/hokkaido-winter-3-5-or-7-days",
@@ -7034,7 +7315,8 @@
    "short": "Hokkaido in winter",
    "pick": "three days is Sapporo and Otaru, five adds two day trips.",
    "label": "Day by day"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOITINERARY": {
   "url": "https://japanbystation.com/hokkaido-winter-3-5-or-7-days",
@@ -7072,7 +7354,8 @@
    "short": "Hokkaido in winter",
    "pick": "three days is Sapporo and Otaru, five adds two day trips.",
    "label": "Day by day"
-  }
+  },
+  "region": "hokkaido"
  },
  "NOCAR": {
   "url": "https://japanbystation.com/hokkaido-without-a-car-in-winter",
@@ -7110,7 +7393,8 @@
    "short": "Hokkaido without a car",
    "pick": "use highway buses between cities, they're about half the train price.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "WITHOUTCAR": {
   "url": "https://japanbystation.com/hokkaido-without-a-car-in-winter",
@@ -7148,7 +7432,8 @@
    "short": "Hokkaido without a car",
    "pick": "use highway buses between cities, they're about half the train price.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "NODRIVING": {
   "url": "https://japanbystation.com/hokkaido-without-a-car-in-winter",
@@ -7186,7 +7471,8 @@
    "short": "Hokkaido without a car",
    "pick": "use highway buses between cities, they're about half the train price.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "JRPASS": {
   "url": "https://japanbystation.com/japan-rail-pass-when-it-pays",
@@ -7324,7 +7610,8 @@
    "short": "Mt Fuji one day",
    "pick": "do the red pagoda in the morning, the lake after lunch.",
    "label": "Full plan"
-  }
+  },
+  "region": "tokyo"
  },
  "MTFUJI": {
   "url": "https://japanbystation.com/mt-fuji-lake-kawaguchi-one-day-from-tokyo",
@@ -7348,7 +7635,8 @@
    "short": "Mt Fuji one day",
    "pick": "do the red pagoda in the morning, the lake after lunch.",
    "label": "Full plan"
-  }
+  },
+  "region": "tokyo"
  },
  "KAWAGUCHIKO": {
   "url": "https://japanbystation.com/mt-fuji-lake-kawaguchi-one-day-from-tokyo",
@@ -7372,7 +7660,8 @@
    "short": "Mt Fuji one day",
    "pick": "do the red pagoda in the morning, the lake after lunch.",
    "label": "Full plan"
-  }
+  },
+  "region": "tokyo"
  },
  "FLYHOME": {
   "url": "https://japanbystation.com/new-chitose-airport-before-your-flight-home",
@@ -7396,7 +7685,8 @@
    "short": "New Chitose before your flight",
    "pick": "buy your sweets on the 2nd floor before security.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "CTSHOME": {
   "url": "https://japanbystation.com/new-chitose-airport-before-your-flight-home",
@@ -7420,7 +7710,8 @@
    "short": "New Chitose before your flight",
    "pick": "buy your sweets on the 2nd floor before security.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "TOKAEBISU": {
   "url": "https://japanbystation.com/osaka-in-january-2027",
@@ -7432,7 +7723,8 @@
     "The short version: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
     "What's in it: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "OSAKAJANUARY": {
   "url": "https://japanbystation.com/osaka-in-january-2027",
@@ -7444,7 +7736,8 @@
     "The short version: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
     "What's in it: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "HATSUBASHO": {
   "url": "https://japanbystation.com/tokyo-in-january-2027",
@@ -7456,7 +7749,8 @@
     "The short version: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
     "What's in it: The sunniest month, sumo from the 10th to the 24th, and which days things are shut."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "TOKYOJANUARY": {
   "url": "https://japanbystation.com/tokyo-in-january-2027",
@@ -7468,7 +7762,8 @@
     "The short version: The sunniest month, sumo from the 10th to the 24th, and which days things are shut.",
     "What's in it: The sunniest month, sumo from the 10th to the 24th, and which days things are shut."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "FLYSAPPORO": {
   "url": "https://japanbystation.com/tokyo-to-sapporo-plane-or-train",
@@ -7492,7 +7787,8 @@
    "short": "Tokyo to Sapporo",
    "pick": "fly, and keep a spare day in winter.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "TOKYOSAPPORO": {
   "url": "https://japanbystation.com/tokyo-to-sapporo-plane-or-train",
@@ -7516,7 +7812,8 @@
    "short": "Tokyo to Sapporo",
    "pick": "fly, and keep a spare day in winter.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "PLANEORTRAIN": {
   "url": "https://japanbystation.com/tokyo-to-sapporo-plane-or-train",
@@ -7540,7 +7837,8 @@
    "short": "Tokyo to Sapporo",
    "pick": "fly, and keep a spare day in winter.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOSUMMER": {
   "url": "https://japanbystation.com/hokkaido-in-summer-june-july-or-august",
@@ -7564,7 +7862,8 @@
    "short": "Hokkaido in summer",
    "pick": "come in July if lavender is the point.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOJUNE": {
   "url": "https://japanbystation.com/hokkaido-in-summer-june-july-or-august",
@@ -7588,7 +7887,8 @@
    "short": "Hokkaido in summer",
    "pick": "come in July if lavender is the point.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOJULY": {
   "url": "https://japanbystation.com/hokkaido-in-summer-june-july-or-august",
@@ -7612,7 +7912,8 @@
    "short": "Hokkaido in summer",
    "pick": "come in July if lavender is the point.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "HOKKAIDOAUGUST": {
   "url": "https://japanbystation.com/hokkaido-in-summer-june-july-or-august",
@@ -7636,7 +7937,8 @@
    "short": "Hokkaido in summer",
    "pick": "come in July if lavender is the point.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "WINTERFESTIVAL": {
   "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
@@ -7674,7 +7976,8 @@
    "short": "Hokkaido winter festivals",
    "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
    "label": "9 festivals compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "ICEFESTIVAL": {
   "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
@@ -7712,7 +8015,8 @@
    "short": "Hokkaido winter festivals",
    "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
    "label": "9 festivals compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "ASAHIKAWAFESTIVAL": {
   "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
@@ -7750,7 +8054,8 @@
    "short": "Hokkaido winter festivals",
    "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
    "label": "9 festivals compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "WINTERFEST": {
   "url": "https://japanbystation.com/hokkaido-winter-festivals-2027",
@@ -7788,7 +8093,8 @@
    "short": "Hokkaido winter festivals",
    "pick": "do Lake Shikotsu on a weekday, it's a third of the weekend price.",
    "label": "9 festivals compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "ICEFISH": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -7812,7 +8118,8 @@
    "short": "ice fishing near Sapporo",
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "ICEFISHING": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -7836,7 +8143,8 @@
    "short": "ice fishing near Sapporo",
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "WAKASAGI": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -7860,7 +8168,8 @@
    "short": "ice fishing near Sapporo",
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "SMELT": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -7884,7 +8193,8 @@
    "short": "ice fishing near Sapporo",
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "FISHING": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -7908,7 +8218,8 @@
    "short": "ice fishing near Sapporo",
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "OSAKAFEBRUARY": {
   "url": "https://japanbystation.com/osaka-in-february-2027",
@@ -7920,7 +8231,8 @@
     "The short version: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
     "What's in it: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "OSAKAPLUM": {
   "url": "https://japanbystation.com/osaka-in-february-2027",
@@ -7932,7 +8244,8 @@
     "The short version: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
     "What's in it: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "EHOMAKI": {
   "url": "https://japanbystation.com/osaka-in-february-2027",
@@ -7944,7 +8257,8 @@
     "The short version: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th.",
     "What's in it: Plum from mid-month, 1,000 people eating sushi in silence on the 3rd, and a marathon that shuts the centre on the 28th."
    ]
-  }
+  },
+  "region": "osaka"
  },
  "SAPPOROHALFDAY": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -7968,7 +8282,8 @@
    "short": "Sapporo half day",
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "SKIJUMP": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -7992,7 +8307,8 @@
    "short": "Sapporo half day",
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "OKURAYAMA": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -8016,7 +8332,8 @@
    "short": "Sapporo half day",
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "HORSESLEIGH": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -8040,7 +8357,8 @@
    "short": "Sapporo half day",
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "NAKAJIMAPARK": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -8064,7 +8382,8 @@
    "short": "Sapporo half day",
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
-  }
+  },
+  "region": "hokkaido"
  },
  "ODORIBEER": {
   "url": "https://japanbystation.com/sapporo-odori-beer-garden-summer",
@@ -8088,7 +8407,8 @@
    "short": "Sapporo beer garden",
    "pick": "go on a weekday afternoon, you get a table and the cheaper beers.",
    "label": "Block by block"
-  }
+  },
+  "region": "hokkaido"
  },
  "BEERGARDEN": {
   "url": "https://japanbystation.com/sapporo-odori-beer-garden-summer",
@@ -8112,7 +8432,8 @@
    "short": "Sapporo beer garden",
    "pick": "go on a weekday afternoon, you get a table and the cheaper beers.",
    "label": "Block by block"
-  }
+  },
+  "region": "hokkaido"
  },
  "SAPPOROSUMMER": {
   "url": "https://japanbystation.com/sapporo-odori-beer-garden-summer",
@@ -8136,7 +8457,8 @@
    "short": "Sapporo beer garden",
    "pick": "go on a weekday afternoon, you get a table and the cheaper beers.",
    "label": "Block by block"
-  }
+  },
+  "region": "hokkaido"
  },
  "SNOWFESTIVAL": {
   "url": "https://japanbystation.com/sapporo-snow-festival-2027",
@@ -8174,7 +8496,8 @@
    "short": "Sapporo Snow Festival",
    "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "YUKIMATSURI": {
   "url": "https://japanbystation.com/sapporo-snow-festival-2027",
@@ -8212,7 +8535,8 @@
    "short": "Sapporo Snow Festival",
    "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "GARAKU": {
   "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
@@ -8236,7 +8560,8 @@
    "short": "Sapporo soup curry",
    "pick": "go at about half past five, the first rush is already seated.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SUAGE": {
   "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
@@ -8260,7 +8585,8 @@
    "short": "Sapporo soup curry",
    "pick": "go at about half past five, the first rush is already seated.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "CURRYSOUP": {
   "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
@@ -8284,7 +8610,8 @@
    "short": "Sapporo soup curry",
    "pick": "go at about half past five, the first rush is already seated.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "SOUPCURRYGUIDE": {
   "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
@@ -8308,7 +8635,8 @@
    "short": "Sapporo soup curry",
    "pick": "go at about half past five, the first rush is already seated.",
    "label": "Full guide"
-  }
+  },
+  "region": "hokkaido"
  },
  "TOKYOFEBRUARY": {
   "url": "https://japanbystation.com/tokyo-in-february-2027",
@@ -8320,7 +8648,8 @@
     "The short version: Ten Februaries of real weather, four plum spots with dates, and the two holidays to plan around.",
     "What's in it: Ten Februaries of real weather, four plum spots with dates, and the two holidays to plan around."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "PLUM": {
   "url": "https://japanbystation.com/tokyo-in-february-2027",
@@ -8332,7 +8661,8 @@
     "The short version: Ten Februaries of real weather, four plum spots with dates, and the two holidays to plan around.",
     "What's in it: Ten Februaries of real weather, four plum spots with dates, and the two holidays to plan around."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "UMEMATSURI": {
   "url": "https://japanbystation.com/tokyo-in-february-2027",
@@ -8344,7 +8674,8 @@
     "The short version: Ten Februaries of real weather, four plum spots with dates, and the two holidays to plan around.",
     "What's in it: Ten Februaries of real weather, four plum spots with dates, and the two holidays to plan around."
    ]
-  }
+  },
+  "region": "tokyo"
  },
  "YOSHINO": {
   "url": "https://japanbystation.com/yoshino-and-nara-park-cherry-blossom",
@@ -8380,7 +8711,9 @@
    "short": "where to stay in Tokyo",
    "pick": "pick your base by the day trips you plan.",
    "label": "Full guide"
-  }
+  },
+  "region": "tokyo",
+  "hub": 1
  },
  "HOKKAIDO": {
   "url": "https://japanbystation.com/sapporo-winter-things-i-wish-i-knew",
@@ -8404,7 +8737,9 @@
    "short": "Sapporo winter tips",
    "pick": "get cheap shoe spikes from a convenience store on day one.",
    "label": "All 7 tips"
-  }
+  },
+  "region": "hokkaido",
+  "hub": 1
  },
  "NARA": {
   "url": "https://japanbystation.com/nara-day-trip-or-one-night",
