@@ -1743,6 +1743,13 @@ for _k,(_sh,_pk,_lb2) in _picks.items():
 _dmurl={v["url"]:v["dm"] for v in _kw.values() if isinstance(v,dict) and v.get("dm")}
 for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and not _v.get("dm") and _v.get("url") in _dmurl: _kw[_k]=dict(_v,dm=_dmurl[_v["url"]])
+# Ling 18 Dec 00:02: Discover test in DMs. Each guide keyword carries its Discover region (only Hokkaido/Osaka/Tokyo exist).
+_REGC={"Hokkaido":"hokkaido","Osaka":"osaka","Tokyo":"tokyo"}
+_cityof={"https://japanbystation.com/"+g["slug"][:-5]:g.get("city","") for g in ALLG}
+for _k,_v in list(_kw.items()):
+    if isinstance(_v,dict) and _REGC.get(_cityof.get(_v.get("url"),"")): _kw[_k]=dict(_v,region=_REGC[_cityof[_v["url"]]])
+for _k,_r in (("TOKYO","tokyo"),("HOKKAIDO","hokkaido"),("OSAKA","osaka")):
+    if _k in _kw: _kw[_k]=dict(_kw[_k],region=_r,hub=1)
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
