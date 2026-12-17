@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "format": "daytrip",
+ "slug": "otaru-candle-festival-one-evening",
+ "keyword": "SNOWLIGHT",
+ "guide": "otaru-snow-light-path-2027",
+ "emph": [
+  "candle",
+  "railway",
+  "dinner",
+  "free"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo",
+  "Hokkaido",
+  "Asakusa"
+ ],
+ "promise": "Otaru Snow Light Path, one evening from Sapporo: 6-13 Feb 2027, 17:00-21:00, free; leave at 16:00 (41 min, ¥800); start at the old Temiya railway line, then the canal (floating candles, message candle ¥100 in 2026); last train 23:08; new Port Square venue with food trucks.",
+ "hook": {
+  "tag": "OTARU, 6–13 FEBRUARY",
+  "lines": [
+   "Otaru in February?",
+   "3 candle festival",
+   "tips"
+  ]
+ },
+ "cover": {
+  "title": "Otaru in February?|3 tips for the|[candle festival]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sun",
+  "clip": "sl_k1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sl_canal.mp4"
+    ],
+    [
+     "sl_k1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Otaru in February? Three candle festival tips.",
+     "Otaru in February? 3 candle festival tips."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sl_stn.jpg"
+    ],
+    [
+     "sl_train.mp4"
+    ],
+    [
+     "sl_2013.jpg"
+    ],
+    [
+     "sl_k2.jpg"
+    ],
+    [
+     "sl_street.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: take the train at four.",
+     "One: take the train at four."
+    ],
+    [
+     "From Sapporo it's forty-one minutes and eight hundred yen.",
+     "From Sapporo it's 41 minutes and ¥800."
+    ],
+    [
+     "The candles burn from five to nine in the evening, from the sixth to the thirteenth of February. And it's free.",
+     "The candles burn from 5 to 9 in the evening, from 6 to 13 February. And it's free."
+    ],
+    [
+     "Don't drive. The festival has no parking.",
+     "Don't drive. The festival has no parking."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Train at 4 pm",
+    "small": "41 min from Sapporo, ¥800"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sl_tem1.jpg"
+    ],
+    [
+     "sl_2013b.jpg"
+    ],
+    [
+     "sl_key.jpg"
+    ],
+    [
+     "sl_k0.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: start at the old railway line.",
+     "Two: start at the old railway line."
+    ],
+    [
+     "From five o'clock, candles and snow lanterns light up the tracks.",
+     "From 5 o'clock, candles and snow lanterns light up the tracks."
+    ],
+    [
+     "Then walk to the canal, where candles float on the water in glass balls.",
+     "Then walk to the canal, where candles float on the water in glass balls."
+    ],
+    [
+     "Last February, you could write a message and add your own candle for a hundred yen.",
+     "Last February, you could write a message and add your own candle for ¥100."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Old railway, then canal",
+    "small": "candles from 5 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sl_fish.mp4"
+    ],
+    [
+     "sl_night.jpg"
+    ],
+    [
+     "sl_ramen.mp4"
+    ],
+    [
+     "sl_boots.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: stay for dinner in Otaru.",
+     "Three: stay for dinner in Otaru."
+    ],
+    [
+     "The last train back leaves at eleven oh eight, so there's no rush.",
+     "The last train back leaves at 23:08, so there's no rush."
+    ],
+    [
+     "New this time: food trucks at Otaru Port Square, for something hot between the candles.",
+     "New this time: food trucks at Otaru Port Square, for something hot between the candles."
+    ],
+    [
+     "Wear shoes with grip. After dark, the paths are packed snow and ice.",
+     "Wear shoes with grip. After dark, the paths are packed snow and ice."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Stay for dinner",
+    "small": "last train back 23:08"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sl_k3.jpg"
+    ],
+    [
+     "sl_canal2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Otaru festival guide.",
+     "Comment DM for our full Otaru festival guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru in February? 3 tips for the candle festival 🕯️❄️\nOtaru Snow Light Path · 6–13 February 2027 · 17:00–21:00 · free\n\n1️⃣ Take the train at about 4 pm\n41 minutes from Sapporo, ¥800. You'll be there when the candles are lit at 17:00. There's no festival parking, so don't drive.\n\n2️⃣ Old railway first, then the canal\nStart at the old Temiya Line, then walk to the canal, where candles float on the water in glass balls. Message candles were ¥100 near Asakusabashi bridge in 2026.\n\n3️⃣ Stay for dinner\nLast train back to Sapporo: 23:08. New in 2027: food trucks at Otaru Port Square. Wear shoes with grip, the paths are icy after dark.\n\n💬 Comment DM and we'll send you our full festival guide (all five venues, an hour-by-hour evening, how to fit it with the Sapporo Snow Festival).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (food and walking clips: illustrative). 📷 Photos from earlier festivals and winters via Wikimedia Commons: 欅, t-konno (CC BY-SA 3.0), bryan... (CC BY-SA 2.0), Toomore Chiang, inunami (CC BY 2.0).\n\n#Otaru #Hokkaido #Sapporo #JapanWinter #JapanInFebruary"
+}

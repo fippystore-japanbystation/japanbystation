@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "format": "gohere",
+ "slug": "sapporo-one-extra-day-3-places",
+ "keyword": "ASAHIKAWA",
+ "guide": "sapporo-extra-day-otaru-jozankei-asahikawa",
+ "emph": [
+  "Jozankei",
+  "Otaru",
+  "Asahikawa",
+  "zoo"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Jozankei",
+  "Hoheikyo",
+  "Otaru",
+  "Asahikawa",
+  "Hokkaido"
+ ],
+ "promise": "From Sapporo, one extra day: Jozankei/Hoheikyo onsen (60 min bus, ¥1,460 online, book by 17:00 the day before, bath ¥1,300), Otaru (41 min, ¥800, last train 23:08), Asahikawa zoo (train 85 min ¥5,440 or bus ~2 h ¥2,500, zoo 10:30-15:30, closed 30 Dec-1 Jan).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "One extra day",
+   "in Sapporo?",
+   "3 places to go"
+  ]
+ },
+ "cover": {
+  "title": "One extra day|in Sapporo?|[3 places to go]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "mint",
+  "clip": "xd_city2.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "xd_city1.mp4"
+    ],
+    [
+     "xd_street.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One extra day in Sapporo? Three places to go.",
+     "One extra day in Sapporo? 3 places to go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "xd_j02.jpg"
+    ],
+    [
+     "xd_j09.jpg"
+    ],
+    [
+     "xd_road.mp4"
+    ],
+    [
+     "xd_hoh.jpg"
+    ],
+    [
+     "xd_j07.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Jozankei, for a hot spring.",
+     "One: Jozankei, for a hot spring."
+    ],
+    [
+     "It's one hour by bus, and fourteen hundred sixty yen if you pay online.",
+     "It's 1 hour by bus, and ¥1,460 if you pay online."
+    ],
+    [
+     "Ride to the last stop, Hoheikyo, for big outdoor baths. Entry is thirteen hundred yen.",
+     "Ride to the last stop, Hoheikyo, for big outdoor baths. Entry is ¥1,300."
+    ],
+    [
+     "Book the bus by five p.m. the day before. It can be full on the day.",
+     "Book the bus by 5 pm the day before. It can be full on the day."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Jozankei hot springs",
+    "small": "1 hour by bus, ¥1,460"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sl_stn.jpg"
+    ],
+    [
+     "xd_canal.mp4"
+    ],
+    [
+     "xd_snowcanal.jpg"
+    ],
+    [
+     "xd_lamps.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Otaru, for an easy day.",
+     "Two: Otaru, for an easy day."
+    ],
+    [
+     "It's forty-one minutes by train and eight hundred yen. You don't need to book.",
+     "It's 41 minutes by train and ¥800. You don't need to book."
+    ],
+    [
+     "Go after lunch, and stay until the canal lamps come on at dusk.",
+     "Go after lunch, and stay until the canal lamps come on at dusk."
+    ],
+    [
+     "The last train back leaves after eleven at night, so you have time for dinner.",
+     "The last train back leaves after 11 pm, so you have time for dinner."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Otaru canal town",
+    "small": "41 min by train, ¥800"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "xd_fox.jpg"
+    ],
+    [
+     "xd_lilac.jpg"
+    ],
+    [
+     "xd_road2.mp4"
+    ],
+    [
+     "xd_pb.jpg"
+    ],
+    [
+     "xd_pb3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Asahikawa, for the winter zoo.",
+     "Three: Asahikawa, for the winter zoo."
+    ],
+    [
+     "The train takes eighty-five minutes and costs fifty-four hundred yen one way. The bus takes two hours and costs twenty-five hundred.",
+     "The train takes 85 minutes and costs ¥5,440 one way. The bus takes 2 hours and costs ¥2,500."
+    ],
+    [
+     "Leave by eight, because the zoo is only open from ten thirty to three thirty.",
+     "Leave by 8:00, because the zoo is only open from 10:30 to 15:30."
+    ],
+    [
+     "It's closed from the thirtieth of December to the first of January.",
+     "It's closed from 30 December to 1 January."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Asahikawa's winter zoo",
+    "small": "open 10:30–15:30"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "xd_city2.mp4"
+    ],
+    [
+     "xd_j11.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo day trip guide.",
+     "Comment DM for our full Sapporo day trip guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "One extra day in Sapporo? 3 places to go ♨️🚆❄️\nHokkaido this winter\n\n1️⃣ Jozankei, for a hot spring\nDirect bus from Sapporo Station, about 1 hour: ¥1,700, or ¥1,460 booked and paid online. Last stop Hoheikyo has big outdoor baths, ¥1,300. Book the bus by 17:00 the day before.\n\n2️⃣ Otaru, for an easy day\n41 minutes by train, ¥800, no booking. Go after lunch and stay for the canal lamps at dusk. Last train back 23:08.\n\n3️⃣ Asahikawa, for the winter zoo\nTrain 85 minutes, ¥5,440 one way. Highway bus about 2 hours, ¥2,500. Then 40 minutes on the zoo bus (¥670). Zoo ¥1,000, open 10:30–15:30, closed 30 December to 1 January.\n\n💬 Comment DM and we'll send you our full comparison (what each day costs in total, an hour-by-hour plan, who each one suits).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: MIKI Yoshihito, Toomore Chiang (CC BY 2.0), Soica2001 (public domain; Hoheikyo bath in summer), senryuto (CC BY 3.0), 欅 (CC BY-SA 3.0), Takeshi Aida, Haha169, Rogerchang1133 (CC BY-SA 4.0).\n\n#Sapporo #Hokkaido #Otaru #JapanWinter #SapporoTrip"
+}

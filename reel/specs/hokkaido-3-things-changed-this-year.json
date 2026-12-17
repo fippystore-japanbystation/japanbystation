@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "format": "list",
+ "slug": "hokkaido-3-things-changed-this-year",
+ "keyword": "HOKKAIDONEW",
+ "guide": "hokkaido-what-changed-this-winter",
+ "emph": [
+  "booking",
+  "passport",
+  "before",
+  "taxes"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo",
+  "Asahikawa",
+  "Hakodate",
+  "Suica",
+  "Chitose"
+ ],
+ "promise": "Hokkaido, what changed in 2026: all JR Hokkaido limited expresses reserved-only since 14 March (full = same price, may stand; e-ticket to Asahikawa since 1 Dec), tax-free refund after a customs kiosk at New Chitose international 3F before bag drop (since 1 Nov), Sapporo hotel tax ¥300 pp/night and ¥3,000 departure tax.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Going to Hokkaido?",
+   "3 things changed",
+   "this year"
+  ]
+ },
+ "cover": {
+  "title": "Going to Hokkaido?|3 things [changed]|this year",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "hc_hokuto.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "xd_train.mp4"
+    ],
+    [
+     "hc_wing.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Hokkaido? Three things changed this year.",
+     "Going to Hokkaido? 3 things changed this year."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hc_hokuto2.jpg"
+    ],
+    [
+     "hc_inside.jpg"
+    ],
+    [
+     "hc_lilac.jpg"
+    ],
+    [
+     "hc_tix.jpg"
+    ],
+    [
+     "hc_gate.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: every express train needs a booking.",
+     "One: every express train needs a booking."
+    ],
+    [
+     "Since March, all seats are reserved, also from Sapporo to Asahikawa and Hakodate.",
+     "Since March, all seats are reserved, also from Sapporo to Asahikawa and Hakodate."
+    ],
+    [
+     "If the train is full, you pay the same price and may have to stand. So book the day before.",
+     "If the train is full, you pay the same price and may have to stand. So book the day before."
+    ],
+    [
+     "For Asahikawa, you can now buy online and just tap in with your Suica.",
+     "For Asahikawa, you can now buy online and just tap in with your Suica."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Express trains: book a seat",
+    "small": "Otaru + airport trains: no need"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hc_shop.mp4"
+    ],
+    [
+     "hc_pay.mp4"
+    ],
+    [
+     "hc_bag.mp4"
+    ],
+    [
+     "hc_intl.jpg"
+    ],
+    [
+     "hc_shop2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: tax-free works at the airport now.",
+     "Two: tax-free works at the airport now."
+    ],
+    [
+     "You pay the full price in the shop, and the tax comes back later.",
+     "You pay the full price in the shop, and the tax comes back later."
+    ],
+    [
+     "At New Chitose, scan your passport at the machine in the international terminal, third floor.",
+     "At New Chitose, scan your passport at the machine in the international terminal, 3rd floor."
+    ],
+    [
+     "Do it before you check in your bags. Customs may want to see your shopping.",
+     "Do it before you check in your bags. Customs may want to see your shopping."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tax-free: airport first",
+    "small": "before you check in your bags"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hc_city.mp4"
+    ],
+    [
+     "hc_hotel.jpg"
+    ],
+    [
+     "hc_intlout.jpg"
+    ],
+    [
+     "hc_wing2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: plan for two small taxes.",
+     "Three: plan for two small taxes."
+    ],
+    [
+     "Sapporo hotels add three hundred yen per person, per night. Expensive rooms pay more.",
+     "Sapporo hotels add ¥300 per person, per night. Expensive rooms pay more."
+    ],
+    [
+     "And leaving Japan now costs three thousand yen. It was one thousand.",
+     "And leaving Japan now costs ¥3,000. It was ¥1,000."
+    ],
+    [
+     "That one is usually in your flight ticket already.",
+     "That one is usually in your flight ticket already."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Two taxes to plan for",
+    "small": "hotel ¥300 · leaving Japan ¥3,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "xd_city2.mp4"
+    ],
+    [
+     "hc_kamui.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido guide.",
+     "Comment DM for our full Hokkaido guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Going to Hokkaido? 3 things changed this year ❄️🚆\nHokkaido this winter\n\n1️⃣ Every express train needs a booking\nSince 14 March, all JR Hokkaido express trains are reserved seats only (Asahikawa, Hakodate, Noboribetsu). If it's full, you pay the same and may stand. For Asahikawa you can now buy an e-ticket online and tap in with Suica. The trains to Otaru and the airport don't need a booking.\n\n2️⃣ Tax-free works at the airport now\nSince 1 November you pay the full price in the shop (¥5,000 or more, with your passport). At New Chitose, scan your passport at the kiosk on the 3rd floor of the international terminal, before you check in your bags. Keep food and cosmetics unopened.\n\n3️⃣ Two taxes to plan for\nSapporo hotels: ¥300 per person per night, ¥400 from ¥20,000 and ¥1,000 from ¥50,000. Leaving Japan: ¥3,000, usually in your air ticket.\n\n💬 Comment DM and we'll send you our full guide to what changed (hotel tax town by town, flying home through Tokyo, what a couple pays in total).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (shop and suitcase clips: illustrative). 📷 Photos via Wikimedia Commons: Takeshi Aida, Olegushka, Mister0124, Yamabato, スミス1919 (CC BY-SA 4.0), 掬茶, Avalokiteshvara01 (CC BY 4.0), 欅 (CC BY-SA 3.0), MIKI Yoshihito (CC BY 2.0).\n\n#Hokkaido #Sapporo #JapanTravel #JapanWinter #NewChitose"
+}

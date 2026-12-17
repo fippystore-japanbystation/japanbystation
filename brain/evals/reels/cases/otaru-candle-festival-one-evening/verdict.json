@@ -1,0 +1,20 @@
+{
+ "slug": "otaru-candle-festival-one-evening",
+ "spec": "reel/specs/otaru-candle-festival-one-evening.json",
+ "video": "reel/out/otaru-candle-festival-one-evening.mp4",
+ "why_in_set": "v3 run 18 Dec ~04:00 MYT: day-trip slot, MAKE NEXT #2. Page adds five venues, Snow Festival overlap, hour-by-hour evening, Tenguyama.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "photos of earlier festivals, the Temiya Line, Otaru Station; food and walking clips illustrative and labelled"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "organiser's page read 17 Dec 2026 (dates, hours, new venue); Jorudan train times 14 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant, back-turned or blurred figures"
+  }
+ }
+}
