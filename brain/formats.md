@@ -33,15 +33,15 @@ only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROP
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
 | format | latest numbers | updated |
 |---|---|---|
-| list | first-timer decisions 2,368 views · 13.7 s watch · 4.0 comments/1k (n 9) | 16 Dec 21:23 |
-| daytrip | Hokkaido 2,593 · 12.6 s · 2.5/1k (n 11); outside Hokkaido (sights + day trips) 1,153 · 9.2 s · 0.0/1k (n 6) | 16 Dec 21:23 |
-| transport | 1,546 · 10.9 s · 2.6/1k (n 12; New Chitose 17.9k is most of it, under 3.5 days old only 1.0/1k) | 16 Dec 21:23 |
-| contrast | old split (Nov–Dec): Kuromon 1,440 reach · 39 saves · 14 shares; Kiyomizu 255; Shibuya Sky FB 2,025 views (n 3); v3 version: none posted; 1 spec made (first-hokkaido-winter-dont-plan-it-like-this), not queued at 21:22 | 16 Dec 21:23 |
-| gohere | v3: none posted yet; tokyo-one-free-day and osaka-one-free-day waiting | 16 Dec 21:23 |
-| food | food 2,258 · 12.7 s · 1.2/1k (n 4); practical 1,792 · 11.5 s · 1.4/1k (n 5) | 16 Dec 21:23 |
-| spring | none posted; 1 spec made (cherry-blossom-2027-3-dates), not queued at 21:22 | 16 Dec 21:23 |
-| summer | none posted; 1 spec made (furano-lavender-day-from-sapporo), not queued at 21:22 | 16 Dec 21:23 |
-| len30 | 3 of 3 made and waiting, 0 posted | 16 Dec 21:23 |
+| list | decisions/which ticket 2,425 views · 14.8 s · 4.1/1k · 60 DMs (n 10); newest Suica in Hokkaido 2,582 in 12 h, 7 DMs | 17 Dec 13:25 |
+| daytrip | Hokkaido 2,597 · 12.2 s · 2.4/1k · 57 DMs (n 15); outside Hokkaido 1,014 · 9 s · 0.0/1k · 0 DMs (n 9) | 17 Dec 13:25 |
+| transport | 1,521 · 11.4 s · 2.5/1k · 42 DMs, New Chitose 33 of them (n 12) | 17 Dec 13:25 |
+| contrast | old split (Nov–Dec): Kuromon 1,440 reach · 39 saves · 14 shares; Kiyomizu 255; Shibuya Sky FB 2,025 views (n 3); v3: first one 454 views at 2.5 h, 10.2 s (too young), quiet-sakura swaps waiting | 17 Dec 13:25 |
+| gohere | v3: Osaka 189 at 9 h (5.6 s), Tokyo 184 at 4.2 h (8.6 s): weak start, <12 h; Sapporo half day waiting | 17 Dec 13:25 |
+| food | food 1,405 · 11.4 s · 1.3/1k · 7 DMs (n 7); practical 2,308 · 13 s · 1.5/1k · 10 DMs (n 5) | 17 Dec 13:25 |
+| spring | dates 298 at 10.6 h (6.1 s, 1 DM), Kawazu 141 at 0.9 h: too young; 2 waiting | 17 Dec 13:25 |
+| summer | lavender 276 at 5.8 h (4.7 s): too young; Fuji climb + June/July/August waiting | 17 Dec 13:25 |
+| len30 | 2 of 3 posted: Rail Pass (43 s) 496 at 16 h, 20 % watched; Osaka free day (37 s) 189 at 9 h, 15 %; 50–60 s at 12–36 h: 1,388, ~23 % | 17 Dec 13:25 |
 
 ## Opening speed log
 - 16 Dec 20:40: winners reach point 1 at ~3 s (hook 9 words); 16 Dec Reels ~4 s (10–12 words, empty pills) with lower watch time. Rule: hook ≤ 9 words (grader Q10/Q16). 12 of 14 waiting Reels re-cut.
