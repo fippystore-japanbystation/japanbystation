@@ -1,0 +1,11 @@
+/discover/hokkaido/* /discover/#/dest/hokkaido 302
+/discover/hokkaido /discover/#/dest/hokkaido 302
+/discover/sapporo /discover/#/dest/sapporo 302
+/discover/otaru /discover/#/dest/otaru 302
+/discover/hakodate /discover/#/dest/hakodate 302
+/guides/:slug /:slug 301
+/guides/:slug.html /:slug.html 301
+/hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301
+/hakone-ropeway-closed-plan-b.html /gora-to-lake-ashi-bus-or-ropeway.html 301
+/park-hyatt-niseko-vs-hilton-niseko-village /park-hyatt-niseko-hanazono-ski-stay 301
+/park-hyatt-niseko-vs-hilton-niseko-village.html /park-hyatt-niseko-hanazono-ski-stay.html 301
