@@ -870,7 +870,7 @@ function guide(slug) {
 // ---------- DATA REPORT (live numbers for reviewers) ----------
 let REP = null;
 async function dataPage() {
-  if (!REP) REP = await fetch("report.json?v=12").then(r => r.json());
+  if (!REP) REP = await fetch("report.json?v=13").then(r => r.json());
   const P = D.places, n = f => P.filter(f).length;
   const kinds = {}; P.forEach(p => kinds[p.kind] = (kinds[p.kind] || 0) + 1);
   const resolved = REP.cands.filter(c => c.cls === "existing alias" || c.cls === "added this round" || c.cls === "part of an existing place").length;
@@ -1134,6 +1134,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=12").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=13").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
