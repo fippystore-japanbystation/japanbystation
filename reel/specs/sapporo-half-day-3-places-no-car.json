@@ -1,0 +1,222 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "format": "gohere",
+ "slug": "sapporo-half-day-3-places-no-car",
+ "keyword": "SAPPOROHALFDAY",
+ "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "Olympic",
+  "250",
+  "horse sleigh",
+  "beginners"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Okurayama",
+  "Nakajima",
+  "Hokkaido"
+ ],
+ "promise": "Half a day in Sapporo, three places without a car: Okurayama ski jump (lift + museum Y1,370, no lift on competition days), horse sleigh at the Historical Village (Y250 cash, weekends/holidays with snow, 9 per ride, tickets from 9:00), Nakajima Park cross-country skiing (from 4 Jan 2027, 200 m flat loop, Y1,500 for visitors, to 20:00 23 Jan-7 Feb).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Half a day",
+   "in Sapporo?",
+   "3 places to go"
+  ]
+ },
+ "cover": {
+  "title": "Half a day|in Sapporo?|[go here]",
+  "clip": "ok_tower.jpg",
+  "t": 0,
+  "color": "sky",
+  "category": "HOKKAIDO THIS WINTER"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hd_redbrick.mp4"
+    ],
+    [
+     "ok_2011.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Half a day in Sapporo? Three places to go.",
+     "Half a day in Sapporo? 3 places to go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ok_tower.jpg"
+    ],
+    [
+     "hd_lift.mp4"
+    ],
+    [
+     "ok_view.jpg"
+    ],
+    [
+     "ok_mus.jpg"
+    ],
+    [
+     "hd_bob.mp4"
+    ],
+    [
+     "ok_jap.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: ride up the Olympic ski jump.",
+     "One: ride up the Olympic ski jump."
+    ],
+    [
+     "A chairlift takes you to the top of Okurayama, and you look down at the whole city.",
+     "A chairlift takes you to the top of Okurayama, and you look down at the whole city."
+    ],
+    [
+     "Lift and museum together are thirteen hundred seventy yen. In the museum, you can try a jump and a bobsled on simulators.",
+     "Lift and museum together are ¥1,370. In the museum, you can try a jump and a bobsled on simulators."
+    ],
+    [
+     "The lift stops on competition days, so check the website that morning.",
+     "The lift stops on competition days, so check the website that morning."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Olympic ski jump",
+    "small": "lift + museum ¥1,370"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hv_2023.jpg"
+    ],
+    [
+     "hd_sleigh.mp4"
+    ],
+    [
+     "hd_sleigh2.mp4"
+    ],
+    [
+     "hv_2023_c.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take a horse sleigh ride.",
+     "Two: take a horse sleigh ride."
+    ],
+    [
+     "At the Historical Village of Hokkaido, it's only two hundred fifty yen, cash only.",
+     "At the Historical Village of Hokkaido, it's only ¥250, cash only."
+    ],
+    [
+     "It runs on weekends and holidays, when there's enough snow.",
+     "It runs on weekends and holidays, when there's enough snow."
+    ],
+    [
+     "Tickets start at nine, and only nine people fit each ride. So go early.",
+     "Tickets start at 9:00, and only 9 people fit each ride. So go early."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Horse sleigh ride",
+    "small": "¥250, weekends with snow"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nj_hoh.jpg"
+    ],
+    [
+     "hd_xc1.mp4"
+    ],
+    [
+     "hd_xc2.mp4"
+    ],
+    [
+     "nj_hoh2.jpg"
+    ],
+    [
+     "hd_xc3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: try skiing in a city park.",
+     "Three: try skiing in a city park."
+    ],
+    [
+     "From the fourth of January, Nakajima Park has a flat two hundred metre loop for beginners.",
+     "From 4 January, Nakajima Park has a flat 200 m loop for beginners."
+    ],
+    [
+     "Visitors pay fifteen hundred yen for skis, boots and poles. Kids don't pay.",
+     "Visitors pay ¥1,500 for skis, boots and poles. Kids don't pay."
+    ],
+    [
+     "It's five minutes on foot from the subway. In late January, it's open until eight at night.",
+     "It's 5 minutes on foot from the subway. In late January, it's open until 8 pm."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Skiing in a city park",
+    "small": "Nakajima Park, from 4 Jan"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hv_night.mp4"
+    ],
+    [
+     "hv_night2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo half-day guide.",
+     "Comment DM for our full Sapporo half-day guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Half a day in Sapporo? 3 places to go, no car needed ⛷️🐴❄️\nHokkaido this winter\n\n1️⃣ Ride up the Olympic ski jump\nOkurayama: subway to Maruyama Koen, then a 15-min bus (¥240). Lift + museum ¥1,370, with ski jump and bobsled simulators. Closed 31 Dec – 3 Jan, and no lift on competition days.\n\n2️⃣ Take a horse sleigh\nHistorical Village of Hokkaido, 20 min by bus from Shin-Sapporo. Sleigh ¥250, cash only, weekends and holidays when there's enough snow (not running yet when we checked on 17 Dec, so look at their website first). Village entry ¥1,000, closed Mondays. Tickets from 9:00, 9 people per ride.\n\n3️⃣ Ski in a city park\nNakajima Park, 4 Jan – 28 Feb. Flat 200 m loop for beginners. Skis, boots and poles ¥1,500 for visitors, free for kids. Open until 8 pm from 23 Jan to 7 Feb.\n\n💬 Comment DM and we'll send you our full Sapporo half-day guide (sleigh times, the days each one is closed, two plans hour by hour).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (chairlift, bobsled, sleigh and ski clips: illustrative). 📷 Photos via Wikimedia Commons: Eckhard Pecher (CC BY 2.5), ぺ有家音 (CC0), 掬茶, 橋本能成, こはなさん (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0).\n\n#Sapporo #Hokkaido #JapanWinter #SapporoTrip #HokkaidoWinter"
+}

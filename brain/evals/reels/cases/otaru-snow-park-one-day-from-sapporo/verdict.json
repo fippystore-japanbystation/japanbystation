@@ -2,19 +2,19 @@
  "slug": "otaru-snow-park-one-day-from-sapporo",
  "spec": "reel/specs/otaru-snow-park-one-day-from-sapporo.json",
  "video": "reel/out/otaru-snow-park-one-day-from-sapporo.mp4",
- "why_in_set": "DAY TRIP: Otaru canal + Bibai snow park (Ling 16 Dec, nightly review #3); DM = Otaru + snow park day tour",
+ "why_in_set": "v3 run 17 Dec ~10:00 MYT: remake of the 16 Dec spec (video was lost): day trip, hook 9 words; page gives timed winter half day, canal cruise, snow park without a tour.",
  "judge": {
   "J1 visuals match each sentence": {
    "pass": true,
-   "why": "real winter Otaru Canal video + 4 winter Otaru photos, JR Hokkaido train, Sapporo crossing; snow tubing clips are generic and the caption says illustrative"
+   "why": "real Otaru canal video + winter photos, real Shiroi Koibito Park; tubing/snowmobile clips illustrative and labelled; frames every 2.5 s viewed"
   },
-  "J2 facts from sources checked this run": {
+  "J2 facts checked this run": {
    "pass": true,
-   "why": "our guide pages (Jorudan / Yahoo Transit samples), MLIT tagengo-db read 16 Dec; Klook tour stops from the 6 Dec check, NOT re-opened (page refused)"
+   "why": "Klook 135910 re-read 17 Dec (entry included in winter, rides extra, min 4, ~150 min in Otaru); Bibai prices from two Dec 2026 articles"
   },
   "J3 no identifiable private people up close, no minors": {
    "pass": true,
-   "why": "people small, masked or from far away"
+   "why": "distant or back-view figures only"
   }
  }
 }

@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-half-day-3-places-no-car",
+ "spec": "reel/specs/sapporo-half-day-3-places-no-car.json",
+ "video": "reel/out/sapporo-half-day-3-places-no-car.mp4",
+ "why_in_set": "v3 run 17 Dec ~10:00 MYT: gohere, none waiting: three specific half days without a car; new page gives sleigh times, closed days, two timed plans.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Okurayama, museum, Historical Village and Nakajima Park photos; lift, bobsled, sleigh and ski clips illustrative and labelled; frames viewed"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "okurayama-jump.jp, kaitaku.or.jp + sleigh PDF, city.sapporo.jp page (15 Dec 2026), sapporosport.org read 17 Dec; caption says the sleigh wasn't running yet on 17 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant or back-view figures only"
+  }
+ }
+}

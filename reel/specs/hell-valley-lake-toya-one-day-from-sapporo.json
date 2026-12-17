@@ -9,19 +9,21 @@
  },
  "stack": false,
  "readable_v": 1,
- "hook_type": "LIST",
- "opening_type": "a practical plan",
- "series": "Hokkaido this winter",
  "speed": 1.1,
  "sharp_fit": true,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "format": "daytrip",
  "slug": "hell-valley-lake-toya-one-day-from-sapporo",
  "keyword": "NOBORIBETSU",
  "guide": "noboribetsu-onsen-from-sapporo-day-trip-or-night",
+ "series": "Hokkaido this winter",
  "emph": [
-  "almost never freezes",
-  "Mount Yotei",
-  "bear park",
-  "day tour"
+  "Hell Valley",
+  "Lake Toya",
+  "free",
+  "ten",
+  "10"
  ],
  "pronounce": [
   "Toya",
@@ -30,37 +32,37 @@
   "Sapporo",
   "Hokkaido"
  ],
- "promise": "Hell Valley and Lake Toya in one day from Sapporo: by train Hell Valley alone fills the day (8:43-18:23), so both need a car or a 10-hour day tour; the lake almost never freezes; check for the bear park and no bath stop.",
+ "promise": "Hell Valley and Lake Toya in one day from Sapporo: by train Hell Valley alone is 8:43-18:23, so both need a car or a ~10 h day tour; the lake almost never freezes (180 m deep); check for the bear park stop, no bath time on the tour checked.",
  "hook": {
   "tag": "HOKKAIDO THIS WINTER",
   "lines": [
-   "Hell Valley",
-   "+ Lake Toya",
-   "in one day"
+   "Hell Valley + Lake Toya",
+   "in one day:",
+   "3 tips"
   ]
  },
  "cover": {
-  "title": "Hell Valley|+ [Lake Toya]|in one day",
-  "category": "HOKKAIDO THIS WINTER",
+  "title": "Hell Valley +|Lake Toya|[in one day]",
+  "clip": "hl_ang.jpg",
+  "t": 0,
   "color": "sky",
-  "clip": "tyC.jpg",
-  "t": 0
+  "category": "HOKKAIDO THIS WINTER"
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "hv2.jpg"
+     "hv_steam.mp4"
     ],
     [
-     "r_c.mp4"
+     "hl_ang.jpg"
     ]
    ],
    "clauses": [
     [
-     "Hell Valley and Lake Toya in one day from Sapporo? Here's how.",
-     "Hell Valley and Lake Toya in one day from Sapporo? Here's how."
+     "Hell Valley and Lake Toya? One day, three tips.",
+     "Hell Valley and Lake Toya? One day, 3 tips."
     ]
    ]
   },
@@ -68,61 +70,75 @@
    "id": "k1",
    "clips": [
     [
-     "hv1.jpg"
+     "hv_road.mp4"
     ],
     [
-     "r_h.mp4"
+     "hv_train.mp4"
     ],
     [
-     "r_a.mp4"
+     "hv_aer.mp4"
+    ],
+    [
+     "hl_pro.jpg"
     ]
    ],
    "clauses": [
     [
-     "One: by train, Hell Valley alone fills the day.",
-     "One: by train, Hell Valley alone fills the day."
+     "One: take a tour or a car.",
+     "One: take a tour or a car."
     ],
     [
-     "You leave Sapporo at eight forty-three, and you're back at six twenty-three.",
-     "You leave Sapporo at 8:43, and you're back at 18:23."
+     "By train, Hell Valley alone fills the day. You leave at eight forty-three, and get back at eighteen twenty-three.",
+     "By train, Hell Valley alone fills the day. You leave at 8:43, and get back at 18:23."
     ],
     [
-     "To see the lake too, you need a car or a day tour. That takes about ten hours.",
-     "To see the lake too, you need a car or a day tour. That takes about 10 hours."
+     "With a car or a day tour, you can see both in about ten hours.",
+     "With a car or a day tour, you can see both in about 10 hours."
+    ],
+    [
+     "Snow can slow the road, so don't book dinner that evening.",
+     "Snow can slow the road, so don't book dinner that evening."
     ]
    ],
    "card": {
     "color": "sun",
     "kicker": "1",
-    "title": "Both? Car or day tour",
-    "small": "by train: 8:43 out, 18:23 back"
+    "title": "Tour or car for both",
+    "small": "about 10 hours from Sapporo"
    }
   },
   {
    "id": "k2",
    "clips": [
     [
-     "tyA.jpg"
+     "ty_xl.jpg"
     ],
     [
-     "ty1.jpg"
+     "ty_naka.jpg"
     ],
     [
-     "tyC.jpg"
+     "ty_alon.jpg"
+    ],
+    [
+     "ty_xl_c.jpg"
     ]
    ],
    "clauses": [
     [
-     "Two: go for the lake, even in January.",
-     "Two: go for the lake, even in January."
+     "Two: see the lake, even in January.",
+     "Two: see the lake, even in January."
     ],
     [
-     "Lake Toya almost never freezes, so you get open water with snowy islands.",
-     "Lake Toya almost never freezes, so you get open water with snowy islands."
+     "Lake Toya almost never freezes, because it's a hundred and eighty metres deep.",
+     "Lake Toya almost never freezes, because it's 180 metres deep."
     ],
     [
-     "On a clear day, look for Mount Yotei behind them.",
-     "On a clear day, look for Mount Yotei behind them."
+     "So you get open blue water, with islands in the middle.",
+     "So you get open blue water, with islands in the middle."
+    ],
+    [
+     "On a clear day, look for Mount Yotei behind them. It looks like a small Mount Fuji.",
+     "On a clear day, look for Mount Yotei behind them. It looks like a small Mount Fuji."
     ]
    ],
    "card": {
@@ -136,36 +152,40 @@
    "id": "k3",
    "clips": [
     [
-     "q_b.mp4"
+     "hv_snow2.mp4"
     ],
     [
-     "ty4.jpg"
+     "hl_ang_c.jpg"
     ],
     [
-     "ty8.jpg"
+     "hl_pro_c.jpg"
     ],
     [
-     "r_d.mp4"
+     "ot_train.mp4"
     ]
    ],
    "clauses": [
     [
-     "Three: check the stops before you book.",
-     "Three: check the stops before you book."
+     "Three: check the stops before you pay.",
+     "Three: check the stops before you pay."
     ],
     [
-     "Many of these tours stop at a bear park. If that's not for you, look for a route without it.",
-     "Many of these tours stop at a bear park. If that's not for you, look for a route without it."
+     "The tour we checked goes to a bear park. If that's not for you, pick another route.",
+     "The tour we checked goes to a bear park. If that's not for you, pick another route."
     ],
     [
-     "And the one we checked has no hot spring stop. If you want the bath, go to Noboribetsu by train instead.",
-     "And the one we checked has no hot spring stop. If you want the bath, go to Noboribetsu by train instead."
+     "Hell Valley is free, and the loop takes about twenty minutes.",
+     "Hell Valley is free, and the loop takes about 20 minutes."
+    ],
+    [
+     "There's no time for a hot spring bath. Want the bath? Go to Hell Valley by train instead.",
+     "There's no time for a hot spring bath. Want the bath? Go to Hell Valley by train instead."
     ]
    ],
    "card": {
     "color": "lilac",
     "kicker": "3",
-    "title": "Check the stops",
+    "title": "Check the stops first",
     "small": "bear park? time for a bath?"
    }
   },
@@ -173,10 +193,10 @@
    "id": "cta",
    "clips": [
     [
-     "q_a.mp4"
+     "hv_dusk.mp4"
     ],
     [
-     "q_e.mp4"
+     "hv_steam_b.mp4"
     ]
    ],
    "clauses": [
@@ -191,5 +211,5 @@
    ]
   }
  ],
- "caption": "Hell Valley + Lake Toya in one day from Sapporo: plan it like this 🌋❄️\nHokkaido this winter\n\n1️⃣ Both? You need a car or a day tour\nBy train, Hell Valley alone fills the day: Sapporo 8:43, back at 18:23 in our sample. A day tour does both in about 10 hours.\n\n2️⃣ Lake Toya in the snow\nIt almost never freezes, so you get open water with snowy islands. On a clear day, look for Mount Yotei behind them.\n\n3️⃣ Check the stops before you book\nMany of these tours stop at a bear park. If that's not for you, look for a route without it. The one we checked has no hot spring stop: if you want the bath, go to Noboribetsu by train.\n\n💬 Comment DM and we'll send you our full Noboribetsu guide (train and bus times, day baths from ¥550, the lantern path after dark).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Toyako Town (CC BY 4.0), inunami, Benny Ang (CC BY 2.0), T DMY, alonfloc (CC BY 3.0), Prosperosity (CC BY-SA 3.0).\n\n#Noboribetsu #LakeToya #Hokkaido #Sapporo #JapanWinter"
+ "caption": "Hell Valley + Lake Toya in one day from Sapporo: 3 tips 🌋❄️\nHokkaido this winter\n\n1️⃣ Both in one day? Tour or car\nBy train, Hell Valley alone fills the day: out at 8:43, back at 18:23 in our sample. A car or a day tour does both in about 10 hours. Snow can slow the road, so keep the evening free.\n\n2️⃣ Lake Toya, even in January\nIt's about 180 m deep and almost never freezes. Open blue water, islands in the middle, and Mount Yotei behind them on a clear day.\n\n3️⃣ Check the stops before you pay\nThe tour we checked goes to a bear park. Not for you? Pick another route. Hell Valley is free (loop about 20 min), but there's no time for a hot spring bath. For the bath, go there by train instead.\n\n💬 Comment DM and we'll send you our full Noboribetsu guide (train and bus times, day baths from ¥550, the lantern path after dark).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (opening steam vent and road clips: illustrative). 📷 Photos via Wikimedia Commons: Benny Ang (CC BY 2.0), Prosperosity (CC BY-SA 3.0), T DMY, alonfloc (CC BY 3.0), Toyako Town (CC BY 4.0).\n\n#Noboribetsu #LakeToya #Hokkaido #Sapporo #JapanWinter"
 }
