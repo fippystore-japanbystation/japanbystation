@@ -169,3 +169,5 @@ Relative interest: osaka station ≈ 50 (falling from 100 to ~30 over the year) 
 - osaka amazing pass 2027 / official website / attractions / aquarium · autocomplete · high · osaka-amazing-pass-worth-it ✓
 - kanazawa station restaurants / ekiben / food / breakfast · autocomplete + GSC (27) · med · kanazawa-station-food-before-the-shinkansen ✓ (sit-down breakfast added 17 Dec)
 - osaka station to shin osaka / kyoto / usj / nara deer park / dotonbori · autocomplete · high · first three + Nara have pages; to USJ: usj-tickets only
+
+- 17 Dec run 5, Google 'People also search for' on "otaru penguin walk": otaru penguin walk time / schedule / map / tickets / price, otaru aquarium penguin walk schedule 2027 · our page: otaru-aquarium-in-winter-with-kids (bus + walk table added) · no map on our page yet (idea: a walk-course card).
