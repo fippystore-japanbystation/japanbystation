@@ -21,6 +21,11 @@
     "The short version: The canal, the food streets and the shopping arcades, with walking times from Exit 14.",
     "What's in it: The canal, the food streets and the shopping arcades, with walking times from Exit 14."
    ]
+  },
+  "dm": {
+   "short": "Namba",
+   "pick": "start from Exit 14, everything is within a 15-minute walk.",
+   "label": "Full guide"
   }
  },
  "AIRPORT": {
@@ -40,6 +45,11 @@
     "If your hotel is in Umeda, Tennoji or near Shin-Osaka: the HARUKA gets you there with no change, and you can buy the ticket in English before you land, so there's one less queue after the flight. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/K3CSvt1a"
+  },
+  "dm": {
+   "short": "Kansai Airport to Osaka",
+   "pick": "take the line that stops at your hotel, not the fastest one.",
+   "label": "Full guide"
   }
  },
  "KYOTO": {
@@ -78,6 +88,11 @@
     "Once you've picked the area, you can compare rooms around Odori, Sapporo Station and Susukino for your dates in one search, with the map view to check the walk to the station. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/seFpGKP"
+  },
+  "dm": {
+   "short": "where to stay in Sapporo",
+   "pick": "Odori works best for most first trips.",
+   "label": "Full guide"
   }
  },
  "FREEPASS": {
@@ -97,6 +112,11 @@
     "If your plan has the ropeway and the Lake Ashi boat, you can get the 2-day Freepass ahead in English. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/QWSt8hvG"
+  },
+  "dm": {
+   "short": "Hakone Freepass",
+   "pick": "only doing the ryokan and one short outing? Skip the pass.",
+   "label": "When it pays"
   }
  },
  "BASE": {
@@ -147,6 +167,11 @@
     "If you'd rather not plan the buses: there are Mt Fuji day tours from Tokyo. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/JvSsmMdx"
+  },
+  "dm": {
+   "short": "cloudy Fuji days",
+   "pick": "keep the night if you can, mornings are often clearer.",
+   "label": "Full guide"
   }
  },
  "CYCLE": {
@@ -171,6 +196,11 @@
     "The short version: Bus ¥2,000 with your case in the hold, the direct train ¥4,200 with only four or five morning runs, or the Kaiji via Otsuki when those are full.",
     "What's in it: Bus ¥2,000 with your case in the hold, the direct train ¥4,200 with only four or five morning runs, or the Kaiji via Otsuki when those are full."
    ]
+  },
+  "dm": {
+   "short": "Tokyo to Kawaguchiko",
+   "pick": "with a big suitcase, take the bus, it goes in the hold.",
+   "label": "Bus or train"
   }
  },
  "FUJIVIEW": {
@@ -315,6 +345,11 @@
     "The short version: Last trains from Haneda after an 11 p.m. landing, the night bus, taxi fares and the airport hotel, priced for the same night.",
     "What's in it: Last trains from Haneda after an 11 p.m. landing, the night bus, taxi fares and the airport hotel, priced for the same night."
    ]
+  },
+  "dm": {
+   "short": "Haneda late landing",
+   "pick": "check the last train before you book your hotel.",
+   "label": "Full guide"
   }
  },
  "BULLET": {
@@ -473,6 +508,11 @@
     "If you want the kimono photos: you can book a kimono rental in Asakusa, early slots are best for the quiet morning. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/vH2CAbV3"
+  },
+  "dm": {
+   "short": "Senso-ji",
+   "pick": "go early for the main hall, after dinner for the lit-up photos.",
+   "label": "Full guide"
   }
  },
  "GARDEN": {
@@ -559,6 +599,11 @@
     "The short version: JR Shinjuku, Shinjuku-sanchome or Higashi-shinjuku? Same-night prices and the trips each one makes easy.",
     "What's in it: JR Shinjuku, Shinjuku-sanchome or Higashi-shinjuku? Same-night prices and the trips each one makes easy."
    ]
+  },
+  "dm": {
+   "short": "Shinjuku stations",
+   "pick": "check which Shinjuku your hotel really uses before you book.",
+   "label": "Full guide"
   }
  },
  "NOODLES": {
@@ -638,6 +683,11 @@
     "If you want someone to show you how the stalls work: there are Osaka food tours where a local guide orders for you and explains what you're eating. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/WovzW3ZA"
+  },
+  "dm": {
+   "short": "Osaka markets",
+   "pick": "go to Kizu Market in the morning, before the stalls start closing.",
+   "label": "Full guide"
   }
  },
  "TENMA": {
@@ -650,6 +700,11 @@
     "The short version: Japan's longest shopping street, sushi at counter prices and standing bars after six: Osaka's local side, one stop from Osaka Station.",
     "What's in it: Japan's longest shopping street, sushi at counter prices and standing bars after six: Osaka's local side, one stop from Osaka Station."
    ]
+  },
+  "dm": {
+   "short": "Tenma",
+   "pick": "come after six for the standing bars.",
+   "label": "Full guide"
   }
  },
  "ARRIVE": {
@@ -662,6 +717,11 @@
     "The short version: Keikyu, Monorail, N'EX or Skyliner? Official times and fares, matched to where your hotel is.",
     "What's in it: Keikyu, Monorail, N'EX or Skyliner? Official times and fares, matched to where your hotel is."
    ]
+  },
+  "dm": {
+   "short": "Tokyo airport trains",
+   "pick": "pick the train by where your hotel is, not by the airport.",
+   "label": "Full guide"
   }
  },
  "SUICA": {
@@ -681,6 +741,11 @@
     "If you'll ride the subway 4 or more times a day: the Tokyo Subway Ticket gives you unlimited Tokyo Metro and Toei rides for 24, 48 or 72 hours (not JR), and there's a QR e-ticket option. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/rGXFlBSM"
+  },
+  "dm": {
+   "short": "Tokyo getting around",
+   "pick": "a Suica on your phone covers JR and the Metro in one tap.",
+   "label": "Full guide"
   }
  },
  "STAY": {
@@ -700,6 +765,11 @@
     "Once you know which area suits you, you can compare rooms there for your dates in one search, and the map view shows how far each one is from the station. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/gxL9qRg"
+  },
+  "dm": {
+   "short": "where to stay in Tokyo",
+   "pick": "pick your base by the day trips you plan.",
+   "label": "Full guide"
   }
  },
  "HOTELS": {
@@ -805,6 +875,11 @@
     "If you're also doing Kyoto or Osaka trips: the Kansai-Hiroshima Area Pass covers the bullet train to Hiroshima and the JR ferry to Miyajima, so one pass does the whole day. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/CS8pOCzP"
+  },
+  "dm": {
+   "short": "Hiroshima and Miyajima",
+   "pick": "check the tide table first, it decides your whole day.",
+   "label": "Full plan"
   }
  },
  "KAMAKURA": {
@@ -886,6 +961,11 @@
     "The short version: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds.",
     "What's in it: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds."
    ]
+  },
+  "dm": {
+   "short": "Nara",
+   "pick": "stay one night if you can, the deer are calm before the crowds.",
+   "label": "Full guide"
   }
  },
  "UMEDA": {
@@ -898,6 +978,11 @@
     "The short version: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel.",
     "What's in it: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel."
    ]
+  },
+  "dm": {
+   "short": "Osaka Station and Umeda",
+   "pick": "pick your hotel side first, the walk between them is long.",
+   "label": "Full guide"
   }
  },
  "SOUPCURRY": {
@@ -917,6 +1002,11 @@
     "If you'd like someone to show you around first: there are Sapporo food tours where an English-speaking guide takes you through the market and orders with you, then you can go back on your own. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo food",
+   "pick": "do soup curry for lunch and the Curb Market for breakfast.",
+   "label": "Where locals eat"
   }
  },
  "DEPACHIKA": {
@@ -953,6 +1043,11 @@
     "The short version: About 100 stalls, ten seats each, mostly cash: how Fukuoka's yatai work, which area to pick and a three-stall evening.",
     "What's in it: About 100 stalls, ten seats each, mostly cash: how Fukuoka's yatai work, which area to pick and a three-stall evening."
    ]
+  },
+  "dm": {
+   "short": "Fukuoka yatai",
+   "pick": "bring cash, most stalls only have about ten seats.",
+   "label": "Full guide"
   }
  },
  "HAKATA": {
@@ -1080,6 +1175,11 @@
     "If you're a group and want some snow play too: there's a day tour from Sapporo with Otaru canal, Shiroi Koibito Park and a snow park in one day. It needs 4 or more people to run. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/RUKcyS8N"
+  },
+  "dm": {
+   "short": "Otaru",
+   "pick": "go after lunch and stay until the canal lamps come on at about four.",
+   "label": "Full route from Sapporo"
   }
  },
  "ODORI": {
@@ -1099,6 +1199,11 @@
     "If you want a snow day without planning it: there's a day tour that leaves from the TV Tower in Odori with a snow park, Otaru's canal and Shiroi Koibito Park. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/RUKcyS8N"
+  },
+  "dm": {
+   "short": "Sapporo in December",
+   "pick": "see the Odori lights and the Christmas market on the same evening, both end 25 Dec.",
+   "label": "Full guide"
   }
  },
  "CHIKAHO": {
@@ -1111,6 +1216,11 @@
     "The short version: South or North exit? Which way for Odori, the airport train and the buses, plus lockers, food and a saveable exit card.",
     "What's in it: South or North exit? Which way for Odori, the airport train and the buses, plus lockers, food and a saveable exit card."
    ]
+  },
+  "dm": {
+   "short": "Sapporo Station exits",
+   "pick": "use the underground Chi-Ka-Ho walkway to Odori, no ice and no snow.",
+   "label": "Exit by exit"
   }
  },
  "SHINOSAKA": {
@@ -1130,6 +1240,11 @@
     "If you're taking the bullet train: you can book your Shinkansen seat in English ahead and pick your train, handy around weekends and holidays when seats go fast. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytdg4nXP"
+  },
+  "dm": {
+   "short": "Shin-Osaka vs Osaka Station",
+   "pick": "only stay at Shin-Osaka if your trip is mostly bullet trains.",
+   "label": "Full guide"
   }
  },
  "GLUHWEIN": {
@@ -1310,6 +1425,11 @@
     "The short version: Big case at Tokyo Station? Locker prices, why the large ones go first, a staffed counter that keeps bags up to 30 days, and the quiet lockers underground.",
     "What's in it: Big case at Tokyo Station? Locker prices, why the large ones go first, a staffed counter that keeps bags up to 30 days, and the quiet lockers underground."
    ]
+  },
+  "dm": {
+   "short": "Tokyo Station lockers",
+   "pick": "large lockers go first, use the staffed counter for big cases.",
+   "label": "Full guide"
   }
  },
  "KINTETSU": {
@@ -1437,6 +1557,11 @@
     "Fun one while you're there: a short boat ride under the Dotonbori bridges, a few minutes from the exit. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/XQZMNB9c"
+  },
+  "dm": {
+   "short": "Namba to Dotonbori",
+   "pick": "take Exit 14, it's about 3 minutes.",
+   "label": "Full guide"
   }
  },
  "HACHIKO": {
@@ -1480,6 +1605,11 @@
     "If you'd rather not queue alone: there are evening food tours in Sapporo with soup curry, ramen and seafood stops, with a guide who orders for you. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo Station food",
+   "pick": "the gyoza and zangi spots by the North exit stay open late.",
+   "label": "30 places by exit"
   }
  },
  "YANAGAWA": {
@@ -1576,6 +1706,11 @@
     "The short version: 17°C in January, a 22°C sea, humpback whales off the Kerama Islands and Japan's first cherry blossoms: who winter Okinawa suits, and who it doesn't.",
     "What's in it: 17°C in January, a 22°C sea, humpback whales off the Kerama Islands and Japan's first cherry blossoms: who winter Okinawa suits, and who it doesn't."
    ]
+  },
+  "dm": {
+   "short": "Okinawa in winter",
+   "pick": "go for the humpback whales off Kerama, from late December.",
+   "label": "Full guide"
   }
  },
  "KAKINOHA": {
@@ -2058,6 +2193,11 @@
     "The short version: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start.",
     "What's in it: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start."
    ]
+  },
+  "dm": {
+   "short": "Osaka to Kyoto",
+   "pick": "pick the train by where you sleep, Hankyu is the cheapest at ¥410.",
+   "label": "All 4 ways"
   }
  },
  "KAWARAMACHI": {
@@ -2070,6 +2210,11 @@
     "The short version: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start.",
     "What's in it: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start."
    ]
+  },
+  "dm": {
+   "short": "Osaka to Kyoto",
+   "pick": "pick the train by where you sleep, Hankyu is the cheapest at ¥410.",
+   "label": "All 4 ways"
   }
  },
  "ASAHIKAWA": {
@@ -2103,6 +2248,11 @@
      "https://klook.tpx.lu/RUKcyS8N"
     ]
    ]
+  },
+  "dm": {
+   "short": "one extra day from Sapporo",
+   "pick": "Asahikawa only works with an 8:00 start for the zoo.",
+   "label": "Compared"
   }
  },
  "JOZANKEI": {
@@ -2136,6 +2286,11 @@
      "https://klook.tpx.lu/RUKcyS8N"
     ]
    ]
+  },
+  "dm": {
+   "short": "one extra day from Sapporo",
+   "pick": "Otaru is the easy yes, Jozankei if you want an onsen day.",
+   "label": "Compared"
   }
  },
  "RAPID": {
@@ -2239,6 +2394,11 @@
     "If you want the easy version: there are Susukino evening food tours where a guide orders the lamb barbecue and ramen with you. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/cvRC4PP9"
+  },
+  "dm": {
+   "short": "Sapporo everyday eats",
+   "pick": "go for jingisukan late, some grills stay open until 5 a.m.",
+   "label": "Place by place"
   }
  },
  "TOKAIDO": {
@@ -2258,6 +2418,11 @@
     "If you're taking the bullet train: you can book your Shinkansen seat in English ahead and pick your train, handy around weekends and holidays when seats go fast. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytdg4nXP"
+  },
+  "dm": {
+   "short": "Tokyo to Kyoto by Shinkansen",
+   "pick": "book seat E for the Fuji view.",
+   "label": "Full guide"
   }
  },
  "BEPPU": {
@@ -2325,6 +2490,11 @@
     "The short version: Skip the JR Pass for Tokyo–Kyoto–Osaka, book Shinkansen seats only for peak dates, and install an eSIM at home before you fly.",
     "What's in it: Skip the JR Pass for Tokyo–Kyoto–Osaka, book Shinkansen seats only for peak dates, and install an eSIM at home before you fly."
    ]
+  },
+  "dm": {
+   "short": "what to book before Japan",
+   "pick": "install an eSIM at home before you fly.",
+   "label": "Full list"
   }
  },
  "HYAKUBANGAI": {
@@ -2361,6 +2531,11 @@
     "The short version: All-night Yamanote trains, Meiji Jingu open all night, sunrise at 6:50, sales from 2 January: what's open and what's not over New Year in Tokyo.",
     "What's in it: All-night Yamanote trains, Meiji Jingu open all night, sunrise at 6:50, sales from 2 January: what's open and what's not over New Year in Tokyo."
    ]
+  },
+  "dm": {
+   "short": "New Year in Tokyo",
+   "pick": "Meiji Jingu is open all night on New Year's Eve.",
+   "label": "Full guide"
   }
  },
  "AMAZING": {
@@ -2392,6 +2567,11 @@
     "If you decide to go inside: with a ticket bought ahead you walk past the ticket counter queue, which gets long on busy days. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/JCJshOOY"
+  },
+  "dm": {
+   "short": "Osaka Castle",
+   "pick": "short on time? The park is free and the walls are the best part.",
+   "label": "Full guide"
   }
  },
  "MIDOSUJI": {
@@ -2466,6 +2646,11 @@
     "The short version: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved.",
     "What's in it: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved."
    ]
+  },
+  "dm": {
+   "short": "Sapporo to Hakodate",
+   "pick": "stay one night, the night view is the best part.",
+   "label": "Full guide"
   }
  },
  "HOKUTO": {
@@ -2478,6 +2663,11 @@
     "The short version: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved.",
     "What's in it: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved."
    ]
+  },
+  "dm": {
+   "short": "Sapporo to Hakodate",
+   "pick": "stay one night, the night view is the best part.",
+   "label": "Full guide"
   }
  },
  "SAPPOROWINTER": {
@@ -2511,6 +2701,11 @@
      "https://klook.tpx.lu/qxxaLJV2"
     ]
    ]
+  },
+  "dm": {
+   "short": "Sapporo winter day trips",
+   "pick": "if you only book one, make it the penguins and the Blue Pond in one day.",
+   "label": "All 3 compared"
   }
  },
  "HOKKAIDOWINTER": {
@@ -2544,6 +2739,11 @@
      "https://klook.tpx.lu/qxxaLJV2"
     ]
    ]
+  },
+  "dm": {
+   "short": "Sapporo winter day trips",
+   "pick": "if you only book one, make it the penguins and the Blue Pond in one day.",
+   "label": "All 3 compared"
   }
  },
  "SHINSEKAI": {
@@ -2556,6 +2756,11 @@
     "The short version: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
     "What's in it: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after."
    ]
+  },
+  "dm": {
+   "short": "Shinsekai kushikatsu",
+   "pick": "dip once only, the sauce is shared.",
+   "label": "Full guide"
   }
  },
  "KUSHIKATSU": {
@@ -2568,6 +2773,11 @@
     "The short version: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
     "What's in it: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after."
    ]
+  },
+  "dm": {
+   "short": "Shinsekai kushikatsu",
+   "pick": "dip once only, the sauce is shared.",
+   "label": "Full guide"
   }
  },
  "CHARACTER": {
@@ -2661,6 +2871,11 @@
     "If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/LTHKC5Ug"
+  },
+  "dm": {
+   "short": "USJ tickets",
+   "pick": "buy your Studio Pass early, prices only go up as a date sells.",
+   "label": "What to book"
   }
  },
  "UNIVERSAL": {
@@ -2680,6 +2895,11 @@
     "If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/LTHKC5Ug"
+  },
+  "dm": {
+   "short": "USJ tickets",
+   "pick": "buy your Studio Pass early, prices only go up as a date sells.",
+   "label": "What to book"
   }
  },
  "UENO": {
@@ -2737,6 +2957,11 @@
      "https://klook.tpx.lu/9LvogwsA"
     ]
    ]
+  },
+  "dm": {
+   "short": "one extra day from Osaka",
+   "pick": "first trip? Make it Kyoto.",
+   "label": "Compared"
   }
  },
  "SAPPOROTIPS": {
@@ -2756,6 +2981,11 @@
     "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qxxaLJV2"
+  },
+  "dm": {
+   "short": "Sapporo winter tips",
+   "pick": "get cheap shoe spikes from a convenience store on day one.",
+   "label": "All 7 tips"
   }
  },
  "SAPPOROWINTERTIPS": {
@@ -2775,6 +3005,11 @@
     "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qxxaLJV2"
+  },
+  "dm": {
+   "short": "Sapporo winter tips",
+   "pick": "get cheap shoe spikes from a convenience store on day one.",
+   "label": "All 7 tips"
   }
  },
  "SHIBUYALOCKER": {
@@ -2806,6 +3041,11 @@
     "SHIBUYA SKY works on set time slots, and the sunset ones go first, so it's worth booking ahead. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/PkjDLefa"
+  },
+  "dm": {
+   "short": "Shibuya Station exits",
+   "pick": "Hachiko gate for the crossing.",
+   "label": "Exit by exit"
   }
  },
  "SAKURA": {
@@ -2842,6 +3082,11 @@
     "The short version: Ten JR gates, but five answers: New South for buses and the N'EX, East for Kabukicho, West for the skyscrapers and Omoide Yokocho.",
     "What's in it: Ten JR gates, but five answers: New South for buses and the N'EX, East for Kabukicho, West for the skyscrapers and Omoide Yokocho."
    ]
+  },
+  "dm": {
+   "short": "Shinjuku Station exits",
+   "pick": "New South gate for the buses and the N'EX.",
+   "label": "Exit by exit"
   }
  },
  "TENNOJI": {
@@ -2911,6 +3156,11 @@
      "https://klook.tpx.lu/QWSt8hvG"
     ]
    ]
+  },
+  "dm": {
+   "short": "one extra day from Tokyo",
+   "pick": "Kamakura is the easy one if you start late.",
+   "label": "Compared"
   }
  },
  "TOSHOGU": {
@@ -2944,6 +3194,11 @@
      "https://klook.tpx.lu/QWSt8hvG"
     ]
    ]
+  },
+  "dm": {
+   "short": "one extra day from Tokyo",
+   "pick": "Kamakura is the easy one if you start late.",
+   "label": "Compared"
   }
  },
  "YAESU": {
@@ -2956,6 +3211,11 @@
     "The short version: Marunouchi for the palace and the red-brick facade, Yaesu for the Shinkansen and airport buses; the walk between them inside is about 10 minutes.",
     "What's in it: Marunouchi for the palace and the red-brick facade, Yaesu for the Shinkansen and airport buses; the walk between them inside is about 10 minutes."
    ]
+  },
+  "dm": {
+   "short": "Tokyo Station exits",
+   "pick": "Yaesu side for the Shinkansen and the airport buses.",
+   "label": "Exit by exit"
   }
  },
  "MARUNOUCHIEXIT": {
@@ -2968,6 +3228,11 @@
     "The short version: Marunouchi for the palace and the red-brick facade, Yaesu for the Shinkansen and airport buses; the walk between them inside is about 10 minutes.",
     "What's in it: Marunouchi for the palace and the red-brick facade, Yaesu for the Shinkansen and airport buses; the walk between them inside is about 10 minutes."
    ]
+  },
+  "dm": {
+   "short": "Tokyo Station exits",
+   "pick": "Yaesu side for the Shinkansen and the airport buses.",
+   "label": "Exit by exit"
   }
  },
  "UENOLOCKER": {
@@ -2992,6 +3257,11 @@
     "The short version: Park gate for the zoo and museums, Shinobazu for Ameyoko and the Skyliner, Central when you have a suitcase: the Shinobazu gate has no step-free route.",
     "What's in it: Park gate for the zoo and museums, Shinobazu for Ameyoko and the Skyliner, Central when you have a suitcase: the Shinobazu gate has no step-free route."
    ]
+  },
+  "dm": {
+   "short": "Ueno Station exits",
+   "pick": "with a suitcase, use the Central gate for the lifts.",
+   "label": "Exit by exit"
   }
  },
  "YOKOHAMA": {
@@ -3219,6 +3489,11 @@
     "If you'd like someone to order for you: there are Osaka food tours through Shinsekai and Namba with a guide who knows these dishes. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/WovzW3ZA"
+  },
+  "dm": {
+   "short": "Osaka local dishes",
+   "pick": "try kitsune udon where it was born in 1893.",
+   "label": "Full guide"
   }
  },
  "SETTSUKYO": {
@@ -3377,6 +3652,11 @@
     "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/aFC9Hrzb"
+  },
+  "dm": {
+   "short": "Asahiyama Zoo",
+   "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
+   "label": "Full plan from Sapporo"
   }
  },
  "PENGUIN": {
@@ -3396,6 +3676,11 @@
     "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/aFC9Hrzb"
+  },
+  "dm": {
+   "short": "Asahiyama Zoo",
+   "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
+   "label": "Full plan from Sapporo"
   }
  },
  "PENGUINS": {
@@ -3415,6 +3700,11 @@
     "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/aFC9Hrzb"
+  },
+  "dm": {
+   "short": "Asahiyama Zoo",
+   "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
+   "label": "Full plan from Sapporo"
   }
  },
  "FURANO": {
@@ -3434,6 +3724,11 @@
     "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Furano in winter",
+   "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
+   "label": "Full route from Sapporo"
   }
  },
  "FURANOWINTER": {
@@ -3453,6 +3748,11 @@
     "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Furano in winter",
+   "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
+   "label": "Full route from Sapporo"
   }
  },
  "NINGLE": {
@@ -3472,6 +3772,11 @@
     "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Furano in winter",
+   "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
+   "label": "Full route from Sapporo"
   }
  },
  "KAIYUKAN": {
@@ -3491,6 +3796,11 @@
     "You can pick a Kaiyukan entry time that fits your dinner plan, so no queue at the gate. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/wt64QsrT"
+  },
+  "dm": {
+   "short": "Kaiyukan",
+   "pick": "walk 5 minutes to Chikko for dinner, the mall food court shuts at 8.",
+   "label": "Full guide"
   }
  },
  "RINKU": {
@@ -3622,6 +3932,11 @@
     "Easiest one in the city: the snow park at Sapporo Dome runs 19 Dec to 28 Feb, and you can add snow rafting or a snowmobile ride. You just book a time and show up. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/bKVHxE7V"
+  },
+  "dm": {
+   "short": "Sapporo snow fun",
+   "pick": "the free 200 m tube slide is the one most people miss.",
+   "label": "Full guide"
   }
  },
  "SNOWMOBILE": {
@@ -3641,6 +3956,11 @@
     "Easiest one in the city: the snow park at Sapporo Dome runs 19 Dec to 28 Feb, and you can add snow rafting or a snowmobile ride. You just book a time and show up. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/bKVHxE7V"
+  },
+  "dm": {
+   "short": "Sapporo snow fun",
+   "pick": "the free 200 m tube slide is the one most people miss.",
+   "label": "Full guide"
   }
  },
  "SNOWPARK": {
@@ -3660,6 +3980,11 @@
     "Easiest one in the city: the snow park at Sapporo Dome runs 19 Dec to 28 Feb, and you can add snow rafting or a snowmobile ride. You just book a time and show up. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/bKVHxE7V"
+  },
+  "dm": {
+   "short": "Sapporo snow fun",
+   "pick": "the free 200 m tube slide is the one most people miss.",
+   "label": "Full guide"
   }
  },
  "FOODSHOW": {
@@ -3751,6 +4076,11 @@
     "If the free distillery tour slots are gone or the train times don't fit, there are day tours from Sapporo that stop at the Yoichi distillery with transport sorted. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/A4AZKrnF"
+  },
+  "dm": {
+   "short": "Yoichi distillery",
+   "pick": "book the free tour ahead, it's booking-only.",
+   "label": "Full guide"
   }
  },
  "NIKKA": {
@@ -3770,6 +4100,11 @@
     "If the free distillery tour slots are gone or the train times don't fit, there are day tours from Sapporo that stop at the Yoichi distillery with transport sorted. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/A4AZKrnF"
+  },
+  "dm": {
+   "short": "Yoichi distillery",
+   "pick": "book the free tour ahead, it's booking-only.",
+   "label": "Full guide"
   }
  },
  "WHISKY": {
@@ -3789,6 +4124,11 @@
     "If the free distillery tour slots are gone or the train times don't fit, there are day tours from Sapporo that stop at the Yoichi distillery with transport sorted. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/A4AZKrnF"
+  },
+  "dm": {
+   "short": "Yoichi distillery",
+   "pick": "book the free tour ahead, it's booking-only.",
+   "label": "Full guide"
   }
  },
  "HASHIDATE": {
@@ -3927,6 +4267,11 @@
     "You can get the Himeji Castle ticket ahead and skip the counter line in the morning. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/9LvogwsA"
+  },
+  "dm": {
+   "short": "Himeji Castle",
+   "pick": "be on the 16:41 train back and you're in Osaka by six.",
+   "label": "Full plan"
   }
  },
  "SPLURGE": {
@@ -4309,6 +4654,11 @@
     "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Biei Blue Pond",
+   "pick": "check the last bus back, it leaves at 18:05.",
+   "label": "Full plan from Sapporo"
   }
  },
  "BLUEPOND": {
@@ -4328,6 +4678,11 @@
     "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Biei Blue Pond",
+   "pick": "check the last bus back, it leaves at 18:05.",
+   "label": "Full plan from Sapporo"
   }
  },
  "AOIIKE": {
@@ -4347,6 +4702,11 @@
     "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Biei Blue Pond",
+   "pick": "check the last bus back, it leaves at 18:05.",
+   "label": "Full plan from Sapporo"
   }
  },
  "SNOWTREE": {
@@ -4366,6 +4726,11 @@
     "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytKp5f26"
+  },
+  "dm": {
+   "short": "Biei Blue Pond",
+   "pick": "check the last bus back, it leaves at 18:05.",
+   "label": "Full plan from Sapporo"
   }
  },
  "NOZOMI": {
@@ -4404,6 +4769,11 @@
     "If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Hokkaido Rail Pass",
+   "pick": "only staying in Sapporo and Otaru? Skip the pass.",
+   "label": "When it pays"
   }
  },
  "HOKKAIDOPASS": {
@@ -4423,6 +4793,11 @@
     "If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Hokkaido Rail Pass",
+   "pick": "only staying in Sapporo and Otaru? Skip the pass.",
+   "label": "When it pays"
   }
  },
  "SNOWMONKEY": {
@@ -4442,6 +4817,11 @@
     "If you'd rather skip the bullet train, the bus pass and the icy trail planning: there's a day coach tour from Shinjuku with an English guide that includes the park ticket, about 2 hours with the monkeys and a beef sukiyaki lunch, back in Shinjuku around 20:00. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/6AiFUnBd"
+  },
+  "dm": {
+   "short": "snow monkeys from Tokyo",
+   "pick": "take the 6:16 from Tokyo to see them soon after 9:00.",
+   "label": "Full route"
   }
  },
  "JIGOKUDANI": {
@@ -4461,6 +4841,11 @@
     "If you'd rather skip the bullet train, the bus pass and the icy trail planning: there's a day coach tour from Shinjuku with an English guide that includes the park ticket, about 2 hours with the monkeys and a beef sukiyaki lunch, back in Shinjuku around 20:00. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/6AiFUnBd"
+  },
+  "dm": {
+   "short": "snow monkeys from Tokyo",
+   "pick": "take the 6:16 from Tokyo to see them soon after 9:00.",
+   "label": "Full route"
   }
  },
  "KENROKUEN": {
@@ -4533,6 +4918,11 @@
     "The short version: No all-night subway, a Loop Line to 3am, Sumiyoshi Taisha open from 22:00 and sales from 3 January: New Year in Osaka, day by day.",
     "What's in it: No all-night subway, a Loop Line to 3am, Sumiyoshi Taisha open from 22:00 and sales from 3 January: New Year in Osaka, day by day."
    ]
+  },
+  "dm": {
+   "short": "New Year in Osaka",
+   "pick": "the subway stops at midnight, the Loop Line runs to 3 a.m.",
+   "label": "Full guide"
   }
  },
  "OSAKANEWYEAR": {
@@ -4545,6 +4935,11 @@
     "The short version: No all-night subway, a Loop Line to 3am, Sumiyoshi Taisha open from 22:00 and sales from 3 January: New Year in Osaka, day by day.",
     "What's in it: No all-night subway, a Loop Line to 3am, Sumiyoshi Taisha open from 22:00 and sales from 3 January: New Year in Osaka, day by day."
    ]
+  },
+  "dm": {
+   "short": "New Year in Osaka",
+   "pick": "the subway stops at midnight, the Loop Line runs to 3 a.m.",
+   "label": "Full guide"
   }
  },
  "NISEKO": {
@@ -4564,6 +4959,11 @@
     "If you're coming from Sapporo, there's a Grand Hirafu lift pass that comes with the round-trip bus from central Sapporo, so the transport and the ticket are both sorted in one booking. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/HZEDqWQE"
+  },
+  "dm": {
+   "short": "Niseko first ski trip",
+   "pick": "book the airport bus by noon the day before.",
+   "label": "Full guide"
   }
  },
  "HIRAFU": {
@@ -4583,6 +4983,11 @@
     "If you're coming from Sapporo, there's a Grand Hirafu lift pass that comes with the round-trip bus from central Sapporo, so the transport and the ticket are both sorted in one booking. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/HZEDqWQE"
+  },
+  "dm": {
+   "short": "Niseko first ski trip",
+   "pick": "book the airport bus by noon the day before.",
+   "label": "Full guide"
   }
  },
  "THUNDERBIRD": {
@@ -4626,6 +5031,11 @@
     "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/RUKcyS8N"
+  },
+  "dm": {
+   "short": "Otaru Aquarium",
+   "pick": "time it for a penguin walk, they run four times a day.",
+   "label": "Times, prices and the bus"
   }
  },
  "AQUARIUM": {
@@ -4645,6 +5055,11 @@
     "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/RUKcyS8N"
+  },
+  "dm": {
+   "short": "Otaru Aquarium",
+   "pick": "time it for a penguin walk, they run four times a day.",
+   "label": "Times, prices and the bus"
   }
  },
  "SAPPOROLIFT": {
@@ -4676,6 +5091,11 @@
     "If you'd rather not plan the buses: there's a day tour from Nagoya that does Takayama's old town and Shirakawa-go in about 10 hours, and some routes stop at the viewpoint. Check which option you pick. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/9CAkv7vJ"
+  },
+  "dm": {
+   "short": "Shirakawa-go",
+   "pick": "check how you'll get back before you go.",
+   "label": "Full guide"
   }
  },
  "GASSHO": {
@@ -4695,6 +5115,11 @@
     "If you'd rather not plan the buses: there's a day tour from Nagoya that does Takayama's old town and Shirakawa-go in about 10 hours, and some routes stop at the viewpoint. Check which option you pick. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/9CAkv7vJ"
+  },
+  "dm": {
+   "short": "Shirakawa-go",
+   "pick": "check how you'll get back before you go.",
+   "label": "Full guide"
   }
  },
  "TAKAYAMA": {
@@ -4750,6 +5175,11 @@
     "If you'd rather not race the last train, you can compare rooms near where you'll be in the evening for your dates in one search. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/gxL9qRg"
+  },
+  "dm": {
+   "short": "Tokyo last trains",
+   "pick": "staying in Asakusa? Your last train from Shibuya is 23:51.",
+   "label": "Full guide"
   }
  },
  "TSUKIJI": {
@@ -4769,6 +5199,11 @@
     "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Uc4TZHxr"
+  },
+  "dm": {
+   "short": "Tokyo markets",
+   "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
+   "label": "Full guide"
   }
  },
  "AMEYOKO": {
@@ -4788,6 +5223,11 @@
     "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Uc4TZHxr"
+  },
+  "dm": {
+   "short": "Tokyo markets",
+   "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
+   "label": "Full guide"
   }
  },
  "TOGOSHI": {
@@ -4807,6 +5247,11 @@
     "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Uc4TZHxr"
+  },
+  "dm": {
+   "short": "Tokyo markets",
+   "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
+   "label": "Full guide"
   }
  },
  "SUNAMACHI": {
@@ -4826,6 +5271,11 @@
     "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Uc4TZHxr"
+  },
+  "dm": {
+   "short": "Tokyo markets",
+   "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
+   "label": "Full guide"
   }
  },
  "TOKYOKIDS": {
@@ -4905,6 +5355,11 @@
     "The short version: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500.",
     "What's in it: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500."
    ]
+  },
+  "dm": {
+   "short": "Kiyomizu-dera",
+   "pick": "gates open at 6:00, go early for the quiet.",
+   "label": "Full route"
   }
  },
  "GOJOZAKA": {
@@ -4917,6 +5372,11 @@
     "The short version: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500.",
     "What's in it: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500."
    ]
+  },
+  "dm": {
+   "short": "Kiyomizu-dera",
+   "pick": "gates open at 6:00, go early for the quiet.",
+   "label": "Full route"
   }
  },
  "CHAWANZAKA": {
@@ -4929,6 +5389,11 @@
     "The short version: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500.",
     "What's in it: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500."
    ]
+  },
+  "dm": {
+   "short": "Kiyomizu-dera",
+   "pick": "gates open at 6:00, go early for the quiet.",
+   "label": "Full route"
   }
  },
  "KYOTOLIFT": {
@@ -4984,6 +5449,11 @@
     "If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/krokaDnF"
+  },
+  "dm": {
+   "short": "Mount Moiwa",
+   "pick": "be at the top by 16:00 in December for the sunset.",
+   "label": "Full guide"
   }
  },
  "MOIWAYAMA": {
@@ -5003,6 +5473,11 @@
     "If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/krokaDnF"
+  },
+  "dm": {
+   "short": "Mount Moiwa",
+   "pick": "be at the top by 16:00 in December for the sunset.",
+   "label": "Full guide"
   }
  },
  "FURANOBUS": {
@@ -5015,6 +5490,11 @@
     "The short version: Direct Bus Gori Liner from stop 23: about 2 h 30, ¥5,000, 4 a day this winter. The train takes about an hour longer and costs more.",
     "What's in it: Direct Bus Gori Liner from stop 23: about 2 h 30, ¥5,000, 4 a day this winter. The train takes about an hour longer and costs more."
    ]
+  },
+  "dm": {
+   "short": "New Chitose to Furano",
+   "pick": "take the direct bus, it beats the train by about an hour.",
+   "label": "Full guide"
   }
  },
  "KAPPA": {
@@ -5046,6 +5526,11 @@
     "If you want to go inside: the park ticket covers the paid area with the factory and the chocolate exhibits, and the winter lights outside are free anyway. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/UQF29uhx"
+  },
+  "dm": {
+   "short": "Shiroi Koibito Park",
+   "pick": "come at 14:30, not at dusk, to get the factory and the lights.",
+   "label": "Full guide"
   }
  },
  "SOUNKYO": {
@@ -5125,6 +5610,11 @@
     "If you're going for sunset: you can get the Kuchu Teien Observatory ticket ahead (the building's own site points to this one), so you go straight up instead of queuing at the counter. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/MO1IcfRw"
+  },
+  "dm": {
+   "short": "Umeda Sky Building",
+   "pick": "arrive about 16:30 for sunset and then the lights.",
+   "label": "Full guide"
   }
  },
  "KUCHUTEIEN": {
@@ -5144,6 +5634,11 @@
     "If you're going for sunset: you can get the Kuchu Teien Observatory ticket ahead (the building's own site points to this one), so you go straight up instead of queuing at the counter. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/MO1IcfRw"
+  },
+  "dm": {
+   "short": "Umeda Sky Building",
+   "pick": "arrive about 16:30 for sunset and then the lights.",
+   "label": "Full guide"
   }
  },
  "ASAICHI": {
@@ -5354,6 +5849,11 @@
     "If you'd rather not juggle the train and the onsen bus in the snow: there's a one-day bus tour from Sapporo that does Noboribetsu's Hell Valley and Lake Toya with the snowy view of Mt Yotei, back the same evening. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qxxaLJV2"
+  },
+  "dm": {
+   "short": "Noboribetsu Onsen",
+   "pick": "go by train for a day trip, the cheap bus suits a night.",
+   "label": "Full guide"
   }
  },
  "HELLVALLEY": {
@@ -5373,6 +5873,11 @@
     "If you'd rather not juggle the train and the onsen bus in the snow: there's a one-day bus tour from Sapporo that does Noboribetsu's Hell Valley and Lake Toya with the snowy view of Mt Yotei, back the same evening. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qxxaLJV2"
+  },
+  "dm": {
+   "short": "Noboribetsu Onsen",
+   "pick": "go by train for a day trip, the cheap bus suits a night.",
+   "label": "Full guide"
   }
  },
  "DRIVES": {
@@ -5449,6 +5954,11 @@
     "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/bNJYHrEh"
+  },
+  "dm": {
+   "short": "Sapporo Beer Museum",
+   "pick": "pay ¥2,000 for the guided tour, two beers are included.",
+   "label": "Full guide"
   }
  },
  "SAPPOROBEER": {
@@ -5468,6 +5978,11 @@
     "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/bNJYHrEh"
+  },
+  "dm": {
+   "short": "Sapporo Beer Museum",
+   "pick": "pay ¥2,000 for the guided tour, two beers are included.",
+   "label": "Full guide"
   }
  },
  "BIERGARTEN": {
@@ -5487,6 +6002,11 @@
     "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/bNJYHrEh"
+  },
+  "dm": {
+   "short": "Sapporo Beer Museum",
+   "pick": "pay ¥2,000 for the guided tour, two beers are included.",
+   "label": "Full guide"
   }
  },
  "SKI": {
@@ -5506,6 +6026,11 @@
     "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Z8XaHKfv"
+  },
+  "dm": {
+   "short": "Sapporo Teine",
+   "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
+   "label": "Full guide"
   }
  },
  "TEINE": {
@@ -5525,6 +6050,11 @@
     "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Z8XaHKfv"
+  },
+  "dm": {
+   "short": "Sapporo Teine",
+   "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
+   "label": "Full guide"
   }
  },
  "SLED": {
@@ -5544,6 +6074,11 @@
     "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Z8XaHKfv"
+  },
+  "dm": {
+   "short": "Sapporo Teine",
+   "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
+   "label": "Full guide"
   }
  },
  "SNOWBOARD": {
@@ -5563,6 +6098,11 @@
     "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/Z8XaHKfv"
+  },
+  "dm": {
+   "short": "Sapporo Teine",
+   "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
+   "label": "Full guide"
   }
  },
  "SKYTREE": {
@@ -5582,6 +6122,11 @@
     "If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/dOiYqvdV"
+  },
+  "dm": {
+   "short": "Skytree or Tokyo Tower",
+   "pick": "book Skytree online for the higher view.",
+   "label": "Full guide"
   }
  },
  "TOKYOTOWER": {
@@ -5601,6 +6146,11 @@
     "If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/dOiYqvdV"
+  },
+  "dm": {
+   "short": "Skytree or Tokyo Tower",
+   "pick": "book Skytree online for the higher view.",
+   "label": "Full guide"
   }
  },
  "RYUHYO": {
@@ -5709,6 +6259,11 @@
     "The short version: Missed the April cherries in Tokyo and Kyoto? Hakodate and Sapporo bloom 3–5 weeks later; Matsumae's 250 varieties carry on into May.",
     "What's in it: Missed the April cherries in Tokyo and Kyoto? Hakodate and Sapporo bloom 3–5 weeks later; Matsumae's 250 varieties carry on into May."
    ]
+  },
+  "dm": {
+   "short": "Hokkaido cherry blossom",
+   "pick": "missed Tokyo's bloom? Hakodate flowers 3 to 5 weeks later.",
+   "label": "Full guide"
   }
  },
  "GORYOKAKU": {
@@ -5721,6 +6276,11 @@
     "The short version: Missed the April cherries in Tokyo and Kyoto? Hakodate and Sapporo bloom 3–5 weeks later; Matsumae's 250 varieties carry on into May.",
     "What's in it: Missed the April cherries in Tokyo and Kyoto? Hakodate and Sapporo bloom 3–5 weeks later; Matsumae's 250 varieties carry on into May."
    ]
+  },
+  "dm": {
+   "short": "Hokkaido cherry blossom",
+   "pick": "missed Tokyo's bloom? Hakodate flowers 3 to 5 weeks later.",
+   "label": "Full guide"
   }
  },
  "MATSUMAE": {
@@ -5733,6 +6293,11 @@
     "The short version: Missed the April cherries in Tokyo and Kyoto? Hakodate and Sapporo bloom 3–5 weeks later; Matsumae's 250 varieties carry on into May.",
     "What's in it: Missed the April cherries in Tokyo and Kyoto? Hakodate and Sapporo bloom 3–5 weeks later; Matsumae's 250 varieties carry on into May."
    ]
+  },
+  "dm": {
+   "short": "Hokkaido cherry blossom",
+   "pick": "missed Tokyo's bloom? Hakodate flowers 3 to 5 weeks later.",
+   "label": "Full guide"
   }
  },
  "SAKURA2027": {
@@ -5752,6 +6317,11 @@
     "If you're doing Tokyo first, then Kyoto and Osaka: you can get the bullet train tickets in English ahead, and it's worth doing for blossom weekends. They're on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytdg4nXP"
+  },
+  "dm": {
+   "short": "cherry blossom 2027",
+   "pick": "pick your city first, Sapporo blooms about 4 weeks after Tokyo.",
+   "label": "Full guide"
   }
  },
  "HANAMI": {
@@ -5771,6 +6341,11 @@
     "If you're doing Tokyo first, then Kyoto and Osaka: you can get the bullet train tickets in English ahead, and it's worth doing for blossom weekends. They're on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ytdg4nXP"
+  },
+  "dm": {
+   "short": "cherry blossom 2027",
+   "pick": "pick your city first, Sapporo blooms about 4 weeks after Tokyo.",
+   "label": "Full guide"
   }
  },
  "KAWAZU": {
@@ -5790,6 +6365,11 @@
     "If you'd rather not plan the trains: there are day tours from Tokyo in February that do the Kawazu river and strawberry picking, some with a stop in Shuzenji. They leave before the night lights, so pick the train if you want those. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/xQtvu1eA"
+  },
+  "dm": {
+   "short": "Kawazu cherry blossom",
+   "pick": "go on an evening, the trees are lit 18:00 to 21:00.",
+   "label": "Full guide"
   }
  },
  "ITOKAWA": {
@@ -5809,6 +6389,11 @@
     "If you'd rather not plan the trains: there are day tours from Tokyo in February that do the Kawazu river and strawberry picking, some with a stop in Shuzenji. They leave before the night lights, so pick the train if you want those. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/xQtvu1eA"
+  },
+  "dm": {
+   "short": "Kawazu cherry blossom",
+   "pick": "go on an evening, the trees are lit 18:00 to 21:00.",
+   "label": "Full guide"
   }
  },
  "KUROMON": {
@@ -6015,6 +6600,11 @@
     "If you want a sunset slot: Shibuya Sky tickets are for a set entry time and the sunset ones go first, so book once your date is fixed. Bring your passport, they check it at the door now. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/LPNifjyt"
+  },
+  "dm": {
+   "short": "Shibuya Sky",
+   "pick": "book a slot before 15:00 online, it's ¥700 cheaper.",
+   "label": "Full guide"
   }
  },
  "KITACA": {
@@ -6034,6 +6624,11 @@
     "If you're heading to Furano, Biei or Asahikawa, where your card alone won't do: the Sapporo-Furano Area Pass covers 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Suica in Hokkaido",
+   "pick": "Suica works around Sapporo and Otaru, but not to Furano or Niseko.",
+   "label": "Where it works"
   }
  },
  "SAPICA": {
@@ -6053,6 +6648,11 @@
     "If you're heading to Furano, Biei or Asahikawa, where your card alone won't do: the Sapporo-Furano Area Pass covers 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Suica in Hokkaido",
+   "pick": "Suica works around Sapporo and Otaru, but not to Furano or Niseko.",
+   "label": "Where it works"
   }
  },
  "TOKYOSAKURA": {
@@ -6151,6 +6751,11 @@
     "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/AoS4YEPb"
+  },
+  "dm": {
+   "short": "New Chitose Airport",
+   "pick": "take the train if you have a Suica, it's the fastest way in.",
+   "label": "Train, bus or car, compared"
   }
  },
  "QUIETSAKURA": {
@@ -6163,6 +6768,11 @@
     "The short version: Kyu-Furukawa Gardens and Harimazaka in Tokyo, Kyoto Gyoen, the Kyoto Botanical Garden and Jojakko-ji in Kyoto, Hamadera Park near Osaka: all rated 'not crowded' on weekdays in 2026.",
     "What's in it: Kyu-Furukawa Gardens and Harimazaka in Tokyo, Kyoto Gyoen, the Kyoto Botanical Garden and Jojakko-ji in Kyoto, Hamadera Park near Osaka: all rated 'not crowded' on weekdays in 2026."
    ]
+  },
+  "dm": {
+   "short": "quiet cherry blossom spots",
+   "pick": "go on a weekday, these spots stay calm then.",
+   "label": "Full guide"
   }
  },
  "IKEBUKUROEXIT": {
@@ -6187,6 +6797,11 @@
     "The short version: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
     "What's in it: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month."
    ]
+  },
+  "dm": {
+   "short": "Osaka winter clothes",
+   "pick": "one coat you can open, plus a heat pack for after dark.",
+   "label": "Full guide"
   }
  },
  "OSAKACOAT": {
@@ -6199,6 +6814,11 @@
     "The short version: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month.",
     "What's in it: One coat you can open, a heat pack for after dark and normal trainers: what Osaka's winter really feels like, month by month."
    ]
+  },
+  "dm": {
+   "short": "Osaka winter clothes",
+   "pick": "one coat you can open, plus a heat pack for after dark.",
+   "label": "Full guide"
   }
  },
  "FUJICLIMB": {
@@ -6218,6 +6838,11 @@
     "If you'd rather not book the hut and the bus one by one: there are 2-day climbing tours from Tokyo with the bus, a hut bed and a guide in one booking. Summer dates open in spring, so it's one to save for later. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/OHG3BRdJ"
+  },
+  "dm": {
+   "short": "climbing Mt Fuji",
+   "pick": "be through the gate before 14:00.",
+   "label": "Full plan"
   }
  },
  "CLIMBFUJI": {
@@ -6237,6 +6862,11 @@
     "If you'd rather not book the hut and the bus one by one: there are 2-day climbing tours from Tokyo with the bus, a hut bed and a guide in one booking. Summer dates open in spring, so it's one to save for later. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/OHG3BRdJ"
+  },
+  "dm": {
+   "short": "climbing Mt Fuji",
+   "pick": "be through the gate before 14:00.",
+   "label": "Full plan"
   }
  },
  "YOSHIDATRAIL": {
@@ -6256,6 +6886,11 @@
     "If you'd rather not book the hut and the bus one by one: there are 2-day climbing tours from Tokyo with the bus, a hut bed and a guide in one booking. Summer dates open in spring, so it's one to save for later. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/OHG3BRdJ"
+  },
+  "dm": {
+   "short": "climbing Mt Fuji",
+   "pick": "be through the gate before 14:00.",
+   "label": "Full plan"
   }
  },
  "LAVENDER": {
@@ -6275,6 +6910,11 @@
     "If you want the lavender and the Blue Pond on the same day: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Furano lavender",
+   "pick": "check last year's bloom dates before you book.",
+   "label": "Full guide"
   }
  },
  "FARMTOMITA": {
@@ -6294,6 +6934,11 @@
     "If you want the lavender and the Blue Pond on the same day: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Furano lavender",
+   "pick": "check last year's bloom dates before you book.",
+   "label": "Full guide"
   }
  },
  "FURANOSUMMER": {
@@ -6313,6 +6958,11 @@
     "If you want the lavender and the Blue Pond on the same day: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Furano lavender",
+   "pick": "check last year's bloom dates before you book.",
+   "label": "Full guide"
   }
  },
  "HOKKAIDODAYS": {
@@ -6346,6 +6996,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Hokkaido in winter",
+   "pick": "three days is Sapporo and Otaru, five adds two day trips.",
+   "label": "Day by day"
   }
  },
  "FIRSTWINTER": {
@@ -6379,6 +7034,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Hokkaido in winter",
+   "pick": "three days is Sapporo and Otaru, five adds two day trips.",
+   "label": "Day by day"
   }
  },
  "HOKKAIDOITINERARY": {
@@ -6412,6 +7072,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Hokkaido in winter",
+   "pick": "three days is Sapporo and Otaru, five adds two day trips.",
+   "label": "Day by day"
   }
  },
  "NOCAR": {
@@ -6445,6 +7110,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Hokkaido without a car",
+   "pick": "use highway buses between cities, they're about half the train price.",
+   "label": "Full guide"
   }
  },
  "WITHOUTCAR": {
@@ -6478,6 +7148,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Hokkaido without a car",
+   "pick": "use highway buses between cities, they're about half the train price.",
+   "label": "Full guide"
   }
  },
  "NODRIVING": {
@@ -6511,6 +7186,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Hokkaido without a car",
+   "pick": "use highway buses between cities, they're about half the train price.",
+   "label": "Full guide"
   }
  },
  "JRPASS": {
@@ -6544,6 +7224,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Japan Rail Pass",
+   "pick": "only doing Tokyo, Kyoto and Osaka? Skip the pass.",
+   "label": "When it pays"
   }
  },
  "RAILPASSJAPAN": {
@@ -6577,6 +7262,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Japan Rail Pass",
+   "pick": "only doing Tokyo, Kyoto and Osaka? Skip the pass.",
+   "label": "When it pays"
   }
  },
  "JAPANRAILPASS": {
@@ -6610,6 +7300,11 @@
      "https://klook.tpx.lu/qqpA7lK9"
     ]
    ]
+  },
+  "dm": {
+   "short": "Japan Rail Pass",
+   "pick": "only doing Tokyo, Kyoto and Osaka? Skip the pass.",
+   "label": "When it pays"
   }
  },
  "FUJIDAY": {
@@ -6629,6 +7324,11 @@
     "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/JvSsmMdx"
+  },
+  "dm": {
+   "short": "Mt Fuji one day",
+   "pick": "do the red pagoda in the morning, the lake after lunch.",
+   "label": "Full plan"
   }
  },
  "MTFUJI": {
@@ -6648,6 +7348,11 @@
     "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/JvSsmMdx"
+  },
+  "dm": {
+   "short": "Mt Fuji one day",
+   "pick": "do the red pagoda in the morning, the lake after lunch.",
+   "label": "Full plan"
   }
  },
  "KAWAGUCHIKO": {
@@ -6667,6 +7372,11 @@
     "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/JvSsmMdx"
+  },
+  "dm": {
+   "short": "Mt Fuji one day",
+   "pick": "do the red pagoda in the morning, the lake after lunch.",
+   "label": "Full plan"
   }
  },
  "FLYHOME": {
@@ -6679,6 +7389,11 @@
     "The short version: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night.",
     "What's in it: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night."
    ]
+  },
+  "dm": {
+   "short": "New Chitose before your flight",
+   "pick": "buy your sweets on the 2nd floor before security.",
+   "label": "Full guide"
   }
  },
  "CTSHOME": {
@@ -6691,6 +7406,11 @@
     "The short version: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night.",
     "What's in it: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night."
    ]
+  },
+  "dm": {
+   "short": "New Chitose before your flight",
+   "pick": "buy your sweets on the 2nd floor before security.",
+   "label": "Full guide"
   }
  },
  "TOKAEBISU": {
@@ -6758,6 +7478,11 @@
     "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Tokyo to Sapporo",
+   "pick": "fly, and keep a spare day in winter.",
+   "label": "Full guide"
   }
  },
  "TOKYOSAPPORO": {
@@ -6777,6 +7502,11 @@
     "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Tokyo to Sapporo",
+   "pick": "fly, and keep a spare day in winter.",
+   "label": "Full guide"
   }
  },
  "PLANEORTRAIN": {
@@ -6796,6 +7526,11 @@
     "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qqpA7lK9"
+  },
+  "dm": {
+   "short": "Tokyo to Sapporo",
+   "pick": "fly, and keep a spare day in winter.",
+   "label": "Full guide"
   }
  },
  "HOKKAIDOSUMMER": {
@@ -6815,6 +7550,11 @@
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Hokkaido in summer",
+   "pick": "come in July if lavender is the point.",
+   "label": "Full guide"
   }
  },
  "HOKKAIDOJUNE": {
@@ -6834,6 +7574,11 @@
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Hokkaido in summer",
+   "pick": "come in July if lavender is the point.",
+   "label": "Full guide"
   }
  },
  "HOKKAIDOJULY": {
@@ -6853,6 +7598,11 @@
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Hokkaido in summer",
+   "pick": "come in July if lavender is the point.",
+   "label": "Full guide"
   }
  },
  "HOKKAIDOAUGUST": {
@@ -6872,6 +7622,11 @@
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/GQ9TiXJJ"
+  },
+  "dm": {
+   "short": "Hokkaido in summer",
+   "pick": "come in July if lavender is the point.",
+   "label": "Full guide"
   }
  },
  "SNOWFESTIVAL": {
@@ -6905,6 +7660,11 @@
      "https://klook.tpx.lu/RUKcyS8N"
     ]
    ]
+  },
+  "dm": {
+   "short": "Sapporo Snow Festival",
+   "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
+   "label": "Full guide"
   }
  },
  "YUKIMATSURI": {
@@ -6938,6 +7698,11 @@
      "https://klook.tpx.lu/RUKcyS8N"
     ]
    ]
+  },
+  "dm": {
+   "short": "Sapporo Snow Festival",
+   "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
+   "label": "Full guide"
   }
  },
  "TOKYO": {
@@ -6957,6 +7722,11 @@
     "Once you know which area suits you, you can compare rooms there for your dates in one search, and the map view shows how far each one is from the station. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/gxL9qRg"
+  },
+  "dm": {
+   "short": "where to stay in Tokyo",
+   "pick": "pick your base by the day trips you plan.",
+   "label": "Full guide"
   }
  },
  "HOKKAIDO": {
@@ -6976,6 +7746,11 @@
     "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/qxxaLJV2"
+  },
+  "dm": {
+   "short": "Sapporo winter tips",
+   "pick": "get cheap shoe spikes from a convenience store on day one.",
+   "label": "All 7 tips"
   }
  },
  "NARA": {
@@ -6988,6 +7763,11 @@
     "The short version: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds.",
     "What's in it: A day trip covers the big three before they close at five. One night buys Nigatsudo at sunset, quiet Naramachi and the deer before the crowds."
    ]
+  },
+  "dm": {
+   "short": "Nara",
+   "pick": "stay one night if you can, the deer are calm before the crowds.",
+   "label": "Full guide"
   }
  },
  "OKINAWA": {
@@ -7026,6 +7806,11 @@
     "If you're also doing Kyoto or Osaka trips: the Kansai-Hiroshima Area Pass covers the bullet train to Hiroshima and the JR ferry to Miyajima, so one pass does the whole day. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/CS8pOCzP"
+  },
+  "dm": {
+   "short": "Hiroshima and Miyajima",
+   "pick": "check the tide table first, it decides your whole day.",
+   "label": "Full plan"
   }
  },
  "NAGOYA": {
