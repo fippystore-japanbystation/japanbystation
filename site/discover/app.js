@@ -68,18 +68,16 @@ const inHolWin = d => (d.getMonth() === 11 && d.getDate() >= 28) || (d.getMonth(
 const isOff = s => s === "closed" || s === "likely";
 const isAvail = s => s === "open" || s === "usual" || s === "na";
 function dayStatus(p, d) {
-  const a = p.av; if (!a) return "unknown";
-  for (const c of a.closed || []) { const ca = day0(c[0]), cb = c[1] ? day0(c[1]) : new Date(8.64e15); if (d >= ca && d <= cb) return c[2] === "likely" ? "likely" : "closed" }
+  // Ling 17 Dec 08:23: no holiday spoon-feeding. A day is "closed" only when the place publishes it (closing dates, weekly day off,
+  // season); otherwise it shows the usual hours and the reader checks holidays themselves.
+  const a = p.av; if (!a) return "open";
+  for (const c of a.closed || []) { if (c[2] === "likely") continue; const ca = day0(c[0]), cb = c[1] ? day0(c[1]) : new Date(8.64e15); if (d >= ca && d <= cb) return "closed" }
   for (const w of a.weekly || []) { if (d.getDay() === w[0] && (!w[1] || d >= day0(w[1])) && (!w[2] || d <= day0(w[2]))) return "closed" }
-  if (a.open && !a.open.some(o => d >= day0(o[0]) && d <= day0(o[1]))) return a.outside === "closed" ? "closed" : "unknown";
+  if (a.open && !a.open.some(o => d >= day0(o[0]) && d <= day0(o[1]))) return a.outside === "closed" ? "closed" : "open";
   if (a.na) return "na";
-  if (a.kind === "event" && a.open) return "open";
-  if (a.hol && d >= day0(a.hol[0]) && d <= day0(a.hol[1])) return "open";
-  if (a.status === "unverified") return "unknown";
-  if (inHolWin(d)) return "check";
-  return "usual";
+  return "open";
 }
-const DS_LABEL = { closed: "Confirmed closed", likely: "Likely closed", open: "Confirmed open", usual: "Usually open", check: "Check before visiting", unknown: "Opening information unverified", na: "Opening hours don't apply" };
+const DS_LABEL = { closed: "Closed", likely: "Closed", open: "Open", usual: "Open", check: "Open", unknown: "Open", na: "Open" };
 const MAXD = 62;
 function availR(p, R) {
   // st: on | part | partchk | off | chk | unv | free (na) ; sub for on: conf | usual
@@ -115,13 +113,10 @@ const ST_LABEL = { now: "On now", soon: "Coming soon", ahead: "Plan ahead", past
 function availBadge(p, R) {
   if (!R) return "";
   const r = availR(p, R); const B = (c, ic, t) => `<span class="date ${c}">${SV(IC[ic], 13)} ${t}</span>`;
-  if (r.st === "none" || r.st === "free") return "";
-  if (r.st === "on") return p.av && p.av.kind === "event" ? B("now", "cal", "On during your dates") : r.sub === "conf" ? B("now", "cal", "Confirmed open on your dates") : B("usual", "cal", "Usually open on your dates");
+  if (r.st === "on") return p.av && p.av.kind === "event" ? B("now", "cal", "On during your dates") : "";
   if (r.st === "part") return B("soon", "warn", `Open ${esc(runTxt(r.open))} only`);
-  if (r.st === "partchk") return B("off", "warn", "Closed on some of your dates");
-  if (r.st === "off") return B("off", "warn", r.likely ? "Likely closed on your dates" : "Closed on your dates");
-  if (r.st === "chk") return B("chk", "warn", "Check before visiting");
-  return B("unv", "cal", "Opening not verified");
+  if (r.st === "off") return B("off", "warn", "Closed on your dates");
+  return "";
 }
 function dateBadge(p, R) {
   if (R) { const b = availBadge(p, R); if (b) return b }
@@ -320,19 +315,15 @@ function availBlock(p) {
   if (a.hours) rows.push(["Hours", esc(a.hours)]);
   if (a.price) rows.push(["Price", esc(a.price)]);
   if (a.open) rows.push([a.kind === "event" ? "Dates" : "Season", a.open.map(o => fmtRange(day0(o[0]), day0(o[1]))).join(", ") + (a.kind !== "event" && a.outside === "closed" ? " · closed outside" : "")]);
-  if ((a.closed || []).length) rows.push(["Closed", a.closed.map(c => (c[1] ? fmtRange(day0(c[0]), day0(c[1])) : "from " + fmtD(day0(c[0]))) + (c[2] === "likely" ? " (likely: last season's dates)" : "")).join(" · ")]);
+  if ((a.closed || []).length) if (a.closed.some(c => c[2] !== "likely")) rows.push(["Closed", a.closed.filter(c => c[2] !== "likely").map(c => (c[1] ? fmtRange(day0(c[0]), day0(c[1])) : "from " + fmtD(day0(c[0])))).join(" · ")]);
   if ((a.weekly || []).length) rows.push(["Weekly", a.weekly.map(w => "Closed " + WD[w[0]] + (w[1] ? " (" + fmtRange(day0(w[1]), day0(w[2])) + ")" : "")).join(", ")]);
   if (a.reserve) rows.push([a.reserve === "required" ? "Booking needed" : "Book ahead", esc(a.rnote || "")]);
   else if (a.rnote) rows.push(["Booking", esc(a.rnote)]);
   (a.events || []).forEach(e => rows.push([esc(e.name), (e.approx ? "About " : "") + fmtRange(day0(e.d[0]), day0(e.d[1])) + (e.note ? " · " + esc(e.note) : "")]));
   let mine = "";
-  if (R) { const r = availR(p, R); const ck = r.chk && r.chk.length ? " Check before visiting on " + runTxt(r.chk.map(d => [d, d])).replace(/, /g, ", ") + ": no New Year schedule found." : "";
-    mine = `<div class="avmine ${r.st}${r.sub ? " " + r.sub : ""}">${r.st === "on" ? (a.kind === "event" ? "On during your trip dates" : r.sub === "conf" ? "Confirmed open for your trip dates" : "Usually open on your trip dates (regular hours checked, not each date)") : r.st === "free" ? "A public place: no opening hours to check" : r.st === "part" ? "Open on " + runTxt(r.open) + " of your trip only." + ck : r.st === "partchk" ? "Closed on some of your trip dates." + ck : r.st === "off" ? (r.likely ? "Likely closed for your whole trip (based on last season)" : "Closed for your whole trip (" + fmtRange(R[0], R[1]) + ")") : r.st === "chk" ? "Check before visiting." + ck.replace(" Check before visiting", "") : "We haven't verified opening for your dates"}</div>` }
-  if ((a.special || []).length) rows.push(["Changed hours", a.special.map(x => fmtRange(day0(x[0]), day0(x[1])) + ": " + esc(x[2])).join("<br>")]);
-  if (a.holnote) rows.push(["New Year", esc(a.holnote)]);
-  const stl = a.na ? "Opening hours don't apply" : ({ verified: "Opening info checked", partial: "Partly checked", unverified: "Opening info not verified yet" }[a.status] || "");
-  if (!a.na && !a.holnote && a.kind !== "event" && a.status !== "unverified") rows.push(["New Year", a.hol ? "Schedule checked: open on days not listed as closed." : "No New Year schedule found: check before visiting between 28 Dec and 5 Jan."]);
-  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src_url ? ` · <a href="${esc(a.src_url)}" target="_blank" rel="noopener">official source</a>` : ""}${a.src ? ` · <a href="${gurl(a.src)}" target="_blank" rel="noopener">source guide</a>` : ""}</div></section>`;
+  if (R && !a.na) { const r = availR(p, R); if (r.st === "off") mine = `<div class="avmine off">Closed for your whole trip (${fmtRange(R[0], R[1])})</div>`; else if (r.st === "part") mine = `<div class="avmine part">Open on ${runTxt(r.open)} of your trip only</div>`; else if (a.kind === "event") mine = `<div class="avmine on">On during your trip dates</div>` }
+  const stl = "";
+  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}${a.na || a.kind === "event" ? "" : `<p class="avnote">These are the usual hours. Holidays and New Year can change them, so check with the place before you go.</p>`}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src_url ? ` · <a href="${esc(a.src_url)}" target="_blank" rel="noopener">official source</a>` : ""}${a.src ? ` · <a href="${gurl(a.src)}" target="_blank" rel="noopener">source guide</a>` : ""}</div></section>`;
 }
 function glance(p) {
   const a = p.av || {}; const T = trip(); const t = []; const st = T.st && T.st !== "st-sapporo" ? T.st : null;
@@ -565,7 +556,7 @@ function foodAnswer(f, R) {
   if (f.date) {
     const st = p => dayStatus(p, f.date);
     const ok = full.filter(p => st(p) === "open"), chk = full.filter(p => ["usual", "check", "unknown"].includes(st(p))), cl = full.filter(p => isOff(st(p)));
-    h += ok.length ? `<div class="grp">Confirmed open on ${esc(f.dlab)} (${ok.length})</div>${ok.map(p => lrow(p, sub(p), [f.date, f.date])).join("")}` : `<div class="notice">${SV(IC.warn, 16)} <span>No place in our guides is <b>confirmed</b> open on ${esc(f.dlab)} for this search. Many restaurants don't publish New Year hours.</span></div>`;
+    h += ok.length ? `<div class="grp">No published closure on ${esc(f.dlab)} (${ok.length})</div><p class="note p0">Usual hours shown. Holiday hours can differ, so check with the place.</p>${ok.map(p => lrow(p, sub(p), [f.date, f.date])).join("")}` : `<div class="notice">${SV(IC.warn, 16)} <span>Every match publishes a closure on ${esc(f.dlab)}.</span></div>`;
     if (chk.length) h += `<details class="all" open><summary>Not confirmed for ${esc(f.dlab)}: check before going (${chk.length})</summary>${chk.map(p => lrow(p, sub(p), [f.date, f.date])).join("")}</details>`;
     if (cl.length) h += `<details class="all"><summary>Closed on ${esc(f.dlab)} (${cl.length})</summary>${cl.map(p => lrow(p, sub(p), [f.date, f.date])).join("")}</details>`;
   } else if (full.length) {
@@ -680,10 +671,10 @@ function qplan(id) {
   const prob = []; 
   const rows = steps.map((x, i) => { const st = dayStatus(x.p, D0); const lab = DS_LABEL[st]; if (isOff(st) || st === "check" || st === "unknown") prob.push([x.p, st]);
     const cls = isOff(st) ? "off" : st === "open" ? "now" : st === "usual" ? "usual" : st === "na" ? "" : st === "check" ? "chk" : "unv";
-    return `<li class="qs ${isOff(st) ? "bad" : ""}"><div class="qt">${esc(x.time)}</div><div class="qn">${i + 1}</div><div class="qb"><a href="#/place/${x.p.id}"><b>${esc(x.p.n)}</b></a>${x.dur ? ` <small>· ${esc(x.dur)}</small>` : ""}${st !== "na" ? ` <span class="date ${cls}">${esc(lab)}</span>` : ""}<p>${esc(x.how)}</p>${x.p.av && x.p.av.hours ? `<small class="hrs">${esc(x.p.av.hours)}</small>` : ""}${x.alt && !isOff(dayStatus(x.alt, D0)) ? `<small class="hrs">Alternative: <a class="lnk" href="#/place/${x.alt.id}">${esc(x.alt.n)}</a></small>` : ""}</div></li>` }).join("");
+    return `<li class="qs ${isOff(st) ? "bad" : ""}"><div class="qt">${esc(x.time)}</div><div class="qn">${i + 1}</div><div class="qb"><a href="#/place/${x.p.id}"><b>${esc(x.p.n)}</b></a>${x.dur ? ` <small>· ${esc(x.dur)}</small>` : ""}${isOff(st) ? ` <span class="date off">Closed</span>` : ""}<p>${esc(x.how)}</p>${x.p.av && x.p.av.hours ? `<small class="hrs">${esc(x.p.av.hours)}</small>` : ""}${x.alt && !isOff(dayStatus(x.alt, D0)) ? `<small class="hrs">Alternative: <a class="lnk" href="#/place/${x.alt.id}">${esc(x.alt.n)}</a></small>` : ""}</div></li>` }).join("");
   V().innerHTML = `<div class="narrow"><a class="back" href="#/dest/${P.city}">${SV(IC.back || IC.arrow, 14)} ${esc(HUBS[P.city].city)}</a><h1 class="ph1">${esc(P.t)}</h1><p class="lead">${esc(P.sub)}.</p>
    <div class="qdate"><label>Your date <input type="date" value="${iso(D0)}" onchange="location.hash='#/route/${id}?d='+this.value"></label></div>
-   ${prob.length ? `<div class="notice">${SV(IC.warn, 16)} <span>On ${fmtD(D0)}: ${prob.map(([p, st]) => `<b>${esc(p.n)}</b> ${isOff(st) ? "is closed" : st === "check" ? "has no New Year schedule (check before going)" : "has unverified opening"}`).join("; ")}.</span></div>` : `<div class="notice ok">${SV(IC.cal, 16)} <span>Every stop with opening hours is open or usually open on ${fmtD(D0)}.</span></div>`}
+   ${prob.length ? `<div class="notice">${SV(IC.warn, 16)} <span>On ${fmtD(D0)}: ${prob.map(([p, st]) => `<b>${esc(p.n)}</b> ${isOff(st) ? "is closed" : st === "check" ? "has no New Year schedule (check before going)" : "has unverified opening"}`).join("; ")}.</span></div>` : `<div class="notice ok">${SV(IC.cal, 16)} <span>No stop has a published closure on ${fmtD(D0)}. Usual hours shown; check holiday hours with each place.</span></div>`}
    <ol class="qsteps">${rows}</ol><div id="qmap" class="mini side"></div>
    <p class="note">${esc(P.timed)} Walking and transport times only where our guides give them.</p><div class="grp">From our guides</div><div class="glist">${P.g.map(g => glink(g)).join("")}</div></div>`;
   const ps = steps.map(x => x.p).filter((p, i, a) => p.ll && a.indexOf(p) === i);
