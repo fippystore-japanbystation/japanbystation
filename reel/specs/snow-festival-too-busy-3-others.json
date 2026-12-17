@@ -1,0 +1,225 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "contrast",
+ "slug": "snow-festival-too-busy-3-others",
+ "keyword": "WINTERFESTIVAL",
+ "guide": "hokkaido-winter-festivals-2027",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "Godzilla",
+  "free",
+  "weekday",
+  "candles"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Asahikawa",
+  "Shikotsu",
+  "Chitose",
+  "Otaru",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo Snow Festival (4–11 Feb 2027) too busy? Three others: Asahikawa Winter Festival (6–11 Feb, free, Godzilla main snow sculpture about 120 m wide, 1 h 25 by train); Lake Shikotsu Ice Festival (30 Jan–23 Feb, weekdays ¥1,000, weekends ¥3,000, bus from New Chitose); Otaru Snow Light Path (6–13 Feb, 17:00–21:00, free, 41 min by train, last train 23:08).",
+ "test": "contrast",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Snow Festival",
+   "too busy?",
+   "Try these 3"
+  ]
+ },
+ "cover": {
+  "title": "Snow Festival|too busy?|[Try these 3]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "s8.jpg",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "x_s0.mp4"
+    ],
+    [
+     "s3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Snow Festival too busy? Try these three instead.",
+     "Sapporo Snow Festival too busy? Try these 3 instead."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "a1.jpg"
+    ],
+    [
+     "a4.jpg"
+    ],
+    [
+     "a5.jpg"
+    ],
+    [
+     "a8.jpg"
+    ],
+    [
+     "a3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Godzilla, made of snow.",
+     "One: Godzilla, made of snow."
+    ],
+    [
+     "Asahikawa's winter festival is free, from the sixth to the eleventh of February.",
+     "Asahikawa's winter festival is free, from 6 to 11 February."
+    ],
+    [
+     "This winter's main sculpture is Godzilla, about a hundred and twenty metres wide.",
+     "This winter's main sculpture is Godzilla, about 120 m wide."
+    ],
+    [
+     "It's an hour and twenty-five minutes by train from Sapporo, then about twenty minutes on foot.",
+     "It's 1 h 25 by train from Sapporo, then about 20 minutes on foot."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Godzilla in snow",
+    "small": "Asahikawa, 6–11 Feb, free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "s4.jpg"
+    ],
+    [
+     "as_ice.mp4"
+    ],
+    [
+     "s5.jpg"
+    ],
+    [
+     "s2.jpg"
+    ],
+    [
+     "s8.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: blue ice at Lake Shikotsu.",
+     "Two: blue ice at Lake Shikotsu."
+    ],
+    [
+     "From the thirtieth of January to the twenty-third of February, you walk through towers of frozen lake water.",
+     "From 30 January to 23 February, you walk through towers of frozen lake water."
+    ],
+    [
+     "Go on a weekday. Entry is one thousand yen, not three thousand.",
+     "Go on a weekday. Entry is ¥1,000, not ¥3,000."
+    ],
+    [
+     "Come at three, and book the festival bus back, so you can stay for the lights.",
+     "Come at 3 pm, and book the festival bus back, so you can stay for the lights."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Blue ice by a lake",
+    "small": "Lake Shikotsu, 30 Jan – 23 Feb"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "o2.jpg"
+    ],
+    [
+     "o6.jpg"
+    ],
+    [
+     "di_vt.mp4"
+    ],
+    [
+     "o3.jpg"
+    ],
+    [
+     "o5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: candles in Otaru's snow.",
+     "Three: candles in Otaru's snow."
+    ],
+    [
+     "From the sixth to the thirteenth of February, candles light the canal from five to nine.",
+     "From 6 to 13 February, candles light the canal from 5 to 9 pm."
+    ],
+    [
+     "It's free, and forty-one minutes by train from Sapporo.",
+     "It's free, and 41 minutes by train from Sapporo."
+    ],
+    [
+     "The paths are icy, so wear shoes with grip. The last train back is at eleven oh eight.",
+     "The paths are icy, so wear shoes with grip. The last train back is at 23:08."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Candles in the snow",
+    "small": "Otaru, 6–13 Feb, free"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "o1.jpg"
+    ],
+    [
+     "x_s1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full winter festival guide.",
+     "Comment DM for our full winter festival guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Snow Festival too busy? Try these 3 instead ❄️🏮\nHokkaido this winter · all dates 2027\n\n1️⃣ Godzilla in snow, Asahikawa\n6–11 February, free. This winter's main sculpture is Godzilla, about 120 m wide. 1 h 25 by train from Sapporo, then about 20 min on foot. There was no shuttle bus last year.\n\n2️⃣ Blue ice, Lake Shikotsu\n30 January – 23 February. ¥1,000 on weekdays, ¥3,000 at weekends and on holidays. Lights from 16:30. The festival bus from New Chitose Airport is ¥2,000 each way; book by 20:30 the day before.\n\n3️⃣ Candles in the snow, Otaru\n6–13 February, 17:00–21:00, free. 41 min by train from Sapporo (¥800), last train back 23:08.\n\nThe Sapporo Snow Festival itself is 4–11 February, and it's still worth an evening.\n\n💬 Comment DM and we'll send you our full winter festival guide (8 festivals side by side, which ones fit in one trip, and where to sleep when Sapporo is full).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos from earlier years via Wikimedia Commons: t-konno, Nagono, 京浜にけ, 欅 (CC BY-SA 3.0), Takeshi Aida (CC BY-SA 4.0). 🎥 Video clips: Pexels (ice and train clips are illustrative).\n\n#Hokkaido #SapporoSnowFestival #Asahikawa #Otaru #JapanWinter"
+}

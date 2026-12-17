@@ -1,0 +1,225 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "daytrip",
+ "slug": "drift-ice-from-sapporo-3-ways",
+ "keyword": "DRIFTICE",
+ "guide": "abashiri-drift-ice-cruise-aurora",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "icebreaker",
+  "last day",
+  "first boat",
+  "mid-February"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Mombetsu",
+  "Sounkyo",
+  "Abashiri",
+  "Chitose",
+  "Memanbetsu",
+  "Hokkaido"
+ ],
+ "promise": "Drift ice from Sapporo, three ways: one long bus day (about 12.5 h, icebreaker at Mombetsu + Sounkyo ice festival, bring lunch, not on your last day); a night in Abashiri (Aurora icebreaker ¥7,000 about 1 h, train about 5 h 20, first boat); fly to Memanbetsu (about 45 min from New Chitose, about 1 h 50 from Haneda). Boat 20 Jan–31 Mar, ice likeliest mid-Feb to early March, never promised.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Drift ice",
+   "from Sapporo?",
+   "3 ways to do it"
+  ]
+ },
+ "cover": {
+  "title": "Drift ice|from Sapporo?|[3 ways to do it]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "d2.jpg",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "di_v1.mp4"
+    ],
+    [
+     "d2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Drift ice from Sapporo? Three ways to do it.",
+     "Drift ice from Sapporo? 3 ways to do it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "di_v3.mp4"
+    ],
+    [
+     "x_bus.mp4"
+    ],
+    [
+     "d9.jpg"
+    ],
+    [
+     "d10.jpg"
+    ],
+    [
+     "x_ab.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: in one long day.",
+     "One: in one long day."
+    ],
+    [
+     "A bus tour takes about twelve and a half hours, there and back.",
+     "A bus tour takes about 12.5 hours, there and back."
+    ],
+    [
+     "You get about an hour on an icebreaker in Mombetsu, then the Sounkyo ice festival.",
+     "You get about an hour on an icebreaker in Mombetsu, then the Sounkyo ice festival."
+    ],
+    [
+     "Bring your own lunch, and don't book it for your last day. Snow can close the roads.",
+     "Bring your own lunch, and don't book it for your last day. Snow can close the roads."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "One long day",
+    "small": "about 12.5 hours by bus"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "di_vt.mp4"
+    ],
+    [
+     "d8.jpg"
+    ],
+    [
+     "d7.jpg"
+    ],
+    [
+     "d5.jpg"
+    ],
+    [
+     "d6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: stay a night in Abashiri.",
+     "Two: stay a night in Abashiri."
+    ],
+    [
+     "The train from Sapporo takes about five hours twenty, so don't rush back.",
+     "The train from Sapporo takes about 5 h 20, so don't rush back."
+    ],
+    [
+     "The icebreaker there is seven thousand yen for about an hour.",
+     "The icebreaker there is ¥7,000 for about an hour."
+    ],
+    [
+     "Book the first boat in the morning. If it's cancelled, you can still try a later one.",
+     "Book the first boat in the morning. If it's cancelled, you can still try a later one."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Stay one night",
+    "small": "Abashiri, boat ¥7,000"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "di_vj.mp4"
+    ],
+    [
+     "d12.jpg"
+    ],
+    [
+     "d4.jpg"
+    ],
+    [
+     "d11.jpg"
+    ],
+    [
+     "di_v1b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: fly there.",
+     "Three: fly there."
+    ],
+    [
+     "It's about forty-five minutes from New Chitose to Memanbetsu, the airport near Abashiri.",
+     "It's about 45 minutes from New Chitose to Memanbetsu, the airport near Abashiri."
+    ],
+    [
+     "Go from mid-February to early March. That's when the ice is most likely.",
+     "Go from mid-February to early March. That's when the ice is most likely."
+    ],
+    [
+     "But it moves with the wind, so nobody can promise you'll see it.",
+     "But it moves with the wind, so nobody can promise you'll see it."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Fly there",
+    "small": "about 45 min from New Chitose"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "d3.jpg"
+    ],
+    [
+     "di_v3b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full drift ice guide.",
+     "Comment DM for our full drift ice guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Drift ice from Sapporo? 3 ways to do it 🚢❄️\nHokkaido this winter\n\n1️⃣ One long day by bus\nAbout 12.5 hours from Sapporo: an icebreaker in Mombetsu, then the Sounkyo ice festival (23 Jan – 7 Mar). Bring your own lunch and don't book it for your last day, because snow can close the roads.\n\n2️⃣ Stay a night in Abashiri\nThe Aurora icebreaker is ¥7,000 for about an hour, 20 Jan – 31 Mar. The train from Sapporo takes about 5 h 20 (¥10,870). Take the first boat in the morning, so you can still try a later one if it's cancelled.\n\n3️⃣ Fly there\nAbout 45 min from New Chitose, or about 1 h 50 from Tokyo Haneda, to Memanbetsu Airport near Abashiri.\n\nBest chance of ice: mid-February to early March. It moves with the wind, so nobody can promise it.\n\n💬 Comment DM and we'll send you our full drift ice guide (sailing times, the best seats, what to wear on deck and the train that runs along the ice).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: kkawamura, スミス1919, koichi_hayakawa (CC BY 4.0), Lkj12344321 (CC BY-SA 4.0), hj695gz (CC BY 3.0, an earlier Garinko ship), Outside147 (CC BY-SA 3.0), 663highland (CC BY 2.5), 221.20 (public domain). 🎥 Video clips: Pexels (the sea ice clips are illustrative).\n\n#DriftIce #Hokkaido #Abashiri #Sapporo #JapanWinter"
+}

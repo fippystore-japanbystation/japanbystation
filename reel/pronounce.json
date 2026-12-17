@@ -1,6 +1,12 @@
 {
  "_note": "Japanese words the English voice must say the Japanese way (romaji -> IPA by rule in pronounce.py). Add every new place, station, line, dish or shop name a Reel says. 'override' = exact IPA when the rule is not good enough.",
  "words": [
+  "Sounkyo",
+  "Memanbetsu",
+  "Abashiri",
+  "Mombetsu",
+  "Nijo",
+  "Garaku",
   "Tokyo",
   "Osaka",
   "Kyoto",

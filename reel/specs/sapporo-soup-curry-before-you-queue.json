@@ -1,0 +1,220 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "food",
+ "slug": "sapporo-soup-curry-before-you-queue",
+ "keyword": "GARAKU",
+ "guide": "sapporo-soup-curry-how-to-order",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "moved",
+  "medium",
+  "airport",
+  "before security"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Garaku",
+  "Nijo",
+  "Chitose",
+  "Hokkaido"
+ ],
+ "promise": "Soup curry in Sapporo, three things before you queue: Garaku moved in October 2025 (South 3 East 2, behind Nijo Market, 11:30–15:30 and 17:00–21:00, stops when the soup runs out); how to order (chicken leg ¥1,480, spice 1 = none, 3 = medium, 6+ costs extra, medium rice 200 g); the New Chitose Airport branch, 3rd floor, domestic terminal, before security, 9:00–21:00.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Soup curry",
+   "in Sapporo?",
+   "Before you queue"
+  ]
+ },
+ "cover": {
+  "title": "Soup curry|in Sapporo?|[Before you queue]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "c1.jpg",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sc_v1.mp4"
+    ],
+    [
+     "c1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Soup curry in Sapporo? Three things before you queue.",
+     "Soup curry in Sapporo? 3 things before you queue."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "x_s7.mp4"
+    ],
+    [
+     "c7.jpg"
+    ],
+    [
+     "x_ab.mp4"
+    ],
+    [
+     "c3.jpg"
+    ],
+    [
+     "sc_v6.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the famous shop has moved.",
+     "One: the famous shop has moved."
+    ],
+    [
+     "Garaku left its old basement in October twenty twenty-five. Now it's behind Nijo Market.",
+     "Garaku left its old basement in October 2025. Now it's behind Nijo Market."
+    ],
+    [
+     "Some guides still show the old address, so check your map.",
+     "Some guides still show the old address, so check your map."
+    ],
+    [
+     "It's closed from three thirty to five, and it stops when the soup runs out.",
+     "It's closed from 3:30 to 5 pm, and it stops when the soup runs out."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Garaku has moved",
+    "small": "now behind Nijo Market"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "c2.jpg"
+    ],
+    [
+     "sc_v3.mp4"
+    ],
+    [
+     "sc_v2.mp4"
+    ],
+    [
+     "sc_v5.mp4"
+    ],
+    [
+     "c4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: how to order.",
+     "Two: how to order."
+    ],
+    [
+     "Pick a curry first. Chicken leg with vegetables is one thousand four hundred and eighty yen.",
+     "Pick a curry first. Chicken leg with vegetables is ¥1,480."
+    ],
+    [
+     "Then the spice. One isn't spicy, three is medium, and six or more costs extra.",
+     "Then the spice. 1 isn't spicy, 3 is medium, and 6 or more costs extra."
+    ],
+    [
+     "Then the rice. Medium is two hundred grams, more than a normal bowl.",
+     "Then the rice. Medium is 200 g, more than a normal bowl."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "How to order",
+    "small": "curry, spice, rice"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sc_ana.mp4"
+    ],
+    [
+     "c8.jpg"
+    ],
+    [
+     "c9.jpg"
+    ],
+    [
+     "c5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: or eat it at the airport.",
+     "Three: or eat it at the airport."
+    ],
+    [
+     "Garaku has a branch on the third floor of New Chitose's domestic terminal, before security.",
+     "Garaku has a branch on the third floor of New Chitose's domestic terminal, before security."
+    ],
+    [
+     "It's open from nine in the morning to nine at night.",
+     "It's open from 9 am to 9 pm."
+    ],
+    [
+     "So if the line in town is too long, have it on your last day instead.",
+     "So if the line in town is too long, have it on your last day instead."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Or at the airport",
+    "small": "New Chitose, 9:00–21:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "c6.jpg"
+    ],
+    [
+     "x_s2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full soup curry guide.",
+     "Comment DM for our full soup curry guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Soup curry in Sapporo? 3 things before you queue 🍛❄️\nHokkaido this winter\n\n1️⃣ The famous shop has moved\nGaraku's main shop left its old basement in October 2025. New address: South 3 East 2 (Minami 3-jo Higashi 2), basement, behind Nijo Market. 11:30–15:30 and 17:00–21:00, or until the soup runs out.\n\n2️⃣ How to order\nPick a curry (chicken leg with vegetables ¥1,480), then the spice, then the rice. 1 isn't spicy, 3 is medium, 6–19 is +¥110 and 20–40 is +¥210. Medium rice is 200 g, large is +¥110.\n\n3️⃣ Or eat it at the airport\nNew Chitose, domestic terminal, 3rd floor, before security. 9:00–21:00, last order 20:30.\n\nPrices: Garaku's own menu, December 2026. The airport menu can differ.\n\n💬 Comment DM and we'll send you our full soup curry guide (5 shops compared, the quiet hour, and where to go when it's closed).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons (soup curry from several shops, not all Garaku): Otkoyg, Savannah Rivka, NZ 토끼들, Eok12 (CC BY-SA 4.0), Benford Choi (CC BY-SA 3.0), Wing1990hk (CC BY 3.0), inunami (CC BY 2.0), Abasaa (public domain). 🎥 Video clips: Pexels (cooking clips are illustrative).\n\n#Sapporo #SoupCurry #Hokkaido #SapporoFood #NewChitose"
+}
