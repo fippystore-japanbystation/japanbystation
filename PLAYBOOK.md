@@ -941,3 +941,4 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - GA4 custom dimensions added 17 Dec: search_term, no_results, view, item, region, guide, place, from (+ partner, block). Launch test traffic: 1 user, utm_campaign=launch_test, ~20:15 MYT.
 - Baseline 10–16 Dec: 432 sessions, 379 users, 549 views, 64.35% engaged, 20 key events.
 - Follow-ups scheduled in this chat: 18 Dec 20:23 (24h), 24 Dec (7d), 31 Dec (14d), 14 Jan (28d) MYT.
+- DM ANSWERS TO REAL QUESTIONS (Ling 17 Dec 20:34, after the Nur Azra Haneda reply): share LESS. 2–3 short messages max, just the direct answer + the useful link/booking line. No "the catch is…" caveats, no "worth calling them to check", no splitting into many messages. (The 7-message Haneda reply was too long.)
