@@ -602,8 +602,17 @@ table.quick{display:table;padding:0;gap:0;max-width:760px}
 table.quick thead{display:table-header-group}table.quick tbody{display:table-row-group}
 @media(max-width:600px){table.quick{font-size:13.5px}table.quick td b,table.quick th,table.quick td{white-space:normal}table.quick th,table.quick td{padding:9px 6px;overflow-wrap:break-word;hyphens:auto}table.quick th{font-size:12.5px}table.quick th:first-child,table.quick td:first-child{padding-left:10px}}
 @media(max-width:600px){table.quick:has(th:nth-child(5)){display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13px}table.quick:has(th:nth-child(5)) th,table.quick:has(th:nth-child(5)) td{padding:8px 5px}} /* 5+ columns: swipe sideways only if the words do not fit */
-/* 17 Dec: Discover in the site nav */
-.nav .links a.nav-disc{color:#1f3b57;font-weight:700}.nav .links a.nav-disc .nd-new{display:inline-block;margin-left:5px;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:#ffe9d6;color:#9a4a00;border-radius:999px;padding:2px 6px;vertical-align:2px}
+/* 17 Dec: Discover in the site nav — soft glowing pill with a gentle shine */
+.nav .links a.nav-disc{position:relative;overflow:hidden;white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;color:#173a5c!important;font-weight:800;padding:6px 13px 6px 11px;border-radius:999px;
+background:linear-gradient(135deg,#FFF3C4 0%,#FFE1EC 45%,#DDEBFF 100%);border:1px solid rgba(23,58,92,.18);
+box-shadow:0 0 0 0 rgba(255,190,90,.55);animation:ndGlow 2.6s ease-in-out infinite}
+.nav .links a.nav-disc::before{content:"✨";margin-right:4px;font-size:.95em}
+.nav .links a.nav-disc::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;
+background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.85) 50%,rgba(255,255,255,0) 100%);transform:skewX(-20deg);animation:ndShine 3.2s ease-in-out infinite}
+.nav .links a.nav-disc:hover{background:linear-gradient(135deg,#FFE9A8 0%,#FFD0E0 45%,#C9DEFF 100%)}
+@keyframes ndGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,190,90,.45)}50%{box-shadow:0 0 12px 3px rgba(255,190,90,.55)}}
+@keyframes ndShine{0%,55%{left:-60%}85%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.nav .links a.nav-disc,.nav .links a.nav-disc::after{animation:none}}
 
 /* ===== EDITORIAL v1 (Ling 6 Dec 2026 23:13) =====================================
    A quiet, editorial design system on top of the old playful theme.
