@@ -39,11 +39,11 @@
   "lines": [
    "Snow Festival",
    "too busy?",
-   "Try these 3"
+   "3 others to try"
   ]
  },
  "cover": {
-  "title": "Snow Festival|too busy?|[Try these 3]",
+  "title": "Snow Festival|too busy?|[3 others to try]",
   "category": "HOKKAIDO THIS WINTER",
   "color": "sky",
   "clip": "s8.jpg",
@@ -62,8 +62,8 @@
    ],
    "clauses": [
     [
-     "Sapporo Snow Festival too busy? Try these three instead.",
-     "Sapporo Snow Festival too busy? Try these 3 instead."
+     "Snow Festival too busy? Three others to try.",
+     "Snow Festival too busy? 3 others to try."
     ]
    ]
   },

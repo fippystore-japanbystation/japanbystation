@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-soup-curry-before-you-queue",
+ "spec": "reel/specs/sapporo-soup-curry-before-you-queue.json",
+ "video": "reel/out/sapporo-soup-curry-before-you-queue.mp4",
+ "why_in_set": "v3 run 17 Dec ~21:00 MYT: food slot. A changed fact (Garaku moved) + how to order + airport branch; new page adds five shops, the quiet hour, allergies.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real soup curry photos from Sapporo-style shops, Nijo Market, New Chitose; cooking clips illustrative and labelled"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "s-garaku.com shop list + menu, hokkaido-airports.com read 17 Dec 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant or back-turned figures"
+  }
+ }
+}

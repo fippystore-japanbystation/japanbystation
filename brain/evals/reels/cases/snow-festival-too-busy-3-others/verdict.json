@@ -1,0 +1,20 @@
+{
+ "slug": "snow-festival-too-busy-3-others",
+ "spec": "reel/specs/snow-festival-too-busy-3-others.json",
+ "video": "reel/out/snow-festival-too-busy-3-others.mp4",
+ "why_in_set": "v3 run 17 Dec ~21:00 MYT: contrast slot. Three festivals instead of Sapporo's; new page compares nine, with two plans and where to sleep.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Asahikawa, Shikotsu and Otaru festival photos from earlier years, labelled in the caption; no Godzilla picture shown"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "asahikawa-winterfes.jp read 17 Dec 2026; Shikotsu 12 Dec, Otaru 15-17 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant or back-turned figures"
+  }
+ }
+}
