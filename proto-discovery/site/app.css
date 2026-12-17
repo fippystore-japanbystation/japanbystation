@@ -325,3 +325,9 @@ details.all .tblw{margin:10px 0 0}
 .rtabs a{flex:0 0 auto;padding:8px 16px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:#fff;color:#1d2b24;font-weight:700;font-size:14px;text-decoration:none}
 .rtabs a.on{background:#1d2b24;color:#fff;border-color:#1d2b24}
 @media (min-width:900px){.rtabs{padding:14px 24px 6px}}
+/* v3.1 hero slide */
+.slide.hero0 picture,.slide.hero0 picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .hcred{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:rgba(255,255,255,.78);text-shadow:0 1px 3px rgba(0,0,0,.6);z-index:3}
+.btns a.pri2{background:#1d2b24;color:#fff}
+
+.slide.hero0 img{object-position:var(--pos)}@media (max-width:700px){.slide.hero0 img{object-position:var(--posm)}}

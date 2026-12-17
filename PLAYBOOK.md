@@ -918,3 +918,11 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - Data: Hokkaido 150 places (+18 from the queue, 147 mapped), Osaka 138, Tokyo 154. Restaurants for Osaka/Tokyo come from the food guides' structured picks (pinned at the station, marked approximate). Sights from guide keyfacts only.
 - App: region tabs (Hokkaido / Osaka / Tokyo), region home, region hub, area hubs (Namba, Umeda, Shibuya, Shinjuku, Tokyo Station, Ueno, Asakusa), plan steps per region. Source in proto-discovery/.
 - To publish after OK: python3 /home/claude/proto/make_beta.py (no argument = into site/discover), then save + deploy-site, and update entry labels ("Discover Hokkaido" -> "Discover Japan") if Ling agrees.
+
+## 17 Dec 18:18 — Discover positioning (Ling + ChatGPT)
+- Japan by Station = Japan travel discovery and planning. Not a restaurant directory; no restaurant distances/geocoding projects.
+- Ordinary restaurants: out of Discover feeds, Inspire, default map and nearby lists. They stay in food search / food finder / station food guides / city-hub breakfast. On the map: one pin per station food guide ("Namba Station: 30 food picks"). No pin + no distance unless coordinates are exact; button "Find on Google Maps" (search URL by name + Japanese name + area).
+- No "Find restaurants nearby" button (Ling dropped it). No curated restaurant list. Food EXPERIENCES stay (markets, food streets, factories, tours; unique ones like dozeu/chanko). Bookable (GYG etc.) or truly unique only.
+- Slide 1 of each region = evergreen "Discover <Region>" with a wow photo; seasonal slides show only while live.
+- Main metric: travel discoveries excluding restaurants and stations (content_report.json). Long-term targets (Ling): Hokkaido 200, Tokyo & surroundings 250, Osaka & surroundings 180, Kyoto 120, Kyushu 150, Okinawa 100, others 200 = 1,200. Quality over count.
+- After launch: daily 3 Osaka + 3 Tokyo in-depth activity pieces ("what you can do in Japan").

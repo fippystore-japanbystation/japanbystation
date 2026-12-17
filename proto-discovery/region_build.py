@@ -131,7 +131,7 @@ def picks(region, secs, STLL):
             gs, nm = mentions(secs, [name.split(",")[0].split(" (")[0]], g)
             out.append(dict(id=pid, n=name, al=[ja] if ja else [], ty="food", area=nbh, ll=STLL[st], approx=True, approxnote=f"Pin at the station; the shop is about {k['walk_min']} min on foot ({k['exit']})",
                             why=k.get("hook", ""), t=None, tt=None, v="45 min", car=False, tags=tags, st=None, season="All year", img=img, credit=credit, g=g, mentions=gs, nment=nm, ot={}, hook=k.get("hook", ""),
-                            ph=2 if img else 0, closed=[], av=av, intro=intro, hl=hl, kind="place", new=True, region=region,
+                            ph=2 if img else 0, closed=[], av=av, intro=intro, hl=hl, kind="place", new=True, region=region, stref=st,
                             food=dict(ja=ja, cz=cz, cuisine=cz[0].title(), dishes=k.get("order", ""), meals=meals, nbh=nbh, where=where, lo="", pay=pay, reserve="", fam="", chk=k.get("checked", ""))))
     return out
 

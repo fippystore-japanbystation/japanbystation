@@ -193,6 +193,37 @@ for p in _rp:
 places+=_rp; st.update(_rst)
 for p in places:
     if p.get("img") and "upload.wikimedia.org" in p["img"]: p["img"]=re.sub(r"/(1[0-9]{3}|[2-9][0-9]{3})px-",r"/960px-",p["img"])
+from avail_def import A
+# v3.1 (Ling 17 Dec 18:07/18:18): ordinary restaurants leave discovery; only real food experiences stay.
+EXPF={"sankaku-market","furano-cheese","furano-winery","beer-garden","nijo-market","curb-market","hakodate-asaichi","susukino","ramen-yokocho","ramen-dojo-chitose","letao",
+      "ekini-market","donburi-yokocho","kuromon","kizu-market","tsuruhashi","dotonbori","tsukiji","ameyoko","togoshi-ginza","monja-street","komagata-dozeu","chanko-kirishima",
+      "ningyocho-sweets","yokohama-chinatown","tenjinbashisuji"}
+FG={"food-near-sapporo-station":"st-sapporo","food-near-namba-station":"st-namba","food-near-osaka-umeda-station":"st-osaka","shin-osaka-station-food-and-lockers":"st-shinosaka",
+    "food-near-shibuya-station":"st-shibuya","food-near-shinjuku-station":"st-shinjuku","food-near-tokyo-station":"st-tokyo","food-near-ueno-station":"st-ueno"}
+for p in places:
+    if p["ty"]=="food" and p["id"] not in EXPF:
+        p["rest"]=True
+        if p.get("g") in FG and not p.get("stref"): p["stref"]=FG[p["g"]]
+        if p.get("approx"): p["ll"]=None; p["approx"]=False; p.pop("approxnote",None)
+import collections as _C
+_cnt=_C.Counter(p["g"] for p in places if p.get("rest") and p.get("g") in FG)
+_reg={p["g"]:p["region"] for p in places if p.get("rest")}
+for g,stid in FG.items():
+    n=_cnt.get(g,0)
+    if n<5: continue
+    ll=st.get(stid,{}).get("ll") if isinstance(st.get(stid),dict) else None
+    if not ll:
+        _s=[p for p in places if p["id"] in (stid[3:]+"-station", stid[3:]) and p.get("ll")]; ll=_s[0]["ll"] if _s else None
+    if not ll: print("no ll for",stid); continue
+    sn=(st.get(stid) or {}).get("n") if isinstance(st.get(stid),dict) else None
+    sn=sn or G.get(stid,{}).get("n") if isinstance(G.get(stid),dict) else sn
+    nm=(sn or stid[3:].replace("-"," ").title())
+    img=guides.get(g,{}).get("img") if isinstance(guides.get(g),dict) else None
+    places.append(dict(id="food-"+stid[3:],n=f"{nm} Station: {n} food picks".replace("Station Station","Station").replace("Osaka / Umeda Station","Osaka / Umeda"),al=[],ty="food",area=nm,ll=ll,approx=False,
+        why=f"Our food guide for {nm}: {n} places with hours, days off, what to order and the exit to use.",t=None,tt=None,v="Food guide",car=False,tags=["food"],st=None,season="All year",
+        img=img,credit=credit_for(img,g) if img else None,g=g,mentions=[[g,"",""]],nment=1,ot={},hook="",ph=2 if img else 0,closed=[],av=A("station",src=g),
+        intro=f"Restaurants aren't pinned one by one on our map. Our {nm} food guide lists {n} places near the station, each with hours, days off, payment and the exit to use.",
+        hl=[f"{n} places in our guide","Hours, days off and payment for each","Which exit and how many minutes on foot"],kind="foodgroup",new=True,region=_reg.get(g,"hokkaido")))
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 
