@@ -84,8 +84,8 @@ def head(title,desc):
   }})();
   /* Microsoft Clarity (Ling 25 Nov): heatmaps + session recordings, loaded after the page */
   (function(){{
-      function cl(){{ (function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","zj80uizxew"); }}
-      if (document.readyState === "complete") setTimeout(cl,800); else window.addEventListener("load", function(){{ setTimeout(cl,800); }});
+      function cl(){{ try{{if(localStorage.getItem("jbs_team"))return}}catch(e){{}} (function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","zj80uizxew"); }}
+      if (document.readyState === "complete") setTimeout(cl,0); else window.addEventListener("DOMContentLoaded", function(){{ setTimeout(cl,0); }});   /* 17 Dec: load earlier so quick visitors from IG count too */
   }})();
 </script>
 </head>
