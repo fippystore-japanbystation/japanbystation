@@ -1,0 +1,330 @@
+# Discover Tokyo v1 (17 Dec 2026). Every fact is copied from the guide named in g (its keyfacts or body, checked date in that guide).
+# Restaurants come from the guides' structured picks (region_build.py); this file holds sights, events, experiences, day trips and stations.
+from avail_def import A, E
+TK = []
+def add(id, n, ty, area, g, why, intro, v, tags, al=(), car=False, t=None, tt=None, season="All year", hl=(), av=None, q=None, img=None):
+    TK.append(dict(id=id, n=n, ty=ty, area=area, g=g, why=why, intro=intro, v=v, tags=list(tags), al=list(al), car=car, t=t, tt=tt, season=season, hl=list(hl), av=av or A(src=g), q=q, img=img))
+
+SJ = "sensoji-morning-or-evening"
+add("sensoji", "Senso-ji", "sight", "Asakusa", SJ,
+    "Tokyo's oldest temple: grounds open 24 hours and free, gates and pagoda lit until about 23:00.",
+    "Go early for the temple without the Nakamise crowds, or after dark when Kaminarimon, Hozomon, the five-storied pagoda and the main hall are lit. Midday is the busiest time on Nakamise, the 250 m shopping street of about 90 stalls.",
+    "1 hour", ["temple", "free", "night", "photo", "history"], al=["Sensoji", "Senso-ji Temple", "Asakusa Kannon", "Kaminarimon", "Nakamise"],
+    hl=["Grounds open 24 hours, free", "Main hall 6:30–17:00 (Oct–Mar), 6:00–17:00 (Apr–Sep)", "Lit from sunset to about 23:00", "Breakfast nearby: MISOJYU's ¥850 miso soup set, 8:00–10:00"],
+    av=A(hours="Grounds 24 h · main hall 6:30–17:00 (Oct–Mar)", price="Free", status="verified", checked="2026-11-23", src=SJ), q="浅草寺")
+SC = "shibuya-crossing-view"
+add("shibuya-crossing", "Shibuya Crossing", "sight", "Shibuya", SC,
+    "Free to watch from Hachiko Square; the lights change about every 2 minutes.",
+    "The scramble crossing outside Shibuya Station. Watching from Hachiko Square is free; for the view from above, the MAG8 rooftop on MAGNET by SHIBUYA109 looks straight down on it.",
+    "30 min", ["free", "night", "photo", "views"], al=["Shibuya Crossing", "Scramble Crossing", "Hachiko", "Hachiko Square", "MAG8"],
+    hl=["Free from Hachiko Square (JR Hachiko Exit, subway A8)", "MAG8 rooftop: ¥1,800 with one drink, 10:00–22:00, no cash", "Starbucks in QFRONT: no reservations, no window seat promised"],
+    av=A(price="Free", status="verified", checked="2026-11-23", src=SC), q="渋谷スクランブル交差点")
+SS = "shibuya-sky-tickets-sunset"
+add("shibuya-sky", "Shibuya Sky", "views", "Shibuya", SS,
+    "An open rooftop 229 m up; sunset slots sell out first, two weeks ahead.",
+    "The rooftop deck on Shibuya Scramble Square. Web tickets go on sale two weeks ahead at midnight Japan time, in 20-minute slots; when the web sells out, so does the counter. In December the sun sets around 16:30.",
+    "1 hour", ["views", "night", "romantic", "photo"], al=["Shibuya Sky", "Shibuya Scramble Square"],
+    hl=["Web ¥2,700 before 15:00, ¥3,400 from 15:00 (counter ¥300 more)", "10:00–22:30, last entry 21:20", "Closed 1 January; shorter hours 31 Dec and 2–3 Jan", "Roof can close for wind or rain"],
+    av=A(closed=[["2027-01-01", "2027-01-01"]], hours="10:00–22:30 (last entry 21:20)", price="From ¥2,700 (web)", reserve="recommended", rnote="Sunset slots sell out: book when they open two weeks ahead.", status="verified", checked="2026-12-14", src=SS), q="渋谷スクランブルスクエア")
+MJ = "meiji-jingu-harajuku-hours-how-long"
+add("meiji-jingu", "Meiji Jingu", "sight", "Harajuku", MJ,
+    "A forest shrine a minute from Harajuku; free every day, gates open sunrise to sunset.",
+    "Tokyo's great forest shrine, about an hour for the shrine itself and two with the Inner Garden and the museum. It's Tokyo's busiest New Year shrine and stays open all night on 31 December.",
+    "1–2 hours", ["temple", "free", "nature", "walk"], al=["Meiji Jingu", "Meiji Shrine", "Meiji Jingu Museum"],
+    hl=["Free", "Gates: Dec 6:40–16:00, Jan 6:40–16:20, Feb 6:20–16:50", "Inner Garden ¥500; museum ¥1,000, closed Thursdays", "JR Harajuku 1 min, then 10 min to the main shrine"],
+    av=A(hours="Sunrise to sunset (Dec 6:40–16:00)", price="Free", status="verified", checked="2026-12-14", src=MJ), q="明治神宮")
+TL = "teamlab-planets-or-borderless"
+add("teamlab-planets", "teamLab Planets", "experience", "Toyosu", TL,
+    "Digital art you walk through barefoot, in water up to your knees; timed tickets online only, until the end of 2027.",
+    "Our pick of the two teamLabs: you walk barefoot through water that can reach your knees. Tickets are timed and sold online only, and adult prices change by date.",
+    "2 hours", ["art", "rainy", "indoor", "kids", "photo"], al=["teamLab Planets", "teamlab", "Planets"],
+    hl=["Adults ¥3,800, 13–17 ¥2,800, 4–12 ¥1,500 (dynamic)", "8:00–22:00, last entry 21:00", "Closed 14 Jan and 4 Feb 2027", "Shin-Toyosu Exit 1A, 3 min"],
+    av=A("experience", closed=[["2027-01-14", "2027-01-14"], ["2027-02-04", "2027-02-04"]], hours="8:00–22:00 (last entry 21:00)", price="Adults ¥3,800", reserve="required", rnote="Timed tickets online only; no door sales.", status="verified", checked="2026-12-12", src=TL), q="チームラボプラネッツ")
+add("teamlab-borderless", "teamLab Borderless", "experience", "Azabudai", TL,
+    "teamLab's borderless digital art museum at Azabudai Hills, 2 minutes from Kamiyacho.",
+    "Rooms of digital art with no map, and you keep your shoes on, at Azabudai Hills. No re-entry; adult prices change by date.",
+    "2 hours", ["art", "rainy", "indoor", "kids", "photo"], al=["teamLab Borderless", "Borderless", "Azabudai Hills"],
+    hl=["Adults ¥3,400, 13–17 ¥2,800, 4–12 ¥1,500", "8:30–21:00, last entry 20:00 (to 22:00 on 26–30 Dec)", "Closed 13, 19 Jan, 2, 17, 18 Feb 2027", "Kamiyacho Exit 5, 2 min"],
+    av=A("experience", closed=[["2027-01-13", "2027-01-13"], ["2027-01-19", "2027-01-19"], ["2027-02-02", "2027-02-02"], ["2027-02-17", "2027-02-18"]], hours="8:30–21:00 (last entry 20:00)", price="Adults ¥3,400", reserve="recommended", status="verified", checked="2026-12-12", src=TL), q="麻布台ヒルズ")
+ST = "tokyo-skytree-or-tokyo-tower"
+add("skytree", "Tokyo Skytree", "views", "Oshiage", ST,
+    "Decks at 350 m and 450 m; ¥500 cheaper online than at the counter.",
+    "Decks at 350 m and 450 m. Book online: counter tickets on the day cost ¥500 more, and counter sales can stop when it's busy.",
+    "1.5 hours", ["views", "night", "rainy", "kids"], al=["Skytree", "Tokyo Skytree", "Tembo Deck"],
+    hl=["Tembo Deck (350 m) from ¥1,800 online", "Deck + Galleria (450 m) from ¥3,000", "9:00–22:00, last entry 21:00", "Morning and night tickets +¥100 from 1 Feb 2027"],
+    av=A(hours="9:00–22:00 (last entry 21:00)", price="From ¥1,800 online", status="verified", checked="2026-12-13", src=ST), q="東京スカイツリー")
+add("tokyo-tower", "Tokyo Tower", "views", "Shiba", ST,
+    "Main Deck at 150 m, open to 23:00; on weekends you can climb 600 open-air steps.",
+    "Tokyo's red-and-white tower, with decks at 150 m and 250 m. On weekends and holidays you can walk up about 600 open-air steps to the Main Deck with a normal ticket. In December there's a free Christmas market at its foot.",
+    "1 hour", ["views", "night", "romantic"], al=["Tokyo Tower", "Main Deck", "Top Deck"],
+    hl=["Main Deck ¥1,500, 9:00–23:00 (last entry 22:30)", "Top Deck Tour ¥3,300 online", "Stairs: weekends and holidays 9:00–16:00; daily 26 Dec–3 Jan"],
+    av=A(hours="9:00–23:00 (last entry 22:30)", price="¥1,500", status="verified", checked="2026-12-13", src=ST), q="東京タワー")
+CS = "tokyo-station-character-street"
+add("character-street", "Tokyo Character Street", "family", "Tokyo Station", CS,
+    "Character shops in Tokyo Station Ichibangai B1, just outside the Yaesu gates.",
+    "Rows of character shops under Tokyo Station. Pokémon, Sanrio and DRAGON BALL have moved up to 1F; the Gashapon shop is cash only.",
+    "1 hour", ["kids", "shopping", "rainy", "indoor"], al=["Character Street", "Tokyo Character Street", "Pokemon Store Tokyo Station"],
+    hl=["Ichibangai B1, Yaesu Underground Central gate", "10:00–20:30 every day", "Pokémon, Sanrio and DRAGON BALL on 1F"],
+    av=A(hours="10:00–20:30", status="verified", checked="2026-12-06", src=CS), q="東京駅一番街")
+YG = "yanaka-ginza-which-direction"
+add("yanaka-ginza", "Yanaka Ginza", "sight", "Yanaka", YG,
+    "An old-Tokyo shopping street of about 60 shops; walk it from Nippori down the Yuyake Dandan steps.",
+    "Start at JR Nippori so you go down the Yuyake Dandan steps instead of climbing them, walk the 170 m street of about 60 shops, and finish at Sendagi, which has a lift to the platform.",
+    "1 hour", ["local", "food", "walk", "free", "retro"], al=["Yanaka", "Yanaka Ginza", "Yuyake Dandan", "Nippori", "Sendagi"],
+    hl=["About 170 m, about 60 shops", "5 min from Nippori or Sendagi", "Step-free: start and end at Sendagi"],
+    av=A(price="Free to walk", status="partial", checked="2026-11-23", src=YG, note="Each shop keeps its own hours."), q="谷中銀座")
+MN = "monzen-nakacho-market-day"
+add("fukagawa-fudoson", "Fukagawa Fudoson and Tomioka Hachimangu", "sight", "Monzen-Nakacho", MN,
+    "A fire ritual five times a day, and an antique market of about 140 stalls on set Sundays.",
+    "Two neighbouring temple-shrines in Monzen-Nakacho. Fukagawa Fudoson holds its goma fire ritual every day; Tomioka Hachimangu hosts an antique market of about 140 stalls on set Sundays. Tuesday to Friday is quietest.",
+    "1–2 hours", ["temple", "local", "free", "market"], al=["Monzen-Nakacho", "Fukagawa Fudoson", "Tomioka Hachimangu", "antique market"],
+    hl=["Goma fire ritual daily 9:00, 11:00, 13:00, 15:00, 17:00", "Gates 8:00–18:00; Tozai Line Exit 1, 2 min", "Antique market 6:00–17:00, free: 27 Dec, then 10, 24, 31 Jan 2027", "Fukagawa Juku lunch from 11:00, closed Mondays"],
+    av=A(hours="8:00–18:00", price="Free", status="verified", checked="2026-11-23", src=MN,
+         events=[E("Antique market", "2026-12-27", "2026-12-27", "6:00–17:00, about 140 stalls"), E("Antique market", "2027-01-10", "2027-01-10", "6:00–17:00"), E("Antique market", "2027-01-24", "2027-01-24", "6:00–17:00"), E("Antique market", "2027-01-31", "2027-01-31", "6:00–17:00")]), q="深川不動堂")
+KS = "kiyosumi-shirakawa-what-to-pay-for"
+add("kiyosumi-garden", "Kiyosumi Gardens", "nature", "Kiyosumi", KS,
+    "A pond garden for ¥150, 3 minutes from Kiyosumi-shirakawa; a full loop takes about 40 minutes.",
+    "A classic stroll garden around a big pond with stepping stones. Half of the loop is a flat wheelchair route; free guide walks run at weekends at 11:00 and 14:00.",
+    "45 min", ["nature", "walk", "budget", "photo"], al=["Kiyosumi Gardens", "Kiyosumi Teien", "Kiyosumi-shirakawa"],
+    hl=["¥150 (65+ ¥70)", "9:00–17:00, last entry 16:30", "Closed 29 Dec–1 Jan", "Exit A3, 3 min"],
+    av=A(closed=[["2026-12-29", "2027-01-01"]], hours="9:00–17:00 (last entry 16:30)", price="¥150", status="verified", checked="2026-11-23", src=KS), q="清澄庭園")
+SG = "shinjuku-two-hours-before-dinner"
+add("shinjuku-gyoen", "Shinjuku Gyoen", "nature", "Shinjuku", SG,
+    "Shinjuku's big garden; in winter it only works if you start by about 14:00. Closed Mondays.",
+    "A huge landscaped garden a short walk from Shinjuku. In winter it closes at 16:30, so it only fits a two-hour gap if you arrive by about 14:00. In cherry blossom season it's one of Tokyo's best spots, with timed booking on peak weekends.",
+    "1.5 hours", ["nature", "walk", "sakura", "photo"], al=["Shinjuku Gyoen", "Shinjuku Gyoen National Garden"],
+    hl=["Oct–Mar: 9:00–16:30, last entry 16:00", "Adults ¥500", "Closed Mondays, and 29 Dec–3 Jan", "Sakura season: open daily 25 Mar–24 Apr (2026)"],
+    av=A(closed=[["2026-12-29", "2027-01-03"]], weekly=[[1, None, None]], hours="9:00–16:30 (last entry 16:00)", price="¥500", status="verified", checked="2026-11-23", src=SG), q="新宿御苑")
+add("tocho", "Tokyo Metropolitan Government observatory", "views", "Shinjuku", SG,
+    "A free view from 202 m, open to 22:00, about 10 minutes from the JR West Gate.",
+    "The free alternative to the paid towers: the South Observatory of the Metropolitan Government Building, 202 m up. Expect a 20–30 minute lift queue.",
+    "45 min", ["views", "free", "night"], al=["Tocho", "Metropolitan Government Building", "Tokyo City Hall observatory"],
+    hl=["Free", "South Observatory 9:30–22:00 (last entry 21:30)", "About 10 min on foot from the JR West Gate", "20–30 min lift queue"],
+    av=A(hours="9:30–22:00 (last entry 21:30)", price="Free", status="verified", checked="2026-11-23", src=SG), q="東京都庁")
+MK = "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
+add("tsukiji", "Tsukiji Outer Market", "food", "Tsukiji", MK,
+    "About 460 food shops; best 9:00–13:00. Closed Sundays, holidays and most Wednesdays.",
+    "The market streets that stayed when the wholesale market moved to Toyosu. Start with fresh tamagoyaki at Tsukiji Yamachou on Namiyoke-dori. Mornings are best.",
+    "1–2 hours", ["food", "market", "breakfast", "local"], al=["Tsukiji", "Tsukiji Outer Market", "Tsukiji Jogai"],
+    hl=["About 460 shops", "Best 9:00–13:00", "Closed Sundays, holidays, most Wednesdays", "Year-end: open 27–30 Dec; closed 31 Dec–4 Jan"],
+    av=A(closed=[["2026-12-31", "2027-01-04"]], weekly=[[0, None, None]], hours="Best 9:00–13:00", status="verified", checked="2026-12-11", src=MK, note="Most Wednesdays closed too (official calendar); 27 Dec is a special Sunday opening."), q="築地場外市場")
+add("ameyoko", "Ameyoko", "food", "Ueno", MK,
+    "About 500 shops on a 500 m street between Ueno and Okachimachi; open daily, mostly cash.",
+    "A loud, cheap market street under and beside the train tracks, with seafood, snacks and standing bars that start early.",
+    "1 hour", ["food", "market", "local", "shopping"], al=["Ameyoko", "Ameya-Yokocho"],
+    hl=["About 500 shops, 500 m", "Between Ueno and Okachimachi stations", "Open daily; most shops cash only"],
+    av=A(status="partial", checked="2026-12-11", src=MK, note="Each shop keeps its own hours."), q="アメ横")
+add("togoshi-ginza", "Togoshi Ginza", "food", "Togoshi", MK,
+    "One of Tokyo's longest shopping streets: about 1.3 km and 400+ businesses.",
+    "A long neighbourhood shopping street by Togoshi-ginza Station, where locals actually shop and snack.",
+    "1–2 hours", ["food", "local", "shopping", "walk"], al=["Togoshi Ginza", "Togoshi"],
+    hl=["About 1.3 km, 400+ businesses", "Togoshi-ginza Station, Tokyu Ikegami Line"],
+    av=A(status="unverified", src=MK), q="戸越銀座商店街")
+TM = "tsukishima-monjayaki-how-to-cook"
+add("monja-street", "Tsukishima Monja Street", "food", "Tsukishima", TM,
+    "More than 80 monjayaki restaurants on one street; cook it yourself or let the staff do it.",
+    "Tokyo's own hot-plate dish, runnier than okonomiyaki, eaten straight off the griddle with a tiny spatula. Monja Kondo (1950) is the old name; at Moheji the staff cook it at your table.",
+    "1.5 hours", ["food", "local", "experience", "night"], al=["Tsukishima", "Monja Street", "monjayaki", "Kondo", "Moheji"],
+    hl=["More than 80 restaurants", "Monja Kondo Honten: Exit 8, 4 min; weekdays 17:00–22:00, weekends 11:30–22:00", "Moheji Honten: staff cook it for you, open daily"],
+    av=A(status="partial", checked="2026-12-08", src=TM, note="Each restaurant keeps its own hours."), q="月島もんじゃストリート")
+KD = "tokyo-with-kids-winter-indoor-days"
+add("ueno-zoo", "Ueno Zoo", "family", "Ueno", KD,
+    "Japan's first zoo (1882); ¥600 adults, children free up to elementary school. Closed Mondays.",
+    "Japan's oldest zoo, in Ueno Park next to the museums, so it pairs with the Science Museum on a cold day.",
+    "2 hours", ["kids", "animals", "budget"], al=["Ueno Zoo", "Onshi Ueno Zoo"],
+    hl=["¥600 adults, ¥200 junior high, free up to 6th grade", "9:30–17:00, entry until 16:00", "Closed Mondays"],
+    av=A(weekly=[[1, None, None]], hours="9:30–17:00 (entry until 16:00)", price="¥600", status="verified", checked="2026-12-11", src=KD), q="上野動物園")
+add("kahaku", "National Museum of Nature and Science", "family", "Ueno", KD,
+    "Dinosaurs and Japan's natural history in Ueno; ¥630, free for high-schoolers and under.",
+    "The big science museum in Ueno Park: an indoor day for children, free for anyone of high-school age or younger.",
+    "2–3 hours", ["kids", "rainy", "indoor", "museum"], al=["Science Museum", "Kahaku", "National Museum of Nature and Science"],
+    hl=["¥630 adults, free for high school and under", "9:00–17:00, last entry 16:30", "Closed Mondays and 28 Dec–1 Jan"],
+    av=A(closed=[["2026-12-28", "2027-01-01"]], weekly=[[1, None, None]], hours="9:00–17:00 (last entry 16:30)", price="¥630", status="verified", checked="2026-12-11", src=KD), q="国立科学博物館")
+add("sumida-aquarium", "Sumida Aquarium", "family", "Oshiage", KD,
+    "The aquarium in Tokyo Skytree Town; ¥2,700 adults, open to 20:00.",
+    "An indoor aquarium in Tokyo Skytree Town, easy to pair with the deck on a rainy day.",
+    "1.5 hours", ["kids", "animals", "rainy", "indoor"], al=["Sumida Aquarium"],
+    hl=["¥2,700 adults, ¥1,400 school age, ¥900 age 3+", "10:00–20:00, entry to 19:00"],
+    av=A(hours="10:00–20:00 (entry to 19:00)", price="¥2,700", status="verified", checked="2026-12-11", src=KD), q="すみだ水族館")
+add("toy-museum", "Tokyo Toy Museum", "family", "Yotsuya", KD,
+    "A hands-on toy museum in Yotsuya; closed Thursdays.",
+    "A hands-on toy museum, good for small children on a cold day. Advance tickets are cheaper.",
+    "2 hours", ["kids", "rainy", "indoor"], al=["Tokyo Toy Museum", "Toy Museum"],
+    hl=["Same day ¥1,500 adults, ¥1,100 children (¥1,200 / ¥900 in advance)", "10:00–16:00", "Closed Thursdays"],
+    av=A(weekly=[[4, None, None]], hours="10:00–16:00", price="¥1,500 adults", status="verified", checked="2026-12-11", src=KD), q="東京おもちゃ美術館")
+IL = "tokyo-winter-illuminations-2026"
+add("marunouchi-lights", "Marunouchi Illumination", "event", "Marunouchi", IL,
+    "About 1.2 km of lit trees on Naka-dori, a minute from Tokyo Station; the longest-running and free.",
+    "The 25th year of champagne-gold lights along Marunouchi Naka-dori, the office street by Tokyo Station. Free, and it runs into February.",
+    "45 min", ["illumination", "night", "free", "winter", "romantic"], al=["Marunouchi", "Naka-dori", "Marunouchi Illumination"], season="12 Nov 2026 – 14 Feb 2027",
+    hl=["12 Nov 2026 – 14 Feb 2027", "16:00–24:00 in December, 16:00–23:00 from January", "Free", "1 min from Tokyo Station Marunouchi South Exit"],
+    av=A("event", open=[["2026-11-12", "2027-02-14"]], outside="closed", hours="16:00–24:00 (Dec) · 16:00–23:00 (Jan–Feb)", price="Free", status="verified", checked="2026-12-06", src=IL), q="丸の内仲通り")
+add("midtown-lights", "Tokyo Midtown Christmas lights", "event", "Roppongi", IL,
+    "A 'Path of Light' of about 340,000 lights in Roppongi, to 25 December, free.",
+    "Tokyo Midtown's Christmas lights in Roppongi, with an outdoor ice rink that runs into February.",
+    "45 min", ["illumination", "night", "free", "winter", "xmas"], al=["Tokyo Midtown", "Midtown Christmas", "Roppongi"], season="26 Nov – 25 Dec 2026",
+    hl=["26 Nov – 25 Dec 2026, 17:00–23:00", "Free", "Ice rink until 23 Feb (¥2,300 adults 12 Dec–3 Jan)"],
+    av=A("event", open=[["2026-11-26", "2026-12-25"]], outside="closed", hours="17:00–23:00", price="Free", status="verified", checked="2026-12-06", src=IL), q="東京ミッドタウン")
+add("ao-no-dokutsu", "Ao no Dokutsu SHIBUYA", "event", "Shibuya", IL,
+    "About 500,000 blue LEDs from Koen-dori to Yoyogi Park, 11–27 December, free.",
+    "The 'blue cave': zelkova trees lit blue from Shibuya's Koen-dori up to Yoyogi Park.",
+    "45 min", ["illumination", "night", "free", "winter", "romantic"], al=["Ao no Dokutsu", "Blue Cave", "Yoyogi Park lights"], season="11–27 Dec 2026",
+    hl=["11–27 December 2026", "17:00–22:00", "Free"],
+    av=A("event", open=[["2026-12-11", "2026-12-27"]], outside="closed", hours="17:00–22:00", price="Free", status="verified", checked="2026-12-06", src=IL), q="代々木公園")
+add("dome-city-lights", "Tokyo Dome City winter lights", "event", "Suidobashi", IL,
+    "TOKYO SNOW DOME CITY: lit paths and plazas around Tokyo Dome to 28 February, free.",
+    "Lights across the paths and plazas around Tokyo Dome and its small amusement park, running into February.",
+    "45 min", ["illumination", "night", "free", "winter", "kids"], al=["Tokyo Dome City", "Snow Dome City"], season="19 Nov 2026 – 28 Feb 2027",
+    hl=["19 Nov 2026 – 28 Feb 2027", "17:00–24:00", "Free"],
+    av=A("event", open=[["2026-11-19", "2027-02-28"]], outside="closed", hours="17:00–24:00", price="Free", status="verified", checked="2026-12-06", src=IL), q="東京ドームシティ")
+add("jewellumination", "Yomiuriland Jewellumination", "event", "Yomiuriland", IL,
+    "The big paid one: about 6.5 million bulbs across an amusement park, to 4 April.",
+    "About 6.5 million bulbs across Yomiuriland, an amusement park in the hills west of central Tokyo. It has irregular closing days, so check its calendar.",
+    "3 hours", ["illumination", "night", "kids", "winter"], al=["Jewellumination", "Yomiuriland"], season="29 Oct 2026 – 4 Apr 2027",
+    hl=["29 Oct 2026 – 4 Apr 2027", "From about 16:00 to 20:30 (varies)", "Irregular closing days"],
+    av=A("event", open=[["2026-10-29", "2027-04-04"]], outside="closed", hours="About 16:00–20:30", status="partial", checked="2026-12-06", src=IL, note="Irregular closing days; prices not in our guide."), q="よみうりランド")
+XM = "tokyo-christmas-markets-2026"
+add("shiba-xmas", "Tokyo Christmas Market (Shiba Park)", "event", "Shiba", XM,
+    "Tokyo's biggest Christmas market, with a wooden pyramid and Tokyo Tower behind; paid entry.",
+    "German-style huts with Glühwein, sausages and stollen in Shiba Park. Each advance adult ticket includes the yearly mug. Weekday afternoons are quietest; 24–25 December are busiest.",
+    "2 hours", ["xmas", "food", "night", "winter"], al=["Tokyo Christmas Market", "Shiba Park Christmas market"], season="4–25 Dec 2026",
+    hl=["4–25 December 2026, 11:00–22:00 (last entry 21:00)", "¥1,000 weekdays, ¥1,500 weekends, ¥2,000 on 24–25 Dec", "Mug comes with advance adult tickets", "Tickets can't be changed"],
+    av=A("event", open=[["2026-12-04", "2026-12-25"]], outside="closed", hours="11:00–22:00 (last entry 21:00)", price="¥1,000 weekdays · ¥1,500 weekends", status="verified", checked="2026-11-26", src=XM), q="芝公園")
+add("roppongi-xmas", "Roppongi Hills Christmas Market", "event", "Roppongi", XM,
+    "Free to walk in, by Roppongi Hills, 21 November to 25 December.",
+    "A free Christmas market at Roppongi Hills, with Glühwein, sausages and fresh pretzels; pair it with the Keyakizaka lights.",
+    "1 hour", ["xmas", "food", "night", "free", "winter"], al=["Roppongi Hills", "Roppongi Christmas market", "Keyakizaka"], season="21 Nov – 25 Dec 2026",
+    hl=["21 Nov – 25 Dec 2026", "Free entry", "Keyakizaka lights 17:00–22:00"],
+    av=A("event", open=[["2026-11-21", "2026-12-25"]], outside="closed", price="Free", status="verified", checked="2026-11-26", src=XM), q="六本木ヒルズ")
+J = "tokyo-in-january-2027"
+add("sumo-ryogoku", "Grand Sumo at Ryogoku Kokugikan", "event", "Ryogoku", J,
+    "The January tournament, 10–24 January 2027; regular tickets are sold out, official resale only.",
+    "Tokyo's January sumo tournament. Regular tickets are sold out; what's left is the official face-value resale. Chanko, the wrestlers' hot pot, is a minute from JR Ryogoku at Kirishima.",
+    "Half day", ["culture", "sport", "rainy", "indoor"], al=["Sumo", "Ryogoku", "Kokugikan", "Grand Sumo"], season="10–24 Jan 2027",
+    hl=["10–24 January 2027", "Regular tickets sold out; official resale open", "JR Ryogoku, 12 min from Tokyo Station"],
+    av=A("event", open=[["2027-01-10", "2027-01-24"]], outside="closed", reserve="required", rnote="Official face-value resale only.", status="verified", checked="2026-12-16", src=J), q="両国国技館")
+F2 = "tokyo-in-february-2027"
+add("hanegi-plum", "Hanegi Park plum festival", "event", "Setagaya", F2,
+    "About 650 plum trees, free, 6–28 February 2027; 13 minutes from Shinjuku.",
+    "Tokyo's plum blossom comes before the cherries. Hanegi Park's festival is free, and the park is on a hill.",
+    "1 hour", ["nature", "free", "plan-feb", "photo"], al=["Hanegi Park", "plum blossom", "ume"], season="6–28 Feb 2027",
+    hl=["6–28 February 2027, free", "About 650 trees", "Odakyu to Umegaoka, 13 min and ¥200 from Shinjuku"],
+    av=A("event", open=[["2027-02-06", "2027-02-28"]], outside="unknown", price="Free", status="verified", checked="2026-12-17", src=F2), q="羽根木公園")
+CB = "tokyo-cherry-blossom-spots-by-station"
+add("chidorigafuchi", "Chidorigafuchi", "nature", "Kudanshita", CB,
+    "Cherry trees over the palace moat, with rowboats; lit to 21:00 in season.",
+    "The moat-side path by the Imperial Palace is one of Tokyo's best cherry walks, lit in the evening during the season. The boats close on Mondays and the pier shuts December–February.",
+    "1 hour", ["sakura", "free", "night", "romantic", "plan-mar"], al=["Chidorigafuchi", "Chidori-ga-fuchi"], season="Blossom late March",
+    hl=["Kudanshita Exit 2 or Hanzomon Exit 5, 5 min", "Boats ¥1,500 per 30 min in sakura season", "Path lit sunset–21:00 in season", "2026 full bloom: 28 March"],
+    av=A(price="Free", status="partial", checked="2026-12-14", src=CB), q="千鳥ヶ淵")
+add("meguro-river", "Meguro River", "nature", "Naka-Meguro", CB,
+    "About 800 cherry trees along 3.8 km of canal; lanterns 17:00–20:00 in season.",
+    "The cherry tunnel over a narrow canal from Naka-Meguro. At peak the city asks people to walk one way; mornings are quieter.",
+    "1 hour", ["sakura", "free", "night", "walk", "plan-mar"], al=["Meguro River", "Nakameguro", "Naka-Meguro"], season="Blossom late March",
+    hl=["About 800 trees, 3.8 km", "Lanterns 17:00–20:00 in season", "One-way walking at peak"],
+    av=A(price="Free", status="partial", checked="2026-12-14", src=CB), q="目黒川")
+add("rikugien", "Rikugien weeping cherry", "event", "Komagome", "tokyo-night-sakura-illuminations",
+    "One giant lit weeping cherry, about 15 m tall; night viewing for about a week in mid–late March.",
+    "Weeping cherries open before the Somei-yoshino on most streets. Rikugien lights its single big tree for about a week, fixed only about seven days ahead.",
+    "1 hour", ["sakura", "night", "photo", "plan-mar"], al=["Rikugien", "Rikugien Garden"], season="About a week in mid–late March",
+    hl=["2026: 18:30–21:00 (last entry 20:00)", "¥1,000 online, ¥1,200 on the day", "Dates set about a week ahead"],
+    av=A("event", outside="unknown", price="¥1,000 online", status="partial", checked="2026-12-14", src="tokyo-night-sakura-illuminations", note="2027 dates not out yet."), q="六義園")
+OE = "tokyo-old-edo-food-dozeu-sakura-nabe-chanko"
+add("komagata-dozeu", "Komagata Dozeu", "food", "Asakusa", OE,
+    "Loach hot pot, served since 1801; about ¥3,300, 2 minutes from Asakusa.",
+    "Old Edo food: small freshwater loaches simmered in a shallow iron pot. Not ready for whole fish? Dozeu Iidaya on Kappabashi does a boneless version.",
+    "1 hour", ["food", "local", "history"], al=["Komagata Dozeu", "dozeu", "dojo nabe"],
+    hl=["11:00–20:00, irregular holidays", "Dozeu nabe about ¥3,300", "Toei Asakusa Exit A1, 2 min"],
+    av=A(hours="11:00–20:00", price="About ¥3,300", status="verified", checked="2026-12-09", src=OE), q="駒形どぜう")
+add("chanko-kirishima", "Chanko Kirishima, Ryogoku", "food", "Ryogoku", OE,
+    "The sumo wrestlers' hot pot, a minute from JR Ryogoku, in a restaurant opened by former ozeki Kirishima.",
+    "Chanko is the big hot pot sumo wrestlers share in their stables. Kirishima was opened by the former ozeki after he retired in 1997.",
+    "1 hour", ["food", "local", "sport"], al=["Kirishima", "chanko", "chanko nabe"],
+    hl=["Lunch 11:30–15:00, dinner 17:00–22:00", "JR Ryogoku West Exit, 1 min"],
+    av=A(hours="11:30–15:00 · 17:00–22:00", status="verified", checked="2026-12-09", src=OE), q="両国駅")
+SW = "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu"
+add("ningyocho-sweets", "Ningyocho sweets walk", "food", "Ningyocho", SW,
+    "Anmitsu at Hatsune (since 1837), ningyo-yaki on Amazake Yokocho, taiyaki at Yanagiya (since 1916).",
+    "One short walk for three old Tokyo sweets: Hatsune at 11:30, the 400 m Amazake Yokocho for ningyo-yaki, and Yanagiya's taiyaki when it opens at 12:30.",
+    "1.5 hours", ["food", "sweets", "local", "walk"], al=["Ningyocho", "Amazake Yokocho", "Yanagiya", "Hatsune", "taiyaki"],
+    hl=["Yanagiya taiyaki about ¥200, 12:30–18:00 Tue–Sat, cash", "Shigemori Eishindo ningyo-yaki about ¥130, Suitengumae Exit 7", "Hatsune anmitsu from about ¥800"],
+    av=A(status="partial", checked="2026-12-10", src=SW), q="甘酒横丁")
+# Day trips (time from Tokyo Station only where a guide gives it)
+KK = "kamakura-from-noon-temples-or-sunset"
+add("kamakura", "Kamakura (Great Buddha and Hasedera)", "sight", "Kamakura", KK,
+    "The Great Buddha and Hasedera from noon, sunset at Inamuragasaki; 57 minutes from Tokyo Station.",
+    "Leave Tokyo at 11:36 on the JR Yokosuka Line and you're in Kamakura at 12:33 with no change. Take the Enoden to Hase for the Great Buddha and Hasedera, catch the winter sunset at Inamuragasaki, and finish at Tsurugaoka Hachimangu, whose gates stay open until 20:00.",
+    "Half day", ["temple", "daytrip", "history", "views"], al=["Kamakura", "Great Buddha", "Kotoku-in", "Hasedera", "Tsurugaoka Hachimangu", "Enoden"], t=57, tt="JR Yokosuka Line, no change (¥1,040)",
+    hl=["Great Buddha ¥300, last entry 16:45 (Oct–Mar)", "Hasedera ¥400, last entry 16:30", "Enoden Kamakura–Hase ¥200", "Sunset at Inamuragasaki about 16:30 in winter"],
+    av=A(price="Great Buddha ¥300", status="verified", checked="2026-11-24", src=KK), q="鎌倉大仏")
+EN = "enoshima-without-the-stairs"
+add("enoshima", "Enoshima", "nature", "Enoshima", EN,
+    "An island at the end of a 389 m bridge; escalators up, a small boat back to skip the stairs.",
+    "Walk the flat Benten Bridge to the island, ride the three Escar escalators up to the Samuel Cocking Garden, and take the Benten-maru boat back from Chigogafuchi. Winter is the clearest season for Fuji from here.",
+    "Half day", ["nature", "views", "daytrip", "food"], al=["Enoshima", "Escar", "Samuel Cocking Garden", "Benten Bridge", "Katase-Enoshima"], tt="Romancecar from Shinjuku 61–69 min",
+    hl=["Escar ¥500, 8:50–19:05, up only", "Benten-maru boat about ¥400, weather-dependent", "Enoshima-Kamakura Freepass ¥1,640 from Shinjuku", "Shirasu-don at Tobicchi, about ¥1,490"],
+    av=A(price="Escar ¥500", status="verified", checked="2026-11-24", src=EN), q="江の島")
+KF = "mt-fuji-lake-kawaguchi-one-day-from-tokyo"
+add("chureito", "Chureito Pagoda and Lake Kawaguchi", "nature", "Kawaguchiko", KF,
+    "The pagoda-with-Fuji view (398 steps, free) and the lake shore, a day from Shinjuku.",
+    "The classic Fuji day: Fuji Excursion from Shinjuku to Shimoyoshida, climb the 398 steps to Chureito Pagoda, then ride on to Kawaguchiko and the Red Line bus to Oishi Park on the lake. Winter is clearest; be at the lake by 14:00.",
+    "Full day", ["views", "daytrip", "nature", "photo", "unreal"], al=["Chureito", "Chureito Pagoda", "Kawaguchiko", "Lake Kawaguchi", "Mt Fuji", "Oishi Park", "Fuji"], tt="Fuji Excursion from Shinjuku, about 2 h (¥4,200)",
+    hl=["Fuji Excursion 7: Shinjuku 8:30 → Shimoyoshida 10:13, ¥4,200 reserved", "Pagoda free, 24 hours, 10–20 min from Shimoyoshida", "Red Line bus 1-day pass ¥1,500; last bus back 18:27", "Last direct train back 17:41 (weekdays)"],
+    av=A(price="Free (pagoda)", status="verified", checked="2026-12-16", src=KF), q="新倉山浅間公園")
+HK = "gora-to-lake-ashi-bus-or-ropeway"
+add("owakudani", "Owakudani and the Hakone Ropeway", "nature", "Hakone", HK,
+    "Steam vents from the ropeway over to Lake Ashi; parts of the ropeway close for works this winter.",
+    "The ropeway from Sounzan crosses Owakudani's steaming volcanic valley to Togendai on Lake Ashi. For a first visit, go out by ropeway and boat for the views, then take the H-line bus back. Check this winter's works first.",
+    "Half day", ["nature", "views", "onsen", "daytrip"], al=["Owakudani", "Hakone Ropeway", "Lake Ashi", "Hakone", "Gora", "Togendai"],
+    hl=["Ropeway Sounzan–Togendai about 30 min, ¥2,000 one way (Freepass covers it)", "Owakudani–Sounzan closed 7–24 Dec 2026", "Togendai–Owakudani closed 12 Jan–26 Feb 2027", "By bus Gora → Moto-Hakone 20–30 min, ¥910"],
+    av=A(closed=[["2026-12-07", "2026-12-24"], ["2027-01-12", "2027-02-26"]], price="Ropeway ¥2,000 one way", status="verified", checked="2026-11-24", src=HK, note="Closures are for parts of the line; replacement buses run. Wind can also stop it."), q="大涌谷")
+NK = "nikko-and-lake-chuzenji-in-one-day"
+add("nikko", "Nikko and Kegon Falls", "sight", "Nikko", NK,
+    "Shrines and Lake Chuzenji in one day by SPACIA X from Asakusa; Kegon Falls lift ¥600.",
+    "Leave Asakusa at 7:50 on the SPACIA X, take the bus up to Lake Chuzenji and Kegon Falls, and come back for the shrines. In winter the lake boats and the Akechidaira Ropeway aren't running.",
+    "Full day", ["history", "temple", "nature", "daytrip"], al=["Nikko", "Kegon Falls", "Lake Chuzenji", "Toshogu"], tt="SPACIA X from Asakusa, 1 h 49 (¥3,333)",
+    hl=["Asakusa 7:50 → Tobu-Nikko 9:39; back 17:44 → 19:35", "Bus to Chuzenji Onsen 45–60 min, ¥1,250–1,300", "Kegon Falls lift ¥600, 9:00–16:30 (Dec–Feb)", "NIKKO PASS ¥3,000 for 2 days"],
+    av=A(status="partial", checked="2026-12-08", src=NK), q="華厳滝")
+KG = "kawagoe-with-parents-which-station"
+add("kawagoe", "Kawagoe Ichibangai", "sight", "Kawagoe", KG,
+    "Kawagoe's old merchant street, 44 min by Red Arrow from Seibu-Shinjuku.",
+    "Kawagoe's old merchant street. With parents, take the bus from the station to the Ichibangai stop. There are no coin lockers on the street.",
+    "Half day", ["history", "daytrip", "food", "walk"], al=["Kawagoe", "Ichibangai", "Koedo"], tt="Seibu Red Arrow from Seibu-Shinjuku ~44 min (¥1,200)",
+    hl=["Bus from Kawagoe Station to Ichibangai 7 min, ¥230", "From Hon-Kawagoe 4 min, ¥220", "3 public toilets, no coin lockers", "Eel at Ichinoya, since 1832"],
+    av=A(status="partial", checked="2026-12-08", src=KG), q="川越一番街")
+TK2 = "mount-takao-cable-car-split-the-group"
+add("takao", "Mount Takao", "nature", "Mount Takao", TK2,
+    "Tokyo's nearby mountain: cable car up in 6 minutes, then about 40 minutes to the summit.",
+    "The easy mountain day from Shinjuku. Ride the cable car and walk about 40 minutes to the summit. The chairlift is shut this winter for rebuilding; the cable car runs as normal.",
+    "Half day", ["nature", "views", "walk", "daytrip"], al=["Mount Takao", "Takao", "Takaosan"],
+    hl=["Cable car ¥490 one way, every 15 min from 8:00", "Last car in December 17:15 weekdays, 17:30 weekends", "Chairlift closed 12 Jan–28 Mar 2027", "Suica/PASMO at the gates"],
+    av=A(price="Cable car ¥490", status="verified", checked="2026-12-08", src=TK2), q="高尾山")
+YK = "yokohama-chinatown-dinner-from-tokyo"
+add("yokohama-chinatown", "Yokohama Chinatown", "food", "Yokohama", YK,
+    "Chinatown dinner 37 minutes direct from Shibuya: Cantonese at Manchinro, mapo tofu at Jukei Hanten.",
+    "A dinner trip from Tokyo: the Tokyu Toyoko Line runs straight from Shibuya to Motomachi-Chukagai. After dinner, walk to the free Osanbashi Pier rooftop for the harbour at night.",
+    "Evening", ["food", "night", "daytrip"], al=["Yokohama Chinatown", "Chukagai", "Manchinro", "Jukei Hanten", "Osanbashi"], tt="Tokyu Toyoko Line from Shibuya, 37 min (¥533)",
+    hl=["Manchinro Honten: closed Mondays except holidays", "Jukei Hanten Shinkan: weekdays 17:00–22:00, weekends 11:00–22:00", "Last direct train to Shibuya 22:51", "Osanbashi Pier rooftop free, 24 h"],
+    av=A(status="partial", checked="2026-12-07", src=YK), q="横浜中華街")
+KZ = "kawazu-zakura-early-cherry-blossom-february"
+add("kawazu", "Kawazu Sakura Festival", "event", "Kawazu", KZ,
+    "Early pink cherries along a river in Izu, 6 February – 7 March 2027; lit 18:00–21:00.",
+    "Kawazu's early cherries bloom in February, weeks before Tokyo's. The festival dates are fixed; the bloom isn't, so keep a flexible day in mid-February.",
+    "Full day", ["sakura", "daytrip", "plan-feb", "photo"], al=["Kawazu", "Kawazu-zakura", "early cherry blossom"], season="6 Feb – 7 Mar 2027",
+    hl=["6 Feb – 7 Mar 2027, free", "Night lights 18:00–21:00", "Odoriko from Tokyo about 2 h 40, about ¥6,400 reserved", "2026 full bloom 19 Feb"],
+    av=A("event", open=[["2027-02-06", "2027-03-07"]], outside="closed", price="Free", status="verified", checked="2026-12-14", src=KZ), q="河津駅")
+WU = "tokyo-winter-unique-things-to-book"
+add("yakatabune", "Yakatabune dinner cruise", "experience", "Tokyo Bay", WU,
+    "A 90-minute dinner cruise on Tokyo Bay with sukiyaki and live shamisen, from about US$89.",
+    "A traditional covered boat on Tokyo Bay: dinner, the city lights from the water and live shamisen. A good one for two.",
+    "1.5 hours", ["food", "night", "romantic", "experience"], al=["Yakatabune", "dinner cruise"],
+    hl=["About 90 minutes", "From about US$89 per person (Klook, Dec 2026)"],
+    av=A("experience", reserve="required", rnote="Book a departure.", status="partial", checked="2026-12-06", src=WU), q="お台場海浜公園")
+for sid, n, area, g, why, al, q in [
+    ("tokyo-station", "Tokyo Station", "Tokyo Station", "tokyo-station-which-exit", "Which exit to use, lockers and food: our Tokyo Station guide.", ["Tokyo Station", "Marunouchi", "Yaesu"], "東京駅"),
+    ("shinjuku-station", "Shinjuku Station", "Shinjuku", "shinjuku-station-which-exit", "Which exit to use, lockers and food: our Shinjuku Station guide.", ["Shinjuku Station", "Shinjuku"], "新宿駅"),
+    ("shibuya-station", "Shibuya Station", "Shibuya", "shibuya-station-which-exit", "Hachiko Exit for the crossing. Which exit, lockers and food: our Shibuya Station guide.", ["Shibuya Station", "Shibuya"], "渋谷駅"),
+    ("ueno-station", "Ueno Station", "Ueno", "ueno-station-which-exit", "Which exit to use for the park, the museums and Ameyoko: our Ueno Station guide.", ["Ueno Station", "Ueno"], "上野駅"),
+    ("ikebukuro-station", "Ikebukuro Station", "Ikebukuro", "ikebukuro-station-which-exit", "Which exit to use: our Ikebukuro Station guide.", ["Ikebukuro Station", "Ikebukuro"], "池袋駅"),
+    ("asakusa-station", "Asakusa Station", "Asakusa", "asakusa-which-station-from-narita", "For Senso-ji, and the SPACIA X to Nikko.", ["Asakusa Station", "Asakusa"], "浅草駅")]:
+    add(sid, n, "station", area, g, why, why, "Transit", ["transport"], al=al, av=A("station", src=g), q=q)

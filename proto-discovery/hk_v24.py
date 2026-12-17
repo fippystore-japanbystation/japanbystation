@@ -1,0 +1,133 @@
+# V2.4 (17 Dec): Hokkaido first round completed from the queue. Every fact is copied from the guide in g.
+from avail_def import A, E
+N2 = []
+def add(id, n, ty, area, g, why, intro, v, tags, al=(), car=False, t=None, tt=None, season="All year", hl=(), av=None, geo=None, img=None, credit=None):
+    N2.append(dict(id=id, n=n, ty=ty, area=area, g=g, why=why, intro=intro, v=v, tags=list(tags), al=list(al), car=car, t=t, tt=tt, season=season, hl=list(hl), av=av or A(src=g), geo=geo, img=img, credit=credit))
+
+SX = "sapporo-station-which-exit"
+add("clock-tower", "Sapporo Clock Tower", "sight", "Sapporo", SX,
+    "Sapporo's wooden clock tower, about 10 minutes on foot from the South exit; ¥350.",
+    "The small wooden clock tower is one of Sapporo's best-known sights, about 10 minutes on foot from Sapporo Station's South exit. It's a short stop, so pair it with Odori Park or the TV Tower a few blocks away.",
+    "30 min", ["nocar", "indoor", "photo"], al=["Clock Tower", "Tokeidai", "Sapporo Tokeidai"],
+    hl=["South exit, then about 10 minutes on foot", "Open 8:45–17:10", "Entry ¥350"],
+    av=A(hours="8:45–17:10", price="¥350", status="verified", checked="2026-11-25", src=SX))
+add("yoshitsune", "Yoshitsune (jingisukan, North side)", "food", "Sapporo", SX,
+    "A small jingisukan place about 330 m north of the station; online booking only, cash only.",
+    "A small jingisukan (grilled lamb) restaurant at Kita 7 Nishi 5, about 330 m north of Sapporo Station. Tabelog lists about ¥4,000–4,999 a head. Seats are by online reservation only, so book before you fly. Cash only, and smoking is allowed inside.",
+    "1–2 hours", ["nocar", "food", "local"], al=["Yoshitsune"],
+    hl=["Kita 7 Nishi 5, about 330 m north of the station", "17:00–22:30", "Closed Wednesdays and Sundays", "Online reservations only · cash only · smoking allowed"],
+    av=A(hours="17:00–22:30", weekly=[[3, None, None], [0, None, None]], price="About ¥4,000–4,999 a head", reserve="required", rnote="Online reservations only.", status="verified", checked="2026-11-25", src=SX))
+WS = "sapporo-where-to-stay-first-trip"
+add("meidai-nigirimeshi", "Meidai Nigirimeshi (Susukino Market)", "food", "Sapporo", WS,
+    "Hand-made onigiri in a corner of Susukino Market, open around the clock.",
+    "A tiny onigiri counter in a corner of Susukino Market that never closes. Order the soy-sauce style with cod roe and butter, the one Sapporo's tourism office recommends, with a bowl of tonjiru pork soup. It works after a late night out and before an early train.",
+    "20 min", ["nocar", "food", "late", "breakfast", "local", "budget"], al=["Meidai Nigirimeshi", "Susukino Market"],
+    hl=["Open 24 hours", "Order: soy-sauce onigiri with cod roe and butter, plus tonjiru"],
+    av=A(hours="Open 24 hours", status="verified", checked="2026-11-23", src=WS))
+NA = "new-chitose-airport-to-sapporo"
+add("kikuyo-chitose", "Hakodate Kikuyo Shokudo (New Chitose Airport)", "food", "New Chitose Airport", NA,
+    "Hakodate's 1956 seafood-bowl shop, on the 3rd floor of the domestic terminal; 11:00–20:00.",
+    "Kikuyo Shokudo started at Hakodate's morning market in 1956 and is known for seafood rice bowls, especially the build-your-own Okonomi-Don. Its New Chitose branch is on the third floor of the domestic terminal, so it works as a first lunch on arrival or a last one before you fly.",
+    "45 min", ["nocar", "food", "airport"], al=["Kikuyo Shokudo", "Kikuyo"],
+    hl=["Domestic Terminal 3F", "11:00–20:00", "Try the build-your-own Okonomi-Don"],
+    av=A(hours="11:00–20:00", status="verified", checked="2026-11-24", src=NA), geo="airport-onsen")
+add("ramen-dojo-chitose", "Hokkaido Ramen Dojo (New Chitose Airport)", "food", "New Chitose Airport", "new-chitose-airport-before-your-flight-home",
+    "A whole street of Hokkaido ramen shops on the domestic terminal's 3rd floor, before security.",
+    "The third floor of New Chitose's domestic terminal has a street of ramen shops from around Hokkaido: Ebisoba Ichigen's shrimp ramen, Ajisai's clear Hakodate salt ramen and Baikoken's Asahikawa soy ramen. It's before security, so it fits the last hour before a flight.",
+    "45 min", ["nocar", "food", "airport"], al=["Ramen Dojo", "Ebisoba Ichigen", "Ajisai", "Baikoken"],
+    hl=["Domestic Terminal 3F, before security", "Shops open about 9:00–9:30, last orders 20:00", "Ebisoba Ichigen (shrimp) · Ajisai (Hakodate salt) · Baikoken (Asahikawa soy)"],
+    av=A(hours="About 9:00–20:00 (last orders)", status="verified", checked="2026-12-10", src="new-chitose-airport-before-your-flight-home"), geo="airport-onsen")
+NB = "noboribetsu-onsen-from-sapporo-day-trip-or-night"
+add("sagiriyu", "Yumoto Sagiriyu (public bath)", "onsen", "Noboribetsu", NB,
+    "Noboribetsu's public bath: the cheapest soak in town at ¥550, 9:00–21:00.",
+    "Noboribetsu's public bathhouse uses the same hot spring as the big hotels for a fraction of the price. It's the easy choice on a day trip if you only want a soak, not a hotel spa.",
+    "1 hour", ["onsen", "nocar", "budget", "daytrip"], al=["Sagiriyu", "Yumoto Sagiriyu"],
+    hl=["¥550", "9:00–21:00", "In the onsen town, below Hell Valley"],
+    av=A(hours="9:00–21:00", price="¥550", status="verified", checked="2026-12-09", src=NB), geo="noboribetsu-onsen")
+add("onibi-no-michi", "Onibi no Michi (Hell Valley lanterns)", "experience", "Noboribetsu", NB,
+    "After dark the path into Hell Valley is lit with flickering lanterns, every night, free.",
+    "From sunset to 21:30 every day of the year, the path into Noboribetsu's Hell Valley becomes Onibi no Michi, lit with flickering lanterns. It's free, and it's the best reason to stay the night: the 16:18 bus back to the station leaves before it starts.",
+    "30 min", ["onsen", "night", "free", "photo", "nocar"], al=["Onibi no Michi", "Onibi-no-michi"],
+    hl=["Sunset to 21:30, every day", "Free", "Stay the night, or take the 19:10 bus (back in Sapporo 21:41)"],
+    av=A(hours="Sunset–21:30", price="Free", status="verified", checked="2026-12-09", src=NB), geo="jigokudani")
+SE = "sapporo-extra-day-otaru-jozankei-asahikawa"
+add("yukitoro", "Jozankei Yukitoro 2027", "event", "Jozankei", SE,
+    "A new light walk through Jozankei Gensen Park and Tsukimi Bridge, 20 Jan–28 Feb 2027, free.",
+    "Jozankei's winter light walk lights up Gensen Park and Tsukimi Bridge in the onsen town. It's a new, quieter version: the handmade snow-candle event ran for 15 years and ended in February 2026, so don't expect the old candles.",
+    "1 hour", ["winter", "illumination", "free", "night", "onsen", "plan-jan", "plan-feb"], al=["Yukitoro", "Yukitoro 2027", "Jozankei Gensen Park", "Tsukimi Bridge"],
+    season="20 Jan – 28 Feb 2027",
+    hl=["20 January – 28 February 2027", "18:00–21:30 (last entry 21:15)", "Free", "Not the old snow-candle event, which ended in 2026"],
+    av=A("event", open=[["2027-01-20", "2027-02-28"]], outside="closed", hours="18:00–21:30 (last entry 21:15)", price="Free", status="verified", checked="2026-12-05", src=SE), geo="jozankei")
+SF = "sapporo-snow-festival-2027"
+add("snow-sports-park", "Sapporo Snow Sports Park 2027", "event", "Sapporo", SF,
+    "A winter sports event at Daiwa House Premist Dome, 12–14 February 2027, right after the Snow Festival.",
+    "One more event straight after the Snow Festival: Sapporo Snow Sports Park 2027 runs at Daiwa House Premist Dome (the Sapporo Dome) on 12–14 February.",
+    "Half day", ["winter", "snowplay", "kids", "plan-feb"], al=["Snow Sports Park", "Premist Dome", "Sapporo Dome"],
+    season="12–14 Feb 2027",
+    hl=["12–14 February 2027", "Daiwa House Premist Dome"],
+    av=A("event", open=[["2027-02-12", "2027-02-14"]], outside="closed", status="partial", checked="2026-12-14", src=SF, note="Hours and prices aren't in our guide yet."), geo="dome-snow")
+SK = "sounkyo-ice-waterfall-festival-2027"
+add("taisetsu-dam-lake", "Taisetsu Dam Lake winter park", "experience", "Sounkyo", SK,
+    "A normally closed dam lake that opens for 30 days as a frozen-lake park: tubing, ice fishing, a 300 m slider.",
+    "About 20 minutes by car from Sounkyo, Taisetsu Dam Lake is normally a restricted area. For 30 days it opens as a frozen-lake winter park with snow tubing, ice fishing in tents, fat bikes and a 300 m slider from the birch forest onto the ice. Play on the lake by day, then the ice festival in the village at night.",
+    "Half day", ["winter", "snowplay", "kids", "unreal"], al=["Taisetsu Dam", "Taisetsu Dam Lake", "Taisetsuko"], car=True,
+    season="13 Jan – 11 Feb 2027",
+    hl=["13 January – 11 February 2027, 10:00–16:00", "Entry ¥3,000 for adults living overseas (¥2,000 Japan residents)", "Children 6–11 ¥2,000 / ¥1,000, under 6 free", "Slider ¥1,000 a ride or ¥2,000 a day", "About 20 minutes by car from Sounkyo"],
+    av=A("event", open=[["2027-01-13", "2027-02-11"]], outside="closed", hours="10:00–16:00", price="¥3,000 adults from overseas · ¥2,000 Japan residents", status="verified", checked="2026-12-12", src=SK))
+add("wakasagi-barato", "Wakasagi ice fishing (Barato River)", "experience", "Sapporo", "ice-fishing-near-sapporo-wakasagi",
+    "Fishing for smelt through a hole in the ice, 30–40 minutes by car from Sapporo; easiest on a half-day tour.",
+    "Barato River, on the Ishikari side of Sapporo, is the easy place for a first try at wakasagi (smelt) ice fishing, and it fills with colourful tents on winter weekends. Without a car a half-day tour is by far the easiest way. Lake Shinotsu, about an hour out, is the other well-known spot.",
+    "Half day", ["winter", "snowplay", "kids", "local"], al=["Barato River", "Barato", "wakasagi", "ice fishing", "Lake Shinotsu"], car=True,
+    season="Depends on the ice (last winter 27 Dec – 23 Mar)",
+    hl=["30–40 minutes by car from Sapporo", "Last winter one operator ran 27 Dec 2025 – 23 Mar 2026", "In a mild winter the ice comes later and goes earlier: check the week you go"],
+    av=A("experience", status="partial", checked="2026-12-13", src="ice-fishing-near-sapporo-wakasagi", note="Season depends on the ice; check your tour's dates the week you go."))
+FL = "furano-lavender-biei-blue-pond-from-sapporo"
+add("lavender-east", "Lavender East (Farm Tomita)", "nature", "Furano", FL,
+    "One of Japan's largest lavender fields, grown for perfume oil, open only in the season.",
+    "Lavender East belongs to Farm Tomita but sits 4 km away, with the Tokachi mountains behind it. It's one of the largest lavender fields in Japan, grown for perfume oil, and only opens in the season. A tractor bus does a 15–20 minute loop. Without a car, take a taxi from Nakafurano, about 7 minutes from the main farm.",
+    "1 hour", ["summer", "views", "photo", "plan-jun", "plan-jul"], al=["Lavender East"], car=True,
+    season="19 Jun – 19 Jul 2027",
+    hl=["19 June – 19 July 2027, 9:30–16:30", "Tractor bus loop ¥500, 15–20 min", "Taxi from Nakafurano, about 7 min"],
+    av=A("event", open=[["2027-06-19", "2027-07-19"]], outside="closed", hours="9:30–16:30", price="Tractor bus ¥500", status="verified", checked="2026-12-15", src=FL))
+NS = "niseko-first-ski-trip-from-new-chitose"
+add("niseko-united", "Niseko United (four ski areas)", "experience", "Niseko", NS,
+    "Grand Hirafu, Hanazono, Niseko Village and Annupuri on one mountain and one lift pass.",
+    "Niseko's four resorts share one mountain and one ticket, the Niseko United All Mountain pass. Multi-day passes are for consecutive days only, and passes are non-transferable: lift patrol checks the person using it bought it.",
+    "Full day", ["winter", "ski"], al=["Niseko United", "Grand Hirafu", "Hanazono", "Niseko Village", "Annupuri", "All Mountain pass"],
+    season="Ski season",
+    hl=["12–23 Dec and 1–22 Mar: adults ¥12,600 a day, children 4–12 ¥7,600", "24 Dec – 28 Feb (peak): adults ¥13,500, children ¥8,100", "Ages 13–15 and 65+: ¥10,700 / ¥11,500", "Multi-day passes are consecutive days only; no swapping passes"],
+    av=A("experience", price="All Mountain pass from ¥12,600 a day", status="verified", checked="2026-12-10", src=NS), geo="park-hyatt-niseko")
+add("showa-shinzan", "Showa-shinzan", "nature", "Lake Toya", "sapporo-winter-day-trips-to-book",
+    "A volcano that rose out of a wheat field in the 1940s, by Lake Toya.",
+    "Showa-shinzan is a young volcano beside Lake Toya that rose out of a wheat field in the 1940s. Most visitors see it on the Noboribetsu Hell Valley and Lake Toya day tour from Sapporo, which stops here after the lake.",
+    "30 min", ["nature", "views", "daytrip", "photo"], al=["Showa-shinzan", "Showa Shinzan"], car=True,
+    hl=["Stop on the Hell Valley + Lake Toya day tour from Sapporo"], geo="lake-toya")
+LX = "hokkaido-luxury-hotels-winter"
+add("windsor-toya", "The Windsor Hotel Toya", "stay", "Lake Toya", LX,
+    "A hilltop hotel above Lake Toya, with the lake on one side and the sea on the other.",
+    "The Windsor stands alone on a ridge next to Shikotsu-Toya National Park; world leaders stayed here for the 2008 G8 summit. The lobby lounge is built around tall windows and there's a branch of the Kyoto restaurant Kitcho inside. In winter you can try cross-country skiing and snow tubing at the hotel.",
+    "Overnight", ["stay", "views", "romantic", "luxury"], al=["Windsor Hotel Toya", "The Windsor"],
+    hl=["Best for couples and anyone who doesn't ski", "Kitcho restaurant inside", "Remote: no popping out to town", "Hokuto limited express Sapporo → Toya about 1 h 55 min"],
+    av=A("stay", src=LX), geo="lake-toya")
+add("hilton-niseko", "Hilton Niseko Village", "stay", "Niseko", LX,
+    "The easy family ski hotel at the base of Mount Niseko Annupuri, gondola beside it.",
+    "The Hilton sits at the south base of Mount Niseko Annupuri, with the Niseko Village gondola right beside it. It has more than 500 rooms, so the restaurants, ski hire and space families need, and its hot-spring bath faces Mount Yotei.",
+    "Overnight", ["stay", "ski", "kids", "onsen"], al=["Hilton Niseko", "Hilton Niseko Village"],
+    hl=["Gondola to the top in about 10 minutes", "Onsen bath facing Mount Yotei; ask for the Yotei side", "Coaches from New Chitose or Sapporo about 2 hours"],
+    av=A("stay", src=LX), geo="park-hyatt-niseko")
+add("risonare-tomamu", "Risonare Tomamu", "stay", "Tomamu", LX,
+    "All-suite ski hotel: every room 100 m² or more, with its own sauna and a jet bath by the window.",
+    "Risonare Tomamu is Hoshino Resorts' all-suite tower at Tomamu. Every room is 100 m² or more, with a separate living room, a private sauna and a jet bath by the window. Winter means Ice Village, a dozen lit ice domes, and from 20 January an Ice Hotel for one party a night.",
+    "Overnight", ["stay", "ski", "kids", "winter"], al=["Risonare", "Risonare Tomamu"],
+    hl=["Suites of 100 m²+, private sauna", "Ice Village on winter nights", "Ski-in/ski-out, plenty for non-skiers"],
+    av=A("stay", src=LX), geo="tomamu-ice")
+add("akan-tsuruga", "Akan Yuku no Sato Tsuruga", "stay", "Lake Akan", LX,
+    "Onsen hotel on the shore of frozen Lake Akan, with a rooftop bath and glass-domed sauna.",
+    "Far out in eastern Hokkaido, Lake Akan is famous for marimo moss balls and for the Ainu. Tsuruga stands on the shore; the best rooms are in the Bekkan annex, some with their own hot-spring bath over the lake. On the 8th floor there's a rooftop bath with a glass-domed sauna, and the Ainu village Akanko Ainu Kotan is a few minutes' walk away.",
+    "Overnight", ["stay", "onsen", "winter", "beyond"], al=["Tsuruga", "Akan Tsuruga", "Akanko Ainu Kotan", "Lake Akan"],
+    hl=["Rooftop bath and glass-domed sauna on 8F", "Bekkan annex rooms with private onsen", "Akanko Ainu Kotan (craft shops, Ikor theatre) a few minutes' walk"],
+    av=A("stay", src=LX))
+
+GEOQ = {"clock-tower": "Sapporo Clock Tower", "yoshitsune": None, "meidai-nigirimeshi": None, "kikuyo-chitose": None,
+        "taisetsu-dam-lake": "Taisetsu Dam", "wakasagi-barato": "Barato River Sapporo", "lavender-east": "Lavender East Kamifurano",
+        "akan-tsuruga": "Akan Yuku no Sato Tsuruga"}

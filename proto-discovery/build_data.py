@@ -5,6 +5,8 @@ from meta_v21 import HOOK,PHOTO,CLOSED,NEWIMG,GKIND,FROMT
 from avail_def import AV
 from intro_def import INTRO
 from places_v22 import N
+from hk_v24 import N2
+N=N+N2
 GV=json.load(open('/home/claude/proto/geo_v22.json'))
 IM=json.load(open('/home/claude/proto/img_v22.json'))
 PH2={'white-illumination':3,'farm-tomita':3,'hinode-park':3,'lake-toya':3,'t38':3,'snow-festival':3,'hakodate-xmas':3,'hokkaido-shrine':2,'oyunuma':2,'temiya-line':2,'sakaimachi':2,'red-brick-office':2,'canal-cruise':2,'susukino':2,'kurodake':1,'daruma':1,'sumire':1,'yoichi-station':0}
@@ -169,6 +171,28 @@ for _v in _KW.values():
 from ourtake_v23 import OT2
 for p in places:
     if p["id"] in OT2 and not p.get("ot"): p["ot"]=dict(OT2[p["id"]],ed=True)
+# v2.4: coordinates for places that had none, and for the new queue places (Nominatim; block-level pins are marked approx)
+G4=json.load(open("/home/claude/proto/geo_v24.json")); _PX={p["id"]:p for p in places}
+for p in places:
+    if p["ll"] and p["id"] not in G4: continue
+    v=G4.get(p["id"]); r=G4["_ref"].get(p["id"])
+    if not v and r: v=_PX[r]["ll"] if r in _PX else (G.get(r))
+    if v and not p["ll"]:
+        p["ll"]=v
+        if p["id"] in G4["_approx"]: p["approx"]=True; p["approxnote"]=G4["_approx"][p["id"]]
+for p in places: p.setdefault("region","hokkaido")
+IM4=json.load(open("/home/claude/proto/img_v24.json"))
+for p in places:
+    if p["id"] in IM4 and not p["img"]:
+        u,g,cr=IM4[p["id"]]; p["img"]=u; p["credit"]=credit_for(u,g) if cr=="hero" else cr; p["ph"]=max(p.get("ph") or 0,2)
+# v3 (17 Dec): Osaka and Tokyo
+from region_build import build as _RB
+_rp,_rst=_RB()
+for p in _rp:
+    if p["credit"] and p["credit"].startswith("hero:"): p["credit"]=credit_for(p["img"],p["credit"][5:])
+places+=_rp; st.update(_rst)
+for p in places:
+    if p.get("img") and "upload.wikimedia.org" in p["img"]: p["img"]=re.sub(r"/(1[0-9]{3}|[2-9][0-9]{3})px-",r"/960px-",p["img"])
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 

@@ -1,0 +1,304 @@
+# Discover Osaka v1 (17 Dec 2026). Every fact is copied from the guide named in g (its keyfacts or body, checked date in that guide).
+# Restaurants come straight from the guides' structured picks (see region_build.py); this file holds sights, events, experiences and stations.
+from avail_def import A, E
+OS = []
+def add(id, n, ty, area, g, why, intro, v, tags, al=(), car=False, t=None, tt=None, season="All year", hl=(), av=None, q=None, img=None):
+    OS.append(dict(id=id, n=n, ty=ty, area=area, g=g, why=why, intro=intro, v=v, tags=list(tags), al=list(al), car=car, t=t, tt=tt, season=season, hl=list(hl), av=av or A(src=g), q=q, img=img))
+
+C = "osaka-castle-inside-or-just-the-park"
+add("osaka-castle", "Osaka Castle", "sight", "Osaka Castle", C,
+    "An 8-floor museum in the keep, a 50 m open deck and Hideyoshi's buried wall; the park itself is free.",
+    "The keep was rebuilt in 1931 in concrete and is a museum inside: armour and screens from Hideyoshi's era, a full-size Golden Tea Room and an open deck about 50 m up on the 8th floor. The same ticket opens the Toyotomi Stone Wall Museum (2025), where you go underground to see the castle wall the Tokugawa buried. Skip the ticket and the park and the outside of the keep are free, lit up after dark.",
+    "1.5 hours", ["history", "views", "photo", "kids", "rainy", "free"], al=["Osaka Castle", "Osaka-jo", "Osakajo", "Main Tower", "Toyotomi Stone Wall Museum", "Nishinomaru Garden"],
+    hl=["Main Tower ¥1,200 (high school/university ¥600, junior high and under free)", "9:00–18:00, last entry 17:30", "Closed 28 Dec–1 Jan (the park stays open)", "Park and keep outside free; light-up from sunset to 00:30", "Nishinomaru Garden ¥300, closed Mondays", "Cards, IC cards and QR payments accepted"],
+    av=A(closed=[["2026-12-28", "2027-01-01"]], hours="9:00–18:00 (last entry 17:30)", price="¥1,200", status="verified", checked="2026-12-06", src=C, note="No bookings; online tickets from the castle's own site if you'd rather not queue."),
+    q="大阪城天守閣")
+L = "osaka-winter-lights-2026"
+add("castle-illuminage", "Osaka Castle Illuminage", "event", "Osaka Castle", L,
+    "The paid light show in Nishinomaru Garden below the keep, to 14 February 2027.",
+    "A light show that fills Nishinomaru Garden, the lawn on the castle's west side, every night rain or not. Compact and in one garden, it's the easy lights evening with children.",
+    "1 hour", ["illumination", "night", "kids", "winter", "photo"], al=["Illuminage", "Osaka Castle Illuminage"], season="20 Nov 2026 – 14 Feb 2027",
+    hl=["20 Nov 2026 – 14 Feb 2027", "17:00–22:00 (lights to 21:30, last entry 21:00)", "Adults ¥2,000", "Gate tickets cash only; online priority tickets by card"],
+    av=A("event", open=[["2026-11-20", "2027-02-14"]], outside="closed", hours="17:00–22:00 (last entry 21:00)", price="Adults ¥2,000", status="verified", checked="2026-12-06", src=L), q="西の丸庭園")
+add("midosuji-lights", "Midosuji Illumination", "event", "Umeda", L,
+    "About 4 km of lit ginkgo trees down Midosuji, from Umeda to Namba, free.",
+    "The ginkgo trees along Midosuji are lit for about 4 km, from the Hanshin-mae crossing in Umeda down to Namba-Nishiguchi. Staying in Umeda? Start at the north end and walk to Yodoyabashi, where Nakanoshima's lights begin.",
+    "1 hour", ["illumination", "night", "free", "winter", "romantic"], al=["Midosuji", "Midosuji Illumination"], season="3 Nov – 31 Dec 2026",
+    hl=["3 Nov – 31 Dec 2026", "About 17:00–25:00", "Free", "Kitamido's interactive art is off on 11 December"],
+    av=A("event", open=[["2026-11-03", "2026-12-31"]], outside="closed", hours="About 17:00–25:00", price="Free", status="verified", checked="2026-12-06", src=L), q="御堂筋")
+add("nakanoshima-lights", "Nakanoshima lights and projection mapping", "event", "Nakanoshima", L,
+    "City Hall's 3D LED facade, a 150 m tunnel of lit trees, and mapping on the red-brick Central Public Hall.",
+    "OSAKA Hikari no Renaissance on Nakanoshima: 3D LED mapping on Osaka City Hall, an about 150 m tunnel of lit zelkova trees on the riverside path, and projection mapping on the red-brick Central Public Hall's east front for 15 nights only. Only one evening before Christmas? Come here for the mapping, then walk a stretch of Midosuji.",
+    "1–2 hours", ["illumination", "night", "free", "winter", "romantic", "photo"], al=["Nakanoshima", "Hikari no Renaissance", "Central Public Hall", "Osaka City Hall"], season="3 Nov – 31 Dec 2026",
+    hl=["City Hall facade and light tunnel: 3 Nov–31 Dec, 17:00–25:00", "Projection mapping: 11–25 Dec, 17:30–21:30, about 10 min, last show 21:20", "Light Market by Naniwabashi Station: 11–25 Dec, 16:00–22:00", "Free"],
+    av=A("event", open=[["2026-11-03", "2026-12-31"]], outside="closed", hours="17:00–25:00 (mapping 17:30–21:30, 11–25 Dec)", price="Free", status="verified", checked="2026-12-06", src=L,
+         events=[E("Projection mapping on Central Public Hall", "2026-12-11", "2026-12-25", "17:30–21:30, last show 21:20")]), q="大阪市中央公会堂")
+add("namba-hikari-tabi", "Namba Hikari Tabi", "event", "Namba", L,
+    "About a million LEDs across Namba Parks, Namba CITY and Takashimaya, to 14 February.",
+    "The 15th Namba Hikari Tabi spreads about one million LEDs across Namba Parks, Namba CITY, Namba Skyo, Parks-dori and Takashimaya Osaka. Namba Parks' roof gardens are the calm part, good with children.",
+    "1 hour", ["illumination", "night", "free", "winter", "kids"], al=["Hikari Tabi", "Namba Parks lights"], season="13 Nov 2026 – 14 Feb 2027",
+    hl=["13 Nov 2026 – 14 Feb 2027", "Generally 17:00–24:00", "Free", "Tsutenkaku is lit as a Christmas tree to 25 Dec"],
+    av=A("event", open=[["2026-11-13", "2027-02-14"]], outside="closed", hours="Generally 17:00–24:00", price="Free", status="verified", checked="2026-12-06", src=L), q="なんばパークス")
+add("umekita-lights", "Umekita lights", "event", "Umeda", L,
+    "About 510,000 champagne-gold lights across Umekita Park and Grand Front Osaka.",
+    "About 510,000 champagne-gold lights across Umekita Park and Grand Front Osaka by Osaka Station, with GRAND GREEN HOLIDAY on the park lawn in December: a heated clear dome and a tree.",
+    "45 min", ["illumination", "night", "free", "winter"], al=["Umekita", "Umekita Park", "Grand Front Osaka"], season="To 28 Feb 2027",
+    hl=["17:00–24:00 until 28 Feb 2027", "GRAND GREEN HOLIDAY 5–27 Dec", "Free"],
+    av=A("event", open=[["2026-11-01", "2027-02-28"]], outside="unknown", hours="17:00–24:00", price="Free", status="partial", checked="2026-11-25", src="osaka-christmas-markets-2026", note="Start date isn't in our guide; end date is."), q="うめきた公園")
+XM = "osaka-christmas-markets-2026"
+add("tenshiba-xmas", "Christmas Market in Osaka Tenshiba", "event", "Tennoji", XM,
+    "The biggest free Christmas market in Osaka, in Tennoji Park with Abeno Harukas behind it.",
+    "Free entry, the most stalls and the lights with Abeno Harukas behind them. Glühwein from several huts, Hiroshima oysters at Berlin Haus, goulash in a bread bowl and a Santa House photo spot. Weekday afternoons are quietest; you can't reserve seats.",
+    "1–2 hours", ["xmas", "food", "night", "free", "winter", "kids"], al=["Tenshiba", "Tennoji Park Christmas market"], season="20 Nov – 25 Dec 2026",
+    hl=["20 Nov – 25 Dec 2026, Tennoji Park", "11:00–21:00 (to 21:30 from 19 Dec)", "Free entry · mug ¥1,000, hot drinks ¥100 cheaper in it", "Cash at many stalls; meal tickets by card at the information booth"],
+    av=A("event", open=[["2026-11-20", "2026-12-25"]], outside="closed", hours="11:00–21:00 (to 21:30 from 19 Dec)", price="Free entry", status="verified", checked="2026-11-26", src=XM), q="天王寺公園 てんしば")
+add("sky-xmas", "Wonder Christmas Marche, Umeda Sky Building", "event", "Umeda", XM,
+    "Ten German-style huts under a 25 m LED tree with a story show every half hour.",
+    "Ten huts at the foot of the Umeda Sky Building, from Glühwein & Wurst Haus to a stand baking 100 doughnut pretzels a day. The 25 m tree, about 130,000 LEDs, runs a 6-minute show on the hour and half hour from 17:00.",
+    "1 hour", ["xmas", "food", "night", "free", "winter"], al=["Wonder Christmas Marche", "German Christmas Market Osaka"], season="13 Nov – 25 Dec 2026",
+    hl=["13 Nov – 25 Dec 2026", "12:00–22:00 (to 22:30 on 18–25 Dec)", "Free entry; mug ¥900; passes ¥1,600–8,000", "Tree shows 17:00–21:30 every 30 min"],
+    av=A("event", open=[["2026-11-13", "2026-12-25"]], outside="closed", hours="12:00–22:00 (to 22:30 on 18–25 Dec)", price="Free entry", status="verified", checked="2026-11-26", src=XM), q="梅田スカイビル")
+S = "umeda-sky-building-from-osaka-station"
+add("umeda-sky", "Umeda Sky Building (Kuchu Teien Observatory)", "views", "Umeda", S,
+    "An open-air rooftop deck 11 minutes from Osaka Station; sunset then the lights, open to 22:30.",
+    "The Floating Garden observatory sits on the roof between the building's two towers. In December be through the 3F entrance by about 16:30: do the indoor 40th floor while it's light, step out on the roof for the sunset, then stay for the city lights.",
+    "1 hour", ["views", "night", "romantic", "photo"], al=["Umeda Sky", "Kuchu Teien", "Floating Garden", "Sky Building"],
+    hl=["9:30–22:30, last entry 22:00 (to 23:00 on 24–25 Dec)", "Adults ¥2,000, ages 4–12 ¥500", "Osaka Amazing Pass: free 9:30–15:00, 10% off after", "From JR Osaka: 3F Renrakubashi gate → Central North exit → underground walkway"],
+    av=A(hours="9:30–22:30 (last entry 22:00)", price="¥2,000", status="verified", checked="2026-12-17", src=S), q="梅田スカイビル")
+K = "kaiyukan-dinner-after-the-aquarium"
+add("kaiyukan", "Kaiyukan aquarium", "family", "Bay Area", K,
+    "Osaka's big aquarium by the bay; open to 20:00, with 'night Kaiyukan' lighting from 17:00.",
+    "Kaiyukan closes at 20:00 and so does the food court next door, so plan dinner: leave by about 19:30 and walk past the Ferris wheel to CHIKKO YOKOCHO by Osakako Station, or eat first and visit at night. Indoors, so it's the rainy-day pick.",
+    "2–3 hours", ["kids", "animals", "rainy", "indoor", "night"], al=["Kaiyukan", "Osaka Aquarium", "Tempozan"], tt="About 23 min from Namba",
+    hl=["Closes 20:00 (20:30 on 29–31 Dec)", "Night lighting 17:00–20:00, last entry 19:00", "Closed 13–14 January 2027", "Dinner after: CHIKKO YOKOCHO, 2 min from Osakako Station, Tue–Sat to 23:00"],
+    av=A(closed=[["2027-01-13", "2027-01-14"]], hours="Closes 20:00 (20:30 on 29–31 Dec)", status="partial", checked="2026-12-09", src=K, note="Opening time and prices aren't in our guide yet."), q="海遊館")
+add("chikko-yokocho", "CHIKKO YOKOCHO", "food", "Bay Area", K,
+    "A food alley 2 minutes from Osakako Station: dinner after Kaiyukan, open to 23:00 Tue–Sat.",
+    "When Kaiyukan and the Tempozan food court close at 20:00, walk 5 minutes past the Ferris wheel to this small food alley by Osakako Station.",
+    "1 hour", ["food", "night", "kids"], al=["Chikko Yokocho"],
+    hl=["Tue–Sat 17:00–23:00 (last order 22:30)", "Sun and holidays to 22:00 (last order 21:30)", "No Monday hours listed"],
+    av=A(hours="17:00–23:00 (Sun to 22:00)", weekly=[[1, None, None]], status="verified", checked="2026-12-09", src=K), q="大阪港駅")
+NF = "nifrel-two-hours"
+add("nifrel", "NIFREL", "family", "Suita", NF,
+    "Kaiyukan's sister 'living museum' at Expo City; 1–1.5 hours inside, calmer after 15:00.",
+    "An aquarium-meets-zoo 'living museum' at Expo City in Suita. Plan at least two hours for the whole outing from Umeda, more from Namba; a weekday after 15:00 is calmest.",
+    "1.5 hours", ["kids", "animals", "rainy", "indoor"], al=["NIFREL", "Nifrel", "Expo City"], tt="About an hour of trains round trip from Umeda",
+    hl=["¥2,400 adults, ¥1,200 school kids, ¥700 from age 3", "Dec–Jan: weekdays 10:00–18:00, weekends 9:30–19:00", "Closed 19–20 January 2027", "Same-day re-entry until 1 hour before closing"],
+    av=A(closed=[["2027-01-19", "2027-01-20"]], hours="Weekdays 10:00–18:00 · weekends 9:30–19:00", price="¥2,400 adults", status="verified", checked="2026-12-16", src=NF), q="ニフレル")
+CN = "cup-noodles-museum-ikeda"
+add("cup-noodles", "Cup Noodles Museum Osaka Ikeda", "family", "Ikeda", CN,
+    "Free museum; make your own cup noodle for ¥500, no booking. Closed Tuesdays.",
+    "Where instant ramen was invented. The museum is free; My CUPNOODLES Factory lets you design and fill your own cup for ¥500 with numbered tickets on the day. The 70-minute Chicken Ramen Factory workshop is booking only.",
+    "Half day", ["kids", "rainy", "indoor", "food", "budget"], al=["Cup Noodles Museum", "Cupnoodles Museum", "Instant Ramen Museum", "Ikeda"], t=25, tt="Hankyu express to Ikeda ~20 min + 5 min walk",
+    hl=["Free entry, 9:30–16:30 (last entry 15:30)", "Closed Tuesdays and over New Year", "My CUPNOODLES Factory ¥500, no booking", "Chicken Ramen Factory: booking only, ¥1,200 / ¥600"],
+    av=A(weekly=[[2, None, None]], hours="9:30–16:30 (last entry 15:30)", price="Free · ¥500 cup", status="verified", checked="2026-11-23", src=CN, note="Closed over New Year; exact dates aren't in our guide."), q="カップヌードルミュージアム 大阪池田")
+IT = "itami-sky-park-without-a-car"
+add("itami-sky-park", "Itami Sky Park", "views", "Itami", IT,
+    "A free 1.2 km park beside Osaka Airport's runway, ¥490 each way from Umeda without a car.",
+    "Planes take off just over your head. Go out via Hotarugaike and the monorail to the free airport observation deck, then bus 25 to the park and back to Hankyu Itami: ¥1,180 for the whole loop from Umeda.",
+    "2 hours", ["views", "kids", "free", "photo"], al=["Sky Park", "Itami Sky Park", "Osaka Airport deck"], t=29, tt="Hankyu to Itami 21 min + city bus 25, 8 min (¥490)",
+    hl=["Free, 9:00–21:00 in winter", "Hankyu to Itami + bus 25: ¥490 each way", "Last bus 25 back: 22:03", "Taxi from Hankyu Itami about ¥1,100"],
+    av=A(hours="9:00–21:00 (winter)", price="Free", status="verified", checked="2026-11-23", src=IT), q="伊丹スカイパーク")
+HP = "hirakata-park-after-lunch-pass-or-pay-per-ride"
+add("hirakata-park", "Hirakata Park", "family", "Hirakata", HP,
+    "An old-school amusement park on the Keihan line; with small kids, pay per ride.",
+    "Kids' rides are ¥300–600 each, so for an under-6 arriving after lunch, buy entry only and get ride tickets inside as you go. The free pass makes sense for school-age coaster fans or a 16:00 entry on a late night.",
+    "Half day", ["kids", "night"], al=["Hirakata Park", "Hirapa"], tt="Keihan from Yodoyabashi 27 min, ¥400",
+    hl=["Entry ¥2,000 adults, ¥1,200 children (¥100 less online)", "Free pass ¥3,400 (6+) / ¥2,100 (2–preschool)", "Night pass from 16:00 on late days", "Closed some days: check the calendar"],
+    av=A(closed=[["2026-12-09", "2026-12-11"], ["2026-12-17", "2026-12-17"]], hours="10:00–17:00, to 20:00 or 21:00 on many December days", price="Entry ¥2,000", status="verified", checked="2026-12-08", src=HP, note="December hours vary by day."), q="ひらかたパーク")
+MF = "minoh-falls-autumn-afternoon"
+add("minoh-falls", "Minoh Falls", "nature", "Minoh", MF,
+    "A 33 m waterfall at the top of a 2.7 km riverside path, 26 minutes from Umeda.",
+    "Osaka's easiest escape to the forest: a paved riverside path climbs 40–50 minutes from Hankyu Minoh Station to the 33 m falls. Take the 13:00 train from Umeda and you're back before dark; on 24–27 December the falls are lit in Christmas colours. On the way, try momiji tempura, maple leaves fried in sweet batter.",
+    "Half day", ["nature", "free", "walk", "photo", "daytrip"], al=["Minoh", "Mino", "Minoo", "Minoh Falls", "Minoh Park"], t=70, tt="Hankyu ~26 min + 40–50 min walk up",
+    hl=["Hankyu Umeda → Minoh ~26 min, ¥280", "2.7 km paved path, 40–50 min uphill", "Free", "Christmas light-up 24–27 Dec, sunset to 21:00"],
+    av=A(price="Free", status="partial", checked="2026-12-15", src=MF, events=[E("Christmas light-up", "2026-12-24", "2026-12-27", "Sunset to 21:00, free")]), q="箕面大滝")
+KJ = "minoh-falls-to-katsuoji-walk-or-bus"
+add("katsuoji", "Katsuo-ji", "sight", "Minoh", KJ,
+    "The hillside temple of daruma dolls above Minoh; 80 minutes' walk from the falls, or bus 30.",
+    "The 'temple of a thousand daruma' in the hills above Minoh. There's no bus between the falls and the temple: walk the Tokai Nature Trail (about 80 minutes) or come by bus 30 from Minoh-Kayano.",
+    "1–2 hours", ["temple", "nature", "photo", "daytrip"], al=["Katsuoji", "Katsuo-ji Temple", "daruma temple"], tt="Midosuji Line to Minoh-Kayano + bus 30, ~20 min",
+    hl=["¥500 adults", "8:00–17:00 weekdays, Saturdays to 18:00", "Bus 30 from Minoh-Kayano ¥800, cashless only; last bus back 17:05", "Trail from Minoh Falls about 80 min"],
+    av=A(hours="8:00–17:00 (Sat to 18:00)", price="¥500", status="verified", checked="2026-11-25", src=KJ), q="勝尾寺")
+SK = "settsukyo-half-day-from-osaka"
+add("settsukyo", "Settsukyo valley", "nature", "Takatsuki", SK,
+    "A gentle 3.1 km valley path to Shirataki falls, 35 minutes and ¥510 from Osaka Station.",
+    "Take the bus to Tsukawaki, walk the 3.1 km valley path up to Shirataki falls, and catch the bus home from Kaminokuchi, where buses leave every few minutes. In winter, be on the bus by noon and you're back before the 16:50 sunset.",
+    "Half day", ["nature", "walk", "free", "daytrip"], al=["Settsukyo", "Shirataki falls", "Takatsuki"], t=35, tt="JR to Takatsuki 15 min + city bus ~20 min (¥510)",
+    hl=["JR Osaka → Takatsuki 15 min, ¥290; bus ¥220", "Valley path 3.1 km, gentle; park free", "Buses back from Kaminokuchi every 7–20 min on Saturday afternoons"],
+    av=A(price="Free", status="partial", checked="2026-12-08", src=SK), q="摂津峡")
+KW = "kishiwada-half-day-from-namba"
+add("kishiwada-castle", "Kishiwada Castle and Danjiri Kaikan", "sight", "Kishiwada", KW,
+    "A ¥300 castle and the danjiri float museum, 26 minutes from Namba.",
+    "Ride the Airport Express to Kishiwada, see the castle at 10:00, cross the road to the Danjiri Kaikan for the town's famous festival floats (good on a rainy day), and walk back through Honmachi for lunch.",
+    "Half day", ["history", "rainy", "daytrip"], al=["Kishiwada", "Kishiwada Castle", "Danjiri Kaikan"], tt="Nankai Airport Express from Namba 26 min, ¥540",
+    hl=["Castle 10:00–17:00 (last entry 16:00), ¥300", "Danjiri Kaikan 10:00–17:00, ¥600", "Both closed Mondays (open on holidays) and 29 Dec–3 Jan", "Kishiwada Station 15 min walk; Takojizo 7 min"],
+    av=A(closed=[["2026-12-29", "2027-01-03"]], weekly=[[1, None, None]], hours="10:00–17:00 (last entry 16:00)", price="¥300", status="verified", checked="2026-12-09", src=KW, note="Open on Monday holidays."), q="岸和田城")
+SA = "sakai-watch-knife-making"
+add("sakai-crafts", "Sakai Traditional Crafts Museum (knives)", "experience", "Sakai", SA,
+    "Free knife-sharpening demo every Friday 13:30–15:00 and a shop of knives from 24 Sakai makers.",
+    "Sakai has made Japan's chefs' knives for centuries. Go on a Friday for the free sharpening demonstration by a craftsman, no booking, then browse the shop of knives from 24 makers. Forge visits need booking 10–15 days ahead.",
+    "2 hours", ["experience", "free", "shopping", "rainy", "daytrip"], al=["Sakai", "knife museum", "Sakai knives"], tt="Nankai from Namba 15 min + 16 min walk (¥290)",
+    hl=["Free, 10:00–17:00", "Friday demo 13:30–15:00; weekend demos 11:00 and 13:00", "Closed third Tuesday and 29 Dec–3 Jan", "Forge visits: book 10–15 days ahead"],
+    av=A(closed=[["2026-12-29", "2027-01-03"]], hours="10:00–17:00", price="Free", status="verified", checked="2026-11-23", src=SA, note="Also closed the third Tuesday of each month."), q="堺伝統産業会館")
+U = "usj-tickets-what-to-book"
+add("usj", "Universal Studios Japan", "family", "Bay Area", U,
+    "Book the Studio Pass early and plan Super Nintendo World's timed entry; 12 min from Osaka Station.",
+    "Prices rise as a date sells, so buy the Studio Pass early. Super Nintendo World needs a free timed-entry ticket from the official app after you enter (or with certain Express Passes), and it can run out on busy days. No re-entry.",
+    "Full day", ["kids", "theme park"], al=["USJ", "Universal Studios", "Super Nintendo World", "Universal City"], t=12, tt="JR Yumesaki Line ~12 min, about ¥200",
+    hl=["1-Day Studio Pass from ¥8,400", "Twilight Pass: entry from 15:00", "Super Nintendo World: timed entry in the app", "No re-entry"],
+    av=A("experience", price="From ¥8,400", reserve="recommended", rnote="Buy early: each date's price can rise.", status="partial", checked="2026-12-06", src=U), q="ユニバーサル・スタジオ・ジャパン")
+KM = "kuromon-market-osaka-worth-it"
+add("kuromon", "Kuromon Market", "food", "Namba", KM,
+    "About 150 shops on 580 m: go Monday to Saturday before noon, tuna first.",
+    "Osaka's best-known food market. Come out of Exit 10 at about 9:00, start with tuna at Maguro no Entoki, walk the fish streets while the fishmongers are busy, and finish with New Dalny's ¥900 katsu curry. Many fishmongers close by 16:00–17:00 and on Sundays.",
+    "1–2 hours", ["food", "market", "breakfast", "local"], al=["Kuromon", "Kuromon Ichiba", "Kuromon Market"],
+    hl=["Most shops open 8:00–10:00, many fishmongers close 16:00–17:00", "Sundays and holidays: many shops closed", "Free rest area at the information centre, 9:00–18:00", "Busiest 26–31 December"],
+    av=A(hours="Most shops from 8:00–10:00", weekly=[[0, None, None]], status="partial", checked="2026-12-14", src=KM, note="Each shop sets its own hours; 'closed Sundays' applies to many fishmongers, not all."), q="黒門市場")
+LM = "osaka-local-markets"
+add("kizu-market", "Kizu Wholesale Market", "food", "Namba", LM,
+    "A working fish market one stop south of Namba: seafood bowls from 6:00, cash.",
+    "Skip hotel breakfast once: take the subway one stop to Daikokucho and eat a seafood bowl at one of the small places around the market, then walk back toward Namba. Stalls want cash and there's no ATM inside.",
+    "1 hour", ["food", "market", "breakfast", "local"], al=["Kizu", "Kizu Market", "Kizu Ichiba", "Daikokucho"],
+    hl=["3 min from Daikokucho Exit 1", "Stalls from about 6:00, most shut by 11:00", "Closed Sundays, holidays, many Wednesdays and 1–4 Jan 2027", "Cash only"],
+    av=A(closed=[["2027-01-01", "2027-01-04"]], weekly=[[0, None, None]], hours="About 6:00–11:00", status="verified", checked="2026-12-17", src=LM, note="Also closed public holidays and many Wednesdays (market calendar)."), q="木津卸売市場")
+add("tsuruhashi", "Tsuruhashi Market and Koreatown", "food", "Tennoji", LM,
+    "A market right outside Tsuruhashi Station, and Miyuki-dori Koreatown's 150 shops a short walk south.",
+    "Where Osaka shops for kimchi and Korean food. The market starts right outside Tsuruhashi Station; Miyuki-dori Koreatown, about 150 shops, is a 10–15 minute walk south.",
+    "1–2 hours", ["food", "market", "local", "shopping"], al=["Tsuruhashi", "Koreatown", "Miyuki-dori"],
+    av=A(status="unverified", src=LM), q="鶴橋駅")
+TJ = "tenma-tenjinbashisuji-local-guide"
+add("tenjinbashisuji", "Tenjinbashisuji Shopping Street", "sight", "Tenma", TJ,
+    "About 2.6 km of covered shopping street, said to be Japan's longest; one stop from Osaka Station.",
+    "Osaka's local side: about 600 shops under one roof, counter sushi from about ¥100 a plate, butcher-counter croquettes, and the standing bars of Ura-Tenma north of JR Tenma after six. Cheaper, shorter-queue takoyaki than Dotonbori, too.",
+    "2 hours", ["food", "local", "shopping", "rainy", "free"], al=["Tenjinbashisuji", "Tenma", "Temma", "Ura-Tenma", "Japan's longest shopping street"],
+    hl=["About 2.6 km, about 600 shops, about 40 min end to end", "JR Temma, one stop from Osaka on the Loop Line", "Standing bars north of JR Tenma fill after 18:00", "Many small stalls prefer cash"],
+    av=A(price="Free to walk", status="partial", checked="2026-12-16", src=TJ, note="A public street; each shop keeps its own hours."), q="天神橋筋商店街")
+add("harukoma", "Harukoma (sushi)", "food", "Tenma", TJ,
+    "The oldest sushi shop on Tenjinbashisuji: big pieces, plates from about ¥100. Closed Tuesdays.",
+    "The sushi counter with the queue. Pieces are big and plates start at around ¥100; at the tables you write your order on a slip. Go mid-afternoon for the shortest line.",
+    "45 min", ["food", "local", "budget"], al=["Harukoma"],
+    hl=["Plates from about ¥100", "11:00–21:30, closed Tuesdays", "Shortest queue mid-afternoon"],
+    av=A(hours="11:00–21:30", weekly=[[2, None, None]], status="verified", checked="2026-12-16", src=TJ), q="春駒 天神橋")
+add("tenmangu", "Osaka Tenmangu Shrine", "sight", "Tenma", "new-year-in-osaka-2026-2027",
+    "Tenma's shrine: the central New Year choice (about 500,000 visitors) and home of the Tenjin Matsuri.",
+    "Osaka's central shrine for New Year, 5 minutes on foot from JR Osaka Tenmangu Station. In July it's the heart of the Tenjin Matsuri, one of Japan's biggest festivals.",
+    "30 min", ["temple", "free", "newyear"], al=["Tenmangu", "Osaka Tenmangu", "Tenjin Matsuri"],
+    hl=["JR Osakatemmangu 5 min, Minami-morimachi 3 min", "About 500,000 visitors over New Year", "Tenjin Matsuri: 24–25 July"],
+    av=A(price="Free", status="partial", checked="2026-12-11", src="new-year-in-osaka-2026-2027"), q="大阪天満宮")
+SH = "shinsekai-kushikatsu-where-to-eat"
+add("tsutenkaku", "Tsutenkaku", "views", "Tennoji", SH,
+    "Shinsekai's retro tower: deck to 21:45; lit as a Christmas tree until 25 December.",
+    "The landmark tower of Shinsekai. Eat kushikatsu first, then go up after dinner: the observation deck is open until 21:45 with timed tickets.",
+    "45 min", ["views", "night", "retro"], al=["Tsutenkaku", "Shinsekai"],
+    hl=["Observation deck ¥1,500, to 21:45 (last entry 21:15)", "¥1,800 on 30 Dec–3 Jan; closes 19:00 on 31 Dec", "Christmas-tree lighting to 25 Dec"],
+    av=A(hours="To 21:45 (last entry 21:15)", price="¥1,500", status="partial", checked="2026-12-06", src=SH), q="通天閣")
+add("daruma-shinsekai", "Kushikatsu Daruma, Shinsekai main shop", "food", "Tennoji", SH,
+    "The original kushikatsu counter: 12 seats, skewers ¥143–308, one dip in the shared sauce.",
+    "The shop that made Shinsekai's battered skewers famous. Only 12 counter seats, so expect to wait. The rule: one dip per skewer in the shared sauce pot; scoop more with the free cabbage.",
+    "45 min", ["food", "local", "retro"], al=["Daruma", "Kushikatsu Daruma"],
+    hl=["Weekdays 11:00–22:30, weekends 10:30–22:30", "Skewers ¥143–308", "Cash only", "One dip per skewer"],
+    av=A(hours="11:00–22:30 (weekends from 10:30)", price="Skewers ¥143–308", status="verified", checked="2026-12-06", src=SH), q="串かつだるま 新世界総本店")
+add("yaekatsu", "Yaekatsu (Janjan Yokocho)", "food", "Tennoji", SH,
+    "A long 49-seat kushikatsu counter on Janjan Yokocho, with doteyaki stew. Closed Thursdays.",
+    "The Janjan Yokocho counter, 2 minutes from Dobutsuen-mae Exit 1. Order the doteyaki, beef tendon stewed in miso, alongside the skewers.",
+    "45 min", ["food", "local", "retro"], al=["Yaekatsu", "Janjan Yokocho"],
+    hl=["10:30–20:30, closed Thursdays", "49 counter seats", "Cash only"],
+    av=A(hours="10:30–20:30", weekly=[[4, None, None]], status="verified", checked="2026-12-06", src=SH), q="ジャンジャン横丁")
+J = "osaka-in-january-2027"
+add("toka-ebisu", "Toka Ebisu at Imamiya Ebisu", "event", "Namba", J,
+    "Osaka's own New Year festival for Ebisu, god of business, 9–11 January, open round the clock.",
+    "More than a million people come over three days for lucky bamboo and charms; the 10th is the main day. A late evening on the 9th or 11th feels most like a local festival. Don't bring a suitcase.",
+    "1 hour", ["festival", "newyear", "local", "free", "night"], al=["Toka Ebisu", "Imamiya Ebisu", "Ebessan"], season="9–11 Jan 2027",
+    hl=["9–11 January 2027, open round the clock until 1:00 on the 12th", "Lucky bamboo handed out 7:00–1:00", "Hoekago parade: Saturday 9 January", "Charms cost extra; bring cash"],
+    av=A("event", open=[["2027-01-09", "2027-01-11"]], outside="closed", hours="Round the clock", price="Free (charms extra)", status="verified", checked="2026-12-16", src=J), q="今宮戎神社")
+add("tsurun-rink", "Tsurun Tsurun ice rink (Umekita)", "event", "Umeda", J,
+    "A real-ice outdoor rink by Osaka Station, until 23 February.",
+    "The real-ice rink on Grand Front Osaka's Umekita plaza. Children up to junior high skate for ¥1,500; pre-schoolers need an adult on the ice. It can close for weather.",
+    "1 hour", ["kids", "winter", "snowplay"], al=["Tsurun Tsurun", "Umekita rink", "ice rink"], season="To 23 Feb 2027",
+    hl=["Until 23 February 2027", "Weekdays 12:00–21:00 (11:00 until 5 Jan), weekends 11:00–21:00", "Last entry 20:30", "¥1,500 up to junior high"],
+    av=A("event", open=[["2026-11-01", "2027-02-23"]], outside="unknown", hours="12:00–21:00 (weekends from 11:00)", status="partial", checked="2026-12-16", src=J, note="Start date and adult price aren't in our guide."), q="グランフロント大阪")
+add("bunraku", "National Bunraku Theatre", "experience", "Namba", J,
+    "Osaka's puppet theatre; the 18:45 January show is 80 minutes, ¥5,500, with a free English subtitle app.",
+    "Bunraku, Osaka's classical puppet theatre. The New Year programme runs 3–24 January 2027; the evening show is short enough for a first try.",
+    "1.5 hours", ["culture", "rainy", "indoor", "night"], al=["Bunraku", "National Bunraku Theatre"], season="3–24 Jan 2027",
+    hl=["3–24 January 2027", "18:45 show: 80 min, ¥5,500", "Free English subtitle app"],
+    av=A("event", open=[["2027-01-03", "2027-01-24"]], outside="unknown", price="¥5,500 (18:45 show)", reserve="recommended", status="verified", checked="2026-12-16", src=J), q="国立文楽劇場")
+CB = "osaka-cherry-blossom-spots-by-station"
+add("kema-sakura", "Kema Sakuranomiya Park", "nature", "Tenma", CB,
+    "About 4,800 cherry trees along 4.2 km of the Okawa river, 2 minutes from JR Sakuranomiya.",
+    "Osaka's long riverside cherry walk, where locals have their hanami picnics, beside the Mint. Full bloom in 2026 was 3 April.",
+    "1–2 hours", ["sakura", "free", "walk", "plan-apr"], al=["Kema Sakuranomiya", "Sakuranomiya", "Okawa"], season="Blossom early April",
+    hl=["About 4,800 trees, 4.2 km", "JR Sakuranomiya about 2 min", "Free", "2026 full bloom: 3 April"],
+    av=A(price="Free", status="partial", checked="2026-12-14", src=CB), q="毛馬桜之宮公園")
+add("mint-sakura", "Japan Mint cherry lane (Sakura no Torinuke)", "event", "Tenma", CB,
+    "A week-long cherry lane of 331 trees and 140 varieties; free, but booked online.",
+    "The Mint Bureau opens its roughly 560 m cherry lane for about a week in mid-April. Entry is free but you must book online; in 2026 applications opened three weeks before.",
+    "1 hour", ["sakura", "free", "plan-apr"], al=["Mint", "Japan Mint", "Sakura no Torinuke", "Mint Bureau"], season="About a week in mid-April",
+    hl=["2026: 9–15 April", "331 trees of 140 varieties", "Free, online booking needed", "Expect the 2027 notice around early March"],
+    av=A("event", outside="unknown", price="Free (booking needed)", reserve="required", rnote="Book online when applications open (18 March in 2026).", status="partial", checked="2026-12-14", src=CB, note="2027 dates not announced yet."), q="造幣局 大阪")
+add("expo-park", "Expo '70 Commemorative Park", "nature", "Suita", CB,
+    "About 5,500 cherry trees around the Tower of the Sun.",
+    "The park from Osaka's 1970 World Expo, with the Tower of the Sun at its heart and about 5,500 cherry trees of 12 varieties. NIFREL is next door at Expo City.",
+    "2 hours", ["sakura", "nature", "kids", "plan-apr"], al=["Expo Park", "Expo '70", "Banpaku", "Tower of the Sun"],
+    hl=["About 5,500 cherry trees", "Entry ¥450 from 1 April 2026", "SAKURA EXPO 2026 ran 20 March–5 April"],
+    av=A(price="¥450", status="partial", checked="2026-12-14", src=CB), q="万博記念公園")
+add("sumiyoshi", "Sumiyoshi Taisha", "sight", "Sumiyoshi", "new-year-in-osaka-2026-2027",
+    "A big New Year shrine in south Osaka, open all through New Year's Eve night.",
+    "A major Osaka shrine for hatsumode, the first visit of the year, open through New Year's Eve night.",
+    "45 min", ["temple", "newyear", "free"], al=["Sumiyoshi", "Sumiyoshi Taisha", "Sumiyoshi Grand Shrine"],
+    hl=["31 Dec 22:00 – 1 Jan 20:00 open", "2–3 Jan 6:00–19:00"],
+    av=A(price="Free", status="partial", checked="2026-12-11", src="new-year-in-osaka-2026-2027", note="Only New Year hours are in our guide."), q="住吉大社")
+WU = "osaka-winter-unique-things-to-book"
+add("sumo-show", "Sumo show in Shinsekai", "experience", "Tennoji", WU,
+    "Bouts between former wrestlers with an English explanation, and a chance to step into the ring.",
+    "Osaka's official tournament is in March; the rest of the year, a sumo show is the way to see sumo up close: full bouts between former wrestlers, explained in English, and you can step into the ring yourself.",
+    "1.5 hours", ["culture", "experience", "kids", "rainy", "indoor"], al=["Sumo", "sumo show"],
+    hl=["From about US$41 on Klook (6 Dec 2026)", "Official tournament: March"],
+    av=A("experience", reserve="required", rnote="Book a show time ahead.", status="partial", checked="2026-12-06", src=WU), q="新世界 大阪")
+add("osaka-food-tour", "Osaka food tour (12 dishes, 2 drinks)", "experience", "Namba", WU,
+    "A guided food night: 12 dishes and 2 drinks, 4.9/5 from 323 reviews, departures 12:00 and 17:30.",
+    "Don't know what to order? A local guide walks you through 12 dishes and two drinks in a few hours. Free cancellation up to 24 hours before.",
+    "3 hours", ["food", "experience", "night"], al=["food tour", "Osaka food tour"],
+    hl=["Departures 12:00 and 17:30", "4.9/5 from 323 reviews", "Free cancellation 24 h before"],
+    av=A("experience", reserve="required", rnote="Book a departure.", status="partial", checked="2026-12-06", src=WU), q="道頓堀")
+DX = "namba-station-exit-for-dotonbori"
+add("dotonbori", "Dotonbori", "sight", "Namba", DX,
+    "The canal street at the heart of Namba, about 3 minutes from Osaka Metro Namba Exit 14.",
+    "The canal street at the heart of Namba, busiest in the evening, with ramen until the small hours (Ramen Kio stays open to 2:30, later at weekends). Hozenji Yokocho, a lane just south, is the quieter side.",
+    "1–2 hours", ["food", "night", "free", "photo"], al=["Dotonbori", "Ebisubashi", "Ebisubashi-suji"],
+    hl=["Osaka Metro Namba Exit 14 (or 25): about 3 min on foot", "From Nankai Namba: about 370 m north up covered Ebisubashi-suji", "Step-free: Exit 15-B and the Namba HIPS lift"],
+    av=A(price="Free to walk", status="partial", checked="2026-11-29", src=DX, note="A public street; each shop keeps its own hours."), q="道頓堀")
+TN = "tennoji-station-which-exit"
+add("abeno-harukas", "Abeno Harukas 300 observatory", "views", "Tennoji", TN,
+    "The observatory on floors 58–60 above Tennoji Station, open to 22:00.",
+    "The deck at the top of Abeno Harukas, right above Tennoji Station; the entrance is on the 16th floor. It pairs with Tennoji Park's Christmas market in December.",
+    "1 hour", ["views", "night", "rainy", "indoor"], al=["Abeno Harukas", "Harukas 300", "Harukas"],
+    hl=["9:00–22:00, last entry 21:30", "Adults ¥2,000", "Entrance on 16F"],
+    av=A(hours="9:00–22:00 (last entry 21:30)", price="¥2,000", status="verified", checked="2026-12-07", src=TN), q="あべのハルカス")
+add("tennoji-zoo", "Tennoji Zoo", "family", "Tennoji", TN,
+    "A city zoo 5–10 minutes from Tennoji Station; ¥800, closed Mondays.",
+    "Osaka's city zoo, with its Tenshiba gate 5–10 minutes from JR and Metro Tennoji.",
+    "2 hours", ["kids", "animals"], al=["Tennoji Zoo", "Tennoji Dobutsuen"],
+    hl=["9:30–17:00, entry until 16:00", "Adults ¥800", "Closed Mondays and 29 Dec–1 Jan"],
+    av=A(closed=[["2026-12-29", "2027-01-01"]], weekly=[[1, None, None]], hours="9:30–17:00 (entry until 16:00)", price="¥800", status="verified", checked="2026-12-07", src=TN), q="天王寺動物園")
+add("meoto-zenzai", "Meoto Zenzai (Hozenji Yokocho)", "food", "Namba", J,
+    "Hot red-bean soup served in two small bowls, 10:00–22:00 every day, about ¥815.",
+    "One order comes in two small bowls, the joke behind the name, 'husband and wife'. It sits in lantern-lit Hozenji Yokocho and is the warm stop on a cold night.",
+    "20 min", ["food", "sweets", "night", "local"], al=["Meoto Zenzai", "Hozenji Yokocho"],
+    hl=["10:00–22:00 every day", "About ¥815"],
+    av=A(hours="10:00–22:00", price="About ¥815", status="verified", checked="2026-12-16", src=J), q="法善寺横丁")
+KH = "kitahama-sunday-breakfast-by-the-river"
+add("kitahama-river", "Kitahama riverside cafés", "food", "Kitahama", KH,
+    "Sunday breakfast by the river: a bakery café at 8:00, riverside coffee at 9:00 and 11:00.",
+    "Even on a Sunday, Kitahama wakes up early: a croissant at Pain KARATO at 8:00, then a second coffee on the river terraces at Embankment once it opens at 9:00. The castle is a 15-minute walk.",
+    "1 hour", ["food", "breakfast", "coffee", "views"], al=["Kitahama", "Pain KARATO", "Embankment Coffee", "MOTO COFFEE"],
+    hl=["Pain KARATO 8:00, morning set about ¥1,210", "Embankment Coffee 9:00, coffee from ¥700", "MOTO COFFEE 11:00", "Kitahama Exit 3"],
+    av=A(hours="From 8:00 (Sundays too)", status="verified", checked="2026-12-01", src=KH), q="北浜駅")
+# stations (no opening info)
+for sid, n, area, g, why, al, q in [
+    ("st-osaka", "Osaka Station / Umeda", "Umeda", "osaka-station-vs-umeda", "JR Osaka and the Umeda stations around it: the north hub for Kyoto, Kobe and the airport buses.", ["Osaka Station", "Umeda", "Osaka-umeda"], "大阪駅"),
+    ("st-namba", "Namba", "Namba", "namba-station-which-namba", "Four Namba stations in one area: Nankai for Kansai Airport, Kintetsu for Nara, the Midosuji subway.", ["Namba", "Nankai Namba", "Osaka-Namba"], "難波駅"),
+    ("st-shinosaka", "Shin-Osaka", "Shin-Osaka", "shin-osaka-station-which-exit", "The Shinkansen station. Which gate for the Midosuji Line, and food and lockers: our guides.", ["Shin-Osaka", "Shinosaka"], "新大阪駅"),
+    ("st-tennoji", "Tennoji", "Tennoji", "tennoji-station-which-exit", "The south hub: Abeno Harukas, Tennoji Park, Shinsekai, and the Haruka to Kansai Airport.", ["Tennoji", "Abeno", "Abeno Harukas"], "天王寺駅")]:
+    add(sid.replace("st-", "") + "-station", n, "station", area, g, why, why, "Transit", ["transport"], al=al, av=A("station", src=g), q=q)
