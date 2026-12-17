@@ -7,8 +7,9 @@ only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROP
   first in "MAKE NEXT".
 - The nightly review (02:41, a separate session) audits the same coverage independently and reports any gap in its scorecard.
 
-## Daily mix (of 13; Ling 16 Dec 19:34)
-2 spring + 2 summer (mainly activities; no plain "where to stay in spring" list yet — but a focused STAY CONTRAST is OK, see below) · 9 winter, rotating formats: day trip/activity 3 · contrast 1 · go-here-go-there 1 · list/first-timer 2 · airport/transport 1 · food/practical 1. Never two of the same format back to back.
+## Daily mix (of 13; Ling 16 Dec 19:34; changed 18 Dec 00:13)
+FROM 18 DEC (Ling 18 Dec 00:13: "spring and summer weak so we still focus winter now but not losing spring and summer… focus on keyword like spring or month… not sure it works"): 1 spring + 1 summer a day (moderate cut from 2+2, never 0), the other 11 winter with the rotation below (+1 daytrip, +1 list). Spring/summer Reels now run the MONTH-KEYWORD TEST (format row "monthkw"): the spoken hook and cover name the month or season people search, e.g. "Japan in April? Three cherry blossom spots near Tokyo." / "Hokkaido in July? Three lavender farms worth the trip."; set "test":"monthkw" in the spec. Compare with the earlier spring/summer Reels (no month word) at the same age.
+OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to stay in spring" list yet — but a focused STAY CONTRAST is OK, see below) · 9 winter, rotating formats: day trip/activity 3 · contrast 1 · go-here-go-there 1 · list/first-timer 2 · airport/transport 1 · food/practical 1. Never two of the same format back to back.
 
 ## Formats
 | id | what | status | target/day | decided |
@@ -19,8 +20,9 @@ only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROP
 | gohere | "From <base>: one free day, go here / go there" (3 options) | ACTIVE | 1 | self-review 16 Dec + Ling 16 Dec 19:34 |
 | transport | airport / trains / passes / getting around in snow | ACTIVE | 1 | Ling 15 Dec 22:52 |
 | food | food / practical answers (what to wear, etc.) | ACTIVE | 1 | Ling 16 Dec 00:45 |
-| spring | spring activities (sakura spots, sakura day trips…) | ACTIVE | 2 | Ling 16 Dec 19:32 |
-| summer | summer activities (lavender, festivals, fireworks, Fuji climb…) | ACTIVE | 2 | Ling 16 Dec 19:32 |
+| spring | spring activities (sakura spots, sakura day trips…) | ACTIVE | 1 (was 2) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
+| summer | summer activities (lavender, festivals, fireworks, Fuji climb…) | ACTIVE | 1 (was 2) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
+| monthkw | month/season keyword in hook + cover ("Japan in April?") on every spring/summer Reel; test flag "test":"monthkw" | TEST | the 2 seasonal ones | Ling 18 Dec 00:13 |
 | staycontrast | "Most people stay in X. We'd pick Y, because <one concrete reason>. X works too if …" — never call X bad; CTA "DM for our full comparison"; needs an in-depth X-vs-Y web page with booking lines for both One clear point per video, not a list of areas. Any season; Trip.com/Expedia line in the DM if the guide has one | ACTIVE (allowed, no fixed target; can fill the contrast slot) | 0–1 | Ling 16 Dec 19:47 |
 | zoom | footage-only zoom-in + soft ding at each point start (titles/subtitles still) | STANDARD on every Reel | all | Ling 16 Dec 20:56 |
 | len30 | 30-s version of any of the above (test flag "test":"len30") | TEST | 3 total | self-review 16 Dec |
