@@ -1671,6 +1671,13 @@ _kw["PLANNER"]={"url":"https://japanbystation.com/plan/hokkaido-winter/","title"
   "Takes about a minute, and every stop links to our checked guide on japanbystation.com. We'd love to hear what you think: if something's missing or it helped your trip, reply here anytime.",
   "Pick your days, pace and food, and it builds your plan. More Hokkaido guides at japanbystation.com/hokkaido. Tell us how it went: any idea to make it better, or if it helped, just reply here."]}}
 for _a in ("HOKKAIDOPLAN","PLAN","TRIPPLAN"): _kw.setdefault(_a,_kw["PLANNER"])
+# Ling 17 Dec 08:57: DM opens with one useful tip, then a direct link ("Here's the Otaru guide you asked for. My pick: …\nFull route from Sapporo: <link>")
+_picks=_json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"dm_picks.json")))
+for _k,(_sh,_pk,_lb2) in _picks.items():
+    if _k in _kw: _kw[_k]=dict(_kw[_k],dm={"short":_sh,"pick":_pk,"label":_lb2})   # copy: several keywords can share one guide dict
+_dmurl={v["url"]:v["dm"] for v in _kw.values() if isinstance(v,dict) and v.get("dm")}
+for _k,_v in list(_kw.items()):
+    if isinstance(_v,dict) and not _v.get("dm") and _v.get("url") in _dmurl: _kw[_k]=dict(_v,dm=_dmurl[_v["url"]])
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
