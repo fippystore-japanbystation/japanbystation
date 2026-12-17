@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "summer",
+ "slug": "sapporo-summer-beer-garden-3-tips",
+ "keyword": "ODORIBEER",
+ "guide": "sapporo-odori-beer-garden-summer",
+ "series": "Japan this summer",
+ "emph": [
+  "free",
+  "weekday",
+  "book",
+  "jacket"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo's summer beer garden in Odori Park (23 Jul-18 Aug in 2026, 2027 dates not out): pick block eight for Sapporo Classic (2.7 L tower 4,300 yen), go on a weekday afternoon (block five beers 600 yen until 17:00), book block seven for 3+ (2 h free flow 4,200 yen), last orders about 20:45.",
+ "hook": {
+  "tag": "JAPAN THIS SUMMER",
+  "lines": [
+   "Sapporo in summer:",
+   "3 tips for the",
+   "beer garden"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo in summer:|1 km of|[beer gardens]",
+  "category": "HOKKAIDO IN SUMMER",
+  "color": "sun",
+  "clip": "o1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "bg_cheers.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo in summer? Three tips for the beer garden.",
+     "Sapporo in summer? 3 tips for the beer garden."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "o1.jpg"
+    ],
+    [
+     "b1.jpg"
+    ],
+    [
+     "bg_hb.mp4"
+    ],
+    [
+     "bg_mug.mp4"
+    ],
+    [
+     "b5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: pick your block first.",
+     "One: pick your block first."
+    ],
+    [
+     "From late July to mid-August, six beer gardens fill one kilometre of Odori Park. Entry is free.",
+     "From late July to mid-August, six beer gardens fill 1 km of Odori Park. Entry is free."
+    ],
+    [
+     "Each beer brand has its own block, and the last one is German.",
+     "Each beer brand has its own block, and the last one is German."
+    ],
+    [
+     "We'd start at block eight, for Sapporo Classic. That's the beer made for Hokkaido.",
+     "We'd start at block 8, for Sapporo Classic. That's the beer made for Hokkaido."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Start at block 8",
+    "small": "Sapporo Classic, Hokkaido's own beer"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "o3.jpg"
+    ],
+    [
+     "bg_trio.mp4"
+    ],
+    [
+     "bg_tap.mp4"
+    ],
+    [
+     "bg_clink.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go on a weekday afternoon.",
+     "Two: go on a weekday afternoon."
+    ],
+    [
+     "In 2026, block five had six hundred yen beers until five on weekdays.",
+     "In 2026, block 5 had ¥600 beers until 5 pm on weekdays."
+    ],
+    [
+     "After four, and on weekends, it gets crowded.",
+     "After 4 pm, and on weekends, it gets crowded."
+    ],
+    [
+     "So find your table first, then order.",
+     "So find your table first, then order."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Weekday afternoon",
+    "small": "¥600 beers until 17:00 (2026)"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "bg_saus.mp4"
+    ],
+    [
+     "bg_night.mp4"
+    ],
+    [
+     "bg_grill.mp4"
+    ],
+    [
+     "o4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: in a group? Book.",
+     "Three: in a group? Book."
+    ],
+    [
+     "Block seven takes three people or more: two hours of free-flow drinks for four thousand two hundred yen.",
+     "Block 7 takes 3 people or more: 2 hours of free-flow drinks for ¥4,200."
+    ],
+    [
+     "It only pays off if you drink a lot. Two beers each? Just walk in.",
+     "It only pays off if you drink a lot. Two beers each? Just walk in."
+    ],
+    [
+     "Last orders are around quarter to nine, and nights get cool, so bring a jacket.",
+     "Last orders are around 8:45 pm, and nights get cool, so bring a jacket."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Group of 3+? Book",
+    "small": "block 7, ¥4,200 for 2 hours"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "bg_cheers2.mp4"
+    ],
+    [
+     "b7.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full beer garden guide.",
+     "Comment DM for our full beer garden guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo in summer: 3 tips for 1 km of beer gardens 🍺🌳\nJapan this summer\n\n1️⃣ Pick your block first\nSix beer gardens in Odori Park, free entry. Block 5 Suntory, 6 Asahi, 7 Kirin, 8 Sapporo, 10 world beers, 11 German. We'd start at 8 for Sapporo Classic, the beer made for Hokkaido.\n\n2️⃣ Go on a weekday afternoon\nOpen 12:00–21:00. Block 5 had ¥600 beers until 17:00 on weekdays in 2026. After 16:00 and on weekends it fills up. Find your table first, then order.\n\n3️⃣ In a group? Book\nBlock 7: 2 hours of free-flow drinks for ¥4,200, 3 people or more (2026). Last orders about 20:30–20:45. Bring a jacket, nights are around 19°C.\n\nIt ran 23 July – 18 August in 2026. The 2027 dates aren't out yet, so plan for the same weeks. The drinking age in Japan is 20.\n\n💬 Comment DM and we'll send you our full beer garden guide (how ordering works in each block, all four booking plans, and what to do if your dates don't match).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: LR0725, Sergiy Galyonkin, Sgroey (CC BY-SA 4.0), Choi2451 (CC BY-SA 3.0), bryan... (CC BY-SA 2.0), Syced (CC0). 🎥 Video clips: Pexels (beer and grill clips are examples).\n\n#Sapporo #Hokkaido #JapanSummer #BeerGarden #HokkaidoSummer"
+}

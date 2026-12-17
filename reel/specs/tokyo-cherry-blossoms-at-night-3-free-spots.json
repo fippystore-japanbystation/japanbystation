@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "spring",
+ "slug": "tokyo-cherry-blossoms-at-night-3-free-spots",
+ "keyword": "YOZAKURA",
+ "guide": "tokyo-night-sakura-illuminations",
+ "series": "Japan spring 2027",
+ "emph": [
+  "free",
+  "lanterns",
+  "weekday"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Meguro",
+  "Naka-Meguro",
+  "Chidorigafuchi",
+  "Kudanshita",
+  "Roppongi",
+  "Shinjuku"
+ ],
+ "promise": "Tokyo cherry blossoms at night, three free spots in closing order (2026 hours): Meguro River lanterns 17:00-20:00, Chidorigafuchi moat sunset-21:00 from Kudanshita Exit 2, Tokyo Midtown in Roppongi 17:00-23:00 until 12 April. 2027 dates follow the forecast in January-February.",
+ "hook": {
+  "tag": "JAPAN SPRING 2027",
+  "lines": [
+   "Tokyo's cherry",
+   "blossoms at night:",
+   "3 free spots"
+  ]
+ },
+ "cover": {
+  "title": "Cherry blossoms|at night in Tokyo|[3 free spots]",
+  "category": "TOKYO THIS SPRING",
+  "color": "pink",
+  "clip": "m3.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ns_purple.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo's cherry blossoms at night? Three free spots.",
+     "Tokyo's cherry blossoms at night? 3 free spots."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "m3.jpg"
+    ],
+    [
+     "m2.jpg"
+    ],
+    [
+     "n1.jpg"
+    ],
+    [
+     "m1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Meguro River, first.",
+     "One: the Meguro River, first."
+    ],
+    [
+     "About eight hundred trees hang over the water, with lanterns from five to eight.",
+     "About 800 trees hang over the water, with lanterns from 5 to 8 pm."
+    ],
+    [
+     "It's one minute from Naka-Meguro Station.",
+     "It's 1 minute from Naka-Meguro Station."
+    ],
+    [
+     "At eight the lanterns go off, so be there by six.",
+     "At 8 the lanterns go off, so be there by 6."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "1",
+    "title": "Meguro River",
+    "small": "lanterns 17:00–20:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "c2.jpg"
+    ],
+    [
+     "c4.jpg"
+    ],
+    [
+     "c1.jpg"
+    ],
+    [
+     "c3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the palace moat, Chidorigafuchi.",
+     "Two: the palace moat, Chidorigafuchi."
+    ],
+    [
+     "A seven hundred metre path above the water, lit until nine.",
+     "A 700 m path above the water, lit until 9 pm."
+    ],
+    [
+     "Use Kudanshita Station, Exit Two. On busy weekends the path is one-way from that side.",
+     "Use Kudanshita Station, Exit 2. On busy weekends the path is one-way from that side."
+    ],
+    [
+     "In 2026 it was lit until the sixth of April.",
+     "In 2026 it was lit until 6 April."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Chidorigafuchi moat",
+    "small": "lit until 21:00"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "r1.jpg"
+    ],
+    [
+     "r4.jpg"
+    ],
+    [
+     "ns_view.mp4"
+    ],
+    [
+     "r3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Tokyo Midtown, after dinner.",
+     "Three: Tokyo Midtown, after dinner."
+    ],
+    [
+     "About a hundred trees in Roppongi, lit until eleven at night.",
+     "About 100 trees in Roppongi, lit until 11 pm."
+    ],
+    [
+     "Roppongi Station, Exit Eight, takes you right there.",
+     "Roppongi Station, Exit 8, takes you right there."
+    ],
+    [
+     "These are last year's hours. The new dates come out in January or February.",
+     "These are 2026 hours. The 2027 dates come out in January or February."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Tokyo Midtown",
+    "small": "lit until 23:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ns_sky_l.mp4"
+    ],
+    [
+     "ns_purple_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full night blossom guide.",
+     "Comment DM for our full night blossom guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo's cherry blossoms at night: 3 free spots, in the right order 🌸🌙\nJapan spring 2027\n\n1️⃣ Meguro River, first\nAbout 800 trees over the water. Lanterns 17:00–20:00, so be there by 18:00. 1 min from Naka-Meguro Station.\n\n2️⃣ Chidorigafuchi, the palace moat\nA 700 m path lit from sunset to 21:00 (26 March – 6 April in 2026). Kudanshita Station Exit 2, because the path is one-way from that side on busy weekends.\n\n3️⃣ Tokyo Midtown, after dinner\nAbout 100 trees in Roppongi, lit until 23:00 (13 March – 12 April in 2026). Roppongi Station Exit 8.\n\nHours are from 2026. Tokyo's trees were in full bloom on 28 March that year; the 2027 forecast comes out in January–February.\n\n💬 Comment DM and we'll send you our full night blossom guide (the giant weeping cherry that's only lit for about a week, the last train from each spot, and a one-evening route).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n📷 Photos via Wikimedia Commons: Kakidai (CC BY-SA 3.0), Photos of Japan (CC0), Nesnad, Guilhem Vellut, Raita Futo, Ryosuke Yagi (CC BY), Suicasmo (CC BY-SA 4.0). 🎥 Video clips: Pexels.\n\n#Tokyo #CherryBlossom #Sakura #TokyoAtNight #JapanSpring"
+}

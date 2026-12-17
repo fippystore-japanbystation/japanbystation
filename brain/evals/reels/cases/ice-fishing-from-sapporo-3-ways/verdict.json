@@ -1,0 +1,20 @@
+{
+ "slug": "ice-fishing-from-sapporo-3-ways",
+ "spec": "reel/specs/ice-fishing-from-sapporo-3-ways.json",
+ "video": "reel/out/ice-fishing-from-sapporo-3-ways.mp4",
+ "why_in_set": "v3 run 17 Dec ~16:00 MYT: Day trip ice fishing (self-review MAKE NEXT #1); page gives meeting point, timetable, toilets, cancellation, what to wear, 2027 change at Lake Shinotsu.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Barato River and Lake Abashiri photos, real Sapporo snow street; Pexels ice-fishing clips illustrative and labelled in the caption"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "Flying Dolphins + Activity Japan (7,000 yen, 25 Dec-25 Mar), gutabi.jp 8 Dec 2026 (Lake Shinotsu 2,200 yen), Klook 184104 read 17 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "adults only, small or face down; hands and boots close up"
+  }
+ }
+}

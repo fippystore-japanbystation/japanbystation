@@ -1,0 +1,213 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "daytrip",
+ "slug": "ice-fishing-from-sapporo-3-ways",
+ "keyword": "ICEFISH",
+ "guide": "ice-fishing-near-sapporo-wakasagi",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "tempura",
+  "hotel",
+  "heated",
+  "morning"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Shinshinotsu",
+  "Shinotsu",
+  "Hokkaido"
+ ],
+ "promise": "Ice fishing from Sapporo, three ways: from Sapporo Station (7,000 yen, 3.5 h, from 25 Dec if the ice is ready, age 4+, boots 500 yen), a tour with hotel pick-up to Shinshinotsu village (4 h, tent, guide, tempura, lamb udon), or drive to a heated hut at Lake Shinotsu (2,200 yen with rod and tempura, from early January, book ahead).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Ice fishing",
+   "in Hokkaido?",
+   "3 easy ways"
+  ]
+ },
+ "cover": {
+  "title": "Ice fishing|in Hokkaido?|[3 easy ways]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "if_tent.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "if_fish.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Ice fishing in Hokkaido? Three ways from Sapporo.",
+     "Ice fishing in Hokkaido? 3 ways from Sapporo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "if_sap2.mp4"
+    ],
+    [
+     "if_hole.mp4"
+    ],
+    [
+     "i1.jpg"
+    ],
+    [
+     "if_drill.mp4"
+    ],
+    [
+     "if_hands.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: from Sapporo Station.",
+     "One: from Sapporo Station."
+    ],
+    [
+     "Half-day trips cost seven thousand yen, and start on the twenty-fifth of December if the ice is ready.",
+     "Half-day trips cost ¥7,000, and start on 25 December if the ice is ready."
+    ],
+    [
+     "You fish for two hours, then they fry your catch as tempura.",
+     "You fish for two hours, then they fry your catch as tempura."
+    ],
+    [
+     "Rent boots for five hundred yen. Kids under four can't join.",
+     "Rent boots for ¥500. Kids under 4 can't join."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "From Sapporo Station",
+    "small": "¥7,000, about 3.5 hours"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "if_sap.mp4"
+    ],
+    [
+     "if_tent.mp4"
+    ],
+    [
+     "i2.jpg"
+    ],
+    [
+     "if_lake.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: get picked up at your hotel.",
+     "Two: get picked up at your hotel."
+    ],
+    [
+     "This tour drives an hour to Shinshinotsu village, and takes about four hours.",
+     "This tour drives an hour to Shinshinotsu village, and takes about 4 hours."
+    ],
+    [
+     "You sit in a tent with a guide, then eat what you catch.",
+     "You sit in a tent with a guide, then eat what you catch."
+    ],
+    [
+     "Lamb udon noodles are included too. Good if your hotel is far from the station.",
+     "Lamb udon noodles are included too. Good if your hotel is far from the station."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Hotel pick-up",
+    "small": "tent, guide, tempura, about 4 hours"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "if_drive.mp4"
+    ],
+    [
+     "i3.jpg"
+    ],
+    [
+     "if_gear.mp4"
+    ],
+    [
+     "if_aug.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: drive there yourself.",
+     "Three: drive there yourself."
+    ],
+    [
+     "At Lake Shinotsu, a seat in a heated hut is two thousand two hundred yen, with the rod and tempura.",
+     "At Lake Shinotsu, a seat in a heated hut is ¥2,200, with the rod and tempura."
+    ],
+    [
+     "It opens in early January, and you have to book.",
+     "It opens in early January, and you have to book."
+    ],
+    [
+     "One honest thing: nobody can promise you a fish.",
+     "One honest thing: nobody can promise you a fish."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Heated hut, ¥2,200",
+    "small": "Lake Shinotsu, from early January"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "if_dusk.mp4"
+    ],
+    [
+     "if_lake2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full ice fishing guide.",
+     "Comment DM for our full ice fishing guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ice fishing in Hokkaido? 3 easy ways from Sapporo 🎣❄️\nHokkaido this winter\n\n1️⃣ From Sapporo Station\nHalf-day trip to the frozen Barato River, ¥7,000 each (2 people or more). 25 Dec – 25 Mar if the ice is ready. Meet 8:40 or 12:40, about 3.5 hours in all. Your catch is fried as tempura. Boots ¥500 to rent, age 4 and up.\n\n2️⃣ Get picked up at your hotel\nAbout 4 hours with the drive to Shinshinotsu village. Tent, guide, tempura and lamb udon noodles.\n\n3️⃣ Drive there yourself\nLake Shinotsu, about an hour from Sapporo. A heated hut is ¥2,200 (primary school ¥1,100), rod and tempura included. Planned from early January, book ahead.\n\nNobody can promise a catch. Some days they come in waves, some days it's slow.\n\n💬 Comment DM and we'll send you our full ice fishing guide (where exactly to meet, what to wear on the ice, toilets, and how late you can cancel).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: T DMY (CC BY 3.0), shrk (CC BY 2.0), kkawamura (CC BY 4.0). 🎥 Video clips: Pexels (some show ice fishing in other countries).\n\n#Sapporo #Hokkaido #IceFishing #JapanWinter #HokkaidoWinter"
+}
