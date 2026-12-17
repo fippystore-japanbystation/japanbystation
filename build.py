@@ -17,7 +17,7 @@ def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
-    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover<span class="nd-new">New</span></a>'+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
+    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Hokkaido</a>'+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
