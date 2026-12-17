@@ -17,7 +17,7 @@ def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
-    links=a("home","index.html","Home")+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
+    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover<span class="nd-new">New</span></a>'+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
@@ -873,7 +873,17 @@ if len(_fe)>=3:
     _b=pages["index.html"][2]
     _b=re.sub(r'<section class="wrap sec spot".*?</section>','',_b,count=1,flags=re.S)
     _g0,_l0=_fe[0]
-    _fh=('<section class="wrap feat" aria-labelledby="h-feat"><div class="sec-h"><span class="tape t-sun">This month</span><h2 id="h-feat">Popular right now</h2></div><div class="feat-g">'
+    # Ling 17 Dec 10:34: the home page must lead into Discover (until Discover becomes the home page itself)
+    _disc=('<section class="wrap"><a class="disc-home" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
+           '<span class="dh-tag">New · Beta</span><b>Discover Hokkaido</b><span class="dh-sub">Search places and food, save the ones you like and plan your days. Tokyo and Osaka are next.</span>'
+           '<span class="dh-btn">Open Discover →</span></a></section>'
+           '<style>.disc-home{display:block;margin:6px 0 26px;padding:22px 22px 20px;border-radius:20px;text-decoration:none!important;color:#fff!important;'
+           'background:radial-gradient(120% 90% at 85% 0%,rgba(255,255,255,.18),rgba(255,255,255,0) 55%),linear-gradient(135deg,#1f3b57 0%,#2f5f82 55%,#6f9cbd 100%);box-shadow:0 8px 24px rgba(31,59,87,.22)}'
+           '.disc-home .dh-tag{display:inline-block;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#ffe9d6;color:#9a4a00;border-radius:999px;padding:5px 9px}'
+           '.disc-home b{display:block;font-family:Fraunces,Georgia,serif;font-size:30px;line-height:1.15;margin:10px 0 6px;color:#fff}'
+           '.disc-home .dh-sub{display:block;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.9);max-width:560px}'
+           '.disc-home .dh-btn{display:inline-block;margin-top:14px;background:#fff;color:#1f3b57;font-weight:800;font-size:15px;border-radius:999px;padding:10px 16px}</style>')
+    _fh=_disc+('<section class="wrap feat" aria-labelledby="h-feat"><div class="sec-h"><span class="tape t-sun">This month</span><h2 id="h-feat">Popular right now</h2></div><div class="feat-g">'
          f'<a class="feat-big" href="{_g0["slug"]}"><img src="{_himg(_g0,1200)}" alt="{html.escape(_g0.get("hero_alt",_g0["title"]))}" loading="lazy"><span class="feat-tx"><small>{html.escape(_l0)}</small><b>{html.escape(_g0["title"])}</b><span>{html.escape(_g0.get("card",""))}</span></span></a><div class="feat-side">')
     for _g,_l in _fe[1:5]:
         _fh+=f'<a class="feat-s" href="{_g["slug"]}"><img src="{_himg(_g,400)}" alt="{html.escape(_g.get("hero_alt",_g["title"]))}" loading="lazy"><span><small>{html.escape(_l)}</small><b>{html.escape(_g["title"])}</b></span></a>'
