@@ -102,7 +102,7 @@ def run(OUT):
         if own:
             cards = ""
             for p in own:
-                img = f'<img src="{html.escape(p["img"])}" alt="{html.escape(p["n"] + ", " + p["area"] + ", " + RNAME.get(p["region"], "Japan"))}" loading="lazy" onerror="this.style.visibility=\'hidden\'">' if p.get("img") else '<div class="dno"></div>'
+                img = f'<img src="{html.escape(p["img"])}" alt="{html.escape(p["n"] + ", " + p["area"] + ", " + RNAME.get(p["region"], "Japan"))}" width="92" height="92" loading="lazy" onerror="this.style.visibility=\'hidden\'">' if p.get("img") else '<div class="dno"></div>'
                 ttl = html.escape(p.get("xt") or p["n"]); sub = (html.escape(p["n"]) + " · " if p.get("xt") else "") + html.escape(p["area"]) + (" · " + html.escape(p.get("v") or "") if p.get("v") else "")
                 acts = _a(f'{dsc}#/place/{p["id"]}', "View details", block="places") + f'<button class="dsv" data-id="{p["id"]}">♡ Save</button>'
                 if p.get("ll"): acts += _a(f'{dsc}#/map?p={p["id"]}', "View on map", ev="guide_map_open", block="places")
@@ -123,7 +123,7 @@ def run(OUT):
             if more:
                 bot += f'<section class="wrap sec dmore"><h2>More to discover in {RNAME[r]}</h2><p class="dsub">Picked from places our guides have checked.</p><div class="dgrid">'
                 for p in more:
-                    bot += f'<div class="dcard"><img src="{html.escape(p["img"])}" alt="{html.escape(p["n"] + ", " + p["area"] + ", " + RNAME.get(p["region"], "Japan"))}" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div class="dt"><b>{html.escape(p["xt"])}</b><small>{html.escape(p["n"])} · {html.escape(p["area"])}</small><p>{html.escape(p.get("why") or "")}</p><div class="dact">{_a(dsc + "#/place/" + p["id"], "View details", block="more")}<button class="dsv" data-id="{p["id"]}">♡ Save</button></div></div></div>'
+                    bot += f'<div class="dcard"><img src="{html.escape(p["img"])}" alt="{html.escape(p["n"] + ", " + p["area"] + ", " + RNAME.get(p["region"], "Japan"))}" width="92" height="92" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div class="dt"><b>{html.escape(p["xt"])}</b><small>{html.escape(p["n"])} · {html.escape(p["area"])}</small><p>{html.escape(p.get("why") or "")}</p><div class="dact">{_a(dsc + "#/place/" + p["id"], "View details", block="more")}<button class="dsv" data-id="{p["id"]}">♡ Save</button></div></div></div>'
                 bot += "</div></section>"
             cols = []
             for tg, c, l in MORE[r]:
@@ -132,7 +132,7 @@ def run(OUT):
                 if len(cols) >= 4: break
                 if c not in cols: cols.append(c)
             bot += f'<section class="wrap sec dmore"><h2>Explore more like this</h2><div class="dchips">' + "".join(_a(f"{dsc}#/c/{c}", html.escape(LBL[(r, c)]), block="like") for c in cols[:4]) + "</div></section>"
-        bot += (f'<section class="wrap sec dmore"><a class="dban" href="{dsc}" data-dg="guide_to_discover" data-b="banner"><img src="{BANNER_IMG.get(r)}" alt="Discover Japan" loading="lazy">'
+        bot += (f'<section class="wrap sec dmore"><a class="dban" href="{dsc}" data-dg="guide_to_discover" data-b="banner"><img src="{BANNER_IMG.get(r)}" alt="Discover Japan" width="1000" height="600" loading="lazy">'
                 f'<span><b>There\'s more to discover in Japan.</b>Find new places, unforgettable experiences and ideas for your next trip.<br><em>Start Exploring →</em></span><small>Photo: Pexels</small></a></section>')
         t = t.replace("</main>", bot + "</main>", 1)
         t = t.replace("</head>", CSS + "</head>", 1).replace("</body>", JS + "</body>", 1)
