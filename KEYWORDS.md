@@ -160,7 +160,7 @@ Relative interest: osaka station ≈ 50 (falling from 100 to ~30 over the year) 
 
 ## Autocomplete 17 Dec (SEO audit 17 Dec run 1, gl=us)
 - tokyo in february 2027 / weather / what to wear / snow · autocomplete · high (seasonal) · none → TOPICS SEO line
-- osaka in february 2027 / weather / things to do · autocomplete · high (seasonal) · none → TOPICS SEO line
+- osaka in february 2027 / weather / things to do · autocomplete · high (seasonal) · osaka-in-february-2027 ✓ (17 Dec)
 - kyoto in january 2027 / weather / snow / what to do · autocomplete · high (seasonal) · none → TOPICS SEO line
 - mt fuji climbing season 2027 / climbing mt fuji in april, may, june, october… · autocomplete · high · climb-mt-fuji-from-tokyo-gate-hut-gear (season table + FAQ 3 ✓; month by month not answered) · watch
 - osaka castle which station / which entrance / which gate / is it worth visiting / is it free · autocomplete · med · osaka-castle-inside-or-just-the-park ✓
