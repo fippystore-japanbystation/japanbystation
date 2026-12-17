@@ -224,6 +224,7 @@ for g,stid in FG.items():
         img=img,credit=credit_for(img,g) if img else None,g=g,mentions=[[g,"",""]],nment=1,ot={},hook="",ph=2 if img else 0,closed=[],av=A("station",src=g),
         intro=f"Restaurants aren't pinned one by one on our map. Our {nm} food guide lists {n} places near the station, each with hours, days off, payment and the exit to use.",
         hl=[f"{n} places in our guide","Hours, days off and payment for each","Which exit and how many minutes on foot"],kind="foodgroup",new=True,region=_reg.get(g,"hokkaido")))
+from v4_over import apply as _v4; _v4(places)
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 

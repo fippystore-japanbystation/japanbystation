@@ -926,3 +926,9 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - Slide 1 of each region = evergreen "Discover <Region>" with a wow photo; seasonal slides show only while live.
 - Main metric: travel discoveries excluding restaurants and stations (content_report.json). Long-term targets (Ling): Hokkaido 200, Tokyo & surroundings 250, Osaka & surroundings 180, Kyoto 120, Kyushu 150, Okinawa 100, others 200 = 1,200. Quality over count.
 - After launch: daily 3 Osaka + 3 Tokyo in-depth activity pieces ("what you can do in Japan").
+
+## 17 Dec 19:04 — Discover v4 + guide integration (PREVIEW ONLY, waiting for Ling + ChatGPT review)
+- Discover-only preview: /tmp/prev -> branch preview-discovery. Full-site preview: `JBS_PREVIEW=1 JBS_OUT=/tmp/psite python3 build.py`, then `python3 /home/claude/proto/make_beta.py /tmp/psite/discover`, copy main/_redirects, noindex _headers, push /tmp/psite to branch preview-site (force).
+- discover_preview.py = guide <-> Discover blocks (top pill + crumb, places in this guide, More to discover, Explore more like this, banner, GA4 events). Only runs with JBS_PREVIEW=1; deploy-site never sets it. SEO-LINT.txt is not written in preview builds.
+- Production bug noted: since the Back-to-Discover pill (contains /discover/), the old Hokkaido-guide Discover chip/line is skipped. Fix at launch by switching to the new integration.
+- Acceptance report artifact: https://claude.ai/artifact/EiCgmZm6y5CT8QLRrNL3f8

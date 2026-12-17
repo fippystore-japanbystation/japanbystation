@@ -331,3 +331,18 @@ details.all .tblw{margin:10px 0 0}
 .btns a.pri2{background:#1d2b24;color:#fff}
 
 .slide.hero0 img{object-position:var(--pos)}@media (max-width:700px){.slide.hero0 img{object-position:var(--posm)}}
+/* v4 */
+.hsearch{display:flex;gap:8px;align-items:center;margin:14px 16px 4px;padding:8px 8px 8px 14px;border:1px solid #e3ddd3;border-radius:14px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.hsearch input{flex:1;border:0;font-size:16px;outline:0;background:transparent;min-width:0}
+.hsearch button{border:0;background:#c8102e;color:#fff;border-radius:10px;padding:9px 14px;font-weight:600}
+.hsearch.in{margin:10px 0}
+.timechips{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0 16px}
+.timechips a{display:block;padding:14px;border-radius:12px;background:#f6f1ea;font-weight:600;text-align:center;color:inherit;text-decoration:none}
+@media(min-width:800px){.timechips{grid-template-columns:repeat(4,1fr)}}
+.esslist{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px}
+.esslist a{display:flex;flex-direction:column;padding:12px;border:1px solid #eee5d8;border-radius:12px;color:inherit;text-decoration:none;font-weight:600}
+.esslist small{font-weight:400;color:#777;margin-top:2px}
+@media(min-width:800px){.esslist{grid-template-columns:repeat(3,1fr)}}
+.chips.wrap{flex-wrap:wrap}
+.pad0{padding-left:0;padding-right:0}
+.pxt{font-size:13px;font-weight:700;letter-spacing:.02em;color:#fff;opacity:.92;margin-bottom:2px;text-shadow:0 1px 6px rgba(0,0,0,.5)}

@@ -1,5 +1,5 @@
 import json as _json_aff, re, os, html
-HERE=os.path.dirname(os.path.abspath(__file__)); SRC=os.path.join(HERE,"site"); OUT=os.path.join(HERE,"live")
+HERE=os.path.dirname(os.path.abspath(__file__)); SRC=os.path.join(HERE,"site"); OUT=os.environ.get("JBS_OUT") or os.path.join(HERE,"live")
 P={"hero":28608380,"dotonbori":34729040,"shinsaibashi":32459950,"kuromon":2450697,"yasaka":27516858,"umeda_head":30037377,
    "umeda_sky":39459443,"station_city":20020111,"tennoji_head":34924739,"harukas":30944530,"zoo":32733152,"shinsekai":30999644,
    "glico":35183439,"crab":7631463,"takoyaki":12759815,"kix":32108257,"izumisano":39466513,"tokyo":5905666,"kyoto":40884563,"hokkaido":36595972,"nara":31047839}
@@ -1766,6 +1766,9 @@ if os.path.exists(_hp):
         _t=_t.replace('<a href="#tips">Small questions</a></nav>','<a href="#tips">Small questions</a></nav><a class="disc-hub" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'hokkaido-hub\',pos:\'top\'})}catch(e){}"><b>✨ New: Discover Hokkaido (Beta)</b><span>Search places and food, save them and plan your days</span></a>',1)
         _t=_t.replace("</head>","<style>.disc-hub{display:block;margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff;color:#1d1d1b!important;text-decoration:none!important;border:1.5px solid #e2d6c6;max-width:560px}.disc-hub b{display:block;font-size:16px}.disc-hub span{display:block;font-size:13.5px;color:#6b6257;margin-top:2px}</style></head>",1)
         open(_hp,"w",encoding="utf-8").write(_t)
+# Preview only (Ling 17 Dec 19:04): guide <-> Discover integration. Never runs in deploy-site (flag unset).
+if os.environ.get("JBS_PREVIEW")=="1":
+    import discover_preview; discover_preview.run(OUT)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
 _fb=[]
 for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:
@@ -1918,5 +1921,5 @@ for _f in sorted(os.listdir(OUT)):
         _a=re.search(r'alt="([^"]*)"',_im)
         if not _a or len(_a.group(1).strip())<10: _lint.append(f"{_f}\timage alt missing/short: {_im[-120:]}")
     if _t.count("<h1")!=1: _lint.append(f"{_f}\th1 count {_t.count('<h1')}")
-open(os.path.join(HERE,"SEO-LINT.txt"),"w").write("\n".join(_lint)+"\n")
+if os.environ.get("JBS_PREVIEW")!="1": open(os.path.join(HERE,"SEO-LINT.txt"),"w").write("\n".join(_lint)+"\n")
 print("seo lint:", len(_lint), "items -> SEO-LINT.txt")
