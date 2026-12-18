@@ -170,5 +170,7 @@ for p in D["places"]:
         continue
     json.dump(r, open(fn, "w"), ensure_ascii=False)
     n += 1; tot += words(r.get("about", {}).get("html", "")) + words(r.get("how", {}).get("html", ""))
+_miss = [p["id"] for p in D["places"] if p["ty"] != "food" and p.get("kind") != "station" and p["id"] not in SUM]
+if _miss: print("MISSING SUMMARY (write 2 paragraphs in summaries/*.json before deploying):", _miss)
 print(f"pl_build: {n} places with a full write-up, avg {tot // max(n, 1)} words; {len(empty)} without")
 if "-v" in sys.argv: print("without:", empty[:40])
