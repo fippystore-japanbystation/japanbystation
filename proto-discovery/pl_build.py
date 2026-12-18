@@ -101,7 +101,7 @@ STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hak
 def build(p):
     ns = names(p)
     toks = [w for w in re.findall(r"[A-Za-z]{5,}", p["n"]) if w.lower() not in STOP]
-    own = p["ty"] != "food" and (hits(GT.get(p["g"], ""), ns) > 0 or any(t.lower() in GT.get(p["g"], "").lower() for t in toks))
+    own = p["ty"] != "food" and hits(GT.get(p["g"], ""), ns) > 0
     cands = []
     seen = set()
     order = [(p["g"], "")] + [(m[0], m[1]) for m in p.get("mentions", [])]
