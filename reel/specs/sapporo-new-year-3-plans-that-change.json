@@ -1,0 +1,222 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "sapporo-new-year-3-plans-that-change",
+ "keyword": "ODORI",
+ "guide": "sapporo-in-december-2026",
+ "music": "m_petals.mp3",
+ "emph": [
+  "closed",
+  "open"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Moiwa",
+  "Okurayama",
+  "Asahiyama",
+  "Yoichi",
+  "Nikka",
+  "Otaru",
+  "Sankaku",
+  "Hokkaido"
+ ],
+ "promise": "Sapporo over New Year (brain/facts.md; Yoichi re-checked 19 Dec via Walkerplus): Mt Moiwa ropeway closed 31 Dec 2026 + 1 Jan 2027; Okurayama ski jump lift + museum closed 31 Dec–3 Jan; Asahiyama Zoo closed 30 Dec–1 Jan; Nikka Yoichi distillery closed 23 Dec–7 Jan; Otaru Aquarium open daily incl. New Year 10:00–16:00, dolphin + sea lion show indoors 11:00/13:00/15:00; Sankaku Market closed 1 Jan. Page section added 19 Dec with Kaitakushikan, Takinami, station malls/Daimaru, times and prices.",
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo over",
+   "New Year?",
+   "3 plans that change"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo over|New Year?|3 plans that [change]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nw_hook.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nw_hook.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo over New Year? Three plans that change.",
+     "Sapporo over New Year? 3 plans that change."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nw_snow.mp4"
+    ],
+    [
+     "nw_rope4.jpg"
+    ],
+    [
+     "nw_jumpst.jpg"
+    ],
+    [
+     "nw_jumptower.jpg"
+    ],
+    [
+     "nw_cityw.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the night view and the ski jump.",
+     "One: the night view and the ski jump."
+    ],
+    [
+     "Mount Moiwa's ropeway is closed on December thirty-first and January first.",
+     "Mount Moiwa's ropeway is closed on December 31 and January 1."
+    ],
+    [
+     "The Okurayama ski jump lift is closed from the thirty-first to January third.",
+     "The Okurayama ski jump lift is closed from the 31st to January 3."
+    ],
+    [
+     "So go up on the thirtieth, or after the holiday.",
+     "So go up on the 30th, or after the holiday."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Night view + ski jump close",
+    "small": "Moiwa 31 Dec–1 Jan · Okurayama to 3 Jan"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nw_peng3.jpg"
+    ],
+    [
+     "nw_peng1.jpg"
+    ],
+    [
+     "nw_yoichi1.jpg"
+    ],
+    [
+     "nw_yoichi3.jpg"
+    ],
+    [
+     "nw_peng2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: two day trips stop too.",
+     "Two: two day trips stop too."
+    ],
+    [
+     "Asahiyama Zoo, with the penguin walk, is closed from December thirtieth to January first.",
+     "Asahiyama Zoo, with the penguin walk, is closed from December 30 to January 1."
+    ],
+    [
+     "The Nikka whisky distillery in Yoichi is closed from December twenty-third to January seventh.",
+     "The Nikka whisky distillery in Yoichi is closed from December 23 to January 7."
+    ],
+    [
+     "Move the zoo to the second, and save Yoichi for later.",
+     "Move the zoo to January 2, and save Yoichi for later."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Zoo + whisky trips close",
+    "small": "Asahiyama 30 Dec–1 Jan · Yoichi to 7 Jan"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "nw_canal.mp4"
+    ],
+    [
+     "nw_aq.jpg"
+    ],
+    [
+     "nw_seal.jpg"
+    ],
+    [
+     "nw_stn1.jpg"
+    ],
+    [
+     "nw_stn3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: New Year's Day? Go to Otaru Aquarium.",
+     "Three: New Year's Day? Go to Otaru Aquarium."
+    ],
+    [
+     "It's open every day over New Year, from ten to four, for one thousand three hundred yen.",
+     "It's open every day over New Year, from 10 to 4, for ¥1,300."
+    ],
+    [
+     "The dolphin and sea lion show runs at eleven, one and three.",
+     "The dolphin and sea lion show runs at 11, 1 and 3."
+    ],
+    [
+     "But Sankaku Market by Otaru Station is closed that day, so eat before you go.",
+     "But Sankaku Market by Otaru Station is closed that day, so eat before you go."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "New Year's Day: Otaru Aquarium",
+    "small": "open daily, 10:00–16:00, ¥1,300"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nw_night.jpg"
+    ],
+    [
+     "nw_end.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo winter guide.",
+     "Comment DM for our full Sapporo winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo over New Year? 3 plans that change 🎍❄️\nHokkaido this winter\n\n1️⃣ The night view and the ski jump close\nMount Moiwa's ropeway is closed on 31 Dec and 1 Jan. The Okurayama ski jump lift and Olympic Museum close 31 Dec–3 Jan. Go up on the 30th, or after the holiday.\n\n2️⃣ Two day trips stop too\nAsahiyama Zoo (the penguin walk zoo) is closed 30 Dec–1 Jan. The Nikka whisky distillery in Yoichi is closed 23 Dec–7 Jan. Move the zoo to 2 January and save Yoichi for a later trip.\n\n3️⃣ New Year's Day? Otaru Aquarium is open\nIt's open every day over New Year, 10:00–16:00 (last entry 15:30), adults ¥1,300. The dolphin and sea lion show is indoors at 11:00, 13:00 and 15:00. Sankaku Market by Otaru Station is closed on 1 January, so eat before you go.\n\n💬 Comment DM and we'll send you our full Sapporo winter guide (the rest of the New Year closures, which day the station malls shut, and the lights that stay on into February).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: Route275 (CC BY-SA 4.0), Nkns (CC BY-SA 3.0), MIKI Yoshihito (CC BY 2.0), Eckhard Pecher (CC BY 2.5), 青子守歌 and 欅 (CC BY-SA 3.0), 663highland (CC BY 2.5), 切干大根 (CC BY-SA 4.0), T DMY (CC BY 3.0), Haha169 (CC BY-SA 4.0).\n\n#Sapporo #Hokkaido #JapanNewYear #JapanWinter #Otaru",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "list"
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-new-year-3-plans-that-change",
+ "spec": "reel/specs/sapporo-new-year-3-plans-that-change.json",
+ "video": "reel/out/sapporo-new-year-3-plans-that-change.mp4",
+ "why_in_set": "v3 run 19 Dec ~04:00 MYT: list format, timely first-timer decision (12 days before New Year): which Sapporo plans close 30 Dec–3 Jan and what stays open. Guide sapporo-in-december-2026 got a new 'Over New Year' section with 8 items (adds Sankaku/Takinami detail, Kaitakushikan, station malls + Daimaru, times and prices).",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked (18 frames): Sapporo snow at night, Moiwa ropeway, Okurayama jump in snow (2 photos), Sapporo from Moiwa in winter, Asahiyama king penguins in snow (3 photos), Nikka Yoichi gate + warehouse, Otaru canal in snow (video), Otaru Aquarium building, aquarium sea lions, Otaru Station lamp + platform, Otaru canal at night"},
+  "J2 facts checked (brain/facts.md lines checked 9–16 Dec; Yoichi closure re-read 19 Dec)": {"pass": true, "why": "Moiwa closed 31 Dec + 1 Jan; Okurayama 31 Dec–3 Jan; Asahiyama 30 Dec–1 Jan; Yoichi 23 Dec–7 Jan; Otaru Aquarium open daily incl. New Year 10–16, ¥1,300, shows 11/13/15; Sankaku closed 1 Jan"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "only a zoo keeper at a distance in one penguin photo; no faces up close"}
+ }
+}

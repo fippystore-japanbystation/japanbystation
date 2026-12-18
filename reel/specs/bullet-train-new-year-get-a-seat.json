@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "bullet-train-new-year-get-a-seat",
+ "keyword": "TOKAIDO",
+ "guide": "tokyo-to-kyoto-osaka-shinkansen",
+ "music": "m_tokyostroll.mp3",
+ "emph": [
+  "reserved",
+  "Hikari",
+  "160"
+ ],
+ "pronounce": [
+  "Nozomi",
+  "Hikari",
+  "Kodama",
+  "Shinkansen"
+ ],
+ "promise": "Tokaido Shinkansen over New Year: Nozomi all reserved 25 Dec 2026–5 Jan 2027 (JR Central nozomi page, read 19 Dec 2026: no seat with an unreserved ticket, decks only, may not board if crowded); Hikari/Kodama keep unreserved cars (Hikari cars 1–5), Hikari Tokyo–Kyoto ~2 h 34 vs Nozomi 2 h 15, JR Pass covers Hikari, Nozomi needs ¥4,960 special ticket; luggage 161–250 cm needs a reserved seat with an oversized baggage area (same price), ¥1,000 on board without, unreserved cars have none (JR Central global, checked 9 Dec, brain/facts.md).",
+ "hook_type": "QUESTION → HOW TO",
+ "opening_type": "a plain question",
+ "series": "Japan by train",
+ "hook": {
+  "tag": "JAPAN BY TRAIN",
+  "lines": [
+   "New Year",
+   "bullet train?",
+   "3 tips for a seat"
+  ]
+ },
+ "cover": {
+  "title": "New Year|bullet train?|3 tips for a [seat]",
+  "category": "JAPAN BY TRAIN",
+  "color": "sky",
+  "clip": "ny_arrive.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ny_arrive.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "New Year bullet train? Three tips for a seat.",
+     "New Year bullet train? 3 tips for a seat."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ny_n700v.mp4"
+    ],
+    [
+     "ny_inside.mp4"
+    ],
+    [
+     "ny_platform.mp4"
+    ],
+    [
+     "ny_doors.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book a Nozomi seat.",
+     "One: book a Nozomi seat."
+    ],
+    [
+     "From December twenty-fifth to January fifth, every Nozomi seat is reserved.",
+     "From December 25 to January 5, every Nozomi seat is reserved."
+    ],
+    [
+     "With an unreserved ticket, you can only stand in the space by the doors.",
+     "With an unreserved ticket, you can only stand in the space by the doors."
+    ],
+    [
+     "So book your seat as soon as your dates are fixed.",
+     "So book your seat as soon as your dates are fixed."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Book a Nozomi seat",
+    "small": "all reserved, 25 Dec–5 Jan"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ny_kyoto.mp4"
+    ],
+    [
+     "ny_tokyo.mp4"
+    ],
+    [
+     "ny_n700v2.mp4"
+    ],
+    [
+     "ny_kyotostn.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: no seat? Take the Hikari.",
+     "Two: no seat? Take the Hikari."
+    ],
+    [
+     "Hikari and Kodama trains keep their unreserved cars. On the Hikari, it's cars one to five.",
+     "Hikari and Kodama trains keep their unreserved cars. On the Hikari, it's cars 1 to 5."
+    ],
+    [
+     "To Kyoto, the Hikari is only about twenty minutes slower.",
+     "To Kyoto, the Hikari is only about 20 minutes slower."
+    ],
+    [
+     "And a Japan Rail Pass covers it. The Nozomi costs extra.",
+     "And a Japan Rail Pass covers it. The Nozomi costs extra."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "No seat? Take the Hikari",
+    "small": "unreserved cars 1–5"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ny_cases.mp4"
+    ],
+    [
+     "ny_platform_b.mp4"
+    ],
+    [
+     "ny_cases_b.mp4"
+    ],
+    [
+     "ny_inside_b.mp4"
+    ],
+    [
+     "ny_night.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: big suitcase? Book the right seat.",
+     "Three: big suitcase? Book the right seat."
+    ],
+    [
+     "Over one hundred sixty centimetres, length plus width plus height, you need a seat with a luggage space.",
+     "Over 160 cm, length + width + height, you need a seat with a luggage space."
+    ],
+    [
+     "It costs the same as a normal reserved seat. Without one, you pay one thousand yen on board.",
+     "It costs the same as a normal reserved seat. Without one, you pay ¥1,000 on board."
+    ],
+    [
+     "Unreserved cars don't have these spaces at all.",
+     "Unreserved cars don't have these spaces at all."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Big suitcase: book the right seat",
+    "small": "over 160 cm, or ¥1,000 on board"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ny_marunouchi.mp4"
+    ],
+    [
+     "ny_tokyo_b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full bullet train guide.",
+     "Comment DM for our full bullet train guide."
+    ],
+    [
+     "Follow for more Japan train tips.",
+     "Follow for more Japan train tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Year bullet train? 3 tips for a seat 🚄🎍\nJapan by train\n\n1️⃣ Book a Nozomi seat\nFrom 25 December to 5 January every Nozomi is all reserved. With an unreserved ticket you can't sit; you can only stand in the deck area by the doors, and on a crowded train you may not get on at all. Book as soon as your dates are fixed.\n\n2️⃣ No seat? Take the Hikari\nHikari and Kodama trains keep their unreserved cars (cars 1–5 on the Hikari). Tokyo to Kyoto is about 2 h 34 on the Hikari vs 2 h 15 on the Nozomi. A Japan Rail Pass covers the Hikari; the Nozomi needs an extra ticket.\n\n3️⃣ Big suitcase? Book the right seat\nIf it measures over 160 cm (length + width + height), reserve a seat with an oversized baggage area. Same price as a normal reserved seat; without one it's ¥1,000 on board. Unreserved cars have none. Over 250 cm isn't allowed.\n\n💬 Comment DM and we'll send you our full guide (the price table, the 21-days-ahead discount, and the seat that shows Mt Fuji).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Japan train tips.\n\n🎥 Video clips: Pexels.\n\n#Shinkansen #JapanTravel #Tokyo #Kyoto #JapanWinter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "transport"
+}

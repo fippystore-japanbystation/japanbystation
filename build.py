@@ -1584,6 +1584,7 @@ DMBOOK_OPTS={
 }
 DMBOOK_CUSTOM={
  "hokkaido-what-changed-this-winter.html":["If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"],
+ "sapporo-station-which-exit.html":["If you're a family or a group with big bags: there's a private van between New Chitose Airport and your Sapporo hotel door, booked ahead. Pick \"Airport pick-up\" or \"Airport drop-off\" when you book. It's on Klook here if it helps:"],
  "new-chitose-airport-before-your-flight-home.html":["If you're a family or a group with big bags: there's a private van from your hotel door in Sapporo to New Chitose Airport, so no dragging suitcases through snow or busy trains. Just pick \"Airport drop-off\" when you book. It's on Klook here if it helps:"],
  "sapporo-soup-curry-how-to-order.html":["If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"],
  "sapporo-odori-beer-garden-summer.html":["If your dates don't match the summer weeks: the Sapporo Beer Garden by the beer museum is open all year, with all-you-can-eat lamb BBQ (some plans with free-flow beer) and a table you can book ahead. It's on Klook here if it helps:"],
@@ -1760,7 +1761,8 @@ DMBOOK={
  "tokyo-winter-unique-things-to-book.html":("the Zao snow monsters trip","https://klook.tpx.lu/Edfgp4Xw"),
  "kansai-airport-to-kyoto.html":("your HARUKA tickets","https://klook.tpx.lu/w4hQIzX0"),
  "new-chitose-airport-to-sapporo.html":("a private van from the airport","https://klook.tpx.lu/AoS4YEPb"),
- "new-chitose-airport-before-your-flight-home.html":("a private van to the airport","https://klook.tpx.lu/AoS4YEPb"),   # 17 Dec self-review, same link as CHITOSE (Klook New Chitose transfers: pick-up and drop-off)
+ "new-chitose-airport-before-your-flight-home.html":("a private van to the airport","https://klook.tpx.lu/AoS4YEPb"),
+ "sapporo-station-which-exit.html":("a private van to the airport","https://klook.tpx.lu/AoS4YEPb"),   # 19 Dec Reels run, same link as CHITOSE/FLYHOME (Klook New Chitose transfers: pick-up and drop-off)   # 17 Dec self-review, same link as CHITOSE (Klook New Chitose transfers: pick-up and drop-off)
  "usj-tickets-what-to-book.html":("USJ tickets and Express Passes","https://klook.tpx.lu/LTHKC5Ug"),
  "japan-esim-before-you-fly.html":("a Japan eSIM","https://klook.tpx.lu/LSRU3Zbv"),
  "hiroshima-day-trip-from-osaka-or-kyoto.html":("the Osaka to Hiroshima bullet train","https://klook.tpx.lu/xiJebZN8"),

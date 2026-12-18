@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-station-winter-3-swaps",
+ "spec": "reel/specs/sapporo-station-winter-3-swaps.json",
+ "video": "reel/out/sapporo-station-winter-3-swaps.mp4",
+ "why_in_set": "v3 run 19 Dec ~04:00 MYT: contrast format ('Don't X, do Y' as 3 swaps), Hokkaido arrival/transport decisions with a 'what changed' item (bus terminal closed). Page adds exits by destination, lockers (bookable Multi E-Cube), food by the gates, hotels, Snow Festival booking note.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked (18 frames): Ekimae-dori snow at night, Sapporo Station South exit (Nov 2025 photo), Chi-Ka-Ho entrance and walkway photos, station building, red-white Sapporo city bus in snow, Ekimae-dori bus in snow, cars in snow for the taxi line, Rapid Airport rollsign + 733 series at Sapporo Station, snowy city from above, 733 trains. Hook clip moves"},
+  "J2 facts checked": {"pass": true, "why": "Sapporo City bus-stop page read 19 Dec (Kita 3-jo Plaza stops 1–7, Otaru 1, Asahikawa 2, airport buses Kita 4 W1 / Kita 5, terminal closed 30 Sep 2023, until FY2028); JR Hokkaido airport page (¥1,230, fastest 37/33 min) seen 19 Dec; Chi-Ka-Ho 520 m / 5:45–24:30 / ~10 min and u-seat ¥1,000 from guide (checked 25 Nov); taxi ~60 min from ~¥17,000 brain/facts.md 15 Dec"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "walkway photos show passers-by at mid/far distance; no faces up close"}
+ }
+}

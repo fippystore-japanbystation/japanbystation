@@ -1,0 +1,223 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "slug": "sapporo-station-winter-3-swaps",
+ "keyword": "CHIKAHO",
+ "guide": "sapporo-station-which-exit",
+ "music": "m_petals.mp3",
+ "emph": [
+  "underground",
+  "closed",
+  "¥1,230"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Odori",
+  "Chi-Ka-Ho",
+  "Kita",
+  "Asahikawa",
+  "Otaru",
+  "Chitose",
+  "Sanjo"
+ ],
+ "promise": "Sapporo Station in winter, 3 swaps (guide sapporo-station-which-exit, checked 25 Nov 2026): walk to Odori through Chi-Ka-Ho from the South exit side (about 520 m, about 10 min, open 5:45–24:30); bus terminal closed 30 Sep 2023, street stops until about FY2028: highway buses Kita 3-jo Plaza stops 1–7 (Otaru stop 1, Asahikawa stop 2), airport buses Kita 4 W1 / Kita 5 area (city.sapporo.jp kasetsubus page read 19 Dec 2026, as of Dec 2025); airport by Rapid Airport ¥1,230, about 37 min (fastest 33), u-seat car 4 +¥1,000 (jrhokkaido.co.jp/airport, read 19 Dec 2026) vs taxi ~60 min from ~¥17,000 (brain/facts.md 15 Dec).",
+ "hook_type": "CONTRAST",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo Station",
+   "in winter?",
+   "3 time-saving swaps"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo Station|in winter?|3 [time-saving] swaps",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ss_snow1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ss_snow1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Station in winter? Three time-saving swaps.",
+     "Sapporo Station in winter? 3 time-saving swaps."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ss_snow2.mp4"
+    ],
+    [
+     "ss_stn2025.jpg"
+    ],
+    [
+     "ss_chikaent.jpg"
+    ],
+    [
+     "ss_chika1.jpg"
+    ],
+    [
+     "ss_chika2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't walk to Odori in the snow.",
+     "One: don't walk to Odori in the snow."
+    ],
+    [
+     "Take the South exit side down to Chi-Ka-Ho, a five hundred twenty metre walkway under the street.",
+     "Take the South exit side down to Chi-Ka-Ho, a 520 m walkway under the street."
+    ],
+    [
+     "It's about ten minutes to Odori, open from five forty-five in the morning to half past midnight.",
+     "It's about 10 minutes to Odori, open from 5:45 am to 12:30 at night."
+    ],
+    [
+     "No ice and no wet boots, even with a suitcase.",
+     "No ice and no wet boots, even with a suitcase."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Don't walk: go underground",
+    "small": "Chi-Ka-Ho, about 10 min to Odori"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ss_stn1.jpg"
+    ],
+    [
+     "ss_redbus.mp4"
+    ],
+    [
+     "ss_bus.mp4"
+    ],
+    [
+     "ss_redbus_b.mp4"
+    ],
+    [
+     "ss_snow1b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't look for the bus terminal.",
+     "Two: don't look for the bus terminal."
+    ],
+    [
+     "It closed in 2023, and buses now stop on the streets outside.",
+     "It closed in 2023, and buses now stop on the streets outside."
+    ],
+    [
+     "Highway buses use Kita Sanjo Plaza, stops one to seven. Otaru is stop one, Asahikawa stop two.",
+     "Highway buses use Kita 3-jo Plaza, stops 1 to 7. Otaru is stop 1, Asahikawa stop 2."
+    ],
+    [
+     "Airport buses stop around Kita 4 and Kita 5, so give yourself ten extra minutes.",
+     "Airport buses stop around Kita 4 and Kita 5, so give yourself 10 extra minutes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Bus terminal? It's closed",
+    "small": "street stops, Kita 3-jo Plaza 1–7"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ss_snow3.mp4"
+    ],
+    [
+     "ss_roll.jpg"
+    ],
+    [
+     "ss_733stn.jpg"
+    ],
+    [
+     "ss_above.mp4"
+    ],
+    [
+     "ss_733a.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't take a taxi to the airport.",
+     "Three: don't take a taxi to the airport."
+    ],
+    [
+     "The Rapid Airport train is one thousand two hundred thirty yen, and takes about thirty-seven minutes.",
+     "The Rapid Airport train is ¥1,230, and takes about 37 minutes."
+    ],
+    [
+     "A taxi takes about an hour, and starts at around seventeen thousand yen.",
+     "A taxi takes about an hour, and starts at around ¥17,000."
+    ],
+    [
+     "Want a sure seat? Car four is reserved, for one thousand yen extra.",
+     "Want a sure seat? Car 4 is reserved, for ¥1,000 extra."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Skip the taxi: train ¥1,230",
+    "small": "Rapid Airport, about 37 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ss_stn2.jpg"
+    ],
+    [
+     "ss_733b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo Station guide.",
+     "Comment DM for our full Sapporo Station guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Station in winter? 3 time-saving swaps ❄️🚉\nHokkaido this winter\n\n1️⃣ Don't walk to Odori in the snow: go underground\nFrom the South exit side, go down to Chi-Ka-Ho, the 520 m walkway under Ekimae-dori. About 10 minutes to Odori, open 5:45–24:30. No ice, no wet boots, even with a suitcase.\n\n2️⃣ Don't look for the bus terminal: it's closed\nThe station bus terminal closed in 2023, and buses use street stops until about 2028. Highway buses leave from Kita 3-jo Plaza, stops 1–7 (Otaru stop 1, Asahikawa/Furano stop 2). Airport buses stop around Kita 4 / Kita 5. Give yourself 10 extra minutes to find yours.\n\n3️⃣ Don't take a taxi to the airport: take the train\nThe Rapid Airport to New Chitose is ¥1,230 and about 37 minutes. A taxi takes about an hour and starts around ¥17,000. Want a sure seat with your bags? Car 4 is the reserved car, ¥1,000 extra.\n\n💬 Comment DM and we'll send you our full Sapporo Station guide (which exit for where, the lockers you can book, and where to eat by the gates).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels. 📷 Photos via Wikimedia Commons: 663highland (CC BY 2.5), Chuoterminal_02 (CC BY 3.0), ノボホショコロトソ (CC BY 4.0), RTNN (CC BY-SA 4.0), Luca Sartoni (CC BY-SA 2.0), RJD (CC BY 3.0), Suikotei (CC BY-SA 4.0), Rsa (CC BY-SA 3.0), MaedaAkihiko (CC0).\n\n#Sapporo #Hokkaido #SapporoStation #JapanWinter #JapanTravel",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "contrast",
+ "test": "contrast"
+}

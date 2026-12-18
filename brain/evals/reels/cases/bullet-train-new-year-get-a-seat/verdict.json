@@ -1,0 +1,11 @@
+{
+ "slug": "bullet-train-new-year-get-a-seat",
+ "spec": "reel/specs/bullet-train-new-year-get-a-seat.json",
+ "video": "reel/out/bullet-train-new-year-get-a-seat.mp4",
+ "why_in_set": "v3 run 19 Dec ~04:00 MYT: transport format (behind its daily target, none in 48 h). Timely ticket decision: Nozomi all reserved 25 Dec–5 Jan (JR Central page read this run), Hikari unreserved cars, big-suitcase seat. Page adds price table, Hayatoku 21, JR Pass Nozomi ticket ¥4,960, Fuji seat E, last train.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked (18 frames): Tokaido N700 at platform doors with Nozomi/Hikari signs, N700 interior (Shin-Osaka display), N700 arriving at Kyoto/Tokyo, Kyoto Station hall for the JR Pass line, suitcases on a platform, Tokyo Station at night and Marunouchi. No JR East trains used. Child-legs crowd clip swapped out"},
+  "J2 facts checked (JR Central nozomi page read 19 Dec 2026; rest from brain/facts.md Tokaido line checked 9 Dec)": {"pass": true, "why": "25 Dec–5 Jan all reserved, unreserved = standing on decks; Hikari cars 1–5 unreserved; 2 h 34 vs 2 h 15; 161–250 cm seat same price, ¥1,000 without, unreserved cars have none"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "only legs/suitcases close; people at Tokyo Station at mid/far distance"}
+ }
+}
