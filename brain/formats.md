@@ -36,15 +36,15 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
 | format | latest numbers | updated |
 |---|---|---|
-| list | decisions/which ticket 2,426 views · 14.8 s · 4.1/1k · 62 DMs (n 10); Suica in Hokkaido 3,490 at 20 h, 8 DMs; Snow Festival 396 at 1.4 h (too young) | 17 Dec 21:25 |
-| daytrip | Hokkaido 2,598 · 12.2 s · 2.3/1k · 55 DMs (n 15); outside Hokkaido 1,171 · 9.2 s · 0.5/1k · 3 DMs (n 10) | 17 Dec 21:25 |
-| transport | 1,575 · 11.4 s · 2.7/1k · 49 DMs, New Chitose 3 things 33 of them (n 13); newest New Chitose flying home 3,339 at 7 h, 24 %, 6 DMs | 17 Dec 21:25 |
-| contrast | old split (Nov–Dec): Kuromon 1,440 reach · 39 saves · 14 shares; Kiyomizu 255; Shibuya Sky FB 2,025 views (n 3); v3: first-Hokkaido-winter 868 at 10.5 h, 26 % watched, 0 comments; quiet-sakura swaps waiting | 17 Dec 21:25 |
-| gohere | v3: Osaka 218 at 17 h (15 %), Tokyo 206 at 12 h (14 %): stuck; Sapporo half day 948 at 5 h (18 %): Hokkaido bases only | 17 Dec 21:25 |
-| food | food 2,271 · 12.7 s · 1.2/1k · 6 DMs (n 4); practical 2,849 · 16 s · 1.5/1k · 7 DMs (n 3); groups re-sorted by hand | 17 Dec 21:25 |
+| list | Suica in Hokkaido 4,123 at 36 h · 16.9 s · 4.4/1k · 9 DMs (best DM Reel); Snow Festival 1,716 at 17 h · 2.3/1k; 3 things changed 157 at 1 h (young) | 18 Dec 13:20 |
+| daytrip | Hokkaido ~1,730 median (12–80 h): Beer 11,136, Moiwa 3,061, Biei 1,749; ice fishing 915 at 14 h with 24 s watch (best watch); Otaru snow park 202 at 10 h (weak start); outside Hokkaido 200–800 (Hiroshima 203) | 18 Dec 13:20 |
+| transport | New Chitose flying home 6,915 at 23 h · 18.7 s · 2.6/1k · 8 DMs; Kansai by hotel 1,736 · 5.8/1k; train cancelled 641 at 16 h; New Chitose late landing 408 at 4 h (15.8 s, good start) | 18 Dec 13:20 |
+| contrast | first-Hokkaido-winter 1,393 at 26 h · 16.1 s · 2 comments; Snow Festival too busy waiting | 18 Dec 13:20 |
+| gohere | Sapporo half day 1,827 at 21 h · 3.3/1k · 2 DMs; Tokyo 246, Osaka 249 (stuck) → Hokkaido bases only | 18 Dec 13:20 |
+| food | practical: Sapporo ice 2,934, Tokyo NYE 2,419; soup curry 379 at 9 h (young) | 18 Dec 13:20 |
 | spring | dates 343 at 18.5 h (11 %, 1 DM), Kawazu 261 at 8.8 h (11 %): weak so far; 3 waiting | 17 Dec 21:25 |
 | summer | lavender 429 at 13.7 h (10 %), Fuji climb 182 at 3.3 h (too young): weak so far; 2 waiting | 17 Dec 21:25 |
-| len30 | 2 of 3 posted: Rail Pass (43 s) 571 at 24 h, 20 % watched; Osaka free day (37 s) 218 at 17 h, 15 %; third (plane or train) waiting | 17 Dec 21:25 |
+| len30 | Rail Pass 584 at 40 h (8.5 s), Osaka free day 249 at 33 h; plane or train next. Drop unless it beats ~1,500 at 24 h | 18 Dec 13:20 |
 
 ## Opening speed log
 - 16 Dec 20:40: winners reach point 1 at ~3 s (hook 9 words); 16 Dec Reels ~4 s (10–12 words, empty pills) with lower watch time. Rule: hook ≤ 9 words (grader Q10/Q16). 12 of 14 waiting Reels re-cut.
