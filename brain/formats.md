@@ -21,8 +21,8 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | gohere | "From <base>: one free day, go here / go there" (3 options) | ACTIVE | 1 | self-review 16 Dec + Ling 16 Dec 19:34 |
 | transport | airport / trains / passes / getting around in snow | ACTIVE | 1 | Ling 15 Dec 22:52 |
 | food | food / practical answers (what to wear, etc.) | ACTIVE | 1 | Ling 16 Dec 00:45 |
-| spring | spring activities (sakura spots, sakura day trips…) | PAUSED 18 Dec (Ling 12:31: focus winter, views too low) | 1 (was 2) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
-| summer | summer activities (lavender, festivals, fireworks, Fuji climb…) | PAUSED 18 Dec (Ling 12:31: focus winter, views too low) | 1 (was 2) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
+| spring | spring activities (sakura spots, sakura day trips…) | PAUSED 18 Dec (Ling 12:31: focus winter, views too low) | 0 (paused 18 Dec) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
+| summer | summer activities (lavender, festivals, fireworks, Fuji climb…) | PAUSED 18 Dec (Ling 12:31: focus winter, views too low) | 0 (paused 18 Dec) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
 | monthkw | month/season keyword in hook + cover ("Japan in April?") on every spring/summer Reel; test flag "test":"monthkw" | PAUSED 18 Dec (no spring/summer Reels now) | the 2 seasonal ones | Ling 18 Dec 00:13 |
 | staycontrast | "Most people stay in X. We'd pick Y, because <one concrete reason>. X works too if …" — never call X bad; CTA "DM for our full comparison"; needs an in-depth X-vs-Y web page with booking lines for both One clear point per video, not a list of areas. Any season; Trip.com/Expedia line in the DM if the guide has one | ACTIVE (allowed, no fixed target; can fill the contrast slot) | 0–1 | Ling 16 Dec 19:47 |
 | zoom | footage-only zoom-in + soft ding at each point start (titles/subtitles still) | STANDARD on every Reel | all | Ling 16 Dec 20:56 |
