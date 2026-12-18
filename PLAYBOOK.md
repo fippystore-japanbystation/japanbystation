@@ -1013,3 +1013,10 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
   brand/character IP shots, no wrong-city photos. Photo 1 sits between the two About paragraphs, photo 2 before the Klook
   box. 134 places have them (18 Dec). The Commons API often 429s from the cloud: search it from the built-in browser
   (commons.wikimedia.org tab, same-origin fetch), then fetch metadata by batched titles from the cloud.
+
+## DM HOTEL LINKS (Ling 18 Dec 10:00)
+- Links must not look strange or suspicious. Use either a direct partner link on the brand's own domain or one short link.
+- Hotels in DMs: first choice is the Trip.com direct link (trip.com/...Allianceid=11688076), which shows the hotel's own page on trip.com. Agoda via CJ (kqzyfj/anrdoezrs) only through TinyURL, and only when Trip.com doesn't have the hotel.
+- If Ling joins Agoda's own partner program later (agoda.com link with cid), that replaces the CJ link.
+- Send the hotel link in the first reply, before they have booked. Most missed commissions are people who had already booked.
+- Every DM link carries its own sid/tag so a booking can be traced to that DM.
