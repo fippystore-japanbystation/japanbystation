@@ -1,0 +1,218 @@
+# Discover Kyoto v1 (18 Dec 2026). Every fact is copied from the guide named in g (its keyfacts or body, with the checked date in that guide).
+# t = minutes from Kyoto Station only where a guide gives that travel time; walking time stays in the text.
+from avail_def import A, E
+KY = []
+def add(id, n, ty, area, g, why, intro, v, tags, al=(), car=False, t=None, tt=None, season="All year", hl=(), av=None, q=None, img=None, months=None):
+    KY.append(dict(id=id, n=n, ty=ty, area=area, g=g, why=why, intro=intro, v=v, tags=list(tags), al=list(al), car=car, t=t, tt=tt, season=season, hl=list(hl), av=av or A(src=g), q=q, img=img, months=months))
+
+FI = "fushimi-inari-dawn-day-or-after-dark"
+add("fushimi-inari", "Fushimi Inari Taisha", "sight", "Fushimi", FI,
+    "Thousands of orange torii up Mount Inari, open 24 hours and free; climb to Yotsutsuji at dawn.",
+    "The Senbon Torii, double rows of orange gates built up by donations since the Edo period, climb the 233 m Inariyama behind the shrine. Go at dawn, when the gates are empty, and walk up to Yotsutsuji, the viewpoint junction about 30–45 minutes up, for the view over southern Kyoto. After dark only the lit lower torii are worth it; the upper paths are unlit.",
+    "About 2 hours", ["temple", "free", "walk", "views", "photo", "night"], al=["Fushimi Inari", "Fushimi Inari Taisha", "Senbon Torii", "Inariyama", "Yotsutsuji", "Mount Inari"],
+    t=6, tt="JR Nara Line to Inari (¥150)",
+    hl=["Open 24 hours, free", "Yotsutsuji about 30–45 min up; full summit loop about 2–3 hours", "First JR local from Kyoto Station 5:33 on weekdays", "1–3 January: about 2.5 million visitors"],
+    av=A(hours="Open 24 hours (amulet office about 8:30–16:30)", price="Free", status="verified", checked="2026-11-24", src=FI, note="Upper mountain paths are unlit: climb in daylight."), q="伏見稲荷大社")
+FS = "fushimi-inari-and-sake-district-which-order"
+add("gekkeikan", "Gekkeikan Okura Sake Museum", "experience", "Fushimi", FS,
+    "A 1909 sake warehouse in Fushimi's brewery town; ¥600 includes a tasting of 3 sakes.",
+    "A self-guided walk through brewing tools and Fushimi's sake history in Gekkeikan's 1909 warehouse, ending with three sakes chosen from about ten seasonal ones, plus a small souvenir. Afterwards walk the old brewery streets along the Horikawa canal. It's 12 minutes by Keihan from Fushimi Inari, so the two make one day.",
+    "40–60 min", ["food", "sake", "history", "rainy", "indoor"], al=["Gekkeikan", "Gekkeikan Okura Sake Museum", "Fushimi sake district", "Fushimi sake"],
+    t=10, tt="Kintetsu to Momoyamagoryo-mae (¥300), then about 10 min on foot",
+    hl=["¥600 with 3 sakes and a souvenir", "9:30–16:30, last entry 16:00", "Cashless only since 1 July 2026", "Closed 28 Dec – 4 Jan", "No tasting under 20, driving, pregnant or breastfeeding"],
+    av=A(closed=[["2026-12-28", "2027-01-04"]], hours="9:30–16:30 (last entry 16:00)", price="¥600", reserve="recommended", rnote="Online booking from two weeks ahead gives priority entry at :15 and :45; walk-ins are fine when it isn't busy.", status="verified", checked="2026-12-10", src=FS), q="月桂冠大倉記念館")
+AR = "arashiyama-without-the-crowds"
+AS = "kyoto-station-to-arashiyama"
+add("arashiyama-bamboo", "Arashiyama Bamboo Grove", "nature", "Arashiyama", AS,
+    "A public path through tall bamboo, free and open at any hour; be there before 8:30.",
+    "The bamboo path is a public walkway, not a ticketed site, so it's open at any hour. Be there by about 8:00, before the day crowds, walk it to the top where it meets Okochi Sanso's gate, then go into Tenryu-ji by its north gate when it opens at 8:30.",
+    "30 min", ["nature", "free", "walk", "photo"], al=["Arashiyama bamboo grove", "Bamboo grove", "Sagano bamboo", "Arashiyama"],
+    t=11, tt="JR Sagano Line rapid to Saga-Arashiyama (¥240), then about 10 min on foot",
+    hl=["Free, no gate", "About 10 min on foot from JR Saga-Arashiyama", "Kyoto City posts an hourly crowd forecast and live cameras", "Leave from Randen Arashiyama so you don't walk back"],
+    av=A(hours="Open at all hours", price="Free", status="verified", checked="2026-11-26", src=AS), q="竹林の道")
+add("tenryuji", "Tenryu-ji", "sight", "Arashiyama", AR,
+    "A Zen temple garden you can enter from the bamboo grove at 8:30; garden ¥500.",
+    "Coming from the bamboo grove, use Tenryu-ji's north gate: through the Hyakka'en flower garden you reach the Sogen pond garden from behind, before the people who came in from the main street. On weekends and holidays the Hatto hall with the Cloud Dragon ceiling painting opens too, on a separate ticket.",
+    "1 hour", ["temple", "garden", "history"], al=["Tenryu-ji", "Tenryuji", "Sogen pond garden"],
+    t=11, tt="JR Sagano Line to Saga-Arashiyama (¥240), then about 13 min on foot",
+    hl=["8:30–17:00, last entry 16:50", "Garden ¥500, halls +¥300", "Hatto Cloud Dragon: Sat, Sun and holidays, ¥500", "Shigetsu Zen vegetarian lunch 11:00–14:00, closed Thursdays, book ahead"],
+    av=A(hours="8:30–17:00 (last entry 16:50)", price="Garden ¥500", status="verified", checked="2026-12-03", src=AR), q="天龍寺")
+add("okochi-sanso", "Okochi Sanso", "experience", "Arashiyama", AR,
+    "A film actor's hillside villa garden at the top of the bamboo path; ¥1,000 includes matcha and a sweet.",
+    "The villa garden of a film actor, laid out over the hill at the top of the bamboo path. Most visitors turn south to the river; walk north to here instead while the crowds arrive. The ¥1,000 ticket includes a bowl of matcha and a sweet, served at the villa, before or after the walk.",
+    "1 hour", ["garden", "views", "quiet", "tea"], al=["Okochi Sanso", "Okochi Sanso Villa"],
+    t=11, tt="JR Sagano Line to Saga-Arashiyama (¥240)",
+    hl=["¥1,000 including matcha and a sweet", "9:00–17:00, last entry 16:30", "No closing day", "Then Jojakko-ji (¥500) and Gio-ji's moss garden further north"],
+    av=A(hours="9:00–17:00 (last entry 16:30)", price="¥1,000 with matcha", status="verified", checked="2026-12-03", src=AR), q="大河内山荘")
+KD = "kiyomizu-dera-from-kyoto-station"
+add("kiyomizu-dera", "Kiyomizu-dera", "sight", "Higashiyama", KD,
+    "The wooden stage over the hillside, open from 6:00; walk up the quiet Chawanzaka slope.",
+    "Kyoto's classic temple view: the main hall's wooden stage looks across the valley to the Oku-no-in, with the Otowa waterfall falling in three streams below. The gates open at 6:00 all winter, long before the tour buses. From the Gojozaka stop, turn off the main shopping slope onto Chawanzaka, lined with pottery shops and much quieter.",
+    "1–1.5 hours", ["temple", "views", "photo", "history", "kids", "autumn"], al=["Kiyomizu-dera", "Kiyomizudera", "Kiyomizu", "Otowa waterfall", "Chawanzaka"],
+    hl=["6:00–18:00 from 1 Dec to 26 March", "¥500 adults, ¥200 primary and junior high", "Bus 206 or 100 to Gojozaka ¥230, then about 10 min uphill", "Weekends: EX100 express from stop D1, about 12 min, ¥500", "No night viewing in winter (spring, mid-August, late November only)"],
+    av=A(hours="6:00–18:00 (1 Dec – 26 Mar)", price="¥500", status="verified", checked="2026-12-12", src=KD), q="清水寺")
+KK = "kinkakuji-from-kyoto-station"
+add("kinkakuji", "Kinkaku-ji (Golden Pavilion)", "sight", "Kitayama", KK,
+    "The gold-leaf pavilion over its pond, ¥500, 9:00–17:00 every day; snow mornings are the prize.",
+    "The Golden Pavilion, properly Rokuon-ji, over its pond is one of Kyoto's defining views. It opens at 9:00 every day of the year; be at the gate close to opening, before the tour buses, and on a rare snowy morning it's the photo everyone wants. Take the subway to Kitaoji and the bus from there instead of the slow direct bus.",
+    "1 hour", ["temple", "photo", "history"], al=["Kinkaku-ji", "Kinkakuji", "Golden Pavilion", "Rokuon-ji"],
+    t=24, tt="Subway to Kitaoji 13 min + bus 204/205 about 11 min (¥490), then about 5 min on foot",
+    hl=["9:00–17:00 every day of the year", "Adults ¥500, primary/junior high ¥300", "Cash or Omairi Pay", "Direct bus 205 about 40 min and often delayed"],
+    av=A(hours="9:00–17:00", price="¥500", status="verified", checked="2026-12-13", src=KK), q="金閣寺")
+add("ryoanji", "Ryoan-ji rock garden", "sight", "Kitayama", KK,
+    "The famous rock garden, one bus ride from Kinkaku-ji; ¥600, closes 16:30 in winter.",
+    "Home of Kyoto's most famous rock garden, one short ride on bus 59 from Kinkakuji-michi. It keeps shorter winter hours, so do Kinkaku-ji first thing and Ryoan-ji before lunch rather than late in the day.",
+    "45 min", ["temple", "garden", "quiet"], al=["Ryoan-ji", "Ryoanji", "Ryoan-ji rock garden"],
+    hl=["Dec–Feb 8:30–16:30; rest of the year 8:00–17:00", "Adults ¥600", "Bus 59 from Kinkakuji-michi to Ryoanji-mae"],
+    av=A(hours="8:30–16:30 (Dec–Feb)", price="¥600", status="verified", checked="2026-12-13", src=KK), q="龍安寺")
+GK = "ginkakuji-philosophers-path-winter"
+add("ginkakuji", "Ginkaku-ji (Silver Pavilion)", "sight", "Higashiyama", GK,
+    "A shogun's retirement villa with a raked-sand garden; end the Philosopher's Path here. ¥1,000.",
+    "Begun in 1482 as the retirement villa of the shogun Ashikaga Yoshimasa. The visitor route loops past the Ginshadan, a raked sea of white sand, and the Kogetsudai sand cone, then climbs to a viewpoint over the pavilion and the city. The pavilion itself is seen from outside only. Walk the Philosopher's Path north from Nanzen-ji to finish here.",
+    "1 hour", ["temple", "garden", "history", "walk"], al=["Ginkaku-ji", "Ginkakuji", "Silver Pavilion"],
+    hl=["¥1,000 adults since 1 April 2026 (was ¥500)", "Dec–Feb 9:00–16:30; Mar–Nov 8:30–17:00", "Open every day, New Year included", "Cash or omairi Pay"],
+    av=A(hours="9:00–16:30 (Dec–Feb)", price="¥1,000", status="verified", checked="2026-12-14", src=GK), q="銀閣寺")
+add("nanzenji", "Nanzen-ji and its brick aqueduct", "sight", "Higashiyama", GK,
+    "A big Zen temple with a red-brick canal aqueduct in its grounds, the start of the Philosopher's Path.",
+    "A short walk from Keage Station. The red-brick aqueduct in its grounds is part of the Lake Biwa Canal that feeds the Philosopher's Path, so it's the natural start of the walk north to Ginkaku-ji.",
+    "45 min", ["temple", "history", "photo", "walk"], al=["Nanzen-ji", "Nanzenji", "Suirokaku"],
+    t=15, tt="Subway to Keage (¥260), then a short walk",
+    hl=["Dec–Feb 8:40–16:30, last entry 16:10", "No general visits 28–31 December", "Keage Station: Tozai Line, change at Karasuma Oike"],
+    av=A(closed=[["2026-12-28", "2026-12-31"]], hours="8:40–16:30 (Dec–Feb)", status="verified", checked="2026-12-14", src=GK), q="南禅寺")
+CB = "kyoto-cherry-blossom-spots-by-station"
+add("philosophers-path", "Philosopher's Path", "nature", "Higashiyama", CB,
+    "A 2 km canal walk under about 400 cherry trees, free and always open.",
+    "The path follows a canal for about 2 km between Nanzen-ji and Ginkaku-ji, under about 400 cherry trees that make a tunnel at peak; many are 'Kansetsu cherries', donated by the painter Hashimoto Kansetsu. Outside the season it's a flat, quiet walk with Honen-in's thatched gate just off it. From the subway, start at Keage and walk north.",
+    "1 hour", ["sakura", "free", "walk", "plan-mar"], al=["Philosopher's Path", "Philosophers Path", "Tetsugaku no Michi"],
+    t=15, tt="Subway to Keage (¥260), then about 20 min on foot", season="Blossom late March – early April", months=[3, 4],
+    hl=["About 2 km, about 400 cherry trees", "Free, always open", "2026 full bloom in Kyoto: 30 March", "Honen-in just off the path, 6:00–16:00"],
+    av=A(price="Free", status="partial", checked="2026-12-14", src=CB, note="2027 bloom forecast comes out January–February."), q="Philosopher's Walk, Kyoto")
+add("keage-incline", "Keage Incline", "nature", "Higashiyama", CB,
+    "582 m of old railway track under about 90 cherry trees, 5 min from Keage Station, free.",
+    "A disused boat railway, 582 m of old track lined with about 90 Somei-yoshino. It's free and open, 5 minutes from Keage Station, so it's the easy first stop at 8:00 before walking on to Nanzen-ji and the Philosopher's Path.",
+    "30 min", ["sakura", "free", "walk", "photo", "plan-mar"], al=["Keage Incline", "Keage"],
+    t=15, tt="Subway to Keage (¥260), then about 5 min on foot", season="Blossom late March – early April", months=[3, 4],
+    hl=["About 582 m of track, about 90 trees", "Free", "Keage Station (Tozai Line), 5 min", "2026 full bloom: 30 March"],
+    av=A(price="Free", status="partial", checked="2026-12-14", src=CB), q="蹴上インクライン")
+add("heian-shrine-garden", "Heian Shrine garden", "nature", "Okazaki", CB,
+    "Double red weeping cherries that peak early to mid April, after most others; ¥600.",
+    "The shrine's stroll garden is known for yaebeni-shidare, double red weeping cherries, the trees Tanizaki wrote into The Makioka Sisters. They usually peak early to mid April, often after the Somei-yoshino elsewhere, so it's the save if you arrive a little late.",
+    "1 hour", ["sakura", "garden", "photo", "plan-apr"], al=["Heian Shrine", "Heian Jingu", "Heian Jingu garden", "Shin-en"], season="Weeping cherries early – mid April", months=[4],
+    hl=["¥600 (children ¥300)", "Mar–Sep 8:30–18:00, last entry 17:30", "Tripods and monopods banned late March – mid April", "Higashiyama Station, 10 min"],
+    av=A(hours="8:30–18:00 (Mar–Sep)", price="¥600", status="partial", checked="2026-12-14", src=CB), q="平安神宮")
+add("maruyama-park-kyoto", "Maruyama Park weeping cherry", "event", "Gion", CB,
+    "Gion's 'night cherry': a huge weeping cherry lit up in the evening, free.",
+    "Kyoto's oldest park is built around one tree, a huge white weeping cherry known as Gion's night cherry, cared for by a family of cherry-tree keepers. In season it's lit in the evening for free; come as the lights switch on, then dinner in Gion.",
+    "45 min", ["sakura", "free", "night", "romantic", "plan-mar"], al=["Maruyama Park", "Maruyama Koen", "Gion night cherry"], season="Light-up late March – early April", months=[3, 4],
+    hl=["2026 light-up: 24 Mar – 8 Apr, 18:00–22:00, free", "No blue-sheet space reserving", "Bus 206 to Gion; Keihan Gion-Shijo about 15 min on foot"],
+    av=A("event", outside="unknown", price="Free", status="partial", checked="2026-12-14", src=CB, note="2027 light-up dates follow the bloom forecast; not out yet."), q="円山公園")
+add("hirano-shrine", "Hirano Shrine cherries", "nature", "Kitano", CB,
+    "About 400 cherry trees of about 60 kinds, flowering into mid-April; lit in the evening.",
+    "In Kyoto's northwest near Kinkaku-ji, the shrine grows about 400 cherry trees of about 60 varieties, including its own early Sakigake-zakura, so it flowers over a longer stretch than most spots. Every 10 April it holds the Ouka-sai procession.",
+    "45 min", ["sakura", "night", "plan-apr"], al=["Hirano Shrine", "Hirano Jinja"], season="Late March – mid April", months=[3, 4],
+    hl=["Cherry garden ¥500", "2026 evening lights: 28 Mar – 12 Apr, sunset to about 21:00", "Ouka-sai procession 10 April, about 13:00", "Bus 50 or 205 to Kinugasako-mae, 3 min"],
+    av=A(price="Cherry garden ¥500", status="partial", checked="2026-12-14", src=CB, events=[E("Ouka-sai festival procession", "2027-04-10", "2027-04-10", "About 13:00")]), q="平野神社")
+GN = "gion-kyoto-rules-where-to-walk"
+add("gion", "Gion and Hanamikoji", "town", "Gion", GN,
+    "An evening walk on Gion's public streets to Yasaka Shrine, which never closes; know the lane rules.",
+    "Gion is open: Hanamikoji-dori is a public street you can walk any time. Since April 2024 the private side lanes south of Shijo are signed 'no through passage' with a ¥10,000 fine warning, and residents ask you not to follow, block or photograph maiko. Start at Kennin-ji before it closes, have kuzukiri at Kagizen Yoshifusa, then walk up Hanamikoji to Yasaka Shrine.",
+    "2 hours", ["night", "walk", "free", "history", "local"], al=["Gion", "Hanamikoji", "Hanamikoji-dori", "Yasaka Shrine", "Kennin-ji"],
+    hl=["Public streets open; private lanes ¥10,000 fine warning", "Kennin-ji 10:00–17:00 (last entry 16:30), ¥800", "Yasaka Shrine open 24 hours", "Bus 206 to Gion; Keihan Gion-Shijo about 5 min"],
+    av=A(hours="Streets open at all hours", price="Free", status="verified", checked="2026-12-14", src=GN), q="花見小路")
+add("gion-corner", "Gion Corner", "experience", "Gion", GN,
+    "Seven traditional arts, maiko dance included, in about 50 minutes; photo with a maiko in winter.",
+    "Kyomai dance by maiko, the tea ceremony, ikebana, koto, bugaku court dance and kyogen comedy, packed into about 50 minutes at the Gion Kobu Kaburenjo's annex theatre. In the winter programme you can take a photo with a maiko after the show: the right way to get the picture the street rules ask you not to take.",
+    "50 min", ["culture", "night", "rainy", "indoor", "kids"], al=["Gion Corner", "Gion Kobu Kaburenjo"],
+    hl=["Shows 18:00 and 19:00", "1 Dec – 11 Mar: Tue–Fri only, not holidays", "Adults ¥5,500 · 16–22 ¥3,850 · 7–15 ¥3,300", "Closed 26 Dec – 4 Jan and 11, 23 Feb"],
+    av=A(closed=[["2026-12-26", "2027-01-04"], ["2027-02-11", "2027-02-11"], ["2027-02-23", "2027-02-23"]], weekly=[[0, "2026-12-01", "2027-03-11"], [1, "2026-12-01", "2027-03-11"], [6, "2026-12-01", "2027-03-11"]],
+         hours="Shows 18:00 and 19:00", price="Adults ¥5,500", status="verified", checked="2026-12-14", src=GN), q="ギオンコーナー")
+NJ = "nijo-castle-kyoto-hours-tickets"
+add("nijo-castle", "Nijo Castle", "sight", "Nijo", NJ,
+    "The shogun's palace walked in socks: gold-leaf tigers and Kano paintings; plum grove from mid-February.",
+    "The Ninomaru Palace, a National Treasure, is six connected buildings walked one way in your socks: waiting rooms painted with tigers on gold leaf, then the grand hall where the shogun received visitors, Kano School paintings throughout. Much of it is indoors, so it works on a cold or rainy day. From about mid-February the plum grove on the south side flowers.",
+    "1–1.5 hours", ["history", "rainy", "garden", "plum", "plan-feb"], al=["Nijo Castle", "Nijo-jo", "Nijojo", "Ninomaru Palace"],
+    t=13, tt="Subway Karasuma + Tozai Line to Nijojo-mae (¥260)",
+    hl=["Castle ¥800; with Ninomaru Palace ¥1,300", "Entry 8:45–16:00, grounds close 17:00", "Palace closed Tuesdays in Dec, Jan, Jul, Aug", "Whole castle closed 29–31 Dec", "Plum grove from about mid-February", "No photos inside the palaces"],
+    av=A(closed=[["2026-12-29", "2026-12-31"]], hours="8:45–16:00 entry (grounds to 17:00)", price="¥1,300 with the palace", status="verified", checked="2026-12-14", src=NJ,
+         events=[E("Plum grove in flower", "2027-02-15", "2027-03-25", "From about mid-February; the official route then takes the south path", True)],
+         note="Ninomaru Palace also closed 26–28 Dec, 1–3 Jan and Tuesdays in Dec and Jan."), q="二条城")
+NM = "nishiki-market-kyoto-hours-what-to-eat"
+add("nishiki-market", "Nishiki Market", "food", "Downtown", NM,
+    "A 390 m covered lane of about 120 food shops; go at 10:00 and eat at the stall where you buy.",
+    "A covered lane about 390 m long between Takakura and Teramachi streets. Go on a weekday at about 10:00, start at the Takakura end and walk east: dashimaki omelette at Tanaka Keiran, fu manju at Fuka, soy-milk doughnuts at Konnamonja, a seafood bowl at Nishiki Daimaru and knives at Aritsugu. The market's one request: don't eat while walking; eat at the shop where you bought it.",
+    "1 hour", ["food", "market", "rainy", "local"], al=["Nishiki Market", "Nishiki", "Nishiki Ichiba"],
+    hl=["About 390 m, about 120 shops", "Most shops open 9:00–10:00 and close 16:00–18:00", "Eat at the stall, not while walking", "Subway to Shijo (about 4 min), then about 3 min on foot", "Late December is the busiest week"],
+    av=A(hours="Most shops from 9:00–10:00", status="partial", checked="2026-12-13", src=NM, note="Each shop sets its own hours and days off."), q="錦市場")
+UH = "kyoto-half-day-uji-fushimi-ohara-kurama"
+add("byodoin", "Byodoin Phoenix Hall", "sight", "Uji", UH,
+    "The almost 1,000-year-old Phoenix Hall over its pond; get an inside slot first, then matcha.",
+    "Uji's reason to come: the Phoenix Hall, built in the Heian period and almost 1,000 years old, reflected in its garden pond. The ¥700 ticket covers the garden and the Hoshokan museum. Inside-the-hall tours take 35 people every 20 minutes, first come from a desk inside the garden, so go there before anything else. Then matcha by JR Uji station.",
+    "1.5–2 hours", ["temple", "history", "daytrip", "tea", "kids"], al=["Byodoin", "Byodo-in", "Phoenix Hall", "Uji"],
+    t=24, tt="JR Nara Line to Uji (¥240)",
+    hl=["Garden + museum ¥700, 8:45–17:30, open every day", "Phoenix Hall interior +¥300, every 20 min from 9:30, 35 per slot", "Slot tickets first come from 9:10", "Ask for the written English explanation"],
+    av=A(hours="8:45–17:30", price="¥700 (+¥300 inside the hall)", status="verified", checked="2026-12-03", src=UH), q="平等院")
+UT = "uji-tea-food-beyond-matcha-ice-cream"
+add("uji-gyokuro", "Gyokuro tasting at Takumi no Yakata", "experience", "Uji", UT,
+    "Brew Uji's shaded gyokuro with staff, then eat the soft leaves; ¥1,760 with a sweet.",
+    "Gyokuro is Uji's luxury leaf tea, from bushes shaded before picking and brewed slowly in a small pot. At Takumi no Yakata, a tea hall 3 minutes from Keihan Uji, staff show you how to brew it, and then you taste the soaked leaves, soft and sweet enough to eat. For the full lesson there's a brewing class by booking.",
+    "45 min", ["tea", "food", "rainy", "daytrip"], al=["Takumi no Yakata", "Uji gyokuro", "gyokuro"],
+    t=24, tt="JR Nara Line to Uji (¥240)",
+    hl=["Gyokuro with a sweet ¥1,760", "Café 11:00–17:00, last order 16:30", "Closed Wednesdays and 29 Dec – 4 Jan", "Brewing class ¥1,500 at 11:00 or 13:30, by booking (0774-23-0888)"],
+    av=A(closed=[["2026-12-29", "2027-01-04"]], weekly=[[3, None, None]], hours="11:00–17:00 (last order 16:30)", price="¥1,760", status="verified", checked="2026-12-10", src=UT), q="匠の館 宇治")
+add("sanzen-in", "Ohara and Sanzen-in", "sight", "Ohara", UH,
+    "One quiet temple in the hills north of Kyoto, about 55 minutes away; ¥700.",
+    "When you want Kyoto quiet. Sanzen-in sits in the farming valley of Ohara, a 10-minute walk uphill from the bus stop. It's the longest ride of Kyoto's half-day escapes, so give it about four hours with the trip; the temple says the subway-plus-bus route is steadier when roads are busy.",
+    "About 4 hours with the trip", ["temple", "daytrip", "quiet", "nature"], al=["Ohara", "Sanzen-in", "Sanzenin"],
+    t=55, tt="Subway to Kokusaikaikan + Kyoto Bus 19 (distance fare)",
+    hl=["¥700, open every day", "Dec–Feb 9:00–16:30", "Kyoto Bus: tap your IC card on and off", "Or direct Kyoto Bus 17 from stop C3, about 70 min"],
+    av=A(hours="9:00–16:30 (Dec–Feb)", price="¥700", status="verified", checked="2026-12-03", src=UH), q="三千院")
+add("kurama-kibune", "Kurama to Kibune mountain walk", "nature", "Kurama", UH,
+    "Over the mountain from Kurama-dera to Kifune Shrine; snowy steps lit at weekends from mid-January.",
+    "Kurama-dera's own walking course: from the station up the old zigzag path (or the cable car) to the main hall, on to Maoden, then down to Kifune Shrine and Kibuneguchi Station. Start by 9:00 and wear shoes for a dirt trail. On winter weekends Kifune Shrine lights its snowy stone steps after dark.",
+    "About 5 hours with the trip", ["nature", "hike", "daytrip", "temple", "winter"], al=["Kurama", "Kibune", "Kifune", "Kurama-dera", "Kifune Shrine", "Kurama-Kibune"],
+    t=60, tt="Subway, Keihan and Eizan Railway (about ¥970)",
+    hl=["Kurama-dera ¥500; cable car ¥200 one way, 8:40–16:25", "Kifune Shrine free, 6:00–18:00 (Dec–Apr)", "Cable car closed 21–25 Dec 2026 (you can walk up)", "Day ticket ¥2,100 only pays with extra rides"],
+    av=A(price="Kurama-dera ¥500", status="verified", checked="2026-12-03", src=UH,
+         events=[E("Kifune Shrine snow light-up", "2027-01-15", "2027-02-28", "Saturdays and Sundays, sunset to 20:00")], note="Cable car closed 21–25 Dec 2026 for inspection."), q="鞍馬寺")
+AH = "amanohashidate-day-trip-from-osaka-how-much-time"
+add("amanohashidate", "Amanohashidate", "nature", "Amanohashidate", AH,
+    "One of Japan's 'three great views': a 3.6 km pine sandbar to see from above, then cross by bike.",
+    "A 3.6 km sandbar of pine trees with sea on both sides. Ride the chairlift or monorail up to View Land by the station for the view over the bay, then cross the sandbar on foot (about 50 minutes) or by rental bike (15–20 minutes) to the Kasamatsu cable car, and take the boat back. It's a long train ride, so leave early.",
+    "Full day", ["nature", "views", "daytrip", "bike"], al=["Amanohashidate", "Ama-no-hashidate", "View Land", "Kasamatsu Park"],
+    hl=["View Land ¥1,000 return incl. entry, 9:00–17:00 (16 Nov–15 Feb)", "Rental bikes ¥500 for 2 hours, drop-off on the other side", "Boat across 12 min, ¥800 one way", "Kasamatsu cable car ¥800 return, last 17:00 in Dec–Jan", "Last stretch is the Kyoto Tango Railway: not covered by the JR Pass"],
+    av=A(hours="View Land 9:00–17:00 (16 Nov – 15 Feb)", price="View Land ¥1,000", status="verified", checked="2026-12-10", src=AH), q="天橋立駅")
+KM = "komyo-ji-nagaokakyo-without-a-car"
+add("komyo-ji", "Komyo-ji, Nagaokakyo", "sight", "Nagaokakyo", KM,
+    "A quiet hillside temple with a 200 m maple approach; free outside the autumn weeks.",
+    "The head temple where Honen first taught the nembutsu. You walk up the gentle Nyonin-zaka past the Momiji-sando, about 200 m with some 250 maples: a red tunnel from mid-November to early December, bare branches over moss the rest of winter. At the top are the main hall, an Amida statue about 2 m tall and a dry garden, and Honen's stone coffin in the grounds.",
+    "About 2.5 hours from the station and back", ["temple", "quiet", "daytrip", "autumn"], al=["Komyo-ji", "Komyoji", "Nagaokakyo"],
+    t=30, tt="JR to Nagaokakyo (about 11 min) + Hankyu Bus 17–19 min (¥230)",
+    hl=["9:00–16:00, open daily", "Free outside the leaf weeks (2026: ¥1,000, 14 Nov – 6 Dec)", "Buses back about twice an hour; temple closes 16:00", "Taxi from JR Nagaokakyo about 9 min, about ¥1,400"],
+    av=A(hours="9:00–16:00", price="Free (autumn season ¥1,000)", status="verified", checked="2026-12-10", src=KM), q="光明寺 長岡京")
+KDc = "kyoto-in-december-2026"
+add("toji-market", "Toji's Kobo-ichi market", "event", "Kyoto Station", KDc,
+    "Kyoto's big monthly temple market; December's Shimai-Kobo on the 21st is the busiest of the year.",
+    "One of Kyoto's two big monthly markets: antiques, pottery, old kimono, plants and food in the grounds of Toji, and in December New Year decorations too. Toji is about 10 minutes' walk from Kintetsu Toji Station, one stop from Kyoto Station, so it fits on a travel day.",
+    "1–2 hours", ["market", "local", "free", "history"], al=["Toji", "To-ji", "Kobo-ichi", "Kobo-san", "Shimai-Kobo"],
+    hl=["Shimai-Kobo: 21 Dec 2026, 8:00–15:00", "Free to browse", "Kintetsu to Toji (1 stop), then about 10 min on foot"],
+    av=A("event", open=[["2026-12-21", "2026-12-21"]], outside="unknown", hours="8:00–15:00", price="Free to browse", status="verified", checked="2026-11-25", src=KDc, note="Held every month; only the December date is in our guide."), q="東寺")
+add("kitano-tenmangu", "Kitano Tenmangu's Tenjin market", "event", "Kitano", KDc,
+    "The year's last shrine market on 25 December: straw New Year decorations and stalls from 6:30.",
+    "Kyoto's other big monthly market, at Kitano Tenmangu shrine. The 25 December edition, Shimai-Tenjin, closes the year: look for shimenawa straw decorations and herring roe for the New Year table among the usual stalls. Most are up by about 9:00.",
+    "1–2 hours", ["market", "local", "free", "temple"], al=["Kitano Tenmangu", "Kitano Tenjin", "Shimai-Tenjin", "Tenjin-san"],
+    hl=["Shimai-Tenjin: 25 Dec 2026, 6:30–21:00", "Most stalls up by about 9:00", "City bus 50 to Kitano Tenmangu-mae"],
+    av=A("event", open=[["2026-12-25", "2026-12-25"]], outside="unknown", hours="6:30–21:00", price="Free to browse", status="verified", checked="2026-11-25", src=KDc, note="Held every month; only the December date is in our guide."), q="北野天満宮")
+add("joya-no-kane", "New Year's Eve temple bells", "event", "Higashiyama", KDc,
+    "Strike a temple bell yourself on 31 December, or watch 17 monks ring Chion-in's 70-tonne bell.",
+    "On New Year's Eve temples strike their bells 108 times to clear away the year's desires. At Kodaiji you can ring it yourself (numbered tickets from 22:00, 108 groups); Shinnyo-do, Eikando, Mibu-dera and Chion-ji let anyone in the queue take a turn. Watching Chion-in's giant bell is by advance application; its trial ringing on 27 December is free to watch.",
+    "2–3 hours", ["night", "culture", "temple", "winter"], al=["Joya no kane", "Chion-in", "Kodaiji", "Shinnyo-do", "Eikando", "New Year's Eve bells"],
+    hl=["31 Dec: Kodaiji from 23:45, tickets from 22:00", "Shinnyo-do from 23:45; Eikando queue 23:00–24:30", "Chion-in watching by application, ¥3,000", "Chion-in trial ringing 27 Dec, 14:00, free", "Early option: Myoman-ji 15:00–17:00"],
+    av=A("event", open=[["2026-12-27", "2026-12-31"]], outside="closed", hours="31 Dec, mostly from 23:30", status="verified", checked="2026-11-25", src=KDc,
+         events=[E("Chion-in trial ringing", "2026-12-27", "2026-12-27", "14:00, free to watch"), E("New Year's Eve bells", "2026-12-31", "2026-12-31", "From about 23:30")]), q="高台寺")
+
+# stations (no opening info)
+for sid, n, area, g, why, al, q in [
+    ("st-kyoto", "Kyoto Station", "Kyoto Station", "kyoto-station-which-exit", "Karasuma exit north for the city buses and Kyoto Tower; Hachijo exit south for the Shinkansen, Kintetsu to Nara and airport buses.", ["Kyoto Station", "Kyoto Eki"], "京都駅"),
+    ("st-kawaramachi", "Kawaramachi / Gion", "Downtown", "kyoto-where-to-stay-first-trip", "Hankyu Kyoto-Kawaramachi and Keihan Gion-Shijo: Gion, Nishiki and the trains from Osaka.", ["Kawaramachi", "Kyoto-Kawaramachi", "Gion-Shijo"], "京都河原町駅"),
+    ("st-karasuma", "Karasuma / Shijo", "Downtown", "kyoto-where-to-stay-first-trip", "Shijo-Karasuma: 3 min from Kyoto Station by subway, one Hankyu stop from Kawaramachi.", ["Karasuma", "Shijo", "Shijo-Karasuma"], "烏丸駅")]:
+    add(sid.replace("st-", "") + "-station", n, "station", area, g, why, why, "Transit", ["transport"], al=al, av=A("station", src=g), q=q)

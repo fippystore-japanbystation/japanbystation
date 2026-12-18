@@ -1845,7 +1845,7 @@ _dmurl={v["url"]:v["dm"] for v in _kw.values() if isinstance(v,dict) and v.get("
 for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and not _v.get("dm") and _v.get("url") in _dmurl: _kw[_k]=dict(_v,dm=_dmurl[_v["url"]])
 # Ling 18 Dec 00:02: Discover test in DMs. Each guide keyword carries its Discover region (only Hokkaido/Osaka/Tokyo exist).
-_REGC={"Hokkaido":"hokkaido","Osaka":"osaka","Tokyo":"tokyo"}
+_REGC={"Hokkaido":"hokkaido","Osaka":"osaka","Tokyo":"tokyo","Kyoto":"kyoto"}
 _cityof={"https://japanbystation.com/"+g["slug"][:-5]:g.get("city","") for g in ALLG}
 for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and _REGC.get(_cityof.get(_v.get("url"),"")): _kw[_k]=dict(_v,region=_REGC[_cityof[_v["url"]]])

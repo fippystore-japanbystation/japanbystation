@@ -4,8 +4,8 @@ import os, re, json, html
 from urllib.parse import quote
 
 DATA = "/home/claude/proto/site/data.json"
-REG = {"Hokkaido": "hokkaido", "Osaka": "osaka", "Tokyo": "tokyo"}
-RNAME = {"hokkaido": "Hokkaido", "osaka": "Osaka", "tokyo": "Tokyo"}
+REG = {"Hokkaido": "hokkaido", "Osaka": "osaka", "Tokyo": "tokyo", "Kyoto": "kyoto"}
+RNAME = {"hokkaido": "Hokkaido", "osaka": "Osaka", "tokyo": "Tokyo", "kyoto": "Kyoto"}
 # "Explore more like this": tag on the guide's places -> (collection id, label), per region; only ids that exist in Discover
 MORE = {
  "hokkaido": [("snowplay", "snow-no-ski", "More snow experiences"), ("winter", "snow-no-ski", "More snow experiences"), ("onsen", "relax", "Onsen and slow days"),
@@ -17,10 +17,13 @@ MORE = {
  "tokyo": [("daytrip", "daytrip", "Day trips from Tokyo"), ("kids", "kids", "Family-friendly activities"), ("rainy", "rainy", "Rainy-day ideas"),
            ("local", "local", "A different side of Tokyo"), ("temple", "temples", "Temples and shrines"), ("free", "free", "Free things to do"),
            ("illumination", "lights", "Winter lights"), ("views", "views", "Best views"), ("sakura", "sakura", "Cherry blossoms")],
+ "kyoto": [("daytrip", "daytrip", "Day trips from Kyoto"), ("quiet", "quiet", "Kyoto without the crowds"), ("temple", "temples", "Temples and gardens"),
+           ("rainy", "rainy", "Rainy-day ideas"), ("local", "local", "Local Kyoto"), ("free", "free", "Free things to do"), ("kids", "kids", "Family-friendly activities"),
+           ("sakura", "sakura", "Cherry blossoms"), ("tea", "eat", "Food and tea experiences"), ("market", "local", "Local Kyoto")],
 }
-FALLBACK = {"hokkaido": ["snow-no-ski", "nocar", "kids", "unreal"], "osaka": ["daytrip", "kids", "local", "rainy"], "tokyo": ["daytrip", "local", "kids", "rainy"]}
+FALLBACK = {"hokkaido": ["snow-no-ski", "nocar", "kids", "unreal"], "osaka": ["daytrip", "kids", "local", "rainy"], "tokyo": ["daytrip", "local", "kids", "rainy"], "kyoto": ["daytrip", "quiet", "temples", "rainy"]}
 LBL = {(r, c): l for r, v in MORE.items() for _, c, l in v}
-BANNER_IMG = {"hokkaido": "/discover/img/hero-hokkaido-m.jpg", "osaka": "/discover/img/hero-osaka-m.jpg", "tokyo": "/discover/img/hero-tokyo-m.jpg", None: "/discover/img/hero-tokyo-m.jpg"}
+BANNER_IMG = {"hokkaido": "/discover/img/hero-hokkaido-m.jpg", "osaka": "/discover/img/hero-osaka-m.jpg", "tokyo": "/discover/img/hero-tokyo-m.jpg", "kyoto": "/discover/img/hero-kyoto-m.jpg", None: "/discover/img/hero-tokyo-m.jpg"}
 
 CSS = """<style>
 .dtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;margin-bottom:-4px;font:500 13px/1.3 Inter,system-ui,sans-serif}

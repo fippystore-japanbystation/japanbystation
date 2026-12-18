@@ -1,0 +1,13 @@
+const COLS_KY = [
+  { id: "temples", t: "Temples & Gardens", s: "Golden and silver pavilions, Zen gardens and the torii mountain", f: TAGF("temple", "garden"), img: "kinkakuji" },
+  { id: "quiet", t: "Kyoto Without the Crowds", kick: "Go early, go north", s: "Villa gardens, rock gardens and hill temples", f: TAGF("quiet"), img: "okochi-sanso" },
+  { id: "eat", t: "Food & Tea Experiences", s: "Sake tasting, gyokuro you eat and Nishiki Market", f: p => p.ty === "food" || p.tags.includes("food") || p.tags.includes("tea"), img: "nishiki-market" },
+  { id: "local", t: "Local Kyoto", s: "Temple markets, Gion's streets and the food market", f: TAGF("local", "market"), img: "gion" },
+  { id: "kids", t: "Travel with Kids", s: "Easy temple walks and a show with children's tickets", f: TAGF("kids"), img: "byodoin" },
+  { id: "rainy", t: "Rainy-Day Kyoto", s: "Palace corridors, sake and tea, under a roof", f: TAGF("rainy", "indoor"), img: "nijo-castle" },
+  { id: "free", t: "Free Things to Do", s: "Torii, bamboo, canal walks and markets", f: TAGF("free"), img: "fushimi-inari" },
+  { id: "dec", t: "Kyoto This Winter", kick: "Kyoto this winter", s: "The year's last markets, temple bells and snowy shrine steps", f: p => ["toji-market", "kitano-tenmangu", "joya-no-kane", "kurama-kibune"].includes(p.id), img: "kitano-tenmangu" },
+  { id: "daytrip", t: "Day Trips from Kyoto", kick: "Half a day out", s: "Uji's tea, Ohara, Kurama to Kibune and Amanohashidate", f: p => p.tags.includes("daytrip") || isDay(p), img: "byodoin" },
+  { id: "sakura", t: "Cherry Blossom", s: "Late March to mid April, by station", f: TAGF("sakura"), img: "philosophers-path" },
+  { id: "autumn", t: "Autumn Leaves", s: "Mid-November to early December", f: TAGF("autumn"), img: "komyo-ji" },
+];

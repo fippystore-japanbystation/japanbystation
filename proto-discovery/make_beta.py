@@ -9,9 +9,9 @@ shutil.copytree(os.path.join(SRC, "img"), os.path.join(DST, "img"), dirs_exist_o
 import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pl_build.py")], check=True)   # 18 Dec: full write-ups
 shutil.copytree(os.path.join(SRC, "pl"), os.path.join(DST, "pl"), dirs_exist_ok=True)
 h = open(os.path.join(SRC, "index.html")).read()
-h = h.replace('<meta name="robots" content="noindex, nofollow">', '<meta name="robots" content="noindex, follow">\n<meta name="description" content="Beta: explore Hokkaido, Osaka and Tokyo on a map. Search places, food and day plans from our checked guides, with opening info for your dates.">')
+h = h.replace('<meta name="robots" content="noindex, nofollow">', '<meta name="robots" content="noindex, follow">\n<meta name="description" content="Beta: explore Hokkaido, Osaka, Tokyo and Kyoto. Search places, food and day plans from our checked guides, with opening info for your dates.">')
 h = re.sub(r"<title>.*?</title>", "<title>Discover Japan (Beta) · Japan by Station</title>", h)
-h = h.replace('<span class="bt">Japan <em>by Station</em></span></a>', '<span class="bt">Japan <em>by Station</em></span></a><span class="betapill" title="New: Hokkaido, Osaka and Tokyo">Beta</span><a class="allg" href="https://japanbystation.com/">All guides</a>')
+h = h.replace('<span class="bt">Japan <em>by Station</em></span></a>', '<span class="bt">Japan <em>by Station</em></span></a><span class="betapill" title="New: Hokkaido, Osaka, Tokyo and Kyoto">Beta</span><a class="allg" href="https://japanbystation.com/">All guides</a>')
 h = h if PREVIEW else h.replace("</head>", '<script>(function(){try{if(localStorage.getItem("jbs_team"))return}catch(e){}(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zj80uizxew")})();</script></head>', 1)   # 17 Dec: Clarity on Discover too
 h = h.replace('<button class="demo" id="demoBtn">Journeys</button>', '<button class="demo" id="demoBtn" hidden>Journeys</button>')
 open(os.path.join(DST, "index.html"), "w").write(h)

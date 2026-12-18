@@ -6,6 +6,7 @@ HERE = "/home/claude/proto"
 from avail_def import A
 from osaka_v1 import OS
 from tokyo_v1 import TK
+from kyoto_v1 import KY
 
 def meta(s):
     return json.loads(re.search(r'<!--meta\s*(\{.*?\})\s*-->', open(f"{SITE}/{s}.html").read(), re.S).group(1))
@@ -24,7 +25,7 @@ def geocode(q):
     return v
 
 # region boxes to reject wrong geocodes
-BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5)}
+BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5), "kyoto": (34.7, 35.8, 135.0, 136.1)}
 def inbox(ll, r):
     if not ll: return False
     a, b, c, d = BOX[r]; return a <= ll[0] <= b and c <= ll[1] <= d
@@ -100,7 +101,8 @@ def closed_txt(H):
     return ("closed " + ", ".join(c)) if c else ""
 
 FOOD_GUIDES = {"osaka": [("food-near-namba-station", "Namba", "st-namba"), ("food-near-osaka-umeda-station", "Umeda", "st-osaka"), ("shin-osaka-station-food-and-lockers", "Shin-Osaka", "st-shinosaka")],
-               "tokyo": [("food-near-shibuya-station", "Shibuya", "st-shibuya"), ("food-near-shinjuku-station", "Shinjuku", "st-shinjuku"), ("food-near-tokyo-station", "Tokyo Station", "st-tokyo"), ("food-near-ueno-station", "Ueno", "st-ueno")]}
+               "tokyo": [("food-near-shibuya-station", "Shibuya", "st-shibuya"), ("food-near-shinjuku-station", "Shinjuku", "st-shinjuku"), ("food-near-tokyo-station", "Tokyo Station", "st-tokyo"), ("food-near-ueno-station", "Ueno", "st-ueno")],
+               "kyoto": [("food-near-kyoto-station", "Kyoto Station", "st-kyoto")]}
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
 
 def picks(region, secs, STLL):
@@ -141,14 +143,14 @@ Q2 = {"kizu-market": ("大国町駅", "Pin at Daikokucho Station; the market is 
 NOFIG = {"midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani"}
 def build():
     places = []; stations = {}
-    for region, city, L in [("osaka", "Osaka", OS), ("tokyo", "Tokyo", TK)]:
+    for region, city, L in [("osaka", "Osaka", OS), ("tokyo", "Tokyo", TK), ("kyoto", "Kyoto", KY)]:
         secs = sections(city)
         STLL = {}
         for q in L:
             if q["ty"] == "station":
                 ll = geocode(q["q"]); sid = "st-" + q["id"].replace("-station", "").replace("osaka-", "osaka")
                 STLL[{"osaka": "st-osaka", "namba": "st-namba", "shinosaka": "st-shinosaka", "tennoji": "st-tennoji"}.get(q["id"].replace("-station", ""), "st-" + q["id"].replace("-station", ""))] = ll
-        for k, ll in STLL.items(): stations[k] = dict(n={"st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji", "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-ikebukuro": "Ikebukuro", "st-asakusa": "Asakusa"}[k], ll=ll)
+        for k, ll in STLL.items(): stations[k] = dict(n={"st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji", "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-ikebukuro": "Ikebukuro", "st-asakusa": "Asakusa", "st-kyoto": "Kyoto Station", "st-kawaramachi": "Kawaramachi / Gion", "st-karasuma": "Karasuma / Shijo"}[k], ll=ll)
         for q in L:
             ll = geocode(q["q"]) if q.get("q") else None
             if ll and not inbox(ll, region): ll = None
@@ -167,6 +169,7 @@ def build():
                     img = hero_of(q["g"]); credit = "hero:" + q["g"]
             p = dict(id=q["id"], n=q["n"], al=q["al"], ty=q["ty"], area=q["area"], ll=ll, approx=bool(apx), approxnote=apx or "", why=q["why"], t=q["t"], tt=q["tt"], v=q["v"], car=q["car"], tags=q["tags"], st=None, season=q["season"],
                      img=img, credit=credit, g=q["g"], mentions=gs, nment=nm, ot={}, hook=q["why"], ph=2 if img else 0, closed=[], av=q["av"], intro=q["intro"], hl=q["hl"], kind=q["av"]["kind"], new=True, region=region)
+            if q.get("months"): p["months"] = q["months"]
             if q["ty"] == "food" and not q.get("food"):
                 p["food"] = dict(ja="", cz=[c for c, rx in CZ if re.search(rx, (q["n"] + " " + q["why"]).lower())] or ["japanese"], cuisine="", dishes=q["why"], meals="ld", nbh=q["area"], where="", lo="", pay="", reserve="", fam="", chk=q["av"].get("checked", ""))
             places.append(p)

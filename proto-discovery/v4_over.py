@@ -24,6 +24,16 @@ XT = {
  "nikko": "See Kegon Falls and Nikko's Shrines", "kawagoe": "Walk an Old Merchant Street in Kawagoe", "tocho": "See Tokyo from 202 m, Free",
  "chanko-kirishima": "Eat the Sumo Wrestlers' Hot Pot", "kiyosumi-garden": "Walk a ¥150 Pond Garden", "meguro-river": "Walk Under 800 Cherry Trees",
  "sensoji": "Visit Tokyo's Oldest Temple After Dark",
+ "fushimi-inari": "Walk Through Thousands of Torii at Dawn", "gekkeikan": "Taste Three Sakes in a 1909 Brewery Warehouse",
+ "arashiyama-bamboo": "Walk the Bamboo Grove Before 8:30", "tenryuji": "Enter a Zen Garden by the Back Gate", "okochi-sanso": "Have Matcha in a Hillside Villa Garden",
+ "kiyomizu-dera": "Stand on Kiyomizu's Wooden Stage at 6:00", "kinkakuji": "See the Golden Pavilion at Opening Time", "ryoanji": "See Kyoto's Famous Rock Garden",
+ "ginkakuji": "Walk the Silver Pavilion's Sand Garden", "nanzenji": "Walk Under a Brick Aqueduct in a Zen Temple", "philosophers-path": "Walk 2 km of Canal Under Cherry Blossom",
+ "keage-incline": "Walk Old Railway Tracks Under Cherry Trees", "heian-shrine-garden": "See Late Weeping Cherries in a Shrine Garden", "maruyama-park-kyoto": "See Gion's Giant Night Cherry Lit Up",
+ "hirano-shrine": "See 60 Kinds of Cherry Blossom in One Shrine", "gion": "Walk Gion's Lantern Streets in the Evening", "gion-corner": "Watch Maiko Dance and Six More Arts in 50 Minutes",
+ "nijo-castle": "Walk a Shogun's Palace in Your Socks", "nishiki-market": "Graze Through Nishiki Market at 10:00", "byodoin": "Step Inside the 1,000-Year-Old Phoenix Hall",
+ "uji-gyokuro": "Brew Gyokuro, Then Eat the Leaves", "sanzen-in": "Find Kyoto's Quiet in Ohara", "kurama-kibune": "Hike Over the Mountain from Kurama to Kibune",
+ "amanohashidate": "Cycle Across a 3.6 km Pine Sandbar", "komyo-ji": "Walk a Temple's 200 m Maple Approach", "toji-market": "Browse Toji's Temple Flea Market",
+ "kitano-tenmangu": "Shop the Year's Last Shrine Market", "joya-no-kane": "Ring a Temple Bell on New Year's Eve",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {

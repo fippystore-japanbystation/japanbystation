@@ -510,9 +510,9 @@ function explore() {
 }
 
 // ---------- SEARCH (intent first) ----------
-const REG = [["Hokkaido", /\b(hokkaido|sapporo|otaru|hakodate|biei|furano|asahikawa|niseko|noboribetsu|jozankei|chitose|tomamu|sounkyo|abashiri|yoichi|shikotsu|teine|moiwa|susukino|odori)\b/], ["Tokyo", /\b(tokyo|shibuya|shinjuku|asakusa|ueno|ginza|akihabara|narita|haneda)\b/], ["Osaka", /\b(osaka|namba|umeda|dotonbori|shinsaibashi|kansai|usj)\b/], ["Kyoto", /\b(kyoto|arashiyama|gion|fushimi)\b/], ["Fukuoka", /\b(fukuoka|hakata|tenjin)\b/], ["Nara", /\bnara\b/], ["Hiroshima", /\b(hiroshima|miyajima)\b/], ["Nagoya", /\bnagoya\b/], ["Okinawa", /\b(okinawa|naha)\b/], ["Kobe", /\bkobe\b/]];
-const AREA_WORDS = { namba: "Namba", dotonbori: "Namba", umeda: "Umeda", tennoji: "Tennoji", shinsekai: "Tennoji", tenma: "Tenma", minoh: "Minoh", shibuya: "Shibuya", shinjuku: "Shinjuku", asakusa: "Asakusa", ueno: "Ueno", harajuku: "Harajuku", kamakura: "Kamakura", hakone: "Hakone", nikko: "Nikko", sapporo: "Sapporo", otaru: "Otaru", yoichi: "Yoichi", biei: "Biei", furano: "Furano", asahikawa: "Asahikawa", sounkyo: "Sounkyo", noboribetsu: "Noboribetsu", jozankei: "Jozankei", hakodate: "Hakodate", niseko: "Niseko", tomamu: "Tomamu", abashiri: "Abashiri", shikotsu: "Lake Shikotsu", matsumae: "Matsumae", susukino: "Sapporo" };
-const ORIGIN = { tokyo: "st-tokyo", "tokyo station": "st-tokyo", osaka: "st-osaka", "osaka station": "st-osaka", namba: "st-namba", umeda: "st-osaka", "shin-osaka": "st-shinosaka", tennoji: "st-tennoji", shibuya: "st-shibuya", shinjuku: "st-shinjuku", ueno: "st-ueno", asakusa: "st-asakusa", ikebukuro: "st-ikebukuro", sapporo: "st-sapporo", otaru: "st-otaru", asahikawa: "st-asahikawa", hakodate: "st-hakodate", chitose: "st-chitose", airport: "st-chitose", yoichi: "st-yoichi", susukino: "st-susukino", biei: "st-biei", furano: "st-furano", noboribetsu: "st-noboribetsu" };
+const REG = [["Hokkaido", /\b(hokkaido|sapporo|otaru|hakodate|biei|furano|asahikawa|niseko|noboribetsu|jozankei|chitose|tomamu|sounkyo|abashiri|yoichi|shikotsu|teine|moiwa|susukino|odori)\b/], ["Tokyo", /\b(tokyo|shibuya|shinjuku|asakusa|ueno|ginza|akihabara|narita|haneda)\b/], ["Osaka", /\b(osaka|namba|umeda|dotonbori|shinsaibashi|kansai|usj)\b/], ["Kyoto", /\b(kyoto|arashiyama|gion|fushimi|uji|kiyomizu|kinkaku-?ji|ginkaku-?ji|nishiki|ohara|kurama|kibune|amanohashidate)\b/], ["Fukuoka", /\b(fukuoka|hakata|tenjin)\b/], ["Nara", /\bnara\b/], ["Hiroshima", /\b(hiroshima|miyajima)\b/], ["Nagoya", /\bnagoya\b/], ["Okinawa", /\b(okinawa|naha)\b/], ["Kobe", /\bkobe\b/]];
+const AREA_WORDS = { gion: "Gion", arashiyama: "Arashiyama", uji: "Uji", fushimi: "Fushimi", ohara: "Ohara", kurama: "Kurama", higashiyama: "Higashiyama", namba: "Namba", dotonbori: "Namba", umeda: "Umeda", tennoji: "Tennoji", shinsekai: "Tennoji", tenma: "Tenma", minoh: "Minoh", shibuya: "Shibuya", shinjuku: "Shinjuku", asakusa: "Asakusa", ueno: "Ueno", harajuku: "Harajuku", kamakura: "Kamakura", hakone: "Hakone", nikko: "Nikko", sapporo: "Sapporo", otaru: "Otaru", yoichi: "Yoichi", biei: "Biei", furano: "Furano", asahikawa: "Asahikawa", sounkyo: "Sounkyo", noboribetsu: "Noboribetsu", jozankei: "Jozankei", hakodate: "Hakodate", niseko: "Niseko", tomamu: "Tomamu", abashiri: "Abashiri", shikotsu: "Lake Shikotsu", matsumae: "Matsumae", susukino: "Sapporo" };
+const ORIGIN = { kyoto: "st-kyoto", "kyoto station": "st-kyoto", kawaramachi: "st-kawaramachi", gion: "st-kawaramachi", karasuma: "st-karasuma", tokyo: "st-tokyo", "tokyo station": "st-tokyo", osaka: "st-osaka", "osaka station": "st-osaka", namba: "st-namba", umeda: "st-osaka", "shin-osaka": "st-shinosaka", tennoji: "st-tennoji", shibuya: "st-shibuya", shinjuku: "st-shinjuku", ueno: "st-ueno", asakusa: "st-asakusa", ikebukuro: "st-ikebukuro", sapporo: "st-sapporo", otaru: "st-otaru", asahikawa: "st-asahikawa", hakodate: "st-hakodate", chitose: "st-chitose", airport: "st-chitose", yoichi: "st-yoichi", susukino: "st-susukino", biei: "st-biei", furano: "st-furano", noboribetsu: "st-noboribetsu" };
 // verified one-direction route facts from our guides; reverse directions are NOT inferred
 const LOC = { airport: "chitose", "new chitose": "chitose", "new chitose airport": "chitose", chitose: "chitose", "the airport": "chitose", sapporo: "sapporo", "sapporo station": "sapporo", otaru: "otaru", "otaru station": "otaru", hakodate: "hakodate", asahikawa: "asahikawa", furano: "furano", jozankei: "jozankei", noboribetsu: "noboribetsu", niseko: "niseko", yoichi: "yoichi", "hell valley": "noboribetsu" };
 const LOCN = { chitose: "New Chitose Airport", sapporo: "Sapporo", otaru: "Otaru", hakodate: "Hakodate", asahikawa: "Asahikawa", furano: "Furano", jozankei: "Jozankei", noboribetsu: "Noboribetsu", niseko: "Niseko", yoichi: "Yoichi" };
@@ -555,8 +555,8 @@ function parseQ(q) {
   if (/(worth it|worth\b|\bvs\b|versus|which (one|pass|ticket)|\bpass\b|or not)/.test(l)) c.it.add("compare");
   if (/(day trip|day-trip|half day|one day|1 day)/.test(l)) c.it.add("daytrip");
   if (c.near || /\b(near|around|nearby|close to|things to do)\b/.test(l)) c.it.add("nearby");
-  const fromM = l.match(/\bfrom (sapporo|otaru|asahikawa|hakodate|chitose|the airport|airport|osaka|umeda|namba|shin-osaka|tennoji|tokyo|shinjuku|shibuya|ueno|asakusa|ikebukuro)\b/) || l.match(/\b(sapporo|otaru|asahikawa|hakodate) (?=day trip|half day)/);
-  if (/\b(free day|one day in|day in) (tokyo|osaka|sapporo)\b/.test(l)) c.it.delete("daytrip");
+  const fromM = l.match(/\bfrom (sapporo|otaru|asahikawa|hakodate|chitose|the airport|airport|osaka|umeda|namba|shin-osaka|tennoji|tokyo|shinjuku|shibuya|ueno|asakusa|ikebukuro|kyoto station|kyoto|kawaramachi|gion|karasuma)\b/) || l.match(/\b(sapporo|otaru|asahikawa|hakodate) (?=day trip|half day)/);
+  if (/\b(free day|one day in|day in) (tokyo|osaka|sapporo|kyoto)\b/.test(l)) c.it.delete("daytrip");
   if (fromM && !c.it.has("transport")) c.from = ORIGIN[fromM[1].replace("the ", "")] || (REGIONS[fromM[1]] ? REGIONS[fromM[1]].hub : null);
   if (c.it.has("daytrip") && !c.from && !c.near && !aw.length) c.from = ORG();
   if (!c.from && !c.near && c.it.has("daytrip") && (c.region || RC.name) === RC.name && trip().st && !aw.length) c.from = trip().st;
@@ -597,7 +597,8 @@ const FLOC = [["sapporo station", /sapporo (station|eki)|near the station|statio
   ["Hakodate Station", /hakodate (station|morning market|asaichi)/, p => p.area === "Hakodate" && p.ll && PL["hakodate-station"] && PL["hakodate-station"].ll && km(p.ll, PL["hakodate-station"].ll) <= 0.8],
   ["Hakodate", /hakodate/, p => p.area === "Hakodate"], ["Otaru", /otaru/, p => p.area === "Otaru"], ["Sapporo", /sapporo/, p => p.area === "Sapporo"],
   ["Namba", /namba|dotonbori|minami|shinsaibashi/, p => p.area === "Namba"], ["Umeda", /umeda|osaka station|kita-shinchi/, p => p.area === "Umeda"], ["Shin-Osaka", /shin-?osaka/, p => p.area === "Shin-Osaka"], ["Shinsekai and Tennoji", /shinsekai|tennoji/, p => p.area === "Tennoji"], ["Tenma", /tenma|temma|tenjinbashi/, p => p.area === "Tenma"],
-  ["Shibuya", /shibuya/, p => p.area === "Shibuya"], ["Shinjuku", /shinjuku/, p => p.area === "Shinjuku"], ["Tokyo Station", /tokyo station|marunouchi|yaesu/, p => p.area === "Tokyo Station"], ["Ueno", /ueno|ameyoko/, p => p.area === "Ueno"], ["Asakusa", /asakusa/, p => p.area === "Asakusa"]];
+  ["Shibuya", /shibuya/, p => p.area === "Shibuya"], ["Shinjuku", /shinjuku/, p => p.area === "Shinjuku"], ["Tokyo Station", /tokyo station|marunouchi|yaesu/, p => p.area === "Tokyo Station"], ["Ueno", /ueno|ameyoko/, p => p.area === "Ueno"], ["Asakusa", /asakusa/, p => p.area === "Asakusa"],
+  ["Gion", /\bgion\b|hanamikoji/, p => p.area === "Gion"], ["Arashiyama", /arashiyama|sagano/, p => p.area === "Arashiyama"], ["Higashiyama", /higashiyama/, p => p.area === "Higashiyama"], ["Uji", /\buji\b/, p => p.area === "Uji"]];
 function foodQ(q) {
   const l = " " + q.toLowerCase().replace(/[’']/g, "'") + " ";
   const meal = /breakfast|morning/.test(l) ? "b" : /\blunch/.test(l) ? "l" : /late[- ]?night|after (10|22|midnight)|midnight|open late|1 ?am/.test(l) ? "n" : /dinner|tonight|evening/.test(l) ? "d" : null;
@@ -850,7 +851,7 @@ function cityLite(slug) {
 }
 function dests() {
   const cnt = c => Object.values(D.guides).filter(g => g.city === c).length;
-  const others = ["Kyoto", "Fukuoka", "Hiroshima", "Nara", "Nagoya", "Kobe", "Okinawa", "Kanazawa"];
+  const others = ["Fukuoka", "Hiroshima", "Nara", "Nagoya", "Kobe", "Okinawa", "Kanazawa"];
   V().innerHTML = `<div class="pad narrow"><h1>Destinations</h1></div>${row(Object.entries(REGIONS).map(([k, r]) => `<a class="tile dcard" href="#/dest/${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>${cnt(r.name)} guides · ${ALLP.filter(p => p.region === k).length} places</small></span></a>`).join(""), "tiles")}
   <div class="grp">Guides only, places coming next</div><div class="glist">${others.filter(cnt).map(c => `<a class="gl" href="#/dest/${c.toLowerCase()}"><div class="gi">${SV(IC.pin, 22)}</div><div><div class="gt">${c}</div><div class="gs">${cnt(c)} guides</div></div></a>`).join("")}</div>`;
 }
@@ -868,7 +869,7 @@ const STEPS_HK = [
 ];
 function plan() {
   const T = trip(); const d = qs().get("d") || T.dest; const done = store.get("planDone", []);
-  if (!d) { V().innerHTML = `<div class="pad narrow"><h1>Let's plan your Japan trip</h1><p class="loc">Where are you going?</p></div><div class="destpick narrow">${Object.entries(REGIONS).map(([k, r]) => `<a href="#/plan?d=${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>Step-by-step plan</small></span></a>`).join("")}<a href="#/dest/kyoto"><span>Kyoto<small>Guides by topic</small></span></a><a href="#/" class="ns"><span>Not sure yet?<small>Get inspired first</small></span></a></div>`; return }
+  if (!d) { V().innerHTML = `<div class="pad narrow"><h1>Let's plan your Japan trip</h1><p class="loc">Where are you going?</p></div><div class="destpick narrow">${Object.entries(REGIONS).map(([k, r]) => `<a href="#/plan?d=${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>Step-by-step plan</small></span></a>`).join("")}<a href="#/" class="ns"><span>Not sure yet?<small>Get inspired first</small></span></a></div>`; return }
   if (!REGIONS[d]) { location.replace("#/dest/" + d); return }
   if (d !== RGN) setRegion(d); if (T.dest !== d) setTrip({ dest: d });
   const R = T.d1 ? whenRange("trip") : null; const evs = R ? D.places.filter(p => p.ot && p.ot.ev && avail(p, R) === "on") : [];
@@ -1068,7 +1069,7 @@ window.hideDemo = () => $("#demo").classList.add("hidden");
 
 // ---------- ANALYTICS (GA4 tag is added by the site build; team visits excluded via ?team=1) ----------
 
-// ---------- REGIONS (v3, 17 Dec 2026): Hokkaido, Osaka, Tokyo ----------
+// ---------- REGIONS (v3, 17 Dec 2026): Hokkaido, Osaka, Tokyo; Kyoto added 18 Dec ----------
 const TAGF = (...t) => p => t.some(x => p.tags.includes(x));
 const COLS_OS = [
   { id: "lights", t: "Lights & Christmas Markets", kick: "Osaka this winter", s: "Free light-ups, markets and the castle after dark", f: TAGF("illumination", "xmas"), img: "nakanoshima-lights" },
@@ -1093,6 +1094,19 @@ const COLS_TK = [
   { id: "free", t: "Free Things to Do", s: "Shrines, gardens, views and lights", f: TAGF("free"), img: "meiji-jingu" },
   { id: "daytrip", t: "Day Trips from Tokyo", kick: "One more day", s: "Fuji, Kamakura, Hakone, Nikko and more", f: p => p.tags.includes("daytrip") || isDay(p), img: "chureito" },
   { id: "sakura", t: "Cherry Blossom", s: "Where to go in late March", f: TAGF("sakura"), img: "chidorigafuchi" },
+];
+const COLS_KY = [
+  { id: "temples", t: "Temples & Gardens", s: "Golden and silver pavilions, Zen gardens and the torii mountain", f: TAGF("temple", "garden"), img: "kinkakuji" },
+  { id: "quiet", t: "Kyoto Without the Crowds", kick: "Go early, go north", s: "Villa gardens, rock gardens and hill temples", f: TAGF("quiet"), img: "okochi-sanso" },
+  { id: "eat", t: "Food & Tea Experiences", s: "Sake tasting, gyokuro you eat and Nishiki Market", f: p => p.ty === "food" || p.tags.includes("food") || p.tags.includes("tea"), img: "nishiki-market" },
+  { id: "local", t: "Local Kyoto", s: "Temple markets, Gion's streets and the food market", f: TAGF("local", "market"), img: "gion" },
+  { id: "kids", t: "Travel with Kids", s: "Easy temple walks and a show with children's tickets", f: TAGF("kids"), img: "byodoin" },
+  { id: "rainy", t: "Rainy-Day Kyoto", s: "Palace corridors, sake and tea, under a roof", f: TAGF("rainy", "indoor"), img: "nijo-castle" },
+  { id: "free", t: "Free Things to Do", s: "Torii, bamboo, canal walks and markets", f: TAGF("free"), img: "fushimi-inari" },
+  { id: "dec", t: "Kyoto This Winter", kick: "Kyoto this winter", s: "The year's last markets, temple bells and snowy shrine steps", f: p => ["toji-market", "kitano-tenmangu", "joya-no-kane", "kurama-kibune"].includes(p.id), img: "kitano-tenmangu" },
+  { id: "daytrip", t: "Day Trips from Kyoto", kick: "Half a day out", s: "Uji's tea, Ohara, Kurama to Kibune and Amanohashidate", f: p => p.tags.includes("daytrip") || isDay(p), img: "byodoin" },
+  { id: "sakura", t: "Cherry Blossom", s: "Late March to mid April, by station", f: TAGF("sakura"), img: "philosophers-path" },
+  { id: "autumn", t: "Autumn Leaves", s: "Mid-November to early December", f: TAGF("autumn"), img: "komyo-ji" },
 ];
 const REGIONS = {
   hokkaido: { name: "Hokkaido", city: "Sapporo", hub: "st-sapporo", heroG: "otaru-from-sapporo-half-day-or-overnight", cityAreas: ["Sapporo"], walkKm: 2.5,
@@ -1159,6 +1173,29 @@ const REGIONS = {
     stSub: "Pick your base and see what's around it, open on your dates.", planSub: "When to go · Where to stay · From the airport · IC card or pass · Which exit · What to book",
     worth: ["teamlab-planets","yakatabune","sumo-ryogoku","chureito","fukagawa-fudoson","shibuya-sky","owakudani","kamakura","takao","monja-street"], tryQ: ["one free day in Tokyo", "Tokyo on a rainy day", "near Shinjuku with kids", "day trip to Mt Fuji", "Kamakura", "free views", "Christmas lights", "Tsukiji breakfast"],
     first: ["tokyo-where-to-stay-first-trip", "tokyo-airport-which-train", "tokyo-ic-card-or-subway-pass", "sensoji-morning-or-evening", "food-near-tokyo-station"] },
+  kyoto: { name: "Kyoto", city: "Kyoto Station", hub: "st-kyoto", heroG: "fushimi-inari-dawn-day-or-after-dark", cityAreas: [], walkKm: 2, beta: true,
+    START: { "st-kyoto": "Kyoto Station", "st-kawaramachi": "Kawaramachi / Gion", "st-karasuma": "Karasuma / Shijo" },
+    AREAS: { "": "All of Kyoto", central: "Kyoto Station, Downtown & Nijo", east: "Gion & Higashiyama", west: "Arashiyama", north: "Kinkaku-ji & Kitano", south: "Fushimi", out: "Day trips" },
+    AREA_OF: p => ({ "Kyoto Station": "central", Downtown: "central", Nijo: "central", Gion: "east", Higashiyama: "east", Okazaki: "east", Arashiyama: "west", Kitayama: "north", Kitano: "north", Fushimi: "south" })[p.area] || "out",
+    COLS: COLS_KY, SUBS: [["temple", "Temples"], ["sakura", "Cherry blossom"], ["food", "Food & tea"], ["rainy", "Rainy day"], ["free", "Free"], ["market", "Markets"], ["daytrip", "Day trips"]],
+    STEPS: [["when", "When should I go?", "Winter is quiet temples and the year-end markets; cherry blossom peaked on 30 March in 2026.", ["kyoto-in-december-2026", "kyoto-cherry-blossom-spots-by-station"]],
+      ["days", "How many days do I need?", "", ["kyoto-half-day-uji-fushimi-ohara-kurama", "amanohashidate-day-trip-from-osaka-how-much-time"], "daytrip"],
+      ["stay", "Where should I stay?", "", ["kyoto-where-to-stay-first-trip", "arashiyama-overnight-for-first-light"]],
+      ["air", "How do I get from the airport?", "", ["kansai-airport-to-kyoto"]],
+      ["move", "Kyoto Station: exits, lifts and lockers", "", ["kyoto-station-which-exit", "kyoto-station-step-free-lifts", "kyoto-station-coin-lockers"]],
+      ["pass", "Bus pass or IC card?", "", ["kyoto-bus-pass-which-ticket"]],
+      ["plan", "Ready-made day plans", "", ["arashiyama-without-the-crowds", "fushimi-inari-dawn-day-or-after-dark", "ginkakuji-philosophers-path-winter"]]],
+    HUBS: { gion: { city: "Gion", st: "st-kawaramachi", hero: "gion", heroG: "gion-kyoto-rules-where-to-walk", r: 1.5, intro: "Gion's public streets, Yasaka Shrine and the walk up to Kiyomizu-dera. Distances below are straight-line from Kyoto-Kawaramachi, not door to door." } },
+    hero: { t: "Discover Kyoto", s: "Torii paths at dawn, Zen gardens, tea in Uji and quiet mountain temples beyond the city.", cta: "Explore Kyoto", img: "img/hero-kyoto.jpg", imgM: "img/hero-kyoto-m.jpg", credit: "Photo: Pexels (torii at Fushimi Inari)", pos: "50% 45%" },
+    stories: [{ c: "daytrip", kick: "Half a day out", t: "Beyond Kyoto", s: () => `${colPlaces(COL("daytrip")).length} escapes: Uji's tea, Ohara, Kurama to Kibune and the sea.`, p: "byodoin", g: "kyoto-half-day-uji-fushimi-ohara-kurama" },
+      { c: "dec", kick: "Kyoto this winter", t: "Markets, Bells & Snowy Steps", s: () => `${colPlaces(COL("dec")).length} things on this winter, from our guides.`, p: "kitano-tenmangu", g: "kyoto-in-december-2026", months: [12, 1, 2], events: 1 },
+      { c: "sakura", kick: "Kyoto in spring", t: "Cherry Blossom", s: () => `${colPlaces(COL("sakura")).length} spots, by station.`, p: "philosophers-path", g: "kyoto-cherry-blossom-spots-by-station", months: [3, 4] },
+      { c: "quiet", kick: "Go early, go north", t: "Kyoto Without the Crowds", s: () => `${colPlaces(COL("quiet")).length} gardens and temples most visitors miss.`, p: "okochi-sanso", g: "arashiyama-without-the-crowds" }],
+    feel: ["temples", "quiet", "eat", "local", "rainy", "free", "kids"], beyond: ["daytrip"], beyondT: "Half a day out of Kyoto", beyondS: "Uji, Ohara, Kurama and the sea at Amanohashidate.",
+    intents: [["#/guides?d=kyoto", "First time in Kyoto"], ["#/c/daytrip", "Half a day out of Kyoto"], ["#/c/quiet", "Kyoto without the crowds"], ["#/c/rainy", "It's raining"]],
+    stSub: "Pick your base and see what's around it, open on your dates.", planSub: "When to go · Where to stay · From the airport · Kyoto Station · Bus pass · Day plans",
+    worth: ["fushimi-inari","okochi-sanso","gion-corner","uji-gyokuro","byodoin","kurama-kibune","gekkeikan","amanohashidate","joya-no-kane","sanzen-in"], tryQ: ["day trips from Kyoto", "Kyoto without the crowds", "rainy day in Kyoto", "tea in Uji", "sake tasting", "cherry blossom", "Gion evening", "temple markets"],
+    first: ["kyoto-where-to-stay-first-trip", "kyoto-station-which-exit", "kansai-airport-to-kyoto", "osaka-to-kyoto-which-train", "fushimi-inari-dawn-day-or-after-dark"] },
 };
 let ALLP = [], RGN = "hokkaido", RC = REGIONS.hokkaido, START = {}, AREAS = {}, AREA_OF = p => "", COLS = [], SUBS = [], STEPS = [], HUBS = {};
 function setRegion(r) {
@@ -1193,6 +1230,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=15").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=16").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

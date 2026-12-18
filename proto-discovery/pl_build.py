@@ -99,7 +99,9 @@ HOWRX = re.compile(r'getting there|get there|how to get|on your own|by tour|tour
 GT = {k: v.get("t", "") for k, v in D.get("guides", {}).items()}
 STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hakodate", "asahikawa", "furano", "kobe", "nara", "fukuoka", "museum", "garden", "tower", "festival", "night", "lights", "station", "winter", "park", "temple", "shrine", "market"}
 # Hand-picked sections where the automatic pick lands on a page about something else (18 Dec).
-OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan")}
+OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
+       "komyo-ji": ("komyo-ji-nagaokakyo-without-a-car", "h-see", "h-a"), "okochi-sanso": ("arashiyama-without-the-crowds", "h-north", "h-route"),
+       "gekkeikan": ("fushimi-inari-and-sake-district-which-order", "h-a", "h-go")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}
