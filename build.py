@@ -1928,41 +1928,6 @@ if os.path.exists(_hp):
 # 17 Dec 19:52 Ling approved launch: Discover Japan (Beta) integration now runs on every build.
 import discover_preview; discover_preview.run(OUT)
 # fb-queue.json for the Facebook text-post workflow (site/fbposts/*.json, posted in "order")
-_fb=[]
-for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:
-    if _f.endswith(".json"):
-        _p=_json.load(open(os.path.join(SRC,"fbposts",_f)))
-        if _p.get("skip") or _p.get("rewrite"): continue  # Ling 24 Nov: retired posts (e.g. hotel/booking) stay on disk but never post
-        _fbtxt=re.sub(r'(https://japanbystation\.com/[A-Za-z0-9\-./]*)(?=[\s)\]]|$)', lambda m: m.group(1)+("&" if "?" in m.group(1) else "?")+"utm_source=facebook&utm_medium=social&utm_campaign=fb_post", _p["text"])  # Ling 25 Nov: tell FB visits apart
-        # Ling 3 Dec: after the title image, 3-5 more REAL photos of the place (taken from the guide page, already checked and credited)
-        _ex=[]; _cred=[]
-        _gp=os.path.join(OUT,(_p.get("guide") or "")+".html")
-        if _p.get("guide") and not _p.get("no_extra_photos") and os.path.exists(_gp):
-            _seen={str(_p.get("photo") or "")}
-            for _m in re.finditer(r'<figure class="photo(?: [^"]*)?"[^>]*>(.*?)</figure>', open(_gp).read(), flags=re.S):
-                _b=_m.group(1); _u=re.search(r'(?:srcset|src)="([^" ]+)', _b)
-                if not _u: continue
-                _u=_u.group(1)
-                if _u.startswith("/exitcards/") or _u.startswith("/carousels/"): continue
-                _pid=re.search(r'/photos/(\d+)/', _u)
-                _key=_pid.group(1) if _pid else _u
-                if _key in _seen: continue
-                _seen.add(_key)
-                if "pexels.com" in _u: _u=re.sub(r'\?.*$', '', _u)+"?auto=compress&cs=tinysrgb&w=1600"
-                elif not _u.startswith("http"): continue
-                _cap=re.search(r'<figcaption>(.*?)</figcaption>', _b, flags=re.S)
-                _cap=html.unescape(re.sub(r'<[^>]+>', '', _cap.group(1))).strip() if _cap else ""
-                _cm=re.search(r'Photo:\s*([^,]+),\s*(CC[^,]*|Public domain|CC0)', _cap)
-                if "wikimedia" in _u or "flickr" in _u:
-                    if not _cm: continue   # no credit we can repeat = don't use it
-                    _cred.append(f"{_cm.group(1).strip()} ({_cm.group(2).strip()})")
-                _ex.append({"url":_u, "caption":re.sub(r'\s*Photo:.*$', '', _cap).strip()})
-                if len(_ex)>=5: break
-            if _cred: _fbtxt+="\n\n📷 More photos: "+", ".join(_cred)+", via Wikimedia Commons; others Pexels"
-        _fb.append({"id":_p["id"],"order":_p.get("order",999),"guide":_p["guide"],"text":_fbtxt,"extra_photos":_ex,
-                    "photo_url":(SITE+"/"+_p["image"]) if _p.get("image") else f"https://images.pexels.com/photos/{_p['photo']}/pexels-photo-{_p['photo']}.jpeg?auto=compress&cs=tinysrgb&w=1600"})
-_fb.sort(key=lambda x:(x["order"],x["id"]))
-open(f"{OUT}/fb-queue.json","w").write(_json.dumps({"items":_fb},ensure_ascii=False,indent=1))
 
 # Pinterest website claim (p:domain_verify) on every page's <head>
 _PIN='<meta name="p:domain_verify" content="eb3483b0c99319fb04a7c61ccba32038"/>'
@@ -2086,3 +2051,73 @@ for _f in sorted(os.listdir(OUT)):
     if _t.count("<h1")!=1: _lint.append(f"{_f}\th1 count {_t.count('<h1')}")
 if os.environ.get("JBS_PREVIEW")!="1": open(os.path.join(HERE,"SEO-LINT.txt"),"w").write("\n".join(_lint)+"\n")
 print("seo lint:", len(_lint), "items -> SEO-LINT.txt")
+
+# fb-queue.json is built LAST (Ling 18 Dec 20:07), after the Expedia/mid-article links are in the guide pages.
+_go2raw={g:r for r,g in _gomap.items()}
+_fb_braw={}
+for _v in _kw.values():
+    if isinstance(_v,dict) and _v.get("book"):
+        _b=_v["book"]; _u=_b.get("url") or ((_b.get("opts") or [[None,None]])[0][1])
+        if _u: _fb_braw.setdefault(_v["url"].rsplit("/",1)[-1], _go2raw.get(_u,_u))
+_FB_MER={"klook":("🎟️","Interested? It's on Klook (affiliate link):"),"expedia":("🏨","Looking for a room? Compare hotels on Expedia (affiliate link):"),
+         "agoda":("🏨","Looking for a room? It's on Agoda (affiliate link):"),"trip":("🏨","Looking for a room? It's on Trip.com (affiliate link):"),
+         "tp":("🎟️","Interested? You can book it here (affiliate link):")}
+def _fb_aff(guide, txt):
+    if not guide or "japanbystation.com/go/" in txt: return txt
+    raw=_fb_braw.get(guide)
+    if not raw:   # else the first TRACKED booking link on the guide page (Klook via tpx.lu first, then Expedia)
+        _gp=os.path.join(OUT,guide+".html")
+        if os.path.exists(_gp):
+            _hs=[re.search(r'href="([^"]+)"',_t).group(1) for _t in re.findall(r'<a [^>]*sponsored[^>]*>', open(_gp).read()) if 'href="' in _t]
+            raw=next((h for h in _hs if re.match(r'https://(klook\.tpx\.lu|tpx\.lu)/',h)),None) or next((h for h in _hs if h.startswith("https://expedia.com/affiliate/")),None)
+    if not raw: return txt
+    u=_gm2.golink_for(raw, guide, today)
+    if not u: return txt
+    mer=u.split("/go/",1)[1].split("/",1)[0]; ic,lab=_FB_MER.get(mer,("🎟️","Interested? You can book it here (affiliate link):"))
+    gl=SITE+"/"+guide+"?utm_source=facebook&utm_medium=social&utm_campaign=fb_post"
+    block=f"{ic} {lab}\n{u}"
+    if (SITE+"/"+guide) not in txt: block+=f"\n\n📖 We wrote it all up here:\n{gl}"
+    paras=txt.rstrip("\n").split("\n\n")
+    idx=next((i for i,pp in enumerate(paras) if "japanbystation.com/" in pp or pp.lstrip().startswith("Follow Japan by Station") or pp.lstrip().startswith("#")), len(paras))
+    return "\n\n".join(paras[:idx]+[block]+paras[idx:])+("\n" if txt.endswith("\n") else "")
+_fb=[]
+for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.path.join(SRC,"fbposts")) else []:
+    if _f.endswith(".json"):
+        _p=_json.load(open(os.path.join(SRC,"fbposts",_f)))
+        if _p.get("skip") or _p.get("rewrite"): continue  # Ling 24 Nov: retired posts (e.g. hotel/booking) stay on disk but never post
+        _fbtxt=re.sub(r'(https://japanbystation\.com/[A-Za-z0-9\-./]*)(?=[\s)\]]|$)', lambda m: m.group(1)+("&" if "?" in m.group(1) else "?")+"utm_source=facebook&utm_medium=social&utm_campaign=fb_post", _p["text"])  # Ling 25 Nov: tell FB visits apart
+        # Ling 18 Dec 20:07: every FB text post carries the related booking link (our /go/ link) before the website link.
+        _fbtxt=_fb_aff(_p.get("guide"), _fbtxt)
+        # Ling 3 Dec: after the title image, 3-5 more REAL photos of the place (taken from the guide page, already checked and credited)
+        _ex=[]; _cred=[]
+        _gp=os.path.join(OUT,(_p.get("guide") or "")+".html")
+        if _p.get("guide") and not _p.get("no_extra_photos") and os.path.exists(_gp):
+            _seen={str(_p.get("photo") or "")}
+            for _m in re.finditer(r'<figure class="photo(?: [^"]*)?"[^>]*>(.*?)</figure>', open(_gp).read(), flags=re.S):
+                _b=_m.group(1); _u=re.search(r'(?:srcset|src)="([^" ]+)', _b)
+                if not _u: continue
+                _u=_u.group(1)
+                if _u.startswith("/exitcards/") or _u.startswith("/carousels/"): continue
+                _pid=re.search(r'/photos/(\d+)/', _u)
+                _key=_pid.group(1) if _pid else _u
+                if _key in _seen: continue
+                _seen.add(_key)
+                if "pexels.com" in _u: _u=re.sub(r'\?.*$', '', _u)+"?auto=compress&cs=tinysrgb&w=1600"
+                elif not _u.startswith("http"): continue
+                _cap=re.search(r'<figcaption>(.*?)</figcaption>', _b, flags=re.S)
+                _cap=html.unescape(re.sub(r'<[^>]+>', '', _cap.group(1))).strip() if _cap else ""
+                _cm=re.search(r'Photo:\s*([^,]+),\s*(CC[^,]*|Public domain|CC0)', _cap)
+                if "wikimedia" in _u or "flickr" in _u:
+                    if not _cm: continue   # no credit we can repeat = don't use it
+                    _cred.append(f"{_cm.group(1).strip()} ({_cm.group(2).strip()})")
+                _ex.append({"url":_u, "caption":re.sub(r'\s*Photo:.*$', '', _cap).strip()})
+                if len(_ex)>=5: break
+            if _cred: _fbtxt+="\n\n📷 More photos: "+", ".join(_cred)+", via Wikimedia Commons; others Pexels"
+        _fb.append({"id":_p["id"],"order":_p.get("order",999),"guide":_p["guide"],"text":_fbtxt,"extra_photos":_ex,
+                    "photo_url":(SITE+"/"+_p["image"]) if _p.get("image") else f"https://images.pexels.com/photos/{_p['photo']}/pexels-photo-{_p['photo']}.jpeg?auto=compress&cs=tinysrgb&w=1600"})
+_fb.sort(key=lambda x:(x["order"],x["id"]))
+open(f"{OUT}/fb-queue.json","w").write(_json.dumps({"items":_fb},ensure_ascii=False,indent=1))
+# /go/ rows added while building fb-queue (alias links) must be in _redirects too
+_rp=os.path.join(OUT,"_redirects"); _have=open(_rp).read()
+_miss=[l for l in _gm.lines() if l.split(" ",1)[0]+" " not in _have]
+if _miss: open(_rp,"a").write("\n".join(_miss)+"\n")

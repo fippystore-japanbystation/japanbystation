@@ -50,5 +50,25 @@ def golinks(urls_with_guide, today):
     if added:
         w = csv.DictWriter(open(path, "w", newline=""), fieldnames=FIELDS); w.writeheader(); w.writerows(rows)
     return out
+def golink_for(url, guide, today):
+    """/go/ link named after THIS guide (so a shared tracking URL never shows another page's name).
+    Reuses a row with the same slug + URL; otherwise adds an alias row. Never renames rows."""
+    path = os.path.join(HERE, "links.csv")
+    rows = list(csv.DictReader(open(path, newline="")))
+    host = re.match(r"https://([^/?#]+)", url); a = AUTO.get(host.group(1)) if host else None
+    if not a:
+        r = next((r for r in rows if r["tracking_url"] == url and r["status"] == "active"), None)
+        return "https://japanbystation.com/go/" + r["slug"] if r else None
+    base = guide if len(guide) <= 40 else guide[:41].rsplit("-", 1)[0]
+    slugs = {r["slug"]: r for r in rows}
+    slug, n = f"{a[0]}/{base}", 2
+    while slug in slugs and slugs[slug]["tracking_url"] != url: slug, n = f"{a[0]}/{base}-{n}", n + 1
+    if slug not in slugs:
+        r = dict.fromkeys(FIELDS, ""); r.update(slug=slug, merchant=a[1], network=a[2], item="Booking link for " + guide,
+            tracking_url=url, sid="in link", created=today, status="active", notes="auto alias (named after its own guide)")
+        rows.append(r)
+        w = csv.DictWriter(open(path, "w", newline=""), fieldnames=FIELDS); w.writeheader(); w.writerows(rows)
+    elif slugs[slug]["status"] != "active": return None
+    return "https://japanbystation.com/go/" + slug
 if __name__ == "__main__":
     print("\n".join(lines()) or "(no active links)")

@@ -1071,3 +1071,12 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - The DM for these sends the planning page with the plan for the length they care about, then the hotel/day-trip booking line (/go/ links).
 - No teasers ("best one last"), no withholding the 3 points.
 - Ling 18 Dec 18:40: agreed. The 3 points keep giving full value; the website carries the more practical detail. Run the test, monitor 3–5 days, then Claude decides alone ("你自己做。我不再干涉"). Decision check scheduled for 22 Dec 20:07 MYT.
+
+## FB TEXT POSTS CARRY A BOOKING LINK (Ling 18 Dec 20:07) — overrides "no affiliate links in FB posts"
+- Ling: FB posts are starting to get views, and Facebook allows links, so every FB text post gets the related booking link.
+- Placement: before the website link. First "Interested? It's on Klook (affiliate link):" plus our /go/ link (hotels: "Looking for a room? Compare hotels on Expedia (affiliate link):"), then "📖 We wrote it all up here:" plus the guide link, if the post doesn't already have one.
+- Done in build.py (_fb_aff, at the end of the build, so the Expedia/mid-article links are already in the pages).
+- Source of the link: the guide's DM booking line (keywords.json). Otherwise the first tracked booking link on the guide page (klook.tpx.lu / tpx.lu first, then expedia.com/affiliate). Plain www.klook.com links are NOT tracked outside our site, so they are never used.
+- Each post's /go/ link is named after its own guide (golink_for alias rows), never another page's name.
+- 18 Dec: 116 of 162 queued posts got a link. No link for posts whose guide has no tracked booking link (news, depachika, some food) — no forced or unrelated links.
+- Instagram captions and Reels still carry NO affiliate links.
