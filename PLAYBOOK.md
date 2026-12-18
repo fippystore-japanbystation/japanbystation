@@ -1017,6 +1017,6 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 ## DM HOTEL LINKS (Ling 18 Dec 10:00)
 - Links must not look strange or suspicious. Use either a direct partner link on the brand's own domain or one short link.
 - Hotels in DMs: first choice is the Trip.com direct link (trip.com/...Allianceid=11688076), which shows the hotel's own page on trip.com. Agoda via CJ (kqzyfj/anrdoezrs) only through TinyURL, and only when Trip.com doesn't have the hotel.
-- If Ling joins Agoda's own partner program later (agoda.com link with cid), that replaces the CJ link.
+- Agoda has no separate direct program any more: partners.agoda.com sign-up now sends affiliates to CJ (checked 18 Dec). CJ is the only Agoda route, so always shorten it with TinyURL.
 - Send the hotel link in the first reply, before they have booked. Most missed commissions are people who had already booked.
 - Every DM link carries its own sid/tag so a booking can be traced to that DM.
