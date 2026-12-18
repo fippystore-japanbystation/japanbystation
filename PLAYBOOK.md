@@ -995,3 +995,11 @@ page after Our Take, then the "Rather book it?" box, then opening info. 147 of 1
 GA: discover_deep_guide (link to the guide), discover_affiliate_click from:"place_deep", affiliate_click block "discover_deep".
 New places from the daily Discover task get it automatically (make_beta runs pl_build). A place with no guide section
 naming it gets nothing: give it a proper guide section, never filler text.
+
+Update 18 Dec 08:58 (Ling: "先 describe… 两段 summary… 然后才说 how to do it, what is like… 中间就是有这个 Klook… 全部都这样改"):
+place page order is now: About <place> (2 short paragraphs we write: what it is / what you do, then the 2-3 key
+points: price, when, how long, how to get there) → What it's like (guide section) → Klook "Rather book it?" box →
+How to do it (guide section) → full-guide link. Summaries live in proto-discovery/summaries/*.json ({id: [p1, p2]}),
+written only from our guide text and widely known basics; no invented prices or claims. All 151 non-food places have
+one (18 Dec). EVERY NEW non-food place needs a 2-paragraph summary added there by the task that adds the place.
+SUM_ONLY in pl_build.py = places where the best guide match is just a passing mention (show the summary alone).

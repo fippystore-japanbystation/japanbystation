@@ -98,7 +98,18 @@ HOWRX = re.compile(r'getting there|get there|how to get|on your own|by tour|tour
 
 GT = {k: v.get("t", "") for k, v in D.get("guides", {}).items()}
 STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hakodate", "asahikawa", "furano", "kobe", "nara", "fukuoka", "museum", "garden", "tower", "festival", "night", "lights", "station", "winter", "park", "temple", "shrine", "market"}
+# Hand-picked sections where the automatic pick lands on a page about something else (18 Dec).
+OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan")}
+# Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
+SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
+            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}
 def build(p):
+    if p["id"] in SUM_ONLY: return None
+    if p["id"] in OVR:
+        g, a1, a2 = OVR[p["id"]]; S = {s["a"]: s for s in sections(g)}
+        out = {"about": {"g": g, "a": a1, "t": S[a1]["t"], "html": clean(S[a1]["html"], keep_fig=1)}}
+        if a2 in S: out["how"] = {"g": g, "a": a2, "t": S[a2]["t"], "html": clean(S[a2]["html"])}
+        return out
     ns = names(p)
     toks = [w for w in re.findall(r"[A-Za-z]{5,}", p["n"]) if w.lower() not in STOP]
     own = p["ty"] != "food" and hits(GT.get(p["g"], ""), ns) > 0
@@ -140,16 +151,24 @@ def build(p):
         if how: out["how"] = how
     return out
 
+# Ling 18 Dec 08:58: two short paragraphs that DESCRIBE the activity first (what it is, what you do, the 2-3 key points),
+# then What it's like / How to do it, with the Klook box in the middle. Written from the guide text: summaries/*.json.
+SUM = {}
+for _f in sorted(os.listdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "summaries"))):
+    if _f.endswith(".json"): SUM.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "summaries", _f))))
 n = 0; empty = []; tot = 0
 for p in D["places"]:
     if p.get("kind") == "station": continue
     r = build(p)
+    if p["id"] in SUM:
+        r = r or {}
+        r["sum"] = SUM[p["id"]]
     fn = os.path.join(OUT, p["id"] + ".json")
     if not r:
         empty.append(p["id"])
         if os.path.exists(fn): os.remove(fn)
         continue
     json.dump(r, open(fn, "w"), ensure_ascii=False)
-    n += 1; tot += words(r["about"]["html"]) + words(r.get("how", {}).get("html", ""))
+    n += 1; tot += words(r.get("about", {}).get("html", "")) + words(r.get("how", {}).get("html", ""))
 print(f"pl_build: {n} places with a full write-up, avg {tot // max(n, 1)} words; {len(empty)} without")
 if "-v" in sys.argv: print("without:", empty[:40])

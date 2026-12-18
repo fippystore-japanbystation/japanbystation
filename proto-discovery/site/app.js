@@ -401,7 +401,7 @@ function place(id) {
   ${(p.hl || []).length ? `<ul class="hl">${p.hl.map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
   ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
   <div id="pdeep" class="pdeep" data-id="${esc(id)}"></div>
-  ${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.g], "Rather book it?", "place")}
+  <div id="pbook">${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.g], "Rather book it?", "place")}</div>
   ${availBlock(p)}
   <div class="grp">Read it in our guides</div>
   ${G.start.length ? `<div class="sub2">Start here</div><div class="glist">${G.start.map(m => glink(...m)).join("")}</div>` : ""}
@@ -427,17 +427,20 @@ function place(id) {
   deepLoad(p);
 }
 // Full write-up from our guides (Ling 18 Dec: one line is not enough to explain the place; use the guide standard)
-const DEEPV = "1";
+const DEEPV = "2";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
     const el2 = document.getElementById("pdeep"); if (!r || !el2 || el2.dataset.id !== p.id) return;
     const ttl = t => esc(String(t || "").replace(/^\s*\d+\s*[·.)-]\s*/, ""));
     const part = (x, h) => x ? `<h2 class="dh">${h}</h2>${x.t ? `<div class="dsub">${ttl(x.t)}</div>` : ""}<div class="dbody">${x.html.replace(/<table/g, '<div class="tw"><table').replace(/<\/table>/g, "</table></div>")}</div>` : "";
-    const src = r.about.g;
-    el2.innerHTML = part(r.about, "What it's like") + part(r.how, "How to do it") +
-      `<a class="dsrc" href="${gurl(src, r.about.a)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${src}'})">Read the full guide: ${esc(shortT(src))} ${SV(IC.arrow, 13)}</a>`;
-    el2.querySelectorAll('a[rel~="sponsored"]').forEach(a => a.addEventListener("click", () => ev("discover_affiliate_click", { partner: partnerOf(a.href), guide: src, from: "place_deep" })));
+    const src = (r.about || r.how || {}).g || p.g;
+    const sum = (r.sum || []).length ? `<h2 class="dh">About ${esc(p.n)}</h2><div class="dbody dsum">${r.sum.map(t => `<p>${esc(t)}</p>`).join("")}</div>` : "";
+    const bk = p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.g], "Rather book it?", "place_mid");
+    const sb = document.getElementById("pbook"); if (bk && sb) sb.remove();
+    el2.innerHTML = sum + part(r.about, "What it's like") + bk + part(r.how, "How to do it") +
+      (r.about || r.how ? `<a class="dsrc" href="${gurl(src, (r.about || r.how).a)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${src}'})">Read the full guide: ${esc(shortT(src))} ${SV(IC.arrow, 13)}</a>` : "");
+    el2.querySelectorAll('.dbody a[rel~="sponsored"]').forEach(a => a.addEventListener("click", () => ev("discover_affiliate_click", { partner: partnerOf(a.href), guide: src, from: "place_deep" })));
   }).catch(() => {});
 }
 
