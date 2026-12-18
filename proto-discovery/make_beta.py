@@ -6,6 +6,8 @@ SRC = "/home/claude/proto/site"; DST = sys.argv[1] if len(sys.argv) > 1 else "/h
 os.makedirs(DST, exist_ok=True)
 for f in ("app.js", "app.css", "data.json", "report.json", "content_report.json"): shutil.copy(os.path.join(SRC, f), os.path.join(DST, f))
 shutil.copytree(os.path.join(SRC, "img"), os.path.join(DST, "img"), dirs_exist_ok=True)
+import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pl_build.py")], check=True)   # 18 Dec: full write-ups
+shutil.copytree(os.path.join(SRC, "pl"), os.path.join(DST, "pl"), dirs_exist_ok=True)
 h = open(os.path.join(SRC, "index.html")).read()
 h = h.replace('<meta name="robots" content="noindex, nofollow">', '<meta name="robots" content="noindex, follow">\n<meta name="description" content="Beta: explore Hokkaido, Osaka and Tokyo on a map. Search places, food and day plans from our checked guides, with opening info for your dates.">')
 h = re.sub(r"<title>.*?</title>", "<title>Discover Japan (Beta) · Japan by Station</title>", h)

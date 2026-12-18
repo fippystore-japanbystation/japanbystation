@@ -983,3 +983,15 @@ plus a second, different offer about 2/3 down on guides with 5+ sections. Offers
 hotels/eSIM later; where-to-stay pages keep hotels first), else from the page's own affiliate lines. Pages that already
 have a booking link in the first half are skipped. The end "Ready to book?" box stays. No urgency wording.
 GA: affiliate_click block = "mid_card". Compare mid_card vs bottom_box clicks in the 7-day check (24 Dec).
+
+
+## DISCOVER PLACE PAGES: FULL WRITE-UP (Ling 18 Dec 08:45)
+Ling: "most of the attraction 文字太短 根本无法形容活动 … 以这个post作为标准 (asahiyama-zoo-in-winter-from-sapporo#h-pond) … 说明一下这个配套，拿两三个重点说".
+Now: proto pl_build.py (run by make_beta.py) writes site/discover/pl/<id>.json for each place: "What it's like" = the guide
+section that is really about the place (long list sections cut to the part about it; food = only the lines naming the
+restaurant, min 45 words), and for things to do "How to do it" = the same guide's getting-there / tour-or-not / day-plan
+section. Our own guide text, unchanged except extra photos and classes removed, so facts stay checked. Shown on the place
+page after Our Take, then the "Rather book it?" box, then opening info. 147 of 151 non-food places have it (18 Dec).
+GA: discover_deep_guide (link to the guide), discover_affiliate_click from:"place_deep", affiliate_click block "discover_deep".
+New places from the daily Discover task get it automatically (make_beta runs pl_build). A place with no guide section
+naming it gets nothing: give it a proper guide section, never filler text.

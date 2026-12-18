@@ -1,0 +1,155 @@
+# Discover place pages: the full write-up from our guides (Ling 18 Dec 08:45: "most of the attraction 文字太短 根本无法形容活动 …
+# 以这个post作为标准 (asahiyama-zoo-in-winter-from-sapporo#h-pond)… 说明一下这个配套，拿两三个重点说").
+# For every place this writes site/pl/<id>.json with:
+#   about: the guide section that is really about the place (or, for long list sections, only the part about it)
+#   how:   for things to do (not food/stations/stays), the section of the same guide on getting there / tour or not / the day plan
+# The text is our own guide text, unchanged apart from removing extra photos, so every fact stays checked.
+# The app loads the file when the place page opens (keeps data.json small). Run after build_data.py; make_beta.py runs it.
+import json, os, re, html, sys
+SRC = os.environ.get("JBS_GUIDES", "/home/claude/jbs-studio/site/guides")
+SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
+OUT = os.path.join(SITE, "pl")
+D = json.load(open(os.path.join(SITE, "data.json")))
+os.makedirs(OUT, exist_ok=True)
+_cache = {}
+
+def sections(slug):
+    if slug in _cache: return _cache[slug]
+    f = os.path.join(SRC, slug + ".html")
+    res = []
+    if os.path.exists(f):
+        b = open(f).read()
+        for m in re.finditer(r'<section\b[^>]*aria-labelledby="(h-[\w-]+)"[^>]*>(.*?)</section>', b, re.S):
+            a, body = m.group(1), m.group(2)
+            if a in ("h-faq", "h-more", "h-sources"): continue
+            h = re.search(r'<h2[^>]*>(.*?)</h2>', body, re.S)
+            title = html.unescape(re.sub(r'<[^>]+>', '', h.group(1))).strip() if h else ""
+            inner = body[h.end():] if h else body
+            res.append({"a": a, "t": title, "html": inner})
+    _cache[slug] = res
+    return res
+
+def words(s): return len(re.sub(r'<[^>]+>', ' ', s).split())
+def names(p):
+    ns = {p["n"]} | set(p.get("al") or [])
+    ns |= {re.sub(r'\s*\(.*?\)', '', n).strip() for n in list(ns)}
+    ns |= {re.sub(r'^(Otaru|Sapporo|Osaka|Tokyo|Kyoto|Hakodate|Asahikawa|Furano|Biei)\s+', '', n) for n in list(ns)}
+    return [n for n in ns if len(n) >= 4]
+def hits(s, ns):
+    t = html.unescape(re.sub(r'<[^>]+>', ' ', s)).lower()
+    return sum(t.count(n.lower()) for n in ns)
+
+BLOCK = re.compile(r'(<(p|ul|ol|table|h3|figure|div|blockquote)\b[^>]*>.*?</\2>)', re.S)
+def blocks(s): return [m.group(1) for m in BLOCK.finditer(s)]
+
+def clean(s, keep_fig=0):
+    out, figs = [], 0
+    for bl in blocks(s):
+        if bl.startswith("<figure"):
+            if figs >= keep_fig: continue
+            figs += 1
+        if 'class="midbook' in bl or 'class="howbook' in bl: continue
+        out.append(bl)
+    s = "\n".join(out)
+    s = re.sub(r'href="/(?!/)', 'href="https://japanbystation.com/', s)
+    s = re.sub(r'href="(?!https?:|#|mailto:)([\w-]+)(\.html)?(#[\w-]+)?"', lambda m: f'href="https://japanbystation.com/{m.group(1)}{m.group(3) or ""}"', s)
+    s = re.sub(r'<a (?![^>]*target=)', '<a target="_blank" ', s)
+    s = re.sub(r'src="pexels:(\d+):(\d+)"', lambda m: f'src="https://images.pexels.com/photos/{m.group(1)}/pexels-photo-{m.group(1)}.jpeg?auto=compress&cs=tinysrgb&w={min(int(m.group(2)),900)}"', s)
+    s = re.sub(r'src="(?!https?:)/?([^"]+)"', r'src="https://japanbystation.com/\1"', s)
+    s = re.sub(r'\s(id|style|onclick|class)="[^"]*"', '', s)
+    return s
+
+def focus(sec, ns, maxw=380):
+    """A long list section: keep the intro paragraph + the sub-heading and blocks about this place."""
+    bl = blocks(sec["html"])
+    if words(sec["html"]) <= maxw: return sec["html"]
+    idx = [i for i, b in enumerate(bl) if hits(b, ns)]
+    if not idx: return None
+    keep = set()
+    first = idx[0]
+    h3 = max([i for i in range(first + 1) if bl[i].startswith("<h3")] or [-1])
+    if h3 >= 0:
+        keep.add(h3)
+        j = h3 + 1
+        while j < len(bl) and not bl[j].startswith("<h3") and words("".join(bl[k] for k in keep)) < maxw:
+            keep.add(j); j += 1
+    else:
+        if bl and bl[0].startswith("<p") and 0 not in idx and words(bl[0]) < 90: keep.add(0)
+        for i in idx[:3]:
+            keep.add(i)
+            if i + 1 < len(bl) and not bl[i + 1].startswith(("<h3", "<figure")) and words("".join(bl[k] for k in keep)) < maxw * 0.8: keep.add(i + 1)
+    return "\n".join(bl[i] for i in sorted(keep))
+
+def food_focus(sec, ns):
+    out = []
+    for b in blocks(sec["html"]):
+        if b.startswith(("<ul", "<ol")):
+            lis = [m.group(0) for m in re.finditer(r'<li\b[^>]*>.*?</li>', b, re.S) if hits(m.group(0), ns)]
+            if lis: out.append("<ul>" + "".join(lis) + "</ul>")
+        elif b.startswith(("<p", "<h3", "<div", "<blockquote")) and hits(b, ns):
+            out.append(b)
+        elif b.startswith("<table") and hits(b, ns):
+            rows = [m.group(0) for m in re.finditer(r'<tr\b[^>]*>.*?</tr>', b, re.S)]
+            keep = rows[:1] + [r for r in rows[1:] if hits(r, ns)]
+            out.append("<table>" + "".join(keep) + "</table>")
+    return "\n".join(out) or None
+
+HOWRX = re.compile(r'getting there|get there|how to get|on your own|by tour|tour or|day tour|tour,|or a tour|one night|day trip|half a day|which way|ways|plan the day|the day|by train|by bus|without a car|book', re.I)
+
+GT = {k: v.get("t", "") for k, v in D.get("guides", {}).items()}
+STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hakodate", "asahikawa", "furano", "kobe", "nara", "fukuoka", "museum", "garden", "tower", "festival", "night", "lights", "station", "winter", "park", "temple", "shrine", "market"}
+def build(p):
+    ns = names(p)
+    toks = [w for w in re.findall(r"[A-Za-z]{5,}", p["n"]) if w.lower() not in STOP]
+    own = p["ty"] != "food" and (hits(GT.get(p["g"], ""), ns) > 0 or any(t.lower() in GT.get(p["g"], "").lower() for t in toks))
+    cands = []
+    seen = set()
+    order = [(p["g"], "")] + [(m[0], m[1]) for m in p.get("mentions", [])]
+    for gi, (g, a) in enumerate(order):
+        for s in sections(g):
+            k = (g, s["a"])
+            if k in seen: continue
+            seen.add(k)
+            if s["a"] in ("h-book", "h-one") and s["a"] != a: continue
+            n = hits(s["html"], ns); inh = hits(s["t"], ns)
+            if own and g == p["g"]:
+                n += hits(s["html"], toks) // 2; inh += 1 if hits(s["t"], toks) else 0
+            if not n and not inh: continue
+            sc = n + 4 * inh + ((8 if own else 3) if g == p["g"] else 0) + (2 if a and a == s["a"] else 0) - (2 if words(s["html"]) > 900 else 0)
+            cands.append((sc, g, s))
+    if not cands: return None
+    cands.sort(key=lambda x: -x[0])
+    body = None
+    for sc, g, s in cands[:4]:
+        if not hits(s["html"] + s["t"], ns) and not (own and g == p["g"]): continue
+        body = food_focus(s, ns) if (p["ty"] == "food" or p.get("kind") == "foodgroup") else focus(s, ns)
+        if body and words(body) >= (45 if p["ty"] == "food" else 25): break
+        body = None
+    if not body: return None
+    out = {"about": {"g": g, "a": s["a"], "t": s["t"], "html": clean(body, keep_fig=1)}}
+    if p["ty"] not in ("food",) and p.get("kind") not in ("station", "stay", "foodgroup"):
+        how = None
+        for s2 in sections(g):
+            if s2["a"] == s["a"] or not HOWRX.search(s2["t"]): continue
+            w = words(s2["html"])
+            if w < 40: continue
+            hb = s2["html"] if w <= 520 else focus(s2, ns, 420)
+            if not hb: continue
+            how = {"g": g, "a": s2["a"], "t": s2["t"], "html": clean(hb, keep_fig=0)}
+            break
+        if how: out["how"] = how
+    return out
+
+n = 0; empty = []; tot = 0
+for p in D["places"]:
+    if p.get("kind") == "station": continue
+    r = build(p)
+    fn = os.path.join(OUT, p["id"] + ".json")
+    if not r:
+        empty.append(p["id"])
+        if os.path.exists(fn): os.remove(fn)
+        continue
+    json.dump(r, open(fn, "w"), ensure_ascii=False)
+    n += 1; tot += words(r["about"]["html"]) + words(r.get("how", {}).get("html", ""))
+print(f"pl_build: {n} places with a full write-up, avg {tot // max(n, 1)} words; {len(empty)} without")
+if "-v" in sys.argv: print("without:", empty[:40])
