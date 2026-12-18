@@ -1289,6 +1289,13 @@
     "What's in it: South or North exit? Which way for Odori, the airport train and the buses, plus lockers, food and a saveable exit card."
    ]
   },
+  "book": {
+   "text": "If you're a family or a group with big bags: there's a private van between New Chitose Airport and your Sapporo hotel door, booked ahead. Pick \"Airport pick-up\" or \"Airport drop-off\" when you book. It's on Klook here if it helps:",
+   "lines": [
+    "If you're a family or a group with big bags: there's a private van between New Chitose Airport and your Sapporo hotel door, booked ahead. Pick \"Airport pick-up\" or \"Airport drop-off\" when you book. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/new-chitose-airport-to-sapporo"
+  },
   "dm": {
    "short": "Sapporo Station exits",
    "pick": "use the underground Chi-Ka-Ho walkway to Odori, no ice and no snow.",

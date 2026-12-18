@@ -146,7 +146,8 @@ const MAP = {
 "expedia/umikaji-terrace-from-naha-airport": "https://expedia.com/affiliate/obzguVm",
 "expedia/nara-in-winter-2026-2027": "https://expedia.com/affiliate/wlYboth",
 "expedia/naha-okinawa-in-winter": "https://expedia.com/affiliate/obzguVm",
-"expedia/fukuoka-yatai-how-they-work": "https://expedia.com/affiliate/D3ZV3T3"
+"expedia/fukuoka-yatai-how-they-work": "https://expedia.com/affiliate/D3ZV3T3",
+"klook/sapporo-station-which-exit": "https://klook.tpx.lu/AoS4YEPb"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
