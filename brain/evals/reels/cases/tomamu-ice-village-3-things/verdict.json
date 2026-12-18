@@ -1,0 +1,20 @@
+{
+ "slug": "tomamu-ice-village-3-things",
+ "spec": "reel/specs/tomamu-ice-village-3-things.json",
+ "video": "reel/out/tomamu-ice-village-3-things.mp4",
+ "why_in_set": "v3 run 18 Dec ~16:30 MYT: list format, Tomamu Ice Village (self-review MAKE NEXT #1, opens 20 Dec). Page adds day-trip vs one-night cost table, airport route, what's inside (ice restaurant, kids' maze, rink), Furano has no rail link, ice afternoon tea.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Tomamu ice-dome hallway, resort towers, Tomamu Station, Ozora express at Tomamu, Risonare sign; Pexels ice festival / ice glass / igloo / fireworks clips illustrative, labelled in the caption; motion-blurred segment replaced"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "snowtomamu.jp ice village page read 18 Dec (dates, 17:00-22:00, ¥600, guest rule, ¥1,500 drinks, ice church 20 Jan, ice hotel ¥28,000); train sample + no ticket office from the guide's sources (official access page, Yahoo! Transit). Unconfirmed 'fireworks every night' left out"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds at a distance only, no faces up close, no minors"
+  }
+ }
+}

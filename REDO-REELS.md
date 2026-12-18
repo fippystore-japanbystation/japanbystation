@@ -417,3 +417,8 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
   - Lake Shikotsu Ice Festival: repeats the weekday-price/bus/16:30-lights angle of snow-festival-too-busy-3-others (waiting).
   - Hakodate Morning Market: Commons photos are good, but no moving video of Hakodate for the hook (41158180 is a Swedish city).
   - teamLab Planets or Borderless: Pexels teamLab clips are unverified (location unknown), Tokyo topic, TEAMLAB has no DM line.
+
+- 18 Dec ~17:00 MYT (Reels v3 run, buffer 10 → aimed for 4, made 2): DROPPED before scripting, footage too weak for quality —
+  (a) teamLab Planets or Borderless: Pexels only has Istanbul projection-art clips, nothing that shows teamLab; needs real licensed teamLab footage/photos (Commons) first.
+  (b) Sounkyo Ice Waterfall Festival: Commons has 2 festival photos (one 640 px), no video; also overlaps the waiting drift-ice Reel (Garinko + Sounkyo). Retry in early January with better imagery.
+  Also not made: Tomamu as a DAY TRIP (no tracked klook.tpx.lu link for the Tomamu shuttle; made it as a list Reel instead).

@@ -1,0 +1,20 @@
+{
+ "slug": "hakodate-morning-market-3-things",
+ "spec": "reel/specs/hakodate-morning-market-3-things.json",
+ "video": "reel/out/hakodate-morning-market-3-things.mp4",
+ "why_in_set": "v3 run 18 Dec ~16:30 MYT: food format, Hakodate Morning Market (self-review MAKE NEXT #3). Page adds which counters and prices (Bukkake, Umako to Yasube, Ikura-tei), lockers ¥300/¥500, airport bus 20 min, Ekini coupon, the squid monument, grilled-fish options.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Hakodate Asaichi photos (663highland, bryan..., OKJaguar squid pond, Donburi Yokocho gate, uni-ikura bowl); Pexels seafood bowl / crab / urchin / squid clips illustrative and labelled in the caption"
+  },
+  "J2 facts checked this run": {
+   "pass": true,
+   "why": "hakodate-asaichi.com/about (6:00 Jan-Apr, 5:00 May-Dec, to past 14:00) and asaichi-ekini.com union + ikatsuri (pond 7:00-14:00, spear squid) read 18 Dec; Chamu ¥2,100 from the Donburi Yokocho shop page via the guide (13 Dec)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "squid-pond photo: one adult side-on, others small in the background; no minors up close"
+  }
+ }
+}

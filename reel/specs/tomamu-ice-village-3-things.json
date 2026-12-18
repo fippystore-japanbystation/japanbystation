@@ -1,0 +1,211 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "list",
+ "slug": "tomamu-ice-village-3-things",
+ "keyword": "TOMAMU",
+ "guide": "tomamu-ice-village-2026-2027",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "after dark",
+  "reserved",
+  "free"
+ ],
+ "pronounce": [
+  "Tomamu",
+  "Sapporo",
+  "Risonare"
+ ],
+ "promise": "Tomamu Ice Village, three things: it only opens after dark (17:00–22:00 from 20 Dec, ¥600, ice-glass drinks from ¥1,500); by train it's a short visit (sample Sapporo 15:51 → 17:38, last back 20:20, ¥5,880 each way, all reserved, no ticket office at Tomamu); stay the night if you can (The Tower / Risonare guests enter free except some plans, ice church and ice hotel from 20 Jan, ¥28,000 per person).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Tomamu",
+   "Ice Village?",
+   "3 things"
+  ]
+ },
+ "cover": {
+  "title": "Tomamu|Ice Village?|[3 things]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "tm_v_palace.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tm_v_palace.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tomamu Ice Village? Three tips so you don't rush.",
+     "Tomamu Ice Village? 3 tips so you don't rush."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tm_dome.jpg"
+    ],
+    [
+     "tm_towers_night.jpg"
+    ],
+    [
+     "tm_v_glass.mp4"
+    ],
+    [
+     "tm_v_snowlamp.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it only opens after dark.",
+     "One: it only opens after dark."
+    ],
+    [
+     "From the twentieth of December, it's open five to ten pm, and entry is six hundred yen.",
+     "From 20 December, it's open 5 to 10 pm, and entry is ¥600."
+    ],
+    [
+     "There's an ice bar, with drinks served in a glass made of ice, from fifteen hundred yen.",
+     "There's an ice bar, with drinks served in a glass made of ice, from ¥1,500."
+    ],
+    [
+     "It's outdoors in the mountains at night, so dress for real cold.",
+     "It's outdoors in the mountains at night, so dress for real cold."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Only after dark",
+    "small": "5–10 pm, ¥600, from 20 Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tm_v_train.mp4"
+    ],
+    [
+     "tm_ozora.jpg"
+    ],
+    [
+     "tm_v_nighttrain.mp4"
+    ],
+    [
+     "tm_station.jpg"
+    ],
+    [
+     "tm_station2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: by train, it's a short visit.",
+     "Two: by train, it's a short visit."
+    ],
+    [
+     "A sample train leaves Sapporo at 3:51 and gets in at 5:38.",
+     "A sample train leaves Sapporo at 3:51 and gets in at 5:38."
+    ],
+    [
+     "The last one back leaves at 8:20, so you get about two and a half hours.",
+     "The last one back leaves at 8:20, so you get about 2½ hours."
+    ],
+    [
+     "Every seat is reserved, and Tomamu Station has no ticket office, so buy before you go.",
+     "Every seat is reserved, and Tomamu Station has no ticket office, so buy before you go."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "By train: 2½ hours",
+    "small": "¥5,880 each way, last train 8:20 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tm_towers_day.jpg"
+    ],
+    [
+     "tm_risonare.jpg"
+    ],
+    [
+     "tm_v_palace2.mp4"
+    ],
+    [
+     "tm_v_igloo.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: stay the night if you can.",
+     "Three: stay the night if you can."
+    ],
+    [
+     "Guests at The Tower and Risonare get in free, apart from some plans, and there's no train to watch.",
+     "Guests at The Tower and Risonare get in free, apart from some plans, and there's no train to watch."
+    ],
+    [
+     "From the twentieth of January, the ice church and the ice hotel open too.",
+     "From 20 January, the ice church and the ice hotel open too."
+    ],
+    [
+     "A night in the ice hotel is twenty-eight thousand yen per person.",
+     "A night in the ice hotel is ¥28,000 per person."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Stay the night",
+    "small": "free entry for resort guests"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tm_v_fireworks.mp4"
+    ],
+    [
+     "tm_v_snow.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tomamu Ice Village guide.",
+     "Comment DM for our full Tomamu Ice Village guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tomamu Ice Village? 3 tips so you don't rush ❄️🧊\nHokkaido this winter\n\n1️⃣ It only opens after dark\n20 Dec 2026 – 10 Mar 2027 (planned), 17:00–22:00, last entry 21:30. Entry ¥600 (age 7+). Ice bar drinks in a glass made of ice from ¥1,500.\n\n2️⃣ By train, it's a short visit\nSample timetable: Sapporo 15:51 → Tomamu 17:38, last train back 20:20 (Sapporo 22:05). About 2½ hours in the village, ¥5,880 each way. All seats reserved and Tomamu Station has no ticket office, so buy before you go.\n\n3️⃣ Stay the night if you can\nGuests at Tomamu The Tower and Risonare Tomamu get in free (some plans excluded). The ice church and ice hotel open from 20 January; the ice hotel is ¥28,000 per person per night.\n\nDomes open one by one as the ice allows, so early on not everything is ready.\n\n💬 Comment DM and we'll send you our full Tomamu Ice Village guide (day trip vs one night in numbers, the airport route, what's inside and what to do first).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos: k e i r (CC BY-SA 2.0), MIKI Yoshihito (CC BY 2.0), Masahiro TAKAGI (CC BY 2.0), 上島さくら (CC BY-SA 4.0), Beddington123 (CC BY-SA 4.0), via Flickr / Wikimedia Commons. 🎥 Video clips: Pexels (some ice festival clips are from other countries).\n\n#Tomamu #Hokkaido #HokkaidoWinter #JapanWinter #IceVillage"
+}

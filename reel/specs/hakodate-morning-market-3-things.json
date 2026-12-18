@@ -1,0 +1,210 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "food",
+ "slug": "hakodate-morning-market-3-things",
+ "keyword": "ASAICHI",
+ "guide": "hakodate-morning-market-breakfast",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "seven",
+  "squid",
+  "Donburi Yokocho"
+ ],
+ "pronounce": [
+  "Hakodate",
+  "Ekini",
+  "Donburi",
+  "Yokocho",
+  "Chamu"
+ ],
+ "promise": "Hakodate Morning Market, three things: come between 7 and 9 (opens 6:00 Jan–Apr, 5:00 in December, 1 min from JR Hakodate, some shops sell out, winds down after 14:00); catch your own squid at Ekini Market (7:00–14:00, cut into sashimi, day's market price, spear squid in winter); eat in Donburi Yokocho on the station side (three-topping bowl ¥2,100 at Chamu; pick shops with prices on the board).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Hakodate",
+   "Morning Market?",
+   "3 things"
+  ]
+ },
+ "cover": {
+  "title": "Hakodate|Morning Market?|[3 things]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sun",
+  "clip": "hk_v_bowl1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hk_v_bowl1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hakodate Morning Market? Three tips for the best breakfast.",
+     "Hakodate Morning Market? 3 tips for the best breakfast."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hk07.jpg"
+    ],
+    [
+     "hk01.jpg"
+    ],
+    [
+     "hk03.jpg"
+    ],
+    [
+     "hk_v_crab.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: come between seven and nine.",
+     "One: come between 7 and 9."
+    ],
+    [
+     "It opens at six from January, and it's a one-minute walk from Hakodate Station.",
+     "It opens at 6 from January, and it's a 1-minute walk from Hakodate Station."
+    ],
+    [
+     "By seven, the squid pond is open and the bowl counters are serving.",
+     "By 7, the squid pond is open and the bowl counters are serving."
+    ],
+    [
+     "Some shops sell out by late morning, and it winds down soon after two.",
+     "Some shops sell out by late morning, and it winds down soon after 2."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Come at 7–9 am",
+    "small": "opens 6:00, 1 min from the station"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hk_v_squid.mp4"
+    ],
+    [
+     "hksquid.jpg"
+    ],
+    [
+     "hk08.jpg"
+    ],
+    [
+     "hk09.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: catch your own squid.",
+     "Two: catch your own squid."
+    ],
+    [
+     "At Ekini Market, you fish a live squid out of the pond, from seven to two.",
+     "At Ekini Market, you fish a live squid out of the pond, from 7 to 2."
+    ],
+    [
+     "They cut it into sashimi right there, and you eat it on the spot.",
+     "They cut it into sashimi right there, and you eat it on the spot."
+    ],
+    [
+     "The price changes with the day's catch, so ask before you start.",
+     "The price changes with the day's catch, so ask before you start."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Catch your own squid",
+    "small": "Ekini Market, 7:00–14:00"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hk04.jpg"
+    ],
+    [
+     "hkbryan.jpg"
+    ],
+    [
+     "hk10.jpg"
+    ],
+    [
+     "hk05.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: eat in Donburi Yokocho.",
+     "Three: eat in Donburi Yokocho."
+    ],
+    [
+     "It's the covered row of seafood bowl shops, right on the station side.",
+     "It's the covered row of seafood bowl shops, right on the station side."
+    ],
+    [
+     "At Chamu, a bowl with sea urchin, salmon roe and crab is two thousand one hundred yen.",
+     "At Chamu, a bowl with sea urchin, salmon roe and crab is ¥2,100."
+    ],
+    [
+     "Pick shops with prices on the board, and skip anyone calling you in.",
+     "Pick shops with prices on the board, and skip anyone calling you in."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Donburi Yokocho",
+    "small": "3-topping bowl from ¥2,100"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hk_v_bowl2.mp4"
+    ],
+    [
+     "hk_v_urchin.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hakodate market guide.",
+     "Comment DM for our full Hakodate market guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hakodate Morning Market? 3 tips for the best breakfast 🦑🍚\nHokkaido this winter\n\n1️⃣ Come between 7 and 9\nOpen 6:00 to just after 14:00 from January to April (5:00 in December), each shop sets its own hours. About a minute on foot from JR Hakodate Station. By 7 the squid pond is open and the bowl counters are serving; some shops sell out by late morning.\n\n2️⃣ Catch your own squid\nEkini Market's pond, 7:00–14:00. You fish a live squid and it's cut into sashimi on the spot. Priced at the day's market rate; spear squid in winter.\n\n3️⃣ Eat in Donburi Yokocho\nThe covered row of seafood bowl shops on the station side. A three-topping bowl (sea urchin, salmon roe, crab) is ¥2,100 at Chamu. Pick shops with clear prices on the board.\n\nDon't eat raw fish? Grilled fish set meals are on most menus.\n\n💬 Comment DM and we'll send you our full Hakodate market guide (which counters we'd pick and what they cost, lockers for your suitcase, and the airport bus).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: 663highland (CC BY 2.5), OKJaguar (CC BY-SA 4.0), bryan... (CC BY-SA 2.0). 🎥 Video clips: Pexels (seafood clips not filmed in Hakodate).\n\n#Hakodate #Hokkaido #HokkaidoWinter #JapanFood #JapanWinter"
+}
