@@ -1074,7 +1074,7 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 
 ## FB TEXT POSTS CARRY A BOOKING LINK (Ling 18 Dec 20:07) — overrides "no affiliate links in FB posts"
 - Ling: FB posts are starting to get views, and Facebook allows links, so every FB text post gets the related booking link.
-- Placement: before the website link. First "Interested? It's on Klook (affiliate link):" plus our /go/ link (hotels: "Looking for a room? Compare hotels on Expedia (affiliate link):"), then "📖 We wrote it all up here:" plus the guide link, if the post doesn't already have one.
+- Placement (wording updated 20:26, see below): before the website link. First "Interested? It's on Klook (affiliate link):" plus our /go/ link (hotels: "Looking for a room? Compare hotels on Expedia (affiliate link):"), then "📖 We wrote it all up here:" plus the guide link, if the post doesn't already have one.
 - Done in build.py (_fb_aff, at the end of the build, so the Expedia/mid-article links are already in the pages).
 - Source of the link: the guide's DM booking line (keywords.json). Otherwise the first tracked booking link on the guide page (klook.tpx.lu / tpx.lu first, then expedia.com/affiliate). Plain www.klook.com links are NOT tracked outside our site, so they are never used.
 - Each post's /go/ link is named after its own guide (golink_for alias rows), never another page's name.
@@ -1085,3 +1085,4 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - Cloudflare Pages honoured only the first 100 lines of _redirects: /go/ rows from line 101 on answered 404 (found after the FB deploy).
 - Fix: build.py writes functions/go/[[path]].js at the end of the build, a fixed MAP from affiliate/links.csv (active rows). It sends a 302 to the full tracking URL, an unknown slug gets 404, and there is no open redirect. Free (Pages Functions, /go/* only).
 - The /go/ lines also stay in _redirects as a fallback. Never put new non-/go/ redirects after line 100 of _redirects; keep important ones near the top.
+- Ling 18 Dec 20:26 wording change: no "Interested? It's on Klook" and no "(affiliate link)". Activities use "Link to activity: 👉🏻 <link>"; hotels use "Book your stay directly at: 👉🏻 <link>". It stays one line, placed before the website link.

@@ -2062,9 +2062,8 @@ for _v in _kw.values():
     if isinstance(_v,dict) and _v.get("book"):
         _b=_v["book"]; _u=_b.get("url") or ((_b.get("opts") or [[None,None]])[0][1])
         if _u: _fb_braw.setdefault(_v["url"].rsplit("/",1)[-1], _go2raw.get(_u,_u))
-_FB_MER={"klook":("🎟️","Interested? It's on Klook (affiliate link):"),"expedia":("🏨","Looking for a room? Compare hotels on Expedia (affiliate link):"),
-         "agoda":("🏨","Looking for a room? It's on Agoda (affiliate link):"),"trip":("🏨","Looking for a room? It's on Trip.com (affiliate link):"),
-         "tp":("🎟️","Interested? You can book it here (affiliate link):")}
+_FB_MER={"klook":"Link to activity: 👉🏻","tp":"Link to activity: 👉🏻",   # Ling 18 Dec 20:26: plain lines, no "Interested?" / no "affiliate"
+         "expedia":"Book your stay directly at: 👉🏻","agoda":"Book your stay directly at: 👉🏻","trip":"Book your stay directly at: 👉🏻"}
 def _fb_aff(guide, txt):
     if not guide or "japanbystation.com/go/" in txt: return txt
     raw=_fb_braw.get(guide)
@@ -2076,9 +2075,9 @@ def _fb_aff(guide, txt):
     if not raw: return txt
     u=_gm2.golink_for(raw, guide, today)
     if not u: return txt
-    mer=u.split("/go/",1)[1].split("/",1)[0]; ic,lab=_FB_MER.get(mer,("🎟️","Interested? You can book it here (affiliate link):"))
+    mer=u.split("/go/",1)[1].split("/",1)[0]; lab=_FB_MER.get(mer,"Link to activity: 👉🏻")
     gl=SITE+"/"+guide+"?utm_source=facebook&utm_medium=social&utm_campaign=fb_post"
-    block=f"{ic} {lab}\n{u}"
+    block=f"{lab} {u}"
     if (SITE+"/"+guide) not in txt: block+=f"\n\n📖 We wrote it all up here:\n{gl}"
     paras=txt.rstrip("\n").split("\n\n")
     idx=next((i for i,pp in enumerate(paras) if "japanbystation.com/" in pp or pp.lstrip().startswith("Follow Japan by Station") or pp.lstrip().startswith("#")), len(paras))
