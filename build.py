@@ -1851,6 +1851,24 @@ for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and _REGC.get(_cityof.get(_v.get("url"),"")): _kw[_k]=dict(_v,region=_REGC[_cityof[_v["url"]]])
 for _k,_r in (("TOKYO","tokyo"),("HOKKAIDO","hokkaido"),("OSAKA","osaka")):
     if _k in _kw: _kw[_k]=dict(_kw[_k],region=_r,hub=1)
+# Ling 18 Dec 11:11: DM booking links go out as our own japanbystation.com/go/... links (trustworthy, one tap straight in).
+import importlib.util as _ilu2
+_gs2=_ilu2.spec_from_file_location("gen_redirects2",os.path.join(os.path.dirname(os.path.abspath(__file__)),"affiliate","gen_redirects.py")); _gm2=_ilu2.module_from_spec(_gs2); _gs2.loader.exec_module(_gm2)
+_bk={}
+for _v in _kw.values():
+    if not isinstance(_v,dict) or not _v.get("book"): continue
+    _b=_v["book"]; _gslug=_v["url"].rsplit("/",1)[-1]
+    for _u in [_b.get("url"),(_b.get("alt") or {}).get("url")]+[o[1] for o in _b.get("opts",[])]:
+        if _u: _bk[_u]=min(_bk.get(_u,_gslug),_gslug)
+_gomap=_gm2.golinks(_bk,today)
+def _gosub(_b):
+    _b=dict(_b)
+    if _b.get("url") in _gomap: _b["url"]=_gomap[_b["url"]]
+    if _b.get("alt"): _b["alt"]=dict(_b["alt"],url=_gomap.get(_b["alt"].get("url"),_b["alt"].get("url")))
+    if _b.get("opts"): _b["opts"]=[[o[0],_gomap.get(o[1],o[1])]+list(o[2:]) for o in _b["opts"]]
+    return _b
+for _k,_v in list(_kw.items()):
+    if isinstance(_v,dict) and _v.get("book"): _kw[_k]=dict(_v,book=_gosub(_v["book"]))
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
