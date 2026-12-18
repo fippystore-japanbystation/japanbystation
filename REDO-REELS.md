@@ -408,3 +408,12 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
 - ⚠ Pexels 31576431 (white train, green/yellow stripe, "ワンマン") is NOT a JR Hokkaido train: don't use it for Hokkaido. Pexels 35371254 / 35371232 / 31423548 polar bears + 35475496 leopard = other zoos, not used for Asahiyama.
 - Footage that worked: Commons "Jozankei Onsen, Sapporo, Hokkaido Prefecture; January 2018 (01–23)" by MIKI Yoshihito (CC BY 2.0), Lilac in snow by Takeshi Aida (54908716552), Hokuto interior by Avalokiteshvara01, polar bear under water + arctic fox at Asahiyama by 欅. thumb.wikimedia.org has 1920px and 3840px sizes; originals on upload.wikimedia.org = 429. Commons API: from a commons.wikimedia.org browser tab.
 - Left from MAKE NEXT: Tomamu Ice Village (footage?), teamLab Planets or Borderless (no DM link yet), Sapporo Station lockers, one new contrast.
+
+## 18 Dec ~10:00 MYT Reels v3 run (buffer 15 → 3 planned, 1 made)
+- Made: sapporo-station-suitcase-3-places (list, SAPPOROLOCKER), grader PASS, queued v3 after drift ice.
+- Not made (quality over volume):
+  - Tomamu Ice Village (daytrip): still no real licensed video of Tomamu (Pexels "tomamu" hits are an Armenian ski resort balloon + an unknown resort aerial), no Commons photos of the village, and TOMAMU has no tracked Klook DM line. Needs footage + a DM link first.
+  - Daimaru Sapporo food hall (food, DAIMARU): official Daimaru pages answer 403 from here, so the "sold only here" items and the Thursday 13:00 tuna show could not be re-checked this run.
+  - Lake Shikotsu Ice Festival: repeats the weekday-price/bus/16:30-lights angle of snow-festival-too-busy-3-others (waiting).
+  - Hakodate Morning Market: Commons photos are good, but no moving video of Hakodate for the hook (41158180 is a Swedish city).
+  - teamLab Planets or Borderless: Pexels teamLab clips are unverified (location unknown), Tokyo topic, TEAMLAB has no DM line.
