@@ -623,6 +623,102 @@ for _s,_rows in BOOK.items():
             _t,_n,_u=_rows[0]
             _b=_b[:_end]+f'<div class="wrap endbook"><a class="ctabook" href="{_u}" rel="sponsored noopener" target="_blank">{html.escape(_t)} →<small>{html.escape(_n)}</small></a><p class="ctanote">Booking through this link helps keep our guides free, at no extra cost to you.</p></div>'+_b[_end:]
         pages[_s]=(_h,_c,_b+_BOOK_CSS)
+# ---- MID-ARTICLE CTA (Ling 18 Dec 08:29: "看到价格这些了就穿插着 klook 活动 / CTA… 不然中间都没有CTA"):
+# 236 of 268 guides only had booking links at the very end. Each guide now gets a booking card right after the
+# section where the reader sees the prices (first table or ¥ figures), and a second one about two thirds down on
+# longer guides, with a different offer. Offers come from the page's BOOK rows, else from the page's own affiliate
+# lines. Pages that already have a booking link in the first half are left alone. No urgency wording.
+_MB_CSS=('<style>.midbook{max-width:640px;margin:22px auto 26px;background:#FFF8EC;border:2px solid #221D19;border-radius:18px;padding:14px 16px 12px;box-shadow:4px 4px 0 #F0806A}'
+ '.midbook small.l{display:block;font-weight:800;color:#C9553E;font-size:12px;letter-spacing:.05em;text-transform:uppercase}'
+ '.midbook b{display:block;font-size:18px!important;line-height:1.3;margin:4px 0 4px;color:#221D19}.midbook p{margin:0 0 10px!important;font-size:15px!important;line-height:1.45!important;color:#4a403a}'
+ '.midbook a.go{display:block;background:#C9553E;color:#fff!important;text-decoration:none!important;text-align:center;font-weight:800;font-size:16px;padding:12px 10px;border-radius:12px}'
+ '.midbook a.go::after{content:none!important;display:none!important}.midbook i{display:block;font-style:normal;font-size:11.5px;opacity:.65;text-align:center;margin-top:6px}</style>')
+def _mb_partner(t,u):
+    m=re.search(r'\bon ([A-Z][\w.]*(?: ?[A-Z][\w.]*)?)\s*$',t)
+    if m: return m.group(1)
+    for k,v in (("klook","Klook"),("tpx.lu","Klook"),("expedia","Expedia"),("agoda","Agoda"),("trip.com","Trip.com"),("jrpass","JRPass.com"),("airalo","Airalo"),("kkday","KKday"),("radicalstorage","Radical Storage"),("ecbo","ecbo cloak"),("welcomepickups","Welcome Pickups")):
+        if k in u.lower(): return v
+    return "the booking site"
+def _mb_kind(t):
+    tl=t.lower()
+    if re.search(r'esim|sim card|pocket wifi|wifi',tl): return "esim"
+    if re.search(r'tour|day trip|guided|cruise|excursion',tl): return "tour"
+    if re.search(r'\bhotels?\b|ryokans?|where to stay|\bstays? (in|near)|-hotel|hotel(%20|\+|/)',tl): return "hotel"
+    if re.search(r'rail pass|\bpass(es)?\b|shinkansen|train|skyliner|express|transfer|airport van|limousine|bus ticket|ferry',tl): return "move"
+    if re.search(r'buffet|dinner|lunch|restaurant|table|bbq|course|omakase|kaiseki',tl): return "food"
+    return "ticket"
+_MB_NOTE={"hotel":"Compare prices, locations and guest reviews before you book.","esim":"Set it up before you fly, so maps and train apps work the moment you land.",
+ "tour":"A guided option with the transport sorted, if you'd rather not plan this part yourself.","ticket":"Check prices, dates and what's included before you go.",
+ "food":"Check prices, times and what's included before you go.","move":"Check prices, times and what's included before you go."}
+_MB_RANK={"tour":0,"ticket":0,"food":0,"move":1,"hotel":2,"esim":3}
+_MB_LAB={"tour":"Prefer someone else to plan it?","food":"Book a table","ticket":"Book ahead","hotel":"Where to stay","move":"Getting there","esim":"Before you fly"}
+_MB_BTN={"hotel":"Check prices on {p} →","esim":"See plans on {p} →"}
+def _mb_offers(slug,b):
+    out=[]
+    for t,n,u in BOOK.get(slug,[]):
+        if "getyourguide" in u and not GYG_ON: continue
+        out.append((re.sub(r'\s+on [A-Z][\w.]*(?: ?[A-Z][\w.]*)?\s*$','',t),n,u,_mb_partner(t,u)))
+    if out: return out
+    for m in re.finditer(r'<(p|li)\b[^>]*>(.*?)</\1>',b,re.S):
+        blk=m.group(2)
+        if '<p' in blk or '<li' in blk: continue
+        for a in re.finditer(r'<a href="([^"]+)" rel="sponsored[^"]*"[^>]*>(.*?)</a>',blk,re.S):
+            at=html.unescape(re.sub(r'<[^>]+>','',a.group(2))).strip()
+            if at.endswith('→') or len(at)<8: continue        # hotel teaser lines without a name
+            u=html.unescape(a.group(1)); p=_mb_partner(at,u)
+            t=re.sub(r'\s+on [A-Z][\w.]*(?: ?[A-Z][\w.]*)?\s*$','',at); t=re.sub(r'^(a|an|the)\s+','',t,flags=re.I); t=t[:1].upper()+t[1:]
+            k=_mb_kind(at+" "+u); n=_MB_NOTE[k]
+            if blk.count('<a ')==1 and k not in ("esim","hotel"):
+                rest=html.unescape(re.sub(r'<[^>]+>','',blk)).strip()
+                rest=re.sub(r'^[^\w¥(]+','',rest).strip(" :—-")
+                if 30<=len(rest)<=200 and not re.search(r'\b(also check|see our|see the|here|below|above)\s*$',rest,re.I): n=rest if rest[-1:] in '.!?' else rest+'.'
+            out.append((t,n,u,p))
+    seen=set(); res=[]
+    for o in out:
+        if o[2] in seen: continue
+        seen.add(o[2]); res.append(o)
+    return res
+def _mb_card(o):
+    t,n,u,p=o; k=_mb_kind(t+" "+u)
+    btn=_MB_BTN.get(k,"See prices on {p} →").format(p=p)
+    return (f'<div class="wrap"><div class="midbook" data-kind="{k}"><small class="l">{_MB_LAB[k]}</small><b>{html.escape(t)}</b>'
+            +(f'<p>{html.escape(n)}</p>' if n else '')
+            +f'<a class="go" href="{html.escape(u)}" rel="sponsored noopener" target="_blank" data-partner="{_MB_PT.get(p,re.sub(r"[^a-z]","",p.lower()))}">{html.escape(btn)}</a>'
+            +'<i>Affiliate link: same price for you, and it helps keep these guides free.</i></div></div>')
+_MB_PT={"Klook":"klook","Expedia":"expedia","Agoda":"agoda","Trip.com":"tripcom","JRPass.com":"jrpass","Airalo":"esim","KKday":"kkday"}
+MIDBOOK_LOG=[]
+for _s in list(pages):
+    _h,_c,_b=pages[_s]
+    if 'class="midbook' in _b: continue
+    _sec=[mm.start() for mm in re.finditer(r'<section class="wrap sec"[^>]*aria-labelledby="h-(?!faq|more|one|book)',_b)]
+    if len(_sec)<3: continue
+    _ends=[_b.find(x) for x in ('aria-labelledby="h-book"','class="onemore','class="howbook','class="packcard','aria-labelledby="h-more"','aria-labelledby="h-faq"') if _b.find(x)>_sec[0]]
+    _endz=min(_ends) if _ends else _b.rfind('</main>')
+    _sec=[x for x in _sec if x<_endz]
+    if len(_sec)<3: continue
+    _aff=[mm.start() for mm in re.finditer(r'rel="sponsored',_b)]
+    _half=_sec[len(_sec)//2]
+    if any(_sec[0]<=a<_half for a in _aff): continue           # already has a booking link in the first half
+    _off=_mb_offers(_s,_b)
+    if not _off: continue
+    if not re.search(r'where-to-stay|hotel|ryokan|stay',_s): _off=sorted(_off,key=lambda o:_MB_RANK[_mb_kind(o[0]+" "+o[2])])
+    _main=[o for o in _off if _mb_kind(o[0]+" "+o[2])!="esim"] or _off
+    _bounds=_sec+[_endz]
+    def _secbody(i): return _b[_bounds[i]:_bounds[i+1]]
+    # slot A: after the first section showing prices
+    _ia=next((i for i in range(len(_sec)) if re.search(r'<table|¥\s?\d',_secbody(i))),1)
+    _ia=min(_ia,len(_sec)-2)
+    _slots=[(_ia,_main[0])]
+    if len(_sec)>=5:
+        _ib=max(_ia+2,round(len(_sec)*0.65))
+        _rest=[o for o in _off if o[2]!=_main[0][2]]
+        _rest=[o for o in _rest if _mb_kind(o[0]+" "+o[2])!="esim"] or _rest
+        if _ib<=len(_sec)-2 and _rest: _slots.append((_ib,_rest[0]))
+    for _i,_o in sorted(_slots,reverse=True):
+        _p=_bounds[_i+1]
+        _b=_b[:_p]+_mb_card(_o)+_b[_p:]
+    MIDBOOK_LOG.append((_s,len(_sec),[(i,o[0],o[3]) for i,o in _slots]))
+    pages[_s]=(_h,_c,_b+_MB_CSS)
 _HUNG={x["food"]+".html" for x in (_HST if "_HST" in dir() else [])}
 for _s,_m in list(GMETA.items()):
     if _s not in pages: continue
@@ -1864,7 +1960,7 @@ for _r,_d,_fs in os.walk(OUT):
 open(os.path.join(OUT, "_redirects"), "w").write("/discover/hokkaido/* /discover/#/dest/hokkaido 302\n/discover/hokkaido /discover/#/dest/hokkaido 302\n/discover/sapporo /discover/#/dest/sapporo 302\n/discover/otaru /discover/#/dest/otaru 302\n/discover/hakodate /discover/#/dest/hakodate 302\n/guides/:slug /:slug 301\n/guides/:slug.html /:slug.html 301\n/hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301\n/hakone-ropeway-closed-plan-b.html /gora-to-lake-ashi-bus-or-ropeway.html 301\n/park-hyatt-niseko-vs-hilton-niseko-village /park-hyatt-niseko-hanazono-ski-stay 301\n/park-hyatt-niseko-vs-hilton-niseko-village.html /park-hyatt-niseko-hanazono-ski-stay.html 301\n")
 
 # Google Analytics 4 (Ling, 24 Nov; property "Japan by Station", same Google account as Search Console) on every page
-_GA='<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>\n<script>try{if(/[?&]team=(1|0)/.test(location.search)){if(/team=1/.test(location.search))localStorage.setItem("jbs_team","1");else localStorage.removeItem("jbs_team")}if(localStorage.getItem("jbs_team"))window["ga-disable-G-G13XXKV55G"]=true}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:(function(){try{var k=document.querySelector(".kicker");return k?k.textContent.split("·")[0].trim():(location.pathname=="/"?"Home":"Other")}catch(e){return "Other"}})()});document.addEventListener("click",function(e){try{var a=e.target.closest("a");if(!a)return;var h=a.href||"";if(/klook|emrldtp|booking\\.com|agoda|airalo|saily|getyourguide|tp\\.st|travelpayouts|invl\\.me|kkday|tiqets|rakuten|trip\\.com|expedia/i.test(h)||/sponsored/.test(a.rel)){var bl=a.closest(".endbook")?"end_button":a.closest(".howbook.top")?"top_box":a.closest(".howbook")?"bottom_box":a.closest(".book3")?"home_book":a.closest(".card")?"card":"inline";var pt=a.getAttribute("data-partner")||(/klook|emrldtp/i.test(h)?"klook":/booking/i.test(h)?"booking":/agoda/i.test(h)?"agoda":/airalo|saily/i.test(h)?"esim":/kkday/i.test(h)?"kkday":/getyourguide/i.test(h)?"gyg":/tiqets/i.test(h)?"tiqets":/rakuten/i.test(h)?"rakuten":/trip\\.com/i.test(h)?"tripcom":/expedia/i.test(h)?"expedia":/jrpass/i.test(h)?"jrpass":"other");gtag("event","affiliate_click",{partner:pt,block:bl,link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host&&/^\\/plan\\//.test(a.pathname)){gtag("event","planner_open",{from_page:location.pathname,block:a.closest(".lbw")?"links_page":a.closest(".packcard")?"guide_card":"other",transport_type:"beacon"});return}if(a.host==location.host&&/^\\/shop\\//.test(a.pathname)){gtag("event","pack_click",{from_page:location.pathname,block:a.closest(".lbw")?"links_page":a.closest(".packcard")?"guide_card":"other",link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host){var b2=a.closest(".kgrid")?"keep_reading":a.closest(".kr-next")?"next_up":a.closest(".kr-chips")?"chips":a.closest(".crumbs")?"breadcrumb":a.closest(".nav")?"nav":a.closest(".city2")?"city_tile":a.closest(".quick-answer")?"quick_answer":a.closest("main")?"in_text":"";if(b2)gtag("event","next_step_click",{block:b2,link_text:(a.textContent||"").trim().slice(0,80)})}}catch(_){}},true);</script>'
+_GA='<script async src="https://www.googletagmanager.com/gtag/js?id=G-G13XXKV55G"></script>\n<script>try{if(/[?&]team=(1|0)/.test(location.search)){if(/team=1/.test(location.search))localStorage.setItem("jbs_team","1");else localStorage.removeItem("jbs_team")}if(localStorage.getItem("jbs_team"))window["ga-disable-G-G13XXKV55G"]=true}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G13XXKV55G",{content_group:(function(){try{var k=document.querySelector(".kicker");return k?k.textContent.split("·")[0].trim():(location.pathname=="/"?"Home":"Other")}catch(e){return "Other"}})()});document.addEventListener("click",function(e){try{var a=e.target.closest("a");if(!a)return;var h=a.href||"";if(/klook|emrldtp|booking\\.com|agoda|airalo|saily|getyourguide|tp\\.st|travelpayouts|invl\\.me|kkday|tiqets|rakuten|trip\\.com|expedia/i.test(h)||/sponsored/.test(a.rel)){var bl=a.closest(".midbook")?"mid_card":a.closest(".endbook")?"end_button":a.closest(".howbook.top")?"top_box":a.closest(".howbook")?"bottom_box":a.closest(".book3")?"home_book":a.closest(".card")?"card":"inline";var pt=a.getAttribute("data-partner")||(/klook|emrldtp/i.test(h)?"klook":/booking/i.test(h)?"booking":/agoda/i.test(h)?"agoda":/airalo|saily/i.test(h)?"esim":/kkday/i.test(h)?"kkday":/getyourguide/i.test(h)?"gyg":/tiqets/i.test(h)?"tiqets":/rakuten/i.test(h)?"rakuten":/trip\\.com/i.test(h)?"tripcom":/expedia/i.test(h)?"expedia":/jrpass/i.test(h)?"jrpass":"other");gtag("event","affiliate_click",{partner:pt,block:bl,link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host&&/^\\/plan\\//.test(a.pathname)){gtag("event","planner_open",{from_page:location.pathname,block:a.closest(".lbw")?"links_page":a.closest(".packcard")?"guide_card":"other",transport_type:"beacon"});return}if(a.host==location.host&&/^\\/shop\\//.test(a.pathname)){gtag("event","pack_click",{from_page:location.pathname,block:a.closest(".lbw")?"links_page":a.closest(".packcard")?"guide_card":"other",link_text:(a.textContent||"").trim().slice(0,80),transport_type:"beacon"});return}if(a.host==location.host){var b2=a.closest(".kgrid")?"keep_reading":a.closest(".kr-next")?"next_up":a.closest(".kr-chips")?"chips":a.closest(".crumbs")?"breadcrumb":a.closest(".nav")?"nav":a.closest(".city2")?"city_tile":a.closest(".quick-answer")?"quick_answer":a.closest("main")?"in_text":"";if(b2)gtag("event","next_step_click",{block:b2,link_text:(a.textContent||"").trim().slice(0,80)})}}catch(_){}},true);</script>'
 for _r,_d,_fs in os.walk(OUT):
     for _f in _fs:
         if _f.endswith(".html"):

@@ -973,3 +973,13 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - (Ling 18 Dec 00:09) Discover content is NOT only Osaka/Tokyo: Kyoto region first (daily task builds it on its first run), then 2 Osaka + 2 Tokyo + 2 Kyoto a day, ~twice a week a day-trip city (Nara, Kobe, Himeji, Hiroshima/Miyajima, Nikko, Kamakura, Hakone, Fuji Five Lakes); a standalone region (e.g. Fukuoka) when 20+ guide-backed places exist. 1–2 of the 6 a day are next-season prep (plum, sakura, spring events, early summer). Hokkaido Reels continue (formats.md mix 9 winter + 2 spring + 2 summer stays).
 
 ## DISCOVER CONTENT LOG
+
+
+## MID-ARTICLE BOOKING CARDS (Ling 18 Dec 08:29)
+Ling: "看到价格这些了就穿插着 klook 活动 / CTA … 不然中间都没有CTA。检查其他的中间是不是也有CTA hook".
+Audit before: 236 of 268 guides had booking links only at the very end (30 had one in the first half, 2 none).
+Now (build.py, block "MID-ARTICLE CTA"): a .midbook card right after the first section that shows prices (table or ¥),
+plus a second, different offer about 2/3 down on guides with 5+ sections. Offers come from BOOK rows (activities first,
+hotels/eSIM later; where-to-stay pages keep hotels first), else from the page's own affiliate lines. Pages that already
+have a booking link in the first half are skipped. The end "Ready to book?" box stays. No urgency wording.
+GA: affiliate_click block = "mid_card". Compare mid_card vs bottom_box clicks in the 7-day check (24 Dec).
