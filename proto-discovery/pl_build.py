@@ -156,6 +156,8 @@ def build(p):
 SUM = {}
 for _f in sorted(os.listdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "summaries"))):
     if _f.endswith(".json"): SUM.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "summaries", _f))))
+# Ling 18 Dec 09:13: 1-2 more good photos per place, between the paragraphs. photos.json = {id: [{u, a, c}]}, picked by eye.
+PH = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos.json"))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos.json")) else {}
 n = 0; empty = []; tot = 0
 for p in D["places"]:
     if p.get("kind") == "station": continue
@@ -163,6 +165,10 @@ for p in D["places"]:
     if p["id"] in SUM:
         r = r or {}
         r["sum"] = SUM[p["id"]]
+    if p["id"] in PH and r is not None:
+        _fn = lambda u: re.sub(r"^\d+px-", "", (u or "").split("?")[0].rstrip("/").split("/")[-1]).lower()
+        _seen = {_fn(p.get("img"))} | {_fn(u) for u in re.findall(r'src="([^"]+)"', (r.get("about") or {}).get("html", "") + (r.get("how") or {}).get("html", ""))}
+        r["ph"] = [x for x in PH[p["id"]] if _fn(x["u"]) not in _seen][:2]
     fn = os.path.join(OUT, p["id"] + ".json")
     if not r:
         empty.append(p["id"])

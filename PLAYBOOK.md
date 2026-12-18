@@ -1004,3 +1004,12 @@ How to do it (guide section) → full-guide link. Summaries live in proto-discov
 written only from our guide text and widely known basics; no invented prices or claims. All 151 non-food places have
 one (18 Dec). EVERY NEW non-food place needs a 2-paragraph summary added there by the task that adds the place.
 SUM_ONLY in pl_build.py = places where the best guide match is just a passing mention (show the summary alone).
+
+Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们做的是万年青的景点… 中间能够穿插一些照片，多1-2张… 比较漂亮的照片… 动物园那种就不用特地 elaborate"):
+- Summaries are now evergreen (proto-discovery/summaries/summaries.json): what the place is and why go; no event dates or
+  years in them (the guide sections below carry dates). Simple places (zoos, museums) stay short: what it is, who it suits, how long.
+- photos.json: 1-2 extra photos per place, picked by eye from Wikimedia Commons (CC BY / BY-SA / CC0 / PD only, credited
+  "Photo: <artist>, <licence>, via Wikimedia Commons"; events say "From an earlier year."). No identifiable children, no
+  brand/character IP shots, no wrong-city photos. Photo 1 sits between the two About paragraphs, photo 2 before the Klook
+  box. 134 places have them (18 Dec). The Commons API often 429s from the cloud: search it from the built-in browser
+  (commons.wikimedia.org tab, same-origin fetch), then fetch metadata by batched titles from the cloud.
