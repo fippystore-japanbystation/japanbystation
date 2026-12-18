@@ -1,0 +1,223 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "hook_type": "QUESTION → HOW THE DAY WORKS",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "format": "daytrip",
+ "slug": "teine-ski-day-from-sapporo",
+ "keyword": "SKI",
+ "guide": "sapporo-teine-ski-snowboard-or-sled",
+ "emph": [
+  "40 minutes",
+  "moving walkway",
+  "Snow Land",
+  "morning"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Teine",
+  "Hokkaido"
+ ],
+ "promise": "A ski day at Sapporo Teine from Sapporo (guide sapporo-teine-ski-snowboard-or-sled, checked against official sources 13 Dec 2026): weekdays JR Hakodate Line to Teine Station + JR Hokkaido Bus Te 70 from the south exit to Teine Olympia-mae, about 40 min; weekends/holidays/school winter holidays also an express bus from Sapporo Station bus terminal stop 5, about 52 min; drive only if used to snow. Olympia Zone for first-timers: Bunny Slope with a magic carpet (moving walkway) next to Shirakaba No. 3 lift, mid-Dec to mid-Mar; rental at the resort; lesson for snowboarders; last season Magic Carpet Pass ¥2,300 (2026–27 prices not published on 13 Dec). Snow Land: tubing + sledding with a snow escalator, mid-Dec to ~mid-Mar, 10:00–15:00, ages 4+. Day tours from Sapporo bundle bus + lift ticket with hotel pick-up (Klook, DM line).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Ski day from Sapporo?",
+   "how a Teine day works"
+  ]
+ },
+ "cover": {
+  "title": "Ski day from Sapporo?|How a [Teine] day works",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "te_res3.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "te_res3.mp4"
+    ],
+    [
+     "te_lift.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Ski day from Sapporo? How a Teine day works.",
+     "Ski day from Sapporo? How a Teine day works."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hd_train.mp4"
+    ],
+    [
+     "hd_bus.mp4"
+    ],
+    [
+     "te_c_base.jpg"
+    ],
+    [
+     "hd_spk40.mp4"
+    ],
+    [
+     "hd_spk41.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Getting there: about forty minutes.",
+     "Getting there: about 40 minutes."
+    ],
+    [
+     "Take the JR train to Teine Station, then the bus from the south exit, to the Olympia stop.",
+     "Take the JR train to Teine Station, then the bus from the south exit, to the Olympia stop."
+    ],
+    [
+     "On weekends and school holidays, there's also an express bus from Sapporo Station, stop five, in about fifty-two minutes.",
+     "On weekends and school holidays, there's also an express bus from Sapporo Station, stop 5, in about 52 minutes."
+    ],
+    [
+     "Only drive if you're used to snow.",
+     "Only drive if you're used to snow."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Train + bus, about 40 min",
+    "small": "weekends: express bus, stop 5"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "te_res1.mp4"
+    ],
+    [
+     "te_belt.mp4"
+    ],
+    [
+     "hd_ski2.mp4"
+    ],
+    [
+     "te_c_view.jpg"
+    ],
+    [
+     "te_res2b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "First time? Stay in the lower Olympia zone.",
+     "First time? Stay in the lower Olympia zone."
+    ],
+    [
+     "Its bunny slope has a moving walkway instead of a chairlift, from mid-December.",
+     "Its bunny slope has a moving walkway instead of a chairlift, from mid-December."
+    ],
+    [
+     "Rent your skis and boots at the resort. Snowboarding? Book a lesson for the first morning.",
+     "Rent your skis and boots at the resort. Snowboarding? Book a lesson for the first morning."
+    ],
+    [
+     "Last season, the walkway pass was two thousand three hundred yen. This season's prices weren't out yet when we checked.",
+     "Last season, the walkway pass was ¥2,300. This season's prices weren't out yet when we checked."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "First time: Olympia Zone",
+    "small": "bunny slope with a moving walkway"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "te_tube2.mp4"
+    ],
+    [
+     "te_tube.mp4"
+    ],
+    [
+     "sk_cable.mp4"
+    ],
+    [
+     "te_lift_b.mp4"
+    ],
+    [
+     "sk_p_bus.jpg"
+    ],
+    [
+     "hd_spk37.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Not skiing? Go to Snow Land.",
+     "Not skiing? Go to Snow Land."
+    ],
+    [
+     "It has snow tubing and sledding, with a snow escalator, so nobody drags a sled uphill.",
+     "It has snow tubing and sledding, with a snow escalator, so nobody drags a sled uphill."
+    ],
+    [
+     "It's open ten to three, for ages four and up, so go in the morning.",
+     "It's open 10 am to 3 pm, for ages 4 and up, so go in the morning."
+    ],
+    [
+     "Rather not plan the buses? Day tours from Sapporo include the bus and the lift ticket, with hotel pick-up.",
+     "Rather not plan the buses? Day tours from Sapporo include the bus and the lift ticket, with hotel pick-up."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Not skiing? Snow Land",
+    "small": "tubing + sleds, 10 am–3 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "te_night.mp4"
+    ],
+    [
+     "hd_spk42.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Teine guide.",
+     "Comment DM for our full Teine guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ski day from Sapporo? How a Teine day works ⛷️❄️\nHokkaido this winter\n\n1️⃣ Getting there: about 40 minutes\nJR train to Teine Station, then the bus from the south exit to Teine Olympia. On weekends and school holidays there's also an express bus from the Sapporo Station bus terminal (stop 5), about 52 min. Only drive if you're used to snow.\n\n2️⃣ First time? The Olympia Zone\nIts bunny slope has a moving walkway instead of a chairlift, from mid-December. Rent skis and boots at the resort; snowboarders, book a lesson for the first morning. Last season the walkway pass was ¥2,300 (this season's prices weren't out yet when we checked).\n\n3️⃣ Not skiing? Snow Land\nSnow tubing and sledding with a snow escalator, 10 am–3 pm, ages 4 and up. Go in the morning. Rather not plan the buses? Day tours from Sapporo include the bus and lift ticket, with hotel pick-up.\n\n💬 Comment DM and we'll send you our full Teine guide (night skiing hours, the combined snow play pass, and which zone is for confident skiers).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels (ski, walkway and tubing clips illustrative, not Teine). 📷 Photos: MIKI Yoshihito (CC BY 2.0) via Wikimedia Commons; Pexels.\n\n#Sapporo #Hokkaido #JapanSki #JapanWinter #SapporoTeine"
+}

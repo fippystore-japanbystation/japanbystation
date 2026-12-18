@@ -1,0 +1,11 @@
+{
+ "slug": "teine-ski-day-from-sapporo",
+ "spec": "reel/specs/teine-ski-day-from-sapporo.json",
+ "video": "reel/out/teine-ski-day-from-sapporo.mp4",
+ "why_in_set": "v3 run 18 Dec ~21:00 MYT: daytrip format, one Klook day trip (Teine ski day from Sapporo; DM line 'a Teine ski day' exists). How the day works: getting there, first-timer zone, Snow Land, honest DIY vs tour. Page adds night skiing, Highland Zone, Snow Play pass, ski school, which option to pick.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked (18 frames): JR Hokkaido train in snow, Sapporo Chuo bus at night, Teine base (Commons, MIKI Yoshihito), Sapporo streets, Japanese ski-resort clips, magic-carpet tunnel, tubing clips, chairlift, Teine slopes photo, bus on snowy road. Ski/walkway/tubing clips are illustrative and labelled 'not Teine' in the caption. Dropped a beginner clip shot at a non-Japanese resort and a close selfie clip"},
+  "J2 facts checked (guide checked against official sources 13 Dec 2026, added to brain/facts.md 18 Dec)": {"pass": true, "why": "~40 min JR + bus, express bus stop 5 ~52 min weekends, bunny slope walkway mid-Dec, last season ¥2,300 (said as last season), Snow Land 10–15, 4+"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds at mid distance in helmets/goggles; no faces up close; no children in focus"}
+ }
+}

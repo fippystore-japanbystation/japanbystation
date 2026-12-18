@@ -1,0 +1,11 @@
+{
+ "slug": "hokkaido-winter-how-many-days",
+ "spec": "reel/specs/hokkaido-winter-how-many-days.json",
+ "video": "reel/out/hokkaido-winter-how-many-days.mp4",
+ "why_in_set": "v3 run 18 Dec ~21:00 MYT: first 'days' format Reel (Ling 18 Dec 18:28) + ctaplan CTA test. Hokkaido 3/5/7 days verdict by length. Page hokkaido-winter-3-5-or-7-days got a 'Where to stay for each length' table this run; it adds costs per plan, Noboribetsu swap, Mt Moiwa/Jozankei day 3, Eki-net, 29 Dec–3 Jan timetable, keep a loose day.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked (18 frames): Sapporo snowy streets (Pexels Sapporo series), JR Hokkaido H100 in snow, real Otaru canal clip + Otaru canal night, Hakodate red brick + Mt Hakodate, Lilac/Kamui at Asahikawa, Asahiyama king penguins (Commons) + penguin clip (illustrative), Biei-style lone tree, ski resort clips (Japanese resort, not confirmed Niseko, illustrative), Hirafu welcome center, Mt Hakodate night view, Hokuto + Hokuto interior"},
+  "J2 facts checked (guide checked 16 Dec 2026, added to brain/facts.md 18 Dec)": {"pass": true, "why": "41 min ¥800, lamps ~4 pm, Hokuto 3 h 29 ¥9,770 / Eki-net ¥6,830, Asahikawa 1 h 25, zoo closed 30 Dec–1 Jan, ski bus ~3.5 h"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "skiers and pedestrians only at a distance"}
+ }
+}

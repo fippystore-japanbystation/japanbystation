@@ -422,3 +422,9 @@ Make a "-v2" copy of the spec (new slug <slug>-v2), new cover title + hook per S
   (a) teamLab Planets or Borderless: Pexels only has Istanbul projection-art clips, nothing that shows teamLab; needs real licensed teamLab footage/photos (Commons) first.
   (b) Sounkyo Ice Waterfall Festival: Commons has 2 festival photos (one 640 px), no video; also overlaps the waiting drift-ice Reel (Garinko + Sounkyo). Retry in early January with better imagery.
   Also not made: Tomamu as a DAY TRIP (no tracked klook.tpx.lu link for the Tomamu shuttle; made it as a list Reel instead).
+
+## 18 Dec ~21:00 MYT v3 run
+- Made + queued: hokkaido-winter-how-many-days (format days, test ctaplan; page got a "Where to stay for each length" table) and teine-ski-day-from-sapporo (daytrip, DM line "a Teine ski day").
+- DROPPED before scripting: sounkyo-ice-waterfall-festival (list). Only 2 licensed photos of the festival itself (one 640 px) and no real video of Sounkyo; the rest would have been foreign ice/lantern clips. Make it when better footage exists (Ling/own photos, or new CC uploads after the 2027 festival opens 23 Jan).
+- Skipped: Kansai Airport to Kyoto v3 remake (no KIX/Haruka video on Pexels; old -pa/-pb already cover the same 3 options). Lake Shikotsu Ice Festival daytrip has no tracked Klook link (only a Klook search link), so no DM booking line: needs a tracked link first.
+- Transport is still behind its daily target (no transport Reel made in the last 48 h): next run, first in line. Idea with a page to write first: New Chitose domestic vs international terminal (official airport site only).
