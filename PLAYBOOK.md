@@ -1021,8 +1021,8 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - Send the hotel link in the first reply, before they have booked.
 - Every DM link carries its own sid/tag so a booking can be traced to that DM.
 
-## BRANDED LINKS /go/ (Ling 18 Dec 10:12) — RESEARCH STAGE, NOT LIVE
+## BRANDED LINKS /go/ (Ling 18 Dec 10:12; LIVE from 10:59 on Ling's go-ahead)
 - Ling asked for japanbystation.com/go/<merchant>/<item> links. This replaces the old "never build /go/ pages" rule once terms are confirmed.
-- Registry: affiliate/links.csv. Generator: affiliate/gen_redirects.py (active rows only, fixed table, 302, allowed tracking hosts per network). Not wired into build.py yet.
+- Registry: affiliate/links.csv. Generator: affiliate/gen_redirects.py (active rows only, fixed table, 302, allowed tracking hosts per network). build.py appends the active rows to _redirects; robots.txt has Disallow: /go/. To add a link: add a row to links.csv (own sid), rebuild, test it in the browser.
 - Before going live: read the Agoda Global program terms inside CJ (Ling signs in), test one link (final hotel page + sid kept + click shows in CJ), then add /go/ noindex header and robots Disallow.
 - Do not change DM automation or replace existing links until Ling approves.

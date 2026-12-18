@@ -5,7 +5,7 @@ import csv, re, sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 ALLOWED = {  # tracking hosts each network may redirect to
     "CJ": ("www.kqzyfj.com", "www.anrdoezrs.net", "www.dpbolvw.net", "www.jdoqocy.com", "www.tkqlhce.com"),
-    "Trip.com": ("www.trip.com", "us.trip.com"),
+    "Trip.com direct": ("www.trip.com", "us.trip.com"),
     "Klook": ("www.klook.com", "affiliate.klook.com"),
     "GetYourGuide": ("www.getyourguide.com",),
 }
