@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-station-suitcase-3-places",
+ "spec": "reel/specs/sapporo-station-suitcase-3-places.json",
+ "video": "reel/out/sapporo-station-suitcase-3-places.mp4",
+ "why_in_set": "v3 run 18 Dec ~10:00 MYT: list slot (list was furthest behind its daily target), self-review MAKE NEXT #6 (SAPPOROLOCKER). First-timer arrival decision with prices; page adds every locker bank by exit, ecbo/Bounce, size/price table, hotel areas, Snow Festival weekends.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "Sapporo Station at night, Sapporo East gate, Japanese station locker banks (IC 'Suica locker' for the payment line; other-station lockers labelled illustrative), Sapporo snowy street + bus for the Yamato/Jotetsu Bus point, Sapporo Station concourses + hotel/suitcase photos for delivery"},
+  "J2 facts checked this run": {"pass": true, "why": "LNEWS 11 Dec 2025 (36 Multi E-Cube lockers, 1F outside East gate, S400/M500/L700, IC/QR/card) and sapporo.travel notice 21 Jan 2026 (Yamato/Jotetsu Bus ¥500 same day / ¥1,000 later; same-day hotel delivery from ¥1,000, booking) read 18 Dec 2026; delivery framed as last winter's service"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "one posed stock model (Pexels, masked); station photos show distant figures only"}
+ }
+}

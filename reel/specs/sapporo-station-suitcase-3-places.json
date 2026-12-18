@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "LIST",
+ "opening_type": "a plain question",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "list",
+ "slug": "sapporo-station-suitcase-3-places",
+ "keyword": "SAPPOROLOCKER",
+ "guide": "sapporo-station-coin-lockers",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "night before",
+  "Yamato",
+  "hotel"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Jozankei",
+  "Chitose",
+  "Jotetsu",
+  "Yamato"
+ ],
+ "promise": "Suitcase at Sapporo Station, three places it can wait: (1) book one of 36 Multi E-Cube lockers outside the 1F East gate online the night before, S ¥400 / M ¥500 / L ¥700, IC card, QR or credit card (LNEWS 11 Dec 2025, opened 12 Dec 2025); station lockers fill up at busy times (sapporo.travel); (2) Yamato near the station (run with Jotetsu Bus for Jozankei travellers) keeps a bag for ¥500 same-day pick-up, ¥1,000 later (sapporo.travel notice 21 Jan 2026); (3) same-day delivery from the West Concourse tourist centre to central Sapporo, Jozankei or New Chitose Airport hotels from ¥1,000, booking needed, last winter's service (sapporo.travel 21 Jan 2026). Checked 18 Dec 2026.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Suitcase at",
+   "Sapporo Station?",
+   "3 places it can wait"
+  ]
+ },
+ "cover": {
+  "title": "Suitcase at|Sapporo Station?|[3 places it can wait]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sl_stn_night.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sl_v_trees.mp4"
+    ],
+    [
+     "sl_stn_night.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Suitcase at Sapporo Station? Three places it can wait.",
+     "Suitcase at Sapporo Station? 3 places it can wait."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sl_eastgate.jpg"
+    ],
+    [
+     "sl_conv.jpg"
+    ],
+    [
+     "sl_suica.jpg"
+    ],
+    [
+     "sl_kibune.jpg"
+    ],
+    [
+     "sl_eastgates18.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book a locker the night before.",
+     "One: book a locker the night before."
+    ],
+    [
+     "Thirty-six lockers by the East gate can be booked online, on the Multi E-Cube site.",
+     "36 lockers by the East gate can be booked online, on the Multi E-Cube site."
+    ],
+    [
+     "Four to seven hundred yen, paid by I C card, Q R code or credit card.",
+     "¥400 to ¥700, paid by IC card, QR code or credit card."
+    ],
+    [
+     "Book ahead, because the station's lockers fill up fast at busy times.",
+     "Book ahead, because the station's lockers fill up fast at busy times."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Book a locker the night before",
+    "small": "36 by the East gate, ¥400–700"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sl_v_case.mp4"
+    ],
+    [
+     "sl_v_street.mp4"
+    ],
+    [
+     "sl_v_caseb.mp4"
+    ],
+    [
+     "sl_v_bus.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: hand it to Yamato for five hundred yen.",
+     "Two: hand it to Yamato for ¥500."
+    ],
+    [
+     "Their office near the station keeps a bag for five hundred yen if you pick it up the same day, and a thousand yen if later.",
+     "Their office near the station keeps a bag for ¥500 if you pick it up the same day, ¥1,000 if later."
+    ],
+    [
+     "It's run with Jotetsu Bus for people heading to Jozankei, so ask first if it takes your bag.",
+     "It's run with Jotetsu Bus for people heading to Jozankei, so ask first if it takes your bag."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Hand it to Yamato",
+    "small": "¥500, same-day pick-up"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sl_hotel.jpg"
+    ],
+    [
+     "sl_westcon.jpg"
+    ],
+    [
+     "sl_eastcon.jpg"
+    ],
+    [
+     "sl_door.jpg"
+    ],
+    [
+     "sl_v_lights.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: send it to your hotel.",
+     "Three: send it to your hotel."
+    ],
+    [
+     "Last winter, the West Concourse tourist centre sent bags to hotels in Sapporo, Jozankei or New Chitose Airport the same day.",
+     "Last winter, the West Concourse tourist centre sent bags to hotels in Sapporo, Jozankei or New Chitose Airport the same day."
+    ],
+    [
+     "It started at one thousand yen, and you had to book.",
+     "It started at ¥1,000, and you had to book."
+    ],
+    [
+     "Check it's running, then see the city with empty hands.",
+     "Check it's running, then see the city with empty hands."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Send it to your hotel",
+    "small": "same day, from ¥1,000 last winter"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sl_v_lights2.mp4"
+    ],
+    [
+     "sl_v_treesb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo Station locker guide.",
+     "Comment DM for our full Sapporo Station locker guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Suitcase at Sapporo Station? 3 places it can wait 🧳❄️\nHokkaido this winter\n\n1️⃣ Book a locker the night before\n36 Multi E-Cube lockers outside the 1F East gate can be booked online. ¥400 / ¥500 / ¥700 by size, paid by IC card, QR code or credit card. The station's lockers fill up fast at busy times.\n\n2️⃣ Hand it to Yamato\nYamato's office near the station keeps a bag for ¥500 if you collect it the same day, ¥1,000 if later. It's run with Jotetsu Bus for people heading to Jozankei, so ask first.\n\n3️⃣ Send it to your hotel\nLast winter the tourist centre in the West Concourse sent bags the same day to hotels in central Sapporo, Jozankei or New Chitose Airport, from ¥1,000, booking needed. Check it's running this winter.\n\n💬 Comment DM and we'll send you our full Sapporo Station locker guide (where every locker bank is by exit, the online booking apps, and what to do on a Snow Festival weekend).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: ノボホショコロトソ, Wpcpey (CC BY 4.0), Mister0124 (CC BY-SA 4.0), Crispin Semmens (CC BY-SA 2.0), sodai gomi (CC BY 2.0), Hahifuheho (CC0); hotel photos: Pexels. 🎥 Video clips: Pexels. Locker photos from other Japanese stations are illustrative.\n\n#Sapporo #SapporoStation #Hokkaido #JapanTravel #JapanWinter"
+}
