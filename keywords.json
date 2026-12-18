@@ -73,7 +73,8 @@
     "Once you've picked the area, you can compare rooms for your dates in one search. The map view helps a lot in Kyoto, since the bus stop matters more than the address. It's on Expedia here if it helps:"
    ],
    "url": "https://expedia.com/affiliate/NOe3Qyf"
-  }
+  },
+  "region": "kyoto"
  },
  "SAPPORO": {
   "url": "https://japanbystation.com/sapporo-where-to-stay-first-trip",
@@ -898,7 +899,8 @@
     "The short version: Dawn for empty torii, the afternoon only if you climb past Yotsutsuji, and after dark only on the lit lower paths.",
     "What's in it: Dawn for empty torii, the afternoon only if you climb past Yotsutsuji, and after dark only on the lit lower paths."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "ROPEWAY": {
   "url": "https://japanbystation.com/gora-to-lake-ashi-bus-or-ropeway",
@@ -967,7 +969,8 @@
     "If you're taking the HARUKA: you can buy the ticket in English before you land, so there's one less queue at the airport after a long flight. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/w4hQIzX0"
-  }
+  },
+  "region": "kyoto"
  },
  "NAHA": {
   "url": "https://japanbystation.com/naha-where-to-stay-do-you-need-a-car",
@@ -1145,7 +1148,8 @@
     "The short version: No lantern path, but radish stew on 7–8 Dec, the year's last temple markets and bells you can ring on 31 Dec.",
     "What's in it: No lantern path, but radish stew on 7–8 Dec, the year's last temple markets and bells you can ring on 31 Dec."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "BELLS": {
   "url": "https://japanbystation.com/kyoto-in-december-2026",
@@ -1157,7 +1161,8 @@
     "The short version: No lantern path, but radish stew on 7–8 Dec, the year's last temple markets and bells you can ring on 31 Dec.",
     "What's in it: No lantern path, but radish stew on 7–8 Dec, the year's last temple markets and bells you can ring on 31 Dec."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "OMIYAGE": {
   "url": "https://japanbystation.com/kyoto-station-depachika-gifts",
@@ -1169,7 +1174,8 @@
     "The short version: Yatsuhashi or Saturday-only ohagi? Kyoto's three food halls, pair by pair, with the sweets that only arrive on set days.",
     "What's in it: Yatsuhashi or Saturday-only ohagi? Kyoto's three food halls, pair by pair, with the sweets that only arrive on set days."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "KARASUMA": {
   "url": "https://japanbystation.com/kyoto-station-which-exit",
@@ -1181,7 +1187,8 @@
     "The short version: Karasuma side or Hachijo side? Which exit for buses, Kintetsu and the airport bus, plus lockers, ramen and a saveable exit card.",
     "What's in it: Karasuma side or Hachijo side? Which exit for buses, Kintetsu and the airport bus, plus lockers, ramen and a saveable exit card."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "DARUMA": {
   "url": "https://japanbystation.com/minoh-falls-to-katsuoji-walk-or-bus",
@@ -1425,7 +1432,8 @@
     "The short version: Big case at Kyoto Station? Where the large lockers are, what they cost, and how to send the case to your hotel when they're full.",
     "What's in it: Big case at Kyoto Station? Where the large lockers are, what they cost, and how to send the case to your hotel when they're full."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "SAGANO": {
   "url": "https://japanbystation.com/kyoto-station-to-arashiyama",
@@ -1437,7 +1445,8 @@
     "The short version: Kyoto Station to Arashiyama: JR in 11 minutes for ¥240, or the tram that stops by Tenryu-ji. Which station, which order.",
     "What's in it: Kyoto Station to Arashiyama: JR in 11 minutes for ¥240, or the tram that stops by Tenryu-ji. Which station, which order."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "NAMBALOCKER": {
   "url": "https://japanbystation.com/namba-station-coin-lockers",
@@ -1671,7 +1680,8 @@
     "The short version: Hungry at Kyoto Station? 30 picks by exit: ramen from 6:00 to 1:00, a ¥300 roll by the Shinkansen gate and skewers until midnight.",
     "What's in it: Hungry at Kyoto Station? 30 picks by exit: ramen from 6:00 to 1:00, a ¥300 roll by the Shinkansen gate and skewers until midnight."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "ZANGI": {
   "url": "https://japanbystation.com/food-near-sapporo-station",
@@ -2044,7 +2054,8 @@
     "The short version: Bamboo by 8:30, Tenryu-ji at opening, then north to a hilltop villa garden with matcha while everyone else heads for the bridge.",
     "What's in it: Bamboo by 8:30, Tenryu-ji at opening, then north to a hilltop villa garden with matcha while everyone else heads for the bridge."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "OKOCHI": {
   "url": "https://japanbystation.com/arashiyama-without-the-crowds",
@@ -2056,7 +2067,8 @@
     "The short version: Bamboo by 8:30, Tenryu-ji at opening, then north to a hilltop villa garden with matcha while everyone else heads for the bridge.",
     "What's in it: Bamboo by 8:30, Tenryu-ji at opening, then north to a hilltop villa garden with matcha while everyone else heads for the bridge."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "DAIMARU": {
   "url": "https://japanbystation.com/daimaru-sapporo-food-hall",
@@ -2197,7 +2209,8 @@
     "The short version: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you.",
     "What's in it: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "FUSHIMI": {
   "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
@@ -2209,7 +2222,8 @@
     "The short version: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you.",
     "What's in it: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "OHARA": {
   "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
@@ -2221,7 +2235,8 @@
     "The short version: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you.",
     "What's in it: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "KURAMA": {
   "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
@@ -2233,7 +2248,8 @@
     "The short version: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you.",
     "What's in it: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "TORII": {
   "url": "https://japanbystation.com/miyajima-at-night-last-ferry-winter",
@@ -2458,7 +2474,8 @@
     "The short version: Herring on soba since 1882, mackerel sushi carried over the mountains, tofu in a clay pot and home cooking by the plate: Kyoto's own four, classic vs local.",
     "What's in it: Herring on soba since 1882, mackerel sushi carried over the mountains, tofu in a clay pot and home cooking by the plate: Kyoto's own four, classic vs local."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "SABAZUSHI": {
   "url": "https://japanbystation.com/kyoto-local-food-obanzai-nishin-soba",
@@ -2470,7 +2487,8 @@
     "The short version: Herring on soba since 1882, mackerel sushi carried over the mountains, tofu in a clay pot and home cooking by the plate: Kyoto's own four, classic vs local.",
     "What's in it: Herring on soba since 1882, mackerel sushi carried over the mountains, tofu in a clay pot and home cooking by the plate: Kyoto's own four, classic vs local."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "JINGISUKAN": {
   "url": "https://japanbystation.com/sapporo-everyday-eats-jingisukan-miso-ramen",
@@ -4328,7 +4346,8 @@
     "Easier way: day tours from Osaka or Kyoto with the transport sorted, and many add Ine's boathouses, which are hard to fit in by train. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/xY1POObD"
-  }
+  },
+  "region": "kyoto"
  },
  "AMANOHASHIDATE": {
   "url": "https://japanbystation.com/amanohashidate-day-trip-from-osaka-how-much-time",
@@ -4347,7 +4366,8 @@
     "Easier way: day tours from Osaka or Kyoto with the transport sorted, and many add Ine's boathouses, which are hard to fit in by train. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/xY1POObD"
-  }
+  },
+  "region": "kyoto"
  },
  "BAMBOO": {
   "url": "https://japanbystation.com/arashiyama-overnight-for-first-light",
@@ -4366,7 +4386,8 @@
     "If you'd rather not plan the trains: there are guided mornings in the bamboo grove and Tenryu-ji. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/CR2KIfcT"
-  }
+  },
+  "region": "kyoto"
  },
  "ASUKA": {
   "url": "https://japanbystation.com/asuka-four-hours-walk-bike-or-ebike",
@@ -4409,7 +4430,8 @@
     "If you want more than the museum: there are Fushimi sake tours with an English-speaking guide and more breweries. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/jwkrV2pF"
-  }
+  },
+  "region": "kyoto"
  },
  "SAKE": {
   "url": "https://japanbystation.com/fushimi-inari-and-sake-district-which-order",
@@ -4428,7 +4450,8 @@
     "If you want more than the museum: there are Fushimi sake tours with an English-speaking guide and more breweries. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/jwkrV2pF"
-  }
+  },
+  "region": "kyoto"
  },
  "HIMEJI": {
   "url": "https://japanbystation.com/himeji-castle-and-garden-back-in-osaka-by-six",
@@ -4503,7 +4526,8 @@
     "The short version: Komyo-ji without a car: bus ¥230 from JR Nagaokakyo, about twice an hour back, free entry outside autumn. Add Nagaoka Tenmangu's pond.",
     "What's in it: Komyo-ji without a car: bus ¥230 from JR Nagaokakyo, about twice an hour back, free entry outside autumn. Add Nagaoka Tenmangu's pond."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "NAGAOKAKYO": {
   "url": "https://japanbystation.com/komyo-ji-nagaokakyo-without-a-car",
@@ -4515,7 +4539,8 @@
     "The short version: Komyo-ji without a car: bus ¥230 from JR Nagaokakyo, about twice an hour back, free entry outside autumn. Add Nagaoka Tenmangu's pond.",
     "What's in it: Komyo-ji without a car: bus ¥230 from JR Nagaokakyo, about twice an hour back, free entry outside autumn. Add Nagaoka Tenmangu's pond."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "BIWAKO": {
   "url": "https://japanbystation.com/lake-biwa-which-station-for-the-water",
@@ -4719,7 +4744,8 @@
     "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ePmbAedk"
-  }
+  },
+  "region": "kyoto"
  },
  "MATCHA": {
   "url": "https://japanbystation.com/uji-noon-start-byodoin-or-matcha-first",
@@ -4738,7 +4764,8 @@
     "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ePmbAedk"
-  }
+  },
+  "region": "kyoto"
  },
  "WARABI": {
   "url": "https://japanbystation.com/uji-tea-food-beyond-matcha-ice-cream",
@@ -4757,7 +4784,8 @@
     "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ePmbAedk"
-  }
+  },
+  "region": "kyoto"
  },
  "CHASOBA": {
   "url": "https://japanbystation.com/uji-tea-food-beyond-matcha-ice-cream",
@@ -4776,7 +4804,8 @@
     "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:"
    ],
    "url": "https://klook.tpx.lu/ePmbAedk"
-  }
+  },
+  "region": "kyoto"
  },
  "WAKAYAMAJO": {
   "url": "https://japanbystation.com/wakayama-castle-and-kuroshio-market-without-a-car",
@@ -5101,7 +5130,8 @@
     "The short version: A ride is ¥230 flat. The ¥1,100 day pass only wins from your 5th ride; on weekends the ¥500 EX100 is the fast way to Gion and Ginkaku-ji.",
     "What's in it: A ride is ¥230 flat. The ¥1,100 day pass only wins from your 5th ride; on weekends the ¥500 EX100 is the fast way to Gion and Ginkaku-ji."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "SUMIYOSHI": {
   "url": "https://japanbystation.com/new-year-in-osaka-2026-2027",
@@ -5571,7 +5601,8 @@
    "short": "Kiyomizu-dera",
    "pick": "gates open at 6:00, go early for the quiet.",
    "label": "Full route"
-  }
+  },
+  "region": "kyoto"
  },
  "GOJOZAKA": {
   "url": "https://japanbystation.com/kiyomizu-dera-from-kyoto-station",
@@ -5588,7 +5619,8 @@
    "short": "Kiyomizu-dera",
    "pick": "gates open at 6:00, go early for the quiet.",
    "label": "Full route"
-  }
+  },
+  "region": "kyoto"
  },
  "CHAWANZAKA": {
   "url": "https://japanbystation.com/kiyomizu-dera-from-kyoto-station",
@@ -5605,7 +5637,8 @@
    "short": "Kiyomizu-dera",
    "pick": "gates open at 6:00, go early for the quiet.",
    "label": "Full route"
-  }
+  },
+  "region": "kyoto"
  },
  "KYOTOLIFT": {
   "url": "https://japanbystation.com/kyoto-station-step-free-lifts",
@@ -5617,7 +5650,8 @@
     "The short version: Every platform at Kyoto Station has a step-free route. JR to Shinkansen: lift up to the 2F west bridge. Subway: Exit 5 lift on the Karasuma side or the Avanti passage lift on the Hachijo side.",
     "What's in it: Every platform at Kyoto Station has a step-free route. JR to Shinkansen: lift up to the 2F west bridge. Subway: Exit 5 lift on the Karasuma side or the Avanti passage lift on the Hachijo side."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "SHIKOTSU": {
   "url": "https://japanbystation.com/lake-shikotsu-ice-festival-2027",
@@ -5915,7 +5949,8 @@
     "The short version: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500.",
     "What's in it: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "KINKAKUJI": {
   "url": "https://japanbystation.com/kinkakuji-from-kyoto-station",
@@ -5927,7 +5962,8 @@
     "The short version: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500.",
     "What's in it: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "GOLDENPAVILION": {
   "url": "https://japanbystation.com/kinkakuji-from-kyoto-station",
@@ -5939,7 +5975,8 @@
     "The short version: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500.",
     "What's in it: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "NISHIKI": {
   "url": "https://japanbystation.com/nishiki-market-kyoto-hours-what-to-eat",
@@ -5951,7 +5988,8 @@
     "The short version: Most shops open about 10:00 and close 17:00–18:00. Go on a weekday at 10, eat at the stall where you buy (the market's one rule).",
     "What's in it: Most shops open about 10:00 and close 17:00–18:00. Go on a weekday at 10, eat at the stall where you buy (the market's one rule)."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "DASHIMAKI": {
   "url": "https://japanbystation.com/nishiki-market-kyoto-hours-what-to-eat",
@@ -5963,7 +6001,8 @@
     "The short version: Most shops open about 10:00 and close 17:00–18:00. Go on a weekday at 10, eat at the stall where you buy (the market's one rule).",
     "What's in it: Most shops open about 10:00 and close 17:00–18:00. Go on a weekday at 10, eat at the stall where you buy (the market's one rule)."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "NOBORIBETSU": {
   "url": "https://japanbystation.com/noboribetsu-onsen-from-sapporo-day-trip-or-night",
@@ -6427,7 +6466,8 @@
     "The short version: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion.",
     "What's in it: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "GINKAKUJI": {
   "url": "https://japanbystation.com/ginkakuji-philosophers-path-winter",
@@ -6439,7 +6479,8 @@
     "The short version: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion.",
     "What's in it: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "PHILOSOPHER": {
   "url": "https://japanbystation.com/ginkakuji-philosophers-path-winter",
@@ -6451,7 +6492,8 @@
     "The short version: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion.",
     "What's in it: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "GION": {
   "url": "https://japanbystation.com/gion-kyoto-rules-where-to-walk",
@@ -6463,7 +6505,8 @@
     "The short version: Hanamikoji is a public street and stays open; the private side lanes carry ¥10,000 fine signs. Never follow or photograph maiko without asking.",
     "What's in it: Hanamikoji is a public street and stays open; the private side lanes carry ¥10,000 fine signs. Never follow or photograph maiko without asking."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "HANAMIKOJI": {
   "url": "https://japanbystation.com/gion-kyoto-rules-where-to-walk",
@@ -6475,7 +6518,8 @@
     "The short version: Hanamikoji is a public street and stays open; the private side lanes carry ¥10,000 fine signs. Never follow or photograph maiko without asking.",
     "What's in it: Hanamikoji is a public street and stays open; the private side lanes carry ¥10,000 fine signs. Never follow or photograph maiko without asking."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "HOKKAIDOSAKURA": {
   "url": "https://japanbystation.com/hokkaido-cherry-blossom-may-goryokaku-matsumae",
@@ -6665,7 +6709,8 @@
     "The short version: Keage Incline and the Philosopher's Path by subway at 8:00, Heian Shrine's garden (¥600) after lunch, Maruyama Park's free light-up at night; Hirano Shrine for the late, many-variety trees.",
     "What's in it: Keage Incline and the Philosopher's Path by subway at 8:00, Heian Shrine's garden (¥600) after lunch, Maruyama Park's free light-up at night; Hirano Shrine for the late, many-variety trees."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "MARUYAMA": {
   "url": "https://japanbystation.com/kyoto-cherry-blossom-spots-by-station",
@@ -6677,7 +6722,8 @@
     "The short version: Keage Incline and the Philosopher's Path by subway at 8:00, Heian Shrine's garden (¥600) after lunch, Maruyama Park's free light-up at night; Hirano Shrine for the late, many-variety trees.",
     "What's in it: Keage Incline and the Philosopher's Path by subway at 8:00, Heian Shrine's garden (¥600) after lunch, Maruyama Park's free light-up at night; Hirano Shrine for the late, many-variety trees."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "KEAGE": {
   "url": "https://japanbystation.com/kyoto-cherry-blossom-spots-by-station",
@@ -6689,7 +6735,8 @@
     "The short version: Keage Incline and the Philosopher's Path by subway at 8:00, Heian Shrine's garden (¥600) after lunch, Maruyama Park's free light-up at night; Hirano Shrine for the late, many-variety trees.",
     "What's in it: Keage Incline and the Philosopher's Path by subway at 8:00, Heian Shrine's garden (¥600) after lunch, Maruyama Park's free light-up at night; Hirano Shrine for the late, many-variety trees."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "MEIJI": {
   "url": "https://japanbystation.com/meiji-jingu-harajuku-hours-how-long",
@@ -6740,7 +6787,8 @@
     "The short version: ¥1,300 gets you the castle and the National Treasure palace; allow 1–1.5 hours. In December and January the palace is shut on Tuesdays. 13 minutes by subway from Kyoto Station.",
     "What's in it: ¥1,300 gets you the castle and the National Treasure palace; allow 1–1.5 hours. In December and January the palace is shut on Tuesdays. 13 minutes by subway from Kyoto Station."
    ]
-  }
+  },
+  "region": "kyoto"
  },
  "OSAKASAKURA": {
   "url": "https://japanbystation.com/osaka-cherry-blossom-spots-by-station",
