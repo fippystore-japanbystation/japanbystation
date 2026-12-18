@@ -1026,3 +1026,13 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - Registry: affiliate/links.csv. Generator: affiliate/gen_redirects.py (active rows only, fixed table, 302, allowed tracking hosts per network). build.py appends the active rows to _redirects; robots.txt has Disallow: /go/. To add a link: add a row to links.csv (own sid), rebuild, test it in the browser.
 - Before going live: read the Agoda Global program terms inside CJ (Ling signs in), test one link (final hotel page + sid kept + click shows in CJ), then add /go/ noindex header and robots Disallow.
 - Do not change DM automation or replace existing links until Ling approves.
+
+## AGODA GLOBAL ON CJ — TERMS READ 18 Dec (in CJ, Ling signed in)
+- Referral period (cookie) 1 day. Commission 4% (1–50 consumed stays a month), 4.5% (51–300), 5% (301+). Paid on consumed stays.
+- Social media: allowed if posted organically only, no paid promotions. Our IG DMs and posts are organic, so OK. WhatsApp is not named; one-to-one sharing is organic, but broadcast groups are a grey area, so don't use them.
+- Not allowed: iframes, toolbars/extensions, incentive traffic, paid search/PPC on Agoda or hotel brands, domain names containing "Agoda", ads on search engines/meta-search tied to Agoda.
+- "Cloaking" in the terms (1.5) means hiding content from search engines to rank. Our /go/ links are visible 302 redirects with robots Disallow, so they are not that. Branded redirects and URL shorteners are not mentioned at all.
+- CJ Link Tools offer: a deep-link bookmarklet and a page script ("Deep Link Automation") for websites. There is no custom tracking domain or branded short-link feature.
+- CJ has only one promotional property: the website (Content/Blog). Suggested to Ling: add a Social property for @japanbystation (his decision).
+- CJ performance report is not real-time. Before the tests, 17 Dec showed 1 click. Recheck scheduled for 18 Dec 15:10 MYT.
+- Pending offer: Abracadabra NYC (US costume shop). Not relevant to us; recommend ignoring.
