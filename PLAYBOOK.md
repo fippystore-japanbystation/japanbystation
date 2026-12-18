@@ -1037,3 +1037,9 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - CJ has only one promotional property: the website (Content/Blog). Suggested to Ling: add a Social property for @japanbystation (his decision).
 - CJ performance report is not real-time. Before the tests, 17 Dec showed 1 click. Recheck scheduled for 18 Dec 15:10 MYT.
 - Pending offer: Abracadabra NYC (US costume shop). Not relevant to us; recommend ignoring.
+
+## DM BOOKING LINKS ARE /go/ LINKS (Ling 18 Dec 11:11, live 12:15)
+- The comment→DM workflow (qFv4) reads booking URLs from keywords.json, so the switch happens in build.py. No n8n change was needed.
+- build.py sends every book.url / alt.url / opts URL through affiliate/gen_redirects.golinks(). A known URL reuses its registry row and is never renamed. A new URL gets a new row (klook/<guide-slug>, expedia/<guide-slug>, tp/<guide-slug>).
+- A /go/ path that has been sent in DMs must keep working forever: never rename or delete a registry row, only set status.
+- Tested 18 Dec in the browser: /go/klook/usj-tickets-what-to-book lands on Klook with aid, aff_pid and aff_klick_id; /go/expedia/sapporo-where-to-stay-first-trip lands on Expedia with affcid, afflid and clickref.
