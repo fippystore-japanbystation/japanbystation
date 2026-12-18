@@ -1014,9 +1014,15 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
   box. 134 places have them (18 Dec). The Commons API often 429s from the cloud: search it from the built-in browser
   (commons.wikimedia.org tab, same-origin fetch), then fetch metadata by batched titles from the cloud.
 
-## DM HOTEL LINKS (Ling 18 Dec 10:00)
-- Links must not look strange or suspicious. Use either a direct partner link on the brand's own domain or one short link.
-- Hotels in DMs: first choice is the Trip.com direct link (trip.com/...Allianceid=11688076), which shows the hotel's own page on trip.com. Agoda via CJ (kqzyfj/anrdoezrs) only through TinyURL, and only when Trip.com doesn't have the hotel.
-- Agoda has no separate direct program any more: partners.agoda.com sign-up now sends affiliates to CJ (checked 18 Dec). CJ is the only Agoda route, so always shorten it with TinyURL.
-- Send the hotel link in the first reply, before they have booked. Most missed commissions are people who had already booked.
+## DM HOTEL LINKS (Ling 18 Dec 10:00, corrected 10:12)
+- Choose the platform (Agoda, Trip.com, etc.) by hotel price, booking experience, actual conversion and commission. Never choose by how the link looks. Agoda is the most used, so it is a main option.
+- Link looks are a technical issue. A branded link system (japanbystation.com/go/...) is being researched (Ling 10:12). Until it is approved and live, keep the current DM automation and existing links unchanged. No bulk replacing.
+- Agoda has no separate direct program any more: partners.agoda.com sign-up now sends affiliates to CJ (checked 18 Dec).
+- Send the hotel link in the first reply, before they have booked.
 - Every DM link carries its own sid/tag so a booking can be traced to that DM.
+
+## BRANDED LINKS /go/ (Ling 18 Dec 10:12) — RESEARCH STAGE, NOT LIVE
+- Ling asked for japanbystation.com/go/<merchant>/<item> links. This replaces the old "never build /go/ pages" rule once terms are confirmed.
+- Registry: affiliate/links.csv. Generator: affiliate/gen_redirects.py (active rows only, fixed table, 302, allowed tracking hosts per network). Not wired into build.py yet.
+- Before going live: read the Agoda Global program terms inside CJ (Ling signs in), test one link (final hotel page + sid kept + click shows in CJ), then add /go/ noindex header and robots Disallow.
+- Do not change DM automation or replace existing links until Ling approves.
