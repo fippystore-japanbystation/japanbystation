@@ -20,3 +20,4 @@ Ling 16 Dec 17:28: casual-chat DM replies are sent automatically by the hourly D
 - 2026-12-17 23:51 · @ngoc_phan_11 · DM · "noted, tks much" after the Asahiyama line · no reply needed
 - 2026-12-18 10:51 · @nurazra.za · DM · shared Nodoka airport cafe at Haneda (new, opened July 2026, 24 h) + she booked Villa Fontaine · "Ohh nice, 24 hours is really handy for late arrivals, good to know" + "good call on Villa Fontaine, connected to Terminal 3 makes the 6:45am flight easier. Have a great trip with your little one!" · links no · casual 1 (closed warmly)
 - 2026-12-18 10:55 · comments not checked: n8n (localhost:5678) did not load
+- 2026-12-18 21:47 · DM + comment check skipped: built-in browser pane not open (no seed tab), nothing sent
