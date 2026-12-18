@@ -1063,3 +1063,9 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - 5 unposted spring/summer Reels were moved to reels-queue.json "parked" on 18 Dec. Their media files will drop off the media branch at the next add-reel; re-encode if they are ever re-added.
 - Site and Discover: new guides, places and Discover content are winter (Dec–Feb trips: snow, illuminations, New Year, winter festivals, ski, onsen, winter food, Hokkaido/Tohoku/Kyoto/Osaka/Tokyo in winter). No next-season prep for now. Existing spring/summer pages stay up.
 - Spring comes back only when search data rises (GSC impressions or Google Trends for cherry blossom 2027). Show Ling the numbers and propose it; don't switch on your own.
+
+## "HOW MANY DAYS" + PLAN CTA TEST (Ling 18 Dec 18:28)
+- Ling: the 50–60 s three-point Reels are good, but three points may already say everything, which leaves less reason to DM. We agreed to keep the full value in the Reel (that is what brings saves, shares and reach) and move the DM promise from "our full guide" to the concrete next step the Reel can't hold: the day-by-day plan, exact trains and times, where to stay, booking.
+- New Reel format "days" and CTA test "ctaplan" (brain/formats.md). Website: TOPICS.md "DAYS PLANNING" lines go first (Tokyo, Osaka new; Hokkaido 3-5-7 deepened).
+- The DM for these sends the planning page with the plan for the length they care about, then the hotel/day-trip booking line (/go/ links).
+- No teasers ("best one last"), no withholding the 3 points.

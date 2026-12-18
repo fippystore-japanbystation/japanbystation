@@ -1,3 +1,8 @@
+## DAYS PLANNING (Ling 18 Dec 18:28) — take these FIRST, before other lines. Winter angle, deep planning pages with a day-by-day plan for each trip length, where to stay for each length, day-trip booking lines, real prices/times with sources.
+- [ ] DAYS · Tokyo · how-many-days-in-tokyo-winter · TOKYODAYS · "how many days in Tokyo" (3 / 5 / 7 days, day trips Nikko/Kamakura/Hakone/Fuji, where to stay for each)
+- [ ] DAYS · Osaka · how-many-days-in-osaka-winter · OSAKADAYS · "how many days in Osaka" (2 / 4 / 6 days incl. Kyoto/Nara/Kobe/Himeji day trips, where to stay for each)
+- [ ] DAYS UPDATE · Hokkaido · hokkaido-winter-3-5-or-7-days (exists: deepen with day-by-day plans + where to stay per length + booking lines) · keep its keyword
+
 # Topics (work top to bottom; NEVER repeat anything in DONE)
 
 ## SAKURA 2027 (Ling, 14 Dec 14:32: "后续我就真的要开始做樱花了") — take 1 line per run from HERE, before HUNGRY PICKS / CITY FILL / WORK ORDER, starting now (people plan Japan cherry blossom trips 2–4 months ahead on Google and Pinterest). Facts: official park/city/tourism sites + Japan Meteorological Corporation / tenki.jp / weathernews forecasts. 2027 forecasts are not out yet: give LAST YEAR's actual first-bloom and full-bloom dates (2026, with source) and say "the 2027 forecast comes out in January–February; we'll update this page". Station-first: nearest station + exit, the quiet hour, what to avoid, night lighting dates (last year's if this year's aren't out). Real CC photos of THAT place in bloom. Keyword in CAPS = DM keyword.
