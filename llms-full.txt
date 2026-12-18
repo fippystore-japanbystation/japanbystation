@@ -13143,57 +13143,110 @@ There's more to discover in Japan.Find new places, unforgettable experiences and
 
 ## Ueno Station: Which Exit? Park for the Museums, Shinobazu for Ameyoko and the Skyliner, Central for Lifts
 URL: https://japanbystation.com/ueno-station-which-exit
-City: Tokyo · Facts checked: 2026-12-07
+City: Tokyo · Facts checked: 2026-12-18
 
 Key facts:
-- JR Ueno's ticket gates (JR East): Central, Shinobazu, Iriya and Park, plus the Shinkansen transfer gate inside.
-- JR East: step-free routes to every platform run from the Central, Park and Iriya gates, but not from the Shinobazu gate.
-- The Park gate moved about 100 m north on 20 March 2020; the road in front became a roundabout and a pedestrian area (JR East).
-- Keisei Ueno (Skyliner) is about 300 m from JR Ueno, 5–8 minutes on foot; the Skyliner reaches Narita Terminal 2·3 in 41 minutes for ¥2,470 (Keisei; LIVE JAPAN).
+- JR Ueno has four ticket gates (JR East): Central (1F), Shinobazu (M2F mezzanine), Park and Iriya (both 3F), plus the Shinkansen transfer gate on 1F.
+- JR East: step-free routes to every platform from the Central, Park and Iriya gates; none from the Shinobazu gate, and none to the mezzanine it sits on.
+- Ueno Zoo is closed 28 December 2026–1 January 2027 and on Monday 4 January; it opens 2 and 3 January from 9:30 (Tokyo Zoo Net, 5 Dec 2026).
+- The Tokyo National Museum closes 26–31 December 2026 and opens on 1 January 2027 from 12:00 to 20:00 (TNM).
+- Skyliner, Narita Terminal 2·3 to Keisei Ueno: 41 minutes, ¥2,470; Keisei Ueno is about 300 m from JR, allow 10 minutes (Keisei; LIVE JAPAN).
 
-Going to Ueno Park, the zoo or the museums? Use the Park gate: the zoo is 5 minutes away. Ameyoko market or the Skyliner at Keisei Ueno (about 300 m)? The Shinobazu gate. Carrying a big suitcase? Use the Central gate instead: JR East lists no step-free route from the Shinobazu gate, while the Central, Park and Iriya gates have lifts to every platform. Facts from JR East, GO TOKYO and Keisei, checked 7 December 2026.
-Photo: Nesnad, CC BY 4.0, via Wikimedia Commons · About a 5-minute read · facts checked 7 December 2026 · How we check
+Park gate for the zoo and museums (5 minutes), Shinobazu gate for Ameyoko and the Skyliner (300 m), Central gate whenever you have a suitcase: it's the one of those three with lifts to every platform. Going over New Year? Ueno Zoo is shut 28 December–1 January; the Tokyo National Museum opens on 1 January from noon.
+Photo: Nesnad, CC BY 4.0, via Wikimedia Commons · About a 10-minute read · updated 18 December 2026 from JR East's floor maps (November 2026) and the zoo's, museums' and shops' own pages · How we check
 📌 Save this: which JR gate at Ueno for where you're going. Tap the image to download it (checked 7 December 2026).
 ✈️ Flying from Narita? A Skyliner ticket booked in English saves working out the machine at Keisei Ueno; the station counter sells it too.
-Who this page suits, and who it doesn't
-Good fitArriving on the Skyliner and changing to JR
-A museum or zoo day in Ueno Park
-Changing to the Shinkansen for Sendai, Niigata or Kanazawa with luggage
-Think twiceComing by the Ginza or Hibiya subway: your exits are numbered differently
-Need a locker? See our Ueno Station lockers guide
-We suggest: the Park gate is the west side for the park and museums. The Shinobazu gate is the side for Ameyoko, Shinobazu Pond and Keisei Ueno, but it has no step-free route. The Central gate (Asakusa exit side) is the one to use with a suitcase. The Iriya gate takes you over the Panda Bridge to the hotels on the east side.
-Which exit for where you're going
-Going to Ueno Zoo? Use the Park gate; the zoo is about 5 minutes away. It's open 9:30–17:00 (last entry an hour before), closed Mondays and over New Year, ¥600 (GO TOKYO). With kids? Our Tokyo with kids in winter page prices a zoo and museum day for a family of four.
-Going to the Tokyo National Museum or the science museum? Also the Park gate: the National Museum of Nature and Science is about 5 minutes (¥630), the Tokyo National Museum about 10 minutes (¥1,000). Both close on Mondays, and the Tokyo National Museum has not allowed suitcases inside since 1 August 2026, so leave them in a locker first.
-Going to Ameyoko? Use the Shinobazu gate (on the mezzanine at the west end, beside the atré Ueno shops), go down to the street and cross the road. The market runs about 500 m along the tracks to Okachimachi Station, with about 500 shops and stalls (GO TOKYO). Not sure it beats Tsukiji or a local street? Our Tokyo market streets compared page says which one when.
-Going to Shinobazu Pond or Keisei Ueno? Also the Shinobazu side; Keisei Ueno is about 300 m from JR, 5–8 minutes on foot.
-Staying on the east side (Higashi-Ueno, towards Asakusa)? Use the Iriya gate: it opens onto the Panda Bridge, a pedestrian deck with escalators down to the street. The Central gate's Asakusa exit is the other way east.
-The Shinobazu exit, the side for Ameyoko and Keisei Ueno. Photo: Nesnad, CC BY 4.0, via Wikimedia Commons
+The four JR gates side by side
+JR Ueno sits on a slope, so its gates are on different floors: the park side is high, the Ameyoko side is low. JR East numbers the floors from the low side. Checked on 18 December 2026 against JR East's floor maps (as of November 2026) and its station page:
+GateFloorUse it forLift routeThe catch
+Park (公園改札)3F, opens onto the parkZoo, museums, Ueno Toshogu, InshoteiYesStaffed by a remote call operator before 8:00 and after 20:00; ticket counter 7:00–20:00
+Shinobazu (不忍改札)M2F mezzanine, by atré UenoAmeyoko, Keisei Ueno, Shinobazu Pond, IzueiNoNo step-free route at all; remote call operator before 7:00
+Central (中央改札)1F, under the big roofSuitcases, Tokyo Metro, Shinkansen, taxis, Asakusa sideYesThe busiest gate, and the park is two floors up on the other side
+Iriya (入谷改札)3F, onto the Panda BridgeEast-side hotels (Higashi-Ueno, towards Asakusa)YesThe Panda Bridge brings you down by outdoor escalators
+Shinkansen transfer1F, near the Central gateTohoku, Joetsu, Hokuriku ShinkansenYesPlatforms are deep underground (B4 on JR's map); allow extra minutes
+Sources: JR East Ueno station page and floor maps 1F–M2, 3F and B4–B1 (as of November 2026); barrier-free note "no route from the Shinobazu gate; routes from the Central, Park and Iriya gates to every platform; no route to the mezzanine". Checked 18 December 2026.
+We suggest: for the park and museums, the Park gate; for Ameyoko and the Skyliner, the Shinobazu gate if you're travelling light; with a suitcase, a pushchair or a wheelchair, the Central gate, then walk round outside. The Iriya gate is only worth it if you're sleeping on the east side.
 Getting thereKeisei Skyliner ticketsThe fast train from Narita to Keisei Ueno, booked in English; the station counter sells it too.
 See prices on Klook →Affiliate link: same price for you, and it helps keep these guides free.
-Next upTokyo Night Cherry Blossoms: 5 Light-Ups, When the Lights Go Off, and the Last Train Home (2027 Plan, 2026 Hours)Rikugien's lit weeping cherry (¥1,000 online, 18:30–21:00), Meguro and Ueno lanterns to 20Skyliner and Shinkansen: from the ticket gate
-Skyliner to JR (or back). Keisei Ueno is a separate station across the road from JR. From the Keisei gates (B1F), go up to street level; JR is about 300 m away, 5–8 minutes on foot, so allow 10 minutes for the change. The Skyliner reaches Narita Terminal 2·3 in 41 minutes for ¥2,470. The step-free detail matters here: the JR gate nearest Keisei is the Shinobazu gate, and JR East lists no step-free route from it. With a heavy case, walk on to the Central gate, which has lifts and escalators to every platform. Keisei's own staffed baggage counter, outside its gates, is open 9:00–18:00.
+From the ticket gate: five walks, step by step
+These follow JR East's floor maps (November 2026) and, where we say so, the destination's own directions. We haven't walked them with a stopwatch; minutes are the operators' figures.
+Park gate → Ueno Park, the museums and the zoo
+1 From the Yamanote or Keihin-Tohoku platforms, go up, not down. The Park gate is at the north end of the 3F concourse; JR's step-free route runs along that concourse to the platform lifts (A–F).
+2 Through the gate, you're already at the park. The gate was moved about 100 m north in March 2020 so it opens onto the park entrance, with the road outside turned into a pedestrian area (JR East).
+3 National Museum of Western Art: about 1 minute (GO TOKYO). National Museum of Nature and Science: about 5 minutes (the museum's access page). Ueno Zoo's main gate: about 5 minutes (Tokyo Zoo Net). Tokyo National Museum: about 10 minutes (TNM).
+The Park exit on 30 December 2021: through these gates and you're at the park. Photo: Nesnad, CC BY 4.0, via Wikimedia Commons
+Park gate → Inshotei (lunch in the park)
+The restaurant's own directions: with the gate behind you, walk straight down the road between the National Museum of Western Art and Tokyo Bunka Kaikan. Pass the police box by the zoo on your right and come out into the square beyond it. Take the path on the left side of the square and follow it; Inshotei is on your right. About 5 minutes.
+Shinobazu gate → Ameyoko and Keisei Ueno
+1 From the platforms, take the Central transfer passage (中央乗換通路) on M2F and follow it west to the Shinobazu gate beside the atré Ueno shops.
+2 Through the gate, go down to 1F by the stairs or escalators, and walk to the Shinobazu exit (不忍口) at the west end.
+3 Cross the road in front. Ameyoko runs about 500 m south along the tracks to Okachimachi Station (GO TOKYO). Keisei Ueno is on the same side, about 300 m from JR (LIVE JAPAN).
+The Shinobazu exit, the side for Ameyoko and Keisei Ueno. Photo: Nesnad, CC BY 4.0, via Wikimedia Commons
+Central gate → lifts, taxis and Tokyo Metro
+1 From any platform, follow the red step-free route on JR's map: from platforms 1–12, lift F goes down to 1F by the Central gate; platforms 13–17 are on 1F already.
+2 Out of the Central gate you face the Wings statue (翼の像) in the old concourse. The Hirokoji exit, the front entrance (正面玄関口) and the Asakusa exit all lead off this hall.
+3 For a lift to the street, head for the front entrance: JR's map shows one next to the taxi stand. For the Ginza or Hibiya Line, JR's map notes that Tokyo Metro's lift down to its gates is across the crosswalk; the Eco-Mo Foundation lists lifts from JR's front plaza and on the Showa-dori pavement.
+Iriya gate → the east side (and NOHGA Hotel)
+The Iriya gate opens onto the Panda Bridge exit on 3F, next to the small panda statue. The hotel's own directions: take the outdoor escalators down to the pedestrian bridge, walk past the large orange monument, take the escalators down to the pavement, turn right at the second corner and walk one more minute. About 5 minutes in all. There's also a lift (I on JR's map) down to the 2F concourse outside the gates.
+The Panda Bridge exit on 2 January 2020, outside the Iriya gate. Photo: Nesnad, CC BY 4.0, via Wikimedia Commons
+Next upTokyo Night Cherry Blossoms: 5 Light-Ups, When the Lights Go Off, and the Last Train Home (2027 Plan, 2026 Hours)Rikugien's lit weeping cherry (¥1,000 online, 18:30–21:00), Meguro and Ueno lanterns to 20Skyliner and Shinkansen changes
+Skyliner to JR (or back). Keisei Ueno is a separate station, not in the same building as JR. LIVE JAPAN puts the walk at about 300 m, 5–8 minutes outdoors or through an underground passage, and tells you to allow at least 10 minutes. The Skyliner takes 41 minutes from Narita Terminal 2·3 to Keisei Ueno for ¥2,470 (¥2,465 by IC card; Keisei). The step-free detail matters here: the JR gate nearest Keisei is Shinobazu, which has no lift route, so with a heavy case walk on to the Central gate.
 Keisei Ueno's gates, about 300 m from JR. Photo: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
-Shinkansen. Ueno's Shinkansen platforms are deep underground: JR East's floor maps for them go down to B4. You reach them through the Shinkansen transfer gate inside the JR station, whose ticket office opens 5:30–23:00. The escalators down take a few minutes on their own, so add time to any tight change from the Yamanote Line or the Skyliner.
+Shinkansen. Ueno's Shinkansen platforms are deep underground: JR East's floor map for them is B4–B1. You go through the Shinkansen transfer gate on 1F, close to the Central gate; its ticket office opens 5:30–23:00 (same-day tickets only). The escalators down take a few minutes on their own, so add time to any tight change from the Yamanote Line or the Skyliner.
 The underground Shinkansen platform at Ueno. Photo: MNXANL, CC BY-SA 4.0, via Wikimedia Commons
-Bags and food, in one line each
-Luggage: the biggest bank, 119 large lockers, is in the Shinobazu passage inside the gates; the only 20 extra-large lockers are just outside it. Our Ueno lockers guide has every bank.
-Food, two layers: what most visitors do is eat their way down Ameyoko: Motsuyaki Daitoryo, under the tracks 2 minutes from the Shinobazu exit, serves offal stew and skewers 10:00–23:30 every day. Dig a little deeper and, 3 minutes from the Iriya side, Motocho makes thin soba upstairs and serves it at a 13-seat standing counter from 6:00 on weekdays, about ¥560–670. Both are 4★+ on Google Maps when we checked; more picks by meal are in Food near Ueno Station.
-Ameyoko, across the road from the Shinobazu gate. Photo: Syced, CC0, via Wikimedia Commons
+Eleven places, sorted by the gate you'll use
+Hours and prices are from each place's own page unless we say otherwise, checked 18 December 2026. The six places to eat were all rated 4★ or higher on Google Maps (50+ reviews) that day.
+Park gate
+National Museum of Western Art. About 1 minute from the gate. 9:30–17:30, Fridays and Saturdays to 20:00, last entry 30 minutes before; closed Mondays and over New Year. Prices depend on the exhibition (GO TOKYO). The catch: check what's on before you go, as the ticket price changes with the show.
+National Museum of Nature and Science. About 5 minutes. 9:00–17:00, closed Mondays and 28 December–1 January; ¥630, free under 18 and over 65. A warm, indoor half-day in January. The catch: part of the Global Gallery's 2nd floor is closed, and its B3 floor has been shut for renovation since 8 September 2026.
+Ueno Zoo. About 5 minutes to the main gate. 9:30–17:00 (entry until 16:00), closed Mondays; adults ¥600, 65+ ¥300, junior high ¥200, primary school children and younger free. Cards, Suica (staffed windows only) and QR payments are accepted. The catch: weekend ticket queues, and Ueno's giant pandas have been returned to China (Tokyo Zoo Net), so don't plan the visit around them.
+Ueno Zoo's entrance, about 5 minutes from the Park gate. Photo: Sahaib, CC BY 4.0, via Wikimedia Commons
+Tokyo National Museum. About 10 minutes. 9:30–17:00, Fridays and Saturdays to 20:00; collection ¥1,000, free under 18 and over 70. There's a metal-detector check at the Main Gate and suitcases haven't been allowed in since 1 August 2026. The catch: the museum says ticket queues can pass 30 minutes at busy times, so buy online.
+The Tokyo National Museum's Honkan, at the far end of Ueno Park. Photo: Wiiii, CC BY-SA 3.0, via Wikimedia Commons
+Ueno Toshogu. The shrine's own page gives winter hours of 9:00–16:30 and says the peony garden usually opens from New Year's Day into February; in 2026 the winter peonies ran 1 January–23 February (Walkerplus). Fees for 2027 weren't published when we checked, so we've left them out.
+Inshotei (韻松亭). A Japanese restaurant inside the park, about 5 minutes on the walk above. Lunch from 11:00 (last order 15:00), dinner 17:00–22:00; no closing day. A three-tier bento is ¥2,000 and the Hanakago-zen set ¥3,000; there's a children's plate at ¥1,900. The catch: without a booking, the full-course menus stop at 14:00.
+Shinobazu gate
+Ameyoko. About 500 m of shops along the tracks to Okachimachi, open all year, hours by shop (GO TOKYO). The catch: the days just before New Year are its busiest of the year (below).
+Ameyoko on an ordinary day, across the road from the Shinobazu exit. Photo: Syced, CC0, via Wikimedia Commons
+Motsuyaki Daitoryo, main shop (もつ焼 大統領 本店). About 2 minutes from JR. Offal skewers and a slow-cooked stew, a warming stop on a cold day; 10:00–23:30 every day, up to about ¥3,000 a head, 28 seats (Retty). The catch: no credit cards.
+Izuei, main shop (伊豆榮 本店). Grilled eel by Shinobazu Pond, about 5 minutes from the Shinobazu exit. 11:00–21:00 (last order 20:15), open all year; unaju from ¥3,960. The catch: between 15:00 and 16:30 on weekdays it serves only unaju and kabayaki, and bookings are by phone only.
+Central gate and the Hirokoji side
+Yoshokuya Sandaime Taimeiken (洋食や 三代目 たいめいけん), ecute Ueno 3F, inside the gates. The omurice from a Nihonbashi restaurant founded in 1931. Monday–Saturday 10:00–22:00 (food last order 21:15), Sundays and holidays 10:00–21:00. The catch: you need a ticket to get in, so it's for people already in the station.
+Coffee Oujou (珈琲王城). An old-style kissaten about 4 minutes from JR. 8:00–19:00 (food last order 18:00), no closing day; morning sets from ¥900. The catch: cash or PayPay only, no bookings, and a 90-minute limit.
+More places by meal, from breakfast to late night: Food near Ueno Station.
+Ueno over New Year 2026–27: what's open
+PlaceClosedOpen
+Ueno Zoo28 Dec–1 Jan, and Mon 4 JanSat 2 and Sun 3 Jan from 9:30
+Tokyo National Museum26–31 Dec (22–25 Dec only two buildings)1 Jan 12:00–20:00
+Nature and Science museum28 Dec–1 JanFrom 2 Jan, 9:00–17:00
+Western Art museum"New Year holidays" (exact dates not listed)Check its site
+Ueno Toshogu peonies—Usually from 1 Jan (2026: 1 Jan–23 Feb)
+Izuei, InshoteiNo closing day listedIzuei posted a separate New Year notice on 4 Dec: check it
+Sources: Tokyo Zoo Net (5 Dec 2026), Tokyo National Museum, kahaku.go.jp, GO TOKYO, Ueno Toshogu, Walkerplus, izuei.co.jp, innsyoutei.jp. Checked 18 December 2026.
+Ameyoko's busiest days. Since the mid-1970s, people from all over Tokyo have come to Ameyoko at the end of the year to buy food for the New Year holidays, and the street is at its most crowded in the days just before New Year (Japan Tourism Agency). If you want to see it at full volume, that's the time; if you just want a walk, go another week.
+Ameyoko on 30 December 2006, the year-end rush. Photo: From Tokyo, public domain, via Wikimedia Commons
+New Year's Eve trains. On the night of 31 December, Keisei runs trains all night between Keisei Ueno and Keisei Narita (Travel Watch, 2 December 2026). For JR and the subway that night, see our New Year in Tokyo 2026–27 guide. For the rest of January around Ueno, from peonies to the sumo, see Tokyo in January 2027; in February, the plum blossom starts, covered in Tokyo in February 2027.
+If your situation is different
+Cold or wet day: the three national museums are all within 10 minutes of the Park gate, and the Tokyo National Museum stays open to 20:00 on Fridays and Saturdays. Daitoryo's stew is the warm stop on the Ameyoko side.
+With kids: the zoo is free for primary-school children and younger, and both the science museum and the Tokyo National Museum are free for under-18s. Inshotei does a children's plate (¥1,900). Our Tokyo with kids in winter page prices a zoo and museum day for a family of four.
+Arriving late: the Park gate has a remote call operator instead of staff after 20:00, and the Shinobazu gate before 7:00; use the Central gate if you need a person. Taimeiken inside the gates serves until 21:15 (Sundays 20:15), and Daitoryo until 23:30. Last trains by hotel area: Tokyo last trains.
+On a budget: the zoo is ¥600, the science museum ¥630, and Coffee Oujou's morning set starts at ¥900. Ameyoko costs nothing to walk. For a market that's better value for a meal, our Tokyo market streets compared page says which one when.
+With luggage: use the Central gate (lifts), and leave the case before the Tokyo National Museum, which won't let it in. Our Ueno Station lockers guide has every bank and the staffed counters.
+In a wheelchair or with a pushchair: Central, Park and Iriya gates only. JR East asks wheelchair users to contact the station in advance so staff can help (Eco-Mo; JR East contact centre 050-2016-1600).
 Where to stayHotels in UenoPick the side first: Asakusa exit for the Skyliner and lifts, Park side for the museums.
 Check prices on Klook →Affiliate link: same price for you, and it helps keep these guides free.
 Staying by Ueno Station: one hotel per side
 Simple and close: Asakusa exit
-Mitsui Garden Hotel Ueno is about 2 minutes from JR's Asakusa exit and about 6 minutes from Keisei Ueno (GLTJP). It suits a Skyliner arrival and early starts: the Central gate, with its lifts, is the one you use. Downside: the park and museums are on the far, west side of the station.
+Mitsui Garden Hotel Ueno is about 2 minutes from JR's Asakusa exit, 1 minute from Tokyo Metro Exit 1 and about 6 minutes from Keisei Ueno (GLTJP). It suits a Skyliner arrival and early starts: the Central gate, with its lifts, is the one you use. Downside: the park and museums are on the far side of the station.
 East side: over the Panda Bridge
-NOHGA HOTEL UENO TOKYO is about 5 minutes from the JR Iriya gate via the Panda Bridge, and 7 minutes from Keisei Ueno (hotel's access page). It suits people who'd rather sleep away from the Ameyoko crowds. Downside: Ameyoko and the park are on the other side of the tracks.
+NOHGA HOTEL UENO TOKYO is about 5 minutes from the JR Iriya gate via the Panda Bridge, 3 minutes from Tokyo Metro Exit 3 and 7 minutes from Keisei Ueno (hotel's access page). It suits people who'd rather sleep away from the Ameyoko crowds. Downside: Ameyoko and the park are on the other side of the tracks.
 Comparing Ueno with other bases? Our where to stay in Tokyo guide lines them up, and Asakusa from Narita covers the next stop east.
 Sleep a short walk from the Skyliner →
 Prices can differ between sites, so also check hotels in Tokyo on Expedia.
 📶 Ueno's two stations (JR and Keisei) are easier with a live map on your phone. A Japan eSIM from Airalo is installed before you fly and works when the Skyliner pulls in.
-📅 Good to know before you bookUeno Zoo and the Tokyo National Museum close on Mondays and over New Year; the science museum closes 28 December–1 January.
-The Tokyo National Museum doesn't allow suitcases inside (since 1 August 2026).
-Keisei's staffed baggage counter at Keisei Ueno opens 9:00–18:00.
+📅 Good to know before you bookUeno Zoo is closed 28 December–1 January and on 4 January; it opens 2 and 3 January 2027.
+The Tokyo National Museum is closed 26–31 December and opens on 1 January 2027 from 12:00 to 20:00; no suitcases inside.
+Keisei runs all-night trains between Keisei Ueno and Keisei Narita on the night of 31 December.
 Most hotels offer free cancellation, so booking near the station early costs nothing if plans change.
 One more thing: the gate that moved to the park
 On 20 March 2020 JR East opened a new Park exit building about 100 m further north, and the road outside was turned into a roundabout with a pedestrian area in front, as part of a Tokyo and Taito City road project. So the Park gate now opens onto the park entrance itself. If a map or blog puts the Park gate further south, it was made before 2020.
@@ -13216,7 +13269,7 @@ National Museum of Nature and ScienceUeno · 2–3 hoursDinosaurs and Japan's na
 View details♡ SaveView on map
 ♡ Save all 4 places
 Keep planning
-Tokyo in February 2027: snow odds and plum dates · Tokyo in January 2027: museums, peonies, sumo · Food near Ueno Station · Ueno Station lockers · Asakusa from Narita · Shibuya Station: which exit · Tokyo Station: which exit
+New Year in Tokyo 2026–27 · Tokyo in January 2027 · Tokyo in February 2027 · Food near Ueno Station · Ueno Station lockers · Asakusa from Narita · Tokyo Station: which exit · Ikebukuro Station: which exit
 You might also enjoy
 Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street WhenTokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and AnmitsuCherry Blossoms Without the Crowds: 6 Quieter Spots in Tokyo, Kyoto and Osaka, Each Rated 'Not Crowded' on Weekdays (2027 Plan)Tokyo Cherry Blossom Spots by Station: 5 Places, the Exit, the Quiet Hour and the Crowd Trap (2027 Plan, 2026 Dates)Ueno Station Coin Lockers: 119 Large Lockers in One Passage, 20 Extra-Large, and a Skyliner Bag CounterNarita In, Three Nights, Then the Shinkansen: Ueno, Tokyo Station or Shinagawa?
 More to discover in Tokyo
