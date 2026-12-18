@@ -1069,3 +1069,4 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - New Reel format "days" and CTA test "ctaplan" (brain/formats.md). Website: TOPICS.md "DAYS PLANNING" lines go first (Tokyo, Osaka new; Hokkaido 3-5-7 deepened).
 - The DM for these sends the planning page with the plan for the length they care about, then the hotel/day-trip booking line (/go/ links).
 - No teasers ("best one last"), no withholding the 3 points.
+- Ling 18 Dec 18:40: agreed. The 3 points keep giving full value; the website carries the more practical detail. Run the test, monitor 3–5 days, then Claude decides alone ("你自己做。我不再干涉"). Decision check scheduled for 22 Dec 20:07 MYT.
