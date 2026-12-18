@@ -1048,7 +1048,7 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - "Cloaking" in the terms (1.5) means hiding content from search engines to rank. Our /go/ links are visible 302 redirects with robots Disallow, so they are not that. Branded redirects and URL shorteners are not mentioned at all.
 - CJ Link Tools offer: a deep-link bookmarklet and a page script ("Deep Link Automation") for websites. There is no custom tracking domain or branded short-link feature.
 - CJ has only one promotional property: the website (Content/Blog). Suggested to Ling: add a Social property for @japanbystation (his decision).
-- CJ performance report is not real-time. Before the tests, 17 Dec showed 1 click. Recheck scheduled for 18 Dec 15:10 MYT.
+- CJ performance report is not real-time: the 2 /go/ test clicks (~11:00 MYT) were not there at 11:09 but were by 15:10 MYT (17 Dec US date row 1 -> 3 clicks), so CJ shows clicks within ~4 h, on the US (Pacific) date. CJ has no click report by SID; SIDs show only on transactions.
 - Pending offer: Abracadabra NYC (US costume shop). Not relevant to us; recommend ignoring.
 
 ## DM BOOKING LINKS ARE /go/ LINKS (Ling 18 Dec 11:11, live 12:15)
