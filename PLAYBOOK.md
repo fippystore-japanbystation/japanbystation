@@ -1080,3 +1080,8 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - Each post's /go/ link is named after its own guide (golink_for alias rows), never another page's name.
 - 18 Dec: 116 of 162 queued posts got a link. No link for posts whose guide has no tracked booking link (news, depachika, some food) — no forced or unrelated links.
 - Instagram captions and Reels still carry NO affiliate links.
+
+## /go/ SERVED BY A PAGES FUNCTION (18 Dec 20:25)
+- Cloudflare Pages honoured only the first 100 lines of _redirects: /go/ rows from line 101 on answered 404 (found after the FB deploy).
+- Fix: build.py writes functions/go/[[path]].js at the end of the build, a fixed MAP from affiliate/links.csv (active rows). It sends a 302 to the full tracking URL, an unknown slug gets 404, and there is no open redirect. Free (Pages Functions, /go/* only).
+- The /go/ lines also stay in _redirects as a fallback. Never put new non-/go/ redirects after line 100 of _redirects; keep important ones near the top.
