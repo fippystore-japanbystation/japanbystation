@@ -184,6 +184,5 @@
  "test": {
   "type": "a_to_b_emptylist",
   "note": "new-Reels batch 13 Dec"
- },
- "empty_list": true
+ }
 }

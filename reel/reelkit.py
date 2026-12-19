@@ -223,7 +223,7 @@ def render(spec, tj, wd, stills=False):
     def stack(d, cur, lt):
         upto = CARDS.index(cur) if cur in CARDS else (len(CARDS) - 1 if order.index(cur) > order.index(CARDS[-1]) else
                max([i for i, k in enumerate(CARDS) if order.index(k) < order.index(cur)], default=-1))
-        if spec.get("empty_list"):
+        if False:   # Ling 19 Dec 17:56 "不要再有123": empty 1?/2?/3? pills are switched off for good, whatever the spec says
             for j in range(upto + 1, len(CARDS)): empty_pill(d, j, 300 + j * 120)
         for i in range(upto + 1):
             c = S[CARDS[i]]["card"]; new = (CARDS[i] == cur)
@@ -286,7 +286,7 @@ def render(spec, tj, wd, stills=False):
             for i, l in enumerate(hk["lines"]):
                 r = back((lt + .45 - i * .12) / .45) if lt < 1.2 else 1.0
                 otext(d, ((W - f.getlength(l)) / 2, 500 + i * int(f.size * 1.12) + (1 - r) * 40), l, f, al(WHITE, min(1, r * 1.2)), sw=10)
-            if spec.get("empty_list"):
+            if False:   # Ling 19 Dec 17:56 "不要再有123": empty 1?/2?/3? pills are switched off for good, whatever the spec says
                 for j in range(len(CARDS)): empty_pill(d, j, 1000 + j * 120, min(1, lt / .25))
         elif s == order[-1]:
             # Ling 24 Nov: no big box over the footage at the end. One small pill at the bottom, video stays visible.
