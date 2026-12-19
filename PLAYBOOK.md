@@ -905,6 +905,11 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
 - GSC daily (28 d): 2 Dec 426 · 3 Dec 413 · 4 Dec 282 · 5 Dec 315 · 6 Dec 393 · 7 Dec 300 · 8 Dec 270 · 9 Dec 319 · 10 Dec 299 · 11 Dec 415 · 12 Dec 530 (highest, 6 clicks) · 13 Dec 65 (partial). 14–15 Dec not in the report yet (3-day lag). 24 h view now: 20 impressions (was 380–460 before 13 Dec), last update 4 h ago → looks like a real dip from ~13 Dec, not proven until the daily rows land.
 - Context: December 2026 spam update started 8 Dec (up to a week); December 2026 core update pre-announced 24 Nov, not reported live at last check. Organic search ≈ 4% of sessions (7 d: 14 of 379); AI assistants 55 (+31%), IG 162.
 - Do: no title rewrites in panic; keep 2 deep guides/day (Osaka/Tokyo/sakura); re-check 18–19 Dec when 13–15 Dec daily + page rows exist; if a core update starts, wait 7 days after it ends before judging.
+- RE-CHECK 19 Dec 10:15 MYT: REAL DROP. GSC daily impressions: 2–12 Dec 270–530/day → 13 Dec 65 · 14 Dec 14 · 15 Dec 18 · 16 Dec 12 · 17 Dec 10 (−96%). Clicks 0 since 13 Dec.
+  Google confirmed on 16 Dec that the December 2026 core update has been rolling out since 2 Dec (up to 3 weeks, so to about 23 Dec). The December spam update ran 8–9 Dec.
+  Technical checks are clean: robots.txt allows everything except /go/, pages carry index,follow, canonicals are correct, home returns 200. So it is not a block on our side.
+  Most likely cause: core/spam update re-rating a very new site that published ~290 pages in 3 weeks (scaled-content signal). The PAGES compare, page indexing and manual-actions checks were not read: Ling's laptop went offline mid-check (seed tab left on Search Console; put it back on n8n).
+  Do: (1) check Manual actions + Page indexing in GSC when the laptop is back; if there is a manual action, report it to Ling at once. (2) No mass title/meta rewrites and no deleting pages during the rollout; keep publishing slowly (≤2 deep guides/day, quality over count). (3) Judge only ~7 days after Google marks the update complete (compare with 25 Nov–1 Dec). Traffic now relies on IG, FB and AI assistants, which keep growing.
 
 
 ## CITY KEYWORDS → ONE STARTER GUIDE (Ling 16 Dec 16:16)
