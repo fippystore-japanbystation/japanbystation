@@ -203,7 +203,10 @@ const MAP = {
 "klook/how-many-days-in-osaka-winter-3": "https://klook.tpx.lu/eXIEXdnK",
 "klook/how-many-days-in-tokyo-winter": "https://klook.tpx.lu/JvSsmMdx",
 "klook/how-many-days-in-tokyo-winter-2": "https://klook.tpx.lu/QWSt8hvG",
-"klook/how-many-days-in-tokyo-winter-3": "https://klook.tpx.lu/6AiFUnBd"
+"klook/how-many-days-in-tokyo-winter-3": "https://klook.tpx.lu/6AiFUnBd",
+"klook/kansai-airport-8am-flight-where-to-sleep": "https://klook.tpx.lu/IPIxOBQm",
+"klook/sounkyo-ice-waterfall-festival-2027": "https://klook.tpx.lu/CDMZs6hR",
+"klook/japan-tax-free-refund-at-the-airport": "https://klook.tpx.lu/LSRU3Zbv"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
