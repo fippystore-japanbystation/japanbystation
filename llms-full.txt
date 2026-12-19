@@ -12954,45 +12954,120 @@ There's more to discover in Japan.Find new places, unforgettable experiences and
 
 ## Shin-Osaka to Namba Station: 16 Minutes, ¥290, No Change on the Midosuji Line
 URL: https://japanbystation.com/shin-osaka-to-namba-station
-City: Osaka · Facts checked: 2026-12-07
+City: Osaka · Facts checked: 2026-12-19
 
 Key facts:
-- Osaka Metro Midosuji Line, Shin-Osaka to Namba: 16 minutes, ¥290, no change (Jorudan, Tue 8 Dec 2026, 10:02 → 10:18).
-- Shin-Osaka departures towards Namba: about every 4 minutes on weekdays from 10:00 to 15:00; first 5:08, last 00:01 (Osaka Metro timetable, revision 14 Oct 2025).
-- JR only, Shin-Osaka to JR Namba: ¥240, 35–50 minutes with two changes via Osaka and Shin-Imamiya or Imamiya (Jorudan, 8 Dec 2026); covered by the Japan Rail Pass.
-- Osaka Metro gates take IC cards and contactless Visa, Mastercard, JCB, Amex, Diners, Discover and UnionPay cards (Osaka Metro).
+- Osaka Metro Midosuji Line, Shin-Osaka to Namba: 16 minutes, ¥290, no change, from platform 1 (Yahoo! Transit, Wednesday 13 January 2027).
+- 15 departures towards Namba between 10:00 and 10:59 on a weekday, one every 4 minutes; 8 of them start at Shin-Osaka, so they leave empty (Yahoo! Transit timetable).
+- Last train: 00:01 from Shin-Osaka, at Namba 00:16. It meets the last Nozomi from Tokyo (21:24 → Shin-Osaka 23:45). First train 05:08.
+- JR only, Shin-Osaka to JR Namba: 35 minutes, ¥240, two changes (Osaka, Shin-Imamiya); covered by the Japan Rail Pass and by Shinkansen tickets to the Osaka City Zone. The subway is not.
+- Step-free: Shinkansen South gate → JR concourse (2F) → slope → Midosuji Naka gate → lift to the platform (Osaka City barrier-free map, June 2026).
 
-Take the red Midosuji Line: 16 minutes, ¥290, no change, and a train about every 4 minutes. JR Pass holders can stay on JR to JR Namba for nothing, but it takes 35–50 minutes and two changes. Times from Osaka Metro's own timetable and Jorudan, checked 7 December 2026.
-Photo: S5A-0043, CC BY 2.0, via Wikimedia Commons · About a 3-minute read · facts checked 7 December 2026 · How we check
+Take the red Midosuji Line: 16 minutes, ¥290, no change, a train every 4 minutes, and half of them start empty at Shin-Osaka. JR Pass holders can ride JR to JR Namba for nothing extra, but it takes 35 minutes and two changes.
+Photo: S5A-0043, CC BY 2.0, via Wikimedia Commons · About a 9-minute read · updated 19 December 2026, from Yahoo! Transit samples for Wednesday 13 January 2027 and Osaka City's step-free station maps (June 2026) · How we check
 📌 Save this: which Shinkansen exit leads to the Midosuji gates for Namba, and the step-free way. Tap the image to download it (checked 9 December 2026).
-We ran the numbers: three ways to Namba
-One adult, Tuesday 8 December 2026, from 10:00 (Jorudan):
-RouteTimeFareChangesArrives at
-Midosuji Line (subway, red)16 min¥2900Namba (Osaka Metro)
-JR to Osaka + Yotsubashi Line19 min¥4201, with a 7–8 min walkNamba (Yotsubashi Line)
-JR only, via Shin-Imamiya or Imamiya35–50 min¥240 · ¥0 on a JR Pass2JR Namba
-We suggest: the Midosuji Line, even with a JR Pass. It is half the time of the JR-only route and drops you in the middle of Namba; ¥290 buys back 20–30 minutes. Last train towards Namba: 00:01 on weekdays.
+We ran the numbers: four ways from Shin-Osaka to Namba
+One adult, Wednesday 13 January 2027, leaving Shin-Osaka from 10:00 (Yahoo! Transit, checked 19 December 2026):
+OptionTimeFareBest forThe catch
+Midosuji Line, red subway, no change16 min¥290Almost everyone: Dotonbori, Shinsaibashi, Nankai, KintetsuNot JR: the JR Pass and your Shinkansen ticket don't cover it; packed at rush hour
+Same line, a train that starts at Shin-Osaka16 min¥290Big suitcase, kids, a seatEvery second train only; you may wait 4 more minutes
+JR to Osaka, walk, Yotsubashi Line from Nishi-Umeda25 min¥420Hotels on the west side of Namba (Yotsubashi Line exits)A 7-minute walk between stations and two fares; the transfer lift to the Midosuji side is closed until 2032
+JR only, via Osaka and Shin-Imamiya35 min¥240 · ¥0 on a JR Pass or city-zone ticketHotels by JR Namba / OCAT; tight budgetsTwo changes, and JR Namba is about 9 minutes' walk from the subway exits
+Times, fares and walks: Yahoo! Transit samples for 13 January 2027 (December 2026 timetables). The Yotsubashi Line train starts at Nishi-Umeda. Transfer lift closure: Osaka City barrier-free map for Namba, June 2026.
+We suggest: the Midosuji Line, even with a JR Pass. It takes half the time of the JR-only route, needs no change and drops you in the middle of Namba. ¥290 buys back about 20 minutes and two platforms with your bags.
+Where to stayHotels a short walk from the Namba Midosuji gatesCompare prices, locations and guest reviews before you book.
+Check prices on Klook →Affiliate link: same price for you, and it helps keep these guides free.
+From the Shinkansen gate to the Midosuji platform, step by step
+The Midosuji Line at Shin-Osaka runs above the street, on the 3rd floor, beside the JR station. Osaka City's barrier-free map (June 2026) shows a route with a slope and lifts, no stairs, so a suitcase rolls the whole way:
+Platform Take the lift or escalator down from your Shinkansen track to the gate floor (3F).
+South gate Leave through the Shinkansen South gate (新幹線南口). The Central gate works too, it's just a longer walk. Follow the red M and "Subway" signs.
+Concourse Go down to the JR concourse on the 2nd floor. The Eco-Mo Foundation's survey puts the walk from the South gate to the subway at about 180 m.
+Slope A gentle slope leads from the JR concourse to the Midosuji Line Naka (central) gate.
+Gate Tap an IC card or a contactless credit card. Osaka Metro takes Visa, Mastercard, JCB, Amex, Diners, Discover and UnionPay, with no sign-up.
+Up A lift from the Naka gate goes up to the platform. Trains for Namba leave from platform 1.
+Step 1: the Shinkansen South gate at Shin-Osaka. The step-free way to the subway starts here. Photo: Mister0124, CC BY-SA 4.0, via Wikimedia Commons
+Step 3: the Midosuji Line Naka gate. Tap a card and take the lift up to the platform. Photo: NatsuTV, CC0, via Wikimedia Commons
+Which train? Any train for 天王寺 Tennoji, 新金岡 Shinkanaoka or なかもず Nakamozu. They all stop at Namba, the 7th stop. Trains for 箕面萱野 Minoh-kayano run the other way, out of the city, and since the line was extended north they share the same red signs.
+How often? We counted the weekday timetable for 10:00–10:59: 15 trains, one every 4 minutes. Eight of them (at :01, :09, :17, :25, :33, :41, :49 and :57) start at Shin-Osaka and go to Tennoji, so they pull in empty. With a big case or tired kids, wait for one of those and sit down.
+The Midosuji Line platforms at Shin-Osaka, two floors above the JR concourse. Trains for Namba leave from platform 1. Photo: MaedaAkihiko, CC0, via Wikimedia Commons
+Next upOsaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening RouteMidosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the Is it already paid? Check your ticket
+Here's the proof we found. On Yahoo! Transit for 13 January 2027, Tokyo → Shin-Osaka on a regular ticket with a non-reserved Nozomi seat costs ¥13,870, and Tokyo → Namba (subway) costs ¥14,160. The difference is exactly ¥290, the subway fare. So the Midosuji ride is never on your JR ticket.
+What you holdMidosuji LineJR to JR Namba
+Regular JR ticket to the Osaka City Zone (大阪市内)¥290 extraIncluded
+Japan Rail Pass¥290 extraIncluded
+smartEX / EX app¥290 extra¥240 extra (covers the Shinkansen only)
+IC card (ICOCA, Suica…) or contactless credit card¥290 at the gate¥240 at the gate
+Fares: Yahoo! Transit, 13 January 2027. The city-zone rule (any JR station in the zone on the same ticket) is explained in our Shin-Osaka to Osaka Station guide.
+The honest catch with contactless cards: Osaka Metro charges the adult fare on them, even when a child taps. Buy children a ticket at the machine or give them their own child IC card.
+At Namba: which car, which gate, which exit
+Namba is a ten-car platform, two floors underground, and it has gates at both ends. Where you sit on the way from Shin-Osaka decides how far you walk.
+The Midosuji Line platform at Namba. The Dotonbori gates are at the north end, the back of a train from Shin-Osaka. Photo: そらみみ (Soramimi), CC BY-SA 4.0, via Wikimedia Commons
+Going toSit inGateThen
+Dotonbori, Shinsaibashi, HozenjiThe back, car 9North-east (北東改札)Exit 14, about 3 min to the canal; Exit 15-B for the lift
+Kintetsu / Hanshin Osaka-Namba (Nara, Kobe)The backNorth-west or north-eastDown to the Kintetsu west gate, with lifts
+Nankai Namba (airport trains), Takashimaya, Namba ParksThe frontSouth gates (exit-only 南南改札)Lift or stairs up to street level, Nankai gates upstairs
+JR Namba, OCAT, airport limousine busThe backNorth side; follow the JR Namba signsSigned walk west, about 9 minutes (Yahoo)
+Gates and lifts: Osaka City barrier-free maps for Namba (June 2026). Car 9 and Exit 14: Osaka Metro's boarding guide (1 April 2025) and station map (2 November 2026), as checked for our Namba exit for Dotonbori guide. Walks: Yahoo! Transit.
+At Namba: the north-east gate, the one for Dotonbori (photo taken 11 May 2025). Photo: NatsuTV, CC0, via Wikimedia Commons
+With a suitcase: every gate on the north side and the south gates has a lift down to both platforms. For Dotonbori, go out through the north-east gate to Exit 15-B, then up by the Namba HIPS lift: you come out a few steps from Exit 14. Some street lifts sit inside office buildings (Midosuji Grand Building, Kintetsu Namba Building) and the city's map lists 8:00–20:00 for them, so after dark 15-B is the safe bet.
+With a suitcase: Exit 15-B, through these doors into Namba HIPS and up by lift. Photo: NatsuTV, CC0, via Wikimedia Commons
+Not sure which of the four Namba stations your hotel is by? Which Namba Station sorts it out. Arriving with time to kill before check-in? Namba Station lockers shows the big ones.
+The JR-only route: when it's worth it
+On a Japan Rail Pass or a regular ticket to the Osaka City Zone, JR Namba is already paid. Our sample: the 10:01 JR Kyoto Line rapid from platform 8 to Osaka (10:05), the 10:13 Yamatoji Rapid to Shin-Imamiya (10:26), then the 10:31 local to JR Namba, in at 10:36. 35 minutes, ¥240 if you pay.
+JR Namba, under OCAT: about 9 minutes on foot from the subway, by Yahoo's walk. Photo: トレインファン, CC BY-SA 4.0, via Wikimedia Commons
+It suits you only if your hotel is by JR Namba / OCAT, or your next move is the airport limousine bus that leaves from there. For anywhere else, JR Namba is a 9-minute walk from the subway, so you'd be paying with 20 minutes to save ¥290. Not sure the pass pays off at all? Japan Rail Pass: when it pays does the maths.
+The honest catch: two changes, at Osaka and Shin-Imamiya, both on busy platforms. With luggage that is the part that hurts, not the fare.
+Late arrival, early start, and New Year
+You needTrainAt
+Last Nozomi from Tokyo, then NambaTokyo 21:24 → Shin-Osaka 23:45 (track 22), then the 00:01 MidosujiNamba 00:16
+Other late trains from Shin-Osaka23:41, 23:46, 23:56, 00:0116 min later
+First train Shin-Osaka → Namba05:0805:22
+First train Namba → Shin-Osaka05:1005:24
+Last train Namba → Shin-Osaka00:1000:27
+Yahoo! Transit, weekday Wednesday 13 January 2027, checked 19 December 2026. Weekend and holiday timetables differ slightly.
+The 23:45 arrival gives you 16 minutes to reach the 00:01. That's enough on the step-free route above if you don't stop, but not for a shop or a locker. Miss it and the JR Kyoto Line still runs to Osaka until 00:41 (our Shin-Osaka to Osaka Station guide), but the subway from Umeda will have stopped too, so it's a taxi from there.
+New Year's Eve 2026: Osaka Metro runs no all-night trains on 31 December; JR adds Osaka Loop Line trains from about midnight to 3:00, roughly every 10 minutes (MATCHA's summary of the operators' notices, 14 December 2026). If you count down in Namba, plan to walk or taxi home after the subway's last train. New Year in Osaka 2026–27 has every line.
+Going back: Namba to your Shinkansen
+The ride is the same 16 minutes and ¥290, but allow about 30 from the Namba platform. Our sample: the 10:01 from Namba (platform 2) reached Shin-Osaka at 10:17, and Yahoo! Transit put it on the 10:30 Nozomi from track 27, 13 minutes later.
+Namba Board a train for 新大阪 Shin-Osaka or 箕面萱野 Minoh-kayano on platform 2. Yahoo suggests the front or middle cars.
+Shin-Osaka Leave by the Naka gate and follow the slope down to the JR concourse (2F).
+Shinkansen Go up to the 3rd floor and in through the Shinkansen South or Central gate; lifts go up to every track (4F).
+Leaving from Shin-Osaka early? The first Midosuji train from Namba is at 05:10, in Shin-Osaka at 05:24. More on the station itself, including the food floors, is in Shin-Osaka Station: which exit and Shin-Osaka food and lockers.
 Before you flyJapan eSIM from AiraloSet it up before you fly, so maps and train apps work the moment you land.
 See plans on Airalo →Affiliate link: same price for you, and it helps keep these guides free.
-From the Shinkansen gate to the Midosuji platform
-Osaka Metro's station guide shows a route from the JR lines and the Shinkansen to its Naka (central) gate with a slope, not stairs, so a suitcase rolls the whole way. Follow the red M signs and "Subway" after the Shinkansen gate. The Kita (north) gate also has lifts down to the platforms.
-Gate Leave the Shinkansen through the central or south gate and follow the red M "Midosuji Line" signs.
-Naka gate Tap your IC card or a contactless credit card on the reader. Osaka Metro takes Visa, Mastercard, JCB, Amex, Diners, Discover and UnionPay.
-Platform Take any train for Tennoji, Shinkanaoka or Nakamozu (天王寺 · 新金岡 · なかもず). All of them stop at Namba. Trains for Minoh-kayano go the wrong way.
-The Midosuji Line platforms at Shin-Osaka. Photo: MaedaAkihiko, CC0, via Wikimedia Commons
-How often? On weekdays from 10:00 to 15:00 a train leaves for Namba about every 4 minutes, Osaka Metro's timetable shows. The first is at 5:08 and the last at 00:01. With a big case at rush hour, let a packed train go: the next one is only minutes behind.
-Next upOsaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening RouteMidosuji's 4 km of lights, Nakanoshima's projection mapping, Namba's million LEDs and the Which car, and which Namba exit
-Going to Dotonbori or Shinsaibashi? Ride near the back of the train (the Umeda end). At Namba you step off by the north gates, and Exit 14 is about 3 minutes from the canal, Osaka Metro says. With luggage, use Exit 15-B and the Namba HIPS lift next to it. Our Namba exit for Dotonbori page has the walk step by step.
-The Midosuji Line platform at Namba. Photo: そらみみ (Soramimi), CC BY-SA 4.0, via Wikimedia Commons
-Hotel near Nankai Namba or Takashimaya? Ride near the front instead and leave by the south gates. Not sure which of the four Namba stations your hotel is by? Which Namba Station sorts it out. Haven't booked yet? Besides Namba, consider a hotel by Yodoyabashi or Hommachi, a few stops earlier on the same train: they are in the business district, so you get the same direct ride from Shin-Osaka and a shorter one, and Namba's neon is still only minutes away by subway.
-The JR route: when it's worth it
-On a Japan Rail Pass, or a paper Shinkansen ticket to the Osaka City Zone (大阪市内), JR to JR Namba is already paid: that ticket lets you get off at any JR station in the zone. Change at Osaka to the Loop Line, then at Shin-Imamiya or Imamiya to the Yamatoji Line. Jorudan gives 35–50 minutes. smartEX tickets cover only the Shinkansen.
-JR Namba sits under OCAT, west of the subway. Photo: トレインファン, CC BY-SA 4.0, via Wikimedia Commons
-It suits you only if your hotel is by JR Namba / OCAT, or the airport limousine bus there is your next move. For everywhere else, JR Namba is a 5–10 minute walk from the subway's Namba exits, so the ¥290 Midosuji ride usually wins. Sleeping at Shin-Osaka instead? Shin-Osaka vs Osaka Station helps you choose, and Shin-Osaka food and lockers covers a few hours before check-in.
-📱 Map apps tell you which end of the train to board, as long as your phone has data from the moment you land: a Japan eSIM from Airalo installs before you fly.
-One more thing: the Minoh-kayano trap
-The Midosuji Line now runs north beyond Shin-Osaka to Minoh-kayano, so trains in both directions share the same red signs. Trains for 箕面萱野 Minoh-kayano go away from the city. Check the destination for 天王寺 Tennoji, 新金岡 Shinkanaoka or なかもず Nakamozu before you board, and you'll be in Namba in 16 minutes.
-Source: Osaka Metro timetable for Shin-Osaka (directions Nakamozu and Minoh-kayano), revision 14 October 2025. Checked 7 December 2026.
+Eat or stop at either end: nine places, with hours and the catch
+All rated 4.0★ or higher on Google Maps when we checked on 19 December 2026. Hours and price bands are from their Google listings that day.
+PlaceOrder or doHoursWhere
+Coffee House Sancho 喫茶サンチョCoffee and a morning set, under ¥1,00007:20–20:20 dailyShin-Osaka, JR 1F, Aji-no-Koji
+551 Horai, SOTOE shopButaman pork buns, under ¥1,000Until 21:30Shin-Osaka 3F, outside the gates
+551 Horai, inside the Shinkansen gatesSit-down Chinese, ¥1,000–2,000Until 21:00Shin-Osaka 3F, inside the Central gate
+Dotonbori Imai 道頓堀今井Kitsune or duck udon, ¥1,000–2,00011:30–21:00, closed WedNamba Exit 14, on Dotonbori
+Ajinoya 味乃家 本店Okonomiyaki, ¥2,000–3,00011:00–22:00, closed MonNamba, near Exit 14, 2F
+Meoto Zenzai 夫婦善哉Hot red-bean soup in two bowls, under ¥1,00010:00–22:00 dailyHozenji lane, Exit 14
+Hozenji 法善寺The moss-covered Fudo statue, freeOpen 24 hoursHozenji lane, Exit 14
+Daikoku 大黒Kayaku rice with soup, ¥1,000–2,00011:30–14:30, closed Sun, MonWest of Midosuji, Exit 25
+Tsurutontan SoemonchoUdon in a huge bowl, ¥1,000–2,00011:00–06:00; Sat–Sun to 08:00Soemoncho, east end of Dotonbori
+Osaka's pork buns: Horai Honkan's on the left, 551 Horai's on the right (2010 photo). Photo: アイス, CC BY-SA 4.0, via Wikimedia Commons
+Before the train: Sancho is the early one, open from 07:20 on the JR station's ground floor. 551 Horai's buns are what Osaka people carry onto the Shinkansen; the shop outside the gates opens later into the evening than the restaurant inside. The catch: the takeaway queue at 551 can be long around dinner time, so buy them on the way in, not with five minutes to spare.
+After you arrive in Namba: on a cold January evening, Imai's udon is the warm, quiet sit-down, but it's shut on Wednesdays. Ajinoya is the classic okonomiyaki, closed on Mondays. Daikoku is lunch only and shut Sunday and Monday, so it's for a weekday arrival around noon. Off the last Nozomi at 00:16? Tsurutontan stays open until 06:00, and Hozenji's lane is lit and open all night.
+The Fudo statue at Hozenji. The moss comes from all the water. Photo: Ethan Doyle White, CC BY-SA 4.0, via Wikimedia Commons
+Want more choice? Food near Namba Station has breakfast to late night, and Namba exit for Dotonbori covers the Glico sign, which is under a cover until spring 2027.
+If your situation is different
+Rain or a cold night: the whole trip is indoors until you leave the Namba gates. For Dotonbori, Exit 14 comes up about 3 minutes from the canal; the covered Ebisubashi-suji arcade keeps you dry most of the way to Nankai. What to pack for 3°C: Osaka winter: what to wear.
+Kids or a pushchair: wait for a train that starts at Shin-Osaka (every second one) so you can sit together, and take the lift route both ends. Don't tap a child through on a contactless credit card: it charges the adult fare.
+Arriving late: the last train is 00:01, and it is exactly the one the last Nozomi from Tokyo connects to. If your Shinkansen runs late, ask at the Shinkansen gate, and don't count on the subway waiting.
+Tight budget: JR-only to JR Namba is ¥240, or free on a pass or a city-zone ticket. It costs you about 20 minutes and two changes.
+Lots of luggage: the Midosuji Line at the morning and evening rush is packed; the timetable shows a train every 3 minutes in the 8 o'clock hour, so let a full one go. Leave big cases at Shin-Osaka or Namba first if you'll sightsee before check-in.
+Wheelchair or step-free: both stations have lift routes on Osaka City's June 2026 maps. Skip the JR + Yotsubashi option: the transfer lift between the Yotsubashi and Midosuji sides of Namba is closed for construction until the end of March 2032 (planned).
+Staying elsewhere in the city: the same red line also stops at Umeda (about 7 min), Yodoyabashi, Hommachi and Shinsaibashi before Namba, and at Tennoji after it. Planning the rest of the trip? How many days in Osaka in winter has day-by-day plans.
+📱 Map apps tell you which end of the train to board and when the next empty train leaves, as long as your phone has data from the moment you land: a Japan eSIM from Airalo installs before you fly.
+📅 Good to know before you book
+Choosing a hotel? Anything within a few minutes of the Midosuji Line's Namba gates keeps this a one-train, 16-minute trip. Look through hotels a short walk from the Namba Midosuji gates on Expedia before you pick, and check which of the four Namba stations it's closest to.
+JR Pass or not: the pass doesn't cover the subway; for Tokyo–Osaka alone it often doesn't pay. See when it pays.
+Timetables change every March: the samples here are for January 2027; we'll re-check after the spring timetable change.
+One more thing: every second train starts empty
+At rush hour the Midosuji Line is the busiest line in Osaka, and trains coming down from Minoh-kayano and Esaka arrive at Shin-Osaka already full. But the timetable shows that in a typical hour, every second southbound train (the ones for 天王寺 Tennoji) starts at Shin-Osaka. They wait at the platform with the doors open and nobody aboard. Let the full one go, take the empty one 4 minutes later, and you'll ride to Namba sitting down with your suitcase in front of you.
+Source: Midosuji Line weekday timetable at Shin-Osaka towards Nakamozu / Tennoji (Yahoo! Transit station timetable, January 2027), checked 19 December 2026.
 Some links on this page are affiliate links. If you book through them, Japan by Station may earn a small commission at no extra cost to you. Fares and timetables change, so check before you go.
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
@@ -13003,8 +13078,8 @@ View details♡ SaveView on map
 Walk to a 33 m WaterfallMinoh Falls · Minoh · Half dayA 33 m waterfall at the top of a 2.7 km riverside path, 26 minutes from Umeda.
 View details♡ SaveView on map
 ♡ Save all 3 places
-Keep planning
-Food near Namba Station · Namba Station lockers · Shin-Osaka to Osaka Station · Shin-Osaka to Kyoto · Namba to Kyoto Station · Shin-Osaka Station: which exit
+Keep planning Osaka
+Namba exit for Dotonbori · Which Namba Station · Food near Namba Station · Namba Station lockers · Shin-Osaka to Osaka Station · Shin-Osaka Station: which exit · Shin-Osaka to Kyoto · Namba to Kyoto Station · New Year in Osaka · How many days in Osaka
 You might also enjoy
 Nara Park from Osaka: Namba Wins by About 20 Minutes (41 Min, ¥680 on Kintetsu)Osaka Castle: Go Inside or Just the Park? ¥1,200 for an 8-Floor Museum, a 50 m View and Toyotomi's Buried WallsOsaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)Wakayama Castle and Kuroshio Market in One Day Without a Car: Market First, Castle by 14:45Yoshino Cherry Blossoms 2027: Why We'd Go on 8 or 9 April, and When Nara Park Is the Better Day Trip From OsakaShin-Osaka Station: 30 Places to Eat and Where to Leave Your Bags
 More to discover in Osaka

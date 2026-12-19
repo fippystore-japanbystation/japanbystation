@@ -1062,7 +1062,7 @@
    "lines": [
     "If you'd like someone to show you around first: there are Sapporo food tours where an English-speaking guide takes you through the market and orders with you, then you can go back on your own. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo food",
@@ -1706,7 +1706,7 @@
    "lines": [
     "If you'd rather not queue alone: there are evening food tours in Sapporo with soup curry, ramen and seafood stops, with a guide who orders for you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo Station food",
@@ -2093,7 +2093,7 @@
    "lines": [
     "If you'd like someone to take you round the food in Sapporo: there are evening food tours where an English-speaking guide orders with you (seafood, ramen, soup curry). It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "region": "hokkaido"
  },
@@ -2113,7 +2113,7 @@
    "lines": [
     "If you'd like someone to take you round the food in Sapporo: there are evening food tours where an English-speaking guide orders with you (seafood, ramen, soup curry). It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "region": "hokkaido"
  },
@@ -2527,7 +2527,7 @@
    "lines": [
     "If you want the easy version: there are Susukino evening food tours where a guide orders the lamb barbecue and ramen with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo everyday eats",
@@ -3228,10 +3228,10 @@
   "title": "Shin-Osaka to Namba Station: 16 Minutes, ¥290, No Change on the Midosuji Line",
   "teaser": {
    "lines": [
-    "In short: 16 minutes and ¥290 on the red Midosuji Line, no change. JR Pass holders can stay on JR, but it takes twice as long.",
-    "Quick look at what's inside: 16 minutes and ¥290 on the red Midosuji Line, no change. JR Pass holders can stay on JR, but it takes twice as long.",
-    "The short version: 16 minutes and ¥290 on the red Midosuji Line, no change. JR Pass holders can stay on JR, but it takes twice as long.",
-    "What's in it: 16 minutes and ¥290 on the red Midosuji Line, no change. JR Pass holders can stay on JR, but it takes twice as long."
+    "In short: 16 minutes and ¥290 on the red Midosuji Line, no change, a train every 4 minutes. JR Pass holders can stay on JR, but it takes about twice as long.",
+    "Quick look at what's inside: 16 minutes and ¥290 on the red Midosuji Line, no change, a train every 4 minutes. JR Pass holders can stay on JR, but it takes about twice as long.",
+    "The short version: 16 minutes and ¥290 on the red Midosuji Line, no change, a train every 4 minutes. JR Pass holders can stay on JR, but it takes about twice as long.",
+    "What's in it: 16 minutes and ¥290 on the red Midosuji Line, no change, a train every 4 minutes. JR Pass holders can stay on JR, but it takes about twice as long."
    ]
   },
   "region": "osaka"
@@ -8672,7 +8672,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8697,7 +8697,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8722,7 +8722,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8747,7 +8747,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
+   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
   },
   "dm": {
    "short": "Sapporo soup curry",

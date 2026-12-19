@@ -149,7 +149,8 @@ const MAP = {
 "expedia/fukuoka-yatai-how-they-work": "https://expedia.com/affiliate/D3ZV3T3",
 "klook/sapporo-station-which-exit": "https://klook.tpx.lu/AoS4YEPb",
 "klook/sapporo-station-to-jozankei-onsen-bus": "https://klook.tpx.lu/CoMCi6GP",
-"klook/daimaru-sapporo-food-hall": "https://klook.tpx.lu/cvRC4PP9"
+"klook/daimaru-sapporo-food-hall": "https://klook.tpx.lu/cvRC4PP9",
+"expedia/shin-osaka-to-namba-station": "https://expedia.com/affiliate/SgEPmsB"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
