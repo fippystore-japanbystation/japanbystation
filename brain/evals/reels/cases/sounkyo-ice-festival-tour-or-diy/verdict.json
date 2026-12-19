@@ -1,0 +1,20 @@
+{
+ "slug": "sounkyo-ice-festival-tour-or-diy",
+ "spec": "reel/specs/sounkyo-ice-festival-tour-or-diy.json",
+ "video": "reel/out/sounkyo-ice-festival-tour-or-diy.mp4",
+ "why_in_set": "daytrip (one Klook day trip: icebreaker + Sounkyo ice festival, 170418): tour vs DIY, 2 points, 33.8 s. DM line added this run: DMBOOK sounkyo-ice-waterfall-festival-2027 → klook.tpx.lu/CDMZs6hR (same tour link as WINTERFESTIVAL/drift ice), plus BOOK entry for the tour.",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "snowy gorge video + Sounkyo ice festival photo (hook); icebreaker wake in ice videos (generic icebreaker, illustrative for the Garinko boat), lit ice festival crop (lit ice at night), winter stream (boat can't sail); festival crop (¥1,000, lit to 9:30), Sounkyo canyon at night, snowy gorge videos (bus 110 min, hot-spring stay); Sapporo snow night CTA."
+  },
+  "J2 facts from checked sources": {
+   "pass": true,
+   "why": "guide sources (Sounkyo Tourism Association, Dohoku Bus, checked 12 Dec): 23 Jan–7 Mar 2027, ¥1,000, to 21:30, bus ~110 min; Klook 170418 in facts.md 17 Dec: 12.5 h, no lunch, ice not promised, boat cancelled → museum + ¥5,000 back."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "festival visitors tiny in the distance"
+  }
+ }
+}

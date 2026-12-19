@@ -1,0 +1,174 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "otaru-winter-tips-v2",
+ "format": "recut",
+ "test": "moretips",
+ "keyword": "OTARU",
+ "guide": "otaru-from-sapporo-half-day-or-overnight",
+ "hook_type": "QUESTION → 2 TIPS",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "dark",
+  "right",
+  "63"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Sapporo",
+  "Zenibako"
+ ],
+ "more": [
+  "Who each plan suits",
+  "Eat like a local",
+  "Otaru and a snow park in one day: how it works",
+  "If you stay: three bases"
+ ],
+ "promise": "Re-cut (new hook, new first clip) of otaru-winter-3-tips (20k views / 704 shares), 2 points: stay until dark (December dark ~16:00, 63 gas lamps on the canal) and train from Sapporo ~41 min ¥800, sit on the right for the sea after Zenibako, check the board says Otaru (facts.md 18 Dec: Sapporo–Otaru 41–46 min ¥800). Guide adds 4 more h2 sections (who each plan suits, eat like a local, Otaru + snow park day, three bases to stay).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Otaru day trip?",
+   "2 tips to get",
+   "it right"
+  ]
+ },
+ "cover": {
+  "title": "Otaru day trip?|2 tips to get|it right",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_otcanal.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_otcanal.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Otaru day trip? Two tips to get it right.",
+     "Otaru day trip? 2 tips to get it right."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_otcanalb.mp4"
+    ],
+    [
+     "ot_35505746.jpg"
+    ],
+    [
+     "ot_31415727.jpg"
+    ],
+    [
+     "ot_35505746_b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go after lunch, and stay until dark.",
+     "One: go after lunch, and stay until dark."
+    ],
+    [
+     "In December, it gets dark by about four.",
+     "In December, it gets dark by about 4 pm."
+    ],
+    [
+     "That's when sixty-three gas lamps light up the canal, and the snow turns gold.",
+     "That's when 63 gas lamps light up the canal, and the snow turns gold."
+    ],
+    [
+     "Leave before that, and you miss the best part.",
+     "Leave before that, and you miss the best part."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Stay until dark",
+    "small": "canal lamps from about 4 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ot_31415386.jpg"
+    ],
+    [
+     "v_ot_tracks.mp4"
+    ],
+    [
+     "v_ot_window.mp4"
+    ],
+    [
+     "ot_39083416.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take the train, and sit on the right.",
+     "Two: take the train, and sit on the right."
+    ],
+    [
+     "It's about forty-one minutes from Sapporo, and eight hundred yen.",
+     "It's about 41 minutes from Sapporo, and ¥800."
+    ],
+    [
+     "After Zenibako, the line runs right along the sea.",
+     "After Zenibako, the line runs right along the sea."
+    ],
+    [
+     "Not every train goes all the way, so check the board says Otaru.",
+     "Not every train goes all the way, so check the board says Otaru."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Train: sit on the right",
+    "small": "41 min, ¥800, sea view"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150440.mp4"
+    ],
+    [
+     "v_spk_31150436.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four more tips in our full Otaru guide.",
+     "4 more tips in our full Otaru guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru day trip? 2 tips to get it right ❄️🏮\nHokkaido this winter\n\n1️⃣ Go after lunch, stay until dark\nIn December it's dark by about 4 pm. That's when 63 gas lamps light up the canal and the snow turns gold.\n\n2️⃣ Take the train, sit on the right\nAbout 41 min from Sapporo, ¥800. After Zenibako the line runs along the sea. Check the board says Otaru: not every train goes all the way.\n\n📤 Send this to whoever you're going with.\n💬 4 more tips in our full Otaru guide (who each plan suits, where to eat, Otaru + a snow park in one day, where to stay). Comment DM and we'll send it.\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Photos and video clips: Pexels.\n\n#Otaru #Hokkaido #Sapporo #OtaruCanal #JapanWinter"
+}

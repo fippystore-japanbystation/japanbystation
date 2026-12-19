@@ -1,0 +1,20 @@
+{
+ "slug": "kansai-early-flight-sleep-in-rinku",
+ "spec": "reel/specs/kansai-early-flight-sleep-in-rinku.json",
+ "video": "reel/out/kansai-early-flight-sleep-in-rinku.mp4",
+ "why_in_set": "transport, Osaka port of the proven airport type ('airport: before you fly'); guide kansai-airport-8am-flight-where-to-sleep had no Reel. 2 points, 34.5 s. DM line added this run (DMBOOK_CUSTOM: rapi:t for later flights, klook.tpx.lu/IPIxOBQm).",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "plane taking off (hook), Rinku Gate Tower (Rinku Town), Nankai Namba platforms (first train 5:15), Kansai Airport Station (one stop away), Rinku crop (5:38); KIX T1 departures hall (airport hotel), airport walkway video (walkway into T1, illustrative), dawn terminal video; rapi:t train + dawn terminal for CTA."
+  },
+  "J2 facts from checked sources": {
+   "pass": true,
+   "why": "guide (Jorudan Jan 2027 samples, Booking.com 12–13 Jan prices, checked 9 Dec 2026): Namba first 5:15, alarm 4:35; Rinku 6 min ¥370, 5:38; Hotel Nikko walkway to T1, ¥18,600 for two, ~15 min more sleep."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "walkway passengers mid-distance, no close faces; dawn traveller seen from the side, small"
+  }
+ }
+}

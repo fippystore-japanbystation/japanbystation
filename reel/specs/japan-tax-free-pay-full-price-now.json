@@ -1,0 +1,159 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-tax-free-pay-full-price-now",
+ "format": "viral",
+ "keyword": "TAXREFUND",
+ "guide": "japan-tax-free-refund-at-the-airport",
+ "hook_type": "QUESTION → 2 RULES",
+ "opening_type": "a plain question",
+ "series": "Japan trip basics",
+ "emph": [
+  "full price",
+  "¥5,000",
+  "before",
+  "Red"
+ ],
+ "pronounce": [
+  "Japan"
+ ],
+ "promise": "Japan tax-free since 1 Nov 2026 (Japan Tourism Agency refund-method page + FAQ, read 19 Dec 2026): pay tax-inclusive price, refund after customs confirmation at departure; ¥5,000+ before tax, same shop same day; 90 days; kiosk or Visit Japan Web BEFORE baggage check-in with all goods; green = done, red = customs; per-receipt rule: one item missing/used = whole receipt void. Page adds: how the money comes back (card/app/cash, fees, one passport each), 4 ways to lose it, Narita kiosk locations per terminal, Visit Japan Web option at 7 airports, ¥3,000 departure tax.",
+ "hook": {
+  "tag": "JAPAN TRIP BASICS",
+  "lines": [
+   "Shopping in Japan?",
+   "Tax-free works",
+   "differently now"
+  ]
+ },
+ "cover": {
+  "title": "Shopping in Japan?|Tax-free|changed",
+  "category": "JAPAN TRIP BASICS",
+  "color": "sun",
+  "clip": "v_tf_takeshita.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_tf_takeshita.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shopping in Japan? Tax-free works differently now.",
+     "Shopping in Japan? Tax-free works differently now."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_tf_neko.mp4"
+    ],
+    [
+     "v_tf_street.mp4"
+    ],
+    [
+     "v_tf_bags.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: you pay the full price now.",
+     "One: you pay the full price now."
+    ],
+    [
+     "Since November, the tax comes back at the airport, not in the shop.",
+     "Since November, the tax comes back at the airport, not in the shop."
+    ],
+    [
+     "You still need five thousand yen before tax, in one shop, on one day.",
+     "You still need ¥5,000 before tax, in one shop, on one day."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Pay full price",
+    "small": "tax back at the airport"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tf_narita2.jpg"
+    ],
+    [
+     "v_tf_selfcheck.mp4"
+    ],
+    [
+     "tf_narita2b.jpg"
+    ],
+    [
+     "v_tf_handbags.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: do the tax-free kiosk before you check in your bags.",
+     "Two: do the tax-free kiosk before you check in your bags."
+    ],
+    [
+     "Scan your passport, with all your shopping next to you.",
+     "Scan your passport, with all your shopping next to you."
+    ],
+    [
+     "Red means customs wants to see it, and a checked bag can't come back.",
+     "Red means customs wants to see it, and a checked bag can't come back."
+    ],
+    [
+     "Ate one snack from a receipt? Nothing on that receipt counts.",
+     "Ate one snack from a receipt? Nothing on that receipt counts."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Kiosk before check-in",
+    "small": "one receipt, all items"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_tf_ameyoko.mp4"
+    ],
+    [
+     "v_tf_market.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to whoever's doing the shopping.",
+     "Send this to whoever's doing the shopping."
+    ],
+    [
+     "Comment D M for our full tax-free guide.",
+     "Comment DM for our full tax-free guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shopping in Japan? Tax-free works differently now 🛍️✈️\nJapan trip basics\n\n1️⃣ You pay the full price now\nSince 1 November 2026, shops charge the tax and you get it back after a customs check when you leave. Still at least ¥5,000 before tax, in one shop, on one day, and the goods have to leave Japan within 90 days.\n\n2️⃣ Kiosk BEFORE you check in your bags\nScan your passport at the tax-free kiosk with all your shopping next to you. Green = done. Red = show it to customs, and a checked bag can't come back out. If one item from a receipt is missing or used (yes, snacks too), nothing on that receipt is refunded.\n\n📤 Send this to whoever you're going with (or whoever's doing the shopping).\n💬 Comment DM and we'll send you our full guide (how the money comes back, the fees, Narita terminal by terminal, and 4 ways to lose the refund).\n➕ Follow us for more Japan tips.\n\n📷🎥 Photos and video: Pexels; Nanashinodensyaku (CC BY-SA 4.0) via Wikimedia Commons.\n\n#JapanTravel #TaxFree #JapanShopping #TokyoTravel #JapanTips"
+}

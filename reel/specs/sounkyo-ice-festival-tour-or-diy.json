@@ -1,0 +1,172 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sounkyo-ice-festival-tour-or-diy",
+ "format": "daytrip",
+ "keyword": "SOUNKYO",
+ "guide": "sounkyo-ice-waterfall-festival-2027",
+ "hook_type": "QUESTION → TOUR OR DIY",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "12-hour",
+  "¥5,000",
+  "¥1,000",
+  "110 minutes"
+ ],
+ "pronounce": [
+  "Sounkyo",
+  "Sapporo",
+  "Mombetsu",
+  "Asahikawa"
+ ],
+ "promise": "Sounkyo Ice Waterfall Festival 23 Jan–7 Mar 2027 (guide, Sounkyo Tourism Association checked 12 Dec): ¥1,000, weekdays 17:00–21:30, weekends from 11:00; Dohoku Bus Asahikawa–Sounkyo ~110 min ¥2,140. Klook 170418 (facts.md 17 Dec): Garinko icebreaker (Mombetsu) + Sounkyo festival, 12.5 h from Sapporo, no lunch, drift ice not promised, if the boat is cancelled → drift ice museum + ¥5,000 back. Page adds: costs table day vs night, who it suits, Kamikawa shortcut ¥890, Kurodake Ropeway by day, where to stay, Taisetsu Dam lake park.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sounkyo ice festival?",
+   "2 ways",
+   "from Sapporo"
+  ]
+ },
+ "cover": {
+  "title": "Sounkyo ice festival?|2 ways|from Sapporo",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sk_fest1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_sk_gorge.mp4"
+    ],
+    [
+     "sk_fest1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sounkyo ice festival? Two ways from Sapporo.",
+     "Sounkyo ice festival? 2 ways from Sapporo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_sk_icebreak.mp4"
+    ],
+    [
+     "v_sk_icebreak2.mp4"
+    ],
+    [
+     "sk_fest1c.jpg"
+    ],
+    [
+     "v_sk_stream.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the twelve-hour tour.",
+     "One: the 12-hour tour."
+    ],
+    [
+     "It pairs an icebreaker boat at Mombetsu with the lit ice at night.",
+     "It pairs an icebreaker boat at Mombetsu with the lit ice at night."
+    ],
+    [
+     "Lunch isn't included, and drift ice isn't promised.",
+     "Lunch isn't included, and drift ice isn't promised."
+    ],
+    [
+     "If the boat can't sail, you get the ice museum and five thousand yen back.",
+     "If the boat can't sail, you get the ice museum and ¥5,000 back."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "12-hour tour",
+    "small": "icebreaker + ice festival"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_fest1b.jpg"
+    ],
+    [
+     "sk_canyon.jpg"
+    ],
+    [
+     "v_sk_gorgeb.mp4"
+    ],
+    [
+     "v_sk_gorgec.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go yourself, and sleep there.",
+     "Two: go yourself, and sleep there."
+    ],
+    [
+     "Entry is one thousand yen, and it's lit until 9:30 pm.",
+     "Entry is ¥1,000, and it's lit until 9:30 pm."
+    ],
+    [
+     "But the bus from Asahikawa takes about 110 minutes each way.",
+     "But the bus from Asahikawa takes about 110 minutes each way."
+    ],
+    [
+     "So book a hot-spring hotel, and soak after the ice.",
+     "So book a hot-spring hotel, and soak after the ice."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "DIY: stay the night",
+    "small": "¥1,000, 23 Jan–7 Mar"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_spk_31150441.mp4"
+    ],
+    [
+     "v_spk_31150440.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sounkyo guide.",
+     "Comment DM for our full Sounkyo guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sounkyo ice festival? 2 ways from Sapporo 🧊❄️\nSounkyo Ice Waterfall Festival · 23 Jan–7 Mar 2027\n\n1️⃣ The 12-hour tour\nAn icebreaker boat at Mombetsu, then the lit ice at night, all from Sapporo. Lunch isn't included and drift ice isn't promised. If the boat can't sail, you get the drift ice museum and ¥5,000 back.\n\n2️⃣ Go yourself and sleep there\nEntry ¥1,000, lit until 9:30 pm (weekdays from 5 pm, weekends from 11 am). The bus from Asahikawa takes about 110 minutes each way, so stay at a hot-spring hotel and soak after the ice.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sounkyo guide (the cheaper Kamikawa shortcut, the ropeway by day, where to stay).\n➕ Follow us for more Hokkaido tips.\n\n📷🎥 Video: Pexels. Photos: Outside147 (CC BY-SA 3.0), Big Ben in Japan (CC BY-SA 2.0) via Wikimedia Commons.\n\n#Sounkyo #Hokkaido #HokkaidoWinter #IceFestival #JapanWinter"
+}

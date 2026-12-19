@@ -1,0 +1,20 @@
+{
+ "slug": "japan-tax-free-pay-full-price-now",
+ "spec": "reel/specs/japan-tax-free-pay-full-price-now.json",
+ "video": "reel/out/japan-tax-free-pay-full-price-now.mp4",
+ "why_in_set": "v3 run 19 Dec ~21:00 MYT: the day's VIRAL Reel (first one; Japan-wide 'what changed', built to be sent: 'Send this to whoever's doing the shopping' inside the video). New guide japan-tax-free-refund-at-the-airport (TAXREFUND) written this run from the Japan Tourism Agency pages; adds how the money comes back, fees, one passport each, 4 ways to lose it, Narita kiosks by terminal, Visit Japan Web, ¥3,000 departure tax. DM line: Japan eSIM (klook.tpx.lu/LSRU3Zbv).",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Takeshita Street video (hook, Japan shopping), maneki-neko souvenir shelf with yen prices (pay full price), Japanese shopping arcade (tax back at airport), shopping bags (¥5,000 one shop); Narita T2 departure lobby (kiosk before check-in), self-service kiosk video (scan passport), Narita lobby crop (red/customs), bag handed over (receipt rule); Ameyoko + arcade for send line + CTA. Airport kiosk video is a non-Japanese airport, used as an illustrative kiosk (no text claims it is Japan)."
+  },
+  "J2 facts from checked sources": {
+   "pass": true,
+   "why": "Japan Tourism Agency refund-method page + traveller FAQ (read 19 Dec 2026): pay tax-inclusive since 1 Nov 2026, ¥5,000 before tax same store same day, kiosk/VJW before baggage check-in with all goods, green/red, checked bags can't be retrieved, per-receipt rule, consumables used in Japan not eligible. Added to facts.md."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds in public streets at a distance, backs; no close faces, no minors in focus"
+  }
+ }
+}

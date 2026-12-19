@@ -1,0 +1,20 @@
+{
+ "slug": "otaru-winter-tips-v2",
+ "spec": "reel/specs/otaru-winter-tips-v2.json",
+ "video": "reel/out/otaru-winter-tips-v2.mp4",
+ "why_in_set": "RECUT (max 1/day) of otaru-winter-3-tips (20.4k views / 704 shares): new 9-word hook 'Day trip to Otaru? 2 tips to get it right', new first clip (Otaru canal boat in snow video, the original opened on Sapporo snow), 2 points, 30.6 s; moretips test ending '4 more tips' = guide h2s not covered (Who each plan suits; Eat like a local; Otaru and a snow park in one day; If you stay: three bases).",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Otaru canal video in snow (hook), daytime canal boat (after lunch), canal at dusk (dark by 4), lit lanterns by the canal at night (lamps), dusk crop (leave before); snowy train at night (take the train), snowy tracks video (41 min), snowy view from a Japanese train window (along the sea, winter water view), platform sign 'For Otaru' (check the board); Sapporo snowy night for CTA."
+  },
+  "J2 facts from checked sources": {
+   "pass": true,
+   "why": "facts.md: Sapporo–Otaru 41–46 min ¥800 (18 Dec); canal 63 gas lamps, dark ~4 pm in December, sea after Zenibako (original Reel, otaru guide sources)."
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "boat passengers small and in winter gear, no close faces"
+  }
+ }
+}

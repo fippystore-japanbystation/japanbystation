@@ -1,0 +1,162 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kansai-early-flight-sleep-in-rinku",
+ "format": "transport",
+ "keyword": "RINKU",
+ "guide": "kansai-airport-8am-flight-where-to-sleep",
+ "hook_type": "QUESTION → 2 OPTIONS",
+ "opening_type": "a plain question",
+ "series": "Osaka this winter",
+ "emph": [
+  "4:35",
+  "Rinku Town",
+  "¥370",
+  "Hotel Nikko"
+ ],
+ "pronounce": [
+  "Kansai",
+  "Namba",
+  "Rinku",
+  "Osaka"
+ ],
+ "promise": "8 am flight from KIX (guide kansai-airport-8am-flight-where-to-sleep, Jorudan Jan 2027 samples, Booking.com 12–13 Jan 2027 prices, checked 9 Dec 2026): Namba first Nankai 5:15 → 5:58, alarm 4:35; Rinku Town one stop, 6 min, ¥370, 5:38 → 5:44, alarm ~5:05, hotels ¥7,540–11,000 vs ¥11,880 Namba; Hotel Nikko KIX 3 min walk to station + walkway to T1, ¥18,600 for two, ~15–20 min more sleep; Peach T2 shuttle ~10 min. Page adds: who it suits, numbers table, the 5:28 fallback, Rinku hotels (Star Gate on the station, corner rooms facing the airport), domestic-flight answer.",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "Early flight",
+   "from Kansai?",
+   "2 ways to sleep longer"
+  ]
+ },
+ "cover": {
+  "title": "Early flight from Kansai?|2 ways to|sleep longer",
+  "category": "OSAKA THIS WINTER",
+  "color": "sky",
+  "clip": "kx_rapit.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_kx_takeoff.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Early flight from Kansai? Two ways to sleep longer.",
+     "Early flight from Kansai? 2 ways to sleep longer."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kx_rinku.jpg"
+    ],
+    [
+     "kx_namba.jpg"
+    ],
+    [
+     "kx_station.jpg"
+    ],
+    [
+     "kx_rinkub.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: sleep in Rinku Town, not Namba.",
+     "One: sleep in Rinku Town, not Namba."
+    ],
+    [
+     "From Namba, the first train is 5:15, so your alarm goes at 4:35.",
+     "From Namba, the first train is 5:15, so your alarm goes at 4:35."
+    ],
+    [
+     "Rinku Town is one stop away: six minutes, three hundred seventy yen.",
+     "Rinku Town is one stop away: 6 minutes, ¥370."
+    ],
+    [
+     "Take the 5:38, and sleep until about five.",
+     "Take the 5:38, and sleep until about 5:00."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Sleep in Rinku Town",
+    "small": "6 min to the airport, ¥370"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kx_t1.jpg"
+    ],
+    [
+     "v_kx_walkway.mp4"
+    ],
+    [
+     "v_kx_morning.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the airport hotel, if you have kids or big bags.",
+     "Two: the airport hotel, if you have kids or big bags."
+    ],
+    [
+     "Hotel Nikko walks you straight into Terminal 1.",
+     "Hotel Nikko walks you straight into Terminal 1."
+    ],
+    [
+     "It's about fifteen minutes more sleep, for around eighteen thousand six hundred yen for two.",
+     "It's about 15 minutes more sleep, for around ¥18,600 for two."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Airport hotel",
+    "small": "walkway to Terminal 1"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kx_rapit.jpg"
+    ],
+    [
+     "v_kx_morningb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kansai Airport guide.",
+     "Comment DM for our full Kansai Airport guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Early flight from Kansai? 2 ways to sleep longer ✈️😴\nOsaka this winter\n\n1️⃣ Sleep in Rinku Town, not Namba\nFrom Namba the first train is 5:15, so for an 8 am international flight your alarm goes at 4:35. Rinku Town is one stop from the airport: 6 minutes, ¥370. Take the 5:38 and sleep until about 5:00. On our sample night the hotels there were cheaper too.\n\n2️⃣ The airport hotel, with kids or big bags\nHotel Nikko is a short walk from the station, with a walkway into Terminal 1. About 15 more minutes of sleep, for around ¥18,600 for two on our date.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full guide (the numbers for each option, the backup train, the Peach Terminal 2 shuttle, and which Rinku hotel has rooms facing the airport).\n➕ Follow us for more Osaka tips.\n\n📷🎥 Video: Pexels. Photos: 663highland (CC BY 2.5), MaedaAkihiko (CC0), AirportTerminalGuy (CC BY 4.0), 日根野 (CC BY-SA 4.0) via Wikimedia Commons.\n\n#Osaka #KansaiAirport #KIX #OsakaTravel #JapanTravel"
+}
