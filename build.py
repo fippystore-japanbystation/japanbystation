@@ -1875,14 +1875,19 @@ for _v in _kw.values():
     for _u in [_b.get("url"),(_b.get("alt") or {}).get("url")]+[o[1] for o in _b.get("opts",[])]:
         if _u: _bk[_u]=min(_bk.get(_u,_gslug),_gslug)
 _gomap=_gm2.golinks(_bk,today)
-def _gosub(_b):
+# Ling 19 Dec 20:16 (DM showed "Asahiyama Zoo" with a /go/klook/otaru-snow-light-path-2027 link): DM links are named after
+# the guide the DM is about (golink_for alias), so the link never shows another page's name.
+def _gosub(_b,_gslug):
     _b=dict(_b)
-    if _b.get("url") in _gomap: _b["url"]=_gomap[_b["url"]]
-    if _b.get("alt"): _b["alt"]=dict(_b["alt"],url=_gomap.get(_b["alt"].get("url"),_b["alt"].get("url")))
-    if _b.get("opts"): _b["opts"]=[[o[0],_gomap.get(o[1],o[1])]+list(o[2:]) for o in _b["opts"]]
+    def _gl(u):
+        if not u: return u
+        return _gm2.golink_for(u,_gslug,today) or _gomap.get(u,u)
+    if _b.get("url"): _b["url"]=_gl(_b["url"])
+    if _b.get("alt"): _b["alt"]=dict(_b["alt"],url=_gl(_b["alt"].get("url")))
+    if _b.get("opts"): _b["opts"]=[[o[0],_gl(o[1])]+list(o[2:]) for o in _b["opts"]]
     return _b
 for _k,_v in list(_kw.items()):
-    if isinstance(_v,dict) and _v.get("book"): _kw[_k]=dict(_v,book=_gosub(_v["book"]))
+    if isinstance(_v,dict) and _v.get("book"): _kw[_k]=dict(_v,book=_gosub(_v["book"],_v["url"].rsplit("/",1)[-1]))
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
