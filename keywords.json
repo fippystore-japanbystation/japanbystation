@@ -72,7 +72,7 @@
    "lines": [
     "Once you've picked the area, you can compare rooms for your dates in one search. The map view helps a lot in Kyoto, since the bus stop matters more than the address. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/food-near-kyoto-station"
+   "url": "https://japanbystation.com/go/expedia/kyoto-where-to-stay-first-trip"
   },
   "region": "kyoto"
  },
@@ -92,7 +92,7 @@
    "lines": [
     "Once you've picked the area, you can compare rooms around Odori, Sapporo Station and Susukino for your dates in one search, with the map view to check the walk to the station. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/sapporo-station-coin-lockers"
+   "url": "https://japanbystation.com/go/expedia/sapporo-where-to-stay-first-trip"
   },
   "dm": {
    "short": "where to stay in Sapporo",
@@ -142,7 +142,7 @@
    "lines": [
     "Once you know which part of Hakone suits you, you can compare ryokan and hotels there for your dates in one search. Worth filtering for rooms with a private bath if that matters to you. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/gora-to-lake-ashi-bus-or-ropeway"
+   "url": "https://japanbystation.com/go/expedia/hakone-base-yumoto-gora-lake-ashi"
   },
   "region": "tokyo"
  },
@@ -815,7 +815,7 @@
    "lines": [
     "Once you know which area suits you, you can compare rooms there for your dates in one search, and the map view shows how far each one is from the station. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/shinjuku-five-minutes-with-a-suitcase"
+   "url": "https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip"
   },
   "dm": {
    "short": "where to stay in Tokyo",
@@ -840,7 +840,7 @@
    "lines": [
     "When you've got your budget and area, you can compare rooms for your dates in one search and sort by price. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/osaka-christmas-markets-2026"
+   "url": "https://japanbystation.com/go/expedia/osaka-hotels-by-budget"
   },
   "region": "osaka"
  },
@@ -860,7 +860,7 @@
    "lines": [
     "Once you've picked Hakata or Tenjin, you can compare rooms there for your dates in one search. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/fukuoka-yatai-how-they-work"
+   "url": "https://japanbystation.com/go/expedia/fukuoka-where-to-stay-first-trip"
   }
  },
  "ONSEN": {
@@ -988,7 +988,7 @@
    "lines": [
     "Once you know whether you're driving, you can compare rooms for your dates in one search and check parking in the filters. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/naha-okinawa-in-winter"
+   "url": "https://japanbystation.com/go/expedia/naha-where-to-stay-do-you-need-a-car"
   }
  },
  "NANKAI": {
@@ -1062,7 +1062,7 @@
    "lines": [
     "If you'd like someone to show you around first: there are Sapporo food tours where an English-speaking guide takes you through the market and orders with you, then you can go back on your own. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/sapporo-where-locals-eat"
   },
   "dm": {
    "short": "Sapporo food",
@@ -1269,7 +1269,7 @@
    "lines": [
     "If you want a snow day without planning it: there's a day tour that leaves from the TV Tower in Odori with a snow park, Otaru's canal and Shiroi Koibito Park. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+   "url": "https://japanbystation.com/go/klook/sapporo-in-december-2026"
   },
   "dm": {
    "short": "Sapporo in December",
@@ -1319,7 +1319,7 @@
    "lines": [
     "If you're taking the bullet train: you can book your Shinkansen seat in English ahead and pick your train, handy around weekends and holidays when seats go fast. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where"
+   "url": "https://japanbystation.com/go/klook/shin-osaka-vs-osaka-station"
   },
   "dm": {
    "short": "Shin-Osaka vs Osaka Station",
@@ -1706,7 +1706,7 @@
    "lines": [
     "If you'd rather not queue alone: there are evening food tours in Sapporo with soup curry, ramen and seafood stops, with a guide who orders for you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/food-near-sapporo-station"
   },
   "dm": {
    "short": "Sapporo Station food",
@@ -2369,11 +2369,11 @@
     ],
     [
      "Asahiyama Zoo penguins day tour",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei-3"
     ]
    ]
   },
@@ -2408,11 +2408,11 @@
     ],
     [
      "Asahiyama Zoo penguins day tour",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei-3"
     ]
    ]
   },
@@ -2527,7 +2527,7 @@
    "lines": [
     "If you want the easy version: there are Susukino evening food tours where a guide orders the lamb barbecue and ramen with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/sapporo-everyday-eats-jingisukan-miso"
   },
   "dm": {
    "short": "Sapporo everyday eats",
@@ -2552,7 +2552,7 @@
    "lines": [
     "If you're taking the bullet train: you can book your Shinkansen seat in English ahead and pick your train, handy around weekends and holidays when seats go fast. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where"
+   "url": "https://japanbystation.com/go/klook/tokyo-to-kyoto-osaka-shinkansen"
   },
   "dm": {
    "short": "Tokyo to Kyoto by Shinkansen",
@@ -2831,19 +2831,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book-2"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book-3"
     ]
    ]
   },
@@ -2870,19 +2870,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book-2"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/sapporo-winter-day-trips-to-book-3"
     ]
    ]
   },
@@ -3100,19 +3100,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing",
+   "url": "https://japanbystation.com/go/klook/osaka-one-extra-day-kobe-nara-kyoto",
    "opts": [
     [
      "Nara day tour",
-     "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing"
+     "https://japanbystation.com/go/klook/osaka-one-extra-day-kobe-nara-kyoto"
     ],
     [
      "Kobe day tour",
-     "https://japanbystation.com/go/klook/kobe-kitano-and-waterfront-in-one-day"
+     "https://japanbystation.com/go/klook/osaka-one-extra-day-kobe-nara-kyoto-2"
     ],
     [
      "Himeji Castle tickets",
-     "https://japanbystation.com/go/klook/himeji-castle-and-garden-back-in-osaka"
+     "https://japanbystation.com/go/klook/osaka-one-extra-day-kobe-nara-kyoto-3"
     ]
    ]
   },
@@ -3139,7 +3139,7 @@
    "lines": [
     "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+   "url": "https://japanbystation.com/go/klook/sapporo-winter-things-i-wish-i-knew"
   },
   "dm": {
    "short": "Sapporo winter tips",
@@ -3164,7 +3164,7 @@
    "lines": [
     "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+   "url": "https://japanbystation.com/go/klook/sapporo-winter-things-i-wish-i-knew"
   },
   "dm": {
    "short": "Sapporo winter tips",
@@ -3309,19 +3309,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast",
+   "url": "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji",
    "opts": [
     [
      "Mt Fuji + Lake Kawaguchiko day tour",
-     "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+     "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji"
     ],
     [
      "Snow monkeys day tour from Tokyo",
-     "https://japanbystation.com/go/klook/jigokudani-snow-monkeys-from-tokyo"
+     "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji-2"
     ],
     [
      "Hakone Freepass, if you go on your own",
-     "https://japanbystation.com/go/klook/hakone-freepass-ryokan-one-night"
+     "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji-3"
     ]
    ]
   },
@@ -3348,19 +3348,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast",
+   "url": "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji",
    "opts": [
     [
      "Mt Fuji + Lake Kawaguchiko day tour",
-     "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+     "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji"
     ],
     [
      "Snow monkeys day tour from Tokyo",
-     "https://japanbystation.com/go/klook/jigokudani-snow-monkeys-from-tokyo"
+     "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji-2"
     ],
     [
      "Hakone Freepass, if you go on your own",
-     "https://japanbystation.com/go/klook/hakone-freepass-ryokan-one-night"
+     "https://japanbystation.com/go/klook/tokyo-one-extra-day-nikko-hakone-fuji-3"
     ]
    ]
   },
@@ -3657,7 +3657,7 @@
    "lines": [
     "If you want to compare Noda with Umeda for your dates, one search on the map shows both side by side. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/nakazakicho-vs-umeda-hotel"
+   "url": "https://japanbystation.com/go/expedia/noda-osaka-base-for-umeda"
   },
   "region": "osaka"
  },
@@ -3677,7 +3677,7 @@
    "lines": [
     "If you'd like someone to order for you: there are Osaka food tours through Shinsekai and Namba with a guide who knows these dishes. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/osaka-local-markets"
+   "url": "https://japanbystation.com/go/klook/osaka-dishes-visitors-never-order"
   },
   "dm": {
    "short": "Osaka local dishes",
@@ -3818,7 +3818,7 @@
    "lines": [
     "If you want to try a bunch of them in one go: there are Osaka street-food tours with someone who knows the stalls. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/osaka-local-markets"
+   "url": "https://japanbystation.com/go/klook/akashiyaki-vs-osaka-takoyaki"
   }
  },
  "ARIMA": {
@@ -3849,7 +3849,7 @@
    "lines": [
     "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+   "url": "https://japanbystation.com/go/klook/asahiyama-zoo-in-winter-from-sapporo"
   },
   "dm": {
    "short": "Asahiyama Zoo",
@@ -3874,7 +3874,7 @@
    "lines": [
     "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+   "url": "https://japanbystation.com/go/klook/asahiyama-zoo-in-winter-from-sapporo"
   },
   "dm": {
    "short": "Asahiyama Zoo",
@@ -3899,7 +3899,7 @@
    "lines": [
     "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+   "url": "https://japanbystation.com/go/klook/asahiyama-zoo-in-winter-from-sapporo"
   },
   "dm": {
    "short": "Asahiyama Zoo",
@@ -3924,7 +3924,7 @@
    "lines": [
     "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/biei-blue-pond-winter-from-sapporo"
+   "url": "https://japanbystation.com/go/klook/furano-in-winter-from-sapporo"
   },
   "dm": {
    "short": "Furano in winter",
@@ -3949,7 +3949,7 @@
    "lines": [
     "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/biei-blue-pond-winter-from-sapporo"
+   "url": "https://japanbystation.com/go/klook/furano-in-winter-from-sapporo"
   },
   "dm": {
    "short": "Furano in winter",
@@ -3974,7 +3974,7 @@
    "lines": [
     "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/biei-blue-pond-winter-from-sapporo"
+   "url": "https://japanbystation.com/go/klook/furano-in-winter-from-sapporo"
   },
   "dm": {
    "short": "Furano in winter",
@@ -4291,7 +4291,7 @@
    "lines": [
     "If the free distillery tour slots are gone or the train times don't fit, there are day tours from Sapporo that stop at the Yoichi distillery with transport sorted. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei"
+   "url": "https://japanbystation.com/go/klook/yoichi-whisky-distillery-from-otaru"
   },
   "dm": {
    "short": "Yoichi distillery",
@@ -4316,7 +4316,7 @@
    "lines": [
     "If the free distillery tour slots are gone or the train times don't fit, there are day tours from Sapporo that stop at the Yoichi distillery with transport sorted. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei"
+   "url": "https://japanbystation.com/go/klook/yoichi-whisky-distillery-from-otaru"
   },
   "dm": {
    "short": "Yoichi distillery",
@@ -4341,7 +4341,7 @@
    "lines": [
     "If the free distillery tour slots are gone or the train times don't fit, there are day tours from Sapporo that stop at the Yoichi distillery with transport sorted. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei"
+   "url": "https://japanbystation.com/go/klook/yoichi-whisky-distillery-from-otaru"
   },
   "dm": {
    "short": "Yoichi distillery",
@@ -4764,7 +4764,7 @@
    "lines": [
     "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/uji-tea-food-beyond-matcha-ice-cream"
+   "url": "https://japanbystation.com/go/klook/uji-noon-start-byodoin-or-matcha-first"
   },
   "region": "kyoto"
  },
@@ -4784,7 +4784,7 @@
    "lines": [
     "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/uji-tea-food-beyond-matcha-ice-cream"
+   "url": "https://japanbystation.com/go/klook/uji-noon-start-byodoin-or-matcha-first"
   },
   "region": "kyoto"
  },
@@ -5011,7 +5011,7 @@
    "lines": [
     "If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-rail-pass-which-one-pays"
   },
   "dm": {
    "short": "Hokkaido Rail Pass",
@@ -5036,7 +5036,7 @@
    "lines": [
     "If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-rail-pass-which-one-pays"
   },
   "dm": {
    "short": "Hokkaido Rail Pass",
@@ -5280,7 +5280,7 @@
    "lines": [
     "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+   "url": "https://japanbystation.com/go/klook/otaru-aquarium-in-winter-with-kids"
   },
   "dm": {
    "short": "Otaru Aquarium",
@@ -5305,7 +5305,7 @@
    "lines": [
     "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+   "url": "https://japanbystation.com/go/klook/otaru-aquarium-in-winter-with-kids"
   },
   "dm": {
    "short": "Otaru Aquarium",
@@ -5428,7 +5428,7 @@
    "lines": [
     "If you'd rather not race the last train, you can compare rooms near where you'll be in the evening for your dates in one search. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/shinjuku-five-minutes-with-a-suitcase"
+   "url": "https://japanbystation.com/go/expedia/tokyo-last-train-times-and-where-to-stay"
   },
   "dm": {
    "short": "Tokyo last trains",
@@ -6873,7 +6873,7 @@
    "lines": [
     "If Hirakata is the one: you can get the park entry e-ticket in English before you go. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/hirakata-park-after-lunch-pass-or-pay"
+   "url": "https://japanbystation.com/go/klook/osaka-winter-drives-with-kids"
   },
   "region": "osaka"
  },
@@ -6901,11 +6901,11 @@
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027-2"
     ],
     [
      "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
-     "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora"
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027-3"
     ]
    ]
   },
@@ -6935,11 +6935,11 @@
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027-2"
     ],
     [
      "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
-     "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora"
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027-3"
     ]
    ]
   },
@@ -7075,7 +7075,7 @@
    "lines": [
     "If you're doing two or three light-ups in one evening: the Tokyo Subway Ticket covers Naka-Meguro, Kudanshita and Roppongi, so you can just hop on. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/tokyo-ic-card-or-subway-pass"
+   "url": "https://japanbystation.com/go/klook/tokyo-night-sakura-illuminations"
   },
   "dm": {
    "short": "Tokyo night cherry blossom",
@@ -7100,7 +7100,7 @@
    "lines": [
     "If you'd rather not drive the Fuji day yourself: there are Mt Fuji day tours from Tokyo, book once the forecast looks clearer. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+   "url": "https://japanbystation.com/go/klook/tokyo-winter-drives-fuji-hakone-nikko"
   },
   "region": "tokyo"
  },
@@ -7133,7 +7133,7 @@
    "lines": [
     "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-station-which-exit"
+   "url": "https://japanbystation.com/go/klook/new-chitose-airport-to-sapporo"
   },
   "dm": {
    "short": "New Chitose Airport",
@@ -7374,19 +7374,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-2",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days"
     ],
     [
      "Sapporo-Furano rail pass, for the 5-day plan",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-3"
     ]
    ]
   },
@@ -7413,19 +7413,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-2",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days"
     ],
     [
      "Sapporo-Furano rail pass, for the 5-day plan",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-3"
     ]
    ]
   },
@@ -7452,19 +7452,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-2",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days"
     ],
     [
      "Sapporo-Furano rail pass, for the 5-day plan",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-winter-3-5-or-7-days-3"
     ]
    ]
   },
@@ -7491,19 +7491,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter"
     ],
     [
      "Sapporo-Furano rail pass, if you go by train",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-3"
     ]
    ]
   },
@@ -7530,19 +7530,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter"
     ],
     [
      "Sapporo-Furano rail pass, if you go by train",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-3"
     ]
    ]
   },
@@ -7569,19 +7569,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter"
     ],
     [
      "Sapporo-Furano rail pass, if you go by train",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-3"
     ]
    ]
   },
@@ -7608,19 +7608,19 @@
    "lines": [
     "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where",
+   "url": "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays",
    "opts": [
     [
      "Single Shinkansen tickets, booked in English",
-     "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays"
     ],
     [
      "Kansai-Hiroshima Area Pass (Miyajima ferry included)",
-     "https://japanbystation.com/go/klook/hiroshima-miyajima-one-day"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays-2"
     ],
     [
      "Sapporo-Furano Area Pass, for Hokkaido",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays-3"
     ]
    ]
   },
@@ -7646,19 +7646,19 @@
    "lines": [
     "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where",
+   "url": "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays",
    "opts": [
     [
      "Single Shinkansen tickets, booked in English",
-     "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays"
     ],
     [
      "Kansai-Hiroshima Area Pass (Miyajima ferry included)",
-     "https://japanbystation.com/go/klook/hiroshima-miyajima-one-day"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays-2"
     ],
     [
      "Sapporo-Furano Area Pass, for Hokkaido",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays-3"
     ]
    ]
   },
@@ -7684,19 +7684,19 @@
    "lines": [
     "If the big pass doesn't pay for your route, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where",
+   "url": "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays",
    "opts": [
     [
      "Single Shinkansen tickets, booked in English",
-     "https://japanbystation.com/go/klook/japan-cherry-blossom-2027-when-and-where"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays"
     ],
     [
      "Kansai-Hiroshima Area Pass (Miyajima ferry included)",
-     "https://japanbystation.com/go/klook/hiroshima-miyajima-one-day"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays-2"
     ],
     [
      "Sapporo-Furano Area Pass, for Hokkaido",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/japan-rail-pass-when-it-pays-3"
     ]
    ]
   },
@@ -7722,7 +7722,7 @@
    "lines": [
     "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+   "url": "https://japanbystation.com/go/klook/mt-fuji-lake-kawaguchi-one-day-from"
   },
   "dm": {
    "short": "Mt Fuji one day",
@@ -7747,7 +7747,7 @@
    "lines": [
     "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+   "url": "https://japanbystation.com/go/klook/mt-fuji-lake-kawaguchi-one-day-from"
   },
   "dm": {
    "short": "Mt Fuji one day",
@@ -7772,7 +7772,7 @@
    "lines": [
     "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+   "url": "https://japanbystation.com/go/klook/mt-fuji-lake-kawaguchi-one-day-from"
   },
   "dm": {
    "short": "Mt Fuji one day",
@@ -7797,7 +7797,7 @@
    "lines": [
     "If you're a family or a group with big bags: there's a private van from your hotel door in Sapporo to New Chitose Airport, so no dragging suitcases through snow or busy trains. Just pick \"Airport drop-off\" when you book. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-station-which-exit"
+   "url": "https://japanbystation.com/go/klook/new-chitose-airport-before-your-flight"
   },
   "dm": {
    "short": "New Chitose before your flight",
@@ -7822,7 +7822,7 @@
    "lines": [
     "If you're a family or a group with big bags: there's a private van from your hotel door in Sapporo to New Chitose Airport, so no dragging suitcases through snow or busy trains. Just pick \"Airport drop-off\" when you book. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-station-which-exit"
+   "url": "https://japanbystation.com/go/klook/new-chitose-airport-before-your-flight"
   },
   "dm": {
    "short": "New Chitose before your flight",
@@ -7899,7 +7899,7 @@
    "lines": [
     "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/tokyo-to-sapporo-plane-or-train"
   },
   "dm": {
    "short": "Tokyo to Sapporo",
@@ -7924,7 +7924,7 @@
    "lines": [
     "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/tokyo-to-sapporo-plane-or-train"
   },
   "dm": {
    "short": "Tokyo to Sapporo",
@@ -7949,7 +7949,7 @@
    "lines": [
     "Once you land in Sapporo: the Sapporo-Furano Area Pass gives you 4 days of JR trains, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/tokyo-to-sapporo-plane-or-train"
   },
   "dm": {
    "short": "Tokyo to Sapporo",
@@ -7974,7 +7974,7 @@
    "lines": [
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/furano-lavender-biei-blue-pond-from"
+   "url": "https://japanbystation.com/go/klook/hokkaido-in-summer-june-july-or-august"
   },
   "dm": {
    "short": "Hokkaido in summer",
@@ -7999,7 +7999,7 @@
    "lines": [
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/furano-lavender-biei-blue-pond-from"
+   "url": "https://japanbystation.com/go/klook/hokkaido-in-summer-june-july-or-august"
   },
   "dm": {
    "short": "Hokkaido in summer",
@@ -8024,7 +8024,7 @@
    "lines": [
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/furano-lavender-biei-blue-pond-from"
+   "url": "https://japanbystation.com/go/klook/hokkaido-in-summer-june-july-or-august"
   },
   "dm": {
    "short": "Hokkaido in summer",
@@ -8049,7 +8049,7 @@
    "lines": [
     "If you land on July or August: there's a day tour from Sapporo, about 10 hours, with Farm Tomita in lavender season, the Shikisai-no-Oka flower hills and the Blue Pond, so you don't need a car. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/furano-lavender-biei-blue-pond-from"
+   "url": "https://japanbystation.com/go/klook/hokkaido-in-summer-june-july-or-august"
   },
   "dm": {
    "short": "Hokkaido in summer",
@@ -8074,19 +8074,19 @@
    "lines": [
     "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027",
    "opts": [
     [
      "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
-     "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027"
     ],
     [
      "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-3"
     ]
    ]
   },
@@ -8113,19 +8113,19 @@
    "lines": [
     "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027",
    "opts": [
     [
      "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
-     "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027"
     ],
     [
      "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-3"
     ]
    ]
   },
@@ -8152,19 +8152,19 @@
    "lines": [
     "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027",
    "opts": [
     [
      "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
-     "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027"
     ],
     [
      "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-3"
     ]
    ]
   },
@@ -8191,19 +8191,19 @@
    "lines": [
     "If you'd rather have the transport sorted, these day tours from Sapporo are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora",
+   "url": "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027",
    "opts": [
     [
      "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
-     "https://japanbystation.com/go/klook/abashiri-drift-ice-cruise-aurora"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027"
     ],
     [
      "Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/hokkaido-winter-festivals-2027-3"
     ]
    ]
   },
@@ -8394,7 +8394,7 @@
    "lines": [
     "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/mount-moiwa-ropeway-night-view"
+   "url": "https://japanbystation.com/go/klook/sapporo-half-day-winter-ski-jump-sleigh"
   },
   "dm": {
    "short": "Sapporo half day",
@@ -8419,7 +8419,7 @@
    "lines": [
     "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/mount-moiwa-ropeway-night-view"
+   "url": "https://japanbystation.com/go/klook/sapporo-half-day-winter-ski-jump-sleigh"
   },
   "dm": {
    "short": "Sapporo half day",
@@ -8444,7 +8444,7 @@
    "lines": [
     "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/mount-moiwa-ropeway-night-view"
+   "url": "https://japanbystation.com/go/klook/sapporo-half-day-winter-ski-jump-sleigh"
   },
   "dm": {
    "short": "Sapporo half day",
@@ -8469,7 +8469,7 @@
    "lines": [
     "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/mount-moiwa-ropeway-night-view"
+   "url": "https://japanbystation.com/go/klook/sapporo-half-day-winter-ski-jump-sleigh"
   },
   "dm": {
    "short": "Sapporo half day",
@@ -8494,7 +8494,7 @@
    "lines": [
     "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/mount-moiwa-ropeway-night-view"
+   "url": "https://japanbystation.com/go/klook/sapporo-half-day-winter-ski-jump-sleigh"
   },
   "dm": {
    "short": "Sapporo half day",
@@ -8519,7 +8519,7 @@
    "lines": [
     "If your dates don't match the summer weeks: the Sapporo Beer Garden by the beer museum is open all year, with all-you-can-eat lamb BBQ (some plans with free-flow beer) and a table you can book ahead. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-beer-museum-and-beer-garden"
+   "url": "https://japanbystation.com/go/klook/sapporo-odori-beer-garden-summer"
   },
   "dm": {
    "short": "Sapporo beer garden",
@@ -8544,7 +8544,7 @@
    "lines": [
     "If your dates don't match the summer weeks: the Sapporo Beer Garden by the beer museum is open all year, with all-you-can-eat lamb BBQ (some plans with free-flow beer) and a table you can book ahead. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-beer-museum-and-beer-garden"
+   "url": "https://japanbystation.com/go/klook/sapporo-odori-beer-garden-summer"
   },
   "dm": {
    "short": "Sapporo beer garden",
@@ -8569,7 +8569,7 @@
    "lines": [
     "If your dates don't match the summer weeks: the Sapporo Beer Garden by the beer museum is open all year, with all-you-can-eat lamb BBQ (some plans with free-flow beer) and a table you can book ahead. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/sapporo-beer-museum-and-beer-garden"
+   "url": "https://japanbystation.com/go/klook/sapporo-odori-beer-garden-summer"
   },
   "dm": {
    "short": "Sapporo beer garden",
@@ -8594,19 +8594,19 @@
    "lines": [
     "If you have a day outside the city that week, these day tours from Sapporo are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/sapporo-snow-festival-2027",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/sapporo-snow-festival-2027"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/sapporo-snow-festival-2027-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/sapporo-snow-festival-2027-3"
     ]
    ]
   },
@@ -8633,19 +8633,19 @@
    "lines": [
     "If you have a day outside the city that week, these day tours from Sapporo are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/sapporo-snow-festival-2027",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/sapporo-snow-festival-2027"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/sapporo-snow-festival-2027-2"
     ],
     [
      "Snow park + Otaru canal + Shiroi Koibito Park",
-     "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+     "https://japanbystation.com/go/klook/sapporo-snow-festival-2027-3"
     ]
    ]
   },
@@ -8672,7 +8672,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/sapporo-soup-curry-how-to-order"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8697,7 +8697,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/sapporo-soup-curry-how-to-order"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8722,7 +8722,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/sapporo-soup-curry-how-to-order"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8747,7 +8747,7 @@
    "lines": [
     "If you'd like company for the first bowl: there are Sapporo food tours where an English-speaking guide takes you round and orders with you. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/daimaru-sapporo-food-hall"
+   "url": "https://japanbystation.com/go/klook/sapporo-soup-curry-how-to-order"
   },
   "dm": {
    "short": "Sapporo soup curry",
@@ -8823,7 +8823,7 @@
    "lines": [
     "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-what-changed-this-winter"
   },
   "dm": {
    "short": "what changed in Hokkaido",
@@ -8848,7 +8848,7 @@
    "lines": [
     "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-what-changed-this-winter"
   },
   "dm": {
    "short": "what changed in Hokkaido",
@@ -8873,7 +8873,7 @@
    "lines": [
     "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-what-changed-this-winter"
   },
   "dm": {
    "short": "what changed in Hokkaido",
@@ -8898,7 +8898,7 @@
    "lines": [
     "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-what-changed-this-winter"
   },
   "dm": {
    "short": "what changed in Hokkaido",
@@ -8923,7 +8923,7 @@
    "lines": [
     "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+   "url": "https://japanbystation.com/go/klook/hokkaido-what-changed-this-winter"
   },
   "dm": {
    "short": "what changed in Hokkaido",
@@ -8948,19 +8948,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-2"
     ],
     [
      "Sapporo-Furano rail pass, if you go by train",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-3"
     ]
    ]
   },
@@ -8987,19 +8987,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-2"
     ],
     [
      "Sapporo-Furano rail pass, if you go by train",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-3"
     ]
    ]
   },
@@ -9026,19 +9026,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "url": "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter",
    "opts": [
     [
      "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
-     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter"
     ],
     [
      "Noboribetsu Hell Valley + Lake Toya",
-     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-2"
     ],
     [
      "Sapporo-Furano rail pass, if you go by train",
-     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+     "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-3"
     ]
    ]
   },
@@ -9065,19 +9065,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing",
+   "url": "https://japanbystation.com/go/klook/how-many-days-in-osaka-winter",
    "opts": [
     [
      "Nara day tour",
-     "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing"
+     "https://japanbystation.com/go/klook/how-many-days-in-osaka-winter"
     ],
     [
      "Himeji Castle tickets",
-     "https://japanbystation.com/go/klook/himeji-castle-and-garden-back-in-osaka"
+     "https://japanbystation.com/go/klook/how-many-days-in-osaka-winter-2"
     ],
     [
      "Kobe day tour",
-     "https://japanbystation.com/go/klook/kobe-kitano-and-waterfront-in-one-day"
+     "https://japanbystation.com/go/klook/how-many-days-in-osaka-winter-3"
     ]
    ]
   },
@@ -9099,19 +9099,19 @@
    "lines": [
     "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
    ],
-   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast",
+   "url": "https://japanbystation.com/go/klook/how-many-days-in-tokyo-winter",
    "opts": [
     [
      "Mt Fuji + Lake Kawaguchiko day tour",
-     "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+     "https://japanbystation.com/go/klook/how-many-days-in-tokyo-winter"
     ],
     [
      "Hakone Freepass, for the 7-day plan",
-     "https://japanbystation.com/go/klook/hakone-freepass-ryokan-one-night"
+     "https://japanbystation.com/go/klook/how-many-days-in-tokyo-winter-2"
     ],
     [
      "Snow monkeys day tour from Tokyo",
-     "https://japanbystation.com/go/klook/jigokudani-snow-monkeys-from-tokyo"
+     "https://japanbystation.com/go/klook/how-many-days-in-tokyo-winter-3"
     ]
    ]
   },
@@ -9133,7 +9133,7 @@
    "lines": [
     "Once you know which area suits you, you can compare rooms there for your dates in one search, and the map view shows how far each one is from the station. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/shinjuku-five-minutes-with-a-suitcase"
+   "url": "https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip"
   },
   "dm": {
    "short": "where to stay in Tokyo",
@@ -9159,7 +9159,7 @@
    "lines": [
     "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+   "url": "https://japanbystation.com/go/klook/sapporo-winter-things-i-wish-i-knew"
   },
   "dm": {
    "short": "Sapporo winter tips",
@@ -9202,7 +9202,7 @@
    "lines": [
     "Once you know whether you're driving, you can compare rooms for your dates in one search and check parking in the filters. It's on Expedia here if it helps:"
    ],
-   "url": "https://japanbystation.com/go/expedia/naha-okinawa-in-winter"
+   "url": "https://japanbystation.com/go/expedia/naha-where-to-stay-do-you-need-a-car"
   }
  },
  "HIROSHIMA": {
