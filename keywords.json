@@ -8911,6 +8911,123 @@
   },
   "region": "hokkaido"
  },
+ "RENTALCAR": {
+  "url": "https://japanbystation.com/hokkaido-rental-car-in-winter",
+  "title": "Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway Pass",
+  "teaser": {
+   "lines": [
+    "In short: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "Quick look at what's inside: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "The short version: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "What's in it: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+    ],
+    [
+     "Sapporo-Furano rail pass, if you go by train",
+     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "renting a car in Hokkaido in winter",
+   "pick": "bring an IDP under the 1949 Geneva Convention, the 1968 Vienna one isn't valid in Japan.",
+   "label": "Permit, tyres, expressway pass"
+  },
+  "region": "hokkaido"
+ },
+ "HOKKAIDODRIVE": {
+  "url": "https://japanbystation.com/hokkaido-rental-car-in-winter",
+  "title": "Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway Pass",
+  "teaser": {
+   "lines": [
+    "In short: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "Quick look at what's inside: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "The short version: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "What's in it: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+    ],
+    [
+     "Sapporo-Furano rail pass, if you go by train",
+     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "renting a car in Hokkaido in winter",
+   "pick": "bring an IDP under the 1949 Geneva Convention, the 1968 Vienna one isn't valid in Japan.",
+   "label": "Permit, tyres, expressway pass"
+  },
+  "region": "hokkaido"
+ },
+ "CARHIRE": {
+  "url": "https://japanbystation.com/hokkaido-rental-car-in-winter",
+  "title": "Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway Pass",
+  "teaser": {
+   "lines": [
+    "In short: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "Quick look at what's inside: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "The short version: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive.",
+    "What's in it: The permit Japan accepts, winter tyres and 4WD on rentals, the ¥7,700 expressway pass, and when not to drive."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/otaru-snow-light-path-2027",
+   "opts": [
+    [
+     "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+     "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+    ],
+    [
+     "Noboribetsu Hell Valley + Lake Toya",
+     "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+    ],
+    [
+     "Sapporo-Furano rail pass, if you go by train",
+     "https://japanbystation.com/go/klook/suica-in-hokkaido-where-it-works"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "renting a car in Hokkaido in winter",
+   "pick": "bring an IDP under the 1949 Geneva Convention, the 1968 Vienna one isn't valid in Japan.",
+   "label": "Permit, tyres, expressway pass"
+  },
+  "region": "hokkaido"
+ },
  "OSAKADAYS": {
   "url": "https://japanbystation.com/how-many-days-in-osaka-winter",
   "title": "How Many Days in Osaka in Winter? Four, With Kyoto and Nara as Day Trips",
