@@ -8911,6 +8911,74 @@
   },
   "region": "hokkaido"
  },
+ "OSAKADAYS": {
+  "url": "https://japanbystation.com/how-many-days-in-osaka-winter",
+  "title": "How Many Days in Osaka in Winter? Four, With Kyoto and Nara as Day Trips",
+  "teaser": {
+   "lines": [
+    "In short: Two days for the city, four with Kyoto and Nara, six with Himeji, Kobe and a hot spring. Plans, prices, where to stay.",
+    "Quick look at what's inside: Two days for the city, four with Kyoto and Nara, six with Himeji, Kobe and a hot spring. Plans, prices, where to stay.",
+    "The short version: Two days for the city, four with Kyoto and Nara, six with Himeji, Kobe and a hot spring. Plans, prices, where to stay.",
+    "What's in it: Two days for the city, four with Kyoto and Nara, six with Himeji, Kobe and a hot spring. Plans, prices, where to stay."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing",
+   "opts": [
+    [
+     "Nara day tour",
+     "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing"
+    ],
+    [
+     "Himeji Castle tickets",
+     "https://japanbystation.com/go/klook/himeji-castle-and-garden-back-in-osaka"
+    ],
+    [
+     "Kobe day tour",
+     "https://japanbystation.com/go/klook/kobe-kitano-and-waterfront-in-one-day"
+    ]
+   ]
+  },
+  "region": "osaka"
+ },
+ "TOKYODAYS": {
+  "url": "https://japanbystation.com/how-many-days-in-tokyo-winter",
+  "title": "How Many Days in Tokyo in Winter? Five, Because the Sun Sets at 16:29",
+  "teaser": {
+   "lines": [
+    "In short: Three days for the city, five with Kamakura and Fuji, seven with Nikko and a night in Hakone. Plans, prices, where to stay.",
+    "Quick look at what's inside: Three days for the city, five with Kamakura and Fuji, seven with Nikko and a night in Hakone. Plans, prices, where to stay.",
+    "The short version: Three days for the city, five with Kamakura and Fuji, seven with Nikko and a night in Hakone. Plans, prices, where to stay.",
+    "What's in it: Three days for the city, five with Kamakura and Fuji, seven with Nikko and a night in Hakone. Plans, prices, where to stay."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast",
+   "opts": [
+    [
+     "Mt Fuji + Lake Kawaguchiko day tour",
+     "https://japanbystation.com/go/klook/kawaguchiko-cloudy-fuji-forecast"
+    ],
+    [
+     "Hakone Freepass, for the 7-day plan",
+     "https://japanbystation.com/go/klook/hakone-freepass-ryokan-one-night"
+    ],
+    [
+     "Snow monkeys day tour from Tokyo",
+     "https://japanbystation.com/go/klook/jigokudani-snow-monkeys-from-tokyo"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
