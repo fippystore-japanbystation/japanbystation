@@ -1,0 +1,169 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-winter-how-many-days",
+ "format": "days",
+ "test": "ctaplan",
+ "keyword": "OSAKADAYS",
+ "guide": "how-many-days-in-osaka-winter",
+ "hook_type": "QUESTION → VERDICT BY LENGTH",
+ "opening_type": "a plain question",
+ "series": "Osaka this winter",
+ "emph": [
+  "Osaka",
+  "Kyoto",
+  "Nara"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Kuromon",
+  "Shinsekai",
+  "Kyoto",
+  "Nara",
+  "Namba"
+ ],
+ "promise": "How many days in Osaka in winter (guide how-many-days-in-osaka-winter, facts checked 19 Dec 2026): 2 days = Osaka itself (castle, Kuromon, Shinsekai kushikatsu; fits a stop between Tokyo and Hiroshima, won't fit Kyoto/Nara); 4 days = + Kyoto (JR Special Rapid ~29 min ¥580) and Nara (Kintetsu from Namba ~40 min ¥680), one hotel near Osaka Station, Todai-ji closes 17:00 Nov–Mar. DM = the 2-, 4- and 6-day plans (6 days adds Himeji ¥2,500, Kobe, Arima).",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "Osaka in winter:",
+   "2 days or 4?"
+  ]
+ },
+ "cover": {
+  "title": "Osaka in winter:|2 days|or [4]?",
+  "category": "OSAKA THIS WINTER",
+  "color": "coral",
+  "clip": "v_od_castle.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_od_castle.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka in winter: two days or four?",
+     "Osaka in winter: 2 days or 4?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_od_castle2.mp4"
+    ],
+    [
+     "v_od_tuna.mp4"
+    ],
+    [
+     "v_od_shin.mp4"
+    ],
+    [
+     "v_od_dtbb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two days: just Osaka.",
+     "2 days: just Osaka."
+    ],
+    [
+     "Osaka Castle in the morning, Kuromon Market for lunch, Shinsekai for fried skewers at night.",
+     "Osaka Castle in the morning, Kuromon Market for lunch, Shinsekai for fried skewers at night."
+    ],
+    [
+     "It's right if Osaka is one stop between Tokyo and Hiroshima.",
+     "It's right if Osaka is one stop between Tokyo and Hiroshima."
+    ],
+    [
+     "But it won't fit Kyoto or Nara.",
+     "But it won't fit Kyoto or Nara."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "2 days: just Osaka",
+    "small": "castle · market · Shinsekai"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_od_inari.mp4"
+    ],
+    [
+     "v_od_pagoda.mp4"
+    ],
+    [
+     "v_od_deer.mp4"
+    ],
+    [
+     "px_37195112.jpg"
+    ],
+    [
+     "px_30670635.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four days: add Kyoto and Nara.",
+     "4 days: add Kyoto and Nara."
+    ],
+    [
+     "Kyoto is twenty-nine minutes by train, for five hundred and eighty yen.",
+     "Kyoto: 29 minutes by train, ¥580."
+    ],
+    [
+     "Nara is about forty minutes from Namba, deer and the Great Buddha included.",
+     "Nara is about forty minutes from Namba, deer and the Great Buddha included."
+    ],
+    [
+     "Keep one hotel near Osaka Station, and start early: in winter, Nara's big temples close at five.",
+     "Keep one hotel near Osaka Station, and start early: in winter, Nara's big temples close at five."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "4 days: + Kyoto and Nara",
+    "small": "Kyoto 29 min · Nara ~40 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_36717832.jpg"
+    ],
+    [
+     "v_od_shinb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the two, four and six-day plans.",
+     "Comment DM and we'll send you the 2, 4 and 6-day plans."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka in winter: 2 days or 4? 🏯🦌❄️\nOsaka this winter\n\n1️⃣ 2 days: just Osaka\nOsaka Castle in the morning, Kuromon Market for lunch, Shinsekai for fried skewers at night. Right if Osaka is one stop between Tokyo and Hiroshima, but it won't fit Kyoto or Nara.\n\n2️⃣ 4 days: add Kyoto and Nara\nKyoto is 29 minutes by JR for ¥580, Nara about 40 minutes from Namba. Keep one hotel near Osaka Station and start early: in winter Nara's big temples close at 17:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you the 2-, 4- and 6-day plans (the 6-day one adds Himeji, Kobe and a hot spring), with trains and where to stay.\n\n🎥📷 Photos and video clips: Pexels.\n\n#Osaka #Kyoto #Nara #JapanWinter #JapanTravel"
+}

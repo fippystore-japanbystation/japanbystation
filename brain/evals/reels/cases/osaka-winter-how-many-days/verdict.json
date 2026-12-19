@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-winter-how-many-days",
+ "spec": "reel/specs/osaka-winter-how-many-days.json",
+ "video": "reel/out/osaka-winter-how-many-days.mp4",
+ "why_in_set": "v3 run 20 Dec ~04:00 MYT: days/ctaplan for Osaka: 2 days = Osaka itself; 4 days = + Kyoto (29 min ¥580) and Nara (~40 min from Namba), one hotel near Osaka Station, Nara temples close at 17:00; DM promises 2-, 4-, 6-day plans",
+ "judge": {
+  "J1 visuals match each sentence (Osaka Castle, tuna at a market counter (Kuromon line), Shinsekai/Tsutenkaku street, Dotonbori, Fushimi Inari gates, Yasaka pagoda, Nara deer, Great Buddha, Todai-ji, Kiyomizu-dera)": {
+   "pass": true,
+   "why": "checked on the stills sheet and the final render"
+  },
+  "J2 facts from sources checked this run or in facts.md (guide how-many-days-in-osaka-winter (checked 19 Dec), facts.md 20 Dec line)": {
+   "pass": true,
+   "why": "every number in the voice is on the guide page and in brain/facts.md"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds at medium distance in public streets; the tuna cutter's face is cropped/turned away; no minors in focus"
+  }
+ }
+}

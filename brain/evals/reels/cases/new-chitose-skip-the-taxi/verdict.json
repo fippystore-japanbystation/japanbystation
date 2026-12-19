@@ -1,0 +1,20 @@
+{
+ "slug": "new-chitose-skip-the-taxi",
+ "spec": "reel/specs/new-chitose-skip-the-taxi.json",
+ "video": "reel/out/new-chitose-skip-the-taxi.mp4",
+ "why_in_set": "v3 run 20 Dec ~04:00 MYT: contrast for New Chitose arrivals: skip the taxi (~1 h, ~¥17,000) for the Rapid Airport train (33–43 min, ¥1,230); hotel in Susukino/Odori → ¥1,500 airport bus",
+ "judge": {
+  "J1 visuals match each sentence (landing on a snowy runway, JR Hokkaido 733-type trains in snow, cars in Sapporo snow (taxi line), New Chitose waiting hall, airport bus in Sapporo snow, Sapporo snowy streets, TV Tower)": {
+   "pass": true,
+   "why": "checked on the stills sheet and the final render"
+  },
+  "J2 facts from sources checked this run or in facts.md (guide new-chitose-airport-to-sapporo (JR Hokkaido taxi figure, Hokuto Kotsu bus), facts.md lines 10/108/129 + 20 Dec line)": {
+   "pass": true,
+   "why": "every number in the voice is on the guide page and in brain/facts.md"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no faces up close; street people far away"
+  }
+ }
+}

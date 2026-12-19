@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-to-hakodate-train-or-bus",
+ "spec": "reel/specs/sapporo-to-hakodate-train-or-bus.json",
+ "video": "reel/out/sapporo-to-hakodate-train-or-bus.mp4",
+ "why_in_set": "v3 run 20 Dec ~04:00 MYT: transport decision Sapporo→Hakodate, train (Hokuto 3.5–4 h ¥9,770, online from ¥6,830, all reserved) or bus (~5.5 h from ¥3,530 online, few a day, no changes); moretips test, 3 more = guide h2s",
+ "judge": {
+  "J1 visuals match each sentence (snowy Hokkaido line + local train, Hakodate Station platform with the 特急北斗 (Hokuto) board, highway coach boarding, snowy road from a vehicle, buses in a snowy street, Hakodate night view + Mt Hakodate street)": {
+   "pass": true,
+   "why": "checked on the stills sheet and the final render"
+  },
+  "J2 facts from sources checked this run or in facts.md (guide sapporo-to-hakodate-hokuto (JR Hokkaido, Yahoo! Transit, Chuo Bus; checked 6 Dec), facts.md 20 Dec line; bus count said as 'a few a day' because 4/day is the summer timetable)": {
+   "pass": true,
+   "why": "every number in the voice is on the guide page and in brain/facts.md"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people only from behind or far away (bus queue from behind, one person on the platform)"
+  }
+ }
+}

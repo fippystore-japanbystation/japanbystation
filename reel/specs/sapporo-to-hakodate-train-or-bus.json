@@ -1,0 +1,171 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-to-hakodate-train-or-bus",
+ "format": "transport",
+ "test": "moretips",
+ "keyword": "HAKODATE",
+ "guide": "sapporo-to-hakodate-hokuto",
+ "hook_type": "QUESTION → 2-WAY DECISION",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "faster",
+  "half"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hakodate",
+  "Hokuto"
+ ],
+ "more": [
+  "Who the Hokuto suits, and who it doesn't",
+  "Day trip or one night?",
+  "Before you leave Sapporo"
+ ],
+ "promise": "Sapporo to Hakodate, train or bus (guide sapporo-to-hakodate-hokuto, checked 6 Dec 2026): Hokuto 3h29–3h59, ¥9,770 at the station, Tokudane online from ¥6,830 (book by 23:50 the day before), all seats reserved; Highway Hakodate Go bus ~5h20–5h35, ¥3,530–¥5,990 online, 4 a day (summer timetable), no changes after paying, snow can stop it. Guide adds 3 more h2s: who the Hokuto suits, day trip or one night, before you leave Sapporo.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo to Hakodate:",
+   "train or bus?"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo to Hakodate:|train or [bus]?",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_hb_tr2.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_hb_tr2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo to Hakodate: train or bus?",
+     "Sapporo to Hakodate: train or bus?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_40016535.jpg"
+    ],
+    [
+     "v_hb_tr1.mp4"
+    ],
+    [
+     "px_39083406.jpg"
+    ],
+    [
+     "v_hb_tr1b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the train is faster.",
+     "One: the train is faster."
+    ],
+    [
+     "The Hokuto takes three and a half to four hours, for nine thousand seven hundred and seventy yen.",
+     "The Hokuto takes 3.5 to 4 hours, for ¥9,770."
+    ],
+    [
+     "Book online by the night before, and it starts at six thousand eight hundred.",
+     "Book online by the night before, and it starts at ¥6,830."
+    ],
+    [
+     "Every seat is reserved, so get your seat ticket before you board.",
+     "Every seat is reserved, so get your seat ticket before you board."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Train: faster",
+    "small": "3.5–4 h · ¥9,770, online from ¥6,830"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_hb_board.mp4"
+    ],
+    [
+     "v_hb_hwy.mp4"
+    ],
+    [
+     "v_hb_busst.mp4"
+    ],
+    [
+     "px_36477214.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the bus costs about half.",
+     "Two: the bus costs about half."
+    ],
+    [
+     "It takes about five and a half hours, from three thousand five hundred yen online.",
+     "It takes about 5.5 hours, from ¥3,530 online."
+    ],
+    [
+     "There are only a few a day, and you can't change your bus once you've paid.",
+     "There are only a few a day, and you can't change your bus once you've paid."
+    ],
+    [
+     "Take it on a tight budget, not on a day with a snow warning.",
+     "Take it on a tight budget, not on a day with a snow warning."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Bus: about half the price",
+    "small": "about 5.5 h · from ¥3,530 online"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_36053253.jpg"
+    ],
+    [
+     "px_39083415.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three more tips in our full Hakodate guide.",
+     "3 more tips in our full Hakodate guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo to Hakodate: train or bus? 🚆🚌❄️\nHokkaido this winter\n\n1️⃣ Train: faster\nThe Hokuto takes 3.5 to 4 hours, ¥9,770 at the station. Book online by the night before and it starts at ¥6,830. Every seat is reserved, so get your seat ticket before you board.\n\n2️⃣ Bus: about half the price\nAbout 5.5 hours, from ¥3,530 booked online. Only a few a day, and you can't change your bus once you've paid. Good for a tight budget, not for a day with a snow warning.\n\n📤 Send this to whoever you're going with.\n💬 3 more tips in our full Hakodate guide (who the train suits, day trip or one night, what to sort out before you leave Sapporo). Comment DM and we'll send it.\n\n🎥📷 Photos and video clips: Pexels.\n\n#Hakodate #Hokkaido #Sapporo #JapanTrain #JapanWinter"
+}

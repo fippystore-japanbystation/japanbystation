@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "new-chitose-skip-the-taxi",
+ "format": "contrast",
+ "test": "contrast",
+ "keyword": "CHITOSE",
+ "guide": "new-chitose-airport-to-sapporo",
+ "hook_type": "DON'T X, DO Y",
+ "opening_type": "a plain warning",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "train",
+  "bus"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Sapporo",
+  "Susukino",
+  "Odori",
+  "Suica"
+ ],
+ "promise": "Contrast for New Chitose arrivals (guide new-chitose-airport-to-sapporo, facts checked 24 Nov/16 Dec 2026, JR Hokkaido taxi figure): taxi ~60 min from ~¥17,000 per car vs JR Rapid Airport 33–43 min ¥1,230, six an hour in the day, station under the Domestic Terminal, tap an IC card; hotel in Odori/Susukino → Hokuto Kotsu airport bus ¥1,500, ~65 min+ to Sapporo Station, stops at big hotels, pay cash or contactless. Guide adds late-landing table, snow-day steps, group van, ramen before you leave, where to stay.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Landing at New Chitose?",
+   "Don't take a taxi"
+  ]
+ },
+ "cover": {
+  "title": "New Chitose:|don't take|a [taxi]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "coral",
+  "clip": "v_nt_land.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_nt_land.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Landing at New Chitose? Don't take a taxi.",
+     "Landing at New Chitose? Don't take a taxi."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_35837237.jpg"
+    ],
+    [
+     "v_nt_trees.mp4"
+    ],
+    [
+     "px_37821077.jpg"
+    ],
+    [
+     "px_19267311.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: take the train instead.",
+     "One: take the train instead."
+    ],
+    [
+     "A taxi to Sapporo takes about an hour, from about seventeen thousand yen.",
+     "A taxi to Sapporo: about 1 hour, from about ¥17,000."
+    ],
+    [
+     "The airport train takes thirty-three to forty-three minutes, for twelve hundred and thirty yen.",
+     "The airport train: 33 to 43 minutes, ¥1,230."
+    ],
+    [
+     "It leaves from under the domestic terminal, and you just tap your Suica.",
+     "It leaves from under the domestic terminal, and you just tap your Suica."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Skip the taxi: take the train",
+    "small": "¥17,000+ vs ¥1,230"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_nt_traffic.mp4"
+    ],
+    [
+     "px_36477214.jpg"
+    ],
+    [
+     "v_nt_city.mp4"
+    ],
+    [
+     "px_36489677.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: hotel in Susukino or Odori? Take the bus.",
+     "Two: hotel in Susukino or Odori? Take the bus."
+    ],
+    [
+     "The airport bus is fifteen hundred yen, and it stops at the big hotels.",
+     "The airport bus is ¥1,500, and it stops at the big hotels."
+    ],
+    [
+     "No dragging a suitcase through a station in the snow.",
+     "No dragging a suitcase through a station in the snow."
+    ],
+    [
+     "It's slower, about an hour or more, so keep cash or a contactless card ready.",
+     "It's slower, about an hour or more, so keep cash or a contactless card ready."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Skip the station: take the bus",
+    "small": "¥1,500, to your hotel door"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_nt_night.mp4"
+    ],
+    [
+     "px_36053234.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full New Chitose guide.",
+     "Comment DM for our full New Chitose guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Landing at New Chitose? Don't take a taxi ✈️❄️🚆\nHokkaido this winter\n\n1️⃣ Skip the taxi: take the train\nA taxi to Sapporo takes about an hour and starts at about ¥17,000. The airport train takes 33–43 minutes for ¥1,230. It leaves from under the domestic terminal, and you just tap your Suica.\n\n2️⃣ Hotel in Susukino or Odori? Take the bus\nThe airport bus is ¥1,500 and stops at the big hotels, so no dragging a suitcase through a station in the snow. It's slower (about an hour or more): keep cash or a contactless card ready.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full New Chitose guide: landing after 10 pm, snow days, groups with big bags.\n➕ Follow us for more Hokkaido tips.\n\n🎥📷 Photos and video clips: Pexels.\n\n#NewChitose #Sapporo #Hokkaido #JapanWinter #JapanTravel"
+}
