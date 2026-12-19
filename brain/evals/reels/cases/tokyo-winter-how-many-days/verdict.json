@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-winter-how-many-days",
+ "spec": "reel/specs/tokyo-winter-how-many-days.json",
+ "video": "reel/out/tokyo-winter-how-many-days.mp4",
+ "why_in_set": "v3 run 19 Dec ~16:00 MYT: format days + ctaplan test (formats.md: 1 a day until Tokyo, Osaka, Hokkaido are done; Hokkaido done 18 Dec). Decision Reel (self-review #7: decisions bring reach and DMs). Guide how-many-days-in-tokyo-winter (19 Dec) adds: day-by-day plans with times, one Shinjuku hotel, shrine closing times, New Year changes, rainy/kids/late-landing/budget swaps, Nikko + Hakone lunch picks, how to find the Nikko train at Asakusa. DM options exist (DMBOOK_OPTS: Fuji tour, Hakone Freepass, snow monkeys).",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "stills + final render checked: Kaminarimon/Shibuya crossing hook; Shibuya aerial, Nakamise (Asakusa), sunset at Odaiba, Ameyoko (Ueno), subway for the 3 days; Chureito pagoda + Fuji, Kamakura Great Buddha x2, clear Fuji, Fuji from a station for the 5 days; Nikko Shinkyo bridge (autumn clip, the place itself), Owakudani steam (where the ropeway runs), Lake Ashi for the Hakone night; Skytree at night + Shibuya for the CTA"},
+  "J2 facts from the guide (checked 19 Dec 2026: NAOJ sunset 16:29, Tokyo Subway Ticket 72 h ¥2,000, JR Yokosuka Line Tokyo-Kamakura just under 1 h ¥1,040, Yamanashi tourism: winter best Fuji season, SPACIA X ~1 h 50, Hakone Ropeway closures 7-24 Dec 2026 and 12 Jan-26 Feb 2027, last cars ~16:15) and facts.md": {"pass": true, "why": "every number in voice and caption is in the guide's checked sources"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds at a distance or from behind only"}
+ }
+}

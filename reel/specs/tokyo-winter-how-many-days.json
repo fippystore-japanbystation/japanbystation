@@ -1,0 +1,227 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "QUESTION → VERDICT BY LENGTH",
+ "opening_type": "a plain question",
+ "series": "Tokyo first trip",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "days",
+ "test": "ctaplan",
+ "slug": "tokyo-winter-how-many-days",
+ "keyword": "TOKYODAYS",
+ "guide": "how-many-days-in-tokyo-winter",
+ "emph": [
+  "city",
+  "Kamakura",
+  "Fuji",
+  "Nikko",
+  "Hakone"
+ ],
+ "pronounce": [
+  "Tokyo",
+  "Asakusa",
+  "Ueno",
+  "Shibuya",
+  "Tsukiji",
+  "Ginza",
+  "Kamakura",
+  "Fuji",
+  "Nikko",
+  "Hakone"
+ ],
+ "promise": "How many days in Tokyo in winter (from our guide how-many-days-in-tokyo-winter, facts checked 19 Dec 2026): 3 days = city only (Asakusa+Ueno, Harajuku+Shibuya, Tsukiji+Ginza), sunset 16:29 mid-Dec (NAOJ), 72-h Tokyo Subway Ticket ¥2,000; 5 days = + Kamakura (JR Yokosuka Line from Tokyo just under 1 h, ¥1,040) + Mt Fuji (winter = best season to see it, Yamanashi tourism; keep the day loose); 7 days = + Nikko (SPACIA X Asakusa–Tobu-Nikko ~1 h 50) + a night in Hakone (ropeway partly closed for maintenance 7–24 Dec 2026 and 12 Jan–26 Feb 2027, last cars ~16:15). Page adds: day-by-day plans with times, where to stay (one Shinjuku hotel), shrine closing times, New Year changes, rainy-day/kids/late-landing/budget swaps, Nikko + Hakone lunch picks, how to find the Nikko train at Asakusa.",
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Tokyo in winter:",
+   "how many days",
+   "do you need?"
+  ]
+ },
+ "cover": {
+  "title": "Tokyo in winter:|how many days?|3, 5 or [7]",
+  "category": "TOKYO FIRST TRIP",
+  "color": "coral",
+  "clip": "v_tk_shib.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_tk_shib.mp4"
+    ],
+    [
+     "v_tk_sgate.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo in winter: how many days do you need?",
+     "Tokyo in winter: how many days do you need?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_tk_shibair.mp4"
+    ],
+    [
+     "v_tk_naka.mp4"
+    ],
+    [
+     "v_tk_rainbow.mp4"
+    ],
+    [
+     "v_tk_ameyoko.mp4"
+    ],
+    [
+     "v_tk_subway.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three days: just the city.",
+     "3 days: just the city."
+    ],
+    [
+     "Asakusa and Ueno, then Shibuya, then Tsukiji and Ginza.",
+     "Asakusa and Ueno, then Shibuya, then Tsukiji and Ginza."
+    ],
+    [
+     "The sun sets around four thirty in December, so do the outdoor sights first.",
+     "The sun sets around 4:30 in December, so do the outdoor sights first."
+    ],
+    [
+     "A seventy-two hour subway ticket is two thousand yen.",
+     "A 72-hour subway ticket is ¥2,000."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "3 days: the city",
+    "small": "sunset ~16:30 in December"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v_tk_pagoda.mp4"
+    ],
+    [
+     "v_tk_buddha.mp4"
+    ],
+    [
+     "v_tk_buddha2.mp4"
+    ],
+    [
+     "v_tk_fujiclr.mp4"
+    ],
+    [
+     "v_tk_fujistn.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Five days: add Kamakura and Mount Fuji.",
+     "5 days: add Kamakura and Mt Fuji."
+    ],
+    [
+     "Kamakura's Great Buddha is under an hour from Tokyo Station. The train is one thousand and forty yen.",
+     "Kamakura's Great Buddha is under an hour from Tokyo Station. The train is ¥1,040."
+    ],
+    [
+     "Winter skies give you the best chance to actually see Fuji.",
+     "Winter skies give you the best chance to actually see Fuji."
+    ],
+    [
+     "So keep that day loose, and go on the first clear morning.",
+     "So keep that day loose, and go on the first clear morning."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "5 days: + Kamakura, Fuji",
+    "small": "Kamakura ¥1,040 from Tokyo Station"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v_tk_nikko.mp4"
+    ],
+    [
+     "v_tk_nikkob.mp4"
+    ],
+    [
+     "v_tk_owaku.mp4"
+    ],
+    [
+     "v_tk_ashi.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Seven days: add Nikko and a night in Hakone.",
+     "7 days: add Nikko and a night in Hakone."
+    ],
+    [
+     "Nikko's shrines are about one hour fifty from Asakusa, on the Spacia X train.",
+     "Nikko's shrines are about 1 h 50 from Asakusa, on the SPACIA X train."
+    ],
+    [
+     "In Hakone, parts of the ropeway close for repairs this winter.",
+     "In Hakone, parts of the ropeway close for repairs this winter."
+    ],
+    [
+     "Stay the night, so you're not racing the last car at about four fifteen.",
+     "Stay the night, so you're not racing the last car at about 4:15."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "7 days: + Nikko, Hakone",
+    "small": "one night in Hakone"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_tk_skytree.mp4"
+    ],
+    [
+     "v_tk_shib2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our 3, 5 and 7-day Tokyo plans.",
+     "Comment DM for our 3, 5 and 7-day Tokyo plans."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "How many days in Tokyo this winter? 3, 5 or 7 🗼❄️\nTokyo first trip\n\n1️⃣ 3 days: just the city\nAsakusa + Ueno, then Harajuku + Shibuya, then Tsukiji + Ginza. The sun sets around 16:30 in mid-December, so do the outdoor sights first and keep the evenings for food halls and views. A 72-hour Tokyo Subway Ticket is ¥2,000.\n\n2️⃣ 5 days: add Kamakura and Mt Fuji\nKamakura is just under an hour from Tokyo Station on the JR Yokosuka Line, ¥1,040, no change. Winter is the best season to actually see Fuji, so keep that day loose and go on the first clear morning.\n\n3️⃣ 7 days: add Nikko and a night in Hakone\nNikko is about 1 h 50 from Asakusa on Tobu's SPACIA X. In Hakone, parts of the ropeway close for maintenance this winter (7–24 Dec, 12 Jan–26 Feb, replacement buses), so stay the night instead of racing the ~16:15 last car.\n\n💬 Comment DM and we'll send you our 3-, 5- and 7-day Tokyo plans (day by day, where to stay, what the trains cost).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Tokyo tips.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #MtFuji #JapanTravel"
+}

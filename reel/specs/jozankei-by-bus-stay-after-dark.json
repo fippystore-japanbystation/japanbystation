@@ -1,0 +1,204 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "QUESTION → 3 STEPS",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "transport",
+ "slug": "jozankei-by-bus-stay-after-dark",
+ "keyword": "KAPPA",
+ "guide": "sapporo-station-to-jozankei-onsen-bus",
+ "emph": [
+  "Kappa",
+  "5:06",
+  "Makomanai",
+  "9:50"
+ ],
+ "pronounce": [
+  "Jozankei",
+  "Sapporo",
+  "Kappa",
+  "Makomanai",
+  "Jotetsu",
+  "Hokkaido"
+ ],
+ "promise": "Jozankei by bus, staying after dark (guide sapporo-station-to-jozankei-onsen-bus; Jotetsu Kappa Liner page, winter timetable notice and printed timetables, checked 12 Dec 2026, in facts.md): Kappa Liner from Sapporo Station stop 27, about 1 h, ¥1,460 paid online / ¥1,700, booking closes 17:00 the day before, 14:30/15:00 departures; last Kappa Liner back 17:06 from Jozankei Shako-mae; weekday bus 12 Jozankei Yunomachi → Makomanai last 21:50, ¥750, + Namboku Line Makomanai–Sapporo ¥290 = ¥1,040; weekend times differ. Page adds: stop location (east of Tokyu), full 11+11 timetable, local rapid buses only 3 a weekday go all the way, payment methods, luggage hold, Bus Kita live tracker, April 2027 fare change, ryokan night option.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Jozankei by bus?",
+   "3 steps to stay",
+   "after dark"
+  ]
+ },
+ "cover": {
+  "title": "Jozankei by bus?|Stay after dark:|3 [steps]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "mint",
+  "clip": "v_jz_river2.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_jz_river2.mp4"
+    ],
+    [
+     "jz_jan.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Jozankei by bus? Three steps to stay after dark.",
+     "Jozankei by bus? 3 steps to stay after dark."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v_jz_traffic.mp4"
+    ],
+    [
+     "v_jz_snownight.mp4"
+    ],
+    [
+     "jz_info.jpg"
+    ],
+    [
+     "v_jz_river.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: ride out on the Kappa Liner.",
+     "One: ride out on the Kappa Liner."
+    ],
+    [
+     "It leaves Sapporo Station from stop 27, and takes about an hour.",
+     "It leaves Sapporo Station from stop 27, and takes about an hour."
+    ],
+    [
+     "Book online by 5 pm the day before: fourteen sixty yen, not seventeen hundred.",
+     "Book online by 5 pm the day before: ¥1,460, not ¥1,700."
+    ],
+    [
+     "Take the 2:30 or 3 o'clock bus, and bathe as the light goes.",
+     "Take the 2:30 or 3:00 bus, and bathe as the light goes."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Kappa Liner out",
+    "small": "¥1,460 if booked online"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "jz_stop.jpg"
+    ],
+    [
+     "jz_night.jpg"
+    ],
+    [
+     "v_jz_river2b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't wait for the last Kappa Liner.",
+     "Two: don't wait for the last Kappa Liner."
+    ],
+    [
+     "It leaves Jozankei at 5:06 pm, so your evening would end there.",
+     "It leaves Jozankei at 5:06 pm, so your evening would end there."
+    ],
+    [
+     "Have dinner in town instead, and soak once more.",
+     "Have dinner in town instead, and soak once more."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Last Kappa: 17:06",
+    "small": "too early for the evening"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "jz_mkmw.jpg"
+    ],
+    [
+     "jz_wait.jpg"
+    ],
+    [
+     "v_jz_bus.mp4"
+    ],
+    [
+     "jz_plat.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: come back by bus 12 and the subway.",
+     "Three: come back by bus 12 and the subway."
+    ],
+    [
+     "Bus 12 to Makomanai Station is seven fifty yen. The last weekday bus leaves at 9:50 pm.",
+     "Bus 12 to Makomanai Station is ¥750. The last weekday bus leaves at 9:50 pm."
+    ],
+    [
+     "Then the subway is two ninety yen. Weekend times differ, so check first.",
+     "Then the subway is ¥290. Weekend times differ, so check first."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Bus 12 + subway back",
+    "small": "last weekday bus 21:50"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_jz_city.mp4"
+    ],
+    [
+     "jz_mkm2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Jozankei bus guide.",
+     "Comment DM for our full Jozankei bus guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Jozankei hot springs by bus? 3 steps to stay after dark ♨️🚌❄️\nHokkaido this winter\n\n1️⃣ Ride out on the Kappa Liner\nIt leaves Sapporo Station from stop 27 and takes about an hour. Book online by 17:00 the day before: ¥1,460 instead of ¥1,700. Take the 14:30 or 15:00 bus and bathe as the light goes.\n\n2️⃣ Don't wait for the last Kappa Liner\nThe last one back leaves Jozankei at 17:06, so your evening would end there. Have dinner in town instead and soak once more.\n\n3️⃣ Come back by bus 12 + the subway\nBus 12 runs to Makomanai Station for ¥750; on weekdays the last one leaves Jozankei Yunomachi at 21:50. The Namboku Line to Sapporo is ¥290, so ¥1,040 back. Weekend and holiday times differ, so check Jotetsu's timetable for your day.\n\n💬 Comment DM and we'll send you our full Jozankei bus guide (the full timetable, where stop 27 is, and which cheap buses don't go all the way).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos: 禁樹なずな (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), T DMY (CC BY 3.0), ノボホショコロトソ (CC BY 4.0), Chuoterminal_02 (CC BY 3.0) via Wikimedia Commons. 🎥 Video clips: Pexels (bus and subway clips illustrative).\n\n#Hokkaido #Sapporo #Jozankei #JapanOnsen #HokkaidoWinter"
+}

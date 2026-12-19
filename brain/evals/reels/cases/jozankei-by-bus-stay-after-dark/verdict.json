@@ -1,0 +1,11 @@
+{
+ "slug": "jozankei-by-bus-stay-after-dark",
+ "spec": "reel/specs/jozankei-by-bus-stay-after-dark.json",
+ "video": "reel/out/jozankei-by-bus-stay-after-dark.mp4",
+ "why_in_set": "v3 run 19 Dec ~16:00 MYT: transport (self-review #7 wants 4 transport/ticket decisions a day, Hokkaido first). New angle vs the 10 Dec Jozankei Reel (book the bus / Hoheikyo / stay for lights): how to stay after dark without a car — Kappa Liner out, skip the 17:06 last Kappa, bus 12 + subway back by 21:50. Guide sapporo-station-to-jozankei-onsen-bus adds: stop 27 location, full 11+11 timetable, local rapid buses (only 3 go all the way), payment, luggage hold, live bus tracker, April 2027 fare change. DM line added this run (DMBOOK: Jozankei day trip, klook.tpx.lu/CoMCi6GP) + BOOK box.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "stills + final render: snowy Jozankei river video + Jozankei red bridge (hook); snowy Sapporo street, bus in snow, Jotetsu Bus Jozankei information office, winter river for the Kappa Liner out; Jozankei Shako-mae bus stop (where the last Kappa leaves), Jozankei at night, river for 'dinner in town'; Makomanai Station in winter, Makomanai bus waiting area, a bus in snow (illustrative, labelled), Makomanai platform for bus 12 + subway; Sapporo at night for the CTA"},
+  "J2 facts from the guide's official sources (Jotetsu Kappa Liner page, winter timetable notice and printed timetables, Sapporo subway fares; checked 12 Dec 2026), added to facts.md 19 Dec": {"pass": true, "why": "stop 27, ~1 h, ¥1,460 online / ¥1,700, booking by 17:00 the day before, 14:30/15:00 buses, last Kappa back 17:06, bus 12 ¥750 last weekday 21:50, subway ¥290, weekend times differ"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people close"}
+ }
+}

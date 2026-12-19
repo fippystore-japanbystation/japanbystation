@@ -1,0 +1,11 @@
+{
+ "slug": "daimaru-sapporo-thursday-sushi-dinner",
+ "spec": "reel/specs/daimaru-sapporo-thursday-sushi-dinner.json",
+ "video": "reel/out/daimaru-sapporo-thursday-sushi-dinner.mp4",
+ "why_in_set": "v3 run 19 Dec ~16:30 MYT: food (1 a day; last food Reel made 18 Dec). Practical, specific recommendation with prices and a day/time (Thursday 13:00 tuna show, ¥1,000 sushi, ¥180 zangi, a gift sold only here). First Reel for guide daimaru-sapporo-food-hall, which adds: Blue Pond caramel crispy + the bestsellers locals buy, queue counters (Niseko Maple Butter 13:00), Friday deli sale, Nama Northman winter chocolate, 8F restaurants to 22:00, New Year hours, tax-free on 8F. DM booking line + BOOK box added this run (Sapporo food tour, klook.tpx.lu/cvRC4PP9).",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked: sushi bento + Daimaru Sapporo building (hook); Daimaru exterior, tuna being cut (x2), Daimaru entrance for the Thursday tuna point; packed sushi in a Japanese store (x2), zangi photo, fried chicken for the sushi/zangi point; LeTAO counter photos (x2), snowy Sapporo street, Sapporo Station at night for the gift + opening hours; Sapporo night streets for the CTA. Tuna/sushi/chicken clips illustrative, labelled in the caption"},
+  "J2 facts from the guide's official Daimaru Sapporo sources (checked 3 Dec 2026, events 16 Dec), added to facts.md 19 Dec": {"pass": true, "why": "Thursday tuna show from 13:00 then same price for lean/medium/fatty, 2 packs ¥1,000 from ~30-40 kinds, ¥1,000 Thursday sushi, no Thursday sale 24/31 Dec, Naruto zangi ¥180 each, LeTAO Galenatti ¥1,620/5 Daimaru Sapporo-only, room temperature, B1 10:00-20:00, ~3 min from JR West gate"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "tuna clip started 1.6 s in so the cutter's face is out of frame; hands only elsewhere; no minors"}
+ }
+}
