@@ -1,6 +1,6 @@
 # REEL FORMATS LEDGER (Ling 16 Dec 19:34: "需要你 proper 记录下哪一些 result…我不接受漏掉这回事")
 
-**LENGTH (Ling 19 Dec 18:19): every format is now 30–40 s (max 45) with 1–2 points; no 3-point Reels. Enforced by reelkit + grader Q14/Q17.**
+**LENGTH (Ling 19 Dec 18:19): every format is now 30–40 s (max 45) with at least 2 points (usually 2). Enforced by reelkit + grader Q14/Q17.**
 Every Reel format we have ever tried is listed here with its STATUS and RESULTS. A format is never dropped silently:
 only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROPPED, and the line must say who, when and why.
 - The Reels producer sets "format": "<id>" (one id from the table) in every new reel/specs/*.json.
@@ -52,3 +52,5 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 
 ## Opening speed log
 - 16 Dec 20:40: winners reach point 1 at ~3 s (hook 9 words); 16 Dec Reels ~4 s (10–12 words, empty pills) with lower watch time. Rule: hook ≤ 9 words (grader Q10/Q16). 12 of 14 waiting Reels re-cut.
+
+| moretips | TEST from 19 Dec 18:33 | ending "<N> more … in our full guide. Comment DM" with N = guide <h2> headings not covered (spec "more", grader Q18) | about 1 in 3 new Reels | compare DMs/1k views vs normal ending after ~8 each |

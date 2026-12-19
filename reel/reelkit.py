@@ -138,7 +138,7 @@ def _is_emph(w, extra):
 def render(spec, tj, wd, stills=False):
     # Ling 19 Dec 18:19: Reels 30–40 s (max 45), 1–2 points. Hard stop so a long Reel can't be made by accident.
     _pts = [x for x in spec["scenes"] if re.fullmatch(r"k\d+", x["id"])]
-    if len(_pts) > 2: raise SystemExit(f"STOP: {len(_pts)} points. Ling 19 Dec: max 2 points per Reel (30-40 s). Cut to 2.")
+    if len(_pts) < 2: raise SystemExit(f"STOP: {len(_pts)} point(s). Ling 19 Dec 18:33: at least 2 points per Reel (30-40 s, max 45 s).")
     if tj["end"] > 45.5 and not stills: raise SystemExit(f"STOP: voice is {tj['end']:.0f}s. Ling 19 Dec: Reels must be 30-40 s, max 45. Shorten the text.")
     cd = spec["clipdir"]; END = round(tj["end"] + 1.0, 2)
     S = {s["id"]: s for s in spec["scenes"]}; order = [s["id"] for s in spec["scenes"]]

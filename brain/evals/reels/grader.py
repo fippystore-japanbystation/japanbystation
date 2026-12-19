@@ -76,7 +76,24 @@ def grade(slug):
     q("Q12 every point is explained (point + 2–3 sentences: why it matters / what to do)", not thin, "thin: " + ", ".join(thin))
     q("Q13 ending is short (about 5 s, max 6 s)", te <= 6, f"ending ~{te:.1f}s")
     # Ling 19 Dec 18:19: 50–60 s is too long. 30–40 s is best (max ~45): 1–2 points explained well, then "Comment DM" for the rest.
-    q("Q14 1–2 points, each explained well (no 3rd point)", 1 <= len(pts) <= 2, f"{len(pts)} points")
+    q("Q14 at least 2 points, each explained well (length rule Q17 keeps it 30–45 s)", len(pts) >= 2, f"{len(pts)} points")
+    # Ling 19 Dec 18:32: the ending says how many MORE tips the guide has ("N more tips in our full guide") and that number must
+    # match the website page. Spec "more" = the exact <h2> headings of the guide that the Reel did not cover.
+    more = s.get("more") or []
+    gp = os.path.join(ROOT, "site", "guides", (s.get("guide") or "") + ".html")
+    h2 = []
+    if os.path.exists(gp):
+        h2 = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<h2[^>]*>(.*?)</h2>", open(gp).read(), re.S)]
+    norm = lambda t: re.sub(r"^\d+\s*·\s*", "", re.sub(r"&amp;", "&", t)).strip().lower()
+    H = {norm(x) for x in h2}
+    missing = [m for m in more if norm(m) not in H]
+    NUM = {1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight"}
+    end_txt = " ".join(c[0] for x in cta for c in x["clauses"]).lower()
+    n = len(more)
+    said = bool(n) and re.search(rf"\b({n}|{NUM.get(n,'@@')})\s+more\b", end_txt)
+    if s.get("test") == "moretips" or more:
+      q("Q18 ending says 'N more ... in our full guide' and N matches the guide's headings", n >= 1 and not missing and said,
+        ("no 'more' list in spec" if not n else "") + (" not in guide: " + "; ".join(missing) if missing else "") + ("" if said else f" ending doesn't say '{n} more'"))
     tot = sum(secs(x) for x in S)
     dur = None
     if os.path.exists(mp4):
