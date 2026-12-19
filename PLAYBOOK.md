@@ -910,6 +910,7 @@ EXTERNAL VIDEOS STOPPED (Ling 15 Dec: "外部视频差我就不再做了"): 4 po
   Technical checks are clean: robots.txt allows everything except /go/, pages carry index,follow, canonicals are correct, home returns 200. So it is not a block on our side.
   Most likely cause: core/spam update re-rating a very new site that published ~290 pages in 3 weeks (scaled-content signal). The PAGES compare, page indexing and manual-actions checks were not read: Ling's laptop went offline mid-check (seed tab left on Search Console; put it back on n8n).
   Do: (1) check Manual actions + Page indexing in GSC when the laptop is back; if there is a manual action, report it to Ling at once. (2) No mass title/meta rewrites and no deleting pages during the rollout; keep publishing slowly (≤2 deep guides/day, quality over count). (3) Judge only ~7 days after Google marks the update complete (compare with 25 Nov–1 Dec). Traffic now relies on IG, FB and AI assistants, which keep growing.
+  - 19 Dec 11:50 follow-up (laptop back; seed tab restored to n8n, n8n healthy): Manual actions = "No issues detected". Page indexing (last update 14 Dec): 295 indexed, 102 not indexed (92 page-with-redirect = old .html/aliases, normal; 5 discovered, 4 crawled not indexed, 1 404). So it is NOT de-indexing or a penalty: pages are indexed but ranking/visibility collapsed across the board → consistent with the core update. The page-level 7 d compare did not load cleanly; the drop is site-wide (daily total −96%).
 
 
 ## CITY KEYWORDS → ONE STARTER GUIDE (Ling 16 Dec 16:16)
