@@ -54,3 +54,5 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 16 Dec 20:40: winners reach point 1 at ~3 s (hook 9 words); 16 Dec Reels ~4 s (10–12 words, empty pills) with lower watch time. Rule: hook ≤ 9 words (grader Q10/Q16). 12 of 14 waiting Reels re-cut.
 
 | moretips | TEST from 19 Dec 18:33 | ending "<N> more … in our full guide. Comment DM" with N = guide <h2> headings not covered (spec "more", grader Q18) | about 1 in 3 new Reels | compare DMs/1k views vs normal ending after ~8 each |
+| viral | TRY from 19 Dec 18:42 | Japan-wide topic everyone going to Japan would SEND to a travel mate (changed / not free / money mistakes / airport); 25–35 s, ≥2 points, best footage, "send this to …" line inside | 1 a day | KPI sends per reach ≥ 5%; goal one Reel > 100k |
+| recut | TRY from 19 Dec 18:42 | new-opening 30–40 s re-cuts of top-share Reels (Otaru winter tips, New Chitose arrival, Beer Museum), slug "-v2" | max 1 a day | compare with the original at the same age |
