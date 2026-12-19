@@ -75,7 +75,15 @@ def grade(slug):
     thin = [x["id"] for x in pts if len(x["clauses"]) < 3]
     q("Q12 every point is explained (point + 2–3 sentences: why it matters / what to do)", not thin, "thin: " + ", ".join(thin))
     q("Q13 ending is short (about 5 s, max 6 s)", te <= 6, f"ending ~{te:.1f}s")
-    q("Q14 2–3 points, so each one gets room", 2 <= len(pts) <= 3, f"{len(pts)} points")
+    # Ling 19 Dec 18:19: 50–60 s is too long. 30–40 s is best (max ~45): 1–2 points explained well, then "Comment DM" for the rest.
+    q("Q14 1–2 points, each explained well (no 3rd point)", 1 <= len(pts) <= 2, f"{len(pts)} points")
+    tot = sum(secs(x) for x in S)
+    dur = None
+    if os.path.exists(mp4):
+        try: dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp4],capture_output=True,text=True).stdout.strip())
+        except Exception: dur = None
+    L = dur if dur else tot
+    q("Q17 length 30–45 s (best 30–40 s)", 28 <= L <= 45, f"{'video' if dur else 'estimated'} ~{L:.0f}s")
     v = os.path.join(HERE, "cases", slug, "verdict.json")
     if os.path.exists(v):
         J = json.load(open(v))

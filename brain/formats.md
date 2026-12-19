@@ -1,4 +1,6 @@
 # REEL FORMATS LEDGER (Ling 16 Dec 19:34: "需要你 proper 记录下哪一些 result…我不接受漏掉这回事")
+
+**LENGTH (Ling 19 Dec 18:19): every format is now 30–40 s (max 45) with 1–2 points; no 3-point Reels. Enforced by reelkit + grader Q14/Q17.**
 Every Reel format we have ever tried is listed here with its STATUS and RESULTS. A format is never dropped silently:
 only Ling, or a self-review backed by numbers, can change ACTIVE → PAUSED/DROPPED, and the line must say who, when and why.
 - The Reels producer sets "format": "<id>" (one id from the table) in every new reel/specs/*.json.
