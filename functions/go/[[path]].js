@@ -147,7 +147,9 @@ const MAP = {
 "expedia/nara-in-winter-2026-2027": "https://expedia.com/affiliate/wlYboth",
 "expedia/naha-okinawa-in-winter": "https://expedia.com/affiliate/obzguVm",
 "expedia/fukuoka-yatai-how-they-work": "https://expedia.com/affiliate/D3ZV3T3",
-"klook/sapporo-station-which-exit": "https://klook.tpx.lu/AoS4YEPb"
+"klook/sapporo-station-which-exit": "https://klook.tpx.lu/AoS4YEPb",
+"klook/sapporo-station-to-jozankei-onsen-bus": "https://klook.tpx.lu/CoMCi6GP",
+"klook/daimaru-sapporo-food-hall": "https://klook.tpx.lu/cvRC4PP9"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
