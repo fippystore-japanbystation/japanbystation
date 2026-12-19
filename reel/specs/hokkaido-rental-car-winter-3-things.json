@@ -1,0 +1,224 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "QUESTION → CHECKLIST",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "transport",
+ "slug": "hokkaido-rental-car-winter-3-things",
+ "keyword": "RENTALCAR",
+ "guide": "hokkaido-rental-car-in-winter",
+ "emph": [
+  "1949",
+  "translation",
+  "winter",
+  "four-wheel",
+  "pass"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo"
+ ],
+ "promise": "Renting a car in Hokkaido in winter, 3 things before booking: (1) IDP must be 1949 Geneva; 1968 Vienna not valid; CH/DE/FR/BE/MC/TW licences need Japanese translation (JAF, read 19 Dec 2026); (2) Nippon Rent-A-Car Hokkaido 1 Nov 2026–20 Apr 2027: winter tyres + 4WD standard, ¥660/day winter fee; icy roads ~10x slippery, 3x gap (Hokkaido gov, facts.md); (3) Hokkaido Expressway Pass for foreign passport holders, 4 days ¥7,700, 7 days ¥13,500, with rental ETC card, can't be extended (driveplaza, read 19 Dec 2026). Page adds: 1-year validity, fee cap 10 days, kei prices, 9+ days split, ETC lanes 20 km/h, dark by ~16:00, accident numbers, when to skip the car.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Driving in Hokkaido",
+   "in winter?",
+   "3 things before booking"
+  ]
+ },
+ "cover": {
+  "title": "Driving in Hokkaido|in winter?|3 things before [booking]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_rc_36017336.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_rc_36017336.mp4"
+    ],
+    [
+     "v_rc_41333475.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Driving in Hokkaido in winter? Three things before booking.",
+     "Driving in Hokkaido in winter? 3 things before booking."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "rc_idp.jpg"
+    ],
+    [
+     "rc_idpc.jpg"
+    ],
+    [
+     "rc_idpb.jpg"
+    ],
+    [
+     "rc_nrc.jpg"
+    ],
+    [
+     "rc_nrcb.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: bring the nineteen forty-nine driving permit.",
+     "One: bring the 1949 driving permit."
+    ],
+    [
+     "Japan only takes the international permit from the nineteen forty-nine Geneva convention.",
+     "Japan only takes the international permit from the 1949 Geneva convention."
+    ],
+    [
+     "The nineteen sixty-eight Vienna one isn't valid here. Check yours before you fly.",
+     "The 1968 Vienna one isn't valid here. Check yours before you fly."
+    ],
+    [
+     "Some licences, like German or French ones, need a Japanese translation instead.",
+     "Some licences, like German or French ones, need a Japanese translation instead."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The 1949 permit",
+    "small": "or a Japanese translation"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "rc_tire1.jpg"
+    ],
+    [
+     "rc_tire2.jpg"
+    ],
+    [
+     "rc_tread.jpg"
+    ],
+    [
+     "rc_nrc2.jpg"
+    ],
+    [
+     "rc_bliz.jpg"
+    ],
+    [
+     "v_rc_36400127.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: look for the winter fee.",
+     "Two: look for the winter fee."
+    ],
+    [
+     "Nippon Rent-A-Car, for example, gives you winter tyres and four-wheel drive from November to April.",
+     "Nippon Rent-A-Car, for example, gives you winter tyres and four-wheel drive from November to April."
+    ],
+    [
+     "It adds six hundred and sixty yen a day for that, so compare prices with the fee included.",
+     "It adds ¥660 a day for that, so compare prices with the fee included."
+    ],
+    [
+     "Tyres don't make ice safe. Leave three times the usual gap to the car in front.",
+     "Tyres don't make ice safe. Leave 3 times the usual gap to the car in front."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Winter tyres + 4WD",
+    "small": "¥660 a day at Nippon Rent-A-Car"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "rc_toll1.jpg"
+    ],
+    [
+     "rc_sasson.jpg"
+    ],
+    [
+     "rc_toll2.jpg"
+    ],
+    [
+     "rc_etc.jpg"
+    ],
+    [
+     "v_rc_19602962.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: add the expressway pass.",
+     "Three: add the expressway pass."
+    ],
+    [
+     "Foreign visitors can add the Hokkaido Expressway Pass when they pick up the car.",
+     "Foreign visitors can add the Hokkaido Expressway Pass when they pick up the car."
+    ],
+    [
+     "Four days of motorways cost seven thousand seven hundred yen, a week thirteen thousand five hundred.",
+     "4 days of motorways cost ¥7,700, a week ¥13,500."
+    ],
+    [
+     "Show your passport, and rent the toll card with the car. The pass can't be extended later.",
+     "Show your passport, and rent the toll card with the car. The pass can't be extended later."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Expressway pass",
+    "small": "4 days ¥7,700"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_rc_34997791.mp4"
+    ],
+    [
+     "v_rc_11161187.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido driving guide.",
+     "Comment DM for our full Hokkaido driving guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Driving in Hokkaido in winter? 3 things before booking 🚗❄️\nHokkaido this winter\n\n1️⃣ Bring the 1949 driving permit\nJapan only accepts the International Driving Permit from the 1949 Geneva Convention, with your own licence. The 1968 Vienna one isn't valid here, so check yours before you fly. Licences from Germany, France, Switzerland, Belgium, Monaco or Taiwan need a Japanese translation instead of the permit.\n\n2️⃣ Look for the winter fee\nNippon Rent-A-Car, for example, gives you winter tyres and 4WD on Hokkaido rentals from 1 Nov to 20 Apr and adds ¥660 a day for it. Compare prices with the fee included. Tyres don't make ice safe: leave 3 times the usual gap.\n\n3️⃣ Add the expressway pass\nForeign visitors can add the Hokkaido Expressway Pass at pick-up: 4 days ¥7,700, 7 days ¥13,500 (standard car). Show your passport and rent the ETC toll card with the car. It can't be extended later.\n\n💬 Comment DM and we'll send you our full Hokkaido driving guide (the full pass table, what time it gets dark, and when we'd skip the car).\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos: Tony Webster, Lombroso, VVVN, Hal 0005, 掬茶, Psjk2106, MIKI Yoshihito, Yprap, Y-neko via Wikimedia Commons (CC BY / BY-SA / PD). 🎥 Video clips: Pexels.\n\n#Hokkaido #HokkaidoWinter #JapanRoadTrip #JapanTravel #Sapporo"
+}

@@ -1,0 +1,234 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "QUESTION → PICK",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "list",
+ "test": "ctaplan",
+ "slug": "hokkaido-january-or-february-3-weeks",
+ "keyword": "WINTERFESTIVAL",
+ "guide": "hokkaido-winter-festivals-2027",
+ "emph": [
+  "festival",
+  "quiet",
+  "ice",
+  "rooms"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo",
+  "Asahikawa",
+  "Otaru",
+  "Jozankei",
+  "Sounkyo",
+  "Shikotsu",
+  "Okhotsk",
+  "Abashiri"
+ ],
+ "promise": "Hokkaido in January or February, 3 weeks: (1) early Feb festival week: Sapporo Snow Festival 4–11 Feb free, Asahikawa 6–11 Feb + Otaru Snow Light Path 6–13 Feb; 4–11 Feb hardest week for Sapporo rooms, most hotels cancel free (hokkaido-winter-festivals-2027, facts.md 4/173/174); (2) late Jan: Jozankei snow lanterns 20 Jan–28 Feb free, Sounkyo ice festival from 23 Jan, no big sculptures but crowds not there yet (page 'Not there in that week? 24–28 January'); (3) mid-Feb ice: Lake Shikotsu ice festival to 23 Feb, ¥1,000 weekdays / ¥3,000 weekends (facts.md 7), drift ice likeliest mid-Feb to early March, drifts with wind, sleep a night in Abashiri (abashiri-drift-ice-cruise-aurora).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Hokkaido in",
+   "January or February?",
+   "3 weeks to pick"
+  ]
+ },
+ "cover": {
+  "title": "Hokkaido in|January or February?|3 weeks to [pick]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "v_hj_31150437.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v_hj_31150437.mp4"
+    ],
+    [
+     "v_hj_31150440.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Hokkaido in January or February? Three weeks to pick.",
+     "Hokkaido in January or February? 3 weeks to pick."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hj_odn.jpg"
+    ],
+    [
+     "hj_od07.jpg"
+    ],
+    [
+     "hj_as1.jpg"
+    ],
+    [
+     "hj_as2.jpg"
+    ],
+    [
+     "hj_ot1.jpg"
+    ],
+    [
+     "hj_ot2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: early February, for the festivals.",
+     "One: early February, for the festivals."
+    ],
+    [
+     "Sapporo's Snow Festival runs from the fourth to the eleventh of February, and it's free.",
+     "Sapporo's Snow Festival runs from 4 to 11 February, and it's free."
+    ],
+    [
+     "Asahikawa's giant snow sculpture and Otaru's candles start on the sixth.",
+     "Asahikawa's giant snow sculpture and Otaru's candles start on the 6th."
+    ],
+    [
+     "It's the hardest week for rooms in Sapporo, so book now, with free cancellation.",
+     "It's the hardest week for rooms in Sapporo, so book now, with free cancellation."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Early February: festivals",
+    "small": "4–11 Feb, rooms go first"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hj_jz1.jpg"
+    ],
+    [
+     "hj_jz2.jpg"
+    ],
+    [
+     "hj_jz16.jpg"
+    ],
+    [
+     "hj_szb.jpg"
+    ],
+    [
+     "hj_sz.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: late January, for quiet nights.",
+     "Two: late January, for quiet nights."
+    ],
+    [
+     "From the twentieth of January, the hot-spring town of Jozankei lights up with snow lanterns, for free.",
+     "From 20 January, the hot-spring town of Jozankei lights up with snow lanterns, for free."
+    ],
+    [
+     "You miss the big snow sculptures, but the crowds haven't arrived yet.",
+     "You miss the big snow sculptures, but the crowds haven't arrived yet."
+    ],
+    [
+     "Sounkyo's ice festival opens on the twenty-third, at the bottom of a gorge.",
+     "Sounkyo's ice festival opens on the 23rd, at the bottom of a gorge."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Late January: quiet",
+    "small": "Jozankei lights from 20 Jan"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hj_sk2.jpg"
+    ],
+    [
+     "hj_sk3.jpg"
+    ],
+    [
+     "hj_sk9.jpg"
+    ],
+    [
+     "hj_aur2.jpg"
+    ],
+    [
+     "hj_aur1.jpg"
+    ],
+    [
+     "v_hj_6910673.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: mid-February, for the ice.",
+     "Three: mid-February, for the ice."
+    ],
+    [
+     "Lake Shikotsu's ice festival runs until the twenty-third of February. It's a thousand yen on weekdays, three thousand at weekends.",
+     "Lake Shikotsu's ice festival runs until 23 February. It's ¥1,000 on weekdays, ¥3,000 at weekends."
+    ],
+    [
+     "And the drift ice on the Okhotsk Sea is likeliest from mid-February to early March.",
+     "And the drift ice on the Okhotsk Sea is likeliest from mid-February to early March."
+    ],
+    [
+     "It moves with the wind, so plan a night in Abashiri, not a rushed day.",
+     "It moves with the wind, so plan a night in Abashiri, not a rushed day."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Mid-February: ice",
+    "small": "Shikotsu until 23 Feb"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v_hj_37565025.mp4"
+    ],
+    [
+     "v_hj_31150441.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you two day-by-day plans.",
+     "Comment DM and we'll send you 2 day-by-day plans."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hokkaido in January or February? 3 weeks to pick ❄️🏮\nHokkaido this winter\n\n1️⃣ Early February, for the festivals\nSapporo Snow Festival 4–11 Feb, free. Asahikawa's giant snow sculpture (6–11 Feb) and Otaru's candles (6–13 Feb) start on the 6th. It's the hardest week of the winter for rooms in Sapporo: book now with free cancellation, or sleep in Asahikawa or Otaru.\n\n2️⃣ Late January, for quiet nights\nFrom 20 Jan, Jozankei's hot-spring town lights up with snow lanterns (free). No big sculptures yet, but no crowds either. Sounkyo's ice festival opens on 23 Jan, at the bottom of a gorge.\n\n3️⃣ Mid-February, for the ice\nLake Shikotsu's ice festival runs until 23 Feb: ¥1,000 on weekdays, ¥3,000 at weekends. Drift ice on the Okhotsk Sea is likeliest from mid-February to early March, but it moves with the wind, so plan a night in Abashiri.\n\n💬 Comment DM and we'll send you 2 day-by-day plans (4 days in festival week, and a quieter late-January trip), plus all 9 winter festivals with dates and prices.\n📤 Send this to whoever you're going with.\n➕ Follow us for more Hokkaido tips.\n\n📷 Photos (earlier years): 京浜にけ, Eckhard Pecher, 欅, t-konno, Outside147, MIKI Yoshihito, Lkj12344321 via Wikimedia Commons (CC BY / BY-SA). 🎥 Video clips: Pexels.\n\n#Hokkaido #SapporoSnowFestival #JapanWinter #HokkaidoWinter #Otaru"
+}

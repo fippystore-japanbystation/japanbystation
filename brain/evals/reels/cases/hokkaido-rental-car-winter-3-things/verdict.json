@@ -1,0 +1,11 @@
+{
+ "slug": "hokkaido-rental-car-winter-3-things",
+ "spec": "reel/specs/hokkaido-rental-car-winter-3-things.json",
+ "video": "reel/out/hokkaido-rental-car-winter-3-things.mp4",
+ "why_in_set": "v3 run 19 Dec ~10:30 MYT: transport (behind its target; self-review #6 wants 4 transport/ticket decisions). New Hokkaido first-timer decision with numbers. New page hokkaido-rental-car-in-winter (written this run) adds: 1-year validity, fee cap 10 days, full pass table incl. kei, 9+ days split, ETC 20 km/h, dark by ~16:00, accident numbers, when to skip the car.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked every 3 s: snowy Japanese road (dash view) hook; 1949 IDP booklet + two close crops for the permit lines; Nippon Rent-A-Car shop for translation/fee lines; studless tyre photos; Sapporo blizzard road + snowy Sapporo aerial for ice; Sapporo-Minami toll gate, Sasson Expressway, ETC lane for the pass; Sapporo street/bus at night for CTA"},
+  "J2 facts from sources read this run (JAF drive-in-japan, Nippon Rent-A-Car winter fee page, driveplaza Hokkaido Expressway Pass + NEXCO press release) and facts.md (Hokkaido gov 10x / 3x gap)": {"pass": true, "why": "1949 Geneva only, 1968 Vienna invalid, translation for DE/FR etc.; ¥660/day, winter tyres + 4WD standard 1 Nov–20 Apr; 4 d ¥7,700, 7 d ¥13,500, passport + ETC card, can't extend"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people close; IDP photo with a person's face (Philippines) deliberately not used"}
+ }
+}

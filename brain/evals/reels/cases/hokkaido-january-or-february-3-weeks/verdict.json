@@ -1,0 +1,11 @@
+{
+ "slug": "hokkaido-january-or-february-3-weeks",
+ "spec": "reel/specs/hokkaido-january-or-february-3-weeks.json",
+ "video": "reel/out/hokkaido-january-or-february-3-weeks.mp4",
+ "why_in_set": "v3 run 19 Dec ~10:30 MYT: winter month decision (list, test ctaplan): early Feb festival week vs late Jan quiet vs mid-Feb ice. Page hokkaido-winter-festivals-2027 adds 9-festival table, 2 day-by-day plans, where to sleep in festival week, Hakodate fireworks, Asahikawa walk + zoo, Shikotsu bus.",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "final render checked every 3 s: Odori at night + from TV Tower (Snow Festival), Asahikawa snow castle + ice street, Otaru candles at the canal, Jozankei snow lanterns + snowy gorge, Sounkyo ice festival, Lake Shikotsu ice by day + lit at night, Aurora icebreaker in drift ice, aerial floe video. Shot changes run up to ~1.5 s off the sentence edge in two places (equal-length shots), never a wrong place for a whole sentence"},
+  "J2 facts from brain/facts.md and our checked guides (hokkaido-winter-festivals-2027 checked 17 Dec, abashiri-drift-ice-cruise-aurora)": {"pass": true, "why": "4–11 Feb, Asahikawa 6–11, Otaru 6–13, Jozankei lanterns 20 Jan free, Sounkyo 23 Jan, Shikotsu to 23 Feb ¥1,000/¥3,000, drift ice mid-Feb–early Mar, drifts with wind; 'hardest week for rooms' + free cancellation from the page"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds at mid/far distance only; one person in red seen from behind at Otaru"}
+ }
+}
