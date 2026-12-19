@@ -1592,6 +1592,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "japan-tax-free-refund-at-the-airport.html":["You'll need mobile data at the airport for the refund app and Visit Japan Web, so if you don't have a plan yet, a Japan eSIM is on Klook here if it helps:"],
  "sounkyo-ice-waterfall-festival-2027.html":["If you'd rather not do the buses: there's a 12-hour day tour from Sapporo with the Garinko icebreaker and the Sounkyo ice festival. Lunch isn't included and drift ice isn't promised. It's on Klook here if it helps:"],
  "kansai-airport-8am-flight-where-to-sleep.html":["If your flight is later in the day: the rapi:t from Namba is the comfortable way to the airport, reserved seat included. It's on Klook here if it helps:"],
  "hokkaido-what-changed-this-winter.html":["If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:"],
@@ -1705,7 +1706,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
 DMBOOK={
  "sounkyo-ice-waterfall-festival-2027.html":("the icebreaker + Sounkyo ice festival day tour","https://klook.tpx.lu/CDMZs6hR"),   # 19 Dec Reels run, same tour link as WINTERFESTIVAL
  "kansai-airport-8am-flight-where-to-sleep.html":("the rapi:t airport train ticket","https://klook.tpx.lu/IPIxOBQm"),   # 19 Dec Reels run, same link as NAMBA rapi:t
- "japan-tax-free-refund-at-the-airport.html":("a Japan eSIM (you'll need data for the refund app and Visit Japan Web at the airport)","https://klook.tpx.lu/LSRU3Zbv"),   # 19 Dec Reels run, same link as ESIM
+ "japan-tax-free-refund-at-the-airport.html":("a Japan eSIM","https://klook.tpx.lu/LSRU3Zbv"),   # 19 Dec Reels run, same link as ESIM
  "hokkaido-what-changed-this-winter.html":("the Sapporo-Furano Area Pass","https://klook.tpx.lu/qqpA7lK9"),   # 18 Dec, same link as RAILPASS
  "otaru-snow-light-path-2027.html":("the Asahiyama Zoo day tour","https://klook.tpx.lu/aFC9Hrzb"),   # 18 Dec
  "abashiri-drift-ice-cruise-aurora.html":("the icebreaker day tour from Sapporo","https://klook.tpx.lu/CDMZs6hR"),   # 17 Dec, igdm-driftice
