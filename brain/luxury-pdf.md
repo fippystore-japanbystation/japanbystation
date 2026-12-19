@@ -17,3 +17,8 @@ Built by Ling with ChatGPT; Claude reviews each version and writes the next prom
 - Preview v2–v4: colours too faint (fixed to black + green), sections unclear.
 - Full v5 (84 p, 806 items): good; Bvlgari, YSL, Loewe and Miu Miu logos wrong; Clothing index had gaps.
 - v6 (136 p, 1,331 items, 28 brands): logos fixed. Problems: budget pages grouped by Japan price (should be the product's US price); outliers up to $273k; "$299.69"-style decimals; Celine "Signature Belt 18" at ¥434,500 looks mislabelled; Bao Bao / Issey Miyake 43–56% savings need re-checking; Mikimoto only 3 items.
+
+## Shopping content plan (Ling 19 Dec 18:42, NOT started: "等等 我只是说而已 现在不要做")
+- Later: Reels on what's worth buying in Japan, what not to buy, what's cheaper and the discount %, CTA "DM for the free guide".
+- Free guide → inside it, the paid full guide (999 / 1,199 items versions).
+- First step when Ling says go: build the free guide page. Use only checked data (v7 or later). Don't start before he says so.
