@@ -1,606 +1,630 @@
 {
-"otaru-canal": [
-"Otaru Canal is a 1,140 m stretch of water lined with old stone warehouses from the port's trading days, with a walking path along the edge. When it gets dark, 63 gas lamps come on, and on a winter afternoon the warehouses, the snow and the lamplight on the water make the scene most people picture when they think of Hokkaido.",
-"It's the easiest day trip from Sapporo: 41 minutes by train and ¥800. In winter the lamps are on by about 16:00, so you can leave after lunch, wander Sakaimachi street with its glass and music-box shops, and be back at the water as the lights come on. Add the 40-minute night canal cruise or sushi on Sushi-ya-dori, and watch for hidden ice on the slopes down to the canal."
-],
-"otaru-snow-light": [
-"For eight nights in February, Otaru fills its canal and the old Temiya railway line with thousands of candles set into the snow. Glass floats with candles drift on the canal, small snow lanterns line the paths, and an art-village courtyard gets a snow slide for children. It's a quiet, warm-looking evening rather than a big show.",
-"Because it overlaps the Sapporo Snow Festival, one evening from Sapporo is enough: leave by about 16:00 to see the candles being lit, eat in Otaru after 21:00, and take the last train back at 23:08. Hotels in both cities fill up that week, so book early."
-],
-"otaru-aquarium": [
-"At Otaru Aquarium, gentoo penguins waddle across real snow four times a day, right at children's eye level, while the dolphin and sea lion show runs indoors. In winter the outdoor Kaiju Park and the amusement park close, but the penguin walk and the warm main building make it one of the easiest family half days in Hokkaido.",
-"Arrive around 10:45 for the 11:00 show and the 11:30 penguin walk, eat at the aquarium, and you're back in town for the lit canal before dark. Two hours inside is right for most families."
-],
-"nikka-yoichi": [
-"Yoichi, 30 minutes past Otaru, is Nikka's first distillery: stone buildings, an old kiln tower with a red pagoda roof, and a still house you can walk through. Its pot stills are still heated by a coal fire stoked by hand, which you see on the free 70-minute guided tour. The tour ends in the Tasting Hall with drinks including Single Malt Yoichi.",
-"The tour is booking-only, with slots released each morning at 9:15 up to four weeks ahead. Without a booking you can still visit the free museum, a paid tasting bar with more than 30 whiskies from about ¥100 a glass, and the distillery shop."
-],
-"asahiyama-zoo": [
-"Asahiyama Zoo in Asahikawa is famous for one thing in winter: the king penguins go for a walk through the snow on a path right past the visitors. They pass close enough that you hear them, which is a big part of the fun. It's one of our own favourite days in Hokkaido.",
-"The walk runs at 11:00 and 14:30 once there's enough snow, usually from mid to late December, and the zoo is only open 10:30–15:30 in winter. From Sapporo that means an 8:00 train, the Lilac to Asahikawa and a zoo bus, or an easier day tour that adds Biei's snow fields and the Blue Pond."
-],
-"blue-pond": [
-"Biei's Blue Pond is a pond with dead white trees standing in it, famous for water that looks unreal shades of blue. In winter it freezes and fills with snow, and every night a free light-up turns the trees and the snow blue. It doesn't look real, which is the whole point.",
-"The lights start at 16:30 in December, later in January and February, and half an hour is enough because the light show repeats every 15 minutes. Getting there without a car is the hard part: two hours from Sapporo to Biei, then a bus where the last one back leaves at 18:05. An evening tour from Sapporo saves watching the clock."
-],
-"shirahige-falls": [
-"Shirahige Falls is a waterfall that pours straight out of a cliff into the bright blue Biei River at Shirogane Onsen. In deep winter the water around it freezes into icicles while the river keeps running blue underneath, and you watch it all from Shirogane Bridge, looking down. Fifteen to twenty minutes is enough.",
-"It's lit every day from sunset to 21:00 and it's free. It sits about 2.5 km past the Blue Pond, two bus stops on, but the last buses don't let you see both after dark. So pick one, stay the night at Shirogane Onsen, or go on a tour that stops at both."
-],
-"ningle-terrace": [
-"Ningle Terrace is a winding wooden boardwalk through the forest next to the New Furano Prince Hotel, lined with tiny log cabins. Each one is a small craft shop selling candles, wooden toys, glass and other handmade things. With snow on the roofs and the forest around you, it feels like a village from a picture book.",
-"The moment to be there is dusk: in December the sun sets around 16:00, and the cabins light up one by one as the snow turns blue. The shops open roughly 12:00–20:45. There's no direct train in winter, so it's about three hours by highway bus from Sapporo, or a day tour that ends here after dark. The paths can be icy."
-],
-"jigokudani": [
-"Hell Valley, or Jigokudani, is a steaming volcanic valley above Noboribetsu's hot-spring town. Boardwalks lead you between sulphur vents, bubbling pools and grey-yellow rock, and the hot water you smell here is what fills the town's baths. It's free and open at all hours.",
-"By day it's steam and sulphur; at night a lantern path is lit until 21:30, which is the reason to stay over in a ryokan. A day trip by train from Sapporo works too: leave at 08:43 and you get about five and a half hours in town. To add Lake Toya on the same day, you need a car or a day tour."
-],
-"jozankei": [
-"Jozankei is Sapporo's own hot-spring town, tucked into a river gorge about an hour south of the city. Hotels and day baths line the river, steam rises from the water in winter, and in late winter the gorge is lit up after dark.",
-"It's the easiest onsen from Sapporo: the booked Kappa Liner bus takes about an hour; book online the day before for the cheaper fare and a guaranteed seat. The last Kappa Liner back leaves around 17:00, so to stay for a bath at dusk, come back by bus to Makomanai and the subway, or stay the night."
-],
-"hoheikyo": [
-"Hoheikyo Onsen sits at the end of the Kappa Liner line, deeper in the valley past Jozankei. It's a day-bathing house with one of Japan's largest open-air baths, room for up to 200 people, fed with 100% source-flowing hot water and surrounded by snow in winter.",
-"Entry is ¥1,300, open 10:00–22:30 every day, and the men's and women's sides swap on odd and even days. It's also known for its Indian curry, made with dozens of spices and five heat levels. The direct bus from Sapporo takes about an hour; the last one back leaves at 17:00, so check it before you settle into the water."
-],
-"shikotsu-ice": [
-"The Lake Shikotsu Ice Festival builds towers, tunnels and sculptures out of ice made from the lake's own water, including a Blue Tower about 13 m tall and an ice tunnel. In daylight the ice looks blue; from 16:30 it's lit up.",
-"Weekdays cost ¥1,000 and weekends ¥3,000. Come around 15:00 to see both the daylight blue and the lights, and book the festival Blue Liner bus: the ordinary bus back leaves early."
-],
-"shiroi-koibito": [
-"Shiroi Koibito Park is the factory where Hokkaido's best-known biscuit is made: thin langue de chat cookies with white chocolate. From the gallery you look straight down onto the production line, and the same ticket covers a room built like the inside of the famous tin and a short chocolate projection show. Outside, a clock tower puts on a mechanical show every hour.",
-"The factory costs ¥1,200 and takes its last visitors at 16:30, while free winter lights in the garden start at 16:00, so arriving by about 14:30 lets you do both. With kids, the cookie-decorating classes are worth booking online. It's about 25 minutes from Sapporo Station by subway and a 7-minute walk."
-],
-"beer-museum": [
-"The Sapporo Beer Museum sits in a red-brick building from 1890 and was Japan's first beer museum when it opened in 1987. It tells the story of Sapporo beer, from the early brewery to today.",
-"The self-guided ticket is ¥1,000 with an English audio guide, and you can add a three-beer tasting set. The ¥2,000 guided tour lasts about 55 minutes and ends with two beers, including a recreated Meiji-era beer, but it's in Japanese. It's about 7 minutes by bus from Sapporo Station, and the Beer Garden next door serves lamb barbecue."
-],
-"odori-park": [
-"Odori Park is a 1.5 km strip of green right through the centre of Sapporo, and in winter it's the city's stage. In December it holds the White Illumination and the Munich Christmas Market; in February it becomes the main site of the Snow Festival, with giant snow sculptures lined up block after block.",
-"It's a public park with no gate and no closing time. During the Snow Festival, come once in daylight to see the detail of the sculptures and again after dark for the lighting, then finish at Susukino, where the ice sculptures stay lit longer. In summer it's beer gardens and flower beds."
-],
-"tv-tower": [
-"Sapporo TV Tower stands at the east end of Odori Park, and its deck gives you the classic view straight down the length of the park: snow sculptures in February, lights and the Christmas market in December, flower beds in summer.",
-"Half an hour is enough. In December the Munich Christmas Market fills the park blocks right below it with a big tree, wooden huts, Glühwein, sausages and German crafts. It's an easy walk from Sapporo Station or the Odori subway station."
-],
-"moiwa": [
-"Mount Moiwa is where Sapporo goes for its big night view. A ropeway and then a small cable car take you to the summit, where the whole city spreads out below you, from the Odori lights to the edge of the sea on a clear night.",
-"In December, be at the top by about 16:00 for the sunset; the city lights come on about 20 minutes later. The ropeway costs ¥2,100 return, and the tram from Susukino plus a free shuttle bus gets you to the base. Right after dark the queue to come down can reach an hour, so plan your way back too."
-],
-"dome-snow": [
-"DOME Snow Zone turns the outdoor area of Sapporo Dome into a snow play park you can reach by subway. Sleds and rubber tubes are free to use on the slides, there's snow rafting pulled across the snow, and you can ride a snowmobile. You don't need to pack ski trousers: snow wear can be rented on site.",
-"Take the Toho subway line to Fukuzumi, about 13 minutes from Sapporo Station, then walk about 10 minutes. The site is exposed and windy, so wear a hat and waterproof gloves, and check the day before: open days depend on the snow."
-],
-"takino": [
-"Takino Snow World is the winter side of a national government park on the edge of Sapporo. It has tube sled hills, including a famous 200 m tube course, a gentle family ski slope and forest trails, and snowshoes and poles are lent for free. Entry is free too.",
-"It's open every day in the snow season, from late December to the end of March. The long tube course only opens once there's enough snow, and last winter that was mid-January, so earlier in the season expect shorter slides. Get there by subway to Makomanai and a 30-minute bus. Half a day is right, especially with kids."
-],
-"teine": [
-"Sapporo Teine is a ski area on the edge of the city, and its lower Olympia Zone is built for first-timers and families. The bunny slope has a moving walkway instead of a chairlift, and there's sledding and snow tubing, so it's an easy first day in the snow without a long trip.",
-"It's about 40 minutes from Sapporo Station: JR to Teine, then a bus, or a direct express bus at weekends and in school holidays. You can rent skis, boards and snow wear on site, and a lesson on the first morning makes a big difference, especially for snowboarders."
-],
-"tomamu-ice": [
-"Tomamu Ice Village is a small village built entirely of ice that only exists after dark, at the Hoshino Resorts Tomamu ski resort. There's an ice bar serving drinks in glasses carved from ice, ice domes to wander through, and, later in the season, an ice church and an ice hotel.",
-"It runs through the winter, entry is a few hundred yen and free for resort guests. Staying the night at the resort is the easy way: the last train back to Sapporo leaves around 20:00, which gives you only about two and a half hours on a day trip. Only limited expresses stop at Tomamu."
-],
-"sounkyo-ice": [
-"The Sounkyo Ice Waterfall Festival builds ice towers, tunnels and domes by the river at Sounkyo Onsen, a hot-spring village at the bottom of a narrow mountain gorge. After dark the ice is lit in colours until 21:30, and you can walk inside some of the structures.",
-"Sounkyo is about 110 minutes by bus from Asahikawa, so the best plan is one night: see the ice after dark, soak in the onsen, and ride the Kurodake Ropeway into the mountains the next morning. Check the last bus of the day: it's a rural line with few departures."
-],
-"abashiri-aurora": [
-"The Aurora is an icebreaker that sails out of Abashiri and pushes through the drift ice that floats down onto the Sea of Okhotsk each winter. You stand on deck as the ship breaks the white plates of ice for about an hour.",
-"Abashiri is far: about 5 hours 20 by train from Sapporo, a long bus tour, or a 45-minute flight to Memanbetsu. Staying a night gives you a second chance if a sailing is cancelled."
-],
-"mt-hakodate": [
-"Mount Hakodate's ropeway takes you up to Hakodate's famous night view, with the whole city lit up below the summit. The ropeway says the view is at its best about 30 minutes after sunset.",
-"A return ride costs ¥1,800, and the last ride up is 20:30 from October to April. A day trip from Sapporo is possible but means 7 to 8 hours on trains and a sprint at sunset to catch the last train back. With one night in Hakodate you see the lights without watching the clock and catch the morning market."
-],
-"goryokaku": [
-"Goryokaku is a star-shaped Western-style fort in Hakodate, and its moats are lined with about 1,500 cherry trees. In spring the pink trees trace the shape of the star; from Goryokaku Tower, about 90 m up, you see the whole star from above, which is the famous view. In winter the moat is lit up instead.",
-"Full bloom usually comes in late April to early May, and the park itself is free. Walk the moat path, then go up the tower for the view. Grills aren't allowed inside the fort walls. The tram from Hakodate Station to Goryokaku-koen-mae and a 15-minute walk gets you there."
-],
-"matsumae-castle": [
-"Matsumae, at Hokkaido's southern tip, is a castle town with the island's only Japanese-style castle. The park around it holds about 10,000 cherry trees of about 250 varieties, mostly garden cherries that flower at different times, so instead of one short week the town gets weeks of blossom, lit up at night during the festival.",
-"It's the hardest cherry spot to reach: the train to JR Kikonai, then about 90 minutes by bus, or about 2 hours by car from Hakodate. Make it a full day or a night in town."
-],
-"park-hyatt-niseko": [
-"Park Hyatt Niseko Hanazono is a ski-in hotel at the foot of Niseko's Hanazono slopes, the one we'd pick when the hotel is part of the trip. After skiing there's a 25 m indoor pool with four jetted tubs, a shared onsen and a spa, and you can eat without leaving: Kanazawa-style sushi from a Michelin-starred chef, a robata grill, Wagyu teppan, dim sum and French.",
-"Guests say breakfast is huge, with a donburi station for Hokkaido scallops and salmon roe, which is a good start before the first lift. Spa treatments are for 18 and over."
-],
-"sakaimachi": [
-"Sakaimachi is Otaru's long shopping street of old merchant shopfronts, running from near the canal to the Märchen crossroads. The buildings from the port's trading days now hold glassworks, music-box shops and Hokkaido sweet shops, including LeTAO and Rokkatei, so most Otaru visits are built around a walk along it.",
-"Kitaichi Glass, where 167 oil lamps are lit by hand each morning, and the free Music Box Museum are both on it. Walk it mid-afternoon in winter, give it one to two hours, and head back to the canal for about 16:00, when the gas lamps come on."
-],
-"kitaichi-glass": [
-"Kitaichi Glass Sangokan is the third hall of Otaru's best-known glassworks, set in an old warehouse on Sakaimachi street. Inside, 167 oil lamps are lit by hand every morning, so the hall glows even on a grey winter day, surrounded by glass you can browse and buy.",
-"It's open 9:00–18:00 and half an hour is enough. It's a good shelter when it snows, and it sits on the way to the Music Box Museum, a short walk from the canal, so it fits neatly into a winter afternoon in Otaru before the canal lamps come on at about 16:00."
-],
-"music-box-museum": [
-"The Otaru Music Box Museum stands at the Märchen crossroads at the end of Sakaimachi street, and it's a warm place to spend half an hour among music boxes on a snowy afternoon.",
-"Entry is free and it's open 9:00–18:00, so it's an easy stop with kids, right by LeTAO's main shop. Plan it for the afternoon, after Kitaichi Glass, then walk back to the canal for about 16:00, when the gas lamps come on. Thirty to forty-five minutes is about right."
-],
-"canal-cruise": [
-"The Otaru Canal Cruise takes you along the canal by boat, so you see the stone warehouses and the gas lamps from the water instead of the path. The night trips are the ones to take: the lamps are on and the warehouses are lit, and in winter the boats have heated seats and covers.",
-"The cruise takes 40 minutes and costs ¥2,000; night departures run 16:30 to 18:30. It's the one paid extra we'd add to a winter half day in Otaru: walk the lamplit path first, cruise, then sushi."
-],
-"tenguyama": [
-"The Tenguyama Ropeway climbs Mount Tengu above Otaru, and from the top you look down over the town's lights and the bay. It's Otaru's night view, and during the Snow Light Path in February the summit is one of the venues, with snow hearts and lanterns.",
-"In winter the cars run every 12 minutes, the last one up at 19:48, and a round trip is ¥2,000; hours are shorter over New Year. Allow about an hour including the bus. It's a good way to end an Otaru evening after sushi if you're staying late or overnight."
-],
-"temiya-line": [
-"The former Temiya Line is the disused track of Hokkaido's first railway, opened in 1882. About 1.6 km of it runs through Otaru's old bank district with the rails still in place, and you can walk along it as a quiet path through town.",
-"It's free and open at any time, and half an hour is enough. During the Otaru Snow Light Path in February it's one of the venues, lined with snow lanterns and candle sculptures, and it's a good place to start the evening before heading to the canal."
-],
-"otaru-art-base": [
-"Otaru Art Base is a group of early-20th-century museum buildings near the canal, with stained glass and art collections inside. During the Otaru Snow Light Path in February, the courtyard between them becomes one of the venues, with a big snow slide and evening performances.",
-"The slide takes up to three people per tube, with staff at the top and bottom, so it's the venue to aim for with children. Give it about an hour, and it's an easy walk from the canal, where candle floats drift on the water during the festival."
-],
-"omo5-otaru": [
-"OMO5 Otaru is a Hoshino Resorts hotel set in the former Otaru Chamber of Commerce building, about 3 minutes from the canal. Staying here means you can step out to the gas lamps after the day-trippers have gone back to Sapporo, and see the canal again at dawn.",
-"The downside is the walk from the station: about 7 to 9 minutes with luggage, on pavements that are often icy in winter. If you'd rather be next to the trains and the morning market, the station hotels are the alternative; if you only want Otaru for half a day, keeping your Sapporo hotel works too."
-],
-"hotel-nord-otaru": [
-"Hotel Nord Otaru sits on the canal side, about a minute from the water. It's the base for seeing the canal at its quietest: the lamps at night once the day-trippers have left, and the warehouses at dawn before anyone else is out.",
-"Like the other canal hotels it's a walk of about 7 to 9 minutes from the station, which matters with a suitcase on icy pavements. For an early train or the airport, a station hotel is easier; for the canal itself, this is about as close as you can sleep."
-],
-"dormy-inn-otaru": [
-"Dormy Inn PREMIUM Otaru is about a minute from JR Otaru Station and has natural hot-spring baths, so after a cold day of walking you can soak before bed. Sankaku Market, with its seafood bowls, is right across the road.",
-"It's the base for an early train or the airport: you can be first in the seafood-bowl queue in the morning and on the platform minutes later. The trade-off is a 10-minute walk to the canal, which is fine for an evening stroll to see the gas lamps."
-],
-"white-illumination": [
-"The Sapporo White Illumination lights up the city centre every winter. The organisers call it Japan's first illumination: it began in 1981 with about 1,000 bulbs. Today Odori Park gets big light sculptures, while the trees along Ekimae-dori and Minami 1-jo are wrapped in lights, with about 70,000 LEDs on Minami 1-jo alone.",
-"The Odori venue runs until Christmas, and the street lights stay on into February and March. It's free and you see it simply by walking from the station to Odori and Susukino after dark. Dress for snow and wear shoes with grip."
-],
-"munich-xmas": [
-"Sapporo and Munich are sister cities, and every December the first two blocks of Odori Park fill with wooden huts for a German Christmas market. There's a big live tree ringed by wooden arches, Santa greetings and a stage in one block, and food and gift stalls with a sit-down lounge in the other.",
-"Drink Glühwein or hot chocolate, eat sausages, pretzels and roasted almonds, and take home the yearly mug, German crafts or a snow globe. It's free to enter, open from late morning to evening until Christmas Day, and every stall takes cards and e-money. It sits right under the TV Tower."
-],
-"snow-festival": [
-"The Sapporo Snow Festival is the city's biggest week of the year: giant snow sculptures line Odori Park block after block, and ice carvings fill the streets of Susukino. The sculptures are lit after dark, until 22:00 in Odori and 23:00 in Susukino.",
-"See Odori once in daylight for the detail and again after dark, then end in Susukino, where the lights stay on longer. Hotels fill up for festival week, and Otaru's Snow Light Path runs at the same time, so book early: most hotels offer free cancellation."
-],
-"hokkaido-shrine": [
-"Hokkaido Shrine sits in the forest at Maruyama, on a site chosen in 1869 when Hokkaido's new capital was being built. The grounds run straight on from Maruyama Park into the forest.",
-"In late April to early May its grounds hold about 1,000 cherry trees, many of them wild Ezo-yamazakura in pale to deep pink. On weekends and in Golden Week the approach, lined with about 50 food stalls, is packed from about 10:00 to 14:00, so go on a weekday morning or evening. It's about 5 minutes from Maruyama-koen Station."
-],
-"maruyama-park": [
-"Maruyama Park is Sapporo's cherry-blossom picnic spot, on the edge of the Maruyama forest. Its about 120 cherry trees, many of them wild Ezo-yamazakura in pale to deep pink, run straight into the grounds of Hokkaido Shrine, which has about 1,000 more.",
-"The season is usually late April to early May. Picnics and drinks are fine, but open fire is banned, so leave the grill at home. Weekends and Golden Week get crowded from about 10:00 to 14:00. From Odori take the Tozai Line to Maruyama-koen Station, exit 3, about 5 minutes on foot."
-],
-"nakajima-park": [
-"Nakajima Park is a big green park south of Susukino, with a pond and gardens, and in winter it becomes one of the venues of the Sapporo White Illumination. The newest addition is SNOWFISH by the art group ENESS: big glowing balloon creatures whose light and sound react to people, some of which you can walk inside.",
-"It's free and easy to reach from Susukino. In winter you can also try cross-country skiing in the park. It's a good after-dark stop in January, when the Odori lights have finished."
-],
-"t38": [
-"T38 is the observation deck on the 38th floor of JR Tower, right above Sapporo Station. From the windows you look out over the city's grid of streets, white with snow in winter, and the city's lights after dark.",
-"It's open until late evening, so you can see the city lit up on your first night without leaving the station. An hour is enough. It closes on New Year's Eve and New Year's Day, along with the station malls below it."
-],
-"red-brick-office": [
-"The Red Brick Office is the old Hokkaido Government building, a red-brick landmark a few minutes' walk from Sapporo Station, with a tree-lined plaza in front.",
-"In winter it's part of the White Illumination: the building is bathed in blue light after dark and the plaza trees are wrapped in lights. It's an easy stop on an evening walk from the station towards Odori, and half an hour is enough."
-],
-"snowmobile-land": [
-"Snowmobile Land Sapporo, in the hills west of the city, has about 90 km of dedicated snowmobile course, one of the longest in Japan. On a private course like this you don't need a licence: first-timers ride in a line behind a guide on a marked route through the snowy hills.",
-"The easy way is a tour with hotel pick-up; the operator emails your pick-up time the day before. You choose a 60- or 90-minute ride, and jacket, trousers, boots, helmet and gloves are lent on arrival. Add the lamb barbecue eaten out in the snow. It needs at least 2 people and starts at about US$116 on Klook, so it's a treat."
-],
-"bibai-snow-park": [
-"Bibai Snow Park is a snow park on the other side of Sapporo where you can sled and ride tubes down the hills, with no skiing needed. It's an easy way to get a proper snow day in, especially with children.",
-"Without a car, the easy way there is a day tour that starts with snow play here, then goes on to Otaru's canal or the aquarium and finishes at Shiroi Koibito Park for its winter lights. It takes about 10 hours, costs about US$53, and needs at least 4 people to run, so book a few days ahead."
-],
-"royce-world": [
-"Royce' Chocolate World is a working chocolate factory with glass walls inside New Chitose Airport, on the 3rd floor of the building that joins the two terminals. You watch chocolate being made, then walk past a small museum about cacao, a collection of chocolate tins, a bakery and a shop with around 100 Royce' products.",
-"It's free and needs no booking. The factory runs 8:30–17:30, so with an evening flight do it first and the sweets shopping second, since those shops stay open until 20:00. It's a corridor with windows, not a tour: twenty minutes is enough, more with kids."
-],
-"airport-onsen": [
-"New Chitose Airport Onsen is a real hot-spring bath on the 4th floor of the domestic terminal. Entry is ¥2,600 and includes towels and a robe, and it's open from 10:00 until 9:00 the next morning, so it's a soft landing after a late arrival or before an early flight.",
-"After 1:00 there's an extra ¥2,000, and you rest in a reclining chair, not a bed; a few rooms sell out early. Guests with tattoos aren't let in, children who aren't toilet-trained can't use the baths, and under-18s can't come alone. It closes about twice a year for inspections, so check your date."
-],
-"shikisai": [
-"Shikisai-no-Oka is a flower farm in Biei's hills. In summer it's long stripes of every colour across the slopes; in winter it turns into a snow park, which is where you can actually run around in the snow on a Biei trip. There are snow rafts and a snowmobile course through the forest.",
-"A snow raft ride is ¥1,200 a person and the snowmobile is ¥15,000 for one or ¥20,000 for two, for 10 to 20 minutes. Winter hours are roughly 9:00–16:30, and rides depend on the snow. It needs a taxi from Biei Station, or comes as part of a day tour from Sapporo with the Blue Pond and Ningle Terrace."
-],
-"farm-tomita": [
-"Farm Tomita in Nakafurano is the lavender farm everyone has seen in pictures: purple rows running down the slope with the valley behind. Paths take you through the fields, up to the Traditional Lavender Field on the hill for the view back over the valley, and past the stand selling lavender soft-serve ice cream.",
-"Entry is free, with no ticket and no booking. Come in mid-July for the purple, and arrive at opening or late in the afternoon, the quieter hours; July weekends are the busiest of the year. An hour to an hour and a half is enough. You stay on the paths: no stepping into the rows, tripods or drones."
-],
-"hinode-park": [
-"Hinode Park in Kamifurano is a hill covered in lavender, with a view over the whole Furano valley from the top. It's quieter than the big farm in Nakafurano and feels more like a walk up a flowered hillside than a visit to a farm.",
-"It tends to peak a little later than Farm Tomita's early fields, so it's the one to choose in the second half of July. An hour is enough, and it pairs easily with the other Furano lavender fields on a summer day trip."
-],
-"kurodake": [
-"The Kurodake Ropeway starts in Sounkyo's onsen village and climbs from 670 m to the 5th station at 1,300 m in about 7 minutes. At the top, the roof of the station is a 360° viewing terrace over the snowy mountains around Sounkyo.",
-"Cars run every 20 minutes from 8:00 to 16:00 in winter, and an adult return is ¥3,000 (child ¥1,500); a return ticket stays valid for the trip down until the next day. It's the morning plan after a night at the Sounkyo Ice Waterfall Festival. Beyond the terrace, the winter chairlift is for skiers and snowboarders only."
-],
-"noboribetsu-onsen": [
-"Noboribetsu Onsen is the hot-spring town below Hell Valley, the steaming crater that sends hot water down to its hotels. A visit is two halves: the walk up to the valley to see the vents and boiling pools, and a long soak in one of the town's day baths, from big hotel spas to a ¥550 public bath.",
-"It works as a day trip from Sapporo: a limited express to Noboribetsu, then a 15-minute bus up to the town, giving you about five and a half hours. Stay the night and you get the lantern path into Hell Valley after dark, the hotel baths twice and a relaxed bus back the next morning."
-],
-"oyunuma": [
-"Lake Oyunuma is a crater lake just above Noboribetsu's Hell Valley, steaming even in winter: its surface stays at about 40–50°C and the bottom reaches about 130°C. Below it, a river carries the warm water through the forest to a free natural footbath where you can sit with your feet in a hot stream.",
-"In winter it's harder: the Oyunuma car park closes and the forest trail to the footbath can be under snow, and the footbath is closed at night all year. Ask at the tourist information centre in town before setting off rather than planning the day around it; Hell Valley itself is free and always open."
-],
-"lake-toya": [
-"Lake Toya is a round caldera lake with Nakajima island in the middle, inside Shikotsu-Toya National Park. It's about 180 m deep, so it almost never freezes: in winter you get open blue water with snowy islands and, on a clear day, Mount Yotei behind. Beside it stand the volcanoes Mount Usu and the young Showa-shinzan.",
-"To see it with Hell Valley in one day you need a car or a day tour of about 10 hours, which stops at a viewpoint, the lakeside hot-spring town and Showa-shinzan. For a special night, the Windsor Hotel Toya sits on a ridge above the lake, about 2 hours from Sapporo by train plus a hotel shuttle."
-],
-"prison-museum": [
-"The Abashiri Prison Museum tells the story of the prison that was built at the edge of Hokkaido in the Meiji era, in the preserved prison buildings themselves. It's one of the main sights in Abashiri, the town where the drift-ice icebreaker sails in winter.",
-"Give it an hour or two. In winter a sightseeing bus loop links it with the icebreaker terminal, the station and the Okhotsk Drift Ice Museum. Abashiri is about 5 hours 20 from Sapporo by train, so treat it as an overnight trip with the icebreaker."
-],
-"drift-ice-museum": [
-"The Okhotsk Drift Ice Museum in Abashiri is all about the sea ice that floats down onto the Sea of Okhotsk every winter, with real drift ice kept in a cold room. It's a good backup if the icebreaker can't sail or there's no ice that day.",
-"Give it about an hour. It sits on Abashiri's winter sightseeing bus loop with the icebreaker terminal and the Prison Museum, and some icebreaker bus tours visit it instead if the boat can't sail. Abashiri is more than 5 hours from Sapporo by train, so plan it as an overnight trip."
-],
-"clock-tower": [
-"The Sapporo Clock Tower is a small white wooden building with a clock tower, one of Sapporo's best-known sights and a symbol of the city's early days. Inside is a small exhibition about its history.",
-"It's open 8:45–17:10 and costs ¥350; half an hour is plenty. It's about 10 minutes on foot from Sapporo Station's South exit, and a few blocks from Odori Park and the TV Tower, so pair it with those on a walk through the centre."
-],
-"sagiriyu": [
-"Yumoto Sagiriyu is Noboribetsu's public bathhouse, filled with the same hot-spring water from Hell Valley that the big hotels use, for a fraction of the price. It's a plain, local bath rather than a hotel spa, and that's the point: you come for the water.",
-"Entry is ¥550 and it's open 9:00–21:00, so it's the easy choice on a day trip if you only want a soak after walking up to Hell Valley. If you'd prefer a big hotel bath with towels included, Dai-ichi Takimotokan across from the valley's car park is ¥2,500."
-],
-"onibi-no-michi": [
-"Onibi no Michi is the path into Noboribetsu's Hell Valley after dark, lit with flickering lanterns along the boardwalk as the steam rises out of the crater. It's lit from sunset to 21:30 every day of the year, and it's free.",
-"It's the best reason to stay a night in Noboribetsu: on a day trip the 16:18 bus back to the station leaves before it starts. With a night you get the lanterns, the hotel's baths after dinner and again at breakfast, and a relaxed 9:20 bus back to Sapporo. Luggage storage in town lets you arrive early."
-],
-"yukitoro": [
-"Yukitoro is Jozankei's winter light walk: the park and the bridge in the onsen town are lit up after dark, with the river gorge and the snow all around. It's a quiet evening walk between hot-spring baths rather than a big show.",
-"It runs in late winter, in the evenings, and it's free. The last Kappa Liner bus back to Sapporo leaves around 17:00, so the easy way is to stay the night in Jozankei, soak, and walk the lights after dinner; otherwise come back by bus to Makomanai and the subway."
-],
-"snow-sports-park": [
-"Sapporo Snow Sports Park is a snow event at the Sapporo Dome straight after the Snow Festival, aimed at playing in the snow rather than looking at it. It suits families who've just seen the sculptures in Odori and want slides and snow play.",
-"During the festival itself, the third Snow Festival site at Tsudome has big outdoor snow slides, snow rafts, an indoor slide and food stalls, which is the same kind of fun. Come by subway: there's no visitor parking. Half a day is about right."
-],
-"wakasagi-barato": [
-"Wakasagi ice fishing means sitting by a hole in the ice and pulling up tiny smelt, then eating them fried as tempura. The Barato River, on the Ishikari side of Sapporo, is the easy place for a first try, and in winter it fills with colourful tents on the ice.",
-"Without a car, a half-day trip from Sapporo is by far the easiest: one operator with English-speaking staff runs about 3.5 hours with 2 hours fishing, from ¥7,000 a person. The season depends on the ice, roughly late December to late March. Children under 4 can't join, and there's no refund if the fish aren't biting."
-],
-"lavender-east": [
-"Lavender East belongs to Farm Tomita but sits 4 km away, with the Tokachi mountains behind it. It's one of the largest lavender fields in Japan, grown for perfume oil, so instead of a garden you get wide purple rows stretching away towards the hills.",
-"A tractor bus does a 15–20 minute loop through the field for ¥500. Without a car you need a taxi from Nakafurano, about 7 minutes from the main farm. It's quieter than the main Farm Tomita fields."
-],
-"niseko-united": [
-"Niseko United is Niseko's four ski resorts, Grand Hirafu, Hanazono, Niseko Village and Annupuri, all on the same mountain and all on one ticket, the All Mountain pass. Together they're Hokkaido's best-known ski area, famous for its powder snow.",
-"Multi-day passes are for consecutive days only, and passes are checked against the buyer, so don't swap within a group. From the airport, reserve the ski bus by noon the day before."
-],
-"showa-shinzan": [
-"Showa-shinzan is a young volcano beside Lake Toya, a small mountain about 400 m high that rose out of a wheat field in the 1940s, next to the active Mount Usu. A ropeway goes up Mount Usu for a view over both the mountain and the lake.",
-"Most visitors see it on a day tour of about 10 hours from Sapporo that also stops at Lake Toya and Noboribetsu's Hell Valley; the ropeway is usually an extra you pay yourself. Many of these tours stop at a bear park by Showa-shinzan, so if captive animals aren't your thing, pick a route without it."
-],
-"windsor-toya": [
-"The Windsor Hotel Toya stands alone on a ridge next to Shikotsu-Toya National Park, with Lake Toya on one side and the sea on the other. World leaders stayed here for the 2008 G8 summit, and it's still the hotel people book for an anniversary or a honeymoon.",
-"The view and the food are the reasons: a lobby lounge built around tall windows and a branch of the Kyoto restaurant Kitcho. In winter you can try cross-country skiing and snow tubing at the hotel. It's remote: the Hokuto limited express to Toya takes about 1 h 55 from Sapporo, then a free shuttle you book ahead."
-],
-"hilton-niseko": [
-"Hilton Niseko Village sits at the south base of Mount Niseko Annupuri, with the Niseko Village gondola right beside it, about 10 minutes to the top. It's a big hotel with more than 500 rooms, so it has the restaurants, ski hire and space that families need.",
-"After skiing, its hot-spring bath faces Mount Yotei, so ask for a Yotei-side room. The shops and restaurants of Niseko Village are a short walk away. It suits families, groups and first-time skiers. Coaches from New Chitose Airport or Sapporo take about 2 hours, or there's a free shuttle from Kutchan Station."
-],
-"risonare-tomamu": [
-"Risonare Tomamu is Hoshino Resorts' all-suite tower at Tomamu, a resort in the middle of Hokkaido with no town around it, just forest and ski runs. Every room is 100 m² or more, with a separate living room, a private sauna and a jet bath by the window.",
-"Winter means Ice Village, about a dozen ice domes lit up at night, with an ice bar and, later in the season, an Ice Hotel for one party a night. It's ski-in/ski-out, with plenty for non-skiers. Trains from New Chitose Airport reach Tomamu in about 90 minutes, then a free 10-minute shuttle."
-],
-"akan-tsuruga": [
-"Akan Yuku no Sato Tsuruga is a hot-spring hotel on the shore of Lake Akan, far out in eastern Hokkaido. The lake is famous for marimo, round green moss balls, and for the Ainu, Hokkaido's Indigenous people. The best rooms are in the Bekkan annex, some with their own hot-spring bath looking over the lake.",
-"On the 8th floor there's a rooftop bath with a glass-domed sauna over the lake, and guests can use the bigger baths at the sister hotel next door. The Ainu village, with craft shops and the Ikor theatre, is a few minutes' walk away. It's about 60 minutes by car from Kushiro Airport."
-],
-"goryokaku-tower": [
-"Goryokaku Tower stands next to Hakodate's star-shaped fort, and its deck, about 90 m up, is the only place you actually see the five-pointed star you came for. In spring the star is outlined in cherry trees; this winter the moat is lit with about 2,000 lights for Hoshi no Yume.",
-"This winter, go in the late afternoon: the moat lights come on at sunset, and the tower is open until 18:00. From Hakodate Station take the tram to Goryokaku-koen-mae, then walk about 15 minutes."
-],
-"osaka-castle": [
-"Osaka Castle's keep rises above a huge park of moats and stone walls in the middle of the city. It was rebuilt in concrete in 1931 and is a museum inside, with armour and screens from Hideyoshi's era, a full-size Golden Tea Room and an open deck about 50 m up. The same ticket opens a new museum where you go underground to see a buried castle wall.",
-"The park and the outside of the keep are free and lit after dark. In cherry season about 3,000 trees bloom in the park, and the Nishinomaru Garden under the keep stays open until 20:00 for night viewing. Tanimachi 4-chome or JR Osakajo-koen are each about 10 minutes on foot."
-],
-"castle-illuminage": [
-"Osaka Castle Illuminage is a light show that fills Nishinomaru Garden, the big lawn on the castle's west side, with the lit keep above it. It's compact and all in one garden, which makes it the easy lights evening with children.",
-"Adults pay ¥2,000 and children ¥1,000; same-day tickets at the gate are cash only, so buy ahead online and walk in with a QR code. Tanimachi 4-chome is about 10 minutes on foot."
-],
-"midosuji-lights": [
-"The Midosuji Illumination lights the ginkgo trees along Osaka's main boulevard for about 4 km, from Umeda down to Namba. The street is split into five areas, each with its own colour, from candle-coloured in the north to blue in the south, and this year the displays mark the boulevard's 90th anniversary.",
-"Don't walk all 4 km: ride the Midosuji subway line and get off for the stretch you want, Yodoyabashi for the north end next to Nakanoshima's lights, or Shinsaibashi and Namba for the blue south."
-],
-"nakanoshima-lights": [
-"OSAKA Hikari no Renaissance turns Nakanoshima, the island between two rivers in central Osaka, into a free lights evening among buildings that are about a century old. Osaka City Hall's front gets 3D LED mapping, a riverside path becomes a tunnel of lit zelkova trees, and for two weeks before Christmas the red-brick Central Public Hall has a projection-mapping show.",
-"The mapping shows last about 10 minutes and repeat through the evening, with a small food and lights market near Naniwabashi. It's all free and walkable in an hour or two. If you have only one evening before Christmas, this is the one; Yodoyabashi Station puts you at City Hall."
-],
-"namba-hikari-tabi": [
-"Namba Hikari Tabi spreads about one million LEDs across the shopping centres and streets of Namba, from Namba Parks and Namba CITY to Takashimaya Osaka. The highlight is up in Namba Parks' roof gardens: projection mapping, stars on the lawn and a long light waterfall running down the terraces.",
-"It's free and runs from November to mid-February, every evening. The roof gardens are the calm part, good with children, and an hour is enough. Pair it with dinner in Namba, or ride two stops south to Shinsekai and its tower for kushikatsu."
-],
-"umekita-lights": [
-"The Umekita lights cover Umekita Park and Grand Front Osaka, right by Osaka Station, with about 510,000 champagne-gold lights. In December the park lawn hosts GRAND GREEN HOLIDAY, with a heated clear dome and a big tree, so it's an easy lights stop if you're already in Umeda.",
-"If you're staying near Grand Green Osaka, note that the JR Osaka Higashi Line from Shin-Osaka ends at the new underground Umekita platforms on the north-west side of the station, which is handy for hotels on that side."
-],
-"tenshiba-xmas": [
-"The Christmas Market in Osaka Tenshiba is the biggest free Christmas market in Osaka, on the lawn at the entrance of Tennoji Park, with the Abeno Harukas tower lit up behind the stalls. Fifteen food and drink huts serve Glühwein from several makers, Hiroshima oysters, goulash in a bread bowl and more, and there's a free Santa House photo spot.",
-"Buy the ¥1,000 mug and every hot drink is ¥100 cheaper. Many stalls take only cash, but the information booth sells meal tickets by card. Weekday afternoons are quietest, and it's a short walk from Tennoji Station."
-],
-"sky-xmas": [
-"The Wonder Christmas Marche sets up ten huts at the foot of the Umeda Sky Building, under a 25 m tree with about 130,000 LEDs, one of Japan's largest LED-mapping trees.",
-"Buy a ¥900 mug as a keepsake, or a ¥1,600 trial pass for a Glühwein and a sausage. It's about 7 minutes on foot from JR Osaka, and you can go up to the Floating Garden observatory above for the city lights."
-],
-"umeda-sky": [
-"The Umeda Sky Building is two towers joined at the top by the Floating Garden observatory, an open-air rooftop deck high above Osaka. You ride a glass escalator tube across the gap between the towers to get there, and from the roof you see the whole city spread out, best as the lights come on.",
-"In December be through the 3F entrance by about 16:30: see the indoor 40th floor while it's light, step out on the roof for the sunset, then stay for the night view. It's about 10 minutes on foot from JR Osaka, including an underground walkway with stairs; with a stroller, follow the building's green-arrow route."
-],
-"kaiyukan": [
-"Kaiyukan is Osaka's big aquarium in the Bay Area, built around a huge central tank that you walk around and down, floor by floor, past sea life from the Pacific. It's all indoors, so it's the rainy-day pick, and it's open into the evening, with night lighting.",
-"It closes at 20:00 (last entry 19:00), and so does the food court next door, so plan dinner: leave by about 19:30 and walk past the Ferris wheel to CHIKKO YOKOCHO by Osakako Station, or eat first and visit at night. Give it two to three hours. It's about 5 minutes from Osakako Station."
-],
-"nifrel": [
-"NIFREL is a 'living museum' at Expo City in Suita, part aquarium and part zoo, where animals and sea life are shown in bright, open displays grouped by colour, movement and skill rather than by species. It's smaller and calmer than Kaiyukan, and two hours inside is plenty.",
-"Adults pay ¥2,400 at the counter. Plan at least two hours for the whole outing from Umeda, and more from Namba; a weekday after 15:00 is calmest, when entry is no longer capped. Weekday last entry is 17:00, so if you'd arrive later, pick another plan for that day."
-],
-"cup-noodles": [
-"The Cup Noodles Museum in Ikeda is where instant ramen was invented, and it's built around making your own. In My CUPNOODLES Factory you draw on your own cup, pick one of four soups and four of twelve toppings, and the staff seal it for you to take home. Inside the museum, a giant cutaway cup shows what's inside.",
-"The museum is free, and a cup costs ¥500, with numbered tickets handed out on the day, so arrive earlier at weekends. The 70-minute Chicken Ramen Factory workshop, where you make noodles from scratch, is booking only. It suits families and couples with an hour or two in Ikeda."
-],
-"itami-sky-park": [
-"Itami Sky Park is a 1.2 km park running right beside the runway of Osaka's Itami Airport, where planes take off and land just over your head. It's free, with a take-out café and plenty of space, so it's a cheap, fun half day with children or anyone who loves planes.",
-"From Umeda it's about 21 minutes by Hankyu to Itami, then city bus 25 for ¥250, about every 25–30 minutes; the park closes at 21:00 and the last bus back is at 22:03. A loop out via Hotarugaike, the monorail and the airport's free observation deck costs ¥1,180 in all."
-],
-"hirakata-park": [
-"Hirakata Park is a classic amusement park on the Keihan line between Osaka and Kyoto, with coasters for older kids and lots of small rides for young children. It's about 3 minutes from Hirakata-koen Station, 27 minutes from Yodoyabashi.",
-"Kids' rides cost ¥300–600 each, so with an under-6 arriving after lunch, buy entry only and ride tickets as you go; the free pass is for school-age coaster fans. Keihan's Hirapa Go!Go! ticket bundles entry with a day of trains for ¥2,200 and saves about ¥600. Limited expresses don't stop at Hirakata-koen."
-],
-"minoh-falls": [
-"Minoh Falls is Osaka's easiest escape to the forest: from Minoh Station a paved riverside path climbs gently for about 2.7 km through the trees to a 33 m waterfall. On the way, shops sell momiji tempura, maple leaves fried in sweet batter, a Minoh speciality.",
-"Entry is free. From Umeda it's 26 minutes by Hankyu for ¥280, and the walk up takes 40 to 50 minutes. Avoid late-November weekends, when crowds slow the path."
-],
-"katsuoji": [
-"Katsuo-ji is the 'temple of a thousand daruma' in the hills above Minoh. Little red daruma dolls sit everywhere: on walls, lanterns, rocks and roofs, left by people who came here before an exam, an operation or a match and came back when their wish came true. The temple sells its own 'winning daruma'.",
-"It's open 8:00–17:00 (to 18:00 on Saturdays), and entry is ¥500; web tickets skip the queue in busy weeks. There's no bus between Minoh Falls and the temple: walk the Tokai Nature Trail from the falls, about 80 minutes with stairs, or come by bus 30 from Minoh-Kayano."
-],
-"settsukyo": [
-"Settsukyo is a river valley in the hills above Takatsuki, between Osaka and Kyoto, with a gentle 3.1 km path along the Akuta River up to Shirataki, a waterfall about 15 m high. The tourism association calls it suitable for children and older walkers, so it's an easy half day in nature.",
-"Take the bus from JR Takatsuki to Tsukawaki, walk up the valley, and catch the bus home from Kaminokuchi, where buses leave every few minutes in the afternoon. It's about ¥510 each way from Osaka Station. In winter, be on the bus by noon to be back before the 16:50 sunset."
-],
-"kishiwada-castle": [
-"Kishiwada is a castle town south of Osaka, famous for its danjiri festival, when huge wooden floats are pulled through the streets at speed. A half day takes in the castle, with its moat, old stone walls and a keep rebuilt in 1954, and a stone garden listed as a national scenic site.",
-"Across the road, the Danjiri Kaikan shows the festival floats, a good stop on a rainy day. The castle keep costs ¥300, opens at 10:00 and is shut on Mondays. Ride the Airport Express from Namba, about 26 minutes, walk 15 minutes to the castle, then back through Honmachi for lunch."
-],
-"sakai-crafts": [
-"Sakai has made knives for Japan's chefs for centuries, and the Sakai Traditional Crafts Museum shows how. Its knife museum covers the history, production steps and tools, and downstairs the shop stocks knives from 24 Sakai makers, more than anywhere else in one place, with English-speaking staff to help you choose.",
-"Entry is free, 10:00–17:00, closed the third Tuesday of the month. Go on a Friday for the free sharpening demonstration by a craftsman, no booking needed. Forge visits need booking 10 to 15 days ahead. If you buy a knife, the museum also re-sharpens knives from ¥1,600."
-],
-"usj": [
-"Universal Studios Japan is Osaka's big theme park, with film-based rides and shows and, above all, Super Nintendo World, where you walk into a life-size Mario game and ride Mario Kart.",
-"Prices rise as a date sells, so buy your Studio Pass early. Your ticket alone usually isn't enough for Mario: you need a free timed-entry ticket from the app after you enter, which can run out on busy days, or an Express Pass that includes it. There's no re-entry. It's about 12 minutes by JR from Osaka Station."
-],
-"tenjinbashisuji": [
-"Tenjinbashisuji is Osaka's long covered shopping street, about 600 shops under one roof in the Tenma area, and it's where you see the city's local side. Counter sushi from about ¥100 a plate, croquettes from butcher counters, cheaper takoyaki with shorter queues than Dotonbori, and after six the small standing bars of Ura-Tenma north of JR Tenma.",
-"JR Tenma, one stop from Osaka Station on the Loop Line, is the station for food and bars; the street is so long that another station is often closer for the shrine or the museums."
-],
-"tenmangu": [
-"Osaka Tenmangu is the city's central shrine, next to the Tenjinbashisuji shopping street. About 500,000 people visit over New Year for the first prayers of the year, and in July it's the heart of the Tenjin Matsuri, one of Japan's biggest festivals.",
-"It's 5 minutes on foot from JR Osaka Tenmangu Station and 3 from Minami-morimachi on the subway. The lines here don't run through the night, so plan an evening or a dawn visit."
-],
-"tsutenkaku": [
-"Tsutenkaku is the landmark tower of Shinsekai, Osaka's old-fashioned entertainment district, which grew up around the first tower after an exposition in 1903; today's tower opened in 1956. From the deck you look over the neon of Shinsekai and the city, and there's an open-air deck with a glass-floor platform at 92.5 m.",
-"The indoor deck costs ¥1,500 for adults and is open until 21:45, with timed tickets, so eat kushikatsu first and go up after dinner. For something sillier, the Tower Slider drops you 60 m in a spiral tube in about 10 seconds. Ebisucho Station is right at its north gate, two stops from Namba."
-],
-"toka-ebisu": [
-"Toka Ebisu is Osaka's own festival for Ebisu, the god of business, at Imamiya Ebisu Shrine. For three days in January more than a million people come to collect a branch of lucky bamboo, the fukuzasa, and have shrine maidens tie small charms to it: a sea bream, a rice bale, a gold coin. Then they carry it home to hang in the shop for the year.",
-"It runs day and night over the three days, and the middle day, the 10th, is the main one. A late evening on the first or last day feels most like a local festival. It's crowded, so don't bring a suitcase. The shrine is near Namba."
-],
-"tsurun-rink": [
-"Tsurun Tsurun is a real-ice skating rink on the Umekita plaza of Grand Front Osaka, right by Osaka Station, so you skate under the Umeda towers. It's a fun winter hour with children, and it's lit in the evening.",
-"Adults pay ¥2,200 with skates and children up to junior high ¥1,500; pre-schoolers need an adult on the ice. Gloves are compulsory but sold there, and it can close for weather. Use the north side of JR Osaka Station."
-],
-"bunraku": [
-"Bunraku is Osaka's classical puppet theatre: large puppets, each worked by three puppeteers in full view, act out the story while a narrator chants every voice to a shamisen. The National Bunraku Theatre is its home, one minute from Nippombashi Station.",
-"The evening part is the one for a first try: about 80 minutes, from 18:45, ¥5,500, and the only part with a free English subtitle app. The play is Kuruwa Bunsho, about a ruined young heir and the courtesan he loves."
-],
-"kema-sakura": [
-"Kema Sakuranomiya Park is Osaka's long riverside cherry walk: about 4,800 trees along 4.2 km on both banks of the Okawa river, where locals lay out their hanami picnics. It's free and open at all hours, next to the Japan Mint, whose own cherry lane opens a week later.",
-"JR Sakuranomiya is about 2 minutes away; from Namba, take the Tanimachi Line or Keihan to Tenmabashi and walk north. Avoid the stretch nearest the stations at lunchtime on a peak weekend: walk 15 minutes north and the riverside thins out."
-],
-"mint-sakura": [
-"Once a year the Japan Mint in Osaka opens its riverside lane for the Sakura no Torinuke, a one-way walk of about 560 m under 331 cherry trees of 140 varieties. Most are late, double-flowered cherries, so it blooms about a week after the city's main peak, and each year one rare tree is named the 'flower of the year'.",
-"It's open for about a week in mid-April. Entry is free but only with a time slot booked online, and applications open a few weeks before, so watch the Mint's site. No food, drink, parasols or tripods inside. Tenmabashi and JR Osakajo-kitazume stations are each about 15 minutes away."
-],
-"expo-park": [
-"Expo '70 Commemorative Park in Suita is the huge park left from Osaka's 1970 World Expo, with the strange, much-loved Tower of the Sun at its heart. It has big lawns, gardens and about 5,500 cherry trees of 12 varieties, so in spring it's a roomy alternative to the city-centre parks.",
-"Entry is ¥450 (under-16s free), 9:30–17:00. From Umeda take the Midosuji Line to Senri-Chuo and the monorail to Banpaku-kinen-koen. NIFREL is next door at Expo City, so it makes an easy family day."
-],
-"sumiyoshi": [
-"Sumiyoshi Taisha is where Osaka goes for hatsumode, the first shrine visit of the year: locals call it 'Sumiyossan', and about 1.5 to 2 million people come over the first days of January. Most visitors cross its famous Sorihashi, a steep arched bridge, on the way in. At midnight on New Year's Eve drums are struck and the crowd claps its prayer together.",
-"Unless you want the midnight drums, the mornings of the 2nd or 3rd are calmer. The Nankai line from Namba takes 9 minutes, then 3 minutes on foot; Nankai runs no all-night trains."
-],
-"sumo-show": [
-"Osaka's official sumo tournament only happens in March. The rest of the year, a sumo show in Shinsekai, near Tsutenkaku Tower, is how you see it up close: full bouts between former sumo wrestlers, close enough to hear the hit, with the techniques explained in English.",
-"Then the audience steps into the ring: kids and adults can try a friendly match, throw the purifying salt and take photos with the wrestlers. Japanese snacks and one drink are included, from about US$41 on Klook. It's a show, not a tournament, and that's why you can get this close. Good for families, first-timers and a rainy evening."
-],
-"osaka-food-tour": [
-"Some of Osaka's best food is in small places with Japanese-only menus. A guided food tour takes you through them: 12 dishes and 2 drinks in a small group of up to 15, with an English-speaking guide who explains what you're eating and how locals order it.",
-"Tours start at 12:00, 17:30 and later on some evenings, and you can cancel for free up to 24 hours before; it's from about US$77 on Klook. It's a good first night in Osaka, for couples and solo travellers. Come hungry: it replaces dinner."
-],
-"dotonbori": [
-"Dotonbori is the canal street at the heart of Namba: giant signs, the famous crab, takoyaki and okonomiyaki stands, and crowds that peak in the evening when the neon is on. Ramen shops nearby stay open into the small hours, and Hozenji Yokocho, a stone lane just south, is the quieter side.",
-"It's still worth the walk for the canal, the food and the other big signs. The old Shochikuza theatre is being demolished, so use the crab as your landmark."
-],
-"abeno-harukas": [
-"Harukas 300 is the observatory at the top of Abeno Harukas, the tall tower right above Tennoji Station, on floors 58 to 60. Glass walls look out over the whole of Osaka, and on a clear day well beyond it.",
-"The entrance and ticket counter are on the 16th floor, where a dedicated lift takes you up. It's open 9:00–22:00 (last entry 21:30), adults ¥2,000. It's directly connected to JR and Metro Tennoji, and in December it pairs well with the Christmas market at Tennoji Park below."
-],
-"tennoji-zoo": [
-"Tennoji Zoo is Osaka's city zoo, in Tennoji Park right next to the station, with the Abeno Harukas tower and Tsutenkaku close by. It's a classic city zoo, good for an easy few hours with children.",
-"Give it two hours to half a day. It's closed on Mondays, and cards and IC cards work at the gate. From JR Tennoji use the Park exit and cross the Tenshiba lawn to the zoo's gate, 5 to 10 minutes away."
-],
-"sensoji": [
-"Senso-ji in Asakusa is Tokyo's best-known temple. You enter through Kaminarimon, the big gate with its giant red lantern, then walk Nakamise, a 250 m street of about 90 stalls selling snacks, sweets and souvenirs, to the Hozomon gate, the five-storied pagoda and the main hall.",
-"The main hall closes at 17:00, and midday is the busiest time on Nakamise. Go early for the temple without the crowds, or after dark, when the gates, the pagoda and the main hall are lit. Daytime is the only time you get both the hall open and the stalls trading."
-],
-"shibuya-crossing": [
-"Shibuya Crossing is the scramble crossing outside Shibuya Station, where all the lights turn green at once and up to about 3,000 people cross in every direction on a single green. It's the scene of Tokyo you've seen in films, and standing in the middle of it is half the fun.",
-"Watching from Hachiko Square is free: stand back for one full cycle, about 2 minutes, then cross with the next wave. For the classic overhead view, go up to the MAG8 rooftop on MAGNET by SHIBUYA109, which looks straight down on it, or to Shibuya Sky."
-],
-"shibuya-sky": [
-"Shibuya Sky is the open-air rooftop deck on top of Shibuya Scramble Square, high above the crossing, with nothing but a glass edge between you and the city. Sunset here is the classic Tokyo view, with the city lights coming on below.",
-"Book online: web tickets go on sale two weeks ahead at midnight Japan time, in 20-minute slots, and when the web sells out, so does the counter. In December the sun sets around 16:30, so take the slot about 45 minutes before. No suitcases, and on the roof no hats or bags: bring a hooded coat."
-],
-"meiji-jingu": [
-"Meiji Jingu is Tokyo's great forest shrine, a short walk from Harajuku Station: wide gravel paths lead through tall woods to the main shrine, which feels a world away from the city outside.",
-"Allow about an hour for the shrine itself, or two with the Inner Garden (¥500) and the museum (¥1,000, closed Thursdays). JR Harajuku and Meiji-jingumae stations are a minute from the south entrance; add at least 10 minutes on foot from the gate to the main shrine."
-],
-"teamlab-planets": [
-"teamLab Planets in Toyosu is a digital art museum you walk through barefoot. Parts of the route are water that can reach your knees, with koi that swim around your legs and turn into flowers; other rooms hold hanging points of light, a dome where you lie under falling flowers, and a garden of living orchids that rise as you walk in.",
-"Tickets are timed, sold online only, and adult prices change by date; you can change your slot up to 3 times. Free shorts are lent. It's 3 minutes from Shin-Toyosu Station. Of the two teamLabs, this is our pick."
-],
-"teamlab-borderless": [
-"teamLab Borderless at Azabudai Hills is a digital art museum where the artworks drift from room to room and there's no map on purpose: you wander and get lost among moving light, colour and projections. Unlike Planets, you keep your shoes on.",
-"Tickets are timed, adult prices move with demand, and there's no re-entry. It's 2 minutes from Kamiyacho Station, connected underground. One teamLab is enough for most trips; we'd pick Planets while it runs."
-],
-"skytree": [
-"Tokyo Skytree is the city's tallest tower, with the Tembo Deck at 350 m and the Tembo Galleria at 450 m. From the top Tokyo spreads out like a map, with Senso-ji and Asakusa below.",
-"The Tembo Deck starts at ¥1,800 for adults, and the combo with the Galleria at ¥3,000. Book online: counter tickets cost ¥500 more and can stop on busy days. A 16:00 slot in December gives you daylight, sunset and the first city lights. Oshiage Station sits right under the tower."
-],
-"tokyo-tower": [
-"Tokyo Tower is the city's red-and-white tower, with a Main Deck at 150 m and a Top Deck at 250 m. At half Skytree's height the night view is closer and brighter: streets, expressways and Roppongi's towers rather than a map of lights. On weekends and holidays you can walk up about 600 open-air steps to the Main Deck.",
-"The Main Deck costs ¥1,500 and is open until 23:00, so it's the easy night view after dinner with no time slot. The Top Deck Tour is ¥3,300 online. Akabanebashi Station is a 5-minute walk."
-],
-"character-street": [
-"Tokyo Character Street is a row of character shops under Tokyo Station: Pokémon, Sanrio, DRAGON BALL and many more, each with goods you won't find everywhere. It's on B1 of Tokyo Station Ichibangai, the same floor as Tokyo Ramen Street and Tokyo Okashi Land, so it's easy to combine with lunch and sweets.",
-"It's inside the station but outside the ticket gates, on the Yaesu side: follow the Yaesu signs and leave by the Yaesu Underground Central gate. Pokémon, Sanrio and DRAGON BALL have moved up to 1F, and the Gashapon shop is cash only. An hour is enough."
-],
-"yanaka-ginza": [
-"Yanaka Ginza is a short old-Tokyo shopping street of about 60 small shops along 170 m, selling snacks, croquettes, sweets and crafts. At one end are the Yuyake Dandan steps, famous for sunset over the street.",
-"Start at JR Nippori so you go down the steps rather than up, walk the street, and finish at Sendagi Station, which has a lift to the platform. With a stroller or wheelchair, use Sendagi in both directions and turn round before the steps. An hour is plenty."
-],
-"fukagawa-fudoson": [
-"Fukagawa Fudoson and Tomioka Hachimangu are a temple and a shrine side by side in Monzen-Nakacho, an old-Tokyo neighbourhood east of the centre. Fukagawa Fudoson holds its goma fire ritual every day, with chanting, drums and flames; Tomioka Hachimangu is a large shrine whose approach fills with an antique market on set Sundays.",
-"The market has about 140 stalls of ceramics, kimono, glassware and old postcards, and entry is free. On other days the temple and shrine are calm, especially Tuesday to Friday. From Monzen-nakacho Station Exit 1 it's about 150 m to the shrine gate, so it's an easy half day with lunch nearby."
-],
-"kiyosumi-garden": [
-"Kiyosumi Gardens is a classic Japanese strolling garden built around a large pond, with stepping stones along the edge, little islands and pines reflected in the water. A full loop takes about 40 minutes, and it's a calm place on a quiet morning.",
-"Admission is ¥150 (¥70 for 65+, children free). Half the loop is a flat wheelchair route, and free guide walks run at weekends and holidays at 11:00 and 14:00. Picnics aren't allowed."
-],
-"shinjuku-gyoen": [
-"Shinjuku Gyoen is a huge landscaped garden a short walk from Shinjuku Station, with a Japanese garden, a formal French-style garden and wide lawns, and skyscrapers reflected in its ponds. It's one of Tokyo's best cherry blossom spots in spring, and the maples peak from late November.",
-"Adults pay ¥500, and it's closed on Mondays. In winter it closes at 16:30, so it only fits if you arrive by about 14:00; stay at the Shinjuku Gate end, near the best viewpoints. In cherry season peak weekends need a timed booking. Shinjuku Gate is 5 minutes from Shinjuku-sanchome Exit E5."
-],
-"tocho": [
-"The Tokyo Metropolitan Government Building in Shinjuku has a free observatory 202 m up in one of its twin towers, the free alternative to the paid towers. From the windows you see the whole city, and at dusk the sunset and the lights coming on.",
-"Allow about an hour: 10 minutes on foot from Shinjuku Station's West Gate, a 20 to 30 minute lift queue, and time at the windows. The South Observatory is open until 22:00 (closed the 1st and 3rd Tuesday). After dark, a free projection show plays on the building until 21:45."
-],
-"ueno-zoo": [
-"Ueno Zoo is Japan's first zoo, opened in 1882, inside Ueno Park next to Tokyo's big museums. It's a gentle family day out in the middle of the city, with strollers to rent and nursing rooms, and it pairs with the National Museum of Nature and Science across the park.",
-"Adults pay ¥600, and children up to the end of elementary school go free. It's open 9:30–17:00 and closed on Mondays and over New Year; go in the morning, as some animals go in before closing. Note that the zoo keeps no giant pandas at the moment. It's by Ueno Station's Park Exit."
-],
-"kahaku": [
-"The National Museum of Nature and Science in Ueno Park is Tokyo's big science museum: dinosaur skeletons, a hall of stuffed animals and a gallery on Japan's nature and history fill an afternoon easily. It's an indoor day for children on a cold or grey day.",
-"Adults pay ¥630, and high-school students and younger are free. It's open 9:00–17:00 and closed on Mondays. With Ueno Zoo across the park, two big sights cost a family of two adults and two children ¥2,460 in all. It's a short walk from Ueno Station's Park Exit."
-],
-"sumida-aquarium": [
-"Sumida Aquarium sits inside Tokyo Skytree Town at the foot of the tower, a modern indoor aquarium with penguins and a giant spider crab. It's an easy pairing with the Skytree decks on a rainy day.",
-"Adults pay ¥2,700 and children ¥1,400 (¥900 from age 3, under-3s free). What you pay for is the timing: it's open until 20:00 with entry until 19:00, so it works after a museum day or on a Monday when Ueno is shut. Check the next feeding time on its homepage and plan around it."
-],
-"toy-museum": [
-"The Tokyo Toy Museum fills a former elementary school near Yotsuya-sanchome with more than 10,000 toys, mostly Japanese wooden toys, plus old games and crafts. Children play with everything, and senior volunteers teach traditional games. There's a separate playroom for babies aged 2 and under.",
-"It's open 10:00–16:00, closed on Thursdays. Tickets are ¥1,500 for adults and ¥1,100 for children on the day, or ¥1,200 and ¥900 booked ahead online; same-day tickets can run out, so book at weekends. It's about 5 minutes from Yotsuya-sanchome Station, Exit 2."
-],
-"marunouchi-lights": [
-"The Marunouchi Illumination wraps about 1.2 km of trees along Naka-dori, the elegant office street between Tokyo Station and Yurakucho, in the district's own champagne-gold LEDs. It's one of the calmer, more grown-up light walks in Tokyo.",
-"It's free and runs from November into February, starting late afternoon, so you can see it on the way to an early dinner. Around Christmas the avenue from Tokyo Station to the Imperial Palace is lit too, with a big tree and food huts. It's a minute from the Marunouchi South Exit."
-],
-"midtown-lights": [
-"Tokyo Midtown in Roppongi lights its garden every Christmas with a different theme, a path of hundreds of thousands of lights through the trees. Up the road, Roppongi Hills' Keyakizaka street glows blue and white, with Tokyo Tower at the end of the slope.",
-"The lights are free and run through December evenings. Midtown also has an outdoor ice rink through the winter, with skates to rent, which is a fun hour with kids. Combine it with the Roppongi Hills Christmas market for an evening."
-],
-"ao-no-dokutsu": [
-"Ao no Dokutsu, the 'blue cave', lights the zelkova trees from Shibuya's Koen-dori up to the avenue at Yoyogi Park with about 500,000 blue LEDs, so the whole walk turns into a glowing blue tunnel. New this year, a Christmas-tree-shaped screen at the Yoyogi Park end plays changing Christmas videos.",
-"Weekend evenings close to Christmas are the busiest, so a weekday from 17:00 is calmer. JR Harajuku is about 10 minutes on foot, and Shibuya Crossing is down the hill afterwards."
-],
-"dome-city-lights": [
-"Tokyo Dome City's winter lights fill the paths and plazas around Tokyo Dome and its small amusement park with colour, and the rides keep running into the evening. It's one of the light displays that lasts longest, through to the end of winter.",
-"Walking around is free, and it's an easy, compact evening, especially with kids, who can add a few rides; around Christmas there's a fountain show too. Suidobashi and Korakuen stations are about 3 minutes away, so it fits after dinner anywhere in central Tokyo."
-],
-"jewellumination": [
-"Yomiuriland Jewellumination is Tokyo's biggest light show: about 6.5 million bulbs across an amusement park in the hills west of the city, with the roller coaster and Ferris wheel lit in jewel colours.",
-"It runs from late autumn into spring, in the evenings, and it's paid; check prices and the park's closing days on the official site. From Keio Yomiuri-land Station the Sky Shuttle gondola takes you up the hill in about 5–10 minutes. Give it about three hours, more if you ride."
-],
-"shiba-xmas": [
-"The Tokyo Christmas Market is the closest thing in Tokyo to a German Christmas market: wooden huts, a 14 m Christmas pyramid from the woodcarving village of Seiffen, Glühwein, sausages, stollen, nutcrackers and a stage. It's set in Shiba Park, with Tokyo Tower rising behind it.",
-"It runs through December. Entry is paid and timed, and the advance adult ticket includes the yearly mug, so book ahead, especially for weekends and Christmas Eve. Weekday afternoons are quietest. Give it about two hours."
-],
-"roppongi-xmas": [
-"The Roppongi Hills Christmas Market is one of Japan's longest-running: about ten huts recreating a corner of Stuttgart's market, with German ornaments from Käthe Wohlfahrt, Glühwein, sausages, stollen and fresh pretzels.",
-"It's free and runs until Christmas Day, from late morning to evening. After dark, walk down Keyakizaka under the blue-and-white lights with Tokyo Tower at the end. Roppongi Station, Hibiya Line Exit 1C, is a minute away."
-],
-"sumo-ryogoku": [
-"Grand Sumo at Ryogoku Kokugikan is the real thing: Tokyo's January tournament, 15 days of bouts in the national sumo hall, from the junior wrestlers in the morning to the top division in the late afternoon. The ritual, the salt throwing and the sudden, explosive bouts make it one of the most memorable things to see in Tokyo.",
-"Regular tickets are sold out; what's left is the official face-value resale, so check it often. Kirishima, a minute from JR Ryogoku, serves chanko, the wrestlers' hot pot."
-],
-"hanegi-plum": [
-"Hanegi Park is a hill in a quiet part of Setagaya covered in about 650 plum trees, red and white. Plum blossom comes before the cherries, smells sweet, and one tree holds its flowers for weeks, so it's much easier to plan for than cherry blossom.",
-"The plum festival runs through February and it's free. At weekends the neighbourhood sets up stalls with plum sweets, and there's often matcha in a small tea room. It's a gentle, local outing for an hour or two; the park is on a slope, so wear comfortable shoes."
-],
-"chidorigafuchi": [
-"Chidorigafuchi is the moat-side path by the Imperial Palace, where cherry trees lean out over the water for about 700 m. Rowboats on the moat let you glide right under the branches, and in the evening during the festival the path is lit, which is one of Tokyo's classic cherry blossom scenes.",
-"Rowboats for up to 3 people cost ¥1,500 per 30 minutes in sakura season; go at opening, before the path fills. On light-up weekends the path is one-way from the Kudanshita end. No parties, drinking or tripods on the path."
-],
-"meguro-river": [
-"The Meguro River is a narrow canal near Naka-Meguro where cherry branches meet over the water, with cafés and small shops along both banks. At peak bloom it becomes a pink tunnel, and lanterns light it in the evening for about two weeks.",
-"It's 1 minute from Naka-Meguro Station, and at peak the city asks people to walk one way and not stop on the bridges. Mornings are relatively quiet, and coming in from Ikejiri-Ohashi or Meguro Station is often calmer. It's a residential street, so keep it quiet and return your cup to the stall."
-],
-"rikugien": [
-"Rikugien is an Edo-period strolling garden in Komagome, and in spring it lights one big weeping cherry, about 15 m tall and 20 m wide and about 70 years old, along with the pond and island around it. It's a single tree, but it's worth the ticket.",
-"The night viewing runs for about one week in mid-to-late March, set to the bloom and announced only about a week ahead. Komagome Station is 7 minutes on foot. Weeping cherries open early, so it may be over by early April."
-],
-"kamakura": [
-"Kamakura was Japan's capital in the 12th to 14th centuries, and today it's a seaside town of temples an hour from Tokyo. The Great Buddha, a huge bronze statue sitting in the open air, and Hasedera temple, with its view over the sea, are five minutes apart at Hase, and the little Enoden train links them to the coast.",
-"A good afternoon: Hase for the Buddha (¥300) and Hasedera (¥400) by 15:30, the winter sunset at Inamuragasaki, and Tsurugaoka Hachimangu shrine after dark, whose gates stay open until 20:00. The JR Yokosuka Line from Tokyo takes 57 minutes with no change, and the JR Pass covers it."
-],
-"enoshima": [
-"Enoshima is a small island joined to the coast by a flat 389 m bridge, about an hour from Shinjuku. At the bottom is a shopping street of seafood restaurants; up top are shrines, the Samuel Cocking Garden, the Sea Candle lookout tower and, on the far side, sea caves. On a clear winter day you see Mount Fuji from the bridge.",
-"To avoid the stairs, ride the Escar, three paid escalators up (¥500), then walk on to Chigogafuchi and take the Benten-maru boat back to the bridge in about 10 minutes. The escalators only go up. The Enoshima-Kamakura Freepass from Shinjuku (¥1,640) covers the round trip."
-],
-"chureito": [
-"The photo most people have in mind, a red five-storey pagoda with Mount Fuji behind it, is Chureito Pagoda, above Shimoyoshida Station near Lake Kawaguchi. You climb 398 steps to the viewing deck. Then the day goes on to Lake Kawaguchi itself, with Fuji over the water from Oishi Park.",
-"Go in the morning, when Fuji is clearest; winter is the best season. The Fuji Excursion from Shinjuku stops at Shimoyoshida, then a 15-minute local train takes you on to the lake, and a Red Line bus to Oishi Park. The park is free and open 24 hours, and the steps can be icy."
-],
-"owakudani": [
-"The Hakone Ropeway glides over Owakudani, a steaming volcanic valley of sulphur vents, then on to Togendai on Lake Ashi. From there a sightseeing boat crosses the lake, with Mount Fuji behind on a clear day. Together they make the classic Hakone loop from Tokyo.",
-"For a first visit, go out by ropeway and boat for the views and come back on the H-line bus. The ropeway is ¥2,000 one way, covered by the Hakone Freepass. Wind can stop it any day."
-],
-"nikko": [
-"Nikko, about two hours north of Tokyo, is a town of shrines and temples in the mountains. Toshogu, the richly carved shrine of the first Tokugawa shogun, is the famous one, and further up the mountain road Kegon Falls pours out of Lake Chuzenji.",
-"Leave Asakusa at 7:50 on the SPACIA X and you're there by 9:39. Toshogu costs ¥1,600 and closes at 16:00 in winter; plan 1.5 to 2 hours for it. For the falls, take the bus up to Lake Chuzenji. In winter the lake boats and the Akechidaira Ropeway don't run."
-],
-"kawagoe": [
-"Kawagoe, about 45 minutes from Shinjuku, is called 'Little Edo' for its old merchant street, Ichibangai, lined with black clay-walled warehouses from the Edo era, sweet shops and the wooden Bell of Time tower. It's a gentle half day of browsing and snacking, good with parents.",
-"The Red Arrow KOEDO from Seibu-Shinjuku takes about 44 minutes to Hon-Kawagoe, every seat reserved, ¥1,200. From the station, any bus to Ichibangai takes 4 minutes for ¥220. There are no coin lockers on the street, so leave bags at the station."
-],
-"takao": [
-"Mount Takao is Tokyo's easy mountain, about 50 minutes from Shinjuku. A cable car takes you most of the way up, then a broad, mostly paved trail climbs past Yakuoin temple to the 599 m summit, about 40 minutes on foot. On a clear winter day you see Mount Fuji from the top.",
-"The Keio Line from Shinjuku costs ¥430 with no change. The second half of the walk, after the temple, has long stone stairs, so it suits people happy to climb a little."
-],
-"kawazu": [
-"Kawazu, on the Izu Peninsula, has its own early cherry, the Kawazu-zakura, which blooms in February, weeks before Tokyo's. About 850 pink trees line the Kawazu River and about 8,000 grow around the town. After dark, the trees around Yakata-bashi bridge are lit.",
-"The festival dates are fixed but the bloom isn't: aim for the middle two weeks of February and keep a flexible day. The limited express Odoriko runs from Tokyo Station straight to Kawazu in about 2 hours 40."
-],
-"yakatabune": [
-"A yakatabune is a traditional Japanese houseboat with lanterns along the roof; people in Tokyo have been eating on them since the Edo period. This one is a 90-minute cruise on Tokyo Bay in a warm cabin with a sukiyaki dinner, a musician playing the shamisen live and the city lights all around.",
-"It's from about US$89 on Klook and includes a Tokyo Tower ticket you can use within six months. It leaves from Etchujima in Koto City, so check the meeting point before you go. A good one for couples, a birthday or an anniversary."
-],
-"boj-otaru": [
-"Otaru grew rich as a port, and its old bank district, a few minutes from the canal, is lined with grand stone bank buildings from that time. The Bank of Japan Otaru Museum lets you go inside one of them, vault included, and see how the city's money was handled when Otaru was called the 'Wall Street of the North'.",
-"Entry is free and about 30 minutes is enough, so it's a warm, quiet stop between Sakaimachi street and the canal lamps coming on at dusk. It's closed on Wednesdays and over New Year."
-],
-"hakodate-xmas": [
-"Hakodate Christmas Fantasy is the city's December festival: a huge Christmas tree is floated in the bay in front of the Red Brick Warehouses, lit up every night, with fireworks over the water at 18:00. The warehouses around it hold shops and a beer hall, so it's an easy evening walk.",
-"Pair it with the Mount Hakodate Ropeway for the night view. Hakodate is about 4 hours from Sapporo by the Hokuto limited express, so make it an overnight trip."
-],
-"taisetsu-dam-lake": [
-"Taisetsu Dam Lake, about 20 minutes by car from Sounkyo, is normally a restricted area. For 30 days in winter it opens as a frozen-lake park: snow tubing, ice fishing in tents, fat bikes, and a 300 m slider that runs from the birch forest down onto the ice.",
-"Entry is ¥3,000 for overseas residents (¥2,000 for children 6–11, under-6s free), and the slider is ¥1,000 a ride or ¥2,000 a day. Play on the lake by day, then see the Sounkyo Ice Waterfall Festival in the village at night."
-],
-"kanemori": [
-"The Kanemori Red Brick Warehouses are old harbour warehouses on Hakodate Bay, now filled with shops, cafés and the Hakodate Beer Hall. Walking along the water at dusk, with the warehouses lit and the bay beside you, is Hakodate's classic evening walk.",
-"In December a huge Christmas tree floats on the water in front of them, with fireworks every evening. Allow one to two hours, and pair it with the Mount Hakodate Ropeway for the night view. The warehouses are open year-round, with shorter hours over New Year."
-],
-"hoshi-no-yume": [
-"Hoshi no Yume, 'star dream', lights the moat of Goryokaku, Hakodate's star-shaped fort, with about 2,000 lights, so the five-pointed star glows in the snow every winter evening. It's part of the new Hakodate Winter Lights, together with the Hakodate Winter Festival and the Yunokawa Winter Lights.",
-"The lights are on every day from sunset until 19:00, and walking the moat is free. To see the star shape, go up Goryokaku Tower (open until 18:00) in the late afternoon as the lights come on. From Hakodate Station take the tram to Goryokaku-koen-mae, then walk about 15 minutes."
-]
+ "otaru-canal": [
+  "Otaru Canal is a 1,140 m stretch of water lined with old stone warehouses from the port's trading days, with a walking path along the edge. When it gets dark, 63 gas lamps come on, and on a winter afternoon the warehouses, the snow and the lamplight on the water make the scene most people picture when they think of Hokkaido.",
+  "It's the easiest day trip from Sapporo: 41 minutes by train and ¥800. In winter the lamps are on by about 16:00, so you can leave after lunch, wander Sakaimachi street with its glass and music-box shops, and be back at the water as the lights come on. Add the 40-minute night canal cruise or sushi on Sushi-ya-dori, and watch for hidden ice on the slopes down to the canal."
+ ],
+ "otaru-snow-light": [
+  "For eight nights in February, Otaru fills its canal and the old Temiya railway line with thousands of candles set into the snow. Glass floats with candles drift on the canal, small snow lanterns line the paths, and an art-village courtyard gets a snow slide for children. It's a quiet, warm-looking evening rather than a big show.",
+  "Because it overlaps the Sapporo Snow Festival, one evening from Sapporo is enough: leave by about 16:00 to see the candles being lit, eat in Otaru after 21:00, and take the last train back at 23:08. Hotels in both cities fill up that week, so book early."
+ ],
+ "otaru-aquarium": [
+  "At Otaru Aquarium, gentoo penguins waddle across real snow four times a day, right at children's eye level, while the dolphin and sea lion show runs indoors. In winter the outdoor Kaiju Park and the amusement park close, but the penguin walk and the warm main building make it one of the easiest family half days in Hokkaido.",
+  "Arrive around 10:45 for the 11:00 show and the 11:30 penguin walk, eat at the aquarium, and you're back in town for the lit canal before dark. Two hours inside is right for most families."
+ ],
+ "nikka-yoichi": [
+  "Yoichi, 30 minutes past Otaru, is Nikka's first distillery: stone buildings, an old kiln tower with a red pagoda roof, and a still house you can walk through. Its pot stills are still heated by a coal fire stoked by hand, which you see on the free 70-minute guided tour. The tour ends in the Tasting Hall with drinks including Single Malt Yoichi.",
+  "The tour is booking-only, with slots released each morning at 9:15 up to four weeks ahead. Without a booking you can still visit the free museum, a paid tasting bar with more than 30 whiskies from about ¥100 a glass, and the distillery shop."
+ ],
+ "asahiyama-zoo": [
+  "Asahiyama Zoo in Asahikawa is famous for one thing in winter: the king penguins go for a walk through the snow on a path right past the visitors. They pass close enough that you hear them, which is a big part of the fun. It's one of our own favourite days in Hokkaido.",
+  "The walk runs at 11:00 and 14:30 once there's enough snow, usually from mid to late December, and the zoo is only open 10:30–15:30 in winter. From Sapporo that means an 8:00 train, the Lilac to Asahikawa and a zoo bus, or an easier day tour that adds Biei's snow fields and the Blue Pond."
+ ],
+ "blue-pond": [
+  "Biei's Blue Pond is a pond with dead white trees standing in it, famous for water that looks unreal shades of blue. In winter it freezes and fills with snow, and every night a free light-up turns the trees and the snow blue. It doesn't look real, which is the whole point.",
+  "The lights start at 16:30 in December, later in January and February, and half an hour is enough because the light show repeats every 15 minutes. Getting there without a car is the hard part: two hours from Sapporo to Biei, then a bus where the last one back leaves at 18:05. An evening tour from Sapporo saves watching the clock."
+ ],
+ "shirahige-falls": [
+  "Shirahige Falls is a waterfall that pours straight out of a cliff into the bright blue Biei River at Shirogane Onsen. In deep winter the water around it freezes into icicles while the river keeps running blue underneath, and you watch it all from Shirogane Bridge, looking down. Fifteen to twenty minutes is enough.",
+  "It's lit every day from sunset to 21:00 and it's free. It sits about 2.5 km past the Blue Pond, two bus stops on, but the last buses don't let you see both after dark. So pick one, stay the night at Shirogane Onsen, or go on a tour that stops at both."
+ ],
+ "ningle-terrace": [
+  "Ningle Terrace is a winding wooden boardwalk through the forest next to the New Furano Prince Hotel, lined with tiny log cabins. Each one is a small craft shop selling candles, wooden toys, glass and other handmade things. With snow on the roofs and the forest around you, it feels like a village from a picture book.",
+  "The moment to be there is dusk: in December the sun sets around 16:00, and the cabins light up one by one as the snow turns blue. The shops open roughly 12:00–20:45. There's no direct train in winter, so it's about three hours by highway bus from Sapporo, or a day tour that ends here after dark. The paths can be icy."
+ ],
+ "jigokudani": [
+  "Hell Valley, or Jigokudani, is a steaming volcanic valley above Noboribetsu's hot-spring town. Boardwalks lead you between sulphur vents, bubbling pools and grey-yellow rock, and the hot water you smell here is what fills the town's baths. It's free and open at all hours.",
+  "By day it's steam and sulphur; at night a lantern path is lit until 21:30, which is the reason to stay over in a ryokan. A day trip by train from Sapporo works too: leave at 08:43 and you get about five and a half hours in town. To add Lake Toya on the same day, you need a car or a day tour."
+ ],
+ "jozankei": [
+  "Jozankei is Sapporo's own hot-spring town, tucked into a river gorge about an hour south of the city. Hotels and day baths line the river, steam rises from the water in winter, and in late winter the gorge is lit up after dark.",
+  "It's the easiest onsen from Sapporo: the booked Kappa Liner bus takes about an hour; book online the day before for the cheaper fare and a guaranteed seat. The last Kappa Liner back leaves around 17:00, so to stay for a bath at dusk, come back by bus to Makomanai and the subway, or stay the night."
+ ],
+ "hoheikyo": [
+  "Hoheikyo Onsen sits at the end of the Kappa Liner line, deeper in the valley past Jozankei. It's a day-bathing house with one of Japan's largest open-air baths, room for up to 200 people, fed with 100% source-flowing hot water and surrounded by snow in winter.",
+  "Entry is ¥1,300, open 10:00–22:30 every day, and the men's and women's sides swap on odd and even days. It's also known for its Indian curry, made with dozens of spices and five heat levels. The direct bus from Sapporo takes about an hour; the last one back leaves at 17:00, so check it before you settle into the water."
+ ],
+ "shikotsu-ice": [
+  "The Lake Shikotsu Ice Festival builds towers, tunnels and sculptures out of ice made from the lake's own water, including a Blue Tower about 13 m tall and an ice tunnel. In daylight the ice looks blue; from 16:30 it's lit up.",
+  "Weekdays cost ¥1,000 and weekends ¥3,000. Come around 15:00 to see both the daylight blue and the lights, and book the festival Blue Liner bus: the ordinary bus back leaves early."
+ ],
+ "shiroi-koibito": [
+  "Shiroi Koibito Park is the factory where Hokkaido's best-known biscuit is made: thin langue de chat cookies with white chocolate. From the gallery you look straight down onto the production line, and the same ticket covers a room built like the inside of the famous tin and a short chocolate projection show. Outside, a clock tower puts on a mechanical show every hour.",
+  "The factory costs ¥1,200 and takes its last visitors at 16:30, while free winter lights in the garden start at 16:00, so arriving by about 14:30 lets you do both. With kids, the cookie-decorating classes are worth booking online. It's about 25 minutes from Sapporo Station by subway and a 7-minute walk."
+ ],
+ "beer-museum": [
+  "The Sapporo Beer Museum sits in a red-brick building from 1890 and was Japan's first beer museum when it opened in 1987. It tells the story of Sapporo beer, from the early brewery to today.",
+  "The self-guided ticket is ¥1,000 with an English audio guide, and you can add a three-beer tasting set. The ¥2,000 guided tour lasts about 55 minutes and ends with two beers, including a recreated Meiji-era beer, but it's in Japanese. It's about 7 minutes by bus from Sapporo Station, and the Beer Garden next door serves lamb barbecue."
+ ],
+ "odori-park": [
+  "Odori Park is a 1.5 km strip of green right through the centre of Sapporo, and in winter it's the city's stage. In December it holds the White Illumination and the Munich Christmas Market; in February it becomes the main site of the Snow Festival, with giant snow sculptures lined up block after block.",
+  "It's a public park with no gate and no closing time. During the Snow Festival, come once in daylight to see the detail of the sculptures and again after dark for the lighting, then finish at Susukino, where the ice sculptures stay lit longer. In summer it's beer gardens and flower beds."
+ ],
+ "tv-tower": [
+  "Sapporo TV Tower stands at the east end of Odori Park, and its deck gives you the classic view straight down the length of the park: snow sculptures in February, lights and the Christmas market in December, flower beds in summer.",
+  "Half an hour is enough. In December the Munich Christmas Market fills the park blocks right below it with a big tree, wooden huts, Glühwein, sausages and German crafts. It's an easy walk from Sapporo Station or the Odori subway station."
+ ],
+ "moiwa": [
+  "Mount Moiwa is where Sapporo goes for its big night view. A ropeway and then a small cable car take you to the summit, where the whole city spreads out below you, from the Odori lights to the edge of the sea on a clear night.",
+  "In December, be at the top by about 16:00 for the sunset; the city lights come on about 20 minutes later. The ropeway costs ¥2,100 return, and the tram from Susukino plus a free shuttle bus gets you to the base. Right after dark the queue to come down can reach an hour, so plan your way back too."
+ ],
+ "dome-snow": [
+  "DOME Snow Zone turns the outdoor area of Sapporo Dome into a snow play park you can reach by subway. Sleds and rubber tubes are free to use on the slides, there's snow rafting pulled across the snow, and you can ride a snowmobile. You don't need to pack ski trousers: snow wear can be rented on site.",
+  "Take the Toho subway line to Fukuzumi, about 13 minutes from Sapporo Station, then walk about 10 minutes. The site is exposed and windy, so wear a hat and waterproof gloves, and check the day before: open days depend on the snow."
+ ],
+ "takino": [
+  "Takino Snow World is the winter side of a national government park on the edge of Sapporo. It has tube sled hills, including a famous 200 m tube course, a gentle family ski slope and forest trails, and snowshoes and poles are lent for free. Entry is free too.",
+  "It's open every day in the snow season, from late December to the end of March. The long tube course only opens once there's enough snow, and last winter that was mid-January, so earlier in the season expect shorter slides. Get there by subway to Makomanai and a 30-minute bus. Half a day is right, especially with kids."
+ ],
+ "teine": [
+  "Sapporo Teine is a ski area on the edge of the city, and its lower Olympia Zone is built for first-timers and families. The bunny slope has a moving walkway instead of a chairlift, and there's sledding and snow tubing, so it's an easy first day in the snow without a long trip.",
+  "It's about 40 minutes from Sapporo Station: JR to Teine, then a bus, or a direct express bus at weekends and in school holidays. You can rent skis, boards and snow wear on site, and a lesson on the first morning makes a big difference, especially for snowboarders."
+ ],
+ "tomamu-ice": [
+  "Tomamu Ice Village is a small village built entirely of ice that only exists after dark, at the Hoshino Resorts Tomamu ski resort. There's an ice bar serving drinks in glasses carved from ice, ice domes to wander through, and, later in the season, an ice church and an ice hotel.",
+  "It runs through the winter, entry is a few hundred yen and free for resort guests. Staying the night at the resort is the easy way: the last train back to Sapporo leaves around 20:00, which gives you only about two and a half hours on a day trip. Only limited expresses stop at Tomamu."
+ ],
+ "sounkyo-ice": [
+  "The Sounkyo Ice Waterfall Festival builds ice towers, tunnels and domes by the river at Sounkyo Onsen, a hot-spring village at the bottom of a narrow mountain gorge. After dark the ice is lit in colours until 21:30, and you can walk inside some of the structures.",
+  "Sounkyo is about 110 minutes by bus from Asahikawa, so the best plan is one night: see the ice after dark, soak in the onsen, and ride the Kurodake Ropeway into the mountains the next morning. Check the last bus of the day: it's a rural line with few departures."
+ ],
+ "abashiri-aurora": [
+  "The Aurora is an icebreaker that sails out of Abashiri and pushes through the drift ice that floats down onto the Sea of Okhotsk each winter. You stand on deck as the ship breaks the white plates of ice for about an hour.",
+  "Abashiri is far: about 5 hours 20 by train from Sapporo, a long bus tour, or a 45-minute flight to Memanbetsu. Staying a night gives you a second chance if a sailing is cancelled."
+ ],
+ "mt-hakodate": [
+  "Mount Hakodate's ropeway takes you up to Hakodate's famous night view, with the whole city lit up below the summit. The ropeway says the view is at its best about 30 minutes after sunset.",
+  "A return ride costs ¥1,800, and the last ride up is 20:30 from October to April. A day trip from Sapporo is possible but means 7 to 8 hours on trains and a sprint at sunset to catch the last train back. With one night in Hakodate you see the lights without watching the clock and catch the morning market."
+ ],
+ "goryokaku": [
+  "Goryokaku is a star-shaped Western-style fort in Hakodate, and its moats are lined with about 1,500 cherry trees. In spring the pink trees trace the shape of the star; from Goryokaku Tower, about 90 m up, you see the whole star from above, which is the famous view. In winter the moat is lit up instead.",
+  "Full bloom usually comes in late April to early May, and the park itself is free. Walk the moat path, then go up the tower for the view. Grills aren't allowed inside the fort walls. The tram from Hakodate Station to Goryokaku-koen-mae and a 15-minute walk gets you there."
+ ],
+ "matsumae-castle": [
+  "Matsumae, at Hokkaido's southern tip, is a castle town with the island's only Japanese-style castle. The park around it holds about 10,000 cherry trees of about 250 varieties, mostly garden cherries that flower at different times, so instead of one short week the town gets weeks of blossom, lit up at night during the festival.",
+  "It's the hardest cherry spot to reach: the train to JR Kikonai, then about 90 minutes by bus, or about 2 hours by car from Hakodate. Make it a full day or a night in town."
+ ],
+ "park-hyatt-niseko": [
+  "Park Hyatt Niseko Hanazono is a ski-in hotel at the foot of Niseko's Hanazono slopes, the one we'd pick when the hotel is part of the trip. After skiing there's a 25 m indoor pool with four jetted tubs, a shared onsen and a spa, and you can eat without leaving: Kanazawa-style sushi from a Michelin-starred chef, a robata grill, Wagyu teppan, dim sum and French.",
+  "Guests say breakfast is huge, with a donburi station for Hokkaido scallops and salmon roe, which is a good start before the first lift. Spa treatments are for 18 and over."
+ ],
+ "sakaimachi": [
+  "Sakaimachi is Otaru's long shopping street of old merchant shopfronts, running from near the canal to the Märchen crossroads. The buildings from the port's trading days now hold glassworks, music-box shops and Hokkaido sweet shops, including LeTAO and Rokkatei, so most Otaru visits are built around a walk along it.",
+  "Kitaichi Glass, where 167 oil lamps are lit by hand each morning, and the free Music Box Museum are both on it. Walk it mid-afternoon in winter, give it one to two hours, and head back to the canal for about 16:00, when the gas lamps come on."
+ ],
+ "kitaichi-glass": [
+  "Kitaichi Glass Sangokan is the third hall of Otaru's best-known glassworks, set in an old warehouse on Sakaimachi street. Inside, 167 oil lamps are lit by hand every morning, so the hall glows even on a grey winter day, surrounded by glass you can browse and buy.",
+  "It's open 9:00–18:00 and half an hour is enough. It's a good shelter when it snows, and it sits on the way to the Music Box Museum, a short walk from the canal, so it fits neatly into a winter afternoon in Otaru before the canal lamps come on at about 16:00."
+ ],
+ "music-box-museum": [
+  "The Otaru Music Box Museum stands at the Märchen crossroads at the end of Sakaimachi street, and it's a warm place to spend half an hour among music boxes on a snowy afternoon.",
+  "Entry is free and it's open 9:00–18:00, so it's an easy stop with kids, right by LeTAO's main shop. Plan it for the afternoon, after Kitaichi Glass, then walk back to the canal for about 16:00, when the gas lamps come on. Thirty to forty-five minutes is about right."
+ ],
+ "canal-cruise": [
+  "The Otaru Canal Cruise takes you along the canal by boat, so you see the stone warehouses and the gas lamps from the water instead of the path. The night trips are the ones to take: the lamps are on and the warehouses are lit, and in winter the boats have heated seats and covers.",
+  "The cruise takes 40 minutes and costs ¥2,000; night departures run 16:30 to 18:30. It's the one paid extra we'd add to a winter half day in Otaru: walk the lamplit path first, cruise, then sushi."
+ ],
+ "tenguyama": [
+  "The Tenguyama Ropeway climbs Mount Tengu above Otaru, and from the top you look down over the town's lights and the bay. It's Otaru's night view, and during the Snow Light Path in February the summit is one of the venues, with snow hearts and lanterns.",
+  "In winter the cars run every 12 minutes, the last one up at 19:48, and a round trip is ¥2,000; hours are shorter over New Year. Allow about an hour including the bus. It's a good way to end an Otaru evening after sushi if you're staying late or overnight."
+ ],
+ "temiya-line": [
+  "The former Temiya Line is the disused track of Hokkaido's first railway, opened in 1882. About 1.6 km of it runs through Otaru's old bank district with the rails still in place, and you can walk along it as a quiet path through town.",
+  "It's free and open at any time, and half an hour is enough. During the Otaru Snow Light Path in February it's one of the venues, lined with snow lanterns and candle sculptures, and it's a good place to start the evening before heading to the canal."
+ ],
+ "otaru-art-base": [
+  "Otaru Art Base is a group of early-20th-century museum buildings near the canal, with stained glass and art collections inside. During the Otaru Snow Light Path in February, the courtyard between them becomes one of the venues, with a big snow slide and evening performances.",
+  "The slide takes up to three people per tube, with staff at the top and bottom, so it's the venue to aim for with children. Give it about an hour, and it's an easy walk from the canal, where candle floats drift on the water during the festival."
+ ],
+ "omo5-otaru": [
+  "OMO5 Otaru is a Hoshino Resorts hotel set in the former Otaru Chamber of Commerce building, about 3 minutes from the canal. Staying here means you can step out to the gas lamps after the day-trippers have gone back to Sapporo, and see the canal again at dawn.",
+  "The downside is the walk from the station: about 7 to 9 minutes with luggage, on pavements that are often icy in winter. If you'd rather be next to the trains and the morning market, the station hotels are the alternative; if you only want Otaru for half a day, keeping your Sapporo hotel works too."
+ ],
+ "hotel-nord-otaru": [
+  "Hotel Nord Otaru sits on the canal side, about a minute from the water. It's the base for seeing the canal at its quietest: the lamps at night once the day-trippers have left, and the warehouses at dawn before anyone else is out.",
+  "Like the other canal hotels it's a walk of about 7 to 9 minutes from the station, which matters with a suitcase on icy pavements. For an early train or the airport, a station hotel is easier; for the canal itself, this is about as close as you can sleep."
+ ],
+ "dormy-inn-otaru": [
+  "Dormy Inn PREMIUM Otaru is about a minute from JR Otaru Station and has natural hot-spring baths, so after a cold day of walking you can soak before bed. Sankaku Market, with its seafood bowls, is right across the road.",
+  "It's the base for an early train or the airport: you can be first in the seafood-bowl queue in the morning and on the platform minutes later. The trade-off is a 10-minute walk to the canal, which is fine for an evening stroll to see the gas lamps."
+ ],
+ "white-illumination": [
+  "The Sapporo White Illumination lights up the city centre every winter. The organisers call it Japan's first illumination: it began in 1981 with about 1,000 bulbs. Today Odori Park gets big light sculptures, while the trees along Ekimae-dori and Minami 1-jo are wrapped in lights, with about 70,000 LEDs on Minami 1-jo alone.",
+  "The Odori venue runs until Christmas, and the street lights stay on into February and March. It's free and you see it simply by walking from the station to Odori and Susukino after dark. Dress for snow and wear shoes with grip."
+ ],
+ "munich-xmas": [
+  "Sapporo and Munich are sister cities, and every December the first two blocks of Odori Park fill with wooden huts for a German Christmas market. There's a big live tree ringed by wooden arches, Santa greetings and a stage in one block, and food and gift stalls with a sit-down lounge in the other.",
+  "Drink Glühwein or hot chocolate, eat sausages, pretzels and roasted almonds, and take home the yearly mug, German crafts or a snow globe. It's free to enter, open from late morning to evening until Christmas Day, and every stall takes cards and e-money. It sits right under the TV Tower."
+ ],
+ "snow-festival": [
+  "The Sapporo Snow Festival is the city's biggest week of the year: giant snow sculptures line Odori Park block after block, and ice carvings fill the streets of Susukino. The sculptures are lit after dark, until 22:00 in Odori and 23:00 in Susukino.",
+  "See Odori once in daylight for the detail and again after dark, then end in Susukino, where the lights stay on longer. Hotels fill up for festival week, and Otaru's Snow Light Path runs at the same time, so book early: most hotels offer free cancellation."
+ ],
+ "hokkaido-shrine": [
+  "Hokkaido Shrine sits in the forest at Maruyama, on a site chosen in 1869 when Hokkaido's new capital was being built. The grounds run straight on from Maruyama Park into the forest.",
+  "In late April to early May its grounds hold about 1,000 cherry trees, many of them wild Ezo-yamazakura in pale to deep pink. On weekends and in Golden Week the approach, lined with about 50 food stalls, is packed from about 10:00 to 14:00, so go on a weekday morning or evening. It's about 5 minutes from Maruyama-koen Station."
+ ],
+ "maruyama-park": [
+  "Maruyama Park is Sapporo's cherry-blossom picnic spot, on the edge of the Maruyama forest. Its about 120 cherry trees, many of them wild Ezo-yamazakura in pale to deep pink, run straight into the grounds of Hokkaido Shrine, which has about 1,000 more.",
+  "The season is usually late April to early May. Picnics and drinks are fine, but open fire is banned, so leave the grill at home. Weekends and Golden Week get crowded from about 10:00 to 14:00. From Odori take the Tozai Line to Maruyama-koen Station, exit 3, about 5 minutes on foot."
+ ],
+ "nakajima-park": [
+  "Nakajima Park is a big green park south of Susukino, with a pond and gardens, and in winter it becomes one of the venues of the Sapporo White Illumination. The newest addition is SNOWFISH by the art group ENESS: big glowing balloon creatures whose light and sound react to people, some of which you can walk inside.",
+  "It's free and easy to reach from Susukino. In winter you can also try cross-country skiing in the park. It's a good after-dark stop in January, when the Odori lights have finished."
+ ],
+ "t38": [
+  "T38 is the observation deck on the 38th floor of JR Tower, right above Sapporo Station. From the windows you look out over the city's grid of streets, white with snow in winter, and the city's lights after dark.",
+  "It's open until late evening, so you can see the city lit up on your first night without leaving the station. An hour is enough. It closes on New Year's Eve and New Year's Day, along with the station malls below it."
+ ],
+ "red-brick-office": [
+  "The Red Brick Office is the old Hokkaido Government building, a red-brick landmark a few minutes' walk from Sapporo Station, with a tree-lined plaza in front.",
+  "In winter it's part of the White Illumination: the building is bathed in blue light after dark and the plaza trees are wrapped in lights. It's an easy stop on an evening walk from the station towards Odori, and half an hour is enough."
+ ],
+ "snowmobile-land": [
+  "Snowmobile Land Sapporo, in the hills west of the city, has about 90 km of dedicated snowmobile course, one of the longest in Japan. On a private course like this you don't need a licence: first-timers ride in a line behind a guide on a marked route through the snowy hills.",
+  "The easy way is a tour with hotel pick-up; the operator emails your pick-up time the day before. You choose a 60- or 90-minute ride, and jacket, trousers, boots, helmet and gloves are lent on arrival. Add the lamb barbecue eaten out in the snow. It needs at least 2 people and starts at about US$116 on Klook, so it's a treat."
+ ],
+ "bibai-snow-park": [
+  "Bibai Snow Park is a snow park on the other side of Sapporo where you can sled and ride tubes down the hills, with no skiing needed. It's an easy way to get a proper snow day in, especially with children.",
+  "Without a car, the easy way there is a day tour that starts with snow play here, then goes on to Otaru's canal or the aquarium and finishes at Shiroi Koibito Park for its winter lights. It takes about 10 hours, costs about US$53, and needs at least 4 people to run, so book a few days ahead."
+ ],
+ "royce-world": [
+  "Royce' Chocolate World is a working chocolate factory with glass walls inside New Chitose Airport, on the 3rd floor of the building that joins the two terminals. You watch chocolate being made, then walk past a small museum about cacao, a collection of chocolate tins, a bakery and a shop with around 100 Royce' products.",
+  "It's free and needs no booking. The factory runs 8:30–17:30, so with an evening flight do it first and the sweets shopping second, since those shops stay open until 20:00. It's a corridor with windows, not a tour: twenty minutes is enough, more with kids."
+ ],
+ "airport-onsen": [
+  "New Chitose Airport Onsen is a real hot-spring bath on the 4th floor of the domestic terminal. Entry is ¥2,600 and includes towels and a robe, and it's open from 10:00 until 9:00 the next morning, so it's a soft landing after a late arrival or before an early flight.",
+  "After 1:00 there's an extra ¥2,000, and you rest in a reclining chair, not a bed; a few rooms sell out early. Guests with tattoos aren't let in, children who aren't toilet-trained can't use the baths, and under-18s can't come alone. It closes about twice a year for inspections, so check your date."
+ ],
+ "shikisai": [
+  "Shikisai-no-Oka is a flower farm in Biei's hills. In summer it's long stripes of every colour across the slopes; in winter it turns into a snow park, which is where you can actually run around in the snow on a Biei trip. There are snow rafts and a snowmobile course through the forest.",
+  "A snow raft ride is ¥1,200 a person and the snowmobile is ¥15,000 for one or ¥20,000 for two, for 10 to 20 minutes. Winter hours are roughly 9:00–16:30, and rides depend on the snow. It needs a taxi from Biei Station, or comes as part of a day tour from Sapporo with the Blue Pond and Ningle Terrace."
+ ],
+ "farm-tomita": [
+  "Farm Tomita in Nakafurano is the lavender farm everyone has seen in pictures: purple rows running down the slope with the valley behind. Paths take you through the fields, up to the Traditional Lavender Field on the hill for the view back over the valley, and past the stand selling lavender soft-serve ice cream.",
+  "Entry is free, with no ticket and no booking. Come in mid-July for the purple, and arrive at opening or late in the afternoon, the quieter hours; July weekends are the busiest of the year. An hour to an hour and a half is enough. You stay on the paths: no stepping into the rows, tripods or drones."
+ ],
+ "hinode-park": [
+  "Hinode Park in Kamifurano is a hill covered in lavender, with a view over the whole Furano valley from the top. It's quieter than the big farm in Nakafurano and feels more like a walk up a flowered hillside than a visit to a farm.",
+  "It tends to peak a little later than Farm Tomita's early fields, so it's the one to choose in the second half of July. An hour is enough, and it pairs easily with the other Furano lavender fields on a summer day trip."
+ ],
+ "kurodake": [
+  "The Kurodake Ropeway starts in Sounkyo's onsen village and climbs from 670 m to the 5th station at 1,300 m in about 7 minutes. At the top, the roof of the station is a 360° viewing terrace over the snowy mountains around Sounkyo.",
+  "Cars run every 20 minutes from 8:00 to 16:00 in winter, and an adult return is ¥3,000 (child ¥1,500); a return ticket stays valid for the trip down until the next day. It's the morning plan after a night at the Sounkyo Ice Waterfall Festival. Beyond the terrace, the winter chairlift is for skiers and snowboarders only."
+ ],
+ "noboribetsu-onsen": [
+  "Noboribetsu Onsen is the hot-spring town below Hell Valley, the steaming crater that sends hot water down to its hotels. A visit is two halves: the walk up to the valley to see the vents and boiling pools, and a long soak in one of the town's day baths, from big hotel spas to a ¥550 public bath.",
+  "It works as a day trip from Sapporo: a limited express to Noboribetsu, then a 15-minute bus up to the town, giving you about five and a half hours. Stay the night and you get the lantern path into Hell Valley after dark, the hotel baths twice and a relaxed bus back the next morning."
+ ],
+ "oyunuma": [
+  "Lake Oyunuma is a crater lake just above Noboribetsu's Hell Valley, steaming even in winter: its surface stays at about 40–50°C and the bottom reaches about 130°C. Below it, a river carries the warm water through the forest to a free natural footbath where you can sit with your feet in a hot stream.",
+  "In winter it's harder: the Oyunuma car park closes and the forest trail to the footbath can be under snow, and the footbath is closed at night all year. Ask at the tourist information centre in town before setting off rather than planning the day around it; Hell Valley itself is free and always open."
+ ],
+ "lake-toya": [
+  "Lake Toya is a round caldera lake with Nakajima island in the middle, inside Shikotsu-Toya National Park. It's about 180 m deep, so it almost never freezes: in winter you get open blue water with snowy islands and, on a clear day, Mount Yotei behind. Beside it stand the volcanoes Mount Usu and the young Showa-shinzan.",
+  "To see it with Hell Valley in one day you need a car or a day tour of about 10 hours, which stops at a viewpoint, the lakeside hot-spring town and Showa-shinzan. For a special night, the Windsor Hotel Toya sits on a ridge above the lake, about 2 hours from Sapporo by train plus a hotel shuttle."
+ ],
+ "prison-museum": [
+  "The Abashiri Prison Museum tells the story of the prison that was built at the edge of Hokkaido in the Meiji era, in the preserved prison buildings themselves. It's one of the main sights in Abashiri, the town where the drift-ice icebreaker sails in winter.",
+  "Give it an hour or two. In winter a sightseeing bus loop links it with the icebreaker terminal, the station and the Okhotsk Drift Ice Museum. Abashiri is about 5 hours 20 from Sapporo by train, so treat it as an overnight trip with the icebreaker."
+ ],
+ "drift-ice-museum": [
+  "The Okhotsk Drift Ice Museum in Abashiri is all about the sea ice that floats down onto the Sea of Okhotsk every winter, with real drift ice kept in a cold room. It's a good backup if the icebreaker can't sail or there's no ice that day.",
+  "Give it about an hour. It sits on Abashiri's winter sightseeing bus loop with the icebreaker terminal and the Prison Museum, and some icebreaker bus tours visit it instead if the boat can't sail. Abashiri is more than 5 hours from Sapporo by train, so plan it as an overnight trip."
+ ],
+ "clock-tower": [
+  "The Sapporo Clock Tower is a small white wooden building with a clock tower, one of Sapporo's best-known sights and a symbol of the city's early days. Inside is a small exhibition about its history.",
+  "It's open 8:45–17:10 and costs ¥350; half an hour is plenty. It's about 10 minutes on foot from Sapporo Station's South exit, and a few blocks from Odori Park and the TV Tower, so pair it with those on a walk through the centre."
+ ],
+ "sagiriyu": [
+  "Yumoto Sagiriyu is Noboribetsu's public bathhouse, filled with the same hot-spring water from Hell Valley that the big hotels use, for a fraction of the price. It's a plain, local bath rather than a hotel spa, and that's the point: you come for the water.",
+  "Entry is ¥550 and it's open 9:00–21:00, so it's the easy choice on a day trip if you only want a soak after walking up to Hell Valley. If you'd prefer a big hotel bath with towels included, Dai-ichi Takimotokan across from the valley's car park is ¥2,500."
+ ],
+ "onibi-no-michi": [
+  "Onibi no Michi is the path into Noboribetsu's Hell Valley after dark, lit with flickering lanterns along the boardwalk as the steam rises out of the crater. It's lit from sunset to 21:30 every day of the year, and it's free.",
+  "It's the best reason to stay a night in Noboribetsu: on a day trip the 16:18 bus back to the station leaves before it starts. With a night you get the lanterns, the hotel's baths after dinner and again at breakfast, and a relaxed 9:20 bus back to Sapporo. Luggage storage in town lets you arrive early."
+ ],
+ "yukitoro": [
+  "Yukitoro is Jozankei's winter light walk: the park and the bridge in the onsen town are lit up after dark, with the river gorge and the snow all around. It's a quiet evening walk between hot-spring baths rather than a big show.",
+  "It runs in late winter, in the evenings, and it's free. The last Kappa Liner bus back to Sapporo leaves around 17:00, so the easy way is to stay the night in Jozankei, soak, and walk the lights after dinner; otherwise come back by bus to Makomanai and the subway."
+ ],
+ "snow-sports-park": [
+  "Sapporo Snow Sports Park is a snow event at the Sapporo Dome straight after the Snow Festival, aimed at playing in the snow rather than looking at it. It suits families who've just seen the sculptures in Odori and want slides and snow play.",
+  "During the festival itself, the third Snow Festival site at Tsudome has big outdoor snow slides, snow rafts, an indoor slide and food stalls, which is the same kind of fun. Come by subway: there's no visitor parking. Half a day is about right."
+ ],
+ "wakasagi-barato": [
+  "Wakasagi ice fishing means sitting by a hole in the ice and pulling up tiny smelt, then eating them fried as tempura. The Barato River, on the Ishikari side of Sapporo, is the easy place for a first try, and in winter it fills with colourful tents on the ice.",
+  "Without a car, a half-day trip from Sapporo is by far the easiest: one operator with English-speaking staff runs about 3.5 hours with 2 hours fishing, from ¥7,000 a person. The season depends on the ice, roughly late December to late March. Children under 4 can't join, and there's no refund if the fish aren't biting."
+ ],
+ "lavender-east": [
+  "Lavender East belongs to Farm Tomita but sits 4 km away, with the Tokachi mountains behind it. It's one of the largest lavender fields in Japan, grown for perfume oil, so instead of a garden you get wide purple rows stretching away towards the hills.",
+  "A tractor bus does a 15–20 minute loop through the field for ¥500. Without a car you need a taxi from Nakafurano, about 7 minutes from the main farm. It's quieter than the main Farm Tomita fields."
+ ],
+ "niseko-united": [
+  "Niseko United is Niseko's four ski resorts, Grand Hirafu, Hanazono, Niseko Village and Annupuri, all on the same mountain and all on one ticket, the All Mountain pass. Together they're Hokkaido's best-known ski area, famous for its powder snow.",
+  "Multi-day passes are for consecutive days only, and passes are checked against the buyer, so don't swap within a group. From the airport, reserve the ski bus by noon the day before."
+ ],
+ "showa-shinzan": [
+  "Showa-shinzan is a young volcano beside Lake Toya, a small mountain about 400 m high that rose out of a wheat field in the 1940s, next to the active Mount Usu. A ropeway goes up Mount Usu for a view over both the mountain and the lake.",
+  "Most visitors see it on a day tour of about 10 hours from Sapporo that also stops at Lake Toya and Noboribetsu's Hell Valley; the ropeway is usually an extra you pay yourself. Many of these tours stop at a bear park by Showa-shinzan, so if captive animals aren't your thing, pick a route without it."
+ ],
+ "windsor-toya": [
+  "The Windsor Hotel Toya stands alone on a ridge next to Shikotsu-Toya National Park, with Lake Toya on one side and the sea on the other. World leaders stayed here for the 2008 G8 summit, and it's still the hotel people book for an anniversary or a honeymoon.",
+  "The view and the food are the reasons: a lobby lounge built around tall windows and a branch of the Kyoto restaurant Kitcho. In winter you can try cross-country skiing and snow tubing at the hotel. It's remote: the Hokuto limited express to Toya takes about 1 h 55 from Sapporo, then a free shuttle you book ahead."
+ ],
+ "hilton-niseko": [
+  "Hilton Niseko Village sits at the south base of Mount Niseko Annupuri, with the Niseko Village gondola right beside it, about 10 minutes to the top. It's a big hotel with more than 500 rooms, so it has the restaurants, ski hire and space that families need.",
+  "After skiing, its hot-spring bath faces Mount Yotei, so ask for a Yotei-side room. The shops and restaurants of Niseko Village are a short walk away. It suits families, groups and first-time skiers. Coaches from New Chitose Airport or Sapporo take about 2 hours, or there's a free shuttle from Kutchan Station."
+ ],
+ "risonare-tomamu": [
+  "Risonare Tomamu is Hoshino Resorts' all-suite tower at Tomamu, a resort in the middle of Hokkaido with no town around it, just forest and ski runs. Every room is 100 m² or more, with a separate living room, a private sauna and a jet bath by the window.",
+  "Winter means Ice Village, about a dozen ice domes lit up at night, with an ice bar and, later in the season, an Ice Hotel for one party a night. It's ski-in/ski-out, with plenty for non-skiers. Trains from New Chitose Airport reach Tomamu in about 90 minutes, then a free 10-minute shuttle."
+ ],
+ "akan-tsuruga": [
+  "Akan Yuku no Sato Tsuruga is a hot-spring hotel on the shore of Lake Akan, far out in eastern Hokkaido. The lake is famous for marimo, round green moss balls, and for the Ainu, Hokkaido's Indigenous people. The best rooms are in the Bekkan annex, some with their own hot-spring bath looking over the lake.",
+  "On the 8th floor there's a rooftop bath with a glass-domed sauna over the lake, and guests can use the bigger baths at the sister hotel next door. The Ainu village, with craft shops and the Ikor theatre, is a few minutes' walk away. It's about 60 minutes by car from Kushiro Airport."
+ ],
+ "goryokaku-tower": [
+  "Goryokaku Tower stands next to Hakodate's star-shaped fort, and its deck, about 90 m up, is the only place you actually see the five-pointed star you came for. In spring the star is outlined in cherry trees; this winter the moat is lit with about 2,000 lights for Hoshi no Yume.",
+  "This winter, go in the late afternoon: the moat lights come on at sunset, and the tower is open until 18:00. From Hakodate Station take the tram to Goryokaku-koen-mae, then walk about 15 minutes."
+ ],
+ "osaka-castle": [
+  "Osaka Castle's keep rises above a huge park of moats and stone walls in the middle of the city. It was rebuilt in concrete in 1931 and is a museum inside, with armour and screens from Hideyoshi's era, a full-size Golden Tea Room and an open deck about 50 m up. The same ticket opens a new museum where you go underground to see a buried castle wall.",
+  "The park and the outside of the keep are free and lit after dark. In cherry season about 3,000 trees bloom in the park, and the Nishinomaru Garden under the keep stays open until 20:00 for night viewing. Tanimachi 4-chome or JR Osakajo-koen are each about 10 minutes on foot."
+ ],
+ "castle-illuminage": [
+  "Osaka Castle Illuminage is a light show that fills Nishinomaru Garden, the big lawn on the castle's west side, with the lit keep above it. It's compact and all in one garden, which makes it the easy lights evening with children.",
+  "Adults pay ¥2,000 and children ¥1,000; same-day tickets at the gate are cash only, so buy ahead online and walk in with a QR code. Tanimachi 4-chome is about 10 minutes on foot."
+ ],
+ "midosuji-lights": [
+  "The Midosuji Illumination lights the ginkgo trees along Osaka's main boulevard for about 4 km, from Umeda down to Namba. The street is split into five areas, each with its own colour, from candle-coloured in the north to blue in the south, and this year the displays mark the boulevard's 90th anniversary.",
+  "Don't walk all 4 km: ride the Midosuji subway line and get off for the stretch you want, Yodoyabashi for the north end next to Nakanoshima's lights, or Shinsaibashi and Namba for the blue south."
+ ],
+ "nakanoshima-lights": [
+  "OSAKA Hikari no Renaissance turns Nakanoshima, the island between two rivers in central Osaka, into a free lights evening among buildings that are about a century old. Osaka City Hall's front gets 3D LED mapping, a riverside path becomes a tunnel of lit zelkova trees, and for two weeks before Christmas the red-brick Central Public Hall has a projection-mapping show.",
+  "The mapping shows last about 10 minutes and repeat through the evening, with a small food and lights market near Naniwabashi. It's all free and walkable in an hour or two. If you have only one evening before Christmas, this is the one; Yodoyabashi Station puts you at City Hall."
+ ],
+ "namba-hikari-tabi": [
+  "Namba Hikari Tabi spreads about one million LEDs across the shopping centres and streets of Namba, from Namba Parks and Namba CITY to Takashimaya Osaka. The highlight is up in Namba Parks' roof gardens: projection mapping, stars on the lawn and a long light waterfall running down the terraces.",
+  "It's free and runs from November to mid-February, every evening. The roof gardens are the calm part, good with children, and an hour is enough. Pair it with dinner in Namba, or ride two stops south to Shinsekai and its tower for kushikatsu."
+ ],
+ "umekita-lights": [
+  "The Umekita lights cover Umekita Park and Grand Front Osaka, right by Osaka Station, with about 510,000 champagne-gold lights. In December the park lawn hosts GRAND GREEN HOLIDAY, with a heated clear dome and a big tree, so it's an easy lights stop if you're already in Umeda.",
+  "If you're staying near Grand Green Osaka, note that the JR Osaka Higashi Line from Shin-Osaka ends at the new underground Umekita platforms on the north-west side of the station, which is handy for hotels on that side."
+ ],
+ "tenshiba-xmas": [
+  "The Christmas Market in Osaka Tenshiba is the biggest free Christmas market in Osaka, on the lawn at the entrance of Tennoji Park, with the Abeno Harukas tower lit up behind the stalls. Fifteen food and drink huts serve Glühwein from several makers, Hiroshima oysters, goulash in a bread bowl and more, and there's a free Santa House photo spot.",
+  "Buy the ¥1,000 mug and every hot drink is ¥100 cheaper. Many stalls take only cash, but the information booth sells meal tickets by card. Weekday afternoons are quietest, and it's a short walk from Tennoji Station."
+ ],
+ "sky-xmas": [
+  "The Wonder Christmas Marche sets up ten huts at the foot of the Umeda Sky Building, under a 25 m tree with about 130,000 LEDs, one of Japan's largest LED-mapping trees.",
+  "Buy a ¥900 mug as a keepsake, or a ¥1,600 trial pass for a Glühwein and a sausage. It's about 7 minutes on foot from JR Osaka, and you can go up to the Floating Garden observatory above for the city lights."
+ ],
+ "umeda-sky": [
+  "The Umeda Sky Building is two towers joined at the top by the Floating Garden observatory, an open-air rooftop deck high above Osaka. You ride a glass escalator tube across the gap between the towers to get there, and from the roof you see the whole city spread out, best as the lights come on.",
+  "In December be through the 3F entrance by about 16:30: see the indoor 40th floor while it's light, step out on the roof for the sunset, then stay for the night view. It's about 10 minutes on foot from JR Osaka, including an underground walkway with stairs; with a stroller, follow the building's green-arrow route."
+ ],
+ "kaiyukan": [
+  "Kaiyukan is Osaka's big aquarium in the Bay Area, built around a huge central tank that you walk around and down, floor by floor, past sea life from the Pacific. It's all indoors, so it's the rainy-day pick, and it's open into the evening, with night lighting.",
+  "It closes at 20:00 (last entry 19:00), and so does the food court next door, so plan dinner: leave by about 19:30 and walk past the Ferris wheel to CHIKKO YOKOCHO by Osakako Station, or eat first and visit at night. Give it two to three hours. It's about 5 minutes from Osakako Station."
+ ],
+ "nifrel": [
+  "NIFREL is a 'living museum' at Expo City in Suita, part aquarium and part zoo, where animals and sea life are shown in bright, open displays grouped by colour, movement and skill rather than by species. It's smaller and calmer than Kaiyukan, and two hours inside is plenty.",
+  "Adults pay ¥2,400 at the counter. Plan at least two hours for the whole outing from Umeda, and more from Namba; a weekday after 15:00 is calmest, when entry is no longer capped. Weekday last entry is 17:00, so if you'd arrive later, pick another plan for that day."
+ ],
+ "cup-noodles": [
+  "The Cup Noodles Museum in Ikeda is where instant ramen was invented, and it's built around making your own. In My CUPNOODLES Factory you draw on your own cup, pick one of four soups and four of twelve toppings, and the staff seal it for you to take home. Inside the museum, a giant cutaway cup shows what's inside.",
+  "The museum is free, and a cup costs ¥500, with numbered tickets handed out on the day, so arrive earlier at weekends. The 70-minute Chicken Ramen Factory workshop, where you make noodles from scratch, is booking only. It suits families and couples with an hour or two in Ikeda."
+ ],
+ "itami-sky-park": [
+  "Itami Sky Park is a 1.2 km park running right beside the runway of Osaka's Itami Airport, where planes take off and land just over your head. It's free, with a take-out café and plenty of space, so it's a cheap, fun half day with children or anyone who loves planes.",
+  "From Umeda it's about 21 minutes by Hankyu to Itami, then city bus 25 for ¥250, about every 25–30 minutes; the park closes at 21:00 and the last bus back is at 22:03. A loop out via Hotarugaike, the monorail and the airport's free observation deck costs ¥1,180 in all."
+ ],
+ "hirakata-park": [
+  "Hirakata Park is a classic amusement park on the Keihan line between Osaka and Kyoto, with coasters for older kids and lots of small rides for young children. It's about 3 minutes from Hirakata-koen Station, 27 minutes from Yodoyabashi.",
+  "Kids' rides cost ¥300–600 each, so with an under-6 arriving after lunch, buy entry only and ride tickets as you go; the free pass is for school-age coaster fans. Keihan's Hirapa Go!Go! ticket bundles entry with a day of trains for ¥2,200 and saves about ¥600. Limited expresses don't stop at Hirakata-koen."
+ ],
+ "minoh-falls": [
+  "Minoh Falls is Osaka's easiest escape to the forest: from Minoh Station a paved riverside path climbs gently for about 2.7 km through the trees to a 33 m waterfall. On the way, shops sell momiji tempura, maple leaves fried in sweet batter, a Minoh speciality.",
+  "Entry is free. From Umeda it's 26 minutes by Hankyu for ¥280, and the walk up takes 40 to 50 minutes. Avoid late-November weekends, when crowds slow the path."
+ ],
+ "katsuoji": [
+  "Katsuo-ji is the 'temple of a thousand daruma' in the hills above Minoh. Little red daruma dolls sit everywhere: on walls, lanterns, rocks and roofs, left by people who came here before an exam, an operation or a match and came back when their wish came true. The temple sells its own 'winning daruma'.",
+  "It's open 8:00–17:00 (to 18:00 on Saturdays), and entry is ¥500; web tickets skip the queue in busy weeks. There's no bus between Minoh Falls and the temple: walk the Tokai Nature Trail from the falls, about 80 minutes with stairs, or come by bus 30 from Minoh-Kayano."
+ ],
+ "settsukyo": [
+  "Settsukyo is a river valley in the hills above Takatsuki, between Osaka and Kyoto, with a gentle 3.1 km path along the Akuta River up to Shirataki, a waterfall about 15 m high. The tourism association calls it suitable for children and older walkers, so it's an easy half day in nature.",
+  "Take the bus from JR Takatsuki to Tsukawaki, walk up the valley, and catch the bus home from Kaminokuchi, where buses leave every few minutes in the afternoon. It's about ¥510 each way from Osaka Station. In winter, be on the bus by noon to be back before the 16:50 sunset."
+ ],
+ "kishiwada-castle": [
+  "Kishiwada is a castle town south of Osaka, famous for its danjiri festival, when huge wooden floats are pulled through the streets at speed. A half day takes in the castle, with its moat, old stone walls and a keep rebuilt in 1954, and a stone garden listed as a national scenic site.",
+  "Across the road, the Danjiri Kaikan shows the festival floats, a good stop on a rainy day. The castle keep costs ¥300, opens at 10:00 and is shut on Mondays. Ride the Airport Express from Namba, about 26 minutes, walk 15 minutes to the castle, then back through Honmachi for lunch."
+ ],
+ "sakai-crafts": [
+  "Sakai has made knives for Japan's chefs for centuries, and the Sakai Traditional Crafts Museum shows how. Its knife museum covers the history, production steps and tools, and downstairs the shop stocks knives from 24 Sakai makers, more than anywhere else in one place, with English-speaking staff to help you choose.",
+  "Entry is free, 10:00–17:00, closed the third Tuesday of the month. Go on a Friday for the free sharpening demonstration by a craftsman, no booking needed. Forge visits need booking 10 to 15 days ahead. If you buy a knife, the museum also re-sharpens knives from ¥1,600."
+ ],
+ "usj": [
+  "Universal Studios Japan is Osaka's big theme park, with film-based rides and shows and, above all, Super Nintendo World, where you walk into a life-size Mario game and ride Mario Kart.",
+  "Prices rise as a date sells, so buy your Studio Pass early. Your ticket alone usually isn't enough for Mario: you need a free timed-entry ticket from the app after you enter, which can run out on busy days, or an Express Pass that includes it. There's no re-entry. It's about 12 minutes by JR from Osaka Station."
+ ],
+ "tenjinbashisuji": [
+  "Tenjinbashisuji is Osaka's long covered shopping street, about 600 shops under one roof in the Tenma area, and it's where you see the city's local side. Counter sushi from about ¥100 a plate, croquettes from butcher counters, cheaper takoyaki with shorter queues than Dotonbori, and after six the small standing bars of Ura-Tenma north of JR Tenma.",
+  "JR Tenma, one stop from Osaka Station on the Loop Line, is the station for food and bars; the street is so long that another station is often closer for the shrine or the museums."
+ ],
+ "tenmangu": [
+  "Osaka Tenmangu is the city's central shrine, next to the Tenjinbashisuji shopping street. About 500,000 people visit over New Year for the first prayers of the year, and in July it's the heart of the Tenjin Matsuri, one of Japan's biggest festivals.",
+  "It's 5 minutes on foot from JR Osaka Tenmangu Station and 3 from Minami-morimachi on the subway. The lines here don't run through the night, so plan an evening or a dawn visit."
+ ],
+ "tsutenkaku": [
+  "Tsutenkaku is the landmark tower of Shinsekai, Osaka's old-fashioned entertainment district, which grew up around the first tower after an exposition in 1903; today's tower opened in 1956. From the deck you look over the neon of Shinsekai and the city, and there's an open-air deck with a glass-floor platform at 92.5 m.",
+  "The indoor deck costs ¥1,500 for adults and is open until 21:45, with timed tickets, so eat kushikatsu first and go up after dinner. For something sillier, the Tower Slider drops you 60 m in a spiral tube in about 10 seconds. Ebisucho Station is right at its north gate, two stops from Namba."
+ ],
+ "toka-ebisu": [
+  "Toka Ebisu is Osaka's own festival for Ebisu, the god of business, at Imamiya Ebisu Shrine. For three days in January more than a million people come to collect a branch of lucky bamboo, the fukuzasa, and have shrine maidens tie small charms to it: a sea bream, a rice bale, a gold coin. Then they carry it home to hang in the shop for the year.",
+  "It runs day and night over the three days, and the middle day, the 10th, is the main one. A late evening on the first or last day feels most like a local festival. It's crowded, so don't bring a suitcase. The shrine is near Namba."
+ ],
+ "tsurun-rink": [
+  "Tsurun Tsurun is a real-ice skating rink on the Umekita plaza of Grand Front Osaka, right by Osaka Station, so you skate under the Umeda towers. It's a fun winter hour with children, and it's lit in the evening.",
+  "Adults pay ¥2,200 with skates and children up to junior high ¥1,500; pre-schoolers need an adult on the ice. Gloves are compulsory but sold there, and it can close for weather. Use the north side of JR Osaka Station."
+ ],
+ "bunraku": [
+  "Bunraku is Osaka's classical puppet theatre: large puppets, each worked by three puppeteers in full view, act out the story while a narrator chants every voice to a shamisen. The National Bunraku Theatre is its home, one minute from Nippombashi Station.",
+  "The evening part is the one for a first try: about 80 minutes, from 18:45, ¥5,500, and the only part with a free English subtitle app. The play is Kuruwa Bunsho, about a ruined young heir and the courtesan he loves."
+ ],
+ "kema-sakura": [
+  "Kema Sakuranomiya Park is Osaka's long riverside cherry walk: about 4,800 trees along 4.2 km on both banks of the Okawa river, where locals lay out their hanami picnics. It's free and open at all hours, next to the Japan Mint, whose own cherry lane opens a week later.",
+  "JR Sakuranomiya is about 2 minutes away; from Namba, take the Tanimachi Line or Keihan to Tenmabashi and walk north. Avoid the stretch nearest the stations at lunchtime on a peak weekend: walk 15 minutes north and the riverside thins out."
+ ],
+ "mint-sakura": [
+  "Once a year the Japan Mint in Osaka opens its riverside lane for the Sakura no Torinuke, a one-way walk of about 560 m under 331 cherry trees of 140 varieties. Most are late, double-flowered cherries, so it blooms about a week after the city's main peak, and each year one rare tree is named the 'flower of the year'.",
+  "It's open for about a week in mid-April. Entry is free but only with a time slot booked online, and applications open a few weeks before, so watch the Mint's site. No food, drink, parasols or tripods inside. Tenmabashi and JR Osakajo-kitazume stations are each about 15 minutes away."
+ ],
+ "expo-park": [
+  "Expo '70 Commemorative Park in Suita is the huge park left from Osaka's 1970 World Expo, with the strange, much-loved Tower of the Sun at its heart. It has big lawns, gardens and about 5,500 cherry trees of 12 varieties, so in spring it's a roomy alternative to the city-centre parks.",
+  "Entry is ¥450 (under-16s free), 9:30–17:00. From Umeda take the Midosuji Line to Senri-Chuo and the monorail to Banpaku-kinen-koen. NIFREL is next door at Expo City, so it makes an easy family day."
+ ],
+ "sumiyoshi": [
+  "Sumiyoshi Taisha is where Osaka goes for hatsumode, the first shrine visit of the year: locals call it 'Sumiyossan', and about 1.5 to 2 million people come over the first days of January. Most visitors cross its famous Sorihashi, a steep arched bridge, on the way in. At midnight on New Year's Eve drums are struck and the crowd claps its prayer together.",
+  "Unless you want the midnight drums, the mornings of the 2nd or 3rd are calmer. The Nankai line from Namba takes 9 minutes, then 3 minutes on foot; Nankai runs no all-night trains."
+ ],
+ "sumo-show": [
+  "Osaka's official sumo tournament only happens in March. The rest of the year, a sumo show in Shinsekai, near Tsutenkaku Tower, is how you see it up close: full bouts between former sumo wrestlers, close enough to hear the hit, with the techniques explained in English.",
+  "Then the audience steps into the ring: kids and adults can try a friendly match, throw the purifying salt and take photos with the wrestlers. Japanese snacks and one drink are included, from about US$41 on Klook. It's a show, not a tournament, and that's why you can get this close. Good for families, first-timers and a rainy evening."
+ ],
+ "osaka-food-tour": [
+  "Some of Osaka's best food is in small places with Japanese-only menus. A guided food tour takes you through them: 12 dishes and 2 drinks in a small group of up to 15, with an English-speaking guide who explains what you're eating and how locals order it.",
+  "Tours start at 12:00, 17:30 and later on some evenings, and you can cancel for free up to 24 hours before; it's from about US$77 on Klook. It's a good first night in Osaka, for couples and solo travellers. Come hungry: it replaces dinner."
+ ],
+ "dotonbori": [
+  "Dotonbori is the canal street at the heart of Namba: giant signs, the famous crab, takoyaki and okonomiyaki stands, and crowds that peak in the evening when the neon is on. Ramen shops nearby stay open into the small hours, and Hozenji Yokocho, a stone lane just south, is the quieter side.",
+  "It's still worth the walk for the canal, the food and the other big signs. The old Shochikuza theatre is being demolished, so use the crab as your landmark."
+ ],
+ "abeno-harukas": [
+  "Harukas 300 is the observatory at the top of Abeno Harukas, the tall tower right above Tennoji Station, on floors 58 to 60. Glass walls look out over the whole of Osaka, and on a clear day well beyond it.",
+  "The entrance and ticket counter are on the 16th floor, where a dedicated lift takes you up. It's open 9:00–22:00 (last entry 21:30), adults ¥2,000. It's directly connected to JR and Metro Tennoji, and in December it pairs well with the Christmas market at Tennoji Park below."
+ ],
+ "tennoji-zoo": [
+  "Tennoji Zoo is Osaka's city zoo, in Tennoji Park right next to the station, with the Abeno Harukas tower and Tsutenkaku close by. It's a classic city zoo, good for an easy few hours with children.",
+  "Give it two hours to half a day. It's closed on Mondays, and cards and IC cards work at the gate. From JR Tennoji use the Park exit and cross the Tenshiba lawn to the zoo's gate, 5 to 10 minutes away."
+ ],
+ "sensoji": [
+  "Senso-ji in Asakusa is Tokyo's best-known temple. You enter through Kaminarimon, the big gate with its giant red lantern, then walk Nakamise, a 250 m street of about 90 stalls selling snacks, sweets and souvenirs, to the Hozomon gate, the five-storied pagoda and the main hall.",
+  "The main hall closes at 17:00, and midday is the busiest time on Nakamise. Go early for the temple without the crowds, or after dark, when the gates, the pagoda and the main hall are lit. Daytime is the only time you get both the hall open and the stalls trading."
+ ],
+ "shibuya-crossing": [
+  "Shibuya Crossing is the scramble crossing outside Shibuya Station, where all the lights turn green at once and up to about 3,000 people cross in every direction on a single green. It's the scene of Tokyo you've seen in films, and standing in the middle of it is half the fun.",
+  "Watching from Hachiko Square is free: stand back for one full cycle, about 2 minutes, then cross with the next wave. For the classic overhead view, go up to the MAG8 rooftop on MAGNET by SHIBUYA109, which looks straight down on it, or to Shibuya Sky."
+ ],
+ "shibuya-sky": [
+  "Shibuya Sky is the open-air rooftop deck on top of Shibuya Scramble Square, high above the crossing, with nothing but a glass edge between you and the city. Sunset here is the classic Tokyo view, with the city lights coming on below.",
+  "Book online: web tickets go on sale two weeks ahead at midnight Japan time, in 20-minute slots, and when the web sells out, so does the counter. In December the sun sets around 16:30, so take the slot about 45 minutes before. No suitcases, and on the roof no hats or bags: bring a hooded coat."
+ ],
+ "meiji-jingu": [
+  "Meiji Jingu is Tokyo's great forest shrine, a short walk from Harajuku Station: wide gravel paths lead through tall woods to the main shrine, which feels a world away from the city outside.",
+  "Allow about an hour for the shrine itself, or two with the Inner Garden (¥500) and the museum (¥1,000, closed Thursdays). JR Harajuku and Meiji-jingumae stations are a minute from the south entrance; add at least 10 minutes on foot from the gate to the main shrine."
+ ],
+ "teamlab-planets": [
+  "teamLab Planets in Toyosu is a digital art museum you walk through barefoot. Parts of the route are water that can reach your knees, with koi that swim around your legs and turn into flowers; other rooms hold hanging points of light, a dome where you lie under falling flowers, and a garden of living orchids that rise as you walk in.",
+  "Tickets are timed, sold online only, and adult prices change by date; you can change your slot up to 3 times. Free shorts are lent. It's 3 minutes from Shin-Toyosu Station. Of the two teamLabs, this is our pick."
+ ],
+ "teamlab-borderless": [
+  "teamLab Borderless at Azabudai Hills is a digital art museum where the artworks drift from room to room and there's no map on purpose: you wander and get lost among moving light, colour and projections. Unlike Planets, you keep your shoes on.",
+  "Tickets are timed, adult prices move with demand, and there's no re-entry. It's 2 minutes from Kamiyacho Station, connected underground. One teamLab is enough for most trips; we'd pick Planets while it runs."
+ ],
+ "skytree": [
+  "Tokyo Skytree is the city's tallest tower, with the Tembo Deck at 350 m and the Tembo Galleria at 450 m. From the top Tokyo spreads out like a map, with Senso-ji and Asakusa below.",
+  "The Tembo Deck starts at ¥1,800 for adults, and the combo with the Galleria at ¥3,000. Book online: counter tickets cost ¥500 more and can stop on busy days. A 16:00 slot in December gives you daylight, sunset and the first city lights. Oshiage Station sits right under the tower."
+ ],
+ "tokyo-tower": [
+  "Tokyo Tower is the city's red-and-white tower, with a Main Deck at 150 m and a Top Deck at 250 m. At half Skytree's height the night view is closer and brighter: streets, expressways and Roppongi's towers rather than a map of lights. On weekends and holidays you can walk up about 600 open-air steps to the Main Deck.",
+  "The Main Deck costs ¥1,500 and is open until 23:00, so it's the easy night view after dinner with no time slot. The Top Deck Tour is ¥3,300 online. Akabanebashi Station is a 5-minute walk."
+ ],
+ "character-street": [
+  "Tokyo Character Street is a row of character shops under Tokyo Station: Pokémon, Sanrio, DRAGON BALL and many more, each with goods you won't find everywhere. It's on B1 of Tokyo Station Ichibangai, the same floor as Tokyo Ramen Street and Tokyo Okashi Land, so it's easy to combine with lunch and sweets.",
+  "It's inside the station but outside the ticket gates, on the Yaesu side: follow the Yaesu signs and leave by the Yaesu Underground Central gate. Pokémon, Sanrio and DRAGON BALL have moved up to 1F, and the Gashapon shop is cash only. An hour is enough."
+ ],
+ "yanaka-ginza": [
+  "Yanaka Ginza is a short old-Tokyo shopping street of about 60 small shops along 170 m, selling snacks, croquettes, sweets and crafts. At one end are the Yuyake Dandan steps, famous for sunset over the street.",
+  "Start at JR Nippori so you go down the steps rather than up, walk the street, and finish at Sendagi Station, which has a lift to the platform. With a stroller or wheelchair, use Sendagi in both directions and turn round before the steps. An hour is plenty."
+ ],
+ "fukagawa-fudoson": [
+  "Fukagawa Fudoson and Tomioka Hachimangu are a temple and a shrine side by side in Monzen-Nakacho, an old-Tokyo neighbourhood east of the centre. Fukagawa Fudoson holds its goma fire ritual every day, with chanting, drums and flames; Tomioka Hachimangu is a large shrine whose approach fills with an antique market on set Sundays.",
+  "The market has about 140 stalls of ceramics, kimono, glassware and old postcards, and entry is free. On other days the temple and shrine are calm, especially Tuesday to Friday. From Monzen-nakacho Station Exit 1 it's about 150 m to the shrine gate, so it's an easy half day with lunch nearby."
+ ],
+ "kiyosumi-garden": [
+  "Kiyosumi Gardens is a classic Japanese strolling garden built around a large pond, with stepping stones along the edge, little islands and pines reflected in the water. A full loop takes about 40 minutes, and it's a calm place on a quiet morning.",
+  "Admission is ¥150 (¥70 for 65+, children free). Half the loop is a flat wheelchair route, and free guide walks run at weekends and holidays at 11:00 and 14:00. Picnics aren't allowed."
+ ],
+ "shinjuku-gyoen": [
+  "Shinjuku Gyoen is a huge landscaped garden a short walk from Shinjuku Station, with a Japanese garden, a formal French-style garden and wide lawns, and skyscrapers reflected in its ponds. It's one of Tokyo's best cherry blossom spots in spring, and the maples peak from late November.",
+  "Adults pay ¥500, and it's closed on Mondays. In winter it closes at 16:30, so it only fits if you arrive by about 14:00; stay at the Shinjuku Gate end, near the best viewpoints. In cherry season peak weekends need a timed booking. Shinjuku Gate is 5 minutes from Shinjuku-sanchome Exit E5."
+ ],
+ "tocho": [
+  "The Tokyo Metropolitan Government Building in Shinjuku has a free observatory 202 m up in one of its twin towers, the free alternative to the paid towers. From the windows you see the whole city, and at dusk the sunset and the lights coming on.",
+  "Allow about an hour: 10 minutes on foot from Shinjuku Station's West Gate, a 20 to 30 minute lift queue, and time at the windows. The South Observatory is open until 22:00 (closed the 1st and 3rd Tuesday). After dark, a free projection show plays on the building until 21:45."
+ ],
+ "ueno-zoo": [
+  "Ueno Zoo is Japan's first zoo, opened in 1882, inside Ueno Park next to Tokyo's big museums. It's a gentle family day out in the middle of the city, with strollers to rent and nursing rooms, and it pairs with the National Museum of Nature and Science across the park.",
+  "Adults pay ¥600, and children up to the end of elementary school go free. It's open 9:30–17:00 and closed on Mondays and over New Year; go in the morning, as some animals go in before closing. Note that the zoo keeps no giant pandas at the moment. It's by Ueno Station's Park Exit."
+ ],
+ "kahaku": [
+  "The National Museum of Nature and Science in Ueno Park is Tokyo's big science museum: dinosaur skeletons, a hall of stuffed animals and a gallery on Japan's nature and history fill an afternoon easily. It's an indoor day for children on a cold or grey day.",
+  "Adults pay ¥630, and high-school students and younger are free. It's open 9:00–17:00 and closed on Mondays. With Ueno Zoo across the park, two big sights cost a family of two adults and two children ¥2,460 in all. It's a short walk from Ueno Station's Park Exit."
+ ],
+ "sumida-aquarium": [
+  "Sumida Aquarium sits inside Tokyo Skytree Town at the foot of the tower, a modern indoor aquarium with penguins and a giant spider crab. It's an easy pairing with the Skytree decks on a rainy day.",
+  "Adults pay ¥2,700 and children ¥1,400 (¥900 from age 3, under-3s free). What you pay for is the timing: it's open until 20:00 with entry until 19:00, so it works after a museum day or on a Monday when Ueno is shut. Check the next feeding time on its homepage and plan around it."
+ ],
+ "toy-museum": [
+  "The Tokyo Toy Museum fills a former elementary school near Yotsuya-sanchome with more than 10,000 toys, mostly Japanese wooden toys, plus old games and crafts. Children play with everything, and senior volunteers teach traditional games. There's a separate playroom for babies aged 2 and under.",
+  "It's open 10:00–16:00, closed on Thursdays. Tickets are ¥1,500 for adults and ¥1,100 for children on the day, or ¥1,200 and ¥900 booked ahead online; same-day tickets can run out, so book at weekends. It's about 5 minutes from Yotsuya-sanchome Station, Exit 2."
+ ],
+ "marunouchi-lights": [
+  "The Marunouchi Illumination wraps about 1.2 km of trees along Naka-dori, the elegant office street between Tokyo Station and Yurakucho, in the district's own champagne-gold LEDs. It's one of the calmer, more grown-up light walks in Tokyo.",
+  "It's free and runs from November into February, starting late afternoon, so you can see it on the way to an early dinner. Around Christmas the avenue from Tokyo Station to the Imperial Palace is lit too, with a big tree and food huts. It's a minute from the Marunouchi South Exit."
+ ],
+ "midtown-lights": [
+  "Tokyo Midtown in Roppongi lights its garden every Christmas with a different theme, a path of hundreds of thousands of lights through the trees. Up the road, Roppongi Hills' Keyakizaka street glows blue and white, with Tokyo Tower at the end of the slope.",
+  "The lights are free and run through December evenings. Midtown also has an outdoor ice rink through the winter, with skates to rent, which is a fun hour with kids. Combine it with the Roppongi Hills Christmas market for an evening."
+ ],
+ "ao-no-dokutsu": [
+  "Ao no Dokutsu, the 'blue cave', lights the zelkova trees from Shibuya's Koen-dori up to the avenue at Yoyogi Park with about 500,000 blue LEDs, so the whole walk turns into a glowing blue tunnel. New this year, a Christmas-tree-shaped screen at the Yoyogi Park end plays changing Christmas videos.",
+  "Weekend evenings close to Christmas are the busiest, so a weekday from 17:00 is calmer. JR Harajuku is about 10 minutes on foot, and Shibuya Crossing is down the hill afterwards."
+ ],
+ "dome-city-lights": [
+  "Tokyo Dome City's winter lights fill the paths and plazas around Tokyo Dome and its small amusement park with colour, and the rides keep running into the evening. It's one of the light displays that lasts longest, through to the end of winter.",
+  "Walking around is free, and it's an easy, compact evening, especially with kids, who can add a few rides; around Christmas there's a fountain show too. Suidobashi and Korakuen stations are about 3 minutes away, so it fits after dinner anywhere in central Tokyo."
+ ],
+ "jewellumination": [
+  "Yomiuriland Jewellumination is Tokyo's biggest light show: about 6.5 million bulbs across an amusement park in the hills west of the city, with the roller coaster and Ferris wheel lit in jewel colours.",
+  "It runs from late autumn into spring, in the evenings, and it's paid; check prices and the park's closing days on the official site. From Keio Yomiuri-land Station the Sky Shuttle gondola takes you up the hill in about 5–10 minutes. Give it about three hours, more if you ride."
+ ],
+ "shiba-xmas": [
+  "The Tokyo Christmas Market is the closest thing in Tokyo to a German Christmas market: wooden huts, a 14 m Christmas pyramid from the woodcarving village of Seiffen, Glühwein, sausages, stollen, nutcrackers and a stage. It's set in Shiba Park, with Tokyo Tower rising behind it.",
+  "It runs through December. Entry is paid and timed, and the advance adult ticket includes the yearly mug, so book ahead, especially for weekends and Christmas Eve. Weekday afternoons are quietest. Give it about two hours."
+ ],
+ "roppongi-xmas": [
+  "The Roppongi Hills Christmas Market is one of Japan's longest-running: about ten huts recreating a corner of Stuttgart's market, with German ornaments from Käthe Wohlfahrt, Glühwein, sausages, stollen and fresh pretzels.",
+  "It's free and runs until Christmas Day, from late morning to evening. After dark, walk down Keyakizaka under the blue-and-white lights with Tokyo Tower at the end. Roppongi Station, Hibiya Line Exit 1C, is a minute away."
+ ],
+ "sumo-ryogoku": [
+  "Grand Sumo at Ryogoku Kokugikan is the real thing: Tokyo's January tournament, 15 days of bouts in the national sumo hall, from the junior wrestlers in the morning to the top division in the late afternoon. The ritual, the salt throwing and the sudden, explosive bouts make it one of the most memorable things to see in Tokyo.",
+  "Regular tickets are sold out; what's left is the official face-value resale, so check it often. Kirishima, a minute from JR Ryogoku, serves chanko, the wrestlers' hot pot."
+ ],
+ "hanegi-plum": [
+  "Hanegi Park is a hill in a quiet part of Setagaya covered in about 650 plum trees, red and white. Plum blossom comes before the cherries, smells sweet, and one tree holds its flowers for weeks, so it's much easier to plan for than cherry blossom.",
+  "The plum festival runs through February and it's free. At weekends the neighbourhood sets up stalls with plum sweets, and there's often matcha in a small tea room. It's a gentle, local outing for an hour or two; the park is on a slope, so wear comfortable shoes."
+ ],
+ "chidorigafuchi": [
+  "Chidorigafuchi is the moat-side path by the Imperial Palace, where cherry trees lean out over the water for about 700 m. Rowboats on the moat let you glide right under the branches, and in the evening during the festival the path is lit, which is one of Tokyo's classic cherry blossom scenes.",
+  "Rowboats for up to 3 people cost ¥1,500 per 30 minutes in sakura season; go at opening, before the path fills. On light-up weekends the path is one-way from the Kudanshita end. No parties, drinking or tripods on the path."
+ ],
+ "meguro-river": [
+  "The Meguro River is a narrow canal near Naka-Meguro where cherry branches meet over the water, with cafés and small shops along both banks. At peak bloom it becomes a pink tunnel, and lanterns light it in the evening for about two weeks.",
+  "It's 1 minute from Naka-Meguro Station, and at peak the city asks people to walk one way and not stop on the bridges. Mornings are relatively quiet, and coming in from Ikejiri-Ohashi or Meguro Station is often calmer. It's a residential street, so keep it quiet and return your cup to the stall."
+ ],
+ "rikugien": [
+  "Rikugien is an Edo-period strolling garden in Komagome, and in spring it lights one big weeping cherry, about 15 m tall and 20 m wide and about 70 years old, along with the pond and island around it. It's a single tree, but it's worth the ticket.",
+  "The night viewing runs for about one week in mid-to-late March, set to the bloom and announced only about a week ahead. Komagome Station is 7 minutes on foot. Weeping cherries open early, so it may be over by early April."
+ ],
+ "kamakura": [
+  "Kamakura was Japan's capital in the 12th to 14th centuries, and today it's a seaside town of temples an hour from Tokyo. The Great Buddha, a huge bronze statue sitting in the open air, and Hasedera temple, with its view over the sea, are five minutes apart at Hase, and the little Enoden train links them to the coast.",
+  "A good afternoon: Hase for the Buddha (¥300) and Hasedera (¥400) by 15:30, the winter sunset at Inamuragasaki, and Tsurugaoka Hachimangu shrine after dark, whose gates stay open until 20:00. The JR Yokosuka Line from Tokyo takes 57 minutes with no change, and the JR Pass covers it."
+ ],
+ "enoshima": [
+  "Enoshima is a small island joined to the coast by a flat 389 m bridge, about an hour from Shinjuku. At the bottom is a shopping street of seafood restaurants; up top are shrines, the Samuel Cocking Garden, the Sea Candle lookout tower and, on the far side, sea caves. On a clear winter day you see Mount Fuji from the bridge.",
+  "To avoid the stairs, ride the Escar, three paid escalators up (¥500), then walk on to Chigogafuchi and take the Benten-maru boat back to the bridge in about 10 minutes. The escalators only go up. The Enoshima-Kamakura Freepass from Shinjuku (¥1,640) covers the round trip."
+ ],
+ "chureito": [
+  "The photo most people have in mind, a red five-storey pagoda with Mount Fuji behind it, is Chureito Pagoda, above Shimoyoshida Station near Lake Kawaguchi. You climb 398 steps to the viewing deck. Then the day goes on to Lake Kawaguchi itself, with Fuji over the water from Oishi Park.",
+  "Go in the morning, when Fuji is clearest; winter is the best season. The Fuji Excursion from Shinjuku stops at Shimoyoshida, then a 15-minute local train takes you on to the lake, and a Red Line bus to Oishi Park. The park is free and open 24 hours, and the steps can be icy."
+ ],
+ "owakudani": [
+  "The Hakone Ropeway glides over Owakudani, a steaming volcanic valley of sulphur vents, then on to Togendai on Lake Ashi. From there a sightseeing boat crosses the lake, with Mount Fuji behind on a clear day. Together they make the classic Hakone loop from Tokyo.",
+  "For a first visit, go out by ropeway and boat for the views and come back on the H-line bus. The ropeway is ¥2,000 one way, covered by the Hakone Freepass. Wind can stop it any day."
+ ],
+ "nikko": [
+  "Nikko, about two hours north of Tokyo, is a town of shrines and temples in the mountains. Toshogu, the richly carved shrine of the first Tokugawa shogun, is the famous one, and further up the mountain road Kegon Falls pours out of Lake Chuzenji.",
+  "Leave Asakusa at 7:50 on the SPACIA X and you're there by 9:39. Toshogu costs ¥1,600 and closes at 16:00 in winter; plan 1.5 to 2 hours for it. For the falls, take the bus up to Lake Chuzenji. In winter the lake boats and the Akechidaira Ropeway don't run."
+ ],
+ "kawagoe": [
+  "Kawagoe, about 45 minutes from Shinjuku, is called 'Little Edo' for its old merchant street, Ichibangai, lined with black clay-walled warehouses from the Edo era, sweet shops and the wooden Bell of Time tower. It's a gentle half day of browsing and snacking, good with parents.",
+  "The Red Arrow KOEDO from Seibu-Shinjuku takes about 44 minutes to Hon-Kawagoe, every seat reserved, ¥1,200. From the station, any bus to Ichibangai takes 4 minutes for ¥220. There are no coin lockers on the street, so leave bags at the station."
+ ],
+ "takao": [
+  "Mount Takao is Tokyo's easy mountain, about 50 minutes from Shinjuku. A cable car takes you most of the way up, then a broad, mostly paved trail climbs past Yakuoin temple to the 599 m summit, about 40 minutes on foot. On a clear winter day you see Mount Fuji from the top.",
+  "The Keio Line from Shinjuku costs ¥430 with no change. The second half of the walk, after the temple, has long stone stairs, so it suits people happy to climb a little."
+ ],
+ "kawazu": [
+  "Kawazu, on the Izu Peninsula, has its own early cherry, the Kawazu-zakura, which blooms in February, weeks before Tokyo's. About 850 pink trees line the Kawazu River and about 8,000 grow around the town. After dark, the trees around Yakata-bashi bridge are lit.",
+  "The festival dates are fixed but the bloom isn't: aim for the middle two weeks of February and keep a flexible day. The limited express Odoriko runs from Tokyo Station straight to Kawazu in about 2 hours 40."
+ ],
+ "yakatabune": [
+  "A yakatabune is a traditional Japanese houseboat with lanterns along the roof; people in Tokyo have been eating on them since the Edo period. This one is a 90-minute cruise on Tokyo Bay in a warm cabin with a sukiyaki dinner, a musician playing the shamisen live and the city lights all around.",
+  "It's from about US$89 on Klook and includes a Tokyo Tower ticket you can use within six months. It leaves from Etchujima in Koto City, so check the meeting point before you go. A good one for couples, a birthday or an anniversary."
+ ],
+ "boj-otaru": [
+  "Otaru grew rich as a port, and its old bank district, a few minutes from the canal, is lined with grand stone bank buildings from that time. The Bank of Japan Otaru Museum lets you go inside one of them, vault included, and see how the city's money was handled when Otaru was called the 'Wall Street of the North'.",
+  "Entry is free and about 30 minutes is enough, so it's a warm, quiet stop between Sakaimachi street and the canal lamps coming on at dusk. It's closed on Wednesdays and over New Year."
+ ],
+ "hakodate-xmas": [
+  "Hakodate Christmas Fantasy is the city's December festival: a huge Christmas tree is floated in the bay in front of the Red Brick Warehouses, lit up every night, with fireworks over the water at 18:00. The warehouses around it hold shops and a beer hall, so it's an easy evening walk.",
+  "Pair it with the Mount Hakodate Ropeway for the night view. Hakodate is about 4 hours from Sapporo by the Hokuto limited express, so make it an overnight trip."
+ ],
+ "taisetsu-dam-lake": [
+  "Taisetsu Dam Lake, about 20 minutes by car from Sounkyo, is normally a restricted area. For 30 days in winter it opens as a frozen-lake park: snow tubing, ice fishing in tents, fat bikes, and a 300 m slider that runs from the birch forest down onto the ice.",
+  "Entry is ¥3,000 for overseas residents (¥2,000 for children 6–11, under-6s free), and the slider is ¥1,000 a ride or ¥2,000 a day. Play on the lake by day, then see the Sounkyo Ice Waterfall Festival in the village at night."
+ ],
+ "kanemori": [
+  "The Kanemori Red Brick Warehouses are old harbour warehouses on Hakodate Bay, now filled with shops, cafés and the Hakodate Beer Hall. Walking along the water at dusk, with the warehouses lit and the bay beside you, is Hakodate's classic evening walk.",
+  "In December a huge Christmas tree floats on the water in front of them, with fireworks every evening. Allow one to two hours, and pair it with the Mount Hakodate Ropeway for the night view. The warehouses are open year-round, with shorter hours over New Year."
+ ],
+ "hoshi-no-yume": [
+  "Hoshi no Yume, 'star dream', lights the moat of Goryokaku, Hakodate's star-shaped fort, with about 2,000 lights, so the five-pointed star glows in the snow every winter evening. It's part of the new Hakodate Winter Lights, together with the Hakodate Winter Festival and the Yunokawa Winter Lights.",
+  "The lights are on every day from sunset until 19:00, and walking the moat is free. To see the star shape, go up Goryokaku Tower (open until 18:00) in the late afternoon as the lights come on. From Hakodate Station take the tram to Goryokaku-koen-mae, then walk about 15 minutes."
+ ],
+ "okurayama": [
+  "Okurayama is the big ski jump hill from the 1972 Sapporo Winter Olympics, still used for World Cup events. A chairlift carries you up beside the landing slope to a viewpoint at 307 m, where you look down the same ramp the jumpers see, with the whole of Sapporo spread out behind it. At the bottom, the Sapporo Olympic Museum lets you try it yourself on simulators: a ski jump, a full-size bobsled, a skating slide board and ice-hockey goalkeeping.",
+  "It suits a clear winter day, families and anyone who wants a Sapporo view that isn't from a tower. The lift costs ¥1,000 return, or ¥1,370 with the museum, and it's about 15 minutes by bus from Maruyama Koen subway station. Allow about three hours from central Sapporo. The lift doesn't run on competition days or in strong wind, so check the official status page that morning; on a cloudy day the museum alone is the better plan."
+ ],
+ "historical-village": [
+  "The Historical Village of Hokkaido is an open-air museum on the edge of Sapporo, filled with real and rebuilt buildings from the late 1800s and early 1900s: a station, shops, farmhouses and a herring fisherman's house with a fire in the hearth. In winter the horse that pulls a little tram down the main street in summer pulls a sleigh instead, and riding it through the snowy old town is the reason to come.",
+  "Entry is ¥1,000 and free for junior high age and under; the sleigh is ¥250 in cash for anyone 3 and up, on numbered same-day tickets from 9:00. It runs on weekends and holidays from December to March when there's enough snow, plus extra days during the Snow Festival, so check the official site first. Get there by train or subway to Shin-Sapporo and a 20-minute bus, allow three to four hours, and wear warm shoes with grip: you walk outside between the buildings. Closed on Mondays."
+ ],
+ "arima-onsen": [
+  "Arima Onsen is one of Japan's oldest hot-spring towns, tucked into the hills behind Kobe and about 70 minutes from Umeda. It has two kinds of water: kinsen, the 'gold' spring, iron-rich and so rust-brown it hides your feet, and ginsen, the clear 'silver' spring. Kin no Yu, a few minutes' walk from the station, is the public bath for the gold water; Gin no Yu is its clear-water sister.",
+  "The simplest day is a soak at Kin no Yu, ¥650 on weekdays and ¥800 at weekends, open into the evening. For a slower one, a ryokan day plan gives you lunch and the inn's baths for a few hours without paying for a room, and you're back in Osaka for dinner. Go by the direct bus from Umeda or by train with three changes, and note that each public bath closes on two Tuesdays a month. It's a warm, easy escape on a cold or wet winter day."
+ ],
+ "snow-monkeys": [
+  "Jigokudani Snow Monkey Park, in the mountains of Nagano, is where wild Japanese macaques sit in a steaming hot spring while snow piles up around them. There are no fences: the monkeys walk right past you on the paths, and in winter they spend their days in and around the pool. It's one of the most memorable things to see in Japan from December to March, and it works as a long day trip from Tokyo.",
+  "Take the Shinkansen to Nagano (about 80 minutes, covered by the JR Pass), then the express bus to the trailhead and a 35-minute walk through cedar forest on an unpaved, often icy trail. Wear snow boots; crampons can be rented at the start. Entry is ¥1,000 (cheaper online), and a winter bus pass includes the return bus and entry. An hour with the monkeys is enough for most people. Don't show them food, touch them or stare at them, and leave the selfie stick at home."
+ ],
+ "zojoji-setsubun": [
+  "Setsubun, on 3 February, is the day before spring on the old Japanese calendar, when people throw roasted soybeans to chase bad luck out of the house. At Zojo-ji, the big temple at the foot of Tokyo Tower, it becomes a show: sumo wrestlers and actors throw the beans from a stage, and the crowd below reaches and dives to catch them, with the tower rising behind the temple roof.",
+  "It's free to watch and 3 minutes from Onarimon Station. The times are announced shortly before; the main throw started around midday in recent years. Arrive an hour early if you want to see the stage rather than the backs of heads, and keep your bag closed in the scramble. Senso-ji in Asakusa holds its own bean-throwing the same day, with a dance of the seven lucky gods, if you're on that side of town."
+ ],
+ "shigetsu": [
+  "Shigetsu is the restaurant inside Tenryu-ji, the Zen temple in Arashiyama, and it serves shojin ryori: the vegetarian food Zen monks eat, made without meat or fish. You eat it in the temple grounds, which makes it a way to sit down inside one of Kyoto's great temples rather than just walk through it.",
+  "Lunch only, 11:00 to 14:00, closed on Thursdays. The simplest set is ¥3,800 and needs booking at least two days ahead; the larger sets need three days and two or more people. You also pay the ¥500 garden ticket, so plan it after an early walk through the bamboo grove and Tenryu-ji's garden, when a warm sit-down meal out of the cold is welcome."
+ ]
 }

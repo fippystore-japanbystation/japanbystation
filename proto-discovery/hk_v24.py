@@ -128,6 +128,23 @@ add("akan-tsuruga", "Akan Yuku no Sato Tsuruga", "stay", "Lake Akan", LX,
     hl=["Rooftop bath and glass-domed sauna on 8F", "Bekkan annex rooms with private onsen", "Akanko Ainu Kotan (craft shops, Ikor theatre) a few minutes' walk"],
     av=A("stay", src=LX))
 
+# 19 Dec 2026 (daily Discover task, winter focus)
+SJ = "sapporo-half-day-winter-ski-jump-sleigh-skiing"
+add("okurayama", "Okurayama Ski Jump and Sapporo Olympic Museum", "views", "Sapporo", SJ,
+    "Ride a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.",
+    "Okurayama is the large hill from the 1972 Winter Olympics, still used for World Cup events. A chairlift takes you up beside the slope to a viewpoint at 307 m, where you look down the ramp the jumpers see with the whole city behind it. The Sapporo Olympic Museum at the bottom has simulators: a ski jump, a full-size bobsled, a skating slide board and ice-hockey goalkeeping.",
+    "About 3 hours with the trip", ["views", "winter", "kids", "sport", "photo", "nocar"], al=["Okurayama", "Okurayama ski jump", "Sapporo Olympic Museum"],
+    tt="Tozai Line to Maruyama Koen, then Kuramaru bus from stop 4, about 15 min (¥240)",
+    hl=["Chairlift ¥1,000 return; ¥1,370 with the Olympic Museum (museum only ¥670)", "Winter 9:00–17:00, museum 9:30–17:00", "Everything closed 31 Dec 2026 – 3 Jan 2027", "No lift on jump days: 8–9, 16–17, 20–24, 29–30 Jan; 10–11 Feb; 6–7, 12–13 Mar 2027", "Stops in strong wind: check the official status page that morning"],
+    av=A(closed=[["2026-12-31", "2027-01-03"]], hours="9:00–17:00 (winter)", price="Lift ¥1,000 · with museum ¥1,370", status="verified", checked="2026-12-17", src=SJ, note="The lift doesn't run on ski jump days or in strong wind."))
+add("historical-village", "Historical Village of Hokkaido (horse sleigh)", "experience", "Sapporo", SJ,
+    "An open-air museum of old Hokkaido buildings where a horse pulls a sleigh down the main street on snowy weekends; ¥250.",
+    "An open-air museum of real and rebuilt buildings from the late 1800s and early 1900s: a station, shops, farmhouses and a herring fisherman's house with a lit hearth. In winter a horse pulls a sleigh down the main street. Take a numbered ticket at the sleigh desk from 9:00 (same day only, nine people a ride), come back five minutes before your time and pay in cash.",
+    "3–4 hours with the trip", ["history", "winter", "kids", "snowplay", "nocar"], al=["Historical Village of Hokkaido", "Kaitaku-no-Mura", "Kaitaku no Mura"],
+    tt="JR Chitose Line or Tozai Line to Shin-Sapporo, then JR Hokkaido Bus from stop 10, about 20 min",
+    hl=["Entry ¥1,000, free for junior high age and under", "Winter 9:00–16:30 (last entry 16:00), closed Mondays (open Mondays during the Snow Festival)", "Closed 28 Dec – 4 Jan", "Sleigh ¥250 cash (age 3+), weekends and holidays Dec–Mar when there's enough snow, plus 4–5 and 8–10 Feb 2027", "Rides 9:30–15:30; check the site, rides were paused for lack of snow on 17 Dec"],
+    av=A(closed=[["2026-12-28", "2027-01-04"]], weekly=[[1, None, None]], hours="9:00–16:30 (last entry 16:00)", price="¥1,000 + sleigh ¥250", status="verified", checked="2026-12-17", src=SJ, note="The sleigh runs only when there's enough snow."))
+
 GEOQ = {"clock-tower": "Sapporo Clock Tower", "yoshitsune": None, "meidai-nigirimeshi": None, "kikuyo-chitose": None,
         "taisetsu-dam-lake": "Taisetsu Dam", "wakasagi-barato": "Barato River Sapporo", "lavender-east": "Lavender East Kamifurano",
         "akan-tsuruga": "Akan Yuku no Sato Tsuruga"}

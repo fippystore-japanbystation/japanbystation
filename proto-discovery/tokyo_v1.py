@@ -320,6 +320,23 @@ add("yakatabune", "Yakatabune dinner cruise", "experience", "Tokyo Bay", WU,
     "1.5 hours", ["food", "night", "romantic", "experience"], al=["Yakatabune", "dinner cruise"],
     hl=["About 90 minutes", "From about US$89 per person (Klook, Dec 2026)"],
     av=A("experience", reserve="required", rnote="Book a departure.", status="partial", checked="2026-12-06", src=WU), q="お台場海浜公園")
+# 19 Dec 2026 (daily Discover task, winter focus)
+SM = "jigokudani-snow-monkeys-from-tokyo"
+add("snow-monkeys", "Jigokudani Snow Monkey Park", "nature", "Jigokudani", SM,
+    "Wild monkeys in a hot spring in the snow, a day trip from Tokyo by Shinkansen to Nagano, a bus and a 35-minute forest walk.",
+    "There are no fences: the monkeys are wild, walk right past you and spend winter days in and around the hot spring. From Nagano Station the Ex24 express bus takes about 50 minutes to the trailhead, then it's 35 minutes on an unpaved, often icy forest trail, so wear snow boots and rent crampons at the start. An hour with the monkeys is plenty for most people, and you can be back in Tokyo by mid-afternoon.",
+    "Full day", ["nature", "animals", "daytrip", "winter", "snow", "hike"], al=["Snow Monkey Park", "Jigokudani Monkey Park", "snow monkeys", "Jigokudani Yaen-koen"],
+    tt="Hokuriku Shinkansen Tokyo → Nagano about 80 min (JR Pass OK), then Ex24 bus about 50 min",
+    hl=["Park 9:00–16:00 Nov–Mar; arrive at least 30 min before closing; can close for weather", "Entry ¥1,000 at the gate, ¥880 online (child ¥500 / ¥440, under 6 free)", "Snow Monkey Pass for Bus ¥6,800 return incl. entry (5 Dec 2026 – 5 Apr 2027)", "Or SNOW MONKEY PASS ¥5,100 (Nagaden train + bus + entry), sold on the day at Nagaden machines", "Don't show or give food, don't touch, don't stare; no selfie sticks or drones"],
+    av=A(hours="9:00–16:00 (Nov–Mar)", price="¥1,000 (¥880 online)", status="verified", checked="2026-12-11", src=SM, note="No fixed closing days, but the park can close for weather."), q="地獄谷野猿公苑")
+FB = "tokyo-in-february-2027"
+add("zojoji-setsubun", "Setsubun bean-throwing at Zojo-ji", "event", "Shiba", FB,
+    "On 3 February sumo wrestlers and actors throw roasted beans from a stage at Zojo-ji, with Tokyo Tower behind.",
+    "Setsubun is the day before spring on the old calendar, when people throw roasted soybeans to chase bad luck out. At Zojo-ji, sumo wrestlers and actors throw them from a stage with Tokyo Tower behind, and the crowd dives for the beans. Get there an hour early or you'll see the backs of heads, and keep your bag closed.",
+    "1–2 hours", ["culture", "temple", "winter", "free", "festival"], al=["Zojo-ji", "Zojoji", "Setsubun", "mamemaki"], season="3 Feb 2027",
+    hl=["Wednesday 3 February 2027", "The 2026 event began at 12:20; 2027 times aren't out yet", "3 min from Onarimon Station, Exit A1", "Also at Senso-ji: 2026 throws around 12:00, 14:00 and 16:00"],
+    av=A("event", open=[["2027-02-03", "2027-02-03"]], outside="closed", price="Free to watch", status="partial", checked="2026-12-17", src=FB, note="The 2027 times aren't published yet."), q="増上寺")
+
 for sid, n, area, g, why, al, q in [
     ("tokyo-station", "Tokyo Station", "Tokyo Station", "tokyo-station-which-exit", "Which exit to use, lockers and food: our Tokyo Station guide.", ["Tokyo Station", "Marunouchi", "Yaesu"], "東京駅"),
     ("shinjuku-station", "Shinjuku Station", "Shinjuku", "shinjuku-station-which-exit", "Which exit to use, lockers and food: our Shinjuku Station guide.", ["Shinjuku Station", "Shinjuku"], "新宿駅"),

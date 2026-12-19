@@ -101,7 +101,13 @@ STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hak
 # Hand-picked sections where the automatic pick lands on a page about something else (18 Dec).
 OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "komyo-ji": ("komyo-ji-nagaokakyo-without-a-car", "h-see", "h-a"), "okochi-sanso": ("arashiyama-without-the-crowds", "h-north", "h-route"),
-       "gekkeikan": ("fushimi-inari-and-sake-district-which-order", "h-a", "h-go")}
+       "gekkeikan": ("fushimi-inari-and-sake-district-which-order", "h-a", "h-go"),
+       # 19 Dec
+       "chureito": ("mt-fuji-lake-kawaguchi-one-day-from-tokyo", "h-pagoda", "h-plan"),
+       "okurayama": ("sapporo-half-day-winter-ski-jump-sleigh-skiing", "h-jump", "h-plan"),
+       "historical-village": ("sapporo-half-day-winter-ski-jump-sleigh-skiing", "h-sleigh", "h-plan"),
+       "arima-onsen": ("arima-onsen-day-bath-or-overnight", "h-a", "h-go"),
+       "snow-monkeys": ("jigokudani-snow-monkeys-from-tokyo", "h-rules", "h-plan")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}

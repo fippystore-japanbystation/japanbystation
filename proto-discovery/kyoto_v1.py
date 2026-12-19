@@ -210,6 +210,15 @@ add("joya-no-kane", "New Year's Eve temple bells", "event", "Higashiyama", KDc,
     av=A("event", open=[["2026-12-27", "2026-12-31"]], outside="closed", hours="31 Dec, mostly from 23:30", status="verified", checked="2026-11-25", src=KDc,
          events=[E("Chion-in trial ringing", "2026-12-27", "2026-12-27", "14:00, free to watch"), E("New Year's Eve bells", "2026-12-31", "2026-12-31", "From about 23:30")]), q="高台寺")
 
+# 19 Dec 2026 (daily Discover task, winter focus)
+add("shigetsu", "Shigetsu, Zen vegetarian lunch in Tenryu-ji", "food", "Arashiyama", AR,
+    "Zen vegetarian temple food inside Tenryu-ji's grounds; sets from ¥3,800, book 2–3 days ahead.",
+    "Shigetsu serves shojin ryori, the Zen vegetarian temple food, inside Tenryu-ji. The Yuki set needs booking at least 2 days ahead; the larger Tsuki and Hana sets need 3 days and 2 or more people. You also pay the ¥500 garden ticket, so pair it with the garden and the bamboo grove on a quiet morning, and sit down out of the cold at 11:00.",
+    "1 hour", ["food", "temple", "veg", "rainy", "local"], al=["Shigetsu"],
+    t=11, tt="JR Sagano Line to Saga-Arashiyama (¥240), then about 13 min on foot",
+    hl=["11:00–14:00, closed Thursdays", "Yuki set ¥3,800 (book 2 days ahead)", "Tsuki ¥6,500 and Hana ¥9,000 (3 days ahead, 2+ people)", "Plus the ¥500 Tenryu-ji garden ticket"],
+    av=A(weekly=[[4, None, None]], hours="11:00–14:00", price="From ¥3,800 + ¥500 garden", reserve="required", rnote="Book 2–3 days ahead; fully booked days are marked on its calendar.", status="verified", checked="2026-12-03", src=AR), q="天龍寺")
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-kyoto", "Kyoto Station", "Kyoto Station", "kyoto-station-which-exit", "Karasuma exit north for the city buses and Kyoto Tower; Hachijo exit south for the Shinkansen, Kintetsu to Nara and airport buses.", ["Kyoto Station", "Kyoto Eki"], "京都駅"),

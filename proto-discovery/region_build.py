@@ -26,9 +26,11 @@ def geocode(q):
 
 # region boxes to reject wrong geocodes
 BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5), "kyoto": (34.7, 35.8, 135.0, 136.1)}
-def inbox(ll, r):
+XIMG = {"snow-monkeys"}  # use the guide hero (its alt names the place differently)
+XBOX = {"snow-monkeys": (36.5, 37.0, 138.2, 138.7)}  # day trips outside the region box (19 Dec)
+def inbox(ll, r, pid=None):
     if not ll: return False
-    a, b, c, d = BOX[r]; return a <= ll[0] <= b and c <= ll[1] <= d
+    a, b, c, d = XBOX.get(pid) or BOX[r]; return a <= ll[0] <= b and c <= ll[1] <= d
 
 # ---------- guide sections (for "in our guides" mentions) ----------
 def sections(city):
@@ -153,7 +155,7 @@ def build():
         for k, ll in STLL.items(): stations[k] = dict(n={"st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji", "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-ikebukuro": "Ikebukuro", "st-asakusa": "Asakusa", "st-kyoto": "Kyoto Station", "st-kawaramachi": "Kawaramachi / Gion", "st-karasuma": "Karasuma / Shijo"}[k], ll=ll)
         for q in L:
             ll = geocode(q["q"]) if q.get("q") else None
-            if ll and not inbox(ll, region): ll = None
+            if ll and not inbox(ll, region, q["id"]): ll = None
             apx = False
             if not ll and q["id"] in Q2:
                 ll = geocode(Q2[q["id"]][0]); apx = Q2[q["id"]][1]
@@ -163,6 +165,7 @@ def build():
             if q["ty"] != "station" and q["id"] not in NOFIG:
                 f = fig_for(q, city)
                 if f: img, credit = f
+            if not img and q["id"] in XIMG: img = hero_of(q["g"]); credit = "hero:" + q["g"]
             if not img and q["ty"] != "station":
                 d = meta(q["g"]); names = [q["n"].split(" (")[0]] + [a for a in q["al"] if len(a) > 4]
                 if d.get("hero") and any(re.search(r'\b' + re.escape(n) + r'\b', d.get("hero_alt", ""), re.I) for n in names):

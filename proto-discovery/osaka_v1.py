@@ -295,6 +295,16 @@ add("kitahama-river", "Kitahama riverside cafés", "food", "Kitahama", KH,
     "1 hour", ["food", "breakfast", "coffee", "views"], al=["Kitahama", "Pain KARATO", "Embankment Coffee", "MOTO COFFEE"],
     hl=["Pain KARATO 8:00, morning set about ¥1,210", "Embankment Coffee 9:00, coffee from ¥700", "MOTO COFFEE 11:00", "Kitahama Exit 3"],
     av=A(hours="From 8:00 (Sundays too)", status="verified", checked="2026-12-01", src=KH), q="北浜駅")
+# 19 Dec 2026 (daily Discover task, winter focus)
+AO = "arima-onsen-day-bath-or-overnight"
+add("arima-onsen", "Arima Onsen (Kin no Yu and ryokan day plans)", "onsen", "Arima Onsen", AO,
+    "A hot-spring town about 70 minutes from Umeda: rust-brown 'gold' water at Kin no Yu from ¥650, or a ryokan lunch-and-bath day plan.",
+    "Arima has two kinds of spring water: kinsen ('gold'), iron-rich and so brown it hides your feet, and ginsen ('silver'), clear. Kin no Yu, about 5 minutes' walk from Arima Onsen Station, is the gold-water public bath; Gin no Yu is the clear one. For a slower day, Hyoe Koyokaku's 'Hiru no Tamatebako' plan gives you lunch and its baths from 11:30 to 16:00 with no room, and you're back in Osaka for dinner.",
+    "Half day", ["onsen", "daytrip", "winter", "rainy", "relax"], al=["Arima Onsen", "Arima", "Kin no Yu", "Gin no Yu", "Hyoe Koyokaku"],
+    t=72, tt="Hankyu, subway and Kobe Electric from Osaka-umeda (¥1,050, 3 changes); direct bus from Hankyu Sanbangai about 75 min (¥1,400)",
+    hl=["Kin no Yu: 8:00–22:00 (last entry 21:30), ¥650 weekdays / ¥800 weekends, holidays and New Year", "Kin no Yu closed 2nd and 4th Tuesdays and 1 Jan", "Gin no Yu: 9:00–21:00, ¥550 / ¥700, closed 1st and 3rd Tuesdays and 1 Jan; both baths ¥1,200", "Hyoe Koyokaku day plan ¥7,920 per person (2 at a table): lunch + baths 11:30–16:00, book by 15:00 the day before", "Last direct bus back to Umeda around 17:33 on weekdays; trains run later"],
+    av=A(closed=[["2027-01-01", "2027-01-01"]], hours="Kin no Yu 8:00–22:00 (last entry 21:30)", price="Kin no Yu ¥650 (weekends ¥800)", status="verified", checked="2026-12-09", src=AO, note="Kin no Yu is closed on the 2nd and 4th Tuesdays, Gin no Yu on the 1st and 3rd."), q="金の湯")
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-osaka", "Osaka Station / Umeda", "Umeda", "osaka-station-vs-umeda", "JR Osaka and the Umeda stations around it: the north hub for Kyoto, Kobe and the airport buses.", ["Osaka Station", "Umeda", "Osaka-umeda"], "大阪駅"),

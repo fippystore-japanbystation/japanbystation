@@ -34,12 +34,18 @@ XT = {
  "uji-gyokuro": "Brew Gyokuro, Then Eat the Leaves", "sanzen-in": "Find Kyoto's Quiet in Ohara", "kurama-kibune": "Hike Over the Mountain from Kurama to Kibune",
  "amanohashidate": "Cycle Across a 3.6 km Pine Sandbar", "komyo-ji": "Walk a Temple's 200 m Maple Approach", "toji-market": "Browse Toji's Temple Flea Market",
  "kitano-tenmangu": "Shop the Year's Last Shrine Market", "joya-no-kane": "Ring a Temple Bell on New Year's Eve",
+ "okurayama": "Ride a Chairlift Up an Olympic Ski Jump", "historical-village": "Ride a Horse Sleigh Through Old Hokkaido",
+ "arima-onsen": "Soak in Arima's Rust-Brown Gold Spring", "snow-monkeys": "Watch Wild Monkeys Bathe in the Snow",
+ "zojoji-setsubun": "Catch Lucky Beans Thrown by Sumo Wrestlers", "shigetsu": "Eat Zen Temple Food Inside Tenryu-ji",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
  "minoh-falls": dict(t=26, tt="Hankyu to Minoh ~26 min", walk="40–50 min uphill (2.7 km path)"),
  "cup-noodles": dict(t=20, tt="Hankyu express to Ikeda ~20 min", walk="about 5 min"),
  "abashiri-aurora": dict(v="Cruise about 1 h · overnight trip"),
+ "snow-monkeys": dict(walk="35 min each way on a forest trail, often icy"),
+ "zojoji-setsubun": dict(walk="3 min from Onarimon Exit A1"),
+ "arima-onsen": dict(walk="Kin no Yu about 5 min from Arima Onsen Station"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
