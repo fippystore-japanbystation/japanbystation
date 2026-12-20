@@ -11,33 +11,33 @@
  "items": [
   {
    "cat": "Clothes",
-   "brands": "Maison Kitsuné · Needles · Issey Miyake · Yohji Yamamoto",
+   "brands": "Japanese designer labels",
    "big": "UP TO 60% LESS",
    "small": "$150–250 less a piece"
   },
   {
    "cat": "Sneakers",
-   "brands": "Onitsuka Tiger · BAPE · Dior · Balenciaga",
+   "brands": "Japanese and streetwear labels",
    "big": "UP TO 59% LESS",
-   "small": "up to $291 less a pair"
+   "small": "almost $300 less a pair"
   },
   {
    "cat": "Bags & wallets",
-   "brands": "Bao Bao Issey Miyake · Prada · Loewe · Louis Vuitton",
+   "brands": "Luxury and designer pieces",
    "big": "UP TO 50% LESS",
-   "small": "up to $623 less"
+   "small": "over $600 less on a bag"
   },
   {
    "cat": "Jewelry",
-   "brands": "Mikimoto · Bvlgari · Ferragamo",
+   "brands": "Japanese pearls and designer pieces",
    "big": "UP TO 43% LESS",
    "small": "pearls up to $182 less"
   },
   {
    "cat": "Watches",
-   "brands": "Breitling · TAG Heuer · Omega · Rolex",
-   "big": "UP TO $3,934 LESS",
-   "small": "$1,000+ less on every one"
+   "brands": "Swiss luxury watches",
+   "big": "$1,000+ LESS",
+   "small": "on every watch on our list"
   }
  ],
  "rate": 161.5,
@@ -55,12 +55,8 @@
    "id": "k1",
    "clauses": [
     [
-     "Clothes. Japanese brands like Needles and Issey Miyake.",
-     "Clothes. Japanese brands like Needles and Issey Miyake."
-    ],
-    [
-     "Up to sixty percent less than in the US.",
-     "Up to 60% less than in the US."
+     "Clothes. Japanese designer labels cost up to sixty percent less.",
+     "Clothes. Japanese designer labels cost up to 60% less."
     ]
    ]
   },
@@ -68,8 +64,12 @@
    "id": "k2",
    "clauses": [
     [
-     "Sneakers. Onitsuka Tiger and BAPE, up to fifty-nine percent less.",
-     "Sneakers. Onitsuka Tiger and BAPE, up to 59% less."
+     "Sneakers. Up to fifty-nine percent less.",
+     "Sneakers. Up to 59% less."
+    ],
+    [
+     "That's almost three hundred dollars a pair.",
+     "That's almost $300 a pair."
     ]
    ]
   },
@@ -77,12 +77,8 @@
    "id": "k3",
    "clauses": [
     [
-     "Bags and wallets. Bao Bao, Prada, Louis Vuitton.",
-     "Bags and wallets. Bao Bao, Prada, Louis Vuitton."
-    ],
-    [
-     "Up to half the US price.",
-     "Up to half the US price."
+     "Bags and wallets. A luxury bag can be over six hundred dollars less.",
+     "Bags and wallets. A luxury bag can be over $600 less."
     ]
    ]
   },
@@ -90,8 +86,8 @@
    "id": "k4",
    "clauses": [
     [
-     "Jewelry. Mikimoto pearls, up to forty-three percent less.",
-     "Jewelry. Mikimoto pearls, up to 43% less."
+     "Jewelry. Japanese pearls, up to forty-three percent less.",
+     "Jewelry. Japanese pearls, up to 43% less."
     ]
    ]
   },
@@ -99,12 +95,12 @@
    "id": "k5",
    "clauses": [
     [
-     "And watches. Breitling, TAG Heuer, Omega.",
-     "And watches. Breitling, TAG Heuer, Omega."
+     "And luxury watches.",
+     "And luxury watches."
     ],
     [
-     "Every one over a thousand dollars less.",
-     "Every one over $1,000 less."
+     "Every one on our list is over a thousand dollars less.",
+     "Every one on our list is over $1,000 less."
     ]
    ]
   },
@@ -112,8 +108,8 @@
    "id": "cta",
    "clauses": [
     [
-     "We put fifty of them in a free guide.",
-     "We put 50 of them in a FREE guide."
+     "We made a free list of fifty things cheaper in Japan.",
+     "We made a FREE list of 50 things cheaper in Japan."
     ],
     [
      "Comment D M, and we'll send it to you.",
@@ -123,6 +119,6 @@
   }
  ],
  "work": "shop1",
- "caption": "5 things way cheaper in Japan than in the US 🛍️🇯🇵\n\nClothes, sneakers, bags, jewelry and watches from brands like Issey Miyake, Onitsuka Tiger, Prada, Mikimoto and Breitling. Prices from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50).\n\nWe put 50 of them in a free guide: 50 Things Cheaper in Japan. Comment DM and we'll send you the link.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
- "promise": "Shopping promo 1, remade 20 Dec 13:5x per Ling: no SKU/product titles, only categories (clothes, sneakers, bags, jewelry, watches) + brands + best saving in free_guide_50."
+ "caption": "5 things way cheaper in Japan than in the US 🛍️🇯🇵\n\nClothes, sneakers, bags, jewelry and watches. With the weak yen, a lot of designer and luxury pieces now cost less in Tokyo and Osaka. Prices from the brands' own US and Japan websites (December 2026, US$1 = ¥161.50).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of any brand.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
+ "promise": "Shopping promo 1, remade 20 Dec 14:0x per Ling: no SKU and no brand names, only categories (clothes, sneakers, bags, jewelry, watches) + general labels (Japanese designer, luxury) + best saving in free_guide_50; CTA 'free list of 50'."
 }
