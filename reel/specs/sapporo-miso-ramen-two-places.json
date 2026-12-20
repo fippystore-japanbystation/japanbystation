@@ -1,0 +1,163 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-miso-ramen-two-places",
+ "format": "food",
+ "keyword": "SOUPCURRY",
+ "guide": "sapporo-where-locals-eat",
+ "hook_type": "QUESTION → 2 PLACES",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "17",
+  "2 a.m.",
+  "cash"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Susukino",
+  "Keyaki"
+ ],
+ "promise": "Sapporo miso ramen, 2 places (guide sapporo-where-locals-eat; checked this run 20 Dec: sapporo.travel Ganso Ramen Yokocho = 17 miso ramen shops, 42 m alley, busy morning to night, locals' last stop, hours vary by shop; gltjp.com Keyaki Susukino main shop = miso ramen only, 10:30–2:00 (weekdays break 16:00–17:00), last order 1:45, every day, ~5 min walk from Susukino Station, counter only, no cards, long evening lines). DM = the guide (markets, soup curry, one-day eating route) + Klook Sapporo food tour line.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Miso ramen",
+   "in Sapporo?",
+   "2 places to go"
+  ]
+ },
+ "cover": {
+  "title": "Miso ramen|in Sapporo?|[2 places] to go",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "coral",
+  "clip": "rm_lift.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "rm_lift.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Miso ramen in Sapporo? Two places to go.",
+     "Miso ramen in Sapporo? 2 places to go."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "rm_nikka.jpg"
+    ],
+    [
+     "rm_snow.mp4"
+    ],
+    [
+     "rm_susu.jpg"
+    ],
+    [
+     "rm_bowl.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Ramen Alley in Susukino.",
+     "One: Ramen Alley in Susukino."
+    ],
+    [
+     "Seventeen miso ramen shops, in one narrow alley.",
+     "17 miso ramen shops, in one narrow alley."
+    ],
+    [
+     "It's busy from morning to night, and it's where Sapporo ends a night out.",
+     "It's busy from morning to night, and it's where Sapporo ends a night out."
+    ],
+    [
+     "Each shop sets its own hours, so walk the alley and pick one with free seats.",
+     "Each shop sets its own hours, so walk the alley and pick one with free seats."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Ramen Alley, Susukino",
+    "small": "17 miso ramen shops"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "rm_susub.jpg"
+    ],
+    [
+     "rm_bowlb.mp4"
+    ],
+    [
+     "rm_miso.jpg"
+    ],
+    [
+     "rm_traffic.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Keyaki, a short walk away.",
+     "Two: Keyaki, a short walk away."
+    ],
+    [
+     "It serves miso ramen only, and it's open until two a.m., every day.",
+     "It serves miso ramen only, and it's open until 2 a.m., every day."
+    ],
+    [
+     "Evening queues get long, so go late. And bring cash: it's counter seats only, no cards.",
+     "Evening queues get long, so go late. And bring cash: it's counter seats only, no cards."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Keyaki, open till 2 a.m.",
+    "small": "miso only · cash only"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "rm_lit.mp4"
+    ],
+    [
+     "rm_litb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo food guide.",
+     "Comment DM for our full Sapporo food guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Miso ramen in Sapporo? 2 places to go 🍜❄️\nHokkaido this winter\n\n1️⃣ Ramen Alley in Susukino\n17 miso ramen shops in one narrow alley. It's busy from morning to night, and it's where Sapporo ends a night out. Each shop sets its own hours, so walk the alley and pick one with free seats.\n\n2️⃣ Keyaki, a short walk away\nMiso ramen only, open until 2 a.m. every day (last order 1:45). Evening queues get long, so go late. Bring cash: counter seats only, no cards.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Sapporo food guide (which market for breakfast, soup curry, a one-day eating route).\n➕ Follow us for more Hokkaido tips.\n\n🎥📷 Video clips and photos: Pexels. Photo: ノボホショコロトソ (CC BY 4.0) via Wikimedia Commons.\n\n#Sapporo #Hokkaido #MisoRamen #SapporoFood #JapanWinter"
+}

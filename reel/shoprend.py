@@ -164,9 +164,10 @@ def render(slug, stills=False):
         text(ctx, "JAPAN BY STATION · SHOPPING", 100, 163, 28, WHITE, "Bold")
         if cid == "hook":
             a = ease(lt / .3); y = 700
-            for ln, col, sz in [("5 things", WHITE, 150), ("way cheaper", YEL, 150), ("in Japan", WHITE, 150)]:
-                text(ctx, ln, W / 2, y + 40 * (1 - a), sz * (0.9 + .1 * a), col, anchor="c", stroke=16, alpha=a); y += 175
-            text(ctx, "than in the US", W / 2, y + 10, 66, WHITE, "Bold", anchor="c", stroke=10, alpha=a)
+            hl = sp.get("hook_lines") or [["5 things", 0, 150], ["way cheaper", 1, 150], ["in Japan", 0, 150]]   # [text, yellow?, size]
+            for ln, yel, sz in hl:
+                text(ctx, ln, W / 2, y + 40 * (1 - a), sz * (0.9 + .1 * a), YEL if yel else WHITE, anchor="c", stroke=16, alpha=a); y += int(sz * 1.17)
+            text(ctx, sp.get("hook_sub", "than in the US"), W / 2, y + 10, 66, WHITE, "Bold", anchor="c", stroke=10, alpha=a)
         elif cid.startswith("k"):
             k = int(cid[1:]) - 1
             if k < len(items):

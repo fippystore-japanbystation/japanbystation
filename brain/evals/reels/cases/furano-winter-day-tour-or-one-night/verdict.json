@@ -1,0 +1,11 @@
+{
+ "slug": "furano-winter-day-tour-or-one-night",
+ "spec": "reel/specs/furano-winter-day-tour-or-one-night.json",
+ "video": "reel/out/furano-winter-day-tour-or-one-night.mp4",
+ "why_in_set": "v3 run 20 Dec ~14:00 MYT: daytrip (moretips test): Furano in winter from Sapporo, no direct train (bus ~3 h ¥2,700, ~6 h on the road for ~4 h daylight), tour vs one night; 3 more = guide h2s winery, cheese factory, eating with a group",
+ "judge": {
+  "J1 visuals match each sentence (Ningle Terrace entrance at night, JR train in snow, snowy roads, aerial snowy forest, birch forest walk, lone tree in snow)": {"pass": true, "why": "checked on the stills sheet and 10 frames of the final render"},
+  "J2 facts from sources checked this run or in facts.md (facts.md 2026-12-16 highway buses Sapporo–Furano ¥2,700 ~3 h; guide furano-in-winter-from-sapporo: Lavender Express summer only, tours reach Ningle after dark)": {"pass": true, "why": "every number in the voice is in facts.md and on the guide page"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "only people seen from behind at Ningle Terrace and in the birch forest"}
+ }
+}

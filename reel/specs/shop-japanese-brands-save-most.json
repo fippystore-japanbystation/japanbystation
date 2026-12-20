@@ -1,0 +1,150 @@
+{
+ "slug": "shop-japanese-brands-save-most",
+ "format": "shopping",
+ "guide": "shopping-guide",
+ "keyword": "SHOPPING",
+ "speed": 1.1,
+ "pace": {
+  "sentence_gap": 0.12,
+  "scene_gap": 0.22
+ },
+ "items": [
+  [
+   "Issey Miyake",
+   "Monthly Colors: December Shirt",
+   39600,
+   495
+  ],
+  [
+   "Yohji Yamamoto",
+   "Y's x Fragment Hoodie",
+   37400,
+   440
+  ],
+  [
+   "Needles",
+   "Track Jacket, Poly Smooth",
+   28600,
+   375
+  ],
+  [
+   "BAPE",
+   "BAPE STA #1, Men's",
+   31900,
+   325
+  ],
+  [
+   "Mikimoto",
+   "Akoya Ear Cuff, 6.5 mm",
+   38500,
+   390
+  ]
+ ],
+ "rate": 161.5,
+ "scenes": [
+  {
+   "id": "hook",
+   "clauses": [
+    [
+     "Shopping in Japan? Buy the Japanese brands.",
+     "Shopping in Japan? Buy the JAPANESE brands."
+    ],
+    [
+     "They save you the most, often forty to fifty percent.",
+     "They save you the MOST, often 40 to 50%."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clauses": [
+    [
+     "Issey Miyake's December shirt.",
+     "Issey Miyake's December shirt."
+    ],
+    [
+     "Four ninety-five in the US. About two forty-five in Japan, half the price.",
+     "$495 in the US. About $245 in Japan, HALF the price."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clauses": [
+    [
+     "Yohji Yamamoto's hoodie with Fragment.",
+     "Yohji Yamamoto's hoodie with Fragment."
+    ],
+    [
+     "Four forty, or about two thirty-two.",
+     "$440, or about $232."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clauses": [
+    [
+     "A Needles track jacket. Three seventy-five, or one seventy-seven.",
+     "A Needles track jacket. $375, or $177."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clauses": [
+    [
+     "BAPE STA sneakers. Three twenty-five in the US.",
+     "BAPE STA sneakers. $325 in the US."
+    ],
+    [
+     "About one ninety-eight in Japan.",
+     "About $198 in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "clauses": [
+    [
+     "And Mikimoto's pearl ear cuff. You keep about one fifty.",
+     "And Mikimoto's pearl ear cuff. You keep about $150."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clauses": [
+    [
+     "We put fifty of them in a free guide.",
+     "We put 50 of them in a FREE guide."
+    ],
+    [
+     "Comment D M, and we'll send it to you.",
+     "Comment DM, and we'll send it to you."
+    ]
+   ]
+  }
+ ],
+ "work": "shop2",
+ "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nIssey Miyake, Yohji Yamamoto, Needles, BAPE and Mikimoto: same item, two prices, from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe put 50 of them in a free guide: 50 Things Cheaper in Japan. Comment DM and we'll send you the link.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #isseymiyake #japantravel #madeinjapan",
+ "promise": "Shopping promo 2 (angle: Japanese brands save most). Rows from free_guide_50: Issey Miyake December Shirt, Y's x Fragment Hoodie, Needles Track Jacket, BAPE STA #1 Men's, Mikimoto Akoya Ear Cuff 6.5 mm.",
+ "hook_lines": [
+  [
+   "Buy the",
+   0,
+   140
+  ],
+  [
+   "JAPANESE",
+   1,
+   150
+  ],
+  [
+   "brands",
+   0,
+   140
+  ]
+ ],
+ "hook_sub": "They save you the most"
+}

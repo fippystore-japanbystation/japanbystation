@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-miso-ramen-two-places",
+ "spec": "reel/specs/sapporo-miso-ramen-two-places.json",
+ "video": "reel/out/sapporo-miso-ramen-two-places.mp4",
+ "why_in_set": "v3 run 20 Dec ~14:00 MYT: food (Daimaru-style place + time): Sapporo miso ramen, Ramen Alley (17 shops, hours vary) vs Keyaki (miso only, open to 2 a.m., cash, counter, evening queues)",
+ "judge": {
+  "J1 visuals match each sentence (miso ramen being lifted, Susukino Nikka sign, snowy Sapporo night streets, Susukino crossing, ramen bowls, Sapporo miso ramen photo, lit trees)": {"pass": true, "why": "checked on 10 frames of the final render; the soba-like clip was swapped out"},
+  "J2 facts from sources checked this run (sapporo.travel Ganso Ramen Yokocho; gltjp.com Keyaki Susukino main shop, 20 Dec 2026)": {"pass": true, "why": "17 shops, hours vary by shop, busy morning to night; Keyaki miso only, to 2:00 every day, LO 1:45, counter only, no cards, long evening lines"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "only a hand with chopsticks and distant crowds at night"}
+ }
+}

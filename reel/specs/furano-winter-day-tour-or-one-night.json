@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "furano-winter-day-tour-or-one-night",
+ "format": "daytrip",
+ "test": "moretips",
+ "keyword": "FURANO",
+ "guide": "furano-in-winter-from-sapporo",
+ "hook_type": "QUESTION → 2 POINTS",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "three hours",
+  "tour",
+  "one night"
+ ],
+ "pronounce": [
+  "Furano",
+  "Sapporo",
+  "Ningle"
+ ],
+ "more": [
+  "Furano Winery: free tasting with a view over the snow",
+  "Furano Cheese Factory: make your own butter or ice cream",
+  "Eating in Furano with a group"
+ ],
+ "promise": "Furano in winter from Sapporo: how the day works (guide furano-in-winter-from-sapporo; facts.md 16 Dec highway buses: Sapporo–Furano ¥2,700, ~3 h, 6 a day; Furano Lavender Express summer only). Point 1: no direct train in winter, bus ~3 h ¥2,700 → ~6 h on the road for ~4 h of daylight. Point 2: tour (someone else drives on snow; later-start tours reach Ningle Terrace after dark) or one night (Ningle at dusk, no bus to catch). DM line = Klook Blue Pond + Ningle evening tour. Guide has 3 more h2s (winery, cheese factory, eating with a group).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Furano in winter?",
+   "Day tour or",
+   "one night?"
+  ]
+ },
+ "cover": {
+  "title": "Furano in winter?|Day tour or|[one night]?",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "fu2_ning.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fu2_ning.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Furano in winter? Day tour, or one night?",
+     "Furano in winter? Day tour, or one night?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fu2_train.mp4"
+    ],
+    [
+     "fu2_road.mp4"
+    ],
+    [
+     "fu2_mtn.mp4"
+    ],
+    [
+     "fu2_roadb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: there's no direct train in winter.",
+     "One: there's no direct train in winter."
+    ],
+    [
+     "The bus from Sapporo takes about three hours, and costs two thousand seven hundred yen.",
+     "The bus from Sapporo takes about 3 hours, and costs ¥2,700."
+    ],
+    [
+     "So a day trip means six hours on the road, for about four hours of daylight. Doable, but tight.",
+     "So a day trip means 6 hours on the road, for about 4 hours of daylight. Doable, but tight."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "No direct train in winter",
+    "small": "bus ~3 h, ¥2,700"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fu2_aerial.mp4"
+    ],
+    [
+     "fu2_ningb.mp4"
+    ],
+    [
+     "fu2_birch.mp4"
+    ],
+    [
+     "fu2_tree.mp4"
+    ],
+    [
+     "fu2_birchb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: take a tour, or stay one night.",
+     "Two: take a tour, or stay one night."
+    ],
+    [
+     "On a tour, someone else drives on the snow, and the later ones reach Ningle Terrace after dark.",
+     "On a tour, someone else drives on the snow, and the later ones reach Ningle Terrace after dark."
+    ],
+    [
+     "Stay one night, and you see it at dusk, with no bus to catch back to Sapporo.",
+     "Stay one night, and you see it at dusk, with no bus to catch back to Sapporo."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tour, or stay one night",
+    "small": "Ningle Terrace after dark"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fu2_aerialb.mp4"
+    ],
+    [
+     "fu2_canopy.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three more tips in our full Furano guide.",
+     "3 more tips in our full Furano guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Furano in winter? Day tour or one night ❄️🌲\nHokkaido this winter\n\n1️⃣ No direct train in winter\nThe Furano train from Sapporo only runs in summer. The highway bus takes about 3 hours and costs ¥2,700, so a day trip is about 6 hours on the road for about 4 hours of daylight. Doable, but tight.\n\n2️⃣ Take a tour, or stay one night\nOn a tour someone else drives on the snow, and the later ones reach Ningle Terrace after dark. Stay one night and you see it at dusk with no bus to catch back to Sapporo.\n\n📤 Send this to whoever you're going with.\n💬 3 more tips in our full Furano guide (the winery's free tasting, making your own butter at the cheese factory, eating with a group). Comment DM and we'll send it.\n\n🎥 Video clips: Pexels.\n\n#Furano #Hokkaido #Sapporo #NingleTerrace #JapanWinter"
+}
