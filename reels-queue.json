@@ -978,6 +978,14 @@
    "format": "daytrip"
   },
   {
+   "slug": "shop-japanese-brands-named",
+   "keyword": "SHOPPING",
+   "video_url": "https://media.japanbystation-web.pages.dev/shop-japanese-brands-named.mp4",
+   "cover_url": "https://japanbystation.com/covers/shop-japanese-brands-named.jpg",
+   "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nIssey Miyake, Yohji Yamamoto, Needles, BAPE and Mikimoto: same item, two prices, from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #isseymiyake #japantravel #madeinjapan",
+   "v3": true
+  },
+  {
    "slug": "kyoto-winter-how-many-days",
    "keyword": "KYOTODAYS",
    "video_url": "https://media.japanbystation-web.pages.dev/kyoto-winter-how-many-days.mp4",
@@ -985,15 +993,6 @@
    "caption": "Kyoto in winter: 2 days or 3? ⛩️🦌❄️\nKyoto this winter\n\n1️⃣ 2 days: the big sights\nFushimi Inari first (open all night, free), then Kiyomizu-dera and Gion. Day 2: Arashiyama, 11 minutes by JR, then the Golden Pavilion. Start early: in December it's dark by about 4:45 pm.\n\n2️⃣ 3 days: add Nara\nAbout 45 minutes by train, for the deer and the Great Buddha. Keep one hotel near Kyoto Station, and reach the Buddha before 5 pm, when the hall closes in winter.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you the 2-, 3- and 4-day plans (the 4-day one adds Uji, the Fushimi sake district and the Philosopher's Path), with trains and where to stay.\n\n🎥📷 Video clips and photos: Pexels. Photos via Wikimedia Commons: 애콜라이트 (CC BY-SA 3.0), Luka Peternel (CC BY-SA 4.0).\n\n#Kyoto #Nara #FushimiInari #JapanWinter #JapanTravel",
    "v3": true,
    "format": "days"
-  },
-  {
-   "slug": "shop-japanese-brands-save-most",
-   "keyword": "SHOPPING",
-   "video_url": "https://media.japanbystation-web.pages.dev/shop-japanese-brands-save-most.mp4",
-   "cover_url": "https://japanbystation.com/covers/shop-japanese-brands-save-most.jpg",
-   "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nJapanese designer labels save the most: shirts, hoodies, sneakers, bags and pearls, often 40 to 60% less than in the US. Prices from the brands' own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of any brand.\n\n#japanshopping #tokyoshopping #designershopping #japantravel #madeinjapan",
-   "v3": true,
-   "format": "shopping"
   },
   {
    "slug": "sapporo-miso-ramen-two-places",
@@ -1013,11 +1012,13 @@
    "v3": true
   },
   {
-   "slug": "shop-japanese-brands-named",
+   "slug": "shop-japanese-brands-save-most",
    "keyword": "SHOPPING",
-   "video_url": "https://media.japanbystation-web.pages.dev/shop-japanese-brands-named.mp4",
-   "cover_url": "https://japanbystation.com/covers/shop-japanese-brands-named.jpg",
-   "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nIssey Miyake, Yohji Yamamoto, Needles, BAPE and Mikimoto: same item, two prices, from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #isseymiyake #japantravel #madeinjapan"
+   "video_url": "https://media.japanbystation-web.pages.dev/shop-japanese-brands-save-most.mp4",
+   "cover_url": "https://japanbystation.com/covers/shop-japanese-brands-save-most.jpg",
+   "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nJapanese designer labels save the most: shirts, hoodies, sneakers, bags and pearls, often 40 to 60% less than in the US. Prices from the brands' own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of any brand.\n\n#japanshopping #tokyoshopping #designershopping #japantravel #madeinjapan",
+   "v3": true,
+   "format": "shopping"
   }
  ],
  "archive": [
