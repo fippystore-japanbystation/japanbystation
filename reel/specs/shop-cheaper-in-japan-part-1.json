@@ -1,0 +1,127 @@
+{
+ "slug": "shop-cheaper-in-japan-part-1",
+ "format": "shopping",
+ "guide": "shopping-guide",
+ "keyword": "SHOPPING",
+ "speed": 1.1,
+ "pace": {
+  "sentence_gap": 0.12,
+  "scene_gap": 0.22
+ },
+ "items": [
+  [
+   "Onitsuka Tiger",
+   "Mexico 66 Deluxe, Nippon Made",
+   33000,
+   535
+  ],
+  [
+   "Issey Miyake",
+   "Bao Bao Hexagon Backpack",
+   143000,
+   1695
+  ],
+  [
+   "Celine",
+   "Medium Card Holder",
+   47300,
+   385
+  ],
+  [
+   "Louis Vuitton",
+   "6 Key Holder",
+   45100,
+   355
+  ],
+  [
+   "Gucci",
+   "Ophidia Small Tote",
+   313500,
+   2500
+  ]
+ ],
+ "rate": 161.5,
+ "scenes": [
+  {
+   "id": "hook",
+   "clauses": [
+    [
+     "Five things way cheaper in Japan than in the US.",
+     "5 things way CHEAPER in Japan than in the US."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clauses": [
+    [
+     "Onitsuka Tiger Mexico sixty-six.",
+     "Onitsuka Tiger Mexico 66."
+    ],
+    [
+     "Five thirty-five in the US. About two hundred in Japan.",
+     "$535 in the US. About $204 in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clauses": [
+    [
+     "Issey Miyake's Bao Bao backpack.",
+     "Issey Miyake's Bao Bao backpack."
+    ],
+    [
+     "Sixteen ninety-five, or under nine hundred in Japan.",
+     "$1,695, or under $900 in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clauses": [
+    [
+     "Celine card holder. Three eighty-five, or two ninety-three.",
+     "Celine card holder. $385, or $293."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clauses": [
+    [
+     "Louis Vuitton key holder. Three fifty-five, or two seventy-nine.",
+     "Louis Vuitton key holder. $355, or $279."
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "clauses": [
+    [
+     "Gucci Ophidia tote. Twenty-five hundred, or about nineteen forty.",
+     "Gucci Ophidia tote. $2,500, or about $1,941."
+    ]
+   ]
+  },
+  {
+   "id": "refund",
+   "clauses": [
+    [
+     "And the tax refund gives you about nine percent back on top.",
+     "And the TAX REFUND gives you about 9% back on top."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clauses": [
+    [
+     "Comment D M, and we'll send you the free list of fifty.",
+     "Comment DM, and we'll send you the FREE list of 50."
+    ]
+   ]
+  }
+ ],
+ "work": "shop1"
+}
