@@ -1,0 +1,166 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-winter-how-many-days",
+ "format": "days",
+ "test": "ctaplan",
+ "keyword": "KYOTODAYS",
+ "guide": "how-many-days-in-kyoto-winter",
+ "hook_type": "QUESTION → VERDICT BY LENGTH",
+ "opening_type": "a plain question",
+ "series": "Kyoto this winter",
+ "emph": [
+  "Kyoto",
+  "Nara",
+  "dark"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Fushimi",
+  "Inari",
+  "Kiyomizu",
+  "Gion",
+  "Arashiyama",
+  "Nara"
+ ],
+ "promise": "How many days in Kyoto in winter (guide how-many-days-in-kyoto-winter, written and checked 20 Dec 2026; facts.md 20 Dec): 2 days = Fushimi Inari (open all night, free) early, Kiyomizu-dera, Gion; day 2 Arashiyama (JR 11 min) + Kinkaku-ji; dark by ~16:45. 3 days = + Nara (JR ~45 min): deer, Great Buddha (hall closes 17:00 Nov–Mar); one hotel near Kyoto Station. DM = the 2-, 3- and 4-day plans (4 adds Uji, Fushimi sake, Philosopher's Path) + Klook Nara tour line.",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto in winter:",
+   "2 days or 3?"
+  ]
+ },
+ "cover": {
+  "title": "Kyoto in winter:|2 days|or [3]?",
+  "category": "KYOTO THIS WINTER",
+  "color": "coral",
+  "clip": "ky_pagoda.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ky_pagoda.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto in winter: two days, or three?",
+     "Kyoto in winter: 2 days, or 3?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ky_torii.mp4"
+    ],
+    [
+     "ky_kiyosnow.jpg"
+    ],
+    [
+     "ky_gion.mp4"
+    ],
+    [
+     "ky_bamboo.mp4"
+    ],
+    [
+     "ky_kink.mp4"
+    ],
+    [
+     "ky_bridge.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two days: the big sights.",
+     "2 days: the big sights."
+    ],
+    [
+     "Fushimi Inari first, it's open all night and free. Then Kiyomizu-dera, and Gion.",
+     "Fushimi Inari first, it's open all night and free. Then Kiyomizu-dera, and Gion."
+    ],
+    [
+     "Day two: Arashiyama, eleven minutes by train, then the Golden Pavilion.",
+     "Day 2: Arashiyama, 11 minutes by train, then the Golden Pavilion."
+    ],
+    [
+     "Start early: in December, it's dark by about a quarter to five.",
+     "Start early: in December, it's dark by about 4:45."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "2 days: the big sights",
+    "small": "Inari · Kiyomizu · Arashiyama"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ky_deer.mp4"
+    ],
+    [
+     "ky_todaiji.jpg"
+    ],
+    [
+     "ky_buddha.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three days: add Nara.",
+     "3 days: add Nara."
+    ],
+    [
+     "It's about forty-five minutes by train, for the deer and the Great Buddha.",
+     "It's about 45 minutes by train, for the deer and the Great Buddha."
+    ],
+    [
+     "Keep one hotel near Kyoto Station, and reach the Buddha before five, when the hall closes.",
+     "Keep one hotel near Kyoto Station, and reach the Buddha before 5, when the hall closes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "3 days: + Nara",
+    "small": "~45 min by JR"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ky_pagodab.mp4"
+    ],
+    [
+     "ky_inari.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the two, three and four-day plans.",
+     "Comment DM and we'll send you the 2, 3 and 4-day plans."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto in winter: 2 days or 3? ⛩️🦌❄️\nKyoto this winter\n\n1️⃣ 2 days: the big sights\nFushimi Inari first (open all night, free), then Kiyomizu-dera and Gion. Day 2: Arashiyama, 11 minutes by JR, then the Golden Pavilion. Start early: in December it's dark by about 4:45 pm.\n\n2️⃣ 3 days: add Nara\nAbout 45 minutes by train, for the deer and the Great Buddha. Keep one hotel near Kyoto Station, and reach the Buddha before 5 pm, when the hall closes in winter.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you the 2-, 3- and 4-day plans (the 4-day one adds Uji, the Fushimi sake district and the Philosopher's Path), with trains and where to stay.\n\n🎥📷 Video clips and photos: Pexels. Photos via Wikimedia Commons: 애콜라이트 (CC BY-SA 3.0), Luka Peternel (CC BY-SA 4.0).\n\n#Kyoto #Nara #FushimiInari #JapanWinter #JapanTravel"
+}

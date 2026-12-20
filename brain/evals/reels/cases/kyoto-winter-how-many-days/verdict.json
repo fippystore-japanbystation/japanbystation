@@ -1,0 +1,11 @@
+{
+ "slug": "kyoto-winter-how-many-days",
+ "spec": "reel/specs/kyoto-winter-how-many-days.json",
+ "video": "reel/out/kyoto-winter-how-many-days.mp4",
+ "why_in_set": "v3 run 20 Dec ~14:00 MYT: days/ctaplan for Kyoto (self-review MAKE NEXT #1): 2 days = Fushimi Inari (24 h, free), Kiyomizu-dera, Gion; day 2 Arashiyama (JR 11 min) + Kinkaku-ji; dark by ~16:45; 3 days = + Nara (~45 min), Great Buddha hall closes 17:00; DM promises 2-, 3-, 4-day plans (new guide how-many-days-in-kyoto-winter)",
+ "judge": {
+  "J1 visuals match each sentence (Kyoto pagoda, Fushimi Inari torii, Kiyomizu-dera in snow, Gion lane, bamboo grove, Kinkaku-ji, Togetsukyo bridge, Nara deer, Todai-ji hall, Great Buddha, Fushimi Inari gates)": {"pass": true, "why": "checked on 12 frames of the final render; a green Kiyomizu clip under the Nara line was removed"},
+  "J2 facts from sources checked this run or in facts.md (facts.md 20 Dec Kyoto days line; guide how-many-days-in-kyoto-winter)": {"pass": true, "why": "Inari 24 h free, JR Arashiyama 11 min, sunset ~16:45 (NAOJ), Nara ~45 min by JR, Great Buddha Hall 8:00–17:00 Nov–Mar (facts.md 20 Dec Osaka days line)"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "people only from behind (torii path, Gion umbrella); no minors in focus"}
+ }
+}
