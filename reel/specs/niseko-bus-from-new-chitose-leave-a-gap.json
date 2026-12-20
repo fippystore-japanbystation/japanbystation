@@ -1,0 +1,164 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_tokyostroll.mp3",
+ "slug": "niseko-bus-from-new-chitose-leave-a-gap",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "NISEKOTOURS",
+ "guide": "niseko-winter-tours-and-transfers-to-book",
+ "payoff1s": true,
+ "hook_type": "PAYOFF FIRST (the number) → 2 POINTS",
+ "opening_type": "the answer first (a snowy landing)",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "90 minutes",
+  "45",
+  "three hours",
+  "Mt Yotei"
+ ],
+ "pronounce": [
+  "Niseko",
+  "Hirafu",
+  "Hanazono",
+  "Annupuri",
+  "Yotei"
+ ],
+ "promise": "Booking-page round (BK06 niseko-winter-tours-and-transfers-to-book, NISEKOTOURS, DM = Niseko resort bus E2e8slpa). Facts from the page (checked 20 Dec 2026): operator asks ≥45 min after a domestic landing, 90 after international; 60/120 min before flights; miss the bus → may be moved to the next day or pay another way; ~3 hours New Chitose → Niseko hotel; farm fields under snow, birch trees, Mt Yotei; drop-off at hotels in Hanazono, Hirafu (Welcome Center), Niseko Village, Annupuri; one suitcase + ski gear each; domestic Tour Desk #2 1F, international 2F tour desk; from ~US$37. New angle vs new-chitose-to-niseko-3-ways (that one compared train/drive/bus).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Niseko bus from the airport:",
+   "90 minutes after landing"
+  ]
+ },
+ "cover": {
+  "title": "Niseko bus from the airport:|[90 minutes after landing]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nk_tarmac.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nk_tarmac.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Niseko bus from the airport: ninety minutes after landing.",
+     "Niseko bus from the airport: 90 minutes after landing."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_land.mp4"
+    ],
+    [
+     "nk_c_chuo.jpg"
+    ],
+    [
+     "nk_busstop.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: leave a gap after you land.",
+     "One: leave a gap after you land."
+    ],
+    [
+     "From abroad, book a bus at least ninety minutes later. Domestic flight? Forty-five.",
+     "From abroad, book a bus at least 90 minutes later. Domestic flight? 45."
+    ],
+    [
+     "Miss it, and you may be moved to the next day, or pay for another way there.",
+     "Miss it, and you may be moved to the next day, or pay for another way there."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Leave a gap after you land",
+    "small": "90 min from abroad · 45 domestic"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nk_win.mp4"
+    ],
+    [
+     "nk_p31112561.jpg"
+    ],
+    [
+     "nk_c_welc.jpg"
+    ],
+    [
+     "nk_p2031689.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: about three hours to your hotel door.",
+     "Two: about three hours to your hotel door."
+    ],
+    [
+     "Snowfields, birch trees, then Mt Yotei out the window.",
+     "Snowfields, birch trees, then Mt Yotei out the window."
+    ],
+    [
+     "It stops at hotels in Hirafu, Hanazono, Niseko Village and Annupuri.",
+     "It stops at hotels in Hirafu, Hanazono, Niseko Village and Annupuri."
+    ],
+    [
+     "Bring one suitcase plus your ski gear.",
+     "Bring one suitcase plus your ski gear."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Three hours to your hotel door",
+    "small": "Hirafu · Hanazono · Village · Annupuri"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nk_p31416900.jpg"
+    ],
+    [
+     "nk_c_united.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Niseko winter guide.",
+     "Comment DM for our full Niseko winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Niseko bus from the airport: 90 minutes after landing ✈️🚌❄️\nHokkaido this winter\n\n1️⃣ Leave a gap after you land\nThe bus company asks for at least 90 minutes after an international landing and 45 after a domestic one (and 120 / 60 minutes before your flight home). Miss the bus and you may be moved to the next day, or pay for another way there. Domestic arrivals: Tour Desk #2 on the 1st floor. International: the tour desk on the 2nd floor.\n\n2️⃣ About three hours to your hotel door\nSnowfields, birch trees, then Mt Yotei out the window. The resort bus stops at hotels in Hirafu, Hanazono, Niseko Village and Annupuri. One suitcase plus ski gear each.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Niseko winter guide (a powder day from Sapporo, ski lessons, a snowshoe walk, free fireworks over the slopes).\n➕ Follow for more Hokkaido tips.\n\n🎥📷 Video clips and some photos: Pexels. Photos via Wikimedia Commons: Rsa (CC BY-SA 3.0), Excellent moniteur de ski (CC BY-SA 4.0), Alisterio1010 (CC BY-SA 4.0).\n\n#Niseko #Hokkaido #NewChitose #SkiJapan #JapanWinter"
+}

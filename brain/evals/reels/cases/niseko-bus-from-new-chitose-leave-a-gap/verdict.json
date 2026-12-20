@@ -1,0 +1,20 @@
+{
+ "slug": "niseko-bus-from-new-chitose-leave-a-gap",
+ "spec": "reel/specs/niseko-bus-from-new-chitose-leave-a-gap.json",
+ "video": "reel/out/niseko-bus-from-new-chitose-leave-a-gap.mp4",
+ "why_in_set": "Booking-page round 21 Dec: NISEKOTOURS resort bus from New Chitose (BK06)",
+ "judge": {
+  "J1 visuals match each sentence (wing on a snowy tarmac, snowy airport fence, Hokkaido bus in snow, snowy bus stop at night, snowfields from a window, Mt Yotei street, Hirafu Welcome Center, snowy Niseko village, Yotei, Niseko aerial)": {
+   "pass": true,
+   "why": "bus photo is a Hokkaido Chuo bus on another route (generic bus); airport clips generic snowy airport"
+  },
+  "J2 facts from the page (niseko-winter-tours-and-transfers-to-book, checked 20 Dec 2026)": {
+   "pass": true,
+   "why": "45/90 min connection, moved to next day or pay another way, ~3 h, birch/snowfields/Yotei, Hirafu/Hanazono/Niseko Village/Annupuri, one suitcase + ski gear"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "distant people only at the Welcome Center"
+  }
+ }
+}

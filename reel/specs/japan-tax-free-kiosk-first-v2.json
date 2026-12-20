@@ -1,0 +1,170 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_tokyostroll.mp3",
+ "slug": "japan-tax-free-kiosk-first-v2",
+ "format": "recut",
+ "viral": true,
+ "test": "payoff1s",
+ "payoff1s": true,
+ "recut_of": "japan-tax-free-pay-full-price-now",
+ "keyword": "TAXREFUND",
+ "guide": "japan-tax-free-refund-at-the-airport",
+ "hook_type": "PAYOFF FIRST (the rule) → 2 POINTS",
+ "opening_type": "the rule on screen over the airport kiosks",
+ "series": "Japan trip basics",
+ "emph": [
+  "kiosk",
+  "passport",
+  "full price",
+  "¥5,000",
+  "receipt"
+ ],
+ "pronounce": [
+  "Japan"
+ ],
+ "promise": "Recut (PLAYBOOK 'NO DOUBLE HOOK TEXT' remake under payoff-first) of japan-tax-free-pay-full-price-now: new hook, new first clip, points in a new order. Facts re-checked 21 Dec 2026 on the Japan Tourism Agency page mlit.go.jp/kankocho/tax-free/page01_000001_00028.html: purchases from 1 Nov 2026 at the tax-inclusive price; refund after customs confirmation at departure, within 90 days; passport at a kiosk/electronic terminal with all tax-free goods in your possession, so not after checking baggage, and checked baggage can't be retrieved; green = done, red = customs inspection; per receipt: one item missing = nothing on that receipt; consumed food/drinks = no refund; ¥5,000+ excluding tax per day at the same store.",
+ "hook": {
+  "tag": "JAPAN TRIP BASICS",
+  "lines": [
+   "Japan tax-free:",
+   "kiosk before you check bags"
+  ]
+ },
+ "cover": {
+  "title": "Japan tax-free:|[kiosk before you check bags]",
+  "category": "JAPAN TRIP BASICS",
+  "color": "sun",
+  "clip": "tf_selfci.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tf_selfci.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan tax-free: do the kiosk before you check bags.",
+     "Japan tax-free: do the kiosk before you check bags."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tf_kiosk.mp4"
+    ],
+    [
+     "tf_pass.mp4"
+    ],
+    [
+     "tf_belt.mp4"
+    ],
+    [
+     "tf_checkin.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: kiosk first, then check in.",
+     "One: kiosk first, then check in."
+    ],
+    [
+     "Scan your passport with every tax-free item next to you.",
+     "Scan your passport with every tax-free item next to you."
+    ],
+    [
+     "A checked bag can't come back out for this.",
+     "A checked bag can't come back out for this."
+    ],
+    [
+     "Green means done. Red means customs wants a look.",
+     "Green means done. Red means customs wants a look."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Kiosk first, then check in",
+    "small": "passport + all your shopping"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tf_tokyo.mp4"
+    ],
+    [
+     "tf_namba.mp4"
+    ],
+    [
+     "tf_bags.mp4"
+    ],
+    [
+     "tf_ameyoko.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: you pay full price in the shop now.",
+     "Two: you pay full price in the shop now."
+    ],
+    [
+     "Since November, the tax comes back when you leave, after the customs check.",
+     "Since November, the tax comes back when you leave, after the customs check."
+    ],
+    [
+     "Still five thousand yen before tax, same shop, same day.",
+     "Still ¥5,000 before tax, same shop, same day."
+    ],
+    [
+     "Ate one snack from a receipt? Nothing on it counts.",
+     "Ate one snack from a receipt? Nothing on it counts."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Full price in the shop",
+    "small": "tax back when you leave"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tf_esc.mp4"
+    ],
+    [
+     "tf_ginza.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to whoever's doing the shopping.",
+     "Send this to whoever's doing the shopping."
+    ],
+    [
+     "Comment D M for our full tax-free guide.",
+     "Comment DM for our full tax-free guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan tax-free: do the kiosk BEFORE you check your bags 🛍️✈️\nJapan trip basics\n\n1️⃣ Kiosk first, then check in\nAt the airport, scan your passport at the tax-free kiosk with every tax-free item next to you. A checked bag can't come back out for this. Green = done. Red = customs wants to see your shopping.\n\n2️⃣ You pay full price in the shop now\nSince 1 November 2026 you pay the tax-inclusive price and the tax comes back when you leave, after the customs check (within 90 days of buying). Still at least ¥5,000 before tax, in one shop, on one day. If one item from a receipt is missing or eaten (yes, snacks too), nothing on that receipt counts.\n\n📤 Send this to whoever's doing the shopping.\n💬 Comment DM and we'll send you our full tax-free guide (how the money comes back, the fees, where the kiosks are, and 4 ways to lose the refund).\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels (airport clips are not all in Japan).\n\n#JapanTravel #TaxFree #JapanShopping #TokyoTravel #JapanTips"
+}

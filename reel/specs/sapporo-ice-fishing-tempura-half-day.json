@@ -1,0 +1,168 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_petals.mp3",
+ "slug": "sapporo-ice-fishing-tempura-half-day",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "SAPPOROSNOW",
+ "guide": "sapporo-winter-activities-to-book",
+ "payoff1s": true,
+ "hook_type": "PAYOFF → 2 POINTS",
+ "opening_type": "the payoff (a line pulled up through the ice)",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "tempura",
+  "two and a half hours",
+  "8:30",
+  "gloves"
+ ],
+ "pronounce": [
+  "Shinotsu",
+  "Sapporo"
+ ],
+ "promise": "Booking-page round (BK04 sapporo-winter-activities-to-book, SAPPOROSNOW, DM = ice fishing tour dpLazXVx). Facts from the page (checked 20 Dec 2026): Lake Shinotsu, frozen, NE of Sapporo; wakasagi (small silvery smelt) one, two, five at a time if lucky; guide fries catch as tempura on the spot; taste of lamb udon + sip of sake; morning pick-up at your Sapporo hotel 8:30, back Sapporo Station ~13:00; afternoon from Sapporo Station 13:30; ~2.5 h on the ice; rods, bait, boots, cold-weather wear lent; bring winter gloves + tissues; book it unless you have a car; children from 3 pay adult price; can be cancelled in bad weather. Different angle from ice-fishing-from-sapporo-3-ways (that one compared 3 ways; this one = how the tour half day feels).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Catch your lunch",
+   "through the ice"
+  ]
+ },
+ "cover": {
+  "title": "Catch your lunch|[through the ice]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "if_catch2.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "if_catch2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Catch your lunch through the ice, near Sapporo.",
+     "Catch your lunch through the ice, near Sapporo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "if_drill.mp4"
+    ],
+    [
+     "c_smelt.jpg"
+    ],
+    [
+     "if_over.mp4"
+    ],
+    [
+     "if_string.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: half a day on a frozen lake.",
+     "One: half a day on a frozen lake."
+    ],
+    [
+     "A guide picks you up at your Sapporo hotel at eight thirty.",
+     "A guide picks you up at your Sapporo hotel at 8:30."
+    ],
+    [
+     "On Lake Shinotsu, you sit by a hole in the ice for about two and a half hours.",
+     "On Lake Shinotsu, you sit by a hole in the ice for about 2.5 hours."
+    ],
+    [
+     "Tiny silver smelt come up, sometimes five at a time.",
+     "Tiny silver smelt come up, sometimes five at a time."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Half a day on a frozen lake",
+    "small": "hotel pick-up 8:30 · ~2.5 h on the ice"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "if_temp.mp4"
+    ],
+    [
+     "if_fry.mp4"
+    ],
+    [
+     "if_gear.mp4"
+    ],
+    [
+     "c_tempura.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: your catch becomes tempura.",
+     "Two: your catch becomes tempura."
+    ],
+    [
+     "The guide fries it right there, crisp and hot in the cold.",
+     "The guide fries it right there, crisp and hot in the cold."
+    ],
+    [
+     "Rods, boots and warm clothes are lent, so just bring gloves.",
+     "Rods, boots and warm clothes are lent, so just bring gloves."
+    ],
+    [
+     "No car? Book the tour. It's the easy way there.",
+     "No car? Book the tour. It's the easy way there."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Your catch, fried as tempura",
+    "small": "gear lent · bring gloves"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "if_sapn.mp4"
+    ],
+    [
+     "ib_night.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo winter guide.",
+     "Comment DM for our full Sapporo winter guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Catch your lunch through the ice, near Sapporo 🎣❄️\nHokkaido this winter\n\n1️⃣ Half a day on a frozen lake\nA guide picks you up at your Sapporo hotel at 8:30 (or meet at Sapporo Station at 13:30 for the afternoon trip). On frozen Lake Shinotsu you sit by a hole in the ice for about 2.5 hours, waiting for the tug of tiny silver smelt: one, two, sometimes five at a time if you're lucky.\n\n2️⃣ Your catch becomes tempura\nThe guide fries it on the spot, crisp and hot in the cold, with a taste of lamb udon on the side. Rods, bait, boots and warm clothes are lent; bring winter gloves and tissues. No car? The tour is the easy way there. Kids from 3 can join, and bad weather can cancel it.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo winter activities guide (snowmobiles, a snowshoe walk on the coast, a powder day at Kiroro).\n➕ Follow for more Hokkaido tips.\n\n🎥 Video clips: Pexels (some show ice fishing in other countries). 📷 Photos via Wikimedia Commons: kkawamura (CC BY 4.0), shrk (CC BY 2.0).\n\n#Sapporo #Hokkaido #IceFishing #HokkaidoWinter #JapanWinter"
+}

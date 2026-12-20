@@ -176,12 +176,12 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] SEO · Kyoto · gion-kyoto-rules-where-to-walk · GION (+HANAMIKOJI) · page ✓ (14 Dec: private lanes ¥10,000 signs since Apr 2024, Hanamikoji open; Southern Gionmachi manner message; Gion Corner winter Tue–Fri 1 Dec–11 Mar 18:00/19:00 ¥5,500, maiko photo after, closed 26 Dec–4 Jan; Kennin-ji ¥800; Kagizen 4★+ (Okaru 3.8, Yorozuya 3.9 out); one more = Yasaka Shrine 24 h; 5 CC photos) · was: the photo rules and fines in the private lanes, best time to walk, Hanamikoji/Shirakawa route, where to eat · own line (no Gion page; "gion kyoto rules" / "gion at night" search)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
-- tokyo-winter-day-trips-to-book · TOKYOTRIPS · (20 Dec, BK01) · no Reel yet
-- osaka-kyoto-winter-day-trips-to-book · KANSAITRIPS · (20 Dec, BK02) · no Reel yet
-- hokkaido-winter-tours-to-book-beyond-sapporo · HOKKAIDOTOURS · (20 Dec, BK03) · no Reel yet
-- sapporo-winter-activities-to-book · SAPPOROSNOW · (20 Dec, BK04) · no Reel yet
-- mt-fuji-winter-day-tour-which-to-book · FUJITOUR · (20 Dec, BK05) · no Reel yet
-- niseko-winter-tours-and-transfers-to-book · NISEKOTOURS · (20 Dec, BK06) · no Reel yet
+- tokyo-winter-day-trips-to-book · TOKYOTRIPS · (20 Dec, BK01) · Reel 1: snow-monkeys-from-tokyo-tour-day (20 Dec)
+- osaka-kyoto-winter-day-trips-to-book · KANSAITRIPS · (20 Dec, BK02) · Reel 1: ine-amanohashidate-day-from-osaka (20 Dec)
+- hokkaido-winter-tours-to-book-beyond-sapporo · HOKKAIDOTOURS · (20 Dec, BK03) · Reel 1: hokkaido-icebreaker-sunset-ice-falls-night (21 Dec)
+- sapporo-winter-activities-to-book · SAPPOROSNOW · (20 Dec, BK04) · Reel 1: sapporo-ice-fishing-tempura-half-day (21 Dec)
+- mt-fuji-winter-day-tour-which-to-book · FUJITOUR · (20 Dec, BK05) · Reel 1: mt-fuji-pagoda-day-tour-from-tokyo (20 Dec)
+- niseko-winter-tours-and-transfers-to-book · NISEKOTOURS · (20 Dec, BK06) · Reel 1: niseko-bus-from-new-chitose-leave-a-gap (21 Dec)
 - gala-yuzawa-ski-day-trip-from-tokyo · GALA · (20 Dec 17:41 run, new, FOCUS Tokyo winter)
 - tokyo-station-coin-lockers · GRANSTA · (20 Dec 17:41 run, UPDATE 3x deeper)
 - shin-osaka-to-namba-station · SHINNAMBA · (19 Dec 17:41 run, UPDATE 3x deeper)

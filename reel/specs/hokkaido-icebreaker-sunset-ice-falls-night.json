@@ -1,0 +1,176 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_kyotoriver.mp3",
+ "slug": "hokkaido-icebreaker-sunset-ice-falls-night",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "HOKKAIDOTOURS",
+ "guide": "hokkaido-winter-tours-to-book-beyond-sapporo",
+ "test": "moretips",
+ "payoff1s": true,
+ "more": [
+  "2Two days: penguins in the snow, a night in Abashiri, the Aurora through the ice",
+  "3The Blue Pond lit up at night, and Ningle Terrace glowing in the forest",
+  "4Lake Shikotsu's ice festival, lit up after dark"
+ ],
+ "hook_type": "PAYOFF → 2 POINTS",
+ "opening_type": "the payoff (sunset over sea ice)",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "sunset",
+  "passport",
+  "blue and green",
+  "11 pm"
+ ],
+ "pronounce": [
+  "Mombetsu",
+  "Sounkyo",
+  "Garinko",
+  "Sapporo"
+ ],
+ "promise": "Booking-page round (BK03 hokkaido-winter-tours-to-book-beyond-sapporo, HOKKAIDOTOURS, DM = Garinko + Sounkyo tour CDMZs6hR). Facts from the page (checked 20 Dec 2026): Garinko Go III at Mombetsu, one-hour cruise at 16:30, hull grinds the ice, eagles/seals some days, sunset; drift ice most common late Jan–early Mar, never promised; passport needed to board; Sounkyo ice festival 40 min from 19:30, lit blues/greens/orange, festival 23 Jan–7 Mar 2027; meet ANA Crowne Plaza 10:20, back Sapporo Station N exit 22:30–23:00; tour because Mombetsu and Sounkyo aren't joined by buses in one evening. Placed far from sounkyo-ice-festival-tour-or-diy (already posted); this one leads with the icebreaker experience.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "An icebreaker at sunset,",
+   "then ice falls at night"
+  ]
+ },
+ "cover": {
+  "title": "An icebreaker at sunset,|[then ice falls at night]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ib_sun1.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ib_sun1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "An icebreaker at sunset, then ice falls at night.",
+     "An icebreaker at sunset, then ice falls at night."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "c_g2out.jpg"
+    ],
+    [
+     "ib_drone.mp4"
+    ],
+    [
+     "c_ryuhyo.jpg"
+    ],
+    [
+     "c_g2asv.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the icebreaker, at sunset.",
+     "One: the icebreaker, at sunset."
+    ],
+    [
+     "At Mombetsu, the ship grinds a path through the sea ice for an hour.",
+     "At Mombetsu, the ship grinds a path through the sea ice for an hour."
+    ],
+    [
+     "Drift ice is likeliest from late January, but never promised.",
+     "Drift ice is likeliest from late January, but never promised."
+    ],
+    [
+     "Bring your passport: you can't board without it.",
+     "Bring your passport: you can't board without it."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "An icebreaker at sunset",
+    "small": "1-hour cruise at 16:30 · passport"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ib_fall1.mp4"
+    ],
+    [
+     "c_skfest.jpg"
+    ],
+    [
+     "ib_brk2.mp4"
+    ],
+    [
+     "ib_night.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: then ice falls, lit up at night.",
+     "Two: then ice falls, lit up at night."
+    ],
+    [
+     "At Sounkyo, you walk through towers of ice glowing blue and green.",
+     "At Sounkyo, you walk through towers of ice glowing blue and green."
+    ],
+    [
+     "Buses don't link the two in one evening, so this is a tour day.",
+     "Buses don't link the two in one evening, so this is a tour day."
+    ],
+    [
+     "Meet at ten twenty, back in Sapporo around eleven p.m.",
+     "Meet at 10:20, back in Sapporo around 11 pm."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "2",
+    "title": "Then ice falls, lit at night",
+    "small": "from late Jan · back ~11 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ib_sun2.mp4"
+    ],
+    [
+     "ib_shore.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three more Hokkaido winter tours in our full guide.",
+     "Three more Hokkaido winter tours in our full guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "An icebreaker at sunset, then ice falls at night ❄️🚢\nHokkaido this winter\n\n1️⃣ The icebreaker, at sunset\nAt Mombetsu on the Sea of Okhotsk, the Garinko icebreaker grinds a path through the sea ice on a one-hour cruise at 16:30. Some days sea eagles and seals turn up. Drift ice is most common from late January to early March, and never promised. Bring your passport (or its number): you can't board without it. Lunch isn't included.\n\n2️⃣ Then the Sounkyo ice falls, lit at night\nThe coach climbs to Sounkyo, where the Ice Waterfall Festival (23 Jan–7 Mar 2027) turns the gorge into towers and tunnels of ice lit blue, green and orange. Buses don't link Mombetsu and Sounkyo in one evening, so this is a tour day: meet at 10:20 in Sapporo, back around 22:30–23:00.\n\n📤 Send this to whoever you're going with.\n💬 3 more Hokkaido winter tours in our full guide (penguins + the Abashiri icebreaker, the Blue Pond lit up, Lake Shikotsu's ice festival). Comment DM and we'll send it.\n\n🎥 Video clips: Pexels (sea ice and icebreaker clips are from other countries). 📷 Photos via Wikimedia Commons: hj695gz (CC BY 3.0), Muramasa (CC BY-SA 3.0), あごちくわ (CC BY-SA 3.0), Outside147 (CC BY-SA 3.0).\n\n#Hokkaido #Sounkyo #DriftIce #HokkaidoWinter #JapanWinter"
+}
