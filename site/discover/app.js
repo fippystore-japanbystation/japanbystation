@@ -831,7 +831,7 @@ function regionHub(slug) {
   const by = k => gsAll.filter(([s, g]) => g.k === k).map(([s]) => s);
   const day = withImg(D.places.filter(p => p.tags.includes("daytrip") || isDay(p)));
   const S = [["first", "First time"], ["areas", "Areas"], ["season", "This season"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food experiences"], ["stay", "Stay"], ["move", "Getting around"]];
-  V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(gimg(r.heroG))}" alt=""><div class="hubin"><span class="kick">Destination · Beta</span><h1>${esc(r.name)}</h1><div class="hs">${gsAll.length} guides · ${D.places.length} places on the map</div></div></div>
+  V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(gimg(r.heroG))}" alt=""><div class="hubin"><span class="kick">Destination</span><h1>${esc(r.name)}</h1><div class="hs">${gsAll.length} guides · ${D.places.length} places on the map</div></div></div>
   <div class="chips">${S.map(([a, n]) => `<button onclick="document.getElementById('${a}').scrollIntoView({behavior:'smooth'})">${n}</button>`).join("")}<a href="#/map">${SV(IC.map, 14)} Map</a></div>
   <section class="sec" id="first"><div class="sh2"><h2>First time in ${esc(r.name)}</h2><p class="sub">Start with these.</p></div><div class="glist">${r.first.filter(s => D.guides[s]).map(s => glink(s)).join("")}</div></section>
   <section class="sec" id="areas"><div class="sh2"><h2>Just arrived?</h2><p class="sub">Breakfast nearby, what's walkable, what's closed today.</p></div>${row(Object.entries(HUBS).map(([k, H]) => `<a class="tile dcard" href="#/dest/${k}"><img src="${esc(pimg(H.hero, H.heroG))}" alt=""><span>${H.city}<small>${D.places.filter(p => p.area === H.city).length} places</small></span></a>`).join(""), "tiles")}</section>

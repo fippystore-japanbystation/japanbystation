@@ -19,7 +19,7 @@ def nav(active):
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
     # Ling 20 Dec 17:57: Discover Japan + the Shopping guide are the main ways in; cities and All guides move to the side (smaller, after a divider)
     def b(k,u,n): return f'<a class="nav-sec" href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
-    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Japan <small class="nd-b">Beta</small></a>'
+    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Japan</a>'
     links+='<a href="/shopping-guide/branded-luxury/" class="nav-shop" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Shopping Guide <small class="ns-b">Free</small></a>'
     links+='<span class="nav-div" aria-hidden="true"></span>'+"".join(b("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=b("guides","guides.html","All guides")+b("stations","stations.html","Stations")   # How we check / About live in the footer (one nav row on desktop)
@@ -1059,7 +1059,7 @@ if len(_fe)>=3:
     _g0,_l0=_fe[0]
     # Ling 17 Dec 10:34: the home page must lead into Discover (until Discover becomes the home page itself)
     _disc=('<section class="wrap"><a class="disc-home" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
-           '<span class="dh-tag">New · Beta</span><b>Discover Japan</b><span class="dh-sub">Things to do in Hokkaido, Osaka and Tokyo: day trips, snow, onsen, rainy-day ideas and more. Save the ones you like and open the full guides.</span>'
+           '<span class="dh-tag">New</span><b>Discover Japan</b><span class="dh-sub">Things to do in Hokkaido, Osaka and Tokyo: day trips, snow, onsen, rainy-day ideas and more. Save the ones you like and open the full guides.</span>'
            '<span class="dh-btn">Open Discover →</span></a></section>'
            '<style>.disc-home{display:block;margin:6px 0 26px;padding:22px 22px 20px;border-radius:20px;text-decoration:none!important;color:#fff!important;'
            'background:radial-gradient(120% 90% at 85% 0%,rgba(255,255,255,.18),rgba(255,255,255,0) 55%),linear-gradient(135deg,#1f3b57 0%,#2f5f82 55%,#6f9cbd 100%);box-shadow:0 8px 24px rgba(31,59,87,.22)}'
@@ -2014,9 +2014,9 @@ for _f in os.listdir(OUT):
     continue  # 17 Dec launch: replaced by discover_preview.run (Discover Japan integration)
     if '<span class="kicker">Hokkaido' not in _t or "/discover/" in _t: continue
     _sl=_f[:-5]; _o=_t
-    _chip=f'<a href="/discover/" class="disc-chip" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'top\'}})}}catch(e){{}}">✨ Discover Hokkaido (Beta)</a>'
+    _chip=f'<a href="/discover/" class="disc-chip" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'top\'}})}}catch(e){{}}">✨ Discover Hokkaido</a>'
     _t=re.sub(r'(<p class="kr-lab">[^<]*</p><div class="kr-chips">)', lambda m: m.group(1)+_chip, _t, count=1)
-    _line=f'<p class="disc-line">New: <a href="/discover/" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'bottom\'}})}}catch(e){{}}">Discover Hokkaido (Beta)</a>: search places and food, save them and plan your days.</p>'
+    _line=f'<p class="disc-line">New: <a href="/discover/" onclick="try{{gtag(\'event\',\'discover_entry\',{{from:\'{_sl}\',pos:\'bottom\'}})}}catch(e){{}}">Discover Hokkaido</a>: search places and food, save them and plan your days.</p>'
     _t=re.sub(r'(<section class="more" aria-labelledby="h-more"><h2 id="h-more">[^<]*</h2>)', lambda m: m.group(1)+_line, _t, count=1)
     if _t!=_o:
         _t=_t.replace("</head>","<style>.disc-chip{background:#FFF4EA!important;border-color:#F3C9A5!important}.disc-line{margin:0 0 10px}</style></head>",1)
