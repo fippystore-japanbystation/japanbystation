@@ -1,0 +1,19 @@
+{
+ "_note": "Ling 20 Dec 21:38: Discover place pages carry the booking box themselves. place id -> guide slug whose booking line (data.json books) matches THIS place. Only real matches; never a loosely related product.",
+ "map": {
+  "owakudani": "hakone-freepass-ryokan-one-night",
+  "hakone-open-air-museum": "hakone-freepass-ryokan-one-night",
+  "hakone-yuryo": "hakone-freepass-ryokan-one-night",
+  "arashiyama-bamboo": "arashiyama-overnight-for-first-light",
+  "tenryuji": "arashiyama-overnight-for-first-light",
+  "okochi-sanso": "arashiyama-overnight-for-first-light",
+  "byodoin": "uji-noon-start-byodoin-or-matcha-first",
+  "fushimi-inari": "fushimi-inari-and-sake-district-which-order",
+  "kuromon": "osaka-local-markets",
+  "tenjinbashisuji": "osaka-local-markets",
+  "tsutenkaku": "osaka-winter-unique-things-to-book",
+  "castle-illuminage": "osaka-castle-inside-or-just-the-park",
+  "sky-xmas": "umeda-sky-building-from-osaka-station",
+  "shibuya-crossing": "shibuya-sky-tickets-sunset"
+ }
+}

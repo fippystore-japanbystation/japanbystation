@@ -182,7 +182,7 @@ const COL = id => COLS.find(c => c.id === id);
 const withImg = ps => ps.filter(p => p.img);
 
 // ---------- cards ----------
-const phImg = p => p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="" onerror="this.style.visibility='hidden'">` : `<div class="noimg" style="background:${TYCOL[p.ty]}">${SV(IC[p.ty], 30)}<small>No photo yet</small></div>`;
+const phImg = p => p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="" onerror="this.style.visibility='hidden'">` : `<div class="noimg" style="background:${TYCOL[p.ty]}">${SV(IC[p.ty], 30)}</div>`;   /* audit 20 Dec: no internal "No photo yet" text for visitors */
 function travelFact(p, from) { from = from || ORG(); const t = timeFrom(p, from); if (t) return ["From " + cityName(from), fmtMin(t[0]) + (p.walk ? " + walk" : "")]; if (p.t && from !== RC.hub) return ["From " + RC.city + " (not your base)", fmtMin(p.t)]; if (!p.ll) return ["Where", p.area]; const d = km(startLL(from), p.ll); return d <= 6 ? ["Straight line from " + cityName(from), fmtKm(d)] : ["Where", p.area] }
 function card(p, from, inMap, R) {
   const [tl, tv] = travelFact(p, from);
@@ -248,6 +248,7 @@ function home() {
   <div class="dots" id="dots">${stories.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>
   <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="What do you want to do in ${esc(RC.name)}?" aria-label="Search"><button>Search</button></form>
   ${sec("What do you feel like doing?", "", row(feel.map(c => tile(c)).join(""), "tiles") + `<div class="intent">${RC.intents.map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join("")}</div>`)}
+  ${reels.length ? sec("Seen on Instagram", "The places from our most-watched Reels.", row(reels.map(c => tile(c)).join(""), "tiles")) : ""}
   ${sec("Experiences worth travelling for", "Things you can only do here, checked in our guides.", worth.length ? row(worth.map(p => card(p, null, false, R)).join("")) : "")}
   ${sec("How much time do you have?", "We only call it a fit when our guides give the travel time.", `<div class="timechips">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div>`)}
   ${sec(R ? "What's on during your visit" : "What's happening soon", R ? "Events and seasonal things on your dates." : "Set your dates in My trip to see only what's on for you.", sev.length ? row(sev.map(p => card(p, null, false, R)).join("")) : "", sevAll.length > sev.length ? ["#/c/" + (COL("lights") ? "lights" : "snow-no-ski"), "See all"] : null)}
@@ -255,7 +256,6 @@ function home() {
    <div class="chips" id="stChips">${Object.entries(START).map(([k, n]) => `<button data-st="${k}">${SV(IC.pin, 14)} ${n}</button>`).join("")}<button data-st="other">Somewhere else</button></div>
    <div class="tabs" id="minTabs">${[30, 60, 120].map(m => `<button data-m="${m}">${m} min</button>`).join("")}</div><div id="stRes"></div></div></section>
   ${sec(RGN === "hokkaido" ? "Explore Hokkaido without a car" : "Beyond " + esc(RC.name), beyondC ? esc(beyondC.s) : "", beyond.length ? row(beyond.map(p => card(p, null, false, R)).join("")) : "", beyondC ? ["#/c/" + beyondC.id, "See all " + colPlaces(beyondC).length] : null)}
-  ${reels.length ? sec("Seen on Instagram", "The places from our most-watched Reels.", row(reels.map(c => tile(c)).join(""), "tiles")) : ""}
   ${sec("Travel essentials", "", `<div class="esslist">${ess.map(([k, t, n]) => `<a href="#/guides" data-e="${k}">${esc(t)}<small>${n} guides</small></a>`).join("")}</div>`, ["#/guides", "All " + esc(RC.name) + " guides"])}
   ${sv.length ? sec("Saved", "On this device.", row(sv.map(p => card(p)).join("")), ["#/saved", "All saved"]) : ""}
   ${recentBlock()}
@@ -401,7 +401,7 @@ function place(id) {
   ${(p.hl || []).length ? `<ul class="hl">${p.hl.map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
   ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
   <div id="pdeep" class="pdeep" data-id="${esc(id)}"></div>
-  <div id="pbook">${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.g], "Rather book it?", "place")}</div>
+  <div id="pbook">${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place")}</div>
   ${availBlock(p)}
   <div class="grp">Read it in our guides</div>
   ${G.start.length ? `<div class="sub2">Start here</div><div class="glist">${G.start.map(m => glink(...m)).join("")}</div>` : ""}
@@ -438,7 +438,7 @@ function deepLoad(p) {
     const ph = r.ph || [];
     const fig = x => x ? `<figure class="dph"><img src="${esc(x.u)}" alt="${esc(x.a || p.n)}" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>${esc(x.c || "")}</figcaption></figure>` : "";
     const sum = (r.sum || []).length ? `<h2 class="dh">About ${esc(p.n)}</h2><div class="dbody dsum"><p>${esc(r.sum[0])}</p>${fig(ph[0])}${r.sum.slice(1).map(t => `<p>${esc(t)}</p>`).join("")}</div>` : fig(ph[0]);
-    const bk = p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.g], "Rather book it?", "place_mid");
+    const bk = p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place_mid");
     const sb = document.getElementById("pbook"); if (bk && sb) sb.remove();
     el2.innerHTML = sum + part(r.about, "What it's like") + fig(ph[1]) + bk + part(r.how, "How to do it") + fig(ph[2]) +
       (r.about || r.how ? `<a class="dsrc" href="${gurl(src, (r.about || r.how).a)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${src}'})">Read the full guide: ${esc(shortT(src))} ${SV(IC.arrow, 13)}</a>` : "");
@@ -475,7 +475,7 @@ function exploreResults(o) {
   res.ok.sort(byT); res.tight.sort(byT); res.near.sort((a, b) => a[1] * 10 + vr(a[0]) - b[1] * 10 - vr(b[0])); res.unv.sort((a, b) => a[1] + vr(a[0]) - b[1] - vr(b[0]));
   return res;
 }
-const exSummary = o => ["From " + (o.from ? START[o.from] : RC.city), whenLabel(o.when), TL[o.time] || "Any length", HL[o.how] || "Any transport", o.area ? AREAS[o.area] : "", o.i.length ? o.i.length + " interests" : ""].filter(Boolean).join(" · ");
+const exSummary = o => ["From " + (o.from ? START[o.from] : RC.city), whenLabel(o.when), TL[o.time] || "Any length", HL[o.how] || "Any transport", o.area ? AREAS[o.area] : "", o.i.length ? o.i.length + (o.i.length === 1 ? " interest" : " interests") : ""].filter(Boolean).join(" · ");
 function explore() {
   const q = qs(); const o = exOpts(q); const view = q.get("v") || "cards", go = q.get("go");
   window.__set = (k, v) => { const n = qs(); if (v) n.set(k, v); else n.delete(k); if (k === "from" && v) setTrip({ st: v }); location.hash = "#/explore?" + n.toString() };
@@ -1230,6 +1230,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=16").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=17").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

@@ -6,6 +6,13 @@ SRC = "/home/claude/proto/site"; DST = sys.argv[1] if len(sys.argv) > 1 else "/h
 os.makedirs(DST, exist_ok=True)
 for f in ("app.js", "app.css", "data.json", "report.json", "content_report.json"): shutil.copy(os.path.join(SRC, f), os.path.join(DST, f))
 shutil.copytree(os.path.join(SRC, "img"), os.path.join(DST, "img"), dirs_exist_ok=True)
+# Ling 20 Dec 21:38: booking box straight on the place page when the place's own guide has none (place_books.json)
+import json as _j
+_pb=_j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"place_books.json")))["map"]
+_dp=os.path.join(DST,"data.json"); _D=_j.load(open(_dp)); _P=_D["places"]; _P=_P if isinstance(_P,list) else list(_P.values())
+for _p in _P:
+    if _p.get("id") in _pb and _pb[_p["id"]] in _D.get("books",{}): _p["bk"]=_pb[_p["id"]]
+_j.dump(_D,open(_dp,"w"),ensure_ascii=False,separators=(",",":"))
 import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pl_build.py")], check=True)   # 18 Dec: full write-ups
 shutil.copytree(os.path.join(SRC, "pl"), os.path.join(DST, "pl"), dirs_exist_ok=True)
 h = open(os.path.join(SRC, "index.html")).read()
