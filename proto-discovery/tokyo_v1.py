@@ -337,6 +337,34 @@ add("zojoji-setsubun", "Setsubun bean-throwing at Zojo-ji", "event", "Shiba", FB
     hl=["Wednesday 3 February 2027", "The 2026 event began at 12:20; 2027 times aren't out yet", "3 min from Onarimon Station, Exit A1", "Also at Senso-ji: 2026 throws around 12:00, 14:00 and 16:00"],
     av=A("event", open=[["2027-02-03", "2027-02-03"]], outside="closed", price="Free to watch", status="partial", checked="2026-12-17", src=FB, note="The 2027 times aren't published yet."), q="増上寺")
 
+# 20 Dec 2026 (daily Discover task, winter focus)
+HY = "hakone-private-onsen-which-booking"
+add("hakone-yuryo", "Hakone Yuryo (day onsen with private open-air baths)", "onsen", "Hakone-Yumoto", HY,
+    "A day onsen 3 minutes by free shuttle from Hakone-Yumoto: open-air baths, and 19 private open-air bath rooms you book to the minute.",
+    "Hakone Yuryo is a day-use hot spring near Hakone-Yumoto Station, reached by a free shuttle of about 3 minutes. Use the shared open-air baths, or book one of its 19 private open-air bath rooms, the surest way to get a private onsen in Hakone without staying at a ryokan that offers one. Eat fish and irori-hearth dishes at Irori Saryo Hachiri inside afterwards. On weekdays the last entry is 19:00, so it suits a train that reaches Yumoto by about 18:30.",
+    "2–3 hours", ["onsen", "daytrip", "winter", "relax", "romantic", "rainy"], al=["Hakone Yuryo", "Yuryo", "private onsen", "private open-air bath", "Hakone-Yumoto"],
+    t=87, tt="Romancecar Shinjuku → Hakone-Yumoto about 1 h 27, then the free shuttle (about 3 min)",
+    hl=["Private open-air bath room from ¥10,400 for two, 120 min, weekdays (smallest room, up to two people)", "Private rooms: booking opens one month ahead, closes 15:00 the day before; online with a card", "Weekdays closes 20:00, last entry 19:00; weekends and holidays 21:00, last entry 20:00", "Weekday adult entry about ¥1,700–1,800", "Irori Saryo Hachiri inside: weekdays 11:30–20:00 (last order 19:00)"],
+    av=A(hours="Weekdays to 20:00 (last entry 19:00) · weekends and holidays to 21:00", price="About ¥1,700–1,800 (weekday adult)", reserve="recommended", rnote="Private bath rooms: book online from one month before, by 15:00 the day before.", status="partial", checked="2026-11-24", src=HY, note="Opening time isn't in our guide."),
+    q="箱根湯寮", img=("https://images.pexels.com/photos/31252455/pexels-photo-31252455.jpeg?auto=compress&cs=tinysrgb&w=900", "Photo: Pexels"))
+HD = "hakone-ryokan-dinner-leave-tokyo"
+add("hakone-open-air-museum", "Hakone Open-Air Museum", "sight", "Hakone", HD,
+    "Sculpture outdoors in the Hakone mountains and a stained-glass tower, 2 minutes' walk from Chokoku-no-Mori, one stop before Gora.",
+    "Hakone's art stop: art and sculpture outdoors in the mountains, and a tower lined with coloured stained glass. It's a 2-minute walk from Chokoku-no-Mori Station, one stop before Gora on the Hakone Tozan Railway, so on the way to a Gora ryokan the detour costs no extra transport. Take the 10:00 Romancecar and you're there by about 12:16; leave by 16:50 to reach Gora at 17:03.",
+    "2–3 hours", ["art", "museum", "daytrip", "views", "photo"], al=["Hakone Open-Air Museum", "Open-Air Museum", "Chokoku-no-Mori", "stained-glass tower"],
+    t=136, tt="Romancecar Shinjuku 10:00 → Hakone-Yumoto 11:27, Tozan Railway to Chokoku-no-Mori 12:16", 
+    hl=["9:00–17:00 every day, last entry 16:30", "Adults ¥2,000 at the door, ¥1,800 online", "2 min on foot from Chokoku-no-Mori Station; Gora is one stop on (2 min, ¥160)", "Free ¥100-coin lockers at the entrance (coin back)", "Not for heavy rain: much of it is outdoors"],
+    av=A(hours="9:00–17:00 (last entry 16:30)", price="¥2,000 (¥1,800 online)", status="verified", checked="2026-11-24", src=HD), q="彫刻の森美術館")
+TJ = "tokyo-in-january-2027"
+add("tokyo-national-museum", "Tokyo National Museum", "sight", "Ueno", TJ,
+    "The big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.",
+    "The Tokyo National Museum sits at the top of Ueno Park; allow two hours for the main building's collection. It's our first rainy-day swap in Tokyo, and 10 minutes' walk from JR Ueno's Park Exit, free if you're under 18 or over 70, and open until 20:00 on Fridays and Saturdays, handy when it's dark by five. It's also one of the few big sights open on New Year's Day, with New Year events.",
+    "2 hours", ["museum", "history", "culture", "rainy", "indoor", "kids", "newyear"], al=["Tokyo National Museum", "TNM", "Tohaku", "Hyokeikan"],
+    hl=["Collection ¥1,000; free under 18 and over 70", "9:30–17:00, Fridays and Saturdays to 20:00; closed Mondays", "1 Jan 2027: 12:00–20:00 for its New Year events", "Closed 4, 12, 18 and 25 January 2027", "No suitcases inside; bag check at the Main Gate; buy online, ticket queues can pass 30 min"],
+    av=A(closed=[["2027-01-04", "2027-01-04"], ["2027-01-12", "2027-01-12"], ["2027-01-18", "2027-01-18"], ["2027-01-25", "2027-01-25"]], weekly=[[1, None, None]], hours="9:30–17:00 (Fri and Sat to 20:00)", price="¥1,000 (under 18 free)", status="verified", checked="2026-12-16", src=TJ,
+         note="Year-end closing dates aren't in our guide; it reopens on 1 January.", events=[E("New Year opening", "2027-01-01", "2027-01-01", "12:00–20:00"), E("FINAL FANTASY 40th Anniversary Exhibition (Hyokeikan, separate ticket)", "2027-01-08", "2027-04-04")]),
+    q="東京国立博物館")
+
 for sid, n, area, g, why, al, q in [
     ("tokyo-station", "Tokyo Station", "Tokyo Station", "tokyo-station-which-exit", "Which exit to use, lockers and food: our Tokyo Station guide.", ["Tokyo Station", "Marunouchi", "Yaesu"], "東京駅"),
     ("shinjuku-station", "Shinjuku Station", "Shinjuku", "shinjuku-station-which-exit", "Which exit to use, lockers and food: our Shinjuku Station guide.", ["Shinjuku Station", "Shinjuku"], "新宿駅"),

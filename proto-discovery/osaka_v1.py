@@ -305,6 +305,36 @@ add("arima-onsen", "Arima Onsen (Kin no Yu and ryokan day plans)", "onsen", "Ari
     hl=["Kin no Yu: 8:00–22:00 (last entry 21:30), ¥650 weekdays / ¥800 weekends, holidays and New Year", "Kin no Yu closed 2nd and 4th Tuesdays and 1 Jan", "Gin no Yu: 9:00–21:00, ¥550 / ¥700, closed 1st and 3rd Tuesdays and 1 Jan; both baths ¥1,200", "Hyoe Koyokaku day plan ¥7,920 per person (2 at a table): lunch + baths 11:30–16:00, book by 15:00 the day before", "Last direct bus back to Umeda around 17:33 on weekdays; trains run later"],
     av=A(closed=[["2027-01-01", "2027-01-01"]], hours="Kin no Yu 8:00–22:00 (last entry 21:30)", price="Kin no Yu ¥650 (weekends ¥800)", status="verified", checked="2026-12-09", src=AO, note="Kin no Yu is closed on the 2nd and 4th Tuesdays, Gin no Yu on the 1st and 3rd."), q="金の湯")
 
+# 20 Dec 2026 (daily Discover task, winter focus)
+ND = "nara-deer-rules-crackers-bowing"
+add("nara-deer", "Nara Park deer (and the winter deer call)", "nature", "Nara", ND,
+    "1,687 wild deer that bow for a ¥200 cracker, 41 minutes from Namba; on set winter mornings a keeper's horn calls them out of the woods.",
+    "Nara Park's sika deer are wild, protected animals, not a petting zoo. Buy one ¥200 pack of shika senbei in the park, put your bag and map away, and hand the crackers over one at a time the moment a deer bows; then show your empty hands and walk on. Winter falls outside the rut and the fawn season, so it's a calmer time for a first visit. On set winter mornings at 10:00 a keeper plays a horn on the Tobihino meadow and the deer come running out of the woods for acorns: free, about 20 minutes, no booking.",
+    "Half day", ["animals", "nature", "daytrip", "kids", "free", "winter", "photo"], al=["Nara Park", "Nara deer", "shika senbei", "deer crackers", "Tobihino", "shika-yose", "deer calling"],
+    t=41, tt="Kintetsu rapid express Osaka-Namba → Kintetsu-Nara about 41 min (¥680)",
+    hl=["Shika senbei ¥200 for 10, sold at stalls across the park; feed one at a time", "Free deer calling (shika-yose) at Tobihino, 10:00, about 20 min: 10, 11, 17, 31 Jan and 7, 11, 14, 21, 23, 28 Feb 2027", "The park is open 24 hours; Todai-ji's Great Buddha Hall 8:00–17:00 Nov–Mar, ¥800, cash only", "From Kintetsu-Nara: Kofukuji about 5 min, Todai-ji about 15 min, Kasuga Taisha about 25 min on foot", "Winter nights: Wakakusa Yamayaki 23 Jan, 3,000 lanterns at Kasuga Taisha 3 Feb"],
+    av=A(price="Free (crackers ¥200)", status="verified", checked="2026-12-02", src=ND, note="Deer calling goes ahead in rain, not in storms.",
+         events=[E("Wakakusa Yamayaki (hill burning)", "2027-01-23", "2027-01-23", "Fireworks 18:15, hill lit 18:30"), E("Setsubun Mantoro, 3,000 lanterns at Kasuga Taisha", "2027-02-03", "2027-02-03", "From 18:00"), E("Nara Rurie blue light-up", "2027-02-08", "2027-02-14")]),
+    q="奈良公園", img=("https://images.pexels.com/photos/30251265/pexels-photo-30251265.jpeg?auto=compress&cs=tinysrgb&w=900", "hero:nara-deer-rules-crackers-bowing"))
+RK = "osaka-winter-drives-kobe-omihachiman-nara"
+add("rokko-snow", "Rokkosan Snow Park", "family", "Mount Rokko", RK,
+    "Real snow about an hour from Osaka: gentle slopes and a separate snow-play area for sledding and snowmen, 5 Dec – 7 Mar.",
+    "Rokkosan Snow Park on Mount Rokko above Kobe has two gentle ski slopes and a separate snow-play area, so children and first-timers can sled and build a snowman without skis. The snow is mostly machine-made, and a warm, wet spell can shut the ski slopes (it happened in mid-December 2026), so check the park's site, which posts the slopes and roads at about 8:30 each morning. Without a car, a day tour from Osaka does the snow in the morning and Arima Onsen's hot springs after.",
+    "Half day", ["snowplay", "kids", "winter", "daytrip", "nature"], al=["Rokkosan Snow Park", "Rokko Snow Park", "Mt Rokko Snow Park", "Mount Rokko snow"], season="5 Dec 2026 – 7 Mar 2027",
+    tt="By car about 1 h from Osaka Station (48 km, toll road); by public transport train, bus, cable car and another bus",
+    hl=["5 Dec 2026 – 7 Mar 2027", "Weekdays 9:00–17:00, weekends and holidays to 20:00", "Entry ¥2,800 from junior high age, ¥1,400 from age 3; sled rental ¥500", "Parking ¥1,500 a day, cash only; winter tyres or chains", "Day tour with Arima Onsen: 8:00–18:00, about 4½ h at the park, park entry extra"],
+    av=A(open=[["2026-12-05", "2027-03-07"]], outside="closed", hours="9:00–17:00 (weekends and holidays to 20:00)", price="¥2,800 (age 3+ ¥1,400)", status="verified", checked="2026-12-17", src=RK, note="Warm, wet weather can close the ski slopes; the sledding area may stay open with less snow."),
+    q="六甲山スノーパーク")
+NS = "nada-sake-two-breweries-after-lunch"
+add("nada-sake", "Nada sake brewery museums (Hakutsuru and Kiku-Masamune)", "experience", "Nada (Kobe)", NS,
+    "Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.",
+    "Nada, on the Hanshin line between Osaka and Kobe, is one of Japan's best-known sake districts. Start at the Hakutsuru Sake Brewery Museum in a Taisho-era brewery (entry stops at 16:00): the old brewing steps with real tools and short videos, then a few free sakes on the ground floor. Walk 10 minutes east to Kiku-Masamune, rebuilt with beams from its 1659 brewery, for unpasteurised nama-genshu or sake soft serve, then take the direct train home from Uozaki.",
+    "2–3 hours", ["experience", "food", "free", "rainy", "indoor", "daytrip", "culture"], al=["Nada", "Nada sake", "Hakutsuru", "Hakutsuru Sake Brewery Museum", "Kiku-Masamune", "Kobe Shushinkan", "Sumiyoshi"],
+    t=29, tt="Hanshin Osaka-umeda → Sumiyoshi 29 min (¥320, change at Nishinomiya); back from Uozaki direct 25 min (¥300)",
+    hl=["Both museums free, 9:30–16:30 (Hakutsuru last entry 16:00)", "Kiku-Masamune closed Tuesdays; Hakutsuru closed 28 Dec 2026 – 4 Jan 2027", "Be at Hanshin Sumiyoshi by 14:30 to fit both", "Kobe Shushinkan: free tasting 10:00–18:30; staff-led tour 16:30–17:30, ¥3,300, adults, book up to the same day", "No tasting if you're under 20 or driving"],
+    av=A(closed=[["2026-12-28", "2027-01-04"]], hours="9:30–16:30 (Hakutsuru last entry 16:00)", price="Free", status="verified", checked="2026-12-09", src=NS, note="Kiku-Masamune is closed on Tuesdays (Wednesday if Tuesday is a holiday); the closing dates shown are Hakutsuru's."),
+    q="白鶴酒造資料館", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/A_Hakutsuru_Sake_Brewery_Museum_exhibit.jpg/1280px-A_Hakutsuru_Sake_Brewery_Museum_exhibit.jpg", "Photo: hslo, CC BY-SA 2.0, via Wikimedia Commons"))
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-osaka", "Osaka Station / Umeda", "Umeda", "osaka-station-vs-umeda", "JR Osaka and the Umeda stations around it: the north hub for Kyoto, Kobe and the airport buses.", ["Osaka Station", "Umeda", "Osaka-umeda"], "大阪駅"),

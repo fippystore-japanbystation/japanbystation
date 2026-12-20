@@ -11,10 +11,10 @@
   "Ordinary restaurants": 56,
   "Stations & transport": 4,
   "TOTAL DISCOVERIES (no restaurants/stations)": 90,
-  "  \u00b7 on map (exact pin)": 75,
-  "  \u00b7 with photo": 61,
-  "  \u00b7 with Our Take": 44,
-  "  \u00b7 needs verification": 44
+  "  · on map (exact pin)": 75,
+  "  · with photo": 61,
+  "  · with Our Take": 44,
+  "  · needs verification": 44
  },
  "osaka": {
   "Sights & attractions": 15,
@@ -23,15 +23,15 @@
   "Experiences": 3,
   "Seasonal events": 11,
   "Hotels & stays": 0,
-  "Onsen & ryokan": 0,
+  "Onsen & ryokan": 1,
   "Food experiences": 3,
   "Ordinary restaurants": 96,
   "Stations & transport": 4,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 38,
-  "  \u00b7 on map (exact pin)": 36,
-  "  \u00b7 with photo": 28,
-  "  \u00b7 with Our Take": 0,
-  "  \u00b7 needs verification": 18
+  "TOTAL DISCOVERIES (no restaurants/stations)": 42,
+  "  · on map (exact pin)": 36,
+  "  · with photo": 28,
+  "  · with Our Take": 8,
+  "  · needs verification": 18
  },
  "tokyo": {
   "Sights & attractions": 12,
@@ -40,15 +40,15 @@
   "Experiences": 3,
   "Seasonal events": 11,
   "Hotels & stays": 0,
-  "Onsen & ryokan": 0,
+  "Onsen & ryokan": 1,
   "Food experiences": 8,
   "Ordinary restaurants": 101,
   "Stations & transport": 6,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 47,
-  "  \u00b7 on map (exact pin)": 45,
-  "  \u00b7 with photo": 45,
-  "  \u00b7 with Our Take": 0,
-  "  \u00b7 needs verification": 13
+  "TOTAL DISCOVERIES (no restaurants/stations)": 52,
+  "  · on map (exact pin)": 45,
+  "  · with photo": 45,
+  "  · with Our Take": 8,
+  "  · needs verification": 15
  },
  "kyoto": {
   "Sights & attractions": 11,
@@ -61,10 +61,10 @@
   "Food experiences": 1,
   "Ordinary restaurants": 30,
   "Stations & transport": 3,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 28,
-  "  \u00b7 on map (exact pin)": 28,
-  "  \u00b7 with photo": 25,
-  "  \u00b7 with Our Take": 0,
-  "  \u00b7 needs verification": 6
+  "TOTAL DISCOVERIES (no restaurants/stations)": 29,
+  "  · on map (exact pin)": 28,
+  "  · with photo": 25,
+  "  · with Our Take": 0,
+  "  · needs verification": 6
  }
 }

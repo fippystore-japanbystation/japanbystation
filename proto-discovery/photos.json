@@ -1555,5 +1555,29 @@
    "a": "A snow monkey by the hot spring pool",
    "c": "Photo: Ashley98lee, CC BY 4.0, via Wikimedia Commons"
   }
+ ],
+ "nara-deer": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tobihino_20250829_171415.jpg/960px-Tobihino_20250829_171415.jpg",
+   "a": "Sika deer grazing on the Tobihino meadow in Nara Park",
+   "c": "Photo: Taufik, CC0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Nara%2C_Todai-ji_20140203.JPG/960px-Nara%2C_Todai-ji_20140203.JPG",
+   "a": "Todai-ji's Great Buddha Hall with snow on the roof",
+   "c": "Photo: Degueulasse, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "nada-sake": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Kikichoko.jpg/960px-Kikichoko.jpg",
+   "a": "A sake tasting cup with blue rings at a Nada brewery",
+   "c": "Photo: Hideyuki KAMON, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Shushinkan_sugitama.JPG/960px-Shushinkan_sugitama.JPG",
+   "a": "A ball of cedar leaves over the gate of Kobe Shushinkan brewery",
+   "c": "Photo: Mandm, CC0, via Wikimedia Commons"
+  }
  ]
 }

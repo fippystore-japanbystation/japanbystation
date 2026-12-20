@@ -37,6 +37,9 @@ XT = {
  "okurayama": "Ride a Chairlift Up an Olympic Ski Jump", "historical-village": "Ride a Horse Sleigh Through Old Hokkaido",
  "arima-onsen": "Soak in Arima's Rust-Brown Gold Spring", "snow-monkeys": "Watch Wild Monkeys Bathe in the Snow",
  "zojoji-setsubun": "Catch Lucky Beans Thrown by Sumo Wrestlers", "shigetsu": "Eat Zen Temple Food Inside Tenryu-ji",
+ "nara-deer": "Feed the Bowing Deer of Nara", "rokko-snow": "Sled on Real Snow an Hour from Osaka", "nada-sake": "Taste Sake in Two Free Brewery Museums",
+ "hakone-yuryo": "Book a Private Open-Air Onsen in Hakone", "hakone-open-air-museum": "Climb a Stained-Glass Tower in the Hakone Hills",
+ "tokyo-national-museum": "Spend a Rainy Afternoon at the Tokyo National Museum",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -46,6 +49,11 @@ FIX = {
  "snow-monkeys": dict(walk="35 min each way on a forest trail, often icy"),
  "zojoji-setsubun": dict(walk="3 min from Onarimon Exit A1"),
  "arima-onsen": dict(walk="Kin no Yu about 5 min from Arima Onsen Station"),
+ "nara-deer": dict(walk="Park about 5 min from Kintetsu-Nara (Todai-ji about 15 min)"),
+ "nada-sake": dict(walk="Hakutsuru about 5 min from Hanshin Sumiyoshi; 10 min between the two"),
+ "hakone-yuryo": dict(walk="Free shuttle about 3 min from Hakone-Yumoto Station"),
+ "hakone-open-air-museum": dict(walk="2 min from Chokoku-no-Mori Station"),
+ "tokyo-national-museum": dict(walk="About 10 min from JR Ueno (Park Exit)"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}

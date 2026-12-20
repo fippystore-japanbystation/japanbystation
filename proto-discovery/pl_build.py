@@ -107,7 +107,10 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "okurayama": ("sapporo-half-day-winter-ski-jump-sleigh-skiing", "h-jump", "h-plan"),
        "historical-village": ("sapporo-half-day-winter-ski-jump-sleigh-skiing", "h-sleigh", "h-plan"),
        "arima-onsen": ("arima-onsen-day-bath-or-overnight", "h-a", "h-go"),
-       "snow-monkeys": ("jigokudani-snow-monkeys-from-tokyo", "h-rules", "h-plan")}
+       "snow-monkeys": ("jigokudani-snow-monkeys-from-tokyo", "h-rules", "h-plan"),
+       # 20 Dec ("~" = keep only the part of that section about the place)
+       "tokyo-national-museum": ("tokyo-in-january-2027", "~h-do", "-"),
+       "nara-deer": ("nara-deer-rules-crackers-bowing", "h-yose", "h-rules")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}
@@ -115,7 +118,8 @@ def build(p):
     if p["id"] in SUM_ONLY: return None
     if p["id"] in OVR:
         g, a1, a2 = OVR[p["id"]]; S = {s["a"]: s for s in sections(g)}
-        out = {"about": {"g": g, "a": a1, "t": S[a1]["t"], "html": clean(S[a1]["html"], keep_fig=1)}}
+        fo = a1.startswith("~"); a1 = a1.lstrip("~")
+        out = {"about": {"g": g, "a": a1, "t": S[a1]["t"], "html": clean(focus(S[a1], names(p)) if fo else S[a1]["html"], keep_fig=1)}}
         if a2 in S: out["how"] = {"g": g, "a": a2, "t": S[a2]["t"], "html": clean(S[a2]["html"])}
         return out
     ns = names(p)

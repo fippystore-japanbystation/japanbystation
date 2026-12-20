@@ -7,6 +7,7 @@ from avail_def import A
 from osaka_v1 import OS
 from tokyo_v1 import TK
 from kyoto_v1 import KY
+from ourtake_rg import OT_RG   # 20 Dec: Our Take for Osaka and Tokyo
 
 def meta(s):
     return json.loads(re.search(r'<!--meta\s*(\{.*?\})\s*-->', open(f"{SITE}/{s}.html").read(), re.S).group(1))
@@ -27,7 +28,7 @@ def geocode(q):
 # region boxes to reject wrong geocodes
 BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5), "kyoto": (34.7, 35.8, 135.0, 136.1)}
 XIMG = {"snow-monkeys"}  # use the guide hero (its alt names the place differently)
-XBOX = {"snow-monkeys": (36.5, 37.0, 138.2, 138.7)}  # day trips outside the region box (19 Dec)
+XBOX = {"snow-monkeys": (36.5, 37.0, 138.2, 138.7), "nara-deer": (34.6, 34.8, 135.7, 136.0)}  # day trips outside the region box (19 Dec)
 def inbox(ll, r, pid=None):
     if not ll: return False
     a, b, c, d = XBOX.get(pid) or BOX[r]; return a <= ll[0] <= b and c <= ll[1] <= d
@@ -165,13 +166,14 @@ def build():
             if q["ty"] != "station" and q["id"] not in NOFIG:
                 f = fig_for(q, city)
                 if f: img, credit = f
+            if q.get("img"): img, credit = q["img"]   # 20 Dec: explicit photo from one of our guides (other city tag), credited there
             if not img and q["id"] in XIMG: img = hero_of(q["g"]); credit = "hero:" + q["g"]
             if not img and q["ty"] != "station":
                 d = meta(q["g"]); names = [q["n"].split(" (")[0]] + [a for a in q["al"] if len(a) > 4]
                 if d.get("hero") and any(re.search(r'\b' + re.escape(n) + r'\b', d.get("hero_alt", ""), re.I) for n in names):
                     img = hero_of(q["g"]); credit = "hero:" + q["g"]
             p = dict(id=q["id"], n=q["n"], al=q["al"], ty=q["ty"], area=q["area"], ll=ll, approx=bool(apx), approxnote=apx or "", why=q["why"], t=q["t"], tt=q["tt"], v=q["v"], car=q["car"], tags=q["tags"], st=None, season=q["season"],
-                     img=img, credit=credit, g=q["g"], mentions=gs, nment=nm, ot={}, hook=q["why"], ph=2 if img else 0, closed=[], av=q["av"], intro=q["intro"], hl=q["hl"], kind=q["av"]["kind"], new=True, region=region)
+                     img=img, credit=credit, g=q["g"], mentions=gs, nment=nm, ot=OT_RG.get(q["id"], {}), hook=q["why"], ph=2 if img else 0, closed=[], av=q["av"], intro=q["intro"], hl=q["hl"], kind=q["av"]["kind"], new=True, region=region)
             if q.get("months"): p["months"] = q["months"]
             if q["ty"] == "food" and not q.get("food"):
                 p["food"] = dict(ja="", cz=[c for c, rx in CZ if re.search(rx, (q["n"] + " " + q["why"]).lower())] or ["japanese"], cuisine="", dishes=q["why"], meals="ld", nbh=q["area"], where="", lo="", pay="", reserve="", fam="", chk=q["av"].get("checked", ""))
