@@ -1512,10 +1512,10 @@
   "title": "Luggage at Tokyo Station: Coin Lockers, Staffed Storage for Several Days, and the Quiet Lockers",
   "teaser": {
    "lines": [
-    "In short: Big case at Tokyo Station? Locker prices, why the large ones go first, a staffed counter that keeps bags up to 30 days, and the quiet lockers underground.",
-    "Quick look at what's inside: Big case at Tokyo Station? Locker prices, why the large ones go first, a staffed counter that keeps bags up to 30 days, and the quiet lockers underground.",
-    "The short version: Big case at Tokyo Station? Locker prices, why the large ones go first, a staffed counter that keeps bags up to 30 days, and the quiet lockers underground.",
-    "What's in it: Big case at Tokyo Station? Locker prices, why the large ones go first, a staffed counter that keeps bags up to 30 days, and the quiet lockers underground."
+    "In short: Only 40 of the 900+ lockers in Tokyo Station's main B1 room take a big suitcase. Where the others are, the ¥1,000-a-day counters (bookable from 21 Dec), and same-day hotel delivery.",
+    "Quick look at what's inside: Only 40 of the 900+ lockers in Tokyo Station's main B1 room take a big suitcase. Where the others are, the ¥1,000-a-day counters (bookable from 21 Dec), and same-day hotel delivery.",
+    "The short version: Only 40 of the 900+ lockers in Tokyo Station's main B1 room take a big suitcase. Where the others are, the ¥1,000-a-day counters (bookable from 21 Dec), and same-day hotel delivery.",
+    "What's in it: Only 40 of the 900+ lockers in Tokyo Station's main B1 room take a big suitcase. Where the others are, the ¥1,000-a-day counters (bookable from 21 Dec), and same-day hotel delivery."
    ]
   },
   "dm": {
@@ -9194,6 +9194,19 @@
    ],
    "url": "https://japanbystation.com/go/klook/japan-tax-free-refund-at-the-airport"
   }
+ },
+ "GALA": {
+  "url": "https://japanbystation.com/gala-yuzawa-ski-day-trip-from-tokyo",
+  "title": "Gala Yuzawa Day Trip from Tokyo: 71 Minutes by Shinkansen to a Ski Slope Above the Station",
+  "teaser": {
+   "lines": [
+    "In short: Tokyo Station to a ski slope in 71 minutes: the Shinkansen stops inside GALA Yuzawa's ski centre. Times, a full-day cost table and what non-skiers do.",
+    "Quick look at what's inside: Tokyo Station to a ski slope in 71 minutes: the Shinkansen stops inside GALA Yuzawa's ski centre. Times, a full-day cost table and what non-skiers do.",
+    "The short version: Tokyo Station to a ski slope in 71 minutes: the Shinkansen stops inside GALA Yuzawa's ski centre. Times, a full-day cost table and what non-skiers do.",
+    "What's in it: Tokyo Station to a ski slope in 71 minutes: the Shinkansen stops inside GALA Yuzawa's ski centre. Times, a full-day cost table and what non-skiers do."
+   ]
+  },
+  "region": "tokyo"
  },
  "KYOTODAYS": {
   "url": "https://japanbystation.com/how-many-days-in-kyoto-winter",
