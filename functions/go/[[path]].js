@@ -213,7 +213,9 @@ const MAP = {
 "klook/tokyo-winter-day-trips-to-book": "https://klook.tpx.lu/6AiFUnBd",
 "klook/tokyo-winter-day-trips-to-book-2": "https://klook.tpx.lu/JvSsmMdx",
 "klook/tokyo-winter-day-trips-to-book-3": "https://klook.tpx.lu/QWSt8hvG",
-"klook/osaka-kyoto-winter-day-trips-to-book": "https://klook.tpx.lu/xY1POObD"
+"klook/osaka-kyoto-winter-day-trips-to-book": "https://klook.tpx.lu/xY1POObD",
+"klook/niseko-winter-tours-and-transfers-to": "https://klook.tpx.lu/E2e8slpa",
+"klook/mt-fuji-winter-day-tour-which-to-book": "https://klook.tpx.lu/fQf24JRu"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
