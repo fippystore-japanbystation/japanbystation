@@ -1861,6 +1861,13 @@ _kw["PLANNER"]={"url":"https://japanbystation.com/plan/hokkaido-winter/","title"
   "Takes about a minute, and every stop links to our checked guide on japanbystation.com. We'd love to hear what you think: if something's missing or it helped your trip, reply here anytime.",
   "Pick your days, pace and food, and it builds your plan. More Hokkaido guides at japanbystation.com/hokkaido. Tell us how it went: any idea to make it better, or if it helped, just reply here."]}}
 for _a in ("HOKKAIDOPLAN","PLAN","TRIPPLAN"): _kw.setdefault(_a,_kw["PLANNER"])
+# Ling 20 Dec 13:02: shopping Reels ("Comment DM") send the shopping guide page; it offers the free 50-item PDF (no booking line).
+_kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/","title":"Things Cheaper in Japan",
+ "teaser":{"lines":[
+  "What's in it: luxury and designer pieces that cost less in Tokyo and Osaka than in the US, Japan price vs US price, and the free 50-item PDF.",
+  "Quick look at what's inside: which brands really are cheaper in Japan (and which aren't), the tax refund on top, and a free PDF with 50 of them.",
+  "What's in it: items from about $200 with both prices side by side, the brands that cost more in Japan, and how the tax refund works. Grab the free 50 there."]}}
+for _a in ("SHOP","CHEAPER","LUXURY","SHOPPINGGUIDE","THINGSCHEAPER"): _kw.setdefault(_a,_kw["SHOPPING"])
 # Ling 17 Dec 08:57: DM opens with one useful tip, then a direct link ("Here's the Otaru guide you asked for. My pick: …\nFull route from Sapporo: <link>")
 _picks=_json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"dm_picks.json")))
 for _k,(_sh,_pk,_lb2) in _picks.items():
