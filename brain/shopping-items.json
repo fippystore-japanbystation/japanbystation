@@ -1,5 +1,5 @@
 {
- "source": "site/shopping-guide/index.html (Ling's page, Dec 2026, official brand sites, US$1 = ¥161.50). Rows: brand, item, Japan price yen incl. tax, US retail price USD. Use ONLY these rows in shopping Reels until Ling sends the guide data.",
+ "source": "PRIMARY: free_guide_50 = the free PDF '50 Things Cheaper in Japan' Ling sent 20 Dec 13:38 (brand official sites, Dec 2026, US$1 = ¥161.50; save = US price minus Japan price in USD, before tax refund). Use these rows for shopping Reels so the Reel matches the free guide people receive. The older page arrays (low/duel/bigger/refund_examples) can differ slightly (e.g. Onitsuka Tiger US $535 on the page vs $495 in the PDF) — prefer free_guide_50.",
  "rate": 161.5,
  "low": [
   [
@@ -131,11 +131,413 @@
  },
  "used": {
   "shop-cheaper-in-japan-part-1": [
-   "Onitsuka Tiger",
-   "Bao Bao Hexagon Backpack",
-   "Celine Medium Card Holder",
-   "Louis Vuitton 6 Key Holder",
-   "Gucci Ophidia Small Tote"
+   "Maison Kitsuné x Kuro Faded Red Long Sleeve Tee",
+   "Onitsuka Tiger Mexico 66 Deluxe (Nippon Made, Goat Leather) Men's",
+   "Bao Bao Issey Miyake Lucent W Texture Shoulder Bag",
+   "Louis Vuitton Trio Messenger Shadow",
+   "Breitling Chronomat Automatic 36"
   ]
- }
+ },
+ "free_guide_50": [
+  {
+   "brand": "Bao Bao Issey Miyake",
+   "item": "Twinkle Card Case",
+   "jpy": 17600,
+   "usd": 210,
+   "save_usd": 101,
+   "save_pct": 48
+  },
+  {
+   "brand": "Ferragamo",
+   "item": "Vara Bow Ring (54 mm)",
+   "jpy": 30800,
+   "usd": 240,
+   "save_usd": 49,
+   "save_pct": 21
+  },
+  {
+   "brand": "Needles",
+   "item": "Track Crew Neck Shirt -Poly Smooth",
+   "jpy": 22000,
+   "usd": 290,
+   "save_usd": 154,
+   "save_pct": 53
+  },
+  {
+   "brand": "BAPE",
+   "item": "BAPE STA #1 Men's",
+   "jpy": 31900,
+   "usd": 325,
+   "save_usd": 127,
+   "save_pct": 39
+  },
+  {
+   "brand": "BAPE",
+   "item": "BAPE STA #7 M2 Men's",
+   "jpy": 35200,
+   "usd": 325,
+   "save_usd": 107,
+   "save_pct": 33
+  },
+  {
+   "brand": "Issey Miyake",
+   "item": "Men's Monthly Colors: December Top",
+   "jpy": 27500,
+   "usd": 350,
+   "save_usd": 180,
+   "save_pct": 51
+  },
+  {
+   "brand": "Louis Vuitton",
+   "item": "6 Key Holder",
+   "jpy": 45100,
+   "usd": 355,
+   "save_usd": 76,
+   "save_pct": 21
+  },
+  {
+   "brand": "Needles",
+   "item": "Track Jacket -Poly Smooth",
+   "jpy": 28600,
+   "usd": 375,
+   "save_usd": 198,
+   "save_pct": 53
+  },
+  {
+   "brand": "Maison Kitsuné",
+   "item": "Maison Kitsuné x Kuro Faded Red Long Sleeve Tee",
+   "jpy": 25300,
+   "usd": 390,
+   "save_usd": 233,
+   "save_pct": 60
+  },
+  {
+   "brand": "Mikimoto",
+   "item": "Akoya Ear Cuff, 6.5 mm, Silver",
+   "jpy": 38500,
+   "usd": 390,
+   "save_usd": 152,
+   "save_pct": 39
+  },
+  {
+   "brand": "Maison Kitsuné",
+   "item": "Maison Kitsuné x Kuro Faded Black Long Sleeve Tee",
+   "jpy": 27500,
+   "usd": 420,
+   "save_usd": 250,
+   "save_pct": 59
+  },
+  {
+   "brand": "Mikimoto",
+   "item": "PASSIONOIR Akoya Ear Cuff, 6 mm, Black Rhodium Silver",
+   "jpy": 38500,
+   "usd": 420,
+   "save_usd": 182,
+   "save_pct": 43
+  },
+  {
+   "brand": "Bao Bao Issey Miyake",
+   "item": "Lucent W Texture Shoulder Bag",
+   "jpy": 35200,
+   "usd": 435,
+   "save_usd": 217,
+   "save_pct": 50
+  },
+  {
+   "brand": "Yohji Yamamoto",
+   "item": "Y's x Fragment Hoodie",
+   "jpy": 37400,
+   "usd": 440,
+   "save_usd": 208,
+   "save_pct": 47
+  },
+  {
+   "brand": "Yohji Yamamoto",
+   "item": "Y's x Fragment Sweat Pants",
+   "jpy": 38500,
+   "usd": 450,
+   "save_usd": 212,
+   "save_pct": 47
+  },
+  {
+   "brand": "Burberry",
+   "item": "Knight Stamp Raffia-Effect Bucket Hat",
+   "jpy": 56980,
+   "usd": 450,
+   "save_usd": 97,
+   "save_pct": 22
+  },
+  {
+   "brand": "Chloé",
+   "item": "Alphabet Wallet, Shiny Leather",
+   "jpy": 59400,
+   "usd": 460,
+   "save_usd": 92,
+   "save_pct": 20
+  },
+  {
+   "brand": "Chloé",
+   "item": "The Iconic Thin Belt",
+   "jpy": 62700,
+   "usd": 475,
+   "save_usd": 87,
+   "save_pct": 18
+  },
+  {
+   "brand": "Burberry",
+   "item": "Exaggerated Check Wool Baseball Cap",
+   "jpy": 57200,
+   "usd": 480,
+   "save_usd": 126,
+   "save_pct": 26
+  },
+  {
+   "brand": "Bvlgari",
+   "item": "Serpenti Forever Fabric Charm Bracelet",
+   "jpy": 63800,
+   "usd": 490,
+   "save_usd": 95,
+   "save_pct": 19
+  },
+  {
+   "brand": "Onitsuka Tiger",
+   "item": "Mexico 66 Deluxe (Nippon Made, Goat Leather) Men's",
+   "jpy": 33000,
+   "usd": 495,
+   "save_usd": 291,
+   "save_pct": 59
+  },
+  {
+   "brand": "Onitsuka Tiger",
+   "item": "Mexico 66 Deluxe (Nippon Made) Women's",
+   "jpy": 33000,
+   "usd": 495,
+   "save_usd": 291,
+   "save_pct": 59
+  },
+  {
+   "brand": "Issey Miyake",
+   "item": "Men's Monthly Colors: December Shirt",
+   "jpy": 39600,
+   "usd": 495,
+   "save_usd": 250,
+   "save_pct": 50
+  },
+  {
+   "brand": "Miu Miu",
+   "item": "Runway Gradient Sunglasses",
+   "jpy": 67100,
+   "usd": 525,
+   "save_usd": 110,
+   "save_pct": 21
+  },
+  {
+   "brand": "Loewe",
+   "item": "Anagram Key Case in Pebble Grained Calfskin",
+   "jpy": 64900,
+   "usd": 550,
+   "save_usd": 148,
+   "save_pct": 27
+  },
+  {
+   "brand": "Gucci",
+   "item": "GG Marmont Belt",
+   "jpy": 72600,
+   "usd": 550,
+   "save_usd": 100,
+   "save_pct": 18
+  },
+  {
+   "brand": "Loewe",
+   "item": "Anagram Square Coin Cardholder in Pebble Grained Calfskin",
+   "jpy": 69300,
+   "usd": 590,
+   "save_usd": 161,
+   "save_pct": 27
+  },
+  {
+   "brand": "Miu Miu",
+   "item": "Wool and Cashmere Scarf",
+   "jpy": 89100,
+   "usd": 650,
+   "save_usd": 98,
+   "save_pct": 15
+  },
+  {
+   "brand": "Prada",
+   "item": "Saffiano Money Clip Wallet",
+   "jpy": 90200,
+   "usd": 725,
+   "save_usd": 166,
+   "save_pct": 23
+  },
+  {
+   "brand": "Prada",
+   "item": "Saffiano Wallet with Coin Purse",
+   "jpy": 99000,
+   "usd": 825,
+   "save_usd": 212,
+   "save_pct": 26
+  },
+  {
+   "brand": "Bvlgari",
+   "item": "Serpenti Forever Braided Calfskin Chain Bracelet",
+   "jpy": 106700,
+   "usd": 830,
+   "save_usd": 169,
+   "save_pct": 20
+  },
+  {
+   "brand": "Ferragamo",
+   "item": "New Vara Plate Ballet Flat",
+   "jpy": 121000,
+   "usd": 880,
+   "save_usd": 131,
+   "save_pct": 15
+  },
+  {
+   "brand": "Balmain",
+   "item": "Draped Asymmetrical Silk-Knit Sweater",
+   "jpy": 169400,
+   "usd": 1245,
+   "save_usd": 196,
+   "save_pct": 16
+  },
+  {
+   "brand": "Dior",
+   "item": "B30 Countdown Mesh Sneaker",
+   "jpy": 170000,
+   "usd": 1250,
+   "save_usd": 197,
+   "save_pct": 16
+  },
+  {
+   "brand": "Valentino",
+   "item": "VLogo Signature Chain Wallet",
+   "jpy": 172700,
+   "usd": 1350,
+   "save_usd": 281,
+   "save_pct": 21
+  },
+  {
+   "brand": "Balenciaga",
+   "item": "Men's 6XL Sneaker",
+   "jpy": 185900,
+   "usd": 1350,
+   "save_usd": 199,
+   "save_pct": 15
+  },
+  {
+   "brand": "Balmain",
+   "item": "Belted Gabardine Anthem Jacket",
+   "jpy": 187550,
+   "usd": 1395,
+   "save_usd": 234,
+   "save_pct": 17
+  },
+  {
+   "brand": "Valentino",
+   "item": "VLogo Mini, Jewel Logo",
+   "jpy": 193600,
+   "usd": 1490,
+   "save_usd": 291,
+   "save_pct": 20
+  },
+  {
+   "brand": "Kenzo",
+   "item": "Men's Working Bee Varsity Jacket",
+   "jpy": 250800,
+   "usd": 1815,
+   "save_usd": 262,
+   "save_pct": 14
+  },
+  {
+   "brand": "Balenciaga",
+   "item": "Alaska Fur High Boot",
+   "jpy": 273900,
+   "usd": 1990,
+   "save_usd": 294,
+   "save_pct": 15
+  },
+  {
+   "brand": "Dior",
+   "item": "Small Book Tote, Oblique Embroidery",
+   "jpy": 470000,
+   "usd": 3350,
+   "save_usd": 440,
+   "save_pct": 13
+  },
+  {
+   "brand": "Louis Vuitton",
+   "item": "Trio Messenger Shadow",
+   "jpy": 456500,
+   "usd": 3450,
+   "save_usd": 623,
+   "save_pct": 18
+  },
+  {
+   "brand": "Gucci",
+   "item": "Men's Leather Jacket with Horsebit",
+   "jpy": 1100000,
+   "usd": 7900,
+   "save_usd": 1089,
+   "save_pct": 14
+  },
+  {
+   "brand": "TAG Heuer",
+   "item": "Carrera Date 36 mm, steel and 18K 5N rose gold with diamonds",
+   "jpy": 1441000,
+   "usd": 10300,
+   "save_usd": 1377,
+   "save_pct": 13
+  },
+  {
+   "brand": "TAG Heuer",
+   "item": "Monaco Chronograph 39 mm, black DLC titanium",
+   "jpy": 1633500,
+   "usd": 11700,
+   "save_usd": 1585,
+   "save_pct": 14
+  },
+  {
+   "brand": "Breitling",
+   "item": "Premier B15 Duograph 42, steel on leather strap",
+   "jpy": 1562000,
+   "usd": 12450,
+   "save_usd": 2778,
+   "save_pct": 22
+  },
+  {
+   "brand": "Rolex",
+   "item": "Datejust 31, Oystersteel and yellow gold",
+   "jpy": 1943700,
+   "usd": 13100,
+   "save_usd": 1065,
+   "save_pct": 8
+  },
+  {
+   "brand": "Omega",
+   "item": "Seamaster Planet Ocean 6000M Ultra Deep 45.5 mm, O-",
+   "jpy": 2123000,
+   "usd": 14300,
+   "save_usd": 1154,
+   "save_pct": 8
+  },
+  {
+   "brand": "Omega",
+   "item": "De Ville Ladymatic 34 mm, steel and Sedna gold on leather strap",
+   "jpy": 2189000,
+   "usd": 14700,
+   "save_usd": 1146,
+   "save_pct": 8
+  },
+  {
+   "brand": "Breitling",
+   "item": "Chronomat Automatic 36, steel & 18k red gold on two-tone bracelet",
+   "jpy": 1771000,
+   "usd": 14900,
+   "save_usd": 3934,
+   "save_pct": 26
+  }
+ ]
 }

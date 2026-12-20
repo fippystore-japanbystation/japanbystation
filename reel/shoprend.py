@@ -7,7 +7,7 @@ import numpy as np, cv2, cairocffi as cairo
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 W, H, FPS = 1080, 1920, 30
-IMG = os.path.join(ROOT, "site", "shopping-guide", "img")
+IMG = os.path.join(ROOT, "site", "shopping-guide", "things-cheaper-in-japan", "img")
 YEL, WHITE, RED, GREEN, GREY = (1, .82, .25), (1, 1, 1), (.93, .29, .21), (.31, .78, .54), (.66, .62, .56)
 
 def ease(x): x = max(0., min(1., x)); return 1 - (1 - x) ** 3
@@ -145,11 +145,6 @@ def render(slug, stills=False):
             for ln, col, sz in [("5 things", WHITE, 150), ("way cheaper", YEL, 150), ("in Japan", WHITE, 150)]:
                 text(ctx, ln, W / 2, y + 40 * (1 - a), sz * (0.9 + .1 * a), col, anchor="c", stroke=16, alpha=a); y += 175
             text(ctx, "than in the US", W / 2, y + 10, 66, WHITE, "Bold", anchor="c", stroke=10, alpha=a)
-            g = (lt - .6) / .35
-            if g > 0:
-                ctx.save(); ctx.translate(W / 2, 1330); ctx.rotate(-.06); s = pop(g); ctx.scale(s, s)
-                rrect(ctx, -230, -58, 460, 100, 22); ctx.set_source_rgba(*RED, 1); ctx.fill()
-                text(ctx, "SAVE THIS", 0, 14, 56, WHITE, anchor="c"); ctx.restore()
         elif cid.startswith("k"):
             k = int(cid[1:]) - 1
             if k < len(items): draw_item(ctx, items[k], k + 1, len(items), lt, rate)
@@ -173,7 +168,8 @@ def render(slug, stills=False):
                 ctx.save(); ctx.translate(W / 2, 1290); s = pop(g); ctx.scale(s, s)
                 rrect(ctx, -330, -80, 660, 130, 30); ctx.set_source_rgba(*YEL, 1); ctx.fill()
                 text(ctx, "Comment DM", 0, 22, 80, (.1, .08, .05), anchor="c"); ctx.restore()
-                text(ctx, "for the FREE list of 50", W / 2, 1420, 54, WHITE, "Bold", anchor="c", stroke=10, alpha=min(1, g * 2))
+                text(ctx, "for our FREE guide:", W / 2, 1420, 54, WHITE, "Bold", anchor="c", stroke=10, alpha=min(1, g * 2))
+                text(ctx, "50 Things Cheaper in Japan", W / 2, 1495, 58, YEL, anchor="c", stroke=10, alpha=min(1, g * 2))
         if cid not in ("hook",): caption(ctx, tj["words"], t)
         surf.flush()
         buf = np.ndarray((H, W, 4), np.uint8, buffer=surf.get_data())

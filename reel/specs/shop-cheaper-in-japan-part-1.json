@@ -10,34 +10,34 @@
  },
  "items": [
   [
+   "Maison Kitsuné x Kuro",
+   "Faded Red Long Sleeve Tee",
+   25300,
+   390
+  ],
+  [
    "Onitsuka Tiger",
    "Mexico 66 Deluxe, Nippon Made",
    33000,
-   535
+   495
   ],
   [
-   "Issey Miyake",
-   "Bao Bao Hexagon Backpack",
-   143000,
-   1695
-  ],
-  [
-   "Celine",
-   "Medium Card Holder",
-   47300,
-   385
+   "Bao Bao Issey Miyake",
+   "Lucent W Texture Shoulder Bag",
+   35200,
+   435
   ],
   [
    "Louis Vuitton",
-   "6 Key Holder",
-   45100,
-   355
+   "Trio Messenger Shadow",
+   456500,
+   3450
   ],
   [
-   "Gucci",
-   "Ophidia Small Tote",
-   313500,
-   2500
+   "Breitling",
+   "Chronomat Automatic 36",
+   1771000,
+   14900
   ]
  ],
  "rate": 161.5,
@@ -55,12 +55,12 @@
    "id": "k1",
    "clauses": [
     [
-     "Onitsuka Tiger Mexico sixty-six.",
-     "Onitsuka Tiger Mexico 66."
+     "Maison Kitsuné's long sleeve tee with Kuro.",
+     "Maison Kitsuné's long sleeve tee with Kuro."
     ],
     [
-     "Five thirty-five in the US. About two hundred in Japan.",
-     "$535 in the US. About $204 in Japan."
+     "Three ninety in the US. About one fifty-seven in Japan.",
+     "$390 in the US. About $157 in Japan."
     ]
    ]
   },
@@ -68,12 +68,12 @@
    "id": "k2",
    "clauses": [
     [
-     "Issey Miyake's Bao Bao backpack.",
-     "Issey Miyake's Bao Bao backpack."
+     "Onitsuka Tiger Mexico sixty-six, made in Japan.",
+     "Onitsuka Tiger Mexico 66, made in Japan."
     ],
     [
-     "Sixteen ninety-five, or under nine hundred in Japan.",
-     "$1,695, or under $900 in Japan."
+     "Four ninety-five, or about two hundred.",
+     "$495, or about $204."
     ]
    ]
   },
@@ -81,8 +81,8 @@
    "id": "k3",
    "clauses": [
     [
-     "Celine card holder. Three eighty-five, or two ninety-three.",
-     "Celine card holder. $385, or $293."
+     "A Bao Bao shoulder bag. Four thirty-five, or two eighteen.",
+     "A Bao Bao shoulder bag. $435, or $218."
     ]
    ]
   },
@@ -90,8 +90,8 @@
    "id": "k4",
    "clauses": [
     [
-     "Louis Vuitton key holder. Three fifty-five, or two seventy-nine.",
-     "Louis Vuitton key holder. $355, or $279."
+     "Louis Vuitton's Trio Messenger. You keep over six hundred dollars.",
+     "Louis Vuitton's Trio Messenger. You keep over $600."
     ]
    ]
   },
@@ -99,17 +99,8 @@
    "id": "k5",
    "clauses": [
     [
-     "Gucci Ophidia tote. Twenty-five hundred, or about nineteen forty.",
-     "Gucci Ophidia tote. $2,500, or about $1,941."
-    ]
-   ]
-  },
-  {
-   "id": "refund",
-   "clauses": [
-    [
-     "And the tax refund gives you about nine percent back on top.",
-     "And the TAX REFUND gives you about 9% back on top."
+     "And a Breitling Chronomat. Almost four thousand dollars less.",
+     "And a Breitling Chronomat. Almost $4,000 less."
     ]
    ]
   },
@@ -117,13 +108,17 @@
    "id": "cta",
    "clauses": [
     [
-     "Comment D M, and we'll send you the free list of fifty.",
-     "Comment DM, and we'll send you the FREE list of 50."
+     "We put fifty of them in a free guide.",
+     "We put 50 of them in a FREE guide."
+    ],
+    [
+     "Comment D M, and we'll send it to you.",
+     "Comment DM, and we'll send it to you."
     ]
    ]
   }
  ],
  "work": "shop1",
- "caption": "5 things way cheaper in Japan than in the US 🛍️🇯🇵\n\nSave this before your Japan trip. Same item, two prices: each brand's own US and Japan websites, December 2026, at US$1 = ¥161.50. On top of that, Japan's tax refund gives visitors about 9% back.\n\nComment DM and we'll send you our free list of 50 things cheaper in Japan.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #taxfreejapan",
- "promise": "Shopping promo 1 (Ling 20 Dec): 5 items from the shopping guide page, US price vs Japan price, tax refund +9%, CTA free list of 50 (DM keyword SHOPPING)."
+ "caption": "5 things way cheaper in Japan than in the US 🛍️🇯🇵\n\nSame item, two prices, from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50).\n\nWe put 50 of them in a free guide: 50 Things Cheaper in Japan. Comment DM and we'll send you the link.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
+ "promise": "Shopping promo 1 (Ling 20 Dec, remade 13:4x: no 'save this', no tax-refund angle; push the page + 'DM for the 50 free guide'). Items from the free PDF."
 }
