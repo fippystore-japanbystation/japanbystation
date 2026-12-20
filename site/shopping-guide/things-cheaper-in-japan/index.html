@@ -427,7 +427,7 @@ footer p{margin:0 0 8px}
 
 <script>
 /* Gumroad links (Ling 20 Dec): placeholders until the listings are published, then set them here. */
-const FREE_GUIDE_URL="https://fippystore.gumroad.com/l/50-things-cheaper-in-japan", FULL_GUIDE_URL="";
+const FREE_GUIDE_URL="https://fippystore.gumroad.com/l/50-things-cheaper-in-japan", FULL_GUIDE_URL="https://fippystore.gumroad.com/l/1599-things-cheaper-in-japan";
 document.querySelectorAll("[data-cta]").forEach(a=>{const u=a.dataset.cta==="free"?FREE_GUIDE_URL:FULL_GUIDE_URL;if(u){a.href=u;a.target="_blank";a.rel="noopener"}
 a.addEventListener("click",()=>{try{gtag("event","shop_cta_click",{cta:a.dataset.cta,page:"things-cheaper-in-japan",live:u?1:0,transport_type:"beacon"})}catch(e){}})});
 document.querySelectorAll('a.btn.red[href="#free"]').forEach(a=>a.addEventListener("click",()=>{try{gtag("event","shop_free_jump",{transport_type:"beacon"})}catch(e){}}));
