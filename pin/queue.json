@@ -2462,5 +2462,101 @@
   "image_url": "https://japanbystation.com/pinimg/osakakyoto-1.jpg?v=3",
   "posted": true,
   "pin_id": "724516658861401356"
+ },
+ {
+  "id": "shopping-1",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Things cheaper in Japan: free list of 50 designer and luxury pieces",
+  "description": "Shopping in Japan? Lots of designer and luxury pieces cost less in Tokyo and Osaka than in the US, but not all of them. We checked 1,599 pieces one by one on each brand's own US and Japan websites so you don't have to. Download our free list of 50, with both prices, the saving and the model code for each piece. #JapanShopping #TokyoShopping #OsakaShopping #LuxuryShopping",
+  "alt_text": "A shopping street in Osaka with the title 50 Things Cheaper in Japan, a free download, 50 pieces, 26 brands, top saving $3,934.",
+  "image_url": "https://japanbystation.com/pinimg/shop-1.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-2",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Is designer cheaper in Japan? What saves the most vs US prices",
+  "description": "What's cheaper in Japan? Typical savings vs the US price from 1,599 designer pieces: Issey Miyake about 46% less, Yohji Yamamoto 42%, Onitsuka Tiger 39%, clothing overall 36%, Breitling 23%, Loewe 22%, Gucci 11%, Louis Vuitton 10%. All before the visitor tax refund. Get our free list of 50 pieces that really save. #JapanShopping #WhatToBuyInJapan #DesignerShopping #TokyoShopping",
+  "alt_text": "Bar chart ranking brands by typical saving in Japan vs the US, from Issey Miyake 46% to Louis Vuitton 10%.",
+  "image_url": "https://japanbystation.com/pinimg/shop-2.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-3",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Not everything is cheaper in Japan: luxury brands to check first",
+  "description": "Before you shop luxury in Japan: Chanel costs about 3–9% more than in the US, Van Cleef & Arpels about 4–7% more, Coach and Tumi came out pricier, and IWC, Montblanc and Max Mara are about the same. Make your list at home with both prices, go straight to the store, and show the staff the model code. #JapanShopping #LuxuryShopping #JapanTravelTips #GinzaShopping",
+  "alt_text": "List of luxury brands that cost more or the same in Japan, plus 3 shopping tips.",
+  "image_url": "https://japanbystation.com/pinimg/shop-3.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-4",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Japan shopping guide: free list of 50 or all 1,599 cheaper pieces",
+  "description": "Two Japan shopping guides: start with our free list of 50 designer pieces from about $200, with both prices, the saving and the model code. Want everything? The full edition has 1,599 pieces from 38 brands (clothing, bags, footwear, watches, wallets, jewelry, accessories) with Tokyo and Osaka stores for each brand. #JapanShopping #TokyoShopping #OsakaShopping #ShoppingGuide",
+  "alt_text": "Comparison of the free 50-piece guide and the full 1,599-piece edition with its categories.",
+  "image_url": "https://japanbystation.com/pinimg/shop-4.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-5",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Luxury watches are cheaper in Japan: Breitling, Grand Seiko, TAG Heuer",
+  "description": "Buying a luxury watch in Japan? Typical saving vs the US price: Breitling about 23% less, Grand Seiko 18%, TAG Heuer 12%, Omega and Rolex about 8%. In our free list every watch is over $1,000 less and the biggest saving is $3,934. Download the free list before your trip. #WatchShopping #JapanShopping #LuxuryWatches #TokyoShopping",
+  "alt_text": "Bar chart of typical watch savings in Japan vs the US by brand.",
+  "image_url": "https://japanbystation.com/pinimg/shop-5.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-6",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Japanese brands are cheapest in Japan: Issey Miyake, Yohji, Onitsuka Tiger",
+  "description": "Japanese labels save the most when you buy them in Japan. Typical saving vs the US price: Issey Miyake about 46% less, Yohji Yamamoto 42%, Onitsuka Tiger 39%. In our free list, Japanese designer tops and jackets are up to 53% less and made-in-Japan sneakers up to 59% less. #JapanShopping #IsseyMiyake #OnitsukaTiger #TokyoShopping",
+  "alt_text": "Bar chart of typical savings for Japanese brands bought in Japan.",
+  "image_url": "https://japanbystation.com/pinimg/shop-6.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-7",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "Designer bags and wallets in Japan: how much you save vs the US",
+  "description": "Designer bags and wallets in Japan: in our free list, a Japanese designer bag is up to 50% less than the US price, designer wallets up to 48%, card and key cases about 21–27%, and one luxury messenger bag $623 less. All before the visitor tax refund. Get the free list of 50 before you shop. #JapanShopping #DesignerBags #LuxuryShopping #OsakaShopping",
+  "alt_text": "Bar chart of savings on designer bags and wallets in Japan.",
+  "image_url": "https://japanbystation.com/pinimg/shop-7.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+ },
+ {
+  "id": "shopping-8",
+  "board": "japan-shopping-guide",
+  "board_id": "",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_pin",
+  "title": "5 things to know before you shop in Japan (designer and luxury)",
+  "description": "Shopping for designer pieces in Japan? 1) Make your list at home with both prices. 2) Japanese labels save the most, often 40–60%. 3) Some big luxury houses cost the same or more. 4) Show the staff the model code. 5) Go straight to Ginza or Shinsaibashi. We checked 1,599 pieces so you don't have to. #JapanShopping #JapanTravelTips #TokyoShopping #GinzaShopping",
+  "alt_text": "Checklist of 5 shopping tips for designer pieces in Japan.",
+  "image_url": "https://japanbystation.com/pinimg/shop-8.jpg?v=1",
+  "priority": "shopping",
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
  }
 ]
