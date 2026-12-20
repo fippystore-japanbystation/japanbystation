@@ -360,6 +360,7 @@ try: AFF={k:v for k,v in _json_aff.load(open(os.path.join(os.path.dirname(os.pat
 except Exception: AFF={}
 _KS=lambda q:"https://www.klook.com/en-US/search/result/?query="+q.replace(" ","%20")
 BOOK={
+ "osaka-kyoto-winter-day-trips-to-book.html":[("Amanohashidate + Ine boathouses day tour on Klook","From Osaka or Kyoto, 08:00 to about 18:00; pick a package with the lift and boat tickets if you don't want to buy them on the day.","https://www.klook.com/en-US/activity/146607-amanohashidate-funaya-ine-bay-beautiful-scenery-tour-osaka-kyoto/"),("Kinosaki Onsen crab lunch day on Klook","07:30 to 18:45 from Osaka, Kasumi crab course included; Japanese-speaking guide.","https://www.klook.com/en-US/activity/228410-osaka-kinosaki-onsen-full-day-tour-with-kasumi-crab-meal/"),("Himeji Castle + Arima Onsen + Mt Rokko tour on Klook","From Namba, 07:50 to 18:30; castle ticket not included, and the castle is closed 29-30 December.","https://www.klook.com/en-US/activity/94348-himeji-castle-arima-onse-mt-rokko-day-tour-osaka/"),("Nara + Uji day tour on Klook","Choose the English-guide package; Uji sightseeing or a hot spring in the afternoon.","https://www.klook.com/en-US/activity/89617-nara-uji-day-tour-osaka/")],   # 20 Dec BK02
  "japan-tax-free-refund-at-the-airport.html":[("Japan eSIM on Klook","Refund apps and Visit Japan Web need data in the departure lobby; an eSIM means you aren't hunting for Wi-Fi with a queue behind you.",_KS("japan esim")),("Narita airport transfers on Klook","A fixed pick-up time to the airport, so the extra 30 minutes for the kiosk is built in.",_KS("narita airport transfer")),("Haneda airport transfers on Klook","The same for Haneda, handy with big shopping bags.",_KS("haneda airport transfer"))],
  "hokkaido-what-changed-this-winter.html":[("Sapporo-Furano Area Pass on Klook","Four days of JR trains, express seats and the airport train included. Worth it if you do Asahikawa or Furano by train.",_KS("sapporo furano area pass")),("Winter day tours from Sapporo on Klook","A bus seat instead of a train booking, for the zoo, Biei or Lake Toya.",_KS("sapporo winter day tour")),("Hotels in Sapporo on Klook","Check whether the accommodation tax is already in the price.",_KS("sapporo hotel"))],
  "hokkaido-winter-festivals-2027.html":[("Asahiyama Zoo winter day tour from Sapporo on Klook","For the Asahikawa day: the zoo plus Ningle Terrace or the Blue Pond, with the driving done. Pick the route.","https://www.klook.com/en-US/activity/111119-shikisai-hill-shirogane-blue-pond-farm-tomita-tour-from-sapporo/"),("Icebreaker + Sounkyo ice festival day tour on Klook","About 12.5 hours from Sapporo with the boat included; ice isn't promised and lunch isn't included.","https://www.klook.com/en-US/activity/170418-magic-sunset-cruise-on-garinko-go-sounkyo-ice-festival-day-tour/"),("Shikotsu Ice Festival tours on Klook","A seat from Sapporo with the return included, so you can stay for the lights.",_KS("shikotsu ice festival")),("Hotels in Asahikawa on Klook","For festival week, when Sapporo is full.",_KS("asahikawa hotel"))],
@@ -534,7 +535,7 @@ if TRIP_PACK_URL:
         _cands=[mm.start() for mm in re.finditer(r'<section[^>]*aria-labelledby="h-(?:faq|more)"|<h2[^>]*id="h-(?:faq|more)"',_b)]
         _i=min(_cands) if _cands else _b.rfind('</main>')
         if _i>0: pages[_s]=(_h,_c,_b[:_i]+_PACKCARD+_b[_i:])
-TOPBOOK={"tokyo-winter-day-trips-to-book.html","osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
+TOPBOOK={"osaka-kyoto-winter-day-trips-to-book.html","tokyo-winter-day-trips-to-book.html","osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
 # Ling 15 Dec 19:29 "直接做 getyourguide direct": GYG direct partner (T68PPNS; the Travelpayouts GYG request was declined).
 # Western trip planners book on GYG, so it sits second in the website booking box, next to Klook. DMs keep the one Klook line.
 # Ling 16 Dec 00:11: GYG application is STILL UNDER REVIEW (my mistake on 15 Dec). Keep everything, but OFF until approved.
@@ -703,7 +704,9 @@ _MB_PT={"Klook":"klook","Expedia":"expedia","Agoda":"agoda","Trip.com":"tripcom"
 MIDBOOK_LOG=[]
 for _s in list(pages):
     _h,_c,_b=pages[_s]
-    if 'class="midbook' in _b: continue
+    if 'class="midbook' in _b:
+        if '.midbook{' not in _b: pages[_s]=(_h,_c,_b+_MB_CSS)   # 20 Dec: pages with hand-placed per-trip cards still need the card CSS
+        continue
     _sec=[mm.start() for mm in re.finditer(r'<section class="wrap sec"[^>]*aria-labelledby="h-(?!faq|more|one|book)',_b)]
     if len(_sec)<3: continue
     _ends=[_b.find(x) for x in ('aria-labelledby="h-book"','class="onemore','class="howbook','class="packcard','aria-labelledby="h-more"','aria-labelledby="h-faq"') if _b.find(x)>_sec[0]]
@@ -1616,6 +1619,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "osaka-kyoto-winter-day-trips-to-book.html":["If the coast day is the one: there's a day tour from Osaka or Kyoto to Ine's boathouses (with the boat ride and the seagulls) and the Amanohashidate viewpoint, about 08:00 to 18:00, no working out rural buses. It's on Klook here if it helps:"],   # 20 Dec BK02 KANSAITRIPS
  "japan-tax-free-refund-at-the-airport.html":["You'll need mobile data at the airport for the refund app and Visit Japan Web, so if you don't have a plan yet, a Japan eSIM is on Klook here if it helps:"],
  "sounkyo-ice-waterfall-festival-2027.html":["If you'd rather not do the buses: there's a 12-hour day tour from Sapporo with the Garinko icebreaker and the Sounkyo ice festival. Lunch isn't included and drift ice isn't promised. It's on Klook here if it helps:"],
  "kansai-airport-8am-flight-where-to-sleep.html":["If your flight is later in the day: the rapi:t from Namba is the comfortable way to the airport, reserved seat included. It's on Klook here if it helps:"],
@@ -1729,6 +1733,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "osaka-kyoto-winter-day-trips-to-book.html":("the Amanohashidate + Ine day tour","https://klook.tpx.lu/xY1POObD"),   # 20 Dec BK02 KANSAITRIPS (Klook search link for Amanohashidate tours)
  "sounkyo-ice-waterfall-festival-2027.html":("the icebreaker + Sounkyo ice festival day tour","https://klook.tpx.lu/CDMZs6hR"),   # 19 Dec Reels run, same tour link as WINTERFESTIVAL
  "kansai-airport-8am-flight-where-to-sleep.html":("the rapi:t airport train ticket","https://klook.tpx.lu/IPIxOBQm"),   # 19 Dec Reels run, same link as NAMBA rapi:t
  "japan-tax-free-refund-at-the-airport.html":("a Japan eSIM","https://klook.tpx.lu/LSRU3Zbv"),   # 19 Dec Reels run, same link as ESIM
