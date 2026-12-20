@@ -53,7 +53,7 @@ def tips(s,pg,tot):
 def cta(s,pg,tot):
     return head(s['photo'],520,pg,tot)+f'''<div class=wrap><h2 style="margin-top:360px">{s["h"]}</h2><div class=sub style="margin-top:18px">{s["sub"]}</div>
 <div style="display:flex;gap:26px;margin-top:34px;align-items:center"><img src="../../free-cover.jpg" style="width:250px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)">
-<div class=tip style="font-size:31px">✓ 50 pieces from about $200<br>✓ US price + Japan price<br>✓ The saving + model code<br>✓ Free, no catch</div></div>
+<div class=tip style="font-size:31px">✓ 50 pieces from about $200<br>✓ US price + Japan price<br>✓ The saving + model code<br>✓ Free, no email needed</div></div>
 <div class=btn style="margin-top:40px">Get the free list →</div><div class=sub style="margin-top:16px;font-size:26px">japanbystation.com/shopping-guide</div>'''+foot(False)
 F={'cover':cover,'items':items,'tips':tips,'cta':cta}
 spec=json.load(open(sys.argv[1])); name=spec['id']; B=os.path.dirname(os.path.abspath(__file__)); os.makedirs(f'{B}/{name}',exist_ok=True)

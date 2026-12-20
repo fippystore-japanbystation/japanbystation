@@ -543,7 +543,7 @@ if TRIP_PACK_URL:
 def _SHOPCARD(city):
     return ('<div class="shopcard"><a href="/shopping-guide/branded-luxury/?from=guide" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'guide\',pos:\'card\',page:location.pathname})}catch(e){}">'
      '<span class="sc-ph" style="background-image:url(/shopping-guide/branded-luxury/img/'+("ginza.jpg" if city=="Tokyo" else "shinsaibashi-day.jpg")+')"></span>'
-     '<span class="sc-tx"><em>Shopping in '+city+'?</em><b>Things Cheaper in Japan</b><i>Designer pieces that cost less here than in the US, and a few that don\'t. We checked 1,599 so you don\'t have to.</i><u>Get the free list of 50 →</u></span></a></div>'
+     '<span class="sc-tx"><em>Shopping in '+city+'?</em><b>Things Cheaper in Japan</b><i>Designer pieces that cost less here than in the US, and a few that don\'t. We checked 1,599 so you don\'t have to.</i><u>Free list of 50, no email →</u></span></a></div>'
      '<style>.shopcard{max-width:680px;margin:26px auto}.shopcard a{display:flex;background:#FFF7EC;color:#1d1915!important;border-radius:18px;overflow:hidden;text-decoration:none!important;border:2px solid #221D19;box-shadow:4px 4px 0 #E2382B}'
      '.shopcard a::after{content:none!important;display:none!important}.shopcard .sc-ph{flex:0 0 34%;background-size:cover;background-position:center;min-height:170px}.shopcard .sc-tx{display:block;padding:14px 18px 16px}'
      '.shopcard em{display:block;font-style:normal;font-size:13px;color:#E2382B;font-weight:800}.shopcard b{display:block;font-size:19px;margin:2px 0 4px}.shopcard i{display:block;font-style:normal;font-size:14.5px;color:#4A4037;line-height:1.45}'
@@ -1070,7 +1070,7 @@ if len(_fe)>=3:
     # Ling 20 Dec 17:57: the Shopping guide sits next to Discover as the second main way in
     _shopc=('<a class="shop-home" href="/shopping-guide/branded-luxury/" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
            '<span class="sh-tag">Free download</span><b>Things Cheaper in Japan</b><span class="sh-sub">Designer and luxury pieces that cost less in Tokyo and Osaka than in the US. We checked 1,599 pieces so you don\'t have to. Start with our free list of 50.</span>'
-           '<span class="sh-btn">Get the free list →</span></a>'
+           '<span class="sh-btn">Free download, no email →</span></a>'
            '<style>.home-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:6px 0 26px}.home-duo .disc-home{margin:0}'
            '.shop-home{display:block;padding:22px 22px 20px;border-radius:20px;text-decoration:none!important;color:#fff!important;position:relative;overflow:hidden;'
            'background:linear-gradient(180deg,rgba(23,19,15,.55) 0%,rgba(23,19,15,.85) 100%),url(/shopping-guide/branded-luxury/img/ginza.jpg) center/cover;box-shadow:0 8px 24px rgba(23,19,15,.25)}'
@@ -1934,7 +1934,7 @@ _kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/branded-luxury
  "teaser":{"lines":[
   "What's in it: luxury and designer pieces that cost less in Tokyo and Osaka than in the US, Japan price vs US price, and the free 50-item PDF.",
   "Quick look at what's inside: which brands really are cheaper in Japan (and which aren't), the tax refund on top, and a free PDF with 50 of them.",
-  "What's in it: items from about $200 with both prices side by side, the brands that cost more in Japan, and how the tax refund works. Grab the free 50 there."]}}
+  "What's in it: items from about $200 with both prices side by side, the brands that cost more in Japan, and how the tax refund works. Grab the free 50 there, no email needed."]}}
 for _a in ("SHOP","CHEAPER","LUXURY","SHOPPINGGUIDE","THINGSCHEAPER"): _kw.setdefault(_a,_kw["SHOPPING"])
 # Ling 17 Dec 08:57: DM opens with one useful tip, then a direct link ("Here's the Otaru guide you asked for. My pick: …\nFull route from Sapporo: <link>")
 _picks=_json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"dm_picks.json")))
