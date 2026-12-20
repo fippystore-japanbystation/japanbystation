@@ -1040,6 +1040,13 @@ ZOOM-IN IS NOW STANDARD (Ling 16 Dec 20:56: "这样小小的ok了。每当进去
 - 2026-12-20: +6 (winter, 3 Osaka + 3 Tokyo per Ling 20 Dec 'cover osaka tokyo'). Osaka (Beyond Osaka): nara-deer (Nara Park deer + 2027 winter deer-call dates, Yamayaki/Mantoro/Rurie as events; region_build XBOX), rokko-snow (Rokkosan Snow Park, 5 Dec–7 Mar, Klook ticket box via the drives guide; no photo yet), nada-sake (Hakutsuru + Kiku-Masamune free museums, indoor/cold-day). Tokyo: hakone-yuryo (day onsen, private open-air bath rooms), hakone-open-air-museum, tokyo-national-museum (rainy day, New Year opening). region_build now honours an explicit img=(url, credit) on a place (photo from one of our guides with another city tag). pl_build OVR: tokyo-national-museum ('~h-do' = only the part of that section about the place, no how), nara-deer (h-yose / h-rules). Skipped Ueno Toshogu winter peonies: our guides disagree on the 2027 fee (Jan/Feb guides ¥1,000, Ueno exit guide 'not published'). Counts now (no restaurants/stations/stays): Osaka 42, Tokyo 52 (target 80 each), Kyoto 29. No app.js change.
 
 
+## EXPERIENCE FIRST, NOT PRICES (Ling 20 Dec 18:27, on tokyo-winter-day-trips-to-book: "不要一直说价格…让他们自己 click 进去看来决定…我们要强调的是 what is the activities, the feeling… this should apply to all others… We talk about experience.")
+Applies to every booking / day-trip / activity page (BOOKING PAGES FIRST lines, "to book" pages, tours, activities) and overrides PLAYBOOK 2g "we ran the numbers" and the "price + key number in the title/lede" rules for these pages:
+- Lead with WHAT YOU DO AND HOW IT FEELS: the scene, the sounds, the cold, what people remember. Each section = the experience first (what you see, in order), then how the day goes, then one short "tour or on your own" paragraph, then "Good to know".
+- Prices: at most ONE short "Tours start from about US$X" per activity, inside that tour paragraph. No price tables, no DIY-vs-tour sums, no ratings/review counts, no price cards with big numbers, no prices in the title, lede, quick answer or comparison table. Let the reader click through to see the price.
+- The comparison table near the top = "Which day is yours?": what you see · how it feels · best for. No money columns.
+- Facts still checked (dates, closures, what's included, meeting point); just say them in a sentence, not as a wall of numbers.
+
 ## MID-ARTICLE BOOKING CARDS (Ling 18 Dec 08:29)
 Ling: "看到价格这些了就穿插着 klook 活动 / CTA … 不然中间都没有CTA。检查其他的中间是不是也有CTA hook".
 Audit before: 236 of 268 guides had booking links only at the very end (30 had one in the first half, 2 none).
