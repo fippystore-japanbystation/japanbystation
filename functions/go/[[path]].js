@@ -212,7 +212,8 @@ const MAP = {
 "klook/how-many-days-in-kyoto-winter-3": "https://klook.tpx.lu/ePmbAedk",
 "klook/tokyo-winter-day-trips-to-book": "https://klook.tpx.lu/6AiFUnBd",
 "klook/tokyo-winter-day-trips-to-book-2": "https://klook.tpx.lu/JvSsmMdx",
-"klook/tokyo-winter-day-trips-to-book-3": "https://klook.tpx.lu/QWSt8hvG"
+"klook/tokyo-winter-day-trips-to-book-3": "https://klook.tpx.lu/QWSt8hvG",
+"klook/osaka-kyoto-winter-day-trips-to-book": "https://klook.tpx.lu/xY1POObD"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
