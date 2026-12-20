@@ -4,8 +4,8 @@ MODEL = site/guides/sapporo-winter-day-trips-to-book.html (read it fully before 
 - [ ] BK02 · Osaka/Kyoto · osaka-kyoto-winter-day-trips-to-book (Amanohashidate + Ine, Kinosaki onsen, Himeji + Kobe, Nara/Uji, Arima — the 3–4 bookable ones) · KANSAITRIPS
 - [ ] BK03 · Hokkaido · hokkaido-winter-tours-to-book-beyond-sapporo (Abashiri drift-ice cruise trips, Asahikawa/Biei/Shirogane, Lake Shikotsu ice festival, Jozankei onsen — multi-day or long day tours that run in winter) · HOKKAIDOTOURS
 - [ ] BK04 · Sapporo · sapporo-winter-activities-to-book (snowshoe, snowmobile, ski/snow day from Sapporo: Teine/Kiroro/Rusutsu transfers, ice fishing — not the day trips already on the model page) · SNOWFUN
-- [ ] BK05 · Tokyo · mt-fuji-winter-day-tour-which-to-book (compare the main Fuji day-tour types in winter: Kawaguchiko route, Oshino Hakkai, what runs when the 5th Station is closed, sunrise/sunset tours; pick-up points, prices, refund if Fuji is hidden) · FUJITOUR
-- [ ] BK06 · Niseko · niseko-winter-tours-and-transfers-to-book (airport/Sapporo transfers, snowshoe, night ski, onsen tours) · NISEKOTOURS
+- [~] 2026-12-20 18:23 BK05 · Tokyo · mt-fuji-winter-day-tour-which-to-book (compare the main Fuji day-tour types in winter: Kawaguchiko route, Oshino Hakkai, what runs when the 5th Station is closed, sunrise/sunset tours; pick-up points, prices, refund if Fuji is hidden) · FUJITOUR
+- [~] 2026-12-20 18:23 BK06 · Niseko · niseko-winter-tours-and-transfers-to-book (airport/Sapporo transfers, snowshoe, night ski, onsen tours) · NISEKOTOURS
 After each one is live, add a dated line under it with the URL, word count and the booking cards used, and tell the Reels producer (PLAYBOOK note) so a day-trip Reel points to it.
 
 ## DAYS PLANNING (Ling 18 Dec 18:28) — take these FIRST, before other lines. Winter angle, deep planning pages with a day-by-day plan for each trip length, where to stay for each length, day-trip booking lines, real prices/times with sources.
