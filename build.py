@@ -360,6 +360,8 @@ try: AFF={k:v for k,v in _json_aff.load(open(os.path.join(os.path.dirname(os.pat
 except Exception: AFF={}
 _KS=lambda q:"https://www.klook.com/en-US/search/result/?query="+q.replace(" ","%20")
 BOOK={
+ "hokkaido-winter-tours-to-book-beyond-sapporo.html":[("Icebreaker at sunset + Sounkyo ice falls day tour on Klook","About 12½ hours from Sapporo; cruise and festival entry included, bring lunch and your passport number.","https://www.klook.com/en-US/activity/170418-magic-sunset-cruise-on-garinko-go-sounkyo-ice-festival-day-tour/"),("Asahiyama Zoo + Abashiri icebreaker 2-day tour on Klook","Hotel night in Abashiri, the Aurora cruise and the prison museum included; from 20 January 2027.","https://www.klook.com/en-US/activity/231936-abashiri-icebreaker-asahiyama-zoo-multi-day-tour/"),("Blue Pond + Ningle Terrace light-up tour on Klook","From Sapporo 10:30, back about 21:30; running from 21 December 2026.","https://www.klook.com/en-US/activity/210810-sapporo-biei-shirogane-blue-pond-winter-illumination-tour/"),("Lake Shikotsu Ice Festival half-day tour on Klook","15:00 from Sapporo, back about 20:00, festival entry included.","https://www.klook.com/en-US/activity/136930-lake-shikotsu-illumination-and-ice-festival-half-day-from-sapporo/")],   # 20 Dec BK03
+ "sapporo-winter-activities-to-book.html":[("Snowmobile ride with Sapporo hotel pick-up on Klook","60 or 90 minutes, gear for adults included; book at least two snowmobiles.","https://www.klook.com/en-US/activity/8173-sapporo-snowmobile-land-hokkaido/"),("Ishikari coast snowshoe walk on Klook","Private group of 2-6, hotel pick-up at 9:00, onigiri picnic, back at 14:00.","https://www.klook.com/en-US/activity/137482-winter-coastal-scenic-snowshoeing-experience/"),("Ice fishing half-day with tempura on Klook","Lake Shinotsu, pick-up in Sapporo, rods, boots and warm wear lent.","https://www.klook.com/en-US/activity/184104-half-day-smelt-fishing-experience-with-sapporo-transfer/"),("Kiroro bus + 6-hour lift pass on Klook","7:00 from Sapporo Station, Fast Track on the gondola before it opens.","https://www.klook.com/en-US/activity/103774-6-hour-join-kiroro-ski-resort-lift-pass-round-trip-shuttle-sapporo-hokkaido/")],   # 20 Dec BK04
  "osaka-kyoto-winter-day-trips-to-book.html":[("Amanohashidate + Ine boathouses day tour on Klook","From Osaka or Kyoto, 08:00 to about 18:00; pick a package with the lift and boat tickets if you don't want to buy them on the day.","https://www.klook.com/en-US/activity/146607-amanohashidate-funaya-ine-bay-beautiful-scenery-tour-osaka-kyoto/"),("Kinosaki Onsen crab lunch day on Klook","07:30 to 18:45 from Osaka, Kasumi crab course included; Japanese-speaking guide.","https://www.klook.com/en-US/activity/228410-osaka-kinosaki-onsen-full-day-tour-with-kasumi-crab-meal/"),("Himeji Castle + Arima Onsen + Mt Rokko tour on Klook","From Namba, 07:50 to 18:30; castle ticket not included, and the castle is closed 29-30 December.","https://www.klook.com/en-US/activity/94348-himeji-castle-arima-onse-mt-rokko-day-tour-osaka/"),("Nara + Uji day tour on Klook","Choose the English-guide package; Uji sightseeing or a hot spring in the afternoon.","https://www.klook.com/en-US/activity/89617-nara-uji-day-tour-osaka/")],   # 20 Dec BK02
  "japan-tax-free-refund-at-the-airport.html":[("Japan eSIM on Klook","Refund apps and Visit Japan Web need data in the departure lobby; an eSIM means you aren't hunting for Wi-Fi with a queue behind you.",_KS("japan esim")),("Narita airport transfers on Klook","A fixed pick-up time to the airport, so the extra 30 minutes for the kiosk is built in.",_KS("narita airport transfer")),("Haneda airport transfers on Klook","The same for Haneda, handy with big shopping bags.",_KS("haneda airport transfer"))],
  "hokkaido-what-changed-this-winter.html":[("Sapporo-Furano Area Pass on Klook","Four days of JR trains, express seats and the airport train included. Worth it if you do Asahikawa or Furano by train.",_KS("sapporo furano area pass")),("Winter day tours from Sapporo on Klook","A bus seat instead of a train booking, for the zoo, Biei or Lake Toya.",_KS("sapporo winter day tour")),("Hotels in Sapporo on Klook","Check whether the accommodation tax is already in the price.",_KS("sapporo hotel"))],
@@ -553,7 +555,7 @@ for _s in list(pages):
     _cands=[mm.start() for mm in re.finditer(r'<section[^>]*aria-labelledby="h-(?:faq|more)"|<h2[^>]*id="h-(?:faq|more)"',_b)]
     _i=min(_cands) if _cands else _b.rfind('</main>')
     if _i>0: pages[_s]=(_h,_c,_b[:_i]+_SHOPCARD(_city)+_b[_i:])
-TOPBOOK={"mt-fuji-winter-day-tour-which-to-book.html","niseko-winter-tours-and-transfers-to-book.html","osaka-kyoto-winter-day-trips-to-book.html","tokyo-winter-day-trips-to-book.html","osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
+TOPBOOK={"hokkaido-winter-tours-to-book-beyond-sapporo.html","sapporo-winter-activities-to-book.html","mt-fuji-winter-day-tour-which-to-book.html","niseko-winter-tours-and-transfers-to-book.html","osaka-kyoto-winter-day-trips-to-book.html","tokyo-winter-day-trips-to-book.html","osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
 # Ling 15 Dec 19:29 "直接做 getyourguide direct": GYG direct partner (T68PPNS; the Travelpayouts GYG request was declined).
 # Western trip planners book on GYG, so it sits second in the website booking box, next to Klook. DMs keep the one Klook line.
 # Ling 16 Dec 00:11: GYG application is STILL UNDER REVIEW (my mistake on 15 Dec). Keep everything, but OFF until approved.
@@ -718,6 +720,18 @@ def _mb_card(o):
             +(f'<p>{html.escape(n)}</p>' if n else '')
             +f'<a class="go" href="{html.escape(u)}" rel="sponsored noopener" target="_blank" data-partner="{_MB_PT.get(p,re.sub(r"[^a-z]","",p.lower()))}">{html.escape(btn)}</a>'
             +'<i>Affiliate link: same price for you, and it helps keep these guides free.</i></div></div>')
+# ---- TRIP SECTIONS (Ling 20 Dec ~18:50: "title / header 可以有点颜色…分段，容易看…一些highlight也能做点不同…不是一个tone密密麻麻"):
+# booking pages mark each trip as <section class="wrap sec trip tN"> with <span class="tnum">N</span> in the h2, labels <b class="lab how|tour|know">
+# and highlights <mark class="hl">; this CSS is added to any page that uses them.
+_TRIP_CSS=('<style>.sec.trip{--tc:#C9553E;--tb:#FFF4EE;background:var(--tb)!important;border-radius:20px;border-top:6px solid var(--tc);padding:22px 20px 12px!important;margin:30px auto!important}'
+ '.sec.trip.t2{--tc:#2A7F8E;--tb:#EEF7F8}.sec.trip.t3{--tc:#5B5FB0;--tb:#F2F2FB}.sec.trip.t4{--tc:#4E8A3E;--tb:#F1F7EE}'
+ '.sec.trip h2{color:var(--tc)!important;display:flex;align-items:flex-start;gap:10px}.sec.trip h2 .tnum{flex:0 0 34px;height:34px;border-radius:50%;background:var(--tc);color:#fff;font-size:18px;line-height:34px;text-align:center;margin-top:2px}'
+ 'b.lab{display:inline-block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:6px;color:#fff;background:#221D19;vertical-align:1px}'
+ 'b.lab.how{background:var(--tc,#C9553E)}b.lab.tour{background:#221D19}b.lab.know{background:#F2B33D;color:#221D19}'
+ 'mark.hl{background:linear-gradient(transparent 50%,#FFE08A 50%);color:inherit;padding:0 2px}</style>')
+for _s in list(pages):
+    _h,_c,_b=pages[_s]
+    if 'class="wrap sec trip' in _b and '.sec.trip{' not in _b: pages[_s]=(_h,_c,_b+_TRIP_CSS)
 _MB_PT={"Klook":"klook","Expedia":"expedia","Agoda":"agoda","Trip.com":"tripcom","JRPass.com":"jrpass","Airalo":"esim","KKday":"kkday"}
 MIDBOOK_LOG=[]
 for _s in list(pages):
@@ -1637,6 +1651,8 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "hokkaido-winter-tours-to-book-beyond-sapporo.html":["If you want the big one: there's a day tour from Sapporo on the Garinko icebreaker at sunset, then the Sounkyo ice falls lit up at night, back around 23:00. Bring lunch and your passport number. It's on Klook here if it helps:"],   # 20 Dec BK03 HOKKAIDOTOURS
+ "sapporo-winter-activities-to-book.html":["The one people talk about afterwards: a half-day ice fishing trip from Sapporo, with the rods, boots and warm gear lent, and your catch fried as tempura on the ice. It's on Klook here if it helps:"],   # 20 Dec BK04 SAPPOROSNOW
  "osaka-kyoto-winter-day-trips-to-book.html":["If the coast day is the one: there's a day tour from Osaka or Kyoto to Ine's boathouses (with the boat ride and the seagulls) and the Amanohashidate viewpoint, about 08:00 to 18:00, no working out rural buses. It's on Klook here if it helps:"],   # 20 Dec BK02 KANSAITRIPS
  "mt-fuji-winter-day-tour-which-to-book.html":["If you'd rather have the Fuji day sorted: the classic tour leaves Tokyo Station at 08:00 for the Chureito Pagoda, Oshino Hakkai and Lake Kawaguchi, back in the early evening, with free cancellation up to 24 hours before (pick the English guide option). It's on Klook here if it helps:"],
  "niseko-winter-tours-and-transfers-to-book.html":["The first thing to book for Niseko is the bus: about 3 hours from New Chitose Airport or Sapporo straight to your Niseko hotel, one suitcase plus ski gear each. It's on Klook here if it helps:"],
@@ -1753,6 +1769,8 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "hokkaido-winter-tours-to-book-beyond-sapporo.html":("the icebreaker + Sounkyo ice festival day tour","https://klook.tpx.lu/CDMZs6hR"),   # 20 Dec BK03 = Klook 170418
+ "sapporo-winter-activities-to-book.html":("the ice fishing half-day","https://klook.tpx.lu/dpLazXVx"),   # 20 Dec BK04 = Klook 184104
  "osaka-kyoto-winter-day-trips-to-book.html":("the Amanohashidate + Ine day tour","https://klook.tpx.lu/xY1POObD"),   # 20 Dec BK02 KANSAITRIPS (Klook search link for Amanohashidate tours)
  "mt-fuji-winter-day-tour-which-to-book.html":("the classic Mt Fuji day tour","https://klook.tpx.lu/fQf24JRu"),   # 20 Dec BK05, igdm-fujitour = Klook 93901
  "niseko-winter-tours-and-transfers-to-book.html":("the Niseko resort bus","https://klook.tpx.lu/E2e8slpa"),   # 20 Dec BK06, igdm-nisekotours = Klook 82391
