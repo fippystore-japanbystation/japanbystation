@@ -354,6 +354,15 @@ function bookBox(slugs, title, from) {
   const opts = b.opts.map(([l, u]) => `<a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'${from}'})"><b>${esc(l === "Book it" ? "See it on " + partnerOf(u) : l)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a>`).join("");
   return `<section class="bookbox"><div class="th">${esc(title || "Rather book it?")}</div><p>${esc(b.t)}</p>${opts}<p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
 }
+// Ling 20 Dec 21:57: every place page should lead somewhere useful. When this place has nothing real to book, suggest
+// 2 nearby Discover places that do (stays inside Discover, soft wording, no "book on Klook" line here).
+function alsoLike(p) {
+  if (!p.ll) return "";
+  const c = ALLP.filter(q => q.id !== p.id && q.region === p.region && !q.rest && q.ll && q.kind !== "foodgroup" && q.kind !== "station" && q.kind !== "stay" && bookFor([q.bk, q.g].filter(Boolean)))
+    .map(q => [km(p.ll, q.ll), q]).sort((a, b) => a[0] - b[0]).slice(0, 2).map(x => x[1]);
+  if (!c.length) return "";
+  return `<section class="alsolike"><div class="th">You might also like</div><p>Close to here, if you have time for one more.</p>${row(c.map(q => card(q)).join(""))}</section>`;
+}
 function availBlock(p) {
   const a = p.av; if (!a) return "";
   const R = tripR(); const rows = []; const F = p.food;
@@ -401,7 +410,7 @@ function place(id) {
   ${(p.hl || []).length ? `<ul class="hl">${p.hl.map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
   ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
   <div id="pdeep" class="pdeep" data-id="${esc(id)}"></div>
-  <div id="pbook">${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place")}</div>
+  <div id="pbook">${p.kind === "station" || p.kind === "stay" ? "" : (bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place") || alsoLike(p))}</div>
   ${availBlock(p)}
   <div class="grp">Read it in our guides</div>
   ${G.start.length ? `<div class="sub2">Start here</div><div class="glist">${G.start.map(m => glink(...m)).join("")}</div>` : ""}
@@ -438,7 +447,7 @@ function deepLoad(p) {
     const ph = r.ph || [];
     const fig = x => x ? `<figure class="dph"><img src="${esc(x.u)}" alt="${esc(x.a || p.n)}" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>${esc(x.c || "")}</figcaption></figure>` : "";
     const sum = (r.sum || []).length ? `<h2 class="dh">About ${esc(p.n)}</h2><div class="dbody dsum"><p>${esc(r.sum[0])}</p>${fig(ph[0])}${r.sum.slice(1).map(t => `<p>${esc(t)}</p>`).join("")}</div>` : fig(ph[0]);
-    const bk = p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place_mid");
+    const bk = p.kind === "station" || p.kind === "stay" ? "" : (bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place_mid") || alsoLike(p));
     const sb = document.getElementById("pbook"); if (bk && sb) sb.remove();
     el2.innerHTML = sum + part(r.about, "What it's like") + fig(ph[1]) + bk + part(r.how, "How to do it") + fig(ph[2]) +
       (r.about || r.how ? `<a class="dsrc" href="${gurl(src, (r.about || r.how).a)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${src}'})">Read the full guide: ${esc(shortT(src))} ${SV(IC.arrow, 13)}</a>` : "");
@@ -647,7 +656,7 @@ function foodAnswer(f, R) {
   return h;
 }
 function search() {
-  const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); let c = parseQ(q); if (c.region && REGIONS[c.region.toLowerCase()] && c.region.toLowerCase() !== RGN) { setRegion(c.region.toLowerCase()); c = parseQ(q) } const qsr = qs();
+  const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); { const qb = q.toLowerCase().replace(/^discover\s+/, "").replace(/[^a-z ]/g, "").trim(); if (REGIONS[qb]) { location.hash = "#/r/" + qb; return } }  /* audit 20 Dec: a bare region name opens the region, not a station */ let c = parseQ(q); if (c.region && REGIONS[c.region.toLowerCase()] && c.region.toLowerCase() !== RGN) { setRegion(c.region.toLowerCase()); c = parseQ(q) } const qsr = qs();
   const STOP = ["the", "to", "in", "a", "an", "of", "and", "for", "from", "with", "what", "where", "how", "can", "do", "is", "my", "without", "no", "car", "day", "days", "trip", "near", "best", "things", "worth", "it", "get", "stay", "go", "station"];
   const toks = q.toLowerCase().split(/[^\w']+/).filter(t => t.length > 1 && !STOP.includes(t));
   const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; for (const t of toks) { if (title.includes(t)) s += 5; else if (txt.includes(t)) s += 2; else s -= 3 } return s };
@@ -677,6 +686,19 @@ function search() {
   const sub = (p, from) => { if (from) { const t = timeFrom(p, from); const sn = cityName(from); return (t ? fmtMin(t[0]) + " from " + sn : (p.ll ? fmtKm(km(startLL(from), p.ll)) + " from " + sn + " · time not checked" : "location being verified")) + " · " + p.v } return p.area + " · " + (TYNAME[p.ty] || "") + " · " + p.v };
   const avOrder = p => (R ? { on: 0, part: 8, unv: 15, off: 60 }[avail(p, R)] || 0 : 0);
   let body = ""; const fq = c.route ? null : foodQ(q);
+  /* audit 20 Dec: months and seasons. "Hokkaido in July" puts our guide for that time first (never invents seasonal facts) */
+  if (!fq && !c.route) {
+    const MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], ql = " " + q.toLowerCase() + " ";
+    const mi = MON.findIndex((m, i) => new RegExp("\\b(" + m + (i === 4 ? "" : "|" + m.slice(0, 3) + (i === 8 ? "|sept" : "")) + ")\\b").test(ql));
+    const SEAS = { winter: [11, 0, 1], spring: [2, 3, 4], summer: [5, 6, 7], autumn: [8, 9, 10], fall: [8, 9, 10] };
+    let season = Object.keys(SEAS).find(s => new RegExp("\\b" + s + "\\b").test(ql)); if (!season && mi >= 0) season = Object.keys(SEAS).find(s => SEAS[s].includes(mi));
+    if (season === "fall") season = "autumn";
+    if (mi >= 0 || season) {
+      const words = [mi >= 0 ? MON[mi] : null, season, season === "autumn" ? "fall" : null, season === "spring" && (mi < 0 || mi === 3) ? "cherry blossom" : null].filter(Boolean);
+      const hit = Object.entries(D.guides).filter(([s, g]) => inReg(s, g)).map(([s, g]) => { const sl = " " + s.replace(/-/g, " ") + " ", ti = g.t.toLowerCase(); let v = 0; for (const w of words) { if (sl.includes(" " + w)) v += (w === MON[mi] ? 6 : 3); else if (ti.includes(w)) v += 1 } if (mi >= 0 && !sl.includes(MON[mi]) && MON.some((m, i) => i !== mi && sl.includes(" " + m))) v -= 3; return [s, v] }).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+      if (hit.length) body += `<div class="grp">For ${esc((mi >= 0 ? MON[mi] : season).replace(/^./, x => x.toUpperCase()))}</div>` + answerCard(hit[0][0]);
+    }
+  }
   if (q && q !== _lastQ) { _lastQ = q; const _k = fq ? "food" : c.route ? "route" : "general"; setTimeout(() => { const n = $$("#view .pc, #view .lrow").length, g = $$("#view .glist a").length; ev("discover_search", { search_term: q.slice(0, 80), kind: _k, results: n, guide_results: g, no_results: n + g ? 0 : 1 }) }, 400) }
   if (fq) {
     body += foodAnswer(fq, R);
