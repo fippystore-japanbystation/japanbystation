@@ -253,9 +253,14 @@ def render(spec, tj, wd, stills=False):
         cx, cy = x0 + 56, y0 + ph/2; d.ellipse((cx - 32, cy - 32, cx + 32, cy + 32), fill=al((150, 140, 170), .9 * a))
         fn = F(36); n = str(i + 1); d.text((cx - fn.getlength(n)/2, cy - 25), n, font=fn, fill=al(WHITE, a))
         fq = F(44); d.text((x0 + 110, y0 + 24), "?", font=fq, fill=al(INK, .55 * a))
-    def caption(d, t):
+    import re as _re
+    _nrm = lambda x: _re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
+    _hookn = _nrm(" ".join(spec.get("hook", {}).get("lines", [])))
+    def caption(d, t, hookscene=False):
         for c in tj["clauses"]:
             if c["s"] - 0.05 <= t < c["e"] + 0.12:
+                # Ling 20 Dec 22:55 ("上下都重复了"): while the big hook title is on screen, don't also subtitle the same words
+                if hookscene and _hookn and (_nrm(c["text"]) in _hookn or _hookn in _nrm(c["text"]) or len(set(_nrm(c["text"]).split()) & set(_hookn.split())) >= 0.7 * max(1, len(set(_hookn.split())))): return
                 a = ease((t - c["s"] + .05) / .16); f = F(58)
                 words = c["text"].split(); ws = [w for w in tj["words"] if c["s"] - 0.01 <= w["s"] <= c["e"] + 0.01]
                 if len(ws) != len(words): ws = [None] * len(words)
@@ -305,7 +310,7 @@ def render(spec, tj, wd, stills=False):
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
         if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch", True) and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
-        caption(d, t)
+        caption(d, t, hookscene=(s == order[0]))
         fade = min(1, (END - t) / .35)   # Ling 24 Nov: no fade-in, so the first frame (FB thumbnail) is never black
         if fade < 1: d.rectangle((0, 0, W, H), fill=(0, 0, 0, int(255 * (1 - max(0, fade)))))
         return ov
