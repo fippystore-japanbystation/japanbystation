@@ -2584,8 +2584,8 @@
   "board": "japan-shopping-guide",
   "board_id": "724516727494090362",
   "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_car_under500",
-  "title": "Things to buy in Japan under $500 that are half off",
-  "description": "Under $500 and half the US price. Clothes, sneakers, bags and pearls worth buying in Tokyo or Osaka. Swipe for the prices. #JapanShopping #WhatToBuyInJapan #TokyoShopping",
+  "title": "What to buy in Japan under $500: 9 designer pieces about half off",
+  "description": "That jacket you've been eyeing could be half the price in Japan. Nine designer pieces under $500, like a Maison Kitsuné tee for $157 instead of $390. Swipe for the prices. #JapanShopping #WhatToBuyInJapan #TokyoShopping",
   "alt_text": "Slides with 9 designer pieces under $500 and their US vs Japan prices.",
   "priority": "shopping",
   "slides": [
@@ -2602,8 +2602,8 @@
   "board": "japan-shopping-guide",
   "board_id": "724516727494090362",
   "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_car_watches",
-  "title": "Buying a luxury watch? Check Japan first",
-  "description": "Every watch we checked costs over $1,000 less in Japan. One Breitling is $3,934 less. Swipe for the models and prices. #LuxuryWatches #WatchShopping #JapanShopping",
+  "title": "Luxury watches cheaper in Japan: Breitling, TAG Heuer, Omega and Rolex prices",
+  "description": "Saving up for a nice watch? Every watch in our free list costs over $1,000 less in Japan. One Breitling Chronomat is $3,934 less. Swipe for the models. #LuxuryWatches #JapanShopping #WatchShopping",
   "alt_text": "Slides with Breitling, TAG Heuer, Omega and Rolex prices in the US vs Japan, plus tips.",
   "priority": "shopping",
   "slides": [
@@ -2684,6 +2684,22 @@
    "https://japanbystation.com/pinimg/car/sneakers/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sneakers/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sneakers/5.jpg?v=1"
+  ]
+ },
+ {
+  "id": "car-sapporo-activities",
+  "type": "carousel",
+  "board": "hokkaido-and-sapporo-travel",
+  "board_id": "724516727494082133",
+  "link": "https://japanbystation.com/sapporo-winter-activities-to-book",
+  "title": "Sapporo winter activities: snowshoe a wild beach, ice fishing with tempura and more",
+  "description": "Want more than snowy streets in Sapporo? Walk a quiet winter beach in snowshoes, or catch tiny fish through the ice and eat them as hot tempura. The White Illumination is free and lit until 11 February 2027. #Sapporo #HokkaidoWinter #JapanTravel",
+  "alt_text": "Four slides: people snowshoeing through a snowy forest, the Ishikari coast in winter, wakasagi tempura, and the Sapporo White Illumination lights, each with a short label.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/sapporo-activities/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/sapporo-activities/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/sapporo-activities/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/sapporo-activities/4.jpg?v=1"
   ]
  }
 ]
