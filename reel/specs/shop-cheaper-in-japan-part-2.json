@@ -1,0 +1,140 @@
+{
+ "slug": "shop-cheaper-in-japan-part-2",
+ "format": "shopping",
+ "guide": "shopping-guide",
+ "keyword": "SHOPPING",
+ "speed": 1.1,
+ "pace": {
+  "sentence_gap": 0.12,
+  "scene_gap": 0.22
+ },
+ "items": [
+  {
+   "cat": "Wallets",
+   "brands": "Designer wallets and card holders",
+   "big": "UP TO 48% LESS",
+   "small": "up to $281 less"
+  },
+  {
+   "cat": "Belts & hats",
+   "brands": "Belts, caps, scarves, sunglasses",
+   "big": "UP TO 26% LESS",
+   "small": "$87–126 less each"
+  },
+  {
+   "cat": "Jackets",
+   "brands": "Designer jackets and knitwear",
+   "big": "UP TO 53% LESS",
+   "small": "leather jacket: $1,089 less"
+  },
+  {
+   "cat": "Boots & flats",
+   "brands": "Luxury boots and flats",
+   "big": "$131–294 LESS",
+   "small": "a pair"
+  }
+ ],
+ "rate": 161.5,
+ "scenes": [
+  {
+   "id": "hook",
+   "clauses": [
+    [
+     "Four more things way cheaper in Japan than in the US.",
+     "4 more things way CHEAPER in Japan than in the US."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clauses": [
+    [
+     "Designer wallets and card holders. Up to forty-eight percent less.",
+     "Designer wallets and card holders. Up to 48% less."
+    ],
+    [
+     "Most of them save over a hundred dollars.",
+     "Most of them save over $100."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clauses": [
+    [
+     "Belts, caps, scarves and sunglasses.",
+     "Belts, caps, scarves and sunglasses."
+    ],
+    [
+     "About a hundred dollars less each.",
+     "About $100 less each."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clauses": [
+    [
+     "Jackets. A designer leather jacket is over a thousand dollars less.",
+     "Jackets. A designer leather jacket is over $1,000 less."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clauses": [
+    [
+     "And luxury boots and flats. Up to three hundred dollars less a pair.",
+     "And luxury boots and flats. Up to $300 less a pair."
+    ],
+    [
+     "Same pair, same brand, just bought in Japan.",
+     "Same pair, same brand, just bought in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clauses": [
+    [
+     "We made a free list of fifty things cheaper in Japan.",
+     "We made a FREE list of 50 things cheaper in Japan."
+    ],
+    [
+     "Comment D M, and we'll send it to you.",
+     "Comment DM, and we'll send it to you."
+    ]
+   ]
+  }
+ ],
+ "work": "shop3",
+ "caption": "4 more things way cheaper in Japan than in the US 🛍️🇯🇵\n\nWallets, belts and hats, jackets, boots. With the weak yen, a lot of designer pieces cost less in Tokyo and Osaka. Prices from the brands' own US and Japan websites (December 2026, US$1 = ¥161.50).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of any brand.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
+ "promise": "Shopping list part 2 (Ling 20 Dec 15:36: part 1 got 1,110 views / 9 saves / 5 shares in 75 min — more of this type). No brand/product names; categories not in part 1. Numbers: wallets/card holders 20–48% ($76–281), belts/hats/caps/scarves/sunglasses 15–26% ($87–126), jackets/knitwear 14–53% (leather jacket $1,089), boots/flats $131–294.",
+ "angle": "category-list-2",
+ "hook_lines": [
+  [
+   "4 more things",
+   0,
+   150
+  ],
+  [
+   "way cheaper",
+   1,
+   150
+  ],
+  [
+   "in Japan",
+   0,
+   150
+  ]
+ ],
+ "hook_sub": "than in the US",
+ "bgs": [
+  "ginza-lights.jpg",
+  "shinsaibashi-day.jpg",
+  "shinsaibashi-night.jpg",
+  "midosuji.jpg",
+  "ginza.jpg",
+  "shinsaibashi-gate.jpg"
+ ]
+}

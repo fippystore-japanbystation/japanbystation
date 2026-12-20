@@ -9,36 +9,36 @@
   "scene_gap": 0.22
  },
  "items": [
-  [
-   "Issey Miyake",
-   "Monthly Colors: December Shirt",
-   39600,
-   495
-  ],
-  [
-   "Yohji Yamamoto",
-   "Y's x Fragment Hoodie",
-   37400,
-   440
-  ],
-  [
-   "Needles",
-   "Track Jacket, Poly Smooth",
-   28600,
-   375
-  ],
-  [
-   "BAPE",
-   "BAPE STA #1, Men's",
-   31900,
-   325
-  ],
-  [
-   "Mikimoto",
-   "Akoya Ear Cuff, 6.5 mm",
-   38500,
-   390
-  ]
+  {
+   "cat": "Shirts & tops",
+   "brands": "Japanese designer labels",
+   "big": "UP TO 53% LESS",
+   "small": "$154–250 less a piece"
+  },
+  {
+   "cat": "Hoodies & jackets",
+   "brands": "Japanese designer labels",
+   "big": "UP TO 53% LESS",
+   "small": "about $200 less each"
+  },
+  {
+   "cat": "Sneakers",
+   "brands": "Japanese-made sneakers",
+   "big": "UP TO 59% LESS",
+   "small": "up to $291 less a pair"
+  },
+  {
+   "cat": "Designer bags",
+   "brands": "Japanese designer bags",
+   "big": "UP TO 50% LESS",
+   "small": "$101–217 less"
+  },
+  {
+   "cat": "Pearls",
+   "brands": "Japanese pearl jewelry",
+   "big": "UP TO 43% LESS",
+   "small": "$152–182 less"
+  }
  ],
  "rate": 161.5,
  "scenes": [
@@ -50,8 +50,8 @@
      "Shopping in Japan? Buy the JAPANESE brands."
     ],
     [
-     "They save you the most, often forty to fifty percent.",
-     "They save you the MOST, often 40 to 50%."
+     "They save you the most, often forty to sixty percent.",
+     "They save you the MOST, often 40 to 60%."
     ]
    ]
   },
@@ -59,12 +59,8 @@
    "id": "k1",
    "clauses": [
     [
-     "Issey Miyake's December shirt.",
-     "Issey Miyake's December shirt."
-    ],
-    [
-     "Four ninety-five in the US. About two forty-five in Japan, half the price.",
-     "$495 in the US. About $245 in Japan, HALF the price."
+     "Designer shirts and tops from Japanese labels. Up to fifty-three percent less.",
+     "Designer shirts and tops from Japanese labels. Up to 53% less."
     ]
    ]
   },
@@ -72,12 +68,8 @@
    "id": "k2",
    "clauses": [
     [
-     "Yohji Yamamoto's hoodie with Fragment.",
-     "Yohji Yamamoto's hoodie with Fragment."
-    ],
-    [
-     "Four forty, or about two thirty-two.",
-     "$440, or about $232."
+     "Hoodies and jackets. Around two hundred dollars less each.",
+     "Hoodies and jackets. Around $200 less each."
     ]
    ]
   },
@@ -85,8 +77,8 @@
    "id": "k3",
    "clauses": [
     [
-     "A Needles track jacket. Three seventy-five, or one seventy-seven.",
-     "A Needles track jacket. $375, or $177."
+     "Japanese sneakers. Up to fifty-nine percent less.",
+     "Japanese sneakers. Up to 59% less."
     ]
    ]
   },
@@ -94,12 +86,8 @@
    "id": "k4",
    "clauses": [
     [
-     "BAPE STA sneakers. Three twenty-five in the US.",
-     "BAPE STA sneakers. $325 in the US."
-    ],
-    [
-     "About one ninety-eight in Japan.",
-     "About $198 in Japan."
+     "Japanese designer bags. About half the US price.",
+     "Japanese designer bags. About HALF the US price."
     ]
    ]
   },
@@ -107,8 +95,8 @@
    "id": "k5",
    "clauses": [
     [
-     "And Mikimoto's pearl ear cuff. You keep about one fifty.",
-     "And Mikimoto's pearl ear cuff. You keep about $150."
+     "And Japanese pearls. Up to forty-three percent less.",
+     "And Japanese pearls. Up to 43% less."
     ]
    ]
   },
@@ -116,8 +104,8 @@
    "id": "cta",
    "clauses": [
     [
-     "We put fifty of them in a free guide.",
-     "We put 50 of them in a FREE guide."
+     "We made a free list of fifty things cheaper in Japan.",
+     "We made a FREE list of 50 things cheaper in Japan."
     ],
     [
      "Comment D M, and we'll send it to you.",
@@ -126,9 +114,9 @@
    ]
   }
  ],
- "work": "shop2",
- "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nIssey Miyake, Yohji Yamamoto, Needles, BAPE and Mikimoto: same item, two prices, from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe put 50 of them in a free guide: 50 Things Cheaper in Japan. Comment DM and we'll send you the link.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #isseymiyake #japantravel #madeinjapan",
- "promise": "Shopping promo 2 (angle: Japanese brands save most). Rows from free_guide_50: Issey Miyake December Shirt, Y's x Fragment Hoodie, Needles Track Jacket, BAPE STA #1 Men's, Mikimoto Akoya Ear Cuff 6.5 mm.",
+ "work": "shopjp",
+ "caption": "Shopping in Japan? Buy the Japanese brands 🛍️🇯🇵\n\nJapanese designer labels save the most: shirts, hoodies, sneakers, bags and pearls, often 40 to 60% less than in the US. Prices from the brands' own US and Japan websites (December 2026, US$1 = ¥161.50, before any tax refund).\n\nWe made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of any brand.\n\n#japanshopping #tokyoshopping #designershopping #japantravel #madeinjapan",
+ "promise": "Shopping promo 2, angle japanese-labels. Remade 20 Dec 15:4x without brand/product names (Ling 13:50/14:02 rule); numbers from free_guide_50 Japanese-label rows (Issey Miyake, Needles, Yohji, BAPE, Onitsuka, Bao Bao, Mikimoto: 33–59%).",
  "hook_lines": [
   [
    "Buy the",
@@ -146,5 +134,6 @@
    140
   ]
  ],
- "hook_sub": "They save you the most"
+ "hook_sub": "They save you the most",
+ "angle": "japanese-labels"
 }
