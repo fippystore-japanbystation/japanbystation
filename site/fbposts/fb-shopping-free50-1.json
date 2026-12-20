@@ -1,8 +1,7 @@
 {
  "id": "fb-shopping-free50-1",
  "guide": "shopping-guide/branded-luxury",
- "order": 0,
- "skip": true,
+ "order": -2,
  "image": "fbimg/fb-shopping-free50-1.jpg",
  "no_extra_photos": true,
  "extra_images": [
