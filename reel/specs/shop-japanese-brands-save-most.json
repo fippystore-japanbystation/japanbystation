@@ -46,12 +46,8 @@
    "id": "hook",
    "clauses": [
     [
-     "Shopping in Japan? Buy the Japanese brands.",
-     "Shopping in Japan? Buy the JAPANESE brands."
-    ],
-    [
-     "They save you the most, often forty to sixty percent.",
-     "They save you the MOST, often 40 to 60%."
+     "In Japan? Buy the Japanese brands. Up to half off.",
+     "In Japan? Buy the JAPANESE brands. Up to HALF off."
     ]
    ]
   },
@@ -88,6 +84,10 @@
     [
      "Japanese designer bags. About half the US price.",
      "Japanese designer bags. About HALF the US price."
+    ],
+    [
+     "One bag saves over two hundred dollars.",
+     "One bag saves over $200."
     ]
    ]
   },
@@ -134,6 +134,6 @@
    140
   ]
  ],
- "hook_sub": "They save you the most",
+ "hook_sub": "Up to half off in Japan",
  "angle": "japanese-labels"
 }
