@@ -2594,7 +2594,9 @@
    "https://japanbystation.com/pinimg/car/under-500/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/under-500/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/under-500/5.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861418258"
  },
  {
   "id": "car-watches",
@@ -2612,7 +2614,9 @@
    "https://japanbystation.com/pinimg/car/watches/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/watches/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/watches/5.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861418276"
  },
  {
   "id": "car-japanese-brands",
@@ -2700,6 +2704,8 @@
    "https://japanbystation.com/pinimg/car/sapporo-activities/2.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sapporo-activities/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sapporo-activities/4.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861418299"
  }
 ]
