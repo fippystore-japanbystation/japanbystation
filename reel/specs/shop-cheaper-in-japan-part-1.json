@@ -9,36 +9,36 @@
   "scene_gap": 0.22
  },
  "items": [
-  [
-   "Maison Kitsuné x Kuro",
-   "Faded Red Long Sleeve Tee",
-   25300,
-   390
-  ],
-  [
-   "Onitsuka Tiger",
-   "Mexico 66 Deluxe, Nippon Made",
-   33000,
-   495
-  ],
-  [
-   "Bao Bao Issey Miyake",
-   "Lucent W Texture Shoulder Bag",
-   35200,
-   435
-  ],
-  [
-   "Louis Vuitton",
-   "Trio Messenger Shadow",
-   456500,
-   3450
-  ],
-  [
-   "Breitling",
-   "Chronomat Automatic 36",
-   1771000,
-   14900
-  ]
+  {
+   "cat": "Clothes",
+   "brands": "Maison Kitsuné · Needles · Issey Miyake · Yohji Yamamoto",
+   "big": "UP TO 60% LESS",
+   "small": "$150–250 less a piece"
+  },
+  {
+   "cat": "Sneakers",
+   "brands": "Onitsuka Tiger · BAPE · Dior · Balenciaga",
+   "big": "UP TO 59% LESS",
+   "small": "up to $291 less a pair"
+  },
+  {
+   "cat": "Bags & wallets",
+   "brands": "Bao Bao Issey Miyake · Prada · Loewe · Louis Vuitton",
+   "big": "UP TO 50% LESS",
+   "small": "up to $623 less"
+  },
+  {
+   "cat": "Jewelry",
+   "brands": "Mikimoto · Bvlgari · Ferragamo",
+   "big": "UP TO 43% LESS",
+   "small": "pearls up to $182 less"
+  },
+  {
+   "cat": "Watches",
+   "brands": "Breitling · TAG Heuer · Omega · Rolex",
+   "big": "UP TO $3,934 LESS",
+   "small": "$1,000+ less on every one"
+  }
  ],
  "rate": 161.5,
  "scenes": [
@@ -55,12 +55,12 @@
    "id": "k1",
    "clauses": [
     [
-     "Maison Kitsuné's long sleeve tee with Kuro.",
-     "Maison Kitsuné's long sleeve tee with Kuro."
+     "Clothes. Japanese brands like Needles and Issey Miyake.",
+     "Clothes. Japanese brands like Needles and Issey Miyake."
     ],
     [
-     "Three ninety in the US. About one fifty-seven in Japan.",
-     "$390 in the US. About $157 in Japan."
+     "Up to sixty percent less than in the US.",
+     "Up to 60% less than in the US."
     ]
    ]
   },
@@ -68,12 +68,8 @@
    "id": "k2",
    "clauses": [
     [
-     "Onitsuka Tiger Mexico sixty-six, made in Japan.",
-     "Onitsuka Tiger Mexico 66, made in Japan."
-    ],
-    [
-     "Four ninety-five, or about two hundred.",
-     "$495, or about $204."
+     "Sneakers. Onitsuka Tiger and BAPE, up to fifty-nine percent less.",
+     "Sneakers. Onitsuka Tiger and BAPE, up to 59% less."
     ]
    ]
   },
@@ -81,8 +77,12 @@
    "id": "k3",
    "clauses": [
     [
-     "A Bao Bao shoulder bag. Four thirty-five, or two eighteen.",
-     "A Bao Bao shoulder bag. $435, or $218."
+     "Bags and wallets. Bao Bao, Prada, Louis Vuitton.",
+     "Bags and wallets. Bao Bao, Prada, Louis Vuitton."
+    ],
+    [
+     "Up to half the US price.",
+     "Up to half the US price."
     ]
    ]
   },
@@ -90,8 +90,8 @@
    "id": "k4",
    "clauses": [
     [
-     "Louis Vuitton's Trio Messenger. You keep over six hundred dollars.",
-     "Louis Vuitton's Trio Messenger. You keep over $600."
+     "Jewelry. Mikimoto pearls, up to forty-three percent less.",
+     "Jewelry. Mikimoto pearls, up to 43% less."
     ]
    ]
   },
@@ -99,8 +99,12 @@
    "id": "k5",
    "clauses": [
     [
-     "And a Breitling Chronomat. Almost four thousand dollars less.",
-     "And a Breitling Chronomat. Almost $4,000 less."
+     "And watches. Breitling, TAG Heuer, Omega.",
+     "And watches. Breitling, TAG Heuer, Omega."
+    ],
+    [
+     "Every one over a thousand dollars less.",
+     "Every one over $1,000 less."
     ]
    ]
   },
@@ -119,6 +123,6 @@
   }
  ],
  "work": "shop1",
- "caption": "5 things way cheaper in Japan than in the US 🛍️🇯🇵\n\nSame item, two prices, from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50).\n\nWe put 50 of them in a free guide: 50 Things Cheaper in Japan. Comment DM and we'll send you the link.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
- "promise": "Shopping promo 1 (Ling 20 Dec, remade 13:4x: no 'save this', no tax-refund angle; push the page + 'DM for the 50 free guide'). Items from the free PDF."
+ "caption": "5 things way cheaper in Japan than in the US 🛍️🇯🇵\n\nClothes, sneakers, bags, jewelry and watches from brands like Issey Miyake, Onitsuka Tiger, Prada, Mikimoto and Breitling. Prices from each brand's own US and Japan websites (December 2026, US$1 = ¥161.50).\n\nWe put 50 of them in a free guide: 50 Things Cheaper in Japan. Comment DM and we'll send you the link.\n\nSend this to whoever you're shopping with.\n\nPhotos via Wikimedia Commons (CC0, CC BY 2.0/3.0/4.0). Japan by Station is independent of the brands shown.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
+ "promise": "Shopping promo 1, remade 20 Dec 13:5x per Ling: no SKU/product titles, only categories (clothes, sneakers, bags, jewelry, watches) + brands + best saving in free_guide_50."
 }

@@ -81,6 +81,28 @@ def draw_item(ctx, it, n, tot, t, rate):
         text(ctx, f"{pct}% LESS IN JAPAN", 0, 24, 66, WHITE, anchor="c", alpha=al); ctx.restore()
     ctx.restore()
 
+def draw_cat(ctx, it, n, tot, t):
+    """Ling 20 Dec 13:50: no SKU names in Reels, only a general category + brands + the best saving in the free guide."""
+    a = ease(t / .35)
+    ctx.save(); ctx.translate(0, 60 * (1 - a))
+    x0, y0, cw, ch = 70, 470, W - 140, 760
+    rrect(ctx, x0, y0, cw, ch, 44); ctx.set_source_rgba(.08, .07, .06, .78 * a); ctx.fill()
+    text(ctx, f"{n}/{tot}", x0 + 50, y0 + 92, 40, YEL, alpha=a)
+    text(ctx, it["cat"], x0 + 50, y0 + 215, 104, WHITE, alpha=a)
+    yy = y0 + 300
+    for ln in wrap(ctx, it["brands"], 44, cw - 100, "Bold")[:2]:
+        text(ctx, ln, x0 + 50, yy, 44, GREY, "Bold", alpha=a); yy += 58
+    g = (t - .45) / .4
+    if g > 0:
+        sc_ = pop(g); al = min(1, g * 2)
+        ctx.save(); ctx.translate(x0 + cw / 2, y0 + 520); ctx.scale(sc_, sc_)
+        rrect(ctx, -(cw - 100) / 2, -66, cw - 100, 124, 62); ctx.set_source_rgba(*GREEN, al); ctx.fill()
+        text(ctx, it["big"], 0, 26, 70, WHITE, anchor="c", alpha=al); ctx.restore()
+    g2 = (t - .8) / .4
+    if g2 > 0 and it.get("small"):
+        text(ctx, it["small"], x0 + cw / 2, y0 + 668, 46, YEL, "Bold", anchor="c", alpha=min(a, g2 * 2))
+    ctx.restore()
+
 def _groups(words):
     """Chunks of up to 3 words that never cross a sentence end."""
     gs, cur = [], []
@@ -147,7 +169,9 @@ def render(slug, stills=False):
             text(ctx, "than in the US", W / 2, y + 10, 66, WHITE, "Bold", anchor="c", stroke=10, alpha=a)
         elif cid.startswith("k"):
             k = int(cid[1:]) - 1
-            if k < len(items): draw_item(ctx, items[k], k + 1, len(items), lt, rate)
+            if k < len(items):
+                if isinstance(items[k], dict): draw_cat(ctx, items[k], k + 1, len(items), lt)
+                else: draw_item(ctx, items[k], k + 1, len(items), lt, rate)
         elif cid == "refund":
             a = ease(lt / .3); s = pop((lt - .1) / .4)
             text(ctx, "+9%", W / 2, 900, 300 * s, GREEN, anchor="c", stroke=18, alpha=a)
