@@ -17,8 +17,12 @@ def cslug(c): return re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
 def nav(active):
     def a(k,u,n): return f'<a href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     _top=[(c,sl) for c,sl,n in NAV_CITIES if c in ("Tokyo","Osaka","Kyoto","Hokkaido")]
-    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Japan <small class="nd-b">Beta</small></a>'+"".join(a("city-"+sl,sl+".html",c) for c,sl in _top)
-    links+=a("guides","guides.html","All guides")+a("stations","stations.html","Stations")+a("check","how-we-check.html","How we check")+a("about","about.html","About")
+    # Ling 20 Dec 17:57: Discover Japan + the Shopping guide are the main ways in; cities and All guides move to the side (smaller, after a divider)
+    def b(k,u,n): return f'<a class="nav-sec" href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
+    links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Japan <small class="nd-b">Beta</small></a>'
+    links+='<a href="/shopping-guide/branded-luxury/" class="nav-shop" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Shopping Guide <small class="ns-b">Free</small></a>'
+    links+='<span class="nav-div" aria-hidden="true"></span>'+"".join(b("city-"+sl,sl+".html",c) for c,sl in _top)
+    links+=b("guides","guides.html","All guides")+b("stations","stations.html","Stations")   # How we check / About live in the footer (one nav row on desktop)
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
 FOOT='''<a href="hungry.html" class="hfab" id="hfab" aria-label="Hungry? Get 3 food picks near your station" onclick="try{gtag('event','hungry_fab')}catch(e){}"><span class="hfab-i">🍜</span><span class="hfab-t">Hungry?</span></a>
 <div class="hbub" id="hbub" hidden role="status"><button type="button" class="hbub-x" aria-label="Close">×</button><b>Hungry near a station?</b><span>Tap for 3 food picks near you, open right now.</span><span class="hbub-ar" aria-hidden="true">👇</span></div>
@@ -1027,6 +1031,19 @@ if len(_fe)>=3:
            '.disc-home b{display:block;font-family:Fraunces,Georgia,serif;font-size:30px;line-height:1.15;margin:10px 0 6px;color:#fff}'
            '.disc-home .dh-sub{display:block;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.9);max-width:560px}'
            '.disc-home .dh-btn{display:inline-block;margin-top:14px;background:#fff;color:#1f3b57;font-weight:800;font-size:15px;border-radius:999px;padding:10px 16px}</style>')
+    # Ling 20 Dec 17:57: the Shopping guide sits next to Discover as the second main way in
+    _shopc=('<a class="shop-home" href="/shopping-guide/branded-luxury/" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
+           '<span class="sh-tag">Free download</span><b>Things Cheaper in Japan</b><span class="sh-sub">Designer and luxury pieces that cost less in Tokyo and Osaka than in the US. We checked 1,599 pieces so you don\'t have to. Start with our free list of 50.</span>'
+           '<span class="sh-btn">Get the free list →</span></a>'
+           '<style>.home-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:6px 0 26px}.home-duo .disc-home{margin:0}'
+           '.shop-home{display:block;padding:22px 22px 20px;border-radius:20px;text-decoration:none!important;color:#fff!important;position:relative;overflow:hidden;'
+           'background:linear-gradient(180deg,rgba(23,19,15,.55) 0%,rgba(23,19,15,.85) 100%),url(/shopping-guide/branded-luxury/img/ginza.jpg) center/cover;box-shadow:0 8px 24px rgba(23,19,15,.25)}'
+           '.shop-home .sh-tag{display:inline-block;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#FFD23F;color:#17130F;border-radius:999px;padding:5px 9px}'
+           '.shop-home b{display:block;font-family:Fraunces,Georgia,serif;font-size:30px;line-height:1.15;margin:10px 0 6px;color:#fff}'
+           '.shop-home .sh-sub{display:block;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.92);max-width:560px}'
+           '.shop-home .sh-btn{display:inline-block;margin-top:14px;background:#E63B2E;color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:10px 16px}'
+           '@media(max-width:760px){.home-duo{grid-template-columns:1fr}}</style>')
+    _disc=_disc.replace('<section class="wrap"><a class="disc-home"','<section class="wrap"><div class="home-duo"><a class="disc-home"',1).replace('<span class="dh-btn">Open Discover →</span></a></section>','<span class="dh-btn">Open Discover →</span></a>'+_shopc+'</div></section>',1)
     _fh=_disc+('<section class="wrap feat" aria-labelledby="h-feat"><div class="sec-h"><span class="tape t-sun">This month</span><h2 id="h-feat">Popular right now</h2></div><div class="feat-g">'
          f'<a class="feat-big" href="{_g0["slug"]}"><img src="{_himg(_g0,1200)}" alt="{html.escape(_g0.get("hero_alt",_g0["title"]))}" loading="lazy"><span class="feat-tx"><small>{html.escape(_l0)}</small><b>{html.escape(_g0["title"])}</b><span>{html.escape(_g0.get("card",""))}</span></span></a><div class="feat-side">')
     for _g,_l in _fe[1:5]:
