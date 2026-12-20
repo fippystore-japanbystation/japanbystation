@@ -209,7 +209,10 @@ const MAP = {
 "klook/japan-tax-free-refund-at-the-airport": "https://klook.tpx.lu/LSRU3Zbv",
 "klook/how-many-days-in-kyoto-winter": "https://klook.tpx.lu/iXjpRfzo",
 "klook/how-many-days-in-kyoto-winter-2": "https://klook.tpx.lu/CR2KIfcT",
-"klook/how-many-days-in-kyoto-winter-3": "https://klook.tpx.lu/ePmbAedk"
+"klook/how-many-days-in-kyoto-winter-3": "https://klook.tpx.lu/ePmbAedk",
+"klook/tokyo-winter-day-trips-to-book": "https://klook.tpx.lu/6AiFUnBd",
+"klook/tokyo-winter-day-trips-to-book-2": "https://klook.tpx.lu/JvSsmMdx",
+"klook/tokyo-winter-day-trips-to-book-3": "https://klook.tpx.lu/QWSt8hvG"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

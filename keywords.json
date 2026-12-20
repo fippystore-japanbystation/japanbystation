@@ -9242,6 +9242,40 @@
   },
   "region": "kyoto"
  },
+ "TOKYOTRIPS": {
+  "url": "https://japanbystation.com/tokyo-winter-day-trips-to-book",
+  "title": "Tokyo Winter Day Trips Worth Booking: Snow Monkeys, Mt Fuji, Nikko (and Hakone on Your Own)",
+  "teaser": {
+   "lines": [
+    "In short: Snow monkeys (the tour beats DIY on price), Mt Fuji's pagoda and springs, Nikko's shrine and Kegon Falls, and why Hakone is a do-it-yourself day this winter.",
+    "Quick look at what's inside: Snow monkeys (the tour beats DIY on price), Mt Fuji's pagoda and springs, Nikko's shrine and Kegon Falls, and why Hakone is a do-it-yourself day this winter.",
+    "The short version: Snow monkeys (the tour beats DIY on price), Mt Fuji's pagoda and springs, Nikko's shrine and Kegon Falls, and why Hakone is a do-it-yourself day this winter.",
+    "What's in it: Snow monkeys (the tour beats DIY on price), Mt Fuji's pagoda and springs, Nikko's shrine and Kegon Falls, and why Hakone is a do-it-yourself day this winter."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tokyo-winter-day-trips-to-book",
+   "opts": [
+    [
+     "Snow monkeys + sukiyaki lunch from Shinjuku (park ticket included)",
+     "https://japanbystation.com/go/klook/tokyo-winter-day-trips-to-book"
+    ],
+    [
+     "Mt Fuji + Lake Kawaguchiko day tour",
+     "https://japanbystation.com/go/klook/tokyo-winter-day-trips-to-book-2"
+    ],
+    [
+     "Hakone Freepass, for Hakone on your own",
+     "https://japanbystation.com/go/klook/tokyo-winter-day-trips-to-book-3"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
