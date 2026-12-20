@@ -9195,6 +9195,40 @@
    "url": "https://japanbystation.com/go/klook/japan-tax-free-refund-at-the-airport"
   }
  },
+ "KYOTODAYS": {
+  "url": "https://japanbystation.com/how-many-days-in-kyoto-winter",
+  "title": "How Many Days in Kyoto in Winter? Three, With Nara as a Day Trip",
+  "teaser": {
+   "lines": [
+    "In short: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay.",
+    "Quick look at what's inside: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay.",
+    "The short version: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay.",
+    "What's in it: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay."
+   ]
+  },
+  "book": {
+   "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
+   "lines": [
+    "If you'd rather have the day sorted, these are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/how-many-days-in-kyoto-winter",
+   "opts": [
+    [
+     "Nara day tour",
+     "https://japanbystation.com/go/klook/how-many-days-in-kyoto-winter"
+    ],
+    [
+     "Arashiyama tour",
+     "https://japanbystation.com/go/klook/how-many-days-in-kyoto-winter-2"
+    ],
+    [
+     "Uji matcha experience",
+     "https://japanbystation.com/go/klook/how-many-days-in-kyoto-winter-3"
+    ]
+   ]
+  },
+  "region": "kyoto"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
