@@ -1,0 +1,141 @@
+{
+ "source": "site/shopping-guide/index.html (Ling's page, Dec 2026, official brand sites, US$1 = ¥161.50). Rows: brand, item, Japan price yen incl. tax, US retail price USD. Use ONLY these rows in shopping Reels until Ling sends the guide data.",
+ "rate": 161.5,
+ "low": [
+  [
+   "Bao Bao Issey Miyake",
+   "Lucent W Texture Shoulder Bag",
+   35200,
+   435
+  ],
+  [
+   "Issey Miyake",
+   "Monthly Colors December Shirt",
+   39600,
+   495
+  ],
+  [
+   "Mikimoto",
+   "Passionoir Akoya Ear Cuff",
+   38500,
+   420
+  ],
+  [
+   "Celine",
+   "Medium Card Holder, Grained Calfskin",
+   47300,
+   385
+  ],
+  [
+   "Louis Vuitton",
+   "6 Key Holder",
+   45100,
+   355
+  ],
+  [
+   "Gucci",
+   "GG Marmont Card Case",
+   49500,
+   370
+  ]
+ ],
+ "duel": [
+  [
+   "Onitsuka Tiger",
+   "Mexico 66 Deluxe, Nippon Made",
+   33000,
+   535
+  ],
+  [
+   "Issey Miyake",
+   "Bao Bao Hexagon Backpack",
+   143000,
+   1695
+  ],
+  [
+   "Gucci",
+   "Ophidia Small Tote",
+   313500,
+   2500
+  ],
+  [
+   "Louis Vuitton",
+   "Trio Messenger Shadow",
+   456500,
+   3450
+  ]
+ ],
+ "bigger": [
+  [
+   "Prada",
+   "Galleria Large, Saffiano",
+   792000,
+   5700
+  ],
+  [
+   "TAG Heuer",
+   "Carrera Chronograph 39 mm",
+   1089000,
+   7550
+  ],
+  [
+   "Omega",
+   "Speedmaster Moonwatch 42 mm",
+   1166000,
+   7800
+  ]
+ ],
+ "refund_examples": [
+  [
+   "Dior",
+   "Small Book Tote, Oblique Embroidery",
+   470000,
+   3350
+  ],
+  [
+   "Burberry",
+   "Mid-Length Kensington Heritage Trench Coat",
+   385000,
+   2850
+  ],
+  [
+   "Prada",
+   "Galleria Small, Saffiano",
+   671000,
+   4900
+  ],
+  [
+   "Grand Seiko",
+   "Evolution 9 Tentagraph 43.2 mm, Blue Dial",
+   1980000,
+   14700
+  ]
+ ],
+ "categories": "Clothing 36% typical (510 pieces), Watches 15% (182), Bags 14% (315), Wallets 14% (171), Accessories 14% (109), Footwear 13% (197), Jewelry 8% (115)",
+ "brands_typical_saving": {
+  "Issey Miyake": 46,
+  "Yohji Yamamoto": 42,
+  "Onitsuka Tiger": 39,
+  "Breitling": 23,
+  "Loewe": 22,
+  "Grand Seiko": 18,
+  "Celine": 17,
+  "Burberry": 15,
+  "TAG Heuer": 12,
+  "Gucci": 11,
+  "Louis Vuitton": 10,
+  "Omega": 8,
+  "Rolex": 8,
+  "Van Cleef & Arpels": -5,
+  "Chanel": -6
+ },
+ "used": {
+  "shop-cheaper-in-japan-part-1": [
+   "Onitsuka Tiger",
+   "Bao Bao Hexagon Backpack",
+   "Celine Medium Card Holder",
+   "Louis Vuitton 6 Key Holder",
+   "Gucci Ophidia Small Tote"
+  ]
+ }
+}

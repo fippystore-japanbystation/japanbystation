@@ -120,11 +120,11 @@ def render(slug, stills=False):
     shots = [sc[k]["start"] + .9 for k in order] if stills else None
     if not stills:
         tmp = wd + slug + ".tmp.mp4"
-        ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+        ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "warning", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                                "-i", wd + "voice.wav", "-stream_loop", "-1", "-i", os.path.join(HERE, "music", sp.get("music", "m_tokyostroll.mp3")),
-                               "-filter_complex", "[2:a]volume=0.12,afade=t=out:st=%.2f:d=0.6[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]" % (end - .7),
+                               "-filter_complex", "[2:a]volume=0.12,afade=t=out:st=%.2f:d=0.6[m];[1:a]apad[v];[v][m]amix=inputs=2:duration=first:dropout_transition=0,volume=2[a]" % (end - .7),
                                "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
-                               "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp], stdin=subprocess.PIPE)
+                               "-c:a", "aac", "-b:a", "160k", "-t", "%.3f" % end, "-movflags", "+faststart", tmp], stdin=subprocess.PIPE)
     frames = [int(x * FPS) for x in shots] if stills else range(N)
     out_stills = []
     for f in frames:
