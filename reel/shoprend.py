@@ -7,7 +7,7 @@ import numpy as np, cv2, cairocffi as cairo
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 W, H, FPS = 1080, 1920, 30
-IMG = os.path.join(ROOT, "site", "shopping-guide", "luxury-brand", "img")
+IMG = os.path.join(ROOT, "site", "shopping-guide", "branded-luxury", "img")
 YEL, WHITE, RED, GREEN, GREY = (1, .82, .25), (1, 1, 1), (.93, .29, .21), (.31, .78, .54), (.66, .62, .56)
 
 def ease(x): x = max(0., min(1., x)); return 1 - (1 - x) ** 3
