@@ -1,0 +1,73 @@
+{
+ "id": "sneakers",
+ "slides": [
+  {
+   "t": "cover",
+   "photo": "snight",
+   "sticker": "SNEAKERS",
+   "h": "Sneakers are <span class=red>cheaper</span> in Japan",
+   "sub": "Some pairs cost half of the US price."
+  },
+  {
+   "t": "items",
+   "photo": "sgate",
+   "h": "Made in Japan",
+   "items": [
+    [
+     "Onitsuka Tiger",
+     "Men's",
+     "Mexico 66 Deluxe, goat leather"
+    ],
+    [
+     "Onitsuka Tiger",
+     "Women's",
+     "Mexico 66 Deluxe, Nippon Made"
+    ],
+    [
+     "BAPE",
+     "#1",
+     "BAPE STA #1"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "ginza",
+   "h": "Designer pairs",
+   "items": [
+    [
+     "BAPE",
+     "#7",
+     "BAPE STA #7 M2"
+    ],
+    [
+     "Dior",
+     "B30",
+     "B30 Countdown mesh sneaker"
+    ],
+    [
+     "Balenciaga",
+     "6XL",
+     "6XL sneaker"
+    ]
+   ]
+  },
+  {
+   "t": "tips",
+   "photo": "sday",
+   "h": "Sneaker shopping <span class=red>tips</span>",
+   "tips": [
+    "Nippon Made Onitsuka Tiger saves the most.",
+    "Japan sizes are in cm. Check your size first.",
+    "Popular pairs sell out. Go early in the day.",
+    "Show the staff a photo or the model code."
+   ]
+  },
+  {
+   "t": "cta",
+   "photo": "ginzal",
+   "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."
+  }
+ ]
+}

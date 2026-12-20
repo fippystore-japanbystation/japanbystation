@@ -1,0 +1,84 @@
+{
+ "id": "under-500",
+ "slides": [
+  {
+   "t": "cover",
+   "photo": "sday",
+   "sticker": "UNDER $500",
+   "h": "Under $500 and <span class=red>half off</span> in Japan",
+   "sub": "9 pieces that cost way less in Japan than in the US."
+  },
+  {
+   "t": "items",
+   "photo": "sgate",
+   "h": "Clothes",
+   "items": [
+    [
+     "Maison Kitsuné",
+     "Faded Red",
+     "Kuro long sleeve tee"
+    ],
+    [
+     "Needles",
+     "Track Jacket",
+     "Track jacket"
+    ],
+    [
+     "Issey Miyake",
+     "December Shirt",
+     "Monthly Colors shirt"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "snight",
+   "h": "Shoes & bags",
+   "items": [
+    [
+     "Onitsuka Tiger",
+     "Men's",
+     "Mexico 66 Deluxe, Nippon Made"
+    ],
+    [
+     "Bao Bao Issey Miyake",
+     "Lucent",
+     "Lucent shoulder bag"
+    ],
+    [
+     "Bao Bao Issey Miyake",
+     "Twinkle",
+     "Twinkle card case"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "mido",
+   "h": "Hoodies & pearls",
+   "items": [
+    [
+     "Yohji Yamamoto",
+     "Hoodie",
+     "Y's x Fragment hoodie"
+    ],
+    [
+     "Needles",
+     "Crew Neck",
+     "Track crew neck shirt"
+    ],
+    [
+     "Mikimoto",
+     "PASSIONOIR",
+     "Akoya pearl ear cuff"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "photo": "ginza",
+   "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."
+  }
+ ]
+}

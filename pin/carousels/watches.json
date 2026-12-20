@@ -1,0 +1,73 @@
+{
+ "id": "watches",
+ "slides": [
+  {
+   "t": "cover",
+   "photo": "ginzal",
+   "sticker": "LUXURY WATCHES",
+   "h": "Buying a watch? <span class=red>Check Japan</span> first",
+   "sub": "Every watch in our free list costs over $1,000 less in Japan."
+  },
+  {
+   "t": "items",
+   "photo": "ginza",
+   "h": "The biggest savings",
+   "items": [
+    [
+     "Breitling",
+     "Chronomat",
+     "Chronomat Automatic 36"
+    ],
+    [
+     "Breitling",
+     "Premier",
+     "Premier B15 Duograph 42"
+    ],
+    [
+     "TAG Heuer",
+     "Monaco",
+     "Monaco Chronograph 39 mm"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "mido",
+   "h": "Still over $1,000 less",
+   "items": [
+    [
+     "TAG Heuer",
+     "Carrera",
+     "Carrera Date 36 mm"
+    ],
+    [
+     "Omega",
+     "Planet Ocean",
+     "Seamaster Planet Ocean 6000M"
+    ],
+    [
+     "Rolex",
+     "Datejust",
+     "Datejust 31"
+    ]
+   ]
+  },
+  {
+   "t": "tips",
+   "photo": "snight",
+   "h": "Before you go <span class=red>watch shopping</span>",
+   "tips": [
+    "Breitling and Grand Seiko save the most, often around 20%.",
+    "Omega and Rolex save less, about 8%.",
+    "Popular Rolex models are often not in the store.",
+    "Bring the model code. It saves a lot of time."
+   ]
+  },
+  {
+   "t": "cta",
+   "photo": "sgate",
+   "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."
+  }
+ ]
+}

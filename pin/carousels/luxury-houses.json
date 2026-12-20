@@ -1,0 +1,73 @@
+{
+ "id": "luxury-houses",
+ "slides": [
+  {
+   "t": "cover",
+   "photo": "ginza",
+   "sticker": "BIG LUXURY HOUSES",
+   "h": "Louis Vuitton, Dior, Gucci: <span class=red>worth it</span> in Japan?",
+   "sub": "Some pieces save hundreds. Some brands cost more. Here's what we found."
+  },
+  {
+   "t": "items",
+   "photo": "ginzal",
+   "h": "Real savings",
+   "items": [
+    [
+     "Gucci",
+     "Leather Jacket",
+     "Leather jacket with Horsebit"
+    ],
+    [
+     "Louis Vuitton",
+     "Trio",
+     "Trio Messenger Shadow"
+    ],
+    [
+     "Dior",
+     "Book Tote",
+     "Small Book Tote"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "snight",
+   "h": "Smaller pieces",
+   "items": [
+    [
+     "Valentino",
+     "Chain Wallet",
+     "VLogo chain wallet"
+    ],
+    [
+     "Prada",
+     "Coin Purse",
+     "Saffiano wallet"
+    ],
+    [
+     "Gucci",
+     "Belt",
+     "GG Marmont belt"
+    ]
+   ]
+  },
+  {
+   "t": "tips",
+   "photo": "mido",
+   "h": "Not <span class=red>cheaper</span> in Japan",
+   "tips": [
+    "Chanel: about 3–9% more than in the US.",
+    "Van Cleef & Arpels: about 4–7% more.",
+    "Louis Vuitton and Gucci: usually 10–11% less.",
+    "Check the price at home before you go."
+   ]
+  },
+  {
+   "t": "cta",
+   "photo": "sgate",
+   "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."
+  }
+ ]
+}

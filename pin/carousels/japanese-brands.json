@@ -1,0 +1,84 @@
+{
+ "id": "japanese-brands",
+ "slides": [
+  {
+   "t": "cover",
+   "photo": "sgate",
+   "sticker": "JAPANESE BRANDS",
+   "h": "Buy Japanese brands <span class=red>in Japan</span>",
+   "sub": "They're made here, so they cost a lot less here. Often 40–60% less."
+  },
+  {
+   "t": "items",
+   "photo": "snight",
+   "h": "Streetwear",
+   "items": [
+    [
+     "Needles",
+     "Track Jacket",
+     "Track jacket"
+    ],
+    [
+     "BAPE",
+     "#1",
+     "BAPE STA #1 sneakers"
+    ],
+    [
+     "Yohji Yamamoto",
+     "Sweat Pants",
+     "Y's x Fragment sweat pants"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "sday",
+   "h": "Designer",
+   "items": [
+    [
+     "Issey Miyake",
+     "December Top",
+     "Monthly Colors top"
+    ],
+    [
+     "Bao Bao Issey Miyake",
+     "Lucent",
+     "Lucent shoulder bag"
+    ],
+    [
+     "Mikimoto",
+     "6.5 mm",
+     "Akoya pearl ear cuff"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "mido",
+   "h": "Sneakers",
+   "items": [
+    [
+     "Onitsuka Tiger",
+     "Women's",
+     "Mexico 66 Deluxe, Nippon Made"
+    ],
+    [
+     "BAPE",
+     "#7",
+     "BAPE STA #7 M2"
+    ],
+    [
+     "Onitsuka Tiger",
+     "Men's",
+     "Mexico 66 Deluxe, goat leather"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "photo": "ginzal",
+   "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "gifts-under-500",
+ "slides": [
+  {
+   "t": "cover",
+   "photo": "ginzal",
+   "sticker": "GIFT IDEAS",
+   "h": "Designer gifts that cost <span class=red>less</span> in Japan",
+   "sub": "Small, easy to pack, and all under $500 in Japan."
+  },
+  {
+   "t": "items",
+   "photo": "ginza",
+   "h": "Small leather goods",
+   "items": [
+    [
+     "Louis Vuitton",
+     "6 Key",
+     "6 key holder"
+    ],
+    [
+     "Loewe",
+     "Key Case",
+     "Anagram key case"
+    ],
+    [
+     "Loewe",
+     "Coin",
+     "Anagram coin cardholder"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "mido",
+   "h": "Jewelry & accessories",
+   "items": [
+    [
+     "Bvlgari",
+     "Fabric",
+     "Serpenti Forever charm bracelet"
+    ],
+    [
+     "Ferragamo",
+     "Ring",
+     "Vara bow ring"
+    ],
+    [
+     "Burberry",
+     "Baseball",
+     "Check wool baseball cap"
+    ]
+   ]
+  },
+  {
+   "t": "items",
+   "photo": "sday",
+   "h": "Warm & cozy",
+   "items": [
+    [
+     "Miu Miu",
+     "Scarf",
+     "Wool and cashmere scarf"
+    ],
+    [
+     "Burberry",
+     "Bucket",
+     "Raffia-effect bucket hat"
+    ],
+    [
+     "Bao Bao Issey Miyake",
+     "Twinkle",
+     "Twinkle card case"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "photo": "snight",
+   "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."
+  }
+ ]
+}
