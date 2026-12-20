@@ -2154,6 +2154,8 @@ for _f in sorted(os.listdir(os.path.join(SRC,"fbposts"))) if os.path.isdir(os.pa
                 _ex.append({"url":_u, "caption":re.sub(r'\s*Photo:.*$', '', _cap).strip()})
                 if len(_ex)>=5: break
             if _cred: _fbtxt+="\n\n📷 More photos: "+", ".join(_cred)+", via Wikimedia Commons; others Pexels"
+        if _p.get("extra_images"):   # Ling 20 Dec: designed infographic slides as the extra photos (credits are on the images)
+            _ex=[{"url":SITE+"/"+_u,"caption":""} for _u in _p["extra_images"]]
         _fb.append({"id":_p["id"],"order":_p.get("order",999),"guide":_p["guide"],"text":_fbtxt,"extra_photos":_ex,
                     "photo_url":(SITE+"/"+_p["image"]) if _p.get("image") else f"https://images.pexels.com/photos/{_p['photo']}/pexels-photo-{_p['photo']}.jpeg?auto=compress&cs=tinysrgb&w=1600"})
 _fb.sort(key=lambda x:(x["order"],x["id"]))
