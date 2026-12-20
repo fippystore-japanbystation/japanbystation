@@ -1,0 +1,180 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-winter-3-things-to-do-shopping",
+ "format": "shopping",
+ "angle": "todo-mix",
+ "keyword": "SHOPPING",
+ "guide": "",
+ "grader_note": "todo-mix shopping Reel (Ling 20 Dec 14:40): ending is the shopping free-list CTA by design; the 'free list of 50' line sits at the end of point 3 so the ending stays short.",
+ "hook_type": "QUESTION → 3 POINTS",
+ "opening_type": "a plain question",
+ "series": "Japan this winter",
+ "emph": [
+  "snow monkeys",
+  "clearest",
+  "60%"
+ ],
+ "pronounce": [
+  "Nagano",
+  "Fuji"
+ ],
+ "promise": "todo-mix: 2 real winter things to do + shopping spree. Snow monkeys (facts.md line 72: Nagaden Snow Monkey Pass required from 5 Dec 2026, winter round trip ¥6,800 incl. 1 park entry; guide snow monkeys). Fuji in winter (guide tokyo-winter-unique-things-to-book: Dec–Feb clearest, driest air; facts.md line 116: Fuji City record Dec 2025 fully visible at 8:00 on 19 days). Shopping: free_guide_50 max save_pct 60 (a designer long-sleeve tee = clothes): 'some clothes in our list up to 60% less than in the US' is a true max. No brand names.",
+ "hook": {
+  "tag": "JAPAN THIS WINTER",
+  "lines": [
+   "Japan this winter?",
+   "3 things to do"
+  ]
+ },
+ "cover": {
+  "title": "Japan this winter?|[3 things] to do",
+  "category": "JAPAN THIS WINTER",
+  "color": "sky",
+  "clip": "tm_bath.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tm_bath.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan this winter? Three things to do.",
+     "Japan this winter? 3 things to do."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tm_mk2.mp4"
+    ],
+    [
+     "tm_mk3.mp4"
+    ],
+    [
+     "tm_mk4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: snow monkeys in a hot spring.",
+     "One: snow monkeys in a hot spring."
+    ],
+    [
+     "Near Nagano, wild monkeys soak in the steam all winter.",
+     "Near Nagano, wild monkeys soak in the steam all winter."
+    ],
+    [
+     "Buy the bus pass first: six thousand eight hundred yen return, park entry included.",
+     "Buy the bus pass first: ¥6,800 return, park entry included."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Snow monkeys in a hot spring",
+    "small": "bus pass ¥6,800 return"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tm_fuji3.mp4"
+    ],
+    [
+     "tm_fuji1.mp4"
+    ],
+    [
+     "tm_fuji2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Mount Fuji at its clearest.",
+     "Two: Mount Fuji at its clearest."
+    ],
+    [
+     "Winter is Fuji's clearest season.",
+     "Winter is Fuji's clearest season."
+    ],
+    [
+     "Last December, Fuji City saw it in full view at 8 a.m. on 19 days.",
+     "Last December, Fuji City saw it in full view at 8 a.m. on 19 days."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Mt Fuji at its clearest",
+    "small": "best in winter"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tm_ginza.mp4"
+    ],
+    [
+     "tm_lights.mp4"
+    ],
+    [
+     "tm_lightsb.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: go on a shopping spree.",
+     "Three: go on a shopping spree."
+    ],
+    [
+     "With the weak yen, a lot of designer pieces cost less here. Some clothes in our list are up to 60% cheaper than in the US.",
+     "With the weak yen, a lot of designer pieces cost less here. Some clothes in our list are up to 60% cheaper than in the US."
+    ],
+    [
+     "We made a free list of 50 things cheaper in Japan.",
+     "We made a free list of 50 things cheaper in Japan."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Go on a shopping spree",
+    "small": "up to 60% less"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tm_ginzab.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send it to you.",
+     "Comment DM and we'll send it to you."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan this winter? 3 things to do ❄️🐒🛍️\n\n1️⃣ Snow monkeys in a hot spring\nNear Nagano, wild snow monkeys soak in the steaming pools all winter. Since 5 December you need the Snow Monkey bus pass to board the express bus: ¥6,800 return in winter, park entry included. Buy it online before the day.\n\n2️⃣ Mt Fuji at its clearest\nWinter is Fuji's clearest season. Last December, Fuji City saw it in full view at 8 a.m. on 19 days. Go early in your trip, so a grey day isn't your only chance.\n\n3️⃣ Go on a shopping spree\nWith the weak yen, a lot of designer and luxury pieces cost less in Japan than in the US. Some clothes in our list are up to 60% cheaper.\n\n💬 We made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n📤 Send this to whoever you're going with.\n\n🎥 Video clips: Pexels. Prices from the brands' own US and Japan websites (December 2026). Japan by Station is independent of any brand.\n\n#JapanWinter #JapanTravel #SnowMonkeys #MtFuji #JapanShopping"
+}

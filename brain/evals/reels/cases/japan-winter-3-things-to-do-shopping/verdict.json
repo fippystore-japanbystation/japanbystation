@@ -1,0 +1,11 @@
+{
+ "slug": "japan-winter-3-things-to-do-shopping",
+ "spec": "reel/specs/japan-winter-3-things-to-do-shopping.json",
+ "video": "reel/out/japan-winter-3-things-to-do-shopping.mp4",
+ "why_in_set": "v3 run 20 Dec ~16:30 MYT: shopping todo-mix (angle 10): snow monkeys (bus pass ¥6,800 return incl. entry, required from 5 Dec 2026), Mt Fuji clearest in winter (Fuji City Dec 2025: 19 days at 8:00), shopping spree (free_guide_50 max 60% = clothes); free-list ending",
+ "judge": {
+  "J1 visuals match each sentence (Jigokudani snow monkeys in the steaming pool, Mt Fuji in clear winter sky, Fuji street view, Marunouchi/Ginza shopping streets at dusk and night)": {"pass": true, "why": "checked on the stills sheet and 3 frames of the final render; a covered shotengai clip was dropped because it didn't match 'designer pieces'"},
+  "J2 facts from sources checked this run or in facts.md": {"pass": true, "why": "facts.md line 72 (Snow Monkey Pass), line 116 (Fuji City 2025 record), guide tokyo-winter-unique-things-to-book (winter clearest); brain/shopping-items.json free_guide_50 max save_pct 60 on a clothing piece; no brand or product named"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street people small or from behind"}
+ }
+}

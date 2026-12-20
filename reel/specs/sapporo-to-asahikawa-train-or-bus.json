@@ -1,0 +1,163 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-to-asahikawa-train-or-bus",
+ "format": "transport",
+ "test": "moretips",
+ "keyword": "NOCAR",
+ "guide": "hokkaido-without-a-car-in-winter",
+ "hook_type": "QUESTION → 2 POINTS",
+ "opening_type": "a plain question",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "reserved",
+  "day before",
+  "half"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Asahikawa"
+ ],
+ "more": [
+  "3. Day tour: for the places in between",
+  "A 5-day winter plan without a car",
+  "When a rental car does make sense"
+ ],
+ "promise": "Self-review MAKE NEXT (6) Hokkaido between cities: Sapporo–Asahikawa train or bus (guide hokkaido-without-a-car-in-winter, facts checked 16 Dec; facts.md lines 130/176/183: express 1 h 25 min ¥5,440 reserved, all JR Hokkaido limited expresses reserved since 14 Mar 2026; highway bus ¥2,500, 2 h 25 min, 7:00–21:30). Point 1 train for a day trip + book the day before, Suica alone doesn't cover the seat. Point 2 bus = less than half, slower, good if staying the night. Guide has 3 more h2s (day tour, 5-day plan, rental car). DM = NOCAR (DMBOOK_OPTS Asahiyama Zoo tour first).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo to Asahikawa?",
+   "Train or bus?"
+  ]
+ },
+ "cover": {
+  "title": "Sapporo to Asahikawa?|[Train] or bus?",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "ak_local.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ak_local.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo to Asahikawa? Train, or bus?",
+     "Sapporo to Asahikawa? Train, or bus?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ak_win1.mp4"
+    ],
+    [
+     "ak_train2.mp4"
+    ],
+    [
+     "ak_win2.mp4"
+    ],
+    [
+     "ak_train2b.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the train, for a day trip.",
+     "One: the train, for a day trip."
+    ],
+    [
+     "The express takes one hour twenty-five, for five thousand four hundred and forty yen.",
+     "The express takes 1 h 25 min, for ¥5,440."
+    ],
+    [
+     "Every seat is reserved now, so book at Sapporo Station the day before. Suica alone won't cover the seat.",
+     "Every seat is reserved now, so book at Sapporo Station the day before. Suica alone won't cover the seat."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Train, for a day trip",
+    "small": "1 h 25 min, ¥5,440"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ak_snowst.mp4"
+    ],
+    [
+     "ak_bus.mp4"
+    ],
+    [
+     "ak_hwy.mp4"
+    ],
+    [
+     "ak_road.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the bus, to save money.",
+     "Two: the bus, to save money."
+    ],
+    [
+     "It's two thousand five hundred yen, less than half the train, but it takes about two hours twenty-five.",
+     "It's ¥2,500, less than half the train, but it takes about 2 h 25 min."
+    ],
+    [
+     "Buses run from seven a.m. to nine thirty p.m. Staying the night? Then the bus makes sense.",
+     "Buses run from 7 a.m. to 9:30 p.m. Staying the night? Then the bus makes sense."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Bus, to save money",
+    "small": "¥2,500, about 2 h 25 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ak_night.mp4"
+    ],
+    [
+     "ak_sap.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three more tips in our full guide.",
+     "3 more tips in our full guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo to Asahikawa: train or bus? 🚆🚌❄️\nHokkaido this winter\n\n1️⃣ Train, for a day trip\nThe Lilac and Kamui expresses take about 1 h 25 min for ¥5,440. Since March 2026 every seat on JR Hokkaido's limited expresses is reserved, so book at Sapporo Station the day before (earlier for a weekend). Suica alone doesn't cover the reserved seat.\n\n2️⃣ Bus, to save money\nThe highway bus is ¥2,500, less than half the train, but takes about 2 h 25 min. Buses leave from in front of Sapporo Station from 7:00 to 21:30. Staying the night in Asahikawa? Then the bus makes sense.\n\n📤 Send this to whoever you're going with.\n💬 3 more tips in our full guide (the day tour for the zoo and Biei, a 5-day plan without a car, when a rental car makes sense). Comment DM and we'll send it.\n\n🎥 Video clips: Pexels.\n\n#Hokkaido #Sapporo #Asahikawa #JapanWinter #HokkaidoTravel"
+}

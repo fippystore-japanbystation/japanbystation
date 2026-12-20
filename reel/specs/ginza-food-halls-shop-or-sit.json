@@ -1,0 +1,158 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "ginza-food-halls-shop-or-sit",
+ "format": "food",
+ "keyword": "GINZA",
+ "guide": "ginza-food-halls-mitsukoshi-matsuya-ginza-six",
+ "hook_type": "QUESTION → 2 POINTS",
+ "opening_type": "a plain question",
+ "series": "Tokyo first trip",
+ "emph": [
+  "Mitsukoshi",
+  "GINZA SIX",
+  "roof garden"
+ ],
+ "pronounce": [
+  "Ginza",
+  "Mitsukoshi"
+ ],
+ "promise": "Food decision with place + time (self-review: Daimaru-style; Tokyo port 'which one to pick'). Guide ginza-food-halls-mitsukoshi-matsuya-ginza-six (facts checked 15 Dec from the stores' official pages): Mitsukoshi widest choice (main B2–B3 + annex B2, regional sweets corner), paid refrigerated lockers B2/B3, 10:00–20:00; GINZA SIX B2: Blue Bottle 48 seats from 8:00, free roof garden 7:00–23:00. Guide has more: Matsuya Exit A12, walks from the gates, New Year hours (all closed 1 Jan), Christmas cakes, what to buy. DM = GINZA (Tokyo food tour line).",
+ "hook": {
+  "tag": "TOKYO FIRST TRIP",
+  "lines": [
+   "Ginza food halls?",
+   "Pick by what",
+   "you want"
+  ]
+ },
+ "cover": {
+  "title": "Ginza food halls?|Shop here,|[sit here]",
+  "category": "TOKYO FIRST TRIP",
+  "color": "sun",
+  "clip": "gz_hook.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "gz_hook.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Ginza food halls? Pick by what you want.",
+     "Ginza food halls? Pick by what you want."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "gz_Ginza_Mitsukoshi_at_night.jpg"
+    ],
+    [
+     "gz_Mitsukoshi_Ginza_Lion.JPG"
+    ],
+    [
+     "gz_Fukusaya_Castella.JPG"
+    ],
+    [
+     "gz_deli.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: to shop, go to Mitsukoshi.",
+     "One: to shop, go to Mitsukoshi."
+    ],
+    [
+     "Its basement floors have the widest choice, with famous sweets from all over Japan. It's one minute from the subway gate.",
+     "Its basement floors have the widest choice, with famous sweets from all over Japan. It's one minute from the subway gate."
+    ],
+    [
+     "Buying a cake? Paid fridge lockers keep it cold while you keep shopping.",
+     "Buying a cake? Paid fridge lockers keep it cold while you keep shopping."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "To shop: Mitsukoshi",
+    "small": "widest choice, 10:00–20:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "gz_mid.mp4"
+    ],
+    [
+     "gz_GINZA_SIX_Access_to_metro_2018.jpg"
+    ],
+    [
+     "gz_GINZA_SIX_B2_View_2018.jpg"
+    ],
+    [
+     "gz_GINZA_SIX_Roof_Garden_201806.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: to sit down, go to GINZA SIX.",
+     "Two: to sit down, go to GINZA SIX."
+    ],
+    [
+     "An underground passage from Ginza Station takes you straight to its food floor, where a café has 48 seats from 8 a.m.",
+     "An underground passage from Ginza Station takes you straight to its food floor, where a café has 48 seats from 8 a.m."
+    ],
+    [
+     "Then carry your lunch up to the roof garden. It's free, and open until 11 p.m.",
+     "Then carry your lunch up to the roof garden. It's free, and open until 11 p.m."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "To sit: GINZA SIX",
+    "small": "free roof garden to 23:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "gz_GINZA_SIX_13F_restaurant_201806.jpg"
+    ],
+    [
+     "gz_end.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Ginza guide.",
+     "Comment DM for our full Ginza guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ginza food halls? Pick by what you want 🍰🍱\nTokyo first trip\n\n1️⃣ To shop: Mitsukoshi\nGinza Mitsukoshi's basement food floors have the widest choice, with a corner of famous sweets from all over Japan (10:00–20:00). Buying a cake? Paid refrigerated lockers on B2 and B3 keep it cold while you keep shopping.\n\n2️⃣ To sit down: GINZA SIX\nThe B2 food floor has a café with 48 seats, open from 8:00, and an underground passage straight from Ginza Station. Then carry your lunch up to the roof garden: free, open 7:00–23:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Ginza guide: Matsuya straight from Exit A12, the walks from each ticket gate, what to buy, and the New Year hours (all three are closed on 1 January).\n➕ Follow us for more Tokyo tips.\n\n📷 Photos: Kakidai (CC BY-SA 4.0), ITA-ATU (CC BY-SA 4.0), カイロス (public domain), Wpcpey (CC BY-SA 4.0), via Wikimedia Commons. 🎥 Video clips: Pexels.\n\n#Ginza #Tokyo #Depachika #TokyoFood #JapanTravel"
+}
