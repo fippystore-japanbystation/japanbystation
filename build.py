@@ -260,7 +260,7 @@ _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Ho
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/discover/","Discover Japan","Find things to do in Hokkaido, Osaka and Tokyo, save the ones you like and open our checked guides",cls="main",ext=False,ic="✨",tag="New · Beta")
- +_lb("/shopping-guide/","Things Cheaper in Japan","1,599 luxury pieces that cost less in Tokyo and Osaka than in the US. Start with 50, free",cls="shop",ext=False,ic="🛍️",tag="Shopping")  # Ling 20 Dec 13:02: shopping section, more products later
+ +_lb("/shopping-guide/things-cheaper-in-japan/","Things Cheaper in Japan","1,599 luxury pieces that cost less in Tokyo and Osaka than in the US. Start with 50, free",cls="shop",ext=False,ic="🛍️",tag="Shopping")  # Ling 20 Dec 13:02: shopping section, more products later
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
    # Ling 17 Dec 07:40: a place people can click straight into the Beta
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
@@ -1469,7 +1469,7 @@ _p404=_re.sub(r'href="(?:https://japanbystation\.com/|/)?([a-z0-9][a-z0-9-]*)\.h
 _p404=_re.sub(r'(href|src)="(?!https?:|/|#|data:|mailto:)([^"]+)"', lambda m: m.group(1)+'="/'+m.group(2)+'"', _p404)
 open(f"{OUT}/404.html","w").write(_p404)
 today=_dt.date.today().isoformat()
-urls.append(("https://japanbystation.com/shopping-guide/","shopping-guide/index.html"))  # Ling 20 Dec: shopping guide landing page in the sitemap
+urls.append(("https://japanbystation.com/shopping-guide/things-cheaper-in-japan/","shopping-guide/things-cheaper-in-japan/index.html"))  # Ling 20 Dec: shopping guide landing page in the sitemap
 def _smimg(f):
     if f not in GUIDES: return ""
     return "".join(f'<image:image><image:loc>{html.escape(u)}</image:loc></image:image>' for u,w,h,c in _page_imgs(pages[f][2]))
@@ -1862,7 +1862,7 @@ _kw["PLANNER"]={"url":"https://japanbystation.com/plan/hokkaido-winter/","title"
   "Pick your days, pace and food, and it builds your plan. More Hokkaido guides at japanbystation.com/hokkaido. Tell us how it went: any idea to make it better, or if it helped, just reply here."]}}
 for _a in ("HOKKAIDOPLAN","PLAN","TRIPPLAN"): _kw.setdefault(_a,_kw["PLANNER"])
 # Ling 20 Dec 13:02: shopping Reels ("Comment DM") send the shopping guide page; it offers the free 50-item PDF (no booking line).
-_kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/","title":"Things Cheaper in Japan",
+_kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/things-cheaper-in-japan/","title":"Things Cheaper in Japan",
  "teaser":{"lines":[
   "What's in it: luxury and designer pieces that cost less in Tokyo and Osaka than in the US, Japan price vs US price, and the free 50-item PDF.",
   "Quick look at what's inside: which brands really are cheaper in Japan (and which aren't), the tax refund on top, and a free PDF with 50 of them.",
