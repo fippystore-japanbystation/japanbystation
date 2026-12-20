@@ -537,6 +537,22 @@ if TRIP_PACK_URL:
         _cands=[mm.start() for mm in re.finditer(r'<section[^>]*aria-labelledby="h-(?:faq|more)"|<h2[^>]*id="h-(?:faq|more)"',_b)]
         _i=min(_cands) if _cands else _b.rfind('</main>')
         if _i>0: pages[_s]=(_h,_c,_b[:_i]+_PACKCARD+_b[_i:])
+# Ling 20 Dec 18:26/18:31: bring the shopping guide into the Tokyo + Osaka guides (they already get Google traffic). One soft card before FAQ / keep-reading.
+def _SHOPCARD(city):
+    return ('<div class="shopcard"><a href="/shopping-guide/branded-luxury/?from=guide" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'guide\',pos:\'card\',page:location.pathname})}catch(e){}">'
+     '<span class="sc-ph" style="background-image:url(/shopping-guide/branded-luxury/img/'+("ginza.jpg" if city=="Tokyo" else "shinsaibashi-day.jpg")+')"></span>'
+     '<span class="sc-tx"><em>Shopping in '+city+'?</em><b>Things Cheaper in Japan</b><i>Designer pieces that cost less here than in the US, and a few that don\'t. We checked 1,599 so you don\'t have to.</i><u>Get the free list of 50 →</u></span></a></div>'
+     '<style>.shopcard{max-width:680px;margin:26px auto}.shopcard a{display:flex;background:#FFF7EC;color:#1d1915!important;border-radius:18px;overflow:hidden;text-decoration:none!important;border:2px solid #221D19;box-shadow:4px 4px 0 #E2382B}'
+     '.shopcard a::after{content:none!important;display:none!important}.shopcard .sc-ph{flex:0 0 34%;background-size:cover;background-position:center;min-height:170px}.shopcard .sc-tx{display:block;padding:14px 18px 16px}'
+     '.shopcard em{display:block;font-style:normal;font-size:13px;color:#E2382B;font-weight:800}.shopcard b{display:block;font-size:19px;margin:2px 0 4px}.shopcard i{display:block;font-style:normal;font-size:14.5px;color:#4A4037;line-height:1.45}'
+     '.shopcard u{display:inline-block;text-decoration:none;background:#E2382B;color:#fff;font-weight:800;border-radius:999px;padding:8px 15px;margin-top:10px;font-size:15px}@media(max-width:520px){.shopcard a{flex-direction:column}.shopcard .sc-ph{min-height:140px}}</style>')
+for _s in list(pages):
+    _h,_c,_b=pages[_s]
+    _city={"city-tokyo":"Tokyo","city-osaka":"Osaka"}.get(_c)
+    if not _city or 'class="shopcard"' in _b or 'shopping-guide/branded-luxury' in _b: continue
+    _cands=[mm.start() for mm in re.finditer(r'<section[^>]*aria-labelledby="h-(?:faq|more)"|<h2[^>]*id="h-(?:faq|more)"',_b)]
+    _i=min(_cands) if _cands else _b.rfind('</main>')
+    if _i>0: pages[_s]=(_h,_c,_b[:_i]+_SHOPCARD(_city)+_b[_i:])
 TOPBOOK={"mt-fuji-winter-day-tour-which-to-book.html","niseko-winter-tours-and-transfers-to-book.html","osaka-kyoto-winter-day-trips-to-book.html","tokyo-winter-day-trips-to-book.html","osaka-winter-unique-things-to-book.html","tokyo-winter-unique-things-to-book.html","sapporo-winter-day-trips-to-book.html","japan-what-to-book-before-you-go.html","usj-tickets-what-to-book.html","japan-esim-before-you-fly.html"}
 # Ling 15 Dec 19:29 "直接做 getyourguide direct": GYG direct partner (T68PPNS; the Travelpayouts GYG request was declined).
 # Western trip planners book on GYG, so it sits second in the website booking box, next to Klook. DMs keep the one Klook line.
