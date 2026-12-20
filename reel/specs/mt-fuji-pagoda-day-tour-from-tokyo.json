@@ -1,0 +1,176 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "mt-fuji-pagoda-day-tour-from-tokyo",
+ "format": "daytrip",
+ "test": "moretips",
+ "round": "booking-page",
+ "keyword": "FUJITOUR",
+ "guide": "mt-fuji-winter-day-tour-which-to-book",
+ "hook_type": "PAYOFF → 2 POINTS",
+ "opening_type": "the payoff (the day itself)",
+ "series": "Tokyo day trips",
+ "emph": [
+  "eight",
+  "ten thirty",
+  "tour",
+  "English"
+ ],
+ "pronounce": [
+  "Oshino Hakkai",
+  "Kawaguchi"
+ ],
+ "more": [
+  "Up the mountain road, then the outlets",
+  "Fuji and Hakone in one day",
+  "A small van and a quieter day"
+ ],
+ "promise": "Booking-page round (BK05 mt-fuji-winter-day-tour-which-to-book, FUJITOUR, DM = classic tour Klook 93901 fQf24JRu). Facts from the page (tour page checked 20 Dec): 08:00 Tokyo Station Marunouchi South Exit, 10:30 Arakurayama/Chureito pagoda (1 h), Hikawa clock-shop street, Oshino Hakkai, Oishi Park on Lake Kawaguchi to ~16:10, back 17:30–19:00; basic package lists a Chinese or Japanese guide, choose English option; four viewpoints far apart, short winter day; Fuji Excursion train if you want sunset/stay by the lake. 3 more = the page's other tour h2s.",
+ "hook": {
+  "tag": "TOKYO DAY TRIPS",
+  "lines": [
+   "Mt Fuji's postcard day,",
+   "hour by hour"
+  ]
+ },
+ "cover": {
+  "title": "Mt Fuji's postcard day,|[hour by hour]",
+  "category": "TOKYO DAY TRIPS",
+  "color": "sky",
+  "clip": "fj_pag1.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fj_pag1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Mt Fuji's postcard day, hour by hour.",
+     "Mt Fuji's postcard day, hour by hour."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fj_tks.mp4"
+    ],
+    [
+     "fj_pag3.mp4"
+    ],
+    [
+     "fj_street.mp4"
+    ],
+    [
+     "fj_oshino.jpg"
+    ],
+    [
+     "fj_lake.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: leave Tokyo Station at eight.",
+     "One: leave Tokyo Station at eight."
+    ],
+    [
+     "By ten thirty you're at the red pagoda, with an hour there.",
+     "By 10:30 you're at the red pagoda, with an hour there."
+    ],
+    [
+     "Then the street that ends in Fuji, Oshino Hakkai's clear ponds, and Lake Kawaguchi.",
+     "Then the street that ends in Fuji, Oshino Hakkai's clear ponds, and Lake Kawaguchi."
+    ],
+    [
+     "Back in Tokyo by about seven.",
+     "Back in Tokyo by about 7 pm."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Leave Tokyo Station 8:00",
+    "small": "pagoda 10:30 · back by ~19:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fj_clear.mp4"
+    ],
+    [
+     "fj_lake2.mp4"
+    ],
+    [
+     "fj_fuji.mp4"
+    ],
+    [
+     "fj_sunset.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book the tour for this one.",
+     "Two: book the tour for this one."
+    ],
+    [
+     "The four views sit far apart, and winter days are short.",
+     "The four views sit far apart, and winter days are short."
+    ],
+    [
+     "Pick the English guide option: the basic one lists a Chinese or Japanese guide.",
+     "Pick the English guide option: the basic one lists a Chinese or Japanese guide."
+    ],
+    [
+     "Want sunset by the lake? Take the train and stay.",
+     "Want sunset by the lake? Take the train and stay."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Book the tour for this one",
+    "small": "pick the English guide option"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fj_pag2.mp4"
+    ],
+    [
+     "fj_station.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three more Fuji days in our full guide.",
+     "3 more Fuji days in our full guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Mt Fuji's postcard day, hour by hour 🗻🚌\nTokyo day trips\n\n1️⃣ Leave Tokyo Station at 8:00\nBy 10:30 you're at the red Chureito Pagoda with an hour there. Then the street that ends in Fuji, Oshino Hakkai's clear spring ponds, and Lake Kawaguchi until about 4 pm. Back in Tokyo between about 5:30 and 7 pm, depending on traffic.\n\n2️⃣ Book the tour for this one\nThe four views sit far apart around the lakes, and winter days are short. Pick the English guide option: the basic one lists a Chinese or Japanese guide. Want sunset by the lake? Take the direct train and stay the night instead.\n\n📤 Send this to whoever you're going with.\n💬 3 more Fuji days in our full guide (the 5th Station + outlets day, Fuji and Hakone in one day, a small van and a quieter day). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photo: 名古屋太郎 (CC BY-SA 3.0), via Wikimedia Commons.\n\n#MtFuji #Tokyo #ChureitoPagoda #Kawaguchiko #JapanWinter"
+}

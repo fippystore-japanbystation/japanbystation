@@ -1,0 +1,171 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_kyotoriver.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "ine-amanohashidate-day-from-osaka",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "KANSAITRIPS",
+ "guide": "osaka-kyoto-winter-day-trips-to-book",
+ "hook_type": "PAYOFF → 2 POINTS",
+ "opening_type": "the payoff (the place)",
+ "series": "Osaka this winter",
+ "emph": [
+  "boat",
+  "seagulls",
+  "chairlift",
+  "tour"
+ ],
+ "pronounce": [
+  "Ine",
+  "Amanohashidate",
+  "Nippombashi"
+ ],
+ "promise": "Booking-page round (BK02 osaka-kyoto-winter-day-trips-to-book, KANSAITRIPS, DM = Amanohashidate + Ine tour xY1POObD). Facts from the page (checked 20 Dec): funaya = boat shed + home in one; boat ~25 min loops the bay, seagulls alongside, feed from your hand; single-seat chairlift or monorail up to View Land; meet Kintetsu Nippombashi 07:45 for 08:00, ~1.5 h Ine + boat, 2 h Amanohashidate, back 18:00–19:30; DIY: direct bus reaches Amanohashidate just after midday, last back 16:45, Ine separate local bus; cold on boat + open chairlift, gloves and hat; lift + boat paid on the day on the basic package.",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "A village on the sea,",
+   "one day from Osaka"
+  ]
+ },
+ "cover": {
+  "title": "A village on the sea,|[one day] from Osaka",
+  "category": "OSAKA THIS WINTER",
+  "color": "sky",
+  "clip": "in_vert2.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "in_vert2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "A village on the sea, one day from Osaka.",
+     "A village on the sea, one day from Osaka."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "in_fun2.jpg"
+    ],
+    [
+     "in_funaya.jpg"
+    ],
+    [
+     "in_fun3.jpg"
+    ],
+    [
+     "in_gull3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Ine, houses built right on the water.",
+     "One: Ine, houses built right on the water."
+    ],
+    [
+     "Each one is a boat shed and a fisherman's home in one.",
+     "Each one is a boat shed and a fisherman's home in one."
+    ],
+    [
+     "A little boat loops the bay for about twenty-five minutes, and seagulls fly alongside it.",
+     "A little boat loops the bay for about 25 minutes, and seagulls fly alongside it."
+    ],
+    [
+     "It's cold on the water, so bring gloves and a hat.",
+     "It's cold on the water, so bring gloves and a hat."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Ine's houses on the water",
+    "small": "~25-min boat ride, seagulls"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "in_vert1.mp4"
+    ],
+    [
+     "in_cable.mp4"
+    ],
+    [
+     "in_moju.jpg"
+    ],
+    [
+     "in_bridge.mp4"
+    ],
+    [
+     "in_hill.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: then Amanohashidate, a strip of pines across a bay.",
+     "Two: then Amanohashidate, a strip of pines across a bay."
+    ],
+    [
+     "Ride a one-seat chairlift up the hill and see it stretched below you.",
+     "Ride a one-seat chairlift up the hill and see it stretched below you."
+    ],
+    [
+     "On your own, the last bus back to Osaka leaves at four forty-five, and Ine is another bus away.",
+     "On your own, the last bus back to Osaka leaves at 16:45, and Ine is another bus away."
+    ],
+    [
+     "So for both in one day, take the tour: about eight a.m. to six p.m.",
+     "So for both in one day, take the tour: about 8 am to 6 pm."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Then the pines across the bay",
+    "small": "both in a day = the tour"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "in_lift.mp4"
+    ],
+    [
+     "in_bay.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kansai day trips guide.",
+     "Comment DM for our full Kansai day trips guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "A village on the sea, one day from Osaka 🌊🏠\nOsaka this winter\n\n1️⃣ Ine's houses on the water\nOn the Sea of Japan coast, each house is a boat shed and a fisherman's home in one. A little boat loops the bay for about 25 minutes with seagulls flying alongside. It's cold on the water: bring gloves and a hat.\n\n2️⃣ Then Amanohashidate\nA long strip of pine trees laid across a bay. Ride the one-seat chairlift (or the monorail) up the hill and see it stretched below you. On your own, the direct bus back to Osaka leaves at 16:45 and Ine is a separate local bus, so for both in one day the tour is easier: about 8 am to 6 pm from Osaka or Kyoto.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Kansai winter day trips guide (snow-crab lunch in Kinosaki Onsen, Himeji Castle + Arima, Nara + Uji).\n➕ Follow for more Japan tips.\n\n🎥📷 Video clips: Pexels. Photos: Asturio Cantabrio (CC BY-SA 4.0), Tetiana Stepanets (CC BY-SA 4.0), Naokijp (CC BY-SA 4.0), 663highland (CC BY 2.5), via Wikimedia Commons.\n\n#Amanohashidate #Kyoto #Osaka #JapanTravel #JapanWinter"
+}

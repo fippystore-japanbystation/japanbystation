@@ -26,6 +26,27 @@ def bg_frame(im, t, dur, dirn=1):
     out = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     return cv2.addWeighted(out, 0.42, np.zeros_like(out), 0.58, 0)
 
+class VidBG:
+    """Video-background mode (20 Dec, VIRAL SHOPPING CHECKLIST #2): spec "bg_videos" = one reel/air clip per scene
+    (hook, k1.., cta, in scene order; loops if a scene is longer), cover-cropped to 9:16, slow zoom, darkened."""
+    def __init__(self, names, dim=0.5):
+        self.names, self.dim, self.caps = names, dim, {}
+    def frame(self, idx, lt):
+        name = self.names[idx % len(self.names)]
+        cap, last = self.caps.get(name, (None, -9))
+        if cap is None: cap = cv2.VideoCapture(os.path.join(HERE, "air", name))
+        fps = cap.get(cv2.CAP_PROP_FPS) or 30; n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 1)
+        want = int(lt * fps) % max(n - 1, 1)
+        if want != last + 1: cap.set(cv2.CAP_PROP_POS_FRAMES, want)
+        ok, im = cap.read()
+        if not ok: cap.set(cv2.CAP_PROP_POS_FRAMES, 0); ok, im = cap.read(); want = 0
+        self.caps[name] = (cap, want)
+        h, w = im.shape[:2]; k = max(W / w, H / h) * (1.02 + 0.03 * min(lt / 4, 1))
+        im = cv2.resize(im, (int(w * k) + 1, int(h * k) + 1), interpolation=cv2.INTER_LINEAR)
+        y0, x0 = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2
+        im = im[y0:y0 + H, x0:x0 + W]
+        return cv2.addWeighted(im, self.dim, np.zeros_like(im), 1 - self.dim, 0)
+
 def font(ctx, size, weight="ExtraBold"):
     ctx.select_font_face("Inter " + weight if weight != "Regular" else "Inter", cairo.FONT_SLANT_NORMAL,
                          cairo.FONT_WEIGHT_BOLD if weight != "Regular" else cairo.FONT_WEIGHT_NORMAL)
@@ -135,7 +156,8 @@ def render(slug, stills=False):
     wd = os.path.join(HERE, "work", sp.get("work", slug)) + "/"
     tj = json.load(open(wd + "timing.json"))
     rate = sp.get("rate", 161.5); items = sp["items"]
-    bgs = [load_bg(n) for n in sp.get("bgs", ["ginza.jpg", "shinsaibashi-gate.jpg", "midosuji.jpg", "ginza-lights.jpg", "shinsaibashi-night.jpg", "shinsaibashi-day.jpg"])]
+    vbg = VidBG(sp["bg_videos"], sp.get("bg_dim", 0.5)) if sp.get("bg_videos") else None
+    bgs = [] if vbg else [load_bg(n) for n in sp.get("bgs", ["ginza.jpg", "shinsaibashi-gate.jpg", "midosuji.jpg", "ginza-lights.jpg", "shinsaibashi-night.jpg", "shinsaibashi-day.jpg"])]
     sc = {s["id"]: s for s in tj["scenes"]}; order = [s["id"] for s in tj["scenes"]]
     end = tj["end"] + 0.6; N = int(end * FPS)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
@@ -152,8 +174,9 @@ def render(slug, stills=False):
     for f in frames:
         t = f / FPS
         cid = next((k for k in reversed(order) if sc[k]["start"] <= t), order[0]); s0 = sc[cid]["start"]; idx = order.index(cid)
-        bg = bg_frame(bgs[idx % len(bgs)], t - s0, sc[cid]["end"] - s0 + .3, 1 if idx % 2 == 0 else -1)
-        if t - s0 < .18 and idx > 0:   # quick cut flash between scenes
+        if vbg: bg = vbg.frame(idx, t - s0)
+        else: bg = bg_frame(bgs[idx % len(bgs)], t - s0, sc[cid]["end"] - s0 + .3, 1 if idx % 2 == 0 else -1)
+        if t - s0 < .18 and idx > 0 and not vbg:   # quick cut flash between scenes
             prev = bg_frame(bgs[(idx - 1) % len(bgs)], sc[order[idx - 1]]["end"] - sc[order[idx - 1]]["start"], 9, 1)
             bg = cv2.addWeighted(prev, 1 - (t - s0) / .18, bg, (t - s0) / .18, 0)
         rgba = cv2.cvtColor(bg, cv2.COLOR_BGR2BGRA)
@@ -163,7 +186,7 @@ def render(slug, stills=False):
         rrect(ctx, 70, 120, 520, 64, 32); ctx.set_source_rgba(0, 0, 0, .55); ctx.fill()
         text(ctx, "JAPAN BY STATION · SHOPPING", 100, 163, 28, WHITE, "Bold")
         if cid == "hook":
-            a = ease(lt / .3); y = 700
+            a = 1.0 if sp.get("hook_instant") else ease(lt / .3); y = sp.get("hook_y", 700)
             hl = sp.get("hook_lines") or [["5 things", 0, 150], ["way cheaper", 1, 150], ["in Japan", 0, 150]]   # [text, yellow?, size]
             for ln, yel, sz in hl:
                 text(ctx, ln, W / 2, y + 40 * (1 - a), sz * (0.9 + .1 * a), YEL if yel else WHITE, anchor="c", stroke=16, alpha=a); y += int(sz * 1.17)

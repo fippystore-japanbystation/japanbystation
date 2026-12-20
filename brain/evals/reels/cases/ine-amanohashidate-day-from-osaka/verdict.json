@@ -1,0 +1,20 @@
+{
+ "slug": "ine-amanohashidate-day-from-osaka",
+ "spec": "reel/specs/ine-amanohashidate-day-from-osaka.json",
+ "video": "reel/out/ine-amanohashidate-day-from-osaka.mp4",
+ "why_in_set": "Booking-page round 20 Dec: KANSAITRIPS Ine boathouses + Amanohashidate tour day (BK02)",
+ "judge": {
+  "J1 visuals match each sentence (Amanohashidate single-seat chairlift, Ine funaya photos x3, boat with gulls on calm water, Amanohashidate in snow from the hill, revolving bridge, View Land monorail/chairlift)": {
+   "pass": true,
+   "why": "Ine photos are Commons funaya; gull boat clip is generic (no landmark); Amanohashidate clips are Pexels Amanohashidate; footage partly summer, snow photo for the winter view"
+  },
+  "J2 facts from the page (Klook 146607 + official checks 20 Dec 2026)": {
+   "pass": true,
+   "why": "every time/number in voice and caption is on the guide page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant people / backs (chairlift rider from behind, Tokyo Station plaza far away)"
+  }
+ }
+}

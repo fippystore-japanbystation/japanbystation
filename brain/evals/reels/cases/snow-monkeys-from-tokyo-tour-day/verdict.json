@@ -1,0 +1,20 @@
+{
+ "slug": "snow-monkeys-from-tokyo-tour-day",
+ "spec": "reel/specs/snow-monkeys-from-tokyo-tour-day.json",
+ "video": "reel/out/snow-monkeys-from-tokyo-tour-day.mp4",
+ "why_in_set": "Booking-page round 20 Dec: TOKYOTRIPS snow monkey tour vs DIY (BK01), direct test a-or-b",
+ "judge": {
+  "J1 visuals match each sentence (snow monkeys in hot spring, Shinkansen platform for the bullet train, snowy forest path for the 30-min walk)": {
+   "pass": true,
+   "why": "checked on the final frame strip"
+  },
+  "J2 facts from the page (tokyo-winter-day-trips-to-book, checked 20 Dec 2026)": {
+   "pass": true,
+   "why": "every time/number in voice and caption is on the guide page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "only distant people / backs (chairlift rider from behind, Tokyo Station plaza far away)"
+  }
+ }
+}

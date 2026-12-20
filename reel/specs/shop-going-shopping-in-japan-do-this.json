@@ -1,0 +1,125 @@
+{
+ "guide": "shopping-guide",
+ "keyword": "SHOPPING",
+ "speed": 1.1,
+ "pace": {
+  "sentence_gap": 0.12,
+  "scene_gap": 0.22
+ },
+ "rate": 161.5,
+ "slug": "shop-going-shopping-in-japan-do-this",
+ "format": "shopping",
+ "angle": "going-shopping",
+ "viral": true,
+ "work": "shop-going-do-this",
+ "hook_instant": true,
+ "music": "m_tokyostroll.mp3",
+ "promise": "Viral shopping attempt 1 (21 Dec day, VIRAL SHOPPING CHECKLIST): direct 'Going shopping in Japan? Do this first.' 3 do/don't cards, real moving street footage behind text (new shoprend.py bg_videos mode), price reveal US→Japan, send line, free-list ending. Numbers from brain/shopping-items.json free_guide_50: Japanese labels (Bao Bao Issey Miyake, Needles, BAPE, Issey Miyake, Mikimoto, Yohji Yamamoto, Onitsuka Tiger) save 33–59% → 'up to 59%' true max; Japanese sneakers US $495 → Japan $204 (row 20/21, ¥33,000/161.5); luxury watches rows 43–49 save $1,065–3,934 each → '$1,000+ less on every one' true min; Breitling US $14,900 → Japan $10,966 (row 49); 'some big luxury houses cost the same or more' = shopping page (Chanel, Van Cleef & Arpels cost more; no names said). No brand names, no yen talk.",
+ "hook_lines": [
+  [
+   "Going shopping",
+   0,
+   118
+  ],
+  [
+   "in Japan?",
+   1,
+   150
+  ],
+  [
+   "Do this first.",
+   0,
+   118
+  ]
+ ],
+ "hook_sub": "free list of 50 at the end",
+ "hook_y": 640,
+ "bg_videos": [
+  "sh_st3.mp4",
+  "sh_st5.mp4",
+  "sh_st2.mp4",
+  "sh_st4.mp4",
+  "sh_bags.mp4"
+ ],
+ "bg_dim": 0.5,
+ "items": [
+  {
+   "cat": "Japanese labels",
+   "brands": "Buy the Japanese designer labels first",
+   "big": "UP TO 59% LESS",
+   "small": "sneakers: US $495 → Japan $204"
+  },
+  {
+   "cat": "Big pieces",
+   "brands": "Price the luxury watches before you fly",
+   "big": "$1,000+ LESS",
+   "small": "US $14,900 → Japan $10,966"
+  },
+  {
+   "cat": "Not everything",
+   "brands": "Some big luxury houses cost more in Japan",
+   "big": "CHECK FIRST",
+   "small": "compare both prices"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "clauses": [
+    [
+     "Going shopping in Japan? Do this first.",
+     "Going shopping in Japan? Do this first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clauses": [
+    [
+     "Buy the Japanese labels first. Up to fifty-nine percent less.",
+     "Buy the Japanese labels first. Up to 59% less."
+    ],
+    [
+     "Sneakers: four ninety-five in the US, two oh four in Japan.",
+     "Sneakers: $495 in the US, $204 in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clauses": [
+    [
+     "Price the big pieces. Every luxury watch in our list is over a thousand dollars less.",
+     "Price the big pieces. Every luxury watch in our list is over $1,000 less."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clauses": [
+    [
+     "Don't assume it's all cheaper. Some big luxury houses cost more in Japan.",
+     "Don't assume it's all cheaper. Some big luxury houses cost MORE in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clauses": [
+    [
+     "Send this to whoever you're shopping with.",
+     "Send this to whoever you're shopping with."
+    ],
+    [
+     "We made a free list of fifty things cheaper in Japan.",
+     "We made a FREE list of 50 things cheaper in Japan."
+    ],
+    [
+     "Comment D M, and we'll send it to you.",
+     "Comment DM, and we'll send it to you."
+    ]
+   ]
+  }
+ ],
+ "caption": "Going shopping in Japan? Do this first 🛍️🇯🇵\n\n1️⃣ Buy the Japanese designer labels first: up to 59% less than in the US in our list. Sneakers: $495 in the US, $204 in Japan.\n2️⃣ Price the big pieces before you fly: every luxury watch in our list is over $1,000 less in Japan.\n3️⃣ Don't assume it's all cheaper: some of the big luxury houses cost more in Japan. Check both prices.\n\nPrices from the brands' own US and Japan websites (December 2026).\n\n📤 Send this to whoever you're shopping with.\n💬 We made a free list of 50 things cheaper in Japan. Comment DM and we'll send it to you.\n\n🎥 Video clips: Pexels. Japan by Station is independent of any brand.\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping"
+}
