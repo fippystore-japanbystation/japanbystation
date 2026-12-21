@@ -4,8 +4,21 @@
  "video": "reel/out/ginza-food-halls-shop-or-sit.mp4",
  "why_in_set": "v3 run 20 Dec ~17:00 MYT: food decision in Tokyo ('which one to pick' port): Mitsukoshi to shop (widest choice, regional sweets, fridge lockers, 1 min from the gate), GINZA SIX to sit (underground passage to B2, café 48 seats from 8:00, free roof garden to 23:00); guide ginza-food-halls-mitsukoshi-matsuya-ginza-six",
  "judge": {
-  "J1 visuals match each sentence (Ginza street at night, Ginza Mitsukoshi at night + its lion, castella, a Japanese food counter, GINZA SIX metro access, B2 food floor, roof garden, 13F)": {"pass": true, "why": "checked on 7 frames of the final render; Commons photos of the actual stores"},
-  "J2 facts from sources checked this run or in facts.md": {"pass": true, "why": "guide facts checked 15 Dec 2026 against the stores' official pages (hours, lockers, Blue Bottle 48 seats from 8:00, roof 7:00-23:00, Ginza 4-chome gate 1 min)"},
-  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "shoppers small and in the distance"}
+  "J1 visuals match each sentence (Ginza street at night, Ginza Mitsukoshi at night + its lion, castella, a Japanese food counter, GINZA SIX metro access, B2 food floor, roof garden, 13F)": {
+   "pass": true,
+   "why": "checked on 7 frames of the final render; Commons photos of the actual stores"
+  },
+  "J2 facts from sources checked this run or in facts.md": {
+   "pass": true,
+   "why": "guide facts checked 15 Dec 2026 against the stores' official pages (hours, lockers, Blue Bottle 48 seats from 8:00, roof 7:00-23:00, Ginza 4-chome gate 1 min)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "shoppers small and in the distance"
+  }
+ },
+ "remake_21dec_pm": {
+  "pass": true,
+  "why": "OLDCAPS remake 21 Dec ~16:00 MYT: pop captions + hook.short checked on --stills sheet; new footage (Pexels + Wikimedia Commons, all Japan, no private faces up close); automatic grader all PASS; spoken hook <= 8 words; 34-38 s"
  }
 }

@@ -1,0 +1,205 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_petals.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "snow-monkeys-3-rules-or-you-leave",
+ "format": "instead3",
+ "angle": "what-to-watch-out-for",
+ "test": "payoff1s",
+ "payoff1s": true,
+ "keyword": "JIGOKUDANI",
+ "guide": "jigokudani-snow-monkeys-from-tokyo",
+ "hook_type": "PAYOFF FIRST (monkeys in the bath) → 3 RULES",
+ "opening_type": "snow monkeys in the hot spring, close",
+ "series": "Japan this winter",
+ "emph": [
+  "wild",
+  "food",
+  "threat",
+  "selfie sticks",
+  "asked to leave"
+ ],
+ "pronounce": [
+  "Jigokudani",
+  "Nagano"
+ ],
+ "promise": "Ling 21 Dec 14:00 NEXT TOPIC (PLAYBOOK PRACTICAL 'WHAT TO WATCH OUT FOR'): the snow monkey park rules. Facts only from site/guides/jigokudani-snow-monkeys-from-tokyo.html section 'At the park: the rules that get people sent home' (checked 11 Dec 2026 from the park's official site): no fences, wild monkeys walk right past you; don't show or give food, don't touch, don't stare into their eyes (a threat to a monkey), step away if a young one comes close; photos and even flash fine; selfie sticks, drones and putting your camera into the bath banned; rule-breakers asked to leave. Guide has more: Ex24 bus pass since 5 Dec, train pass, icy 35-min walk + crampons, timed day from Tokyo, live camera, entry price. Different angle from jigokudani-snow-monkeys (5 things) and the two from-Tokyo Reels.",
+ "hook": {
+  "tag": "JAPAN THIS WINTER",
+  "lines": [
+   "Snow monkeys:",
+   "3 rules, or you leave"
+  ],
+  "short": "Snow monkeys|3 rules"
+ },
+ "cover": {
+  "title": "Snow monkeys:|[3 rules] or you leave",
+  "category": "JAPAN THIS WINTER",
+  "color": "sky",
+  "clip": "sm2_18384680.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sm2_18384680.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Snow monkeys: three rules, or you leave.",
+     "Snow monkeys: 3 rules, or you leave."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sm2_38114734.mp4"
+    ],
+    [
+     "sm2_17623715.mp4"
+    ],
+    [
+     "sm2_17608461.mp4"
+    ],
+    [
+     "sm2_37605967.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: no touching, and no food.",
+     "One: no touching, and no food."
+    ],
+    [
+     "There are no fences. These monkeys are wild, and they walk right past you.",
+     "There are no fences. These monkeys are wild, and they walk right past you."
+    ],
+    [
+     "Don't show them food, and never give them any.",
+     "Don't show them food, and never give them any."
+    ],
+    [
+     "If a young one comes close, just step away.",
+     "If a young one comes close, just step away."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "No touching, no food",
+    "small": "wild monkeys, no fences"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sm2_17583806.mp4"
+    ],
+    [
+     "sm2_17621611.mp4"
+    ],
+    [
+     "sm2_17608456.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't stare into their eyes.",
+     "Two: don't stare into their eyes."
+    ],
+    [
+     "To a monkey, a stare is a threat.",
+     "To a monkey, a stare is a threat."
+    ],
+    [
+     "Photos are fine, even with flash. Just give them room.",
+     "Photos are fine, even with flash. Just give them room."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Don't stare",
+    "small": "to a monkey, a stare = a threat"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sm2_17621618.mp4"
+    ],
+    [
+     "sm2_17583857.mp4"
+    ],
+    [
+     "sm2_17583854.mp4"
+    ],
+    [
+     "sm2_17621613.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: no selfie sticks, and no drones.",
+     "Three: no selfie sticks, and no drones."
+    ],
+    [
+     "Don't put your camera into the bath, either.",
+     "Don't put your camera into the bath, either."
+    ],
+    [
+     "Break a rule, and you're asked to leave.",
+     "Break a rule, and you're asked to leave."
+    ],
+    [
+     "Getting there? The thirty-five minute path is icy, so rent crampons at the trailhead.",
+     "Getting there? The 35-minute path is icy, so rent crampons at the trailhead."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "No selfie sticks, no drones",
+    "small": "rule-breakers are asked to leave"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sm2_17621614.mp4"
+    ],
+    [
+     "sm2_17608460.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full snow monkeys guide.",
+     "Comment DM for our full snow monkeys guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Snow monkeys: 3 rules, or you're asked to leave 🐒❄️\nJapan this winter\n\n1️⃣ No touching, no food\nThere are no fences at the snow monkey park: the monkeys are wild and walk right past you. Don't show them food, never give them any, and if a curious young one comes close, step away.\n\n2️⃣ Don't stare into their eyes\nTo a monkey, a stare is a threat. Photos are fine, even with flash.\n\n3️⃣ No selfie sticks, no drones\nAnd don't put your camera into the bath. People who break the rules are asked to leave.\n\nGetting there? The 35-minute forest path is icy: wear boots with grip, or rent crampons and sticks at the trailhead.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full snow monkeys guide: the bus pass you now need before you go, the icy 35-minute walk (crampons for rent at the trailhead), a timed day from Tokyo, and the live camera to check before you leave.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#SnowMonkeys #Jigokudani #Nagano #JapanWinter #JapanTravel"
+}

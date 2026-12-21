@@ -34,7 +34,7 @@
  "hook": {
   "tag": "OSAKA THIS WINTER",
   "lines": [
-   "A village on the sea,",
+   "A sea village,",
    "one day from Osaka"
   ],
   "short": "Sea village|from Osaka"
@@ -43,7 +43,7 @@
   "title": "A village on the sea,|[one day] from Osaka",
   "category": "OSAKA THIS WINTER",
   "color": "sky",
-  "clip": "in_vert2.mp4",
+  "clip": "in_ts.jpg",
   "t": 1
  },
  "scenes": [
@@ -51,13 +51,13 @@
    "id": "hook",
    "clips": [
     [
-     "in_vert2.mp4"
+     "in_vid.mp4"
     ]
    ],
    "clauses": [
     [
-     "A village on the sea, one day from Osaka.",
-     "A village on the sea, one day from Osaka."
+     "A sea village, one day from Osaka.",
+     "A sea village, one day from Osaka."
     ]
    ]
   },
@@ -65,16 +65,16 @@
    "id": "k1",
    "clips": [
     [
-     "in_fun2.jpg"
+     "in_ts.jpg"
     ],
     [
-     "in_funaya.jpg"
+     "in_n1.jpg"
     ],
     [
-     "in_fun3.jpg"
+     "in_n3.jpg"
     ],
     [
-     "in_gull3.mp4"
+     "in_ac1.jpg"
     ]
    ],
    "clauses": [
@@ -106,19 +106,19 @@
    "id": "k2",
    "clips": [
     [
-     "in_vert1.mp4"
+     "in_br.mp4"
     ],
     [
-     "in_cable.mp4"
+     "in_lift.mp4"
     ],
     [
      "in_moju.jpg"
     ],
     [
-     "in_bridge.mp4"
+     "in_mono.mp4"
     ],
     [
-     "in_hill.mp4"
+     "in_view.mp4"
     ]
    ],
    "clauses": [
@@ -150,7 +150,7 @@
    "id": "cta",
    "clips": [
     [
-     "in_lift.mp4"
+     "in_lift2.mp4"
     ],
     [
      "in_bay.jpg"
@@ -169,5 +169,5 @@
   }
  ],
  "caption": "A village on the sea, one day from Osaka 🌊🏠\nOsaka this winter\n\n1️⃣ Ine's houses on the water\nOn the Sea of Japan coast, each house is a boat shed and a fisherman's home in one. A little boat loops the bay for about 25 minutes with seagulls flying alongside. It's cold on the water: bring gloves and a hat.\n\n2️⃣ Then Amanohashidate\nA long strip of pine trees laid across a bay. Ride the one-seat chairlift (or the monorail) up the hill and see it stretched below you. On your own, the direct bus back to Osaka leaves at 16:45 and Ine is a separate local bus, so for both in one day the tour is easier: about 8 am to 6 pm from Osaka or Kyoto.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Kansai winter day trips guide (snow-crab lunch in Kinosaki Onsen, Himeji Castle + Arima, Nara + Uji).\n➕ Follow for more Japan tips.\n\n🎥📷 Video clips: Pexels. Photos: Asturio Cantabrio (CC BY-SA 4.0), Tetiana Stepanets (CC BY-SA 4.0), Naokijp (CC BY-SA 4.0), 663highland (CC BY 2.5), via Wikimedia Commons.\n\n#Amanohashidate #Kyoto #Osaka #JapanTravel #JapanWinter",
- "remake": "OLDCAPS 21 Dec: re-render with the pop-caption kit (footage may be similar/general)"
+ "remake": "OLDCAPS 21 Dec: re-rendered with the pop-caption kit (run ~16:00); new footage, all of Japan (old clips were gone); spoken hook cut to 7 words"
 }
