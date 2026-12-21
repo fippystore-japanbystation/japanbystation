@@ -1,0 +1,191 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-sumo-show-before-march",
+ "format": "daytrip",
+ "round": "booking-page",
+ "test": "moretips",
+ "keyword": "OSAKAWINTER",
+ "guide": "osaka-winter-unique-things-to-book",
+ "music": "m_japansnacks.mp3",
+ "hook_type": "QUESTION + INSTANT ANSWER → 2 POINTS",
+ "opening_type": "d-question-instant-answer",
+ "opening_clip": "commons:Jonidan bout 2009 Sep (FourTildes) push-in → pexels:37606282 walking Shinsekai toward Tsutenkaku",
+ "series": "Osaka this winter",
+ "emph": [
+  "March",
+  "English",
+  "ring",
+  "salt"
+ ],
+ "pronounce": [
+  "Shinsekai",
+  "Tsutenkaku",
+  "Osaka",
+  "sumo"
+ ],
+ "more": [
+  "Snow in the morning, a hot spring after",
+  "A food night that solves \"where do we eat?\"",
+  "Pound your own mochi (a year-end tradition)"
+ ],
+ "promise": "Booking-page round: osaka-winter-unique-things-to-book (OSAKAWINTER), DM = the sumo show WC8kJzNI (ONE Klook line). Facts from the page (Klook checked 17 Dec 2026): Osaka's official tournament only in March; the Shinsekai show near Tsutenkaku = full bouts between former sumo wrestlers, techniques explained in English, audience can step into the ring (friendly match, throw the salt, photos), snacks + one drink included, works in any weather, dinner around the corner. moretips: 3 more = the other 3 h2s (snow + Arima, food tour, mochi). Footage: real sumo photos (Commons) are tournament/practice shots, never labelled as the show; Shinsekai street = Pexels.",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "Sumo in Osaka?",
+   "No tournament until March"
+  ],
+  "short": "Sumo in Osaka?|No tournament till March"
+ },
+ "cover": {
+  "title": "Sumo in Osaka?|[Not till March]|Do this instead",
+  "category": "OSAKA THIS WINTER",
+  "color": "coral",
+  "clip": "su_jonidan.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "su_jonidan.jpg"
+    ],
+    [
+     "su_shinsekai1.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sumo in Osaka?",
+     "Sumo in Osaka?"
+    ],
+    [
+     "No tournament until March.",
+     "No tournament until March."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "su_tower.mp4"
+    ],
+    [
+     "su_osaka_a.jpg"
+    ],
+    [
+     "su_stable.jpg"
+    ],
+    [
+     "su_street.mp4"
+    ],
+    [
+     "su_hatoya.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book the sumo show in Shinsekai.",
+     "One: book the sumo show in Shinsekai."
+    ],
+    [
+     "Former sumo wrestlers fight full bouts, close to the ring.",
+     "Former sumo wrestlers fight full bouts, close to the ring."
+    ],
+    [
+     "A host explains every move in English.",
+     "A host explains every move in English."
+    ],
+    [
+     "Snacks and one drink are included.",
+     "Snacks and one drink are included."
+    ],
+    [
+     "It's a show, not a tournament, and that's why you get this close.",
+     "It's a show, not a tournament, and that's why you get this close."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The sumo show in Shinsekai",
+    "small": "full bouts · explained in English"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "su_shokkiri.jpg"
+    ],
+    [
+     "su_jan02.jpg"
+    ],
+    [
+     "su_osaka_c.jpg"
+    ],
+    [
+     "su_shinsekai2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: you can step into the ring.",
+     "Two: you can step into the ring."
+    ],
+    [
+     "Kids and adults try a friendly match, throw the salt, and take photos with the wrestlers.",
+     "Kids and adults try a friendly match, throw the salt, and take photos with the wrestlers."
+    ],
+    [
+     "It's good for families, first-timers, and a rainy evening.",
+     "It's good for families, first-timers, and a rainy evening."
+    ],
+    [
+     "It works in any weather, and dinner is around the corner.",
+     "It works in any weather, and dinner is around the corner."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Step into the ring",
+    "small": "try a bout · throw the salt · photos"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "su_canal.mp4"
+    ],
+    [
+     "su_shinsekai3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three more winter picks in our full guide.",
+     "3 more winter picks in our full guide."
+    ],
+    [
+     "Comment D M, we'll send it.",
+     "Comment DM, we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sumo in Osaka? No tournament until March 🤼‍♂️🗼\nOsaka this winter\n\n1️⃣ Book the sumo show in Shinsekai\nOsaka's official tournament only happens in March. The rest of the year, the sumo show near Tsutenkaku Tower is how you see it up close: full bouts between former sumo wrestlers, with a host explaining the techniques in English. Snacks and one drink are included.\n\n2️⃣ You can step into the ring\nKids and adults can try a friendly match, throw the purifying salt and take photos with the wrestlers. It works in any weather, and Shinsekai's kushikatsu places are around the corner for dinner.\n\n📤 Send this to whoever you're going with.\n💬 3 more winter things to book in our full Osaka guide (a snow day with a hot spring after, a food night, pounding your own mochi). Comment DM and we'll send it.\n\n📷 Photos via Wikimedia Commons: FourTildes (CC BY-SA 3.0), Richard Giles (CC BY-SA 2.0), tjabeljan (CC BY 2.0), RuinDig/Yuki Uchida (CC BY 4.0); sumo photos are from tournaments and practice, not the show. 🎥 Video clips: Pexels.\n\n#Osaka #Sumo #Shinsekai #OsakaTravel #JapanWinter"
+}

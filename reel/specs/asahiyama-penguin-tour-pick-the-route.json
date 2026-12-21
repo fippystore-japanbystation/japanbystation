@@ -1,0 +1,181 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "asahiyama-penguin-tour-pick-the-route",
+ "format": "daytrip",
+ "round": "booking-page",
+ "test": "payoff1s",
+ "keyword": "SAPPOROWINTER",
+ "guide": "sapporo-winter-day-trips-to-book",
+ "music": "m_petals.mp3",
+ "hook_type": "DON'T MISTAKE → 2 POINTS",
+ "opening_type": "c-dont-mistake",
+ "opening_clip": "commons:Asahiyama zoo Penguin (Keyaki) penguins walking in snow push-in → pexels:37564964 JR train pulling through snow",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "11:00",
+  "2:30",
+  "500",
+  "both",
+  "dusk"
+ ],
+ "pronounce": [
+  "Asahiyama",
+  "Asahikawa",
+  "Sapporo",
+  "Ningle",
+  "Biei"
+ ],
+ "promise": "Booking-page round: sapporo-winter-day-trips-to-book (SAPPOROWINTER), DM first option = Asahiyama penguins tour aFC9Hrzb. Facts: page (Klook checked 6/15 Dec 2026): king penguins walk a 500 m loop through the snow, right past you; packages differ (some name zoo + Ningle Terrace but not the Blue Pond) — pick one naming both; 10–10.5 h; Ningle Terrace huts light up at dusk. Penguin walk 11:00 and 14:30, from 20 Dec this winter, zoo closed 30 Dec–1 Jan (Asahiyama Zoo official via hokkaido-winter-3-5-or-7-days, checked 21 Dec 2026). New angle vs older penguin Reels: the booking decision (which package), not 3 ways.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Penguin tour from Sapporo?",
+   "Don't book the wrong route"
+  ],
+  "short": "Penguin tour?|Don't book the wrong route"
+ },
+ "cover": {
+  "title": "Penguin tour?|[Pick the right route]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "pg_01.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "pg_01.jpg"
+    ],
+    [
+     "pg_train.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Penguin tour from Sapporo?",
+     "Penguin tour from Sapporo?"
+    ],
+    [
+     "Don't book the wrong route.",
+     "Don't book the wrong route."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "pg_walk.jpg"
+    ],
+    [
+     "pg_ohsama.jpg"
+    ],
+    [
+     "pg_tobog.jpg"
+    ],
+    [
+     "pg_nayoro.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the penguins walk at eleven and two thirty.",
+     "One: the penguins walk at 11:00 and 2:30."
+    ],
+    [
+     "King penguins walk a five hundred metre loop through the snow, right past you.",
+     "King penguins walk a 500 m loop through the snow, right past you."
+    ],
+    [
+     "This winter the walks started on December twentieth.",
+     "This winter the walks started on December 20."
+    ],
+    [
+     "The zoo is shut from December thirtieth to January first.",
+     "The zoo is shut from December 30 to January 1."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Walks at 11:00 and 2:30",
+    "small": "500 m loop · zoo shut 30 Dec–1 Jan"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "pg_road.mp4"
+    ],
+    [
+     "pg_tree.mp4"
+    ],
+    [
+     "pg_birch.mp4"
+    ],
+    [
+     "pg_ningle.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: read the route before you book.",
+     "Two: read the route before you book."
+    ],
+    [
+     "Some packages stop at Ningle Terrace, but skip the Blue Pond.",
+     "Some packages stop at Ningle Terrace, but skip the Blue Pond."
+    ],
+    [
+     "Want both? Pick one that names both. It's about ten hours.",
+     "Want both? Pick one that names both. It's about 10 hours."
+    ],
+    [
+     "At Ningle Terrace, be there at dusk, when the huts light up.",
+     "At Ningle Terrace, be there at dusk, when the huts light up."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Read the route first",
+    "small": "Blue Pond + Ningle? pick one naming both"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "pg_back.jpg"
+    ],
+    [
+     "pg_tree2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for the tour and the walk times.",
+     "Comment DM for the tour and the walk times."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Penguin tour from Sapporo? Don't book the wrong route 🐧❄️\nHokkaido this winter\n\n1️⃣ The penguins walk at 11:00 and 14:30\nAt Asahiyama Zoo in Asahikawa, king penguins walk a 500 m loop through the snow, right past you. This winter the walks started on 20 December. The zoo is closed 30 December to 1 January.\n\n2️⃣ Read the route before you book\nThe day tours from Sapporo come in several packages: some stop at Ningle Terrace but not the Blue Pond. If you want both, pick one that names both. It's a 10 to 10.5-hour day. At Ningle Terrace, try to be there at dusk, when the little wooden huts light up in the snow.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the tour, the walk times and our 3 Sapporo winter day trips (with Otaru + a snow park, and Noboribetsu's Hell Valley).\n➕ Follow for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: 欅 (Keyaki), 青子守歌 (CC BY-SA 3.0), なよろ (CC BY-SA 4.0), all Asahiyama Zoo. 🎥 Video clips: Pexels.\n\n#Asahiyama #Hokkaido #Sapporo #Penguins #HokkaidoWinter"
+}

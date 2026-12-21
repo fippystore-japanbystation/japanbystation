@@ -1,0 +1,169 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-new-year-sales-go-on-the-2nd",
+ "format": "shopping",
+ "angle": "new-year-sales",
+ "viral": true,
+ "keyword": "SHOPPING",
+ "guide": "new-year-in-tokyo-2026-2027",
+ "music": "m_tokyostroll.mp3",
+ "hook_type": "QUESTION + INSTANT ANSWER (DATE) → 2 POINTS",
+ "opening_type": "b-number-date",
+ "opening_clip": "commons:Fukubukuro-5000yen-2010 (Nesnad) lucky-bag sign push-in → pexels:28869249 walking a Shibuya shopping street",
+ "grader_note": "Shopping Reel: ends 'Comment DM for our free Japan shopping guide.' (Ling 21 Dec 08:00); the DM-ending wording check may flag this, accepted. Opening title is a pop-caption hook (POP CAPTIONS wins over old static-title checks).",
+ "series": "Tokyo New Year",
+ "emph": [
+  "January 2",
+  "10:00",
+  "3rd",
+  "5 pm",
+  "ATMs"
+ ],
+ "pronounce": [
+  "Isetan",
+  "Mitsukoshi",
+  "Takashimaya",
+  "Shinjuku",
+  "Nihombashi",
+  "Ginza",
+  "Tokyo"
+ ],
+ "promise": "Shopping Reel (1 of the day's 2), viral shopping attempt, angle new-year-sales (department stores; not a price list, no brands, no US compare). Facts from new-year-in-tokyo-2026-2027 (store notices read 16 Dec 2026): big department stores closed 1 Jan; Isetan Shinjuku, Nihombashi Mitsukoshi, Ginza Mitsukoshi first sale 2 Jan 10:00–18:00; Shinjuku + Nihombashi Takashimaya closed 1–2 Jan, Shinjuku reopens 3 Jan 9:30; 31 Dec Isetan Shinjuku + Nihombashi Mitsukoshi 10:00–17:00, Ginza Mitsukoshi to 18:00; banks closed 31 Dec–3 Jan, convenience-store ATMs still work.",
+ "hook": {
+  "tag": "TOKYO NEW YEAR",
+  "lines": [
+   "Tokyo New Year sales?",
+   "Go on January 2"
+  ],
+  "short": "Tokyo New Year sales?|Go on January 2"
+ },
+ "cover": {
+  "title": "Tokyo New Year sales?|[Go on Jan 2]",
+  "category": "TOKYO NEW YEAR",
+  "color": "coral",
+  "clip": "ny_fuku2010.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ny_fuku2010.jpg"
+    ],
+    [
+     "ny_street.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo New Year sales?",
+     "Tokyo New Year sales?"
+    ],
+    [
+     "Go on January second.",
+     "Go on January 2."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ny_isetan.jpg"
+    ],
+    [
+     "ny_mitsu.jpg"
+    ],
+    [
+     "ny_mitsuin.jpg"
+    ],
+    [
+     "ny_fuku1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: on January first, the big stores are shut.",
+     "One: on January 1, the big stores are shut."
+    ],
+    [
+     "Isetan Shinjuku and Mitsukoshi in Ginza and Nihombashi start their sale on the second, at ten.",
+     "Isetan Shinjuku and Mitsukoshi in Ginza and Nihombashi start their sale on the 2nd, at 10:00."
+    ],
+    [
+     "Takashimaya waits a day: Shinjuku reopens on the third, at nine thirty.",
+     "Takashimaya waits a day: Shinjuku reopens on the 3rd, at 9:30."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Sales start January 2",
+    "small": "10:00 · Takashimaya on the 3rd"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ny_tree.mp4"
+    ],
+    [
+     "ny_xmas.mp4"
+    ],
+    [
+     "ny_market.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: on New Year's Eve, shop early.",
+     "Two: on New Year's Eve, shop early."
+    ],
+    [
+     "On the thirty-first, Isetan closes at five p.m., and Ginza Mitsukoshi at six.",
+     "On the 31st, Isetan closes at 5 pm, and Ginza Mitsukoshi at 6."
+    ],
+    [
+     "Banks shut until the third, but convenience store ATMs still work.",
+     "Banks shut until the 3rd, but convenience store ATMs still work."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Dec 31: shop early",
+    "small": "Isetan 5 pm · banks shut to Jan 3"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ny_midtown.mp4"
+    ],
+    [
+     "ny_shrine.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo New Year sales? Go on January 2 🛍️🎍\nTokyo New Year\n\n1️⃣ On 1 January the big stores are shut\nIsetan Shinjuku, Nihombashi Mitsukoshi and Ginza Mitsukoshi start their first sale of 2027 on 2 January at 10:00 (open to 18:00). Takashimaya waits a day: Shinjuku is closed 1–2 January and reopens on the 3rd at 9:30, Nihombashi at 10:00.\n\n2️⃣ On New Year's Eve, shop early\nOn 31 December Isetan Shinjuku and Nihombashi Mitsukoshi close at 17:00, Ginza Mitsukoshi at 18:00. Banks are closed from 31 December to 3 January, but convenience-store ATMs still work.\n\nTimes are from the stores' own New Year notices; check again before you go.\n\n📤 Send this to whoever you're shopping with.\n💬 Comment DM for our free Japan shopping guide.\n➕ Follow for more Japan tips.\n\n📷 Photos via Wikimedia Commons: Nesnad (CC BY-SA 3.0, CC0), Kakidai (CC BY-SA 4.0), Wpcpey (CC BY 4.0). 🎥 Video clips: Pexels.\n\n#Tokyo #TokyoShopping #JapanNewYear #Fukubukuro #JapanTravel"
+}

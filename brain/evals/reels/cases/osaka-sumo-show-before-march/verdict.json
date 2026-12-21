@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-sumo-show-before-march",
+ "spec": "reel/specs/osaka-sumo-show-before-march.json",
+ "video": "reel/out/osaka-sumo-show-before-march.mp4",
+ "why_in_set": "v3 run 22 Dec ~04:00 MYT: booking-page round (osaka-winter-unique-things-to-book, OSAKAWINTER, DM = sumo show); moretips test (3 more = page h2s)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Real sumo photos (Osaka March tournament, jonidan bout, stable practice, shokkiri, ring-entry) under sumo words, never labelled as the show; Shinsekai/Tsutenkaku Pexels walk under Shinsekai words; Dotonbori canal only under the ending"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "Osaka winter unique-things page, Klook facts checked 17 Dec 2026 (show content, snacks + drink, March-only tournament)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "Shinsekai crowd at a distance; wrestlers are performers in public tournament photos; no minors close"
+  }
+ }
+}

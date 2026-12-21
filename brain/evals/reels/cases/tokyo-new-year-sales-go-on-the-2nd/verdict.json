@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-new-year-sales-go-on-the-2nd",
+ "spec": "reel/specs/tokyo-new-year-sales-go-on-the-2nd.json",
+ "video": "reel/out/tokyo-new-year-sales-go-on-the-2nd.mp4",
+ "why_in_set": "v3 run 22 Dec ~04:00 MYT: shopping Reel (viral shopping, angle new-year-sales), SHOPPING ending",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Fukubukuro sign, Isetan Shinjuku and Mitsukoshi Nihombashi exteriors + interior, lucky-bag shoppers (Commons); Shibuya street, Marunouchi lights, Ameyoko, Midtown, Meiji Jingu in snow (Pexels, all Tokyo). Osaka Umeda clip removed after the stills check"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "new-year-in-tokyo-2026-2027 (store New Year notices read 16 Dec 2026)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "shoppers from behind / small in frame"
+  }
+ }
+}
