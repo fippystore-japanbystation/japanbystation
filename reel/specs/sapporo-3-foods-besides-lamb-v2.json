@@ -1,0 +1,194 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "BESIDES THE FAMOUS ONE (lamb BBQ) → 3 NAMED FOODS + PLACES",
+ "opening_type": "d-question-answer",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-3-foods-besides-lamb-v2",
+ "keyword": "JINGISUKAN",
+ "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+ "music": "m_japansnacks.mp3",
+ "emph": [
+  "1 a.m.",
+  "cash",
+  "Wednesdays",
+  "three times",
+  "parfait"
+ ],
+ "pronounce": [
+  "Shingen",
+  "Susukino",
+  "Sumire",
+  "zangi",
+  "Hotei",
+  "Sapporo"
+ ],
+ "promise": "early5 #2 (Ling 21 Dec 22:48), revised version of sapporo-3-foods-besides-lamb (1,797 views, 43 saves). Facts from sapporo-everyday-eats-jingisukan-miso-ramen.html (checked 4 Dec 2026, page re-read this run): Ramen Shingen Minami 6-jo 11:00–1:00 every day, ~¥1,000, no cards (PayPay ok); Sumire Nakanoshima closed Wednesdays, winter weekdays 10:00–18:00; Hotei Red Brick Terrace 3F zangi, tourism office: three fryings, first piece plain then sauce, 11:00–14:30 + 17:00–21:30 daily; shime parfait = food culture that started in Sapporo (Visit Sapporo), Susukino dessert bars. New vs original: Shingen (open to 1 am) instead of Sumire, triple-fried, plain-then-sauce.",
+ "series": "Hokkaido this winter",
+ "hook": {
+  "tag": "SAPPORO FOOD",
+  "lines": [
+   "Done with lamb BBQ?",
+   "3 Sapporo foods next"
+  ],
+  "short": "Done with lamb BBQ?|3 Sapporo foods next"
+ },
+ "cover": {
+  "title": "Done with lamb BBQ?|[3 Sapporo foods next]",
+  "category": "SAPPORO FOOD",
+  "color": "sun",
+  "clip": "sf_pan.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sf_pan.mp4"
+    ],
+    [
+     "sf_susu2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Done with lamb BBQ? Three Sapporo foods next.",
+     "Done with lamb BBQ? 3 Sapporo foods next."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sf_shop.mp4"
+    ],
+    [
+     "sf_miso1.jpg"
+    ],
+    [
+     "sf_sapnight.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: miso ramen, open till one a.m.",
+     "One: miso ramen, open till 1 a.m."
+    ],
+    [
+     "Ramen Shingen in Susukino, about a thousand yen. Bring cash: no cards.",
+     "Ramen Shingen in Susukino, about ¥1,000. Bring cash: no cards."
+    ],
+    [
+     "The famous Sumire shuts on Wednesdays, and at six on winter weekdays.",
+     "The famous Sumire shuts on Wednesdays, and at 6 on winter weekdays."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Miso ramen till 1 a.m.",
+    "small": "Shingen · ~¥1,000 · cash only"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sf_zangi1.jpg"
+    ],
+    [
+     "sf_zangi2.jpg"
+    ],
+    [
+     "sf_snow.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: zangi, Hokkaido's fried chicken.",
+     "Two: zangi, Hokkaido's fried chicken."
+    ],
+    [
+     "Hotei, near Sapporo Station, fries it three times.",
+     "Hotei, near Sapporo Station, fries it three times."
+    ],
+    [
+     "Eat the first piece plain, then the second with the sauce.",
+     "Eat the first piece plain, then the second with the sauce."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Zangi, fried 3 times",
+    "small": "Hotei · open every day"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sf_parfait.jpg"
+    ],
+    [
+     "sf_ice.mp4"
+    ],
+    [
+     "sf_susu.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: end the night with a parfait, not ramen.",
+     "Three: end the night with a parfait, not ramen."
+    ],
+    [
+     "Sapporo's tourism office calls it a food culture that started here.",
+     "Sapporo's tourism office calls it a food culture that started here."
+    ],
+    [
+     "Look for the dessert bars around Susukino.",
+     "Look for the dessert bars around Susukino."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "3",
+    "title": "A late-night parfait",
+    "small": "Sapporo's own after-dinner habit"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sf_yaki.mp4"
+    ],
+    [
+     "sf_ramen2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for all six places and their hours.",
+     "Comment DM for all 6 places and their hours."
+    ]
+   ]
+  }
+ ],
+ "caption": "Done with lamb BBQ? 3 Sapporo foods next 🍜🍗🍨\nHokkaido this winter\n\n1️⃣ Miso ramen, open till 1 a.m.\nRamen Shingen (Minami 6-jo, 10 minutes from Susukino Station) is open 11:00 to 1:00 every day, about ¥1,000. Bring cash: no cards (PayPay works). The famous Sumire main shop is closed on Wednesdays and shuts at 18:00 on winter weekdays.\n\n2️⃣ Zangi, Hokkaido's fried chicken\nHotei at Red Brick Terrace (3F, a few minutes from Sapporo Station) is famous for big zangi: marinated first, then fried three times. Eat the first piece plain, the second with the sauce. Open every day, 11:00–14:30 and 17:00–21:30.\n\n3️⃣ End the night with a parfait, not ramen\nVisit Sapporo calls the \"shime parfait\" a food culture that started in Sapporo: after dinner and drinks, a tall, carefully built parfait. Look for the dessert bars around Susukino.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM and we'll send all 6 places with hours, closing days and which ones take cards.\n➕ Follow for more Hokkaido tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Choi2451 (CC BY-SA 4.0), ノボホショコロトソ (CC BY 4.0), 欅 (CC BY-SA 3.0), Endou subaru (CC0), Keith Blayney (CC BY-SA 3.0).\n\n#Sapporo #Hokkaido #SapporoFood #MisoRamen #JapanWinter",
+ "format": "instead3",
+ "test": "early5",
+ "recut_of": "sapporo-3-foods-besides-lamb",
+ "opening_clip": "pexels:28164172 (lamb and onions sizzling on an iron pan) → Susukino at night (Choi2451)"
+}

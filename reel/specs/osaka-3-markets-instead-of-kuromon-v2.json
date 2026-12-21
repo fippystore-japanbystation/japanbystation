@@ -1,0 +1,203 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "hook_type": "BESIDES THE FAMOUS ONE → 3 NAMED MARKETS (one number each)",
+ "opening_type": "e-besides-famous",
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-3-markets-instead-of-kuromon-v2",
+ "keyword": "MARKET",
+ "guide": "osaka-local-markets",
+ "music": "m_japansnacks.mp3",
+ "emph": [
+  "Kizu",
+  "cash",
+  "Wednesday",
+  "Tsuruhashi",
+  "150",
+  "2.6"
+ ],
+ "pronounce": [
+  "Kuromon",
+  "Kizu",
+  "Daikokucho",
+  "Tsuruhashi",
+  "Sennichimae",
+  "Tenjinbashisuji",
+  "Namba"
+ ],
+ "promise": "early5 #1 (Ling 21 Dec 22:48: 'osaka 除了 Kuromon Market 你必须知道的其他 market'), revised version of osaka-3-markets-instead-of-kuromon (1,874 views, 52 saves). Facts re-checked this run on osaka-local-markets.html (Kizu calendar checked 17 Dec 2026): Kizu one stop south of Namba, Daikokucho Exit 1, 3 min; stalls from ~6:00, mostly shut by 11:00; seafood bowls from 6:00 (Kizu Uoichi Shokudo); cash, no ATM inside; closed Sun + holidays and many Wednesdays (23 Dec and every Wednesday in January), shut 1–4 Jan; Tsuruhashi: Sennichimae Line direct from Namba, Miyuki-dori Koreatown 10–15 min south, ~150 shops; Tenjinbashisuji ~2.6 km covered, ~600 shops, ~40 min end to end. New vs the original: the January closing days, cash/no ATM, Koreatown 150 shops, 600 shops.",
+ "series": "Osaka this winter",
+ "hook": {
+  "tag": "OSAKA FOOD",
+  "lines": [
+   "Kuromon too crowded?",
+   "3 markets locals use"
+  ],
+  "short": "Kuromon too crowded?|3 markets locals use"
+ },
+ "cover": {
+  "title": "Kuromon too crowded?|[3 markets locals use]",
+  "category": "OSAKA FOOD",
+  "color": "coral",
+  "clip": "om_kuromon.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "om_kuromon.jpg"
+    ],
+    [
+     "om_namba.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kuromon too crowded? Three markets locals use.",
+     "Kuromon too crowded? 3 markets locals use."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "om_kizu2.jpg"
+    ],
+    [
+     "om_kizu1.jpg"
+    ],
+    [
+     "om_kaisen.jpg"
+    ],
+    [
+     "om_kizu3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Kizu Market, for a seafood breakfast.",
+     "One: Kizu Market, for a seafood breakfast."
+    ],
+    [
+     "It's one stop south of Namba, three minutes from Daikokucho Exit 1.",
+     "It's one stop south of Namba, 3 minutes from Daikokucho Exit 1."
+    ],
+    [
+     "Seafood bowls from six a.m. Bring cash: there's no ATM inside.",
+     "Seafood bowls from 6 am. Bring cash: there's no ATM inside."
+    ],
+    [
+     "In January it's shut every Wednesday, and from the first to the fourth.",
+     "In January it's shut every Wednesday, and from the 1st to the 4th."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Kizu Market",
+    "small": "seafood bowls from 6 am · cash"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "om_tsuru1.jpg"
+    ],
+    [
+     "om_eve.mp4"
+    ],
+    [
+     "om_tsuru2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Tsuruhashi, for Korean barbecue.",
+     "Two: Tsuruhashi, for Korean barbecue."
+    ],
+    [
+     "The Sennichimae Line runs straight there from Namba.",
+     "The Sennichimae Line runs straight there from Namba."
+    ],
+    [
+     "Then walk fifteen minutes to Koreatown: about a hundred and fifty shops.",
+     "Then walk 15 minutes to Koreatown: about 150 shops."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Tsuruhashi",
+    "small": "Korean BBQ · Koreatown 150 shops"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "om_tenjin3.jpg"
+    ],
+    [
+     "om_alley.mp4"
+    ],
+    [
+     "om_arcade.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Tenjinbashisuji, for a rainy day.",
+     "Three: Tenjinbashisuji, for a rainy day."
+    ],
+    [
+     "It's two point six kilometres, covered end to end, with about six hundred shops.",
+     "It's 2.6 km, covered end to end, with about 600 shops."
+    ],
+    [
+     "Start at Minamimorimachi and walk north.",
+     "Start at Minamimorimachi and walk north."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Tenjinbashisuji",
+    "small": "2.6 km covered · ~600 shops"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "om_canal.mp4"
+    ],
+    [
+     "om_dotfood.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for Kizu's open days and where to eat.",
+     "Comment DM for Kizu's open days and where to eat."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kuromon too crowded? 3 markets locals use 🐟🔥🛍️\nOsaka food\n\n1️⃣ Kizu Market, for a seafood breakfast\nA chefs' wholesale market one subway stop south of Namba (Daikokucho Exit 1, 3 minutes on foot). Seafood bowls from 6 am, most stalls shut by 11. Bring cash: there's no ATM inside. Closed Sundays and holidays, and many Wednesdays: in January every Wednesday, plus 1–4 January.\n\n2️⃣ Tsuruhashi, for Korean barbecue\nA maze of covered lanes right outside Tsuruhashi Station, full of grill restaurants, kimchi shops and fish stalls. The Sennichimae Line runs straight there from Namba. Walk 10–15 minutes south to Miyuki-dori Koreatown: about 150 shops.\n\n3️⃣ Tenjinbashisuji, for a rainy day\nAbout 2.6 km of covered shopping street with around 600 shops, from croquettes to old coffee shops. Start at Minamimorimachi and walk north; about 40 minutes end to end.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM and we'll send Kizu's open days for the next weeks, the 8 places to eat at Kizu, and a sushi counter inside Osaka's main wholesale market.\n➕ Follow for more Osaka tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Mc681 (CC BY-SA 4.0), m-louis (CC BY-SA 2.0), KENPEI (CC BY-SA 3.0), 海鮮ドン (CC BY-SA 4.0), Oilstreet (CC BY 2.5), andyket (CC BY 2.0), DVMG (CC BY 3.0).\n\n#Osaka #OsakaFood #KizuMarket #Tsuruhashi #JapanTravel",
+ "format": "instead3",
+ "test": "early5",
+ "recut_of": "osaka-3-markets-instead-of-kuromon",
+ "opening_clip": "commons:Kuromon-ichiba in 201408 (Mc681) push-in → pexels:30484176 moving crowd in an Osaka shopping arcade"
+}

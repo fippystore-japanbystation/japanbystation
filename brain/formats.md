@@ -65,3 +65,4 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 ## Opening clip log (7-day no-reuse rule, Ling 21 Dec 23:28)
 - 22 Dec 00:40 MYT: pexels 17623715 (snow-monkeys-3-rules, c) · 6831076 (sapporo-ice-fishing-tempura, d) · 41119817 (tokyo-station-gifts, b) · 35468442 (mt-fuji-tour-2-things, a) · 36017334 (ginza-food-halls, d)
 - 22 Dec 00:55 MYT: pexels 18672145 (shop-kinetic-we-checked-1599, b count-up)
+- 22 Dec 02:30 MYT: commons Garinko2 (icebreaker redo, push-in) · commons Kinosaki Otani River 2026-02 (kinosaki redo) · pexels 34766461 (mt-fuji-5th redo, Fuji from ferry) · commons Kuromon-ichiba 201408 → pexels 30484176 (osaka-markets-v2) · pexels 28164172 (sapporo-foods-v2, lamb on iron pan)

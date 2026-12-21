@@ -13,57 +13,57 @@
  "music": "m_kyotoriver.mp3",
  "slug": "kinosaki-crab-lunch-onsen-day-from-osaka",
  "format": "daytrip",
- "round": "booking-page",
- "keyword": "KANSAITRIPS",
- "guide": "osaka-kyoto-winter-day-trips-to-book",
- "test": "payoff1s",
- "payoff1s": true,
- "hook_type": "PAYOFF FIRST (the day) → 2 POINTS",
- "opening_type": "snowy Sea of Japan coast town, then the crab",
+ "keyword": "KINOSAKI",
+ "guide": "kinosaki-onsen-from-osaka-winter-crab",
+ "test": "direct",
+ "hook_type": "QUESTION + INSTANT ANSWER (tattoo-friendly baths) → 2 POINTS",
+ "opening_type": "d-question-answer",
  "series": "Osaka this winter",
  "emph": [
-  "crab",
-  "seven thirty",
-  "seven bathhouses",
   "tattoos",
-  "1,500"
+  "¥1,500",
+  "Wednesday",
+  "10:58",
+  "6:53"
  ],
  "pronounce": [
   "Kinosaki",
-  "Hyogo",
+  "Kounotori",
+  "Ichi-no-yu",
+  "Mandara-yu",
   "Osaka"
  ],
- "promise": "Booking-page round, 2nd Reel for BK02 osaka-kyoto-winter-day-trips-to-book (KANSAITRIPS; DM = the page's one Klook option, the Amanohashidate + Ine tour). Facts from the page (checked 20 Dec 2026): bus 07:30 from Mainichi Newspaper building Osaka, back 18:45; Kasumi red snow crab course at Watanabe Fisheries, Hamasaka (Hyogo coast), 1.5 h; Kinosaki 1 h 20 min; seven public bathhouses, every one allows tattoos; day pass ¥1,500; Japanese-speaking guide; tour new, first date 22 Dec 2026; DIY: Konotori 9:10 Osaka → 11:52 Kinosaki. Experience first, no price on cards.",
+ "promise": "Redo 22 Dec (Ling 21 Dec 23:25 rules). Keyword moved from KANSAITRIPS (DM carried the Amanohashidate tour, mismatch) to KINOSAKI: its guide kinosaki-onsen-from-osaka-winter-crab has every fact and the crab tour's Klook box on the page. Facts from that page (checked 21 Dec 2026): 7 bathhouses, Satono-yu closed for renovation → 6 open; all tattoo-friendly (Visit Kinosaki); Yumepa day pass ¥1,500; Wed closes Ichi-no-yu + Mandara-yu, Thu Goshono-yu + Yanagi-yu; crab season early Nov–end Mar, ten places from a ¥1,100 bowl; Kounotori 1 Osaka 08:14 → 10:58 no change ¥5,940; last direct train 18:53; H.I.S. crab tour 07:30–18:45, only 1 h 20 in Kinosaki, baths not included.",
  "hook": {
   "tag": "OSAKA THIS WINTER",
   "lines": [
-   "Snow-crab lunch,",
-   "then hot springs"
+   "Tattoos at an onsen?",
+   "Kinosaki says yes"
   ],
-  "short": "Crab + hot springs|from Osaka"
+  "short": "Tattoos at an onsen?|Kinosaki says yes"
  },
  "cover": {
-  "title": "A snow-crab lunch,|[then a hot-spring town]",
+  "title": "Tattoos at an onsen?|[Kinosaki says yes]",
   "category": "OSAKA THIS WINTER",
   "color": "coral",
-  "clip": "ki_otani2.jpg",
-  "t": 1
+  "clip": "ki_otani.jpg",
+  "t": 0
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "ki_snow.mp4"
+     "ki_otani.jpg"
     ],
     [
-     "ki_otani2.jpg"
+     "ib_snowtrain.mp4"
     ]
    ],
    "clauses": [
     [
-     "Snow-crab lunch, then hot springs, from Osaka.",
-     "Snow-crab lunch, then hot springs, from Osaka."
+     "Tattoos at an onsen? Kinosaki says yes.",
+     "Tattoos at an onsen? Kinosaki says yes."
     ]
    ]
   },
@@ -71,101 +71,98 @@
    "id": "k1",
    "clips": [
     [
-     "ki_kasumi.jpg"
+     "ki_ichinoyu.jpg"
     ],
     [
-     "ki_crab2.jpg"
+     "ki_gosho.jpg"
     ],
     [
-     "ki_sashimi.jpg"
+     "ki_ropeway.jpg"
     ],
     [
-     "ki_osaka.mp4"
+     "ki_crabpot.jpg"
     ]
    ],
    "clauses": [
     [
-     "One: the whole day is built around lunch.",
-     "One: the whole day is built around lunch."
+     "One: all six open bathhouses allow tattoos.",
+     "One: all 6 open bathhouses allow tattoos."
     ],
     [
-     "A full course of red snow crab on the Hyogo coast, an hour and a half.",
-     "A full course of red snow crab on the Hyogo coast, an hour and a half."
+     "That's rare in Japan. One day pass for every bath is fifteen hundred yen.",
+     "That's rare in Japan. One day pass for every bath is ¥1,500."
     ],
     [
-     "Legs to crack, sweet white meat, then the seafood stalls.",
-     "Legs to crack, sweet white meat, then the seafood stalls."
+     "Avoid Wednesday: two of the big baths are closed.",
+     "Avoid Wednesday: two of the big baths are closed."
     ],
     [
-     "The bus leaves Osaka at seven thirty and is back by quarter to seven.",
-     "The bus leaves Osaka at 7:30 and is back by 6:45."
+     "Crab season runs to the end of March, with bowls from eleven hundred yen.",
+     "Crab season runs to the end of March, with bowls from ¥1,100."
     ]
    ],
    "card": {
-    "color": "sun",
+    "color": "mint",
     "kicker": "1",
-    "title": "A day built around crab",
-    "small": "leave Osaka 7:30 · back 6:45"
+    "title": "6 baths, tattoos OK",
+    "small": "day pass ¥1,500 · avoid Wednesday"
    }
   },
   {
    "id": "k2",
    "clips": [
     [
-     "ki_otani3.jpg"
+     "ki_konotori.jpg"
     ],
     [
-     "ki_otani5.jpg"
+     "ki_crab.jpg"
     ],
     [
-     "ki_motoyu.jpg"
+     "ki_gate.jpg"
     ],
     [
-     "ki_dm2.jpg"
-    ],
-    [
-     "ki_dm3.jpg"
+     "ki_sign.jpg"
     ]
    ],
    "clauses": [
     [
-     "Two: Kinosaki has seven bathhouses, and tattoos are fine in all of them.",
-     "Two: Kinosaki has 7 bathhouses, and tattoos are fine in all of them."
+     "Two: from Osaka, the train beats the tour.",
+     "Two: from Osaka, the train beats the tour."
     ],
     [
-     "It's a canal town of stone bridges and old inns.",
-     "It's a canal town of stone bridges and old inns."
+     "The crab tour gives you one hour twenty in town, baths not included.",
+     "The crab tour gives you 1 hour 20 in town, baths not included."
     ],
     [
-     "You get an hour and twenty minutes: a stroll and one bath, on a fifteen hundred yen day pass.",
-     "You get 1 hour 20: a stroll and one bath, on a ¥1,500 day pass."
+     "The eight fourteen train arrives at ten fifty-eight, no change.",
+     "The 8:14 train arrives at 10:58, no change."
     ],
     [
-     "The guide speaks Japanese. Want a long soak? Take the train instead.",
-     "The guide speaks Japanese. Want a long soak? Take the train instead."
+     "The last direct train home is at six fifty-three p.m.",
+     "The last direct train home is at 6:53 pm."
     ]
    ],
    "card": {
-    "color": "mint",
+    "color": "coral",
     "kicker": "2",
-    "title": "7 bathhouses, tattoos OK",
-    "small": "1 h 20 in town · day pass ¥1,500"
+    "title": "Train, not the tour",
+    "small": "8:14 train · last one home 18:53"
    }
   },
   {
    "id": "cta",
    "clips": [
     [
-     "ki_dm4.jpg"
+     "ki_jizo.jpg"
     ],
     [
-     "ki_night.mp4"
+     "ki_river.mp4"
     ]
    ],
    "clauses": [
     [
-     "Comment D M for our full Osaka day trips guide.",
-     "Comment DM for our full Osaka day trips guide."
+     "Comment D M for the train times and ten crab lunches.",
+     "Comment DM for the train times and 10 crab lunches."
     ],
     [
      "Follow for more Japan tips.",
@@ -174,6 +171,8 @@
    ]
   }
  ],
- "caption": "A snow-crab lunch, then a hot-spring town, one day from Osaka 🦀♨️❄️\nOsaka this winter\n\n1️⃣ A day built around crab\nThe bus leaves central Osaka at 7:30 for the Hyogo coast: a full course of red snow crab (Kasumi crab) for about an hour and a half, crab legs to crack and sweet white meat, then time at the seafood stalls. Back in Osaka at 6:45 pm.\n\n2️⃣ Kinosaki: 7 bathhouses, tattoos OK in all of them\nA canal town of stone bridges, willow trees and old inns. You get 1 hour 20 minutes: enough to stroll and slip into one bath (day pass for every bathhouse ¥1,500; each one closes one day a week).\n\nGood to know: it's a new tour (first date 22 Dec) and the guide speaks Japanese. If the crab lunch is the point, the tour is the easy way. If you'd rather have a long bath crawl and an evening by the canal, take the limited express train instead (the 9:10 from Osaka arrives 11:52).\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Osaka winter day trips guide (Ine's boathouses, Himeji + Arima, Nara + Uji).\n➕ Follow for more Japan tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Nishimuraya Kinosaki Onsen (CC BY 2.0), Asturio Cantabrio (CC BY-SA 4.0), Davide Mauro (CC BY-SA 4.0).\n\n#Kinosaki #Osaka #JapanWinter #Onsen #KansaiTravel",
- "remake": "OLDCAPS 21 Dec: re-rendered with the pop-caption kit (run ~16:00); new footage, all of Japan (old clips were gone); spoken hook cut to 7 words; short title without \"onsen\" (plain words)"
+ "caption": "Tattoos at an onsen? Kinosaki says yes ♨️🦀❄️\nOsaka this winter\n\n1️⃣ 6 open bathhouses, tattoos OK in all of them\nKinosaki Onsen has seven public bathhouses along a willow-lined canal (one is closed for renovation), and Visit Kinosaki says every one is tattoo-friendly. That's rare in Japan. The Yumepa day pass for all of them is ¥1,500. Avoid a Wednesday (Ichi-no-yu and Mandara-yu are both closed) or a Thursday (Goshono-yu and Yanagi-yu). Crab season runs to the end of March, from a ¥1,100 crab-and-egg udon bowl.\n\n2️⃣ From Osaka, the train beats the tour\nThe crab day tour gives you only 1 h 20 in town, baths not included. The Kounotori 1 leaves Osaka Station at 8:14 and arrives 10:58 with no change (¥5,940 each way, all seats reserved). The last direct train home leaves at 18:53. Better still: one night, and the baths stay open until 23:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the train times both ways, which bath closes on which day, and 10 crab lunches from ¥1,100.\n➕ Follow for more Japan tips.\n\n🎥📷 Video clip: Pexels. Photos via Wikimedia Commons: Asturio Cantabrio (CC BY-SA 4.0), にぶさま (CC BY-SA 4.0), MaedaAkihiko (CC BY-SA 4.0 / CC0), 663highland (CC BY 2.5, CC BY-SA 4.0), Nishimuraya Kinosaki Onsen (CC BY 2.0), そらみみ (CC BY-SA 3.0).\n\n#Kinosaki #Onsen #Osaka #JapanWinter #KansaiTravel",
+ "remake": "URGENT redo 22 Dec ~01:50 MYT (Ling 21 Dec 23:25): question+answer hook with the less-known fact (tattoos OK), real Kinosaki photo first, 7 → 6 open baths corrected, concrete DM ending, KINOSAKI keyword",
+ "angle": "a-or-b (train vs crab tour) + tattoo-friendly baths",
+ "opening_clip": "commons:Kinosaki_Onsen_Otani_River_2026-02 (snowy canal, Asturio Cantabrio) push-in → pexels:41553917 moving snowy train"
 }
