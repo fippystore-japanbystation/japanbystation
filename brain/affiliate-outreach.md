@@ -24,8 +24,18 @@ Excluded: sandra.meets.japan (sells her own planning guide), japan.to_world + le
 2. We're Japan by Station, a small team making checked Japan travel guides. We just finished a shopping guide: 1,599 designer pieces with their Japan price, model code and Tokyo/Osaka store. The typical piece comes out $237 less in Japan.
 3. We've opened an affiliate program for it: 40% of every sale through your link (about $7.60 per copy). Happy to send you the full guide free first. Would you like to have a look?
 
-## When someone replies yes
-Tell Ling in chat (DM check tasks: don't reply to affiliate threads yourselves beyond a short "Great, sending it over shortly!"); the main session creates a one-use 100% code after Ling's OK and sends it + the affiliate signup link.
+## When someone replies (DM check tasks handle this themselves since 21 Dec 13:07 — Ling: "你就多 check 一下吧…尽量30分钟内 check… 我不再 involve")
+Every invited creator ALREADY HAS a one-use 100% code (made 21 Dec 13:08, expires 31 Jan 2027, product 1,599 only): JBS-<HANDLE in capitals, dots → dashes> e.g. emilys.digital_diary → JBS-EMILYS-DIGITAL_DIARY, captain.japan1 → JBS-CAPTAIN-JAPAN1, ali.michael.carter → JBS-ALI-MICHAEL-CARTER, vesper_leee → JBS-VESPER_LEEE. Link = https://fippystore.gumroad.com/l/1599-things-cheaper-in-japan?code=<CODE>
+- YES / "send it" / "let me have a look": reply right away in their thread, 3 short messages 10–20 s apart:
+  1. "Great, thanks <name>! Here's your free copy (the code's already applied, so checkout shows $0): <link>"
+  2. "If it fits, you can join the affiliate program here and get your own link: https://fippystore.gumroad.com/affiliates"
+  3. "Would love to hear what you think!"
+- A question (how the 40% works, how they get paid, can they share it): answer briefly and truthfully — Gumroad tracks the sale through their own affiliate link and pays them the 40% (about $7.60 of each $19 copy) through Gumroad; they apply via the signup link above. Never promise anything else (no exclusivity, no guaranteed sales, no extra fees). If unsure, tell Ling.
+- NO / not interested: one friendly line ("No worries at all, thanks for getting back to us!") and stop.
+- After they got the copy: a thanks or feedback gets one short friendly reply; then stop. Don't chase people who don't reply.
+- Never send the PDF file itself, never post the code publicly, never give a second code to the same person.
+- Log every reply (date time, handle, what they said, what we sent) in the tables above and tell Ling in one line ("🤝 @x 回复了…已发免费码").
+Two handles were already sent their code by hand: heydrnic (JBS-HEYDRNIC), dothisinjapan (JBS-DOTHISINJAPAN).
 
 - 21 Dec 11:54: PDF stamping with buyer info turned ON for the 1,599 file (Gumroad → Content → file settings). Codes: JBS-<HANDLE>, 100%, max 1 use, expire 31 Jan 2027, product 1,599 only.
 
