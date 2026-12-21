@@ -1,0 +1,167 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_japansnacks.mp3",
+ "slug": "japan-food-halls-go-in-the-last-hour",
+ "format": "shopping",
+ "viral": true,
+ "angle": "depachika",
+ "keyword": "SHOPPING",
+ "guide": "depachika-japan-food-halls-how-they-work",
+ "test": "payoff1s",
+ "payoff1s": true,
+ "grader_note": "Shopping Reel: ending is 'Comment DM for our free Japan shopping guide' (keyword SHOPPING) per Ling 21 Dec 08:00; facts from depachika-japan-food-halls-how-they-work.",
+ "hook_type": "PAYOFF FIRST (the rule) → 2 POINTS",
+ "opening_type": "packed sushi with sale stickers in a Japanese food hall",
+ "series": "Japan trip basics",
+ "emph": [
+  "last hour",
+  "stickers",
+  "morning",
+  "take-away",
+  "10 pm"
+ ],
+ "pronounce": [
+  "Japan"
+ ],
+ "promise": "Viral shopping Reel (Japan-wide, everyone visits a department-store food hall). Facts from our guide depachika-japan-food-halls-how-they-work (checked 24 Nov 2026): no store publishes a markdown time, each counter decides; Time Out: go 30–60 min before closing when most ready-to-eat food is discounted; Tobu Ikebukuro ¥100-off and half-price stickers half an hour before close (2013); bento, sushi, deli go first; sweets/gift boxes rarely drop → buy in the morning; mostly take-away, eating by the display cases frowned upon (Tokyu Toyoko complaints 2021); proper eat-in spots + restaurant floors upstairs to ~22:00 (Isetan 7F 11–22, Daimaru Tokyo 12F to 22, 13F to 23); paper bags cost extra (¥30–50) → bring a bag. No store or brand names on screen or in voice; no prices compared.",
+ "hook": {
+  "tag": "JAPAN TRIP BASICS",
+  "lines": [
+   "Japan's food halls:",
+   "go in the last hour"
+  ]
+ },
+ "cover": {
+  "title": "Japan's food halls:|[go in the last hour]",
+  "category": "JAPAN TRIP BASICS",
+  "color": "coral",
+  "clip": "dp_sushi.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "dp_sushi.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Department store food halls: go in the last hour.",
+     "Department store food halls: go in the last hour."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "dp_depachika.jpg"
+    ],
+    [
+     "dp_tokyo.jpg"
+    ],
+    [
+     "dp_yokohama.jpg"
+    ],
+    [
+     "dp_pastry.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: dinner food gets cheaper near closing.",
+     "One: dinner food gets cheaper near closing."
+    ],
+    [
+     "Thirty to sixty minutes before close, most ready-to-eat food gets discount stickers.",
+     "30 to 60 minutes before close, most ready-to-eat food gets discount stickers."
+    ],
+    [
+     "Bento, sushi and deli go first, some at half price.",
+     "Bento, sushi and deli go first, some at half price."
+    ],
+    [
+     "Sweets and gift boxes rarely drop, so buy those in the morning.",
+     "Sweets and gift boxes rarely drop, so buy those in the morning."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Dinner food: last hour",
+    "small": "sweets & gifts: in the morning"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "dp_market.mp4"
+    ],
+    [
+     "dp_sirloin.jpg"
+    ],
+    [
+     "dp_stall.mp4"
+    ],
+    [
+     "dp_ginza2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't eat by the counters.",
+     "Two: don't eat by the counters."
+    ],
+    [
+     "It's take-away, and eating next to the cases is frowned upon.",
+     "It's take-away, and eating next to the cases is frowned upon."
+    ],
+    [
+     "Use the eat-in spots, or go upstairs: the restaurant floors stay open to about ten.",
+     "Use the eat-in spots, or go upstairs: the restaurant floors stay open to about 10 pm."
+    ],
+    [
+     "And send this to whoever you're eating with.",
+     "And send this to whoever you're eating with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Don't eat by the counters",
+    "small": "eat-in spots · restaurants upstairs"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "dp_ginza.mp4"
+    ],
+    [
+     "dp_ginza3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Japan's department store food halls: go in the last hour 🍱🍰\nJapan trip basics\n\n1️⃣ Dinner food: the last hour\nNo store publishes a time and each counter decides, but 30 to 60 minutes before closing most ready-to-eat food gets discount stickers (some at half price). Bento, sushi and deli go first. Sweets and gift boxes rarely drop, so buy those in the morning when the shelves are full.\n\n2️⃣ Don't eat by the counters\nIt's take-away, and eating next to the display cases is frowned upon. Use the proper eat-in spots, or take the lift up: the restaurant floors stay open to about 10 pm. Bring your own bag, paper ones cost a little extra.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM for our free Japan shopping guide (free download, no email needed).\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Dom Pates (CC BY 2.0), ayustety (CC BY-SA 2.0), Beth Kanter (CC BY 2.0), Schellack (public domain).\n\n#JapanTravel #Tokyo #JapaneseFood #JapanShopping #Osaka"
+}

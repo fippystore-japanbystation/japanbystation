@@ -1,0 +1,20 @@
+{
+ "slug": "niseko-powder-day-from-sapporo-hotel",
+ "spec": "reel/specs/niseko-powder-day-from-sapporo-hotel.json",
+ "video": "reel/out/niseko-powder-day-from-sapporo-hotel.mp4",
+ "why_in_set": "Booking-page round 21 Dec: NISEKOTOURS 2nd Reel (one powder day from Sapporo), moretips 4",
+ "judge": {
+  "J1 visuals match each sentence (chairlift in snowy trees, Japanese snowy highway tunnel, gondola base and slopes, snowy Sapporo night street with a bus)": {
+   "pass": true,
+   "why": "ski clips are a Japanese ski resort (same Pexels creator series), not labelled as Niseko on screen"
+  },
+  "J2 facts from the page (niseko-winter-tours-and-transfers-to-book, checked 20 Dec 2026)": {
+   "pass": true,
+   "why": "lobby pick-ups from 07:30, skiing ~11:20, ~3.5 h each way, ~5 h on snow, bus + 6-hour ticket, rental extra, return 16:30, Sapporo ~19:45, keen skiers two nights"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "skiers far away only"
+  }
+ }
+}

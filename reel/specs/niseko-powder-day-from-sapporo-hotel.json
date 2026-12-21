@@ -1,0 +1,174 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_petals.mp3",
+ "slug": "niseko-powder-day-from-sapporo-hotel",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "NISEKOTOURS",
+ "guide": "niseko-winter-tours-and-transfers-to-book",
+ "test": "moretips",
+ "more": [
+  "1 · The resort bus: straight from the plane to the snow",
+  "3 · A lesson on soft snow",
+  "4 · A snowshoe walk to a frozen lake",
+  "Free at night: fireworks over the slopes"
+ ],
+ "hook_type": "PAYOFF FIRST (the day) → 2 POINTS",
+ "opening_type": "chairlift through snowy trees",
+ "series": "Hokkaido this winter",
+ "emph": [
+  "seven thirty",
+  "eleven",
+  "five hours",
+  "four thirty",
+  "two nights"
+ ],
+ "pronounce": [
+  "Niseko",
+  "Sapporo"
+ ],
+ "promise": "Booking-page round, 2nd Reel for BK06 niseko-winter-tours-and-transfers-to-book (NISEKOTOURS; DM = the page's one Klook option, the resort bus). Facts from the page (checked 20 Dec 2026): Sapporo hotel-lobby pick-ups 07:30–08:10, Hirafu Welcome Center 11:05, lift ticket at .Base, ski from ~11:20, return bus 16:30 (10 min early), back in Sapporo ~19:45; ~3.5 h each way, roughly five hours on the snow; bus + 6-hour Grand Hirafu ticket same date; rental not included; ages 6+; free cancellation only until 5 days before; keen skiers better with two nights. moretips: 4 more = the page's other booking/free h2s.",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "A Niseko powder day,",
+   "from your Sapporo hotel"
+  ]
+ },
+ "cover": {
+  "title": "A Niseko powder day,|[from your Sapporo hotel]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nk_lift.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nk_lift.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One Niseko powder day, straight from your Sapporo hotel.",
+     "One Niseko powder day, straight from your Sapporo hotel."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_tunnel.mp4"
+    ],
+    [
+     "nk_base.mp4"
+    ],
+    [
+     "nk_slope.mp4"
+    ],
+    [
+     "nk_base2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it's a long day, so start early.",
+     "One: it's a long day, so start early."
+    ],
+    [
+     "Pick-up is in your hotel lobby from seven thirty.",
+     "Pick-up is in your hotel lobby from 7:30."
+    ],
+    [
+     "About three and a half hours later, you swap your voucher and you're skiing by twenty past eleven.",
+     "About 3.5 hours later, you swap your voucher and you're skiing by 11:20."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Lobby at 7:30, snow by 11:20",
+    "small": "about 3.5 hours each way"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nk_gondola.mp4"
+    ],
+    [
+     "nk_run.mp4"
+    ],
+    [
+     "nk_night.mp4"
+    ],
+    [
+     "nk_run2.mp4"
+    ],
+    [
+     "nk_gondola2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: you get about five hours on the snow.",
+     "Two: you get about five hours on the snow."
+    ],
+    [
+     "The bus and a six-hour lift ticket come together. Rental doesn't.",
+     "The bus and a 6-hour lift ticket come together. Rental doesn't."
+    ],
+    [
+     "The bus back leaves at four thirty, and you're in Sapporo around quarter to eight.",
+     "The bus back leaves at 4:30, and you're in Sapporo around 7:45."
+    ],
+    [
+     "Keen skier? Two nights in Niseko beats one long day.",
+     "Keen skier? Two nights in Niseko beats one long day."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "About 5 hours on the snow",
+    "small": "bus + 6-hour lift ticket · rental extra"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nk_run3.mp4"
+    ],
+    [
+     "nk_run4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four more Niseko bookings in our full guide.",
+     "Four more Niseko bookings in our full guide."
+    ],
+    [
+     "Comment D M and we'll send it.",
+     "Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "A Niseko powder day, straight from your Sapporo hotel ❄️🎿\nHokkaido this winter\n\n1️⃣ Lobby at 7:30, on the snow by 11:20\nPick-ups in Sapporo hotel lobbies between 7:30 and 8:10. You reach the Hirafu Welcome Center around 11:05, swap your voucher for the lift ticket and go. It's about 3.5 hours each way.\n\n2️⃣ About 5 hours on the snow\nThe round-trip bus and a 6-hour Grand Hirafu lift ticket come together on one date; ski or board rental is extra. The bus back leaves at 4:30 pm (be there 10 minutes early) and you're in Sapporo around 7:45 pm. Ages 6+, and free cancellation only until 5 days before.\n\nHonest take: great for one free day from Sapporo. Keen skiers will be happier with two nights in Niseko.\n\n📤 Send this to whoever you're skiing with.\n💬 4 more Niseko bookings in our full guide (the airport bus, a first lesson, a snowshoe walk, free fireworks over the slopes). Comment DM and we'll send it.\n\n🎥 Video clips: Pexels.\n\n#Niseko #Hokkaido #SkiJapan #Sapporo #JapanWinter"
+}

@@ -1,0 +1,177 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_kyotoriver.mp3",
+ "slug": "kinosaki-crab-lunch-onsen-day-from-osaka",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "KANSAITRIPS",
+ "guide": "osaka-kyoto-winter-day-trips-to-book",
+ "test": "payoff1s",
+ "payoff1s": true,
+ "hook_type": "PAYOFF FIRST (the day) → 2 POINTS",
+ "opening_type": "snowy Sea of Japan coast town, then the crab",
+ "series": "Osaka this winter",
+ "emph": [
+  "crab",
+  "seven thirty",
+  "seven bathhouses",
+  "tattoos",
+  "1,500"
+ ],
+ "pronounce": [
+  "Kinosaki",
+  "Hyogo",
+  "Osaka"
+ ],
+ "promise": "Booking-page round, 2nd Reel for BK02 osaka-kyoto-winter-day-trips-to-book (KANSAITRIPS; DM = the page's one Klook option, the Amanohashidate + Ine tour). Facts from the page (checked 20 Dec 2026): bus 07:30 from Mainichi Newspaper building Osaka, back 18:45; Kasumi red snow crab course at Watanabe Fisheries, Hamasaka (Hyogo coast), 1.5 h; Kinosaki 1 h 20 min; seven public bathhouses, every one allows tattoos; day pass ¥1,500; Japanese-speaking guide; tour new, first date 22 Dec 2026; DIY: Konotori 9:10 Osaka → 11:52 Kinosaki. Experience first, no price on cards.",
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "A snow-crab lunch,",
+   "then a hot-spring town"
+  ]
+ },
+ "cover": {
+  "title": "A snow-crab lunch,|[then a hot-spring town]",
+  "category": "OSAKA THIS WINTER",
+  "color": "coral",
+  "clip": "ki_coast.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ki_coast.mp4"
+    ],
+    [
+     "ki_kasumi.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "A snow-crab lunch, then a hot-spring town, from Osaka.",
+     "A snow-crab lunch, then a hot-spring town, from Osaka."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ki_crabcourse.jpg"
+    ],
+    [
+     "ki_coast2.mp4"
+    ],
+    [
+     "ki_kaiseki.jpg"
+    ],
+    [
+     "ki_bus.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the whole day is built around lunch.",
+     "One: the whole day is built around lunch."
+    ],
+    [
+     "A full course of red snow crab on the Hyogo coast, an hour and a half.",
+     "A full course of red snow crab on the Hyogo coast, an hour and a half."
+    ],
+    [
+     "Legs to crack, sweet white meat, then the seafood stalls.",
+     "Legs to crack, sweet white meat, then the seafood stalls."
+    ],
+    [
+     "The bus leaves Osaka at seven thirty and is back by quarter to seven.",
+     "The bus leaves Osaka at 7:30 and is back by 6:45."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "A day built around crab",
+    "small": "leave Osaka 7:30 · back 6:45"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ki_riv2.jpg"
+    ],
+    [
+     "ki_riv3.jpg"
+    ],
+    [
+     "ki_663.jpg"
+    ],
+    [
+     "ki_mandara.jpg"
+    ],
+    [
+     "ki_riv4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Kinosaki has seven bathhouses, and tattoos are fine in all of them.",
+     "Two: Kinosaki has 7 bathhouses, and tattoos are fine in all of them."
+    ],
+    [
+     "It's a canal town of stone bridges and old inns.",
+     "It's a canal town of stone bridges and old inns."
+    ],
+    [
+     "You get an hour and twenty minutes: a stroll and one bath, on a fifteen hundred yen day pass.",
+     "You get 1 hour 20: a stroll and one bath, on a ¥1,500 day pass."
+    ],
+    [
+     "The guide speaks Japanese. Want a long soak? Take the train instead.",
+     "The guide speaks Japanese. Want a long soak? Take the train instead."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "7 bathhouses, tattoos OK",
+    "small": "1 h 20 in town · day pass ¥1,500"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ki_riv1.jpg"
+    ],
+    [
+     "ki_riv5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka day trips guide.",
+     "Comment DM for our full Osaka day trips guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "A snow-crab lunch, then a hot-spring town, one day from Osaka 🦀♨️❄️\nOsaka this winter\n\n1️⃣ A day built around crab\nThe bus leaves central Osaka at 7:30 for the Hyogo coast: a full course of red snow crab (Kasumi crab) for about an hour and a half, crab legs to crack and sweet white meat, then time at the seafood stalls. Back in Osaka at 6:45 pm.\n\n2️⃣ Kinosaki: 7 bathhouses, tattoos OK in all of them\nA canal town of stone bridges, willow trees and old inns. You get 1 hour 20 minutes: enough to stroll and slip into one bath (day pass for every bathhouse ¥1,500; each one closes one day a week).\n\nGood to know: it's a new tour (first date 22 Dec) and the guide speaks Japanese. If the crab lunch is the point, the tour is the easy way. If you'd rather have a long bath crawl and an evening by the canal, take the limited express train instead (the 9:10 from Osaka arrives 11:52).\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Osaka winter day trips guide (Ine's boathouses, Himeji + Arima, Nara + Uji).\n➕ Follow for more Japan tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Nishimuraya Kinosaki Onsen (CC BY 2.0), Asturio Cantabrio (CC BY-SA 4.0), 663highland (CC BY 2.5), hashi photo (CC BY 3.0).\n\n#Kinosaki #Osaka #JapanWinter #Onsen #KansaiTravel"
+}

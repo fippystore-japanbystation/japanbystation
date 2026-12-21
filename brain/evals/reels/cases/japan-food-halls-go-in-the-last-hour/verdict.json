@@ -1,0 +1,24 @@
+{
+ "slug": "japan-food-halls-go-in-the-last-hour",
+ "spec": "reel/specs/japan-food-halls-go-in-the-last-hour.json",
+ "video": "reel/out/japan-food-halls-go-in-the-last-hour.mp4",
+ "why_in_set": "Shopping viral 21 Dec (angle depachika, payoff1s): food halls last hour + don't eat by the counters, SHOPPING ending",
+ "judge": {
+  "J1 visuals match each sentence (packed sushi with stickers, food hall floor, labelled produce, deli counter with prices, Japanese pastries, food hall entrance, wagyu in a case, market food counter, Ginza at night)": {
+   "pass": true,
+   "why": "generic Japanese food-hall/market footage; no store or brand named on screen"
+  },
+  "J2 facts from our guide (depachika-japan-food-halls-how-they-work, checked 24 Nov 2026)": {
+   "pass": true,
+   "why": "30–60 min before close, stickers incl. half price, bento/sushi/deli first, sweets rarely drop, take-away / eating by cases frowned upon, restaurant floors to ~22:00"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "faces only small/far; market clip cut before the close-up face"
+  },
+  "J4 shopping rules 21 Dec: no brand/product names, no US comparison, no yen-rate talk, free shopping guide ending": {
+   "pass": true,
+   "why": ""
+  }
+ }
+}

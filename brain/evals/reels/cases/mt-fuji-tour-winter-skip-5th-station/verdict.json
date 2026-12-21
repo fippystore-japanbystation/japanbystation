@@ -1,0 +1,20 @@
+{
+ "slug": "mt-fuji-tour-winter-skip-5th-station",
+ "spec": "reel/specs/mt-fuji-tour-winter-skip-5th-station.json",
+ "video": "reel/out/mt-fuji-tour-winter-skip-5th-station.mp4",
+ "why_in_set": "Booking-page round 21 Dec: FUJITOUR 2nd Reel (winter catches: 5th Station swap, Hakone ropeway bus), direct a-or-b",
+ "judge": {
+  "J1 visuals match each sentence (clear Fuji, snowy Japanese mountain road/tunnel, snowy lantern in cedars, snowy shrine torii, Chureito pagoda, Hakone ropeway, Owakudani in snow, bus ride, Lake Ashi, Lake Kawaguchi)": {
+   "pass": true,
+   "why": "road and shrine clips are generic Japan, on-screen text does not name them as the Subaru Line or Kitaguchi Hongu"
+  },
+  "J2 facts from the page (mt-fuji-winter-day-tour-which-to-book, checked 20 Dec 2026)": {
+   "pass": true,
+   "why": "5th Station road can close, shops shut for winter, small print swaps to a shrine at the foot; ropeway = bus 12 Jan–26 Feb 2027, buses ~every 15 min, crowded; runs as listed before 12 Jan"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "silhouette far away only"
+  }
+ }
+}

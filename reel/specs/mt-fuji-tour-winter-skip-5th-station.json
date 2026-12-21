@@ -1,0 +1,175 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_tokyostroll.mp3",
+ "slug": "mt-fuji-tour-winter-skip-5th-station",
+ "format": "daytrip",
+ "round": "booking-page",
+ "keyword": "FUJITOUR",
+ "guide": "mt-fuji-winter-day-tour-which-to-book",
+ "test": "direct",
+ "direct": "a-or-b",
+ "payoff1s": true,
+ "hook_type": "DIRECT A-OR-B (answer first) → 2 POINTS",
+ "opening_type": "clear snowy Fuji, the answer spoken",
+ "series": "Tokyo day trips",
+ "emph": [
+  "5th Station",
+  "shrine",
+  "12 January",
+  "26 February",
+  "bus"
+ ],
+ "pronounce": [
+  "Fuji",
+  "Hakone",
+  "Kawaguchi"
+ ],
+ "promise": "Booking-page round, 2nd Reel for BK05 mt-fuji-winter-day-tour-which-to-book (FUJITOUR; DM = the classic pagoda-and-lakes tour). Facts from the page (checked 20 Dec 2026): 5th Station tour small print: if closed the stop becomes Kitaguchi Hongu Fuji Sengen Shrine; Yamanashi tourism: road up can close in bad weather, most shops up there close for winter; Fuji + Hakone tour: Odakyu closes the Togendai–Ubako–Owakudani ropeway 12 Jan–26 Feb 2027, replacement buses ~every 15 min, crowded; before 12 Jan runs as listed. New angle vs mt-fuji-pagoda-day-tour-from-tokyo (that one = the classic day hour by hour). On-screen text names no clip as a specific place except Fuji/Hakone general.",
+ "hook": {
+  "tag": "TOKYO DAY TRIPS",
+  "lines": [
+   "Fuji tour this winter?",
+   "Book the pagoda day"
+  ]
+ },
+ "cover": {
+  "title": "Fuji tour this winter?|[Book the pagoda day]",
+  "category": "TOKYO DAY TRIPS",
+  "color": "sky",
+  "clip": "fj_clear.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fj_clear.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Fuji tour this winter? Book the pagoda day.",
+     "Fuji tour this winter? Book the pagoda day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fj_road.mp4"
+    ],
+    [
+     "fj_lantern.mp4"
+    ],
+    [
+     "fj_torii.mp4"
+    ],
+    [
+     "fj_pagoda.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: skip the tours sold on the 5th Station.",
+     "One: skip the tours sold on the 5th Station."
+    ],
+    [
+     "In winter the road up can close in bad weather, and most shops up there shut.",
+     "In winter the road up can close in bad weather, and most shops up there shut."
+    ],
+    [
+     "Then the tour's own small print swaps it for a shrine at the foot of the mountain.",
+     "Then the tour's own small print swaps it for a shrine at the foot of the mountain."
+    ],
+    [
+     "The pagoda, the spring ponds and the lake don't depend on that road.",
+     "The pagoda, the spring ponds and the lake don't depend on that road."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Skip the 5th Station tours",
+    "small": "the road up can close in winter"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fj_togendai.jpg"
+    ],
+    [
+     "fj_owaku.jpg"
+    ],
+    [
+     "fj_bus.mp4"
+    ],
+    [
+     "fj_ashi.mp4"
+    ],
+    [
+     "fj_rope1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Fuji plus Hakone in one day? Check your date.",
+     "Two: Fuji plus Hakone in one day? Check your date."
+    ],
+    [
+     "From twelve January to twenty-six February, the ropeway part becomes a bus.",
+     "From 12 January to 26 February, the ropeway part becomes a bus."
+    ],
+    [
+     "Buses run about every fifteen minutes, and they get crowded.",
+     "Buses run about every 15 minutes, and they get crowded."
+    ],
+    [
+     "Before the twelfth, it runs as listed.",
+     "Before 12 January, it runs as listed."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Fuji + Hakone? Check the date",
+    "small": "ropeway = bus 12 Jan – 26 Feb"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fj_kawa.mp4"
+    ],
+    [
+     "fj_sunset.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Mt Fuji tour guide.",
+     "Comment DM for our full Mt Fuji tour guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Fuji tour this winter? Book the pagoda day 🗻❄️\nTokyo day trips\n\n1️⃣ Skip the tours sold on the 5th Station\nIn winter the road up the mountain can close in bad weather and most shops up there close for the season. The tour's own small print then swaps the stop for a shrine at the foot of the mountain. The classic day (the red pagoda with Fuji behind, the spring ponds, Lake Kawaguchi) doesn't depend on that road.\n\n2️⃣ Fuji + Hakone in one day? Check your date\nFrom 12 January to 26 February 2027 the Hakone ropeway section closes for maintenance and replacement buses run about every 15 minutes (they get crowded). Before 12 January the day runs as listed.\n\nGood to know: if the forecast is grey, use the free cancellation (24 hours before) and move the day.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Mt Fuji winter tour guide (all 4 tours, the meeting point, the free Fuji view from Tokyo).\n➕ Follow for more Japan tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 663highland (CC BY 2.5), そらみみ (CC BY-SA 3.0).\n\n#MtFuji #Tokyo #Hakone #JapanWinter #FujiDayTrip"
+}
