@@ -2676,7 +2676,10 @@
    "https://japanbystation.com/pinimg/car/luxury-houses/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/luxury-houses/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/luxury-houses/5.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861435159",
+  "posted_at": "2026-12-21 19:3x"
  },
  {
   "id": "car-sneakers",
@@ -2694,7 +2697,10 @@
    "https://japanbystation.com/pinimg/car/sneakers/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sneakers/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sneakers/5.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861435164",
+  "posted_at": "2026-12-21 19:3x"
  },
  {
   "id": "car-sapporo-activities",
@@ -2749,6 +2755,9 @@
    "https://japanbystation.com/pinimg/car/hokkaido-tours/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/hokkaido-tours/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/hokkaido-tours/5.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861435182",
+  "posted_at": "2026-12-21 19:3x"
  }
 ]
