@@ -1324,6 +1324,7 @@ LOG:
 - reelkit.py now draws ALL on-screen speech as 1-3 word chunks, BIG (104 px, 132 px in the opening), popping in (scale bounce) in time with the voice, spoken word yellow (emph word coral). One short line at a time, never a 2-3 line sentence block.
 - The opening has NO static hook title any more: the spoken hook pops in mid-screen from frame 1 (tag pill above it). Pause after the hook is capped at 0.12 s.
 - Hook spoken line: max 8 words, ~2-2.5 s. Get to point 1 fast.
+- PLAIN WORDS IN THE SHORT TITLE (Ling 21 Dec 13:58: "Niseko powder 这是什么我不明白"): hook.short must be understood by someone who has never skied or been to Japan — no jargon ("powder", "JR Pass", "depachika", "onsen" alone…). Say the thing: "Ski day|from Sapporo", "Snow monkeys|from Tokyo".
 - OPENING TITLE (Ling 21 Dec 12:49 "前面的太慢了，就字太多…那些字用更加 easy 快看到的，然后讲话那些字还是要出来"): spec "hook.short" = 2-5 words, "|" for a line break, shown big at the top of the opening from frame 1; it may differ from what is said. The spoken hook still pops up below it as captions.
 - Reels made before 21 Dec 12:50 with the old small subtitles were parked (reels-queue "parked", reason OLDCAPS) and get remade with the same text/keyword and the new kit.
 
