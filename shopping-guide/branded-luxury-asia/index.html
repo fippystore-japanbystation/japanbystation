@@ -277,7 +277,7 @@ footer p{margin:0 0 8px}
 <div class="wrap">
 <h1>Shop luxury in Japan. Keep the difference.</h1>
 <p class="sub">1,039 designer pieces cost less in Tokyo and Osaka than in Singapore. The typical one is S$282 less, before the tax refund. Same model code, official prices. Start with 50 of them, free.</p>
-<div class="btns"><a class="btn red" href="#free">Free download, no email</a><a class="btn line" href="#low">See pieces under S$700</a></div>
+<div class="btns"><a class="btn red" href="#free">Free download, no email</a><a class="btn line" href="#low">See designer pieces from S$300</a></div>
 </div>
 </header>
 
@@ -287,8 +287,8 @@ footer p{margin:0 0 8px}
 </div></section>
 
 <section class="band low" id="low"><div class="wrap">
-<h2>Designer pieces from around S$150</h2>
-<p class="sub">Not just watches and big bags. 355 pieces cost under S$1,000 in Singapore. Tap a card to see what it costs in Japan.</p>
+<h2>Designer pieces from around S$300</h2>
+<p class="sub">Not just watches and big bags. More than 170 pieces cost S$300–700 in Singapore. Tap a card to see what it costs in Japan.</p>
 <div class="lowgrid" id="lowgrid"></div>
 <button class="flipall" type="button" id="flipall" aria-pressed="false">Show all Japan prices</button>
 <p class="note">Singapore price on the brand's Singapore website (21 December 2026), Japan price on its Japan website (December 2026), at S$1 = ¥124.07. The green price takes off the tax refund.</p>
@@ -486,7 +486,7 @@ document.getElementById("brands").innerHTML=brands.map(([b,p])=>p<0?
 
 const low=[["Bao Bao Issey Miyake", "Prism Matte-2 Tote 27.5 cm", 48400, 525], ["Issey Miyake", "Chiffon Twist 3 High-Neck Top", 39600, 533], ["Onitsuka Tiger", "Mexico 66 SD VIN", 19800, 250], ["Louis Vuitton", "6 Key Holder", 45100, 505], ["Burberry", "Exaggerated Check Wool Baseball Cap", 57200, 670], ["Miu Miu", "Matelassé Card Holder, 10.5 cm", 61600, 625]];
 document.getElementById("lowgrid").innerHTML=low.map(([b,n,y,u],k)=>{const j=y/R,a=j/1.1;return `<button class="fl rv" type="button" aria-pressed="false" style="--d:${k*0.07}s"><span class="fi"><span class="ff"><small>${esc(b)}</small><b>${esc(n)}</b><span class="lab">Singapore price</span><span class="big">${usd(u)}</span><span class="hint">Tap for the Japan price ↻</span></span><span class="fb"><small>${esc(b)}</small><b>${esc(n)}</b><span class="lab">Japan price ${usd(j)}</span><span class="af"><strong>${usd(a)}</strong> after tax refund</span><span class="sv">Save ${usd(u-a)} · ${Math.round((u-a)/u*100)}%</span></span></span></button>`}).join("");
-const who=[["Flying from Singapore soon", "/shopping-guide/branded-luxury/img/ginza-lights.jpg", "Know what's really cheaper before you walk in.", "#free", "Get the free list"], ["Spending under S$1,000", "/shopping-guide/branded-luxury/img/midosuji.jpg", "355 designer pieces cost under S$1,000 in Singapore.", "#low", "See some"], ["Buying a watch", "/shopping-guide/branded-luxury/img/shinsaibashi-gate.jpg", "Breitling, TAG Heuer, Grand Seiko, Rolex and more.", "#full", "See the full list"], ["Buying gifts", "/shopping-guide/branded-luxury/img/ginza.jpg", "Show the model code, keep the difference.", "#free", "Get the free list"], ["Can't find it in Singapore", "/shopping-guide/branded-luxury/img/shinsaibashi-day.jpg", "526 pieces aren't sold or priced in Singapore. We compare them with the US.", "#full", "See the full list"]];
+const who=[["Flying from Singapore soon", "/shopping-guide/branded-luxury/img/ginza-lights.jpg", "Know what's really cheaper before you walk in.", "#free", "Get the free list"], ["Spending S$300 or more", "/shopping-guide/branded-luxury/img/midosuji.jpg", "More than 170 designer pieces cost S$300–700 in Singapore.", "#low", "See them"], ["Buying a watch", "/shopping-guide/branded-luxury/img/shinsaibashi-gate.jpg", "Breitling, TAG Heuer, Grand Seiko, Rolex and more.", "#full", "See the full list"], ["Buying gifts", "/shopping-guide/branded-luxury/img/ginza.jpg", "Show the model code, keep the difference.", "#free", "Get the free list"], ["Not sure what's cheaper", "/shopping-guide/branded-luxury/img/shinsaibashi-day.jpg", "The saving changes piece by piece. We list only what saves.", "#full", "See what made it"]];
 document.getElementById("who").innerHTML=who.map(([h,i,p,a,l])=>`<div class="w rv"><span class="wi"><img src="${i}" alt="" loading="lazy"></span><div><h3>${esc(h)}</h3><p>${esc(p)}</p><a href="${a}">${esc(l)} ›</a></div></div>`).join("");
 
 const faq=[["How much is the Asia Edition?", "S$24.90 for the PDF. The free guide with 50 pieces costs nothing. The typical piece in the full guide saves S$282."], ["Are these prices current?", "Singapore prices were read on the brands' own Singapore websites on 21 December 2026, Japan prices on their Japan websites in December 2026. Prices and the yen move, so check before you buy. Every piece links to both listings."], ["Why are some pieces compared with the US?", "526 of the 1,565 pieces aren't sold in Singapore, or have no Singapore price online. They're clearly marked and compared with the US price instead."], ["Is the tax refund included?", "Not in the guide's savings. Every saving there is before the refund, so the refund is extra. On this page, the green prices show it taken off."], ["Will the store have it?", "Often, not always. Limited or hard-to-find pieces carry a * in the guide."], ["Are you paid by these brands?", "No. Japan by Station is independent."]];
