@@ -1347,3 +1347,15 @@ UMEDA SKY BUILDING (Commons, 12 Dec, umeda-sky-building-from-osaka-station): Ume
 ## 21 Dec ~04:30 MYT (booking round: ice fishing, icebreaker, Niseko bus; tax-free v2)
 Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · Monbetsu Garinko2 ASV.JPG (あごちくわ, CC BY-SA 3.0) · Ryuhyo abashiri oki.JPG (Muramasa, CC BY-SA 3.0) · Souunkyouhyoubakumatsuri.jpg (Outside147, CC BY-SA 3.0) · Hokkaido-Pond smelt fishing at Abashiri lake-xl.jpg (kkawamura, CC BY 4.0) · Hypomesus nipponensis Tempura.jpg (shrk, CC BY 2.0) · Niseko set from reel/dl (Rsa Chuo bus, Excellent moniteur de ski Welcome Center, Alisterio1010 aerial). Pexels: 6831205, 6830931, 6831083, 6831076, 6831190, 4969061, 2076483, 31150441, 34997791, 29550746, 40327703, 8016826, 13094796, 36095762, 36086840, 36288545, 36707122, 41553917, 41725381, 31112561 (photo), 31416900 (photo), 2031689 (photo), 4684133, 31972054, 9207809, 27778466, 41128289, 33697933, 30484176, 6565434, 35302624, 36108273, 35516588. Notes in PLAYBOOK 21 Dec ~04:30.
 - 2026-12-21 hokkaido-winter-3-5-or-7-days (UPDATE): reused already-logged Commons files — Otaru_Canal_Night.jpg (Haha169, CC BY-SA 4.0), Walking_Ohsama-Penguin_at_Asahiyama_Zoo.JPG (青子守歌, CC BY-SA 3.0), Mt._Yotei_in_snow_(53370261284).jpg (Raita Futo, CC BY 2.0), Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg (bryan..., CC BY-SA 2.0; licence rechecked via Commons API 21 Dec), Sapporo_Snow_Festival_Odori-Site_At_Night_Panorama_1.jpg (京浜にけ, CC BY-SA 3.0), 小樽雪あかりの路（Otaru_Snow_Light_Path_Festival）_-_panoramio_(4).jpg (t-konno, CC BY-SA 3.0); kept hero 733_B104_Chitose_Line_20140209.jpg, Lilac/Kamui Asahikawa, Kanemori warehouse
+
+## 21 Dec 2026 — kinosaki-onsen-from-osaka-winter-crab (KINOSAKI), Wikimedia Commons
+- hero: Asturio Cantabrio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kinosaki_Onsen_Otani_River_2026-02_ac_(4).jpg
+- にぶさま, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:289_Konotori_in_Osaka_Station.jpg
+- MaedaAkihiko, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kinosaki-onsen-STA_Gate.jpg
+- 663highland, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Kinosaki_Onsen14n4592.jpg
+- MaedaAkihiko, CC0, https://commons.wikimedia.org/wiki/File:Kinosaki-Onsen_Gosho-no-yu.jpg
+- Nishimuraya Kinosaki Onsen, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Kasumi_Red_Snow_Crab_(26277743484).jpg
+- Nishimuraya Kinosaki Onsen, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Matsuba_Crab_(34495125900).jpg
+- 663highland, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:241230_Kinosaki_Ropeway_Toyooka_Hyogo_pref_Japan04s3.jpg
+- そらみみ, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:View_of_Jizoyu_in_Kinosaki,_Toyooka.jpg
+- そらみみ, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kinosaki-Onsen_Station_Sign_and_Limited_Express_%22Konotori%22.jpg
