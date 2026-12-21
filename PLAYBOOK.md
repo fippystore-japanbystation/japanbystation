@@ -1377,3 +1377,9 @@ LOG:
 - Both landing pages have an edition switch bar under the nav. Page builder: /home/claude/asia/mkpage.py; free PDF: /home/claude/asia/free50.py.
 - Not offered to merlionmiles yet (Ling: don't rush the SG version to Merlion).
 - Later niches get their own card on the hub.
+
+## FIRST 3 SECONDS SHOW THE REAL PLACE + CONCRETE DM ENDING (from the 21 Dec review, PERF.md)
+- The 5 remakes on 21 Dec afternoon (generic Pexels footage) had 3.4–7.1 s average watch, the worst of the week, and brought 1 DM.
+- From now on: the opening shot (first ~3 s) must be the actual place/thing named in the hook. If no video clip exists, use a real photo of that place (Wikimedia, credited) with zoom. Generic Japan stock only after the opening, as filler. (Ling 20 Dec still holds: never drop a topic for lack of footage.)
+- DM ending names something concrete the viewer gets ("the 3, 5 and 7-day plans", "the late-night arrival options"), not "our full <X> guide" alone.
+- Keep most Reels Hokkaido-practical (arrival, trains, food, how many days): they were the best of 19–21 Dec.
