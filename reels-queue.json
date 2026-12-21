@@ -2,6 +2,28 @@
  "updated": "2026-12-20T20:18:42.231237+00:00",
  "items": [
   {
+   "slug": "shop-what-to-buy-1",
+   "type": "carousel",
+   "keyword": "SHOPPING",
+   "v3": true,
+   "format": "carousel",
+   "test": "igcarousel",
+   "angle": "what-to-buy",
+   "images": [
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/01.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/02.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/03.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/04.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/05.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/06.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/07.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/08.jpg"
+   ],
+   "cover_url": "https://japanbystation.com/carousels/shop-what-to-buy-1/01.jpg",
+   "caption": "You'll buy these in Japan anyway. Here's what's worth it 🛍️🇯🇵\n\n👕 Clothes: about 36% less. The #1 thing American visitors buy in Japan, and the biggest saving of any category\n⌚ Watches: about 15% less\n👜 Bags and wallets: about 14% less\n👟 Shoes: about 13% less\n➕ Then roughly 9% comes back as the tax refund for visitors\n⚠️ Jewelry saves the least, and a few big luxury houses cost more in Japan\n\n💬 Comment DM for our free downloadable shopping guide: 50 pieces that cost less in Japan. No email sign-up required.\nSend this to whoever you're shopping with.\n\nTypical savings across 1,599 designer pieces we checked, Dec 2026. Purchase survey: Hakuhodo 2025.\n📷 Photos via Wikimedia Commons: Mr.ちゅらさん (CC BY 4.0), Wing1990hk (CC BY 3.0)\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #shoppinginjapan",
+   "not_before": "2026-12-21T11:30:00Z"
+  },
+  {
    "slug": "shop-free-guide-1",
    "type": "carousel",
    "keyword": "SHOPPING",
