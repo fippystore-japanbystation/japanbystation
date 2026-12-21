@@ -6,3 +6,4 @@ live/
 __pycache__/
 *.pyc
 pack/
+tmp/
