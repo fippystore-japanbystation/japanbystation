@@ -1064,3 +1064,12 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - By format: "mistakes / rules / things to know" 19× median 1,445 · food lists 15× median 1,155 · Hokkaido 12× median 554 · Christmas/lights 16× median 340 · "things to book" 3× median 266.
 - By hour (MYT, confounded with content): 12:00 med 1,835 · 10:00 1,413 · 04:00 1,207 · 23:00 1,155 · 18:00 209 · 01:00 255. → new-style slots moved to 04:20/10:40/12:25/23:20.
 - Top Reels: 12–16 s average watch, 100+ saves, 50+ shares, 18–24 comments. Saves + shares + watch time = what to optimise.
+
+## REVIEW 21 Dec 22:40 MYT (Ling 22:26: "today's video performance… almost nobody asked to DM, the worst")
+- DMs sent 21 Dec: 14 (11 auto + 3 manual on the hidden-comment Japanese-brands Reel) vs 18 (20 Dec), 18 (19 Dec), 19 (18 Dec), 33 (17 Dec): lowest since 15 Dec.
+- From 21 Dec's own Reels only ~7 DM asks; the 5 afternoon Reels (snow monkeys tour, Niseko powder, food halls, Ine village, tax-free v2) brought 1.
+- Avg watch, median per posting day: 19 Dec 11.3 s · 20 Dec 7.6 s · 21 Dec 6.8 s. The 5 afternoon Reels: 5.2, 7.1, 5.3, 3.4, 4.8 s = the worst of the week (Jozankei 4.7 / Shirakawa 6.0 ended ~240 views).
+- Views at the same age (20:15 snapshot, same-day posts) were NOT the collapse: median 748 vs 835 (20 Dec), 1,217 (19 Dec), 677 (18 Dec). The drop is watch time → saves → DM asks.
+- Causes (confounded, all 5 afternoon Reels share them): rushed OLDCAPS remakes with generic Pexels footage (original clips gone), not the place itself; topic mix away from Hokkaido practical (today's 2 best = miso ramen 2,190 and Niseko bus 1,666, both Hokkaido practical, made before the remake); 4 shopping posts + 2 posts Ling deleted in the morning; generic DM endings ("our full Tokyo day trips guide") instead of a concrete thing.
+- Pop captions alone can't be judged yet: every new-caption Reel also had stock footage.
+- Action 22:40: queue reordered, Hokkaido practical first (Asahikawa train/bus, snow-monkey rules, ice fishing), Fuji/Kinosaki/gifts/food halls later and apart.
