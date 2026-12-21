@@ -28,19 +28,26 @@ def wrap(title, maxw=940, big=120, small=96, maxlines=4):
     for fs in range(big, small - 1, -4):   # 1st choice: the writer's own lines, if they fit big
         f = F(fs)
         if len(src) <= maxlines and all(f.getlength(" ".join(x for x, _ in t)) <= maxw for t in src):
-            best = (src, fs); break
+            best = (src, fs, (0, 0)); break
     for fs in (range(big, small - 1, -4) if best is None else []):
         f = F(fs); lines = []
-        for t in src:
-            cur = []
-            for w, e in t:
-                if cur and f.getlength(" ".join(x for x, _ in cur + [(w, e)])) > maxw: lines.append(cur); cur = []
-                cur.append((w, e))
-            lines.append(cur)
+        L = lambda ws: f.getlength(" ".join(x for x, _ in ws))
+        for t in src:   # split each long line into the fewest, most even pieces (no one-word orphans)
+            if L(t) <= maxw: lines.append(t); continue
+            import itertools
+            done = False
+            for k in range(2, min(4, len(t)) + 1):
+                bestp = None
+                for cuts in itertools.combinations(range(1, len(t)), k - 1):
+                    parts = [t[a:b] for a, b in zip((0,) + cuts, cuts + (len(t),))]
+                    m = max(L(x) for x in parts)
+                    if m <= maxw and (bestp is None or m < bestp[0]): bestp = (m, parts)
+                if bestp: lines += bestp[1]; done = True; break
+            if not done: lines.append(t)
         ok = all(f.getlength(" ".join(x for x, _ in l)) <= maxw for l in lines)
-        best = (lines, fs)
-        if ok and len(lines) <= maxlines: break
-    lines, fs = best
+        cand = (len(lines) if ok else 99, -fs)
+        if best is None or cand < best[2]: best = (lines, fs, cand)   # fewest lines first, then the biggest font
+    lines, fs = best[0], best[1]
     out = []
     for l in lines:
         s, prev = "", False

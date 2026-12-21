@@ -43,7 +43,7 @@
   "short": "Food halls:|last hour"
  },
  "cover": {
-  "title": "Japan's food halls:|[go in the last hour]",
+  "title": "Japan's|food halls:|[go in the|last hour]",
   "category": "JAPAN TRIP BASICS",
   "color": "coral",
   "clip": "dp_sushi.mp4",
