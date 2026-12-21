@@ -15,7 +15,7 @@ Affiliate signup link: https://fippystore.gumroad.com/affiliates
 | ryochan.japan (Ochan) | 3,944 | Osaka & Kyoto trip planning posts | 3 short messages | sent 11:48 |
 | tokyo.like.a.local | 4,552 | "10 Iconic Architecture Spots in Ginza" | 3 short messages | sent 11:49 |
 | gouravandspoorthi | 3,544 | "Planning a trip to Japan?" | 3 short messages | sent 11:49 |
-| dothisinjapan | 1,069 | "POV: your first Shinkansen in Japan" | 3 short messages | sent 11:50 |
+| dothisinjapan | 1,069 | "POV: your first Shinkansen in Japan" | 3 short messages | sent 11:50 · replied 11:53 "Alright let me have a look" · 11:55 sent free code JBS-DOTHISINJAPAN (100%, 1 use, expires 31 Jan 2027) + affiliate signup link |
 | victoriayuzee (Victoria) | 6,133 | $23 capsule hotel in Japan video | 3 short messages | sent 11:50 |
 Excluded: sandra.meets.japan (sells her own planning guide), japan.to_world + lesendrella.world (own trip sites), yusukeloveslife_______ (sells itineraries), rinko_tokyocafe (Japanese-language), familyplacetogo (not Japan-focused), thoughtfultravellerguides, 1hourtravelguides, dekitabi, tokyo.experiences (own guides/apps); >30k accounts.
 
@@ -26,3 +26,5 @@ Excluded: sandra.meets.japan (sells her own planning guide), japan.to_world + le
 
 ## When someone replies yes
 Tell Ling in chat (DM check tasks: don't reply to affiliate threads yourselves beyond a short "Great, sending it over shortly!"); the main session creates a one-use 100% code after Ling's OK and sends it + the affiliate signup link.
+
+- 21 Dec 11:54: PDF stamping with buyer info turned ON for the 1,599 file (Gumroad → Content → file settings). Codes: JBS-<HANDLE>, 100%, max 1 use, expire 31 Jan 2027, product 1,599 only.
