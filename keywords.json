@@ -9671,5 +9671,15 @@
     "What's in it: the pieces that cost less in Japan, the brands that don't, and a free list of 50 you can download straight away, no email needed."
    ]
   }
+ },
+ "SHOPALL": {
+  "url": "https://japanbystation.com/shopping-guide/",
+  "title": "Japan Shopping Guides",
+  "teaser": {
+   "lines": [
+    "Pick your edition there (US prices or the Asia Edition with Singapore prices). The free list of 50 downloads straight away, no email needed.",
+    "Two editions there: Japan vs US prices, and the Asia Edition vs Singapore prices. Each has a free list of 50, no email needed."
+   ]
+  }
  }
 }
