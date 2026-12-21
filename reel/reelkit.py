@@ -284,7 +284,7 @@ def render(spec, tj, wd, stills=False):
         CH.append(dict(ws=ws, s=s0, e=e0))
     if CH: CH[0]["s"] = 0.0   # frame 1 already shows the first words (thumbnail never empty)
     HOOK_END = B[order[0]][1]
-    HAS_SHORT = bool(spec.get("hook", {}).get("short"))
+    HAS_SHORT = bool(spec.get("hook", {}).get("short")) or (0 < sum(len(x.split()) for x in spec.get("hook", {}).get("lines", [])) <= 8)
     def caption(d, t, hookscene=False):
         c = next((x for x in CH if x["s"] <= t < x["e"]), None)
         if not c: return
@@ -316,6 +316,10 @@ def render(spec, tj, wd, stills=False):
             # may differ from what is said, quick to read), big, from frame 1. The spoken words still pop up below as captions.
             sh = hk.get("short") or ""
             sl = [x.strip() for x in (sh if isinstance(sh, list) else sh.split("|")) if x.strip()]
+            # Ling 21 Dec 22:40 ("opening 都吸引不到人，那个 impact 是不是有被改变了"): the short labels ("Snow monkeys|from Tokyo")
+            # lost the hook's punch. When the real hook lines are short enough (<= 8 words), show THEM: situation + punchline (yellow).
+            _hl = [x.strip() for x in hk.get("lines", []) if x.strip()]
+            if _hl and sum(len(x.split()) for x in _hl) <= 8 and len(_hl) <= 3: sl = _hl
             fk = F(34); kw = fk.getlength(hk["tag"]) + 48
             ty = 470 if sl else 660
             rr(d, (W/2 - kw/2, ty, W/2 + kw/2, ty + 58), 29, al(COL["sun"], a)); ctext(d, ty + 7, hk["tag"], fk, al(INK, a))
