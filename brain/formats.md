@@ -22,7 +22,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | contrast | "Don't X, do Y" / "Everyone goes to X, go here instead" (split or cut), v3 voice | ACTIVE (test, back 16 Dec) | 1 | Ling 16 Dec 19:32 |
 | gohere | "From <base>: one free day, go here / go there" (3 options) | ACTIVE | 1 | self-review 16 Dec + Ling 16 Dec 19:34 |
 | transport | airport / trains / passes / getting around in snow | ACTIVE | 1 | Ling 15 Dec 22:52 |
-| food | food / practical answers (what to wear, etc.) | ACTIVE | 1 | Ling 16 Dec 00:45 |
+| food | food / practical answers (what to wear, etc.); since 21 Dec mostly "day-and-place food" (see PLAYBOOK FOOD = DAY + PLACE + WHAT YOU SEE) | ACTIVE | 3 (was 1; Ling 21 Dec 10:51) | Ling 16 Dec 00:45 · 21 Dec 10:51 |
 | spring | spring activities (sakura spots, sakura day trips…) | PAUSED 18 Dec (Ling 12:31: focus winter, views too low) | 0 (paused 18 Dec) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
 | summer | summer activities (lavender, festivals, fireworks, Fuji climb…) | PAUSED 18 Dec (Ling 12:31: focus winter, views too low) | 0 (paused 18 Dec) | Ling 16 Dec 19:32; 1/day from 18 Dec (Ling 00:13, weak so far) |
 | days | "How many days in <Tokyo/Osaka/Hokkaido> in winter?" — the verdict by trip type (e.g. 3 days = city only, 5 = + 2 day trips, 7 = + one more area), each point = what that length gets you and who it suits. Needs a planning page with a day-by-day plan for each length + where to stay + day-trip booking lines. Pair with the "plan" CTA test | TEST 18 Dec (Ling 18:28) | 1 a day until all 3 cities are done | Ling 18 Dec 18:28 |
