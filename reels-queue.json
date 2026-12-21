@@ -1922,6 +1922,28 @@
     "ig_id": "18122489069323232",
     "note": "Ling 09:55 \"现在就upload\": posted straight via Graph API, IG only (no FB copy)"
    }
+  },
+  {
+   "slug": "shop-designer-cheaper-1",
+   "type": "carousel",
+   "keyword": "SHOPPING",
+   "v3": true,
+   "format": "carousel",
+   "test": "igcarousel",
+   "angle": "designer-cheaper-dense",
+   "images": [
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/01.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/02.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/03.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/04.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/05.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/06.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/07.jpg",
+    "https://japanbystation.com/carousels/shop-designer-cheaper-1/08.jpg"
+   ],
+   "cover_url": "https://japanbystation.com/carousels/shop-designer-cheaper-1/01.jpg",
+   "caption": "Is designer really cheaper in Japan? We checked 1,599 pieces 🛍️🇯🇵\n\n👕 Clothing saves the most (typical −36%), jewelry the least (−8%)\n📊 Brand by brand: from −46% down to a few that cost MORE in Japan\n💸 Real pieces: $440 to $2,440 less on the big buys\n🛍️ Under $500 in Japan? Small buys save too, up to half off\n🧾 Then visitors get Japan's 10% tax back (about 9% of what you pay)\n⚠️ Check the piece, not the brand: a few big names cost more here\n\n💬 Comment DM for our free downloadable shopping guide: 50 pieces that cost less in Japan. No email sign-up required.\nSend this to whoever you're shopping with.\n\nJapan price on each brand's Japan website vs its US website, Dec 2026, US$1 = ¥161.50, before the tax refund. Typical = the middle piece.\n📷 Photos via Wikimedia Commons: Guilhem Vellut (CC BY 2.0), Ginza 4-chome (CC0), Mr.ちゅらさん (CC BY 4.0), Luke Ma (CC BY 2.0), Wing1990hk (CC BY 3.0)\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #luxuryshopping",
+   "hold": true
   }
  ],
  "note": "2 Dec: posted items moved to \"archive\" (n8n reads only \"items\") after n8n re-posted old Reels; first item = next to post.",
