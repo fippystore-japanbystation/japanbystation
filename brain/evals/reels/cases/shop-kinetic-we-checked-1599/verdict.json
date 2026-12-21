@@ -1,0 +1,11 @@
+{
+ "slug": "shop-kinetic-we-checked-1599",
+ "spec": "reel/specs/shop-kinetic-we-checked-1599.json",
+ "video": "reel/out/shop-kinetic-we-checked-1599.mp4",
+ "why_in_set": "22 Dec ~00:50 MYT: first shopkinetic Reel (Ling 21 Dec 23:28), new renderer reel/kinetic.py. Q11/Q17 fail by design: this format is 15–25 s (spec grader_note).",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "Japanese shopping streets (Shinjuku high view with count-up, covered arcade, Tokyo street), shopping bags held (no face), night street; the guide's own phone pages (US free cover, Asia cover, free list page) slide in from 'From Asia?' on"},
+  "J2 facts checked this run": {"pass": true, "why": "numbers only from PLAYBOOK 23:28 and keywords.json SHOPALL (1,599 US edition, 1,565 Asia Edition with Singapore prices, 38 brands, free list of 50, no email); no brand names spoken, no price pairs"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street crowds at distance; arcade walkers from behind/mid-distance; bags clip shows hands only"}
+ }
+}

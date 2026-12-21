@@ -37,6 +37,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | pick123 | "pick 1/2/3" engagement Reels | DROPPED | 0 | Ling 15 Dec 21:17 (all looked worse) |
 | external | remakes of external videos | DROPPED | 0 | Ling 15 Dec 08:42 |
 | oldstyle | pre-v3 pill/text Reels | DROPPED | 0 | Ling 8 Dec (v3 ≈5× views) |
+| shopkinetic | kinetic-typography shopping-guide Reel ("we did the homework"), 15–25 s, numbers count up, guide phone pages slide in; renderer reel/kinetic.py; keyword SHOPALL | TEST from 22 Dec | ~1 (inside the 2 shopping a day) | Ling 21 Dec 23:28 + 23:31 |
 | routes | route-card carousels | PAUSED | 0 | 3 reach (carousels only reach followers), 1 Dec |
 
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
@@ -63,3 +64,4 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 
 ## Opening clip log (7-day no-reuse rule, Ling 21 Dec 23:28)
 - 22 Dec 00:40 MYT: pexels 17623715 (snow-monkeys-3-rules, c) · 6831076 (sapporo-ice-fishing-tempura, d) · 41119817 (tokyo-station-gifts, b) · 35468442 (mt-fuji-tour-2-things, a) · 36017334 (ginza-food-halls, d)
+- 22 Dec 00:55 MYT: pexels 18672145 (shop-kinetic-we-checked-1599, b count-up)
