@@ -1930,11 +1930,12 @@ _kw["PLANNER"]={"url":"https://japanbystation.com/plan/hokkaido-winter/","title"
   "Pick your days, pace and food, and it builds your plan. More Hokkaido guides at japanbystation.com/hokkaido. Tell us how it went: any idea to make it better, or if it helped, just reply here."]}}
 for _a in ("HOKKAIDOPLAN","PLAN","TRIPPLAN"): _kw.setdefault(_a,_kw["PLANNER"])
 # Ling 20 Dec 13:02: shopping Reels ("Comment DM") send the shopping guide page; it offers the free 50-item PDF (no booking line).
-_kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/branded-luxury/","title":"Things Cheaper in Japan",
+_kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/branded-luxury/","title":"Japan Shopping Guide",
  "teaser":{"lines":[
-  "What's in it: luxury and designer pieces that cost less in Tokyo and Osaka than in the US, Japan price vs US price, and the free 50-item PDF.",
-  "Quick look at what's inside: which brands really are cheaper in Japan (and which aren't), the tax refund on top, and a free PDF with 50 of them.",
-  "What's in it: items from about $200 with both prices side by side, the brands that cost more in Japan, and how the tax refund works. Grab the free 50 there, no email needed."]}}
+  "What's in it: designer and luxury pieces worth buying in Tokyo and Osaka, the ones that aren't, and how tax-free works. Grab the free list of 50 there, no email needed.",
+  "Quick look at what's inside: what's worth buying in Japan by category, the tax-free steps, and a free list of 50 to start with, no email needed.",
+  "What's in it: the pieces that cost less in Japan, the brands that don't, and a free list of 50 you can download straight away, no email needed."]}}
+# Ling 21 Dec 08:10: auto DMs must not compare with US prices ("自动 DM 这一些不要"); website wording changes later.
 for _a in ("SHOP","CHEAPER","LUXURY","SHOPPINGGUIDE","THINGSCHEAPER"): _kw.setdefault(_a,_kw["SHOPPING"])
 # Ling 17 Dec 08:57: DM opens with one useful tip, then a direct link ("Here's the Otaru guide you asked for. My pick: …\nFull route from Sapporo: <link>")
 _picks=_json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"dm_picks.json")))
