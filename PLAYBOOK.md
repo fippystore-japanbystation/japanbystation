@@ -1368,3 +1368,12 @@ LOG:
 - Write cover.title SHORT: max ~7 words, plain words (same rule as hook.short). 2–3 lines of 1–3 words read best on the grid.
 - cover.redo(old_cover, title, cat, out) re-letters an existing cover when the clip is gone (used 21 Dec on 7 queued Reels).
 - 21 Dec ~21:00 MYT (Reels producer): newest live = ine-amanohashidate-day-from-osaka; 6 waiting before this run. Last 2 OLDCAPS remakes done with the pop-caption kit + new Pexels footage (OLDCAPS list now empty): sapporo-ice-fishing-tempura-half-day, hokkaido-icebreaker-sunset-ice-falls-night (hook cut to 8 words). New: mt-fuji-tour-2-things-before-you-book (booking page #3 for the Fuji page: English-guide option + right Tokyo Station exit; no schedule), tokyo-station-gifts-which-place (viral shopping, angle souvenirs, SHOPPING ending). All grader PASS, 30–36 s. Booking pages note: tokyo-winter-day-trips-to-book's DM (TOKYOTRIPS) carries only the snow monkey tour, so a Nikko/Hakone Reel there would get a mismatched DM: add a Nikko-tour keyword/DMBOOK first if we want one. Zao/Ginzan (tokyo-unique page) skipped this run: no Japan footage on Pexels and Ginzan's 2026-27 car/shuttle rules not yet published (only 2025-26 found).
+
+## SHOPPING GUIDE: LUXURY HAS TWO EDITIONS (Ling 21 Dec 21:52, live 22:20)
+- /shopping-guide/ is now a real hub (no redirect). Nav, home card and links page point to it. First niche: Luxury brands, two editions:
+  - US: /shopping-guide/branded-luxury/ (URL unchanged), $19 Gumroad 1,599.
+  - Asia Edition: /shopping-guide/branded-luxury-asia/, free 50 SG PDF downloads from the site (no email), full S$24.90 Gumroad
+    https://fippystore.gumroad.com/l/asia-edition-1565-things-cheaper-in-japan (published, PDF stamping on, 40% affiliate on, no announcement).
+- Both landing pages have an edition switch bar under the nav. Page builder: /home/claude/asia/mkpage.py; free PDF: /home/claude/asia/free50.py.
+- Not offered to merlionmiles yet (Ling: don't rush the SG version to Merlion).
+- Later niches get their own card on the hub.
