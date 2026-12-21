@@ -4,8 +4,21 @@
  "video": "reel/out/sapporo-to-asahikawa-train-or-bus.mp4",
  "why_in_set": "v3 run 20 Dec ~16:00 MYT: transport decision (self-review MAKE NEXT #6 Hokkaido between cities), moretips test: train 1 h 25 min ¥5,440 all reserved since 14 Mar 2026, bus ¥2,500 2 h 25 min 7:00-21:30; guide hokkaido-without-a-car-in-winter (3 more h2s)",
  "judge": {
-  "J1 visuals match each sentence (JR Hokkaido local train in snow, snowy train-window views, Sapporo snowy night street with a city bus, snowy highway by a river)": {"pass": true, "why": "checked on the stills sheet; a red alpine train (Pexels 30659940, probably not Japan) was removed; no clip shows a named train as the Lilac/Kamui"},
-  "J2 facts from sources checked this run or in facts.md": {"pass": true, "why": "facts.md lines 130 (bus ¥2,500, 2 h 25 min, 7:00-21:30), 176 (all reserved since 14 Mar 2026), 183 (1 h 25 min ¥5,440); guide checked 16 Dec"},
-  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people in frame"}
+  "J1 visuals match each sentence (JR Hokkaido local train in snow, snowy train-window views, Sapporo snowy night street with a city bus, snowy highway by a river)": {
+   "pass": true,
+   "why": "checked on the stills sheet; a red alpine train (Pexels 30659940, probably not Japan) was removed; no clip shows a named train as the Lilac/Kamui"
+  },
+  "J2 facts from sources checked this run or in facts.md": {
+   "pass": true,
+   "why": "facts.md lines 130 (bus ¥2,500, 2 h 25 min, 7:00-21:30), 176 (all reserved since 14 Mar 2026), 183 (1 h 25 min ¥5,440); guide checked 16 Dec"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no people in frame"
+  }
+ },
+ "remake_21dec": {
+  "pass": true,
+  "why": "OLDCAPS remake 21 Dec ~13:30 MYT: pop captions + hook.short checked on --stills sheet; new Pexels footage, all Japan scenes (no private faces up close); automatic grader all PASS; hook <= 8 words; 30-35 s"
  }
 }

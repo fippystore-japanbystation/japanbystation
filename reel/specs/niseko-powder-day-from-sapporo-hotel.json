@@ -41,7 +41,7 @@
  "hook": {
   "tag": "HOKKAIDO THIS WINTER",
   "lines": [
-   "A Niseko powder day,",
+   "One Niseko powder day,",
    "from your Sapporo hotel"
   ],
   "short": "Niseko powder|from Sapporo"
@@ -63,8 +63,8 @@
    ],
    "clauses": [
     [
-     "One Niseko powder day, straight from your Sapporo hotel.",
-     "One Niseko powder day, straight from your Sapporo hotel."
+     "One Niseko powder day, from your Sapporo hotel.",
+     "One Niseko powder day, from your Sapporo hotel."
     ]
    ]
   },
@@ -81,7 +81,7 @@
      "nk_slope.mp4"
     ],
     [
-     "nk_base2.mp4"
+     "nk_slope2.mp4"
     ]
    ],
    "clauses": [
@@ -119,9 +119,6 @@
     ],
     [
      "nk_run2.mp4"
-    ],
-    [
-     "nk_gondola2.mp4"
     ]
    ],
    "clauses": [
@@ -172,5 +169,5 @@
   }
  ],
  "caption": "A Niseko powder day, straight from your Sapporo hotel ❄️🎿\nHokkaido this winter\n\n1️⃣ Lobby at 7:30, on the snow by 11:20\nPick-ups in Sapporo hotel lobbies between 7:30 and 8:10. You reach the Hirafu Welcome Center around 11:05, swap your voucher for the lift ticket and go. It's about 3.5 hours each way.\n\n2️⃣ About 5 hours on the snow\nThe round-trip bus and a 6-hour Grand Hirafu lift ticket come together on one date; ski or board rental is extra. The bus back leaves at 4:30 pm (be there 10 minutes early) and you're in Sapporo around 7:45 pm. Ages 6+, and free cancellation only until 5 days before.\n\nHonest take: great for one free day from Sapporo. Keen skiers will be happier with two nights in Niseko.\n\n📤 Send this to whoever you're skiing with.\n💬 4 more Niseko bookings in our full guide (the airport bus, a first lesson, a snowshoe walk, free fireworks over the slopes). Comment DM and we'll send it.\n\n🎥 Video clips: Pexels.\n\n#Niseko #Hokkaido #SkiJapan #Sapporo #JapanWinter",
- "remake": "OLDCAPS 21 Dec: re-render with the pop-caption kit (footage may be similar/general)"
+ "remake": "OLDCAPS 21 Dec: re-rendered with the pop-caption kit; new Pexels footage (old clips were gone), spoken hook <= 8 words"
 }

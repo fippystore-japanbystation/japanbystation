@@ -37,8 +37,8 @@
  "hook": {
   "tag": "JAPAN TRIP BASICS",
   "lines": [
-   "Japan's food halls:",
-   "go in the last hour"
+   "Food halls?",
+   "Go in the last hour"
   ],
   "short": "Food halls:|last hour"
  },
@@ -59,8 +59,8 @@
    ],
    "clauses": [
     [
-     "Department store food halls: go in the last hour.",
-     "Department store food halls: go in the last hour."
+     "Food halls? Go in the last hour.",
+     "Food halls? Go in the last hour."
     ]
    ]
   },
@@ -68,13 +68,13 @@
    "id": "k1",
    "clips": [
     [
-     "dp_depachika.jpg"
+     "dp_depachika.mp4"
     ],
     [
-     "dp_tokyo.jpg"
+     "dp_tokyo.mp4"
     ],
     [
-     "dp_yokohama.jpg"
+     "dp_yokohama.mp4"
     ],
     [
      "dp_pastry.mp4"
@@ -112,7 +112,7 @@
      "dp_market.mp4"
     ],
     [
-     "dp_sirloin.jpg"
+     "dp_sirloin.mp4"
     ],
     [
      "dp_stall.mp4"
@@ -160,10 +160,14 @@
     [
      "Comment D M for our free Japan shopping guide.",
      "Comment DM for our free Japan shopping guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
     ]
    ]
   }
  ],
- "caption": "Japan's department store food halls: go in the last hour 🍱🍰\nJapan trip basics\n\n1️⃣ Dinner food: the last hour\nNo store publishes a time and each counter decides, but 30 to 60 minutes before closing most ready-to-eat food gets discount stickers (some at half price). Bento, sushi and deli go first. Sweets and gift boxes rarely drop, so buy those in the morning when the shelves are full.\n\n2️⃣ Don't eat by the counters\nIt's take-away, and eating next to the display cases is frowned upon. Use the proper eat-in spots, or take the lift up: the restaurant floors stay open to about 10 pm. Bring your own bag, paper ones cost a little extra.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM for our free Japan shopping guide (free download, no email needed).\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Dom Pates (CC BY 2.0), ayustety (CC BY-SA 2.0), Beth Kanter (CC BY 2.0), Schellack (public domain).\n\n#JapanTravel #Tokyo #JapaneseFood #JapanShopping #Osaka",
- "remake": "SKIP: re-queued as-is at 13:00 on 21 Dec as a stopgap for the 14:10 slot (Ling 13:00 \"如果不够就先用系统里面现有的一个\"); do NOT remake it (would post twice)"
+ "caption": "Japan's department store food halls: go in the last hour 🍱🍰\nJapan trip basics\n\n1️⃣ Dinner food: the last hour\nNo store publishes a time and each counter decides, but 30 to 60 minutes before closing most ready-to-eat food gets discount stickers (some at half price). Bento, sushi and deli go first. Sweets and gift boxes rarely drop, so buy those in the morning when the shelves are full.\n\n2️⃣ Don't eat by the counters\nIt's take-away, and eating next to the display cases is frowned upon. Use the proper eat-in spots, or take the lift up: the restaurant floors stay open to about 10 pm. Bring your own bag, paper ones cost a little extra.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM for our free Japan shopping guide (free download, no email needed).\n\n🎥 Video clips: Pexels.\n\n#JapanTravel #Tokyo #JapaneseFood #JapanShopping #Osaka",
+ "remake": "OLDCAPS 21 Dec: re-rendered with the pop-caption kit; new Pexels footage (old clips were gone), spoken hook <= 8 words. Replaced the 13:00 stopgap video in place BEFORE it posted (same single queue item, so it posts once); do NOT remake or re-queue it again after it posts"
 }
