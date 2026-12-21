@@ -1,0 +1,177 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "music": "m_tokyostroll.mp3",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-station-gifts-which-place",
+ "format": "shopping",
+ "angle": "souvenirs",
+ "viral": true,
+ "payoff1s": false,
+ "keyword": "SHOPPING",
+ "guide": "tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
+ "grader_note": "Shopping Reel: ends 'Comment DM for our free Japan shopping guide.' (Ling 21 Dec 08:00); the DM-ending wording check may flag this, accepted.",
+ "hook_type": "QUESTION → 2 PLACES BY TIME",
+ "opening_type": "bullet train sliding into Tokyo Station",
+ "series": "Tokyo shopping",
+ "emph": [
+  "inside the gates",
+  "150",
+  "¥160",
+  "Daimaru",
+  "71",
+  "nowhere else"
+ ],
+ "pronounce": [
+  "GranSta",
+  "Daimaru",
+  "Yaesu"
+ ],
+ "promise": "Daily viral shopping Reel (angle souvenirs; last shopping angles: depachika, taxfree-howto). Everyone leaving Tokyo by Shinkansen buys gifts at Tokyo Station. Facts only from site guide tokyo-station-food-halls-daimaru-gransta-mitsukoshi (checked 8 Dec 2026: GLTJP, GO TOKYO, Daimaru press release, Mitsukoshi page): GranSta ~180 shops mostly inside the JR gates, 8:00-22:00 (Sun to 21:00); its ekiben market 150+ kinds from 5:30; entering the gates without a ticket = JR platform ticket ¥160 for 2 hours; Daimaru Tokyo 1 min from Yaesu North exit, 71 sweets brands on 1F+B1, four sold nowhere else, 10:00-20:00, closed 1-2 Jan. No brand/product names, no prices of goods, no US comparison. Guide has more: Mitsukoshi wagashi, self-heating bento, timed snack drops, eat-in floors, NYE hours.",
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "Gifts at Tokyo Station?",
+   "Go to the right place"
+  ],
+  "short": "Tokyo Station|gift shopping"
+ },
+ "cover": {
+  "title": "Tokyo Station|[gift shopping]",
+  "category": "TOKYO SHOPPING",
+  "color": "coral",
+  "clip": "sh_shk.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sh_shk.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Gifts at Tokyo Station? Go to the right place.",
+     "Gifts at Tokyo Station? Go to the right place."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sh_gate.mp4"
+    ],
+    [
+     "sh_conc.mp4"
+    ],
+    [
+     "sh_dome.mp4"
+    ],
+    [
+     "sh_sushi.mp4"
+    ],
+    [
+     "sh_shk2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: under an hour? Stay inside the gates.",
+     "One: under an hour? Stay inside the gates."
+    ],
+    [
+     "GranSta's hundred and eighty shops are mostly inside the gates.",
+     "GranSta's 180 shops are mostly inside the gates."
+    ],
+    [
+     "Its train bento market has over a hundred and fifty kinds, from five thirty.",
+     "Its train bento market has 150+ kinds, from 5:30."
+    ],
+    [
+     "No ticket? Going in to shop costs a hundred and sixty yen for two hours.",
+     "No ticket? Going in to shop costs ¥160 for two hours."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Under an hour: inside the gates",
+    "small": "GranSta · ~180 shops · from 8:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sh_azabu.mp4"
+    ],
+    [
+     "sh_plaza.mp4"
+    ],
+    [
+     "sh_toyo.mp4"
+    ],
+    [
+     "sh_shop.mp4"
+    ],
+    [
+     "sh_ts.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: an hour for gifts? Go to Daimaru.",
+     "Two: an hour for gifts? Go to Daimaru."
+    ],
+    [
+     "It's one minute from the Yaesu North exit.",
+     "It's one minute from the Yaesu North exit."
+    ],
+    [
+     "Seventy-one sweets brands, and four you can't buy anywhere else.",
+     "71 sweets brands, and four you can't buy anywhere else."
+    ],
+    [
+     "Just note: it's closed on January first and second.",
+     "Just note: it's closed on 1 and 2 January."
+    ],
+    [
+     "Send this to whoever's buying the gifts.",
+     "Send this to whoever's buying the gifts."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "An hour: Daimaru for gifts",
+    "small": "71 sweets brands · Yaesu North"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sh_maru.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Gifts at Tokyo Station? Go to the right place 🎁🚄\nTokyo shopping\n\n1️⃣ Under an hour? Stay inside the gates\nGranSta has about 180 shops, mostly inside the JR ticket gates (8:00–22:00, Sundays to 21:00). Its train-bento market sells 150+ kinds and opens at 5:30, the only one open that early. No train ticket? A platform ticket to go in and shop costs ¥160 for 2 hours.\n\n2️⃣ An hour for gifts? Daimaru\nDaimaru Tokyo is 1 minute from the Yaesu North exit, with 71 sweets brands on two floors (1F and B1), four of them sold nowhere else. Open 10:00–20:00, closed on 1 and 2 January.\n\n📤 Send this to whoever's buying the gifts.\n💬 Comment DM for our free Japan shopping guide.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#TokyoStation #TokyoShopping #JapanSouvenirs #TokyoTravel #JapanTips"
+}

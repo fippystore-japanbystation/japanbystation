@@ -2,19 +2,10 @@
  "slug": "sapporo-ice-fishing-tempura-half-day",
  "spec": "reel/specs/sapporo-ice-fishing-tempura-half-day.json",
  "video": "reel/out/sapporo-ice-fishing-tempura-half-day.mp4",
- "why_in_set": "Booking-page round 21 Dec: SAPPOROSNOW ice fishing + tempura (BK04)",
+ "why_in_set": "OLDCAPS remake 21 Dec evening (booking-page round, sapporo-winter-activities-to-book): same text/keyword, pop-caption kit, new Pexels footage",
  "judge": {
-  "J1 visuals match each sentence (person pulling a line from an ice hole, tents on a frozen lake, Japanese smelt-fishing lake photo, hole with line, fish on a line, flouring + frying, gear by the hole, wakasagi tempura photo, snowy Sapporo street at night for the ending)": {
-   "pass": true,
-   "why": "Pexels ice-fishing clips are from other countries (said in the caption); the two Japan photos are Commons; Sapporo night street is real Sapporo"
-  },
-  "J2 facts from the page (sapporo-winter-activities-to-book, checked 20 Dec 2026)": {
-   "pass": true,
-   "why": "8:30 pick-up, Lake Shinotsu, ~2.5 h on the ice, up to five at a time, fried on the spot, gear lent, gloves, book unless you have a car"
-  },
-  "J3 no identifiable private people up close, no minors": {
-   "pass": true,
-   "why": "silhouettes / distant figures / hands only"
-  }
+  "J1 visuals match each sentence (line through the ice hole for the hook, drilling/sitting by the hole for point 1, fish in a pan + frying for point 2, Sapporo lit street for the ending)": {"pass": true, "why": "checked on the --stills sheet and the 1.0 s frame; ice-fishing/frying clips are from other countries and credited as such, never labelled as Sapporo"},
+  "J2 facts from the page (sapporo-winter-activities-to-book, checked 20 Dec 2026)": {"pass": true, "why": "unchanged script from the queued version"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "Pexels model clips (adult angler), no minors"}
  }
 }
