@@ -1,0 +1,22 @@
+# Gumroad affiliate outreach (40% on "1,599 Things Cheaper in Japan")
+Ling 21 Dec 11:05–11:25: 40% affiliate; creators 3k–30k followers, Japan travel, English; EXCLUDE accounts that sell their own guides/itineraries (copy risk); first message never attaches the PDF — ask "Would you like to have a look?"; only after a yes, give a one-use 100% Gumroad code (Ling confirms each code) with PDF stamping on; messages must be SPLIT into 3 short messages (Ling 11:25: "要分段 容易看，现在密密麻麻spam BAD").
+Affiliate signup link: https://fippystore.gumroad.com/affiliates
+
+## Sent 21 Dec 2026 (IG @japanbystation, IG web)
+| @handle | followers (21 Dec) | opener | format | status |
+|---|---|---|---|---|
+| heydrnic (Nic) | 3,812 | "10 Japanese brands worth buying in Japan" | one block (before Ling's split rule) | sent 11:23, no reply yet |
+| emilys.digital_diary (MiMi) | 9,001 | 4 things to buy at a Japanese electronics store | one block | sent 11:24 |
+| peggydotpop (Peggy) | 17,262 | ¥100 MUJI folder | one block | sent 11:25 |
+| captain.japan1 | 17,699 | "6 apps to download before your Tokyo trip" | 3 short messages | sent 11:25 |
+| nottravelguide (Davide) | 24,776 | "Shopping in Tokyo in 2027" | 3 short messages | sent 11:26 |
+| japanguidemark (Mark) | 2,945 | Narita Airport heads-up | 3 short messages | sent 11:27 |
+Excluded: sandra.meets.japan (sells her own planning guide), thoughtfultravellerguides, 1hourtravelguides, dekitabi, tokyo.experiences (own guides/apps); >30k accounts.
+
+## The 3-message template (use this from now on)
+1. Hi <name>! Loved your "<their recent post>" post 🙌
+2. We're Japan by Station, a small team making checked Japan travel guides. We just finished a shopping guide: 1,599 designer pieces with their Japan price, model code and Tokyo/Osaka store. The typical piece comes out $237 less in Japan.
+3. We've opened an affiliate program for it: 40% of every sale through your link (about $7.60 per copy). Happy to send you the full guide free first. Would you like to have a look?
+
+## When someone replies yes
+Tell Ling in chat (DM check tasks: don't reply to affiliate threads yourselves beyond a short "Great, sending it over shortly!"); the main session creates a one-use 100% code after Ling's OK and sends it + the affiliate signup link.
