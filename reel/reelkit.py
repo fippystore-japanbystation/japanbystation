@@ -78,6 +78,7 @@ def voice(spec, wd):
             # spec "pace": {"sentence_gap": s, "scene_gap": s}; a scene may set "pause_after". Defaults = version A (0.2 / 0.3).
             pc = spec.get("pace", {})
             g = sc.get("pause_after", pc.get("scene_gap", 0.3)) if j == len(cl) - 1 else pc.get("sentence_gap", 0.2)
+            if sc["id"] == spec["scenes"][0]["id"] and j == len(cl) - 1: g = min(g, 0.12)   # Ling 21 Dec 12:44: get into the content fast after the hook
             ch += [a, np.zeros(int(g * sr), np.float32)]; t += d + g; i = j + 1
         scenes.append(dict(id=sc["id"], start=round(s0, 3), end=round(t, 3)))
     sf.write(wd + "voice_raw.wav", np.concatenate(ch), sr)
@@ -256,31 +257,53 @@ def render(spec, tj, wd, stills=False):
     import re as _re
     _nrm = lambda x: _re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
     _hookn = _nrm(" ".join(spec.get("hook", {}).get("lines", [])))
+    # POP CAPTIONS (Ling 21 Dec 12:43, urgent): the long static hook title + small 58px sentence subtitles didn't pull anyone in.
+    # Now: 1-3 words at a time, BIG, each chunk pops in (scale bounce) in time with the voice, the spoken word in yellow.
+    # The opening uses the same popping words (bigger, mid-screen) from frame 1, instead of a still title. No long lines anywhere.
+    from functools import lru_cache
+    FC = lru_cache(maxsize=256)(lambda sz: F(sz))
+    BASE_HOOK, BASE = 132, 104
+    _pend = re.compile(r"[,.;:?!]$")
+    chunks = []
+    for c in tj["clauses"]:
+        ws = [w for w in tj["words"] if c["s"] - 0.01 <= w["s"] <= c["e"] + 0.01]
+        cur = []
+        for w in ws:
+            cur.append(w)
+            txt = " ".join(x["w"] for x in cur)
+            if len(cur) >= 3 or _pend.search(w["w"]) or FC(BASE).getlength(txt) > 820:
+                chunks.append(cur); cur = []
+        if cur:
+            if len(cur) == 1 and chunks and len(chunks[-1]) == 1 and FC(BASE).getlength(chunks[-1][0]["w"] + " " + cur[0]["w"]) < 820 and not _pend.search(chunks[-1][0]["w"]):
+                chunks[-1] = chunks[-1] + cur
+            else: chunks.append(cur)
+    CH = []
+    for i, ws in enumerate(chunks):
+        s0 = ws[0]["s"] - 0.04; e0 = ws[-1]["e"] + 0.25
+        if i + 1 < len(chunks): e0 = min(e0, chunks[i + 1][0]["s"] - 0.04) if chunks[i + 1][0]["s"] - ws[-1]["e"] < 0.6 else ws[-1]["e"] + 0.3
+        CH.append(dict(ws=ws, s=s0, e=e0))
+    if CH: CH[0]["s"] = 0.0   # frame 1 already shows the first words (thumbnail never empty)
+    HOOK_END = B[order[0]][1]
     def caption(d, t, hookscene=False):
-        for c in tj["clauses"]:
-            if c["s"] - 0.05 <= t < c["e"] + 0.12:
-                # Ling 20 Dec 22:55 ("上下都重复了"): while the big hook title is on screen, don't also subtitle the same words
-                if hookscene and _hookn and (_nrm(c["text"]) in _hookn or _hookn in _nrm(c["text"]) or len(set(_nrm(c["text"]).split()) & set(_hookn.split())) >= 0.7 * max(1, len(set(_hookn.split())))): return
-                a = ease((t - c["s"] + .05) / .16); f = F(58)
-                words = c["text"].split(); ws = [w for w in tj["words"] if c["s"] - 0.01 <= w["s"] <= c["e"] + 0.01]
-                if len(ws) != len(words): ws = [None] * len(words)
-                lines, cur, cw = [], [], 0; sp = f.getlength(" ")
-                for i, w in enumerate(words):
-                    wl = f.getlength(w)
-                    if cur and cw + sp + wl > 900: lines.append(cur); cur, cw = [], 0
-                    cur.append(i); cw += (sp if len(cur) > 1 else 0) + wl
-                lines.append(cur); lh = 78; y0 = 1470 - (lh * len(lines)) / 2 + (1 - a) * 14
-                for li, idxs in enumerate(lines):
-                    tw = sum(f.getlength(words[i]) for i in idxs) + sp * (len(idxs) - 1); x = (W - tw) / 2
-                    for i in idxs:
-                        w = words[i]; wt = ws[i]; wl = f.getlength(w)
-                        em = _is_emph(w, EMPH)
-                        if wt is not None and wt["s"] - 0.02 <= t < wt["e"] + 0.04:
-                            p = (t - wt["s"] + 0.02) / max(0.12, wt["e"] - wt["s"]); lift = (-26 if em else -14) * (1 - abs(1 - min(2, p * 6)))
-                            otext(d, (x, y0 + li * lh + lift), w, f, al(COL["coral"] if em else COL["sun"], a), sw=8 if em else 7)
-                        else: otext(d, (x, y0 + li * lh), w, f, al(COL["sun"] if em else WHITE, a))
-                        x += wl + sp
-                return
+        c = next((x for x in CH if x["s"] <= t < x["e"]), None)
+        if not c: return
+        hk = c["s"] < HOOK_END - 0.05
+        base = BASE_HOOK if hk else BASE
+        words = [w["w"] for w in c["ws"]]
+        while FC(base).getlength(" ".join(words)) > 960 and base > 60: base -= 4
+        p = (t - c["s"]) / 0.18 if c["s"] > 0 else 1.0
+        sc_ = 0.55 + 0.45 * back(p)            # pops in from 55 % with a small overshoot
+        f = FC(max(20, int(base * sc_))); sp = f.getlength(" ")
+        tw = sum(f.getlength(w) for w in words) + sp * (len(words) - 1); x = (W - tw) / 2
+        yc = 860 if hk else 1250; y = yc - f.size * 0.62
+        sw = max(4, int(11 * sc_))
+        for w in c["ws"]:
+            em = _is_emph(w["w"], EMPH); on = w["s"] - 0.03 <= t < w["e"] + 0.05
+            col = COL["coral"] if (em and on) else COL["sun"] if (on or em) else WHITE
+            lift = -10 if on else 0
+            d.text((x + 4, y + 8 + lift), w["w"], font=f, fill=(20, 12, 40, 110), stroke_width=sw, stroke_fill=(20, 12, 40, 110))
+            otext(d, (x, y + lift), w["w"], f, al(col, 1.0), sw=sw)
+            x += f.getlength(w["w"]) + sp
     def frame(t):
         s = next((k for k in order if B[k][0] <= t < B[k][1]), order[-1]); lt = t - B[s][0]
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
@@ -288,13 +311,8 @@ def render(spec, tj, wd, stills=False):
         d.rectangle((0, 0, W, H), fill=(30, 22, 50, 70 if edge else 30)); brand(d)
         if s == order[0]:
             a = 1.0; hk = spec["hook"]   # Ling 24 Nov: hook on screen from frame 1 (strong hook + FB thumbnail)
-            fk = F(30); kw = fk.getlength(hk["tag"]) + 44
-            rr(d, (W/2 - kw/2, 420, W/2 + kw/2, 472), 26, al(COL["sun"], a)); ctext(d, 427, hk["tag"], fk, al(INK, a))
-            f = F(140)
-            while max(f.getlength(l) for l in hk["lines"]) > 920: f = F(f.size - 4)   # 25 Nov: keep a safe margin (stroke + phone crop)
-            for i, l in enumerate(hk["lines"]):
-                r = back((lt + .45 - i * .12) / .45) if lt < 1.2 else 1.0
-                otext(d, ((W - f.getlength(l)) / 2, 500 + i * int(f.size * 1.12) + (1 - r) * 40), l, f, al(WHITE, min(1, r * 1.2)), sw=10)
+            fk = F(34); kw = fk.getlength(hk["tag"]) + 48   # Ling 21 Dec 12:43: no static hook title; the spoken hook pops in big (caption)
+            rr(d, (W/2 - kw/2, 660, W/2 + kw/2, 718), 29, al(COL["sun"], a)); ctext(d, 667, hk["tag"], fk, al(INK, a))
             if False:   # Ling 19 Dec 17:56 "不要再有123": empty 1?/2?/3? pills are switched off for good, whatever the spec says
                 for j in range(len(CARDS)): empty_pill(d, j, 1000 + j * 120, min(1, lt / .25))
         elif s == order[-1]:

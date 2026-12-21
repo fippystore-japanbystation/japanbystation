@@ -1309,3 +1309,9 @@ LOG:
 - GUMROAD AFFILIATES 40% (Ling 21 Dec 11:05: "Gumroad affiliate lets try 40%"): enabled 21 Dec on "1,599 Things Cheaper in Japan" only, commission 40%, no destination URL (Gumroad product page). Affiliate signup link (anyone can request; Ling/Claude approve in Gumroad → Affiliates): https://fippystore.gumroad.com/affiliates. Free 50 and the Hokkaido Trip Pack: not enabled. Gumroad's own 10% Affiliate Program stays on. Recruiting creators = messages sent on Ling's behalf → each outreach needs his OK first.
 - SHOPPING FUNNEL BASELINE (GA4, 23 Nov–20 Dec, read 21 Dec 11:08): shop_entry 2, shop_free_jump 2, shop_cta_click 1, shop_free_download 1 (likely our own Playwright test on 20 Dec), affiliate_click 32 (all guides). Shopping page views 20 Dec: 2. → The bottleneck is TRAFFIC to /shopping-guide/branded-luxury/, not the page yet. GA4 data lags ~1 day; the 08:37 daily report reads shop_free_download / shop_cta_click / shop_entry daily.
 - AFFILIATE OUTREACH (21 Dec): see brain/affiliate-outreach.md — 6 creators invited (3k–30k, no guide sellers). DM checks: if one of them replies, send at most "Great, sending it over shortly!" and tell Ling; codes are created only after Ling's OK.
+
+## POP CAPTIONS (Ling 21 Dec 12:43, urgent: "subtitle pop out 的已经完全不见了…字很小，不要这么长的字"; 12:44 "要早一点进入 opening")
+- reelkit.py now draws ALL on-screen speech as 1-3 word chunks, BIG (104 px, 132 px in the opening), popping in (scale bounce) in time with the voice, spoken word yellow (emph word coral). One short line at a time, never a 2-3 line sentence block.
+- The opening has NO static hook title any more: the spoken hook pops in mid-screen from frame 1 (tag pill above it). Pause after the hook is capped at 0.12 s.
+- Hook spoken line: max 8 words, ~2-2.5 s. Get to point 1 fast.
+- Reels made before 21 Dec 12:50 with the old small subtitles were parked (reels-queue "parked", reason OLDCAPS) and get remade with the same text/keyword and the new kit.
