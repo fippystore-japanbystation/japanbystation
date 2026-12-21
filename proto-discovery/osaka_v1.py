@@ -335,6 +335,44 @@ add("nada-sake", "Nada sake brewery museums (Hakutsuru and Kiku-Masamune)", "exp
     av=A(closed=[["2026-12-28", "2027-01-04"]], hours="9:30–16:30 (Hakutsuru last entry 16:00)", price="Free", status="verified", checked="2026-12-09", src=NS, note="Kiku-Masamune is closed on Tuesdays (Wednesday if Tuesday is a holiday); the closing dates shown are Hakutsuru's."),
     q="白鶴酒造資料館", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/A_Hakutsuru_Sake_Brewery_Museum_exhibit.jpg/1280px-A_Hakutsuru_Sake_Brewery_Museum_exhibit.jpg", "Photo: hslo, CC BY-SA 2.0, via Wikimedia Commons"))
 
+# 21 Dec 2026 (daily Discover task, winter focus: 4 Osaka)
+HM = "himeji-castle-and-garden-back-in-osaka-by-six"
+add("himeji-castle", "Himeji Castle and Koko-en garden", "sight", "Himeji", HM,
+    "Climb an original castle keep in your socks, then lunch in the walled gardens next door, and still be back in Osaka for an 18:00 dinner.",
+    "Himeji Castle is an original keep, not a concrete rebuild: you take your shoes off and climb its steep wooden stairs in your socks, with no lifts. Allow about two hours from the gate to the end of the keep route. Koko-en, a set of walled Japanese gardens a few minutes west, adds a pond-and-maple walk and lunch at Kassui-ken, whose anago (conger eel) dishes are the local catch. Out of the keep later than about 14:45? Skip the garden and catch the train home.",
+    "Most of a day", ["history", "daytrip", "photo", "garden", "culture"], al=["Himeji Castle", "Himeji-jo", "Himejijo", "Koko-en", "Kokoen", "Himeji"],
+    t=62, tt="JR Special Rapid Osaka 9:06 → Himeji 10:08 (¥1,460, no reservation); back 16:41 → Osaka 17:43",
+    hl=["Keep ¥2,500; with Koko-en ¥2,600 (garden alone ¥400)", "Keep last entry 16:00, Koko-en last entry 16:30", "Closed 29–30 December (castle and garden)", "Shoes off inside, steep narrow stairs, no lifts: bring thick socks", "Lunch at Kassui-ken inside Koko-en, anago from ¥1,680, last order 15:30"],
+    av=A(closed=[["2026-12-29", "2026-12-30"]], hours="Keep last entry 16:00 · Koko-en last entry 16:30", price="¥2,500 (with Koko-en ¥2,600)", status="verified", checked="2026-12-10", src=HM, note="Visit times are our planning estimates; the keep has no lifts."),
+    q="姫路城", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Himeji_Castle%2C_November_2016_-02.jpg/1280px-Himeji_Castle%2C_November_2016_-02.jpg", "Photo: Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons"))
+RN = "mount-rokko-night-view-back-to-osaka"
+add("rokko-night-view", "Mount Rokko night view (Rokko Garden Terrace)", "views", "Mount Rokko", RN,
+    "Kobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.",
+    "Mount Rokko looks down on the whole bay, from Kobe to the Osaka plain. In winter the sun sets before five, so you can watch the sunset and the city lights come on and still be back in Osaka for dinner. Ride Hankyu to Rokko, a city bus to the cable car, the cable car up, then mountain bus 1 to Rokko Garden Terrace, where the viewpoints line the edge. Tenrandai, the terrace by the cable's top station that older guides send you to, is closed for construction this winter, and the mountain bus back decides when you leave.",
+    "2–3 hours", ["views", "night", "winter", "daytrip", "romantic", "photo"], al=["Mount Rokko", "Mt Rokko", "Rokko", "Rokko Garden Terrace", "Rokko Shidare", "Rokko Cable", "Kobe night view"],
+    tt="Hankyu Osaka-umeda → Rokko about 30 min (¥330), city bus to Rokko Cable-shita, cable car about 10 min, then mountain bus 1 to Garden Terrace",
+    hl=["Last weekday bus from Garden Terrace 18:35; weekends and holidays to 11 Jan 20:45; from 12 Jan to 7 Mar 18:35 every day", "Sunset 16:49–16:58 in December: be at Garden Terrace by about 16:30", "Cable car ¥800 one way, ¥1,550 return; the Higashi-Rokko loop ticket (¥2,300) covers the cable both ways and bus 1", "Cable and mountain bus take cash or credit cards, not Suica/ICOCA", "Tenrandai is closed from 10 Dec 2026 until early July 2027"],
+    av=A(price="Viewpoints free · cable ¥800 one way", status="verified", checked="2026-12-09", src=RN, note="The mountain bus, not the cable car, sets the last time down (weekdays 18:35)."),
+    q="六甲ガーデンテラス", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Night_View_from_Mount_Rokko_2008-02.JPG/1280px-Night_View_from_Mount_Rokko_2008-02.JPG", "Photo: Mugu-shisai, CC BY-SA 3.0, via Wikimedia Commons"))
+KK = "kobe-kitano-and-waterfront-in-one-day"
+add("kobe-kitano", "Kobe Kitano and the harbour", "town", "Kobe", KK,
+    "A downhill day in Kobe: the foreign merchants' houses on the hill, a long Kobe beef lunch, a Chinatown pork bun, then the harbour and Port Tower.",
+    "Kobe slopes from the hills to the sea, so walk it in that order. Start in Kitano, about 15 minutes uphill from Sannomiya, where the brick-fronted Weathercock House was built around 1909 for a German trader. Walk down for a long Kobe beef lunch near Sannomiya, then on to Nankinmachi, Kobe's Chinatown, for pork buns from Roshoki, made there since 1915, and end at Kobe Port Tower and Meriken Park on the water. Each stop is about 15 minutes' walk from the last, and JR Kobe Station takes you home.",
+    "Full day", ["daytrip", "history", "food", "views", "walk", "photo"], al=["Kobe", "Kitano", "Kitano Ijinkan", "Weathercock House", "Kazamidori no Yakata", "Nankinmachi", "Kobe Chinatown", "Kobe Port Tower", "Meriken Park"],
+    t=22, tt="JR Osaka → Sannomiya 22 min (¥420) or Hankyu Osaka-umeda → Kobe-sannomiya 28 min (¥330); home from JR Kobe 25 min (¥460)",
+    hl=["Weathercock House 9:00–17:00 (last entry 16:45), ¥500, ¥800 with Moegi House", "Weathercock House closed on the 3rd Tuesday of the month", "Roshoki pork buns: minimum 3, cash only, 10:00–18:30 or until sold out", "Kobe Port Tower ¥1,200 with the rooftop deck, open to 23:00", "Kitano's lanes are steep: with bad knees or a pushchair, do Chinatown and the harbour"],
+    av=A(hours="Weathercock House 9:00–17:00 (last entry 16:45)", price="Weathercock House ¥500", status="verified", checked="2026-12-09", src=KK, note="Weathercock House is closed on the 3rd Tuesday of each month."),
+    q="風見鶏の館", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Thomas_House_20150920.jpg/1280px-Thomas_House_20150920.jpg", "Photo: そらみみ (Soramimi), CC BY-SA 4.0, via Wikimedia Commons"))
+TD = "nara-todaiji-kasuga-isuien-walking-loop"
+add("todaiji-kasuga", "Todai-ji Great Buddha and Kasuga Taisha", "sight", "Nara", TD,
+    "One walking loop from Kintetsu-Nara: the Great Buddha Hall, the free hillside veranda at Nigatsudo, then Kasuga Taisha's stone lanterns, about 4 hours with Isuien garden.",
+    "Nara's big names fit one loop on foot. Start at Isuien, a quiet garden just west of Todai-ji, when it opens at 9:30, then the Daibutsuden, Todai-ji's huge wooden hall with the Great Buddha inside. Climb behind it to Nigatsudo, whose wooden veranda looks out over the city at any hour, and walk about 15 minutes south past the deer to Kasuga Taisha, where the paid inner area leads to corridors of hanging bronze lanterns. Have lunch at the shrine's teahouse and walk back down the main approach between rows of stone lanterns.",
+    "About 4 hours", ["temple", "history", "daytrip", "walk", "culture", "photo", "animals"], al=["Todai-ji", "Todaiji", "Great Buddha", "Daibutsuden", "Daibutsu", "Kasuga Taisha", "Kasuga Grand Shrine", "Nigatsudo", "Isuien"],
+    t=41, tt="Kintetsu Osaka-Namba → Kintetsu-Nara about 41 min (¥680)",
+    hl=["Todai-ji Great Buddha Hall ¥800, cash only, 8:00–17:00 in winter", "Nigatsudo free, open 24 hours", "Kasuga Taisha 7:00–17:00, free; inner shrine ¥700, 9:00–16:00", "Isuien garden ¥1,200, closed Tuesdays", "New Year: Isuien closed 25 Dec – 8 Jan, Kasuga's inner shrine 20 Dec – 7 Jan"],
+    av=A(hours="Daibutsuden 8:00–17:00 (winter)", price="Daibutsuden ¥800 (cash)", status="verified", checked="2026-12-16", src=TD, note="Isuien is closed 25 Dec – 8 Jan and Kasuga's inner shrine 20 Dec – 7 Jan; Todai-ji and Kasuga's main area stay open."),
+    q="東大寺大仏殿", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Daibutsu-den_in_Todaiji_Nara01bs3200.jpg/1280px-Daibutsu-den_in_Todaiji_Nara01bs3200.jpg", "Photo: 663highland, CC BY 2.5, via Wikimedia Commons"))
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-osaka", "Osaka Station / Umeda", "Umeda", "osaka-station-vs-umeda", "JR Osaka and the Umeda stations around it: the north hub for Kyoto, Kobe and the airport buses.", ["Osaka Station", "Umeda", "Osaka-umeda"], "大阪駅"),

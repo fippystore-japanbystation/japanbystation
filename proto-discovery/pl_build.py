@@ -110,7 +110,17 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "snow-monkeys": ("jigokudani-snow-monkeys-from-tokyo", "h-rules", "h-plan"),
        # 20 Dec ("~" = keep only the part of that section about the place)
        "tokyo-national-museum": ("tokyo-in-january-2027", "~h-do", "-"),
-       "nara-deer": ("nara-deer-rules-crackers-bowing", "h-yose", "h-rules")}
+       "nara-deer": ("nara-deer-rules-crackers-bowing", "h-yose", "h-rules"),
+       # 21 Dec
+       "himeji-castle": ("himeji-castle-and-garden-back-in-osaka-by-six", "h-a", "h-go"),
+       "rokko-night-view": ("mount-rokko-night-view-back-to-osaka", "h-b", "h-go"),
+       "kobe-kitano": ("kobe-kitano-and-waterfront-in-one-day", "h-a", "h-num"),
+       "todaiji-kasuga": ("nara-todaiji-kasuga-isuien-walking-loop", "h-route", "h-go"),
+       "kawaguchi-bike": ("lake-kawaguchi-half-day-cycling", "h-a", "h-b"),
+       "gala-yuzawa": ("gala-yuzawa-ski-day-trip-from-tokyo", "h-gate", "h-train"),
+       "lake-ashi": ("gora-to-lake-ashi-bus-or-ropeway", "h-route", "h-abc"),
+       "ginzan-onsen": ("tokyo-winter-unique-things-to-book", "h-ginzan", "-"),
+       "ishikari-snowshoe": ("sapporo-winter-activities-to-book", "h-ss", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}

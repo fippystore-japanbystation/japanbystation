@@ -1579,5 +1579,103 @@
    "a": "A ball of cedar leaves over the gate of Kobe Shushinkan brewery",
    "c": "Photo: Mandm, CC0, via Wikimedia Commons"
   }
+ ],
+ "himeji-castle": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/View_of_Himeji_Castle_from_Himeji_Station_2025.jpg/960px-View_of_Himeji_Castle_from_Himeji_Station_2025.jpg",
+   "a": "Himeji Castle at the end of the avenue from Himeji Station",
+   "c": "Photo: ノボホショコロトソ, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Himeji_Koukoen32n4592.jpg/960px-Himeji_Koukoen32n4592.jpg",
+   "a": "Pond and maples in Koko-en garden, Himeji",
+   "c": "Photo: 663highland, CC BY 2.5, via Wikimedia Commons"
+  }
+ ],
+ "rokko-night-view": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Rokko-Shidare_Observatory_from_Rokko_View_Palace.JPG/960px-Rokko-Shidare_Observatory_from_Rokko_View_Palace.JPG",
+   "a": "Rokko Shidare observatory at Rokko Garden Terrace",
+   "c": "Photo: そらみみ, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Funicular_of_Rokko_Cable_Line_at_night.jpg/960px-Funicular_of_Rokko_Cable_Line_at_night.jpg",
+   "a": "Rokko Cable car at night",
+   "c": "Photo: そらみみ, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "kobe-kitano": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/View_of_Nankinmachi%2C_Kobe_20150920.JPG/960px-View_of_Nankinmachi%2C_Kobe_20150920.JPG",
+   "a": "Nankinmachi, Kobe's Chinatown",
+   "c": "Photo: そらみみ (Soramimi), CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Kobe_Port_Tower_and_Maritime_Museum%2C_November_2016.jpg/960px-Kobe_Port_Tower_and_Maritime_Museum%2C_November_2016.jpg",
+   "a": "Kobe Port Tower and the Maritime Museum",
+   "c": "Photo: Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "todaiji-kasuga": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nara_Kasuga-taisha_Lanterns_%26_Deer_02.jpg/960px-Nara_Kasuga-taisha_Lanterns_%26_Deer_02.jpg",
+   "a": "Stone lanterns and a deer at Kasuga Taisha",
+   "c": "Photo: Zairon, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Nigatsu-d%C5%8D_at_Todaiji_1.jpg/960px-Nigatsu-d%C5%8D_at_Todaiji_1.jpg",
+   "a": "Nigatsudo hall at Todai-ji",
+   "c": "Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "kawaguchi-bike": [
+  {
+   "u": "https://images.pexels.com/photos/31311185/pexels-photo-31311185.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "a": "A bicycle by Lake Kawaguchi",
+   "c": "Photo: Pexels"
+  },
+  {
+   "u": "https://images.pexels.com/photos/36182017/pexels-photo-36182017.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "a": "Lakeside path at Lake Kawaguchi with Mount Fuji",
+   "c": "Photo: Pexels"
+  }
+ ],
+ "gala-yuzawa": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Gala-Yuzawa_Gondola_Station.JPG/960px-Gala-Yuzawa_Gondola_Station.JPG",
+   "a": "The gondola entrance inside GALA Yuzawa's ski centre",
+   "c": "Photo: Abasaa, public domain, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Landscape_seen_from_Gala_ski_resort_%2825667%29.jpg/960px-Landscape_seen_from_Gala_ski_resort_%2825667%29.jpg",
+   "a": "Yuzawa town seen from the GALA slopes",
+   "c": "Photo: Syced, CC0, via Wikimedia Commons"
+  }
+ ],
+ "lake-ashi": [
+  {
+   "u": "https://images.pexels.com/photos/37194569/pexels-photo-37194569.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "a": "Sightseeing boat on Lake Ashi with Hakone Shrine's torii",
+   "c": "Photo: Pexels"
+  },
+  {
+   "u": "https://images.pexels.com/photos/37194568/pexels-photo-37194568.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "a": "Lake Ashi waterfront at Moto-Hakone",
+   "c": "Photo: Pexels"
+  }
+ ],
+ "ginzan-onsen": [
+  {
+   "u": "https://images.pexels.com/photos/31365952/pexels-photo-31365952.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "a": "Ropeway gondolas over the frozen snow-monster trees on Mt Zao",
+   "c": "Photo: Pexels"
+  }
+ ],
+ "ishikari-snowshoe": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Snowshoeing_in_Hokkaido.jpg/960px-Snowshoeing_in_Hokkaido.jpg",
+   "a": "Snowshoeing in Hokkaido",
+   "c": "Photo: Kingfiser, CC BY-SA 4.0, via Wikimedia Commons"
+  }
  ]
 }

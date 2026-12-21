@@ -365,6 +365,44 @@ add("tokyo-national-museum", "Tokyo National Museum", "sight", "Ueno", TJ,
          note="Year-end closing dates aren't in our guide; it reopens on 1 January.", events=[E("New Year opening", "2027-01-01", "2027-01-01", "12:00–20:00"), E("FINAL FANTASY 40th Anniversary Exhibition (Hyokeikan, separate ticket)", "2027-01-08", "2027-04-04")]),
     q="東京国立博物館")
 
+# 21 Dec 2026 (daily Discover task, winter focus: 4 Tokyo)
+KB = "lake-kawaguchi-half-day-cycling"
+add("kawaguchi-bike", "Lake Kawaguchi by bike (Fuji views)", "nature", "Lake Kawaguchi", KB,
+    "Ride a bike-share bike from Kawaguchiko Station along the lake to Fuji viewpoints: the bridge and back in about 2 hours, or the north shore to Oishi Park.",
+    "Lake Kawaguchi is about 20 km around, so half a day gets you one stretch of shore, not the whole lake. The short ride goes from the station to the Kawaguchiko Ohashi Bridge and Ubuyagasaki at its north end, both Fuji viewpoints, with a footpath on the bridge where you can stop. With more time, ride the north shore to Oishi Park, the side where Fuji's ridge shows all the way down, and eat hoto noodles on the way. Pick your train back to Tokyo first, then the route; on a windy or wet day, leave the bike and take the Red Line bus instead.",
+    "2–4 hours", ["nature", "views", "daytrip", "photo", "bike"], al=["Lake Kawaguchi", "Kawaguchiko", "Kawaguchiko Ohashi", "Ubuyagasaki", "Oishi Park", "Q-BIKE", "Lake Kawaguchi cycling"],
+    t=116, tt="Fuji Excursion Shinjuku 8:30 → Kawaguchiko 10:26; back 14:58 or 16:48 (Shinjuku 18:48)",
+    hl=["Q-BIKE bike share ¥1,100 per 60 min, capped at ¥3,300 a day; app + credit card + a phone that gets SMS", "Paper day pass at the station ¥4,400, 10:00–17:00", "Station to Ubuyagasaki about 1.6 km; to Oishi Park about 3.4 km", "No bike? Red Line bus every 15 min from 9:00, Oishi Park in 27 min, 1-Day Pass ¥1,500", "Skip the bike on a cold, windy afternoon"],
+    av=A(price="Q-BIKE ¥1,100 per hour (max ¥3,300 a day)", status="verified", checked="2026-11-23", src=KB, note="Return the bike in the Kawaguchiko area: Q-BIKE charges for bikes left in another area."),
+    q="河口湖大橋", img=("https://images.pexels.com/photos/8551382/pexels-photo-8551382.jpeg?auto=compress&cs=tinysrgb&w=900", "Photo: Pexels"))
+GY = "gala-yuzawa-ski-day-trip-from-tokyo"
+add("gala-yuzawa", "GALA Yuzawa (snow day by Shinkansen)", "family", "Yuzawa (Niigata)", GY,
+    "Tokyo Station to a ski slope in 71 minutes: the bullet train stops inside the ski centre and the gondola is on the same floor. Ski, sled, or just ride up for the snowy views and an onsen.",
+    "GALA Yuzawa has its own winter-only Shinkansen station, so you walk off the platform, through the gate and straight into the ski centre, with tickets, rental, lockers and the gondola on one floor. Skiers and boarders can rent everything and have lessons in English, Chinese or Thai. Non-skiers ride the gondola about 8 minutes up to the summit rest house, take the Barouche sky lift to a viewpoint, sled when there's snow, and finish in the onsen in the station building before the train home. Check the snow first: early in the season the slopes can open late.",
+    "Full day", ["ski", "snowplay", "winter", "daytrip", "kids", "onsen"], al=["GALA Yuzawa", "Gala Yuzawa", "GALA", "Gala ski", "Echigo-Yuzawa", "SPA Gala no Yu"], season="Winter (GALA trains 1 Dec – 28 Feb)",
+    t=71, tt="Joetsu Shinkansen Tanigawa Tokyo 06:44 → GALA Yuzawa 07:55 (¥6,800 unreserved); back 17:04 → Tokyo 18:20",
+    hl=["Shinkansen ¥6,800 each way, unreserved; only some trains run through to GALA", "Gondola 8:00–16:30 (last ride up 15:30)", "Non-skiers: gondola & Barouche ¥5,500 online; skiers: 1-day lift ¥7,000 online", "SPA Gala no Yu 12:00–19:00, ¥1,200 (¥1,500 after 15:00), towel set included", "Two preschoolers per adult ride free; kids' lessons and a kids room"],
+    av=A(hours="Gondola 8:00–16:30 (last ride up 15:30)", price="Gondola & Barouche ¥5,500 online", status="verified", checked="2026-12-20", src=GY, note="On 20 Dec 2026 the slopes hadn't opened (0 cm, gondola for sightseeing only): check the resort's daily notice before buying lift tickets."),
+    q="ガーラ湯沢", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Gala-Yuzawa_%2818083%29.jpg/1280px-Gala-Yuzawa_%2818083%29.jpg", "Photo: Syced, CC0, via Wikimedia Commons"))
+LA = "gora-to-lake-ashi-bus-or-ropeway"
+add("lake-ashi", "Lake Ashi boat and Hakone Shrine", "nature", "Hakone", LA,
+    "Ride the ropeway over Owakudani's steam, cross Lake Ashi by boat, and walk to Hakone Shrine's red torii standing in the water; then the bus back.",
+    "The classic Hakone loop ends on Lake Ashi. The ropeway carries you over Owakudani's steam vents to Togendai, a sightseeing boat crosses the lake to Moto-Hakone, and Hakone Shrine, free to visit, is about 10 minutes' walk along the shore, with its red torii standing at the water's edge. Most visitors only know the cable-car, ropeway and boat loop; the bus is the shortcut back. From Moto-Hakone the H-line bus runs down to Hakone-Yumoto, so you get the views one way and come back fast, in time for a bath before the train.",
+    "Half day", ["nature", "views", "daytrip", "temple", "photo", "free"], al=["Lake Ashi", "Ashinoko", "Hakone Shrine", "Hakone Jinja", "Moto-Hakone", "Togendai", "Hakone sightseeing cruise", "Hakone Ropeway", "pirate ship"],
+    tt="From Gora: cable car, ropeway (about 30 min) and boat; or Tozan buses to Moto-Hakone in 20–30 min (¥910). Hakone-Yumoto direct bus about 30 min (¥1,210)",
+    hl=["Hakone Shrine free; about 10 min on foot from the Moto-Hakone pier", "Ropeway ¥2,000 one way, covered by the Hakone Freepass; runs to 16:15 in December and January", "12 Jan – 26 Feb 2027: the Togendai–Owakudani ropeway is replaced by buses", "Windy or misty, or ropeway closed? Take the bus both ways", "Bakery & Table by the Moto-Hakone bus stop: lake-view café, last café order 16:30"],
+    av=A(price="Shrine free · ropeway ¥2,000 one way", status="verified", checked="2026-11-24", src=LA, note="From 12 Jan to 26 Feb 2027 the Togendai–Owakudani ropeway is replaced by buses (Odakyu Hakone, in our Mt Fuji winter tour guide)."),
+    q="箱根神社", img=("https://images.pexels.com/photos/37194561/pexels-photo-37194561.jpeg?auto=compress&cs=tinysrgb&w=900", "hero:gora-to-lake-ashi-bus-or-ropeway"))
+GZ = "tokyo-winter-unique-things-to-book"
+add("ginzan-onsen", "Ginzan Onsen and the Zao snow monsters", "onsen", "Yamagata", GZ,
+    "A short street of old wooden inns along a river, buried in snow and lit by gas lamps at dusk, plus the ropeway into Zao's frozen 'snow monster' trees: a 2-day trip from Tokyo.",
+    "Ginzan Onsen is a short street of old wooden inns along a river. In winter it's buried in snow, and at dusk the gas lamps come on along the street. Nearby, the Zao ropeway climbs into a forest where the wind and snow freeze the trees into giant white shapes that locals call snow monsters (juhyo). It's about 3.5 to 4 hours each way from Tokyo, too far for a day trip, so the easy way is a two-day tour with a night at a hot-spring hotel, dinner and breakfast included.",
+    "2 days", ["onsen", "winter", "snowplay", "photo", "unreal", "romantic", "beyond"], al=["Ginzan Onsen", "Ginzan", "Zao", "Zao snow monsters", "juhyo", "snow monsters", "Yamagata"], season="Winter",
+    tt="About 3.5–4 hours each way from Tokyo; easiest as a 2-day tour",
+    hl=["Too far for a day trip from Tokyo: about 3.5–4 hours each way", "Two-day tour: a night at a hot-spring hotel, dinner and breakfast included", "The Zao ropeway climbs into the frozen snow-monster trees", "The tour also stops at Zao Fox Village and Edo Wonderland; English or Chinese guide", "Bring waterproof boots: Ginzan's street is packed snow"],
+    av=A("experience", reserve="required", rnote="Book the 2-day tour ahead.", status="partial", checked="2026-12-07", src=GZ, note="Tour details from Klook, checked 6–7 Dec 2026."),
+    q="Ginzan Onsen Obanazawa", img=("https://images.pexels.com/photos/31046945/pexels-photo-31046945.jpeg?auto=compress&cs=tinysrgb&w=900", "hero:tokyo-winter-unique-things-to-book"))
+
 for sid, n, area, g, why, al, q in [
     ("tokyo-station", "Tokyo Station", "Tokyo Station", "tokyo-station-which-exit", "Which exit to use, lockers and food: our Tokyo Station guide.", ["Tokyo Station", "Marunouchi", "Yaesu"], "東京駅"),
     ("shinjuku-station", "Shinjuku Station", "Shinjuku", "shinjuku-station-which-exit", "Which exit to use, lockers and food: our Shinjuku Station guide.", ["Shinjuku Station", "Shinjuku"], "新宿駅"),

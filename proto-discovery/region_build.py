@@ -28,7 +28,8 @@ def geocode(q):
 # region boxes to reject wrong geocodes
 BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5), "kyoto": (34.7, 35.8, 135.0, 136.1)}
 XIMG = {"snow-monkeys"}  # use the guide hero (its alt names the place differently)
-XBOX = {"snow-monkeys": (36.5, 37.0, 138.2, 138.7), "nara-deer": (34.6, 34.8, 135.7, 136.0)}  # day trips outside the region box (19 Dec)
+XBOX = {"snow-monkeys": (36.5, 37.0, 138.2, 138.7), "nara-deer": (34.6, 34.8, 135.7, 136.0),
+        "himeji-castle": (34.7, 35.0, 134.5, 134.9), "todaiji-kasuga": (34.6, 34.8, 135.7, 136.0), "gala-yuzawa": (36.8, 37.1, 138.6, 139.0), "ginzan-onsen": (38.3, 38.8, 140.2, 140.7)}  # 21 Dec  # day trips outside the region box (19 Dec)
 def inbox(ll, r, pid=None):
     if not ll: return False
     a, b, c, d = XBOX.get(pid) or BOX[r]; return a <= ll[0] <= b and c <= ll[1] <= d

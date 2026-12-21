@@ -12,6 +12,7 @@ _pb=_j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"place_
 _dp=os.path.join(DST,"data.json"); _D=_j.load(open(_dp)); _P=_D["places"]; _P=_P if isinstance(_P,list) else list(_P.values())
 for _p in _P:
     if _p.get("id") in _pb and _pb[_p["id"]] in _D.get("books",{}): _p["bk"]=_pb[_p["id"]]
+    elif _pb.get(_p.get("id"))=="-": _p["bk"]="-"   # 21 Dec: the guide's booking line is for another product
 _pi=_j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"place_imgs.json")))["map"]   # Ling 20 Dec 22:24: photos for places that had none
 for _p in _P:
     if not _p.get("img") and _p.get("id") in _pi: _p["img"],_p["credit"]=_pi[_p["id"]]

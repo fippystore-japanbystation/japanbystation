@@ -1,5 +1,5 @@
 {
- "_note": "Ling 20 Dec 21:38: Discover place pages carry the booking box themselves. place id -> guide slug whose booking line (data.json books) matches THIS place. Only real matches; never a loosely related product.",
+ "_note": "Ling 20 Dec 21:38: Discover place pages carry the booking box themselves. place id -> guide slug whose booking line (data.json books) matches THIS place. Only real matches; never a loosely related product. A value of '-' means: no booking box on this place even if its guide has a booking line for another product (21 Dec).",
  "map": {
   "owakudani": "hakone-freepass-ryokan-one-night",
   "hakone-open-air-museum": "hakone-freepass-ryokan-one-night",
@@ -14,6 +14,12 @@
   "tsutenkaku": "osaka-winter-unique-things-to-book",
   "castle-illuminage": "osaka-castle-inside-or-just-the-park",
   "sky-xmas": "umeda-sky-building-from-osaka-station",
-  "shibuya-crossing": "shibuya-sky-tickets-sunset"
+  "shibuya-crossing": "shibuya-sky-tickets-sunset",
+  "lake-ashi": "hakone-freepass-ryokan-one-night",
+  "todaiji-kasuga": "nara-deer-rules-crackers-bowing",
+  "meguro-river": "tokyo-night-sakura-illuminations",
+  "chidorigafuchi": "tokyo-night-sakura-illuminations",
+  "midtown-lights": "tokyo-night-sakura-illuminations",
+  "ishikari-snowshoe": "-"
  }
 }

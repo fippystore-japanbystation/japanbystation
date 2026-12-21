@@ -348,7 +348,7 @@ function groupMentions(p) {
 const WD = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
 // ---------- BOOKING (Ling 17 Dec 09:51): the same booking options our DMs use, shown after the useful part, never at the top ----------
 const partnerOf = u => /expedia/.test(u) ? "Expedia" : /agoda/.test(u) ? "Agoda" : /trip\.com/.test(u) ? "Trip.com" : "Klook";
-function bookFor(slugs) { for (const s of slugs) { const b = (D.books || {})[s]; if (b) return [s, b] } return null }
+function bookFor(slugs) { for (const s of slugs) { if (s === "-") return null; const b = (D.books || {})[s]; if (b) return [s, b] } return null }
 function bookBox(slugs, title, from) {
   const hit = bookFor(slugs); if (!hit) return ""; const [s, b] = hit;
   const opts = b.opts.map(([l, u]) => `<a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'${from}'})"><b>${esc(l === "Book it" ? "See it on " + partnerOf(u) : l)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a>`).join("");
@@ -853,7 +853,7 @@ function regionHub(slug) {
   const by = k => gsAll.filter(([s, g]) => g.k === k).map(([s]) => s);
   const day = withImg(D.places.filter(p => p.tags.includes("daytrip") || isDay(p)));
   const S = [["first", "First time"], ["areas", "Areas"], ["season", "This season"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food experiences"], ["stay", "Stay"], ["move", "Getting around"]];
-  V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(gimg(r.heroG))}" alt=""><div class="hubin"><span class="kick">Destination</span><h1>${esc(r.name)}</h1><div class="hs">${gsAll.length} guides · ${D.places.length} places on the map</div></div></div>
+  V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(gimg(r.heroG))}" alt=""><div class="hubin"><span class="kick">Destination · Beta</span><h1>${esc(r.name)}</h1><div class="hs">${gsAll.length} guides · ${D.places.length} places on the map</div></div></div>
   <div class="chips">${S.map(([a, n]) => `<button onclick="document.getElementById('${a}').scrollIntoView({behavior:'smooth'})">${n}</button>`).join("")}<a href="#/map">${SV(IC.map, 14)} Map</a></div>
   <section class="sec" id="first"><div class="sh2"><h2>First time in ${esc(r.name)}</h2><p class="sub">Start with these.</p></div><div class="glist">${r.first.filter(s => D.guides[s]).map(s => glink(s)).join("")}</div></section>
   <section class="sec" id="areas"><div class="sh2"><h2>Just arrived?</h2><p class="sub">Breakfast nearby, what's walkable, what's closed today.</p></div>${row(Object.entries(HUBS).map(([k, H]) => `<a class="tile dcard" href="#/dest/${k}"><img src="${esc(pimg(H.hero, H.heroG))}" alt=""><span>${H.city}<small>${D.places.filter(p => p.area === H.city).length} places</small></span></a>`).join(""), "tiles")}</section>
@@ -1252,6 +1252,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=18").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=19").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

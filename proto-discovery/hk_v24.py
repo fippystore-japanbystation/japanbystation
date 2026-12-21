@@ -145,6 +145,16 @@ add("historical-village", "Historical Village of Hokkaido (horse sleigh)", "expe
     hl=["Entry ¥1,000, free for junior high age and under", "Winter 9:00–16:30 (last entry 16:00), closed Mondays (open Mondays during the Snow Festival)", "Closed 28 Dec – 4 Jan", "Sleigh ¥250 cash (age 3+), weekends and holidays Dec–Mar when there's enough snow, plus 4–5 and 8–10 Feb 2027", "Rides 9:30–15:30; check the site, rides were paused for lack of snow on 17 Dec"],
     av=A(closed=[["2026-12-28", "2027-01-04"]], weekly=[[1, None, None]], hours="9:00–16:30 (last entry 16:00)", price="¥1,000 + sleigh ¥250", status="verified", checked="2026-12-17", src=SJ, note="The sleigh runs only when there's enough snow."))
 
+# 21 Dec 2026 (daily Discover task, winter focus: 1 Hokkaido)
+SA = "sapporo-winter-activities-to-book"
+add("ishikari-snowshoe", "Ishikari coast snowshoe walk", "experience", "Ishikari", SA,
+    "Snowshoe a wild winter beach north of Sapporo with a nature guide, reading animal tracks in the snow, then an onigiri picnic outside: hotel pick-up at 9:00, back about 14:00.",
+    "North of Sapporo, the Ishikari coast in winter is grey sea, snow and almost nobody. With snowshoes on you walk where boots would sink, following a nature guide through the snow behind the beach and reading the tracks animals left overnight. Lunch is a picnic on the snow: onigiri rice balls from a local salmon factory, eaten outside in the cold air. It's the calm, nature pick of Sapporo's winter activities, a private group with hotel pick-up, so there's nothing to plan.",
+    "About 5 hours with pick-up", ["nature", "winter", "snowplay", "walk", "nocar", "quiet"], al=["Ishikari", "Ishikari coast", "Ishikari beach", "snowshoe", "snowshoeing", "Sato Suisan", "Ishikari Hachiman Shrine"],
+    tt="Hotel pick-up in Sapporo at 9:00; back at your hotel around 14:00",
+    hl=["Pick-up 9:00, a 20-minute stop at the Sato Suisan salmon factory, then nearly 3 hours guided on the coast (about 2 on snowshoes)", "Private tour for 2–6 people; English-, Chinese- or Japanese-speaking guide", "Snowshoes, transport and the onigiri picnic included", "Ages 6 and up, at least 110 cm tall; bad weather can cancel it", "The coast is especially cold: wear snow gear, gloves and a hat"],
+    av=A("experience", reserve="required", rnote="Book the private tour ahead; free cancellation up to 24 hours before.", status="verified", checked="2026-12-20", src=SA, note="Bad weather can cancel the walk."))
+
 GEOQ = {"clock-tower": "Sapporo Clock Tower", "yoshitsune": None, "meidai-nigirimeshi": None, "kikuyo-chitose": None,
         "taisetsu-dam-lake": "Taisetsu Dam", "wakasagi-barato": "Barato River Sapporo", "lavender-east": "Lavender East Kamifurano",
         "akan-tsuruga": "Akan Yuku no Sato Tsuruga"}
