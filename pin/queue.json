@@ -2707,5 +2707,22 @@
   ],
   "posted": true,
   "pin_id": "724516658861418299"
+ },
+ {
+  "id": "car-niseko-bookings",
+  "type": "carousel",
+  "board": "hokkaido-and-sapporo-travel",
+  "board_id": "724516727494082133",
+  "link": "https://japanbystation.com/niseko-winter-tours-and-transfers-to-book",
+  "title": "Niseko in winter: what to book, from the airport bus to a snowshoe walk to a frozen lake",
+  "description": "Dreaming of that light Niseko powder? The bus takes you from New Chitose to your hotel door in about 3 hours, and a ski lesson starts from about US$62. Not a skier? There's a snowshoe walk with hot tea on a frozen lake. #Niseko #HokkaidoWinter #JapanSki",
+  "alt_text": "Five slides: Mt Yotei above the Niseko slopes in winter, a snowy road below Mt Yotei, the Grand Hirafu gondola, a groomed ski run with Mt Yotei behind, and the Namara slope, each with a short label about the airport bus, a powder day from Sapporo, a ski lesson and a snowshoe walk.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/niseko-bookings/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/niseko-bookings/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/niseko-bookings/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/niseko-bookings/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/niseko-bookings/5.jpg?v=1"
+  ]
  }
 ]
