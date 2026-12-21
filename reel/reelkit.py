@@ -284,18 +284,19 @@ def render(spec, tj, wd, stills=False):
         CH.append(dict(ws=ws, s=s0, e=e0))
     if CH: CH[0]["s"] = 0.0   # frame 1 already shows the first words (thumbnail never empty)
     HOOK_END = B[order[0]][1]
+    HAS_SHORT = bool(spec.get("hook", {}).get("short"))
     def caption(d, t, hookscene=False):
         c = next((x for x in CH if x["s"] <= t < x["e"]), None)
         if not c: return
         hk = c["s"] < HOOK_END - 0.05
-        base = BASE_HOOK if hk else BASE
+        base = (116 if HAS_SHORT else BASE_HOOK) if hk else BASE
         words = [w["w"] for w in c["ws"]]
         while FC(base).getlength(" ".join(words)) > 960 and base > 60: base -= 4
         p = (t - c["s"]) / 0.18 if c["s"] > 0 else 1.0
         sc_ = 0.55 + 0.45 * back(p)            # pops in from 55 % with a small overshoot
         f = FC(max(20, int(base * sc_))); sp = f.getlength(" ")
         tw = sum(f.getlength(w) for w in words) + sp * (len(words) - 1); x = (W - tw) / 2
-        yc = 860 if hk else 1250; y = yc - f.size * 0.62
+        yc = 860 if (hk and not HAS_SHORT) else 1250; y = yc - f.size * 0.62
         sw = max(4, int(11 * sc_))
         for w in c["ws"]:
             em = _is_emph(w["w"], EMPH); on = w["s"] - 0.03 <= t < w["e"] + 0.05
@@ -311,8 +312,21 @@ def render(spec, tj, wd, stills=False):
         d.rectangle((0, 0, W, H), fill=(30, 22, 50, 70 if edge else 30)); brand(d)
         if s == order[0]:
             a = 1.0; hk = spec["hook"]   # Ling 24 Nov: hook on screen from frame 1 (strong hook + FB thumbnail)
-            fk = F(34); kw = fk.getlength(hk["tag"]) + 48   # Ling 21 Dec 12:43: no static hook title; the spoken hook pops in big (caption)
-            rr(d, (W/2 - kw/2, 660, W/2 + kw/2, 718), 29, al(COL["sun"], a)); ctext(d, 667, hk["tag"], fk, al(INK, a))
+            # Ling 21 Dec 12:49: the opening was too slow / too many words. On screen: a SHORT title (hook.short, 2-5 words,
+            # may differ from what is said, quick to read), big, from frame 1. The spoken words still pop up below as captions.
+            sh = hk.get("short") or ""
+            sl = [x.strip() for x in (sh if isinstance(sh, list) else sh.split("|")) if x.strip()]
+            fk = F(34); kw = fk.getlength(hk["tag"]) + 48
+            ty = 470 if sl else 660
+            rr(d, (W/2 - kw/2, ty, W/2 + kw/2, ty + 58), 29, al(COL["sun"], a)); ctext(d, ty + 7, hk["tag"], fk, al(INK, a))
+            if sl:
+                f = F(150)
+                while max(f.getlength(l) for l in sl) > 940: f = F(f.size - 4)
+                for i, l in enumerate(sl):
+                    r = 0.7 + 0.3 * back((lt + 0.12 - i * .1) / .3) if lt < 0.6 else 1.0
+                    fs_ = F(max(20, int(f.size * r)))
+                    yy = ty + 90 + i * int(f.size * 1.18) + (f.size - fs_.size) / 2
+                    otext(d, ((W - fs_.getlength(l)) / 2, yy), l, fs_, al(COL["sun"] if i == len(sl) - 1 and len(sl) > 1 else WHITE, 1.0), sw=12)
             if False:   # Ling 19 Dec 17:56 "不要再有123": empty 1?/2?/3? pills are switched off for good, whatever the spec says
                 for j in range(len(CARDS)): empty_pill(d, j, 1000 + j * 120, min(1, lt / .25))
         elif s == order[-1]:
