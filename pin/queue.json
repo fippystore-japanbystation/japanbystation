@@ -2733,5 +2733,22 @@
   "posted": true,
   "pin_id": "724516658861429267",
   "posted_at": "2026-12-21 09:3x"
+ },
+ {
+  "id": "car-hokkaido-tours",
+  "type": "carousel",
+  "board": "hokkaido-and-sapporo-travel",
+  "board_id": "724516727494082133",
+  "link": "https://japanbystation.com/hokkaido-winter-tours-to-book-beyond-sapporo",
+  "title": "Hokkaido winter tours from Sapporo: an icebreaker through sea ice, ice falls at night, the Blue Pond lit up",
+  "description": "Picture a ship cracking through sea ice at sunset, then frozen waterfalls glowing in the dark the same night. Hokkaido's best winter scenes sit far from the trains, so these 4 tours do the driving, from a half day at the Lake Shikotsu ice festival to 2 days with penguins and the drift ice. #HokkaidoWinter #Sapporo #JapanTravel",
+  "alt_text": "Five slides: the Sounkyo ice falls festival lit blue and green at night, the first Garinko icebreaker on show at Mombetsu, king penguins walking in the snow at Asahiyama Zoo, the Blue Pond's white trees lit blue at night, and the Lake Shikotsu ice festival lit red and yellow, each with a short label about one of four winter tours from Sapporo.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/hokkaido-tours/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/hokkaido-tours/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/hokkaido-tours/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/hokkaido-tours/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/hokkaido-tours/5.jpg?v=1"
+  ]
  }
 ]
