@@ -3,6 +3,8 @@ Snapshots: perf/<date>.json (from n8n read-only endpoint http://localhost:5678/w
 Rule: patterns need samples. Compare like with like (same format, similar posting slot, similar age ≥ 48 h). Call something a pattern only with ≥ 3 posts on each side; until then write "early signal".
 
 ## Goals (updated daily)
+- **21 Dec 20:16 MYT: FB Page followers 33 / 5,000 (20 Dec: 30 → +3, best day since 16 Dec) · website: Cloudflare NOT read (dashboard signed out in the built-in browser; the run does not sign in) — GA4 20 Dec (full day): 74 sessions / 1,000 (19 Dec: 68 → +6): Organic Social 35 (83 % engaged, 29 s average = 4× the 7 s of 19 Dec), Direct 26, Unassigned 7, AI Assistant 5, Referral 3 (1 min 13 s), Organic Search 2; 2 key events** · IG 836 followers (20 Dec 805 → +31).
+- Pace 21 Dec: 31 Dec checkpoint (FB 500) needs ≈ +47/day for 10 days; actual +3 → OFF pace (not reachable). Web 74 GA4 sessions → OFF pace (needs 300), but social visitors read again (29 s). IG +31 (+37, +36 before) = still the only channel growing, slowing a little.
 - **20 Dec 20:16 MYT: FB Page followers 30 / 5,000 (19 Dec: 30 → ±0, first flat day since 9 Dec) · website: Cloudflare NOT read (dashboard signed out in the built-in browser; the run does not sign in) — GA4 19 Dec (full day): 68 sessions / 1,000 (18 Dec: 52 → +16): Organic Social 43 (88 % engaged but 7 s average), Direct 19, AI Assistant 4 (1 min 02 s), Unassigned 2, Referral 1; 2 key events** · IG 805 followers (19 Dec 768 → +37).
 - Pace 20 Dec: 31 Dec checkpoint (FB 500) needs ≈ +43/day for 11 days; actual +0 → OFF pace (not reachable). Web 68 GA4 sessions → OFF pace (needs 300); social visitors back to 7 s (22 s on 18 Dec). IG +37 (+36, +49 before) = the only channel growing.
 - **19 Dec 20:15 MYT: FB Page followers 30 / 5,000 (18 Dec: 29 → +1) · website: Cloudflare NOT read (dashboard signed out in the built-in browser; the run does not sign in) — GA4 18 Dec (full day): 52 sessions / 1,000 (17 Dec: 73 → −21): Organic Social 30 (90 % engaged, 22 s average, both key events), Direct 16, AI Assistant 3, Referral 2, Unassigned 2; 2 key events** · IG 768 followers (18 Dec 732 → +36).
@@ -63,6 +65,24 @@ Rule: patterns need samples. Compare like with like (same format, similar postin
 - What worked: one-place practical LISTs on IG — station "mistakes" (Osaka Station 1,842, Sapporo Station 1,862 in 9 h), station food/"4 meals" (Tokyo Station breakfasts 1,695, Shin-Osaka 1,526, Umeda 1,520), price-choice transport ("¥580 or ¥1,450?" 1,690 / 14 s watch; "¥410, ¥490 or ¥580?" 1,507 in 8 h), Namba 5 things 2,113 / 113 saves. What didn't: Kyoto topics (4 of 4 under 300), news/AI-word (166), Tokyo trains (191), reposts (stopped), every FB text post (0–6 views, ~60 posts now).
 - Lever 1 next week — FB Reel DISTRIBUTION: every unstuck FB Reel gets a flat ~190–290-view test and none broke out this week, and 8 of 12 cross-posted 07:00–15:00 MYT got stuck (12:00–14:30 slot 6 of 6 stuck since 4 Dec). E13 (evening-only FB cross-posting) still has not started after 6 days — start it now; this alone recovers ~1/3 of FB Reels.
 - Lever 2 next week — CONVERT IG momentum: IG gains ~30 followers/day but GA4 shows only 8 "ig/social" users in 7 days and FB +1–2/day. Put the Page name + "full map on japanbystation.com" on the end card and in the first caption line of the winning series (station mistakes, station eats, price-choice transport), and keep making those series (2–3/day), Osaka/Sapporo/Tokyo Station first, Kyoto last.
+
+## Snapshot 21 Dec 20:16 MYT (perf/2026-12-21.json, stats webhook 12:15 UTC, ~2 min to answer; compact form; follows per post NOT read)
+| Reel (posted MYT) | type | age | IG reach | watch s | saves / shares | FB plays (slot) |
+|---|---|---|---|---|---|---|
+| Miso ramen in Sapporo? 2 places to go (10:46) | food, 2 places (Hokkaido) | 9.5 h | **1,727** | 8.5 | **51** / 18 | 1 (10:46) |
+| Shopping in Japan? Buy the Japanese brands (01:19) | money / shopping (Japan-wide) | 19 h | 1,632 | 8.8 | 30 / 9 | **80** (01:20) |
+| Niseko bus from the airport: 90 minutes after landing (12:34) | airport access (Hokkaido) | 7.7 h | 1,360 | 8.9 | 9 / 10 | **0** (12:35) |
+| Shopping in Japan? Tax-free works differently now (21:40, 20 Dec) | what changed (Japan-wide) | 22.6 h | 1,262 | 8.5 | 22 / 8 | **209** (21:40) |
+| Furano in winter? Day tour or one night (23:28, 20 Dec) | choice (Hokkaido) | 20.8 h | 1,028 | 7.6 | 10 / 7 | **259** (23:29) |
+| Snow monkeys from Tokyo? Take the tour (14:16) | tour (Tokyo/Nagano) | 6 h | 926 | 5.1 | 11 / 1 | 0 (14:16) |
+| Kyoto in winter: 2 days or 3? (02:54) · 4 more things way cheaper than in the US (04:22) | choice (Kyoto) · sequel (money) | 17 · 16 h | **642 · 619** | 6.4 · 7.3 | 9/4 · 7/4 | 2 · 2 |
+| Niseko powder day from your Sapporo hotel (16:24) · Depachika: go in the last hour (18:03) · Village on the sea from Osaka (19:45) | | 3.9 · 2.2 · 0.5 h | 609 · 171 · 2 | | 5/1 · 0/0 | 44 · 10 · 2 (all in the evening slot) |
+| 20 Dec ones now 26–36 h: New Chitose taxi · 5 things cheaper · Sapporo→Hakodate · Otaru day trip · Sounkyo · Osaka 2 or 4 | | | 2,765 · 2,022 · 1,847 · **1,567 (from 3)** · 1,108 · 574 | 11.9 · 9.2 · 9.1 · 7.5 · 6.3 · 6.2 | 46/20 · 26/10 · 10/7 · 30/**27** · 10/3 · 6/2 | 5 · 4 · 198 · 85 · 3 · 125 |
+| 48 h movers: Daimaru sushi on a Thursday (37 h) · How many days in Hokkaido (64 h) · Jan or Feb (58 h) | | | 2,884 · 2,904 · 2,528 | 12.0 · 15.3 · 14.2 | 86/**75** · 60/30 · 41/17 | 5 · – · 31 |
+- Best IG (last 24 h): "Miso ramen in Sapporo? 2 places to go" 1,727 in 9.5 h, 51 saves (food + exactly 2 named places). Worst IG ≥ 9 h: "4 more things way cheaper than in the US" 619 (the original did 2,022 = sequel at 0.3×, n = 1) and "Kyoto in winter: 2 days or 3?" 642 (Kansai choice Reels: Osaka 574, Kyoto 642 v Hokkaido/Tokyo choices 1,659–2,904).
+- Best FB (last 24 h): Furano day tour or one night 259 plays (23:28 MYT), Tax-free works differently 209 (21:40), Sapporo→Hakodate 198 (18:07), Osaka 2 or 4 125 (16:16). Worst FB: Niseko bus 0 and Snow monkeys 0 (12:34 / 14:16 MYT), Miso ramen 1 (10:46) — the best IG Reel of the day again lost on FB by slot. 4th day running: 6 of 6 FB Reels posted 16:00–01:30 MYT got 80–259 plays; 5 of 5 posted 02:30–14:30 MYT got 0–2.
+- FB text posts (type · fb-queue id): Nara has two stations (place card · fb-kintetsu-1) 4 at 17 h · Miyajima torii doesn't always float (place card · fb-miyajima-1) 3 at 15 h · FREE DOWNLOAD WITHOUT EMAIL: 50 things cheaper (lead magnet with link · fb-shopping-free50-1) 0 at 1 h · Kansai with a Kyoto hotel (fb-haruka-1) 4 at 25 h · Kansai 21:30 (fb-haruka-2) 5 at 31 h · Kyoto Station→bamboo grove (fb-sagano-1) 0 at 33 h (final) · Tokyo Station lockers (fb-gransta-1) 3 at 49 h (final). 0 reactions, 0 clicks. P2 unchanged.
+- FB FOLLOWS: +3 (30 → 33). Per-post follows not read; the only FB items with real distribution in the last 24 h were the 4 evening Reels (Furano, Tax-free, Hakodate, Osaka), so they are the likely source (unverified). Text posts can't have brought them (0–5 views). Website: GA4 20 Dec 74 sessions; Organic Social 35 at 29 s, Referral 3 at 1 min 13 s; utm_campaign split not read.
 
 ## Snapshot 20 Dec 20:16 MYT (perf/2026-12-20.json, stats webhook 12:16 UTC, ~1 min to answer; the webhook's raw shape changed today (objects, FB posts without shares/reach), transcribed in compact form; follows per post NOT read)
 | Reel (posted MYT) | type | age | IG reach | watch s | saves / shares | FB plays (slot) |
@@ -730,6 +750,17 @@ P14 (17 Dec, closes signal 45; IG Reels, n = 3 v 5, posted 13–14 Dec, all ≥ 
 10. (1 Dec; 2 Dec: Sapporo 2,225 / 56 saves, Otaru 2,036 / 81 saves, both 14.6–14.9 s — now our 2 best Reels ever; snow monkeys 280 is the miss) WINTER / HOKKAIDO LIST Reels hold attention best: Otaru 14.1 s, snow monkeys 13.9 s, Sapporo December 13.7 s avg watch vs 4–9 s for everything else (n = 3, all "N things to know" + snow). Reach still mixed (1,189 / 264 / 566 at 10 h). Competitor agrees (@tokyo.explores Hokkaido winter repost 402K ≈ 6.5×).
 
 ## Do more / Do less / Next experiments (read by the Reels and Facebook producers)
+Do more (21 Dec update first)
+- FOOD + exactly 2 named places in a Hokkaido city (Miso ramen 1,727 / 51 saves in 9.5 h; Daimaru sushi now 75 shares). Next: soup curry, Hakodate ramen, Otaru sushi street — 2 places each, with a day or an hour if the guide has one.
+- Judge "Otaru day trip"-type Reels at 24 h, not at 1 h: 3 → 1,567 / 27 shares overnight.
+Do less (21 Dec)
+- Sequels of a winner the next day ("4 more things cheaper" 619 v the original 2,022, n = 1). Space them ≥ 5 days apart or change the angle.
+- Kansai "2 days or N?" choice Reels for now (Osaka 574, Kyoto 642 v 1,659–2,904 for Hokkaido/Tokyo; early signal, 2 v 3+).
+- Lead-magnet FB posts ("FREE DOWNLOAD…"): 0 views; selling/lead magnet is the lowest format on 6 competitor accounts too.
+- FB copies between 02:30 and 15:00 MYT: 4th day, 5 of 5 at 0–2 today.
+Next experiments (21 Dec)
+- E51 (Reels + FB text, from Hokkaido Local Guide "Landing in Sapporo at night? the last train leaves at <exact time>" 102 / 11 / 7 and "Your Sapporo day ends at <exact sunset time> tomorrow" new): an EXACT CLOCK TIME in line 1 (last train, sunset, last ferry, shop closing). Make 2 Reels outside Hokkaido (Kansai Airport last train to Kyoto; Miyajima last ferry in winter) with the time from the official timetable on screen in second 0. Compare 48 h reach/saves with the same week's choice Reels.
+- E47 moves UP: HLG's dated family calendar ("wrong days for kids over New Year") climbed 55 → 323 reactions / 55 shares in 3 days = its most-shared text post. Write ours for Tokyo or Osaka now (before 28 Dec, it expires), evening slot.
 Do more (20 Dec update first)
 - "DON'T" + place + one wrong choice in line 1 (signal 66, E43 first result): "Landing at New Chitose? Don't take a taxi" 2,164 in 8 h = best of the day. Next: Kansai Airport ("don't take a taxi to Namba"), Haneda late, Shin-Osaka ("don't change at Osaka Station"). Only where the guide proves it.
 - DAY + PLACE food answers (Daimaru sushi "on a Thursday" 39 shares, Tsukiji right day earlier): a weekday or hour in the hook.

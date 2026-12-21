@@ -245,6 +245,18 @@ Re-checks 13 Dec: japan-guide "walk behind a waterfall next to <big station>" 27
 Progress (13 Dec): 182 usable samples from 23 pages (8 new today from 4 pages: japan-guide, Time Out Tokyo, Tokyo Cheapo, Japan Travel Tips; 6 pages visited with JapanTravel and Japan Cheapo re-checks; this week ≥ 10 pages). New learning: RULE-CHANGE posts (a dated change to a train/tax/fare rule, with what it means) are now the comment-and-share winner on 3 pages (japan-guide Hikari cars 15 shares + debate in comments; Japan Travel Tips tax-refund FAQ 15 shares; Time Out fare news / hands-free gates = their most-commented posts of 9–11 Dec), while generic roundups ("we've got you covered", "discover these spots") stay at 4–9. → Added as Profile v1 hook E (below) and as PERF E35. Station posts with a job keep compounding for 1–2 weeks (Shinjuku 83 → 195).
 OWN PAGE 13 Dec: 22 followers (+0). 10 FB Reels in 24 h, only 2 got a real test (Suica pass 198, Biei 144); 4 daytime ones 0–2 plays. Text posts: depachika (deep informative) 0 at 1 h, "Sapporo Station has coin lockers" (practical) 0 at 7 h, "Two minutes from Shinjuku's West Exit" (place card) 0 at 9 h, New Chitose 8 at 31 h → P2 unchanged (~83 text posts, max 32 views). DECISION of 29 Nov stands; the text-style A/B/C test restarts at ~200 followers.
 
+- 21 Dec · Hokkaido Local Guide (4K, usual ~15–150) · night arrival: "land late in Sapporo? the last train from the airport leaves at <exact time>" · 102 / 11 / 7 · upper-usual, many comments
+- 21 Dec · Hokkaido Local Guide · dated city lights: "Sapporo lights up in December — what to see and when" · 150 / 7 / 14 · upper-usual
+- 21 Dec · Hokkaido Local Guide · "your card is useless at a <food> shop here" (cash-only list) · 75 / 2 / 7 · usual
+- 21 Dec · Hokkaido Local Guide · "your <city> day ends at <sunset clock time> tomorrow" · 29 / 2 / 1 at hours · too young
+- 21 Dec · Hokkaido Local Guide · "driving here in winter?" question opener · 12 / 1 · low
+- 21 Dec · Hokkaido Local Guide · "best eSIM for <region>" + link · 11 / 1 · low (link-out product)
+- 21 Dec · japan-guide.com (104K, usual ~30–300) · curiosity question about an unusual themed train in Tokyo · 36 · low-usual
+- 21 Dec · Tokyo Cheapo (141K) · festive-week roundup: "markets raise prices this week, many still free" · count not loaded (1 comment visible)
+Re-checks 21 Dec: HLG kids "wrong days over New Year" 55 → **323 / 2 / 55 shares** (3 days); japan-guide Hikari car rule change 88 → 104 / 20 comments; japan-guide waterfall next to a big station 30 → 36 (final, low).
+Progress (21 Dec): 8 new samples from 3 pages today (HLG, japan-guide, Tokyo Cheapo; FB feeds stalled on loading after 1–2 posts on 2 pages). Learning: exact time/date in line 1 + a day calendar for families = the share winners; link-out product posts and plain questions stay low. Profile v1 stands (no own-page verdict: our text posts 0–5 views).
+OWN PAGE 21 Dec: 33 followers (+3). Text posts 0–5 views (Nara two stations 4, Miyajima torii 3, lead magnet 0). DECISION of 29 Nov stands.
+
 ## Profile v0.2 additions (25 Nov, 34 samples / 11 pages — v1 on 26 Nov)
 9. The biggest winners on 2 pages are CONTRAST hooks that take the reader's side against a pain: overtourism/crowds → a quiet place (JapanTravel 19.6K and 345, both far above usual; Japan Cheapo 24 Nov page-high). Seen on 3 pages.
 10. A dated seasonal LIST ("this December: these spots, these dates") gets extreme SHARES (Tokyo Cheapo 493 shares; 14 shares on 24 Nov). 2 pages.
