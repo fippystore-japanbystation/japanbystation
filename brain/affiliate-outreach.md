@@ -28,3 +28,20 @@ Excluded: sandra.meets.japan (sells her own planning guide), japan.to_world + le
 Tell Ling in chat (DM check tasks: don't reply to affiliate threads yourselves beyond a short "Great, sending it over shortly!"); the main session creates a one-use 100% code after Ling's OK and sends it + the affiliate signup link.
 
 - 21 Dec 11:54: PDF stamping with buyer info turned ON for the 1,599 file (Gumroad → Content → file settings). Codes: JBS-<HANDLE>, 100%, max 1 use, expire 31 Jan 2027, product 1,599 only.
+
+
+## Round 2: cross-industry (Ling 21 Dec 11:54 / 11:59: different niches whose audience may travel to Japan; 3-5 per niche)
+Same 3-message split; message 2 names the brand savings that fit their niche (from shopping-items.json brands_typical_saving).
+| handle | followers | niche | opener post | status |
+|---|---|---|---|---|
+| menswearhatesme (Alejandro) | 24,214 | menswear / Japanese fashion | raw selvedge denim myths | sent 12:17 |
+| johnmarcelo (John) | 9,569 | streetwear (Supreme, NYC) | "wearing Supreme every day to my corporate job" | sent 12:28 |
+| vesper_leee (Lee) | 15,836 | London-Tokyo fashion | kimono belt fixed by a stranger in Tokyo | sent 12:30 |
+| zthology (Z) | 10,429 | luxury unboxing + travel | LV travel history unboxing | sent 12:32 |
+| ali.michael.carter (Ali) | 17,548 | sneakers (StockX ambassador) | top 5 Nike SBs | sent 12:34 |
+| poseidontimepieces | 8,361 | watches (Omega) | NTTD Seamaster | sent 12:36 |
+| coliwatch (Coli) | 4,119 | watches (Swiss collector) | watches maybe discontinued in 2027 | sent 12:38 |
+| merlionmiles | 17,164 | points/miles (Singapore KrisFlyer) | SQ First saver to London | sent 12:40 |
+| lauvlau (Lauren) | 8,215 | London shopping/beauty | free things in London | sent 12:42 |
+Skipped: shops/dealers (shopvelantra, truerare_irvine, vintage_watch_1212, _luxury_bible_, cococarry), Japan-travel accounts (jayandkarolina = same niche), Kerala-audience sneaker page (ohwow_kixx), accounts over 35k.
+Bug to avoid: reusing the New message dialog between sends selected several recipients at once (closed without sending, no group created). Always reload /direct/inbox/ before each new send and check no checkbox is already ticked.
