@@ -51,7 +51,7 @@ Same 3-message split; message 2 names the brand savings that fit their niche (fr
 | ali.michael.carter (Ali) | 17,548 | sneakers (StockX ambassador) | top 5 Nike SBs | sent 12:34 |
 | poseidontimepieces | 8,361 | watches (Omega) | NTTD Seamaster | sent 12:36 |
 | coliwatch (Coli) | 4,119 | watches (Swiss collector) | watches maybe discontinued in 2027 | sent 12:38 |
-| merlionmiles | 17,164 | points/miles (Singapore KrisFlyer) | SQ First saver to London | sent 12:40 |
+| merlionmiles | 17,164 | points/miles (Singapore KrisFlyer) | SQ First saver to London | sent 12:40 · replied 13:37 "Sure, happy to take a look at the guide" · 13:49 sent free code JBS-MERLIONMILES link + affiliate signup link + "Would love to hear what you think!" (3 msgs, 10 s apart) |
 | lauvlau (Lauren) | 8,215 | London shopping/beauty | free things in London | sent 12:42 |
 Skipped: shops/dealers (shopvelantra, truerare_irvine, vintage_watch_1212, _luxury_bible_, cococarry), Japan-travel accounts (jayandkarolina = same niche), Kerala-audience sneaker page (ohwow_kixx), accounts over 35k.
 Bug to avoid: reusing the New message dialog between sends selected several recipients at once (closed without sending, no group created). Always reload /direct/inbox/ before each new send and check no checkbox is already ticked.
