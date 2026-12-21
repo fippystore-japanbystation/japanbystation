@@ -25,8 +25,8 @@ def page(body,bg=None,cls='',credit=''):
     return f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{cls}">{b}<div class="in">{body}</div>{c}</body></html>'
 S=[]
 S.append(page('''<div class="lab">JAPAN BY STATION · SHOPPING</div>
-<div style="margin-top:auto"><div class="big">FREE<br><span class="y">Japan Shopping</span><br>Guide</div>
-<div class="sub">Where to shop in Tokyo and Osaka, how tax-free works, and a free list of 50 pieces worth buying.</div>
+<div style="margin-top:auto"><div class="big">FREE<br><span class="y">Downloadable</span><br>Shopping Guide</div>
+<div class="sub">No email sign-up required. Where to shop in Tokyo and Osaka, how tax-free works, and a free list of 50 pieces worth buying.</div>
 <div class="sw">Swipe →</div></div>''','ginza-lights.jpg',credit='Photo: Guilhem Vellut, CC BY 2.0, Wikimedia Commons'))
 S.append(page('''<div class="lab">1 · TOKYO</div>
 <div class="card"><h2>Ginza</h2><p>Brand flagships and department stores, a short walk apart. This is the 4-chome crossing, right in the middle of it.</p></div>''','ginza.jpg',credit='Photo: Ginza 4-chome, CC0, Wikimedia Commons'))
