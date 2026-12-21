@@ -9,7 +9,7 @@ Affiliate signup link: https://fippystore.gumroad.com/affiliates
 | emilys.digital_diary (MiMi) | 9,001 | 4 things to buy at a Japanese electronics store | one block | sent 11:24 |
 | peggydotpop (Peggy) | 17,262 | ¥100 MUJI folder | one block | sent 11:25 |
 | captain.japan1 | 17,699 | "6 apps to download before your Tokyo trip" | 3 short messages | sent 11:25 |
-| nottravelguide (Davide) | 24,776 | "Shopping in Tokyo in 2027" | 3 short messages | sent 11:26 |
+| nottravelguide (Davide) | 24,776 | "Shopping in Tokyo in 2027" | 3 short messages | sent 11:26 · replied 19:58 asking for the FULL guide + when prices/stores were last updated · **HOLD — DM checks: do NOT reply; Ling deciding (21 Dec 20:00). Only the main session replies.** |
 | japanguidemark (Mark) | 2,945 | Narita Airport heads-up | 3 short messages | sent 11:27 · replied 15:11 "Sure I'll have a look" · 15:25 sent the FREE 50 version (landing page) + affiliate signup link + "Happy to chat" — no full copy (Ling 15:24) |
 | unlock_japan_tours | 3,683 | things much cheaper to buy in Japan | 3 short messages | sent 11:47 (round 2, Ling 11:29: 1k–5k) |
 | ryochan.japan (Ochan) | 3,944 | Osaka & Kyoto trip planning posts | 3 short messages | sent 11:48 |
