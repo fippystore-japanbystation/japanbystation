@@ -20,7 +20,7 @@ def nav(active):
     # Ling 20 Dec 17:57: Discover Japan + the Shopping guide are the main ways in; cities and All guides move to the side (smaller, after a divider)
     def b(k,u,n): return f'<a class="nav-sec" href="{u}">{"<b>"+n+"</b>" if k==active else n}</a>'
     links=a("home","index.html","Home")+'<a href="/discover/" class="nav-disc" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Discover Japan</a>'
-    links+='<a href="/shopping-guide/branded-luxury/" class="nav-shop" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Shopping Guide <small class="ns-b">Free</small></a>'
+    links+='<a href="/shopping-guide/" class="nav-shop" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'nav\',pos:\'top\'})}catch(e){}">Shopping Guide <small class="ns-b">Free</small></a>'
     links+='<span class="nav-div" aria-hidden="true"></span>'+"".join(b("city-"+sl,sl+".html",c) for c,sl in _top)
     links+=b("guides","guides.html","All guides")+b("stations","stations.html","Stations")   # How we check / About live in the footer (one nav row on desktop)
     return '<nav class="nav" aria-label="Site"><a class="brand" href="index.html" style="text-decoration:none"><img src="/icons/favicon-96.png?v=2" alt="Japan by Station logo" width="34" height="34" class="brand-ic">Japan <i>by</i> Station</a><a href="japan-what-to-book-before-you-go.html" class="hungry-pill book-pill" onclick="try{gtag(\'event\',\'nav_book_click\')}catch(e){}" style="margin:0 0 0 auto">What to book</a><span class="links">'+links+'</span></nav>'
@@ -264,7 +264,7 @@ _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Ho
 _links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
  +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
  +_lb("/discover/","Discover Japan","Find things to do in Hokkaido, Osaka and Tokyo, save the ones you like and open our checked guides",cls="main",ext=False,ic="✨",tag="New · Beta")
- +_lb("/shopping-guide/branded-luxury/","Things Cheaper in Japan","1,599 luxury pieces that cost less in Tokyo and Osaka than in the US. Start with 50, free",cls="shop",ext=False,ic="🛍️",tag="Shopping")  # Ling 20 Dec 13:02: shopping section, more products later
+ +_lb("/shopping-guide/","Things Cheaper in Japan","Luxury pieces that cost less in Tokyo and Osaka: US edition and Asia Edition (Singapore prices). Start with 50, free",cls="shop",ext=False,ic="🛍️",tag="Shopping")  # Ling 20 Dec 13:02: shopping section, more products later
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
    # Ling 17 Dec 07:40: a place people can click straight into the Beta
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Winter Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
@@ -1069,8 +1069,8 @@ if len(_fe)>=3:
            '.disc-home .dh-sub{display:block;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.9);max-width:560px}'
            '.disc-home .dh-btn{display:inline-block;margin-top:14px;background:#fff;color:#1f3b57;font-weight:800;font-size:15px;border-radius:999px;padding:10px 16px}</style>')
     # Ling 20 Dec 17:57: the Shopping guide sits next to Discover as the second main way in
-    _shopc=('<a class="shop-home" href="/shopping-guide/branded-luxury/" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
-           '<span class="sh-tag">Free download</span><b>Things Cheaper in Japan</b><span class="sh-sub">Designer and luxury pieces that cost less in Tokyo and Osaka than in the US. We checked 1,599 pieces so you don\'t have to. Start with our free list of 50.</span>'
+    _shopc=('<a class="shop-home" href="/shopping-guide/" onclick="try{gtag(\'event\',\'shop_entry\',{from:\'home\',pos:\'top\'})}catch(e){}">'
+           '<span class="sh-tag">Free download</span><b>Things Cheaper in Japan</b><span class="sh-sub">Designer and luxury pieces that cost less in Tokyo and Osaka, checked piece by piece. US prices or the Asia Edition with Singapore prices. Start with our free list of 50.</span>'
            '<span class="sh-btn">Free download, no email →</span></a>'
            '<style>.home-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:6px 0 26px}.home-duo .disc-home{margin:0}'
            '.shop-home{display:block;padding:22px 22px 20px;border-radius:20px;text-decoration:none!important;color:#fff!important;position:relative;overflow:hidden;'
@@ -2049,7 +2049,7 @@ for _r,_d,_fs in os.walk(OUT):
 
 # Ling 24 Nov: early Pins linked to /guides/<slug>.html, but pages live at /<slug>.html, so those links fell back to the
 # home page. Cloudflare Pages redirect keeps every old link landing on the right guide.
-open(os.path.join(OUT, "_redirects"), "w").write("/shopping-guide/things-cheaper-in-japan/ /shopping-guide/branded-luxury/ 301\n/shopping-guide/luxury-brand/ /shopping-guide/branded-luxury/ 301\n/shopping-guide /shopping-guide/branded-luxury/ 302\n/shopping-guide/ /shopping-guide/branded-luxury/ 302\n/branded-luxury /shopping-guide/branded-luxury/ 301\n/branded-luxury/ /shopping-guide/branded-luxury/ 301\n/discover/hokkaido/* /discover/#/dest/hokkaido 302\n/discover/hokkaido /discover/#/dest/hokkaido 302\n/discover/sapporo /discover/#/dest/sapporo 302\n/discover/otaru /discover/#/dest/otaru 302\n/discover/hakodate /discover/#/dest/hakodate 302\n/guides/:slug /:slug 301\n/guides/:slug.html /:slug.html 301\n/hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301\n/hakone-ropeway-closed-plan-b.html /gora-to-lake-ashi-bus-or-ropeway.html 301\n/park-hyatt-niseko-vs-hilton-niseko-village /park-hyatt-niseko-hanazono-ski-stay 301\n/park-hyatt-niseko-vs-hilton-niseko-village.html /park-hyatt-niseko-hanazono-ski-stay.html 301\n")
+open(os.path.join(OUT, "_redirects"), "w").write("/shopping-guide/things-cheaper-in-japan/ /shopping-guide/branded-luxury/ 301\n/shopping-guide/luxury-brand/ /shopping-guide/branded-luxury/ 301\n/branded-luxury /shopping-guide/branded-luxury/ 301\n/branded-luxury/ /shopping-guide/branded-luxury/ 301\n/discover/hokkaido/* /discover/#/dest/hokkaido 302\n/discover/hokkaido /discover/#/dest/hokkaido 302\n/discover/sapporo /discover/#/dest/sapporo 302\n/discover/otaru /discover/#/dest/otaru 302\n/discover/hakodate /discover/#/dest/hakodate 302\n/guides/:slug /:slug 301\n/guides/:slug.html /:slug.html 301\n/hakone-ropeway-closed-plan-b /gora-to-lake-ashi-bus-or-ropeway 301\n/hakone-ropeway-closed-plan-b.html /gora-to-lake-ashi-bus-or-ropeway.html 301\n/park-hyatt-niseko-vs-hilton-niseko-village /park-hyatt-niseko-hanazono-ski-stay 301\n/park-hyatt-niseko-vs-hilton-niseko-village.html /park-hyatt-niseko-hanazono-ski-stay.html 301\n")
 # Branded affiliate links /go/<merchant>/<item> (Ling 18 Dec): fixed table from affiliate/links.csv, active rows only, 302
 import importlib.util as _ilu
 _gs=_ilu.spec_from_file_location("gen_redirects",os.path.join(os.path.dirname(os.path.abspath(__file__)),"affiliate","gen_redirects.py")); _gm=_ilu.module_from_spec(_gs); _gs.loader.exec_module(_gm)
