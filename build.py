@@ -1525,6 +1525,8 @@ _p404=_re.sub(r'(href|src)="(?!https?:|/|#|data:|mailto:)([^"]+)"', lambda m: m.
 open(f"{OUT}/404.html","w").write(_p404)
 today=_dt.date.today().isoformat()
 urls.append(("https://japanbystation.com/shopping-guide/branded-luxury/","shopping-guide/branded-luxury/index.html"))  # Ling 20 Dec: shopping guide landing page in the sitemap
+urls.append(("https://japanbystation.com/shopping-guide/branded-luxury-asia/","shopping-guide/branded-luxury-asia/index.html"))  # Ling 21 Dec 21:52: Asia Edition (Singapore prices)
+urls.append(("https://japanbystation.com/shopping-guide/","shopping-guide/index.html"))  # Ling 21 Dec: shopping guide hub (Luxury: US + Asia Edition)
 def _smimg(f):
     if f not in GUIDES: return ""
     return "".join(f'<image:image><image:loc>{html.escape(u)}</image:loc></image:image>' for u,w,h,c in _page_imgs(pages[f][2]))
