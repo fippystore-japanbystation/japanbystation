@@ -53,3 +53,4 @@ Ling 16 Dec 17:28: casual-chat DM replies are sent automatically by the hourly D
 - 2026-12-21 08:05 MYT · @mo.nique2921 · DM (manual, IG web) · commented "Dm" on the Japanese-brands Reel ~3h earlier; the Graph API never returned the comment (comments_count 2, API 0), so n8n missed it · sent: greeting + sorry it's late + shopping guide link; free 50 downloads without email · links yes · casual 0
 - 2026-12-21 08:06 MYT · @bibitf · DM (manual, IG web) · same Reel, "Dm" ~5h earlier, same API gap · same two messages · links yes · casual 0
 - 2026-12-21 08:47 · DM + comment check skipped: built-in browser pane not open (no seed tab), nothing sent
+- 2026-12-21 09:47 · DM + comment check skipped: built-in browser pane not open (no seed tab), nothing sent
