@@ -10,7 +10,7 @@ Affiliate signup link: https://fippystore.gumroad.com/affiliates
 | peggydotpop (Peggy) | 17,262 | ¥100 MUJI folder | one block | sent 11:25 |
 | captain.japan1 | 17,699 | "6 apps to download before your Tokyo trip" | 3 short messages | sent 11:25 |
 | nottravelguide (Davide) | 24,776 | "Shopping in Tokyo in 2027" | 3 short messages | sent 11:26 |
-| japanguidemark (Mark) | 2,945 | Narita Airport heads-up | 3 short messages | sent 11:27 · replied 15:11 "Sure I'll have a look" · **HOLD — DM checks: do NOT reply or send his code; Ling is deciding (21 Dec 15:13). Only the main session replies to him.** |
+| japanguidemark (Mark) | 2,945 | Narita Airport heads-up | 3 short messages | sent 11:27 · replied 15:11 "Sure I'll have a look" · 15:25 sent the FREE 50 version (landing page) + affiliate signup link + "Happy to chat" — no full copy (Ling 15:24) |
 | unlock_japan_tours | 3,683 | things much cheaper to buy in Japan | 3 short messages | sent 11:47 (round 2, Ling 11:29: 1k–5k) |
 | ryochan.japan (Ochan) | 3,944 | Osaka & Kyoto trip planning posts | 3 short messages | sent 11:48 |
 | tokyo.like.a.local | 4,552 | "10 Iconic Architecture Spots in Ginza" | 3 short messages | sent 11:49 |
@@ -24,17 +24,17 @@ Excluded: sandra.meets.japan (sells her own planning guide), japan.to_world + le
 2. We're Japan by Station, a small team making checked Japan travel guides. We just finished a shopping guide: 1,599 designer pieces with their Japan price, model code and Tokyo/Osaka store. The typical piece comes out $237 less in Japan.
 3. We've opened an affiliate program for it: 40% of every sale through your link (about $7.60 per copy). Happy to send you the full guide free first. Would you like to have a look?
 
-## When someone replies (DM check tasks handle this themselves since 21 Dec 13:07 — Ling: "你就多 check 一下吧…尽量30分钟内 check… 我不再 involve")
-Every invited creator ALREADY HAS a one-use 100% code (made 21 Dec 13:08, expires 31 Jan 2027, product 1,599 only): JBS-<HANDLE in capitals, dots → dashes> e.g. emilys.digital_diary → JBS-EMILYS-DIGITAL_DIARY, captain.japan1 → JBS-CAPTAIN-JAPAN1, ali.michael.carter → JBS-ALI-MICHAEL-CARTER, vesper_leee → JBS-VESPER_LEEE. Link = https://fippystore.gumroad.com/l/1599-things-cheaper-in-japan?code=<CODE>
+## When someone replies (DM check tasks handle this themselves — Ling 21 Dec 13:07 "我不再 involve"; CHANGED 21 Dec 15:24: "50个的好了 这些人其他的 都也给50的好了")
+NO MORE FREE FULL COPIES. Everyone who replies from now on gets the FREE 50 version (our landing page), not the 1,599 PDF and not a Gumroad code. (Full copies already went to heydrnic, dothisinjapan and merlionmiles before this change — leave those as they are.) The pre-made JBS-<HANDLE> codes stay unused: never send them.
 - YES / "send it" / "let me have a look": reply right away in their thread, 3 short messages 10–20 s apart:
-  1. "Great, thanks <name>! Here's your free copy (the code's already applied, so checkout shows $0): <link>"
-  2. "If it fits, you can join the affiliate program here and get your own link: https://fippystore.gumroad.com/affiliates"
-  3. "Would love to hear what you think!"
-- A question (how the 40% works, how they get paid, can they share it): answer briefly and truthfully — Gumroad tracks the sale through their own affiliate link and pays them the 40% (about $7.60 of each $19 copy) through Gumroad; they apply via the signup link above. Never promise anything else (no exclusivity, no guaranteed sales, no extra fees). If unsure, tell Ling.
+  1. "Thanks <name>! Here's the free version first so you can see the format, 50 of the pieces, no email needed: https://japanbystation.com/shopping-guide/branded-luxury/"
+  2. "If you think it fits your audience, you can join the affiliate program here: https://fippystore.gumroad.com/affiliates"
+  3. "Happy to chat if you have any questions!"
+- If they then ask for the full guide: don't send it; tell Ling in one line (he decides).
+- A question (how the 40% works, how they get paid): answer briefly and truthfully — Gumroad tracks the sale through their own affiliate link and pays them the 40% (about $7.60 of each $19 copy) through Gumroad; they apply via the signup link above. Never promise anything else. If unsure, tell Ling.
 - NO / not interested: one friendly line ("No worries at all, thanks for getting back to us!") and stop.
-- After they got the copy: a thanks or feedback gets one short friendly reply; then stop. Don't chase people who don't reply.
-- Never send the PDF file itself, never post the code publicly, never give a second code to the same person.
-- Log every reply (date time, handle, what they said, what we sent) in the tables above and tell Ling in one line ("🤝 @x 回复了…已发免费码").
+- After that: a thanks or feedback gets one short friendly reply; then stop. Don't chase people who don't reply.
+- Log every reply (date time, handle, what they said, what we sent) in the tables above and tell Ling in one line ("🤝 @x 回复了…已发免费50版").
 Two handles were already sent their code by hand: heydrnic (JBS-HEYDRNIC), dothisinjapan (JBS-DOTHISINJAPAN).
 
 - 21 Dec 11:54: PDF stamping with buyer info turned ON for the 1,599 file (Gumroad → Content → file settings). Codes: JBS-<HANDLE>, 100%, max 1 use, expire 31 Jan 2027, product 1,599 only.
