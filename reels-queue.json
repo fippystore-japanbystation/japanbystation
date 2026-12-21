@@ -2,28 +2,6 @@
  "updated": "2026-12-20T20:18:42.231237+00:00",
  "items": [
   {
-   "slug": "shop-what-to-buy-1",
-   "type": "carousel",
-   "keyword": "SHOPPING",
-   "v3": true,
-   "format": "carousel",
-   "test": "igcarousel",
-   "angle": "what-to-buy",
-   "images": [
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/01.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/02.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/03.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/04.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/05.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/06.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/07.jpg",
-    "https://japanbystation.com/carousels/shop-what-to-buy-1/08.jpg"
-   ],
-   "cover_url": "https://japanbystation.com/carousels/shop-what-to-buy-1/01.jpg",
-   "caption": "You'll buy these in Japan anyway. Here's what's worth it 🛍️🇯🇵\n\n👕 Clothes: about 36% less. The #1 thing American visitors buy in Japan, and the biggest saving of any category\n⌚ Watches: about 15% less\n👜 Bags and wallets: about 14% less\n👟 Shoes: about 13% less\n➕ Then roughly 9% comes back as the tax refund for visitors\n⚠️ Jewelry saves the least, and a few big luxury houses cost more in Japan\n\n💬 Comment DM for our free downloadable shopping guide: 50 pieces that cost less in Japan. No email sign-up required.\nSend this to whoever you're shopping with.\n\nTypical savings across 1,599 designer pieces we checked, Dec 2026. Purchase survey: Hakuhodo 2025.\n📷 Photos via Wikimedia Commons: Mr.ちゅらさん (CC BY 4.0), Wing1990hk (CC BY 3.0)\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #shoppinginjapan",
-   "not_before": "2026-12-21T11:30:00Z"
-  },
-  {
    "slug": "shop-free-guide-1",
    "type": "carousel",
    "keyword": "SHOPPING",
@@ -1917,6 +1895,33 @@
    "cover_url": "https://japanbystation.com/covers/sapporo-winter-3-things-i-wish-i-knew.jpg",
    "caption": "Sapporo this winter: 3 things I wish I knew ❄️🐧\nHokkaido this winter\n\n1️⃣ The ice you can't see\nSnow is easy to walk on. It's the clear-looking pavements and stone paths with a thin layer of ice that get you (I almost fell myself). No need for new shoes: clip-on grips are about ¥1,000 at convenience stores and drugstores.\n\n2️⃣ It's dark by 4 pm\nIn December the sun sets around 4 pm, so start day trips early. Evenings: the lights in Odori Park, on until 25 Dec. In February, the Snow Festival runs 4–11 Feb 2027.\n\n3️⃣ Penguins in the snow\nAsahiyama Zoo's penguin walk starts once there's enough snow, usually mid–late December, at 11:00 and 14:30. Our favourite day in Hokkaido.\n\n💬 Comment DM and we'll send you our full Sapporo winter guide (5 more tips, incl. eating out as a group and the airport train).\n➕ Follow us for more Hokkaido tips.\n\n🎥 Video clips: Pexels.\n\n#Sapporo #Hokkaido #SapporoWinter #JapanWinter #HokkaidoTravel",
    "v3": true
+  },
+  {
+   "slug": "shop-what-to-buy-1",
+   "type": "carousel",
+   "keyword": "SHOPPING",
+   "v3": true,
+   "format": "carousel",
+   "test": "igcarousel",
+   "angle": "what-to-buy",
+   "images": [
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/01.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/02.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/03.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/04.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/05.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/06.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/07.jpg",
+    "https://japanbystation.com/carousels/shop-what-to-buy-1/08.jpg"
+   ],
+   "cover_url": "https://japanbystation.com/carousels/shop-what-to-buy-1/01.jpg",
+   "caption": "You'll buy these in Japan anyway. Here's what's worth it 🛍️🇯🇵\n\n👕 Clothes: about 36% less. The #1 thing American visitors buy in Japan, and the biggest saving of any category\n⌚ Watches: about 15% less\n👜 Bags and wallets: about 14% less\n👟 Shoes: about 13% less\n➕ Then roughly 9% comes back as the tax refund for visitors\n⚠️ Jewelry saves the least, and a few big luxury houses cost more in Japan\n\n💬 Comment DM for our free downloadable shopping guide: 50 pieces that cost less in Japan. No email sign-up required.\nSend this to whoever you're shopping with.\n\nTypical savings across 1,599 designer pieces we checked, Dec 2026. Purchase survey: Hakuhodo 2025.\n📷 Photos via Wikimedia Commons: Mr.ちゅらさん (CC BY 4.0), Wing1990hk (CC BY 3.0)\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #shoppinginjapan",
+   "not_before": "2026-12-21T11:30:00Z",
+   "posted_manually": {
+    "at": "2026-12-21T01:56:50Z",
+    "ig_id": "18122489069323232",
+    "note": "Ling 09:55 \"现在就upload\": posted straight via Graph API, IG only (no FB copy)"
+   }
   }
  ],
  "note": "2 Dec: posted items moved to \"archive\" (n8n reads only \"items\") after n8n re-posted old Reels; first item = next to post.",
