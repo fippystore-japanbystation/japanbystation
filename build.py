@@ -1943,6 +1943,11 @@ _kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/branded-luxury
   "What's in it: the pieces that cost less in Japan, the brands that don't, and a free list of 50 you can download straight away, no email needed."]}}
 # Ling 21 Dec 08:10: auto DMs must not compare with US prices ("自动 DM 这一些不要"); website wording changes later.
 for _a in ("SHOP","CHEAPER","LUXURY","SHOPPINGGUIDE","THINGSCHEAPER"): _kw.setdefault(_a,_kw["SHOPPING"])
+# Ling 21 Dec 23:28: kinetic "we did the homework" shopping-guide Reels for everyone incl. Asia: DM goes to the hub (US + Asia Edition, both free lists, no email)
+_kw["SHOPALL"]={"url":"https://japanbystation.com/shopping-guide/","title":"Japan Shopping Guides",
+ "teaser":{"lines":[
+  "Pick your edition there (US prices or the Asia Edition with Singapore prices). The free list of 50 downloads straight away, no email needed.",
+  "Two editions there: Japan vs US prices, and the Asia Edition vs Singapore prices. Each has a free list of 50, no email needed."]}}
 # Ling 17 Dec 08:57: DM opens with one useful tip, then a direct link ("Here's the Otaru guide you asked for. My pick: …\nFull route from Sapporo: <link>")
 _picks=_json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"dm_picks.json")))
 for _k,(_sh,_pk,_lb2) in _picks.items():
