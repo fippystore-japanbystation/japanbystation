@@ -1416,3 +1416,14 @@ Ling shared a 50-topic plan (new 2026–27 rules, taxes, tickets, luggage, famil
 - DM adds what helps them act: Japanese station names / one phrase to show staff / the calculation — inside our normal DM (guide link + one booking line + shopping guide line), never instead of the link.
 - Strong topics to draw from (re-check each on the official page first): USJ heights + Child Switch, Nara Kintetsu vs JR, Shinkansen Fuji-side seat E, 160 cm luggage, Fuji Excursion sold out → Otsuki, Hakone or Kawaguchiko, Disney stroller 15 kg, Kappabashi Sunday, Ghibli 10th of the month, Himeji stairs with parents, Osaka→Kyoto which station, Amazing Pass 3 pm cutoff, Kaiyukan no stroller rental, Rinku outlet time check.
 - NOT taken: 14-second Reels (we keep 30–40 s, 2 points), text-only DMs without our link, Tokyo/Osaka-only (Hokkaido practical stays the majority).
+
+## REELS DIRECTION, CONSOLIDATED (21 Dec 23:25 — read THIS first; it sums up today's sections, and wins where an older line differs)
+1. CONTENT: useful info a trip planner wants and would save or send: a name, a number, a time, a rule. No generic "here is a place" Reels.
+2. HOOK: one real decision or mistake + a number, ≤ 8 words, shown big on screen and popping from frame 1 ("Landing at New Chitose? | Don't take a taxi", "Nara Park in 8 minutes or 20?"). Numbers/words JUMP. Never a plain place label.
+3. FIRST 3 SECONDS show the real place or thing (a real photo with zoom if no clip). No AI-made people/scenes, no "checked on <date>" lines.
+4. LENGTH 30–40 s, 2 complete points (the answer is IN the Reel), pop captions throughout.
+5. ENDING: "Comment DM" + the concrete thing they get. DM = greeting + OUR GUIDE LINK (+ Japanese names / one phrase / a calculation when useful) + ONE booking line + the free shopping guide line. The DM always carries our link: that is the point.
+6. MIX per day (13): Hokkaido practical stays the majority (arrival, trains, food, how many days); 3–4 "besides the famous one, 3 others" (early5 / instead3); ~2 rules + money / decision topics for Tokyo–Osaka–general Japan (drawn from the Gemini and ChatGPT plans as concepts); shopping-ending Reels ≈ 3 (can overlap with the Tokyo/Osaka ones); food ≈ 3 (overlaps allowed). Moderate shifts only.
+7. FACTS checked this run on our guide or an official page; can't verify → skip.
+8. EFFORT: look at 3 stills before queueing; weak opening → fix first. Never an empty slot: use an existing strong Reel as a stopgap rather than a weak new one.
+9. MEASURE at the same age vs same-day Reels: avg watch, saves, shares ÷ reach, DMs per 1,000. Record in brain/formats.md.
