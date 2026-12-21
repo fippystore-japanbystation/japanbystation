@@ -5,7 +5,7 @@ Affiliate signup link: https://fippystore.gumroad.com/affiliates
 ## Sent 21 Dec 2026 (IG @japanbystation, IG web)
 | @handle | followers (21 Dec) | opener | format | status |
 |---|---|---|---|---|
-| heydrnic (Nic) | 3,812 | "10 Japanese brands worth buying in Japan" | one block (before Ling's split rule) | sent 11:23, no reply yet |
+| heydrnic (Nic) | 3,812 | "10 Japanese brands worth buying in Japan" | one block (before Ling's split rule) | sent 11:23 · replied 12:08 "Yes I can have a look to see if it fits" · 12:14 sent free code JBS-HEYDRNIC (100%, 1 use, expires 31 Jan 2027) + affiliate signup link + "Would love to hear what you think!" |
 | emilys.digital_diary (MiMi) | 9,001 | 4 things to buy at a Japanese electronics store | one block | sent 11:24 |
 | peggydotpop (Peggy) | 17,262 | ¥100 MUJI folder | one block | sent 11:25 |
 | captain.japan1 | 17,699 | "6 apps to download before your Tokyo trip" | 3 short messages | sent 11:25 |
