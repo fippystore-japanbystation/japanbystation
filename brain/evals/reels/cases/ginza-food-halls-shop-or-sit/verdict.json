@@ -2,7 +2,7 @@
  "slug": "ginza-food-halls-shop-or-sit",
  "spec": "reel/specs/ginza-food-halls-shop-or-sit.json",
  "video": "reel/out/ginza-food-halls-shop-or-sit.mp4",
- "why_in_set": "v3 run 20 Dec ~17:00 MYT: food decision in Tokyo ('which one to pick' port): Mitsukoshi to shop (widest choice, regional sweets, fridge lockers, 1 min from the gate), GINZA SIX to sit (underground passage to B2, café 48 seats from 8:00, free roof garden to 23:00); guide ginza-food-halls-mitsukoshi-matsuya-ginza-six",
+ "why_in_set": "v3 run 20 Dec ~17:00 MYT: food decision in Tokyo ('which one to pick' port): Mitsukoshi to shop (widest choice, regional sweets, fridge lockers, 1 min from the gate), GINZA SIX to sit (underground passage to B2, café 48 seats from 8:00, free roof garden to 23:00); guide ginza-food-halls-mitsukoshi-matsuya-ginza-six · REDO 22 Dec ~00:30 MYT (Ling 21 Dec 23:25 opening/motion rules)",
  "judge": {
   "J1 visuals match each sentence (Ginza street at night, Ginza Mitsukoshi at night + its lion, castella, a Japanese food counter, GINZA SIX metro access, B2 food floor, roof garden, 13F)": {
    "pass": true,
@@ -15,6 +15,10 @@
   "J3 no identifiable private people up close, no minors": {
    "pass": true,
    "why": "shoppers small and in the distance"
+  },
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "redo 22 Dec: moving past packed food in a Japanese food hall (hook), Tokyo building + Japanese sweet maker + mochi + bakery counter under the Mitsukoshi lines, subway passage under the underground-passage line, Tokyo skyline under the roof garden line; Azabudai Hills sign clip removed"
   }
  },
  "remake_21dec_pm": {

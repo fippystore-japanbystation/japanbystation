@@ -19,8 +19,8 @@
  "keyword": "SHOPPING",
  "guide": "tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
  "grader_note": "Shopping Reel: ends 'Comment DM for our free Japan shopping guide.' (Ling 21 Dec 08:00); the DM-ending wording check may flag this, accepted.",
- "hook_type": "QUESTION → 2 PLACES BY TIME",
- "opening_type": "bullet train sliding into Tokyo Station",
+ "hook_type": "NUMBER JUMP (180 shops) → 2 PLACES BY TIME YOU HAVE",
+ "opening_type": "b-number-jump",
  "series": "Tokyo shopping",
  "emph": [
   "inside the gates",
@@ -39,30 +39,30 @@
  "hook": {
   "tag": "TOKYO SHOPPING",
   "lines": [
-   "Gifts at Tokyo Station?",
-   "Go to the right place"
+   "Tokyo Station gifts?",
+   "180 shops inside the gates"
   ],
-  "short": "Tokyo Station|gift shopping"
+  "short": "Tokyo Station gifts?|180 shops inside"
  },
  "cover": {
-  "title": "Tokyo Station|[gift shopping]",
+  "title": "Tokyo Station gifts?|[180 shops]|inside the gates",
   "category": "TOKYO SHOPPING",
-  "color": "coral",
-  "clip": "sh_shk.mp4",
-  "t": 1
+  "color": "sun",
+  "clip": "ts3_41119817.mp4",
+  "t": 1.5
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "sh_shk.mp4"
+     "ts3_41119817.mp4"
     ]
    ],
    "clauses": [
     [
-     "Gifts at Tokyo Station? Go to the right place.",
-     "Gifts at Tokyo Station? Go to the right place."
+     "Tokyo Station gifts? 180 shops, inside the gates.",
+     "Tokyo Station gifts? 180 shops, inside the gates."
     ]
    ]
   },
@@ -70,19 +70,16 @@
    "id": "k1",
    "clips": [
     [
-     "sh_gate.mp4"
+     "ts3_27606274.mp4"
     ],
     [
-     "sh_conc.mp4"
+     "ts3_30849419.mp4"
     ],
     [
-     "sh_dome.mp4"
+     "ts3_36017334.mp4"
     ],
     [
-     "sh_sushi.mp4"
-    ],
-    [
-     "sh_shk2.mp4"
+     "ts3_16911330.mp4"
     ]
    ],
    "clauses": [
@@ -114,19 +111,19 @@
    "id": "k2",
    "clips": [
     [
-     "sh_azabu.mp4"
+     "ts3_34918920.mp4"
     ],
     [
-     "sh_plaza.mp4"
+     "ts3_38736247.mp4"
     ],
     [
-     "sh_toyo.mp4"
+     "ts3_35872521.mp4"
     ],
     [
-     "sh_shop.mp4"
+     "ts3_34183483.mp4"
     ],
     [
-     "sh_ts.mp4"
+     "ts3_31120147.mp4"
     ]
    ],
    "clauses": [
@@ -162,7 +159,7 @@
    "id": "cta",
    "clips": [
     [
-     "sh_maru.mp4"
+     "ts3_10690428.mp4"
     ]
    ],
    "clauses": [
@@ -173,5 +170,7 @@
    ]
   }
  ],
- "caption": "Gifts at Tokyo Station? Go to the right place 🎁🚄\nTokyo shopping\n\n1️⃣ Under an hour? Stay inside the gates\nGranSta has about 180 shops, mostly inside the JR ticket gates (8:00–22:00, Sundays to 21:00). Its train-bento market sells 150+ kinds and opens at 5:30, the only one open that early. No train ticket? A platform ticket to go in and shop costs ¥160 for 2 hours.\n\n2️⃣ An hour for gifts? Daimaru\nDaimaru Tokyo is 1 minute from the Yaesu North exit, with 71 sweets brands on two floors (1F and B1), four of them sold nowhere else. Open 10:00–20:00, closed on 1 and 2 January.\n\n📤 Send this to whoever's buying the gifts.\n💬 Comment DM for our free Japan shopping guide.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#TokyoStation #TokyoShopping #JapanSouvenirs #TokyoTravel #JapanTips"
+ "caption": "Tokyo Station gifts? 180 shops inside the gates 🎁🚄\nTokyo shopping\n\n1️⃣ Under an hour? Stay inside the gates\nGranSta has about 180 shops, mostly inside the JR ticket gates (8:00–22:00, Sundays to 21:00). Its train-bento market sells 150+ kinds and opens at 5:30, the only one open that early. No train ticket? A platform ticket to go in and shop costs ¥160 for 2 hours.\n\n2️⃣ An hour for gifts? Daimaru\nDaimaru Tokyo is 1 minute from the Yaesu North exit, with 71 sweets brands on two floors (1F and B1), four of them sold nowhere else. Open 10:00–20:00, closed on 1 and 2 January.\n\n📤 Send this to whoever's buying the gifts.\n💬 Comment DM for our free Japan shopping guide.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#TokyoStation #TokyoShopping #JapanSouvenirs #TokyoTravel #JapanTips",
+ "opening_clip": "pexels:41119817 (bullet train pulling along a Tokyo Station platform)",
+ "remake": "URGENT-direction redo 22 Dec ~00:1x MYT (Ling 21 Dec 23:25): number hook, moving bullet-train opening"
 }

@@ -2,10 +2,23 @@
  "slug": "tokyo-station-gifts-which-place",
  "spec": "reel/specs/tokyo-station-gifts-which-place.json",
  "video": "reel/out/tokyo-station-gifts-which-place.mp4",
- "why_in_set": "Daily viral shopping Reel 21 Dec (angle souvenirs): where to buy gifts at Tokyo Station by how much time you have; ends with the free shopping guide DM line",
+ "why_in_set": "Daily viral shopping Reel 21 Dec (angle souvenirs): where to buy gifts at Tokyo Station by how much time you have; ends with the free shopping guide DM line · REDO 22 Dec ~00:30 MYT (Ling 21 Dec 23:25 opening/motion rules)",
  "judge": {
-  "J1 visuals match each sentence (Shinkansen at Tokyo Station for the hook, ticket gate + concourse + dome + bento shelf for point 1, Tokyo shops + station for point 2)": {"pass": true, "why": "checked on the --stills sheet; all Pexels Japan clips; the shop clips in point 2 are general Tokyo shops, not labelled as Daimaru by any caption line"},
-  "J2 facts from the guide tokyo-station-food-halls-daimaru-gransta-mitsukoshi (checked 8 Dec 2026)": {"pass": true, "why": "180 shops, 150+ bento from 5:30, ¥160 for 2 h, 1 min from Yaesu North, 71 brands, 4 exclusive, closed 1-2 Jan"},
-  "J3 no identifiable private people up close, no minors; no brand/product names, no US comparison": {"pass": true, "why": "one shopper seen from behind; only store names (places)"}
+  "J1 visuals match each sentence (Shinkansen at Tokyo Station for the hook, ticket gate + concourse + dome + bento shelf for point 1, Tokyo shops + station for point 2)": {
+   "pass": true,
+   "why": "checked on the --stills sheet; all Pexels Japan clips; the shop clips in point 2 are general Tokyo shops, not labelled as Daimaru by any caption line"
+  },
+  "J2 facts from the guide tokyo-station-food-halls-daimaru-gransta-mitsukoshi (checked 8 Dec 2026)": {
+   "pass": true,
+   "why": "180 shops, 150+ bento from 5:30, ¥160 for 2 h, 1 min from Yaesu North, 71 brands, 4 exclusive, closed 1-2 Jan"
+  },
+  "J3 no identifiable private people up close, no minors; no brand/product names, no US comparison": {
+   "pass": true,
+   "why": "one shopper seen from behind; only store names (places)"
+  },
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "redo 22 Dec: bullet train at a Tokyo Station platform (hook), JR gates / Rail Pass office crowd mid-distance, packed bento, JR ticket gates under ¥160, aerial Tokyo Station, sweets counters, Marunouchi building in the ending; no close faces"
+  }
  }
 }

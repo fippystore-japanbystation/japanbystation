@@ -2,10 +2,23 @@
  "slug": "sapporo-ice-fishing-tempura-half-day",
  "spec": "reel/specs/sapporo-ice-fishing-tempura-half-day.json",
  "video": "reel/out/sapporo-ice-fishing-tempura-half-day.mp4",
- "why_in_set": "OLDCAPS remake 21 Dec evening (booking-page round, sapporo-winter-activities-to-book): same text/keyword, pop-caption kit, new Pexels footage",
+ "why_in_set": "OLDCAPS remake 21 Dec evening (booking-page round, sapporo-winter-activities-to-book): same text/keyword, pop-caption kit, new Pexels footage · REDO 22 Dec ~00:30 MYT (Ling 21 Dec 23:25 opening/motion rules)",
  "judge": {
-  "J1 visuals match each sentence (line through the ice hole for the hook, drilling/sitting by the hole for point 1, fish in a pan + frying for point 2, Sapporo lit street for the ending)": {"pass": true, "why": "checked on the --stills sheet and the 1.0 s frame; ice-fishing/frying clips are from other countries and credited as such, never labelled as Sapporo"},
-  "J2 facts from the page (sapporo-winter-activities-to-book, checked 20 Dec 2026)": {"pass": true, "why": "unchanged script from the queued version"},
-  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "Pexels model clips (adult angler), no minors"}
+  "J1 visuals match each sentence (line through the ice hole for the hook, drilling/sitting by the hole for point 1, fish in a pan + frying for point 2, Sapporo lit street for the ending)": {
+   "pass": true,
+   "why": "checked on the --stills sheet and the 1.0 s frame; ice-fishing/frying clips are from other countries and credited as such, never labelled as Sapporo"
+  },
+  "J2 facts from the page (sapporo-winter-activities-to-book, checked 20 Dec 2026)": {
+   "pass": true,
+   "why": "unchanged script from the queued version"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "Pexels model clips (adult angler), no minors"
+  },
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "redo 22 Dec: fish pulled up through ice (hook, close-up, not Japan), real wakasagi tempura photo, Hokkaido ice-fishing photos (Abashiri, Onuma, Barato/Sapporo) for wide shots, snowy Sapporo building under the hotel pick-up line; no faces"
+  }
  }
 }

@@ -60,3 +60,6 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | recut | TRY from 19 Dec 18:42 | new-opening 30–40 s re-cuts of top-share Reels (Otaru winter tips, New Chitose arrival, Beer Museum), slug "-v2" | max 1 a day | compare with the original at the same age |
 - daytrip-timeline (a tour's day narrated hour by hour, e.g. "Mt Fuji's postcard day, hour by hour") — DROPPED 21 Dec 2026: Ling deleted the Mt Fuji one as useless. Daytrip Reels must lead with the viewer's question (worth it? tour or DIY? which one?), not the schedule.
 - igcarousel "where to shop" — DROPPED 21 Dec 2026 (deleted by Ling). igcarousel "what-to-buy" (general, emotional: what you'd buy anyway → saves the most) — TESTING from 21 Dec.
+
+## Opening clip log (7-day no-reuse rule, Ling 21 Dec 23:28)
+- 22 Dec 00:40 MYT: pexels 17623715 (snow-monkeys-3-rules, c) · 6831076 (sapporo-ice-fishing-tempura, d) · 41119817 (tokyo-station-gifts, b) · 35468442 (mt-fuji-tour-2-things, a) · 36017334 (ginza-food-halls, d)

@@ -14,19 +14,17 @@
  "slug": "mt-fuji-tour-2-things-before-you-book",
  "format": "daytrip",
  "round": "booking-page",
- "test": "payoff1s",
- "payoff1s": true,
  "keyword": "FUJITOUR",
  "guide": "mt-fuji-winter-day-tour-which-to-book",
- "hook_type": "PAYOFF FIRST (pagoda + Fuji) → 2 THINGS TO KNOW BEFORE BOOKING",
- "opening_type": "Chureito Pagoda with snowy Fuji behind, moving shot",
+ "hook_type": "DECISION A-OR-B WITH TWO NUMBERS → 2 THINGS TO DO WHEN BOOKING",
+ "opening_type": "a-decision-two-numbers",
  "series": "Tokyo day trips",
  "emph": [
-  "English",
-  "24 hours",
-  "police box",
+  "8:00",
   "Yaesu",
-  "30 minutes"
+  "30 minutes",
+  "English",
+  "24 hours"
  ],
  "pronounce": [
   "Marunouchi",
@@ -37,30 +35,30 @@
  "hook": {
   "tag": "TOKYO DAY TRIPS",
   "lines": [
-   "Booking a Fuji tour?",
-   "Do these two first"
+   "Fuji tour from Tokyo?",
+   "8:00 or 8:30 pick-up?"
   ],
-  "short": "Fuji day tour?|2 things first"
+  "short": "Fuji tour?|8:00 or 8:30?"
  },
  "cover": {
-  "title": "Fuji day tour?|[2 things first]",
+  "title": "Fuji tour?|[8:00 or 8:30]|pick-up",
   "category": "TOKYO DAY TRIPS",
   "color": "sky",
-  "clip": "fj_pag2.mp4",
-  "t": 1
+  "clip": "fj3_35468442.mp4",
+  "t": 1.5
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "fj_pag2.mp4"
+     "fj3_35468442.mp4"
     ]
    ],
    "clauses": [
     [
-     "Booking a Fuji tour? Do these two first.",
-     "Booking a Fuji tour? Do these two first."
+     "Fuji tour from Tokyo? Eight, or eight thirty?",
+     "Fuji tour from Tokyo? 8:00, or 8:30?"
     ]
    ]
   },
@@ -68,29 +66,70 @@
    "id": "k1",
    "clips": [
     [
-     "fj_clear.mp4"
+     "fj3_10690428.mp4"
     ],
     [
-     "fj_lake.mp4"
+     "fj3_31120146.mp4"
     ],
     [
-     "fj_clouds.mp4"
+     "fj3_7365111.mp4"
     ],
     [
-     "fj_peak.mp4"
+     "fj3_37402931.mp4"
     ]
    ],
    "clauses": [
     [
-     "One: pick the English guide.",
-     "One: pick the English guide."
+     "One: pick the stop nearest your hotel.",
+     "One: pick the stop nearest your hotel."
+    ],
+    [
+     "From Tokyo Station, the coach leaves at eight, at the police box in the Marunouchi South dome.",
+     "From Tokyo Station, the coach leaves at 8:00, at the police box in the Marunouchi South dome."
+    ],
+    [
+     "Come out on the Yaesu side, and you are across the tracks.",
+     "Come out on the Yaesu side, and you're across the tracks."
+    ],
+    [
+     "Staying in Shinjuku? The Cocoon Tower stop is thirty minutes later.",
+     "Staying in Shinjuku? The Cocoon Tower stop is 30 minutes later."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Pick the stop near your hotel",
+    "small": "Tokyo Stn 8:00 · Shinjuku 8:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fj3_36673389.mp4"
+    ],
+    [
+     "fj3_20524668.mp4"
+    ],
+    [
+     "fj3_36673248.mp4"
+    ],
+    [
+     "fj3_35468483.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: pick the English guide.",
+     "Two: pick the English guide."
     ],
     [
      "The classic tour's basic package lists a Chinese or Japanese guide.",
      "The classic tour's basic package lists a Chinese or Japanese guide."
     ],
     [
-     "So choose English under driver or guide language.",
+     "So choose English under driver, guide language.",
      "So choose English under driver/guide language."
     ],
     [
@@ -99,67 +138,26 @@
     ]
    ],
    "card": {
-    "color": "sun",
-    "kicker": "1",
-    "title": "Pick the English guide",
-    "small": "free cancel up to 24 h before"
-   }
-  },
-  {
-   "id": "k2",
-   "clips": [
-    [
-     "ts_maru.mp4"
-    ],
-    [
-     "ts_dome.mp4"
-    ],
-    [
-     "ts_in.mp4"
-    ],
-    [
-     "shj_day.mp4"
-    ]
-   ],
-   "clauses": [
-    [
-     "Two: meet on the right side of Tokyo Station.",
-     "Two: meet on the right side of Tokyo Station."
-    ],
-    [
-     "The coach leaves at eight from the Marunouchi South Exit, at the police box by the dome's street doors.",
-     "The coach leaves at 8:00 from the Marunouchi South Exit, at the police box by the dome's street doors."
-    ],
-    [
-     "Come out on the Yaesu side, and you're across the tracks.",
-     "Come out on the Yaesu side, and you're across the tracks."
-    ],
-    [
-     "Staying in Shinjuku? Pick the Shinjuku stop. It's thirty minutes later.",
-     "Staying in Shinjuku? Pick the Shinjuku stop. It's 30 minutes later."
-    ]
-   ],
-   "card": {
     "color": "mint",
     "kicker": "2",
-    "title": "Meet at the right exit",
-    "small": "Marunouchi South · 8:00"
+    "title": "Pick the English guide",
+    "small": "free cancel up to 24 h before"
    }
   },
   {
    "id": "cta",
    "clips": [
     [
-     "fj_sunset.mp4"
+     "fj3_35468486.mp4"
     ],
     [
-     "fj_drone.mp4"
+     "fj3_36673464.mp4"
     ]
    ],
    "clauses": [
     [
-     "Comment D M for our full Mt Fuji tour guide.",
-     "Comment DM for our full Mt Fuji tour guide."
+     "Comment D M for the walk to the meeting point.",
+     "Comment DM for the walk to the meeting point."
     ],
     [
      "Follow for more Japan tips.",
@@ -168,5 +166,7 @@
    ]
   }
  ],
- "caption": "Booking a Fuji tour from Tokyo? Do these 2 things first 🗻🚌\nTokyo day trips\n\n1️⃣ Pick the English guide\nThe classic Fuji day tour (Chureito Pagoda, Oshino Hakkai, Lake Kawaguchi) lists a Chinese or Japanese guide in its basic package. Choose English under \"Driver/guide language\" when you book. Free cancellation runs up to 24 hours before, so book once the Fuji forecast looks clear.\n\n2️⃣ Meet on the right side of Tokyo Station\nThe coach leaves at 8:00 from the Marunouchi South Exit: the meeting point is the police box built into the dome, by the street doors. People who come out on the Yaesu side end up across the tracks. Staying in Shinjuku? Pick the Shinjuku meeting point instead (Cocoon Tower, about 3 minutes from the West Exit): it's 30 minutes later.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Mt Fuji tour guide (which of the 4 Fuji days fits you, the 5th Station in winter, Fuji + Hakone in one day).\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#MtFuji #Tokyo #FujiDayTrip #JapanWinter #JapanTravel"
+ "caption": "Fuji tour from Tokyo? 8:00 or 8:30 pick-up 🗻🚌\nTokyo day trips\n\n1️⃣ Pick the stop nearest your hotel\nFrom Tokyo Station the coach leaves at 8:00 from the Marunouchi South Exit: the meeting point is the police box built into the dome, by the street doors. People who come out on the Yaesu side end up across the tracks. Staying in Shinjuku? Pick the Shinjuku meeting point instead (Cocoon Tower, about 3 minutes from the West Exit): it's 30 minutes later.\n\n2️⃣ Pick the English guide\nThe classic Fuji day tour (Chureito Pagoda, Oshino Hakkai, Lake Kawaguchi) lists a Chinese or Japanese guide in its basic package. Choose English under \"Driver/guide language\" when you book. Free cancellation runs up to 24 hours before, so book once the Fuji forecast looks clear.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the step-by-step walk to the Tokyo Station meeting point, plus which of the 4 Fuji days fits you.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#MtFuji #Tokyo #FujiDayTrip #JapanWinter #JapanTravel",
+ "opening_clip": "pexels:35468442 (Mt Fuji above a station, trains moving)",
+ "remake": "URGENT redo 21 Dec ~00:0x MYT (Ling 23:25): A-or-B hook with two numbers, moving Fuji+trains opening, concrete DM ending; points reordered"
 }

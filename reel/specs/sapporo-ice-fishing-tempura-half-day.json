@@ -16,9 +16,8 @@
  "round": "booking-page",
  "keyword": "SAPPOROSNOW",
  "guide": "sapporo-winter-activities-to-book",
- "payoff1s": true,
- "hook_type": "PAYOFF → 2 POINTS",
- "opening_type": "the payoff (a line pulled up through the ice)",
+ "hook_type": "QUESTION + INSTANT ANSWER → 2 POINTS",
+ "opening_type": "d-question-instant-answer",
  "series": "Hokkaido this winter",
  "emph": [
   "tempura",
@@ -34,30 +33,37 @@
  "hook": {
   "tag": "HOKKAIDO THIS WINTER",
   "lines": [
-   "Catch your lunch",
-   "through the ice"
+   "Ice fishing near Sapporo?",
+   "You eat your catch"
   ],
-  "short": "Ice fishing|near Sapporo"
+  "short": "Ice fishing?|You eat your catch"
  },
  "cover": {
-  "title": "Ice fishing|[near Sapporo]",
+  "title": "Ice fishing?|[You eat]|your catch",
   "category": "HOKKAIDO THIS WINTER",
   "color": "sky",
-  "clip": "if_catch.mp4",
-  "t": 1
+  "clip": "if2_6831076.mp4",
+  "t": 2
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "if_catch.mp4"
+     "if2_6831076.mp4"
+    ],
+    [
+     "if2_tempura.jpg"
     ]
    ],
    "clauses": [
     [
-     "Catch your lunch through the ice, near Sapporo.",
-     "Catch your lunch through the ice, near Sapporo."
+     "Ice fishing near Sapporo?",
+     "Ice fishing near Sapporo?"
+    ],
+    [
+     "You eat your catch.",
+     "You eat your catch."
     ]
    ]
   },
@@ -65,16 +71,16 @@
    "id": "k1",
    "clips": [
     [
-     "if_drill.mp4"
+     "if2_abashiri.jpg"
     ],
     [
-     "if_adv.mp4"
+     "if2_31150436.mp4"
     ],
     [
-     "if_hole.mp4"
+     "if2_6831083.mp4"
     ],
     [
-     "if_man.mp4"
+     "if2_6831205.mp4"
     ]
    ],
    "clauses": [
@@ -106,16 +112,16 @@
    "id": "k2",
    "clips": [
     [
-     "if_fry2.mp4"
+     "if2_9332702.mp4"
     ],
     [
-     "if_fishbutter.mp4"
+     "if2_6831190.mp4"
     ],
     [
-     "if_coffee.mp4"
+     "if2_6831187.mp4"
     ],
     [
-     "if_walk.mp4"
+     "if2_onuma1.jpg"
     ]
    ],
    "clauses": [
@@ -147,16 +153,16 @@
    "id": "cta",
    "clips": [
     [
-     "sap_trees.mp4"
+     "if2_onuma2.jpg"
     ],
     [
-     "sap_night.mp4"
+     "if2_barato.jpg"
     ]
    ],
    "clauses": [
     [
-     "Comment D M for our full Sapporo winter guide.",
-     "Comment DM for our full Sapporo winter guide."
+     "Comment D M for the tour and both start times.",
+     "Comment DM for the tour and both start times."
     ],
     [
      "Follow for more Hokkaido tips.",
@@ -165,7 +171,7 @@
    ]
   }
  ],
- "caption": "Catch your lunch through the ice, near Sapporo 🎣❄️\nHokkaido this winter\n\n1️⃣ Half a day on a frozen lake\nA guide picks you up at your Sapporo hotel at 8:30 (or meet at Sapporo Station at 13:30 for the afternoon trip). On frozen Lake Shinotsu you sit by a hole in the ice for about 2.5 hours, waiting for the tug of tiny silver smelt: one, two, sometimes five at a time if you're lucky.\n\n2️⃣ Your catch becomes tempura\nThe guide fries it on the spot, crisp and hot in the cold, with a taste of lamb udon on the side. Rods, bait, boots and warm clothes are lent; bring winter gloves and tissues. No car? The tour is the easy way there. Kids from 3 can join, and bad weather can cancel it.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our full Sapporo winter activities guide (snowmobiles, a snowshoe walk on the coast, a powder day at Kiroro).\n➕ Follow for more Hokkaido tips.\n\n🎥 Video clips: Pexels (ice fishing and frying clips are from other countries; Sapporo street at night).\n\n#Sapporo #Hokkaido #IceFishing #HokkaidoWinter #JapanWinter",
- "remake": "OLDCAPS 21 Dec: re-rendered 21 Dec evening with the pop-caption kit and new Pexels footage",
- "test": "payoff1s"
+ "caption": "Ice fishing near Sapporo? You eat your catch 🎣❄️\nHokkaido this winter\n\n1️⃣ Half a day on a frozen lake\nA guide picks you up at your Sapporo hotel at 8:30 (or meet at Sapporo Station at 13:30 for the afternoon trip). On frozen Lake Shinotsu you sit by a hole in the ice for about 2.5 hours, waiting for the tug of tiny silver smelt: one, two, sometimes five at a time if you're lucky.\n\n2️⃣ Your catch becomes tempura\nThe guide fries it on the spot, crisp and hot in the cold, with a taste of lamb udon on the side. Rods, bait, boots and warm clothes are lent; bring winter gloves and tissues. No car? The tour is the easy way there. Kids from 3 can join, and bad weather can cancel it.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the tour, both start times (8:30 hotel pick-up or 13:30 from Sapporo Station), plus our Sapporo winter activities guide (snowmobiles, a snowshoe walk on the coast, a powder day at Kiroro).\n➕ Follow for more Hokkaido tips.\n\n🎥 Video clips: Pexels (ice-fishing and frying close-ups are not from Japan).\n📷 Photos via Wikimedia Commons: T DMY (CC BY 3.0, Barato River, Sapporo), kkawamura (CC BY 4.0, Lake Abashiri), shrk (CC BY 2.0), Nori Norisa (CC BY 2.0) and 掬茶 (CC BY-SA 4.0, Lake Onuma).\n\n#Sapporo #Hokkaido #IceFishing #HokkaidoWinter #JapanWinter",
+ "remake": "URGENT redo 21 Dec 23:5x (Ling 23:25): question+answer hook, real Sapporo ice-fishing photo opening, Hokkaido photos for wide shots, concrete DM ending",
+ "opening_clip": "pexels:6831076 (fish pulled up through the ice on a line) → commons wakasagi tempura photo"
 }

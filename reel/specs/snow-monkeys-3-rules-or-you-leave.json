@@ -15,11 +15,10 @@
  "format": "instead3",
  "angle": "what-to-watch-out-for",
  "test": "payoff1s",
- "payoff1s": true,
  "keyword": "JIGOKUDANI",
  "guide": "jigokudani-snow-monkeys-from-tokyo",
- "hook_type": "PAYOFF FIRST (monkeys in the bath) → 3 RULES",
- "opening_type": "snow monkeys in the hot spring, close",
+ "hook_type": "MISTAKE + NUMBER (monkey walks right past visitors) → 3 RULES",
+ "opening_type": "c-dont-mistake",
  "series": "Japan this winter",
  "emph": [
   "wild",
@@ -36,30 +35,30 @@
  "hook": {
   "tag": "JAPAN THIS WINTER",
   "lines": [
-   "Snow monkeys:",
-   "3 rules, or you leave"
+   "Snow monkeys?",
+   "3 mistakes get you sent out"
   ],
-  "short": "Snow monkeys|3 rules"
+  "short": "Snow monkeys?|3 mistakes = sent out"
  },
  "cover": {
-  "title": "Snow monkeys:|[3 rules] or you leave",
+  "title": "Snow monkeys?|[3 mistakes]|get you sent out",
   "category": "JAPAN THIS WINTER",
   "color": "sky",
-  "clip": "sm2_18384680.mp4",
-  "t": 1
+  "clip": "sm2_17623715.mp4",
+  "t": 1.5
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "sm2_18384680.mp4"
+     "sm2_17623715.mp4"
     ]
    ],
    "clauses": [
     [
-     "Snow monkeys: three rules, or you leave.",
-     "Snow monkeys: 3 rules, or you leave."
+     "Snow monkeys? Three mistakes get you sent out.",
+     "Snow monkeys? 3 mistakes get you sent out."
     ]
    ]
   },
@@ -67,13 +66,13 @@
    "id": "k1",
    "clips": [
     [
-     "sm2_38114734.mp4"
+     "sm2_17621619.mp4"
     ],
     [
-     "sm2_17623715.mp4"
+     "sm2_17608460.mp4"
     ],
     [
-     "sm2_17608461.mp4"
+     "sm2_17608456.mp4"
     ],
     [
      "sm2_37605967.mp4"
@@ -114,7 +113,7 @@
      "sm2_17621611.mp4"
     ],
     [
-     "sm2_17608456.mp4"
+     "sm2_18384682.mp4"
     ]
    ],
    "clauses": [
@@ -151,7 +150,7 @@
      "sm2_17583854.mp4"
     ],
     [
-     "sm2_17621613.mp4"
+     "sm2_38114734.mp4"
     ]
    ],
    "clauses": [
@@ -183,16 +182,16 @@
    "id": "cta",
    "clips": [
     [
-     "sm2_17621614.mp4"
+     "sm2_18384680.mp4"
     ],
     [
-     "sm2_17608460.mp4"
+     "sm2_17608459.mp4"
     ]
    ],
    "clauses": [
     [
-     "Comment D M for our full snow monkeys guide.",
-     "Comment DM for our full snow monkeys guide."
+     "Comment D M for the bus pass you need first.",
+     "Comment DM for the bus pass you need first."
     ],
     [
      "Follow for more Japan tips.",
@@ -201,5 +200,7 @@
    ]
   }
  ],
- "caption": "Snow monkeys: 3 rules, or you're asked to leave 🐒❄️\nJapan this winter\n\n1️⃣ No touching, no food\nThere are no fences at the snow monkey park: the monkeys are wild and walk right past you. Don't show them food, never give them any, and if a curious young one comes close, step away.\n\n2️⃣ Don't stare into their eyes\nTo a monkey, a stare is a threat. Photos are fine, even with flash.\n\n3️⃣ No selfie sticks, no drones\nAnd don't put your camera into the bath. People who break the rules are asked to leave.\n\nGetting there? The 35-minute forest path is icy: wear boots with grip, or rent crampons and sticks at the trailhead.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full snow monkeys guide: the bus pass you now need before you go, the icy 35-minute walk (crampons for rent at the trailhead), a timed day from Tokyo, and the live camera to check before you leave.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#SnowMonkeys #Jigokudani #Nagano #JapanWinter #JapanTravel"
+ "caption": "Snow monkeys? 3 mistakes get you sent out 🐒❄️\nJapan this winter\n\n1️⃣ No touching, no food\nThere are no fences at the snow monkey park: the monkeys are wild and walk right past you. Don't show them food, never give them any, and if a curious young one comes close, step away.\n\n2️⃣ Don't stare into their eyes\nTo a monkey, a stare is a threat. Photos are fine, even with flash.\n\n3️⃣ No selfie sticks, no drones\nAnd don't put your camera into the bath. People who break the rules are asked to leave.\n\nGetting there? The 35-minute forest path is icy: wear boots with grip, or rent crampons and sticks at the trailhead.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the bus pass you now need before you go, the icy 35-minute walk (crampons for rent at the trailhead), a timed day from Tokyo, and the live camera to check before you leave.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#SnowMonkeys #Jigokudani #Nagano #JapanWinter #JapanTravel",
+ "opening_clip": "pexels:17623715 (snow monkey walking towards camera in snow)",
+ "remake": "URGENT redo 21 Dec 23:4x (Ling 23:25): mistake+number hook, walking-past-visitors opening, concrete DM ending"
 }

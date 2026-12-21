@@ -15,8 +15,8 @@
  "format": "food",
  "keyword": "GINZA",
  "guide": "ginza-food-halls-mitsukoshi-matsuya-ginza-six",
- "hook_type": "QUESTION → 2 POINTS",
- "opening_type": "a plain question",
+ "hook_type": "QUESTION + INSTANT ANSWER → SHOP HERE / SIT THERE",
+ "opening_type": "d-question-instant-answer",
  "series": "Tokyo first trip",
  "emph": [
   "Mitsukoshi",
@@ -32,30 +32,29 @@
   "tag": "TOKYO FIRST TRIP",
   "lines": [
    "Ginza food halls?",
-   "Pick by what",
-   "you want"
+   "Eat on a free roof garden"
   ],
-  "short": "Ginza food halls|shop or sit?"
+  "short": "Ginza food halls?|Eat on the roof"
  },
  "cover": {
-  "title": "Ginza food halls?|Shop here,|[sit here]",
+  "title": "Ginza food halls?|[Eat on a free]|roof garden",
   "category": "TOKYO FIRST TRIP",
-  "color": "sun",
-  "clip": "gz_hook.mp4",
-  "t": 2
+  "color": "mint",
+  "clip": "gz3_36017334.mp4",
+  "t": 1.5
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "gz_hook.mp4"
+     "gz3_36017334.mp4"
     ]
    ],
    "clauses": [
     [
-     "Ginza food halls? Pick by what you want.",
-     "Ginza food halls? Pick by what you want."
+     "Ginza food halls? Eat on a free roof garden.",
+     "Ginza food halls? Eat on a free roof garden."
     ]
    ]
   },
@@ -63,16 +62,16 @@
    "id": "k1",
    "clips": [
     [
-     "gz_px33901684.jpg"
+     "gz3_19804293.mp4"
     ],
     [
-     "gz_px34610317.jpg"
+     "gz3_37938554.mp4"
     ],
     [
-     "gz_px31390630.jpg"
+     "gz3_9346262.mp4"
     ],
     [
-     "gz_px24334861.jpg"
+     "gz3_35872521.mp4"
     ]
    ],
    "clauses": [
@@ -100,16 +99,16 @@
    "id": "k2",
    "clips": [
     [
-     "gz_px31051089.jpg"
+     "gz3_30968903.mp4"
     ],
     [
-     "gz_px36889376.jpg"
+     "gz3_32948067.mp4"
     ],
     [
-     "gz_px37096518.jpg"
+     "gz3_7250805.mp4"
     ],
     [
-     "gz_px31178674.jpg"
+     "gz3_35705846.mp4"
     ]
    ],
    "clauses": [
@@ -137,16 +136,16 @@
    "id": "cta",
    "clips": [
     [
-     "gz_px31024278.jpg"
+     "gz3_41366764.mp4"
     ],
     [
-     "gz_px31416386.jpg"
+     "gz3_35516588.mp4"
     ]
    ],
    "clauses": [
     [
-     "Comment D M for our full Ginza guide.",
-     "Comment DM for our full Ginza guide."
+     "Comment D M for the walk from each ticket gate.",
+     "Comment DM for the walk from each ticket gate."
     ],
     [
      "Follow for more Tokyo tips.",
@@ -155,6 +154,7 @@
    ]
   }
  ],
- "caption": "Ginza food halls? Pick by what you want 🍰🍱\nTokyo first trip\n\n1️⃣ To shop: Mitsukoshi\nGinza Mitsukoshi's basement food floors have the widest choice, with a corner of famous sweets from all over Japan (10:00–20:00). Buying a cake? Paid refrigerated lockers on B2 and B3 keep it cold while you keep shopping.\n\n2️⃣ To sit down: GINZA SIX\nThe B2 food floor has a café with 48 seats, open from 8:00, and an underground passage straight from Ginza Station. Then carry your lunch up to the roof garden: free, open 7:00–23:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Ginza guide: Matsuya straight from Exit A12, the walks from each ticket gate, what to buy, and the New Year hours (all three are closed on 1 January).\n➕ Follow us for more Tokyo tips.\n\n🎥📷 Video and photos: Pexels.\n\n#Ginza #Tokyo #Depachika #TokyoFood #JapanTravel",
- "remake": "OLDCAPS 21 Dec: re-rendered with the pop-caption kit (run ~16:00); new Pexels footage of Ginza (old clips gone; Commons downloads rate-limited this run)"
+ "caption": "Ginza food halls? Eat on a free roof garden 🍰🍱\nTokyo first trip\n\n1️⃣ To shop: Mitsukoshi\nGinza Mitsukoshi's basement food floors have the widest choice, with a corner of famous sweets from all over Japan (10:00–20:00). Buying a cake? Paid refrigerated lockers on B2 and B3 keep it cold while you keep shopping.\n\n2️⃣ To sit down: GINZA SIX\nThe B2 food floor has a café with 48 seats, open from 8:00, and an underground passage straight from Ginza Station. Then carry your lunch up to the roof garden: free, open 7:00–23:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the walk from each ticket gate, plus Matsuya straight from Exit A12, what to buy, and the New Year hours (all three are closed on 1 January).\n➕ Follow us for more Tokyo tips.\n\n🎥 Video clips: Pexels.\n\n#Ginza #Tokyo #Depachika #TokyoFood #JapanTravel",
+ "remake": "URGENT-direction redo 22 Dec ~00:2x MYT (Ling 21 Dec 23:25): photos → video, question+answer hook, concrete DM ending",
+ "opening_clip": "pexels:36017334 (moving past packed food in a Japanese food hall)"
 }
