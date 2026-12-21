@@ -1326,3 +1326,7 @@ LOG:
 - Hook spoken line: max 8 words, ~2-2.5 s. Get to point 1 fast.
 - OPENING TITLE (Ling 21 Dec 12:49 "前面的太慢了，就字太多…那些字用更加 easy 快看到的，然后讲话那些字还是要出来"): spec "hook.short" = 2-5 words, "|" for a line break, shown big at the top of the opening from frame 1; it may differ from what is said. The spoken hook still pops up below it as captions.
 - Reels made before 21 Dec 12:50 with the old small subtitles were parked (reels-queue "parked", reason OLDCAPS) and get remade with the same text/keyword and the new kit.
+
+## USEFUL FIRST + ONE ENDING FOR ALL (Ling 21 Dec 13:23: "现在开始的 views 都很少，所以我们都是要 balance on useful information…ending 就是 DM for guide free shopping guide")
+- Views are low: every Reel must be real useful information (numbers, places, what to do), never promo or filler.
+- Every travel Reel ends: "Comment DM for our full <place> guide and a free Japan shopping guide." Caption DM line says the same. The DM sends both (n8n SHOPX line). Shopping Reels keep "Comment DM for our free Japan shopping guide."
