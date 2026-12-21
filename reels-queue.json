@@ -2,6 +2,25 @@
  "updated": "2026-12-20T20:18:42.231237+00:00",
  "items": [
   {
+   "slug": "shop-free-guide-1",
+   "type": "carousel",
+   "keyword": "SHOPPING",
+   "v3": true,
+   "format": "carousel",
+   "test": "igcarousel",
+   "images": [
+    "https://japanbystation.com/carousels/shop-free-guide-1/01.jpg",
+    "https://japanbystation.com/carousels/shop-free-guide-1/02.jpg",
+    "https://japanbystation.com/carousels/shop-free-guide-1/03.jpg",
+    "https://japanbystation.com/carousels/shop-free-guide-1/04.jpg",
+    "https://japanbystation.com/carousels/shop-free-guide-1/05.jpg",
+    "https://japanbystation.com/carousels/shop-free-guide-1/06.jpg"
+   ],
+   "cover_url": "https://japanbystation.com/carousels/shop-free-guide-1/01.jpg",
+   "caption": "FREE downloadable Japan shopping guide 🛍️\nNo email sign-up required.\n\n1️⃣ Tokyo: Ginza, brand flagships and department stores a short walk apart\n2️⃣ Osaka: Midosuji's luxury flagships, with Shinsaibashi-suji right beside it\n3️⃣ Tax-free: spend ¥5,000+ in one store, show your passport, the 10% tax comes back\n4️⃣ Not every big name is worth buying here, so we checked 1,599 pieces\n\n💬 Comment DM and we'll send you the free guide. It downloads straight away.\nSend this to whoever you're shopping with.\n\n📷 Photos via Wikimedia Commons: Guilhem Vellut (CC BY 2.0), Ginza 4-chome (CC0), Shinsaibashisuji (CC0), Luke Ma (CC BY 2.0)\n\n#japanshopping #tokyoshopping #osakashopping #japantravel #ginza",
+   "not_before": "2026-12-21T00:47:16Z"
+  },
+  {
    "slug": "furano-winter-3-stops-hookb",
    "keyword": "FURANO",
    "video_url": "https://media.japanbystation-web.pages.dev/furano-winter-3-stops-hookb.mp4",
