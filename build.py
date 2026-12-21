@@ -1523,6 +1523,9 @@ _p404=_re.sub(r'href="(?:https://japanbystation\.com/|/)?index\.html(#[^"]*)?"',
 _p404=_re.sub(r'href="(?:https://japanbystation\.com/|/)?([a-z0-9][a-z0-9-]*)\.html((?:[?#][^"]*)?)"', lambda m: 'href="/'+m.group(1)+m.group(2)+'"', _p404)
 _p404=_re.sub(r'(href|src)="(?!https?:|/|#|data:|mailto:)([^"]+)"', lambda m: m.group(1)+'="/'+m.group(2)+'"', _p404)
 open(f"{OUT}/404.html","w").write(_p404)
+# Ling 21 Dec 22:40: Discover published for Google: one static page per place + /discover/places/ (discover_static.py)
+import discover_static as _dst
+urls+= _dst.build(os.path.join(SRC,"discover"), os.path.join(OUT,"discover"), {k:v.get("title") for k,v in GMETA.items()})
 today=_dt.date.today().isoformat()
 urls.append(("https://japanbystation.com/shopping-guide/branded-luxury/","shopping-guide/branded-luxury/index.html"))  # Ling 20 Dec: shopping guide landing page in the sitemap
 urls.append(("https://japanbystation.com/shopping-guide/branded-luxury-asia/","shopping-guide/branded-luxury-asia/index.html"))  # Ling 21 Dec 21:52: Asia Edition (Singapore prices)
@@ -1994,6 +1997,8 @@ if os.path.isdir(os.path.join(SRC,"shop")): _sh.copytree(os.path.join(SRC,"shop"
 if os.path.isdir(os.path.join(SRC,"shopping-guide")): _sh.copytree(os.path.join(SRC,"shopping-guide"), os.path.join(OUT,"shopping-guide"), dirs_exist_ok=True)  # Ling 20 Dec: "Things Cheaper in Japan" shopping guide landing page
 if os.path.isdir(os.path.join(SRC,"plan")): _sh.copytree(os.path.join(SRC,"plan"), os.path.join(OUT,"plan"), dirs_exist_ok=True)  # Ling 12 Dec: interactive trip planner page
 if os.path.isdir(os.path.join(SRC,"discover")): _sh.copytree(os.path.join(SRC,"discover"), os.path.join(OUT,"discover"), dirs_exist_ok=True)  # Ling 17 Dec 07:29: Hokkaido discovery Beta at /discover/ (source: proto-discovery, make_beta.py)
+_dix=os.path.join(OUT,"discover","index.html")  # Ling 21 Dec 22:40: Discover goes to Google now (was noindex)
+if os.path.exists(_dix): _dxt=open(_dix).read(); open(_dix,"w").write(_dxt.replace('<meta name="robots" content="noindex, follow">','<meta name="robots" content="index, follow">'))
 # Ling 17 Dec 09:51: coming from Discover to a guide must be easy to go back from. Guides opened from Discover (?from=discover, or
 # later pages in the same tab) show a small "Back to Discover" pill that returns to the exact Discover view the reader left.
 _BACK=('<style>.dback{position:fixed;left:14px;bottom:18px;z-index:60;display:none;align-items:center;gap:6px;background:#1d1b18;color:#fff!important;'

@@ -1383,3 +1383,8 @@ LOG:
 - From now on: the opening shot (first ~3 s) must be the actual place/thing named in the hook. If no video clip exists, use a real photo of that place (Wikimedia, credited) with zoom. Generic Japan stock only after the opening, as filler. (Ling 20 Dec still holds: never drop a topic for lack of footage.)
 - DM ending names something concrete the viewer gets ("the 3, 5 and 7-day plans", "the late-night arrival options"), not "our full <X> guide" alone.
 - Keep most Reels Hokkaido-practical (arrival, trains, food, how many days): they were the best of 19–21 Dec.
+
+## DISCOVER IS ON GOOGLE NOW (Ling 21 Dec 22:40)
+- /discover/ is index,follow (build.py flips make_beta's noindex after copying). Every non-food Discover place also gets a static, indexable page at /discover/place/<id>/ (discover_static.py, run by build.py on every deploy, from site/discover/data.json + pl/<id>.json), plus /discover/places/ (all places by region). All are in the sitemap.
+- So a place is only as good on Google as its Discover data: summary, key points, about/how text, photos and booking box must be complete. Ling: later traffic moves toward Discover step by step; the guides stay. Discover must be "相当完整".
+- The app URLs (#/place/<id>) stay as they are; the static page links "Open in Discover Japan".
