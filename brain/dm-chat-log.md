@@ -54,3 +54,4 @@ Ling 16 Dec 17:28: casual-chat DM replies are sent automatically by the hourly D
 - 2026-12-21 08:06 MYT · @bibitf · DM (manual, IG web) · same Reel, "Dm" ~5h earlier, same API gap · same two messages · links yes · casual 0
 - 2026-12-21 08:47 · DM + comment check skipped: built-in browser pane not open (no seed tab), nothing sent
 - 2026-12-21 09:47 · DM + comment check skipped: built-in browser pane not open (no seed tab), nothing sent
+- 2026-12-21 10:13 MYT · @janpoppik · DM (message REQUEST, accepted → Primary, manual) · 09:22 "Can i hsve the Shiroi Kobita park" + "Thanks" — missed 51 min because the 08:47 and 09:47 hourly checks skipped ("browser not open") · sent: greeting + sorry slow + KOIBITO guide link / hint (best time to get factory + free lights) / Klook park ticket line (/go/klook/shiroi-koibito-park-winter-illumination) · links yes · casual 0
