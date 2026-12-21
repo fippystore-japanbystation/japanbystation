@@ -1330,3 +1330,8 @@ LOG:
 ## USEFUL FIRST + ONE ENDING FOR ALL (Ling 21 Dec 13:23: "现在开始的 views 都很少，所以我们都是要 balance on useful information…ending 就是 DM for guide free shopping guide")
 - Views are low: every Reel must be real useful information (numbers, places, what to do), never promo or filler.
 - Every travel Reel ends: "Comment DM for our full <place> guide and a free Japan shopping guide." Caption DM line says the same. The DM sends both (n8n SHOPX line). Shopping Reels keep "Comment DM for our free Japan shopping guide."
+
+## USEFUL LISTS ENGAGE MOST (Ling 21 Dec 13:28: "就像我们之前有很该 engagement 的…除了这些 mall，除了这些 fish market，你还有其他的1什么出名什么2什么3什么…I can't set a fixed rules… not one rules can apply to everything")
+- Data (perf 20 Dec, views / shares / saves): "Going to Hokkaido? 3 things changed this year" 7,742 / 164 / 150 · "How many days in Hokkaido? 3, 5 or 7" 3,186 / 55 / 29 · "Daimaru on a Thursday" 2,380 / 51 / 39 · "Otaru candle festival 3 tips" 2,139 / 53 / 30 · "Snow Festival too busy? Try these 3 instead" 1,434. Named, concrete, list-shaped answers win.
+- Favoured skeleton (format "instead3" in brain/formats.md), used where it fits, not forced: "Besides <the famous one>, 3 others worth it: 1 <name> – why – a number · 2 … · 3 …". Same idea for malls, markets, viewpoints, onsen, food streets, day trips. Every item a real named place with one checked fact.
+- It is a guide, not a rule: a topic that is better as a decision (A or B), a "changed this year" or a day-and-place food Reel stays that way. Judge by whether the viewer learns something specific they can use.
