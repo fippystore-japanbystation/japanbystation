@@ -1409,3 +1409,10 @@ Ling shared a 50-topic plan (new 2026–27 rules, taxes, tickets, luggage, famil
 - Skip: Oct 31/Nov 1 receipts (past), JESTA, ¥1M luxury registration, cash share, Kyoto cycling fines, the two extra luggage-size ones (merge into one), generic day-trip pick.
 - Money path: tax-free topics → DM guide + free shopping guide → paid edition; tickets/luggage/charter → the ONE Klook line. Compare with same-day Reels: saves, shares ÷ reach, DMs per 1,000.
 - Ling 21 Dec 23:17: this series is only a CONCEPT to draw from, not a list to follow one by one: pick what fits, mix with our own winners. The opening number/words must JUMP (fast count-up or pop, big, instantly eye-catching), on top of real footage; keep it from looking AI-made (no generated people or scenes, no flashy template effects). Judge by results.
+
+## IDEAS TAKEN FROM LING'S CHATGPT PLAN (21 Dec 23:19, "参考哪一些好用"; a reference, not a list to follow)
+- HOOK = ONE REAL DECISION WITH A NUMBER, a planner can answer it in the Reel: "100 cm tall at USJ. Yoshi or Mario Kart?", "Nara Park in 8 minutes or 20? Pick your station", "160 cm or 161? Your Shinkansen booking changes", "Fuji Excursion sold out? Take these two trains". Use the same pattern on our Hokkaido winners ("Sapporo to Otaru: ¥800 or ¥1,590?").
+- Say who it is for (kids' height, parents and stairs, luggage) so it gets SENT to the travel partner.
+- DM adds what helps them act: Japanese station names / one phrase to show staff / the calculation — inside our normal DM (guide link + one booking line + shopping guide line), never instead of the link.
+- Strong topics to draw from (re-check each on the official page first): USJ heights + Child Switch, Nara Kintetsu vs JR, Shinkansen Fuji-side seat E, 160 cm luggage, Fuji Excursion sold out → Otsuki, Hakone or Kawaguchiko, Disney stroller 15 kg, Kappabashi Sunday, Ghibli 10th of the month, Himeji stairs with parents, Osaka→Kyoto which station, Amazing Pass 3 pm cutoff, Kaiyukan no stroller rental, Rinku outlet time check.
+- NOT taken: 14-second Reels (we keep 30–40 s, 2 points), text-only DMs without our link, Tokyo/Osaka-only (Hokkaido practical stays the majority).
