@@ -11,7 +11,13 @@ Affiliate signup link: https://fippystore.gumroad.com/affiliates
 | captain.japan1 | 17,699 | "6 apps to download before your Tokyo trip" | 3 short messages | sent 11:25 |
 | nottravelguide (Davide) | 24,776 | "Shopping in Tokyo in 2027" | 3 short messages | sent 11:26 |
 | japanguidemark (Mark) | 2,945 | Narita Airport heads-up | 3 short messages | sent 11:27 |
-Excluded: sandra.meets.japan (sells her own planning guide), thoughtfultravellerguides, 1hourtravelguides, dekitabi, tokyo.experiences (own guides/apps); >30k accounts.
+| unlock_japan_tours | 3,683 | things much cheaper to buy in Japan | 3 short messages | sent 11:47 (round 2, Ling 11:29: 1k–5k) |
+| ryochan.japan (Ochan) | 3,944 | Osaka & Kyoto trip planning posts | 3 short messages | sent 11:48 |
+| tokyo.like.a.local | 4,552 | "10 Iconic Architecture Spots in Ginza" | 3 short messages | sent 11:49 |
+| gouravandspoorthi | 3,544 | "Planning a trip to Japan?" | 3 short messages | sent 11:49 |
+| dothisinjapan | 1,069 | "POV: your first Shinkansen in Japan" | 3 short messages | sent 11:50 |
+| victoriayuzee (Victoria) | 6,133 | $23 capsule hotel in Japan video | 3 short messages | sent 11:50 |
+Excluded: sandra.meets.japan (sells her own planning guide), japan.to_world + lesendrella.world (own trip sites), yusukeloveslife_______ (sells itineraries), rinko_tokyocafe (Japanese-language), familyplacetogo (not Japan-focused), thoughtfultravellerguides, 1hourtravelguides, dekitabi, tokyo.experiences (own guides/apps); >30k accounts.
 
 ## The 3-message template (use this from now on)
 1. Hi <name>! Loved your "<their recent post>" post 🙌
