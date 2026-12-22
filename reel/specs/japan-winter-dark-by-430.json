@@ -1,0 +1,174 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-winter-dark-by-430",
+ "format": "viral",
+ "viral": true,
+ "keyword": "TOKYODAYS",
+ "guide": "how-many-days-in-tokyo-winter",
+ "music": "m_tokyostroll.mp3",
+ "series": "Japan this winter",
+ "opening_type": "d-question-instant-answer",
+ "hook_type": "QUESTION + INSTANT ANSWER (THE TIME) → 2 POINTS",
+ "opening_clip": "pexels:5775824 (Tokyo skyline turning to dusk, timelapse, Tokyo Tower) → pexels:29195779 Tokyo skyline at sunset",
+ "emph": [
+  "4 pm",
+  "4:29",
+  "9 hours",
+  "11 pm",
+  "8 pm"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Kyoto",
+  "Marunouchi"
+ ],
+ "promise": "Viral (Japan-wide, everyone in winter). Facts: Sapporo sunset ~16:00 mid-Dec, ~9 h daylight (hokkaido-winter-3-5-or-7-days + sapporo-winter-things-i-wish-i-knew, NAOJ); Tokyo 16:29 on 15 Dec (how-many-days-in-tokyo-winter, NAOJ/sunrise-sunset.org); Kyoto ~16:45 mid-Dec (how-many-days-in-kyoto-winter, NAOJ); Marunouchi lights 16:00-23:00 until 14 Feb, Tokyo National Museum to 20:00 Fri+Sat (tokyo-in-january-2027, checked 16 Dec). DM: TOKYODAYS = 3/5/7-day Tokyo plans built around the 16:29 sunset.",
+ "hook": {
+  "tag": "JAPAN THIS WINTER",
+  "lines": [
+   "Winter in Japan?",
+   "Dark by 4:30 pm"
+  ],
+  "short": "Winter in Japan?|Dark by 4:30 pm"
+ },
+ "cover": {
+  "title": "Winter in Japan?|[Dark by 4:30 pm]",
+  "category": "JAPAN THIS WINTER",
+  "color": "sun",
+  "clip": "dk_tl5775.mp4",
+  "t": 3.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "dk_tl5775.mp4"
+    ],
+    [
+     "dk_skytree.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Winter in Japan? It's dark by four thirty.",
+     "Winter in Japan? Dark by 4:30 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "dk_sapbldg.mp4"
+    ],
+    [
+     "dk_rainbow.mp4"
+    ],
+    [
+     "dk_pagoda.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the sun sets early.",
+     "One: the sun sets early."
+    ],
+    [
+     "Mid-December, Sapporo is dark at four p.m.",
+     "Mid-December, Sapporo: dark at 4 pm."
+    ],
+    [
+     "Tokyo at four twenty-nine, Kyoto around four forty-five.",
+     "Tokyo 4:29. Kyoto around 4:45."
+    ],
+    [
+     "Sapporo gets only about nine hours of daylight.",
+     "Sapporo: only about 9 hours of daylight."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Sunset by 4:30",
+    "small": "Sapporo 4:00 · Tokyo 4:29 · Kyoto 4:45"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "dk_kyoto.mp4"
+    ],
+    [
+     "dk_tl7197.mp4"
+    ],
+    [
+     "tj_marulights.mp4"
+    ],
+    [
+     "dk_sushi.mp4"
+    ],
+    [
+     "dk_tokyonight.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: outdoors first, indoors after four.",
+     "Two: outdoors first, indoors after 4."
+    ],
+    [
+     "Temples, gardens and views before lunch.",
+     "Temples, gardens and views before lunch."
+    ],
+    [
+     "After dark, Tokyo's Marunouchi lights stay on until eleven.",
+     "After dark: Marunouchi's lights, to 11 pm."
+    ],
+    [
+     "Tokyo National Museum is open to eight on Fridays and Saturdays.",
+     "Tokyo National Museum: to 8 pm, Fri and Sat."
+    ],
+    [
+     "Send this to whoever's planning your days.",
+     "Send this to whoever's planning your days."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Outdoors first",
+    "small": "Lights · food halls · museums after 4"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "dk_hk.mp4"
+    ],
+    [
+     "dk_mtncity.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our 3, 5 and 7-day Tokyo plans.",
+     "Comment DM for our 3, 5 and 7-day Tokyo plans."
+    ]
+   ]
+  }
+ ],
+ "caption": "Winter in Japan? It's dark by 4:30 pm 🌇❄️\nJapan this winter\n\n1️⃣ The sun sets early\nIn mid-December the sun sets at about 16:00 in Sapporo, 16:29 in Tokyo and around 16:45 in Kyoto. In Sapporo that's only about 9 hours of daylight.\n\n2️⃣ Outdoors first, indoors after 4\nDo temples, gardens and viewpoints before lunch, while the light is good. After dark in Tokyo: the gold tree lights on Marunouchi Naka-dori (16:00–23:00, free, until 14 February) and Tokyo National Museum, open until 20:00 on Fridays and Saturdays.\n\n📤 Send this to whoever's planning your days.\n💬 Comment DM and we'll send our 3, 5 and 7-day Tokyo winter plans, built around the early sunset.\n\n🎥📷 Video clips: Pexels.\n\n#JapanTravel #JapanWinter #Tokyo #Sapporo #Kyoto"
+}

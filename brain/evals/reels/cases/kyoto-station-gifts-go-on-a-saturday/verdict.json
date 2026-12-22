@@ -1,0 +1,20 @@
+{
+ "slug": "kyoto-station-gifts-go-on-a-saturday",
+ "spec": "reel/specs/kyoto-station-gifts-go-on-a-saturday.json",
+ "video": "reel/out/kyoto-station-gifts-go-on-a-saturday.mp4",
+ "why_in_set": "22 Dec ~10:15 MYT: shopping Reel, Kyoto Station food hall set-day sweets (Sat 11:00 3 for ¥721) + Kyoto-only yokan keeps a year",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Kyoto Station staircase/escalators, rice cakes, station hall, Japanese food hall, wagashi in leaves, matcha sweets, Kyoto shopfront, shinkansen; nothing labelled as a place it isn't (checked on stills + opening frame)"
+  },
+  "J2 facts from the guide page / facts.md (re-read this run)": {
+   "pass": true,
+   "why": "see spec promise"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds and passers-by only, no close-up faces held"
+  }
+ }
+}

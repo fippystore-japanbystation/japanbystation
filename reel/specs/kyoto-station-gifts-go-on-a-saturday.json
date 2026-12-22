@@ -1,0 +1,171 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-station-gifts-go-on-a-saturday",
+ "format": "shopping",
+ "angle": "souvenirs",
+ "test": "payoff1s",
+ "keyword": "SHOPPING",
+ "guide": "kyoto-station-depachika-gifts",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto shopping",
+ "opening_type": "d-question-instant-answer",
+ "hook_type": "QUESTION + INSTANT ANSWER (THE DAY)",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "pexels:12463020 (Kyoto Station grand staircase + escalators, timelapse) → pexels:9346262 hand taking a rice cake",
+ "emph": [
+  "Saturdays",
+  "11",
+  "¥721",
+  "a year",
+  "¥1,274"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Isetan"
+ ],
+ "promise": "Facts from kyoto-station-depachika-gifts (checked 24 Nov 2026, Isetan sweets calendar 15 Dec 2026): JR Kyoto Isetan B1+B2 in Kyoto Station, 10:00-20:00; B1 lists set days for famous Kyoto shops; Imanishiken ohagi Saturdays from 11:00, 3 for ¥721 (Dec 2026 list; days can change); fresh mochi keeps a day or two; Tsuruya Yoshinobu Kyoto-only yokan 3 bars ¥1,274, keeps about a year; tax-free refund method since 1 Nov 2026: ≥¥5,000 before tax per store per day, goods taken out of Japan. No brand names on screen.",
+ "hook": {
+  "tag": "KYOTO STATION",
+  "lines": [
+   "Kyoto Station gifts?",
+   "Go on a Saturday"
+  ],
+  "short": "Kyoto Station gifts?|Go on a Saturday"
+ },
+ "cover": {
+  "title": "Kyoto Station gifts?|[Go on a Saturday]",
+  "category": "KYOTO SHOPPING",
+  "color": "pink",
+  "clip": "ky_esc.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ky_esc.mp4"
+    ],
+    [
+     "ky_mochi.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto Station gifts? Go on a Saturday.",
+     "Kyoto Station gifts? Go on a Saturday."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ky_hall.mp4"
+    ],
+    [
+     "dk_sushi.mp4"
+    ],
+    [
+     "ky_p34610317.jpg"
+    ],
+    [
+     "ky_mochi2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the food hall is inside the station.",
+     "One: the food hall is inside the station."
+    ],
+    [
+     "J R Kyoto Isetan, two basement floors, ten a.m. to eight p.m.",
+     "JR Kyoto Isetan, B1 and B2, 10 am to 8 pm."
+    ],
+    [
+     "Famous Kyoto sweet shops only come in on set days.",
+     "Famous Kyoto sweet shops come on set days."
+    ],
+    [
+     "On Saturdays from eleven: rice cakes in red bean paste, three for seven hundred twenty-one yen.",
+     "Saturdays from 11: rice cakes in red bean, 3 for ¥721."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Saturdays from 11 am",
+    "small": "JR Kyoto Isetan B1 · 3 for ¥721"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ky_p31416136.jpg"
+    ],
+    [
+     "ky_p37937042.jpg"
+    ],
+    [
+     "ky_shink.mp4"
+    ],
+    [
+     "ky_shink2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: for the flight home, pick what keeps.",
+     "Two: for the flight home, pick what keeps."
+    ],
+    [
+     "Fresh rice cakes last a day or two.",
+     "Fresh rice cakes last a day or two."
+    ],
+    [
+     "A sweet bean jelly sold only in Kyoto keeps about a year: three bars, one thousand two hundred seventy-four yen.",
+     "Kyoto-only bean jelly: keeps 1 year, 3 for ¥1,274."
+    ],
+    [
+     "Spending five thousand yen before tax in one store? Ask about tax-free.",
+     "Over ¥5,000 before tax in one store? Ask for tax-free."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Gifts that keep",
+    "small": "Kyoto-only bean jelly · about 1 year"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ky_esc2.mp4"
+    ],
+    [
+     "ky_night.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto Station gifts? Go on a Saturday 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel"
+}

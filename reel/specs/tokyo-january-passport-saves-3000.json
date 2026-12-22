@@ -1,0 +1,177 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-january-passport-saves-3000",
+ "format": "direct",
+ "test": "payoff1s",
+ "direct": "price-now",
+ "keyword": "HATSUBASHO",
+ "guide": "tokyo-in-january-2027",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo in January",
+ "opening_type": "b-number",
+ "hook_type": "THE MONEY IN THE HOOK → 2 POINTS",
+ "opening_clip": "commons:Asakusa Public Hall (Abasaa, PD) push-in → pexels:18688462 Senso-ji pagoda lit at night",
+ "emph": [
+  "¥7,000",
+  "¥10,000",
+  "sold out",
+  "resale",
+  "refused"
+ ],
+ "pronounce": [
+  "Asakusa",
+  "Ryogoku",
+  "Oosumo",
+  "kabuki",
+  "sumo"
+ ],
+ "promise": "From tokyo-in-january-2027 (checked 16 Dec 2026, re-read this run): Shinshun Asakusa Kabuki 2-26 Jan at Asakusa Public Hall, 11:00 + 15:00, young actors in the big roles; same-day discount for foreign visitors at the box office: 1st class ¥7,000 instead of ¥10,000, 2nd ¥4,500 instead of ¥6,500, no reservations, everyone their own passport, box office 10:00-16:00 except 11, 18, 22 Jan (Shochiku/Kabuki-bito page). Sumo 10-24 Jan Ryogoku Kokugikan: sold out on general sale, official face-value resale Ticket Oosumo, first come, credit card only, seats appear as late as the day before; never buy from strangers/marketplaces, association bans it, can be refused entry.",
+ "hook": {
+  "tag": "TOKYO IN JANUARY",
+  "lines": [
+   "Tokyo theatre?",
+   "Your passport saves ¥3,000"
+  ],
+  "short": "Tokyo theatre?|Passport saves ¥3,000"
+ },
+ "cover": {
+  "title": "Kabuki in Tokyo?|[Passport saves ¥3,000]",
+  "category": "TOKYO IN JANUARY",
+  "color": "coral",
+  "clip": "tj_asanight.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tj_hall.jpg"
+    ],
+    [
+     "tj_asanight.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo theatre? Your passport saves three thousand yen.",
+     "Tokyo theatre? Your passport saves ¥3,000."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tj_t2.mp4"
+    ],
+    [
+     "tj_temple.mp4"
+    ],
+    [
+     "tj_t3.mp4"
+    ],
+    [
+     "tj_asastreet.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: kabuki in Asakusa, January second to twenty-sixth.",
+     "One: kabuki in Asakusa, Jan 2 to 26."
+    ],
+    [
+     "Young stars take the big roles, at eleven and three.",
+     "Young stars, big roles, at 11 and 3."
+    ],
+    [
+     "Show your passport at the box office on the day: seven thousand yen, not ten.",
+     "Show your passport on the day: ¥7,000, not ¥10,000."
+    ],
+    [
+     "You can't book it, and everyone needs their own passport.",
+     "No booking. Everyone needs their own passport."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "¥7,000, not ¥10,000",
+    "small": "Asakusa Public Hall · same day · passport"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tj_sumo.jpg"
+    ],
+    [
+     "tj_nobori.jpg"
+    ],
+    [
+     "tj_tstation.mp4"
+    ],
+    [
+     "tj_t4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: sumo, January tenth to twenty-fourth.",
+     "Two: sumo, Jan 10 to 24."
+    ],
+    [
+     "Tickets are sold out. Your way in is the official resale, Ticket Oosumo.",
+     "Sold out. Way in: the official resale, Ticket Oosumo."
+    ],
+    [
+     "Face value, card only, and seats pop up until the day before.",
+     "Face value, card only, seats until the day before."
+    ],
+    [
+     "Never buy from a stranger: you can be refused at the door.",
+     "Never buy from a stranger: you can be refused."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Sumo: official resale only",
+    "small": "Jan 10–24 · Ryogoku"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tj_maru.jpg"
+    ],
+    [
+     "tj_marulights.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo January guide.",
+     "Comment DM for our full Tokyo January guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo theatre? Your passport saves ¥3,000 🎭🎟️\nTokyo in January\n\n1️⃣ Kabuki in Asakusa, 2–26 January\nAt the New Year kabuki in Asakusa Public Hall, young actors take the big roles, at 11:00 and 15:00. Show your passport at the box office on the day: a first-class seat is ¥7,000 instead of ¥10,000 (second class ¥4,500 instead of ¥6,500). You can't reserve it, everyone needs their own passport, and the box office (10:00–16:00) is closed on the 11th, 18th and 22nd.\n\n2️⃣ Sumo, 10–24 January\nThe Tokyo tournament at Ryogoku is sold out on general sale. Your way in is the official face-value resale, Ticket Oosumo: first come, first served, card only, and seats can appear until the day before. Never buy from a stranger or a resale marketplace: you can be refused entry.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send our full Tokyo in January guide, with what's open on 1–5 January.\n➕ Follow for more Tokyo tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Abasaa (public domain), Gregg Tavares (CC BY 2.0), Simon Q (CC BY 2.0), Dick Thomas Johnson (CC BY 2.0).\n\n#Tokyo #TokyoTravel #Kabuki #Sumo #JapanWinter"
+}

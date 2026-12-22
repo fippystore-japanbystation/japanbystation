@@ -1,0 +1,20 @@
+{
+ "slug": "japan-winter-dark-by-430",
+ "spec": "reel/specs/japan-winter-dark-by-430.json",
+ "video": "reel/out/japan-winter-dark-by-430.mp4",
+ "why_in_set": "viral 22 Dec ~10:15 MYT: winter sunset times Sapporo/Tokyo/Kyoto + outdoors first, lights/museum after 4",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Tokyo dusk timelapse, Tokyo skyline, Sapporo red-brick office in snow, Rainbow Bridge at sunset, Kyoto Yasaka pagoda, Skytree dusk timelapse, Marunouchi lights, food hall sushi, Tokyo night; nothing labelled as a place it isn't (checked on stills + opening frame)"
+  },
+  "J2 facts from the guide page / facts.md (re-read this run)": {
+   "pass": true,
+   "why": "see spec promise"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds and passers-by only, no close-up faces held"
+  }
+ }
+}

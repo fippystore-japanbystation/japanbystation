@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-january-passport-saves-3000",
+ "spec": "reel/specs/tokyo-january-passport-saves-3000.json",
+ "video": "reel/out/tokyo-january-passport-saves-3000.mp4",
+ "why_in_set": "22 Dec ~10:15 MYT: Tokyo in January: Asakusa kabuki passport discount ¥7,000 vs ¥10,000 + sumo official resale only",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Asakusa Public Hall, Senso-ji at night, Senso-ji gate/pagoda, Asakusa street, Kokugikan Jan tournament, Kokugikan banners, Tokyo Station, Senso-ji crowd, Marunouchi lights; nothing labelled as a place it isn't (checked on stills + opening frame)"
+  },
+  "J2 facts from the guide page / facts.md (re-read this run)": {
+   "pass": true,
+   "why": "see spec promise"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds and passers-by only, no close-up faces held"
+  }
+ }
+}
