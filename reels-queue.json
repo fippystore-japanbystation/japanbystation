@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:16:42.845107+00:00",
+ "updated": "2026-12-22T13:17:40.077042+00:00",
  "items": [
   {
    "slug": "shop-free-guide-1",
@@ -1262,14 +1262,6 @@
    "test": "direct"
   },
   {
-   "slug": "japan-winter-dark-by-430",
-   "keyword": "TOKYODAYS",
-   "video_url": "https://media.japanbystation-web.pages.dev/japan-winter-dark-by-430.mp4",
-   "cover_url": "https://japanbystation.com/covers/japan-winter-dark-by-430.jpg",
-   "caption": "Winter in Japan? It's dark by 4:30 pm 🌇❄️\nJapan this winter\n\n1️⃣ The sun sets early\nIn mid-December the sun sets at about 16:00 in Sapporo, 16:29 in Tokyo and around 16:45 in Kyoto. In Sapporo that's only about 9 hours of daylight.\n\n2️⃣ Outdoors first, indoors after 4\nDo temples, gardens and viewpoints before lunch, while the light is good. After dark in Tokyo: the gold tree lights on Marunouchi Naka-dori (16:00–23:00, free, until 14 February) and Tokyo National Museum, open until 20:00 on Fridays and Saturdays.\n\n📤 Send this to whoever's planning your days.\n💬 Comment DM and we'll send our 3, 5 and 7-day Tokyo winter plans, built around the early sunset.\n\n🎥📷 Video clips: Pexels.\n\n#JapanTravel #JapanWinter #Tokyo #Sapporo #Kyoto",
-   "v3": true
-  },
-  {
    "slug": "osaka-3-markets-instead-of-kuromon-v2",
    "keyword": "MARKET",
    "video_url": "https://media.japanbystation-web.pages.dev/osaka-3-markets-instead-of-kuromon-v2.mp4",
@@ -1278,13 +1270,12 @@
    "v3": true
   },
   {
-   "slug": "mt-fuji-tour-winter-skip-5th-station",
-   "keyword": "FUJITOUR",
-   "video_url": "https://media.japanbystation-web.pages.dev/mt-fuji-tour-winter-skip-5th-station.mp4",
-   "cover_url": "https://japanbystation.com/covers/mt-fuji-tour-winter-skip-5th-station.jpg",
-   "caption": "Winter Fuji tour? Skip the 5th Station 🗻❄️\nTokyo day trips\n\n1️⃣ Skip the tours sold on the 5th Station\nIn winter the road up the mountain can close in bad weather and most shops up there close for the season (Yamanashi tourism). The tour's own small print then swaps the stop for a shrine at the foot of the mountain. The classic day (the red pagoda with Fuji behind, the spring ponds, Lake Kawaguchi) doesn't need that road. Tours start from about US$53; pick the English-speaking guide option.\n\n2️⃣ Fuji + Hakone in one day? Check your date\nFrom 12 January to 26 February 2027 the Hakone ropeway section closes for maintenance and replacement buses run about every 15 minutes (they get crowded). Before 12 January the day runs as listed.\n\nGood to know: if the forecast is grey, use the free cancellation (24 hours before) and move the day.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Fuji winter tours compared (what each one really feels like, the meeting points, and the one we'd book).\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#MtFuji #Tokyo #Hakone #JapanWinter #FujiDayTrip",
-   "v3": true,
-   "format": "daytrip"
+   "slug": "tokyo-day-trip-nikko-or-hakone-winter",
+   "keyword": "TOKYOTRIPS",
+   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-day-trip-nikko-or-hakone-winter.mp4",
+   "cover_url": "https://japanbystation.com/covers/tokyo-day-trip-nikko-or-hakone-winter.jpg",
+   "caption": "Nikko or Hakone? Winter changes the answer 🗻❄️\nTokyo day trips\n\n1️⃣ Hakone: go on your own\nThe Hakone Ropeway closes in sections for maintenance this winter, with replacement buses: Owakudani–Sounzan until 24 December, Togendai–Owakudani from 12 January to 26 February. A coach tour just follows its plan; on your own you ride the half that's running and turn the loop around. The 2-day Hakone Freepass from Shinjuku is ¥7,100 and covers the trains, the ropeway (or its bus), the boat and the buses.\n\n2️⃣ Nikko: take the tour\nIn winter the autumn crowds are gone and snow sits on Toshogu's carved, gold-and-red buildings. Tours start from about US$48, with the shrine ticket extra (bring cash). From January they run on Tuesdays, Thursdays and Saturdays only, and Toshogu closes at 16:00 in winter, so the morning is the time to be there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Tokyo winter day trips (snow monkeys, Fuji, Nikko, Hakone) with dates and what to book.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Charlie fong (CC BY-SA 4.0), Ka23 13 (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0), Stephen Colebourne (CC BY 2.0), Sergio Perez (CC BY 2.5), Jpatokal (CC BY-SA 4.0), Jordy Meow (CC BY-SA 3.0).\n\n#Nikko #Hakone #TokyoDayTrip #JapanWinter #JapanTravel",
+   "v3": true
   },
   {
    "slug": "kyoto-station-gifts-go-on-a-saturday",
@@ -1300,6 +1291,31 @@
    "video_url": "https://media.japanbystation-web.pages.dev/osaka-sumo-show-before-march.mp4",
    "cover_url": "https://japanbystation.com/covers/osaka-sumo-show-before-march.jpg",
    "caption": "Sumo in Osaka? No tournament until March 🤼‍♂️🗼\nOsaka this winter\n\n1️⃣ Book the sumo show in Shinsekai\nOsaka's official tournament only happens in March. The rest of the year, the sumo show near Tsutenkaku Tower is how you see it up close: full bouts between former sumo wrestlers, with a host explaining the techniques in English. Snacks and one drink are included.\n\n2️⃣ You can step into the ring\nKids and adults can try a friendly match, throw the purifying salt and take photos with the wrestlers. It works in any weather, and Shinsekai's kushikatsu places are around the corner for dinner.\n\n📤 Send this to whoever you're going with.\n💬 3 more winter things to book in our full Osaka guide (a snow day with a hot spring after, a food night, pounding your own mochi). Comment DM and we'll send it.\n\n📷 Photos via Wikimedia Commons: FourTildes (CC BY-SA 3.0), Richard Giles (CC BY-SA 2.0), tjabeljan (CC BY 2.0), RuinDig/Yuki Uchida (CC BY 4.0); sumo photos are from tournaments and practice, not the show. 🎥 Video clips: Pexels.\n\n#Osaka #Sumo #Shinsekai #OsakaTravel #JapanWinter",
+   "v3": true
+  },
+  {
+   "slug": "mt-fuji-tour-winter-skip-5th-station",
+   "keyword": "FUJITOUR",
+   "video_url": "https://media.japanbystation-web.pages.dev/mt-fuji-tour-winter-skip-5th-station.mp4",
+   "cover_url": "https://japanbystation.com/covers/mt-fuji-tour-winter-skip-5th-station.jpg",
+   "caption": "Winter Fuji tour? Skip the 5th Station 🗻❄️\nTokyo day trips\n\n1️⃣ Skip the tours sold on the 5th Station\nIn winter the road up the mountain can close in bad weather and most shops up there close for the season (Yamanashi tourism). The tour's own small print then swaps the stop for a shrine at the foot of the mountain. The classic day (the red pagoda with Fuji behind, the spring ponds, Lake Kawaguchi) doesn't need that road. Tours start from about US$53; pick the English-speaking guide option.\n\n2️⃣ Fuji + Hakone in one day? Check your date\nFrom 12 January to 26 February 2027 the Hakone ropeway section closes for maintenance and replacement buses run about every 15 minutes (they get crowded). Before 12 January the day runs as listed.\n\nGood to know: if the forecast is grey, use the free cancellation (24 hours before) and move the day.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Fuji winter tours compared (what each one really feels like, the meeting points, and the one we'd book).\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#MtFuji #Tokyo #Hakone #JapanWinter #FujiDayTrip",
+   "v3": true,
+   "format": "daytrip"
+  },
+  {
+   "slug": "japan-winter-dark-by-430",
+   "keyword": "TOKYODAYS",
+   "video_url": "https://media.japanbystation-web.pages.dev/japan-winter-dark-by-430.mp4",
+   "cover_url": "https://japanbystation.com/covers/japan-winter-dark-by-430.jpg",
+   "caption": "Winter in Japan? It's dark by 4:30 pm 🌇❄️\nJapan this winter\n\n1️⃣ The sun sets early\nIn mid-December the sun sets at about 16:00 in Sapporo, 16:29 in Tokyo and around 16:45 in Kyoto. In Sapporo that's only about 9 hours of daylight.\n\n2️⃣ Outdoors first, indoors after 4\nDo temples, gardens and viewpoints before lunch, while the light is good. After dark in Tokyo: the gold tree lights on Marunouchi Naka-dori (16:00–23:00, free, until 14 February) and Tokyo National Museum, open until 20:00 on Fridays and Saturdays.\n\n📤 Send this to whoever's planning your days.\n💬 Comment DM and we'll send our 3, 5 and 7-day Tokyo winter plans, built around the early sunset.\n\n🎥📷 Video clips: Pexels.\n\n#JapanTravel #JapanWinter #Tokyo #Sapporo #Kyoto",
+   "v3": true
+  },
+  {
+   "slug": "osaka-food-halls-start-with-the-187-yen-one",
+   "keyword": "SHOPPING",
+   "video_url": "https://media.japanbystation-web.pages.dev/osaka-food-halls-start-with-the-187-yen-one.mp4",
+   "cover_url": "https://japanbystation.com/covers/osaka-food-halls-start-with-the-187-yen-one.jpg",
+   "caption": "Osaka food hall? Start with the ¥187 one 🦑🍰\nOsaka food\n\n1️⃣ Hanshin Umeda: eat it standing\nHanshin's ikayaki is squid pressed into a thin pancake between hot plates: ¥187, sold at this counter since 1957, around 10,000 on busy days. Eat it in the B1 Snack Park, a standing food court open 10:00–22:00 (last order 21:30).\n\n2️⃣ Hankyu Umeda: come on a Wednesday\nThree minutes' walk away. Hankyu's B1 sweets corners change every Wednesday and run to the following Tuesday. For an easy dinner, buy two or three deli items (in December: a lotus-root croquette for ¥108) and take them back to your hotel.\n\n⚠️ New Year: both food floors close at 18:00 on 31 December and stay closed on 1 and 2 January.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 経済特区 (CC BY-SA 4.0), Tokumeigakarinoaoshima (CC BY-SA 4.0), Kanchi1979 (CC BY-SA 4.0), Ogiyoshisan (public domain).\n\n#Osaka #OsakaFood #Umeda #JapanShopping #JapanTravel",
    "v3": true
   },
   {
@@ -1321,25 +1337,12 @@
    "v3": true
   },
   {
-   "slug": "tokyo-day-trip-nikko-or-hakone-winter",
-   "keyword": "TOKYOTRIPS",
-   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-day-trip-nikko-or-hakone-winter.mp4",
-   "cover_url": "https://japanbystation.com/covers/tokyo-day-trip-nikko-or-hakone-winter.jpg",
-   "caption": "Nikko or Hakone? Winter changes the answer 🗻❄️\nTokyo day trips\n\n1️⃣ Hakone: go on your own\nThe Hakone Ropeway closes in sections for maintenance this winter, with replacement buses: Owakudani–Sounzan until 24 December, Togendai–Owakudani from 12 January to 26 February. A coach tour just follows its plan; on your own you ride the half that's running and turn the loop around. The 2-day Hakone Freepass from Shinjuku is ¥7,100 and covers the trains, the ropeway (or its bus), the boat and the buses.\n\n2️⃣ Nikko: take the tour\nIn winter the autumn crowds are gone and snow sits on Toshogu's carved, gold-and-red buildings. Tours start from about US$48, with the shrine ticket extra (bring cash). From January they run on Tuesdays, Thursdays and Saturdays only, and Toshogu closes at 16:00 in winter, so the morning is the time to be there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Tokyo winter day trips (snow monkeys, Fuji, Nikko, Hakone) with dates and what to book.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Charlie fong (CC BY-SA 4.0), Ka23 13 (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0), Stephen Colebourne (CC BY 2.0), Sergio Perez (CC BY 2.5), Jpatokal (CC BY-SA 4.0), Jordy Meow (CC BY-SA 3.0).\n\n#Nikko #Hakone #TokyoDayTrip #JapanWinter #JapanTravel"
-  },
-  {
-   "slug": "osaka-food-halls-start-with-the-187-yen-one",
-   "keyword": "SHOPPING",
-   "video_url": "https://media.japanbystation-web.pages.dev/osaka-food-halls-start-with-the-187-yen-one.mp4",
-   "cover_url": "https://japanbystation.com/covers/osaka-food-halls-start-with-the-187-yen-one.jpg",
-   "caption": "Osaka food hall? Start with the ¥187 one 🦑🍰\nOsaka food\n\n1️⃣ Hanshin Umeda: eat it standing\nHanshin's ikayaki is squid pressed into a thin pancake between hot plates: ¥187, sold at this counter since 1957, around 10,000 on busy days. Eat it in the B1 Snack Park, a standing food court open 10:00–22:00 (last order 21:30).\n\n2️⃣ Hankyu Umeda: come on a Wednesday\nThree minutes' walk away. Hankyu's B1 sweets corners change every Wednesday and run to the following Tuesday. For an easy dinner, buy two or three deli items (in December: a lotus-root croquette for ¥108) and take them back to your hotel.\n\n⚠️ New Year: both food floors close at 18:00 on 31 December and stay closed on 1 and 2 January.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 経済特区 (CC BY-SA 4.0), Tokumeigakarinoaoshima (CC BY-SA 4.0), Kanchi1979 (CC BY-SA 4.0), Ogiyoshisan (public domain).\n\n#Osaka #OsakaFood #Umeda #JapanShopping #JapanTravel"
-  },
-  {
    "slug": "sapporo-beer-museum-v2",
    "keyword": "BEER",
    "video_url": "https://media.japanbystation-web.pages.dev/sapporo-beer-museum-v2.mp4",
    "cover_url": "https://japanbystation.com/covers/sapporo-beer-museum-v2.jpg",
-   "caption": "Sapporo Beer Museum? Order the ¥450 one 🍺❄️\nHokkaido this winter\n\n1️⃣ Drink what you can't get at home\nSapporo Classic is sold only in Hokkaido. In the museum's tasting hall it's ¥450 a glass (Black Label too), or try a 3-beer set for ¥1,200. Tasting is up to 30 minutes, and you must be 20 or older to drink.\n\n2️⃣ The museum isn't free anymore\nSince 1 July 2026, entry is ¥1,000 (ages 13–19 ¥500, under 13 free), with an audio guide in 5 languages including English. The guided tour is ¥2,000, about 55 minutes, with two beers.\n\n📤 Send this to whoever you're drinking with.\n💬 Comment DM and we'll send the bus from Sapporo Station, how to book the tour, and the all-you-can-eat lamb dinner next door (closed 31 December).\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Adam Jones (CC BY-SA 2.0), Sgroey (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), Choi2451 (CC BY-SA 3.0), Douglas Perkins (CC0).\n\n#Sapporo #Hokkaido #SapporoBeer #JapanWinter #HokkaidoTravel"
+   "caption": "Sapporo Beer Museum? Order the ¥450 one 🍺❄️\nHokkaido this winter\n\n1️⃣ Drink what you can't get at home\nSapporo Classic is sold only in Hokkaido. In the museum's tasting hall it's ¥450 a glass (Black Label too), or try a 3-beer set for ¥1,200. Tasting is up to 30 minutes, and you must be 20 or older to drink.\n\n2️⃣ The museum isn't free anymore\nSince 1 July 2026, entry is ¥1,000 (ages 13–19 ¥500, under 13 free), with an audio guide in 5 languages including English. The guided tour is ¥2,000, about 55 minutes, with two beers.\n\n📤 Send this to whoever you're drinking with.\n💬 Comment DM and we'll send the bus from Sapporo Station, how to book the tour, and the all-you-can-eat lamb dinner next door (closed 31 December).\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Adam Jones (CC BY-SA 2.0), Sgroey (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), Choi2451 (CC BY-SA 3.0), Douglas Perkins (CC0).\n\n#Sapporo #Hokkaido #SapporoBeer #JapanWinter #HokkaidoTravel",
+   "v3": true
   }
  ],
  "archive": [
