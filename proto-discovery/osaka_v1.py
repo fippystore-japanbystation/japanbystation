@@ -373,6 +373,43 @@ add("todaiji-kasuga", "Todai-ji Great Buddha and Kasuga Taisha", "sight", "Nara"
     av=A(hours="Daibutsuden 8:00–17:00 (winter)", price="Daibutsuden ¥800 (cash)", status="verified", checked="2026-12-16", src=TD, note="Isuien is closed 25 Dec – 8 Jan and Kasuga's inner shrine 20 Dec – 7 Jan; Todai-ji and Kasuga's main area stay open."),
     q="東大寺大仏殿", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Daibutsu-den_in_Todaiji_Nara01bs3200.jpg/1280px-Daibutsu-den_in_Todaiji_Nara01bs3200.jpg", "Photo: 663highland, CC BY 2.5, via Wikimedia Commons"))
 
+# 22 Dec 2026 (daily Discover task, winter focus: 4 Osaka)
+DT = "namba-station-exit-for-dotonbori"
+add("tombori-cruise", "Tombori River Cruise (Dotonbori canal boat)", "experience", "Namba", DT,
+    "Twenty minutes on the Dotonbori canal under nine bridges, with a guide, leaving every half hour from 11:00 to 21:00; 3 minutes from Namba Exit 14.",
+    "The Tombori River Cruise is the slow way to see Dotonbori: a small boat with a guide glides about 20 minutes along the canal, under nine bridges, past the neon signs you'd otherwise only see from the crowded bridge. It leaves from Tazaemon Bridge, below the Don Quijote store, on the hour and half hour. Ride it as the signs come on, then walk a block south to Hozenji, the lantern-lit temple lane with its moss-covered Fudo statue.",
+    "20 min (1–2 hours with Hozenji)", ["experience", "night", "photo", "kids", "boat"], al=["Tombori River Cruise", "Tombori cruise", "Dotonbori river cruise", "Dotonbori boat", "Tazaemon Bridge", "Hozenji"],
+    hl=["About 20 minutes under nine bridges, with a guide", "Every 30 min, 11:00–21:00, from Tazaemon Bridge (below Don Quijote)", "Adults ¥2,000, students ¥1,000, primary-school children ¥500", "No boats 29 Dec 2026 – 3 Jan 2027; heavy rain or wind can stop them", "Osaka Metro Namba Exit 14, about 3 min on foot"],
+    av=A("experience", closed=[["2026-12-29", "2027-01-03"]], hours="11:00–21:00, every 30 min", price="¥2,000 (students ¥1,000, children ¥500)", status="verified", checked="2026-12-17", src=DT, note="Heavy rain or strong wind can stop the boats."),
+    q="太左衛門橋", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Dotonbori_river_cruise.JPG/1280px-Dotonbori_river_cruise.JPG", "hero:osaka-amazing-pass-worth-it"))
+KY2 = "koyasan-day-trip-or-temple-stay"
+add("koyasan", "Koyasan (Okunoin and a temple night)", "sight", "Koyasan", KY2,
+    "A monastery town on a mountain two hours from Namba: walk Okunoin's cedar-and-lantern cemetery, then sleep in a temple, eat the monks' vegetarian dinner and join the 7:00 morning service.",
+    "Koyasan is a town of temples on a mountain in Wakayama, about two hours from Namba by train and cable car. The walk everyone remembers is Okunoin: a path through tall cedars and old graves to the Torodo, the hall of lanterns in front of Kobo Daishi's mausoleum. A day trip covers it and the big halls, Kongobuji and the red Konpon Daito pagoda, in daylight. Stay one night in a temple and you add what day-trippers never see: a shojin vegetarian dinner at 17:30, Okunoin after dark and the 7:00 morning service.",
+    "Full day or 1 night", ["temple", "daytrip", "culture", "winter", "quiet", "photo", "beyond"], al=["Koyasan", "Mount Koya", "Mt Koya", "Koya-san", "Okunoin", "Kongobuji", "Konpon Daito", "Danjo Garan", "temple stay", "shukubo", "Ekoin"],
+    t=120, tt="Nankai Namba 07:14 → Hashimoto → Gokurakubashi → cable car → Koyasan 09:14 (¥1,430), then a bus into town",
+    hl=["About 2 hours from Namba, ¥1,430 each way; last cable car down 20:45", "World Heritage ticket from Namba ¥3,980: return train, 2 days of Koyasan buses, hall discounts", "Kongobuji ¥1,000, Kondo and Konpon Daito ¥500 each, last entry 16:30; Okunoin Torodo 6:00–17:00", "Temple night: dinner 17:30, morning service 7:00 (Ekoin), two adults from about ¥26,400 with meals", "Cold up there in winter; snow can cut the Limited Express Koya"],
+    av=A(hours="Halls 8:30–17:00 (last entry 16:30) · Okunoin Torodo 6:00–17:00", price="Kongobuji ¥1,000", status="verified", checked="2026-12-11", src=KY2, note="Kongobuji runs a special hall schedule 26 Dec 2026 – 4 Jan 2027; the Torodo also opens 0:00–about 2:00 on 1 January."),
+    q="金剛峯寺", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Koyasan-Okunoin-sando.jpg/1280px-Koyasan-Okunoin-sando.jpg", "hero:koyasan-day-trip-or-temple-stay"))
+WK = "wakayama-castle-and-kuroshio-market-without-a-car"
+add("wakayama-castle", "Wakayama Castle and Kuroshio Market tuna show", "town", "Wakayama", WK,
+    "A day out of Namba: watch a whole tuna cut up at Kuroshio Market at 12:30 and eat the otoro straight after, then climb Wakayama Castle in the afternoon light.",
+    "Wakayama is an hour south of Namba on the Nankai line, and one hourly bus ties its two big sights together. Kuroshio Market is a big tuna-themed hall by the sea, where a whole tuna is cut up in front of you at 12:30 and 15:00, and a ¥1,200 set of otoro and chutoro from that very fish is sold straight after the show. Then ride back to Wakayama Castle, a white keep on a wooded hill, with a covered sloping bridge across the moat and a free garden below.",
+    "Full day", ["daytrip", "history", "food", "kids", "photo"], al=["Wakayama Castle", "Wakayama-jo", "Kuroshio Market", "Kuroshio Ichiba", "Marina City", "Ohashi Roka", "Momijidani Garden", "Wakayama"],
+    t=59, tt="Nankai limited express Southern Namba 09:10 → Wakayamashi 10:09 (¥970); back 17:30 → Namba 18:29; bus 42 hourly between the castle and the market (about 45 min)",
+    hl=["Tuna-cutting show daily 12:30 and 15:00 (plus 11:00 weekends and holidays); otoro + chutoro set ¥1,200 right after", "Castle keep ¥410 (children ¥200, free on Saturdays), 9:00–17:30, last entry 17:00", "Ohashi Roka bridge and West Garden free, 9:00–17:00", "Keep closed 29–31 Dec; Kuroshio's year-end Big Fish Market 28 Dec – 3 Jan", "Bus 42 is hourly: market first, then the 13:56 bus back to the castle"],
+    av=A(closed=[["2026-12-29", "2026-12-31"]], hours="Keep 9:00–17:30 (last entry 17:00) · market 10:00–17:00", price="Keep ¥410", status="verified", checked="2026-12-10", src=WK, note="Closing dates shown are the castle keep's; Kuroshio Market's hours vary by season."),
+    q="和歌山城", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Wakayama_Castle%2C_Tenshu_and_Ohashi-rouka.jpg/1280px-Wakayama_Castle%2C_Tenshu_and_Ohashi-rouka.jpg", "hero:wakayama-castle-and-kuroshio-market-without-a-car"))
+OM = "omihachiman-canal-boat-half-day"
+add("omihachiman-boat", "Omihachiman canal boat (Hachiman-bori)", "experience", "Omihachiman", OM,
+    "A 30-minute boat between white-walled merchant storehouses on an old canal, then an Omi beef lunch: a quiet half day 35 minutes from Kyoto.",
+    "Omihachiman is an old merchant town by Lake Biwa, and its canal, the Hachiman-bori, is lined with stone banks and white-walled storehouses. A boat takes you about 30 minutes along it, and the boatman points out the round stones on the banks, old pickling stones reused when locals saved the canal from being filled in. Afterwards walk Shinmachi-dori's row of merchant houses and have Omi beef for lunch. In winter the canal boat runs every day; most of the longer reed-bed boats don't.",
+    "Half day", ["experience", "daytrip", "boat", "history", "quiet", "photo", "beyond"], al=["Omihachiman", "Omi-Hachiman", "Hachiman-bori", "Hachimanbori", "Shinmachi-dori", "Himure Hachimangu", "suigo boat", "Lake Biwa"],
+    t=74, tt="JR Osaka 09:06 → Omihachiman 10:20 (change at Yasu, ¥1,520); from Kyoto direct 35 min (¥680); then bus about 8 min from the north exit, stand 6",
+    hl=["Wa-den canal boat about 30 min, ¥1,500 (children ¥1,000), 10:00–16:00 every day; 2+ people without booking", "Hand-rowed Shinmachihama boat ¥1,300, booking only; Jan–Feb Fri–Sun", "Reed-bed suigo boats in winter: Biwako Kanko only, 10:30 and 13:30, ¥2,200", "Kubotaya Omi beef set from ¥2,700, closed Thursdays", "Boats stop in heavy rain or strong wind: the canal path is free"],
+    av=A("experience", hours="Wa-den boat 10:00–16:00", price="¥1,500", status="verified", checked="2026-12-10", src=OM, note="Every boat here can be cancelled in heavy rain or strong wind."),
+    q="八幡堀", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Hachiman-bori_Canal_ac_%286%29.jpg/1280px-Hachiman-bori_Canal_ac_%286%29.jpg", "hero:omihachiman-canal-boat-half-day"))
+
 # stations (no opening info)
 # 22 Dec 2026 (website producer, DISCOVER FIRST: kinosaki-onsen-from-osaka-winter-crab)
 KN = "kinosaki-onsen-from-osaka-winter-crab"

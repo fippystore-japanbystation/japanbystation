@@ -578,6 +578,10 @@ function parseQ(q) {
   if (/(food|eat|market|seafood|breakfast|ramen|lamb|sushi|dinner|lunch|sweets|cafe|coffee)/.test(l)) { c.cond.push(["food", "Food"]); c.it.add("food") }
   if (/\bbreakfast\b/.test(l)) c.breakfast = true;
   if (/\bfree\b/.test(l)) c.cond.push(["free", "Free"]);
+  /* audit 20 Dec (3): hard requirements are never met by loose matches */
+  if (/\bprivate\b/.test(l)) c.cond.push(["private", "Private"]);
+  if (/tattoo/.test(l)) c.cond.push(["tattoo", "Tattoo-friendly"]);
+  if (/\b(at night|after dark|night ?views?|nightlife)\b/.test(l)) c.cond.push(["night", "At night"]);
   if (c.cond.some(x => ["kids", "onsen", "snowplay", "free"].includes(x[0]))) c.it.add("activity");
   if (c.place && !c.it.has("transport") && !c.it.has("stay")) c.it.add("place");
   return c;
@@ -655,6 +659,7 @@ function foodAnswer(f, R) {
   if (unk.length && !f.date) h += `<p class="note">${unk.length} other place${unk.length > 1 ? "s" : ""} in our guides might fit but our guide doesn't state ${esc(crit.filter(c => unk.some(p => c[1](p) === null)).map(c => c[0]).join(" / "))}, so they're left out.</p>`;
   return h;
 }
+function hardTxt(p, re) { return re.test([p.n, p.why, p.intro || "", (p.hl || []).join(" "), p.av ? (p.av.rnote || "") + " " + (p.av.note || "") : ""].join(" ")) }
 function search() {
   const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); { const qb = q.toLowerCase().replace(/^discover\s+/, "").replace(/[^a-z ]/g, "").trim(); if (REGIONS[qb]) { location.hash = "#/r/" + qb; return } }  /* audit 20 Dec: a bare region name opens the region, not a station */ let c = parseQ(q); if (c.region && REGIONS[c.region.toLowerCase()] && c.region.toLowerCase() !== RGN) { setRegion(c.region.toLowerCase()); c = parseQ(q) } const qsr = qs();
   const STOP = ["the", "to", "in", "a", "an", "of", "and", "for", "from", "with", "what", "where", "how", "can", "do", "is", "my", "without", "no", "car", "day", "days", "trip", "near", "best", "things", "worth", "it", "get", "stay", "go", "station"];
@@ -682,7 +687,7 @@ function search() {
   const gOut = c.region ? Object.entries(D.guides).filter(([s, g]) => !inReg(s, g)).map(([s, g]) => [s, g, gscore(s, g)]).filter(x => x[2] >= 8).sort((a, b) => b[2] - a[2]) : [];
   const gBlock = (skip = 0, title) => gIn.length > skip ? `<div class="grp">${title || "Guides" + (c.region ? " for " + c.region : "")} (${gIn.length - skip})</div><div class="glist">${gIn.slice(skip, skip + 6).map(([s]) => glink(s)).join("")}</div>${gIn.length > skip + 6 ? `<details class="all"><summary>Show ${gIn.length - skip - 6} more guides</summary><div class="glist">${gIn.slice(skip + 6, skip + 40).map(([s]) => glink(s)).join("")}</div></details>` : ""}` : "";
   // ---- places
-  const candBase = () => { let cand = D.places.filter(p => (!evInfo(p) || evInfo(p).st !== "past" || !p.av || p.av.kind !== "event")); for (const t of condTags) cand = cand.filter(p => t === "nocar" ? !p.car : t === "food" ? (p.ty === "food" || p.tags.includes("food")) : t === "rainy" ? (p.tags.includes("rainy") || p.tags.includes("indoor")) : (p.tags.includes(t) || p.ty === t)); if (c.breakfast) cand = cand.filter(p => p.tags.includes("breakfast") || /\b([5-7]:\d\d|from about 7:00)/.test((p.av && p.av.hours || "") + " " + p.why)); return cand.filter(p => !["station"].includes(p.kind) && (it.has("stay") || p.kind !== "stay")) };
+  const candBase = () => { let cand = D.places.filter(p => (!evInfo(p) || evInfo(p).st !== "past" || !p.av || p.av.kind !== "event")); for (const t of condTags) cand = cand.filter(p => t === "nocar" ? !p.car : t === "food" ? (p.ty === "food" || p.tags.includes("food")) : t === "rainy" ? (p.tags.includes("rainy") || p.tags.includes("indoor")) : t === "private" ? hardTxt(p, /\bprivate\b/i) : t === "tattoo" ? hardTxt(p, /tattoos? (are )?(ok|allowed|welcome|friendly)|tattoo[- ]friendly/i) : (p.tags.includes(t) || p.ty === t)); if (c.breakfast) cand = cand.filter(p => p.tags.includes("breakfast") || /\b([5-7]:\d\d|from about 7:00)/.test((p.av && p.av.hours || "") + " " + p.why)); return cand.filter(p => !["station"].includes(p.kind) && (it.has("stay") || p.kind !== "stay")) };
   const sub = (p, from) => { if (from) { const t = timeFrom(p, from); const sn = cityName(from); return (t ? fmtMin(t[0]) + " from " + sn : (p.ll ? fmtKm(km(startLL(from), p.ll)) + " from " + sn + " · time not checked" : "location being verified")) + " · " + p.v } return p.area + " · " + (TYNAME[p.ty] || "") + " · " + p.v };
   const avOrder = p => (R ? { on: 0, part: 8, unv: 15, off: 60 }[avail(p, R)] || 0 : 0);
   let body = ""; const fq = c.route ? null : foodQ(q);
@@ -733,6 +738,8 @@ function search() {
     let title = from ? (it.has("daytrip") ? `Day trips from ${cityName(from)}` : `From ${cityName(from)}`) : c.area ? (condTags.includes("food") ? "Food in " : "Places in and around ") + c.area : "Recommended places";
     const note = from ? (from === RC.hub ? "Checked one-way times from " + RC.city + "." : `Times only where our guides give them from ${cityName(from)}; the rest by straight-line distance.`) : "";
     if (it.has("daytrip") && COL("daytrip")) body += `<div class="grp">Collection</div>${row(tile(COL("daytrip")), "tiles")}` + gBlock(0, "Day-trip guides");
+    if (!pls.length && !fx.length && c.cond.length) { const rel = D.places.filter(p => p.kind !== "station" && p.kind !== "stay" && p.ty !== "food").map(p => [p, sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) + 3 * c.cond.length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 6).map(x => x[0]);
+      body += `<div class="notice">${SV(IC.warn, 16)} <span>We haven't checked any place for <b>${esc(c.cond.map(x => x[1]).join(" + "))}</b>${c.area ? " in " + esc(c.area) : ""} yet, so nothing is shown as a match.</span></div>` + (rel.length ? `<div class="grp">Related</div><p class="note">Not checked for that requirement.</p>${rel.map(p => lrow(p, sub(p, from), R)).join("")}` : "") }
     if (pls.length) body += `<div class="grp">${esc(title)} (${pls.length})</div>${note ? `<p class="note">${esc(note)}</p>` : ""}${pls.slice(0, 8).map(p => lrow(p, sub(p, from), R)).join("")}${pls.length > 8 ? `<details class="all"><summary>${pls.length - 8} more</summary>${pls.slice(8).map(p => lrow(p, sub(p, from), R)).join("")}</details>` : ""}`;
     if (fx.length) body += `<div class="grp">Food and drink experiences (${fx.length})</div>${fx.map(p => lrow(p, sub(p, from), R)).join("")}`;
     const cls = COLS.filter(x => !x.reel).map(x => [x, condTags.filter(t => ({ nocar: "nocar", kids: "kids", onsen: "relax", food: "eat", snowplay: "snow-no-ski" })[t] === x.id).length * 6 + (it.has("daytrip") && !from && ["nocar", "oneday"].includes(x.id) ? 6 : 0)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
@@ -1256,6 +1263,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=19").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=20").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

@@ -403,6 +403,44 @@ add("ginzan-onsen", "Ginzan Onsen and the Zao snow monsters", "onsen", "Yamagata
     av=A("experience", reserve="required", rnote="Book the 2-day tour ahead.", status="partial", checked="2026-12-07", src=GZ, note="Tour details from Klook, checked 6–7 Dec 2026."),
     q="Ginzan Onsen Obanazawa", img=("https://images.pexels.com/photos/31046945/pexels-photo-31046945.jpeg?auto=compress&cs=tinysrgb&w=900", "hero:tokyo-winter-unique-things-to-book"))
 
+# 22 Dec 2026 (daily Discover task, winter focus: 4 Tokyo)
+AT = "atami-lunch-stop-tokyo-to-kyoto"
+add("atami", "Atami: fish lunch, hot-spring footbath and the sea", "onsen", "Atami", AT,
+    "A seaside hot-spring town 45 minutes from Tokyo by Kodama: a dried-fish lunch, warm feet in the free footbath by the station, and in January the earliest cherry blossom near Tokyo.",
+    "Atami is a hot-spring town on the sea, built on steep slopes, about 45 minutes from Tokyo on the Kodama. Right outside the station, a covered shopping street leads to fish rice bowls and grilled himono (dried fish) set meals, and Ieyasu-no-yu, a free footbath of real hot-spring water, sits in the station plaza. The beach is 15 minutes downhill; walk down, take a taxi back up. In January and early February, Atami's early cherry trees flower along the Itokawa river, lit up in the evening.",
+    "Half day", ["onsen", "daytrip", "food", "winter", "relax", "free", "beyond"], al=["Atami", "Atami Station", "Ieyasu-no-yu", "Atami Sun Beach", "Itokawa", "Atami-zakura", "Atami sakura"],
+    t=45, tt="Kodama Tokyo → Atami about 45 min (a few Hikari 36 min), ¥3,740 unreserved; Nozomi trains don't stop",
+    hl=["Ieyasu-no-yu footbath: free, 9:00–16:00, towels ¥100 from a machine", "JR baggage storage inside the gates 10:00–18:30, ¥500–2,000 a bag, cashless only", "Fish bowl of the day ¥2,310 at Kome to Sakana, 5 min from the station, open every day", "Sun Beach 15 min downhill: walk down, taxi back", "Atami-zakura on the Itokawa: 9 Jan – 7 Feb 2027, lit 17:00–23:00, about 15 min from the station"],
+    av=A(hours="Footbath 9:00–16:00", price="Footbath free", status="verified", checked="2026-12-08", src=AT, note="Itokawa cherry dates from our Kawazu guide (Atami City), checked 14 December 2026.",
+         events=[E("Atami-zakura festival on the Itokawa (lit 17:00–23:00)", "2027-01-09", "2027-02-07")]),
+    q="家康の湯", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Atami_Iyeyasu_hot_spring.jpg/1280px-Atami_Iyeyasu_hot_spring.jpg", "Photo: Drivephotographer, CC0, via Wikimedia Commons"))
+HDY = "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba"
+add("rainbow-bridge-walk", "Rainbow Bridge walk to Odaiba", "views", "Odaiba", HDY,
+    "Walk the free Rainbow Promenade over Tokyo Bay, about 1.7 km and half an hour, then watch the city light up from Odaiba's waterfront.",
+    "The Rainbow Bridge has a free walkway, the Rainbow Promenade, about 1.7 km across Tokyo Bay from the Shibaura side to Odaiba, with the harbour and the city skyline beside you. It takes 20 to 30 minutes on foot. In winter it shuts at 18:00, so cross in the afternoon, then stay on Odaiba's waterfront for the view back at the bridge after dark. The driverless Yurikamome train brings you home from Daiba in 15 minutes.",
+    "About 3 hours", ["views", "walk", "free", "night", "photo", "kids"], al=["Rainbow Bridge", "Rainbow Promenade", "Odaiba", "Daiba", "Yurikamome", "Odaiba waterfront", "Fuji TV"],
+    t=15, tt="Yurikamome Shimbashi → Daiba 15 min (¥325 IC); walkway start 5 min from Shibaura-futo Station on the same line",
+    hl=["Rainbow Promenade free, about 1.7 km, 20–30 min on foot", "Nov–Mar 10:00–18:00, last entry 17:30", "Closed on the 3rd Monday of the month (18 Jan 2027)", "Fuji TV's sphere observatory ¥800 with the character museum, 10:00–18:00, closed Mondays", "The life-size Unicorn Gundam was retired at the end of August 2026"],
+    av=A(hours="Walkway 10:00–18:00 (Nov–Mar, last entry 17:30)", price="Free", status="verified", checked="2026-12-07", src=HDY, note="The walkway closes on the 3rd Monday of each month."),
+    q="レインボーブリッジ", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg/1280px-Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg", "Photo: Syced, CC0, via Wikimedia Commons"))
+TJ2 = "tokyo-in-january-2027"
+add("edo-tokyo-museum", "Edo-Tokyo Museum", "sight", "Ryogoku", TJ2,
+    "Tokyo's own history museum, reopened in 2026: walk past models of old Edo streets full of tiny people and into a rebuilt kabuki theatre; ¥800, next to the sumo hall.",
+    "The Edo-Tokyo Museum tells the city's story from the days when it was Edo. You walk past big models of old Edo streets with hundreds of tiny people, and into a rebuilt kabuki theatre. It reopened on 31 March 2026 after four years of building work, sits 3 minutes from JR Ryogoku next to the sumo hall, and makes a good warm, indoor half day on a cold or wet one.",
+    "2 hours", ["museum", "history", "culture", "rainy", "indoor", "kids"], al=["Edo-Tokyo Museum", "Edo Tokyo Museum", "Edo-Tokyo Hakubutsukan"],
+    t=12, tt="JR Sobu Line Tokyo → Ryogoku 12 min (¥199, change at Akihabara)",
+    hl=["Adults ¥800", "9:30–17:30, Saturdays to 19:30; closed Mondays (open holiday Mondays)", "Closed 1 Jan; permanent floors free on 2–3 Jan 2027 (special exhibition still ticketed)", "Closed Tuesday 12 Jan 2027", "JR Ryogoku West Exit 3 min; Oedo Line Exit A3/A4 1 min"],
+    av=A(closed=[["2027-01-01", "2027-01-01"], ["2027-01-12", "2027-01-12"]], weekly=[[1, None, None]], hours="9:30–17:30 (Sat to 19:30)", price="¥800", status="verified", checked="2026-12-16", src=TJ2,
+         note="Year-end closing dates aren't in our guide.", events=[E("Permanent floors free", "2027-01-02", "2027-01-03")]),
+    q="江戸東京博物館")
+add("boroichi", "Setagaya Boroichi flea market", "event", "Setagaya", TJ2,
+    "A street market held since 1578: about 700 stalls of old kimono, tools, pottery and toys on 15–16 January, 22 minutes from Shibuya by a little tram.",
+    "Boroichi has been held in Setagaya since 1578. 'Boro' means rags: farmers once came for scraps of cloth to weave into their sandals. Today about 700 stalls line the street selling old kimono, tools, pottery, toys and plants, and up to 200,000 people come each day. Go at 9:00, before the crowd fills the whole street, bring coins and ¥1,000 notes, and ride the little Setagaya Line tram there.",
+    "2–3 hours", ["market", "culture", "shopping", "winter", "festival", "local"], al=["Boroichi", "Setagaya Boroichi", "Boro-ichi", "Setagaya flea market", "Kamimachi"], season="15–16 Jan 2027",
+    t=22, tt="Den-en-toshi Line Shibuya → Sangenjaya, then the Setagaya Line tram to Kamimachi: 22 min, ¥340",
+    hl=["15–16 January 2027, 9:00–20:00", "About 700 stalls; up to 200,000 people a day", "Kamimachi Station, then about 3 min on foot", "Go at 9:00: shoulder to shoulder from midday; some stalls pack up from about 18:00", "Cash in small notes; no eating while walking and no bins"],
+    av=A("event", open=[["2027-01-15", "2027-01-16"]], outside="closed", hours="9:00–20:00", price="Free entry", status="verified", checked="2026-12-16", src=TJ2), q="世田谷代官屋敷")
+
 for sid, n, area, g, why, al, q in [
     ("tokyo-station", "Tokyo Station", "Tokyo Station", "tokyo-station-which-exit", "Which exit to use, lockers and food: our Tokyo Station guide.", ["Tokyo Station", "Marunouchi", "Yaesu"], "東京駅"),
     ("shinjuku-station", "Shinjuku Station", "Shinjuku", "shinjuku-station-which-exit", "Which exit to use, lockers and food: our Shinjuku Station guide.", ["Shinjuku Station", "Shinjuku"], "新宿駅"),

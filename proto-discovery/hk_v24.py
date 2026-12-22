@@ -155,6 +155,16 @@ add("ishikari-snowshoe", "Ishikari coast snowshoe walk", "experience", "Ishikari
     hl=["Pick-up 9:00, a 20-minute stop at the Sato Suisan salmon factory, then nearly 3 hours guided on the coast (about 2 on snowshoes)", "Private tour for 2–6 people; English-, Chinese- or Japanese-speaking guide", "Snowshoes, transport and the onigiri picnic included", "Ages 6 and up, at least 110 cm tall; bad weather can cancel it", "The coast is especially cold: wear snow gear, gloves and a hat"],
     av=A("experience", reserve="required", rnote="Book the private tour ahead; free cancellation up to 24 hours before.", status="verified", checked="2026-12-20", src=SA, note="Bad weather can cancel the walk."))
 
+# 22 Dec 2026 (daily Discover task, winter focus: 1 Hokkaido)
+HT = "hokkaido-winter-tours-to-book-beyond-sapporo"
+add("garinko", "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)", "experience", "Mombetsu", HT,
+    "Stand on deck at sunset while an icebreaker drills through the Sea of Okhotsk's drift ice, then walk through lit ice waterfalls at Sounkyo the same night: one long day from Sapporo.",
+    "At Mombetsu, on the Sea of Okhotsk, the Garinko icebreaker drills into the sea ice with big screws at its bow, and you watch broken plates of ice roll up beside the ship. On some days sea eagles and seals turn up, and in the late afternoon the sun goes down in gold over the ice. Mombetsu is far from Sapporo, so the easy way is a day tour that adds the Sounkyo Ice Waterfall Festival after dark, towers and tunnels of ice in a mountain gorge, lit in blues and greens.",
+    "Full day (about 12½ hours)", ["winter", "unreal", "nature", "boat", "nocar", "photo", "daytrip"], al=["Garinko", "Garinko Go", "Garinko Go III", "IMERU", "Mombetsu", "Monbetsu", "icebreaker", "drift ice", "Sea of Okhotsk"], season="15 Jan – 31 Mar 2027",
+    tt="Day tour: meet 10:20 at the ANA Crowne Plaza Sapporo, back at Sapporo Station North Exit 22:30–23:00",
+    hl=["Garinko season 15 January – 31 March 2027; drift ice most common late January to early March, never promised", "Tour: one-hour cruise at 16:30, then 40 min at the Sounkyo ice festival from 19:30", "Cruise, festival entry and English-speaking guide included; free cancellation up to 24 hours before", "Bring your passport (the ship asks for it); lunch not included", "If the ship can't sail: ¥5,000 back (children ¥4,000) and the Okhotsk Sea Ice Science Centre instead"],
+    av=A("experience", open=[["2027-01-15", "2027-03-31"]], outside="closed", reserve="required", rnote="Book the day tour ahead; free cancellation up to 24 hours before.", status="verified", checked="2026-12-20", src=HT, note="The Sounkyo festival on the tour runs 23 January – 7 March 2027; drift ice is never guaranteed."))
+
 GEOQ = {"clock-tower": "Sapporo Clock Tower", "yoshitsune": None, "meidai-nigirimeshi": None, "kikuyo-chitose": None,
         "taisetsu-dam-lake": "Taisetsu Dam", "wakasagi-barato": "Barato River Sapporo", "lavender-east": "Lavender East Kamifurano",
         "akan-tsuruga": "Akan Yuku no Sato Tsuruga"}

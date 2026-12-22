@@ -45,6 +45,11 @@ XT = {
  "kawaguchi-bike": "Cycle Lake Kawaguchi to the Fuji Viewpoints", "gala-yuzawa": "Take the Bullet Train Straight to a Ski Slope",
  "lake-ashi": "Cross Lake Ashi by Boat to Hakone Shrine's Red Torii", "ginzan-onsen": "See Ginzan Onsen's Gas Lamps in the Snow",
  "ishikari-snowshoe": "Snowshoe a Wild Winter Beach, Picnic on the Snow",
+ "tombori-cruise": "Glide Under Dotonbori's Neon on a Canal Boat", "koyasan": "Sleep in a Temple on Mount Koya and Walk Okunoin's Lanterns",
+ "wakayama-castle": "Watch a Tuna Cut Up, Then Climb Wakayama Castle", "omihachiman-boat": "Float Past Merchant Storehouses on Omihachiman's Canal",
+ "atami": "Warm Your Feet in Atami's Hot-Spring Footbath by the Sea", "rainbow-bridge-walk": "Walk Across Tokyo Bay on the Rainbow Bridge",
+ "edo-tokyo-museum": "Step into Old Edo at the Edo-Tokyo Museum", "boroichi": "Hunt for Old Kimono at a Street Market Held Since 1578",
+ "garinko": "Break Through Drift Ice on an Icebreaker at Sunset",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -67,6 +72,14 @@ FIX = {
  "kawaguchi-bike": dict(walk="Bike-share ports at Kawaguchiko Station"),
  "gala-yuzawa": dict(walk="Gondola on the same floor as the station gate"),
  "lake-ashi": dict(walk="Hakone Shrine about 10 min from Moto-Hakone"),
+ "tombori-cruise": dict(walk="About 3 min from Osaka Metro Namba Exit 14"),
+ "koyasan": dict(walk="Bus about 10 min from Koyasan Station into town; Okunoin is at the far end"),
+ "wakayama-castle": dict(walk="Castle about 15 min on foot from Wakayamashi Station"),
+ "omihachiman-boat": dict(walk="Wa-den pier 2 min from the Hachimanbori bus stop"),
+ "atami": dict(walk="Footbath in the station plaza; Sun Beach 15 min downhill"),
+ "rainbow-bridge-walk": dict(walk="Walkway start 5 min from Shibaura-futo Station; 20–30 min across"),
+ "edo-tokyo-museum": dict(walk="3 min from JR Ryogoku West Exit"),
+ "boroichi": dict(walk="About 3 min from Kamimachi Station"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
