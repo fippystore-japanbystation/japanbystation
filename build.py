@@ -1660,6 +1660,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "tokyo-night-walks.html":["For hopping between night spots (Asakusa, Shinjuku, Shibuya): the Tokyo Subway Ticket covers every Tokyo Metro and Toei line for 24, 48 or 72 hours (¥1,000 / ¥1,500 / ¥2,000), so you just tap through. It's on Klook here if it helps:"],   # 22 Dec self-review #14 NIGHTWALKS
  "sapporo-winter-evenings-to-book.html":["The one to do first: the ropeway up Mt Moiwa at about 4 pm, so you see Sapporo in daylight, at sunset and lit up (last ride up 21:30, closed 31 Dec and 1 Jan). The ticket is on Klook here if it helps:"],   # 22 Dec BK07 SAPPORONIGHT
  "hokkaido-winter-tours-to-book-beyond-sapporo.html":["If you want the big one: there's a day tour from Sapporo on the Garinko icebreaker at sunset, then the Sounkyo ice falls lit up at night, back around 23:00. Bring lunch and your passport number. It's on Klook here if it helps:"],   # 20 Dec BK03 HOKKAIDOTOURS
  "sapporo-winter-activities-to-book.html":["The one people talk about afterwards: a half-day ice fishing trip from Sapporo, with the rods, boots and warm gear lent, and your catch fried as tempura on the ice. It's on Klook here if it helps:"],   # 20 Dec BK04 SAPPOROSNOW
@@ -1779,6 +1780,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "tokyo-night-walks.html":("the Tokyo Subway Ticket","https://klook.tpx.lu/rGXFlBSM"),   # 22 Dec self-review #14 NIGHTWALKS (Tokyo packed-vs-worth-it Reel), same link as SUICA
  "sapporo-winter-evenings-to-book.html":("the Mt. Moiwa ropeway ticket","https://klook.tpx.lu/krokaDnF"),   # 22 Dec BK07 SAPPORONIGHT
  "hokkaido-winter-tours-to-book-beyond-sapporo.html":("the icebreaker + Sounkyo ice festival day tour","https://klook.tpx.lu/CDMZs6hR"),   # 20 Dec BK03 = Klook 170418
  "sapporo-winter-activities-to-book.html":("the ice fishing half-day","https://klook.tpx.lu/dpLazXVx"),   # 20 Dec BK04 = Klook 184104
