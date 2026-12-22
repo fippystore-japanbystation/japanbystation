@@ -9,7 +9,10 @@
 | 22 Dec 18:38 | @tokyocheapo | https://www.instagram.com/p/DhPCZBbot3D/ | Such a clear rundown. The toshikoshi soba part is my favourite: there's no set time to eat it, as long as the bowl is finished before the year changes 🎍 |
 | 22 Dec 20:47 | @xoxoannakwan | https://www.instagram.com/p/DhP0PzxRDfH/ | Paints from a little Kyoto shop as the trip souvenir is such a lovely idea. A souvenir that actually gets used instead of sitting on a shelf 🎨 |
 | 22 Dec 22:52 | @timeouttokyo_ | https://www.instagram.com/p/DhP428RGma2/ | Raiding other people's wardrobes with mulled wine in hand sounds like the right way to close out the year. And 2027 fortunes on the side, nice touch 🔮 |
+| 23 Dec 00:45 | @naoya.kyotoguide | https://www.instagram.com/p/DhQQ-T4Obz7/ | Love that August gets a pass for the festivals and your birthday 🎉 February is the one I'd point people to though: cold, quiet and kind on the wallet. |
 
 Notes 22 Dec 20:47: hashtag pages show "top" posts, mostly 10 h+ old; #kyototrip had the freshest ones. @japan.explores / @tokyo.explores post every few minutes but are 1.5–2.5M aggregators (outside our range). Day result (notifications): @theinvisibletourist replied "Exactly 😏"; our comment on @whatthepato got 5 likes from viewers.
 
 Notes 22 Dec 22:52: all hashtag pages (japantravel, japantrip, kyototrip, tokyotravel, lifeinjapan, japanfood, japan) showed only 1–3 day old top posts at this hour. Faster: open profiles of small media / creators and look for the newest shortcode (today's start with DhP/DhQ). Fresh at ~22:40: @timeouttokyo_ (used), @tokyoweekender (newest was a [Sponsored Post] → skipped), @gaijinpot (own expo recap → skipped). No fresh post: @tokyolens, @tokyo_zebra, @japancheapo, @cakeswithfaces, @thetokyochapter.
+
+Notes 23 Dec 00:45: hashtag pages only show 3 old top posts at first; SCROLL DOWN once, then look for links starting /p/DhQ (today's shortcodes) — #kyototrip gave 3 fresh ones (2–4 h old). @naoya.kyotoguide = individual Kyoto tour guide, English audience, posts get comments fast. Skipped @japanroute.notes (AI visuals, no comments). No fresh post at ~00:40: @tokyoweekender, @japantravelcom, @savvytokyo.
