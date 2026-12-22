@@ -1,0 +1,164 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-beer-museum-v2",
+ "format": "recut",
+ "recut_of": "sapporo-beer-museum-which-ticket",
+ "viral": true,
+ "test": "ctaplan",
+ "keyword": "BEER",
+ "guide": "sapporo-beer-museum-and-beer-garden",
+ "music": "m_petals.mp3",
+ "series": "Hokkaido this winter",
+ "opening_type": "b-number-jump",
+ "hook_type": "NUMBER FIRST (¥450 Hokkaido-only beer) → 2 POINTS",
+ "opening_clip": "Commons Sapporo Beer Museum facade (Adam Jones) push-in → pexels:12173626 beer poured into a glass",
+ "emph": [
+  "¥450",
+  "Hokkaido",
+  "¥1,200",
+  "¥1,000",
+  "¥2,000"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Kaitakushikan"
+ ],
+ "promise": "Re-cut (new hook, new first clip, 2 points, 30–40 s) of the top-share Reel sapporo-beer-museum-which-ticket (11.7k views / 416 shares). Facts in brain/facts.md (Sapporo Beer Museum, checked 14 Dec 2026: Walkerplus 1408325 + LIVE JAPAN a1000630) and the guide sapporo-beer-museum-and-beer-garden (PR Times/Walkerplus, checked 13 Dec): since 1 July 2026 self-guided entry ¥1,000 incl. audio guide in 5 languages incl. English; guided tour ¥2,000, about 55 min, two beers; tasting hall Sapporo Classic / Black Label ¥450, 3-beer set ¥1,200, up to 30 min, no alcohol under 20; Sapporo Classic sold only in Hokkaido (Hokkaido Shimbun 831552). DM BEER = guide (bus from Sapporo Station, tour booking, Kaitakushikan lamb courses).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo Beer Museum?",
+   "Order the ¥450 one"
+  ],
+  "short": "Sapporo Beer Museum?|Order the ¥450 one"
+ },
+ "cover": {
+  "title": "Sapporo Beer Museum?|[Order the ¥450 one]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sun",
+  "clip": "bv_facade.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "bv_facade.jpg"
+    ],
+    [
+     "bv_pour.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Beer Museum? Order the four-fifty yen beer.",
+     "Sapporo Beer Museum? Order the ¥450 one."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "bv_classic.jpg"
+    ],
+    [
+     "bv_tap.mp4"
+    ],
+    [
+     "bv_cheers.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: drink what you can't get at home.",
+     "One: drink what you can't get at home."
+    ],
+    [
+     "Sapporo Classic is only sold in Hokkaido. In the tasting hall it's four hundred fifty yen.",
+     "Sapporo Classic: Hokkaido only. ¥450."
+    ],
+    [
+     "Or three beers for twelve hundred. Thirty minutes, twenty and over.",
+     "3 beers ¥1,200. 30 minutes, 20+ only."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Hokkaido-only beer, ¥450",
+    "small": "3-beer set ¥1,200 · 30 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "bv_museum.jpg"
+    ],
+    [
+     "bv_barrels.jpg"
+    ],
+    [
+     "bv_snowlights.mp4"
+    ],
+    [
+     "bv_snowst.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the museum isn't free anymore.",
+     "Two: the museum isn't free anymore."
+    ],
+    [
+     "Since July, entry is a thousand yen, with an English audio guide.",
+     "Since July: ¥1,000, English audio guide."
+    ],
+    [
+     "The two-thousand-yen tour takes about an hour and includes two beers.",
+     "Tour ¥2,000: about 1 hour, 2 beers."
+    ],
+    [
+     "Send this to whoever you're drinking with.",
+     "Send this to whoever you're drinking with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Entry ¥1,000 now",
+    "small": "guided tour ¥2,000 with 2 beers"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "bv_lamb.jpg"
+    ],
+    [
+     "bv_snowtrees.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send the bus there, and the lamb dinner next door.",
+     "Comment DM: the bus there + lamb dinner next door."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Beer Museum? Order the ¥450 one 🍺❄️\nHokkaido this winter\n\n1️⃣ Drink what you can't get at home\nSapporo Classic is sold only in Hokkaido. In the museum's tasting hall it's ¥450 a glass (Black Label too), or try a 3-beer set for ¥1,200. Tasting is up to 30 minutes, and you must be 20 or older to drink.\n\n2️⃣ The museum isn't free anymore\nSince 1 July 2026, entry is ¥1,000 (ages 13–19 ¥500, under 13 free), with an audio guide in 5 languages including English. The guided tour is ¥2,000, about 55 minutes, with two beers.\n\n📤 Send this to whoever you're drinking with.\n💬 Comment DM and we'll send the bus from Sapporo Station, how to book the tour, and the all-you-can-eat lamb dinner next door (closed 31 December).\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Adam Jones (CC BY-SA 2.0), Sgroey (CC BY-SA 4.0), MIKI Yoshihito (CC BY 2.0), Choi2451 (CC BY-SA 3.0), Douglas Perkins (CC0).\n\n#Sapporo #Hokkaido #SapporoBeer #JapanWinter #HokkaidoTravel"
+}

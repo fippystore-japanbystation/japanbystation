@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-beer-museum-v2",
+ "spec": "reel/specs/sapporo-beer-museum-v2.json",
+ "video": "reel/out/sapporo-beer-museum-v2.mp4",
+ "why_in_set": "22 Dec ~22:00 MYT: recut (viral evening slot) of the top-share Beer Museum Reel with a new hook (¥450 Hokkaido-only beer), new first clip (real museum facade → pour), 2 points, ctaplan ending",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "Sapporo Beer Museum facade at 0.3 s then a pour, Sapporo Classic can photo, tap pour and two mugs (unlabelled) under the tasting-hall lines; museum building + barrels under the entry lines, Sapporo snowy streets after; Genghis Khan lamb photo under the lamb-dinner ending"},
+  "J2 facts from the guide page / facts.md (re-read this run)": {"pass": true, "why": "see spec promise"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "hands only; no faces"}
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-day-trip-nikko-or-hakone-winter",
+ "format": "daytrip",
+ "test": "direct",
+ "direct_type": "a-or-b",
+ "booking_page": "tokyo-winter-day-trips-to-book",
+ "keyword": "TOKYOTRIPS",
+ "guide": "tokyo-winter-day-trips-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo day trips",
+ "opening_type": "a-decision-a-or-b",
+ "hook_type": "A OR B → WINTER CHANGES THE ANSWER (2 POINTS)",
+ "opening_clip": "pexels:34391351 (Kegon Falls, Nikko, water falling)",
+ "emph": [
+  "on your own",
+  "24",
+  "26",
+  "tour",
+  "Tuesdays",
+  "4"
+ ],
+ "pronounce": [
+  "Nikko",
+  "Hakone",
+  "Owakudani",
+  "Sounzan",
+  "Togendai",
+  "Toshogu",
+  "Shinjuku"
+ ],
+ "promise": "Booking-page Reel #2 for tokyo-winter-day-trips-to-book (TOKYOTRIPS; page checked 20 Dec 2026, re-read 22 Dec): Hakone better on your own this winter: ropeway closed in sections for maintenance, Owakudani–Sounzan 7–24 Dec 2026, Togendai–Owakudani 12 Jan–26 Feb 2027, replacement buses; on your own you ride the running half and turn the loop around, a coach tour follows its plan; Hakone Freepass covers trains, ropeway (or bus), boat, buses; 2-day from Shinjuku ¥7,100 (facts.md, hakonenavi, checked 11 Dec). Nikko: winter = autumn crowds gone, snow on Toshogu's carvings; tours from about US$48, shrine ticket extra, bring cash; from January tours run Tue/Thu/Sat only; Toshogu closes 16:00 in winter. Not a schedule: a decision Reel.",
+ "hook": {
+  "tag": "TOKYO DAY TRIPS",
+  "lines": [
+   "Nikko or Hakone?",
+   "Winter changes it"
+  ],
+  "short": "Nikko or Hakone?|Winter changes it"
+ },
+ "cover": {
+  "title": "Nikko or Hakone?|[Winter changes it]",
+  "category": "TOKYO DAY TRIPS",
+  "color": "sky",
+  "clip": "nh_kegon.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nh_kegon.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Nikko or Hakone? In winter, the answer changes.",
+     "Nikko or Hakone? Winter changes it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nh_ropeway.jpg"
+    ],
+    [
+     "nh_owaku.jpg"
+    ],
+    [
+     "nh_gora.jpg"
+    ],
+    [
+     "nh_ashi.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Hakone, go on your own.",
+     "One: Hakone, go on your own."
+    ],
+    [
+     "This winter the ropeway shuts in sections, with buses instead.",
+     "The ropeway shuts in sections this winter."
+    ],
+    [
+     "Until December twenty-fourth, then January twelfth to February twenty-sixth.",
+     "To 24 Dec, then 12 Jan – 26 Feb."
+    ],
+    [
+     "A tour sticks to its plan. On your own, you just turn the loop around.",
+     "On your own, just turn the loop around."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Hakone: go on your own",
+    "small": "ropeway works: to 24 Dec · 12 Jan – 26 Feb"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nh_pagoda.jpg"
+    ],
+    [
+     "nh_yomeimon.jpg"
+    ],
+    [
+     "nh_torii.jpg"
+    ],
+    [
+     "nh_cedar.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Nikko, take the tour.",
+     "Two: Nikko, take the tour."
+    ],
+    [
+     "The autumn crowds are gone, and snow sits on the gold and red shrines.",
+     "No autumn crowds. Snow on the shrines."
+    ],
+    [
+     "Tours start around forty-eight US dollars. Bring cash for the shrine ticket.",
+     "Tours from about US$48. Cash for the shrine."
+    ],
+    [
+     "From January they only run Tuesdays, Thursdays and Saturdays, and Toshogu closes at four.",
+     "January: Tue, Thu, Sat. Shrine shuts at 4 pm."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Nikko: take the tour",
+    "small": "January: Tue · Thu · Sat only"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nh_snowroof.mp4"
+    ],
+    [
+     "nh_kegonph.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for all four Tokyo winter day trips.",
+     "Comment DM for all 4 Tokyo winter day trips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nikko or Hakone? Winter changes the answer 🗻❄️\nTokyo day trips\n\n1️⃣ Hakone: go on your own\nThe Hakone Ropeway closes in sections for maintenance this winter, with replacement buses: Owakudani–Sounzan until 24 December, Togendai–Owakudani from 12 January to 26 February. A coach tour just follows its plan; on your own you ride the half that's running and turn the loop around. The 2-day Hakone Freepass from Shinjuku is ¥7,100 and covers the trains, the ropeway (or its bus), the boat and the buses.\n\n2️⃣ Nikko: take the tour\nIn winter the autumn crowds are gone and snow sits on Toshogu's carved, gold-and-red buildings. Tours start from about US$48, with the shrine ticket extra (bring cash). From January they run on Tuesdays, Thursdays and Saturdays only, and Toshogu closes at 16:00 in winter, so the morning is the time to be there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Tokyo winter day trips (snow monkeys, Fuji, Nikko, Hakone) with dates and what to book.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Charlie fong (CC BY-SA 4.0), Ka23 13 (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0), Stephen Colebourne (CC BY 2.0), Sergio Perez (CC BY 2.5), Jpatokal (CC BY-SA 4.0), Jordy Meow (CC BY-SA 3.0).\n\n#Nikko #Hakone #TokyoDayTrip #JapanWinter #JapanTravel"
+}
