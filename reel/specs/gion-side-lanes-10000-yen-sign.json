@@ -1,0 +1,184 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "gion-side-lanes-10000-yen-sign",
+ "format": "list",
+ "test": "moretips",
+ "keyword": "GION",
+ "guide": "gion-kyoto-rules-where-to-walk",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "opening_type": "c-dont-mistake",
+ "hook_type": "DON'T + the rule with a number → 2 POINTS",
+ "opening_clip": "pexels:31385441 a Gion lane, kimono figure walking with a parasol (moving)",
+ "emph": [
+  "¥10,000",
+  "Hanamikoji",
+  "¥5,500",
+  "Tuesday",
+  "Friday"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Gion",
+  "Hanamikoji",
+  "maiko",
+  "geisha"
+ ],
+ "more": [
+  "Getting there from Kyoto Station",
+  "Where you can walk: an evening in Gion"
+ ],
+ "promise": "Broad Kyoto rules Reel (rules+money concept, Kyoto big-city reminder). Facts from gion-kyoto-rules-where-to-walk (Kyoto City Official Travel Guide, Gion Corner, TravelVoice 11 Mar 2024; checked 14 Dec 2026): Hanamikoji-dori public, open any time; private side lanes signed 'private road, no through passage' with a ¥10,000 fine warning from April 2024; residents ask: don't follow/block/photograph geiko and maiko without permission; Gion Corner ~50 min, 18:00 + 19:00, ¥5,500, winter programme 1 Dec-11 Mar Tue-Fri only (not holidays) with a photo with a maiko after, closed 26 Dec-4 Jan. moretips: 2 more = page h2s 'Getting there…' + 'Where you can walk…'.",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Visiting Gion?",
+   "Don't walk the side lanes"
+  ],
+  "short": "Visiting Gion?|Don't walk the side lanes"
+ },
+ "cover": {
+  "title": "Visiting Gion?|[Don't walk the side lanes]",
+  "category": "KYOTO THIS WINTER",
+  "color": "coral",
+  "clip": "gn_31385441.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "gn_31385441.mp4",
+     0.0
+    ],
+    [
+     "gn_hanamikoji.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Visiting Gion? Don't walk the side lanes.",
+     "Visiting Gion? Don't walk the side lanes."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "gn_street.jpg"
+    ],
+    [
+     "gn_31385600.mp4",
+     0.0
+    ],
+    [
+     "gn_31386423.mp4",
+     0.0
+    ],
+    [
+     "gn_31386536.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: stay on Hanamikoji, the main street.",
+     "One: stay on Hanamikoji, the main street."
+    ],
+    [
+     "It's a public street. You can walk it any time.",
+     "Public street: walk it any time."
+    ],
+    [
+     "But the private lanes off it now have signs: no through passage, and a ten thousand yen fine warning.",
+     "Private side lanes: no entry. ¥10,000 fine warning."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Main street yes, side lanes no",
+    "small": "Signs since April 2024 · ¥10,000 fine warning"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "gn_31385454.mp4",
+     0.0
+    ],
+    [
+     "gn_31363771.mp4",
+     0.0
+    ],
+    [
+     "gn_corner.jpg"
+    ],
+    [
+     "gn_yasaka.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: want a geisha photo? Not on the street.",
+     "Two: want a geisha photo? Not on the street."
+    ],
+    [
+     "Don't follow, block or photograph them without asking.",
+     "Don't follow, block or snap them."
+    ],
+    [
+     "Book Gion Corner: a fifty-minute show, five thousand five hundred yen.",
+     "Gion Corner: 50-min show, ¥5,500."
+    ],
+    [
+     "In winter it's Tuesday to Friday, with a maiko photo after.",
+     "Winter: Tue–Fri, maiko photo after."
+    ],
+    [
+     "It's closed December 26 to January 4.",
+     "Closed Dec 26 – Jan 4."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Geisha photo? Gion Corner",
+    "small": "¥5,500 · Tue–Fri · closed Dec 26–Jan 4"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "gn_31385434.mp4",
+     4.0
+    ],
+    [
+     "gn_31358744.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two more tips in our full guide. Comment D M and we'll send it.",
+     "2 more tips in our full guide. Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Visiting Gion? Don't walk the side lanes 🏮⛩️\nKyoto this winter\n\n1️⃣ Stay on Hanamikoji\nHanamikoji-dori is a public street: walk it any time. Since April 2024, the private lanes branching off it carry signs: \"private road, no through passage\", with a ¥10,000 fine warning.\n\n2️⃣ Want a geisha photo? Not on the street\nResidents ask visitors not to follow, block or photograph geiko and maiko without permission. Go to Gion Corner instead: about 50 minutes of traditional arts at 18:00 or 19:00, ¥5,500. In winter (1 Dec–11 Mar) it runs Tuesday to Friday, with a photo with a maiko after the show. Closed 26 Dec–4 Jan.\n\n📤 Send this to whoever you're going with.\n💬 2 more tips in our full guide (getting there from Kyoto Station, and an easy evening walk in Gion). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: lumoplank (CC0), HAGAT hOMSZE (CC0), tjabeljan (CC BY 2.0), ccfarmer (CC BY 3.0).\n\n#Kyoto #Gion #KyotoTravel #JapanWinter #JapanTravel"
+}

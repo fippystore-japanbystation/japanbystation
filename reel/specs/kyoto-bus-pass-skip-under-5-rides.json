@@ -1,0 +1,190 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-bus-pass-skip-under-5-rides",
+ "format": "transport",
+ "test": "direct",
+ "direct": "price-now",
+ "keyword": "KYOTOBUS",
+ "guide": "kyoto-bus-pass-which-ticket",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "opening_type": "b-number-jump",
+ "hook_type": "PRICE NOW: the rule with a number → 2 POINTS",
+ "opening_clip": "pexels:32111756 Kyoto city bus pulling past a stop (moving)",
+ "emph": [
+  "¥230",
+  "¥1,100",
+  "5",
+  "¥690",
+  "suitcase"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Kiyomizu",
+  "Gion",
+  "ICOCA",
+  "Suica"
+ ],
+ "promise": "Broad Kyoto transport (Ling 22 Dec 09:07 big-city reminders). Facts from kyoto-bus-pass-which-ticket (Kyoto City Transportation Bureau pages, checked 11 Dec 2026): city bus flat ¥230; Subway & Bus 1-Day Pass ¥1,100 pays from the 5th ride; Station-Kiyomizu-Gion-Station = 3 buses ¥690; big suitcases: city asks visitors to store/send them; city bus-location app Pokeloke plus+ shows where the bus is and how crowded. Not repeating the EX100 (already in kyoto-station-to-kiyomizu-dera-3-ways).",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto bus pass?",
+   "Skip it under 5 rides"
+  ],
+  "short": "Kyoto bus pass?|Skip it under 5 rides"
+ },
+ "cover": {
+  "title": "Kyoto bus pass?|[Skip it under 5 rides]",
+  "category": "KYOTO THIS WINTER",
+  "color": "mint",
+  "clip": "kb_32111756.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kb_32111756.mp4",
+     0.0
+    ],
+    [
+     "kb_citybus.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto bus pass? Skip it under five rides.",
+     "Kyoto bus pass? Skip it under 5 rides."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kb_terminal.jpg"
+    ],
+    [
+     "kb_20666366.mp4",
+     0.0
+    ],
+    [
+     "kb_35669306.mp4",
+     0.0
+    ],
+    [
+     "kb_17433360.mp4",
+     0.0
+    ],
+    [
+     "kb_20666700.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: pay per ride.",
+     "One: pay per ride."
+    ],
+    [
+     "Every city bus is a flat two hundred thirty yen. Just tap Suica or ICOCA.",
+     "Every city bus: ¥230 flat. Tap Suica or ICOCA."
+    ],
+    [
+     "The day pass is eleven hundred yen, so it only pays from your fifth ride.",
+     "Day pass ¥1,100: pays from ride 5."
+    ],
+    [
+     "Station, Kiyomizu, Gion and back is three buses: six ninety.",
+     "Station → Kiyomizu → Gion → back: 3 buses, ¥690."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Pay per ride: ¥230",
+    "small": "Day pass ¥1,100 · pays from ride 5"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kb_terminal_night.jpg"
+    ],
+    [
+     "kb_20660921.mp4",
+     0.0
+    ],
+    [
+     "kb_31358763.mp4",
+     0.0
+    ],
+    [
+     "kb_32111750.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: leave the suitcase at the station.",
+     "Two: leave the suitcase at the station."
+    ],
+    [
+     "Big suitcases don't fit, and the city asks visitors not to bring them on buses.",
+     "Big suitcases don't fit. The city asks: not on buses."
+    ],
+    [
+     "Store it at Kyoto Station or send it to your hotel.",
+     "Store it at Kyoto Station, or send it ahead."
+    ],
+    [
+     "The city's bus app shows how full each bus is, so let a packed one go.",
+     "The city's bus app shows how full each bus is."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "No big suitcase on the bus",
+    "small": "Store it at the station first"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kb_31923529.mp4",
+     0.0
+    ],
+    [
+     "kb_17055658.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kyoto bus guide. Follow for more Kyoto tips.",
+     "Comment DM for our full Kyoto bus guide. Follow for more Kyoto tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto bus pass? Skip it under 5 rides 🚌⛩️\nKyoto this winter\n\n1️⃣ Pay per ride\nEvery Kyoto city bus is a flat ¥230: just tap Suica or ICOCA. The ¥1,100 Subway & Bus 1-Day Pass only pays off from your 5th ride. A classic day (Kyoto Station → Kiyomizu-dera → Gion → back) is 3 buses = ¥690.\n\n2️⃣ Leave the suitcase at the station\nBig suitcases don't fit on Kyoto buses, and the city asks visitors not to bring them on board: store them at Kyoto Station or send them ahead to your hotel. The city's bus app (Pokeloke plus+) shows where your bus is and how full it is, so you can let a packed one go.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kyoto bus guide.\n➕ Follow for more Kyoto tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Hide1228 (CC BY-SA 4.0), そらみみ (CC BY-SA 4.0), ドルフィン大佐 (CC BY-SA 4.0).\n\n#Kyoto #KyotoTravel #JapanWinter #JapanTravel #KyotoTrip"
+}
