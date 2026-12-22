@@ -1,0 +1,187 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-sumo-hot-pot-go-at-lunch",
+ "format": "food",
+ "test": "moretips",
+ "keyword": "CHANKO",
+ "guide": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo food this winter",
+ "opening_type": "d-question-instant-answer",
+ "hook_type": "QUESTION + INSTANT ANSWER (WHEN) → 2 POINTS, day-and-place food with prices",
+ "opening_clip": "commons:Chankonabe.jpg (George N) push-in → pexels:31053921 aerial of Tokyo along the Sumida River (moving)",
+ "emph": [
+  "1",
+  "¥1,500",
+  "¥5,000",
+  "2",
+  "¥1,050",
+  "Mondays"
+ ],
+ "pronounce": [
+  "Ryogoku",
+  "Kirishima",
+  "Kiyosumi-Shirakawa",
+  "Fukagawa",
+  "chanko"
+ ],
+ "more": [
+  "1. Dozeu nabe: a shallow pot of whole loaches",
+  "2. Sakura nabe: horse meat, dipped in raw egg"
+ ],
+ "promise": "Facts from site/guides/tokyo-old-edo-food-dozeu-sakura-nabe-chanko.html (checked 9 Dec 2026, GO TOKYO + Gurunavi + shop pages): Chanko Kirishima Ryogoku Honten ~1 min from JR Ryogoku west exit, opened by former ozeki Kirishima after he retired in 1997; lunch 11:30-15:00 (last order 14:00), average lunch spend ~¥1,500 vs ~¥5,000 dinner (Gurunavi); book ahead during the Tokyo tournament 10-24 Jan. Fukagawa Kamasho ~2 min from Kiyosumi-Shirakawa Exit B2, clams + spring onion in miso over rice (fukagawa-don) or cooked into rice (fukagawa-meshi), lunch average ~¥1,050 (Gurunavi), closed Mondays, English menu. Food = day/time + place + what you see. moretips: 2 more = guide h2 1 + 2.",
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Sumo hot pot in Tokyo?",
+   "Go at lunch"
+  ],
+  "short": "Sumo hot pot?|Go at lunch"
+ },
+ "cover": {
+  "title": "Sumo hot pot?|[Go at lunch]",
+  "category": "TOKYO FOOD",
+  "color": "coral",
+  "clip": "ck_chanko.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ck_chanko.jpg"
+    ],
+    [
+     "ck_31053921.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sumo hot pot in Tokyo? Go at lunch.",
+     "Sumo hot pot in Tokyo? Go at lunch."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ck_kokugikan.jpg"
+    ],
+    [
+     "ck_ryogoku_west.jpg"
+    ],
+    [
+     "ck_chanko3.jpg"
+    ],
+    [
+     "ck_sumohall.jpg"
+    ],
+    [
+     "ck_chanko2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: chanko in Ryogoku, sumo town.",
+     "One: chanko in Ryogoku, sumo town."
+    ],
+    [
+     "Chanko Kirishima is one minute from Ryogoku Station's west exit. A retired sumo champion opened it.",
+     "Chanko Kirishima: 1 min from Ryogoku Station."
+    ],
+    [
+     "Lunch averages about fifteen hundred yen. Dinner, about five thousand.",
+     "Lunch ≈ ¥1,500. Dinner ≈ ¥5,000."
+    ],
+    [
+     "Same pot. Last lunch order is two p.m.",
+     "Same pot. Last lunch order 2 pm."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Chanko at lunch",
+    "small": "Ryogoku · lunch ≈ ¥1,500"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ck_kiyosumi_gate.jpg"
+    ],
+    [
+     "ck_fukagawadon.jpg"
+    ],
+    [
+     "ck_fukabento.jpg"
+    ],
+    [
+     "ck_fukagawameshi.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: clam rice, the old fishermen's meal.",
+     "Two: clam rice, the old fishermen's meal."
+    ],
+    [
+     "Fukagawa Kamasho is two minutes from Kiyosumi-Shirakawa Station.",
+     "Fukagawa Kamasho: 2 min from Kiyosumi-Shirakawa."
+    ],
+    [
+     "Clams and spring onion in miso, over rice. Lunch is about one thousand and fifty yen.",
+     "Clams in miso over rice. Lunch ≈ ¥1,050."
+    ],
+    [
+     "English menu. Closed Mondays.",
+     "English menu. Closed Mondays."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Clam rice lunch",
+    "small": "Kiyosumi-Shirakawa · closed Mon"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ck_31013035.mp4",
+     2.0
+    ],
+    [
+     "ck_30776422.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two more old Tokyo dishes in our full guide. Comment D M and we'll send it.",
+     "2 more old Tokyo dishes in our full guide. Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sumo hot pot in Tokyo? Go at lunch 🍲🥢\nTokyo food this winter\n\n1️⃣ Chanko in Ryogoku, sumo town\nChanko Kirishima is about 1 minute from JR Ryogoku Station's west exit, opened by a former top-ranked sumo wrestler after he retired in 1997. Lunch averages about ¥1,500 and dinner about ¥5,000 (Gurunavi), for the same hot pot. Lunch 11:30–15:00, last order 14:00. Going during the January tournament (10–24 Jan)? Book ahead.\n\n2️⃣ Clam rice, the old fishermen's meal\nFukagawa Kamasho is about 2 minutes from Kiyosumi-Shirakawa Station (Exit B2): asari clams and spring onion in miso over rice (fukagawa-don), or cooked into the rice (fukagawa-meshi). Lunch about ¥1,050. English menu. Closed Mondays.\n\n📤 Send this to whoever you're going with.\n💬 2 more old Tokyo dishes in our full guide. Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: George N (CC BY 2.0), Nesnad (CC BY-SA 4.0), Steve Cadman (CC BY-SA 2.0), Jtesla16 (CC BY-SA 3.0), 江戸村のとくぞう (CC BY-SA 4.0), Mister0124 (CC BY-SA 4.0), Yuki Shimazu (CC BY-SA 2.0), Yamaguchi Yoshiaki (CC BY-SA 2.0), MaedaAkihiko (CC BY-SA 4.0), Almandine (CC BY-SA 3.0).\n\n#Tokyo #TokyoFood #JapanWinter #JapanTravel #Ryogoku"
+}

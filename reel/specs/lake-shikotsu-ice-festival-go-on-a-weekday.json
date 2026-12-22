@@ -1,0 +1,178 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "lake-shikotsu-ice-festival-go-on-a-weekday",
+ "format": "list",
+ "test": "payoff1s",
+ "keyword": "SHIKOTSU",
+ "guide": "lake-shikotsu-ice-festival-2027",
+ "music": "m_kyotoriver.mp3",
+ "series": "Hokkaido this winter",
+ "opening_type": "b-number-weekday-price",
+ "hook_type": "QUESTION + INSTANT ANSWER WITH THE PRICE → 2 POINTS (rules+money style, Hokkaido)",
+ "opening_clip": "commons:Lake Shikotsu Ice Festival 2015 panoramio (1) (t-konno), lit ice, push-in at 0 s → pexels:31257746 lone tree in Hokkaido snow (moving)",
+ "emph": [
+  "¥1,000",
+  "¥3,000",
+  "4:30",
+  "5:45",
+  "¥2,000",
+  "45",
+  "8:30"
+ ],
+ "pronounce": [
+  "Shikotsu",
+  "Chitose"
+ ],
+ "promise": "Facts from site/guides/lake-shikotsu-ice-festival-2027.html (checked 12 Dec 2026 on Chitose Tourism Association + visit-hokkaido + Jorudan): 30 Jan–23 Feb 2027, weekday ¥1,000 / weekends+holidays ¥3,000 (11 + 23 Feb count as holidays), lights from 16:30 to 20:00, about an hour from New Chitose Airport; route bus last back from Shikotsuko 17:45 on the Saturday timetable of 12 Dec (festival timetable may differ -> said as 'on the timetable we checked'); Hyoto Blue Liner from New Chitose Airport via Chitose Station ¥2,000 one way, 45 reserved seats, booking closes 20:30 the day before. Broad Hokkaido winter festival, payoff (lit ice) in second 1. DM SHIKOTSU = the guide (no tracked booking line).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Lake ice festival?",
+   "Go on a weekday"
+  ],
+  "short": "Ice festival|¥1,000 on weekdays"
+ },
+ "cover": {
+  "title": "Ice festival?|[Go on a weekday]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sk_night.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_night.jpg"
+    ],
+    [
+     "sk_31257746.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Hokkaido's lake ice festival? Go on a weekday.",
+     "Lake ice festival? Go on a weekday."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_day.jpg"
+    ],
+    [
+     "sk_2014.jpg"
+    ],
+    [
+     "sk_3.jpg"
+    ],
+    [
+     "sk_4.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: weekdays cost a third.",
+     "One: weekdays cost a third."
+    ],
+    [
+     "Lake Shikotsu's ice festival is one thousand yen on weekdays, three thousand at weekends.",
+     "¥1,000 on weekdays. ¥3,000 at weekends."
+    ],
+    [
+     "It runs January thirtieth to February twenty-third, about an hour from New Chitose Airport.",
+     "Jan 30 – Feb 23. About 1 h from New Chitose."
+    ],
+    [
+     "February eleventh and twenty-third count as holidays.",
+     "Feb 11 + Feb 23 count as holidays."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Weekdays: ¥1,000",
+    "small": "Weekends + holidays ¥3,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_dusk.jpg"
+    ],
+    [
+     "sk_31576431.mp4",
+     2.0
+    ],
+    [
+     "sk_2015.jpg"
+    ],
+    [
+     "sk_2.jpg"
+    ],
+    [
+     "sk_5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't count on the route bus back.",
+     "Two: don't count on the route bus back."
+    ],
+    [
+     "The lights come on at four thirty. The last route bus back was five forty-five on the timetable we checked.",
+     "Lights from 4:30. Last route bus back: 5:45."
+    ],
+    [
+     "Book the Blue Liner from the airport instead: two thousand yen each way, forty-five reserved seats.",
+     "Blue Liner: ¥2,000 each way, 45 seats."
+    ],
+    [
+     "Bookings close at eight thirty p.m. the day before.",
+     "Book by 8:30 pm the day before."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Book the Blue Liner",
+    "small": "¥2,000 each way · 45 seats"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk_37564964.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you the bus plan.",
+     "Comment DM and we'll send you the bus plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Lake ice festival? Go on a weekday ❄️🧊\nHokkaido this winter\n\n1️⃣ Weekdays cost a third\nThe Chitose–Lake Shikotsu Ice Festival runs 30 January–23 February 2027, about an hour from New Chitose Airport. Entry is ¥1,000 on weekdays and ¥3,000 at weekends and on holidays (11 and 23 February count as holidays). Pay at the gate: cash, card or PayPay.\n\n2️⃣ Don't count on the route bus back\nThe ice is lit in colour from 16:30 to 20:00, but on the route-bus timetable we checked the last bus back from the lake left at 17:45. The Hyoto Blue Liner festival bus runs from New Chitose Airport via Chitose Station: ¥2,000 one way, 45 reserved seats, bookings close at 20:30 the day before. Arrive around 15:00 to see the ice blue in daylight first.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you the bus plan.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: t-konno (CC BY-SA 3.0).\n\n#Hokkaido #JapanWinter #LakeShikotsu #JapanTravel #Chitose"
+}

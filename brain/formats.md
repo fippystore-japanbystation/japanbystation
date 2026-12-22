@@ -72,6 +72,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 22 Dec 14:10 MYT: commons Moiwa night view 20260703a → pexels 36392830 (sapporo-night-view-up-by-4, d) · pexels 31923752 (osaka-packed-vs-worth-it-1, f vs) · pexels 5855039 (nishiki-market-dont-eat-while-walking, c)
 - 22 Dec 15:30 MYT: pexels 34183482 (tokyo-packed-vs-worth-it-1, f vs) · osaka vs re-cut keeps 31923752
 - 23 Dec 01:20 MYT: pexels 31980668 (japan-new-year-these-places-close, b) · 10677739 (shop-kinetic-skip-the-research, c)
+- 23 Dec 05:00 MYT: commons Shikotsu 2015 panoramio (1) → pexels 31257746 (lake-shikotsu-ice-festival-go-on-a-weekday, b, payoff1s) · commons Chankonabe (George N) → pexels 31053921 (tokyo-sumo-hot-pot-go-at-lunch, d)
 - 22 Dec 16:50 MYT: pexels 32111756 (kyoto-bus-pass-skip-under-5-rides, b) · 31385441 (gion-side-lanes-10000-yen-sign, c) · 29006525 (osaka-amazing-pass-only-with-2-boats, a, payoff1s)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)

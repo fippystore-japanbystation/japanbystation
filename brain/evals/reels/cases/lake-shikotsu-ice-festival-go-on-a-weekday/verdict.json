@@ -1,0 +1,20 @@
+{
+ "slug": "lake-shikotsu-ice-festival-go-on-a-weekday",
+ "spec": "reel/specs/lake-shikotsu-ice-festival-go-on-a-weekday.json",
+ "video": "reel/out/lake-shikotsu-ice-festival-go-on-a-weekday.mp4",
+ "why_in_set": "v3 run 23 Dec ~04:50 MYT: Lake Shikotsu Ice Festival weekday ¥1,000 vs weekend ¥3,000 + Blue Liner bus (payoff1s: lit ice photo at 0 s)",
+ "judge": {
+  "J1 visuals match each sentence (Shikotsu ice festival Commons photos by day and lit; Hokkaido snow/train clips unlabeled under bus lines)": {
+   "pass": true,
+   "why": "all festival shots are the real Lake Shikotsu festival (t-konno); the train/snow clips carry no place label"
+  },
+  "J2 facts from the guide lake-shikotsu-ice-festival-2027 (checked 12 Dec on Chitose Tourism Association, visit-hokkaido, Jorudan)": {
+   "pass": true,
+   "why": "dates, ¥1,000/¥3,000, holidays, 16:30 lights, 17:45 last route bus 'on the timetable we checked', Blue Liner ¥2,000/45 seats/20:30"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "visitors are small silhouettes"
+  }
+ }
+}
