@@ -11,6 +11,7 @@
 | 22 Dec 22:52 | @timeouttokyo_ | https://www.instagram.com/p/DhP428RGma2/ | Raiding other people's wardrobes with mulled wine in hand sounds like the right way to close out the year. And 2027 fortunes on the side, nice touch 🔮 |
 | 23 Dec 00:45 | @naoya.kyotoguide | https://www.instagram.com/p/DhQQ-T4Obz7/ | Love that August gets a pass for the festivals and your birthday 🎉 February is the one I'd point people to though: cold, quiet and kind on the wallet. |
 | 23 Dec 02:45 | @japanwithmekyoto | https://www.instagram.com/p/DhQUtO7Rby_/ | Toji is such a good call, that pagoda deserves more than a glance from the train window. And if your dates land on the 21st, the monthly flea market fills the grounds from early morning 🙌 |
+| 23 Dec 04:40 | @cakeswithfaces | https://www.instagram.com/p/DhQ3HM5HO-x/ | Nothing looks more at peace than a capybara soaking with yuzu bobbing around it. Such a cosy solstice tradition 🍊 |
 
 Notes 22 Dec 20:47: hashtag pages show "top" posts, mostly 10 h+ old; #kyototrip had the freshest ones. @japan.explores / @tokyo.explores post every few minutes but are 1.5–2.5M aggregators (outside our range). Day result (notifications): @theinvisibletourist replied "Exactly 😏"; our comment on @whatthepato got 5 likes from viewers.
 
@@ -19,3 +20,5 @@ Notes 22 Dec 22:52: all hashtag pages (japantravel, japantrip, kyototrip, tokyot
 Notes 23 Dec 00:45: hashtag pages only show 3 old top posts at first; SCROLL DOWN once, then look for links starting /p/DhQ (today's shortcodes) — #kyototrip gave 3 fresh ones (2–4 h old). @naoya.kyotoguide = individual Kyoto tour guide, English audience, posts get comments fast. Skipped @japanroute.notes (AI visuals, no comments). No fresh post at ~00:40: @tokyoweekender, @japantravelcom, @savvytokyo.
 
 Notes 23 Dec 02:45: hashtag pages need a 3 s wait after each scroll before fresh /p/DhQ links load (#kyototrip again the only one with fresh posts; japantrip, japantravel, lifeinjapan none). @japanwithmekyoto = Yuma, individual Kyoto private-tour guide, 38K, English audience; post was 3 h old with 77 likes but no comments yet (ours is the first). No fresh post at ~02:40: @tokyoweekender, @gaijinpot. Home 'following' feed only shows our own Reels (we follow nobody useful) — not a source.
+
+Notes 23 Dec 04:40: Japan is asleep at this hour: #kyototrip and #japantravel had nothing newer than the two posts already used. UK/US-based Japan creators post now: @cakeswithfaces (Amy, UK, Japan travel + her own cartoons) had a 37-min-old capybara yuzu-bath drawing, 5 likes, no comments yet (ours is the first). Shortcode clock: DhQU ≈ 23:45 MYT, DhQ3 ≈ 04:00 MYT. No fresh post: @japantravelcom.
