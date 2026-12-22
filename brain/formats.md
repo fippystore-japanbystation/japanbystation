@@ -38,7 +38,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | external | remakes of external videos | DROPPED | 0 | Ling 15 Dec 08:42 |
 | oldstyle | pre-v3 pill/text Reels | DROPPED | 0 | Ling 8 Dec (v3 ≈5× views) |
 | shopkinetic | kinetic-typography shopping-guide Reel ("we did the homework"), 15–25 s, numbers count up, guide phone pages slide in; renderer reel/kinetic.py; keyword SHOPALL | TEST from 22 Dec | ~1 (inside the 2 shopping a day) | Ling 21 Dec 23:28 + 23:31 |
-| vs | "Packed vs worth it" Reel: 3 pairs, red PACKED / green WORTH IT tag per shot (reelkit clip label), one fact with a number per alternative; #1 osaka-packed-vs-worth-it-1 (22 Dec) | TEST from 22 Dec | ~1 (2/day for 3 days per Ling) | Ling 22 Dec 12:22 + 12:27 |
+| vs | (WORDING CHANGED 22 Dec 21:32: tags are SKIP / GO HERE (A, test vs-skip) or OVERHYPED / WORTH IT (D, test vs-overhyped), alternate; never "Packed") vs Reel: 3 pairs, red / green tag per shot (reelkit clip label), one fact with a number per alternative; #1 osaka-packed-vs-worth-it-1 (22 Dec) | TEST from 22 Dec | ~1 (2/day for 3 days per Ling) | Ling 22 Dec 12:22 + 12:27 |
 | routes | route-card carousels | PAUSED | 0 | 3 reach (carousels only reach followers), 1 Dec |
 
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
