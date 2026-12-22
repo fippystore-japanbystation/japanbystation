@@ -2783,5 +2783,21 @@
   "posted": true,
   "pin_id": "724516658861447066",
   "posted_at": "2026-12-22 09:5x"
+ },
+ {
+  "id": "car-sapporo-evenings",
+  "type": "carousel",
+  "board": "hokkaido-and-sapporo-travel",
+  "board_id": "724516727494082133",
+  "link": "https://japanbystation.com/sapporo-winter-evenings-to-book",
+  "title": "Sapporo in winter: what to do in the evening, from a lamb feast to Susukino izakaya",
+  "description": "In Sapporo it's dark by 16:22 in late December, so the evenings matter. Ride up Mt Moiwa at about 16:00 for the sunset and city lights, then grill Genghis Khan lamb in the old brick halls of Sapporo Beer Garden. #Sapporo #HokkaidoWinter #JapanTravel",
+  "alt_text": "Four slides: light sculptures at the Sapporo White Illumination with the title Sapporo winter evenings, 4 worth planning; the red-brick Sapporo Beer building about the Beer Garden lamb; Genghis Khan lamb and vegetables on a plate about Mt Moiwa then dinner; and Susukino at night from the TV Tower about a guided izakaya night.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/sapporo-evenings/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/sapporo-evenings/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/sapporo-evenings/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/sapporo-evenings/4.jpg?v=1"
+  ]
  }
 ]
