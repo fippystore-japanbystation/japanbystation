@@ -2759,5 +2759,20 @@
   "posted": true,
   "pin_id": "724516658861435182",
   "posted_at": "2026-12-21 19:3x"
+ },
+ {
+  "id": "car-tokyo-daytrips",
+  "type": "carousel",
+  "board": "tokyo-travel-guide",
+  "board_id": "724516727494082131",
+  "link": "https://japanbystation.com/tokyo-winter-day-trips-to-book",
+  "title": "Tokyo winter day trips: snow monkeys in a hot spring, Fuji in clear skies, Nikko in the snow",
+  "description": "Picture wild monkeys soaking in a steaming pool while snow settles on their fur. That's one day out of Tokyo this winter; Fuji at its clearest and snowy Nikko are the other two. The snow monkey coach leaves Shinjuku at 07:45, and Nikko tours run Tue, Thu and Sat from January. #TokyoWinter #JapanTravel #SnowMonkeys",
+  "alt_text": "Three slides: snow-capped Mount Fuji over the thatched roofs of Oshino Hakkai with the title Tokyo in winter, 3 day trips worth booking; a snow-buried vending machine on the Jigokudani path about the snow monkeys; and Kegon Falls in Nikko about shrines and the falls.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/tokyo-daytrips/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-daytrips/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-daytrips/3.jpg?v=1"
+  ]
  }
 ]
