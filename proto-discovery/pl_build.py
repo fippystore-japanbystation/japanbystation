@@ -23,7 +23,7 @@ def sections(slug):
             a, body = m.group(1), m.group(2)
             if a in ("h-faq", "h-more", "h-sources"): continue
             h = re.search(r'<h2[^>]*>(.*?)</h2>', body, re.S)
-            title = html.unescape(re.sub(r'<[^>]+>', '', h.group(1))).strip() if h else ""
+            title = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<span class="tnum">.*?</span>', '', h.group(1)))).strip() if h else ""   # 22 Dec: drop booking-page trip numbers
             inner = body[h.end():] if h else body
             res.append({"a": a, "t": title, "html": inner})
     _cache[slug] = res
@@ -120,7 +120,9 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "gala-yuzawa": ("gala-yuzawa-ski-day-trip-from-tokyo", "h-gate", "h-train"),
        "lake-ashi": ("gora-to-lake-ashi-bus-or-ropeway", "h-route", "h-abc"),
        "ginzan-onsen": ("tokyo-winter-unique-things-to-book", "h-ginzan", "-"),
-       "ishikari-snowshoe": ("sapporo-winter-activities-to-book", "h-ss", "-")}
+       "ishikari-snowshoe": ("sapporo-winter-activities-to-book", "h-ss", "-"),
+       # 22 Dec
+       "kinosaki-onsen": ("kinosaki-onsen-from-osaka-winter-crab", "h-baths", "h-train")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}

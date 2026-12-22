@@ -1241,7 +1241,11 @@ function route() {
   if (MAP && p[0] !== "map") { MAP.remove(); MAP = null }
   document.body.classList.toggle("feedmode", p[0] === "inspire"); document.body.classList.toggle("mapmode", p[0] === "map");
   window.scrollTo(0, 0); nav(); tripBtn();
-  if (_pv++) ev("page_view", { page_location: location.href, page_title: "Discover " + (p[0] || "home") });
+  { /* 22 Dec (Ling 21 Dec "capture Discover"): one GA4 row per Discover page: /discover/place/<id>, title "<Place> · Discover <Region>" */
+    const path = h.slice(2).split("?")[0].replace(/\/+$/, ""), pl = p[0] === "place" && PL[p[1]], rg = pl ? pl.region : RGN, rn = (REGIONS[rg] && REGIONS[rg].name) || "Japan";
+    const what = pl ? pl.n : p[0] === "guide" && p[1] ? p[1].replace(/-/g, " ") : p[0] === "c" && p[1] ? p[1] + " collection" : p[0] === "search" ? "search: " + (qs().get("q") || "") : p[0] ? p[0] + (p[1] ? " " + decodeURIComponent(p[1]) : "") : "home";
+    const title = what + " · Discover " + rn; try { document.title = title + " · Japan by Station" } catch (e) {}
+    if (_pv++ || path) { const pp = "/discover/" + path + (path ? "/" : ""); ev("page_view", { page_location: location.origin + pp, page_path: pp, page_title: title }) } }
   ev("discover_view", { view: p[0] || "home", item: (p[1] || "").slice(0, 60) });
   if (p[0] === "r") { setRegion(p[1]); const T0 = trip(); if (T0.dest || (T0.st && !START[T0.st])) setTrip({ dest: "", st: (T0.st && START[T0.st]) ? T0.st : "" }); location.replace("#/"); return }
   if (p[0] === "place" && PL[p[1]] && PL[p[1]].region !== RGN) setRegion(PL[p[1]].region);

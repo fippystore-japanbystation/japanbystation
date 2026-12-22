@@ -374,6 +374,17 @@ add("todaiji-kasuga", "Todai-ji Great Buddha and Kasuga Taisha", "sight", "Nara"
     q="東大寺大仏殿", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Daibutsu-den_in_Todaiji_Nara01bs3200.jpg/1280px-Daibutsu-den_in_Todaiji_Nara01bs3200.jpg", "Photo: 663highland, CC BY 2.5, via Wikimedia Commons"))
 
 # stations (no opening info)
+# 22 Dec 2026 (website producer, DISCOVER FIRST: kinosaki-onsen-from-osaka-winter-crab)
+KN = "kinosaki-onsen-from-osaka-winter-crab"
+add("kinosaki-onsen", "Kinosaki Onsen: six bathhouses and winter crab", "onsen", "Kinosaki", KN,
+    "Walk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.",
+    "Kinosaki is a small hot-spring town on the Sea of Japan side, with willows and stone bridges along the Otani River and public bathhouses along its streets. You walk between them in a yukata and wooden sandals, and one day pass opens all of them. In winter it's crab season, from a quick crab bowl to a long crab lunch at an inn, and snow on the roofs if you're lucky. The Kounotori train from Osaka gets there in under three hours with no change, so it works as a long day trip, or as one night if you want the baths after dark.",
+    "Full day or 1 night", ["onsen", "winter", "food", "daytrip", "photo", "romantic", "beyond"], al=["Kinosaki", "Kinosaki Onsen", "Kinosaki onsen", "Ichi-no-yu", "Gosho-no-yu", "Yumepa", "Kounotori", "Konotori"], season="Winter (crab season early November – end of March)",
+    t=164, tt="Kounotori 1: Osaka 08:14 → Kinosaki Onsen 10:58, no change (¥5,940 reserved, each way); last direct train home 18:53 → Osaka 21:36",
+    hl=["Six bathhouses open: ¥800 each, or the Yumepa day pass ¥1,500 (children ¥400 / ¥750)", "Each bathhouse closes on one weekday; Satono-yu is closed for long-term renovation", "Crab season early November to end of March, from a ¥1,100 bowl", "Bus instead: Zentan highway bus from Hankyu Sanbangai 1F, about 3.5 hours, ¥4,100", "Last direct train back to Osaka: 18:53"],
+    av=A(hours="Bathhouses: each closes one weekday (see our guide)", price="Bath pass ¥1,500 · single bath ¥800", status="verified", checked="2026-12-21", src=KN, note="Train times are for Wednesday 13 January 2027 (Yahoo! Transit), in our guide."),
+    q="城崎温泉", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Kinosaki_Onsen_Otani_River_2026-02_ac_%284%29.jpg/1280px-Kinosaki_Onsen_Otani_River_2026-02_ac_%284%29.jpg", "Photo: Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons"))
+
 for sid, n, area, g, why, al, q in [
     ("st-osaka", "Osaka Station / Umeda", "Umeda", "osaka-station-vs-umeda", "JR Osaka and the Umeda stations around it: the north hub for Kyoto, Kobe and the airport buses.", ["Osaka Station", "Umeda", "Osaka-umeda"], "大阪駅"),
     ("st-namba", "Namba", "Namba", "namba-station-which-namba", "Four Namba stations in one area: Nankai for Kansai Airport, Kintetsu for Nara, the Midosuji subway.", ["Namba", "Nankai Namba", "Osaka-Namba"], "難波駅"),

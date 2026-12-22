@@ -1359,3 +1359,9 @@ Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · M
 - 663highland, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:241230_Kinosaki_Ropeway_Toyooka_Hyogo_pref_Japan04s3.jpg
 - そらみみ, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:View_of_Jizoyu_in_Kinosaki,_Toyooka.jpg
 - そらみみ, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kinosaki-Onsen_Station_Sign_and_Limited_Express_%22Konotori%22.jpg
+
+## 22 Dec · sapporo-winter-evenings-to-book (all reused, already logged above; licences re-checked via Commons API where noted)
+- 掬茶, CC BY-SA 4.0 (checked 22 Dec), https://commons.wikimedia.org/wiki/File:City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703a.jpg (hero) + 20260703b (body + FB fb-sapporonight-1 image)
+- Route275, CC BY-SA 4.0, File:Moiwayama_Ropeway_(4thgen).JPG · Douglas Perkins, CC0, File:Genghis_Khan_dish.jpg · MIKI Yoshihito (derivative MrPanyGoff), CC BY 2.0, File:Sapporo_Beer_Museum.jpg · Keith Blayney, CC BY-SA 3.0, File:Susukino-night_from_TV_Tower.JPG · MIKI Yoshihito, CC BY 2.0, File:Jozankei_Onsen,_Sapporo,_Hokkaido_Prefecture;_January_2018_(15).jpg · 禁樹なずな, CC BY-SA 4.0, File:Jotetsu_Bus_Stop_-_Jozankei_shako_mae.JPG · Sorah Fukumori, CC BY 3.0, File:Sapporo_White_Illumination_2016_(184517283).jpeg
+- Discover kinosaki-onsen: Asturio Cantabrio, CC BY-SA 4.0 (checked 22 Dec), File:Kinosaki_Onsen_Otani_River_2026-02_ac_(4).jpg; 663highland CC BY 2.5 Kinosaki_Onsen14n4592.jpg; MaedaAkihiko CC0 Kinosaki-Onsen_Gosho-no-yu.jpg; Nishimuraya Kinosaki Onsen CC BY 2.0 Matsuba_Crab_(34495125900).jpg
+
