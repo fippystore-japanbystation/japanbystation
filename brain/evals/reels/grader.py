@@ -84,7 +84,7 @@ def grade(slug):
     h2 = []
     if os.path.exists(gp):
         h2 = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<h2[^>]*>(.*?)</h2>", open(gp).read(), re.S)]
-    norm = lambda t: re.sub(r"^\d+\s*·\s*", "", re.sub(r"&amp;", "&", t)).strip().lower()
+    norm = lambda t: re.sub(r"^\d+\s*(·\s*)?", "", re.sub(r"&amp;", "&", t)).strip().lower()
     H = {norm(x) for x in h2}
     missing = [m for m in more if norm(m) not in H]
     NUM = {1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight"}

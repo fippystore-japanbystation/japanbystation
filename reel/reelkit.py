@@ -151,6 +151,7 @@ def render(spec, tj, wd, stills=False):
     MAXSHOT = 4.0   # Ling, 23 Nov: a new shot at least every 4 s
     IMG = (".jpg", ".jpeg", ".png", ".webp")
     segs = []       # (file, start, duration)
+    LBL = []        # per-shot label dict {"tag": "PACKED", "color": "red", "place": "Dotonbori"} or None
     for i in order:
         d = B[i][1] - B[i][0]
         clips = S[i].get("clips") or [S[i]["clip"]]
@@ -159,7 +160,8 @@ def render(spec, tj, wd, stills=False):
         assert len(clips) >= nseg, f"scene '{i}' lasts {d:.1f}s: it needs {nseg} different clips/photos in \"clips\" (max {MAXSHOT:.0f}s per shot), it has {len(clips)}"
         use = clips[:max(nseg, min(len(clips), int(-(-d // 2.5))))]   # use extra clips if given, aiming ~2.5-4 s per shot
         for c in use:
-            segs.append((c[0], c[1] if len(c) > 1 else 0.0, d / len(use)))
+            segs.append((c[0], c[1] if len(c) > 1 and not isinstance(c[1], dict) else 0.0, d / len(use)))
+            LBL.append(next((x for x in c[1:] if isinstance(x, dict)), None))   # 22 Dec "vs" format: per-shot PACKED / WORTH IT tag
     files = [x[0] for x in segs]
     assert len(files) == len(set(files)), "a clip or photo is used twice"
     assert all(x[2] <= MAXSHOT + 0.01 for x in segs)
@@ -192,6 +194,18 @@ def render(spec, tj, wd, stills=False):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(flt), "-map", "[out]",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", wd + "base.mp4"], check=True)
 
+    SEGT, _t = [], 0.0
+    for (_f, _s, _d), _l in zip(segs, LBL): SEGT.append((_t, _t + _d, _l)); _t += _d
+    VSCOL = {"red": (226, 56, 43), "green": (31, 164, 99)}
+    def vslabel(d, t):
+        x = next((x for x in SEGT if x[0] <= t < x[1] and x[2]), None)
+        if not x: return
+        L = x[2]; lt = t - x[0]; sc_ = 0.6 + 0.4 * back(lt / .3)
+        f1 = F(int(64 * sc_)); s1 = L["tag"]; f2 = F(int(52 * sc_)); s2 = L.get("place", "")
+        w1 = f1.getlength(s1) + 56; y = 560
+        rr(d, (W/2 - w1/2, y, W/2 + w1/2, y + f1.size + 34), 26, al(VSCOL.get(L.get("color"), COL["coral"]), 1.0))
+        d.text((W/2 - f1.getlength(s1)/2, y + 12), s1, font=f1, fill=(255, 255, 255, 255))
+        if s2: otext(d, ((W - f2.getlength(s2)) / 2, y + f1.size + 54), s2, f2, al(WHITE, 1.0), sw=8)
     EMPH = {x.lower() for x in spec.get("emph", [])}
     ev = [(0.02, "impact")]
     PUNCH = [B[k][0] for k in order[1:-1]] if spec.get("punch", True) else []   # Ling 16 Dec 20:56: default ON ("每当进去另一个重点就这样一下"): impact at each point start
@@ -346,6 +360,7 @@ def render(spec, tj, wd, stills=False):
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
         if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch", True) and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
+        if s not in (order[0], order[-1]): vslabel(d, t)
         caption(d, t, hookscene=(s == order[0]))
         fade = min(1, (END - t) / .35)   # Ling 24 Nov: no fade-in, so the first frame (FB thumbnail) is never black
         if fade < 1: d.rectangle((0, 0, W, H), fill=(0, 0, 0, int(255 * (1 - max(0, fade)))))

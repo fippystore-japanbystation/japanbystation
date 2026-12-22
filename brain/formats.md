@@ -38,6 +38,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | external | remakes of external videos | DROPPED | 0 | Ling 15 Dec 08:42 |
 | oldstyle | pre-v3 pill/text Reels | DROPPED | 0 | Ling 8 Dec (v3 ≈5× views) |
 | shopkinetic | kinetic-typography shopping-guide Reel ("we did the homework"), 15–25 s, numbers count up, guide phone pages slide in; renderer reel/kinetic.py; keyword SHOPALL | TEST from 22 Dec | ~1 (inside the 2 shopping a day) | Ling 21 Dec 23:28 + 23:31 |
+| vs | "Packed vs worth it" Reel: 3 pairs, red PACKED / green WORTH IT tag per shot (reelkit clip label), one fact with a number per alternative; #1 osaka-packed-vs-worth-it-1 (22 Dec) | TEST from 22 Dec | ~1 (2/day for 3 days per Ling) | Ling 22 Dec 12:22 + 12:27 |
 | routes | route-card carousels | PAUSED | 0 | 3 reach (carousels only reach followers), 1 Dec |
 
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
@@ -68,3 +69,4 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 22 Dec 02:30 MYT: commons Garinko2 (icebreaker redo, push-in) · commons Kinosaki Otani River 2026-02 (kinosaki redo) · pexels 34766461 (mt-fuji-5th redo, Fuji from ferry) · commons Kuromon-ichiba 201408 → pexels 30484176 (osaka-markets-v2) · pexels 28164172 (sapporo-foods-v2, lamb on iron pan)
 - 22 Dec 04:30 MYT: commons Jonidan bout 2009 Sep → pexels 37606282 (osaka-sumo-show-before-march, d) · commons Asahiyama zoo Penguin (Keyaki) → pexels 37564964 (asahiyama-penguin-tour-pick-the-route, c) · commons Fukubukuro-5000yen-2010 → pexels 28869249 (tokyo-new-year-sales-go-on-the-2nd, b)
 - 22 Dec 10:20 MYT: pexels 5775824 (japan-winter-dark-by-430, d) · 30484175 (osaka-january-plan-these-2-nights, a) · 12463020 (kyoto-station-gifts-go-on-a-saturday, d) · commons Asakusa Public Hall → pexels 18688462 (tokyo-january-passport-saves-3000, b)
+- 22 Dec 14:10 MYT: commons Moiwa night view 20260703a → pexels 36392830 (sapporo-night-view-up-by-4, d) · pexels 31923752 (osaka-packed-vs-worth-it-1, f vs) · pexels 5855039 (nishiki-market-dont-eat-while-walking, c)

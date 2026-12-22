@@ -1,0 +1,186 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-night-view-up-by-4",
+ "format": "daytrip",
+ "test": "moretips",
+ "booking_page": "sapporo-winter-evenings-to-book",
+ "keyword": "SAPPORONIGHT",
+ "guide": "sapporo-winter-evenings-to-book",
+ "music": "m_kyotoriver.mp3",
+ "series": "Hokkaido this winter",
+ "opening_type": "d-question-instant-answer",
+ "hook_type": "QUESTION + INSTANT ANSWER (THE TIME) → 2 POINTS",
+ "opening_clip": "commons:City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703a (push-in) → pexels:36392830 Sapporo TV Tower street at night",
+ "emph": [
+  "4 pm",
+  "4:20",
+  "¥2,100",
+  "9:30",
+  "6",
+  "7"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Moiwa"
+ ],
+ "more": [
+  "A Susukino food night with a local guide",
+  "An onsen afternoon in Jozankei, back for dinner"
+ ],
+ "promise": "Booking-page round: first Reel for sapporo-winter-evenings-to-book (SAPPORONIGHT, page live 22 Dec 09:55). Facts from the page (checked 22 Dec on mt-moiwa.jp / sapporo-bier-garten.jp): night view from 16:22 on 22 Dec (sunset 16:02), ropeway + mini cable car ¥2,100 adult return, last ride up 21:30, closed 31 Dec + 1 Jan; Beer Garden Genghis Khan lamb in the brick halls, open 11:30-21:00, closed 31 Dec; page advises Moiwa first then dinner start 18:00-19:00; smoky -> leave the good jacket. Decision Reel (when + in which order), not a schedule. moretips: 2 more evenings = page h2 3 + 4.",
+ "hook": {
+  "tag": "SAPPORO THIS WINTER",
+  "lines": [
+   "Sapporo night view?",
+   "Be up by 4 pm"
+  ],
+  "short": "Sapporo night view?|Be up by 4 pm"
+ },
+ "cover": {
+  "title": "Sapporo night view?|[Be up by 4 pm]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sn_36392830.mp4",
+  "t": 4
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sn_moiwa_a.jpg"
+    ],
+    [
+     "sn_36392830.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo's night view? Be up by four p.m.",
+     "Sapporo's night view? Be up by 4 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sn_ropeway.jpg"
+    ],
+    [
+     "sn_10805786.mp4",
+     2.0
+    ],
+    [
+     "sn_moiwa_b.jpg"
+    ],
+    [
+     "sn_31150442.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Mount Moiwa, before dark.",
+     "One: Mt Moiwa, before dark."
+    ],
+    [
+     "In late December the night view starts around four twenty.",
+     "Late December: night view from 4:20."
+    ],
+    [
+     "The ropeway and mini cable car cost two thousand one hundred yen return.",
+     "Ropeway + mini cable car: ¥2,100 return."
+    ],
+    [
+     "Last ride up is nine thirty. Closed December 31 and January 1.",
+     "Last ride up 9:30. Closed Dec 31 + Jan 1."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Mt Moiwa, before dark",
+    "small": "¥2,100 return · last ride up 9:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sn_bm.jpg"
+    ],
+    [
+     "sn_28164172.mp4",
+     3.0
+    ],
+    [
+     "sn_41554461.mp4",
+     2.0
+    ],
+    [
+     "sn_gk.jpg"
+    ],
+    [
+     "sn_5847918.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: then lamb at Sapporo Beer Garden.",
+     "Two: then lamb at Sapporo Beer Garden."
+    ],
+    [
+     "You grill Genghis Khan lamb at your table, in old brick brewery halls.",
+     "Grill your own lamb, in old brick halls."
+    ],
+    [
+     "Book a start around six or seven, so both fit in one evening.",
+     "Book 6 or 7 pm: both fit one evening."
+    ],
+    [
+     "It's closed New Year's Eve. And it's smoky, so skip the good jacket.",
+     "Closed Dec 31. Smoky: skip the good jacket."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Then lamb, 6 or 7 pm",
+    "small": "Sapporo Beer Garden · closed Dec 31"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sn_31150437.mp4"
+    ],
+    [
+     "sn_36400127.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two more evenings in our full guide. Comment D M and we'll send it.",
+     "2 more evenings in our full guide. Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo's night view? Be up by 4 pm 🌃❄️\nHokkaido this winter\n\n1️⃣ Mt Moiwa, before dark\nIn late December the sun sets at about 16:00 and the night view starts around 16:20, so aim to be at the top by about 4 pm: you see the city in daylight, at sunset and lit up. The ropeway + mini cable car costs ¥2,100 return for adults. Last ride up 21:30. Closed 31 Dec and 1 Jan.\n\n2️⃣ Then lamb at Sapporo Beer Garden\nGrill Genghis Khan lamb at your table in the old red-brick brewery halls. Book a start around 18:00–19:00 so Moiwa and dinner fit in one evening. Closed 31 Dec. It's smoky: leave the good jacket at the hotel.\n\n📤 Send this to whoever you're going with.\n💬 2 more evenings in our full guide (a Susukino food night and a Jozankei onsen afternoon). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 掬茶 (CC BY-SA 4.0), Route275 (CC BY-SA 4.0), Douglas Perkins (CC0), MIKI Yoshihito / MrPanyGoff (CC BY 2.0).\n\n#Sapporo #Hokkaido #JapanWinter #JapanTravel #MtMoiwa"
+}

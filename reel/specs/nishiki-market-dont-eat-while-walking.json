@@ -1,0 +1,176 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "nishiki-market-dont-eat-while-walking",
+ "format": "food",
+ "test": "payoff1s",
+ "keyword": "NISHIKI",
+ "guide": "nishiki-market-kyoto-hours-what-to-eat",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "opening_type": "c-dont-mistake",
+ "hook_type": "\"DON'T …\" MISTAKE PUNCHLINE → THE RULE + WHEN TO GO",
+ "opening_clip": "pexels:5855039 Nishiki Tenmangu lanterns at the east end of Nishiki Market (moving) → Commons Joli Rumi 'A view of Nishiki Market' (push-in)",
+ "emph": [
+  "3.3",
+  "10",
+  "120",
+  "5:30",
+  "28",
+  "30",
+  "9"
+ ],
+ "pronounce": [
+  "Nishiki",
+  "Tanaka",
+  "Keiran",
+  "Kyoto"
+ ],
+ "promise": "Food Reel, Kyoto, timely (late December = Nishiki's busiest week). Facts from nishiki-market-kyoto-hours-what-to-eat (checked 13-16 Dec on the Nishiki Market association site + Kyoto City Official Travel Guide): ~390 m lane about 3.3 m wide, ~120 shops; association asks: don't walk while eating, eat at the shop where you bought (official guide: a cardinal rule); ask rather than touch, many shops give samples; most shops ~10:00 to 17:00-18:00; late December busiest week, early January many shops close; Tanaka Keiran dashimaki 9:00-18:00, closed 1-5 Jan. DM: NISHIKI = the guide with the 5 stalls (+ Klook food tour line).",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Nishiki Market?",
+   "Don't eat while walking"
+  ],
+  "short": "Nishiki Market?|Don't eat while walking"
+ },
+ "cover": {
+  "title": "Nishiki Market?|[Don't eat while walking]",
+  "category": "KYOTO FOOD",
+  "color": "coral",
+  "clip": "nk_v_view.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nk_5855039.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Nishiki Market? Don't eat while you walk.",
+     "Nishiki Market? Don't eat while you walk."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_v_squid.jpg"
+    ],
+    [
+     "nk_v_shoppers.jpg"
+    ],
+    [
+     "nk_c2.jpg"
+    ],
+    [
+     "nk_28995349.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: eat where you buy.",
+     "One: eat where you buy."
+    ],
+    [
+     "The lane is about three point three metres wide, so no walking and eating.",
+     "The lane is 3.3 m wide. No walking and eating."
+    ],
+    [
+     "Eat at the stall's counter, hand back the stick, then move on.",
+     "Eat at the counter. Hand back the stick."
+    ],
+    [
+     "And ask before you touch. Many shops give samples.",
+     "Ask before you touch. Many give samples."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Eat where you buy",
+    "small": "The market's own request"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nk_v_pitan.jpg"
+    ],
+    [
+     "nk_v_dec30a.jpg"
+    ],
+    [
+     "nk_c3.jpg"
+    ],
+    [
+     "nk_c1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: go at ten on a weekday.",
+     "Two: go at 10 am on a weekday."
+    ],
+    [
+     "Most shops open around ten, and many close by five thirty.",
+     "Most shops open ~10. Many close by 5:30."
+    ],
+    [
+     "December 28 to 30 is the busiest week of the year.",
+     "Dec 28–30: the busiest week of the year."
+    ],
+    [
+     "Here before ten? Tanaka Keiran's warm rolled omelette opens at nine.",
+     "Before 10? Tanaka Keiran's omelette opens at 9."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "10 am, on a weekday",
+    "small": "Busiest Dec 28–30 · many shut early Jan"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nk_v_view.jpg"
+    ],
+    [
+     "nk_v_dec30b.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for the 5 stalls we'd stop at.",
+     "Comment DM for the 5 stalls we'd stop at."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nishiki Market? Don't eat while you walk 🍢🚫\nKyoto this winter\n\n1️⃣ Eat where you buy\nThe lane is only about 3.3 m wide, so Nishiki's shop association asks you not to walk while eating: eat at the counter of the shop where you bought it, hand back the stick or cup, then move on. Ask before you touch — many shops give samples.\n\n2️⃣ Go at 10 am on a weekday\nMost of the ~120 shops open around 10:00 and many close by 17:30–18:00. 28–30 December is the busiest week of the year, and many shops close in early January. Here before 10? Tanaka Keiran's warm dashimaki (rolled omelette) opens at 9:00 (closed 1–5 Jan).\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the 5 stalls we'd stop at, west to east, with their hours and closing days.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Joli Rumi (CC BY-SA 4.0), Sergiy Galyonkin (CC BY-SA 2.0), Hyppolyte de Saint-Rambert (CC BY-SA 4.0), Pitan (CC BY-SA 3.0), Nesnad (CC BY 4.0), june29 (CC BY 2.0), collinox (CC BY 2.0).\n\n#Kyoto #NishikiMarket #KyotoFood #JapanTravel #JapanWinter"
+}

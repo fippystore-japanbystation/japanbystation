@@ -1,0 +1,259 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-packed-vs-worth-it-1",
+ "format": "vs",
+ "test": "vsreel",
+ "viral": true,
+ "keyword": "LOCAL",
+ "guide": "osaka-live-like-a-local",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka like a local",
+ "opening_type": "f-packed-vs-worth-it",
+ "hook_type": "PACKED vs WORTH IT, 3 pairs (Ling 22 Dec 12:22/12:27: as a Reel, not a carousel)",
+ "opening_clip": "pexels:31923752 Dotonbori at night, crowds walking along the canal",
+ "emph": [
+  "2.6",
+  "¥100",
+  "12",
+  "¥2,000",
+  "8",
+  "free"
+ ],
+ "pronounce": [
+  "Dotonbori",
+  "Tenma",
+  "Umeda",
+  "Nakazakicho",
+  "Osaka"
+ ],
+ "promise": "vs Reel #1 (Ling 22 Dec 12:27: the 'packed vs worth it' comparison made as Reels). Pairs from the cancelled carousel vs-osaka-kyoto-1, Osaka-only so one DM guide fits. Facts: Tenma one stop from Osaka Station on the Loop Line, Tenjinbashisuji ~2.6 km covered street, sushi plates from about ¥100 (tenma-tenjinbashisuji-local-guide + osaka-live-like-a-local); Nakazakicho ~12 min / 800 m walk from Osaka Station, old houses turned into cafes (nakazakicho-vs-umeda-hotel, fares since 5 Nov 2025); Tombori River Cruise ¥2,000, evening boats sell out (osaka-amazing-pass-worth-it, official participating-attractions page checked 6 Dec); 8 free city ferries for pedestrians and bikes, no service 1 Jan (osaka-live-like-a-local, Osaka City Construction Bureau). Never calls a place bad: 'busy/packed/sells out' only. DM: LOCAL = Osaka like-a-local guide (Tenma, Tsuruhashi, the price check, the free ferries).",
+ "hook": {
+  "tag": "OSAKA EDITION",
+  "lines": [
+   "Packed vs worth it:",
+   "Osaka edition"
+  ],
+  "short": "Packed vs worth it:|Osaka edition"
+ },
+ "cover": {
+  "title": "Packed vs worth it|[Osaka edition]",
+  "category": "OSAKA LIKE A LOCAL",
+  "color": "coral",
+  "clip": "vs_31923752.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "vs_31923752.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Packed versus worth it: Osaka edition.",
+     "Packed vs worth it: Osaka edition."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "vs_38495830.mp4",
+     1.0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Dotonbori"
+     }
+    ],
+    [
+     "vs_tenma3.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Tenma"
+     }
+    ],
+    [
+     "vs_31337540.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Tenjinbashisuji"
+     }
+    ],
+    [
+     "vs_tenma1.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "2.6 km, covered"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Dotonbori at night is shoulder to shoulder.",
+     "One: Dotonbori at night? Shoulder to shoulder."
+    ],
+    [
+     "Ride one stop from Osaka Station to Tenma instead.",
+     "Ride 1 stop from Osaka Station to Tenma."
+    ],
+    [
+     "Two point six kilometres of covered street.",
+     "2.6 km of covered street."
+    ],
+    [
+     "Sushi plates start at about a hundred yen.",
+     "Sushi plates from about ¥100."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Tenma, not Dotonbori",
+    "small": "1 stop from Osaka Station"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "vs_33697933.mp4",
+     6.0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Umeda's big malls"
+     }
+    ],
+    [
+     "vs_31923749.mp4",
+     2.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "12 min walk"
+     }
+    ],
+    [
+     "vs_35213031.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Nakazakicho"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Umeda's big malls are busy, and full of brands you know.",
+     "Two: Umeda's malls? Busy, brands you know."
+    ],
+    [
+     "Walk twelve minutes from Osaka Station to Nakazakicho.",
+     "Walk 12 min from Osaka Station to Nakazakicho."
+    ],
+    [
+     "Its old houses are now small cafés and shops.",
+     "Old houses, now small cafés and shops."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Nakazakicho, not the malls",
+    "small": "12 min walk from Osaka Station"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "vs_29006525.mp4",
+     1.0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "River cruise ¥2,000"
+     }
+    ],
+    [
+     "vs_ferry1.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Free city ferry"
+     }
+    ],
+    [
+     "vs_ferry2.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "8 routes, free"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the river cruise is two thousand yen, and evening boats sell out.",
+     "Three: river cruise ¥2,000. Evening boats sell out."
+    ],
+    [
+     "Osaka also runs eight city ferries, and they're free.",
+     "Osaka runs 8 city ferries. All free."
+    ],
+    [
+     "Locals ride them to work, with their bikes.",
+     "Locals ride them to work, with bikes."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Free ferry, not the cruise",
+    "small": "8 routes · free · not on Jan 1"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "vs_38495787.mp4",
+     2.0
+    ],
+    [
+     "vs_39438148.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send our local Osaka guide.",
+     "Comment DM: we'll send our local Osaka guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: Osaka edition 👎👍\nOsaka like a local\n\n1️⃣ Dotonbori at night → Tenma\nDotonbori is shoulder to shoulder after dark. Ride one stop from Osaka Station (Loop Line) to Tenma: Tenjinbashisuji is about 2.6 km of covered shopping street, with sushi plates from about ¥100.\n\n2️⃣ Umeda's big malls → Nakazakicho\nUmeda's malls are busy and full of brands you already know. Walk about 12 minutes from Osaka Station to Nakazakicho, where old houses are now small cafés and shops.\n\n3️⃣ The river cruise → a free city ferry\nThe Tombori River Cruise is ¥2,000 and evening boats sell out. Osaka also runs 8 city ferries, free for walkers and bikes, used by locals to get to work (no service on 1 January).\n\nDotonbori, the malls and the cruise are still worth seeing once — just go in knowing they're busy.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send our local Osaka guide: Tenma, Tsuruhashi, what a night there costs, and the free ferries.\n\n🎥📷 Video clips and photos: Pexels. Photos via Wikimedia Commons: nakashi (CC BY-SA 2.0), Mc681 (CC BY-SA 4.0), ブルーノ・プラス (CC BY-SA 4.0).\n\n#Osaka #OsakaTravel #JapanTravel #Dotonbori #JapanWinter"
+}
