@@ -237,8 +237,9 @@ def _lb(href,title,sub="",cls="",ext=True,ic="",tag=""):
 # v3 (Ling 22:34): soft green background that stands out, guides first, lively descriptions, an icon on every button.
 _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 100%)!important;min-height:100%}"
  "body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important;color:#1f2a24}"
- ".lbw{max-width:440px;margin:0 auto;padding:30px 18px 28px;text-align:center}"
- ".lbw .lg{width:76px;height:76px;border-radius:50%;display:block;margin:0 auto 10px;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}"
+ ".lbw{max-width:440px;margin:0 auto;padding:18px 18px 28px;text-align:center}"
+ ".lbw .lhd{display:flex;align-items:center;gap:12px;text-align:left;margin:0 2px 16px}.lbw .lhd .lead{margin:2px 0 0!important}"
+ ".lbw .lg{width:56px;height:56px;flex:0 0 56px;border-radius:50%;display:block;margin:0;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}"
  ".lbw h1{font-size:21px!important;margin:0;font-weight:800;color:#163a26;line-height:1.2}"
  ".lbw .lead{font-size:15px;line-height:1.4;color:#2f5a41;margin:4px 0 20px}"
  ".lbw a.lb{display:flex!important;align-items:center!important;gap:12px;width:auto!important;text-align:left!important;"
@@ -261,10 +262,10 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
 # Ling 12 Dec 00:50: the big card was too big. Now a normal-size button right under the main-site button, in its own colour.
 _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="For first-timers") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
-_links_inner=(_LB_CSS+'<main class="lbw"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="76" height="76">'
- +'<h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p>'
+_links_inner=(_LB_CSS+'<main class="lbw"><div class="lhd"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="56" height="56">'
+ +'<div><h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p></div></div>'
  +_lb("/discover/","Discover Japan","Find things to do in Hokkaido, Osaka and Tokyo, save the ones you like and open our checked guides",cls="main",ext=False,ic="✨",tag="New · Beta")
- +_lb("/shopping-guide/","Things Cheaper in Japan","Luxury pieces that cost less in Tokyo and Osaka: US edition and Asia Edition (Singapore prices). Start with 50, free",cls="shop",ext=False,ic="🛍️",tag="Shopping")  # Ling 20 Dec 13:02: shopping section, more products later
+ +_lb("/shopping-guide/","Ultimate Shopping Guide in Japan","What's really worth buying in Japan: we compare the prices with other countries for you",cls="shop",ext=False,ic="🛍️",tag="Shopping · Free")  # Ling 20 Dec 13:02: shopping section, more products later
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
    # Ling 17 Dec 07:40: a place people can click straight into the Beta
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1
