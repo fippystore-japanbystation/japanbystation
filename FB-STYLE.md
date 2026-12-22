@@ -256,6 +256,20 @@ OWN PAGE 13 Dec: 22 followers (+0). 10 FB Reels in 24 h, only 2 got a real test 
 Re-checks 21 Dec: HLG kids "wrong days over New Year" 55 → **323 / 2 / 55 shares** (3 days); japan-guide Hikari car rule change 88 → 104 / 20 comments; japan-guide waterfall next to a big station 30 → 36 (final, low).
 Progress (21 Dec): 8 new samples from 3 pages today (HLG, japan-guide, Tokyo Cheapo; FB feeds stalled on loading after 1–2 posts on 2 pages). Learning: exact time/date in line 1 + a day calendar for families = the share winners; link-out product posts and plain questions stay low. Profile v1 stands (no own-page verdict: our text posts 0–5 views).
 OWN PAGE 21 Dec: 33 followers (+3). Text posts 0–5 views (Nara two stations 4, Miyajima torii 3, lead magnet 0). DECISION of 29 Nov stands.
+- 22 Dec · METHOD: page feeds stalled after 1 post again (HLG), so 3 FB post searches ("japan travel tips december", "tokyo new year what is open", "osaka kyoto winter tips"; group questions and personal posts skipped; strong and older posts over-represented). Figures = reactions / comments / shares as shown.
+- 22 Dec · Hokkaido Local Guide (4.1K, usual ~15–150) · rule change with a month: "your power bank can fly in this month and be taken away on the way home" · 20 / 2 / 7 at hours · re-check (now pins a paid itinerary as "start here")
+- 22 Dec · Japanese (page, usual ~25) · "Japan is beautiful all year, but your month changes the trip" → month-by-month · **385 / 51 / 152** · ~15× (2nd hit in 3 days after the Tokyo snow alert)
+- 22 Dec · Wild Lens Japan (NEW, AI-labelled) · "best places to visit in Tokyo" list + 5 photos · 307 / 11 / 79 · usual not checked
+- 22 Dec · Time Out Tokyo (verified) · [sponsored] New Year by the bay: fireworks, drones, food · 74 / 1 / 8 · low for its size (sponsored, rule 4)
+- 22 Dec · Let's Explore (AI-labelled) · "visiting in January? the wrong clothes are only half the problem" → closed restaurants, booked trains · 86 / **99** / 18 · comments > reactions
+- 22 Dec · Tokyo Volunteer Guide (NEW) · New Year preparations at a market street · 14 / 2 · low (event description, no payoff)
+- 22 Dec · Niño Contreras Kalaw (creator) · "10 things I wish I knew before Osaka in January" · **603 / 7 / 102** · high (2nd "wish I knew + city + month" hit on his page)
+- 22 Dec · Japan Craft Experiences (NEW, AI-labelled) · "Kyoto in winter: fewer crowds, more magic" (mood opener) · 1 · low (rule 4)
+- 22 Dec · Discover Japan (verified) · "snow day trip from Kyoto or Osaka, no Hokkaido needed" (album) · 8 / 21 · comments > reactions, low reach
+- 22 Dec · Kyoto kimono rental shop (NEW, business) · "kimono in Kyoto in winter: your top questions answered" FAQ + save · **1K / 23 / 32** · high for a shop (FAQ format beats its selling)
+Re-checks 22 Dec: Discover Japan "pack this, not that" 14 / 22 (unchanged since 19 Dec).
+Progress (22 Dec): 10 new samples from 10 pages (5 new sources) → ≈ 309 samples from ≈ 70 pages/groups. Learning: MONTH-NAMED planning ("in January", "your month changes the trip") is today's share winner on 3 pages (152, 102, 99 comments) — same as keiko.mtfuji month planning on IG; mood openers and sponsored event posts stay low. FAQ "your top questions answered" lifts even a shop page. → PERF E53. Profile v1 unchanged (hook B "timely/dated" gets one more page).
+OWN PAGE 22 Dec: 33 followers (±0). Text posts: Hiroshima+Miyajima one day 0 at 9 h, Enoshima escalator 0 at 7 h, Kamakura mistake 0 at 1 h; older 4–7 (final). P2 unchanged. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; A/B/C restarts at ~200 followers.
 
 ## Profile v0.2 additions (25 Nov, 34 samples / 11 pages — v1 on 26 Nov)
 9. The biggest winners on 2 pages are CONTRAST hooks that take the reader's side against a pain: overtourism/crowds → a quiet place (JapanTravel 19.6K and 345, both far above usual; Japan Cheapo 24 Nov page-high). Seen on 3 pages.
