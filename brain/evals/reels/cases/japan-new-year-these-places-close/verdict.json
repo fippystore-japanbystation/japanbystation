@@ -1,0 +1,20 @@
+{
+ "slug": "japan-new-year-these-places-close",
+ "spec": "reel/specs/japan-new-year-these-places-close.json",
+ "video": "reel/out/japan-new-year-these-places-close.mp4",
+ "why_in_set": "Reels run 23 Dec ~09:10 MYT: daily VIRAL (Japan-wide, timely for 28 Dec–3 Jan): big sights shut (Osaka Castle tower 28 Dec–1 Jan, Shinjuku Gyoen 29 Dec–3 Jan, Mt Moiwa 31 Dec + 1 Jan) + shops/cash (dept stores shut 1 Jan, some 2 Jan; banks 31 Dec–3 Jan, konbini ATMs work). Facts checked this run on osaka-info.jp + env.go.jp; HATSUMODE DM.",
+ "judge": {
+  "J1 opening shows the real place first (Osaka Castle through its gate, moving people)": {
+   "pass": true,
+   "why": "pexels 31980668 at 0 s, castle at 2.5 s"
+  },
+  "J2 pop captions big and readable, short title at top": {
+   "pass": true,
+   "why": "checked on --stills sheet"
+  },
+  "J3 note": {
+   "pass": true,
+   "why": "Shinjuku Gyoen line plays over a snowy Tokyo park (Kokyo Gaien look) with no place tag on screen; Moiwa line over real Sapporo night/mountain clips"
+  }
+ }
+}

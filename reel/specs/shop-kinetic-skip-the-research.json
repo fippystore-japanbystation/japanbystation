@@ -1,0 +1,333 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "pace": {
+  "scene_gap": 0.12,
+  "sentence_gap": 0.06
+ },
+ "speed": 1.12,
+ "sharp_fit": true,
+ "format": "shopkinetic",
+ "test": "shopkinetic",
+ "keyword": "SHOPALL",
+ "pronounce": [],
+ "slug": "shop-kinetic-skip-the-research",
+ "music": "m_japansnacks.mp3",
+ "angle": "know-before-you-go",
+ "viral": false,
+ "opening_type": "c-dont-mistake (\"Skip the research\" punchline over a walking POV in a covered shopping arcade)",
+ "opening_clip": "pexels:10677739 (walking POV down a covered Japanese shopping arcade)",
+ "grader_note": "shopkinetic is 15–25 s by Ling's 21 Dec 23:28 rule, so Q11 (content ≥ 20 s) and Q17 (30–45 s) are expected to fail for this format only; DM ending wording is the shopping one.",
+ "promise": "shopkinetic #2 (Ling 21 Dec 23:28/23:31): message = we did the homework, so you shop instead of researching. Allowed numbers only: 1,599 pieces (US edition), 1,565 (Asia Edition, Singapore prices), 38 brands, free list of 50, no email. No brand/product names, no price pairs, no yen talk. Keyword SHOPALL → /shopping-guide/ (both editions). Different wording + footage from #1 (no clip reused).",
+ "colors": {
+  "research": "coral",
+  "38": "sun",
+  "brands": "sun",
+  "free": "mint",
+  "email": "sun",
+  "50": "mint",
+  "straight": "mint",
+  "asia": "coral",
+  "singapore": "coral",
+  "dm": "coral",
+  "list": "mint",
+  "1,599": "sun",
+  "1,565": "coral"
+ },
+ "bg": [
+  [
+   "sk2_10677739.mp4",
+   3.0
+  ],
+  [
+   "sk2_30835886.mp4",
+   5.2
+  ],
+  [
+   "sk2_35516588.mp4",
+   4.4
+  ],
+  [
+   "sk2_30484176.mp4",
+   14
+  ]
+ ],
+ "phones": {
+  "from": 7.5,
+  "imgs": [
+   "../site/shopping-guide/branded-luxury/img/free-page.jpg",
+   "../site/shopping-guide/branded-luxury-asia/img/free-cover.jpg",
+   "../site/shopping-guide/branded-luxury/img/full-index.jpg"
+  ]
+ },
+ "hook": {
+  "tag": "JAPAN SHOPPING",
+  "lines": [
+   "Shopping in Japan?",
+   "Skip the research."
+  ],
+  "short": "Shopping in Japan?|Skip the research"
+ },
+ "cover": {
+  "title": "Shopping in Japan?|[Skip the research]",
+  "category": "JAPAN SHOPPING",
+  "color": "coral"
+ },
+ "lines": {
+  "0": [
+   [
+    "Shopping"
+   ],
+   [
+    "in",
+    "Japan?"
+   ],
+   [
+    "Skip",
+    "the"
+   ],
+   [
+    "research."
+   ]
+  ],
+  "1": [
+   [
+    "We",
+    "compared"
+   ],
+   [
+    "38"
+   ],
+   [
+    "brands."
+   ]
+  ],
+  "2": [
+   [
+    "1,599"
+   ],
+   [
+    "designer"
+   ],
+   [
+    "pieces."
+   ]
+  ],
+  "3": [
+   [
+    "Piece"
+   ],
+   [
+    "by",
+    "piece."
+   ]
+  ],
+  "4": [
+   [
+    "Find"
+   ],
+   [
+    "yours."
+   ]
+  ],
+  "5": [
+   [
+    "Then",
+    "walk"
+   ],
+   [
+    "straight",
+    "in."
+   ]
+  ],
+  "6": [
+   [
+    "No",
+    "price"
+   ],
+   [
+    "checking"
+   ],
+   [
+    "in",
+    "the",
+    "shop."
+   ]
+  ],
+  "7": [
+   [
+    "From"
+   ],
+   [
+    "Asia?"
+   ]
+  ],
+  "8": [
+   [
+    "1,565"
+   ],
+   [
+    "pieces."
+   ]
+  ],
+  "9": [
+   [
+    "With"
+   ],
+   [
+    "Singapore"
+   ],
+   [
+    "prices."
+   ]
+  ],
+  "10": [
+   [
+    "Comment",
+    "DM"
+   ],
+   [
+    "for",
+    "our",
+    "free"
+   ],
+   [
+    "shopping",
+    "guide."
+   ]
+  ],
+  "11": [
+   [
+    "Free",
+    "list"
+   ],
+   [
+    "of",
+    "50."
+   ],
+   [
+    "No",
+    "email."
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk2_10677739.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Shopping in Japan? Skip the research.",
+     "Shopping in Japan? Skip the research."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk2_30835886.mp4"
+    ],
+    [
+     "sk2_30835886.mp4"
+    ],
+    [
+     "sk2_30835886.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "We compared thirty-eight brands.",
+     "We compared 38 brands."
+    ],
+    [
+     "One thousand five hundred ninety-nine designer pieces.",
+     "1,599 designer pieces."
+    ],
+    [
+     "Piece by piece.",
+     "Piece by piece."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk2_35516588.mp4"
+    ],
+    [
+     "sk2_35516588.mp4"
+    ],
+    [
+     "sk2_35516588.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Find yours.",
+     "Find yours."
+    ],
+    [
+     "Then walk straight in.",
+     "Then walk straight in."
+    ],
+    [
+     "No price checking in the shop.",
+     "No price checking in the shop."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk2_30484176.mp4"
+    ],
+    [
+     "sk2_30484176.mp4"
+    ],
+    [
+     "sk2_30484176.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "From Asia?",
+     "From Asia?"
+    ],
+    [
+     "One thousand five hundred sixty-five pieces.",
+     "1,565 pieces."
+    ],
+    [
+     "With Singapore prices.",
+     "With Singapore prices."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk2_30484176.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free shopping guide.",
+     "Comment DM for our free shopping guide."
+    ],
+    [
+     "Free list of fifty. No email.",
+     "Free list of 50. No email."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shopping in Japan? Skip the research 🛍️🇯🇵\nJapan shopping\n\nWe compared 38 brands, piece by piece: 1,599 designer pieces with the Japan price, the price back home, the store and the model code. Find the piece you want, then walk straight in. No checking prices in the shop.\n\nFrom Asia? The Asia Edition has 1,565 pieces with Singapore prices.\n\nStart with the free list of 50: it downloads straight away, no email needed.\n\n📤 Send this to whoever you're shopping with.\n💬 Comment DM for our free Japan shopping guide (both editions). Free download, no email.\n\n🎥 Video clips: Pexels.\n\n#JapanShopping #TokyoShopping #OsakaShopping #JapanTravel #ShoppingInJapan"
+}

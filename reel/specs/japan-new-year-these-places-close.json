@@ -1,0 +1,177 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-new-year-these-places-close",
+ "format": "viral",
+ "viral": true,
+ "keyword": "HATSUMODE",
+ "guide": "new-year-in-tokyo-2026-2027",
+ "music": "m_tokyostroll.mp3",
+ "series": "Japan over New Year",
+ "opening_type": "b-number-date",
+ "hook_type": "SITUATION + PUNCHLINE (WHAT CLOSES) → 2 POINTS WITH DATES",
+ "opening_clip": "pexels:31980668 (visitors walking through the gate toward Osaka Castle)",
+ "test": "payoff1s",
+ "emph": [
+  "Dec 28",
+  "Jan 1",
+  "Jan 3",
+  "Jan 2",
+  "ATMs"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Shinjuku Gyoen",
+  "Sapporo",
+  "Moiwa"
+ ],
+ "promise": "Viral (everyone in Japan over New Year). Facts checked 23 Dec: Osaka Castle Main Tower closed 28 Dec–1 Jan (osaka-info.jp official spot page); Shinjuku Gyoen closed 29 Dec–3 Jan (env.go.jp official guide); Mt Moiwa ropeway closed 31 Dec + 1 Jan (official site, checked 22 Dec, sapporo-winter-evenings-to-book); department stores closed 1 Jan, Hankyu Umeda + GINZA SIX also 2 Jan, Takashimaya Tokyo to the 3rd (their own notices, our guides 15–19 Dec); banks 31 Dec–3 Jan, convenience-store ATMs work (new-year-in-tokyo-2026-2027). DM: HATSUMODE = Tokyo New Year guide (day by day, all-night trains, hatsumode, osechi, sales).",
+ "hook": {
+  "tag": "JAPAN OVER NEW YEAR",
+  "lines": [
+   "New Year in Japan?",
+   "These places close"
+  ],
+  "short": "New Year in Japan?|These places close"
+ },
+ "cover": {
+  "title": "New Year in Japan?|[These close]",
+  "category": "JAPAN OVER NEW YEAR",
+  "color": "coral",
+  "clip": "ny_castle.mp4",
+  "t": 2.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ny_castlegate.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "New Year in Japan? These places close.",
+     "New Year in Japan? These places close."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ny_castle.mp4"
+    ],
+    [
+     "ny_snowpark.mp4"
+    ],
+    [
+     "ny_sapnight.mp4"
+    ],
+    [
+     "ny_sapmtn.mp4"
+    ],
+    [
+     "ny_shrinecrowd.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: big sights shut for days.",
+     "One: big sights shut for days."
+    ],
+    [
+     "Osaka Castle's tower: the twenty-eighth to the first.",
+     "Osaka Castle: shut Dec 28 – Jan 1."
+    ],
+    [
+     "Tokyo's Shinjuku Gyoen garden: the twenty-ninth to the third.",
+     "Shinjuku Gyoen: Dec 29 – Jan 3."
+    ],
+    [
+     "Sapporo's Mount Moiwa ropeway: the thirty-first and the first.",
+     "Mt Moiwa ropeway: Dec 31 + Jan 1."
+    ],
+    [
+     "Shrines stay open, with the biggest crowds.",
+     "Shrines stay open, with the biggest crowds."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Big sights shut",
+    "small": "Osaka Castle · Shinjuku Gyoen · Mt Moiwa"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ny_escal.mp4"
+    ],
+    [
+     "ny_konbini.mp4"
+    ],
+    [
+     "ny_lawson.mp4"
+    ],
+    [
+     "ny_ema.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: shops and cash.",
+     "Two: shops and cash."
+    ],
+    [
+     "Department stores close on the first. Some on the second too.",
+     "Dept stores: shut Jan 1. Some Jan 2 too."
+    ],
+    [
+     "Banks close the thirty-first to the third.",
+     "Banks: Dec 31 – Jan 3."
+    ],
+    [
+     "Convenience store A T Ms still work.",
+     "Convenience-store ATMs still work."
+    ],
+    [
+     "Send this to whoever's planning your New Year.",
+     "Send this to whoever's planning your New Year."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Shops and cash",
+    "small": "Stores shut Jan 1 · banks to Jan 3"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ny_snowshrine.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our New Year guide, day by day.",
+     "Comment DM for our New Year guide, day by day."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Year in Japan? These places close 🎍⛔\nJapan over New Year\n\n1️⃣ Big sights shut for days\nOsaka Castle's main tower is closed 28 December–1 January. Tokyo's Shinjuku Gyoen garden is closed 29 December–3 January. Sapporo's Mt Moiwa ropeway is closed on 31 December and 1 January. Shrines stay open, and they're the busiest places of all.\n\n2️⃣ Shops and cash\nMost department stores close on 1 January, and some stay shut on the 2nd too (Hankyu Umeda and GINZA SIX are closed 1–2 January). Banks close 31 December–3 January, but convenience-store ATMs keep working, so get cash there.\n\n📤 Send this to whoever's planning your New Year.\n💬 Comment DM and we'll send our New Year guide, day by day: what's open, the all-night trains and when the sales start.\n➕ Follow for more Japan tips.\n\n🎥 Video clips: Pexels.\n\n#JapanTravel #JapanNewYear #Tokyo #Osaka #Sapporo"
+}

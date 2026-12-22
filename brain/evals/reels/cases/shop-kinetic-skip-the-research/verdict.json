@@ -1,0 +1,16 @@
+{
+ "slug": "shop-kinetic-skip-the-research",
+ "spec": "reel/specs/shop-kinetic-skip-the-research.json",
+ "video": "reel/out/shop-kinetic-skip-the-research.mp4",
+ "why_in_set": "Reels run 23 Dec ~09:10 MYT: shopkinetic #2 (Ling 21 Dec 23:28/23:31), new wording 'skip the research' + new footage, allowed numbers only (38 brands, 1,599, 1,565, free 50, no email), SHOPALL. Q11/Q17 fail by design (15–25 s format).",
+ "judge": {
+  "J1 kinetic words readable over moving shopping footage, count-up 0→1,599": {
+   "pass": true,
+   "why": "checked on --stills sheet"
+  },
+  "J2 no brand/product names, no price pairs": {
+   "pass": true,
+   "why": "text + caption checked"
+  }
+ }
+}
