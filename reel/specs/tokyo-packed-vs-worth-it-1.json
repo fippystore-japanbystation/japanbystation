@@ -1,0 +1,235 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "format": "vs",
+ "test": "vs",
+ "viral": true,
+ "slug": "tokyo-packed-vs-worth-it-1",
+ "keyword": "NIGHTWALKS",
+ "guide": "tokyo-night-walks",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo after dark",
+ "opening_type": "f-packed-vs-worth-it",
+ "hook_type": "PACKED vs WORTH IT, 3 pairs (Ling 22 Dec 12:35 brief, Tokyo edition from our guides)",
+ "opening_clip": "pexels:34183482 crowds moving in front of Kaminarimon, Asakusa",
+ "emph": [
+  "11",
+  "¥3,400",
+  "202",
+  "10",
+  "3,000",
+  "¥1,800"
+ ],
+ "pronounce": [
+  "Nakamise",
+  "Asakusa",
+  "Shibuya",
+  "Senso-ji"
+ ],
+ "promise": "vs Reel, Tokyo edition, all from our guides: Nakamise midday = 'the busiest walk', 250 m / ~90 stalls (sensoji-morning-or-evening, checked 23 Nov, GO TOKYO); Senso-ji gates/pagoda/hall lit sunset to about 23:00, free, closed stalls show painted shutters (same + tokyo-night-walks); Shibuya Sky web ¥3,400 from 15:00, the 15:40-16:00 sunset slots sell out first, web sold out = counter sold out (shibuya-sky-tickets-sunset, official site 14 Dec); Tokyo Metropolitan Government Building South Observatory 202 m, free, to 22:00 (last entry 21:30), allow 20-30 min for the lift queue (tokyo-night-walks); Shibuya Crossing up to ~3,000 people per green; MAG8 rooftop straight above, ¥1,800 incl. one drink, last entry 21:30 (shibuya-crossing-view + tokyo-night-walks, checked 23-27 Nov). DM NIGHTWALKS = 4 Tokyo night walks (Asakusa, Shinjuku free view + Hanazono Shrine, Shibuya 3 angles, Roppongi) - more than the Reel.",
+ "hook": {
+  "tag": "TOKYO EDITION",
+  "lines": [
+   "Packed vs worth it:",
+   "Tokyo edition"
+  ],
+  "short": "Packed vs worth it:|Tokyo edition"
+ },
+ "cover": {
+  "title": "Packed vs worth it|[Tokyo edition]",
+  "category": "TOKYO AFTER DARK",
+  "color": "coral",
+  "clip": "v2_18688462.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_34183482.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Packed versus worth it: Tokyo edition.",
+     "Packed vs worth it: Tokyo edition."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_34183479.mp4",
+     5.0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Nakamise at midday"
+     }
+    ],
+    [
+     "v2_39944116.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Nakamise after dark"
+     }
+    ],
+    [
+     "v2_18688462.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Senso-ji, lit to ~11 pm"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Nakamise at midday is the busiest walk.",
+     "One: Nakamise at midday? The busiest walk."
+    ],
+    [
+     "After dinner, the gates and pagoda are lit until eleven, free.",
+     "After dinner: lit until 11 pm, free."
+    ],
+    [
+     "The stalls are shut, so you see their painted shutters.",
+     "Stalls shut: painted shutters instead."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Senso-ji after dark",
+    "small": "Lit until about 11 pm · free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_ssky.jpg",
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Shibuya Sky"
+     }
+    ],
+    [
+     "v2_tocho.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Free view, 202 m up"
+     }
+    ],
+    [
+     "v2_31044176.mp4",
+     2.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Shibuya Sky's sunset slots sell out.",
+     "Two: Shibuya Sky at sunset? Sold out."
+    ],
+    [
+     "Shinjuku's government building has a free view, two hundred and two metres up.",
+     "Shinjuku's government building: free, 202 m up."
+    ],
+    [
+     "Open until ten. The lift queue takes twenty to thirty minutes.",
+     "Open to 10 pm. Lift queue: 20–30 min."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "The free view in Shinjuku",
+    "small": "202 m · free · open to 10 pm"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v2_6574285.mp4",
+     1.0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Shibuya Crossing"
+     }
+    ],
+    [
+     "v2_35488258.mp4",
+     2.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "MAG8 rooftop"
+     }
+    ],
+    [
+     "v2_37590959.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Shibuya Crossing, three thousand people per green.",
+     "Three: Shibuya Crossing. 3,000 per green."
+    ],
+    [
+     "Watch from MAG8, the rooftop right above it.",
+     "Watch from MAG8, the rooftop above it."
+    ],
+    [
+     "One thousand eight hundred yen, with a drink.",
+     "¥1,800, with a drink."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "The crossing from above",
+    "small": "MAG8 · ¥1,800 incl. a drink"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_30423148.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our 4 Tokyo night walks.",
+     "Comment DM for our 4 Tokyo night walks."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: Tokyo edition 👎👍\nTokyo after dark\n\n1️⃣ Nakamise at midday → Senso-ji after dinner\nMidday on Nakamise (250 m, about 90 stalls) is the busiest walk in Asakusa. After dinner the gates, pagoda and main hall are lit until about 23:00, free, and the closed stalls show their painted shutters. (The hall itself closes at 17:00.)\n\n2️⃣ Shibuya Sky at sunset → the free view in Shinjuku\nShibuya Sky's sunset slots (around 15:40–16:00 in December) sell out first, from ¥3,400 online. The Tokyo Metropolitan Government Building's South Observatory is free, 202 m up, open until 22:00 (last entry 21:30); allow 20–30 minutes for the lift queue.\n\n3️⃣ Shibuya Crossing at street level → MAG8, right above it\nUp to about 3,000 people cross on a single green. MAG8 on top of MAGNET by SHIBUYA109 looks straight down on it: ¥1,800 including one drink, cashless, last entry 21:30.\n\nThe famous ones are still worth seeing once — just go knowing they're busy.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our 4 Tokyo night walks: Asakusa, Shinjuku's free view, Shibuya from 3 angles and Roppongi, with where to eat on each.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Real Estate Japan (CC BY 2.0), Benlisquare (CC BY-SA 4.0).\n\n#Tokyo #TokyoTravel #JapanTravel #Asakusa #Shibuya"
+}
