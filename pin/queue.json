@@ -2503,7 +2503,10 @@
   "alt_text": "List of luxury brands that cost more or the same in Japan, plus 3 shopping tips.",
   "image_url": "https://japanbystation.com/pinimg/shop-3.jpg?v=1",
   "priority": "shopping",
-  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id",
+  "posted": true,
+  "pin_id": "724516658861451929",
+  "posted_at": "2026-12-22 19:3x"
  },
  {
   "id": "shopping-4",
@@ -2515,7 +2518,10 @@
   "alt_text": "Comparison of the free 50-piece guide and the full 1,599-piece edition with its categories.",
   "image_url": "https://japanbystation.com/pinimg/shop-4.jpg?v=1",
   "priority": "shopping",
-  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id"
+  "note": "Ling 20 Dec 18:26: useful shopping infographics with real descriptions; board 'Japan Shopping Guide' to be created once in the web UI, then fill board_id",
+  "posted": true,
+  "pin_id": "724516658861451942",
+  "posted_at": "2026-12-22 19:3x"
  },
  {
   "id": "shopping-5",
@@ -2798,6 +2804,9 @@
    "https://japanbystation.com/pinimg/car/sapporo-evenings/2.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sapporo-evenings/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/sapporo-evenings/4.jpg?v=1"
-  ]
+  ],
+  "posted": true,
+  "pin_id": "724516658861451963",
+  "posted_at": "2026-12-22 19:3x"
  }
 ]
