@@ -6,3 +6,4 @@
 | 22 Dec 12:37 | @andjelastojanovic__ | https://www.instagram.com/p/DhOly9TyRVJ/ | Ramen with a bowl of rice for the leftover broth is the right order 🍜 The one-person booths make it such an easy meal when you're jet-lagged, and the Shibuya shop never closes. |
 | 22 Dec 14:36 | @whatthepato | https://www.instagram.com/p/DhO9GJmAHlu/ | 36 gyoza for about $6 is a serious effort 🥟 Osaka really earns its "eat till you drop" nickname with places like this. |
 | 22 Dec 16:36 | @theinvisibletourist | https://www.instagram.com/p/DhPR_S-AcHB/ | Working with the seasons instead of against them is such good advice. Kyoto in winter is the perfect example: Kiyomizu-dera opens at 6:00, long before the day-trip crowds show up ❄️ |
+| 22 Dec 18:38 | @tokyocheapo | https://www.instagram.com/p/DhPCZBbot3D/ | Such a clear rundown. The toshikoshi soba part is my favourite: there's no set time to eat it, as long as the bowl is finished before the year changes 🎍 |
