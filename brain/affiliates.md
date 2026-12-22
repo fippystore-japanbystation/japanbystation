@@ -56,6 +56,7 @@ Applied 10 Dec (Ling: "申请。所有适合的都做"):
 ## GetYourGuide (15 Dec)
 - Travelpayouts GYG connection request: DECLINED (link generator says so).
 - Direct GYG Partner Program (partner.getyourguide.com, login fippystore@gmail.com, signed up 11 Dec): STILL UNDER REVIEW as of 16 Dec 00:11 (Opportunities page: "Your application is under review"). I wrongly called it active on 15 Dec because the dashboard and link builder open. Partner ID T68PPNS. Link format: https://www.getyourguide.com/<page>?partner_id=T68PPNS&utm_medium=online_publisher&cmp=<campaign>
+- 22 Dec 19:28 email (Ling screenshot): GYG Creator Community membership DECLINED, reason: social account under 3,000 followers (we had ~830 on 21 Dec). The email still calls us "a GetYourGuide partner" and points to the Partner Portal, so the Partner Program links (T68PPNS) are a separate thing and stay. Re-apply to Creator Community once @japanbystation passes 3,000 followers.
 - Ling 15 Dec 19:22: GYG for Japan too — Western trip planners use it (he does). Use on the WEBSITE (BOOK boxes, planner, day-trip guides) as the option next to Klook; DMs keep the one Klook line.
 
 ## Status check 16 Dec 00:20 (from the partners' own pages/emails)
