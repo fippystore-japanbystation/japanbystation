@@ -217,7 +217,10 @@ const MAP = {
 "klook/niseko-winter-tours-and-transfers-to": "https://klook.tpx.lu/E2e8slpa",
 "klook/mt-fuji-winter-day-tour-which-to-book": "https://klook.tpx.lu/fQf24JRu",
 "klook/hokkaido-winter-tours-to-book-beyond": "https://klook.tpx.lu/CDMZs6hR",
-"klook/sapporo-winter-activities-to-book": "https://klook.tpx.lu/dpLazXVx"
+"klook/sapporo-winter-activities-to-book": "https://klook.tpx.lu/dpLazXVx",
+"klook/sapporo-winter-evenings-to-book": "https://klook.tpx.lu/krokaDnF",
+"klook/sapporo-winter-evenings-to-book-2": "https://klook.tpx.lu/bNJYHrEh",
+"klook/sapporo-winter-evenings-to-book-3": "https://klook.tpx.lu/cvRC4PP9"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

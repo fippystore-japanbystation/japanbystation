@@ -9449,6 +9449,45 @@
   },
   "region": "osaka"
  },
+ "SAPPORONIGHT": {
+  "url": "https://japanbystation.com/sapporo-winter-evenings-to-book",
+  "title": "Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen Afternoon",
+  "teaser": {
+   "lines": [
+    "In short: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei.",
+    "Quick look at what's inside: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei.",
+    "The short version: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei.",
+    "What's in it: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Sapporo evenings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Sapporo evenings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/sapporo-winter-evenings-to-book",
+   "opts": [
+    [
+     "Mt Moiwa ropeway, for the night view",
+     "https://japanbystation.com/go/klook/sapporo-winter-evenings-to-book"
+    ],
+    [
+     "Sapporo Beer Garden lamb buffet",
+     "https://japanbystation.com/go/klook/sapporo-winter-evenings-to-book-2"
+    ],
+    [
+     "A Sapporo food tour",
+     "https://japanbystation.com/go/klook/sapporo-winter-evenings-to-book-3"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "Sapporo winter evenings",
+   "pick": "ride up Mt Moiwa at about 4 pm: daylight, sunset and the city lights in one go (last ride up 21:30).",
+   "label": "Moiwa, lamb, Susukino, onsen"
+  },
+  "region": "hokkaido"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
