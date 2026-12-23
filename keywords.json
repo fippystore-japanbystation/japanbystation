@@ -17,11 +17,10 @@
   "title": "Things to do around Namba, all within a 15-minute walk",
   "teaser": {
    "lines": [
-    "Here's what we get into: The canal, the food streets and the shopping arcades, with walking times from Exit 14.",
-    "A little of what's inside: The canal, the food streets and the shopping arcades, with walking times from Exit 14.",
-    "What you'll find in there: The canal, the food streets and the shopping arcades, with walking times from Exit 14."
+    "Everything is within a 15-minute walk: the canal, the food streets and the arcades, with walking times."
    ]
   },
+  "dml": {},
   "dm": {
    "short": "Namba",
    "pick": "start from Exit 14, everything is within a 15-minute walk.",
@@ -192,10 +191,11 @@
   "title": "Tokyo to Kawaguchiko With a Big Suitcase: Bus or Train?",
   "teaser": {
    "lines": [
-    "Here's what we get into: Bus ¥2,000 with your case in the hold, the direct train ¥4,200 with only four or five morning runs, or the Kaiji via Otsuki when those are full.",
-    "A little of what's inside: Bus ¥2,000 with your case in the hold, the direct train ¥4,200 with only four or five morning runs, or the Kaiji via Otsuki when those are full.",
-    "What you'll find in there: Bus ¥2,000 with your case in the hold, the direct train ¥4,200 with only four or five morning runs, or the Kaiji via Otsuki when those are full."
+    "We compare the bus and the trains with a big suitcase, with prices and how often they run."
    ]
+  },
+  "dml": {
+   "short": "getting from Tokyo to Kawaguchiko"
   },
   "dm": {
    "short": "Tokyo to Kawaguchiko",
@@ -660,10 +660,11 @@
   "title": "Where to Stay in Osaka to Live Like a Local",
   "teaser": {
    "lines": [
-    "Here's what we get into: Tenma and Tsuruhashi: shopping streets, izakaya alleys and quiet mornings, still a few stops from Namba and Umeda.",
-    "A little of what's inside: Tenma and Tsuruhashi: shopping streets, izakaya alleys and quiet mornings, still a few stops from Namba and Umeda.",
-    "What you'll find in there: Tenma and Tsuruhashi: shopping streets, izakaya alleys and quiet mornings, still a few stops from Namba and Umeda."
+    "We cover 2 neighbourhoods where Osaka people actually live: the shopping streets, the izakaya alleys and the quiet mornings, still a few stops from Namba and Umeda."
    ]
+  },
+  "dml": {
+   "short": "living like a local in Osaka"
   },
   "book": {
    "text": "If you'd like a local to show you the food side of Osaka first: there are Osaka food tours where a guide orders for you and explains what you're eating, then you can go back on your own. It's on Klook here if it helps:",
@@ -679,11 +680,10 @@
   "title": "Local Markets in Osaka Beyond Kuromon",
   "teaser": {
    "lines": [
-    "Here's what we get into: Kizu, Tsuruhashi and Japan's longest shopping street: where Osaka shops for dinner, with hours and closing days.",
-    "A little of what's inside: Kizu, Tsuruhashi and Japan's longest shopping street: where Osaka shops for dinner, with hours and closing days.",
-    "What you'll find in there: Kizu, Tsuruhashi and Japan's longest shopping street: where Osaka shops for dinner, with hours and closing days."
+    "We cover 3 markets where Osaka people shop for dinner, with hours and closing days."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want someone to show you how the stalls work: there are Osaka food tours where a local guide orders for you and explains what you're eating. It's on Klook here if it helps:",
    "lines": [
@@ -737,10 +737,11 @@
   "title": "Getting Around Tokyo: IC Card, JR or Metro, and Is the Subway Pass Worth It?",
   "teaser": {
    "lines": [
-    "Here's what we get into: Suica, JR vs Metro, and the exact number of rides a day where the Tokyo Subway Ticket pays off.",
-    "A little of what's inside: Suica, JR vs Metro, and the exact number of rides a day where the Tokyo Subway Ticket pays off.",
-    "What you'll find in there: Suica, JR vs Metro, and the exact number of rides a day where the Tokyo Subway Ticket pays off."
+    "We cover Suica, JR vs Metro, and how many rides a day make the subway ticket worth it."
    ]
+  },
+  "dml": {
+   "short": "getting around Tokyo"
   },
   "book": {
    "text": "If you'll ride the subway 4 or more times a day: the Tokyo Subway Ticket gives you unlimited Tokyo Metro and Toei rides for 24, 48 or 72 hours (not JR), and there's a QR e-ticket option. It's on Klook here if it helps:",
@@ -977,11 +978,10 @@
   "title": "Osaka Station vs Umeda: Same Place? Which Side for Your Hotel",
   "teaser": {
    "lines": [
-    "Here's what we get into: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel.",
-    "A little of what's inside: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel.",
-    "What you'll find in there: Six stations, one hub: which JR gate for which line, how many minutes, and the right side for your hotel."
+    "It's six stations in one hub, so we show which gate for which line and which side suits your hotel."
    ]
   },
+  "dml": {},
   "dm": {
    "short": "Osaka Station and Umeda",
    "pick": "pick your hotel side first, the walk between them is long.",
@@ -994,11 +994,10 @@
   "title": "Where Sapporo Locals Eat: Markets, Soup Curry and Ramen",
   "teaser": {
    "lines": [
-    "Here's what we get into: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does.",
-    "A little of what's inside: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does.",
-    "What you'll find in there: Curb Market for breakfast if you can get there early, soup curry behind Nijo Market, and ramen at 1 a.m. like Susukino does."
+    "We cover where locals go for a market breakfast, soup curry and late-night ramen."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd like someone to show you around first: there are Sapporo food tours where an English-speaking guide takes you through the market and orders with you, then you can go back on your own. It's on Klook here if it helps:",
    "lines": [
@@ -1163,11 +1162,10 @@
   "title": "Otaru from Sapporo: Half Day or Overnight?",
   "teaser": {
    "lines": [
-    "Here's what we get into: 41 minutes from Sapporo: in winter a half day catches the lamps at four; in summer, stay the night.",
-    "A little of what's inside: 41 minutes from Sapporo: in winter a half day catches the lamps at four; in summer, stay the night.",
-    "What you'll find in there: 41 minutes from Sapporo: in winter a half day catches the lamps at four; in summer, stay the night."
+    "We go through the half-day and the overnight version, what time the canal lamps come on, and which one fits winter."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're a group and want some snow play too: there's a day tour from Sapporo with Otaru canal, Shiroi Koibito Park and a snow park in one day. It needs 4 or more people to run. It's on Klook here if it helps:",
    "lines": [
@@ -1187,11 +1185,10 @@
   "title": "Sapporo in December 2026: White Illumination and the Christmas Market",
   "teaser": {
    "lines": [
-    "Here's what we get into: Odori's lights and the Munich Christmas Market until 25 December, plus the new Red Brick and Nakajima Park venues.",
-    "A little of what's inside: Odori's lights and the Munich Christmas Market until 25 December, plus the new Red Brick and Nakajima Park venues.",
-    "What you'll find in there: Odori's lights and the Munich Christmas Market until 25 December, plus the new Red Brick and Nakajima Park venues."
+    "We cover the lights, the Christmas market and the newer venues, with the dates for each."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want a snow day without planning it: there's a day tour that leaves from the TV Tower in Odori with a snow park, Otaru's canal and Shiroi Koibito Park. It's on Klook here if it helps:",
    "lines": [
@@ -1211,11 +1208,10 @@
   "title": "Sapporo Station: Which Exit? South vs North, Chi-Ka-Ho to Odori, Airport Train",
   "teaser": {
    "lines": [
-    "Here's what we get into: South or North exit? Which way for Odori, the airport train and the buses, plus lockers, food and a saveable exit card.",
-    "A little of what's inside: South or North exit? Which way for Odori, the airport train and the buses, plus lockers, food and a saveable exit card.",
-    "What you'll find in there: South or North exit? Which way for Odori, the airport train and the buses, plus lockers, food and a saveable exit card."
+    "We show which exit to take for Odori, the airport train and the buses, plus lockers and food."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're a family or a group with big bags: there's a private van between New Chitose Airport and your Sapporo hotel door, booked ahead. Pick \"Airport pick-up\" or \"Airport drop-off\" when you book. It's on Klook here if it helps:",
    "lines": [
@@ -1500,10 +1496,11 @@
   "title": "Tokyo After Dark: 4 Night Walks (With Maps)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Asakusa, Shinjuku, Shibuya and Roppongi after dark: four short walks with maps, times and dinner on the way.",
-    "A little of what's inside: Asakusa, Shinjuku, Shibuya and Roppongi after dark: four short walks with maps, times and dinner on the way.",
-    "What you'll find in there: Asakusa, Shinjuku, Shibuya and Roppongi after dark: four short walks with maps, times and dinner on the way."
+    "4 short night walks with maps and times, and dinner on the way."
    ]
+  },
+  "dml": {
+   "short": "Tokyo night walks"
   },
   "book": {
    "text": "For hopping between night spots (Asakusa, Shinjuku, Shibuya): the Tokyo Subway Ticket covers every Tokyo Metro and Toei line for 24, 48 or 72 hours (¥1,000 / ¥1,500 / ¥2,000), so you just tap through. It's on Klook here if it helps:",
@@ -1519,10 +1516,11 @@
   "title": "Food Near Namba Station: 30 Places by Exit, From 7:00 Breakfast to 4:30 Ramen",
   "teaser": {
    "lines": [
-    "Here's what we get into: Hungry at Namba? 30 picks: breakfast from 7:00, ramen inside the Kintetsu gates, sukiyaki above Exit 11, ramen to 2:30.",
-    "A little of what's inside: Hungry at Namba? 30 picks: breakfast from 7:00, ramen inside the Kintetsu gates, sukiyaki above Exit 11, ramen to 2:30.",
-    "What you'll find in there: Hungry at Namba? 30 picks: breakfast from 7:00, ramen inside the Kintetsu gates, sukiyaki above Exit 11, ramen to 2:30."
+    "30 places to eat around Namba, sorted by exit, from breakfast to late-night ramen."
    ]
+  },
+  "dml": {
+   "short": "food near Namba Station"
   },
   "book": {
    "text": "If you'd rather not pick a place off the street around Dotonbori: there are Osaka food tours where a local guide takes you to the places and orders for you. It's on Klook here if it helps:",
@@ -1608,11 +1606,10 @@
   "title": "Food Near Sapporo Station: 30 Places by Exit, From a 6:30 Breakfast to Gyoza at Midnight",
   "teaser": {
    "lines": [
-    "Here's what we get into: Hungry at Sapporo Station? 30 picks by exit: breakfast from 6:30, soup curry underground, jingisukan and gyoza until midnight.",
-    "A little of what's inside: Hungry at Sapporo Station? 30 picks by exit: breakfast from 6:30, soup curry underground, jingisukan and gyoza until midnight.",
-    "What you'll find in there: Hungry at Sapporo Station? 30 picks by exit: breakfast from 6:30, soup curry underground, jingisukan and gyoza until midnight."
+    "30 places to eat around the station, sorted by exit, from early breakfast to midnight."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather not queue alone: there are evening food tours in Sapporo with soup curry, ramen and seafood stops, with a guide who orders for you. It's on Klook here if it helps:",
    "lines": [
@@ -2180,10 +2177,11 @@
   "title": "Osaka to Kyoto by Train: 4 Ways From ¥410, and the One That Fits Your Hotel",
   "teaser": {
    "lines": [
-    "Here's what we get into: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start.",
-    "A little of what's inside: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start.",
-    "What you'll find in there: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start."
+    "We compare 4 ways with prices, and which one fits where you start and where you sleep."
    ]
+  },
+  "dml": {
+   "short": "getting from Osaka to Kyoto"
   },
   "dm": {
    "short": "Osaka to Kyoto",
@@ -2197,10 +2195,11 @@
   "title": "Osaka to Kyoto by Train: 4 Ways From ¥410, and the One That Fits Your Hotel",
   "teaser": {
    "lines": [
-    "Here's what we get into: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start.",
-    "A little of what's inside: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start.",
-    "What you'll find in there: Hankyu ¥410 to Kawaramachi, JR ¥580 to Kyoto Station, Keihan ¥490 to Gion: the right one depends on where you sleep and where you start."
+    "We compare 4 ways with prices, and which one fits where you start and where you sleep."
    ]
+  },
+  "dml": {
+   "short": "getting from Osaka to Kyoto"
   },
   "dm": {
    "short": "Osaka to Kyoto",
@@ -2508,11 +2507,10 @@
   "title": "New Year in Tokyo 2026–27: What Closes 31 Dec–3 Jan, All-Night Trains, Hatsumode and Lucky Bags",
   "teaser": {
    "lines": [
-    "Here's what we get into: All-night Yamanote trains, Meiji Jingu open all night, sunrise at 6:50, sales from 2 January: what's open and what's not over New Year in Tokyo.",
-    "A little of what's inside: All-night Yamanote trains, Meiji Jingu open all night, sunrise at 6:50, sales from 2 January: what's open and what's not over New Year in Tokyo.",
-    "What you'll find in there: All-night Yamanote trains, Meiji Jingu open all night, sunrise at 6:50, sales from 2 January: what's open and what's not over New Year in Tokyo."
+    "We cover what's open and closed over New Year, the all-night trains and when the sales start."
    ]
   },
+  "dml": {},
   "dm": {
    "short": "New Year in Tokyo",
    "pick": "Meiji Jingu is open all night on New Year's Eve.",
@@ -2525,10 +2523,11 @@
   "title": "Osaka Amazing Pass: Worth It? Yes If You Ride Two Boats (¥3,500 vs ¥7,800 of Tickets)",
   "teaser": {
    "lines": [
-    "Here's what we get into: ¥3,500 pays off with two boat or view tickets; a castle-and-tower day barely breaks even.",
-    "A little of what's inside: ¥3,500 pays off with two boat or view tickets; a castle-and-tower day barely breaks even.",
-    "What you'll find in there: ¥3,500 pays off with two boat or view tickets; a castle-and-tower day barely breaks even."
+    "We work out which days the pass pays for itself and which days it doesn't."
    ]
+  },
+  "dml": {
+   "short": "the Osaka Amazing Pass"
   },
   "region": "osaka"
  },
@@ -2623,10 +2622,11 @@
   "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip",
   "teaser": {
    "lines": [
-    "Here's what we get into: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved.",
-    "A little of what's inside: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved.",
-    "What you'll find in there: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved."
+    "We cover how many trains run, how long it takes, and how to pay less by booking online."
    ]
+  },
+  "dml": {
+   "short": "getting from Sapporo to Hakodate"
   },
   "dm": {
    "short": "Sapporo to Hakodate",
@@ -2640,10 +2640,11 @@
   "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip",
   "teaser": {
    "lines": [
-    "Here's what we get into: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved.",
-    "A little of what's inside: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved.",
-    "What you'll find in there: 11 Hokuto trains a day, from 3h29. ¥9,770 at the station, from ¥6,830 online. Every seat is reserved."
+    "We cover how many trains run, how long it takes, and how to pay less by booking online."
    ]
+  },
+  "dml": {
+   "short": "getting from Sapporo to Hakodate"
   },
   "dm": {
    "short": "Sapporo to Hakodate",
@@ -2733,11 +2734,10 @@
   "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143",
   "teaser": {
    "lines": [
-    "Here's what we get into: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
-    "A little of what's inside: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
-    "What you'll find in there: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after."
+    "We cover 3 counters to pick from, the one-dip rule, and the tower after."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:",
    "lines": [
@@ -2757,11 +2757,10 @@
   "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143",
   "teaser": {
    "lines": [
-    "Here's what we get into: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
-    "A little of what's inside: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
-    "What you'll find in there: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after."
+    "We cover 3 counters to pick from, the one-dip rule, and the tower after."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:",
    "lines": [
@@ -2855,11 +2854,10 @@
   "title": "Universal Studios Japan Tickets: What to Book Before You Go",
   "teaser": {
    "lines": [
-    "Here's what we get into: Buy the Studio Pass early (prices only go up as a date sells), plan how you'll get into Super Nintendo World, and take the JR Yumesaki Line from Osaka Station.",
-    "A little of what's inside: Buy the Studio Pass early (prices only go up as a date sells), plan how you'll get into Super Nintendo World, and take the JR Yumesaki Line from Osaka Station.",
-    "What you'll find in there: Buy the Studio Pass early (prices only go up as a date sells), plan how you'll get into Super Nintendo World, and take the JR Yumesaki Line from Osaka Station."
+    "We cover which ticket to book first, how getting into Super Nintendo World works, and the train to take."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:",
    "lines": [
@@ -2879,11 +2877,10 @@
   "title": "Universal Studios Japan Tickets: What to Book Before You Go",
   "teaser": {
    "lines": [
-    "Here's what we get into: Buy the Studio Pass early (prices only go up as a date sells), plan how you'll get into Super Nintendo World, and take the JR Yumesaki Line from Osaka Station.",
-    "A little of what's inside: Buy the Studio Pass early (prices only go up as a date sells), plan how you'll get into Super Nintendo World, and take the JR Yumesaki Line from Osaka Station.",
-    "What you'll find in there: Buy the Studio Pass early (prices only go up as a date sells), plan how you'll get into Super Nintendo World, and take the JR Yumesaki Line from Osaka Station."
+    "We cover which ticket to book first, how getting into Super Nintendo World works, and the train to take."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:",
    "lines": [
@@ -2965,11 +2962,10 @@
   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
   "teaser": {
    "lines": [
-    "Here's what we get into: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
-    "A little of what's inside: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
-    "What you'll find in there: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter."
+    "7 things we wish someone had told us before a first Sapporo winter, from the ice you can't see to how early it gets dark."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:",
    "lines": [
@@ -2989,11 +2985,10 @@
   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
   "teaser": {
    "lines": [
-    "Here's what we get into: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
-    "A little of what's inside: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
-    "What you'll find in there: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter."
+    "7 things we wish someone had told us before a first Sapporo winter, from the ice you can't see to how early it gets dark."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:",
    "lines": [
@@ -3300,10 +3295,11 @@
   "title": "Ginza Food Halls: Mitsukoshi vs Matsuya vs GINZA SIX — Which Basement, Where to Sit, What Closes on 1 January",
   "teaser": {
    "lines": [
-    "Here's what we get into: Mitsukoshi for the widest choice and fridge lockers, Matsuya straight up from Exit A12, GINZA SIX for café seats from 8:00 and a free roof garden. All three shut on 1 January 2027.",
-    "A little of what's inside: Mitsukoshi for the widest choice and fridge lockers, Matsuya straight up from Exit A12, GINZA SIX for café seats from 8:00 and a free roof garden. All three shut on 1 January 2027.",
-    "What you'll find in there: Mitsukoshi for the widest choice and fridge lockers, Matsuya straight up from Exit A12, GINZA SIX for café seats from 8:00 and a free roof garden. All three shut on 1 January 2027."
+    "We compare the 3 big food halls: which has the most choice, which has seats, and a free roof garden to eat on."
    ]
+  },
+  "dml": {
+   "short": "Ginza food halls"
   },
   "book": {
    "text": "If you'd like a guide to pick the snacks: there are Tokyo food tours that tell you what you're eating as you go. It's on Klook here if it helps:",
@@ -3632,11 +3628,10 @@
   "title": "Asahiyama Zoo in Winter from Sapporo: Penguin Walk Times, Hours and the Bus",
   "teaser": {
    "lines": [
-    "Here's what we get into: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter.",
-    "A little of what's inside: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter.",
-    "What you'll find in there: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter."
+    "We cover the penguin walk times, the early closing and how to get there from Sapporo."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:",
    "lines": [
@@ -3656,11 +3651,10 @@
   "title": "Asahiyama Zoo in Winter from Sapporo: Penguin Walk Times, Hours and the Bus",
   "teaser": {
    "lines": [
-    "Here's what we get into: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter.",
-    "A little of what's inside: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter.",
-    "What you'll find in there: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter."
+    "We cover the penguin walk times, the early closing and how to get there from Sapporo."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:",
    "lines": [
@@ -3680,11 +3674,10 @@
   "title": "Asahiyama Zoo in Winter from Sapporo: Penguin Walk Times, Hours and the Bus",
   "teaser": {
    "lines": [
-    "Here's what we get into: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter.",
-    "A little of what's inside: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter.",
-    "What you'll find in there: The penguin walk needs snow, the zoo shuts at 3:30 pm and the zoo bus takes cash: what to know before Asahiyama in winter."
+    "We cover the penguin walk times, the early closing and how to get there from Sapporo."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:",
    "lines": [
@@ -3704,11 +3697,10 @@
   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk",
   "teaser": {
    "lines": [
-    "Here's what we get into: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train.",
-    "A little of what's inside: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train.",
-    "What you'll find in there: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train."
+    "We cover free wine tasting, butter making, Ningle Terrace at dusk, and how to get there in winter."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:",
    "lines": [
@@ -3728,11 +3720,10 @@
   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk",
   "teaser": {
    "lines": [
-    "Here's what we get into: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train.",
-    "A little of what's inside: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train.",
-    "What you'll find in there: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train."
+    "We cover free wine tasting, butter making, Ningle Terrace at dusk, and how to get there in winter."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:",
    "lines": [
@@ -3752,11 +3743,10 @@
   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk",
   "teaser": {
    "lines": [
-    "Here's what we get into: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train.",
-    "A little of what's inside: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train.",
-    "What you'll find in there: Free wine tasting, make-your-own butter, Ningle Terrace at dusk, and how to get there in winter without a direct train."
+    "We cover free wine tasting, butter making, Ningle Terrace at dusk, and how to get there in winter."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:",
    "lines": [
@@ -3915,11 +3905,10 @@
   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides",
   "teaser": {
    "lines": [
-    "Here's what we get into: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski.",
-    "A little of what's inside: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski.",
-    "What you'll find in there: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski."
+    "We cover 3 ways to play in the snow without skiing: one is free and one you reach by subway."
    ]
   },
+  "dml": {},
   "book": {
    "text": "Easiest one in the city: the snow park at Sapporo Dome runs 19 Dec to 28 Feb, and you can add snow rafting or a snowmobile ride. You just book a time and show up. It's on Klook here if it helps:",
    "lines": [
@@ -3939,11 +3928,10 @@
   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides",
   "teaser": {
    "lines": [
-    "Here's what we get into: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski.",
-    "A little of what's inside: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski.",
-    "What you'll find in there: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski."
+    "We cover 3 ways to play in the snow without skiing: one is free and one you reach by subway."
    ]
   },
+  "dml": {},
   "book": {
    "text": "Easiest one in the city: the snow park at Sapporo Dome runs 19 Dec to 28 Feb, and you can add snow rafting or a snowmobile ride. You just book a time and show up. It's on Klook here if it helps:",
    "lines": [
@@ -3963,11 +3951,10 @@
   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides",
   "teaser": {
    "lines": [
-    "Here's what we get into: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski.",
-    "A little of what's inside: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski.",
-    "What you'll find in there: A snow park on the subway, a snowmobile ride with hotel pick-up, and a free 200 m tube slide: snow fun in Sapporo if you don't ski."
+    "We cover 3 ways to play in the snow without skiing: one is free and one you reach by subway."
    ]
   },
+  "dml": {},
   "book": {
    "text": "Easiest one in the city: the snow park at Sapporo Dome runs 19 Dec to 28 Feb, and you can add snow rafting or a snowmobile ride. You just book a time and show up. It's on Klook here if it helps:",
    "lines": [
@@ -4737,11 +4724,10 @@
   "title": "Hokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Sapporo and Otaru only? Skip it. Asahikawa or Furano? The ¥11,000 area pass pays. The maths, the Hakodate pass, and the seat rule that changed in 2026.",
-    "A little of what's inside: Sapporo and Otaru only? Skip it. Asahikawa or Furano? The ¥11,000 area pass pays. The maths, the Hakodate pass, and the seat rule that changed in 2026.",
-    "What you'll find in there: Sapporo and Otaru only? Skip it. Asahikawa or Furano? The ¥11,000 area pass pays. The maths, the Hakodate pass, and the seat rule that changed in 2026."
+    "We did the maths route by route, so you can see quickly if a pass pays for your trip or not."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:",
    "lines": [
@@ -4761,11 +4747,10 @@
   "title": "Hokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Sapporo and Otaru only? Skip it. Asahikawa or Furano? The ¥11,000 area pass pays. The maths, the Hakodate pass, and the seat rule that changed in 2026.",
-    "A little of what's inside: Sapporo and Otaru only? Skip it. Asahikawa or Furano? The ¥11,000 area pass pays. The maths, the Hakodate pass, and the seat rule that changed in 2026.",
-    "What you'll find in there: Sapporo and Otaru only? Skip it. Asahikawa or Furano? The ¥11,000 area pass pays. The maths, the Hakodate pass, and the seat rule that changed in 2026."
+    "We did the maths route by route, so you can see quickly if a pass pays for your trip or not."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're doing a day trip to Asahikawa or Furano: the Sapporo-Furano Area Pass gives you 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. You swap the voucher at New Chitose Airport or Sapporo Station. It's on Klook here if it helps:",
    "lines": [
@@ -4875,10 +4860,11 @@
   "title": "Kyoto Bus Pass 2026: ¥1,100 Day Pass Only Pays From the 5th Ride",
   "teaser": {
    "lines": [
-    "Here's what we get into: A ride is ¥230 flat. The ¥1,100 day pass only wins from your 5th ride; on weekends the ¥500 EX100 is the fast way to Gion and Ginkaku-ji.",
-    "A little of what's inside: A ride is ¥230 flat. The ¥1,100 day pass only wins from your 5th ride; on weekends the ¥500 EX100 is the fast way to Gion and Ginkaku-ji.",
-    "What you'll find in there: A ride is ¥230 flat. The ¥1,100 day pass only wins from your 5th ride; on weekends the ¥500 EX100 is the fast way to Gion and Ginkaku-ji."
+    "We work out when the day pass pays, and a faster weekend bus to Gion."
    ]
+  },
+  "dml": {
+   "short": "the Kyoto bus pass"
   },
   "region": "kyoto"
  },
@@ -5155,11 +5141,10 @@
   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
   "teaser": {
    "lines": [
-    "Here's what we get into: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "A little of what's inside: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "What you'll find in there: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions."
+    "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
    "lines": [
@@ -5179,11 +5164,10 @@
   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
   "teaser": {
    "lines": [
-    "Here's what we get into: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "A little of what's inside: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "What you'll find in there: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions."
+    "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
    "lines": [
@@ -5203,11 +5187,10 @@
   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
   "teaser": {
    "lines": [
-    "Here's what we get into: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "A little of what's inside: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "What you'll find in there: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions."
+    "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
    "lines": [
@@ -5227,11 +5210,10 @@
   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
   "teaser": {
    "lines": [
-    "Here's what we get into: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "A little of what's inside: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions.",
-    "What you'll find in there: Tsukiji is best 9:00–13:00 and shut most Wednesdays and Sundays; Ameyoko is open daily; Togoshi Ginza and Sunamachi are the neighbourhood versions."
+    "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
    "lines": [
@@ -5834,11 +5816,10 @@
   "title": "Sapporo Beer Museum: ¥1,000 Entry Since July 2026, Tour ¥2,000 With 2 Beers",
   "teaser": {
    "lines": [
-    "Here's what we get into: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500.",
-    "A little of what's inside: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500.",
-    "What you'll find in there: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500."
+    "We cover the two ways to visit, what each costs now, and the lamb restaurant next door."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:",
    "lines": [
@@ -5858,11 +5839,10 @@
   "title": "Sapporo Beer Museum: ¥1,000 Entry Since July 2026, Tour ¥2,000 With 2 Beers",
   "teaser": {
    "lines": [
-    "Here's what we get into: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500.",
-    "A little of what's inside: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500.",
-    "What you'll find in there: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500."
+    "We cover the two ways to visit, what each costs now, and the lamb restaurant next door."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:",
    "lines": [
@@ -5882,11 +5862,10 @@
   "title": "Sapporo Beer Museum: ¥1,000 Entry Since July 2026, Tour ¥2,000 With 2 Beers",
   "teaser": {
    "lines": [
-    "Here's what we get into: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500.",
-    "A little of what's inside: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500.",
-    "What you'll find in there: No longer free: ¥1,000 self-guided with an English audio guide, or ¥2,000 for the guided tour and two beers. Lamb all-you-can-eat next door from ¥4,500."
+    "We cover the two ways to visit, what each costs now, and the lamb restaurant next door."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:",
    "lines": [
@@ -6622,11 +6601,10 @@
   "title": "Suica in Hokkaido: Yes in Sapporo and Hakodate, No to Furano or Niseko",
   "teaser": {
    "lines": [
-    "Here's what we get into: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate.",
-    "A little of what's inside: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate.",
-    "What you'll find in there: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate."
+    "We list exactly where your Suica works in Hokkaido and where it stops working."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're heading to Furano, Biei or Asahikawa, where your card alone won't do: the Sapporo-Furano Area Pass covers 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -6646,11 +6624,10 @@
   "title": "Suica in Hokkaido: Yes in Sapporo and Hakodate, No to Furano or Niseko",
   "teaser": {
    "lines": [
-    "Here's what we get into: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate.",
-    "A little of what's inside: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate.",
-    "What you'll find in there: Suica works around Sapporo, New Chitose, Otaru, Asahikawa and Hakodate. It doesn't work to Furano, Biei, Niseko or Noboribetsu, or between Sapporo and Hakodate."
+    "We list exactly where your Suica works in Hokkaido and where it stops working."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're heading to Furano, Biei or Asahikawa, where your card alone won't do: the Sapporo-Furano Area Pass covers 4 days of JR trains around Sapporo, the airport train included, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -6761,11 +6738,10 @@
   "title": "New Chitose Airport to Sapporo: Train, Bus or Car?",
   "teaser": {
    "lines": [
-    "Here's what we get into: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
-    "A little of what's inside: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop.",
-    "What you'll find in there: The train is fastest and Suica works. The bus wins when it stops at your hotel door. A car only makes sense if Sapporo isn't your last stop."
+    "We compare the train, the bus and a car, so you can pick by where your hotel is."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're a family or a group with big bags: there's a private van that takes you from New Chitose Airport straight to your hotel door in Sapporo, so no dragging suitcases through snow or busy trains. It's on Klook here if it helps:",
    "lines": [
@@ -6991,11 +6967,10 @@
   "title": "Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only",
   "teaser": {
    "lines": [
-    "Here's what we get into: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep.",
-    "A little of what's inside: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep.",
-    "What you'll find in there: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep."
+    "We lay out 3, 5 and 7 days, day by day, with fares and where to sleep."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -7029,11 +7004,10 @@
   "title": "Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only",
   "teaser": {
    "lines": [
-    "Here's what we get into: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep.",
-    "A little of what's inside: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep.",
-    "What you'll find in there: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep."
+    "We lay out 3, 5 and 7 days, day by day, with fares and where to sleep."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -7067,11 +7041,10 @@
   "title": "Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only",
   "teaser": {
    "lines": [
-    "Here's what we get into: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep.",
-    "A little of what's inside: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep.",
-    "What you'll find in there: Five days is the sweet spot: one Sapporo hotel, Otaru, the penguin walk and Biei or Furano. Day by day, with fares and where to sleep."
+    "We lay out 3, 5 and 7 days, day by day, with fares and where to sleep."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -7402,11 +7375,10 @@
   "title": "New Chitose Airport Before Your Flight Home: Sweets, a Free Chocolate Factory and a Hot Spring",
   "teaser": {
    "lines": [
-    "Here's what we get into: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night.",
-    "A little of what's inside: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night.",
-    "What you'll find in there: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night."
+    "We cover what to do with your last hours at the airport: the sweets floor, a free chocolate factory and a hot spring."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're a family or a group with big bags: there's a private van from your hotel door in Sapporo to New Chitose Airport, so no dragging suitcases through snow or busy trains. Just pick \"Airport drop-off\" when you book. It's on Klook here if it helps:",
    "lines": [
@@ -7426,11 +7398,10 @@
   "title": "New Chitose Airport Before Your Flight Home: Sweets, a Free Chocolate Factory and a Hot Spring",
   "teaser": {
    "lines": [
-    "Here's what we get into: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night.",
-    "A little of what's inside: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night.",
-    "What you'll find in there: Sweets on the 2nd floor before security, the free chocolate factory until 17:30, and a ¥2,600 hot spring that's open all night."
+    "We cover what to do with your last hours at the airport: the sweets floor, a free chocolate factory and a hot spring."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're a family or a group with big bags: there's a private van from your hotel door in Sapporo to New Chitose Airport, so no dragging suitcases through snow or busy trains. Just pick \"Airport drop-off\" when you book. It's on Klook here if it helps:",
    "lines": [
@@ -7450,10 +7421,11 @@
   "title": "Osaka in January 2027: What's Open, Toka Ebisu on 9–11 January, and the Dates to Plan Around",
   "teaser": {
    "lines": [
-    "Here's what we get into: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
-    "A little of what's inside: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
-    "What you'll find in there: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book."
+    "We cover the weather, 3 festival nights and the closing dates to know before you book."
    ]
+  },
+  "dml": {
+   "short": "Osaka in January"
   },
   "region": "osaka"
  },
@@ -7462,10 +7434,11 @@
   "title": "Osaka in January 2027: What's Open, Toka Ebisu on 9–11 January, and the Dates to Plan Around",
   "teaser": {
    "lines": [
-    "Here's what we get into: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
-    "A little of what's inside: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book.",
-    "What you'll find in there: The driest month, three festival nights on 9–11 January, and the closing dates to know before you book."
+    "We cover the weather, 3 festival nights and the closing dates to know before you book."
    ]
+  },
+  "dml": {
+   "short": "Osaka in January"
   },
   "region": "osaka"
  },
@@ -8385,11 +8358,10 @@
   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "A little of what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "What you'll find in there: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+    "3 things changed for visitors this winter (trains, tax-free and a hotel tax), and we explain what to do about each."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -8409,11 +8381,10 @@
   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "A little of what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "What you'll find in there: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+    "3 things changed for visitors this winter (trains, tax-free and a hotel tax), and we explain what to do about each."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -8433,11 +8404,10 @@
   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "A little of what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "What you'll find in there: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+    "3 things changed for visitors this winter (trains, tax-free and a hotel tax), and we explain what to do about each."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -8457,11 +8427,10 @@
   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "A little of what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "What you'll find in there: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+    "3 things changed for visitors this winter (trains, tax-free and a hotel tax), and we explain what to do about each."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -8481,11 +8450,10 @@
   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "A little of what's inside: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each.",
-    "What you'll find in there: Express trains need a seat booking, tax-free money comes back at the airport, and hotels add a small tax. What to do about each."
+    "3 things changed for visitors this winter (trains, tax-free and a hotel tax), and we explain what to do about each."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you're going to Asahikawa or Furano by train: the Sapporo-Furano Area Pass covers four days of JR trains, the express seats and the airport train too, and it's cheaper bought before you arrive. It's on Klook here if it helps:",
    "lines": [
@@ -8685,10 +8653,11 @@
   "title": "Tax-Free Shopping in Japan Now: Pay Full Price, Get It Back at the Airport (2026 Rules)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags.",
-    "A little of what's inside: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags.",
-    "What you'll find in there: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags."
+    "We explain how tax-free works now, step by step, and the one thing to do at the airport before check-in."
    ]
+  },
+  "dml": {
+   "short": "tax-free shopping in Japan"
   },
   "book": {
    "text": "You'll need mobile data at the airport for the refund app and Visit Japan Web, so if you don't have a plan yet, a Japan eSIM is on Klook here if it helps:",
@@ -8703,10 +8672,11 @@
   "title": "Tax-Free Shopping in Japan Now: Pay Full Price, Get It Back at the Airport (2026 Rules)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags.",
-    "A little of what's inside: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags.",
-    "What you'll find in there: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags."
+    "We explain how tax-free works now, step by step, and the one thing to do at the airport before check-in."
    ]
+  },
+  "dml": {
+   "short": "tax-free shopping in Japan"
   },
   "book": {
    "text": "You'll need mobile data at the airport for the refund app and Visit Japan Web, so if you don't have a plan yet, a Japan eSIM is on Klook here if it helps:",
@@ -8721,10 +8691,11 @@
   "title": "Tax-Free Shopping in Japan Now: Pay Full Price, Get It Back at the Airport (2026 Rules)",
   "teaser": {
    "lines": [
-    "Here's what we get into: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags.",
-    "A little of what's inside: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags.",
-    "What you'll find in there: Shops now charge the full price. The 10% comes back only after a passport scan at the airport, before you check in your bags."
+    "We explain how tax-free works now, step by step, and the one thing to do at the airport before check-in."
    ]
+  },
+  "dml": {
+   "short": "tax-free shopping in Japan"
   },
   "book": {
    "text": "You'll need mobile data at the airport for the refund app and Visit Japan Web, so if you don't have a plan yet, a Japan eSIM is on Klook here if it helps:",
@@ -8789,10 +8760,11 @@
   "title": "How Many Days in Kyoto in Winter? Three, With Nara as a Day Trip",
   "teaser": {
    "lines": [
-    "Here's what we get into: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay.",
-    "A little of what's inside: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay.",
-    "What you'll find in there: Two days for the big sights, three with Nara, four with Uji and the sake district. Plans, prices, where to stay."
+    "We lay out 2, 3 and 4 days with plans, prices and where to stay."
    ]
+  },
+  "dml": {
+   "short": "how many days to spend in Kyoto"
   },
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
@@ -8898,10 +8870,11 @@
   "title": "Sapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at Kiroro",
   "teaser": {
    "lines": [
-    "Here's what we get into: Drive a snowmobile, snowshoe a wild winter beach, fish through the ice and eat your catch as tempura, or ride the first gondola into Kiroro's powder: four Sapporo winter activities, honestly compared.",
-    "A little of what's inside: Drive a snowmobile, snowshoe a wild winter beach, fish through the ice and eat your catch as tempura, or ride the first gondola into Kiroro's powder: four Sapporo winter activities, honestly compared.",
-    "What you'll find in there: Drive a snowmobile, snowshoe a wild winter beach, fish through the ice and eat your catch as tempura, or ride the first gondola into Kiroro's powder: four Sapporo winter activities, honestly compared."
+    "We compare 4 winter activities you can book from Sapporo, so you can pick one."
    ]
+  },
+  "dml": {
+   "short": "Sapporo winter activities"
   },
   "book": {
    "text": "The one people talk about afterwards: a half-day ice fishing trip from Sapporo, with the rods, boots and warm gear lent, and your catch fried as tempura on the ice. It's on Klook here if it helps:",
@@ -8917,10 +8890,11 @@
   "title": "Sapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at Kiroro",
   "teaser": {
    "lines": [
-    "Here's what we get into: Drive a snowmobile, snowshoe a wild winter beach, fish through the ice and eat your catch as tempura, or ride the first gondola into Kiroro's powder: four Sapporo winter activities, honestly compared.",
-    "A little of what's inside: Drive a snowmobile, snowshoe a wild winter beach, fish through the ice and eat your catch as tempura, or ride the first gondola into Kiroro's powder: four Sapporo winter activities, honestly compared.",
-    "What you'll find in there: Drive a snowmobile, snowshoe a wild winter beach, fish through the ice and eat your catch as tempura, or ride the first gondola into Kiroro's powder: four Sapporo winter activities, honestly compared."
+    "We compare 4 winter activities you can book from Sapporo, so you can pick one."
    ]
+  },
+  "dml": {
+   "short": "Sapporo winter activities"
   },
   "book": {
    "text": "The one people talk about afterwards: a half-day ice fishing trip from Sapporo, with the rods, boots and warm gear lent, and your catch fried as tempura on the ice. It's on Klook here if it helps:",
@@ -8936,10 +8910,11 @@
   "title": "Tokyo Winter Day Trips Worth Booking: Snow Monkeys in a Hot Spring, Fuji in Clear Skies, Nikko in the Snow",
   "teaser": {
    "lines": [
-    "Here's what we get into: Snow monkeys in a steaming pool, Fuji at its clearest, Nikko's shrines under snow: three winter days from Tokyo that are easier as a tour, and Hakone on your own.",
-    "A little of what's inside: Snow monkeys in a steaming pool, Fuji at its clearest, Nikko's shrines under snow: three winter days from Tokyo that are easier as a tour, and Hakone on your own.",
-    "What you'll find in there: Snow monkeys in a steaming pool, Fuji at its clearest, Nikko's shrines under snow: three winter days from Tokyo that are easier as a tour, and Hakone on your own."
+    "We cover 3 winter day trips that are easier as a tour, and one you can do on your own."
    ]
+  },
+  "dml": {
+   "short": "Tokyo winter day trips"
   },
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
@@ -8993,11 +8968,10 @@
   "title": "Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen Afternoon",
   "teaser": {
    "lines": [
-    "Here's what we get into: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei.",
-    "A little of what's inside: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei.",
-    "What you'll find in there: Night falls at about 4 pm in a Sapporo winter. Four evenings worth booking: the city lights from Mt Moiwa, a lamb feast in a red-brick beer hall, a Susukino izakaya night with a guide, and a hot-spring afternoon in Jozankei."
+    "It's dark by about 4 pm in winter, so we picked 4 evenings worth booking."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If it helps, these Sapporo evenings are on Klook, pick the one that fits:",
    "lines": [
@@ -9068,11 +9042,10 @@
   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
   "teaser": {
    "lines": [
-    "Here's what we get into: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
-    "A little of what's inside: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter.",
-    "What you'll find in there: The ice you can't see, dark by 4 pm, penguins in the snow, and four more honest tips for a first Sapporo winter."
+    "7 things we wish someone had told us before a first Sapporo winter, from the ice you can't see to how early it gets dark."
    ]
   },
+  "dml": {},
   "book": {
    "text": "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains. It's on Klook here if it helps:",
    "lines": [
