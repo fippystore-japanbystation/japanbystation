@@ -1,0 +1,12 @@
+{
+ "slug": "ramen-shop-japan-dont-sit-down-first",
+ "spec": "reel/specs/ramen-shop-japan-dont-sit-down-first.json",
+ "video": "reel/out/ramen-shop-japan-dont-sit-down-first.mp4",
+ "why_in_set": "Reels producer 24 Dec ~05:20 MYT (sprint): 5th animated do/don't of 24 Dec (50-facts #7 ramen ticket machine + free self-service water), new cutaway_ramen.py set; 28.9 s.",
+ "judge": {
+  "J1 visuals match each sentence (real ramen shop front at 0 s; cutaway: walks in and sits -> DON'T; money in, photo button, ticket drops, handed to the cook -> DO THIS; waits for water -> DON'T; pours from the urn -> DO THIS)": {"pass": true, "why": "every clause is mapped to its beat by cutaway_fit_ramen.py; stills and final frames checked"},
+  "J2 facts from sapporo.travel meal-ticket page + japan-guide e2040 (read 24 Dec 2026)": {"pass": true, "why": "ticket before taking a seat, money in, press, ticket in the lower compartment, hand to staff; water/tea free and usually self-service"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "faceless drawn figure; footage has hands only"},
+  "Q2 speed 1.0": {"pass": false, "why": "accepted by design for the wrongway format (Ling 23 Dec 17:44), see spec grader_note"}
+ }
+}

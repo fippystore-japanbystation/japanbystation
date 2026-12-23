@@ -1,0 +1,11 @@
+{
+ "slug": "card-in-japan-choose-yen-carry-cash",
+ "spec": "reel/specs/card-in-japan-choose-yen-carry-cash.json",
+ "video": "reel/out/card-in-japan-choose-yen-carry-cash.mp4",
+ "why_in_set": "Reels producer 24 Dec ~06:00 MYT (sprint): the day's viral travel Reel (money mistake everyone hits), test direct; 32.8 s.",
+ "judge": {
+  "J1 visuals match each sentence (Japanese store checkout at 0 s, card terminal under the card line, 7-Eleven clip under the 7-Eleven ATM line, Lawson only under the cashless-share line, Tokyo Ameyoko under the Tokyo ending)": {"pass": true, "why": "no clip is labelled as a place it isn't; final frames checked"},
+  "J2 facts read 24 Dec 2026: visa.com DCC page, METI 31 Mar 2026 press release (58.0% in 2025), Seven Bank card2 page, ANA ATM page": {"pass": true, "why": "wording stays inside what each page says (Visa: rate + fees included, decline if not shown)"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street crowds at mid distance; one shopper's back at the left edge in the first 2 s"}
+ }
+}

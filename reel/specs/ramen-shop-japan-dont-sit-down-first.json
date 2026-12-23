@@ -1,0 +1,195 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "ramen-shop-japan-dont-sit-down-first",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "JINGISUKAN",
+ "ending_kind": "niche",
+ "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "c-dont",
+ "hook_type": "<thing>? Don't sit down first (wrongway hybrid, 50-facts pool #7 ramen ticket machine + free self-service water)",
+ "opening_clip": "pexels:40852824 ramen shop front at night with red lanterns and a 中華そば sign (Japan)",
+ "emph": [
+  "ticket",
+  "machine",
+  "free",
+  "water",
+  "sit"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "promise": "Facts: sapporo.travel 'How to order with a meal ticket' (read 24 Dec 2026): at restaurants with a meal-ticket machine near the entrance, purchase a meal ticket before taking a seat; insert the money, press the button for your order; the ticket comes out in the lower compartment; hand it to a staff member; machine menus are often only in Japanese, use the photos. japan-guide.com/e/e2040.html (read 24 Dec 2026): many ramen and gyudon restaurants sell meal tickets at a vending machine near the entrance, handed to staff; if not served, free water or tea is usually available for self service somewhere in the restaurant. Source pool: brain/reel-facts-50-2026-12-23.md #7 + spare 'free water'. DM: JINGISUKAN = What to eat in Sapporo (miso ramen places) (ending_kind niche).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Ramen shop in Japan?",
+   "Don't sit down first"
+  ],
+  "short": "Ramen shop?|Don't sit down first"
+ },
+ "cover": {
+  "title": "Ramen shop?|[Don't sit down first]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "rm_40852824.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_ramen.py): anchors map each spoken clause to its animation beat; files rm_k1cut*/rm_k2cut* via cutaway_ramen.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "rm_40852824.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Ramen shop in Japan? Don't sit down first.",
+     "Ramen shop in Japan? Don't sit down first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "rm_29215459.mp4",
+     2.0
+    ],
+    [
+     "rm_k1cut1.mp4"
+    ],
+    [
+     "rm_k1cut2.mp4"
+    ],
+    [
+     "rm_k1cut3.mp4"
+    ],
+    [
+     "rm_k1cut4.mp4"
+    ],
+    [
+     "rm_k1cut5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: many ramen shops sell meal tickets from a machine by the door.",
+     "One: many ramen shops sell meal tickets from a machine by the door."
+    ],
+    [
+     "Don't sit down and wait to order.",
+     "Don't sit down and wait to order."
+    ],
+    [
+     "You buy the ticket before you take a seat.",
+     "You buy the ticket before you take a seat."
+    ],
+    [
+     "Put in your money, press the photo of your bowl, and the ticket drops out below.",
+     "Put in your money, press the photo of your bowl, and the ticket drops out below."
+    ],
+    [
+     "Hand it to the staff, then sit.",
+     "Hand it to the staff, then sit."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Ticket first, then sit",
+    "small": "The machine is by the door"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "rm_8051347.mp4",
+     0.0
+    ],
+    [
+     "rm_k2cut1.mp4"
+    ],
+    [
+     "rm_k2cut2.mp4"
+    ],
+    [
+     "rm_k2cut3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: water is free, but often it's self-service.",
+     "Two: water is free, but often it's self-service."
+    ],
+    [
+     "Don't sit there waiting for a glass.",
+     "Don't sit there waiting for a glass."
+    ],
+    [
+     "Look for a jug or a water machine in the shop.",
+     "Look for a jug or a water machine in the shop."
+    ],
+    [
+     "Pour your own and take it to your seat.",
+     "Pour your own and take it to your seat."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Water: pour your own",
+    "small": "Free, often self-service"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "rm_31387368.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Sapporo food guide.",
+     "Comment DM for our Sapporo food guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ramen shop in Japan? Don't sit down first 🍜\nFirst time in Japan\n\n1️⃣ Buy the ticket before you sit\nMany ramen and gyudon shops sell meal tickets from a machine by the door. Put in your money, press the button with the photo of your bowl (the menu is often only in Japanese), take the ticket from the slot below and hand it to the staff. Then sit down.\n\n2️⃣ Water is free, and often self-service\nIf nobody brings it, look for a jug or a water machine somewhere in the shop and pour your own.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Sapporo food guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Ramen #JapanEtiquette",
+ "sfx": [
+  [
+   8.13,
+   "stamp_no"
+  ],
+  [
+   10.61,
+   "stamp_yes"
+  ],
+  [
+   19.91,
+   "stamp_no"
+  ],
+  [
+   20.85,
+   "stamp_yes"
+  ]
+ ]
+}

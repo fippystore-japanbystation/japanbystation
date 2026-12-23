@@ -1167,3 +1167,5 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - #45 first onsen (wash first, towel out of the water) → onsen-first-time-wash-before-you-get-in (24 Dec)
 - #48 shrine (water basin, clap at shrines not temples) → shrine-in-japan-dont-drink-from-the-ladle (24 Dec)
 - #49 slippers (no shoes on the raised floor, toilet slippers stay inside) → shoes-off-in-japan-dont-do-these-2 (24 Dec)
+- #7 ramen ticket machine (+ spare "free water, self-service") → ramen-shop-japan-dont-sit-down-first (24 Dec)
+- #28 pay in yen + #43 bring some cash (not animated, viral) → card-in-japan-choose-yen-carry-cash (24 Dec)

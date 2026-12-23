@@ -1,0 +1,175 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "card-in-japan-choose-yen-carry-cash",
+ "format": "viral",
+ "viral": true,
+ "test": "direct",
+ "keyword": "SUICA",
+ "guide": "tokyo-ic-card-or-subway-pass",
+ "music": "m_tokyostroll.mp3",
+ "series": "Japan trip basics",
+ "opening_type": "c-dont-mistake-punchline",
+ "hook_type": "money mistake everyone hits + instant answer (viral, 50-facts #28 + #43)",
+ "opening_clip": "pexels:41447945 busy Japanese store checkout, people paying at the counters (moving)",
+ "emph": [
+  "yen",
+  "fees",
+  "58%",
+  "¥100,000",
+  "cash"
+ ],
+ "pronounce": [],
+ "promise": "viral money Reel (everyone going to Japan). Facts read 24 Dec 2026: visa.com 'Dynamic currency conversion' — retailers or ATMs may offer to convert into your home currency; that amount includes the exchange rate and additional fees; merchants must show the rate and the fees/markup and must not choose for you; if that is missing, Visa recommends you decline; declining doesn't stop the purchase. METI press release 31 Mar 2026: Japan's cashless payment ratio in 2025 reached 58.0%. Seven Bank (sevenbank.co.jp/intlcard/card2.html): cards issued outside Japan (Visa, Mastercard, UnionPay, Amex, JCB, Discover, Diners) withdraw yen; Visa and Mastercard 00:00-24:00, every day; limit 100,000 yen per withdrawal for overseas cards. ANA Japan travel planner ATM page: Seven Bank ATM screens in 12 languages, in 7-Eleven stores, airports and stations. DM: SUICA = Getting around Tokyo: IC card, JR or Metro, subway pass (the next money question on day 1: how to pay for trains) — more points than the Reel: which IC card, Welcome Suica, JR vs Metro, when the subway pass pays.",
+ "hook": {
+  "tag": "JAPAN TRIP BASICS",
+  "lines": [
+   "Paying by card in Japan?",
+   "Always choose yen"
+  ],
+  "short": "Card in Japan?|Always choose yen"
+ },
+ "cover": {
+  "title": "Card in Japan?|[Always choose yen]",
+  "category": "JAPAN TRIP BASICS",
+  "color": "sun",
+  "clip": "mn_41447945.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "mn_41447945.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Paying by card in Japan? Always choose yen.",
+     "Paying by card in Japan? Always choose yen."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "mn_7362621.mp4",
+     0.0
+    ],
+    [
+     "mn_37122136.mp4",
+     0.5
+    ],
+    [
+     "mn_4711774.mp4",
+     2.0
+    ],
+    [
+     "mn_31980658.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a card machine or A T M may offer your home currency.",
+     "One: a card machine or ATM may offer your home currency."
+    ],
+    [
+     "That price already has their exchange rate and extra fees in it.",
+     "That price already has their exchange rate and extra fees in it."
+    ],
+    [
+     "Visa says: if the rate and fee aren't shown, decline it.",
+     "Visa says: if the rate and fee aren't shown, decline it."
+    ],
+    [
+     "Pick yen, and your own card does the conversion.",
+     "Pick yen, and your own card does the conversion."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Pay in yen, not your currency",
+    "small": "Home currency = their rate + fees"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "mn_36673003.mp4",
+     0.0
+    ],
+    [
+     "mn_40101514.mp4",
+     0.0
+    ],
+    [
+     "mn_40760259.mp4",
+     1.0
+    ],
+    [
+     "mn_37376123.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: carry some cash.",
+     "Two: carry some cash."
+    ],
+    [
+     "Even in 2025, only 58 percent of payments in Japan were cashless.",
+     "Even in 2025, only 58% of payments in Japan were cashless."
+    ],
+    [
+     "7-Eleven A T Ms take Visa and Mastercard 24 hours, up to one hundred thousand yen.",
+     "7-Eleven ATMs take Visa and Mastercard 24 hours, up to ¥100,000."
+    ],
+    [
+     "Send this to whoever pays on your trip.",
+     "Send this to whoever pays on your trip."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Carry some cash",
+    "small": "7-Eleven ATMs · 24 h · up to ¥100,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "mn_30422968.mp4",
+     0.0
+    ],
+    [
+     "mn_34183487.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo train ticket guide.",
+     "Comment DM for our Tokyo train ticket guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Paying by card in Japan? Always choose yen 💳🇯🇵\nJapan trip basics\n\n1️⃣ Pay in yen, not your home currency\nA card machine or ATM may offer to charge you in your own currency. That amount already includes their exchange rate and extra fees. Visa says the shop must show both, and if they don't, decline it. Pick yen and let your own card do the conversion.\n\n2️⃣ Carry some cash\nEven in 2025 only 58% of payments in Japan were cashless (METI). 7-Eleven ATMs take cards from abroad: Visa and Mastercard around the clock, up to ¥100,000 per withdrawal, screens in 12 languages.\n\n📤 Send this to whoever pays on your trip.\n💬 Comment DM for our Tokyo train ticket guide: which IC card, JR or Metro, and when the subway pass pays off.\n\n🎥 Video clips: Pexels.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #TravelMoney #TokyoTravel"
+}

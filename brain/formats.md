@@ -81,6 +81,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 23 Dec 17:00 MYT: pexels 34677977 (tokyo-in-february-snow-then-20-degrees, d, payoff1s) · 14184237 (osaka-in-february-land-on-the-15th, a) · 13598502 (monjayaki-first-time-dont-pour-it-all, c, wrongway #1)
 - 24 Dec 00:10 MYT: pexels 8908333 (chopsticks-japan-never-do-these-2, c, wrongway animated) · 20666883 (kyoto-sights-packed-vs-worth-it, f vs P) · commons JR East Ueno Station Shinobazu Gate → pexels 34983118 (ueno-station-3-meals-from-560-yen, b)
 - 24 Dec 03:20 MYT: pexels 36673718 (shrine-in-japan-dont-drink-from-the-ladle, c, wrongway animated) · 36672923 (shoes-off-in-japan-dont-do-these-2, c, wrongway animated)
+- 24 Dec 05:20 MYT: pexels 40852824 (ramen-shop-japan-dont-sit-down-first, c, wrongway animated) · 41447945 (card-in-japan-choose-yen-carry-cash, c, viral)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
 - ctaplan Reels (5): Hokkaido days 3,275 views / 14.5 s / 7 DMs · Jan or Feb 2,808 / 14.2 s / 41 saves / 2 DMs · Tokyo days 1,835 / 9.7 s / 21 saves / 2 DMs · Kyoto 2 or 3 days 770 / 6.7 s / 2 DMs · Osaka 2 or 4 days 634 / 6.2 s / 1 DM.
