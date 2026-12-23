@@ -418,19 +418,27 @@ function hotelBox(s, city, p) {
 function shopCard(p) {
   return `<section class="shopcard"><div class="th">Shopping while you're in Japan?</div><p>See what's really cheaper here, and what isn't, before you buy. Free guide, no email.</p><a class="bk" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}'})"><b>Open the free shopping guide</b><span>${SV(IC.arrow, 13)}</span></a></section>`;
 }
+// Ling 23 Dec 21:58 + 22:04/22:08/22:10: Klook box AND hotel box together (either may be missing), then a slim
+// shopping-guide strip on EVERY place page (5 strips rotated by place id, never the same one twice in a row), then the full guide.
+const SGS = [["s1", "Not everything is <b>cheaper in Japan</b>", "Free guide"], ["s2", "We did <b>the research</b>. You just shop.", "Free guide"], ["s3", "<b>Free</b> Japan shopping guide. No email.", "Download"], ["s4", "What's <b>really worth buying</b> in Japan?", "Free guide"], ["s5", "We shortlisted what's <b>worth buying</b> in Japan", "Free guide"]];
+function shopBanner(p) {
+  let i = hashS(p.id) % SGS.length;
+  try { const last = sessionStorage.getItem("jbs_sgs"); if (last === SGS[i][0]) i = (i + 1) % SGS.length; sessionStorage.setItem("jbs_sgs", SGS[i][0]) } catch (e) { }
+  const b = SGS[i];
+  return `<a class="sgs ${b[0]}" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}',banner:'${b[0]}'})"><span class="sgt"><span class="sgb">by Japan by Station</span><span class="sgh">${b[1]}</span></span><span class="sgo">${b[2]}</span></a>`;
+}
 function slot2(p) {
   if (p.kind === "station" || p.kind === "stay") return { h: "", shop: false };
-  const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place"); if (b) return { h: b, shop: false };
+  const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place");
   let L = [];
   if (/hakone/i.test(p.area + " " + p.n) && D.books["hakone-base-yumoto-gora-lake-ashi"]) L = [["hakone-base-yumoto-gora-lake-ashi", "Hakone"]];
   else if (!outOfTown(p)) L = (HOTELS[p.region] || []).filter(x => D.books[x[0]]);
-  if (L.length) { const x = L[hashS(p.id) % L.length]; return { h: hotelBox(x[0], x[1], p), shop: false } }
-  return { h: shopCard(p), shop: true };
+  const x = L.length ? L[hashS(p.id) % L.length] : null;
+  return { h: (b || "") + (x ? hotelBox(x[0], x[1], p) : ""), shop: false };
 }
 function slot3(p, gsrc, shop) {
   const g = gsrc && D.guides[gsrc] ? `<a class="fullbtn" id="fullg" href="${gurl(gsrc)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${gsrc}'})"><span>Read the full guide: <b>${esc(shortT(gsrc))}</b></span>${SV(IC.arrow, 16)}</a>` : "";
-  const sh = shop ? "" : `<p class="shopline">Shopping while you're here? <a href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}'})">See what's really cheaper in Japan (free guide)</a></p>`;
-  return g || sh ? `<div class="slot3">${g}${sh}</div>` : "";
+  return `<div class="slot3">${shopBanner(p)}${g}</div>`;
 }
 // Ling 23 Dec 20:02: ONE nearby block per place page (no duplicates), clean sidebar facts, guide fed into the page.
 function nearbyBlock(p, R) {
@@ -516,7 +524,7 @@ function deepLoad(p) {
     });
     if (!bkDone) body += bk;
     el2.innerHTML = sum + body + (blk.length ? "" : fig(ph[1]));
-    if (r.about || r.how) { const x = r.about || r.how, fg = document.getElementById("fullg"), src2 = x.g; if (src2 && D.guides[src2]) { if (fg) { if (fg.getAttribute("href").split("?")[0] === LIVE + src2 && x.a) fg.href = gurl(src2, x.a) } else { const sl = document.querySelector(".pmain"); if (sl) { const a = document.createElement("a"); a.className = "fullbtn"; a.id = "fullg"; a.href = gurl(src2, x.a); a.innerHTML = `<span>Read the full guide: <b>${esc(shortT(src2))}</b></span>${SV(IC.arrow, 16)}`; a.onclick = () => ev("discover_deep_guide", { place: p.id, guide: src2 }); let s3 = sl.querySelector(".slot3"); if (!s3) { s3 = document.createElement("div"); s3.className = "slot3"; sl.appendChild(s3) } s3.prepend(a) } } } }
+    if (r.about || r.how) { const x = r.about || r.how, fg = document.getElementById("fullg"), src2 = x.g; if (src2 && D.guides[src2]) { if (fg) { if (fg.getAttribute("href").split("?")[0] === LIVE + src2 && x.a) fg.href = gurl(src2, x.a) } else { const sl = document.querySelector(".pmain"); if (sl) { const a = document.createElement("a"); a.className = "fullbtn"; a.id = "fullg"; a.href = gurl(src2, x.a); a.innerHTML = `<span>Read the full guide: <b>${esc(shortT(src2))}</b></span>${SV(IC.arrow, 16)}`; a.onclick = () => ev("discover_deep_guide", { place: p.id, guide: src2 }); let s3 = sl.querySelector(".slot3"); if (!s3) { s3 = document.createElement("div"); s3.className = "slot3"; sl.appendChild(s3) } s3.appendChild(a) } } } }
     el2.querySelectorAll('.dbody a[rel~="sponsored"]').forEach(a => a.addEventListener("click", () => ev("discover_affiliate_click", { partner: partnerOf(a.href), guide: src, from: "place_deep" })));
   }).catch(() => {});
 }
@@ -1327,6 +1335,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=26").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=27").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
