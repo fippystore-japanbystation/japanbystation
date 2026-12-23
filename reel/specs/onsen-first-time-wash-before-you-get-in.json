@@ -1,0 +1,206 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "onsen-first-time-wash-before-you-get-in",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "SHOPPING",
+ "ending_kind": "shopping",
+ "angle": "things-to-do",
+ "guide": "shopping-guide/branded-luxury",
+ "music": "m_kyotoriver.mp3",
+ "series": "First time in Japan",
+ "opening_type": "c-dont",
+ "hook_type": "<thing>? Don't do these 2 (wrongway hybrid, 50-facts pool #45 first onsen)",
+ "opening_clip": "pexels:34154489 onsen village street at night, lit wooden inns, slow camera move (landscape, centre crop)",
+ "emph": [
+  "wash",
+  "soap",
+  "pour",
+  "towel",
+  "head"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). Shopping ending by design (ending_kind shopping, Ling 23 Dec 18:56), so the DM-ending wording check may fail.",
+ "promise": "Facts: JNTO japan.travel/en/guide/bathing-manners-and-tips (read 24 Dec 2026): wash thoroughly at the washing station with soap and shampoo and rinse completely before entering the bath; pour hot water over your body before getting in to get used to the temperature; the small towel is for washing or covering yourself while walking, keep it out of the water, fold it and put it on your head or the edge of the bath; tie up long hair so it stays out of the water. Source pool: brain/reel-facts-50-2026-12-23.md #45. DM: SHOPPING = free Japan shopping guide (ending_kind shopping).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Onsen (hot spring bath)?",
+   "Don't do these 2"
+  ],
+  "short": "Onsen (hot spring bath)?|Don't do these 2"
+ },
+ "cover": {
+  "title": "Onsen (hot spring)?|[Don't do these 2]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "on_34154489.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_onsen.py): anchors map each spoken clause to its animation beat; files on_k1cut* via cutaway_onsen.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "on_34154489.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Onsen, hot spring baths? Don't do these two.",
+     "Onsen, hot spring baths? Don't do these two."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "on_k1cut1.mp4"
+    ],
+    [
+     "on_k1cut2.mp4"
+    ],
+    [
+     "on_k1cut3.mp4"
+    ],
+    [
+     "on_k1cut4.mp4"
+    ],
+    [
+     "on_k1cut5.mp4"
+    ],
+    [
+     "on_k1cut6.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: this is the wash area, next to the bath.",
+     "One: this is the wash area, next to the bath."
+    ],
+    [
+     "Don't walk straight into the hot water.",
+     "Don't walk straight into the hot water."
+    ],
+    [
+     "Everyone soaks in the same water.",
+     "Everyone soaks in the same water."
+    ],
+    [
+     "Sit down, wash with soap and shampoo, and rinse it all off.",
+     "Sit down, wash with soap and shampoo, and rinse it all off."
+    ],
+    [
+     "Then pour hot water over yourself, to get used to the heat.",
+     "Then pour hot water over yourself, to get used to the heat."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Wash first, then get in",
+    "small": "Soap, shampoo, rinse, pour"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "on_26820693.mp4",
+     {
+      "tag": "DON'T",
+      "color": "red",
+      "place": "Towel in the water"
+     }
+    ],
+    [
+     "on_32716061.mp4",
+     0.5
+    ],
+    [
+     "on_32716063.mp4",
+     {
+      "tag": "DO THIS",
+      "color": "green",
+      "place": "Towel on your head"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: your small towel never goes in the water.",
+     "Two: your small towel never goes in the water."
+    ],
+    [
+     "Use it to wash, or to cover yourself on the way in.",
+     "Use it to wash, or to cover yourself on the way in."
+    ],
+    [
+     "Fold it, and put it on your head, or on the edge.",
+     "Fold it, and put it on your head, or on the edge."
+    ],
+    [
+     "Long hair? Tie it up, so it stays out too.",
+     "Long hair? Tie it up, so it stays out too."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Towel stays out of the water",
+    "small": "On your head or the edge"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "on_31955134.mp4",
+     0.5
+    ],
+    [
+     "on_41024231.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Onsen (hot spring bath)? Don't do these 2 ♨️\nFirst time in Japan\n\n1️⃣ Don't walk straight into the bath\nEveryone soaks in the same water. Sit at the wash station first, wash with soap and shampoo and rinse it all off. Then pour hot water over yourself to get used to the heat.\n\n2️⃣ Your small towel never goes in the water\nUse it to wash or to cover yourself on the way. Before you get in, fold it and put it on your head or on the edge of the bath. Long hair? Tie it up so it stays out of the water too.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Onsen #JapanEtiquette",
+ "sfx": [
+  [
+   6.92,
+   "stamp_no"
+  ],
+  [
+   9.15,
+   "stamp_yes"
+  ],
+  [
+   15.84,
+   "stamp_no"
+  ],
+  [
+   22.63,
+   "stamp_yes"
+  ]
+ ]
+}

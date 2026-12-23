@@ -1163,3 +1163,4 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - #1 chopsticks → chopsticks-japan-never-do-these-2 (23 Dec)
 - #4 otoshi → izakaya-small-dish-isnt-free (23 Dec)
 - #9 + #10 sushi (dip the fish, never put a plate back) → sushi-in-japan-dont-dip-the-rice (24 Dec)
+- #45 first onsen (wash first, towel out of the water) → onsen-first-time-wash-before-you-get-in (24 Dec)

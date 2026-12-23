@@ -1,0 +1,187 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-snow-festival-packed-2-others",
+ "format": "instead3",
+ "keyword": "WINTERFEST",
+ "guide": "hokkaido-winter-festivals-2027",
+ "music": "m_petals.mp3",
+ "series": "Hokkaido this winter",
+ "opening_type": "e-besides",
+ "hook_type": "<famous> packed? 2 others instead (instead3 useful list, broad Hokkaido)",
+ "opening_clip": "commons: Snow fes. of Sapporo 大雪像2 (T DMY, CC BY 3.0) push-in, then pexels 31284553 cab view through deep snow (moving) by ~1.2 s",
+ "promise": "Facts from our guide hokkaido-winter-festivals-2027 (checked 17 Dec 2026 on the festivals' official pages): Sapporo Snow Festival 4–11 Feb 2027; Asahikawa 6–11 Feb, free, one huge sculpture, 2027 = Godzilla about 120 m wide, 19 m deep, 12 m high; Lilac/Kamui limited express 1 h 25 from Sapporo (¥5,440 reserved); about 20 min on foot up Heiwa-dori, ice sculptures line that street; Jozankei snow lights 20 Jan–28 Feb, 18:00–21:30, free, about 1 h by bus from Sapporo; the part at Jozankei Shrine is only for people staying the night, with a ticket from their hotel. Photos are from earlier years (2007, 2012, 2013).",
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Snow Festival packed?",
+   "2 others instead"
+  ],
+  "short": "Snow Festival packed?|2 others instead"
+ },
+ "cover": {
+  "title": "Snow Festival packed?|[2 others instead]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "fe_sap.jpg",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fe_sap.jpg"
+    ],
+    [
+     "fe_31284553.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Snow Festival packed? Try these two instead.",
+     "Sapporo Snow Festival packed? Try these two instead."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fe_1.jpg"
+    ],
+    [
+     "fe_3.jpg"
+    ],
+    [
+     "fe_41553917.mp4",
+     0.5
+    ],
+    [
+     "fe_6.jpg"
+    ],
+    [
+     "fe_5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Asahikawa, with one giant snow sculpture.",
+     "One: Asahikawa, with one giant snow sculpture."
+    ],
+    [
+     "This year it's Godzilla, about 120 metres wide.",
+     "This year it's Godzilla, about 120 metres wide."
+    ],
+    [
+     "It's free, from February 6 to 11.",
+     "It's free, from February 6 to 11."
+    ],
+    [
+     "The train from Sapporo takes 1 hour 25.",
+     "The train from Sapporo takes 1 hour 25."
+    ],
+    [
+     "Then walk up the main shopping street. It's lined with ice sculptures.",
+     "Then walk up the main shopping street. It's lined with ice sculptures."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Asahikawa: a snow Godzilla",
+    "small": "Free · 6–11 Feb · 1 h 25 by train"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fe_7.jpg"
+    ],
+    [
+     "fe_35119650.mp4",
+     0.5
+    ],
+    [
+     "fe_9.jpg"
+    ],
+    [
+     "fe_11.jpg"
+    ],
+    [
+     "fe_8.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Jozankei, snow lights between hot springs.",
+     "Two: Jozankei, snow lights between hot springs."
+    ],
+    [
+     "It's about an hour by bus from Sapporo.",
+     "It's about an hour by bus from Sapporo."
+    ],
+    [
+     "Lights from January 20 to the end of February, 6 to 9:30 pm, free.",
+     "Lights from January 20 to the end of February, 6 to 9:30 pm, free."
+    ],
+    [
+     "The shrine part is only for hotel guests, so stay the night.",
+     "The shrine part is only for hotel guests, so stay the night."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Jozankei: snow lights + onsen",
+    "small": "Free · 20 Jan–28 Feb · 1 h by bus"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fe_12.jpg"
+    ],
+    [
+     "fe_35803555.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hokkaido festivals guide.",
+     "Comment DM for our full Hokkaido festivals guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo Snow Festival packed? Try these 2 instead ❄️🏮\nHokkaido this winter\n\n1️⃣ Asahikawa: one giant snow sculpture\nFor 2027 it's Godzilla, about 120 m wide and 12 m high, on the river bank below Asahibashi bridge. Free, 6–11 February. The limited express from Sapporo takes 1 h 25; then walk about 20 minutes up the main shopping street, lined with ice sculptures lit at night.\n\n2️⃣ Jozankei: snow lights between hot springs\nAbout an hour by bus from Sapporo. Lights in the park and on Tsukimi Bridge, 20 January–28 February, 18:00–21:30, free. The part at Jozankei Shrine is only for people staying the night, with a ticket from their hotel.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Hokkaido festivals guide.\n\n🎥 Video clips: Pexels. Photos (earlier years) via Wikimedia Commons: T DMY (CC BY 3.0), 京浜にけ (CC BY-SA 3.0, CC BY 3.0), Nagono (CC BY-SA 3.0), t-konno (CC BY-SA 3.0), MIKI Yoshihito (CC BY 2.0), Kin (public domain).\n\n#Hokkaido #HokkaidoWinter #SapporoSnowFestival #Asahikawa #JapanTravel",
+ "emph": [
+  "Godzilla",
+  "120",
+  "free",
+  "1 h 25",
+  "hour",
+  "hotel"
+ ],
+ "pronounce": [
+  "Asahikawa",
+  "Jozankei"
+ ]
+}

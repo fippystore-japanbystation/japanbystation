@@ -1,0 +1,11 @@
+{
+ "slug": "onsen-first-time-wash-before-you-get-in",
+ "spec": "reel/specs/onsen-first-time-wash-before-you-get-in.json",
+ "video": "reel/out/onsen-first-time-wash-before-you-get-in.mp4",
+ "why_in_set": "Reels producer 24 Dec ~02:15 MYT (sprint): animated do/don't (50-facts #45 first onsen), own new cutaway cutaway_onsen.py (indoor onsen wash area, bather in a wrap, 1.55x close-up), ending_kind shopping (SHOPPING); 29.0 s; Q2 fails by design (speed 1.0).",
+ "judge": {
+  "J1 visuals match each sentence (onsen village at night, animated wash area: walks straight in → DON'T → rewind → sits, washes, pours → DO THIS, then real hot-spring baths for the towel rule)": {"pass": true, "why": "the animation carries point 1; the outdoor baths carry point 2 with DON'T / DO THIS tags"},
+  "J2 facts from JNTO bathing manners (read this run)": {"pass": true, "why": "wash with soap and shampoo and rinse before entering; pour hot water over yourself; small towel stays out of the water, on your head or the edge; tie up long hair"},
+  "J3 no identifiable private people up close, no minors, no nudity": {"pass": true, "why": "faceless drawn bather in a wrap; footage has no people up close"}
+ }
+}
