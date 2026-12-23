@@ -1,0 +1,11 @@
+{
+ "slug": "japan-bus-dont-pay-when-you-board",
+ "spec": "reel/specs/japan-bus-dont-pay-when-you-board.json",
+ "video": "reel/out/japan-bus-dont-pay-when-you-board.mp4",
+ "why_in_set": "Reels producer 23 Dec ~22:05 MYT (sprint): animated do/don't (stock), numbered-ticket local bus, own cutaway cutaway_bus.py, ending_kind niche (NOCAR); 32.2 s; Q2 fails by design (speed 1.0).",
+ "judge": {
+  "J1 visuals match each sentence (bus interior with fare screen + fare box, animated bus cross-section, bus rides, terminal boarding)": {"pass": true, "why": "opening = real bus interior with the fare screen and box; Yufuin-branded bus clip removed from the Hokkaido ending"},
+  "J2 facts from sources checked this run (japan-guide e2015 local buses)": {"pass": true, "why": "back door in, numbered ticket, fare display above driver, ticket + exact fare into the box when getting off, change machine by the driver, IC card touch; cutaway fares illustrative"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "passengers from behind / far; the clip with children (13426203) not used"}
+ }
+}

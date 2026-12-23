@@ -1,0 +1,193 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "japan-bus-dont-pay-when-you-board",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "NOCAR",
+ "ending_kind": "niche",
+ "guide": "hokkaido-without-a-car-in-winter",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "<thing> in Japan? Don't pay when you board (wrongway hybrid, how-it-works rule, Ling 23 Dec 17:44 list: bus numbered ticket)",
+ "opening_clip": "pexels:35669306 inside a Japanese local bus on the move, seats, fare box and windscreen ahead (vertical, moving)",
+ "emph": [
+  "back",
+  "number",
+  "off",
+  "exact"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more).",
+ "promise": "Facts: japan-guide.com/e/e2015.html (read 23 Dec 2026), the most common local-bus system: enter through the back door, take a numbered ticket from the machine by the door, a display above the driver shows the fares for each number, put ticket and exact fare in the box next to the driver when getting off, change machine next to the driver for small coins, IC card users touch the reader. Fares on the cutaway screen are illustrative (no real line named). DM: NOCAR = Hokkaido without a car in winter (ending_kind niche).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Bus in Japan?",
+   "Don't pay when you board"
+  ],
+  "short": "Bus in Japan?|Don't pay when you board"
+ },
+ "cover": {
+  "title": "Bus in Japan?|[Don't pay when you board]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "bs_a1.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_bus.py): anchors map each spoken clause to its animation beat; files bs_k1cut* via cutaway_bus.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "bs_a1.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Bus in Japan? Don't pay when you board.",
+     "Bus in Japan? Don't pay when you board."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "bs_b1.mp4"
+    ],
+    [
+     "bs_k1cut1.mp4"
+    ],
+    [
+     "bs_k1cut2.mp4"
+    ],
+    [
+     "bs_k1cut3.mp4"
+    ],
+    [
+     "bs_k1cut4.mp4"
+    ],
+    [
+     "bs_k1cut5.mp4"
+    ],
+    [
+     "bs_k1cut6.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Many local buses in Japan charge by how far you ride.",
+     "Many local buses in Japan charge by how far you ride."
+    ],
+    [
+     "Get on at the back door, and take a small numbered ticket.",
+     "Get on at the back door, and take a small numbered ticket."
+    ],
+    [
+     "Your number shows on a screen above the driver, with its fare.",
+     "Your number shows on a screen above the driver, with its fare."
+    ],
+    [
+     "So don't walk up and pay the driver now.",
+     "So don't walk up and pay the driver now."
+    ],
+    [
+     "The fare goes up as the bus goes on.",
+     "The fare goes up as the bus goes on."
+    ],
+    [
+     "Pay when you get off: your ticket, and the fare under your number.",
+     "Pay when you get off: your ticket, and the fare under your number."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Take a ticket, pay at the end",
+    "small": "Back door in, front door out"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "bs_b2.mp4"
+    ],
+    [
+     "bs_b3.mp4"
+    ],
+    [
+     "bs_b4.mp4"
+    ],
+    [
+     "bs_b5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: no small coins?",
+     "Two: no small coins?"
+    ],
+    [
+     "Use the change machine next to the driver.",
+     "Use the change machine next to the driver."
+    ],
+    [
+     "The fare box needs the exact fare.",
+     "The fare box needs the exact fare."
+    ],
+    [
+     "Using Suica? Touch the reader when you get on, and when you get off.",
+     "Using Suica? Touch the reader when you get on, and when you get off."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Change coins first",
+    "small": "The box takes exact fares"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "bs_a2.mp4"
+    ],
+    [
+     "bs_a3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido without a car guide.",
+     "Comment DM for our Hokkaido without a car guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Bus in Japan? Don't pay when you board 🚌\nFirst time in Japan\n\n1️⃣ Take a ticket, pay at the end\nMany local buses charge by how far you ride. Get on at the back door and take a small numbered ticket. Your number shows on the screen above the driver with its fare, and it goes up as the bus goes on. Pay when you get off: your ticket plus the fare under your number.\n\n2️⃣ Change coins first\nNo small coins? Use the change machine next to the driver: the fare box needs the exact fare. Using Suica? Touch the reader when you get on and when you get off.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Hokkaido without a car guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Hokkaido #JapanBus",
+ "sfx": [
+  [
+   14.14,
+   "stamp_no"
+  ],
+  [
+   16.56,
+   "stamp_yes"
+  ]
+ ]
+}
