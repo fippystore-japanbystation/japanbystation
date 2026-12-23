@@ -4,7 +4,7 @@
 import sys, math, subprocess
 import cairocffi as cairo
 
-W, H, FPS, DUR = 1080, 1920, 30, 9.0
+W, H, FPS, DUR = 1080, 1920, 30, 18.0
 PLAIN = '--plain' in sys.argv   # no title / captions (reelkit pop captions carry the words); stamps stay
 INK = (0.09, 0.14, 0.12); RED = (0.784, 0.063, 0.180); GREEN = (0.11, 0.48, 0.29); CREAM = (0.98, 0.97, 0.95)
 
@@ -97,33 +97,36 @@ def scene(c, t):
         ex = tipx + 600 * math.sin(ang); ey = tipy - 600 * math.cos(ang)
         hand(c, ex, ey, ang + math.pi)
 
-    # ---- timeline ----
-    if t < 4.9:
-        if t < 1.3:      # first dip: come in, go down
-            k = ease(seg(t, 0.25, 1.1)); x = lerp(760, dip[0], k); y = lerp(820, dip[1], k); s = 0; b = False
-        elif t < 1.9:    # coat
-            x, y = dip; s = ease(seg(t, 1.3, 1.6)); b = False
-        elif t < 2.6:    # lift away to eat (leaves frame top right)
-            k = ease(seg(t, 1.9, 2.6)); x = lerp(dip[0], 900, k); y = lerp(dip[1], 380, k); s = 1; b = False
-        elif t < 3.5:    # back with a bite gone, heading for the sauce again
-            k = ease(seg(t, 2.75, 3.45)); x = lerp(900, dip[0] + 30, k); y = lerp(380, dip[1] - 150, k); s = 0.45; b = True
+    # ---- timeline (Ling 23 Dec 17:25: teach it like to a 5-year-old, one small step at a time) ----
+    hov = (620, 1010)
+    if 2.5 <= t < 4.8:                                   # "the sauce is shared": pulse the tray
+        for i in range(2):
+            ph = ((t - 2.5) * 0.9 + i * 0.5) % 1
+            c.set_source_rgba(*RED, 0.55 * (1 - ph)); c.set_line_width(12); rrect(c, tx - 30 * ph - 8, ty - 30 * ph - 8, tw + 60 * ph + 16, th + 60 * ph + 16, 44 + 20 * ph); c.stroke()
+    if t < 12.6:
+        s_, b_ = 0, False; ang = a0
+        if t < 4.8:   k = back(seg(t, 0.3, 1.2)) if t < 1.2 else 1; x = lerp(900, hov[0], k); y = lerp(300, hov[1], k) + math.sin(t * 3) * 8
+        elif t < 5.6: k = ease(seg(t, 4.8, 5.6)); x = lerp(hov[0], dip[0], k); y = lerp(hov[1], dip[1], k)
+        elif t < 6.6: x, y = dip; s_ = ease(seg(t, 5.6, 6.0))
+        elif t < 7.3: k = ease(seg(t, 6.6, 7.3)); x = lerp(dip[0], hov[0], k); y = lerp(dip[1], hov[1], k); s_ = 1
+        elif t < 8.0: k = ease(seg(t, 7.3, 8.0)); x = lerp(hov[0], 900, k); y = lerp(hov[1], 330, k); s_ = 1
+        elif t < 9.8: k = back(seg(t, 8.3, 9.0)) if t < 9.0 else 1; x = lerp(900, hov[0], k); y = lerp(330, hov[1], k) + math.sin(t * 3) * 8; s_ = 0.45; b_ = True
+        elif t < 10.6: k = ease(seg(t, 9.8, 10.6)); x = lerp(hov[0], dip[0] + 30, k); y = lerp(hov[1], dip[1] - 150, k); s_ = 0.45; b_ = True
         else:
-            sh = math.sin((t - 3.5) * 60) * 10 * (1 - seg(t, 3.5, 3.9)); x = dip[0] + 30 + sh; y = dip[1] - 150 - 90 * ease(seg(t, 3.6, 4.1)); s = 0.45; b = True
-        rig(x, y, s, b, a0 + (math.sin((t - 3.9) * 9) * 0.06 if t > 3.9 else 0))
+            sh = math.sin((t - 10.6) * 60) * 10 * (1 - seg(t, 10.6, 11.0)); x = dip[0] + 30 + sh; y = dip[1] - 150 - 90 * ease(seg(t, 10.7, 11.2)); s_ = 0.45; b_ = True
+            ang = a0 + (math.sin((t - 11.0) * 9) * 0.06 if t > 11.0 else 0)
+        rig(x, y, s_, b_, ang)
     else:
-        # right way: bitten skewer rests on a plate, a cabbage leaf carries sauce over
-        k = ease(seg(t, 4.9, 5.4))
+        u = t - 7.7                                      # right way, same moves as before, later
+        k = ease(seg(u, 4.9, 5.4))
         c.set_source_rgba(0, 0, 0, 0.14 * k); c.arc(540 + 8, 1010 + 24, 250, 0, 2 * math.pi); c.fill()
         c.set_source_rgba(0.97, 0.96, 0.94, k); c.arc(540, 1010, 250, 0, 2 * math.pi); c.fill()
-        if k > 0.5:
-            pour = ease(seg(t, 6.6, 7.2))
-            skewer(c, 440, 1120, math.radians(58), 0.45 + 0.5 * pour, True)
-        # leaf path: bowl -> sauce -> over plate
-        if t < 5.9: q = ease(seg(t, 5.3, 5.9)); lx = lerp(830, 350, q); ly = lerp(1450, 1470, q) - math.sin(q * math.pi) * 160; full = 0
-        elif t < 6.2: lx, ly = 350, 1470; full = ease(seg(t, 5.9, 6.2))
-        else: q = ease(seg(t, 6.2, 6.8)); lx = lerp(350, 520, q); ly = lerp(1470, 960, q) - math.sin(q * math.pi) * 60; full = 1 - ease(seg(t, 6.7, 7.2))
-        if t > 5.3:
-            c.save(); c.translate(lx, ly); c.rotate(math.radians(-18 + 50 * ease(seg(t, 6.6, 7.0))))
+        if k > 0.5: skewer(c, 440, 1120, math.radians(58), 0.45 + 0.5 * ease(seg(u, 7.4, 8.0)), True)
+        if u < 6.6: q = ease(seg(u, 5.9, 6.6)); lx = lerp(830, 350, q); ly = lerp(1450, 1470, q) - math.sin(q * math.pi) * 160; full = 0
+        elif u < 7.0: lx, ly = 350, 1470; full = ease(seg(u, 6.6, 7.0))
+        else: q = ease(seg(u, 7.0, 7.6)); lx = lerp(350, 520, q); ly = lerp(1470, 960, q) - math.sin(q * math.pi) * 60; full = 1 - ease(seg(u, 7.5, 8.0))
+        if u > 5.9:
+            c.save(); c.translate(lx, ly); c.rotate(math.radians(-18 + 50 * ease(seg(u, 7.4, 7.8))))
             c.set_source_rgba(0, 0, 0, 0.14); c.arc(8, 16, 92, 0, 2 * math.pi); c.fill()
             c.set_source_rgb(0.55, 0.72, 0.36); c.scale(1.25, 0.9); c.arc(0, 0, 80, 0, 2 * math.pi); c.fill()
             c.set_source_rgb(0.66, 0.80, 0.46); c.arc(-10, -8, 52, 0, 2 * math.pi); c.fill()
@@ -131,24 +134,18 @@ def scene(c, t):
             c.restore()
 
     # ---- life ----
-    for i in range(3):                                   # steam wisps over the tray
+    for i in range(3):
         ph = (t * 0.45 + i / 3) % 1
         c.set_source_rgba(1, 1, 1, 0.20 * math.sin(ph * math.pi)); c.arc(200 + i * 150 + math.sin(t * 2 + i) * 14, 1320 - ph * 170, 22 + 16 * ph, 0, 2 * math.pi); c.fill()
-    for i, (vx, vy) in enumerate([(-150, -330), (-60, -420), (70, -400), (160, -300), (10, -470)]):   # drops when the skewer hits the sauce
-        for t0 in (1.12, 5.92):
+    for i, (vx, vy) in enumerate([(-150, -330), (-60, -420), (70, -400), (160, -300), (10, -470)]):
+        for t0 in (5.6, 14.3):
             p = seg(t, t0, t0 + 0.5)
             if 0 < p < 1:
-                ox = dip[0] if t0 < 2 else 350
-                c.set_source_rgba(0.26, 0.13, 0.08, 1 - p); c.arc(ox + vx * p, 1470 + vy * p + 520 * p * p, 13 * (1 - 0.4 * p), 0, 2 * math.pi); c.fill()
-    if 5.3 <= t < 6.1:                                   # ring burst behind DO THIS
-        p = seg(t, 5.3, 6.1); c.set_source_rgba(*GREEN, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(W / 2, 640, 260 + 320 * ease(p), 0, 2 * math.pi); c.stroke()
-    # ---- words ----
-    if not PLAIN:
-        k = back(seg(t, 0.0, 0.35)) if t < 0.35 else 1
-        c.save(); c.translate(W / 2, 400); c.scale(k, k)
-        shadow(c, -430, -84, 860, 150, 40, 0.18); c.set_source_rgb(*INK); rrect(c, -430, -84, 860, 150, 40); c.fill()
-        text(c, "Kushikatsu in Osaka", 0, 14, 68, CREAM); c.restore()
+                c.set_source_rgba(0.26, 0.13, 0.08, 1 - p); c.arc(350 + vx * p, 1470 + vy * p + 520 * p * p, 13 * (1 - 0.4 * p), 0, 2 * math.pi); c.fill()
+    if 13.0 <= t < 13.8:
+        p = seg(t, 13.0, 13.8); c.set_source_rgba(*GREEN, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(W / 2, 520, 260 + 320 * ease(p), 0, 2 * math.pi); c.stroke()
 
+    # ---- words ----
     def stamp(word, col, t0, y):
         if t < t0: return
         p = seg(t, t0, t0 + 0.22); s = lerp(2.6, 1.0, ease(p)); a = clamp(p * 2)
@@ -160,25 +157,35 @@ def scene(c, t):
         c.set_source_rgba(*col, a); c.set_line_width(14); rrect(c, -w / 2 + 16, -104, w - 32, 188, 24); c.stroke()
         text(c, word, 0, 44, 150, col, alpha=a); c.restore()
 
-    def caption(lines, t0, t1, y, x=W / 2):
+    def card(lines, t0, t1, y, tag=None, tagcol=INK):
+        """Big 2-line teaching card: optional step tag, then one short sentence per line."""
         if PLAIN or t < t0 or t > t1: return
-        p = back(seg(t, t0, t0 + 0.28)) if t < t0 + 0.28 else 1
-        c.save(); c.translate(x, y); c.scale(p, p)
-        for i, (s, col) in enumerate(lines): text(c, s, 0, i * 92, 74, col)
+        p = back(seg(t, t0, t0 + 0.3)) if t < t0 + 0.3 else 1
+        c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(66)
+        w = max(c.text_extents(l)[2] for l in lines) + 110; h = 86 * len(lines) + 70
+        c.save(); c.translate(W / 2, y); c.scale(p, p)
+        shadow(c, -w / 2, -h / 2, w, h, 36, 0.18); c.set_source_rgb(*CREAM); rrect(c, -w / 2, -h / 2, w, h, 36); c.fill()
+        for i, l in enumerate(lines): text(c, l, 0, -h / 2 + 100 + i * 86, 66, INK)
+        if tag:
+            c.set_font_size(40); tw_ = c.text_extents(tag)[2] + 56
+            c.set_source_rgb(*tagcol); rrect(c, -tw_ / 2, -h / 2 - 40, tw_, 66, 33); c.fill(); text(c, tag, 0, -h / 2 + 6, 40, CREAM)
         c.restore()
 
-    caption([("First dip?", INK), ("Go ahead.", GREEN)], 1.0, 2.55, 760, 300)
-    if 3.5 <= t < 4.9:
-        stamp("DON'T", RED, 3.5, 760); caption([("No second dip.", INK), ("Everyone shares this sauce.", INK)], 3.85, 4.9, 1000)
-    if t >= 5.3:
-        stamp("DO THIS", GREEN, 5.3, 640)
-        caption([("Scoop sauce", CREAM), ("with the cabbage.", CREAM)], 6.9, 99, 1770)
+    card(["This is kushikatsu.", "Fried food on a stick."], 0.5, 2.4, 560)
+    card(["The sauce is shared.", "Everyone uses this box."], 2.6, 4.7, 560)
+    card(["Dip it once,", "before your first bite."], 4.9, 7.2, 560, "STEP 1", GREEN)
+    card(["Now take a bite."], 7.4, 9.7, 560, "STEP 2", GREEN)
+    if 10.6 <= t < 12.6:
+        stamp("DON'T", RED, 10.6, 520); card(["Never dip again.", "Your mouth touched it."], 11.0, 12.6, 830)
+    if t >= 13.0:
+        stamp("DO THIS", GREEN, 13.0, 520)
+        card(["Need more sauce?"], 13.4, 14.9, 1790); card(["Scoop it with cabbage.", "Pour it on."], 15.0, 99, 1800)
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "cutaway.mp4"
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
     if "--stills" in sys.argv:
-        for i, t in enumerate([0.6, 1.5, 2.3, 3.3, 4.2, 5.8, 6.5, 8.0]):
+        for i, t in enumerate([1.5, 3.6, 6.2, 9.2, 11.6, 14.2, 15.2, 17.0]):
             scene(c, t); surf.write_to_png(f"/tmp/cut_{i}.png")
         return
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
