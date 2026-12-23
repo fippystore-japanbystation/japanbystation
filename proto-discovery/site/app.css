@@ -410,3 +410,13 @@ details.gblk[open]>summary::after{content:"\2212"}
 .fullg{padding:6px 16px 26px;margin:0;font-size:14.5px;color:#2f3640}.fullg a{color:#221d19;font-weight:600}
 @media(min-width:900px){.nbfood,.fullg{padding-left:0;padding-right:0}}
 .nearby .row{scroll-padding-left:16px}
+/* 23 Dec (Ling 20:26 walkthrough): guide option cards fed into place pages lost their classes — make them read as cards, not loose lines */
+.dbody article{background:#fff;border:1px solid #e7dfd3;border-radius:12px;padding:12px 14px;margin:14px 0}
+.dbody article>div>p:first-child{font-weight:700;font-size:17px;margin:0 0 2px}
+.dbody article>div>p:first-child+div{display:inline-block;background:#FFF4D6;color:#7a5200;font-weight:600;font-size:13px;border-radius:999px;padding:2px 10px;margin:0 0 8px}
+.dbody article h4{font-size:14px;margin:8px 0 2px;color:#2f3640}
+.dbody article p{margin:4px 0}
+/* 23 Dec walkthrough: no-photo place hero grew too short for long titles (kicker hidden, icon behind the title) */
+.phero2.short{height:auto;min-height:190px;padding-top:64px}
+.phero2.short>.noimg{display:flex;align-items:flex-start;justify-content:flex-end;padding:20px 72px 0 0;box-sizing:border-box}
+.phero2.short>.noimg svg{display:none}

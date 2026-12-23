@@ -167,7 +167,7 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "aqua-liner": ("osaka-amazing-pass-worth-it", "~h-plan", "-"), "hankyu-valentine": ("osaka-in-february-2027", "~h-dates", "-"),
        "onuma-snow-ice": ("hokkaido-winter-festivals-2027", "~h-far", "-"),
        # 23 Dec, sixth sprint run
-       "hozenji-yokocho": ("namba-station-exit-for-dotonbori", "!h-do", "-"), "kanda-myojin": ("tokyo-in-january-2027", "!h-eat", "-")}
+       "hozenji-yokocho": ("namba-station-exit-for-dotonbori", "!h-do", "-"), "kahaku": ("tokyo-with-kids-winter-indoor-days", "!h-ueno", "-"), "kanda-myojin": ("tokyo-in-january-2027", "!h-eat", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie", "tempozan-wheel", "kids-plaza-osaka", "osaka-history-museum", "harry-potter-studio", "hokusai-museum", "shibamata", "moerenuma"}  # 23 Dec: its guide section is a what-is-open table

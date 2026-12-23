@@ -114,7 +114,7 @@ function evInfo(p) {
     else if (a.open) { const o = a.open.find(o => day0(o[1]) >= TODAY); if (!o) return null; d = o; name = "Open" }
     else return null }
   const A0 = day0(d[0]), B = day0(d[1]); const same = A0.getFullYear() === B.getFullYear();
-  const txt = (A0.getMonth() === B.getMonth() && same ? A0.getDate() + "–" + B.getDate() + " " + MON[A0.getMonth()] : A0.getDate() + " " + MON[A0.getMonth()] + (same ? "" : " " + A0.getFullYear()) + " – " + B.getDate() + " " + MON[B.getMonth()]) + " " + B.getFullYear();
+  const txt = (+A0 === +B ? A0.getDate() + " " + MON[A0.getMonth()] : A0.getMonth() === B.getMonth() && same ? A0.getDate() + "–" + B.getDate() + " " + MON[A0.getMonth()] : A0.getDate() + " " + MON[A0.getMonth()] + (same ? "" : " " + A0.getFullYear()) + " – " + B.getDate() + " " + MON[B.getMonth()]) + " " + B.getFullYear();
   const days = (A0 - TODAY) / 864e5; const st = B < TODAY ? "past" : A0 <= TODAY ? "now" : days <= 62 ? "soon" : "ahead";
   return { a: A0, b: B, txt: (approx ? "About " : "") + txt, st, name, isEvent: a.kind === "event" };
 }
@@ -195,14 +195,14 @@ function card(p, from, inMap, R, dh) {
   const dt = isDayTrip(p);
   return `<article class="pc" data-id="${p.id}"><a class="ph" href="#/place/${p.id}">${phImg(p)}<span class="ty" style="--c:${TYCOL[p.ty]}">${SV(IC[p.ty], 12)} ${TYNAME[p.ty]}</span></a>${heart("places", p.id)}
   <div class="bd">${dateBadge(p, R)}<h3><a href="#/place/${p.id}">${esc(p.xt || p.n)}</a></h3><div class="loc">${p.xt ? esc(p.n) + " · " : ""}${esc(p.area)}, ${esc((REGIONS[p.region] || RC).name)}</div>
-  <div class="facts f2"><div class="fv"><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div>${dt ? `<div class="fdt"><b>Day trip</b>Out of town</div>` : ""}${dh != null ? `<div class="fnb"><b>From here</b>${fmtKm(dh)}</div>` : ""}</div>
+  <div class="facts f2"><div class="fv"><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div>${dt ? `<div class="fdt"><b>Day trip</b>Out of town</div>` : ""}${dh != null ? `<div class="fnb"><b>From here</b>${dh < 0.05 ? "Same grounds" : fmtKm(dh)}</div>` : ""}</div>
   <p class="why">${esc(p.why)}</p>
   <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a>${inMap ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a>` : p.ll ? `<a href="#/map?p=${p.id}">On the map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}</div></div></article>`;
 }
 function lrow(p, sub, R) { return `<a class="lrow" href="#/place/${p.id}"><div class="li">${phImg(p)}</div><div class="lt"><b>${esc(p.xt || p.n)}</b><small>${p.xt ? esc(p.n) + " · " : ""}${esc(sub || (p.area + " · " + p.v))}</small>${dateBadge(p, R)}</div>${heart("places", p.id, "hbtn sm")}</a>` }
 window.imgNext = im => { const a = (im.dataset.alt || "").split("|").filter(Boolean); if (a.length) { im.dataset.alt = a.slice(1).join("|"); im.src = a[0] } else im.style.visibility = "hidden" };
 window.mcErr = im => { const c = im.closest(".mc"), g = c && c.parentElement; if (g && g.classList.contains("mgrid") && g.querySelectorAll(".mc").length > 6) c.remove(); else im.style.visibility = "hidden" };
-function mcard(p, R) { return `<article class="mc"><a href="#/place/${p.id}"><div class="mi"><img loading="lazy" src="${esc(p.img)}" alt="" onerror="mcErr(this)"></div><h3>${esc(p.n)}</h3><small>${esc(p.area)} · ${esc(p.v)}</small>${R || (evInfo(p) && evInfo(p).st !== "now") ? dateBadge(p, R) : ""}</a>${heart("places", p.id)}</article>` }
+function mcard(p, R) { return `<article class="mc"><a href="#/place/${p.id}"><div class="mi"><img loading="lazy" src="${esc(p.img)}" alt="" onerror="mcErr(this)"></div><h3>${esc(p.n)}</h3><small>${esc(p.area)}${isDayTrip(p) ? " · Day trip" : ""} · ${esc(p.v)}</small>${R || (evInfo(p) && evInfo(p).st !== "now") ? dateBadge(p, R) : ""}</a>${heart("places", p.id)}</article>` }
 function savedBar() { let b = $("#savebar"); if (!b) { b = document.createElement("a"); b.id = "savebar"; b.href = "#/saved"; document.body.appendChild(b) } const n = saved().places.length, h = location.hash || "#/"; const hide = !n || h.startsWith("#/saved") || h.startsWith("#/map") || h.startsWith("#/inspire"); b.classList.toggle("hidden", hide); document.body.classList.toggle("hasbar", !hide); b.innerHTML = `<span>${heartSvg(true)} ${n} ${n === 1 ? "place" : "places"} saved</span><em>See my list ${SV(IC.arrow, 14)}</em>` }
 const visual = ps => ({ cards: withImg(ps), rest: ps.filter(p => !p.img) });
 function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = withImg(colPlaces(c))[0]; const alt = withImg(colPlaces(c)).filter(x => x !== p).slice(0, 4).map(x => x.img).join("|"); return `<a class="tile" href="#/c/${c.id}">${p ? `<img loading="lazy" src="${esc(p.img)}" alt="" data-alt="${esc(alt)}" onerror="imgNext(this)">` : ""}<span>${c.reel ? `<em>${esc(c.reel)}</em>` : ""}${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
@@ -265,7 +265,7 @@ function home() {
   const feel8 = feel.slice(0, 10);
   V().innerHTML = `${regionPick()}${tripBar()}
   <section class="story one" id="story"><a class="slide hero0" href="#/explore?go=1">${hero.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(hero.imgM)}"><img src="${esc(hero.img)}" alt="" style="--pos:${hero.pos || "50% 50%"};--posm:${hero.posM || hero.pos || "50% 50%"}"></picture>` : `<img src="${esc(hero.img)}" alt="">`}<div class="cap"><h1>${esc(hero.t)}</h1><p>Find things to do. Save what you love.</p><span class="more">Explore all ${allTodo.length} things to do ${SV(IC.arrow, 16)}</span></div>${hero.credit ? `<small class="hcred">${esc(hero.credit)}</small>` : ""}</a></section>
-  <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="What do you want to do in ${esc(RC.name)}?" aria-label="Search"><button>Search</button></form>
+  <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="${innerWidth < 500 ? "Search " + esc(RC.name) : "What do you want to do in " + esc(RC.name) + "?"}" aria-label="Search"><button>Search</button></form>
   <section class="sec hsec h15"><div class="sh2"><h2>What would you like to explore?</h2><p class="hsub">Pick what you like and we show the places that match.</p></div><div class="catgrid">${feel8.map(c => tile(c)).join("")}</div>
    <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we show places of that length.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
   <section class="sec hsec h15 band"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap ♡ to save one for later.</p></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
@@ -466,7 +466,7 @@ function splitGuide(html) {
   });
   return out;
 }
-const DEEPV = "4";
+const DEEPV = "5";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
@@ -1302,6 +1302,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=24").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=25").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
