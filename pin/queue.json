@@ -2808,5 +2808,22 @@
   "posted": true,
   "pin_id": "724516658861451963",
   "posted_at": "2026-12-22 19:3x"
+ },
+ {
+  "id": "car-fuji-tours",
+  "type": "carousel",
+  "board": "tokyo-travel-guide",
+  "board_id": "724516727494082131",
+  "link": "https://japanbystation.com/mt-fuji-winter-day-tour-which-to-book",
+  "title": "Mt Fuji day tour from Tokyo in winter: pagoda and lakes, outlets, Hakone or a small group?",
+  "description": "In winter Mt Fuji looks close enough to touch. Four kinds of day tour leave Tokyo each morning; our pick is the pagoda-and-lakes day, leaving Tokyo Station at 08:00. Going to Hakone too? From 12 Jan to 26 Feb the Owakudani ropeway part is a bus. #MtFuji #TokyoDayTrip #JapanWinter",
+  "alt_text": "Four slides: the red Chureito Pagoda with snowy Mount Fuji behind, titled Mt Fuji day tours from Tokyo: which one?; the torii of Kitaguchi Hongu Fuji Sengen Shrine about the 5th Station and outlets tour; the red torii of Hakone Shrine in Lake Ashi about the Fuji + Hakone tour; swans on Lake Yamanaka below Mount Fuji about the small-group tour.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/fuji-tours/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/fuji-tours/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/fuji-tours/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/fuji-tours/4.jpg?v=1"
+  ],
+  "note": "23 Dec 09:2x run; photos from the guide (CLIPS.md BK05), not used in earlier Pins"
  }
 ]
