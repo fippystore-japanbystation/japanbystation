@@ -455,6 +455,7 @@ details.gblk[open]>summary::after{content:"\2212"}
 @media(max-width:360px){.sgs .sgh{font-size:14.5px}.sgs .sgo{padding:9px 11px;font-size:13px}}
 .slot3 .sgs{margin:0 0 12px}
 /* ===== end ===== */
+.list>.sgs{grid-column:1/-1;margin:4px 0}.hstrip{padding:0 16px;max-width:1180px;margin:0 auto}.hstrip .sgs{margin:18px 0}
 
 /* public beta */
 .demo{display:none!important}.betapill{font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#9A4A00;background:#FFE9D6;border-radius:999px;padding:5px 8px;margin-left:8px;white-space:nowrap}.allg{font-size:13px;color:#6b6257;margin-left:10px;text-decoration:underline;white-space:nowrap}@media(max-width:600px){.allg{display:none}.betapill{font-size:10px;padding:4px 6px}}

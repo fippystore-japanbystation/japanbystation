@@ -270,6 +270,7 @@ function home() {
    <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we show places of that length.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
   <section class="sec hsec h15 band"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap ♡ to save one for later.</p></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
    <a class="bigbtn" href="#/explore?go=1">View all ${allTodo.length} things to do ${SV(IC.arrow, 15)}</a></section>
+  <div class="hstrip">${shopBanner({ id: "home-" + RC.name }, "home")}</div>
   ${sev2.length ? `<section class="sec hsec h15"><div class="sh2"><h2>${R ? "On during your visit" : "Seasonal events"}</h2><p class="hsub">${R ? "Events on during your dates. Tap one to see times and how to get there." : "On for a short time this winter. Tap one to see dates and how to go."}</p></div>${row(sev2.map(p => mcard(p, R)).join(""), "mrow")}</section>` : ""}
   ${more.length ? `<section class="sec hsec h15 band"><div class="sh2"><h2>Not sure what to choose?</h2><p class="hsub">Ready-made sets of places if you'd rather not choose one by one.</p></div>${row(more.map(s => `<a class="tile big" href="${s.href}"><img loading="lazy" src="${esc(s.img)}" alt="" onerror="this.style.visibility='hidden'"><span>${esc(s.t)}<small>${esc(s.s || "")}</small></span></a>`).join(""), "tiles")}<a class="bigbtn soft" href="#/inspire">Inspire me ${SV(IC.arrow, 15)}</a></section>` : ""}
   ${reels.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Seen on Instagram</h2><p class="hsub">Places from our Reels, all in one set.</p></div>${row(reels.map(c => tile(c)).join(""), "tiles")}</section>` : ""}
@@ -347,7 +348,7 @@ function collection(id) {
   V().innerHTML = `<div class="hub">${hp ? `<img src="${esc(hp.img)}" alt="">` : ""}<div class="hubin">${c.reel ? `<span class="kick">Seen on Instagram · ${esc(c.reel)}</span>` : c.kick ? `<span class="kick">${esc(c.kick)}</span>` : ""}<h1>${esc(c.t)}</h1><div class="hs">${esc(c.s)}</div></div></div>
   ${subs.length ? `<div class="chips"><a href="#/c/${id}" class="${!sub ? "on" : ""}">All ${all.length}</a>${subs.map(([k, n]) => `<a href="#/c/${id}?s=${k}" class="${sub === k ? "on" : ""}">${n}</a>`).join("")}</div>` : ""}
   <div class="btns pad0"><a class="pri" href="#/map?c=${id}${sub ? "&s=" + sub : ""}">${SV(IC.map, 16)} View all on the map</a><button onclick="saveAll('${id}')">${heartSvg(false)} Save all</button></div>
-  <div class="grp">Places</div><div class="list">${cards.map(p => card(p)).join("")}</div>${rest.length ? `<div class="grp">More places</div>${rest.map(p => lrow(p)).join("")}` : ""}
+  <div class="grp">Places</div><div class="list">${withStrips(cards.map(p => card(p)), "c-" + id)}</div>${rest.length ? `<div class="grp">More places</div>${rest.map(p => lrow(p)).join("")}` : ""}
   <div class="grp">Read more in our guides</div><div class="glist">${gs.map(s => glink(s)).join("")}</div>
   <section class="sec"><div class="sh2"><h2>More like this</h2></div>${row(COLS.filter(x => x.id !== id && !x.reel && colPlaces(x).length >= 3).slice(0, 6).map(x => tile(x)).join(""), "tiles")}</section>`;
 }
@@ -408,31 +409,36 @@ function glance(p) {
 }
 // Ling 23 Dec 20:39 + 20:46 + 20:48: place page order = explanation → slot 2 (booking: Klook match → a fitting general
 // affiliate, rotated → free shopping guide card) → slot 3 (full guide button + shopping guide line) → nearby last.
-const HOTELS = { tokyo: [["tokyo-where-to-stay-first-trip", "Tokyo"]], osaka: [["osaka-hotels-by-budget", "Osaka"]], kyoto: [["kyoto-where-to-stay-first-trip", "Kyoto"]], hokkaido: [["sapporo-where-to-stay-first-trip", "Sapporo"]] };
+const HOTELS = { tokyo: [["tokyo-where-to-stay-first-trip", "Tokyo"], ["@tokyo-hotel", "Tokyo"]], osaka: [["osaka-hotels-by-budget", "Osaka"], ["@osaka-hotel", "Osaka"]], kyoto: [["kyoto-where-to-stay-first-trip", "Kyoto"], ["@kyoto-hotel", "Kyoto"]], hokkaido: [["sapporo-where-to-stay-first-trip", "Sapporo"], ["@sapporo-hotel", "Sapporo"]] };
+// "@slug" = tracked Agoda city link (/go/agoda/<slug>, functions/go map); Ling 23 Dec 22:04/22:14: alternate Expedia and Agoda by place-id hash.
 const hashS = s => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h) };
 const outOfTown = p => p.tags.includes("daytrip") || p.tags.includes("beyond") || !!isDay(p) || (((REGIONS[p.region] || {}).cityAreas || []).length > 0 && !REGIONS[p.region].cityAreas.includes(p.area) && !/airport|station|ishikari/i.test(p.area));
 function hotelBox(s, city, p) {
+  if (s[0] === "@") { const u = LIVE + "go/agoda/" + s.slice(1); return `<section class="bookbox"><div class="th">Staying in ${esc(city)}?</div><p>If you still need a room, you can compare hotels in ${esc(city)} for your dates in one search.</p><a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'Agoda',guide:'${s.slice(1)}',from:'place_hotel',place:'${p.id}'})"><b>Compare rooms in ${esc(city)}</b><span>Agoda ${SV(IC.arrow, 13)}</span></a><p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>` }
   const b = (D.books || {})[s]; if (!b) return ""; const u = b.opts[0][1];
   return `<section class="bookbox"><div class="th">Staying in ${esc(city)}?</div><p>If you still need a room, you can compare hotels in ${esc(city)} for your dates in one search. Our guide <a href="${gurl(s)}">${esc(shortT(s))}</a> helps you pick the area first.</p><a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'place_hotel',place:'${p.id}'})"><b>Compare rooms in ${esc(city)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a><p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
 }
 function shopCard(p) {
   return `<section class="shopcard"><div class="th">Shopping while you're in Japan?</div><p>See what's really cheaper here, and what isn't, before you buy. Free guide, no email.</p><a class="bk" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}'})"><b>Open the free shopping guide</b><span>${SV(IC.arrow, 13)}</span></a></section>`;
 }
+// a strip after every 8th card in long lists (Ling 22:04/22:14)
+const withStrips = (arr, key) => arr.map((h, i) => h + ((i + 1) % 8 === 0 && i < arr.length - 1 ? shopBanner({ id: key + i }, "list") : "")).join("");
 // Ling 23 Dec 21:58 + 22:04/22:08/22:10: Klook box AND hotel box together (either may be missing), then a slim
 // shopping-guide strip on EVERY place page (5 strips rotated by place id, never the same one twice in a row), then the full guide.
 const SGS = [["s1", "Not everything is <b>cheaper in Japan</b>", "Free guide"], ["s2", "We did <b>the research</b>. You just shop.", "Free guide"], ["s3", "<b>Free</b> Japan shopping guide. No email.", "Download"], ["s4", "What's <b>really worth buying</b> in Japan?", "Free guide"], ["s5", "We shortlisted what's <b>worth buying</b> in Japan", "Free guide"]];
-function shopBanner(p) {
+function shopBanner(p, from) {
   let i = hashS(p.id) % SGS.length;
   try { const last = sessionStorage.getItem("jbs_sgs"); if (last === SGS[i][0]) i = (i + 1) % SGS.length; sessionStorage.setItem("jbs_sgs", SGS[i][0]) } catch (e) { }
   const b = SGS[i];
-  return `<a class="sgs ${b[0]}" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}',banner:'${b[0]}'})"><span class="sgt"><span class="sgb">by Japan by Station</span><span class="sgh">${b[1]}</span></span><span class="sgo">${b[2]}</span></a>`;
+  return `<a class="sgs ${b[0]}" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${from || p.id}',banner:'${b[0]}'})"><span class="sgt"><span class="sgb">by Japan by Station</span><span class="sgh">${b[1]}</span></span><span class="sgo">${b[2]}</span></a>`;
 }
 function slot2(p) {
   if (p.kind === "station" || p.kind === "stay") return { h: "", shop: false };
   const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place");
   let L = [];
   if (/hakone/i.test(p.area + " " + p.n) && D.books["hakone-base-yumoto-gora-lake-ashi"]) L = [["hakone-base-yumoto-gora-lake-ashi", "Hakone"]];
-  else if (!outOfTown(p)) L = (HOTELS[p.region] || []).filter(x => D.books[x[0]]);
+  else if (/otaru/i.test(p.area)) L = [["@otaru-hotel", "Otaru"]];
+  else if (!outOfTown(p)) L = (HOTELS[p.region] || []).filter(x => x[0][0] === "@" || D.books[x[0]]);
   const x = L.length ? L[hashS(p.id) % L.length] : null;
   return { h: (b || "") + (x ? hotelBox(x[0], x[1], p) : ""), shop: false };
 }
@@ -568,7 +574,7 @@ function explore() {
     let html = `<div class="narrow"><div class="sumbar"><span>${SV(IC.pin, 15)} ${esc(exSummary(o))}</span><button onclick="__set('go','')">Edit</button></div>
     <div class="seg">${["cards", "list", "map"].map(v => `<button class="${view === v ? "on" : ""}" onclick="${v === "map" ? `location.hash='#/map?ex='+encodeURIComponent(qs().toString())` : `__set('v','${v}')`}">${v === "cards" ? "Cards" : v === "list" ? "List" : "Map"}</button>`).join("")}</div></div>`;
     const plain = s => s.replace(/<[^>]+>/g, "").trim();
-    const sec = (title, arr, note, mk) => arr.length ? `<div class="grp">${title} (${arr.length})</div>${note ? `<p class="note">${note}</p>` : ""}${view === "list" ? arr.map(x => lrow(x[0], plain(mk(x)), R)).join("") : `<div class="list">${arr.filter(x => x[0].img).map(x => card(x[0], from, false, R)).join("")}</div>${arr.filter(x => !x[0].img).map(x => lrow(x[0], plain(mk(x)), R)).join("")}`}` : "";
+    const sec = (title, arr, note, mk) => arr.length ? `<div class="grp">${title} (${arr.length})</div>${note ? `<p class="note">${note}</p>` : ""}${view === "list" ? arr.map(x => lrow(x[0], plain(mk(x)), R)).join("") : `<div class="list">${withStrips(arr.filter(x => x[0].img).map(x => card(x[0], from, false, R)), "x-" + title)}</div>${arr.filter(x => !x[0].img).map(x => lrow(x[0], plain(mk(x)), R)).join("")}`}` : "";
     const vtx = x => x[0].area + " · " + x[0].v;
     const fit = !!av, BT = { "180": "A few hours", "360": "About half a day", "660": "A full day", "9999": "A night away" };
     html += sec(fit ? (BT[o.time] || "Places") : `In and around ${esc(RC.city)}`, res.ok, fit ? `${BANDL[o.time] || ""} Best known first. Travel time is on each place page.` : `How long you spend at each place is on the card. Travel time is on each place page.`, vtx);

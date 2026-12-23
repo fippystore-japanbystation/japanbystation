@@ -455,3 +455,4 @@ details.gblk[open]>summary::after{content:"\2212"}
 @media(max-width:360px){.sgs .sgh{font-size:14.5px}.sgs .sgo{padding:9px 11px;font-size:13px}}
 .slot3 .sgs{margin:0 0 12px}
 /* ===== end ===== */
+.list>.sgs{grid-column:1/-1;margin:4px 0}.hstrip{padding:0 16px;max-width:1180px;margin:0 auto}.hstrip .sgs{margin:18px 0}
