@@ -55,6 +55,11 @@ XT = {
  "imperial-new-year": "See the Imperial Family's New Year Greeting at the Palace", "kameido-uso": "Swap Last Year's Bad Luck for a Hand-Painted Bullfinch",
  "asakusa-kabuki": "Watch Young Kabuki Stars in Asakusa at New Year", "mukojima-hyakkaen": "Write a Plum Haiku in a 200-Year-Old Poets' Garden",
  "asahikawa-winter-festival": "Stand Before a Snow Godzilla 120 Metres Wide",
+ "osaka-castle-plum": "Look Up Through Plum Blossom at Osaka Castle", "gozabune": "Circle Osaka Castle's Moat on a Golden Boat",
+ "michigan-cruise": "Sail Lake Biwa on a Red-Wheeled Paddle Steamer", "wakakusa-yamayaki": "Watch a Whole Hill Burn Behind Nara Park",
+ "koishikawa-korakuen": "Stroll a Samurai Lord's Garden Under Plum Blossom", "yushima-tenjin": "See Plum Blossom at Tokyo's Shrine of Learning",
+ "oji-kite-market": "Buy a Kite That Keeps Fire from the House", "midtown-ice-rink": "Skate on Real Ice Among Roppongi's Towers",
+ "niseko-snowshoe": "Snowshoe to a Frozen Lake for Tea in Niseko",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -94,6 +99,14 @@ FIX = {
  "asakusa-kabuki": dict(walk="5 min from Ginza Line Exit 1 or 3; 3 min from Tsukuba Express A1"),
  "mukojima-hyakkaen": dict(walk="8 min from Higashi-Mukojima; Chomeiji about 15 min on foot"),
  "asahikawa-winter-festival": dict(walk="About 20 min from Asahikawa Station up Heiwa-dori"),
+ "osaka-castle-plum": dict(walk="About 9 min from Osaka Business Park, 12 from JR Osakajokoen, 13 from Morinomiya"),
+ "gozabune": dict(walk="Boarding by Gokurakubashi bridge, north side of the keep"),
+ "michigan-cruise": dict(walk="Otsu Port about 3 min from Keihan Biwako-hamaotsu (15 min from JR Otsu)"),
+ "wakakusa-yamayaki": dict(walk="Nara Park about 5 min from Kintetsu-Nara; the hill is behind Todai-ji"),
+ "koishikawa-korakuen": dict(walk="West Gate 3 min from Iidabashi Exit C3; East Gate 5 min from JR Suidobashi"),
+ "yushima-tenjin": dict(walk="About 2 min from Yushima Exit 3"),
+ "oji-kite-market": dict(walk="7 min from JR Oji North Exit"),
+ "niseko-snowshoe": dict(walk="Meet in front of .Base, next to the Ace Gondola base station"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}

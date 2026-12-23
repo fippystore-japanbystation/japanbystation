@@ -503,3 +503,36 @@ for sid, n, area, g, why, al, q in [
     ("ikebukuro-station", "Ikebukuro Station", "Ikebukuro", "ikebukuro-station-which-exit", "Which exit to use: our Ikebukuro Station guide.", ["Ikebukuro Station", "Ikebukuro"], "池袋駅"),
     ("asakusa-station", "Asakusa Station", "Asakusa", "asakusa-which-station-from-narita", "For Senso-ji, and the SPACIA X to Nikko.", ["Asakusa Station", "Asakusa"], "浅草駅")]:
     add(sid, n, "station", area, g, why, why, "Transit", ["transport"], al=al, av=A("station", src=g), q=q)
+
+# 23 Dec 2026, second sprint run (daily Discover task, winter focus: 4 Tokyo)
+add("koishikawa-korakuen", "Koishikawa Korakuen garden (plum, pond and red bridge)", "nature", "Suidobashi", F3,
+    "A 17th-century lord's garden beside Tokyo Dome with a pond, a red bridge and a plum corner of about 45 kinds: the calm place to see plum, ¥300.",
+    "Koishikawa Korakuen is a 17th-century lord's strolling garden right next to Tokyo Dome, with a pond, a red bridge and a plum corner of about 45 kinds. It has fewer plum trees than the big festival spots, about 150, which is exactly why it's the calm one. There's a free English tour on Saturdays, and the West Gate is 3 minutes from Iidabashi.",
+    "About 1 hour", ["nature", "garden", "culture", "quiet", "plan-feb", "photo"], al=["Koishikawa Korakuen", "Koishikawa Kourakuen", "Korakuen garden", "Koishikawa"], season="All year (plum in February)",
+    tt="Oedo Line to Iidabashi (Exit C3), 3 min to the West Gate; or JR Suidobashi West Exit, 5 min to the East Gate",
+    hl=["Open 9:00–17:00, last entry 16:30; ¥300", "About 150 plum trees of about 45 kinds", "Free English tour on Saturdays at 10:30 and 13:30", "West Gate 3 min from Iidabashi Exit C3; East Gate 5 min from JR Suidobashi West Exit", "2027 plum festival dates not out yet (2026: 7 Feb – 1 Mar)"],
+    av=A(hours="9:00–17:00 (last entry 16:30)", price="¥300", status="verified", checked="2026-12-17", src=F3),
+    q="小石川後楽園", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92%E3%83%BC%EF%BC%91.JPG/1280px-%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92%E3%83%BC%EF%BC%91.JPG", "Photo: 江戸村のとくぞう (Edomura no Tokuzo), CC BY-SA 3.0, via Wikimedia Commons"))
+add("yushima-tenjin", "Yushima Tenjin plum festival (the shrine of learning)", "sight", "Yushima", F3,
+    "About 300 plum trees beside the main hall of the shrine where students pray to pass their exams: free, gates 6:00–20:00, lit after dark during the festival.",
+    "Yushima Tenjin is Tokyo's shrine of learning, so in February it's full of students praying to pass their exams, with about 300 plum trees right beside the main hall on a small hilltop. During the 2026 plum festival there was drumming on weekends and the trees were lit after dark. It's free and open early to late, and if you want old Tokyo in your plum photos, this is the one.",
+    "30–45 min", ["temple", "culture", "free", "plan-feb", "photo", "night"], al=["Yushima Tenjin", "Yushima Tenmangu", "Yushima Shrine", "Yushima plum festival", "Ume Matsuri", "Yushima"], season="Plum festival (2026: 8 Feb – 8 Mar; 2027 not out)",
+    tt="Chiyoda Line to Yushima, Exit 3, then about 2 min on foot",
+    hl=["Free; gates open 6:00–20:00", "About 300 plum trees beside the main hall", "2026 festival: drumming on weekends, trees lit after dark (2027 dates not out yet)", "Yushima Exit 3, turn right, 2 min to the stone steps; step-free: turn left and go up Kasuga-dori to the big torii", "Small hilltop: weekends feel full"],
+    av=A(hours="Gates 6:00–20:00", price="Free", status="verified", checked="2026-12-17", src=F3),
+    q="湯島天満宮", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BB%BF%E5%AE%AE%E6%A2%85%E7%A5%AD%E7%99%BD%E6%A2%85%E5%A4%AA%E9%BC%93_02.jpg/1280px-%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BB%BF%E5%AE%AE%E6%A2%85%E7%A5%AD%E7%99%BD%E6%A2%85%E5%A4%AA%E9%BC%93_02.jpg", "Photo: Pbdragonwang, CC BY-SA 4.0, via Wikimedia Commons"))
+add("oji-kite-market", "Oji Inari kite market (kites that keep fire away)", "event", "Oji", F3,
+    "Buy a kite to 'cut the wind' and keep fire from the house: an old Tokyo custom, sold at Oji Inari Shrine only on February's days of the horse, 8 and 20 February.",
+    "In old Tokyo, kites were said to 'cut the wind', so people bought one to keep fire away from the house. Oji Inari Shrine still sells them, but only on the days of the horse in February. It's one small shrine and a busy lane of stalls, 7 minutes on foot from JR Oji, so give it an hour.",
+    "About 1 hour", ["culture", "local", "festival", "winter", "plan-feb"], al=["Oji Inari", "Oji Inari Shrine", "Oji Inari kite market", "Tako-ichi", "kite market", "Oji"], season="8 and 20 Feb 2027",
+    tt="About 7 min on foot from JR Oji Station North Exit",
+    hl=["Monday 8 and Saturday 20 February 2027, 10:00–18:00", "Kites sold only on February's days of the horse", "7 min on foot from JR Oji's North Exit", "One small shrine and a busy lane: give it an hour"],
+    av=A("event", open=[["2027-02-08", "2027-02-08"], ["2027-02-20", "2027-02-20"]], outside="closed", hours="10:00–18:00", status="verified", checked="2026-12-17", src=F3),
+    q="王子稲荷神社")
+add("midtown-ice-rink", "Tokyo Midtown outdoor ice rink (Roppongi)", "experience", "Roppongi", TJ3,
+    "Skate on real ice outdoors among Roppongi's towers until 23 February, open to 21:00, skates for hire: an easy winter hour with kids.",
+    "Every winter Tokyo Midtown in Roppongi sets up an outdoor rink of real ice in its garden. It stays open into the evening, so you can skate after dark with the towers lit around you, and it's an easy hour with children; skates are for hire. Want something cheaper? GINZA SIX's rooftop rink includes skates, but its surface is plastic, not ice.",
+    "About 1 hour", ["kids", "winter", "night", "snowplay"], al=["Tokyo Midtown ice rink", "Tokyo Midtown", "Midtown ice rink", "Midtown skating", "ice skating Tokyo", "ice rink", "GINZA SIX rink"], season="5 Dec 2026 – 23 Feb 2027",
+    hl=["To 23 February 2027, 11:00–21:00 (last entry 20:00); closed 1 January", "From 4 January: ¥2,000, skates ¥500 (adults ¥2,300 until 3 January)", "Real ice, outdoors in the Midtown garden", "Cheaper: GINZA SIX rooftop rink to 14 Feb, ¥2,000 with skates, but a plastic surface"],
+    av=A("experience", open=[["2026-12-05", "2027-02-23"]], outside="closed", closed=[["2027-01-01", "2027-01-01"]], hours="11:00–21:00 (last entry 20:00)", price="¥2,000 + skates ¥500", status="verified", checked="2026-12-16", src=TJ3, note="Opening date, the 1 January closure and the holiday price from our Tokyo illuminations guide (checked 2026-12)."),
+    q="東京ミッドタウン")

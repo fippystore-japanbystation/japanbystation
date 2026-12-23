@@ -178,3 +178,12 @@ add("asahikawa-winter-festival", "Asahikawa Winter Festival (a snow Godzilla 120
 GEOQ = {"clock-tower": "Sapporo Clock Tower", "yoshitsune": None, "meidai-nigirimeshi": None, "kikuyo-chitose": None,
         "taisetsu-dam-lake": "Taisetsu Dam", "wakasagi-barato": "Barato River Sapporo", "lavender-east": "Lavender East Kamifurano",
         "akan-tsuruga": "Akan Yuku no Sato Tsuruga"}
+
+# 23 Dec 2026, second sprint run (daily Discover task, winter focus: 1 Hokkaido)
+NT = "niseko-winter-tours-and-transfers-to-book"
+add("niseko-snowshoe", "Grand Hirafu snowshoe walk to a frozen lake (Niseko)", "experience", "Niseko", NT,
+    "The Niseko morning for non-skiers: snowshoe through quiet forest with Grand Hirafu's guides, hot tea on a frozen lake, then slide down the slopes on your bottom.",
+    "Not everyone in a ski group skis, and this is the morning the non-skiers end up talking about. Grand Hirafu's own guides take you on snowshoes into the forest and across open snowfields, where the only sounds are the crunch underfoot and snow sliding off branches. You stop for hot tea and snacks on a frozen lake, and on the way back you slide down snowy slopes on your bottom. Snowshoes and snow boots are lent; bring ski-type clothes, gloves and a beanie.",
+    "Morning (9:00–12:00)", ["snowplay", "nature", "winter", "kids", "quiet", "experience"], al=["Grand Hirafu snowshoe", "Niseko snowshoe", "snowshoe tour Niseko", "snowshoeing", "Grand Hirafu", "Hirafu", ".Base", "Ace Gondola"], season="Group walk 5 Jan – 5 Feb, 12 Feb – 18 Apr 2027",
+    hl=["Group walk 9:00–12:00, ages 6 and up, minimum two people: ¥11,000 per person", "Snowshoes, snow boots, tea and snacks included; meet in front of .Base next to the Ace Gondola", "Book on Grand Hirafu's snowshoe page (English form) by 17:00 the day before", "Group walk skips 19 Dec – 4 Jan and 6–11 Feb; a private walk for up to six, with hotel pick-up, runs every day of the season", "Bring ski-type clothes, gloves and a beanie"],
+    av=A("experience", open=[["2026-12-01", "2026-12-18"], ["2027-01-05", "2027-02-05"], ["2027-02-12", "2027-04-18"]], outside="closed", hours="9:00–12:00", price="¥11,000 (group walk)", reserve="required", rnote="Book on Grand Hirafu's snowshoe page by 17:00 the day before.", status="verified", checked="2026-12-20", src=NT, note="Dates are the group walk's; the private walk (whole group, hotel pick-up) runs every day of the season, New Year included."))
