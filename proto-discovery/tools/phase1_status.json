@@ -561,13 +561,7 @@
 }
 },
 "drift-ice-museum": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "edo-tokyo-museum": {
 "fail": ""
@@ -956,12 +950,7 @@
 }
 },
 "hakodate-winter-fireworks": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "hakodate-xmas": {
 "fail": ""
@@ -990,12 +979,7 @@
 "fail": ""
 },
 "hankyu-valentine": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "hanshin-meibutsu-ikayaki-umeda": {
 "fail": "a",
@@ -1418,12 +1402,7 @@
 }
 },
 "kanda-myojin": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (get,long)"
-]
-}
+"fail": ""
 },
 "kaneda-tokyo-station": {
 "fail": "a",
@@ -2410,12 +2389,7 @@
 }
 },
 "onibi-no-michi": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "onuma-snow-ice": {
 "fail": "f",
@@ -2574,13 +2548,7 @@
 }
 },
 "prison-museum": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "rainbow-bridge-walk": {
 "fail": ""
@@ -2652,13 +2620,7 @@
 "fail": ""
 },
 "red-brick-office": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "restaurant-yokoo-shin-osaka": {
 "fail": "a",
@@ -3415,12 +3377,7 @@
 "fail": ""
 },
 "toji-market": {
-"fail": "g",
-"why": {
-"g": [
-"ended event 21 Dec 2026"
-]
-}
+"fail": ""
 },
 "toka-ebisu": {
 "fail": ""
@@ -3632,12 +3589,7 @@
 }
 },
 "tv-tower": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "udon-bou-osaka-honten-umeda": {
 "fail": "a",

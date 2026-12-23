@@ -190,12 +190,16 @@
   "src": "sapporo-in-december-2026"
  },
  "tv-tower": {
+  "price": "Adults ¥1,200, elementary and junior high ¥600",
+  "official": "https://www.tv-tower.co.jp/pricetime.html",
+  "checked": "2026-12-24",
+  "src": "sapporo-in-december-2026",
   "hl": [
-   "East end of Odori Park",
+   "East end of Odori Park, with the classic view down the park",
    "Deck open 9:00–22:00, last entry 21:50",
-   "Munich Christmas Market right below until 25 December"
-  ],
-  "src": "sapporo-in-december-2026"
+   "Adults ¥1,200, elementary and junior high ¥600",
+   "Closed 1 January"
+  ]
  },
  "oyunuma": {
   "hl": [
@@ -347,5 +351,65 @@
   ],
   "watch": "The Double Fromage is sold frozen or chilled: it needs a cooler bag and is good for 6–9 hours.",
   "src": "otaru-from-sapporo-half-day-or-overnight + new-chitose-airport-before-your-flight-home"
+ },
+ "red-brick-office": {
+  "tt": "About 8 min on foot from JR Sapporo Station (Nishi-dori South Exit), or 4 min from Exit 10 of Sapporo subway station",
+  "hours": "8:45–21:00 (last entry 20:30)",
+  "closed": [
+   [
+    "2026-12-29",
+    "2027-01-03"
+   ]
+  ],
+  "hl": [
+   "The former Hokkaido Government building, lit in blue for the 2026 illumination",
+   "Open 8:45–21:00, last entry 20:30",
+   "Closed 29 December – 3 January",
+   "About 8 min on foot from JR Sapporo Station"
+  ],
+  "official": "https://www.hokkaido-redbrick.jp/information/",
+  "checked": "2026-12-24",
+  "src": "sapporo-in-december-2026",
+  "note_force": "Hours, closed days and the walk from the station are from the building's own page (hokkaido-redbrick.jp), read 24 Dec 2026."
+ },
+ "prison-museum": {
+  "tt": "About 10 min by bus from JR Abashiri Station (about 4 km; 7 min by taxi)",
+  "hours": "9:00–17:00 (last admission 16:00)",
+  "price": "Adults ¥1,500, high school ¥1,000, elementary and junior high ¥750",
+  "closed": [
+   [
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  ],
+  "hl": [
+   "Open 9:00–17:00, last admission 16:00",
+   "Adults ¥1,500",
+   "About 10 min by bus from JR Abashiri Station",
+   "Closed 31 December and 1 January"
+  ],
+  "official": "https://www.kangoku.jp/en/info/visit",
+  "checked": "2026-12-24",
+  "src": "abashiri-drift-ice-cruise-aurora",
+  "note_force": "Hours, prices and closed days are from the museum's own page (kangoku.jp), read 24 Dec 2026."
+ },
+ "drift-ice-museum": {
+  "hours": "November–April 9:00–16:30 (last entry 16:00); 29 Dec – 5 Jan 10:00–15:00",
+  "price": "Adults ¥990, high school ¥880, elementary and junior high ¥770",
+  "hl": [
+   "Winter hours 9:00–16:30, last entry 16:00",
+   "29 December – 5 January: 10:00–15:00",
+   "Adults ¥990",
+   "Open every day"
+  ],
+  "official": "https://www.ryuhyokan.com/use/",
+  "checked": "2026-12-24",
+  "src": "abashiri-drift-ice-cruise-aurora",
+  "note_force": "Hours and prices are from the museum's own page (ryuhyokan.com), read 24 Dec 2026."
+ },
+ "kanda-myojin": {
+  "hours": "Amanoya's tea room opens at 10:00 and closes early",
+  "watch": "Amanoya opens at 10:00 and closes early, so it's a morning or afternoon stop.",
+  "src": "tokyo-in-january-2027"
  }
 }

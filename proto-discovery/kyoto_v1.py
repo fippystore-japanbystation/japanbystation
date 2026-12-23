@@ -194,8 +194,8 @@ add("toji-market", "Toji's Kobo-ichi market", "event", "Kyoto Station", KDc,
     "Kyoto's big monthly temple market; December's Shimai-Kobo on the 21st is the busiest of the year.",
     "One of Kyoto's two big monthly markets: antiques, pottery, old kimono, plants and food in the grounds of Toji, and in December New Year decorations too. Toji is about 10 minutes' walk from Kintetsu Toji Station, one stop from Kyoto Station, so it fits on a travel day.",
     "1–2 hours", ["market", "local", "free", "history"], al=["Toji", "To-ji", "Kobo-ichi", "Kobo-san", "Shimai-Kobo"],
-    hl=["Shimai-Kobo: 21 Dec 2026, 8:00–15:00", "Free to browse", "Kintetsu to Toji (1 stop), then about 10 min on foot"],
-    av=A("event", open=[["2026-12-21", "2026-12-21"]], outside="unknown", hours="8:00–15:00", price="Free to browse", status="verified", checked="2026-11-25", src=KDc, note="Held every month; only the December date is in our guide."), q="東寺")
+    hl=["The 21st of every month, 8:00–15:00 (next: 21 Jan 2027)", "Free to browse", "Kintetsu to Toji (1 stop), then about 10 min on foot"],
+    av=A("event", open=[["2027-01-21", "2027-01-21"]], outside="unknown", hours="8:00–15:00", price="Free to browse", status="verified", checked="2026-12-24", src=KDc, note="Held on the 21st of every month (Toji's own page toji.or.jp/mieku, read 24 Dec 2026); hours from our Kyoto in December guide."), q="東寺")  # Phase 1 sprint run 7: next monthly date; move it on after each 21st (a list of dates shows as one long range in the badge)
 add("kitano-tenmangu", "Kitano Tenmangu's Tenjin market", "event", "Kitano", KDc,
     "The year's last shrine market on 25 December: straw New Year decorations and stalls from 6:30.",
     "Kyoto's other big monthly market, at Kitano Tenmangu shrine. The 25 December edition, Shimai-Tenjin, closes the year: look for shimenawa straw decorations and herring roe for the New Year table among the usual stalls. Most are up by about 9:00.",

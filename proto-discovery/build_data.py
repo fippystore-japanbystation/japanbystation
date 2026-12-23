@@ -239,6 +239,10 @@ for _p in places:
         if not _o.get("watch"): _o["watch"]=_x["watch"]; _p["ot"]=_o
     if _x.get("hours") and isinstance(_p.get("av"),dict) and not _p["av"].get("hours"): _p["av"]["hours"]=_x["hours"]
     if _x.get("price") and isinstance(_p.get("av"),dict) and not _p["av"].get("price"): _p["av"]["price"]=_x["price"]
+    if _x.get("closed") and isinstance(_p.get("av"),dict):   # run 7: closed ranges from an official page (source in "official")
+        _p["av"]["closed"]=(_p["av"].get("closed") or [])+[c for c in _x["closed"] if c not in (_p["av"].get("closed") or [])]
+    if _x.get("note_force") and isinstance(_p.get("av"),dict): _p["av"]["note"]=_x["note_force"]
+    if _x.get("official") and isinstance(_p.get("av"),dict): _p["av"]["checked"]=_x.get("checked") or _p["av"].get("checked"); _p["av"]["status"]="verified" if _p["av"].get("status")=="unverified" else _p["av"].get("status")
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 
