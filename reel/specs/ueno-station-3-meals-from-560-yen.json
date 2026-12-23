@@ -1,0 +1,203 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "ueno-station-3-meals-from-560-yen",
+ "format": "food",
+ "keyword": "UENO",
+ "guide": "food-near-ueno-station",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo food",
+ "angle": "day-and-place",
+ "opening_type": "b-number",
+ "hook_type": "Hungry at <station>? 3 meals from <price> (food '2-3 places' list with real names, MIX 23 Dec 21:00)",
+ "opening_clip": "commons: JR East Ueno Station Shinobazu Gate 20230212 (Mister0124) push-in, then pexels 34983118 skewers grilling at a stall (moving) by ~1.2 s",
+ "emph": [
+  "¥560",
+  "6",
+  "Suica",
+  "¥950",
+  "11",
+  "1:30",
+  "11:30"
+ ],
+ "pronounce": [
+  "Motocho",
+  "Iriya",
+  "Yamabe",
+  "Okachimachi",
+  "Ameyoko",
+  "Daitoryo",
+  "Shinobazu"
+ ],
+ "promise": "Food list from our guide food-near-ueno-station (facts checked 7 Dec 2026 from each shop's page/listing, all 4★+ on Google Maps): Motocho stand-up soba 3 min from the Iriya exit, 6:00-21:00 weekdays + holidays, closed Sat/Sun, bowl ~¥560-670, no cards/QR but IC cards fine; Tonkatsu Yamabe at the Okachimachi end of Ameyoko ~9 min, loin sets ~¥950-1,450, 11:00-14:45 + 17:00-21:00, cash only, line at noon, go at 11:00 or after 13:30; Motsuyaki Daitoryo under the Ameyoko tracks 2 min from the Shinobazu exit, horse-offal stew + offal skewers, up to ~¥3,000 a person, cash only, every day until 23:30. DM UENO = all 11 places by meal and by exit.",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Hungry at Ueno?",
+   "Eat from ¥560"
+  ],
+  "short": "Hungry at Ueno?|Eat from ¥560"
+ },
+ "cover": {
+  "title": "Hungry at Ueno?|[Eat from ¥560]",
+  "category": "TOKYO FOOD",
+  "color": "sun",
+  "clip": "ue_34983118.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ue_3.jpg"
+    ],
+    [
+     "ue_34983118.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Hungry at Ueno? Eat from five hundred sixty yen.",
+     "Hungry at Ueno? Eat from ¥560."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ue_4.jpg"
+    ],
+    [
+     "ue_12001580.mp4",
+     0.3
+    ],
+    [
+     "ue_7361610.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "One: breakfast at Motocho, stand-up soba near the Iriya exit.",
+     "One: breakfast at Motocho, stand-up soba near the Iriya exit."
+    ],
+    [
+     "Weekdays from six a.m., about five hundred sixty yen a bowl.",
+     "Weekdays from 6 a.m., about ¥560 a bowl."
+    ],
+    [
+     "Shut at weekends. No cards, but Suica works.",
+     "Shut at weekends. No cards, but Suica works."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Breakfast: Motocho soba",
+    "small": "Iriya exit · from 6:00 weekdays · ~¥560"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ue_1.jpg"
+    ],
+    [
+     "ue_11557009.mp4",
+     0.3
+    ],
+    [
+     "ue_5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: lunch at Tonkatsu Yamabe, at the far end of Ameyoko.",
+     "Two: lunch at Tonkatsu Yamabe, at the far end of Ameyoko."
+    ],
+    [
+     "Thick pork cutlet sets, from about nine hundred fifty yen.",
+     "Thick pork cutlet sets, from about ¥950."
+    ],
+    [
+     "Cash only. Go at eleven, or after one thirty.",
+     "Cash only. Go at 11, or after 1:30."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Lunch: Tonkatsu Yamabe",
+    "small": "Ameyoko · from ~¥950 · cash"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ue_2.jpg"
+    ],
+    [
+     "ue_8714037.mp4",
+     0.3
+    ],
+    [
+     "ue_6.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: late, Daitoryo, under the tracks by the Shinobazu exit.",
+     "Three: late, Daitoryo, under the tracks by the Shinobazu exit."
+    ],
+    [
+     "Grilled skewers and a slow-cooked stew, every day until eleven thirty.",
+     "Grilled skewers and a slow-cooked stew, every day until 11:30."
+    ],
+    [
+     "Cash only, about three thousand yen a person at most.",
+     "Cash only, about ¥3,000 a person at most."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Late: Daitoryo skewers",
+    "small": "Under the tracks · to 23:30 daily"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ue_28951981.mp4",
+     0.5
+    ],
+    [
+     "ue_4223991.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for all eleven Ueno places, by exit.",
+     "Comment DM for all 11 Ueno places, by exit."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hungry at Ueno? Eat from ¥560 🍜🍖\nBreakfast, lunch and late, near the station\nTokyo food\n\n1️⃣ Breakfast: Motocho, stand-up soba\nThree minutes from the Iriya exit. Open from 6:00 on weekdays and holidays, about ¥560–670 a bowl (try kakiage soba). Closed Saturdays and Sundays. No cards or QR codes, but Suica and other IC cards work.\n\n2️⃣ Lunch: Tonkatsu Yamabe\nAt the Okachimachi end of Ameyoko, about 9 minutes on foot. Thick loin cutlet sets for about ¥950–1,450. Cash only, and there's a line at noon: go at 11:00 or after 13:30.\n\n3️⃣ Late: Motsuyaki Daitoryo\nAn open-front bar under the Ameyoko tracks, 2 minutes from the Shinobazu exit: grilled offal skewers and a slow-cooked stew. Up to about ¥3,000 a person, cash only, open every day until 23:30.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 11 Ueno places, by exit.\n\n🎥 Video clips: Pexels. Photos via Wikimedia Commons: Mister0124, Wpcpey (CC BY-SA 4.0), shibainu (CC BY 2.0), Syced, Douglas Perkins, Ocdp (CC0).\n\n#Tokyo #TokyoFood #Ueno #JapanTravel #JapanFood"
+}

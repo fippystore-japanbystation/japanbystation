@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "chopsticks-japan-never-do-these-2",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "SHOPPING",
+ "ending_kind": "shopping",
+ "angle": "things-to-do",
+ "guide": "shopping-guide/branded-luxury",
+ "music": "m_kyotoriver.mp3",
+ "series": "First time in Japan",
+ "opening_type": "c-never-do",
+ "hook_type": "<thing> in Japan? Never do these 2 (wrongway hybrid, 50-facts pool #1 chopsticks, Tier A first)",
+ "opening_clip": "pexels:8908333 chopsticks moving in a bowl of white rice, close (vertical, moving)",
+ "emph": [
+  "rice",
+  "funeral",
+  "left",
+  "plate",
+  "other end"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). Shopping ending by design (ending_kind shopping, Ling 23 Dec 18:56), so the DM-ending wording check may fail.",
+ "promise": "Facts: japan-guide.com/e/e2039.html (read 23 Dec 2026): do not stick chopsticks into your food, especially rice, which is done only at funerals with rice put onto the altar; do not pass food directly from your chopsticks to another's, a funeral tradition involving the bones of a cremated body; if you have already eaten with your chopsticks, use the opposite end to take food from a shared plate; when not using them, lay them down in front of you with the tips to the left. Source pool: brain/reel-facts-50-2026-12-23.md #1. DM: SHOPPING = free Japan shopping guide (ending_kind shopping).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Chopsticks in Japan?",
+   "Never do these 2"
+  ],
+  "short": "Chopsticks in Japan?|Never do these 2"
+ },
+ "cover": {
+  "title": "Chopsticks in Japan?|[Never do these 2]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "ch_8908333.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_chopsticks.py): anchors map each spoken clause to its animation beat; files ch_k1cut* via cutaway_chopsticks.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ch_8908333.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Chopsticks in Japan? Never do these two.",
+     "Chopsticks in Japan? Never do these two."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ch_k1cut1.mp4"
+    ],
+    [
+     "ch_k1cut2.mp4"
+    ],
+    [
+     "ch_k1cut3.mp4"
+    ],
+    [
+     "ch_k1cut4.mp4"
+    ],
+    [
+     "ch_k1cut5.mp4"
+    ],
+    [
+     "ch_k1cut6.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: you get a bowl of rice, and chopsticks.",
+     "One: you get a bowl of rice, and chopsticks."
+    ],
+    [
+     "Taking a break? Don't stand them up in your rice.",
+     "Taking a break? Don't stand them up in your rice."
+    ],
+    [
+     "That's only done with rice on a funeral altar.",
+     "That's only done with rice on a funeral altar."
+    ],
+    [
+     "Same with any food, not just rice.",
+     "Same with any food, not just rice."
+    ],
+    [
+     "The little stand by your bowl is a chopstick rest.",
+     "The little stand by your bowl is a chopstick rest."
+    ],
+    [
+     "Lay them down in front of you, tips to the left.",
+     "Lay them down in front of you, tips to the left."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Never upright in rice",
+    "small": "Lay them down, tips left"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ch_41127517.mp4",
+     {
+      "tag": "DON'T",
+      "color": "red",
+      "place": "Chopsticks to chopsticks"
+     }
+    ],
+    [
+     "ch_32166372.mp4",
+     0.5
+    ],
+    [
+     "ch_41127520.mp4",
+     {
+      "tag": "DO THIS",
+      "color": "green",
+      "place": "Onto their plate"
+     }
+    ],
+    [
+     "ch_41127522.mp4"
+    ],
+    [
+     "ch_31387725.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: never pass food from your chopsticks to someone else's.",
+     "Two: never pass food from your chopsticks to someone else's."
+    ],
+    [
+     "At a funeral, that's how the bones are passed.",
+     "At a funeral, that's how the bones are passed."
+    ],
+    [
+     "Put the food on their plate instead.",
+     "Put the food on their plate instead."
+    ],
+    [
+     "Taking from a shared plate? Use the other end of your chopsticks.",
+     "Taking from a shared plate? Use the other end of your chopsticks."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Never pass food stick to stick",
+    "small": "Put it on their plate"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ch_6645758.mp4",
+     1.0
+    ],
+    [
+     "ch_7438484.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Chopsticks in Japan? Never do these 2 🥢\nFirst time in Japan\n\n1️⃣ Never stand them up in your rice\nChopsticks standing upright in a bowl of rice is how rice is placed on a funeral altar. Taking a break? Lay them down in front of you on the rest, tips to the left.\n\n2️⃣ Never pass food from chopsticks to chopsticks\nAt a funeral, that's how the bones are passed after a cremation. Put the food on their plate instead. Taking from a shared plate after you've started eating? Use the other end of your chopsticks.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #JapaneseFood #JapanEtiquette",
+ "sfx": [
+  [
+   6.13,
+   "stamp_no"
+  ],
+  [
+   14.92,
+   "stamp_yes"
+  ],
+  [
+   17.29,
+   "stamp_no"
+  ],
+  [
+   21.67,
+   "stamp_yes"
+  ]
+ ]
+}

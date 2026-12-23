@@ -1154,3 +1154,11 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - ctaplan/days (n 1): Kyoto 2 or 3 days 788 views, 2.54 DM/1k (matches the earlier ctaplan result).
 - DMs per MYT day: 17 Dec 33, 18 Dec 19, 19–20 Dec 18, 21–22 Dec 11, 23 Dec 22 so far (the vs Reels).
 - NOT DONE in this check: GA4 (shop_cta_click / shop_entry / shop_free_download, Pinterest sessions), cover contact-sheet research, volume check. Angles almost all n = 1, so no per-angle ranking is possible.
+
+
+## ANIMATED REELS REPORTED (Ling 23 Dec 20:32: tell him when an animated do/don't Reel posts; never twice)
+- kushikatsu-dont-dip-twice · posted 23 Dec (seen live 22:55 MYT) · https://www.instagram.com/reel/DhSvs8iONoq/ · reported 24 Dec ~00:15 by the Reels producer (push notification)
+
+## 50-FACTS ROWS USED
+- #1 chopsticks → chopsticks-japan-never-do-these-2 (23 Dec)
+- #4 otoshi → izakaya-small-dish-isnt-free (23 Dec)

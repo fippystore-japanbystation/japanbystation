@@ -1,0 +1,11 @@
+{
+ "slug": "kyoto-sights-packed-vs-worth-it",
+ "spec": "reel/specs/kyoto-sights-packed-vs-worth-it.json",
+ "video": "reel/out/kyoto-sights-packed-vs-worth-it.mp4",
+ "why_in_set": "Reels producer 23 Dec ~23:35 MYT (sprint): vs #6, wording P (Packed vs worth it), Kyoto category edition 'sights', ctaplan ending (KYOTODAYS 3-day plan); 40.1 s.",
+ "judge": {
+  "J1 visuals match each sentence (Fushimi Inari torii crowd at 0 s, quieter torii, bamboo path photo, Ginkaku-ji video, Philosopher's Path photo)": {"pass": true, "why": "each pair shows the named place; the train clip and stone-torii path are unlabelled generic Japan b-roll"},
+  "J2 facts from our guides (fushimi-inari-dawn, arashiyama-without-the-crowds, ginkakuji-philosophers-path-winter)": {"pass": true, "why": "free and open 24 h, 5:33 first weekday train, Yotsutsuji ~40 min (page: 30-45), bamboo before 8:30, Okochi Sanso ¥1,000 with matcha, Keage 15 min ¥260, ~2 km, Ginkaku-ji ¥1,000, winter to 16:30"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "torii crowd clip cut at 4.5 s before the close-up face; walkers from behind"}
+ }
+}

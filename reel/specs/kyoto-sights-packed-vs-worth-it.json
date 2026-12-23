@@ -1,0 +1,254 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-sights-packed-vs-worth-it",
+ "format": "vs",
+ "test": "vs",
+ "viral": true,
+ "keyword": "KYOTODAYS",
+ "guide": "how-many-days-in-kyoto-winter",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "angle": "sights",
+ "opening_type": "f-packed-worth-it",
+ "hook_type": "PACKED vs WORTH IT (wording P, Ling 23 Dec 08:41), Kyoto category edition 'sights' (Ling 23 Dec 14:11), 3 pairs; ctaplan ending",
+ "opening_clip": "pexels:20666883 crowd walking toward camera through Fushimi Inari's torii tunnel (vertical, moving)",
+ "emph": [
+  "5:33",
+  "40",
+  "8:30",
+  "¥1,000",
+  "15",
+  "¥260",
+  "2 km"
+ ],
+ "pronounce": [
+  "Inari",
+  "Yotsutsuji",
+  "Arashiyama",
+  "Okochi",
+  "Sanso",
+  "Ginkaku-ji",
+  "Keage"
+ ],
+ "promise": "vs Reel (PACKED / WORTH IT), Kyoto sights. Facts from our guides: fushimi-inari-dawn-day-or-after-dark (checked 24 Nov 2026): grounds open around the clock and free; first JR Nara Line local from Kyoto Station 5:33 on weekdays; Yotsutsuji about 30-45 min up; crowds build from around nine. arashiyama-without-the-crowds (checked 3 Dec 2026): bamboo path is a public walkway open at any hour, be there before Tenryu-ji opens at 8:30; Okochi Sanso 9:00-17:00, ¥1,000 incl. matcha and a sweet. ginkakuji-philosophers-path-winter (Ginkaku-ji official + Jorudan, checked 14-15 Dec 2026): entry ¥1,000 since 1 April 2026, Dec-Feb 9:00-16:30; subway Kyoto to Keage 15 min ¥260, then about 2 km north on the Philosopher's Path; city bus 5 is the slowest. DM KYOTODAYS = the 2, 3 and 4-day Kyoto plans (ctaplan).",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto sights:",
+   "packed vs worth it"
+  ],
+  "short": "Kyoto sights:|packed vs worth it"
+ },
+ "cover": {
+  "title": "Kyoto sights|[packed vs worth it]",
+  "category": "KYOTO THIS WINTER",
+  "color": "coral",
+  "clip": "ky_20666883.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ky_20666883.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto sights: packed versus worth it.",
+     "Kyoto sights: packed vs worth it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ky_20666879.mp4",
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Fushimi Inari at midday"
+     }
+    ],
+    [
+     "ky_20666881.mp4",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "At dawn: free, never closes"
+     }
+    ],
+    [
+     "ky_35111168.mp4",
+     0.3
+    ],
+    [
+     "ky_16626215.mp4",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Viewpoint: 30-45 min up"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Fushimi Inari at midday? Packed.",
+     "One: Fushimi Inari at midday? Packed."
+    ],
+    [
+     "Go at dawn. It never closes, and it's free.",
+     "Go at dawn. It never closes, and it's free."
+    ],
+    [
+     "The first weekday train from Kyoto Station is at five thirty-three.",
+     "The first weekday train from Kyoto Station is at 5:33."
+    ],
+    [
+     "Climb to Yotsutsuji, about forty minutes up, for the view.",
+     "Climb to Yotsutsuji, about 40 minutes up, for the view."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Fushimi Inari at dawn",
+    "small": "Free · open 24 h · 5:33 first train"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ky_6318875.mp4",
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Bamboo grove at noon"
+     }
+    ],
+    [
+     "ky_bamboo_c.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Before 8:30"
+     }
+    ],
+    [
+     "ky_18086375.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Arashiyama's bamboo grove at noon.",
+     "Two: Arashiyama's bamboo grove at noon."
+    ],
+    [
+     "Be there before eight thirty. The path is open at any hour.",
+     "Be there before 8:30. The path is open at any hour."
+    ],
+    [
+     "Then walk north to Okochi Sanso: one thousand yen, with matcha.",
+     "Then walk north to Okochi Sanso: ¥1,000, with matcha."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Bamboo before 8:30",
+    "small": "Then north, not to the river"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ky_19327271.mp4",
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Bus 5: the slow way"
+     }
+    ],
+    [
+     "ky_philo_c.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Philosopher's Path, ~2 km"
+     }
+    ],
+    [
+     "ky_31358765.mp4",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Ginkaku-ji: ¥1,000"
+     }
+    ],
+    [
+     "ky_32272459.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the city bus to Ginkaku-ji is slow.",
+     "Three: the city bus to Ginkaku-ji is slow."
+    ],
+    [
+     "Take the subway to Keage: fifteen minutes, two hundred sixty yen.",
+     "Take the subway to Keage: 15 minutes, ¥260."
+    ],
+    [
+     "Walk the Philosopher's Path north, about two kilometres.",
+     "Walk the Philosopher's Path north, about 2 km."
+    ],
+    [
+     "Entry is one thousand yen, until four thirty in winter.",
+     "Entry is ¥1,000, until 4:30 in winter."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Subway + walk to Ginkaku-ji",
+    "small": "Keage · 15 min · ¥260"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ky_31363769.mp4",
+     1.0
+    ],
+    [
+     "ky_6318884.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you our three-day Kyoto plan.",
+     "Comment DM and we'll send you our 3-day Kyoto plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: Kyoto sights ⛩️👎👍\nKyoto this winter\n\n1️⃣ Fushimi Inari at midday → at dawn\nThe grounds never close and entry is free. The first weekday JR local leaves Kyoto Station at 5:33, and the gates are far quieter before the crowds build from around 9. Climb to Yotsutsuji, about 30–45 minutes up, for the view over Kyoto.\n\n2️⃣ Arashiyama's bamboo grove at noon → before 8:30\nThe bamboo path is a public walkway, open at any hour. Walk it before Tenryu-ji opens at 8:30, then head north to Okochi Sanso (9:00–17:00, ¥1,000 with matcha and a sweet) while the crowds fill the main street.\n\n3️⃣ City bus to Ginkaku-ji → subway + the Philosopher's Path\nThe city bus is the slowest way. Take the subway to Keage (15 minutes, ¥260), pass Nanzen-ji and walk the Philosopher's Path north, about 2 km. Ginkaku-ji is ¥1,000 since April 2026, open 9:00–16:30 in winter.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our 3-day Kyoto plan.\n\n🎥 Video clips: Pexels. Photos via Wikimedia Commons: Basile Morin (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0).\n\n#Kyoto #KyotoTravel #JapanWinter #JapanTravel #FushimiInari"
+}
