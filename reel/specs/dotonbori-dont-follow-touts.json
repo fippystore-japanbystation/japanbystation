@@ -1,0 +1,190 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "dotonbori-dont-follow-touts",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "TAKOYAKI",
+ "guide": "food-near-namba-station",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "<place> at night? Don't follow strangers (wrongway hybrid, tourist-trap topic, Ling 23 Dec 18:02)",
+ "opening_clip": "pexels:39438148 Dotonbori canal at dusk, lanterns and signs (moving)",
+ "emph": [
+  "bans",
+  "never",
+  "prices"
+ ],
+ "pronounce": [
+  "Dotonbori",
+  "Osaka",
+  "Namba"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more).",
+ "promise": "Facts: Osaka City's ordinance on touting (in force since 1 Oct 2014) bans touting for restaurants and bars in designated areas incl. Dotonbori and Shinsaibashisuji; the city still publishes violators there in 2025-2026 (city.osaka.lg.jp press releases; Japan Times 1 Oct 2014: touts often promise discounts then charge far more). Checked 23 Dec 2026. Advice (say no, choose yourself, look for prices at the door, ask the price first) is general. DM: TAKOYAKI = food near Namba / Dotonbori guide.",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Dotonbori at night?",
+   "Don't follow strangers"
+  ],
+  "short": "Dotonbori at night?|Don't follow strangers"
+ },
+ "cover": {
+  "title": "Dotonbori at night?|[Don't follow strangers]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "tt_a1.mp4",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tt_a1.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Dotonbori at night? Don't follow strangers.",
+     "Dotonbori at night? Don't follow strangers."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tt_b1.mp4"
+    ],
+    [
+     "tt_b2.mp4"
+    ],
+    [
+     "tt_k1cut1.mp4"
+    ],
+    [
+     "tt_k1cut2.mp4"
+    ],
+    [
+     "tt_k1cut3.mp4"
+    ],
+    [
+     "tt_k1cut4.mp4"
+    ],
+    [
+     "tt_k1cut5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Dotonbori is Osaka's big food street, and it is fun at night.",
+     "Dotonbori is Osaka's big food street, and it is fun at night."
+    ],
+    [
+     "Sometimes a stranger walks up and offers you cheap drinks.",
+     "Sometimes a stranger walks up and offers you cheap drinks."
+    ],
+    [
+     "That is called touting, and Osaka City bans it here.",
+     "That is called touting, and Osaka City bans it here."
+    ],
+    [
+     "So don't follow him.",
+     "So don't follow him."
+    ],
+    [
+     "Some of these bars charge much more than they promised.",
+     "Some of these bars charge much more than they promised."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Don't follow strangers",
+    "small": "Touting is banned here"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tt_k2cut1.mp4"
+    ],
+    [
+     "tt_k2cut2.mp4"
+    ],
+    [
+     "tt_k2cut3.mp4"
+    ],
+    [
+     "tt_a2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Do this instead. Say no thanks, and keep walking.",
+     "Do this instead. Say no thanks, and keep walking."
+    ],
+    [
+     "Then choose the place yourself.",
+     "Then choose the place yourself."
+    ],
+    [
+     "Look for a menu with prices at the door.",
+     "Look for a menu with prices at the door."
+    ],
+    [
+     "No prices outside? Ask before you sit down.",
+     "No prices outside? Ask before you sit down."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Pick the place yourself",
+    "small": "Prices at the door"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tt_a3.mp4"
+    ],
+    [
+     "tt_b3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for where we'd eat near Dotonbori.",
+     "Comment DM for where we'd eat near Dotonbori."
+    ]
+   ]
+  }
+ ],
+ "caption": "Dotonbori at night? Don't follow strangers 🏮\nFirst time in Japan\n\n1️⃣ Don't follow strangers\nDotonbori is Osaka's big food street and it's fun at night. Sometimes a stranger walks up and offers cheap drinks. That is called touting, and Osaka City bans it here. Some of these bars charge much more than they promised.\n\n2️⃣ Pick the place yourself\nSay no thanks and keep walking. Choose the place yourself and look for a menu with prices at the door. No prices outside? Ask before you sit down.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for where we'd eat near Dotonbori.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#Osaka #Dotonbori #JapanTravel #OsakaFood #JapanTips",
+ "sfx": [
+  [
+   15.33,
+   "stamp_no"
+  ],
+  [
+   18.46,
+   "stamp_yes"
+  ]
+ ]
+}
