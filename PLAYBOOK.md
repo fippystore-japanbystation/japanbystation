@@ -1897,3 +1897,5 @@ Ling: "要用 strong hook，不要说 from Asia…不要说 40 个…尽量 link
 
 - 22:11 Ling: no clickbait on the strips ("Check this before you shop" and "Save enough to pay for your flight?" rejected: "很 clickbait 很不好看"). Tone = we did the research / shortlist so you don't waste time. Any future strip wording follows that tone.
 - 22:13 Ling: the "$237 less" strip is out too (reads like we are selling something). No prices or savings figures on the strips; "free shopping guide" wording is welcome.
+
+- 22:24 Ling: "expedia then" — the hotel box on Discover place pages uses the EXPEDIA tracked links (the ones we already have per city). Agoda only later, when tracked Agoda area links exist and Ling says so.
