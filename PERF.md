@@ -1158,9 +1158,12 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 
 ## ANIMATED REELS REPORTED (Ling 23 Dec 20:32: tell him when an animated do/don't Reel posts; never twice)
 - kushikatsu-dont-dip-twice · posted 23 Dec (seen live 22:55 MYT) · https://www.instagram.com/reel/DhSvs8iONoq/ · reported 24 Dec ~00:15 by the Reels producer (push notification)
+- sapporo-soup-curry-dont-pour-it · posted 24 Dec 02:53 MYT (IG time 18:53 UTC) · https://www.instagram.com/reel/DhTUPTnTp_f/ · reported 24 Dec ~03:55 by the Reels producer (message)
 
 ## 50-FACTS ROWS USED
 - #1 chopsticks → chopsticks-japan-never-do-these-2 (23 Dec)
 - #4 otoshi → izakaya-small-dish-isnt-free (23 Dec)
 - #9 + #10 sushi (dip the fish, never put a plate back) → sushi-in-japan-dont-dip-the-rice (24 Dec)
 - #45 first onsen (wash first, towel out of the water) → onsen-first-time-wash-before-you-get-in (24 Dec)
+- #48 shrine (water basin, clap at shrines not temples) → shrine-in-japan-dont-drink-from-the-ladle (24 Dec)
+- #49 slippers (no shoes on the raised floor, toilet slippers stay inside) → shoes-off-in-japan-dont-do-these-2 (24 Dec)

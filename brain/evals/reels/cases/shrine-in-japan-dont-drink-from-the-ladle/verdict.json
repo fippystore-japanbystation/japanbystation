@@ -1,0 +1,11 @@
+{
+ "slug": "shrine-in-japan-dont-drink-from-the-ladle",
+ "spec": "reel/specs/shrine-in-japan-dont-drink-from-the-ladle.json",
+ "video": "reel/out/shrine-in-japan-dont-drink-from-the-ladle.mp4",
+ "why_in_set": "Reels producer 24 Dec ~03:40 MYT (sprint): animated do/don't (50-facts #48 shrine), own new cutaway cutaway_shrine.py (POV winter temizuya: roof beam with snow, shimenawa + swaying shide, granite basin, bamboo spout, ladles, gutter; ladle to the mouth → DON'T → rewind → left, right, rinse from the hand, spit beside → DO THIS), ending_kind niche (MEIJI); 29.0 s; Q2 fails by design (speed 1.0).",
+ "judge": {
+  "J1 visuals match each sentence (hands at a real basin, real basin with ladles for 'what it is', animated basin for the rule, shrine hall with bell ropes for DO THIS, Senso-ji hall for the temple line, incense at a temple, snowy torii for the ending)": {"pass": true, "why": "each sentence sits on its own shot; tags land on the matching sentence"},
+  "J2 facts from JNTO shrine-and-temple-traditions (read this run), cross-checked japan-guide e2057": {"pass": true, "why": "right hand pours on left, left on right, water into the left hand, rinse and spit beside; ladle never to the mouth; coin, bell, bow 2, clap 2, pray, bow 1; temples no clapping"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "hands only at the basin; crowds mid-distance"}
+ }
+}

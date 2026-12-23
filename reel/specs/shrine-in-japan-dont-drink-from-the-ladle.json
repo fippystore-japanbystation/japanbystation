@@ -1,0 +1,211 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "shrine-in-japan-dont-drink-from-the-ladle",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "MEIJI",
+ "ending_kind": "niche",
+ "guide": "meiji-jingu-harajuku-hours-how-long",
+ "music": "m_petals.mp3",
+ "series": "First time in Japan",
+ "opening_type": "c-dont",
+ "hook_type": "<thing>? Don't do these 2 (wrongway hybrid, 50-facts pool #48 shrine)",
+ "opening_clip": "pexels:36673718 hands at a shrine water basin, bamboo ladles, water pouring (landscape, centre crop)",
+ "emph": [
+  "ladle",
+  "left",
+  "right",
+  "clap",
+  "twice"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "promise": "Facts: JNTO japan.travel/en/guide/shrine-and-temple-traditions (read 24 Dec 2026): ladle in the right hand, pour water over your left hand; ladle in the left hand, pour over your right hand; pour water into your left hand, rinse your mouth and spit the water out beside the fountain; never touch the ladle directly to your mouth. At the altar: coin into the offering box, ring the bell, bow twice, clap twice, pray with hands together, bow once more. Temples: no need to clap. Cross-checked japan-guide.com/e/e2057.html (same steps; bell before the procedure; temple = coin + short prayer). Source pool: brain/reel-facts-50-2026-12-23.md #48. DM: MEIJI = Meiji Jingu guide (ending_kind niche).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Shrine visit in Japan?",
+   "Don't do these 2"
+  ],
+  "short": "Shrine visit?|Don't do these 2"
+ },
+ "cover": {
+  "title": "Shrine visit?|[Don't do these 2]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "sh_36673718.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_shrine.py): anchors map each spoken clause to its animation beat; files sh_k1cut* via cutaway_shrine.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sh_36673718.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Shrine visit in Japan? Don't do these two.",
+     "Shrine visit in Japan? Don't do these two."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sh_34634173.mp4",
+     0.3
+    ],
+    [
+     "sh_k1cut1.mp4"
+    ],
+    [
+     "sh_k1cut2.mp4"
+    ],
+    [
+     "sh_k1cut3.mp4"
+    ],
+    [
+     "sh_k1cut4.mp4"
+    ],
+    [
+     "sh_k1cut5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: this water basin is for cleaning your hands.",
+     "One: this water basin is for cleaning your hands."
+    ],
+    [
+     "Don't drink from the ladle.",
+     "Don't drink from the ladle."
+    ],
+    [
+     "Everyone uses it. It never touches your mouth.",
+     "Everyone uses it. It never touches your mouth."
+    ],
+    [
+     "Right hand holds it: pour on your left hand.",
+     "Right hand holds it: pour on your left hand."
+    ],
+    [
+     "Then switch, and pour on your right.",
+     "Then switch, and pour on your right."
+    ],
+    [
+     "Pour a little in your left hand, rinse your mouth, and spit beside the basin.",
+     "Pour a little in your left hand, rinse your mouth, and spit beside the basin."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Water basin: hands, not the ladle",
+    "small": "Left, right, then mouth"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sh_5855041.mp4",
+     0.5
+    ],
+    [
+     "sh_40710949.mp4",
+     9.5,
+     {
+      "tag": "DO THIS",
+      "color": "green",
+      "place": "Shrine: clap twice"
+     }
+    ],
+    [
+     "sh_34183484.mp4",
+     {
+      "tag": "DON'T",
+      "color": "red",
+      "place": "Temple: no clapping"
+     }
+    ],
+    [
+     "sh_34654523.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: at a shrine, a coin first, then the bell.",
+     "Two: at a shrine, a coin first, then the bell."
+    ],
+    [
+     "Bow twice, clap twice, pray, bow once.",
+     "Bow twice, clap twice, pray, bow once."
+    ],
+    [
+     "But at a Buddhist temple, there's no clapping.",
+     "But at a Buddhist temple, there's no clapping."
+    ],
+    [
+     "Just a coin, and a quiet prayer.",
+     "Just a coin, and a quiet prayer."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Clap at shrines, not temples",
+    "small": "Bow 2, clap 2, pray, bow 1"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sh_36365131.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Meiji Jingu guide.",
+     "Comment DM for our Meiji Jingu guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shrine visit in Japan? Don't do these 2 ⛩️\nFirst time in Japan\n\n1️⃣ Don't drink from the ladle\nThe water basin is for cleaning your hands, and everyone uses the same ladles. Hold it in your right hand and pour on your left hand, then switch and pour on your right. Pour a little into your left hand, rinse your mouth and spit beside the basin. The ladle never touches your mouth.\n\n2️⃣ Clap at shrines, not at temples\nAt a shrine hall: a coin into the box, ring the bell if there is one, bow twice, clap twice, pray, bow once more. At a Buddhist temple there's no clapping: a coin and a quiet prayer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Meiji Jingu guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Shrine #JapanEtiquette",
+ "sfx": [
+  [
+   6.63,
+   "stamp_no"
+  ],
+  [
+   9.64,
+   "stamp_yes"
+  ],
+  [
+   19.8,
+   "stamp_yes"
+  ],
+  [
+   21.92,
+   "stamp_no"
+  ]
+ ]
+}
