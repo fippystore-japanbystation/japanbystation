@@ -136,23 +136,13 @@
 }
 },
 "ashikaga-lights": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "asuka": {
 "fail": ""
 },
 "atami": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Atami%2C+Shizuoka"
-]
-}
+"fail": ""
 },
 "bakery-restaurant-sawamura-newoman-shinjuku": {
 "fail": "a",
@@ -308,12 +298,7 @@
 "fail": ""
 },
 "chikaho": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "chikko-yokocho": {
 "fail": "af",
@@ -562,12 +547,7 @@
 "fail": ""
 },
 "dormy-inn-otaru": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "dotonbori": {
 "fail": ""
@@ -1307,12 +1287,7 @@
 }
 },
 "iwappara": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "izuei-main-branch-ueno": {
 "fail": "a",
@@ -1713,12 +1688,7 @@
 "fail": ""
 },
 "kizu-market": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "kobe-animal-kingdom": {
 "fail": ""
@@ -1871,12 +1841,7 @@
 "fail": ""
 },
 "legoland-osaka": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "letao": {
 "fail": ""
@@ -2373,12 +2338,7 @@
 }
 },
 "oji-kite-market": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "okochi-sanso": {
 "fail": ""

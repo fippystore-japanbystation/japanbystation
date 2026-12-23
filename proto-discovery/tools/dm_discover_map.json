@@ -182,7 +182,8 @@
    "place": "abashiri-aurora",
    "url": "https://japanbystation.com/discover/#/place/abashiri-aurora",
    "place_name": "Aurora Drift Ice Cruise",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "AIRPORT": {
    "guide": "kansai-airport-to-osaka",
@@ -205,7 +206,8 @@
    "place": "amanohashidate",
    "url": "https://japanbystation.com/discover/#/place/amanohashidate",
    "place_name": "Amanohashidate",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "AMAZING": {
    "guide": "osaka-amazing-pass-worth-it",
@@ -235,7 +237,8 @@
    "place": "blue-pond",
    "url": "https://japanbystation.com/discover/#/place/blue-pond",
    "place_name": "Biei Blue Pond",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "AQUARIUM": {
    "guide": "otaru-aquarium-in-winter-with-kids",
@@ -244,7 +247,8 @@
    "place": "otaru-aquarium",
    "url": "https://japanbystation.com/discover/#/place/otaru-aquarium",
    "place_name": "Otaru Aquarium",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ARASHIYAMA": {
    "guide": "arashiyama-without-the-crowds",
@@ -260,7 +264,8 @@
    "place": "arima-onsen",
    "url": "https://japanbystation.com/discover/#/place/arima-onsen",
    "place_name": "Arima Onsen (Kin no Yu and ryokan day plans)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ARRIVE": {
    "guide": "tokyo-airport-which-train",
@@ -307,7 +312,8 @@
    "place": "asuka",
    "url": "https://japanbystation.com/discover/#/place/asuka",
    "place_name": "Asuka by bicycle (Ishibutai, the turtle stone, Asuka-dera)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ATAMI": {
    "guide": "atami-lunch-stop-tokyo-to-kyoto",
@@ -316,8 +322,8 @@
    "place": "atami",
    "url": "https://japanbystation.com/discover/#/place/atami",
    "place_name": "Atami: fish lunch, hot-spring footbath and the sea",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true,
+   "reviewed": true
   },
   "BAMBOO": {
    "guide": "arashiyama-overnight-for-first-light",
@@ -361,7 +367,8 @@
    "place": "blue-pond",
    "url": "https://japanbystation.com/discover/#/place/blue-pond",
    "place_name": "Biei Blue Pond",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "BIERGARTEN": {
    "guide": "sapporo-beer-museum-and-beer-garden",
@@ -370,7 +377,8 @@
    "place": "beer-museum",
    "url": "https://japanbystation.com/discover/#/place/beer-museum",
    "place_name": "Sapporo Beer Museum",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "BIWAKO": {
    "guide": "lake-biwa-which-station-for-the-water",
@@ -387,7 +395,8 @@
    "place": "blue-pond",
    "url": "https://japanbystation.com/discover/#/place/blue-pond",
    "place_name": "Biei Blue Pond",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "BOOK": {
    "guide": "japan-what-to-book-before-you-go",
@@ -471,7 +480,8 @@
    "place": "kiyomizu-dera",
    "url": "https://japanbystation.com/discover/#/place/kiyomizu-dera",
    "place_name": "Kiyomizu-dera",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "CHEAPER": {
    "guide": "branded-luxury",
@@ -515,7 +525,8 @@
    "place": "nikko",
    "url": "https://japanbystation.com/discover/#/place/nikko",
    "place_name": "Nikko and Kegon Falls",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "CLIMBFUJI": {
    "guide": "climb-mt-fuji-from-tokyo-gate-hut-gear",
@@ -552,7 +563,8 @@
    "place": "kawaguchi-bike",
    "url": "https://japanbystation.com/discover/#/place/kawaguchi-bike",
    "place_name": "Lake Kawaguchi by bike (Fuji views)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "DAIMARU": {
    "guide": "daimaru-sapporo-food-hall",
@@ -568,7 +580,8 @@
    "place": "katsuoji",
    "url": "https://japanbystation.com/discover/#/place/katsuoji",
    "place_name": "Katsuo-ji",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "DASHIMAKI": {
    "guide": "nishiki-market-kyoto-hours-what-to-eat",
@@ -633,7 +646,8 @@
    "place": "abashiri-aurora",
    "url": "https://japanbystation.com/discover/#/place/abashiri-aurora",
    "place_name": "Aurora Drift Ice Cruise",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "DRIVE": {
    "guide": "osaka-winter-drives-kobe-omihachiman-nara",
@@ -677,7 +691,8 @@
    "place": "enoshima",
    "url": "https://japanbystation.com/discover/#/place/enoshima",
    "place_name": "Enoshima",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ESIM": {
    "guide": "japan-esim-before-you-fly",
@@ -729,7 +744,8 @@
    "place": "umeda-sky",
    "url": "https://japanbystation.com/discover/#/place/umeda-sky",
    "place_name": "Umeda Sky Building (Kuchu Teien Observatory)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "FLYSAPPORO": {
    "guide": "tokyo-to-sapporo-plane-or-train",
@@ -797,7 +813,8 @@
    "place": "fukagawa-fudoson",
    "url": "https://japanbystation.com/discover/#/place/fukagawa-fudoson",
    "place_name": "Fukagawa Fudoson and Tomioka Hachimangu",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "FUKUOKA": {
    "guide": "fukuoka-where-to-stay-first-trip",
@@ -848,7 +865,8 @@
    "place": "gala-yuzawa",
    "url": "https://japanbystation.com/discover/#/place/gala-yuzawa",
    "place_name": "GALA Yuzawa (snow day by Shinkansen)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "GARAKU": {
    "guide": "sapporo-soup-curry-how-to-order",
@@ -913,7 +931,8 @@
    "place": "gion",
    "url": "https://japanbystation.com/discover/#/place/gion",
    "place_name": "Gion and Hanamikoji",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "GLUHWEIN": {
    "guide": "tokyo-christmas-markets-2026",
@@ -929,7 +948,8 @@
    "place": "kiyomizu-dera",
    "url": "https://japanbystation.com/discover/#/place/kiyomizu-dera",
    "place_name": "Kiyomizu-dera",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "GOLDENPAVILION": {
    "guide": "kinkakuji-from-kyoto-station",
@@ -938,7 +958,8 @@
    "place": "kinkakuji",
    "url": "https://japanbystation.com/discover/#/place/kinkakuji",
    "place_name": "Kinkaku-ji (Golden Pavilion)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "GOMASABA": {
    "guide": "fukuoka-food-beyond-tonkotsu-ramen",
@@ -996,7 +1017,8 @@
    "place": "omihachiman-boat",
    "url": "https://japanbystation.com/discover/#/place/omihachiman-boat",
    "place_name": "Omihachiman canal boat (Hachiman-bori)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HAKATA": {
    "guide": "hakata-station-which-exit",
@@ -1072,7 +1094,8 @@
    "place": "gion",
    "url": "https://japanbystation.com/discover/#/place/gion",
    "place_name": "Gion and Hanamikoji",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HANAZONO": {
    "guide": "park-hyatt-niseko-hanazono-ski-stay",
@@ -1081,7 +1104,8 @@
    "place": "park-hyatt-niseko",
    "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
    "place_name": "Park Hyatt Niseko Hanazono",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HANKYU": {
    "guide": "hakata-hankyu-iwataya-food-halls",
@@ -1111,7 +1135,8 @@
    "place": "meiji-jingu",
    "url": "https://japanbystation.com/discover/#/place/meiji-jingu",
    "place_name": "Meiji Jingu",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HARUKA": {
    "guide": "kansai-airport-to-kyoto",
@@ -1127,7 +1152,8 @@
    "place": "amanohashidate",
    "url": "https://japanbystation.com/discover/#/place/amanohashidate",
    "place_name": "Amanohashidate",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HATSUBASHO": {
    "guide": "tokyo-in-january-2027",
@@ -1157,7 +1183,8 @@
    "place": "noboribetsu-onsen",
    "url": "https://japanbystation.com/discover/#/place/noboribetsu-onsen",
    "place_name": "Noboribetsu Onsen town",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HIDA": {
    "guide": "takayama-day-trip-from-nagoya-train-or-bus",
@@ -1180,7 +1207,8 @@
    "place": "himeji-castle",
    "url": "https://japanbystation.com/discover/#/place/himeji-castle",
    "place_name": "Himeji Castle and Koko-en garden",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HIRAFU": {
    "guide": "niseko-first-ski-trip-from-new-chitose",
@@ -1189,7 +1217,8 @@
    "place": "niseko-united",
    "url": "https://japanbystation.com/discover/#/place/niseko-united",
    "place_name": "Niseko United (four ski areas)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HIRAKATA": {
    "guide": "hirakata-park-after-lunch-pass-or-pay-per-ride",
@@ -1198,7 +1227,8 @@
    "place": "hirakata-park",
    "url": "https://japanbystation.com/discover/#/place/hirakata-park",
    "place_name": "Hirakata Park",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HIRAPA": {
    "guide": "hirakata-park-after-lunch-pass-or-pay-per-ride",
@@ -1207,7 +1237,8 @@
    "place": "hirakata-park",
    "url": "https://japanbystation.com/discover/#/place/hirakata-park",
    "place_name": "Hirakata Park",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HIRODEN": {
    "guide": "hiroshima-tram-day-pass-worth-it",
@@ -1343,7 +1374,8 @@
    "place": "kawagoe",
    "url": "https://japanbystation.com/discover/#/place/kawagoe",
    "place_name": "Kawagoe Ichibangai",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HOPPETOWN": {
    "guide": "daimaru-sapporo-food-hall",
@@ -1387,7 +1419,8 @@
    "place": "sounkyo-ice",
    "url": "https://japanbystation.com/discover/#/place/sounkyo-ice",
    "place_name": "Sounkyo Ice Waterfall Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "HYOTO": {
    "guide": "lake-shikotsu-ice-festival-2027",
@@ -1396,16 +1429,16 @@
    "place": "shikotsu-ice",
    "url": "https://japanbystation.com/discover/#/place/shikotsu-ice",
    "place_name": "Lake Shikotsu Ice Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ICEBREAKER": {
    "guide": "hokkaido-winter-tours-to-book-beyond-sapporo",
    "title": "Hokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit Up",
-   "status": "place",
-   "place": "garinko",
-   "url": "https://japanbystation.com/discover/#/place/garinko",
-   "place_name": "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a list of winter tours beyond Sapporo; the garinko page passes and explains the icebreaker well, use it instead only if the Reel was about the icebreaker alone",
+   "reviewed": true
   },
   "ICEFESTIVAL": {
    "guide": "hokkaido-winter-festivals-2027",
@@ -1437,7 +1470,8 @@
    "place": "tomamu-ice",
    "url": "https://japanbystation.com/discover/#/place/tomamu-ice",
    "place_name": "Tomamu Ice Village",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "IKATSURI": {
    "guide": "hakodate-morning-market-breakfast",
@@ -1477,7 +1511,8 @@
    "place": "fushimi-inari",
    "url": "https://japanbystation.com/discover/#/place/fushimi-inari",
    "place_name": "Fushimi Inari Taisha",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ISETAN": {
    "guide": "isetan-shinjuku-food-hall-what-to-buy",
@@ -1493,7 +1528,8 @@
    "place": "asuka",
    "url": "https://japanbystation.com/discover/#/place/asuka",
    "place_name": "Asuka by bicycle (Ishibutai, the turtle stone, Asuka-dera)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ISUIEN": {
    "guide": "nara-todaiji-kasuga-isuien-walking-loop",
@@ -1502,7 +1538,8 @@
    "place": "todaiji-kasuga",
    "url": "https://japanbystation.com/discover/#/place/todaiji-kasuga",
    "place_name": "Todai-ji Great Buddha and Kasuga Taisha",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ITOKAWA": {
    "guide": "kawazu-zakura-early-cherry-blossom-february",
@@ -1511,7 +1548,8 @@
    "place": "kawazu",
    "url": "https://japanbystation.com/discover/#/place/kawazu",
    "place_name": "Kawazu Sakura Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "IWATAYA": {
    "guide": "hakata-hankyu-iwataya-food-halls",
@@ -1548,7 +1586,8 @@
    "place": "snow-monkeys",
    "url": "https://japanbystation.com/discover/#/place/snow-monkeys",
    "place_name": "Jigokudani Snow Monkey Park",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "JINGISUKAN": {
    "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
@@ -1600,7 +1639,8 @@
    "place": "kamakura",
    "url": "https://japanbystation.com/discover/#/place/kamakura",
    "place_name": "Kamakura (Great Buddha and Hasedera)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KAMOME": {
    "guide": "hakata-to-nagasaki-relay-kamome",
@@ -1626,11 +1666,10 @@
   "KAPPA": {
    "guide": "sapporo-station-to-jozankei-onsen-bus",
    "title": "Sapporo Station to Jozankei Onsen in Winter: Kappa Liner, About 1 Hour, ¥1,460 Booked Online",
-   "status": "place",
-   "place": "jozankei",
-   "url": "https://japanbystation.com/discover/#/place/jozankei",
-   "place_name": "Jozankei Onsen",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "transport guide (the Kappa Liner bus to Jozankei); the jozankei page is the onsen town",
+   "reviewed": true
   },
   "KARASUMA": {
    "guide": "kyoto-station-which-exit",
@@ -1646,7 +1685,8 @@
    "place": "todaiji-kasuga",
    "url": "https://japanbystation.com/discover/#/place/todaiji-kasuga",
    "place_name": "Todai-ji Great Buddha and Kasuga Taisha",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KAWAGOE": {
    "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
@@ -1686,7 +1726,8 @@
    "place": "kawazu",
    "url": "https://japanbystation.com/discover/#/place/kawazu",
    "place_name": "Kawazu Sakura Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KEAGE": {
    "guide": "kyoto-cherry-blossom-spots-by-station",
@@ -1702,7 +1743,8 @@
    "place": "nikko",
    "url": "https://japanbystation.com/discover/#/place/nikko",
    "place_name": "Nikko and Kegon Falls",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KEIHAN": {
    "guide": "osaka-to-kyoto-which-train",
@@ -1740,7 +1782,8 @@
    "place": "kinkakuji",
    "url": "https://japanbystation.com/discover/#/place/kinkakuji",
    "place_name": "Kinkaku-ji (Golden Pavilion)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KINKAKUJI": {
    "guide": "kinkakuji-from-kyoto-station",
@@ -1749,7 +1792,8 @@
    "place": "kinkakuji",
    "url": "https://japanbystation.com/discover/#/place/kinkakuji",
    "place_name": "Kinkaku-ji (Golden Pavilion)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KINOSAKI": {
    "guide": "kinosaki-onsen-from-osaka-winter-crab",
@@ -1758,7 +1802,8 @@
    "place": "kinosaki-onsen",
    "url": "https://japanbystation.com/discover/#/place/kinosaki-onsen",
    "place_name": "Kinosaki Onsen: six bathhouses and winter crab",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KINTETSU": {
    "guide": "nara-station-jr-or-kintetsu",
@@ -1774,7 +1819,8 @@
    "place": "kishiwada-castle",
    "url": "https://japanbystation.com/discover/#/place/kishiwada-castle",
    "place_name": "Kishiwada Castle and Danjiri Kaikan",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KITAHAMA": {
    "guide": "kitahama-sunday-breakfast-by-the-river",
@@ -1786,11 +1832,10 @@
   "KITANO": {
    "guide": "kobe-kitano-and-waterfront-in-one-day",
    "title": "Kobe Kitano and the Waterfront in One Day: Yes, If Lunch Starts by Noon (Downhill All the Way, Back in Osaka in 25 Minutes)",
-   "status": "place",
-   "place": "kobe-kitano",
-   "url": "https://japanbystation.com/discover/#/place/kobe-kitano",
-   "place_name": "Kobe Kitano and the harbour",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "one-day plan over two areas (Kitano and the waterfront); kobe-kitano is only the first",
+   "reviewed": true
   },
   "KITSUNE": {
    "guide": "osaka-dishes-visitors-never-order",
@@ -1806,7 +1851,8 @@
    "place": "kiyomizu-dera",
    "url": "https://japanbystation.com/discover/#/place/kiyomizu-dera",
    "place_name": "Kiyomizu-dera",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KIYOSUMI": {
    "guide": "kiyosumi-shirakawa-what-to-pay-for",
@@ -1823,7 +1869,8 @@
    "place": "sakai-crafts",
    "url": "https://japanbystation.com/discover/#/place/sakai-crafts",
    "place_name": "Sakai Traditional Crafts Museum (knives)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KOBEBEEF": {
    "guide": "kobe-beef-8000-yen-lunch-or-dinner",
@@ -1839,7 +1886,8 @@
    "place": "kawagoe",
    "url": "https://japanbystation.com/discover/#/place/kawagoe",
    "place_name": "Kawagoe Ichibangai",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KOIBITO": {
    "guide": "shiroi-koibito-park-winter-illumination-2026",
@@ -1848,7 +1896,8 @@
    "place": "shiroi-koibito",
    "url": "https://japanbystation.com/discover/#/place/shiroi-koibito",
    "place_name": "Shiroi Koibito Park",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KOKUSAI": {
    "guide": "naha-airport-to-kokusai-dori-yui-rail",
@@ -1864,7 +1913,8 @@
    "place": "komyo-ji",
    "url": "https://japanbystation.com/discover/#/place/komyo-ji",
    "place_name": "Komyo-ji, Nagaokakyo",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KOYASAN": {
    "guide": "koyasan-day-trip-or-temple-stay",
@@ -1873,7 +1923,8 @@
    "place": "koyasan",
    "url": "https://japanbystation.com/discover/#/place/koyasan",
    "place_name": "Koyasan (Okunoin and a temple night)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KUCHUTEIEN": {
    "guide": "umeda-sky-building-from-osaka-station",
@@ -1882,7 +1933,8 @@
    "place": "umeda-sky",
    "url": "https://japanbystation.com/discover/#/place/umeda-sky",
    "place_name": "Umeda Sky Building (Kuchu Teien Observatory)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KUKO": {
    "guide": "hakata-station-to-fukuoka-airport",
@@ -1915,7 +1967,8 @@
    "place": "wakayama-castle",
    "url": "https://japanbystation.com/discover/#/place/wakayama-castle",
    "place_name": "Wakayama Castle and Kuroshio Market tuna show",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KUSATSU": {
    "guide": "kusatsu-onsen-from-tokyo-bus-or-train",
@@ -1924,7 +1977,8 @@
    "place": "kusatsu-onsen",
    "url": "https://japanbystation.com/discover/#/place/kusatsu-onsen",
    "place_name": "Kusatsu Onsen: the Yubatake, yumomi and snow baths",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "KUSHIKATSU": {
    "guide": "shinsekai-kushikatsu-where-to-eat",
@@ -2102,7 +2156,8 @@
    "place": "meiji-jingu",
    "url": "https://japanbystation.com/discover/#/place/meiji-jingu",
    "place_name": "Meiji Jingu",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "MENTAIKO": {
    "guide": "food-near-hakata-station",
@@ -2132,7 +2187,8 @@
    "place": "minoh-falls",
    "url": "https://japanbystation.com/discover/#/place/minoh-falls",
    "place_name": "Minoh Falls",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "MITSUKOSHI": {
    "guide": "tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
@@ -2162,7 +2218,8 @@
    "place": "moiwa",
    "url": "https://japanbystation.com/discover/#/place/moiwa",
    "place_name": "Mt. Moiwa Ropeway",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "MOIWAYAMA": {
    "guide": "mount-moiwa-ropeway-night-view",
@@ -2171,7 +2228,8 @@
    "place": "moiwa",
    "url": "https://japanbystation.com/discover/#/place/moiwa",
    "place_name": "Mt. Moiwa Ropeway",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "MONJA": {
    "guide": "tsukishima-monjayaki-how-to-cook",
@@ -2214,7 +2272,8 @@
    "place": "nada-sake",
    "url": "https://japanbystation.com/discover/#/place/nada-sake",
    "place_name": "Nada sake brewery museums (Hakutsuru and Kiku-Masamune)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NAGAOKAKYO": {
    "guide": "komyo-ji-nagaokakyo-without-a-car",
@@ -2223,7 +2282,8 @@
    "place": "komyo-ji",
    "url": "https://japanbystation.com/discover/#/place/komyo-ji",
    "place_name": "Komyo-ji, Nagaokakyo",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NAGASAKI": {
    "guide": "hakata-to-nagasaki-relay-kamome",
@@ -2316,7 +2376,8 @@
    "place": "naramachi",
    "url": "https://japanbystation.com/discover/#/place/naramachi",
    "place_name": "Naramachi old merchant quarter (sake tasting and Gangoji)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NARAPARK": {
    "guide": "nara-park-from-umeda-or-namba",
@@ -2356,7 +2417,8 @@
    "place": "nijo-castle",
    "url": "https://japanbystation.com/discover/#/place/nijo-castle",
    "place_name": "Nijo Castle",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NIKKA": {
    "guide": "yoichi-whisky-distillery-from-otaru",
@@ -2411,7 +2473,8 @@
    "place": "niseko-united",
    "url": "https://japanbystation.com/discover/#/place/niseko-united",
    "place_name": "Niseko United (four ski areas)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NISEKOHOTEL": {
    "guide": "park-hyatt-niseko-hanazono-ski-stay",
@@ -2420,7 +2483,8 @@
    "place": "park-hyatt-niseko",
    "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
    "place_name": "Park Hyatt Niseko Hanazono",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NISEKOTOURS": {
    "guide": "niseko-winter-tours-and-transfers-to-book",
@@ -2446,7 +2510,8 @@
    "place": "noboribetsu-onsen",
    "url": "https://japanbystation.com/discover/#/place/noboribetsu-onsen",
    "place_name": "Noboribetsu Onsen town",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NOCAR": {
    "guide": "hokkaido-without-a-car-in-winter",
@@ -2483,7 +2548,8 @@
    "place": "cup-noodles",
    "url": "https://japanbystation.com/discover/#/place/cup-noodles",
    "place_name": "Cup Noodles Museum Osaka Ikeda",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "NOZOMI": {
    "guide": "hiroshima-day-trip-from-osaka-or-kyoto",
@@ -2562,7 +2628,8 @@
    "place": "omihachiman-boat",
    "url": "https://japanbystation.com/discover/#/place/omihachiman-boat",
    "place_name": "Omihachiman canal boat (Hachiman-bori)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "OMIYAGE": {
    "guide": "kyoto-station-depachika-gifts",
@@ -2621,8 +2688,8 @@
    "place": "osaka-castle",
    "url": "https://japanbystation.com/discover/#/place/osaka-castle",
    "place_name": "Osaka Castle",
-   "ready": false,
-   "why": "the page's guide text is not taken from this guide, check that it answers the guide's question"
+   "ready": true,
+   "reviewed": true
   },
   "OSAKANEWYEAR": {
    "guide": "new-year-in-osaka-2026-2027",
@@ -2681,7 +2748,8 @@
    "place": "otaru-aquarium",
    "url": "https://japanbystation.com/discover/#/place/otaru-aquarium",
    "place_name": "Otaru Aquarium",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "OTEMON": {
    "guide": "osaka-castle-which-side-to-stay",
@@ -2705,7 +2773,8 @@
    "place": "park-hyatt-niseko",
    "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
    "place_name": "Park Hyatt Niseko Hanazono",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "PEACE": {
    "guide": "hiroshima-peace-memorial-museum-how-long",
@@ -2721,7 +2790,8 @@
    "place": "asahiyama-zoo",
    "url": "https://japanbystation.com/discover/#/place/asahiyama-zoo",
    "place_name": "Asahiyama Zoo",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "PENGUINS": {
    "guide": "asahiyama-zoo-in-winter-from-sapporo",
@@ -2730,7 +2800,8 @@
    "place": "asahiyama-zoo",
    "url": "https://japanbystation.com/discover/#/place/asahiyama-zoo",
    "place_name": "Asahiyama Zoo",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "PHILOSOPHER": {
    "guide": "ginkakuji-philosophers-path-winter",
@@ -2760,7 +2831,8 @@
    "place": "itami-sky-park",
    "url": "https://japanbystation.com/discover/#/place/itami-sky-park",
    "place_name": "Itami Sky Park",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "PLANETS": {
    "guide": "teamlab-planets-or-borderless",
@@ -2846,7 +2918,8 @@
    "place": "rokko-night-view",
    "url": "https://japanbystation.com/discover/#/place/rokko-night-view",
    "place_name": "Mount Rokko night view (Rokko Garden Terrace)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "ROPEWAY": {
    "guide": "gora-to-lake-ashi-bus-or-ropeway",
@@ -2862,7 +2935,8 @@
    "place": "abashiri-aurora",
    "url": "https://japanbystation.com/discover/#/place/abashiri-aurora",
    "place_name": "Aurora Drift Ice Cruise",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SABAZUSHI": {
    "guide": "kyoto-local-food-obanzai-nishin-soba",
@@ -2874,11 +2948,10 @@
   "SAGANO": {
    "guide": "kyoto-station-to-arashiyama",
    "title": "Kyoto Station to Arashiyama: 11 Minutes by JR, or the Slower Way That Drops You at Tenryu-ji",
-   "status": "place",
-   "place": "arashiyama-bamboo",
-   "url": "https://japanbystation.com/discover/#/place/arashiyama-bamboo",
-   "place_name": "Arashiyama Bamboo Grove",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "transport guide (Kyoto Station to Arashiyama); arashiyama-bamboo is only the grove",
+   "reviewed": true
   },
   "SAKAE": {
    "guide": "nagoya-worth-a-night-meieki-or-sakae",
@@ -2943,7 +3016,8 @@
    "place": "beer-museum",
    "url": "https://japanbystation.com/discover/#/place/beer-museum",
    "place_name": "Sapporo Beer Museum",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SAPPOROHALFDAY": {
    "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -3008,7 +3082,8 @@
    "place": "shibuya-crossing",
    "url": "https://japanbystation.com/discover/#/place/shibuya-crossing",
    "place_name": "Shibuya Crossing",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SEIDEN": {
    "guide": "shuri-castle-2026-seiden-reopened",
@@ -3034,7 +3109,8 @@
    "place": "sensoji",
    "url": "https://japanbystation.com/discover/#/place/sensoji",
    "place_name": "Senso-ji",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SETTSUKYO": {
    "guide": "settsukyo-half-day-from-osaka",
@@ -3043,7 +3119,8 @@
    "place": "settsukyo",
    "url": "https://japanbystation.com/discover/#/place/settsukyo",
    "place_name": "Settsukyo valley",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SHIBUYA": {
    "guide": "shibuya-quiet-base-yoyogi",
@@ -3073,7 +3150,8 @@
    "place": "shibuya-sky",
    "url": "https://japanbystation.com/discover/#/place/shibuya-sky",
    "place_name": "Shibuya Sky",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SHIKOTSU": {
    "guide": "lake-shikotsu-ice-festival-2027",
@@ -3082,7 +3160,8 @@
    "place": "shikotsu-ice",
    "url": "https://japanbystation.com/discover/#/place/shikotsu-ice",
    "place_name": "Lake Shikotsu Ice Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SHINJUKU": {
    "guide": "shinjuku-which-station",
@@ -3190,7 +3269,8 @@
    "place": "koyasan",
    "url": "https://japanbystation.com/discover/#/place/koyasan",
    "place_name": "Koyasan (Okunoin and a temple night)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SHURI": {
    "guide": "shuri-castle-2026-seiden-reopened",
@@ -3265,7 +3345,8 @@
    "place": "snow-festival",
    "url": "https://japanbystation.com/discover/#/place/snow-festival",
    "place_name": "Sapporo Snow Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SNOWLIGHT": {
    "guide": "otaru-snow-light-path-2027",
@@ -3274,7 +3355,8 @@
    "place": "otaru-snow-light",
    "url": "https://japanbystation.com/discover/#/place/otaru-snow-light",
    "place_name": "Otaru Snow Light Path",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SNOWMOBILE": {
    "guide": "sapporo-snow-fun-without-skiing",
@@ -3290,7 +3372,8 @@
    "place": "snow-monkeys",
    "url": "https://japanbystation.com/discover/#/place/snow-monkeys",
    "place_name": "Jigokudani Snow Monkey Park",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SNOWPARK": {
    "guide": "sapporo-snow-fun-without-skiing",
@@ -3321,7 +3404,8 @@
    "place": "blue-pond",
    "url": "https://japanbystation.com/discover/#/place/blue-pond",
    "place_name": "Biei Blue Pond",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SOKI": {
    "guide": "okinawa-food-beyond-taco-rice",
@@ -3344,7 +3428,8 @@
    "place": "sounkyo-ice",
    "url": "https://japanbystation.com/discover/#/place/sounkyo-ice",
    "place_name": "Sounkyo Ice Waterfall Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SOUPCURRYGUIDE": {
    "guide": "sapporo-soup-curry-how-to-order",
@@ -3438,7 +3523,8 @@
    "place": "takao",
    "url": "https://japanbystation.com/discover/#/place/takao",
    "place_name": "Mount Takao",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TAKARAZUKA": {
    "guide": "takarazuka-half-day-without-a-theatre-ticket",
@@ -3447,7 +3533,8 @@
    "place": "takarazuka",
    "url": "https://japanbystation.com/discover/#/place/takarazuka",
    "place_name": "Takarazuka river town (Hanano-michi and the rooftop garden)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TAKASHIMAYA": {
    "guide": "jr-nagoya-takashimaya-food-hall",
@@ -3463,7 +3550,8 @@
    "place": "settsukyo",
    "url": "https://japanbystation.com/discover/#/place/settsukyo",
    "place_name": "Settsukyo valley",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TAKAYAMA": {
    "guide": "takayama-day-trip-from-nagoya-train-or-bus",
@@ -3479,7 +3567,8 @@
    "place": "meiji-jingu",
    "url": "https://japanbystation.com/discover/#/place/meiji-jingu",
    "place_name": "Meiji Jingu",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TAKOYAKI": {
    "guide": "food-near-namba-station",
@@ -3536,11 +3625,10 @@
   "TENMA": {
    "guide": "tenma-tenjinbashisuji-local-guide",
    "title": "Tenma & Tenjinbashisuji: Where Osaka Locals Actually Eat",
-   "status": "place",
-   "place": "tenjinbashisuji",
-   "url": "https://japanbystation.com/discover/#/place/tenjinbashisuji",
-   "place_name": "Tenjinbashisuji Shopping Street",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "area guide: where locals eat around Tenma; tenjinbashisuji is the arcade",
+   "reviewed": true
   },
   "TENNOJI": {
    "guide": "tennoji-station-which-exit",
@@ -3579,7 +3667,8 @@
    "place": "todaiji-kasuga",
    "url": "https://japanbystation.com/discover/#/place/todaiji-kasuga",
    "place_name": "Todai-ji Great Buddha and Kasuga Taisha",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TOFU": {
    "guide": "food-near-kyoto-station",
@@ -3707,7 +3796,8 @@
    "place": "tomamu-ice",
    "url": "https://japanbystation.com/discover/#/place/tomamu-ice",
    "place_name": "Tomamu Ice Village",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TORII": {
    "guide": "miyajima-at-night-last-ferry-winter",
@@ -3800,7 +3890,8 @@
    "place": "usj",
    "url": "https://japanbystation.com/discover/#/place/usj",
    "place_name": "Universal Studios Japan",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "UONOTANA": {
    "guide": "akashi-uonotana-at-2pm",
@@ -3809,7 +3900,8 @@
    "place": "akashi-uonotana",
    "url": "https://japanbystation.com/discover/#/place/akashi-uonotana",
    "place_name": "Akashi Uonotana fish market street",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "WAKAKUSA": {
    "guide": "nara-in-winter-2026-2027",
@@ -3840,7 +3932,8 @@
    "place": "wakayama-castle",
    "url": "https://japanbystation.com/discover/#/place/wakayama-castle",
    "place_name": "Wakayama Castle and Kuroshio Market tuna show",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "WARABI": {
    "guide": "uji-tea-food-beyond-matcha-ice-cream",
@@ -4000,7 +4093,8 @@
    "place": "otaru-snow-light",
    "url": "https://japanbystation.com/discover/#/place/otaru-snow-light",
    "place_name": "Otaru Snow Light Path",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "YUKIMATSURI": {
    "guide": "sapporo-snow-festival-2027",
@@ -4009,7 +4103,8 @@
    "place": "snow-festival",
    "url": "https://japanbystation.com/discover/#/place/snow-festival",
    "place_name": "Sapporo Snow Festival",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "YUKITSURI": {
    "guide": "kenrokuen-in-winter-yukitsuri-hours",

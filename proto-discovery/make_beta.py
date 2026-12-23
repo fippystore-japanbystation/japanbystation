@@ -37,6 +37,8 @@ for _f in _glob.glob(os.path.join(SRC,"pl","*.json")):
 def _nocta(h):
     h=re.sub(r'<p>\s*Prices can differ between sites, so also check <a [^>]*href="https://www\.klook\.com/(?:search|destination)[^"]*"[^>]*>.*?</a>\.?\s*</p>','',h,flags=re.S)
     h=re.sub(r';?\s*<a [^>]*href="https://www\.booking\.com/searchresults[^"]*"[^>]*>[^<]*[→↗]\s*</a>','',h)
+    # run 6: a whole call-to-action sentence built on an untracked booking.com search link ("You can <a>find an onsen night…</a> and compare it with your Kyoto dates.") goes the same way
+    h=re.sub(r'\s*You can <a [^>]*href="https://www\.booking\.com/searchresults[^"]*"[^>]*>[^<]*</a>[^.<]*\.','',h)
     h=re.sub(r'<p>\s*</p>','',h); h=re.sub(r'(\w)\s*</li>',r'\1.</li>',h) if False else h
     return h
 def _walk(o):
