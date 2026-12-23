@@ -66,7 +66,7 @@ def shell(title, desc, path, body, index=True, ld=None, img=None):
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">{meta}<link rel="canonical" href="{SITE}{path}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{SITE}{path}">{og}
 <link rel="icon" href="/icons/favicon-96.png?v=2"><style>{CSS}</style>{ldj}</head><body>
-<header class="top"><div class="topin"><a class="brand" href="{BASE}/"><span class="logo">JbS</span><span>Japan <em>by Station</em></span></a><span class="beta">Beta</span><span class="sp"></span><a class="cta" href="/discover/#/dest/hokkaido" onclick="try{{gtag('event','discover_open_app',{{from:location.pathname}})}}catch(e){{}}">Open the map</a></div></header>
+<header class="top"><div class="topin"><a class="brand" href="{BASE}/"><span class="logo">JbS</span><span>Japan <em>by Station</em></span></a><span class="sp"></span><a class="cta" href="/discover/#/dest/hokkaido" onclick="try{{gtag('event','discover_open_app',{{from:location.pathname}})}}catch(e){{}}">Open the map</a></div></header>
 <main>{body}</main><footer>Facts come from our checked guides and the official pages named on each page, with the check date. Opening hours change: confirm before you go. <a href="/">All Japan by Station guides</a> · <a href="{BASE}/">Hokkaido</a> · <a href="{BASE}/new-year-2026-27/">New Year opening 2026–27</a></footer></body></html>"""
 
 def crumb(*items): return '<div class="crumb">' + " › ".join(f'<a href="{u}">{E(n)}</a>' if u else E(n) for n, u in items) + "</div>"
@@ -196,7 +196,7 @@ write(path, shell("What's open in Hokkaido over New Year 2026–27 (28 Dec – 5
 # ---------------- region landing ----------------
 path = BASE + "/"
 top = sorted([p for p in D["places"] if indexable(p)], key=lambda p: -score(p))
-body = ('<h1>Hokkaido: places, food and day plans, checked</h1><p class="lead">' + f'{len(D["places"])} places from our {sum(1 for g in G.values() if g.get("city") == "Hokkaido")} Hokkaido guides, with hours, New Year opening and ready-made plans. This is our new map-based guide (Beta): open the map to filter by your dates, save places and plan your days.</p>'
+body = ('<h1>Hokkaido: places, food and day plans, checked</h1><p class="lead">' + f'{len(D["places"])} places from our {sum(1 for g in G.values() if g.get("city") == "Hokkaido")} Hokkaido guides, with hours, New Year opening and ready-made plans. This is our new map-based guide: open the map to filter by your dates, save places and plan your days.</p>'
     + '<div class="btns"><a class="btn pri" href="/discover/#/dest/hokkaido">Open the Hokkaido map</a><a class="btn" href="/hokkaido">All Hokkaido guides</a></div>'
     + "<h2>Cities</h2>" + "".join(f'<a class="card" href="{BASE}/{c}/"><b>{n}</b><small>{E(l)}</small></a>' for c, (n, a, l) in CITIES.items())
     + f'<h2>New Year 2026–27</h2><a class="card" href="{BASE}/new-year-2026-27/"><b>What\'s open over New Year</b><small>28 Dec – 5 Jan: checked schedules, closures and what to check</small></a>'

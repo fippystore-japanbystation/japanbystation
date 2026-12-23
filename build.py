@@ -264,7 +264,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
 _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="For first-timers") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
 _links_inner=(_LB_CSS+'<main class="lbw"><div class="lhd"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="56" height="56">'
  +'<div><h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p></div></div>'
- +_lb("/discover/","Discover Japan","Find things to do in Hokkaido, Osaka and Tokyo, save the ones you like and open our checked guides",cls="main",ext=False,ic="✨",tag="New · Beta")
+ +_lb("/discover/","Discover Japan","Not sure what to do in Japan? Browse fun activities and places to go, and save the ones you love",cls="main",ext=False,ic="✨",tag="New")
  +_lb("/shopping-guide/","Ultimate Shopping Guide in Japan","What's really worth buying in Japan: we compare the prices with other countries for you",cls="shop",ext=False,ic="🛍️",tag="Shopping · Free")  # Ling 20 Dec 13:02: shopping section, more products later
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
    # Ling 17 Dec 07:40: a place people can click straight into the Beta
@@ -2049,7 +2049,7 @@ _hp=os.path.join(OUT,"hokkaido.html")
 if os.path.exists(_hp):
     _t=open(_hp,encoding="utf-8").read()
     if "/discover/" not in _t:
-        _t=_t.replace('<a href="#tips">Small questions</a></nav>','<a href="#tips">Small questions</a></nav><a class="disc-hub" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'hokkaido-hub\',pos:\'top\'})}catch(e){}"><b>✨ New: Discover Japan (Beta)</b><span>Things to do across Hokkaido, save them and open the guides</span></a>',1)
+        _t=_t.replace('<a href="#tips">Small questions</a></nav>','<a href="#tips">Small questions</a></nav><a class="disc-hub" href="/discover/" onclick="try{gtag(\'event\',\'discover_entry\',{from:\'hokkaido-hub\',pos:\'top\'})}catch(e){}"><b>✨ New: Discover Japan</b><span>Things to do across Hokkaido, save them and open the guides</span></a>',1)
         _t=_t.replace("</head>","<style>.disc-hub{display:block;margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff;color:#1d1d1b!important;text-decoration:none!important;border:1.5px solid #e2d6c6;max-width:560px}.disc-hub b{display:block;font-size:16px}.disc-hub span{display:block;font-size:13.5px;color:#6b6257;margin-top:2px}</style></head>",1)
         open(_hp,"w",encoding="utf-8").write(_t)
 # 17 Dec 19:52 Ling approved launch: Discover Japan (Beta) integration now runs on every build.
