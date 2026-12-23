@@ -1210,6 +1210,7 @@ Update 18 Dec 09:13 (Ling: "日期和时间都不是一个特别重点… 我们
 - Tested 18 Dec in the browser: /go/klook/usj-tickets-what-to-book lands on Klook with aid, aff_pid and aff_klick_id; /go/expedia/sapporo-where-to-stay-first-trip lands on Expedia with affcid, afflid and clickref.
 
 ## WINTER FOCUS (Ling 18 Dec 12:31) — overrides SPRING + SUMMER START and the Discover next-season rule
+- ⚠️ 23 Dec ~23:50 Ling: NO MORE DATE-ONLY EVENTS in Discover; add general, evergreen places first (see "DISCOVER: GENERAL PLACES FIRST, NO DATE-ONLY EVENTS"). This overrides "winter events / New Year" below and the event ideas in the Discover task prompt.
 - Ling: the goal is affiliate income, so follow what most people search right now. Spring and summer content gets very few views.
 - Reels: all 13 a day are winter (see brain/formats.md). The spring/summer formats and the monthkw test are PAUSED, not deleted.
 - 5 unposted spring/summer Reels were moved to reels-queue.json "parked" on 18 Dec. Their media files will drop off the media branch at the next add-reel; re-encode if they are ever re-added.
