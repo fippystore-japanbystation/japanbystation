@@ -85,6 +85,11 @@ XT = {
  "toyosu-market": "Watch Tokyo's Tuna Auction from Above", "hamarikyu": "Drink Matcha on a Pond That Rises with the Tide",
  "spa-laqua": "Soak in a Hot Spring Under Tokyo Dome City", "sunshine-aquarium": "Watch Penguins Swim Over Your Head on a Rooftop",
  "susukino-food-night": "Eat Your Way Through Susukino's Tiny Izakaya with a Local",
+ "kobe-port-tower": "See Kobe Harbour from a Rooftop Deck Until 23:00", "kobe-lunar-new-year": "Watch Dragon Dances in Kobe's Chinatown at Lunar New Year",
+ "legoland-osaka": "Build and Ride in an Indoor LEGO World", "namba-yasaka": "Stand Under a Giant Lion's Head in Namba",
+ "kappabashi": "Shop for Chef's Knives and Plastic Food on Kappabashi", "cupnoodles-yokohama": "Design Your Own Cup Noodles in Yokohama",
+ "ashikaga-lights": "Walk Through Five Million Lights at Ashikaga Flower Park", "edo-tokyo-open-air": "Walk into Old Tokyo Houses at an Open-Air Museum",
+ "chikaho": "Walk Sapporo Station to Odori Under the Snow",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -165,8 +170,18 @@ FIX = {
  "hamarikyu": dict(walk="About 7 min from Shiodome Station"),
  "spa-laqua": dict(walk="About 1 min from Korakuen Station"),
  "sunshine-aquarium": dict(walk="About 5 min from Higashi-ikebukuro Exits 6–7"),
+ "kobe-port-tower": dict(walk="About 13 min from Nankinmachi; about 14 min along the harbour to JR Kobe Station"),
+ "legoland-osaka": dict(walk="About 5 min from Osakako Station (Chuo Line)"),
+ "namba-yasaka": dict(walk="About 6 min from Namba Station"),
+ "kappabashi": dict(walk="About 5 min from Tawaramachi (Ginza line)"),
+ "cupnoodles-yokohama": dict(walk="About 8 min from Minatomirai or Bashamichi; 12 min from Sakuragicho"),
+ "ashikaga-lights": dict(walk="3 min from JR Ashikaga Flower Park Station"),
+ "edo-tokyo-open-air": dict(walk="About 5 min from the Koganei Koen-Nishiguchi bus stop"),
+ "chikaho": dict(walk="Starts at Sapporo Station (South exit side); about 10 min to Odori"),
+ "meiji-jingu": dict(walk="1 min from JR Harajuku or Meiji-jingumae to the entrance, then at least 10 min to the main shrine"),
+ "shinjuku-gyoen": dict(walk="Shinjuku Gate: about 5 min from Shinjuku-sanchome Exit E5, 10 min from Shinjuku Station South Exit"),
 }
-ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
+ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
 def apply(places):
     for p in places:
