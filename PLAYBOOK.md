@@ -1814,3 +1814,11 @@ FIXED: nothing (report-only).
 STILL OPEN: S1–S9 for the next audit run that is allowed to edit (S1, S2, S5 are one-line fixes); L1–L10 above.
 ROTATION POINTER: next id = owakudani (Tokyo, index 40 of 598).
 TOTALS SO FAR: audited 40 / 598 · passing all 9 checks 0 · with a booking box 20 of the 40 audited (whole data: 198 of 598 pages, 144 of 281 things-to-do) · with enough info (check 1) 7 of 40.
+
+## FACEBOOK: 5 POSTS A DAY + NEW BIO (Ling 23 Dec 21:15: "A is good. 其他你试试看。一天5条就好吧")
+- Why: 34 followers; with ~13 Reels + 3 photo posts a day about half the Reels got 0–3 plays, photo posts 0–1 views, 1 link click in 22 posts.
+- n8n YK10HTWzrsIIs2eJ, live version 83b73f09 (23 Dec 21:18, staticData kept: posted 249, fbPosted 89): FB photo-post slots ["11:10","13:20","19:10"] → ["13:20"] (1 a day); FB Reel cross-post capped at 4 a day in the Run node's last return (S.fbReelDay {d,n}): Reels with format vs / wrongway / food / instead3 / list always go while n < 4; any other format only at a pace of one per 6 h (n < floor(MYT hour / 6)). Instagram posting is unchanged (all slots).
+- Guides producer: FB photo posts now go out 1 a day, so make fewer new ones (2–3 a week is enough; the queue already holds weeks) and make each one a Discover place: title image + 3–5 real photos, the place's link = its Discover page, last line "More things to do: japanbystation.com/discover/".
+- Page (done in the built-in browser 23 Dec 21:16): bio = "Skip the hours of research. Discover Japan + our free Shopping Guide 👉 japanbystation.com/links"; websites = /discover/ + /shopping-guide/.
+- Still to try (main chat): pin 2 posts (Discover intro, free Shopping Guide), fill Featured, new cover image with "Discover Japan · Free Shopping Guide". Group answers as the Page: only after Ling OKs the first wording.
+- Judge on 30 Dec: plays per Reel (median, share with < 5 plays), photo-post views, followers, link clicks; say plainly if 5 a day is not better than 15.
