@@ -1,0 +1,173 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.05,
+ "sharp_fit": true,
+ "slug": "kushikatsu-dont-dip-twice",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "SHINSEKAI",
+ "guide": "shinsekai-kushikatsu-where-to-eat",
+ "music": "m_japansnacks.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "First <thing> in <city>? Don't do this (wrongway hybrid: B-roll + code-drawn cutaway)",
+ "opening_clip": "pexels:37606282 walking into Shinsekai towards Tsutenkaku (moving, daytime)",
+ "emph": [
+  "once",
+  "never",
+  "150",
+  "3"
+ ],
+ "pronounce": [
+  "kushikatsu",
+  "Shinsekai",
+  "Osaka"
+ ],
+ "promise": "Sample hybrid Reel for Ling 23 Dec 17:32. Facts from shinsekai-kushikatsu-where-to-eat: shared sauce pot, dip once before the first bite and never again, a second dip puts your bite in everyone's sauce, use the free raw cabbage as a spoon; Daruma most skewers ¥143–154 (menu Oct 2026), our three counters are cash only. DM: SHINSEKAI = the 3 counters we'd pick.",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "First kushikatsu in Osaka?",
+   "Don't do this"
+  ],
+  "short": "Kushikatsu in Osaka?|Don't do this"
+ },
+ "cover": {
+  "title": "Kushikatsu in Osaka?|[Don't do this]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "kk_skewers.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kk_shin_a.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "First kushikatsu in Osaka? Don't do this.",
+     "First kushikatsu in Osaka? Don't do this."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kk_skewers.jpg"
+    ],
+    [
+     "kk_sign.jpg"
+    ],
+    [
+     "kk_cutS.mp4"
+    ],
+    [
+     "kk_cutA.mp4"
+    ],
+    [
+     "kk_cutB.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Kushikatsu is fried food on a stick: meat, seafood or vegetables.",
+     "Kushikatsu = fried food on a stick"
+    ],
+    [
+     "The sauce on the counter is shared by everyone.",
+     "The sauce is shared by everyone."
+    ],
+    [
+     "So dip once, before your first bite.",
+     "Dip once, before your first bite."
+    ],
+    [
+     "After you take a bite,",
+     "After a bite,"
+    ],
+    [
+     "never dip again. Your mouth touched it.",
+     "never dip again. Your mouth touched it."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Dip once only",
+    "small": "The sauce is shared"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kk_cutC1.mp4"
+    ],
+    [
+     "kk_cutC2.mp4"
+    ],
+    [
+     "kk_hand.jpg"
+    ],
+    [
+     "kk_plate.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Want more sauce? Use the cabbage. It's free.",
+     "More sauce? Use the cabbage. It's free."
+    ],
+    [
+     "Scoop the sauce with a fresh leaf, and pour it on.",
+     "Scoop with a fresh leaf. Pour it on."
+    ],
+    [
+     "Most skewers cost about 150 yen. Bring cash.",
+     "Most skewers ~¥150. Bring cash."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "More sauce? Cabbage",
+    "small": "Free at the counter"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kk_shin_b.mp4",
+     0.3
+    ],
+    [
+     "kk_shin_c.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for the 3 counters we'd pick in Shinsekai.",
+     "Comment DM for the 3 counters we'd pick in Shinsekai."
+    ]
+   ]
+  }
+ ],
+ "caption": "First kushikatsu in Osaka? Don't do this 🍢\nFirst time in Japan\n\n1️⃣ Dip once only\nKushikatsu is fried food on a stick. Where the sauce sits in one shared pot on the counter, you dip each skewer once, before your first bite, and never again: a second dip puts your bite in everyone's sauce.\n\n2️⃣ More sauce? Use the cabbage\nThe raw cabbage is free. Scoop sauce with a fresh leaf and pour it on your skewer. At the oldest counter in Shinsekai most skewers are about ¥150, and the counters we like are cash only.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the 3 counters we'd pick in Shinsekai, with hours and closing days.\n\n🎥📷 Video and photos: Pexels. Animation: Japan by Station.\n\n#Osaka #Kushikatsu #Shinsekai #JapanTravel #OsakaFood",
+ "cutaway": "reel/cutaway_kushikatsu.py --plain: cutS --seg 2.5 4.7 2.37 · cutA --seg 4.7 8.0 2.37 · cutB --pw 0:8.3,0.4:9.0,0.4:9.8,0.75:10.6,2.37:12.4 · cutC1 --seg 12.6 14.3 2.06 · cutC2 --seg 14.3 17.0 2.06 (slot lengths from work/<slug>/timing.json)"
+}

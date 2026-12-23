@@ -223,7 +223,7 @@ def scene(c, t):
             if 0 < p < 1:
                 c.set_source_rgba(0.26, 0.13, 0.08, 1 - p); c.arc(350 + vx * p, 1470 + vy * p + 520 * p * p, 13 * (1 - 0.4 * p), 0, 2 * math.pi); c.fill()
     if 13.0 <= t < 13.8:
-        p = seg(t, 13.0, 13.8); c.set_source_rgba(*GREEN, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(W / 2, 520, 260 + 320 * ease(p), 0, 2 * math.pi); c.stroke()
+        p = seg(t, 13.0, 13.8); c.set_source_rgba(*GREEN, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(W / 2, 660 if PLAIN else 520, 260 + 320 * ease(p), 0, 2 * math.pi); c.stroke()
 
     # ---- words ----
     def stamp(word, col, t0, y):
@@ -256,27 +256,42 @@ def scene(c, t):
     card(["Dip it once,", "before your first bite."], 4.9, 7.2, 560, "STEP 1", GREEN)
     card(["Now take a bite."], 7.4, 9.7, 560, "STEP 2", GREEN)
     if 10.6 <= t < 12.6:
-        stamp("DON'T", RED, 10.6, 520); card(["Never dip again.", "Your mouth touched it."], 11.0, 12.6, 830)
+        stamp("DON'T", RED, 10.6, 660 if PLAIN else 520); card(["Never dip again.", "Your mouth touched it."], 11.0, 12.6, 830)
     if t >= 13.0:
-        stamp("DO THIS", GREEN, 13.0, 520)
+        stamp("DO THIS", GREEN, 13.0, 660 if PLAIN else 520)
         card(["Need more sauce?"], 13.4, 14.9, 1790); card(["Scoop it with cabbage.", "Pour it on."], 15.0, 99, 1800)
 
 def finish(c):
     c.save(); c.scale(2, 2); c.set_source_surface(_GRAIN[0], 0, 0); c.get_source().set_filter(cairo.FILTER_NEAREST); c.paint(); c.restore()
 
-def main():
-    out = sys.argv[1] if len(sys.argv) > 1 else "cutaway.mp4"
+def render(out, tmap, dur):
+    """Encode `dur` seconds; tmap(local_t) gives the scene time."""
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
-    if "--stills" in sys.argv:
-        for i, t in enumerate([1.5, 3.6, 6.2, 9.2, 11.6, 14.2, 15.2, 17.0]):
-            scene(c, t); finish(c); surf.write_to_png(f"/tmp/cut_{i}.png")
-        return
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", out + ".tmp.mp4"], stdin=subprocess.PIPE)
-    for f in range(int(DUR * FPS)):
-        scene(c, f / FPS); finish(c); surf.flush(); ff.stdin.write(bytes(surf.get_data()))
+    for f in range(int(round(dur * FPS))):
+        scene(c, tmap(f / FPS)); finish(c); surf.flush(); ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close()
     if ff.wait() == 0:
         import os; os.replace(out + ".tmp.mp4", out)
+
+def main():
+    if "--seg" in sys.argv:   # --seg t0 t1 dur out.mp4 : one beat of the scene, stretched to a Reel slot (use with --plain)
+        i = sys.argv.index("--seg"); t0, t1, dur = map(float, sys.argv[i + 1:i + 4]); out = sys.argv[i + 4]
+        return render(out, lambda x: t0 + (t1 - t0) * min(1.0, x / dur), dur + 0.25)
+    if "--pw" in sys.argv:    # --pw "0:8.3,0.4:9.0,0.4:9.8,0.75:10.6,2.37:12.4" out.mp4 : piecewise local->scene time (jump = repeated local time)
+        i = sys.argv.index("--pw"); pts = [tuple(map(float, x.split(":"))) for x in sys.argv[i + 1].split(",")]; out = sys.argv[i + 2]
+        def tm(x):
+            for (l0, t0), (l1, t1) in zip(pts, pts[1:]):
+                if l1 > l0 and l0 <= x <= l1: return t0 + (t1 - t0) * (x - l0) / (l1 - l0)
+            return pts[-1][1]
+        return render(out, tm, pts[-1][0] + 0.25)
+    out = sys.argv[1] if len(sys.argv) > 1 else "cutaway.mp4"
+    if "--stills" in sys.argv:
+        surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+        for i, t in enumerate([1.5, 3.6, 6.2, 9.2, 11.6, 14.2, 15.2, 17.0]):
+            scene(c, t); finish(c); surf.write_to_png(f"/tmp/cut_{i}.png")
+        return
+    render(out, lambda x: x, DUR)
 
 main()
