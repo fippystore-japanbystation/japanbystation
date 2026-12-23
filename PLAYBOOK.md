@@ -1952,7 +1952,7 @@ STILL OPEN: S3, S4, S7, S8, S12, S14–S16, S19, S21–S28 and L2–L5, L8–L21
 ROTATION POINTER: next id = ramen-hayashi-shibuya (Tokyo index 120 of 205; 616 places in data.json order, Tokyo → Osaka → Hokkaido → Kyoto).
 TOTALS SO FAR: audited 120 / 616 · passing all 9 checks 7 (runs 2–3; run 1's 40 need a re-score on the next lap) · with a booking box 80 of the 120 audited · with enough info (check 1) 47 of 120. For comparison the sprint's own 10-letter checker (tools/phase1_status.json, 01:45) counts 221 of 616 passing; its letters do not test L18, S24–S27.
 
-### 24 Dec 2026, 04:51–05:35 MYT — run 4, REPORT-ONLY (Phase 1 sprint run 6 committed at 04:43 / 04:46, 5–8 min before this run's check; nothing changed, nothing deployed)
+### 24 Dec 2026, 04:51–05:05 MYT — run 4, REPORT-ONLY (Phase 1 sprint run 6 committed at 04:43 / 04:46, 5–8 min before this run's check; nothing changed, nothing deployed)
 Live = local build: app.js?v=43, app.css?v=32, data.json?v=33. GA/Clarity reached: 0 requests finished in all 5 visitors + the recon load (2 aborted each). No page errors, no horizontal scroll at 390 or 1440.
 TIMING (4th report-only run in a row; the audit has not been able to fix anything since it started): the sprint commits at about :43–:46 and the audit's check runs at :50. Recommendation unchanged: move the audit to about :05–:10, or let it fix once the other run's commit is pushed and deployed. Ling was messaged about this in this run.
 VISITORS (live site):
