@@ -1104,3 +1104,8 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - Causes (confounded, all 5 afternoon Reels share them): rushed OLDCAPS remakes with generic Pexels footage (original clips gone), not the place itself; topic mix away from Hokkaido practical (today's 2 best = miso ramen 2,190 and Niseko bus 1,666, both Hokkaido practical, made before the remake); 4 shopping posts + 2 posts Ling deleted in the morning; generic DM endings ("our full Tokyo day trips guide") instead of a concrete thing.
 - Pop captions alone can't be judged yet: every new-caption Reel also had stock footage.
 - Action 22:40: queue reordered, Hokkaido practical first (Asahikawa train/bus, snow-monkey rules, ice fishing), Fuji/Kinosaki/gifts/food halls later and apart.
+
+### DAILY REPORT 23 Dec 08:40 MYT (22 Dec posts)
+- IG 883 followers (857 at 22 Dec 20:15). Reels 22 Dec: "Packed vs worth it: Osaka" **7,577 views / 13.0 s / 332 saves / 121 shares / 15 comments at 13 h** (best since "3 things changed"); Tokyo vs 1,949 / 9.9 s / 53 saves; snow monkeys 3 mistakes 1,379 / 11.3 s; ice fishing 1,432 / 20 shares; lamb alternatives 1,363 / 29 saves; Ginza roof garden 1,362 / 42 saves; Nishiki 1,263; Fuji pick-up 628; icebreaker 615; night view 508 (9 h); passport theatre 275; 1,599 kinetic 253 / 4.8 s; Tokyo Station gifts 236.
+- DMs (unique, MYT): 16–22 Dec 19, 33, 19, 18, 18, 11, 11; 23 Dec already 11 by 08:40 (LOCAL 5 + 22 Dec LOCAL 3 + NIGHTWALKS 2 = 10 from the two vs Reels).
+- Note: Ling changed the vs wording to A/D at 22 Dec 21:32, before these numbers were in; the "Packed" Reels are the baseline.
