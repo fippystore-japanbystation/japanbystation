@@ -80,6 +80,11 @@ XT = {
  "kanda-myojin": "Pray for a Good Year, Then Warm Up with Hot Amazake", "harry-potter-studio": "Walk Down Diagon Alley at the Harry Potter Studio Tour",
  "hokusai-museum": "See the Great Wave Artist's Work in His Home Town", "shibamata": "See a Temple Covered in Wood Carvings in Old Tokyo",
  "moerenuma": "Sled Down a Park That Is One Big Sculpture",
+ "kobe-animal-kingdom": "Walk Under Free-Flying Birds at Kobe Animal Kingdom", "engyoji": "Ride a Ropeway Up to The Last Samurai's Mountain Temple",
+ "osaka-science-museum": "Lie Back Under a Giant Planetarium Dome", "daisen-kofun": "Look Down on Japan's Largest Ancient Tomb, Then Walk Round It",
+ "toyosu-market": "Watch Tokyo's Tuna Auction from Above", "hamarikyu": "Drink Matcha on a Pond That Rises with the Tide",
+ "spa-laqua": "Soak in a Hot Spring Under Tokyo Dome City", "sunshine-aquarium": "Watch Penguins Swim Over Your Head on a Rooftop",
+ "susukino-food-night": "Eat Your Way Through Susukino's Tiny Izakaya with a Local",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -152,6 +157,14 @@ FIX = {
  "harry-potter-studio": dict(walk="Next to Toshimaen Station (Seibu / Toei Oedo line)"),
  "hokusai-museum": dict(walk="About 5 min from Ryogoku (Oedo Line), 9 min from JR Ryogoku"),
  "shibamata": dict(walk="About 3 min from Keisei Shibamata Station"),
+ "kobe-animal-kingdom": dict(walk="A very short walk from Keisan Kagaku Center Station (Port Liner)"),
+ "engyoji": dict(walk="About 20 min each way from the temple entrance to Maniden"),
+ "osaka-science-museum": dict(walk="About 7 min from Higobashi, 5 min from Watanabebashi"),
+ "daisen-kofun": dict(walk="Tomb about 10 min from JR Mozu; City Hall about 5 min from Sakai-Higashi"),
+ "toyosu-market": dict(walk="About 3 min from Shijo-mae Station (Yurikamome)"),
+ "hamarikyu": dict(walk="About 7 min from Shiodome Station"),
+ "spa-laqua": dict(walk="About 1 min from Korakuen Station"),
+ "sunshine-aquarium": dict(walk="About 5 min from Higashi-ikebukuro Exits 6–7"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}

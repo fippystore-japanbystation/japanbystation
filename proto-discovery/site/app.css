@@ -420,3 +420,9 @@ details.gblk[open]>summary::after{content:"\2212"}
 .phero2.short{height:auto;min-height:190px;padding-top:64px}
 .phero2.short>.noimg{display:flex;align-items:flex-start;justify-content:flex-end;padding:20px 72px 0 0;box-sizing:border-box}
 .phero2.short>.noimg svg{display:none}
+/* Place page order (Ling 23 Dec 20:39/20:46): slot 2 shopping card + slot 3 full guide button + shopping line */
+.shopcard{background:#F1F6FB;border:1px solid #CFDDEB;border-radius:16px;padding:14px 16px;margin:16px 0}.shopcard .th{font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#1F4E79;margin-bottom:6px}
+.shopcard p{margin:0 0 10px;font-size:15px;line-height:1.5}.shopcard .bk{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1.5px solid #CFDDEB;border-radius:12px;padding:11px 14px;color:#1d1b18;text-decoration:none}.shopcard .bk b{font-size:15px}.shopcard .bk span{color:#1F4E79;display:flex}
+.slot3{margin:18px 0 8px}.fullbtn{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#221d19;color:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;font-size:15.5px;line-height:1.35}.fullbtn b{font-weight:700}.fullbtn svg{flex:none}.fullbtn:hover{background:#C8102E}
+.shopline{margin:12px 2px 0;font-size:14.5px;color:#2f3640;line-height:1.5}.shopline a{color:#1F4E79;font-weight:600}
+@media(max-width:899px){.fullbtn{width:100%;box-sizing:border-box}}

@@ -167,10 +167,12 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "aqua-liner": ("osaka-amazing-pass-worth-it", "~h-plan", "-"), "hankyu-valentine": ("osaka-in-february-2027", "~h-dates", "-"),
        "onuma-snow-ice": ("hokkaido-winter-festivals-2027", "~h-far", "-"),
        # 23 Dec, sixth sprint run
-       "hozenji-yokocho": ("namba-station-exit-for-dotonbori", "!h-do", "-"), "kahaku": ("tokyo-with-kids-winter-indoor-days", "!h-ueno", "-"), "kanda-myojin": ("tokyo-in-january-2027", "!h-eat", "-")}
+       "hozenji-yokocho": ("namba-station-exit-for-dotonbori", "!h-do", "-"), "kahaku": ("tokyo-with-kids-winter-indoor-days", "!h-ueno", "-"), "kanda-myojin": ("tokyo-in-january-2027", "!h-eat", "-"),
+       # 23 Dec, seventh sprint run
+       "susukino-food-night": ("sapporo-winter-evenings-to-book", "h-su", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
-            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie", "tempozan-wheel", "kids-plaza-osaka", "osaka-history-museum", "harry-potter-studio", "hokusai-museum", "shibamata", "moerenuma"}  # 23 Dec: its guide section is a what-is-open table
+            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie", "tempozan-wheel", "kids-plaza-osaka", "osaka-history-museum", "harry-potter-studio", "hokusai-museum", "shibamata", "moerenuma", "kobe-animal-kingdom", "engyoji", "osaka-science-museum", "daisen-kofun", "toyosu-market", "hamarikyu", "spa-laqua", "sunshine-aquarium"}  # 23 Dec: its guide section is a what-is-open table
 def build(p):
     if p["id"] in SUM_ONLY: return None
     if p["id"] in OVR:
