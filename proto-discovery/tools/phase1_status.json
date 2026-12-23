@@ -417,12 +417,7 @@
 "fail": ""
 },
 "curb-market": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "curry-ya-bon-go-t-newoman-shinjuku": {
 "fail": "a",
@@ -536,12 +531,7 @@
 "fail": ""
 },
 "domyoji-plum": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "donburi-yokocho": {
 "fail": ""
@@ -990,12 +980,7 @@
 }
 },
 "hari-kuyo": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "hariju-grill-namba": {
 "fail": "a",
@@ -1097,13 +1082,7 @@
 }
 },
 "hotel-nord-otaru": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "hozenji-yokocho": {
 "fail": ""
@@ -2372,13 +2351,7 @@
 "fail": ""
 },
 "omo5-otaru": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "omofu-roastery-cafe-kyoto-station": {
 "fail": "a",
@@ -2392,12 +2365,7 @@
 "fail": ""
 },
 "onuma-snow-ice": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "oretachi-no-curry-ya-namba": {
 "fail": "a",
@@ -3565,12 +3533,7 @@
 }
 },
 "tsurun-rink": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "tsurutontan-shinjuku-shinjuku": {
 "fail": "a",

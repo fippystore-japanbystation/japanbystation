@@ -411,5 +411,25 @@
   "hours": "Amanoya's tea room opens at 10:00 and closes early",
   "watch": "Amanoya opens at 10:00 and closes early, so it's a morning or afternoon stop.",
   "src": "tokyo-in-january-2027"
+ },
+ "omo5-otaru": {
+  "tt": "About 7–9 minutes' walk from JR Otaru Station with luggage",
+  "hl": [
+   "In the former Otaru Chamber of Commerce building",
+   "About 3 minutes from the canal",
+   "Step out to the gas lamps after the day-trippers leave"
+  ],
+  "src": "otaru-from-sapporo-half-day-or-overnight",
+  "watch": "It's about 7–9 minutes' walk from the station with luggage."
+ },
+ "hotel-nord-otaru": {
+  "tt": "About 7–9 minutes' walk from JR Otaru Station with luggage",
+  "hl": [
+   "About a minute from the canal",
+   "For the canal at night and at dawn",
+   "7–9 minutes' walk from the station with luggage"
+  ],
+  "src": "otaru-from-sapporo-half-day-or-overnight",
+  "watch": "It's about 7–9 minutes' walk from the station with luggage."
  }
 }
