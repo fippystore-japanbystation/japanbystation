@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>999 Sunglasses, Wallets &amp; Travel Gear Cheaper in Japan</title>
+<title>999 Travel Gear &amp; Accessories Cheaper in Japan</title>
 <link rel="icon" type="image/png" href="img/favicon.png">
-<meta name="description" content="999 sunglasses, wallets and travel pieces cost less in Japan than in the US: sunglasses, wallets, bags, luggage, backpacks and shoes, with official prices, model codes and Tokyo and Osaka stores. Get 40 free.">
+<meta name="description" content="999 pieces of travel gear and accessories cost less in Japan than in the US: luggage, backpacks, bags, shoes, jackets, wallets and sunglasses, with official prices, model codes and Tokyo and Osaka stores. Get 40 free.">
 <meta name="claude:search" content="A sales page for a Japan travel shopping guide that lists sunglasses, wallets and travel gear costing less in Japan than in the US: sunglasses, wallets, bags, luggage, backpacks and shoes. It shows tap-to-flip price cards, side-by-side Japan and US prices, the tax refund on top, savings by category and the buys that are not cheaper, over a photo of a traveller with a red suitcase at Tokyo Station. It offers a free 40-piece PDF and the full 999-piece edition, like a product landing page.">
 <link rel="canonical" href="https://japanbystation.com/shopping-guide/travel-gear-accessories/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Japan by Station">
-<meta property="og:title" content="999 Sunglasses, Wallets &amp; Travel Gear Cheaper in Japan">
-<meta property="og:description" content="999 sunglasses, wallets and travel pieces cost less in Japan than in the US. Start with 40, free.">
+<meta property="og:title" content="999 Travel Gear &amp; Accessories Cheaper in Japan">
+<meta property="og:description" content="999 pieces of travel gear and accessories cost less in Japan than in the US. Start with 40, free.">
 <meta property="og:url" content="https://japanbystation.com/shopping-guide/travel-gear-accessories/">
 <meta property="og:image" content="https://japanbystation.com/shopping-guide/travel-gear-accessories/img/full-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,6 +64,10 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .hero .wrap{min-height:min(88vh,760px);display:flex;flex-direction:column;justify-content:flex-end;padding-block:72px 52px}
 .hero>img{object-position:62% 60%;opacity:.75}
 .hero h1{font-size:clamp(44px,7.2vw,84px);max-width:15ch}
+.hero .pts{list-style:none;margin:10px 0 0;padding:0;max-width:34em;font-size:clamp(17px,2vw,19px);line-height:1.45}
+.hero .pts li{position:relative;padding:5px 0 5px 26px}
+.hero .pts li::before{content:"";position:absolute;left:4px;top:.82em;width:9px;height:9px;border-radius:50%;background:#F2643D}
+.hero .pts b{font-weight:600}
 .duel{display:grid;gap:22px;margin-top:30px}
 .item{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 92px;gap:16px;align-items:center}
 .item .nm b{display:block;font-size:16px;line-height:1.25}
@@ -260,8 +264,15 @@ footer p{margin:0 0 8px}
 <header class="photo hero" id="top">
 <img src="img/tokyo-station.jpg" alt="A traveller pulling a red suitcase along a platform at Tokyo Station">
 <div class="wrap">
-<h1>We filtered thousands of pieces. These 999 sunglasses, wallets and travel gear cost less in Japan.</h1>
-<p class="sub">148 pairs of sunglasses, 133 wallets and small leather goods, plus bags, luggage, backpacks, shoes and jackets, from 78 brands. Each one has its model code, the store in Tokyo or Osaka, both prices and how much you save. Start with 40 of them, free.</p>
+<h1>We filtered thousands of pieces. These 999 travel gear and accessories cost less in Japan.</h1>
+<p class="sub">What's in the list:</p>
+<ul class="pts">
+<li><b>Travel gear:</b> luggage, backpacks, travel bags, shoes and jackets</li>
+<li><b>Accessories:</b> wallets, card cases, small leather goods and sunglasses</li>
+<li><b>78 brands</b>, 18 categories</li>
+<li><b>For every piece:</b> model code, the Tokyo or Osaka store, both prices and your saving</li>
+</ul>
+<p class="sub">Start with 40 of them, free.</p>
 <div class="btns"><a class="btn red" href="#free">Get the free guide</a><a class="btn line" href="#low">See pieces under $500</a></div>
 </div>
 </header>
@@ -337,7 +348,7 @@ footer p{margin:0 0 8px}
 
 <section class="band brands"><div class="wrap">
 <h2>Not everything is cheaper</h2>
-<p class="sub">Some sunglasses, gear and gadgets cost the same or more in Japan. That's why we check piece by piece.</p>
+<p class="sub">Some gear, accessories and gadgets cost the same or more in Japan. That's why we check piece by piece.</p>
 <div class="div" id="brands"></div>
 <div class="key"><span><i style="background:var(--green)"></i>Cheaper in Japan (typical piece we list)</span><span><i style="background:var(--red)"></i>More expensive in Japan (pieces we compared)</span></div>
 <div class="nots">
@@ -351,8 +362,8 @@ footer p{margin:0 0 8px}
 <div class="chips" id="chips" role="group" aria-label="Pick a piece"></div>
 <div class="tbox" aria-live="polite">
 <div class="tsave"><small id="tname"></small><strong id="tamt"></strong><span>saved, about <b id="tyen"></b></span></div>
-<div class="trow"><div class="th"><b id="tsushi"></b> omakase dinners</div><div class="ticons" id="isushi"></div><p>At ¥20,000 a person. Tokyo omakase usually costs ¥10,000 to ¥30,000.</p></div>
-<div class="trow"><div class="th"><b id="ttrain"></b> one-way bullet-train rides, Tokyo to Kyoto</div><div class="ticons" id="itrain"></div><p>About ¥14,500 each way, reserved seat.</p></div>
+<div class="trow"><div class="th"><b id="tsushi"></b> <span id="lsushi">omakase dinners</span></div><div class="ticons" id="isushi"></div><p id="psushi">At ¥20,000 a person. Tokyo omakase usually costs ¥10,000 to ¥30,000.</p></div>
+<div class="trow" id="rtrain"><div class="th"><b id="ttrain"></b> one-way bullet-train rides, Tokyo to Kyoto</div><div class="ticons" id="itrain"></div><p>About ¥14,500 each way, reserved seat.</p></div>
 </div>
 <div class="btns"><a class="btn red" href="#free">Get the free guide</a></div>
 </div></section>
@@ -360,9 +371,9 @@ footer p{margin:0 0 8px}
 <section class="band offer" id="free"><div class="wrap og">
 <div>
 <span class="tag">Free PDF</span>
-<h2>40 Sunglasses, Wallets &amp; Travel Gear Cheaper in Japan</h2>
+<h2>40 Travel Gear &amp; Accessories Cheaper in Japan</h2>
 <ul class="ticks">
-<li>40 pieces from 20 brands: sunglasses, wallets, totes, crossbody bags, luggage, backpacks, shoes and down jackets</li>
+<li>40 pieces from 20 brands: luggage, backpacks, totes, crossbody bags, shoes, down jackets, wallets and sunglasses</li>
 <li>From Oliver Peoples and JINS to Gucci and Snow Peak</li>
 <li>Japan price, US price and your saving</li>
 <li>Model codes and links to both listings</li>
@@ -370,14 +381,14 @@ footer p{margin:0 0 8px}
 <div class="btns"><a class="btn red" href="40-Sunglasses-Wallets-Travel-Gear-Cheaper-in-Japan-Free-Guide.pdf" download data-cta="free">Send me the free guide</a></div>
 <p class="note">Free, no email needed. Tap the button and the PDF is yours.</p>
 </div>
-<div class="shots"><img src="img/free-cover.jpg" alt="Cover of the free guide, 40 Sunglasses, Wallets and Travel Gear Cheaper in Japan" loading="lazy"><img src="img/free-page.jpg" alt="A page of the free guide showing Japan price, US price and saving for each piece" loading="lazy"></div>
+<div class="shots"><img src="img/free-cover.jpg" alt="Cover of the free 40-piece guide" loading="lazy"><img src="img/free-page.jpg" alt="A page of the free guide showing Japan price, US price and saving for each piece" loading="lazy"></div>
 </div></section>
 
 <section class="photo full" id="full">
 <img src="img/shinsaibashi-night.jpg" alt="Shoppers with bags crossing a street in Shinsaibashi, Osaka, at night" loading="lazy">
 <div class="wrap">
 <h2>Want all 999?</h2>
-<p class="sub">The full edition, <b>999 Sunglasses, Wallets &amp; Travel Gear Cheaper in Japan</b>, lists every piece we checked, brand by brand. <b>It costs $17.90</b>, and every item in it saves you more than that.</p>
+<p class="sub">The full edition, <b>999 Travel Gear &amp; Accessories Cheaper in Japan</b>, lists every piece we checked from 78 brands, brand by brand. <b>It costs $17.90</b>, and every item in it saves you more than that.</p>
 <div class="tiles">
 <div><b class="cnt" data-to="999">999</b><span>pieces, fact-checked</span></div>
 <div><b class="cnt" data-to="78">78</b><span>brands</span></div>
@@ -391,7 +402,7 @@ footer p{margin:0 0 8px}
 <div><b>Plan before you fly</b>Know every price at home and make your list.</div>
 <div><b>Pays for itself</b>$17.90, and the smallest saving in it is $20.</div>
 </div>
-<div class="fullshots"><img src="img/full-cover.jpg" alt="Cover of 999 Sunglasses, Wallets and Travel Gear Cheaper in Japan" loading="lazy"><img src="img/full-index.jpg" alt="Brand index page sorted by number of pieces" loading="lazy"><img src="img/full-brand.jpg" alt="A brand page with Tokyo and Osaka stores and a price table" loading="lazy"></div>
+<div class="fullshots"><img src="img/full-cover.jpg" alt="Cover of the full 999-piece edition" loading="lazy"><img src="img/full-index.jpg" alt="Brand index page sorted by number of pieces" loading="lazy"><img src="img/full-brand.jpg" alt="A brand page with Tokyo and Osaka stores and a price table" loading="lazy"></div>
 <div class="btns"><a class="btn white" href="https://fippystore.gumroad.com/l/999-sunglasses-wallets-travel-gear-cheaper-in-japan" data-cta="full">Get the full edition, $17.90</a><a class="btn line" href="#free">Start with the free 40</a></div>
 </div>
 </section>
@@ -475,11 +486,11 @@ const low=[
 ];
 document.getElementById("lowgrid").innerHTML=low.map(([b,n,y,u],k)=>{const j=y/R,a=j/1.1;return `<button class="fl rv" type="button" aria-pressed="false" style="--d:${k*0.07}s"><span class="fi"><span class="ff"><small>${esc(b)}</small><b>${esc(n)}</b><span class="lab">US retail price</span><span class="big">${usd(u)}</span><span class="hint">Tap for the Japan price ↻</span></span><span class="fb"><small>${esc(b)}</small><b>${esc(n)}</b><span class="lab">Japan price ${usd(j)}</span><span class="af"><strong>${usd(a)}</strong> after tax refund</span><span class="sv">Save ${usd(u-a)} · ${Math.round((u-a)/u*100)}%</span></span></span></button>`}).join("");
 const who=[
-["You're shopping in Japan", "img/shinsaibashi-day.jpg", "Know which sunglasses, wallets and travel gear are really cheaper before you walk into the store.", "#free", "Get the free guide"],
+["You're shopping in Japan", "img/shinsaibashi-day.jpg", "Know what's really cheaper before you walk into the store.", "#free", "Get the free guide"],
 ["You want to upgrade your travel gear", "img/tokyo-station-suitcase.jpg", "A better suitcase, backpack, jacket or pair of shoes, for less than at home.", "#low", "See pieces under $500"],
 ["You're a smart buyer", "img/midosuji.jpg", "You want the better piece for less, not just a cheaper one. Every piece here saves over $20.", "#full", "See the full edition"],
-["You don't have hours to research", "img/ginza-lights.jpg", "We filtered thousands of sunglasses, wallets, bags and travel pieces across 78 brands down to these 999. Each comes with its model code, the store, both prices and your saving.", "#full", "See what's inside"],
-["You're buying sunglasses", "img/sunglasses-rack.jpg", "148 pairs, from JINS and Gentle Monster to Oliver Peoples and Miu Miu. A typical pair costs 15% less.", "#full", "See the full edition"],
+["You don't have hours to research", "img/ginza-lights.jpg", "We filtered thousands of pieces across 78 brands down to these 999. Each comes with its model code, the store, both prices and your saving.", "#full", "See what's inside"],
+["You're buying accessories", "img/sunglasses-rack.jpg", "133 wallets and small leather goods and 148 pairs of sunglasses, from JINS and Gentle Monster to Gucci and Miu Miu.", "#full", "See the full edition"],
 ["You think it's all cheaper", "img/shinsaibashi-night.jpg", "It isn't. We list only what really saves.", "#full", "See what made the list"]
 ];
 document.getElementById("who").innerHTML=who.map(([h,i,p,a,l])=>`<div class="w rv"><span class="wi"><img src="${i}" alt="" loading="lazy"></span><div><h3>${esc(h)}</h3><p>${esc(p)}</p><a href="${a}">${esc(l)} ›</a></div></div>`).join("");
@@ -531,7 +542,8 @@ const S='<svg viewBox="0 0 34 34" aria-hidden="true"><ellipse cx="17" cy="22" rx
 const T='<svg viewBox="0 0 34 34" aria-hidden="true"><path d="M3 22c0-7 7-12 18-12h6c3 0 4 2 4 5v7z" fill="#E8E4DC" stroke="#9B9386"/><path d="M3 22h28v3H3z" fill="#1F5A43"/><path d="M12 13h5v4h-5zM19 13h5v4h-5z" fill="#4A6FA5"/><circle cx="9" cy="27" r="2" fill="#6E675C"/><circle cx="25" cy="27" r="2" fill="#6E675C"/></svg>';
 const ch=document.getElementById("chips");
 ch.innerHTML=picks.map(([n],i)=>`<button class="chip" type="button" aria-pressed="${i===1}">${esc(n)}</button>`).join("");
-const show=i=>{const[n,y,u]=picks[i],s=u-y/1.1/R,yen=Math.round(s*R/100)*100,su=Math.floor(yen/20000),tr=Math.floor(yen/14500);
+const show=i=>{const[n,y,u]=picks[i],s=u-y/1.1/R,yen=Math.round(s*R/100)*100,tr=Math.floor(yen/14500);let su=Math.floor(yen/20000);const small=su<1;if(small)su=Math.floor(yen/1000);
+document.getElementById("lsushi").textContent=small?"bowls of ramen":"omakase dinners";document.getElementById("psushi").textContent=small?"At about ¥1,000 a bowl.":"At ¥20,000 a person. Tokyo omakase usually costs ¥10,000 to ¥30,000.";document.getElementById("rtrain").style.display=tr<1?"none":"";
 document.getElementById("tname").textContent=n;
 document.getElementById("tamt").textContent=usd(s);
 document.getElementById("tyen").textContent="¥"+yen.toLocaleString("en-US");
