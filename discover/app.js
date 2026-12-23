@@ -406,6 +406,32 @@ function glance(p) {
   t.push(["Access", p.car ? "Car or tour" : "No car needed"]);
   return `<div class="glance">${t.slice(0, 5).map(x => `<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div>`;
 }
+// Ling 23 Dec 20:39 + 20:46 + 20:48: place page order = explanation → slot 2 (booking: Klook match → a fitting general
+// affiliate, rotated → free shopping guide card) → slot 3 (full guide button + shopping guide line) → nearby last.
+const HOTELS = { tokyo: [["tokyo-where-to-stay-first-trip", "Tokyo"]], osaka: [["osaka-hotels-by-budget", "Osaka"]], kyoto: [["kyoto-where-to-stay-first-trip", "Kyoto"]], hokkaido: [["sapporo-where-to-stay-first-trip", "Sapporo"]] };
+const hashS = s => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h) };
+const outOfTown = p => p.tags.includes("daytrip") || p.tags.includes("beyond") || !!isDay(p) || (((REGIONS[p.region] || {}).cityAreas || []).length > 0 && !REGIONS[p.region].cityAreas.includes(p.area) && !/airport|station|ishikari/i.test(p.area));
+function hotelBox(s, city, p) {
+  const b = (D.books || {})[s]; if (!b) return ""; const u = b.opts[0][1];
+  return `<section class="bookbox"><div class="th">Staying in ${esc(city)}?</div><p>If you still need a room, you can compare hotels in ${esc(city)} for your dates in one search. Our guide <a href="${gurl(s)}">${esc(shortT(s))}</a> helps you pick the area first.</p><a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'place_hotel',place:'${p.id}'})"><b>Compare rooms in ${esc(city)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a><p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
+}
+function shopCard(p) {
+  return `<section class="shopcard"><div class="th">Shopping while you're in Japan?</div><p>See what's really cheaper here, and what isn't, before you buy. Free guide, no email.</p><a class="bk" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}'})"><b>Open the free shopping guide</b><span>${SV(IC.arrow, 13)}</span></a></section>`;
+}
+function slot2(p) {
+  if (p.kind === "station" || p.kind === "stay") return { h: "", shop: false };
+  const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place"); if (b) return { h: b, shop: false };
+  let L = [];
+  if (/hakone/i.test(p.area + " " + p.n) && D.books["hakone-base-yumoto-gora-lake-ashi"]) L = [["hakone-base-yumoto-gora-lake-ashi", "Hakone"]];
+  else if (!outOfTown(p)) L = (HOTELS[p.region] || []).filter(x => D.books[x[0]]);
+  if (L.length) { const x = L[hashS(p.id) % L.length]; return { h: hotelBox(x[0], x[1], p), shop: false } }
+  return { h: shopCard(p), shop: true };
+}
+function slot3(p, gsrc, shop) {
+  const g = gsrc && D.guides[gsrc] ? `<a class="fullbtn" id="fullg" href="${gurl(gsrc)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${gsrc}'})"><span>Read the full guide: <b>${esc(shortT(gsrc))}</b></span>${SV(IC.arrow, 16)}</a>` : "";
+  const sh = shop ? "" : `<p class="shopline">Shopping while you're here? <a href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}'})">See what's really cheaper in Japan (free guide)</a></p>`;
+  return g || sh ? `<div class="slot3">${g}${sh}</div>` : "";
+}
 // Ling 23 Dec 20:02: ONE nearby block per place page (no duplicates), clean sidebar facts, guide fed into the page.
 function nearbyBlock(p, R) {
   let list = [];
@@ -426,7 +452,7 @@ function place(id) {
   const ot = p.ot || {}; const acc = ot.acc; const accSt = acc && acc[0] ? cityName(acc[0]) : null; const R = tripR();
   const rowsOT = [["worth", "Worth it?"], ["best", "Best time"], ["long", "How long"], ["combo", "Combine with"], ["watch", "Watch out for"]].filter(([k]) => ot[k]);
   const nearAll = p.ll ? D.places.filter(x => x.id !== id && x.ll).map(x => [x, km(p.ll, x.ll)]).sort((a, b) => a[1] - b[1]) : [];
-  const gt = getThere(p); const gsrc = (ot.src) || p.g; const e = evInfo(p);
+  const gt = getThere(p); const gsrc = (ot.src) || p.g; const e = evInfo(p); const S2 = slot2(p);
   V().innerHTML = `<div class="phero2${p.img ? "" : " short"}">${p.img ? `<img src="${esc(p.img)}" alt="" onerror="this.style.display='none'">` : `<div class="noimg" style="background:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 44)}</div>`}${heart("places", id)}
    <div class="pcap"><div class="badges"><span class="badge" style="color:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 13)} ${TYNAME[p.ty] || "Place"}</span>${dateBadge(p, R)}</div>${p.xt ? `<div class="pxt">${esc(p.xt)}</div>` : ""}<h1>${esc(p.n)}</h1><div class="ploc">${SV(IC.pin, 14)} ${esc(p.area)}, ${esc((REGIONS[p.region] || RC).name)}${p.approx ? " · map pin approximate" : ""}</div></div></div>
   ${p.credit ? `<div class="credit">${esc(p.credit)}</div>` : ""}
@@ -436,8 +462,9 @@ function place(id) {
   ${(p.hl || []).length ? `<ul class="hl">${p.hl.map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
   ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
   <div id="pdeep" class="pdeep" data-id="${esc(id)}"></div>
-  <div id="pbook">${p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place")}</div>
   ${availBlock(p)}
+  <div id="pbook">${S2.h}</div>
+  ${slot3(p, gsrc, S2.shop)}
   </div><aside class="paside">
   <div class="btns">${heart("places", id, "pri", 1)}${p.ll ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}${p.kind === "foodgroup" ? `<a class="pri2" href="${LIVE + p.g}">View food guide</a>` : ""}</div>
   <div class="kv">${acc ? `<div><b>Getting there</b><span>${accSt ? `<strong>${esc(accSt)}</strong> · ` : ""}${esc(acc[1])}</span></div>` : gt && p.kind !== "station" ? `<div><b>Getting there</b><span>${esc(gt)}</span></div>` : ""}
@@ -447,8 +474,7 @@ function place(id) {
    ${!p.ll ? `<div><b>Map</b><span>Location still being verified</span></div>` : ""}</div>
   ${p.ll ? `<div class="mini side"><div id="pMap" class="fill"></div></div>` : ""}
   </aside></div>
-  ${nearbyBlock(p, R)}
-  ${gsrc && D.guides[gsrc] ? `<p class="fullg" id="fullg">Full guide: <a href="${gurl(gsrc)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${gsrc}'})">${esc(shortT(gsrc))}</a></p>` : ""}`;
+  ${nearbyBlock(p, R)}`;
   if (p.ll) miniMap("pMap", [p].concat(nearAll.filter(x => x[1] <= 3 && x[0].kind !== "station").slice(0, 8).map(x => x[0])));
   deepLoad(p);
 }
@@ -477,8 +503,7 @@ function deepLoad(p) {
     const ph = r.ph || [];
     const fig = x => x ? `<figure class="dph"><img src="${esc(x.u)}" alt="${esc(x.a || p.n)}" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>${esc(x.c || "")}</figcaption></figure>` : "";
     const sum = (r.sum || []).length ? `<h2 class="dh">About ${esc(p.n)}</h2><div class="dbody dsum"><p>${esc(r.sum[0])}</p>${fig(ph[0])}${r.sum.slice(1).map(t => `<p>${esc(t)}</p>`).join("")}</div>` : fig(ph[0]);
-    const bk = p.kind === "station" || p.kind === "stay" ? "" : bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place_mid");
-    const sb = document.getElementById("pbook"); if (bk && sb) sb.remove();
+    const bk = "";
     const fix = h => h.replace(/<table/g, '<div class="tw"><table').replace(/<\/table>/g, "</table></div>");
     const A = r.about ? splitGuide(r.about.html) : { like: [], price: [], get: [], when: [], know: [] };
     if (r.how) { const H = splitGuide(r.how.html); const hk = /get there|getting|how to get|by train|by bus|which way|ways|route|station/i.test(r.how.t || "") ? "get" : "how"; A.how = []; ["price", "when", "know"].forEach(k => A[k] = A[k].concat(H[k])); A[hk] = (A[hk] || []).concat(H.like, H.get) }
@@ -491,7 +516,7 @@ function deepLoad(p) {
     });
     if (!bkDone) body += bk;
     el2.innerHTML = sum + body + (blk.length ? "" : fig(ph[1]));
-    if (r.about || r.how) { const fg = document.getElementById("fullg"), src2 = (r.about || r.how).g; if (!fg && src2 && D.guides[src2]) { const pg = document.createElement("p"); pg.className = "fullg"; pg.id = "fullg"; pg.innerHTML = `Full guide: <a href="${gurl(src2, (r.about || r.how).a)}">${esc(shortT(src2))}</a>`; V().appendChild(pg) } }
+    if (r.about || r.how) { const x = r.about || r.how, fg = document.getElementById("fullg"), src2 = x.g; if (src2 && D.guides[src2]) { if (fg) { if (fg.getAttribute("href").split("?")[0] === LIVE + src2 && x.a) fg.href = gurl(src2, x.a) } else { const sl = document.querySelector(".pmain"); if (sl) { const a = document.createElement("a"); a.className = "fullbtn"; a.id = "fullg"; a.href = gurl(src2, x.a); a.innerHTML = `<span>Read the full guide: <b>${esc(shortT(src2))}</b></span>${SV(IC.arrow, 16)}`; a.onclick = () => ev("discover_deep_guide", { place: p.id, guide: src2 }); let s3 = sl.querySelector(".slot3"); if (!s3) { s3 = document.createElement("div"); s3.className = "slot3"; sl.appendChild(s3) } s3.prepend(a) } } } }
     el2.querySelectorAll('.dbody a[rel~="sponsored"]').forEach(a => a.addEventListener("click", () => ev("discover_affiliate_click", { partner: partnerOf(a.href), guide: src, from: "place_deep" })));
   }).catch(() => {});
 }
@@ -1302,6 +1327,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=25").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=26").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
