@@ -154,7 +154,7 @@ function tripBar() { const T = trip(); if (!Object.keys(T).length) return ""; re
 const saved = () => store.get("saved", { places: [], guides: [] });
 function isSaved(kind, id) { return saved()[kind].includes(id) }
 const heartSvg = on => `<svg width="18" height="18" viewBox="0 0 24 24" fill="${on ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" aria-hidden="true">${HEARTP}</svg>`;
-function toggleSave(kind, id, quiet) { const s = saved(); const i = s[kind].indexOf(id); if (i >= 0) { s[kind].splice(i, 1); quiet || toast("Removed from My Japan") } else { s[kind].unshift(id); quiet || toast("Saved to My Japan") } store.set("saved", s); ev(i < 0 ? "discover_save" : "discover_unsave", { kind, item: id }); $$(`[data-save="${kind}:${id}"]`).forEach(b => { b.classList.toggle("on", i < 0); b.innerHTML = heartSvg(i < 0) + (b.dataset.lbl ? " " + (i < 0 ? "Saved" : "Save") : "") }) }
+function toggleSave(kind, id, quiet) { const s = saved(); const i = s[kind].indexOf(id); if (i >= 0) { s[kind].splice(i, 1); quiet || toast("Removed from My Japan") } else { s[kind].unshift(id); quiet || toast("Saved to My Japan") } store.set("saved", s); savedBar(); ev(i < 0 ? "discover_save" : "discover_unsave", { kind, item: id }); $$(`[data-save="${kind}:${id}"]`).forEach(b => { b.classList.toggle("on", i < 0); b.innerHTML = heartSvg(i < 0) + (b.dataset.lbl ? " " + (i < 0 ? "Saved" : "Save") : "") }) }
 const heart = (kind, id, cls = "heart", lbl) => { const on = isSaved(kind, id); return `<button class="${cls} ${on ? "on" : ""}" data-save="${kind}:${id}" ${lbl ? 'data-lbl="1"' : ""} aria-label="Save">${heartSvg(on)}${lbl ? " " + (on ? "Saved" : "Save") : ""}</button>` };
 function recent(id) { const r = store.get("recent", []).filter(x => x !== id); r.unshift(id); store.set("recent", r.slice(0, 12)) }
 document.addEventListener("click", e => { const b = e.target.closest("[data-save]"); if (b) { e.preventDefault(); e.stopPropagation(); const [k, id] = b.dataset.save.split(":"); toggleSave(k, id) } });
@@ -193,8 +193,11 @@ function card(p, from, inMap, R) {
   <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a>${inMap ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a>` : p.ll ? `<a href="#/map?p=${p.id}">On the map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}</div></div></article>`;
 }
 function lrow(p, sub, R) { return `<a class="lrow" href="#/place/${p.id}"><div class="li">${phImg(p)}</div><div class="lt"><b>${esc(p.xt || p.n)}</b><small>${p.xt ? esc(p.n) + " · " : ""}${esc(sub || (p.area + " · " + p.v))}</small>${dateBadge(p, R)}</div>${heart("places", p.id, "hbtn sm")}</a>` }
+window.imgNext = im => { const a = (im.dataset.alt || "").split("|").filter(Boolean); if (a.length) { im.dataset.alt = a.slice(1).join("|"); im.src = a[0] } else im.style.visibility = "hidden" };
+function mcard(p, R) { return `<article class="mc"><a href="#/place/${p.id}"><div class="mi"><img loading="lazy" src="${esc(p.img)}" alt="" onerror="this.closest('.mc').remove()"></div><h3>${esc(p.n)}</h3><small>${esc(p.area)} · ${esc(p.v)}</small>${R || (evInfo(p) && evInfo(p).st !== "now") ? dateBadge(p, R) : ""}</a>${heart("places", p.id)}</article>` }
+function savedBar() { let b = $("#savebar"); if (!b) { b = document.createElement("a"); b.id = "savebar"; b.href = "#/saved"; document.body.appendChild(b) } const n = saved().places.length, h = location.hash || "#/"; const hide = !n || h.startsWith("#/saved") || h.startsWith("#/map") || h.startsWith("#/inspire"); b.classList.toggle("hidden", hide); document.body.classList.toggle("hasbar", !hide); b.innerHTML = `<span>${heartSvg(true)} ${n} ${n === 1 ? "place" : "places"} saved</span><em>See my list ${SV(IC.arrow, 14)}</em>` }
 const visual = ps => ({ cards: withImg(ps), rest: ps.filter(p => !p.img) });
-function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = withImg(colPlaces(c))[0]; return `<a class="tile" href="#/c/${c.id}">${p ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : ""}<span>${c.reel ? `<em>${esc(c.reel)}</em>` : ""}${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
+function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = withImg(colPlaces(c))[0]; const alt = withImg(colPlaces(c)).filter(x => x !== p).slice(0, 4).map(x => x.img).join("|"); return `<a class="tile" href="#/c/${c.id}">${p ? `<img loading="lazy" src="${esc(p.img)}" alt="" data-alt="${esc(alt)}" onerror="imgNext(this)">` : ""}<span>${c.reel ? `<em>${esc(c.reel)}</em>` : ""}${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
 const shortT = s => { const t = (D.guides[s] || {}).t || s; return t.split(/[:?]/)[0] };
 const gurl = (s, sid) => LIVE + s + "?from=discover" + (sid ? "#" + sid : "");
 function glink(s, sid, sec) { const g = D.guides[s] || {}; return `<a class="gl" href="${gurl(s, sid)}">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : `<div class="gi">${SV(IC.book, 22)}</div>`}<div><div class="gt">${esc(g.t || s)}</div><div class="gs">${sec && sec !== "Top" ? "Jumps to: " + esc(sec) : esc((g.c || "").slice(0, 110))}</div></div></a>` }
@@ -242,24 +245,24 @@ function home() {
   const ess = ESS.map(([k, t, re]) => [k, t, regGuides().filter(([sl]) => re.test(sl)).length]).filter(x => x[2]);
   const sv = saved().places.map(i => PL[i]).filter(Boolean).slice(0, 8);
   const sec = (h, sub, inner, more) => inner ? `<section class="sec hsec"><div class="sh2"><h2>${h}</h2>${sub ? `<p class="sub">${sub}</p>` : ""}</div>${inner}${more ? `<p class="note"><a class="lnk" href="${more[0]}">${more[1]} ${SV(IC.arrow, 14)}</a></p>` : ""}</section>` : "";
+  /* V1.5 home (Ling 23 Dec: "首页太长…去哪里、兴趣、多少时间应该在中上的位置"): hero → search → what to explore + how much time → 6 things to do → seasonal → not sure? → Instagram → guides. Moved off home, not deleted: "Where are you staying" = Explore's "starting from" + times; essentials = Guides tab; other destinations = region tabs; saved = the saved bar. */
+  const hero = stories[0], more = stories.slice(1);
+  const okP = p => p.img && p.kind !== "station" && p.kind !== "stay" && p.kind !== "foodgroup" && !p.rest && p.ty !== "food" && (!evInfo(p) || evInfo(p).st !== "past");
+  const allTodo = D.places.filter(p => p.kind !== "station" && p.kind !== "stay" && p.kind !== "foodgroup" && !p.rest && (!evInfo(p) || evInfo(p).st !== "past"));
+  used.clear(); const todo6 = take([...worthAll, ...withImg(colPlaces(COL(feelIds[0]) || feel[0]))].filter(okP).concat(D.places.filter(okP)), 10);
+  const sev2 = sevAll.filter(p => p.img && !used.has(p.id)).slice(0, 6);
+  const feel8 = feel.slice(0, 10);
   V().innerHTML = `${regionTabs()}${tripBar()}
-  <section class="story" id="story">${stories.map((s, i) => `<a class="slide${s.hero ? " hero0" : ""}" href="${s.href}">${s.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(s.imgM)}"><img src="${esc(s.img)}" alt="" style="--pos:${s.pos || "50% 50%"};--posm:${s.posM || s.pos || "50% 50%"}"></picture>` : `<img src="${esc(s.img)}" alt="" ${i ? 'loading="lazy"' : ""}>`}<div class="cap"><span class="kick">${esc(s.kick)}</span><h1>${esc(s.t)}</h1><p>${esc(s.s)}</p><span class="more">${esc(s.more || "Explore the collection")} ${SV(IC.arrow, 16)}</span></div>${s.credit ? `<small class="hcred">${esc(s.credit)}</small>` : ""}</a>`).join("")}
-   <button class="sarrow l" aria-label="Previous" onclick="slide(-1)">‹</button><button class="sarrow r" aria-label="Next" onclick="slide(1)">›</button></section>
-  <div class="dots" id="dots">${stories.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>
+  <section class="story one" id="story"><a class="slide hero0" href="#/explore?go=1">${hero.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(hero.imgM)}"><img src="${esc(hero.img)}" alt="" style="--pos:${hero.pos || "50% 50%"};--posm:${hero.posM || hero.pos || "50% 50%"}"></picture>` : `<img src="${esc(hero.img)}" alt="">`}<div class="cap"><h1>${esc(hero.t)}</h1><p>Find things to do. Save what you love.</p><span class="more">Explore all ${allTodo.length} things to do ${SV(IC.arrow, 16)}</span></div>${hero.credit ? `<small class="hcred">${esc(hero.credit)}</small>` : ""}</a></section>
   <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="What do you want to do in ${esc(RC.name)}?" aria-label="Search"><button>Search</button></form>
-  ${sec("What do you feel like doing?", "", row(feel.map(c => tile(c)).join(""), "tiles") + `<div class="intent">${RC.intents.map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join("")}</div>`)}
-  ${reels.length ? sec("Seen on Instagram", "The places from our most-watched Reels.", row(reels.map(c => tile(c)).join(""), "tiles")) : ""}
-  ${sec("Experiences worth travelling for", "Things you can only do here, checked in our guides.", worth.length ? row(worth.map(p => card(p, null, false, R)).join("")) : "", worthAll.length > worth.length ? ["#/explore", "See all"] : null)}
-  ${sec("How much time do you have?", "We only call it a fit when our guides give the travel time.", `<div class="timechips">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div>`)}
-  ${sec(R ? "What's on during your visit" : "What's happening soon", R ? "Events and seasonal things on your dates." : "Set your dates in My trip to see only what's on for you.", sev.length ? row(sev.map(p => card(p, null, false, R)).join("")) : "", sevAll.length > sev.length ? ["#/c/" + (COL("lights") ? "lights" : "snow-no-ski"), "See all"] : null)}
-  <section class="sec station-sec"><div class="stbox"><div class="sthead"><h2>Where are you staying?</h2><p class="sub">${esc(RC.stSub)}</p></div>
-   <div class="chips" id="stChips">${Object.entries(START).map(([k, n]) => `<button data-st="${k}">${SV(IC.pin, 14)} ${n}</button>`).join("")}<button data-st="other">Somewhere else</button></div>
-   <div class="tabs" id="minTabs">${[30, 60, 120].map(m => `<button data-m="${m}">${m} min</button>`).join("")}</div><div id="stRes"></div></div></section>
-  ${sec(RGN === "hokkaido" ? "Explore Hokkaido without a car" : "Beyond " + esc(RC.name), beyondC ? esc(beyondC.s) : "", beyond.length ? row(beyond.map(p => card(p, null, false, R)).join("")) : "", beyondC ? ["#/c/" + beyondC.id, "See all " + colPlaces(beyondC).length] : null)}
-  ${sec("Travel essentials", "", `<div class="esslist">${ess.map(([k, t, n]) => `<a href="#/guides" data-e="${k}">${esc(t)}<small>${n} guides</small></a>`).join("")}</div>`, ["#/guides", "All " + esc(RC.name) + " guides"])}
-  ${sv.length ? sec("Saved", "On this device.", row(sv.map(p => card(p)).join("")), ["#/saved", "All saved"]) : ""}
-  ${recentBlock()}
-  <section class="sec"><div class="sh2"><h2>Other destinations</h2></div>${row(Object.entries(REGIONS).filter(([k]) => k !== RGN).map(([k, r]) => `<a class="tile dcard" href="#/r/${k}"><img src="${esc(r.hero.imgM || gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>${ALLP.filter(p => p.region === k && !p.rest && p.kind !== "foodgroup").length} places</small></span></a>`).join(""), "tiles")}</section>`;
+  <section class="sec hsec h15"><div class="sh2"><h2>What would you like to explore?</h2></div><div class="catgrid">${feel8.map(c => tile(c)).join("")}</div>
+   <h3 class="h3s">How much time do you have?</h3><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
+  <section class="sec hsec h15"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
+   <a class="bigbtn" href="#/explore?go=1">View all ${allTodo.length} things to do ${SV(IC.arrow, 15)}</a></section>
+  ${sev2.length ? `<section class="sec hsec h15"><div class="sh2"><h2>${R ? "On during your visit" : "Seasonal events"}</h2></div>${row(sev2.map(p => mcard(p, R)).join(""), "mrow")}</section>` : ""}
+  ${more.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Not sure what to choose?</h2></div>${row(more.map(s => `<a class="tile big" href="${s.href}"><img loading="lazy" src="${esc(s.img)}" alt="" onerror="this.style.visibility='hidden'"><span>${esc(s.t)}<small>${esc(s.s || "")}</small></span></a>`).join(""), "tiles")}<a class="bigbtn soft" href="#/inspire">Inspire me ${SV(IC.arrow, 15)}</a></section>` : ""}
+  ${reels.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Seen on Instagram</h2></div>${row(reels.map(c => tile(c)).join(""), "tiles")}</section>` : ""}
+  <section class="sec hsec h15"><a class="gline" href="#/guides">${SV(IC.book, 18)}<span><b>Guides and travel essentials</b><small>Where to stay, getting around, airport, passes, what to book</small></span>${SV(IC.arrow, 16)}</a></section>`;
   $$(".esslist a").forEach(a => a.onclick = e => { e.preventDefault(); location.hash = "#/guides"; setTimeout(() => { const t = document.getElementById("e-" + a.dataset.e); t && t.scrollIntoView() }, 120) });
   let stSel = (T.st && START[T.st]) ? T.st : RC.hub, mSel = 60;
   const others = () => { const areas = {}; D.places.forEach(p => { if (p.kind !== "station" && !Object.values(START).includes(p.area)) areas[p.area] = (areas[p.area] || 0) + 1 }); const top = Object.entries(areas).filter(x => x[1] >= 2).sort((a, b) => b[1] - a[1]).slice(0, 14);
@@ -280,10 +283,10 @@ function home() {
     h += `<div class="btns pad0"><a class="pri" href="#/explore?from=${stSel}&go=1">Everything from ${esc(city)} ${SV(IC.arrow, 15)}</a>${hk ? `<a href="#/dest/${hk[0]}">${esc(hk[1].city)} guide</a>` : ""}<a href="#/map?from=${stSel}">${SV(IC.map, 15)} Map</a></div>`;
     $("#stRes").innerHTML = h;
   };
-  $$("#stChips button").forEach(b => b.onclick = () => { stSel = b.dataset.st; if (stSel !== "other") { setTrip({ st: stSel }); toast("Staying in " + cityName(stSel) + " · saved to your trip") } stFill() });
-  $$("#minTabs button").forEach(b => b.onclick = () => { mSel = +b.dataset.m; stFill() }); stFill();
+  if ($("#stRes")) { $$("#stChips button").forEach(b => b.onclick = () => { stSel = b.dataset.st; if (stSel !== "other") { setTrip({ st: stSel }); toast("Staying in " + cityName(stSel) + " · saved to your trip") } stFill() });
+  $$("#minTabs button").forEach(b => b.onclick = () => { mSel = +b.dataset.m; stFill() }); stFill() }
   const sc = $("#story"); window.slide = d => sc.scrollBy({ left: d * sc.clientWidth, behavior: "smooth" });
-  sc.onscroll = () => { const i = Math.round(sc.scrollLeft / sc.clientWidth); $$("#dots i").forEach((d, j) => d.classList.toggle("on", i === j)) };
+  if ($("#dots")) sc.onscroll = () => { const i = Math.round(sc.scrollLeft / sc.clientWidth); $$("#dots i").forEach((d, j) => d.classList.toggle("on", i === j)) };
 }
 function recentBlock() { const r = store.get("recent", []).map(i => PL[i]).filter(Boolean); if (!r.length) return ""; return `<section class="sec"><div class="sh2"><h2>Continue exploring</h2><p class="sub">Recently viewed on this device.</p></div>${row(r.map(p => card(p)).join(""))}</section>` }
 
@@ -1247,7 +1250,7 @@ function route() {
   const h = location.hash || "#/"; const p = h.slice(2).split("?")[0].split("/");
   if (MAP && p[0] !== "map") { MAP.remove(); MAP = null }
   document.body.classList.toggle("feedmode", p[0] === "inspire"); document.body.classList.toggle("mapmode", p[0] === "map");
-  window.scrollTo(0, 0); nav(); tripBtn();
+  window.scrollTo(0, 0); nav(); tripBtn(); savedBar();
   { /* 22 Dec (Ling 21 Dec "capture Discover"): one GA4 row per Discover page: /discover/place/<id>, title "<Place> · Discover <Region>" */
     const path = h.slice(2).split("?")[0].replace(/\/+$/, ""), pl = p[0] === "place" && PL[p[1]], rg = pl ? pl.region : RGN, rn = (REGIONS[rg] && REGIONS[rg].name) || "Japan";
     const what = pl ? pl.n : p[0] === "guide" && p[1] ? p[1].replace(/-/g, " ") : p[0] === "c" && p[1] ? p[1] + " collection" : p[0] === "search" ? "search: " + (qs().get("q") || "") : p[0] ? p[0] + (p[1] ? " " + decodeURIComponent(p[1]) : "") : "home";

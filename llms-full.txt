@@ -388,13 +388,13 @@ You might also enjoy
 Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City SkiingSapporo Snow Festival 2027: 4–11 Feb, Free, Lit Until 22:00 (Susukino 23:00)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Without a Car in Winter: Train, Highway Bus or Day TourHakodate Morning Market: Open 6:00 in Winter, 1 Minute From the Station
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
+View details♡ Save
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -785,8 +785,6 @@ Break Through Drift Ice on an Icebreaker at SunsetGarinko icebreaker at Mombetsu
 View details♡ SaveView on map
 Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival's big sculptures stand here in February.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
@@ -797,6 +795,8 @@ Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake Shikotsu 
 View details♡ SaveView on map
 See Ice Towers in an Onsen VillageSounkyo Ice Waterfall Festival · Sounkyo · OvernightIce towers by the river at Sounkyo Onsen, lit until 21:30, ¥1,000.
 View details♡ SaveView on map
+Fish Through the Ice for SmeltWakasagi ice fishing (Barato River) · Sapporo · Half dayFishing for smelt through a hole in the ice, 30–40 minutes by car from Sapporo; easiest on a half-day tour.
+View details♡ SaveView on map
 ♡ Save all 8 places
 You might also enjoy
 Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City SkiingSapporo Snow Festival 2027: 4–11 Feb, Free, Lit Until 22:00 (Susukino 23:00)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Without a Car in Winter: Train, Highway Bus or Day TourHakodate Morning Market: Open 6:00 in Winter, 1 Minute From the Station
@@ -806,9 +806,9 @@ Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA s
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
-View details♡ Save
 Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -1177,7 +1177,7 @@ Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 
 View details♡ Save
 Ride a Horse Sleigh Through Old HokkaidoHistorical Village of Hokkaido (horse sleigh) · SapporoAn open-air museum of old Hokkaido buildings where a horse pulls a sleigh down the main street on snowy weekends; ¥250.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
+Fish Through the Ice for SmeltWakasagi ice fishing (Barato River) · SapporoFishing for smelt through a hole in the ice, 30–40 minutes by car from Sapporo; easiest on a half-day tour.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -1293,11 +1293,11 @@ More to discover in Osaka
 Picked from places our guides have checked.
 Sleep in a Temple on Mount Koya and Walk Okunoin's LanternsKoyasan (Okunoin and a temple night) · KoyasanA monastery town on a mountain two hours from Namba: walk Okunoin's cedar-and-lantern cemetery, then sleep in a temple, eat the monks' vegetarian dinner and join the 7:00 morning service.
 View details♡ Save
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · NaraAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
-View details♡ Save
 Walk to a 33 m WaterfallMinoh Falls · MinohA 33 m waterfall at the top of a 2.7 km riverside path, 26 minutes from Umeda.
 View details♡ Save
 Watch Planes Beside the RunwayItami Sky Park · ItamiA free 1.2 km park beside Osaka Airport's runway, ¥490 each way from Umeda without a car.
+View details♡ Save
+Taste Sake in Two Free Brewery MuseumsNada sake brewery museums (Hakutsuru and Kiku-Masamune) · Nada (Kobe)Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesRainy-day ideasFree things to do
@@ -1406,11 +1406,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+View details♡ Save
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -1606,29 +1606,27 @@ Noboribetsu + Lake Toya day tour on KlookThe other day that's hard by train: Hel
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ SaveView on map
 Ningle TerraceFurano · 1 hourLittle wooden craft shops along a forest path, lit at dusk.
 View details♡ SaveView on map
-♡ Save all 3 places
+♡ Save all 2 places
 Keep planning
 Hokkaido without a car · Winter day trips from Sapporo · Biei and the Blue Pond · Furano in winter · New Chitose Airport to Sapporo · 3, 5 or 7 days in Hokkaido
 You might also enjoy
 Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at DuskHokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day Tour
 More to discover in Hokkaido
 Picked from places our guides have checked.
+Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
-Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
-View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Explore more like this
-More snow experiencesHokkaido without a carDay trips from SapporoPlaces that look unreal
+More snow experiencesPlaces that look unrealBest viewsHokkaido without a car
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## How Many Days in Osaka in Winter? Four, With Kyoto and Nara as Day Trips
@@ -2118,15 +2116,13 @@ Hotels in Sapporo on ExpediaCheck whether the accommodation tax is already in th
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Spend a Night in an Onsen TownNoboribetsu Onsen town · Noboribetsu · Half dayHokkaido's best-known onsen town, below Hell Valley; day baths or a night.
 View details♡ SaveView on map
 See a Lake That Almost Never FreezesLake Toya · Lake Toya · Half dayA deep caldera lake that almost never freezes: open water, snowy islands and Mount Yotei behind.
 View details♡ SaveView on map
 Tour the Sapporo Beer MuseumSapporo Beer Museum · Sapporo · 1–2 hours¥1,000 self-guided with an English audio guide, or a ¥2,000 tour with two beers.
 View details♡ SaveView on map
-♡ Save all 4 places
+♡ Save all 3 places
 Keep planning Hokkaido
 3, 5 or 7 days in winter · New Chitose before your flight home · Hokkaido without a car · Winter day trips from Sapporo
 You might also enjoy
@@ -2137,12 +2133,12 @@ Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA s
 View details♡ Save
 Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
 View details♡ Save
-See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
+Tour a Whisky Distillery, Then TasteNikka Yoichi Distillery · YoichiFree, booking-only distillery tour with a tasting at the end; 5 min walk from JR Yoichi.
 View details♡ Save
-Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+Watch Chocolate Being MadeRoyce' Chocolate World · New Chitose AirportWatch chocolate being made, for free, between the airport's two terminals.
 View details♡ Save
 Explore more like this
-More snow experiencesOnsen and slow daysHokkaido without a carWorth the journey
+Onsen and slow daysHokkaido without a carWorth the journeyDay trips from Sapporo
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Hokkaido in Summer: June, July or August?
@@ -2220,8 +2216,6 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival's big sculptures stand here in February.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ SaveView on map
 See a Lake That Almost Never FreezesLake Toya · Lake Toya · Half dayA deep caldera lake that almost never freezes: open water, snowy islands and Mount Yotei behind.
@@ -2234,6 +2228,8 @@ Walk the Famous Lavender FieldFarm Tomita · Furano · 1–2 hoursThe lavender f
 View details♡ SaveView on map
 Walk Biei's Flower HillsShikisai-no-Oka · Biei · 1–2 hoursBiei's flower hills: stripes of colour in summer, a snow park in winter.
 View details♡ SaveView on map
+Hokkaido ShrineSapporo · 1 hourSapporo's main shrine in the Maruyama forest, with about 1,000 cherry trees.
+View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning
 Furano lavender and the Blue Pond in one day · Hokkaido cherry blossom in May · Hokkaido rail pass: which one pays · Otaru from Sapporo · New Chitose Airport to Sapporo
@@ -2241,9 +2237,9 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
-View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
 View details♡ Save
@@ -2337,8 +2333,6 @@ Hotels in Asahikawa on ExpediaFor festival week, when Sapporo is full.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival's big sculptures stand here in February.
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
@@ -2352,6 +2346,8 @@ View details♡ SaveView on map
 Otaru CanalOtaru · Half dayA 1,140 m canal with 63 gas lamps lit from dusk, old stone warehouses on the banks.
 View details♡ SaveView on map
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake Shikotsu · 2 hoursIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ SaveView on map
+See Ice Towers in an Onsen VillageSounkyo Ice Waterfall Festival · Sounkyo · OvernightIce towers by the river at Sounkyo Onsen, lit until 21:30, ¥1,000.
 View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning
@@ -2444,7 +2440,7 @@ Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 
 View details♡ Save
 Ride a Horse Sleigh Through Old HokkaidoHistorical Village of Hokkaido (horse sleigh) · SapporoAn open-air museum of old Hokkaido buildings where a horse pulls a sleigh down the main street on snowy weekends; ¥250.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -2696,13 +2692,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereSapporo Snow Festival 2027: 4–11 Feb, Free, Lit Until 22:00 (Susukino 23:00)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Without a Car in Winter: Train, Highway Bus or Day TourHakodate Morning Market: Open 6:00 in Winter, 1 Minute From the Station
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesBest views
@@ -2785,13 +2781,13 @@ You might also enjoy
 Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen AfternoonHokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit UpNiseko This Winter: 4 Things Worth Booking, From the Airport Bus to a Snowshoe WalkSapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at KiroroRenting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Watch Chocolate Being MadeRoyce' Chocolate World · New Chitose AirportWatch chocolate being made, for free, between the airport's two terminals.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carBest viewsFamily-friendly activities
@@ -2894,13 +2890,13 @@ You might also enjoy
 Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru Station
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+See Ice Towers in an Onsen VillageSounkyo Ice Waterfall Festival · SounkyoIce towers by the river at Sounkyo Onsen, lit until 21:30, ¥1,000.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -2985,13 +2981,13 @@ You might also enjoy
 Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen AfternoonHokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit UpNiseko This Winter: 4 Things Worth Booking, From the Airport Bus to a Snowshoe WalkSapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at KiroroRenting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -3124,8 +3120,6 @@ Hotels in Tokyo on ExpediaThe 23rd is a holiday and the marathon is on 7 March, 
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
-Write a Plum Haiku in a 200-Year-Old Poets' GardenMukojima-Hyakkaen plum garden (write a plum haiku) · Mukojima · About 1.5 hoursA 200-year-old poets' garden of plum trees where you write a haiku on a paper strip and hang it up, ¥150, then a 1717 cherry-leaf sweet by the river.
-View details♡ SaveView on map
 Hanegi Park plum festivalSetagaya · 1 hourAbout 650 plum trees, free, 6–28 February 2027; 13 minutes from Shinjuku.
 View details♡ SaveView on map
 Catch Lucky Beans Thrown by Sumo WrestlersSetsubun bean-throwing at Zojo-ji · Shiba · 1–2 hoursOn 3 February sumo wrestlers and actors throw roasted beans from a stage at Zojo-ji, with Tokyo Tower behind.
@@ -3139,6 +3133,8 @@ View details♡ SaveView on map
 Tokyo SkytreeOshiage · 1.5 hoursDecks at 350 m and 450 m; ¥500 cheaper online than at the counter.
 View details♡ SaveView on map
 Climb Tokyo Tower's 600 Open-Air StepsTokyo Tower · Shiba · 1 hourMain Deck at 150 m, open to 23:00; on weekends you can climb 600 open-air steps.
+View details♡ SaveView on map
+Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · Ueno · 2 hoursThe big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.
 View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning
@@ -3482,8 +3478,6 @@ Hinode Park, KamifuranoFurano · 1 hourA hill covered in lavender with a view ov
 View details♡ SaveView on map
 Lavender East (Farm Tomita)Furano · 1 hourOne of Japan's largest lavender fields, grown for perfume oil, open only in the season.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ SaveView on map
 Walk Biei's Flower HillsShikisai-no-Oka · Biei · 1–2 hoursBiei's flower hills: stripes of colour in summer, a snow park in winter.
@@ -3492,23 +3486,23 @@ Shirahige FallsBiei · 30 minA waterfall pouring blue into the Biei River near S
 View details♡ SaveView on map
 Furano WineryFurano · 1 hourFree wine tasting on Shimizuyama hill, 10 min by taxi from Furano Station.
 View details♡ SaveView on map
-♡ Save all 8 places
+♡ Save all 7 places
 Keep planning
 Hokkaido in June, July or August? · Furano in winter · Biei and the Blue Pond in winter · Hokkaido rail pass: which one pays · New Chitose Airport to Sapporo · Hokkaido cherry blossom in May
 You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 200 m tube slide and free snowshoe loan.
 View details♡ Save
 Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
 View details♡ Save
-Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
-View details♡ Save
 Explore more like this
-More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
+More snow experiencesFamily-friendly activitiesPlaces that look unrealBest views
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only
@@ -3642,8 +3636,6 @@ Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival'
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
@@ -3653,6 +3645,8 @@ View details♡ SaveView on map
 Sapporo Snow FestivalSapporo · EveningGiant snow sculptures in Odori Park and ice in Susukino, 4–11 February 2027.
 View details♡ SaveView on map
 Otaru CanalOtaru · Half dayA 1,140 m canal with 63 gas lamps lit from dusk, old stone warehouses on the banks.
+View details♡ SaveView on map
+Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · Sapporo · 1–2 hoursSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning
@@ -3664,11 +3658,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -3746,8 +3740,6 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival's big sculptures stand here in February.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
@@ -3758,7 +3750,7 @@ Spend a Night in an Onsen TownNoboribetsu Onsen town · Noboribetsu · Half dayH
 View details♡ SaveView on map
 Ningle TerraceFurano · 1 hourLittle wooden craft shops along a forest path, lit at dusk.
 View details♡ SaveView on map
-♡ Save all 7 places
+♡ Save all 6 places
 Keep planning
 Winter day trips from Sapporo · Hokkaido rail pass: which one pays · Otaru from Sapporo · Asahiyama Zoo in winter · Biei and the Blue Pond · Sapporo to Hakodate · 3, 5 or 7 days in Hokkaido
 You might also enjoy
@@ -3767,11 +3759,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -4022,13 +4014,11 @@ Hokkaido Ramen Dojo (New Chitose Airport)New Chitose Airport · 45 minA whole st
 View details♡ SaveView on map
 Soak in a Hot Spring at the AirportNew Chitose Airport Onsen · New Chitose Airport · 2 hoursA real hot spring on the 4th floor of the domestic terminal, open all night.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Snowshoe a Wild Winter Beach, Picnic on the SnowIshikari coast snowshoe walk · Ishikari · About 5 hours with pick-upSnowshoe a wild winter beach north of Sapporo with a nature guide, reading animal tracks in the snow, then an onigiri picnic outside: hotel pick-up at 9:00, back about 14:00.
 View details♡ SaveView on map
 LeTAO Main ShopOtaru · 30 minLeTAO's main shop at the Märchen crossroads, for the Double Fromage cheesecake.
 View details♡ SaveView on map
-♡ Save all 6 places
+♡ Save all 5 places
 Keep planning
 New Chitose Airport to Sapporo · New Chitose to Furano by bus · Lake Shikotsu Ice Festival · Where Suica works in Hokkaido · Shiroi Koibito Park in winter · Sapporo in December
 You might also enjoy
@@ -4037,11 +4027,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
-View details♡ Save
 Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 200 m tube slide and free snowshoe loan.
 View details♡ Save
-See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
+Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
+View details♡ Save
+Tour the Sapporo Beer MuseumSapporo Beer Museum · Sapporo¥1,000 self-guided with an English audio guide, or a ¥2,000 tour with two beers.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -4355,15 +4345,15 @@ Watch a Grand Sumo TournamentGrand Sumo at Ryogoku Kokugikan · Ryogoku · Half 
 View details♡ SaveView on map
 Hunt for Old Kimono at a Street Market Held Since 1578Setagaya Boroichi flea market · Setagaya · 2–3 hoursA street market held since 1578: about 700 stalls of old kimono, tools, pottery and toys on 15–16 January, 22 minutes from Shibuya by a little tram.
 View details♡ SaveView on map
-Swap Last Year's Bad Luck for a Hand-Painted BullfinchKameido Tenjin bullfinch charm swap (Usokae) · Kameido · A morning (the birds sell out)Hand back last year's wooden bullfinch and take home a new hand-painted one, turning the old year's bad luck into a 'lie': a shrine custom since 1820, on 24–25 January.
-View details♡ SaveView on map
-Watch Young Kabuki Stars in Asakusa at New YearShinshun Asakusa Kabuki (young stars, New Year) · Asakusa · One show (11:00 or 15:00)Kabuki in Asakusa where young actors get the big roles and one greets the audience before each show; with a passport, a ¥10,000 seat is ¥7,000 on the day.
-View details♡ SaveView on map
-See the Imperial Family's New Year Greeting at the PalaceImperial Palace New Year greeting (2 January) · Imperial Palace · Allow for long linesWalk into the Imperial Palace on 2 January and see the Imperial Family wave from a balcony, about five times between 10:10 and 14:20; free, no booking.
-View details♡ SaveView on map
 Step into Old Edo at the Edo-Tokyo MuseumEdo-Tokyo Museum · Ryogoku · 2 hoursTokyo's own history museum, reopened in 2026: walk past models of old Edo streets full of tiny people and into a rebuilt kabuki theatre; ¥800, next to the sumo hall.
 View details♡ SaveView on map
 Visit Tokyo's Oldest Temple After DarkSenso-ji · Asakusa · 1 hourTokyo's oldest temple: grounds open 24 hours and free, gates and pagoda lit until about 23:00.
+View details♡ SaveView on map
+See Kegon Falls and Nikko's ShrinesNikko and Kegon Falls · Nikko · Full dayShrines and Lake Chuzenji in one day by SPACIA X from Asakusa; Kegon Falls lift ¥600.
+View details♡ SaveView on map
+Tokyo Midtown Christmas lightsRoppongi · 45 minA 'Path of Light' of about 340,000 lights in Roppongi, to 25 December, free.
+View details♡ SaveView on map
+Tokyo SkytreeOshiage · 1.5 hoursDecks at 350 m and 450 m; ¥500 cheaper online than at the counter.
 View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning
@@ -4372,16 +4362,16 @@ You might also enjoy
 Ueno Station: Which Exit? Park for the Museums, Shinobazu for Ameyoko and the Skyliner, Central for LiftsSenso-ji Before Breakfast or After Dinner?Tokyo After Dark: 4 Night Walks (With Maps)Tokyo Skytree or Tokyo Tower? Highest View From ¥1,800, or the Classic From ¥1,500 Until 23:00Food Near Ueno Station: Soba From 6:00, Eel by the Pond, Skewers Until 23:30Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When
 More to discover in Tokyo
 Picked from places our guides have checked.
-Catch Lucky Beans Thrown by Sumo WrestlersSetsubun bean-throwing at Zojo-ji · ShibaOn 3 February sumo wrestlers and actors throw roasted beans from a stage at Zojo-ji, with Tokyo Tower behind.
+Cross Lake Ashi by Boat to Hakone Shrine's Red ToriiLake Ashi boat and Hakone Shrine · HakoneRide the ropeway over Owakudani's steam, cross Lake Ashi by boat, and walk to Hakone Shrine's red torii standing in the water; then the bus back.
 View details♡ Save
 Walk Across Tokyo Bay on the Rainbow BridgeRainbow Bridge walk to Odaiba · OdaibaWalk the free Rainbow Promenade over Tokyo Bay, about 1.7 km and half an hour, then watch the city light up from Odaiba's waterfront.
 View details♡ Save
-Walk Barefoot Through Digital ArtteamLab Planets · ToyosuDigital art you walk through barefoot, in water up to your knees; timed tickets online only, until the end of 2027.
+Catch Lucky Beans Thrown by Sumo WrestlersSetsubun bean-throwing at Zojo-ji · ShibaOn 3 February sumo wrestlers and actors throw roasted beans from a stage at Zojo-ji, with Tokyo Tower behind.
 View details♡ Save
-Watch a Temple Fire RitualFukagawa Fudoson and Tomioka Hachimangu · Monzen-NakachoA fire ritual five times a day, and an antique market of about 140 stalls on set Sundays.
+See the Pagoda with Mt. Fuji BehindChureito Pagoda and Lake Kawaguchi · KawaguchikoThe pagoda-with-Fuji view (398 steps, free) and the lake shore, a day from Shinjuku.
 View details♡ Save
 Explore more like this
-Family-friendly activitiesRainy-day ideasA different side of TokyoTemples and shrines
+Day trips from TokyoFamily-friendly activitiesRainy-day ideasA different side of Tokyo
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Tokyo to Sapporo: Plane or Bullet Train?
@@ -4458,13 +4448,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 Hokkaido without a carFamily-friendly activitiesMore snow experiencesPlaces that look unreal
@@ -4599,8 +4589,6 @@ Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival'
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Spend a Night in an Onsen TownNoboribetsu Onsen town · Noboribetsu · Half dayHokkaido's best-known onsen town, below Hell Valley; day baths or a night.
@@ -4610,6 +4598,8 @@ View details♡ SaveView on map
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · Noboribetsu · Half dayA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ SaveView on map
 Sapporo TV TowerSapporo · 30 minAt the east end of Odori Park, the classic view down the park.
+View details♡ SaveView on map
+Sapporo Teine (Olympia)Sapporo · Half dayBeginner slopes, sledding and snow tubing about 40 minutes from Sapporo Station.
 View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning Hokkaido
@@ -5045,11 +5035,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
+View details♡ Save
+See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -5309,13 +5299,13 @@ You might also enjoy
 Hokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru Station
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carWorth the journeyBest views
@@ -5556,13 +5546,13 @@ You might also enjoy
 Osaka Castle: Go Inside or Just the Park? ¥1,200 for an 8-Floor Museum, a 50 m View and Toyotomi's Buried WallsOsaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)Wakayama Castle and Kuroshio Market in One Day Without a Car: Market First, Castle by 14:45Yoshino Cherry Blossoms 2027: Why We'd Go on 8 or 9 April, and When Nara Park Is the Better Day Trip From OsakaAkashi Uonotana at 2 p.m.: Too Late? No, That's When the Midday Catch Is InAkashiyaki vs Osaka Takoyaki: Same Octopus, Opposite Idea (Dip It in Broth, 15 Min from Kobe)
 More to discover in Osaka
 Picked from places our guides have checked.
-Eat the Midday Catch on Akashi's 400-Year-Old Fish StreetAkashi Uonotana fish market street · AkashiA 400-year-old covered fish street where the midday catch lands while you're still on the train: charcoal-grilled conger eel, sea bream at a standing bar and akashiyaki, 37 minutes from Osaka.
-View details♡ Save
 Glide Under Dotonbori's Neon on a Canal BoatTombori River Cruise (Dotonbori canal boat) · NambaTwenty minutes on the Dotonbori canal under nine bridges, with a guide, leaving every half hour from 11:00 to 21:00; 3 minutes from Namba Exit 14.
 View details♡ Save
 Taste Sake in Two Free Brewery MuseumsNada sake brewery museums (Hakutsuru and Kiku-Masamune) · Nada (Kobe)Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.
 View details♡ Save
 Walk Kobe Downhill, from Old Merchant Houses to the HarbourKobe Kitano and the harbour · KobeA downhill day in Kobe: the foreign merchants' houses on the hill, a long Kobe beef lunch, a Chinatown pork bun, then the harbour and Port Tower.
+View details♡ Save
+Go Up Shinsekai's Retro TowerTsutenkaku · TennojiShinsekai's retro tower: deck to 21:45; lit as a Christmas tree until 25 December.
 View details♡ Save
 Explore more like this
 Osaka beyond DotonboriMarketsDay trips from OsakaFamily-friendly activities
@@ -5992,13 +5982,13 @@ You might also enjoy
 Osaka This Winter: 4 Unique Things to Book (Sumo, Snow, Food, Mochi)What to Wear in Osaka in Winter: December, January and FebruaryKinosaki Onsen from Osaka in Winter: 2 h 44 by Kounotori, Six Open Baths and a Crab LunchKomyo-ji, Nagaokakyo Without a Car: Worth the Bus? Yes, ¥230 and Free Entry in WinterUji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi MochiOsaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)
 More to discover in Osaka
 Picked from places our guides have checked.
-Cycle Past Ancient Tombs and Stones in AsukaAsuka by bicycle (Ishibutai, the turtle stone, Asuka-dera) · AsukaCycle quiet farm lanes through the story from before Nara: a painted tomb, a turtle-faced rock, a giant stone tomb you walk into and Japan's first big temple, in four hours from Osaka.
-View details♡ Save
 Walk Kobe Downhill, from Old Merchant Houses to the HarbourKobe Kitano and the harbour · KobeA downhill day in Kobe: the foreign merchants' houses on the hill, a long Kobe beef lunch, a Chinatown pork bun, then the harbour and Port Tower.
 View details♡ Save
 Glide Under Dotonbori's Neon on a Canal BoatTombori River Cruise (Dotonbori canal boat) · NambaTwenty minutes on the Dotonbori canal under nine bridges, with a guide, leaving every half hour from 11:00 to 21:00; 3 minutes from Namba Exit 14.
 View details♡ Save
 Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
+View details♡ Save
+Sleep in a Temple on Mount Koya and Walk Okunoin's LanternsKoyasan (Okunoin and a temple night) · KoyasanA monastery town on a mountain two hours from Namba: walk Okunoin's cedar-and-lantern cemetery, then sleep in a temple, eat the monks' vegetarian dinner and join the 7:00 morning service.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesOsaka beyond DotonboriRainy-day ideas
@@ -6153,13 +6143,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -6319,8 +6309,6 @@ Japan eSIM on KlookMobile Suica and train times both need data from the moment y
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
@@ -6333,7 +6321,7 @@ Drink at an Ice Bar in an Ice VillageTomamu Ice Village · Tomamu · Evening / s
 View details♡ SaveView on map
 Goryokaku ParkHakodate · 1–2 hoursA star-shaped fort lined with cherry trees in early May.
 View details♡ SaveView on map
-♡ Save all 7 places
+♡ Save all 6 places
 Keep planning Hokkaido
 New Chitose Airport to Sapporo · Hokkaido rail pass: which one pays · Sapporo Station: which exit · Sapporo to Hakodate · Hakodate morning market · Otaru from Sapporo
 You might also enjoy
@@ -6422,9 +6410,7 @@ Tokyo SkytreeOshiage · 1.5 hoursDecks at 350 m and 450 m; ¥500 cheaper online 
 View details♡ SaveView on map
 Shinjuku GyoenShinjuku · 1.5 hoursShinjuku's big garden; in winter it only works if you start by about 14:00. Closed Mondays.
 View details♡ SaveView on map
-See the Imperial Family's New Year Greeting at the PalaceImperial Palace New Year greeting (2 January) · Imperial Palace · Allow for long linesWalk into the Imperial Palace on 2 January and see the Imperial Family wave from a balcony, about five times between 10:10 and 14:20; free, no booking.
-View details♡ SaveView on map
-♡ Save all 6 places
+♡ Save all 5 places
 Keep planning Tokyo
 Japan cherry blossom 2027: when and where · Kyoto cherry blossom spots by station · Senso-ji: morning or evening · Tokyo IC card or subway pass · Where to stay in Tokyo · Osaka cherry blossom spots by station · February cherry blossom near Tokyo
 You might also enjoy
@@ -6435,9 +6421,9 @@ Walk Across Tokyo Bay on the Rainbow BridgeRainbow Bridge walk to Odaiba · Odai
 View details♡ Save
 Cross Lake Ashi by Boat to Hakone Shrine's Red ToriiLake Ashi boat and Hakone Shrine · HakoneRide the ropeway over Owakudani's steam, cross Lake Ashi by boat, and walk to Hakone Shrine's red torii standing in the water; then the bus back.
 View details♡ Save
-Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · UenoThe big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.
-View details♡ Save
 Stand on an Open Rooftop 229 m UpShibuya Sky · ShibuyaAn open rooftop 229 m up; sunset slots sell out first, two weeks ahead.
+View details♡ Save
+See the Pagoda with Mt. Fuji BehindChureito Pagoda and Lake Kawaguchi · KawaguchikoThe pagoda-with-Fuji view (398 steps, free) and the lake shore, a day from Shinjuku.
 View details♡ Save
 Explore more like this
 Family-friendly activitiesRainy-day ideasTemples and shrinesFree things to do
@@ -6791,7 +6777,7 @@ Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Mu
 View details♡ Save
 Cruise Otaru Canal at NightOtaru Canal Cruise · OtaruA 40-minute night cruise on the canal, with heated seats and covers in winter; ¥2,000.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
+Tour the Sapporo Beer MuseumSapporo Beer Museum · Sapporo¥1,000 self-guided with an English audio guide, or a ¥2,000 tour with two beers.
 View details♡ Save
 Explore more like this
 Hokkaido without a carFamily-friendly activitiesWorth the journeyBest views
@@ -7082,13 +7068,13 @@ You might also enjoy
 Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at DuskHokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+View details♡ Save
+See Ice Towers in an Onsen VillageSounkyo Ice Waterfall Festival · SounkyoIce towers by the river at Sounkyo Onsen, lit until 21:30, ¥1,000.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carWorth the journey
@@ -7153,11 +7139,11 @@ More to discover in Osaka
 Picked from places our guides have checked.
 Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
 View details♡ Save
-Cycle Past Ancient Tombs and Stones in AsukaAsuka by bicycle (Ishibutai, the turtle stone, Asuka-dera) · AsukaCycle quiet farm lanes through the story from before Nara: a painted tomb, a turtle-faced rock, a giant stone tomb you walk into and Japan's first big temple, in four hours from Osaka.
-View details♡ Save
 Walk to a 33 m WaterfallMinoh Falls · MinohA 33 m waterfall at the top of a 2.7 km riverside path, 26 minutes from Umeda.
 View details♡ Save
 Glide Under Dotonbori's Neon on a Canal BoatTombori River Cruise (Dotonbori canal boat) · NambaTwenty minutes on the Dotonbori canal under nine bridges, with a guide, leaving every half hour from 11:00 to 21:00; 3 minutes from Namba Exit 14.
+View details♡ Save
+Walk from Nara's Great Buddha to Kasuga's LanternsTodai-ji Great Buddha and Kasuga Taisha · NaraOne walking loop from Kintetsu-Nara: the Great Buddha Hall, the free hillside veranda at Nigatsudo, then Kasuga Taisha's stone lanterns, about 4 hours with Isuien garden.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesRainy-day ideasFree things to do
@@ -7252,7 +7238,7 @@ Tour a Whisky Distillery, Then TasteNikka Yoichi Distillery · YoichiFree, booki
 View details♡ Save
 Catch a Live Squid, Eat It as SashimiEkini Market (squid fishing) · HakodateCatch a live squid in the tank and have it cut into sashimi on the spot, 7:00–14:00.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
+Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
 View details♡ Save
 Explore more like this
 Hokkaido without a carMore snow experiencesFamily-friendly activitiesPlaces that look unreal
@@ -7310,7 +7296,7 @@ Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 
 View details♡ Save
 Ride a Horse Sleigh Through Old HokkaidoHistorical Village of Hokkaido (horse sleigh) · SapporoAn open-air museum of old Hokkaido buildings where a horse pulls a sleigh down the main street on snowy weekends; ¥250.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -7766,11 +7752,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 See Ice Towers in an Onsen VillageSounkyo Ice Waterfall Festival · SounkyoIce towers by the river at Sounkyo Onsen, lit until 21:30, ¥1,000.
+View details♡ Save
+Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Explore more like this
 More snow experiencesPlaces that look unrealHokkaido without a carFamily-friendly activities
@@ -7861,13 +7847,13 @@ You might also enjoy
 Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen AfternoonHokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit UpNiseko This Winter: 4 Things Worth Booking, From the Airport Bus to a Snowshoe WalkSapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at KiroroRenting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesBest views
@@ -7954,9 +7940,9 @@ Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA s
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
+View details♡ Save
+Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -8034,9 +8020,7 @@ Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival'
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
-♡ Save all 5 places
+♡ Save all 4 places
 Keep planning
 Sapporo Snow Festival 2027 · An extra day from Sapporo · Sapporo everyday eats · New Chitose Airport to Sapporo · New Chitose Airport to Furano · Where to stay in Sapporo
 For the evenings: Sapporo winter evenings to book (Mt Moiwa at sunset, the Beer Garden lamb feast, a Susukino food night, a Jozankei onsen afternoon).
@@ -8046,7 +8030,7 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+Spend a Night in an Onsen TownNoboribetsu Onsen town · NoboribetsuHokkaido's best-known onsen town, below Hell Valley; day baths or a night.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
@@ -8133,13 +8117,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 200 m tube slide and free snowshoe loan.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -8215,8 +8199,6 @@ Ride a Ropeway Up to 1,300 mKurodake Ropeway · Sounkyo · 1–2 hoursFrom Sounk
 View details♡ SaveView on map
 Play on a Frozen Dam LakeTaisetsu Dam Lake winter park · Sounkyo · Half dayA normally closed dam lake that opens for 30 days as a frozen-lake park: tubing, ice fishing, a 300 m slider.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Sapporo Snow FestivalSapporo · EveningGiant snow sculptures in Odori Park and ice in Susukino, 4–11 February 2027.
@@ -8225,7 +8207,7 @@ Fish Through the Ice for SmeltWakasagi ice fishing (Barato River) · Sapporo · 
 View details♡ SaveView on map
 Snowshoe a Wild Winter Beach, Picnic on the SnowIshikari coast snowshoe walk · Ishikari · About 5 hours with pick-upSnowshoe a wild winter beach north of Sapporo with a nature guide, reading animal tracks in the snow, then an onigiri picnic outside: hotel pick-up at 9:00, back about 14:00.
 View details♡ SaveView on map
-♡ Save all 8 places
+♡ Save all 7 places
 Keep planning Hokkaido
 Asahiyama Zoo in winter · Lake Shikotsu Ice Festival 2027 · Sapporo Snow Festival 2027 · Tomamu Ice Village · Biei Blue Pond in winter
 Want it sorted? See Hokkaido winter tours worth booking: icebreakers, ice falls, the Blue Pond at night.
@@ -8239,7 +8221,7 @@ See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
-Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
+Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 200 m tube slide and free snowshoe loan.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -8506,13 +8488,11 @@ Shirahige FallsBiei · 30 minA waterfall pouring blue into the Biei River near S
 View details♡ SaveView on map
 Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival's big sculptures stand here in February.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Ningle TerraceFurano · 1 hourLittle wooden craft shops along a forest path, lit at dusk.
 View details♡ SaveView on map
-♡ Save all 7 places
+♡ Save all 6 places
 You might also enjoy
 Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen AfternoonHokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit UpNiseko This Winter: 4 Things Worth Booking, From the Airport Bus to a Snowshoe WalkSapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at KiroroRenting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
@@ -8523,7 +8503,7 @@ Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuI
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -8654,8 +8634,6 @@ Keep planning Hokkaido
 Hokkaido without a car · Noboribetsu from Sapporo: day trip or a night · Asahiyama Zoo in winter · Furano in winter · Biei's Blue Pond this winter · New Chitose Airport to Sapporo · Otaru from Sapporo · Abashiri drift ice cruise
 Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
@@ -8669,6 +8647,8 @@ View details♡ SaveView on map
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · Noboribetsu · Half dayA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ SaveView on map
 Tour a Whisky Distillery, Then TasteNikka Yoichi Distillery · Yoichi · 2 hoursFree, booking-only distillery tour with a tasting at the end; 5 min walk from JR Yoichi.
+View details♡ SaveView on map
+Watch Chocolate Being MadeRoyce' Chocolate World · New Chitose Airport · 30 minWatch chocolate being made, for free, between the airport's two terminals.
 View details♡ SaveView on map
 ♡ Save all 8 places
 You might also enjoy
@@ -9332,13 +9312,13 @@ You might also enjoy
 Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -9407,13 +9387,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Ride a Free 200 m Snow Tube SlideTakino Snow World · SapporoFree entry, a free 200 m tube slide and free snowshoe loan.
+View details♡ Save
+Ride a Horse Sleigh Through Old HokkaidoHistorical Village of Hokkaido (horse sleigh) · SapporoAn open-air museum of old Hokkaido buildings where a horse pulls a sleigh down the main street on snowy weekends; ¥250.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -10038,11 +10018,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Play on a Frozen Dam LakeTaisetsu Dam Lake winter park · SounkyoA normally closed dam lake that opens for 30 days as a frozen-lake park: tubing, ice fishing, a 300 m slider.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
+View details♡ Save
+See Ice Towers in an Onsen VillageSounkyo Ice Waterfall Festival · SounkyoIce towers by the river at Sounkyo Onsen, lit until 21:30, ¥1,000.
 View details♡ Save
 Explore more like this
 More snow experiencesFamily-friendly activitiesPlaces that look unrealHokkaido without a car
@@ -10295,10 +10275,6 @@ ICOCA card on KlookOne tap for Kintetsu from Abenobashi and the Midosuji Line; t
 Nara day tours on KlookIf you'd rather have a guide for the tombs and temples, or combine Asuka with Nara Park.
 Kintetsu Rail Pass on KlookWorth pricing if Asuka is one of several Kintetsu trips (Nara, Yoshino, Ise) in a few days.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
-Explore the places in this guide
-Save them to your list, see them on the map, or open more details in Discover.
-Cycle Past Ancient Tombs and Stones in AsukaAsuka by bicycle (Ishibutai, the turtle stone, Asuka-dera) · Asuka · About 4 hoursCycle quiet farm lanes through the story from before Nara: a painted tomb, a turtle-faced rock, a giant stone tomb you walk into and Japan's first big temple, in four hours from Osaka.
-View details♡ SaveView on map
 Keep planning
 Yoshino or Nara Park for cherry blossom · Todaiji, Kasuga and Isuien loop · Nara in winter · One extra day from Osaka · Tennoji Station: which exit
 You might also enjoy
@@ -10879,11 +10855,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Soak in Sapporo's Own Onsen TownJozankei Onsen · JozankeiSapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
+View details♡ Save
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -10956,10 +10932,6 @@ Hankyu Tourist Pass on KlookUnlimited Hankyu rides for a day or two: Takarazuka,
 Takarazuka Revue tickets on KlookIf you'd rather see the show after all, check what's on sale for your dates.
 Hotels in Osaka on ExpediaUmeda is the easy base: Hankyu trains to Takarazuka leave from there.
 Booking through us helps keep these guides free. Same price for you, a coffee for us ☕ Thank you!
-Explore the places in this guide
-Save them to your list, see them on the map, or open more details in Discover.
-Walk Takarazuka's Flower Road to a Rooftop GardenTakarazuka river town (Hanano-michi and the rooftop garden) · Takarazuka · Half dayA slow half day 33 minutes from Umeda, no show ticket needed: the flower road to the Revue's Grand Theater, a 1964 egg sandwich, and a free grassy rooftop over the river.
-View details♡ SaveView on map
 Keep planning
 Half a day free in Osaka · Minoh Falls to Katsuoji · Arima Onsen: day bath or overnight · Osaka Station vs Umeda
 You might also enjoy
@@ -11013,9 +10985,6 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Marunouchi IlluminationMarunouchi · 45 minAbout 1.2 km of lit trees on Naka-dori, a minute from Tokyo Station; the longest-running and free.
 View details♡ SaveView on map
-See the Imperial Family's New Year Greeting at the PalaceImperial Palace New Year greeting (2 January) · Imperial Palace · Allow for long linesWalk into the Imperial Palace on 2 January and see the Imperial Family wave from a balcony, about five times between 10:10 and 14:20; free, no booking.
-View details♡ SaveView on map
-♡ Save all 2 places
 Keep planning
 Tokyo Station: which exit · Tokyo Station lockers · Food near Tokyo Station · Tokyo to Kyoto and Osaka by Shinkansen · Sapporo Station step-free
 You might also enjoy
@@ -11024,11 +10993,11 @@ More to discover in Tokyo
 Picked from places our guides have checked.
 Visit Tokyo's Oldest Temple After DarkSenso-ji · AsakusaTokyo's oldest temple: grounds open 24 hours and free, gates and pagoda lit until about 23:00.
 View details♡ Save
-Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · UenoThe big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.
+Book a Private Open-Air Onsen in HakoneHakone Yuryo (day onsen with private open-air baths) · Hakone-YumotoA day onsen 3 minutes by free shuttle from Hakone-Yumoto: open-air baths, and 19 private open-air bath rooms you book to the minute.
 View details♡ Save
-Catch Lucky Beans Thrown by Sumo WrestlersSetsubun bean-throwing at Zojo-ji · ShibaOn 3 February sumo wrestlers and actors throw roasted beans from a stage at Zojo-ji, with Tokyo Tower behind.
+Climb Tokyo Tower's 600 Open-Air StepsTokyo Tower · ShibaMain Deck at 150 m, open to 23:00; on weekends you can climb 600 open-air steps.
 View details♡ Save
-Watch Young Kabuki Stars in Asakusa at New YearShinshun Asakusa Kabuki (young stars, New Year) · AsakusaKabuki in Asakusa where young actors get the big roles and one greets the audience before each show; with a passport, a ¥10,000 seat is ¥7,000 on the day.
+Soak Around Kusatsu's Steaming Yubatake and Watch the YumomiKusatsu Onsen: the Yubatake, yumomi and snow baths · Kusatsu (Gunma)A steaming square of wooden hot-water channels at 1,200 m, three big public baths and two free ones, and the yumomi show: about 4 hours from Shinjuku by direct bus.
 View details♡ Save
 Explore more like this
 Free things to doWinter lightsDay trips from TokyoA different side of Tokyo
@@ -11466,10 +11435,6 @@ One more thing: ¥700 for the view over the Akashi Strait
 About 15 minutes' walk east of the station (3 minutes from Sanyo Hitomarumae), the Akashi Municipal Planetarium has observation floors on its 13th and 14th floors looking out over the Akashi Strait. One ¥700 ticket covers the view, the exhibits and the planetarium (shows take numbered tickets handed out from opening). It's open 9:30–17:00 with last entry at 16:30, which fits after a 2 p.m. market visit; closed Mondays, the 2nd Tuesday of the month and at year-end.
 Source: Akashi Municipal Planetarium official site (am12.jp). Checked 9 December 2026.
 Some links on this page are affiliate links. If you book through them, Japan by Station may earn a small commission at no extra cost to you. Prices and hours change, so check before you go.
-Explore the places in this guide
-Save them to your list, see them on the map, or open more details in Discover.
-Eat the Midday Catch on Akashi's 400-Year-Old Fish StreetAkashi Uonotana fish market street · Akashi · An afternoonA 400-year-old covered fish street where the midday catch lands while you're still on the train: charcoal-grilled conger eel, sea bream at a standing bar and akashiyaki, 37 minutes from Osaka.
-View details♡ SaveView on map
 Keep planning
 Himeji castle and garden, back by six · Akashiyaki vs Osaka takoyaki · Kobe beef for ¥8,000 · Nada sake: two breweries after lunch · One extra day from Osaka
 You might also enjoy
@@ -11663,22 +11628,20 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ SaveView on map
 Ningle TerraceFurano · 1 hourLittle wooden craft shops along a forest path, lit at dusk.
 View details♡ SaveView on map
-♡ Save all 4 places
+♡ Save all 3 places
 You might also enjoy
 Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at DuskRenting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City SkiingSapporo in December 2026: White Illumination and the Christmas Market
 More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
@@ -11758,9 +11721,9 @@ Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA s
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
+View details♡ Save
+Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -12474,8 +12437,6 @@ Ride a Free 200 m Snow Tube SlideTakino Snow World · Sapporo · Half dayFree en
 View details♡ SaveView on map
 Ride a Snowmobile Near SapporoSnowmobile Land Sapporo · Sapporo · Half dayAbout 90 km of snowmobile course in the hills west of Sapporo; tours pick you up at your hotel.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
@@ -12484,6 +12445,8 @@ Spend a Night in an Onsen TownNoboribetsu Onsen town · Noboribetsu · Half dayH
 View details♡ SaveView on map
 Fish Through the Ice for SmeltWakasagi ice fishing (Barato River) · Sapporo · Half dayFishing for smelt through a hole in the ice, 30–40 minutes by car from Sapporo; easiest on a half-day tour.
 View details♡ SaveView on map
+Snowshoe a Wild Winter Beach, Picnic on the SnowIshikari coast snowshoe walk · Ishikari · About 5 hours with pick-upSnowshoe a wild winter beach north of Sapporo with a nature guide, reading animal tracks in the snow, then an onigiri picnic outside: hotel pick-up at 9:00, back about 14:00.
+View details♡ SaveView on map
 ♡ Save all 8 places
 You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
@@ -12491,11 +12454,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
+Ride a Horse Sleigh Through Old HokkaidoHistorical Village of Hokkaido (horse sleigh) · SapporoAn open-air museum of old Hokkaido buildings where a horse pulls a sleigh down the main street on snowy weekends; ¥250.
+View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
-View details♡ Save
-Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
+Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -12863,13 +12826,13 @@ You might also enjoy
 Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen AfternoonHokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit UpNiseko This Winter: 4 Things Worth Booking, From the Airport Bus to a Snowshoe WalkSapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at KiroroRenting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway PassHokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carWorth the journeyDay trips from Sapporo
@@ -13521,9 +13484,7 @@ DotonboriNamba · 1–2 hoursThe canal street at the heart of Namba, about 3 min
 View details♡ SaveView on map
 Graze Through Kuromon MarketKuromon Market · Namba · 1–2 hoursAbout 150 shops on 580 m: go Monday to Saturday before noon, tuna first.
 View details♡ SaveView on map
-Eat the Midday Catch on Akashi's 400-Year-Old Fish StreetAkashi Uonotana fish market street · Akashi · An afternoonA 400-year-old covered fish street where the midday catch lands while you're still on the train: charcoal-grilled conger eel, sea bream at a standing bar and akashiyaki, 37 minutes from Osaka.
-View details♡ SaveView on map
-♡ Save all 4 places
+♡ Save all 3 places
 Keep planning
 How Japan's food halls work · Hankyu or Hanshin food hall · Food near Namba Station · Osaka Christmas food 2026 · Osaka dishes visitors never order · A Shinsaibashi room for two suitcases
 You might also enjoy
@@ -13534,12 +13495,12 @@ Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouse
 View details♡ Save
 Watch Kobe and Osaka Bay Light Up from Mount RokkoMount Rokko night view (Rokko Garden Terrace) · Mount RokkoKobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.
 View details♡ Save
+Watch Sunset from an Open-Air RooftopUmeda Sky Building (Kuchu Teien Observatory) · UmedaAn open-air rooftop deck 11 minutes from Osaka Station; sunset then the lights, open to 22:30.
+View details♡ Save
 Feed the Bowing Deer of NaraNara Park deer (and the winter deer call) · Nara1,687 wild deer that bow for a ¥200 cracker, 41 minutes from Namba; on set winter mornings a keeper's horn calls them out of the woods.
 View details♡ Save
-Sleep in a Temple on Mount Koya and Walk Okunoin's LanternsKoyasan (Okunoin and a temple night) · KoyasanA monastery town on a mountain two hours from Namba: walk Okunoin's cedar-and-lantern cemetery, then sleep in a temple, eat the monks' vegetarian dinner and join the 7:00 morning service.
-View details♡ Save
 Explore more like this
-Day trips from OsakaOsaka beyond DotonboriFree things to doWinter lights
+Osaka beyond DotonboriFree things to doWinter lightsMarkets
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Nikko Shrines + Lake Chuzenji in One Day: Possible, If You're on a Lake Bus by 13:30
@@ -14201,25 +14162,22 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Midosuji IlluminationUmeda · 1 hourAbout 4 km of lit ginkgo trees down Midosuji, from Umeda to Namba, free.
 View details♡ SaveView on map
-Eat the Midday Catch on Akashi's 400-Year-Old Fish StreetAkashi Uonotana fish market street · Akashi · An afternoonA 400-year-old covered fish street where the midday catch lands while you're still on the train: charcoal-grilled conger eel, sea bream at a standing bar and akashiyaki, 37 minutes from Osaka.
-View details♡ SaveView on map
-♡ Save all 2 places
 Keep planning
 Food near Osaka/Umeda Station · Osaka Christmas food 2026 · How Japan's food halls work · Osaka Station vs Umeda · Osaka Station coin lockers · Namba food halls: Takashimaya or Daimaru
 You might also enjoy
 Arima Onsen: Day Bath or Overnight? ¥650 Bath, ¥7,920 Ryokan Lunch, or ¥44,000 a NightCup Noodles Museum Ikeda: Design a Cup, Make Noodles, or Just Explore?Kobe Kitano and the Waterfront in One Day: Yes, If Lunch Starts by Noon (Downhill All the Way, Back in Osaka in 25 Minutes)Minoh Falls in Autumn: Leave Osaka at 1, Back Before Dark?Minoh Falls to Katsuo-ji: Walk On, or Take the Bus?Mount Rokko Night View: Can You Get Back to Osaka? Yes, Last Cable 21:10 (Last Bus 18:35 on Weekdays)
 More to discover in Osaka
 Picked from places our guides have checked.
-Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
-View details♡ Save
 Watch Kobe and Osaka Bay Light Up from Mount RokkoMount Rokko night view (Rokko Garden Terrace) · Mount RokkoKobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.
 View details♡ Save
-Graze Through Kuromon MarketKuromon Market · NambaAbout 150 shops on 580 m: go Monday to Saturday before noon, tuna first.
+Watch Sunset from an Open-Air RooftopUmeda Sky Building (Kuchu Teien Observatory) · UmedaAn open-air rooftop deck 11 minutes from Osaka Station; sunset then the lights, open to 22:30.
+View details♡ Save
+Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
 View details♡ Save
 Feed the Bowing Deer of NaraNara Park deer (and the winter deer call) · Nara1,687 wild deer that bow for a ¥200 cracker, 41 minutes from Namba; on set winter mornings a keeper's horn calls them out of the woods.
 View details♡ Save
 Explore more like this
-Day trips from OsakaOsaka beyond DotonboriFree things to doWinter lights
+Free things to doWinter lightsDay trips from OsakaFamily-friendly activities
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Food Near Ueno Station: Soba From 6:00, Eel by the Pond, Skewers Until 23:30
@@ -14555,8 +14513,6 @@ Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival'
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
@@ -14567,6 +14523,8 @@ Otaru CanalOtaru · Half dayA 1,140 m canal with 63 gas lamps lit from dusk, old
 View details♡ SaveView on map
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · Sapporo · 1–2 hoursSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ SaveView on map
+Ningle TerraceFurano · 1 hourLittle wooden craft shops along a forest path, lit at dusk.
+View details♡ SaveView on map
 ♡ Save all 8 places
 You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
@@ -14574,11 +14532,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -15442,9 +15400,7 @@ See Ginzan Onsen's Gas Lamps in the SnowGinzan Onsen and the Zao snow monsters �
 View details♡ SaveView on map
 Marunouchi IlluminationMarunouchi · 45 minAbout 1.2 km of lit trees on Naka-dori, a minute from Tokyo Station; the longest-running and free.
 View details♡ SaveView on map
-See the Imperial Family's New Year Greeting at the PalaceImperial Palace New Year greeting (2 January) · Imperial Palace · Allow for long linesWalk into the Imperial Palace on 2 January and see the Imperial Family wave from a balcony, about five times between 10:10 and 14:20; free, no booking.
-View details♡ SaveView on map
-♡ Save all 6 places
+♡ Save all 5 places
 Keep planning
 Tokyo Station step-free: which gates have lifts · Food near Tokyo Station · Tokyo Station lockers · Tokyo to Kyoto and Osaka by Shinkansen · Tokyo airport: which train
 You might also enjoy
@@ -15455,9 +15411,9 @@ Soak Around Kusatsu's Steaming Yubatake and Watch the YumomiKusatsu Onsen: the Y
 View details♡ Save
 Warm Your Feet in Atami's Hot-Spring Footbath by the SeaAtami: fish lunch, hot-spring footbath and the sea · AtamiA seaside hot-spring town 45 minutes from Tokyo by Kodama: a dried-fish lunch, warm feet in the free footbath by the station, and in January the earliest cherry blossom near Tokyo.
 View details♡ Save
-Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · UenoThe big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.
-View details♡ Save
 Book a Private Open-Air Onsen in HakoneHakone Yuryo (day onsen with private open-air baths) · Hakone-YumotoA day onsen 3 minutes by free shuttle from Hakone-Yumoto: open-air baths, and 19 private open-air bath rooms you book to the minute.
+View details♡ Save
+Take the Bullet Train Straight to a Ski SlopeGALA Yuzawa (snow day by Shinkansen) · Yuzawa (Niigata)Tokyo Station to a ski slope in 71 minutes: the bullet train stops inside the ski centre and the gondola is on the same floor. Ski, sled, or just ride up for the snowy views and an onsen.
 View details♡ Save
 Explore more like this
 Day trips from TokyoFamily-friendly activitiesRainy-day ideasFree things to do
@@ -15465,74 +15421,142 @@ There's more to discover in Japan.Find new places, unforgettable experiences and
 
 ## Ueno Station Coin Lockers: 119 Large Lockers in One Passage, 20 Extra-Large, and a Skyliner Bag Counter
 URL: https://japanbystation.com/ueno-station-coin-lockers
-City: Tokyo · Facts checked: 2026-12-16
+City: Tokyo · Facts checked: 2026-12-23
 
 Key facts:
-- Ueno has 21 locker banks: 13 JR, 5 Tokyo Metro, 3 Keisei (JR East, Oct 2026 data).
-- Most large lockers: inside the JR Shinobazu gate passage (119 large) and inside the Park gate (100 large).
+- Ueno has 21 locker banks: 13 JR, 5 Tokyo Metro, 3 Keisei (JR East, October 2026 data).
+- Most large lockers: inside the JR Shinobazu gate passage (119) and inside the Park gate (100); 44 more on the quiet Iriya side.
 - Extra-large (LL) lockers: only 20, outside the Shinobazu gate, turn right.
-- Keisei Ueno baggage counter outside the gates, 9:00–18:00, no regular closing day; Keisei Ueno → Narita same-day delivery ¥4,000 a suitcase if dropped by 12:00.
+- JR counter, 3F inside the Park gate: 10:00–20:00, ¥1,000 a day for a suitcase, up to 30 days; same-day hotel delivery from ¥1,800 if dropped 10:00–14:00.
+- Keisei Ueno counter outside the gates, 9:00–18:00; same-day delivery to Narita ¥4,000 if dropped by 12:00.
 
-Head for the Shinobazu gate: the passage just inside it holds 119 large lockers, the most at Ueno, and the only 20 extra-large ones at JR Ueno are just outside it. Off the Skyliner, Keisei Ueno has a staffed bag counter, 9:00–18:00. Counts from JR East (October 2026 data), checked 7 December 2026.
-Photo: Nesnad, CC BY 3.0, via Wikimedia Commons · About a 4-minute read · facts checked 7 December 2026 · How we check
-📌 Save this: where Ueno's big lockers are, gate by gate. Tap the image to download it (checked 7 December 2026).
+Head for the Shinobazu gate: the passage just inside it holds 119 large lockers, the most at Ueno, and JR Ueno's only 20 extra-large ones are just outside it. Lockers full? JR's counter inside the Park gate takes a suitcase for ¥1,000 a day, 10:00–20:00, and can send it to your hotel the same day. Checked 23 December 2026.
+Photo: Nesnad, CC BY 3.0, via Wikimedia Commons · About a 10-minute read · Updated 23 December 2026 · facts checked against JR East, JR East Logistics, Keisei, Tokyo National Museum and Ueno Zoo pages on 23 December 2026 · How we check
+📌 Save this: where Ueno's big lockers are, gate by gate. Tap the image to download it (locker counts re-checked 23 December 2026).
 📶 Checking which lockers are free is easiest on the JR East app or Multi ecube, so data on your phone helps: a Japan eSIM from Airalo works the moment you land.
+We ran the numbers: six ways to leave a suitcase at Ueno
+Prices for one checked suitcase (up to 200 cm in length + width + height), from each operator's own page or announcement, checked 23 December 2026. "A day" means a calendar day: drop it at 19:00, collect it at 10:00 the next morning, and you pay for two.
+OptionOne suitcaseLongestHoursBest forThe catch
+JR coin locker (L)about ¥900–1,000 a day3 daysFirst to last trainA few hours in the park or AmeyokoAlmost all cashless; gone by late morning on busy days
+JR extra-large locker (LL)price on the screen3 daysFirst to last trainA huge case, or a case plus a bagOnly 20, all outside the Shinobazu gate
+JR counter, walk in¥1,000 a day30 days10:00–20:00A night or more away from TokyoInside the Park gate; no pick-up after 20:00
+JR counter, booked online¥1,40030 days10:00–20:00Peak days (30 Dec, 3 Jan)Card only; costs more than walking in
+JR counter → your hotel¥1,800 (to 140 cm) · ¥2,000 (160) · ¥3,000 (250)Same dayDrop 10:00–14:00Sightseeing first, check in laterHotels in the 23 wards + Urayasu only, no Airbnb
+Keisei counter → Narita¥4,000 (to 200 cm, 30 kg)Same dayDrop by 12:00Last day: fly out hands-freeCollect at Narita 16:00–21:00 only
+Two nights in Nikko or an onsen town, for example: a locker can't do it (Ueno's lockers keep bags 3 days at most, counting the first day, and a weekend trip runs over easily). The JR counter can: leave the case on Friday at 10:30, collect it on Sunday before 20:00, and that's three calendar days, ¥3,000 for a suitcase. The same weekend in lockers would be about ¥2,700–3,000 and right at the limit.
+We suggest: for a few hours, use the large lockers inside the Shinobazu gate (119 of them) and pay with an IC card. For a night or more, or any day from 29 December to 4 January, hand the case to the JR counter inside the Park gate, booked online if you want certainty. Off the Skyliner in daytime, the Keisei Ueno counter (9:00–18:00) is the easiest stop of all. Not sure which gate is which? Our Ueno Station exit guide maps all four.
+Sources: JR East JRE Media locker guides (Ueno, updated 14 Oct 2026; Tokyo, 20 Oct 2025), JR East Logistics storage and delivery pages, Impress Watch on online booking (16 Dec 2026), Impress Travel Watch on Keisei's Narita delivery (14 Jan 2026), LIVE JAPAN (3-day limit, 12 Jun 2025). Checked 23 December 2026.
+Book aheadRadical Storage lists shops around UenoIf the station lockers are full, or you're staying near Ueno but out late, Radical Storage lists shops around Ueno that hold bags, booked in English.
+See prices on Radical Storage →Affiliate link: same price for you, and it helps keep these guides free.
 Who this page suits, and who it doesn't
 Good fitOff the Skyliner from Narita before hotel check-in
 A museum or zoo day in Ueno Park with a case
+A night away by Shinkansen from Ueno, back through Ueno
 A last afternoon before the train to the airport
 Think twiceOnly coins: almost every JR locker here is cashless
 Two huge cases: there are only 20 extra-large lockers
-Back after 18:00 for the Keisei counter: it closes then
-We suggest: one normal suitcase, use the large lockers in the passage inside the Shinobazu gate (119 of them). An oversized case, try the 20 extra-large lockers just outside the Shinobazu gate on the right. Arriving on the Skyliner in the daytime, hand the case to the Keisei Ueno counter and walk on. Not sure which gate is which? Our Ueno Station exit guide maps all four.
-Where the big lockers are, gate by gate
-JR East counts 21 locker banks around Ueno: 13 JR, 5 Tokyo Metro and 3 Keisei. They are not spread evenly. Most large lockers sit inside two gates, so the gate you use matters more than anything else.
+Back after 20:00: both staffed counters will be shut
+Staying in an Airbnb: hotel delivery won't go there
+Next upKusatsu Onsen from Tokyo in Winter: the ¥4,000 Bus, the 3-Hour Train, and Which Baths to UseTokyo to Kusatsu's steaming Yubatake by bus for ¥4,000 or by train in under 3 hours. Last The 21 locker banks, by where you're going
+JR East counts 21 locker banks around Ueno: 13 JR, 5 Tokyo Metro and 3 Keisei. They are not spread evenly. Almost all the large lockers sit inside two JR gates, so the gate you use matters more than anything else. Counts are JR East's, as of October 2026.
 Going toWhere the lockers areLargeOther sizes
 Ameyoko, Keisei, the pondInside the Shinobazu gate, in the Shinobazu passage119M 72 · S 77 · SS 5
 Same side, oversized caseOutside the Shinobazu gate, turn right56 + 20 LLM 30 · S 33
 Ueno Park, museums, zooInside the Park gate, turn right in the north-south passage100M 44 · S 44
-Off the Joban line or ShinkansenInside the Central gate, by platform 1745M 47 · S 50 · SS 10
-Main entrance, street sideOutside the Central gate, underground passage23M 23 · S 23
-Four smaller banks sit outside the Iriya gate on the east side (by the panda statue and near the Iriya ticket office), with only a handful of large lockers each. If you're on the Iriya side with a big case, walk through to the Park or Shinobazu banks instead.
-"Inside" means inside the JR ticket gates: you need to be travelling through, or pay to enter.
-Station lockers come in sizes from SS to LL; this bank is at Osaka Station (June 2026), not Ueno. Photo: TKdows 2026, CC0, via Wikimedia Commons
-Book aheadRadical Storage lists shops around UenoIf the station lockers are full, or you're staying near Ueno but out late, Radical Storage lists shops around Ueno that hold bags, booked in English.
-See prices on Radical Storage →Affiliate link: same price for you, and it helps keep these guides free.
-Next upKusatsu Onsen from Tokyo in Winter: the ¥4,000 Bus, the 3-Hour Train, and Which Baths to UseTokyo to Kusatsu's steaming Yubatake by bus for ¥4,000 or by train in under 3 hours. Last Sizes, prices and paying
-JR East uses five sizes: SS (a handbag), S (a carry-on roller bag), M (carry-on plus shopping), L (a large suitcase) and LL (a large suitcase plus another bag). JR East's own locker guide for Tokyo Station lists about ¥300 for SS, ¥500 for S, ¥700–800 for M and ¥900–1,000 for L a day, and lockers booked through Multi ecube cost ¥100–200 more in busy seasons. LIVE JAPAN lists ¥500 / ¥700 / ¥900 for Ueno's S, M and L. Take those as a guide: the price on the locker screen is the one you pay.
-Bring an IC card. Nearly every JR locker at Ueno is cashless or takes only IC cards like Suica; just a few lockers outside the Shinobazu gate and one on the Joban platform take cash. Top up your card at a ticket machine before you go looking. You can see which lockers are free on the JR East app, and book some ahead through Multi ecube.
-Not sure how much it all adds up to? Here's a quick comparison for one large suitcase, using the prices above:
-OptionCostGood for
-JR large locker, 1 dayabout ¥900–1,000A few hours in Ueno Park or Ameyoko
-JR same-day delivery to your hotel¥1,800 (140 cm bag)Going sightseeing, not back to Ueno
-Keisei Ueno → Narita, same day¥4,000Last day: fly out hands-free
-Prices from JR East, LIVE JAPAN and Impress Watch reports of the JR East and Keisei services, checked 7 December 2026.
+Off the Joban line or ShinkansenInside the Central gate, by platform 17 (the Joban limited express platform)45M 47 · S 50 · SS 10
+Shinkansen transferInside the Central gate, next to the Shinkansen gate11M 11 · S 11
+East side, Iriya and Inaricho hotelsOutside the Iriya gate: left, down the stairs, in the Iriya passage30M 16 · S 16
+Main entrance, street sideOutside the Central gate, in the underground passage below the main entrance23M 23 · S 23
+Changing lines inside the stationTop of the stairs in the central transfer passage7M 7 · S 7
+Three more small JR banks sit outside the Iriya gate: beside the panda statue (5 large), by the Iriya ticket office (2 large) and under the stairs next to it (7 large). Together with the Iriya passage that's 44 large lockers on the east side, more than most visitors expect, and far from the crowds heading for the park.
+Tokyo Metro (Ginza and Hibiya lines) has five banks of its own: before the passage to Exits 1 and 2, at the T-junction before Exits 7 and 8, straight ahead as you leave the Hibiya line gates, just inside the Ginza line gates, and near Exit 5b. Keisei has three, all on the way from its ticket gates towards the Keisei Ueno car park.
+"Inside" means inside the JR ticket gates: you need to be travelling through, or pay to enter. Source: JR East JRE Media, "Ueno Station lockers, all 21 places", updated 14 October 2026, which also lists Tokyo Metro's and Keisei's banks from their station maps.
+JR Ueno's Shinobazu gate: the side for Ameyoko, the pond and Keisei Ueno. Photo: Mister0124, CC BY-SA 4.0, via Wikimedia Commons
+From the ticket gate: five walks to a locker or a counter
+Walks taken from the directions in JR East's locker guide (14 October 2026) and the JR East and Keisei station maps, checked 23 December 2026. We give them as the operators describe them; follow the station's own locker signs on the day.
+Off any JR train, most lockers Follow the signs for the Shinobazu gate (不忍改札). The large lockers line the Shinobazu passage before you reach the gate, so you never leave the paid area. If they're full, walk straight on past the gate area to the end of the passage and turn right for 7 more large lockers at the top of the stairs in the central transfer passage.
+Shinobazu gate, the extra-large ones Go out through the Shinobazu gate and turn right. This bank has the 20 LL lockers plus 56 large, and some of its lockers take cash.
+Park gate, lockers and the JR counter Enter through the Park gate (公園改札) and turn right into the north-south passage for 100 large lockers. JR East Logistics' staffed counter is on the 3F concourse, also inside the Park gate.
+Off the Shinkansen Come up through the Shinkansen transfer gate; 11 large lockers stand right beside it, and the bigger bank (45 large) is next to platform 17, the Joban line limited-express platform, one of the few spots inside the gates with a cash locker.
+Off the Skyliner Out of the Keisei ticket gates (B1F), the staffed baggage counter is outside the gates, next to the Tokyo Tourist Information Center. Keisei's own lockers are on the way towards the car park. For JR, walk about 300 m (5–8 minutes; allow 10 with a case) to the JR Shinobazu gate.
+The Park exit on 30 December 2021: inside this gate: 100 large lockers and the JR baggage counter. Photo: Nesnad, CC BY 4.0, via Wikimedia Commons
+Early or late at a gate: JR East keeps staff at all four gates from the first to the last train, but at the Shinobazu gate a remote operator answers the help call before 7:00, and at the Park gate before 8:00 and after 20:00. If you need a person to help with a jammed locker early in the morning, the Central gate is the safest bet.
+Sizes, prices and paying
+JR East uses five sizes: SS (a handbag), S (a carry-on roller bag), M (carry-on plus shopping), L (a large suitcase) and LL (a large suitcase plus another bag). Its locker guide for Tokyo Station lists about ¥300 for SS, ¥500 for S, ¥700–800 for M and ¥900–1,000 for L a day, and Multi ecube lockers add ¥100–200 for M and L in busy seasons. LIVE JAPAN lists ¥500 / ¥700 / ¥900 for Ueno's S, M and L, at JR and at Keisei, with 3 days as the longest you can leave a bag, counting the first day. Take those as a guide: the price on the locker screen is the one you pay.
+Bring an IC card. Nearly every JR locker at Ueno is cashless or takes only IC cards like Suica; only some lockers outside the Shinobazu gate and one bank by platform 17 take cash. Top up your card at a ticket machine before you go looking (our IC card or subway pass guide explains which card to get). The JR East app shows the locker banks and which are free, and Multi ecube lets you check in real time and book some JR lockers ahead.
+Station lockers come in sizes from SS to LL; this bank, with its touch-screen panel, is at Osaka Station (June 2026), not Ueno, but JR lockers work the same way. Photo: TKdows 2026, CC0, via Wikimedia Commons
+The JR counter inside the Park gate: 30 days, or straight to your hotel
+JR East Logistics runs Ueno's staffed baggage storage counter on the 3F concourse, inside the Park gate. It is open 10:00–20:00 daily and keeps bags for up to 30 days, charged per bag per calendar day: ¥500 for a bag up to 100 cm (three sides added), ¥1,000 up to 200 cm, ¥2,000 above that. A small bag strapped to a suitcase counts as a second bag. You must collect before 20:00; there is no late pick-up.
+New this month: from 21 December 2026 the counter can be booked online in advance, with no booking deadline at Ueno. Booked prices are higher than walking in (¥700 / ¥1,400 / ¥2,500 by the same sizes, card only), so we'd only book for the peak days below or a fixed arrival you can't risk.
+Send it to your hotel instead. The same counter takes bags from 10:00 to 14:00 for same-day delivery to hotels in Tokyo's 23 wards and Urayasu (the Tokyo Disney Resort city): ¥1,800 for a bag up to 140 cm, ¥2,000 up to 160 cm, ¥3,000 up to 250 cm. No booking is needed; bring your hotel's name and address, the stay date and the guest name. It won't deliver to private rentals or Airbnb-type stays that don't accept parcels.
+Source: JR East Logistics "store your bags" and "send your bags" pages (counter hours, prices, delivery sizes), Impress Watch 16 December 2026 (online booking prices). Checked 23 December 2026.
 Off the Skyliner: Keisei Ueno's lockers and bag counter
-Keisei Ueno is a separate station from JR Ueno. Its ticket gates are one floor below the street (B1F) and the platforms one floor lower. Keisei's three locker banks are all along the way from the ticket gates towards the Keisei Ueno car park and the taxi stand.
-If the lockers are full, or you'd rather not search, the Keisei Ueno baggage counter is outside the gates, open 9:00–18:00 with no regular closing day. The Tokyo Tourist Information Center Keisei Ueno is next to it (9:30–18:30) for maps and questions.
-Already inside JR Ueno, or leaving a bag for days? JR East has its own staffed counter on the 3F concourse, inside the Park gate, open 10:00–20:00 daily. It keeps bags for up to 30 days: ¥500 a day for a small one, ¥1,000 for a suitcase up to 200 cm in total, ¥2,000 above that.
-From the ticket gate to JR: Keisei Ueno and JR Ueno aren't connected inside. You walk about 300 m, outdoors or through the underground passage under Ueno's main street, about 5–8 minutes; allow 10 with a suitcase. The JR Shinobazu gate is the closest JR gate, which is also where the biggest lockers are.
-Keisei Ueno's ticket gates, where the Skyliner arrives. Photo: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
-Coming the other way on your last day? Keisei now sends suitcases from Keisei Ueno to Narita Airport the same day: drop the case at the counter by 12:00 and collect it at the JAL ABC counter in Terminal 1 (North Wing) or Terminal 2 between 16:00 and 21:00. It costs ¥4,000 for a suitcase up to 200 cm (three sides) and 30 kg. Our Tokyo airport train guide compares the Skyliner (41 minutes from Narita Terminal 2·3, ¥2,470) with the other trains.
+Keisei Ueno is a separate station from JR Ueno, tucked under the edge of Ueno Park. Keisei gives 41 minutes for the Skyliner from Narita Terminal 2·3. Its ticket gates are one floor below the street (B1F). The Keisei Ueno baggage counter is outside the gates, open 9:00–18:00 with no regular closing day, and it takes bags even if you didn't arrive on the Skyliner.
+While you're there, Keisei lists a few useful stops outside its gates: the Tokyo Tourist Information Center Keisei Ueno (9:30–18:30) for maps and questions, a FamilyMart (6:00–23:00), a Travelex exchange counter (6:15–19:00), a Matsumoto Kiyoshi drugstore (9:00–22:00), a Delifrance bakery café (6:30–20:30, to 20:00 on Sundays and holidays) and ChargeSPOT phone batteries from the first to the last train.
+Keisei Ueno's gates, about 300 m from JR. Photo: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
+Your last day, the other way round. Since 16 January 2026 Keisei sends suitcases from Keisei Ueno to Narita Airport the same day: hand the case to the counter by 12:00, and collect it at the JAL ABC counter in Terminal 1 (North Wing) or Terminal 2 between 16:00 and 21:00. It costs ¥4,000 for a suitcase up to 200 cm and 30 kg, ¥5,000 for a snowboard or golf bag. That leaves a whole afternoon in Ueno with nothing to carry. Our Tokyo airport train guide compares the Skyliner with the other trains to Narita and Haneda.
+Sources: Keisei Keisei Ueno station page (counter, shops and hours), Keisei Skyliner Ueno directions (41 minutes), LIVE JAPAN Narita–Ueno guide (300 m transfer; updated 27 Feb 2026), Impress Travel Watch 14 January 2026 (Narita delivery). Checked 23 December 2026.
 Ueno Park: leave the suitcase before you go up
-This catches people out. Since 1 August 2026 the Tokyo National Museum doesn't allow suitcases or other wheeled luggage on its grounds, and since September there are bag checks at the Main Gate. Leave the case at the station first: the Park gate's 100 large lockers are the closest.
-Ueno Zoo has its own lockers, by the East Garden stroller rental and in front of the Benten Gate in the West Garden. They are cheap (¥100–500), and each site has 4 extra-large lockers (56 × 115 × 64 cm, ¥500). There are only four, so don't count on them, and the zoo's page doesn't say whether they're before or after the ticket gates.
-Hungry once you're bag-free? Food near Ueno Station has soba from 6:00, eel by the pond and Ameyoko skewers by exit.
-Before you flyJapan eSIM from AiraloSet it up before you fly, so maps and train apps work the moment you land.
-See plans on Airalo →Affiliate link: same price for you, and it helps keep these guides free.
-Lockers full? Three ways out
-Same-day delivery to your hotel: JR East's hands-free service picks bags up at Ueno and delivers them the same day to hotels in Tokyo's 23 wards or Urayasu. A 140 cm bag costs ¥1,800. Book online up to 30 days ahead, or walk up on the day; bring your hotel booking details.
-The Keisei Ueno counter (9:00–18:00), even if you didn't arrive by Keisei.
+This catches people out. Since 1 August 2026 the Tokyo National Museum doesn't allow suitcases inside, and since 8 September everyone passes metal detectors and a bag check at the Main Gate. The museum is about 10 minutes' walk from JR Ueno; leave the case first at the 100 large lockers inside the Park gate, or at the JR counter on the same side.
+Over the holidays, check the dates: the museum is closed 26–31 December 2026, and from 22 to 25 December only the Horyu-ji Treasures Gallery and Kuroda Memorial Hall are open. It reopens on 1 January 2027 from 12:00 to 20:00. Normal hours are 9:30–17:00, to 20:00 on Fridays and Saturdays; the collection costs ¥1,000, and under-18s go free.
+The Tokyo National Museum's Honkan, at the far end of Ueno Park. Photo: Wiiii, CC BY-SA 3.0, via Wikimedia Commons
+Ueno Zoo has its own lockers, by the East Garden stroller rental and in front of the Benten Gate in the West Garden. They are cheap: small ¥100, medium ¥200, large ¥300, and an extra-large size (56 × 115 × 64 cm) for ¥500. But there are only 4 extra-large lockers at each site, so a big case is a gamble. The zoo is open 9:30–17:00 (last entry 16:00), costs ¥600, and is closed on Mondays and from 29 December to 1 January.
+Ueno Zoo's entrance, about 5 minutes from the Park gate. Photo: Sahaib, CC BY 4.0, via Wikimedia Commons
+Hungry once you're bag-free? Food near Ueno Station has soba from early morning, eel by the pond and Ameyoko skewers by exit, and Yanaka Ginza is an easy walk on from the park once your hands are free.
+Year-end and New Year 2026–27: the lockers' hardest week
+JR East's year-end forecast (10 December 2026) covers 25 December to 5 January. The outbound peak is Wednesday 30 December and the return peak Sunday 3 January. The Tohoku, Joetsu and Hokuriku Shinkansen to the snow country stop at Ueno, so those are the days its lockers fill with ski bags and gift boxes.
+Book, don't hope. On 29–30 December and 2–3 January we'd book the JR counter online or a Multi ecube locker; a walk-in locker is a gamble from mid-morning.
+Park day on the holidays? The zoo shuts 29 December to 1 January and the national museum 26–31 December, so fewer people need the Park gate lockers then, but the Shinobazu side, for Ameyoko's year-end market, gets busier.
+Counters keep daily hours on JR East Logistics' page, with a note that hours can change at short notice: check it the day before.
+For what else is open, see New Year in Tokyo 2026–27 and Tokyo in January 2027.
+The underground Shinkansen platform at Ueno; 11 large lockers wait by the transfer gate above it. Photo: MNXANL, CC BY-SA 4.0, via Wikimedia Commons
+Where to stayHotels in TokyoCompare prices, locations and guest reviews before you book.
+Check prices on Klook →Affiliate link: same price for you, and it helps keep these guides free.
+If your situation is different
+Arriving after 20:00. Both staffed counters are shut (Keisei's at 18:00, JR's at 20:00). Go to the lockers: the Shinobazu passage inside the gates has the most. If they're full, try the Iriya passage on the east side (30 large), which is out of the way for most visitors.
+Rain or snow. The bank in the underground passage below the Central gate's main entrance (23 large) and the ones inside the gates keep you under cover. The Keisei–JR walk can be done through the underground passage too.
+With kids or a stroller. Leave the big case at the station, not the zoo: the zoo's extra-large lockers are only four per site. The zoo rents strollers by the East Garden lockers.
+On a tight budget. A JR large locker for the afternoon is about ¥900–1,000, the cheapest way.
+Two big suitcases. Head for the 20 LL lockers outside the Shinobazu gate, or hand both to the JR counter (each is charged). The hotel delivery is ¥1,800–3,000 a bag, which can beat two days of storage plus a taxi.
+Limited mobility. The JR counter takes the case off your hands inside the Park gate, and its hotel delivery means you never haul it across town. We can't confirm every lift route from the operators' pages, so ask the staff at any gate (staffed from the first to the last train); our exit guide covers the step-free options we could verify.
+A night away by train from Ueno. Going on to an onsen for a night, like Kusatsu? Pack a day bag and leave the case at the JR counter: it holds bags for 30 days, lockers only 3.
+Where to stay so your case never waits long
+Off the Skyliner
+Ueno, park side
+Keisei Ueno on your doorstep
+Hotels between Keisei Ueno and the Shinobazu gate keep the Skyliner, Ameyoko and the park within a few minutes. Downside: the busiest streets at Ueno.
+Roll off the Skyliner and into bed →
+Night markets and izakaya
+Okachimachi
+Ameyoko at your back door
+One stop south, under the tracks, with izakaya open late. Downside: noisy on weekend nights.
+Sleep a short stroll from Ameyoko's lanterns →
+For quieter nights
+Iriya side
+The calm east side of the station
+Back streets towards Inaricho and Iriya, with 44 large lockers on that side of the station. Downside: further from the park and Keisei.
+A quiet room on Ueno's back side →
+Prices can differ between sites, so also check hotels in Tokyo on Expedia. Choosing between areas? Our first-trip Tokyo where-to-stay guide compares them, and three nights near Narita's line, then the Shinkansen explains why Ueno works so well as a first base.
+Lockers full? Five ways out, nearest first
+The other gate. If the Shinobazu passage is full, the Park gate's 100 large lockers are a few minutes away inside the gates; the Iriya passage (30) is the quietest.
+The JR counter on the 3F concourse inside the Park gate, 10:00–20:00.
+The Keisei Ueno counter, 9:00–18:00, even if you didn't arrive by Keisei.
+Same-day delivery to your hotel from the JR counter (drop 10:00–14:00), or from Narita if you're still at the airport (see One more thing).
 Shops that take bags around Ueno, booked through an app (see below).
-The Skyliner: every car has a space for big luggage. Photo: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
+The Skyliner from Narita, which ends at Keisei Ueno. Photo: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
+Ueno's not your station? The same counters and lockers are explained for Tokyo Station and Shinjuku, and our early arrival with luggage page covers the first morning in Tokyo in general.
 🧳 If the station lockers are full, or you're staying near Ueno but out late, Radical Storage lists shops around Ueno that hold bags, booked in English.
-📅 Good to know before you bookThe Keisei Ueno counter closes at 18:00; for an evening pick-up, use a locker.
-The Keisei → Narita same-day service needs the case at the counter by 12:00.
-Lockers are emptied after a few days (LIVE JAPAN gives 3 days at Ueno); for longer, use the JR counter on 3F inside the Park gate (up to 30 days).
+📅 Good to know before you goThe Keisei Ueno counter closes at 18:00 and the JR counter at 20:00; for a late pick-up, use a locker.
+Keisei's same-day service to Narita needs the case at the counter by 12:00; JR's hotel delivery by 14:00.
+Lockers keep bags 3 days at most, counting the first day; the JR counter keeps them up to 30.
+The JR counter can be booked online since 21 December 2026, worth it for 30 December and 3 January.
 Most hotels will hold your bag before check-in for free; ask them first if your hotel is close.
+Nearby, once the bag is gone
+With the case stored, Ueno opens up: the Tokyo National Museum and the zoo through the Park gate, Ameyoko's market lanes on the Shinobazu side, and Yanaka's old streets a walk north. If you're planning the rest of the week, our how many days in Tokyo in winter plan pairs Ueno with Asakusa in a single day.
+The Panda Bridge exit on 2 January 2020, outside the Iriya gate. Photo: Nesnad, CC BY 4.0, via Wikimedia Commons
 One more thing: Narita's same-day delivery, if you skip Ueno's lockers
-If you land at Narita and know you won't need the big case until the evening, you can send it from the airport instead. At Narita, Sagawa and JAL ABC take bags for same-day delivery to central Tokyo hotels until 14:00, and Yamato until 10:30; none of them deliver to unstaffed rentals. Then you ride the Skyliner to Ueno with only a day bag, and the lockers don't matter at all.
-Source: Narita International Airport, hands-free travel page. Checked 7 December 2026.
+If you land at Narita and won't need the big case until the evening, you can send it from the airport instead. Narita's own page lists same-day hotel delivery at the JAL ABC and Sagawa counters (before security, 1F) until 14:00, and at Yamato until 10:30 (9:50 in Terminal 3). Sagawa delivers to hotels in 10 central wards and parts of Urayasu, and Yamato's area is limited too, so check your hotel is covered. Then you ride the Skyliner to Ueno with only a day bag, and the lockers don't matter at all.
+Source: Narita International Airport, baggage delivery page. Checked 23 December 2026.
 Some links on this page are affiliate links. If you book through them, Japan by Station may earn a small commission at no extra cost to you. Prices and hours change, so check before you go.
 Shopping in Tokyo?Things Cheaper in JapanDesigner pieces that cost less here than in the US, and a few that don't. We checked 1,599 so you don't have to.Free list of 50, no email →
 Explore the places in this guide
@@ -15545,18 +15569,18 @@ Ueno ZooUeno · 2 hoursJapan's first zoo (1882); ¥600 adults, children free up 
 View details♡ SaveView on map
 ♡ Save all 3 places
 Keep planning
-Food near Ueno Station · Tokyo Station lockers · Tokyo airport: which train · Early arrival with luggage
+Ueno Station: which exit · Food near Ueno Station · Tokyo Station lockers · Shinjuku Station lockers · Tokyo airport: which train · Early arrival with luggage · How many days in Tokyo
 You might also enjoy
 Food Near Ueno Station: Soba From 6:00, Eel by the Pond, Skewers Until 23:30Tokyo in January 2027: Weather, Sumo, What's Open After New Year, and the Dates to Plan AroundTokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street WhenTokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and AnmitsuCherry Blossoms Without the Crowds: 6 Quieter Spots in Tokyo, Kyoto and Osaka, Each Rated 'Not Crowded' on Weekdays (2027 Plan)Tokyo Cherry Blossom Spots by Station: 5 Places, the Exit, the Quiet Hour and the Crowd Trap (2027 Plan, 2026 Dates)
 More to discover in Tokyo
 Picked from places our guides have checked.
 Hunt for Old Kimono at a Street Market Held Since 1578Setagaya Boroichi flea market · SetagayaA street market held since 1578: about 700 stalls of old kimono, tools, pottery and toys on 15–16 January, 22 minutes from Shibuya by a little tram.
 View details♡ Save
-Watch Young Kabuki Stars in Asakusa at New YearShinshun Asakusa Kabuki (young stars, New Year) · AsakusaKabuki in Asakusa where young actors get the big roles and one greets the audience before each show; with a passport, a ¥10,000 seat is ¥7,000 on the day.
-View details♡ Save
 Walk Barefoot Through Digital ArtteamLab Planets · ToyosuDigital art you walk through barefoot, in water up to your knees; timed tickets online only, until the end of 2027.
 View details♡ Save
 Watch a Grand Sumo TournamentGrand Sumo at Ryogoku Kokugikan · RyogokuThe January tournament, 10–24 January 2027; regular tickets are sold out, official resale only.
+View details♡ Save
+Walk an Old Merchant Street in KawagoeKawagoe Ichibangai · KawagoeKawagoe's old merchant street, 44 min by Red Arrow from Seibu-Shinjuku.
 View details♡ Save
 Explore more like this
 Family-friendly activitiesRainy-day ideasA different side of TokyoDay trips from Tokyo
@@ -15689,13 +15713,11 @@ Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · Uen
 View details♡ SaveView on map
 Ueno ZooUeno · 2 hoursJapan's first zoo (1882); ¥600 adults, children free up to elementary school. Closed Mondays.
 View details♡ SaveView on map
-Write a Plum Haiku in a 200-Year-Old Poets' GardenMukojima-Hyakkaen plum garden (write a plum haiku) · Mukojima · About 1.5 hoursA 200-year-old poets' garden of plum trees where you write a haiku on a paper strip and hang it up, ¥150, then a 1717 cherry-leaf sweet by the river.
-View details♡ SaveView on map
 Hanegi Park plum festivalSetagaya · 1 hourAbout 650 plum trees, free, 6–28 February 2027; 13 minutes from Shinjuku.
 View details♡ SaveView on map
 National Museum of Nature and ScienceUeno · 2–3 hoursDinosaurs and Japan's natural history in Ueno; ¥630, free for high-schoolers and under.
 View details♡ SaveView on map
-♡ Save all 7 places
+♡ Save all 6 places
 Keep planning
 Kusatsu Onsen from Tokyo: bus or train · New Year in Tokyo 2026–27 · Tokyo in January 2027 · Tokyo in February 2027 · Food near Ueno Station · Ueno Station lockers · Asakusa from Narita · Tokyo Station: which exit · Ikebukuro Station: which exit
 You might also enjoy
@@ -16789,13 +16811,11 @@ Hakodate Christmas FantasyHakodate · EveningA big tree floating in the bay by t
 View details♡ SaveView on map
 Kanemori Red Brick WarehousesHakodate · 1–2 hoursHakodate's bay-side brick warehouses: shops, a beer hall and, in December, the Christmas Fantasy tree.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
 View details♡ SaveView on map
 Hakodate Morning MarketHakodate · 1–2 hours250 shops a minute from JR Hakodate; seafood bowls from about ¥2,100, squid fishing.
 View details♡ SaveView on map
-♡ Save all 6 places
+♡ Save all 5 places
 Keep planning Hokkaido
 Sapporo in December 2026 · Otaru from Sapporo · New Chitose Airport to Sapporo · Where to stay in Sapporo · Hakodate Morning Market for breakfast · Hokkaido cherry blossom: Goryokaku and Matsumae · Does Hakodate fit in 3, 5 or 7 days?
 You might also enjoy
@@ -16804,11 +16824,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
+Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
-View details♡ Save
-Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carWorth the journey
@@ -16877,13 +16897,13 @@ Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival'
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
 View details♡ SaveView on map
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · Biei · 1 hourFree night light-up over snow and white dead trees; last bus back 18:05.
+View details♡ SaveView on map
+Otaru CanalOtaru · Half dayA 1,140 m canal with 63 gas lamps lit from dusk, old stone warehouses on the banks.
 View details♡ SaveView on map
 ♡ Save all 8 places
 You might also enjoy
@@ -16894,9 +16914,9 @@ Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA s
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
-Drink at an Ice Bar in an Ice VillageTomamu Ice Village · TomamuAn ice bar, ice church and fireworks every night, 17:00–22:00.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -17514,13 +17534,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Watch Chocolate Being MadeRoyce' Chocolate World · New Chitose AirportWatch chocolate being made, for free, between the airport's two terminals.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carBest viewsFamily-friendly activities
@@ -17806,9 +17826,9 @@ Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA s
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carPlaces that look unrealBest views
@@ -18824,8 +18844,6 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Jozankei Yukitoro 2027Jozankei · 1 hourA new light walk through Jozankei Gensen Park and Tsukimi Bridge, 20 Jan–28 Feb 2027, free.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ SaveView on map
 Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 Soak in Sapporo's Own Onsen TownJozankei Onsen · Jozankei · Half daySapporo's own onsen town in a river gorge, 1 hour by the Kappa Liner bus.
@@ -18838,7 +18856,7 @@ Sankaku MarketOtaru · 1 hourSeafood bowls 1 minute from JR Otaru, open 6:00–1
 View details♡ SaveView on map
 Hoheikyo OnsenJozankei · Half dayThe last stop of the Kappa Liner, deeper in the valley past Jozankei.
 View details♡ SaveView on map
-♡ Save all 8 places
+♡ Save all 7 places
 Keep planning Hokkaido
 Sapporo in December 2026 · Otaru from Sapporo · Where Sapporo locals eat · Sapporo Station lockers · Sapporo Station: which exit · Where to stay in Sapporo · Asahiyama Zoo in winter: the penguin walk · 3 winter day trips you can book
 You might also enjoy
@@ -18847,11 +18865,11 @@ More to discover in Hokkaido
 Picked from places our guides have checked.
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -19039,9 +19057,7 @@ Climb Himeji Castle's Original Keep in Your SocksHimeji Castle and Koko-en garde
 View details♡ SaveView on map
 Umekita lightsUmeda · 45 minAbout 510,000 champagne-gold lights across Umekita Park and Grand Front Osaka.
 View details♡ SaveView on map
-Walk Takarazuka's Flower Road to a Rooftop GardenTakarazuka river town (Hanano-michi and the rooftop garden) · Takarazuka · Half dayA slow half day 33 minutes from Umeda, no show ticket needed: the flower road to the Revue's Grand Theater, a 1964 egg sandwich, and a free grassy rooftop over the river.
-View details♡ SaveView on map
-♡ Save all 6 places
+♡ Save all 5 places
 Keep planning Osaka
 Osaka Station or Umeda: which gate · Food near Osaka / Umeda Station · Shin-Osaka food and lockers · Shin-Osaka Station: which exit · Shin-Osaka to Namba · Shin-Osaka to Kyoto · Osaka Station coin lockers · Shin-Osaka vs Osaka Station
 You might also enjoy
@@ -19050,11 +19066,11 @@ More to discover in Osaka
 Picked from places our guides have checked.
 Watch Kobe and Osaka Bay Light Up from Mount RokkoMount Rokko night view (Rokko Garden Terrace) · Mount RokkoKobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.
 View details♡ Save
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · NaraAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
-View details♡ Save
 Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
 View details♡ Save
 Walk from Nara's Great Buddha to Kasuga's LanternsTodai-ji Great Buddha and Kasuga Taisha · NaraOne walking loop from Kintetsu-Nara: the Great Buddha Hall, the free hillside veranda at Nigatsudo, then Kasuga Taisha's stone lanterns, about 4 hours with Isuien garden.
+View details♡ Save
+Taste Sake in Two Free Brewery MuseumsNada sake brewery museums (Hakutsuru and Kiku-Masamune) · Nada (Kobe)Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.
 View details♡ Save
 Explore more like this
 Day trips from OsakaRainy-day ideasOsaka beyond DotonboriFree things to do
@@ -20038,10 +20054,6 @@ Naramachi didn't grow next to Gangoji. It grew inside it. In the Nara period, Ga
 A lane just outside Gangoji, on what were once temple grounds. Photo: shankar s., CC BY 2.0, via Wikimedia Commons
 Source: Gangoji official site, "About Gangoji" and "Gangoji and Naramachi". Checked 2 December 2026.
 Some links on this page are affiliate links. If you book through them, Japan by Station may earn a small commission at no extra cost to you. Hours change, so check each place's site before you go.
-Explore the places in this guide
-Save them to your list, see them on the map, or open more details in Discover.
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · Nara · Late afternoon into dinnerAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
-View details♡ SaveView on map
 Keep planning Nara
 Nara: day trip or one night? · Nara's own food: chagayu and kakinoha-zushi · Nara Park from Umeda or Namba · JR or Kintetsu Nara: which station?
 You might also enjoy
@@ -20313,13 +20325,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+View details♡ Save
+Tour the Sapporo Beer MuseumSapporo Beer Museum · Sapporo¥1,000 self-guided with an English audio guide, or a ¥2,000 tour with two beers.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carBest viewsFamily-friendly activities
@@ -21886,13 +21898,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Spend a Night in an Onsen TownNoboribetsu Onsen town · NoboribetsuHokkaido's best-known onsen town, below Hell Valley; day baths or a night.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -23583,22 +23595,20 @@ Tokyo Character StreetTokyo Station · 1 hourCharacter shops in Tokyo Station Ic
 View details♡ SaveView on map
 Marunouchi IlluminationMarunouchi · 45 minAbout 1.2 km of lit trees on Naka-dori, a minute from Tokyo Station; the longest-running and free.
 View details♡ SaveView on map
-See the Imperial Family's New Year Greeting at the PalaceImperial Palace New Year greeting (2 January) · Imperial Palace · Allow for long linesWalk into the Imperial Palace on 2 January and see the Imperial Family wave from a balcony, about five times between 10:10 and 14:20; free, no booking.
-View details♡ SaveView on map
-♡ Save all 3 places
+♡ Save all 2 places
 Keep planning Tokyo
 New Year in Tokyo 2026–27 · Gala Yuzawa: a ski day from Tokyo Station · Tokyo in January 2027 · Coin lockers at Ueno Station · Coin lockers at Shinjuku Station · Tokyo airports: which train · Where to stay in Tokyo
 You might also enjoy
 3 Winter Drives from Tokyo: Fuji, Lake Ashi, Kegon Falls in Ice3 Winter Drives from Tokyo: Kawagoe Snacks, an Atami Footbath, a Kamakura SunsetTokyo Winter Illuminations 2026: 5 Free Light-Ups, 1 Paid, and Which Ones Last Past ChristmasAtami Lunch Stop Between Tokyo and Kyoto: Worth It With 2 Hours, for About ¥1,970 MoreGala Yuzawa Day Trip from Tokyo: 71 Minutes by Shinkansen to a Ski Slope Above the StationSnow Monkeys From Tokyo: Shinkansen + Express Bus, About 3 Hours (¥6,800 Bus Pass)
 More to discover in Tokyo
 Picked from places our guides have checked.
+Book a Private Open-Air Onsen in HakoneHakone Yuryo (day onsen with private open-air baths) · Hakone-YumotoA day onsen 3 minutes by free shuttle from Hakone-Yumoto: open-air baths, and 19 private open-air bath rooms you book to the minute.
+View details♡ Save
 Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · UenoThe big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.
 View details♡ Save
-Watch Young Kabuki Stars in Asakusa at New YearShinshun Asakusa Kabuki (young stars, New Year) · AsakusaKabuki in Asakusa where young actors get the big roles and one greets the audience before each show; with a passport, a ¥10,000 seat is ¥7,000 on the day.
+Walk Across Tokyo Bay on the Rainbow BridgeRainbow Bridge walk to Odaiba · OdaibaWalk the free Rainbow Promenade over Tokyo Bay, about 1.7 km and half an hour, then watch the city light up from Odaiba's waterfront.
 View details♡ Save
-Visit Tokyo's Oldest Temple After DarkSenso-ji · AsakusaTokyo's oldest temple: grounds open 24 hours and free, gates and pagoda lit until about 23:00.
-View details♡ Save
-Book a Private Open-Air Onsen in HakoneHakone Yuryo (day onsen with private open-air baths) · Hakone-YumotoA day onsen 3 minutes by free shuttle from Hakone-Yumoto: open-air baths, and 19 private open-air bath rooms you book to the minute.
+Walk Barefoot Through Digital ArtteamLab Planets · ToyosuDigital art you walk through barefoot, in water up to your knees; timed tickets online only, until the end of 2027.
 View details♡ Save
 Explore more like this
 Family-friendly activitiesRainy-day ideasFree things to doWinter lights
@@ -24372,9 +24382,7 @@ Make Your Own Cup NoodlesCup Noodles Museum Osaka Ikeda · Ikeda · Half dayFree
 View details♡ SaveView on map
 Watch Planes Beside the RunwayItami Sky Park · Itami · 2 hoursA free 1.2 km park beside Osaka Airport's runway, ¥490 each way from Umeda without a car.
 View details♡ SaveView on map
-Walk Takarazuka's Flower Road to a Rooftop GardenTakarazuka river town (Hanano-michi and the rooftop garden) · Takarazuka · Half dayA slow half day 33 minutes from Umeda, no show ticket needed: the flower road to the Revue's Grand Theater, a 1964 egg sandwich, and a free grassy rooftop over the river.
-View details♡ SaveView on map
-♡ Save all 6 places
+♡ Save all 5 places
 Keep planning Osaka
 Minoh Falls in autumn · Osaka Station vs Umeda · Shin-Osaka vs Osaka Station · Tenma, where Osaka eats · Where to stay in Osaka
 You might also enjoy
@@ -24385,9 +24393,9 @@ Feed the Bowing Deer of NaraNara Park deer (and the winter deer call) · Nara1,6
 View details♡ Save
 Watch Kobe and Osaka Bay Light Up from Mount RokkoMount Rokko night view (Rokko Garden Terrace) · Mount RokkoKobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.
 View details♡ Save
-Taste Sake in Two Free Brewery MuseumsNada sake brewery museums (Hakutsuru and Kiku-Masamune) · Nada (Kobe)Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.
+Walk Kobe Downhill, from Old Merchant Houses to the HarbourKobe Kitano and the harbour · KobeA downhill day in Kobe: the foreign merchants' houses on the hill, a long Kobe beef lunch, a Chinatown pork bun, then the harbour and Port Tower.
 View details♡ Save
-Sleep in a Temple on Mount Koya and Walk Okunoin's LanternsKoyasan (Okunoin and a temple night) · KoyasanA monastery town on a mountain two hours from Namba: walk Okunoin's cedar-and-lantern cemetery, then sleep in a temple, eat the monks' vegetarian dinner and join the 7:00 morning service.
+Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesRainy-day ideasFree things to do
@@ -24726,13 +24734,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Watch Chocolate Being MadeRoyce' Chocolate World · New Chitose AirportWatch chocolate being made, for free, between the airport's two terminals.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -24850,7 +24858,7 @@ Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival'
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
 View details♡ SaveView on map
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · Asahikawa · Half day (with the ice street)One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
+Asahiyama ZooAsahikawa · 3–4 hoursThe winter penguin walk at 11:00 and 14:30, when there's enough snow.
 View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning Hokkaido
@@ -24867,7 +24875,7 @@ See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
 View details♡ Save
-Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -24988,13 +24996,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · SapporoSapporo's night view; ¥2,100 return, last ride up 21:30. Be at the top by sunset.
+View details♡ Save
+Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesDay trips from Sapporo
@@ -26510,11 +26518,11 @@ More to discover in Osaka
 Picked from places our guides have checked.
 Float Past Merchant Storehouses on Omihachiman's CanalOmihachiman canal boat (Hachiman-bori) · OmihachimanA 30-minute boat between white-walled merchant storehouses on an old canal, then an Omi beef lunch: a quiet half day 35 minutes from Kyoto.
 View details♡ Save
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · NaraAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
-View details♡ Save
 Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
 View details♡ Save
 Walk from Nara's Great Buddha to Kasuga's LanternsTodai-ji Great Buddha and Kasuga Taisha · NaraOne walking loop from Kintetsu-Nara: the Great Buddha Hall, the free hillside veranda at Nigatsudo, then Kasuga Taisha's stone lanterns, about 4 hours with Isuien garden.
+View details♡ Save
+Watch Kobe and Osaka Bay Light Up from Mount RokkoMount Rokko night view (Rokko Garden Terrace) · Mount RokkoKobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesOsaka beyond DotonboriFree things to do
@@ -26769,9 +26777,7 @@ Watch Sunset from an Open-Air RooftopUmeda Sky Building (Kuchu Teien Observatory
 View details♡ SaveView on map
 Umekita lightsUmeda · 45 minAbout 510,000 champagne-gold lights across Umekita Park and Grand Front Osaka.
 View details♡ SaveView on map
-Walk Takarazuka's Flower Road to a Rooftop GardenTakarazuka river town (Hanano-michi and the rooftop garden) · Takarazuka · Half dayA slow half day 33 minutes from Umeda, no show ticket needed: the flower road to the Revue's Grand Theater, a 1964 egg sandwich, and a free grassy rooftop over the river.
-View details♡ SaveView on map
-♡ Save all 7 places
+♡ Save all 6 places
 Keep planning Osaka
 Food near Osaka Station (Umeda) by meal · Where to stay in Osaka · Nakazakicho vs Umeda · Osaka hotels by budget · Namba Station: which Namba, which exit · Namba to Kyoto Station · Shin-Osaka vs Osaka Station · Takarazuka half-day from Umeda
 You might also enjoy
@@ -26780,11 +26786,11 @@ More to discover in Osaka
 Picked from places our guides have checked.
 Watch Kobe and Osaka Bay Light Up from Mount RokkoMount Rokko night view (Rokko Garden Terrace) · Mount RokkoKobe and Osaka Bay lit up below you, with sunset before five in winter; ride the cable car up and be back in Umeda by about 20:30.
 View details♡ Save
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · NaraAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
-View details♡ Save
 Bathe Your Way Through Kinosaki, Then Eat Snow CrabKinosaki Onsen: six bathhouses and winter crab · KinosakiWalk a willow-lined river town in a yukata from bath to bath, then eat snow crab: 2 h 44 from Osaka by one direct train.
 View details♡ Save
 Feed the Bowing Deer of NaraNara Park deer (and the winter deer call) · Nara1,687 wild deer that bow for a ¥200 cracker, 41 minutes from Namba; on set winter mornings a keeper's horn calls them out of the woods.
+View details♡ Save
+Watch Planes Beside the RunwayItami Sky Park · ItamiA free 1.2 km park beside Osaka Airport's runway, ¥490 each way from Umeda without a car.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesRainy-day ideasOsaka beyond Dotonbori
@@ -26909,13 +26915,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk Among Lake-Water Ice SculpturesLake Shikotsu Ice Festival · Lake ShikotsuIce sculptures made with lake water, lit 16:30–20:00; ¥1,000 on weekdays.
+View details♡ Save
+Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesPlaces that look unreal
@@ -27134,13 +27140,13 @@ You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHokkaido Without a Car in Winter: Train, Highway Bus or Day TourOtaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru StationHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing
 More to discover in Hokkaido
 Picked from places our guides have checked.
-Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Godzilla 120 m wide) · AsahikawaOne enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.
-View details♡ Save
 See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
 Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
+View details♡ Save
+Ride a Chairlift Up an Olympic Ski JumpOkurayama Ski Jump and Sapporo Olympic Museum · SapporoRide a chairlift up the 1972 Olympic ski jump to a 307 m viewpoint over Sapporo, then try the jump on a simulator.
 View details♡ Save
 Explore more like this
 More snow experiencesHokkaido without a carFamily-friendly activitiesBest views
@@ -29588,22 +29594,20 @@ Visit Tokyo's Oldest Temple After DarkSenso-ji · Asakusa · 1 hourTokyo's oldes
 View details♡ SaveView on map
 Tokyo SkytreeOshiage · 1.5 hoursDecks at 350 m and 450 m; ¥500 cheaper online than at the counter.
 View details♡ SaveView on map
-Write a Plum Haiku in a 200-Year-Old Poets' GardenMukojima-Hyakkaen plum garden (write a plum haiku) · Mukojima · About 1.5 hoursA 200-year-old poets' garden of plum trees where you write a haiku on a paper strip and hang it up, ¥150, then a 1717 cherry-leaf sweet by the river.
-View details♡ SaveView on map
-♡ Save all 3 places
+♡ Save all 2 places
 Keep planning Tokyo
 Tokyo in February 2027: snow odds and plum dates · Senso-ji: morning or evening? · Which Asakusa station from Narita · Where to stay in Tokyo on a first trip · A quieter base near Shibuya · All Tokyo guides · Tokyo Skytree or Tokyo Tower?
 You might also enjoy
 Tokyo Skytree or Tokyo Tower? Highest View From ¥1,800, or the Classic From ¥1,500 Until 23:00Tokyo in January 2027: Weather, Sumo, What's Open After New Year, and the Dates to Plan AroundOld Edo Food in Tokyo: Loach Hot Pot Since 1801, Horse-Meat Sukiyaki, Clam Rice and Sumo ChankoTokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and AnmitsuWhich "Asakusa Station" Will You Actually Use from Narita?New Year in Tokyo 2026–27: What Closes 31 Dec–3 Jan, All-Night Trains, Hatsumode and Lucky Bags
 More to discover in Tokyo
 Picked from places our guides have checked.
-Cross Lake Ashi by Boat to Hakone Shrine's Red ToriiLake Ashi boat and Hakone Shrine · HakoneRide the ropeway over Owakudani's steam, cross Lake Ashi by boat, and walk to Hakone Shrine's red torii standing in the water; then the bus back.
-View details♡ Save
 Walk Across Tokyo Bay on the Rainbow BridgeRainbow Bridge walk to Odaiba · OdaibaWalk the free Rainbow Promenade over Tokyo Bay, about 1.7 km and half an hour, then watch the city light up from Odaiba's waterfront.
 View details♡ Save
-Spend a Rainy Afternoon at the Tokyo National MuseumTokyo National Museum · UenoThe big museum in Ueno Park: ¥1,000, free under 18, open to 20:00 on Fridays and Saturdays. Our rainy-day swap in Tokyo.
+Cross Lake Ashi by Boat to Hakone Shrine's Red ToriiLake Ashi boat and Hakone Shrine · HakoneRide the ropeway over Owakudani's steam, cross Lake Ashi by boat, and walk to Hakone Shrine's red torii standing in the water; then the bus back.
 View details♡ Save
-See the Pagoda with Mt. Fuji BehindChureito Pagoda and Lake Kawaguchi · KawaguchikoThe pagoda-with-Fuji view (398 steps, free) and the lake shore, a day from Shinjuku.
+See the Great Buddha of KamakuraKamakura (Great Buddha and Hasedera) · KamakuraThe Great Buddha and Hasedera from noon, sunset at Inamuragasaki; 57 minutes from Tokyo Station.
+View details♡ Save
+Stand on an Open Rooftop 229 m UpShibuya Sky · ShibuyaAn open rooftop 229 m up; sunset slots sell out first, two weeks ahead.
 View details♡ Save
 Explore more like this
 Family-friendly activitiesRainy-day ideasTemples and shrinesFree things to do
@@ -30105,22 +30109,19 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Walk to a 33 m WaterfallMinoh Falls · Minoh · Half dayA 33 m waterfall at the top of a 2.7 km riverside path, 26 minutes from Umeda.
 View details♡ SaveView on map
-Walk Takarazuka's Flower Road to a Rooftop GardenTakarazuka river town (Hanano-michi and the rooftop garden) · Takarazuka · Half dayA slow half day 33 minutes from Umeda, no show ticket needed: the flower road to the Revue's Grand Theater, a 1964 egg sandwich, and a free grassy rooftop over the river.
-View details♡ SaveView on map
-♡ Save all 2 places
 Keep planning Osaka
 Minoh Falls to Katsuo-ji: walk or bus? · Osaka Station vs Umeda: which station, which side · Cup Noodles Museum Ikeda, on the same Hankyu line · Another half day from Osaka: watch a Sakai knife being sharpened · Where to stay in Osaka · All Osaka guides · Settsukyo gorge: another river walk from Osaka
 You might also enjoy
 Komyo-ji, Nagaokakyo Without a Car: Worth the Bus? Yes, ¥230 and Free Entry in Winter3 Winter Drives from Osaka: a Lake Cruise, a Ramen Surprise, a Tunnel of Lights3 Winter Day Trips by Car from Osaka: Rokko Snow and Arima, Omihachiman's Canal, Nara's Burning Hill3 Winter Drives from Osaka with Kids: Cup Noodles, Planes, a Castle of LightsUji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi MochiArima Onsen: Day Bath or Overnight? ¥650 Bath, ¥7,920 Ryokan Lunch, or ¥44,000 a Night
 More to discover in Osaka
 Picked from places our guides have checked.
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · NaraAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
-View details♡ Save
 Feed the Bowing Deer of NaraNara Park deer (and the winter deer call) · Nara1,687 wild deer that bow for a ¥200 cracker, 41 minutes from Namba; on set winter mornings a keeper's horn calls them out of the woods.
 View details♡ Save
-Walk from Nara's Great Buddha to Kasuga's LanternsTodai-ji Great Buddha and Kasuga Taisha · NaraOne walking loop from Kintetsu-Nara: the Great Buddha Hall, the free hillside veranda at Nigatsudo, then Kasuga Taisha's stone lanterns, about 4 hours with Isuien garden.
-View details♡ Save
 Walk a Quiet Valley to a WaterfallSettsukyo valley · TakatsukiA gentle 3.1 km valley path to Shirataki falls, 35 minutes and ¥510 from Osaka Station.
+View details♡ Save
+Walk Kobe Downhill, from Old Merchant Houses to the HarbourKobe Kitano and the harbour · KobeA downhill day in Kobe: the foreign merchants' houses on the hill, a long Kobe beef lunch, a Chinatown pork bun, then the harbour and Port Tower.
+View details♡ Save
+Walk from Nara's Great Buddha to Kasuga's LanternsTodai-ji Great Buddha and Kasuga Taisha · NaraOne walking loop from Kintetsu-Nara: the Great Buddha Hall, the free hillside veranda at Nigatsudo, then Kasuga Taisha's stone lanterns, about 4 hours with Isuien garden.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFree things to doFamily-friendly activitiesOsaka beyond Dotonbori
@@ -30361,22 +30362,20 @@ Make Your Own Cup NoodlesCup Noodles Museum Osaka Ikeda · Ikeda · Half dayFree
 View details♡ SaveView on map
 Walk to a 33 m WaterfallMinoh Falls · Minoh · Half dayA 33 m waterfall at the top of a 2.7 km riverside path, 26 minutes from Umeda.
 View details♡ SaveView on map
-Walk Takarazuka's Flower Road to a Rooftop GardenTakarazuka river town (Hanano-michi and the rooftop garden) · Takarazuka · Half dayA slow half day 33 minutes from Umeda, no show ticket needed: the flower road to the Revue's Grand Theater, a 1964 egg sandwich, and a free grassy rooftop over the river.
-View details♡ SaveView on map
-♡ Save all 3 places
+♡ Save all 2 places
 Keep planning Osaka
 Where to stay in Osaka · Minoh Falls, also on Hankyu from Umeda · Osaka Station vs Umeda: where the Hankyu trains leave · Local markets beyond Kuromon · Itami Sky Park: planes overhead, by Hankyu and bus · All guides
 You might also enjoy
 Komyo-ji, Nagaokakyo Without a Car: Worth the Bus? Yes, ¥230 and Free Entry in Winter3 Winter Drives from Osaka: a Lake Cruise, a Ramen Surprise, a Tunnel of Lights3 Winter Day Trips by Car from Osaka: Rokko Snow and Arima, Omihachiman's Canal, Nara's Burning Hill3 Winter Drives from Osaka with Kids: Cup Noodles, Planes, a Castle of LightsUji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi MochiArima Onsen: Day Bath or Overnight? ¥650 Bath, ¥7,920 Ryokan Lunch, or ¥44,000 a Night
 More to discover in Osaka
 Picked from places our guides have checked.
-Taste Sake in Two Free Brewery MuseumsNada sake brewery museums (Hakutsuru and Kiku-Masamune) · Nada (Kobe)Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.
-View details♡ Save
 Feed the Bowing Deer of NaraNara Park deer (and the winter deer call) · Nara1,687 wild deer that bow for a ¥200 cracker, 41 minutes from Namba; on set winter mornings a keeper's horn calls them out of the woods.
 View details♡ Save
-Taste Five Sakes in Nara's Lattice-Fronted Old TownNaramachi old merchant quarter (sake tasting and Gangoji) · NaraAfter the deer, walk Nara's lattice-fronted old town: five sakes for ¥700 at a brewery shop, the World Heritage temple the town grew inside, then shops open until 19:00 and 20:00.
+Taste Sake in Two Free Brewery MuseumsNada sake brewery museums (Hakutsuru and Kiku-Masamune) · Nada (Kobe)Two free brewery museums with tastings, 10 minutes' walk apart, 29 minutes from Umeda: an indoor afternoon for a cold or wet day.
 View details♡ Save
 Walk Kobe Downhill, from Old Merchant Houses to the HarbourKobe Kitano and the harbour · KobeA downhill day in Kobe: the foreign merchants' houses on the hill, a long Kobe beef lunch, a Chinatown pork bun, then the harbour and Port Tower.
+View details♡ Save
+Watch Planes Beside the RunwayItami Sky Park · ItamiA free 1.2 km park beside Osaka Airport's runway, ¥490 each way from Umeda without a car.
 View details♡ Save
 Explore more like this
 Day trips from OsakaFamily-friendly activitiesRainy-day ideasFree things to do
