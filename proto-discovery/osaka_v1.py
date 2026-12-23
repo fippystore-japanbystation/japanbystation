@@ -573,3 +573,32 @@ add("spa-world", "Spa World (hot-spring baths of the world, open all night)", "o
     hl=["Baths 10:00 to 8:45 the next morning", "Entry without the pool ¥1,500; between midnight and 5:00 add ¥1,450 (¥1,300 + ¥150 bath tax)", "No entry with tattoos", "Under-18s without a parent must leave by 22:00", "About 1 min from Dobutsuen-mae Station Exit 5 (Midosuji/Sakaisuji lines) or JR Shin-Imamiya East exit"],
     av=dict(A(hours="Baths 10:00 – 8:45 next morning", price="¥1,500 (baths, no pool)", status="verified", checked="2026-12-17", src=NO, note="Hours and prices from Spa World's own pages, in our Osaka night owls guide (checked 17 Dec 2026); the bath floors from the Osaka Convention & Tourism Bureau page read 23 Dec 2026."), src_url="https://osaka-info.jp/en/special/coolosaka/cool-spot/404/"),
     q="スパワールド")
+
+# 23 Dec 2026, fifth sprint run (daily Discover task, winter focus: Osaka)
+AP = "osaka-amazing-pass-worth-it"
+add("aqua-liner", "Aqua-Liner river cruise from Osaka Castle", "experience", "Osaka Castle", AP,
+    "Float a 55-minute loop on the Okawa River from the castle pier: under Nakanoshima's bridges, past the red-brick Central Public Hall and back through the Osaka Castle tunnel, in a warm, glassed-in boat.",
+    "The Aqua-Liner is a low, flat river bus that leaves from the pier below Osaka Castle and makes a circle on the Okawa River. You pass Tenmabashi, Nakanoshima with the red-brick Osaka City Central Public Hall and the Rose Garden, the old Kitahama buildings and the Mint, stop for about five minutes at Hachikenya-hama, and come back to the same pier. It's mostly enclosed, so it works on a cold or wet day, though that also limits the view a little. It's included in the Osaka Amazing Pass (not in cherry season).",
+    "About 1 hour", ["cruise", "boat", "views", "indoor", "rainy", "kids", "photo"], al=["Aqua-Liner", "Aqua Liner", "Aqualiner", "Osaka Suijo Bus", "Suijo Bus", "Osaka water bus", "Osakajo Pier", "Osaka Castle Pier"],
+    t=9, tt="JR Osaka → Osakajokoen 9 min (¥180)",
+    hl=["About 55 minutes, a loop from and back to Osakajo Pier", "Adults ¥2,000, children 6–12 ¥1,000; free with the Osaka Amazing Pass (not in cherry season)", "Sailings roughly hourly; in September–March the last regular one is at 16:00", "Mostly enclosed boat: good on a cold or rainy day, but the view is a little limited", "No sailings on 13–14 January and 3–4 February 2027"],
+    av=dict(A("experience", closed=[["2027-01-13", "2027-01-14"], ["2027-02-03", "2027-02-04"]], hours="Osakajo Pier 10:00–16:00 (winter)", price="Adults ¥2,000", status="verified", checked="2026-12-23", src=AP,
+         note="Route, 55-minute length, fares and winter last sailing from the operator's booking page; closure dates and pier hours from the Osaka Convention & Tourism Bureau page; both read 23 Dec 2026. Hourly 10:00–16:00 and the Amazing Pass from our Amazing Pass guide."), src_url="https://osaka-info.jp/en/spot/suijo-bus-aqua-liner2022/"),
+    q="大阪城港", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Aqualiner_-_panoramio.jpg/1280px-Aqualiner_-_panoramio.jpg", "Photo: DVMG, CC BY 3.0, via Wikimedia Commons"))
+LL = "osaka-live-like-a-local"
+add("osaka-free-ferries", "Osaka's free city ferries (ride with the commuters)", "experience", "Taisho", LL,
+    "Cross an Osaka river on a free ferry with bikes and commuters: a few minutes on the water that shows you the city's working, water-town side.",
+    "Osaka still runs eight free city ferries across its rivers, and locals use them to get to work, school and the shops. Ride one, for example the Senbonmatsu ferry in Taisho, which goes about every 15 minutes, and you're standing among bicycles and commuters, not tourists. The crossing takes a few minutes and costs nothing. It's a small, odd, very local thing to do, and a good one for anyone who has already seen the big sights.",
+    "Under an hour", ["boat", "free", "local", "budget", "photo"], al=["Osaka free ferry", "Osaka city ferries", "Senbonmatsu ferry", "Senbonmatsu Watashi", "Taisho ferry", "Osaka ferries"],
+    hl=["8 routes across Osaka's rivers, free for people on foot and bicycles", "Senbonmatsu ferry in Taisho: about every 15 minutes, a few minutes across", "Most run from early morning to about 19:00–21:30", "No ferries on 1 January; they stop in bad weather"],
+    av=A(closed=[["2027-01-01", "2027-01-01"]], hours="Early morning to about 19:00–21:30 (by route)", price="Free", status="verified", checked="2026-11-23", src=LL,
+         note="From our Live like a local guide (sources: Osaka City Construction Bureau, Taisho Ward Office). Map pin at Senbonmatsu Bridge, where the Senbonmatsu ferry crosses below."),
+    q="千本松大橋")
+FB = "osaka-in-february-2027"
+add("hankyu-valentine", "Hankyu Umeda Valentine Chocolate Expo", "event", "Umeda", FB,
+    "Graze your way through a department store taken over by chocolate counters, with the main hall on the 9th floor of Hankyu Umeda: a warm, sweet indoor hour before Valentine's Day.",
+    "Every winter Hankyu Umeda, the big department store by Osaka-Umeda Station, turns most of its floors over to chocolate for Valentine's Day, with the main hall on the 9th floor. It's a fair, not a museum: you walk the counters and buy to take away. In Japan, Valentine's chocolate is a big seasonal custom, so it's busy and lively, and it's indoors, right on top of the station, which makes it an easy cold- or rainy-day stop.",
+    "1–2 hours", ["shopping", "indoor", "rainy", "winter", "food"], al=["Hankyu Valentine Chocolate Expo", "Hankyu Valentine", "Hankyu chocolate fair", "Valentine Chocolate Expo", "Hankyu Umeda Valentine"], season="20 Jan – 14 Feb 2027",
+    hl=["20 January – 14 February 2027", "Spread over most of Hankyu Umeda, main hall on the 9th floor", "Indoors, on top of Osaka-Umeda and Umeda stations"],
+    av=A("event", open=[["2027-01-20", "2027-02-14"]], outside="closed", status="verified", checked="2026-12-23", src=FB, note="Dates and floors from our Osaka in February 2027 guide; store hours aren't in our guide, so check Hankyu's own page before you go."),
+    q="阪急うめだ本店")

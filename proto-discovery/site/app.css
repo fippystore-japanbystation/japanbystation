@@ -395,3 +395,18 @@ details.all .tblw{margin:10px 0 0}
  .hsec.h15.band{border-radius:20px;padding-left:24px;padding-right:24px}.h3sub{margin-left:0}}
 /* Cards: no travel minutes, visit length first (Ling 23 Dec 19:58) */
 .facts.f2{grid-template-columns:1.4fr 1fr}.facts.f2:has(.fdt){grid-template-columns:1.4fr 1fr 1fr}.facts .fv{background:#FFF2D6;color:#3d2f12;font-size:13px}.facts .fv b{color:#7a5a1a}.facts .fdt{background:#E8F0FA;color:#1f3b63}.facts .fdt b{color:#4a6a96}
+
+/* Place page clean-up (Ling 23 Dec 20:02): guide blocks, one nearby block, plain full-guide line */
+details.gblk{border-top:1px solid #e6dfd5;padding:2px 0}details.gblk:last-of-type{border-bottom:1px solid #e6dfd5}
+details.gblk>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+details.gblk>summary::-webkit-details-marker{display:none}
+details.gblk>summary .dh{margin:0!important;font-size:19px}
+details.gblk>summary::after{content:"+";font-size:24px;font-weight:600;color:#C8102E;line-height:1;margin-left:12px}
+details.gblk[open]>summary::after{content:"\2212"}
+.pdeep details.gblk{margin:0}
+.facts .fnb{background:#eef4ea}.facts.f2:has(.fnb){grid-template-columns:1.4fr 1fr 1fr}.facts.f2:has(.fnb):has(.fdt){grid-template-columns:1fr 1fr}
+.nearby .sub{color:#2f3640}
+.nbfood{padding:0 16px;margin:4px 0 0;font-size:14.5px;color:#2f3640}.nbfood a{font-weight:700;color:#221d19}
+.fullg{padding:6px 16px 26px;margin:0;font-size:14.5px;color:#2f3640}.fullg a{color:#221d19;font-weight:600}
+@media(min-width:900px){.nbfood,.fullg{padding-left:0;padding-right:0}}
+.nearby .row{scroll-padding-left:16px}

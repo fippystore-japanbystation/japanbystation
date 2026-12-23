@@ -162,7 +162,10 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "yeti": ("tokyo-snow-day-trips-to-book", "h-yeti", "-"),
        "fujiten": ("tokyo-snow-day-trips-to-book", "h-fujiten", "-"),
        "iwappara": ("tokyo-snow-day-trips-to-book", "~h-gala", "-"),
-       "hakodate-winter-fireworks": ("hokkaido-winter-festivals-2027", "~h-far", "-")}
+       "hakodate-winter-fireworks": ("hokkaido-winter-festivals-2027", "~h-far", "-"),
+       # 23 Dec, fifth sprint run
+       "aqua-liner": ("osaka-amazing-pass-worth-it", "~h-plan", "-"), "hankyu-valentine": ("osaka-in-february-2027", "~h-dates", "-"),
+       "onuma-snow-ice": ("hokkaido-winter-festivals-2027", "~h-far", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie"}  # 23 Dec: its guide section is a what-is-open table

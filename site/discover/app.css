@@ -396,6 +396,21 @@ details.all .tblw{margin:10px 0 0}
 /* Cards: no travel minutes, visit length first (Ling 23 Dec 19:58) */
 .facts.f2{grid-template-columns:1.4fr 1fr}.facts.f2:has(.fdt){grid-template-columns:1.4fr 1fr 1fr}.facts .fv{background:#FFF2D6;color:#3d2f12;font-size:13px}.facts .fv b{color:#7a5a1a}.facts .fdt{background:#E8F0FA;color:#1f3b63}.facts .fdt b{color:#4a6a96}
 
+/* Place page clean-up (Ling 23 Dec 20:02): guide blocks, one nearby block, plain full-guide line */
+details.gblk{border-top:1px solid #e6dfd5;padding:2px 0}details.gblk:last-of-type{border-bottom:1px solid #e6dfd5}
+details.gblk>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+details.gblk>summary::-webkit-details-marker{display:none}
+details.gblk>summary .dh{margin:0!important;font-size:19px}
+details.gblk>summary::after{content:"+";font-size:24px;font-weight:600;color:#C8102E;line-height:1;margin-left:12px}
+details.gblk[open]>summary::after{content:"\2212"}
+.pdeep details.gblk{margin:0}
+.facts .fnb{background:#eef4ea}.facts.f2:has(.fnb){grid-template-columns:1.4fr 1fr 1fr}.facts.f2:has(.fnb):has(.fdt){grid-template-columns:1fr 1fr}
+.nearby .sub{color:#2f3640}
+.nbfood{padding:0 16px;margin:4px 0 0;font-size:14.5px;color:#2f3640}.nbfood a{font-weight:700;color:#221d19}
+.fullg{padding:6px 16px 26px;margin:0;font-size:14.5px;color:#2f3640}.fullg a{color:#221d19;font-weight:600}
+@media(min-width:900px){.nbfood,.fullg{padding-left:0;padding-right:0}}
+.nearby .row{scroll-padding-left:16px}
+
 /* public beta */
 .demo{display:none!important}.betapill{font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#9A4A00;background:#FFE9D6;border-radius:999px;padding:5px 8px;margin-left:8px;white-space:nowrap}.allg{font-size:13px;color:#6b6257;margin-left:10px;text-decoration:underline;white-space:nowrap}@media(max-width:600px){.allg{display:none}.betapill{font-size:10px;padding:4px 6px}}
 .shopg{margin-left:10px;white-space:nowrap;text-decoration:none;font:700 13px/1 Inter,system-ui,sans-serif;color:#7a1d14;background:linear-gradient(90deg,#FFE7B8,#FFD2C8);border-radius:999px;padding:7px 11px}.shopg small{font-size:10px;background:#fff;border-radius:999px;padding:2px 6px;margin-left:4px;color:#b3261e}@media(max-width:600px){.shopg{font-size:12px;padding:6px 9px;margin-left:6px}.shopg small{display:none}}

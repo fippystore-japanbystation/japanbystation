@@ -70,6 +70,11 @@ XT = {
  "kiroro": "Ride the First Gondola into Kiroro's Powder",
  "fujiten": "Play in Fuji's Snow, Then See It Across Lake Kawaguchi", "iwappara": "Ride a 634-Metre Sled Run in Deep Niigata Snow",
  "hakodate-winter-fireworks": "Catch Ten Minutes of Fireworks Over Hakodate's Winter Sea",
+ "aqua-liner": "Loop the Okawa River by Boat from Osaka Castle", "osaka-free-ferries": "Cross an Osaka River on a Free Commuter Ferry",
+ "hankyu-valentine": "Graze a Department Store Full of Valentine Chocolate",
+ "ghibli-museum": "Lose Your Way in the Ghibli Museum", "shimokitazawa-tengu": "Catch Lucky Beans from Long-Nosed Goblins",
+ "yokohama-osanbashi": "Watch Yokohama Light Up from a Wooden Pier, Then Eat in Chinatown", "tokyo-disneyland": "Spend a Family Day at Tokyo Disneyland",
+ "onuma-snow-ice": "Ride a Slide Made of Frozen Lake Ice at Onuma",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -129,6 +134,11 @@ FIX = {
  "nara-rurie": dict(walk="About 5 min from Kintetsu-Nara"),
  "domyoji-plum": dict(walk="3 min from Domyoji Station"),
  "hari-kuyo": dict(walk="Awashima-do is beside Senso-ji's main hall"),
+ "aqua-liner": dict(walk="About 3 min from JR Osakajokoen; about 5 min from Osaka Business Park"),
+ "ghibli-museum": dict(walk="About 15 min on foot from JR Mitaka Station"),
+ "shimokitazawa-tengu": dict(walk="The parade starts from Shimokitazawa Station's East Exit"),
+ "yokohama-osanbashi": dict(walk="Osanbashi Pier about 7 min from Nihon-odori; Chinatown at Motomachi-Chukagai"),
+ "onuma-snow-ice": dict(walk="About 5 min from JR Onuma-Koen Station"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
