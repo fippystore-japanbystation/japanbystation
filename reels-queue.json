@@ -1278,32 +1278,6 @@
    "v3": true
   },
   {
-   "slug": "gion-side-lanes-10000-yen-sign",
-   "keyword": "GION",
-   "video_url": "https://media.japanbystation-web.pages.dev/gion-side-lanes-10000-yen-sign.mp4",
-   "cover_url": "https://japanbystation.com/covers/gion-side-lanes-10000-yen-sign.jpg",
-   "caption": "Visiting Gion? Don't walk the side lanes 🏮⛩️\nKyoto this winter\n\n1️⃣ Stay on Hanamikoji\nHanamikoji-dori is a public street: walk it any time. Since April 2024, the private lanes branching off it carry signs: \"private road, no through passage\", with a ¥10,000 fine warning.\n\n2️⃣ Want a geisha photo? Not on the street\nResidents ask visitors not to follow, block or photograph geiko and maiko without permission. Go to Gion Corner instead: about 50 minutes of traditional arts at 18:00 or 19:00, ¥5,500. In winter (1 Dec–11 Mar) it runs Tuesday to Friday, with a photo with a maiko after the show. Closed 26 Dec–4 Jan.\n\n📤 Send this to whoever you're going with.\n💬 2 more tips in our full guide (getting there from Kyoto Station, and an easy evening walk in Gion). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: lumoplank (CC0), HAGAT hOMSZE (CC0), tjabeljan (CC BY 2.0), ccfarmer (CC BY 3.0).\n\n#Kyoto #Gion #KyotoTravel #JapanWinter #JapanTravel",
-   "v3": true,
-   "format": "list",
-   "test": "moretips"
-  },
-  {
-   "slug": "tokyo-day-trip-nikko-or-hakone-winter",
-   "keyword": "TOKYOTRIPS",
-   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-day-trip-nikko-or-hakone-winter.mp4",
-   "cover_url": "https://japanbystation.com/covers/tokyo-day-trip-nikko-or-hakone-winter.jpg",
-   "caption": "Nikko or Hakone? Winter changes the answer 🗻❄️\nTokyo day trips\n\n1️⃣ Hakone: go on your own\nThe Hakone Ropeway closes in sections for maintenance this winter, with replacement buses: Owakudani–Sounzan until 24 December, Togendai–Owakudani from 12 January to 26 February. A coach tour just follows its plan; on your own you ride the half that's running and turn the loop around. The 2-day Hakone Freepass from Shinjuku is ¥7,100 and covers the trains, the ropeway (or its bus), the boat and the buses.\n\n2️⃣ Nikko: take the tour\nIn winter the autumn crowds are gone and snow sits on Toshogu's carved, gold-and-red buildings. Tours start from about US$48, with the shrine ticket extra (bring cash). From January they run on Tuesdays, Thursdays and Saturdays only, and Toshogu closes at 16:00 in winter, so the morning is the time to be there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Tokyo winter day trips (snow monkeys, Fuji, Nikko, Hakone) with dates and what to book.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Charlie fong (CC BY-SA 4.0), Ka23 13 (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0), Stephen Colebourne (CC BY 2.0), Sergio Perez (CC BY 2.5), Jpatokal (CC BY-SA 4.0), Jordy Meow (CC BY-SA 3.0).\n\n#Nikko #Hakone #TokyoDayTrip #JapanWinter #JapanTravel",
-   "v3": true
-  },
-  {
-   "slug": "asahiyama-penguin-tour-pick-the-route",
-   "keyword": "SAPPOROWINTER",
-   "video_url": "https://media.japanbystation-web.pages.dev/asahiyama-penguin-tour-pick-the-route.mp4",
-   "cover_url": "https://japanbystation.com/covers/asahiyama-penguin-tour-pick-the-route.jpg",
-   "caption": "Penguin tour from Sapporo? Don't book the wrong route 🐧❄️\nHokkaido this winter\n\n1️⃣ The penguins walk at 11:00 and 14:30\nAt Asahiyama Zoo in Asahikawa, king penguins walk a 500 m loop through the snow, right past you. This winter the walks started on 20 December. The zoo is closed 30 December to 1 January.\n\n2️⃣ Read the route before you book\nThe day tours from Sapporo come in several packages: some stop at Ningle Terrace but not the Blue Pond. If you want both, pick one that names both. It's a 10 to 10.5-hour day. At Ningle Terrace, try to be there at dusk, when the little wooden huts light up in the snow.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the tour, the walk times and our 3 Sapporo winter day trips (with Otaru + a snow park, and Noboribetsu's Hell Valley).\n➕ Follow for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: 欅 (Keyaki), 青子守歌 (CC BY-SA 3.0), なよろ (CC BY-SA 4.0), all Asahiyama Zoo. 🎥 Video clips: Pexels.\n\n#Asahiyama #Hokkaido #Sapporo #Penguins #HokkaidoWinter",
-   "v3": true
-  },
-  {
    "slug": "japan-new-year-these-places-close",
    "keyword": "HATSUMODE",
    "video_url": "https://media.japanbystation-web.pages.dev/japan-new-year-these-places-close.mp4",
@@ -1322,11 +1296,53 @@
    "v3": true
   },
   {
+   "slug": "asahiyama-penguin-tour-pick-the-route",
+   "keyword": "SAPPOROWINTER",
+   "video_url": "https://media.japanbystation-web.pages.dev/asahiyama-penguin-tour-pick-the-route.mp4",
+   "cover_url": "https://japanbystation.com/covers/asahiyama-penguin-tour-pick-the-route.jpg",
+   "caption": "Penguin tour from Sapporo? Don't book the wrong route 🐧❄️\nHokkaido this winter\n\n1️⃣ The penguins walk at 11:00 and 14:30\nAt Asahiyama Zoo in Asahikawa, king penguins walk a 500 m loop through the snow, right past you. This winter the walks started on 20 December. The zoo is closed 30 December to 1 January.\n\n2️⃣ Read the route before you book\nThe day tours from Sapporo come in several packages: some stop at Ningle Terrace but not the Blue Pond. If you want both, pick one that names both. It's a 10 to 10.5-hour day. At Ningle Terrace, try to be there at dusk, when the little wooden huts light up in the snow.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send the tour, the walk times and our 3 Sapporo winter day trips (with Otaru + a snow park, and Noboribetsu's Hell Valley).\n➕ Follow for more Hokkaido tips.\n\n📷 Photos via Wikimedia Commons: 欅 (Keyaki), 青子守歌 (CC BY-SA 3.0), なよろ (CC BY-SA 4.0), all Asahiyama Zoo. 🎥 Video clips: Pexels.\n\n#Asahiyama #Hokkaido #Sapporo #Penguins #HokkaidoWinter",
+   "v3": true
+  },
+  {
    "slug": "osaka-3-markets-instead-of-kuromon-v2",
    "keyword": "MARKET",
    "video_url": "https://media.japanbystation-web.pages.dev/osaka-3-markets-instead-of-kuromon-v2.mp4",
    "cover_url": "https://japanbystation.com/covers/osaka-3-markets-instead-of-kuromon-v2.jpg",
    "caption": "Kuromon too crowded? 3 markets locals use 🐟🔥🛍️\nOsaka food\n\n1️⃣ Kizu Market, for a seafood breakfast\nA chefs' wholesale market one subway stop south of Namba (Daikokucho Exit 1, 3 minutes on foot). Seafood bowls from 6 am, most stalls shut by 11. Bring cash: there's no ATM inside. Closed Sundays and holidays, and many Wednesdays: in January every Wednesday, plus 1–4 January.\n\n2️⃣ Tsuruhashi, for Korean barbecue\nA maze of covered lanes right outside Tsuruhashi Station, full of grill restaurants, kimchi shops and fish stalls. The Sennichimae Line runs straight there from Namba. Walk 10–15 minutes south to Miyuki-dori Koreatown: about 150 shops.\n\n3️⃣ Tenjinbashisuji, for a rainy day\nAbout 2.6 km of covered shopping street with around 600 shops, from croquettes to old coffee shops. Start at Minamimorimachi and walk north; about 40 minutes end to end.\n\n📤 Send this to whoever you're eating with.\n💬 Comment DM and we'll send Kizu's open days for the next weeks, the 8 places to eat at Kizu, and a sushi counter inside Osaka's main wholesale market.\n➕ Follow for more Osaka tips.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Mc681 (CC BY-SA 4.0), m-louis (CC BY-SA 2.0), KENPEI (CC BY-SA 3.0), 海鮮ドン (CC BY-SA 4.0), Oilstreet (CC BY 2.5), andyket (CC BY 2.0), DVMG (CC BY 3.0).\n\n#Osaka #OsakaFood #KizuMarket #Tsuruhashi #JapanTravel",
+   "v3": true
+  },
+  {
+   "slug": "tokyo-day-trip-nikko-or-hakone-winter",
+   "keyword": "TOKYOTRIPS",
+   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-day-trip-nikko-or-hakone-winter.mp4",
+   "cover_url": "https://japanbystation.com/covers/tokyo-day-trip-nikko-or-hakone-winter.jpg",
+   "caption": "Nikko or Hakone? Winter changes the answer 🗻❄️\nTokyo day trips\n\n1️⃣ Hakone: go on your own\nThe Hakone Ropeway closes in sections for maintenance this winter, with replacement buses: Owakudani–Sounzan until 24 December, Togendai–Owakudani from 12 January to 26 February. A coach tour just follows its plan; on your own you ride the half that's running and turn the loop around. The 2-day Hakone Freepass from Shinjuku is ¥7,100 and covers the trains, the ropeway (or its bus), the boat and the buses.\n\n2️⃣ Nikko: take the tour\nIn winter the autumn crowds are gone and snow sits on Toshogu's carved, gold-and-red buildings. Tours start from about US$48, with the shrine ticket extra (bring cash). From January they run on Tuesdays, Thursdays and Saturdays only, and Toshogu closes at 16:00 in winter, so the morning is the time to be there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 4 Tokyo winter day trips (snow monkeys, Fuji, Nikko, Hakone) with dates and what to book.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Charlie fong (CC BY-SA 4.0), Ka23 13 (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0), Stephen Colebourne (CC BY 2.0), Sergio Perez (CC BY 2.5), Jpatokal (CC BY-SA 4.0), Jordy Meow (CC BY-SA 3.0).\n\n#Nikko #Hakone #TokyoDayTrip #JapanWinter #JapanTravel",
+   "v3": true
+  },
+  {
+   "slug": "gion-side-lanes-10000-yen-sign",
+   "keyword": "GION",
+   "video_url": "https://media.japanbystation-web.pages.dev/gion-side-lanes-10000-yen-sign.mp4",
+   "cover_url": "https://japanbystation.com/covers/gion-side-lanes-10000-yen-sign.jpg",
+   "caption": "Visiting Gion? Don't walk the side lanes 🏮⛩️\nKyoto this winter\n\n1️⃣ Stay on Hanamikoji\nHanamikoji-dori is a public street: walk it any time. Since April 2024, the private lanes branching off it carry signs: \"private road, no through passage\", with a ¥10,000 fine warning.\n\n2️⃣ Want a geisha photo? Not on the street\nResidents ask visitors not to follow, block or photograph geiko and maiko without permission. Go to Gion Corner instead: about 50 minutes of traditional arts at 18:00 or 19:00, ¥5,500. In winter (1 Dec–11 Mar) it runs Tuesday to Friday, with a photo with a maiko after the show. Closed 26 Dec–4 Jan.\n\n📤 Send this to whoever you're going with.\n💬 2 more tips in our full guide (getting there from Kyoto Station, and an easy evening walk in Gion). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: lumoplank (CC0), HAGAT hOMSZE (CC0), tjabeljan (CC BY 2.0), ccfarmer (CC BY 3.0).\n\n#Kyoto #Gion #KyotoTravel #JapanWinter #JapanTravel",
+   "v3": true,
+   "format": "list",
+   "test": "moretips"
+  },
+  {
+   "slug": "lake-shikotsu-ice-festival-go-on-a-weekday",
+   "keyword": "SHIKOTSU",
+   "video_url": "https://media.japanbystation-web.pages.dev/lake-shikotsu-ice-festival-go-on-a-weekday.mp4",
+   "cover_url": "https://japanbystation.com/covers/lake-shikotsu-ice-festival-go-on-a-weekday.jpg",
+   "caption": "Lake ice festival? Go on a weekday ❄️🧊\nHokkaido this winter\n\n1️⃣ Weekdays cost a third\nThe Chitose–Lake Shikotsu Ice Festival runs 30 January–23 February 2027, about an hour from New Chitose Airport. Entry is ¥1,000 on weekdays and ¥3,000 at weekends and on holidays (11 and 23 February count as holidays). Pay at the gate: cash, card or PayPay.\n\n2️⃣ Don't count on the route bus back\nThe ice is lit in colour from 16:30 to 20:00, but on the route-bus timetable we checked the last bus back from the lake left at 17:45. The Hyoto Blue Liner festival bus runs from New Chitose Airport via Chitose Station: ¥2,000 one way, 45 reserved seats, bookings close at 20:30 the day before. Arrive around 15:00 to see the ice blue in daylight first.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you the bus plan.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: t-konno (CC BY-SA 3.0).\n\n#Hokkaido #JapanWinter #LakeShikotsu #JapanTravel #Chitose",
+   "v3": true
+  },
+  {
+   "slug": "tokyo-sumo-hot-pot-go-at-lunch",
+   "keyword": "CHANKO",
+   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-sumo-hot-pot-go-at-lunch.mp4",
+   "cover_url": "https://japanbystation.com/covers/tokyo-sumo-hot-pot-go-at-lunch.jpg",
+   "caption": "Sumo hot pot in Tokyo? Go at lunch 🍲🥢\nTokyo food this winter\n\n1️⃣ Chanko in Ryogoku, sumo town\nChanko Kirishima is about 1 minute from JR Ryogoku Station's west exit, opened by a former top-ranked sumo wrestler after he retired in 1997. Lunch averages about ¥1,500 and dinner about ¥5,000 (Gurunavi), for the same hot pot. Lunch 11:30–15:00, last order 14:00. Going during the January tournament (10–24 Jan)? Book ahead.\n\n2️⃣ Clam rice, the old fishermen's meal\nFukagawa Kamasho is about 2 minutes from Kiyosumi-Shirakawa Station (Exit B2): asari clams and spring onion in miso over rice (fukagawa-don), or cooked into the rice (fukagawa-meshi). Lunch about ¥1,050. English menu. Closed Mondays.\n\n📤 Send this to whoever you're going with.\n💬 2 more old Tokyo dishes in our full guide. Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: George N (CC BY 2.0), Nesnad (CC BY-SA 4.0), Steve Cadman (CC BY-SA 2.0), Jtesla16 (CC BY-SA 3.0), 江戸村のとくぞう (CC BY-SA 4.0), Mister0124 (CC BY-SA 4.0), Yuki Shimazu (CC BY-SA 2.0), Yamaguchi Yoshiaki (CC BY-SA 2.0), MaedaAkihiko (CC BY-SA 4.0), Almandine (CC BY-SA 3.0).\n\n#Tokyo #TokyoFood #JapanWinter #JapanTravel #Ryogoku",
    "v3": true
   },
   {
@@ -1338,31 +1354,12 @@
    "v3": true
   },
   {
-   "slug": "lake-shikotsu-ice-festival-go-on-a-weekday",
-   "keyword": "SHIKOTSU",
-   "video_url": "https://media.japanbystation-web.pages.dev/lake-shikotsu-ice-festival-go-on-a-weekday.mp4",
-   "cover_url": "https://japanbystation.com/covers/lake-shikotsu-ice-festival-go-on-a-weekday.jpg",
-   "caption": "Lake ice festival? Go on a weekday ❄️🧊\nHokkaido this winter\n\n1️⃣ Weekdays cost a third\nThe Chitose–Lake Shikotsu Ice Festival runs 30 January–23 February 2027, about an hour from New Chitose Airport. Entry is ¥1,000 on weekdays and ¥3,000 at weekends and on holidays (11 and 23 February count as holidays). Pay at the gate: cash, card or PayPay.\n\n2️⃣ Don't count on the route bus back\nThe ice is lit in colour from 16:30 to 20:00, but on the route-bus timetable we checked the last bus back from the lake left at 17:45. The Hyoto Blue Liner festival bus runs from New Chitose Airport via Chitose Station: ¥2,000 one way, 45 reserved seats, bookings close at 20:30 the day before. Arrive around 15:00 to see the ice blue in daylight first.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you the bus plan.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: t-konno (CC BY-SA 3.0).\n\n#Hokkaido #JapanWinter #LakeShikotsu #JapanTravel #Chitose",
-   "v3": true
-  },
-  {
    "slug": "osaka-sumo-show-before-march",
    "keyword": "OSAKAWINTER",
    "video_url": "https://media.japanbystation-web.pages.dev/osaka-sumo-show-before-march.mp4",
    "cover_url": "https://japanbystation.com/covers/osaka-sumo-show-before-march.jpg",
    "caption": "Sumo in Osaka? No tournament until March 🤼‍♂️🗼\nOsaka this winter\n\n1️⃣ Book the sumo show in Shinsekai\nOsaka's official tournament only happens in March. The rest of the year, the sumo show near Tsutenkaku Tower is how you see it up close: full bouts between former sumo wrestlers, with a host explaining the techniques in English. Snacks and one drink are included.\n\n2️⃣ You can step into the ring\nKids and adults can try a friendly match, throw the purifying salt and take photos with the wrestlers. It works in any weather, and Shinsekai's kushikatsu places are around the corner for dinner.\n\n📤 Send this to whoever you're going with.\n💬 3 more winter things to book in our full Osaka guide (a snow day with a hot spring after, a food night, pounding your own mochi). Comment DM and we'll send it.\n\n📷 Photos via Wikimedia Commons: FourTildes (CC BY-SA 3.0), Richard Giles (CC BY-SA 2.0), tjabeljan (CC BY 2.0), RuinDig/Yuki Uchida (CC BY 4.0); sumo photos are from tournaments and practice, not the show. 🎥 Video clips: Pexels.\n\n#Osaka #Sumo #Shinsekai #OsakaTravel #JapanWinter",
    "v3": true
-  },
-  {
-   "slug": "shop-kinetic-skip-the-research",
-   "keyword": "SHOPALL",
-   "video_url": "https://media.japanbystation-web.pages.dev/shop-kinetic-skip-the-research.mp4",
-   "cover_url": "https://japanbystation.com/covers/shop-kinetic-skip-the-research.jpg",
-   "caption": "Shopping in Japan? Skip the research 🛍️🇯🇵\nJapan shopping\n\nWe compared 38 brands, piece by piece: 1,599 designer pieces with the Japan price, the price back home, the store and the model code. Find the piece you want, then walk straight in. No checking prices in the shop.\n\nFrom Asia? The Asia Edition has 1,565 pieces with Singapore prices.\n\nStart with the free list of 50: it downloads straight away, no email needed.\n\n📤 Send this to whoever you're shopping with.\n💬 Comment DM for our free Japan shopping guide (both editions). Free download, no email.\n\n🎥 Video clips: Pexels.\n\n#JapanShopping #TokyoShopping #OsakaShopping #JapanTravel #ShoppingInJapan",
-   "v3": true,
-   "format": "shopkinetic",
-   "test": "shopkinetic",
-   "angle": "know-before-you-go"
   },
   {
    "slug": "mt-fuji-tour-winter-skip-5th-station",
@@ -1390,12 +1387,15 @@
    "v3": true
   },
   {
-   "slug": "tokyo-sumo-hot-pot-go-at-lunch",
-   "keyword": "CHANKO",
-   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-sumo-hot-pot-go-at-lunch.mp4",
-   "cover_url": "https://japanbystation.com/covers/tokyo-sumo-hot-pot-go-at-lunch.jpg",
-   "caption": "Sumo hot pot in Tokyo? Go at lunch 🍲🥢\nTokyo food this winter\n\n1️⃣ Chanko in Ryogoku, sumo town\nChanko Kirishima is about 1 minute from JR Ryogoku Station's west exit, opened by a former top-ranked sumo wrestler after he retired in 1997. Lunch averages about ¥1,500 and dinner about ¥5,000 (Gurunavi), for the same hot pot. Lunch 11:30–15:00, last order 14:00. Going during the January tournament (10–24 Jan)? Book ahead.\n\n2️⃣ Clam rice, the old fishermen's meal\nFukagawa Kamasho is about 2 minutes from Kiyosumi-Shirakawa Station (Exit B2): asari clams and spring onion in miso over rice (fukagawa-don), or cooked into the rice (fukagawa-meshi). Lunch about ¥1,050. English menu. Closed Mondays.\n\n📤 Send this to whoever you're going with.\n💬 2 more old Tokyo dishes in our full guide. Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: George N (CC BY 2.0), Nesnad (CC BY-SA 4.0), Steve Cadman (CC BY-SA 2.0), Jtesla16 (CC BY-SA 3.0), 江戸村のとくぞう (CC BY-SA 4.0), Mister0124 (CC BY-SA 4.0), Yuki Shimazu (CC BY-SA 2.0), Yamaguchi Yoshiaki (CC BY-SA 2.0), MaedaAkihiko (CC BY-SA 4.0), Almandine (CC BY-SA 3.0).\n\n#Tokyo #TokyoFood #JapanWinter #JapanTravel #Ryogoku",
-   "v3": true
+   "slug": "shop-kinetic-skip-the-research",
+   "keyword": "SHOPALL",
+   "video_url": "https://media.japanbystation-web.pages.dev/shop-kinetic-skip-the-research.mp4",
+   "cover_url": "https://japanbystation.com/covers/shop-kinetic-skip-the-research.jpg",
+   "caption": "Shopping in Japan? Skip the research 🛍️🇯🇵\nJapan shopping\n\nWe compared 38 brands, piece by piece: 1,599 designer pieces with the Japan price, the price back home, the store and the model code. Find the piece you want, then walk straight in. No checking prices in the shop.\n\nFrom Asia? The Asia Edition has 1,565 pieces with Singapore prices.\n\nStart with the free list of 50: it downloads straight away, no email needed.\n\n📤 Send this to whoever you're shopping with.\n💬 Comment DM for our free Japan shopping guide (both editions). Free download, no email.\n\n🎥 Video clips: Pexels.\n\n#JapanShopping #TokyoShopping #OsakaShopping #JapanTravel #ShoppingInJapan",
+   "v3": true,
+   "format": "shopkinetic",
+   "test": "shopkinetic",
+   "angle": "know-before-you-go"
   }
  ],
  "archive": [
