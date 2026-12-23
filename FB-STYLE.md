@@ -271,6 +271,24 @@ Re-checks 22 Dec: Discover Japan "pack this, not that" 14 / 22 (unchanged since 
 Progress (22 Dec): 10 new samples from 10 pages (5 new sources) → ≈ 309 samples from ≈ 70 pages/groups. Learning: MONTH-NAMED planning ("in January", "your month changes the trip") is today's share winner on 3 pages (152, 102, 99 comments) — same as keiko.mtfuji month planning on IG; mood openers and sponsored event posts stay low. FAQ "your top questions answered" lifts even a shop page. → PERF E53. Profile v1 unchanged (hook B "timely/dated" gets one more page).
 OWN PAGE 22 Dec: 33 followers (±0). Text posts: Hiroshima+Miyajima one day 0 at 9 h, Enoshima escalator 0 at 7 h, Kamakura mistake 0 at 1 h; older 4–7 (final). P2 unchanged. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; A/B/C restarts at ~200 followers.
 
+- 23 Dec · METHOD: HLG page feed loaded 9 posts; 2 FB post searches ("japan travel january tips", "sapporo winter tips"); older strong posts over-represented. Figures = reactions / comments / shares as shown.
+- 23 Dec · Hokkaido Local Guide (4.3K, usual ~15–150) · late-flight stranding: "<airport> terminals close at night — <2 clock times>" · 70 / 3 / 15 at < 1 day · upper-usual on shares
+- 23 Dec · Hokkaido Local Guide · re-check power-bank rule change with "this month" · 20 → **224 / 2 / 48** · ~3× usual (late climber)
+- 23 Dec · Hokkaido Local Guide · re-check "your city day ends at <sunset time> tomorrow" · 29 → 140 / 2 / 14 · usual-high
+- 23 Dec · 1 Hour Travel Guides (verified) · ALL-CAPS "winter here? what to pack" carousel · 31 / 32 / 32 · comments+shares ≈ reactions (save/send behaviour)
+- 23 Dec · 1 Hour Travel Guides · ALL-CAPS question "when can you actually see snow here?" + short video · 74 / 3 / 6 · usual not checked
+- 23 Dec · 1 Hour Travel Guides · ALL-CAPS "first winter? don't pack the same for <city A> and <region B>" · 19 / 14 / 8 · comments high
+- 23 Dec · Kai travel guide (creator) · "planning a trip here? start here" (pinned-style first-timer guide) · **19.4K / 167 / 460** · far above anything else in the search (older post)
+- 23 Dec · Japan From Scratch · "don't copy everyone else's itinerary" (contrast opener) · 441 / 18 / 24 · high for a small page
+- 23 Dec · Japan Rail Pass (brand page) · "this country has no off-season, it has 12 different ones" (month-by-month) · 480 / 7 / **124** · high on shares (3rd month-by-month share winner in 2 days, after Japanese 152 and Niño 102)
+- 23 Dec · Japan Travelers (page) · "KYOTO TRAVEL UPDATES" news list · 12 / 1 / 4 · low
+- 23 Dec · HalalZilla (page) · "planning a winter trip here?" question opener · 4 · low
+- 23 Dec · Flip Japan Guide · "<town> is half an hour from <city> by train" + order of the day (eat at <market> first, then walk) · 43 / 19 / 9 · mid
+- 23 Dec · Gem Giner Travel Tips (creator) · "my REAL breakdown" of a first snow trip, cost list + "save this" · 12 / 1 · low
+- 23 Dec · The Balsters (verified couple) · snowstorm changed our plan (story) · 23 / 4 / 2 · low
+Progress (23 Dec): 15 new samples from 11 pages (6 new sources: 1 Hour Travel Guides FB, Kai, Japan From Scratch, Japan Rail Pass, Flip Japan Guide, Gem Giner) → ≈ 324 samples from ≈ 76 pages/groups. Learning: (1) month-by-month / "your month changes the trip" is the share winner for the 3rd page in 2 days (Japan Rail Pass 124 shares) → hook B (timely/dated) and PERF E53 get stronger; (2) an exact clock time in line 1 (HLG airport closing, last train, sunset) keeps beating question openers ("planning a winter trip?" 4, "driving in winter?" 13). Profile v1 unchanged.
+OWN PAGE 23 Dec: 34 followers (+1). Text posts: Osaka New Year's Eve 0 at 1 h, Nara deer count 1 at 7 h, Enoshima first-timer mistake 0 at 9 h; Miyajima torii 20 views / 2 clicks (final, best in 2 weeks, n = 1). P2 unchanged. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; A/B/C restarts at ~200 followers.
+
 ## Profile v0.2 additions (25 Nov, 34 samples / 11 pages — v1 on 26 Nov)
 9. The biggest winners on 2 pages are CONTRAST hooks that take the reader's side against a pain: overtourism/crowds → a quiet place (JapanTravel 19.6K and 345, both far above usual; Japan Cheapo 24 Nov page-high). Seen on 3 pages.
 10. A dated seasonal LIST ("this December: these spots, these dates") gets extreme SHARES (Tokyo Cheapo 493 shares; 14 shares on 24 Nov). 2 pages.
