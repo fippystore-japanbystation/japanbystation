@@ -2834,5 +2834,23 @@
   "posted": true,
   "pin_id": "724516658861461970",
   "posted_at": "2026-12-23 09:4x"
+ },
+ {
+  "id": "car-tokyo-snow",
+  "type": "carousel",
+  "board": "tokyo-travel-guide",
+  "board_id": "724516727494082131",
+  "link": "https://japanbystation.com/tokyo-snow-day-trips-to-book",
+  "title": "Snow day trips from Tokyo in winter: ski, sled with Mt Fuji, or Karuizawa?",
+  "description": "Want real snow on your Tokyo trip? Karuizawa's ski slopes are about an hour away by bullet train, and kids up to primary-school age ride the lifts free. Or sled at Yeti with Mt Fuji right behind you. #TokyoWinter #JapanSki #MtFuji",
+  "alt_text": "Five slides: skiers at Yeti with snowy Mount Fuji behind, titled Snow day trips from Tokyo: which one?; Karuizawa Prince slopes below Mt Asama; a groomed slope at Yeti; Mount Fuji above the Fujiten ski centre; the GALA Yuzawa station building with its orange fish logo.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/tokyo-snow/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-snow/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-snow/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-snow/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-snow/5.jpg?v=1"
+  ],
+  "note": "23 Dec 19:2x run; photos from the guide (CLIPS.md tokyo-snow-day-trips-to-book), not used in earlier Pins"
  }
 ]
