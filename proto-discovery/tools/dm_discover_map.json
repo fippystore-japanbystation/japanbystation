@@ -1405,8 +1405,7 @@
    "place": "garinko",
    "url": "https://japanbystation.com/discover/#/place/garinko",
    "place_name": "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)",
-   "ready": false,
-   "why": "page fails f"
+   "ready": true
   },
   "ICEFESTIVAL": {
    "guide": "hokkaido-winter-festivals-2027",

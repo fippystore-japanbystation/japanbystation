@@ -293,5 +293,59 @@
  "ningyocho-sweets": {
   "tt": "Amazake Yokocho runs about 400 m from near Ningyocho Station Exit A1 to the Meijiza theatre; Shigemori Eishindo is right by Suitengumae Station Exit 7",
   "src": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu"
+ },
+ "hakodate-xmas": {
+  "hl": [
+   "A huge Christmas tree floats in the bay in front of the Red Brick Warehouses",
+   "Lit up every night, with fireworks over the water at 18:00",
+   "Pair it with the Mount Hakodate Ropeway for the night view"
+  ],
+  "watch": "Hakodate is about 4 hours from Sapporo by the Hokuto limited express, so make it an overnight trip.",
+  "src": "sapporo-to-hakodate-hokuto"
+ },
+ "harry-potter-studio": {
+  "watch": "Tickets are non-refundable and there's no re-entry once you're in.",
+  "src": "ikebukuro-station-which-exit"
+ },
+ "iwappara": {
+  "watch": "It runs on natural snow: don't book a non-refundable trip before the snow report says it's open.",
+  "src": "tokyo-snow-day-trips-to-book"
+ },
+ "susukino-food-night": {
+  "tt": "Meets in Susukino at Minami 4-jo Nishi 3-chome; Susukino is one subway stop from Odori",
+  "watch": "You must be 20 to drink in Japan: bring ID. Eat a light lunch, and allow extra time to walk to the meeting point: winter pavements in Susukino are often icy.",
+  "src": "sapporo-winter-evenings-to-book"
+ },
+ "susukino": {
+  "tt": "Susukino Station on the Namboku Line: one subway stop from Odori, about 1.5 km south of Sapporo Station, and you can do it all underground",
+  "hl": [
+   "Sapporo's night district, one subway stop from Odori",
+   "Jingisukan at Daruma's main branch: 17:00–5:00, ¥1,280 a plate",
+   "Late miso ramen: the Ramen Alley, or Keyaki until 2:00",
+   "Busy until late; winter pavements are often icy"
+  ],
+  "watch": "It's one of Japan's best-known entertainment districts and busy until late, so light sleepers should ask for a high floor or stay a few blocks away.",
+  "src": "sapporo-where-to-stay-first-trip"
+ },
+ "ramen-yokocho": {
+  "tt": "In Susukino, Sapporo's night district, one subway stop from Odori",
+  "hl": [
+   "A 42-metre alley with 17 miso ramen shops",
+   "Crowded from morning to night",
+   "Most ordered by overseas visitors: spicy miso, and miso with char siu",
+   "Keyaki, around the corner, is open until 2:00 and takes cash only"
+  ],
+  "watch": "It's crowded from morning to night, and each shop in the alley sets its own hours.",
+  "src": "sapporo-where-locals-eat"
+ },
+ "letao": {
+  "hl": [
+   "Main shop at the Märchen crossroads in Otaru",
+   "Open 9:00–18:00",
+   "Double Fromage cheesecake: frozen or chilled, good for 6–9 hours in a cooler bag",
+   "Also sold at New Chitose Airport, 8:00–20:00"
+  ],
+  "watch": "The Double Fromage is sold frozen or chilled: it needs a cooler bag and is good for 6–9 hours.",
+  "src": "otaru-from-sapporo-half-day-or-overnight + new-chitose-airport-before-your-flight-home"
  }
 }

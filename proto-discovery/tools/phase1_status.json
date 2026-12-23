@@ -429,12 +429,7 @@
 "fail": ""
 },
 "cupnoodles-yokohama": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "curb-market": {
 "fail": "f",
@@ -469,12 +464,7 @@
 }
 },
 "daisen-kofun": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "dame-na-rinjin-shinjuku": {
 "fail": "a",
@@ -600,20 +590,10 @@
 }
 },
 "edo-tokyo-museum": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "edo-tokyo-open-air": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "ekibenya-matsuri-tokyo-station": {
 "fail": "a",
@@ -635,12 +615,7 @@
 "fail": ""
 },
 "engyoji": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "enoshima": {
 "fail": ""
@@ -849,23 +824,13 @@
 }
 },
 "garinko": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "gekkeikan": {
 "fail": ""
 },
 "ghibli-museum": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "ginkakuji": {
 "fail": ""
@@ -1019,13 +984,7 @@
 }
 },
 "hakodate-xmas": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "hakone-open-air-museum": {
 "fail": ""
@@ -1034,12 +993,7 @@
 "fail": ""
 },
 "hamarikyu": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "hanamaru-stellar": {
 "fail": "af",
@@ -1088,15 +1042,7 @@
 }
 },
 "harry-potter-studio": {
-"fail": "af",
-"why": {
-"a": [
-"only 2 of 5 info parts (get,long)"
-],
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "harukoma": {
 "fail": "af",
@@ -1153,12 +1099,7 @@
 }
 },
 "hokusai-museum": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "honke-daiichi-asahi-kyoto-station": {
 "fail": "a",
@@ -1366,11 +1307,8 @@
 }
 },
 "iwappara": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"only 2 of 5 info parts (get,long)"
-],
 "f": [
 "no photo"
 ]
@@ -1423,12 +1361,7 @@
 }
 },
 "joya-no-kane": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "jozankei": {
 "fail": ""
@@ -1624,12 +1557,7 @@
 }
 },
 "kids-plaza-osaka": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "kikuyo-chitose": {
 "fail": "af",
@@ -1681,12 +1609,7 @@
 }
 },
 "kiroro": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "kishiwada-castle": {
 "fail": ""
@@ -1798,12 +1721,7 @@
 }
 },
 "kobe-animal-kingdom": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "kobe-kitano": {
 "fail": ""
@@ -1961,16 +1879,7 @@
 }
 },
 "letao": {
-"fail": "af",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"no key points"
-],
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "madura-kissa-umeda": {
 "fail": "a",
@@ -2191,12 +2100,7 @@
 }
 },
 "moerenuma": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "moiwa": {
 "fail": ""
@@ -2587,31 +2491,16 @@
 }
 },
 "osaka-free-ferries": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "osaka-history-museum": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "osaka-housing-museum": {
 "fail": ""
 },
 "osaka-science-museum": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "osaka-station": {
 "fail": "afh",
@@ -2800,14 +2689,7 @@
 }
 },
 "ramen-yokocho": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"no key points",
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "red-brick-office": {
 "fail": "a",
@@ -3037,12 +2919,7 @@
 }
 },
 "shibamata": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "shibuichi-bakery-shibuya": {
 "fail": "a",
@@ -3256,20 +3133,10 @@
 "fail": ""
 },
 "spa-laqua": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "spa-world": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "suage4": {
 "fail": "af",
@@ -3359,25 +3226,10 @@
 }
 },
 "susukino": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"no key points",
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "susukino-food-night": {
-"fail": "af",
-"why": {
-"a": [
-"only 1 of 5 info parts (long)"
-],
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "t-s-tantan-tokyo-station": {
 "fail": "a",
@@ -3707,12 +3559,7 @@
 "fail": ""
 },
 "toyosu-market": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "tsubame-grill-shibuya": {
 "fail": "a",
@@ -3790,12 +3637,7 @@
 }
 },
 "tsuruhashi": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "tsurukame-hachiban-umeda": {
 "fail": "a",
@@ -3870,12 +3712,7 @@
 }
 },
 "ueno-toshogu-peony": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "ueno-yabu-soba-ueno": {
 "fail": "a",
