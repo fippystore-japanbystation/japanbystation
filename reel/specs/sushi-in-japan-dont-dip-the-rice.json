@@ -1,0 +1,217 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "sushi-in-japan-dont-dip-the-rice",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "EKIBEN",
+ "ending_kind": "niche",
+ "angle": "things-to-do",
+ "guide": "food-near-tokyo-station",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "c-never-do",
+ "hook_type": "<thing> in Japan? Never do these 2 (wrongway hybrid, 50-facts pool #9 + #10 sushi)",
+ "opening_clip": "pexels:31561018 salmon nigiri lifted with chopsticks and dipped fish-side into a blue-white soy dish (vertical, moving)",
+ "emph": [
+  "rice",
+  "fish side",
+  "back",
+  "colours",
+  "chef"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "promise": "Facts: japan.travel/en/guide/sushi-in-japan (JNTO, read 24 Dec 2026): 'Dip with neta (topping) first. Don't dunk the shari (rice) into the soy sauce. Dipping shari directly absorbs too much soy sauce, so it can overwhelm the sushi'; 'hands are perfectly acceptable as well'; kaitenzushi: 'you may take plates freely off the conveyor belt but never put a plate back'; 'Different colored plates will have different prices'; 'you can order directly from them [the chefs] as opposed to selecting something from the belt'. Source pool: brain/reel-facts-50-2026-12-23.md #9 + #10. DM: EKIBEN = food-near-tokyo-station (lists Kantaro standing sushi, Sanchoku Kaitenzushi Kantaro conveyor sushi, Nemuro Hanamaru conveyor sushi in KITTE, with hours).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Sushi in Japan?",
+   "Never do these 2"
+  ],
+  "short": "Sushi in Japan?|Never do these 2"
+ },
+ "cover": {
+  "title": "Sushi in Japan?|[Never do these 2]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "su_31561018.mp4",
+  "t": 2.5
+ },
+ "cutaway": "built by a fit step (cutaway_fit_sushi.py): anchors map each spoken clause to its animation beat; files su_k1cut* via cutaway_sushi.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "su_31561018.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sushi in Japan? Never do these two.",
+     "Sushi in Japan? Never do these two."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "su_34819821.mp4",
+     0.3
+    ],
+    [
+     "su_k1cut1.mp4"
+    ],
+    [
+     "su_k1cut2.mp4"
+    ],
+    [
+     "su_k1cut3.mp4"
+    ],
+    [
+     "su_k1cut4.mp4"
+    ],
+    [
+     "su_k1cut5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: this is nigiri. Fish on a little block of rice.",
+     "One: this is nigiri. Fish on a little block of rice."
+    ],
+    [
+     "Don't dip the rice side in the soy sauce.",
+     "Don't dip the rice side in the soy sauce."
+    ],
+    [
+     "The rice soaks up too much, and it drowns the fish.",
+     "The rice soaks up too much, and it drowns the fish."
+    ],
+    [
+     "Turn it over, and dip the fish side first.",
+     "Turn it over, and dip the fish side first."
+    ],
+    [
+     "And yes, eating it with your hands is fine.",
+     "And yes, eating it with your hands is fine."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Dip the fish, not the rice",
+    "small": "Hands are fine"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "su_31387730.mp4",
+     0.5
+    ],
+    [
+     "su_31387727.mp4",
+     {
+      "tag": "DON'T",
+      "color": "red",
+      "place": "Plate back on the belt"
+     }
+    ],
+    [
+     "su_31387715.mp4"
+    ],
+    [
+     "su_31387687.mp4"
+    ],
+    [
+     "su_34853109.mp4",
+     {
+      "tag": "DO THIS",
+      "color": "green",
+      "place": "Order from the chef"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: at conveyor belt sushi, take any plate you like.",
+     "Two: at conveyor belt sushi, take any plate you like."
+    ],
+    [
+     "But never put a plate back on the belt.",
+     "But never put a plate back on the belt."
+    ],
+    [
+     "Once you take one, it stays with you.",
+     "Once you take one, it stays with you."
+    ],
+    [
+     "Plate colours show the price.",
+     "Plate colours show the price."
+    ],
+    [
+     "Want something else? Order it straight from the chef.",
+     "Want something else? Order it straight from the chef."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Never put a plate back",
+    "small": "Order from the chef"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "su_31387686.mp4",
+     1.0
+    ],
+    [
+     "su_31387710.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for the sushi spots by Tokyo Station.",
+     "Comment DM for the sushi spots by Tokyo Station."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sushi in Japan? Never do these 2 🍣\nFirst time in Japan\n\n1️⃣ Dip the fish, not the rice\nDunking the rice side in soy sauce soaks up too much and drowns the fish. Turn the piece over and dip the fish side first. Eating sushi with your hands is fine too.\n\n2️⃣ Never put a plate back on the belt\nAt conveyor-belt sushi you can take any plate you like, but once it's off the belt it stays with you. Plate colours show the price. Want something that isn't going round? Order it straight from the chef.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the sushi spots by Tokyo Station.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Sushi #JapanEtiquette",
+ "sfx": [
+  [
+   7.66,
+   "stamp_no"
+  ],
+  [
+   10.78,
+   "stamp_yes"
+  ],
+  [
+   17.35,
+   "stamp_no"
+  ],
+  [
+   24.07,
+   "stamp_yes"
+  ]
+ ]
+}

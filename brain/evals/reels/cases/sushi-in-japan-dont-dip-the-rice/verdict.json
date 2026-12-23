@@ -1,0 +1,11 @@
+{
+ "slug": "sushi-in-japan-dont-dip-the-rice",
+ "spec": "reel/specs/sushi-in-japan-dont-dip-the-rice.json",
+ "video": "reel/out/sushi-in-japan-dont-dip-the-rice.mp4",
+ "why_in_set": "Reels producer 24 Dec ~01:40 MYT (sprint): animated do/don't (50-facts #9 + #10 sushi), own new cutaway cutaway_sushi.py (hinoki sushi counter at night, 1.45x close-up of the props), ending_kind niche (EKIBEN = food-near-tokyo-station sushi spots); 30.0 s; Q2 fails by design (speed 1.0).",
+ "judge": {
+  "J1 visuals match each sentence (nigiri dipped in soy at 0 s, sushi platter, animated rice-side dunk then fish-side dip, real conveyor-belt sushi clips, counter with plate stacks)": {"pass": true, "why": "hook = salmon nigiri and a soy dish; cutaway shows the rice soaking and crumbling, rewind, turned over and fish side dipped; k2 clips are a Japanese conveyor belt"},
+  "J2 facts from sources checked this run (JNTO sushi-in-japan)": {"pass": true, "why": "dip neta first, don't dunk shari (absorbs too much); hands acceptable; never put a plate back; plate colours = prices; you can order from the chefs"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "hands only; one chef far in the background of 34853109"}
+ }
+}
