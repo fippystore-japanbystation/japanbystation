@@ -50,6 +50,11 @@ XT = {
  "atami": "Warm Your Feet in Atami's Hot-Spring Footbath by the Sea", "rainbow-bridge-walk": "Walk Across Tokyo Bay on the Rainbow Bridge",
  "edo-tokyo-museum": "Step into Old Edo at the Edo-Tokyo Museum", "boroichi": "Hunt for Old Kimono at a Street Market Held Since 1578",
  "garinko": "Break Through Drift Ice on an Icebreaker at Sunset",
+ "akashi-uonotana": "Eat the Midday Catch on Akashi's 400-Year-Old Fish Street", "takarazuka": "Walk Takarazuka's Flower Road to a Rooftop Garden",
+ "naramachi": "Taste Five Sakes in Nara's Lattice-Fronted Old Town", "asuka": "Cycle Past Ancient Tombs and Stones in Asuka",
+ "imperial-new-year": "See the Imperial Family's New Year Greeting at the Palace", "kameido-uso": "Swap Last Year's Bad Luck for a Hand-Painted Bullfinch",
+ "asakusa-kabuki": "Watch Young Kabuki Stars in Asakusa at New Year", "mukojima-hyakkaen": "Write a Plum Haiku in a 200-Year-Old Poets' Garden",
+ "asahikawa-winter-festival": "Stand Before a Snow Godzilla 120 Metres Wide",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -80,6 +85,15 @@ FIX = {
  "rainbow-bridge-walk": dict(walk="Walkway start 5 min from Shibaura-futo Station; 20–30 min across"),
  "edo-tokyo-museum": dict(walk="3 min from JR Ryogoku West Exit"),
  "boroichi": dict(walk="About 3 min from Kamimachi Station"),
+ "akashi-uonotana": dict(walk="About 3 min from JR Akashi, under cover through Papios Akashi"),
+ "takarazuka": dict(walk="Hanano-michi about 10 min to the Grand Theater; 6 min to Takarazuka-minamiguchi"),
+ "naramachi": dict(walk="Gangoji about 15 min and Harushika about 20 min from Kintetsu-Nara"),
+ "asuka": dict(walk="Bike shop 1 min from Asuka Station; Ishibutai about 4.3 km by the shop's route"),
+ "imperial-new-year": dict(walk="Enter by the Main Gate (Nijubashi); the plaza is gravel"),
+ "kameido-uso": dict(walk="About 10 min from JR Kameido"),
+ "asakusa-kabuki": dict(walk="5 min from Ginza Line Exit 1 or 3; 3 min from Tsukuba Express A1"),
+ "mukojima-hyakkaen": dict(walk="8 min from Higashi-Mukojima; Chomeiji about 15 min on foot"),
+ "asahikawa-winter-festival": dict(walk="About 20 min from Asahikawa Station up Heiwa-dori"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}

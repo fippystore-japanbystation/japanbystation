@@ -165,6 +165,16 @@ add("garinko", "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)", "e
     hl=["Garinko season 15 January – 31 March 2027; drift ice most common late January to early March, never promised", "Tour: one-hour cruise at 16:30, then 40 min at the Sounkyo ice festival from 19:30", "Cruise, festival entry and English-speaking guide included; free cancellation up to 24 hours before", "Bring your passport (the ship asks for it); lunch not included", "If the ship can't sail: ¥5,000 back (children ¥4,000) and the Okhotsk Sea Ice Science Centre instead"],
     av=A("experience", open=[["2027-01-15", "2027-03-31"]], outside="closed", reserve="required", rnote="Book the day tour ahead; free cancellation up to 24 hours before.", status="verified", checked="2026-12-20", src=HT, note="The Sounkyo festival on the tour runs 23 January – 7 March 2027; drift ice is never guaranteed."))
 
+# 23 Dec 2026 (daily Discover task, winter focus: 1 Hokkaido)
+HF = "hokkaido-winter-festivals-2027"
+add("asahikawa-winter-festival", "Asahikawa Winter Festival (a snow Godzilla 120 m wide)", "event", "Asahikawa", HF,
+    "One enormous snow sculpture with a stage built into it, Godzilla in 2027, plus a street of lit ice sculptures from the station: free, 6–11 February, 1 h 25 from Sapporo.",
+    "Sapporo spreads its effort over many large sculptures; Asahikawa builds one enormous one, so big that it has a stage inside it. For 2027 it's Godzilla, from the new film: about 120 m wide, 19 m deep and 12 m high, on the river bank below Asahibashi bridge. Walk there from the station up the Heiwa-dori shopping street, which is lined with ice sculptures lit at night, and take a bus or taxi back. Asahiyama Zoo in the morning fits the same day, and Asahikawa is a good place to sleep in the week Sapporo is full.",
+    "Half day (with the ice street)", ["festival", "winter", "snowplay", "free", "night", "photo", "nocar", "daytrip"], al=["Asahikawa Winter Festival", "Asahikawa Fuyumatsuri", "Asahikawa snow festival", "Godzilla snow sculpture", "Asahibashi", "Heiwa-dori", "Asahikawa"], season="6–11 Feb 2027",
+    t=85, tt="Lilac or Kamui limited express Sapporo → Asahikawa 1 h 25 (¥5,440 reserved); highway bus about 2 h 25 (¥2,500)",
+    hl=["6–11 February 2027, free", "Main sculpture: Godzilla, about 120 m wide and 12 m high, below Asahibashi bridge", "About 20 min on foot from Asahikawa Station up Heiwa-dori, past lit ice sculptures; no shuttle bus in 2026, no visitor parking", "Food market on site 10:00–20:00 (last order 19:45); light-up and fireworks times not published yet", "Book trains early for the 11 Feb holiday; a blizzard can stop trains"],
+    av=A("event", open=[["2027-02-06", "2027-02-11"]], outside="closed", hours="Food market 10:00–20:00", price="Free", status="verified", checked="2026-12-17", src=HF, note="The organiser hadn't published the light-up and fireworks times when we checked."))
+
 GEOQ = {"clock-tower": "Sapporo Clock Tower", "yoshitsune": None, "meidai-nigirimeshi": None, "kikuyo-chitose": None,
         "taisetsu-dam-lake": "Taisetsu Dam", "wakasagi-barato": "Barato River Sapporo", "lavender-east": "Lavender East Kamifurano",
         "akan-tsuruga": "Akan Yuku no Sato Tsuruga"}

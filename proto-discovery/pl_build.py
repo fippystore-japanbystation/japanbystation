@@ -133,10 +133,19 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "rainbow-bridge-walk": ("tokyo-half-day-kamakura-yokohama-kawagoe-odaiba", "~h-esc", "-"),
        "edo-tokyo-museum": ("tokyo-in-january-2027", "~h-do", "-"),
        "boroichi": ("tokyo-in-january-2027", "~h-do", "-"),
-       "garinko": ("hokkaido-winter-tours-to-book-beyond-sapporo", "h-ice", "-")}
+       "garinko": ("hokkaido-winter-tours-to-book-beyond-sapporo", "h-ice", "-"),
+       # 23 Dec
+       "akashi-uonotana": ("akashi-uonotana-at-2pm", "h-go", "h-a"),
+       "takarazuka": ("takarazuka-half-day-without-a-theatre-ticket", "h-a", "h-go"),
+       "naramachi": ("naramachi-at-4pm-still-worth-it", "h-b", "h-go"),
+       "asuka": ("asuka-four-hours-walk-bike-or-ebike", "h-b", "h-a"),
+       "kameido-uso": ("tokyo-in-january-2027", "~h-do", "-"),
+       "asakusa-kabuki": ("tokyo-in-january-2027", "~h-do", "-"),
+       "mukojima-hyakkaen": ("tokyo-in-february-2027", "~h-plum", "-"),
+       "asahikawa-winter-festival": ("hokkaido-winter-festivals-2027", "h-asa", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
-            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma"}
+            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year"}  # 23 Dec: its guide section is a what-is-open table
 def build(p):
     if p["id"] in SUM_ONLY: return None
     if p["id"] in OVR:
