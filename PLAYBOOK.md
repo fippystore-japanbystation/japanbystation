@@ -1916,3 +1916,16 @@ RESULT 2 (extra Discover run asked by Ling 22:14, 23 Dec ~23:40 MYT, LIVE): stri
 - A DM is now: friendly opener + "our guide on X" + guide link → ONE human hint line → the Klook line with its short explanation + link (only where the guide has one) → the open-offer closer. Never more than 2 links.
 - Hint lines: keywords.json teaser now comes from brain/dm-human-lines.json when the keyword has an entry (40 most-used keywords written 23 Dec: "We cover 2 neighbourhoods where Osaka people actually live…"); other keywords use a softer lead-in ("Here's what we get into: <card>"). GUIDES PRODUCER: add 30 keywords a run to brain/dm-human-lines.json (most-used first: qFv4 sentTo counts), spoken English, "we cover / we compare / we lay out…", numbers of things, facts only from the guide's card, never the answer itself; give a short topic where the title is long.
 - DMs → DISCOVER (Ling 22:33 "几时开始 reply 给人的是 discovery"): main chat builds the keyword → Discover place map on 24 Dec and switches first the keywords whose guide is ONE place with a finished place page (audit: all 9 checks pass); the rest follow as pages pass. Same 2-link limit: Discover place page + one booking link.
+
+## KLOOK PRODUCT URLS FOR THE TRACKED-LINK WAITING LIST (main chat, 23 Dec 23:05 MYT, found by web search, not yet turned into tracked links)
+Travelpayouts was signed out in the built-in browser at 22:55; Ling was asked to sign in on the sign-in card. Once signed in, the main chat makes one tracked link per line (Sub ID = slug), adds /go/klook/<slug> to affiliate/links.csv and maps the place in proto-discovery/place_books.json.
+- teamlab-planets → https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/
+- teamlab-borderless → https://www.klook.com/activity/20707-teamlab-borderless-admission-ticket-tokyo/
+- legoland-osaka → https://www.klook.com/activity/9612-legoland-discovery-center-ticket-osaka/
+- kobe-animal-kingdom → https://www.klook.com/activity/33264-kobe-animal-kingdom-ticket/
+- spa-laqua → https://www.klook.com/activity/71618-spa-laqua-admission-tokyo/
+- kamakura + enoshima → https://www.klook.com/activity/241456-enoshima-kamakura-freepass/ (Digital Enoshima-Kamakura Freepass)
+- karuizawa-prince-snow → Klook activity 82221 (lift ticket)
+- engyoji (Mt Shosha ropeway): no Klook product found yet.
+Next candidates to look up (places with '-' in place_books that sell a ticket): sunshine-aquarium, tokyo-tower, tokyo-disneyland, otaru-aquarium, tenguyama ropeway, kiroro lift, ashikaga-lights, aqua-liner, yakatabune, tempozan-wheel, kobe-port-tower (own ticket), cupnoodles-yokohama.
+SCHEDULE NOTE (Ling 22:53 "不要让他们conflict 哪一个需要延迟"): Discover content task moved to 10:17 / 13:17 / 16:17 / 19:17 / 22:17 MYT (no runs 23:00–10:00) so it never overlaps the hourly Phase 1 sprint (:32, until ~08:32 on 24 Dec).
