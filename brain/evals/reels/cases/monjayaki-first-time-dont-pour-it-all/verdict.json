@@ -1,0 +1,20 @@
+{
+ "slug": "monjayaki-first-time-dont-pour-it-all",
+ "spec": "reel/specs/monjayaki-first-time-dont-pour-it-all.json",
+ "video": "reel/out/monjayaki-first-time-dont-pour-it-all.mp4",
+ "why_in_set": "Reels run 23 Dec ~17:30 MYT: FIRST 'wrongway' test (Ling 23 Dec 17:11), Tokyo food: 2 first-timer mistakes with red WRONG WAY / green RIGHT WAY shot tags, real fix + reason. Facts from tsukishima-monjayaki-how-to-cook (GO TOKYO + Monja Kurumi, checked 8 Dec). DM MONJA (has a Tokyo food tour line via the page).",
+ "judge": {
+  "J1 opening moves (hands chopping fillings on a table griddle) with the hook popping": {
+   "pass": true,
+   "why": "pexels 13598502 at 0 s, hands only, face out of frame"
+  },
+  "J2 pop captions big, WRONG/RIGHT tags readable": {
+   "pass": true,
+   "why": "checked on --stills sheet"
+  },
+  "J3 note": {
+   "pass": true,
+   "why": "griddle clips are unlabelled Japanese teppan cooking (cabbage + batter); real monja photos (Moheji fillings, spread monja, finished dish, Tsukishima street) carry the specific lines; 28 s = inside the wrongway 25–35 s target"
+  }
+ }
+}

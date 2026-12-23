@@ -1,0 +1,193 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "monjayaki-first-time-dont-pour-it-all",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "MONJA",
+ "guide": "tsukishima-monjayaki-how-to-cook",
+ "music": "m_japansnacks.mp3",
+ "series": "Tokyo food",
+ "opening_type": "c-dont-mistake",
+ "hook_type": "YOUR FIRST <THING>? DON'T … (wrongway) → 2 mistakes with WRONG WAY / RIGHT WAY tags",
+ "opening_clip": "pexels:13598502 (hands chopping cabbage fillings on a table griddle, moving; seconds 13–19)",
+ "emph": [
+  "ring",
+  "minute",
+  "crust"
+ ],
+ "pronounce": [
+  "monjayaki",
+  "Tsukishima",
+  "Moheji",
+  "monja"
+ ],
+ "promise": "All from tsukishima-monjayaki-how-to-cook (GO TOKYO + Monja Kurumi tips; shops' own listings; checked 8 Dec 2026): 5 steps — fry and chop fillings, keep the batter in the bowl, push fillings into a ring and pour batter into the hole (the bank stops it running), mix and spread thin, press the small spatula (hera) on the edge a few seconds and lift a crisp bite; browned crust okoge is the prize; two mistakes: pouring all the batter at once before the ring is ready (floods the griddle) and stirring all the time (crust needs a minute); Moheji Honten staff cook it at your table; Tsukishima has 80+ monja shops. Guide gives more: Kondo since 1950 + prices/hours, Moheji hours/price, getting there, Tenyasu tsukudani 1837.",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Your first monjayaki?",
+   "Don't pour it all in"
+  ],
+  "short": "First monjayaki?|Don't pour it all in"
+ },
+ "cover": {
+  "title": "First monjayaki?|[Don't pour it all in]",
+  "category": "TOKYO FOOD",
+  "color": "coral",
+  "clip": "mj_chop.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "mj_chop.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Your first monjayaki? Don't pour it all in.",
+     "Your first monjayaki? Don't pour it all in."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "mj_start.mp4",
+     0.2,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Monjayaki"
+     }
+    ],
+    [
+     "mj_bowl.jpg",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Monjayaki"
+     }
+    ],
+    [
+     "mj_teppan.jpg",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Monjayaki"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: pouring all the batter at once floods the griddle.",
+     "One: all the batter at once floods the griddle."
+    ],
+    [
+     "Fry and chop the fillings first, and keep the liquid in the bowl.",
+     "Fry + chop the fillings first."
+    ],
+    [
+     "Push them into a ring, then pour the batter into the hole. The ring stops it running.",
+     "Make a ring, pour into the hole."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Make a ring, then pour",
+    "small": "fillings first · batter into the hole"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "mj_trays.mp4",
+     0.5,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Monjayaki"
+     }
+    ],
+    [
+     "mj_flat.mp4",
+     0.3,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Monjayaki"
+     }
+    ],
+    [
+     "mj_dish.jpg",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Monjayaki"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: stirring it all the time.",
+     "Two: stirring it all the time."
+    ],
+    [
+     "Spread it thin and leave it for a minute: the crust needs peace.",
+     "Spread thin, leave it a minute."
+    ],
+    [
+     "Press the small spatula on the edge, hold a few seconds, and lift a crisp bite.",
+     "Press the spatula, hold, lift."
+    ],
+    [
+     "Not confident? At Moheji, the staff cook it for you.",
+     "At Moheji, staff cook it for you."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Stop stirring, let it crisp",
+    "small": "the browned crust is the prize"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "mj_press.mp4",
+     0.3
+    ],
+    [
+     "mj_street.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tsukishima monja guide.",
+     "Comment DM for our full Tsukishima monja guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Your first monjayaki? Don't pour it all in 🍳🚫\nTokyo food\n\n❌ Pouring all the batter at once\nIt floods the griddle. ✅ Fry and chop the fillings first and keep the liquid in the bowl. Push the fillings into a ring and pour the batter into the hole: the ring stops it running across the table.\n\n❌ Stirring it all the time\n✅ Mix, spread it thin and give it a minute. Then press the small spatula onto the edge, hold it a few seconds and lift a crisp bite straight from the griddle. The browned crust is the prize.\n\nNot confident? At Moheji in Tsukishima the staff cook it at your table. More than 80 monja shops line the street there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tsukishima monja guide: the 1950 classic shop, hours and how to get there.\n➕ Follow for more Tokyo food tips.\n\n📷🎥 Photos via Wikimedia Commons: Douglas P Perkins (CC BY 3.0), 迷惘的人生 (CC BY-SA 2.0), t-mizo (CC BY 2.0), nakashi (CC BY-SA 2.0). Video clips: Pexels.\n\n#Tokyo #TokyoFood #Monjayaki #Tsukishima #JapanTravel"
+}
