@@ -1,0 +1,170 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-in-february-land-on-the-15th",
+ "format": "list",
+ "keyword": "OSAKAFEBRUARY",
+ "guide": "osaka-in-february-2027",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka this winter",
+ "opening_type": "a-decision-date",
+ "hook_type": "DECISION WITH A DATE → 2 points (plum timing, 2 dates to plan around)",
+ "opening_clip": "pexels:14184237 (Osaka Castle keep from below, moving camera)",
+ "cta_type": "ctaplan (week-by-week February plan)",
+ "emph": [
+  "15th",
+  "1,245",
+  "14th",
+  "28th"
+ ],
+ "pronounce": [
+  "Aoyamon",
+  "Namba",
+  "Osaka"
+ ],
+ "promise": "All from osaka-in-february-2027 (Osaka Castle Park notes, Osaka Prefecture, checked 17 Dec 2026): come 15–19 Feb (plum near best, normal working week); Osaka Castle plum grove 1,245 trees, 105 kinds, free; 57 early trees in Jan, 970 late Jan–mid Feb, 218 late ones into March → middle of the month is the safe bet; enter by Aoyamon gate and turn left (everyone turns right for the tower); Osaka Castle Illuminage to 14 Feb, Namba Parks free lights end the same day; Osaka Marathon Sun 28 Feb closes central roads until late afternoon; suggested land Sun 14 / Mon 15, 4–5 nights. Guide gives more: Setsubun ehomaki + Kitashinchi demon chase, Tenmangu bonsai, Domyoji, sumo tickets on the 6th, USJ prices, weather table.",
+ "hook": {
+  "tag": "OSAKA IN FEBRUARY",
+  "lines": [
+   "Osaka in February?",
+   "Land on the 15th"
+  ],
+  "short": "Osaka in February?|Land on the 15th"
+ },
+ "cover": {
+  "title": "Osaka in February?|[Land on the 15th]",
+  "category": "OSAKA IN FEBRUARY",
+  "color": "coral",
+  "clip": "of_castle.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "of_castle.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka in February? Land on the 15th.",
+     "Osaka in February? Land on the 15th."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "of_grove.jpg"
+    ],
+    [
+     "of_aerial.mp4",
+     0.5
+    ],
+    [
+     "of_grove_jan.jpg"
+    ],
+    [
+     "of_obp.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: plum is safest mid-month.",
+     "One: plum is safest mid-month."
+    ],
+    [
+     "Osaka Castle park: 1,245 plum trees, free.",
+     "Osaka Castle: 1,245 plum trees, free."
+    ],
+    [
+     "They open in three waves, so mid-February is the safe bet.",
+     "3 waves: mid-Feb is the safe bet."
+    ],
+    [
+     "Enter by the Aoyamon gate and turn left, away from the tower crowd.",
+     "Aoyamon gate, then turn left."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "1",
+    "title": "Castle plum, mid-February",
+    "small": "1,245 trees · free · Aoyamon gate"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "of_night.mp4"
+    ],
+    [
+     "of_street2.mp4",
+     0.5
+    ],
+    [
+     "of_dotonbori.mp4",
+     0.3
+    ],
+    [
+     "of_canal.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: plan around two dates.",
+     "Two: plan around 2 dates."
+    ],
+    [
+     "The castle and Namba Parks lights end on the 14th.",
+     "Winter lights end: Feb 14."
+    ],
+    [
+     "On Sunday the 28th, the marathon closes central roads till late afternoon.",
+     "Sun Feb 28: marathon closes roads."
+    ],
+    [
+     "So land on the 15th, and leave before the 28th.",
+     "Land the 15th, leave before the 28th."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Two dates to plan around",
+    "small": "lights end Feb 14 · marathon Sun Feb 28"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "of_ehomaki.jpg"
+    ],
+    [
+     "of_dojima.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for our week-by-week February plan.",
+     "Send this to your travel mate. Comment DM for our week-by-week February plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka in February? Land on the 15th 🌸🏯\nOsaka this winter\n\n1️⃣ Plum is safest mid-month\nOsaka Castle park has 1,245 plum trees, free. They open in three waves: 57 early trees in January, 970 from late January to about mid-February, 218 late ones into March. So the middle of February is the safe bet. Go in through the Aoyamon gate and turn left; everyone else turns right for the tower.\n\n2️⃣ Plan around two dates\nOsaka Castle's light show and the free Namba Parks lights both end on 14 February. On Sunday 28 February the Osaka Marathon closes roads in the centre until late afternoon. Land around the 15th and stay four or five nights: plum near its best, a normal working week, and you're out before the marathon.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our week-by-week February plan: Setsubun on the 3rd, two more plum shrines, and when sumo tickets go on sale.\n➕ Follow for more Osaka tips.\n\n📷🎥 Photos via Wikimedia Commons: Mc681 (CC BY-SA 4.0), Kousuke Sekidou (CC BY-SA 4.0), sakura_chihaya+ (CC BY-SA 2.0), KENPEI (CC BY-SA 3.0), Martin Falbisoner (CC BY-SA 4.0). Video clips: Pexels.\n\n#Osaka #OsakaTravel #JapanWinter #PlumBlossom #JapanTravel"
+}

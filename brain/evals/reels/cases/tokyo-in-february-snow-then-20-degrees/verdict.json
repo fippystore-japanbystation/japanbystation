@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-in-february-snow-then-20-degrees",
+ "spec": "reel/specs/tokyo-in-february-snow-then-20-degrees.json",
+ "video": "reel/out/tokyo-in-february-snow-then-20-degrees.mp4",
+ "why_in_set": "Reels run 23 Dec ~17:00 MYT (sprint): broad Tokyo month reminder (none for February yet), list + ctaplan + payoff1s. Facts from tokyo-in-february-2027 (JMA data counted by us, festival committee, checked 17 Dec): 8 snow days in 10 Februaries, 2026 5 cm on the 8th / 22.9°C on the 23rd; Hanegi Park ~650 plum trees free 6–28 Feb, Odakyu Shinjuku→Umegaoka 13 min ¥200. DM TOKYOFEBRUARY.",
+ "judge": {
+  "J1 opening shows the payoff at 0 s (snow falling over central Tokyo, moving)": {
+   "pass": true,
+   "why": "pexels 34677977 at 0 s"
+  },
+  "J2 pop captions big and readable, short title at top": {
+   "pass": true,
+   "why": "checked on --stills sheet; '→' replaced by 'to' (font had no arrow)"
+  },
+  "J3 note": {
+   "pass": true,
+   "why": "Odakyu/route sentence plays over a plum + white-eye photo, no train shown under the Odakyu name; Yushima festival photo under the generic 'lasts weeks' line"
+  }
+ }
+}

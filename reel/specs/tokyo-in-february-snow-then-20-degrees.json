@@ -1,0 +1,173 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-in-february-snow-then-20-degrees",
+ "format": "list",
+ "test": "payoff1s",
+ "keyword": "TOKYOFEBRUARY",
+ "guide": "tokyo-in-february-2027",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "opening_type": "d-question-instant-answer",
+ "hook_type": "SITUATION + PUNCHLINE (weather swing with a number) → 2 points",
+ "opening_clip": "pexels:34677977 (snow falling over central Tokyo towers, moving) — payoff1s: snow in Tokyo on screen from 0 s",
+ "cta_type": "ctaplan (week-by-week February plan)",
+ "emph": [
+  "8",
+  "22.9",
+  "650",
+  "13",
+  "¥200"
+ ],
+ "pronounce": [
+  "Hanegi",
+  "Umegaoka",
+  "Odakyu",
+  "Shinjuku"
+ ],
+ "promise": "All from tokyo-in-february-2027 (JMA daily data 2017–2026 counted by us; Setagaya/festival committee; checked 17 Dec 2026): snow lay on 8 of 282 February days in ten years, always gone within 3 days; 2026: 5 cm on the 8th, 22.9°C on the 23rd; Hanegi Park ~650 plum trees, free, festival 6–28 Feb 2027; Odakyu Shinjuku→Umegaoka 13 min ¥200 direct train, park 5 min; plum holds flowers for weeks. Guide gives more: week-by-week table, Yushima/Koishikawa/Mukojima, Setsubun 3 Feb, kite market 8+20 Feb, Emperor's birthday 23 Feb, Ueno shows, sunset times.",
+ "hook": {
+  "tag": "TOKYO IN FEBRUARY",
+  "lines": [
+   "Tokyo in February?",
+   "Snow, then 20°C"
+  ],
+  "short": "Tokyo in February?|Snow, then 20°C"
+ },
+ "cover": {
+  "title": "Tokyo in February?|[Snow, then 20°C]",
+  "category": "TOKYO IN FEBRUARY",
+  "color": "sky",
+  "clip": "tf_snow.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tf_snow.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo in February? Snow, then twenty degrees.",
+     "Tokyo in February? Snow, then 20°C."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tf_gyoen_snow.jpg"
+    ],
+    [
+     "tf_train3.mp4",
+     0.3
+    ],
+    [
+     "tf_train2.mp4",
+     0.3
+    ],
+    [
+     "tf_koishikawa.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: pack for two seasons.",
+     "One: pack for two seasons."
+    ],
+    [
+     "In ten Februaries, snow stayed just 8 days, gone within three.",
+     "10 Februaries: snow stayed just 8 days."
+    ],
+    [
+     "2026 had snow on the 8th, then 22.9 degrees on the 23rd.",
+     "2026: snow on the 8th, 22.9°C on the 23rd."
+    ],
+    [
+     "So a warm coat, plus a spring layer.",
+     "Warm coat + a spring layer."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Pack for two seasons",
+    "small": "snow on 8 days in 10 years · up to 22.9°C"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tf_plum.mp4",
+     0.3
+    ],
+    [
+     "tf_hanegi.jpg"
+    ],
+    [
+     "tf_mejiro.jpg"
+    ],
+    [
+     "tf_yushima.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: plum blossom, not cherry.",
+     "Two: plum blossom, not cherry."
+    ],
+    [
+     "Hanegi Park: about 650 trees, free, 6 to 28 February.",
+     "Hanegi Park: ~650 trees, free, 6–28 Feb."
+    ],
+    [
+     "Odakyu from Shinjuku to Umegaoka: 13 minutes, 200 yen.",
+     "Shinjuku to Umegaoka: 13 min, ¥200."
+    ],
+    [
+     "Plum lasts for weeks, so no exact day needed.",
+     "Lasts weeks: no exact day needed."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "2",
+    "title": "Plum blossom, not cherry",
+    "small": "Hanegi Park · ~650 trees · free · 6–28 Feb"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tf_shrine.mp4",
+     0.3
+    ],
+    [
+     "tf_zojoji.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for our week-by-week February plan.",
+     "Send this to your travel mate. Comment DM for our week-by-week February plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo in February? Snow, then 20°C ❄️🌸\nTokyo this winter\n\n1️⃣ Pack for two seasons\nWe counted ten Februaries of Japan Meteorological Agency data for central Tokyo: snow stayed on the ground on just 8 days, and it was always gone within three. In 2026 there was 5 cm of snow on the 8th and 22.9°C on the 23rd. A warm coat plus a layer you'd wear in spring.\n\n2️⃣ Plum blossom, not cherry\nHanegi Park has about 650 plum trees, free, with its festival from 6 to 28 February 2027. From Shinjuku, the Odakyu Line to Umegaoka is 13 minutes and ¥200 on a direct train, then 5 minutes on foot. Plum holds its flowers for weeks, so you don't need to hit an exact day.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our week-by-week February plan: Setsubun on the 3rd, the kite market, three more plum gardens and which days to avoid.\n➕ Follow for more Tokyo tips.\n\n📷🎥 Photos via Wikimedia Commons: Syced (CC0), Tokyo-Walk (CC BY-SA 3.0), Pbdragonwang (CC BY-SA 4.0), 江戸村のとくぞう (CC BY-SA 3.0), pcs34560 (public domain). Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #PlumBlossom #JapanTravel"
+}

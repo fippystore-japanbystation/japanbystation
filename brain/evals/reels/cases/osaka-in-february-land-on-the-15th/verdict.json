@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-in-february-land-on-the-15th",
+ "spec": "reel/specs/osaka-in-february-land-on-the-15th.json",
+ "video": "reel/out/osaka-in-february-land-on-the-15th.mp4",
+ "why_in_set": "Reels run 23 Dec ~17:00 MYT (sprint): broad Osaka month reminder, list + ctaplan. Facts from osaka-in-february-2027 (Osaka Castle Park notes, Osaka Prefecture, checked 17 Dec): 1,245 plum trees free, 3 waves → mid-Feb, Aoyamon gate turn left; castle Illuminage + Namba Parks lights end 14 Feb; Osaka Marathon Sun 28 Feb road closures; land ~15th. DM OSAKAFEBRUARY.",
+ "judge": {
+  "J1 opening shows the real place first (Osaka Castle keep, moving camera)": {
+   "pass": true,
+   "why": "pexels 14184237 at 0 s"
+  },
+  "J2 pop captions big and readable, short title at top": {
+   "pass": true,
+   "why": "checked on --stills sheet"
+  },
+  "J3 note": {
+   "pass": true,
+   "why": "lights/marathon lines over unlabelled Osaka street + Dotonbori clips; no marathon footage claimed"
+  }
+ }
+}
