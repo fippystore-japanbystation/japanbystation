@@ -1,0 +1,4072 @@
+{
+ "_note": "keyword -> Discover place. ready:true = the place passes all 10 Phase 1 checks AND its page carries this guide's own section. reviewed:true = looked at by hand; the others are an automatic match (place whose own guide is the keyword's guide and whose name is in the guide title) — read the page once before switching a DM. keep_guide = no single place fits.",
+ "map": {
+  "OTARU": {
+   "guide": "otaru-from-sapporo-half-day-or-overnight",
+   "title": "Otaru from Sapporo: Half Day or Overnight?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice (half day or overnight) over the whole town: canal, Sakaimachi, market, where to sleep; closest place = otaru-canal, which covers only the canal",
+   "reviewed": true
+  },
+  "CHITOSE": {
+   "guide": "new-chitose-airport-to-sapporo",
+   "title": "New Chitose Airport to Sapporo: Train, Bus or Car?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "transport comparison (train, bus or car)",
+   "reviewed": true
+  },
+  "SNOWFUN": {
+   "guide": "sapporo-snow-fun-without-skiing",
+   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (Dome Snow Zone, Snowmobile Land, Takino Snow World)",
+   "reviewed": true
+  },
+  "RAILPASS": {
+   "guide": "hokkaido-rail-pass-which-one-pays",
+   "title": "Hokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "pass comparison, no place",
+   "reviewed": true
+  },
+  "SOUPCURRY": {
+   "guide": "sapporo-where-locals-eat",
+   "title": "Where Sapporo Locals Eat: Markets, Soup Curry and Ramen",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "list of places to eat",
+   "reviewed": true
+  },
+  "CHIKAHO": {
+   "guide": "sapporo-station-which-exit",
+   "title": "Sapporo Station: Which Exit? South vs North, Chi-Ka-Ho to Odori, Airport Train",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "station-exit guide; the chikaho place page is only the underground walkway",
+   "reviewed": true
+  },
+  "LOCAL": {
+   "guide": "osaka-live-like-a-local",
+   "title": "Where to Stay in Osaka to Live Like a Local",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "where-to-stay guide",
+   "reviewed": true
+  },
+  "ODORI": {
+   "guide": "sapporo-in-december-2026",
+   "title": "Sapporo in December 2026: White Illumination and the Christmas Market",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "month guide covering several events (White Illumination, Munich Christmas Market), both end 25 Dec",
+   "reviewed": true
+  },
+  "SAPPOROTIPS": {
+   "guide": "sapporo-winter-things-i-wish-i-knew",
+   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "list of tips",
+   "reviewed": true
+  },
+  "FLYHOME": {
+   "guide": "new-chitose-airport-before-your-flight-home",
+   "title": "New Chitose Airport Before Your Flight Home: Sweets, a Free Chocolate Factory and a Hot Spring",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "airport guide covering several stops",
+   "reviewed": true
+  },
+  "HOKKAIDONEW": {
+   "guide": "hokkaido-what-changed-this-winter",
+   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "news round-up",
+   "reviewed": true
+  },
+  "KITACA": {
+   "guide": "suica-in-hokkaido-where-it-works",
+   "title": "Suica in Hokkaido: Yes in Sapporo and Hakodate, No to Furano or Niseko",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "IC-card coverage guide",
+   "reviewed": true
+  },
+  "MARKET": {
+   "guide": "osaka-local-markets",
+   "title": "Local Markets in Osaka Beyond Kuromon",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several markets",
+   "reviewed": true
+  },
+  "ZANGI": {
+   "guide": "food-near-sapporo-station",
+   "title": "Food Near Sapporo Station: 30 Places by Exit, From a 6:30 Breakfast to Gyoza at Midnight",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "list of 30 places to eat",
+   "reviewed": true
+  },
+  "BEER": {
+   "guide": "sapporo-beer-museum-and-beer-garden",
+   "title": "Sapporo Beer Museum: ¥1,000 Entry Since July 2026, Tour ¥2,000 With 2 Beers",
+   "status": "place",
+   "place": "beer-museum",
+   "url": "https://japanbystation.com/discover/#/place/beer-museum",
+   "place_name": "Sapporo Beer Museum",
+   "ready": true,
+   "reviewed": true
+  },
+  "HOKKAIDODAYS": {
+   "guide": "hokkaido-winter-3-5-or-7-days",
+   "title": "Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "itinerary choice",
+   "reviewed": true
+  },
+  "USJ": {
+   "guide": "usj-tickets-what-to-book",
+   "title": "Universal Studios Japan Tickets: What to Book Before You Go",
+   "status": "place",
+   "place": "usj",
+   "url": "https://japanbystation.com/discover/#/place/usj",
+   "place_name": "Universal Studios Japan",
+   "ready": true,
+   "reviewed": true
+  },
+  "SUICA": {
+   "guide": "tokyo-ic-card-or-subway-pass",
+   "title": "Getting Around Tokyo: IC Card, JR or Metro, and Is the Subway Pass Worth It?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "transport / pass guide",
+   "reviewed": true
+  },
+  "ASAHIYAMA": {
+   "guide": "asahiyama-zoo-in-winter-from-sapporo",
+   "title": "Asahiyama Zoo in Winter from Sapporo: Penguin Walk Times, Hours and the Bus",
+   "status": "place",
+   "place": "asahiyama-zoo",
+   "url": "https://japanbystation.com/discover/#/place/asahiyama-zoo",
+   "place_name": "Asahiyama Zoo",
+   "ready": true,
+   "reviewed": true
+  },
+  "NAMBA": {
+   "guide": "namba",
+   "title": "Things to do around Namba, all within a 15-minute walk",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "area list",
+   "reviewed": true
+  },
+  "TSUKIJI": {
+   "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide compares four markets (Tsukiji, Ameyoko, Togoshi, Sunamachi)",
+   "reviewed": true
+  },
+  "ABASHIRI": {
+   "guide": "abashiri-drift-ice-cruise-aurora",
+   "title": "Abashiri Drift Ice Cruise 2027: ¥7,000, 1 Hour, Best Mid-February to Early March",
+   "status": "place",
+   "place": "abashiri-aurora",
+   "url": "https://japanbystation.com/discover/#/place/abashiri-aurora",
+   "place_name": "Aurora Drift Ice Cruise",
+   "ready": true
+  },
+  "AIRPORT": {
+   "guide": "kansai-airport-to-osaka",
+   "title": "Kansai Airport to Osaka: which train for your hotel",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "AKASHI": {
+   "guide": "akashiyaki-vs-osaka-takoyaki",
+   "title": "Akashiyaki vs Osaka Takoyaki: Same Octopus, Opposite Idea (Dip It in Broth, 15 Min from Kobe)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "AMANOHASHIDATE": {
+   "guide": "amanohashidate-day-trip-from-osaka-how-much-time",
+   "title": "Amanohashidate Day Trip from Osaka: About 6 Hours There, ¥11,590 by Train",
+   "status": "place",
+   "place": "amanohashidate",
+   "url": "https://japanbystation.com/discover/#/place/amanohashidate",
+   "place_name": "Amanohashidate",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "AMAZING": {
+   "guide": "osaka-amazing-pass-worth-it",
+   "title": "Osaka Amazing Pass: Worth It? Yes If You Ride Two Boats (¥3,500 vs ¥7,800 of Tickets)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (gozabune, aqua-liner)"
+  },
+  "AMEYOKO": {
+   "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tsukiji, ameyoko)"
+  },
+  "ANAGO": {
+   "guide": "hiroshima-food-beyond-okonomiyaki",
+   "title": "What to Eat in Hiroshima Besides Okonomiyaki: Fiery Tsukemen, Eel Rice, Fried Momiji and Winter Oysters",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "AOIIKE": {
+   "guide": "biei-blue-pond-winter-from-sapporo",
+   "title": "Biei Blue Pond in Winter from Sapporo: Night Lights, the Last Bus, and Tours",
+   "status": "place",
+   "place": "blue-pond",
+   "url": "https://japanbystation.com/discover/#/place/blue-pond",
+   "place_name": "Biei Blue Pond",
+   "ready": true
+  },
+  "AQUARIUM": {
+   "guide": "otaru-aquarium-in-winter-with-kids",
+   "title": "Otaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru Station",
+   "status": "place",
+   "place": "otaru-aquarium",
+   "url": "https://japanbystation.com/discover/#/place/otaru-aquarium",
+   "place_name": "Otaru Aquarium",
+   "ready": true
+  },
+  "ARASHIYAMA": {
+   "guide": "arashiyama-without-the-crowds",
+   "title": "Arashiyama Without the Crowds: Bamboo Before 8:30, Then Head North, Not to the River",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tenryuji, okochi-sanso, shigetsu)"
+  },
+  "ARIMA": {
+   "guide": "arima-onsen-day-bath-or-overnight",
+   "title": "Arima Onsen: Day Bath or Overnight? ¥650 Bath, ¥7,920 Ryokan Lunch, or ¥44,000 a Night",
+   "status": "place",
+   "place": "arima-onsen",
+   "url": "https://japanbystation.com/discover/#/place/arima-onsen",
+   "place_name": "Arima Onsen (Kin no Yu and ryokan day plans)",
+   "ready": true
+  },
+  "ARRIVE": {
+   "guide": "tokyo-airport-which-train",
+   "title": "Narita or Haneda: Which Train Gets You to Your Tokyo Hotel Fastest?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ASAHIKAWA": {
+   "guide": "sapporo-extra-day-otaru-jozankei-asahikawa",
+   "title": "One Extra Day from Sapporo: Otaru for ¥1,600, Jozankei Onsen or Asahikawa's Penguins?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: yukitoro)"
+  },
+  "ASAHIKAWAFESTIVAL": {
+   "guide": "hokkaido-winter-festivals-2027",
+   "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (asahikawa-winter-festival, hakodate-winter-fireworks, onuma-snow-ice)"
+  },
+  "ASAICHI": {
+   "guide": "hakodate-morning-market-breakfast",
+   "title": "Hakodate Morning Market: Open 6:00 in Winter, 1 Minute From the Station",
+   "status": "place",
+   "place": "hakodate-asaichi",
+   "url": "https://japanbystation.com/discover/#/place/hakodate-asaichi",
+   "place_name": "Hakodate Morning Market",
+   "ready": false,
+   "why": "page fails a; the page's guide text is not taken from this guide, check that it answers the guide's question"
+  },
+  "ASAKUSA": {
+   "guide": "asakusa-which-station-from-narita",
+   "title": "Which \"Asakusa Station\" Will You Actually Use from Narita?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ASUKA": {
+   "guide": "asuka-four-hours-walk-bike-or-ebike",
+   "title": "Asuka in Four Hours: Walk, Bike or E-Bike? A ¥1,200 Bike Sees Twice as Much",
+   "status": "place",
+   "place": "asuka",
+   "url": "https://japanbystation.com/discover/#/place/asuka",
+   "place_name": "Asuka by bicycle (Ishibutai, the turtle stone, Asuka-dera)",
+   "ready": true
+  },
+  "ATAMI": {
+   "guide": "atami-lunch-stop-tokyo-to-kyoto",
+   "title": "Atami Lunch Stop Between Tokyo and Kyoto: Worth It With 2 Hours, for About ¥1,970 More",
+   "status": "place",
+   "place": "atami",
+   "url": "https://japanbystation.com/discover/#/place/atami",
+   "place_name": "Atami: fish lunch, hot-spring footbath and the sea",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "BAMBOO": {
+   "guide": "arashiyama-overnight-for-first-light",
+   "title": "Arashiyama Overnight for First Light: Worth It? Not From Kyoto Station, Yes From Osaka",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BASE": {
+   "guide": "hakone-base-yumoto-gora-lake-ashi",
+   "title": "One Car-Free Night in Hakone: Yumoto, Gora or Lake Ashi?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BEERGARDEN": {
+   "guide": "sapporo-odori-beer-garden-summer",
+   "title": "Sapporo's Summer Beer Garden in Odori Park: Which Block, What It Costs, When to Go",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BELLS": {
+   "guide": "kyoto-in-december-2026",
+   "title": "Kyoto in December 2026: Last Leaves, Temple Markets and the New Year Bells",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (toji-market, kitano-tenmangu, joya-no-kane)"
+  },
+  "BEPPU": {
+   "guide": "hakata-to-beppu-sonic-or-bus",
+   "title": "Hakata to Beppu: About 2 Hours on the Sonic, ¥2,950 Online or ¥6,910 at the Station, and When the Bus Is Smarter",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BIEI": {
+   "guide": "biei-blue-pond-winter-from-sapporo",
+   "title": "Biei Blue Pond in Winter from Sapporo: Night Lights, the Last Bus, and Tours",
+   "status": "place",
+   "place": "blue-pond",
+   "url": "https://japanbystation.com/discover/#/place/blue-pond",
+   "place_name": "Biei Blue Pond",
+   "ready": true
+  },
+  "BIERGARTEN": {
+   "guide": "sapporo-beer-museum-and-beer-garden",
+   "title": "Sapporo Beer Museum: ¥1,000 Entry Since July 2026, Tour ¥2,000 With 2 Beers",
+   "status": "place",
+   "place": "beer-museum",
+   "url": "https://japanbystation.com/discover/#/place/beer-museum",
+   "place_name": "Sapporo Beer Museum",
+   "ready": true
+  },
+  "BIWAKO": {
+   "guide": "lake-biwa-which-station-for-the-water",
+   "title": "Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on Foot",
+   "status": "place",
+   "place": "michigan-cruise",
+   "url": "https://japanbystation.com/discover/#/place/michigan-cruise",
+   "place_name": "Michigan paddle steamer on Lake Biwa (Otsu)",
+   "ready": true
+  },
+  "BLUEPOND": {
+   "guide": "biei-blue-pond-winter-from-sapporo",
+   "title": "Biei Blue Pond in Winter from Sapporo: Night Lights, the Last Bus, and Tours",
+   "status": "place",
+   "place": "blue-pond",
+   "url": "https://japanbystation.com/discover/#/place/blue-pond",
+   "place_name": "Biei Blue Pond",
+   "ready": true
+  },
+  "BOOK": {
+   "guide": "japan-what-to-book-before-you-go",
+   "title": "Japan: What to Book Before You Go (and What You Don't Need)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BORDERLESS": {
+   "guide": "teamlab-planets-or-borderless",
+   "title": "teamLab Planets or Borderless? Planets for Water and Wow (¥3,800), Borderless for Wandering (¥3,400)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (teamlab-planets, teamlab-borderless)"
+  },
+  "BUDGET": {
+   "guide": "namba-or-tennoji-30000-yen",
+   "title": "Three Nights on ¥30,000: Namba or Tennoji Before a Kansai Airport Flight?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BULLET": {
+   "guide": "narita-three-nights-then-shinkansen",
+   "title": "Narita In, Three Nights, Then the Shinkansen: Ueno, Tokyo Station or Shinagawa?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "BYODOIN": {
+   "guide": "uji-noon-start-byodoin-or-matcha-first",
+   "title": "Uji From Osaka at Noon: Byodoin First, Matcha Second (Here's Why)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CAKE": {
+   "guide": "christmas-in-japan-what-to-eat",
+   "title": "Christmas in Japan 2026: The Japanese Foods to Try and Where to Get Them",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CARHIRE": {
+   "guide": "hokkaido-rental-car-in-winter",
+   "title": "Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway Pass",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CHANKO": {
+   "guide": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
+   "title": "Old Edo Food in Tokyo: Loach Hot Pot Since 1801, Horse-Meat Sukiyaki, Clam Rice and Sumo Chanko",
+   "status": "place",
+   "place": "chanko-kirishima",
+   "url": "https://japanbystation.com/discover/#/place/chanko-kirishima",
+   "place_name": "Chanko Kirishima, Ryogoku",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "CHARACTER": {
+   "guide": "tokyo-station-character-street",
+   "title": "Tokyo Character Street: Yaesu Side, B1, 10:00–20:30, 33 Shops (and How Long to Allow Before a Shinkansen)",
+   "status": "place",
+   "place": "character-street",
+   "url": "https://japanbystation.com/discover/#/place/character-street",
+   "place_name": "Tokyo Character Street",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "CHASOBA": {
+   "guide": "uji-tea-food-beyond-matcha-ice-cream",
+   "title": "Uji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi Mochi",
+   "status": "place",
+   "place": "uji-gyokuro",
+   "url": "https://japanbystation.com/discover/#/place/uji-gyokuro",
+   "place_name": "Gyokuro tasting at Takumi no Yakata",
+   "ready": true
+  },
+  "CHAWANZAKA": {
+   "guide": "kiyomizu-dera-from-kyoto-station",
+   "title": "Kiyomizu-dera From Kyoto Station: Bus 206 for ¥230, Gates Open at 6:00, ¥500 Entry",
+   "status": "place",
+   "place": "kiyomizu-dera",
+   "url": "https://japanbystation.com/discover/#/place/kiyomizu-dera",
+   "place_name": "Kiyomizu-dera",
+   "ready": true
+  },
+  "CHEAPER": {
+   "guide": "branded-luxury",
+   "title": "Japan Shopping Guide",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CHIDORIGAFUCHI": {
+   "guide": "tokyo-cherry-blossom-spots-by-station",
+   "title": "Tokyo Cherry Blossom Spots by Station: 5 Places, the Exit, the Quiet Hour and the Crowd Trap (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (chidorigafuchi, meguro-river)"
+  },
+  "CHINATOWN": {
+   "guide": "yokohama-chinatown-dinner-from-tokyo",
+   "title": "Yokohama Just for Dinner From Tokyo: Worth It? Yes, If You Leave by 17:30",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (yokohama-chinatown, yokohama-osanbashi, cupnoodles-yokohama)"
+  },
+  "CHRISTMAS": {
+   "guide": "tokyo-christmas-markets-2026",
+   "title": "Tokyo Christmas Markets 2026: Dates, Entry, Food and Which One",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (shiba-xmas, roppongi-xmas)"
+  },
+  "CHURAUMI": {
+   "guide": "churaumi-aquarium-from-naha-without-a-car",
+   "title": "Churaumi Aquarium Without a Car: ¥2,000 Bus from Naha, About 2 Hours, Last Bus Back 17:15",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CHUZENJI": {
+   "guide": "nikko-and-lake-chuzenji-in-one-day",
+   "title": "Nikko Shrines + Lake Chuzenji in One Day: Possible, If You're on a Lake Bus by 13:30",
+   "status": "place",
+   "place": "nikko",
+   "url": "https://japanbystation.com/discover/#/place/nikko",
+   "place_name": "Nikko and Kegon Falls",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "CLIMBFUJI": {
+   "guide": "climb-mt-fuji-from-tokyo-gate-hut-gear",
+   "title": "Climbing Mt Fuji From Tokyo: The 2 pm Gate, the Mountain Hut and the Gear Check",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CLOUDS": {
+   "guide": "kawaguchiko-cloudy-fuji-forecast",
+   "title": "Cloudy Fuji Forecast: Move the Kawaguchiko Trip, Go Anyway or Keep the Night?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CTSHOME": {
+   "guide": "new-chitose-airport-before-your-flight-home",
+   "title": "New Chitose Airport Before Your Flight Home: Sweets, a Free Chocolate Factory and a Hot Spring",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (royce-world, airport-onsen, ramen-dojo-chitose)"
+  },
+  "CURRYSOUP": {
+   "guide": "sapporo-soup-curry-how-to-order",
+   "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "CYCLE": {
+   "guide": "lake-kawaguchi-half-day-cycling",
+   "title": "Lake Kawaguchi by Bike in Half a Day: How Far Can You Ride?",
+   "status": "place",
+   "place": "kawaguchi-bike",
+   "url": "https://japanbystation.com/discover/#/place/kawaguchi-bike",
+   "place_name": "Lake Kawaguchi by bike (Fuji views)",
+   "ready": true
+  },
+  "DAIMARU": {
+   "guide": "daimaru-sapporo-food-hall",
+   "title": "Daimaru Sapporo Food Hall: 3 Things Sold Only Here, and the Thursday Tuna Sale at 13:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "DARUMA": {
+   "guide": "minoh-falls-to-katsuoji-walk-or-bus",
+   "title": "Minoh Falls to Katsuo-ji: Walk On, or Take the Bus?",
+   "status": "place",
+   "place": "katsuoji",
+   "url": "https://japanbystation.com/discover/#/place/katsuoji",
+   "place_name": "Katsuo-ji",
+   "ready": true
+  },
+  "DASHIMAKI": {
+   "guide": "nishiki-market-kyoto-hours-what-to-eat",
+   "title": "Nishiki Market, Kyoto: Go at 10am, Eat at the Counter (5 Stalls Worth It)",
+   "status": "place",
+   "place": "nishiki-market",
+   "url": "https://japanbystation.com/discover/#/place/nishiki-market",
+   "place_name": "Nishiki Market",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "DEER": {
+   "guide": "nara-day-trip-or-one-night",
+   "title": "Nara: Day Trip or One Night? Deer, Trains and a Quiet Evening",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "DEPACHIKA": {
+   "guide": "depachika-japan-food-halls-how-they-work",
+   "title": "Depachika 101: How Japan's Department-Store Food Halls Work",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "DINNER": {
+   "guide": "hakone-ryokan-dinner-leave-tokyo",
+   "title": "Hakone Ryokan With Dinner: What Time Should You Leave Tokyo?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: hakone-open-air-museum)"
+  },
+  "DOBUROKU": {
+   "guide": "namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
+   "title": "Takashimaya Osaka or Daimaru Shinsaibashi Food Hall? Takashimaya by Day, Daimaru Until 22:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "DOTONBORI": {
+   "guide": "namba-station-exit-for-dotonbori",
+   "title": "Namba Station Exit for Dotonbori: Exit 14, About 3 Minutes",
+   "status": "place",
+   "place": "dotonbori",
+   "url": "https://japanbystation.com/discover/#/place/dotonbori",
+   "place_name": "Dotonbori",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "DOZEU": {
+   "guide": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
+   "title": "Old Edo Food in Tokyo: Loach Hot Pot Since 1801, Horse-Meat Sukiyaki, Clam Rice and Sumo Chanko",
+   "status": "place",
+   "place": "chanko-kirishima",
+   "url": "https://japanbystation.com/discover/#/place/chanko-kirishima",
+   "place_name": "Chanko Kirishima, Ryogoku",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "DRIFTICE": {
+   "guide": "abashiri-drift-ice-cruise-aurora",
+   "title": "Abashiri Drift Ice Cruise 2027: ¥7,000, 1 Hour, Best Mid-February to Early March",
+   "status": "place",
+   "place": "abashiri-aurora",
+   "url": "https://japanbystation.com/discover/#/place/abashiri-aurora",
+   "place_name": "Aurora Drift Ice Cruise",
+   "ready": true
+  },
+  "DRIVE": {
+   "guide": "osaka-winter-drives-kobe-omihachiman-nara",
+   "title": "3 Winter Day Trips by Car from Osaka: Rokko Snow and Arima, Omihachiman's Canal, Nara's Burning Hill",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: rokko-snow)"
+  },
+  "DRIVES": {
+   "guide": "osaka-winter-drives-kobe-omihachiman-nara",
+   "title": "3 Winter Day Trips by Car from Osaka: Rokko Snow and Arima, Omihachiman's Canal, Nara's Burning Hill",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: rokko-snow)"
+  },
+  "EHOMAKI": {
+   "guide": "osaka-in-february-2027",
+   "title": "Osaka in February 2027: Plum Blossom Dates, Weather, and the Days to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: osaka-castle-plum)"
+  },
+  "EKIBEN": {
+   "guide": "food-near-tokyo-station",
+   "title": "Food at Tokyo Station: 30 Places by Gate, From a 5:30 Ekiben to Sushi at 23:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "EKIMAE": {
+   "guide": "food-near-osaka-umeda-station",
+   "title": "Food Near Osaka Station (Umeda): 30 Places to Eat, Breakfast from 7:00 to Sushi at 23:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ENOSHIMA": {
+   "guide": "enoshima-without-the-stairs",
+   "title": "Enoshima Without the Stairs: Escalator, Boat or Stay on the Shore?",
+   "status": "place",
+   "place": "enoshima",
+   "url": "https://japanbystation.com/discover/#/place/enoshima",
+   "place_name": "Enoshima",
+   "ready": true
+  },
+  "ESIM": {
+   "guide": "japan-esim-before-you-fly",
+   "title": "Japan eSIM: What to Check Before You Fly",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "EXCURSION": {
+   "guide": "tokyo-to-kawaguchiko-big-suitcase-bus-or-train",
+   "title": "Tokyo to Kawaguchiko With a Big Suitcase: Bus or Train?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "EXTRADAY": {
+   "guide": "osaka-one-extra-day-kobe-nara-kyoto-himeji",
+   "title": "One Extra Day in Osaka: Kobe, Nara, Kyoto or Himeji? Which Suits You",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FARMTOMITA": {
+   "guide": "furano-lavender-biei-blue-pond-from-sapporo",
+   "title": "Furano Lavender and the Blue Pond in One Day from Sapporo",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (farm-tomita, hinode-park, lavender-east)"
+  },
+  "FIRSTWINTER": {
+   "guide": "hokkaido-winter-3-5-or-7-days",
+   "title": "Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FISHING": {
+   "guide": "ice-fishing-near-sapporo-wakasagi",
+   "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
+   "status": "place",
+   "place": "wakasagi-barato",
+   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
+   "place_name": "Wakasagi ice fishing (Barato River)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "FLOATING": {
+   "guide": "umeda-sky-building-from-osaka-station",
+   "title": "Umeda Sky Building from Osaka Station: 11 Steps, ¥2,000, Go at 16:30 for Sunset",
+   "status": "place",
+   "place": "umeda-sky",
+   "url": "https://japanbystation.com/discover/#/place/umeda-sky",
+   "place_name": "Umeda Sky Building (Kuchu Teien Observatory)",
+   "ready": true
+  },
+  "FLYSAPPORO": {
+   "guide": "tokyo-to-sapporo-plane-or-train",
+   "title": "Tokyo to Sapporo: Plane or Bullet Train?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FOODSHOW": {
+   "guide": "shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+   "title": "Shibuya and Ikebukuro Food Halls: Seibu for Sweets (181 Shops), Shibuya After 8pm, Tobu for Dinner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FREEPASS": {
+   "guide": "hakone-freepass-ryokan-one-night",
+   "title": "Hakone Freepass for a Ryokan Night: Worth It or Not?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FUJICLIMB": {
+   "guide": "climb-mt-fuji-from-tokyo-gate-hut-gear",
+   "title": "Climbing Mt Fuji From Tokyo: The 2 pm Gate, the Mountain Hut and the Gear Check",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FUJIDAY": {
+   "guide": "mt-fuji-lake-kawaguchi-one-day-from-tokyo",
+   "title": "Mt Fuji and Lake Kawaguchi in One Day From Tokyo: Red Pagoda First, Then the Lake",
+   "status": "place",
+   "place": "chureito",
+   "url": "https://japanbystation.com/discover/#/place/chureito",
+   "place_name": "Chureito Pagoda and Lake Kawaguchi",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "FUJIDRIVES": {
+   "guide": "tokyo-winter-drives-fuji-hakone-nikko",
+   "title": "3 Winter Drives from Tokyo: Fuji, Lake Ashi, Kegon Falls in Ice",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FUJITOUR": {
+   "guide": "mt-fuji-winter-day-tour-which-to-book",
+   "title": "Mt Fuji Day Tour in Winter: Which One to Book? Pagoda and Lakes, the 5th Station, Fuji + Hakone, or a Small Group",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FUJIVIEW": {
+   "guide": "kawaguchiko-fuji-view-room-what-you-buy",
+   "title": "'Mount Fuji View' Rooms at Lake Kawaguchi: What You Actually Buy",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FUKAGAWA": {
+   "guide": "monzen-nakacho-market-day",
+   "title": "Monzen-nakacho: Is Market Day the Best Day to Visit?",
+   "status": "place",
+   "place": "fukagawa-fudoson",
+   "url": "https://japanbystation.com/discover/#/place/fukagawa-fudoson",
+   "place_name": "Fukagawa Fudoson and Tomioka Hachimangu",
+   "ready": true
+  },
+  "FUKUOKA": {
+   "guide": "fukuoka-where-to-stay-first-trip",
+   "title": "First Trip to Fukuoka: Hakata, Tenjin or Nakasu?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FURANO": {
+   "guide": "furano-in-winter-from-sapporo",
+   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ningle-terrace, furano-cheese)"
+  },
+  "FURANOBUS": {
+   "guide": "new-chitose-airport-to-furano-winter",
+   "title": "New Chitose Airport to Furano in Winter: Direct Bus 2 h 30 for ¥5,000, Beats the Train",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "FURANOSUMMER": {
+   "guide": "furano-lavender-biei-blue-pond-from-sapporo",
+   "title": "Furano Lavender and the Blue Pond in One Day from Sapporo",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (farm-tomita, hinode-park, lavender-east)"
+  },
+  "FURANOWINTER": {
+   "guide": "furano-in-winter-from-sapporo",
+   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ningle-terrace, furano-cheese)"
+  },
+  "FUSHIMI": {
+   "guide": "kyoto-half-day-uji-fushimi-ohara-kurama",
+   "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (byodoin, sanzen-in, kurama-kibune)"
+  },
+  "GALA": {
+   "guide": "gala-yuzawa-ski-day-trip-from-tokyo",
+   "title": "Gala Yuzawa Day Trip from Tokyo: 71 Minutes by Shinkansen to a Ski Slope Above the Station",
+   "status": "place",
+   "place": "gala-yuzawa",
+   "url": "https://japanbystation.com/discover/#/place/gala-yuzawa",
+   "place_name": "GALA Yuzawa (snow day by Shinkansen)",
+   "ready": true
+  },
+  "GARAKU": {
+   "guide": "sapporo-soup-curry-how-to-order",
+   "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GARDEN": {
+   "guide": "shinjuku-two-hours-before-dinner",
+   "title": "Two Hours Before Dinner in Shinjuku: Garden, Skyline or Side Streets?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (shinjuku-gyoen, tocho)"
+  },
+  "GASSHO": {
+   "guide": "shirakawa-go-light-up-2027",
+   "title": "Shirakawa-go in Winter: One-Day Trip, Buses and the 4 Light-Up Evenings",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GEKKEIKAN": {
+   "guide": "fushimi-inari-and-sake-district-which-order",
+   "title": "Fushimi Inari and the Sake District: Which Order? Shrine First Before 11, Sake First After",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: gekkeikan)"
+  },
+  "GHIBLI": {
+   "guide": "nagoya-to-ghibli-park-linimo-or-bus",
+   "title": "Nagoya to Ghibli Park: About 45 Minutes and ¥710 by Subway + Linimo (and Why Your Ticket Matters More)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GINKAKU": {
+   "guide": "ginkakuji-philosophers-path-winter",
+   "title": "Ginkaku-ji and the Philosopher's Path: Now ¥1,000, Open 9:00–16:30 in Winter, Walk It North From Nanzen-ji",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ginkakuji, nanzenji)"
+  },
+  "GINKAKUJI": {
+   "guide": "ginkakuji-philosophers-path-winter",
+   "title": "Ginkaku-ji and the Philosopher's Path: Now ¥1,000, Open 9:00–16:30 in Winter, Walk It North From Nanzen-ji",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ginkakuji, nanzenji)"
+  },
+  "GINZA": {
+   "guide": "ginza-food-halls-mitsukoshi-matsuya-ginza-six",
+   "title": "Ginza Food Halls: Mitsukoshi vs Matsuya vs GINZA SIX — Which Basement, Where to Sit, What Closes on 1 January",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GION": {
+   "guide": "gion-kyoto-rules-where-to-walk",
+   "title": "Gion, Kyoto: The Rules (¥10,000 Private Lanes, No Maiko Photos) and Where You Can Still Walk",
+   "status": "place",
+   "place": "gion",
+   "url": "https://japanbystation.com/discover/#/place/gion",
+   "place_name": "Gion and Hanamikoji",
+   "ready": true
+  },
+  "GLUHWEIN": {
+   "guide": "tokyo-christmas-markets-2026",
+   "title": "Tokyo Christmas Markets 2026: Dates, Entry, Food and Which One",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (shiba-xmas, roppongi-xmas)"
+  },
+  "GOJOZAKA": {
+   "guide": "kiyomizu-dera-from-kyoto-station",
+   "title": "Kiyomizu-dera From Kyoto Station: Bus 206 for ¥230, Gates Open at 6:00, ¥500 Entry",
+   "status": "place",
+   "place": "kiyomizu-dera",
+   "url": "https://japanbystation.com/discover/#/place/kiyomizu-dera",
+   "place_name": "Kiyomizu-dera",
+   "ready": true
+  },
+  "GOLDENPAVILION": {
+   "guide": "kinkakuji-from-kyoto-station",
+   "title": "Kinkaku-ji From Kyoto Station: Subway to Kitaoji + Bus, ¥490 and No 40-Minute Crawl",
+   "status": "place",
+   "place": "kinkakuji",
+   "url": "https://japanbystation.com/discover/#/place/kinkakuji",
+   "place_name": "Kinkaku-ji (Golden Pavilion)",
+   "ready": true
+  },
+  "GOMASABA": {
+   "guide": "fukuoka-food-beyond-tonkotsu-ramen",
+   "title": "Fukuoka Food Beyond Tonkotsu Ramen: Eat It Like a Local",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GORYOKAKU": {
+   "guide": "hokkaido-cherry-blossom-may-goryokaku-matsumae",
+   "title": "Hokkaido Cherry Blossom: Late April to May, Goryokaku, Matsumae's 10,000 Trees and Sapporo's Maruyama (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (goryokaku, matsumae-castle, maruyama-park)"
+  },
+  "GRANSTA": {
+   "guide": "tokyo-station-coin-lockers",
+   "title": "Luggage at Tokyo Station: Coin Lockers, Staffed Storage for Several Days, and the Quiet Lockers",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GRANSTAFOOD": {
+   "guide": "tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
+   "title": "Tokyo Station Food Halls: GranSta, Daimaru or Mitsukoshi Before the Shinkansen? GranSta From 5:30",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "GROUP": {
+   "guide": "osaka-four-friends",
+   "title": "Four Friends in Osaka: One Apartment or Two Hotel Rooms?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HACHIJO": {
+   "guide": "kyoto-station-coin-lockers",
+   "title": "Coin Lockers at Kyoto Station: Prices, Where the Big Ones Are, What to Do When They're Full",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HACHIKO": {
+   "guide": "food-near-shibuya-station",
+   "title": "Food Near Shibuya Station: 30 Places by Exit, Two Open 24 Hours",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HACHIMANBORI": {
+   "guide": "omihachiman-canal-boat-half-day",
+   "title": "Omihachiman in Half a Day: Which Canal Boat? The 30-Minute Hachiman-bori Ride, ¥1,500",
+   "status": "place",
+   "place": "omihachiman-boat",
+   "url": "https://japanbystation.com/discover/#/place/omihachiman-boat",
+   "place_name": "Omihachiman canal boat (Hachiman-bori)",
+   "ready": true
+  },
+  "HAKATA": {
+   "guide": "hakata-station-which-exit",
+   "title": "Hakata Station: Which Exit? Hakata vs Chikushi, Airport Subway, Ramen",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HAKATALIFT": {
+   "guide": "hakata-station-step-free-lifts",
+   "title": "Hakata Station With a Suitcase or Wheelchair: Which Lift for the Shinkansen, JR and Subway",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HAKATALOCKER": {
+   "guide": "hakata-station-coin-lockers",
+   "title": "Hakata Station Coin Lockers: 649 JR Lockers, Only 5 Extra-Large (¥400–1,200)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HAKODATE": {
+   "guide": "sapporo-to-hakodate-hokuto",
+   "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (mt-hakodate, hakodate-xmas, kanemori)"
+  },
+  "HAKODATEMARKET": {
+   "guide": "hakodate-morning-market-breakfast",
+   "title": "Hakodate Morning Market: Open 6:00 in Winter, 1 Minute From the Station",
+   "status": "place",
+   "place": "hakodate-asaichi",
+   "url": "https://japanbystation.com/discover/#/place/hakodate-asaichi",
+   "place_name": "Hakodate Morning Market",
+   "ready": false,
+   "why": "page fails a; the page's guide text is not taken from this guide, check that it answers the guide's question"
+  },
+  "HAKONE": {
+   "guide": "hakone-big-suitcase-forward-carry-store",
+   "title": "Big Suitcase and One Night in Hakone: Forward It, Carry It or Store It?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HALFDAY": {
+   "guide": "osaka-half-day-free-4-escapes",
+   "title": "Half a Day Free in Osaka? 4 Easy Escapes and How Long Each Takes",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: kobe-port-tower)"
+  },
+  "HAMAOTSU": {
+   "guide": "lake-biwa-which-station-for-the-water",
+   "title": "Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on Foot",
+   "status": "place",
+   "place": "michigan-cruise",
+   "url": "https://japanbystation.com/discover/#/place/michigan-cruise",
+   "place_name": "Michigan paddle steamer on Lake Biwa (Otsu)",
+   "ready": true
+  },
+  "HANAMI": {
+   "guide": "japan-cherry-blossom-2027-when-and-where",
+   "title": "Japan Cherry Blossom 2027: When and Where (2026 Full Bloom: Tokyo 28 Mar, Kyoto 30 Mar, Osaka 3 Apr)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HANAMIKOJI": {
+   "guide": "gion-kyoto-rules-where-to-walk",
+   "title": "Gion, Kyoto: The Rules (¥10,000 Private Lanes, No Maiko Photos) and Where You Can Still Walk",
+   "status": "place",
+   "place": "gion",
+   "url": "https://japanbystation.com/discover/#/place/gion",
+   "place_name": "Gion and Hanamikoji",
+   "ready": true
+  },
+  "HANAZONO": {
+   "guide": "park-hyatt-niseko-hanazono-ski-stay",
+   "title": "Park Hyatt Niseko Hanazono for a Ski Trip: Rooms, Ski Valet and What to Book",
+   "status": "place",
+   "place": "park-hyatt-niseko",
+   "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
+   "place_name": "Park Hyatt Niseko Hanazono",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "HANKYU": {
+   "guide": "hakata-hankyu-iwataya-food-halls",
+   "title": "Hakata Hankyu vs Iwataya Food Halls: 6 Mentaiko Counters at the Station, Sweets and Sake in Tenjin",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HANSHIN": {
+   "guide": "umeda-food-halls-hankyu-or-hanshin",
+   "title": "Hankyu or Hanshin Umeda Food Hall? Hanshin for ¥187 Ikayaki, Hankyu for This Week's Sweets",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HANTON": {
+   "guide": "kanazawa-local-food-hanton-curry-oden",
+   "title": "What to Eat in Kanazawa: Hanton Rice From ¥1,350, Black Curry, Crab-Shell Oden and a 7 a.m. Seafood Bowl",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HARAJUKU": {
+   "guide": "meiji-jingu-harajuku-hours-how-long",
+   "title": "Meiji Jingu: Free, Gates Shut at 16:00 in December, About 1 Hour From Harajuku Station",
+   "status": "place",
+   "place": "meiji-jingu",
+   "url": "https://japanbystation.com/discover/#/place/meiji-jingu",
+   "place_name": "Meiji Jingu",
+   "ready": true
+  },
+  "HARUKA": {
+   "guide": "kansai-airport-to-kyoto",
+   "title": "Kansai Airport to Kyoto: Haruka, Limousine Bus or via Osaka?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HASHIDATE": {
+   "guide": "amanohashidate-day-trip-from-osaka-how-much-time",
+   "title": "Amanohashidate Day Trip from Osaka: About 6 Hours There, ¥11,590 by Train",
+   "status": "place",
+   "place": "amanohashidate",
+   "url": "https://japanbystation.com/discover/#/place/amanohashidate",
+   "place_name": "Amanohashidate",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "HATSUBASHO": {
+   "guide": "tokyo-in-january-2027",
+   "title": "Tokyo in January 2027: Weather, Sumo, What's Open After New Year, and the Dates to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: sumo-ryogoku)"
+  },
+  "HATSUMODE": {
+   "guide": "new-year-in-tokyo-2026-2027",
+   "title": "New Year in Tokyo 2026–27: What Closes 31 Dec–3 Jan, All-Night Trains, Hatsumode and Lucky Bags",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HAYAZUSHI": {
+   "guide": "wakayama-ramen-hayazushi-and-kuroshio-tuna",
+   "title": "Wakayama Food Day: Ramen with Hayazushi at 11:00, the Tuna Show at 15:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HELLVALLEY": {
+   "guide": "noboribetsu-onsen-from-sapporo-day-trip-or-night",
+   "title": "Noboribetsu Onsen From Sapporo: Day Trip by Train (¥10,680) or One Night by Bus",
+   "status": "place",
+   "place": "noboribetsu-onsen",
+   "url": "https://japanbystation.com/discover/#/place/noboribetsu-onsen",
+   "place_name": "Noboribetsu Onsen town",
+   "ready": true
+  },
+  "HIDA": {
+   "guide": "takayama-day-trip-from-nagoya-train-or-bus",
+   "title": "Takayama From Nagoya: Hida Train 2 h 15 (¥6,140) or Bus ¥3,300?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HIKARI": {
+   "guide": "osaka-winter-lights-2026",
+   "title": "Osaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening Route",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (castle-illuminage, midosuji-lights, nakanoshima-lights, namba-hikari-tabi, umekita-lights, osaka-science-museum)"
+  },
+  "HIMEJI": {
+   "guide": "himeji-castle-and-garden-back-in-osaka-by-six",
+   "title": "Himeji Castle and Koko-en, Back in Osaka by Six? Yes, on the 16:41 Train",
+   "status": "place",
+   "place": "himeji-castle",
+   "url": "https://japanbystation.com/discover/#/place/himeji-castle",
+   "place_name": "Himeji Castle and Koko-en garden",
+   "ready": true
+  },
+  "HIRAFU": {
+   "guide": "niseko-first-ski-trip-from-new-chitose",
+   "title": "Niseko First Ski Trip: the Airport Bus, the All Mountain Pass and Night Skiing",
+   "status": "place",
+   "place": "niseko-united",
+   "url": "https://japanbystation.com/discover/#/place/niseko-united",
+   "place_name": "Niseko United (four ski areas)",
+   "ready": true
+  },
+  "HIRAKATA": {
+   "guide": "hirakata-park-after-lunch-pass-or-pay-per-ride",
+   "title": "Hirakata Park After Lunch: Free Pass or Pay per Ride? For a Small Child, Pay per Ride Under 6 Rides",
+   "status": "place",
+   "place": "hirakata-park",
+   "url": "https://japanbystation.com/discover/#/place/hirakata-park",
+   "place_name": "Hirakata Park",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "HIRAPA": {
+   "guide": "hirakata-park-after-lunch-pass-or-pay-per-ride",
+   "title": "Hirakata Park After Lunch: Free Pass or Pay per Ride? For a Small Child, Pay per Ride Under 6 Rides",
+   "status": "place",
+   "place": "hirakata-park",
+   "url": "https://japanbystation.com/discover/#/place/hirakata-park",
+   "place_name": "Hirakata Park",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "HIRODEN": {
+   "guide": "hiroshima-tram-day-pass-worth-it",
+   "title": "Hiroshima Tram Day Pass: Worth It? Only From the 3rd Ride (¥240 Flat, ¥700 a Day)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HIROSHIMA": {
+   "guide": "hiroshima-miyajima-one-day",
+   "title": "Hiroshima and Miyajima in One Day: Where to Base, Tram or Train, and the Tides",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HIROSHIMALOCKER": {
+   "guide": "hiroshima-station-luggage-storage",
+   "title": "Hiroshima Station Luggage Storage: Lockers From ¥400, a ¥1,000 Desk, Bags Sent to Miyajima for ¥2,500",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDO": {
+   "guide": "sapporo-winter-things-i-wish-i-knew",
+   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOAUGUST": {
+   "guide": "hokkaido-in-summer-june-july-or-august",
+   "title": "Hokkaido in Summer: June, July or August?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDODRIVE": {
+   "guide": "hokkaido-rental-car-in-winter",
+   "title": "Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway Pass",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOHOTEL": {
+   "guide": "hokkaido-luxury-hotels-winter",
+   "title": "Hokkaido Luxury Hotels for Winter: 5 Stays Worth the Splurge",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (windsor-toya, hilton-niseko, risonare-tomamu, akan-tsuruga)"
+  },
+  "HOKKAIDOITINERARY": {
+   "guide": "hokkaido-winter-3-5-or-7-days",
+   "title": "Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo Only",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOJULY": {
+   "guide": "hokkaido-in-summer-june-july-or-august",
+   "title": "Hokkaido in Summer: June, July or August?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOJUNE": {
+   "guide": "hokkaido-in-summer-june-july-or-august",
+   "title": "Hokkaido in Summer: June, July or August?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOPASS": {
+   "guide": "hokkaido-rail-pass-which-one-pays",
+   "title": "Hokkaido Rail Pass or Area Pass: Which One Pays This Winter (and When to Skip Both)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOPLAN": {
+   "guide": "hokkaido-winter",
+   "title": "Free Hokkaido Winter Trip Planner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOSAKURA": {
+   "guide": "hokkaido-cherry-blossom-may-goryokaku-matsumae",
+   "title": "Hokkaido Cherry Blossom: Late April to May, Goryokaku, Matsumae's 10,000 Trees and Sapporo's Maruyama (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (goryokaku, matsumae-castle, maruyama-park)"
+  },
+  "HOKKAIDOSUMMER": {
+   "guide": "hokkaido-in-summer-june-july-or-august",
+   "title": "Hokkaido in Summer: June, July or August?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOTAX": {
+   "guide": "hokkaido-what-changed-this-winter",
+   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOKKAIDOTOURS": {
+   "guide": "hokkaido-winter-tours-to-book-beyond-sapporo",
+   "title": "Hokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit Up",
+   "status": "place",
+   "place": "garinko",
+   "url": "https://japanbystation.com/discover/#/place/garinko",
+   "place_name": "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)",
+   "ready": false,
+   "why": "page fails f"
+  },
+  "HOKKAIDOWINTER": {
+   "guide": "sapporo-winter-day-trips-to-book",
+   "title": "Sapporo This Winter: 3 Day Trips Worth Booking (Plus One Free Night Out)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (bibai-snow-park, showa-shinzan)"
+  },
+  "HOKUTO": {
+   "guide": "sapporo-to-hakodate-hokuto",
+   "title": "Sapporo to Hakodate: 3 Hours 29 at Best on the Hokuto, ¥9,770, All Seats Reserved, and Why One Night Beats a Day Trip",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (mt-hakodate, hakodate-xmas, kanemori)"
+  },
+  "HONKAWAGOE": {
+   "guide": "kawagoe-with-parents-which-station",
+   "title": "Kawagoe With Parents: Which Station? Hon-Kawagoe, Then a 4-Minute Bus",
+   "status": "place",
+   "place": "kawagoe",
+   "url": "https://japanbystation.com/discover/#/place/kawagoe",
+   "place_name": "Kawagoe Ichibangai",
+   "ready": true
+  },
+  "HOPPETOWN": {
+   "guide": "daimaru-sapporo-food-hall",
+   "title": "Daimaru Sapporo Food Hall: 3 Things Sold Only Here, and the Thursday Tuna Sale at 13:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HORSESLEIGH": {
+   "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+   "title": "Half a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (okurayama, historical-village, moerenuma)"
+  },
+  "HOTELS": {
+   "guide": "osaka-hotels-by-budget",
+   "title": "Where to Stay in Osaka by Budget: 8 Easy Hotels With Real Perks",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HOTELTAX": {
+   "guide": "hokkaido-what-changed-this-winter",
+   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HYAKUBANGAI": {
+   "guide": "kanazawa-station-food-before-the-shinkansen",
+   "title": "Kanazawa Station Food: 9 Places Inside the Station, From 6:00 Onigiri to 23:00 Crab",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "HYOBAKU": {
+   "guide": "sounkyo-ice-waterfall-festival-2027",
+   "title": "Sounkyo Ice Waterfall Festival 2027: ¥1,000, 23 Jan–7 Mar, and Why You Should Sleep There",
+   "status": "place",
+   "place": "sounkyo-ice",
+   "url": "https://japanbystation.com/discover/#/place/sounkyo-ice",
+   "place_name": "Sounkyo Ice Waterfall Festival",
+   "ready": true
+  },
+  "HYOTO": {
+   "guide": "lake-shikotsu-ice-festival-2027",
+   "title": "Lake Shikotsu Ice Festival 2027: ¥1,000 on Weekdays, ¥3,000 at Weekends (30 Jan–23 Feb)",
+   "status": "place",
+   "place": "shikotsu-ice",
+   "url": "https://japanbystation.com/discover/#/place/shikotsu-ice",
+   "place_name": "Lake Shikotsu Ice Festival",
+   "ready": true
+  },
+  "ICEBREAKER": {
+   "guide": "hokkaido-winter-tours-to-book-beyond-sapporo",
+   "title": "Hokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit Up",
+   "status": "place",
+   "place": "garinko",
+   "url": "https://japanbystation.com/discover/#/place/garinko",
+   "place_name": "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)",
+   "ready": false,
+   "why": "page fails f"
+  },
+  "ICEFESTIVAL": {
+   "guide": "hokkaido-winter-festivals-2027",
+   "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (asahikawa-winter-festival, hakodate-winter-fireworks, onuma-snow-ice)"
+  },
+  "ICEFISH": {
+   "guide": "ice-fishing-near-sapporo-wakasagi",
+   "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
+   "status": "place",
+   "place": "wakasagi-barato",
+   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
+   "place_name": "Wakasagi ice fishing (Barato River)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "ICEFISHING": {
+   "guide": "ice-fishing-near-sapporo-wakasagi",
+   "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
+   "status": "place",
+   "place": "wakasagi-barato",
+   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
+   "place_name": "Wakasagi ice fishing (Barato River)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "ICEVILLAGE": {
+   "guide": "tomamu-ice-village-2026-2027",
+   "title": "Tomamu Ice Village 2026–27: ¥600, 17:00–22:00, and the Last Train to Sapporo Is 20:20",
+   "status": "place",
+   "place": "tomamu-ice",
+   "url": "https://japanbystation.com/discover/#/place/tomamu-ice",
+   "place_name": "Tomamu Ice Village",
+   "ready": true
+  },
+  "IKATSURI": {
+   "guide": "hakodate-morning-market-breakfast",
+   "title": "Hakodate Morning Market: Open 6:00 in Winter, 1 Minute From the Station",
+   "status": "place",
+   "place": "hakodate-asaichi",
+   "url": "https://japanbystation.com/discover/#/place/hakodate-asaichi",
+   "place_name": "Hakodate Morning Market",
+   "ready": false,
+   "why": "page fails a; the page's guide text is not taken from this guide, check that it answers the guide's question"
+  },
+  "IKAYAKI": {
+   "guide": "umeda-food-halls-hankyu-or-hanshin",
+   "title": "Hankyu or Hanshin Umeda Food Hall? Hanshin for ¥187 Ikayaki, Hankyu for This Week's Sweets",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "IKEBUKURO": {
+   "guide": "shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+   "title": "Shibuya and Ikebukuro Food Halls: Seibu for Sweets (181 Shops), Shibuya After 8pm, Tobu for Dinner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "IKEBUKUROEXIT": {
+   "guide": "ikebukuro-station-which-exit",
+   "title": "Ikebukuro Station: Which Exit? 35 for Sunshine City, 4 for the Hotel Metropolitan Side, 20a for Chinatown",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (harry-potter-studio, sunshine-aquarium)"
+  },
+  "INARI": {
+   "guide": "fushimi-inari-dawn-day-or-after-dark",
+   "title": "Fushimi Inari: Dawn, Afternoon or After Dark? How Far Up Is Worth It",
+   "status": "place",
+   "place": "fushimi-inari",
+   "url": "https://japanbystation.com/discover/#/place/fushimi-inari",
+   "place_name": "Fushimi Inari Taisha",
+   "ready": true
+  },
+  "ISETAN": {
+   "guide": "isetan-shinjuku-food-hall-what-to-buy",
+   "title": "Isetan Shinjuku Food Hall: Would You Try These?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ISHIBUTAI": {
+   "guide": "asuka-four-hours-walk-bike-or-ebike",
+   "title": "Asuka in Four Hours: Walk, Bike or E-Bike? A ¥1,200 Bike Sees Twice as Much",
+   "status": "place",
+   "place": "asuka",
+   "url": "https://japanbystation.com/discover/#/place/asuka",
+   "place_name": "Asuka by bicycle (Ishibutai, the turtle stone, Asuka-dera)",
+   "ready": true
+  },
+  "ISUIEN": {
+   "guide": "nara-todaiji-kasuga-isuien-walking-loop",
+   "title": "Todai-ji, Kasuga Taisha and Isuien in One Walk: About 4 Hours and ¥2,700 in Fees From Kintetsu-Nara",
+   "status": "place",
+   "place": "todaiji-kasuga",
+   "url": "https://japanbystation.com/discover/#/place/todaiji-kasuga",
+   "place_name": "Todai-ji Great Buddha and Kasuga Taisha",
+   "ready": true
+  },
+  "ITOKAWA": {
+   "guide": "kawazu-zakura-early-cherry-blossom-february",
+   "title": "Cherry Blossom in February? Kawazu-zakura: Festival 6 Feb–7 Mar 2027, 2h40 From Tokyo, Plus Atami's January Trees",
+   "status": "place",
+   "place": "kawazu",
+   "url": "https://japanbystation.com/discover/#/place/kawazu",
+   "place_name": "Kawazu Sakura Festival",
+   "ready": true
+  },
+  "IWATAYA": {
+   "guide": "hakata-hankyu-iwataya-food-halls",
+   "title": "Hakata Hankyu vs Iwataya Food Halls: 6 Mentaiko Counters at the Station, Sweets and Sake in Tenjin",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "JAPANRAILPASS": {
+   "guide": "japan-rail-pass-when-it-pays",
+   "title": "Japan Rail Pass: When ¥50,000 Pays Off (and When to Skip It)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "JAPANTAXFREE": {
+   "guide": "japan-tax-free-refund-at-the-airport",
+   "title": "Tax-Free Shopping in Japan Now: Pay Full Price, Get It Back at the Airport (2026 Rules)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "JIDORI": {
+   "guide": "japanese-christmas-chicken-2026",
+   "title": "Japanese Christmas Chicken 2026: Nagoya Wings, Jidori Roasts and Where to Order",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "JIGOKUDANI": {
+   "guide": "jigokudani-snow-monkeys-from-tokyo",
+   "title": "Snow Monkeys From Tokyo: Shinkansen + Express Bus, About 3 Hours (¥6,800 Bus Pass)",
+   "status": "place",
+   "place": "snow-monkeys",
+   "url": "https://japanbystation.com/discover/#/place/snow-monkeys",
+   "place_name": "Jigokudani Snow Monkey Park",
+   "ready": true
+  },
+  "JINGISUKAN": {
+   "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
+   "title": "What to Eat in Sapporo: Jingisukan, Miso Ramen, Zangi and Soft Serve",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: susukino)"
+  },
+  "JOYA": {
+   "guide": "kyoto-in-december-2026",
+   "title": "Kyoto in December 2026: Last Leaves, Temple Markets and the New Year Bells",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (toji-market, kitano-tenmangu, joya-no-kane)"
+  },
+  "JOZANKEI": {
+   "guide": "sapporo-extra-day-otaru-jozankei-asahikawa",
+   "title": "One Extra Day from Sapporo: Otaru for ¥1,600, Jozankei Onsen or Asahikawa's Penguins?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: yukitoro)"
+  },
+  "JRPASS": {
+   "guide": "japan-rail-pass-when-it-pays",
+   "title": "Japan Rail Pass: When ¥50,000 Pays Off (and When to Skip It)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KAIYUKAN": {
+   "guide": "kaiyukan-dinner-after-the-aquarium",
+   "title": "Dinner After Kaiyukan: Skip the Mall at 8pm, Walk 5 Minutes to Chikko (Last Order 22:30)",
+   "status": "place",
+   "place": "kaiyukan",
+   "url": "https://japanbystation.com/discover/#/place/kaiyukan",
+   "place_name": "Kaiyukan aquarium",
+   "ready": true
+  },
+  "KAKINOHA": {
+   "guide": "nara-local-food-chagayu-kakinoha",
+   "title": "What to Eat in Nara: Tea Porridge From ¥1,485, Kuzu, Miwa Somen and Persimmon-Leaf Sushi",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KAMAKURA": {
+   "guide": "kamakura-from-noon-temples-or-sunset",
+   "title": "Kamakura From Noon: Temples, Sunset or Both?",
+   "status": "place",
+   "place": "kamakura",
+   "url": "https://japanbystation.com/discover/#/place/kamakura",
+   "place_name": "Kamakura (Great Buddha and Hasedera)",
+   "ready": true
+  },
+  "KAMOME": {
+   "guide": "hakata-to-nagasaki-relay-kamome",
+   "title": "Hakata Station to Nagasaki: 1 Hour 20 by Train, One Easy Change, ¥3,400 If You Book a Week Ahead",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KANAZAWA": {
+   "guide": "kanazawa-where-to-stay-station-korinbo-higashi-chaya",
+   "title": "Where to Stay in Kanazawa: Korinbo for a First Trip, 7 Minutes on Foot to Kenrokuen",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KANSAITRIPS": {
+   "guide": "osaka-kyoto-winter-day-trips-to-book",
+   "title": "Osaka & Kyoto Winter Day Trips Worth Booking: Boathouses on the Sea, a Crab Lunch, a Castle and a Hot Spring",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KAPPA": {
+   "guide": "sapporo-station-to-jozankei-onsen-bus",
+   "title": "Sapporo Station to Jozankei Onsen in Winter: Kappa Liner, About 1 Hour, ¥1,460 Booked Online",
+   "status": "place",
+   "place": "jozankei",
+   "url": "https://japanbystation.com/discover/#/place/jozankei",
+   "place_name": "Jozankei Onsen",
+   "ready": true
+  },
+  "KARASUMA": {
+   "guide": "kyoto-station-which-exit",
+   "title": "Kyoto Station: Which Exit? Karasuma vs Hachijo, Buses, Lockers, Food",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KASUGA": {
+   "guide": "nara-todaiji-kasuga-isuien-walking-loop",
+   "title": "Todai-ji, Kasuga Taisha and Isuien in One Walk: About 4 Hours and ¥2,700 in Fees From Kintetsu-Nara",
+   "status": "place",
+   "place": "todaiji-kasuga",
+   "url": "https://japanbystation.com/discover/#/place/todaiji-kasuga",
+   "place_name": "Todai-ji Great Buddha and Kasuga Taisha",
+   "ready": true
+  },
+  "KAWAGOE": {
+   "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
+   "title": "Half a Day Free in Tokyo? Kamakura, Yokohama, Kawagoe or Odaiba",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: rainbow-bridge-walk)"
+  },
+  "KAWAGUCHI": {
+   "guide": "lake-kawaguchi-station-or-lake-view",
+   "title": "Lake Kawaguchi Without a Car: Station Hotel, North Shore or Lakeside Ryokan?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KAWAGUCHIKO": {
+   "guide": "mt-fuji-lake-kawaguchi-one-day-from-tokyo",
+   "title": "Mt Fuji and Lake Kawaguchi in One Day From Tokyo: Red Pagoda First, Then the Lake",
+   "status": "place",
+   "place": "chureito",
+   "url": "https://japanbystation.com/discover/#/place/chureito",
+   "place_name": "Chureito Pagoda and Lake Kawaguchi",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "KAWARAMACHI": {
+   "guide": "osaka-to-kyoto-which-train",
+   "title": "Osaka to Kyoto by Train: 4 Ways From ¥410, and the One That Fits Your Hotel",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KAWAZU": {
+   "guide": "kawazu-zakura-early-cherry-blossom-february",
+   "title": "Cherry Blossom in February? Kawazu-zakura: Festival 6 Feb–7 Mar 2027, 2h40 From Tokyo, Plus Atami's January Trees",
+   "status": "place",
+   "place": "kawazu",
+   "url": "https://japanbystation.com/discover/#/place/kawazu",
+   "place_name": "Kawazu Sakura Festival",
+   "ready": true
+  },
+  "KEAGE": {
+   "guide": "kyoto-cherry-blossom-spots-by-station",
+   "title": "Kyoto Cherry Blossom Spots by Station: 5 Places, the Stop, the Light-Up and the Early Plan (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (philosophers-path, keage-incline, heian-shrine-garden, maruyama-park-kyoto, hirano-shrine)"
+  },
+  "KEGON": {
+   "guide": "nikko-and-lake-chuzenji-in-one-day",
+   "title": "Nikko Shrines + Lake Chuzenji in One Day: Possible, If You're on a Lake Bus by 13:30",
+   "status": "place",
+   "place": "nikko",
+   "url": "https://japanbystation.com/discover/#/place/nikko",
+   "place_name": "Nikko and Kegon Falls",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "KEIHAN": {
+   "guide": "osaka-to-kyoto-which-train",
+   "title": "Osaka to Kyoto by Train: 4 Ways From ¥410, and the One That Fits Your Hotel",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KEMA": {
+   "guide": "osaka-cherry-blossom-spots-by-station",
+   "title": "Osaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)",
+   "status": "place",
+   "place": "mint-sakura",
+   "url": "https://japanbystation.com/discover/#/place/mint-sakura",
+   "place_name": "Japan Mint cherry lane (Sakura no Torinuke)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "KENROKUEN": {
+   "guide": "kenrokuen-in-winter-yukitsuri-hours",
+   "title": "Kenrokuen in Winter: Free Before 8:00, ¥320 After (Yukitsuri, Hours, Light-Up)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KIDSDRIVES": {
+   "guide": "osaka-winter-drives-with-kids",
+   "title": "3 Winter Drives from Osaka with Kids: Cup Noodles, Planes, a Castle of Lights",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KINKAKU": {
+   "guide": "kinkakuji-from-kyoto-station",
+   "title": "Kinkaku-ji From Kyoto Station: Subway to Kitaoji + Bus, ¥490 and No 40-Minute Crawl",
+   "status": "place",
+   "place": "kinkakuji",
+   "url": "https://japanbystation.com/discover/#/place/kinkakuji",
+   "place_name": "Kinkaku-ji (Golden Pavilion)",
+   "ready": true
+  },
+  "KINKAKUJI": {
+   "guide": "kinkakuji-from-kyoto-station",
+   "title": "Kinkaku-ji From Kyoto Station: Subway to Kitaoji + Bus, ¥490 and No 40-Minute Crawl",
+   "status": "place",
+   "place": "kinkakuji",
+   "url": "https://japanbystation.com/discover/#/place/kinkakuji",
+   "place_name": "Kinkaku-ji (Golden Pavilion)",
+   "ready": true
+  },
+  "KINOSAKI": {
+   "guide": "kinosaki-onsen-from-osaka-winter-crab",
+   "title": "Kinosaki Onsen from Osaka in Winter: 2 h 44 by Kounotori, Six Open Baths and a Crab Lunch",
+   "status": "place",
+   "place": "kinosaki-onsen",
+   "url": "https://japanbystation.com/discover/#/place/kinosaki-onsen",
+   "place_name": "Kinosaki Onsen: six bathhouses and winter crab",
+   "ready": true
+  },
+  "KINTETSU": {
+   "guide": "nara-station-jr-or-kintetsu",
+   "title": "Nara Station: JR Nara or Kintetsu-Nara? Which Station and Exit for the Deer Park and Todaiji",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KISHIWADA": {
+   "guide": "kishiwada-half-day-from-namba",
+   "title": "Kishiwada From Namba: Worth Half a Day? Yes, 26 Minutes and ¥540 to a Castle Town",
+   "status": "place",
+   "place": "kishiwada-castle",
+   "url": "https://japanbystation.com/discover/#/place/kishiwada-castle",
+   "place_name": "Kishiwada Castle and Danjiri Kaikan",
+   "ready": true
+  },
+  "KITAHAMA": {
+   "guide": "kitahama-sunday-breakfast-by-the-river",
+   "title": "Kitahama on a Sunday: Breakfast by the River From 8:00, 1 Minute From the Station",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KITANO": {
+   "guide": "kobe-kitano-and-waterfront-in-one-day",
+   "title": "Kobe Kitano and the Waterfront in One Day: Yes, If Lunch Starts by Noon (Downhill All the Way, Back in Osaka in 25 Minutes)",
+   "status": "place",
+   "place": "kobe-kitano",
+   "url": "https://japanbystation.com/discover/#/place/kobe-kitano",
+   "place_name": "Kobe Kitano and the harbour",
+   "ready": true
+  },
+  "KITSUNE": {
+   "guide": "osaka-dishes-visitors-never-order",
+   "title": "Osaka Dishes Visitors Never Order: Kitsune Udon Was Born Here in 1893, and 5 More",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KIYOMIZU": {
+   "guide": "kiyomizu-dera-from-kyoto-station",
+   "title": "Kiyomizu-dera From Kyoto Station: Bus 206 for ¥230, Gates Open at 6:00, ¥500 Entry",
+   "status": "place",
+   "place": "kiyomizu-dera",
+   "url": "https://japanbystation.com/discover/#/place/kiyomizu-dera",
+   "place_name": "Kiyomizu-dera",
+   "ready": true
+  },
+  "KIYOSUMI": {
+   "guide": "kiyosumi-shirakawa-what-to-pay-for",
+   "title": "Kiyosumi-Shirakawa: Garden, MOT Museum or a Free Walk?",
+   "status": "place",
+   "place": "kiyosumi-garden",
+   "url": "https://japanbystation.com/discover/#/place/kiyosumi-garden",
+   "place_name": "Kiyosumi Gardens",
+   "ready": true
+  },
+  "KNIFE": {
+   "guide": "sakai-watch-knife-making",
+   "title": "Sakai: Can You Watch a Knife Being Made Without Booking?",
+   "status": "place",
+   "place": "sakai-crafts",
+   "url": "https://japanbystation.com/discover/#/place/sakai-crafts",
+   "place_name": "Sakai Traditional Crafts Museum (knives)",
+   "ready": true
+  },
+  "KOBEBEEF": {
+   "guide": "kobe-beef-8000-yen-lunch-or-dinner",
+   "title": "Kobe Beef for ¥8,000: Lunch or Dinner? Same Shop, 120 g at Lunch or 150 g at Dinner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KOEDO": {
+   "guide": "kawagoe-with-parents-which-station",
+   "title": "Kawagoe With Parents: Which Station? Hon-Kawagoe, Then a 4-Minute Bus",
+   "status": "place",
+   "place": "kawagoe",
+   "url": "https://japanbystation.com/discover/#/place/kawagoe",
+   "place_name": "Kawagoe Ichibangai",
+   "ready": true
+  },
+  "KOIBITO": {
+   "guide": "shiroi-koibito-park-winter-illumination-2026",
+   "title": "Shiroi Koibito Park in Winter: Free Lights 16:00–19:00, Factory ¥1,200 (Last Entry 16:30)",
+   "status": "place",
+   "place": "shiroi-koibito",
+   "url": "https://japanbystation.com/discover/#/place/shiroi-koibito",
+   "place_name": "Shiroi Koibito Park",
+   "ready": true
+  },
+  "KOKUSAI": {
+   "guide": "naha-airport-to-kokusai-dori-yui-rail",
+   "title": "Naha Airport to Kokusai-dori: 13 Minutes and ¥290 by Yui Rail (Get Off at Kenchomae or Makishi)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KOMYOJI": {
+   "guide": "komyo-ji-nagaokakyo-without-a-car",
+   "title": "Komyo-ji, Nagaokakyo Without a Car: Worth the Bus? Yes, ¥230 and Free Entry in Winter",
+   "status": "place",
+   "place": "komyo-ji",
+   "url": "https://japanbystation.com/discover/#/place/komyo-ji",
+   "place_name": "Komyo-ji, Nagaokakyo",
+   "ready": true
+  },
+  "KOYASAN": {
+   "guide": "koyasan-day-trip-or-temple-stay",
+   "title": "Koyasan Day Trip or Temple Stay? About 7 Hours Up Top, and What the Night Adds",
+   "status": "place",
+   "place": "koyasan",
+   "url": "https://japanbystation.com/discover/#/place/koyasan",
+   "place_name": "Koyasan (Okunoin and a temple night)",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "KUCHUTEIEN": {
+   "guide": "umeda-sky-building-from-osaka-station",
+   "title": "Umeda Sky Building from Osaka Station: 11 Steps, ¥2,000, Go at 16:30 for Sunset",
+   "status": "place",
+   "place": "umeda-sky",
+   "url": "https://japanbystation.com/discover/#/place/umeda-sky",
+   "place_name": "Umeda Sky Building (Kuchu Teien Observatory)",
+   "ready": true
+  },
+  "KUKO": {
+   "guide": "hakata-station-to-fukuoka-airport",
+   "title": "Hakata Station to Fukuoka Airport: 5 Minutes, ¥260 by Subway (Add 10 for International)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KURAMA": {
+   "guide": "kyoto-half-day-uji-fushimi-ohara-kurama",
+   "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (byodoin, sanzen-in, kurama-kibune)"
+  },
+  "KUROMON": {
+   "guide": "kuromon-market-osaka-worth-it",
+   "title": "Kuromon Market, Osaka: Worth It Before Noon, Monday to Saturday (4 Stops, From ¥900)",
+   "status": "place",
+   "place": "kuromon",
+   "url": "https://japanbystation.com/discover/#/place/kuromon",
+   "place_name": "Kuromon Market",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "KUROSHIO": {
+   "guide": "wakayama-castle-and-kuroshio-market-without-a-car",
+   "title": "Wakayama Castle and Kuroshio Market in One Day Without a Car: Market First, Castle by 14:45",
+   "status": "place",
+   "place": "wakayama-castle",
+   "url": "https://japanbystation.com/discover/#/place/wakayama-castle",
+   "place_name": "Wakayama Castle and Kuroshio Market tuna show",
+   "ready": true
+  },
+  "KUSATSU": {
+   "guide": "kusatsu-onsen-from-tokyo-bus-or-train",
+   "title": "Kusatsu Onsen from Tokyo in Winter: the ¥4,000 Bus, the 3-Hour Train, and Which Baths to Use",
+   "status": "place",
+   "place": "kusatsu-onsen",
+   "url": "https://japanbystation.com/discover/#/place/kusatsu-onsen",
+   "place_name": "Kusatsu Onsen: the Yubatake, yumomi and snow baths",
+   "ready": true
+  },
+  "KUSHIKATSU": {
+   "guide": "shinsekai-kushikatsu-where-to-eat",
+   "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143",
+   "status": "place",
+   "place": "tsutenkaku",
+   "url": "https://japanbystation.com/discover/#/place/tsutenkaku",
+   "place_name": "Tsutenkaku",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "KYOTO": {
+   "guide": "kyoto-where-to-stay-first-trip",
+   "title": "First Trip to Kyoto: Kyoto Station, Kawaramachi/Gion or Karasuma?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KYOTOBUS": {
+   "guide": "kyoto-bus-pass-which-ticket",
+   "title": "Kyoto Bus Pass 2026: ¥1,100 Day Pass Only Pays From the 5th Ride",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KYOTODAYS": {
+   "guide": "how-many-days-in-kyoto-winter",
+   "title": "How Many Days in Kyoto in Winter? Three, With Nara as a Day Trip",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KYOTOLIFT": {
+   "guide": "kyoto-station-step-free-lifts",
+   "title": "Kyoto Station With a Suitcase: Lifts to Every Platform, and the Shinkansen Shortcut",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "KYOTOSAKURA": {
+   "guide": "kyoto-cherry-blossom-spots-by-station",
+   "title": "Kyoto Cherry Blossom Spots by Station: 5 Places, the Stop, the Light-Up and the Early Plan (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (philosophers-path, keage-incline, heian-shrine-garden, maruyama-park-kyoto, hirano-shrine)"
+  },
+  "LANDING": {
+   "guide": "haneda-late-arrival-first-night",
+   "title": "Landing at Haneda at 11 p.m.: Book Central Tokyo or Sleep at the Airport?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LANES": {
+   "guide": "kagurazaka-lunch-main-street-or-lanes",
+   "title": "Kagurazaka Lunch: Main Street or Back Lanes?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LASTTRAIN": {
+   "guide": "tokyo-last-train-times-and-where-to-stay",
+   "title": "Last Trains in Tokyo: Asakusa Goes First at 23:51, Shinjuku Last at 00:41",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LAVENDER": {
+   "guide": "furano-lavender-biei-blue-pond-from-sapporo",
+   "title": "Furano Lavender and the Blue Pond in One Day from Sapporo",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (farm-tomita, hinode-park, lavender-east)"
+  },
+  "LIGHTSDRIVES": {
+   "guide": "osaka-winter-drives-cruise-ramen-lights",
+   "title": "3 Winter Drives from Osaka: a Lake Cruise, a Ramen Surprise, a Tunnel of Lights",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LIMOUSINE": {
+   "guide": "hiroshima-airport-to-city-limousine-bus",
+   "title": "Hiroshima Airport to Hiroshima Station: 45–50 Minutes, ¥1,500 by Limousine Bus",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LOCKER": {
+   "guide": "shinjuku-station-coin-lockers",
+   "title": "Coin Lockers at Shinjuku Station: Prices, Where the Big Ones Are, What If They're Full",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LUGGAGE": {
+   "guide": "tokyo-early-arrival-luggage",
+   "title": "Arriving in Tokyo at 8 a.m.: Who Will Take Your Suitcase Before Check-in?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "LUXURY": {
+   "guide": "hokkaido-luxury-hotels-winter",
+   "title": "Hokkaido Luxury Hotels for Winter: 5 Stays Worth the Splurge",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (windsor-toya, hilton-niseko, risonare-tomamu, akan-tsuruga)"
+  },
+  "MAIHAMA": {
+   "guide": "tokyo-disney-hotel-night-before-or-after",
+   "title": "Tokyo Disney: Book the Hotel Night Before or After Your Park Day?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: tokyo-disneyland)"
+  },
+  "MAKISHI": {
+   "guide": "makishi-public-market-mochiage-how-it-works",
+   "title": "Makishi Public Market: How the Upstairs Cook-Your-Fish System Works (Last Order 19:45)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MARUNOUCHI": {
+   "guide": "tokyo-winter-illuminations-2026",
+   "title": "Tokyo Winter Illuminations 2026: 5 Free Light-Ups, 1 Paid, and Which Ones Last Past Christmas",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (marunouchi-lights, midtown-lights, ao-no-dokutsu, dome-city-lights, jewellumination, spa-laqua)"
+  },
+  "MARUNOUCHIEXIT": {
+   "guide": "tokyo-station-which-exit",
+   "title": "Tokyo Station: Which Exit? Marunouchi for the Palace, Yaesu for the Shinkansen, 10 Minutes Apart",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MARUYAMA": {
+   "guide": "kyoto-cherry-blossom-spots-by-station",
+   "title": "Kyoto Cherry Blossom Spots by Station: 5 Places, the Stop, the Light-Up and the Early Plan (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (philosophers-path, keage-incline, heian-shrine-garden, maruyama-park-kyoto, hirano-shrine)"
+  },
+  "MATCHA": {
+   "guide": "uji-noon-start-byodoin-or-matcha-first",
+   "title": "Uji From Osaka at Noon: Byodoin First, Matcha Second (Here's Why)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MATSUMAE": {
+   "guide": "hokkaido-cherry-blossom-may-goryokaku-matsumae",
+   "title": "Hokkaido Cherry Blossom: Late April to May, Goryokaku, Matsumae's 10,000 Trees and Sapporo's Maruyama (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (goryokaku, matsumae-castle, maruyama-park)"
+  },
+  "MEGURO": {
+   "guide": "tokyo-cherry-blossom-spots-by-station",
+   "title": "Tokyo Cherry Blossom Spots by Station: 5 Places, the Exit, the Quiet Hour and the Crowd Trap (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (chidorigafuchi, meguro-river)"
+  },
+  "MEIEKI": {
+   "guide": "nagoya-station-which-exit",
+   "title": "Nagoya Station: Which Exit? Sakura-dori for the City, Taiko-dori for the Shinkansen Side",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MEIJI": {
+   "guide": "meiji-jingu-harajuku-hours-how-long",
+   "title": "Meiji Jingu: Free, Gates Shut at 16:00 in December, About 1 Hour From Harajuku Station",
+   "status": "place",
+   "place": "meiji-jingu",
+   "url": "https://japanbystation.com/discover/#/place/meiji-jingu",
+   "place_name": "Meiji Jingu",
+   "ready": true
+  },
+  "MENTAIKO": {
+   "guide": "food-near-hakata-station",
+   "title": "Food Near Hakata Station: 30 Places by Exit, From a 7am Croissant to Midnight Gyoza",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MIDOSUJI": {
+   "guide": "osaka-winter-lights-2026",
+   "title": "Osaka Winter Lights 2026: 4 Free Light-Ups, 1 Paid (¥2,000) and a One-Evening Route",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (castle-illuminage, midosuji-lights, nakanoshima-lights, namba-hikari-tabi, umekita-lights, osaka-science-museum)"
+  },
+  "MINAMOA": {
+   "guide": "hiroshima-station-which-exit",
+   "title": "Hiroshima Station Exit Map: Trams Leave From the 2F Since August 2025, Lockers ¥400–700",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MINOH": {
+   "guide": "minoh-falls-autumn-afternoon",
+   "title": "Minoh Falls in Autumn: Leave Osaka at 1, Back Before Dark?",
+   "status": "place",
+   "place": "minoh-falls",
+   "url": "https://japanbystation.com/discover/#/place/minoh-falls",
+   "place_name": "Minoh Falls",
+   "ready": true
+  },
+  "MITSUKOSHI": {
+   "guide": "tokyo-station-food-halls-daimaru-gransta-mitsukoshi",
+   "title": "Tokyo Station Food Halls: GranSta, Daimaru or Mitsukoshi Before the Shinkansen? GranSta From 5:30",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MIYAJIMA": {
+   "guide": "hiroshima-miyajima-one-day",
+   "title": "Hiroshima and Miyajima in One Day: Where to Base, Tram or Train, and the Tides",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MIZUHO": {
+   "guide": "shin-osaka-to-hakata-shinkansen",
+   "title": "Shin-Osaka to Hakata by Shinkansen: Nozomi or Mizuho 2 h 28, ¥14,750 Unreserved, or ¥13,600 if You Book 7 Days Ahead",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MOIWA": {
+   "guide": "mount-moiwa-ropeway-night-view",
+   "title": "Mount Moiwa Night View: ¥2,100 Return, Up by 16:00 in December, Last Ride Up 21:30",
+   "status": "place",
+   "place": "moiwa",
+   "url": "https://japanbystation.com/discover/#/place/moiwa",
+   "place_name": "Mt. Moiwa Ropeway",
+   "ready": true
+  },
+  "MOIWAYAMA": {
+   "guide": "mount-moiwa-ropeway-night-view",
+   "title": "Mount Moiwa Night View: ¥2,100 Return, Up by 16:00 in December, Last Ride Up 21:30",
+   "status": "place",
+   "place": "moiwa",
+   "url": "https://japanbystation.com/discover/#/place/moiwa",
+   "place_name": "Mt. Moiwa Ropeway",
+   "ready": true
+  },
+  "MONJA": {
+   "guide": "tsukishima-monjayaki-how-to-cook",
+   "title": "Monjayaki in Tsukishima: How to Cook It at Your Table, and 2 Shops (Since 1950, or Staff-Cooked)",
+   "status": "place",
+   "place": "monja-street",
+   "url": "https://japanbystation.com/discover/#/place/monja-street",
+   "place_name": "Tsukishima Monja Street",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "MORNING": {
+   "guide": "kiyosumi-shirakawa-base-7am-start",
+   "title": "Kiyosumi-Shirakawa as a Tokyo Base: Quiet Mornings, but Breakfast at Seven?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "MTFUJI": {
+   "guide": "mt-fuji-lake-kawaguchi-one-day-from-tokyo",
+   "title": "Mt Fuji and Lake Kawaguchi in One Day From Tokyo: Red Pagoda First, Then the Lake",
+   "status": "place",
+   "place": "chureito",
+   "url": "https://japanbystation.com/discover/#/place/chureito",
+   "place_name": "Chureito Pagoda and Lake Kawaguchi",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "NABANA": {
+   "guide": "nabana-no-sato-illumination-2026",
+   "title": "Nabana no Sato Illumination 2026: Dates, Tickets and the Day Trip from Nagoya or Osaka",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NADA": {
+   "guide": "nada-sake-two-breweries-after-lunch",
+   "title": "Nada Sake: Two Breweries After Lunch? Yes, If You're in Sumiyoshi by 14:30 (Not on a Tuesday)",
+   "status": "place",
+   "place": "nada-sake",
+   "url": "https://japanbystation.com/discover/#/place/nada-sake",
+   "place_name": "Nada sake brewery museums (Hakutsuru and Kiku-Masamune)",
+   "ready": true
+  },
+  "NAGAOKAKYO": {
+   "guide": "komyo-ji-nagaokakyo-without-a-car",
+   "title": "Komyo-ji, Nagaokakyo Without a Car: Worth the Bus? Yes, ¥230 and Free Entry in Winter",
+   "status": "place",
+   "place": "komyo-ji",
+   "url": "https://japanbystation.com/discover/#/place/komyo-ji",
+   "place_name": "Komyo-ji, Nagaokakyo",
+   "ready": true
+  },
+  "NAGASAKI": {
+   "guide": "hakata-to-nagasaki-relay-kamome",
+   "title": "Hakata Station to Nagasaki: 1 Hour 20 by Train, One Easy Change, ¥3,400 If You Book a Week Ahead",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAGOYA": {
+   "guide": "nagoya-worth-a-night-meieki-or-sakae",
+   "title": "Nagoya Between Tokyo and Osaka: Worth a Night? Yes, If You Book It as One Ticket",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAGOYAJO": {
+   "guide": "nagoya-castle-and-osu-half-day",
+   "title": "Nagoya Castle and Osu in Half a Day: ¥1,000 for the Castle, ¥660 in Subway Fares From Nagoya Station",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAGOYAXMAS": {
+   "guide": "nagoya-christmas-lights-2026",
+   "title": "Nagoya in December 2026: 7 Free or Cheap Christmas Lights, and a Market to 25 December",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAHA": {
+   "guide": "naha-where-to-stay-do-you-need-a-car",
+   "title": "Naha First Trip: Where to Stay and Do You Need a Car?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAKAJIMAPARK": {
+   "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+   "title": "Half a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (okurayama, historical-village, moerenuma)"
+  },
+  "NAKAZAKI": {
+   "guide": "nakazakicho-vs-umeda-hotel",
+   "title": "Nakazakicho vs Umeda: Would You Walk for ¥3,000 Less a Night?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAMBAFOOD": {
+   "guide": "namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
+   "title": "Takashimaya Osaka or Daimaru Shinsaibashi Food Hall? Takashimaya by Day, Daimaru Until 22:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAMBAKYOTO": {
+   "guide": "namba-station-to-kyoto-station",
+   "title": "Namba Station to Kyoto Station: 50 Minutes for ¥820, One Change at Umeda",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NAMBALOCKER": {
+   "guide": "namba-station-coin-lockers",
+   "title": "Coin Lockers at Namba Station: Where the Extra-Large Ones Are, Prices, and Plan B for Airport Cases",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NANKAI": {
+   "guide": "namba-station-which-namba",
+   "title": "Namba Station: Which Namba, Which Exit for Your Hotel",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: namba-yasaka)"
+  },
+  "NARA": {
+   "guide": "nara-day-trip-or-one-night",
+   "title": "Nara: Day Trip or One Night? Deer, Trains and a Quiet Evening",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NARAMACHI": {
+   "guide": "naramachi-at-4pm-still-worth-it",
+   "title": "Naramachi at 4 p.m.: Still Worth It? Yes, If Sake and Gangoji Come First (Both Stop at 16:30)",
+   "status": "place",
+   "place": "naramachi",
+   "url": "https://japanbystation.com/discover/#/place/naramachi",
+   "place_name": "Naramachi old merchant quarter (sake tasting and Gangoji)",
+   "ready": false,
+   "why": "page fails h"
+  },
+  "NARAPARK": {
+   "guide": "nara-park-from-umeda-or-namba",
+   "title": "Nara Park from Osaka: Namba Wins by About 20 Minutes (41 Min, ¥680 on Kintetsu)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NIFREL": {
+   "guide": "nifrel-two-hours",
+   "title": "Is NIFREL Worth a Two-Hour Trip?",
+   "status": "place",
+   "place": "nifrel",
+   "url": "https://japanbystation.com/discover/#/place/nifrel",
+   "place_name": "NIFREL",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "NIGHT": {
+   "guide": "osaka-night-owls",
+   "title": "Where to Stay in Osaka If You're Out Late",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: spa-world)"
+  },
+  "NIGHTWALKS": {
+   "guide": "tokyo-night-walks",
+   "title": "Tokyo After Dark: 4 Night Walks (With Maps)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NIJO": {
+   "guide": "nijo-castle-kyoto-hours-tickets",
+   "title": "Nijo Castle, Kyoto: ¥1,300 With the Palace, 1–1.5 Hours, Closed Tuesdays in Winter",
+   "status": "place",
+   "place": "nijo-castle",
+   "url": "https://japanbystation.com/discover/#/place/nijo-castle",
+   "place_name": "Nijo Castle",
+   "ready": true
+  },
+  "NIKKA": {
+   "guide": "yoichi-whisky-distillery-from-otaru",
+   "title": "Yoichi Whisky Distillery from Otaru: Free Tour, Winter Closure and Trains",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: nikka-yoichi)"
+  },
+  "NIKKO": {
+   "guide": "tokyo-one-extra-day-nikko-hakone-fuji-kamakura",
+   "title": "One Extra Day From Tokyo: Nikko, Hakone, Mount Fuji or Kamakura?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NINGLE": {
+   "guide": "furano-in-winter-from-sapporo",
+   "title": "Furano in Winter from Sapporo: Winery, Cheese Factory and Ningle Terrace at Dusk",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ningle-terrace, furano-cheese)"
+  },
+  "NINGYOYAKI": {
+   "guide": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
+   "title": "Tokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and Anmitsu",
+   "status": "place",
+   "place": "ningyocho-sweets",
+   "url": "https://japanbystation.com/discover/#/place/ningyocho-sweets",
+   "place_name": "Ningyocho sweets walk",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "NIPPOMBASHI": {
+   "guide": "kuromon-market-osaka-worth-it",
+   "title": "Kuromon Market, Osaka: Worth It Before Noon, Monday to Saturday (4 Stops, From ¥900)",
+   "status": "place",
+   "place": "kuromon",
+   "url": "https://japanbystation.com/discover/#/place/kuromon",
+   "place_name": "Kuromon Market",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "NIPPORI": {
+   "guide": "last-night-shinjuku-or-nippori",
+   "title": "Last Night in Tokyo: Move from Shinjuku to Nippori Before a Narita Flight?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NISEKO": {
+   "guide": "niseko-first-ski-trip-from-new-chitose",
+   "title": "Niseko First Ski Trip: the Airport Bus, the All Mountain Pass and Night Skiing",
+   "status": "place",
+   "place": "niseko-united",
+   "url": "https://japanbystation.com/discover/#/place/niseko-united",
+   "place_name": "Niseko United (four ski areas)",
+   "ready": true
+  },
+  "NISEKOHOTEL": {
+   "guide": "park-hyatt-niseko-hanazono-ski-stay",
+   "title": "Park Hyatt Niseko Hanazono for a Ski Trip: Rooms, Ski Valet and What to Book",
+   "status": "place",
+   "place": "park-hyatt-niseko",
+   "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
+   "place_name": "Park Hyatt Niseko Hanazono",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "NISEKOTOURS": {
+   "guide": "niseko-winter-tours-and-transfers-to-book",
+   "title": "Niseko This Winter: 4 Things Worth Booking, From the Airport Bus to a Snowshoe Walk",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: niseko-snowshoe)"
+  },
+  "NISHIKI": {
+   "guide": "nishiki-market-kyoto-hours-what-to-eat",
+   "title": "Nishiki Market, Kyoto: Go at 10am, Eat at the Counter (5 Stalls Worth It)",
+   "status": "place",
+   "place": "nishiki-market",
+   "url": "https://japanbystation.com/discover/#/place/nishiki-market",
+   "place_name": "Nishiki Market",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "NOBORIBETSU": {
+   "guide": "noboribetsu-onsen-from-sapporo-day-trip-or-night",
+   "title": "Noboribetsu Onsen From Sapporo: Day Trip by Train (¥10,680) or One Night by Bus",
+   "status": "place",
+   "place": "noboribetsu-onsen",
+   "url": "https://japanbystation.com/discover/#/place/noboribetsu-onsen",
+   "place_name": "Noboribetsu Onsen town",
+   "ready": true
+  },
+  "NOCAR": {
+   "guide": "hokkaido-without-a-car-in-winter",
+   "title": "Hokkaido Without a Car in Winter: Train, Highway Bus or Day Tour",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NODA": {
+   "guide": "noda-osaka-base-for-umeda",
+   "title": "Noda as a Base for Umeda? 4 Minutes Out, but Umeda Was Cheaper on Our Dates",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NODRIVING": {
+   "guide": "hokkaido-without-a-car-in-winter",
+   "title": "Hokkaido Without a Car in Winter: Train, Highway Bus or Day Tour",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NOEL": {
+   "guide": "osaka-christmas-food-2026",
+   "title": "Christmas Food in Osaka 2026: Umeda and Namba Cake Deadlines, Market Food and a No-Booking Christmas Eve",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "NOODLES": {
+   "guide": "cup-noodles-museum-ikeda",
+   "title": "Cup Noodles Museum Ikeda: Design a Cup, Make Noodles, or Just Explore?",
+   "status": "place",
+   "place": "cup-noodles",
+   "url": "https://japanbystation.com/discover/#/place/cup-noodles",
+   "place_name": "Cup Noodles Museum Osaka Ikeda",
+   "ready": true
+  },
+  "NOZOMI": {
+   "guide": "hiroshima-day-trip-from-osaka-or-kyoto",
+   "title": "Hiroshima Day Trip From Osaka or Kyoto: 1 h 21 by Nozomi, and the Cheapest Ticket for Your Day",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OBANZAI": {
+   "guide": "kyoto-local-food-obanzai-nishin-soba",
+   "title": "What Kyoto People Eat: Nishin Soba From ¥1,300, Saba-Zushi, Yudofu and Obanzai, the Classic and the Local Pick",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ODAIBA": {
+   "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
+   "title": "Half a Day Free in Tokyo? Kamakura, Yokohama, Kawagoe or Odaiba",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: rainbow-bridge-walk)"
+  },
+  "ODORIBEER": {
+   "guide": "sapporo-odori-beer-garden-summer",
+   "title": "Sapporo's Summer Beer Garden in Odori Park: Which Block, What It Costs, When to Go",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OGURA": {
+   "guide": "nagoya-station-breakfast-morning-service",
+   "title": "Breakfast Near Nagoya Station: Morning Service From 6:30, Toast Free With Your Coffee",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OHARA": {
+   "guide": "kyoto-half-day-uji-fushimi-ohara-kurama",
+   "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (byodoin, sanzen-in, kurama-kibune)"
+  },
+  "OKINAWA": {
+   "guide": "naha-where-to-stay-do-you-need-a-car",
+   "title": "Naha First Trip: Where to Stay and Do You Need a Car?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OKOCHI": {
+   "guide": "arashiyama-without-the-crowds",
+   "title": "Arashiyama Without the Crowds: Bamboo Before 8:30, Then Head North, Not to the River",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tenryuji, okochi-sanso, shigetsu)"
+  },
+  "OKURAYAMA": {
+   "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+   "title": "Half a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (okurayama, historical-village, moerenuma)"
+  },
+  "OMICHO": {
+   "guide": "kanazawa-local-food-hanton-curry-oden",
+   "title": "What to Eat in Kanazawa: Hanton Rice From ¥1,350, Black Curry, Crab-Shell Oden and a 7 a.m. Seafood Bowl",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OMIHACHIMAN": {
+   "guide": "omihachiman-canal-boat-half-day",
+   "title": "Omihachiman in Half a Day: Which Canal Boat? The 30-Minute Hachiman-bori Ride, ¥1,500",
+   "status": "place",
+   "place": "omihachiman-boat",
+   "url": "https://japanbystation.com/discover/#/place/omihachiman-boat",
+   "place_name": "Omihachiman canal boat (Hachiman-bori)",
+   "ready": true
+  },
+  "OMIYAGE": {
+   "guide": "kyoto-station-depachika-gifts",
+   "title": "Kyoto Station Food Halls: The Classic Gift vs What Kyoto Buys",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ONSEN": {
+   "guide": "hakone-private-onsen-which-booking",
+   "title": "Hakone 'Private Onsen': Which Booking Actually Gets You One?",
+   "status": "place",
+   "place": "hakone-yuryo",
+   "url": "https://japanbystation.com/discover/#/place/hakone-yuryo",
+   "place_name": "Hakone Yuryo (day onsen with private open-air baths)",
+   "ready": true
+  },
+  "OSAKA": {
+   "guide": "osaka-where-to-stay",
+   "title": "Where to stay in Osaka: Namba, Umeda or Tennoji?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OSAKACOAT": {
+   "guide": "osaka-winter-what-to-wear",
+   "title": "What to Wear in Osaka in Winter: December, January and February",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OSAKADAYS": {
+   "guide": "how-many-days-in-osaka-winter",
+   "title": "How Many Days in Osaka in Winter? Four, With Kyoto and Nara as Day Trips",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OSAKAFEBRUARY": {
+   "guide": "osaka-in-february-2027",
+   "title": "Osaka in February 2027: Plum Blossom Dates, Weather, and the Days to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: osaka-castle-plum)"
+  },
+  "OSAKAJANUARY": {
+   "guide": "osaka-in-january-2027",
+   "title": "Osaka in January 2027: What's Open, Toka Ebisu on 9–11 January, and the Dates to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: toka-ebisu)"
+  },
+  "OSAKAJO": {
+   "guide": "osaka-castle-inside-or-just-the-park",
+   "title": "Osaka Castle: Go Inside or Just the Park? ¥1,200 for an 8-Floor Museum, a 50 m View and Toyotomi's Buried Walls",
+   "status": "place",
+   "place": "osaka-castle",
+   "url": "https://japanbystation.com/discover/#/place/osaka-castle",
+   "place_name": "Osaka Castle",
+   "ready": false,
+   "why": "the page's guide text is not taken from this guide, check that it answers the guide's question"
+  },
+  "OSAKANEWYEAR": {
+   "guide": "new-year-in-osaka-2026-2027",
+   "title": "New Year in Osaka 2026–27: The Subway Stops at Midnight, the Loop Line Runs to 3am",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tenmangu, sumiyoshi)"
+  },
+  "OSAKAPLUM": {
+   "guide": "osaka-in-february-2027",
+   "title": "Osaka in February 2027: Plum Blossom Dates, Weather, and the Days to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: osaka-castle-plum)"
+  },
+  "OSAKASAKURA": {
+   "guide": "osaka-cherry-blossom-spots-by-station",
+   "title": "Osaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)",
+   "status": "place",
+   "place": "mint-sakura",
+   "url": "https://japanbystation.com/discover/#/place/mint-sakura",
+   "place_name": "Japan Mint cherry lane (Sakura no Torinuke)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "OSAKATRIPS": {
+   "guide": "osaka-kyoto-winter-day-trips-to-book",
+   "title": "Osaka & Kyoto Winter Day Trips Worth Booking: Boathouses on the Sea, a Crab Lunch, a Castle and a Hot Spring",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OSAKAWEATHER": {
+   "guide": "osaka-winter-what-to-wear",
+   "title": "What to Wear in Osaka in Winter: December, January and February",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OSAKAWINTER": {
+   "guide": "osaka-winter-unique-things-to-book",
+   "title": "Osaka This Winter: 4 Unique Things to Book (Sumo, Snow, Food, Mochi)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (sumo-show, osaka-food-tour)"
+  },
+  "OSU": {
+   "guide": "nagoya-castle-and-osu-half-day",
+   "title": "Nagoya Castle and Osu in Half a Day: ¥1,000 for the Castle, ¥660 in Subway Fares From Nagoya Station",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OTARUAQUARIUM": {
+   "guide": "otaru-aquarium-in-winter-with-kids",
+   "title": "Otaru Aquarium in Winter with Kids: Penguin Walk Times, Prices and the Bus from Otaru Station",
+   "status": "place",
+   "place": "otaru-aquarium",
+   "url": "https://japanbystation.com/discover/#/place/otaru-aquarium",
+   "place_name": "Otaru Aquarium",
+   "ready": true
+  },
+  "OTEMON": {
+   "guide": "osaka-castle-which-side-to-stay",
+   "title": "Osaka Castle: Which Side to Stay? Even the Closest Hotel Is 15 Minutes From the Keep, So Pick by Route and Train",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "OTSU": {
+   "guide": "lake-biwa-which-station-for-the-water",
+   "title": "Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on Foot",
+   "status": "place",
+   "place": "michigan-cruise",
+   "url": "https://japanbystation.com/discover/#/place/michigan-cruise",
+   "place_name": "Michigan paddle steamer on Lake Biwa (Otsu)",
+   "ready": true
+  },
+  "PARKHYATT": {
+   "guide": "park-hyatt-niseko-hanazono-ski-stay",
+   "title": "Park Hyatt Niseko Hanazono for a Ski Trip: Rooms, Ski Valet and What to Book",
+   "status": "place",
+   "place": "park-hyatt-niseko",
+   "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
+   "place_name": "Park Hyatt Niseko Hanazono",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "PEACE": {
+   "guide": "hiroshima-peace-memorial-museum-how-long",
+   "title": "Hiroshima Peace Memorial Museum: ¥200, Plan 90 Minutes, Book Only the Early and Late Slots",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "PENGUIN": {
+   "guide": "asahiyama-zoo-in-winter-from-sapporo",
+   "title": "Asahiyama Zoo in Winter from Sapporo: Penguin Walk Times, Hours and the Bus",
+   "status": "place",
+   "place": "asahiyama-zoo",
+   "url": "https://japanbystation.com/discover/#/place/asahiyama-zoo",
+   "place_name": "Asahiyama Zoo",
+   "ready": true
+  },
+  "PENGUINS": {
+   "guide": "asahiyama-zoo-in-winter-from-sapporo",
+   "title": "Asahiyama Zoo in Winter from Sapporo: Penguin Walk Times, Hours and the Bus",
+   "status": "place",
+   "place": "asahiyama-zoo",
+   "url": "https://japanbystation.com/discover/#/place/asahiyama-zoo",
+   "place_name": "Asahiyama Zoo",
+   "ready": true
+  },
+  "PHILOSOPHER": {
+   "guide": "ginkakuji-philosophers-path-winter",
+   "title": "Ginkaku-ji and the Philosopher's Path: Now ¥1,000, Open 9:00–16:30 in Winter, Walk It North From Nanzen-ji",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ginkakuji, nanzenji)"
+  },
+  "PLAN": {
+   "guide": "hokkaido-winter",
+   "title": "Free Hokkaido Winter Trip Planner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "PLANEORTRAIN": {
+   "guide": "tokyo-to-sapporo-plane-or-train",
+   "title": "Tokyo to Sapporo: Plane or Bullet Train?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "PLANES": {
+   "guide": "itami-sky-park-without-a-car",
+   "title": "Itami Sky Park: Can You Watch Planes Without a Car?",
+   "status": "place",
+   "place": "itami-sky-park",
+   "url": "https://japanbystation.com/discover/#/place/itami-sky-park",
+   "place_name": "Itami Sky Park",
+   "ready": true
+  },
+  "PLANETS": {
+   "guide": "teamlab-planets-or-borderless",
+   "title": "teamLab Planets or Borderless? Planets for Water and Wow (¥3,800), Borderless for Wandering (¥3,400)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (teamlab-planets, teamlab-borderless)"
+  },
+  "PLANNER": {
+   "guide": "hokkaido-winter",
+   "title": "Free Hokkaido Winter Trip Planner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "PLUM": {
+   "guide": "tokyo-in-february-2027",
+   "title": "Tokyo in February 2027: Weather, Snow Odds, Plum Blossom Dates and the Days to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (hanegi-plum, mukojima-hyakkaen)"
+  },
+  "PRIVACY": {
+   "guide": "namba-5000-yen-private-room",
+   "title": "Can ¥5,000 Buy a Private Room Near Namba?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "QUIET": {
+   "guide": "shibuya-nightlife-quiet-room",
+   "title": "Shibuya Nightlife and a Quiet Room: Is It Worth Paying More?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "QUIETSAKURA": {
+   "guide": "cherry-blossom-japan-quiet-spots-no-crowds",
+   "title": "Cherry Blossoms Without the Crowds: 6 Quieter Spots in Tokyo, Kyoto and Osaka, Each Rated 'Not Crowded' on Weekdays (2027 Plan)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "RAILPASSJAPAN": {
+   "guide": "japan-rail-pass-when-it-pays",
+   "title": "Japan Rail Pass: When ¥50,000 Pays Off (and When to Skip It)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "RAPID": {
+   "guide": "shin-osaka-to-kyoto-station",
+   "title": "Shin-Osaka to Kyoto Station: 24 Minutes for ¥580, or 13 Minutes for ¥1,450",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "RENTALCAR": {
+   "guide": "hokkaido-rental-car-in-winter",
+   "title": "Renting a Car in Hokkaido in Winter: Permit, Winter Tyres and the Expressway Pass",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "RINKU": {
+   "guide": "kansai-airport-8am-flight-where-to-sleep",
+   "title": "8 a.m. Flight From Kansai Airport: Where to Sleep? Rinku Town Buys 30 Minutes More Sleep Than Namba, for No Extra Money",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "RIVER": {
+   "guide": "asakusa-across-the-river",
+   "title": "Asakusa: Should You Book Across the River in Azumabashi or Honjo?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "ROKKO": {
+   "guide": "mount-rokko-night-view-back-to-osaka",
+   "title": "Mount Rokko Night View: Can You Get Back to Osaka? Yes, Last Cable 21:10 (Last Bus 18:35 on Weekdays)",
+   "status": "place",
+   "place": "rokko-night-view",
+   "url": "https://japanbystation.com/discover/#/place/rokko-night-view",
+   "place_name": "Mount Rokko night view (Rokko Garden Terrace)",
+   "ready": true
+  },
+  "ROPEWAY": {
+   "guide": "gora-to-lake-ashi-bus-or-ropeway",
+   "title": "Gora to Lake Ashi: Bus or Ropeway?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (owakudani, lake-ashi)"
+  },
+  "RYUHYO": {
+   "guide": "abashiri-drift-ice-cruise-aurora",
+   "title": "Abashiri Drift Ice Cruise 2027: ¥7,000, 1 Hour, Best Mid-February to Early March",
+   "status": "place",
+   "place": "abashiri-aurora",
+   "url": "https://japanbystation.com/discover/#/place/abashiri-aurora",
+   "place_name": "Aurora Drift Ice Cruise",
+   "ready": true
+  },
+  "SABAZUSHI": {
+   "guide": "kyoto-local-food-obanzai-nishin-soba",
+   "title": "What Kyoto People Eat: Nishin Soba From ¥1,300, Saba-Zushi, Yudofu and Obanzai, the Classic and the Local Pick",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAGANO": {
+   "guide": "kyoto-station-to-arashiyama",
+   "title": "Kyoto Station to Arashiyama: 11 Minutes by JR, or the Slower Way That Drops You at Tenryu-ji",
+   "status": "place",
+   "place": "arashiyama-bamboo",
+   "url": "https://japanbystation.com/discover/#/place/arashiyama-bamboo",
+   "place_name": "Arashiyama Bamboo Grove",
+   "ready": true
+  },
+  "SAKAE": {
+   "guide": "nagoya-worth-a-night-meieki-or-sakae",
+   "title": "Nagoya Between Tokyo and Osaka: Worth a Night? Yes, If You Book It as One Ticket",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAKE": {
+   "guide": "fushimi-inari-and-sake-district-which-order",
+   "title": "Fushimi Inari and the Sake District: Which Order? Shrine First Before 11, Sake First After",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: gekkeikan)"
+  },
+  "SAKURA": {
+   "guide": "shin-osaka-to-hiroshima-shinkansen",
+   "title": "Shin-Osaka to Hiroshima by Shinkansen: Nozomi 1 h 25, or the Sakura for ¥530 Less and a Wider Seat",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAKURA2027": {
+   "guide": "japan-cherry-blossom-2027-when-and-where",
+   "title": "Japan Cherry Blossom 2027: When and Where (2026 Full Bloom: Tokyo 28 Mar, Kyoto 30 Mar, Osaka 3 Apr)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAKURABASHI": {
+   "guide": "osaka-station-coin-lockers",
+   "title": "Coin Lockers at Osaka Station: Prices, the Quieter Side, and What to Do When They're Full",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SANYO": {
+   "guide": "hakata-to-hiroshima-shinkansen-or-bus",
+   "title": "Hakata to Hiroshima: 62 Minutes by Nozomi, ¥8,570 Unreserved, or ¥6,810 Each for Two by Kodama",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAPICA": {
+   "guide": "suica-in-hokkaido-where-it-works",
+   "title": "Suica in Hokkaido: Yes in Sapporo and Hakodate, No to Furano or Niseko",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAPPORO": {
+   "guide": "sapporo-where-to-stay-first-trip",
+   "title": "First Trip to Sapporo: Sapporo Station, Odori or Susukino?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: nijo-market)"
+  },
+  "SAPPOROBEER": {
+   "guide": "sapporo-beer-museum-and-beer-garden",
+   "title": "Sapporo Beer Museum: ¥1,000 Entry Since July 2026, Tour ¥2,000 With 2 Beers",
+   "status": "place",
+   "place": "beer-museum",
+   "url": "https://japanbystation.com/discover/#/place/beer-museum",
+   "place_name": "Sapporo Beer Museum",
+   "ready": true
+  },
+  "SAPPOROHALFDAY": {
+   "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+   "title": "Half a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (okurayama, historical-village, moerenuma)"
+  },
+  "SAPPOROLIFT": {
+   "guide": "sapporo-station-step-free-lifts",
+   "title": "Sapporo Station With a Suitcase: Lifts to Every Platform, West Gate for Taxis",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAPPOROLOCKER": {
+   "guide": "sapporo-station-coin-lockers",
+   "title": "Coin Lockers at Sapporo Station: Prices, Where They Are, and Plan B When They're Full",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAPPORONIGHT": {
+   "guide": "sapporo-winter-evenings-to-book",
+   "title": "Sapporo Winter Evenings to Book: Mt Moiwa's Night View, the Beer Garden Lamb Feast, a Susukino Food Night and a Jozankei Onsen Afternoon",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: susukino-food-night)"
+  },
+  "SAPPOROSNOW": {
+   "guide": "sapporo-winter-activities-to-book",
+   "title": "Sapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at Kiroro",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ishikari-snowshoe, kiroro)"
+  },
+  "SAPPOROSUMMER": {
+   "guide": "sapporo-odori-beer-garden-summer",
+   "title": "Sapporo's Summer Beer Garden in Odori Park: Which Block, What It Costs, When to Go",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SAPPOROWINTER": {
+   "guide": "sapporo-winter-day-trips-to-book",
+   "title": "Sapporo This Winter: 3 Day Trips Worth Booking (Plus One Free Night Out)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (bibai-snow-park, showa-shinzan)"
+  },
+  "SAPPOROWINTERTIPS": {
+   "guide": "sapporo-winter-things-i-wish-i-knew",
+   "title": "Sapporo in Winter: 7 Things I Wish I'd Known Before My First Trip",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SCRAMBLE": {
+   "guide": "shibuya-crossing-view",
+   "title": "Shibuya Crossing: Is It Worth Paying to See It From Above?",
+   "status": "place",
+   "place": "shibuya-crossing",
+   "url": "https://japanbystation.com/discover/#/place/shibuya-crossing",
+   "place_name": "Shibuya Crossing",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "SEIDEN": {
+   "guide": "shuri-castle-2026-seiden-reopened",
+   "title": "Shuri Castle 2026: the Main Hall Is Open Again. Book the Interior, ¥1,000",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SENBEI": {
+   "guide": "nara-deer-rules-crackers-bowing",
+   "title": "Nara Deer Rules: ¥200 Crackers Only, Why They Bow, and How 110 People Got Hurt in 9 Months",
+   "status": "place",
+   "place": "nara-deer",
+   "url": "https://japanbystation.com/discover/#/place/nara-deer",
+   "place_name": "Nara Park deer (and the winter deer call)",
+   "ready": true
+  },
+  "SENSOJI": {
+   "guide": "sensoji-morning-or-evening",
+   "title": "Senso-ji Before Breakfast or After Dinner?",
+   "status": "place",
+   "place": "sensoji",
+   "url": "https://japanbystation.com/discover/#/place/sensoji",
+   "place_name": "Senso-ji",
+   "ready": true
+  },
+  "SETTSUKYO": {
+   "guide": "settsukyo-half-day-from-osaka",
+   "title": "Settsukyo Gorge From Osaka: Worth Half a Day? Yes, 35 Minutes and ¥510 Each Way",
+   "status": "place",
+   "place": "settsukyo",
+   "url": "https://japanbystation.com/discover/#/place/settsukyo",
+   "place_name": "Settsukyo valley",
+   "ready": true
+  },
+  "SHIBUYA": {
+   "guide": "shibuya-quiet-base-yoyogi",
+   "title": "Would You Stay Outside Shibuya for a Quieter Morning?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHIBUYAEXIT": {
+   "guide": "shibuya-station-which-exit",
+   "title": "Shibuya Station: Which Exit? Hachiko for the Crossing, Central for SHIBUYA SKY, New South for Sakura Stage",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHIBUYALOCKER": {
+   "guide": "shibuya-station-luggage-storage",
+   "title": "Shibuya Station Luggage Storage: 36 Extra-Large Lockers From ¥900, and Where to Leave a Case for Shibuya Sky",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHIBUYASKY": {
+   "guide": "shibuya-sky-tickets-sunset",
+   "title": "Shibuya Sky Tickets: ¥2,700 Before 3 pm, ¥3,400 After, and How to Get Sunset",
+   "status": "place",
+   "place": "shibuya-sky",
+   "url": "https://japanbystation.com/discover/#/place/shibuya-sky",
+   "place_name": "Shibuya Sky",
+   "ready": true
+  },
+  "SHIKOTSU": {
+   "guide": "lake-shikotsu-ice-festival-2027",
+   "title": "Lake Shikotsu Ice Festival 2027: ¥1,000 on Weekdays, ¥3,000 at Weekends (30 Jan–23 Feb)",
+   "status": "place",
+   "place": "shikotsu-ice",
+   "url": "https://japanbystation.com/discover/#/place/shikotsu-ice",
+   "place_name": "Lake Shikotsu Ice Festival",
+   "ready": true
+  },
+  "SHINJUKU": {
+   "guide": "shinjuku-which-station",
+   "title": "\"Shinjuku\" on the Booking: Which Station Will You Actually Use?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINJUKUEXIT": {
+   "guide": "shinjuku-station-which-exit",
+   "title": "Shinjuku Station: Which Exit? New South for Buses and the N'EX, East for Kabukicho, West for the Skyscrapers",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINKANSEN": {
+   "guide": "shin-osaka-station-food-and-lockers",
+   "title": "Shin-Osaka Station: 30 Places to Eat and Where to Leave Your Bags",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINNAMBA": {
+   "guide": "shin-osaka-to-namba-station",
+   "title": "Shin-Osaka to Namba Station: 16 Minutes, ¥290, No Change on the Midosuji Line",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINOSAKA": {
+   "guide": "shin-osaka-vs-osaka-station",
+   "title": "Shin-Osaka vs Osaka Station: Which One, and Where to Stay",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINOSAKAEXIT": {
+   "guide": "shin-osaka-station-which-exit",
+   "title": "Shin-Osaka Station: Which Exit? Central Gate for the Subway (183 m), the Transfer Gate for JR",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINSAIBASHI": {
+   "guide": "shinsaibashi-15000-yen-room-two-suitcases",
+   "title": "Shinsaibashi Room for Two Suitcases at ¥15,000? Aim for 19 m², and Pick the Double",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHINSEKAI": {
+   "guide": "shinsekai-kushikatsu-where-to-eat",
+   "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143",
+   "status": "place",
+   "place": "tsutenkaku",
+   "url": "https://japanbystation.com/discover/#/place/tsutenkaku",
+   "place_name": "Tsutenkaku",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "SHIRAKAWAGO": {
+   "guide": "shirakawa-go-light-up-2027",
+   "title": "Shirakawa-go in Winter: One-Day Trip, Buses and the 4 Light-Up Evenings",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHOP": {
+   "guide": "branded-luxury",
+   "title": "Japan Shopping Guide",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHOPALL": {
+   "guide": "shopping-guide",
+   "title": "Japan Shopping Guides",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHOPPING": {
+   "guide": "branded-luxury",
+   "title": "Japan Shopping Guide",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHOPPINGGUIDE": {
+   "guide": "branded-luxury",
+   "title": "Japan Shopping Guide",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHORTCAKE": {
+   "guide": "tokyo-christmas-cake-2026",
+   "title": "Tokyo Christmas Cake 2026: Department-Store Deadlines, Standout Cakes and No-Booking Options",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SHUKUBO": {
+   "guide": "koyasan-day-trip-or-temple-stay",
+   "title": "Koyasan Day Trip or Temple Stay? About 7 Hours Up Top, and What the Night Adds",
+   "status": "place",
+   "place": "koyasan",
+   "url": "https://japanbystation.com/discover/#/place/koyasan",
+   "place_name": "Koyasan (Okunoin and a temple night)",
+   "ready": false,
+   "why": "page fails c"
+  },
+  "SHURI": {
+   "guide": "shuri-castle-2026-seiden-reopened",
+   "title": "Shuri Castle 2026: the Main Hall Is Open Again. Book the Interior, ¥1,000",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SKI": {
+   "guide": "sapporo-teine-ski-snowboard-or-sled",
+   "title": "Sapporo Teine for a First Snow Day: Ski, Snowboard or Sled",
+   "status": "place",
+   "place": "teine",
+   "url": "https://japanbystation.com/discover/#/place/teine",
+   "place_name": "Sapporo Teine (Olympia)",
+   "ready": true
+  },
+  "SKIJUMP": {
+   "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+   "title": "Half a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City Skiing",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (okurayama, historical-village, moerenuma)"
+  },
+  "SKYTREE": {
+   "guide": "tokyo-skytree-or-tokyo-tower",
+   "title": "Tokyo Skytree or Tokyo Tower? Highest View From ¥1,800, or the Classic From ¥1,500 Until 23:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (skytree, tokyo-tower)"
+  },
+  "SLED": {
+   "guide": "sapporo-teine-ski-snowboard-or-sled",
+   "title": "Sapporo Teine for a First Snow Day: Ski, Snowboard or Sled",
+   "status": "place",
+   "place": "teine",
+   "url": "https://japanbystation.com/discover/#/place/teine",
+   "place_name": "Sapporo Teine (Olympia)",
+   "ready": true
+  },
+  "SLURP": {
+   "guide": "food-near-shinjuku-station",
+   "title": "Food Near Shinjuku Station: 30 Places by Exit, From 6:20 Soba to Udon Until 8am",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SMELT": {
+   "guide": "ice-fishing-near-sapporo-wakasagi",
+   "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
+   "status": "place",
+   "place": "wakasagi-barato",
+   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
+   "place_name": "Wakasagi ice fishing (Barato River)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "SNOWBOARD": {
+   "guide": "sapporo-teine-ski-snowboard-or-sled",
+   "title": "Sapporo Teine for a First Snow Day: Ski, Snowboard or Sled",
+   "status": "place",
+   "place": "teine",
+   "url": "https://japanbystation.com/discover/#/place/teine",
+   "place_name": "Sapporo Teine (Olympia)",
+   "ready": true
+  },
+  "SNOWFESTIVAL": {
+   "guide": "sapporo-snow-festival-2027",
+   "title": "Sapporo Snow Festival 2027: 4–11 Feb, Free, Lit Until 22:00 (Susukino 23:00)",
+   "status": "place",
+   "place": "snow-festival",
+   "url": "https://japanbystation.com/discover/#/place/snow-festival",
+   "place_name": "Sapporo Snow Festival",
+   "ready": true
+  },
+  "SNOWLIGHT": {
+   "guide": "otaru-snow-light-path-2027",
+   "title": "Otaru Snow Light Path 2027: 6–13 February, Free, Candles From 17:00",
+   "status": "place",
+   "place": "otaru-snow-light",
+   "url": "https://japanbystation.com/discover/#/place/otaru-snow-light",
+   "place_name": "Otaru Snow Light Path",
+   "ready": true
+  },
+  "SNOWMOBILE": {
+   "guide": "sapporo-snow-fun-without-skiing",
+   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (dome-snow, takino, snowmobile-land)"
+  },
+  "SNOWMONKEY": {
+   "guide": "jigokudani-snow-monkeys-from-tokyo",
+   "title": "Snow Monkeys From Tokyo: Shinkansen + Express Bus, About 3 Hours (¥6,800 Bus Pass)",
+   "status": "place",
+   "place": "snow-monkeys",
+   "url": "https://japanbystation.com/discover/#/place/snow-monkeys",
+   "place_name": "Jigokudani Snow Monkey Park",
+   "ready": true
+  },
+  "SNOWPARK": {
+   "guide": "sapporo-snow-fun-without-skiing",
+   "title": "Sapporo Snow Fun Without Skiing: Snow Park in the City, Snowmobiles and Free Tube Slides",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (dome-snow, takino, snowmobile-land)"
+  },
+  "SNOWSHOE": {
+   "guide": "sapporo-winter-activities-to-book",
+   "title": "Sapporo Winter Activities to Book: Snowmobiles, a Snowshoe Walk on the Coast, Ice Fishing and a Powder Day at Kiroro",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ishikari-snowshoe, kiroro)"
+  },
+  "SNOWTOKYO": {
+   "guide": "tokyo-snow-day-trips-to-book",
+   "title": "Ski and Snow Day Trips from Tokyo to Book: Karuizawa by Bullet Train, Sledding Under Mt Fuji, and GALA Yuzawa When the Snow Comes",
+   "status": "place",
+   "place": "karuizawa-prince-snow",
+   "url": "https://japanbystation.com/discover/#/place/karuizawa-prince-snow",
+   "place_name": "Karuizawa Prince ski slopes (bullet train + 10-min walk)",
+   "ready": true
+  },
+  "SNOWTREE": {
+   "guide": "biei-blue-pond-winter-from-sapporo",
+   "title": "Biei Blue Pond in Winter from Sapporo: Night Lights, the Last Bus, and Tours",
+   "status": "place",
+   "place": "blue-pond",
+   "url": "https://japanbystation.com/discover/#/place/blue-pond",
+   "place_name": "Biei Blue Pond",
+   "ready": true
+  },
+  "SOKI": {
+   "guide": "okinawa-food-beyond-taco-rice",
+   "title": "Okinawa Food Beyond Taco Rice: Okinawa Soba vs Soki Soba, Jushi, Champuru and Sata Andagi in Naha",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SONIC": {
+   "guide": "hakata-to-beppu-sonic-or-bus",
+   "title": "Hakata to Beppu: About 2 Hours on the Sonic, ¥2,950 Online or ¥6,910 at the Station, and When the Bus Is Smarter",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SOUNKYO": {
+   "guide": "sounkyo-ice-waterfall-festival-2027",
+   "title": "Sounkyo Ice Waterfall Festival 2027: ¥1,000, 23 Jan–7 Mar, and Why You Should Sleep There",
+   "status": "place",
+   "place": "sounkyo-ice",
+   "url": "https://japanbystation.com/discover/#/place/sounkyo-ice",
+   "place_name": "Sounkyo Ice Waterfall Festival",
+   "ready": true
+  },
+  "SOUPCURRYGUIDE": {
+   "guide": "sapporo-soup-curry-how-to-order",
+   "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SPACE": {
+   "guide": "tokyo-double-or-twin-two-suitcases",
+   "title": "Tokyo for ¥15,000: Double, Twin or a Bigger Room Farther Out for Two Suitcases?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SPLURGE": {
+   "guide": "hokkaido-luxury-hotels-winter",
+   "title": "Hokkaido Luxury Hotels for Winter: 5 Stays Worth the Splurge",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (windsor-toya, hilton-niseko, risonare-tomamu, akan-tsuruga)"
+  },
+  "STAY": {
+   "guide": "tokyo-where-to-stay-first-trip",
+   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: kappabashi)"
+  },
+  "STEPFREE": {
+   "guide": "tokyo-station-step-free-lifts",
+   "title": "Tokyo Station With a Suitcase or Stroller: Use the South Gates, Not the Middle",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SUAGE": {
+   "guide": "sapporo-soup-curry-how-to-order",
+   "title": "Soup Curry in Sapporo: Where Garaku Moved, How to Order, and 5 Shops Compared",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SUITCASE": {
+   "guide": "shinjuku-five-minutes-with-a-suitcase",
+   "title": "\"Five Minutes from Shinjuku Station\": How Long Is It with a Suitcase?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "SUMIYOSHI": {
+   "guide": "new-year-in-osaka-2026-2027",
+   "title": "New Year in Osaka 2026–27: The Subway Stops at Midnight, the Loop Line Runs to 3am",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tenmangu, sumiyoshi)"
+  },
+  "SUMO": {
+   "guide": "osaka-winter-unique-things-to-book",
+   "title": "Osaka This Winter: 4 Unique Things to Book (Sumo, Snow, Food, Mochi)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (sumo-show, osaka-food-tour)"
+  },
+  "SUNAMACHI": {
+   "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tsukiji, ameyoko)"
+  },
+  "SUNSETDRIVES": {
+   "guide": "tokyo-winter-drives-kawagoe-atami-kamakura",
+   "title": "3 Winter Drives from Tokyo: Kawagoe Snacks, an Atami Footbath, a Kamakura Sunset",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TAIYAKI": {
+   "guide": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
+   "title": "Tokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and Anmitsu",
+   "status": "place",
+   "place": "ningyocho-sweets",
+   "url": "https://japanbystation.com/discover/#/place/ningyocho-sweets",
+   "place_name": "Ningyocho sweets walk",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "TAKAO": {
+   "guide": "mount-takao-cable-car-split-the-group",
+   "title": "Mount Takao After the Cable Car: Summit in 40 Minutes, or an Easy 20-Minute Temple Walk",
+   "status": "place",
+   "place": "takao",
+   "url": "https://japanbystation.com/discover/#/place/takao",
+   "place_name": "Mount Takao",
+   "ready": true
+  },
+  "TAKARAZUKA": {
+   "guide": "takarazuka-half-day-without-a-theatre-ticket",
+   "title": "Takarazuka Without a Theatre Ticket: Worth It? Yes, but Not on a Monday",
+   "status": "place",
+   "place": "takarazuka",
+   "url": "https://japanbystation.com/discover/#/place/takarazuka",
+   "place_name": "Takarazuka river town (Hanano-michi and the rooftop garden)",
+   "ready": true
+  },
+  "TAKASHIMAYA": {
+   "guide": "jr-nagoya-takashimaya-food-hall",
+   "title": "JR Nagoya Takashimaya Food Hall: 7 Things Worth Buying, and Bread From 7:30 Before the Shinkansen",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TAKATSUKI": {
+   "guide": "settsukyo-half-day-from-osaka",
+   "title": "Settsukyo Gorge From Osaka: Worth Half a Day? Yes, 35 Minutes and ¥510 Each Way",
+   "status": "place",
+   "place": "settsukyo",
+   "url": "https://japanbystation.com/discover/#/place/settsukyo",
+   "place_name": "Settsukyo valley",
+   "ready": true
+  },
+  "TAKAYAMA": {
+   "guide": "takayama-day-trip-from-nagoya-train-or-bus",
+   "title": "Takayama From Nagoya: Hida Train 2 h 15 (¥6,140) or Bus ¥3,300?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TAKESHITA": {
+   "guide": "meiji-jingu-harajuku-hours-how-long",
+   "title": "Meiji Jingu: Free, Gates Shut at 16:00 in December, About 1 Hour From Harajuku Station",
+   "status": "place",
+   "place": "meiji-jingu",
+   "url": "https://japanbystation.com/discover/#/place/meiji-jingu",
+   "place_name": "Meiji Jingu",
+   "ready": true
+  },
+  "TAKOYAKI": {
+   "guide": "food-near-namba-station",
+   "title": "Food Near Namba Station: 30 Places by Exit, From 7:00 Breakfast to 4:30 Ramen",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TAXBACK": {
+   "guide": "japan-tax-free-refund-at-the-airport",
+   "title": "Tax-Free Shopping in Japan Now: Pay Full Price, Get It Back at the Airport (2026 Rules)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TAXFREE": {
+   "guide": "hokkaido-what-changed-this-winter",
+   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TAXREFUND": {
+   "guide": "japan-tax-free-refund-at-the-airport",
+   "title": "Tax-Free Shopping in Japan Now: Pay Full Price, Get It Back at the Airport (2026 Rules)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TEAMLAB": {
+   "guide": "teamlab-planets-or-borderless",
+   "title": "teamLab Planets or Borderless? Planets for Water and Wow (¥3,800), Borderless for Wandering (¥3,400)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (teamlab-planets, teamlab-borderless)"
+  },
+  "TEBASAKI": {
+   "guide": "nagoya-odd-foods-how-locals-eat-them",
+   "title": "Nagoya's Odd Foods and How Locals Eat Them: Free Toast Before Noon, Wings You Snap, Eel in Three Rounds",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TEINE": {
+   "guide": "sapporo-teine-ski-snowboard-or-sled",
+   "title": "Sapporo Teine for a First Snow Day: Ski, Snowboard or Sled",
+   "status": "place",
+   "place": "teine",
+   "url": "https://japanbystation.com/discover/#/place/teine",
+   "place_name": "Sapporo Teine (Olympia)",
+   "ready": true
+  },
+  "TENMA": {
+   "guide": "tenma-tenjinbashisuji-local-guide",
+   "title": "Tenma & Tenjinbashisuji: Where Osaka Locals Actually Eat",
+   "status": "place",
+   "place": "tenjinbashisuji",
+   "url": "https://japanbystation.com/discover/#/place/tenjinbashisuji",
+   "place_name": "Tenjinbashisuji Shopping Street",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "TENNOJI": {
+   "guide": "tennoji-station-which-exit",
+   "title": "Tennoji Station: Which Exit? Central for Abeno Harukas, Park for the Zoo, East for Lifts",
+   "status": "place",
+   "place": "abeno-harukas",
+   "url": "https://japanbystation.com/discover/#/place/abeno-harukas",
+   "place_name": "Abeno Harukas 300 observatory",
+   "ready": false,
+   "why": "the page's guide text is not taken from this guide, check that it answers the guide's question"
+  },
+  "TENSHIBA": {
+   "guide": "osaka-christmas-markets-2026",
+   "title": "Osaka Christmas Markets 2026: Tenshiba, Umeda Sky or Hankyu?",
+   "status": "place",
+   "place": "tenshiba-xmas",
+   "url": "https://japanbystation.com/discover/#/place/tenshiba-xmas",
+   "place_name": "Christmas Market in Osaka Tenshiba",
+   "ready": true
+  },
+  "THINGSCHEAPER": {
+   "guide": "branded-luxury",
+   "title": "Japan Shopping Guide",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "THUNDERBIRD": {
+   "guide": "osaka-to-kanazawa-thunderbird-tsuruga",
+   "title": "Osaka to Kanazawa: 2 h 10 to 2 h 33 With a Change at Tsuruga, or ¥6,710 if You Book 7 Days Ahead",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TODAIJI": {
+   "guide": "nara-todaiji-kasuga-isuien-walking-loop",
+   "title": "Todai-ji, Kasuga Taisha and Isuien in One Walk: About 4 Hours and ¥2,700 in Fees From Kintetsu-Nara",
+   "status": "place",
+   "place": "todaiji-kasuga",
+   "url": "https://japanbystation.com/discover/#/place/todaiji-kasuga",
+   "place_name": "Todai-ji Great Buddha and Kasuga Taisha",
+   "ready": true
+  },
+  "TOFU": {
+   "guide": "food-near-kyoto-station",
+   "title": "Food Near Kyoto Station: 30 Places by Exit, Ramen from 6:00 to 1:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOGOSHI": {
+   "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+   "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (tsukiji, ameyoko)"
+  },
+  "TOKAEBISU": {
+   "guide": "osaka-in-january-2027",
+   "title": "Osaka in January 2027: What's Open, Toka Ebisu on 9–11 January, and the Dates to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: toka-ebisu)"
+  },
+  "TOKAIDO": {
+   "guide": "tokyo-to-kyoto-osaka-shinkansen",
+   "title": "Tokyo to Kyoto by Shinkansen: 2 h 15, ¥13,970 on the Nozomi. Which Train, Which Seat, Big Bags",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOKYO": {
+   "guide": "tokyo-where-to-stay-first-trip",
+   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: kappabashi)"
+  },
+  "TOKYODAYS": {
+   "guide": "how-many-days-in-tokyo-winter",
+   "title": "How Many Days in Tokyo in Winter? Five, Because the Sun Sets at 16:29",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOKYOFEBRUARY": {
+   "guide": "tokyo-in-february-2027",
+   "title": "Tokyo in February 2027: Weather, Snow Odds, Plum Blossom Dates and the Days to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (hanegi-plum, mukojima-hyakkaen)"
+  },
+  "TOKYOGROUP": {
+   "guide": "tokyo-four-friends-two-rooms-or-apartment",
+   "title": "Four Friends in Tokyo: Two Twin Rooms ¥5,940 Each a Night, a Quad Room ¥5,204, a Whole House ¥3,613",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOKYOJANUARY": {
+   "guide": "tokyo-in-january-2027",
+   "title": "Tokyo in January 2027: Weather, Sumo, What's Open After New Year, and the Dates to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: sumo-ryogoku)"
+  },
+  "TOKYOKIDS": {
+   "guide": "tokyo-with-kids-winter-indoor-days",
+   "title": "Tokyo With Kids in Winter: A Ueno Day for ¥2,460, the Aquarium for ¥8,200, and Miraikan Is Closed",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (ueno-zoo, kahaku, sumida-aquarium, toy-museum, ghibli-museum)"
+  },
+  "TOKYOLIGHTS": {
+   "guide": "tokyo-winter-illuminations-2026",
+   "title": "Tokyo Winter Illuminations 2026: 5 Free Light-Ups, 1 Paid, and Which Ones Last Past Christmas",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (marunouchi-lights, midtown-lights, ao-no-dokutsu, dome-city-lights, jewellumination, spa-laqua)"
+  },
+  "TOKYOSAKURA": {
+   "guide": "tokyo-cherry-blossom-spots-by-station",
+   "title": "Tokyo Cherry Blossom Spots by Station: 5 Places, the Exit, the Quiet Hour and the Crowd Trap (2027 Plan, 2026 Dates)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (chidorigafuchi, meguro-river)"
+  },
+  "TOKYOSAPPORO": {
+   "guide": "tokyo-to-sapporo-plane-or-train",
+   "title": "Tokyo to Sapporo: Plane or Bullet Train?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOKYOSUMO": {
+   "guide": "tokyo-winter-unique-things-to-book",
+   "title": "Tokyo This Winter: 4 Trips Worth Booking (Ginzan Onsen, Mt Fuji, Hakone, a Night Cruise)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (yakatabune, ginzan-onsen)"
+  },
+  "TOKYOTOWER": {
+   "guide": "tokyo-skytree-or-tokyo-tower",
+   "title": "Tokyo Skytree or Tokyo Tower? Highest View From ¥1,800, or the Classic From ¥1,500 Until 23:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (skytree, tokyo-tower)"
+  },
+  "TOKYOTRIPS": {
+   "guide": "tokyo-winter-day-trips-to-book",
+   "title": "Tokyo Winter Day Trips Worth Booking: Snow Monkeys in a Hot Spring, Fuji in Clear Skies, Nikko in the Snow",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOKYOWINTER": {
+   "guide": "tokyo-winter-unique-things-to-book",
+   "title": "Tokyo This Winter: 4 Trips Worth Booking (Ginzan Onsen, Mt Fuji, Hakone, a Night Cruise)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (yakatabune, ginzan-onsen)"
+  },
+  "TOMAMU": {
+   "guide": "tomamu-ice-village-2026-2027",
+   "title": "Tomamu Ice Village 2026–27: ¥600, 17:00–22:00, and the Last Train to Sapporo Is 20:20",
+   "status": "place",
+   "place": "tomamu-ice",
+   "url": "https://japanbystation.com/discover/#/place/tomamu-ice",
+   "place_name": "Tomamu Ice Village",
+   "ready": true
+  },
+  "TORII": {
+   "guide": "miyajima-at-night-last-ferry-winter",
+   "title": "Miyajima at Night in Winter: Last Ferry 22:14 (Not 20:15), Torii Lit to 23:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TOSHOGU": {
+   "guide": "tokyo-one-extra-day-nikko-hakone-fuji-kamakura",
+   "title": "One Extra Day From Tokyo: Nikko, Hakone, Mount Fuji or Kamakura?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TRANSFER": {
+   "guide": "shin-osaka-to-osaka-station-transfer",
+   "title": "Shin-Osaka to Osaka Station: 4 Minutes, ¥180 on the JR Kyoto Line (Often Free on Your Shinkansen Ticket)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TRIPPLAN": {
+   "guide": "hokkaido-winter",
+   "title": "Free Hokkaido Winter Trip Planner",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "TSURUGA": {
+   "guide": "osaka-to-kanazawa-thunderbird-tsuruga",
+   "title": "Osaka to Kanazawa: 2 h 10 to 2 h 33 With a Change at Tsuruga, or ¥6,710 if You Book 7 Days Ahead",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "UENO": {
+   "guide": "food-near-ueno-station",
+   "title": "Food Near Ueno Station: Soba From 6:00, Eel by the Pond, Skewers Until 23:30",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "UENOEXIT": {
+   "guide": "ueno-station-which-exit",
+   "title": "Ueno Station: Which Exit? Park for the Museums, Shinobazu for Ameyoko and the Skyliner, Central for Lifts",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "UENOLOCKER": {
+   "guide": "ueno-station-coin-lockers",
+   "title": "Ueno Station Coin Lockers: 119 Large Lockers in One Passage, 20 Extra-Large, and a Skyliner Bag Counter",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "UJI": {
+   "guide": "kyoto-half-day-uji-fushimi-ohara-kurama",
+   "title": "Half a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (byodoin, sanzen-in, kurama-kibune)"
+  },
+  "UMEDA": {
+   "guide": "osaka-station-vs-umeda",
+   "title": "Osaka Station vs Umeda: Same Place? Which Side for Your Hotel",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "UMEMATSURI": {
+   "guide": "tokyo-in-february-2027",
+   "title": "Tokyo in February 2027: Weather, Snow Odds, Plum Blossom Dates and the Days to Plan Around",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (hanegi-plum, mukojima-hyakkaen)"
+  },
+  "UMIKAJI": {
+   "guide": "umikaji-terrace-from-naha-airport",
+   "title": "Umikaji Terrace from Naha Airport: ¥250 Bus, About 15 Minutes, Sunset Before Your Flight",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "UNIVERSAL": {
+   "guide": "usj-tickets-what-to-book",
+   "title": "Universal Studios Japan Tickets: What to Book Before You Go",
+   "status": "place",
+   "place": "usj",
+   "url": "https://japanbystation.com/discover/#/place/usj",
+   "place_name": "Universal Studios Japan",
+   "ready": true
+  },
+  "UONOTANA": {
+   "guide": "akashi-uonotana-at-2pm",
+   "title": "Akashi Uonotana at 2 p.m.: Too Late? No, That's When the Midday Catch Is In",
+   "status": "place",
+   "place": "akashi-uonotana",
+   "url": "https://japanbystation.com/discover/#/place/akashi-uonotana",
+   "place_name": "Akashi Uonotana fish market street",
+   "ready": true
+  },
+  "WAKAKUSA": {
+   "guide": "nara-in-winter-2026-2027",
+   "title": "Nara in Winter 2026–27: Mountain Burning 23 Jan, 3,000 Lanterns 3 Feb, Blue Lights 8–14 Feb",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (wakakusa-yamayaki, kasuga-mantoro, nara-rurie)"
+  },
+  "WAKASAGI": {
+   "guide": "ice-fishing-near-sapporo-wakasagi",
+   "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
+   "status": "place",
+   "place": "wakasagi-barato",
+   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
+   "place_name": "Wakasagi ice fishing (Barato River)",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "WAKAYAMA": {
+   "guide": "wakayama-ramen-hayazushi-and-kuroshio-tuna",
+   "title": "Wakayama Food Day: Ramen with Hayazushi at 11:00, the Tuna Show at 15:00",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "WAKAYAMAJO": {
+   "guide": "wakayama-castle-and-kuroshio-market-without-a-car",
+   "title": "Wakayama Castle and Kuroshio Market in One Day Without a Car: Market First, Castle by 14:45",
+   "status": "place",
+   "place": "wakayama-castle",
+   "url": "https://japanbystation.com/discover/#/place/wakayama-castle",
+   "place_name": "Wakayama Castle and Kuroshio Market tuna show",
+   "ready": true
+  },
+  "WARABI": {
+   "guide": "uji-tea-food-beyond-matcha-ice-cream",
+   "title": "Uji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi Mochi",
+   "status": "place",
+   "place": "uji-gyokuro",
+   "url": "https://japanbystation.com/discover/#/place/uji-gyokuro",
+   "place_name": "Gyokuro tasting at Takumi no Yakata",
+   "ready": true
+  },
+  "WHALE": {
+   "guide": "naha-okinawa-in-winter",
+   "title": "Okinawa in Winter: Worth It? Yes, at 17°C, With Whales From Late December",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "WHATSNEW": {
+   "guide": "hokkaido-what-changed-this-winter",
+   "title": "Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "WHISKY": {
+   "guide": "yoichi-whisky-distillery-from-otaru",
+   "title": "Yoichi Whisky Distillery from Otaru: Free Tour, Winter Closure and Trains",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: nikka-yoichi)"
+  },
+  "WINTERDRIVES": {
+   "guide": "osaka-winter-drives-kobe-omihachiman-nara",
+   "title": "3 Winter Day Trips by Car from Osaka: Rokko Snow and Arima, Omihachiman's Canal, Nara's Burning Hill",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: rokko-snow)"
+  },
+  "WINTERFEST": {
+   "guide": "hokkaido-winter-festivals-2027",
+   "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (asahikawa-winter-festival, hakodate-winter-fireworks, onuma-snow-ice)"
+  },
+  "WINTERFESTIVAL": {
+   "guide": "hokkaido-winter-festivals-2027",
+   "title": "Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get There",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (asahikawa-winter-festival, hakodate-winter-fireworks, onuma-snow-ice)"
+  },
+  "WITHOUTCAR": {
+   "guide": "hokkaido-without-a-car-in-winter",
+   "title": "Hokkaido Without a Car in Winter: Train, Highway Bus or Day Tour",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "XMASOSAKA": {
+   "guide": "osaka-christmas-food-2026",
+   "title": "Christmas Food in Osaka 2026: Umeda and Namba Cake Deadlines, Market Food and a No-Booking Christmas Eve",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YAESU": {
+   "guide": "tokyo-station-which-exit",
+   "title": "Tokyo Station: Which Exit? Marunouchi for the Palace, Yaesu for the Shinkansen, 10 Minutes Apart",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YAMAYAKI": {
+   "guide": "nara-in-winter-2026-2027",
+   "title": "Nara in Winter 2026–27: Mountain Burning 23 Jan, 3,000 Lanterns 3 Feb, Blue Lights 8–14 Feb",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (wakakusa-yamayaki, kasuga-mantoro, nara-rurie)"
+  },
+  "YANAGAWA": {
+   "guide": "fukuoka-half-day-dazaifu-yanagawa-itoshima",
+   "title": "Half a Day Free in Fukuoka? Dazaifu Is 28 Minutes and ¥480; Yanagawa and Itoshima Need Longer",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YANAKA": {
+   "guide": "yanaka-ginza-which-direction",
+   "title": "Yanaka Ginza: Which Way Should You Walk With Your Parents?",
+   "status": "place",
+   "place": "yanaka-ginza",
+   "url": "https://japanbystation.com/discover/#/place/yanaka-ginza",
+   "place_name": "Yanaka Ginza",
+   "ready": false,
+   "why": "page fails a"
+  },
+  "YATAI": {
+   "guide": "fukuoka-yatai-how-they-work",
+   "title": "Fukuoka Yatai: How They Work, and Nakasu, Tenjin or Nagahama?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YOICHI": {
+   "guide": "yoichi-whisky-distillery-from-otaru",
+   "title": "Yoichi Whisky Distillery from Otaru: Free Tour, Winter Closure and Trains",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: nikka-yoichi)"
+  },
+  "YOKOHAMA": {
+   "guide": "yokohama-chinatown-dinner-from-tokyo",
+   "title": "Yokohama Just for Dinner From Tokyo: Worth It? Yes, If You Leave by 17:30",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide covers several places (yokohama-chinatown, yokohama-osanbashi, cupnoodles-yokohama)"
+  },
+  "YOSHIDATRAIL": {
+   "guide": "climb-mt-fuji-from-tokyo-gate-hut-gear",
+   "title": "Climbing Mt Fuji From Tokyo: The 2 pm Gate, the Mountain Hut and the Gear Check",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YOSHINO": {
+   "guide": "yoshino-and-nara-park-cherry-blossom",
+   "title": "Yoshino Cherry Blossoms 2027: Why We'd Go on 8 or 9 April, and When Nara Park Is the Better Day Trip From Osaka",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YOYOGI": {
+   "guide": "shibuya-quiet-base-yoyogi",
+   "title": "Would You Stay Outside Shibuya for a Quieter Morning?",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YOZAKURA": {
+   "guide": "tokyo-night-sakura-illuminations",
+   "title": "Tokyo Night Cherry Blossoms: 5 Light-Ups, When the Lights Go Off, and the Last Train Home (2027 Plan, 2026 Hours)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice / list / transport page, not one place (closest: rikugien)"
+  },
+  "YUIRAIL": {
+   "guide": "naha-airport-to-kokusai-dori-yui-rail",
+   "title": "Naha Airport to Kokusai-dori: 13 Minutes and ¥290 by Yui Rail (Get Off at Kenchomae or Makishi)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  },
+  "YUKIAKARI": {
+   "guide": "otaru-snow-light-path-2027",
+   "title": "Otaru Snow Light Path 2027: 6–13 February, Free, Candles From 17:00",
+   "status": "place",
+   "place": "otaru-snow-light",
+   "url": "https://japanbystation.com/discover/#/place/otaru-snow-light",
+   "place_name": "Otaru Snow Light Path",
+   "ready": true
+  },
+  "YUKIMATSURI": {
+   "guide": "sapporo-snow-festival-2027",
+   "title": "Sapporo Snow Festival 2027: 4–11 Feb, Free, Lit Until 22:00 (Susukino 23:00)",
+   "status": "place",
+   "place": "snow-festival",
+   "url": "https://japanbystation.com/discover/#/place/snow-festival",
+   "place_name": "Sapporo Snow Festival",
+   "ready": true
+  },
+  "YUKITSURI": {
+   "guide": "kenrokuen-in-winter-yukitsuri-hours",
+   "title": "Kenrokuen in Winter: Free Before 8:00, ¥320 After (Yukitsuri, Hours, Light-Up)",
+   "status": "keep_guide",
+   "ready": false,
+   "why": "no Discover place has this guide as its own"
+  }
+ }
+}

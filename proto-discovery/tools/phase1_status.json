@@ -1,0 +1,4510 @@
+{
+"551-horai-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"551-horai-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"abashiri-aurora": {
+"fail": ""
+},
+"abeno-harukas": {
+"fail": ""
+},
+"abura-soba-bura-bura-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"airport-onsen": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"aiyo-kyoto-station-west-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ajinoya-honten-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"akan-tsuruga": {
+"fail": "a",
+"why": {
+"a": [
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"akashi-uonotana": {
+"fail": ""
+},
+"akazu-kinga-3-biru-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"amanohashidate": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/search/result/?query=amanohashidate%20hotel",
+"untracked partner link https://www.booking.com/searchresults.html?ss=Amanohashidate%2C+Kyoto"
+]
+}
+},
+"ameyoko": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"ao-no-dokutsu": {
+"fail": ""
+},
+"aqua-liner": {
+"fail": ""
+},
+"arashiyama-bamboo": {
+"fail": ""
+},
+"arima-onsen": {
+"fail": ""
+},
+"arinko": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"aroma-coffee-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"asahikawa-winter-festival": {
+"fail": ""
+},
+"asahiyama-zoo": {
+"fail": ""
+},
+"asakusa-kabuki": {
+"fail": "h",
+"why": {
+"h": [
+"visit: One show (11:00 or 15:00)"
+]
+}
+},
+"asakusa-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"ashikaga-lights": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"asuka": {
+"fail": ""
+},
+"atami": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.booking.com/searchresults.html?ss=Atami%2C+Shizuoka"
+]
+}
+},
+"bakery-restaurant-sawamura-newoman-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"beer-garden": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"beer-museum": {
+"fail": ""
+},
+"berg-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"bibai-snow-park": {
+"fail": "af",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"bio-ral-eki-march-osaka-supermarket-umeda": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"blue-bottle-coffee-shibuya-cafe-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"blue-pond": {
+"fail": ""
+},
+"boj-otaru": {
+"fail": ""
+},
+"bonta-bonta-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"boroichi": {
+"fail": ""
+},
+"boulange": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"bunraku": {
+"fail": ""
+},
+"byodoin": {
+"fail": ""
+},
+"cafe-de-crie-kita2": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"canal-cruise": {
+"fail": ""
+},
+"casablanca-namba-riverside-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"castle-illuminage": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/activity/98072-osaka-castle-illuminage/"
+]
+}
+},
+"chamu": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"chanko-kirishima": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"character-street": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"chatei-hatou-shibuya": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"chibo-dotonbori-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"chidorigafuchi": {
+"fail": ""
+},
+"chikaho": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"chikko-yokocho": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"chitose-honten-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"chubo-mahoroba-namba": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"chukamenten-kiraku-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"chureito": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"clock-tower": {
+"fail": ""
+},
+"coffee-kan-kyoto-higashi-hongan-ji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"coffee-katsura-ueno": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"coffee-oujou-ueno": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"coffee-ten-espanola-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"coffee-times-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"cora-coffee-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"cozy-corner": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"cup-noodles": {
+"fail": ""
+},
+"cupnoodles-yokohama": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"curb-market": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"curry-ya-bon-go-t-newoman-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"d47-shokudo-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"daimaru-sapporo": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"daisen-kofun": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"dame-na-rinjin-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"daruma": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"daruma-shinsekai": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"dashichazuke-en-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"dekitateya": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"deno-tantanmen": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"depot-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"dining-bar-lavarock-courtyard-by-marriott-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"dogenzaka-isari-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"dome-city-lights": {
+"fail": ""
+},
+"dome-snow": {
+"fail": ""
+},
+"domyoji-plum": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"donburi-yokocho": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"dormy-inn-otaru": {
+"fail": "af",
+"why": {
+"a": [
+"no key points",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"dotonbori": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"dotonbori-imai-honten-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"drift-ice-museum": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"edo-tokyo-museum": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"edo-tokyo-open-air": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"ekibenya-matsuri-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ekimaeya-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ekini-market": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"engyoji": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"enoshima": {
+"fail": ""
+},
+"epitaph-curry-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"expo-park": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"farm-tomita": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"food-kyoto": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-namba": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-osaka": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-sapporo": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-shibuya": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-shinjuku": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-shinosaka": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-tokyo": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"food-ueno": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Food guide"
+]
+}
+},
+"fudo": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"fuji-soba-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"fujiten": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"fukagawa-edo-museum": {
+"fail": ""
+},
+"fukagawa-fudoson": {
+"fail": ""
+},
+"furano-cheese": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"furano-winery": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"fushimi-inari": {
+"fail": ""
+},
+"fuunji-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"gala-yuzawa": {
+"fail": ""
+},
+"ganso-hakata-daruma-kyoto-ramen-koji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"garaku": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"garaku-sitatte": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"garinko": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"gekkeikan": {
+"fail": ""
+},
+"ghibli-museum": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"ginkakuji": {
+"fail": ""
+},
+"ginzan-onsen": {
+"fail": "a",
+"why": {
+"a": [
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"gion": {
+"fail": ""
+},
+"gion-corner": {
+"fail": ""
+},
+"gion-ramen-miyako-kyoto-ramen-koji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"goodness-shibuya-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"goryokaku": {
+"fail": ""
+},
+"goryokaku-tower": {
+"fail": ""
+},
+"gozabune": {
+"fail": ""
+},
+"grill-capital-toyotei-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"gyoku-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"gyozaya-603": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"gyukatsu-kyoto-katsugyu-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"gyukatsu-kyoto-katsugyu-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"gyukatsu-motomura-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hakata-motsunabe-maedaya-east-exit-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hakodate-asaichi": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hakodate-bukkake": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"hakodate-standing-sushi-kantaro-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hakodate-station": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (price)"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"hakodate-tram": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (price)"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"hakodate-winter-fireworks": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"hakodate-xmas": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"hakone-open-air-museum": {
+"fail": ""
+},
+"hakone-yuryo": {
+"fail": ""
+},
+"hamarikyu": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"hanamaru-stellar": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"hanegi-plum": {
+"fail": ""
+},
+"hankyu-valentine": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"hanshin-meibutsu-ikayaki-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hari-kuyo": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"hariju-grill-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"harry-potter-studio": {
+"fail": "af",
+"why": {
+"a": [
+"only 2 of 5 info parts (get,long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"harukoma": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"heian-shrine-garden": {
+"fail": ""
+},
+"hilton-niseko": {
+"fail": ""
+},
+"himeji-castle": {
+"fail": ""
+},
+"hinatomaru-standing-sushi-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hinode-park": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"hirakata-park": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/destination/c29-osaka/3-hotel/",
+"untracked partner link https://www.booking.com/searchresults.html?ss=Kyobashi%2C+Osaka"
+]
+}
+},
+"hirano-shrine": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"historical-village": {
+"fail": ""
+},
+"hoheikyo": {
+"fail": ""
+},
+"hokkaido-shrine": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"hokkyokusei-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hokusai-museum": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"honke-daiichi-asahi-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"honnoriya-marukome-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"hoshi-no-yume": {
+"fail": ""
+},
+"hotei": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"hotel-nord-otaru": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"hozenji-yokocho": {
+"fail": ""
+},
+"hyakuya": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"ichiba-koji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ichiban-ramen-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ichiran-shibuya-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ichiryuan": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"ikebukuro-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"ikura-tei": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"imagawa-shokudo-nishi-shinjuku-shinjuku": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"imperial-new-year": {
+"fail": "afh",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,open)"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Allow for long lines"
+]
+}
+},
+"inshotei-ueno": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"iroriya-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"isezushi": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"ishikari-snowshoe": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"isshin-ichimi-hozenji-shige-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"itami-sky-park": {
+"fail": ""
+},
+"itteki-hassenya-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"iwamura-chez-deuxi-me-umeda": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"iwappara": {
+"fail": "af",
+"why": {
+"a": [
+"only 2 of 5 info parts (get,long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"izuei-main-branch-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"jean-fran-ois-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"jewellumination": {
+"fail": ""
+},
+"jigokudani": {
+"fail": ""
+},
+"jikasei-mensho-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"jingisukan-darumaya-west-exit-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"jiyuken-namba-honten-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"joya-no-kane": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"jozankei": {
+"fail": ""
+},
+"juwari-soba-sagatani-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kagawa-ippuku-nishi-shinjuku-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kagoshima-kurokatsutei-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kahaku": {
+"fail": ""
+},
+"kaidashi-men-kitada-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kaiyukan": {
+"fail": ""
+},
+"kamakura": {
+"fail": ""
+},
+"kamatake-udon-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kameido-uso": {
+"fail": ""
+},
+"kameya-shinjuku-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kamitora-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kamo-to-negi-eato-lumine-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kanda-myojin": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (get,long)"
+]
+}
+},
+"kaneda-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kanemori": {
+"fail": ""
+},
+"kappabashi": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"karasuma-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"karuizawa-prince-snow": {
+"fail": ""
+},
+"kasuga-mantoro": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/",
+"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara"
+]
+}
+},
+"katsukichi-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"katsukura-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"katsuoji": {
+"fail": ""
+},
+"kawagoe": {
+"fail": ""
+},
+"kawaguchi-bike": {
+"fail": ""
+},
+"kawaramachi-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"kawazu": {
+"fail": ""
+},
+"keage-incline": {
+"fail": ""
+},
+"keika-ramen-east-exit-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kema-sakura": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"keyaki": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kids-plaza-osaka": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"kikuyo-chitose": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kindai-university-fisheries-research-institute-h-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kinkakuji": {
+"fail": ""
+},
+"kinosaki-onsen": {
+"fail": ""
+},
+"kinotoya-odori": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kiri-no-shita": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kiroro": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"kishiwada-castle": {
+"fail": ""
+},
+"kissa-sancho-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kita-no-gochiso-dining-hokkaido-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kita-no-ryoba": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kitahama-river": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kitaichi-glass": {
+"fail": "a",
+"why": {
+"a": [
+"no key points"
+]
+}
+},
+"kitano-gourmet": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kitano-tenmangu": {
+"fail": ""
+},
+"kitashinchi-harami-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kitatora": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kitchen-shushu": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kiwamiya-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kiyomizu-dera": {
+"fail": ""
+},
+"kiyosumi-garden": {
+"fail": ""
+},
+"kizu-market": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kobe-animal-kingdom": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"kobe-kitano": {
+"fail": ""
+},
+"kobe-luminarie": {
+"fail": ""
+},
+"kobe-lunar-new-year": {
+"fail": ""
+},
+"kobe-port-tower": {
+"fail": ""
+},
+"koishikawa-korakuen": {
+"fail": ""
+},
+"komagata-dozeu": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"komugi-no-megami-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"komyo-ji": {
+"fail": ""
+},
+"koyasan": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/search/result/?query=koyasan%20temple%20stay",
+"untracked partner link https://www.booking.com/searchresults.html?ss=Koyasan%2C+Wakayama"
+]
+}
+},
+"kurama-kibune": {
+"fail": ""
+},
+"kurasu-kyoto-stand-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kurodake": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"kurofunetei-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kuromon": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kuromugi": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kusatsu-onsen": {
+"fail": ""
+},
+"kushidori-north": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"kushiyaki-teki-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kyo-chabana-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kyo-tofu-fujino-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kyoto-obuya-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"kyoto-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"kyu-yamu-tetsudo-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"lake-ashi": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"lake-toya": {
+"fail": "a",
+"why": {
+"a": [
+"no key points"
+]
+}
+},
+"lavender-east": {
+"fail": ""
+},
+"legoland-osaka": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"letao": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points"
+],
+"f": [
+"no photo"
+]
+}
+},
+"madura-kissa-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"manna-shinjuku-nakamuraya-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"manshige-shoan-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"maren-shibuya-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"maruchoku": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"marumi-coffee": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"marunouchi-lights": {
+"fail": ""
+},
+"maruyama-park": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"maruyama-park-kyoto": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"masazushi": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"matsumae-castle": {
+"fail": ""
+},
+"matsuo-ekimae": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"maze-namba-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"meguro-river": {
+"fail": ""
+},
+"meidai-nigirimeshi": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"meiji-jingu": {
+"fail": ""
+},
+"men-ya-iroha-kyoto-ramen-koji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"menya-kaijin-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"menya-sho-honten-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"menya-takei-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"meoto-zenzai": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"meoto-zenzai-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"michigan-cruise": {
+"fail": ""
+},
+"michimaro": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"midosuji-lights": {
+"fail": ""
+},
+"midtown-ice-rink": {
+"fail": ""
+},
+"midtown-lights": {
+"fail": ""
+},
+"milk-mura": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"mimikou-kyoto-porta-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"minoh-falls": {
+"fail": ""
+},
+"mint-sakura": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"misoya-hachiro-shoten-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"moerenuma": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"moiwa": {
+"fail": ""
+},
+"moja-curry-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"monday-vibes-coffee-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"monja-no-ebisen-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"monja-street": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"motocho-stand-up-soba-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"motsuyaki-daitoryo-main-shop-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"mt-hakodate": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.booking.com/searchresults.html?ss=Hakodate+Station%2C+Hako",
+"untracked partner link https://www.klook.com/search/result/?query=Hakodate%20hotels"
+]
+}
+},
+"mugen-ramen-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"mukojima-hyakkaen": {
+"fail": ""
+},
+"munich-xmas": {
+"fail": ""
+},
+"music-box-museum": {
+"fail": ""
+},
+"muumin-coffee-shop-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"nada-sake": {
+"fail": ""
+},
+"nagoya-cochin-ichio-tokyo-iccho-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"nakajima-park": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"nakanoshima-lights": {
+"fail": ""
+},
+"namba-hikari-tabi": {
+"fail": ""
+},
+"namba-no-shin-chan-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"namba-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"namba-yasaka": {
+"fail": ""
+},
+"naniwa-menjiro-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"naniwa-menjiro-zen-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"nanzenji": {
+"fail": ""
+},
+"nara-deer": {
+"fail": ""
+},
+"nara-rurie": {
+"fail": "cf",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/",
+"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara"
+],
+"f": [
+"no photo"
+]
+}
+},
+"naramachi": {
+"fail": "h",
+"why": {
+"h": [
+"visit: Late afternoon into dinner"
+]
+}
+},
+"negishi-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"negishi-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"nemuro-hanamaru-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"nifrel": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/search/result/?query=NIFREL"
+]
+}
+},
+"niigata-katsudon-tarekatsu-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"nijo-castle": {
+"fail": ""
+},
+"nijo-market": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"nikka-yoichi": {
+"fail": ""
+},
+"nikko": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"niku-no-oyama-ueno-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ningle-terrace": {
+"fail": ""
+},
+"ningyocho-sweets": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"niseko-snowshoe": {
+"fail": ""
+},
+"niseko-united": {
+"fail": ""
+},
+"nishiki-market": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"nishio-san-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"noboribetsu-onsen": {
+"fail": ""
+},
+"northern-terrace": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"odori-park": {
+"fail": ""
+},
+"odoru-udon-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ogawa-coffee-kyoto-station-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"oji-kite-market": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"okochi-sanso": {
+"fail": ""
+},
+"okonomiyaki-kyochabana-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"okonomiyaki-sakura-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"okonomiyaki-teppanyaki-monchama-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"okonomiyaki-yakisoba-konamon-taro-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"okurayama": {
+"fail": ""
+},
+"okushiba-shoten": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"omihachiman-boat": {
+"fail": ""
+},
+"omo5-otaru": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"omofu-roastery-cafe-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"onibi-no-michi": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"onuma-snow-ice": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"oretachi-no-curry-ya-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"osaka-castle": {
+"fail": ""
+},
+"osaka-castle-plum": {
+"fail": ""
+},
+"osaka-central-market": {
+"fail": ""
+},
+"osaka-food-tour": {
+"fail": "af",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"osaka-free-ferries": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"osaka-history-museum": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"osaka-housing-museum": {
+"fail": ""
+},
+"osaka-science-museum": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"osaka-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"osaka-yakiton-center-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"osaru-coffee-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"otaru-aquarium": {
+"fail": ""
+},
+"otaru-art-base": {
+"fail": "a",
+"why": {
+"a": [
+"no key points"
+]
+}
+},
+"otaru-canal": {
+"fail": ""
+},
+"otaru-snow-light": {
+"fail": ""
+},
+"otaru-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (price)"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"owakudani": {
+"fail": ""
+},
+"oyunuma": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"park-hyatt-niseko": {
+"fail": "a",
+"why": {
+"a": [
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"paul-stellar": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"philosophers-path": {
+"fail": ""
+},
+"picante": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"piccolo-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"poupee-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"prison-museum": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"rainbow-bridge-walk": {
+"fail": ""
+},
+"rakkyo": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"ramen-dojo-chitose": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"ramen-gyukotsu-no-oh-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ramen-hayashi-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ramen-hosenka-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ramen-kamo-to-negi-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ramen-kio-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ramen-makotoya-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ramen-yokocho": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"red-brick-office": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"restaurant-yokoo-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"rikugien": {
+"fail": ""
+},
+"rikuro-ojisan-no-mise-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"risonare-tomamu": {
+"fail": ""
+},
+"robatayaki-ousaka-no-kura-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"rokkatei-otaru": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points"
+],
+"f": [
+"no photo"
+]
+}
+},
+"rokko-night-view": {
+"fail": ""
+},
+"rokko-snow": {
+"fail": "cf",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/en-US/activity/138881-rokkosan-snow-park-admissi"
+],
+"f": [
+"no photo"
+]
+}
+},
+"rokurinsha-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"roppongi-xmas": {
+"fail": ""
+},
+"royce-world": {
+"fail": ""
+},
+"ryoanji": {
+"fail": ""
+},
+"saburo": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"sagiriyu": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"sakai-crafts": {
+"fail": ""
+},
+"sakaimachi": {
+"fail": ""
+},
+"sakanatori-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"samurai-apia": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"sanchoku-kaitenzushi-kantaro-tokyo-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sandria": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"sankaku-market": {
+"fail": "ac",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"c": [
+"untracked partner link https://www.booking.com/searchresults.html?ss=Otaru+Station%2C+Otaru"
+]
+}
+},
+"sanzen-in": {
+"fail": ""
+},
+"sapporo-soup-curry-tokyo-dominica-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"saryo-fukucha-kyoto-station-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sasamoto-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sendai-tanya-rikyu-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sengyoten": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"sensoji": {
+"fail": ""
+},
+"seppourai-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"settsukyo": {
+"fail": ""
+},
+"shamo-sumibi-yakitori-kokekokko-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shiba-xmas": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"shibamata": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"shibuichi-bakery-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shibuya-crossing": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"shibuya-sky": {
+"fail": ""
+},
+"shibuya-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"shigetsu": {
+"fail": ""
+},
+"shikisai": {
+"fail": "a",
+"why": {
+"a": [
+"no key points"
+]
+}
+},
+"shikotsu-ice": {
+"fail": ""
+},
+"shimokitazawa-tengu": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"shin-osaka-hiru-nomi-sakaba-sake-yashima-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shingen": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"shinjuku-gyoen": {
+"fail": ""
+},
+"shinjuku-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"shinjuku-unatetsu-main-shop-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shinkawa-nishiya-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shinosaka-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"shinpuku-saikan-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shinsekai-kushikatsu-ittoku-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shiokoji-cafe-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shirahige-falls": {
+"fail": ""
+},
+"shiroi-koibito": {
+"fail": ""
+},
+"shitennoji": {
+"fail": ""
+},
+"showa-shinzan": {
+"fail": "a",
+"why": {
+"a": [
+"no key points"
+]
+}
+},
+"shugetsu-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shuku-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"shunsen-shunsai-kiraku-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sizuya-kyoto-station-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sky-xmas": {
+"fail": ""
+},
+"skytree": {
+"fail": ""
+},
+"snow-festival": {
+"fail": ""
+},
+"snow-monkeys": {
+"fail": ""
+},
+"snow-sports-park": {
+"fail": ""
+},
+"snowmobile-land": {
+"fail": "af",
+"why": {
+"a": [
+"no key points",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"sounkyo-ice": {
+"fail": ""
+},
+"spa-laqua": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"spa-world": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"suage4": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"sugoi-niboshi-ramen-nagi-golden-gai-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sumida-aquarium": {
+"fail": ""
+},
+"sumikushi-manten-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sumire": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points"
+]
+}
+},
+"sumiyaki-unafuji-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sumiyoshi": {
+"fail": ""
+},
+"sumo-ryogoku": {
+"fail": ""
+},
+"sumo-show": {
+"fail": "a",
+"why": {
+"a": [
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"sunamachi-ginza": {
+"fail": ""
+},
+"sunshine-aquarium": {
+"fail": ""
+},
+"sunshine-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sushi-izakaya-sunaoya-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"sushi-no-musashi-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"susukino": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"susukino-food-night": {
+"fail": "af",
+"why": {
+"a": [
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"t-s-tantan-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"t38": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"tachi-zushi-maguro-ittetsu-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tachibana-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tachimachi-curry-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tai-paitan-ramen-maru-de-sankaku-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"taisetsu-dam-lake": {
+"fail": ""
+},
+"taishio-soba-toka-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"taishu-soba-sakaba-shinobu-an-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"taishu-sukiyaki-hokuto-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"takao": {
+"fail": ""
+},
+"takarazuka": {
+"fail": ""
+},
+"takauchi-coffee-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"takinami": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"takino": {
+"fail": ""
+},
+"takoyaki-doraku-wanaka-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tanmen-tonari-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"teamlab-borderless": {
+"fail": ""
+},
+"teamlab-planets": {
+"fail": ""
+},
+"tecchan": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"teine": {
+"fail": ""
+},
+"temiya-line": {
+"fail": "a",
+"why": {
+"a": [
+"no key points"
+]
+}
+},
+"tempozan-wheel": {
+"fail": ""
+},
+"tempura-funabashiya-main-shop-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tenguyama": {
+"fail": ""
+},
+"tenjinbashisuji": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"tenmangu": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"tenmasa-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tennoji-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"tennoji-zoo": {
+"fail": ""
+},
+"tenryuji": {
+"fail": ""
+},
+"tenshiba-xmas": {
+"fail": ""
+},
+"teuchi-udon-toyoshige-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"teuchimen-yasuda-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"the-city-bakery-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tocho": {
+"fail": ""
+},
+"todaiji-kasuga": {
+"fail": ""
+},
+"togoshi-ginza": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"toji-market": {
+"fail": "g",
+"why": {
+"g": [
+"ended event 21 Dec 2026"
+]
+}
+},
+"toka-ebisu": {
+"fail": ""
+},
+"tokyo-aburagumi-sohonten-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tokyo-disneyland": {
+"fail": ""
+},
+"tokyo-national-museum": {
+"fail": ""
+},
+"tokyo-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"tokyo-tower": {
+"fail": ""
+},
+"tomamu-ice": {
+"fail": ""
+},
+"tombori-cruise": {
+"fail": ""
+},
+"tomioka-antique-market": {
+"fail": ""
+},
+"tonkatsu-suzuki-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tonkatsu-wako-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tonkatsu-yamabe-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"torifuku-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"toriichizu-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"torisoba-zagin-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"toy-museum": {
+"fail": ""
+},
+"toyosu-market": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"tsubame-grill-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsujihan-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsujita-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsujita-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsujiya-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsukemen-gonokami-seisakusho-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsukemen-yasubee-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsukiji": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsukishima-monja-tamatoya-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsukumo-udon-shiokoji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsuruhashi": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 1 of 5 info parts (long)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"tsurukame-hachiban-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsurun-rink": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"tsurutontan-shinjuku-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"tsutenkaku": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/activity/76766-osaka-tsutenkaku-admission-ticket"
+]
+}
+},
+"tv-tower": {
+"fail": "a",
+"why": {
+"a": [
+"no key points",
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"udon-bou-osaka-honten-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"udon-umugi-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ueno-station": {
+"fail": "afh",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"no key points",
+"only 0 of 5 info parts ()"
+],
+"f": [
+"no photo"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"ueno-toshogu-peony": {
+"fail": "f",
+"why": {
+"f": [
+"no photo"
+]
+}
+},
+"ueno-yabu-soba-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ueno-zoo": {
+"fail": ""
+},
+"uji-gyokuro": {
+"fail": ""
+},
+"umako-yasube": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"umeda-coffee-kan-yc-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"umeda-kamatake-udon-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"umeda-sakaba-sushi-kin-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"umeda-sky": {
+"fail": ""
+},
+"umegaoka-sushi-no-midori-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"umekita-lights": {
+"fail": ""
+},
+"unagi-yondaime-kikukawa-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"uni-murakami-sapporo": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"uno-ramen-kyoto-ramen-koji-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"unreal-bake-cafe-bar-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"uoshin-shibuya-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"uoya-stand-fujiko-umeda": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"ura-namba-sakana-ebisu-namba": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"usj": {
+"fail": ""
+},
+"wakakusa-yamayaki": {
+"fail": "c",
+"why": {
+"c": [
+"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/",
+"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara"
+]
+}
+},
+"wakasagi-barato": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"wakayama-castle": {
+"fail": ""
+},
+"white-illumination": {
+"fail": ""
+},
+"windsor-toya": {
+"fail": ""
+},
+"yabaton-tokyo-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yaekatsu": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yakatabune": {
+"fail": "a",
+"why": {
+"a": [
+"only 1 of 5 info parts (long)"
+]
+}
+},
+"yakiniku-hiro-kyoto-station": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yakitori-kurogane-shinjuku": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yanaka-ginza": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (price,long)"
+]
+}
+},
+"yanaken-boo-shin-osaka": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yeti": {
+"fail": "a",
+"why": {
+"a": [
+"only 2 of 5 info parts (long,open)"
+]
+}
+},
+"yoichi-station": {
+"fail": "ah",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 0 of 5 info parts ()"
+],
+"h": [
+"visit: Transit"
+]
+}
+},
+"yokohama-chinatown": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yokohama-osanbashi": {
+"fail": ""
+},
+"yoshitsune": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+],
+"f": [
+"no photo"
+]
+}
+},
+"yoshokuya-sandaime-taimeiken-ecute-ueno-ueno": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+},
+"yukitoro": {
+"fail": ""
+},
+"yushima-tenjin": {
+"fail": ""
+},
+"zangi-honpo": {
+"fail": "af",
+"why": {
+"a": [
+"no 2-paragraph explanation",
+"only 2 of 5 info parts (long,open)"
+],
+"f": [
+"no photo"
+]
+}
+},
+"zojoji-setsubun": {
+"fail": ""
+},
+"zuicho-shibuya": {
+"fail": "a",
+"why": {
+"a": [
+"no 2-paragraph explanation"
+]
+}
+}
+}

@@ -42,7 +42,10 @@ def hits(s, ns):
 BLOCK = re.compile(r'(<(p|ul|ol|table|h3|figure|div|blockquote)\b[^>]*>.*?</\2>)', re.S)
 def blocks(s): return [m.group(1) for m in BLOCK.finditer(s)]
 
+# Ling 23 Dec 20:26 (no "come on this date" advice): sentences of the guide that tell the visitor which day to arrive are left out of the place page
+DATE_ADVICE = [" The catch: if you arrive on the 15th, all three are gone.", " So we'd aim for the middle two weeks of February and keep the date flexible."]
 def clean(s, keep_fig=0):
+    for _d in DATE_ADVICE: s = s.replace(_d, "")
     out, figs = [], 0
     for bl in blocks(s):
         if bl.startswith("<figure"):
@@ -100,6 +103,7 @@ GT = {k: v.get("t", "") for k, v in D.get("guides", {}).items()}
 STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hakodate", "asahikawa", "furano", "kobe", "nara", "fukuoka", "museum", "garden", "tower", "festival", "night", "lights", "station", "winter", "park", "temple", "shrine", "market"}
 # Hand-picked sections where the automatic pick lands on a page about something else (18 Dec).
 OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
+       "asahiyama-zoo": ("asahiyama-zoo-in-winter-from-sapporo", "h-walk", "h-day"),   # Phase 1 run 1: the zoo page was fed from the "things I wish I knew" guide, not its own guide (DM keyword ASAHIYAMA)
        "komyo-ji": ("komyo-ji-nagaokakyo-without-a-car", "h-see", "h-a"), "okochi-sanso": ("arashiyama-without-the-crowds", "h-north", "h-route"),
        "gekkeikan": ("fushimi-inari-and-sake-district-which-order", "h-a", "h-go"),
        # 19 Dec

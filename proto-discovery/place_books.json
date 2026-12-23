@@ -102,5 +102,314 @@
   "edo-tokyo-museum": "tokyo-ic-card-or-subway-pass",
   "tomioka-antique-market": "tokyo-ic-card-or-subway-pass",
   "monja-street": "tokyo-ic-card-or-subway-pass"
+ },
+ "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
+ "own": {
+  "teamlab-planets": {
+   "t": "If you'd rather have the ticket sorted before you go, teamLab Planets tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/teamlab-planets"
+    ]
+   ]
+  },
+  "teamlab-borderless": {
+   "t": "If you'd rather have the ticket sorted before you go, teamLab Borderless tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/teamlab-borderless"
+    ]
+   ]
+  },
+  "legoland-osaka": {
+   "t": "If you'd rather have the ticket sorted before you go, LEGOLAND Discovery Center Osaka tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/legoland-osaka"
+    ]
+   ]
+  },
+  "kobe-animal-kingdom": {
+   "t": "If you'd rather have the ticket sorted before you go, Kobe Animal Kingdom admission is on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/kobe-animal-kingdom"
+    ]
+   ]
+  },
+  "spa-laqua": {
+   "t": "If you'd rather have the ticket sorted before you go, Spa LaQua admission is on Klook.",
+   "opts": [
+    [
+     "See admission on Klook",
+     "https://japanbystation.com/go/klook/spa-laqua"
+    ]
+   ]
+  },
+  "sunshine-aquarium": {
+   "t": "If you'd rather have the ticket sorted before you go, Sunshine Aquarium tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/sunshine-aquarium"
+    ]
+   ]
+  },
+  "tokyo-tower": {
+   "t": "If you'd rather have the ticket sorted before you go, Tokyo Tower tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/tokyo-tower"
+    ]
+   ]
+  },
+  "kobe-port-tower": {
+   "t": "If you'd rather have the ticket sorted before you go, Kobe Port Tower tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/kobe-port-tower"
+    ]
+   ]
+  },
+  "tokyo-disneyland": {
+   "t": "If you'd rather have the ticket sorted before you go, the Tokyo Disney Resort 1-day passport is on Klook.",
+   "opts": [
+    [
+     "See the 1-day passport on Klook",
+     "https://japanbystation.com/go/klook/tokyo-disneyland"
+    ]
+   ]
+  },
+  "tenguyama": {
+   "t": "If you'd rather have the ticket sorted before you go, the Mt Tengu ropeway round-trip ticket is on Klook.",
+   "opts": [
+    [
+     "See the ropeway ticket on Klook",
+     "https://japanbystation.com/go/klook/tenguyama"
+    ]
+   ]
+  },
+  "otaru-aquarium": {
+   "t": "If you'd rather have the ticket sorted before you go, Otaru Aquarium admission is on Klook.",
+   "opts": [
+    [
+     "See admission on Klook",
+     "https://japanbystation.com/go/klook/otaru-aquarium"
+    ]
+   ]
+  },
+  "tempozan-wheel": {
+   "t": "If you'd rather have the ticket sorted before you go, the Tempozan Giant Ferris Wheel ticket is on Klook.",
+   "opts": [
+    [
+     "See the ticket on Klook",
+     "https://japanbystation.com/go/klook/tempozan-wheel"
+    ]
+   ]
+  },
+  "kids-plaza-osaka": {
+   "t": "If you'd rather have the ticket sorted before you go, Kids Plaza Osaka admission is on Klook.",
+   "opts": [
+    [
+     "See admission on Klook",
+     "https://japanbystation.com/go/klook/kids-plaza-osaka"
+    ]
+   ]
+  },
+  "kamakura": {
+   "t": "Doing Kamakura and Enoshima on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
+   "opts": [
+    [
+     "See the Freepass on Klook",
+     "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+    ]
+   ]
+  },
+  "enoshima": {
+   "t": "Doing Enoshima and Kamakura on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
+   "opts": [
+    [
+     "See the Freepass on Klook",
+     "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+    ]
+   ]
+  },
+  "takao": {
+   "t": "The Keio 1-day ticket that comes with the Mt Takao cable car is on Klook, if you'd rather have it sorted before you go.",
+   "opts": [
+    [
+     "See the Keio ticket on Klook",
+     "https://japanbystation.com/go/klook/takao"
+    ]
+   ]
+  },
+  "karuizawa-prince-snow": {
+   "t": "The Karuizawa Prince 1-day lift ticket is on Klook. Bullet train to Karuizawa, then about 10 minutes on foot from the South Exit; primary-school kids ride free.",
+   "opts": [
+    [
+     "See the lift ticket on Klook",
+     "https://japanbystation.com/go/klook/karuizawa-prince-snow"
+    ]
+   ]
+  },
+  "snowmobile-land": {
+   "t": "Prefer someone else to plan it? The Snowmobile Land tour comes with hotel pick-up: 60 or 90 minutes, gear lent, no licence needed; lamb BBQ option. Minimum 2 people.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/snowmobile-land"
+    ]
+   ]
+  },
+  "kiroro": {
+   "t": "There's a Kiroro bus + 6-hour lift pass package: 7:00 from Sapporo Station, with Fast Track on the gondola before it opens.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/kiroro"
+    ]
+   ]
+  },
+  "takino": {
+   "t": "Entry to Takino Snow World is free; this package adds snow-wear rental, so you can go in normal clothes.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/takino"
+    ]
+   ]
+  },
+  "shikotsu-ice": {
+   "t": "Prefer not to drive? There's a Lake Shikotsu Ice Festival half-day tour: 15:00 from Sapporo, back about 20:00, festival entry included.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/shikotsu-ice"
+    ]
+   ]
+  },
+  "ishikari-snowshoe": {
+   "t": "The Ishikari coast snowshoe walk is on Klook: private group of 2-6, hotel pick-up at 9:00, onigiri picnic, back at 14:00.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/ishikari-snowshoe"
+    ]
+   ]
+  },
+  "bibai-snow-park": {
+   "t": "No car? There's a day tour from Sapporo with Otaru Canal, Bibai Snow Park and Shiroi Koibito Park: 10 hours, and it needs at least 4 people to run.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/bibai-snow-park"
+    ]
+   ]
+  },
+  "koyasan": {
+   "t": "Going up for the day? The Koyasan World Heritage ticket bundles the return train from Osaka with two days of mountain buses, so you're not buying a bus fare at every stop.",
+   "opts": [
+    [
+     "See the ticket on Klook",
+     "https://japanbystation.com/go/klook/koyasan"
+    ]
+   ]
+  },
+  "kinosaki-onsen": {
+   "t": "Prefer someone else to plan it? There's a Kinosaki Onsen crab lunch day tour: 07:30 to 18:45 from Osaka, with 1 h 20 in Kinosaki; Japanese-speaking guide, bath tickets extra.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/kinosaki-onsen"
+    ]
+   ]
+  },
+  "kusatsu-onsen": {
+   "t": "Coming from Karuizawa? The Kusakaru bus Karuizawa ↔ Kusatsu Onsen sells a one-way ticket you can book in English; if a bus is full, take the next one.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/kusatsu-onsen"
+    ]
+   ]
+  },
+  "nikko": {
+   "t": "Prefer someone else to plan it? There's a Nikko + Kegon Falls day tour from Tokyo: Toshogu, Lake Chuzenji and the falls; from January on Tuesdays, Thursdays and Saturdays.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/nikko"
+    ]
+   ]
+  },
+  "yakatabune": {
+   "t": "The yakatabune dinner cruise for two is on Klook: 90 minutes on Tokyo Bay, sukiyaki and live shamisen.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/yakatabune"
+    ]
+   ]
+  },
+  "yeti": {
+   "t": "There's a Yeti snow day from Shinjuku: sledding, a 2-hour first lesson or a ski pass at the foot of Mt Fuji, with the round-trip bus.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/yeti"
+    ]
+   ]
+  },
+  "fujiten": {
+   "t": "There's a Fujiten snow play + Oishi Park tour: ski, board or sled on Fuji's north side, then Fuji across Lake Kawaguchi; about 11 hours.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/fujiten"
+    ]
+   ]
+  },
+  "iwappara": {
+   "t": "Iwappara is easier as a tour from Tokyo: there's an Iwappara ski and sledding day trip. Book once the slopes are open.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/iwappara"
+    ]
+   ]
+  },
+  "gala-yuzawa": {
+   "t": "Rather sort it before you leave Tokyo? GALA Yuzawa lift tickets with rental options can be booked in English and shown on your phone; compare with the resort's own web price first.",
+   "opts": [
+    [
+     "See prices on Klook",
+     "https://japanbystation.com/go/klook/gala-yuzawa"
+    ]
+   ]
+  },
+  "aqua-liner": {
+   "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Aqua-Liner (a ¥2,000 ticket) along with the subway and other sights.",
+   "opts": [
+    [
+     "See the Osaka Amazing Pass on Klook",
+     "https://japanbystation.com/go/klook/osaka-amazing-pass"
+    ]
+   ]
+  },
+  "gozabune": {
+   "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Gozabune boat (a ¥1,800 ticket) along with the subway and other sights.",
+   "opts": [
+    [
+     "See the Osaka Amazing Pass on Klook",
+     "https://japanbystation.com/go/klook/osaka-amazing-pass"
+    ]
+   ]
+  }
  }
 }
