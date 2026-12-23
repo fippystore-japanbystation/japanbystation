@@ -1,0 +1,20 @@
+{
+ "slug": "kyoto-packed-vs-worth-it-buses",
+ "spec": "reel/specs/kyoto-packed-vs-worth-it-buses.json",
+ "video": "reel/out/kyoto-packed-vs-worth-it-buses.mp4",
+ "why_in_set": "v3 run 23 Dec ~10:00 MYT: vs Reel (P wording) Kyoto buses: bus 28 47 min vs JR Sagano 11 min ¥240; bus 205 ~40 min vs subway Kitaoji 13 min + bus ~11; packed buses to Kiyomizu vs subway 2 min to Kujo + bus 202/207",
+ "judge": {
+  "J1 visuals match each sentence (Kyoto Station escalators, Kyoto bus terminal, Sagano Line train at Saga-Arashiyama, bamboo, night city bus, Kyoto city bus, Kinkaku-ji x2, Kyoto subway Kyoto/Kujo sign, Kyoto city bus moving, Kiyomizu-dera)": {
+   "pass": true,
+   "why": "real Kyoto places; the night bus clip (pexels 19006978) is a generic Japanese city bus labelled only 'Bus 205: ~40 min'"
+  },
+  "J2 facts from our guides (kyoto-station-to-arashiyama 26 Nov, kinkakuji-from-kyoto-station 13 Dec, kyoto-bus-pass-which-ticket 11 Dec)": {
+   "pass": true,
+   "why": "47 min/¥230, 11 min/¥240, ~40 min, 13 min/¥260, ~11 min, 2 min to Kujo/¥220, buses 202/207"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds at distance or from behind"
+  }
+ }
+}

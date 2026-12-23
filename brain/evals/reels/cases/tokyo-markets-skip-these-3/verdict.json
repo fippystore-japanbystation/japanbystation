@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-markets-skip-these-3",
+ "spec": "reel/specs/tokyo-markets-skip-these-3.json",
+ "video": "reel/out/tokyo-markets-skip-these-3.mp4",
+ "why_in_set": "v3 run 23 Dec ~10:00 MYT: vs Reel (SKIP/GO HERE) Tokyo market streets: Tsukiji Sun/most Wed closed -> Ameyoko daily ~500 shops; Ameyoko late Dec packed -> Sunamachi Ginza 180 shops oden ~¥100; Tsukiji after lunch closing -> Togoshi Ginza 1.3 km 400+ shops",
+ "judge": {
+  "J1 visuals match each sentence (Ameyoko from above, Tsukiji outer market photo, Ameyoko gate, Tokyo market street at night, Ameyoko stall photo, Sunamachi oden shop, oden pot, tuna cutting hands, Togoshi Ginza gate)": {
+   "pass": true,
+   "why": "places named on screen are the real ones; tuna clip labelled only 'After lunch: closing'; covered-arcade filler unlabelled"
+  },
+  "J2 facts from tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi (checked 11 Dec: Tsukiji official calendar, Go Tokyo, Togoshi-ginza, Koto City)": {
+   "pass": true,
+   "why": "closing days, 31 Dec-4 Jan, ~500 shops, New Year crowds, 180 shops, ~¥100, 1.3 km, 400+, late afternoon"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "shoppers from behind/at distance; vendor in Ameyoko photo mid-distance, masked"
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-packed-vs-worth-it-buses",
+ "format": "vs",
+ "test": "vs",
+ "viral": true,
+ "keyword": "KYOTOBUS",
+ "guide": "kyoto-bus-pass-which-ticket",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "opening_type": "f-packed-vs-worth-it",
+ "hook_type": "PACKED vs WORTH IT (wording P, Ling 23 Dec 08:41), 3 pairs, category: getting around (MAKE NEXT #2 Kyoto vs)",
+ "opening_clip": "pexels:20666407 crowds on the Kyoto Station escalators (moving)",
+ "emph": [
+  "47",
+  "11",
+  "¥240",
+  "40",
+  "13",
+  "2"
+ ],
+ "pronounce": [
+  "Arashiyama",
+  "Sagano",
+  "Kinkaku-ji",
+  "Kitaoji",
+  "Kiyomizu-dera",
+  "Kujo",
+  "Gojozaka"
+ ],
+ "promise": "vs Reel, Kyoto edition, getting around, all from our guides: Arashiyama: city bus 28 from stop C6 about 47 min ¥230, Kyoto's own tourism site calls the bus from Kyoto Station crowded and slow; JR Sagano Line rapid 11 min ¥240 to Saga-Arashiyama (kyoto-station-to-arashiyama, Jorudan 16 Dec sample, kyoto.travel, checked 26 Nov). Kinkaku-ji: direct bus 205 about 40 min, often delayed by traffic; Karasuma subway to Kitaoji 13 min ¥260 + bus 204/205 about 11 min ¥230 (kinkakuji-from-kyoto-station, kyoto.travel, checked 13 Dec). Kiyomizu-dera: subway 2 min to Kujo ¥220, then bus 202 or 207 to Gojozaka, instead of the packed buses straight from the station (kyoto-bus-pass-which-ticket 'Beat the bus queue', kyoto.travel, checked 11 Dec). DM KYOTOBUS = bus pass guide: which ticket pays (5th ride), EX100 weekend shortcut, fare rise plan, luggage rule, bus-stop concierge = more than the Reel.",
+ "hook": {
+  "tag": "KYOTO EDITION",
+  "lines": [
+   "Packed vs worth it:",
+   "Kyoto buses"
+  ],
+  "short": "Packed vs worth it:|Kyoto buses"
+ },
+ "cover": {
+  "title": "Packed vs worth it|[Kyoto buses]",
+  "category": "KYOTO THIS WINTER",
+  "color": "coral",
+  "clip": "v2_20666407.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_20666407.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Packed versus worth it: Kyoto buses.",
+     "Packed vs worth it: Kyoto buses."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_kyotobusterm.jpg",
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Bus 28: 47 min"
+     }
+    ],
+    [
+     "v2_sagano_train.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "JR: 11 min"
+     }
+    ],
+    [
+     "v2_35669448.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Arashiyama"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: bus 28 to Arashiyama takes forty-seven minutes.",
+     "One: bus 28 to Arashiyama? 47 min."
+    ],
+    [
+     "The JR Sagano Line takes eleven minutes, for two hundred forty yen.",
+     "JR Sagano Line: 11 min, ¥240."
+    ],
+    [
+     "Ten yen more, thirty-six minutes less.",
+     "¥10 more, 36 min less."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "JR to Arashiyama, not bus 28",
+    "small": "11 min · ¥240"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_19006978.mp4",
+     1.0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Bus 205: ~40 min"
+     }
+    ],
+    [
+     "v2_kyotocitybus.jpg",
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Often stuck in traffic"
+     }
+    ],
+    [
+     "v2_37901319.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Subway + bus"
+     }
+    ],
+    [
+     "v2_31358766.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Kinkaku-ji"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: bus 205 to Kinkaku-ji, about forty minutes in traffic.",
+     "Two: bus 205 to Kinkaku-ji? ~40 min."
+    ],
+    [
+     "Take the subway to Kitaoji, thirteen minutes.",
+     "Subway to Kitaoji: 13 min."
+    ],
+    [
+     "Then bus 204 or 205, about eleven.",
+     "Then bus 204 or 205: ~11 min."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Subway to Kitaoji first",
+    "small": "13 min + bus ~11 min"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v2_32111756.mp4",
+     0.5,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Buses to Kiyomizu"
+     }
+    ],
+    [
+     "v2_kyoto_subway_sign.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Subway to Kujo"
+     }
+    ],
+    [
+     "v2_32111755.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Kiyomizu-dera"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the buses to Kiyomizu-dera from the station are packed.",
+     "Three: buses to Kiyomizu-dera? Packed."
+    ],
+    [
+     "Ride the subway two minutes to Kujo, then bus 202 or 207 to Gojozaka.",
+     "Subway 2 min to Kujo, then bus 202 or 207."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Kujo first, then the bus",
+    "small": "Subway ¥220 + bus 202/207"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_17433360.mp4",
+     1.0
+    ],
+    [
+     "v2_40417791.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Kyoto bus guide, and which pass pays.",
+     "Comment DM for our Kyoto bus guide + which pass pays."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: Kyoto buses 👎👍\nKyoto this winter\n\n1️⃣ Bus 28 to Arashiyama → JR Sagano Line\nCity bus 28 from Kyoto Station takes about 47 minutes for ¥230, and Kyoto's own tourism site calls the bus from the station crowded and slow. The JR Sagano Line takes 11 minutes on a rapid train for ¥240.\n\n2️⃣ Bus 205 to Kinkaku-ji → subway + short bus\nThe direct bus 205 takes about 40 minutes and is often delayed by traffic. Take the Karasuma subway to Kitaoji (13 minutes, ¥260), then bus 204 or 205 for about 11 minutes.\n\n3️⃣ Packed buses to Kiyomizu-dera → Kujo first\nRide the subway two minutes to Kujo (¥220), then bus 202 or 207 to Gojozaka and walk up.\n\nThe buses still work — just not as your first choice from Kyoto Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Kyoto bus guide: which pass pays, and the weekend shortcut.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: そらみみ (CC BY-SA 4.0), Celuici (CC BY-SA 3.0), ドルフィン大佐 (CC BY-SA 4.0), NevinThompson (CC BY-SA 4.0).\n\n#Kyoto #KyotoTravel #JapanTravel #Arashiyama #JapanWinter"
+}

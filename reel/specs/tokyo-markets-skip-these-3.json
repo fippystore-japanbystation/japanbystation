@@ -1,0 +1,234 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-markets-skip-these-3",
+ "format": "vs",
+ "test": "vs-skip",
+ "keyword": "TSUKIJI",
+ "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo food this winter",
+ "opening_type": "f-skip-go-here",
+ "hook_type": "SKIP / GO HERE (wording A, Ling 22 Dec 21:32), 3 pairs, category: food markets",
+ "opening_clip": "pexels:30835886 Ameyoko from above, crowds moving between the stalls",
+ "emph": [
+  "500",
+  "180",
+  "¥100",
+  "1.3",
+  "400"
+ ],
+ "pronounce": [
+  "Tsukiji",
+  "Ameyoko",
+  "Okachimachi",
+  "Sunamachi",
+  "Togoshi",
+  "Ginza",
+  "Ueno"
+ ],
+ "promise": "vs Reel (SKIP / GO HERE), Tokyo market streets, all from tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi (checked 11 Dec 2026: Tsukiji Outer Market official calendar, Go Tokyo, Togoshi-ginza Shopping Street, Koto City): Tsukiji closing days = Sundays, national holidays, most Wednesdays; closed 31 Dec-4 Jan; public 9:00-14:00, sweet spot 9:00-13:00, by mid-afternoon most counters closing. Ameyoko ~500 shops, ~500 m Ueno (Shinobazu Exit) to Okachimachi, open every day; packed just before New Year (Tokyo shops there for New Year food since the mid-1970s). Sunamachi Ginza 670 m, ~180 shops, oden in shop windows, most snacks ~¥100 (Go Tokyo), 10:00-19:00, cash. Togoshi Ginza ~1.3 km, 400+ businesses, croquettes, late afternoon most alive. Each SKIP has a concrete reason (closed / packed / closing). DM TSUKIJI = the 4-street guide + one-day market route + Plat Tsukiji stroller tip + Tsukiji food walk line = more than the Reel.",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Tokyo markets:",
+   "skip these 3, go here"
+  ],
+  "short": "Tokyo markets:|skip these 3"
+ },
+ "cover": {
+  "title": "Tokyo markets|[skip these 3]",
+  "category": "TOKYO FOOD",
+  "color": "sun",
+  "clip": "v2_30835886.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_30835886.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo markets: skip these three, go here instead.",
+     "Tokyo markets: skip these 3, go here."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_tsukiji_c.jpg",
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Tsukiji: Sun + most Wed"
+     }
+    ],
+    [
+     "v2_35302624.mp4",
+     0.5,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Ameyoko: open daily"
+     }
+    ],
+    [
+     "v2_30383467.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Tsukiji on a Sunday or most Wednesdays. Shutters down.",
+     "One: Tsukiji on Sun or most Wed? Shutters down."
+    ],
+    [
+     "Go to Ameyoko instead. It's open every day.",
+     "Ameyoko: open every day."
+    ],
+    [
+     "About five hundred shops, from Ueno to Okachimachi.",
+     "~500 shops, Ueno to Okachimachi."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Ameyoko, not a shut Tsukiji",
+    "small": "Open every day · ~500 shops"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_ameyoko_c.jpg",
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Ameyoko, late Dec"
+     }
+    ],
+    [
+     "v2_sunamachi_c.jpg",
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Sunamachi Ginza"
+     }
+    ],
+    [
+     "v2_30776363.mp4",
+     1.0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Oden ~¥100"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Ameyoko in the last days of December.",
+     "Two: Ameyoko in late December?"
+    ],
+    [
+     "Tokyo crowds in to buy New Year food.",
+     "Tokyo crowds in for New Year food."
+    ],
+    [
+     "Go to Sunamachi Ginza: a hundred and eighty shops, oden from about a hundred yen.",
+     "Sunamachi Ginza: 180 shops, oden ~¥100."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Sunamachi Ginza, not a packed Ameyoko",
+    "small": "180 shops · oden ~¥100"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v2_30683352.mp4",
+     0.5,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "After lunch: closing"
+     }
+    ],
+    [
+     "v2_togoshi_c.jpg",
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Togoshi Ginza: 1.3 km"
+     }
+    ],
+    [
+     "v2_36549265.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Tsukiji after lunch. Counters are closing.",
+     "Three: Tsukiji after lunch? Counters closing."
+    ],
+    [
+     "Go to Togoshi Ginza: one point three kilometres, four hundred shops.",
+     "Togoshi Ginza: 1.3 km, 400+ shops."
+    ],
+    [
+     "Go late afternoon. Send this to your travel mate.",
+     "Go late afternoon. Send this to your travel mate."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Togoshi Ginza in the afternoon",
+    "small": "1.3 km · 400+ shops"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_11556562.mp4",
+     0.5
+    ],
+    [
+     "v2_36549267.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our one-day Tokyo market route.",
+     "Comment DM for our one-day Tokyo market route."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo markets: skip these 3, go here instead 🐟🍢\nTokyo food this winter\n\n1️⃣ Tsukiji on a Sunday or Wednesday → Ameyoko\nTsukiji Outer Market's own calendar marks Sundays, national holidays and most Wednesdays as closing days, and it's closed 31 Dec–4 Jan. Ameyoko is open every day: about 500 shops along the tracks from Ueno to Okachimachi. Mostly cash.\n\n2️⃣ Ameyoko in the last days of December → Sunamachi Ginza\nJust before New Year, Tokyo crowds into Ameyoko to buy holiday food. Sunamachi Ginza in Koto City has about 180 shops, with oden simmering in shop windows and most snacks around ¥100.\n\n3️⃣ Tsukiji after lunch → Togoshi Ginza\nTsukiji is best 9:00–13:00; by mid-afternoon most counters are closing. Togoshi Ginza runs about 1.3 km with 400+ shops and is liveliest in the late afternoon. Try a croquette.\n\nTsukiji is still worth it — on a market day, in the morning.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our one-day Tokyo market route and the closing calendar.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Aimaimyi (CC BY-SA 3.0), Dick Thomas Johnson (CC BY 2.0), ivva (CC BY-SA 2.0), OiMax (CC BY 2.0).\n\n#Tokyo #TokyoFood #JapanTravel #Tsukiji #JapanWinter"
+}
