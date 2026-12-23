@@ -1662,7 +1662,7 @@ Ling 18:02: "你的目标就是必须要确保3个有 animation…每一天会�
 Ling 18:56: "刚才我说错了…那个不用做 page，你最后就说 DM for 什么什么 guide，比如 DM for free shopping guide…或者 for Osaka travel guide 还是什么 niche，你自己 random test 一下".
 - Do NOT build etiquette / rules / tourist-trap pages for these Reels and do NOT skip a topic because no page covers it. The "DO/DON'T GUIDES WANTED" list in TOPICS.md is closed (guides / Discover runs: ignore it).
 - The ending just offers a guide we ALREADY have, loosely related is fine. Rotate these three kinds and note which one in the spec ("ending_kind": "shopping" | "city" | "niche") so the daily report can compare DMs per kind:
-  1. shopping — "Comment DM for our free Japan shopping guide" (wordings to rotate: free shopping guide / what's cheaper in Japan, free). Keyword = the shopping-guide one. Only for Japan-wide, Tokyo or Osaka topics, never Hokkaido ones. These count toward the day's shopping Reels.
+  1. shopping — "Comment DM for our free Japan shopping guide" (wordings to rotate: free shopping guide / what's cheaper in Japan, free). Keyword = the shopping-guide one. Allowed on Hokkaido / Sapporo topics too (Ling 23 Dec 19:11: "北海道那么多人看 应该也可以" — this lifts the old no-shopping-on-Hokkaido rule for Reel endings; include Hokkaido in the test and compare). These count toward the day's shopping Reels.
   2. city — "Comment DM for our Osaka travel guide" (or Tokyo / Kyoto / Sapporo: the city the Reel is set in, sending that city's starter guide page).
   3. niche — a specific existing guide close to the topic (e.g. kushikatsu → the Shinsekai counters guide, touts → where we'd eat near Dotonbori).
 - Aim for roughly a third each over a week; the travel-ending rule stays (one thing in the ending, the shopping line otherwise lives only in the DM).
