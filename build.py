@@ -1741,6 +1741,7 @@ DMBOOK_CUSTOM={
  "sapporo-station-to-jozankei-onsen-bus.html":["If you'd rather not juggle bus times at all: there are Jozankei day tours from Sapporo with the onsen included and the ride back sorted. It's on Klook here if it helps:"],   # 19 Dec, KAPPA Reel
  "daimaru-sapporo-food-hall.html":["If you'd like someone to take you round the food in Sapporo: there are evening food tours where an English-speaking guide orders with you (seafood, ramen, soup curry). It's on Klook here if it helps:"],   # 19 Dec, DAIMARU Reel
  "namba-station-exit-for-dotonbori.html":["Fun one while you're there: a short boat ride under the Dotonbori bridges, a few minutes from the exit. It's on Klook here if it helps:"],
+ "osaka-live-like-a-local.html":["If you'd like a local to show you the food side of Osaka first: there are Osaka food tours where a guide orders for you and explains what you're eating, then you can go back on your own. It's on Klook here if it helps:"],   # 23 Dec self-review, LOCAL (Osaka packed vs worth it, 10 DMs/24 h)
  "osaka-local-markets.html":["If you want someone to show you how the stalls work: there are Osaka food tours where a local guide orders for you and explains what you're eating. It's on Klook here if it helps:"],
  "osaka-dishes-visitors-never-order.html":["If you'd like someone to order for you: there are Osaka food tours through Shinsekai and Namba with a guide who knows these dishes. It's on Klook here if it helps:"],
  "akashiyaki-vs-osaka-takoyaki.html":["If you want to try a bunch of them in one go: there are Osaka street-food tours with someone who knows the stalls. It's on Klook here if it helps:"],
@@ -1839,6 +1840,7 @@ DMBOOK={
  "sapporo-station-to-jozankei-onsen-bus.html":("a Jozankei day trip","https://klook.tpx.lu/CoMCi6GP"),   # 19 Dec, KAPPA Reel
  "daimaru-sapporo-food-hall.html":("a Sapporo food tour","https://klook.tpx.lu/cvRC4PP9"),   # 19 Dec, DAIMARU Reel, same link as SOUPCURRY
  "namba-station-exit-for-dotonbori.html":("a Dotonbori river cruise","https://klook.tpx.lu/XQZMNB9c"),
+ "osaka-live-like-a-local.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),   # 23 Dec self-review, LOCAL
  "osaka-local-markets.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),
  "osaka-dishes-visitors-never-order.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),
  "akashiyaki-vs-osaka-takoyaki.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),
