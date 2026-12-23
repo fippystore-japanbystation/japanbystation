@@ -264,7 +264,7 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
 _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="For first-timers") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
 _links_inner=(_LB_CSS+'<main class="lbw"><div class="lhd"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="56" height="56">'
  +'<div><h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p></div></div>'
- +_lb("/discover/","Discover Japan","Not sure what to do in Japan? Browse fun activities and places to go, and save the ones you love",cls="main",ext=False,ic="✨",tag="New")
+ +_lb("/discover/","Discover Japan","We lead you step by step to the Japan activities and places that suit you",cls="main",ext=False,ic="✨",tag="New")
  +_lb("/shopping-guide/","Ultimate Shopping Guide in Japan","What's really worth buying in Japan: we compare the prices with other countries for you",cls="shop",ext=False,ic="🛍️",tag="Shopping · Free")  # Ling 20 Dec 13:02: shopping section, more products later
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
    # Ling 17 Dec 07:40: a place people can click straight into the Beta
