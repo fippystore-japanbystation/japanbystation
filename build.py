@@ -1911,6 +1911,8 @@ DMBOOK={
 
 # keywords.json for the Instagram comment -> DM workflow (one unique keyword per guide)
 _kw={}
+try: _DMH={k:v for k,v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"brain","dm-human-lines.json"),encoding="utf-8")).items() if not k.startswith("_")}
+except Exception: _DMH={}
 for g in sorted(ALLG,key=lambda g:g.get("date","")):
     k=g.get("keyword")
     if not k: continue
@@ -1918,7 +1920,12 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     _kw[k]={"url":"https://japanbystation.com/"+g["slug"][:-5],"title":g["title"]}
     # TEASER (Ling 11 Dec 16:19): one short line between the guide link and the booking line, saying what's in the guide, so the DM isn't a hard sell.
     _card=(g.get("card") or "").strip()
-    if _card: _kw[k]["teaser"]={"lines":[f"{_l} {_card}" for _l in ("In short:","Quick look at what's inside:","The short version:","What's in it:")]}
+    if _card: _kw[k]["teaser"]={"lines":[f"{_l} {_card}" for _l in ("Here's what we get into:","A little of what's inside:","What you'll find in there:")]}   # Ling 23 Dec 22:29: no more "What's in it:" label
+    # Ling 23 Dec 22:29: the hint must sound like a person ("we cover 3 places, quiet streets…"). Hand-written lines win (brain/dm-human-lines.json).
+    _hl=_DMH.get(k)
+    if _hl:
+        _kw[k]["teaser"]={"lines":[_hl[0]]}
+        _kw[k]["dml"]={"short":_hl[1]} if _hl[1] else {}
     if g["slug"] in DMBOOK:
         _lines=DMBOOK_CUSTOM.get(g["slug"]) or [t.replace("{x}",DMBOOK[g["slug"]][0]) for t in DMBOOK_LINES]
         _kw[k]["book"]={"text":_lines[0],"lines":_lines,"url":DMBOOK[g["slug"]][1]}
