@@ -124,6 +124,7 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        # 22 Dec
        "kinosaki-onsen": ("kinosaki-onsen-from-osaka-winter-crab", "h-baths", "h-train"),
        "kusatsu-onsen": ("kusatsu-onsen-from-tokyo-bus-or-train", "h-baths", "h-train"),
+       "karuizawa-prince-snow": ("tokyo-snow-day-trips-to-book", "h-karui", "h-diff"),
        "tombori-cruise": ("namba-station-exit-for-dotonbori", "~h-do", "h-route"),
        "koyasan": ("koyasan-day-trip-or-temple-stay", "h-b", "h-a"),
        "wakayama-castle": ("wakayama-castle-and-kuroshio-market-without-a-car", "h-a", "h-c"),

@@ -42,7 +42,7 @@ XT = {
  "tokyo-national-museum": "Spend a Rainy Afternoon at the Tokyo National Museum",
  "himeji-castle": "Climb Himeji Castle's Original Keep in Your Socks", "kinosaki-onsen": "Bathe Your Way Through Kinosaki, Then Eat Snow Crab", "rokko-night-view": "Watch Kobe and Osaka Bay Light Up from Mount Rokko",
  "kobe-kitano": "Walk Kobe Downhill, from Old Merchant Houses to the Harbour", "todaiji-kasuga": "Walk from Nara's Great Buddha to Kasuga's Lanterns",
- "kawaguchi-bike": "Cycle Lake Kawaguchi to the Fuji Viewpoints", "gala-yuzawa": "Take the Bullet Train Straight to a Ski Slope", "kusatsu-onsen": "Soak Around Kusatsu's Steaming Yubatake and Watch the Yumomi",
+ "kawaguchi-bike": "Cycle Lake Kawaguchi to the Fuji Viewpoints", "gala-yuzawa": "Take the Bullet Train Straight to a Ski Slope", "kusatsu-onsen": "Soak Around Kusatsu's Steaming Yubatake and Watch the Yumomi", "karuizawa-prince-snow": "Ski Ten Minutes from Karuizawa's Bullet-Train Station",
  "lake-ashi": "Cross Lake Ashi by Boat to Hakone Shrine's Red Torii", "ginzan-onsen": "See Ginzan Onsen's Gas Lamps in the Snow",
  "ishikari-snowshoe": "Snowshoe a Wild Winter Beach, Picnic on the Snow",
  "tombori-cruise": "Glide Under Dotonbori's Neon on a Canal Boat", "koyasan": "Sleep in a Temple on Mount Koya and Walk Okunoin's Lanterns",
