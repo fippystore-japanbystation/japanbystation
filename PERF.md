@@ -1169,3 +1169,4 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - #49 slippers (no shoes on the raised floor, toilet slippers stay inside) → shoes-off-in-japan-dont-do-these-2 (24 Dec)
 - #7 ramen ticket machine (+ spare "free water, self-service") → ramen-shop-japan-dont-sit-down-first (24 Dec)
 - #28 pay in yen + #43 bring some cash (not animated, viral) → card-in-japan-choose-yen-carry-cash (24 Dec)
+- #14 passport + #24 found a wallet (not animated, footage + stamps) → japan-passport-and-lost-wallet-2-rules (24 Dec)

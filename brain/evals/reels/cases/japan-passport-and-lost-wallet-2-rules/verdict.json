@@ -1,0 +1,12 @@
+{
+ "slug": "japan-passport-and-lost-wallet-2-rules",
+ "spec": "reel/specs/japan-passport-and-lost-wallet-2-rules.json",
+ "video": "reel/out/japan-passport-and-lost-wallet-2-rules.mp4",
+ "why_in_set": "sprint run 24 Dec ~07:50 MYT: do/don't footage-only (no cutaway) with DON'T / DO THIS tags + stamp sfx, 50-facts #14 passport + #24 found wallet, shopping ending (ending_kind shopping)",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo police car, passport on a laptop, locking a safe, Tokyo crossing, hand holding a passport, wallet in hand, wallet with cash, police car, Tokyo streets)": {"pass": true, "why": "police car is a real Japanese (Keishicho) car; passports are generic props, no place claimed on screen"},
+  "J2 facts read this run on JNTO local laws, GOV.UK Japan safety, NPA lost-property (pickedup-road)": {"pass": true, "why": "7 days, police box, 5-20%, embezzlement of lost property, phones/cards not to the finder; no fine figures"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "hands only up close; street people mid-distance"}
+ },
+ "grader_note": "shopping ending by design"
+}

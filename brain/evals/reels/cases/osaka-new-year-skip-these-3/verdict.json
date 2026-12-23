@@ -1,0 +1,11 @@
+{
+ "slug": "osaka-new-year-skip-these-3",
+ "spec": "reel/specs/osaka-new-year-skip-these-3.json",
+ "video": "reel/out/osaka-new-year-skip-these-3.mp4",
+ "why_in_set": "sprint run 24 Dec ~07:10 MYT: vs SKIP / GO HERE (wording A), Osaka category 'New Year', time-sensitive viral (castle keep closed -> Todaiji gate free 0:00-8:00; Sumiyoshi midnight -> 2/3 Jan + Hankai tram ¥240; Takashimaya/Hankyu shut 1-2 Jan -> Kintetsu Harukas sale 2 Jan 9:30)",
+ "judge": {
+  "J1 visuals match each sentence (Sumiyoshi courtyard + hall, Osaka Castle keep, red-white train at night, Todaiji hall, platform at night, shrine lanterns, orange Hankai tram, mall escalators, crowded mall, paper bags, Nandaimon, Todaiji)": {"pass": true, "why": "Osaka/Nara real places on the named lines; generic train/mall/bags only under lines that name no place on screen (tags say 'Closed 1-2 Jan' / 'First sale: 2 Jan, 9:30'); checked on the final render"},
+  "J2 facts from our guide (operators/shrine/store pages, checked 16 Dec) + Todaiji re-checked this run (weathernews hatsumoude 2027)": {"pass": true, "why": "every number in the Reel is in the guide or the re-check"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds mid-distance; priests/shrine maiden from behind/side at distance"}
+ }
+}

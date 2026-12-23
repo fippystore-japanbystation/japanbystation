@@ -1,0 +1,242 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-new-year-skip-these-3",
+ "format": "vs",
+ "test": "vs-skip",
+ "viral": true,
+ "keyword": "OSAKANEWYEAR",
+ "guide": "new-year-in-osaka-2026-2027",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka New Year",
+ "angle": "new-year",
+ "opening_type": "f-skip-go-here",
+ "hook_type": "SKIP / GO HERE (wording A, Ling 22 Dec 21:32), Osaka category edition 'New Year' (Ling 23 Dec 14:11), 3 pairs, time-sensitive",
+ "opening_clip": "pexels:31387474 Sumiyoshi Taisha, priests and a shrine maiden walking across the courtyard (Osaka)",
+ "emph": [
+  "midnight",
+  "2 million",
+  "¥240",
+  "9:30",
+  "6"
+ ],
+ "pronounce": [
+  "Todaiji",
+  "Sumiyoshi",
+  "Nankai",
+  "Kintetsu",
+  "Namba",
+  "Tennoji",
+  "Takashimaya",
+  "Hankyu",
+  "Abeno",
+  "Harukas"
+ ],
+ "promise": "vs Reel (SKIP / GO HERE), Osaka New Year. Facts from our guide new-year-in-osaka-2026-2027 (operators' notices + shrine/store pages, checked 16 Dec 2026): Osaka Castle keep closed 28 Dec-1 Jan (reopens 2 Jan); Kintetsu runs all night Osaka-Namba-Kintetsu-Nara every 20-30 min on 31 Dec; Sumiyoshi Taisha ~1.5-2 million visitors over the first days (Jorudan, Walkerplus), open 22:00 31 Dec to 20:00 1 Jan, 6:00-19:00 on 2-3 Jan; Nankai runs no all-night trains; Hankai tram Tennoji-ekimae to Sumiyoshi-toriimae 17 min, flat ¥240 (Hankai fare page); Takashimaya Osaka + Hankyu Umeda closed 1-2 Jan, Hankyu first sale 3 Jan 9:30; Kintetsu Abeno Harukas first sale 2 Jan 9:30. Todaiji re-checked THIS RUN (weathernews.jp hatsumoude 2027 page): Great Buddha Hall middle gate opens 0:00 on 1 Jan 2027, free until 8:00, viewing window open. DM OSAKANEWYEAR = the full guide: who runs all night (JR Loop Line to ~3:00, Keihan all night), Osaka Tenmangu, day-by-day closures, Toka Ebisu 9-11 Jan = more than the Reel.",
+ "hook": {
+  "tag": "OSAKA NEW YEAR",
+  "lines": [
+   "New Year in Osaka?",
+   "Skip these 3"
+  ],
+  "short": "Osaka New Year:|skip these 3"
+ },
+ "cover": {
+  "title": "Osaka New Year|[skip these 3]",
+  "category": "OSAKA NEW YEAR",
+  "color": "coral",
+  "clip": "v2_31387474.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_31387474.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "New Year in Osaka? Skip these three.",
+     "New Year in Osaka? Skip these 3."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_31980663.mp4",
+     0.0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Castle tower: closed to 1 Jan"
+     }
+    ],
+    [
+     "v2_17440334.mp4",
+     2.0
+    ],
+    [
+     "v2_32111777.mp4",
+     0.0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Todaiji, Nara: free 0:00-8:00"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Osaka Castle's tower is closed until New Year's Day.",
+     "One: Osaka Castle's tower? Closed until New Year's Day."
+    ],
+    [
+     "Take Kintetsu to Nara instead. It runs all night from Namba.",
+     "Take Kintetsu to Nara instead. It runs all night from Namba."
+    ],
+    [
+     "At midnight, Todaiji's Great Buddha Hall gate opens, free until eight.",
+     "At midnight Todaiji's Great Buddha Hall gate opens, free until 8."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Nara at midnight, not the castle",
+    "small": "Todaiji gate free 0:00-8:00 on 1 Jan"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_31387565.mp4",
+     1.0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Sumiyoshi at midnight"
+     }
+    ],
+    [
+     "v2_41261920.mp4",
+     1.0
+    ],
+    [
+     "v2_31387639.mp4",
+     0.5
+    ],
+    [
+     "v2_31387581.mp4",
+     2.0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Tram to the gate: ¥240"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Sumiyoshi Taisha at midnight. Up to two million people, no late trains back.",
+     "Two: Sumiyoshi Taisha at midnight? Up to 2 million people, no late trains back."
+    ],
+    [
+     "Go on the second or third, from six a m.",
+     "Go on the 2nd or 3rd, from 6 a.m."
+    ],
+    [
+     "The old tram from Tennoji stops at the gate. Two hundred forty yen.",
+     "The old tram from Tennoji stops at the gate. ¥240."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Sumiyoshi on 2 or 3 Jan",
+    "small": "From 6:00 · tram to the gate ¥240"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v2_36108273.mp4",
+     1.0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Closed 1-2 Jan"
+     }
+    ],
+    [
+     "v2_15007111.mp4",
+     2.0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "First sale: 2 Jan, 9:30"
+     }
+    ],
+    [
+     "v2_7647816.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Takashimaya and Hankyu are shut on the first and second.",
+     "Three: Takashimaya and Hankyu? Shut on the 1st and 2nd."
+    ],
+    [
+     "Kintetsu at Abeno Harukas starts its sale on the second, at nine thirty.",
+     "Kintetsu at Abeno Harukas starts its sale on the 2nd, at 9:30."
+    ],
+    [
+     "Hankyu waits for the third.",
+     "Hankyu waits for the 3rd."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Harukas sale on 2 Jan",
+    "small": "9:30 · Hankyu not until 3 Jan"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_17431600.mp4",
+     0.5
+    ],
+    [
+     "v2_32111776.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for the all-night train plan.",
+     "Send this to your travel mate. Comment DM for the all-night train plan."
+    ]
+   ]
+  }
+ ],
+ "caption": "New Year in Osaka? Skip these 3 🎍👎👍\nOsaka New Year\n\n1️⃣ Osaka Castle's tower → Todaiji in Nara at midnight\nThe castle keep is closed 28 December to 1 January (the park stays open). Kintetsu runs all night between Osaka-Namba and Nara on 31 December, and at midnight Todaiji opens the Great Buddha Hall's middle gate: free until 8:00 on 1 January, with the big window open so you can see the Buddha's face.\n\n2️⃣ Sumiyoshi Taisha at midnight → the morning of 2 or 3 January\nOsaka's biggest New Year shrine gets about 1.5–2 million visitors over the first days, and Nankai runs no all-night trains. On 2–3 January it opens at 6:00, trains run normally, and the old Hankai tram from Tennoji-ekimae stops right at the gate (17 min, flat ¥240).\n\n3️⃣ Takashimaya and Hankyu Umeda → Kintetsu at Abeno Harukas\nTakashimaya Osaka and Hankyu Umeda are closed on 1 and 2 January; Hankyu's first sale is on the 3rd. Kintetsu at Abeno Harukas holds its first sale on 2 January from 9:30.\n\nSumiyoshi at midnight is still worth it if you want the drums — just book a taxi back.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the all-night train plan: who runs after midnight on 31 Dec and where to stay so you can ride home.\n\n🎥 Video clips: Pexels.\n\n#Osaka #OsakaTravel #JapanNewYear #Nara #JapanTravel"
+}
