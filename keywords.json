@@ -1627,6 +1627,13 @@
     "What's in it: Hungry at Namba? 30 picks: breakfast from 7:00, ramen inside the Kintetsu gates, sukiyaki above Exit 11, ramen to 2:30."
    ]
   },
+  "book": {
+   "text": "If you'd rather not pick a place off the street around Dotonbori: there are Osaka food tours where a local guide takes you to the places and orders for you. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd rather not pick a place off the street around Dotonbori: there are Osaka food tours where a local guide takes you to the places and orders for you. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/food-near-namba-station"
+  },
   "region": "osaka"
  },
  "HAKATALOCKER": {
@@ -2918,6 +2925,13 @@
     "What's in it: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after."
    ]
   },
+  "book": {
+   "text": "If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/shinsekai-kushikatsu-where-to-eat"
+  },
   "dm": {
    "short": "Shinsekai kushikatsu",
    "pick": "dip once only, the sauce is shared.",
@@ -2935,6 +2949,13 @@
     "The short version: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after.",
     "What's in it: Daruma, Yaekatsu or Omiya: where to eat kushikatsu in Shinsekai, the one-dip rule, and Tsutenkaku after."
    ]
+  },
+  "book": {
+   "text": "If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:",
+   "lines": [
+    "If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/shinsekai-kushikatsu-where-to-eat"
   },
   "dm": {
    "short": "Shinsekai kushikatsu",

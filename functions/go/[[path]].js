@@ -222,7 +222,9 @@ const MAP = {
 "klook/sapporo-winter-evenings-to-book-2": "https://klook.tpx.lu/bNJYHrEh",
 "klook/sapporo-winter-evenings-to-book-3": "https://klook.tpx.lu/cvRC4PP9",
 "klook/tokyo-night-walks": "https://klook.tpx.lu/rGXFlBSM",
-"klook/osaka-live-like-a-local": "https://klook.tpx.lu/WovzW3ZA"
+"klook/osaka-live-like-a-local": "https://klook.tpx.lu/WovzW3ZA",
+"klook/food-near-namba-station": "https://klook.tpx.lu/WovzW3ZA",
+"klook/shinsekai-kushikatsu-where-to-eat": "https://klook.tpx.lu/WovzW3ZA"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
