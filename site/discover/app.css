@@ -380,6 +380,20 @@ details.all .tblw{margin:10px 0 0}
 .hasbar .toast{bottom:150px}@media(min-width:900px){.hasbar .toast{bottom:96px}.catgrid .tile:nth-child(n+7){display:flex}.catgrid .tile:nth-child(n+9){display:none}.catgrid .tile{height:170px}}
 @media(min-width:900px){.row .tile.big{width:auto}.row .mc{width:auto}}
 
+/* Home groups + big region picker (Ling 23 Dec 19:39) */
+.hsub{margin:2px 0 12px;color:#2f3640;font-size:15.5px;line-height:1.45;max-width:640px}.h3sub{margin:-4px 16px 10px}
+.hsec.h15{border-top:1px solid var(--line);padding-top:26px;padding-bottom:22px;margin-top:10px}
+.hsec.h15.band{background:#F3EDE4;border-top-color:transparent}
+.rpick{padding:16px 16px 10px}.rpick h2{font-size:22px;margin:0 0 2px}.rpick .hsub{margin-bottom:12px}
+.rcards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.rcard{display:flex;align-items:center;gap:10px;min-height:64px;padding:8px 10px 8px 8px;border-radius:16px;border:2px solid #cfc6b8;background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .1s}
+.rcard img{width:48px;height:48px;border-radius:11px;object-fit:cover;flex:0 0 auto;background:#e9e2d8}
+.rcard span{display:flex;flex-direction:column;min-width:0}.rcard b{font-size:18px;line-height:1.15}.rcard small{font-size:13px;color:#4b525a;margin-top:2px}
+.rcard:hover{border-color:var(--red);box-shadow:var(--sh)}.rcard:active{transform:scale(.98)}
+.rcard.on{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 4px 14px rgba(200,16,46,.28)}.rcard.on small{color:#ffe3e7}
+@media(min-width:900px){.rpick{padding:22px 0 12px}.rpick h2{font-size:28px}.rcards{grid-template-columns:repeat(4,1fr);gap:14px}.rcard{min-height:80px;padding:10px 14px 10px 10px}.rcard img{width:60px;height:60px}.rcard b{font-size:20px}.rcard small{font-size:14px}
+ .hsec.h15.band{border-radius:20px;padding-left:24px;padding-right:24px}.h3sub{margin-left:0}}
+
 /* public beta */
 .demo{display:none!important}.betapill{font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#9A4A00;background:#FFE9D6;border-radius:999px;padding:5px 8px;margin-left:8px;white-space:nowrap}.allg{font-size:13px;color:#6b6257;margin-left:10px;text-decoration:underline;white-space:nowrap}@media(max-width:600px){.allg{display:none}.betapill{font-size:10px;padding:4px 6px}}
 .shopg{margin-left:10px;white-space:nowrap;text-decoration:none;font:700 13px/1 Inter,system-ui,sans-serif;color:#7a1d14;background:linear-gradient(90deg,#FFE7B8,#FFD2C8);border-radius:999px;padding:7px 11px}.shopg small{font-size:10px;background:#fff;border-radius:999px;padding:2px 6px;margin-left:4px;color:#b3261e}@media(max-width:600px){.shopg{font-size:12px;padding:6px 9px;margin-left:6px}.shopg small{display:none}}

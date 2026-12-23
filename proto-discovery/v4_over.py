@@ -60,6 +60,11 @@ XT = {
  "koishikawa-korakuen": "Stroll a Samurai Lord's Garden Under Plum Blossom", "yushima-tenjin": "See Plum Blossom at Tokyo's Shrine of Learning",
  "oji-kite-market": "Buy a Kite That Keeps Fire from the House", "midtown-ice-rink": "Skate on Real Ice Among Roppongi's Towers",
  "niseko-snowshoe": "Snowshoe to a Frozen Lake for Tea in Niseko",
+ "kobe-luminarie": "Walk Under Kobe's Arches of Light", "kasuga-mantoro": "See 3,000 Lanterns Lit at Kasuga Taisha on Setsubun",
+ "nara-rurie": "Follow a Line of Blue Light Through Nara Park", "domyoji-plum": "Walk Among Plum Blossom at Eye Height",
+ "hari-kuyo": "Watch Asakusa Lay Old Needles to Rest in Tofu", "yeti": "Sled Down a Slope with Mount Fuji Behind You",
+ "fujiten": "Play in Fuji's Snow, Then See It Across Lake Kawaguchi", "iwappara": "Ride a 634-Metre Sled Run in Deep Niigata Snow",
+ "hakodate-winter-fireworks": "Catch Ten Minutes of Fireworks Over Hakodate's Winter Sea",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -107,6 +112,11 @@ FIX = {
  "yushima-tenjin": dict(walk="About 2 min from Yushima Exit 3"),
  "oji-kite-market": dict(walk="7 min from JR Oji North Exit"),
  "niseko-snowshoe": dict(walk="Meet in front of .Base, next to the Ace Gondola base station"),
+ "kobe-luminarie": dict(walk="Higashi-Yuenchi and the old Foreign Settlement are a short walk from JR Motomachi / Sannomiya"),
+ "kasuga-mantoro": dict(walk="Kasuga Taisha is beyond Nara Park; walk back to Kintetsu-Nara after the lanterns"),
+ "nara-rurie": dict(walk="About 5 min from Kintetsu-Nara"),
+ "domyoji-plum": dict(walk="3 min from Domyoji Station"),
+ "hari-kuyo": dict(walk="Awashima-do is beside Senso-ji's main hall"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}

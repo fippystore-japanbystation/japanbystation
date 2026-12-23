@@ -10,7 +10,7 @@
   "Food experiences": 13,
   "Ordinary restaurants": 56,
   "Stations & transport": 4,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 88,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 89,
   "  · on map (exact pin)": 71,
   "  · with photo": 74,
   "  · with Our Take": 43,
@@ -18,20 +18,20 @@
  },
  "osaka": {
   "Sights & attractions": 22,
-  "Nature": 5,
+  "Nature": 6,
   "Towns & neighbourhoods": 2,
   "Experiences": 7,
-  "Seasonal events": 10,
+  "Seasonal events": 12,
   "Hotels & stays": 0,
   "Onsen & ryokan": 2,
   "Food experiences": 3,
   "Ordinary restaurants": 96,
   "Stations & transport": 4,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 59,
-  "  · on map (exact pin)": 57,
-  "  · with photo": 52,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 63,
+  "  · on map (exact pin)": 61,
+  "  · with photo": 54,
   "  · with Our Take": 8,
-  "  · needs verification": 18
+  "  · needs verification": 20
  },
  "tokyo": {
   "Sights & attractions": 22,
@@ -44,11 +44,11 @@
   "Food experiences": 8,
   "Ordinary restaurants": 101,
   "Stations & transport": 6,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 70,
-  "  · on map (exact pin)": 68,
-  "  · with photo": 65,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 74,
+  "  · on map (exact pin)": 72,
+  "  · with photo": 67,
   "  · with Our Take": 8,
-  "  · needs verification": 16
+  "  · needs verification": 17
  },
  "kyoto": {
   "Sights & attractions": 11,

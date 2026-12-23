@@ -206,6 +206,9 @@ function answerCard(s) { const g = D.guides[s] || {}; return `<a class="answer" 
 const row = (html, cls = "") => `<div class="row ${cls}">${html}</div>`;
 
 // ---------- HOME ----------
+function regionPick() { /* Ling 23 Dec 19:39: big, obviously tappable region picker on the home */
+  const cnt = k => ALLP.filter(p => p.region === k && p.kind !== "station" && p.kind !== "stay" && p.kind !== "foodgroup" && !p.rest && (!evInfo(p) || evInfo(p).st !== "past")).length;
+  return `<section class="rpick" aria-label="Where are you going?"><h2>Where are you going?</h2><p class="hsub">Pick a region. Everything below changes to match.</p><nav class="rcards">${Object.entries(REGIONS).map(([k, r]) => `<a class="rcard${k === RGN ? " on" : ""}" href="#/r/${k}" ${k === RGN ? 'aria-current="true"' : ""} onclick="ev('discover_region',{region:'${k}'})"><img src="${esc((r.hero && (r.hero.imgM || r.hero.img)) || "")}" alt="" onerror="this.style.visibility='hidden'"><span><b>${esc(r.name)}</b><small>${cnt(k)} things to do</small></span></a>`).join("")}</nav></section>` }
 function regionTabs() { return `<nav class="rtabs" aria-label="Region">${Object.entries(REGIONS).map(([k, r]) => `<a class="${k === RGN ? "on" : ""}" href="#/r/${k}" onclick="ev('discover_region',{region:'${k}'})">${esc(r.name)}${r.beta ? "" : ""}</a>`).join("")}</nav>` }
 const gimg = s => (D.guides[s] || {}).img || "";
 const pimg = (pid, g) => (PL[pid] && PL[pid].img) || gimg(g);
@@ -253,17 +256,17 @@ function home() {
   used.clear(); const todo6 = take([...worthAll, ...withImg(colPlaces(COL(feelIds[0]) || feel[0]))].filter(okP).concat(D.places.filter(okP)), 10);
   const sev2 = sevAll.filter(p => p.img && !used.has(p.id)).slice(0, 6);
   const feel8 = feel.slice(0, 10);
-  V().innerHTML = `${regionTabs()}${tripBar()}
+  V().innerHTML = `${regionPick()}${tripBar()}
   <section class="story one" id="story"><a class="slide hero0" href="#/explore?go=1">${hero.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(hero.imgM)}"><img src="${esc(hero.img)}" alt="" style="--pos:${hero.pos || "50% 50%"};--posm:${hero.posM || hero.pos || "50% 50%"}"></picture>` : `<img src="${esc(hero.img)}" alt="">`}<div class="cap"><h1>${esc(hero.t)}</h1><p>Find things to do. Save what you love.</p><span class="more">Explore all ${allTodo.length} things to do ${SV(IC.arrow, 16)}</span></div>${hero.credit ? `<small class="hcred">${esc(hero.credit)}</small>` : ""}</a></section>
   <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="What do you want to do in ${esc(RC.name)}?" aria-label="Search"><button>Search</button></form>
-  <section class="sec hsec h15"><div class="sh2"><h2>What would you like to explore?</h2></div><div class="catgrid">${feel8.map(c => tile(c)).join("")}</div>
-   <h3 class="h3s">How much time do you have?</h3><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
-  <section class="sec hsec h15"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
+  <section class="sec hsec h15"><div class="sh2"><h2>What would you like to explore?</h2><p class="hsub">Pick what you like and we show the places that match.</p></div><div class="catgrid">${feel8.map(c => tile(c)).join("")}</div>
+   <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we only show what fits.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
+  <section class="sec hsec h15 band"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap ♡ to save one for later.</p></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
    <a class="bigbtn" href="#/explore?go=1">View all ${allTodo.length} things to do ${SV(IC.arrow, 15)}</a></section>
-  ${sev2.length ? `<section class="sec hsec h15"><div class="sh2"><h2>${R ? "On during your visit" : "Seasonal events"}</h2></div>${row(sev2.map(p => mcard(p, R)).join(""), "mrow")}</section>` : ""}
-  ${more.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Not sure what to choose?</h2></div>${row(more.map(s => `<a class="tile big" href="${s.href}"><img loading="lazy" src="${esc(s.img)}" alt="" onerror="this.style.visibility='hidden'"><span>${esc(s.t)}<small>${esc(s.s || "")}</small></span></a>`).join(""), "tiles")}<a class="bigbtn soft" href="#/inspire">Inspire me ${SV(IC.arrow, 15)}</a></section>` : ""}
-  ${reels.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Seen on Instagram</h2></div>${row(reels.map(c => tile(c)).join(""), "tiles")}</section>` : ""}
-  <section class="sec hsec h15"><a class="gline" href="#/guides">${SV(IC.book, 18)}<span><b>Guides and travel essentials</b><small>Where to stay, getting around, airport, passes, what to book</small></span>${SV(IC.arrow, 16)}</a></section>`;
+  ${sev2.length ? `<section class="sec hsec h15"><div class="sh2"><h2>${R ? "On during your visit" : "Seasonal events"}</h2><p class="hsub">${R ? "Events on during your dates. Tap one to see times and how to get there." : "On for a short time this winter. Tap one to see dates and how to go."}</p></div>${row(sev2.map(p => mcard(p, R)).join(""), "mrow")}</section>` : ""}
+  ${more.length ? `<section class="sec hsec h15 band"><div class="sh2"><h2>Not sure what to choose?</h2><p class="hsub">Ready-made sets of places if you'd rather not choose one by one.</p></div>${row(more.map(s => `<a class="tile big" href="${s.href}"><img loading="lazy" src="${esc(s.img)}" alt="" onerror="this.style.visibility='hidden'"><span>${esc(s.t)}<small>${esc(s.s || "")}</small></span></a>`).join(""), "tiles")}<a class="bigbtn soft" href="#/inspire">Inspire me ${SV(IC.arrow, 15)}</a></section>` : ""}
+  ${reels.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Seen on Instagram</h2><p class="hsub">Places from our Reels, all in one set.</p></div>${row(reels.map(c => tile(c)).join(""), "tiles")}</section>` : ""}
+  <section class="sec hsec h15"><div class="sh2"><h2>Guides &amp; essentials</h2><p class="hsub">Trains, passes, airport transfers and where to stay, all checked.</p></div><a class="gline" href="#/guides">${SV(IC.book, 18)}<span><b>Guides and travel essentials</b><small>Where to stay, getting around, airport, passes, what to book</small></span>${SV(IC.arrow, 16)}</a></section>`;
   $$(".esslist a").forEach(a => a.onclick = e => { e.preventDefault(); location.hash = "#/guides"; setTimeout(() => { const t = document.getElementById("e-" + a.dataset.e); t && t.scrollIntoView() }, 120) });
   let stSel = (T.st && START[T.st]) ? T.st : RC.hub, mSel = 60;
   const others = () => { const areas = {}; D.places.forEach(p => { if (p.kind !== "station" && !Object.values(START).includes(p.area)) areas[p.area] = (areas[p.area] || 0) + 1 }); const top = Object.entries(areas).filter(x => x[1] >= 2).sort((a, b) => b[1] - a[1]).slice(0, 14);
@@ -1267,6 +1270,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=20").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=21").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
