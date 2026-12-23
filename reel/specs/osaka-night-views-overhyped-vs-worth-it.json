@@ -1,0 +1,247 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-night-views-overhyped-vs-worth-it",
+ "format": "vs",
+ "test": "vs-overhyped",
+ "viral": true,
+ "keyword": "ROKKO",
+ "guide": "mount-rokko-night-view-back-to-osaka",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka nights this winter",
+ "angle": "views",
+ "opening_type": "f-overhyped-worth-it",
+ "hook_type": "OVERHYPED / WORTH IT (wording D, Ling 22 Dec 21:32), Osaka category edition 'night views' (Ling 23 Dec 14:11), 3 pairs",
+ "opening_clip": "pexels:36601615 Shinsekai neon arch at night with lit Tsutenkaku, people and scooters moving (vertical)",
+ "emph": [
+  "¥2,200",
+  "16",
+  "80",
+  "¥1,500",
+  "12:30",
+  "July",
+  "4:30",
+  "5:35"
+ ],
+ "pronounce": [
+  "Abeno",
+  "Harukas",
+  "Tsutenkaku",
+  "Rokko",
+  "Umeda",
+  "Shinsekai"
+ ],
+ "promise": "vs Reel (OVERHYPED / WORTH IT), Osaka night views. Facts: HARUKAS 300 deck (58-60F) ¥2,200, 9:00-22:00 (japan-guide.com, checked 23 Dec 2026); 16F open-air garden free, about 80 m up (namba-or-tennoji-30000-yen guide: Rurubu/Walkerplus quoting Abeno Harukas PR; free confirmed by japan-guide + Time Out 23 Dec, Time Out gives 10:00-18:00 so the Reel says 'go at sunset', no night claim). Tsutenkaku ¥1,500 (osaka-info.jp, checked 23 Dec), timed-entry tickets and evening slots can sell out (tsutenkaku.co.jp via shinsekai-kushikatsu guide, 6 Dec). Osaka Castle park + outside of keep free, keep lit after dark until 00:30 (osaka-castle-inside-or-just-the-park, castle's own site, 6 Dec). Rokko Tenrandai closed 10 Dec 2026 - early July 2027; Garden Terrace by ~16:30, sunset 16:49-16:58 in Dec, 17:35 bus down, back in Umeda ~19:30; last weekday bus 18:35 (mount-rokko-night-view-back-to-osaka, operator timetable 9 Dec). Each OVERHYPED has a concrete reason (price / slots sell out / closed). DM ROKKO = the full Rokko page: weekend late plan (20:45 bus to 11 Jan), Mt Maya alternative, Shidare observatory, cash-only cable, Feb sunsets = more than the Reel.",
+ "hook": {
+  "tag": "OSAKA NIGHTS",
+  "lines": [
+   "Osaka night views:",
+   "overhyped vs worth it"
+  ],
+  "short": "Osaka night views:|overhyped vs worth it"
+ },
+ "cover": {
+  "title": "Osaka night views|[overhyped vs worth it]",
+  "category": "OSAKA NIGHTS",
+  "color": "coral",
+  "clip": "v2_36601615.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_36601615.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka night views: overhyped versus worth it.",
+     "Osaka night views: overhyped vs worth it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_harukasview_osv.jpg",
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Harukas deck: ¥2,200"
+     }
+    ],
+    [
+     "v2_harukas_osv.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "16th floor garden: free"
+     }
+    ],
+    [
+     "v2_tennojipark_osv.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the paid Harukas deck, two thousand two hundred yen.",
+     "One: the paid Harukas deck, ¥2,200."
+    ],
+    [
+     "Ride to floor sixteen instead: an open garden, eighty metres up.",
+     "Floor 16 instead: open garden, ~80 m up."
+    ],
+    [
+     "It's free. Go at sunset.",
+     "It's free. Go at sunset."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Harukas 16F, not the paid deck",
+    "small": "Free · ~80 m up · go at sunset"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_tsutenkaku_night_c.jpg",
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Tsutenkaku: ¥1,500"
+     }
+    ],
+    [
+     "v2_31980659.mp4",
+     0.5,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Evening slots sell out"
+     }
+    ],
+    [
+     "v2_castle1_osv.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Osaka Castle park: free"
+     }
+    ],
+    [
+     "v2_castle2_osv.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Lit until 00:30"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Tsutenkaku at night. Fifteen hundred yen, and evening slots sell out.",
+     "Two: Tsutenkaku at night? ¥1,500, evening slots sell out."
+    ],
+    [
+     "Walk Osaka Castle park after dark instead.",
+     "Osaka Castle park after dark instead."
+    ],
+    [
+     "It's free, and the castle is lit until twelve thirty.",
+     "Free, castle lit until 12:30 a.m."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Osaka Castle after dark",
+    "small": "Park free · lit to 00:30"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v2_rokko_osv.jpg",
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Old Rokko terrace: closed"
+     }
+    ],
+    [
+     "v2_gtdusk_osv.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Rokko Garden Terrace"
+     }
+    ],
+    [
+     "v2_shidare_osv.jpg",
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Shidare observatory, 888 m"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the Rokko terrace in every old guide is closed until July.",
+     "Three: the old Rokko terrace? Closed until July."
+    ],
+    [
+     "Go to Garden Terrace by four thirty for sunset.",
+     "Garden Terrace by 4:30 for sunset."
+    ],
+    [
+     "Take the five thirty-five bus down, and you're in Umeda by seven thirty.",
+     "5:35 bus down, Umeda by 7:30."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Rokko Garden Terrace by 4:30",
+    "small": "Sunset ~4:50 · 5:35 bus down"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_35145859.mp4",
+     1.0
+    ],
+    [
+     "v2_6536428.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for the Rokko timetable back to Osaka.",
+     "Send this to your travel mate. Comment DM for the Rokko timetable back to Osaka."
+    ]
+   ]
+  }
+ ],
+ "caption": "Overhyped vs worth it: Osaka night views 🌃👎👍\nOsaka nights this winter\n\n1️⃣ Abeno Harukas paid deck → the free 16th floor\nThe HARUKAS 300 deck on floors 58–60 is ¥2,200. In the same building, the shuttle lift to the 16th floor takes you to an open-air garden about 80 m up, and it's free. Go at sunset.\n\n2️⃣ Tsutenkaku at night → Osaka Castle park after dark\nTsutenkaku's deck is ¥1,500 with timed tickets, and evening slots can sell out. Osaka Castle park and the outside of the keep are free, and the castle is lit after dark until 00:30.\n\n3️⃣ Rokko's old Tenrandai terrace → Rokko Garden Terrace\nThe free terrace by the cable car that older guides send you to is closed from 10 December until early July 2027. Be at Garden Terrace by about 16:30 for sunset, take the 17:35 bus down and you're back in Umeda by about 19:30 (last weekday bus 18:35).\n\nTsutenkaku and the Harukas deck are still worth it once, just not as your only night view.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the Rokko timetable back to Osaka, incl. the later weekend buses.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Mc681, そらみみ, Mr.ちゅらさん, Martin Falbisoner, Tokumeigakarinoaoshima (CC BY-SA 3.0/4.0, CC BY 4.0), Mugu-shisai (CC BY-SA 3.0).\n\n#Osaka #OsakaTravel #JapanWinter #JapanTravel #Kobe"
+}

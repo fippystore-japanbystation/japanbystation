@@ -1,0 +1,171 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "yanaka-ginza-with-parents-walk-downhill",
+ "format": "shopping",
+ "angle": "area-day",
+ "test": "payoff1s",
+ "keyword": "SHOPPING",
+ "guide": "yanaka-ginza-which-direction",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping streets",
+ "opening_type": "c-dont-mistake",
+ "hook_type": "SITUATION + PUNCHLINE (who it's for: parents, stairs)",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "commons: Yanaka Ginza Street from Yuyake Dandan (SuFlyer, CC0) push-in = the real street from the top of the steps at 0 s (payoff1s) → pexels 17418596 moving street",
+ "emph": [
+  "5",
+  "170",
+  "60",
+  "lift"
+ ],
+ "pronounce": [
+  "Yanaka",
+  "Nippori",
+  "Sendagi",
+  "Yuyake Dandan",
+  "Yomise-dori"
+ ],
+ "promise": "All from yanaka-ginza-which-direction (Yanaka Ginza association, GO TOKYO, Tokyo Metropolitan Government, Tokyo Metro; checked 23 Nov 2026): JR Nippori North West exit, street ~5 min on foot; Yuyake Dandan steps lead DOWN into the street from the Nippori side; street ~170 m, ~60 shops; walk on along Yomise-dori to Tokyo Metro Sendagi (~5 min, association), Sendagi has a lift from platforms to a lift-only gate; reverse direction ends with the climb up Yuyake Dandan. No shop names, no prices. Guide gives more: step-free route both ways from Sendagi, slope warning at the top step, lunch hours, Kayaba Coffee 1938.",
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "Old Tokyo with your parents?",
+   "Walk it downhill"
+  ],
+  "short": "Old Tokyo street?|Walk it downhill"
+ },
+ "cover": {
+  "title": "Old Tokyo street?|[Walk it downhill]",
+  "category": "TOKYO SHOPPING",
+  "color": "sun",
+  "clip": "v2_yy_sufly.jpg",
+  "t": 1
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_yy_sufly.jpg"
+    ],
+    [
+     "v2_17418596.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Old Tokyo with your parents? Walk it downhill.",
+     "Old Tokyo with your parents? Walk it downhill."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_yy_nippori.jpg"
+    ],
+    [
+     "v2_yy_dtj1.jpg"
+    ],
+    [
+     "v2_yy_dtj4.jpg"
+    ],
+    [
+     "v2_yy_dtj3.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: start at JR Nippori, north-west exit.",
+     "One: start at JR Nippori, north-west exit."
+    ],
+    [
+     "Five minutes on, you walk down the Yuyake Dandan steps into Yanaka Ginza.",
+     "5 min on: down the steps into Yanaka Ginza."
+    ],
+    [
+     "Then a hundred and seventy metres, about sixty small shops.",
+     "Then 170 m, about 60 small shops."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Start at Nippori, steps going down",
+    "small": "5 min walk · 170 m · ~60 shops"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_yy_stairs.jpg"
+    ],
+    [
+     "v2_yy_sk.jpg"
+    ],
+    [
+     "v2_yy_papin.jpg"
+    ],
+    [
+     "v2_yy_dtj5.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: finish at Sendagi, not back up the steps.",
+     "Two: finish at Sendagi, not back up the steps."
+    ],
+    [
+     "Keep walking along Yomise-dori, about five minutes to Tokyo Metro Sendagi.",
+     "Along Yomise-dori, ~5 min to Sendagi."
+    ],
+    [
+     "It has a lift down to the platform, easy with shopping bags.",
+     "A lift down to the platform: easy with bags."
+    ],
+    [
+     "No stairs at all? Use Sendagi both ways, and turn round at the steps.",
+     "No stairs at all? Sendagi both ways."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Finish at Sendagi, no climb",
+    "small": "~5 min · lift to the platform"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_34183483.mp4",
+     0.5
+    ],
+    [
+     "v2_yy_entr.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to whoever you're going with. Comment D M for our free Japan shopping guide.",
+     "Send this to whoever you're going with. Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Old Tokyo with your parents? Walk it downhill 🏮👵\nTokyo shopping streets\n\n1️⃣ Start at JR Nippori\nLeave by the North West exit and walk about 5 minutes. You reach the Yuyake Dandan steps first and walk DOWN them into Yanaka Ginza: about 170 m and around 60 small shops.\n\n2️⃣ Finish at Sendagi\nKeep going along Yomise-dori to Tokyo Metro Sendagi, about 5 minutes. It has a lift down to the platform, so nobody climbs stairs at the end with tired legs and shopping bags. Walk it the other way and the steps come last, going up.\n\nNo stairs at all? Start and finish at Sendagi and turn round at the foot of the steps.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n📷🎥 Photos via Wikimedia Commons: SuFlyer (CC0), Dick Thomas Johnson, Stephen Kelly (CC BY 2.0), Eugene Ormandy, Christophe95 (CC BY-SA 4.0), 1904.CC (CC BY 4.0). Video clips: Pexels.\n\n#Tokyo #TokyoShopping #Yanaka #JapanTravel #TokyoTrip"
+}
