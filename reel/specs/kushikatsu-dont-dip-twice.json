@@ -8,7 +8,7 @@
  },
  "stack": false,
  "readable_v": 1,
- "speed": 1.05,
+ "speed": 1.0,
  "sharp_fit": true,
  "slug": "kushikatsu-dont-dip-twice",
  "format": "wrongway",
@@ -35,13 +35,13 @@
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "First kushikatsu in Osaka?",
+   "Kushikatsu (fried skewers)?",
    "Don't do this"
   ],
-  "short": "Kushikatsu in Osaka?|Don't do this"
+  "short": "Kushikatsu (fried skewers)|Don't do this"
  },
  "cover": {
-  "title": "Kushikatsu in Osaka?|[Don't do this]",
+  "title": "Kushikatsu (fried skewers)|[Don't do this]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "kk_skewers.jpg",
@@ -54,12 +54,15 @@
     [
      "kk_shin_a.mp4",
      0.3
+    ],
+    [
+     "kk_skewers.jpg"
     ]
    ],
    "clauses": [
     [
-     "First kushikatsu in Osaka? Don't do this.",
-     "First kushikatsu in Osaka? Don't do this."
+     "Kushikatsu, Osaka's fried skewers? Don't do this.",
+     "Kushikatsu, Osaka's fried skewers? Don't do this."
     ]
    ]
   },
@@ -67,41 +70,47 @@
    "id": "k1",
    "clips": [
     [
-     "kk_skewers.jpg"
-    ],
-    [
      "kk_sign.jpg"
     ],
     [
-     "kk_cutS.mp4"
+     "kk_plate.jpg"
     ],
     [
-     "kk_cutA.mp4"
+     "kk_k1cut1.mp4"
     ],
     [
-     "kk_cutB.mp4"
+     "kk_k1cut2.mp4"
+    ],
+    [
+     "kk_k1cut3.mp4"
+    ],
+    [
+     "kk_k1cut4.mp4"
+    ],
+    [
+     "kk_k1cut5.mp4"
     ]
    ],
    "clauses": [
     [
      "Kushikatsu is fried food on a stick: meat, seafood or vegetables.",
-     "Kushikatsu = fried food on a stick"
+     "Kushikatsu is fried food on a stick: meat, seafood or vegetables."
     ],
     [
-     "The sauce on the counter is shared by everyone.",
-     "The sauce is shared by everyone."
+     "See this pot of sauce? Everyone at the counter shares it.",
+     "See this pot of sauce? Everyone at the counter shares it."
     ],
     [
-     "So dip once, before your first bite.",
-     "Dip once, before your first bite."
+     "So dip your skewer once, before your first bite.",
+     "So dip your skewer once, before your first bite."
     ],
     [
-     "After you take a bite,",
-     "After a bite,"
+     "Then take a bite. Now your mouth has touched it.",
+     "Then take a bite. Now your mouth has touched it."
     ],
     [
-     "never dip again. Your mouth touched it.",
-     "never dip again. Your mouth touched it."
+     "So never dip again. The next person uses this sauce too.",
+     "So never dip again. The next person uses this sauce too."
     ]
    ],
    "card": {
@@ -115,30 +124,34 @@
    "id": "k2",
    "clips": [
     [
-     "kk_cutC1.mp4"
+     "kk_k2cut1.mp4"
     ],
     [
-     "kk_cutC2.mp4"
+     "kk_k2cut2.mp4"
+    ],
+    [
+     "kk_k2cut3.mp4"
     ],
     [
      "kk_hand.jpg"
-    ],
-    [
-     "kk_plate.jpg"
     ]
    ],
    "clauses": [
     [
      "Want more sauce? Use the cabbage. It's free.",
-     "More sauce? Use the cabbage. It's free."
+     "Want more sauce? Use the cabbage. It's free."
     ],
     [
-     "Scoop the sauce with a fresh leaf, and pour it on.",
-     "Scoop with a fresh leaf. Pour it on."
+     "Scoop the sauce with a fresh leaf,",
+     "Scoop the sauce with a fresh leaf,"
+    ],
+    [
+     "and pour it on your skewer.",
+     "and pour it on your skewer."
     ],
     [
      "Most skewers cost about 150 yen. Bring cash.",
-     "Most skewers ~¥150. Bring cash."
+     "Most skewers cost about 150 yen. Bring cash."
     ]
    ],
    "card": {
@@ -156,8 +169,7 @@
      0.3
     ],
     [
-     "kk_shin_c.mp4",
-     0.3
+     "kk_shin_b2.mp4"
     ]
    ],
    "clauses": [
@@ -169,5 +181,5 @@
   }
  ],
  "caption": "First kushikatsu in Osaka? Don't do this 🍢\nFirst time in Japan\n\n1️⃣ Dip once only\nKushikatsu is fried food on a stick. Where the sauce sits in one shared pot on the counter, you dip each skewer once, before your first bite, and never again: a second dip puts your bite in everyone's sauce.\n\n2️⃣ More sauce? Use the cabbage\nThe raw cabbage is free. Scoop sauce with a fresh leaf and pour it on your skewer. At the oldest counter in Shinsekai most skewers are about ¥150, and the counters we like are cash only.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the 3 counters we'd pick in Shinsekai, with hours and closing days.\n\n🎥📷 Video and photos: Pexels. Animation: Japan by Station.\n\n#Osaka #Kushikatsu #Shinsekai #JapanTravel #OsakaFood",
- "cutaway": "reel/cutaway_kushikatsu.py --plain: cutS --seg 2.5 4.7 2.37 · cutA --seg 4.7 8.0 2.37 · cutB --pw 0:8.3,0.4:9.0,0.4:9.8,0.75:10.6,2.37:12.4 · cutC1 --seg 12.6 14.3 2.06 · cutC2 --seg 14.3 17.0 2.06 (slot lengths from work/<slug>/timing.json)"
+ "cutaway": "built by a fit step: anchors map each spoken clause to its animation beat (see PLAYBOOK 'wrongway'); files kk_k1cut*/kk_k2cut* via cutaway_kushikatsu.py --plain --pw"
 }

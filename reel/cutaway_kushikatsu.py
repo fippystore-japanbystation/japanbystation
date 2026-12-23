@@ -124,8 +124,8 @@ def draw_bg(c):
     c.set_source_rgba(1, 1, 1, 0.16); rrect(c, tx + 60, ty + 60, 190, 22, 11); c.fill(); c.set_source_rgba(1, 1, 1, 0.09); rrect(c, tx + 270, ty + 64, 60, 16, 8); c.fill()
     for (rx, ry) in ((tx + 22, ty + 22), (tx + tw - 22, ty + 22), (tx + 22, ty + th - 22), (tx + tw - 22, ty + th - 22)):
         c.set_source_rgba(0.45, 0.48, 0.52, 0.9); c.arc(rx, ry, 6, 0, 2 * math.pi); c.fill()
-    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, tx + 154, ty - 68, 220, 64, 14); c.fill()
-    c.set_source_rgb(*CREAM); rrect(c, tx + 150, ty - 74, 220, 64, 14); c.fill(); text(c, "SAUCE", tx + 260, ty - 28, 38)
+    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, tx + 154, ty + th + 26, 220, 64, 14); c.fill()
+    c.set_source_rgb(*CREAM); rrect(c, tx + 150, ty + th + 20, 220, 64, 14); c.fill(); text(c, "SAUCE", tx + 260, ty + th + 66, 38)
     # ceramic cabbage bowl with a blue rim, leaves with veins
     bx, by = 830, 1500
     c.set_source_rgba(0, 0, 0, 0.24); c.arc(bx + 10, by + 34, 192, 0, 2 * math.pi); c.fill()
@@ -137,15 +137,13 @@ def draw_bg(c):
         c.set_source_rgba(0.93, 0.97, 0.85, 0.5); c.set_line_width(4)
         for k in (-0.5, 0, 0.5):
             c.move_to(bx + dx, by + dy + r * .7); c.curve_to(bx + dx + k * r * .5, by + dy + r * .2, bx + dx + k * r, by + dy - r * .2, bx + dx + k * r * 1.2, by + dy - r * .62); c.stroke()
-    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, bx - 116, by - 284, 240, 64, 14); c.fill()
-    c.set_source_rgb(*CREAM); rrect(c, bx - 120, by - 290, 240, 64, 14); c.fill(); text(c, "CABBAGE", bx, by - 244, 36)
+    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, bx - 116, by + 216, 240, 64, 14); c.fill()
+    c.set_source_rgb(*CREAM); rrect(c, bx - 120, by + 210, 240, 64, 14); c.fill(); text(c, "CABBAGE", bx, by + 256, 36)
     # small props: cup of used sticks, folded towel
     c.set_source_rgba(0, 0, 0, 0.22); rrect(c, 648 + 8, 1290 + 14, 96, 130, 18); c.fill()
     for k, a in enumerate((-0.22, -0.05, 0.12, 0.26)):
         c.save(); c.translate(696, 1330); c.rotate(a); c.set_source_rgb(0.86, 0.76, 0.56); rrect(c, -6, -150, 12, 160, 5); c.fill(); c.restore()
     lin(c, 648, 0, 744, 0, [(0, (0.20, 0.22, 0.26)), (0.5, (0.36, 0.39, 0.44)), (1, (0.18, 0.20, 0.24))]); rrect(c, 648, 1290, 96, 130, 18); c.fill()
-    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, 60 + 8, 1730 + 12, 300, 120, 20); c.fill()
-    c.set_source_rgb(0.95, 0.94, 0.91); rrect(c, 60, 1730, 300, 120, 20); c.fill(); c.set_source_rgba(0.16, 0.27, 0.48, 0.7); c.rectangle(60, 1768, 300, 8); c.fill(); c.rectangle(60, 1800, 300, 8); c.fill()
     # vignette
     g = cairo.RadialGradient(W / 2, H / 2, 600, W / 2, H / 2, 1250); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0.15, 0.08, 0.02, 0.32); c.set_source(g); c.paint()
 
