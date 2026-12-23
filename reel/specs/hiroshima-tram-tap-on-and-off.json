@@ -1,0 +1,193 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "hiroshima-tram-tap-on-and-off",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "HIRODEN",
+ "guide": "hiroshima-tram-day-pass-worth-it",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "<thing> in <city>? Don't tap your card just once (wrongway hybrid, how-it-works rule + money)",
+ "opening_clip": "pexels:10677712 Hiroshima street from above, green trams moving on the tracks",
+ "emph": [
+  "once",
+  "240",
+  "60",
+  "free"
+ ],
+ "pronounce": [
+  "Hiroshima",
+  "ICOCA",
+  "Suica",
+  "okonomiyaki"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more).",
+ "promise": "Facts: Hiroden 'How to ride' (hiroden.co.jp/en/s-howtoride.html, read 23 Dec 2026): IC card = touch the reader when you board AND when you get off; cash fare into the box when getting off. Hiroden notice for 1 Jul 2026 (20260701-use.pdf): IC cards tap twice (on/off); city-line re-ride service: get off and board again within 60 minutes, not doubling back, no charge (IC/WAON). Guide hiroshima-tram-day-pass-worth-it (checked 3 Dec): flat ¥240 adult; Station -> Hatchobori -> Genbaku Dome-mae = one ¥240 fare. DM: HIRODEN = the tram guide + when the ¥700 / ¥1,000 passes pay.",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Hiroshima's tram?",
+   "Don't tap just once"
+  ],
+  "short": "Hiroshima's tram?|Don't tap just once"
+ },
+ "cover": {
+  "title": "Hiroshima's tram?|[Don't tap just once]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "hd_a.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_hiroden.py): anchors map each spoken clause to its animation beat; files hd_k1cut* via cutaway_hiroden.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hd_a.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Hiroshima's tram? Don't tap your card just once.",
+     "Hiroshima's tram? Don't tap your card just once."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hd_b.mp4"
+    ],
+    [
+     "hd_k1cut1.mp4"
+    ],
+    [
+     "hd_k1cut2.mp4"
+    ],
+    [
+     "hd_k1cut3.mp4"
+    ],
+    [
+     "hd_k1cut4.mp4"
+    ],
+    [
+     "hd_k1cut5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Every ride costs two hundred forty yen, anywhere in the city.",
+     "Every ride costs two hundred forty yen, anywhere in the city."
+    ],
+    [
+     "Step one: tap your card when you get on.",
+     "Step one: tap your card when you get on."
+    ],
+    [
+     "When the tram stops, don't just walk out.",
+     "When the tram stops, don't just walk out."
+    ],
+    [
+     "Every ride needs both taps.",
+     "Every ride needs both taps."
+    ],
+    [
+     "Tap the reader again when you get off. Wait for the beep.",
+     "Tap the reader again when you get off. Wait for the beep."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Tap on AND off",
+    "small": "¥240 a ride"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hd_c.mp4"
+    ],
+    [
+     "hd_cab.mp4"
+    ],
+    [
+     "hd_drv.mp4"
+    ],
+    [
+     "hd_okon.mp4"
+    ],
+    [
+     "hd_river.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: stopping for lunch on the way? Don't pay twice.",
+     "Two: stopping for lunch on the way? Don't pay twice."
+    ],
+    [
+     "Get back on within sixty minutes, going the same way, and that ride is free.",
+     "Get back on within sixty minutes, going the same way, and that ride is free."
+    ],
+    [
+     "Station, okonomiyaki, then the Peace Park: one fare.",
+     "Station, okonomiyaki, then the Peace Park: one fare."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Lunch stop? Ride free",
+    "small": "Back on within 60 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hd_city.mp4"
+    ],
+    [
+     "hd_dome.mp4"
+    ],
+    [
+     "hd_cab2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hiroshima tram guide, and which pass pays.",
+     "Comment DM for our Hiroshima tram guide, and which pass pays."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hiroshima's tram? Don't tap just once 🚋\nFirst time in Japan\n\n1️⃣ Tap on AND off\nEvery ride on Hiroshima's tram is ¥240, anywhere in the city. With Suica or ICOCA, tap the reader when you get on, and tap it again when you get off. Wait for the beep. Paying cash? The coins go in the box by the driver as you leave.\n\n2️⃣ Lunch stop? Ride free\nGet off with your card and get back on within 60 minutes, going the same way, and that ride costs nothing. Station, okonomiyaki, then the Peace Park: one fare.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Hiroshima tram guide, and which pass pays.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#Hiroshima #JapanTravel #HiroshimaTram #JapanTips #FirstTimeInJapan",
+ "sfx": [
+  [
+   11.09,
+   "stamp_no"
+  ],
+  [
+   12.99,
+   "stamp_yes"
+  ]
+ ],
+ "ending_kind": "niche"
+}

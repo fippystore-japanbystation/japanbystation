@@ -1,0 +1,195 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "sapporo-soup-curry-dont-pour-it",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "SOUPCURRYGUIDE",
+ "guide": "sapporo-soup-curry-how-to-order",
+ "music": "m_japansnacks.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "<food> in <city>? Don't pour it on the rice (wrongway hybrid, food etiquette, Hokkaido)",
+ "opening_clip": "commons: スープカレー Soup Curry (Otkoyg) push-in -> pexels:31150436 snow falling on Sapporo's red-brick old government building",
+ "emph": [
+  "pour",
+  "dip",
+  "90",
+  "5:30"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Garaku",
+  "Nijo"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more).",
+ "promise": "Facts from guide sapporo-soup-curry-how-to-order (checked 17 Dec 2026, shop pages + 2026 reviews): thin spicy soup with rice on its own plate; how to eat: take rice on the spoon and dip it in the soup, don't pour the soup over the rice or it goes soft; Garaku main shop behind Nijo Market since 15 Oct 2025, 11:30-15:30 / 17:00-21:00; weekend 11:30-13:30 worst, reviews describe 60-90 min waits; about 17:30 better (17:00 queue already seated, almost no wait per a local blogger). DM: SOUPCURRYGUIDE = how to order + 5 shops compared with hours.",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Sapporo soup curry?",
+   "Don't pour it on rice"
+  ],
+  "short": "Sapporo soup curry?|Don't pour it on rice"
+ },
+ "cover": {
+  "title": "Sapporo soup curry?|[Don't pour it on rice]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "sc_p2.jpg",
+  "t": 0
+ },
+ "cutaway": "built by a fit step (cutaway_fit_soupcurry.py): anchors map each spoken clause to its animation beat; files sc_k1cut* via cutaway_soupcurry.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sc_p2.jpg"
+    ],
+    [
+     "sc_gov.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo soup curry? Don't pour it on rice.",
+     "Sapporo soup curry? Don't pour it on rice."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sc_p1.jpg"
+    ],
+    [
+     "sc_k1cut1.mp4"
+    ],
+    [
+     "sc_k1cut2.mp4"
+    ],
+    [
+     "sc_k1cut3.mp4"
+    ],
+    [
+     "sc_k1cut4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Soup curry is Sapporo's curry, served as a thin, spicy soup.",
+     "Soup curry is Sapporo's curry, served as a thin, spicy soup."
+    ],
+    [
+     "The rice comes on its own plate.",
+     "The rice comes on its own plate."
+    ],
+    [
+     "Don't pour the soup over the rice.",
+     "Don't pour the soup over the rice."
+    ],
+    [
+     "The rice goes soft and soggy.",
+     "The rice goes soft and soggy."
+    ],
+    [
+     "Do this: take some rice on your spoon, and dip it in the soup.",
+     "Do this: take some rice on your spoon, and dip it in the soup."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Dip, don't pour",
+    "small": "Rice on the spoon"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sc_31150391.mp4"
+    ],
+    [
+     "sc_p4.jpg"
+    ],
+    [
+     "sc_p3.jpg"
+    ],
+    [
+     "sc_odori.mp4"
+    ],
+    [
+     "sc_night1.mp4"
+    ],
+    [
+     "sc_city.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't queue at eleven thirty on a weekend.",
+     "Two: don't queue at eleven thirty on a weekend."
+    ],
+    [
+     "At Garaku, behind Nijo Market, waits run sixty to ninety minutes.",
+     "At Garaku, behind Nijo Market, waits run sixty to ninety minutes."
+    ],
+    [
+     "Come at about five thirty. The first dinner crowd is seated, and the line is short.",
+     "Come at about five thirty. The first dinner crowd is seated, and the line is short."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Skip the 90-min line",
+    "small": "Go at about 5:30 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sc_lights.mp4"
+    ],
+    [
+     "sc_31150385.mp4"
+    ],
+    [
+     "sc_night2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for the five shops we compared, with their hours.",
+     "Comment DM for the five shops we compared, with their hours."
+    ]
+   ]
+  }
+ ],
+ "caption": "Sapporo soup curry? Don't pour it on the rice 🍛\nFirst time in Japan\n\n1️⃣ Dip, don't pour\nSoup curry is Sapporo's own curry: a thin, spicy soup with big vegetables, and the rice comes on its own plate. Don't pour the soup over the rice, it goes soft. Take some rice on your spoon and dip it in the soup.\n\n2️⃣ Skip the 90-minute line\nAt Garaku, the famous shop behind Nijo Market, weekend lunch queues run 60 to 90 minutes. Come at about 5:30 pm: the first dinner crowd is already seated and the line is short.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the 5 shops we compared, with their hours.\n\n🎥📷 Video: Pexels. Photos: Otkoyg (CC BY-SA 4.0), NZ 토끼들 (CC BY-SA 4.0), Savannah Rivka (CC BY-SA 4.0), Wing1990hk (CC BY 3.0) via Wikimedia Commons. Animation: Japan by Station.\n\n#Sapporo #SoupCurry #Hokkaido #JapanTravel #HokkaidoFood",
+ "sfx": [
+  [
+   10.24,
+   "stamp_no"
+  ],
+  [
+   12.19,
+   "stamp_yes"
+  ]
+ ],
+ "ending_kind": "niche"
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-soup-curry-dont-pour-it",
+ "spec": "reel/specs/sapporo-soup-curry-dont-pour-it.json",
+ "video": "reel/out/sapporo-soup-curry-dont-pour-it.mp4",
+ "why_in_set": "Reels producer 23 Dec ~19:25 MYT (sprint): animated do/don't (wrongway + cutaway_soupcurry.py), Hokkaido food: dip rice in the soup, don't pour; Garaku weekend lunch 60-90 min vs ~17:30. Grader: only Q2 fails (speed 1.0 by design).",
+ "judge": {
+  "J1 visuals match each sentence (real soup curry photo first, Sapporo old government building in snow, Suage set with rice plate, our table cutaway, Nijo Market photo under 'behind Nijo Market', Odori at dusk under 'five thirty')": {"pass": true, "why": "checked on frames of the final render"},
+  "J2 facts from our guide sapporo-soup-curry-how-to-order (checked 17 Dec 2026)": {"pass": true, "why": "how to eat, Garaku location, 60-90 min weekend waits, ~17:30 short line"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people close; street clips distant"}
+ }
+}
