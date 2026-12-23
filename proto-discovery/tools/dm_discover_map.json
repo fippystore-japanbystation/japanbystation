@@ -291,8 +291,8 @@
    "place": "hakodate-asaichi",
    "url": "https://japanbystation.com/discover/#/place/hakodate-asaichi",
    "place_name": "Hakodate Morning Market",
-   "ready": false,
-   "why": "page fails a; the page's guide text is not taken from this guide, check that it answers the guide's question"
+   "ready": true,
+   "reviewed": true
   },
   "ASAKUSA": {
    "guide": "asakusa-which-station-from-narita",
@@ -718,12 +718,10 @@
   "FISHING": {
    "guide": "ice-fishing-near-sapporo-wakasagi",
    "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
-   "status": "place",
-   "place": "wakasagi-barato",
-   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
-   "place_name": "Wakasagi ice fishing (Barato River)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide compares three ways to go ice fishing",
+   "reviewed": true
   },
   "FLOATING": {
    "guide": "umeda-sky-building-from-osaka-station",
@@ -1036,8 +1034,8 @@
    "place": "hakodate-asaichi",
    "url": "https://japanbystation.com/discover/#/place/hakodate-asaichi",
    "place_name": "Hakodate Morning Market",
-   "ready": false,
-   "why": "page fails a; the page's guide text is not taken from this guide, check that it answers the guide's question"
+   "ready": true,
+   "reviewed": true
   },
   "HAKONE": {
    "guide": "hakone-big-suitcase-forward-carry-store",
@@ -1425,22 +1423,18 @@
   "ICEFISH": {
    "guide": "ice-fishing-near-sapporo-wakasagi",
    "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
-   "status": "place",
-   "place": "wakasagi-barato",
-   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
-   "place_name": "Wakasagi ice fishing (Barato River)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide compares three ways to go ice fishing",
+   "reviewed": true
   },
   "ICEFISHING": {
    "guide": "ice-fishing-near-sapporo-wakasagi",
    "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
-   "status": "place",
-   "place": "wakasagi-barato",
-   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
-   "place_name": "Wakasagi ice fishing (Barato River)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide compares three ways to go ice fishing",
+   "reviewed": true
   },
   "ICEVILLAGE": {
    "guide": "tomamu-ice-village-2026-2027",
@@ -1458,8 +1452,8 @@
    "place": "hakodate-asaichi",
    "url": "https://japanbystation.com/discover/#/place/hakodate-asaichi",
    "place_name": "Hakodate Morning Market",
-   "ready": false,
-   "why": "page fails a; the page's guide text is not taken from this guide, check that it answers the guide's question"
+   "ready": true,
+   "reviewed": true
   },
   "IKAYAKI": {
    "guide": "umeda-food-halls-hankyu-or-hanshin",
@@ -1918,8 +1912,8 @@
    "place": "kuromon",
    "url": "https://japanbystation.com/discover/#/place/kuromon",
    "place_name": "Kuromon Market",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "KUROSHIO": {
    "guide": "wakayama-castle-and-kuroshio-market-without-a-car",
@@ -2193,8 +2187,8 @@
    "place": "monja-street",
    "url": "https://japanbystation.com/discover/#/place/monja-street",
    "place_name": "Tsukishima Monja Street",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "MORNING": {
    "guide": "kiyosumi-shirakawa-base-7am-start",
@@ -2408,8 +2402,8 @@
    "place": "kuromon",
    "url": "https://japanbystation.com/discover/#/place/kuromon",
    "place_name": "Kuromon Market",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "NIPPORI": {
    "guide": "last-night-shinjuku-or-nippori",
@@ -3261,12 +3255,10 @@
   "SMELT": {
    "guide": "ice-fishing-near-sapporo-wakasagi",
    "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
-   "status": "place",
-   "place": "wakasagi-barato",
-   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
-   "place_name": "Wakasagi ice fishing (Barato River)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide compares three ways to go ice fishing",
+   "reviewed": true
   },
   "SNOWBOARD": {
    "guide": "sapporo-teine-ski-snowboard-or-sled",
@@ -3841,12 +3833,10 @@
   "WAKASAGI": {
    "guide": "ice-fishing-near-sapporo-wakasagi",
    "title": "Ice Fishing Near Sapporo: Three Ways to Do It, Prices and What to Wear",
-   "status": "place",
-   "place": "wakasagi-barato",
-   "url": "https://japanbystation.com/discover/#/place/wakasagi-barato",
-   "place_name": "Wakasagi ice fishing (Barato River)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide compares three ways to go ice fishing (Barato, Shinshinotsu, Lake Shinotsu); wakasagi-barato is only the first",
+   "reviewed": true
   },
   "WAKAYAMA": {
    "guide": "wakayama-ramen-hayazushi-and-kuroshio-tuna",

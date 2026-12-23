@@ -82,13 +82,7 @@
 }
 },
 "ameyoko": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (get,long)"
-]
-}
+"fail": ""
 },
 "ao-no-dokutsu": {
 "fail": ""
@@ -180,12 +174,7 @@
 }
 },
 "beer-garden": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "beer-museum": {
 "fail": ""
@@ -199,12 +188,8 @@
 }
 },
 "bibai-snow-park": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-],
 "f": [
 "no photo"
 ]
@@ -306,12 +291,7 @@
 }
 },
 "chanko-kirishima": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "character-street": {
 "fail": ""
@@ -468,11 +448,8 @@
 }
 },
 "curb-market": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"no 2-paragraph explanation"
-],
 "f": [
 "no photo"
 ]
@@ -603,20 +580,11 @@
 }
 },
 "donburi-yokocho": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "dormy-inn-otaru": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"no key points",
-"only 1 of 5 info parts (long)"
-],
 "f": [
 "no photo"
 ]
@@ -675,12 +643,7 @@
 }
 },
 "ekini-market": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "engyoji": {
 "fail": "f",
@@ -845,20 +808,10 @@
 "fail": ""
 },
 "furano-cheese": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "furano-winery": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "fushimi-inari": {
 "fail": ""
@@ -929,12 +882,7 @@
 "fail": ""
 },
 "ginzan-onsen": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (get,long)"
-]
-}
+"fail": ""
 },
 "gion": {
 "fail": ""
@@ -1028,12 +976,7 @@
 }
 },
 "hakodate-asaichi": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "hakodate-bukkake": {
 "fail": "af",
@@ -1207,8 +1150,8 @@
 "fail": "c",
 "why": {
 "c": [
-"untracked partner link https://www.klook.com/destination/c29-osaka/3-hotel/",
-"untracked partner link https://www.booking.com/searchresults.html?ss=Kyobashi%2C+Osaka"
+"untracked partner link https://www.booking.com/searchresults.html?ss=Kyobashi%2C+Osaka",
+"untracked partner link https://www.klook.com/destination/c29-osaka/3-hotel/"
 ]
 }
 },
@@ -1222,12 +1165,7 @@
 "fail": ""
 },
 "hokkaido-shrine": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "hokkyokusei-namba": {
 "fail": "a",
@@ -1824,12 +1762,7 @@
 }
 },
 "kitaichi-glass": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "kitano-gourmet": {
 "fail": "af",
@@ -1891,11 +1824,8 @@
 "fail": ""
 },
 "kizu-market": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"no 2-paragraph explanation"
-],
 "f": [
 "no photo"
 ]
@@ -1925,12 +1855,7 @@
 "fail": ""
 },
 "komagata-dozeu": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "komugi-no-megami-umeda": {
 "fail": "a",
@@ -1964,13 +1889,7 @@
 }
 },
 "kurodake": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "kurofunetei-ueno": {
 "fail": "a",
@@ -1981,12 +1900,7 @@
 }
 },
 "kuromon": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "kuromugi": {
 "fail": "af",
@@ -2078,12 +1992,7 @@
 }
 },
 "lake-toya": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "lavender-east": {
 "fail": ""
@@ -2362,13 +2271,7 @@
 }
 },
 "monja-street": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (get,long)"
-]
-}
+"fail": ""
 },
 "motocho-stand-up-soba-ueno": {
 "fail": "a",
@@ -2435,7 +2338,6 @@
 "fail": "a",
 "why": {
 "a": [
-"no key points",
 "only 2 of 5 info parts (price,long)"
 ]
 }
@@ -2559,13 +2461,7 @@
 "fail": ""
 },
 "nijo-market": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "nikka-yoichi": {
 "fail": ""
@@ -2827,12 +2723,7 @@
 "fail": ""
 },
 "otaru-art-base": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "otaru-canal": {
 "fail": ""
@@ -2859,13 +2750,7 @@
 "fail": ""
 },
 "oyunuma": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "park-hyatt-niseko": {
 "fail": "a",
@@ -3157,11 +3042,8 @@
 }
 },
 "sankaku-market": {
-"fail": "ac",
+"fail": "c",
 "why": {
-"a": [
-"no 2-paragraph explanation"
-],
 "c": [
 "untracked partner link https://www.booking.com/searchresults.html?ss=Otaru+Station%2C+Otaru"
 ]
@@ -3291,12 +3173,7 @@
 "fail": ""
 },
 "shikisai": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "shikotsu-ice": {
 "fail": ""
@@ -3413,12 +3290,7 @@
 "fail": ""
 },
 "showa-shinzan": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "shugetsu-shin-osaka": {
 "fail": "a",
@@ -3468,12 +3340,8 @@
 "fail": ""
 },
 "snowmobile-land": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"no key points",
-"only 1 of 5 info parts (long)"
-],
 "f": [
 "no photo"
 ]
@@ -3620,12 +3488,7 @@
 }
 },
 "t38": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "tachi-zushi-maguro-ittetsu-umeda": {
 "fail": "a",
@@ -3751,12 +3614,7 @@
 "fail": ""
 },
 "temiya-line": {
-"fail": "a",
-"why": {
-"a": [
-"no key points"
-]
-}
+"fail": ""
 },
 "tempozan-wheel": {
 "fail": ""
@@ -3842,13 +3700,7 @@
 "fail": ""
 },
 "togoshi-ginza": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (get,long)"
-]
-}
+"fail": ""
 },
 "toji-market": {
 "fail": "g",
@@ -4019,12 +3871,7 @@
 }
 },
 "tsukiji": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "tsukishima-monja-tamatoya-tokyo-station": {
 "fail": "a",
@@ -4043,13 +3890,8 @@
 }
 },
 "tsuruhashi": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"no 2-paragraph explanation",
-"no key points",
-"only 1 of 5 info parts (long)"
-],
 "f": [
 "no photo"
 ]
@@ -4091,7 +3933,6 @@
 "fail": "a",
 "why": {
 "a": [
-"no key points",
 "only 2 of 5 info parts (long,open)"
 ]
 }
@@ -4271,12 +4112,7 @@
 }
 },
 "wakasagi-barato": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "wakayama-castle": {
 "fail": ""
@@ -4354,12 +4190,7 @@
 }
 },
 "yokohama-chinatown": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation"
-]
-}
+"fail": ""
 },
 "yokohama-osanbashi": {
 "fail": ""

@@ -486,7 +486,7 @@ function place(id) {
   const ot = p.ot || {}; const acc = ot.acc; const accSt = acc && acc[0] ? cityName(acc[0]) : null; const R = tripR();
   const rowsOT = [["worth", "Worth it?"], ["best", "Best time"], ["long", "How long"], ["combo", "Combine with"], ["watch", "Watch out for"]].filter(([k]) => ot[k]);
   const nearAll = p.ll ? D.places.filter(x => x.id !== id && x.ll).map(x => [x, km(p.ll, x.ll)]).sort((a, b) => a[1] - b[1]) : [];
-  const gt = getThere(p); const gsrc = (ot.src) || p.g; const e = evInfo(p); const S2 = slot2(p);
+  const gt = getThere(p); const useAcc = acc && !(p.tt && !WAYRE.test(acc[1]) && WAYRE.test(p.tt)); /* Phase 1 run 3: a sourced line that names the station wins over a hand note that names none */ const gsrc = (ot.src) || p.g; const e = evInfo(p); const S2 = slot2(p);
   V().innerHTML = `<div class="phero2${p.img ? "" : " short"}">${p.img ? `<img src="${esc(p.img)}" alt="" onerror="this.style.display='none'">` : `<div class="noimg" style="background:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 44)}</div>`}${heart("places", id)}
    <div class="pcap"><div class="badges"><span class="badge" style="color:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 13)} ${TYNAME[p.ty] || "Place"}</span>${dateBadge(p, R)}</div>${p.xt ? `<div class="pxt">${esc(p.xt)}</div>` : ""}<h1>${esc(p.n)}</h1><div class="ploc">${SV(IC.pin, 14)} ${esc(p.area)}, ${esc((REGIONS[p.region] || RC).name)}${p.approx ? " · map pin approximate" : ""}</div></div></div>
   ${p.credit ? `<div class="credit">${esc(p.credit)}</div>` : ""}
@@ -501,7 +501,7 @@ function place(id) {
   ${slot3(p, gsrc, S2.shop)}
   </div><aside class="paside">
   <div class="btns">${heart("places", id, "pri", 1)}${p.ll ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}${p.kind === "foodgroup" ? `<a class="pri2" href="${LIVE + p.g}">View food guide</a>` : ""}</div>
-  <div class="kv">${acc ? `<div><b>Getting there</b><span>${accSt ? `<strong>${esc(accSt)}</strong> · ` : ""}${esc(acc[1])}</span></div>` : gt && p.kind !== "station" ? `<div><b>Getting there</b><span>${esc(gt)}</span></div>` : ""}
+  <div class="kv">${useAcc ? `<div><b>Getting there</b><span>${accSt ? `<strong>${esc(accSt)}</strong> · ` : ""}${esc(acc[1])}</span></div>` : gt && p.kind !== "station" ? `<div><b>Getting there</b><span>${esc(gt)}</span></div>` : ""}
    ${p.walk && p.kind !== "station" && !(gt && /foot|walk/i.test(gt)) ? `<div><b>From the station</b><span>${esc(p.walk)}</span></div>` : ""}
    <div><b>Visit</b><span>${esc(p.v)}</span></div>
    <div><b>Access</b><span>${p.car ? "Car or tour needed" : "Train / bus / walk, no car needed"}</span></div>
@@ -1361,6 +1361,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=29").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=30").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

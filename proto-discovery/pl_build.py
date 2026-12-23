@@ -104,6 +104,8 @@ STOP = {"sapporo", "osaka", "tokyo", "hokkaido", "kyoto", "japan", "otaru", "hak
 # Hand-picked sections where the automatic pick lands on a page about something else (18 Dec).
 OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "asahiyama-zoo": ("asahiyama-zoo-in-winter-from-sapporo", "h-walk", "h-day"),   # Phase 1 run 1: the zoo page was fed from the "things I wish I knew" guide, not its own guide (DM keyword ASAHIYAMA)
+       "hakodate-asaichi": ("hakodate-morning-market-breakfast", "h-get", "h-eat"),   # Phase 1 run 3: was fed from the 3/5/7-day guide (DM keywords ASAICHI / HAKODATEMARKET)
+       "nijo-market": ("sapporo-where-locals-eat", "h-mk", "-"),   # Phase 1 run 3: was fed from the where-to-stay guide's Chi-Ka-Ho paragraph
        "komyo-ji": ("komyo-ji-nagaokakyo-without-a-car", "h-see", "h-a"), "okochi-sanso": ("arashiyama-without-the-crowds", "h-north", "h-route"),
        "gekkeikan": ("fushimi-inari-and-sake-district-which-order", "h-a", "h-go"),
        # 19 Dec

@@ -1,5 +1,5 @@
 {
- "_note": "Phase 1 sprint (24 Dec): facts taken word-for-word (lightly trimmed) from OUR guide named in src, used only where the place had no value. tt = Getting there row, hours = av.hours. build_data.py applies it just before data.json is written.",
+ "_note": "Phase 1 sprint (24 Dec): facts taken word-for-word (lightly trimmed) from OUR guide named in src, used only where the place had no value. tt = Getting there row, hours = av.hours. build_data.py applies it just before data.json is written. Run 3: hl = key points (used only where the place has none), tt_force = replaces a Getting-there line that named no station. watch = the guide's own heads-up, shown as 'Watch out for' when the place has none.",
  "expo-park": {
   "tt": "From Umeda or Shin-Osaka: Midosuji Line to Senri-Chuo, then the Osaka Monorail to Banpaku-kinen-koen, about 5 minutes from the Central Gate",
   "hours": "9:30–17:00 (last entry 16:30)",
@@ -7,7 +7,13 @@
  },
  "hokkaido-shrine": {
   "tt": "From Odori: Tozai Line to Maruyama-koen Station, exit 3, about 5 minutes on foot to Maruyama Park, which runs straight into the shrine grounds",
-  "src": "hokkaido-cherry-blossom-may-goryokaku-matsumae"
+  "src": "hokkaido-cherry-blossom-may-goryokaku-matsumae",
+  "hl": [
+   "About 1,000 cherry trees in the grounds",
+   "Season usually late April to early May",
+   "Grounds run straight on from Maruyama Park",
+   "No open fire or grills at Maruyama"
+  ]
  },
  "maruyama-park": {
   "tt": "From Odori: Tozai Line to Maruyama-koen Station, exit 3, about 5 minutes on foot",
@@ -19,11 +25,13 @@
  },
  "ameyoko": {
   "tt": "Runs about 500 m along and under the JR tracks from Ueno Station's Shinobazu Exit to Okachimachi Station's North Exit",
-  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
+  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+  "hours": "Open every day; each shop sets its own hours"
  },
  "togoshi-ginza": {
   "tt": "Starts at the door of Togoshi-ginza Station on the Tokyu Ikegami Line, two stops from Gotanda on the Yamanote Line",
-  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
+  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+  "watch": "It's a long, straight street: start at the station end and turn back when you've had enough instead of aiming for the far end."
  },
  "character-street": {
   "tt": "B1 of Tokyo Station Ichibangai, just outside the Yaesu Underground Central gate (outside the ticket barriers)",
@@ -48,5 +56,201 @@
  "akan-tsuruga": {
   "tt": "About 60 minutes by car from Kushiro Airport, or about 80 minutes by bus",
   "src": "hokkaido-luxury-hotels-winter"
+ },
+ "kuromon": {
+  "tt": "Exit 10 of Nippombashi Station (Osaka Metro Sakaisuji and Sennichimae lines), then walk south along Sakaisuji: the market's gate is right there",
+  "src": "kuromon-market-osaka-worth-it"
+ },
+ "monja-street": {
+  "tt": "Tsukishima Station (Tokyo Metro Yurakucho Line and Toei Oedo Line): two stops from Ginza-itchome, one stop from Monzen-Nakacho",
+  "hours": "Most shops roughly 11:00–20:00 or later; each one differs",
+  "src": "tsukishima-monjayaki-how-to-cook"
+ },
+ "hakodate-asaichi": {
+  "tt": "About 1 minute on foot from JR Hakodate Station and 2 minutes from the Hakodate-ekimae tram stop",
+  "src": "hakodate-morning-market-breakfast"
+ },
+ "tsukiji": {
+  "tt": "Tsukijishijo Station (Toei Oedo Line) Exit A1, or Tsukiji Station (Tokyo Metro Hibiya Line), both about 1 minute",
+  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
+ },
+ "nijo-market": {
+  "tt": "Right by Bus Center-mae Station and a short walk from Odori",
+  "src": "sapporo-where-locals-eat"
+ },
+ "curb-market": {
+  "tt": "Tozai Line from Odori to Nijuyonken (about 10 minutes), then 7 minutes on foot",
+  "src": "sapporo-where-locals-eat"
+ },
+ "kizu-market": {
+  "tt": "Daikokucho Exit 1 (Osaka Metro Midosuji or Yotsubashi Line), one stop south of Namba, then 3 minutes on foot",
+  "src": "osaka-local-markets"
+ },
+ "tsuruhashi": {
+  "tt": "Right outside Tsuruhashi Station: JR Osaka Loop Line, Kintetsu and the Osaka Metro Sennichimae Line, which runs straight from Namba",
+  "hl": [
+   "Six markets and shopping streets around the station",
+   "Yakiniku restaurants, Korean grocers, fish stalls",
+   "Miyuki-dori Koreatown is 10 to 15 minutes on foot",
+   "Many small shops prefer cash"
+  ],
+  "src": "osaka-local-markets",
+  "watch": "Many small shops prefer cash."
+ },
+ "kurodake": {
+  "hours": "8:00–16:00 in winter, a car every 20 minutes (last car up 40 minutes before closing)",
+  "price": "Adult return ¥3,000, child ¥1,500",
+  "hl": [
+   "From 670 m to 1,300 m in about 7 minutes",
+   "360° viewing terrace on the roof of the 5th station",
+   "Return ticket valid for the trip down until the next day",
+   "Winter chairlift above is for skiers and snowboarders only"
+  ],
+  "src": "sounkyo-ice-waterfall-festival-2027"
+ },
+ "snowmobile-land": {
+  "tt": "Tour with hotel pick-up by shuttle bus; the operator emails your pick-up time the day before",
+  "price": "From about US$116 on Klook, minimum 2 people",
+  "hl": [
+   "About 90 km of dedicated snowmobile course",
+   "No licence needed: you ride behind a guide",
+   "60- or 90-minute rides",
+   "Jacket, trousers, boots, helmet and gloves are lent"
+  ],
+  "src": "sapporo-snow-fun-without-skiing"
+ },
+ "ginzan-onsen": {
+  "price": "2-day tour from Tokyo from about US$231 on Klook",
+  "src": "tokyo-winter-unique-things-to-book"
+ },
+ "t38": {
+  "tt_force": "38th floor of JR Tower, above the platforms: you don't leave Sapporo Station",
+  "src": "sapporo-station-which-exit"
+ },
+ "wakasagi-barato": {
+  "tt": "Meet at the Lawson on the ground floor of Sapporo L-Plaza, about 5 minutes' walk from Sapporo Station by Exit 12 on the north side; the van takes about 30 minutes",
+  "src": "ice-fishing-near-sapporo-wakasagi"
+ },
+ "kitaichi-glass": {
+  "hl": [
+   "167 oil lamps lit by hand each morning",
+   "Open 9:00–18:00",
+   "On Sakaimachi street, on the way to the Music Box Museum"
+  ],
+  "src": "otaru-from-sapporo-half-day-or-overnight"
+ },
+ "lake-toya": {
+  "hl": [
+   "About 180 m deep, so it almost never freezes",
+   "With Hell Valley in one day: a car or a day tour of about 10 hours",
+   "On a clear day Mount Yotei shows behind the lake"
+  ],
+  "src": "noboribetsu-onsen-from-sapporo-day-trip-or-night"
+ },
+ "showa-shinzan": {
+  "hl": [
+   "A small mountain about 400 m high beside the active Mount Usu",
+   "A ropeway goes up Mount Usu for the view",
+   "Stop on the Hell Valley + Lake Toya day tour from Sapporo"
+  ],
+  "src": "noboribetsu-onsen-from-sapporo-day-trip-or-night"
+ },
+ "shikisai": {
+  "hl": [
+   "Snow raft ¥1,200 a person",
+   "Snowmobile ¥15,000 for one, ¥20,000 for two (10–20 minutes)",
+   "Under-16s can't drive; riders at least 102 cm tall",
+   "Winter 9:10–16:30 in December, 8:40–16:30 in January; rides depend on the snow"
+  ],
+  "src": "biei-blue-pond-winter-from-sapporo"
+ },
+ "temiya-line": {
+  "hl": [
+   "Disused track of Hokkaido's first railway, rails still in place",
+   "Free, open walkway",
+   "Snow Light Path venue, 6–13 February 2027, 17:00–21:00"
+  ],
+  "src": "otaru-snow-light-path-2027"
+ },
+ "otaru-art-base": {
+  "hl": [
+   "Snow Light Path venue, 6–13 February 2027, 17:00–21:00",
+   "Snow slide: up to three people per tube, staff at top and bottom",
+   "The venue to aim for with children"
+  ],
+  "src": "otaru-snow-light-path-2027"
+ },
+ "nakajima-park": {
+  "hl": [
+   "SNOWFISH light art by ENESS, 9–28 January 2027",
+   "White Illumination venue from 9 January",
+   "Free public park"
+  ],
+  "src": "sapporo-in-december-2026"
+ },
+ "tv-tower": {
+  "hl": [
+   "East end of Odori Park",
+   "Deck open 9:00–22:00, last entry 21:50",
+   "Munich Christmas Market right below until 25 December"
+  ],
+  "src": "sapporo-in-december-2026"
+ },
+ "oyunuma": {
+  "hl": [
+   "Crater lake above Hell Valley; the bottom reaches about 130°C",
+   "Winter: the Oyunuma car park is closed",
+   "Footbath trail can be under snow, and is closed at night all year"
+  ],
+  "src": "noboribetsu-onsen-from-sapporo-day-trip-or-night",
+  "watch": "In winter the Oyunuma car park is closed and the forest trail to the footbath can be under snow; the footbath is closed at night all year."
+ },
+ "bibai-snow-park": {
+  "hl": [
+   "Sleds and tubes, no skiing needed",
+   "Day tour with Otaru and Shiroi Koibito Park: about 10 hours, about US$53",
+   "The tour needs at least 4 people to run"
+  ],
+  "src": "sapporo-winter-day-trips-to-book",
+  "watch": "The day tour needs at least 4 people to run, so book a few days ahead."
+ },
+ "dormy-inn-otaru": {
+  "tt": "About a minute from JR Otaru Station",
+  "hl": [
+   "Natural hot-spring baths",
+   "Sankaku Market is across the road",
+   "10-minute walk to the canal"
+  ],
+  "src": "otaru-from-sapporo-half-day-or-overnight",
+  "watch": "It's a 10-minute walk to the canal."
+ },
+ "beer-garden": {
+  "tt": "From Sapporo Station North exit, stop 2: bus 188 to Sapporo Beer Garden, about 7 minutes. Or JR to Naebo, then about 8 minutes on foot from the north exit",
+  "src": "sapporo-beer-museum-and-beer-garden"
+ },
+ "chanko-kirishima": {
+  "tt": "About 1 minute from JR Ryogoku Station's west exit",
+  "src": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko"
+ },
+ "komagata-dozeu": {
+  "tt": "About 2 minutes from Toei Asakusa Station Exit A1",
+  "src": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko"
+ },
+ "donburi-yokocho": {
+  "tt": "On the station side of the market, about 1 minute on foot from JR Hakodate Station",
+  "src": "hakodate-morning-market-breakfast"
+ },
+ "ekini-market": {
+  "tt": "Inside Hakodate Morning Market, about 1 minute on foot from JR Hakodate Station",
+  "src": "hakodate-morning-market-breakfast"
+ },
+ "furano-winery": {
+  "tt": "No public bus up the hill: taxi from Furano Station, about 10 minutes",
+  "hours": "9:00–17:00",
+  "src": "furano-in-winter-from-sapporo"
+ },
+ "furano-cheese": {
+  "tt": "About 5 minutes by taxi from Furano Station",
+  "src": "furano-in-winter-from-sapporo"
  }
 }

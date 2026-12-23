@@ -45,6 +45,9 @@ HAND = {
  "KAIYUKAN": (None, "guide answers where to eat dinner after Kaiyukan; the kaiyukan page is the aquarium itself"),
  "CHASOBA": (None, "guide is a list of Uji tea dishes and shops"), "WARABI": (None, "guide is a list of Uji tea dishes and shops"),
  "KIYOSUMI": (None, "guide is a choice between the garden, the MOT museum and a free walk"),
+ # run 3 (24 Dec 01:50): pages read after they passed
+ "KUROMON": ("AUTO", ""), "NIPPOMBASHI": ("AUTO", ""), "MONJA": ("AUTO", ""), "ASAICHI": ("AUTO", ""), "HAKODATEMARKET": ("AUTO", ""), "IKATSURI": ("AUTO", ""),
+ "WAKASAGI": (None, "guide compares three ways to go ice fishing (Barato, Shinshinotsu, Lake Shinotsu); wakasagi-barato is only the first"), "ICEFISHING": (None, "guide compares three ways to go ice fishing"), "ICEFISH": (None, "guide compares three ways to go ice fishing"), "FISHING": (None, "guide compares three ways to go ice fishing"), "SMELT": (None, "guide compares three ways to go ice fishing"),
  "TEINE": ("AUTO", ""), "SKI": ("AUTO", ""), "SLED": ("AUTO", ""), "SNOWBOARD": ("AUTO", ""), "SENBEI": ("AUTO", ""),
  "DOTONBORI": ("AUTO", ""), "FUJIDAY": ("AUTO", ""), "KAWAGUCHIKO": ("AUTO", ""), "MTFUJI": ("AUTO", ""), "NISHIKI": ("AUTO", ""), "DASHIMAKI": ("AUTO", ""), "CHARACTER": ("AUTO", ""), "YANAKA": ("AUTO", ""),
 }

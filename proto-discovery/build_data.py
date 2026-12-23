@@ -232,6 +232,11 @@ for _p in places:
     _x=_pf.get(_p["id"])
     if not _x: continue
     if _x.get("tt") and not _p.get("tt"): _p["tt"]=_x["tt"]
+    if _x.get("tt_force"): _p["tt"]=_x["tt_force"]
+    if _x.get("hl") and len(_p.get("hl") or [])<2: _p["hl"]=_x["hl"]
+    if _x.get("watch"):   # the guide's own heads-up, shown as "Watch out for"
+        _o=_p.get("ot") or {"src":_x.get("src") or _p.get("g")}
+        if not _o.get("watch"): _o["watch"]=_x["watch"]; _p["ot"]=_o
     if _x.get("hours") and isinstance(_p.get("av"),dict) and not _p["av"].get("hours"): _p["av"]["hours"]=_x["hours"]
     if _x.get("price") and isinstance(_p.get("av"),dict) and not _p["av"].get("price"): _p["av"]["price"]=_x["price"]
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
