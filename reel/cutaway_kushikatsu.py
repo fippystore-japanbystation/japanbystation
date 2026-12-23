@@ -61,28 +61,108 @@ def hand(c, x, y, ang):
 
 BG_NOW = (0.957, 0.914, 0.847)
 
-def scene(c, t):
-    global BG_NOW
-    wall = (0.957, 0.914, 0.847); BG_NOW = wall
-    c.set_source_rgb(*wall); c.paint()
-    # noren curtain strips at the top
+import random
+_BG = None; _GRAIN = None
+
+def lin(c, x0, y0, x1, y1, stops):
+    g = cairo.LinearGradient(x0, y0, x1, y1)
+    for o, col in stops: g.add_color_stop_rgba(o, *(col if len(col) == 4 else col + (1,)))
+    c.set_source(g)
+
+def draw_bg(c):
+    """Static, textured set (Ling 23 Dec 17:27: more polish — textures, background, small details). Drawn once."""
+    rnd = random.Random(7)
+    lin(c, 0, 0, 0, 1240, [(0, (0.93, 0.87, 0.78)), (1, (0.97, 0.93, 0.87))]); c.paint()          # plaster wall
+    for _ in range(2600):                                                                          # plaster speckle
+        x, y = rnd.uniform(0, W), rnd.uniform(0, 1240); a = rnd.uniform(0.02, 0.07)
+        c.set_source_rgba(*((0.45, 0.33, 0.2) if rnd.random() < 0.6 else (1, 1, 1)), a); c.arc(x, y, rnd.uniform(1.5, 5), 0, 2 * math.pi); c.fill()
+    # wooden wainscot behind the counter + rail
+    lin(c, 0, 930, 0, 1240, [(0, (0.60, 0.40, 0.24)), (1, (0.50, 0.32, 0.19))]); c.rectangle(0, 930, W, 310); c.fill()
+    for x in range(0, W, 135):
+        c.set_source_rgba(0, 0, 0, 0.16); c.rectangle(x, 930, 5, 310); c.fill(); c.set_source_rgba(1, 1, 1, 0.07); c.rectangle(x + 5, 930, 4, 310); c.fill()
+    c.set_source_rgb(0.42, 0.27, 0.16); c.rectangle(0, 912, W, 26); c.fill(); c.set_source_rgba(1, 1, 1, 0.18); c.rectangle(0, 912, W, 5); c.fill()
+    # hanging wooden menu tags (plain strokes, no real text)
+    for i in range(6):
+        x = 70 + i * 166; hgt = 250 + (i % 3) * 30
+        c.set_source_rgba(0, 0, 0, 0.13); rrect(c, x + 6, 318 + 9, 118, hgt, 10); c.fill()
+        lin(c, x, 0, x + 118, 0, [(0, (0.86, 0.72, 0.52)), (1, (0.80, 0.65, 0.45))]); rrect(c, x, 318, 118, hgt, 10); c.fill()
+        c.set_source_rgb(0.30, 0.20, 0.13); c.arc(x + 59, 336, 6, 0, 2 * math.pi); c.fill()
+        for j in range(4 + i % 2):
+            c.set_source_rgba(0.16, 0.12, 0.10, 0.85); rrect(c, x + 44, 366 + j * 42, 30, 30, 6); c.fill()
+        c.set_source_rgba(*RED, 0.9); rrect(c, x + 34, 318 + hgt - 54, 50, 30, 6); c.fill()
+    c.set_source_rgb(0.30, 0.20, 0.13); c.rectangle(40, 300, W - 80, 14); c.fill()
+    # noren curtain with a simple crest and cloth folds
     for i in range(5):
-        c.set_source_rgb(0.11, 0.17, 0.27); rrect(c, 40 + i * 205, -30, 180, 250, 24); c.fill()
-    c.set_source_rgb(0.72, 0.5, 0.3); c.rectangle(0, 1240, W, 680); c.fill()                   # counter
-    c.set_source_rgb(0.80, 0.59, 0.37); c.rectangle(0, 1240, W, 36); c.fill()
-    # sauce tray
+        x = 40 + i * 205
+        c.set_source_rgba(0, 0, 0, 0.18); rrect(c, x + 8, -30 + 12, 180, 250, 24); c.fill()
+        lin(c, x, 0, x + 180, 0, [(0, (0.09, 0.14, 0.24)), (0.5, (0.14, 0.21, 0.33)), (1, (0.09, 0.14, 0.24))]); rrect(c, x, -30, 180, 250, 24); c.fill()
+        for fx in (48, 120):
+            c.set_source_rgba(0, 0, 0, 0.14); c.rectangle(x + fx, 0, 5, 214); c.fill()
+        c.set_source_rgba(0.96, 0.94, 0.90, 0.92); c.set_line_width(9); c.arc(x + 90, 118, 44, 0, 2 * math.pi); c.stroke()
+        c.rectangle(x + 64, 113, 52, 10); c.fill()
+    c.set_source_rgb(0.30, 0.20, 0.13); c.rectangle(0, 0, W, 16); c.fill()
+    # warm lamp glow on the wall
+    for lx in (250, 830):
+        g = cairo.RadialGradient(lx, 700, 20, lx, 700, 560); g.add_color_stop_rgba(0, 1, 0.86, 0.55, 0.30); g.add_color_stop_rgba(1, 1, 0.86, 0.55, 0); c.set_source(g); c.rectangle(0, 200, W, 1040); c.fill()
+    # counter: wood with grain, lit front edge
+    lin(c, 0, 1240, 0, H, [(0, (0.76, 0.54, 0.33)), (1, (0.62, 0.42, 0.25))]); c.rectangle(0, 1240, W, 680); c.fill()
+    for _ in range(46):
+        y = rnd.uniform(1290, H); x = rnd.uniform(-200, W); L = rnd.uniform(260, 900); wob = rnd.uniform(-14, 14)
+        c.set_source_rgba(0.36, 0.22, 0.12, rnd.uniform(0.08, 0.20)); c.set_line_width(rnd.uniform(2, 5))
+        c.move_to(x, y); c.curve_to(x + L * .3, y + wob, x + L * .6, y - wob, x + L, y + wob * .4); c.stroke()
+    for kx, ky in ((700, 1790), (120, 1750)):                                                      # knots
+        for r in (34, 22, 11): c.set_source_rgba(0.36, 0.22, 0.12, 0.16); c.set_line_width(4); c.save(); c.translate(kx, ky); c.scale(1.6, 1); c.arc(0, 0, r, 0, 2 * math.pi); c.restore(); c.stroke()
+    lin(c, 0, 1240, 0, 1284, [(0, (0.90, 0.71, 0.48)), (1, (0.78, 0.57, 0.36))]); c.rectangle(0, 1240, W, 44); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.35); c.rectangle(0, 1240, W, 5); c.fill(); c.set_source_rgba(0, 0, 0, 0.16); c.rectangle(0, 1284, W, 8); c.fill()
+    # steel sauce tray: brushed metal rim, glossy sauce
     tx, ty, tw, th = 90, 1330, 520, 330
-    shadow(c, tx, ty, tw, th, 40); c.set_source_rgb(0.80, 0.82, 0.84); rrect(c, tx, ty, tw, th, 40); c.fill()
-    c.set_source_rgb(0.26, 0.13, 0.08); rrect(c, tx + 28, ty + 28, tw - 56, th - 56, 26); c.fill()
-    c.set_source_rgba(1, 1, 1, 0.12); rrect(c, tx + 60, ty + 56, 170, 26, 13); c.fill()
+    c.set_source_rgba(0, 0, 0, 0.26); rrect(c, tx + 10, ty + 22, tw, th, 40); c.fill()
+    lin(c, tx, ty, tx + tw, ty + th, [(0, (0.93, 0.94, 0.95)), (0.45, (0.70, 0.73, 0.76)), (1, (0.86, 0.88, 0.90))]); rrect(c, tx, ty, tw, th, 40); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.55); c.set_line_width(4); rrect(c, tx + 7, ty + 7, tw - 14, th - 14, 34); c.stroke()
+    c.set_source_rgba(0, 0, 0, 0.30); rrect(c, tx + 24, ty + 24, tw - 48, th - 48, 28); c.fill()
+    lin(c, 0, ty + 28, 0, ty + th - 28, [(0, (0.33, 0.17, 0.10)), (1, (0.19, 0.09, 0.05))]); rrect(c, tx + 28, ty + 32, tw - 56, th - 60, 26); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.16); rrect(c, tx + 60, ty + 60, 190, 22, 11); c.fill(); c.set_source_rgba(1, 1, 1, 0.09); rrect(c, tx + 270, ty + 64, 60, 16, 8); c.fill()
+    for (rx, ry) in ((tx + 22, ty + 22), (tx + tw - 22, ty + 22), (tx + 22, ty + th - 22), (tx + tw - 22, ty + th - 22)):
+        c.set_source_rgba(0.45, 0.48, 0.52, 0.9); c.arc(rx, ry, 6, 0, 2 * math.pi); c.fill()
+    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, tx + 154, ty - 68, 220, 64, 14); c.fill()
     c.set_source_rgb(*CREAM); rrect(c, tx + 150, ty - 74, 220, 64, 14); c.fill(); text(c, "SAUCE", tx + 260, ty - 28, 38)
-    # cabbage bowl
+    # ceramic cabbage bowl with a blue rim, leaves with veins
     bx, by = 830, 1500
-    c.set_source_rgba(0, 0, 0, 0.16); c.arc(bx + 8, by + 30, 190, 0, 2 * math.pi); c.fill()
-    c.set_source_rgb(0.95, 0.94, 0.92); c.arc(bx, by, 190, 0, 2 * math.pi); c.fill()
-    for i, (dx, dy, r, g) in enumerate([(-60, -30, 96, .62), (50, -50, 100, .70), (0, 40, 104, .66), (-80, 50, 74, .74), (84, 40, 78, .60)]):
-        c.set_source_rgb(0.55, g, 0.36); c.arc(bx + dx, by + dy, r, 0, 2 * math.pi); c.fill()
+    c.set_source_rgba(0, 0, 0, 0.24); c.arc(bx + 10, by + 34, 192, 0, 2 * math.pi); c.fill()
+    g = cairo.RadialGradient(bx - 50, by - 60, 30, bx, by, 200); g.add_color_stop_rgb(0, 1, 1, 0.99); g.add_color_stop_rgb(1, 0.88, 0.87, 0.85); c.set_source(g); c.arc(bx, by, 190, 0, 2 * math.pi); c.fill()
+    c.set_source_rgba(0.16, 0.27, 0.48, 0.85); c.set_line_width(9); c.arc(bx, by, 176, 0, 2 * math.pi); c.stroke()
+    for i, (dx, dy, r, gg) in enumerate([(-60, -30, 96, .62), (50, -50, 100, .70), (0, 40, 104, .66), (-80, 50, 74, .74), (84, 40, 78, .60)]):
+        c.set_source_rgba(0, 0, 0, 0.10); c.arc(bx + dx + 5, by + dy + 8, r, 0, 2 * math.pi); c.fill()
+        g = cairo.RadialGradient(bx + dx - r * .3, by + dy - r * .3, r * .1, bx + dx, by + dy, r); g.add_color_stop_rgb(0, 0.70, gg + 0.16, 0.48); g.add_color_stop_rgb(1, 0.50, gg - 0.04, 0.32); c.set_source(g); c.arc(bx + dx, by + dy, r, 0, 2 * math.pi); c.fill()
+        c.set_source_rgba(0.93, 0.97, 0.85, 0.5); c.set_line_width(4)
+        for k in (-0.5, 0, 0.5):
+            c.move_to(bx + dx, by + dy + r * .7); c.curve_to(bx + dx + k * r * .5, by + dy + r * .2, bx + dx + k * r, by + dy - r * .2, bx + dx + k * r * 1.2, by + dy - r * .62); c.stroke()
+    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, bx - 116, by - 284, 240, 64, 14); c.fill()
     c.set_source_rgb(*CREAM); rrect(c, bx - 120, by - 290, 240, 64, 14); c.fill(); text(c, "CABBAGE", bx, by - 244, 36)
+    # small props: cup of used sticks, folded towel
+    c.set_source_rgba(0, 0, 0, 0.22); rrect(c, 648 + 8, 1290 + 14, 96, 130, 18); c.fill()
+    for k, a in enumerate((-0.22, -0.05, 0.12, 0.26)):
+        c.save(); c.translate(696, 1330); c.rotate(a); c.set_source_rgb(0.86, 0.76, 0.56); rrect(c, -6, -150, 12, 160, 5); c.fill(); c.restore()
+    lin(c, 648, 0, 744, 0, [(0, (0.20, 0.22, 0.26)), (0.5, (0.36, 0.39, 0.44)), (1, (0.18, 0.20, 0.24))]); rrect(c, 648, 1290, 96, 130, 18); c.fill()
+    c.set_source_rgba(0, 0, 0, 0.18); rrect(c, 60 + 8, 1730 + 12, 300, 120, 20); c.fill()
+    c.set_source_rgb(0.95, 0.94, 0.91); rrect(c, 60, 1730, 300, 120, 20); c.fill(); c.set_source_rgba(0.16, 0.27, 0.48, 0.7); c.rectangle(60, 1768, 300, 8); c.fill(); c.rectangle(60, 1800, 300, 8); c.fill()
+    # vignette
+    g = cairo.RadialGradient(W / 2, H / 2, 600, W / 2, H / 2, 1250); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0.15, 0.08, 0.02, 0.32); c.set_source(g); c.paint()
+
+def grain():
+    """Fine film grain, made once."""
+    import numpy as np
+    n = np.random.default_rng(3).integers(0, 256, (H // 2, W // 2), dtype=np.uint8)
+    a = np.zeros((H // 2, W // 2, 4), dtype=np.uint8); v = (n.astype(np.uint16) * 22 // 255).astype(np.uint8)
+    a[..., 0] = v; a[..., 1] = v; a[..., 2] = v; a[..., 3] = 22                                      # premultiplied grey at low alpha
+    buf = bytearray(a.tobytes()); return cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_ARGB32, W // 2, H // 2, (W // 2) * 4), buf
+
+def scene(c, t):
+    global _BG, _GRAIN
+    if _BG is None:
+        _BG = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); draw_bg(cairo.Context(_BG)); _GRAIN = grain()
+    c.set_source_surface(_BG, 0, 0); c.paint()
+    tx, ty, tw, th = 90, 1330, 520, 330; bx, by = 830, 1500
 
     dip = (350, 1560)                      # where the tip meets the sauce
     a0 = math.radians(28)                  # skewer angle
@@ -181,17 +261,20 @@ def scene(c, t):
         stamp("DO THIS", GREEN, 13.0, 520)
         card(["Need more sauce?"], 13.4, 14.9, 1790); card(["Scoop it with cabbage.", "Pour it on."], 15.0, 99, 1800)
 
+def finish(c):
+    c.save(); c.scale(2, 2); c.set_source_surface(_GRAIN[0], 0, 0); c.get_source().set_filter(cairo.FILTER_NEAREST); c.paint(); c.restore()
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "cutaway.mp4"
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
     if "--stills" in sys.argv:
         for i, t in enumerate([1.5, 3.6, 6.2, 9.2, 11.6, 14.2, 15.2, 17.0]):
-            scene(c, t); surf.write_to_png(f"/tmp/cut_{i}.png")
+            scene(c, t); finish(c); surf.write_to_png(f"/tmp/cut_{i}.png")
         return
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", out + ".tmp.mp4"], stdin=subprocess.PIPE)
     for f in range(int(DUR * FPS)):
-        scene(c, f / FPS); surf.flush(); ff.stdin.write(bytes(surf.get_data()))
+        scene(c, f / FPS); finish(c); surf.flush(); ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close()
     if ff.wait() == 0:
         import os; os.replace(out + ".tmp.mp4", out)
