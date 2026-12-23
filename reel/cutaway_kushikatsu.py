@@ -5,6 +5,7 @@ import sys, math, subprocess
 import cairocffi as cairo
 
 W, H, FPS, DUR = 1080, 1920, 30, 9.0
+PLAIN = '--plain' in sys.argv   # no title / captions (reelkit pop captions carry the words); stamps stay
 INK = (0.09, 0.14, 0.12); RED = (0.784, 0.063, 0.180); GREEN = (0.11, 0.48, 0.29); CREAM = (0.98, 0.97, 0.95)
 
 def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
@@ -107,8 +108,8 @@ def scene(c, t):
         elif t < 3.5:    # back with a bite gone, heading for the sauce again
             k = ease(seg(t, 2.75, 3.45)); x = lerp(900, dip[0] + 30, k); y = lerp(380, dip[1] - 150, k); s = 0.45; b = True
         else:
-            sh = math.sin((t - 3.5) * 60) * 10 * (1 - seg(t, 3.5, 3.9)); x = dip[0] + 30 + sh; y = dip[1] - 150; s = 0.45; b = True
-        rig(x, y, s, b)
+            sh = math.sin((t - 3.5) * 60) * 10 * (1 - seg(t, 3.5, 3.9)); x = dip[0] + 30 + sh; y = dip[1] - 150 - 90 * ease(seg(t, 3.6, 4.1)); s = 0.45; b = True
+        rig(x, y, s, b, a0 + (math.sin((t - 3.9) * 9) * 0.06 if t > 3.9 else 0))
     else:
         # right way: bitten skewer rests on a plate, a cabbage leaf carries sauce over
         k = ease(seg(t, 4.9, 5.4))
@@ -129,11 +130,24 @@ def scene(c, t):
             if full > 0.02: c.set_source_rgb(0.26, 0.13, 0.08); c.arc(0, 0, 46 * full, 0, 2 * math.pi); c.fill()
             c.restore()
 
+    # ---- life ----
+    for i in range(3):                                   # steam wisps over the tray
+        ph = (t * 0.45 + i / 3) % 1
+        c.set_source_rgba(1, 1, 1, 0.20 * math.sin(ph * math.pi)); c.arc(200 + i * 150 + math.sin(t * 2 + i) * 14, 1320 - ph * 170, 22 + 16 * ph, 0, 2 * math.pi); c.fill()
+    for i, (vx, vy) in enumerate([(-150, -330), (-60, -420), (70, -400), (160, -300), (10, -470)]):   # drops when the skewer hits the sauce
+        for t0 in (1.12, 5.92):
+            p = seg(t, t0, t0 + 0.5)
+            if 0 < p < 1:
+                ox = dip[0] if t0 < 2 else 350
+                c.set_source_rgba(0.26, 0.13, 0.08, 1 - p); c.arc(ox + vx * p, 1470 + vy * p + 520 * p * p, 13 * (1 - 0.4 * p), 0, 2 * math.pi); c.fill()
+    if 5.3 <= t < 6.1:                                   # ring burst behind DO THIS
+        p = seg(t, 5.3, 6.1); c.set_source_rgba(*GREEN, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(W / 2, 640, 260 + 320 * ease(p), 0, 2 * math.pi); c.stroke()
     # ---- words ----
-    k = back(seg(t, 0.0, 0.35)) if t < 0.35 else 1
-    c.save(); c.translate(W / 2, 400); c.scale(k, k)
-    shadow(c, -430, -84, 860, 150, 40, 0.18); c.set_source_rgb(*INK); rrect(c, -430, -84, 860, 150, 40); c.fill()
-    text(c, "Kushikatsu in Osaka", 0, 14, 68, CREAM); c.restore()
+    if not PLAIN:
+        k = back(seg(t, 0.0, 0.35)) if t < 0.35 else 1
+        c.save(); c.translate(W / 2, 400); c.scale(k, k)
+        shadow(c, -430, -84, 860, 150, 40, 0.18); c.set_source_rgb(*INK); rrect(c, -430, -84, 860, 150, 40); c.fill()
+        text(c, "Kushikatsu in Osaka", 0, 14, 68, CREAM); c.restore()
 
     def stamp(word, col, t0, y):
         if t < t0: return
@@ -147,7 +161,7 @@ def scene(c, t):
         text(c, word, 0, 44, 150, col, alpha=a); c.restore()
 
     def caption(lines, t0, t1, y, x=W / 2):
-        if t < t0 or t > t1: return
+        if PLAIN or t < t0 or t > t1: return
         p = back(seg(t, t0, t0 + 0.28)) if t < t0 + 0.28 else 1
         c.save(); c.translate(x, y); c.scale(p, p)
         for i, (s, col) in enumerate(lines): text(c, s, 0, i * 92, 74, col)
