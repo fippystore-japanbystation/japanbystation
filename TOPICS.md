@@ -715,3 +715,6 @@ WALK lines (26 Nov, Ling): one page per route-card set (PLAYBOOK 2e). Take a WAL
 - [x] Tokyo · climb-mt-fuji-from-tokyo-gate-hut-gear · FUJICLIMB · page ✓ (16 Dec, 2026 rules; re-check 20 Mar 2027)
 - [ ] Okinawa · Blue Cave snorkel + boat tours from Naha: what to book, season, sea conditions (BLUECAVE)
 - [ ] Japan · Hydrangea season in June: Kamakura and Kyoto spots by station (HYDRANGEA)
+
+## DO/DON'T GUIDES WANTED
+(Reels producer adds lines here when a do/don't Reel topic has no page; guides / Discover runs build them first — see PLAYBOOK "DO / DON'T REELS MUST HAVE A GUIDE BEHIND THEM")
