@@ -187,6 +187,7 @@ def apply(places):
     for p in places:
         i = p["id"]
         if i in XT: p["xt"] = XT[i]
+        if i == "kitano-tenmangu" and getattr(__import__("kyoto_v1"), "KITANO_GENERAL", False): p["xt"] = "Shop Kyoto's Monthly Shrine Market"   # after 25 Dec the "year's last" title no longer fits
         p.update(FIX.get(i, {}))
         for t in ADD.get(i, []):
             if t not in p["tags"]: p["tags"].append(t)

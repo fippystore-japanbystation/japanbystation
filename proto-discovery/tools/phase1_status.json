@@ -1173,13 +1173,10 @@
 }
 },
 "imperial-new-year": {
-"fail": "afh",
+"fail": "ah",
 "why": {
 "a": [
 "only 2 of 5 info parts (price,open)"
-],
-"f": [
-"no photo"
 ],
 "h": [
 "visit: Allow for long lines"

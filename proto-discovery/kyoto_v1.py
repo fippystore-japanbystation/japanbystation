@@ -190,18 +190,38 @@ add("komyo-ji", "Komyo-ji, Nagaokakyo", "sight", "Nagaokakyo", KM,
     hl=["9:00–16:00, open daily", "Free outside the leaf weeks (2026: ¥1,000, 14 Nov – 6 Dec)", "Buses back about twice an hour; temple closes 16:00", "Taxi from JR Nagaokakyo about 9 min, about ¥1,400"],
     av=A(hours="9:00–16:00", price="Free (autumn season ¥1,000)", status="verified", checked="2026-12-10", src=KM), q="光明寺 長岡京")
 KDc = "kyoto-in-december-2026"
+# Phase 1 sprint run 9: both monthly markets roll on by themselves. _mon(day) = the next market day (today or later, Japan time), so no build shows an ended date.
+import datetime as _dt
+def _mon(day):
+    import os
+    t = _dt.date.fromisoformat(os.environ["JBS_TODAY"]) if os.environ.get("JBS_TODAY") else (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).date()   # JBS_TODAY=2026-12-26 previews a later day
+    y, m = t.year, t.month
+    if t.day > day: y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return _dt.date(y, m, day)
+def _dmy(d): return "%d %s %d" % (d.day, d.strftime("%b"), d.year)
+_tj = _mon(21)
 add("toji-market", "Toji's Kobo-ichi market", "event", "Kyoto Station", KDc,
     "Kyoto's big monthly temple market; December's Shimai-Kobo on the 21st is the busiest of the year.",
     "One of Kyoto's two big monthly markets: antiques, pottery, old kimono, plants and food in the grounds of Toji, and in December New Year decorations too. Toji is about 10 minutes' walk from Kintetsu Toji Station, one stop from Kyoto Station, so it fits on a travel day.",
     "1–2 hours", ["market", "local", "free", "history"], al=["Toji", "To-ji", "Kobo-ichi", "Kobo-san", "Shimai-Kobo"],
-    hl=["The 21st of every month, 8:00–15:00 (next: 21 Jan 2027)", "Free to browse", "Kintetsu to Toji (1 stop), then about 10 min on foot"],
-    av=A("event", open=[["2027-01-21", "2027-01-21"]], outside="unknown", hours="8:00–15:00", price="Free to browse", status="verified", checked="2026-12-24", src=KDc, note="Held on the 21st of every month (Toji's own page toji.or.jp/mieku, read 24 Dec 2026); hours from our Kyoto in December guide."), q="東寺")  # Phase 1 sprint run 7: next monthly date; move it on after each 21st (a list of dates shows as one long range in the badge)
-add("kitano-tenmangu", "Kitano Tenmangu's Tenjin market", "event", "Kitano", KDc,
-    "The year's last shrine market on 25 December: straw New Year decorations and stalls from 6:30.",
-    "Kyoto's other big monthly market, at Kitano Tenmangu shrine. The 25 December edition, Shimai-Tenjin, closes the year: look for shimenawa straw decorations and herring roe for the New Year table among the usual stalls. Most are up by about 9:00.",
-    "1–2 hours", ["market", "local", "free", "temple"], al=["Kitano Tenmangu", "Kitano Tenjin", "Shimai-Tenjin", "Tenjin-san"],
-    hl=["Shimai-Tenjin: 25 Dec 2026, 6:30–21:00", "Most stalls up by about 9:00", "City bus 50 to Kitano Tenmangu-mae"],
-    av=A("event", open=[["2026-12-25", "2026-12-25"]], outside="unknown", hours="6:30–21:00", price="Free to browse", status="verified", checked="2026-11-25", src=KDc, note="Held every month; only the December date is in our guide."), q="北野天満宮")
+    hl=["The 21st of every month, 8:00–15:00 (next: %s)" % _dmy(_tj), "Free to browse", "Kintetsu to Toji (1 stop), then about 10 min on foot"],
+    av=A("event", open=[[_tj.isoformat(), _tj.isoformat()]], outside="unknown", hours="8:00–15:00", price="Free to browse", status="verified", checked="2026-12-24", src=KDc, note="Held on the 21st of every month (Toji's own page toji.or.jp/mieku, read 24 Dec 2026); hours from our Kyoto in December guide."), q="東寺")
+_kt = _mon(25)
+if _kt.isoformat() == "2026-12-25":   # the December edition, as our Kyoto in December guide describes it
+    add("kitano-tenmangu", "Kitano Tenmangu's Tenjin market", "event", "Kitano", KDc,
+        "The year's last shrine market on 25 December: straw New Year decorations and stalls from 6:30.",
+        "Kyoto's other big monthly market, at Kitano Tenmangu shrine. The 25 December edition, Shimai-Tenjin, closes the year: look for shimenawa straw decorations and herring roe for the New Year table among the usual stalls. Most are up by about 9:00.",
+        "1–2 hours", ["market", "local", "free", "temple"], al=["Kitano Tenmangu", "Kitano Tenjin", "Shimai-Tenjin", "Tenjin-san"],
+        hl=["Shimai-Tenjin: 25 Dec 2026, 6:30–21:00", "Most stalls up by about 9:00", "City bus 50 to Kitano Tenmangu-mae"],
+        av=A("event", open=[["2026-12-25", "2026-12-25"]], outside="unknown", hours="6:30–21:00", price="Free to browse", status="verified", checked="2026-12-24", src=KDc, note="Held on the 25th of every month (the shrine's own page kitanotenmangu.or.jp/event, read 24 Dec 2026); hours from our Kyoto in December guide."), q="北野天満宮")
+else:   # every other month: only what the shrine's own page says, plus the bus from our guide. The December hours (6:30–21:00) are NOT carried over.
+    KITANO_GENERAL = True
+    add("kitano-tenmangu", "Kitano Tenmangu's Tenjin market", "event", "Kitano", KDc,
+        "Kyoto's other big monthly market: stalls fill the approach to Kitano Tenmangu on the 25th of every month.",
+        "Kyoto's other big monthly market, at Kitano Tenmangu shrine. On the 25th of every month stalls line the approach all day, and the shrine grounds are lit up from sunset. The January and December markets are the busiest of the year.",
+        "1–2 hours", ["market", "local", "free", "temple"], al=["Kitano Tenmangu", "Kitano Tenjin", "Shimai-Tenjin", "Hatsu-Tenjin", "Tenjin-san"],
+        hl=["The 25th of every month (next: %s)" % _dmy(_kt), "Stalls line the approach all day; grounds lit up from sunset", "City bus 50 to Kitano Tenmangu-mae"],
+        av=A("event", open=[[_kt.isoformat(), _kt.isoformat()]], outside="unknown", hours="Stalls all day; grounds lit up from sunset", price="Free to browse", status="verified", checked="2026-12-24", src=KDc, note="Held on the 25th of every month; the day's details are from the shrine's own page (kitanotenmangu.or.jp/event, read 24 Dec 2026). Stall hours are not listed there."), q="北野天満宮")
 add("joya-no-kane", "New Year's Eve temple bells", "event", "Higashiyama", KDc,
     "Strike a temple bell yourself on 31 December, or watch 17 monks ring Chion-in's 70-tonne bell.",
     "On New Year's Eve temples strike their bells 108 times to clear away the year's desires. At Kodaiji you can ring it yourself (numbered tickets from 22:00, 108 groups); Shinnyo-do, Eikando, Mibu-dera and Chion-ji let anyone in the queue take a turn. Watching Chion-in's giant bell is by advance application; its trial ringing on 27 December is free to watch.",
