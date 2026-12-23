@@ -1730,3 +1730,11 @@ Ling: "我要在 discover 每一个大概稍微解释了过后，它的后部分
 4. LAST: the single "Nearby, if you have time for one more" (you might also like) block. Nothing after it except the footer.
 AFFILIATE COVERAGE: on 23 Dec 130 of 272 things-to-do have a booking box; the run found no further match among existing tracked lines. Keep going anyway, 10 places a run, most-viewed regions first (Tokyo, Osaka, Hokkaido, Kyoto): for each place without a box read its guide (p.g and the guides in p.mentions) and take ANY booking the guide already carries for it (Klook /go link, Expedia, Agoda, Trip.com, JRPass, a pass that covers it); a hotel-area link counts for stay-type pages only. Places that truly have nothing bookable (free walks, shrines, parks) get NO box and no "book" wording — write them in a list under this section so nobody re-checks them. Places where a product clearly exists on Klook but we have no tracked link: list them here as "NEEDS A TRACKED LINK: <place> · <product>" for the main chat (new links need the Travelpayouts sign-in, which only Ling can do).
 Check 6 places at 390 px: order is exactly 1→2→3→4; then deploy, verify live, write the result here, message Ling in short Chinese.
+
+## MIX AFTER THE 3-DAY TEST (23 Dec 21:00, numbers in PERF.md "3-DAY TEST RESULT"; moderate shift, Reels producer follows this from the next run)
+- vs Reels: 3 a day (was 2), still rotating the three wordings and city × category editions; max 1 Osaka and 1 Tokyo vs a day. They are the only type clearly above the rest (median 7,220 views, ~1 DM/1k, 43 saves/1k).
+- Food "2–3 places to go" lists with real names: at least 1 a day (best saves after vs).
+- Shopping: stays 2 a day but ONLY as a travel / do-don't Reel with the shopping ending (rule of 21 + 23 Dec). No more stand-alone "we checked 1,599" kinetic Reel for now (266 views, 4.8 s) until a new hook is tried once more; the retired "cheaper in Japan" / "buy Japanese brands" angles stay retired even though their views were fine — they brought 0 DMs.
+- Hokkaido day trips: keep, but they give the slots for the extra vs + do/don't Reels (about 3 a day instead of 4–5).
+- payoff1s and direct tests: keep running, judge at ~10 Reels each (now 3 and 1 at ≥ 24 h).
+- Do/don't animated Reels: 3 a day as decided; judged separately once 5 are ≥ 24 h old.

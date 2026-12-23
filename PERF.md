@@ -1143,3 +1143,14 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - IG 883 followers (857 at 22 Dec 20:15). Reels 22 Dec: "Packed vs worth it: Osaka" **7,577 views / 13.0 s / 332 saves / 121 shares / 15 comments at 13 h** (best since "3 things changed"); Tokyo vs 1,949 / 9.9 s / 53 saves; snow monkeys 3 mistakes 1,379 / 11.3 s; ice fishing 1,432 / 20 shares; lamb alternatives 1,363 / 29 saves; Ginza roof garden 1,362 / 42 saves; Nishiki 1,263; Fuji pick-up 628; icebreaker 615; night view 508 (9 h); passport theatre 275; 1,599 kinetic 253 / 4.8 s; Tokyo Station gifts 236.
 - DMs (unique, MYT): 16–22 Dec 19, 33, 19, 18, 18, 11, 11; 23 Dec already 11 by 08:40 (LOCAL 5 + 22 Dec LOCAL 3 + NIGHTWALKS 2 = 10 from the two vs Reels).
 - Note: Ling changed the vs wording to A/D at 22 Dec 21:32, before these numbers were in; the "Packed" Reels are the baseline.
+
+## 3-DAY TEST RESULT — 23 Dec 21:00 MYT (last 40 Reels = 75 h, followers 904; only Reels ≥ 24 h old judged; DMs from qFv4 sentTo by media id)
+- vs ("Packed vs worth it" / skip-go): n 2 ≥24 h — median 7,220 views, 11.9 s, 43 saves/1k, 14 shares/1k, 0.97 DM/1k. Osaka edition 12,447 views / 571 saves / 194 shares / 12 DMs at 25 h; Tokyo edition 1,993 / 2 DMs. Young: Tokyo markets skip-3 3,397 at 8 h (14.0 s, 136 saves), Kyoto buses 316 at 4 h. WINNER by a wide margin.
+- Food list (n 3): median 1,601, 19.9 saves/1k, 0.51 DM/1k (miso ramen 2 places 2,792 / 67 saves / 2 DMs).
+- Hokkaido day trip (n 8): median 1,158, 7.1 s, 0.35 DM/1k. Transport a-or-b (n 2): 1,820, 0.27 DM/1k.
+- Shopping-ending Reels (n 5): median 266 views, 0 DMs in total. Best views: "Buy the Japanese brands" 1,923 and "4 more things cheaper" 1,214 (both angles Ling retired on 21 Dec), still 0 DMs. Kinetic "we checked 1,599" 266 views / 4.8 s (n 1, 样本还少). Tokyo Station gifts 241 views but 27.4 s watch. Gumroad 20–23 Dec: 1 free unit, $0 paid.
+- payoff1s (n 3 ≥24 h): median 1,401, 8.7 s vs day-trip 7.1 s; 0 DMs. Too early (young ones: Amazing Pass 528 / 2 DMs, passport 329, penguin 305, New Year closures 567).
+- direct test (n 1 ≥24 h: snow monkeys tour 1,150, 0.87 DM/1k; young: Kyoto bus pass 619, beer museum ¥450 569). 样本还少.
+- ctaplan/days (n 1): Kyoto 2 or 3 days 788 views, 2.54 DM/1k (matches the earlier ctaplan result).
+- DMs per MYT day: 17 Dec 33, 18 Dec 19, 19–20 Dec 18, 21–22 Dec 11, 23 Dec 22 so far (the vs Reels).
+- NOT DONE in this check: GA4 (shop_cta_click / shop_entry / shop_free_download, Pinterest sessions), cover contact-sheet research, volume check. Angles almost all n = 1, so no per-angle ranking is possible.
