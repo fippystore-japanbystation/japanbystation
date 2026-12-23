@@ -68,7 +68,8 @@ def score(p, r, errs):
     have = []
     if "Prices and tickets" in bl or av.get("Price") or gl.get("Price") or re.search(r"(¥|yen|\bfree\b)", " ".join(b[2] for b in r["blocks"]) + " ".join(x for x in [r["lead"]]), re.I): have.append("price")
     gtxt = " ".join([kv.get("Getting there", ""), kv.get("From the station", ""), bl.get("How to get there", ["", 0, ""])[2]])
-    if STN.search(gtxt): have.append("get")
+    # 24 Dec run 2: a way there also counts when it names the departure hub ("Fuji Excursion from Shinjuku"), an airport, a named bus stop, or is a hotel pick-up (tours)
+    if STN.search(gtxt) or re.search(r"\b[Ff]rom (Shinjuku|Tokyo|Ueno|Shibuya|Ikebukuro|Asakusa|Umeda|Namba|Osaka|Shin-Osaka|Kyoto|Sapporo|Otaru|Hakodate|Asahikawa|Furano|Odori)\b|Airport\b|\b[Bb]us (to|from) [A-Z]|[Hh]otel pick-up", kv.get("Getting there", "")): have.append("get")
     if r["vmin"]: have.append("long")
     if any(k in av for k in ("Hours", "Dates", "Season", "Closed", "Weekly")) or "When to go" in bl: have.append("open")
     if "Good to know" in bl or "Watch out for" in r["take"]: have.append("know")

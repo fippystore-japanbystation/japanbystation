@@ -57,7 +57,7 @@
 "fail": "a",
 "why": {
 "a": [
-"only 1 of 5 info parts (long)"
+"only 2 of 5 info parts (get,long)"
 ]
 }
 },
@@ -86,7 +86,7 @@
 "why": {
 "a": [
 "no 2-paragraph explanation",
-"only 1 of 5 info parts (long)"
+"only 2 of 5 info parts (get,long)"
 ]
 }
 },
@@ -309,18 +309,12 @@
 "fail": "a",
 "why": {
 "a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (long,open)"
+"no 2-paragraph explanation"
 ]
 }
 },
 "character-street": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "chatei-hatou-shibuya": {
 "fail": "af",
@@ -392,12 +386,7 @@
 }
 },
 "chureito": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "clock-tower": {
 "fail": ""
@@ -634,12 +623,7 @@
 }
 },
 "dotonbori": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "dotonbori-imai-honten-namba": {
 "fail": "a",
@@ -718,21 +702,10 @@
 }
 },
 "expo-park": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "farm-tomita": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "food-kyoto": {
 "fail": "ah",
@@ -863,12 +836,7 @@
 }
 },
 "fujiten": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "fukagawa-edo-museum": {
 "fail": ""
@@ -964,7 +932,7 @@
 "fail": "a",
 "why": {
 "a": [
-"only 1 of 5 info parts (long)"
+"only 2 of 5 info parts (get,long)"
 ]
 }
 },
@@ -1245,12 +1213,7 @@
 }
 },
 "hirano-shrine": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "historical-village": {
 "fail": ""
@@ -1262,8 +1225,7 @@
 "fail": "a",
 "why": {
 "a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
+"no key points"
 ]
 }
 },
@@ -1456,12 +1418,7 @@
 }
 },
 "ishikari-snowshoe": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "isshin-ichimi-hozenji-shige-namba": {
 "fail": "a",
@@ -1687,8 +1644,8 @@
 "fail": "c",
 "why": {
 "c": [
-"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/",
-"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara"
+"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara",
+"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/"
 ]
 }
 },
@@ -1748,12 +1705,7 @@
 }
 },
 "kema-sakura": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "keyaki": {
 "fail": "af",
@@ -1942,8 +1894,7 @@
 "fail": "af",
 "why": {
 "a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (long,open)"
+"no 2-paragraph explanation"
 ],
 "f": [
 "no photo"
@@ -1996,8 +1947,8 @@
 "fail": "c",
 "why": {
 "c": [
-"untracked partner link https://www.klook.com/search/result/?query=koyasan%20temple%20stay",
-"untracked partner link https://www.booking.com/searchresults.html?ss=Koyasan%2C+Wakayama"
+"untracked partner link https://www.booking.com/searchresults.html?ss=Koyasan%2C+Wakayama",
+"untracked partner link https://www.klook.com/search/result/?query=koyasan%20temple%20stay"
 ]
 }
 },
@@ -2217,21 +2168,10 @@
 "fail": ""
 },
 "maruyama-park": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "maruyama-park-kyoto": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "masazushi": {
 "fail": "af",
@@ -2376,12 +2316,7 @@
 "fail": ""
 },
 "mint-sakura": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "misoya-hachiro-shoten-shinjuku": {
 "fail": "a",
@@ -2431,7 +2366,7 @@
 "why": {
 "a": [
 "no 2-paragraph explanation",
-"only 1 of 5 info parts (long)"
+"only 2 of 5 info parts (get,long)"
 ]
 }
 },
@@ -2564,8 +2499,8 @@
 "fail": "cf",
 "why": {
 "c": [
-"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/",
-"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara"
+"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara",
+"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/"
 ],
 "f": [
 "no photo"
@@ -2636,12 +2571,7 @@
 "fail": ""
 },
 "nikko": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "niku-no-oyama-ueno-ueno": {
 "fail": "a",
@@ -2670,12 +2600,7 @@
 "fail": ""
 },
 "nishiki-market": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "nishio-san-shinjuku": {
 "fail": "a",
@@ -3848,20 +3773,10 @@
 "fail": ""
 },
 "tenjinbashisuji": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "tenmangu": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "tenmasa-namba": {
 "fail": "a",
@@ -3931,7 +3846,7 @@
 "why": {
 "a": [
 "no 2-paragraph explanation",
-"only 1 of 5 info parts (long)"
+"only 2 of 5 info parts (get,long)"
 ]
 }
 },
@@ -4350,8 +4265,8 @@
 "fail": "c",
 "why": {
 "c": [
-"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/",
-"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara"
+"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara",
+"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/"
 ]
 }
 },
@@ -4413,12 +4328,7 @@
 }
 },
 "yanaka-ginza": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "yanaken-boo-shin-osaka": {
 "fail": "a",
@@ -4429,12 +4339,7 @@
 }
 },
 "yeti": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "yoichi-station": {
 "fail": "ah",

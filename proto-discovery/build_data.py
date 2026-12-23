@@ -225,6 +225,15 @@ for g,stid in FG.items():
         intro=f"Restaurants aren't pinned one by one on our map. Our {nm} food guide lists {n} places near the station, each with hours, days off, payment and the exit to use.",
         hl=[f"{n} places in our guide","Hours, days off and payment for each","Which exit and how many minutes on foot"],kind="foodgroup",new=True,region=_reg.get(g,"hokkaido")))
 from v4_over import apply as _v4; _v4(places)
+# Phase 1 sprint (24 Dec): fill empty Getting-there / hours values with our guides' own lines (phase1_fill.json)
+import os as _os
+_pf=json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),"phase1_fill.json")))
+for _p in places:
+    _x=_pf.get(_p["id"])
+    if not _x: continue
+    if _x.get("tt") and not _p.get("tt"): _p["tt"]=_x["tt"]
+    if _x.get("hours") and isinstance(_p.get("av"),dict) and not _p["av"].get("hours"): _p["av"]["hours"]=_x["hours"]
+    if _x.get("price") and isinstance(_p.get("av"),dict) and not _p["av"].get("price"): _p["av"]["price"]=_x["price"]
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 

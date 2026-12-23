@@ -1,0 +1,52 @@
+{
+ "_note": "Phase 1 sprint (24 Dec): facts taken word-for-word (lightly trimmed) from OUR guide named in src, used only where the place had no value. tt = Getting there row, hours = av.hours. build_data.py applies it just before data.json is written.",
+ "expo-park": {
+  "tt": "From Umeda or Shin-Osaka: Midosuji Line to Senri-Chuo, then the Osaka Monorail to Banpaku-kinen-koen, about 5 minutes from the Central Gate",
+  "hours": "9:30–17:00 (last entry 16:30)",
+  "src": "osaka-cherry-blossom-spots-by-station"
+ },
+ "hokkaido-shrine": {
+  "tt": "From Odori: Tozai Line to Maruyama-koen Station, exit 3, about 5 minutes on foot to Maruyama Park, which runs straight into the shrine grounds",
+  "src": "hokkaido-cherry-blossom-may-goryokaku-matsumae"
+ },
+ "maruyama-park": {
+  "tt": "From Odori: Tozai Line to Maruyama-koen Station, exit 3, about 5 minutes on foot",
+  "src": "hokkaido-cherry-blossom-may-goryokaku-matsumae"
+ },
+ "mint-sakura": {
+  "tt": "Tenmabashi (Tanimachi Line exit 2, or Keihan exit 14) or JR Osakajo-kitazume exit 3, each about 15 minutes on foot",
+  "src": "osaka-cherry-blossom-spots-by-station"
+ },
+ "ameyoko": {
+  "tt": "Runs about 500 m along and under the JR tracks from Ueno Station's Shinobazu Exit to Okachimachi Station's North Exit",
+  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
+ },
+ "togoshi-ginza": {
+  "tt": "Starts at the door of Togoshi-ginza Station on the Tokyu Ikegami Line, two stops from Gotanda on the Yamanote Line",
+  "src": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
+ },
+ "character-street": {
+  "tt": "B1 of Tokyo Station Ichibangai, just outside the Yaesu Underground Central gate (outside the ticket barriers)",
+  "src": "tokyo-station-character-street"
+ },
+ "yanaka-ginza": {
+  "tt": "JR Nippori, North West Exit: about 5 minutes on foot along the edge of Yanaka Cemetery",
+  "src": "yanaka-ginza-which-direction"
+ },
+ "hirano-shrine": {
+  "tt": "City bus to Kinugasako-mae, then about 3 minutes on foot",
+  "src": "kyoto-cherry-blossom-spots-by-station"
+ },
+ "farm-tomita": {
+  "tt": "From Furano you still need a local train, bus or taxi: Furano Bus takes about 12 minutes to Nakafurano",
+  "src": "furano-lavender-biei-blue-pond-from-sapporo"
+ },
+ "chureito": {
+  "hours": "Park open 24 hours",
+  "src": "mt-fuji-lake-kawaguchi-one-day-from-tokyo"
+ },
+ "akan-tsuruga": {
+  "tt": "About 60 minutes by car from Kushiro Airport, or about 80 minutes by bus",
+  "src": "hokkaido-luxury-hotels-winter"
+ }
+}

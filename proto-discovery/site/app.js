@@ -474,8 +474,12 @@ function keyPts(p) {
   if (a.rnote) o.push(a.rnote);
   return o.length >= 2 ? o.slice(0, 4) : [];
 }
+// Phase 1 (24 Dec): a place without a sourced "tt" line shows its own way-there key point (named station + minutes / on foot) in the Getting there row.
+const WAYRE = /(Station|\bJR\b|\bLine\b|\bExit\b|[Ss]ubway|Metro\b|Hankyu|Hanshin|Keihan|Kintetsu|Nankai|Odakyu|Keio\b|Tobu|Seibu|Tokyu|Shinkansen|Monorail|streetcar|tram\b)/;
 function getThere(p) {
-  return p.tt || "";
+  if (p.tt) return p.tt;
+  const h = (p.hl || []).find(x => WAYRE.test(x) && /\bmin\b|minutes?|on foot|walk|stops? from/i.test(x) && x.length < 140);
+  return h || "";
 }
 function place(id) {
   const p = PL[id]; if (!p) return notFound(); recent(id);
@@ -1357,6 +1361,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=28").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=29").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

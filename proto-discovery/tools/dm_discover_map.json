@@ -376,11 +376,10 @@
   "BIWAKO": {
    "guide": "lake-biwa-which-station-for-the-water",
    "title": "Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on Foot",
-   "status": "place",
-   "place": "michigan-cruise",
-   "url": "https://japanbystation.com/discover/#/place/michigan-cruise",
-   "place_name": "Michigan paddle steamer on Lake Biwa (Otsu)",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice of station for the lake shore; the Michigan cruise is one stop in it",
+   "reviewed": true
   },
   "BLUEPOND": {
    "guide": "biei-blue-pond-winter-from-sapporo",
@@ -443,12 +442,10 @@
   "CHANKO": {
    "guide": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
    "title": "Old Edo Food in Tokyo: Loach Hot Pot Since 1801, Horse-Meat Sukiyaki, Clam Rice and Sumo Chanko",
-   "status": "place",
-   "place": "chanko-kirishima",
-   "url": "https://japanbystation.com/discover/#/place/chanko-kirishima",
-   "place_name": "Chanko Kirishima, Ryogoku",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide is a list of old-Edo dishes and restaurants",
+   "reviewed": true
   },
   "CHARACTER": {
    "guide": "tokyo-station-character-street",
@@ -457,17 +454,16 @@
    "place": "character-street",
    "url": "https://japanbystation.com/discover/#/place/character-street",
    "place_name": "Tokyo Character Street",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "CHASOBA": {
    "guide": "uji-tea-food-beyond-matcha-ice-cream",
    "title": "Uji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi Mochi",
-   "status": "place",
-   "place": "uji-gyokuro",
-   "url": "https://japanbystation.com/discover/#/place/uji-gyokuro",
-   "place_name": "Gyokuro tasting at Takumi no Yakata",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a list of Uji tea dishes and shops",
+   "reviewed": true
   },
   "CHAWANZAKA": {
    "guide": "kiyomizu-dera-from-kyoto-station",
@@ -520,8 +516,7 @@
    "place": "nikko",
    "url": "https://japanbystation.com/discover/#/place/nikko",
    "place_name": "Nikko and Kegon Falls",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "CLIMBFUJI": {
    "guide": "climb-mt-fuji-from-tokyo-gate-hut-gear",
@@ -583,8 +578,8 @@
    "place": "nishiki-market",
    "url": "https://japanbystation.com/discover/#/place/nishiki-market",
    "place_name": "Nishiki Market",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "DEER": {
    "guide": "nara-day-trip-or-one-night",
@@ -621,18 +616,16 @@
    "place": "dotonbori",
    "url": "https://japanbystation.com/discover/#/place/dotonbori",
    "place_name": "Dotonbori",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "DOZEU": {
    "guide": "tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
    "title": "Old Edo Food in Tokyo: Loach Hot Pot Since 1801, Horse-Meat Sukiyaki, Clam Rice and Sumo Chanko",
-   "status": "place",
-   "place": "chanko-kirishima",
-   "url": "https://japanbystation.com/discover/#/place/chanko-kirishima",
-   "place_name": "Chanko Kirishima, Ryogoku",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide is a list of old-Edo dishes and restaurants",
+   "reviewed": true
   },
   "DRIFTICE": {
    "guide": "abashiri-drift-ice-cruise-aurora",
@@ -776,8 +769,8 @@
    "place": "chureito",
    "url": "https://japanbystation.com/discover/#/place/chureito",
    "place_name": "Chureito Pagoda and Lake Kawaguchi",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "FUJIDRIVES": {
    "guide": "tokyo-winter-drives-fuji-hakone-nikko",
@@ -1063,11 +1056,10 @@
   "HAMAOTSU": {
    "guide": "lake-biwa-which-station-for-the-water",
    "title": "Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on Foot",
-   "status": "place",
-   "place": "michigan-cruise",
-   "url": "https://japanbystation.com/discover/#/place/michigan-cruise",
-   "place_name": "Michigan paddle steamer on Lake Biwa (Otsu)",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "same guide as BIWAKO: a choice of station",
+   "reviewed": true
   },
   "HANAMI": {
    "guide": "japan-cherry-blossom-2027-when-and-where",
@@ -1332,12 +1324,10 @@
   "HOKKAIDOTOURS": {
    "guide": "hokkaido-winter-tours-to-book-beyond-sapporo",
    "title": "Hokkaido Winter Tours to Book Beyond Sapporo: an Icebreaker Through Drift Ice, Ice Waterfalls at Night, the Blue Pond Lit Up",
-   "status": "place",
-   "place": "garinko",
-   "url": "https://japanbystation.com/discover/#/place/garinko",
-   "place_name": "Garinko icebreaker at Mombetsu (with the Sounkyo ice falls)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails f"
+   "why": "guide lists several tours beyond Sapporo",
+   "reviewed": true
   },
   "HOKKAIDOWINTER": {
    "guide": "sapporo-winter-day-trips-to-book",
@@ -1603,11 +1593,10 @@
   "KAIYUKAN": {
    "guide": "kaiyukan-dinner-after-the-aquarium",
    "title": "Dinner After Kaiyukan: Skip the Mall at 8pm, Walk 5 Minutes to Chikko (Last Order 22:30)",
-   "status": "place",
-   "place": "kaiyukan",
-   "url": "https://japanbystation.com/discover/#/place/kaiyukan",
-   "place_name": "Kaiyukan aquarium",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide answers where to eat dinner after Kaiyukan; the kaiyukan page is the aquarium itself",
+   "reviewed": true
   },
   "KAKINOHA": {
    "guide": "nara-local-food-chagayu-kakinoha",
@@ -1692,8 +1681,8 @@
    "place": "chureito",
    "url": "https://japanbystation.com/discover/#/place/chureito",
    "place_name": "Chureito Pagoda and Lake Kawaguchi",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "KAWARAMACHI": {
    "guide": "osaka-to-kyoto-which-train",
@@ -1725,8 +1714,7 @@
    "place": "nikko",
    "url": "https://japanbystation.com/discover/#/place/nikko",
    "place_name": "Nikko and Kegon Falls",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "KEIHAN": {
    "guide": "osaka-to-kyoto-which-train",
@@ -1738,12 +1726,10 @@
   "KEMA": {
    "guide": "osaka-cherry-blossom-spots-by-station",
    "title": "Osaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)",
-   "status": "place",
-   "place": "mint-sakura",
-   "url": "https://japanbystation.com/discover/#/place/mint-sakura",
-   "place_name": "Japan Mint cherry lane (Sakura no Torinuke)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide is a list of 5 cherry-blossom spots",
+   "reviewed": true
   },
   "KENROKUEN": {
    "guide": "kenrokuen-in-winter-yukitsuri-hours",
@@ -1837,11 +1823,10 @@
   "KIYOSUMI": {
    "guide": "kiyosumi-shirakawa-what-to-pay-for",
    "title": "Kiyosumi-Shirakawa: Garden, MOT Museum or a Free Walk?",
-   "status": "place",
-   "place": "kiyosumi-garden",
-   "url": "https://japanbystation.com/discover/#/place/kiyosumi-garden",
-   "place_name": "Kiyosumi Gardens",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a choice between the garden, the MOT museum and a free walk",
+   "reviewed": true
   },
   "KNIFE": {
    "guide": "sakai-watch-knife-making",
@@ -1957,12 +1942,10 @@
   "KUSHIKATSU": {
    "guide": "shinsekai-kushikatsu-where-to-eat",
    "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143",
-   "status": "place",
-   "place": "tsutenkaku",
-   "url": "https://japanbystation.com/discover/#/place/tsutenkaku",
-   "place_name": "Tsutenkaku",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails c"
+   "why": "guide is where to eat kushikatsu in Shinsekai; the tsutenkaku page is the tower",
+   "reviewed": true
   },
   "KYOTO": {
    "guide": "kyoto-where-to-stay-first-trip",
@@ -2227,8 +2210,8 @@
    "place": "chureito",
    "url": "https://japanbystation.com/discover/#/place/chureito",
    "place_name": "Chureito Pagoda and Lake Kawaguchi",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "NABANA": {
    "guide": "nabana-no-sato-illumination-2026",
@@ -2413,12 +2396,10 @@
   "NINGYOYAKI": {
    "guide": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
    "title": "Tokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and Anmitsu",
-   "status": "place",
-   "place": "ningyocho-sweets",
-   "url": "https://japanbystation.com/discover/#/place/ningyocho-sweets",
-   "place_name": "Ningyocho sweets walk",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide is a list of sweet shops across Tokyo",
+   "reviewed": true
   },
   "NIPPOMBASHI": {
    "guide": "kuromon-market-osaka-worth-it",
@@ -2470,8 +2451,8 @@
    "place": "nishiki-market",
    "url": "https://japanbystation.com/discover/#/place/nishiki-market",
    "place_name": "Nishiki Market",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "NOBORIBETSU": {
    "guide": "noboribetsu-onsen-from-sapporo-day-trip-or-night",
@@ -2608,11 +2589,10 @@
   "ONSEN": {
    "guide": "hakone-private-onsen-which-booking",
    "title": "Hakone 'Private Onsen': Which Booking Actually Gets You One?",
-   "status": "place",
-   "place": "hakone-yuryo",
-   "url": "https://japanbystation.com/discover/#/place/hakone-yuryo",
-   "place_name": "Hakone Yuryo (day onsen with private open-air baths)",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide compares which Hakone booking really gets a private bath; hakone-yuryo is one of the options",
+   "reviewed": true
   },
   "OSAKA": {
    "guide": "osaka-where-to-stay",
@@ -2676,12 +2656,10 @@
   "OSAKASAKURA": {
    "guide": "osaka-cherry-blossom-spots-by-station",
    "title": "Osaka Cherry Blossom Spots by Station: 5 Places, the Exit, the Night Viewing and the Mint's Booked Tunnel (2027 Plan, 2026 Dates)",
-   "status": "place",
-   "place": "mint-sakura",
-   "url": "https://japanbystation.com/discover/#/place/mint-sakura",
-   "place_name": "Japan Mint cherry lane (Sakura no Torinuke)",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide is a list of 5 cherry-blossom spots",
+   "reviewed": true
   },
   "OSAKATRIPS": {
    "guide": "osaka-kyoto-winter-day-trips-to-book",
@@ -2730,11 +2708,10 @@
   "OTSU": {
    "guide": "lake-biwa-which-station-for-the-water",
    "title": "Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on Foot",
-   "status": "place",
-   "place": "michigan-cruise",
-   "url": "https://japanbystation.com/discover/#/place/michigan-cruise",
-   "place_name": "Michigan paddle steamer on Lake Biwa (Otsu)",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "same guide as BIWAKO: a choice of station",
+   "reviewed": true
   },
   "PARKHYATT": {
    "guide": "park-hyatt-niseko-hanazono-ski-stay",
@@ -3064,7 +3041,8 @@
    "place": "nara-deer",
    "url": "https://japanbystation.com/discover/#/place/nara-deer",
    "place_name": "Nara Park deer (and the winter deer call)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SENSOJI": {
    "guide": "sensoji-morning-or-evening",
@@ -3175,12 +3153,10 @@
   "SHINSEKAI": {
    "guide": "shinsekai-kushikatsu-where-to-eat",
    "title": "Shinsekai Kushikatsu: Where to Eat, the One-Dip Rule and Skewers From ¥143",
-   "status": "place",
-   "place": "tsutenkaku",
-   "url": "https://japanbystation.com/discover/#/place/tsutenkaku",
-   "place_name": "Tsutenkaku",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails c"
+   "why": "guide is where to eat kushikatsu in Shinsekai; the tsutenkaku page is the tower",
+   "reviewed": true
   },
   "SHIRAKAWAGO": {
    "guide": "shirakawa-go-light-up-2027",
@@ -3248,7 +3224,8 @@
    "place": "teine",
    "url": "https://japanbystation.com/discover/#/place/teine",
    "place_name": "Sapporo Teine (Olympia)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SKIJUMP": {
    "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -3271,7 +3248,8 @@
    "place": "teine",
    "url": "https://japanbystation.com/discover/#/place/teine",
    "place_name": "Sapporo Teine (Olympia)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SLURP": {
    "guide": "food-near-shinjuku-station",
@@ -3297,7 +3275,8 @@
    "place": "teine",
    "url": "https://japanbystation.com/discover/#/place/teine",
    "place_name": "Sapporo Teine (Olympia)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "SNOWFESTIVAL": {
    "guide": "sapporo-snow-festival-2027",
@@ -3350,11 +3329,10 @@
   "SNOWTOKYO": {
    "guide": "tokyo-snow-day-trips-to-book",
    "title": "Ski and Snow Day Trips from Tokyo to Book: Karuizawa by Bullet Train, Sledding Under Mt Fuji, and GALA Yuzawa When the Snow Comes",
-   "status": "place",
-   "place": "karuizawa-prince-snow",
-   "url": "https://japanbystation.com/discover/#/place/karuizawa-prince-snow",
-   "place_name": "Karuizawa Prince ski slopes (bullet train + 10-min walk)",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide lists several snow day trips from Tokyo (Karuizawa, Gala, Yeti, Fujiten...)",
+   "reviewed": true
   },
   "SNOWTREE": {
    "guide": "biei-blue-pond-winter-from-sapporo",
@@ -3468,12 +3446,10 @@
   "TAIYAKI": {
    "guide": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
    "title": "Tokyo Sweets Locals Queue For: Taiyaki From One Iron at a Time, Ningyo-yaki and Anmitsu",
-   "status": "place",
-   "place": "ningyocho-sweets",
-   "url": "https://japanbystation.com/discover/#/place/ningyocho-sweets",
-   "place_name": "Ningyocho sweets walk",
+   "status": "keep_guide",
    "ready": false,
-   "why": "page fails a"
+   "why": "guide is a list of sweet shops across Tokyo",
+   "reviewed": true
   },
   "TAKAO": {
    "guide": "mount-takao-cable-car-split-the-group",
@@ -3574,7 +3550,8 @@
    "place": "teine",
    "url": "https://japanbystation.com/discover/#/place/teine",
    "place_name": "Sapporo Teine (Olympia)",
-   "ready": true
+   "ready": true,
+   "reviewed": true
   },
   "TENMA": {
    "guide": "tenma-tenjinbashisuji-local-guide",
@@ -3583,27 +3560,23 @@
    "place": "tenjinbashisuji",
    "url": "https://japanbystation.com/discover/#/place/tenjinbashisuji",
    "place_name": "Tenjinbashisuji Shopping Street",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "TENNOJI": {
    "guide": "tennoji-station-which-exit",
    "title": "Tennoji Station: Which Exit? Central for Abeno Harukas, Park for the Zoo, East for Lifts",
-   "status": "place",
-   "place": "abeno-harukas",
-   "url": "https://japanbystation.com/discover/#/place/abeno-harukas",
-   "place_name": "Abeno Harukas 300 observatory",
+   "status": "keep_guide",
    "ready": false,
-   "why": "the page's guide text is not taken from this guide, check that it answers the guide's question"
+   "why": "station-exit guide",
+   "reviewed": true
   },
   "TENSHIBA": {
    "guide": "osaka-christmas-markets-2026",
    "title": "Osaka Christmas Markets 2026: Tenshiba, Umeda Sky or Hankyu?",
-   "status": "place",
-   "place": "tenshiba-xmas",
-   "url": "https://japanbystation.com/discover/#/place/tenshiba-xmas",
-   "place_name": "Christmas Market in Osaka Tenshiba",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide compares three Christmas markets, all over after 25 Dec",
+   "reviewed": true
   },
   "THINGSCHEAPER": {
    "guide": "branded-luxury",
@@ -3894,11 +3867,10 @@
   "WARABI": {
    "guide": "uji-tea-food-beyond-matcha-ice-cream",
    "title": "Uji Tea Food Beyond Matcha Ice Cream: Matcha Soba ¥1,090, Gyokuro You Eat, Winter Warabi Mochi",
-   "status": "place",
-   "place": "uji-gyokuro",
-   "url": "https://japanbystation.com/discover/#/place/uji-gyokuro",
-   "place_name": "Gyokuro tasting at Takumi no Yakata",
-   "ready": true
+   "status": "keep_guide",
+   "ready": false,
+   "why": "guide is a list of Uji tea dishes and shops",
+   "reviewed": true
   },
   "WHALE": {
    "guide": "naha-okinawa-in-winter",
@@ -3984,8 +3956,8 @@
    "place": "yanaka-ginza",
    "url": "https://japanbystation.com/discover/#/place/yanaka-ginza",
    "place_name": "Yanaka Ginza",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true,
+   "reviewed": true
   },
   "YATAI": {
    "guide": "fukuoka-yatai-how-they-work",

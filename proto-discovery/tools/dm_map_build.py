@@ -31,6 +31,22 @@ HAND = {
  "NAMBA": (None, "area list"),
  "TSUKIJI": (None, "guide compares four markets (Tsukiji, Ameyoko, Togoshi, Sunamachi)"),
  "BEER": ("AUTO", ""), "USJ": ("AUTO", ""), "ASAHIYAMA": ("AUTO", ""),
+ # run 2 (24 Dec 01:00): hand review of the automatic matches, by reading each guide's title/promise against the place page
+ "ONSEN": (None, "guide compares which Hakone booking really gets a private bath; hakone-yuryo is one of the options"),
+ "SNOWTOKYO": (None, "guide lists several snow day trips from Tokyo (Karuizawa, Gala, Yeti, Fujiten...)"),
+ "KEMA": (None, "guide is a list of 5 cherry-blossom spots"), "OSAKASAKURA": (None, "guide is a list of 5 cherry-blossom spots"),
+ "HOKKAIDOTOURS": (None, "guide lists several tours beyond Sapporo"),
+ "BIWAKO": (None, "guide is a choice of station for the lake shore; the Michigan cruise is one stop in it"), "HAMAOTSU": (None, "same guide as BIWAKO: a choice of station"), "OTSU": (None, "same guide as BIWAKO: a choice of station"),
+ "KUSHIKATSU": (None, "guide is where to eat kushikatsu in Shinsekai; the tsutenkaku page is the tower"), "SHINSEKAI": (None, "guide is where to eat kushikatsu in Shinsekai; the tsutenkaku page is the tower"),
+ "TAIYAKI": (None, "guide is a list of sweet shops across Tokyo"), "NINGYOYAKI": (None, "guide is a list of sweet shops across Tokyo"),
+ "CHANKO": (None, "guide is a list of old-Edo dishes and restaurants"), "DOZEU": (None, "guide is a list of old-Edo dishes and restaurants"),
+ "TENSHIBA": (None, "guide compares three Christmas markets, all over after 25 Dec"),
+ "TENNOJI": (None, "station-exit guide"),
+ "KAIYUKAN": (None, "guide answers where to eat dinner after Kaiyukan; the kaiyukan page is the aquarium itself"),
+ "CHASOBA": (None, "guide is a list of Uji tea dishes and shops"), "WARABI": (None, "guide is a list of Uji tea dishes and shops"),
+ "KIYOSUMI": (None, "guide is a choice between the garden, the MOT museum and a free walk"),
+ "TEINE": ("AUTO", ""), "SKI": ("AUTO", ""), "SLED": ("AUTO", ""), "SNOWBOARD": ("AUTO", ""), "SENBEI": ("AUTO", ""),
+ "DOTONBORI": ("AUTO", ""), "FUJIDAY": ("AUTO", ""), "KAWAGUCHIKO": ("AUTO", ""), "MTFUJI": ("AUTO", ""), "NISHIKI": ("AUTO", ""), "DASHIMAKI": ("AUTO", ""), "CHARACTER": ("AUTO", ""), "YANAKA": ("AUTO", ""),
 }
 KEEP_T = re.compile(r"\b(where to stay|which exit|which one|which pass|\d+ (?:things|places|ways|days|stops|spots)|itinerary|how to get|airport to|to .* from the airport|ic card|rail pass|area pass|what changed|things i wish|first trip|by budget|what to pack|what to wear|esim|luggage|\bvs\b)", re.I)
 def norm(s): return re.sub(r"[^a-z0-9 ]", " ", re.sub(r"\(.*?\)", "", s.lower())).strip()
