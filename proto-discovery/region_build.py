@@ -143,7 +143,8 @@ def picks(region, secs, STLL):
 
 Q2 = {"kizu-market": ("大国町駅", "Pin at Daikokucho Station; the market is 3 min from Exit 1"), "daruma-shinsekai": ("通天閣", "Pin at Tsutenkaku; the shop is a few minutes away"),
       "kema-sakura": ("桜ノ宮駅", "Pin at JR Sakuranomiya Station, about 2 min from the park"), "teamlab-planets": ("新豊洲駅", "Pin at Shin-Toyosu Station, 3 min from Exit 1A"),
-      "toy-museum": ("四谷三丁目駅", "Pin at Yotsuya-sanchome Station, not the museum door")}
+      "toy-museum": ("四谷三丁目駅", "Pin at Yotsuya-sanchome Station, not the museum door"),
+      "sunamachi-ginza": ("北砂二丁目", "Pin in Kitasuna 2-chome, by the bus stop where the street starts")}
 NOFIG = {"midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani", "imperial-new-year"}  # 23 Dec: imperial-new-year auto-matched an autumn ginkgo avenue photo
 def build():
     places = []; stations = {}

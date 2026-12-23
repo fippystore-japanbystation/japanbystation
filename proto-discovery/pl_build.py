@@ -152,6 +152,7 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "oji-kite-market": ("tokyo-in-february-2027", "~h-do", "-"),
        "midtown-ice-rink": ("tokyo-in-january-2027", "~h-do", "-"),
        "niseko-snowshoe": ("niseko-winter-tours-and-transfers-to-book", "h-snowshoe", "-"),
+       "osaka-central-market": ("osaka-local-markets", "h-central", "-"), "kiroro": ("sapporo-winter-activities-to-book", "h-ki", "-"),
        # 23 Dec, third sprint run
        "kobe-luminarie": ("osaka-in-february-2027", "~h-trips", "-"),
        "kasuga-mantoro": ("nara-in-winter-2026-2027", "h-man", "h-stay"),
