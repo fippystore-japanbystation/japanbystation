@@ -1,0 +1,196 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "japan-taxi-dont-touch-the-door",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "SHOPPING",
+ "ending_kind": "shopping",
+ "angle": "things-to-do",
+ "guide": "shopping-guide/branded-luxury",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "<thing> in Japan? Don't touch the door (wrongway hybrid, broad first-timer rule)",
+ "opening_clip": "pexels:31387679 yellow taxi driving toward the camera down a lit Osaka street at night (vertical, moving)",
+ "emph": [
+  "driver",
+  "red",
+  "20"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more). Q7-style DM wording: shopping ending by design (ending_kind shopping, Ling 23 Dec 18:56).",
+ "promise": "Facts: japan-guide.com/e/e2021.html (read 23 Dec 2026): the left rear door is opened and closed remotely by the driver; 'You are not supposed to open or close the door by yourself'; a plate in the lower corner of the windshield shows if the taxi is free, usually red = vacant, green = occupied; 22:00-5:00 rates typically about 20% higher; tipping is not common. DM: SHOPPING = free Japan shopping guide (ending_kind shopping).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Taxi in Japan?",
+   "Don't touch the door"
+  ],
+  "short": "Taxi in Japan?|Don't touch the door"
+ },
+ "cover": {
+  "title": "Taxi in Japan?|[Don't touch the door]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "tx_a1.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_taxi.py): anchors map each spoken clause to its animation beat; files tx_k1cut* via cutaway_taxi.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tx_a1.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Taxi in Japan? Don't touch the door.",
+     "Taxi in Japan? Don't touch the door."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tx_b1.mp4"
+    ],
+    [
+     "tx_k1cut1.mp4"
+    ],
+    [
+     "tx_k1cut2.mp4"
+    ],
+    [
+     "tx_k1cut3.mp4"
+    ],
+    [
+     "tx_k1cut4.mp4"
+    ],
+    [
+     "tx_k1cut5.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "This is a Japanese taxi, and the back door is special.",
+     "This is a Japanese taxi, and the back door is special."
+    ],
+    [
+     "The driver opens the left back door from the front seat.",
+     "The driver opens the left back door from the front seat."
+    ],
+    [
+     "So don't grab the handle and pull it.",
+     "So don't grab the handle and pull it."
+    ],
+    [
+     "Here, the door is the driver's job, not yours.",
+     "Here, the door is the driver's job, not yours."
+    ],
+    [
+     "Step back and wait. It opens, and closes, by itself.",
+     "Step back and wait. It opens, and closes, by itself."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Don't open the door",
+    "small": "The driver does it"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tx_b2.mp4"
+    ],
+    [
+     "tx_p1.jpg"
+    ],
+    [
+     "tx_b3.mp4"
+    ],
+    [
+     "tx_a2.mp4"
+    ],
+    [
+     "tx_c1.mp4"
+    ],
+    [
+     "tx_c2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Next, how do you know a taxi is free?",
+     "Next, how do you know a taxi is free?"
+    ],
+    [
+     "Look at the small plate behind the windshield.",
+     "Look at the small plate behind the windshield."
+    ],
+    [
+     "Red usually means free. Green means it's taken.",
+     "Red usually means free. Green means it's taken."
+    ],
+    [
+     "From 10 pm to 5 am, fares are about 20 percent higher.",
+     "From 10 pm to 5 am, fares are about 20 percent higher."
+    ],
+    [
+     "And you don't need to tip.",
+     "And you don't need to tip."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Red means free",
+    "small": "Green means taken"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tx_a3.mp4"
+    ],
+    [
+     "tx_a4.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Taxi in Japan? Don't touch the door 🚕\nFirst time in Japan\n\n1️⃣ Don't open the door\nThe driver opens and closes the left back door from the front seat. Don't grab the handle and pull it: here the door is the driver's job. Step back and wait, it opens and closes by itself.\n\n2️⃣ Red means free\nLook at the small plate behind the windshield. Red usually means the taxi is free, green means it's taken. From 10 pm to 5 am fares are about 20% higher, and you don't need to tip.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n📷 Photo: Hajime Nagahata, CC BY 2.0 (Wikimedia Commons).\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Tokyo #Osaka",
+ "sfx": [
+  [
+   10.1,
+   "stamp_no"
+  ],
+  [
+   13.24,
+   "stamp_yes"
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "izakaya-small-dish-isnt-free",
+ "spec": "reel/specs/izakaya-small-dish-isnt-free.json",
+ "video": "reel/out/izakaya-small-dish-isnt-free.mp4",
+ "why_in_set": "Reels producer 23 Dec ~21:50 MYT (sprint): animated do/don't (stock for 24 Dec), tourist-money topic otoshi, own cutaway cutaway_otoshi.py, ending_kind city (TOKYO); 37.1 s; Q2 fails by design (speed 1.0).",
+ "judge": {
+  "J1 visuals match each sentence (izakaya lantern entrance, Osaka bar street, animated dish/bill, real otoshi photo, yakitori grill, beer tap, bar lanterns)": {"pass": true, "why": "checked on stills sheet + 5 frames of the final render"},
+  "J2 facts from sources checked this run (gurunavi otoshi FAQ)": {"pass": true, "why": "first drink, usually 300-700 yen, works like a cover charge, refuse when served not at the bill, set meals/fast food usually none, allergy -> alternative or waived"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street walkers from behind, hands only at the tap and grill"}
+ }
+}

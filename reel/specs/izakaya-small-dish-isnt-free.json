@@ -1,0 +1,205 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "izakaya-small-dish-isnt-free",
+ "format": "wrongway",
+ "test": "wrongway",
+ "keyword": "TOKYO",
+ "ending_kind": "city",
+ "guide": "tokyo-where-to-stay-first-trip",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "w-first-time-dont",
+ "hook_type": "<thing> (bracket)? This dish isn't free (wrongway hybrid, money / tourist-surprise topic, Ling 23 Dec 18:02 list: cover charges / otoshi)",
+ "opening_clip": "pexels:34608546 izakaya entrance at night, paper lantern and noren curtains (moving)",
+ "emph": [
+  "free",
+  "700",
+  "seat",
+  "arrives"
+ ],
+ "pronounce": [
+  "izakaya",
+  "otoshi"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more).",
+ "promise": "Facts: gurunavi.com/en/japanfoodie/2017/04/otoshi-faq.html (read 23 Dec 2026): otoshi = small dish served with the first drink, especially at izakaya; usually 300-700 yen (~10% of the average spend); works like an indirect cover charge, paid whether you eat it or not; if you don't want it, say so when it arrives, not at the end after the bill; fast food and fixed-price set meals typically have none; allergies: tell staff, they may offer an alternative or waive it. DM: TOKYO = first-trip Tokyo guide (ending_kind city).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Izakaya (Japanese pub)?",
+   "This dish isn't free"
+  ],
+  "short": "Izakaya (Japanese pub)?|This dish isn't free"
+ },
+ "cover": {
+  "title": "Izakaya (Japanese pub)?|[This dish isn't free]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "oz_a1.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_otoshi.py): anchors map each spoken clause to its animation beat; files oz_k1cut* via cutaway_otoshi.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "oz_a1.mp4",
+     0.2
+    ]
+   ],
+   "clauses": [
+    [
+     "Izakaya, a Japanese pub? This dish isn't free.",
+     "Izakaya, a Japanese pub? This dish isn't free."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "oz_b1.mp4"
+    ],
+    [
+     "oz_k1cut1.mp4"
+    ],
+    [
+     "oz_k1cut2.mp4"
+    ],
+    [
+     "oz_k1cut3.mp4"
+    ],
+    [
+     "oz_k1cut4.mp4"
+    ],
+    [
+     "oz_k1cut5.mp4"
+    ],
+    [
+     "oz_k1cut6.mp4"
+    ],
+    [
+     "oz_k1cut7.mp4"
+    ],
+    [
+     "oz_k1cut8.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "An izakaya is a Japanese pub, with drinks and small plates.",
+     "An izakaya is a Japanese pub, with drinks and small plates."
+    ],
+    [
+     "With your first drink, a small dish arrives. Nobody ordered it.",
+     "With your first drink, a small dish arrives. Nobody ordered it."
+    ],
+    [
+     "It's called otoshi, and it usually costs 300 to 700 yen.",
+     "It's called otoshi, and it usually costs 300 to 700 yen."
+    ],
+    [
+     "So don't fight about it when the bill comes.",
+     "So don't fight about it when the bill comes."
+    ],
+    [
+     "It works like a seat charge. You pay even if you skip it.",
+     "It works like a seat charge. You pay even if you skip it."
+    ],
+    [
+     "Don't want it? Say no thanks when it arrives, not at the end.",
+     "Don't want it? Say no thanks when it arrives, not at the end."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "The dish costs ¥300-700",
+    "small": "Say no when it arrives"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "oz_p1.jpg"
+    ],
+    [
+     "oz_b2.mp4"
+    ],
+    [
+     "oz_b3.mp4"
+    ],
+    [
+     "oz_b4.mp4"
+    ],
+    [
+     "oz_a3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: when you usually won't pay one.",
+     "Two: when you usually won't pay one."
+    ],
+    [
+     "Fast food and fixed-price set meals don't usually have it.",
+     "Fast food and fixed-price set meals don't usually have it."
+    ],
+    [
+     "Allergic to what's in it? Tell the staff.",
+     "Allergic to what's in it? Tell the staff."
+    ],
+    [
+     "They may swap the dish, or drop the charge.",
+     "They may swap the dish, or drop the charge."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Fast food: usually none",
+    "small": "Allergy? Tell the staff"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "oz_a2.mp4"
+    ],
+    [
+     "oz_a3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our first-trip Tokyo guide.",
+     "Comment DM for our first-trip Tokyo guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Izakaya (Japanese pub)? This dish isn't free 🍶\nFirst time in Japan\n\n1️⃣ The small dish costs ¥300-700\nAn izakaya is a Japanese pub. With your first drink a small dish arrives that nobody ordered: it's called otoshi and usually costs ¥300-700 each. It works like a seat charge, so you pay even if you skip it. Don't fight it when the bill comes: if you don't want it, say no thanks when it arrives.\n\n2️⃣ When you usually won't pay one\nFast food and fixed-price set meals usually don't have it. Allergic to what's in it? Tell the staff, they may swap the dish or drop the charge.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our first-trip Tokyo guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n📷 Photo: Jun OHWADA, CC BY 2.0 (Wikimedia Commons).\n\n#JapanTravel #Izakaya #JapanTips #FirstTimeInJapan #TokyoFood",
+ "sfx": [
+  [
+   17.72,
+   "stamp_no"
+  ],
+  [
+   21.35,
+   "stamp_yes"
+  ]
+ ]
+}
