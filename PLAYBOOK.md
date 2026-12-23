@@ -1592,3 +1592,13 @@ Ling: "这两天帮我大量生产discover，高质量 不停的，直到25号�
 - A separate, noindex, unlinked test page: site/discover/v2/index.html (one file; reads ../data.json; make_beta.py does not touch the v2 folder). The live Discover at /discover/ is NOT replaced; don't link v2 from anywhere or swap it in until Ling says so.
 - Flow: 1 pick a place → 2 heart places (filters; things to do only, no restaurants) → 3 plan summary (daytime first, after-dark last, nearby together; no travel time between stops is claimed). Place details and the full guide open INSIDE Discover with a "Back / My plan / Next stop" bar (guide shown in an iframe with the site nav and bottom modules hidden). "Send this plan to myself" = a link with the saved ids (#plan=id,id). GA4 events dv2_step, dv2_save, dv2_place, dv2_guide, dv2_send.
 - Design canvas with the 3 screens: https://claude.ai/artifact/5Fdn3kohiKFoHAXeYpTLk8
+
+## NEW FORMAT TEST "wrongway" (Ling 23 Dec 17:11 shared @thejapanlogic: 188K followers, 105 posts, Reels 149K–6.6M views; looked at 23 Dec)
+What they do: ONE etiquette / "how it works" mistake per Reel, told as "POV: your first <thing> in Japan", a big red WRONG WAY stamp on the cover and at the moment of the mistake, then the right way and the reason why. Topics seen: kushikatsu double dipping, conveyor sushi, shrine ema, pachinko prize exchange, soba, fruit gifts, ticket machines. Tagline "Why Japan works the way it does". Their videos are AI-made cartoon animation (Instagram labels them "AI content").
+What we take (the idea only — never their character, drawing style, covers or wording): format id "wrongway", made with OUR real footage and pop captions:
+- Hook ≤ 8 words: "Your first <thing> in Japan?" / "First time at <place>? Don't do this." Opening title 2–5 words.
+- Second 1–3: the mistake, with a red WRONG WAY stamp that slams in (same stamp animation family as the vs tags).
+- Then a green RIGHT WAY stamp + what to do + the one-line reason ("why Japan does it this way") — the reason is what gets shared.
+- 2 mistakes per Reel (Ling's min-2-points rule), 25–35 s, ending "Comment DM for our full <place/topic> guide".
+- Broad, first-timer topics everyone meets: kushikatsu sauce, conveyor sushi plates, onsen towel / washing first, shrine purification, train priority seats + phone calls, escalator side (Osaka vs Tokyo), cash trays, taxi doors, trash bins, eating while walking, shoes off, tipping, IC card gates, ramen ticket machines.
+- Facts only from our guides or an official page checked in the run. Mix: 2 a day during the sprint (spec "format":"wrongway", "test":"wrongway"), next to 2 vs Reels. Compare with vs after 6 Reels: views, avg watch, shares / reach, DMs.
