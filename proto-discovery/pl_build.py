@@ -165,16 +165,18 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        "hakodate-winter-fireworks": ("hokkaido-winter-festivals-2027", "~h-far", "-"),
        # 23 Dec, fifth sprint run
        "aqua-liner": ("osaka-amazing-pass-worth-it", "~h-plan", "-"), "hankyu-valentine": ("osaka-in-february-2027", "~h-dates", "-"),
-       "onuma-snow-ice": ("hokkaido-winter-festivals-2027", "~h-far", "-")}
+       "onuma-snow-ice": ("hokkaido-winter-festivals-2027", "~h-far", "-"),
+       # 23 Dec, sixth sprint run
+       "hozenji-yokocho": ("namba-station-exit-for-dotonbori", "!h-do", "-"), "kanda-myojin": ("tokyo-in-january-2027", "!h-eat", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
 SUM_ONLY = {"prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
-            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie"}  # 23 Dec: its guide section is a what-is-open table
+            "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie", "tempozan-wheel", "kids-plaza-osaka", "osaka-history-museum", "harry-potter-studio", "hokusai-museum", "shibamata", "moerenuma"}  # 23 Dec: its guide section is a what-is-open table
 def build(p):
     if p["id"] in SUM_ONLY: return None
     if p["id"] in OVR:
         g, a1, a2 = OVR[p["id"]]; S = {s["a"]: s for s in sections(g)}
-        fo = a1.startswith("~"); a1 = a1.lstrip("~")
-        out = {"about": {"g": g, "a": a1, "t": S[a1]["t"], "html": clean(focus(S[a1], names(p)) if fo else S[a1]["html"], keep_fig=1)}}
+        fo = a1.startswith("~"); st = a1.startswith("!"); a1 = a1.lstrip("~!")   # 23 Dec: "!" = only the rows/paragraphs that name the place
+        out = {"about": {"g": g, "a": a1, "t": S[a1]["t"], "html": clean(food_focus(S[a1], names(p)) if st else focus(S[a1], names(p)) if fo else S[a1]["html"], keep_fig=1)}}
         if a2 in S: out["how"] = {"g": g, "a": a2, "t": S[a2]["t"], "html": clean(S[a2]["html"])}
         return out
     ns = names(p)

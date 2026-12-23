@@ -39,7 +39,13 @@ const fmtMin = m => m < 60 ? m + " min" : (Math.floor(m / 60) + "h" + (m % 60 ? 
 const gmq = p => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([p.n.replace(/\s*\(.*?\)\s*/g, " ").trim(), p.food && p.food.ja, p.food ? p.food.nbh : p.area, (REGIONS[p.region] || RC).name].filter(Boolean).join(" "));
 const ORG = () => { const st = trip().st; return st && START[st] ? st : RC.hub };
 const isDay = p => p.t && p.t >= 40 && !(RC.cityAreas || []).includes(p.area);
-const isDayTrip = p => p.tags.includes("daytrip") || p.tags.includes("beyond") || !!isDay(p);   /* Ling 23 Dec 19:58: day trips must not look like a quick stop */
+const isDayTrip = p => p.tags.includes("daytrip") || p.tags.includes("beyond") || !!isDay(p) || ((RC.cityAreas || []).length > 0 && p.region === RGN && !RC.cityAreas.includes(p.area) && !/airport|station|ishikari/i.test(p.area));   /* Ling 23 Dec 19:58: day trips must not look like a quick stop */
+/* Ling 23 Dec 20:26: time chips = places of THAT length (bands by the place's own visit, midpoint of a range); each place in exactly one band */
+const VMIN = v => { const s = String(v || "").toLowerCase(); if (/overnight|1 night|2 days|stay/.test(s) && !/full day or/.test(s)) return 9999; if (/full day|most of a day/.test(s)) return 600; if (/half day|an afternoon/.test(s)) return 240;
+  const m = s.match(/(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|h\b|min)/); if (m) { const a = +m[1], b = +(m[2] || m[1]), x = (a + b) / 2; return Math.round(m[3] === "min" ? x : x * 60) }
+  if (/evening/.test(s)) return 150; if (/under an hour/.test(s)) return 45; if (/morning/.test(s)) return 180; return 0 };
+const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; if (p.tags.includes("beyond") || isDay(p)) return "660"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (isDayTrip(p)) return b === "360" ? "360" : "660"; return b };
+const BANDL = { "180": "Places that take a few hours or less.", "360": "Places that take about half a day.", "660": "Places that take a full day, and day trips out of town.", "9999": "Trips with a night away." };
 const VISIT = v => /overnight|stay/i.test(v) ? 9999 : /evening/i.test(v) ? 180 : /half day/i.test(v) ? 180 : /30 min/.test(v) ? 30 : /1–2/.test(v) ? 90 : /2–3/.test(v) ? 150 : /3–4/.test(v) ? 210 : /2 hours/.test(v) ? 120 : /1 hour/.test(v) ? 60 : 120;
 const START_HK = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport" };
 const CITY = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-asahikawa": "Asahikawa", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport", "st-yoichi": "Yoichi", "st-biei": "Biei", "st-furano": "Furano", "st-noboribetsu": "Noboribetsu", "st-susukino": "Susukino" };
@@ -261,7 +267,7 @@ function home() {
   <section class="story one" id="story"><a class="slide hero0" href="#/explore?go=1">${hero.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(hero.imgM)}"><img src="${esc(hero.img)}" alt="" style="--pos:${hero.pos || "50% 50%"};--posm:${hero.posM || hero.pos || "50% 50%"}"></picture>` : `<img src="${esc(hero.img)}" alt="">`}<div class="cap"><h1>${esc(hero.t)}</h1><p>Find things to do. Save what you love.</p><span class="more">Explore all ${allTodo.length} things to do ${SV(IC.arrow, 16)}</span></div>${hero.credit ? `<small class="hcred">${esc(hero.credit)}</small>` : ""}</a></section>
   <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="What do you want to do in ${esc(RC.name)}?" aria-label="Search"><button>Search</button></form>
   <section class="sec hsec h15"><div class="sh2"><h2>What would you like to explore?</h2><p class="hsub">Pick what you like and we show the places that match.</p></div><div class="catgrid">${feel8.map(c => tile(c)).join("")}</div>
-   <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we only show what fits.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
+   <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we show places of that length.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
   <section class="sec hsec h15 band"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap ♡ to save one for later.</p></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
    <a class="bigbtn" href="#/explore?go=1">View all ${allTodo.length} things to do ${SV(IC.arrow, 15)}</a></section>
   ${sev2.length ? `<section class="sec hsec h15"><div class="sh2"><h2>${R ? "On during your visit" : "Seasonal events"}</h2><p class="hsub">${R ? "Events on during your dates. Tap one to see times and how to get there." : "On for a short time this winter. Tap one to see dates and how to go."}</p></div>${row(sev2.map(p => mcard(p, R)).join(""), "mrow")}</section>` : ""}
@@ -507,15 +513,15 @@ function exploreResults(o) {
     if (!R && p.av && (p.av.kind === "event" || p.av.kind === "experience") && p.av.open && isOff(dayStatus(p, TODAY))) { res.off.push([p, 0]); continue }
     const d = km(startLL(from), p.ll), vis = VISIT(p.v), day = isDayTrip(p);
     if (o.how === "walk" && d > 2.5) continue;
-    /* Ling 23 Dec 19:58: group by VISIT length only; day trips in their own group, only for half a day or more */
-    if (!av || av === 9999) { (day ? res.day : res.ok).push([p, d]); continue }
-    if (vis > av || (day && av < 360)) { res.no.push([p, d]); continue }
-    (day ? res.day : res.ok).push([p, d, vis]);
+    /* Ling 23 Dec 20:26: a time chip shows places of THAT length only (BAND); places with no visit length only in the unfiltered list */
+    if (!av) { (day ? res.day : res.ok).push([p, d]); continue }
+    if (BAND(p) !== String(av)) continue;
+    (day ? res.day : res.ok).push([p, d, (p.nment || 0)]);
   }
   const vr = p => { const a = R ? avail(p, R) : ""; return (a === "unv" ? 25 : a === "chk" || a === "partchk" ? 18 : a === "part" ? 10 : a === "on" && availR(p, R).sub === "usual" ? 3 : 0) + prefScore(p) };
   const byT = (a, b) => ((timeFrom(a[0], from) || [999])[0] + vr(a[0])) - ((timeFrom(b[0], from) || [999])[0] + vr(b[0]));
-  const byV = (a, b) => (b[2] || 0) - (a[2] || 0) || byT(a, b);
-  if (av && av < 9999) { res.ok.sort(byV); res.day.sort(byV) } else { res.ok.sort(byT); res.day.sort(byT) } res.near.sort((a, b) => a[1] * 10 + vr(a[0]) - b[1] * 10 - vr(b[0])); res.unv.sort((a, b) => a[1] + vr(a[0]) - b[1] - vr(b[0]));
+  const byV = (a, b) => (b[2] || 0) - (a[2] || 0) + (prefScore(a[0]) - prefScore(b[0])) / 10 || byT(a, b);
+  if (av) { res.ok.sort(byV); res.day.sort(byV) } else { res.ok.sort(byT); res.day.sort(byT) } res.near.sort((a, b) => a[1] * 10 + vr(a[0]) - b[1] * 10 - vr(b[0])); res.unv.sort((a, b) => a[1] + vr(a[0]) - b[1] - vr(b[0]));
   return res;
 }
 const exSummary = o => [RC.name, whenLabel(o.when), TL[o.time] || "Any length", HL[o.how] || "Any transport", o.area ? AREAS[o.area] : "", o.i.length ? o.i.length + (o.i.length === 1 ? " interest" : " interests") : ""].filter(Boolean).join(" · ");
@@ -531,10 +537,10 @@ function explore() {
     const plain = s => s.replace(/<[^>]+>/g, "").trim();
     const sec = (title, arr, note, mk) => arr.length ? `<div class="grp">${title} (${arr.length})</div>${note ? `<p class="note">${note}</p>` : ""}${view === "list" ? arr.map(x => lrow(x[0], plain(mk(x)), R)).join("") : `<div class="list">${arr.filter(x => x[0].img).map(x => card(x[0], from, false, R)).join("")}</div>${arr.filter(x => !x[0].img).map(x => lrow(x[0], plain(mk(x)), R)).join("")}`}` : "";
     const vtx = x => x[0].area + " · " + x[0].v;
-    const fit = av && av < 9999;
-    html += sec(fit ? `Visits that fit in ${({ "180": "a few hours", "360": "half a day", "660": "a full day" })[o.time] || fmtMin(av)}` : `In and around ${esc(RC.city)}`, res.ok, fit ? `Visits that fit in ${fmtMin(av)}, longest first. Travel time is on each place page.` : `How long you spend at each place is on the card. Travel time is on each place page.`, vtx);
+    const fit = !!av, BT = { "180": "A few hours", "360": "About half a day", "660": "A full day", "9999": "A night away" };
+    html += sec(fit ? (BT[o.time] || "Places") : `In and around ${esc(RC.city)}`, res.ok, fit ? `${BANDL[o.time] || ""} Best known first. Travel time is on each place page.` : `How long you spend at each place is on the card. Travel time is on each place page.`, vtx);
     html += sec(`Day trips`, res.day, `Out of town: plan the journey as well. Train or bus times are on each place page.`, x => x[0].area + " · Day trip · " + x[0].v);
-    if (res.no.length) html += `<details class="all"><summary>${fit ? "Longer than this" : "Other places"} (${res.no.length})</summary><p class="note p0">${fit ? "These take longer to visit, or are day trips out of town." : ""}</p>${res.no.map(x => lrow(x[0], x[0].area + (isDayTrip(x[0]) ? " · Day trip" : "") + " · " + x[0].v)).join("")}</details>`;
+    if (fit) html += `<p class="note">Other lengths: ${Object.entries(BT).filter(([k]) => k !== o.time).map(([k, n]) => `<a href="javascript:__set('time','${k}')">${n}</a>`).join(" · ")}</p>`;
     if (res.off.length) html += `<details class="all"><summary>${R ? "Not on your dates" : "Later in the season"} (${res.off.length})</summary>${res.off.map(x => lrow(x[0], x[0].area + " · " + x[0].v, R)).join("")}</details>`;
     if (R) html += `<p class="note">Every place uses the same opening data: seasons, closed days and weekly closures from our guides. “Opening not verified” means our guide doesn't list its days yet.</p>`;
     if (!res.ok.length && !res.day.length) html += `<div class="empty">Nothing matches all of that. Try more time, another date, or remove an interest.</div>`;
@@ -1296,6 +1302,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=23").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=24").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

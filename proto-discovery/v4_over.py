@@ -75,6 +75,11 @@ XT = {
  "ghibli-museum": "Lose Your Way in the Ghibli Museum", "shimokitazawa-tengu": "Catch Lucky Beans from Long-Nosed Goblins",
  "yokohama-osanbashi": "Watch Yokohama Light Up from a Wooden Pier, Then Eat in Chinatown", "tokyo-disneyland": "Spend a Family Day at Tokyo Disneyland",
  "onuma-snow-ice": "Ride a Slide Made of Frozen Lake Ice at Onuma",
+ "hozenji-yokocho": "Splash Water on a Moss-Covered Statue in a Lantern Lane", "tempozan-wheel": "Ride a Giant Wheel over Osaka Bay at Night",
+ "kids-plaza-osaka": "Let the Kids Loose in a Hands-On Museum", "osaka-history-museum": "Walk Through 1,400 Years of Osaka, Then Look Out at the Castle",
+ "kanda-myojin": "Pray for a Good Year, Then Warm Up with Hot Amazake", "harry-potter-studio": "Walk Down Diagon Alley at the Harry Potter Studio Tour",
+ "hokusai-museum": "See the Great Wave Artist's Work in His Home Town", "shibamata": "See a Temple Covered in Wood Carvings in Old Tokyo",
+ "moerenuma": "Sled Down a Park That Is One Big Sculpture",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -139,6 +144,14 @@ FIX = {
  "shimokitazawa-tengu": dict(walk="The parade starts from Shimokitazawa Station's East Exit"),
  "yokohama-osanbashi": dict(walk="Osanbashi Pier about 7 min from Nihon-odori; Chinatown at Motomachi-Chukagai"),
  "onuma-snow-ice": dict(walk="About 5 min from JR Onuma-Koen Station"),
+ "hozenji-yokocho": dict(walk="About 3 min from Osaka Metro Namba Exit 14"),
+ "tempozan-wheel": dict(walk="About 5 min from Osakako Station (Chuo Line)"),
+ "kids-plaza-osaka": dict(walk="Ogimachi Exit 2, or about 3 min from JR Temma"),
+ "osaka-history-museum": dict(walk="By Exit 9 of Tanimachi 4-chome Station"),
+ "kanda-myojin": dict(walk="About 5 min from JR Ochanomizu"),
+ "harry-potter-studio": dict(walk="Next to Toshimaen Station (Seibu / Toei Oedo line)"),
+ "hokusai-museum": dict(walk="About 5 min from Ryogoku (Oedo Line), 9 min from JR Ryogoku"),
+ "shibamata": dict(walk="About 3 min from Keisei Shibamata Station"),
 }
 ADD = {"itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
