@@ -1812,5 +1812,5 @@ NEEDS CONTENT (Discover content run): Getting-there line with the station (tt / 
 NEEDS A TRACKED LINK (main chat): teamlab-planets and teamlab-borderless (timed tickets, online only: a Klook ticket product clearly exists, no box today); sumo-ryogoku (no box; nothing honest to sell while regular seats are sold out, shopping-guide card is fine); kamakura / enoshima (Enoshima-Kamakura pass).
 FIXED: nothing (report-only).
 STILL OPEN: S1–S9 for the next audit run that is allowed to edit (S1, S2, S5 are one-line fixes); L1–L10 above.
-ROTATION POINTER: next id = fuji-q (Tokyo, index 40 of 598).
+ROTATION POINTER: next id = owakudani (Tokyo, index 40 of 598).
 TOTALS SO FAR: audited 40 / 598 · passing all 9 checks 0 · with a booking box 20 of the 40 audited (whole data: 198 of 598 pages, 144 of 281 things-to-do) · with enough info (check 1) 7 of 40.
