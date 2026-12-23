@@ -125,6 +125,19 @@ def _sfx_track(path, events, END, sr=44100):
         elif k == "tick":      # emphasised word
             tt = np.arange(int(.05 * sr)) / sr
             put(t, .12 * np.sin(2 * np.pi * 1850 * tt) * np.exp(-tt * 70))
+        elif k in ("stamp_no", "stamp_yes"):   # Ling 23 Dec 17:49: DON'T / DO THIS stamps land with a "dong-dong" impact
+            for j, (dt, f0, amp) in enumerate([(0.0, 78, .58), (0.17, 62, .50)] if k == "stamp_no" else [(0.0, 84, .50)]):
+                tt = np.arange(int(.5 * sr)) / sr
+                x = amp * np.sin(2 * np.pi * (f0 - 34 * tt / .5) * tt) * np.exp(-tt * 8.5)
+                c0 = int(.05 * sr); x[:c0] += .30 * rng.standard_normal(c0) * np.exp(-np.arange(c0) / (.010 * sr))   # the slap of the stamp
+                put(t + dt, x)
+            if k == "stamp_yes":             # bright two-note "ta-da" over the thud
+                for dt, f in ((0.03, 1047), (0.16, 1568)):
+                    tt = np.arange(int(.7 * sr)) / sr
+                    put(t + dt, (.17 * np.sin(2 * np.pi * f * tt) + .07 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt * 6.5))
+            else:                            # short low buzz tail: clearly "no"
+                tt = np.arange(int(.22 * sr)) / sr
+                put(t + .05, .10 * np.sign(np.sin(2 * np.pi * 150 * tt)) * np.exp(-tt * 16))
         elif k == "ding":      # ending
             tt = np.arange(int(.8 * sr)) / sr
             put(t, (.20 * np.sin(2 * np.pi * 1318 * tt) + .10 * np.sin(2 * np.pi * 1976 * tt)) * np.exp(-tt * 5))
@@ -213,6 +226,7 @@ def render(spec, tj, wd, stills=False):
         if B[k][0] in PUNCH: ev.append((B[k][0], "hit"))
         elif S[k].get("card"): ev += [(B[k][0], "whoosh"), (B[k][0] + .05, "pop")]
     ev.append((B[order[-1]][0] + .2, "ding"))
+    for _t, _k in spec.get("sfx", []): ev.append((float(_t), _k))   # extra timed effects from the spec, e.g. [[15.9, "stamp_no"], [19.4, "stamp_yes"]]
     last = -9
     for wd_ in tj["words"]:
         if _is_emph(wd_["w"] if "w" in wd_ else wd_.get("text", ""), EMPH) and wd_["s"] - last > 1.5 and wd_["s"] > 1.0:

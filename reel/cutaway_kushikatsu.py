@@ -5,6 +5,7 @@ import sys, math, subprocess
 import cairocffi as cairo
 
 W, H, FPS, DUR = 1080, 1920, 30, 18.0
+STAMPS = (10.6, 13.0)            # scene times when DON'T / DO THIS land (shake, flash, sound)
 PLAIN = '--plain' in sys.argv   # no title / captions (reelkit pop captions carry the words); stamps stay
 INK = (0.09, 0.14, 0.12); RED = (0.784, 0.063, 0.180); GREEN = (0.11, 0.48, 0.29); CREAM = (0.98, 0.97, 0.95)
 
@@ -268,7 +269,13 @@ def render(out, tmap, dur):
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", out + ".tmp.mp4"], stdin=subprocess.PIPE)
     for f in range(int(round(dur * FPS))):
-        scene(c, tmap(f / FPS)); finish(c); surf.flush(); ff.stdin.write(bytes(surf.get_data()))
+        t = tmap(f / FPS); k = max((1 - (t - s0) / 0.45) if s0 <= t < s0 + 0.45 else 0 for s0 in STAMPS)   # camera shake + punch-in when a stamp lands
+        c.save()
+        if k > 0:
+            z = 1 + 0.035 * k; c.translate(W / 2 + math.sin(t * 95) * 16 * k, H / 2 + math.cos(t * 83) * 12 * k); c.scale(z, z); c.translate(-W / 2, -H / 2)
+        scene(c, t); c.restore()
+        if k > 0.55: c.set_source_rgba(1, 1, 1, 0.55 * (k - 0.55) / 0.45); c.paint()                    # one-frame white flash
+        finish(c); surf.flush(); ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close()
     if ff.wait() == 0:
         import os; os.replace(out + ".tmp.mp4", out)

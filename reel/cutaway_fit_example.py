@@ -44,5 +44,10 @@ for (s0,dur) in s2:
         n+=1; f=f'kk_k2cut{n}.mp4'; cut(f,anch2,s0,dur); clips.append([f])
 d['scenes'][2]['clips']=clips; print('k2',[(round(a,2),round(b,2)) for a,b in s2],clips)
 d['scenes'][3]['clips']=[["kk_shin_b.mp4",0.3],["kk_shin_b2.mp4"]]
+def when(anch,at):   # absolute time at which the animation reaches scene time `at`
+    for (a0,t0),(a1,t1) in zip(anch,anch[1:]):
+        if t1>t0 and t0<=at<=t1: return a0+(a1-a0)*(at-t0)/(t1-t0)
+d['sfx']=[[round(when(anch1,10.6),2),"stamp_no"],[round(when(anch2,13.0),2),"stamp_yes"]]; print('sfx',d['sfx'])
+d['grader_note']="Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more)."
 d['cutaway']="built by a fit step: anchors map each spoken clause to its animation beat (see PLAYBOOK 'wrongway'); files kk_k1cut*/kk_k2cut* via cutaway_kushikatsu.py --plain --pw"
 json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)

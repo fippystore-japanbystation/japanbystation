@@ -180,6 +180,17 @@
    ]
   }
  ],
- "caption": "First kushikatsu in Osaka? Don't do this 🍢\nFirst time in Japan\n\n1️⃣ Dip once only\nKushikatsu is fried food on a stick. Where the sauce sits in one shared pot on the counter, you dip each skewer once, before your first bite, and never again: a second dip puts your bite in everyone's sauce.\n\n2️⃣ More sauce? Use the cabbage\nThe raw cabbage is free. Scoop sauce with a fresh leaf and pour it on your skewer. At the oldest counter in Shinsekai most skewers are about ¥150, and the counters we like are cash only.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the 3 counters we'd pick in Shinsekai, with hours and closing days.\n\n🎥📷 Video and photos: Pexels. Animation: Japan by Station.\n\n#Osaka #Kushikatsu #Shinsekai #JapanTravel #OsakaFood",
- "cutaway": "built by a fit step: anchors map each spoken clause to its animation beat (see PLAYBOOK 'wrongway'); files kk_k1cut*/kk_k2cut* via cutaway_kushikatsu.py --plain --pw"
+ "caption": "Kushikatsu (fried skewers) in Osaka? Don't do this 🍢\nFirst time in Japan\n\n1️⃣ Dip once only\nKushikatsu is fried food on a stick. Where the sauce sits in one shared pot on the counter, you dip each skewer once, before your first bite, and never again: a second dip puts your bite in everyone's sauce.\n\n2️⃣ More sauce? Use the cabbage\nThe raw cabbage is free. Scoop sauce with a fresh leaf and pour it on your skewer. At the oldest counter in Shinsekai most skewers are about ¥150, and the counters we like are cash only.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the 3 counters we'd pick in Shinsekai, with hours and closing days.\n\n🎥📷 Video and photos: Pexels. Animation: Japan by Station.\n\n#Osaka #Kushikatsu #Shinsekai #JapanTravel #OsakaFood",
+ "cutaway": "built by a fit step: anchors map each spoken clause to its animation beat (see PLAYBOOK 'wrongway'); files kk_k1cut*/kk_k2cut* via cutaway_kushikatsu.py --plain --pw",
+ "sfx": [
+  [
+   16.13,
+   "stamp_no"
+  ],
+  [
+   20.19,
+   "stamp_yes"
+  ]
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44: slower, explain more)."
 }
