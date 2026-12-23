@@ -43,7 +43,7 @@ const isDayTrip = p => p.tags.includes("daytrip") || p.tags.includes("beyond") |
 /* Ling 23 Dec 20:26: time chips = places of THAT length (bands by the place's own visit, midpoint of a range); each place in exactly one band */
 const VMIN = v => { const s = String(v || "").toLowerCase(); if (/overnight|1 night|2 days|stay/.test(s) && !/full day or/.test(s)) return 9999; if (/full day|most of a day/.test(s)) return 600; if (/half day|an afternoon/.test(s)) return 240;
   const m = s.match(/(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|h\b|min)/); if (m) { const a = +m[1], b = +(m[2] || m[1]), x = (a + b) / 2; return Math.round(m[3] === "min" ? x : x * 60) }
-  if (/evening/.test(s)) return 150; if (/under an hour/.test(s)) return 45; if (/morning/.test(s)) return 180; return 0 };
+  if (/late afternoon/.test(s)) return 210; if (/evening/.test(s)) return 150; if (/under an hour/.test(s)) return 45; if (/morning/.test(s)) return 180; return 0 };
 const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; if (p.tags.includes("beyond") || isDay(p)) return "660"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (isDayTrip(p)) return b === "360" ? "360" : "660"; return b };
 const BANDL = { "180": "Places that take a few hours or less.", "360": "Places that take about half a day.", "660": "Places that take a full day, and day trips out of town.", "9999": "Trips with a night away." };
 const VISIT = v => /overnight|stay/i.test(v) ? 9999 : /evening/i.test(v) ? 180 : /half day/i.test(v) ? 180 : /30 min/.test(v) ? 30 : /1–2/.test(v) ? 90 : /2–3/.test(v) ? 150 : /3–4/.test(v) ? 210 : /2 hours/.test(v) ? 120 : /1 hour/.test(v) ? 60 : 120;
@@ -526,7 +526,7 @@ function splitGuide(html) {
   });
   return out;
 }
-const DEEPV = "6";
+const DEEPV = "7";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
@@ -1361,6 +1361,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=30").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=31").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

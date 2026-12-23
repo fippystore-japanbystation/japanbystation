@@ -205,8 +205,7 @@
    "place": "amanohashidate",
    "url": "https://japanbystation.com/discover/#/place/amanohashidate",
    "place_name": "Amanohashidate",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true
   },
   "AMAZING": {
    "guide": "osaka-amazing-pass-worth-it",
@@ -1082,8 +1081,7 @@
    "place": "park-hyatt-niseko",
    "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
    "place_name": "Park Hyatt Niseko Hanazono",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "HANKYU": {
    "guide": "hakata-hankyu-iwataya-food-halls",
@@ -1129,8 +1127,7 @@
    "place": "amanohashidate",
    "url": "https://japanbystation.com/discover/#/place/amanohashidate",
    "place_name": "Amanohashidate",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true
   },
   "HATSUBASHO": {
    "guide": "tokyo-in-january-2027",
@@ -1201,8 +1198,7 @@
    "place": "hirakata-park",
    "url": "https://japanbystation.com/discover/#/place/hirakata-park",
    "place_name": "Hirakata Park",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true
   },
   "HIRAPA": {
    "guide": "hirakata-park-after-lunch-pass-or-pay-per-ride",
@@ -1211,8 +1207,7 @@
    "place": "hirakata-park",
    "url": "https://japanbystation.com/discover/#/place/hirakata-park",
    "place_name": "Hirakata Park",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true
   },
   "HIRODEN": {
    "guide": "hiroshima-tram-day-pass-worth-it",
@@ -1879,8 +1874,7 @@
    "place": "koyasan",
    "url": "https://japanbystation.com/discover/#/place/koyasan",
    "place_name": "Koyasan (Okunoin and a temple night)",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true
   },
   "KUCHUTEIEN": {
    "guide": "umeda-sky-building-from-osaka-station",
@@ -2323,8 +2317,7 @@
    "place": "naramachi",
    "url": "https://japanbystation.com/discover/#/place/naramachi",
    "place_name": "Naramachi old merchant quarter (sake tasting and Gangoji)",
-   "ready": false,
-   "why": "page fails h"
+   "ready": true
   },
   "NARAPARK": {
    "guide": "nara-park-from-umeda-or-namba",
@@ -2428,8 +2421,7 @@
    "place": "park-hyatt-niseko",
    "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
    "place_name": "Park Hyatt Niseko Hanazono",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "NISEKOTOURS": {
    "guide": "niseko-winter-tours-and-transfers-to-book",
@@ -2714,8 +2706,7 @@
    "place": "park-hyatt-niseko",
    "url": "https://japanbystation.com/discover/#/place/park-hyatt-niseko",
    "place_name": "Park Hyatt Niseko Hanazono",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "PEACE": {
    "guide": "hiroshima-peace-memorial-museum-how-long",
@@ -3018,8 +3009,7 @@
    "place": "shibuya-crossing",
    "url": "https://japanbystation.com/discover/#/place/shibuya-crossing",
    "place_name": "Shibuya Crossing",
-   "ready": false,
-   "why": "page fails a"
+   "ready": true
   },
   "SEIDEN": {
    "guide": "shuri-castle-2026-seiden-reopened",
@@ -3201,8 +3191,7 @@
    "place": "koyasan",
    "url": "https://japanbystation.com/discover/#/place/koyasan",
    "place_name": "Koyasan (Okunoin and a temple night)",
-   "ready": false,
-   "why": "page fails c"
+   "ready": true
   },
   "SHURI": {
    "guide": "shuri-castle-2026-seiden-reopened",

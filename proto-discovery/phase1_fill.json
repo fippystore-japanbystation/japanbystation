@@ -55,7 +55,8 @@
  },
  "akan-tsuruga": {
   "tt": "About 60 minutes by car from Kushiro Airport, or about 80 minutes by bus",
-  "src": "hokkaido-luxury-hotels-winter"
+  "src": "hokkaido-luxury-hotels-winter",
+  "watch": "Late December to February is peak season, especially around New Year and Chinese New Year: pick a free-cancellation rate if you're still planning."
  },
  "kuromon": {
   "tt": "Exit 10 of Nippombashi Station (Osaka Metro Sakaisuji and Sennichimae lines), then walk south along Sakaisuji: the market's gate is right there",
@@ -252,5 +253,45 @@
  "furano-cheese": {
   "tt": "About 5 minutes by taxi from Furano Station",
   "src": "furano-in-winter-from-sapporo"
+ },
+ "park-hyatt-niseko": {
+  "tt": "About 2 hours by road from New Chitose Airport, by airport bus or the hotel's paid limousine",
+  "watch": "It's a little outside the busy Hirafu village: for nightlife you take the free Hirafu–Hanazono shuttle, which runs every 20 minutes.",
+  "src": "park-hyatt-niseko-hanazono-ski-stay; hokkaido-luxury-hotels-winter"
+ },
+ "hinode-park": {
+  "hl": [
+   "A hill covered in lavender with a view over the whole valley",
+   "In Kamifurano",
+   "In 2026 it peaked about a week after Farm Tomita's early fields",
+   "Full bloom on 21 July in 2026, good until about 25 July"
+  ],
+  "src": "furano-lavender-biei-blue-pond-from-sapporo"
+ },
+ "yakatabune": {
+  "price": "From about US$89 on Klook",
+  "watch": "It leaves from Etchujima in Koto City, so check the meeting point before you go.",
+  "src": "tokyo-winter-unique-things-to-book"
+ },
+ "sumo-show": {
+  "price": "From about US$41 on Klook",
+  "watch": "It's a show, not a tournament, and that's exactly why you can get this close.",
+  "src": "osaka-winter-unique-things-to-book"
+ },
+ "osaka-food-tour": {
+  "watch": "Come hungry; it replaces dinner.",
+  "src": "osaka-winter-unique-things-to-book"
+ },
+ "shibuya-crossing": {
+  "tt": "Leave JR Shibuya Station by the Hachiko Exit: the south-east corner of the crossing is at Hachiko Square, just outside. Tokyu and Tokyo Metro users come up at Exit A8",
+  "src": "shibuya-crossing-view"
+ },
+ "ramen-dojo-chitose": {
+  "tt": "Inside New Chitose Airport: 3rd floor of the domestic terminal, before security",
+  "src": "new-chitose-airport-before-your-flight-home"
+ },
+ "ningyocho-sweets": {
+  "tt": "Amazake Yokocho runs about 400 m from near Ningyocho Station Exit A1 to the Meijiza theatre; Shigemori Eishindo is right by Suitengumae Station Exit 7",
+  "src": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu"
  }
 }

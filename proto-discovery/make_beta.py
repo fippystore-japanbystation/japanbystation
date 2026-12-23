@@ -31,6 +31,24 @@ for _r in _csv.DictReader(open("/home/claude/jbs-studio/affiliate/links.csv")):
 for _f in _glob.glob(os.path.join(SRC,"pl","*.json")):
     _t=open(_f).read(); _n=re.sub(r"https://www\.klook\.com/(?:[a-zA-Z-]+/)?activity/(\d+)[^\"\\ ]*", lambda m: ("https://japanbystation.com/go/"+_act[m.group(1)]) if m.group(1) in _act else m.group(0), _t)
     if _n!=_t: open(_f,"w").write(_n)
+# Phase 1 sprint run 4 (24 Dec): the guides' UNTRACKED hotel-search call-to-action links (booking.com search, Klook hotel search/destination) are left out of the
+# fed-in text on Discover place pages: links there must be tracked, nothing else sends people out of Discover (Ling 23 Dec 20:06), and slot 2 carries the booking box.
+# The sentences of the guide stay. To bring them back (e.g. once tracked hotel links exist), delete this block.
+def _nocta(h):
+    h=re.sub(r'<p>\s*Prices can differ between sites, so also check <a [^>]*href="https://www\.klook\.com/(?:search|destination)[^"]*"[^>]*>.*?</a>\.?\s*</p>','',h,flags=re.S)
+    h=re.sub(r';?\s*<a [^>]*href="https://www\.booking\.com/searchresults[^"]*"[^>]*>[^<]*[→↗]\s*</a>','',h)
+    h=re.sub(r'<p>\s*</p>','',h); h=re.sub(r'(\w)\s*</li>',r'\1.</li>',h) if False else h
+    return h
+def _walk(o):
+    if isinstance(o,dict): return {k:_walk(v) for k,v in o.items()}
+    if isinstance(o,list): return [_walk(v) for v in o]
+    if isinstance(o,str) and ("booking.com/searchresults" in o or "klook.com/search" in o or "klook.com/destination" in o): return _nocta(o)
+    return o
+for _f in _glob.glob(os.path.join(SRC,"pl","*.json")):
+    _t=open(_f).read()
+    if "booking.com/searchresults" in _t or "klook.com/search" in _t or "klook.com/destination" in _t:
+        _d=_j.loads(_t); _n=_walk(_d)
+        if _n!=_d: _j.dump(_n,open(_f,"w"),ensure_ascii=False,separators=(",",":"))
 shutil.copytree(os.path.join(SRC, "pl"), os.path.join(DST, "pl"), dirs_exist_ok=True)
 h = open(os.path.join(SRC, "index.html")).read()
 h = h.replace('<meta name="robots" content="noindex, nofollow">', '<meta name="robots" content="noindex, follow">\n<meta name="description" content="Explore Hokkaido, Osaka, Tokyo and Kyoto. Search places, food and day plans from our checked guides, with opening info for your dates.">')

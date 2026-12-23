@@ -54,12 +54,7 @@
 }
 },
 "akan-tsuruga": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (get,long)"
-]
-}
+"fail": ""
 },
 "akashi-uonotana": {
 "fail": ""
@@ -73,13 +68,7 @@
 }
 },
 "amanohashidate": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.klook.com/search/result/?query=amanohashidate%20hotel",
-"untracked partner link https://www.booking.com/searchresults.html?ss=Amanohashidate%2C+Kyoto"
-]
-}
+"fail": ""
 },
 "ameyoko": {
 "fail": ""
@@ -1138,22 +1127,10 @@
 }
 },
 "hinode-park": {
-"fail": "a",
-"why": {
-"a": [
-"no key points",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "hirakata-park": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Kyobashi%2C+Osaka",
-"untracked partner link https://www.klook.com/destination/c29-osaka/3-hotel/"
-]
-}
+"fail": ""
 },
 "hirano-shrine": {
 "fail": ""
@@ -1552,12 +1529,7 @@
 "fail": ""
 },
 "kappabashi": {
-"fail": "f",
-"why": {
-"f": [
-"no photo"
-]
-}
+"fail": ""
 },
 "karasuma-station": {
 "fail": "afh",
@@ -1579,13 +1551,7 @@
 "fail": ""
 },
 "kasuga-mantoro": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara",
-"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/"
-]
-}
+"fail": ""
 },
 "katsukichi-tokyo-station": {
 "fail": "a",
@@ -1869,13 +1835,7 @@
 "fail": ""
 },
 "koyasan": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Koyasan%2C+Wakayama",
-"untracked partner link https://www.klook.com/search/result/?query=koyasan%20temple%20stay"
-]
-}
+"fail": ""
 },
 "kurama-kibune": {
 "fail": ""
@@ -1984,12 +1944,7 @@
 }
 },
 "lake-ashi": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "lake-toya": {
 "fail": ""
@@ -2290,13 +2245,7 @@
 }
 },
 "mt-hakodate": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Hakodate+Station%2C+Hako",
-"untracked partner link https://www.klook.com/search/result/?query=Hakodate%20hotels"
-]
-}
+"fail": ""
 },
 "mugen-ramen-namba": {
 "fail": "a",
@@ -2335,12 +2284,7 @@
 }
 },
 "nakajima-park": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "nakanoshima-lights": {
 "fail": ""
@@ -2398,24 +2342,15 @@
 "fail": ""
 },
 "nara-rurie": {
-"fail": "cf",
+"fail": "f",
 "why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara",
-"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/"
-],
 "f": [
 "no photo"
 ]
 }
 },
 "naramachi": {
-"fail": "h",
-"why": {
-"h": [
-"visit: Late afternoon into dinner"
-]
-}
+"fail": ""
 },
 "negishi-shibuya": {
 "fail": "a",
@@ -2481,13 +2416,7 @@
 "fail": ""
 },
 "ningyocho-sweets": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "niseko-snowshoe": {
 "fail": ""
@@ -2650,11 +2579,8 @@
 "fail": ""
 },
 "osaka-food-tour": {
-"fail": "af",
+"fail": "f",
 "why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-],
 "f": [
 "no photo"
 ]
@@ -2753,12 +2679,7 @@
 "fail": ""
 },
 "park-hyatt-niseko": {
-"fail": "a",
-"why": {
-"a": [
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "paul-stellar": {
 "fail": "af",
@@ -2828,13 +2749,7 @@
 }
 },
 "ramen-dojo-chitose": {
-"fail": "a",
-"why": {
-"a": [
-"no 2-paragraph explanation",
-"only 2 of 5 info parts (long,open)"
-]
-}
+"fail": ""
 },
 "ramen-gyukotsu-no-oh-shin-osaka": {
 "fail": "a",
@@ -2899,7 +2814,7 @@
 "why": {
 "a": [
 "no key points",
-"only 1 of 5 info parts (long)"
+"only 2 of 5 info parts (long,open)"
 ]
 }
 },
@@ -3042,12 +2957,7 @@
 }
 },
 "sankaku-market": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Otaru+Station%2C+Otaru"
-]
-}
+"fail": ""
 },
 "sanzen-in": {
 "fail": ""
@@ -3143,12 +3053,7 @@
 }
 },
 "shibuya-crossing": {
-"fail": "a",
-"why": {
-"a": [
-"only 2 of 5 info parts (price,long)"
-]
-}
+"fail": ""
 },
 "shibuya-sky": {
 "fail": ""
@@ -3421,12 +3326,7 @@
 "fail": ""
 },
 "sumo-show": {
-"fail": "a",
-"why": {
-"a": [
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "sunamachi-ginza": {
 "fail": ""
@@ -4103,13 +4003,7 @@
 "fail": ""
 },
 "wakakusa-yamayaki": {
-"fail": "c",
-"why": {
-"c": [
-"untracked partner link https://www.booking.com/searchresults.html?ss=Nara%2C+Nara",
-"untracked partner link https://www.klook.com/destination/p50052660-nara-park/3-hotel/"
-]
-}
+"fail": ""
 },
 "wakasagi-barato": {
 "fail": ""
@@ -4140,12 +4034,7 @@
 }
 },
 "yakatabune": {
-"fail": "a",
-"why": {
-"a": [
-"only 1 of 5 info parts (long)"
-]
-}
+"fail": ""
 },
 "yakiniku-hiro-kyoto-station": {
 "fail": "a",

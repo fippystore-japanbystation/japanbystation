@@ -23,7 +23,7 @@ try:
     GO |= {r["slug"] for r in csv.DictReader(open("/home/claude/jbs-studio/affiliate/links.csv")) if r.get("status") == "active"}
 except Exception as e: print("links.csv not read:", e)
 TRACKED = re.compile(r"(tpx\.lu|kqzyfj\.com|anrdoezrs\.net|dpbolvw\.net|jdoqocy\.com|tkqlhce\.com|expedia\.com/affiliates?|prf\.hn|trip\.com/.*[Aa]llianceid|agoda\.com/.*cid=)")
-STN = re.compile(r"(Station\b|\bJR\b|\bLine\b|\bExit\b|[Ss]ubway|Metro\b|Hankyu|Hanshin|Keihan|Kintetsu|Nankai|Odakyu|Keio\b|Tobu|Seibu|Tokyu|Shinkansen|Yurikamome|Monorail|streetcar|tram\b|Rapid Airport)")
+STN = re.compile(r"(Station\b|\bJR\b|\bLine\b|\bExit\b|[Ss]ubway|Metro\b|Hankyu|Hanshin|Keihan|Kintetsu|Nankai|Odakyu|Keio\b|Tobu|Seibu|Tokyu|Shinkansen|Yurikamome|Monorail|streetcar|tram\b|Rapid Airport|[Rr]opeway|[Cc]able car|Hakone-Yumoto)")  # run 4: mountain lines are a way there too (lake-ashi)
 ADV = re.compile(r"\b(land on the \d|be there on (?:the )?\d|arrive (?:on|by) the \d{1,2}(?:st|nd|rd|th)\b|go on (?:day 1\b|the \d{1,2}(?:st|nd|rd|th))|aim for the (?:\d{1,2}(?:st|nd|rd|th)|first|last|middle|second|third)|come on the \d{1,2}(?:st|nd|rd|th)|best on \d{1,2} [A-Z])", re.I)
 JS = r"""
 (id) => { const p = PL[id]; const q = s => [...document.querySelectorAll(s)]; const tx = e => (e ? e.textContent : "").replace(/\s+/g, " ").trim();
@@ -71,7 +71,9 @@ def score(p, r, errs):
     # 24 Dec run 2: a way there also counts when it names the departure hub ("Fuji Excursion from Shinjuku"), an airport, a named bus stop, or is a hotel pick-up (tours)
     if STN.search(gtxt) or re.search(r"\b[Ff]rom (Shinjuku|Tokyo|Ueno|Shibuya|Ikebukuro|Asakusa|Umeda|Namba|Osaka|Shin-Osaka|Kyoto|Sapporo|Otaru|Hakodate|Asahikawa|Furano|Odori)\b|Airport\b|\b[Bb]us (to|from) [A-Z]|[Hh]otel pick-up", kv.get("Getting there", "")): have.append("get")
     if r["vmin"]: have.append("long")
-    if any(k in av for k in ("Hours", "Dates", "Season", "Closed", "Weekly")) or "When to go" in bl: have.append("open")
+    # 24 Dec run 4: a dated row under another label ("Lavender: About 1–25 Jul", "Night skiing: 12 Dec – 22 Mar · 16:00–20:00") is opening/dates info too
+    MON = r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
+    if any(k in av for k in ("Hours", "Dates", "Season", "Closed", "Weekly")) or "When to go" in bl or any(k not in ("Price", "Booking needed", "Good for") and re.search(r"\d" + r".{0,3}" + MON + "|" + MON + r"\w* \d|\d{1,2}:\d\d", v) for k, v in av.items()): have.append("open")
     if "Good to know" in bl or "Watch out for" in r["take"]: have.append("know")
     if len(have) < 3: fail("a", "only %d of 5 info parts (%s)" % (len(have), ",".join(have)))
     # b ORDER
