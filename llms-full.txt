@@ -3027,6 +3027,8 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Eat Your Way Through Susukino's Tiny Izakaya with a LocalSusukino food night with a local guide · Sapporo · About 3 hoursGo through the small doors of Susukino's eight-seat izakaya with a local guide: Hokkaido seafood, local beer or whisky, and a parfait or ramen to end the night the Sapporo way.
 View details♡ SaveView on map
+Ride Up Hokkaido's Highest Mountain Into the SnowAsahidake Ropeway (up Hokkaido's highest mountain in deep snow) · Higashikawa · 2–3 hoursRide a big gondola 500 m up the side of Mount Asahidake, Hokkaido's highest peak, into the snow fields of Daisetsuzan National Park.
+View details♡ SaveView on map
 Odori ParkSapporo · 1 hour1.5 km of park through the centre; the Snow Festival's big sculptures stand here in February.
 View details♡ SaveView on map
 SusukinoSapporo · EveningSapporo's late-night food district: jingisukan, ramen alley and bars open late.
@@ -3039,8 +3041,6 @@ Watch Sapporo Light Up from Mt. MoiwaMt. Moiwa Ropeway · Sapporo · 1–2 hours
 View details♡ SaveView on map
 Sapporo Beer GardenSapporo · 2 hours120 minutes of all-you-can-eat lamb barbecue next to the museum, from ¥4,500.
 View details♡ SaveView on map
-Fish Through the Ice for SmeltWakasagi ice fishing (Barato River) · Sapporo · Half dayFishing for smelt through a hole in the ice, 30–40 minutes by car from Sapporo; easiest on a half-day tour.
-View details♡ SaveView on map
 ♡ Save all 8 places
 You might also enjoy
 Hokkaido This Winter: What Changed for Visitors (Trains, Tax-Free, Hotel Tax)Hokkaido Winter Festivals 2027: 9 to Choose From, With Dates, Prices and How to Get ThereHalf a Day in Sapporo This Winter: Ski Jump, Horse Sleigh or City SkiingSapporo Snow Festival 2027: 4–11 Feb, Free, Lit Until 22:00 (Susukino 23:00)Hokkaido in Winter: 3, 5 or 7 Days? Five Is Right, Three Is Sapporo OnlyHokkaido Without a Car in Winter: Train, Highway Bus or Day Tour
@@ -3050,9 +3050,9 @@ Stand Before a Snow Godzilla 120 Metres WideAsahikawa Winter Festival (a snow Go
 View details♡ Save
 Walk Through a Steaming Volcanic ValleyNoboribetsu Hell Valley · NoboribetsuA steaming volcanic valley, free and open at all hours; the lantern path is lit to 21:30.
 View details♡ Save
-Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
+See a Blue Pond Lit Up in the SnowBiei Blue Pond · BieiFree night light-up over snow and white dead trees; last bus back 18:05.
 View details♡ Save
-Catch Ten Minutes of Fireworks Over Hakodate's Winter SeaHakodate winter fireworks (10 minutes over the bay) · HakodateTen minutes of fireworks over the winter sea at 18:00 on Fridays and Saturdays: by the Yunokawa hot springs in January, at the port in February. A free bonus for a Hakodate night.
+Walk a Canal Lit by CandlesOtaru Snow Light Path · OtaruCandles along the canal and the old Temiya Line, 17:00–21:00, free.
 View details♡ Save
 Explore more like this
 More snow experiencesOnsen and slow daysHokkaido without a carFamily-friendly activities
@@ -3577,6 +3577,8 @@ Walk Kyoto's Old Stone Lanes Before the CrowdsSannenzaka and Ninenzaka (the old 
 View details♡ SaveView on map
 Walk an Ancient Forest to Shimogamo ShrineShimogamo Shrine (a World Heritage shrine in an old forest) · Demachiyanagi · 45 min–1 hourWalk through an old forest between two rivers to vermilion halls and little bridges over streams at one of Kyoto's oldest shrines, 12 minutes from Demachiyanagi.
 View details♡ SaveView on map
+Try a Loom in Kyoto's Silk-Weaving DistrictNishijin Textile Center (Kyoto's silk-weaving district, free) · Nishijin · 1 hourWatch craftspeople at work, try a small loom yourself or rent a kimono in Kyoto's old silk-weaving district, in a free museum that's ideal on a cold or rainy day.
+View details♡ SaveView on map
 Read Manga From a 200 m Wall in an Old SchoolKyoto International Manga Museum (read from a 200 m wall of manga) · Karasuma-Oike · 1.5–3 hoursPull any of about 50,000 manga off a 200 m wall of shelves and read it anywhere in a 1929 school building: a warm, quiet afternoon in central Kyoto.
 View details♡ SaveView on map
 Explore Daigo-ji, From the Garden to the MountainDaigo-ji (a World Heritage temple with a mountain above it) · Daigo · 2–3 hours (more with Kami-Daigo)Walk the huge grounds of Daigo-ji, a World Heritage temple from 874 in Kyoto's south-east, from the Sanbo-in garden to the pagoda, and climb to Kami-Daigo on the mountain if the weather allows.
@@ -3585,8 +3587,6 @@ Warm Up in Kyoto's Tropical GlasshouseKyoto Botanical Gardens (a warm glasshouse
 View details♡ SaveView on map
 Step Into a Live Samurai Drama at Toei's Film VillageUzumasa Kyoto Village (Toei's samurai film village) · Uzumasa · Half a dayWalk into an Edo-period film set where a live drama plays out across the streets around you, watch a ninja show, and dress up as a samurai or a lady of old Kyoto.
 View details♡ SaveView on map
-Walk the Bamboo Grove Before 8:30Arashiyama Bamboo Grove · Arashiyama · 30 minA public path through tall bamboo, free and open at any hour; be there before 8:30.
-View details♡ SaveView on map
 ♡ Save all 8 places
 Keep planning
 Winter day tours from Kyoto and Osaka · How many days in Osaka in winter · How many days in Tokyo in winter · Kyoto in December · Kyoto Station to Arashiyama · Nijo Castle · Where to stay in Kyoto
@@ -3594,13 +3594,13 @@ You might also enjoy
 Gion, Kyoto: The Rules (¥10,000 Private Lanes, No Maiko Photos) and Where You Can Still WalkHalf a Day Free in Kyoto? Uji Is 24 Minutes and ¥240 Away (Fushimi, Ohara or Kurama–Kibune Compared)Lake Biwa from Osaka: Which Station for the Water? Biwako-hamaotsu, 3 Minutes on FootOmihachiman in Half a Day: Which Canal Boat? The 30-Minute Hachiman-bori Ride, ¥1,500Food Near Kyoto Station: 30 Places by Exit, Ramen from 6:00 to 1:00What Kyoto People Eat: Nishin Soba From ¥1,300, Saba-Zushi, Yudofu and Obanzai, the Classic and the Local Pick
 More to discover in Kyoto
 Picked from places our guides have checked.
+Walk the Bamboo Grove Before 8:30Arashiyama Bamboo Grove · ArashiyamaA public path through tall bamboo, free and open at any hour; be there before 8:30.
+View details♡ Save
 Walk Through Thousands of Torii at DawnFushimi Inari Taisha · FushimiThousands of orange torii up Mount Inari, open 24 hours and free; climb to Yotsutsuji at dawn.
 View details♡ Save
 Stand on Kiyomizu's Wooden Stage at 6:00Kiyomizu-dera · HigashiyamaThe wooden stage over the hillside, open from 6:00; walk up the quiet Chawanzaka slope.
 View details♡ Save
 Walk the Silver Pavilion's Sand GardenGinkaku-ji (Silver Pavilion) · HigashiyamaA shogun's retirement villa with a raked-sand garden; end the Philosopher's Path here. ¥1,000.
-View details♡ Save
-Climb to Yasaka Shrine After DarkYasaka Shrine (open all night) · GionClimb the steps at the top of Shijo-dori after dark, when the hanging lanterns are lit and the crowds have gone: Gion's shrine never closes.
 View details♡ Save
 Explore more like this
 Kyoto without the crowdsTemples and gardensRainy-day ideasFree things to do
@@ -7890,9 +7890,11 @@ Climb to Yasaka Shrine After DarkYasaka Shrine (open all night) · Gion · 20–
 View details♡ SaveView on map
 Watch Maiko Dance and Six More Arts in 50 MinutesGion Corner · Gion · 50 minSeven traditional arts, maiko dance included, in about 50 minutes; photo with a maiko in winter.
 View details♡ SaveView on map
+Start a Gion Evening in a Zen Temple's GardensKennin-ji (a Zen temple at the bottom of Hanamikoji) · Gion · 45 min–1 hourStep off Gion's busiest street into a Zen temple's gardens at the bottom of Hanamikoji, before an evening walk through Gion.
+View details♡ SaveView on map
 Stand on Kiyomizu's Wooden Stage at 6:00Kiyomizu-dera · Higashiyama · 1–1.5 hoursThe wooden stage over the hillside, open from 6:00; walk up the quiet Chawanzaka slope.
 View details♡ SaveView on map
-♡ Save all 4 places
+♡ Save all 5 places
 Keep planning Kyoto
 Kyoto in December 2026 · Kiyomizu-dera from Kyoto Station · Nishiki Market · What Kyoto people eat · Kyoto bus pass: which ticket · Where to stay in Kyoto
 You might also enjoy
@@ -7901,14 +7903,14 @@ More to discover in Kyoto
 Picked from places our guides have checked.
 Walk Through Thousands of Torii at DawnFushimi Inari Taisha · FushimiThousands of orange torii up Mount Inari, open 24 hours and free; climb to Yotsutsuji at dawn.
 View details♡ Save
+Walk the Silver Pavilion's Sand GardenGinkaku-ji (Silver Pavilion) · HigashiyamaA shogun's retirement villa with a raked-sand garden; end the Philosopher's Path here. ¥1,000.
+View details♡ Save
 See Kyoto From Above, Right by the StationKyoto Tower observation deck · Kyoto StationLook out over Kyoto from the deck across from Kyoto Station, open until 21:00, so it works for a first look on arrival or a night view on your last evening.
 View details♡ Save
 Walk Under a Brick Aqueduct in a Zen TempleNanzen-ji and its brick aqueduct · HigashiyamaA big Zen temple with a red-brick canal aqueduct in its grounds, the start of the Philosopher's Path.
 View details♡ Save
-Walk the Bamboo Grove Before 8:30Arashiyama Bamboo Grove · ArashiyamaA public path through tall bamboo, free and open at any hour; be there before 8:30.
-View details♡ Save
 Explore more like this
-Temples and gardensRainy-day ideasLocal KyotoFree things to do
+Kyoto without the crowdsTemples and gardensRainy-day ideasLocal Kyoto
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Hokkaido Cherry Blossom: Late April to May, Goryokaku, Matsumae's 10,000 Trees and Sapporo's Maruyama (2027 Plan, 2026 Dates)
@@ -23120,7 +23122,9 @@ Join the 6:00 Morning Prayers at Nishi HongwanjiNishi Hongwanji (morning prayers
 View details♡ SaveView on map
 Stand Inside One of the World's Largest Wooden HallsHigashi Hongan-ji and Shosei-en Garden (one of the world's largest wooden halls) · Kyoto Station · 45 min–1.5 hoursStand inside one of the largest wooden buildings in the world, a short walk from Kyoto Station, then walk the quiet pond garden of Shosei-en.
 View details♡ SaveView on map
-♡ Save all 7 places
+Try a Loom in Kyoto's Silk-Weaving DistrictNishijin Textile Center (Kyoto's silk-weaving district, free) · Nishijin · 1 hourWatch craftspeople at work, try a small loom yourself or rent a kimono in Kyoto's old silk-weaving district, in a free museum that's ideal on a cold or rainy day.
+View details♡ SaveView on map
+♡ Save all 8 places
 Keep planning Kyoto
 Kyoto Station: which exit · Kyoto Station food hall gifts · Kansai Airport to Kyoto · Where to stay in Kyoto · Kyoto in December 2026
 You might also enjoy
@@ -23129,11 +23133,11 @@ More to discover in Kyoto
 Picked from places our guides have checked.
 Stand on Kiyomizu's Wooden Stage at 6:00Kiyomizu-dera · HigashiyamaThe wooden stage over the hillside, open from 6:00; walk up the quiet Chawanzaka slope.
 View details♡ Save
+Watch Maiko Dance and Six More Arts in 50 MinutesGion Corner · GionSeven traditional arts, maiko dance included, in about 50 minutes; photo with a maiko in winter.
+View details♡ Save
 Walk the Silver Pavilion's Sand GardenGinkaku-ji (Silver Pavilion) · HigashiyamaA shogun's retirement villa with a raked-sand garden; end the Philosopher's Path here. ¥1,000.
 View details♡ Save
-Climb to Yasaka Shrine After DarkYasaka Shrine (open all night) · GionClimb the steps at the top of Shijo-dori after dark, when the hanging lanterns are lit and the crowds have gone: Gion's shrine never closes.
-View details♡ Save
-Walk Under a Brick Aqueduct in a Zen TempleNanzen-ji and its brick aqueduct · HigashiyamaA big Zen temple with a red-brick canal aqueduct in its grounds, the start of the Philosopher's Path.
+Taste Three Sakes in a 1909 Brewery WarehouseGekkeikan Okura Sake Museum · FushimiA 1909 sake warehouse in Fushimi's brewery town; ¥600 includes a tasting of 3 sakes.
 View details♡ Save
 Explore more like this
 Kyoto without the crowdsTemples and gardensRainy-day ideasLocal Kyoto
@@ -27050,15 +27054,17 @@ Ring a Temple Bell on New Year's EveNew Year's Eve temple bells · Higashiyama �
 View details♡ SaveView on map
 Shop the Year's Last Shrine MarketKitano Tenmangu's Tenjin market · Kitano · 1–2 hoursThe year's last shrine market on 25 December: straw New Year decorations and stalls from 6:30.
 View details♡ SaveView on map
+See Chion-in's Great Bell and Walk Its Two GardensChion-in (the head temple of Pure Land Buddhism and its giant bell) · Higashiyama · 1 hourVisit the head temple of Pure Land Buddhism, walk its two gardens, and see the great bell that 17 monks ring on New Year's Eve.
+View details♡ SaveView on map
+Walk Kodai-ji's Garden on the Higashiyama HillsideKodai-ji (a temple garden in Higashiyama) · Higashiyama · 1 hourWalk the garden of a Higashiyama temple and add the small sub-temple Entoku-in on one ticket, then ring in the New Year here if you're in Kyoto on 31 December.
+View details♡ SaveView on map
+Wander Eikan-do's Halls Without the Autumn CrowdsEikan-do (Zenrin-ji, quiet after the autumn crowds) · Higashiyama · 1 hourWalk through the halls and garden of a temple famous for autumn leaves, calm in winter once those crowds have gone, by bus 5 to Nanzen-ji Eikando-michi.
+View details♡ SaveView on map
 Walk the Bamboo Grove Before 8:30Arashiyama Bamboo Grove · Arashiyama · 30 minA public path through tall bamboo, free and open at any hour; be there before 8:30.
 View details♡ SaveView on map
 Walk Gion's Lantern Streets in the EveningGion and Hanamikoji · Gion · 2 hoursAn evening walk on Gion's public streets to Yasaka Shrine, which never closes; know the lane rules.
 View details♡ SaveView on map
-Hike Over the Mountain from Kurama to KibuneKurama to Kibune mountain walk · Kurama · About 5 hours with the tripOver the mountain from Kurama-dera to Kifune Shrine; snowy steps lit at weekends from mid-January.
-View details♡ SaveView on map
-Cross Tofuku-ji's Wooden Bridge Over the Maple ValleyTofuku-ji (Zen temple and the Tsutenkyo bridge) · Higashiyama · 1–1.5 hoursCross the wooden Tsutenkyo bridge over a maple valley and sit by the modern rock gardens of one of Kyoto's largest Zen temples, one stop from Fushimi Inari.
-View details♡ SaveView on map
-♡ Save all 7 places
+♡ Save all 8 places
 Keep planning Kyoto
 First trip to Kyoto: where to stay · Kansai Airport to Kyoto · Fushimi Inari: dawn, day or after dark · Kyoto Station food halls · Tokyo Christmas markets 2026 · Half a day free in Kyoto · Kiyomizu-dera from Kyoto Station · Nishiki Market: hours and what to eat · Nijo Castle: tickets and winter closures · Ginkaku-ji and the Philosopher's Path
 You might also enjoy
@@ -27074,7 +27080,7 @@ View details♡ Save
 Walk Under a Brick Aqueduct in a Zen TempleNanzen-ji and its brick aqueduct · HigashiyamaA big Zen temple with a red-brick canal aqueduct in its grounds, the start of the Philosopher's Path.
 View details♡ Save
 Explore more like this
-Day trips from KyotoKyoto without the crowdsTemples and gardensLocal Kyoto
+Kyoto without the crowdsTemples and gardensLocal KyotoFree things to do
 There's more to discover in Japan.Find new places, unforgettable experiences and ideas for your next trip.Start Exploring →Photo: Pexels
 
 ## Kyoto Station Food Halls: The Classic Gift vs What Kyoto Buys
@@ -29612,13 +29618,15 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 See Nara's Original East Pagoda at Yakushi-jiYakushi-ji (Nara's original East Pagoda) · Nara · 1–1.5 hoursSee Nara's other great temple, with its original East Pagoda and halls rebuilt in the old style, right in front of Kintetsu Nishinokyo Station.
 View details♡ SaveView on map
+Stand Before the World's Oldest Wooden Buildings at Horyu-jiHoryu-ji (the world's oldest wooden buildings, Nara) · Ikaruga · 2 hoursStand in front of the oldest surviving wooden buildings in the world, Prince Shotoku's temple in the countryside south-west of Nara, on the JR line from Osaka.
+View details♡ SaveView on map
 Meet the Asura Statue at Kofuku-ji, 5 Minutes From the StationKofuku-ji (Nara's first temple off the station) · Nara · 45 min–1 hourWalk into the old Fujiwara clan temple five minutes from Kintetsu-Nara, with its octagonal halls, three-storied pagoda and the famous Asura statue in the treasure hall.
 View details♡ SaveView on map
 Stand Before Ganjin's 8th-Century Golden HallToshodai-ji (Ganjin's temple and its 8th-century Golden Hall) · Nara · 45 min–1 hourStand in front of the Golden Hall that the Chinese monk Ganjin's temple has kept since the Nara period, a quiet 10-minute walk from Yakushi-ji.
 View details♡ SaveView on map
 Face the Twelve Heavenly Generals Around Nara's Medicine BuddhaShin-Yakushi-ji (the Twelve Heavenly Generals) · Nara · 30–45 minStep into the main hall of a small temple south of Nara Park, where twelve 8th-century guardian generals ring a wooden Medicine Buddha.
 View details♡ SaveView on map
-♡ Save all 4 places
+♡ Save all 5 places
 Keep planning Kansai
 JR Nara or Kintetsu-Nara: which gate and lockers · What to eat in Nara: tea porridge to persimmon-leaf sushi · Where to stay in Kyoto · Where to stay in Osaka · Namba Station: which Namba? · Fushimi Inari: dawn or dark? · Naramachi at 4 p.m.: still worth it? · Nara in winter 2026–27
 You might also enjoy
@@ -32171,19 +32179,22 @@ Explore the places in this guide
 Save them to your list, see them on the map, or open more details in Discover.
 Yanaka GinzaYanaka · 1 hourAn old-Tokyo shopping street of about 60 shops; walk it from Nippori down the Yuyake Dandan steps.
 View details♡ SaveView on map
+Walk Nezu Shrine's Tunnel of Red ToriiNezu Shrine (a tunnel of red torii in old Tokyo) · Nezu · 45 minWalk a tunnel of red torii to a small Inari shrine past koi ponds and see halls built for a shogun in 1706, free and five minutes from Nezu Station, before Yanaka.
+View details♡ SaveView on map
+♡ Save all 2 places
 Keep planning Tokyo
 Senso-ji: morning or evening? · Monzen-nakacho market day · Kagurazaka lunch · All Tokyo guides
 You might also enjoy
 Kusatsu Onsen from Tokyo in Winter: the ¥4,000 Bus, the 3-Hour Train, and Which Baths to UseMt Fuji Day Tour in Winter: Which One to Book? Pagoda and Lakes, the 5th Station, Fuji + Hakone, or a Small GroupTokyo Winter Day Trips Worth Booking: Snow Monkeys in a Hot Spring, Fuji in Clear Skies, Nikko in the SnowHow Many Days in Tokyo in Winter? Five, Because the Sun Sets at 16:29Cherry Blossom in February? Kawazu-zakura: Festival 6 Feb–7 Mar 2027, 2h40 From Tokyo, Plus Atami's January TreesMeiji Jingu: Free, Gates Shut at 16:00 in December, About 1 Hour From Harajuku Station
 More to discover in Tokyo
 Picked from places our guides have checked.
+See a Temple Covered in Wood Carvings in Old TokyoShibamata Taishakuten (carved temple in old Tokyo) · ShibamataRide out to Shibamata, an old-Tokyo neighbourhood, to a temple whose walls are covered in wooden carvings of the Buddha's teachings, then sit in a tatami room by its garden.
+View details♡ Save
+Walk into Old Tokyo Houses at an Open-Air MuseumEdo-Tokyo Open Air Architectural Museum (walk into old Tokyo houses) · KoganeiStep inside 30 rescued buildings, from thatched farmhouses to old Tokyo shops and bathhouses, spread over a park in western Tokyo.
+View details♡ Save
+Visit Tokyo's Oldest Temple After DarkSenso-ji · AsakusaTokyo's oldest temple: grounds open 24 hours and free, gates and pagoda lit until about 23:00.
+View details♡ Save
 Walk an Old Merchant Street in KawagoeKawagoe Ichibangai · KawagoeKawagoe's old merchant street, 44 min by Red Arrow from Seibu-Shinjuku.
-View details♡ Save
-Warm Your Feet in Atami's Hot-Spring Footbath by the SeaAtami: fish lunch, hot-spring footbath and the sea · AtamiA seaside hot-spring town 45 minutes from Tokyo by Kodama: a dried-fish lunch, warm feet in the free footbath by the station, and in January the earliest cherry blossom near Tokyo.
-View details♡ Save
-Walk Across Tokyo Bay on the Rainbow BridgeRainbow Bridge walk to Odaiba · OdaibaWalk the free Rainbow Promenade over Tokyo Bay, about 1.7 km and half an hour, then watch the city light up from Odaiba's waterfront.
-View details♡ Save
-Eat the Sumo Wrestlers' Hot PotChanko Kirishima, Ryogoku · RyogokuThe sumo wrestlers' hot pot, a minute from JR Ryogoku, in a restaurant opened by former ozeki Kirishima.
 View details♡ Save
 Explore more like this
 A different side of TokyoFree things to doDay trips from TokyoFamily-friendly activities
