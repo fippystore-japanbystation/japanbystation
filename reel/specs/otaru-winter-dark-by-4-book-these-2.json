@@ -1,0 +1,191 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "otaru-winter-dark-by-4-book-these-2",
+ "format": "daytrip",
+ "test": "moretips",
+ "payoff1s": true,
+ "keyword": "OTARUWINTER",
+ "guide": "otaru-winter-things-to-book",
+ "music": "m_kyotoriver.mp3",
+ "series": "Hokkaido this winter",
+ "angle": "evening-plan",
+ "opening_type": "d-question-answer",
+ "hook_type": "situation + punchline with a number (dark by 4), booking page otaru-winter-things-to-book (0 Reels before)",
+ "opening_clip": "pexels:37565025 Otaru Canal cruise boat gliding through the snowy canal (moving, real place)",
+ "more": [
+  "Watch gentoo penguins walk on the snow at Otaru Aquarium",
+  "A snow-park day that ends in Otaru (no skiing needed)"
+ ],
+ "emph": [
+  "4",
+  "2",
+  "9",
+  "¥2,000",
+  "3:45",
+  "40",
+  "6",
+  "31",
+  "1"
+ ],
+ "pronounce": [
+  "Otaru",
+  "Tenguyama"
+ ],
+ "promise": "Booking-page Reel for otaru-winter-things-to-book (guide checked 24 Dec 2026 on the Tenguyama Ropeway, Otaru Canal Cruise and Otaru Aquarium official sites): sunset ~16:05 on 24 Dec; Tenguyama ropeway winter season 28 Nov 2026-28 Mar 2027, 9:00-20:00, last car up 19:48, return ¥2,000 adults; ~530 m; Chuo Bus route 9 from stop 4 at Otaru Station, ~20 min, ¥240; strong wind can stop it, live camera on the official home page; top is colder/windier. Canal cruise: ~40 min, night cruises 16:00-18:00 every 30 min, ¥2,000 adults, roofed since 1 Dec, book on otaru.cc (official), no sailings 31 Dec + 1 Jan. DM OTARUWINTER = full guide (aquarium penguin walk times, snow-park day tour, station-to-bus-stop walk) = 2 more h2 sections than the Reel.",
+ "hook": {
+  "tag": "OTARU THIS WINTER",
+  "lines": [
+   "Otaru in winter?",
+   "Dark by four. Book these 2."
+  ],
+  "short": "Otaru in winter?|Dark by 4: book these 2"
+ },
+ "cover": {
+  "title": "Otaru in winter?|Dark by 4: book these 2",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sv_37565025.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_37565025.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Otaru in winter? Dark by four. Book these two.",
+     "Otaru in winter? Dark by 4. Book these 2."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "cm_tengu_ropeway.jpg",
+     0
+    ],
+    [
+     "sv_39083416.jpg",
+     0
+    ],
+    [
+     "sv_30157836.jpg",
+     0
+    ],
+    [
+     "cm_tengu_view.jpg",
+     0
+    ],
+    [
+     "sv_35803561.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Tenguyama ropeway, before sunset.",
+     "1: Tenguyama ropeway, before sunset."
+    ],
+    [
+     "Bus nine from the station, then two thousand yen return.",
+     "Bus 9 from the station, then ¥2,000 return."
+    ],
+    [
+     "Be at the top by three forty-five and watch the harbour light up.",
+     "Be up by 3:45, watch the harbour light up."
+    ],
+    [
+     "It's a windy ski hill. Check the live camera first.",
+     "Windy ski hill: check the live cam first."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Tenguyama before sunset",
+    "small": "Bus 9 · ropeway ¥2,000 return"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cm_canal_cruise.jpg",
+     0
+    ],
+    [
+     "sv_35505746.jpg",
+     0
+    ],
+    [
+     "cm_canal_night.jpg",
+     0
+    ],
+    [
+     "sv_39045643.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: a night cruise on the canal.",
+     "2: a night cruise on the canal."
+    ],
+    [
+     "Forty minutes in a small roofed boat, two thousand yen.",
+     "40 min, small roofed boat, ¥2,000."
+    ],
+    [
+     "Night boats leave every half hour, from four to six p.m.",
+     "Night boats every 30 min, 4 to 6 pm."
+    ],
+    [
+     "Book on the official site. No boats on New Year's Eve or New Year's Day.",
+     "Book the official site. No boats 31 Dec + 1 Jan."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Canal night cruise",
+    "small": "40 min · ¥2,000 · 4–6 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_31415727.jpg",
+     0
+    ],
+    [
+     "sv_31150442.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Two more in our full Otaru guide. Comment D M and we'll send it.",
+     "2 more in our full Otaru guide. Comment DM and we'll send it."
+    ]
+   ]
+  }
+ ],
+ "caption": "Otaru in winter? Dark by 4: book these 2 🚡🛶\nHokkaido this winter\n\n1️⃣ The Tenguyama ropeway, before sunset\nRoute 9 bus from stop 4 at Otaru Station: about 20 minutes, ¥240. The ropeway is ¥2,000 return and takes you to about 530 m above the harbour. Sunset is around 16:05 in late December, so be at the top by about 15:45 and watch the town light up (last car up 19:48). It's a ski hill: colder and windier than the canal, and strong wind can stop it, so check the live camera on the official site before you get on the bus.\n\n2️⃣ A night cruise on Otaru Canal\nAbout 40 minutes in a small boat (roofed since 1 December), ¥2,000 for adults. Night cruises leave every 30 minutes from 16:00 to 18:00. Book on the official site: seats are limited, and the operator recommends booking for night cruises. No sailings on 31 December or 1 January. Wear your warmest layer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Otaru winter guide: 2 more things, with penguin walk times.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Fumikas Sagisavas CC0, wakimasa public domain, Haha169 CC BY-SA 4.0).\n\n#Otaru #Hokkaido #OtaruCanal #JapanWinter #JapanTravel"
+}

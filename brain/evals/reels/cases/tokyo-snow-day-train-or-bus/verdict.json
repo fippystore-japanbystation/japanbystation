@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-snow-day-train-or-bus",
+ "spec": "reel/specs/tokyo-snow-day-train-or-bus.json",
+ "video": "reel/out/tokyo-snow-day-train-or-bus.mp4",
+ "why_in_set": "Reels producer 24 Dec ~13:20 MYT (sprint): first Reel for the booking page tokyo-snow-day-trips-to-book (SNOWTOKYO), Tokyo big-city winter decision, test direct a-or-b; 38.3 s.",
+ "judge": {
+  "J1 visuals match each sentence (Shinkansen arriving at 0 s, Fuji over a highway for 'bus', Karuizawa platform + Prince resort Commons photos, Japanese ski-resort clips, Yeti Commons photos, Fuji clips)": {"pass": true, "why": "Karuizawa/Yeti lines sit on real photos of those places; ski-resort and Fuji clips unlabelled"},
+  "J2 facts from our guide tokyo-snow-day-trips-to-book (checked 23 Dec 2026 on the resorts' sites)": {"pass": true, "why": "~1 h Shinkansen, ~10 min walk, machine snow, kids' lifts free, gloves/hat/goggles not rented; Yeti no train, direct bus ~2.5 h, sled slope 9-17, plastic sleds only"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "ski crowds mid-distance in goggles; one small far-off skier on the Yeti photo"}
+ }
+}

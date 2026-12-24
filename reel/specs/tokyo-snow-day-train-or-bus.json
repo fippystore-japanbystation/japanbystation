@@ -1,0 +1,179 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-snow-day-train-or-bus",
+ "format": "daytrip",
+ "test": "direct",
+ "direct": "a-or-b",
+ "keyword": "SNOWTOKYO",
+ "guide": "tokyo-snow-day-trips-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "angle": "which-option",
+ "opening_type": "a-decision",
+ "hook_type": "decision A-or-B (train or bus), booking page tokyo-snow-day-trips-to-book (0 Reels before)",
+ "opening_clip": "pexels:39533079 Shinkansen arriving at a Japanese platform (moving) → pexels 19756871 Fuji above a highway with traffic",
+ "emph": [
+  "1",
+  "10",
+  "5",
+  "2",
+  "9"
+ ],
+ "pronounce": [
+  "Karuizawa",
+  "Shinjuku"
+ ],
+ "promise": "Booking-page Reel for tokyo-snow-day-trips-to-book (guide checked 23 Dec 2026 on the resorts' own sites + Klook): Karuizawa Prince ~1 h by Hokuriku Shinkansen, ski centre ~10 min on foot from the South Exit (or free shuttle), lifts 8:00-17:00 from 19 Dec, machine-made snow since 31 Oct (only part of the mountain open in Dec), children up to primary-school age ride the lifts free, everything rentable incl. ski wear, gloves/hats/goggles not rented. Yeti on Mt Fuji's southern slope: no train, bus tour from Tokyo/Shinjuku, Yeti's direct bus ~2.5 h, sled slope 9:00-17:00 made for small children too, only ordinary plastic sleds allowed, mountain cold. DM SNOWTOKYO = full guide: Fujiten + Lake Kawaguchi day, GALA Yuzawa / Iwappara (natural snow, wait for the snow report), seeing snow without booking = more than the Reel.",
+ "hook": {
+  "tag": "SNOW DAY FROM TOKYO",
+  "lines": [
+   "Snow day from Tokyo?",
+   "Train or bus?"
+  ],
+  "short": "Snow day from Tokyo?|Train or bus?"
+ },
+ "cover": {
+  "title": "Snow day from Tokyo?|Train or bus?",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "sv_39533079.mp4",
+  "t": 4
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_39533079.mp4",
+     0.2
+    ],
+    [
+     "sv_19756871.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Snow day from Tokyo? Train or bus?",
+     "Snow day from Tokyo? Train or bus?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "cm_karuizawa_platform.jpg",
+     0
+    ],
+    [
+     "cm_karuizawa_prince.jpg",
+     0
+    ],
+    [
+     "sv_35803567.mp4",
+     0.5
+    ],
+    [
+     "sv_35803558.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Want to ski? Take the bullet train to Karuizawa.",
+     "Want to ski? Bullet train to Karuizawa."
+    ],
+    [
+     "About an hour from Tokyo, then ten minutes on foot to the slopes.",
+     "~1 hour, then 10 min on foot to the slopes."
+    ],
+    [
+     "It runs on machine-made snow, so it's open in December. Kids up to primary school ride the lifts free.",
+     "Machine-made snow: open in December. Kids ride the lifts free."
+    ],
+    [
+     "Rent everything there, but bring gloves, a hat and goggles.",
+     "Rent it all there. Bring gloves, hat, goggles."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Ski: train to Karuizawa",
+    "small": "~1 h · 10 min walk · kids' lifts free"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cm_yeti.jpg",
+     0
+    ],
+    [
+     "sv_35468483.mp4",
+     0.5
+    ],
+    [
+     "cm_yeti2013.jpg",
+     0
+    ],
+    [
+     "sv_40021021.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Want to sled with Mount Fuji behind you? Take the bus to Yeti.",
+     "Sled with Mt Fuji behind you? Bus to Yeti."
+    ],
+    [
+     "There's no train. The direct bus from Shinjuku takes about two and a half hours.",
+     "No train. Bus from Shinjuku: ~2.5 hours."
+    ],
+    [
+     "The sled slope runs nine to five and suits small kids. Plastic sleds only, and dress for mountain cold.",
+     "Sled slope 9 to 5, fine for small kids. Plastic sleds only."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Sled under Fuji: bus to Yeti",
+    "small": "~2.5 h bus · sled slope 9–5"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_35468442.mp4",
+     0.5
+    ],
+    [
+     "sv_39890998.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for all four snow days from Tokyo, with prices.",
+     "Comment DM for all 4 snow days from Tokyo, with prices."
+    ]
+   ]
+  }
+ ],
+ "caption": "Snow day from Tokyo? Train or bus? 🚄🚌❄️\nTokyo this winter\n\n1️⃣ Want to ski? Bullet train to Karuizawa\nAbout an hour from Tokyo on the Hokuriku Shinkansen, then about 10 minutes on foot from the South Exit (or the free shuttle). Karuizawa Prince runs on machine-made snow, so it's open in December, though only part of the mountain is. Lifts 8:00–17:00. Children up to primary-school age ride the lifts free. You can rent everything, ski wear included, but gloves, hats and goggles aren't rented: bring them.\n\n2️⃣ Want to sled with Mt Fuji behind you? Bus to Yeti\nYeti is on Fuji's southern slope and there's no train: take a bus tour from Tokyo/Shinjuku or Yeti's own direct bus (about 2½ hours). The sled slope runs 9:00–17:00 and is made for small children too. Ordinary plastic sleds only (no tubes or snow bikes), and dress for mountain cold, not Tokyo cold.\n\nThe Niigata resorts (GALA Yuzawa and friends) depend on natural snow: best in January and February, so check their snow report before you book.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 snow days from Tokyo, with trains, buses and what each costs.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Ski Mania public domain, Mochimoshi CC BY-SA 4.0, Ahia CC BY 2.0).\n\n#TokyoTravel #JapanSnow #Karuizawa #MtFuji #JapanWinter"
+}

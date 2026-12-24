@@ -1,0 +1,11 @@
+{
+ "slug": "otaru-winter-dark-by-4-book-these-2",
+ "spec": "reel/specs/otaru-winter-dark-by-4-book-these-2.json",
+ "video": "reel/out/otaru-winter-dark-by-4-book-these-2.mp4",
+ "why_in_set": "Reels producer 24 Dec ~13:00 MYT (sprint): first Reel for the booking page otaru-winter-things-to-book (OTARUWINTER), Hokkaido broad (Otaru = our best-viewed place), moretips (2 = aquarium + snow-park h2s), payoff1s (real Otaru canal cruise boat at 0 s); 31.8 s.",
+ "judge": {
+  "J1 visuals match each sentence (Otaru canal cruise video at 0 s, Tenguyama ropeway + ski hill Commons photos, Otaru Station platform, canal cruise boat + canal night photos)": {"pass": true, "why": "every labelled shot is Otaru; Sapporo night clip only under the CTA without a place label"},
+  "J2 facts from our guide otaru-winter-things-to-book (checked 24 Dec 2026 on the official sites)": {"pass": true, "why": "route 9 bus, ¥2,000 ropeway return, sunset ~16:05, wind/live cam; cruise 40 min, ¥2,000, night 16:00-18:00 every 30 min, book otaru.cc, no boats 31 Dec + 1 Jan"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "viewpoint people seen from behind; boat captain far"}
+ }
+}

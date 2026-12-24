@@ -1,0 +1,11 @@
+{
+ "slug": "kyoto-besides-matcha-eat-these-2",
+ "spec": "reel/specs/kyoto-besides-matcha-eat-these-2.json",
+ "video": "reel/out/kyoto-besides-matcha-eat-these-2.mp4",
+ "why_in_set": "Reels producer 24 Dec ~13:40 MYT (sprint): the day's 2nd food '2 places' list with real names (MIX 23 Dec 21:00), early5 'besides the famous one', OBANZAI; the Kyoto food list blocked by Commons 429 in earlier runs; 35.9 s.",
+ "judge": {
+  "J1 visuals match each sentence (Yasaka pagoda street at 0 s, real Matsuba nishin soba photo, Kamo River, obanzai tray photo, Nishiki Market entrance + arcade under the Nomura/Nishiki lines)": {"pass": true, "why": "named places sit on real Kyoto/Nishiki shots; generic dishes only under 'small plates' / 'pick your plates'"},
+  "J2 facts from our guide kyoto-local-food-obanzai-nishin-soba (checked 4 Dec 2026)": {"pass": true, "why": "Matsuba 1882, ¥1,300 before tax, closed Wed, station counter skipped; Nomura Nishiki from 8:00, ~¥1,000-2,000, pick at the counter"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street crowds mid-distance"}
+ }
+}
