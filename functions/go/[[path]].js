@@ -298,7 +298,9 @@ const MAP = {
 "klook/sumida-aquarium-or-sunshine-aquarium": "https://klook.tpx.lu/QHE5XOPq",
 "klook/mt-fuji-panoramic-ropeway-kawaguchiko": "https://klook.tpx.lu/0UzUr8r5",
 "klook/shibuya-sky-sold-out-tokyo-city-view": "https://klook.tpx.lu/yFjn9DJ3",
-"klook/tsutenkaku-tower-tickets-is-it-worth": "https://klook.tpx.lu/hg6AH92u"
+"klook/tsutenkaku-tower-tickets-is-it-worth": "https://klook.tpx.lu/hg6AH92u",
+"klook/legoland-discovery-center-osaka-or-kids": "https://klook.tpx.lu/G6i4fdx2",
+"klook/spa-laqua-tokyo-dome-is-it-worth-it": "https://klook.tpx.lu/h7ehXVVe"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
