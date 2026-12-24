@@ -297,7 +297,8 @@ const MAP = {
 "klook/enoshima-kamakura-freepass-worth-it-from": "https://klook.tpx.lu/Nz6hTdVc",
 "klook/sumida-aquarium-or-sunshine-aquarium": "https://klook.tpx.lu/QHE5XOPq",
 "klook/mt-fuji-panoramic-ropeway-kawaguchiko": "https://klook.tpx.lu/0UzUr8r5",
-"klook/shibuya-sky-sold-out-tokyo-city-view": "https://klook.tpx.lu/yFjn9DJ3"
+"klook/shibuya-sky-sold-out-tokyo-city-view": "https://klook.tpx.lu/yFjn9DJ3",
+"klook/tsutenkaku-tower-tickets-is-it-worth": "https://klook.tpx.lu/hg6AH92u"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
