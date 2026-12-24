@@ -1,0 +1,191 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "harajuku-shrine-before-the-shops",
+ "format": "shopping",
+ "angle": "area-day",
+ "viral": true,
+ "test": "payoff1s",
+ "keyword": "SHOPPING",
+ "guide": "meiji-jingu-harajuku-hours-how-long",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping",
+ "opening_type": "d-place",
+ "hook_type": "area-day with the less-known fact first (winter gates shut at sunset) → shops after; daily viral shopping Reel",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "pexels:36365140 snow on the approach to Meiji Shrine's main hall, Tokyo (moving)",
+ "emph": [
+  "4 pm",
+  "free",
+  "hour",
+  "350",
+  "gyoza"
+ ],
+ "pronounce": [
+  "Harajuku",
+  "Meiji Jingu",
+  "Takeshita",
+  "Meiji-jingumae",
+  "kawaii"
+ ],
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "In Harajuku, see the shrine",
+   "before the shops"
+  ],
+  "short": "Harajuku: shrine first,|shops after"
+ },
+ "cover": {
+  "title": "In Harajuku, see the shrine|[before the shops]",
+  "category": "TOKYO SHOPPING",
+  "color": "mint",
+  "clip": "hj_36365140.mp4",
+  "t": 1.0
+ },
+ "promise": "From our guide meiji-jingu-harajuku-hours-how-long (facts checked 14 Dec 2026, Meiji Jingu official + GO TOKYO): shrine free, 1 min from JR Harajuku; gates Dec 6:40-16:00, Jan 6:40-16:20; about an hour + 10 min gate to main shrine; Takeshita Street across from JR Harajuku's Takeshita Exit, 350 m of crepe stands, purikura photo booths, kawaii and goth fashion; pan-fried gyoza near Meiji-jingumae. Shopping ending by rule.",
+ "clip_sources": {
+  "hj_36365140": "pexels video 36365140",
+  "hp_33250722": "pexels photo 33250722",
+  "hp_38870841": "pexels photo 38870841",
+  "hp_33617717": "pexels photo 33617717",
+  "hj_35513025": "pexels video 35513025",
+  "hp_31305390": "pexels photo 31305390",
+  "hp_32275020": "pexels photo 32275020",
+  "hj_31857084": "pexels video 31857084",
+  "hp_30856682": "pexels photo 30856682",
+  "hp_33591316": "pexels photo 33591316"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hj_36365140.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "In Harajuku, see the shrine before the shops.",
+     "In Harajuku, see the shrine before the shops."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hp_33250722.jpg",
+     0
+    ],
+    [
+     "hp_38870841.jpg",
+     0
+    ],
+    [
+     "hp_33617717.jpg",
+     0
+    ],
+    [
+     "hp_33591316.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Meiji Jingu first, in the morning.",
+     "1: Meiji Jingu first, in the morning."
+    ],
+    [
+     "It's free, and one minute from Harajuku Station.",
+     "It's free, 1 minute from Harajuku Station."
+    ],
+    [
+     "In winter the gates shut at sunset: four p.m. in December, four twenty in January.",
+     "Gates shut at sunset: 4 pm in Dec, 4:20 pm in Jan."
+    ],
+    [
+     "Give it an hour, plus ten minutes from the gate to the shrine.",
+     "Allow 1 hour, + 10 min from the gate."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Meiji Jingu first",
+    "small": "Free · gates shut 4 pm in Dec"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hj_35513025.mp4",
+     0.0
+    ],
+    [
+     "hp_31305390.jpg",
+     0
+    ],
+    [
+     "hp_32275020.jpg",
+     0
+    ],
+    [
+     "hj_31857084.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: then cross to Takeshita Street.",
+     "2: then cross to Takeshita Street."
+    ],
+    [
+     "It starts right across from the station's Takeshita Exit.",
+     "It starts across from the Takeshita Exit."
+    ],
+    [
+     "Three hundred fifty metres of crepe stands, photo booths and kawaii fashion.",
+     "350 m of crepes, photo booths, kawaii fashion."
+    ],
+    [
+     "For lunch, have pan-fried gyoza near Meiji-jingumae Station.",
+     "Lunch: pan-fried gyoza near Meiji-jingumae."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Then Takeshita Street",
+    "small": "350 m · across from the station"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hp_30856682.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "In Harajuku, see the shrine before the shops ⛩️🛍️\nTokyo shopping\n\n1️⃣ Meiji Jingu first, in the morning\nTokyo's great forest shrine is free and one minute from JR Harajuku. In winter its gates open at sunrise and shut at sunset: 6:40–16:00 in December, 6:40–16:20 in January. Give it about an hour, plus 10 minutes on foot from the gate to the main shrine. The sake barrels and the 12 m wooden torii are on the way in.\n\n2️⃣ Then cross to Takeshita Street\nLeave by the same south gate: Takeshita Street starts right across the road from JR Harajuku's Takeshita Exit. 350 m of crepe stands, purikura photo booths and kawaii and goth fashion. For a sit-down lunch, pan-fried gyoza near Meiji-jingumae Station.\n\n🎍 New Year: Meiji Jingu is Tokyo's busiest shrine on 1–3 January. Expect long queues.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Tokyo #Harajuku #MeijiJingu #TokyoShopping #JapanTravel"
+}

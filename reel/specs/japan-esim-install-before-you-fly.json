@@ -1,0 +1,200 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-esim-install-before-you-fly",
+ "format": "list",
+ "test": "must-book",
+ "must_book": true,
+ "keyword": "ESIM",
+ "guide": "japan-esim-before-you-fly",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "angle": "before-you-fly",
+ "opening_type": "d-place",
+ "hook_type": "what people get wrong with a must-book item (eSIM, job 1 of 24 Dec 14:53): install at home + what 'unlimited' means",
+ "opening_clip": "pexels:35535321 Japan Airlines plane landing (moving)",
+ "emph": [
+  "home",
+  "Wi-Fi",
+  "unlocked",
+  "3",
+  "maps"
+ ],
+ "pronounce": [
+  "eSIM",
+  "Wi-Fi"
+ ],
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Install your Japan eSIM",
+   "before you fly"
+  ],
+  "short": "Japan eSIM:|install it at home"
+ },
+ "cover": {
+  "title": "Install your Japan eSIM|[before you fly]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "sky",
+  "clip": "es_35535321.mp4",
+  "t": 1.0
+ },
+ "promise": "From our guide japan-esim-before-you-fly (facts checked 6 Dec 2026): Japan tourist eSIMs are data-only; phone must be unlocked + eSIM-ready; install at home on Wi-Fi a day or two before (QR scan needs internet); on many plans days start counting when it first connects in Japan (check provider); many 'unlimited' plans give ~3 GB/day full speed then slow (fine for maps, tight for video calls/hotspot); pocket Wi-Fi suits a family sharing one connection incl. tablets. DM ESIM = full guide: networks (Docomo/KDDI for mountains), voice-number plans, eSIM vs pocket Wi-Fi table.",
+ "clip_sources": {
+  "es_35535321": "pexels video 35535321",
+  "es_8384432": "pexels video 8384432",
+  "es_7947495": "pexels video 7947495",
+  "es_4201544": "pexels video 4201544",
+  "es_34532692": "pexels video 34532692",
+  "es_5058453": "pexels video 5058453",
+  "es_7431862": "pexels video 7431862",
+  "es_32604106": "pexels video 32604106",
+  "es_30364860": "pexels video 30364860",
+  "es_31319187": "pexels video 31319187",
+  "es_16910859": "pexels video 16910859"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "es_35535321.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Install your Japan eSIM before you fly.",
+     "Install your Japan eSIM before you fly."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "es_8384432.mp4",
+     0.0
+    ],
+    [
+     "es_7947495.mp4",
+     0.5
+    ],
+    [
+     "es_4201544.mp4",
+     0.5
+    ],
+    [
+     "es_34532692.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: install it at home, on Wi-Fi.",
+     "1: install it at home, on Wi-Fi."
+    ],
+    [
+     "Scanning the QR code needs internet, so do it a day or two before.",
+     "The QR code needs internet: do it 1–2 days before."
+    ],
+    [
+     "On many plans, the days only start when it connects in Japan.",
+     "Many plans start counting when it connects in Japan."
+    ],
+    [
+     "And check that your phone is unlocked first.",
+     "Check your phone is unlocked first."
+    ],
+    [
+     "Most are data only, with no Japanese phone number.",
+     "Most are data only: no Japanese phone number."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Install it at home",
+    "small": "On Wi-Fi · 1–2 days before"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "es_5058453.mp4",
+     0.0
+    ],
+    [
+     "es_30364860.mp4",
+     0.5
+    ],
+    [
+     "es_31319187.mp4",
+     0.0
+    ],
+    [
+     "es_7431862.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: unlimited often isn't.",
+     "2: 'unlimited' often isn't."
+    ],
+    [
+     "Many plans give about three gigabytes a day at full speed, then slow down.",
+     "Often ~3 GB a day at full speed, then slow."
+    ],
+    [
+     "That's plenty for maps and train apps.",
+     "Plenty for maps and train apps."
+    ],
+    [
+     "Sharing with family on tablets? Pocket Wi-Fi is easier.",
+     "Family on tablets? Pocket Wi-Fi is easier."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "\"Unlimited\" often isn't",
+    "small": "~3 GB a day full speed"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "es_32604106.mp4",
+     0.5
+    ],
+    [
+     "es_16910859.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Japan eSIM guide.",
+     "Comment DM for our Japan eSIM guide."
+    ],
+    [
+     "Follow for more Japan tips.",
+     "Follow for more Japan tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Install your Japan eSIM before you fly 📱✈️\nFirst time in Japan\n\n1️⃣ Install it at home, on Wi-Fi\nScanning the eSIM's QR code needs an internet connection, so do it on home Wi-Fi a day or two before you leave. On many plans the days only start counting when the eSIM first connects in Japan (check your provider's rule). First check that your phone is unlocked and supports eSIM: a phone tied to your home carrier may refuse it. Most Japan tourist eSIMs are data-only: no Japanese number, you call and message through apps.\n\n2️⃣ \"Unlimited\" often isn't\nMany plans give a daily amount of full-speed data, often about 3 GB, then slow down until the next day. Plenty for maps and train apps; tight for video calls or sharing a hotspot. A family sharing one connection with tablets? Pocket Wi-Fi is easier.\n\n🏔️ Going to the mountains or small onsen towns? Pick a plan on Docomo or KDDI, or one that can switch between two networks.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Japan eSIM guide.\n\n🎥 Video clips: Pexels.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #eSIM #TravelJapan"
+}

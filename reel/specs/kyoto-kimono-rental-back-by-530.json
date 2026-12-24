@@ -1,0 +1,188 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-kimono-rental-back-by-530",
+ "format": "list",
+ "test": "payoff1s",
+ "must_book": true,
+ "keyword": "KIMONO",
+ "guide": "kyoto-kimono-rental-where-to-rent-what-it-costs",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "angle": "must-book timing",
+ "opening_type": "d-place",
+ "hook_type": "the one rule people miss (return time) + where to rent; must-book job 1 (kimono rental, Ling 24 Dec 14:53)",
+ "opening_clip": "pexels:31385454 woman in kimono from behind walking toward the Yasaka pagoda street, Kyoto, winter (moving)",
+ "emph": [
+  "5:30",
+  "hour",
+  "¥3,000",
+  "Gion",
+  "one"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Gion",
+  "Kiyomizu"
+ ],
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto kimono rentals",
+   "go back by 5:30 pm"
+  ],
+  "short": "Kyoto kimono rental|back by 5:30 pm"
+ },
+ "cover": {
+  "title": "Kyoto kimono rentals|[go back by 5:30 pm]",
+  "category": "KYOTO THIS WINTER",
+  "color": "coral",
+  "clip": "km_31385454.mp4",
+  "t": 1.0
+ },
+ "promise": "From our guide kyoto-kimono-rental-where-to-rent-what-it-costs (facts checked 24 Dec 2026 from Wargo, Okamoto, VASARA, Yumeyakata sites + Kyoto City Tourism): standard plan about ¥3,000–5,500 incl. everything you wear + dressing; dressing ~1 hour; return ~17:30 (Okamoto 17:50); last dressing 15:30 Wargo / 16:00 Yumeyakata; book 9:00 or 10:00 for a full day; for Gion + Kiyomizu-dera rent in Gion or on the Kiyomizu slope (saves a bus ride twice); plan one area, lanes up to Kiyomizu-dera have steps and slopes. DM KIMONO = full guide: 4 shops compared, hair, luggage fees, next-day/hotel return, cancellation, winter extras, sizes = more than the Reel.",
+ "clip_sources": {
+  "km_31385454": "pexels 31385454",
+  "km_31385027": "pexels 31385027",
+  "km_31385497": "pexels 31385497",
+  "km_31386423": "pexels 31386423",
+  "km_31363771": "pexels 31363771",
+  "km_17433360": "pexels 17433360",
+  "km_32111766": "pexels 32111766",
+  "km_31385579": "pexels 31385579",
+  "km_31385556": "pexels 31385556",
+  "km_31385028": "pexels 31385028"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "km_31385454.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto kimono rentals go back by five thirty.",
+     "Kyoto kimono rentals go back by 5:30 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "km_31385027.mp4",
+     0.0
+    ],
+    [
+     "km_31385497.mp4",
+     0.5
+    ],
+    [
+     "km_31385028.mp4",
+     0.5
+    ],
+    [
+     "km_31386423.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book the earliest slot you can.",
+     "1: book the earliest slot you can."
+    ],
+    [
+     "Getting dressed takes about an hour.",
+     "Getting dressed takes about an hour."
+    ],
+    [
+     "Most shops want it back around five thirty p.m., and last dressing can be three thirty.",
+     "Back around 5:30 pm. Last dressing can be 3:30."
+    ],
+    [
+     "Book nine or ten a.m. for a full day. A standard plan is about three to five and a half thousand yen.",
+     "Book 9 or 10 am for a full day. Plans ~¥3,000–5,500."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Book the earliest slot",
+    "small": "Dressing ~1 h · back ~5:30 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "km_31363771.mp4",
+     0.0
+    ],
+    [
+     "km_17433360.mp4",
+     2.0
+    ],
+    [
+     "km_32111766.mp4",
+     0.5
+    ],
+    [
+     "km_31385579.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: rent near where you'll walk.",
+     "2: rent near where you'll walk."
+    ],
+    [
+     "For Gion and Kiyomizu-dera, pick a shop in Gion or on the Kiyomizu slope.",
+     "Gion or Kiyomizu-dera? Rent in Gion or on the slope."
+    ],
+    [
+     "That saves two bus rides in sandals.",
+     "That saves 2 bus rides in sandals."
+    ],
+    [
+     "And plan one area, not three. The lanes up to the temple have steps and slopes.",
+     "Plan 1 area, not 3. The lanes have steps and slopes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Rent near your walk",
+    "small": "Gion or Kiyomizu slope · 1 area"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "km_31385556.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Kyoto kimono guide.",
+     "Comment DM for our Kyoto kimono guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto kimono rentals go back by 5:30 pm 👘⏰\nKyoto this winter\n\n1️⃣ Book the earliest slot you can\nGetting dressed takes about an hour, and the well-known shops want the kimono back around 17:30 (Okamoto 17:50). Last dressing is earlier still: 15:30 at Wargo, 16:00 at Yumeyakata. Book 9:00 or 10:00 and you get a full day. A standard plan at the well-known shops is about ¥3,000–5,500 and includes everything you wear plus the dressing.\n\n2️⃣ Rent near where you'll walk\nFor Gion and Kiyomizu-dera, a shop in Gion or on the Kiyomizu slope saves you a bus ride in a kimono, twice. Plan one area, not three: the lanes up to Kiyomizu-dera have steps and slopes, and the sandals aren't made for speed.\n\n❄️ Winter: shops rent a haori jacket or shawl from about ¥330–550. Wear thin thermals with a wide neckline and bring gloves.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Kyoto kimono guide: 4 shops side by side, hair, luggage and next-day return.\n\n🎥 Video clips: Pexels.\n\n#Kyoto #KyotoTravel #Kimono #JapanWinter #JapanTravel"
+}

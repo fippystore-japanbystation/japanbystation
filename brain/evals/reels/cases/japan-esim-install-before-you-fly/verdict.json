@@ -1,0 +1,11 @@
+{
+ "slug": "japan-esim-install-before-you-fly",
+ "spec": "reel/specs/japan-esim-install-before-you-fly.json",
+ "video": "reel/out/japan-esim-install-before-you-fly.mp4",
+ "why_in_set": "Reels producer 24 Dec ~19:50 MYT (sprint): must-book Reel (eSIM, job 1 of 24 Dec 14:53), ESIM keyword; 31.7 s.",
+ "judge": {
+  "J1 visuals match each sentence (JAL landing, phone settings / QR, phone map, Tokyo subway + snowy JR platform, JAL + JR train ending)": {"pass": true, "why": "two Pexels 'Tokyo' station clips turned out to be Seoul (Hangul signs) and were replaced by clearly Japanese ones"},
+  "J2 facts from our guide japan-esim-before-you-fly (checked 6 Dec 2026)": {"pass": true, "why": "install at home on Wi-Fi 1-2 days before, days start on first connection in Japan on many plans, unlocked phone, data-only, ~3 GB/day full speed, pocket Wi-Fi for families"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "hands only; commuters from behind / mid-distance"}
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "kyoto-kimono-rental-back-by-530",
+ "spec": "reel/specs/kyoto-kimono-rental-back-by-530.json",
+ "video": "reel/out/kyoto-kimono-rental-back-by-530.mp4",
+ "why_in_set": "Reels producer 24 Dec ~19:40 MYT (sprint): must-book Reel (kimono rental, job 1 of 24 Dec 14:53), KIMONO keyword, payoff1s (kimono walk toward the Yasaka pagoda at 0 s); 33.9 s.",
+ "judge": {
+  "J1 visuals match each sentence (kimono walk in Higashiyama lanes, obi close-up, Ninenzaka-area rooftops, temple steps)": {"pass": true, "why": "all Pexels clips shot in Kyoto's old lanes in winter; no shop named on screen over a clip"},
+  "J2 facts from our guide kyoto-kimono-rental-where-to-rent-what-it-costs (checked 24 Dec 2026)": {"pass": true, "why": "~1 h dressing, return ~17:30, last dressing 15:30 (Wargo), plans ~¥3,000-5,500, rent in Gion / on the Kiyomizu slope, one area"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "the kimono model is filmed from behind / side; passers-by mid-distance"}
+ }
+}

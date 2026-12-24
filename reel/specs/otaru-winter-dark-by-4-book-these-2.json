@@ -45,13 +45,13 @@
  "hook": {
   "tag": "OTARU THIS WINTER",
   "lines": [
-   "Otaru in winter?",
-   "Dark by four. Book these 2."
+   "Otaru is dark by 4 pm:",
+   "ropeway, then canal"
   ],
-  "short": "Otaru in winter?|Dark by 4: book these 2"
+  "short": "Otaru: dark by 4 pm|Ropeway, then canal boat"
  },
  "cover": {
-  "title": "Otaru in winter?|Dark by 4: book these 2",
+  "title": "Otaru is dark by 4 pm|Ropeway first, then canal boat",
   "category": "HOKKAIDO THIS WINTER",
   "color": "sky",
   "clip": "sv_37565025.mp4",
@@ -68,8 +68,8 @@
    ],
    "clauses": [
     [
-     "Otaru in winter? Dark by four. Book these two.",
-     "Otaru in winter? Dark by 4. Book these 2."
+     "Otaru is dark by four: ropeway, then canal.",
+     "Otaru is dark by 4 pm: ropeway, then canal."
     ]
    ]
   },
@@ -187,5 +187,6 @@
    ]
   }
  ],
- "caption": "Otaru in winter? Dark by 4: book these 2 🚡🛶\nHokkaido this winter\n\n1️⃣ The Tenguyama ropeway, before sunset\nRoute 9 bus from stop 4 at Otaru Station: about 20 minutes, ¥240. The ropeway is ¥2,000 return and takes you to about 530 m above the harbour. Sunset is around 16:05 in late December, so be at the top by about 15:45 and watch the town light up (last car up 19:48). It's a ski hill: colder and windier than the canal, and strong wind can stop it, so check the live camera on the official site before you get on the bus.\n\n2️⃣ A night cruise on Otaru Canal\nAbout 40 minutes in a small boat (roofed since 1 December), ¥2,000 for adults. Night cruises leave every 30 minutes from 16:00 to 18:00. Book on the official site: seats are limited, and the operator recommends booking for night cruises. No sailings on 31 December or 1 January. Wear your warmest layer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Otaru winter guide: 2 more things, with penguin walk times.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Fumikas Sagisavas CC0, wakimasa public domain, Haha169 CC BY-SA 4.0).\n\n#Otaru #Hokkaido #OtaruCanal #JapanWinter #JapanTravel"
+ "caption": "Otaru is dark by 4 pm in winter: ropeway first, then the canal boat 🚡🛶\nHokkaido this winter\n\n1️⃣ The Tenguyama ropeway, before sunset\nRoute 9 bus from stop 4 at Otaru Station: about 20 minutes, ¥240. The ropeway is ¥2,000 return and takes you to about 530 m above the harbour. Sunset is around 16:05 in late December, so be at the top by about 15:45 and watch the town light up (last car up 19:48). It's a ski hill: colder and windier than the canal, and strong wind can stop it, so check the live camera on the official site before you get on the bus.\n\n2️⃣ A night cruise on Otaru Canal\nAbout 40 minutes in a small boat (roofed since 1 December), ¥2,000 for adults. Night cruises leave every 30 minutes from 16:00 to 18:00. Book on the official site: seats are limited, and the operator recommends booking for night cruises. No sailings on 31 December or 1 January. Wear your warmest layer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Otaru winter guide: 2 more things, with penguin walk times.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Fumikas Sagisavas CC0, wakimasa public domain, Haha169 CC BY-SA 4.0).\n\n#Otaru #Hokkaido #OtaruCanal #JapanWinter #JapanTravel",
+ "retitled": "24 Dec 19:xx MYT conversational title rule (Ling 24 Dec 15:04); old: Otaru in winter? Dark by 4: book these 2 🚡🛶"
 }

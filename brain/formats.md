@@ -90,6 +90,8 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 24 Dec 17:20 MYT: pexels 28883550 (japan-carry-your-passport-v2, c) · 34987892 (tokyo-tickets-skip-these-3-mistakes, f vs-skip, must-book) · 29006525 → commons SNW entrance (usj-ticket-wont-get-you-into-mario, d, must-book)
 - 24 Dec 16:30 MYT: pexels 27132823 (hakone-one-night-leave-the-suitcase, c) · commons 251129 Yubatake Kusatsu 03 → pexels 41121554 (kusatsu-hot-springs-take-the-4000-yen-bus, b, direct) · pexels 37938554 (tokyo-old-sweets-3-for-under-1200-yen, d, payoff1s)
 
+- 24 Dec 19:50 MYT: pexels 31385454 (kyoto-kimono-rental-back-by-530, d, payoff1s, must-book) · 36365140 (harajuku-shrine-before-the-shops, d, payoff1s, viral shopping) · 35535321 (japan-esim-install-before-you-fly, d, must-book) · re-titles keep their openings (otaru 37565025, hiroshima 30246537, kyoto 20666700, izakaya 34608546)
+
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
 - ctaplan Reels (5): Hokkaido days 3,275 views / 14.5 s / 7 DMs · Jan or Feb 2,808 / 14.2 s / 41 saves / 2 DMs · Tokyo days 1,835 / 9.7 s / 21 saves / 2 DMs · Kyoto 2 or 3 days 770 / 6.7 s / 2 DMs · Osaka 2 or 4 days 634 / 6.2 s / 1 DM.
 - Same-age normal-CTA Reels (median per day): 19 Dec 1,987 views / 11.3 s / 0.97 comments per 1k; 20 Dec 1,889 / 8.5 s / 0.64; 21 Dec 1,147 / 7.2 s / 0.65.

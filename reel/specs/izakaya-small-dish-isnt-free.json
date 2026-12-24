@@ -36,13 +36,13 @@
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "Izakaya (Japanese pub)?",
-   "This dish isn't free"
+   "Japanese pubs charge for",
+   "the dish nobody ordered"
   ],
-  "short": "Izakaya (Japanese pub)?|This dish isn't free"
+  "short": "Japanese pubs charge|for this dish"
  },
  "cover": {
-  "title": "Izakaya (Japanese pub)?|[This dish isn't free]",
+  "title": "Japanese pubs charge for|[the dish nobody ordered]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "oz_a1.mp4",
@@ -60,8 +60,8 @@
    ],
    "clauses": [
     [
-     "Izakaya, a Japanese pub? This dish isn't free.",
-     "Izakaya, a Japanese pub? This dish isn't free."
+     "Japanese pubs charge for the dish nobody ordered.",
+     "Japanese pubs charge for the dish nobody ordered"
     ]
    ]
   },
@@ -133,7 +133,8 @@
    "id": "k2",
    "clips": [
     [
-     "oz_p1.jpg"
+     "oz_p1v.mp4",
+     0.0
     ],
     [
      "oz_b2.mp4"
@@ -177,10 +178,12 @@
    "id": "cta",
    "clips": [
     [
-     "oz_a2.mp4"
+     "oz_a2.mp4",
+     0.0
     ],
     [
-     "oz_a3.mp4"
+     "oz_a3.mp4",
+     2.0
     ]
    ],
    "clauses": [
@@ -191,15 +194,26 @@
    ]
   }
  ],
- "caption": "Izakaya (Japanese pub)? This dish isn't free 🍶\nFirst time in Japan\n\n1️⃣ The small dish costs ¥300-700\nAn izakaya is a Japanese pub. With your first drink a small dish arrives that nobody ordered: it's called otoshi and usually costs ¥300-700 each. It works like a seat charge, so you pay even if you skip it. Don't fight it when the bill comes: if you don't want it, say no thanks when it arrives.\n\n2️⃣ When you usually won't pay one\nFast food and fixed-price set meals usually don't have it. Allergic to what's in it? Tell the staff, they may swap the dish or drop the charge.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our first-trip Tokyo guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n📷 Photo: Jun OHWADA, CC BY 2.0 (Wikimedia Commons).\n\n#JapanTravel #Izakaya #JapanTips #FirstTimeInJapan #TokyoFood",
+ "caption": "Japanese pubs charge for the dish nobody ordered 🍶\nFirst time in Japan\n\n1️⃣ The small dish costs ¥300-700\nAn izakaya is a Japanese pub. With your first drink a small dish arrives that nobody ordered: it's called otoshi and usually costs ¥300-700 each. It works like a seat charge, so you pay even if you skip it. Don't fight it when the bill comes: if you don't want it, say no thanks when it arrives.\n\n2️⃣ When you usually won't pay one\nFast food and fixed-price set meals usually don't have it. Allergic to what's in it? Tell the staff, they may swap the dish or drop the charge.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our first-trip Tokyo guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #Izakaya #JapanTips #FirstTimeInJapan #TokyoFood",
  "sfx": [
   [
-   17.72,
+   17.39,
    "stamp_no"
   ],
   [
-   21.35,
+   21.02,
    "stamp_yes"
   ]
- ]
+ ],
+ "retitled": "24 Dec 19:xx MYT conversational title rule (Ling 24 Dec 15:04); old: Izakaya (Japanese pub)? This dish isn't free 🍶",
+ "clip_sources": {
+  "oz_a1": "pexels 34608546",
+  "oz_b1": "pexels 30422969",
+  "oz_b2": "pexels 32166373",
+  "oz_b3": "pexels 41050702",
+  "oz_b4": "pexels 5847920",
+  "oz_a3": "pexels 17422348",
+  "oz_a2": "pexels 32980009 (graded)",
+  "oz_p1v": "pexels 32979982 (graded)"
+ }
 }

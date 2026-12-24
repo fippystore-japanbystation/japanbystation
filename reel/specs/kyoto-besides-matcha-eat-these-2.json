@@ -42,13 +42,13 @@
  "hook": {
   "tag": "KYOTO FOOD",
   "lines": [
-   "Kyoto, besides matcha?",
-   "Eat these 2."
+   "Two Kyoto dishes",
+   "to eat besides matcha"
   ],
-  "short": "Kyoto, besides matcha?|Eat these 2"
+  "short": "2 Kyoto dishes|besides matcha"
  },
  "cover": {
-  "title": "Kyoto, besides matcha?|Eat these 2",
+  "title": "2 Kyoto dishes to eat|besides matcha",
   "category": "KYOTO FOOD",
   "color": "coral",
   "clip": "sv_20666700.mp4",
@@ -65,8 +65,8 @@
    ],
    "clauses": [
     [
-     "Kyoto, besides matcha? Eat these two.",
-     "Kyoto, besides matcha? Eat these 2."
+     "Two Kyoto dishes to eat besides matcha.",
+     "Two Kyoto dishes to eat besides matcha"
     ]
    ]
   },
@@ -184,5 +184,6 @@
    ]
   }
  ],
- "caption": "Kyoto, besides matcha? Eat these 2 🍜🥢\nKyoto food\n\n1️⃣ Nishin soba at Matsuba\nHot soba topped with a slab of sweet simmered herring. It was invented in 1882 at Matsuba, the soba house at the Gion end of Shijo-Ohashi bridge (open since 1861). A bowl is ¥1,300 before tax, 11:00–21:15, closed Wednesdays. Matsuba also has a counter inside Kyoto Station, but we'd eat at the original. Let the herring sit in the broth for a minute: it sweetens the soup.\n\n2️⃣ Obanzai breakfast by Nishiki Market\nObanzai is Kyoto home cooking: small plates of whatever's in season, simmered daikon, Kujo leeks, tofu skin, a little fish. Kyosaimi Nomura's Nishiki shop, a minute from Shijo Station exit 11, serves it from 8:00 every day (to 15:00), about ¥1,000–2,000, and you pick your plates from the counter display.\n\nVegetarians: the broth (dashi) is usually fish-based.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 Kyoto dishes, with the closing days of every shop.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Kykk wiki CC0, Nesnad CC BY 4.0).\n\n#Kyoto #KyotoFood #JapanFood #NishikiMarket #JapanTravel"
+ "caption": "2 Kyoto dishes to eat besides matcha 🍜🥢\nKyoto food\n\n1️⃣ Nishin soba at Matsuba\nHot soba topped with a slab of sweet simmered herring. It was invented in 1882 at Matsuba, the soba house at the Gion end of Shijo-Ohashi bridge (open since 1861). A bowl is ¥1,300 before tax, 11:00–21:15, closed Wednesdays. Matsuba also has a counter inside Kyoto Station, but we'd eat at the original. Let the herring sit in the broth for a minute: it sweetens the soup.\n\n2️⃣ Obanzai breakfast by Nishiki Market\nObanzai is Kyoto home cooking: small plates of whatever's in season, simmered daikon, Kujo leeks, tofu skin, a little fish. Kyosaimi Nomura's Nishiki shop, a minute from Shijo Station exit 11, serves it from 8:00 every day (to 15:00), about ¥1,000–2,000, and you pick your plates from the counter display.\n\nVegetarians: the broth (dashi) is usually fish-based.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 Kyoto dishes, with the closing days of every shop.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Kykk wiki CC0, Nesnad CC BY 4.0).\n\n#Kyoto #KyotoFood #JapanFood #NishikiMarket #JapanTravel",
+ "retitled": "24 Dec 19:xx MYT conversational title rule (Ling 24 Dec 15:04); old: Kyoto, besides matcha? Eat these 2 🍜🥢"
 }
