@@ -44,7 +44,7 @@ const isDayTrip = p => p.tags.includes("daytrip") || p.tags.includes("beyond") |
 const VMIN = v => { const s = String(v || "").toLowerCase(); if (/overnight|1 night|2 days|stay/.test(s) && !/full day or/.test(s)) return 9999; if (/full day|most of a day/.test(s)) return 600; if (/half day|an afternoon/.test(s)) return 240;
   const m = s.match(/(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|h\b|min)/); if (m) { const a = +m[1], b = +(m[2] || m[1]), x = (a + b) / 2; return Math.round(m[3] === "min" ? x : x * 60) }
   if (/late afternoon/.test(s)) return 210; if (/evening/.test(s)) return 150; if (/under an hour/.test(s)) return 45; if (/morning/.test(s)) return 180; return 0 };
-const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; if (p.tags.includes("beyond") || isDay(p)) return "660"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (isDayTrip(p)) return b === "360" ? "360" : "660"; return b };
+const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (p.tags.includes("beyond") || isDay(p) || isDayTrip(p)) { if (p.t) return m && m <= 300 && m + 2 * p.t <= 330 ? "360" : "660"; return !p.tags.includes("beyond") && b === "360" ? "360" : "660" }   /* audit 24 Dec: out of town = visit + return journey; about 5.5 h or less in all is half a day */ return b };
 const BANDL = { "180": "Places that take a few hours or less.", "360": "Places that take about half a day.", "660": "Places that take a full day, and day trips out of town.", "9999": "Trips with a night away." };
 const VISIT = v => /overnight|stay/i.test(v) ? 9999 : /evening/i.test(v) ? 180 : /half day/i.test(v) ? 180 : /30 min/.test(v) ? 30 : /1–2/.test(v) ? 90 : /2–3/.test(v) ? 150 : /3–4/.test(v) ? 210 : /2 hours/.test(v) ? 120 : /1 hour/.test(v) ? 60 : 120;
 const START_HK = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport" };
@@ -132,6 +132,7 @@ function availBadge(p, R) {
 function dateBadge(p, R) {
   if (R) { const b = availBadge(p, R); if (b) return b }
   const e = evInfo(p); if (!e) return "";
+  if (!e.isEvent && e.name && e.name !== "Season" && e.name !== "Open" && e.st !== "now") return "";   /* audit 24 Dec: no "Soon" pill of another event on a normal place */
   return `<span class="date ${e.st}">${SV(IC.cal, 13)} ${e.name ? esc(e.name) + " · " : ""}${esc(e.txt)}${e.st === "now" ? " · On now" : e.st === "soon" ? " · Soon" : ""}</span>`;
 }
 // date range from a "when" value: today | tomorrow | weekend | trip | d:YYYY-MM-DD | flex
@@ -197,7 +198,7 @@ function card(p, from, inMap, R, dh) {
   const dt = isDayTrip(p);
   return `<article class="pc" data-id="${p.id}"><a class="ph" href="#/place/${p.id}">${phImg(p)}<span class="ty" style="--c:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 12)} ${TYNAME[p.ty] || "Place"}</span></a>${heart("places", p.id)}
   <div class="bd">${dateBadge(p, R)}<h3><a href="#/place/${p.id}">${esc(p.xt || p.n)}</a></h3><div class="loc">${p.xt ? esc(p.n) + " · " : ""}${esc(p.area)}, ${esc((REGIONS[p.region] || RC).name)}</div>
-  <div class="facts f2"><div class="fv"><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div>${dt ? `<div class="fdt"><b>Day trip</b>Out of town</div>` : ""}${dh != null ? `<div class="fnb"><b>From here</b>${dh < 0.05 ? "Same grounds" : fmtKm(dh)}</div>` : ""}</div>
+  <div class="facts f2"><div class="fv"><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div>${dt ? `<div class="fdt"><b>Day trip</b>Out of town</div>` : ""}${dh != null ? `<div class="fnb"><b>From here</b>${dh < 0.05 ? "A minute away" : fmtKm(dh)}</div>` : ""}</div>
   <p class="why">${esc(p.why)}</p>
   <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a>${inMap ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a>` : p.ll ? `<a href="#/map?p=${p.id}">On the map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}</div></div></article>`;
 }
@@ -205,7 +206,7 @@ function lrow(p, sub, R) { return `<a class="lrow" href="#/place/${p.id}"><div c
 window.imgNext = im => { const a = (im.dataset.alt || "").split("|").filter(Boolean); if (a.length) { im.dataset.alt = a.slice(1).join("|"); im.src = a[0] } else im.style.visibility = "hidden" };
 window.mcErr = im => { const c = im.closest(".mc"), g = c && c.parentElement; if (g && g.classList.contains("mgrid") && g.querySelectorAll(".mc").length > 6) c.remove(); else im.style.visibility = "hidden" };
 function mcard(p, R) { return `<article class="mc"><a href="#/place/${p.id}"><div class="mi"><img loading="lazy" src="${esc(p.img)}" alt="" onerror="mcErr(this)"></div><h3>${esc(p.n)}</h3><small>${esc(p.area)}${isDayTrip(p) ? " · Day trip" : ""} · ${esc(p.v)}</small>${R || (evInfo(p) && evInfo(p).st !== "now") ? dateBadge(p, R) : ""}</a>${heart("places", p.id)}</article>` }
-function savedBar() { let b = $("#savebar"); if (!b) { b = document.createElement("a"); b.id = "savebar"; b.href = "#/saved"; document.body.appendChild(b) } const n = saved().places.length, h = location.hash || "#/"; const hide = !n || h.startsWith("#/saved") || h.startsWith("#/map") || h.startsWith("#/inspire"); b.classList.toggle("hidden", hide); document.body.classList.toggle("hasbar", !hide); b.innerHTML = `<span>${heartSvg(true)} ${n} ${n === 1 ? "place" : "places"} saved</span><em>See my list ${SV(IC.arrow, 14)}</em>` }
+function savedBar() { let b = $("#savebar"); if (!b) { b = document.createElement("a"); b.id = "savebar"; b.href = "#/saved"; document.body.appendChild(b) } const n = saved().places.length, h = location.hash || "#/"; const hide = !n || h.startsWith("#/saved") || h.startsWith("#/map") || h.startsWith("#/inspire") || h.startsWith("#/trip"); b.classList.toggle("hidden", hide); document.body.classList.toggle("hasbar", !hide); b.innerHTML = `<span>${heartSvg(true)} ${n} ${n === 1 ? "place" : "places"} saved</span><em>See my list ${SV(IC.arrow, 14)}</em>` }
 const visual = ps => ({ cards: withImg(ps), rest: ps.filter(p => !p.img) });
 function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = withImg(colPlaces(c))[0]; const alt = withImg(colPlaces(c)).filter(x => x !== p).slice(0, 4).map(x => x.img).join("|"); return `<a class="tile" href="#/c/${c.id}">${p ? `<img loading="lazy" src="${esc(p.img)}" alt="" data-alt="${esc(alt)}" onerror="imgNext(this)">` : ""}<span>${c.reel ? `<em>${esc(c.reel)}</em>` : ""}${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
 const shortT = s => { const t = (D.guides[s] || {}).t || s; return t.split(/[:?]/)[0] };
@@ -310,7 +311,7 @@ function tripPage() {
   const nx = n => { const x = new Date(TODAY); x.setDate(x.getDate() + n); return iso(x) };
   V().innerHTML = `<div class="pad narrow"><span class="kick red">Your trip</span><h1>Tell us about your trip</h1><p class="loc">Every page uses this: Discover, Explore, Map, Saved, Plan and Search. Skip anything. It stays on this device.</p></div>
   <div class="q narrow">
-   <h3>Where are you going?</h3><div class="chips wrap">${Object.entries(REGIONS).map(([k, r]) => `<button class="${RGN === k ? "on" : ""}" onclick="setRegion('${k}');setTrip({dest:'${k}',st:''});route()">${esc(r.name)}</button>`).join("")}<span class="chip-off">Kyoto and more: guides only for now</span></div>
+   <h3>Where are you going?</h3><div class="chips wrap">${Object.entries(REGIONS).map(([k, r]) => `<button class="${RGN === k ? "on" : ""}" onclick="setRegion('${k}');setTrip({dest:'${k}',st:''});route()">${esc(r.name)}</button>`).join("")}</div>
    <h3>Which city are you staying in?</h3><div class="chips wrap">${Object.entries(START).map(([k, n]) => ch("st", k, n)).join("")}</div>
    <h3>When are you there?</h3><div class="dates"><label>From<input type="date" id="d1" value="${T.d1 || ""}" min="${iso(TODAY)}"></label><label>To<input type="date" id="d2" value="${T.d2 || ""}" min="${iso(TODAY)}"></label></div>
    <div class="chips wrap"><button onclick="setTrip({d1:'${nx(0)}',d2:'${nx(0)}'});route()">Just today</button><button onclick="setTrip({d1:'${nx(1)}',d2:'${nx(1)}'});route()">Tomorrow</button><button onclick="setTrip({d1:'',d2:''});route()">Flexible / not sure</button></div>
@@ -368,7 +369,8 @@ const partnerOf = u => /expedia/.test(u) ? "Expedia" : /agoda/.test(u) ? "Agoda"
 function bookFor(slugs) { for (const s of slugs) { if (s === "-") return null; const b = (D.books || {})[s]; if (b) return [s, b] } return null }
 function bookBox(slugs, title, from) {
   const hit = bookFor(slugs); if (!hit) return ""; const [s, b] = hit;
-  const opts = b.opts.map(([l, u]) => `<a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'${from}'})"><b>${esc(l === "Book it" ? "See it on " + partnerOf(u) : l)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a>`).join("");
+  const isPass = /subway ticket|amazing pass|freepass|area pass|rail pass/i.test(b.t); if (isPass && title === "Rather book it?") title = "A pass that can help here";   /* audit 24 Dec */
+  const opts = b.opts.map(([l, u]) => `<a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'${from}'})"><b>${esc(l === "Book it" ? (isPass ? "See the pass on " : "See it on ") + partnerOf(u) : l)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a>`).join("");
   return `<section class="bookbox"><div class="th">${esc(title || "Rather book it?")}</div><p>${esc(b.t)}</p>${opts}<p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
 }
 // Ling 20 Dec 21:57: every place page should lead somewhere useful. When this place has nothing real to book, suggest
@@ -380,10 +382,13 @@ function alsoLike(p) {
   if (!c.length) return "";
   return `<section class="alsolike"><div class="th">You might also like</div><p>Close to here, if you have time for one more.</p>${row(c.map(q => card(q)).join(""))}</section>`;
 }
+/* audit 24 Dec (Ling: no "read on ... / in our guide" lines for visitors): keep only the sentences of a note that are a fact for the visitor */
+const NOTE_US = /\bread on\b|\bfrom our\b|\bin our\b[^.]*\bguides?\b|Official pages read|\(checked 20|listed there|given there|published there|aren't given|isn't listed|Yahoo! Transit|when we checked|Source in our/i;
+const noteV = n => String(n || "").replace(/([.!?])\s+(?=[A-Z0-9"'(])/g, "$1\u0001").split("\u0001").filter(s => s.trim() && !NOTE_US.test(s)).join(" ").trim();
 function availBlock(p) {
-  const a = p.av; if (!a) return "";
+  const a0 = p.av; if (!a0) return ""; const a = Object.assign({}, a0, { note: noteV(a0.note), closed: (a0.closed || []).filter(c => !c[1] || day0(c[1]) >= TODAY) });
   const R = tripR(); const rows = []; const F = p.food;
-  if (F) { if (F.cuisine || F.ja) rows.push(["Food", esc(F.cuisine || "") + (F.ja ? ` <span class="ja">${esc(F.ja)}</span>` : "")]); rows.push(["Good for", F.meals.split("").map(m => MEALW[m]).join(", ")]); if (F.where) rows.push(["Where", esc(F.where)]); if (F.lo) rows.push(["Last order", esc(F.lo)]); if (F.pay) rows.push(["Payment", esc(F.pay)]); if (F.fam) rows.push(["Families", esc(F.fam)]) }
+  if (F) { if (F.cuisine || F.ja) rows.push(["Food", esc(F.cuisine || "") + (F.ja ? ` <span class="ja">${esc(F.ja)}</span>` : "")]); if (p.rest) rows.push(["Good for", F.meals.split("").map(m => MEALW[m]).join(", ")]); if (F.where) rows.push(["Where", esc(F.where)]); if (F.lo) rows.push(["Last order", esc(F.lo)]); if (F.pay) rows.push(["Payment", esc(F.pay)]); if (F.fam) rows.push(["Families", esc(F.fam)]) }
   if (a.hours) rows.push(["Hours", esc(a.hours)]);
   if (a.price) rows.push(["Price", esc(a.price)]);
   if (a.open) rows.push([a.kind === "event" ? "Dates" : "Season", a.open.map(o => fmtRange(day0(o[0]), day0(o[1]))).join(", ") + (a.kind !== "event" && a.outside === "closed" ? " · closed outside" : "")]);
@@ -396,7 +401,7 @@ function availBlock(p) {
   if (R && !a.na) { const r = availR(p, R); if (r.st === "off") mine = `<div class="avmine off">Closed for your whole trip (${fmtRange(R[0], R[1])})</div>`; else if (r.st === "part") mine = `<div class="avmine part">Open on ${runTxt(r.open)} of your trip only</div>`; else if (a.kind === "event") mine = `<div class="avmine on">On during your trip dates</div>` }
   const stl = "";
   if (!rows.length && !a.note && !mine) return "";   /* S11: no empty card */
-  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}${a.na || a.kind === "event" ? "" : `<p class="avnote">These are the usual hours. Holidays and New Year can change them, so check with the place before you go.</p>`}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src_url ? ` · <a href="${esc(a.src_url)}" target="_blank" rel="noopener">official source</a>` : ""}${a.src ? ` · <a href="${gurl(a.src)}">source guide</a>` : ""}</div></section>`;
+  return `<section class="avcard"><div class="th">${a.kind === "event" ? "Dates and times" : "Opening and dates"}</div>${mine}${rows.map(r => `<div class="tr"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}${a.note ? `<p class="avnote">${esc(a.note)}</p>` : ""}${a.na || a.kind === "event" || !a.hours ? "" : `<p class="avnote">These are the usual hours. Holidays and New Year can change them, so check with the place before you go.</p>`}<div class="tsrc"><span class="st ${a.status}">${stl}</span>${a.checked ? " · checked " + fmtD(day0(a.checked)) + " " + a.checked.slice(0, 4) : ""}${a.src_url ? ` · <a href="${esc(a.src_url)}" target="_blank" rel="noopener">official source</a>` : ""}${a.src ? ` · <a href="${gurl(a.src)}">source guide</a>` : ""}</div></section>`;
 }
 function glance(p) {
   const a = p.av || {}; const t = []; const st = ORG();
@@ -443,11 +448,11 @@ function moreBook(p, cur) {
   if (p.rest || p.kind === "foodgroup") return "";
   const seen = new Set(cur ? [cur] : []), c = [];
   D.places.filter(q => q.id !== p.id && q.region === p.region && !q.rest && q.bk && q.bk !== "-" && q.kind !== "station" && q.kind !== "stay" && q.kind !== "foodgroup")
-    .map(q => { const h = bookFor([q.bk]); const e = evInfo(q); return (h && /klook/.test(h[1].opts[0][1]) && !(e && e.isEvent && e.st === "past")) ? [p.ll && q.ll ? km(p.ll, q.ll) : 999 - (q.nment || 0) / 100, q, h[1].opts[0][1]] : null })
+    .map(q => { const h = bookFor([q.bk]); const e = evInfo(q); return (h && /klook/.test(h[1].opts[0][1]) && !(e && e.isEvent && e.st !== "now")) ? [p.ll && q.ll ? km(p.ll, q.ll) : 999 - (q.nment || 0) / 100, q, h[1].opts[0][1]] : null })
     .filter(Boolean).sort((x, y) => x[0] - y[0])
     .forEach(([d, q, u]) => { if (c.length < 3 && !seen.has(u)) { seen.add(u); c.push(q) } });
   if (c.length < 2) return "";
-  return `<section class="bookbox morebk"><div class="th">You might also be interested in</div><p>More activities in ${esc((REGIONS[p.region] || RC).name)} from our guides. Tap one to see what it is and how to book.</p>${c.map(q => `<a class="bk" href="#/place/${q.id}" onclick="ev('discover_more_book',{place:'${p.id}',to:'${q.id}'})"><b>${esc(q.xt || q.n)}</b><span>${esc(q.v || "")} ${SV(IC.arrow, 13)}</span></a>`).join("")}</section>`;
+  return `<section class="bookbox morebk"><div class="th">You might also be interested in</div><p>More activities in ${esc((REGIONS[p.region] || RC).name)} from our guides. Tap one to see what it is and how to book.</p>${c.map(q => `<a class="bk" href="#/place/${q.id}" onclick="ev('discover_more_book',{place:'${p.id}',to:'${q.id}'})"><b>${esc(q.xt || q.n)}</b><span>${esc((q.v || "").replace(/\s*\(.*$/, ""))} ${SV(IC.arrow, 13)}</span></a>`).join("")}</section>`;
 }
 function slot2(p) {
   if (p.kind === "station" || p.kind === "stay") return { h: "", shop: false };
@@ -476,7 +481,7 @@ function nearbyBlock(p, R) {
   /* Phase 1: places without a pin still end with ONE block: same area first, then the region's best-known places (heading says "You might also like", S13) */
   if (!pick.length) { const seenF = new Set(); D.places.filter(x => okN(x) && x.area === p.area).concat(D.places.filter(okN).sort((a, b) => (b.nment || 0) - (a.nment || 0))).forEach(x => { const k = (x.xt || x.n).toLowerCase(); if (pick.length < 4 && !seenF.has(k)) { seenF.add(k); pick.push([x, null]) } }) }
   if (!pick.length) return "";
-  const near = !!(p.ll && pick[0][1] !== null);
+  const near = !!(p.ll && pick[0][1] !== null && pick[0][1] <= 3);   /* audit 24 Dec: "Nearby" only when the closest one is within 3 km */
   const food = p.ll ? D.places.filter(x => x.id !== p.id && x.n !== p.n && x.ty === "food" && x.ll && km(p.ll, x.ll) <= 1.5).slice(0, 4) : [];
   return `<section class="sec nearby"><div class="sh2"><h2>${near ? "Nearby, if you have time for one more" : "You might also like"}</h2><p class="sub">${near ? "Closest to here first, with how long each visit takes." : "More places in " + esc((REGIONS[p.region] || RC).name) + " from our guides."}</p></div>${row(pick.map(([x, d]) => card(x, null, false, R, d)).join(""))}${food.length ? `<p class="nbfood"><a href="#/map?p=${p.id}&ty=food">Food nearby:</a> ${food.map(x => esc(x.n)).join(" · ")}</p>` : ""}</section>`;
 }
@@ -542,7 +547,7 @@ function splitGuide(html) {
   });
   return out;
 }
-const DEEPV = "12";
+const DEEPV = "13";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
@@ -691,7 +696,7 @@ function parseQ(q) {
   if (/\b(rain|rainy|raining|indoor|indoors|wet)\b/.test(l)) c.cond.push(["rainy", "Rainy day"]);
   if (/(food|eat|market|seafood|breakfast|ramen|lamb|sushi|dinner|lunch|sweets|cafe|coffee)/.test(l)) { c.cond.push(["food", "Food"]); c.it.add("food") }
   if (/\bbreakfast\b/.test(l)) c.breakfast = true;
-  if (/\bfree\b/.test(l)) c.cond.push(["free", "Free"]);
+  if (/\bfree\b/.test(l) && !/(tax|duty)[- ]?free|shopping|shop\b/.test(l)) c.cond.push(["free", "Free"]);   /* audit 24 Dec: "tax free shopping" is not the Free filter */
   /* audit 20 Dec (3): hard requirements are never met by loose matches */
   if (/\bprivate\b/.test(l)) c.cond.push(["private", "Private"]);
   if (/tattoo/.test(l)) c.cond.push(["tattoo", "Tattoo-friendly"]);
@@ -790,12 +795,13 @@ function search() {
   [...it].filter(x => IT[x] && !(c.route && x === "transport")).forEach(x => chips.push(IT[x])); c.cond.forEach(x => chips.push(x[1]));
   if (trip().with === "family" && !condTags.includes("kids")) chips.push("Family-first (your trip)");
   if (chips.length) html += `<div class="chips">${chips.map(x => `<span class="cchip">${x}</span>`).join("")}</div>`;
+  if (/shop|tax[- ]?free|duty[- ]?free|souvenir|what to buy|cheaper/i.test(q)) html += `<div style="margin:12px 16px 4px">${shopBanner({ id: "search" }, "search")}</div>`;   /* audit 24 Dec: a shopping search gets the free shopping guide first */
   html += `</div>`;
   // ---- guides
   const regRe = c.region ? REG.find(r => r[0] === c.region)[1] : null;
   const inReg = (s, g) => !c.region || g.city === c.region || regRe.test(s.replace(/-/g, " "));
   const want = new Set([...it].map(x => GK_FOR[x]).filter(Boolean)); if (it.has("compare")) want.add("transport");
-  const gscore = (s, g) => { let v = sc([g.t, g.c, g.city, g.cat, s.replace(/-/g, " ")].join(" "), g.t + " " + s.replace(/-/g, " ")); if (want.has(g.k)) v += 8; if (it.has("itinerary") && /days|day-plan|one-day/.test(s)) v += 8; if (it.has("compare") && /worth|which|pays|or-|vs/.test(s)) v += 7; if (c.from) { const w = c.from.replace("st-", ""); if (s.includes("from-" + w)) v += 8; else if (s.includes(w)) v += 2 } if (condTags.includes("nocar") && /without-a-car|train|bus/.test(s)) v += 3; if (condTags.includes("kids") && /kids|family|families/.test(s)) v += 4; if (c.area && s.includes(c.area.toLowerCase().split(" ").pop())) v += 2; if (it.has("transport") && /airport/.test(q.toLowerCase()) && /airport/.test(s)) v += 6; if (it.has("stay") && (/where-to-stay/.test(s) || /^where to stay/i.test(g.t || ""))) v += 7; if (it.has("daytrip") && /day-trip|one-day|half-day|extra-day/.test(s)) v += 5; if (it.has("daytrip") && c.region && s.includes("from-" + c.region.toLowerCase())) v += 4; return v };
+  const gscore = (s, g) => { let v = sc([g.t, g.c, g.city, g.cat, s.replace(/-/g, " ")].join(" "), g.t + " " + s.replace(/-/g, " ")); if (want.has(g.k)) v += 8; if (it.has("itinerary") && /days|day-plan|one-day/.test(s)) v += 8; if (it.has("compare") && /worth|which|pays|or-|vs/.test(s)) v += 7; if (c.from) { const w = c.from.replace("st-", ""); if (s.includes("from-" + w)) v += 8; else if (s.includes(w)) v += 2 } if (condTags.includes("nocar") && /without-a-car|train|bus/.test(s)) v += 3; if (condTags.includes("kids") && /kids|family|families/.test(s)) v += 4; if (c.area && s.includes(c.area.toLowerCase().split(" ").pop())) v += 2; if (it.has("transport") && /airport/.test(q.toLowerCase()) && /airport/.test(s)) v += 6; if (it.has("stay") && (/where-to-stay/.test(s) || /^where to stay/i.test(g.t || ""))) v += 7; if (it.has("daytrip") && /day-trip|one-day|half-day|extra-day/.test(s)) v += 5; if (it.has("daytrip") && c.region && s.includes("from-" + c.region.toLowerCase())) v += 4; if (!c.region && v > 0 && g.city === RC.name) v += 6; /* audit 24 Dec: the chosen region's guides first */ return v };
   const gall = Object.entries(D.guides).filter(([s, g]) => inReg(s, g)).map(([s, g]) => [s, g, gscore(s, g)]).filter(x => x[2] > 0).sort((a, b) => b[2] - a[2]);
   const top = gall.length ? gall[0][2] : 0; const gIn = gall.filter(x => x[2] >= Math.min(top - 9, 6) || x[2] >= 10);
   const gOut = c.region ? Object.entries(D.guides).filter(([s, g]) => !inReg(s, g)).map(([s, g]) => [s, g, gscore(s, g)]).filter(x => x[2] >= 8).sort((a, b) => b[2] - a[2]) : [];
@@ -1051,7 +1057,7 @@ function savedPage() {
     for (const n of names) html += `<div class="grp">${esc(n)} · ${cols[n].length}</div>${cols[n].map(i => PL[i]).filter(Boolean).map(p => lrow(p)).join("") || `<p class="note">Empty. Add from your saved places:</p>`}<div class="chips wrap">${ps.filter(p => !cols[n].includes(p.id)).map(p => `<button onclick="addTo('${esc(n)}','${p.id}')">+ ${esc(p.n)}</button>`).join("")}</div>`;
   } else { const r = store.get("recent", []).map(i => PL[i]).filter(Boolean); html += r.length ? r.map(p => lrow(p)).join("") : `<div class="empty">Places you open will show up here.</div>` }
   html += `</div>`;
-  if (tab === "places" && ps.length) { if (withImg(near).length) html += `<section class="sec"><div class="sh2"><h2>Near your saved places</h2><p class="sub">Within 10 km in a straight line, not saved yet.</p></div>${row(withImg(near).map(p => card(p)).join(""))}</section>`; if (withImg(like).length) html += `<section class="sec"><div class="sh2"><h2>More like what you saved</h2></div>${row(withImg(like).slice(0, 8).map(p => card(p)).join(""))}</section>` }
+  if (tab === "places" && ps.length) { if (withImg(near).length) html += `<section class="sec"><div class="sh2"><h2>Near your saved places</h2><p class="sub">Close to the places you saved, not saved yet.</p></div>${row(withImg(near).map(p => card(p)).join(""))}</section>`; if (withImg(like).length) html += `<section class="sec"><div class="sh2"><h2>More like what you saved</h2></div>${row(withImg(like).slice(0, 8).map(p => card(p)).join(""))}</section>` }
   V().innerHTML = html;
 }
 window.newList = n => { n = (n || "").trim(); if (!n) return; const c = store.get("cols", {}); c[n] = c[n] || []; store.set("cols", c); route() };
@@ -1377,6 +1383,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=38").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=39").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
