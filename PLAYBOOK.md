@@ -2395,6 +2395,55 @@ ROTATION POINTER: next id = masazushi (Hokkaido index 41 of 168; 679 places in d
 TOTALS SO FAR: audited 440 / 679 · passing all 9 checks 94 (runs 2–11; run 1's 40 need a re-score on the next lap) · with a booking box 360 of the 440 audited (Klook, hotel or the stay's own line) · with enough info (check 1) 169 of 440.
 LOG LENGTH: past 150 lines; runs 1–2 (23 Dec) turn 3 days old on 26–27 Dec: roll them into a short summary then.
 
+### 25 Dec 2026, 04:52–05:25 MYT — run 12, REPORT-ONLY (the Discover content run committed "Discover: 25 Dec +9 (9th run, Kyoto 7)" at 04:43, 9 min before this run's check; nothing changed, nothing deployed)
+Live: app.js?v=53, app.css?v=34, data.json?v=43 (unchanged). 697 places: Tokyo 220, Osaka 210, Hokkaido 170, Kyoto 97. GA/Clarity reached: 0 requests finished in all 5 visitors (2 aborted each). No page errors, no horizontal scroll at 390 or 1440. Nothing blocks visitors; no message to Ling.
+VISITORS (live site):
+1. Phone, couple in Tokyo wanting an onsen day trip: home → Tokyo → Kusatsu Onsen card → Hakone Yuryo, Kusatsu Onsen, Owakudani → save 3 → My Japan → Your trip form.
+2. Phone, family in Osaka on a rainy day: Osaka → Travel with Kids set (29) → "A few hours" (49) → Kaiyukan, Kids Plaza, Cup Noodles Museum → save 3 → Saved.
+3. Phone, lands from a DM link on #/place/snow-festival (Hokkaido in winter, no car), saves, taps the first Nearby card (Odori Park), saves → Hokkaido home → "Half a day" (7 + 5 day trips) → Map.
+4. Phone, Kyoto for one day using Search: "A full day" (1 + 2 day trips) → searches "fushimi", "sake", "geisha", "nishiki", "ticket", "nara", "one day", "temple near station", "rain" → Fushimi Inari, Nishiki Market, Kiyomizu-dera → save 3 → Saved.
+5. Desktop 1440, first visit to Osaka, wants something to book: home → Osaka → "Half a day" → Osaka Castle, USJ, Himeji Castle → save 3 → My Japan → Map.
+WHAT WORKED: order on every place page seen = explanation → booking → shopping banner → full-guide button → Nearby last; cards carry visit length only (no travel minutes, no straight-line chips); saves, the red "N places saved" bar, My Japan and "Near your saved places" (now Hakone places for a Hakone list: S97 / S107 look fixed) all work.
+NEW, STILL OPEN (S = small and safe for the next run that may edit, L = for Ling / bigger):
+- S108 "Nearby, if you have time for one more · Closest to here first" shows places that are NOT nearby when the page has no map pin: 246 places have no coordinates (244 restaurant entries + snowmobile-land + bibai-snow-park). Examples: rokkatei-otaru (Otaru) lists Nikka Yoichi, Shiroi Koibito Park, Sapporo Beer Museum, Munich Christmas Market; snowmobile-land and bibai-snow-park list Otaru Aquarium, Asahiyama Zoo (Asahikawa), Lake Shikotsu. Recommend in app.js place(): when p.ll is missing, take only places with the same area (else hide the block) and use the heading "More in <area>" without "Closest to here first"; content run adds pins for the two experiences.
+- S109 Kyoto search "geisha" → nothing ("explore by interest" only) although Gion and Gion Corner (maiko dance) exist; "nara" → guides only, no place (Nara places live under Osaka). Recommend aliases geisha / geiko on gion and gion-corner, and a one-line pointer "Nara is listed under Osaka" or cross-region place rows in search.
+- S110 Kyoto search "rain" lists guides of other regions under the Kyoto results (Hokkaido in Summer, Kishiwada From Namba, Kiyosumi-Shirakawa). Recommend: region's guides first, others under "Other regions".
+- S111 noboribetsu-onsen and kusatsu-onsen: "Getting there: JR Hokuto + Donan bus, ~1h 56m in our sample" (top box, key point and sidebar): "in our sample" is not plain English. Recommend "about 1 h 56 min".
+- S112 prison-museum and drift-ice-museum: the lead is about the sightseeing bus loop, not about the museum (the About text below says what it is). Recommend swapping the lead for the first About sentence (content run, same facts).
+- S113 hakodate-xmas: full-guide button opens "Sapporo to Hakodate by Hokuto" (a train guide; S100 family); the event ends today and is hidden from 26 Dec.
+- S114 nakajima-park: no way-there line (station not named), full-guide button opens the top of "Sapporo in December 2026" (stale from January). susukino's button opens "First Trip to Sapporo" (where to stay) although "What to Eat in Sapporo" has its section.
+- S115 hokkaido-shrine and maruyama-park are cherry-blossom pages only (photo, text, dates = late April–May) shown in December with no season note and no winter line (= S106). hokkaido-shrine has no price / hours line.
+- S116 t38: no ticket price on the page, 87 words; red-brick-office: no price line, 78 words; bibai-snow-park: no price / hours, VISIT "Half day" beside "day tour about 10 hours". Content run.
+- S117 home on a phone: the header search pill reads "Search" cut by the "Your trip" button (the word "Japan" is clipped). Cosmetic; recommend the icon alone under 420 px.
+- NOTE: in this container Commons photos answer 429, and a failed in-text photo shows its alt text as body text with a blank gap; visitors' browsers load them, not a bug.
+EARLIER OPEN ITEMS RE-CHECKED: look fixed = S97 / S107 (saved-places row). STILL OPEN, seen again = S86 (kids-plaza-osaka: lead and About say the same), S91 rest (Hozugawa boat "About 2 hours on the river" under Kyoto "A full day"), S92 (noboribetsu-onsen title "Spend a Night in an Onsen Town" with VISIT Half day), S103 family (Otaru group snow tour as the booking box on masazushi, isezushi, rokkatei-otaru, letao), S106, L23 generic credit (shikisai), the 3 Otaru hotel pages without a box. Not re-checked one by one: the rest of the run 11 list.
+RE-CHECK ON 26 DEC (all still correct today, 25 Dec): white-illumination lead "Odori Park is lit until 25 December" (Ekimae-dori runs to 11 Feb: reword the lead), munich-xmas and hakodate-xmas (end today, hidden automatically), odori-park, tsutenkaku key point, Tenshiba Christmas market card, plus run 11's list.
+PAGE AUDIT (local build, 390 px) — 40 ids, Hokkaido 41–80: masazushi, isezushi, letao, rokkatei-otaru, tenguyama, temiya-line, boj-otaru, otaru-art-base, omo5-otaru, hotel-nord-otaru, dormy-inn-otaru, yoichi-station, white-illumination, munich-xmas, snow-festival, hokkaido-shrine, maruyama-park, nakajima-park, t38, red-brick-office, susukino, ramen-yokocho, daruma, sumire, snowmobile-land, bibai-snow-park, royce-world, airport-onsen, shikisai, farm-tomita, hinode-park, kurodake, noboribetsu-onsen, oyunuma, lake-toya, prison-museum, drift-ice-museum, hakodate-xmas, clock-tower, yoshitsune.
+Pass all 9: 17 of the 33 in the Phase 1 count (52%); 6 restaurant entries (masazushi, isezushi, rokkatei-otaru, daruma, sumire, yoshitsune) and yoichi-station are outside it. Pages failing per check: (1) info 7 (hokkaido-shrine, nakajima-park, t38, red-brick-office, bibai-snow-park, prison-museum, drift-ice-museum) · (2) order 0 (all 40: explanation → booking → banner → full guide → one Nearby block last) · (3) affiliate 0 broken (15 /go links, all 302 on GET to klook.tpx.lu / expedia.com/affiliate, none called "official"); product does not fit on letao (+ 3 restaurant entries); no box on the 3 Otaru hotel pages · (4) full guide 3 (hakodate-xmas, nakajima-park, susukino); all 56 guide links and anchors exist · (5) photo missing on snowmobile-land, bibai-snow-park, airport-onsen (+ 4 restaurant entries); shikisai generic credit · (6) dates 0 · (7) 1 (noboribetsu-onsen S92) · (8) wording 1 (S111) · (9) nearby 2 (snowmobile-land, bibai-snow-park; + rokkatei-otaru) = S108.
+| id | what fails |
+|---|---|
+| letao | (3) booking box = Otaru group snow day tour on a cake-shop page (S103) |
+| omo5-otaru, hotel-nord-otaru, dormy-inn-otaru | (2/3) stay pages without a booking box (no tracked hotel line) |
+| hokkaido-shrine | (1) no price / hours; cherry-blossom text only in winter (S115) |
+| nakajima-park | (1) no way there · (4) guide button → top of the December guide (S114) |
+| t38 | (1) no ticket price, thin (S116) |
+| red-brick-office | (1) thin, no price line (S116) |
+| susukino | (4) guide button → where-to-stay guide (S114) |
+| snowmobile-land | (5) no photo · (9) Nearby is not nearby, no pin (S108) |
+| bibai-snow-park | (1) no price / hours · (5) no photo · (7) Half day vs 10-hour tour · (9) (S108, S116) |
+| airport-onsen | (5) no photo |
+| prison-museum, drift-ice-museum | (1) lead is about the bus loop, not the museum (S112) |
+| hakodate-xmas | (4) guide button → train guide (S113) |
+| noboribetsu-onsen | (7) S92 · (8) "in our sample" (S111) |
+| masazushi, isezushi, rokkatei-otaru, yoshitsune (restaurant entries) | no photo; first three: snow-tour booking box; rokkatei-otaru: Nearby not nearby, no key points |
+| sumire (restaurant entry) | no hours / price, no key points |
+NEEDS CONTENT (Discover content run, from our guides or the official page, never invented): hokkaido-shrine winter / New Year line + free / hours; nakajima-park station + walk; t38 ticket price; red-brick-office entry price; bibai-snow-park price, hours, visit; prison-museum and drift-ice-museum leads; map pins for snowmobile-land and bibai-snow-park; photos for snowmobile-land, bibai-snow-park, airport-onsen. Earlier lists unchanged.
+NEEDS A TRACKED LINK (main chat; check the product exists first): an Otaru hotel line (omo5-otaru, hotel-nord-otaru, dormy-inn-otaru); T38 deck ticket; a Hakodate hotel line (unchanged). Earlier list unchanged.
+STILL OPEN: S7, S16, S21, S26–S39, S41–S45, S53, S61 rotation, S63/S85, S71, S72, S74, S75, S79–S84, S86, S88–S90, S92, S94–S96, S98–S106, S108–S117, L2, L4, L5, L8–L32, L34.
+ROTATION POINTER: next id = meidai-nigirimeshi (Hokkaido index 81 of 170; 697 places in data.json order, Tokyo → Osaka → Hokkaido → Kyoto; overall index 511).
+TOTALS SO FAR: audited 480 / 697 · passing all 9 checks 111 (runs 2–12; run 1's 40 need a re-score on the next lap) · with a booking box 393 of the 480 audited (Klook, hotel or the stay's own line) · with enough info (check 1) 199 of 480.
+LOG LENGTH: past 150 lines; runs 1–2 (23 Dec) turn 3 days old on 26–27 Dec: roll them into a short summary then.
+
 ## FACEBOOK: 5 POSTS A DAY + NEW BIO (Ling 23 Dec 21:15: "A is good. 其他你试试看。一天5条就好吧")
 - Why: 34 followers; with ~13 Reels + 3 photo posts a day about half the Reels got 0–3 plays, photo posts 0–1 views, 1 link click in 22 posts.
 - n8n YK10HTWzrsIIs2eJ, live version 83b73f09 (23 Dec 21:18, staticData kept: posted 249, fbPosted 89): FB photo-post slots ["11:10","13:20","19:10"] → ["13:20"] (1 a day); FB Reel cross-post capped at 4 a day in the Run node's last return (S.fbReelDay {d,n}): Reels with format vs / wrongway / food / instead3 / list always go while n < 4; any other format only at a pace of one per 6 h (n < floor(MYT hour / 6)). Instagram posting is unchanged (all slots).
