@@ -2049,7 +2049,7 @@ STILL OPEN: S4, S7 + S23, S12, S14–S16, S21, S22, S24, S26–S44 and L2–L5, 
 ROTATION POINTER: next id = kurofunetei-ueno (Tokyo index 200 of 205; then food-shibuya … and Osaka from index 0; 616 places in data.json order, Tokyo → Osaka → Hokkaido → Kyoto).
 TOTALS SO FAR: audited 200 / 616 · passing all 9 checks 7 (runs 2–5; run 1's 40 need a re-score on the next lap) · with a booking box 160 of the 200 audited (Klook or a hotel line) · with enough info (check 1) 47 of 200. The sprint's own checker (run 9) counts things to do at about 90%, restaurants 0 / 283.
 
-### 24 Dec 2026, 10:53–11:45 MYT — run 6, REPORT-ONLY (the Discover content run committed "Discover: 24 Dec +9" at 10:46, 7 min before this run's check; nothing changed, nothing deployed)
+### 24 Dec 2026, 10:53–11:06 MYT — run 6, REPORT-ONLY (the Discover content run committed "Discover: 24 Dec +9" at 10:46, 7 min before this run's check; nothing changed, nothing deployed)
 Live = local build: app.js?v=47, app.css?v=32, data.json?v=37 (625 places: Tokyo 209, Osaka 189, Hokkaido 164, Kyoto 63). GA/Clarity reached: 0 requests finished in all 5 visitors (2 aborted each). No page errors, no horizontal scroll at 390 or 1440. Nothing blocks visitors: every page opened, every booking slug seen is in the redirect map, every full-guide link opens an existing page (anchors exist).
 TIMING (6th report-only run in a row, the audit has never been allowed to fix anything): the content run commits at about :46 and this audit checks at :50–:53. Either the audit moves to about :20 past the hour (30+ min after the content run), or the 20-minute rule is read as "a Discover run is still working". Needs Ling / the main chat: this task must not edit schedules. Ling was messaged this run.
 VISITORS (live site):
