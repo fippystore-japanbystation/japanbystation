@@ -1796,6 +1796,8 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "mt-fuji-panoramic-ropeway-kawaguchiko-worth-it-queue.html":("the Mt Fuji Panoramic Ropeway round-trip ticket","https://klook.tpx.lu/0UzUr8r5"),   # 24 Dec guides sprint run 4: KACHIKACHI = klook/fuji-panoramic-ropeway
+ "shibuya-sky-sold-out-tokyo-city-view-roppongi-hills.html":("Tokyo City View tickets at Roppongi Hills","https://klook.tpx.lu/yFjn9DJ3"),   # 24 Dec guides sprint run 4: ROPPONGI = klook/roppongi-hills-view
  "tokyo-disneyland-or-disneysea-which-park-which-ticket.html":("Tokyo Disney park tickets","https://klook.tpx.lu/2FawIgGJ"),   # 24 Dec guides sprint: DISNEY = links.csv klook/tokyo-disneyland
  "sagano-romantic-train-tickets-arashiyama.html":("Sagano Romantic Train tickets","https://klook.tpx.lu/dKZwN4QC"),   # 24 Dec guides sprint run 2: TOROKKO = klook/sagano-romantic-train
  "kyoto-kimono-rental-where-to-rent-what-it-costs.html":("a Kyoto kimono rental","https://klook.tpx.lu/ehHgahS6"),   # 24 Dec guides sprint run 2: KIMONO = klook/kimono-kyoto
