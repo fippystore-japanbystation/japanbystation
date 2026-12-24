@@ -131,11 +131,19 @@
   "kyoto-tower": "-",
   "dome-city-lights": "tokyo-ic-card-or-subway-pass",
   "midtown-ice-rink": "tokyo-ic-card-or-subway-pass",
-  "hozugawa-boat": "-",
   "tofukuji": "-",
   "kyoto-manga-museum": "-",
   "nishi-hongwanji": "-",
-  "higashi-honganji": "-"
+  "higashi-honganji": "-",
+  "isuien": "-",
+  "kofukuji": "-",
+  "yoshikien": "-",
+  "heijo-palace": "-",
+  "yakushiji": "-",
+  "toshodaiji": "-",
+  "shin-yakushiji": "-",
+  "kawasaki-daishi": "-",
+  "hokkaido-museum": "-"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -577,6 +585,42 @@
     [
      "See sake tours on Klook",
      "https://japanbystation.com/go/klook/fushimi-inari-and-sake-district-which"
+    ]
+   ]
+  },
+  "abeno-harukas": {
+   "t": "If you'd rather have the ticket sorted before you go, HARUKAS 300 observatory tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/harukas-300"
+    ]
+   ]
+  },
+  "hozugawa-boat": {
+   "t": "If you'd rather have the boat sorted before you go, the Hozugawa river boat ride from Kameoka to Arashiyama is on Klook.",
+   "opts": [
+    [
+     "See the boat ride on Klook",
+     "https://japanbystation.com/go/klook/hozugawa-boat"
+    ]
+   ]
+  },
+  "harry-potter-studio": {
+   "t": "If you'd rather have the ticket sorted before you go, Warner Bros. Studio Tour Tokyo – The Making of Harry Potter tickets are on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/harry-potter-studio-tour"
+    ]
+   ]
+  },
+  "rokko-snow": {
+   "t": "If you'd rather have it sorted before you go, Rokkosan Snow Park admission is on Klook.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/rokko-snow"
     ]
    ]
   }

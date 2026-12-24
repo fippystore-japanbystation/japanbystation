@@ -110,6 +110,11 @@ XT = {
  "kyoto-manga-museum": "Read Manga From a 200 m Wall in an Old School", "nishi-hongwanji": "Join the 6:00 Morning Prayers at Nishi Hongwanji",
  "higashi-honganji": "Stand Inside One of the World's Largest Wooden Halls", "santa-maria-cruise": "Sail Osaka Bay on a Columbus-Style Ship",
  "fuji-panoramic-ropeway": "Ride Up Above Lake Kawaguchi for a Fuji View",
+ "isuien": "See Todai-ji's Gate Framed in a Quiet Nara Garden", "kofukuji": "Meet the Asura Statue at Kofuku-ji, 5 Minutes From the Station",
+ "yoshikien": "Wander Free Moss and Tea Gardens Beside Isuien", "heijo-palace": "Walk the Grounds of Japan's 8th-Century Imperial Palace",
+ "yakushiji": "See Nara's Original East Pagoda at Yakushi-ji", "toshodaiji": "Stand Before Ganjin's 8th-Century Golden Hall",
+ "shin-yakushiji": "Face the Twelve Heavenly Generals Around Nara's Medicine Buddha", "kawasaki-daishi": "Walk Nakamise Street to a Temple Nearly 900 Years Old, Near Haneda",
+ "hokkaido-museum": "See Mammoths and Ainu Canoes on a Snowy Sapporo Afternoon",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -229,6 +234,14 @@ FIX = {
  "kyoto-manga-museum": dict(walk="2 min from Karasuma Oike (Exit 2, turn right)"),
  "higashi-honganji": dict(walk="Shosei-en garden: about 10 min from JR Kyoto Station"),
  "fuji-panoramic-ropeway": dict(walk="About 15 min from Kawaguchiko Station"),
+ "isuien": dict(walk="About 15 min on foot from Kintetsu-Nara"),
+ "kofukuji": dict(walk="About 5 min on foot from Kintetsu-Nara"),
+ "yoshikien": dict(walk="About 10 min from Kintetsu-Nara; 3 min from Kencho-higashi bus stop"),
+ "heijo-palace": dict(walk="About 20 min on foot from Kintetsu Yamato-Saidaiji (South Exit) to Suzakumon"),
+ "yakushiji": dict(walk="In front of Kintetsu Nishinokyo Station"),
+ "toshodaiji": dict(walk="10 min on foot from Kintetsu Nishinokyo"),
+ "shin-yakushiji": dict(walk="About 5 min south of Nara Park; 30 min on foot from Kintetsu-Nara"),
+ "kawasaki-daishi": dict(walk="5–8 min on foot from Kawasaki-daishi Station (Keikyu Daishi Line)"),
 }
 ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}

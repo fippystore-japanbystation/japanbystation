@@ -267,6 +267,9 @@ function home() {
   used.clear(); const todo6 = take([...worthAll, ...withImg(colPlaces(COL(feelIds[0]) || feel[0]))].filter(okP).concat(D.places.filter(okP)), 10);
   const sev2 = sevAll.filter(p => p.img && !used.has(p.id)).slice(0, 6);
   const feel8 = feel.slice(0, 10);
+  /* Ling 24 Dec 14:53 job 3(d): one "Popular to book" row of places that carry a booking box (own Klook product first, then most-mentioned) */
+  const bkAll = D.places.filter(p => okP(p) && (!p.region || p.region === RGN) && bookFor([p.bk, p.g].filter(Boolean))).sort((a, b) => (+(b.bk || "").startsWith("pb-") - +(a.bk || "").startsWith("pb-")) || ((b.nment || 0) - (a.nment || 0)));
+  const bk6 = (bkAll.filter(p => !used.has(p.id)).length >= 4 ? bkAll.filter(p => !used.has(p.id)) : bkAll).slice(0, 6);
   V().innerHTML = `${regionPick()}${tripBar()}
   <section class="story one" id="story"><a class="slide hero0" href="#/explore?go=1">${hero.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(hero.imgM)}"><img src="${esc(hero.img)}" alt="" style="--pos:${hero.pos || "50% 50%"};--posm:${hero.posM || hero.pos || "50% 50%"}"></picture>` : `<img src="${esc(hero.img)}" alt="">`}<div class="cap"><h1>${esc(hero.t)}</h1><p>Find things to do. Save what you love.</p><span class="more">Explore all ${allTodo.length} things to do ${SV(IC.arrow, 16)}</span></div>${hero.credit ? `<small class="hcred">${esc(hero.credit)}</small>` : ""}</a></section>
   <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="${innerWidth < 500 ? "Search " + esc(RC.name) : "What do you want to do in " + esc(RC.name) + "?"}" aria-label="Search"><button>Search</button></form>
@@ -275,6 +278,7 @@ function home() {
   <section class="sec hsec h15 band"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap ♡ to save one for later.</p></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
    <a class="bigbtn" href="#/explore?go=1">View all ${allTodo.length} things to do ${SV(IC.arrow, 15)}</a></section>
   <div class="hstrip">${shopBanner({ id: "home-" + RC.name }, "home")}</div>
+  ${bk6.length >= 4 ? `<section class="sec hsec h15"><div class="sh2"><h2>Popular to book in ${esc(RC.name)}</h2><p class="hsub">Tickets, passes and tours you can sort before you go. Tap one to see what it is and how to book.</p></div><div class="mgrid">${bk6.map(p => mcard(p, R)).join("")}</div></section>` : ""}
   ${sev2.length ? `<section class="sec hsec h15"><div class="sh2"><h2>${R ? "On during your visit" : "Seasonal events"}</h2><p class="hsub">${R ? "Events on during your dates. Tap one to see times and how to get there." : "On for a short time this winter. Tap one to see dates and how to go."}</p></div>${row(sev2.map(p => mcard(p, R)).join(""), "mrow")}</section>` : ""}
   ${more.length ? `<section class="sec hsec h15 band"><div class="sh2"><h2>Not sure what to choose?</h2><p class="hsub">Ready-made sets of places if you'd rather not choose one by one.</p></div>${row(more.map(s => `<a class="tile big" href="${s.href}"><img loading="lazy" src="${esc(s.img)}" alt="" onerror="this.style.visibility='hidden'"><span>${esc(s.t)}<small>${esc(s.s || "")}</small></span></a>`).join(""), "tiles")}<a class="bigbtn soft" href="#/inspire">Inspire me ${SV(IC.arrow, 15)}</a></section>` : ""}
   ${reels.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Seen on Instagram</h2><p class="hsub">Places from our Reels, all in one set.</p></div>${row(reels.map(c => tile(c)).join(""), "tiles")}</section>` : ""}
@@ -1392,6 +1396,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=41").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=42").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
