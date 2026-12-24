@@ -73,6 +73,7 @@ def fig_for(p, city):
     names = [p["n"].split(" (")[0]] + [a for a in p["al"] if len(a) > 4]
     for f in FIGS:
         if f["city"] != city or f["cr"] == "hero" or not f["cr"]: continue
+        if p["id"] == "daruma-shinsekai" and "Katsuo-ji" in f["alt"]: continue   # audit 24 Dec: the kushikatsu shop is not the daruma-doll temple
         if any(re.search(r'\b' + re.escape(n) + r'\b', f["alt"], re.I) for n in names): return f["src"], f["cr"]
     return None
 

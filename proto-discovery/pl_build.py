@@ -43,7 +43,7 @@ BLOCK = re.compile(r'(<(p|ul|ol|table|h3|figure|div|blockquote)\b[^>]*>.*?</\2>)
 def blocks(s): return [m.group(1) for m in BLOCK.finditer(s)]
 
 # Ling 23 Dec 20:26 (no "come on this date" advice): sentences of the guide that tell the visitor which day to arrive are left out of the place page
-DATE_ADVICE = ["<div class=\"tipbox\"><b>We suggest:</b> arrive on <b>Tuesday 12 January</b> and stay five nights. The long weekend is over, the sumo is on, and you're there for Boroichi on Friday the 15th or Saturday the 16th.</div>", " The catch: if you arrive on the 15th, all three are gone.", " So we'd aim for the middle two weeks of February and keep the date flexible."]
+DATE_ADVICE = ["<div class=\"tipbox\"><b>We suggest:</b> unless you specifically want the midnight drums, go to Sumiyoshi on the morning of 2 or 3 January, when it opens at 6:00. You still get the stalls and the New Year buzz, the trains run normally, and you avoid the midnight crush on a night with no late Nankai trains.</div>", "<div class=\"tipbox\"><b>We suggest:</b> arrive on <b>Tuesday 12 January</b> and stay five nights. The long weekend is over, the sumo is on, and you're there for Boroichi on Friday the 15th or Saturday the 16th.</div>", " The catch: if you arrive on the 15th, all three are gone.", " So we'd aim for the middle two weeks of February and keep the date flexible."]
 def clean(s, keep_fig=0):
     for _d in DATE_ADVICE: s = s.replace(_d, "")
     out, figs = [], 0
