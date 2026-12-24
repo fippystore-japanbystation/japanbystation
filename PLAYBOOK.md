@@ -2395,7 +2395,7 @@ ROTATION POINTER: next id = masazushi (Hokkaido index 41 of 168; 679 places in d
 TOTALS SO FAR: audited 440 / 679 · passing all 9 checks 94 (runs 2–11; run 1's 40 need a re-score on the next lap) · with a booking box 360 of the 440 audited (Klook, hotel or the stay's own line) · with enough info (check 1) 169 of 440.
 LOG LENGTH: past 150 lines; runs 1–2 (23 Dec) turn 3 days old on 26–27 Dec: roll them into a short summary then.
 
-### 25 Dec 2026, 04:52–05:25 MYT — run 12, REPORT-ONLY (the Discover content run committed "Discover: 25 Dec +9 (9th run, Kyoto 7)" at 04:43, 9 min before this run's check; nothing changed, nothing deployed)
+### 25 Dec 2026, 04:52–05:02 MYT — run 12, REPORT-ONLY (the Discover content run committed "Discover: 25 Dec +9 (9th run, Kyoto 7)" at 04:43, 9 min before this run's check; nothing changed, nothing deployed)
 Live: app.js?v=53, app.css?v=34, data.json?v=43 (unchanged). 697 places: Tokyo 220, Osaka 210, Hokkaido 170, Kyoto 97. GA/Clarity reached: 0 requests finished in all 5 visitors (2 aborted each). No page errors, no horizontal scroll at 390 or 1440. Nothing blocks visitors; no message to Ling.
 VISITORS (live site):
 1. Phone, couple in Tokyo wanting an onsen day trip: home → Tokyo → Kusatsu Onsen card → Hakone Yuryo, Kusatsu Onsen, Owakudani → save 3 → My Japan → Your trip form.
