@@ -108,8 +108,8 @@ const runTxt = runs => runs.map(r => fmtRange(r[0], r[1])).join(", ");
 const pastEv = p => { const e = evInfo(p); return !!(e && e.isEvent && e.st === "past") };
 // the main event of a place (or the place itself when it is an event), for date badges and seasons
 function evInfo(p) {
-  const a = p.av || {}; let name = "", d = null, approx = false;
-  if (a.kind === "event" && a.open) { d = [a.open[0][0], a.open[a.open.length - 1][1]] }
+  const a = p.av || {}; let name = "", d = null, approx = false, also = null;
+  if (a.kind === "event" && a.open) { const G = []; for (const o of a.open) { const l = G[G.length - 1]; if (l && (day0(o[0]) - day0(l[1])) / 864e5 <= 7) l[1] = o[1]; else G.push([o[0], o[1]]) } const gi = Math.max(0, G.findIndex(o => day0(o[1]) >= TODAY)); d = G[gi < 0 ? G.length - 1 : gi]; if (G[gi + 1]) also = G[gi + 1][0] }   /* audit 24 Dec S12: days more than a week apart are separate dates, not one range */
   else if (a.kind === "experience" && a.open) { d = [a.open[0][0], a.open[0][1]]; name = "Season" }
   else { const ev = (a.events || []).filter(e => day0(e.d[1]) >= TODAY).sort((x, y) => day0(x.d[0]) - day0(y.d[0]))[0];
     if (ev) { d = ev.d; name = ev.name; approx = ev.approx }
@@ -118,7 +118,8 @@ function evInfo(p) {
   const A0 = day0(d[0]), B = day0(d[1]); const same = A0.getFullYear() === B.getFullYear();
   const txt = (+A0 === +B ? A0.getDate() + " " + MON[A0.getMonth()] : A0.getMonth() === B.getMonth() && same ? A0.getDate() + "–" + B.getDate() + " " + MON[A0.getMonth()] : A0.getDate() + " " + MON[A0.getMonth()] + (same ? "" : " " + A0.getFullYear()) + " – " + B.getDate() + " " + MON[B.getMonth()]) + " " + B.getFullYear();
   const days = (A0 - TODAY) / 864e5; const st = B < TODAY ? "past" : A0 <= TODAY ? "now" : days <= 62 ? "soon" : "ahead";
-  return { a: A0, b: B, txt: (approx ? "About " : "") + txt, st, name, isEvent: a.kind === "event" };
+  const alsoT = also ? " · also " + day0(also).getDate() + " " + MON[day0(also).getMonth()] : "";
+  return { a: A0, b: B, txt: (approx ? "About " : "") + txt + alsoT, st, name, isEvent: a.kind === "event" };
 }
 const ST_LABEL = { now: "On now", soon: "Coming soon", ahead: "Plan ahead", past: "Finished" };
 function availBadge(p, R) {
@@ -198,14 +199,14 @@ function card(p, from, inMap, R, dh) {
   const dt = isDayTrip(p);
   return `<article class="pc" data-id="${p.id}"><a class="ph" href="#/place/${p.id}">${phImg(p)}<span class="ty" style="--c:${TYCOL[p.ty]}">${SV(IC[p.ty] || IC.pin, 12)} ${TYNAME[p.ty] || "Place"}</span></a>${heart("places", p.id)}
   <div class="bd">${dateBadge(p, R)}<h3><a href="#/place/${p.id}">${esc(p.xt || p.n)}</a></h3><div class="loc">${p.xt ? esc(p.n) + " · " : ""}${esc(p.area)}, ${esc((REGIONS[p.region] || RC).name)}</div>
-  <div class="facts f2"><div class="fv"><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div>${dt ? `<div class="fdt"><b>Day trip</b>Out of town</div>` : ""}${dh != null ? `<div class="fnb"><b>From here</b>${dh < 0.05 ? "A minute away" : fmtKm(dh)}</div>` : ""}</div>
+  <div class="facts f2"><div class="fv"><b>Visit</b>${esc(p.v)}</div><div><b>Access</b>${p.car ? "Car needed" : "No car"}</div>${dt ? `<div class="fdt"><b>${BAND(p) === "9999" ? "Overnight" : "Day trip"}</b>Out of town</div>` : ""}${dh != null ? `<div class="fnb"><b>From here</b>${dh < 0.05 ? "A minute away" : fmtKm(dh)}</div>` : ""}</div>
   <p class="why">${esc(p.why)}</p>
   <div class="cta"><a class="pri" href="#/place/${p.id}">Details</a>${inMap ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a>` : p.ll ? `<a href="#/map?p=${p.id}">On the map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}</div></div></article>`;
 }
 function lrow(p, sub, R) { return `<a class="lrow" href="#/place/${p.id}"><div class="li">${phImg(p)}</div><div class="lt"><b>${esc(p.xt || p.n)}</b><small>${p.xt ? esc(p.n) + " · " : ""}${esc(sub || (p.area + " · " + p.v))}</small>${dateBadge(p, R)}</div>${heart("places", p.id, "hbtn sm")}</a>` }
 window.imgNext = im => { const a = (im.dataset.alt || "").split("|").filter(Boolean); if (a.length) { im.dataset.alt = a.slice(1).join("|"); im.src = a[0] } else im.style.visibility = "hidden" };
 window.mcErr = im => { const c = im.closest(".mc"), g = c && c.parentElement; if (g && g.classList.contains("mgrid") && g.querySelectorAll(".mc").length > 6) c.remove(); else im.style.visibility = "hidden" };
-function mcard(p, R) { return `<article class="mc"><a href="#/place/${p.id}"><div class="mi"><img loading="lazy" src="${esc(p.img)}" alt="" onerror="mcErr(this)"></div><h3>${esc(p.n)}</h3><small>${esc(p.area)}${isDayTrip(p) ? " · Day trip" : ""} · ${esc(p.v)}</small>${R || (evInfo(p) && evInfo(p).st !== "now") ? dateBadge(p, R) : ""}</a>${heart("places", p.id)}</article>` }
+function mcard(p, R) { return `<article class="mc"><a href="#/place/${p.id}"><div class="mi"><img loading="lazy" src="${esc(p.img)}" alt="" onerror="mcErr(this)"></div><h3>${esc(p.n)}</h3><small>${esc(p.area)}${isDayTrip(p) && BAND(p) !== "9999" ? " · Day trip" : ""} · ${esc(p.v)}</small>${R || (evInfo(p) && evInfo(p).st !== "now") ? dateBadge(p, R) : ""}</a>${heart("places", p.id)}</article>` }
 function savedBar() { let b = $("#savebar"); if (!b) { b = document.createElement("a"); b.id = "savebar"; b.href = "#/saved"; document.body.appendChild(b) } const n = saved().places.length, h = location.hash || "#/"; const hide = !n || h.startsWith("#/saved") || h.startsWith("#/map") || h.startsWith("#/inspire") || h.startsWith("#/trip"); b.classList.toggle("hidden", hide); document.body.classList.toggle("hasbar", !hide); b.innerHTML = `<span>${heartSvg(true)} ${n} ${n === 1 ? "place" : "places"} saved</span><em>See my list ${SV(IC.arrow, 14)}</em>` }
 const visual = ps => ({ cards: withImg(ps), rest: ps.filter(p => !p.img) });
 function tile(c) { let p = PL[c.img]; if (!p || !p.img) p = withImg(colPlaces(c))[0]; const alt = withImg(colPlaces(c)).filter(x => x !== p).slice(0, 4).map(x => x.img).join("|"); return `<a class="tile" href="#/c/${c.id}">${p ? `<img loading="lazy" src="${esc(p.img)}" alt="" data-alt="${esc(alt)}" onerror="imgNext(this)">` : ""}<span>${c.reel ? `<em>${esc(c.reel)}</em>` : ""}${esc(c.t)}<small>${colPlaces(c).length} places</small></span></a>` }
@@ -407,8 +408,9 @@ function glance(p) {
   const a = p.av || {}; const t = []; const st = ORG();
   const mt = timeFrom(p, st);
   const hubOK = st !== RC.hub || !p.tt || !/\b(from|via) [A-Z]|→/.test(p.tt) || new RegExp("\\b" + RC.city.split(" ")[0] + "\\b", "i").test(p.tt);   /* S10: p.t is measured from the station named in p.tt, which is not always the hub */
-  if (mt) { if (hubOK) t.push(["From " + cityName(st), fmtMin(mt[0]) + (p.walk ? " + walk" : "")]) } else if (p.t && p.kind !== "station" && st === RC.hub) t.push(["From " + RC.city, fmtMin(p.t)]);
-  if (p.walk) t.push(["Then walk", p.walk]);
+  const ttm = st === RC.hub && /^(\d+) min\b/.exec(p.tt || "");
+  if (mt) { if (hubOK) t.push(["From " + cityName(st), fmtMin(ttm ? +ttm[1] : mt[0]) + (p.walk ? " + walk" : "")]) } else if (p.t && p.kind !== "station" && st === RC.hub) t.push(["From " + RC.city, fmtMin(p.t)]);
+  if (p.walk) t.push([t.length ? "Then walk" : "From the station", p.walk]);
   t.push(["Visit", p.v]);
   if (a.price) t.push(["Price", a.price.split(" · ")[0]]);
   if (a.hours) t.push(["Hours", a.hours.split(" (")[0].split(" · ")[0]]);
@@ -526,7 +528,7 @@ function place(id) {
    ${p.walk && p.kind !== "station" && !(gt && /foot|walk/i.test(gt)) && !sameWords(p.walk, useAcc ? acc[1] : gt) ? `<div><b>From the station</b><span>${esc(p.walk)}</span></div>` : ""}
    <div><b>Visit</b><span>${esc(p.v)}</span></div>
    <div><b>Access</b><span>${p.car ? "Car or tour needed" : "Train / bus / walk, no car needed"}</span></div>
-   ${!p.ll ? `<div><b>Map</b><span>Location still being verified</span></div>` : ""}</div>
+   </div>
   ${p.ll ? `<div class="mini side"><div id="pMap" class="fill"></div></div>` : ""}
   </aside></div>
   ${nearbyBlock(p, R)}`;
@@ -549,7 +551,7 @@ function splitGuide(html) {
   });
   return out;
 }
-const DEEPV = "14";
+const DEEPV = "15";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
@@ -621,7 +623,7 @@ function explore() {
     const vtx = x => x[0].area + " · " + x[0].v;
     const fit = !!av, BT = { "180": "A few hours", "360": "About half a day", "660": "A full day", "9999": "A night away" };
     html += sec(fit ? (BT[o.time] || "Places") : `In and around ${esc(RC.city)}`, res.ok, fit ? `${BANDL[o.time] || ""} Best known first. Travel time is on each place page.` : `How long you spend at each place is on the card. Travel time is on each place page.`, vtx);
-    html += sec(`Day trips`, res.day, `Out of town: plan the journey as well. Train or bus times are on each place page.`, x => x[0].area + " · Day trip · " + x[0].v);
+    html += sec(o.time === "9999" ? `Trips with a night away` : `Day trips`, res.day, `Out of town: plan the journey as well. Train or bus times are on each place page.`, x => x[0].area + (o.time === "9999" ? " · " : " · Day trip · ") + x[0].v);
     if (fit) html += `<p class="note">Other lengths: ${Object.entries(BT).filter(([k]) => k !== o.time).map(([k, n]) => `<a href="javascript:__set('time','${k}')">${n}</a>`).join(" · ")}</p>`;
     if (res.off.length) html += `<details class="all"><summary>${R ? "Not on your dates" : "Later in the season"} (${res.off.length})</summary>${res.off.map(x => lrow(x[0], x[0].area + " · " + x[0].v, R)).join("")}</details>`;
     if (R) html += `<p class="note">Every place uses the same opening data: seasons, closed days and weekly closures from our guides. “Opening not verified” means our guide doesn't list its days yet.</p>`;
@@ -822,7 +824,7 @@ function search() {
     const MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], ql = " " + q.toLowerCase() + " ";
     const mi = MON.findIndex((m, i) => new RegExp("\\b(" + m + (i === 4 ? "" : "|" + m.slice(0, 3) + (i === 8 ? "|sept" : "")) + ")\\b").test(ql));
     const SEAS = { winter: [11, 0, 1], spring: [2, 3, 4], summer: [5, 6, 7], autumn: [8, 9, 10], fall: [8, 9, 10] };
-    let season = Object.keys(SEAS).find(s => new RegExp("\\b" + s + "\\b").test(ql)); if (!season && mi >= 0) season = Object.keys(SEAS).find(s => SEAS[s].includes(mi));
+    const qlS = ql.replace(/hot[- ]springs?/g, " "); let season = Object.keys(SEAS).find(s => new RegExp("\\b" + s + "\\b").test(qlS));   /* audit 24 Dec: "hot spring day trip" answered with a cherry-blossom guide */ if (!season && mi >= 0) season = Object.keys(SEAS).find(s => SEAS[s].includes(mi));
     if (season === "fall") season = "autumn";
     if (mi >= 0 || season) {
       const words = [mi >= 0 ? MON[mi] : null, season, season === "autumn" ? "fall" : null, season === "spring" && (mi < 0 || mi === 3) ? "cherry blossom" : null].filter(Boolean);
@@ -857,6 +859,7 @@ function search() {
     const from = c.from; let cand = candBase();
     if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; cand = cand.filter(p => p.area === c.area || (sl && p.ll && km(p.ll, sl) <= 8)) }
     if (it.has("daytrip") && from) cand = cand.filter(p => p.ll && p.kind !== "station" && (p.tags.includes("daytrip") || isDay(p) || km(startLL(from), p.ll) > 12) && (timeFrom(p, from) ? timeFrom(p, from)[0] <= 150 : km(startLL(from), p.ll) <= 130));
+    if (condTags.length === 1 && condTags[0] === "food" && !c.area && !from && !it.has("daytrip") && /\b(ramen|sushi|curry|lamb|jingisukan|udon|soba|takoyaki|okonomiyaki|crab|seafood|sweets|coffee|cafe|breakfast|market|beer|sake|whisky|wine|cheese|chocolate)\b/.test(" " + q.toLowerCase() + " ")) { const hit = cand.filter(p => toks.some(t => [p.n, (p.al || []).join(" "), p.why, p.tags.join(" ")].join(" ").toLowerCase().includes(t))); if (hit.length) cand = hit }   /* audit 24 Dec: "ramen" listed a winery and a cheese factory */
     if (!condTags.length && !c.area && !from && !it.has("daytrip")) cand = cand.filter(p => isTopic(p) || sc([p.n, (p.al || []).join(" "), p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) > 0);
     const key = p => { let k = (RC.worth || []).includes(p.id) ? -25 : 0; if (condTags.includes("kids")) k += (p.ty === "family" ? -60 : 0) + (p.tags.includes("animals") || p.tags.includes("theme park") || p.tags.includes("snowplay") ? -30 : 0) + (p.av && p.av.kind === "event" ? 40 : 0) + (p.ty === "sight" ? 15 : 0); if (it.has("daytrip")) k += (p.tags.includes("daytrip") || isDay(p) ? -80 : 0) + (p.av && p.av.kind === "event" ? 30 : 0); if (condTags.includes("food")) k += p.ty === "food" ? 0 : 500; if (from) { const t = timeFrom(p, from); k += t ? t[0] : (p.ll ? 200 + km(startLL(from), p.ll) : 900) } else if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; k += sl && p.ll ? km(p.ll, sl) * 3 : 0 } else k += -sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n) - (isTopic(p) ? 14 : 0); return k + prefScore(p) + avOrder(p) * 3 };
     let pls = cand.sort((a, b) => key(a) - key(b)); let fx = [];
@@ -1389,6 +1392,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=40").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=41").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
