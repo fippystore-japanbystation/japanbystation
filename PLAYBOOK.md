@@ -2341,7 +2341,7 @@ STILL OPEN: S7, S16, S21, S26–S39, S41–S45, S53, S61 rotation, S63/S85, S71,
 ROTATION POINTER: next id = otaru-snow-light (Hokkaido index 1 of 167; 670 places in data.json order, Tokyo → Osaka → Hokkaido → Kyoto). Osaka is finished for this lap. 16 places were added to Tokyo and Osaka after the pointer had passed them (Nara 7, Kobe 7, small-worlds and one more Tokyo place; Hokkaido's 2 new ones, e.g. maruyama-zoo, come up in this lap): they are audited on the next lap; 4 of them were read in this run's walk-throughs (kobe-anpanman, kobe-suma-seaworld, kobe-harborland, small-worlds: order and links fine, S85–S89 apply).
 TOTALS SO FAR: audited 400 / 670 · passing all 9 checks 64 (runs 2–10; run 1's 40 need a re-score on the next lap) · with a booking box 329 of the 400 audited (Klook or a hotel line) · with enough info (check 1) 132 of 400.
 
-### 25 Dec 2026, 01:52–02:45 MYT — run 11 (LIVE_STATUS), walk-throughs + 40 pages + FIXES
+### 25 Dec 2026, 01:52–02:45 MYT — run 11 (LIVE, verified by curl after the deploy: app.js?v=53, data.json?v=43), walk-throughs + 40 pages + FIXES
 20-MINUTE RULE: last Discover commit was "Discover: 25 Dec +9 (7th run, Kyoto 7)" at 00:32, 80 min before this run; no newer Discover commit at the pull before the save. Fixes under Ling's standing rule of 7b.
 Live before: app.js?v=52, app.css?v=34, data.json?v=42. After: app.js?v=53, app.css?v=34 (unchanged), data.json?v=43. 679 places: Tokyo 218, Osaka 209, Hokkaido 168, Kyoto 84. GA/Clarity reached: 0 requests finished in all 5 visitors (1 aborted each; jbs_team set). No page errors, no horizontal scroll at 390 or 1440. Nothing blocks visitors; no message to Ling.
 VISITORS (live site):
