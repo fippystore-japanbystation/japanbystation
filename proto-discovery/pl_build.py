@@ -178,7 +178,7 @@ OVR = {"snow-festival": ("sapporo-snow-festival-2027", "h-odori", "h-plan"),
        # 23 Dec, seventh sprint run
        "susukino-food-night": ("sapporo-winter-evenings-to-book", "h-su", "-")}
 # Places whose best match is only a passing mention (exit guides, date tables): show the summary alone.
-SUM_ONLY = {"hep-five-wheel", "nunobiki-herb", "kobe-oji-zoo", "nara-national-museum", "hanayashiki", "nihon-minkaen", "raumen-museum", "nmwa", "hitsujigaoka", "prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
+SUM_ONLY = {"hikone-castle", "maiko-promenade", "den-den-town", "nakanoshima-museum", "oshino-hakkai", "sanrio-puroland", "fujiko-museum", "hakkeijima", "upopoy", "hep-five-wheel", "nunobiki-herb", "kobe-oji-zoo", "nara-national-museum", "hanayashiki", "nihon-minkaen", "raumen-museum", "nmwa", "hitsujigaoka", "prison-museum", "drift-ice-museum", "clock-tower", "t38", "tv-tower", "nakajima-park", "abeno-harukas", "tennoji-zoo",
             "sagiriyu", "umekita-lights", "red-brick-office", "omo5-otaru", "hotel-nord-otaru", "dormy-inn-otaru", "oyunuma", "imperial-new-year", "gozabune", "kobe-luminarie", "tempozan-wheel", "kids-plaza-osaka", "osaka-history-museum", "harry-potter-studio", "hokusai-museum", "shibamata", "moerenuma", "kobe-animal-kingdom", "engyoji", "osaka-science-museum", "daisen-kofun", "toyosu-market", "hamarikyu", "spa-laqua", "sunshine-aquarium", "kobe-port-tower", "kobe-lunar-new-year", "legoland-osaka", "namba-yasaka", "kappabashi", "cupnoodles-yokohama", "ashikaga-lights", "edo-tokyo-open-air", "chikaho"}  # 23 Dec: its guide section is a what-is-open table
 def build(p):
     if p["id"] in SUM_ONLY: return None
