@@ -1,0 +1,179 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kyoto-sagano-train-off-in-winter-book-30-days-ahead",
+ "format": "daytrip",
+ "must_book": true,
+ "keyword": "TOROKKO",
+ "guide": "sagano-romantic-train-tickets-arashiyama",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "opening_type": "a-payoff",
+ "hook_type": "payoff first: the train is off January and February, then what changes and how to book",
+ "opening_clip": "pexels:32220756 Togetsukyo Bridge over the river in Arashiyama (slow pan)",
+ "emph": [
+  "29 December",
+  "1 March",
+  "¥1,500",
+  "¥880",
+  "30 days",
+  "A or D"
+ ],
+ "pronounce": [
+  "Sagano",
+  "Arashiyama",
+  "Kameoka",
+  "Kyoto"
+ ],
+ "promise": "Facts from our guide sagano-romantic-train-tickets-arashiyama (checked 24 Dec 2026 on Sagano Scenic Railway, JR West press release 23 Oct 2026): old cars last run 29 Dec 2026, no trains 30 Dec–end Feb; new 4-car train from Mon 1 Mar 2027, glass panels/ceilings + semi-open deck; seated adult one way ¥1,500 (¥880 fare + ¥620 seat) vs ¥880 now; deck ride fare only; booking on sagano-kanko.co.jp from midnight Japan time 30 days before, QR ticket; A and D are window seats; free cancel until 23:59 the day before; one way to Kameoka, back by river boat (¥6,000) or JR. DM TOROKKO = guide + Klook Sagano Romantic Train line.",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto's Sagano train",
+   "stops in Jan and Feb"
+  ],
+  "short": "Sagano train|off Jan + Feb"
+ },
+ "cover": {
+  "title": "Kyoto's Sagano train is off in Jan and Feb|[New train from 1 March]",
+  "category": "KYOTO THIS WINTER",
+  "color": "mint",
+  "clip": "sg_bridge.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sg_bridge.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto's Sagano train stops all January and February.",
+     "Kyoto's Sagano train stops all January and February."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sg_boat.mp4",
+     0.0
+    ],
+    [
+     "sg_dock.mp4",
+     0.0
+    ],
+    [
+     "sg_weir.mp4",
+     0.0
+    ],
+    [
+     "sg_bamboo.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the old cars make their last run on 29 December.",
+     "One: the old cars make their last run on 29 December."
+    ],
+    [
+     "A new train starts on 1 March, with glass ceilings and an open-air deck.",
+     "A new train starts on 1 March, with glass ceilings and an open-air deck."
+    ],
+    [
+     "A seat then costs one thousand five hundred yen, up from eight hundred eighty.",
+     "A seat then costs ¥1,500, up from ¥880."
+    ],
+    [
+     "Here before March? Spend that time in the bamboo grove instead.",
+     "Here before March? Spend that time in the bamboo grove instead."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "New train from 1 March",
+    "small": "Seat ¥1,500 (was ¥880)"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sg_temple.mp4",
+     0.0
+    ],
+    [
+     "sg_boat2.mp4",
+     0.0
+    ],
+    [
+     "sg_bamboo2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book thirty days ahead, from midnight Japan time.",
+     "Two: book 30 days ahead, from midnight Japan time."
+    ],
+    [
+     "Pick seat A or D for the window, and cancel free until the day before.",
+     "Pick seat A or D for the window, and cancel free until the day before."
+    ],
+    [
+     "Ride one way to Kameoka, then come back by river boat or J R.",
+     "Ride one way to Kameoka, then come back by river boat or JR."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Book 30 days ahead",
+    "small": "Window seats: A or D"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sg_boats.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sagano train guide.",
+     "Comment DM for our full Sagano train guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto's Sagano train is off in January and February 🚃🍃\nKyoto this winter\n\n1️⃣ A new train from 1 March\nThe old Sagano Romantic Train cars make their last run on 29 December 2026; there are no trains until the end of February. On 1 March 2027 a new train starts, with glass ceilings and an open-air deck. A seated adult ride (one way) becomes ¥1,500 instead of ¥880. Visiting before March? Give Arashiyama's bamboo grove and temples the time instead.\n\n2️⃣ Book 30 days ahead\nSeats open on the railway's own website at midnight Japan time, 30 days before the ride; you get a QR ticket. Seats A and D are the window seats, and you can cancel free until the day before. Ride one way to Kameoka, then come back by river boat or JR.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Sagano train guide.\n\n🎥 Video clips: Pexels.\n\n#Kyoto #Arashiyama #KyotoTravel #JapanTravel #JapanWinter",
+ "clip_sources": {
+  "sg_bridge": "pexels 32220756",
+  "sg_boat": "pexels 5854718",
+  "sg_dock": "pexels 19323473",
+  "sg_weir": "pexels 17982744",
+  "sg_bamboo": "pexels 35669448",
+  "sg_temple": "pexels 17433359 (5–14 s)",
+  "sg_boat2": "pexels 5854717 (2–12 s)",
+  "sg_bamboo2": "pexels 36013477",
+  "sg_boats": "pexels 5854714"
+ }
+}

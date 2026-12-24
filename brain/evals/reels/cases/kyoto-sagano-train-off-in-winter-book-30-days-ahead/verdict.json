@@ -1,0 +1,20 @@
+{
+ "slug": "kyoto-sagano-train-off-in-winter-book-30-days-ahead",
+ "spec": "reel/specs/kyoto-sagano-train-off-in-winter-book-30-days-ahead.json",
+ "video": "reel/out/kyoto-sagano-train-off-in-winter-book-30-days-ahead.mp4",
+ "why_in_set": "must-book run 25 Dec ~11:00 MYT: Sagano Romantic Train off 30 Dec–28 Feb, new train 1 Mar 2027 seat ¥1,500 (was ¥880), book 30 days ahead from midnight JST, seats A/D, free cancel to the day before",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Arashiyama river, Togetsukyo, Hozugawa-type roofed boats, bamboo path, Kyoto temple; no train shown and no clip labelled as the train"
+  },
+  "J2 facts from sources checked": {
+   "pass": true,
+   "why": "our guide checked 24 Dec 2026 on Sagano Scenic Railway + JR West press release 23 Oct 2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "boatmen far away; temple crowd mid-distance"
+  }
+ }
+}

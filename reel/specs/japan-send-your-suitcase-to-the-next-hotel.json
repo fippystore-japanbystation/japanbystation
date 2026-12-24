@@ -1,0 +1,188 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-send-your-suitcase-to-the-next-hotel",
+ "format": "viral",
+ "viral": true,
+ "test": "direct",
+ "keyword": "TAKKYUBIN",
+ "guide": "japan-luggage-forwarding-send-your-suitcase-hotel-to-hotel",
+ "music": "m_tokyostroll.mp3",
+ "series": "Japan trip basics",
+ "opening_type": "b-number",
+ "hook_type": "payoff first: changing cities → send the suitcase ahead, the price in point 1",
+ "opening_clip": "pexels:37738769 bullet train sliding into a sunny platform toward the camera (moving)",
+ "emph": [
+  "¥2,630",
+  "¥3,170",
+  "next day",
+  "two days",
+  "front desk"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Osaka",
+  "takkyubin"
+ ],
+ "promise": "Facts from our guide japan-luggage-forwarding-send-your-suitcase-hotel-to-hotel (checked 25 Dec 2026 on Yamato Transport rate table, airport TA-Q-BIN pages): Size 160 (≤25 kg) Tokyo region ↔ Kyoto/Osaka region ¥2,630, next day; hotel front desk is the easiest drop-off, ask the cut-off the evening before (hotels set their own); to the airport: drop off 2 days before departure, collect at the counter in the terminal; Tokyo region → Narita/Haneda Size 160 ¥3,170 incl. ¥660 airport fee; passports, cash, cards can't be sent. Guide also notes Yamato's visitor page example ¥3,160 → caption says budget ¥2,600–3,200.",
+ "hook": {
+  "tag": "JAPAN TRIP BASICS",
+  "lines": [
+   "Changing cities in Japan?",
+   "Send your suitcase ahead"
+  ],
+  "short": "Changing cities?|Send the suitcase"
+ },
+ "cover": {
+  "title": "Changing cities in Japan?|[Send your suitcase ahead]",
+  "category": "JAPAN TRIP BASICS",
+  "color": "sun",
+  "clip": "lg_arrive.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "lg_arrive.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Changing cities in Japan? Send your suitcase ahead.",
+     "Changing cities in Japan? Send your suitcase ahead."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "lg_inn.mp4",
+     0.0
+    ],
+    [
+     "lg_gates.mp4",
+     0.0
+    ],
+    [
+     "lg_shinkansen.mp4",
+     0.0
+    ],
+    [
+     "lg_noren.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: hand it to your hotel's front desk.",
+     "One: hand it to your hotel's front desk."
+    ],
+    [
+     "A big case, up to twenty-five kilos, is about two thousand six hundred thirty yen from Tokyo to Kyoto or Osaka.",
+     "A big case, up to 25 kg, is about ¥2,630 from Tokyo to Kyoto or Osaka."
+    ],
+    [
+     "It's waiting at your next hotel the next day.",
+     "It's waiting at your next hotel the next day."
+    ],
+    [
+     "Ask the desk for their cut-off time the evening before.",
+     "Ask the desk for their cut-off time the evening before."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Hotel to hotel, next day",
+    "small": "Tokyo to Kyoto/Osaka · about ¥2,630"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "lg_jal2.mp4",
+     0.0
+    ],
+    [
+     "lg_haneda.mp4",
+     0.0
+    ],
+    [
+     "lg_tokyostn.mp4",
+     0.0
+    ],
+    [
+     "lg_konbini.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: flying home? Send it two days before.",
+     "Two: flying home? Send it two days before."
+    ],
+    [
+     "You pick it up at the counter in the terminal, about three thousand one hundred seventy yen from Tokyo.",
+     "You pick it up at the counter in the terminal, about ¥3,170 from Tokyo."
+    ],
+    [
+     "Keep your passport, cash and medicine in a day bag.",
+     "Keep your passport, cash and medicine in a day bag."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "To the airport: 2 days early",
+    "small": "Collect it at the terminal counter"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "lg_jal.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full luggage guide.",
+     "Comment DM for our full luggage guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Changing cities in Japan? Send your suitcase ahead 🧳🚄\nJapan trip basics\n\n1️⃣ Hotel to hotel, next day\nHand your suitcase to the hotel front desk and travel with a day bag. Japan's luggage delivery (takkyubin) charges about ¥2,630 for a big case (three sides up to 160 cm, up to 25 kg) from Tokyo to Kyoto or Osaka, and it's at your next hotel the next day. Budget ¥2,600–3,200 and ask the price at the desk. Hotels set their own cut-off, so ask the evening before.\n\n2️⃣ Flying home? Send it two days early\nDrop it off two days before your flight and collect it at the delivery counter in the terminal: about ¥3,170 from Tokyo to Narita or Haneda. Passports, cash and cards can't be sent, so keep them in your day bag.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full luggage guide.\n\n🎥 Video clips: Pexels.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Shinkansen #TravelHacks",
+ "clip_sources": {
+  "lg_inn": "pexels 40710962",
+  "lg_shinkansen": "pexels 41365481",
+  "lg_noren": "pexels 36672923",
+  "lg_haneda": "pexels 34532692",
+  "lg_tokyostn": "pexels 31120147",
+  "lg_jal": "pexels 32604106",
+  "lg_arrive": "pexels 37738769",
+  "lg_gates": "pexels 41206980",
+  "lg_jal2": "pexels 32487700",
+  "lg_konbini": "pexels 37376123"
+ },
+ "direct": "price-now"
+}

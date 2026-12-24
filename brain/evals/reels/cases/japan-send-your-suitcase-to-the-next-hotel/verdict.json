@@ -1,0 +1,20 @@
+{
+ "slug": "japan-send-your-suitcase-to-the-next-hotel",
+ "spec": "reel/specs/japan-send-your-suitcase-to-the-next-hotel.json",
+ "video": "reel/out/japan-send-your-suitcase-to-the-next-hotel.mp4",
+ "why_in_set": "viral run 25 Dec ~11:00 MYT: luggage forwarding hotel to hotel (¥2,630 Size 160 Tokyo↔Kyoto/Osaka next day; airport 2 days before, ¥3,170 Tokyo region→Narita/Haneda)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "bullet train arriving, Japanese building entrance, Tokyo station gates, shinkansen at Kyoto, noren, JAL/ANA jets, Tokyo Station dome, 7-Eleven at sunset; no non-Japan clips (Leipzig/Poznań/Chattanooga clips removed)"
+  },
+  "J2 facts from sources checked": {
+   "pass": true,
+   "why": "our guide checked 25 Dec 2026 on Yamato rate table + airport TA-Q-BIN pages"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "commuters mid-distance only; a Kamakura stairs clip with a possible student replaced"
+  }
+ }
+}
