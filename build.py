@@ -1797,6 +1797,9 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
  "nikko-and-lake-chuzenji-in-one-day.html":("a Nikko day tour from Tokyo","https://klook.tpx.lu/BeAf8nug"),   # 25 Dec Reels producer: CHUZENJI Reel (nikko winter) = klook/nikko
+ "kobe-port-tower-tickets-is-it-worth-going-up.html":("a Kobe Port Tower ticket","https://klook.tpx.lu/p8hk2Xsh"),   # 25 Dec guides sprint run 8: PORTTOWER = klook/kobe-port-tower
+ "kobe-animal-kingdom-tickets-how-to-get-there-is-it-worth-the-trip.html":("a Kobe Animal Kingdom ticket","https://klook.tpx.lu/zWPySW9x"),   # 25 Dec guides sprint run 8: KINGDOM = klook/kobe-animal-kingdom
+ "osaka-river-cruises-which-one-tombori-aqua-liner-or-castle-boat.html":("the Osaka Amazing Pass","https://klook.tpx.lu/5HaFwUOW"),   # 25 Dec guides sprint run 8: TOMBORI = klook/osaka-amazing-pass (pass covers the three boats)
  "nagoya-first-trip-how-many-days-how-to-get-there.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),   # 25 Dec guides sprint run 7: NAGOYAFIRST = klook/tokyo-to-kyoto-osaka-shinkansen
  "tokyo-bay-yakatabune-dinner-cruise-is-it-worth-it-how-to-book.html":("a yakatabune dinner cruise on Tokyo Bay","https://klook.tpx.lu/0se9TE2d"),   # 25 Dec guides sprint run 7: YAKATABUNE = klook/yakatabune
  "tempozan-ferris-wheel-and-santa-maria-cruise-osaka-are-they-worth-it.html":("a Tempozan Ferris Wheel ticket","https://klook.tpx.lu/0OS4VHSL"),   # 25 Dec guides sprint run 7: TEMPOZAN = klook/tempozan-wheel
