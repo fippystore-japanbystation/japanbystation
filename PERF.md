@@ -1171,3 +1171,11 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - #7 ramen ticket machine (+ spare "free water, self-service") → ramen-shop-japan-dont-sit-down-first (24 Dec)
 - #28 pay in yen + #43 bring some cash (not animated, viral) → card-in-japan-choose-yen-carry-cash (24 Dec)
 - #14 passport + #24 found a wallet (not animated, footage + stamps) → japan-passport-and-lost-wallet-2-rules (24 Dec)
+
+## DISCOVER 7-DAY ANALYSIS + SITE FUNNEL, GA4 18–24 Dec (main chat, read 24 Dec 20:20 MYT; 23 Dec is polluted by our own checks, 24 Dec is a part day)
+- Site: 379 sessions, 362 users, 568 views (1.5 views/session), engagement rate 65%, 17 s; baseline 10–16 Dec: 432 sessions, 549 views. Channels: Organic Social 183 (15 s, 6 key events), Direct 154 (11 s), AI Assistant 22 (29 s, 4 key events), Referral 10, Unassigned 10, Organic Search 4.
+- Events: affiliate_click 12 (12 users) · ig_dm_landing 16 (15 users) · next_step_click 88 (21 users) · discover_view 140 from only 12 users · discover_region 13 (4 users) · discover_search 10 (1 user) · discover_save 1 · discover_guide_click 7 · discover_deep_guide 2 · guide_to_discover 2 · shop_entry 2, shop_cta_click 2, shop_free_download 2 · dv2_* events are our own V2 tests.
+- Pages: /discover/ 108 views by 14 users (7.7 views each, 1 m 13 s) — a few heavy users, mostly us; / 27; /links 20 views, 5 key events (the best page for affiliate clicks); osaka-winter-lights 18; shopping-guide/branded-luxury 17 (0 key events); how-many-days-in-tokyo-winter 9 (42 s); jozankei bus 8 (2 key events).
+- DM funnel: ~76 auto DMs were sent 18–22 Dec (while links still carried utm) and ig_dm_landing counted ≤ 16 → roughly 1 in 5 DMs ends in a visit. Since 23 Dec links have no utm, so ig_dm_landing undercounts; landings must be read from instagram.com / l.instagram.com referral sessions from now on.
+- Not read: campaign split dm_guide / dm_guide_disc / dm_disc (sends were 97 / 13 / 1: too few Discover sends to judge anyway), search terms, per-place views (need Explore).
+CONCLUSION: Discover has almost no real visitors yet (≈ 10 users in 7 days besides us), so the DM test cannot be judged; DMs to Discover place pages (124 keywords since 24 Dec) is now the test. The weak step of the funnel is DM → visit (~20%) and visit → affiliate click (12 clicks / 379 sessions = 3.2 per 100).
