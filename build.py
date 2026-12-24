@@ -1801,6 +1801,10 @@ DMBOOK={
  "kyoto-kimono-rental-where-to-rent-what-it-costs.html":("a Kyoto kimono rental","https://klook.tpx.lu/ehHgahS6"),   # 24 Dec guides sprint run 2: KIMONO = klook/kimono-kyoto
  "narita-or-haneda-limousine-bus-or-train-to-your-hotel.html":("the airport limousine bus from Narita","https://klook.tpx.lu/Tr8byokJ"),   # 24 Dec guides sprint run 2: AIRPORTBUS = klook/narita-limousine-bus
  "osaka-observation-decks-harukas-300-umeda-sky-or-sakishima.html":("the Umeda Sky observatory ticket","https://klook.tpx.lu/MO1IcfRw"),   # 24 Dec guides sprint run 2: OSAKAVIEW = klook/umeda-sky-building-from-osaka-station
+ "sumida-aquarium-or-sunshine-aquarium-which-one-to-pick.html":("Sumida Aquarium tickets","https://klook.tpx.lu/QHE5XOPq"),   # 24 Dec guides sprint run 3: SUMIDA = klook/sumida-aquarium
+ "enoshima-kamakura-freepass-worth-it-from-shinjuku.html":("the Enoshima-Kamakura Freepass","https://klook.tpx.lu/Nz6hTdVc"),   # 24 Dec guides sprint run 3: ENODEN = klook/enoshima-kamakura-pass
+ "harry-potter-studio-tour-tokyo-tickets-how-to-book.html":("Harry Potter Studio Tour Tokyo tickets","https://klook.tpx.lu/cfSjbTB1"),   # 24 Dec guides sprint run 3: POTTER = klook/harry-potter-studio-tour
+ "hozugawa-river-boat-ride-kameoka-to-arashiyama.html":("the Hozugawa river boat ride","https://klook.tpx.lu/dxGpTtAq"),   # 24 Dec guides sprint run 3: HOZUGAWA = klook/hozugawa-boat
  "kaiyukan-tickets-best-time-to-visit.html":("Kaiyukan tickets","https://klook.tpx.lu/oftdoOnC"),   # 24 Dec guides sprint: WHALESHARK = klook/kaiyukan
  "kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),   # 24 Dec guides sprint: KYOTOFIRST = klook/tokyo-to-kyoto-osaka-shinkansen
  "tokyo-night-walks.html":("the Tokyo Subway Ticket","https://klook.tpx.lu/rGXFlBSM"),   # 22 Dec self-review #14 NIGHTWALKS (Tokyo packed-vs-worth-it Reel), same link as SUICA
