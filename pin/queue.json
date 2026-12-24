@@ -2936,7 +2936,10 @@
    "https://japanbystation.com/pinimg/car/winter-clothes/4.jpg?v=1",
    "https://japanbystation.com/pinimg/car/winter-clothes/5.jpg?v=1"
   ],
-  "note": "24 Dec 19:17 run; new gen.py set (numbers from free_guide_50)"
+  "note": "24 Dec 19:17 run; new gen.py set (numbers from free_guide_50)",
+  "posted": true,
+  "pin_id": "724516658861483236",
+  "posted_at": "2026-12-24 19:5x"
  },
  {
   "id": "car-ginza-food-halls",
@@ -2953,7 +2956,10 @@
    "https://japanbystation.com/pinimg/car/ginza-food-halls/2.jpg?v=1",
    "https://japanbystation.com/pinimg/car/ginza-food-halls/3.jpg?v=1"
   ],
-  "note": "24 Dec 19:17 run; photos from the guide (Commons); roof garden photo skipped (429)"
+  "note": "24 Dec 19:17 run; photos from the guide (Commons); roof garden photo skipped (429)",
+  "posted": true,
+  "pin_id": "724516658861483241",
+  "posted_at": "2026-12-24 19:5x"
  },
  {
   "id": "car-otaru-winter",
@@ -2970,6 +2976,9 @@
    "https://japanbystation.com/pinimg/car/otaru-winter/3.jpg?v=1",
    "https://japanbystation.com/pinimg/car/otaru-winter/4.jpg?v=1"
   ],
-  "note": "24 Dec 19:17 run; photos from the guide (Commons)"
+  "note": "24 Dec 19:17 run; photos from the guide (Commons)",
+  "posted": true,
+  "pin_id": "724516658861483250",
+  "posted_at": "2026-12-24 19:5x"
  }
 ]
