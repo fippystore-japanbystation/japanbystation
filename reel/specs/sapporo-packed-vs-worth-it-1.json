@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-packed-vs-worth-it-1",
+ "format": "vs",
+ "test": "vs",
+ "viral": true,
+ "keyword": "SAPPOROHALFDAY",
+ "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+ "music": "m_petals.mp3",
+ "series": "Sapporo this winter",
+ "angle": "sights",
+ "opening_type": "f-packed-worth-it",
+ "hook_type": "PACKED / WORTH IT (wording P), Sapporo edition (nightly review 24 Dec #1, Ling 09:38 decision 4), 2 pairs",
+ "opening_clip": "pexels:36326784 Odori Park + snowy Sapporo at dusk from above (moving, vertical)",
+ "emph": [
+  "¥1,200",
+  "90",
+  "¥1,000",
+  "307",
+  "20",
+  "5",
+  "2025",
+  "¥300",
+  "9"
+ ],
+ "pronounce": [
+  "Okurayama"
+ ],
+ "promise": "vs Reel (PACKED / WORTH IT), Sapporo sights. Checked this run (24 Dec): Sapporo TV Tower deck ~90 m up (sapporo.travel spot page), adult ¥1,200 (japantowers.jp Sapporo TV Tower page). Okurayama: lift round trip ¥1,000 adult (okurayama-jump.jp Hours & Prices), winter 9:00-17:00, lift stops in bad weather and on competition/practice days; viewpoint 307 m and the jump-day list 8-9, 16-17, 20-24, 29-30 Jan, 10-11 Feb (our guide sapporo-half-day-winter-ski-jump-sleigh-skiing, checked 17 Dec); closed 31 Dec-3 Jan; Kuramaru bus 15 min ¥240 from Maruyama Koen. Clock Tower: ¥350, 8:45-17:10, last entry 17:00, typical visit about 20 min, closed 1-3 Jan (japan-guide e5302). Former Hokkaido Government Office (Red Brick Office): reopened 25 Jul 2025 after renovation, ¥300 general, 8:45-21:00, closed 29 Dec-3 Jan and 16 Nov (sapporo.travel news akarengagovernment-renewal). DM SAPPOROHALFDAY = full guide: ski jump details + museum simulators, Historical Village horse sleigh ¥250, Nakajima Park cross-country skiing ¥1,500, New Year closures, two half-day plans = more than the Reel.",
+ "hook": {
+  "tag": "SAPPORO EDITION",
+  "lines": [
+   "Packed vs worth it:",
+   "Sapporo edition"
+  ],
+  "short": "Packed vs worth it:|Sapporo edition"
+ },
+ "cover": {
+  "title": "Packed vs worth it|[Sapporo edition]",
+  "category": "SAPPORO THIS WINTER",
+  "color": "sky",
+  "clip": "sv_36326784.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_36326784.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Packed versus worth it: Sapporo edition.",
+     "Packed vs worth it: Sapporo edition."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sv_36053234.jpg",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "TV Tower deck: ¥1,200"
+     }
+    ],
+    [
+     "sv_31415757.jpg",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "90 m up"
+     }
+    ],
+    [
+     "sv_31028875.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Okurayama lift: ¥1,000"
+     }
+    ],
+    [
+     "sv_31150437.mp4",
+     0.3,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Wind stops the lift"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the TV Tower deck. Twelve hundred yen, ninety metres up.",
+     "One: the TV Tower deck? ¥1,200, 90 m up."
+    ],
+    [
+     "Ride the Okurayama ski jump lift instead. A thousand yen, three hundred and seven metres.",
+     "Okurayama ski jump lift instead: ¥1,000, 307 m."
+    ],
+    [
+     "You look down the Olympic jump. Wind stops it, so check that morning.",
+     "You look down the Olympic jump. Wind stops it: check that morning."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Okurayama, not the TV Tower",
+    "small": "Lift ¥1,000 · 307 m · 15 min bus"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sv_12884931.jpg",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Clock Tower: last entry 5 pm"
+     }
+    ],
+    [
+     "sv_31150436.mp4",
+     0.2,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Red Brick Office: ¥300"
+     }
+    ],
+    [
+     "sv_31150391.mp4",
+     0.2,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Open until 9 pm"
+     }
+    ],
+    [
+     "sv_31150440.mp4",
+     0.3,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Closed 29 Dec–3 Jan"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the Clock Tower. A twenty-minute look, last entry at five.",
+     "Two: the Clock Tower? A 20-min look, last entry 5 pm."
+    ],
+    [
+     "Walk to the Red Brick Office instead. It reopened in 2025.",
+     "Red Brick Office instead: reopened in 2025."
+    ],
+    [
+     "Three hundred yen, open until nine p.m. Closed December twenty-ninth to January third.",
+     "¥300, open until 9 pm. Closed 29 Dec to 3 Jan."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Red Brick Office, not the Clock Tower",
+    "small": "¥300 · until 9 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_31150442.mp4",
+     0.5
+    ],
+    [
+     "sv_31150441.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for all three half days.",
+     "Send this to your travel mate. Comment DM for all 3 half days."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: Sapporo edition ❄️👎👍\nSapporo this winter\n\n1️⃣ The TV Tower deck → the Okurayama ski jump lift\nThe TV Tower deck is about 90 m up and costs ¥1,200. The chairlift beside the 1972 Olympic ski jump is ¥1,000 return and takes you to a viewpoint at 307 m, looking down the jump with the whole city behind it. Subway to Maruyama Koen, then a 15-minute bus (¥240). The lift stops in strong wind and on jump days, so check its status the same morning. Closed 31 Dec–3 Jan.\n\n2️⃣ The Clock Tower → the Red Brick Office\nThe Clock Tower is ¥350 and most people are in and out in about 20 minutes (last entry 17:00). The old Hokkaido Government Office, the red-brick one, reopened in July 2025 after its renovation: ¥300, open 8:45–21:00, closed 29 Dec–3 Jan.\n\nThe famous ones are still worth a photo — just don't build your day around them.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 3 Sapporo half days, with buses and prices.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Sapporo #Hokkaido #SapporoTravel #JapanWinter #JapanTravel"
+}

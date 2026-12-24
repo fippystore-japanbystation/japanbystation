@@ -1,0 +1,167 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "asakusa-skip-nakamise-shop-kappabashi",
+ "format": "shopping",
+ "angle": "shopping-street",
+ "keyword": "SHOPPING",
+ "guide": "shopping-guide/branded-luxury",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping streets",
+ "opening_type": "a-skip-go",
+ "hook_type": "SKIP X, WALK 10 MIN (instead pattern, one street)",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "pexels:34183479 crowded Nakamise street toward Senso-ji's gate (moving)",
+ "emph": [
+  "10",
+  "160",
+  "Monday",
+  "Saturday",
+  "Sundays",
+  "10",
+  "5",
+  "5"
+ ],
+ "pronounce": [
+  "Asakusa",
+  "Nakamise",
+  "Kappabashi",
+  "Senso-ji",
+  "Tawaramachi"
+ ],
+ "promise": "Shopping Reel, Kappabashi Dougu Street. Checked this run (24 Dec): about 160 shops on the main road and side streets; knives, lacquerware, tableware, kitchen tools, plastic food samples; popular small gifts: sushi magnets, noren curtains, ceramic cups, chopstick rests; Tawaramachi Station (Ginza Line) about 5 min on foot; hours about 10:00-17:00 (GO TOKYO spot 59). Many shops closed on Sundays and public holidays; most open at least 10:00-17:00; about 10 min walk from Senso-ji (japan-guide e3020). No brand or product names, no prices.",
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "Asakusa shopping?",
+   "Skip Nakamise, walk 10 min"
+  ],
+  "short": "Skip Nakamise?|Walk 10 min"
+ },
+ "cover": {
+  "title": "Asakusa shopping?|[Skip Nakamise, walk 10 min]",
+  "category": "TOKYO SHOPPING",
+  "color": "coral",
+  "clip": "ka_34183479.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ka_34183479.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Asakusa shopping? Skip Nakamise. Walk ten minutes.",
+     "Asakusa shopping? Skip Nakamise. Walk 10 min."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ka_31387510.mp4",
+     0.5
+    ],
+    [
+     "ka_31367448.jpg"
+    ],
+    [
+     "ka_34183480.mp4",
+     1.0
+    ],
+    [
+     "ka_36672923.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Kappabashi is Tokyo's kitchen street, about a hundred and sixty shops.",
+     "Kappabashi: Tokyo's kitchen street, ~160 shops."
+    ],
+    [
+     "Restaurants buy their knives, bowls and the plastic food you see in windows here.",
+     "Restaurants buy knives, bowls and the plastic food from windows here."
+    ],
+    [
+     "Small gifts too: chopstick rests, sushi magnets and noren curtains.",
+     "Small gifts too: chopstick rests, sushi magnets, noren curtains."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Kappabashi kitchen street",
+    "small": "~160 shops · 10 min from Senso-ji"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ka_34183487.mp4",
+     4.0
+    ],
+    [
+     "ka_37605915.mp4",
+     4.2
+    ],
+    [
+     "ka_30423148.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Go Monday to Saturday. Many shops close on Sundays and holidays.",
+     "Go Monday to Saturday. Many shops close Sundays + holidays."
+    ],
+    [
+     "Most open ten to five, so shop first and see Senso-ji after dark.",
+     "Most open 10 to 5: shop first, Senso-ji after dark."
+    ],
+    [
+     "It's five minutes from Tawaramachi on the Ginza Line.",
+     "5 min from Tawaramachi, Ginza Line."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Go Monday to Saturday",
+    "small": "10:00–17:00 · Tawaramachi 5 min"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ka_34183483.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Asakusa shopping? Skip Nakamise, walk 10 min 🔪🍜\nTokyo shopping streets\n\n1️⃣ Kappabashi, Tokyo's kitchen street\nAbout 160 shops on the main road and side streets, about 10 minutes on foot from Senso-ji. It's where restaurants buy knives, bowls, lacquerware and the plastic food samples you see in windows. Small gifts too: chopstick rests, sushi magnets, ceramic cups and noren curtains.\n\n2️⃣ Go Monday to Saturday\nMany shops close on Sundays and public holidays, and most are open about 10:00–17:00. Shop first, then see Senso-ji lit up after dark. Nearest station: Tawaramachi on the Ginza Line, about 5 minutes on foot.\n\nNakamise is still worth walking once — just not for your shopping.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Tokyo #Asakusa #Kappabashi #TokyoShopping #JapanTravel"
+}

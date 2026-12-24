@@ -1,0 +1,20 @@
+{
+ "slug": "asakusa-skip-nakamise-shop-kappabashi",
+ "spec": "reel/specs/asakusa-skip-nakamise-shop-kappabashi.json",
+ "video": "reel/out/asakusa-skip-nakamise-shop-kappabashi.mp4",
+ "why_in_set": "shopping Reel (angle shopping-street), 24 Dec ~12:00 MYT: skip Nakamise, Kappabashi kitchen street ~160 shops, 10 min from Senso-ji; Mon–Sat, many shops shut Sundays/holidays, 10–17, Tawaramachi 5 min; SHOPPING ending",
+ "judge": {
+  "J1 visuals match each sentence (Nakamise, plastic food, souvenir/kitchen goods shops, noren, Asakusa streets, Senso-ji at night)": {
+   "pass": true,
+   "why": "all Asakusa/Japan Pexels; no Kappabashi footage exists on Pexels, so shop shots carry no place label"
+  },
+  "J2 facts from sources checked this run (GO TOKYO spot 59, japan-guide e3020)": {
+   "pass": true,
+   "why": "160 shops, goods, Tawaramachi 5 min, 10:00-17:00, Sundays/holidays, 10 min from Senso-ji"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street crowds at mid distance; the 37605915 passer-by skipped by starting at 4.2 s"
+  }
+ }
+}

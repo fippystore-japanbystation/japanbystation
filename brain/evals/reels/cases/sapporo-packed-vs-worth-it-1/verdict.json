@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-packed-vs-worth-it-1",
+ "spec": "reel/specs/sapporo-packed-vs-worth-it-1.json",
+ "video": "reel/out/sapporo-packed-vs-worth-it-1.mp4",
+ "why_in_set": "vs #10 wording P (Packed vs worth it), Sapporo edition, 24 Dec ~11:30 MYT: TV Tower deck ¥1,200/90 m → Okurayama lift ¥1,000/307 m; Clock Tower ¥350/20 min → Red Brick Office ¥300 to 21:00 (reopened Jul 2025)",
+ "judge": {
+  "J1 visuals match each sentence (Odori from above, TV Tower x2, Okurayama jump, snowfall, Clock Tower, Red Brick Office x2, Sapporo snowy streets)": {
+   "pass": true,
+   "why": "all Sapporo Pexels footage named as Sapporo; Clock Tower photo is summer (only shot not in snow); street shots carry fact tags, not place labels"
+  },
+  "J2 facts from sources checked this run (sapporo.travel, japantowers.jp, okurayama-jump.jp, japan-guide e5302, sapporo.travel Red Brick news + our guide 17 Dec)": {
+   "pass": true,
+   "why": "prices, heights, hours, closures as in spec promise"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street shots only, no faces"
+  }
+ }
+}
