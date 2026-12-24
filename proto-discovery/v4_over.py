@@ -1,5 +1,10 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "nankinmachi": "Snack on Pork Buns Under the Red Gates of Kobe's Chinatown", "ikuta-shrine": "Float a Fortune on the Pond at the Shrine That Named Kobe",
+ "maya-kikuseidai": "Ride Up Mount Maya for Kobe's Million-Dollar Night View", "kobe-harborland": "Walk Kobe's Harbour at Night Under the Lit Ferris Wheel",
+ "kobe-anpanman": "Meet Anpanman and His Friends at Kobe's Children's Museum", "kobe-suma-seaworld": "Watch Orcas Perform by the Sea at Kobe Suma Sea World",
+ "kobe-earthquake-museum": "Learn How Kobe Rebuilt After the 1995 Earthquake", "small-worlds": "Peer Into Tiny Moving Cities at Tokyo's Giant Miniature Museum",
+ "maruyama-zoo": "See Polar Bears and Snow Leopards Play in Sapporo's Snow",
  "abashiri-aurora": "Sail Through Drift Ice", "jigokudani": "Walk Through a Steaming Volcanic Valley", "otaru-snow-light": "Walk a Canal Lit by Candles",
  "blue-pond": "See a Blue Pond Lit Up in the Snow", "tomamu-ice": "Drink at an Ice Bar in an Ice Village", "snowmobile-land": "Ride a Snowmobile Near Sapporo",
  "shikotsu-ice": "Walk Among Lake-Water Ice Sculptures", "nikka-yoichi": "Tour a Whisky Distillery, Then Taste", "sounkyo-ice": "See Ice Towers in an Onsen Village",
@@ -118,6 +123,13 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "nankinmachi": dict(walk="About 5 min on foot from JR/Hanshin Motomachi"),
+ "ikuta-shrine": dict(walk="About 10 min on foot from JR Sannomiya or Hankyu/Hanshin Kobe-sannomiya"),
+ "kobe-harborland": dict(walk="About 10 min on foot from JR Kobe or Harborland Station"),
+ "kobe-anpanman": dict(walk="About 8 min on foot from JR Kobe or Harborland Station"),
+ "kobe-suma-seaworld": dict(walk="About 5 min on foot from JR Sumakaihinkoen"),
+ "small-worlds": dict(walk="3 min on foot from Ariake-tennis-no-mori (Yurikamome)"),
+ "maruyama-zoo": dict(walk="About 15 min on foot from Maruyama-koen Station"),
  "minoh-falls": dict(t=26, tt="Hankyu to Minoh ~26 min", walk="40–50 min uphill (2.7 km path)"),
  "cup-noodles": dict(t=20, tt="Hankyu express to Ikeda ~20 min", walk="about 5 min"),
  "abashiri-aurora": dict(v="Cruise about 1 h · overnight trip"),

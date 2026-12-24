@@ -170,10 +170,13 @@
   "TSUKIJI": {
    "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
    "title": "Tokyo Markets: Tsukiji Shuts Most Wednesdays and Sundays, Ameyoko Never Does. Which Street When",
-   "status": "keep_guide",
-   "ready": false,
-   "why": "guide compares four markets (Tsukiji, Ameyoko, Togoshi, Sunamachi)",
-   "reviewed": true
+   "status": "place",
+   "place": "tsukiji",
+   "url": "https://japanbystation.com/discover/#/place/tsukiji",
+   "place_name": "Tsukiji Outer Market",
+   "reviewed": true,
+   "note": "main chat 24 Dec 21:35: the Tsukiji Outer Market page carries the guide's own Tsukiji section (right days: closed Sundays, holidays, most Wednesdays; right hours: 9:00-13:00); Discover run 24 Dec 22:20 read the page",
+   "ready": true
   },
   "ABASHIRI": {
    "guide": "abashiri-drift-ice-cruise-aurora",

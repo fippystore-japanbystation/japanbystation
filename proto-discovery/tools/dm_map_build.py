@@ -29,7 +29,7 @@ HAND = {
  "HOKKAIDODAYS": (None, "itinerary choice"),
  "SUICA": (None, "transport / pass guide"),
  "NAMBA": (None, "area list"),
- "TSUKIJI": (None, "guide compares four markets (Tsukiji, Ameyoko, Togoshi, Sunamachi)"),
+ "TSUKIJI": ("tsukiji", "main chat 24 Dec 21:35: the Tsukiji Outer Market page carries the guide's own Tsukiji section (right days: closed Sundays, holidays, most Wednesdays; right hours: 9:00-13:00); Discover run 24 Dec 22:20 read the page"),
  "BEER": ("AUTO", ""), "USJ": ("AUTO", ""), "ASAHIYAMA": ("AUTO", ""),
  # run 2 (24 Dec 01:00): hand review of the automatic matches, by reading each guide's title/promise against the place page
  "ONSEN": (None, "guide compares which Hakone booking really gets a private bath; hakone-yuryo is one of the options"),
@@ -75,6 +75,12 @@ for kw, v in KW.items():
     g = D["guides"].get(slug, {}); e = {"guide": slug, "title": title}
     hand = HAND.get(kw)
     if hand and hand[0] is None: e.update(status="keep_guide", ready=False, why=hand[1], reviewed=True); out[kw] = e; continue
+    if hand and hand[0] not in (None, "AUTO") and hand[0] in PL:   # explicit place chosen by hand (24 Dec evening review)
+        pick = PL[hand[0]]; fails = ST.get(pick["id"], {}).get("fail", "?"); fed = slug in plg.get(pick["id"], set())
+        e.update(status="place", place=pick["id"], url="https://japanbystation.com/discover/#/place/" + pick["id"], place_name=pick["n"], reviewed=True, note=hand[1])
+        if not fails and fed: e.update(ready=True)
+        else: e.update(ready=False, why=("page fails " + ",".join(fails) if fails else "") + ("" if fed else " the page's guide text is not taken from this guide"))
+        out[kw] = e; continue
     cands = [p for p in byg.get(slug, [])]
     named = [p for p in cands if any((" " + norm(a) + " ") in nt for a in [p["n"]] + (p.get("al") or []) if len(norm(a)) > 3)]
     pick = None
