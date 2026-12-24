@@ -87,6 +87,8 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 24 Dec 12:20 MYT: pexels 36326784 (sapporo-packed-vs-worth-it-1, f vs P) · 34183479 (asakusa-skip-nakamise-shop-kappabashi, a)
 - 24 Dec 13:50 MYT: pexels 37565025 (otaru-winter-dark-by-4-book-these-2, d, payoff1s) · 39533079 → 19756871 (tokyo-snow-day-train-or-bus, a, direct) · 20666700 (kyoto-besides-matcha-eat-these-2, e, early5)
 
+- 24 Dec 16:30 MYT: pexels 27132823 (hakone-one-night-leave-the-suitcase, c) · commons 251129 Yubatake Kusatsu 03 → pexels 41121554 (kusatsu-hot-springs-take-the-4000-yen-bus, b, direct) · pexels 37938554 (tokyo-old-sweets-3-for-under-1200-yen, d, payoff1s)
+
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
 - ctaplan Reels (5): Hokkaido days 3,275 views / 14.5 s / 7 DMs · Jan or Feb 2,808 / 14.2 s / 41 saves / 2 DMs · Tokyo days 1,835 / 9.7 s / 21 saves / 2 DMs · Kyoto 2 or 3 days 770 / 6.7 s / 2 DMs · Osaka 2 or 4 days 634 / 6.2 s / 1 DM.
 - Same-age normal-CTA Reels (median per day): 19 Dec 1,987 views / 11.3 s / 0.97 comments per 1k; 20 Dec 1,889 / 8.5 s / 0.64; 21 Dec 1,147 / 7.2 s / 0.65.

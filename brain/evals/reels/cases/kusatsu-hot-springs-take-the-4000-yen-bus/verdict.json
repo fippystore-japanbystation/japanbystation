@@ -1,0 +1,11 @@
+{
+ "slug": "kusatsu-hot-springs-take-the-4000-yen-bus",
+ "spec": "reel/specs/kusatsu-hot-springs-take-the-4000-yen-bus.json",
+ "video": "reel/out/kusatsu-hot-springs-take-the-4000-yen-bus.mp4",
+ "why_in_set": "Reels producer 24 Dec ~15:50 MYT (sprint): broad winter day trip from Tokyo, direct a-or-b (bus vs train) price-first, KUSATSU keyword; 36.7 s.",
+ "judge": {
+  "J1 visuals match each sentence (real Kusatsu Yubatake photo at 0 s, highway bus boarding at ~1.2 s, Kusatsu bus terminal JR bus timetable, Naganohara-Kusatsuguchi station, Otaki-no-yu, Sainokawara, Yubatake at night)": {"pass": true, "why": "all Kusatsu photos are the real places (Aspere CC0 series, くろふね CC BY 3.0); the bus clip is an unlabelled Japanese highway bus"},
+  "J2 facts from our guide kusatsu-onsen-from-tokyo-bus-or-train (checked 22 Dec 2026)": {"pass": true, "why": "8:05 to 12:08 ~¥4,000; train ~¥6,180; last bus 17:30 / 21:35; pass ¥2,100 vs ¥2,900; pH 2.05; tattoos not refused at the 3 big baths"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "one cap seen from behind at the bus; others mid-distance"}
+ }
+}

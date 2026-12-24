@@ -1,0 +1,178 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-old-sweets-3-for-under-1200-yen",
+ "format": "food",
+ "test": "payoff1s",
+ "angle": "day-and-place food (old sweet shops, Ningyocho)",
+ "keyword": "TAIYAKI",
+ "guide": "tokyo-sweets-taiyaki-ningyo-yaki-anmitsu",
+ "music": "m_japansnacks.mp3",
+ "series": "Tokyo food",
+ "opening_type": "d-question-answer",
+ "hook_type": "question + instant answer with a number (3 old sweets under ¥1,200); payoff1s: a baker turning single taiyaki irons at 0 s",
+ "opening_clip": "pexels:37938554 baker turning long-handled single taiyaki irons (cropped to the irons and hands, no faces)",
+ "emph": [
+  "1916",
+  "1909",
+  "200",
+  "1837",
+  "800",
+  "130"
+ ],
+ "pronounce": [
+  "Yanagiya",
+  "Naniwaya",
+  "Hatsune",
+  "anmitsu",
+  "taiyaki"
+ ],
+ "promise": "Guide tokyo-sweets-taiyaki-ningyo-yaki-anmitsu (checked 10 Dec 2026): Yanagiya, Ningyocho, since 1916, ~¥200 a fish, cash only, 12:30–18:00 Tue–Sat; Naniwaya Sohonten, Azabu-Juban, since 1909; single-iron 'tennen' taiyaki; split it in the middle and let the steam out (Nippon.com tip). Hatsune, Ningyocho, since 1837, anmitsu from ~¥800, 11:30–17:30, closed Tuesdays, cash only; you pour the kuromitsu yourself. Ningyo-yaki ~¥130 each at Shigemori (shop not named in the Reel). DM TAIYAKI = full guide: Wakaba, Itakuraya, Mihashi late anmitsu in Ueno, Umezono awa-zenzai in Asakusa, the one-afternoon Ningyocho walk, closed days. ¥800 + ¥200 + ¥130 = ¥1,130 (< ¥1,200).",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Old Tokyo sweets?",
+   "3 for under ¥1,200."
+  ],
+  "short": "Old Tokyo sweets?|3 for under ¥1,200"
+ },
+ "cover": {
+  "title": "Old Tokyo sweets?|3 for under ¥1,200",
+  "category": "TOKYO FOOD",
+  "color": "sun",
+  "clip": "sv_37938554.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_37938554.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Old Tokyo sweets? Three, under 1,200 yen.",
+     "Old Tokyo sweets? 3 for under ¥1,200."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sv_32979949.mp4",
+     0.5
+    ],
+    [
+     "cm_sw_yanagiya.jpg",
+     0
+    ],
+    [
+     "cm_sw_naniwaya.jpg",
+     0
+    ],
+    [
+     "cm_sw_shigemori.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Taiyaki, baked one fish at a time.",
+     "Taiyaki, baked one at a time."
+    ],
+    [
+     "Yanagiya in Ningyocho since 1916, or Naniwaya since 1909.",
+     "Yanagiya since 1916, Naniwaya since 1909."
+    ],
+    [
+     "About 200 yen, cash only.",
+     "About ¥200, cash only."
+    ],
+    [
+     "Split it in the middle and let the steam out first.",
+     "Split it, let the steam out first."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Taiyaki: about ¥200",
+    "small": "one at a time · cash only"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cm_sw_amazake.jpg",
+     0
+    ],
+    [
+     "cm_sw_anmitsu.jpg",
+     0
+    ],
+    [
+     "cm_sw_anmitsu_umezono.jpg",
+     0
+    ],
+    [
+     "cm_sw_ningyoyaki.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Then anmitsu at Hatsune, serving sweets since 1837.",
+     "Then: anmitsu at Hatsune, since 1837."
+    ],
+    [
+     "Jelly cubes, bean paste and fruit, and you pour the black syrup yourself.",
+     "Jelly, bean paste, fruit. You pour the syrup."
+    ],
+    [
+     "About 800 yen, cash only, closed Tuesdays.",
+     "~¥800, cash only, closed Tuesdays."
+    ],
+    [
+     "On the way, grab a warm little doll cake for about 130 yen.",
+     "On the way: a warm doll cake, ~¥130."
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "2",
+    "title": "Anmitsu: about ¥800",
+    "small": "since 1837 · closed Tuesdays"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_9346262.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo sweets guide.",
+     "Comment DM for our Tokyo sweets guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Old Tokyo sweets? 3 for under ¥1,200 🐟🍡\nTokyo food\n\n1️⃣ Taiyaki, baked one fish at a time (about ¥200)\nThe old shops bake each fish alone in a long-handled iron. Yanagiya in Ningyocho (since 1916) is takeaway only, about ¥200, cash only, open 12:30–18:00 Tuesday to Saturday. Naniwaya in Azabu-Juban (since 1909) calls itself the original. Split it in the middle and let the steam out before you bite.\n\n2️⃣ Anmitsu at Hatsune (about ¥800)\nAgar jelly cubes, sweet bean paste and fruit, with a little jug of black sugar syrup you pour yourself, so it's as sweet as you like. Hatsune has served sweets in Ningyocho since 1837: from about ¥800, 11:30–17:30, closed Tuesdays, cash only. On the way, warm ningyo-yaki (little doll-shaped cakes) are about ¥130 each.\n\nOne short walk: Hatsune at 11:30, a doll cake on Amazake Yokocho, Yanagiya at 12:30.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo sweets guide.\n\n🎥📷 Video clips: Pexels. Photos: Wikimedia Commons (Kentin CC BY-SA 4.0, 江戸村のとくぞう CC BY-SA 4.0, S_e_i CC BY 2.0, Marko Kudjerski CC BY 2.0, Ocdp CC0).\n\n#TokyoFood #Taiyaki #JapaneseSweets #TokyoTravel #JapanFood"
+}

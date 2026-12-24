@@ -1,0 +1,182 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "hakone-one-night-leave-the-suitcase",
+ "format": "transport",
+ "angle": "luggage",
+ "keyword": "HAKONE",
+ "guide": "hakone-big-suitcase-forward-carry-store",
+ "music": "m_kyotoriver.mp3",
+ "series": "Tokyo this winter",
+ "opening_type": "c-dont",
+ "hook_type": "Don't mistake (carrying a big suitcase through Hakone) + two concrete fixes with prices",
+ "opening_clip": "pexels:27132823 Lake Ashi, Hakone (moving water) → pexels 38296484 travellers' legs and suitcases rolling through a station at ~1.1 s",
+ "emph": [
+  "160",
+  "3,200",
+  "8:30",
+  "1,500",
+  "2,500"
+ ],
+ "pronounce": [
+  "Hakone",
+  "Yumoto",
+  "Kyoto"
+ ],
+ "promise": "Guide hakone-big-suitcase-forward-carry-store (Yamato date search + fares checked 23 Nov 2026: Shinjuku → Kyoto Station area, 160 size up to 25 kg ¥3,160 cash, sent Tue → delivered next day; ask at check-in; Kyoto hotel must accept parcels). Hakone Luggage Transport Service re-checked THIS RUN on hakonenavi.jp (24 Dec 2026): counter inside Hakone-Yumoto Station 8:30–12:00 same day (online by 11:30), delivered to the hotel after 15:00; regular up to 140 cm / 15 kg ¥1,500, large up to 200 cm / 30 kg ¥2,500 per piece one way; return: hotel front desk by 10:00, pick up at Yumoto 13:30–18:30, arranged at the hotel only; partner hotels only; early January some Lake Ashi hotels not served. DM HAKONE = full guide: also the Odawara L locker option (¥800 a day, one night = 2 days), size limits, the verdict by trip type.",
+ "hook": {
+  "tag": "HAKONE, ONE NIGHT",
+  "lines": [
+   "One night in Hakone?",
+   "Don't bring the suitcase."
+  ],
+  "short": "Hakone, 1 night?|Leave the suitcase"
+ },
+ "cover": {
+  "title": "Hakone, 1 night?|Leave the suitcase",
+  "category": "TOKYO THIS WINTER",
+  "color": "lilac",
+  "clip": "sv_10451691.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_27132823.mp4",
+     0.5
+    ],
+    [
+     "sv_38296484.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One night in Hakone? Don't bring the suitcase.",
+     "One night in Hakone? Don't bring the suitcase."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sv_38296540.mp4",
+     4.0
+    ],
+    [
+     "sv_41365481.mp4",
+     0.5
+    ],
+    [
+     "sv_38736245.mp4",
+     1.0
+    ],
+    [
+     "sv_38736247.mp4",
+     2.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Going on to Kyoto? Send it ahead.",
+     "Going on to Kyoto? Send it ahead."
+    ],
+    [
+     "Your Tokyo hotel ships it to your Kyoto hotel.",
+     "Tokyo hotel to Kyoto hotel."
+    ],
+    [
+     "Up to 160 centimetres: about 3,200 yen, there the next day.",
+     "Up to 160 cm: ~¥3,200, next day."
+    ],
+    [
+     "Ask at check-in. Your Kyoto hotel must take parcels.",
+     "Ask at check-in. Kyoto hotel must take parcels."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Going on to Kyoto? Ship it",
+    "small": "~¥3,200 · next day"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sv_35744846.mp4",
+     0.5
+    ],
+    [
+     "sv_41164025.mp4",
+     0.5
+    ],
+    [
+     "sv_35214800.mp4",
+     1.0
+    ],
+    [
+     "sv_41164024.mp4",
+     0.5
+    ],
+    [
+     "sv_35744946.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Back to Tokyo after? Drop it at Yumoto.",
+     "Back to Tokyo after? Drop it at Yumoto."
+    ],
+    [
+     "Hakone-Yumoto Station's counter takes it, 8:30 to noon.",
+     "Yumoto Station counter: 8:30 to noon."
+    ],
+    [
+     "It's at your hotel after 3. 1,500 yen, big cases 2,500.",
+     "At your hotel after 3 pm. ¥1,500, big ¥2,500."
+    ],
+    [
+     "Leaving? Front desk by 10, collect it at Yumoto after 1:30.",
+     "Leaving: front desk by 10, Yumoto from 1:30."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Back to Tokyo? Yumoto counter",
+    "small": "8:30–12:00 · ¥1,500 / ¥2,500"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_10451691.mp4",
+     2.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hakone guide.",
+     "Comment DM for our full Hakone guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "One night in Hakone? Don't bring the suitcase 🧳🚫\nTokyo → Hakone → Kyoto\n\n1️⃣ Going on to Kyoto? Send it ahead\nYour Tokyo hotel desk can ship the case straight to your Kyoto hotel. A case up to 160 cm (length + width + height) and 25 kg was ¥3,160 from Shinjuku to central Kyoto, delivered the next day. Ask at check-in (cut-off times differ), and make sure your Kyoto hotel will hold a parcel that arrives before you. Pack a small bag for the Hakone night.\n\n2️⃣ Back to Tokyo after? Drop it at Yumoto\nHakone's luggage counter inside Hakone-Yumoto Station takes cases from 8:30 to 12:00 on the day and delivers them to your hotel after 15:00: ¥1,500 per piece (up to 140 cm, 15 kg), ¥2,500 for a large one (up to 200 cm, 30 kg). Leaving? Hand it to the front desk by 10:00 and collect it at Yumoto between 13:30 and 18:30. Partner hotels only, and in early January some hotels around Lake Ashi may not be served.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Hakone guide.\n\n🎥 Video clips: Pexels.\n\n#Hakone #JapanTravel #TokyoTravel #JapanTips #JapanWinter"
+}

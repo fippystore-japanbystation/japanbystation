@@ -1,0 +1,11 @@
+{
+ "slug": "hakone-one-night-leave-the-suitcase",
+ "spec": "reel/specs/hakone-one-night-leave-the-suitcase.json",
+ "video": "reel/out/hakone-one-night-leave-the-suitcase.mp4",
+ "why_in_set": "Reels producer 24 Dec ~15:20 MYT (sprint): broad practical transport Reel (Tokyo-Hakone-Kyoto suitcase), opening c 'Don't', HAKONE keyword; 34.9 s.",
+ "judge": {
+  "J1 visuals match each sentence (Lake Ashi at 0 s, suitcases at ~1 s, Shinkansen at Kyoto Station under the Kyoto line, mountain railway / ropeway / steam valley under the Hakone lines, Lake Ashi aerial at the end)": {"pass": true, "why": "no clip is labelled as a place it isn't; the funicular/ropeway are unlabelled mountain transport"},
+  "J2 facts from our guide hakone-big-suitcase-forward-carry-store + hakonenavi.jp luggage page re-read 24 Dec": {"pass": true, "why": "160 size ~¥3,160 next day; Yumoto counter 8:30-12:00, hotel after 15:00, ¥1,500 / ¥2,500, front desk by 10:00, Yumoto 13:30-18:30"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "legs/suitcases close; station walkers mid-distance"}
+ }
+}

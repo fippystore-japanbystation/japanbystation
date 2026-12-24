@@ -1,0 +1,189 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kusatsu-hot-springs-take-the-4000-yen-bus",
+ "format": "transport",
+ "test": "direct",
+ "direct": "a-or-b",
+ "angle": "bus-or-train",
+ "keyword": "KUSATSU",
+ "guide": "kusatsu-onsen-from-tokyo-bus-or-train",
+ "music": "m_petals.mp3",
+ "series": "Tokyo this winter",
+ "opening_type": "b-number",
+ "hook_type": "price-first verdict (bus ¥4,000 vs train ~¥6,200) for a famous winter hot-spring town 4 h from Tokyo",
+ "opening_clip": "commons 251129 Yubatake, Kusatsu 03 (Aspere, CC0) steaming hot-water field with push-in → pexels 41121554 travellers boarding a Japanese highway bus at ~1.2 s",
+ "emph": [
+  "8:05",
+  "12:08",
+  "4,000",
+  "6,200",
+  "5:30",
+  "2,100",
+  "2,900"
+ ],
+ "pronounce": [
+  "Kusatsu",
+  "Shinjuku"
+ ],
+ "promise": "Guide kusatsu-onsen-from-tokyo-bus-or-train (facts checked 22 Dec 2026 on Yahoo! Transit, JR Bus Kanto, Kusatsu Onsen Tourism Association, Kusatsu Kanko Kosha): Joshu Yumeguri bus Busta Shinjuku 08:05 → Kusatsu bus terminal 12:08, ¥4,000, no changes, seat-reserved (QR code), JR Bus Kanto says check the fare for the date; limited express via Ueno + JR bus ¥6,180; last bus home 17:30 → Busta Shinjuku 21:35. Choina 3-bath pass ¥2,100 (instead of ¥2,900) for Otaki-no-yu, Gozanoyu and Sainokawara open-air bath, no expiry; water pH 2.05, take off silver jewellery, first soak 5–10 min; the three big baths say they don't refuse tattooed guests. DM KUSATSU = full guide: Shinkansen routes, free communal baths, yumomi show times, 9 places to eat, day trip or one night.",
+ "hook": {
+  "tag": "HOT SPRINGS FROM TOKYO",
+  "lines": [
+   "Kusatsu hot springs?",
+   "Take the ¥4,000 bus."
+  ],
+  "short": "Kusatsu hot springs?|Take the ¥4,000 bus"
+ },
+ "cover": {
+  "title": "Hot springs from Tokyo?|Take the ¥4,000 bus",
+  "category": "TOKYO THIS WINTER",
+  "color": "coral",
+  "clip": "cm_ks_yb05.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "cm_ks_yb03.jpg",
+     0
+    ],
+    [
+     "sv_41121554.mp4",
+     1.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Kusatsu hot springs? Take the 4,000-yen bus.",
+     "Kusatsu hot springs? Take the ¥4,000 bus."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "cm_ks_bt03.jpg",
+     0
+    ],
+    [
+     "cm_ks_yb05.jpg",
+     0
+    ],
+    [
+     "cm_ks_naganohara.jpg",
+     0
+    ],
+    [
+     "sv_41051111.mp4",
+     2.0
+    ],
+    [
+     "cm_ks_night.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "The bus leaves Busta Shinjuku at 8:05.",
+     "Bus from Busta Shinjuku: 8:05."
+    ],
+    [
+     "You're in Kusatsu at 12:08. No changes, about 4,000 yen.",
+     "Kusatsu at 12:08. No changes, ~¥4,000."
+    ],
+    [
+     "The train costs about 6,200 yen, with a bus at the end.",
+     "Train: ~¥6,200, plus a bus at the end."
+    ],
+    [
+     "Last bus back: 5:30, in Shinjuku by 9:35.",
+     "Last bus back: 5:30, Shinjuku 9:35."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Bus: ¥4,000, no changes",
+    "small": "8:05 to 12:08 · last back 17:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cm_ks_otaki.jpg",
+     0
+    ],
+    [
+     "cm_ks_sainokawara.jpg",
+     0
+    ],
+    [
+     "cm_ks_yb20.jpg",
+     0
+    ],
+    [
+     "cm_ks_sp03.jpg",
+     0
+    ],
+    [
+     "cm_ks_sp06.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Then buy the three-bath pass for 2,100 yen.",
+     "Then: the 3-bath pass, ¥2,100."
+    ],
+    [
+     "Two big bathhouses plus the open-air bath. Normally 2,900.",
+     "2 bathhouses + the open-air bath. Normally ¥2,900."
+    ],
+    [
+     "The water is very acidic. Take off silver jewellery, and keep the first soak short.",
+     "Very acidic water: silver off, short first soak."
+    ],
+    [
+     "And all three say they don't turn away tattoos.",
+     "All 3 don't turn away tattoos."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "3-bath pass: ¥2,100",
+    "small": "instead of ¥2,900 · no expiry"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "cm_ks_yb07.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kusatsu guide.",
+     "Comment DM for our full Kusatsu guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kusatsu hot springs? Take the ¥4,000 bus ♨️🚌\nTokyo this winter\n\n1️⃣ The bus: about ¥4,000, no changes\nThe JR Joshu Yumeguri bus leaves Busta Shinjuku (4F) at 8:05 and reaches the Kusatsu bus terminal at 12:08, 5 minutes on foot from the steaming hot-water field. Seats are reserved, so book ahead (you board with a QR code), and check the fare for your date. The train via Ueno is about ¥6,180 with a local bus at the end. Same-day return: the last bus leaves at 17:30 and reaches Shinjuku at 21:35.\n\n2️⃣ The 3-bath pass: ¥2,100\nOne ticket for Otaki-no-yu, Gozanoyu and the Sainokawara open-air bath in the woods, ¥2,900 if you pay each. It never expires. The water is strongly acidic (pH 2.05): take off silver jewellery, rinse first, and keep the first soak to 5–10 minutes. The three big baths say they don't turn away tattooed guests, as long as you follow bathing manners.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kusatsu guide.\n\n🎥📷 Video clips: Pexels. Photos: Wikimedia Commons (Aspere, CC0; くろふね, CC BY 3.0).\n\n#Kusatsu #JapanOnsen #TokyoTravel #JapanWinter #JapanTravel"
+}
