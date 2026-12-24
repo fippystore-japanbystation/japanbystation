@@ -1,0 +1,12 @@
+{
+ "slug": "bullet-train-3-mistakes-tourists-make",
+ "spec": "reel/specs/bullet-train-3-mistakes-tourists-make.json",
+ "video": "reel/out/bullet-train-3-mistakes-tourists-make.mp4",
+ "why_in_set": "Reels producer 25 Dec ~01:20 MYT: dd-b #4 (pair 4, twin of sushi-in-japan-dont-dip-the-rice), animated 3-mistakes build, TOKAIDO keyword (Shinkansen guide + Klook line); 36.7 s. Grader Q2 speed 1.0 = accepted for animated do/don't.",
+ "judge": {
+  "J1 visuals match each sentence (Shinkansen pulling in at 0 s, platform + car door, train window view, Fuji over rail lines, own animation for each DON'T / DO THIS)": {"pass": true, "why": "all footage is Japanese Shinkansen / JR scenes; the E7 clips are not labelled as the Tokaido line on screen"},
+  "J2 facts read 25 Dec on JR Central oversized-baggage + Golden Route pages and happyell Fuji page": {"pass": true, "why": "160-250 cm needs the baggage-area seat, same price, ¥1,000 without; no food sales in Standard Class, ekiben on board fine; seat E / Green seat D; Fuji ~46-48 min after Tokyo"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "platform people far away; no faces close"},
+  "J4 dd-b build: first DON'T stamp by ~4 s, inserts <= 2.5 s, 3 named mistakes": {"pass": true, "why": "first stamp 3.96 s; title says rule + place"}
+ }
+}

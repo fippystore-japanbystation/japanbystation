@@ -120,7 +120,7 @@ def drops(c, t, t0, x, y, col=(0.26, 0.13, 0.08)):
 
 def ring(c, t, t0, x, y, col=GREEN, dur=0.8):
     if t0 <= t < t0 + dur:
-        p = seg(t, t0, t0 + dur); c.set_source_rgba(*col, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(x, y, 260 + 320 * ease(p), 0, TWO_PI); c.stroke()
+        c.new_path(); p = seg(t, t0, t0 + dur); c.set_source_rgba(*col, 0.5 * (1 - p)); c.set_line_width(18 * (1 - p) + 2); c.arc(x, y, 260 + 320 * ease(p), 0, TWO_PI); c.stroke()
 
 def pulse(c, t, t0, t1, x, y, w, h, r=44, col=RED):
     """Attention frame pulsing around a prop while its sentence is spoken."""

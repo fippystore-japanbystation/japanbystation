@@ -1,0 +1,263 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "bullet-train-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "pair": "4",
+ "pair_topic": "food and manners on the move (twin of sushi-in-japan-dont-dip-the-rice: ekiben + bullet train)",
+ "keyword": "TOKAIDO",
+ "ending_kind": "city",
+ "guide": "tokyo-to-kyoto-osaka-shinkansen",
+ "music": "m_japansnacks.mp3",
+ "series": "First time in Japan",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes, first named mistake + DON'T stamp by ~3.5 s, short animated inserts (≤2.5 s each), real footage between",
+ "opening_clip": "pexels:15985939 bullet train gliding into a Tokaido platform (vertical, moving)",
+ "emph": [
+  "suitcase",
+  "1,000",
+  "bento",
+  "food",
+  "Fuji",
+  "E"
+ ],
+ "pronounce": [],
+ "grader_note": "Q2 speed: 1.0 on purpose for the animated do/don't format (Ling 23 Dec 17:44; grader 'PASS (accepted)' rule of 24 Dec 09:38). dd-b test (PLAYBOOK 24 Dec 15:30/15:25), twin of pair 4 (sushi-in-japan-dont-dip-the-rice, dd-a).",
+ "promise": "Facts read 25 Dec 2026: JR Central oversized baggage page (global.jr-central.co.jp/en/info/oversized-baggage): 160-250 cm (A+B+C) needs a reservation for a seat with the oversized baggage area, same price as reserved seats; without it a ¥1,000 baggage fee on board; Tokaido/Sanyo/Kyushu/Nishi Kyushu only; over 250 cm not allowed. JR Central Golden Route page (global.jr-central.co.jp/en/goldenroute/shinkansen): ekiben on board is fine; 'Food and drink sales are not available in Standard Class, so please purchase your refreshments before boarding'; Mt Fuji: seat E Standard, seat D Green. happyell.co.jp Shinkansen Fuji page: Fuji visible about 46-48 min after Tokyo. brain/facts.md Tokaido line (checked 9 + 19 Dec). DM: TOKAIDO = Tokyo to Kyoto Shinkansen guide + Klook Shinkansen ticket line.",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 mistakes tourists make",
+   "on the bullet train"
+  ],
+  "short": "3 bullet train|mistakes"
+ },
+ "cover": {
+  "title": "3 mistakes tourists make|[on the bullet train]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "sun",
+  "clip": "sb_open.mp4",
+  "t": 1.5
+ },
+ "cutaway": "built by a fit step (cutaway_fit_shinkansen.py): each mistake = one animated DON'T insert, real footage, one animated DO THIS insert (each ≤ 2.5 s); files sb_k*cut* via cutaway_shinkansen.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sb_open.mp4",
+     0.0
+    ],
+    [
+     "sb_tokyo.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three mistakes tourists make on the bullet train.",
+     "Three mistakes tourists make on the bullet train."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sb_k1cut1.mp4"
+    ],
+    [
+     "sb_door5.mp4",
+     0.0
+    ],
+    [
+     "sb_arrive.mp4",
+     0.0
+    ],
+    [
+     "sb_interior.mp4",
+     0.0
+    ],
+    [
+     "sb_k1cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: big suitcase? Don't skip the booking.",
+     "One: big suitcase? Don't skip the booking."
+    ],
+    [
+     "Over a hundred sixty centimetres in total? Without a booking, it's one thousand yen on board.",
+     "Over 160 cm in total? Without a booking, it's ¥1,000 on board."
+    ],
+    [
+     "Book a seat with the luggage space. Same price.",
+     "Book a seat with the luggage space. Same price."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Book the bag space",
+    "small": "or ¥1,000 on board"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sb_k2cut1.mp4"
+    ],
+    [
+     "sb_onigiri.mp4",
+     0.0
+    ],
+    [
+     "sb_k2cut2.mp4"
+    ],
+    [
+     "sb_k2cut3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't wait for a food cart.",
+     "Two: don't wait for a food cart."
+    ],
+    [
+     "Standard cars on this line sell no food or drinks.",
+     "Standard cars on this line sell no food or drinks."
+    ],
+    [
+     "Buy a bento before you board. Eating it on board is fine.",
+     "Buy a bento before you board. Eating it on board is fine."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Buy food first",
+    "small": "no sales in standard cars"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sb_k3cut1.mp4"
+    ],
+    [
+     "sb_fuji.mp4",
+     0.0
+    ],
+    [
+     "sb_window.mp4",
+     0.0
+    ],
+    [
+     "sb_k3cut2.mp4"
+    ],
+    [
+     "sb_fuji2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't sit on the A side for Mount Fuji.",
+     "Three: don't sit on the A side for Mount Fuji."
+    ],
+    [
+     "From Tokyo, Fuji shows up about forty five minutes in.",
+     "From Tokyo, Fuji shows up about 45 minutes in."
+    ],
+    [
+     "Book window seat E. In the Green Car, seat D.",
+     "Book window seat E. In the Green Car, seat D."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Seat E for Fuji",
+    "small": "seat D in the Green Car"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sb_depart.mp4",
+     0.0
+    ],
+    [
+     "sb_e7.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo to Kyoto bullet train guide.",
+     "Comment DM for our Tokyo to Kyoto bullet train guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 mistakes tourists make on the bullet train 🚄\nFirst time in Japan\n\n1️⃣ Don't bring a big suitcase without booking its space\nLength + width + height between 160 and 250 cm? On the Tokyo–Osaka–Hakata (Tokaido / Sanyo) and Kyushu lines you need a seat with the oversized baggage area. It costs the same as a normal reserved seat. Without one you pay ¥1,000 on board. Over 250 cm can't come on at all.\n\n2️⃣ Don't wait for a food cart\nStandard cars on the Tokaido line sell no food or drinks. Buy a train bento (ekiben) and a drink at the station before you board. Eating it in your seat is completely fine.\n\n3️⃣ Don't sit on the A side for Mount Fuji\nFrom Tokyo, Fuji shows up about 45 minutes in, on a clear day. Book window seat E (seat D in the Green Car).\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo to Kyoto bullet train guide.\n\n🎥 Video clips: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #Shinkansen #FirstTimeInJapan #Tokyo",
+ "clip_sources": {
+  "sb_open": "pexels 15985939",
+  "sb_tokyo": "pexels 41092399",
+  "sb_arrive": "pexels 38736255",
+  "sb_door5": "pexels 35204080 (12-26 s)",
+  "sb_interior": "pexels 41207267",
+  "sb_onigiri": "pexels 40047465",
+  "sb_window": "pexels 35516585 (5-19 s)",
+  "sb_fuji": "pexels 35468443 (0-14 s)",
+  "sb_fuji2": "pexels 35468443 (16-28 s)",
+  "sb_depart": "pexels 31295806",
+  "sb_k*cut*": "cutaway_shinkansen.py (own animation, new sets: bullet-train car side view with the baggage space, seatback tray POV, train window seat A vs seat E)",
+  "sb_e7": "pexels 35204079"
+ },
+ "sfx": [
+  [
+   3.96,
+   "stamp_no"
+  ],
+  [
+   11.16,
+   "stamp_yes"
+  ],
+  [
+   14.6,
+   "stamp_no"
+  ],
+  [
+   18.94,
+   "stamp_yes"
+  ],
+  [
+   23.09,
+   "stamp_no"
+  ],
+  [
+   28.35,
+   "stamp_yes"
+  ]
+ ],
+ "queued": "2026-12-25 01:40 MYT"
+}
