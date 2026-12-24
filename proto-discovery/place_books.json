@@ -570,6 +570,15 @@
      "https://japanbystation.com/go/klook/fuji-panoramic-ropeway"
     ]
    ]
+  },
+  "fushimi-inari": {
+   "t": "Going on to Fushimi's sake district after the shrine? There are sake tours there with an English-speaking guide.",
+   "opts": [
+    [
+     "See sake tours on Klook",
+     "https://japanbystation.com/go/klook/fushimi-inari-and-sake-district-which"
+    ]
+   ]
   }
  }
 }
