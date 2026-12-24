@@ -290,7 +290,8 @@ const MAP = {
 "klook/sagano-romantic-train-tickets-arashiyama": "https://klook.tpx.lu/dKZwN4QC",
 "klook/harry-potter-studio-tour": "https://klook.tpx.lu/cfSjbTB1",
 "klook/hozugawa-boat": "https://klook.tpx.lu/dxGpTtAq",
-"klook/harukas-300": "https://klook.tpx.lu/Sz9EZgUw"
+"klook/harukas-300": "https://klook.tpx.lu/Sz9EZgUw",
+"klook/new-year-in-osaka-2026-2027": "https://klook.tpx.lu/WovzW3ZA"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
