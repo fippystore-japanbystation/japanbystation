@@ -1,0 +1,248 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-new-year-packed-vs-worth-it",
+ "format": "vs",
+ "test": "vs",
+ "viral": false,
+ "keyword": "HATSUMODE",
+ "guide": "new-year-in-tokyo-2026-2027",
+ "music": "m_petals.mp3",
+ "series": "New Year in Tokyo",
+ "angle": "new-year",
+ "opening_type": "f-packed-worth-it",
+ "hook_type": "PACKED / WORTH IT (wording P), Tokyo New Year edition, 3 pairs (rotation after D Nara)",
+ "opening_clip": "pexels:39183838 Senso-ji main hall + big lantern, packed crowd under umbrellas (bright, moving)",
+ "emph": [
+  "1",
+  "10",
+  "30",
+  "3",
+  "4",
+  "31"
+ ],
+ "pronounce": [
+  "Jingu",
+  "Harajuku",
+  "Yamanote",
+  "Senso"
+ ],
+ "promise": "vs Reel (PACKED / WORTH IT), New Year in Tokyo. Facts from our guide new-year-in-tokyo-2026-2027 (checked 16 Dec 2026: JR East all-night Yamanote 1:00-4:50 every 10-30 min; no all-night Tokyo Metro/Toei; Asakusa lines stop after the last train -> taxi or long walk to JR Ueno; Meiji Jingu open all night on 31 Dec, millions 31 Dec-3 Jan (GO TOKYO), Harajuku/Meiji-jingumae 1 min; from 4 Jan calmer, New Year period to mid-January; many small restaurants close the first days of January, chains/hotel restaurants/station food areas mostly open, book 31 Dec/1 Jan dinners; banks closed 31 Dec-3 Jan, convenience-store ATMs work). DM HATSUMODE = full guide: day-by-day table, department-store sale dates, toshikoshi soba before midnight, sunrise 6:50, Takao cable car all night, osechi = more than the Reel.",
+ "hook": {
+  "tag": "NEW YEAR IN TOKYO",
+  "lines": [
+   "Packed vs worth it:",
+   "New Year in Tokyo"
+  ],
+  "short": "Packed vs worth it:|New Year in Tokyo"
+ },
+ "cover": {
+  "title": "Packed vs worth it|[New Year in Tokyo]",
+  "category": "NEW YEAR IN TOKYO",
+  "color": "coral",
+  "clip": "sv_39183838.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_39183838.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Packed versus worth it: New Year in Tokyo.",
+     "Packed vs worth it: New Year in Tokyo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sv_30423148.mp4",
+     0.2,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Senso-ji at midnight"
+     }
+    ],
+    [
+     "sv_meiji_gate_ny.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Meiji Jingu: open all night"
+     }
+    ],
+    [
+     "sv_35488267.mp4",
+     1.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "JR trains run all night"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Senso-ji's midnight bell. No subway home after it.",
+     "One: Senso-ji's midnight bell? No subway home after."
+    ],
+    [
+     "Go to Meiji Jingu instead. It's open all night.",
+     "Meiji Jingu instead: open all night."
+    ],
+    [
+     "Harajuku is on the Yamanote Line, which runs all night.",
+     "Harajuku is on JR's Yamanote Line: it runs all night."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Midnight at Meiji Jingu",
+    "small": "Open all night · Yamanote all night"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sv_sensoji_ny_queue.jpg",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "1–3 January: queues"
+     }
+    ],
+    [
+     "sv_5890079.mp4",
+     2.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Meiji Jingu from 4 Jan"
+     }
+    ],
+    [
+     "sv_36365140.mp4",
+     0.5,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "New Year to mid-January"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: shrines on January first to third. Millions go.",
+     "Two: shrines on 1–3 Jan? Millions go."
+    ],
+    [
+     "Go from the fourth. New Year visits run to mid-January.",
+     "Go from 4 Jan. New Year visits run to mid-Jan."
+    ],
+    [
+     "You actually reach the hall, without the three-day crush.",
+     "You actually reach the hall, without the 3-day crush."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Shrines from 4 January",
+    "small": "Still New Year · no 3-day peak"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sv_31387614.mp4",
+     0.3,
+     {
+      "tag": "CLOSED",
+      "color": "red",
+      "place": "Many small places: 1–3 Jan"
+     }
+    ],
+    [
+     "sv_34853109.mp4",
+     0.5,
+     {
+      "tag": "OPEN",
+      "color": "green",
+      "place": "Chains + station food"
+     }
+    ],
+    [
+     "sv_40101514.mp4",
+     0.2,
+     {
+      "tag": "OPEN",
+      "color": "green",
+      "place": "Convenience-store ATMs"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: small local restaurants. Many close January first to third.",
+     "Three: small local places? Many close 1–3 Jan."
+    ],
+    [
+     "Book New Year's Eve dinner, or eat at chains and stations.",
+     "Book 31 Dec dinner, or eat at chains and stations."
+    ],
+    [
+     "Banks close too, but convenience store A T Ms keep working.",
+     "Banks close too, but convenience-store ATMs work."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Book dinner, carry cash",
+    "small": "Chains + station food open · ATMs work"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_39320415.mp4",
+     0.5
+    ],
+    [
+     "sv_36024206.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for our full New Year guide.",
+     "Send this to your travel mate. Comment DM for our full New Year guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: New Year in Tokyo 🎍👎👍\nNew Year in Tokyo\n\n1️⃣ Senso-ji's midnight bell → midnight at Meiji Jingu\nAsakusa's subway and private lines stop after their last train on New Year's Eve, so after the bell it's a taxi or a long walk to JR Ueno. Meiji Jingu stays open all night, 1 minute from Harajuku Station, and the JR Yamanote Line runs all night (about 1:00–4:50, every 10–30 minutes). The Tokyo Metro and Toei subway don't.\n\n2️⃣ Shrines on 1–3 January → from 4 January\nMillions visit Meiji Jingu between New Year's Eve and 3 January. Its New Year period runs to mid-January, so a visit from the 4th still counts as your first shrine visit of the year, and you actually reach the hall.\n\n3️⃣ Small local restaurants → book ahead, or chains and station food\nMany small family-run places close for the first days of January. Book any New Year's Eve or New Year's Day dinner ahead; chains, hotel restaurants and station food areas mostly stay open. Banks close 31 December–3 January, but convenience-store ATMs keep working.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo New Year guide: day by day, sale dates and the all-night trains.\n\n🎥📷 Video clips: Pexels. Photos: Meiji Jingu at New Year by Yoshikazu Takada, Senso-ji on 1 January by Dick Thomas Johnson (both CC BY 2.0, via Wikimedia Commons).\n\n#Tokyo #NewYearInJapan #Hatsumode #JapanTravel #TokyoTravel"
+}

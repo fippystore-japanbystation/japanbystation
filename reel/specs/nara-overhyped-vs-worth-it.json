@@ -1,0 +1,265 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "nara-overhyped-vs-worth-it",
+ "format": "vs",
+ "test": "vs-overhyped",
+ "viral": false,
+ "keyword": "TODAIJI",
+ "guide": "nara-todaiji-kasuga-isuien-walking-loop",
+ "music": "m_petals.mp3",
+ "series": "Nara this winter",
+ "angle": "sights",
+ "opening_type": "f-overhyped-worth-it",
+ "hook_type": "OVERHYPED / WORTH IT (wording D), Nara edition, 3 pairs; rotation after tokyo-tickets (A) and sapporo (P)",
+ "opening_clip": "pexels:31387236 Nara Park deer close-up turning its head, people under trees behind (moving, bright)",
+ "emph": [
+  "8",
+  "¥800",
+  "24",
+  "¥700",
+  "7"
+ ],
+ "pronounce": [
+  "Kofukuji",
+  "Nigatsudo",
+  "Kasuga",
+  "Daibutsuden"
+ ],
+ "promise": "vs Reel (OVERHYPED / WORTH IT), Nara sights. Facts from our guides nara-todaiji-kasuga-isuien-walking-loop (checked 16 Dec 2026: Daibutsuden 8:00-17:00 Nov-Mar, ¥800 cash only, start at 8:00 to beat the tour groups; Nigatsudo free, open 24 h, veranda looks west over Nara, ~20 min walk; Kasuga grounds free 7:00-17:00, inner shrine ¥700 9:00-16:00, closed 20 Dec-7 Jan; Isuien closed 25 Dec-8 Jan) and nara-day-trip-or-one-night (checked 24 Nov: Kofukuji's five-storey pagoda under a long repair and covered; Nigatsudo sunset; Kintetsu-Namba 40 min ¥680). DM TODAIJI = Discover page + the 4-hour loop guide: Isuien garden, audio guide, food (Kasuga Ninai Jyaya manyo-gayu ~¥1,200, Sanshu-tei), bus back, free midnight opening of the Great Buddha Hall on 1 Jan, Tuesday closures = more than the Reel.",
+ "hook": {
+  "tag": "NARA EDITION",
+  "lines": [
+   "Overhyped vs worth it:",
+   "Nara edition"
+  ],
+  "short": "Overhyped vs worth it:|Nara edition"
+ },
+ "cover": {
+  "title": "Overhyped vs worth it|[Nara edition]",
+  "category": "NARA THIS WINTER",
+  "color": "mint",
+  "clip": "sv_31387236.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sv_31387236.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Overhyped versus worth it: Nara edition.",
+     "Overhyped vs worth it: Nara edition."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sv_5856169.mp4",
+     0.5,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Great Buddha at noon"
+     }
+    ],
+    [
+     "sv_31376623.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Opens at 8 am"
+     }
+    ],
+    [
+     "sv_32111776.mp4",
+     0.3,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "¥800, cash only"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Great Buddha at noon. Tour groups pack the hall.",
+     "One: the Great Buddha at noon? Tour groups pack it."
+    ],
+    [
+     "Go at eight a.m. instead, when it opens, and beat the tour groups.",
+     "Go at 8 am instead, when it opens. Beat the groups."
+    ],
+    [
+     "Eight hundred yen, and it's cash only.",
+     "¥800, and it's cash only."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "The Great Buddha at 8 am",
+    "small": "Opens 8:00 · ¥800 · cash only"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sv_5855905.mp4",
+     0.5,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Kofukuji: pagoda under repair"
+     }
+    ],
+    [
+     "sv_37644809.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Free sunset view"
+     }
+    ],
+    [
+     "sv_16972586.mp4",
+     0.5,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Open 24 hours"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Kofukuji's pagoda. It's wrapped up for repair.",
+     "Two: Kofukuji's pagoda? Wrapped up for repair."
+    ],
+    [
+     "Climb to Nigatsudo instead, the hall behind the Great Buddha.",
+     "Climb to Nigatsudo instead, behind the Great Buddha."
+    ],
+    [
+     "It's free, open all night, with a sunset view over Nara.",
+     "Free, open 24 hours, sunset view over Nara."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Nigatsudo, not the pagoda",
+    "small": "Free · open 24 h · sunset view"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sv_31569902.jpg",
+     0,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Kasuga inner shrine: ¥700"
+     }
+    ],
+    [
+     "sv_31387639.mp4",
+     0.3,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Closed 20 Dec–7 Jan"
+     }
+    ],
+    [
+     "sv_33229943.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Free grounds: lanterns + deer"
+     }
+    ],
+    [
+     "sv_kasuga_zairon.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Kasuga Taisha"
+     }
+    ],
+    [
+     "sv_30670643.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "25 min walk to the station"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Kasuga's seven hundred yen inner shrine. It's closed until January seventh.",
+     "Three: Kasuga's ¥700 inner shrine? Closed until 7 Jan."
+    ],
+    [
+     "Walk the free grounds instead, with stone lanterns and deer.",
+     "Walk the free grounds instead: stone lanterns and deer."
+    ],
+    [
+     "Then walk the lantern path down to the station, about twenty-five minutes.",
+     "Then walk down to the station: about 25 min."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Kasuga's free grounds",
+    "small": "Free · 7:00–17:00 · 25 min to the station"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sv_37473036.mp4",
+     0.5
+    ],
+    [
+     "sv_31387609.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for our full Nara guide.",
+     "Send this to your travel mate. Comment DM for our full Nara guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Overhyped vs worth it: Nara edition 🦌👎👍\nNara this winter\n\n1️⃣ The Great Buddha at noon → the Great Buddha at 8 am\nBy late morning the tour groups from Osaka and Kyoto fill Todai-ji's Great Buddha Hall. From November to March it opens at 8:00 (until 17:00): be there first. ¥800, cash only.\n\n2️⃣ Kofukuji's five-storey pagoda → Nigatsudo\nKofukuji's famous pagoda is covered for a long repair, so don't plan your photos around it. Walk up to Nigatsudo, the hall on the hillside behind the Great Buddha: free, open 24 hours, and its wooden veranda looks west over Nara at sunset.\n\n3️⃣ Kasuga Taisha's ¥700 inner shrine → its free grounds\nThe paid inner area with the hanging bronze lanterns is closed 20 December–7 January this winter. The main grounds stay free (7:00–17:00), with the stone-lantern approach and the deer.\n\nFrom Osaka: Kintetsu from Namba, about 40 minutes, ¥680.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Nara guide: the 4-hour loop, where to eat and the New Year hours.\n\n🎥📷 Video clips and photos: Pexels; Kasuga Taisha lanterns photo: Zairon, CC BY 4.0, via Wikimedia Commons.\n\n#Nara #NaraPark #Todaiji #JapanTravel #KansaiTravel"
+}

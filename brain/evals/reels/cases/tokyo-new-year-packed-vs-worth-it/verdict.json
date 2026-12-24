@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-new-year-packed-vs-worth-it",
+ "spec": "reel/specs/tokyo-new-year-packed-vs-worth-it.json",
+ "video": "reel/out/tokyo-new-year-packed-vs-worth-it.mp4",
+ "why_in_set": "vs Reel 25 Dec ~15:35 MYT, wording P (PACKED / WORTH IT), New Year in Tokyo, 3 pairs: Senso-ji midnight bell (no subway home) -> Meiji Jingu open all night + all-night Yamanote; shrines 1-3 Jan -> from 4 Jan (New Year to mid-Jan); small restaurants closed 1-3 Jan -> book 31 Dec dinner / chains + station food, convenience-store ATMs. 37.3 s, HATSUMODE.",
+ "judge": {
+  "J1 visuals match each sentence (Senso-ji crowd, Senso-ji at night, Meiji Jingu gate on New Year's night, JR trains at night, Senso-ji New Year queue sign, Meiji Jingu courtyard, snowy Meiji Jingu, restaurant facade, conveyor sushi, convenience store at night)": {"pass": true, "why": "every Meiji/Senso-ji label sits on that place; generic labels on generic shots; red/green tags switch within 0.4 s of the spoken switch"},
+  "J2 facts from our guide new-year-in-tokyo-2026-2027 (checked 16 Dec 2026, JR East / GO TOKYO)": {"pass": true, "why": "all-night Yamanote, no all-night subway, Meiji open all night 1 min from Harajuku, millions 31 Dec-3 Jan, New Year period to mid-Jan, small restaurants close, banks 31 Dec-3 Jan, ATMs work"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds from behind / wide; sushi counter staff small in background"}
+ }
+}

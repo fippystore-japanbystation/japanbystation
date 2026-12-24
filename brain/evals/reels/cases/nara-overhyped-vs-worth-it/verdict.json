@@ -1,0 +1,11 @@
+{
+ "slug": "nara-overhyped-vs-worth-it",
+ "spec": "reel/specs/nara-overhyped-vs-worth-it.json",
+ "video": "reel/out/nara-overhyped-vs-worth-it.mp4",
+ "why_in_set": "vs Reel 25 Dec ~15:10 MYT, wording D (OVERHYPED / WORTH IT), Nara edition, 3 pairs: Great Buddha at noon -> at 8 am (¥800 cash); Kofukuji pagoda under repair -> Nigatsudo (free, 24 h, sunset); Kasuga ¥700 inner shrine closed 20 Dec-7 Jan -> free grounds + 25-min walk down. 38.8 s, TODAIJI (Discover todaiji-kasuga + loop guide).",
+ "judge": {
+  "J1 visuals match each sentence (Nara deer, Daibutsuden crowd, Daibutsuden empty in morning light, Kofukuji Nan'endo, Nara hillside view at sunset, deer on lawn, Kasuga bronze-lantern corridor, hanging lanterns, stone lanterns + deer, Kasuga lanterns, Nara street)": {"pass": true, "why": "all Nara footage/photos; labels name only what is shown or a fact about the pair; tag/clause boundaries within 0.3 s on the stills sheet"},
+  "J2 facts from our guides (nara-todaiji-kasuga-isuien-walking-loop checked 16 Dec, nara-day-trip-or-one-night checked 24 Nov)": {"pass": true, "why": "8:00 opening, ¥800 cash only, Nigatsudo free 24 h, Kasuga inner ¥700 closed 20 Dec-7 Jan, grounds 7:00-17:00, ~25 min back, pagoda under repair"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowd shots are wide (Daibutsuden from the courtyard), street passer-by small"}
+ }
+}
