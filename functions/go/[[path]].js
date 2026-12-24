@@ -283,7 +283,11 @@ const MAP = {
 "klook/kyoto-first-trip-how-many-days-where-to": "https://klook.tpx.lu/ytdg4nXP",
 "klook/tokyo-disneyland-or-disneysea-which-park": "https://klook.tpx.lu/2FawIgGJ",
 "klook/sagano-romantic-train": "https://klook.tpx.lu/dKZwN4QC",
-"klook/kimono-kyoto": "https://klook.tpx.lu/ehHgahS6"
+"klook/kimono-kyoto": "https://klook.tpx.lu/ehHgahS6",
+"klook/kyoto-kimono-rental-where-to-rent-what": "https://klook.tpx.lu/ehHgahS6",
+"klook/narita-or-haneda-limousine-bus-or-train": "https://klook.tpx.lu/Tr8byokJ",
+"klook/osaka-observation-decks-harukas-300": "https://klook.tpx.lu/MO1IcfRw",
+"klook/sagano-romantic-train-tickets-arashiyama": "https://klook.tpx.lu/dKZwN4QC"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
