@@ -12,7 +12,7 @@
  "sharp_fit": true,
  "slug": "sushi-in-japan-dont-dip-the-rice",
  "format": "wrongway",
- "test": "wrongway",
+ "test": "dd-a",
  "keyword": "EKIBEN",
  "ending_kind": "niche",
  "angle": "things-to-do",
@@ -30,18 +30,18 @@
   "chef"
  ],
  "pronounce": [],
- "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). | dd-a test (PLAYBOOK 24 Dec 15:30/15:25): re-titled by the conversational rule; dd-b twin for this pair still to make.",
  "promise": "Facts: japan.travel/en/guide/sushi-in-japan (JNTO, read 24 Dec 2026): 'Dip with neta (topping) first. Don't dunk the shari (rice) into the soy sauce. Dipping shari directly absorbs too much soy sauce, so it can overwhelm the sushi'; 'hands are perfectly acceptable as well'; kaitenzushi: 'you may take plates freely off the conveyor belt but never put a plate back'; 'Different colored plates will have different prices'; 'you can order directly from them [the chefs] as opposed to selecting something from the belt'. Source pool: brain/reel-facts-50-2026-12-23.md #9 + #10. DM: EKIBEN = food-near-tokyo-station (lists Kantaro standing sushi, Sanchoku Kaitenzushi Kantaro conveyor sushi, Nemuro Hanamaru conveyor sushi in KITTE, with hours).",
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "Sushi in Japan?",
-   "Never do these 2"
+   "Dip the fish,",
+   "not the rice"
   ],
-  "short": "Sushi in Japan?|Never do these 2"
+  "short": "Dip the fish,|not the rice"
  },
  "cover": {
-  "title": "Sushi in Japan?|[Never do these 2]",
+  "title": "Sushi: dip the fish,|[not the rice]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "su_31561018.mp4",
@@ -59,8 +59,8 @@
    ],
    "clauses": [
     [
-     "Sushi in Japan? Never do these two.",
-     "Sushi in Japan? Never do these two."
+     "Sushi tip: dip the fish, not the rice.",
+     "Sushi tip: dip the fish, not the rice."
     ]
    ]
   },
@@ -195,23 +195,26 @@
    ]
   }
  ],
- "caption": "Sushi in Japan? Never do these 2 🍣\nFirst time in Japan\n\n1️⃣ Dip the fish, not the rice\nDunking the rice side in soy sauce soaks up too much and drowns the fish. Turn the piece over and dip the fish side first. Eating sushi with your hands is fine too.\n\n2️⃣ Never put a plate back on the belt\nAt conveyor-belt sushi you can take any plate you like, but once it's off the belt it stays with you. Plate colours show the price. Want something that isn't going round? Order it straight from the chef.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the sushi spots by Tokyo Station.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Sushi #JapanEtiquette",
+ "caption": "Eating sushi in Japan? Dip the fish, not the rice 🍣\nFirst time in Japan\n\n1️⃣ Dip the fish, not the rice\nDunking the rice side in soy sauce soaks up too much and drowns the fish. Turn the piece over and dip the fish side first. Eating sushi with your hands is fine too.\n\n2️⃣ Never put a plate back on the belt\nAt conveyor-belt sushi you can take any plate you like, but once it's off the belt it stays with you. Plate colours show the price. Want something that isn't going round? Order it straight from the chef.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the sushi spots by Tokyo Station.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Sushi #JapanEtiquette",
  "sfx": [
   [
-   7.66,
+   7.55,
    "stamp_no"
   ],
   [
-   10.78,
+   10.67,
    "stamp_yes"
   ],
   [
-   17.35,
+   17.24,
    "stamp_no"
   ],
   [
-   24.07,
+   23.96,
    "stamp_yes"
   ]
- ]
+ ],
+ "retitled": "24 Dec 17:00 MYT conversational-title rule (Ling 24 Dec 15:04): was 'Sushi in Japan? Never do these 2 🍣' / spoken 'Sushi in Japan? Never do these two.'",
+ "pair": "4",
+ "pair_topic": "sushi/restaurants"
 }

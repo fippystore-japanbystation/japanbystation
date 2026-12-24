@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "japan-carry-your-passport-v2",
+ "format": "wrongway",
+ "test": "rules",
+ "ending_kind": "city",
+ "keyword": "TOKYO",
+ "guide": "tokyo-where-to-stay-first-trip",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "angle": "first-timer-rules",
+ "opening_type": "c-dont-mistake",
+ "hook_type": "<SITUATION>? DON'T (do/don't, footage + DON'T / DO THIS tags, no cutaway), 50-facts #14 + #24",
+ "opening_clip": "pexels:28883550 Shibuya Crossing at night, crowds crossing (moving, bright)",
+ "emph": [
+  "7",
+  "5",
+  "20"
+ ],
+ "pronounce": [],
+ "sfx": [
+  [
+   2.1,
+   "stamp_no"
+  ],
+  [
+   11.7,
+   "stamp_yes"
+  ],
+  [
+   14.9,
+   "stamp_no"
+  ],
+  [
+   22.2,
+   "stamp_yes"
+  ]
+ ],
+ "promise": "Do/don't Reel, 50-facts #14 (passport) + #24 (found a wallet), sources read THIS RUN: JNTO local laws page ('Be sure to carry your passport with you at all times as a form of identification'); GOV.UK Japan safety and security ('You must always carry your passport or Japanese residence card with you. The police can arrest you if you cannot show proof...'); National Police Agency English lost-property page pickedup-road ('any police station or police box', report within 7 days or forfeit finder's rights, reward 5%-20% of the value if the owner is found, claiming it as your own can be prosecuted as Embezzlement of Lost Property). No fine figures (only news sources). Ending = city (TOKYO = Tokyo first-trip guide). Remake of the deleted 'Passport in the hotel safe? Don't' (Ling 24 Dec 15:07); facts as read 24 Dec 07:00 MYT the same day.",
+ "grader_note": "Q2 speed: 1.0 on purpose for the do/don't format (Ling 23 Dec 17:44).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "Carry your passport",
+   "Police can ask for it"
+  ],
+  "short": "Carry your passport|Police can ask for it"
+ },
+ "cover": {
+  "title": "In Japan, carry|[your passport]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "pp_28883550.mp4",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "pp_28883550.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "In Japan, carry your passport. Police can ask.",
+     "In Japan, carry your passport. Police can ask."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "pp_7308237.mp4",
+     0.5,
+     {
+      "tag": "DON'T",
+      "color": "red",
+      "place": "Passport left in the room"
+     }
+    ],
+    [
+     "pp_39060937.mp4",
+     1.0
+    ],
+    [
+     "pp_38298405.mp4",
+     0.5
+    ],
+    [
+     "pp_7010548.mp4",
+     1.0,
+     {
+      "tag": "DO THIS",
+      "color": "green",
+      "place": "Carry it on you"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: in Japan, visitors must carry their passport at all times.",
+     "One: in Japan, visitors must carry their passport at all times."
+    ],
+    [
+     "Police can ask to see it, and the UK government warns you can be arrested without it.",
+     "Police can ask to see it, and the UK government warns you can be arrested without it."
+    ],
+    [
+     "You'll also need it for tax-free shopping.",
+     "You'll also need it for tax-free shopping."
+    ],
+    [
+     "So take it out of the safe, and keep it zipped on you.",
+     "So take it out of the safe, and keep it zipped on you."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Carry your passport",
+    "small": "At all times · police can ask"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "pp_35072497.mp4",
+     0.5,
+     {
+      "tag": "DON'T",
+      "color": "red",
+      "place": "Keep what you find"
+     }
+    ],
+    [
+     "pp_36021186.mp4",
+     0.5
+    ],
+    [
+     "pp_27974579.mp4",
+     1.0,
+     {
+      "tag": "DO THIS",
+      "color": "green",
+      "place": "Hand it in within 7 days"
+     }
+    ],
+    [
+     "pp_32979970.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: you find a wallet on the street. Don't keep it.",
+     "Two: you find a wallet on the street. Don't keep it."
+    ],
+    [
+     "In Japan, that can be a crime: embezzlement of lost property.",
+     "In Japan, that can be a crime: embezzlement of lost property."
+    ],
+    [
+     "Take it to any police box within seven days. If the owner is found, you can claim five to twenty percent.",
+     "Take it to any police box within 7 days. If the owner is found, you can claim 5 to 20%."
+    ],
+    [
+     "Phones and cards always go back to the owner.",
+     "Phones and cards always go back to the owner."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Found it? Police box",
+    "small": "Within 7 days · reward 5-20%"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "pp_32979972.mp4",
+     1.0
+    ],
+    [
+     "pp_7010563.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for our Tokyo first trip guide.",
+     "Send this to your travel mate. Comment DM for our Tokyo first-trip guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "In Japan, carry your passport. Police can ask for it 🛂\nFirst time in Japan\n\n1️⃣ Carry your passport, always\nJapan's tourism board says to carry your passport with you at all times as ID, and the UK government's travel advice warns that police can arrest you if you can't show proof of your status. Keep it zipped on you, not in the room safe. You'll also show it for tax-free shopping.\n\n2️⃣ Found a wallet? Hand it in\nTake anything you find to any police box (koban) or police station within 7 days. Keeping it can be prosecuted as embezzlement of lost property. If the owner is found, the finder can claim 5–20% of its value (National Police Agency). Phones, cards and IDs always go back to the owner.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo first-trip guide.\n\n🎥 Video clips: Pexels.\n\n#Japan #JapanTravel #JapanTips #FirstTimeInJapan #Tokyo",
+ "recut_of": "japan-passport-and-lost-wallet-2-rules (deleted by Ling 24 Dec 15:07: title not conversational)"
+}

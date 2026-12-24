@@ -12,7 +12,7 @@
  "sharp_fit": true,
  "slug": "ramen-shop-japan-dont-sit-down-first",
  "format": "wrongway",
- "test": "wrongway",
+ "test": "dd-a",
  "keyword": "JINGISUKAN",
  "ending_kind": "niche",
  "guide": "sapporo-everyday-eats-jingisukan-miso-ramen",
@@ -29,18 +29,18 @@
   "sit"
  ],
  "pronounce": [],
- "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). | dd-a test (PLAYBOOK 24 Dec 15:30/15:25): re-titled by the conversational rule; dd-b twin for this pair still to make.",
  "promise": "Facts: sapporo.travel 'How to order with a meal ticket' (read 24 Dec 2026): at restaurants with a meal-ticket machine near the entrance, purchase a meal ticket before taking a seat; insert the money, press the button for your order; the ticket comes out in the lower compartment; hand it to a staff member; machine menus are often only in Japanese, use the photos. japan-guide.com/e/e2040.html (read 24 Dec 2026): many ramen and gyudon restaurants sell meal tickets at a vending machine near the entrance, handed to staff; if not served, free water or tea is usually available for self service somewhere in the restaurant. Source pool: brain/reel-facts-50-2026-12-23.md #7 + spare 'free water'. DM: JINGISUKAN = What to eat in Sapporo (miso ramen places) (ending_kind niche).",
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "Ramen shop in Japan?",
-   "Don't sit down first"
+   "Buy the ticket",
+   "before you sit"
   ],
-  "short": "Ramen shop?|Don't sit down first"
+  "short": "Buy the ticket|before you sit"
  },
  "cover": {
-  "title": "Ramen shop?|[Don't sit down first]",
+  "title": "Ramen shop: buy the ticket|[before you sit]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "rm_40852824.mp4",
@@ -58,8 +58,8 @@
    ],
    "clauses": [
     [
-     "Ramen shop in Japan? Don't sit down first.",
-     "Ramen shop in Japan? Don't sit down first."
+     "Ramen shops: buy your ticket before you sit.",
+     "Ramen shops: buy your ticket before you sit."
     ]
    ]
   },
@@ -173,23 +173,26 @@
    ]
   }
  ],
- "caption": "Ramen shop in Japan? Don't sit down first 🍜\nFirst time in Japan\n\n1️⃣ Buy the ticket before you sit\nMany ramen and gyudon shops sell meal tickets from a machine by the door. Put in your money, press the button with the photo of your bowl (the menu is often only in Japanese), take the ticket from the slot below and hand it to the staff. Then sit down.\n\n2️⃣ Water is free, and often self-service\nIf nobody brings it, look for a jug or a water machine somewhere in the shop and pour your own.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Sapporo food guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Ramen #JapanEtiquette",
+ "caption": "At a ramen shop in Japan, buy the ticket before you sit 🍜\nFirst time in Japan\n\n1️⃣ Buy the ticket before you sit\nMany ramen and gyudon shops sell meal tickets from a machine by the door. Put in your money, press the button with the photo of your bowl (the menu is often only in Japanese), take the ticket from the slot below and hand it to the staff. Then sit down.\n\n2️⃣ Water is free, and often self-service\nIf nobody brings it, look for a jug or a water machine somewhere in the shop and pour your own.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Sapporo food guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Ramen #JapanEtiquette",
  "sfx": [
   [
-   8.13,
+   7.72,
    "stamp_no"
   ],
   [
-   10.61,
+   10.19,
    "stamp_yes"
   ],
   [
-   19.91,
+   19.49,
    "stamp_no"
   ],
   [
-   20.85,
+   20.44,
    "stamp_yes"
   ]
- ]
+ ],
+ "retitled": "24 Dec 17:00 MYT conversational-title rule (Ling 24 Dec 15:04): was 'Ramen shop in Japan? Don't sit down first 🍜' / spoken 'Ramen shop in Japan? Don't sit down first.'",
+ "pair": "5",
+ "pair_topic": "ramen shop"
 }

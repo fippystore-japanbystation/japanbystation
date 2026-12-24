@@ -12,7 +12,7 @@
  "sharp_fit": true,
  "slug": "shoes-off-in-japan-dont-do-these-2",
  "format": "wrongway",
- "test": "wrongway",
+ "test": "dd-a",
  "keyword": "KYOTO",
  "ending_kind": "city",
  "guide": "kyoto-where-to-stay-first-trip",
@@ -29,18 +29,18 @@
   "toilet"
  ],
  "pronounce": [],
- "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). | dd-a test (PLAYBOOK 24 Dec 15:30/15:25): re-titled by the conversational rule; dd-b twin for this pair still to make.",
  "promise": "Facts: japan-guide.com/e/e2001.html (read 24 Dec 2026): the genkan is the border between inside and outside; don't step onto the elevated floor in outdoor footwear; it's good manners to turn your shoes to point to the door; slippers are provided; separate toilet slippers are often provided; regular slippers stay outside the toilet door; don't forget to remove the toilet slippers after use, a common faux pas among foreign travellers; the rules apply to homes, many traditional ryokan, some restaurants and the indoor sections of many temples and castles. Source pool: brain/reel-facts-50-2026-12-23.md #49. DM: KYOTO = first-trip Kyoto guide (ending_kind city).",
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "Shoes off in Japan?",
-   "Don't do these 2"
+   "Shoes off",
+   "before the step"
   ],
-  "short": "Shoes off in Japan?|Don't do these 2"
+  "short": "Shoes off|before the step"
  },
  "cover": {
-  "title": "Shoes off in Japan?|[Don't do these 2]",
+  "title": "Shoes off|[before the step]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "sp_36672923.mp4",
@@ -58,8 +58,8 @@
    ],
    "clauses": [
     [
-     "Shoes off in Japan? Don't do these two.",
-     "Shoes off in Japan? Don't do these two."
+     "In Japanese inns, shoes off before the step.",
+     "In Japanese inns, shoes off before the step."
     ]
    ]
   },
@@ -176,23 +176,26 @@
    ]
   }
  ],
- "caption": "Shoes off in Japan? Don't do these 2 👟\nFirst time in Japan\n\n1️⃣ Don't step up in your shoes\nMany ryokan inns, temple halls, some restaurants and homes have a raised floor just inside the door. Up there counts as inside. Take your shoes off on the low part, step up, put on the slippers, then turn your shoes to face the door.\n\n2️⃣ Toilet slippers stay in the toilet\nThe toilet often has its own slippers. Leave your room slippers outside the door and wear those inside. Walking back out in them is a common slip-up for visitors: swap back at the door.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Kyoto travel guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Ryokan #JapanEtiquette",
+ "caption": "In Japanese inns and homes, take your shoes off before the step 👟\nFirst time in Japan\n\n1️⃣ Don't step up in your shoes\nMany ryokan inns, temple halls, some restaurants and homes have a raised floor just inside the door. Up there counts as inside. Take your shoes off on the low part, step up, put on the slippers, then turn your shoes to face the door.\n\n2️⃣ Toilet slippers stay in the toilet\nThe toilet often has its own slippers. Leave your room slippers outside the door and wear those inside. Walking back out in them is a common slip-up for visitors: swap back at the door.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Kyoto travel guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Ryokan #JapanEtiquette",
  "sfx": [
   [
-   7.45,
+   7.66,
    "stamp_no"
   ],
   [
-   9.25,
+   9.46,
    "stamp_yes"
   ],
   [
-   20.5,
+   20.7,
    "stamp_no"
   ],
   [
-   22.8,
+   23.0,
    "stamp_yes"
   ]
- ]
+ ],
+ "retitled": "24 Dec 17:00 MYT conversational-title rule (Ling 24 Dec 15:04): was 'Shoes off in Japan? Don't do these 2 👟' / spoken 'Shoes off in Japan? Don't do these two.'",
+ "pair": "2",
+ "pair_topic": "inns/homes"
 }

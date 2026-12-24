@@ -87,6 +87,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 24 Dec 12:20 MYT: pexels 36326784 (sapporo-packed-vs-worth-it-1, f vs P) · 34183479 (asakusa-skip-nakamise-shop-kappabashi, a)
 - 24 Dec 13:50 MYT: pexels 37565025 (otaru-winter-dark-by-4-book-these-2, d, payoff1s) · 39533079 → 19756871 (tokyo-snow-day-train-or-bus, a, direct) · 20666700 (kyoto-besides-matcha-eat-these-2, e, early5)
 
+- 24 Dec 17:20 MYT: pexels 28883550 (japan-carry-your-passport-v2, c) · 34987892 (tokyo-tickets-skip-these-3-mistakes, f vs-skip, must-book) · 29006525 → commons SNW entrance (usj-ticket-wont-get-you-into-mario, d, must-book)
 - 24 Dec 16:30 MYT: pexels 27132823 (hakone-one-night-leave-the-suitcase, c) · commons 251129 Yubatake Kusatsu 03 → pexels 41121554 (kusatsu-hot-springs-take-the-4000-yen-bus, b, direct) · pexels 37938554 (tokyo-old-sweets-3-for-under-1200-yen, d, payoff1s)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)

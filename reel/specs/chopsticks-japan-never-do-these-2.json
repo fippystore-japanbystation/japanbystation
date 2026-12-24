@@ -12,7 +12,7 @@
  "sharp_fit": true,
  "slug": "chopsticks-japan-never-do-these-2",
  "format": "wrongway",
- "test": "wrongway",
+ "test": "dd-a",
  "keyword": "SHOPPING",
  "ending_kind": "shopping",
  "angle": "things-to-do",
@@ -30,18 +30,18 @@
   "other end"
  ],
  "pronounce": [],
- "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). Shopping ending by design (ending_kind shopping, Ling 23 Dec 18:56), so the DM-ending wording check may fail.",
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). Shopping ending by design (ending_kind shopping, Ling 23 Dec 18:56), so the DM-ending wording check may fail. | dd-a test (PLAYBOOK 24 Dec 15:30/15:25): re-titled by the conversational rule; dd-b twin for this pair still to make.",
  "promise": "Facts: japan-guide.com/e/e2039.html (read 23 Dec 2026): do not stick chopsticks into your food, especially rice, which is done only at funerals with rice put onto the altar; do not pass food directly from your chopsticks to another's, a funeral tradition involving the bones of a cremated body; if you have already eaten with your chopsticks, use the opposite end to take food from a shared plate; when not using them, lay them down in front of you with the tips to the left. Source pool: brain/reel-facts-50-2026-12-23.md #1. DM: SHOPPING = free Japan shopping guide (ending_kind shopping).",
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "Chopsticks in Japan?",
-   "Never do these 2"
+   "Never stand chopsticks",
+   "in your rice"
   ],
-  "short": "Chopsticks in Japan?|Never do these 2"
+  "short": "Never stand chopsticks|in your rice"
  },
  "cover": {
-  "title": "Chopsticks in Japan?|[Never do these 2]",
+  "title": "Never stand chopsticks|[in your rice]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "ch_8908333.mp4",
@@ -59,8 +59,8 @@
    ],
    "clauses": [
     [
-     "Chopsticks in Japan? Never do these two.",
-     "Chopsticks in Japan? Never do these two."
+     "In Japan, never stand chopsticks in rice.",
+     "In Japan, never stand chopsticks in rice."
     ]
    ]
   },
@@ -194,23 +194,26 @@
    ]
   }
  ],
- "caption": "Chopsticks in Japan? Never do these 2 🥢\nFirst time in Japan\n\n1️⃣ Never stand them up in your rice\nChopsticks standing upright in a bowl of rice is how rice is placed on a funeral altar. Taking a break? Lay them down in front of you on the rest, tips to the left.\n\n2️⃣ Never pass food from chopsticks to chopsticks\nAt a funeral, that's how the bones are passed after a cremation. Put the food on their plate instead. Taking from a shared plate after you've started eating? Use the other end of your chopsticks.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #JapaneseFood #JapanEtiquette",
+ "caption": "In Japan, never stand your chopsticks up in rice 🥢\nFirst time in Japan\n\n1️⃣ Never stand them up in your rice\nChopsticks standing upright in a bowl of rice is how rice is placed on a funeral altar. Taking a break? Lay them down in front of you on the rest, tips to the left.\n\n2️⃣ Never pass food from chopsticks to chopsticks\nAt a funeral, that's how the bones are passed after a cremation. Put the food on their plate instead. Taking from a shared plate after you've started eating? Use the other end of your chopsticks.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #JapaneseFood #JapanEtiquette",
  "sfx": [
   [
-   6.13,
+   6.17,
    "stamp_no"
   ],
   [
-   14.92,
+   14.96,
    "stamp_yes"
   ],
   [
-   17.29,
+   17.33,
    "stamp_no"
   ],
   [
-   21.67,
+   21.71,
    "stamp_yes"
   ]
- ]
+ ],
+ "retitled": "24 Dec 17:00 MYT conversational-title rule (Ling 24 Dec 15:04): was 'Chopsticks in Japan? Never do these 2 🥢' / spoken 'Chopsticks in Japan? Never do these two.'",
+ "pair": "3",
+ "pair_topic": "eating"
 }

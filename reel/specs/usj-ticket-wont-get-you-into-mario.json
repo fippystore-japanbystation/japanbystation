@@ -1,0 +1,174 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "usj-ticket-wont-get-you-into-mario",
+ "format": "list",
+ "test": "must-book",
+ "must_book": true,
+ "keyword": "USJ",
+ "guide": "usj-tickets-what-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Osaka this winter",
+ "opening_type": "d-place",
+ "hook_type": "what people get wrong (must-book job 1, Ling 24 Dec 14:53)",
+ "opening_clip": "pexels:29006525 Dotonbori canal boat by day, Osaka (moving)",
+ "emph": [
+  "free",
+  "app",
+  "¥8,400",
+  "early"
+ ],
+ "pronounce": [
+  "Nintendo"
+ ],
+ "promise": "Must-book Reel, facts from usj-tickets-what-to-book (USJ official pages checked 6 Dec 2026): Super Nintendo World needs a free Area Timed Entry Ticket, got in the official USJ app only after your ticket has gone through the park gate, or in advance with certain Express Passes / select agencies; free timed tickets can stop early on busy days -> be at the gate before opening with the app installed and logged in. From 1 Sep 2026 adult 1-Day Studio Pass starts at ¥8,400; each date's price may rise within a set range after sales open as it fills; a ticket already bought keeps its price. Universal Holiday Wonders 13 Nov 2026 - 17 Jan 2027. DM USJ = USJ ticket guide + Klook USJ line.",
+ "hook": {
+  "tag": "OSAKA",
+  "lines": [
+   "Your USJ ticket",
+   "won't get you into Mario"
+  ],
+  "short": "Your USJ ticket|won't get you into Mario"
+ },
+ "cover": {
+  "title": "Your USJ ticket|[won't get you into Mario]",
+  "category": "OSAKA",
+  "color": "coral",
+  "clip": "us_snw.jpg",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "us_29006525.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Your Universal ticket won't get you into Mario.",
+     "Your USJ ticket won't get you into Mario."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "us_snw.jpg"
+    ],
+    [
+     "us_gate.jpg"
+    ],
+    [
+     "us_8830587.mp4",
+     0.5
+    ],
+    [
+     "us_31387676.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Super Nintendo World needs a second ticket. It's free.",
+     "One: Super Nintendo World needs a 2nd ticket. It's free."
+    ],
+    [
+     "You get it in the U S J app, after the park gate.",
+     "You get it in the USJ app, after the park gate."
+    ],
+    [
+     "On busy days, they run out early.",
+     "Busy days: they run out early."
+    ],
+    [
+     "Or book an Express Pass that includes a Mario entry time.",
+     "Or: an Express Pass with a Mario entry time."
+    ],
+    [
+     "So be at the gate before opening, app logged in.",
+     "Be at the gate before opening, app logged in."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Mario area: free timed ticket",
+    "small": "In the app, after the gate"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "us_7567650.mp4",
+     0.5
+    ],
+    [
+     "us_39438148.mp4",
+     0.5
+    ],
+    [
+     "us_37958905.mp4",
+     0.5
+    ],
+    [
+     "us_14184237.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the ticket price climbs as your date fills up.",
+     "Two: the price climbs as your date fills up."
+    ],
+    [
+     "Adult one-day passes start at eight thousand four hundred yen.",
+     "1-day pass: from ¥8,400."
+    ],
+    [
+     "Buy as soon as your date is fixed. If it goes up later, you don't pay more.",
+     "Buy once your date is fixed. Later rises don't hit you."
+    ],
+    [
+     "Christmas to mid January is busier, so book further ahead.",
+     "Christmas to mid-January: book further ahead."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Buy early: from ¥8,400",
+    "small": "Your price stays as bought"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "us_40692169.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our U S J ticket guide.",
+     "Comment DM for our USJ ticket guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Your USJ ticket won't get you into Mario 🍄🎢\nOsaka this winter\n\n1️⃣ Super Nintendo World needs a second, free ticket\nYour park ticket alone usually isn't enough for the Mario area: you need a free Area Timed Entry Ticket. You get it in the official USJ app, but only after your ticket has gone through the park gate (or in advance with certain Express Passes). On busy days the free tickets can run out early, so be at the gate before opening with the app installed and logged in.\n\n2️⃣ Buy the park ticket early\nFor visits from 1 September 2026, an adult 1-Day Studio Pass starts at ¥8,400, and each date's price can go up after sales open as it fills. A ticket you've already bought keeps its price. Christmas and New Year (Universal Holiday Wonders runs to 17 January) are busier.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our USJ ticket guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: archive 2025 ark (CC0), Tokumeigakarinoaoshima (CC BY-SA 4.0).\n\n#Osaka #USJ #UniversalStudiosJapan #JapanTravel #OsakaTravel"
+}

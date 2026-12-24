@@ -12,7 +12,7 @@
  "sharp_fit": true,
  "slug": "shrine-in-japan-dont-drink-from-the-ladle",
  "format": "wrongway",
- "test": "wrongway",
+ "test": "dd-a",
  "keyword": "MEIJI",
  "ending_kind": "niche",
  "guide": "meiji-jingu-harajuku-hours-how-long",
@@ -29,18 +29,18 @@
   "twice"
  ],
  "pronounce": [],
- "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44).",
+ "grader_note": "Q2 speed: 1.0 on purpose for the wrongway format (Ling 23 Dec 17:44). | dd-a test (PLAYBOOK 24 Dec 15:30/15:25): re-titled by the conversational rule; dd-b twin for this pair still to make.",
  "promise": "Facts: JNTO japan.travel/en/guide/shrine-and-temple-traditions (read 24 Dec 2026): ladle in the right hand, pour water over your left hand; ladle in the left hand, pour over your right hand; pour water into your left hand, rinse your mouth and spit the water out beside the fountain; never touch the ladle directly to your mouth. At the altar: coin into the offering box, ring the bell, bow twice, clap twice, pray with hands together, bow once more. Temples: no need to clap. Cross-checked japan-guide.com/e/e2057.html (same steps; bell before the procedure; temple = coin + short prayer). Source pool: brain/reel-facts-50-2026-12-23.md #48. DM: MEIJI = Meiji Jingu guide (ending_kind niche).",
  "hook": {
   "tag": "FIRST TIME IN JAPAN",
   "lines": [
-   "Shrine visit in Japan?",
-   "Don't do these 2"
+   "At a shrine, don't",
+   "drink from the ladle"
   ],
-  "short": "Shrine visit?|Don't do these 2"
+  "short": "At a shrine, don't|drink from the ladle"
  },
  "cover": {
-  "title": "Shrine visit?|[Don't do these 2]",
+  "title": "At a shrine, don't|[drink from the ladle]",
   "category": "FIRST TIME IN JAPAN",
   "color": "coral",
   "clip": "sh_36673718.mp4",
@@ -58,8 +58,8 @@
    ],
    "clauses": [
     [
-     "Shrine visit in Japan? Don't do these two.",
-     "Shrine visit in Japan? Don't do these two."
+     "At a shrine, don't drink from the ladle.",
+     "At a shrine, don't drink from the ladle."
     ]
    ]
   },
@@ -189,23 +189,26 @@
    ]
   }
  ],
- "caption": "Shrine visit in Japan? Don't do these 2 ⛩️\nFirst time in Japan\n\n1️⃣ Don't drink from the ladle\nThe water basin is for cleaning your hands, and everyone uses the same ladles. Hold it in your right hand and pour on your left hand, then switch and pour on your right. Pour a little into your left hand, rinse your mouth and spit beside the basin. The ladle never touches your mouth.\n\n2️⃣ Clap at shrines, not at temples\nAt a shrine hall: a coin into the box, ring the bell if there is one, bow twice, clap twice, pray, bow once more. At a Buddhist temple there's no clapping: a coin and a quiet prayer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Meiji Jingu guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Shrine #JapanEtiquette",
+ "caption": "At a shrine in Japan, don't drink from the ladle ⛩️\nFirst time in Japan\n\n1️⃣ Don't drink from the ladle\nThe water basin is for cleaning your hands, and everyone uses the same ladles. Hold it in your right hand and pour on your left hand, then switch and pour on your right. Pour a little into your left hand, rinse your mouth and spit beside the basin. The ladle never touches your mouth.\n\n2️⃣ Clap at shrines, not at temples\nAt a shrine hall: a coin into the box, ring the bell if there is one, bow twice, clap twice, pray, bow once more. At a Buddhist temple there's no clapping: a coin and a quiet prayer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Meiji Jingu guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Shrine #JapanEtiquette",
  "sfx": [
   [
-   6.63,
+   5.96,
    "stamp_no"
   ],
   [
-   9.64,
+   8.98,
    "stamp_yes"
   ],
   [
-   19.8,
+   19.14,
    "stamp_yes"
   ],
   [
-   21.92,
+   21.26,
    "stamp_no"
   ]
- ]
+ ],
+ "retitled": "24 Dec 17:00 MYT conversational-title rule (Ling 24 Dec 15:04): was 'Shrine visit in Japan? Don't do these 2 ⛩️' / spoken 'Shrine visit in Japan? Don't do these two.'",
+ "pair": "1",
+ "pair_topic": "temples/shrines"
 }

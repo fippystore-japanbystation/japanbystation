@@ -1,0 +1,228 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-tickets-skip-these-3-mistakes",
+ "format": "vs",
+ "test": "vs-skip",
+ "must_book": true,
+ "viral": true,
+ "keyword": "SKYTREE",
+ "guide": "tokyo-skytree-or-tokyo-tower",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "opening_type": "f-skip-go-here",
+ "hook_type": "SKIP / GO HERE (wording A), 3 pairs, category: must-book tickets (Ling 24 Dec 14:53 job 1)",
+ "opening_clip": "pexels:34987892 Tokyo Skytree at sunset, people looking up (moving)",
+ "emph": [
+  "¥500",
+  "¥3,400",
+  "¥3,800",
+  "4 pm",
+  "midnight"
+ ],
+ "pronounce": [
+  "Skytree",
+  "Shibuya",
+  "teamLab"
+ ],
+ "promise": "vs Reel, must-book tickets, all from our pages: tokyo-skytree-or-tokyo-tower (official sites checked 13 Dec 2026: Skytree Tembo Deck from ¥1,800 online, counter/machines +¥500 each, counter can stop selling on busy days, mid-Dec sunset ~16:30 so a 16:00 slot = daylight + sunset + lights), shibuya-sky-tickets-sunset (official site checked 14 Dec 2026: 20-min slots on sale 2 weeks ahead from midnight Japan time, ¥3,400 online from 15:00 / ¥3,700 counter, a slot sold out online can't be sold at the counter either), teamlab-planets-or-borderless (teamlab.art checked 12 Dec 2026: no tickets sold on site, timed tickets online, adults ¥3,800 dynamic, 8:00-22:00). DM SKYTREE = Skytree vs Tower vs Shibuya Sky page + Klook Skytree line.",
+ "hook": {
+  "tag": "TOKYO TICKETS",
+  "lines": [
+   "Booking Tokyo tickets?",
+   "Skip these 3 mistakes"
+  ],
+  "short": "Tokyo tickets:|skip these 3 mistakes"
+ },
+ "cover": {
+  "title": "Booking Tokyo tickets?|[Skip these 3 mistakes]",
+  "category": "TOKYO TICKETS",
+  "color": "sun",
+  "clip": "tk_34987892.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tk_34987892.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Booking Tokyo tickets? Skip these three mistakes.",
+     "Booking Tokyo tickets? Skip these 3 mistakes."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tk_34988078.mp4",
+     0.3,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Skytree counter: +¥500"
+     }
+    ],
+    [
+     "tk_35078153.mp4",
+     0.5,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Online, a 4 pm slot"
+     }
+    ],
+    [
+     "tk_41317466.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "One: buying Skytree tickets at the counter. Five hundred yen more, each.",
+     "One: Skytree at the counter? ¥500 more each."
+    ],
+    [
+     "On busy days, the counter can stop selling.",
+     "Busy days: the counter can stop selling."
+    ],
+    [
+     "Book online. A four p m slot gets sunset and the lights.",
+     "Book online: a 4 pm slot = sunset + lights."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Skytree: book online",
+    "small": "Counter +¥500 · 4 pm slot"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tk_28883548.mp4",
+     0.3,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Sunset, no booking"
+     }
+    ],
+    [
+     "tk_shibuyasky.jpg",
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Shibuya Sky, booked"
+     }
+    ],
+    [
+     "tk_37590959.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Shibuya Sky at sunset, without a booking.",
+     "Two: Shibuya Sky at sunset, no booking?"
+    ],
+    [
+     "Sold out online means sold out at the counter too.",
+     "Sold out online = sold out at the counter."
+    ],
+    [
+     "Book two weeks ahead, from midnight Japan time. Sunset slots, three thousand four hundred yen.",
+     "Book 2 weeks ahead, midnight Japan time. Sunset: ¥3,400."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Shibuya Sky: 2 weeks ahead",
+    "small": "Sunset slots ¥3,400 online"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tk_planets_out.jpg",
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "teamLab Planets door"
+     }
+    ],
+    [
+     "tk_planets_in.jpg",
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Timed slot, online"
+     }
+    ],
+    [
+     "tk_29179020.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: turning up at teamLab Planets. There are no tickets at the door.",
+     "Three: teamLab Planets? No tickets at the door."
+    ],
+    [
+     "Buy a timed slot online. About three thousand eight hundred yen, open from eight a m.",
+     "Timed slot online: ~¥3,800, opens 8 am."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "teamLab Planets: book a slot",
+    "small": "No door sales · ~¥3,800"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tk_41366564.mp4",
+     0.5
+    ],
+    [
+     "tk_36724293.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo viewpoint ticket guide.",
+     "Comment DM for our Tokyo viewpoint ticket guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Booking Tokyo tickets? Skip these 3 mistakes 🗼🎟️\nTokyo this winter\n\n1️⃣ Skytree at the counter → book online\nTickets at the counter or machines cost ¥500 more each, and on busy days the counter can stop selling. Online, the Tembo Deck (350 m) starts at ¥1,800. In December the sun sets around 16:30, so a 16:00 slot gets daylight, sunset and the city lights in one go.\n\n2️⃣ Shibuya Sky at sunset with no booking → book 2 weeks ahead\nTickets go on sale two weeks before the date, from midnight Japan time, in 20-minute slots. When a slot sells out online, the counter can't sell it either. Sunset and night slots (from 15:00) are ¥3,400 online, ¥3,700 at the counter.\n\n3️⃣ teamLab Planets at the door → a timed slot online\nThere are no tickets sold on site. Book a timed slot online first: adults about ¥3,800 (prices change by date), open from 8:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo viewpoint ticket guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Kakidai (CC BY-SA 4.0), Syced (CC0), Sasa0403 (CC BY-SA 4.0).\n\n#Tokyo #TokyoTravel #JapanTravel #TokyoSkytree #JapanTips"
+}
