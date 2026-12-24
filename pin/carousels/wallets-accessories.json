@@ -1,0 +1,23 @@
+{
+ "id": "wallets-accessories",
+ "slides": [
+  {"t": "cover", "photo": "sgate", "sticker": "WALLETS & ACCESSORIES",
+   "h": "Wallets and belts cost <span class=red>less</span> in Japan",
+   "sub": "Six small designer pieces, $87 to $212 less than in the US."},
+  {"t": "items", "photo": "ginzal", "h": "Wallets",
+   "items": [["Prada", "Money Clip", "Saffiano money clip wallet"],
+             ["Prada", "Coin Purse", "Saffiano wallet with coin purse"],
+             ["Chloé", "Alphabet", "Alphabet wallet"]]},
+  {"t": "items", "photo": "mido", "h": "Belts, bracelets & shades",
+   "items": [["Bvlgari", "Braided", "Serpenti Forever chain bracelet"],
+             ["Miu Miu", "Sunglasses", "Runway gradient sunglasses"],
+             ["Chloé", "Belt", "The Iconic thin belt"]]},
+  {"t": "tips", "photo": "sday", "h": "Before you <span class=red>pay</span>",
+   "tips": ["Bring your passport. Shops need it for tax-free.",
+            "Japan prices here are before the tax refund.",
+            "Keep tax-free buys in your hand bag until the airport kiosk.",
+            "Show the staff a photo or the model code."]},
+  {"t": "cta", "photo": "ginza", "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."}
+ ]
+}

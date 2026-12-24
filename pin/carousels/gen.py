@@ -1,5 +1,5 @@
 import json,os,sys
-D=json.load(open('/home/claude/jbs-studio/brain/shopping-items.json'))['free_guide_50']
+D=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../brain/shopping-items.json')))['free_guide_50']
 R=161.5
 P={'ginza':('ginza.jpg','Photo: Ginza 4-chome, CC0, Wikimedia Commons'),
  'ginzal':('ginza-lights.jpg','Photo: Guilhem Vellut, CC BY 2.0, Wikimedia Commons'),

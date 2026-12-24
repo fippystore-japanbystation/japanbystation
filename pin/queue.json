@@ -2861,5 +2861,56 @@
   "posted": true,
   "pin_id": "724516658861467473",
   "posted_at": "2026-12-23 19:4x"
+ },
+ {
+  "id": "car-wallets-accessories",
+  "type": "carousel",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_car_wallets",
+  "title": "Designer wallets cheaper in Japan: Prada, Chloé, Bvlgari, Miu Miu",
+  "description": "Looking for a small designer treat on your Japan trip? A Prada Saffiano wallet with coin purse is about $613 in Japan vs $825 in the US. Swipe for 6 pieces and 4 tips before you pay. #JapanShopping #DesignerWallet #TokyoShopping",
+  "alt_text": "Five slides over Shinsaibashi, Ginza and Midosuji street photos: US vs Japan prices for Prada and Chloé wallets, a Bvlgari bracelet, Miu Miu sunglasses and a Chloé belt, 4 tips before you pay, and the free list of 50.",
+  "priority": "shopping",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/wallets-accessories/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/wallets-accessories/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/wallets-accessories/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/wallets-accessories/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/wallets-accessories/5.jpg?v=1"
+  ],
+  "note": "24 Dec 09:17 run: first NEW carousel after the queue ran out (pin/carousels/wallets-accessories.json)",
+  "posted": false
+ },
+ {
+  "id": "taxfree-1",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/japan-tax-free-refund-at-the-airport",
+  "title": "Japan tax free shopping 2026: how the new airport refund works",
+  "description": "Shopping in Japan this winter? Since 1 November 2026 you pay the full price in the shop and get the tax back later. Scan your passport at the airport customs kiosk before you check in your bags, or the refund can be lost. #JapanShopping #TaxFreeJapan #JapanTravelTips",
+  "alt_text": "Narita Airport Terminal 2 departure lobby with check-in counters. Text: Japan tax-free: kiosk first, then check in.",
+  "image_url": "https://japanbystation.com/pinimg/taxfree-1.jpg?v=1",
+  "priority": "shopping",
+  "note": "24 Dec 09:17 run: shopping slot 2 = our tax-free guide (no queued shopping items left); photo Nanashinodensyaku CC BY-SA 4.0 (pin/src/wm-narita-t2-departures.jpg)",
+  "posted": false
+ },
+ {
+  "id": "car-kansai-winter-trips",
+  "type": "carousel",
+  "board": "osaka-travel-guide",
+  "board_id": "724516727494082130",
+  "link": "https://japanbystation.com/osaka-kyoto-winter-day-trips-to-book",
+  "title": "Osaka winter day trips: Ine boathouses, Kinosaki crab, Himeji Castle or Nara?",
+  "description": "One free day in Osaka this winter? Ride a little boat past Ine's boathouses with seagulls right beside you, or have a snow-crab lunch before the baths of Kinosaki Onsen. Himeji Castle is closed on 29 and 30 December, so plan around it. #OsakaTravel #KyotoTravel #JapanWinter",
+  "alt_text": "Four slides: Kinosaki Onsen under snow, titled Osaka and Kyoto winter day trips: which one?; Ine's wooden boathouses on the bay; Himeji Castle's white keep; Byodo-in's Phoenix Hall in Uji beside its pond.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/kansai-winter-trips/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/kansai-winter-trips/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/kansai-winter-trips/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/kansai-winter-trips/4.jpg?v=1"
+  ],
+  "note": "24 Dec 09:17 run; photos from the guide (CLIPS.md osaka-kyoto-winter-day-trips-to-book); Amanohashidate hero skipped (Commons 429)",
+  "posted": false
  }
 ]
