@@ -291,7 +291,11 @@ const MAP = {
 "klook/harry-potter-studio-tour": "https://klook.tpx.lu/cfSjbTB1",
 "klook/hozugawa-boat": "https://klook.tpx.lu/dxGpTtAq",
 "klook/harukas-300": "https://klook.tpx.lu/Sz9EZgUw",
-"klook/new-year-in-osaka-2026-2027": "https://klook.tpx.lu/WovzW3ZA"
+"klook/new-year-in-osaka-2026-2027": "https://klook.tpx.lu/WovzW3ZA",
+"klook/harry-potter-studio-tour-tokyo-tickets": "https://klook.tpx.lu/cfSjbTB1",
+"klook/hozugawa-river-boat-ride-kameoka-to": "https://klook.tpx.lu/dxGpTtAq",
+"klook/enoshima-kamakura-freepass-worth-it-from": "https://klook.tpx.lu/Nz6hTdVc",
+"klook/sumida-aquarium-or-sunshine-aquarium": "https://klook.tpx.lu/QHE5XOPq"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
