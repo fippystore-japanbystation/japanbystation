@@ -1796,6 +1796,10 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
  "tokyo-disneyland-or-disneysea-which-park-which-ticket.html":("Tokyo Disney park tickets","https://klook.tpx.lu/2FawIgGJ"),   # 24 Dec guides sprint: DISNEY = links.csv klook/tokyo-disneyland
+ "sagano-romantic-train-tickets-arashiyama.html":("Sagano Romantic Train tickets","https://klook.tpx.lu/dKZwN4QC"),   # 24 Dec guides sprint run 2: TOROKKO = klook/sagano-romantic-train
+ "kyoto-kimono-rental-where-to-rent-what-it-costs.html":("a Kyoto kimono rental","https://klook.tpx.lu/ehHgahS6"),   # 24 Dec guides sprint run 2: KIMONO = klook/kimono-kyoto
+ "narita-or-haneda-limousine-bus-or-train-to-your-hotel.html":("the airport limousine bus from Narita","https://klook.tpx.lu/Tr8byokJ"),   # 24 Dec guides sprint run 2: AIRPORTBUS = klook/narita-limousine-bus
+ "osaka-observation-decks-harukas-300-umeda-sky-or-sakishima.html":("the Umeda Sky observatory ticket","https://klook.tpx.lu/MO1IcfRw"),   # 24 Dec guides sprint run 2: OSAKAVIEW = klook/umeda-sky-building-from-osaka-station
  "kaiyukan-tickets-best-time-to-visit.html":("Kaiyukan tickets","https://klook.tpx.lu/oftdoOnC"),   # 24 Dec guides sprint: WHALESHARK = klook/kaiyukan
  "kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),   # 24 Dec guides sprint: KYOTOFIRST = klook/tokyo-to-kyoto-osaka-shinkansen
  "tokyo-night-walks.html":("the Tokyo Subway Ticket","https://klook.tpx.lu/rGXFlBSM"),   # 22 Dec self-review #14 NIGHTWALKS (Tokyo packed-vs-worth-it Reel), same link as SUICA
