@@ -523,7 +523,7 @@ function place(id) {
   </div><aside class="paside">
   <div class="btns">${heart("places", id, "pri", 1)}${p.ll ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=transit" target="_blank" rel="noopener">Directions</a><a href="#/map?p=${id}">${SV(IC.map, 15)} Map</a>` : `<a href="${gmq(p)}" target="_blank" rel="noopener">Find on Google Maps</a>`}${p.kind === "foodgroup" ? `<a class="pri2" href="${LIVE + p.g}">View food guide</a>` : ""}</div>
   <div class="kv">${useAcc ? `<div><b>Getting there</b><span>${accSt ? `<strong>${esc(accSt)}</strong> · ` : ""}${esc(acc[1])}</span></div>` : gt && p.kind !== "station" ? `<div><b>Getting there</b><span>${esc(gt)}</span></div>` : ""}
-   ${p.walk && p.kind !== "station" && !(gt && /foot|walk/i.test(gt)) ? `<div><b>From the station</b><span>${esc(p.walk)}</span></div>` : ""}
+   ${p.walk && p.kind !== "station" && !(gt && /foot|walk/i.test(gt)) && !sameWords(p.walk, useAcc ? acc[1] : gt) ? `<div><b>From the station</b><span>${esc(p.walk)}</span></div>` : ""}
    <div><b>Visit</b><span>${esc(p.v)}</span></div>
    <div><b>Access</b><span>${p.car ? "Car or tour needed" : "Train / bus / walk, no car needed"}</span></div>
    ${!p.ll ? `<div><b>Map</b><span>Location still being verified</span></div>` : ""}</div>
@@ -533,6 +533,8 @@ function place(id) {
   if (p.ll) miniMap("pMap", [p].concat(nearAll.filter(x => x[1] <= 3 && x[0].kind !== "station").slice(0, 8).map(x => x[0])));
   deepLoad(p);
 }
+/* audit 24 Dec: "From the station" is not printed when "Getting there" already says the same words */
+function sameWords(a, b) { const W = s => (String(s || "").replace(/<[^>]+>/g, " ").toLowerCase().match(/[a-z0-9]+/g) || []); const w = W(a), g = new Set(W(b)); return w.length > 0 && w.filter(x => g.has(x)).length / w.length >= 0.8 }
 // Guide text split into plain blocks by the guide's own bold lead-ins ("<b>From the ticket gate:</b>" → How to get there).
 const GBK = [["get", "How to get there", /get there|getting|from the|station|by train|by bus|access|route|way in|ticket gate|transfer|exit/i], ["price", "Prices and tickets", /price|ticket|cost|fee|pay|entry|admission|cash|yen|¥/i],
   ["when", "When to go", /when|hours|open|dates?|season|time to go|best time|timing|crowd/i], ["know", "Good to know", /catch|tip|good to know|note|watch|careful|bring|wear|skip|don't|rule|warning|kids|famil/i]];
@@ -547,7 +549,7 @@ function splitGuide(html) {
   });
   return out;
 }
-const DEEPV = "13";
+const DEEPV = "14";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
@@ -669,17 +671,18 @@ function parseQ(q) {
   for (const [r, re] of REG) if (re.test(l)) { c.region = r; break }
   if (c.route) { c.it.add("transport"); c.region = c.region || "Hokkaido"; return c }
   const aw = Object.keys(AREA_WORDS).filter(w => new RegExp("\\b" + w + "\\b").test(l));
-  let best = null; for (const p of D.places) { if (pastEv(p)) continue; for (const a of [p.n, ...(p.al || [])]) { const x = a.toLowerCase().replace(/ \(.*\)/, ""); if (x.length > 3 && l.includes(x) && (!best || x.length > best[1])) best = [p, x.length] } }
+  let best = null; for (const p of D.places) { if (pastEv(p)) continue; for (const a of [p.n, ...(p.al || [])]) { const x = a.toLowerCase().replace(/ \(.*\)/, ""); if ((x.length > 3 ? l.includes(x) : (/^[A-Z0-9]{3}$/.test(a) && l.includes(" " + x + " "))) && (!best || x.length > best[1])) best = [p, x.length] } }
   const nm = l.match(/\b(?:near|around|nearby|close to|walking distance (?:of|from)|walk from)\s+(?:the\s+)?([a-z' -]+?)(?:\s+station)?\s*$/) || l.match(/\b(?:near|around|close to)\s+(?:the\s+)?([a-z' -]+?)(?:\s+station)?\s+(?:with|for|without|in)\b/);
   if (nm) { const w = nm[1].trim(); const st = ORIGIN[w]; if (st) c.near = { ll: startLL(st), name: stName(st), st } ; else { const p = D.places.find(p => p.ll && [p.n, ...(p.al || [])].some(a => a.toLowerCase() === w || a.toLowerCase().startsWith(w + " ") || w.startsWith(a.toLowerCase()))); if (p) c.near = { ll: p.ll, name: p.n, pid: p.id } } }
   if (c.near && best && c.near.pid === best[0].id) best = null;
   if (c.near && best && best[0].kind === "station") best = null;
+  if (best && best[0].kind === "station" && /\b(days?|nights?|itinerary|things to do|what to do)\b/.test(l)) best = null;   /* audit 24 Dec: "one day in kyoto" is a plan question, not Kyoto Station */
   c.place = best && best[0];
-  const GENERIC = /^(food|market|markets|onsen|kids|snow|park|parks|museum|night|view|views|trip|days|hotel|hotels|winter|summer|things|places|activities|free|lights|festival|without|breakfast|lunch|dinner|near|station)$/;
-  if (!c.place && !c.near) { const toks = l.trim().split(/\s+/).filter(t => t.length > 3 && !AREA_WORDS[t] && !GENERIC.test(t)); if (toks.length && toks.length <= 2) for (const p of D.places) { const n = p.n.toLowerCase(); if (toks.every(t => n.includes(t))) { c.place = p; break } } }
+  const GENERIC = /^(food|market|markets|onsen|kids|snow|park|parks|museum|night|view|views|trip|days|hotel|hotels|winter|summer|things|places|activities|free|lights|festival|without|breakfast|lunch|dinner|near|station|temple|temples|shrine|shrines|castle|castles|garden|gardens|tower|towers|museums|aquarium|observation|observatory|deck|tickets|ticket|bell|shopping|shop|shops)$/;   /* audit 24 Dec: "temple" lists the temples, it does not open the first place with that word */
+  if (!c.place && !c.near) { const planQ = /\b(days?|nights?|itinerary|things to do|what to do)\b/.test(l); const toks = l.trim().split(/\s+/).filter(t => t.length > 3 && !AREA_WORDS[t] && !GENERIC.test(t) && !(planQ && REGIONS[t])); if (toks.length && toks.length <= 2) for (const p of D.places) { const n = p.n.toLowerCase(); if (toks.every(t => n.includes(t))) { c.place = p; break } } }
   if (/\b(airport|how to get|get to|getting (to|from|around)|train|bus|jr|subway|transfer|ferry|shinkansen|limousine|taxi|ic card|suica|luggage)\b/.test(l)) c.it.add("transport");
   if (/(where to stay|stay in|staying in|hotel|hotels|ryokan|accommodation|where should i stay|area to stay)/.test(l)) c.it.add("stay");
-  if ((/\b\d+\s*(?:-|to|or)?\s*\d*\s*(day|days|night|nights)\b/.test(l) && !/day trip/.test(l)) || /itinerary|how many days|route/.test(l)) c.it.add("itinerary");
+  if ((/\b\d+\s*(?:-|to|or)?\s*\d*\s*(day|days|night|nights)\b/.test(l) && !/day trip/.test(l)) || /itinerary|how many days|route|\b(one|two|three|four|five) (days?|nights?) in\b/.test(l)) c.it.add("itinerary");
   if (/(worth it|worth\b|\bvs\b|versus|which (one|pass|ticket)|\bpass\b|or not)/.test(l)) c.it.add("compare");
   if (/(day trip|day-trip|half day|one day|1 day)/.test(l)) c.it.add("daytrip");
   if (c.near || /\b(near|around|nearby|close to|things to do)\b/.test(l)) c.it.add("nearby");
@@ -785,6 +788,9 @@ function search() {
   const toks = q.toLowerCase().split(/[^\w']+/).filter(t => t.length > 1 && !STOP.includes(t));
   const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; for (const t of toks) { if (title.includes(t)) s += 5; else if (txt.includes(t)) s += 2; else s -= 3 } return s };
   const R = tripR();
+  /* audit 24 Dec: topic words find the places of that kind ("observation deck" = every view deck, "temple" = every temple), not only names that hold the exact word */
+  const TOPIC = [[/\b(observation|observatory|observatories|decks?|skyline|viewpoints?|lookouts?|city views?)\b/, p => p.ty === "views"], [/\b(temples?|shrines?)\b/, p => p.tags.includes("temple") || p.tags.includes("shrine")], [/\bmuseums?\b/, p => p.tags.includes("museum")], [/\bgardens?\b/, p => p.tags.includes("garden")]];
+  const topicF = TOPIC.filter(x => x[0].test(" " + q.toLowerCase() + " ")).map(x => x[1]); const isTopic = p => topicF.some(f => f(p));
   let html = `<div class="narrow"><form class="search-in" onsubmit="location.hash='#/search?q='+encodeURIComponent(this.q.value);return false">${SV(IC.search, 18)}<input name="q" value="${esc(q)}" placeholder="Try: ${esc(RC.tryQ[0])}" ${q ? "" : "autofocus"}><button class="addb">Search</button></form>`;
   if (!q) { html += `<div class="grp">Try</div><div class="intent">${RC.tryQ.map(x => `<a href="#/search?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>`; V().innerHTML = html; return }
   const condTags = c.cond.map(x => x[0]); const it = c.it;
@@ -851,8 +857,8 @@ function search() {
     const from = c.from; let cand = candBase();
     if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; cand = cand.filter(p => p.area === c.area || (sl && p.ll && km(p.ll, sl) <= 8)) }
     if (it.has("daytrip") && from) cand = cand.filter(p => p.ll && p.kind !== "station" && (p.tags.includes("daytrip") || isDay(p) || km(startLL(from), p.ll) > 12) && (timeFrom(p, from) ? timeFrom(p, from)[0] <= 150 : km(startLL(from), p.ll) <= 130));
-    if (!condTags.length && !c.area && !from && !it.has("daytrip")) cand = cand.filter(p => sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) > 0);
-    const key = p => { let k = (RC.worth || []).includes(p.id) ? -25 : 0; if (condTags.includes("kids")) k += (p.ty === "family" ? -60 : 0) + (p.tags.includes("animals") || p.tags.includes("theme park") || p.tags.includes("snowplay") ? -30 : 0) + (p.av && p.av.kind === "event" ? 40 : 0) + (p.ty === "sight" ? 15 : 0); if (it.has("daytrip")) k += (p.tags.includes("daytrip") || isDay(p) ? -80 : 0) + (p.av && p.av.kind === "event" ? 30 : 0); if (condTags.includes("food")) k += p.ty === "food" ? 0 : 500; if (from) { const t = timeFrom(p, from); k += t ? t[0] : (p.ll ? 200 + km(startLL(from), p.ll) : 900) } else if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; k += sl && p.ll ? km(p.ll, sl) * 3 : 0 } else k += -sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n); return k + prefScore(p) + avOrder(p) * 3 };
+    if (!condTags.length && !c.area && !from && !it.has("daytrip")) cand = cand.filter(p => isTopic(p) || sc([p.n, (p.al || []).join(" "), p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) > 0);
+    const key = p => { let k = (RC.worth || []).includes(p.id) ? -25 : 0; if (condTags.includes("kids")) k += (p.ty === "family" ? -60 : 0) + (p.tags.includes("animals") || p.tags.includes("theme park") || p.tags.includes("snowplay") ? -30 : 0) + (p.av && p.av.kind === "event" ? 40 : 0) + (p.ty === "sight" ? 15 : 0); if (it.has("daytrip")) k += (p.tags.includes("daytrip") || isDay(p) ? -80 : 0) + (p.av && p.av.kind === "event" ? 30 : 0); if (condTags.includes("food")) k += p.ty === "food" ? 0 : 500; if (from) { const t = timeFrom(p, from); k += t ? t[0] : (p.ll ? 200 + km(startLL(from), p.ll) : 900) } else if (c.area) { const sl = (D.stations["st-" + c.area.toLowerCase()] || {}).ll; k += sl && p.ll ? km(p.ll, sl) * 3 : 0 } else k += -sc([p.n, p.area, p.why, p.tags.join(" ")].join(" "), p.n) - (isTopic(p) ? 14 : 0); return k + prefScore(p) + avOrder(p) * 3 };
     let pls = cand.sort((a, b) => key(a) - key(b)); let fx = [];
     if (condTags.includes("food")) { fx = pls.filter(p => p.ty !== "food"); pls = pls.filter(p => p.ty === "food") }
     let title = from ? (it.has("daytrip") ? `Day trips from ${cityName(from)}` : `From ${cityName(from)}`) : c.area ? (condTags.includes("food") ? "Food in " : "Places in and around ") + c.area : "Recommended places";
@@ -1383,6 +1389,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=39").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=40").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });

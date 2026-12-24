@@ -65,7 +65,16 @@ def clean(s, keep_fig=0):
 def focus(sec, ns, maxw=380):
     """A long list section: keep the intro paragraph + the sub-heading and blocks about this place."""
     bl = blocks(sec["html"])
-    if words(sec["html"]) <= maxw: return sec["html"]
+    if words(sec["html"]) <= maxw:
+        # audit 24 Dec: a short section that lists several separate things under h3 sub-headings (e.g. "Five more dates")
+        # keeps only its intro and the items that name this place, so a place page never shows other places' news
+        h3s = [i for i, b in enumerate(bl) if b.startswith("<h3")]
+        if len(h3s) >= 3 and not hits(sec["t"], ns):
+            grp = [(h3s[k], h3s[k + 1] if k + 1 < len(h3s) else len(bl)) for k in range(len(h3s))]
+            hit = [g for g in grp if hits("".join(bl[g[0]:g[1]]), ns)]
+            if hit and len(hit) < len(grp) and not hits("".join(bl[:h3s[0]]), ns):
+                return "\n".join(bl[:h3s[0]] + [x for g in hit for x in bl[g[0]:g[1]]])
+        return sec["html"]
     idx = [i for i, b in enumerate(bl) if hits(b, ns)]
     if not idx: return None
     keep = set()
