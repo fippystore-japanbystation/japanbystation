@@ -2880,7 +2880,9 @@
    "https://japanbystation.com/pinimg/car/wallets-accessories/5.jpg?v=1"
   ],
   "note": "24 Dec 09:17 run: first NEW carousel after the queue ran out (pin/carousels/wallets-accessories.json)",
-  "posted": false
+  "posted": true,
+  "pin_id": "724516658861477294",
+  "posted_at": "2026-12-24 09:3x"
  },
  {
   "id": "taxfree-1",
@@ -2893,7 +2895,9 @@
   "image_url": "https://japanbystation.com/pinimg/taxfree-1.jpg?v=1",
   "priority": "shopping",
   "note": "24 Dec 09:17 run: shopping slot 2 = our tax-free guide (no queued shopping items left); photo Nanashinodensyaku CC BY-SA 4.0 (pin/src/wm-narita-t2-departures.jpg)",
-  "posted": false
+  "posted": true,
+  "pin_id": "724516658861477303",
+  "posted_at": "2026-12-24 09:3x"
  },
  {
   "id": "car-kansai-winter-trips",
@@ -2911,6 +2915,8 @@
    "https://japanbystation.com/pinimg/car/kansai-winter-trips/4.jpg?v=1"
   ],
   "note": "24 Dec 09:17 run; photos from the guide (CLIPS.md osaka-kyoto-winter-day-trips-to-book); Amanohashidate hero skipped (Commons 429)",
-  "posted": false
+  "posted": true,
+  "pin_id": "724516658861477312",
+  "posted_at": "2026-12-24 09:3x"
  }
 ]
