@@ -278,7 +278,10 @@ const MAP = {
 "klook/castle-illuminage": "https://klook.tpx.lu/6Es7891x",
 "klook/rokko-snow": "https://klook.tpx.lu/lydv80PP",
 "klook/fuji-panoramic-ropeway": "https://klook.tpx.lu/0UzUr8r5",
-"klook/sakishima-observatory": "https://klook.tpx.lu/D1dEtLd1"
+"klook/sakishima-observatory": "https://klook.tpx.lu/D1dEtLd1",
+"klook/kaiyukan-tickets-best-time-to-visit": "https://klook.tpx.lu/oftdoOnC",
+"klook/kyoto-first-trip-how-many-days-where-to": "https://klook.tpx.lu/ytdg4nXP",
+"klook/tokyo-disneyland-or-disneysea-which-park": "https://klook.tpx.lu/2FawIgGJ"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
