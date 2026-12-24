@@ -2666,7 +2666,7 @@ Note: a second site / brand in Travelpayouts is a new "project" (Ling adds it; l
 No Italy build, no Italy tasks, no domain or accounts now. Done: the light Travelpayouts check above. Decision point: about 8 Jan, with Japan's clicks-a-day after the changes of 23–24 Dec (DM → Discover, booking boxes, must-book Reels, new-city pages). The main chat brings the numbers and the short Italy checklist then. Producers: Japan only.
 
 ## MUST-BOOK + NEW-CITY GUIDES LOG (sprint task trig_01M7enbPXkE346iCNQ5tfQ31; newest run last)
-- RUN 1 · 24 Dec 2026, 17:02–18:20 MYT · 5 new guide pages (not 6: the USJ Express Pass page was dropped, see below). Facts read this run from official pages by 6 research passes; sources + dates in each page's `sources` and in brain/facts.md "Added 24 Dec 2026 (guides sprint…)".
+- RUN 1 · 24 Dec 2026, 17:02–17:35 MYT · 5 new guide pages (not 6: the USJ Express Pass page was dropped, see below). Facts read this run from official pages by 6 research passes; sources + dates in each page's `sources` and in brain/facts.md "Added 24 Dec 2026 (guides sprint…)".
   MUST-BOOK (2):
   · tokyo-disneyland-or-disneysea-which-park-which-ticket · DISNEY · booking card after the ticket table + soft end line → /go/klook/tokyo-disneyland (DM line via DMBOOK, alias row klook/tokyo-disneyland-or-disneysea-which-park made by build.py)
   · kaiyukan-tickets-best-time-to-visit · WHALESHARK (AQUARIUM is already an alias of the Otaru Aquarium guide) · card after the price table + end line → /go/klook/kaiyukan (DMBOOK alias row klook/kaiyukan-tickets-best-time-to-visit)
