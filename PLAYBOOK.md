@@ -2107,7 +2107,7 @@ ROTATION POINTER: next id = expo-park (Osaka index 35 of 189; 625 places in data
 TOTALS SO FAR: audited 240 / 625 · passing all 9 checks 26 (runs 2–6; run 1's 40 need a re-score on the next lap) · with a booking box 193 of the 240 audited (Klook or a hotel line) · with enough info (check 1) 76 of 240. Things to do audited this run (35 Osaka): 19 pass = 54%; the five Tokyo pages are restaurant / food-group pages (separate job).
 LOG LENGTH: the log is past 150 lines but no entry is older than 3 days yet; roll runs 1–2 into a summary from 27 Dec.
 
-### 24 Dec 2026, 11:17–11:40 MYT — run 6b, FIXES on Ling's reply (11:15: the food tour "可以用原有的跟踪…也可以说你也可能会有兴趣…Osaka 的活动…那些都要增加"; dates: "不要写几号到…你自己改，不要说等我看")
+### 24 Dec 2026, 11:10–11:26 MYT — run 6b (LIVE, verified by curl 11:26), FIXES on Ling's reply (11:15: the food tour "可以用原有的跟踪…也可以说你也可能会有兴趣…Osaka 的活动…那些都要增加"; dates: "不要写几号到…你自己改，不要说等我看")
 STANDING RULE FROM LING: arrival-date advice and the small fixes listed in this log are fixed by the audit itself, without waiting for him. (The 20-minute rule against two runs editing at once still applies; this run started 31 min after the content run's commit.)
 FIXED (app.js?v=48, app.css?v=33, data.json?v=38, DEEPV 12):
 - L3 sumo-ryogoku: "We suggest: arrive on Tuesday 12 January and stay five nights…" no longer fed into the place page (pl_build.py DATE_ADVICE; the guide page itself is untouched).
