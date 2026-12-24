@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:15:54.029379+00:00",
+ "updated": "2026-12-24T05:21:29.387314+00:00",
  "items": [
   {
    "slug": "shop-free-guide-1",
@@ -1399,13 +1399,14 @@
    "test": "rules"
   },
   {
-   "slug": "sapporo-snow-festival-packed-2-others",
-   "keyword": "WINTERFEST",
-   "video_url": "https://media.japanbystation-web.pages.dev/sapporo-snow-festival-packed-2-others.mp4",
-   "cover_url": "https://japanbystation.com/covers/sapporo-snow-festival-packed-2-others.jpg",
-   "caption": "Sapporo Snow Festival packed? Try these 2 instead ❄️🏮\nHokkaido this winter\n\n1️⃣ Asahikawa: one giant snow sculpture\nFor 2027 it's Godzilla, about 120 m wide and 12 m high, on the river bank below Asahibashi bridge. Free, 6–11 February. The limited express from Sapporo takes 1 h 25; then walk about 20 minutes up the main shopping street, lined with ice sculptures lit at night.\n\n2️⃣ Jozankei: snow lights between hot springs\nAbout an hour by bus from Sapporo. Lights in the park and on Tsukimi Bridge, 20 January–28 February, 18:00–21:30, free. The part at Jozankei Shrine is only for people staying the night, with a ticket from their hotel.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Hokkaido festivals guide.\n\n🎥 Video clips: Pexels. Photos (earlier years) via Wikimedia Commons: T DMY (CC BY 3.0), 京浜にけ (CC BY-SA 3.0, CC BY 3.0), Nagono (CC BY-SA 3.0), t-konno (CC BY-SA 3.0), MIKI Yoshihito (CC BY 2.0), Kin (public domain).\n\n#Hokkaido #HokkaidoWinter #SapporoSnowFestival #Asahikawa #JapanTravel",
+   "slug": "osaka-new-year-skip-these-3",
+   "keyword": "OSAKANEWYEAR",
+   "video_url": "https://media.japanbystation-web.pages.dev/osaka-new-year-skip-these-3.mp4",
+   "cover_url": "https://japanbystation.com/covers/osaka-new-year-skip-these-3.jpg",
+   "caption": "New Year in Osaka? Skip these 3 🎍👎👍\nOsaka New Year\n\n1️⃣ Osaka Castle's tower → Todaiji in Nara at midnight\nThe castle keep is closed 28 December to 1 January (the park stays open). Kintetsu runs all night between Osaka-Namba and Nara on 31 December, and at midnight Todaiji opens the Great Buddha Hall's middle gate: free until 8:00 on 1 January, with the big window open so you can see the Buddha's face.\n\n2️⃣ Sumiyoshi Taisha at midnight → the morning of 2 or 3 January\nOsaka's biggest New Year shrine gets about 1.5–2 million visitors over the first days, and Nankai runs no all-night trains. On 2–3 January it opens at 6:00, trains run normally, and the old Hankai tram from Tennoji-ekimae stops right at the gate (17 min, flat ¥240).\n\n3️⃣ Takashimaya and Hankyu Umeda → Kintetsu at Abeno Harukas\nTakashimaya Osaka and Hankyu Umeda are closed on 1 and 2 January; Hankyu's first sale is on the 3rd. Kintetsu at Abeno Harukas holds its first sale on 2 January from 9:30.\n\nSumiyoshi at midnight is still worth it if you want the drums — just book a taxi back.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the all-night train plan: who runs after midnight on 31 Dec and where to stay so you can ride home.\n\n🎥 Video clips: Pexels.\n\n#Osaka #OsakaTravel #JapanNewYear #Nara #JapanTravel",
    "v3": true,
-   "format": "instead3"
+   "format": "vs",
+   "test": "vs-skip"
   },
   {
    "slug": "hiroshima-tram-tap-on-and-off",
@@ -1416,22 +1417,13 @@
    "v3": true
   },
   {
-   "slug": "gion-side-lanes-10000-yen-sign",
-   "keyword": "GION",
-   "video_url": "https://media.japanbystation-web.pages.dev/gion-side-lanes-10000-yen-sign.mp4",
-   "cover_url": "https://japanbystation.com/covers/gion-side-lanes-10000-yen-sign.jpg",
-   "caption": "Visiting Gion? Don't walk the side lanes 🏮⛩️\nKyoto this winter\n\n1️⃣ Stay on Hanamikoji\nHanamikoji-dori is a public street: walk it any time. Since April 2024, the private lanes branching off it carry signs: \"private road, no through passage\", with a ¥10,000 fine warning.\n\n2️⃣ Want a geisha photo? Not on the street\nResidents ask visitors not to follow, block or photograph geiko and maiko without permission. Go to Gion Corner instead: about 50 minutes of traditional arts at 18:00 or 19:00, ¥5,500. In winter (1 Dec–11 Mar) it runs Tuesday to Friday, with a photo with a maiko after the show. Closed 26 Dec–4 Jan.\n\n📤 Send this to whoever you're going with.\n💬 2 more tips in our full guide (getting there from Kyoto Station, and an easy evening walk in Gion). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: lumoplank (CC0), HAGAT hOMSZE (CC0), tjabeljan (CC BY 2.0), ccfarmer (CC BY 3.0).\n\n#Kyoto #Gion #KyotoTravel #JapanWinter #JapanTravel",
+   "slug": "sapporo-snow-festival-packed-2-others",
+   "keyword": "WINTERFEST",
+   "video_url": "https://media.japanbystation-web.pages.dev/sapporo-snow-festival-packed-2-others.mp4",
+   "cover_url": "https://japanbystation.com/covers/sapporo-snow-festival-packed-2-others.jpg",
+   "caption": "Sapporo Snow Festival packed? Try these 2 instead ❄️🏮\nHokkaido this winter\n\n1️⃣ Asahikawa: one giant snow sculpture\nFor 2027 it's Godzilla, about 120 m wide and 12 m high, on the river bank below Asahibashi bridge. Free, 6–11 February. The limited express from Sapporo takes 1 h 25; then walk about 20 minutes up the main shopping street, lined with ice sculptures lit at night.\n\n2️⃣ Jozankei: snow lights between hot springs\nAbout an hour by bus from Sapporo. Lights in the park and on Tsukimi Bridge, 20 January–28 February, 18:00–21:30, free. The part at Jozankei Shrine is only for people staying the night, with a ticket from their hotel.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Hokkaido festivals guide.\n\n🎥 Video clips: Pexels. Photos (earlier years) via Wikimedia Commons: T DMY (CC BY 3.0), 京浜にけ (CC BY-SA 3.0, CC BY 3.0), Nagono (CC BY-SA 3.0), t-konno (CC BY-SA 3.0), MIKI Yoshihito (CC BY 2.0), Kin (public domain).\n\n#Hokkaido #HokkaidoWinter #SapporoSnowFestival #Asahikawa #JapanTravel",
    "v3": true,
-   "format": "list",
-   "test": "moretips"
-  },
-  {
-   "slug": "dotonbori-dont-follow-touts",
-   "keyword": "TAKOYAKI",
-   "video_url": "https://media.japanbystation-web.pages.dev/dotonbori-dont-follow-touts.mp4",
-   "cover_url": "https://japanbystation.com/covers/dotonbori-dont-follow-touts.jpg",
-   "caption": "Dotonbori at night? Don't follow strangers 🏮\nFirst time in Japan\n\n1️⃣ Don't follow strangers\nDotonbori is Osaka's big food street and it's fun at night. Sometimes a stranger walks up and offers cheap drinks. That is called touting, and Osaka City bans it here. Some of these bars charge much more than they promised.\n\n2️⃣ Pick the place yourself\nSay no thanks and keep walking. Choose the place yourself and look for a menu with prices at the door. No prices outside? Ask before you sit down.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for where we'd eat near Dotonbori.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#Osaka #Dotonbori #JapanTravel #OsakaFood #JapanTips",
-   "v3": true
+   "format": "instead3"
   },
   {
    "slug": "tokyo-sumo-hot-pot-go-at-lunch",
@@ -1442,11 +1434,27 @@
    "v3": true
   },
   {
+   "slug": "kyoto-sights-packed-vs-worth-it",
+   "keyword": "KYOTODAYS",
+   "video_url": "https://media.japanbystation-web.pages.dev/kyoto-sights-packed-vs-worth-it.mp4",
+   "cover_url": "https://japanbystation.com/covers/kyoto-sights-packed-vs-worth-it.jpg",
+   "caption": "Packed vs worth it: Kyoto sights ⛩️👎👍\nKyoto this winter\n\n1️⃣ Fushimi Inari at midday → at dawn\nThe grounds never close and entry is free. The first weekday JR local leaves Kyoto Station at 5:33, and the gates are far quieter before the crowds build from around 9. Climb to Yotsutsuji, about 30–45 minutes up, for the view over Kyoto.\n\n2️⃣ Arashiyama's bamboo grove at noon → before 8:30\nThe bamboo path is a public walkway, open at any hour. Walk it before Tenryu-ji opens at 8:30, then head north to Okochi Sanso (9:00–17:00, ¥1,000 with matcha and a sweet) while the crowds fill the main street.\n\n3️⃣ City bus to Ginkaku-ji → subway + the Philosopher's Path\nThe city bus is the slowest way. Take the subway to Keage (15 minutes, ¥260), pass Nanzen-ji and walk the Philosopher's Path north, about 2 km. Ginkaku-ji is ¥1,000 since April 2026, open 9:00–16:30 in winter.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our 3-day Kyoto plan.\n\n🎥 Video clips: Pexels. Photos via Wikimedia Commons: Basile Morin (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0).\n\n#Kyoto #KyotoTravel #JapanWinter #JapanTravel #FushimiInari",
+   "v3": true
+  },
+  {
    "slug": "japan-taxi-dont-touch-the-door",
    "keyword": "SHOPPING",
    "video_url": "https://media.japanbystation-web.pages.dev/japan-taxi-dont-touch-the-door.mp4",
    "cover_url": "https://japanbystation.com/covers/japan-taxi-dont-touch-the-door.jpg",
    "caption": "Taxi in Japan? Don't touch the door 🚕\nFirst time in Japan\n\n1️⃣ Don't open the door\nThe driver opens and closes the left back door from the front seat. Don't grab the handle and pull it: here the door is the driver's job. Step back and wait, it opens and closes by itself.\n\n2️⃣ Red means free\nLook at the small plate behind the windshield. Red usually means the taxi is free, green means it's taken. From 10 pm to 5 am fares are about 20% higher, and you don't need to tip.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n📷 Photo: Hajime Nagahata, CC BY 2.0 (Wikimedia Commons).\n\n#JapanTravel #JapanTips #FirstTimeInJapan #Tokyo #Osaka",
+   "v3": true
+  },
+  {
+   "slug": "dotonbori-dont-follow-touts",
+   "keyword": "TAKOYAKI",
+   "video_url": "https://media.japanbystation-web.pages.dev/dotonbori-dont-follow-touts.mp4",
+   "cover_url": "https://japanbystation.com/covers/dotonbori-dont-follow-touts.jpg",
+   "caption": "Dotonbori at night? Don't follow strangers 🏮\nFirst time in Japan\n\n1️⃣ Don't follow strangers\nDotonbori is Osaka's big food street and it's fun at night. Sometimes a stranger walks up and offers cheap drinks. That is called touting, and Osaka City bans it here. Some of these bars charge much more than they promised.\n\n2️⃣ Pick the place yourself\nSay no thanks and keep walking. Choose the place yourself and look for a menu with prices at the door. No prices outside? Ask before you sit down.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for where we'd eat near Dotonbori.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#Osaka #Dotonbori #JapanTravel #OsakaFood #JapanTips",
    "v3": true
   },
   {
@@ -1459,12 +1467,14 @@
    "format": "daytrip"
   },
   {
-   "slug": "kyoto-station-gifts-go-on-a-saturday",
-   "keyword": "SHOPPING",
-   "video_url": "https://media.japanbystation-web.pages.dev/kyoto-station-gifts-go-on-a-saturday.mp4",
-   "cover_url": "https://japanbystation.com/covers/kyoto-station-gifts-go-on-a-saturday.jpg",
-   "caption": "Kyoto Station gifts? Go on a Saturday 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel",
-   "v3": true
+   "slug": "gion-side-lanes-10000-yen-sign",
+   "keyword": "GION",
+   "video_url": "https://media.japanbystation-web.pages.dev/gion-side-lanes-10000-yen-sign.mp4",
+   "cover_url": "https://japanbystation.com/covers/gion-side-lanes-10000-yen-sign.jpg",
+   "caption": "Visiting Gion? Don't walk the side lanes 🏮⛩️\nKyoto this winter\n\n1️⃣ Stay on Hanamikoji\nHanamikoji-dori is a public street: walk it any time. Since April 2024, the private lanes branching off it carry signs: \"private road, no through passage\", with a ¥10,000 fine warning.\n\n2️⃣ Want a geisha photo? Not on the street\nResidents ask visitors not to follow, block or photograph geiko and maiko without permission. Go to Gion Corner instead: about 50 minutes of traditional arts at 18:00 or 19:00, ¥5,500. In winter (1 Dec–11 Mar) it runs Tuesday to Friday, with a photo with a maiko after the show. Closed 26 Dec–4 Jan.\n\n📤 Send this to whoever you're going with.\n💬 2 more tips in our full guide (getting there from Kyoto Station, and an easy evening walk in Gion). Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: lumoplank (CC0), HAGAT hOMSZE (CC0), tjabeljan (CC BY 2.0), ccfarmer (CC BY 3.0).\n\n#Kyoto #Gion #KyotoTravel #JapanWinter #JapanTravel",
+   "v3": true,
+   "format": "list",
+   "test": "moretips"
   },
   {
    "slug": "shrine-in-japan-dont-drink-from-the-ladle",
@@ -1475,6 +1485,22 @@
    "v3": true,
    "format": "wrongway",
    "test": "wrongway"
+  },
+  {
+   "slug": "sapporo-packed-vs-worth-it-1",
+   "keyword": "SAPPOROHALFDAY",
+   "video_url": "https://media.japanbystation-web.pages.dev/sapporo-packed-vs-worth-it-1.mp4",
+   "cover_url": "https://japanbystation.com/covers/sapporo-packed-vs-worth-it-1.jpg",
+   "caption": "Packed vs worth it: Sapporo edition ❄️👎👍\nSapporo this winter\n\n1️⃣ The TV Tower deck → the Okurayama ski jump lift\nThe TV Tower deck is about 90 m up and costs ¥1,200. The chairlift beside the 1972 Olympic ski jump is ¥1,000 return and takes you to a viewpoint at 307 m, looking down the jump with the whole city behind it. Subway to Maruyama Koen, then a 15-minute bus (¥240). The lift stops in strong wind and on jump days, so check its status the same morning. Closed 31 Dec–3 Jan.\n\n2️⃣ The Clock Tower → the Red Brick Office\nThe Clock Tower is ¥350 and most people are in and out in about 20 minutes (last entry 17:00). The old Hokkaido Government Office, the red-brick one, reopened in July 2025 after its renovation: ¥300, open 8:45–21:00, closed 29 Dec–3 Jan.\n\nThe famous ones are still worth a photo — just don't build your day around them.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 3 Sapporo half days, with buses and prices.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Sapporo #Hokkaido #SapporoTravel #JapanWinter #JapanTravel",
+   "v3": true
+  },
+  {
+   "slug": "kyoto-station-gifts-go-on-a-saturday",
+   "keyword": "SHOPPING",
+   "video_url": "https://media.japanbystation-web.pages.dev/kyoto-station-gifts-go-on-a-saturday.mp4",
+   "cover_url": "https://japanbystation.com/covers/kyoto-station-gifts-go-on-a-saturday.jpg",
+   "caption": "Kyoto Station gifts? Go on a Saturday 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel",
+   "v3": true
   },
   {
    "slug": "osaka-sumo-show-before-march",
@@ -1504,6 +1530,14 @@
    "v3": true
   },
   {
+   "slug": "tokyo-half-days-overhyped-vs-worth-it",
+   "keyword": "ODAIBA",
+   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-half-days-overhyped-vs-worth-it.mp4",
+   "cover_url": "https://japanbystation.com/covers/tokyo-half-days-overhyped-vs-worth-it.jpg",
+   "caption": "Overhyped vs worth it: Tokyo half days 🌉👎👍\nTokyo this winter\n\n1️⃣ The Odaiba Gundam → the Rainbow Bridge walk\nThe life-size Gundam statue that older guides send you to was retired at the end of August 2026. Walk the Rainbow Bridge instead: the walkway is about 1.7 km, free, open 10:00–18:00 from November to March (last entry 17:30, closed on the 3rd Monday).\n\n2️⃣ Mt Fuji or Hakone in half a day → Kamakura\nPossible on paper, but most of it is the train. Kamakura is 56 minutes from Tokyo Station on the JR Yokosuka Line, ¥1,034, no change. The Great Buddha costs ¥300 (last entry 16:45 in winter). Leave before noon.\n\n3️⃣ A temple trip starting after 3 pm → Yokohama\nIn December it's dark by about 16:30 and temples close around sunset. Yokohama is 30 minutes from Tokyo Station for ¥528: walk Osanbashi Pier's free rooftop (open 24 hours), then dinner in Chinatown. Order by about 21:00 for the last direct trains.\n\nKamakura is still great, just as a morning trip.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 half-day trips with fares, incl. the 25-minute one from Ikebukuro.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #JapanTravel #Yokohama",
+   "v3": true
+  },
+  {
    "slug": "osaka-food-halls-start-with-the-187-yen-one",
    "keyword": "SHOPPING",
    "video_url": "https://media.japanbystation-web.pages.dev/osaka-food-halls-start-with-the-187-yen-one.mp4",
@@ -1530,27 +1564,6 @@
    "test": "wrongway"
   },
   {
-   "slug": "osaka-new-year-skip-these-3",
-   "keyword": "OSAKANEWYEAR",
-   "video_url": "https://media.japanbystation-web.pages.dev/osaka-new-year-skip-these-3.mp4",
-   "cover_url": "https://japanbystation.com/covers/osaka-new-year-skip-these-3.jpg",
-   "caption": "New Year in Osaka? Skip these 3 🎍👎👍\nOsaka New Year\n\n1️⃣ Osaka Castle's tower → Todaiji in Nara at midnight\nThe castle keep is closed 28 December to 1 January (the park stays open). Kintetsu runs all night between Osaka-Namba and Nara on 31 December, and at midnight Todaiji opens the Great Buddha Hall's middle gate: free until 8:00 on 1 January, with the big window open so you can see the Buddha's face.\n\n2️⃣ Sumiyoshi Taisha at midnight → the morning of 2 or 3 January\nOsaka's biggest New Year shrine gets about 1.5–2 million visitors over the first days, and Nankai runs no all-night trains. On 2–3 January it opens at 6:00, trains run normally, and the old Hankai tram from Tennoji-ekimae stops right at the gate (17 min, flat ¥240).\n\n3️⃣ Takashimaya and Hankyu Umeda → Kintetsu at Abeno Harukas\nTakashimaya Osaka and Hankyu Umeda are closed on 1 and 2 January; Hankyu's first sale is on the 3rd. Kintetsu at Abeno Harukas holds its first sale on 2 January from 9:30.\n\nSumiyoshi at midnight is still worth it if you want the drums — just book a taxi back.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for the all-night train plan: who runs after midnight on 31 Dec and where to stay so you can ride home.\n\n🎥 Video clips: Pexels.\n\n#Osaka #OsakaTravel #JapanNewYear #Nara #JapanTravel",
-   "v3": true,
-   "format": "vs",
-   "test": "vs-skip"
-  },
-  {
-   "slug": "shop-kinetic-skip-the-research",
-   "keyword": "SHOPALL",
-   "video_url": "https://media.japanbystation-web.pages.dev/shop-kinetic-skip-the-research.mp4",
-   "cover_url": "https://japanbystation.com/covers/shop-kinetic-skip-the-research.jpg",
-   "caption": "Shopping in Japan? Skip the research 🛍️🇯🇵\nJapan shopping\n\nWe compared 38 brands, piece by piece: 1,599 designer pieces with the Japan price, the price back home, the store and the model code. Find the piece you want, then walk straight in. No checking prices in the shop.\n\nFrom Asia? The Asia Edition has 1,565 pieces with Singapore prices.\n\nStart with the free list of 50: it downloads straight away, no email needed.\n\n📤 Send this to whoever you're shopping with.\n💬 Comment DM for our free Japan shopping guide (both editions). Free download, no email.\n\n🎥 Video clips: Pexels.\n\n#JapanShopping #TokyoShopping #OsakaShopping #JapanTravel #ShoppingInJapan",
-   "v3": true,
-   "format": "shopkinetic",
-   "test": "shopkinetic",
-   "angle": "know-before-you-go"
-  },
-  {
    "slug": "izakaya-small-dish-isnt-free",
    "keyword": "TOKYO",
    "video_url": "https://media.japanbystation-web.pages.dev/izakaya-small-dish-isnt-free.mp4",
@@ -1572,14 +1585,6 @@
    "video_url": "https://media.japanbystation-web.pages.dev/chopsticks-japan-never-do-these-2.mp4",
    "cover_url": "https://japanbystation.com/covers/chopsticks-japan-never-do-these-2.jpg",
    "caption": "Chopsticks in Japan? Never do these 2 🥢\nFirst time in Japan\n\n1️⃣ Never stand them up in your rice\nChopsticks standing upright in a bowl of rice is how rice is placed on a funeral altar. Taking a break? Lay them down in front of you on the rest, tips to the left.\n\n2️⃣ Never pass food from chopsticks to chopsticks\nAt a funeral, that's how the bones are passed after a cremation. Put the food on their plate instead. Taking from a shared plate after you've started eating? Use the other end of your chopsticks.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #FirstTimeInJapan #JapaneseFood #JapanEtiquette",
-   "v3": true
-  },
-  {
-   "slug": "kyoto-sights-packed-vs-worth-it",
-   "keyword": "KYOTODAYS",
-   "video_url": "https://media.japanbystation-web.pages.dev/kyoto-sights-packed-vs-worth-it.mp4",
-   "cover_url": "https://japanbystation.com/covers/kyoto-sights-packed-vs-worth-it.jpg",
-   "caption": "Packed vs worth it: Kyoto sights ⛩️👎👍\nKyoto this winter\n\n1️⃣ Fushimi Inari at midday → at dawn\nThe grounds never close and entry is free. The first weekday JR local leaves Kyoto Station at 5:33, and the gates are far quieter before the crowds build from around 9. Climb to Yotsutsuji, about 30–45 minutes up, for the view over Kyoto.\n\n2️⃣ Arashiyama's bamboo grove at noon → before 8:30\nThe bamboo path is a public walkway, open at any hour. Walk it before Tenryu-ji opens at 8:30, then head north to Okochi Sanso (9:00–17:00, ¥1,000 with matcha and a sweet) while the crowds fill the main street.\n\n3️⃣ City bus to Ginkaku-ji → subway + the Philosopher's Path\nThe city bus is the slowest way. Take the subway to Keage (15 minutes, ¥260), pass Nanzen-ji and walk the Philosopher's Path north, about 2 km. Ginkaku-ji is ¥1,000 since April 2026, open 9:00–16:30 in winter.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our 3-day Kyoto plan.\n\n🎥 Video clips: Pexels. Photos via Wikimedia Commons: Basile Morin (CC BY-SA 4.0), そらみみ (CC BY-SA 3.0).\n\n#Kyoto #KyotoTravel #JapanWinter #JapanTravel #FushimiInari",
    "v3": true
   },
   {
@@ -1609,14 +1614,6 @@
    "v3": true
   },
   {
-   "slug": "sapporo-packed-vs-worth-it-1",
-   "keyword": "SAPPOROHALFDAY",
-   "video_url": "https://media.japanbystation-web.pages.dev/sapporo-packed-vs-worth-it-1.mp4",
-   "cover_url": "https://japanbystation.com/covers/sapporo-packed-vs-worth-it-1.jpg",
-   "caption": "Packed vs worth it: Sapporo edition ❄️👎👍\nSapporo this winter\n\n1️⃣ The TV Tower deck → the Okurayama ski jump lift\nThe TV Tower deck is about 90 m up and costs ¥1,200. The chairlift beside the 1972 Olympic ski jump is ¥1,000 return and takes you to a viewpoint at 307 m, looking down the jump with the whole city behind it. Subway to Maruyama Koen, then a 15-minute bus (¥240). The lift stops in strong wind and on jump days, so check its status the same morning. Closed 31 Dec–3 Jan.\n\n2️⃣ The Clock Tower → the Red Brick Office\nThe Clock Tower is ¥350 and most people are in and out in about 20 minutes (last entry 17:00). The old Hokkaido Government Office, the red-brick one, reopened in July 2025 after its renovation: ¥300, open 8:45–21:00, closed 29 Dec–3 Jan.\n\nThe famous ones are still worth a photo — just don't build your day around them.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 3 Sapporo half days, with buses and prices.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Sapporo #Hokkaido #SapporoTravel #JapanWinter #JapanTravel",
-   "v3": true
-  },
-  {
    "slug": "asakusa-skip-nakamise-shop-kappabashi",
    "keyword": "SHOPPING",
    "video_url": "https://media.japanbystation-web.pages.dev/asakusa-skip-nakamise-shop-kappabashi.mp4",
@@ -1630,14 +1627,6 @@
    "video_url": "https://media.japanbystation-web.pages.dev/hiroshima-besides-okonomiyaki-eat-these-2.mp4",
    "cover_url": "https://japanbystation.com/covers/hiroshima-besides-okonomiyaki-eat-these-2.jpg",
    "caption": "Hiroshima, besides okonomiyaki? Eat these 2 🦪🍱\nJapan food this winter\n\n1️⃣ Oysters, cooked\nHiroshima has farmed oysters for almost 500 years, and the peak is January and February. Locals mostly eat them cooked: grilled, fried, in hotpot or rice. Kakifune Kanawa is a restaurant boat on the river across from Peace Memorial Park; the lunch-only oyster rice set is ¥4,950 (closed at New Year). Cheaper: grilled oysters and oyster rice on Miyajima's shopping street for under about ¥2,000.\n\n2️⃣ Anago-meshi (grilled eel on rice)\nUeno, 1 minute from JR Miyajimaguchi, has sold it since 1901 — it started as a station bento. Bento from ¥2,430, dining room from ¥2,700. The shop says the bento tastes best about two hours after it's made.\n\nOkonomiyaki still deserves a dinner: ask for soba-niku-tama.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 8 places, with hours.\n\n🎥📷 Video clips and photos: Pexels (food photos are illustrative).\n\n#Hiroshima #Miyajima #JapanFood #JapanTravel #JapanWinter",
-   "v3": true
-  },
-  {
-   "slug": "tokyo-half-days-overhyped-vs-worth-it",
-   "keyword": "ODAIBA",
-   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-half-days-overhyped-vs-worth-it.mp4",
-   "cover_url": "https://japanbystation.com/covers/tokyo-half-days-overhyped-vs-worth-it.jpg",
-   "caption": "Overhyped vs worth it: Tokyo half days 🌉👎👍\nTokyo this winter\n\n1️⃣ The Odaiba Gundam → the Rainbow Bridge walk\nThe life-size Gundam statue that older guides send you to was retired at the end of August 2026. Walk the Rainbow Bridge instead: the walkway is about 1.7 km, free, open 10:00–18:00 from November to March (last entry 17:30, closed on the 3rd Monday).\n\n2️⃣ Mt Fuji or Hakone in half a day → Kamakura\nPossible on paper, but most of it is the train. Kamakura is 56 minutes from Tokyo Station on the JR Yokosuka Line, ¥1,034, no change. The Great Buddha costs ¥300 (last entry 16:45 in winter). Leave before noon.\n\n3️⃣ A temple trip starting after 3 pm → Yokohama\nIn December it's dark by about 16:30 and temples close around sunset. Yokohama is 30 minutes from Tokyo Station for ¥528: walk Osanbashi Pier's free rooftop (open 24 hours), then dinner in Chinatown. Order by about 21:00 for the last direct trains.\n\nKamakura is still great, just as a morning trip.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 half-day trips with fares, incl. the 25-minute one from Ikebukuro.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #JapanTravel #Yokohama",
    "v3": true
   },
   {
@@ -1663,6 +1652,17 @@
    "cover_url": "https://japanbystation.com/covers/tokyo-snow-day-train-or-bus.jpg",
    "caption": "Snow day from Tokyo? Train or bus? 🚄🚌❄️\nTokyo this winter\n\n1️⃣ Want to ski? Bullet train to Karuizawa\nAbout an hour from Tokyo on the Hokuriku Shinkansen, then about 10 minutes on foot from the South Exit (or the free shuttle). Karuizawa Prince runs on machine-made snow, so it's open in December, though only part of the mountain is. Lifts 8:00–17:00. Children up to primary-school age ride the lifts free. You can rent everything, ski wear included, but gloves, hats and goggles aren't rented: bring them.\n\n2️⃣ Want to sled with Mt Fuji behind you? Bus to Yeti\nYeti is on Fuji's southern slope and there's no train: take a bus tour from Tokyo/Shinjuku or Yeti's own direct bus (about 2½ hours). The sled slope runs 9:00–17:00 and is made for small children too. Ordinary plastic sleds only (no tubes or snow bikes), and dress for mountain cold, not Tokyo cold.\n\nThe Niigata resorts (GALA Yuzawa and friends) depend on natural snow: best in January and February, so check their snow report before you book.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 snow days from Tokyo, with trains, buses and what each costs.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Ski Mania public domain, Mochimoshi CC BY-SA 4.0, Ahia CC BY 2.0).\n\n#TokyoTravel #JapanSnow #Karuizawa #MtFuji #JapanWinter",
    "v3": true
+  },
+  {
+   "slug": "shop-kinetic-skip-the-research",
+   "keyword": "SHOPALL",
+   "video_url": "https://media.japanbystation-web.pages.dev/shop-kinetic-skip-the-research.mp4",
+   "cover_url": "https://japanbystation.com/covers/shop-kinetic-skip-the-research.jpg",
+   "caption": "Shopping in Japan? Skip the research 🛍️🇯🇵\nJapan shopping\n\nWe compared 38 brands, piece by piece: 1,599 designer pieces with the Japan price, the price back home, the store and the model code. Find the piece you want, then walk straight in. No checking prices in the shop.\n\nFrom Asia? The Asia Edition has 1,565 pieces with Singapore prices.\n\nStart with the free list of 50: it downloads straight away, no email needed.\n\n📤 Send this to whoever you're shopping with.\n💬 Comment DM for our free Japan shopping guide (both editions). Free download, no email.\n\n🎥 Video clips: Pexels.\n\n#JapanShopping #TokyoShopping #OsakaShopping #JapanTravel #ShoppingInJapan",
+   "v3": true,
+   "format": "shopkinetic",
+   "test": "shopkinetic",
+   "angle": "know-before-you-go"
   }
  ],
  "archive": [
