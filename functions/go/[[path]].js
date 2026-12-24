@@ -301,7 +301,11 @@ const MAP = {
 "klook/tsutenkaku-tower-tickets-is-it-worth": "https://klook.tpx.lu/hg6AH92u",
 "klook/legoland-discovery-center-osaka-or-kids": "https://klook.tpx.lu/G6i4fdx2",
 "klook/spa-laqua-tokyo-dome-is-it-worth-it": "https://klook.tpx.lu/h7ehXVVe",
-"klook/nikko-and-lake-chuzenji-in-one-day": "https://klook.tpx.lu/BeAf8nug"
+"klook/nikko-and-lake-chuzenji-in-one-day": "https://klook.tpx.lu/BeAf8nug",
+"klook/kansai-rail-pass-which-one-jr-kansai": "https://klook.tpx.lu/CS8pOCzP",
+"klook/nagoya-first-trip-how-many-days-how-to": "https://klook.tpx.lu/ytdg4nXP",
+"klook/tempozan-ferris-wheel-and-santa-maria": "https://klook.tpx.lu/0OS4VHSL",
+"klook/tokyo-bay-yakatabune-dinner-cruise-is-it": "https://klook.tpx.lu/0se9TE2d"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
