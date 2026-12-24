@@ -10,10 +10,10 @@
   "Sights & attractions": 40,
   "Stations & transport": 4,
   "Towns & neighbourhoods": 0,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 97,
-  "  · with photo": 77,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 98,
+  "  · with photo": 90,
   "  · with Our Take": 50,
-  "  · on map (exact pin)": 77,
+  "  · on map (exact pin)": 78,
   "  · needs verification": 35
  },
  "osaka": {
@@ -27,11 +27,11 @@
   "Sights & attractions": 50,
   "Stations & transport": 4,
   "Towns & neighbourhoods": 5,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 99,
-  "  · with photo": 67,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 106,
+  "  · with photo": 81,
   "  · with Our Take": 11,
-  "  · on map (exact pin)": 97,
-  "  · needs verification": 29
+  "  · on map (exact pin)": 104,
+  "  · needs verification": 30
  },
  "tokyo": {
   "Experiences": 9,
@@ -44,10 +44,10 @@
   "Sights & attractions": 46,
   "Stations & transport": 6,
   "Towns & neighbourhoods": 1,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 105,
-  "  · with photo": 76,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 106,
+  "  · with photo": 93,
   "  · with Our Take": 13,
-  "  · on map (exact pin)": 102,
+  "  · on map (exact pin)": 103,
   "  · needs verification": 29
  },
  "kyoto": {
@@ -62,7 +62,7 @@
   "Stations & transport": 3,
   "Towns & neighbourhoods": 2,
   "TOTAL DISCOVERIES (no restaurants/stations)": 43,
-  "  · with photo": 29,
+  "  · with photo": 33,
   "  · with Our Take": 0,
   "  · on map (exact pin)": 43,
   "  · needs verification": 9
