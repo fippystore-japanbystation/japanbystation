@@ -262,7 +262,23 @@ const MAP = {
 "klook/kaiyukan": "https://klook.tpx.lu/oftdoOnC",
 "klook/otaru-winter-things-to-book": "https://klook.tpx.lu/t7Dd4mTy",
 "klook/otaru-winter-things-to-book-2": "https://klook.tpx.lu/WvS8KlqT",
-"klook/otaru-winter-things-to-book-3": "https://klook.tpx.lu/hquvQ46j"
+"klook/otaru-winter-things-to-book-3": "https://klook.tpx.lu/hquvQ46j",
+"klook/tokyo-skytree": "https://klook.tpx.lu/UifD7kFj",
+"klook/roppongi-hills-view": "https://klook.tpx.lu/yFjn9DJ3",
+"klook/hakone-freepass": "https://klook.tpx.lu/FSfAjnjZ",
+"klook/tokyo-fuji-highway-bus": "https://klook.tpx.lu/bpTOFV6x",
+"klook/narita-limousine-bus": "https://klook.tpx.lu/Tr8byokJ",
+"klook/klook-pass-tokyo": "https://klook.tpx.lu/WZhTfY6q",
+"klook/usj-express-pass": "https://klook.tpx.lu/OlsKmvDP",
+"klook/kansai-fun-pass": "https://klook.tpx.lu/sfNyVyc1",
+"klook/sumida-aquarium": "https://klook.tpx.lu/QHE5XOPq",
+"klook/tokyo-subway-ticket": "https://klook.tpx.lu/yEWKT8kX",
+"klook/kimono-osaka": "https://klook.tpx.lu/oABjltbW",
+"klook/tsutenkaku": "https://klook.tpx.lu/hg6AH92u",
+"klook/castle-illuminage": "https://klook.tpx.lu/6Es7891x",
+"klook/rokko-snow": "https://klook.tpx.lu/lydv80PP",
+"klook/fuji-panoramic-ropeway": "https://klook.tpx.lu/0UzUr8r5",
+"klook/sakishima-observatory": "https://klook.tpx.lu/D1dEtLd1"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
