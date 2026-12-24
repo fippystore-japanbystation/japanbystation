@@ -2556,3 +2556,14 @@ Report weekly (main chat, Mondays, in the daily report): clicks a day, clicks pe
 
 ## TARGET RAISED: 20 AFFILIATE CLICKS A DAY BY 8 JAN (Ling 24 Dec 15:00: "一天要20至30，一天20…全部要快点大量的增加") — replaces the 15-a-day milestone above
 Same three jobs (must-book Reels, more clicks per visitor, more Japanese cities), as much volume as quality allows on 24–25 Dec. Every run of every producer: do the full quota, then keep going while time is left instead of stopping early. Facts stay checked; no filler pages.
+
+## REEL TITLES MUST BE SOMETHING A PERSON WOULD SAY (Ling 24 Dec 15:04, on "Passport in the safe? Don't": "无法接受…太不明白了，这不是一个 conversational language") — REELS PRODUCER, FROM NOW, ALL FORMATS
+- The cover / opening title is a clear, complete, spoken sentence or question that makes sense on its own to someone who has never heard of the topic. BANNED: clipped "<noun phrase>? Don't" titles and any title where the reader must guess what "don't" refers to (Passport in the safe? Don't · Onsen (hot spring)? Don't do these 2 · Osaka in February? Land on the 15th · Ice festival? Go on a weekday is the limit of what is OK because it reads as a full thought).
+- Write it the way you would say it to a friend: "Carry your passport in Japan. Police can ask for it" · "Don't leave your passport in the hotel safe in Japan" · "Visiting an onsen? Wash before you get in" · "Don't dip twice at a kushikatsu shop". Say WHAT to do or not do and WHERE, in the title itself. Still short (about 6–10 words), still no clickbait, still matches what is spoken.
+- Test before rendering: read the title alone. If a first-time visitor would ask "don't what?" or "what does that mean?", rewrite it.
+- Queue: every waiting Reel whose title fails this test is re-titled and re-rendered (cover, opening caption, spoken line and IG caption first line) in the next Reels run, before making new ones; posted Reels are left alone (Ling deletes what he doesn't like).
+- Also dated advice in titles ("Land on the 15th") breaks the "never tell people which date to arrive" rule: no such titles.
+
+## 24–25 DEC: 4 EXTRA REEL POSTS A DAY (Ling 15:04 "Reels 也可以增加一天 upload 多4个，这2天") + GUIDES SPRINT TASK
+- n8n YK10 (version df1951ac): 4 extra IG posting slots added at 05:55, 17:05, 20:40, 22:25 MYT (now ~17 Reels a day). MAIN CHAT removes these 4 slots on 26 Dec 00:05 unless Ling says keep. Reels producer: keep at least 20 Reels waiting.
+- New scheduled task "Must-book + new-city guides (sprint 24–25 Dec)" trig_01M7enbPXkE346iCNQ5tfQ31: every 2 hours at :02 (odd hours), 6 new guide pages a run, stops itself from 26 Dec; main chat disables it on 26 Dec 00:05. Log: "MUST-BOOK + NEW-CITY GUIDES LOG".
