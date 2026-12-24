@@ -130,6 +130,11 @@ XT = {
  "kamigamo-shrine": "Walk the Grounds of a Shrine Older Than Kyoto", "nishijin-textile-center": "Try a Loom in Kyoto's Silk-Weaving District",
  "horyuji": "Stand Before the World's Oldest Wooden Buildings at Horyu-ji", "nezu-shrine": "Walk Nezu Shrine's Tunnel of Red Torii",
  "asahidake-ropeway": "Ride Up Hokkaido's Highest Mountain Into the Snow",
+ "katsura-villa": "Walk the Pond Garden of Katsura Imperial Villa", "shugakuin-villa": "Climb Through Three Imperial Gardens Among Rice Fields",
+ "sento-palace": "Tour a Retired Emperor's Pond Garden for Free", "honen-in": "Step Through Honen-in's Moss-Thatched Gate",
+ "otagi-nenbutsuji": "Meet 1,200 Stone Statues With Faces of Their Own", "kyoto-zoo": "Spend a Morning With Gorillas and Goats at Kyoto's Zoo",
+ "toji": "Stand Under Japan's Tallest Wooden Pagoda", "imperial-east-gardens": "Climb the Stone Base of Edo Castle's Lost Keep",
+ "hakodate-british-consulate": "Take Afternoon Tea in Hakodate's Old British Consulate",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -275,6 +280,13 @@ FIX = {
  "nishijin-textile-center": dict(walk="About 10 min on foot west from Imadegawa Station"),
  "horyuji": dict(walk="About 20 min on foot from JR Horyuji Station"),
  "nezu-shrine": dict(walk="About 5 min on foot from Nezu Station (Chiyoda Line)"),
+ "katsura-villa": dict(walk="About 20 min on foot from Hankyu Katsura Station (east exit)"),
+ "shugakuin-villa": dict(walk="About 20 min on foot from Shugakuin Station (Eizan line); 15 min from the Shugakuin Rikyu-michi bus stop"),
+ "sento-palace": dict(walk="About 15 min on foot from Marutamachi Station (exit 1)"),
+ "kyoto-zoo": dict(walk="About 7 min on foot from Keage Station; 10 min from Higashiyama"),
+ "toji": dict(walk="About 15 min on foot from Kyoto Station (Hachijo exit); 10 min from Kintetsu Toji"),
+ "imperial-east-gardens": dict(walk="About 5 min from Otemachi (exit C13a) or Takebashi (exit 1a); 15 min from Tokyo Station (Marunouchi North exit)"),
+ "hakodate-british-consulate": dict(walk="About 5 min on foot from the Suehirocho tram stop"),
 }
 ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
