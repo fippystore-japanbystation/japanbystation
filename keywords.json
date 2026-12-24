@@ -9136,6 +9136,39 @@
   },
   "region": "tokyo"
  },
+ "OTARUWINTER": {
+  "url": "https://japanbystation.com/otaru-winter-things-to-book",
+  "title": "Otaru in Winter: 4 Things Worth Booking (Tenguyama's Night View, Penguins in the Snow, a Lamplit Canal Cruise and a Snow-Park Day)",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Otaru goes dark at about four in winter, and that's the good part. Four things worth booking: the ropeway up Tenguyama for the night view, penguins walking on the snow, a canal cruise under the gas lamps, and a snow-park day that ends in Otaru.",
+    "A little of what's inside: Otaru goes dark at about four in winter, and that's the good part. Four things worth booking: the ropeway up Tenguyama for the night view, penguins walking on the snow, a canal cruise under the gas lamps, and a snow-park day that ends in Otaru.",
+    "What you'll find in there: Otaru goes dark at about four in winter, and that's the good part. Four things worth booking: the ropeway up Tenguyama for the night view, penguins walking on the snow, a canal cruise under the gas lamps, and a snow-park day that ends in Otaru."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Otaru winter bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Otaru winter bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/otaru-winter-things-to-book",
+   "opts": [
+    [
+     "Tenguyama ropeway, for the night view",
+     "https://japanbystation.com/go/klook/otaru-winter-things-to-book"
+    ],
+    [
+     "Otaru Aquarium, for the penguin walk",
+     "https://japanbystation.com/go/klook/otaru-winter-things-to-book-2"
+    ],
+    [
+     "Snow park + Otaru day tour from Sapporo",
+     "https://japanbystation.com/go/klook/otaru-winter-things-to-book-3"
+    ]
+   ]
+  },
+  "region": "hokkaido"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",

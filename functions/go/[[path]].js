@@ -259,7 +259,10 @@ const MAP = {
 "klook/osaka-amazing-pass": "https://klook.tpx.lu/5HaFwUOW",
 "klook/kids-plaza-osaka": "https://klook.tpx.lu/DyENfcBg",
 "klook/haneda-limousine-bus": "https://klook.tpx.lu/ssSLc6ES",
-"klook/kaiyukan": "https://klook.tpx.lu/oftdoOnC"
+"klook/kaiyukan": "https://klook.tpx.lu/oftdoOnC",
+"klook/otaru-winter-things-to-book": "https://klook.tpx.lu/t7Dd4mTy",
+"klook/otaru-winter-things-to-book-2": "https://klook.tpx.lu/WvS8KlqT",
+"klook/otaru-winter-things-to-book-3": "https://klook.tpx.lu/hquvQ46j"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
