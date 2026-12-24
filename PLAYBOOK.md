@@ -2572,3 +2572,22 @@ Same three jobs (must-book Reels, more clicks per visitor, more Japanese cities)
 - The IG Reel "Passport in the hotel safe? Don't" (posted 24 Dec 14:15 MYT) was deleted by the main chat at 15:09. Its Facebook copy (reel 29727393846882840) could not be deleted by the API (permissions): Ling or the main chat removes it by hand.
 - Remake it as a NEW Reel (new slug, e.g. japan-carry-your-passport-v2), same facts, new title by the conversational rule above, e.g. "Don't leave your passport in the hotel safe in Japan" / "In Japan, carry your passport. Police can ask for it"; opening caption, spoken line and IG caption first line match; new opening clip; animation drawn new. Queue it for today.
 - Ling: "今天记得要 hardcore 做多一些": on 24–25 Dec every Reels run makes as many full-quality Reels as fit in the run (aim 6+), must-book topics included, and keeps 20+ waiting; 17 posting slots a day are live.
+
+## ANIMATED DO/DON'T REELS: WHY THEY ARE LOW + 3-DAY TEST "dd-a" vs "dd-b" (main chat frame-by-frame review, 24 Dec 15:30; Ling: "同意的，试试看，我们要对比哪一种比较吸引人") — REELS PRODUCER, FROM THE NEXT RUN
+Numbers (24 Dec 08:40): animated do/don't 203–441 views at 1–11 h (later ~1,000), 0–1 saves, 0–1 shares, watch 9–10 s. Winners: Tokyo markets skip-3 9,918 / 425 saves / 124 shares / 15.9 s; Osaka packed vs worth it 12,338 / 567 / 194.
+What the frames show (kushikatsu-dont-dip-twice, onsen-first-time-wash-before-you-get-in vs tokyo-markets-skip-these-3, osaka-packed-vs-worth-it-1):
+1. The winners reach the first concrete, named payoff at ~3–4 s (SKIP Tsukiji: Sun + most Wed → GO HERE Ameyoko) and deliver 3 named pairs. The animated ones spend 0–4 s on a title that withholds ("Kushikatsu (fried skewers)? Don't do this" / "Don't do these 2"), then 4–6 s defining the food ("Kushikatsu is fried meat…"), and the rule itself only appears at ~9 s.
+2. One small rule is stretched over 30 s: nothing to save, nothing to send to a friend.
+3. Opening clips: kushikatsu opens on a bright moving street (good); onsen opens on a dark, almost static night shot held for 4 s.
+4. The opening is already real footage, so "animation first" is NOT the problem; the flat animation block running ~15 s in one piece is long.
+5. Ending keyword often unrelated to the topic (onsen → SHOPPING).
+TEST, 3 days (24–26 Dec posts, judge at 24 h each, report 28 Dec): of the 3 animated Reels a day, make 2 as "dd-b" and 1 as "dd-a" (spec field "test": "dd-b" / "dd-a"; same posting-time spread for both).
+- dd-a = as now, but with the conversational title rule.
+- dd-b = "3 mistakes" build:
+  · Title and first spoken line say the rule AND the stake in plain words, no withholding: "3 mistakes at a Japanese onsen (the first one gets you stopped at the door)" is too long — keep it like "3 onsen mistakes tourists make in Japan" / "Ramen shop in Japan: buy the ticket before you sit".
+  · First named mistake on screen by 3 s (stamp DON'T + what happens if you do it: you lose your seat, staff stop you, you pay twice, you miss the last train). No definition of the food/place before it; a 3-word bracket in the title is enough.
+  · 3 mistakes, each = 3–4 s real footage (the place, bright, moving) + a 2–4 s animated insert only for the action footage can't show + DO THIS line. Animation never runs longer than 5 s at a stretch.
+  · Topics that cost money or time, tied to places people really go: ramen ticket machines, IC card dead zones / topping up, last trains, luggage on the Shinkansen, tax-free counter rules, restaurant queues with name sheets, shrine + temple basics, taxi doors, cash-only shops, escalator side by city, rubbish bins, onsen (tattoos, towels, wash first).
+  · Ending: DM for a guide on the SAME topic or city (onsen → an onsen / day-onsen guide; ramen → that city's food guide); a must-book line when it fits. No SHOPPING ending on dd-b during the test.
+  · 30–38 s, opening clip bright and moving, different from the last 20 Reels.
+- Measure per Reel at 24 h: views, avg watch, saves, shares, comments, DMs per 1,000 views. Log both groups in PERF.md "DD-A vs DD-B". The main chat reports the result and decides the daily count of animated Reels with Ling.
