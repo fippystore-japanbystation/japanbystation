@@ -13,7 +13,6 @@ OT = {
    worth="Couples and anyone after a quieter, candle-lit evening. One evening is all you need.",
    best="Leave Sapporo by about 16:00 to see the candles being lit (17:00–21:00).",
    long="One evening.", combo="Dinner in Otaru after 21:00; the last train back leaves at 23:08.",
-   watch="The 2027 dates come from tourism listings; the organiser hadn't posted them yet when we checked.",
    src="otaru-snow-light-path-2027", checked="14 Dec 2026", ev=["2027-02-06","2027-02-13"], acc=("st-otaru","JR Rapid Airport from Sapporo, 41 min, ¥800")),
  "sankaku-market": dict(best="Early: queues start early for the seafood bowls.", long="About an hour.", combo="Otaru Canal and Sakaimachi street, a short walk away.",
    src="otaru-from-sapporo-half-day-or-overnight", checked="25 Nov 2026", acc=("st-otaru","1 minute on foot from JR Otaru")),
@@ -90,7 +89,7 @@ OT = {
    watch="Snow wear can be rented on site, so you don't need ski trousers.",
    src="sapporo-snow-fun-without-skiing", checked="9 Dec 2026", ev=["2026-12-19","2027-02-28"], acc=("st-fukuzumi","Toho Line to Fukuzumi ~13 min, then ~10 min from exit 3")),
  "takino": dict(worth="On a budget or with small kids: it's free.", watch="The tube slide needs enough snow.", src="sapporo-snow-fun-without-skiing", checked="9 Dec 2026", ev=["2026-12-23","2027-03-31"]),
- "teine": dict(worth="A first snow day: the Olympia Zone at the bottom is built for first-timers and families.", best="The bunny slope has a moving walkway instead of a chairlift.",
+ "teine": dict(worth="A first snow day: the Olympia Zone at the bottom is built for first-timers and families.",
    watch="2026–27 prices weren't published when we checked; last season's were ¥2,300–3,900.", src="sapporo-teine-ski-snowboard-or-sled", checked="13 Dec 2026", acc=("st-sapporo","JR to Teine, then JR Hokkaido Bus to Teine Olympia-mae, about 40 min")),
  "tomamu-ice": dict(
    worth="Worth it for the ice bar and the fireworks. Families and couples both love it.",

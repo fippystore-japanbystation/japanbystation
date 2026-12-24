@@ -44,7 +44,7 @@ const isDayTrip = p => p.tags.includes("daytrip") || p.tags.includes("beyond") |
 const VMIN = v => { const s = String(v || "").toLowerCase(); if (/overnight|1 night|2 days|stay/.test(s) && !/full day or/.test(s)) return 9999; if (/full day|most of a day/.test(s)) return 600; if (/half day|an afternoon/.test(s)) return 240;
   const m = s.match(/(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|h\b|min)/); if (m) { const a = +m[1], b = +(m[2] || m[1]), x = (a + b) / 2; return Math.round(m[3] === "min" ? x : x * 60) }
   if (/late afternoon/.test(s)) return 210; if (/evening/.test(s)) return 150; if (/under an hour/.test(s)) return 45; if (/morning/.test(s)) return 180; return 0 };
-const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (p.tags.includes("beyond") || isDay(p) || isDayTrip(p)) { if (p.t) return m && m <= 300 && m + 2 * p.t <= 330 ? "360" : "660"; return !p.tags.includes("beyond") && b === "360" ? "360" : "660" }   /* audit 24 Dec: out of town = visit + return journey; about 5.5 h or less in all is half a day */ return b };
+const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (p.tags.includes("beyond") || isDay(p) || isDayTrip(p)) { if (p.t && /with the trip/i.test(p.v || "")) return b || "660"; /* audit 25 Dec: a visit length that already counts the journey is not given the journey twice */ if (p.t) return m && m <= 300 && m + 2 * p.t <= 330 ? "360" : "660"; return !p.tags.includes("beyond") && b === "360" ? "360" : "660" }   /* audit 24 Dec: out of town = visit + return journey; about 5.5 h or less in all is half a day */ return b };
 const BANDL = { "180": "Places that take a few hours or less.", "360": "Places that take about half a day.", "660": "Places that take a full day, and day trips out of town.", "9999": "Trips with a night away." };
 const VISIT = v => /overnight|stay/i.test(v) ? 9999 : /evening/i.test(v) ? 180 : /half day/i.test(v) ? 180 : /30 min/.test(v) ? 30 : /1–2/.test(v) ? 90 : /2–3/.test(v) ? 150 : /3–4/.test(v) ? 210 : /2 hours/.test(v) ? 120 : /1 hour/.test(v) ? 60 : 120;
 const START_HK = { "st-sapporo": "Sapporo", "st-otaru": "Otaru", "st-hakodate": "Hakodate", "st-chitose": "New Chitose Airport" };
@@ -274,7 +274,7 @@ function home() {
   <section class="story one" id="story"><a class="slide hero0" href="#/explore?go=1">${hero.imgM ? `<picture><source media="(max-width:700px)" srcset="${esc(hero.imgM)}"><img src="${esc(hero.img)}" alt="" style="--pos:${hero.pos || "50% 50%"};--posm:${hero.posM || hero.pos || "50% 50%"}"></picture>` : `<img src="${esc(hero.img)}" alt="">`}<div class="cap"><h1>${esc(hero.t)}</h1><p>Find things to do. Save what you love.</p><span class="more">Explore all ${allTodo.length} things to do ${SV(IC.arrow, 16)}</span></div>${hero.credit ? `<small class="hcred">${esc(hero.credit)}</small>` : ""}</a></section>
   <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="${innerWidth < 500 ? "Search " + esc(RC.name) : "What do you want to do in " + esc(RC.name) + "?"}" aria-label="Search"><button>Search</button></form>
   <section class="sec hsec h15"><div class="sh2"><h2>What would you like to explore?</h2><p class="hsub">Pick what you like and we show the places that match.</p></div><div class="catgrid">${feel8.map(c => tile(c)).join("")}</div>
-   <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we show places of that length.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
+   <h3 class="h3s">How much time do you have?</h3><p class="hsub h3sub">Tell us how long you have: we show places of that length.</p><div class="timechips sm">${[["180", "A few hours"], ["360", "Half a day"], ["660", "A full day"], ["9999", "A night away"]].filter(([v]) => bandHas(v)).map(([v, l]) => `<a href="#/explore?time=${v}&go=1">${l}</a>`).join("")}</div></section>
   <section class="sec hsec h15 band"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap ♡ to save one for later.</p></div><div class="mgrid">${todo6.map(p => mcard(p, R)).join("")}</div>
    <a class="bigbtn" href="#/explore?go=1">View all ${allTodo.length} things to do ${SV(IC.arrow, 15)}</a></section>
   <div class="hstrip">${shopBanner({ id: "home-" + RC.name }, "home")}</div>
@@ -458,10 +458,11 @@ function moreBook(p, cur) {
     .filter(Boolean).sort((x, y) => x[0] - y[0])
     .forEach(([d, q, u]) => { if (c.length < 3 && !seen.has(u)) { seen.add(u); c.push(q) } });
   if (c.length < 2) return "";
-  return `<section class="bookbox morebk"><div class="th">You might also be interested in</div><p>More activities in ${esc((REGIONS[p.region] || RC).name)} from our guides. Tap one to see what it is and how to book.</p>${c.map(q => `<a class="bk" href="#/place/${q.id}" onclick="ev('discover_more_book',{place:'${p.id}',to:'${q.id}'})"><b>${esc(q.xt || q.n)}</b><span>${esc((q.v || "").replace(/\s*\(.*$/, ""))} ${SV(IC.arrow, 13)}</span></a>`).join("")}</section>`;
+  return `<section class="bookbox morebk"><div class="th">You might also be interested in</div><p>More activities ${outOfTown(p) && p.region !== "hokkaido" ? "in and around" : "in"} ${esc((REGIONS[p.region] || RC).name)} from our guides. Tap one to see what it is and how to book.</p>${c.map(q => `<a class="bk" href="#/place/${q.id}" onclick="ev('discover_more_book',{place:'${p.id}',to:'${q.id}'})"><b>${esc(q.xt || q.n)}</b><span>${esc((q.v || "").replace(/\s*\(.*$/, ""))} ${SV(IC.arrow, 13)}</span></a>`).join("")}</section>`;
 }
 function slot2(p) {
-  if (p.kind === "station" || p.kind === "stay") return { h: "", shop: false };
+  if (p.kind === "station") return { h: "", shop: false };
+  if (p.kind === "stay") return { h: p.bk && p.bk !== "-" ? bookBox([p.bk], "Check rooms for your dates", "place") : "", shop: false };   /* audit 25 Dec: a stay page shows its OWN hotel's tracked line (place_books), never the guide's tour line */
   const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place");
   let L = [];
   if (/hakone/i.test(p.area + " " + p.n) && D.books["hakone-base-yumoto-gora-lake-ashi"]) L = [["hakone-base-yumoto-gora-lake-ashi", "Hakone"]];
@@ -509,7 +510,7 @@ function getThere(p) {
 }
 function place(id) {
   const p = PL[id]; if (!p) return notFound(); recent(id);
-  const ot = p.ot || {}; const acc = ot.acc; const accSt = acc && acc[0] ? cityName(acc[0]) : null; const R = tripR();
+  const ot = p.ot || {}; const acc = ot.acc; const accSt0 = acc && acc[0] ? cityName(acc[0]) : null; const accB = String(accSt0 || "").replace(/\s*(Station|Airport)$/, "").toLowerCase(); const accSt = accSt0 && (String(acc[1]).toLowerCase().includes(accB) || String(p.area || "").toLowerCase().includes(accB)) ? accSt0 : null; /* audit 25 Dec: no bold station name the line itself does not use ("Susukino · Odori subway station is right underneath") */ const R = tripR();
   const rowsOT = [["worth", "Worth it?"], ["best", "Best time"], ["long", "How long"], ["combo", "Combine with"], ["watch", "Watch out for"]].filter(([k]) => ot[k]);
   const nearAll = p.ll ? D.places.filter(x => x.id !== id && x.ll).map(x => [x, km(p.ll, x.ll)]).sort((a, b) => a[1] - b[1]) : [];
   const gt = getThere(p); const useAcc = acc && !(p.tt && !WAYRE.test(acc[1]) && WAYRE.test(p.tt)); /* Phase 1 run 3: a sourced line that names the station wins over a hand note that names none */ const gsrc = (ot.src) || p.g; const e = evInfo(p); const S2 = slot2(p);
@@ -589,6 +590,8 @@ const AREAS_HK = { "": "All of Hokkaido", sapporo: "Sapporo", otaru: "Otaru & Yo
 const AREA_OF_HK = p => ({ Sapporo: "sapporo", Otaru: "otaru", Yoichi: "otaru", Biei: "furano", Furano: "furano", Asahikawa: "asahikawa", Sounkyo: "asahikawa", Noboribetsu: "south", Jozankei: "south", "Lake Shikotsu": "south", Hakodate: "hakodate", Matsumae: "hakodate" }[p.area] || "far");
 const TL = { "180": "A few hours", "360": "Half day", "660": "Full day", "9999": "Overnight" }, HL = { walk: "Walking", transit: "Train & bus", drive: "Driving" };
 function exOpts(q) { const T = trip(); return { from: q.get("from") || T.st || "", time: q.get("time") || "", how: q.get("how") || (T.car === "nocar" ? "transit" : ""), area: q.get("area") || "", i: (q.get("i") || "").split(",").filter(Boolean), when: q.get("when") || (T.d1 ? "trip" : "flex") } }
+/* audit 25 Dec: the home shows a time chip only when that length has at least one place to show today (Kyoto "A night away" opened an empty page) */
+function bandHas(v) { return D.places.some(p => { if (!p.ll || p.kind === "station" || p.kind === "stay") return false; const e = evInfo(p); if (e && e.isEvent && e.st === "past") return false; if (avail(p, null) === "off") return false; if (p.av && (p.av.kind === "event" || p.av.kind === "experience") && p.av.open && isOff(dayStatus(p, TODAY))) return false; return BAND(p) === v }) }
 function exploreResults(o) {
   const from = o.from || RC.hub, av = o.time ? +o.time : 0, R = whenRange(o.when); const res = { ok: [], tight: [], day: [], near: [], unv: [], no: [], off: [] };
   for (const p of D.places) {
@@ -792,7 +795,7 @@ function search() {
   const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); { const qb = q.toLowerCase().replace(/^discover\s+/, "").replace(/[^a-z ]/g, "").trim(); if (REGIONS[qb]) { location.hash = "#/r/" + qb; return } }  /* audit 20 Dec: a bare region name opens the region, not a station */ let c = parseQ(q); if (c.region && REGIONS[c.region.toLowerCase()] && c.region.toLowerCase() !== RGN) { setRegion(c.region.toLowerCase()); c = parseQ(q) } const qsr = qs();
   const STOP = ["the", "to", "in", "a", "an", "of", "and", "for", "from", "with", "what", "where", "how", "can", "do", "is", "my", "without", "no", "car", "day", "days", "trip", "near", "best", "things", "worth", "it", "get", "stay", "go", "station"];
   const toks = q.toLowerCase().split(/[^\w']+/).filter(t => t.length > 1 && !STOP.includes(t));
-  const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; for (const t of toks) { if (title.includes(t)) s += 5; else if (txt.includes(t)) s += 2; else s -= 3 } return s };
+  const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; /* audit 25 Dec: a word matches from its start ("tea" no longer finds "steam train") */ const has = (x, t) => new RegExp("(^|[^a-z0-9])" + t.replace(/[^\w']/g, "")).test(x); for (const t of toks) { if (has(title, t)) s += 5; else if (has(txt, t)) s += 2; else s -= 3 } return s };
   const R = tripR();
   /* audit 24 Dec: topic words find the places of that kind ("observation deck" = every view deck, "temple" = every temple), not only names that hold the exact word */
   const TOPIC = [[/\b(observation|observatory|observatories|decks?|skyline|viewpoints?|lookouts?|city views?)\b/, p => p.ty === "views"], [/\b(temples?|shrines?)\b/, p => p.tags.includes("temple") || p.tags.includes("shrine")], [/\bmuseums?\b/, p => p.tags.includes("museum")], [/\bgardens?\b/, p => p.tags.includes("garden")]];
@@ -1396,6 +1399,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=42").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=43").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
