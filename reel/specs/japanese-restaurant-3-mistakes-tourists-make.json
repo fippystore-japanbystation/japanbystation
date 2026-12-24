@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "japanese-restaurant-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "pair": "3",
+ "pair_topic": "table manners at a Japanese meal",
+ "keyword": "TSUKIJI",
+ "ending_kind": "city",
+ "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes, first named mistake + DON'T stamp by ~3.5 s, short animated inserts (≤2.5 s each), real footage between",
+ "opening_clip": "pexels:8058347 paper lanterns over a Japanese bar counter, camera moving",
+ "emph": [
+  "towel",
+  "hands",
+  "bill",
+  "counter",
+  "cash",
+  "yen"
+ ],
+ "pronounce": [
+  "Tsukiji"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the animated do/don't format (Ling 23 Dec 17:44; grader 'PASS (accepted)' rule of 24 Dec 09:38). dd-b test (PLAYBOOK 24 Dec 15:30/15:25), twin of pair 3 (chopsticks-japan-never-do-these-2, dd-a).",
+ "promise": "Facts: JAL 'What to know when dining in Japan' (jal.co.jp guide-to-japan, read 24 Dec 2026): the oshibori wet towel is to clean your hands before and during the meal; 'In most restaurants, except for high-end ones, you pay at the cashier counter and not at the table'; outside major cities 'most restaurants and stores prefer cash'. JNTO customs & etiquette (brain/reel-facts-50 #6): wiping your face with the oshibori is bad manners. DM: TSUKIJI = Tokyo markets guide (Tsukiji / Ameyoko / Togoshi / Sunamachi; the most-used DM keyword).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 mistakes tourists make",
+   "at a Japanese restaurant"
+  ],
+  "short": "3 Japanese restaurant|mistakes"
+ },
+ "cover": {
+  "title": "3 mistakes tourists make|[at a Japanese restaurant]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "sun",
+  "clip": "rs_lantern.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_restaurant.py): each mistake = one animated DON'T insert, real footage, one animated DO THIS insert (each ≤ 2.5 s); files rs_k*cut* via cutaway_restaurant.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "rs_lantern.mp4",
+     0.0
+    ],
+    [
+     "rs_street.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three mistakes tourists make at a Japanese restaurant.",
+     "Three mistakes tourists make at a Japanese restaurant."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "rs_k1cut1.mp4"
+    ],
+    [
+     "rs_counter.mp4",
+     0.0
+    ],
+    [
+     "rs_k1cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't wipe your face with the wet towel.",
+     "One: don't wipe your face with the wet towel."
+    ],
+    [
+     "You get it when you sit down. It's for your hands.",
+     "You get it when you sit down. It's for your hands."
+    ],
+    [
+     "Clean your hands with it, before and during the meal.",
+     "Clean your hands with it, before and during the meal."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Wet towel: hands only",
+    "small": "not your face"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "rs_k2cut1.mp4"
+    ],
+    [
+     "rs_ramen2.mp4",
+     0.0
+    ],
+    [
+     "rs_k2cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't wait at the table for the bill.",
+     "Two: don't wait at the table for the bill."
+    ],
+    [
+     "In most restaurants, you don't pay at your table.",
+     "In most restaurants, you don't pay at your table."
+    ],
+    [
+     "Take the bill to the cashier counter by the door.",
+     "Take the bill to the cashier counter by the door."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Pay at the counter",
+    "small": "take the bill to the door"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "rs_k3cut1.mp4"
+    ],
+    [
+     "rs_sushi.mp4",
+     0.0
+    ],
+    [
+     "rs_k3cut2.mp4"
+    ],
+    [
+     "rs_ichiran.mp4",
+     0.0
+    ],
+    [
+     "rs_bowl2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't count on paying by card.",
+     "Three: don't count on paying by card."
+    ],
+    [
+     "Outside the big cities, most restaurants prefer cash.",
+     "Outside the big cities, most restaurants prefer cash."
+    ],
+    [
+     "Carry some yen, so you're not stuck at the till.",
+     "Carry some yen, so you're not stuck at the till."
+    ],
+    [
+     "Many small shops there prefer cash too.",
+     "Many small shops there prefer cash too."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Carry some cash",
+    "small": "small towns prefer yen"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "rs_ichiran2.mp4",
+     0.0
+    ],
+    [
+     "rs_lantern2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo markets guide.",
+     "Comment D M for our Tokyo markets guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 mistakes tourists make at a Japanese restaurant 🍜\nFirst time in Japan\n\n1️⃣ Don't wipe your face with the wet towel\nThe oshibori you get when you sit down is for your hands, before and during the meal. Wiping your face with it is seen as bad manners.\n\n2️⃣ Don't wait at the table for the bill\nIn most restaurants (high-end places aside) you don't pay at the table. Take the bill to the cashier counter by the door.\n\n3️⃣ Don't count on paying by card\nOutside the big cities, most restaurants and shops prefer cash. Carry some yen so you're not stuck at the till.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo markets guide.\n\n🎥 Video clips: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #JapaneseFood #FirstTimeInJapan #Tokyo",
+ "clip_sources": {
+  "rs_lantern": "pexels 8058347 (1–9 s)",
+  "rs_lantern2": "pexels 8058347 (12–20 s)",
+  "rs_street": "pexels 31387614",
+  "rs_counter": "pexels 18227873",
+  "rs_ramen": "pexels 31387396",
+  "rs_ramen2": "pexels 31387616",
+  "rs_bowl": "pexels 31387619",
+  "rs_sushi": "pexels 16478423",
+  "rs_ichiran": "pexels 31387250",
+  "rs_ichiran2": "pexels 31387608",
+  "rs_k*cut*": "cutaway_restaurant.py (own animation, new sets: izakaya table with lanterns + menu tags, table after the meal with the cashier counter by the door, small-town restaurant till with a snowy window)"
+ },
+ "sfx": [
+  [
+   4.47,
+   "stamp_no"
+  ],
+  [
+   8.42,
+   "stamp_yes"
+  ],
+  [
+   11.93,
+   "stamp_no"
+  ],
+  [
+   15.54,
+   "stamp_yes"
+  ],
+  [
+   18.52,
+   "stamp_no"
+  ],
+  [
+   22.98,
+   "stamp_yes"
+  ]
+ ]
+}

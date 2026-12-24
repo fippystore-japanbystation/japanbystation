@@ -1,0 +1,258 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "ryokan-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "pair": "2",
+ "pair_topic": "shoes and slippers indoors / staying in a Japanese inn",
+ "keyword": "DINNER",
+ "ending_kind": "niche",
+ "guide": "hakone-ryokan-dinner-leave-tokyo",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes, first named mistake + DON'T stamp by ~3.5 s, short animated inserts (≤2.5 s each), real footage between",
+ "opening_clip": "pexels:18815915 dark wooden Japanese inn facade with maple leaves moving in front",
+ "emph": [
+  "slippers",
+  "tatami",
+  "suitcase",
+  "robe",
+  "front desk"
+ ],
+ "pronounce": [
+  "ryokan",
+  "tatami",
+  "yukata",
+  "Hakone"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the animated do/don't format (Ling 23 Dec 17:44; grader 'PASS (accepted)' rule of 24 Dec 09:38). dd-b test (PLAYBOOK 24 Dec 15:30/15:25), twin of pair 2 (shoes-off-in-japan-dont-do-these-2, dd-a). Q9 fixed (📷 credit line).",
+ "promise": "Facts: Aichi Now (official Aichi Prefecture travel guide) 'Etiquette for an enjoyable stay at a ryokan', read 24 Dec 2026: 'You shouldn't wear slippers in the guest rooms'; 'Tatami mats easily get damaged when large pieces of luggage are dragged around on them'; don't go outside the building in a yukata and slippers (using a shop/restaurant in them is allowed at some, rules vary, check with staff); don't take yukatas home, fold them lightly. DM: DINNER = hakone-ryokan-dinner-leave-tokyo (check-in deadlines, Booking.com ryokan line).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 mistakes tourists make",
+   "at a Japanese inn"
+  ],
+  "short": "3 Japanese inn|(ryokan) mistakes"
+ },
+ "cover": {
+  "title": "3 mistakes tourists make|[at a Japanese inn (ryokan)]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "ry_house.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_ryokan.py): each mistake = one animated DON'T insert, real footage/photo, one animated DO THIS insert (each ≤ 2.5 s); files ry_k*cut* via cutaway_ryokan.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ry_house.mp4",
+     0.0
+    ],
+    [
+     "ry_ginzan.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three mistakes tourists make at a Japanese inn.",
+     "Three mistakes tourists make at a Japanese inn."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ry_k1cut1.mp4"
+    ],
+    [
+     "ry_tatami.jpg"
+    ],
+    [
+     "ry_k1cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't wear slippers on the tatami.",
+     "One: don't wear slippers on the tatami."
+    ],
+    [
+     "Tatami are the straw mats in your room.",
+     "Tatami are the straw mats in your room."
+    ],
+    [
+     "Leave the slippers at the door, and step on in socks.",
+     "Leave the slippers at the door, and step on in socks."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "No slippers on tatami",
+    "small": "leave them at the door"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ry_k2cut1.mp4"
+    ],
+    [
+     "ry_kotatsu.jpg"
+    ],
+    [
+     "ry_alcove.jpg"
+    ],
+    [
+     "ry_k2cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't drag your suitcase across the mats.",
+     "Two: don't drag your suitcase across the mats."
+    ],
+    [
+     "Heavy bags dragged on tatami damage the straw.",
+     "Heavy bags dragged on tatami damage the straw."
+    ],
+    [
+     "Lift your suitcase, and carry it instead.",
+     "Lift your suitcase, and carry it instead."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Don't drag your suitcase",
+    "small": "lift it off the mats"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ry_k3cut1.mp4"
+    ],
+    [
+     "ry_corridor.jpg"
+    ],
+    [
+     "ry_k3cut2.mp4"
+    ],
+    [
+     "ry_k3cut3.mp4"
+    ],
+    [
+     "ry_onsen.mp4",
+     0.0
+    ],
+    [
+     "ry_andon.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't walk outside in the inn's robe.",
+     "Three: don't walk outside in the inn's robe."
+    ],
+    [
+     "Many inns keep the yukata and slippers for inside.",
+     "Many inns keep the yukata and slippers for inside."
+    ],
+    [
+     "Some onsen towns are fine with it, so ask at the front desk.",
+     "Some onsen towns are fine with it, so ask at the front desk."
+    ],
+    [
+     "And leave the robe in your room when you check out.",
+     "And leave the robe in your room when you check out."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Robe stays inside",
+    "small": "ask at the front desk first"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ry_garden2.mp4",
+     0.0
+    ],
+    [
+     "ry_garden.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hakone ryokan guide.",
+     "Comment D M for our Hakone ryokan guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 mistakes tourists make at a Japanese inn (ryokan) 🏯\nFirst time in Japan\n\n1️⃣ Don't wear slippers on the tatami\nTatami are the straw mats in your room. The inn's slippers are for the corridors: leave them at the door of your room and step onto the mats in socks or bare feet.\n\n2️⃣ Don't drag your suitcase across the mats\nTatami damage easily when heavy bags are dragged over them. Lift your case and carry it instead.\n\n3️⃣ Don't walk outside in the inn's robe without asking\nMany inns ask you to keep the yukata and slippers for inside the building. Some onsen towns are happy to see guests strolling in them, so ask at the front desk first. And leave the yukata in your room when you check out.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Hakone ryokan guide.\n\n🎥 Video clips: Pexels. 📷 Photos: Pexels. Animation: Japan by Station.\n\n#JapanTravel #Ryokan #JapanTips #FirstTimeInJapan #Onsen",
+ "clip_sources": {
+  "ry_house": "pexels 18815915",
+  "ry_ginzan": "pexels photo 31046945",
+  "ry_tatami": "pexels photo 34985823",
+  "ry_kotatsu": "pexels photo 30987884",
+  "ry_corridor": "pexels photo 8141382",
+  "ry_onsen": "pexels 26820693",
+  "ry_andon": "pexels photo 31153872",
+  "ry_garden": "pexels 32111773",
+  "ry_k*cut*": "cutaway_ryokan.py (own animation, new sets: room threshold corridor/tatami, tatami room with shoji + tea table, inn entrance at night with glass doors to a snowy street)",
+  "ry_garden2": "pexels 36673524"
+ },
+ "sfx": [
+  [
+   3.86,
+   "stamp_no"
+  ],
+  [
+   7.29,
+   "stamp_yes"
+  ],
+  [
+   11.19,
+   "stamp_no"
+  ],
+  [
+   15.36,
+   "stamp_yes"
+  ],
+  [
+   18.23,
+   "stamp_no"
+  ],
+  [
+   22.84,
+   "stamp_yes"
+  ]
+ ]
+}
