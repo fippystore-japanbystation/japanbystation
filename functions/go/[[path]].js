@@ -281,7 +281,9 @@ const MAP = {
 "klook/sakishima-observatory": "https://klook.tpx.lu/D1dEtLd1",
 "klook/kaiyukan-tickets-best-time-to-visit": "https://klook.tpx.lu/oftdoOnC",
 "klook/kyoto-first-trip-how-many-days-where-to": "https://klook.tpx.lu/ytdg4nXP",
-"klook/tokyo-disneyland-or-disneysea-which-park": "https://klook.tpx.lu/2FawIgGJ"
+"klook/tokyo-disneyland-or-disneysea-which-park": "https://klook.tpx.lu/2FawIgGJ",
+"klook/sagano-romantic-train": "https://klook.tpx.lu/dKZwN4QC",
+"klook/kimono-kyoto": "https://klook.tpx.lu/ehHgahS6"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
