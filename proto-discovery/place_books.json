@@ -160,7 +160,16 @@
   "uzumasa-kyoto-village": "-",
   "ninnaji": "-",
   "tsurui-crane-sanctuary": "-",
-  "park-hyatt-niseko": "park-hyatt-niseko-hanazono-ski-stay"
+  "park-hyatt-niseko": "park-hyatt-niseko-hanazono-ski-stay",
+  "kenninji": "-",
+  "kodaiji": "-",
+  "chion-in": "-",
+  "eikando": "-",
+  "kamigamo-shrine": "-",
+  "nishijin-textile-center": "-",
+  "horyuji": "-",
+  "nezu-shrine": "-",
+  "asahidake-ropeway": "-"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {

@@ -125,6 +125,11 @@ XT = {
  "kyoto-botanical-garden": "Warm Up in Kyoto's Tropical Glasshouse", "uzumasa-kyoto-village": "Step Into a Live Samurai Drama at Toei's Film Village",
  "ninnaji": "Walk Through an Imperial Temple's Palace Gardens", "tokyo-disneysea": "Ride Frozen and Soaring at Tokyo DisneySea",
  "tsurui-crane-sanctuary": "Watch Red-Crowned Cranes Fly In Over the Snow",
+ "kenninji": "Start a Gion Evening in a Zen Temple's Gardens", "kodaiji": "Walk Kodai-ji's Garden on the Higashiyama Hillside",
+ "chion-in": "See Chion-in's Great Bell and Walk Its Two Gardens", "eikando": "Wander Eikan-do's Halls Without the Autumn Crowds",
+ "kamigamo-shrine": "Walk the Grounds of a Shrine Older Than Kyoto", "nishijin-textile-center": "Try a Loom in Kyoto's Silk-Weaving District",
+ "horyuji": "Stand Before the World's Oldest Wooden Buildings at Horyu-ji", "nezu-shrine": "Walk Nezu Shrine's Tunnel of Red Torii",
+ "asahidake-ropeway": "Ride Up Hokkaido's Highest Mountain Into the Snow",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -265,6 +270,11 @@ FIX = {
  "kyoto-botanical-garden": dict(walk="Right outside Kitayama Station Exit 3"),
  "uzumasa-kyoto-village": dict(walk="About 5 min from Randen Uzumasa-Koryuji; 13 min from JR Hanazono"),
  "tsurui-crane-sanctuary": dict(walk="About 20 min on foot from the nearest bus stop"),
+ "kodaiji": dict(walk="7 min on foot east from the Higashiyama Yasui bus stop"),
+ "eikando": dict(walk="3 min from the Nanzen-ji Eikando-michi bus stop; about 15 min from Keage Station"),
+ "nishijin-textile-center": dict(walk="About 10 min on foot west from Imadegawa Station"),
+ "horyuji": dict(walk="About 20 min on foot from JR Horyuji Station"),
+ "nezu-shrine": dict(walk="About 5 min on foot from Nezu Station (Chiyoda Line)"),
 }
 ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
