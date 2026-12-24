@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "hasedera-nara": "Climb Hase-dera's Lantern-Lit Covered Stairway",
+ "muroji": "Find the Little Red Pagoda of Muro-ji in the Nara Hills",
+ "omiwa-shrine": "Pray Where the Mountain Itself Is the God",
+ "imaicho": "Wander Japan's Largest Preserved Old Town",
+ "kashihara-jingu": "Walk the Great Torii to Japan's First Emperor's Shrine",
+ "yamanobe-no-michi": "Walk One of Japan's Oldest Roads, Shrine to Shrine",
+ "hozanji": "Ride Japan's First Cable Car to a Cliffside Temple",
+ "jindaiji": "Eat Soba by a 1,300-Year-Old Temple in Chofu",
+ "tanukikoji": "Shop Sapporo's Covered Arcade Out of the Snow",
  "nankinmachi": "Snack on Pork Buns Under the Red Gates of Kobe's Chinatown", "ikuta-shrine": "Float a Fortune on the Pond at the Shrine That Named Kobe",
  "maya-kikuseidai": "Ride Up Mount Maya for Kobe's Million-Dollar Night View", "kobe-harborland": "Walk Kobe's Harbour at Night Under the Lit Ferris Wheel",
  "kobe-anpanman": "Meet Anpanman and His Friends at Kobe's Children's Museum", "kobe-suma-seaworld": "Watch Orcas Perform by the Sea at Kobe Suma Sea World",
@@ -138,6 +147,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "hasedera-nara": dict(walk="About 15 min on foot from Kintetsu Hasedera Station"),
+ "muroji": dict(walk="About 5 min on foot from the Murouji-mae bus stop (bus from Kintetsu Muroguchi-Ono)"),
+ "omiwa-shrine": dict(walk="About 5 min on foot from JR Miwa Station"),
+ "imaicho": dict(walk="About 5 min on foot from Kintetsu Yagi-nishiguchi Station"),
+ "kashihara-jingu": dict(walk="About 10 min on foot from Kintetsu Kashiharajingu-mae Station"),
+ "yamanobe-no-michi": dict(walk="Starts from JR Tenri Station; ends about 5 min from JR Miwa Station"),
+ "hozanji": dict(walk="10–15 min on foot from Ikoma Cable Hozanji Station; about 30 min up the stairs from Kintetsu Ikoma"),
+ "jindaiji": dict(walk="About 25 min (2 km) on foot from Keio Chofu Station"),
+ "tanukikoji": dict(walk="About 5 min on foot from Odori Station"),
  "nankinmachi": dict(walk="About 5 min on foot from JR/Hanshin Motomachi"),
  "ikuta-shrine": dict(walk="About 10 min on foot from JR Sannomiya or Hankyu/Hanshin Kobe-sannomiya"),
  "kobe-harborland": dict(walk="About 10 min on foot from JR Kobe or Harborland Station"),
