@@ -1192,6 +1192,8 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - kushikatsu-dont-dip-twice · posted 23 Dec (seen live 22:55 MYT) · https://www.instagram.com/reel/DhSvs8iONoq/ · reported 24 Dec ~00:15 by the Reels producer (push notification)
 - sapporo-soup-curry-dont-pour-it · posted 24 Dec 02:53 MYT (IG time 18:53 UTC) · https://www.instagram.com/reel/DhTUPTnTp_f/ · reported 24 Dec ~03:55 by the Reels producer (message)
 - onsen-first-time-wash-before-you-get-in · posted 24 Dec (seen live ~08:55 MYT) · https://www.instagram.com/reel/DhT0bKqBZg5/ · reported 24 Dec ~10:10 by the Reels producer (message)
+- hiroshima-tram-tap-on-and-off · posted 24 Dec (~18:50 MYT) · https://www.instagram.com/reel/DhU9ABmM_02/ · 305 views when seen 25 Dec ~13:00 · reported 25 Dec ~14:20 by the Reels producer (message; missed by the runs of 24 Dec 20:51 and 25 Dec 10:51)
+- dotonbori-dont-follow-touts · posted 25 Dec (morning MYT) · https://www.instagram.com/reel/DhV5HrONQpQ/ · 224 views when seen 25 Dec ~13:00 · reported 25 Dec ~14:20 by the Reels producer (message)
 
 ## 50-FACTS ROWS USED
 - #1 chopsticks → chopsticks-japan-never-do-these-2 (23 Dec)

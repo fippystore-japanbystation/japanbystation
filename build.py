@@ -1796,6 +1796,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "nikko-and-lake-chuzenji-in-one-day.html":("a Nikko day tour from Tokyo","https://klook.tpx.lu/BeAf8nug"),   # 25 Dec Reels producer: CHUZENJI Reel (nikko winter) = klook/nikko
  "spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule.html":("Spa LaQua admission at Tokyo Dome","https://klook.tpx.lu/h7ehXVVe"),   # 25 Dec guides sprint run 6: LAQUA = klook/spa-laqua
  "legoland-discovery-center-osaka-or-kids-plaza-osaka-which-one.html":("LEGOLAND Discovery Center Osaka tickets","https://klook.tpx.lu/G6i4fdx2"),   # 25 Dec guides sprint run 6: LEGOLAND = klook/legoland-osaka
  "tsutenkaku-tower-tickets-is-it-worth-going-up.html":("Tsutenkaku tower tickets","https://klook.tpx.lu/hg6AH92u"),   # 25 Dec guides sprint run 5: TSUTENKAKU = klook/tsutenkaku

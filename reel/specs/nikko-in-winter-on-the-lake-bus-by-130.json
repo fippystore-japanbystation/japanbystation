@@ -1,0 +1,197 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "nikko-in-winter-on-the-lake-bus-by-130",
+ "format": "daytrip",
+ "must_book": true,
+ "test": "payoff1s",
+ "keyword": "CHUZENJI",
+ "guide": "nikko-and-lake-chuzenji-in-one-day",
+ "music": "m_petals.mp3",
+ "series": "Tokyo this winter",
+ "angle": "one day, shrines + lake: the cutoff",
+ "opening_type": "a-payoff",
+ "hook_type": "payoff first: Kegon Falls frozen in January is on screen from frame 1; the Reel answers 'can I do the shrines AND the lake in one winter day?' with the 7:50 train and the 13:30 cutoff",
+ "opening_clip": "commons: Kegon Falls in winter, 2025-1-28.webm (ILoveHirasawaYui, CC0), frozen falls, vertical, moving",
+ "emph": [
+  "7:50",
+  "9:39",
+  "¥3,333",
+  "¥1,600",
+  "1:30",
+  "45 min",
+  "¥1,250",
+  "¥600",
+  "4:30"
+ ],
+ "pronounce": [
+  "Nikko",
+  "Asakusa",
+  "Toshogu",
+  "Kegon",
+  "Chuzenji"
+ ],
+ "promise": "All facts from our guide nikko-and-lake-chuzenji-in-one-day (Yahoo! Transit search for Wed 16 Dec 2026 run 8 Dec 2026; Kegon elevator GLTJP; Toshogu hours official): SPACIA X 1 Asakusa 7:50 -> Tobu-Nikko 9:39, ¥3,333, every SPACIA X seat reserved (book up to a month ahead); Toshogu ¥1,600, 9:00-16:00 Nov-Mar, last entry 30 min before; rule: on a bus up to the lake by about 13:30, otherwise stay in town; express bus (EX) ~45 min, ¥1,250-1,300 by IC; Kegon Falls elevator ¥600, 9:00-16:30 Dec-Feb; in Jan-Feb the Junitaki falls beside the main drop freeze into blue ice; lake cruises only mid-April to November. DM CHUZENJI = the full guide (plans A/B/C, lunch, last trains, closed-in-winter list, bus pass) + Klook Nikko day tour line (DMBOOK added this run, klook/nikko).",
+ "hook": {
+  "tag": "NIKKO IN WINTER",
+  "lines": [
+   "Nikko's shrines + frozen falls",
+   "in one winter day"
+  ],
+  "short": "Nikko in 1 day|shrines + frozen falls"
+ },
+ "cover": {
+  "title": "Nikko's shrines and frozen falls in one day|[Be on the lake bus by 1:30]",
+  "category": "NIKKO IN WINTER",
+  "color": "sky",
+  "clip": "v2_c_kegon_winter_2025.mp4",
+  "t": 2.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_c_kegon_winter_2025.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Nikko's shrines and frozen falls, in one day.",
+     "Nikko's shrines and frozen falls, in one day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_18714606.mp4",
+     0.5
+    ],
+    [
+     "v2_36777744.mp4",
+     0.0
+    ],
+    [
+     "v2_36017466.mp4",
+     0.0
+    ],
+    [
+     "c_nikko_toshogu_torii_snow.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: take the seven fifty train from Asakusa.",
+     "One: take the 7:50 train from Asakusa."
+    ],
+    [
+     "You're in Nikko at nine thirty-nine.",
+     "You're in Nikko at 9:39."
+    ],
+    [
+     "It's three thousand three hundred and thirty-three yen, and every seat is reserved.",
+     "It's ¥3,333, and every seat is reserved."
+    ],
+    [
+     "Do Toshogu shrine first: sixteen hundred yen, and it shuts at four.",
+     "Do Toshogu shrine first: ¥1,600, and it shuts at 4."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "The 7:50 from Asakusa",
+    "small": "Nikko 9:39 · ¥3,333 · Toshogu ¥1,600"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_35400879.mp4",
+     0.5
+    ],
+    [
+     "c_nikko_lake_chuzenji_feb.jpg"
+    ],
+    [
+     "c_nikko_lake_snowpack.jpg"
+    ],
+    [
+     "c_nikko_nantai_winter.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: be on the bus up to the lake by one thirty.",
+     "Two: be on the bus up to the lake by 1:30."
+    ],
+    [
+     "The express takes forty-five minutes, for twelve hundred and fifty yen.",
+     "The express takes 45 min, for ¥1,250."
+    ],
+    [
+     "Kegon Falls' lift is six hundred yen, until four thirty.",
+     "Kegon Falls' lift is ¥600, until 4:30."
+    ],
+    [
+     "Later than one thirty? Skip the lake and stay in town.",
+     "Later than 1:30? Skip the lake and stay in town."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Lake bus by 1:30",
+    "small": "45 min · ¥1,250 · falls lift ¥600"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "c_nikko_shinkyo_snow.jpg"
+    ],
+    [
+     "c_nikko_winter_panorama.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Nikko guide.",
+     "Comment DM for our full Nikko guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Nikko's shrines and frozen falls in one winter day ⛩️❄️\nTokyo this winter\n\n1️⃣ Take the 7:50 train from Asakusa\nThe SPACIA X limited express leaves Asakusa at 7:50 and reaches Tobu-Nikko at 9:39 (¥3,333; every seat is reserved, so book ahead). Do Toshogu shrine first: ¥1,600, open 9:00–16:00 from November to March, last entry 30 minutes before.\n\n2️⃣ Be on the bus up to the lake by 1:30\nThe express bus from Tobu-Nikko to Lake Chuzenji takes about 45 minutes (¥1,250 by IC card). Kegon Falls' elevator to the viewing deck costs ¥600 and runs until 16:30 in December–February; in January and February the thin falls beside the main drop freeze into blue ice. Later than about 13:30? Skip the lake and spend the afternoon at Rinnoji and the red Shinkyo bridge instead. Lake cruises don't run in winter.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Nikko guide.\n\n🎥📷 Video and photos: Wikimedia Commons (ILoveHirasawaYui CC0; Sergio CC BY 2.5; Miyuki Meinaka CC BY-SA 4.0; Yoichiro Uno CC BY-SA 2.0; そらみみ CC BY-SA 3.0; Raita Futo CC BY 2.0) and Pexels.\n\n#Nikko #NikkoJapan #JapanWinter #JapanTravel #TokyoTravel",
+ "clip_sources": {
+  "v2_c_kegon_winter_2025": "commons File:Kegon Falls in winter, 2025-1-28.webm (ILoveHirasawaYui, CC0)",
+  "v2_18714606": "pexels 18714606 Asakusa street with Skytree (0.5-12 s)",
+  "v2_36777744": "pexels 36777744 train cab view (Japan, operator not shown)",
+  "v2_35400879": "pexels 35400879 snowy mountain road in snowfall (vertical; place not stated, not labelled)",
+  "c_nikko_toshogu_torii_snow": "commons ToriiAtToshoguShrineNikko.JPG (Sergio, CC BY 2.5, 20 Dec 2005)",
+  "c_nikko_shinkyo_snow": "commons Shinkyo, god bridge in snow 1.jpg (Miyuki Meinaka, CC BY-SA 4.0)",
+  "c_nikko_lake_chuzenji_feb": "commons Lake Chūzenji -2月.jpg (Yoichiro Uno, CC BY-SA 2.0)",
+  "c_nikko_lake_snowpack": "commons Lake Chuzenjiko and snowpack 1.JPG (そらみみ, CC BY-SA 3.0)",
+  "c_nikko_nantai_winter": "commons Winter Mt. Nantai (52786788410).jpg (Raita Futo, CC BY 2.0)",
+  "v2_36017466": "pexels 36017466 snowy Japanese building with cars (place not stated, not labelled)",
+  "c_nikko_winter_panorama": "commons Nikko winter panorama (52786829323).jpg (Raita Futo, CC BY 2.0)"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "shibuya-food-hall-deli-cheaper-after-8",
+ "format": "food",
+ "shopping": true,
+ "angle": "depachika",
+ "keyword": "SHOPPING",
+ "guide": "shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo food this winter",
+ "opening_type": "d-day-and-place",
+ "hook_type": "day-and-place food: the place (Shibuya) + the time (after 8 pm) + what you get (deli marked down), no setup",
+ "opening_clip": "pexels:31397167 Shibuya at night, vertical, moving traffic and screens",
+ "grader_note": "Shopping Reel (Ling 21 Dec 08:00): the ending is the shopping-guide line by design, so the DM-ending wording check may fail; keyword SHOPPING.",
+ "emph": [
+  "8 pm",
+  "B2",
+  "9",
+  "8:15",
+  "10%",
+  "10 to 9"
+ ],
+ "pronounce": [
+  "Shibuya",
+  "Tokyu"
+ ],
+ "promise": "All facts from our guide shibuya-ikebukuro-food-halls-tokyu-seibu-tobu (store pages checked Dec 2026): Tokyu Food Show Edge = 1F and B2 of Shibuya Scramble Square; B2 deli floor time sale starts after 20:00, sometimes in steps, floor closes 21:00; arrive ~20:15 for the first round of stickers. Tokyu Food Show in Shibuya Mark City + Shibuchika (underground), 10:00-21:00 every day; on rainy days the Shibuchika deli counters run a 'rainy-day service' (recently 10% off one katsu, item changes daily; 10% off some desserts; a free mini pack with ¥2,000 spent; free toppings). New Year (guide): 31 Dec 9:00-19:00, closed 1 Jan, 10:00-20:00 on 2-3 Jan. Shopping ending -> SHOPPING keyword (free list, no email). No brand or product names on screen.",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Shibuya's food hall deli",
+   "gets cheaper after 8"
+  ],
+  "short": "Shibuya food hall|cheaper after 8 pm"
+ },
+ "cover": {
+  "title": "Shibuya's food hall deli gets cheaper after 8 pm|[Arrive at 8:15]",
+  "category": "TOKYO FOOD",
+  "color": "sun",
+  "clip": "v2_31397167.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_31397167.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Shibuya's food hall deli gets cheaper after eight.",
+     "Shibuya's food hall deli gets cheaper after 8."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "c_shibuya_scramble_square_2.jpg"
+    ],
+    [
+     "v2_36108267.mp4",
+     0.0
+    ],
+    [
+     "c_depachika_ayustety.jpg"
+    ],
+    [
+     "v2_6645786.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: go down to Tokyu Food Show Edge.",
+     "One: go down to Tokyu Food Show Edge."
+    ],
+    [
+     "It's under Shibuya Scramble Square, on floor B 2.",
+     "It's under Shibuya Scramble Square, on floor B2."
+    ],
+    [
+     "The deli time sale starts after eight p m.",
+     "The deli time sale starts after 8 pm."
+    ],
+    [
+     "The floor shuts at nine, so get there about eight fifteen.",
+     "The floor shuts at 9, so get there about 8:15."
+    ],
+    [
+     "Stickers go on in steps, so you get the first round.",
+     "Stickers go on in steps, so you get the first round."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Deli floor, 8:15 pm",
+    "small": "Scramble Square B2 · shuts 9 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_37231632.mp4",
+     0.0
+    ],
+    [
+     "c_shibuya_mark_city_west_2025.jpg"
+    ],
+    [
+     "v2_14952031.mp4",
+     0.0
+    ],
+    [
+     "v2_6645799.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: raining? Cross to the Tokyu Food Show in Mark City.",
+     "Two: raining? Cross to the Tokyu Food Show in Mark City."
+    ],
+    [
+     "Its underground deli counters run a rainy-day service.",
+     "Its underground deli counters run a rainy-day service."
+    ],
+    [
+     "Lately, that's ten percent off one cutlet, and small free extras.",
+     "Lately, that's 10% off one cutlet, and small free extras."
+    ],
+    [
+     "The deal changes every day.",
+     "The deal changes every day."
+    ],
+    [
+     "It's open ten to nine, every day.",
+     "It's open 10 to 9, every day."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Rainy day? Mark City",
+    "small": "Rainy-day deals · 10:00–21:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_6645788.mp4",
+     0.0
+    ],
+    [
+     "c_shibuya_scramble_square_night.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ],
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shibuya's food hall deli gets cheaper after 8 pm 🍱🌙\nTokyo food this winter\n\n1️⃣ Tokyu Food Show Edge, after 8 pm\nIt's on the 1st floor and B2 of Shibuya Scramble Square, the tower over the station's east side. The B2 deli floor starts its time sale after 20:00, sometimes in steps, and closes at 21:00. Get there about 20:15 for the first round of discount stickers, then take dinner back to the hotel.\n\n2️⃣ Raining? Tokyu Food Show in Mark City\nAcross the station, the older Tokyu Food Show runs through Shibuya Mark City and the long underground Shibuchika passage, open 10:00–21:00 every day. On rainy days its deli counters run a \"rainy-day service\": recently 10% off one cutlet (the item changes daily), a few desserts off, and small free extras.\n\nNew Year: Tokyu Food Show Shibuya opens 9:00–19:00 on 31 Dec, is closed on 1 Jan, and opens 10:00–20:00 on 2–3 Jan.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video: Pexels. Photos: Wikimedia Commons (Syced CC0; Asanagi CC0; ayustety CC BY-SA 2.0).\n\n#Shibuya #TokyoFood #Depachika #JapanTravel #TokyoTravel",
+ "clip_sources": {
+  "v2_31397167": "pexels 31397167 Shibuya at night (vertical)",
+  "c_shibuya_scramble_square_2": "commons Shibuya Scramble Square 2.jpg (Syced, CC0)",
+  "c_depachika_ayustety": "commons Depachika.jpg (ayustety, CC BY-SA 2.0; a deli floor, store not named on screen)",
+  "v2_6645786": "pexels 6645786 takeaway trays (takoyaki, rice bowl)",
+  "v2_37231632": "pexels 37231632 rain reflections on wet pavement",
+  "v2_14952031": "pexels 14952031 Shibuya crossing at night (10-22 s)",
+  "c_shibuya_scramble_square_night": "commons Sunday afternoon in Shibuya Scramble Square Building.jpg (Syced, CC0)",
+  "c_shibuya_mark_city_west_2025": "commons Shibuya Mark City West 2025-06-12.jpg (Asanagi, CC0)",
+  "v2_6645799": "pexels 6645799 takeaway trays close-up",
+  "v2_36108267": "pexels 36108267 busy mall escalators (vertical; store not named)",
+  "v2_6645788": "pexels 6645788 sashimi rice topping close-up"
+ }
+}
