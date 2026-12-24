@@ -2362,3 +2362,8 @@ NEXT RUN, TOP 5:
 5. Restaurants (283), stations (17), food-group pages (9): waiting for the run 1 decision.
 CAN'T PASS YET, additions: none new. Still: asakusa-kabuki (h: no running time on the official page either), imperial-new-year (a, h: no station or length in our guide or on kunaicho.go.jp), the four c pages, the 8 f pages above, restaurants / stations / food-group pages (a).
 DEPLOYED: studio db01532c2, main b810e4b5; live check by curl 24 Dec ~08:12 MYT: /discover/ serves app.js?v=46, app.css?v=32, app.js carries data.json?v=36 and DEEPV 11; live data.json has the imperial-new-year photo row. No visitor-facing breakage.
+
+## DM → DISCOVER SWITCH LIVE (main chat, 24 Dec 08:32 MYT) + SPRINT ENDED AFTER 9 RUNS
+- keywords.json now carries "disc" (https://japanbystation.com/discover/#/place/<id>) for the 124 keywords that proto-discovery/tools/dm_discover_map.json marks ready + reviewed (build.py _DMDISC). n8n qFv4 (version 31ec5c9f) sends g.disc instead of g.url when present; counter S.disc.dm_place. Everything else in the DM is unchanged (lead line, hint, one booking line, closer; max 2 links). The other 403 keywords (lists, choices, transport, city starters: OTARU, LOCAL, CHITOSE…) still send the guide. To take a keyword back to its guide: set "ready": false in the map and deploy.
+- Manual DM replies (DM check tasks): use the keyword's "disc" link from keywords.json when it has one, else "url".
+- Phase 1 sprint task disabled at 08:29 after run 9: things to do 293 / 307 = 95.4%; open: 4 pages waiting for tracked links (tsutenkaku 76766, castle-illuminage 98072, rokko-snow 138881, nifrel), 8 without photo, restaurants / stations / food-group pages (decision with Ling), ended Christmas events (decision with Ling).
