@@ -1751,6 +1751,7 @@ DMBOOK_CUSTOM={
  "sapporo-station-to-jozankei-onsen-bus.html":["If you'd rather not juggle bus times at all: there are Jozankei day tours from Sapporo with the onsen included and the ride back sorted. It's on Klook here if it helps:"],   # 19 Dec, KAPPA Reel
  "daimaru-sapporo-food-hall.html":["If you'd like someone to take you round the food in Sapporo: there are evening food tours where an English-speaking guide orders with you (seafood, ramen, soup curry). It's on Klook here if it helps:"],   # 19 Dec, DAIMARU Reel
  "namba-station-exit-for-dotonbori.html":["Fun one while you're there: a short boat ride under the Dotonbori bridges, a few minutes from the exit. It's on Klook here if it helps:"],
+ "new-year-in-osaka-2026-2027.html":["Many small Osaka restaurants close on 1–3 January, so the days before are the time to eat local: there are Osaka food tours where a local guide takes you round the counters and orders with you. It's on Klook here if it helps:"],   # 24 Dec 21:20 self-review #18, OSAKANEWYEAR
  "shinsekai-kushikatsu-where-to-eat.html":["If you'd like someone with you for your first kushikatsu night: there are Osaka food tours where a local guide orders for you and explains the house rules as you go. It's on Klook here if it helps:"],   # 23 Dec 21:20 self-review #16, SHINSEKAI (kushikatsu do/don't Reel)
  "food-near-namba-station.html":["If you'd rather not pick a place off the street around Dotonbori: there are Osaka food tours where a local guide takes you to the places and orders for you. It's on Klook here if it helps:"],   # 23 Dec 21:20 self-review #16, TAKOYAKI (Dotonbori touts do/don't Reel)
  "osaka-live-like-a-local.html":["If you'd like a local to show you the food side of Osaka first: there are Osaka food tours where a guide orders for you and explains what you're eating, then you can go back on your own. It's on Klook here if it helps:"],   # 23 Dec self-review, LOCAL (Osaka packed vs worth it, 10 DMs/24 h)
@@ -1860,6 +1861,7 @@ DMBOOK={
  "sapporo-station-to-jozankei-onsen-bus.html":("a Jozankei day trip","https://klook.tpx.lu/CoMCi6GP"),   # 19 Dec, KAPPA Reel
  "daimaru-sapporo-food-hall.html":("a Sapporo food tour","https://klook.tpx.lu/cvRC4PP9"),   # 19 Dec, DAIMARU Reel, same link as SOUPCURRY
  "namba-station-exit-for-dotonbori.html":("a Dotonbori river cruise","https://klook.tpx.lu/XQZMNB9c"),
+ "new-year-in-osaka-2026-2027.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),   # 24 Dec 21:20 self-review #18, OSAKANEWYEAR
  "shinsekai-kushikatsu-where-to-eat.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),   # 23 Dec 21:20 self-review #16, SHINSEKAI
  "food-near-namba-station.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),   # 23 Dec 21:20 self-review #16, TAKOYAKI
  "osaka-live-like-a-local.html":("an Osaka food tour","https://klook.tpx.lu/WovzW3ZA"),   # 23 Dec self-review, LOCAL
