@@ -262,10 +262,16 @@ _LB_CSS=("<style>html,body{background:linear-gradient(180deg,#d9f2e1 0%,#b9e4c9 
  ".lbw .fine{font-size:12.5px;color:#2f5a41;margin-top:16px;line-height:1.5}.lbw .fine a{color:#163a26;font-weight:600}</style>")
 # Ling 12 Dec 00:50: the big card was too big. Now a normal-size button right under the main-site button, in its own colour.
 _lb_pack=(_lb("/shop/hokkaido-winter/","First-Timer Hokkaido Trip Pack","Your Hokkaido winter trip planned for you: getting around, food and ready-made day plans in one PDF",cls="pack",ext=False,ic="❄️",tag="For first-timers") if TRIP_PACK_URL else "")  # Ling 15 Dec 22:59: bio button = the Trip Pack, named for first-timers; no "free planner" wording
+# Ling 24 Dec 14:53 job 3a: a short "Most booked" block near the top, 5 tracked links, plain wording, one line each (Discover run 24 Dec 16:20)
+_MB=[("/go/klook/usj-tickets-what-to-book","Universal Studios Japan tickets","usj"),("/go/klook/teamlab-planets","teamLab Planets Tokyo tickets","teamlab-planets"),("/go/klook/shibuya-sky-tickets-sunset","Shibuya Sky tickets","shibuya-sky"),("/go/klook/mt-fuji-winter-day-tour-which-to-book","Mt Fuji day tour from Tokyo","mt-fuji-tour"),("/go/klook/narita-limousine-bus","Narita Airport limousine bus to Tokyo","narita-limousine")]
+_mb_block=('<div class="mbk" style="margin:14px 0 6px;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid #d9e6dd"><p style="margin:0 0 6px;font-size:13px;font-weight:800;letter-spacing:.04em;color:#2f5a41;text-transform:uppercase">Most booked</p>'
+ +"".join(f'<a href="{u}" rel="sponsored noopener" target="_blank" onclick="try{{gtag(\'event\',\'affiliate_click\',{{block:\'links_most_booked\',item:\'{k}\'}})}}catch(e){{}}" style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid #eef3ef;color:#163a26;font-weight:700;font-size:15px;text-decoration:none"><span>{t}</span><span aria-hidden="true">→</span></a>' for u,t,k in _MB)
+ +'</div>')
 _links_inner=(_LB_CSS+'<main class="lbw"><div class="lhd"><img class="lg" src="/icons/favicon-96.png?v=2" alt="Japan by Station" width="56" height="56">'
  +'<div><h1>Japan by Station</h1><p class="lead">Japan trips, minus the guesswork 🇯🇵</p></div></div>'
  +_lb("/discover/","Discover Japan","Skip the hours of research. We guide you step by step to a trip plan that suits you",cls="main",ext=False,ic="✨",tag="New")
  +_lb("/shopping-guide/","Ultimate Shopping Guide in Japan","What's really worth buying in Japan: we compare the prices with other countries for you",cls="shop",ext=False,ic="🛍️",tag="Shopping · Free")  # Ling 20 Dec 13:02: shopping section, more products later
+ +_mb_block
  # Ling 17 Dec 08:18: Trip Pack button removed (people now plan spring/summer); one eSIM only (Klook, our main programme; Sakura Mobile dropped from here); order below is his
    # Ling 17 Dec 07:40: a place people can click straight into the Beta
  +_lb("/sapporo-winter-day-trips-to-book","Sapporo Day Trips, Compared","Three one-day tours: the penguin zoo and Biei, Otaru with a snow park, or Noboribetsu's Hell Valley",ext=False,ic="🐧",tag="Hokkaido this winter")  # Ling 16 Dec: nightly review #1

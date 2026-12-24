@@ -100,6 +100,11 @@ XT = {
  "oshino-hakkai": "See Fuji's Snowmelt in the Clear Ponds of Oshino Hakkai", "sanrio-puroland": "Hug Hello Kitty at an All-Indoor Theme Park",
  "fujiko-museum": "See Doraemon's Original Drawings at the Fujiko F. Fujio Museum", "hakkeijima": "Ride a Coaster Over the Sea at Hakkeijima Island",
  "upopoy": "Watch Ainu Dance at Hokkaido's National Ainu Museum",
+ "kyoto-imperial-palace": "Walk Through the Emperors' Old Palace for Free", "sanjusangendo": "Walk Past Rows of Gold Kannon in Sanjusangen-do",
+ "kyoto-railway-museum": "Ride a Steam Train at the Kyoto Railway Museum", "kyoto-aquarium": "Spend a Warm Afternoon at Kyoto Aquarium",
+ "yasaka-shrine": "Climb to Yasaka Shrine After Dark", "sannenzaka-ninenzaka": "Walk Kyoto's Old Stone Lanes Before the Crowds",
+ "kyoto-tower": "See Kyoto From Above, Right by the Station", "sakishima-observatory": "Watch the Sun Set Over Osaka Bay From 252 m",
+ "tokyo-city-view": "See Tokyo Tower Lit Up From the 52nd Floor",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -206,6 +211,14 @@ FIX = {
  "upopoy": dict(walk="About 10 min from JR Shiraoi Station (North Exit)"),
  "meiji-jingu": dict(walk="1 min from JR Harajuku or Meiji-jingumae to the entrance, then at least 10 min to the main shrine"),
  "shinjuku-gyoen": dict(walk="Shinjuku Gate: about 5 min from Shinjuku-sanchome Exit E5, 10 min from Shinjuku Station South Exit"),
+ "kyoto-imperial-palace": dict(walk="About 5 min from Imadegawa (Karasuma subway line)"),
+ "sanjusangendo": dict(walk="About 7 min from Keihan Shichijo (Exit 2)"),
+ "kyoto-railway-museum": dict(walk="2 min from JR Umekoji-Kyotonishi; about 20 min from Kyoto Station (Central exit)"),
+ "kyoto-aquarium": dict(walk="About 15 min from Kyoto Station (Central exit); 7 min from JR Umekoji-Kyotonishi"),
+ "yasaka-shrine": dict(walk="About 5 min from Keihan Gion-Shijo; 10 min from Hankyu Kyoto-Kawaramachi"),
+ "kyoto-tower": dict(walk="Straight across from Kyoto Station's Central (Karasuma) exit"),
+ "sakishima-observatory": dict(walk="3 min from Trade Center-mae (Nanko Port Town Line); 7 min from Cosmosquare"),
+ "tokyo-city-view": dict(walk="3 min from Roppongi (Hibiya Line, Exit 1C); 6 min from the Oedo Line (Exit 3)"),
 }
 ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
