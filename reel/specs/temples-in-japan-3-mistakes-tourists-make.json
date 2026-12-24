@@ -1,0 +1,249 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "temples-in-japan-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "pair": "1",
+ "pair_topic": "temples and shrines",
+ "keyword": "SENSOJI",
+ "ending_kind": "niche",
+ "guide": "sensoji-morning-or-evening",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes, first named mistake + DON'T stamp by ~3.5 s, short animated inserts (≤2.5 s each), real footage between",
+ "opening_clip": "pexels:39183838 Senso-ji main hall with the big lantern, incense smoke and a moving crowd",
+ "emph": [
+  "clap",
+  "incense",
+  "shoes",
+  "socks",
+  "shrines"
+ ],
+ "pronounce": [
+  "Senso-ji"
+ ],
+ "grader_note": "Q2 speed: 1.0 on purpose for the animated do/don't format (Ling 23 Dec 17:44; grader 'PASS (accepted)' rule of 24 Dec 09:38). dd-b test (PLAYBOOK 24 Dec 15:30/15:25), twin of pair 1 (shrine ladle, dd-a).",
+ "promise": "Facts: JNTO japan.travel/en/guide/shrine-and-temple-traditions (read 24 Dec 2026): at temples 'there is no need to clap your hands' (clapping twice is the shrine prayer); light the incense and extinguish the flame by waving your hand rather than blowing it out with your mouth, put it in the burner and join your hands in silent prayer; many visitors fan the smoke toward their bodies; you may be required to take off your shoes when entering temple buildings: leave them on the shelves at the entrance or take them with you in the plastic bags provided at some temples; wear a good pair of socks; watch for signs where photography is forbidden inside temples. DM: SENSOJI = sensoji-morning-or-evening (Asakusa kimono rental Klook line).",
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 temple mistakes",
+   "tourists make in Japan"
+  ],
+  "short": "3 temple mistakes|tourists make"
+ },
+ "cover": {
+  "title": "3 temple mistakes|[tourists make in Japan]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "coral",
+  "clip": "tm_hook.mp4",
+  "t": 1
+ },
+ "cutaway": "built by a fit step (cutaway_fit_temple.py): each mistake = one animated DON'T insert, real footage, one animated DO THIS insert (each ≤ 2.5 s); files tm_k*cut* via cutaway_temple.py --plain --pw",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tm_hook.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three temple mistakes tourists make in Japan.",
+     "Three temple mistakes tourists make in Japan."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tm_k1cut1.mp4"
+    ],
+    [
+     "tm_kinkaku.mp4",
+     0.0
+    ],
+    [
+     "tm_k1cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't clap at a temple.",
+     "One: don't clap at a temple."
+    ],
+    [
+     "Clapping twice is for shrines.",
+     "Clapping twice is for shrines."
+    ],
+    [
+     "At a temple, put your hands together and pray quietly.",
+     "At a temple, put your hands together and pray quietly."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "No clapping at temples",
+    "small": "hands together, pray quietly"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tm_k2cut1.mp4"
+    ],
+    [
+     "tm_k2cut2.mp4"
+    ],
+    [
+     "tm_smoke.mp4",
+     2.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't blow out your incense.",
+     "Two: don't blow out your incense."
+    ],
+    [
+     "Wave your hand to put the flame out.",
+     "Wave your hand to put the flame out."
+    ],
+    [
+     "Put it in the burner, and fan the smoke toward you.",
+     "Put it in the burner, and fan the smoke toward you."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Incense: wave, don't blow",
+    "small": "then fan the smoke toward you"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tm_k3cut1.mp4"
+    ],
+    [
+     "tm_k3cut2.mp4"
+    ],
+    [
+     "tm_kiyomizu.mp4",
+     0.0
+    ],
+    [
+     "tm_pagoda.mp4",
+     0.0
+    ],
+    [
+     "tm_pagoda2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't walk into the hall in your shoes.",
+     "Three: don't walk into the hall in your shoes."
+    ],
+    [
+     "Take them off at the entrance.",
+     "Take them off at the entrance."
+    ],
+    [
+     "Use the shoe shelf, or the plastic bag some temples give you.",
+     "Use the shoe shelf, or the plastic bag some temples give you."
+    ],
+    [
+     "Wear good socks, and look for no-photo signs.",
+     "Wear good socks, and look for no-photo signs."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Shoes off in the hall",
+    "small": "shelf or plastic bag · good socks"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tm_crowd.mp4",
+     0.0
+    ],
+    [
+     "tm_gate.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Senso-ji guide.",
+     "Comment D M for our Senso-ji guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 temple mistakes tourists make in Japan ⛩️\nFirst time in Japan\n\n1️⃣ Don't clap at a temple\nClapping twice is part of the prayer at a Shinto shrine. At a Buddhist temple there's no need to clap: put your hands together and pray quietly.\n\n2️⃣ Don't blow out your incense\nMany temples sell incense for a coin in the offering box. Light it, then put the flame out by waving your hand, not by blowing on it. Put it in the burner and, like many visitors, fan a little smoke toward you.\n\n3️⃣ Don't walk into the hall in your shoes\nMany temple buildings ask you to take your shoes off at the entrance. Leave them on the shelves, or carry them in the plastic bag some temples provide. Wear a good pair of socks, and watch for signs where photos aren't allowed inside.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Senso-ji guide.\n\n🎥 Video clips: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #Sensoji #Asakusa #FirstTimeInJapan",
+ "sfx": [
+  [
+   3.57,
+   "stamp_no"
+  ],
+  [
+   6.38,
+   "stamp_yes"
+  ],
+  [
+   9.91,
+   "stamp_no"
+  ],
+  [
+   10.91,
+   "stamp_yes"
+  ],
+  [
+   16.0,
+   "stamp_no"
+  ],
+  [
+   17.41,
+   "stamp_yes"
+  ]
+ ],
+ "clip_sources": {
+  "tm_hook": "pexels 39183838",
+  "tm_smoke": "pexels 853959",
+  "tm_kiyomizu": "pexels 32111761",
+  "tm_pagoda": "pexels 32111760",
+  "tm_pagoda2": "pexels 34183481",
+  "tm_crowd": "pexels 34183482",
+  "tm_gate": "pexels 5845559",
+  "tm_k*cut*": "cutaway_temple.py (own animation, new sets: temple hall + offering box, incense burner close-up, hall entrance with shoe shelf)",
+  "tm_kinkaku": "pexels 38556529"
+ }
+}

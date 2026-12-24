@@ -22,7 +22,7 @@
  "opening_type": "b-number-jump",
  "hook_type": "NUMBER FIRST (¥187) → 2 STORES, WHAT EACH IS FOR",
  "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
- "opening_clip": "Commons Hanshin ikayaki photo (経済特区) push-in → pexels:6645819 takoyaki tray",
+ "opening_clip": "pexels:40383691 hot-plate press → Commons Hanshin ikayaki photo (経済特区)",
  "emph": [
   "¥187",
   "1957",
@@ -59,10 +59,10 @@
    "id": "hook",
    "clips": [
     [
-     "uf_ikayaki.jpg"
+     "uf_plates.mp4"
     ],
     [
-     "uf_takoyaki.mp4"
+     "uf_ikayaki.jpg"
     ]
    ],
    "clauses": [
@@ -79,10 +79,10 @@
      "uf_hanshin.jpg"
     ],
     [
-     "uf_plates.mp4"
+     "uf_artisan.mp4"
     ],
     [
-     "uf_station.mp4"
+     "uf_takoyaki.mp4"
     ]
    ],
    "clauses": [
@@ -116,7 +116,7 @@
      "uf_pastry.mp4"
     ],
     [
-     "uf_artisan.mp4"
+     "uf_station.mp4"
     ],
     [
      "uf_roof.jpg"
@@ -173,11 +173,11 @@
   "uf_hanshin": "commons HANSHIN_UMEDA_MAIN_STORE_on_6th_November_2023.jpg (Kanchi1979?)",
   "uf_hankyu": "commons JP-Osaka-Umeda-Hankyu-Department-Store.jpg",
   "uf_roof": "commons Umeda_Hankyu_Rooftop1_DSCN3920_20121118.JPG (Ogiyoshisan PD)",
-  "uf_takoyaki": "pexels 6645819",
   "uf_plates": "pexels 40383691",
   "uf_station": "pexels 39334669",
   "uf_pastry": "pexels 35872521",
   "uf_artisan": "pexels 36017334",
-  "uf_arcade": "pexels 17422379"
+  "uf_arcade": "pexels 17422379",
+  "uf_takoyaki": "pexels 6645819"
  }
 }

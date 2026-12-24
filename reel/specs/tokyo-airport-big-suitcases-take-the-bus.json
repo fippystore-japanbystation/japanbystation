@@ -1,0 +1,193 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-airport-big-suitcases-take-the-bus",
+ "format": "transport",
+ "test": "direct",
+ "direct": "a-or-b",
+ "must_book": true,
+ "keyword": "AIRPORTBUS",
+ "guide": "narita-or-haneda-limousine-bus-or-train-to-your-hotel",
+ "music": "m_tokyostroll.mp3",
+ "series": "Arriving in Tokyo",
+ "opening_type": "a-decision",
+ "hook_type": "A-or-B payoff first: big suitcases → bus; weekday rush → train",
+ "opening_clip": "pexels:32487700 Japan Airlines jet rolling on the runway at dusk",
+ "emph": [
+  "¥3,600",
+  "¥1,400",
+  "50",
+  "two bags",
+  "no refund",
+  "rush"
+ ],
+ "pronounce": [
+  "Narita",
+  "Haneda",
+  "Shinjuku"
+ ],
+ "promise": "Facts from narita-or-haneda-limousine-bus-or-train-to-your-hotel (built 24 Dec 2026 from limousinebus.co.jp, JR East, Keisei pages read that day): stop list names about 50 central Tokyo hotels; not every bus stops at every hotel (tell the counter your hotel); 2 pieces per person in the hold, each up to 50x60x120 cm and 30 kg; Narita→Shinjuku ¥3,600, timetable ~80–105 min; Haneda→Shinjuku ¥1,400, ~40–55 min; no refund when a flight delay makes you miss a booked bus → buy the next bus at the airport counter or machine after you have your bags; operator warns of congestion on weekday mornings/evenings → train then (N'EX to Tokyo Station ~53 min fastest, Skyliner to Ueno ~41 min).",
+ "hook": {
+  "tag": "ARRIVING IN TOKYO",
+  "lines": [
+   "Big suitcases into Tokyo?",
+   "Take the bus"
+  ],
+  "short": "Big suitcases?|Take the bus"
+ },
+ "cover": {
+  "title": "Landing in Tokyo with big suitcases?|[Take the bus to your hotel]",
+  "category": "ARRIVING IN TOKYO",
+  "color": "sky",
+  "clip": "ab_jal.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ab_jal.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Big suitcases into Tokyo? Take the bus.",
+     "Big suitcases into Tokyo? Take the bus."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ab_suitcase.mp4",
+     4.0
+    ],
+    [
+     "ab_citybus.mp4",
+     0.0
+    ],
+    [
+     "ab_night.mp4",
+     0.0
+    ],
+    [
+     "ab_dusk.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the airport bus can stop at your hotel.",
+     "One: the airport bus can stop at your hotel."
+    ],
+    [
+     "About fifty Tokyo hotels are on its stop list.",
+     "About 50 Tokyo hotels are on its stop list."
+    ],
+    [
+     "Two bags each go underneath. No stairs, no changes.",
+     "2 bags each go underneath. No stairs, no changes."
+    ],
+    [
+     "Narita to Shinjuku is three thousand six hundred yen. From Haneda, one thousand four hundred.",
+     "Narita to Shinjuku: ¥3,600. Haneda: ¥1,400."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Bus to your hotel door",
+    "small": "Narita ¥3,600 · Haneda ¥1,400 to Shinjuku"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ab_carousel.mp4",
+     0.0
+    ],
+    [
+     "ab_highway.mp4",
+     3.0
+    ],
+    [
+     "ab_traffic.mp4",
+     0.0
+    ],
+    [
+     "ab_station.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: buy the ticket after you land.",
+     "Two: buy the ticket after you land."
+    ],
+    [
+     "Miss a booked bus because your flight is late? No refund.",
+     "Miss a booked bus because your flight is late? No refund."
+    ],
+    [
+     "Get your bags, then buy the next bus at the counter.",
+     "Get your bags, then buy the next bus at the counter."
+    ],
+    [
+     "Landing in the weekday rush? Take the train. Traffic slows the bus.",
+     "Landing in the weekday rush? Take the train. Traffic slows the bus."
+    ],
+    [
+     "Send this to whoever you're flying with.",
+     "Send this to whoever you're flying with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Buy after you land",
+    "small": "weekday rush hour: take the train"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ab_taxi.mp4",
+     6.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our airport bus guide.",
+     "Comment DM for our airport bus guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Landing in Tokyo with big suitcases? Take the bus to your hotel 🧳🚌\nArriving in Tokyo\n\n1️⃣ The airport bus can stop at your hotel\nThe Airport Limousine Bus stop list names about 50 central Tokyo hotels, plus the big hubs (Shinjuku, T-CAT, Tokyo Station). Two bags per person ride in the hold (each up to 30 kg): no stairs, no changes. Narita to Shinjuku is ¥3,600 (the timetable allows about 80–105 minutes); Haneda to Shinjuku is ¥1,400 (about 40–55 minutes). Not every bus stops at every hotel, so tell the counter your hotel's name.\n\n2️⃣ Buy the ticket after you land\nIf a late flight makes you miss a bus you booked, the fare isn't refunded. Get your bags, then buy the next bus at the counter or machine. Landing on a weekday morning or evening? The operator warns of traffic then, so take the train instead.\n\n📤 Send this to whoever you're flying with.\n💬 Comment DM for our airport bus guide.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #NaritaAirport #HanedaAirport #JapanTravel #TokyoTravel",
+ "clip_sources": {
+  "ab_jal": "pexels 32487700",
+  "ab_suitcase": "pexels 8044821",
+  "ab_night": "pexels 26574244",
+  "ab_dusk": "pexels 20491156",
+  "ab_carousel": "pexels 13606928",
+  "ab_highway": "pexels 37248338",
+  "ab_station": "pexels 31120147",
+  "ab_taxi": "pexels 32513691",
+  "ab_citybus": "pexels 17439977",
+  "ab_traffic": "pexels 10651918"
+ }
+}
