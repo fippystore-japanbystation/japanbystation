@@ -257,10 +257,10 @@ add("sumo-show", "Sumo show in Shinsekai", "experience", "Tennoji", WU,
     hl=["From about US$41 on Klook (6 Dec 2026)", "Official tournament: March"],
     av=A("experience", reserve="required", rnote="Book a show time ahead.", status="partial", checked="2026-12-06", src=WU), q="新世界 大阪")
 add("osaka-food-tour", "Osaka food tour (12 dishes, 2 drinks)", "experience", "Namba", WU,
-    "A guided food night: 12 dishes and 2 drinks, 4.9/5 from 323 reviews, departures 12:00 and 17:30.",
+    "A guided food night: 12 dishes and 2 drinks, 4.9/5 from 332 reviews, departures 12:00 and 17:30.",
     "Don't know what to order? A local guide walks you through 12 dishes and two drinks in a few hours. Free cancellation up to 24 hours before.",
     "3 hours", ["food", "experience", "night"], al=["food tour", "Osaka food tour"],
-    hl=["Departures 12:00 and 17:30", "4.9/5 from 323 reviews", "Free cancellation 24 h before"],
+    hl=["Departures 12:00 and 17:30", "4.9/5 from 332 reviews", "Free cancellation 24 h before"],
     av=A("experience", reserve="required", rnote="Book a departure.", status="partial", checked="2026-12-06", src=WU), q="道頓堀")
 DX = "namba-station-exit-for-dotonbori"
 add("dotonbori", "Dotonbori", "sight", "Namba", DX,

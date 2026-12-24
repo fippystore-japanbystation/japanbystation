@@ -54,7 +54,6 @@
   "nijo-market": "-",
   "meidai-nigirimeshi": "-",
   "chikko-yokocho": "-",
-  "osaka-food-tour": "-",
   "yakatabune": "-",
   "tokyo-tower": "-",
   "takino": "-",
@@ -447,6 +446,15 @@
     [
      "See the Osaka Amazing Pass on Klook",
      "https://japanbystation.com/go/klook/osaka-amazing-pass"
+    ]
+   ]
+  },
+  "osaka-food-tour": {
+   "t": "If you'd like a guide to order for you: there are Osaka food tours on Klook where a local guide takes you round and explains what you're eating.",
+   "opts": [
+    [
+     "See Osaka food tours on Klook",
+     "https://japanbystation.com/go/klook/osaka-local-markets"
     ]
    ]
   }

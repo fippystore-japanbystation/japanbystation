@@ -456,3 +456,6 @@ details.gblk[open]>summary::after{content:"\2212"}
 .slot3 .sgs{margin:0 0 12px}
 /* ===== end ===== */
 .list>.sgs{grid-column:1/-1;margin:4px 0}.hstrip{padding:0 16px;max-width:1180px;margin:0 auto}.hstrip .sgs{margin:18px 0}
+
+/* 24 Dec: "You might also be interested in" (other bookable things, links stay in Discover) */
+.bookbox.morebk{background:#fff;border-color:#E7E1D8}.bookbox.morebk .bk b{font-size:14.5px;font-weight:700;line-height:1.3}.bookbox.morebk .bk span{color:#5b5348;font-weight:600;white-space:normal;text-align:right;max-width:42%}

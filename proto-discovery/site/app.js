@@ -437,6 +437,18 @@ function shopBanner(p, from) {
   const b = SGS[i];
   return `<a class="sgs ${b[0]}" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${from || p.id}',banner:'${b[0]}'})"><span class="sgt"><span class="sgb">by Japan by Station</span><span class="sgh">${b[1]}</span></span><span class="sgo">${b[2]}</span></a>`;
 }
+// Ling 24 Dec 11:20: under the booking box, "you might also be interested": other things in the same region that have their OWN tracked Klook line.
+// Links stay inside Discover (each opens its place page, which carries the booking box). Nearest first; one place per product.
+function moreBook(p, cur) {
+  if (p.rest || p.kind === "foodgroup") return "";
+  const seen = new Set(cur ? [cur] : []), c = [];
+  D.places.filter(q => q.id !== p.id && q.region === p.region && !q.rest && q.bk && q.bk !== "-" && q.kind !== "station" && q.kind !== "stay" && q.kind !== "foodgroup")
+    .map(q => { const h = bookFor([q.bk]); const e = evInfo(q); return (h && /klook/.test(h[1].opts[0][1]) && !(e && e.isEvent && e.st === "past")) ? [p.ll && q.ll ? km(p.ll, q.ll) : 999 - (q.nment || 0) / 100, q, h[1].opts[0][1]] : null })
+    .filter(Boolean).sort((x, y) => x[0] - y[0])
+    .forEach(([d, q, u]) => { if (c.length < 3 && !seen.has(u)) { seen.add(u); c.push(q) } });
+  if (c.length < 2) return "";
+  return `<section class="bookbox morebk"><div class="th">You might also be interested in</div><p>More activities in ${esc((REGIONS[p.region] || RC).name)} from our guides. Tap one to see what it is and how to book.</p>${c.map(q => `<a class="bk" href="#/place/${q.id}" onclick="ev('discover_more_book',{place:'${p.id}',to:'${q.id}'})"><b>${esc(q.xt || q.n)}</b><span>${esc(q.v || "")} ${SV(IC.arrow, 13)}</span></a>`).join("")}</section>`;
+}
 function slot2(p) {
   if (p.kind === "station" || p.kind === "stay") return { h: "", shop: false };
   const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place");
@@ -444,7 +456,8 @@ function slot2(p) {
   if (/hakone/i.test(p.area + " " + p.n) && D.books["hakone-base-yumoto-gora-lake-ashi"]) L = [["hakone-base-yumoto-gora-lake-ashi", "Hakone"]];
   else if (!outOfTown(p)) L = (HOTELS[p.region] || []).filter(x => x[0][0] === "@" || D.books[x[0]]);
   const x = L.length ? L[hashS(p.id) % L.length] : null;
-  return { h: (b || "") + (x ? hotelBox(x[0], x[1], p) : ""), shop: false };
+  const cur = bookFor([p.bk, p.g].filter(Boolean));
+  return { h: (b || "") + moreBook(p, cur ? cur[1].opts[0][1] : null) + (x ? hotelBox(x[0], x[1], p) : ""), shop: false };
 }
 function slot3(p, gsrc, shop) {
   const g = gsrc && D.guides[gsrc] ? `<a class="fullbtn" id="fullg" href="${gurl(gsrc)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${gsrc}'})"><span>Read the full guide: <b>${esc(shortT(gsrc))}</b></span>${SV(IC.arrow, 16)}</a>` : "";
@@ -529,7 +542,7 @@ function splitGuide(html) {
   });
   return out;
 }
-const DEEPV = "11";
+const DEEPV = "12";
 function deepLoad(p) {
   const el = document.getElementById("pdeep"); if (!el) return;
   fetch("pl/" + encodeURIComponent(p.id) + ".json?v=" + DEEPV).then(r => r.ok ? r.json() : null).then(r => {
@@ -1364,6 +1377,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=37").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=38").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
