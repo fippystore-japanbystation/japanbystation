@@ -90,6 +90,11 @@ XT = {
  "kappabashi": "Shop for Chef's Knives and Plastic Food on Kappabashi", "cupnoodles-yokohama": "Design Your Own Cup Noodles in Yokohama",
  "ashikaga-lights": "Walk Through Five Million Lights at Ashikaga Flower Park", "edo-tokyo-open-air": "Walk into Old Tokyo Houses at an Open-Air Museum",
  "chikaho": "Walk Sapporo Station to Odori Under the Snow",
+ "hep-five-wheel": "Ride a Red Ferris Wheel Above Umeda's Rooftops", "nunobiki-herb": "Ride a Ropeway Past a Waterfall to Kobe's Herb Gardens",
+ "kobe-oji-zoo": "Meet Koalas and Elephants at Kobe's ¥600 Zoo", "nara-national-museum": "Stand Among Buddhist Statues in Nara's National Museum",
+ "hanayashiki": "Ride a Retro Coaster at Japan's Oldest Amusement Park", "nihon-minkaen": "Wander Among Old Japanese Houses Near Tokyo",
+ "raumen-museum": "Pick Your Ramen in a Rebuilt 1958 Street", "nmwa": "See Rodin in Le Corbusier's World Heritage Museum",
+ "hitsujigaoka": "Sled on a Snowy Hill Beside Dr Clark's Statue",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -178,6 +183,14 @@ FIX = {
  "ashikaga-lights": dict(walk="3 min from JR Ashikaga Flower Park Station"),
  "edo-tokyo-open-air": dict(walk="About 5 min from the Koganei Koen-Nishiguchi bus stop"),
  "chikaho": dict(walk="Starts at Sapporo Station (South exit side); about 10 min to Odori"),
+ "hep-five-wheel": dict(walk="About 3 min from Hankyu Osaka-Umeda; 4 min from JR Osaka (Midosuji exit)"),
+ "nunobiki-herb": dict(walk="About 5 min from Shin-Kobe Station to the ropeway"),
+ "kobe-oji-zoo": dict(walk="About 3 min from Hankyu Oji-koen; 5 min from JR Nada"),
+ "nara-national-museum": dict(walk="About 15 min from Kintetsu-Nara"),
+ "hanayashiki": dict(walk="About 3 min from Asakusa (Tsukuba Express, Exit A)"),
+ "nihon-minkaen": dict(walk="13 min from Mukogaoka-yuen South exit (Odakyu)"),
+ "raumen-museum": dict(walk="About 5 min from Shin-Yokohama; 1 min from subway Exit 10"),
+ "nmwa": dict(walk="About 1 min from JR Ueno (Park Exit)"),
  "meiji-jingu": dict(walk="1 min from JR Harajuku or Meiji-jingumae to the entrance, then at least 10 min to the main shrine"),
  "shinjuku-gyoen": dict(walk="Shinjuku Gate: about 5 min from Shinjuku-sanchome Exit E5, 10 min from Shinjuku Station South Exit"),
 }

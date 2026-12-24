@@ -101,7 +101,19 @@
   "shinjuku-gyoen": "tokyo-ic-card-or-subway-pass",
   "edo-tokyo-museum": "tokyo-ic-card-or-subway-pass",
   "tomioka-antique-market": "tokyo-ic-card-or-subway-pass",
-  "monja-street": "tokyo-ic-card-or-subway-pass"
+  "monja-street": "tokyo-ic-card-or-subway-pass",
+  "nunobiki-herb": "-",
+  "kobe-oji-zoo": "-",
+  "hanayashiki": "-",
+  "hitsujigaoka": "-",
+  "nara-national-museum": "-",
+  "nihon-minkaen": "-",
+  "raumen-museum": "-",
+  "nmwa": "-",
+  "fukagawa-edo-museum": "tokyo-ic-card-or-subway-pass",
+  "yanaka-ginza": "tokyo-ic-card-or-subway-pass",
+  "harry-potter-studio": "tokyo-ic-card-or-subway-pass",
+  "asakusa-kabuki": "tokyo-ic-card-or-subway-pass"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -404,6 +416,33 @@
   },
   "gozabune": {
    "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Gozabune boat (a ¥1,800 ticket) along with the subway and other sights.",
+   "opts": [
+    [
+     "See the Osaka Amazing Pass on Klook",
+     "https://japanbystation.com/go/klook/osaka-amazing-pass"
+    ]
+   ]
+  },
+  "hep-five-wheel": {
+   "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the HEP FIVE Ferris wheel (a ¥1,000 ride) along with the subway and other sights.",
+   "opts": [
+    [
+     "See the Osaka Amazing Pass on Klook",
+     "https://japanbystation.com/go/klook/osaka-amazing-pass"
+    ]
+   ]
+  },
+  "osaka-history-museum": {
+   "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the Osaka Museum of History's regular exhibition along with the subway and other sights, such as the Osaka Castle keep close by.",
+   "opts": [
+    [
+     "See the Osaka Amazing Pass on Klook",
+     "https://japanbystation.com/go/klook/osaka-amazing-pass"
+    ]
+   ]
+  },
+  "shitennoji": {
+   "t": "Doing a full sightseeing day? Shitennoji is on the Osaka Amazing Pass's list of included sights, along with the subway, Tsutenkaku and Tennoji Zoo nearby.",
    "opts": [
     [
      "See the Osaka Amazing Pass on Klook",

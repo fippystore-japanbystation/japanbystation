@@ -104,6 +104,8 @@ function availR(p, R) {
   return { st: "unv", open: runs };
 }
 const runTxt = runs => runs.map(r => fmtRange(r[0], r[1])).join(", ");
+// Ling 24 Dec 09:38: an event whose last day has passed is hidden from every list (its own page still opens, with a note)
+const pastEv = p => { const e = evInfo(p); return !!(e && e.isEvent && e.st === "past") };
 // the main event of a place (or the place itself when it is an event), for date badges and seasons
 function evInfo(p) {
   const a = p.av || {}; let name = "", d = null, approx = false;
@@ -283,7 +285,7 @@ function home() {
     $$("#stChips button").forEach(b => b.classList.toggle("on", b.dataset.st === stSel)); $$("#minTabs button").forEach(b => b.classList.toggle("on", +b.dataset.m === mSel));
     $("#minTabs").style.display = stSel === "other" ? "none" : "";
     if (stSel === "other") { $("#stRes").innerHTML = others(); return }
-    const R = tripR(); const ok = p => !R || avail(p, R) !== "off";
+    const R = tripR(); const ok = p => !pastEv(p) && (!R || avail(p, R) !== "off");
     const ck = D.places.filter(p => p.ll && p.kind !== "station" && p.kind !== "stay" && ok(p)).map(p => [p, timeFrom(p, stSel)]).filter(x => x[1] && x[1][0] <= mSel && x[1][0] >= 0).sort((a, b) => (a[1][0] + prefScore(a[0]) / 3) - (b[1][0] + prefScore(b[0]) / 3));
     const wk = RC.walkKm || 2.5;
     const near = D.places.filter(p => p.ll && !timeFrom(p, stSel) && p.kind !== "station" && p.kind !== "stay" && km(startLL(stSel), p.ll) <= wk && ok(p)).sort((a, b) => km(startLL(stSel), a.ll) - km(startLL(stSel), b.ll));
@@ -492,6 +494,7 @@ function place(id) {
   ${p.credit ? `<div class="credit">${esc(p.credit)}</div>` : ""}
   ${glance(p)}
   <div class="pgrid"><div class="pmain">
+  ${pastEv(p) ? `<div class="avmine off">This event is over for this season (it ended ${esc(fmtD(e.b))}). It no longer shows in lists, search or the map.</div>` : ""}
   <p class="lead">${esc(p.intro || p.why)}</p>
   ${keyPts(p).length ? `<ul class="hl">${keyPts(p).map(h => `<li>${SV('<path d="M5 12l5 5L20 7"/>', 16)}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
   ${rowsOT.length ? `<div class="take"><div class="th">Our Take</div>${rowsOT.map(([k, n]) => `<div class="tr"><b>${n}</b><span>${esc(ot[k])}</span></div>`).join("")}<div class="tsrc">Our editorial view, built on facts from our guide <a href="${gurl(ot.src)}">${esc(shortT(ot.src))}</a>${ot.checked ? " · checked " + esc(ot.checked) : ""}</div></div>` : ""}
@@ -648,7 +651,7 @@ function parseQ(q) {
   for (const [r, re] of REG) if (re.test(l)) { c.region = r; break }
   if (c.route) { c.it.add("transport"); c.region = c.region || "Hokkaido"; return c }
   const aw = Object.keys(AREA_WORDS).filter(w => new RegExp("\\b" + w + "\\b").test(l));
-  let best = null; for (const p of D.places) { for (const a of [p.n, ...(p.al || [])]) { const x = a.toLowerCase().replace(/ \(.*\)/, ""); if (x.length > 3 && l.includes(x) && (!best || x.length > best[1])) best = [p, x.length] } }
+  let best = null; for (const p of D.places) { if (pastEv(p)) continue; for (const a of [p.n, ...(p.al || [])]) { const x = a.toLowerCase().replace(/ \(.*\)/, ""); if (x.length > 3 && l.includes(x) && (!best || x.length > best[1])) best = [p, x.length] } }
   const nm = l.match(/\b(?:near|around|nearby|close to|walking distance (?:of|from)|walk from)\s+(?:the\s+)?([a-z' -]+?)(?:\s+station)?\s*$/) || l.match(/\b(?:near|around|close to)\s+(?:the\s+)?([a-z' -]+?)(?:\s+station)?\s+(?:with|for|without|in)\b/);
   if (nm) { const w = nm[1].trim(); const st = ORIGIN[w]; if (st) c.near = { ll: startLL(st), name: stName(st), st } ; else { const p = D.places.find(p => p.ll && [p.n, ...(p.al || [])].some(a => a.toLowerCase() === w || a.toLowerCase().startsWith(w + " ") || w.startsWith(a.toLowerCase()))); if (p) c.near = { ll: p.ll, name: p.n, pid: p.id } } }
   if (c.near && best && c.near.pid === best[0].id) best = null;
@@ -892,7 +895,7 @@ const HUBS_HK = {
 function cityHub(key) {
   const H = HUBS[key]; const q = qs(); const inCityR = H.r || 4; const dsel = q.get("d") || iso(TODAY); const D0 = day0(dsel); const R1 = [D0, D0];
   const st = startLL(H.st); const inCity = p => p.ll && (p.area === H.city || km(p.ll, st) <= inCityR);
-  const ps = D.places.filter(p => inCity(p) && p.kind !== "station");
+  const ps = D.places.filter(p => inCity(p) && p.kind !== "station" && !pastEv(p));
   const dist = p => p.ll ? km(p.ll, st) : 0; const FD = (D.rest || []).filter(p => p.stref === H.st || (p.ll && km(p.ll, st) <= 1.5)); const wtxt = p => p.ll ? fmtKm(km(p.ll, st)) : (p.food && p.food.where ? p.food.where : "Near " + H.city + " Station"); const open = p => !isOff(dayStatus(p, D0)) && !(p.av && p.av.kind === "event" && dayStatus(p, D0) !== "open");
   const L = (arr, f) => arr.length ? arr.map(p => lrow(p, f ? f(p) : fmtKm(dist(p)) + " from the station · " + p.v, R1)).join("") : `<div class="empty">Nothing in our guides for this yet. <span class="gap">Content gap</span></div>`;
   const hrs = p => (p.av && p.av.hours ? p.av.hours.split(" (")[0] : "Hours not verified");
@@ -938,7 +941,7 @@ function hub(slug) {
   if (slug !== "hokkaido") return cityLite(slug);
   const hk = Object.entries(D.guides).filter(([, g]) => g.city === "Hokkaido");
   const firstG = ["sapporo-winter-things-i-wish-i-knew", "hokkaido-winter-3-5-or-7-days", "new-chitose-airport-to-sapporo", "sapporo-where-to-stay-first-trip", "hokkaido-without-a-car-in-winter"].filter(s => D.guides[s]);
-  const day = withImg(D.places.filter(isDay)).sort((a, b) => a.t - b.t);
+  const day = withImg(D.places.filter(p => isDay(p) && !pastEv(p))).sort((a, b) => a.t - b.t);
   const by = k => hk.filter(([s, g]) => g.k === k).map(([s]) => s);
   const S = [["first", "First time"], ["cities", "Cities"], ["season", "This winter"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food"], ["stay", "Stay"], ["move", "Getting around"]];
   V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(PL["otaru-canal"].img)}" alt=""><div class="hubin"><span class="kick">Destination</span><h1>Hokkaido</h1><div class="hs">${hk.length} guides · ${D.places.length} places on the map</div></div></div>
@@ -956,7 +959,7 @@ function hub(slug) {
 function regionHub(slug) {
   const r = REGIONS[slug]; const gsAll = Object.entries(D.guides).filter(([, g]) => g.city === r.name);
   const by = k => gsAll.filter(([s, g]) => g.k === k).map(([s]) => s);
-  const day = withImg(D.places.filter(p => p.tags.includes("daytrip") || isDay(p)));
+  const day = withImg(D.places.filter(p => (p.tags.includes("daytrip") || isDay(p)) && !pastEv(p)));
   const S = [["first", "First time"], ["areas", "Areas"], ["season", "This season"], ["day", "Day trips"], ["kids", "Kids"], ["eat", "Food experiences"], ["stay", "Stay"], ["move", "Getting around"]];
   V().innerHTML = `${regionTabs()}<div class="hub"><img src="${esc(gimg(r.heroG))}" alt=""><div class="hubin"><span class="kick">Destination</span><h1>${esc(r.name)}</h1><div class="hs">${gsAll.length} guides · ${D.places.length} places on the map</div></div></div>
   <div class="chips">${S.map(([a, n]) => `<button onclick="document.getElementById('${a}').scrollIntoView({behavior:'smooth'})">${n}</button>`).join("")}<a href="#/map">${SV(IC.map, 14)} Map</a></div>
@@ -1361,6 +1364,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=36").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=37").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
