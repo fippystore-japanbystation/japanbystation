@@ -1796,7 +1796,14 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+<<<<<<< Updated upstream
  "nikko-and-lake-chuzenji-in-one-day.html":("a Nikko day tour from Tokyo","https://klook.tpx.lu/BeAf8nug"),   # 25 Dec Reels producer: CHUZENJI Reel (nikko winter) = klook/nikko
+=======
+ "nagoya-first-trip-how-many-days-how-to-get-there.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),   # 25 Dec guides sprint run 7: NAGOYAFIRST = klook/tokyo-to-kyoto-osaka-shinkansen
+ "tokyo-bay-yakatabune-dinner-cruise-is-it-worth-it-how-to-book.html":("a yakatabune dinner cruise on Tokyo Bay","https://klook.tpx.lu/0se9TE2d"),   # 25 Dec guides sprint run 7: YAKATABUNE = klook/yakatabune
+ "tempozan-ferris-wheel-and-santa-maria-cruise-osaka-are-they-worth-it.html":("a Tempozan Ferris Wheel ticket","https://klook.tpx.lu/0OS4VHSL"),   # 25 Dec guides sprint run 7: TEMPOZAN = klook/tempozan-wheel
+ "kansai-rail-pass-which-one-jr-kansai-area-wide-or-kansai-hiroshima.html":("the JR Kansai-Hiroshima Area Pass","https://klook.tpx.lu/CS8pOCzP"),   # 25 Dec guides sprint run 7: KANSAIPASS = klook/japan-rail-pass-when-it-pays-2
+>>>>>>> Stashed changes
  "spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule.html":("Spa LaQua admission at Tokyo Dome","https://klook.tpx.lu/h7ehXVVe"),   # 25 Dec guides sprint run 6: LAQUA = klook/spa-laqua
  "legoland-discovery-center-osaka-or-kids-plaza-osaka-which-one.html":("LEGOLAND Discovery Center Osaka tickets","https://klook.tpx.lu/G6i4fdx2"),   # 25 Dec guides sprint run 6: LEGOLAND = klook/legoland-osaka
  "tsutenkaku-tower-tickets-is-it-worth-going-up.html":("Tsutenkaku tower tickets","https://klook.tpx.lu/hg6AH92u"),   # 25 Dec guides sprint run 5: TSUTENKAKU = klook/tsutenkaku
