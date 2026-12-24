@@ -2240,7 +2240,7 @@ STILL OPEN: S7, S12, S16, S21, S22, S24, S26–S39, S41–S45, S53, S61 rotation
 ROTATION POINTER: next id = jiyuken-namba-honten-namba (Osaka index 115 of 194; 643 places in data.json order, Tokyo → Osaka → Hokkaido → Kyoto). Places added to Tokyo / Osaka since the pointer passed are picked up on the next lap.
 TOTALS SO FAR: audited 320 / 643 · passing all 9 checks 63 (runs 2–8; run 1's 40 need a re-score on the next lap) · with a booking box 249 of the 320 audited (Klook or a hotel line) · with enough info (check 1) 131 of 320.
 
-### 24 Dec 2026, 19:51–20:25 MYT — run 9 (LIVE), walk-throughs + 40 pages + FIXES
+### 24 Dec 2026, 19:51–20:08 MYT — run 9 (LIVE, verified by curl 20:06; the commits are labelled "Discover audit: 24 Dec 20:25"), walk-throughs + 40 pages + FIXES
 20-MINUTE RULE: last Discover commit was "Discover: 24 Dec +9 (4th run, Kyoto 7)" at 18:37, 74 min before this run; no newer Discover commit at the pull before the save. Fixes went in under Ling's standing rule of 7b.
 Live before: app.js?v=50, app.css?v=34, data.json?v=40. Live after: app.js?v=51, app.css?v=34 (unchanged), data.json?v=41, DEEPV 15. 652 places: Tokyo 215, Osaka 195, Hokkaido 165, Kyoto 77. GA/Clarity reached: 0 requests finished in all 5 visitors + the first look (2 aborted each). No page errors, no horizontal scroll at 390 or 1440. Nothing blocks visitors: every page opened, every /go slug seen is in the redirect map, every full-guide page exists.
 VISITORS (live site):
