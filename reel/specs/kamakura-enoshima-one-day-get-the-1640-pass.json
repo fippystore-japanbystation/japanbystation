@@ -1,0 +1,206 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "kamakura-enoshima-one-day-get-the-1640-pass",
+ "format": "transport",
+ "test": "direct",
+ "direct": "price-now",
+ "must_book": true,
+ "keyword": "ENODEN",
+ "guide": "enoshima-kamakura-freepass-worth-it-from-shinjuku",
+ "music": "m_tokyostroll.mp3",
+ "series": "Day trip from Tokyo",
+ "opening_type": "b-number",
+ "hook_type": "price-now payoff first: one ¥1,640 pass vs ¥2,030 in singles; skip it for one place",
+ "opening_clip": "pexels:38782919 Enoden train coming along the coast road toward the camera",
+ "emph": [
+  "¥1,640",
+  "¥2,030",
+  "¥1,300",
+  "¥750",
+  "JR",
+  "both"
+ ],
+ "pronounce": [
+  "Enoshima",
+  "Kamakura",
+  "Enoden",
+  "Odakyu",
+  "Shinjuku",
+  "Romancecar"
+ ],
+ "promise": "Facts from our guide enoshima-kamakura-freepass-worth-it-from-shinjuku (facts checked 24 Dec 2026 on Odakyu, Enoden, JR East, Kamakura City Tourist Association pages): Enoshima-Kamakura Freepass from Shinjuku ¥1,640 adult, one day, covers Odakyu Shinjuku–Fujisawa once each way + unlimited Odakyu Fujisawa–Katase-Enoshima + whole Enoden; same loop in singles ¥2,030 (650+260+200+310+610); Enoshima only = ¥1,300 in singles; no JR trains covered; Romancecar seat ¥750 extra one way. DM ENODEN = that guide with the Klook Digital Enoshima-Kamakura Freepass line (klook/enoshima-kamakura-pass).",
+ "hook": {
+  "tag": "DAY TRIP FROM TOKYO",
+  "lines": [
+   "Kamakura and Enoshima in one day?",
+   "Get this pass"
+  ],
+  "short": "Kamakura + Enoshima?|One ¥1,640 pass"
+ },
+ "cover": {
+  "title": "Kamakura and Enoshima in one day?|[Get the ¥1,640 pass]",
+  "category": "DAY TRIP FROM TOKYO",
+  "color": "sky",
+  "clip": "ek_enoden.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ek_enoden.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kamakura and Enoshima in one day? Get this pass.",
+     "Kamakura and Enoshima in one day? Get this pass."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ek_enoden2.mp4",
+     0.0
+    ],
+    [
+     "ek_kamakura.mp4",
+     0.0
+    ],
+    [
+     "ek_buddha.mp4",
+     1.0
+    ],
+    [
+     "ek_coast.mp4",
+     2.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it pays if you see both.",
+     "One: it pays if you see both."
+    ],
+    [
+     "From Shinjuku, the Enoshima Kamakura Freepass is one thousand six hundred forty yen.",
+     "From Shinjuku, the Enoshima-Kamakura Freepass is ¥1,640."
+    ],
+    [
+     "It covers the Odakyu train out and back, and every Enoden ride in between.",
+     "It covers the Odakyu train out and back, and every Enoden ride in between."
+    ],
+    [
+     "The same loop on single tickets is two thousand thirty yen.",
+     "The same loop on single tickets is ¥2,030."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Both places: buy it",
+    "small": "¥1,640 vs ¥2,030 in singles"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ek_crowd.mp4",
+     0.0
+    ],
+    [
+     "ek_buddha3.mp4",
+     0.0
+    ],
+    [
+     "ek_buddha2.mp4",
+     0.0
+    ],
+    [
+     "ek_shrine.mp4",
+     0.0
+    ],
+    [
+     "ek_coast2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: skip it for just one place.",
+     "Two: skip it for just one place."
+    ],
+    [
+     "Enoshima only? Single tickets are one thousand three hundred yen, so they're cheaper.",
+     "Enoshima only? Single tickets are ¥1,300, so they're cheaper."
+    ],
+    [
+     "Kamakura only, by J R? The pass covers no J R train.",
+     "Kamakura only, by JR? The pass covers no JR train."
+    ],
+    [
+     "And a Romancecar seat is seven hundred fifty yen extra each way.",
+     "And a Romancecar seat is ¥750 extra each way."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "One place only: skip it",
+    "small": "Enoshima singles ¥1,300 · no JR"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ek_shrine2.mp4",
+     0.0
+    ],
+    [
+     "ek_enoden3.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Enoshima and Kamakura guide.",
+     "Comment DM for our Enoshima and Kamakura guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kamakura and Enoshima in one day? Get the ¥1,640 pass 🚃🗻\nDay trip from Tokyo\n\n1️⃣ Seeing both? The pass pays\nFrom Shinjuku, the Enoshima-Kamakura Freepass is ¥1,640 for a day. It covers the Odakyu train out to Fujisawa and back, the short hop to Katase-Enoshima, and every ride on the Enoden (Fujisawa – Enoshima – Hase – Kamakura). The classic loop on single tickets: ¥2,030.\n\n2️⃣ Only one place? Skip it\nEnoshima only: single tickets there and back are ¥1,300. Kamakura only by JR: the pass covers no JR train. Want the Romancecar? The reserved seat is ¥750 extra each way.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Enoshima and Kamakura guide.\n\n🎥 Video clips: Pexels.\n\n#JapanTravel #Kamakura #Enoshima #TokyoDayTrip #JapanTips",
+ "clip_sources": {
+  "ek_enoden": "pexels 38782919",
+  "ek_kamakura": "pexels 31260215",
+  "ek_coast": "pexels 41559369",
+  "ek_buddha": "pexels 34654527",
+  "ek_crowd": "pexels 34654528",
+  "ek_buddha2": "pexels 38714055",
+  "ek_shrine": "pexels 34654537",
+  "ek_buddha3": "pexels 34654522",
+  "ek_shrine2": "pexels 34654543",
+  "ek_enoden2": "pexels 38782919 (4–8 s)",
+  "ek_enoden3": "pexels 38782919 (7.4–11 s)",
+  "ek_coast2": "pexels 41559369 (9–16 s)"
+ }
+}
