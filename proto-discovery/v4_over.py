@@ -120,6 +120,11 @@ XT = {
  "yakushiji": "See Nara's Original East Pagoda at Yakushi-ji", "toshodaiji": "Stand Before Ganjin's 8th-Century Golden Hall",
  "shin-yakushiji": "Face the Twelve Heavenly Generals Around Nara's Medicine Buddha", "kawasaki-daishi": "Walk Nakamise Street to a Temple Nearly 900 Years Old, Near Haneda",
  "hokkaido-museum": "See Mammoths and Ainu Canoes on a Snowy Sapporo Afternoon",
+ "monkey-park-iwatayama": "Meet 120 Wild Monkeys Above Arashiyama", "kyoto-national-museum": "Spend a Rainy Morning With Kyoto's Buddhist Treasures",
+ "shimogamo-shrine": "Walk an Ancient Forest to Shimogamo Shrine", "daigoji": "Explore Daigo-ji, From the Garden to the Mountain",
+ "kyoto-botanical-garden": "Warm Up in Kyoto's Tropical Glasshouse", "uzumasa-kyoto-village": "Step Into a Live Samurai Drama at Toei's Film Village",
+ "ninnaji": "Walk Through an Imperial Temple's Palace Gardens", "tokyo-disneysea": "Ride Frozen and Soaring at Tokyo DisneySea",
+ "tsurui-crane-sanctuary": "Watch Red-Crowned Cranes Fly In Over the Snow",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -254,6 +259,12 @@ FIX = {
  "toshodaiji": dict(walk="10 min on foot from Kintetsu Nishinokyo"),
  "shin-yakushiji": dict(walk="About 5 min south of Nara Park; 30 min on foot from Kintetsu-Nara"),
  "kawasaki-daishi": dict(walk="5–8 min on foot from Kawasaki-daishi Station (Keikyu Daishi Line)"),
+ "monkey-park-iwatayama": dict(walk="About 5 min from Hankyu Arashiyama to the entrance; 3 min from the Nakanoshima bus stop"),
+ "kyoto-national-museum": dict(walk="About 7 min on foot from Keihan Shichijo"),
+ "shimogamo-shrine": dict(walk="About 12 min on foot from Keihan Demachiyanagi"),
+ "kyoto-botanical-garden": dict(walk="Right outside Kitayama Station Exit 3"),
+ "uzumasa-kyoto-village": dict(walk="About 5 min from Randen Uzumasa-Koryuji; 13 min from JR Hanazono"),
+ "tsurui-crane-sanctuary": dict(walk="About 20 min on foot from the nearest bus stop"),
 }
 ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
