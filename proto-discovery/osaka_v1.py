@@ -783,3 +783,13 @@ add("sakishima-observatory", "Sakishima Cosmo Tower Observatory (Osaka Bay at ni
     hl=["252 m up, 360° over Osaka Bay, Awaji Island, the Akashi Kaikyo Bridge and Kansai Airport", "11:00–22:00, last entry 21:30", "Closed Mondays (next day if Monday is a holiday)", "Admission ¥1,500; free with the Osaka e-pass", "3 min on foot from Trade Center-mae (Nanko Port Town Line); 7 min from Cosmosquare (Chuo Line)"],
     av=dict(A(weekly=[[1, None, None]], hours="11:00–22:00 (last entry 21:30)", price="¥1,500", status="verified", checked="2026-12-24", src=KD3, note="Height, view, hours, closing day, price and access read on the Osaka Convention & Tourism Bureau page (osaka-info.jp) on 24 Dec 2026."), src_url="https://osaka-info.jp/en/spot/osaka-goverment-sakishima-building/"),
     q="大阪府咲洲庁舎")
+
+# 24 Dec 2026, 18:20 run (2 of 9 to Osaka/Tokyo/Hokkaido; must-book first). Facts from our Kaiyukan and Amazing Pass guides.
+KT = "kaiyukan-tickets-best-time-to-visit"
+add("santa-maria-cruise", "Santa Maria sailing-ship cruise (Osaka Bay)", "experience", "Bay Area", KT,
+    "Sail around Osaka Bay for 45 minutes on a replica of Columbus's flagship, twice the size of the original, from the wharf beside Kaiyukan.",
+    "The Santa Maria is a sailing-ship replica, twice the size of Columbus's flagship, that does 45-minute cruises around Osaka Bay from Kaiyukan West Wharf, next to the aquarium and the Tempozan Ferris wheel. Adults pay ¥2,000, and a set with Kaiyukan admission is ¥4,300. The day cruise is included in the Osaka Amazing Pass, along with the Ferris wheel and the Captain Line, so with a pass the aquarium is the only thing here you pay for. In winter, check before you count on it: the day cruise doesn't sail on 31 December or from 12 January to 5 February 2027 while the ship is in maintenance. On the night of 31 December it runs a Countdown Cruise into the New Year instead.",
+    "45 min", ["boat", "views", "kids", "family", "cruise"], al=["Santa Maria", "Santa Maria cruise", "Santa Maria sailing ship", "Osaka Bay cruise", "Kaiyukan West Wharf"],
+    hl=["45-minute cruise around Osaka Bay from Kaiyukan West Wharf", "Adults ¥2,000; set with Kaiyukan admission ¥4,300", "Included in the Osaka Amazing Pass (day cruise)", "No day cruise 31 Dec and 12 Jan – 5 Feb 2027 (maintenance)", "Countdown Cruise on the night of 31 December"],
+    av=A(closed=[["2026-12-31", "2026-12-31"], ["2027-01-12", "2027-02-05"]], price="Adults ¥2,000", status="partial", checked="2026-12-24", src=KT, note="Length, fares, pass and winter closures from our Kaiyukan tickets guide, Kaiyukan dinner guide and Osaka Amazing Pass guide (checked December 2026). Daily sailing times change and aren't in our guides."),
+    q="海遊館")

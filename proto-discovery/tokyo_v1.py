@@ -821,3 +821,12 @@ add("tokyo-city-view", "Tokyo City View, Roppongi Hills (52nd-floor deck)", "vie
     hl=["Indoor deck on the 52nd floor of Roppongi Hills Mori Tower (entrance on 3F)", "10:00–22:00, last admission 21:00 (subject to change)", "From ¥1,800 adults, ¥1,300 students, ¥700 children 4+, ¥1,500 over-65s; prices change with the season", "Tokyo Tower in view, day and night", "3 min from Roppongi (Hibiya Line, Exit 1C); 6 min from Roppongi (Oedo Line, Exit 3)"],
     av=dict(A(hours="10:00–22:00 (last admission 21:00)", price="From ¥1,800", status="verified", checked="2026-12-24", src=ST2, note="Floor, hours, prices and access read on Tokyo City View's own page (roppongihills.com) on 24 Dec 2026. Hours and prices can change with the season and events."), src_url="https://global-tcv.roppongihills.com/en/"),
     q="六本木ヒルズ森タワー")
+
+# 24 Dec 2026, 18:20 run (2 of 9 to Osaka/Tokyo/Hokkaido; must-book first: tracked Klook ticket). Facts from our Mt Fuji and Lake Kawaguchi guide.
+add("fuji-panoramic-ropeway", "Mt. Fuji Panoramic Ropeway (Lake Kawaguchi)", "views", "Lake Kawaguchi", FK,
+    "Ride the ropeway up the hill above Lake Kawaguchi for a view of Mount Fuji over the lake, 15 minutes' walk from Kawaguchiko Station.",
+    "The Mt. Fuji Panoramic Ropeway climbs a hill above Lake Kawaguchi, about 15 minutes on foot from Kawaguchiko Station, and from the top you look across the lake to Mount Fuji. A return ticket is ¥1,200 (child ¥600) since 1 November 2026, and it runs 8:30–17:00, with the last car down at 17:20. It stops in strong wind, and it was closed for its yearly inspection from 7 to 18 December 2026. On a winter day trip there isn't daylight for everything: with the Chureito Pagoda in the morning, the ropeway replaces Oishi Park rather than adding to it. Winter is the best season for a clear Fuji, so check the live cameras the evening before.",
+    "1 hour", ["views", "fuji", "photo", "daytrip", "winter"], al=["Mt. Fuji Panoramic Ropeway", "Mt Fuji Panoramic Ropeway", "Fuji Panoramic Ropeway", "Kawaguchiko ropeway"],
+    hl=["Return ¥1,200, child ¥600 (since 1 Nov 2026)", "8:30–17:00, last car down 17:20", "About 15 min on foot from Kawaguchiko Station", "Stops in strong wind; yearly inspection in December", "On a winter day trip, pick it or Oishi Park, not both"],
+    av=A(hours="8:30–17:00 (last down 17:20)", price="Return ¥1,200", status="verified", checked="2026-12-16", src=FK, note="Fares, hours, inspection and wind stops from our Mt Fuji and Lake Kawaguchi guide (checked 16 Dec 2026)."),
+    q="富士山パノラマロープウェイ")
