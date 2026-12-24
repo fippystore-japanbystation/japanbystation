@@ -305,7 +305,10 @@ const MAP = {
 "klook/kansai-rail-pass-which-one-jr-kansai": "https://klook.tpx.lu/CS8pOCzP",
 "klook/nagoya-first-trip-how-many-days-how-to": "https://klook.tpx.lu/ytdg4nXP",
 "klook/tempozan-ferris-wheel-and-santa-maria": "https://klook.tpx.lu/0OS4VHSL",
-"klook/tokyo-bay-yakatabune-dinner-cruise-is-it": "https://klook.tpx.lu/0se9TE2d"
+"klook/tokyo-bay-yakatabune-dinner-cruise-is-it": "https://klook.tpx.lu/0se9TE2d",
+"klook/kobe-animal-kingdom-tickets-how-to-get": "https://klook.tpx.lu/zWPySW9x",
+"klook/kobe-port-tower-tickets-is-it-worth": "https://klook.tpx.lu/p8hk2Xsh",
+"klook/osaka-river-cruises-which-one-tombori": "https://klook.tpx.lu/5HaFwUOW"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
