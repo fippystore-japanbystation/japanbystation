@@ -300,7 +300,8 @@ const MAP = {
 "klook/shibuya-sky-sold-out-tokyo-city-view": "https://klook.tpx.lu/yFjn9DJ3",
 "klook/tsutenkaku-tower-tickets-is-it-worth": "https://klook.tpx.lu/hg6AH92u",
 "klook/legoland-discovery-center-osaka-or-kids": "https://klook.tpx.lu/G6i4fdx2",
-"klook/spa-laqua-tokyo-dome-is-it-worth-it": "https://klook.tpx.lu/h7ehXVVe"
+"klook/spa-laqua-tokyo-dome-is-it-worth-it": "https://klook.tpx.lu/h7ehXVVe",
+"klook/nikko-and-lake-chuzenji-in-one-day": "https://klook.tpx.lu/BeAf8nug"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
