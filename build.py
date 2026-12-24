@@ -1912,6 +1912,8 @@ DMBOOK={
 # keywords.json for the Instagram comment -> DM workflow (one unique keyword per guide)
 _kw={}
 import json as _json_dmh
+try: _DMDISC={k:v["place"] for k,v in _json_dmh.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"proto-discovery","tools","dm_discover_map.json"),encoding="utf-8"))["map"].items() if isinstance(v,dict) and v.get("ready") is True and v.get("reviewed") and v.get("place")}
+except Exception: _DMDISC={}
 try: _DMH={k:v for k,v in _json_dmh.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"brain","dm-human-lines.json"),encoding="utf-8")).items() if not k.startswith("_")}
 except Exception: _DMH={}
 for g in sorted(ALLG,key=lambda g:g.get("date","")):
@@ -1923,6 +1925,8 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     _card=(g.get("card") or "").strip()
     if _card: _kw[k]["teaser"]={"lines":[f"{_l} {_card}" for _l in ("Here's what we get into:","A little of what's inside:","What you'll find in there:")]}   # Ling 23 Dec 22:29: no more "What's in it:" label
     # Ling 23 Dec 22:29: the hint must sound like a person ("we cover 3 places, quiet streets…"). Hand-written lines win (brain/dm-human-lines.json).
+    _dsc1=_DMDISC.get(k)   # Ling 23 Dec 22:33/22:39: DMs send the Discover place page when Phase 1 says it is ready (proto-discovery/tools/dm_discover_map.json)
+    if _dsc1: _kw[k]["disc"]="https://japanbystation.com/discover/#/place/"+_dsc1
     _dmh1=_DMH.get(k)
     if _dmh1:
         _kw[k]["teaser"]={"lines":[_dmh1[0]]}
