@@ -2567,3 +2567,8 @@ Same three jobs (must-book Reels, more clicks per visitor, more Japanese cities)
 ## 24–25 DEC: 4 EXTRA REEL POSTS A DAY (Ling 15:04 "Reels 也可以增加一天 upload 多4个，这2天") + GUIDES SPRINT TASK
 - n8n YK10 (version df1951ac): 4 extra IG posting slots added at 05:55, 17:05, 20:40, 22:25 MYT (now ~17 Reels a day). MAIN CHAT removes these 4 slots on 26 Dec 00:05 unless Ling says keep. Reels producer: keep at least 20 Reels waiting.
 - New scheduled task "Must-book + new-city guides (sprint 24–25 Dec)" trig_01M7enbPXkE346iCNQ5tfQ31: every 2 hours at :02 (odd hours), 6 new guide pages a run, stops itself from 26 Dec; main chat disables it on 26 Dec 00:05. Log: "MUST-BOOK + NEW-CITY GUIDES LOG".
+
+## REMAKE: PASSPORT REEL (Ling 24 Dec 15:07 "把这个删除重新做过") + TODAY GO HARD — REELS PRODUCER, NEXT RUN, FIRST ITEM
+- The IG Reel "Passport in the hotel safe? Don't" (posted 24 Dec 14:15 MYT) was deleted by the main chat at 15:09. Its Facebook copy (reel 29727393846882840) could not be deleted by the API (permissions): Ling or the main chat removes it by hand.
+- Remake it as a NEW Reel (new slug, e.g. japan-carry-your-passport-v2), same facts, new title by the conversational rule above, e.g. "Don't leave your passport in the hotel safe in Japan" / "In Japan, carry your passport. Police can ask for it"; opening caption, spoken line and IG caption first line match; new opening clip; animation drawn new. Queue it for today.
+- Ling: "今天记得要 hardcore 做多一些": on 24–25 Dec every Reels run makes as many full-quality Reels as fit in the run (aim 6+), must-book topics included, and keeps 20+ waiting; 17 posting slots a day are live.
