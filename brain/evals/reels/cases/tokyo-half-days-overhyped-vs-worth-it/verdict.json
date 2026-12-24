@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-half-days-overhyped-vs-worth-it",
+ "spec": "reel/specs/tokyo-half-days-overhyped-vs-worth-it.json",
+ "video": "reel/out/tokyo-half-days-overhyped-vs-worth-it.mp4",
+ "why_in_set": "v3 sprint run 24 Dec ~09:30 MYT: vs #9 wording D OVERHYPED / WORTH IT, Tokyo category 'half-day trips' (Gundam gone → Rainbow Bridge walk; Fuji/Hakone in half a day → Kamakura before noon; temples after 3 pm → Yokohama); ODAIBA",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Odaiba bay + Rainbow Bridge clips for pair 1 (no statue shown, label says gone), Fuji above a railway for 'mostly train', Enoden in Kamakura + Great Buddha for Kamakura, Tsurugaoka gate for temples, Minato Mirai + Yokohama bay at night for Yokohama"
+  },
+  "J2 facts from sources checked this run": {
+   "pass": true,
+   "why": "guide tokyo-half-day-kamakura-yokohama-kawagoe-odaiba (fares/hours checked 7 Dec) + Gundam retirement re-checked 24 Dec (Time Out Tokyo, Kotaku)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "Kamakura station stairs clip (faces close) replaced; people only small or from behind"
+  }
+ }
+}

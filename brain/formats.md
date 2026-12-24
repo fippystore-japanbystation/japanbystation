@@ -82,6 +82,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 24 Dec 00:10 MYT: pexels 8908333 (chopsticks-japan-never-do-these-2, c, wrongway animated) · 20666883 (kyoto-sights-packed-vs-worth-it, f vs P) · commons JR East Ueno Station Shinobazu Gate → pexels 34983118 (ueno-station-3-meals-from-560-yen, b)
 - 24 Dec 03:20 MYT: pexels 36673718 (shrine-in-japan-dont-drink-from-the-ladle, c, wrongway animated) · 36672923 (shoes-off-in-japan-dont-do-these-2, c, wrongway animated)
 - 24 Dec 07:10 MYT: pexels 31387474 (osaka-new-year-skip-these-3, f vs-skip) · 27974580 (japan-passport-and-lost-wallet-2-rules, c)
+- 24 Dec 09:30 MYT: pexels 27626140 (tokyo-half-days-overhyped-vs-worth-it, f vs-overhyped) · 30246537 (hiroshima-besides-okonomiyaki-eat-these-2, e)
 - 24 Dec 05:20 MYT: pexels 40852824 (ramen-shop-japan-dont-sit-down-first, c, wrongway animated) · 41447945 (card-in-japan-choose-yen-carry-cash, c, viral)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)

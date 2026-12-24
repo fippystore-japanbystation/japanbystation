@@ -1,0 +1,251 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-half-days-overhyped-vs-worth-it",
+ "format": "vs",
+ "test": "vs-overhyped",
+ "viral": true,
+ "keyword": "ODAIBA",
+ "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "angle": "half-day trips",
+ "opening_type": "f-overhyped-worth-it",
+ "hook_type": "OVERHYPED / WORTH IT (wording D), Tokyo category edition 'half-day trips' (Ling 23 Dec 14:11), 3 pairs",
+ "opening_clip": "pexels:27626140 walking POV through seaside pines toward the Rainbow Bridge, Odaiba (moving)",
+ "emph": [
+  "August",
+  "free",
+  "5:30",
+  "56",
+  "¥300",
+  "noon",
+  "4:30",
+  "30"
+ ],
+ "pronounce": [
+  "Odaiba",
+  "Gundam",
+  "Hakone",
+  "Kamakura",
+  "Yokohama"
+ ],
+ "promise": "vs Reel (OVERHYPED / WORTH IT), Tokyo half-day trips, all from tokyo-half-day-kamakura-yokohama-kawagoe-odaiba (fares Yahoo! Transit run 7 Dec 2026, hours from operator pages checked 7 Dec). Re-checked this run (24 Dec): life-size Unicorn Gundam in Odaiba retired end of August 2026 (Time Out Tokyo May 2026, Kotaku farewell). Rainbow Promenade free, ~1.7 km, Nov-Mar 10:00-18:00, last entry 17:30, closed 3rd Monday. Fuji/Hakone in half a day: 'possible on paper, but most of it is the train' (guide). Kamakura: JR Yokosuka Line Tokyo-Kamakura 56 min ¥1,034 (IC), Great Buddha ¥300, Oct-Mar 8:00-17:00, last entry 16:45, guide says start before noon. December sunset ~16:30; Kamakura/Kawagoe are daylight trips. Yokohama: JR Tokaido Tokyo-Yokohama 30 min ¥528; Osanbashi Pier rooftop free, open 24 h; Chinatown dinner, order by ~21:00. Each OVERHYPED has a concrete reason (gone / mostly train / dark by 4:30). DM ODAIBA = full page: Kawagoe (25 min from Ikebukuro, bell at 15:00), Odaiba sphere, last trains, who-suits-which = more than the Reel.",
+ "hook": {
+  "tag": "TOKYO HALF DAYS",
+  "lines": [
+   "Tokyo half days:",
+   "overhyped vs worth it"
+  ],
+  "short": "Tokyo half days:|overhyped vs worth it"
+ },
+ "cover": {
+  "title": "Tokyo half days|[overhyped vs worth it]",
+  "category": "TOKYO HALF DAYS",
+  "color": "coral",
+  "clip": "v2_29018595.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_27626140.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo half days: overhyped versus worth it.",
+     "Tokyo half days: overhyped vs worth it."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_18624059.mp4",
+     0.5,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Odaiba Gundam: gone"
+     }
+    ],
+    [
+     "v2_29018595.mp4",
+     0.5,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Rainbow Bridge walk: free"
+     }
+    ],
+    [
+     "v2_27626124.mp4",
+     0.2,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Last entry 5:30 pm"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Odaiba's giant Gundam. It's gone since August.",
+     "One: Odaiba's giant Gundam? Gone since August."
+    ],
+    [
+     "Walk the Rainbow Bridge instead. It's free.",
+     "Walk the Rainbow Bridge instead. It's free."
+    ],
+    [
+     "Be there by five thirty. It shuts at six.",
+     "Be there by 5:30. It shuts at 6."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Rainbow Bridge walk",
+    "small": "Free · 1.7 km · last entry 5:30 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_35468443.mp4",
+     0.5,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Fuji in half a day"
+     }
+    ],
+    [
+     "v2_38782919.mp4",
+     0.3,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Kamakura: 56 min"
+     }
+    ],
+    [
+     "v2_38714056.mp4",
+     0.0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Great Buddha: ¥300"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Fuji or Hakone in half a day. It's mostly train.",
+     "Two: Fuji or Hakone in half a day? Mostly train."
+    ],
+    [
+     "Kamakura instead: fifty-six minutes from Tokyo Station.",
+     "Kamakura instead: 56 min from Tokyo Station."
+    ],
+    [
+     "The Great Buddha is three hundred yen. Leave before noon.",
+     "The Great Buddha is ¥300. Leave before noon."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Kamakura, before noon",
+    "small": "56 min · ¥1,034 · Buddha ¥300"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "v2_34654537.mp4",
+     0.3,
+     {
+      "tag": "OVERHYPED",
+      "color": "red",
+      "place": "Temples after 3 pm"
+     }
+    ],
+    [
+     "v2_20781084.mp4",
+     0.5,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Yokohama: 30 min"
+     }
+    ],
+    [
+     "v2_18873700.mp4",
+     0.3,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Pier rooftop: free"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: temples after three p.m. It's dark by four thirty.",
+     "Three: temples after 3 pm? Dark by 4:30."
+    ],
+    [
+     "Yokohama instead: thirty minutes from Tokyo Station.",
+     "Yokohama instead: 30 min from Tokyo Station."
+    ],
+    [
+     "The pier rooftop is free all night. Then Chinatown.",
+     "The pier rooftop is free all night. Then Chinatown."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Yokohama after 3 pm",
+    "small": "30 min · ¥528 · pier free 24 h"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_41512681.mp4",
+     1.0
+    ],
+    [
+     "v2_25947703.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to your travel mate. Comment D M for all four trips with fares.",
+     "Send this to your travel mate. Comment DM for all 4 trips with fares."
+    ]
+   ]
+  }
+ ],
+ "caption": "Overhyped vs worth it: Tokyo half days 🌉👎👍\nTokyo this winter\n\n1️⃣ The Odaiba Gundam → the Rainbow Bridge walk\nThe life-size Gundam statue that older guides send you to was retired at the end of August 2026. Walk the Rainbow Bridge instead: the walkway is about 1.7 km, free, open 10:00–18:00 from November to March (last entry 17:30, closed on the 3rd Monday).\n\n2️⃣ Mt Fuji or Hakone in half a day → Kamakura\nPossible on paper, but most of it is the train. Kamakura is 56 minutes from Tokyo Station on the JR Yokosuka Line, ¥1,034, no change. The Great Buddha costs ¥300 (last entry 16:45 in winter). Leave before noon.\n\n3️⃣ A temple trip starting after 3 pm → Yokohama\nIn December it's dark by about 16:30 and temples close around sunset. Yokohama is 30 minutes from Tokyo Station for ¥528: walk Osanbashi Pier's free rooftop (open 24 hours), then dinner in Chinatown. Order by about 21:00 for the last direct trains.\n\nKamakura is still great, just as a morning trip.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 4 half-day trips with fares, incl. the 25-minute one from Ikebukuro.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #JapanTravel #Yokohama"
+}

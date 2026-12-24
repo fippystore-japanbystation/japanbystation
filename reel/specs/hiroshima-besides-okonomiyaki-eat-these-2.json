@@ -1,0 +1,172 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "hiroshima-besides-okonomiyaki-eat-these-2",
+ "format": "instead3",
+ "test": "early5",
+ "keyword": "ANAGO",
+ "guide": "hiroshima-food-beyond-okonomiyaki",
+ "music": "m_japansnacks.mp3",
+ "series": "Japan food this winter",
+ "angle": "food-list",
+ "opening_type": "e-besides-famous",
+ "hook_type": "Besides the famous one (okonomiyaki), 2 others with a place + number each (food list, Ling 23 Dec 21:00 mix)",
+ "opening_clip": "pexels:30246537 ferry POV moving across the bay toward Miyajima's sea torii (vertical, moving water)",
+ "emph": [
+  "January",
+  "February",
+  "cooked",
+  "¥4,950",
+  "¥2,000",
+  "1901",
+  "¥2,430",
+  "two hours"
+ ],
+ "pronounce": [
+  "Hiroshima",
+  "okonomiyaki",
+  "Kanawa",
+  "Miyajima",
+  "anago-meshi",
+  "Miyajimaguchi",
+  "Ueno"
+ ],
+ "promise": "Food list (besides okonomiyaki), all from hiroshima-food-beyond-okonomiyaki (facts checked 1 Dec 2026 on the shops' own pages + Hiroshima City): oysters farmed ~500 years, peak Jan-Feb (city text), locals mostly eat them cooked; Kakifune Kanawa = restaurant boat across from Peace Memorial Park, lunch-only kamameshi set ¥4,950, closed at New Year; Yakigaki no Hayashi on Miyajima's shopping street, grilled oysters + oyster rice lunch under ~¥2,000, closed Wed. Anagomeshi Ueno 1 min from JR Miyajimaguchi, first sold as a station bento, shop since 1901, bento from ¥2,430, best ~2 h after it's made (shop). DM ANAGO = the full page: 8 places with hours (tsukemen Reimenya, King-ken tantanmen, age-momiji ¥250, Mitchan + Hassho okonomiyaki) = more than the Reel. Food photos are illustrative (grilled oysters, eel rice), not labelled as these shops.",
+ "hook": {
+  "tag": "HIROSHIMA FOOD",
+  "lines": [
+   "Hiroshima, besides okonomiyaki?",
+   "Eat these 2"
+  ],
+  "short": "Hiroshima food:|besides okonomiyaki"
+ },
+ "cover": {
+  "title": "Hiroshima|[besides okonomiyaki]",
+  "category": "HIROSHIMA FOOD",
+  "color": "sun",
+  "clip": "v2_41130963.mp4",
+  "t": 2
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "v2_30246537.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Hiroshima, besides okonomiyaki? Eat these two.",
+     "Hiroshima, besides okonomiyaki? Eat these 2."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "v2_hi_6280788.jpg"
+    ],
+    [
+     "v2_hi_40756016.jpg"
+    ],
+    [
+     "v2_41129480.mp4",
+     0.5
+    ],
+    [
+     "v2_41130963.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: oysters. Peak season is January and February.",
+     "One: oysters. Peak season is January and February."
+    ],
+    [
+     "Locals mostly eat them cooked, not raw.",
+     "Locals mostly eat them cooked, not raw."
+    ],
+    [
+     "Kanawa is a restaurant boat by the Peace Park. Oyster rice lunch, four thousand nine hundred fifty yen.",
+     "Kanawa: a restaurant boat by the Peace Park. Oyster rice lunch, ¥4,950."
+    ],
+    [
+     "Cheaper: grilled oysters on Miyajima, under two thousand yen.",
+     "Cheaper: grilled oysters on Miyajima, under ¥2,000."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Oysters, cooked",
+    "small": "Peak Jan–Feb · boat lunch ¥4,950"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "v2_hi_33900814.jpg"
+    ],
+    [
+     "v2_hi_21820747.jpg"
+    ],
+    [
+     "v2_hi_18149489.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: anago-meshi, grilled eel on rice.",
+     "Two: anago-meshi, grilled eel on rice."
+    ],
+    [
+     "Ueno has sold it by Miyajimaguchi Station since nineteen oh one.",
+     "Ueno has sold it by Miyajimaguchi Station since 1901."
+    ],
+    [
+     "The bento is two thousand four hundred thirty yen. It tastes best two hours later.",
+     "The bento is ¥2,430. It tastes best two hours later."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Anago-meshi (eel rice)",
+    "small": "Since 1901 · bento ¥2,430"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "v2_10677713.mp4",
+     2.0
+    ],
+    [
+     "v2_hi_37290960.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Send this to whoever you're going with. Comment D M for all eight places, with hours.",
+     "Send this to whoever you're going with. Comment DM for all 8 places, with hours."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hiroshima, besides okonomiyaki? Eat these 2 🦪🍱\nJapan food this winter\n\n1️⃣ Oysters, cooked\nHiroshima has farmed oysters for almost 500 years, and the peak is January and February. Locals mostly eat them cooked: grilled, fried, in hotpot or rice. Kakifune Kanawa is a restaurant boat on the river across from Peace Memorial Park; the lunch-only oyster rice set is ¥4,950 (closed at New Year). Cheaper: grilled oysters and oyster rice on Miyajima's shopping street for under about ¥2,000.\n\n2️⃣ Anago-meshi (grilled eel on rice)\nUeno, 1 minute from JR Miyajimaguchi, has sold it since 1901 — it started as a station bento. Bento from ¥2,430, dining room from ¥2,700. The shop says the bento tastes best about two hours after it's made.\n\nOkonomiyaki still deserves a dinner: ask for soba-niku-tama.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 8 places, with hours.\n\n🎥📷 Video clips and photos: Pexels (food photos are illustrative).\n\n#Hiroshima #Miyajima #JapanFood #JapanTravel #JapanWinter"
+}
