@@ -2918,5 +2918,58 @@
   "posted": true,
   "pin_id": "724516658861477312",
   "posted_at": "2026-12-24 09:3x"
+ },
+ {
+  "id": "car-winter-clothes",
+  "type": "carousel",
+  "priority": "shopping",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_car_winterclothes",
+  "title": "Designer winter clothes cheaper in Japan: Kenzo, Balmain, Balenciaga, Maison Kitsuné",
+  "description": "Need a warm jacket for your Japan trip? A Kenzo varsity jacket is about $1,553 in Japan vs $1,815 in the US, and a Maison Kitsuné long sleeve tee costs 59% less. Swipe for 6 pieces and 4 tips before you pay. #JapanShopping #TokyoShopping #DesignerFashion",
+  "alt_text": "Five slides over Shinsaibashi, Ginza and Midosuji street photos: US vs Japan prices for Kenzo, Balmain and Needles jackets, a Balmain sweater, a Maison Kitsuné tee and Balenciaga boots; 4 tax-free tips; and the free list of 50 things cheaper in Japan.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/winter-clothes/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/winter-clothes/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/winter-clothes/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/winter-clothes/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/winter-clothes/5.jpg?v=1"
+  ],
+  "note": "24 Dec 19:17 run; new gen.py set (numbers from free_guide_50)"
+ },
+ {
+  "id": "car-ginza-food-halls",
+  "type": "carousel",
+  "priority": "shopping",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/ginza-food-halls-mitsukoshi-matsuya-ginza-six",
+  "title": "Ginza food halls in Tokyo: Mitsukoshi, Matsuya or GINZA SIX basement?",
+  "description": "Hunting for sweets to take home from Tokyo? Ginza has three department-store food basements right on the station. Mitsukoshi has the most to buy, Matsuya is straight up from Exit A12, and GINZA SIX has 48 café seats from 8:00. #TokyoFood #GinzaTokyo #JapanShopping",
+  "alt_text": "Three slides: the bright sweets aisle of the GINZA SIX B2 food floor, titled Ginza food halls: which basement?; the bronze lion at Ginza Mitsukoshi's entrance; the Matsuya Ginza building on Chuo-dori.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/ginza-food-halls/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/ginza-food-halls/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/ginza-food-halls/3.jpg?v=1"
+  ],
+  "note": "24 Dec 19:17 run; photos from the guide (Commons); roof garden photo skipped (429)"
+ },
+ {
+  "id": "car-otaru-winter",
+  "type": "carousel",
+  "board": "hokkaido-and-sapporo-travel",
+  "board_id": "724516727494082133",
+  "link": "https://japanbystation.com/otaru-winter-things-to-book",
+  "title": "Otaru in winter: what to book, from the Tenguyama night view to penguins in the snow",
+  "description": "In Otaru it gets dark by about four, and that's when it looks its best. Ride the ropeway up Tenguyama as the harbour lights come on, watch penguins walk on the snow, then take a 40-minute boat along the lamplit canal. #Otaru #HokkaidoWinter #JapanTravel",
+  "alt_text": "Four slides: a Tenguyama Ropeway car over the snowy ski slope at dusk, titled Otaru in winter: what to book; the snowy Tenguyama slopes above Otaru; the Otaru Aquarium entrance; a small canal cruise boat between snowy banks and old warehouses.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/otaru-winter/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/otaru-winter/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/otaru-winter/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/otaru-winter/4.jpg?v=1"
+  ],
+  "note": "24 Dec 19:17 run; photos from the guide (Commons)"
  }
 ]

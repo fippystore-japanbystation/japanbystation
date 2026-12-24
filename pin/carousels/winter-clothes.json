@@ -1,0 +1,23 @@
+{
+ "id": "winter-clothes",
+ "slides": [
+  {"t": "cover", "photo": "snight", "sticker": "WINTER CLOTHES",
+   "h": "Designer winter clothes cost <span class=red>less</span> in Japan",
+   "sub": "Six jackets, knits and boots, $196 to $294 less than in the US."},
+  {"t": "items", "photo": "ginza", "h": "Jackets",
+   "items": [["Kenzo", "Varsity", "Working Bee varsity jacket"],
+             ["Balmain", "Anthem Jacket", "Belted gabardine jacket"],
+             ["Needles", "Track Jacket", "Poly Smooth track jacket"]]},
+  {"t": "items", "photo": "sday", "h": "Knits, tops & boots",
+   "items": [["Balmain", "Sweater", "Draped silk-knit sweater"],
+             ["Maison Kitsuné", "Faded Black", "x Kuro long sleeve tee"],
+             ["Balenciaga", "Alaska", "Alaska fur high boot"]]},
+  {"t": "tips", "photo": "mido", "h": "Before you <span class=red>pay</span>",
+   "tips": ["Bring your passport. Shops need it for tax-free.",
+            "Japan prices here are before the tax refund.",
+            "Keep tax-free buys in your hand bag until the airport kiosk.",
+            "Show the staff a photo or the model code."]},
+  {"t": "cta", "photo": "ginzal", "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."}
+ ]
+}
