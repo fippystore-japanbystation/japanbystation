@@ -2664,3 +2664,27 @@ Note: a second site / brand in Travelpayouts is a new "project" (Ling adds it; l
 
 ## ITALY ON HOLD FOR 1–2 WEEKS (Ling 24 Dec 16:58: "稍微检查就好。我现在不会开，应该是多1-2个星期。我们要看一下现在改变了过后 click 如何")
 No Italy build, no Italy tasks, no domain or accounts now. Done: the light Travelpayouts check above. Decision point: about 8 Jan, with Japan's clicks-a-day after the changes of 23–24 Dec (DM → Discover, booking boxes, must-book Reels, new-city pages). The main chat brings the numbers and the short Italy checklist then. Producers: Japan only.
+
+## MUST-BOOK + NEW-CITY GUIDES LOG (sprint task trig_01M7enbPXkE346iCNQ5tfQ31; newest run last)
+- RUN 1 · 24 Dec 2026, 17:02–18:20 MYT · 5 new guide pages (not 6: the USJ Express Pass page was dropped, see below). Facts read this run from official pages by 6 research passes; sources + dates in each page's `sources` and in brain/facts.md "Added 24 Dec 2026 (guides sprint…)".
+  MUST-BOOK (2):
+  · tokyo-disneyland-or-disneysea-which-park-which-ticket · DISNEY · booking card after the ticket table + soft end line → /go/klook/tokyo-disneyland (DM line via DMBOOK, alias row klook/tokyo-disneyland-or-disneysea-which-park made by build.py)
+  · kaiyukan-tickets-best-time-to-visit · WHALESHARK (AQUARIUM is already an alias of the Otaru Aquarium guide) · card after the price table + end line → /go/klook/kaiyukan (DMBOOK alias row klook/kaiyukan-tickets-best-time-to-visit)
+  NEW-CITY, KYOTO (3):
+  · kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there · KYOTOFIRST · the Kyoto STARTER (days, from Tokyo / Osaka / KIX, where to stay, getting around, first sights) · card after the Tokyo fare table + end line → /go/klook/tokyo-to-kyoto-osaka-shinkansen
+  · sagano-romantic-train-tickets-arashiyama · TOROKKO · NEEDS A TRACKED LINK (no affiliate link on the page)
+  · kyoto-kimono-rental-where-to-rent-what-it-costs · KIMONO · NEEDS A TRACKED LINK (klook/kimono-osaka is an Osaka shop, so it was not used)
+  NEEDS A TRACKED LINK (main chat; URLs found by web search, not opened as affiliate links):
+  · Sagano Romantic Train ticket → https://www.klook.com/activity/17066-sagano-romantic-train-ticket-kyoto/ (listing still describes the 2026 train; seats auto-assigned) → then a card on sagano-romantic-train-tickets-arashiyama after "What it costs" + DMBOOK for TOROKKO
+  · Kyoto kimono rental → Yumeyakata https://www.klook.com/activity/1079-one-day-kimono-rental-kyoto/ · Wargo Kyoto https://www.klook.com/activity/97043-kimono-rental-provided-kyoto-wargo-gion-shijo-store/ · VASARA Kyoto https://www.klook.com/activity/21903-vasara-kimono-rental-kyoto/ → card on the kimono page after the shop table + DMBOOK for KIMONO
+  NOT WRITTEN: "Which USJ Express Pass should you buy" — usj.co.jp Express Pass, price-calendar and FAQ pages returned no body text from the cloud and the ticket store sits behind a queue page, so no official price or line-up could be read; only blogs and the Klook listing had numbers. A later run may write it only if the official pages can be read (tracked link klook/usj-express-pass is waiting).
+  FOR THE MAIN CHAT / OTHER PRODUCERS:
+  · Kyoto has no entry in build.py HUBSTART; the new starter kyoto-first-trip-… is the natural one for the KYOTO city keyword (today KYOTO = kyoto-where-to-stay-first-trip's own keyword). Not changed here (DM behaviour).
+  · WRONG FACT ON AN OLDER PAGE: kaiyukan-dinner-after-the-aquarium ("One more thing: keep your Kaiyukan ticket" + plan B "eat first, come back") assumes re-entry; Kaiyukan ended re-entry on 15 June 2026 (kaiyukan.com rules page + notice of 30 May 2026). The guides producer should correct that page; this sprint task does not edit existing guides.
+  · Sagano train: the old 5-car train with open car "The Rich" retires 29 Dec 2026; new 4-car train + ¥620 seat fee from 1 Mar 2027 (adult seated ¥1,500). Reels / Discover text that says "¥880" or "car 5 The Rich" is out of date from March. Re-check the page on 1 Feb 2027 (seat map, river side).
+  · Tokyo Disney: the free Priority Pass ended 31 Aug 2026 and Fantasy Springs no longer needs a pass; Reels should not repeat the old advice.
+  · Photos: new pages reuse licensed Commons / Pexels photos already on our guides (credits kept). upload.wikimedia.org did not load inside the cloud browser during the check, as on earlier runs; the same files display on the live site.
+  · Not done by this task (sprint scope): FB posts, exit cards, stations.json for the new pages.
+  PER-CITY COUNT OF SPRINT PAGES: Kyoto 3 (starter + 2 must-book) · Tokyo must-book 1 · Osaka must-book 1 · Fukuoka 0 · Okinawa 0 · Nagoya 0 · Hiroshima 0 · Kanazawa 0 · Nara 0 · Kobe 0.
+  NEXT RUN SHOULD WRITE: MUST-BOOK (3): Narita or Haneda limousine bus vs train as a door-to-hotel decision (klook/narita-limousine-bus, klook/haneda-limousine-bus; do not repeat tokyo-airport-which-train), Harukas 300 vs Umeda Sky vs Sakishima (klook/sakishima-observatory; Harukas needs a link), Have Fun in Kansai Pass worth it (klook/kansai-fun-pass) or Tokyo observation decks three-way (klook/tokyo-skytree, klook/roppongi-hills-view). KYOTO (3 more, to reach 6): Kyoto tea ceremony (which kind, how long, etiquette), Hozugawa river boat (season, winter boats, booking; hozugawakudari.jp), Kyoto Imperial Palace + Katsura / Shugakuin villas (free, how to book with the Imperial Household Agency) or Kyoto Railway Museum / Kyoto Aquarium for families. Then Fukuoka: starter "first trip: how many days + how to get there", Dazaifu, teamLab Forest, Fukuoka Tower, Yufuin / Beppu day tour, Nanzoin.
+

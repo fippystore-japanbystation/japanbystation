@@ -1795,6 +1795,9 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "tokyo-disneyland-or-disneysea-which-park-which-ticket.html":("Tokyo Disney park tickets","https://klook.tpx.lu/2FawIgGJ"),   # 24 Dec guides sprint: DISNEY = links.csv klook/tokyo-disneyland
+ "kaiyukan-tickets-best-time-to-visit.html":("Kaiyukan tickets","https://klook.tpx.lu/oftdoOnC"),   # 24 Dec guides sprint: WHALESHARK = klook/kaiyukan
+ "kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there.html":("your Shinkansen tickets","https://klook.tpx.lu/ytdg4nXP"),   # 24 Dec guides sprint: KYOTOFIRST = klook/tokyo-to-kyoto-osaka-shinkansen
  "tokyo-night-walks.html":("the Tokyo Subway Ticket","https://klook.tpx.lu/rGXFlBSM"),   # 22 Dec self-review #14 NIGHTWALKS (Tokyo packed-vs-worth-it Reel), same link as SUICA
  "sapporo-winter-evenings-to-book.html":("the Mt. Moiwa ropeway ticket","https://klook.tpx.lu/krokaDnF"),   # 22 Dec BK07 SAPPORONIGHT
  "otaru-winter-things-to-book.html":("the Tenguyama ropeway ticket","https://klook.tpx.lu/t7Dd4mTy"),   # 24 Dec BK09 OTARUWINTER = Klook 50815

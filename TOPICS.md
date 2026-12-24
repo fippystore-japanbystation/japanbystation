@@ -179,6 +179,11 @@ FROM-BASE lines (B01…, Ling 25 Nov): free half-day / extra-day pages framed fr
 - [x] SEO · Kyoto · gion-kyoto-rules-where-to-walk · GION (+HANAMIKOJI) · page ✓ (14 Dec: private lanes ¥10,000 signs since Apr 2024, Hanamikoji open; Southern Gionmachi manner message; Gion Corner winter Tue–Fri 1 Dec–11 Mar 18:00/19:00 ¥5,500, maiko photo after, closed 26 Dec–4 Jan; Kennin-ji ¥800; Kagizen 4★+ (Okaru 3.8, Yorozuya 3.9 out); one more = Yasaka Shrine 24 h; 5 CC photos) · was: the photo rules and fines in the private lanes, best time to walk, Hanamikoji/Shirakawa route, where to eat · own line (no Gion page; "gion kyoto rules" / "gion at night" search)
 
 ## DONE (guide slug · keyword · Reel?)  ← add every new item here
+- tokyo-disneyland-or-disneysea-which-park-which-ticket · DISNEY · (24 Dec 17:02 guides sprint, must-book, new) · Reel: none yet
+- kaiyukan-tickets-best-time-to-visit · WHALESHARK · (24 Dec 17:02 guides sprint, must-book, new) · Reel: none yet
+- kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there · KYOTOFIRST · (24 Dec 17:02 guides sprint, Kyoto starter, new) · Reel: none yet
+- sagano-romantic-train-tickets-arashiyama · TOROKKO · (24 Dec 17:02 guides sprint, Kyoto must-book, new; re-check 1 Feb 2027 for the new train's seat map) · Reel: none yet
+- kyoto-kimono-rental-where-to-rent-what-it-costs · KIMONO · (24 Dec 17:02 guides sprint, Kyoto must-book, new) · Reel: none yet
 - otaru-winter-things-to-book · OTARUWINTER · (24 Dec 09:41 run, BK09, new) · Reel: none yet
 - ueno-station-coin-lockers · UENOLOCKER · UPDATE 23 Dec 2026 (deepened)
 - tokyo-snow-day-trips-to-book · SNOWTOKYO · (23 Dec 09:41 run, BK08, new) · Reel: none yet
