@@ -116,13 +116,13 @@ GN = "gion-kyoto-rules-where-to-walk"
 add("gion", "Gion and Hanamikoji", "town", "Gion", GN,
     "An evening walk on Gion's public streets to Yasaka Shrine, which never closes; know the lane rules.",
     "Gion is open: Hanamikoji-dori is a public street you can walk any time. Since April 2024 the private side lanes south of Shijo are signed 'no through passage' with a ¥10,000 fine warning, and residents ask you not to follow, block or photograph maiko. Start at Kennin-ji before it closes, have kuzukiri at Kagizen Yoshifusa, then walk up Hanamikoji to Yasaka Shrine.",
-    "2 hours", ["night", "walk", "free", "history", "local"], al=["Gion", "Hanamikoji", "Hanamikoji-dori", "Yasaka Shrine", "Kennin-ji"],
+    "2 hours", ["night", "walk", "free", "history", "local"], al=["Gion", "Hanamikoji", "Hanamikoji-dori", "Yasaka Shrine", "Kennin-ji", "geisha", "geiko", "maiko"],
     hl=["Public streets open; private lanes ¥10,000 fine warning", "Kennin-ji 10:00–17:00 (last entry 16:30), ¥800", "Yasaka Shrine open 24 hours", "Bus 206 to Gion; Keihan Gion-Shijo about 5 min"],
     av=A(hours="Streets open at all hours", price="Free", status="verified", checked="2026-12-14", src=GN), q="花見小路")
 add("gion-corner", "Gion Corner", "experience", "Gion", GN,
     "Seven traditional arts, maiko dance included, in about 50 minutes; photo with a maiko in winter.",
     "Kyomai dance by maiko, the tea ceremony, ikebana, koto, bugaku court dance and kyogen comedy, packed into about 50 minutes at the Gion Kobu Kaburenjo's annex theatre. In the winter programme you can take a photo with a maiko after the show: the right way to get the picture the street rules ask you not to take.",
-    "50 min", ["culture", "night", "rainy", "indoor", "kids"], al=["Gion Corner", "Gion Kobu Kaburenjo"],
+    "50 min", ["culture", "night", "rainy", "indoor", "kids"], al=["Gion Corner", "Gion Kobu Kaburenjo", "maiko", "geisha", "maiko dance"],
     hl=["Shows 18:00 and 19:00", "1 Dec – 11 Mar: Tue–Fri only, not holidays", "Adults ¥5,500 · 16–22 ¥3,850 · 7–15 ¥3,300", "Closed 26 Dec – 4 Jan and 11, 23 Feb"],
     av=A(closed=[["2026-12-26", "2027-01-04"], ["2027-02-11", "2027-02-11"], ["2027-02-23", "2027-02-23"]], weekly=[[0, "2026-12-01", "2027-03-11"], [1, "2026-12-01", "2027-03-11"], [6, "2026-12-01", "2027-03-11"]],
          hours="Shows 18:00 and 19:00", price="Adults ¥5,500", status="verified", checked="2026-12-14", src=GN), q="ギオンコーナー")

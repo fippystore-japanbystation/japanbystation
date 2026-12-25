@@ -398,7 +398,9 @@ function availBlock(p) {
   if (a.price) rows.push(["Price", esc(a.price)]);
   if (a.open) rows.push([a.kind === "event" ? "Dates" : "Season", a.open.map(o => fmtRange(day0(o[0]), day0(o[1]))).join(", ") + (a.kind !== "event" && a.outside === "closed" ? " · closed outside" : "")]);
   if ((a.closed || []).length) if (a.closed.some(c => c[2] !== "likely")) rows.push(["Closed", a.closed.filter(c => c[2] !== "likely").map(c => (c[1] ? fmtRange(day0(c[0]), day0(c[1])) : "from " + fmtD(day0(c[0])))).join(" · ")]);
-  if ((a.weekly || []).length) rows.push(["Weekly", a.weekly.map(w => "Closed " + WD[w[0]] + (w[1] ? " (" + fmtRange(day0(w[1]), day0(w[2])) + ")" : "")).join(", ")]);
+  if ((a.weekly || []).length) { const wk = a.weekly, plain = wk.every(w => !w[1]), opn = [1, 2, 3, 4, 5, 6, 0].filter(d => !wk.some(w => w[0] === d));   /* audit 25 Dec: 4+ closed weekdays read as the open days ("Fridays and Saturdays only"), not five "Closed …" */
+    if (plain && wk.length >= 4 && opn.length) rows.push(["Open", opn.map(d => WD[d]).join(opn.length === 2 ? " and " : ", ") + " only"]);
+    else rows.push(["Weekly", wk.map(w => "Closed " + WD[w[0]] + (w[1] ? " (" + fmtRange(day0(w[1]), day0(w[2])) + ")" : "")).join(", ")]) }
   if (a.reserve) rows.push([a.reserve === "required" ? "Booking needed" : "Book ahead", esc(a.rnote || (a.reserve === "required" ? "You need a booking to go." : "Booking ahead is a good idea."))]);
   else if (a.rnote) rows.push(["Booking", esc(a.rnote)]);
   (a.events || []).forEach(e => rows.push([esc(e.name), (e.approx ? "About " : "") + fmtRange(day0(e.d[0]), day0(e.d[1])) + (e.note ? " · " + esc(e.note) : "")]));
@@ -438,7 +440,7 @@ function shopCard(p) {
   return `<section class="shopcard"><div class="th">Shopping while you're in Japan?</div><p>See what's really cheaper here, and what isn't, before you buy. Free guide, no email.</p><a class="bk" href="${LIVE}shopping-guide/?from=discover" onclick="ev('shop_entry',{from:'discover',place:'${p.id}'})"><b>Open the free shopping guide</b><span>${SV(IC.arrow, 13)}</span></a></section>`;
 }
 // a strip after every 8th card in long lists (Ling 22:04/22:14)
-const withStrips = (arr, key) => arr.map((h, i) => h + ((i + 1) % 8 === 0 && i < arr.length - 1 ? shopBanner({ id: key + i }, "list") : "")).join("");
+const withStrips = (arr, key) => arr.map((h, i) => h + ((i + 1) % (window.innerWidth >= 700 ? 12 : 8) === 0 && i < arr.length - 1 ? shopBanner({ id: key + i }, "list") : "")).join("");
 // Ling 23 Dec 21:58 + 22:04/22:08/22:10: Klook box AND hotel box together (either may be missing), then a slim
 // shopping-guide strip on EVERY place page (5 strips rotated by place id, never the same one twice in a row), then the full guide.
 const SGS = [["s1", "Not everything is <b>cheaper in Japan</b>", "Free guide"], ["s2", "We did <b>the research</b>. You just shop.", "Free guide"], ["s3", "<b>Free</b> Japan shopping guide. No email.", "Download"], ["s4", "What's <b>really worth buying</b> in Japan?", "Free guide"], ["s5", "We shortlisted what's <b>worth buying</b> in Japan", "Free guide"]];
@@ -483,6 +485,9 @@ function nearbyBlock(p, R) {
     .map(x => [x, km(p.ll, x.ll)]).filter(x => x[1] <= 15).sort((a, b) => a[1] - b[1]);
   const seen = new Set(); const pick = [];
   for (const [x, d] of list) { const k = (x.xt || x.n).toLowerCase(); if (seen.has(k) || (d < 0.03 && x.n === p.n)) continue; seen.add(k); pick.push([x, d]); if (pick.length >= 4) break }
+  const okA = x => x.id !== p.id && !x.rest && notPast(x) && !["food", "stay", "station"].includes(x.ty) && x.kind !== "station" && x.kind !== "stay" && x.kind !== "foodgroup" && x.region === p.region && x.area === p.area;
+  if (!pick.length && !p.ll) D.places.filter(okA).sort((a, b) => (b.img ? 1 : 0) - (a.img ? 1 : 0) || (b.nment || 0) - (a.nment || 0)).forEach(x => { const k = (x.xt || x.n).toLowerCase(); if (pick.length < 4 && !seen.has(k)) { seen.add(k); pick.push([x, null]) } });   /* audit 25 Dec (S108): no map pin -> places of the SAME area first, never another town's */
+  const sameArea = !p.ll && pick.length > 0;
   if (!pick.length) D.places.filter(x => x.id !== p.id && x.img && notPast(x) && !["food", "stay", "station"].includes(x.ty) && x.kind !== "station" && x.region === p.region && x.tags.filter(t => p.tags.includes(t)).length >= 2).slice(0, 4).forEach(x => pick.push([x, null]));
   const okN = x => x.id !== p.id && x.img && !x.rest && notPast(x) && !["food", "stay", "station"].includes(x.ty) && x.kind !== "station" && x.kind !== "stay" && x.kind !== "foodgroup" && x.region === p.region;
   /* Phase 1: places without a pin still end with ONE block: same area first, then the region's best-known places (heading says "You might also like", S13) */
@@ -490,7 +495,7 @@ function nearbyBlock(p, R) {
   if (!pick.length) return "";
   const near = !!(p.ll && pick[0][1] !== null && pick[0][1] <= 3);   /* audit 24 Dec: "Nearby" only when the closest one is within 3 km */
   const food = p.ll ? D.places.filter(x => x.id !== p.id && x.n !== p.n && x.ty === "food" && x.ll && km(p.ll, x.ll) <= 1.5).slice(0, 4) : [];
-  return `<section class="sec nearby"><div class="sh2"><h2>${near ? "Nearby, if you have time for one more" : "You might also like"}</h2><p class="sub">${near ? "Closest to here first, with how long each visit takes." : "More places in " + esc((REGIONS[p.region] || RC).name) + " from our guides."}</p></div>${row(pick.map(([x, d]) => card(x, null, false, R, d)).join(""))}${food.length ? `<p class="nbfood"><a href="#/map?p=${p.id}&ty=food">Food nearby:</a> ${food.map(x => esc(x.n)).join(" · ")}</p>` : ""}</section>`;
+  return `<section class="sec nearby"><div class="sh2"><h2>${near ? "Nearby, if you have time for one more" : "You might also like"}</h2><p class="sub">${near ? "Closest to here first, with how long each visit takes." : "More places in " + esc(sameArea ? p.area : (REGIONS[p.region] || RC).name) + " from our guides."}</p></div>${row(pick.map(([x, d]) => card(x, null, false, R, d)).join(""))}${food.length ? `<p class="nbfood"><a href="#/map?p=${p.id}&ty=food">Food nearby:</a> ${food.map(x => esc(x.n)).join(" · ")}</p>` : ""}</section>`;
 }
 /* Phase 1: a place without written key points shows the checked facts we hold (hours, price, way there, when), never new text */
 function keyPts(p) {
@@ -567,6 +572,10 @@ function deepLoad(p) {
     const ph = r.ph || [];
     const fig = x => x ? `<figure class="dph"><img src="${esc(x.u)}" alt="${esc(x.a || p.n)}" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>${esc(x.c || "")}</figcaption></figure>` : "";
     const sum = (r.sum || []).length ? `<h2 class="dh">About ${esc(p.n)}</h2><div class="dbody dsum"><p>${esc(r.sum[0])}</p>${fig(ph[0])}${r.sum.slice(1).map(t => `<p>${esc(t)}</p>`).join("")}</div>` : fig(ph[0]);
+    if ((r.sum || []).length >= 2) { const le = document.querySelector(".pmain > p.lead"), t = le && le.textContent;   /* audit 25 Dec (S86): a 500+ character intro that "About" repeats right below shows its opening sentences only */
+      if (t && t.length > 420) { const ss = t.match(/[^.!?]+[.!?]+(?:\s+|$)/g) || []; let out = "", hold = "";
+        for (const x of ss) { hold += x; if (/\b(?:Mt|St|Dr|No|Mr|Mrs|approx|vs|e\.g|i\.e|[A-Z])\.\s*$/.test(hold) || /\d\.\s*$/.test(hold) && /^\d/.test(t.slice((out + hold).length))) continue; if (out && (out + hold).length > 300) break; out += hold; hold = ""; if (out.length > 180) break }
+        if (out.trim().length >= 60 && out.length < t.length - 40) le.textContent = out.trim() } }
     const bk = "";
     const fix = h => h.replace(/<table/g, '<div class="tw"><table').replace(/<\/table>/g, "</table></div>");
     const A = r.about ? splitGuide(r.about.html) : { like: [], price: [], get: [], when: [], know: [] };
@@ -1399,6 +1408,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=43").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p }); D.fromt = D.fromt || {};
+fetch("data.json?v=44").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
