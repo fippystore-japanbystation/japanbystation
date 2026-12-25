@@ -308,7 +308,9 @@ const MAP = {
 "klook/tokyo-bay-yakatabune-dinner-cruise-is-it": "https://klook.tpx.lu/0se9TE2d",
 "klook/kobe-animal-kingdom-tickets-how-to-get": "https://klook.tpx.lu/zWPySW9x",
 "klook/kobe-port-tower-tickets-is-it-worth": "https://klook.tpx.lu/p8hk2Xsh",
-"klook/osaka-river-cruises-which-one-tombori": "https://klook.tpx.lu/5HaFwUOW"
+"klook/osaka-river-cruises-which-one-tombori": "https://klook.tpx.lu/5HaFwUOW",
+"klook/hiroshima-first-trip-how-many-days-where": "https://klook.tpx.lu/CS8pOCzP",
+"klook/tokyo-to-mt-fuji-highway-bus-how-to-book": "https://klook.tpx.lu/bpTOFV6x"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
