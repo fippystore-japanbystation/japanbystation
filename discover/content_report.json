@@ -77,11 +77,28 @@
   "Seasonal events": 0,
   "Sights & attractions": 7,
   "Stations & transport": 2,
-  "Towns & neighbourhoods": 2,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 18,
+  "Towns & neighbourhoods": 4,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 20,
   "  · with photo": 8,
   "  · with Our Take": 0,
-  "  · on map (exact pin)": 17,
-  "  · needs verification": 2
+  "  · on map (exact pin)": 19,
+  "  · needs verification": 3
+ },
+ "okinawa": {
+  "Experiences": 3,
+  "Food experiences": 1,
+  "Hotels & stays": 0,
+  "Nature": 0,
+  "Onsen & ryokan": 0,
+  "Ordinary restaurants": 0,
+  "Seasonal events": 0,
+  "Sights & attractions": 3,
+  "Stations & transport": 2,
+  "Towns & neighbourhoods": 0,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 7,
+  "  · with photo": 5,
+  "  · with Our Take": 0,
+  "  · on map (exact pin)": 7,
+  "  · needs verification": 0
  }
 }
