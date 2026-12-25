@@ -1,0 +1,11 @@
+{
+ "slug": "shinjuku-station-soba-at-620-ramen-all-night",
+ "spec": "reel/specs/shinjuku-station-soba-at-620-ramen-all-night.json",
+ "video": "reel/out/shinjuku-station-soba-at-620-ramen-all-night.mp4",
+ "why_in_set": "v3 run 26 Dec ~11:50 MYT: daily food list (2 places with real names), payoff1s, first Reel for food-near-shinjuku-station (SLURP)",
+ "judge": {
+  "J1 visuals match each sentence (broth poured into ramen, West Exit Yodobashi signs, Omoide Yokocho lane, tempura soba, Shinjuku night, BERG counter, Kabukicho gate, Golden Gai sign, Nagi entrance + Nagi ramen)": {"pass": true, "why": "Nagi photos are real Nagi Golden Gai (Vellut); the soba photo is a Tokyo stand-up soba (not labelled as Kameya on screen); udon line over a generic noodle bowl"},
+  "J2 facts from our guide food-near-shinjuku-station (checked 26-30 Nov 2026, page live)": {"pass": true, "why": "Kameya 6:20 Mon-Sat, ~¥600, 8 seats, cash, Sun closed; BERG 7:00 daily; Nagi 24 h ~¥1,000, 6 min East Exit; Tsurutontan to 8:00 Mon-Sat"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "close Omoide Yokocho photos with faces were dropped; only distant/blurred figures"}
+ }
+}

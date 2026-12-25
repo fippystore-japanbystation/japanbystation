@@ -96,6 +96,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 25 Dec 19:10 MYT: pexels 30880166 (tokyo-dinner-cruise-worth-13200-yen, a, payoff1s, must-book)
 - 26 Dec 00:20 MYT: pexels 37014907 (tokyo-rainy-day-2-plans-under-a-roof, a, viral shopping rainy-day)
 - 26 Dec 05:00 MYT: pexels 31065547 (tokyo-8am-arrival-drop-your-bags-first, a, viral, direct a-or-b)
+- 26 Dec 12:20 MYT: pexels 28316820 (shinjuku-station-soba-at-620-ramen-all-night, b, payoff1s, food list)
 - 26 Dec 01:20 MYT: commons Kenrokuen in winter 01 → pexels 31150391 (kanazawa-winter-skip-these-3-go-here, f vs-skip)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 

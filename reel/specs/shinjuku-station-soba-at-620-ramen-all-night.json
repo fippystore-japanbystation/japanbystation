@@ -1,0 +1,189 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "shinjuku-station-soba-at-620-ramen-all-night",
+ "format": "food",
+ "keyword": "SLURP",
+ "guide": "food-near-shinjuku-station",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo food",
+ "angle": "day-and-place",
+ "test": "payoff1s",
+ "opening_type": "b-number",
+ "ending_kind": "city",
+ "hook_type": "Station + two times (early / all night) food list with real names (MIX 23 Dec 21:00: food '2-3 places' list a day)",
+ "opening_clip": "pexels:28316820 broth poured into a ramen bowl at a red counter (moving, slow-mo) → pexels 33400919 ramen bowl with egg by ~1.5 s",
+ "emph": [
+  "6:20",
+  "¥600",
+  "7",
+  "24",
+  "¥1,000",
+  "8"
+ ],
+ "pronounce": [
+  "Kameya",
+  "Omoide",
+  "Yokocho",
+  "Nagi",
+  "Tsurutontan",
+  "Shinjuku"
+ ],
+ "promise": "Food list from our guide food-near-shinjuku-station (facts checked 26-30 Nov 2026 on Tabelog + shops' pages, page live): Kameya, West Exit 2 min, 8-seat soba counter in Omoide Yokocho, ten-tama soba (tempura + raw egg) ~¥600, 06:20-23:00 Mon-Sat, closed Sundays, cash only; BERG East Exit, 15 s from the gate (Lumine Est B1) 07:00-23:00 every day; Sugoi Niboshi Ramen Nagi, Golden Gai, 6 min from East Exit, dried-sardine broth ~¥1,000, 24 h, up a steep staircase; Tsurutontan udon 11:00-08:00 next morning Mon-Sat. DM SLURP = all 30 places by meal and exit.",
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Shinjuku: soba at 6:20,",
+   "ramen all night"
+  ],
+  "short": "Hungry at Shinjuku?|6:20 am to all night"
+ },
+ "cover": {
+  "title": "Hungry at Shinjuku?|[Soba at 6:20 a.m.]",
+  "category": "TOKYO FOOD",
+  "color": "sun",
+  "clip": "sj_28316820.mp4",
+  "t": 2.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sj_28316820.mp4",
+     0.0
+    ],
+    [
+     "sj_33400919.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Shinjuku: soba at six twenty, ramen all night.",
+     "Shinjuku: soba at 6:20, ramen all night."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sj_39944114.mp4",
+     0.3
+    ],
+    [
+     "sj_y3.jpg"
+    ],
+    [
+     "sj_soba.jpg"
+    ],
+    [
+     "sj_32287884.mp4",
+     0.3
+    ],
+    [
+     "sj_b1.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: breakfast at Kameya, two minutes from the West Exit.",
+     "One: breakfast at Kameya, two minutes from the West Exit."
+    ],
+    [
+     "An eight-seat soba counter in the old Omoide Yokocho lanes.",
+     "An eight-seat soba counter in the old Omoide Yokocho lanes."
+    ],
+    [
+     "Hot soba with tempura and egg, about six hundred yen, from six twenty.",
+     "Hot soba with tempura and egg, about ¥600, from 6:20."
+    ],
+    [
+     "Cash only, and shut on Sundays. Then BERG, inside the station, opens at seven.",
+     "Cash only, and shut on Sundays. Then BERG, inside the station, opens at 7."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Early: Kameya soba",
+    "small": "West Exit · from 6:20 · ~¥600 · cash"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sj_30488069.mp4",
+     0.3
+    ],
+    [
+     "sj_g1.jpg"
+    ],
+    [
+     "sj_n1.jpg"
+    ],
+    [
+     "sj_n2.jpg"
+    ],
+    [
+     "sj_9789860.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: late, Nagi in Golden Gai, six minutes from the East Exit.",
+     "Two: late, Nagi in Golden Gai, six minutes from the East Exit."
+    ],
+    [
+     "Ramen in a strong dried-sardine broth, about a thousand yen.",
+     "Ramen in a strong dried-sardine broth, about ¥1,000."
+    ],
+    [
+     "Open twenty-four hours, up a steep staircase.",
+     "Open 24 hours, up a steep staircase."
+    ],
+    [
+     "Want udon instead? Tsurutontan serves until eight a.m., Monday to Saturday.",
+     "Want udon instead? Tsurutontan serves until 8 a.m., Monday to Saturday."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Late: Nagi ramen, 24 hours",
+    "small": "Golden Gai · East Exit 6 min · ~¥1,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sj_32284504.mp4",
+     0.5
+    ],
+    [
+     "sj_g2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for all thirty Shinjuku places, by exit.",
+     "Comment DM for all 30 Shinjuku places, by exit."
+    ]
+   ]
+  }
+ ],
+ "caption": "Hungry at Shinjuku Station? Soba at 6:20, ramen all night 🍜🌙\nEarly and late, near the station\nTokyo food\n\n1️⃣ Early: Kameya soba\nTwo minutes from the West Exit, an eight-seat soba counter in the Omoide Yokocho lanes. Order ten-tama soba (tempura and a raw egg on hot noodles), about ¥600. 6:20–23:00, Monday to Saturday. Closed Sundays, cash only. On a Sunday morning: BERG, 15 seconds from the East Exit gate (Lumine Est B1), opens at 7:00 every day.\n\n2️⃣ Late: Ramen Nagi, Golden Gai\nSix minutes from the East Exit: ramen in an intense dried-sardine broth, about ¥1,000, open 24 hours, up a steep staircase. Prefer udon? Tsurutontan serves huge bowls until 8:00 the next morning, Monday to Saturday.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 30 Shinjuku places, by exit.\n\n🎥 Video clips: Pexels. Photos via Wikimedia Commons: MaedaAkihiko (CC BY-SA 4.0), Guilhem Vellut, Dick Thomas Johnson, shibainu (CC BY 2.0), Alexkom000 (CC BY 4.0), udono (CC BY-SA 2.0).\n\n#Tokyo #TokyoFood #Shinjuku #JapanTravel #JapanFood"
+}
