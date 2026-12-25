@@ -70,8 +70,8 @@ add("kaiyukan", "Kaiyukan aquarium", "family", "Bay Area", K,
     "Osaka's big aquarium by the bay; open to 20:00, with 'night Kaiyukan' lighting from 17:00.",
     "Kaiyukan closes at 20:00 and so does the food court next door, so plan dinner: leave by about 19:30 and walk past the Ferris wheel to CHIKKO YOKOCHO by Osakako Station, or eat first and visit at night. Indoors, so it's the rainy-day pick.",
     "2–3 hours", ["kids", "animals", "rainy", "indoor", "night"], al=["Kaiyukan", "Osaka Aquarium", "Tempozan"], tt="About 23 min from Namba",
-    hl=["Closes 20:00 (20:30 on 29–31 Dec)", "Night lighting 17:00–20:00, last entry 19:00", "Closed 13–14 January 2027", "Dinner after: CHIKKO YOKOCHO, 2 min from Osakako Station, Tue–Sat to 23:00"],
-    av=A(closed=[["2027-01-13", "2027-01-14"]], hours="Closes 20:00 (20:30 on 29–31 Dec)", status="partial", checked="2026-12-09", src=K, note="Opening time and prices aren't in our guide yet."), q="海遊館")
+    hl=["Closes 20:00 (20:30 on 26–31 Dec)", "Night lighting 17:00–20:00, last entry 19:00", "Closed 13–14 January 2027", "Dinner after: CHIKKO YOKOCHO, 2 min from Osakako Station, Tue–Sat to 23:00"],
+    av=A(closed=[["2027-01-13", "2027-01-14"]], hours="Closes 20:00 (20:30 on 26–31 Dec)", status="partial", checked="2026-12-09", src=K, note="Opening time and prices aren't in our guide yet."), q="海遊館")
 add("chikko-yokocho", "CHIKKO YOKOCHO", "food", "Bay Area", K,
     "A food alley 2 minutes from Osakako Station: dinner after Kaiyukan, open to 23:00 Tue–Sat.",
     "When Kaiyukan and the Tempozan food court close at 20:00, walk 5 minutes past the Ferris wheel to this small food alley by Osakako Station.",

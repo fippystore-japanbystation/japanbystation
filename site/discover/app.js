@@ -41,7 +41,7 @@ const ORG = () => { const st = trip().st; return st && START[st] ? st : RC.hub }
 const isDay = p => p.t && p.t >= 40 && !(RC.cityAreas || []).includes(p.area);
 const isDayTrip = p => p.tags.includes("daytrip") || p.tags.includes("beyond") || !!isDay(p) || ((RC.cityAreas || []).length > 0 && p.region === RGN && !RC.cityAreas.includes(p.area) && !/airport|station|ishikari/i.test(p.area));   /* Ling 23 Dec 19:58: day trips must not look like a quick stop */
 /* Ling 23 Dec 20:26: time chips = places of THAT length (bands by the place's own visit, midpoint of a range); each place in exactly one band */
-const VMIN = v => { const s = String(v || "").toLowerCase(); if (/overnight|1 night|2 days|stay/.test(s) && !/full day or/.test(s)) return 9999; if (/full day|most of a day/.test(s)) return 600; if (/half day|an afternoon/.test(s)) return 240;
+const VMIN = v => { const s = String(v || "").toLowerCase(); if (/overnight|1 night|2 days|stay/.test(s) && !/full day or/.test(s)) return 9999; if (/full day|most of a day/.test(s)) return 600; if (/half day|^(about )?half a day|an afternoon/.test(s)) return 240;   /* audit 25 Dec: "Half a day" (uzumasa-kyoto-village) had no time band */
   const m = s.match(/(\d+(?:\.\d+)?)\s*(?:[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|h\b|min)/); if (m) { const a = +m[1], b = +(m[2] || m[1]), x = (a + b) / 2; return Math.round(m[3] === "min" ? x : x * 60) }
   if (/late afternoon/.test(s)) return 210; if (/evening/.test(s)) return 150; if (/under an hour/.test(s)) return 45; if (/morning/.test(s)) return 180; return 0 };
 const BAND = p => { const m = VMIN(p.v); if (m === 9999) return "9999"; const b = !m ? "" : m <= 150 ? "180" : m <= 300 ? "360" : "660"; if (p.tags.includes("beyond") || isDay(p) || isDayTrip(p)) { if (p.t && /with the trip/i.test(p.v || "")) return b || "660"; /* audit 25 Dec: a visit length that already counts the journey is not given the journey twice */ if (p.t) return m && m <= 300 && m + 2 * p.t <= 330 ? "360" : "660"; return !p.tags.includes("beyond") && b === "360" ? "360" : "660" }   /* audit 24 Dec: out of town = visit + return journey; about 5.5 h or less in all is half a day */ return b };
@@ -1159,7 +1159,11 @@ async function dataPage() {
   <div class="grp">Next batch to verify (${queue.length}), most mentioned first</div><p class="note p0">Why ${queue.length} and not ${queue.length + (REP.counts["station or transport"] || 0)}: the ${REP.counts["station or transport"] || 0} station and transport names are a separate queue (below).</p><details class="all"><summary>Show the queue</summary>${tbl(queue.map(c => `<tr><td>${esc(c.name)}</td><td>${esc(c.cls)}</td><td>${c.guides}</td><td>${esc(c.g)}</td></tr>`), ["Name", "Class", "Guides", "First guide"])}</details>
   <div class="grp">Stations and transport queue (${REP.counts["station or transport"] || 0})</div><details class="all"><summary>Show the transport queue</summary>${tbl(REP.cands.filter(c => c.cls === "station or transport").sort((a, b) => b.guides - a.guides).map(c => `<tr><td>${esc(c.name)}</td><td>${c.guides}</td><td>${esc(c.g)}</td></tr>`), ["Name", "Guides", "First guide"])}</details></div>`;
 }
-function notFound() { V().innerHTML = `<div class="empty">Not found. <a class="lnk" href="#/">Back to Discover</a></div>` }
+function notFound() {   /* audit 25 Dec (S138): a mistyped place link no longer dead-ends: search box + the region's best-known places */
+  const RC = REGIONS[RGN] || {}; const ps = (RC.worth || []).map(i => PL[i]).filter(p => p && p.img && p.region === RGN && (!evInfo(p) || evInfo(p).st !== "past")).slice(0, 6);
+  V().innerHTML = `<div><div class="empty">We couldn't find that page. <a class="lnk" href="#/">Back to Discover</a></div>
+  <form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">${SV(IC.search || IC.pin, 18)}<input name="q" placeholder="Search ${esc(RC.name || "Japan")}" aria-label="Search"><button>Search</button></form>
+  ${ps.length ? `<section class="sec hsec h15"><div class="sh2"><h2>Things to do in ${esc(RC.name)}</h2><p class="hsub">The places most visitors to ${esc(RC.name)} pick first. Tap one to read about it.</p></div><div class="mgrid">${ps.map(p => mcard(p)).join("")}</div></section>` : ""}</div>` }
 
 // ---------- MAPS: clustered points; MapLibre places the labels so they never collide ----------
 const STYLE = "https://tiles.openfreemap.org/styles/liberty";
@@ -1436,6 +1440,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=47").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=48").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
