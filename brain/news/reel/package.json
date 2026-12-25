@@ -1,0 +1,21 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/lxgw-wenkai-tc": "^5.3.2",
+    "@fontsource/noto-sans-tc": "^5.3.2",
+    "@fontsource/noto-serif-tc": "^5.3.2",
+    "d3-geo": "^3.1.2",
+    "playwright-core": "^1.66.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
