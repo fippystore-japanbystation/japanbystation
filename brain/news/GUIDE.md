@@ -11,14 +11,20 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
 
 ## Posting times (Ling, 26 Dec 00:38; all MYT)
-- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reel: 08:30 (same time as the first text post is fine). Total 6 a day.
+- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reel: 10:00 (Ling, 26 Dec 00:44). Total 6 a day.
 - The morning run is at 07:41, so each run fills TODAY 12:30, 16:00, 19:30, 21:30 and TOMORROW 08:30. Skip slots already filled.
-- 26 Dec only: the first text post (Meta) is already scheduled at 09:00 and the Reel at 08:30. Leave both; do not add another morning post that day.
+- 26 Dec only: the first text post (Meta) is already scheduled at 09:00 and the Reel at 10:00. Leave both; do not add another morning post that day.
 
-## Publishing route (Ling, 26 Dec 00:38: he must not have to turn on his computer)
-- FIRST CHOICE, works without his computer: vidIQ connector. vidiq_social_account_list platform FACEBOOK_PAGES -> if 誰賺誰賠｜國際財經 is listed with canPublish true, use ONLY that exact platformAccountId. Never any other Page. Image: vidiq_upload_image with the raw.githubusercontent.com link. Video: vidiq_video_upload with the news-media raw link. Then vidiq_social_post_draft_create with publishAt (+08:00), read the draft back (Page, text, time, media), vidiq_social_post_publish, then vidiq_social_post_status. Ling gave standing approval for posts on this Page (no review). Facebook posts through vidIQ are free; never spend vidIQ credits.
-- AI LABEL: Reels use an AI voice, and Facebook asks for its AI label. vidIQ has no such switch for Facebook, so end the Reel caption with 「旁白為 AI 配音」 and, whenever the browser is reachable, turn the label on in Facebook too.
-- FALLBACK while the Page is not connected in vidIQ: Facebook's own Schedule in the built-in browser (needs his computer on), section below. Never schedule the same post by both routes.
+## Publishing route (Ling, 26 Dec 00:44: go through his computer; he does not use vidIQ)
+- NOT vidIQ: he has not connected it and does not want it. Do not suggest it again.
+- Now: Facebook's own Schedule in the built-in browser (section below). His computer must be on while scheduling; afterwards Facebook publishes by itself.
+- Proposed, waiting for Ling's OK: a separate n8n workflow for this Page with its own Page token (pasted by Ling), so no file window and no profile switching. Until he agrees, build nothing in n8n.
+- AI LABEL (Ling, 26 Dec 00:44 and 00:47): do NOT turn on Facebook's AI label; he adds it himself if needed. Put only the words 「AI voice」 on its own line before the hashtags of the Reel caption. No sentence like 「旁白為 AI 配音」.
+
+## Sharing the browser with the Japan by Station chat
+- Both chats use the same Facebook login; the profile switch applies to every tab. Japan by Station's Reels, FB posts and DMs run through n8n and are not affected; only work done by hand on facebook.com is.
+- Never use the tab named seed (it must stay on http://localhost:5678). Open your own tab with preview_start, schedule everything in one go, switch back to Japan by Station, close the tab.
+- Check the profile right before every post. If it changed in the middle, stop and wait a few minutes: the other chat may be working.
 
 ## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
 - News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
@@ -35,7 +41,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 
 ## Reel (one a day, kit in brain/news/reel, README first)
 - About 1.5–2 minutes, vertical, the approved paper texture style, narrator = voice-narrator.wav, Mandarin check must pass, bold stance, neighbour only where he fits. Own caption in Traditional Chinese, 5 hashtags.
-- Make it the day before so it is ready for 08:30. Push the mp4 to the separate branch news-media (never to studio or main).
+- Make it the day before so it is ready for 10:00. Push the mp4 to the separate branch news-media (never to studio or main).
 - Upload: see "Publishing route". In the browser route Facebook blocks loading the mp4 from a web address (do not work around it), so there Ling has to choose the file himself.
 
 ## Post layout (900–1,000 characters)
