@@ -1,0 +1,70 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {"scene_gap": 0.3, "sentence_gap": 0.08},
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "spa-laqua-tokyo-hot-spring-after-7pm",
+ "format": "daytrip",
+ "test": "direct",
+ "direct_kind": "price-now",
+ "must_book": true,
+ "angle": "must-book activity: when it is cheapest + who gets turned away",
+ "keyword": "LAQUA",
+ "guide": "spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "opening_type": "b-place-promise",
+ "hook_type": "payoff first: what (a real hot spring) + where (Tokyo) + the surprising number (open till 9 am), no setup",
+ "opening_clip": "pexels:41366564 aerial Tokyo at night with Tokyo Tower, vertical, slow moving",
+ "grader_note": "Must-book activity from the TOKYORAIN booking page (Spa LaQua, Klook line LAQUA). No moving footage of Spa LaQua exists on Pexels/Commons: LaQua building = Commons photos; hot-spring water = unlabelled Japan footage (Beppu steam pond, forest hot spring), never captioned as LaQua.",
+ "emph": ["9 am", "7 pm", "¥2,500", "¥3,500", "1,700", "1 am", "6", "1 minute"],
+ "pronounce": ["Korakuen"],
+ "promise": "All facts from our guide spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule (checked 25 Dec 2026 on tokyo-dome.co.jp/spa + GO TOKYO): open 11:00 to 9:00 next morning; weekday (band A, Mon-Fri in Dec 2026 + Jan 2027) adult ¥3,500, after 19:00 ¥2,500 (¥1,000 less, not on 31 Dec); weekends ¥4,400 (¥3,400 after 19:00); peak 26 Dec-3 Jan + 10 Jan ¥4,700; inside at any time 1:00-6:00 = +¥2,500; towels + indoor wear included; water from Koishikawa Onsen 1,700 m under Tokyo Dome City; tattoos/body art incl. paint and stickers refused; no children 0-5; no re-entry; no booking needed; Korakuen Station 1 min (GO TOKYO); lift on the far left from 2F to the 6F desk.",
+ "hook": {"tag": "TOKYO THIS WINTER", "lines": ["A Tokyo hot spring", "open till 9 am"], "short": "Tokyo hot spring|open till 9 am"},
+ "cover": {"title": "A Tokyo hot spring|[open till 9 am]", "category": "TOKYO THIS WINTER", "color": "sky", "clip": "lq_open.mp4", "t": 2},
+ "scenes": [
+  {"id": "hook", "clips": [["lq_open.mp4", 1.0]],
+   "clauses": [["A Tokyo hot spring, open till nine a m.", "A Tokyo hot spring, open till 9 am."]]},
+  {"id": "k1", "clips": [["lq_laqua_kak.jpg"], ["lq_spring.mp4", 0.0], ["lq_steam.mp4", 0.0], ["lq_tdc_wheel.jpg"]],
+   "clauses": [
+    ["One: go to Spa La Kwa after seven p m.", "One: go to Spa LaQua after 7 pm."],
+    ["On weekdays, that's two thousand five hundred yen, not three thousand five hundred.", "On weekdays, that's ¥2,500, not ¥3,500."],
+    ["Towels and indoor wear are included.", "Towels and indoor wear are included."],
+    ["The water comes up from seventeen hundred metres under Tokyo Dome.", "The water comes up from 1,700 m under Tokyo Dome."],
+    ["Stay past one a m, and it's two thousand five hundred more.", "Stay past 1 am, and it's ¥2,500 more."]
+   ],
+   "card": {"color": "sky", "kicker": "1", "title": "Weekday, after 7 pm", "small": "¥2,500 · out before 1 am"}},
+  {"id": "k2", "clips": [["lq_laqua_ita.jpg"], ["lq_street.mp4", 0.0], ["lq_laqua_s3.jpg"], ["lq_rain.mp4", 0.0]],
+   "clauses": [
+    ["Two: check these rules before you go.", "Two: check these rules before you go."],
+    ["Any tattoo, even a sticker, and they refuse entry.", "Any tattoo, even a sticker, and they refuse entry."],
+    ["No children under six at all.", "No children under 6 at all."],
+    ["There's no re-entry, so plan a long soak.", "There's no re-entry, so plan a long soak."],
+    ["It's one minute from Korakuen Station, and you don't need to book.", "It's 1 minute from Korakuen Station, and you don't need to book."]
+   ],
+   "card": {"color": "coral", "kicker": "2", "title": "No tattoos, no under-6s", "small": "No re-entry · no booking needed"}},
+  {"id": "cta", "clips": [["lq_city.mp4", 0.0], ["lq_rain2.mp4", 0.0]],
+   "clauses": [
+    ["Comment D M for our full Spa La Kwa guide.", "Comment DM for our full Spa LaQua guide."],
+    ["Follow for more Tokyo tips.", "Follow for more Tokyo tips."]
+   ]}
+ ],
+ "caption": "A Tokyo hot spring, open till 9 am ♨️🌙\nTokyo this winter\n\n1️⃣ Go to Spa LaQua after 7 pm on a weekday\nSpa LaQua sits on top of the LaQua building at Tokyo Dome City and is open from 11:00 until 9:00 the next morning. On weekdays adults pay ¥3,500, or ¥2,500 if you arrive after 19:00 (weekends ¥4,400 / ¥3,400; peak days such as 26 Dec–3 Jan ¥4,700). Towels and indoor wear are included, and the baths are filled with hot-spring water from 1,700 m under Tokyo Dome City. Anyone still inside between 1:00 and 6:00 pays ¥2,500 more.\n\n2️⃣ Check the rules before you go\nAny tattoo or body art (even paint or stickers) means no entry, and children under 6 aren't admitted. There's no re-entry, so plan a long soak. It's about 1 minute from Korakuen Station; take the far-left \"Spa LaQua\" lift from the 2nd floor up to the 6th. No booking needed.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Spa LaQua guide.\n\n🎥📷 Video: Pexels (hot-spring water shots are illustrative, not Spa LaQua). Photos: Wikimedia Commons (Kakidai CC BY-SA 4.0; ITA-ATU CC BY-SA 4.0; Syced CC0; Lucas Garron CC0).\n\n#Tokyo #Onsen #TokyoTravel #JapanTravel #JapanWinter",
+ "clip_sources": {
+  "lq_open": "pexels 41366564 aerial Tokyo at night with Tokyo Tower (vertical)",
+  "lq_laqua_kak": "commons LaQua(Tokyo Dome City ).jpg (Kakidai, CC BY-SA 4.0)",
+  "lq_spring": "pexels 26820693 forest hot spring with steam (Japan, place not named)",
+  "lq_steam": "pexels 31955134 steaming hot-spring pond, Beppu (not labelled)",
+  "lq_tdc_wheel": "commons Tokyo Dome City Ferris Wheel.jpg (Lucas Garron, CC0)",
+  "lq_laqua_ita": "commons Tokyo Dome City LaQua.JPG (ITA-ATU, CC BY-SA 4.0)",
+  "lq_street": "pexels 38781554 rainy Tokyo street at dusk",
+  "lq_laqua_s3": "commons Laqua 3.jpg (Syced, CC0; Tokyo Dome and the LaQua coaster on a rainy day)",
+  "lq_rain": "pexels 38003076 rainy Japanese street at night",
+  "lq_city": "pexels 31177623 aerial Tokyo at night (vertical)",
+  "lq_rain2": "pexels 19960842 rainy Tokyo street (vertical)"
+ }
+}

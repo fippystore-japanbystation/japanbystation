@@ -1,0 +1,11 @@
+{
+ "slug": "spa-laqua-tokyo-hot-spring-after-7pm",
+ "spec": "reel/specs/spa-laqua-tokyo-hot-spring-after-7pm.json",
+ "video": "reel/out/spa-laqua-tokyo-hot-spring-after-7pm.mp4",
+ "why_in_set": "Reels producer 25 Dec ~20:51 MYT: must-book activity from the TOKYORAIN booking page (Spa LaQua, keyword LAQUA, Klook line), test direct price-now",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo night aerial for the hook, LaQua building photos for Spa LaQua / Korakuen, unlabelled Japan hot-spring water for the water lines, rainy Tokyo streets for the rules)": {"pass": true, "why": "no non-LaQua clip is captioned as LaQua; hot-spring shots are Japan (Beppu, forest onsen) and only appear under 'towels / water' lines"},
+  "J2 facts from our guide checked 25 Dec 2026 on tokyo-dome.co.jp/spa + GO TOKYO": {"pass": true, "why": "11:00-9:00; weekday ¥3,500 / ¥2,500 after 19:00; +¥2,500 if inside 1:00-6:00; towels + indoor wear included; 1,700 m Koishikawa Onsen; tattoo incl. stickers refused; no under-6s; no re-entry; no booking; Korakuen 1 min"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street walkers small / at distance, no bathers shown"}
+ }
+}
