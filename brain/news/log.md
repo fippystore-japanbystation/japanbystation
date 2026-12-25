@@ -7,7 +7,11 @@
 | 26 Dec | 10:00 scheduled (n8n queue) | REEL cocoa halved, chocolate dearer (1:30) | Prices take the lift up and the stairs down | Trading Economics, Benzinga + Food Business News (Hershey Q3), Supermarket News (Groundwork +15.3%), AP via NBC (135 vs 250 pieces) | news-media/reel-2026-12-26-cocoa.mp4 |
 | 26 Dec | TEXT version MOVED to 20 Jan 2027 12:30 (same story as the Reel) | Cocoa halved, chocolate dearer | Costs rose, but companies also took extra profit | Startup Fortune, Food World News; price checked 26 Dec (Kalkine, Trading Economics) | news-3-cocoa.jpg |
 | 26 Dec | 12:30 scheduled (n8n queue) | Tankers burn, oil falls | Oil follows what Trump says; too early to call it over | CNBC, The National, IEA; re-checked 26 Dec (TT News/Bloomberg) | news-4-oil.jpg |
+| 26 Dec | 16:00 queued (n8n) | First Brands: lenders put US$1.1bn into a "black box" | Lenders are not so innocent | TT News/Bloomberg (black box, 30c, 16c, roll-up 3.3bn), The Edge Malaysia, Bloomberg Law, Wikipedia (birthplace), Investing.com + XIRA (Weil fees) | news-5-loan.jpg |
+| 26 Dec | 19:30 queued (n8n) | South Korea customs site hacked, 860,000 travellers | Do not blame AI first; do not keep data you do not need | Al Jazeera/Reuters, ZDNet Korea, supple.kr, kocpc; K-ETA: Kyunghyang, VisasNews | news-6-korea.jpg |
+| 26 Dec | 21:30 queued (n8n) | Ukraine-Russia Christmas truce ends, no extension | The side refusing to extend carries most blame | Al Jazeera, AFP via FMT, Euronews, SCMP/AFP, Fox/AP, pollar; 17 dead: CBS, France 24, Times of Israel (headlines) | news-7-truce.jpg |
+| 27 Dec | 08:30 queued (n8n) | Japan pays 1.66 trn yen for US troops, +57% | Worth paying, but Trump's way turns friends into customers | Al Jazeera, Nippon.com/Jiji, Defense Post, SBS; Korea threat: Euronews, SCMP | news-8-japan.jpg |
 
-Next for 26 Dec 16:00 (re-check facts first): ready/5-loan. Then new stories from outside the US for 19:30 and 21:30, and one for 27 Dec 08:30.
+Next run (27 Dec 07:41): fill 27 Dec 12:30, 16:00, 19:30, 21:30 and 28 Dec 08:30. ready/ is empty. Story ideas not used: Malaysia BN leaves Anwar's government (126 of 218 MPs), Milei budget, Pakistan funeral bombing, Thailand migrants on islands.
 Before 20 Jan 2027: the two moved posts must be deleted or replaced.
-Open stories: Trump signing the chip bill, China's response; Meta appeal; Hormuz; cocoa.
+Open stories: Weil fee ruling; Korea customs investigation; truce 31 Dec–2 Jan; Japan parliament vote by March; Trump signing the chip bill, China's response; Meta appeal; Hormuz; cocoa.
