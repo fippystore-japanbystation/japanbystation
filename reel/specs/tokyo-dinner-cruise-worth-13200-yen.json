@@ -1,0 +1,204 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-dinner-cruise-worth-13200-yen",
+ "format": "list",
+ "test": "payoff1s",
+ "must_book": true,
+ "angle": "must-book: is it worth it, who should skip, how booking works",
+ "keyword": "YAKATABUNE",
+ "guide": "tokyo-bay-yakatabune-dinner-cruise-is-it-worth-it-how-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "opening_type": "a-question-verdict",
+ "hook_type": "price question + verdict right after (payoff on screen at 1 s: a roofed dinner boat passing Rainbow Bridge)",
+ "opening_clip": "pexels:30880166 roofed dinner boat (yakatabune) cruising past Rainbow Bridge at sunset (vertical, moving)",
+ "emph": [
+  "13,200",
+  "two and a half",
+  "2,000",
+  "15",
+  "11"
+ ],
+ "pronounce": [
+  "Harumiya",
+  "Ryogoku",
+  "Asakusa",
+  "Odaiba"
+ ],
+ "promise": "All facts from guide tokyo-bay-yakatabune-dinner-cruise-is-it-worth-it-how-to-book (checked 25 Dec 2026 on harumiya.co.jp, funasei.com, amitatsu.jp, suijobus.co.jp): shared boat ¥13,200 (Harumiya, Ryogoku pier, JR Ryogoku 3 min) to ¥14,000 (Funasei); about 2 h 30 min; tempura fried on board, sashimi, all-you-can-drink, no bar bill; book from 2 people; sails only with 15 (Harumiya, Amitatsu) or 20 (Funasei); operators say 5 (to 7) days ahead if it won't sail; free cancellation until 11 days before at all three; water bus Asakusa to Odaiba Seaside Park ¥2,000, about 50-65 min. DM YAKATABUNE = guide (3 operators compared, cancellation fees, seating, allergy/vegetarian, who should skip) + Klook yakatabune line = more than the Reel.",
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Is a Tokyo dinner cruise",
+   "worth ¥13,200?"
+  ],
+  "short": "Tokyo dinner cruise|worth ¥13,200?"
+ },
+ "cover": {
+  "title": "Is a Tokyo dinner cruise|[worth ¥13,200?]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sun",
+  "clip": "yk_night.mp4",
+  "t": 3
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "yk_open.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Is a Tokyo dinner cruise worth it?",
+     "Is a Tokyo dinner cruise worth it?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "yk_night.mp4",
+     0.0
+    ],
+    [
+     "yk_fry.mp4",
+     0.5
+    ],
+    [
+     "yk_38217249.jpg"
+    ],
+    [
+     "yk_31416983.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: yes, if it's your one big dinner.",
+     "One: yes, if it's your one big dinner."
+    ],
+    [
+     "Harumiya's shared boat from Ryogoku is thirteen thousand two hundred yen.",
+     "Harumiya's shared boat from Ryogoku: ¥13,200."
+    ],
+    [
+     "That's two and a half hours, tempura fried on board, and all you can drink.",
+     "That's 2.5 hours, tempura fried on board, and all you can drink."
+    ],
+    [
+     "You can book for just two people.",
+     "You can book for just 2 people."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Worth it for one big night",
+    "small": "¥13,200 · 2.5 h · drinks included"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "yk_32655019.jpg"
+    ],
+    [
+     "yk_sumida.mp4",
+     0.0
+    ],
+    [
+     "yk_31374573.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: only want the view? Skip it.",
+     "Two: only want the view? Skip it."
+    ],
+    [
+     "The water bus from Asakusa to Odaiba is two thousand yen.",
+     "The water bus from Asakusa to Odaiba is ¥2,000."
+    ],
+    [
+     "Same river, about an hour.",
+     "Same river, about an hour."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Just the view? Water bus",
+    "small": "Asakusa to Odaiba ¥2,000"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "yk_32284322.jpg"
+    ],
+    [
+     "yk_31072829.jpg"
+    ],
+    [
+     "yk_bay.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: book a day that's already confirmed.",
+     "Three: book a day that's already confirmed."
+    ],
+    [
+     "A shared boat only sails once fifteen to twenty people book.",
+     "A shared boat only sails once 15 to 20 people book."
+    ],
+    [
+     "It's free to cancel until eleven days before.",
+     "Free to cancel until 11 days before."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Pick a confirmed day",
+    "small": "sails with 15–20 people"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "yk_skytree.mp4",
+     0.0
+    ],
+    [
+     "yk_30982559.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo dinner cruise guide.",
+     "Comment DM for our full Tokyo dinner cruise guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Is a Tokyo dinner cruise worth ¥13,200? 🚢🍤\nTokyo this winter\n\n1️⃣ Worth it for one big night\nA shared seat on a roofed dinner boat (yakatabune) costs ¥13,200 at Harumiya (Ryogoku pier, 3 min from JR Ryogoku) to ¥14,000 at Funasei. That's about 2.5 hours past Rainbow Bridge and Tokyo Skytree, tempura fried on board, sashimi and all-you-can-drink, with no bar bill at the end. You can book from 2 people.\n\n2️⃣ Only want the view? Take the water bus\nThe water bus from Asakusa to Odaiba Seaside Park is ¥2,000 and takes about 50–65 minutes on the same river.\n\n3️⃣ Pick a day that's already confirmed\nA shared boat only sails once 15 to 20 people have booked; the operators tell you about 5 days ahead if it won't. All three we checked are free to cancel until 11 days before.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo dinner cruise guide: 3 operators compared, cancellation fees and seating.\n\n🎥📷 Video clips and photos: Pexels (food photos are illustrative).\n\n#Tokyo #TokyoBay #JapanTravel #TokyoFood #JapanWinter",
+ "grader_note": "must-book topic (PLAYBOOK GOAL 24 Dec 14:53, job 1); payoff1s: the boat is on screen from frame 1."
+}

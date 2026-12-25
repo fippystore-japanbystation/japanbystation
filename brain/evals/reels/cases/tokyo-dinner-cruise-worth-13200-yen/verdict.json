@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-dinner-cruise-worth-13200-yen",
+ "spec": "reel/specs/tokyo-dinner-cruise-worth-13200-yen.json",
+ "video": "reel/out/tokyo-dinner-cruise-worth-13200-yen.mp4",
+ "why_in_set": "must-book Reel 25 Dec ~19:10 MYT (PLAYBOOK GOAL 24 Dec job 1), test payoff1s: Tokyo Bay dinner cruise (yakatabune) worth ¥13,200? 1 yes for one big dinner (Harumiya ¥13,200, 2.5 h, tempura on board, all-you-can-drink, from 2 people) 2 only the view: water bus Asakusa-Odaiba ¥2,000 3 pick a confirmed day (sails with 15-20, free cancel to 11 days before). 31.6 s, YAKATABUNE.",
+ "judge": {
+  "J1 visuals match each sentence (roofed dinner boat at Rainbow Bridge at sunset, lit dinner boat at night under Rainbow Bridge, tempura frying, tempura set meal, tempura bowl, Tokyo Cruise water buses, Sumida river at night by Skytree, Sumida + Skytree by day, dinner boat on the Sumida, moored boats + Skytree, Skytree at night, dinner boats at Rainbow Bridge)": {"pass": true, "why": "boats and river shots are Tokyo (Rainbow Bridge, Skytree, Sumida); food shots are illustrative and the caption says so; no shot is labelled as a place it isn't"},
+  "J2 facts from our guide (checked 25 Dec 2026 on harumiya.co.jp, funasei.com, amitatsu.jp, suijobus.co.jp)": {"pass": true, "why": "¥13,200 Harumiya Ryogoku, ~2 h 30, tempura on board + all-you-can-drink, from 2 people, sails with 15 (Harumiya/Amitatsu) or 20 (Funasei), free cancel until 11 days before, water bus ¥2,000 about 50-65 min"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "one meal photo shows a diner's legs/shoe only, no faces"}
+ }
+}
