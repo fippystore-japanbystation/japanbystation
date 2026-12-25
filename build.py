@@ -1541,6 +1541,7 @@ urls+= _dst.build(os.path.join(SRC,"discover"), os.path.join(OUT,"discover"), {k
 today=_dt.date.today().isoformat()
 urls.append(("https://japanbystation.com/shopping-guide/branded-luxury/","shopping-guide/branded-luxury/index.html"))  # Ling 20 Dec: shopping guide landing page in the sitemap
 urls.append(("https://japanbystation.com/shopping-guide/branded-luxury-asia/","shopping-guide/branded-luxury-asia/index.html"))  # Ling 21 Dec 21:52: Asia Edition (Singapore prices)
+urls.append(("https://japanbystation.com/shopping-guide/travel-gear-accessories-asia/","shopping-guide/travel-gear-accessories-asia/index.html"))  # Ling 25 Dec 23:13: Singapore prices, free 40-piece PDF
 urls.append(("https://japanbystation.com/shopping-guide/travel-gear-accessories/","shopping-guide/travel-gear-accessories/index.html"))  # Ling 23 Dec 20:05: 999 Sunglasses, Wallets & Travel Gear (free 40-piece PDF in the folder, full edition on Gumroad)
 urls.append(("https://japanbystation.com/shopping-guide/","shopping-guide/index.html"))  # Ling 21 Dec: shopping guide hub (Luxury: US + Asia Edition)
 def _smimg(f):

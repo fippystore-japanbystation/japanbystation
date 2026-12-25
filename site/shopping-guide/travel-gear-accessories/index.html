@@ -255,11 +255,14 @@ footer p{margin:0 0 8px}
 .stick{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:6;display:none}
 .stick .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 @media(max-width:700px){.stick{display:block}nav .btn{display:none}}
+
+.ed{border-bottom:1px solid var(--line);font-size:15px}.ed .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-block:8px}.ed b{margin-right:4px}.ed a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:600}.ed a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}@media(max-width:640px){.ed b{display:none}.ed a{font-size:14px;padding:0 12px}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap"><a class="wm" href="#top" aria-label="Japan by Station, back to top"><img src="img/logo-mark.png" alt="" width="87" height="58"><span>by Station</span></a><a class="btn red" href="#free">Get the free guide</a></div></nav>
+<div class="ed"><div class="wrap"><b>Travel gear</b><a href="/shopping-guide/travel-gear-accessories/" aria-current="page">US prices</a><a href="/shopping-guide/travel-gear-accessories-asia/" onclick="try{gtag('event','shop_edition_switch',{to:'gear-asia'})}catch(e){}">Asia Edition · Singapore prices</a></div></div>
 
 <header class="photo hero" id="top">
 <img src="img/tokyo-station.jpg" alt="A traveller pulling a red suitcase along a platform at Tokyo Station">
