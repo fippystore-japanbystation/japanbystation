@@ -3653,3 +3653,6 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - TEST: alternate by area, one area = Agoda, the next = Trip.com, about equal numbers; do not put both on one page. Existing Expedia boxes stay. Links only as tracked /go/agoda/<area>-hotel or /go/trip/<area>-hotel rows. Main chat compares clicks and bookings on 8 Jan.
 - NAMED HOTELS: Ling picks two hotels per area himself and sends the names to the main chat. Until then use the AREA link; never choose or name a hotel for him. When he sends names, verify each hotel exists on the platform and is in that area before linking.
 - DMs do not change (max 2 links, one booking line). Log the areas done and which platform each got.
+
+## FIRST HOTEL PAGE: HILTON TOKYO (Ling 25 Dec 16:11, his own pick) — DISCOVER CONTENT RUN 20:17, FIRST ITEM
+- Build a Discover stay page `hilton-tokyo` from brain/hotels/hilton-tokyo.md (text, facts, sources, booking link are ready; keep the wording unless Ling changed the file). It is the TEMPLATE for his next hotels: About → who it suits → with kids → on foot → good to know, booking box after About and again nothing else pushy. Link it from the Shinjuku pages' hotel box.
