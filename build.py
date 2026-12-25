@@ -2123,6 +2123,22 @@ for _f in os.listdir(OUT):
         _t=_t.replace("</head>","<style>.disc-chip{background:#FFF4EA!important;border-color:#F3C9A5!important}.disc-line{margin:0 0 10px}</style></head>",1)
         open(_pth,"w",encoding="utf-8").write(_t); _DISC_N[0]+=1
 print("discover beta entry links on Hokkaido guides:",_DISC_N[0])
+# Ling 25 Dec 16:34: people land on the long guides (e.g. Kuromon); a guide that has its own ready Discover page shows a big "quick version" card right under its first paragraph.
+_QV_N=[0]
+import html as _html_qv
+_esc_qv=lambda s:_html_qv.escape(s or 'This place')
+try: _qvm={v["guide"]:(v["place"],v.get("place_name") or "") for v in _json_dmh.load(open(os.path.join(HERE,"proto-discovery","tools","dm_discover_map.json"),encoding="utf-8"))["map"].values() if isinstance(v,dict) and v.get("ready") is True and v.get("reviewed") and v.get("place") and v.get("guide")}
+except Exception as _e: _qvm={}; print("quick-version cards skipped:",_e)
+_QVCSS='<style>.qv{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px auto 18px;padding:15px 18px;border-radius:16px;background:#C8102E;color:#fff!important;text-decoration:none!important;box-shadow:0 6px 18px rgba(200,16,46,.22)}.qv b{display:block;font-size:17px;line-height:1.3;color:#fff}.qv small{display:block;font-size:13.5px;opacity:.92;margin-top:2px;color:#fff}.qv i{font-style:normal;font-size:22px;color:#fff}</style>'
+for _g,(_pl,_pn) in _qvm.items():
+    _pth=os.path.join(OUT,_g if _g.endswith(".html") else _g+".html")
+    if not os.path.exists(_pth): continue
+    _t=open(_pth,encoding="utf-8").read()
+    if 'class="qv"' in _t: continue
+    _q=f'<div class="wrap"><a class="qv" href="/discover/#/place/{_pl}" data-dg="guide_to_discover" data-b="quick"><span><b>Short on time? See the quick version</b><small>{_esc_qv(_pn)}: key points, photos and places nearby</small></span><i>→</i></a></div>'
+    _n=re.sub(r'(<p class="lede wrap">.*?</p>)',lambda m:m.group(1)+_q,_t,count=1,flags=re.S)
+    if _n!=_t: open(_pth,"w",encoding="utf-8").write(_n.replace("</head>",_QVCSS+"</head>",1)); _QV_N[0]+=1
+print("quick-version Discover cards on guides:",_QV_N[0])
 # Hokkaido hub page: one calm card under the jump links
 _hp=os.path.join(OUT,"hokkaido.html")
 if os.path.exists(_hp):

@@ -913,3 +913,13 @@ add("tokyo-go-kart", "Street go-kart tour (drive a road-legal kart through Tokyo
     hl=["Drive a road-legal kart on Tokyo's streets behind a guide", "1-hour courses: Akihabara → Tokyo Station → Ginza, Asakusa → Skytree, Shibuya Crossing", "Bring a 1949 Geneva IDP booklet + passport (or the official translation for 6 licences)", "Wrong papers = no ride, no refund; Akiba Kart: 18 and over", "About ¥5,000–18,000 an hour depending on shop and time slot"],
     av=dict(A(price="From about ¥5,000 (1 hour)", reserve="required", rnote="Book a time slot ahead, and send the shop a photo of your permit before you pay.", status="verified", checked="2026-12-25", src=GK, note="Permit rules from the Tokyo Metropolitan Police and National Police Agency pages; courses, prices, age and what's included from the Akiba Kart and Street Kart sites; all via our go-kart guide, checked 25 Dec 2026. Street Kart's prices change by month and time slot.")),
     q="秋葉原駅")
+
+# 25 Dec 2026 16:40 (main chat, Ling's own hotel pick). Text + sources: brain/hotels/hilton-tokyo.md. Full text = pl_custom/hilton-tokyo.json. Photos via Expedia: this page may link to Expedia only.
+add("hilton-tokyo", "Hilton Tokyo", "stay", "Shinjuku", "tokyo-where-to-stay-first-trip",
+    "A bigger room in Shinjuku: about 300 sq ft, when many rooms nearby are 120 to 180.",
+    "Tokyo hotel rooms are tiny. This one lets you open both suitcases.",
+    "Overnight", ["stay", "kids", "views"], al=["Hilton Tokyo", "Hilton Shinjuku", "ヒルトン東京"],
+    tt="About 10 min on foot from Shinjuku Station (west exit), 2 min from Nishi-Shinjuku Station (exit C8)",
+    hl=["Standard twin about 300 sq ft (28 m²), sleeps up to 3", "Indoor pool and gym downstairs", "Under 6 stays free in your bed; 6 and older is booked as an adult", "Airport bus from Haneda and Narita stops at the hotel", "Shinjuku Station about 10 min on foot"],
+    av=A("stay", status="verified", checked="2026-12-25", src="tokyo-where-to-stay-first-trip"),
+    q="ヒルトン東京", img=("https://japanbystation.com/discover/img/hotels/hilton-tokyo-1-exterior.jpg", "Photo: Hilton Tokyo, via Expedia"))

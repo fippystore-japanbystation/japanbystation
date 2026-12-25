@@ -841,6 +841,15 @@
      "https://japanbystation.com/go/klook/okinawa-whale-watching"
     ]
    ]
+  },
+  "hilton-tokyo": {
+   "t": "Want to see inside before you decide? All the room photos, sizes and tonight's prices are on Expedia. With kids, look at the twin rooms first.",
+   "opts": [
+    [
+     "See room photos and prices",
+     "https://japanbystation.com/go/expedia/hilton-tokyo"
+    ]
+   ]
   }
  }
 }

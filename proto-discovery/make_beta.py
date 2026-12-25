@@ -34,6 +34,7 @@ for _p in _P:
     if not any(len(_x)>3 and _x.lower() in _t for _x in _w): _p["gg"]=1
 _j.dump(_D,open(_dp,"w"),ensure_ascii=False,separators=(",",":"))
 import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pl_build.py")], check=True)   # 18 Dec: full write-ups
+for _f in __import__("glob").glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),"pl_custom","*.json")): shutil.copy(_f,os.path.join(SRC,"pl",os.path.basename(_f)))   # 25 Dec: hand-written pages (hotels Ling picks) replace the fed-in guide text
 # Phase 1 sprint (24 Dec, audit S20): plain klook.com/activity/<id> links inside the fed-in guide text -> our tracked /go/klook/<slug> when affiliate/links.csv has that product
 import csv as _csv, glob as _glob
 _act={}

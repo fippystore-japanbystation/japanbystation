@@ -3663,3 +3663,8 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 
 ## HOTEL PAGES AND PHOTOS (main chat, 25 Dec 16:35)
 - A page about ONE named hotel uses Expedia photos + the Expedia link only (Expedia allows its property photos only when the page sends people to that hotel on Expedia). The Agoda vs Trip.com test stays for the AREA boxes ("Stay near <area>"), which carry no hotel photos. This replaces the Agoda link in the 16:11 Hilton Tokyo note.
+
+## HILTON TOKYO IS LIVE + QUICK-VERSION CARDS (main chat, 25 Dec 16:50)
+- /discover/#/place/hilton-tokyo is built (tokyo_v1.py, pl_custom/hilton-tokyo.json, site/img/hotels/). The 20:17 run does NOT build it again. pl_custom/<id>.json = hand-written page text; make_beta.py copies it over the fed-in text. AUDIT: do not swap its photos or add another booking platform (Expedia photo rule).
+- Ling will pick two more Tokyo hotels in other areas. When all three are live: one Discover page "Where to stay in Tokyo" that lists them, Hilton first, linked from Tokyo's hotel boxes.
+- Old guides with their own ready Discover page show a red "Short on time? See the quick version" card under the first paragraph (build.py _QV). Ling: many people land on kuromon-market-osaka-worth-it, which is an old guide. More DM-ready places = more cards, automatically.
