@@ -1799,6 +1799,8 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "hokuriku-arch-pass-is-it-worth-it-tokyo-kanazawa-kyoto-osaka.html":("the Hokuriku Arch Pass","https://klook.tpx.lu/PzHiczfl"),   # main chat 25 Dec 15:35
+ "kanazawa-first-trip-how-many-days-how-to-get-there-from-tokyo-osaka-kyoto.html":("the Shirakawa-go and Takayama day tour from Kanazawa","https://klook.tpx.lu/IY6ktdUe"),   # main chat 25 Dec 15:35
  "jr-tokyo-wide-pass-is-it-worth-it-which-trips-make-it-pay.html":("the JR Tokyo Wide Pass","https://klook.tpx.lu/hLGyREds"),   # main chat 25 Dec 13:40
  "kinosaki-onsen-from-osaka-winter-crab.html":("the Kounotori train from Osaka to Kinosaki Onsen","https://klook.tpx.lu/IXYD8ovE"),   # main chat 25 Dec 13:40
  "fuji-q-highland-tickets-which-pass-to-buy-and-how-to-get-there-from-tokyo.html":("a highway bus seat from Tokyo to Fuji-Q Highland","https://klook.tpx.lu/bpTOFV6x"),   # 25 Dec guides sprint run 10: FUJIQ = klook/tokyo-fuji-highway-bus
@@ -2041,7 +2043,7 @@ _dmurl={v["url"]:v["dm"] for v in _kw.values() if isinstance(v,dict) and v.get("
 for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and not _v.get("dm") and _v.get("url") in _dmurl: _kw[_k]=dict(_v,dm=_dmurl[_v["url"]])
 # Ling 18 Dec 00:02: Discover test in DMs. Each guide keyword carries its Discover region (only Hokkaido/Osaka/Tokyo exist).
-_REGC={"Hokkaido":"hokkaido","Osaka":"osaka","Tokyo":"tokyo","Kyoto":"kyoto"}
+_REGC={"Hokkaido":"hokkaido","Osaka":"osaka","Tokyo":"tokyo","Kyoto":"kyoto","Fukuoka":"fukuoka"}
 _cityof={"https://japanbystation.com/"+g["slug"][:-5]:g.get("city","") for g in ALLG}
 for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and _REGC.get(_cityof.get(_v.get("url"),"")): _kw[_k]=dict(_v,region=_REGC[_cityof[_v["url"]]])
