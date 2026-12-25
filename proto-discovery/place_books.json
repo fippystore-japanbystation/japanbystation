@@ -243,7 +243,14 @@
   "okinawa-prefectural-museum": "-",
   "naminoue-shrine": "-",
   "nakijin-castle": "-",
-  "sefa-utaki": "-"
+  "sefa-utaki": "-",
+  "nakagusuku-castle": "-",
+  "southeast-botanical-gardens": "-",
+  "ryukyu-mura": "-",
+  "okinawa-soba": "-",
+  "nagoya-castle": "-",
+  "ghibli-park": "-",
+  "scmaglev-railway-park": "-"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -865,6 +872,24 @@
     [
      "See the bus tour on Klook",
      "https://japanbystation.com/go/klook/churaumi-bus-tour"
+    ]
+   ]
+  },
+  "legoland-japan": {
+   "t": "LEGOLAND Japan's 1-Day ticket is on Klook, in English and in your own currency. Read the listing before you pay: it should say whether the ticket is for a fixed date, which ages count as a child and how you enter with it. Then compare the price for your date with the park's own price.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/legoland-japan"
+    ]
+   ]
+  },
+  "nagoya-aquarium": {
+   "t": "Like to have the ticket ready before you go? Port of Nagoya Public Aquarium tickets are on Klook; read what the listing includes and compare it with the counter price.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/nagoya-aquarium"
     ]
    ]
   }

@@ -215,7 +215,7 @@ from avail_def import A
 # v3.1 (Ling 17 Dec 18:07/18:18): ordinary restaurants leave discovery; only real food experiences stay.
 EXPF={"sankaku-market","furano-cheese","furano-winery","beer-garden","nijo-market","curb-market","hakodate-asaichi","susukino","ramen-yokocho","ramen-dojo-chitose","letao",
       "ekini-market","donburi-yokocho","kuromon","kizu-market","tsuruhashi","dotonbori","tsukiji","ameyoko","togoshi-ginza","monja-street","komagata-dozeu","chanko-kirishima",
-      "ningyocho-sweets","yokohama-chinatown","tenjinbashisuji","nishiki-market","shigetsu","akashi-uonotana","osaka-central-market","sunamachi-ginza","fukuoka-yatai","itoshima-oyster-huts","hakata-hankyu-mentaiko","makishi-market"}
+      "ningyocho-sweets","yokohama-chinatown","tenjinbashisuji","nishiki-market","shigetsu","akashi-uonotana","osaka-central-market","sunamachi-ginza","fukuoka-yatai","itoshima-oyster-huts","hakata-hankyu-mentaiko","makishi-market","okinawa-soba"}
 FG={"food-near-sapporo-station":"st-sapporo","food-near-namba-station":"st-namba","food-near-osaka-umeda-station":"st-osaka","shin-osaka-station-food-and-lockers":"st-shinosaka",
     "food-near-shibuya-station":"st-shibuya","food-near-kyoto-station":"st-kyoto","food-near-shinjuku-station":"st-shinjuku","food-near-tokyo-station":"st-tokyo","food-near-ueno-station":"st-ueno"}
 for p in places:
@@ -320,7 +320,7 @@ def _audit_fix(places):
                     ok=True; o[k]=cur.replace(old,new).strip()
         if not ok: print("audit-fix skipped:",i,f)
     for p in places:   # S153: "Fukuoka Tower (234 m, on the beach at Momochi)" -> "Fukuoka Tower"; the description already is the hook line
-        if p.get("region") in ("fukuoka","okinawa") and p.get("ty")!="station":
+        if p.get("region") in ("fukuoka","okinawa","nagoya") and p.get("ty")!="station":
             m=_re.match(r"^(.{6,}?)\s+\(([^()]{12,})\)$",p["n"])
             if m:
                 if p["n"] not in p["al"]: p["al"].append(p["n"])

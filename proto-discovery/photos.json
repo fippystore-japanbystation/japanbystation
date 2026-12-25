@@ -1946,5 +1946,31 @@
    "a": "Shops along Kokusai Street in Naha",
    "c": "Photo: Zairon, CC BY 4.0, via Wikimedia Commons"
   }
+ ],
+ "nagoya-castle": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Sitting_man_in_Honmaru_Palace%2C_Nagoya_Castle%2C_2016.jpg/1280px-Sitting_man_in_Honmaru_Palace%2C_Nagoya_Castle%2C_2016.jpg",
+   "a": "A room of the restored Honmaru Palace at Nagoya Castle, framed by wooden sliding doors",
+   "c": "Photo: DimiTalen, CC0, via Wikimedia Commons"
+  },
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Osu_Kannon_main_hall_2025-02_ac_%281%29.jpg/1280px-Osu_Kannon_main_hall_2025-02_ac_%281%29.jpg",
+   "a": "The red main hall of Osu Kannon temple in Nagoya",
+   "c": "Photo: Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "ghibli-park": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ghibli_Park_-_GhibliPark288.jpg/1280px-Ghibli_Park_-_GhibliPark288.jpg",
+   "a": "A tall red-roofed house among trees in the Valley of Witches area of Ghibli Park",
+   "c": "Photo: lumoplank, CC0, via Wikimedia Commons"
+  }
+ ],
+ "okinawa-soba": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Soki_soba_in_Naha.jpg/1280px-Soki_soba_in_Naha.jpg",
+   "a": "A bowl of soki soba with braised pork rib on wheat noodles in Naha",
+   "c": "Photo: ayustety, CC BY-SA 2.0, via Wikimedia Commons"
+  }
  ]
 }

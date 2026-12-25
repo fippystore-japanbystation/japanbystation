@@ -2312,9 +2312,12 @@
   "NAGOYAJO": {
    "guide": "nagoya-castle-and-osu-half-day",
    "title": "Nagoya Castle and Osu in Half a Day: ¥1,000 for the Castle, ¥660 in Subway Fares From Nagoya Station",
-   "status": "keep_guide",
+   "status": "place",
    "ready": false,
-   "why": "no Discover place has this guide as its own"
+   "why": "26 Dec: place page carries this guide's own section; NOT ready only because Phase 1 check c fails (no hotel box for this region yet: HOTELS in app.js has no Nagoya/Okinawa row, Agoda-vs-Trip.com test blocked)",
+   "place": "nagoya-castle",
+   "url": "https://japanbystation.com/discover/#/place/nagoya-castle",
+   "place_name": "Nagoya Castle"
   },
   "NAGOYAXMAS": {
    "guide": "nagoya-christmas-lights-2026",
@@ -2748,9 +2751,12 @@
   "OSU": {
    "guide": "nagoya-castle-and-osu-half-day",
    "title": "Nagoya Castle and Osu in Half a Day: ¥1,000 for the Castle, ¥660 in Subway Fares From Nagoya Station",
-   "status": "keep_guide",
+   "status": "place",
    "ready": false,
-   "why": "no Discover place has this guide as its own"
+   "why": "26 Dec: place page carries this guide's own section; NOT ready only because Phase 1 check c fails (no hotel box for this region yet: HOTELS in app.js has no Nagoya/Okinawa row, Agoda-vs-Trip.com test blocked)",
+   "place": "nagoya-castle",
+   "url": "https://japanbystation.com/discover/#/place/nagoya-castle",
+   "place_name": "Nagoya Castle"
   },
   "OTARUAQUARIUM": {
    "guide": "otaru-aquarium-in-winter-with-kids",
@@ -3421,9 +3427,12 @@
   "SOKI": {
    "guide": "okinawa-food-beyond-taco-rice",
    "title": "Okinawa Food Beyond Taco Rice: Okinawa Soba vs Soki Soba, Jushi, Champuru and Sata Andagi in Naha",
-   "status": "keep_guide",
+   "status": "place",
    "ready": false,
-   "why": "no Discover place has this guide as its own"
+   "why": "26 Dec: place page carries this guide's own section; NOT ready only because Phase 1 check c fails (no hotel box for this region yet: HOTELS in app.js has no Nagoya/Okinawa row, Agoda-vs-Trip.com test blocked)",
+   "place": "okinawa-soba",
+   "url": "https://japanbystation.com/discover/#/place/okinawa-soba",
+   "place_name": "Okinawa soba in Naha"
   },
   "SONIC": {
    "guide": "hakata-to-beppu-sonic-or-bus",

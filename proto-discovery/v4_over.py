@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "nakagusuku-castle": "Walk Six Stone Enclosures of Ryukyu's Best-Kept Castle",
+ "southeast-botanical-gardens": "Wander Among Baobabs, Then Stay for the Garden Lit at Night",
+ "ryukyu-mura": "Watch Eisa Drummers in an Old Okinawan Village",
+ "okinawa-soba": "Slurp Okinawa Soba, the Island's Wheat-Noodle Bowl",
+ "nagoya-castle": "Walk Through Nagoya Castle's Restored Palace",
+ "ghibli-park": "Step Into Howl's Valley and the Grand Warehouse at Ghibli Park",
+ "legoland-japan": "Ride LEGO Dragons and Drive a Mini Car at LEGOLAND Japan",
+ "nagoya-aquarium": "Watch an Orca, Belugas and Dolphins at Nagoya's Port Aquarium",
+ "scmaglev-railway-park": "Drive a Shinkansen Simulator Among 39 Real Trains",
  "hokudai-museum": "Meet a Life-Size Mammoth at Hokkaido University's Free Museum",
  "murin-an": "Look Across Murin-an's Lawn to the Higashiyama Hills",
  "matsuo-taisha": "Pray at the Sake Brewers' Shrine and Walk Its Rock Gardens",
@@ -201,6 +210,13 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "nakagusuku-castle": dict(walk="About 30 min on foot (or 5 min by taxi) from the Nakagusuku Shogakko-mae bus stop"),
+ "ryukyu-mura": dict(walk="The Ryukyu Mura-mae bus stop is a short walk from the gate"),
+ "nagoya-castle": dict(walk="About 5 min on foot from Nagoya-jo Station, Exit 7; the palace is 10 min inside the gates"),
+ "ghibli-park": dict(walk="Exit 2 of Ai·Chikyuhaku-Kinen-Koen Station: about 400 m to the Grand Warehouse, 800 m to Valley of Witches"),
+ "legoland-japan": dict(walk="About 10 min on foot from Kinjo-futo Station"),
+ "nagoya-aquarium": dict(walk="About 5 min on foot from Exit 3 of Nagoyako Station"),
+ "scmaglev-railway-park": dict(walk="About 2 min on foot from Kinjo-futo Station"),
  "churaumi-aquarium": dict(walk="About 10 min on foot from the Kinen-koen-mae bus stop to the aquarium entrance"),
  "okinawa-world": dict(walk="Bus 83 ends at the park's own stop (Gyokusendo Chushajo); route 54's Gyokusendo-mae stop is 2 min from the gate"),
  "kerama-islands": dict(walk="Tomari Port about 10 min on foot from Miebashi Station; the fast-boat north pier about 10 min further round the harbour"),

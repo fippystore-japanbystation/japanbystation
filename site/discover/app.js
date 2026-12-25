@@ -1305,6 +1305,12 @@ const COLS_OK = [
   { id: "rainy", t: "Rainy-Day Okinawa", s: "Things to do under a roof", f: TAGF("rainy", "indoor"), img: "churaumi-aquarium" },
   { id: "eat", t: "Food Experiences", s: "Naha's market and Okinawan food", f: p => p.ty === "food" || p.tags.includes("food"), img: "makishi-market" },
 ];
+const COLS_NG = [
+  { id: "kids", t: "Travel with Kids", s: "Ghibli Park, LEGOLAND, an orca and real trains", f: TAGF("kids", "family"), img: "ghibli-park" },
+  { id: "history", t: "Castles and History", s: "Nagoya Castle's restored palace", f: TAGF("castle", "history"), img: "nagoya-castle" },
+  { id: "rainy", t: "Rainy-Day Nagoya", s: "Things to do under a roof", f: TAGF("rainy", "indoor"), img: "nagoya-castle" },
+  { id: "daytrip", t: "Day Trips from Nagoya", kick: "A day out", s: "Ghibli Park and beyond", f: p => p.tags.includes("daytrip") || isDay(p), img: "ghibli-park" },
+];
 const REGIONS = {
   hokkaido: { name: "Hokkaido", city: "Sapporo", hub: "st-sapporo", heroG: "otaru-from-sapporo-half-day-or-overnight", cityAreas: ["Sapporo"], walkKm: 2.5,
     get START() { return START_HK }, get AREAS() { return AREAS_HK }, get AREA_OF() { return AREA_OF_HK }, get COLS() { return COLS_HK }, get SUBS() { return SUBS_HK }, get STEPS() { return STEPS_HK }, get HUBS() { return HUBS_HK },
@@ -1413,8 +1419,8 @@ const REGIONS = {
     first: ["fukuoka-first-trip-how-many-days-how-to-get-there", "fukuoka-where-to-stay-first-trip", "hakata-station-which-exit", "hakata-station-to-fukuoka-airport", "fukuoka-yatai-how-they-work"] },
   okinawa: { name: "Okinawa", city: "Naha", hub: "st-kenchomae", heroG: "okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there", cityAreas: [], walkKm: 2,
     START: { "st-kenchomae": "Kokusai-dori (Kenchomae)", "st-naha-airport": "Naha Airport" },
-    AREAS: { "": "All of Okinawa", naha: "Naha", south: "The south", central: "Chatan and the west coast", north: "The north", islands: "Islands" },
-    AREA_OF: p => ({ "Kokusai-dori (Naha)": "naha", "Shuri (Naha)": "naha", "Naha Airport": "naha", Nanjo: "south", Itoman: "south", Motobu: "north", Naha: "naha", "Omoromachi (Naha)": "naha", "Senaga Island": "south", Chatan: "central", "Northern Okinawa": "north", "Motobu Peninsula": "north", "Kerama Islands": "islands", Zamami: "islands" })[p.area] || "out",
+    AREAS: { "": "All of Okinawa", naha: "Naha", south: "The south", central: "Chatan and central Okinawa", north: "The north", islands: "Islands" },
+    AREA_OF: p => ({ "Kokusai-dori (Naha)": "naha", "Shuri (Naha)": "naha", "Naha Airport": "naha", Nanjo: "south", Itoman: "south", Motobu: "north", Naha: "naha", "Omoromachi (Naha)": "naha", "Senaga Island": "south", Chatan: "central", Nakagusuku: "central", "Okinawa City": "central", Onna: "central", "Northern Okinawa": "north", "Motobu Peninsula": "north", "Kerama Islands": "islands", Zamami: "islands" })[p.area] || "out",
     COLS: COLS_OK, SUBS: [["sea", "Islands & whales"], ["daytrip", "Day trips"], ["history", "History"], ["rainy", "Rainy day"], ["eat", "Food"]],
     STEPS: [["days", "How many days do I need?", "", ["okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there"]],
       ["stay", "Where should I stay, and do I need a car?", "", ["naha-where-to-stay-do-you-need-a-car"]],
@@ -1429,6 +1435,23 @@ const REGIONS = {
     stSub: "Pick your base and see what's around it.", planSub: "How many days · Where to stay · From the airport · Winter · Day trips",
     worth: ["churaumi-aquarium", "shuri-castle", "kerama-islands", "zamami-whale-watching", "okinawa-world", "kokusai-dori", "makishi-market", "kouri-manzamo"], tryQ: ["Churaumi", "whale watching", "Shuri Castle", "rainy day in Okinawa", "Kerama"],
     first: ["okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there", "naha-where-to-stay-do-you-need-a-car", "naha-airport-to-kokusai-dori-yui-rail", "naha-okinawa-in-winter"] },
+  nagoya: { name: "Nagoya", city: "Nagoya Station", hub: "st-nagoya", heroG: "nagoya-first-trip-how-many-days-how-to-get-there", cityAreas: [], walkKm: 2, hidden: true,
+    START: { "st-nagoya": "Nagoya Station", "st-sakae": "Sakae" },
+    AREAS: { "": "All of Nagoya", city: "Central Nagoya", bay: "The port and Kinjo-futo", out: "Out of town" },
+    AREA_OF: p => ({ "Nagoya Castle": "city", Sakae: "city", Meieki: "city", Osu: "city", "Nagoyako (Garden Pier)": "bay", "Kinjo-futo": "bay" })[p.area] || "out",
+    COLS: COLS_NG, SUBS: [["kids", "With kids"], ["history", "History"], ["rainy", "Rainy day"], ["daytrip", "Day trips"]],
+    STEPS: [["days", "How many days do I need?", "", ["nagoya-first-trip-how-many-days-how-to-get-there"]],
+      ["stay", "Where should I stay: Meieki or Sakae?", "", ["nagoya-worth-a-night-meieki-or-sakae"]],
+      ["move", "Nagoya Station: which exit?", "", ["nagoya-station-which-exit"]],
+      ["plan", "Half a day or a day out", "", ["nagoya-castle-and-osu-half-day", "nagoya-to-ghibli-park-linimo-or-bus", "takayama-day-trip-from-nagoya-train-or-bus"], "daytrip"]],
+    HUBS: {},
+    hero: { t: "Discover Nagoya", s: "A castle palace, Ghibli Park, LEGOLAND, an orca and belugas, and the trains of the Shinkansen line.", cta: "Explore Nagoya", img: "https://images.pexels.com/photos/39117477/pexels-photo-39117477.jpeg?auto=compress&cs=tinysrgb&w=1600", imgM: "https://images.pexels.com/photos/39117477/pexels-photo-39117477.jpeg?auto=compress&cs=tinysrgb&w=900", credit: "Photo: Pexels (Nagoya Castle)", pos: "50% 50%" },
+    stories: [{ c: "kids", kick: "Family", t: "Nagoya with kids", s: () => `${colPlaces(COL("kids")).length} family days out from Nagoya Station.`, p: "ghibli-park", g: "legoland-japan-nagoya-tickets-prices-how-to-get-there" }],
+    feel: ["kids", "history", "rainy"], beyond: ["daytrip"], beyondT: "A day out of Nagoya", beyondS: "Ghibli Park and more.",
+    intents: [["#/guides?d=nagoya", "First time in Nagoya"], ["#/c/kids", "Nagoya with kids"], ["#/c/rainy", "It's raining"]],
+    stSub: "Pick your base and see what's around it.", planSub: "How many days · Where to stay · Nagoya Station · Day trips",
+    worth: ["nagoya-castle", "ghibli-park", "legoland-japan", "nagoya-aquarium", "scmaglev-railway-park"], tryQ: ["Ghibli Park", "LEGOLAND", "Nagoya Castle", "trains", "rainy day in Nagoya"],
+    first: ["nagoya-first-trip-how-many-days-how-to-get-there", "nagoya-worth-a-night-meieki-or-sakae", "nagoya-station-which-exit", "nagoya-castle-and-osu-half-day"] },
 };
 let ALLP = [], RGN = "hokkaido", RC = REGIONS.hokkaido, START = {}, AREAS = {}, AREA_OF = p => "", COLS = [], SUBS = [], STEPS = [], HUBS = {};
 function setRegion(r) {
@@ -1467,6 +1490,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=54").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=55").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
