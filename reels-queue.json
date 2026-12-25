@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:12:29.543231+00:00",
+ "updated": "2026-12-25T05:23:26.133828Z",
  "items": [
   {
    "slug": "shop-free-guide-1",
@@ -1547,11 +1547,11 @@
    "v3": true
   },
   {
-   "slug": "kyoto-station-gifts-go-on-a-saturday",
-   "keyword": "SHOPPING",
-   "video_url": "https://media.japanbystation-web.pages.dev/kyoto-station-gifts-go-on-a-saturday.mp4",
-   "cover_url": "https://japanbystation.com/covers/kyoto-station-gifts-go-on-a-saturday.jpg",
-   "caption": "Kyoto Station gifts? Go on a Saturday 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel",
+   "slug": "fukuoka-skip-these-3-go-here",
+   "keyword": "FUKUOKAFIRST",
+   "video_url": "https://media.japanbystation-web.pages.dev/fukuoka-skip-these-3-go-here.mp4",
+   "cover_url": "https://japanbystation.com/covers/fukuoka-skip-these-3-go-here.jpg",
+   "caption": "Going to Fukuoka? Skip these 3, go here 🏮⛩️\nFukuoka this winter\n\n1️⃣ Nakasu's riverside stalls at 8 pm → Tenjin's stalls at 6 pm\nThe yatai (street food stalls) on the Naka River are busiest from 19:00 to 22:00. Walk Watanabe-dori in Tenjin around 18:00 while the stalls finish setting up: it's the easiest time to get a seat. Then go to Nakasu later for the lanterns on the river. Most stalls are cash only, and many close when it rains.\n\n2️⃣ Dazaifu's forest-roof hall → the 1591 main hall\nThe temporary hall with trees on its roof is being taken down. The shrine's 1591 main hall has finished its restoration, and worship at the front started again in September. The shrine is free, gates open 6:30; Nishitetsu train from Tenjin, about 30 minutes, ¥480. New Year is the peak: expect big crowds 1–3 January.\n\n3️⃣ Fukuoka Tower at midday → 30 minutes before sunset\n¥1,000 for adults, and there's no time limit upstairs, so one ticket covers the bay in daylight, the sunset and the city lights. Skip it on a cloudy day. About 25 minutes by bus from Hakata Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Fukuoka guide: how many days, getting there from Tokyo or Osaka, and the airport to the city.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Yoshikazu TAKADA (CC BY 2.0), Hirho (CC BY-SA 4.0 / CC BY 4.0), 水だらけのプール (CC0), ScribblingGeek (CC BY-SA 4.0), Immanuelle (CC BY 4.0), Steffen Flor (CC BY-SA 4.0), Nissy-KITAQ (CC BY-SA 3.0).\n\n#Fukuoka #Hakata #Dazaifu #JapanTravel #KyushuTravel",
    "v3": true
   },
   {
@@ -1608,6 +1608,14 @@
    "test": "dd-a"
   },
   {
+   "slug": "otaru-winter-dark-by-4-book-these-2",
+   "keyword": "OTARUWINTER",
+   "video_url": "https://media.japanbystation-web.pages.dev/otaru-winter-dark-by-4-book-these-2.mp4",
+   "cover_url": "https://japanbystation.com/covers/otaru-winter-dark-by-4-book-these-2.jpg",
+   "caption": "Otaru is dark by 4 pm in winter: ropeway first, then the canal boat 🚡🛶\nHokkaido this winter\n\n1️⃣ The Tenguyama ropeway, before sunset\nRoute 9 bus from stop 4 at Otaru Station: about 20 minutes, ¥240. The ropeway is ¥2,000 return and takes you to about 530 m above the harbour. Sunset is around 16:05 in late December, so be at the top by about 15:45 and watch the town light up (last car up 19:48). It's a ski hill: colder and windier than the canal, and strong wind can stop it, so check the live camera on the official site before you get on the bus.\n\n2️⃣ A night cruise on Otaru Canal\nAbout 40 minutes in a small boat (roofed since 1 December), ¥2,000 for adults. Night cruises leave every 30 minutes from 16:00 to 18:00. Book on the official site: seats are limited, and the operator recommends booking for night cruises. No sailings on 31 December or 1 January. Wear your warmest layer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Otaru winter guide: 2 more things, with penguin walk times.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Fumikas Sagisavas CC0, wakimasa public domain, Haha169 CC BY-SA 4.0).\n\n#Otaru #Hokkaido #OtaruCanal #JapanWinter #JapanTravel",
+   "v3": true
+  },
+  {
    "slug": "izakaya-small-dish-isnt-free",
    "keyword": "TOKYO",
    "video_url": "https://media.japanbystation-web.pages.dev/izakaya-small-dish-isnt-free.mp4",
@@ -1651,6 +1659,14 @@
    "v3": true
   },
   {
+   "slug": "kyoto-station-gifts-go-on-a-saturday",
+   "keyword": "SHOPPING",
+   "video_url": "https://media.japanbystation-web.pages.dev/kyoto-station-gifts-go-on-a-saturday.mp4",
+   "cover_url": "https://japanbystation.com/covers/kyoto-station-gifts-go-on-a-saturday.jpg",
+   "caption": "Kyoto Station gifts? Go on a Saturday 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel",
+   "v3": true
+  },
+  {
    "slug": "sushi-in-japan-dont-dip-the-rice",
    "keyword": "EKIBEN",
    "video_url": "https://media.japanbystation-web.pages.dev/sushi-in-japan-dont-dip-the-rice.mp4",
@@ -1684,14 +1700,6 @@
    "video_url": "https://media.japanbystation-web.pages.dev/ryokan-3-mistakes-tourists-make.mp4",
    "cover_url": "https://japanbystation.com/covers/ryokan-3-mistakes-tourists-make.jpg",
    "caption": "3 mistakes tourists make at a Japanese inn (ryokan) 🏯\nFirst time in Japan\n\n1️⃣ Don't wear slippers on the tatami\nTatami are the straw mats in your room. The inn's slippers are for the corridors: leave them at the door of your room and step onto the mats in socks or bare feet.\n\n2️⃣ Don't drag your suitcase across the mats\nTatami damage easily when heavy bags are dragged over them. Lift your case and carry it instead.\n\n3️⃣ Don't walk outside in the inn's robe without asking\nMany inns ask you to keep the yukata and slippers for inside the building. Some onsen towns are happy to see guests strolling in them, so ask at the front desk first. And leave the yukata in your room when you check out.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Hakone ryokan guide.\n\n🎥 Video clips: Pexels. 📷 Photos: Pexels. Animation: Japan by Station.\n\n#JapanTravel #Ryokan #JapanTips #FirstTimeInJapan #Onsen",
-   "v3": true
-  },
-  {
-   "slug": "otaru-winter-dark-by-4-book-these-2",
-   "keyword": "OTARUWINTER",
-   "video_url": "https://media.japanbystation-web.pages.dev/otaru-winter-dark-by-4-book-these-2.mp4",
-   "cover_url": "https://japanbystation.com/covers/otaru-winter-dark-by-4-book-these-2.jpg",
-   "caption": "Otaru is dark by 4 pm in winter: ropeway first, then the canal boat 🚡🛶\nHokkaido this winter\n\n1️⃣ The Tenguyama ropeway, before sunset\nRoute 9 bus from stop 4 at Otaru Station: about 20 minutes, ¥240. The ropeway is ¥2,000 return and takes you to about 530 m above the harbour. Sunset is around 16:05 in late December, so be at the top by about 15:45 and watch the town light up (last car up 19:48). It's a ski hill: colder and windier than the canal, and strong wind can stop it, so check the live camera on the official site before you get on the bus.\n\n2️⃣ A night cruise on Otaru Canal\nAbout 40 minutes in a small boat (roofed since 1 December), ¥2,000 for adults. Night cruises leave every 30 minutes from 16:00 to 18:00. Book on the official site: seats are limited, and the operator recommends booking for night cruises. No sailings on 31 December or 1 January. Wear your warmest layer.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Otaru winter guide: 2 more things, with penguin walk times.\n\n🎥📷 Video clips and photos: Pexels; Wikimedia Commons (Fumikas Sagisavas CC0, wakimasa public domain, Haha169 CC BY-SA 4.0).\n\n#Otaru #Hokkaido #OtaruCanal #JapanWinter #JapanTravel",
    "v3": true
   },
   {
@@ -1762,16 +1770,6 @@
    "cover_url": "https://japanbystation.com/covers/kusatsu-hot-springs-take-the-4000-yen-bus.jpg",
    "caption": "Kusatsu hot springs? Take the ¥4,000 bus ♨️🚌\nTokyo this winter\n\n1️⃣ The bus: about ¥4,000, no changes\nThe JR Joshu Yumeguri bus leaves Busta Shinjuku (4F) at 8:05 and reaches the Kusatsu bus terminal at 12:08, 5 minutes on foot from the steaming hot-water field. Seats are reserved, so book ahead (you board with a QR code), and check the fare for your date. The train via Ueno is about ¥6,180 with a local bus at the end. Same-day return: the last bus leaves at 17:30 and reaches Shinjuku at 21:35.\n\n2️⃣ The 3-bath pass: ¥2,100\nOne ticket for Otaki-no-yu, Gozanoyu and the Sainokawara open-air bath in the woods, ¥2,900 if you pay each. It never expires. The water is strongly acidic (pH 2.05): take off silver jewellery, rinse first, and keep the first soak to 5–10 minutes. The three big baths say they don't turn away tattooed guests, as long as you follow bathing manners.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kusatsu guide.\n\n🎥📷 Video clips: Pexels. Photos: Wikimedia Commons (Aspere, CC0; くろふね, CC BY 3.0).\n\n#Kusatsu #JapanOnsen #TokyoTravel #JapanWinter #JapanTravel",
    "v3": true
-  },
-  {
-   "slug": "tokyo-new-year-packed-vs-worth-it",
-   "keyword": "HATSUMODE",
-   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-new-year-packed-vs-worth-it.mp4",
-   "cover_url": "https://japanbystation.com/covers/tokyo-new-year-packed-vs-worth-it.jpg",
-   "caption": "Packed vs worth it: New Year in Tokyo 🎍👎👍\nNew Year in Tokyo\n\n1️⃣ Senso-ji's midnight bell → midnight at Meiji Jingu\nAsakusa's subway and private lines stop after their last train on New Year's Eve, so after the bell it's a taxi or a long walk to JR Ueno. Meiji Jingu stays open all night, 1 minute from Harajuku Station, and the JR Yamanote Line runs all night (about 1:00–4:50, every 10–30 minutes). The Tokyo Metro and Toei subway don't.\n\n2️⃣ Shrines on 1–3 January → from 4 January\nMillions visit Meiji Jingu between New Year's Eve and 3 January. Its New Year period runs to mid-January, so a visit from the 4th still counts as your first shrine visit of the year, and you actually reach the hall.\n\n3️⃣ Small local restaurants → book ahead, or chains and station food\nMany small family-run places close for the first days of January. Book any New Year's Eve or New Year's Day dinner ahead; chains, hotel restaurants and station food areas mostly stay open. Banks close 31 December–3 January, but convenience-store ATMs keep working.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo New Year guide: day by day, sale dates and the all-night trains.\n\n🎥📷 Video clips: Pexels. Photos: Meiji Jingu at New Year by Yoshikazu Takada, Senso-ji on 1 January by Dick Thomas Johnson (both CC BY 2.0, via Wikimedia Commons).\n\n#Tokyo #NewYearInJapan #Hatsumode #JapanTravel #TokyoTravel",
-   "v3": true,
-   "format": "vs",
-   "test": "vs"
   },
   {
    "slug": "japan-send-your-suitcase-to-the-next-hotel",
@@ -1845,14 +1843,6 @@
    "v3": true
   },
   {
-   "slug": "fukuoka-skip-these-3-go-here",
-   "keyword": "FUKUOKAFIRST",
-   "video_url": "https://media.japanbystation-web.pages.dev/fukuoka-skip-these-3-go-here.mp4",
-   "cover_url": "https://japanbystation.com/covers/fukuoka-skip-these-3-go-here.jpg",
-   "caption": "Going to Fukuoka? Skip these 3, go here 🏮⛩️\nFukuoka this winter\n\n1️⃣ Nakasu's riverside stalls at 8 pm → Tenjin's stalls at 6 pm\nThe yatai (street food stalls) on the Naka River are busiest from 19:00 to 22:00. Walk Watanabe-dori in Tenjin around 18:00 while the stalls finish setting up: it's the easiest time to get a seat. Then go to Nakasu later for the lanterns on the river. Most stalls are cash only, and many close when it rains.\n\n2️⃣ Dazaifu's forest-roof hall → the 1591 main hall\nThe temporary hall with trees on its roof is being taken down. The shrine's 1591 main hall has finished its restoration, and worship at the front started again in September. The shrine is free, gates open 6:30; Nishitetsu train from Tenjin, about 30 minutes, ¥480. New Year is the peak: expect big crowds 1–3 January.\n\n3️⃣ Fukuoka Tower at midday → 30 minutes before sunset\n¥1,000 for adults, and there's no time limit upstairs, so one ticket covers the bay in daylight, the sunset and the city lights. Skip it on a cloudy day. About 25 minutes by bus from Hakata Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Fukuoka guide: how many days, getting there from Tokyo or Osaka, and the airport to the city.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Yoshikazu TAKADA (CC BY 2.0), Hirho (CC BY-SA 4.0 / CC BY 4.0), 水だらけのプール (CC0), ScribblingGeek (CC BY-SA 4.0), Immanuelle (CC BY 4.0), Steffen Flor (CC BY-SA 4.0), Nissy-KITAQ (CC BY-SA 3.0).\n\n#Fukuoka #Hakata #Dazaifu #JapanTravel #KyushuTravel",
-   "v3": true
-  },
-  {
    "slug": "nikko-in-winter-on-the-lake-bus-by-130",
    "keyword": "CHUZENJI",
    "video_url": "https://media.japanbystation-web.pages.dev/nikko-in-winter-on-the-lake-bus-by-130.mp4",
@@ -1878,6 +1868,16 @@
    "caption": "Is a Tokyo dinner cruise worth ¥13,200? 🚢🍤\nTokyo this winter\n\n1️⃣ Worth it for one big night\nA shared seat on a roofed dinner boat (yakatabune) costs ¥13,200 at Harumiya (Ryogoku pier, 3 min from JR Ryogoku) to ¥14,000 at Funasei. That's about 2.5 hours past Rainbow Bridge and Tokyo Skytree, tempura fried on board, sashimi and all-you-can-drink, with no bar bill at the end. You can book from 2 people.\n\n2️⃣ Only want the view? Take the water bus\nThe water bus from Asakusa to Odaiba Seaside Park is ¥2,000 and takes about 50–65 minutes on the same river.\n\n3️⃣ Pick a day that's already confirmed\nA shared boat only sails once 15 to 20 people have booked; the operators tell you about 5 days ahead if it won't. All three we checked are free to cancel until 11 days before.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo dinner cruise guide: 3 operators compared, cancellation fees and seating.\n\n🎥📷 Video clips and photos: Pexels (food photos are illustrative).\n\n#Tokyo #TokyoBay #JapanTravel #TokyoFood #JapanWinter",
    "v3": true,
    "format": "list"
+  },
+  {
+   "slug": "tokyo-new-year-packed-vs-worth-it",
+   "keyword": "HATSUMODE",
+   "video_url": "https://media.japanbystation-web.pages.dev/tokyo-new-year-packed-vs-worth-it.mp4",
+   "cover_url": "https://japanbystation.com/covers/tokyo-new-year-packed-vs-worth-it.jpg",
+   "caption": "Packed vs worth it: New Year in Tokyo 🎍👎👍\nNew Year in Tokyo\n\n1️⃣ Senso-ji's midnight bell → midnight at Meiji Jingu\nAsakusa's subway and private lines stop after their last train on New Year's Eve, so after the bell it's a taxi or a long walk to JR Ueno. Meiji Jingu stays open all night, 1 minute from Harajuku Station, and the JR Yamanote Line runs all night (about 1:00–4:50, every 10–30 minutes). The Tokyo Metro and Toei subway don't.\n\n2️⃣ Shrines on 1–3 January → from 4 January\nMillions visit Meiji Jingu between New Year's Eve and 3 January. Its New Year period runs to mid-January, so a visit from the 4th still counts as your first shrine visit of the year, and you actually reach the hall.\n\n3️⃣ Small local restaurants → book ahead, or chains and station food\nMany small family-run places close for the first days of January. Book any New Year's Eve or New Year's Day dinner ahead; chains, hotel restaurants and station food areas mostly stay open. Banks close 31 December–3 January, but convenience-store ATMs keep working.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo New Year guide: day by day, sale dates and the all-night trains.\n\n🎥📷 Video clips: Pexels. Photos: Meiji Jingu at New Year by Yoshikazu Takada, Senso-ji on 1 January by Dick Thomas Johnson (both CC BY 2.0, via Wikimedia Commons).\n\n#Tokyo #NewYearInJapan #Hatsumode #JapanTravel #TokyoTravel",
+   "v3": true,
+   "format": "vs",
+   "test": "vs"
   }
  ],
  "archive": [
