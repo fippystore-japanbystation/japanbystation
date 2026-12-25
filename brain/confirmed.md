@@ -9,6 +9,8 @@ Rule for "confirmed": at least 5 Reels (or 7 days of site data) on each side, ju
 - Google sends almost nothing yet (about 15 impressions a day, 1 click a week, 15–21 Dec) · Search Console · plan does not rely on Google for the next 3 months.
 - Clipped titles like "Passport in the safe? Don't" are not accepted (Ling 24 Dec) · rule, not a test.
 
+- Animated do/don't Reels are NOT dead on arrival: they start slowly and keep climbing (soup curry 272 at 6 h → 2,151 at 30 h with 26 shares; onsen 203 at 1 h → 1,688 at 25 h). Judge every Reel at ≥ 24 h, never at a few hours · stats 24 → 25 Dec · since 25 Dec (corrects the main chat's 24 Dec reading of 203–441).
+
 ## LIKELY (strong signal, sample still small — keep testing, don't treat as law)
 - Crowd-contrast Reels with 3 named places ("Packed vs worth it", "Skip these 3, go here") are our best format: Osaka 12,338 views / 567 saves / 194 shares / 12 DMs at 24 h; Tokyo markets 9,918 / 425 / 124 at 20 h; but Kyoto buses 2,041 and Tokyo (first) 1,993 → topic matters as much as the format (n = 5).
 - What gets pushed = saves + shares. Reels over 5,000 views all had 100+ saves; Reels with 0–1 saves stayed under 1,100 (23–24 Dec posts).
@@ -16,6 +18,9 @@ Rule for "confirmed": at least 5 Reels (or 7 days of site data) on each side, ju
 - Money pick about one attraction or pass is weak (theatre 329, Amazing Pass 589, Kyoto bus pass 701, Beer Museum 1,296).
 - Hokkaido day-trip Reels: steady but low (median 1,158, n = 8).
 - Followers jump on days a contrast Reel runs (+46 on 23 Dec, +52 to 24 Dec 08:40).
+
+- Dated-day titles ("Go on January 2", "Land on the 15th", "Go on a weekday") are weak: 210 / 203 / 313 views at 20–24 h (n = 3) and break Ling's no-date rule.
+- First day with must-book links on Discover + /links "Most booked": Klook clicks 10 on 24 Dec vs 2–9 the days before (one day: not a trend yet).
 
 ## BEING TESTED NOW
 - Animated do/don't: dd-a (one rule, as before) vs dd-b (3 costly mistakes, payoff by 3 s, short animation inserts, same-topic DM ending). 24–27 Dec posts, result 28 Dec. Metrics at 24 h: views, avg watch, saves, shares, DMs per 1,000 views.
