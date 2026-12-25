@@ -3438,3 +3438,9 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 ## DISCOVER CONTENT RUN AFTER TONIGHT: 4 RUNS A DAY (Ling 25 Dec 11:39: "今晚过后 discover 是一天4轮，等于6小时一次…还是尽量先增加吧")
 - From 26 Dec 00:05 the Discover content task runs every 6 hours (main chat sets cron `17 */6`), 9 places a run = 36 a day, all for the new cities (rules in the two sections above). Today it stays every 2 hours.
 - 26 Dec 00:05 wind-down, final list (main chat): Discover content → `17 */6`; Discover audit → `47 1-22/3`; Reels producer → `51 0,3,9,15,20`; guides sprint task off; 4 extra posting slots removed from YK10.
+
+## DISCOVER CONTENT: 2-HOURLY THROUGH 26 DEC, THEN EVERY 6 HOURS (Ling 25 Dec 11:41: "每个城市先增加到20个、30个，这个可能是做到明天，后续就开始恢复到6小时一次…大城市就多一些，小城市玩的东西少一些也不要紧，主要是一些活动") — replaces the timing in the section above
+- TIMING: the Discover content task stays at every 2 hours (`17 */2`) through 26 Dec. Main chat sets it to every 6 hours (`17 */6`) at the end of 26 Dec. The 26 Dec 00:05 wind-down does NOT touch the Discover content task; everything else in that list stays (audit `47 1-22/3`, Reels producer `51 0,3,9,15,20`, guides sprint off, 4 extra posting slots removed).
+- HOW MANY: 20-30 is for the bigger cities (Fukuoka, Okinawa, Nagoya, Hiroshima + Miyajima). Smaller places (Nara, Kanazawa and similar) may have fewer: stop when the good things run out, never pad with filler to reach a number.
+- WHAT: mainly ACTIVITIES, things people do (tours, tickets, workshops, food experiences, boats, onsen, day trips, family), before plain sights to look at. A must-see sight still belongs.
+- After those cities: keep covering more cities slowly at the 6-hourly pace.
