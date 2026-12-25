@@ -14,14 +14,16 @@ def panel(ed,v,name):
 <p class="ln"><b class="num" data-n="{n.replace(',','')}">{n}</b> pieces cheaper in Japan, from {br} brands. Typical saving {sv} a piece.</p>
 <div class="tags">{tags}</div>
 <p class="sum" aria-live="polite">Tap a tag to see the Japan price.</p>
-<div class="bt"><a class="nb solid" href="/shopping-guide/v2/{slug}/#free" data-g="{gid}" data-w="free">Get {fr} free, no email</a><a class="nb" href="/shopping-guide/v2/{slug}/" data-g="{gid}" data-w="open">See the full guide, {pr}</a></div></div>'''
-enter=lambda v,ed,t:f'<a class="ent pn" data-ed="{ed}" href="/shopping-guide/v2/{v[0]}/" data-g="{v[0]}" data-w="enter" aria-label="Enter the {t} shop"><span>Step inside ›</span></a>'
+<div class="bt"><a class="nb solid" href="/shopping-guide/{slug}/#free" data-g="{gid}" data-w="free">Get {fr} free, no email</a><a class="nb" href="/shopping-guide/{slug}/" data-g="{gid}" data-w="open">See the full guide, {pr}</a></div></div>'''
+enter=lambda v,ed,t:f'<a class="ent pn" data-ed="{ed}" href="/shopping-guide/{v[0]}/" data-g="{v[0]}" data-w="enter" aria-label="Enter the {t} shop"><span>Step inside ›</span></a>'
 shops=''.join(f'''<section class="shop {k}" aria-labelledby="h-{k}"><div class="awn"><h2 class="neon" id="h-{k}">{t}</h2><span class="jp neon2" lang="ja" aria-hidden="true">{jp}</span></div>
 <div class="win"><div class="pic" style="background-image:url({im});background-position:{pos}">{enter(E['us'],'us',t)}{enter(E['asia'],'asia',t)}</div><div class="body"><p class="what">{d}, with the Tokyo and Osaka stores.</p>{panel('us',E['us'],t)}{panel('asia',E['asia'],t)}</div><div class="shut" aria-hidden="true"></div></div></section>''' for k,t,jp,d,im,pos,E in SH)
 P=f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Japan Shopping Guides: What's Cheaper in Japan | Japan by Station</title>
 <meta name="description" content="What's really cheaper in Japan, checked piece by piece against US and Singapore prices. Free lists, no email.">
+<link rel="canonical" href="https://japanbystation.com/shopping-guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://japanbystation.com/shopping-guide/"><meta property="og:title" content="Japan Shopping Guides | Japan by Station"><meta property="og:description" content="What's really cheaper in Japan, checked piece by piece. Free lists, no email."><meta property="og:image" content="https://japanbystation.com/shopping-guide/branded-luxury/img/ginza.jpg">
 <link rel="icon" type="image/png" href="/shopping-guide/branded-luxury/img/favicon.png"><meta name="theme-color" content="#0a0a16">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Tilt+Neon&family=Inter:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -110,4 +112,4 @@ x.lineWidth=1.2;for(const r of R){{r.y+=r.v;r.x-=r.v*.12;if(r.y>H){{r.y=-20;r.x=
 new IntersectionObserver(E=>{{const v=E[0].isIntersecting;if(v&&!run){{run=true;requestAnimationFrame(draw)}}else run=v}}).observe(cv);requestAnimationFrame(draw)}}
 }})();
 </script></body></html>'''
-open('v2/index.html','w').write(P)
+open('index.html','w').write(P)

@@ -1,10 +1,11 @@
-"""Neon v2 of the 4 shopping guide pages, generated from the live v1 pages (text, prices, links stay the same).
-Run inside site/shopping-guide:  python3 ../../brain/shopping-hub/make_inner_v2.py     -> v2/<slug>/index.html (noindex trial)"""
+"""Neon v2 of the 4 shopping guide pages, generated from v1/<slug>.html in this folder (edit text, prices and links THERE).
+Run inside site/shopping-guide:  python3 ../../brain/shopping-hub/make_inner_v2.py     -> <slug>/index.html (LIVE)"""
 import re,os
 T={'branded-luxury':('lux','us','Luxury','高級ブランド'),'branded-luxury-asia':('lux','asia','Luxury','高級ブランド'),
 'travel-gear-accessories':('gear','us','Travel Gear','旅行用品'),'travel-gear-accessories-asia':('gear','asia','Travel Gear','旅行用品')}
 SL={(v[0],v[1]):k for k,v in T.items()}
-B='/shopping-guide/v2/'
+B='/shopping-guide/'
+HERE=os.path.dirname(os.path.abspath(__file__))
 CSS=r'''
 @view-transition{navigation:auto}
 :root,:root[data-theme]{color-scheme:dark;--bg:#0a0a16;--card:#13132b;--ink:#f4f1ff;--soft:#bdb9da;--line:#302f56;--red:var(--c);--redink:var(--c);--green:#56f5b0;--greenbg:#0c1f24;--us:#6d6a92;--dark:#070710;--amber:#ffb649}
@@ -62,11 +63,9 @@ if(!RM){const cv=d.getElementById('rain'),x=cv.getContext('2d'),C=['@RGB@','255,
 const draw=()=>{if(!run)return;x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';if(mx>-900){const q=x.createRadialGradient(mx,my,0,mx,my,190);q.addColorStop(0,'rgba(@RGB@,.22)');q.addColorStop(1,'rgba(@RGB@,0)');x.fillStyle=q;x.fillRect(mx-190,my-190,380,380)}x.lineWidth=1.2;for(const r of R){r.y+=r.v;r.x-=r.v*.12;if(r.y>H){r.y=-20;r.x=Math.random()*(W+60)}x.strokeStyle='rgba('+r.c+',.32)';x.beginPath();x.moveTo(r.x,r.y);x.lineTo(r.x-r.l*.12,r.y+r.l);x.stroke()}requestAnimationFrame(draw)};new IntersectionObserver(E=>{const v=E[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(draw)}else run=v}).observe(cv);requestAnimationFrame(draw)}
 })();</script>'''
 for slug,(k,ed,name,jp) in T.items():
-    s=open(slug+'/index.html').read()
+    s=open(HERE+'/v1/'+slug+'.html').read()
     s=s.replace('"img/',f'"/shopping-guide/{slug}/img/').replace("'img/",f"'/shopping-guide/{slug}/img/").replace('href="Asia-Edition-40',f'href="/shopping-guide/{slug}/Asia-Edition-40').replace('href="40-Sun',f'href="/shopping-guide/{slug}/40-Sun')
     s=re.sub(r'<html([^>]*)>',lambda m:f'<html{m[1]} class="{k}" data-theme="dark">',s,count=1)
-    if 'name="robots"' in s: s=re.sub(r'<meta name="robots"[^>]*>','<meta name="robots" content="noindex">',s)
-    else: s=s.replace('<title>','<meta name="robots" content="noindex">\n<title>',1)
     s,n=re.subn(r'https://fonts\.googleapis\.com/css2\?[^"]*','https://fonts.googleapis.com/css2?family=Tilt+Neon&family=Inter:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@500&display=swap',s);assert n
     i=s.index('</head>');s=s[:i]+'<meta name="theme-color" content="#0a0a16"><style>'+CSS+'</style>\n'+s[i:]
     ot='asia' if ed=='us' else 'us'
@@ -85,4 +84,4 @@ for slug,(k,ed,name,jp) in T.items():
     js=JS.replace('@ED@',ed).replace('@CUR@','S$' if ed=='asia' else '$').replace('@RGB@','255,79,154' if k=='lux' else '63,224,255')
     i=s.rindex('</body>');s=s[:i]+js+'\n'+s[i:]
     s=re.sub(r'href="/shopping-guide/"',f'href="{B}"',s)
-    os.makedirs('v2/'+slug,exist_ok=True);open(f'v2/{slug}/index.html','w').write(s);print(slug,len(s))
+    open(f'{slug}/index.html','w').write(s);print(slug,len(s))
