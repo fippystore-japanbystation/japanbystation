@@ -6,9 +6,19 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
 2. Pick 5 text stories (plus a different one for the Reel) from the last 2–3 days: the biggest, most talked-about international NEWS, lively and mixed (not 6 on the same country or person). See "Topics". First use unpublished files in ready/ whose facts still hold. Follow up earlier stories when there is real news.
 3. Facts: at least 2 reliable sources per story, checked in this run. Keep a source list in log.md, NOT in the post. If a fact is unclear, drop it. If a story went out of date, rewrite or skip it. Never fill a slot with a weak or unverified story; fewer posts is fine.
-4. Write, make image, schedule the 5 text posts in Facebook at 11:00, 13:00, 16:00, 19:00, 22:00 MYT (26 Dec: 09:00 is already filled, so 11:00, 13:00, 16:00 and 19:00 or 22:00). The Reel goes out at 08:30 (trial from 26 Dec) (skip times already past or already filled).
+4. Write, make image, publish 5 text posts a day. Times: see "Posting times"; route: see "Publishing route".
 5. log.md: date, time, topic, stance, sources, image photo id. Move used files from ready/ to done/. `python3 jbs.py save "News page: daily posts"`.
 6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
+
+## Posting times (Ling, 26 Dec 00:38; all MYT)
+- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reel: 08:30 (same time as the first text post is fine). Total 6 a day.
+- The morning run is at 07:41, so each run fills TODAY 12:30, 16:00, 19:30, 21:30 and TOMORROW 08:30. Skip slots already filled.
+- 26 Dec only: the first text post (Meta) is already scheduled at 09:00 and the Reel at 08:30. Leave both; do not add another morning post that day.
+
+## Publishing route (Ling, 26 Dec 00:38: he must not have to turn on his computer)
+- FIRST CHOICE, works without his computer: vidIQ connector. vidiq_social_account_list platform FACEBOOK_PAGES -> if 誰賺誰賠｜國際財經 is listed with canPublish true, use ONLY that exact platformAccountId. Never any other Page. Image: vidiq_upload_image with the raw.githubusercontent.com link. Video: vidiq_video_upload with the news-media raw link. Then vidiq_social_post_draft_create with publishAt (+08:00), read the draft back (Page, text, time, media), vidiq_social_post_publish, then vidiq_social_post_status. Ling gave standing approval for posts on this Page (no review). Facebook posts through vidIQ are free; never spend vidIQ credits.
+- AI LABEL: Reels use an AI voice, and Facebook asks for its AI label. vidIQ has no such switch for Facebook, so end the Reel caption with 「旁白為 AI 配音」 and, whenever the browser is reachable, turn the label on in Facebook too.
+- FALLBACK while the Page is not connected in vidIQ: Facebook's own Schedule in the built-in browser (needs his computer on), section below. Never schedule the same post by both routes.
 
 ## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
 - News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
@@ -26,7 +36,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 ## Reel (one a day, kit in brain/news/reel, README first)
 - About 1.5–2 minutes, vertical, the approved paper texture style, narrator = voice-narrator.wav, Mandarin check must pass, bold stance, neighbour only where he fits. Own caption in Traditional Chinese, 5 hashtags.
 - Make it the day before so it is ready for 08:30. Push the mp4 to the separate branch news-media (never to studio or main).
-- UPLOAD LIMIT: Facebook's page blocks loading the mp4 from a web address. Do not work around that. Until this Page is connected through the official Facebook API (Ling's own consent), the video file must be chosen in the file window by Ling.
+- Upload: see "Publishing route". In the browser route Facebook blocks loading the mp4 from a web address (do not work around it), so there Ling has to choose the file himself.
 
 ## Post layout (900–1,000 characters)
 - Line 1: what happened (hook). Line 2: `#我直接講結論：` + our verdict. No blank line between them.

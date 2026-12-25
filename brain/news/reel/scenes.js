@@ -2,9 +2,9 @@ let TM;const seg=i=>TM.seg[i],c=(i,k)=>TM.seg[i].cap[k],RED='#d5251d',YEL='#ffcc
 const bg=(n,z=1,dx=0,dy=0)=>g.drawImage(IMG[n],-(z-1)*W/2+dx,-(z-1)*H/2+dy,W*z,H*z);
 const shakes=[];function hit(t,a,m=16){if(t>=a&&t<a+.35){const q=(1-(t-a)/.35)**2*m;g.translate(Math.sin(t*95)*q,Math.cos(t*83)*q)}}
 function chart(t){const x=60,y=330,w=960,h=930;const C=piece('chart',w,h,'paper',{seed:12,draw:c=>{c.strokeStyle='rgba(40,60,90,.22)';c.lineWidth=2;for(let i=0;i<=16;i++){c.beginPath();c.moveTo(i*60,0);c.lineTo(i*60,h);c.stroke();c.beginPath();c.moveTo(0,i*60);c.lineTo(w,i*60);c.stroke()}
-  txt('Critical Metals',56,72,54,{al:'left',c:INK,f:SERIF});txt('稀土公司・當天股價（走勢示意）',56,130,32,{al:'left',c:'#6a5c4a',w:700});c.strokeStyle=INK;c.lineWidth=5;c.beginPath();c.moveTo(70,h-90);c.lineTo(w-50,h-90);c.stroke();txt('0%',40,h-122,30,{c:'#6a5c4a',w:700});txt('收盤 16:00',w-130,h-50,32,{c:'#6a5c4a',w:700})}});
+  txt('Critical Metals',56,72,54,{al:'left',c:INK,f:SERIF});txt('稀土公司股價・紐約時間（走勢示意）',56,130,32,{al:'left',c:'#6a5c4a',w:700});c.strokeStyle=INK;c.lineWidth=5;c.beginPath();c.moveTo(70,h-90);c.lineTo(w-50,h-90);c.stroke();txt('0%',40,h-122,30,{c:'#6a5c4a',w:700});txt('收盤 16:00',w-130,h-50,32,{c:'#6a5c4a',w:700})}});
   const z=1+.02*Math.sin(t*.5);at(W/2,y+h/2,-1.2,z,()=>{g.drawImage(C,-C.width/2,-C.height/2);g.translate(-w/2,-h/2);
-  const t0=seg(1).s+.2,up=c(1,3)+.1,pk=c(1,4)+.25,dn=c(3,3)-.05,r=R(4),pts=[];const f=u=>u<.64?790-40*u:u<.8?764-mix(0,516,eo((u-.64)/.16)):248;
+  const t0=seg(1).s+.2,up=c(1,4)+.1,pk=c(1,5)+.25,dn=c(3,3)-.05,r=R(4),pts=[];const f=u=>u<.64?790-40*u:u<.8?764-mix(0,516,eo((u-.64)/.16)):248;
   for(let i=0;i<=70;i++){const u=i/70;pts.push([80+u*690,f(u)+(r()-.5)*(u<.64?26:u>.8?16:26)])}
   let p=t<up?.64*P(t,t0,up-t0):t<pk?mix(.64,.82,P(t,up,pk-up)):mix(.82,1,P(t,pk,3));
   g.save();g.shadowColor='rgba(150,0,0,.35)';g.shadowBlur=10;const q=mark(pts,p,RED,13);g.restore();let e=q;
@@ -14,7 +14,7 @@ function chart(t){const x=60,y=330,w=960,h=930;const C=piece('chart',w,h,'paper'
   if(t>dn+.75)at(300,520,-5,back(P(t,dn+.75,.25)),()=>{const d=stamp('back2','大部分吐回去',70,'#1d6b46');g.drawImage(d,-d.width/2,-d.height/2)});
   });
   // clock tag
-  const ck=t>c(3,0)?'15:50':'15:49';const T=piece('ck'+ck,330,118,'yellow',{seed:31,amp:6,draw:k=>{txt('紐約 '+ck,165,60,58,{c:INK})}});slam(T,t,c(1,1),800,352,4)}
+  const ck=t>c(3,0)?'15:50':'15:49';const T=piece('ck'+ck,520,118,'yellow',{seed:31,amp:6,draw:k=>{txt('12/23（三）'+ck,260,60,58,{c:INK})}});slam(T,t,c(1,1),745,296,3)}
 const SC=[
 // 01 hook
 t=>{const a=0,rip=c(0,4)-.05,cl0=eo(P(t,a-.12,.38)),sh=t>c(0,3)&&t<rip?Math.sin(t*70)*5*P(t,c(0,3),.5):0,op=eo(P(t,rip,.38));hit(t,.26,20);hit(t,rip,26);bg('red',1.04);
@@ -28,7 +28,7 @@ t=>{const a=0,rip=c(0,4)-.05,cl0=eo(P(t,a-.12,.38)),sh=t>c(0,3)&&t<rip?Math.sin(
    if(t>c(0,1)+.25){const p=P(t,c(0,1)+.25,.16),k=stamp('xz','休戰',170,RED);at(0,0,-9+(1-p)*10,mix(2.2,1,eo(p)),()=>g.drawImage(k,-k.width/2,-k.height/2),cl(p*2))}
    g.restore()})};half(false);half(true)},
 // 02
-t=>{g.save();cover(clip('tick',t-seg(1).s,180),0,0,W,H,1.05);g.fillStyle='rgba(12,10,14,.72)';g.fillRect(0,0,W,H);g.restore();hit(t,c(1,4)+.25,14);chart(t)},
+t=>{g.save();cover(clip('tick',t-seg(1).s,180),0,0,W,H,1.05);g.fillStyle='rgba(12,10,14,.72)';g.fillRect(0,0,W,H);g.restore();hit(t,c(1,5)+.25,14);chart(t)},
 // 03
 t=>{cover(clip('tick',t-seg(1).s,180),0,0,W,H,1.05);g.fillStyle='rgba(12,10,14,.74)';g.fillRect(0,0,W,H);chart(t);const s=seg(2).s,p=eo(P(t,s-.05,.4)),out=ei(P(t,seg(2).e-.02,.3));g.fillStyle=`rgba(8,7,10,${.6*p*(1-out)})`;g.fillRect(0,0,W,H);const dy=mix(1500,0,p)+out*1700;
  photo('mine',clip('mine',t-s,165),W/2,640+dy,900,660,-2.4,{seed:21,shade:.3});
@@ -71,11 +71,11 @@ t=>{const s=seg(7).s,v=c(7,2)-.05,n=c(7,6)-.05;
  else{bg('dark');hit(t,c(7,7)+.1,20);photo('port',clip('port',t-n,165),W/2,560,940,560,1.5,{seed:85});photo('chip',IMG.p2105927,W/2,1010,760,500,-3,{seed:87,z:1.05+(t-n)*.02,px:.35});
   [[0,-13],[.18,11]].forEach(([d,r],i)=>{const p=eo(P(t,c(7,7)+d,.25));if(p){const T=cache('tp'+i,1500,116,q=>{poly(torn(4,4,1492,108,4,90+i,'rl'));q.clip();q.drawImage(IMG.yellow,0,600,1080,116,0,0,1500,116);q.fillStyle=INK;q.fillRect(0,8,1500,7);q.fillRect(0,101,1500,7);for(let k=0;k<3;k++)txt('不准賣給中國　✕',260+k*500,60,58,{c:INK})});g.save();g.translate(W/2,i?1130:930);g.rotate(r*Math.PI/180);g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=20;g.beginPath();g.rect(-760,-90,1520*p,180);g.clip();g.drawImage(T,-750,-58);g.restore()}})}},
 // 09
-t=>{const s=seg(8).s,thu=c(8,3)-.05;bg('news',1.05);photo('wh',clip('wh',t-s,180),W/2,570,980,600,1.4,{seed:91,shade:.25,z:1.08+(t-s)*.004});
+t=>{const s=seg(8).s,thu=c(8,4)-.05;bg('news',1.05);photo('wh',clip('wh',t-s,180),W/2,570,980,600,1.4,{seed:91,shade:.25,z:1.08+(t-s)*.004});
  const pg=(k,d,l,col)=>piece(k,760,520,'paper',{seed:k=='tue'?93:95,sides:'b',draw:q=>{q.drawImage(IMG[col],0,300,760,130,0,0,760,130);txt(d,380,68,80,{c:'#fff'});l.forEach((a,i)=>txt(a,380,l.length>1?245+i*130:320,l.length>1?92:140,{f:HAND,w:700,c:INK}))}});
- const B=pg('thu','星期四',['「會帶來很多麻煩」','「但是我會簽」'],'red'),A=pg('tue','星期二',['「再看看」'],'blue'),p=back(P(t,c(8,1)-.05,.3));
+ const B=pg('thu','12/24 星期四',['「會帶來很多麻煩」','「但是我會簽」'],'red'),A=pg('tue','12/22 星期二',['「再看看」'],'blue'),p=back(P(t,c(8,1)-.05,.3));
  if(t>c(8,1)-.05){if(t>thu-.05)put(B,W/2,1110,1);const f=P(t,thu,.55);if(f<1)at(W/2-f*300,1110+ei(f)*1300,-2-f*38,p,()=>g.drawImage(A,-A.width/2,-A.height/2))}
- if(t>c(8,5)){hl(W/2-245,1185,500,92,P(t,c(8,5),.35))}hit(t,c(8,6)+.3,14);slam(stamp('all','國會全票通過',96,RED),t,c(8,6)+.3,W/2,720,-7)},
+ if(t>c(8,7)){hl(W/2-245,1185,500,92,P(t,c(8,7),.35))}hit(t,c(8,8)+.3,14);slam(stamp('all','國會全票通過',96,RED),t,c(8,8)+.3,W/2,720,-7)},
 // 10
 t=>{const s=seg(9).s;bg('red');photo('bj',IMG.p30346248,W/2,790,1000,900,-1.5,{seed:101,z:1.12+(t-s)*.03,py:.6,shade:.45});hit(t,c(9,1)+.15,26);slam(stamp('fz','堅決反制',210,RED),t,c(9,1),W/2,960,-8)},
 // 11
