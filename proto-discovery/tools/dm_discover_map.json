@@ -4,17 +4,20 @@
   "OTARU": {
    "guide": "otaru-from-sapporo-half-day-or-overnight",
    "title": "Otaru from Sapporo: Half Day or Overnight?",
-   "status": "keep_guide",
-   "ready": false,
+   "status": "collection",
+   "ready": true,
    "why": "guide is a choice (half day or overnight) over the whole town: canal, Sakaimachi, market, where to sleep; closest place = otaru-canal, which covers only the canal",
-   "reviewed": true
+   "reviewed": "2026-12-25",
+   "collection": "reel-otaru",
+   "url": "https://japanbystation.com/discover/?r=hokkaido#/c/reel-otaru",
+   "note": "Discover run 25 Dec 14:20: the Otaru collection holds what the guide covers (canal, Sakaimachi, Sankaku Market, music box museum, canal cruise, Tenguyama, places to sleep); collections are per region, so link with ?r=hokkaido"
   },
   "CHITOSE": {
    "guide": "new-chitose-airport-to-sapporo",
    "title": "New Chitose Airport to Sapporo: Train, Bus or Car?",
    "status": "keep_guide",
    "ready": false,
-   "why": "transport comparison (train, bus or car)",
+   "why": "transport comparison; no place or collection gives the train/bus/car answer (checked 25 Dec 14:20)",
    "reviewed": true
   },
   "SNOWFUN": {
@@ -38,7 +41,7 @@
    "title": "Where Sapporo Locals Eat: Markets, Soup Curry and Ramen",
    "status": "keep_guide",
    "ready": false,
-   "why": "list of places to eat",
+   "why": "restaurant list; Discover keeps ordinary restaurants out (checked 25 Dec 14:20)",
    "reviewed": true
   },
   "CHIKAHO": {
@@ -54,7 +57,7 @@
    "title": "Where to Stay in Osaka to Live Like a Local",
    "status": "keep_guide",
    "ready": false,
-   "why": "where-to-stay guide",
+   "why": "where-to-stay guide; Discover has no Osaka stays list (checked 25 Dec 14:20)",
    "reviewed": true
   },
   "ODORI": {
@@ -94,7 +97,7 @@
    "title": "Suica in Hokkaido: Yes in Sapporo and Hakodate, No to Furano or Niseko",
    "status": "keep_guide",
    "ready": false,
-   "why": "IC-card coverage guide",
+   "why": "IC-card coverage guide, no place (checked 25 Dec 14:20)",
    "reviewed": true
   },
   "MARKET": {
@@ -280,9 +283,13 @@
   "ASAHIKAWA": {
    "guide": "sapporo-extra-day-otaru-jozankei-asahikawa",
    "title": "One Extra Day from Sapporo: Otaru for ¥1,600, Jozankei Onsen or Asahikawa's Penguins?",
-   "status": "keep_guide",
-   "ready": false,
-   "why": "guide is a choice / list / transport page, not one place (closest: yukitoro)"
+   "status": "collection",
+   "ready": true,
+   "why": "guide is a choice / list / transport page, not one place (closest: yukitoro)",
+   "collection": "extra-day",
+   "url": "https://japanbystation.com/discover/?r=hokkaido#/c/extra-day",
+   "reviewed": "2026-12-25",
+   "note": "Discover run 25 Dec 14:20: new Hokkaido collection 'One extra day from Sapporo: Otaru, Jozankei or Asahiyama Zoo?' = the guide's three options (otaru-canal, jozankei, asahiyama-zoo); link with ?r=hokkaido"
   },
   "ASAHIKAWAFESTIVAL": {
    "guide": "hokkaido-winter-festivals-2027",
@@ -2566,7 +2573,8 @@
    "title": "What Kyoto People Eat: Nishin Soba From ¥1,300, Saba-Zushi, Yudofu and Obanzai, the Classic and the Local Pick",
    "status": "keep_guide",
    "ready": false,
-   "why": "no Discover place has this guide as its own"
+   "why": "restaurant/dish list; Discover keeps ordinary restaurants out (checked 25 Dec 14:20)",
+   "reviewed": true
   },
   "ODAIBA": {
    "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",

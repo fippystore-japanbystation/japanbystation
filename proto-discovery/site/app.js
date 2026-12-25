@@ -185,6 +185,7 @@ const COLS_HK = [
   { id: "special", t: "Stay Somewhere Special", s: "When the hotel is the trip", f: p => p.tags.includes("stay") || p.tags.includes("special"), img: "park-hyatt-niseko" },
   { id: "reel-snow", t: "Don't ski? 3 ways to play in Sapporo's snow", reel: "6.9k views · 287 saves", s: "The places from our Reel", f: p => ["dome-snow", "takino", "teine"].includes(p.id), img: "dome-snow" },
   { id: "reel-otaru", t: "Going to Otaru this winter?", reel: "16.9k views · 568 saves", s: "The places from our Reel", f: p => p.area === "Otaru" || p.id === "nikka-yoichi", img: "otaru-canal" },
+  { id: "extra-day", t: "One extra day from Sapporo: Otaru, Jozankei or Asahiyama Zoo?", s: "The three options from our guide", f: p => ["otaru-canal", "jozankei", "asahiyama-zoo"].includes(p.id), img: "asahiyama-zoo" },
   { id: "reel-zoo", t: "Going to Asahiyama Zoo this winter?", reel: "8.7k views · 204 saves", s: "The places from our Reel, plus what's nearby", f: p => ["asahiyama-zoo", "blue-pond", "shirahige-falls", "sounkyo-ice"].includes(p.id), img: "asahiyama-zoo" },
 ];
 const SUBS_HK = [["snowplay", "Snow play"], ["animals", "Winter animals"], ["illumination", "Lights"], ["festival", "Ice festivals"], ["onsen", "Snowy onsen"], ["views", "Views"], ["food", "Food"], ["kids", "With kids"], ["nocar", "No car"], ["free", "Free"], ["romantic", "Romantic"]];
@@ -1290,10 +1291,10 @@ const COLS_KY = [
 ];
 const COLS_FK = [
   { id: "eat", t: "Food Experiences", s: "Yatai street stalls and seaside oyster huts", f: p => p.ty === "food" || p.tags.includes("food"), img: "fukuoka-yatai" },
-  { id: "daytrip", t: "Day Trips from Fukuoka", kick: "A day out", s: "Dazaifu, Yanagawa, Yufuin and Beppu", f: p => p.tags.includes("daytrip") || isDay(p), img: "dazaifu-tenmangu" },
+  { id: "daytrip", t: "Day Trips from Fukuoka", kick: "A day out", s: "Dazaifu, Yanagawa, Nagasaki, Yufuin and Beppu", f: p => p.tags.includes("daytrip") || isDay(p), img: "dazaifu-tenmangu" },
   { id: "onsen", t: "Hot Springs", s: "Yufuin and Beppu", f: TAGF("onsen"), img: "beppu-hells" },
-  { id: "kids", t: "Travel with Kids", s: "teamLab and more", f: TAGF("kids", "family"), img: "teamlab-forest-fukuoka" },
-  { id: "rainy", t: "Rainy-Day Fukuoka", s: "Things to do under a roof", f: TAGF("rainy", "indoor"), img: "teamlab-forest-fukuoka" },
+  { id: "kids", t: "Travel with Kids", s: "teamLab, Marine World and an island park", f: TAGF("kids", "family"), img: "teamlab-forest-fukuoka" },
+  { id: "rainy", t: "Rainy-Day Fukuoka", s: "Museums, crafts, teamLab and an aquarium", f: TAGF("rainy", "indoor"), img: "kyushu-national-museum" },
   { id: "free", t: "Free Things to Do", s: "Shrines and town walks", f: TAGF("free"), img: "dazaifu-tenmangu" },
 ];
 const REGIONS = {
@@ -1384,7 +1385,7 @@ const REGIONS = {
     stSub: "Pick your base and see what's around it, open on your dates.", planSub: "When to go · Where to stay · From the airport · Kyoto Station · Bus pass · Day plans",
     worth: ["fushimi-inari","okochi-sanso","gion-corner","uji-gyokuro","byodoin","kurama-kibune","gekkeikan","amanohashidate","joya-no-kane","sanzen-in"], tryQ: ["day trips from Kyoto", "Kyoto without the crowds", "rainy day in Kyoto", "tea in Uji", "sake tasting", "cherry blossom", "Gion evening", "temple markets"],
     first: ["kyoto-where-to-stay-first-trip", "kyoto-station-which-exit", "kansai-airport-to-kyoto", "osaka-to-kyoto-which-train", "fushimi-inari-dawn-day-or-after-dark"] },
-  fukuoka: { name: "Fukuoka", city: "Hakata Station", hub: "st-hakata", heroG: "fukuoka-first-trip-how-many-days-how-to-get-there", cityAreas: [], walkKm: 2, hidden: true,
+  fukuoka: { name: "Fukuoka", city: "Hakata Station", hub: "st-hakata", heroG: "fukuoka-first-trip-how-many-days-how-to-get-there", cityAreas: [], walkKm: 2,
     START: { "st-hakata": "Hakata Station", "st-tenjin": "Tenjin" },
     AREAS: { "": "All of Fukuoka", city: "Hakata, Tenjin & Nakasu", bay: "Momochi & the bay", out: "Day trips" },
     AREA_OF: p => ({ Hakata: "city", Tenjin: "city", "Nakasu / Tenjin": "city", Momochi: "bay", Jigyohama: "bay" })[p.area] || "out",
@@ -1440,6 +1441,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=49").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=50").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
