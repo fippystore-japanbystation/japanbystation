@@ -1797,6 +1797,8 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
  "nikko-and-lake-chuzenji-in-one-day.html":("a Nikko day tour from Tokyo","https://klook.tpx.lu/BeAf8nug"),   # 25 Dec Reels producer: CHUZENJI Reel (nikko winter) = klook/nikko
+ "hiroshima-first-trip-how-many-days-where-to-stay-how-to-get-there.html":("the JR Kansai-Hiroshima Area Pass (only if you come from Osaka or Kyoto and go back)","https://klook.tpx.lu/CS8pOCzP"),   # 25 Dec guides sprint run 9: HIROSHIMAFIRST = klook/japan-rail-pass-when-it-pays-2 (Kansai-Hiroshima pass)
+ "tokyo-to-mt-fuji-highway-bus-how-to-book-which-stop-to-get-off.html":("a Tokyo to Mt Fuji highway bus seat","https://klook.tpx.lu/bpTOFV6x"),   # 25 Dec guides sprint run 9: FUJIBUS = klook/tokyo-fuji-highway-bus
  "kobe-port-tower-tickets-is-it-worth-going-up.html":("a Kobe Port Tower ticket","https://klook.tpx.lu/p8hk2Xsh"),   # 25 Dec guides sprint run 8: PORTTOWER = klook/kobe-port-tower
  "kobe-animal-kingdom-tickets-how-to-get-there-is-it-worth-the-trip.html":("a Kobe Animal Kingdom ticket","https://klook.tpx.lu/zWPySW9x"),   # 25 Dec guides sprint run 8: KINGDOM = klook/kobe-animal-kingdom
  "osaka-river-cruises-which-one-tombori-aqua-liner-or-castle-boat.html":("the Osaka Amazing Pass","https://klook.tpx.lu/5HaFwUOW"),   # 25 Dec guides sprint run 8: TOMBORI = klook/osaka-amazing-pass (pass covers the three boats)
