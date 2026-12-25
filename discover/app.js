@@ -1410,6 +1410,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=45").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=46").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
