@@ -1,0 +1,764 @@
+{
+"at": "2026-12-25T12:23:22.446Z",
+"note": "Compact transcription of the n8n stats webhook (jbs-stats-r2x), fetched 25 Dec ~20:35 MYT inside the browser from the same read-only URL (plain page load stalled again). FB comments all 0. Only 4 FB Reels were posted in the last 24 h (22:03-06:17 UTC). Several IG Reels of 24 Dec (Sapporo edition, Dotonbori, Hiroshima foods, Kyoto sights, etc.) have no FB copy in the API.",
+"ig_account": {
+"followers_count": 1019,
+"media_count": 306
+},
+"fb_page": {
+"followers_count": 38,
+"fan_count": 38
+},
+"ig_cols": [
+"t",
+"first",
+"reach",
+"views",
+"saved",
+"shares",
+"likes",
+"comments",
+"avg_watch_ms"
+],
+"ig": [
+[
+"2026-12-25T11:53",
+"Old Tokyo with your parents? Walk it downhill",
+9,
+102,
+1,
+0,
+0,
+0,
+2201
+],
+[
+"2026-12-25T10:07",
+"Going to Fukuoka? Skip these 3, go here",
+980,
+1197,
+23,
+11,
+7,
+0,
+7840
+],
+[
+"2026-12-25T09:10",
+"3 temple mistakes tourists make in Japan",
+206,
+217,
+0,
+0,
+1,
+0,
+5673
+],
+[
+"2026-12-25T08:15",
+"Sumo in Osaka? No tournament until March",
+154,
+174,
+0,
+0,
+1,
+2,
+4046
+],
+[
+"2026-12-25T06:17",
+"Visiting Gion? Don't walk the side lanes",
+191,
+220,
+1,
+0,
+0,
+0,
+8733
+],
+[
+"2026-12-25T04:27",
+"At a shrine in Japan, don't drink from the ladle",
+413,
+457,
+3,
+0,
+0,
+0,
+8999
+],
+[
+"2026-12-25T02:49",
+"Winter Fuji tour? Skip the 5th Station",
+157,
+173,
+1,
+0,
+0,
+0,
+3527
+],
+[
+"2026-12-25T01:11",
+"Booking Tokyo tickets? Skip these 3 mistakes",
+207,
+235,
+0,
+0,
+0,
+0,
+6150
+],
+[
+"2026-12-24T23:33",
+"2 Kyoto dishes to eat besides matcha",
+525,
+578,
+4,
+0,
+3,
+2,
+6106
+],
+[
+"2026-12-24T22:03",
+"Taxi in Japan? Don't touch the door",
+1526,
+1691,
+15,
+8,
+14,
+0,
+11004
+],
+[
+"2026-12-24T20:20",
+"Packed vs worth it: Sapporo edition",
+2127,
+2486,
+42,
+33,
+31,
+0,
+11258
+],
+[
+"2026-12-24T18:54",
+"Dotonbori at night? Don't follow strangers",
+1006,
+1140,
+3,
+4,
+5,
+0,
+11585
+],
+[
+"2026-12-24T17:12",
+"2 Hiroshima foods to eat besides okonomiyaki",
+1061,
+1151,
+12,
+11,
+9,
+0,
+6843
+],
+[
+"2026-12-24T15:22",
+"In Japan, carry your passport. Police can ask for it",
+344,
+391,
+1,
+0,
+1,
+0,
+8808
+],
+[
+"2026-12-24T14:34",
+"Packed vs worth it: Kyoto sights",
+1078,
+1235,
+28,
+6,
+7,
+0,
+33335
+],
+[
+"2026-12-24T13:31",
+"Sumo hot pot in Tokyo? Go at lunch",
+182,
+199,
+3,
+0,
+2,
+0,
+4180
+],
+[
+"2026-12-24T11:54",
+"Sapporo Snow Festival packed? Try these 2 instead",
+1300,
+1436,
+24,
+6,
+9,
+4,
+7413
+],
+[
+"2026-12-24T10:09",
+"Hiroshima's tram? Don't tap just once",
+356,
+383,
+2,
+0,
+1,
+0,
+7215
+],
+[
+"2026-12-24T08:26",
+"New Year in Osaka? Skip these 3",
+1645,
+1823,
+18,
+15,
+7,
+0,
+9769
+],
+[
+"2026-12-24T04:35",
+"Osaka in February? Land on the 15th",
+190,
+208,
+0,
+1,
+0,
+0,
+5068
+],
+[
+"2026-12-24T02:44",
+"Your first monjayaki? Don't pour it all in",
+747,
+819,
+2,
+0,
+3,
+0,
+10950
+],
+[
+"2026-12-24T01:07",
+"Lake ice festival? Go on a weekday",
+286,
+315,
+5,
+2,
+1,
+0,
+5789
+],
+[
+"2026-12-23T23:34",
+"Onsen (hot spring bath)? Don't do these 2",
+1526,
+1722,
+7,
+5,
+19,
+0,
+11629
+],
+[
+"2026-12-23T20:24",
+"Tokyo in February? Snow, then 20°C",
+1840,
+2034,
+6,
+15,
+6,
+0,
+11882
+],
+[
+"2026-12-23T18:53",
+"Sapporo soup curry? Don't pour it on the rice",
+1939,
+2218,
+19,
+27,
+21,
+2,
+11343
+],
+[
+"2026-12-23T17:19",
+"Overhyped vs worth it: Osaka night views",
+1133,
+1264,
+37,
+10,
+18,
+0,
+9042
+],
+[
+"2026-12-23T15:29",
+"Nikko or Hakone? Winter changes the answer",
+988,
+1124,
+10,
+2,
+4,
+0,
+9631
+],
+[
+"2026-12-23T13:34",
+"Kushikatsu (fried skewers) in Osaka? Don't do this",
+529,
+593,
+2,
+1,
+3,
+0,
+10301
+],
+[
+"2026-12-23T11:49",
+"Kuromon too crowded? 3 markets locals use",
+1650,
+1925,
+50,
+18,
+19,
+2,
+12600
+],
+[
+"2026-12-23T10:01",
+"Penguin tour from Sapporo? Don't book the wrong route",
+1634,
+1831,
+21,
+15,
+12,
+4,
+7336
+],
+[
+"2026-12-23T08:18",
+"Packed vs worth it: Kyoto buses",
+1972,
+2290,
+88,
+12,
+19,
+4,
+11223
+],
+[
+"2026-12-23T06:13",
+"New Year in Japan? These places close",
+806,
+886,
+6,
+6,
+6,
+2,
+6790
+],
+[
+"2026-12-23T04:32",
+"Tokyo markets: skip these 3, go here instead",
+16324,
+19690,
+805,
+287,
+182,
+24,
+15534
+],
+[
+"2026-12-23T02:46",
+"Osaka in January? Plan these 2 nights",
+1650,
+1852,
+16,
+14,
+15,
+4,
+7677
+],
+[
+"2026-12-23T01:12",
+"Sapporo Beer Museum? Order the ¥450 one",
+1193,
+1380,
+19,
+19,
+26,
+0,
+10286
+],
+[
+"2026-12-22T23:33",
+"Tokyo New Year sales? Go on January 2",
+219,
+240,
+2,
+0,
+1,
+0,
+6805
+],
+[
+"2026-12-22T20:29",
+"Kyoto bus pass? Skip it under 5 rides",
+663,
+725,
+8,
+2,
+4,
+0,
+8060
+],
+[
+"2026-12-22T18:48",
+"Winter in Japan? It's dark by 4:30 pm",
+1803,
+1997,
+8,
+30,
+19,
+0,
+10223
+],
+[
+"2026-12-22T17:19",
+"Osaka Amazing Pass? Only with 2 boats",
+569,
+614,
+10,
+2,
+2,
+4,
+6378
+],
+[
+"2026-12-22T15:26",
+"Sapporo's night view? Be up by 4 pm",
+887,
+1030,
+19,
+6,
+10,
+4,
+7401
+]
+],
+"fb_cols": [
+"t",
+"first",
+"kind",
+"fb_queue_id",
+"type",
+"views",
+"reactions",
+"clicks",
+"reel_plays",
+"reel_avg_watch_ms"
+],
+"fb": [
+[
+"2026-12-25T06:17",
+"Visiting Gion? Don't walk the side lanes",
+"reel",
+null,
+"Reel",
+93,
+1,
+1,
+84,
+5489
+],
+[
+"2026-12-25T05:21",
+"In winter, Todaiji's Great Buddha Hall closes at 17:00 and Kasuga Taisha's",
+"text",
+"fb-deer-1",
+"practical (winter hours, Nara)",
+4,
+0,
+0,
+null,
+null
+],
+[
+"2026-12-25T04:28",
+"At a shrine in Japan, don't drink from the ladle",
+"reel",
+null,
+"Reel",
+172,
+0,
+1,
+163,
+8255
+],
+[
+"2026-12-25T01:12",
+"Booking Tokyo tickets? Skip these 3 mistakes",
+"reel",
+null,
+"Reel",
+14,
+1,
+0,
+13,
+5223
+],
+[
+"2026-12-24T22:04",
+"Taxi in Japan? Don't touch the door",
+"reel",
+null,
+"Reel",
+209,
+0,
+0,
+204,
+3084
+],
+[
+"2026-12-24T08:26",
+"New Year in Osaka? Skip these 3",
+"reel",
+null,
+"Reel",
+11,
+1,
+0,
+11,
+6033
+],
+[
+"2026-12-24T06:15",
+"Passport in the hotel safe? Don't",
+"reel",
+null,
+"Reel",
+2,
+0,
+0,
+2,
+6833
+],
+[
+"2026-12-24T05:22",
+"Buying gift boxes in Japan to take home? Since 1 November 2026, tax-fr",
+"text",
+"fb-depachika-2",
+"practical-with-link (rule change checklist)",
+4,
+0,
+0,
+null,
+null
+],
+[
+"2026-12-23T23:35",
+"Onsen (hot spring bath)? Don't do these 2",
+"reel",
+null,
+"Reel",
+3,
+0,
+0,
+3,
+8244
+],
+[
+"2026-12-23T17:19",
+"Overhyped vs worth it: Osaka night views",
+"reel",
+null,
+"Reel",
+211,
+0,
+0,
+195,
+10740
+],
+[
+"2026-12-23T15:29",
+"Nikko or Hakone? Winter changes the answer",
+"reel",
+null,
+"Reel",
+69,
+0,
+0,
+67,
+2084
+],
+[
+"2026-12-23T13:35",
+"Kushikatsu (fried skewers) in Osaka? Don't do this",
+"reel",
+null,
+"Reel",
+127,
+1,
+0,
+120,
+4493
+],
+[
+"2026-12-23T11:50",
+"Kuromon too crowded? 3 markets locals use",
+"reel",
+null,
+"Reel",
+61,
+0,
+0,
+58,
+4776
+],
+[
+"2026-12-23T11:12",
+"New Year's Eve in Osaka?",
+"text",
+"fb-sumiyoshi-1",
+"practical-with-link (dated)",
+4,
+0,
+0,
+null,
+null
+],
+[
+"2026-12-23T10:02",
+"Penguin tour from Sapporo? Don't book the wrong route",
+"reel",
+null,
+"Reel",
+164,
+0,
+0,
+161,
+3325
+],
+[
+"2026-12-23T08:18",
+"Packed vs worth it: Kyoto buses",
+"reel",
+null,
+"Reel",
+44,
+0,
+0,
+42,
+4136
+],
+[
+"2026-12-23T06:14",
+"New Year in Japan? These places close",
+"reel",
+null,
+"Reel",
+6,
+0,
+0,
+5,
+7068
+],
+[
+"2026-12-23T05:29",
+"Nara Park counted about 1,465 deer in July 2025",
+"text",
+"fb-deer-2",
+"deep informative (number opener)",
+2,
+0,
+0,
+null,
+null
+],
+[
+"2026-12-23T04:33",
+"Tokyo markets: skip these 3, go here instead",
+"reel",
+null,
+"Reel",
+5,
+0,
+0,
+null,
+null
+],
+[
+"2026-12-23T03:14",
+"The mistake we'd warn every Enoshima first-timer about",
+"text",
+"fb-enoshima-2",
+"practical-with-link (mistake hook)",
+0,
+0,
+0,
+null,
+null
+]
+],
+"web": {
+"ga4_24dec_full_day": {
+"sessions": 77,
+"engaged": 42,
+"avg_engagement_s": 38,
+"key_events": 1,
+"channels": {
+"Direct": [
+52,
+"15s"
+],
+"Organic Social": [
+14,
+"29s"
+],
+"Unassigned": [
+7,
+"3m20s"
+],
+"AI Assistant": [
+5,
+"31s",
+1
+],
+"Organic Search": [
+2,
+"7s"
+],
+"Referral": [
+2,
+"1m32s"
+]
+}
+},
+"ga4_7d_first_user_source": {
+"direct": 195,
+"facebook/social": 134,
+"chatgpt.com": 22,
+"ig/dm": 15,
+"ig/social": 14,
+"instagram.com": 11,
+"l.instagram.com": 5
+},
+"cloudflare": "not read (signed out)"
+}
+}
