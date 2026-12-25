@@ -340,7 +340,14 @@ const MAP = {
 "klook/nikko-pass-world-heritage-area-or-all": "https://klook.tpx.lu/BeAf8nug",
 "klook/northern-okinawa-in-one-day-bus-tour-or": "https://klook.tpx.lu/bL9addZ1",
 "klook/okinawa-world-gyokusendo-cave-from-naha": "https://klook.tpx.lu/zf9SCYhe",
-"klook/tokyo-street-go-kart-which-driving": "https://klook.tpx.lu/aV2FYNYr"
+"klook/tokyo-street-go-kart-which-driving": "https://klook.tpx.lu/aV2FYNYr",
+"klook/jr-tokyo-wide-pass": "https://klook.tpx.lu/hLGyREds",
+"klook/nikko-pass": "https://klook.tpx.lu/58maYW7O",
+"klook/fuji-q-highland": "https://klook.tpx.lu/cBdCwTm8",
+"klook/kounotori-kinosaki": "https://klook.tpx.lu/IXYD8ovE",
+"klook/kinosaki-onsen-from-osaka-winter-crab": "https://klook.tpx.lu/IXYD8ovE",
+"klook/jr-tokyo-wide-pass-is-it-worth-it-which": "https://klook.tpx.lu/hLGyREds",
+"klook/nikko-pass-world-heritage-area-or-all-2": "https://klook.tpx.lu/58maYW7O"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
