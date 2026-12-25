@@ -3816,3 +3816,4 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 
 ## TRAVEL GEAR ASIA EDITION LIVE (Ling 25 Dec 23:13)
 /shopping-guide/travel-gear-accessories-asia/ = Singapore prices, free 40-piece PDF (22 brands) in the folder, full edition S$22.90 on Gumroad (psexrq, published by Ling). On the hub under Travel Gear; US and Asia pages link to each other. All four shopping pages now have a free PDF: luxury US 50, luxury Asia 50, gear US 40, gear Asia 40. Paid PDFs never go in the repo.
+- 25 Dec 23:25 (Ling): every shopping guide page has 2 mid-page buttons "I want the full guide, <price>" (after the price bars and after "Where the savings are"; data-pos="mid"). The 4 hub cards share one format: number + category title, one sentence, brands / typical saving / free list / full edition. Keep them matching when a guide is added.
