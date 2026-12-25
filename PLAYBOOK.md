@@ -3823,3 +3823,8 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - 26 Dec (Ling 25 Dec 23:37: "v2 很好！我要的就是这样", wants the inside pages in the same style, do NOT switch yet): v2 now has the 4 inner pages /shopping-guide/v2/<slug>/ (noindex), generated from the live v1 pages by brain/shopping-hub/make_inner_v2.py. Text, prices and links are edited ONLY in v1, then re-run make_v2.py and make_inner_v2.py inside site/shopping-guide. Hub photo "Step inside" + buttons → inner page → US/Singapore switch → "Next door" shop → back. Switch to live only when Ling says 换上去.
 
 - 25 Dec 23:54 LIVE (Ling: "全都可以换上原本的地址"): the neon v2 IS now /shopping-guide/ and its 4 guide pages; /shopping-guide/v2/* redirects there. NEVER edit site/shopping-guide/*.html by hand: guide text, prices, links → brain/shopping-hub/v1/<slug>.html; hub → brain/shopping-hub/make_v2.py; then inside site/shopping-guide run make_v2.py and make_inner_v2.py. (This replaces the "only trial, do not switch" lines above.) Roll back: hub-v1.html and v1/*.html are the old pages.
+
+
+## Discover "every city its own world" TRIAL (26 Dec, main chat only)
+- /discover/v3/ is a trial for Ling: noindex, not in the sitemap, not linked. Do NOT link it, copy it over /discover/, or edit its index.html by hand. The live Discover stays as it is until Ling says so.
+- Source: brain/discover-worlds/template.html + make.py (run from repo root; reads site/discover/data.json, 24 Osaka places). Only Osaka is playable; the other 5 doors open the live Discover region.
