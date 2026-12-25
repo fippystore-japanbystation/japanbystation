@@ -2136,7 +2136,8 @@ for _g,(_pl,_pn) in _qvm.items():
     _t=open(_pth,encoding="utf-8").read()
     if 'class="qv"' in _t: continue
     _q=f'<div class="wrap"><a class="qv" href="/discover/#/place/{_pl}" data-dg="guide_to_discover" data-b="quick"><span><b>Short on time? See the quick version</b><small>{_esc_qv(_pn)}: key points, photos and places nearby</small></span><i>→</i></a></div>'
-    _n=re.sub(r'(<p class="lede wrap">.*?</p>)',lambda m:m.group(1)+_q,_t,count=1,flags=re.S)
+    _ki=_t.find('<p class="kr-lab">',_t.find('In short<')) if 'In short<' in _t else -1   # right under the "In short" box (the lede sits two screens down on a phone)
+    _n=_t[:_ki]+_q.replace('<div class="wrap">','<div>',1)+_t[_ki:] if _ki>0 else re.sub(r'(<p class="lede wrap">.*?</p>)',lambda m:m.group(1)+_q,_t,count=1,flags=re.S)
     if _n!=_t: open(_pth,"w",encoding="utf-8").write(_n.replace("</head>",_QVCSS+"</head>",1)); _QV_N[0]+=1
 print("quick-version Discover cards on guides:",_QV_N[0])
 # Hokkaido hub page: one calm card under the jump links
