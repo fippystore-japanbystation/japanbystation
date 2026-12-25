@@ -13,6 +13,7 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 ## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
 - News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
 - Be specific, not general: name the people, countries, parties, places, dates and numbers, and who did or said what.
+- Malaysia now and then (Ling, 25 Dec 21:31): real Malaysian news such as fewer tenants, falling rents or a slowdown, as its own post or a short mention where it fits. A few times a week at most, only with real figures.
 - Economy stays one strong part of the mix; a big story does not need a money angle to qualify. When there is one, use 誰賺 / 誰賠; when there is none (e.g. deaths), end with who gains or loses politically or who pays the price, without joking.
 - Readers: expected mostly Taiwan and Hong Kong, not known yet; check Page insights once there is data. Traditional Chinese, wording both understand.
 - Unchanged: every fact needs 2 sources, claims by one side in a war or dispute are attributed to that side, and the wording rules below still apply.
@@ -24,9 +25,18 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 - Short sentences grouped in 2–3 lines, blank line between groups.
 - Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
 - NO source line. Write the place's own time (美國時間 / 當地時間).
-- 我鄰居: a nameless third person who half-understands or repeats hearsay. NOT in every post (Ling, 25 Dec 21:30): use him only when the story suits a joke, then up to 2 short funny moments. If the story is about deaths, injuries, war victims or disasters, leave him out of the WHOLE post. Never named. His wrong claim is followed by the facts. New jokes every time.
+- 我鄰居: a nameless third person who half-understands or repeats hearsay. NOT in every post (Ling, 25 Dec 21:30): use him only when the story suits a joke, then up to 2 short funny moments. If the story is about deaths, injuries, war victims or disasters, leave him out of the WHOLE post. The verdict on who is right or wrong is OURS, never his. Never named. His wrong claim is followed by the facts. New jokes every time.
 - Bold, clear stance of our own in EVERY post, serious ones included (say who is right or wrong and why); do not try to please everyone; no extreme wording, no insults to a people or religion, no stock tips. Accused people: say only what prosecutors allege and that it is not decided. Opinion is clearly ours.
 - No plagiarism: own words, never copy an article.
+
+## Must not read like AI (Ling has said this repeatedly) — but it must have real content
+- Substance first: every section carries a concrete fact, number, name or a real argument. No filler, no empty wisdom.
+- Avoid the pattern 「不是 X，是 Y」/「這不是…而是…」 (at most once per post, never in the 我直接講結論 line). example-post1.txt uses it: copy its layout and tone, not that sentence.
+- No neat paired slogan at the end of every section; at most one memorable line per post. No strings of three, no 「背後是…」「值得深思」「總的來說」「在這個…的時代」「讓我們」.
+- Talk like a person at a coffee shop: plain spoken words, uneven sentence lengths, a direct 「我覺得」, sometimes a blunt short line. Say it once, do not restate it.
+- Vary openings, 【小標題】 wording, the number of sections (4–6) and the 誰賺 / 誰賠 ending from post to post, so 6 posts in a day do not look stamped from one mould. Dividers, 我直接講結論 and the closing question stay.
+- Do not invent personal experiences for the writer. The neighbour is the only made-up figure.
+- Last step: read it aloud in your head; rewrite any sentence nobody would actually say.
 
 ## Image (one per post, 1080x1350)
 `python3 mkimg.py out.jpg photo.jpg "50% 50%" "白色第一行" "黃色<br>兩行" 116`. Direct headline. Real photos under a free licence only (Pexels). No news-agency photos, no politicians or other public figures, no identifiable strangers in a bad light, no logos, no "資料照片" caption, no drawings. Look at the image before use. Save as brain/img2/news-<slug>.jpg and push first (raw.githubusercontent.com .../studio/brain/img2/...).
