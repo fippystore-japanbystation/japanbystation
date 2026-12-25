@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "fukuoka-skip-these-3-go-here",
+ "format": "vs",
+ "test": "vs-skip",
+ "viral": false,
+ "keyword": "FUKUOKAFIRST",
+ "guide": "fukuoka-first-trip-how-many-days-how-to-get-there",
+ "music": "m_tokyostroll.mp3",
+ "series": "Fukuoka this winter",
+ "angle": "city-edition",
+ "opening_type": "f-skip-go-here",
+ "hook_type": "SKIP / GO HERE (wording A), Fukuoka edition, 3 pairs; rotation after nara (D) and tokyo new year (P). New city (no vs Reel for Fukuoka yet).",
+ "opening_clip": "pexels:41050702 yakitori skewers smoking on a charcoal grill, Japanese signs (moving, no faces)",
+ "emph": [
+  "6",
+  "1591",
+  "¥480",
+  "¥1,000"
+ ],
+ "pronounce": [
+  "Nakasu",
+  "Tenjin",
+  "Dazaifu",
+  "yatai",
+  "Fukuoka"
+ ],
+ "promise": "vs Reel (SKIP / GO HERE), Fukuoka edition. Facts from our guides: fukuoka-yatai-how-they-work (checked 24 Nov 2026: Nakasu riverside row busiest 19:00-22:00; Tenjin Watanabe-dori at 18:00 while stalls finish setting up = best time to get a seat; 18:00-19:00 easiest way in; most stalls cash only, only ~10% take cards), dazaifu-tenmangu-from-fukuoka-how-to-get-there-how-long (checked 24 Dec 2026 on the shrine's site: Sou Fujimoto temporary hall with trees on the roof listed as being dismantled; 1591 main hall restoration over, worship at the front again from 19 Sep 2026; shrine free, gates 6:30; Nishitetsu from Tenjin ~30 min ¥480), fukuoka-tower-tickets-hours-best-time-how-to-get-there (checked 24 Dec 2026: ¥1,000, no time limit upstairs, be at the counter ~30 min before sunset for daylight + sunset + city lights; skip on a cloudy day). DM FUKUOKAFIRST = first-trip guide: how many days, Tokyo/Osaka to Fukuoka, airport to city, subway lines + card day pass, first sights = more than the Reel.",
+ "hook": {
+  "tag": "FUKUOKA EDITION",
+  "lines": [
+   "Going to Fukuoka?",
+   "Skip these 3, go here"
+  ],
+  "short": "Fukuoka:|skip these 3"
+ },
+ "cover": {
+  "title": "Going to Fukuoka?|[Skip these 3, go here]",
+  "category": "FUKUOKA THIS WINTER",
+  "color": "sun",
+  "clip": "fk_nakasu_2015.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fk_41050702.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Going to Fukuoka? Skip these three. Go here.",
+     "Going to Fukuoka? Skip these 3. Go here."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fk_nakasu_2015.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Nakasu stalls, 7–10 pm"
+     }
+    ],
+    [
+     "fk_nakasu_row.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Nakasu riverside row"
+     }
+    ],
+    [
+     "fk_tenjin_2025.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Tenjin stalls at 6 pm"
+     }
+    ],
+    [
+     "fk_tenjin_2026.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Watanabe-dori, Tenjin"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Nakasu's river food stalls at eight. Busiest from seven to ten.",
+     "One: Nakasu's river stalls at 8? Busiest 7 to 10."
+    ],
+    [
+     "Go to Tenjin at six instead, as they set up. Easiest seats.",
+     "Tenjin at 6 instead, as they set up. Easiest seats."
+    ],
+    [
+     "Most are cash only.",
+     "Most are cash only."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Tenjin's stalls at 6 pm",
+    "small": "Easiest seats · cash only"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fk_dz_temp.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Forest-roof hall: coming down"
+     }
+    ],
+    [
+     "fk_dz_honden.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "1591 main hall, open again"
+     }
+    ],
+    [
+     "fk_dz_bridge.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Dazaifu's forest-roof hall. It's being taken down.",
+     "Two: Dazaifu's forest-roof hall? Coming down."
+    ],
+    [
+     "Go for the 1591 main hall. It reopened in September.",
+     "Go for the 1591 main hall. Reopened in September."
+    ],
+    [
+     "Free, thirty minutes from Tenjin, four eighty yen.",
+     "Free. 30 min from Tenjin, ¥480."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Dazaifu's 1591 hall",
+    "small": "Free · ¥480 train from Tenjin"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fk_ft_before.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Fukuoka Tower, midday"
+     }
+    ],
+    [
+     "fk_ft_sunset.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "30 min before sunset"
+     }
+    ],
+    [
+     "fk_ft_illum.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: going up Fukuoka Tower at midday, for one thousand yen.",
+     "Three: Fukuoka Tower at midday, ¥1,000?"
+    ],
+    [
+     "Go half an hour before sunset instead. No time limit, so one ticket gets the sunset and the lights.",
+     "30 min before sunset instead. No time limit: sunset + lights."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Fukuoka Tower at sunset",
+    "small": "¥1,000 · no time limit"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fk_34608546.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Fukuoka guide.",
+     "Comment DM for our full Fukuoka guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Going to Fukuoka? Skip these 3, go here 🏮⛩️\nFukuoka this winter\n\n1️⃣ Nakasu's riverside stalls at 8 pm → Tenjin's stalls at 6 pm\nThe yatai (street food stalls) on the Naka River are busiest from 19:00 to 22:00. Walk Watanabe-dori in Tenjin around 18:00 while the stalls finish setting up: it's the easiest time to get a seat. Then go to Nakasu later for the lanterns on the river. Most stalls are cash only, and many close when it rains.\n\n2️⃣ Dazaifu's forest-roof hall → the 1591 main hall\nThe temporary hall with trees on its roof is being taken down. The shrine's 1591 main hall has finished its restoration, and worship at the front started again in September. The shrine is free, gates open 6:30; Nishitetsu train from Tenjin, about 30 minutes, ¥480. New Year is the peak: expect big crowds 1–3 January.\n\n3️⃣ Fukuoka Tower at midday → 30 minutes before sunset\n¥1,000 for adults, and there's no time limit upstairs, so one ticket covers the bay in daylight, the sunset and the city lights. Skip it on a cloudy day. About 25 minutes by bus from Hakata Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Fukuoka guide: how many days, getting there from Tokyo or Osaka, and the airport to the city.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Yoshikazu TAKADA (CC BY 2.0), Hirho (CC BY-SA 4.0 / CC BY 4.0), 水だらけのプール (CC0), ScribblingGeek (CC BY-SA 4.0), Immanuelle (CC BY 4.0), Steffen Flor (CC BY-SA 4.0), Nissy-KITAQ (CC BY-SA 3.0).\n\n#Fukuoka #Hakata #Dazaifu #JapanTravel #KyushuTravel",
+ "clip_sources": {
+  "fk_41050702.mp4": "Pexels video 41050702 (yakitori grill), trimmed 13 s",
+  "fk_34608546.mp4": "Pexels video 34608546 (lantern-lit restaurant entrance)",
+  "fk_nakasu_2015.jpg": "Commons: Nakasu Yatai Stalls (19979437930).jpg, Yoshikazu TAKADA, CC BY 2.0",
+  "fk_tenjin_2025.jpg": "Commons: Watanabe Dōri the Fukuoka Hakata Yatai near the Nishinippon Watanabe Bldg Tenjin 1-chōme Chūō-ku Fukuoka 20251001.jpg, Hirho, CC BY-SA 4.0",
+  "fk_nakasu_row.jpg": "Commons: Seiryū Park Fukuoka Hakata Yatai along Naka River Nakasu 1-chōme Hakata-ku Fukuoka 20250401 180028.jpg, Hirho, CC BY-SA 4.0",
+  "fk_dz_temp.jpg": "Commons: Dazaifu tenmangu shrine temporary main hall.jpg, 水だらけのプール, CC0",
+  "fk_dz_honden.jpg": "Commons: Dazaifu Tenmangu Shrine Honden (Main Prayer Hall).jpg, ScribblingGeek, CC BY-SA 4.0",
+  "fk_dz_bridge.jpg": "Commons: Dazaifu Tenmangu-Bridge.jpg, Immanuelle, CC BY 4.0",
+  "fk_ft_before.jpg": "Commons: Fukuoka Tower Before Sunset.jpg, Steffen Flor, CC BY-SA 4.0",
+  "fk_ft_sunset.jpg": "Commons: Seaside Momochi Seaside Park Fukuoka Tower and Marizon at sunset Sawara-ku Fukuoka 20240116.jpg, Hirho, CC BY-SA 4.0",
+  "fk_ft_illum.jpg": "Commons: Fukuoka tower Illumination.jpg, Nissy-KITAQ, CC BY-SA 3.0",
+  "fk_tenjin_2026.jpg": "Commons: Watanabe Dōri The Yatai near Nishinippon Watanabe Building Tenjin 1-chōme Chūō-ku Fukuoka 20260414.jpg, Hirho, CC BY 4.0"
+ }
+}
