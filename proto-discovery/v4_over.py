@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "hokudai-museum": "Meet a Life-Size Mammoth at Hokkaido University's Free Museum",
+ "murin-an": "Look Across Murin-an's Lawn to the Higashiyama Hills",
+ "matsuo-taisha": "Pray at the Sake Brewers' Shrine and Walk Its Rock Gardens",
+ "taizoin": "Sip Matcha by Taizo-in's Zen Gardens",
+ "kimono-forest": "Walk Among 600 Glowing Kimono-Fabric Pillars at Night",
+ "kyocera-museum": "Spend a Rainy Afternoon in Kyoto's 1933 Art Museum",
+ "museum-of-kyoto": "Stroll a Recreated Edo Street of Kyoto Shops",
+ "ujigami-shrine": "Visit Japan's Oldest Surviving Shrine Across the Uji River",
+ "tokyo-go-kart": "Drive a Street Go-Kart Through Tokyo Traffic",
  "hasedera-nara": "Climb Hase-dera's Lantern-Lit Covered Stairway",
  "muroji": "Find the Little Red Pagoda of Muro-ji in the Nara Hills",
  "omiwa-shrine": "Pray Where the Mountain Itself Is the God",
@@ -156,6 +165,14 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "hokudai-museum": dict(walk="About 10 min on foot from Sapporo Station's North exit (West gates)"),
+ "murin-an": dict(walk="About 7 min on foot from Keage Station (Tozai Line)"),
+ "matsuo-taisha": dict(walk="Near Hankyu Matsuo-taisha Station; city bus 28 or 71 to Matsunootaisha-mae"),
+ "taizoin": dict(walk="About 7 min on foot from JR Hanazono Station"),
+ "kimono-forest": dict(walk="At Randen Arashiyama Station, on the main street"),
+ "kyocera-museum": dict(walk="About 8 min on foot from Higashiyama Station (Tozai Line)"),
+ "museum-of-kyoto": dict(walk="About 3 min on foot from Karasuma Oike Station; 7 min from Hankyu Karasuma"),
+ "ujigami-shrine": dict(walk="About 10 min on foot from Keihan Uji Station, across the river"),
  "hasedera-nara": dict(walk="About 15 min on foot from Kintetsu Hasedera Station"),
  "muroji": dict(walk="About 5 min on foot from the Murouji-mae bus stop (bus from Kintetsu Muroguchi-Ono)"),
  "omiwa-shrine": dict(walk="About 5 min on foot from JR Miwa Station"),

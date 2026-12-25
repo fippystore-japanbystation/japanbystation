@@ -45,8 +45,8 @@
   "tempozan-wheel": "-",
   "osaka-history-museum": "-",
   "moerenuma": "-",
-  "kahaku": "-",
-  "ueno-zoo": "-",
+  "kahaku": "tokyo-ic-card-or-subway-pass",
+  "ueno-zoo": "tokyo-ic-card-or-subway-pass",
   "toy-museum": "-",
   "t38": "-",
   "clock-tower": "-",
@@ -188,7 +188,7 @@
   "hozanji": "-",
   "jindaiji": "-",
   "tanukikoji": "-",
-  "ameyoko": "-",
+  "ameyoko": "tokyo-ic-card-or-subway-pass",
   "sankaku-market": "-",
   "takinami": "-",
   "letao": "-",
@@ -203,7 +203,16 @@
   "daitokuji": "-",
   "kyoto-station-skyway": "-",
   "hakodate-tropical-garden": "-",
-  "zojoji-setsubun": "tokyo-ic-card-or-subway-pass"
+  "zojoji-setsubun": "tokyo-ic-card-or-subway-pass",
+  "murin-an": "-",
+  "matsuo-taisha": "-",
+  "taizoin": "-",
+  "kimono-forest": "-",
+  "kyocera-museum": "-",
+  "museum-of-kyoto": "-",
+  "ujigami-shrine": "-",
+  "tokyo-national-museum": "tokyo-ic-card-or-subway-pass",
+  "hokudai-museum": "-"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -699,6 +708,15 @@
     [
      "See the Freepass on Klook",
      "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+    ]
+   ]
+  },
+  "tokyo-go-kart": {
+   "t": "If your permit is sorted, the Akihabara street go-kart tour can be booked in English on Klook.",
+   "opts": [
+    [
+     "See the go-kart tour on Klook",
+     "https://japanbystation.com/go/klook/tokyo-go-kart"
     ]
    ]
   }
