@@ -1,0 +1,11 @@
+{
+ "slug": "kanazawa-winter-skip-these-3-go-here",
+ "spec": "reel/specs/kanazawa-winter-skip-these-3-go-here.json",
+ "video": "reel/out/kanazawa-winter-skip-these-3-go-here.mp4",
+ "why_in_set": "v3 run 26 Dec ~01:00 MYT: first Kanazawa Reel, vs SKIP/GO HERE winter edition (Kenrokuen 6:00 free entry, free castle park + Saturday lights, inside Shima teahouse)",
+ "judge": {
+  "J1 visuals match each sentence (Kenrokuen lantern in snow, Mayumizaka gate, yukitsuri, castle Ishikawa-mon + Gyokusen'inmaru in snow, Higashi Chaya street, teahouse interior, Kenrokuen at dusk)": {"pass": true, "why": "all real Kanazawa Commons photos except the 5-s snowfall-on-a-roof clip (unlabelled generic Japan); teahouse interior labelled generically, not as Shima"},
+  "J2 facts from sources checked this run (our Kenrokuen, castle park and Higashi Chaya guides, checked on official pages 11-25 Dec 2026)": {"pass": true, "why": "6:00-7:45 free Nov-Feb, ¥320, park free every day, Saturday lights to 21:00, Shima 1820 ¥600 ~15 min every day"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "only small distant figures on the castle bridge and the teahouse street"}
+ }
+}
