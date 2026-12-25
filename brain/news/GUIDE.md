@@ -1,0 +1,33 @@
+# 誰賺誰賠｜國際財經 — daily posts guide (separate from Japan by Station)
+Page: https://www.facebook.com/BeneathTheLedger (profile id 61597926095470). Report to Ling in simplified Chinese; posts are published in TRADITIONAL Chinese (Taiwan wording: 川普, 晶片, 飛彈, 煞車片, 網路).
+Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Example he approved: `example-post1.txt`. Always read it first.
+
+## Each daily run
+1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
+2. Pick 6 stories from the last 2–3 days: international economy/business/companies/trade/markets, lively and mixed (not 6 on the same country). First use unpublished files in ready/ whose facts still hold. Follow up earlier stories when there is real news.
+3. Facts: at least 2 reliable sources per story, checked in this run. Keep a source list in log.md, NOT in the post. If a fact is unclear, drop it. If a story went out of date, rewrite or skip it. Never fill a slot with a weak or unverified story; fewer posts is fine.
+4. Write, make image, schedule in Facebook at 09:00, 11:00, 13:00, 16:00, 19:00, 22:00 MYT (skip times already past or already filled).
+5. log.md: date, time, topic, stance, sources, image photo id. Move used files from ready/ to done/. `python3 jbs.py save "News page: daily posts"`.
+6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
+
+## Post layout (900–1,000 characters)
+- Line 1: what happened (hook). Line 2: `#我直接講結論：` + our verdict. No blank line between them.
+- Divider `= = = = = = = = = = = =` with a blank line before and after, between every section.
+- Story section; then 【小標題】 sections explaining why; then 【我的看法：…】; then 誰賺 / 誰賠, "我們會繼續追", one easy question.
+- Short sentences grouped in 2–3 lines, blank line between groups.
+- Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
+- NO source line. Write the place's own time (美國時間 / 當地時間).
+- 我鄰居: a nameless third person who half-understands or repeats hearsay; 2 short funny moments per post. Never named. Never in passages about death or injury. His wrong claim is followed by the facts. New jokes every time.
+- Bold, clear stance; do not try to please everyone; no extreme wording, no insults to a people or religion, no stock tips. Accused people: say only what prosecutors allege and that it is not decided. Opinion is clearly ours.
+- No plagiarism: own words, never copy an article.
+
+## Image (one per post, 1080x1350)
+`python3 mkimg.py out.jpg photo.jpg "50% 50%" "白色第一行" "黃色<br>兩行" 116`. Direct headline. Real photos under a free licence only (Pexels). No news-agency photos, no politicians or other public figures, no identifiable strangers in a bad light, no logos, no "資料照片" caption, no drawings. Look at the image before use. Save as brain/img2/news-<slug>.jpg and push first (raw.githubusercontent.com .../studio/brain/img2/...).
+
+## Scheduling in the built-in browser (own background tab)
+1. preview_start the Page URL. Click the avatar (top right), JS-click `[aria-label^="Switch to 誰賺誰賠"]`, wait 10 s. CHECK the composer says 誰賺誰賠 before every post; never post news as Japan by Station.
+2. Open https://www.facebook.com/post/create. Paste the text into the contenteditable with a ClipboardEvent('paste') + DataTransfer text/plain. Load the raw image with crossOrigin='anonymous' → canvas → toBlob → File → input[type=file] + change event. Confirm the text is identical and the image shows.
+3. "More post options" (narrow window) or "Schedule" → Schedule for later → click a suggested time to fill the date → set the right date → triple-click Time, type HH:MM, pick it from the list → Done → "Schedule Post" (real mouse clicks). Expect "Your post is scheduled."
+4. Check Planner in Creator Dashboard first and last so nothing is scheduled twice.
+5. At the end switch back: avatar → `[aria-label="Switch to Japan by Station"]`, verify, close the tab.
+Never type passwords, never boost or pay, never accept terms. If signed out or the computer is off, stop and tell Ling plainly.
