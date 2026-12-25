@@ -15,7 +15,7 @@ P=[]
 for i,(a,b,s,m,n) in W.items():
     p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     o=dict(i=i,n=n,a=p['area'],v=p['v'],im=p['img'],cr=p.get('credit',''),w=p['hook'],h=v.get('hours') or '',p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0]],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
-    if bk: o['b']=[bk['t'],bk['opts'][0][1],LB.get(bk['opts'][0][1].split('/')[-1],'See tickets on Klook')]
+    if bk: o['b']=[bk['t'],bk['opts'][0][1],LB.get(bk['opts'][0][1].split('/')[-1],'See tickets')]
     P.append(o)
 J=json.dumps(P,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 T=open('brain/discover-worlds/template.html').read()
