@@ -25,13 +25,17 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 - Short sentences grouped in 2–3 lines, blank line between groups.
 - Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
 - NO source line. Write the place's own time (美國時間 / 當地時間).
-- 我鄰居: a nameless third person who half-understands or repeats hearsay. NOT in every post (Ling, 25 Dec 21:30): use him only when the story suits a joke, then up to 2 short funny moments. If the story is about deaths, injuries, war victims or disasters, leave him out of the WHOLE post. The verdict on who is right or wrong is OURS, never his. Never named. His wrong claim is followed by the facts. New jokes every time.
+- 我鄰居 (Ling, 25 Dec 21:33; replaces earlier versions): a nameless third person, NOT a 100% comic character. Not needed in every post. Two modes:
+  - Light story: he half-understands, repeats hearsay or has an odd idea; up to 2 short funny moments, new jokes every time. A wrong claim is followed by the facts.
+  - Serious story (some people hurt or killed, but not a disaster or mass-casualty event): he may appear once, indirectly, to discuss: a plain, sensible question from an outsider that a reader would also ask, which the post then answers with facts. No joke, no hearsay, no silly remark.
+  - Disaster, massacre, many deaths: leave him out by default. If he is used at all, serious question only.
+  - The verdict on who is right or wrong is OURS, never his. Never named.
 - Bold, clear stance of our own in EVERY post, serious ones included (say who is right or wrong and why); do not try to please everyone; no extreme wording, no insults to a people or religion, no stock tips. Accused people: say only what prosecutors allege and that it is not decided. Opinion is clearly ours.
 - No plagiarism: own words, never copy an article.
 
 ## Must not read like AI (Ling has said this repeatedly) — but it must have real content
 - Substance first: every section carries a concrete fact, number, name or a real argument. No filler, no empty wisdom.
-- Avoid the pattern 「不是 X，是 Y」/「這不是…而是…」 (at most once per post, never in the 我直接講結論 line). example-post1.txt uses it: copy its layout and tone, not that sentence.
+- NEVER use 「不是 X，是 Y」/「這不是…而是…」/「不是…只是…」 as a rhetorical turn (Ling spotted it as the main AI giveaway). Say the Y directly. Search every draft for 不是 before scheduling and rewrite each such sentence. example-post1.txt and done/2-meta.txt predate this rule: copy layout and tone, not that sentence.
 - No neat paired slogan at the end of every section; at most one memorable line per post. No strings of three, no 「背後是…」「值得深思」「總的來說」「在這個…的時代」「讓我們」.
 - Talk like a person at a coffee shop: plain spoken words, uneven sentence lengths, a direct 「我覺得」, sometimes a blunt short line. Say it once, do not restate it.
 - Vary openings, 【小標題】 wording, the number of sections (4–6) and the 誰賺 / 誰賠 ending from post to post, so 6 posts in a day do not look stamped from one mould. Dividers, 我直接講結論 and the closing question stay.
