@@ -3368,3 +3368,8 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - Ling: "慢慢开始全部都要带送他们去 Discover，而不再是之前旧的那个网站，那个很难读。Discover 他们才可以看得快。" The old long guide pages are hard to read; Discover is quick to read. Goal: the FIRST link of every DM is a Discover page. Gradual, not a bulk switch.
 - DISCOVER AGENTS (content + audit): every run, make more keywords DM-ready in proto-discovery/tools/dm_discover_map.json, most-used keywords first. A keyword is ready when its Discover page (place page, or a collection for "3 places" / choice guides) gives what the Reel promised without opening the old guide. Report the ready count in each log entry (25 Dec 11:20: 128 of 584).
 - Main chat: extends build.py for collection URLs when they arrive; second link is already Discover where there is no booking line (n8n 833e8d24).
+
+## TARGET 25 Dec 11:26 (Ling): 60 REAL VISITORS A DAY BY 8 JAN
+- Ling: "我的目标是2个星期后必须要达到60个" (said right after the GA reading: about 25–30 real visitors a day now, after removing bots, our own checks and Ling himself). Main chat reads this as 60 real visitors a day on japanbystation.com by 8 Jan 2027, next to the 20 affiliate clicks a day target.
+- What moves it: more people sending "DM" (Reels with general topics and a clear DM ending), more of them opening the link (short DM, Discover page first), the bio link and /links, Facebook 5 a day, Pinterest. All producers: every piece must give a reason to open the site.
+- Main chat reports real visitors a day (GA4 users minus China and Malaysia) in each daily report.
