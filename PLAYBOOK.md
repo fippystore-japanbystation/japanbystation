@@ -3799,3 +3799,7 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - 26 Dec ~04:51–05:20 MYT (Reels producer): Instagram not re-read (newest live ≈ item 190 → ~38 waiting) → buffer ≥ 20 → made 1. OLDCAPS list empty; booking-page round done. The day's VIRAL TRAVEL Reel (26 Dec's viral shopping was made at 00:20). Grader PASS, queued v3, media 200 (9.6 MB) + cover 200, live in reels-queue.json:
   tokyo-8am-arrival-drop-your-bags-first — viral (test direct a-or-b), LUGGAGE → tokyo-early-arrival-luggage (had no Reel). Title "Landing in Tokyo at 8 a.m.? Drop your bags first" (spoken hook "Tokyo at 8 a.m.? Drop your bags first." = 8 words). 1 hotel with a front desk keeps bags before check-in, free, same day, check the FAQ, drop on the way from the airport · 2 apartment: the flat we checked has no staff/no storage, check-in 16:00 → 8 h with the suitcase; ask the host in writing or an L locker ~¥1,000 (first to last train). Guide keeps more: Ueno locker counts by gate, reservable lockers, same-day airport delivery ¥4,500. 33.3 s. Placed 203 (after Kyoto Station gifts, before sushi; no Tokyo/viral neighbour, ~2 slots from the suitcase-forwarding viral at 216).
   Footage notes in reel/USED-MEDIA.md. Kit note: add-reel takes > 2 min (media push) — run it in the background and poll.
+
+
+## 誰賺誰賠 Facebook Page (25 Dec 2026)
+Handled in its own chat, not by Japan by Station agents or the main chat. Files: brain/news/. Do not edit them. If Facebook is acting as 誰賺誰賠, switch to Japan by Station before doing JBS work.
