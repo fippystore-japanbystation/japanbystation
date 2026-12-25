@@ -35,7 +35,7 @@ add("donburi-yokocho", "Donburi Yokocho", "food", HM,
     av=A(hours="Most counters about 7:00–14:00", status="partial", checked="2026-12-13", src=HM, note="Each shop sets its own days off (most say 'irregular')."))
 for (id, n, ja, dish, hrs, pr, pay, extra, fam) in [
     ("chamu", "Chamu (Donburi Yokocho)", "朝市の味処 茶夢", "Hakodate-don (uni, ikura, crab) ¥2,100; squid sashimi set ¥1,300", "7:00–14:00", "¥1,300–2,100", "Cash or PayPay only", "A 15-seat counter; each order comes with a small handmade side.", ""),
-    ("umako-yasube", "Umako to Yasube (Donburi Yokocho)", "馬子とやすべ", "Ika-somen (squid cut like noodles); five-colour bowl with crab ¥2,800", "Published 6:00–15:00 are summer hours", "About ¥2,800", "", "47 seats with raised tatami and a first floor: the one for groups.", "Groups: 47 seats with raised tatami"),
+    ("umako-yasube", "Umako to Yasube (Donburi Yokocho)", "馬子とやすべ", "Ika-somen (squid cut like noodles); five-colour bowl with crab ¥2,800", "6:00–15:00 (summer hours)", "About ¥2,800", "", "47 seats with raised tatami and a first floor: the one for groups.", "Groups: 47 seats with raised tatami"),
     ("hakodate-bukkake", "Hakodate Bukkake (Donburi Yokocho)", "朝市食堂 函館ぶっかけ", "Daimyo-mori ¥2,970; black cod set ¥1,870; hokke sashimi ¥968", "7:00–14:00", "¥968–2,970", "Cards accepted", "Run by a seafood wholesaler; cooked breakfasts too.", ""),
     ("ikura-tei", "Ikura-tei (Donburi Yokocho)", "いくら亭", "Homemade salmon roe; ramen-and-bowl set ¥1,780", "7:00–14:00 in winter", "About ¥1,780", "", "The shop calls its ramen a hidden favourite.", "")]:
     add(id, n, "food", HM, dish.split(";")[0] + ".", f"{extra} {dish}. Hours {hrs}. Prices from the market's own shop pages.", "45 min", ["nocar", "seafood", "breakfast", "indoor"], al=[ja],

@@ -50,7 +50,8 @@ add("kiyomizu-dera", "Kiyomizu-dera", "sight", "Higashiyama", KD,
     "Kyoto's classic temple view: the main hall's wooden stage looks across the valley to the Oku-no-in, with the Otowa waterfall falling in three streams below. The gates open at 6:00 all winter, long before the tour buses. From the Gojozaka stop, turn off the main shopping slope onto Chawanzaka, lined with pottery shops and much quieter.",
     "1–1.5 hours", ["temple", "views", "photo", "history", "kids", "autumn"], al=["Kiyomizu-dera", "Kiyomizudera", "Kiyomizu", "Otowa waterfall", "Chawanzaka"],
     hl=["6:00–18:00 from 1 Dec to 26 March", "¥500 adults, ¥200 primary and junior high", "Bus 206 or 100 to Gojozaka ¥230, then about 10 min uphill", "Weekends: EX100 express from stop D1, about 12 min, ¥500", "No night viewing in winter (spring, mid-August, late November only)"],
-    av=A(hours="6:00–18:00 (1 Dec – 26 Mar)", price="¥500", status="verified", checked="2026-12-12", src=KD), q="清水寺")
+    av=A(hours="6:00–18:00 (1 Dec – 26 Mar)", price="¥500", status="verified", checked="2026-12-12", src=KD), q="清水寺",
+    img=("https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Kiyomizudera_Snow.JPG/1280px-Kiyomizudera_Snow.JPG", "Photo: 애콜라이트, CC BY-SA 3.0, via Wikimedia Commons"))   # audit 25 Dec: the hero showed the Chawanzaka lane, not the temple; this is our guide's own hero (main hall and stage in snow)
 KK = "kinkakuji-from-kyoto-station"
 add("kinkakuji", "Kinkaku-ji (Golden Pavilion)", "sight", "Kitayama", KK,
     "The gold-leaf pavilion over its pond, ¥500, 9:00–17:00 every day; snow mornings are the prize.",
