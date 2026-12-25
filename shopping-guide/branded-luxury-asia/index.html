@@ -475,7 +475,7 @@ return `<div class="rc rv" style="--d:${k*0.08}s" role="img" aria-label="${esc(b
 <div class="rr u"><div class="t">Singapore price</div><i class="bar" style="width:100%"></i><span>${usd(u)}</span></div>
 <div class="rr j"><div class="t">Japan price</div><i class="bar" style="--d:.25s;width:${w(j)}%"></i><span>${usd(j)}</span></div>
 <div class="rr a"><div class="t">After the tax refund</div><i class="bar" style="--d:.5s;width:${w(a)}%"></i><span>${usd(a)}</span></div>
-<div class="tot">You keep <span class="cnt" data-to="${Math.round(u-a)}" data-pre="$">${usd(u-a)}</span><small>${Math.round((u-a)/u*100)}% less, ${usd(j-a)} of it from the refund</small></div></div>`}).join("");
+<div class="tot">You keep <span class="cnt" data-to="${Math.round(u-a)}" data-pre="S$">${usd(u-a)}</span><small>${Math.round((u-a)/u*100)}% less, ${usd(j-a)} of it from the refund</small></div></div>`}).join("");
 
 const cats=[["Clothing & knitwear", 0, 18, 259], ["Accessories & scarves", 0, 18, 132], ["Footwear", 0, 16, 184], ["Watches", 0, 16, 1689], ["Bags", 0, 15, 448], ["Wallets & card holders", 0, 15, 136], ["Jewellery", 0, 9, 430]];
 document.getElementById("cats").innerHTML=cats.map(([c,n,p,s],k)=>`<div class="cat"><div class="t">${esc(c)}<small>typical ${usd(s)} saved</small></div><div class="track"><div class="fill bar" style="--d:${k*0.08}s;width:${Math.max(p/18*100,16)}%">${p}%</div></div></div>`).join("");
