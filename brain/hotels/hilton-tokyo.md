@@ -39,11 +39,14 @@ GOOD TO KNOW
 - Standard Wi-Fi is charged (¥1,000 on Hilton's page)
 - Parking ¥1,500 a day · No pets
 
-BOOKING BOX: "See room photos and prices" (Agoda shows the full hotel gallery, so this button answers "what does it look like?") -> Agoda property page https://www.agoda.com/hilton-tokyo_7/hotel/tokyo-jp.html via _AGODA, slug /go/agoda/hilton-tokyo
+BOOKING BOX: "See room photos and prices" -> EXPEDIA (not Agoda), because the photos below may only be used on a page that sends people to book on an Expedia site. Link = our own Expedia creator link in affiliate/links.csv, slug expedia/hilton-tokyo. NO other hotel platform on this page.
 SMALL TIP UNDER THE BOX: pick the Twin Hilton Room if you travel with kids.
 
 SOURCES (read 25 Dec 2026): hilton.com hotel page (children, WiFi, parking, airport bus, check-in, distances); travel.yahoo.co.jp/00000029 (28 m2 twin 1-3 people, screens, walking times); ikyu.com/en-us/00000029 (pool size, walking times); apahotel.com Kabukicho Tower / Kabukicho Chuo (11 / 12 / 17 m2).
 NOT USED: free shuttle bus from Shinjuku Station (sources disagree, one says none); room sizes above the standard twin; "city centre" as a claim (say Shinjuku). Never write that all Japanese hotels are smaller: name the comparison.
 PHOTOS (Ling wants many, incl. rooms): 5-7 photos spread between the sections. Allowed: photos Ling sends from his own stay; Wikimedia Commons / Pexels with licence + credit (exterior, Nishi-Shinjuku towers at night, Central Park, Metropolitan Government view, Golden Gai). NOT copied from hilton.com or Agoda. A stock room photo must never be shown as if it were Hilton Tokyo.
 
-PHOTO STATUS 25 Dec 16:25: Ling chose option 2 (licensed photos), publish with those tonight. He also sent 7 photos that look like Hilton's own press photos (exterior, twin room, sushi counter, grill, lounge, pool, gym): NOT to be published until Hilton Tokyo says yes in writing. 2 phone photos (Christmas dessert buffet, autumn park steps): owner not confirmed yet; the Christmas one is out of season anyway.
+PHOTOS, FINAL (25 Dec 16:35): use the 7 files in brain/hotels/img/hilton-tokyo-*.jpg, taken from the Expedia listing of this hotel. Expedia's creator programme allows its property images when the page refers people to book that hotel on Expedia (help.creator.expediagroup.com article 19734900423703, read 25 Dec). Copy them into site/discover/img/hotels/. Credit under each: "Photo: Hilton Tokyo, via Expedia".
+Order: 1 exterior = hero; 2 room after About (caption: "A larger room with a sofa", it is NOT the standard twin, never caption it as the 300 sq ft room); 3 bathroom; 4 pool in "Staying with kids"; 5 lounge, 6 restaurant, 7 Japanese restaurant in "A day from here".
+Ling's own 7 uploads (hilton.com versions) and the 2 phone photos: not used.
+If /go/expedia/hilton-tokyo does not exist when you build: build everything but keep the page unpublished and tell the main chat.
