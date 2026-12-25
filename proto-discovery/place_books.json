@@ -218,7 +218,12 @@
   "kinotoya-odori": "-",
   "milk-mura": "-",
   "sandria": "-",
-  "arinko": "-"
+  "arinko": "-",
+  "dazaifu-tenmangu": "-",
+  "nanzoin": "-",
+  "fukuoka-yatai": "-",
+  "yanagawa-boat": "-",
+  "itoshima-oyster-huts": "-"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -723,6 +728,42 @@
     [
      "See the go-kart tour on Klook",
      "https://japanbystation.com/go/klook/tokyo-go-kart"
+    ]
+   ]
+  },
+  "fukuoka-tower": {
+   "t": "If you'd rather have the ticket sorted before you go, Fukuoka Tower tickets are on Klook. Read what the listing includes and compare it with the counter price.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/fukuoka-tower"
+    ]
+   ]
+  },
+  "teamlab-forest-fukuoka": {
+   "t": "teamLab Forest Fukuoka tickets are on Klook, in English. Check the date rule on the listing and compare it with the price above.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/teamlab-forest-fukuoka"
+    ]
+   ]
+  },
+  "yufuin": {
+   "t": "Would you rather not plan trains and buses? Day tours from Fukuoka that include Yufuin are on Klook; check the stop list and how long you get in Yufuin itself.",
+   "opts": [
+    [
+     "See the Yufuin day tour on Klook",
+     "https://japanbystation.com/go/klook/yufuin-day-tour"
+    ]
+   ]
+  },
+  "beppu-hells": {
+   "t": "Doing Beppu plus Nagasaki or Kumamoto? The JR Kyushu Rail Pass (Northern Kyushu) covers the Sonic and is on Klook; on Beppu alone, the online train fare is cheaper.",
+   "opts": [
+    [
+     "See the Northern Kyushu pass on Klook",
+     "https://japanbystation.com/go/klook/kyushu-rail-pass"
     ]
    ]
   }

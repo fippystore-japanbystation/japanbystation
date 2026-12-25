@@ -221,8 +221,8 @@ const row = (html, cls = "") => `<div class="row ${cls}">${html}</div>`;
 // ---------- HOME ----------
 function regionPick() { /* Ling 23 Dec 19:39: big, obviously tappable region picker on the home */
   const cnt = k => ALLP.filter(p => p.region === k && p.kind !== "station" && p.kind !== "stay" && p.kind !== "foodgroup" && !p.rest && (!evInfo(p) || evInfo(p).st !== "past")).length;
-  return `<section class="rpick" aria-label="Where are you going?"><h2>Where are you going?</h2><p class="hsub">Pick a region. Everything below changes to match.</p><nav class="rcards">${Object.entries(REGIONS).map(([k, r]) => `<a class="rcard${k === RGN ? " on" : ""}" href="#/r/${k}" ${k === RGN ? 'aria-current="true"' : ""} onclick="ev('discover_region',{region:'${k}'})"><img src="${esc((r.hero && (r.hero.imgM || r.hero.img)) || "")}" alt="" onerror="this.style.visibility='hidden'"><span><b>${esc(r.name)}</b><small>${cnt(k)} things to do</small></span></a>`).join("")}</nav></section>` }
-function regionTabs() { return `<nav class="rtabs" aria-label="Region">${Object.entries(REGIONS).map(([k, r]) => `<a class="${k === RGN ? "on" : ""}" href="#/r/${k}" onclick="ev('discover_region',{region:'${k}'})">${esc(r.name)}${r.beta ? "" : ""}</a>`).join("")}</nav>` }
+  return `<section class="rpick" aria-label="Where are you going?"><h2>Where are you going?</h2><p class="hsub">Pick a region. Everything below changes to match.</p><nav class="rcards">${Object.entries(REGIONS).filter(([, r]) => !r.hidden).map(([k, r]) => `<a class="rcard${k === RGN ? " on" : ""}" href="#/r/${k}" ${k === RGN ? 'aria-current="true"' : ""} onclick="ev('discover_region',{region:'${k}'})"><img src="${esc((r.hero && (r.hero.imgM || r.hero.img)) || "")}" alt="" onerror="this.style.visibility='hidden'"><span><b>${esc(r.name)}</b><small>${cnt(k)} things to do</small></span></a>`).join("")}</nav></section>` }
+function regionTabs() { return `<nav class="rtabs" aria-label="Region">${Object.entries(REGIONS).filter(([, r]) => !r.hidden).map(([k, r]) => `<a class="${k === RGN ? "on" : ""}" href="#/r/${k}" onclick="ev('discover_region',{region:'${k}'})">${esc(r.name)}${r.beta ? "" : ""}</a>`).join("")}</nav>` }
 const gimg = s => (D.guides[s] || {}).img || "";
 const pimg = (pid, g) => (PL[pid] && PL[pid].img) || gimg(g);
 const ESS = [["when", "When to visit", /in-(january|february|march|april|may|june|july|august|september|october|november|december)|when-to|best-time|season|cherry|autumn|winter-|summer|snow-festival/],
@@ -318,7 +318,7 @@ function tripPage() {
   const nx = n => { const x = new Date(TODAY); x.setDate(x.getDate() + n); return iso(x) };
   V().innerHTML = `<div class="pad narrow"><span class="kick red">Your trip</span><h1>Tell us about your trip</h1><p class="loc">Every page uses this: Discover, Explore, Map, Saved, Plan and Search. Skip anything. It stays on this device.</p></div>
   <div class="q narrow">
-   <h3>Where are you going?</h3><div class="chips wrap">${Object.entries(REGIONS).map(([k, r]) => `<button class="${RGN === k ? "on" : ""}" onclick="setRegion('${k}');setTrip({dest:'${k}',st:''});route()">${esc(r.name)}</button>`).join("")}</div>
+   <h3>Where are you going?</h3><div class="chips wrap">${Object.entries(REGIONS).filter(([, r]) => !r.hidden).map(([k, r]) => `<button class="${RGN === k ? "on" : ""}" onclick="setRegion('${k}');setTrip({dest:'${k}',st:''});route()">${esc(r.name)}</button>`).join("")}</div>
    <h3>Which city are you staying in?</h3><div class="chips wrap">${Object.entries(START).map(([k, n]) => ch("st", k, n)).join("")}</div>
    <h3>When are you there?</h3><div class="dates"><label>From<input type="date" id="d1" value="${T.d1 || ""}" min="${iso(TODAY)}"></label><label>To<input type="date" id="d2" value="${T.d2 || ""}" min="${iso(TODAY)}"></label></div>
    <div class="chips wrap"><button onclick="setTrip({d1:'${nx(0)}',d2:'${nx(0)}'});route()">Just today</button><button onclick="setTrip({d1:'${nx(1)}',d2:'${nx(1)}'});route()">Tomorrow</button><button onclick="setTrip({d1:'',d2:''});route()">Flexible / not sure</button></div>
@@ -803,7 +803,7 @@ function foodAnswer(f, R) {
 }
 function hardTxt(p, re) { return re.test([p.n, p.why, p.intro || "", (p.hl || []).join(" "), p.av ? (p.av.rnote || "") + " " + (p.av.note || "") : ""].join(" ")) }
 function search() {
-  const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); { const qb = q.toLowerCase().replace(/^discover\s+/, "").replace(/[^a-z ]/g, "").trim(); if (REGIONS[qb]) { location.hash = "#/r/" + qb; return } }  /* audit 20 Dec: a bare region name opens the region, not a station */ let c = parseQ(q); if (c.region && REGIONS[c.region.toLowerCase()] && c.region.toLowerCase() !== RGN) { setRegion(c.region.toLowerCase()); c = parseQ(q) } const qsr = qs();
+  const q = decodeURIComponent((location.hash.split("q=")[1] || "").split("&")[0]).trim(); { const qb = q.toLowerCase().replace(/^discover\s+/, "").replace(/[^a-z ]/g, "").trim(); if (REGIONS[qb] && !REGIONS[qb].hidden) { location.hash = "#/r/" + qb; return } }  /* audit 20 Dec: a bare region name opens the region, not a station */ let c = parseQ(q); if (c.region && REGIONS[c.region.toLowerCase()] && c.region.toLowerCase() !== RGN) { setRegion(c.region.toLowerCase()); c = parseQ(q) } const qsr = qs();
   const STOP = ["the", "to", "in", "a", "an", "of", "and", "for", "from", "with", "what", "where", "how", "can", "do", "is", "my", "without", "no", "car", "day", "days", "trip", "near", "best", "things", "worth", "it", "get", "stay", "go", "station"];
   const toks = q.toLowerCase().split(/[^\w']+/).filter(t => t.length > 1 && !STOP.includes(t));
   const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; /* audit 25 Dec: a word matches from its start ("tea" no longer finds "steam train") */ const has = (x, t) => new RegExp("(^|[^a-z0-9])" + t.replace(/[^\w']/g, "")).test(x); for (const t of toks) { if (has(title, t)) s += 5; else if (has(txt, t)) s += 2; else s -= 3 } return s };
@@ -982,8 +982,8 @@ function cityHub(key) {
 function hub(slug) {
   for (const [k, r] of Object.entries(REGIONS)) if (r.HUBS[slug] && k !== RGN) setRegion(k);
   if (HUBS[slug]) return cityHub(slug);
-  if (REGIONS[slug] && slug !== RGN) setRegion(slug);
-  if (REGIONS[slug] && slug !== "hokkaido") return regionHub(slug);
+  if (REGIONS[slug] && !REGIONS[slug].hidden && slug !== RGN) setRegion(slug);
+  if (REGIONS[slug] && !REGIONS[slug].hidden && slug !== "hokkaido") return regionHub(slug);
   if (slug !== "hokkaido") return cityLite(slug);
   const hk = Object.entries(D.guides).filter(([, g]) => g.city === "Hokkaido");
   const firstG = ["sapporo-winter-things-i-wish-i-knew", "hokkaido-winter-3-5-or-7-days", "new-chitose-airport-to-sapporo", "sapporo-where-to-stay-first-trip", "hokkaido-without-a-car-in-winter"].filter(s => D.guides[s]);
@@ -1028,7 +1028,7 @@ function cityLite(slug) {
 function dests() {
   const cnt = c => Object.values(D.guides).filter(g => g.city === c).length;
   const others = ["Fukuoka", "Hiroshima", "Nara", "Nagoya", "Kobe", "Okinawa", "Kanazawa"];
-  V().innerHTML = `<div class="pad narrow"><h1>Destinations</h1></div>${row(Object.entries(REGIONS).map(([k, r]) => `<a class="tile dcard" href="#/dest/${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>${cnt(r.name)} guides · ${ALLP.filter(p => p.region === k).length} places</small></span></a>`).join(""), "tiles")}
+  V().innerHTML = `<div class="pad narrow"><h1>Destinations</h1></div>${row(Object.entries(REGIONS).filter(([, r]) => !r.hidden).map(([k, r]) => `<a class="tile dcard" href="#/dest/${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>${cnt(r.name)} guides · ${ALLP.filter(p => p.region === k).length} places</small></span></a>`).join(""), "tiles")}
   <div class="grp">Guides only, places coming next</div><div class="glist">${others.filter(cnt).map(c => `<a class="gl" href="#/dest/${c.toLowerCase()}"><div class="gi">${SV(IC.pin, 22)}</div><div><div class="gt">${c}</div><div class="gs">${cnt(c)} guides</div></div></a>`).join("")}</div>`;
 }
 
@@ -1045,7 +1045,7 @@ const STEPS_HK = [
 ];
 function plan() {
   const T = trip(); const d = qs().get("d") || T.dest; const done = store.get("planDone", []);
-  if (!d) { V().innerHTML = `<div class="pad narrow"><h1>Let's plan your Japan trip</h1><p class="loc">Where are you going?</p></div><div class="destpick narrow">${Object.entries(REGIONS).map(([k, r]) => `<a href="#/plan?d=${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>Step-by-step plan</small></span></a>`).join("")}<a href="#/" class="ns"><span>Not sure yet?<small>Get inspired first</small></span></a></div>`; return }
+  if (!d) { V().innerHTML = `<div class="pad narrow"><h1>Let's plan your Japan trip</h1><p class="loc">Where are you going?</p></div><div class="destpick narrow">${Object.entries(REGIONS).filter(([, r]) => !r.hidden).map(([k, r]) => `<a href="#/plan?d=${k}"><img src="${esc(gimg(r.heroG))}" alt=""><span>${esc(r.name)}<small>Step-by-step plan</small></span></a>`).join("")}<a href="#/" class="ns"><span>Not sure yet?<small>Get inspired first</small></span></a></div>`; return }
   if (!REGIONS[d]) { location.replace("#/dest/" + d); return }
   if (d !== RGN) setRegion(d); if (T.dest !== d) setTrip({ dest: d });
   const R = T.d1 ? whenRange("trip") : null; const evs = R ? D.places.filter(p => p.ot && p.ot.ev && avail(p, R) === "on") : [];
@@ -1284,6 +1284,14 @@ const COLS_KY = [
   { id: "sakura", t: "Cherry Blossom", s: "Late March to mid April, by station", f: TAGF("sakura"), img: "philosophers-path" },
   { id: "autumn", t: "Autumn Leaves", s: "Mid-November to early December", f: TAGF("autumn"), img: "komyo-ji" },
 ];
+const COLS_FK = [
+  { id: "eat", t: "Food Experiences", s: "Yatai street stalls and seaside oyster huts", f: p => p.ty === "food" || p.tags.includes("food"), img: "fukuoka-yatai" },
+  { id: "daytrip", t: "Day Trips from Fukuoka", kick: "A day out", s: "Dazaifu, Yanagawa, Yufuin and Beppu", f: p => p.tags.includes("daytrip") || isDay(p), img: "dazaifu-tenmangu" },
+  { id: "onsen", t: "Hot Springs", s: "Yufuin and Beppu", f: TAGF("onsen"), img: "beppu-hells" },
+  { id: "kids", t: "Travel with Kids", s: "teamLab and more", f: TAGF("kids", "family"), img: "teamlab-forest-fukuoka" },
+  { id: "rainy", t: "Rainy-Day Fukuoka", s: "Things to do under a roof", f: TAGF("rainy", "indoor"), img: "teamlab-forest-fukuoka" },
+  { id: "free", t: "Free Things to Do", s: "Shrines and town walks", f: TAGF("free"), img: "dazaifu-tenmangu" },
+];
 const REGIONS = {
   hokkaido: { name: "Hokkaido", city: "Sapporo", hub: "st-sapporo", heroG: "otaru-from-sapporo-half-day-or-overnight", cityAreas: ["Sapporo"], walkKm: 2.5,
     get START() { return START_HK }, get AREAS() { return AREAS_HK }, get AREA_OF() { return AREA_OF_HK }, get COLS() { return COLS_HK }, get SUBS() { return SUBS_HK }, get STEPS() { return STEPS_HK }, get HUBS() { return HUBS_HK },
@@ -1372,6 +1380,24 @@ const REGIONS = {
     stSub: "Pick your base and see what's around it, open on your dates.", planSub: "When to go · Where to stay · From the airport · Kyoto Station · Bus pass · Day plans",
     worth: ["fushimi-inari","okochi-sanso","gion-corner","uji-gyokuro","byodoin","kurama-kibune","gekkeikan","amanohashidate","joya-no-kane","sanzen-in"], tryQ: ["day trips from Kyoto", "Kyoto without the crowds", "rainy day in Kyoto", "tea in Uji", "sake tasting", "cherry blossom", "Gion evening", "temple markets"],
     first: ["kyoto-where-to-stay-first-trip", "kyoto-station-which-exit", "kansai-airport-to-kyoto", "osaka-to-kyoto-which-train", "fushimi-inari-dawn-day-or-after-dark"] },
+  fukuoka: { name: "Fukuoka", city: "Hakata Station", hub: "st-hakata", heroG: "fukuoka-first-trip-how-many-days-how-to-get-there", cityAreas: [], walkKm: 2, hidden: true,
+    START: { "st-hakata": "Hakata Station", "st-tenjin": "Tenjin" },
+    AREAS: { "": "All of Fukuoka", city: "Hakata, Tenjin & Nakasu", bay: "Momochi & the bay", out: "Day trips" },
+    AREA_OF: p => ({ Hakata: "city", Tenjin: "city", "Nakasu / Tenjin": "city", Momochi: "bay", Jigyohama: "bay" })[p.area] || "out",
+    COLS: COLS_FK, SUBS: [["food", "Food"], ["daytrip", "Day trips"], ["onsen", "Onsen"], ["rainy", "Rainy day"], ["free", "Free"]],
+    STEPS: [["days", "How many days do I need?", "", ["fukuoka-first-trip-how-many-days-how-to-get-there"]],
+      ["stay", "Where should I stay?", "", ["fukuoka-where-to-stay-first-trip"]],
+      ["air", "How do I get from the airport?", "", ["hakata-station-to-fukuoka-airport"]],
+      ["move", "Hakata Station: exits, lifts and lockers", "", ["hakata-station-which-exit", "hakata-station-step-free-lifts", "hakata-station-coin-lockers"]],
+      ["plan", "Half a day or a day out", "", ["fukuoka-half-day-dazaifu-yanagawa-itoshima", "yufuin-day-trip-from-fukuoka-train-bus-or-tour", "hakata-to-beppu-sonic-or-bus"], "daytrip"]],
+    HUBS: {},
+    hero: { t: "Discover Fukuoka", s: "Street-food stalls by the river, the shrine of the god of learning, canal boats and hot-spring towns a train ride away.", cta: "Explore Fukuoka", img: "https://images.pexels.com/photos/39396659/pexels-photo-39396659.jpeg?auto=compress&cs=tinysrgb&w=1600", imgM: "https://images.pexels.com/photos/39396659/pexels-photo-39396659.jpeg?auto=compress&cs=tinysrgb&w=900", credit: "Photo: Pexels (Fukuoka across Hakata Bay)", pos: "50% 50%" },
+    stories: [{ c: "daytrip", kick: "A day out", t: "Beyond Fukuoka", s: () => `${colPlaces(COL("daytrip")).length} escapes: Dazaifu, Yanagawa, Yufuin and Beppu.`, p: "dazaifu-tenmangu", g: "fukuoka-half-day-dazaifu-yanagawa-itoshima" }],
+    feel: ["eat", "kids", "rainy", "free", "onsen"], beyond: ["daytrip"], beyondT: "A day out of Fukuoka", beyondS: "Dazaifu, Yanagawa, Itoshima, Yufuin and Beppu.",
+    intents: [["#/guides?d=fukuoka", "First time in Fukuoka"], ["#/c/daytrip", "A day out of Fukuoka"], ["#/c/eat", "Yatai and food"], ["#/c/rainy", "It's raining"]],
+    stSub: "Pick your base and see what's around it.", planSub: "How many days · Where to stay · From the airport · Hakata Station · Day trips",
+    worth: ["fukuoka-yatai", "dazaifu-tenmangu", "fukuoka-tower", "yanagawa-boat", "teamlab-forest-fukuoka", "beppu-hells"], tryQ: ["yatai", "day trips from Fukuoka", "Dazaifu", "rainy day in Fukuoka", "onsen"],
+    first: ["fukuoka-first-trip-how-many-days-how-to-get-there", "fukuoka-where-to-stay-first-trip", "hakata-station-which-exit", "hakata-station-to-fukuoka-airport", "fukuoka-yatai-how-they-work"] },
 };
 let ALLP = [], RGN = "hokkaido", RC = REGIONS.hokkaido, START = {}, AREAS = {}, AREA_OF = p => "", COLS = [], SUBS = [], STEPS = [], HUBS = {};
 function setRegion(r) {
@@ -1410,6 +1436,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=46").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=47").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
