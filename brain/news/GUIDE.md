@@ -18,7 +18,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 ## Publishing route (Ling, 26 Dec 00:44: go through his computer; he does not use vidIQ)
 - NOT vidIQ: he has not connected it and does not want it. Do not suggest it again.
 - FIRST CHOICE since 26 Dec 01:00 (Ling OK'd it): own n8n workflow 「誰賺誰賠 · Facebook 發文」 (id 8JGyppFmqpLv7O2L, separate from every JBS workflow; source brain/news/n8n/). It reads brain/news/queue.json from GitHub every 5 minutes while his computer is on and hands each post to Facebook with its time, so Facebook publishes it by itself. No browser, no profile switch, no file window.
-  - n8n ROUTE CONFIRMED for photo posts 26 Dec 01:18 (token ok for 誰賺誰賠, never expires; first post scheduled in Facebook). The video route is built but not yet proven: check wzwp-status after the first video; if it fails, use the browser route and tell Ling.
+  - n8n ROUTE CONFIRMED for photo posts 26 Dec 01:18 (token ok for 誰賺誰賠, never expires; first post scheduled in Facebook). Video route confirmed 26 Dec 02:05. A queue item with type "move" (message = first line, at = new time) changes the time of a post that is already scheduled.
   - Use the queue for every post. Browser Schedule only if the queue fails.
   - If n8n does not answer, wait some minutes and look again (it froze 01:12-01:18 on 26 Dec, all workflows, then came back by itself).
   - Add posts to queue.json: {"items":[{"id":"2026-12-27-0830-slug","type":"photo" or "video","message":"full text","media":"https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/<branch>/<path>","at":"2026-12-27T08:30:00+08:00"}]}. Push the image/video first. Unique id, never reused; keep items at least 2 days, then remove old ones. Put them in as early as possible (the computer must be on at some point before the time; up to 3 h late it still publishes, after that it is marked missed).
@@ -46,6 +46,9 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 
 ## Reel (one a day, kit in brain/news/reel, README first)
 - About 1.5–2 minutes, vertical, the approved paper texture style, narrator = voice-narrator.wav, Mandarin check must pass, bold stance, neighbour only where he fits. Own caption in Traditional Chinese, 5 hashtags.
+- TOPIC AND TONE (Ling, 26 Dec 01:25): everyday, fun stories people have an opinion on (food, prices, shopping, work, love) before heavy politics. Visual surprise every few seconds: one drawn gag per point (cocoa bean rolling down the chart, 100 chocolate squares, price lift vs stairs). Model: reel/cocoa.
+- ENDING, every Reel: 1) a question that is easy to answer, best as A / B, "留言 A 或 B", 2) then 追蹤我們. Same two in the caption. Text posts also end with a question and now and then a follow line.
+- Keep the mp4 under 95 MB (GitHub limit).
 - Make it the day before so it is ready for 10:00. Push the mp4 to the separate branch news-media (never to studio or main).
 - Upload: see "Publishing route". In the browser route Facebook blocks loading the mp4 from a web address (do not work around it), so there Ling has to choose the file himself.
 
