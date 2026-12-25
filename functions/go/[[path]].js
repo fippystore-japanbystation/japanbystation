@@ -347,7 +347,11 @@ const MAP = {
 "klook/kounotori-kinosaki": "https://klook.tpx.lu/IXYD8ovE",
 "klook/kinosaki-onsen-from-osaka-winter-crab": "https://klook.tpx.lu/IXYD8ovE",
 "klook/jr-tokyo-wide-pass-is-it-worth-it-which": "https://klook.tpx.lu/hLGyREds",
-"klook/nikko-pass-world-heritage-area-or-all-2": "https://klook.tpx.lu/58maYW7O"
+"klook/nikko-pass-world-heritage-area-or-all-2": "https://klook.tpx.lu/58maYW7O",
+"klook/hokuriku-arch-pass": "https://klook.tpx.lu/PzHiczfl",
+"klook/shirakawago-from-kanazawa": "https://klook.tpx.lu/IY6ktdUe",
+"klook/hokuriku-arch-pass-is-it-worth-it-tokyo": "https://klook.tpx.lu/PzHiczfl",
+"klook/kanazawa-first-trip-how-many-days-how-to": "https://klook.tpx.lu/IY6ktdUe"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

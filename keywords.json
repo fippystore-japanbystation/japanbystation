@@ -825,7 +825,8 @@
     "Once you've picked Hakata or Tenjin, you can compare rooms there for your dates in one search. It's on Expedia here if it helps:"
    ],
    "url": "https://japanbystation.com/go/expedia/fukuoka-where-to-stay-first-trip"
-  }
+  },
+  "region": "fukuoka"
  },
  "ONSEN": {
   "url": "https://japanbystation.com/hakone-private-onsen-which-booking",
@@ -1045,7 +1046,8 @@
     "A little of what's inside: Udon soft on purpose, mackerel raw, noodles in the hotpot at the end: Fukuoka eats differently.",
     "What you'll find in there: Udon soft on purpose, mackerel raw, noodles in the hotpot at the end: Fukuoka eats differently."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "YATAI": {
   "url": "https://japanbystation.com/fukuoka-yatai-how-they-work",
@@ -1061,7 +1063,8 @@
    "short": "Fukuoka yatai",
    "pick": "bring cash, most stalls only have about ten seats.",
    "label": "Full guide"
-  }
+  },
+  "region": "fukuoka"
  },
  "HAKATA": {
   "url": "https://japanbystation.com/hakata-station-which-exit",
@@ -1072,7 +1075,8 @@
     "A little of what's inside: Hakata side or Chikushi side? Which exit for the bus terminal, Canal City and the airport subway, plus lockers, ramen and a saveable exit card.",
     "What you'll find in there: Hakata side or Chikushi side? Which exit for the bus terminal, Canal City and the airport subway, plus lockers, ramen and a saveable exit card."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "ISETAN": {
   "url": "https://japanbystation.com/isetan-shinjuku-food-hall-what-to-buy",
@@ -1308,7 +1312,8 @@
     "A little of what's inside: Hungry at Hakata Station? 30 picks: breakfast from 7:00, udon and ramen at lunch, motsunabe and live squid at dinner, gyoza to midnight.",
     "What you'll find in there: Hungry at Hakata Station? 30 picks: breakfast from 7:00, udon and ramen at lunch, motsunabe and live squid at dinner, gyoza to midnight."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "EKIMAE": {
   "url": "https://japanbystation.com/food-near-osaka-umeda-station",
@@ -1554,7 +1559,8 @@
     "A little of what's inside: 649 JR lockers, only 5 extra-large: where the big ones are, which you can book, and plan B for a big suitcase.",
     "What you'll find in there: 649 JR lockers, only 5 extra-large: where the big ones are, which you can book, and plan B for a big suitcase."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "MEIEKI": {
   "url": "https://japanbystation.com/nagoya-station-which-exit",
@@ -1648,7 +1654,8 @@
     "A little of what's inside: Dazaifu is 28 minutes and ¥480 from Tenjin. Yanagawa's kotatsu boats and Itoshima's oyster huts need more time: which half-day escape fits.",
     "What you'll find in there: Dazaifu is 28 minutes and ¥480 from Tenjin. Yanagawa's kotatsu boats and Itoshima's oyster huts need more time: which half-day escape fits."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "NAGASAKI": {
   "url": "https://japanbystation.com/hakata-to-nagasaki-relay-kamome",
@@ -1659,7 +1666,8 @@
     "A little of what's inside: From 1h20 with one change across the platform. ¥6,490 at the counter, ¥3,400 if you book online a week ahead.",
     "What you'll find in there: From 1h20 with one change across the platform. ¥6,490 at the counter, ¥3,400 if you book online a week ahead."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "KAMOME": {
   "url": "https://japanbystation.com/hakata-to-nagasaki-relay-kamome",
@@ -1670,7 +1678,8 @@
     "A little of what's inside: From 1h20 with one change across the platform. ¥6,490 at the counter, ¥3,400 if you book online a week ahead.",
     "What you'll find in there: From 1h20 with one change across the platform. ¥6,490 at the counter, ¥3,400 if you book online a week ahead."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "ANAGO": {
   "url": "https://japanbystation.com/hiroshima-food-beyond-okonomiyaki",
@@ -2024,7 +2033,8 @@
     "A little of what's inside: Six mentaiko makers in one basement at Hakata Station, a mentai mayo you can't buy anywhere else, and Tenjin's sweets-and-sake floor.",
     "What you'll find in there: Six mentaiko makers in one basement at Hakata Station, a mentai mayo you can't buy anywhere else, and Tenjin's sweets-and-sake floor."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "IWATAYA": {
   "url": "https://japanbystation.com/hakata-hankyu-iwataya-food-halls",
@@ -2035,7 +2045,8 @@
     "A little of what's inside: Six mentaiko makers in one basement at Hakata Station, a mentai mayo you can't buy anywhere else, and Tenjin's sweets-and-sake floor.",
     "What you'll find in there: Six mentaiko makers in one basement at Hakata Station, a mentai mayo you can't buy anywhere else, and Tenjin's sweets-and-sake floor."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "KUKO": {
   "url": "https://japanbystation.com/hakata-station-to-fukuoka-airport",
@@ -2046,7 +2057,8 @@
     "A little of what's inside: Two subway stops and about 5 minutes. Flying international? Add the free shuttle, about 10 minutes.",
     "What you'll find in there: Two subway stops and about 5 minutes. Flying international? Add the free shuttle, about 10 minutes."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "LIMOUSINE": {
   "url": "https://japanbystation.com/hiroshima-airport-to-city-limousine-bus",
@@ -2444,7 +2456,8 @@
     "A little of what's inside: About 2 hours on the Sonic. ¥6,910 at the station, ¥2,950 if you book online 3 days ahead.",
     "What you'll find in there: About 2 hours on the Sonic. ¥6,910 at the station, ¥2,950 if you book online 3 days ahead."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "SONIC": {
   "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
@@ -2455,7 +2468,8 @@
     "A little of what's inside: About 2 hours on the Sonic. ¥6,910 at the station, ¥2,950 if you book online 3 days ahead.",
     "What you'll find in there: About 2 hours on the Sonic. ¥6,910 at the station, ¥2,950 if you book online 3 days ahead."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "HIROSHIMALOCKER": {
   "url": "https://japanbystation.com/hiroshima-station-luggage-storage",
@@ -4085,7 +4099,8 @@
     "A little of what's inside: Nozomi and Mizuho take 2 h 28 from Shin-Osaka to Hakata; the Sakura 2 h 39 for ¥740 less reserved. Book 7 days ahead and it's ¥13,600.",
     "What you'll find in there: Nozomi and Mizuho take 2 h 28 from Shin-Osaka to Hakata; the Sakura 2 h 39 for ¥740 less reserved. Book 7 days ahead and it's ¥13,600."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "DOZEU": {
   "url": "https://japanbystation.com/tokyo-old-edo-food-dozeu-sakura-nabe-chanko",
@@ -5398,7 +5413,8 @@
     "A little of what's inside: Every line at Hakata has a step-free route. JR Kyushu: use the North gate lifts and ask staff to change platforms. Airport subway: the lift at exit Naka-1 in the JR central concourse.",
     "What you'll find in there: Every line at Hakata has a step-free route. JR Kyushu: use the North gate lifts and ask staff to change platforms. Airport subway: the lift at exit Naka-1 in the JR central concourse."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "SANYO": {
   "url": "https://japanbystation.com/hakata-to-hiroshima-shinkansen-or-bus",
@@ -5409,7 +5425,8 @@
     "A little of what's inside: Nozomi 62 min, Sakura 69 min, ¥8,570 unreserved. Two of you with a day's notice? The Kodama ticket is ¥6,810 each.",
     "What you'll find in there: Nozomi 62 min, Sakura 69 min, ¥8,570 unreserved. Two of you with a day's notice? The Kodama ticket is ¥6,810 each."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "KIYOMIZU": {
   "url": "https://japanbystation.com/kiyomizu-dera-from-kyoto-station",
@@ -9205,7 +9222,8 @@
     "A little of what's inside: From Tenjin: Nishitetsu train, about 30 minutes, ¥480. From Hakata: direct bus, 40 minutes, ¥800. The shrine is free; allow 2–3 hours, or 4 with the museum.",
     "What you'll find in there: From Tenjin: Nishitetsu train, about 30 minutes, ¥480. From Hakata: direct bus, 40 minutes, ¥800. The shrine is free; allow 2–3 hours, or 4 with the museum."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "ENODEN": {
   "url": "https://japanbystation.com/enoshima-kamakura-freepass-worth-it-from-shinjuku",
@@ -9254,7 +9272,8 @@
     "Whenever you're ready, your Shinkansen ticket from Osaka to Hakata is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/fukuoka-first-trip-how-many-days-how-to"
-  }
+  },
+  "region": "fukuoka"
  },
  "MOMOCHI": {
   "url": "https://japanbystation.com/fukuoka-tower-tickets-hours-best-time-how-to-get-there",
@@ -9278,7 +9297,8 @@
     "Whenever you're ready, a Fukuoka Tower ticket is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/fukuoka-tower-tickets-hours-best-time"
-  }
+  },
+  "region": "fukuoka"
  },
  "TOTORO": {
   "url": "https://japanbystation.com/ghibli-museum-mitaka-tickets-how-to-get-them",
@@ -9463,7 +9483,8 @@
     "A little of what's inside: About 25 minutes by train from Hakata. Reclining Buddha open 9:00–17:00, ¥500 for visitors from abroad. Cover shoulders, midriff and knees, or you won't get in.",
     "What you'll find in there: About 25 minutes by train from Hakata. Reclining Buddha open 9:00–17:00, ¥500 for visitors from abroad. Cover shoulders, midriff and knees, or you won't get in."
    ]
-  }
+  },
+  "region": "fukuoka"
  },
  "AIRPORTBUS": {
   "url": "https://japanbystation.com/narita-or-haneda-limousine-bus-or-train-to-your-hotel",
@@ -9669,7 +9690,8 @@
     "Whenever you're ready, a teamLab Forest Fukuoka ticket is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/teamlab-forest-fukuoka-tickets-what-to"
-  }
+  },
+  "region": "fukuoka"
  },
  "DISNEY": {
   "url": "https://japanbystation.com/tokyo-disneyland-or-disneysea-which-park-which-ticket",
@@ -9718,7 +9740,8 @@
     "Whenever you're ready, the JR Kyushu Rail Pass for Northern Kyushu (only if Yufuin is not your only long train ride) is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/yufuin-day-trip-from-fukuoka-train-bus"
-  }
+  },
+  "region": "fukuoka"
  },
  "ARTPOOL": {
   "url": "https://japanbystation.com/21st-century-museum-kanazawa-tickets-swimming-pool-closed-days",
@@ -9847,6 +9870,19 @@
     "A little of what's inside: ¥35,000 for seven days in a row. One way from Tokyo through Kanazawa to Kyoto and Kansai Airport is only ¥29,050 in single tickets, so the pass loses. It pays when you also ride back the same way.",
     "What you'll find in there: ¥35,000 for seven days in a row. One way from Tokyo through Kanazawa to Kyoto and Kansai Airport is only ¥29,050 in single tickets, so the pass loses. It pays when you also ride back the same way."
    ]
+  },
+  "book": {
+   "text": "If it helps, here's the direct link on Klook to book the Hokuriku Arch Pass:",
+   "lines": [
+    "If it helps, here's the direct link on Klook to book the Hokuriku Arch Pass:",
+    "Some people like to book the Hokuriku Arch Pass in advance, so here's the Klook link in case that's you:",
+    "In case you'd rather sort out the Hokuriku Arch Pass before the trip, this is the Klook link we'd use:",
+    "Not a must, but if you like having things booked ahead, the Hokuriku Arch Pass is on Klook here:",
+    "A small tip from us: booking the Hokuriku Arch Pass in advance means one less thing to figure out on the day. Here's the Klook link:",
+    "We get asked where to book the Hokuriku Arch Pass a lot, so here's the Klook link:",
+    "Whenever you're ready, the Hokuriku Arch Pass is on Klook here:"
+   ],
+   "url": "https://japanbystation.com/go/klook/hokuriku-arch-pass-is-it-worth-it-tokyo"
   }
  },
  "TIDE": {
@@ -9917,6 +9953,19 @@
     "A little of what's inside: One night covers Kenrokuen, the castle, Omicho Market and Higashi Chaya; two nights is our pick. Tokyo is about 2.5 hours away on the direct Kagayaki (¥14,600), Osaka about 2 h 20 with one change at Tsuruga (¥9,410), Kyoto about 2 hours (¥7,720).",
     "What you'll find in there: One night covers Kenrokuen, the castle, Omicho Market and Higashi Chaya; two nights is our pick. Tokyo is about 2.5 hours away on the direct Kagayaki (¥14,600), Osaka about 2 h 20 with one change at Tsuruga (¥9,410), Kyoto about 2 hours (¥7,720)."
    ]
+  },
+  "book": {
+   "text": "If it helps, here's the direct link on Klook to book the Shirakawa-go and Takayama day tour from Kanazawa:",
+   "lines": [
+    "If it helps, here's the direct link on Klook to book the Shirakawa-go and Takayama day tour from Kanazawa:",
+    "Some people like to book the Shirakawa-go and Takayama day tour from Kanazawa in advance, so here's the Klook link in case that's you:",
+    "In case you'd rather sort out the Shirakawa-go and Takayama day tour from Kanazawa before the trip, this is the Klook link we'd use:",
+    "Not a must, but if you like having things booked ahead, the Shirakawa-go and Takayama day tour from Kanazawa is on Klook here:",
+    "A small tip from us: booking the Shirakawa-go and Takayama day tour from Kanazawa in advance means one less thing to figure out on the day. Here's the Klook link:",
+    "We get asked where to book the Shirakawa-go and Takayama day tour from Kanazawa a lot, so here's the Klook link:",
+    "Whenever you're ready, the Shirakawa-go and Takayama day tour from Kanazawa is on Klook here:"
+   ],
+   "url": "https://japanbystation.com/go/klook/kanazawa-first-trip-how-many-days-how-to"
   }
  },
  "KANAZAWABUS": {
