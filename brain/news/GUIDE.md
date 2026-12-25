@@ -14,7 +14,7 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 - News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
 - Be specific, not general: name the people, countries, parties, places, dates and numbers, and who did or said what.
 - Economy stays one strong part of the mix; a big story does not need a money angle to qualify. When there is one, use 誰賺 / 誰賠; when there is none (e.g. deaths), end with who gains or loses politically or who pays the price, without joking.
-- Readers: mainly Taiwan and Hong Kong. Traditional Chinese, wording both understand.
+- Readers: expected mostly Taiwan and Hong Kong, not known yet; check Page insights once there is data. Traditional Chinese, wording both understand.
 - Unchanged: every fact needs 2 sources, claims by one side in a war or dispute are attributed to that side, and the wording rules below still apply.
 
 ## Post layout (900–1,000 characters)
@@ -24,8 +24,8 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 - Short sentences grouped in 2–3 lines, blank line between groups.
 - Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
 - NO source line. Write the place's own time (美國時間 / 當地時間).
-- 我鄰居: a nameless third person who half-understands or repeats hearsay; 2 short funny moments per post. Never named. Never in passages about death or injury. His wrong claim is followed by the facts. New jokes every time.
-- Bold, clear stance; do not try to please everyone; no extreme wording, no insults to a people or religion, no stock tips. Accused people: say only what prosecutors allege and that it is not decided. Opinion is clearly ours.
+- 我鄰居: a nameless third person who half-understands or repeats hearsay. NOT in every post (Ling, 25 Dec 21:30): use him only when the story suits a joke, then up to 2 short funny moments. If the story is about deaths, injuries, war victims or disasters, leave him out of the WHOLE post. Never named. His wrong claim is followed by the facts. New jokes every time.
+- Bold, clear stance of our own in EVERY post, serious ones included (say who is right or wrong and why); do not try to please everyone; no extreme wording, no insults to a people or religion, no stock tips. Accused people: say only what prosecutors allege and that it is not decided. Opinion is clearly ours.
 - No plagiarism: own words, never copy an article.
 
 ## Image (one per post, 1080x1350)
