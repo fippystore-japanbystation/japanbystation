@@ -3373,3 +3373,9 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - Ling: "我的目标是2个星期后必须要达到60个" (said right after the GA reading: about 25–30 real visitors a day now, after removing bots, our own checks and Ling himself). Main chat reads this as 60 real visitors a day on japanbystation.com by 8 Jan 2027, next to the 20 affiliate clicks a day target.
 - What moves it: more people sending "DM" (Reels with general topics and a clear DM ending), more of them opening the link (short DM, Discover page first), the bio link and /links, Facebook 5 a day, Pinterest. All producers: every piece must give a reason to open the site.
 - Main chat reports real visitors a day (GA4 users minus China and Malaysia) in each daily report.
+
+## MAIN CHAT 25 Dec 11:35 — FIX OLDER PAGES FROM GUIDES RUN 9 FINDINGS (website producer / guides sprint: first item of the next run, small edits only, sources as listed in run 9)
+- Miyajima ropeway closed 18 Jan–1 Mar 2027; fares ¥2,000 return / ¥1,100 one way, last car down 16:30: add to hiroshima-miyajima-one-day, miyajima-at-night-last-ferry-winter, hiroshima-day-trip-from-osaka-or-kyoto. Remove any promise of the Reikado flame hall (burned 20 May 2026). Ferry = ¥200 + ¥100 visitor tax.
+- Hiroshima Castle keep closed since 22 Mar 2026 (outside only): fix wherever a page sends people inside. HUBSTART "hiroshima" → the new Hiroshima starter page.
+- kansai-airport-to-kyoto: Haruka unreserved ¥3,060 (not "about ¥3,100"). tokyo-to-kawaguchiko-big-suitcase-bus-or-train: replace the plain Klook search link with /go/klook/tokyo-fuji-highway-bus and re-check the "one suitcase" / "screenshots" lines.
+- Discover place hamarikyu: closed 29 Dec–1 Jan, ¥300. REELS PRODUCER: no Reel sends people to the Miyajima ropeway (18 Jan–1 Mar), the Reikado hall or inside Hiroshima Castle keep.
