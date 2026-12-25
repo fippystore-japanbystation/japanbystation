@@ -1411,10 +1411,10 @@ const REGIONS = {
     stSub: "Pick your base and see what's around it.", planSub: "How many days · Where to stay · From the airport · Hakata Station · Day trips",
     worth: ["fukuoka-yatai", "dazaifu-tenmangu", "fukuoka-tower", "yanagawa-boat", "teamlab-forest-fukuoka", "beppu-hells"], tryQ: ["yatai", "day trips from Fukuoka", "Dazaifu", "rainy day in Fukuoka", "onsen"],
     first: ["fukuoka-first-trip-how-many-days-how-to-get-there", "fukuoka-where-to-stay-first-trip", "hakata-station-which-exit", "hakata-station-to-fukuoka-airport", "fukuoka-yatai-how-they-work"] },
-  okinawa: { name: "Okinawa", city: "Naha", hub: "st-kenchomae", heroG: "okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there", cityAreas: [], walkKm: 2, hidden: true,
+  okinawa: { name: "Okinawa", city: "Naha", hub: "st-kenchomae", heroG: "okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there", cityAreas: [], walkKm: 2,
     START: { "st-kenchomae": "Kokusai-dori (Kenchomae)", "st-naha-airport": "Naha Airport" },
-    AREAS: { "": "All of Okinawa", naha: "Naha", south: "The south", north: "The north", islands: "Islands" },
-    AREA_OF: p => ({ "Kokusai-dori (Naha)": "naha", "Shuri (Naha)": "naha", "Naha Airport": "naha", Nanjo: "south", Itoman: "south", Motobu: "north", "Kerama Islands": "islands", Zamami: "islands" })[p.area] || "out",
+    AREAS: { "": "All of Okinawa", naha: "Naha", south: "The south", central: "Chatan and the west coast", north: "The north", islands: "Islands" },
+    AREA_OF: p => ({ "Kokusai-dori (Naha)": "naha", "Shuri (Naha)": "naha", "Naha Airport": "naha", Nanjo: "south", Itoman: "south", Motobu: "north", Naha: "naha", "Omoromachi (Naha)": "naha", "Senaga Island": "south", Chatan: "central", "Northern Okinawa": "north", "Motobu Peninsula": "north", "Kerama Islands": "islands", Zamami: "islands" })[p.area] || "out",
     COLS: COLS_OK, SUBS: [["sea", "Islands & whales"], ["daytrip", "Day trips"], ["history", "History"], ["rainy", "Rainy day"], ["eat", "Food"]],
     STEPS: [["days", "How many days do I need?", "", ["okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there"]],
       ["stay", "Where should I stay, and do I need a car?", "", ["naha-where-to-stay-do-you-need-a-car"]],
@@ -1427,7 +1427,7 @@ const REGIONS = {
     feel: ["sea", "history", "kids", "rainy", "eat"], beyond: ["daytrip"], beyondT: "A day out of Naha", beyondS: "Churaumi Aquarium, the south and the Kerama Islands.",
     intents: [["#/guides?d=okinawa", "First time in Okinawa"], ["#/c/daytrip", "A day out of Naha"], ["#/c/sea", "Islands and whales"], ["#/c/rainy", "It's raining"]],
     stSub: "Pick your base and see what's around it.", planSub: "How many days · Where to stay · From the airport · Winter · Day trips",
-    worth: ["churaumi-aquarium", "shuri-castle", "kerama-islands", "zamami-whale-watching", "okinawa-world", "makishi-market"], tryQ: ["Churaumi", "whale watching", "Shuri Castle", "rainy day in Okinawa", "Kerama"],
+    worth: ["churaumi-aquarium", "shuri-castle", "kerama-islands", "zamami-whale-watching", "okinawa-world", "kokusai-dori", "makishi-market", "kouri-manzamo"], tryQ: ["Churaumi", "whale watching", "Shuri Castle", "rainy day in Okinawa", "Kerama"],
     first: ["okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there", "naha-where-to-stay-do-you-need-a-car", "naha-airport-to-kokusai-dori-yui-rail", "naha-okinawa-in-winter"] },
 };
 let ALLP = [], RGN = "hokkaido", RC = REGIONS.hokkaido, START = {}, AREAS = {}, AREA_OF = p => "", COLS = [], SUBS = [], STEPS = [], HUBS = {};
@@ -1467,6 +1467,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=53").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=54").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
