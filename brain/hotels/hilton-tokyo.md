@@ -1,13 +1,18 @@
 # Hilton Tokyo (Nishi-Shinjuku) — Ling's pick #1, 25 Dec 2026 16:11. Discover stay page, id hilton-tokyo
 Ling's angle: international brand, bigger room than many Japanese hotels, more comfortable, good with small kids, walkable to central Shinjuku.
 
-TITLE: Hilton Tokyo: a bigger room in Shinjuku, easy with small kids
-HOOK: Space to open two suitcases, a pool downstairs, and Shinjuku Station about 10 minutes on foot.
+TITLE: Tokyo hotel rooms are tiny. This one lets you open both suitcases.
+HOOK: Hilton Tokyo, Shinjuku: about 300 sq ft, when many rooms nearby are 120 to 180.
 
-ABOUT (2 paragraphs)
-Many Shinjuku hotel rooms are built for sleeping and not much else. At Hilton Tokyo the standard twin is 28 m², with two beds and room for up to three people. For comparison, doubles at the APA hotels around Kabukicho are 11 m² and their standard twins about 12 to 17 m². With a stroller and two big suitcases, you feel that difference every day.
+ABOUT (Ling 25 Dec 16:14-16:15: lively; lead with the small-room shock)
+The first surprise in Tokyo is often the hotel room. You open the door, put your suitcase down, and the floor is gone. Rooms of 100 to 200 square feet are normal here. One of you unpacks while the other sits on the bed and waits.
 
-It also feels calmer than the station side. The hotel stands among the towers of Nishi-Shinjuku, next to Shinjuku Central Park, and the rooms have Japanese paper screens, so you still know you're in Japan. You get the service you expect from an international hotel: an indoor pool, a gym, restaurants for a tired evening, and a front desk used to guests from everywhere.
+If your budget allows it, this is where we'd spend a bit more. At Hilton Tokyo a standard twin is about 300 square feet (28 m²). Both suitcases open at the same time, the stroller has a corner, and nobody has to climb over anybody to reach the bathroom. It's an international hotel, so it feels familiar from the first minute, but the windows have Japanese paper screens. Slide them open and the towers of Shinjuku are right there.
+
+A DAY FROM HERE (new section, after the booking box)
+Morning: Shinjuku Central Park is next door, so the kids can run before breakfast. Then it's two minutes to the Marunouchi Line, or about ten on foot to Shinjuku Station.
+Afternoon: the Tokyo Metropolitan Government towers are a few minutes' walk. Go up for the city view, then head back while everyone is still in a good mood.
+Evening: too tired for one more train? There's an indoor pool downstairs, and sushi, steak, Chinese food and a pub without leaving the building. If you still have energy, the tiny bars of Golden Gai are under a mile away.
 
 WHO IT SUITS
 - Parents with one or two small children who want space and a pool
@@ -39,4 +44,4 @@ SMALL TIP UNDER THE BOX: pick the Twin Hilton Room if you travel with kids.
 
 SOURCES (read 25 Dec 2026): hilton.com hotel page (children, WiFi, parking, airport bus, check-in, distances); travel.yahoo.co.jp/00000029 (28 m2 twin 1-3 people, screens, walking times); ikyu.com/en-us/00000029 (pool size, walking times); apahotel.com Kabukicho Tower / Kabukicho Chuo (11 / 12 / 17 m2).
 NOT USED: free shuttle bus from Shinjuku Station (sources disagree, one says none); room sizes above the standard twin; "city centre" as a claim (say Shinjuku). Never write that all Japanese hotels are smaller: name the comparison.
-PHOTOS: Wikimedia Commons with licence + credit only (exterior, Nishi-Shinjuku towers, Shinjuku Central Park). Never the hotel's or Agoda's own photos.
+PHOTOS (Ling wants many, incl. rooms): 5-7 photos spread between the sections. Allowed: photos Ling sends from his own stay; Wikimedia Commons / Pexels with licence + credit (exterior, Nishi-Shinjuku towers at night, Central Park, Metropolitan Government view, Golden Gai). NOT copied from hilton.com or Agoda. A stock room photo must never be shown as if it were Hilton Tokyo.
