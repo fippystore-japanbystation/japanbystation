@@ -327,7 +327,20 @@ const MAP = {
 "klook/teamlab-forest-fukuoka": "https://klook.tpx.lu/JWOsOnc2",
 "klook/tokyo-rainy-day-indoor-things-to-book": "https://klook.tpx.lu/fE4JyQsL",
 "klook/tokyo-rainy-day-indoor-things-to-book-2": "https://klook.tpx.lu/cfSjbTB1",
-"klook/tokyo-rainy-day-indoor-things-to-book-3": "https://klook.tpx.lu/QHE5XOPq"
+"klook/tokyo-rainy-day-indoor-things-to-book-3": "https://klook.tpx.lu/QHE5XOPq",
+"klook/fukuoka-first-trip-how-many-days-how-to": "https://klook.tpx.lu/ry1hjyY1",
+"klook/fukuoka-tower-tickets-hours-best-time": "https://klook.tpx.lu/Ss6k7Jdz",
+"klook/teamlab-forest-fukuoka-tickets-what-to": "https://klook.tpx.lu/JWOsOnc2",
+"klook/yufuin-day-trip-from-fukuoka-train-bus": "https://klook.tpx.lu/VQLxPKle",
+"klook/fuji-q-highland-tickets-which-pass-to": "https://klook.tpx.lu/bpTOFV6x",
+"klook/haruka-one-way-ticket-from-kansai": "https://klook.tpx.lu/pGa8q3nC",
+"klook/kerama-islands-day-trip-from-naha": "https://klook.tpx.lu/eldlubvu",
+"klook/legoland-japan-nagoya-tickets-prices-how": "https://klook.tpx.lu/zAgY8ZmJ",
+"klook/nagoya-port-aquarium-tickets-show-times": "https://klook.tpx.lu/a5g98PhT",
+"klook/nikko-pass-world-heritage-area-or-all": "https://klook.tpx.lu/BeAf8nug",
+"klook/northern-okinawa-in-one-day-bus-tour-or": "https://klook.tpx.lu/bL9addZ1",
+"klook/okinawa-world-gyokusendo-cave-from-naha": "https://klook.tpx.lu/zf9SCYhe",
+"klook/tokyo-street-go-kart-which-driving": "https://klook.tpx.lu/aV2FYNYr"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
