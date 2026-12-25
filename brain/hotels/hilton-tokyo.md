@@ -39,9 +39,11 @@ GOOD TO KNOW
 - Standard Wi-Fi is charged (¥1,000 on Hilton's page)
 - Parking ¥1,500 a day · No pets
 
-BOOKING BOX: "See rooms and prices at Hilton Tokyo" -> Agoda property page https://www.agoda.com/hilton-tokyo_7/hotel/tokyo-jp.html via _AGODA, slug /go/agoda/hilton-tokyo
+BOOKING BOX: "See room photos and prices" (Agoda shows the full hotel gallery, so this button answers "what does it look like?") -> Agoda property page https://www.agoda.com/hilton-tokyo_7/hotel/tokyo-jp.html via _AGODA, slug /go/agoda/hilton-tokyo
 SMALL TIP UNDER THE BOX: pick the Twin Hilton Room if you travel with kids.
 
 SOURCES (read 25 Dec 2026): hilton.com hotel page (children, WiFi, parking, airport bus, check-in, distances); travel.yahoo.co.jp/00000029 (28 m2 twin 1-3 people, screens, walking times); ikyu.com/en-us/00000029 (pool size, walking times); apahotel.com Kabukicho Tower / Kabukicho Chuo (11 / 12 / 17 m2).
 NOT USED: free shuttle bus from Shinjuku Station (sources disagree, one says none); room sizes above the standard twin; "city centre" as a claim (say Shinjuku). Never write that all Japanese hotels are smaller: name the comparison.
 PHOTOS (Ling wants many, incl. rooms): 5-7 photos spread between the sections. Allowed: photos Ling sends from his own stay; Wikimedia Commons / Pexels with licence + credit (exterior, Nishi-Shinjuku towers at night, Central Park, Metropolitan Government view, Golden Gai). NOT copied from hilton.com or Agoda. A stock room photo must never be shown as if it were Hilton Tokyo.
+
+PHOTO STATUS 25 Dec 16:25: Ling chose option 2 (licensed photos), publish with those tonight. He also sent 7 photos that look like Hilton's own press photos (exterior, twin room, sushi counter, grill, lounge, pool, gym): NOT to be published until Hilton Tokyo says yes in writing. 2 phone photos (Christmas dessert buffet, autumn park steps): owner not confirmed yet; the Christmas one is out of season anyway.
