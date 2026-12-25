@@ -310,7 +310,24 @@ const MAP = {
 "klook/kobe-port-tower-tickets-is-it-worth": "https://klook.tpx.lu/p8hk2Xsh",
 "klook/osaka-river-cruises-which-one-tombori": "https://klook.tpx.lu/5HaFwUOW",
 "klook/hiroshima-first-trip-how-many-days-where": "https://klook.tpx.lu/CS8pOCzP",
-"klook/tokyo-to-mt-fuji-highway-bus-how-to-book": "https://klook.tpx.lu/bpTOFV6x"
+"klook/tokyo-to-mt-fuji-highway-bus-how-to-book": "https://klook.tpx.lu/bpTOFV6x",
+"klook/fukuoka-tower": "https://klook.tpx.lu/Ss6k7Jdz",
+"klook/haruka-express": "https://klook.tpx.lu/pGa8q3nC",
+"klook/kyushu-rail-pass": "https://klook.tpx.lu/VQLxPKle",
+"klook/kerama-snorkel-tour": "https://klook.tpx.lu/eldlubvu",
+"klook/okinawa-whale-watching": "https://klook.tpx.lu/Uk3GW5Ih",
+"klook/legoland-japan": "https://klook.tpx.lu/zAgY8ZmJ",
+"klook/churaumi-bus-tour": "https://klook.tpx.lu/bL9addZ1",
+"klook/okinawa-world": "https://klook.tpx.lu/zf9SCYhe",
+"klook/nagoya-aquarium": "https://klook.tpx.lu/a5g98PhT",
+"klook/santa-maria-cruise": "https://klook.tpx.lu/Lu6Th3BD",
+"klook/sanyo-shinkansen": "https://klook.tpx.lu/ry1hjyY1",
+"klook/tokyo-go-kart": "https://klook.tpx.lu/aV2FYNYr",
+"klook/yufuin-day-tour": "https://klook.tpx.lu/1KvVoijv",
+"klook/teamlab-forest-fukuoka": "https://klook.tpx.lu/JWOsOnc2",
+"klook/tokyo-rainy-day-indoor-things-to-book": "https://klook.tpx.lu/fE4JyQsL",
+"klook/tokyo-rainy-day-indoor-things-to-book-2": "https://klook.tpx.lu/cfSjbTB1",
+"klook/tokyo-rainy-day-indoor-things-to-book-3": "https://klook.tpx.lu/QHE5XOPq"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

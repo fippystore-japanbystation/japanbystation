@@ -10065,6 +10065,105 @@
   },
   "region": "tokyo"
  },
+ "TOKYORAIN": {
+  "url": "https://japanbystation.com/tokyo-rainy-day-indoor-things-to-book",
+  "title": "Tokyo on a Cold or Rainy Day: 4 Indoor Things Worth Booking (teamLab, Harry Potter, Penguins Under Skytree, a Hot-Spring Spa)",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late.",
+    "A little of what's inside: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late.",
+    "What you'll find in there: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these rainy-day Tokyo bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these rainy-day Tokyo bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book",
+   "opts": [
+    [
+     "teamLab Planets, walk through water and light",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book"
+    ],
+    [
+     "Harry Potter Studio Tour Tokyo",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book-2"
+    ],
+    [
+     "Sumida Aquarium, penguins under Skytree",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book-3"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
+ "RAINYDAY": {
+  "url": "https://japanbystation.com/tokyo-rainy-day-indoor-things-to-book",
+  "title": "Tokyo on a Cold or Rainy Day: 4 Indoor Things Worth Booking (teamLab, Harry Potter, Penguins Under Skytree, a Hot-Spring Spa)",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late.",
+    "A little of what's inside: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late.",
+    "What you'll find in there: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these rainy-day Tokyo bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these rainy-day Tokyo bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book",
+   "opts": [
+    [
+     "teamLab Planets, walk through water and light",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book"
+    ],
+    [
+     "Harry Potter Studio Tour Tokyo",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book-2"
+    ],
+    [
+     "Sumida Aquarium, penguins under Skytree",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book-3"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
+ "INDOOR": {
+  "url": "https://japanbystation.com/tokyo-rainy-day-indoor-things-to-book",
+  "title": "Tokyo on a Cold or Rainy Day: 4 Indoor Things Worth Booking (teamLab, Harry Potter, Penguins Under Skytree, a Hot-Spring Spa)",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late.",
+    "A little of what's inside: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late.",
+    "What you'll find in there: Rain on the window, 6°C outside, and nothing you planned works. Four indoor things in Tokyo worth booking: wade through light at teamLab, walk onto the Harry Potter sets, watch penguins under Skytree, then soak in a hot spring until late."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these rainy-day Tokyo bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these rainy-day Tokyo bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book",
+   "opts": [
+    [
+     "teamLab Planets, walk through water and light",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book"
+    ],
+    [
+     "Harry Potter Studio Tour Tokyo",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book-2"
+    ],
+    [
+     "Sumida Aquarium, penguins under Skytree",
+     "https://japanbystation.com/go/klook/tokyo-rainy-day-indoor-things-to-book-3"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
  "GOKART": {
   "url": "https://japanbystation.com/tokyo-street-go-kart-which-driving-permit-you-need",
   "title": "Can You Drive a Street Go-Kart in Tokyo, and Which Driving Permit Do You Need?",
