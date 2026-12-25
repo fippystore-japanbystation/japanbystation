@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "toyota-commemorative-museum": "Watch Century-Old Looms Run Where Toyota Began",
+ "toyota-automobile-museum": "Walk Past 150 Cars, From the First Benz to Today",
+ "takayama-day-trip": "Ride Into the Mountains for Takayama's Morning Market",
+ "nabana-no-sato": "Walk Through a 200 m Tunnel of Light at Nabana no Sato",
+ "atsuta-shrine": "Walk Under Giant Camphor Trees to the Shrine of the Sacred Sword",
+ "osu": "Snack Your Way Through Osu's Covered Arcades to Osu Kannon",
+ "nagoya-takashimaya-food-hall": "Hunt Nagoya-Only Gifts in the Food Hall Above the Station",
+ "nagoya-morning-service": "Order a Coffee, Get Breakfast Free: Nagoya's Morning Service",
+ "inuyama-castle": "Circle the Balcony of an Original 16th-Century Castle Keep",
  "nakagusuku-castle": "Walk Six Stone Enclosures of Ryukyu's Best-Kept Castle",
  "southeast-botanical-gardens": "Wander Among Baobabs, Then Stay for the Garden Lit at Night",
  "ryukyu-mura": "Watch Eisa Drummers in an Old Okinawan Village",
@@ -210,6 +219,12 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "toyota-commemorative-museum": dict(walk="3 min on foot from Meitetsu Sako Station; 10 min from Kamejima Station, Exit 2"),
+ "toyota-automobile-museum": dict(walk="About 5 min on foot from Exit 1 of Geidai-dori Station (Linimo)"),
+ "takayama-day-trip": dict(walk="About 10 min on foot east from JR Takayama Station to the Miyagawa morning market"),
+ "atsuta-shrine": dict(walk="3 min on foot from Meitetsu Jingu-mae; 7 min from Atsuta-jingu-nishi, Exit 2; 8 min from JR Atsuta"),
+ "osu": dict(walk="About 2 min on foot from Kamimaezu Station, Exits 8 and 12"),
+ "inuyama-castle": dict(walk="About 20 min on foot from Inuyama Station through the old castle town (taxi about 5 min)"),
  "nakagusuku-castle": dict(walk="About 30 min on foot (or 5 min by taxi) from the Nakagusuku Shogakko-mae bus stop"),
  "ryukyu-mura": dict(walk="The Ryukyu Mura-mae bus stop is a short walk from the gate"),
  "nagoya-castle": dict(walk="About 5 min on foot from Nagoya-jo Station, Exit 7; the palace is 10 min inside the gates"),

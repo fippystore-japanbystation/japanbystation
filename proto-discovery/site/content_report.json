@@ -11,7 +11,7 @@
   "Stations & transport": 4,
   "Towns & neighbourhoods": 1,
   "TOTAL DISCOVERIES (no restaurants/stations)": 104,
-  "  · with photo": 90,
+  "  · with photo": 91,
   "  · with Our Take": 50,
   "  · on map (exact pin)": 84,
   "  · needs verification": 36
@@ -28,7 +28,7 @@
   "Stations & transport": 4,
   "Towns & neighbourhoods": 7,
   "TOTAL DISCOVERIES (no restaurants/stations)": 114,
-  "  · with photo": 81,
+  "  · with photo": 82,
   "  · with Our Take": 11,
   "  · on map (exact pin)": 112,
   "  · needs verification": 32
@@ -62,7 +62,7 @@
   "Stations & transport": 3,
   "Towns & neighbourhoods": 2,
   "TOTAL DISCOVERIES (no restaurants/stations)": 77,
-  "  · with photo": 40,
+  "  · with photo": 41,
   "  · with Our Take": 0,
   "  · on map (exact pin)": 77,
   "  · needs verification": 26
@@ -102,20 +102,20 @@
   "  · needs verification": 5
  },
  "nagoya": {
-  "Experiences": 0,
-  "Food experiences": 0,
+  "Experiences": 4,
+  "Food experiences": 2,
   "Hotels & stays": 0,
   "Nature": 0,
   "Onsen & ryokan": 0,
   "Ordinary restaurants": 0,
   "Seasonal events": 0,
-  "Sights & attractions": 5,
+  "Sights & attractions": 6,
   "Stations & transport": 2,
-  "Towns & neighbourhoods": 0,
-  "TOTAL DISCOVERIES (no restaurants/stations)": 5,
-  "  · with photo": 2,
+  "Towns & neighbourhoods": 2,
+  "TOTAL DISCOVERIES (no restaurants/stations)": 14,
+  "  · with photo": 8,
   "  · with Our Take": 0,
-  "  · on map (exact pin)": 5,
+  "  · on map (exact pin)": 14,
   "  · needs verification": 0
  }
 }

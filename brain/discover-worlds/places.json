@@ -23,7 +23,14 @@
  "tombori-cruise":{"good_from": 11, "good_to": 20.5, "best": 19, "minutes": 20, "name": "Dotonbori canal boat"},
  "dotonbori":{"good_from": 11, "good_to": 23.5, "best": 19.5, "minutes": 90, "name": "Dotonbori"},
  "hozenji-yokocho":{"good_from": 16.5, "good_to": 23.5, "best": 20.5, "minutes": 30, "name": "Hozenji lantern lane"},
- "spa-world":{"good_from": 10, "good_to": 24, "best": 21.5, "minutes": 150, "name": "Spa World"}
+ "spa-world":{"good_from": 10, "good_to": 24, "best": 21.5, "minutes": 150, "name": "Spa World"},
+ "nifrel":{"good_from": 10, "good_to": 17, "best": 10.5, "minutes": 90, "name": "NIFREL", "area": "Suita"},
+ "expo-park":{"good_from": 9.5, "good_to": 16.5, "best": 12, "minutes": 120, "name": "Expo '70 Park", "area": "Suita"},
+ "cup-noodles":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 120, "name": "Cup Noodles Museum Ikeda", "area": "Ikeda"},
+ "arima-onsen":{"good_from": 8, "good_to": 21.5, "best": 14, "minutes": 180, "name": "Arima Onsen", "area": "Arima"},
+ "osaka-science-museum":{"good_from": 9.5, "good_to": 16.5, "best": 13, "minutes": 150, "name": "Osaka Science Museum"},
+ "todaiji-kasuga":{"good_from": 8, "good_to": 16.5, "best": 9, "minutes": 240, "name": "Todai-ji and Kasuga Taisha", "area": "Nara"},
+ "kofukuji":{"good_from": 9, "good_to": 16.5, "best": 14, "minutes": 50, "name": "Kofuku-ji", "area": "Nara"}
 },
 "kyoto":{
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
@@ -153,6 +160,10 @@
  "sefa-utaki":{"good_from": 9, "good_to": 16.5, "best": 14, "minutes": 60, "name": "Sefa Utaki", "area": "Southern Okinawa"},
  "okinawa-peace-park":{"good_from": 9, "good_to": 15, "best": 9.5, "minutes": 240, "name": "Peace Memorial Park", "area": "Itoman"},
  "kerama-islands":{"good_from": 8, "good_to": 16, "best": 9, "minutes": 420, "name": "Kerama Islands", "area": "Kerama"},
- "zamami-whale-watching":{"good_from": 9, "good_to": 15, "best": 10.5, "minutes": 120, "name": "Whale watching", "area": "Zamami"}
+ "zamami-whale-watching":{"good_from": 9, "good_to": 15, "best": 10.5, "minutes": 120, "name": "Whale watching", "area": "Zamami"},
+ "nakagusuku-castle":{"good_from": 8.5, "good_to": 16.5, "best": 10, "minutes": 90, "name": "Nakagusuku Castle", "area": "Nakagusuku"},
+ "southeast-botanical-gardens":{"good_from": 9.5, "good_to": 17.5, "best": 15, "minutes": 75, "name": "Southeast Botanical Gardens", "area": "Okinawa City"},
+ "ryukyu-mura":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 150, "name": "Ryukyu Mura", "area": "Onna"},
+ "okinawa-soba":{"good_from": 11, "good_to": 14, "best": 12, "minutes": 45, "name": "Okinawa soba", "area": "Naha"}
 }
 }
