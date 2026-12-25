@@ -466,3 +466,6 @@ details.gblk[open]>summary::after{content:"\2212"}
 
 /* audit 25 Dec 14:00: guide step lists start with a label or a time in a <span> ("Subway", "9:00"); it ran into the text ("SubwayFrom any…") */
 .pdeep .dbody li>span:first-child{font-weight:700;color:#b5452e;margin-right:7px}
+/* audit 25 Dec 20:30 (run 19): 5 region cards fit one row on desktop (Fukuoka was alone on a second row); header search label no longer cut ("Search Japar") */
+@media(min-width:900px){.rcards{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+@media(min-width:701px) and (max-width:1500px){.sbtn i{display:none}}

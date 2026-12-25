@@ -261,6 +261,71 @@ for _p in places:
         _p["av"]["closed"]=(_p["av"].get("closed") or [])+[c for c in _x["closed"] if c not in (_p["av"].get("closed") or [])]
     if _x.get("note_force") and isinstance(_p.get("av"),dict): _p["av"]["note"]=_x["note_force"]
     if _x.get("official") and isinstance(_p.get("av"),dict): _p["av"]["checked"]=_x.get("checked") or _p["av"].get("checked"); _p["av"]["status"]="verified" if _p["av"].get("status")=="unverified" else _p["av"].get("status")
+# Discover audit 25 Dec 20:00 (run 19): last-stage wording fixes. Exact-string replacements only (old -> new; new "" on a key point drops it); nothing here adds a fact.
+# Stale dates of things already over (S-date list of run 18), source notes in visitor text (S155), descriptions in brackets after Fukuoka / Okinawa names (S153),
+# visit length = time at the place (S154), harry-potter "official site" vs the Klook box (S161). A line that no longer matches is skipped (printed as "audit-fix skipped").
+AUDIT_FIX=[
+ ("owakudani","hl","Owakudani–Sounzan closed 7–24 Dec 2026",""),
+ ("niseko-united","hl","12–23 Dec and 1–22 Mar: adults ¥12,600 a day, children 4–12 ¥7,600","1–22 Mar: adults ¥12,600 a day, children 4–12 ¥7,600"),
+ ("niseko-united","hl","24 Dec – 28 Feb (peak): adults ¥13,500, children ¥8,100","To 28 Feb (peak): adults ¥13,500, children ¥8,100"),
+ ("fuji-panoramic-ropeway","intro","It stops in strong wind, and it was closed for its yearly inspection from 7 to 18 December 2026.","It stops in strong wind."),
+ ("komyo-ji","hl","Free outside the leaf weeks (2026: ¥1,000, 14 Nov – 6 Dec)","Free outside the autumn leaf weeks (¥1,000 during them)"),
+ ("tsutenkaku","why","Shinsekai's retro tower: deck to 21:45; lit as a Christmas tree until 25 December.","Shinsekai's retro tower, with an observation deck open to 21:45."),
+ ("tsutenkaku","hook","Shinsekai's retro tower: deck to 21:45; lit as a Christmas tree until 25 December.","Shinsekai's retro tower, with an observation deck open to 21:45."),
+ ("tsutenkaku","hl","Christmas-tree lighting to 25 Dec",""),
+ ("namba-hikari-tabi","hl","Tsutenkaku is lit as a Christmas tree to 25 Dec",""),
+ ("umeda-sky","hl","9:30–22:30, last entry 22:00 (to 23:00 on 24–25 Dec)","9:30–22:30, last entry 22:00"),
+ ("umeda-sky","ot.combo","Wonder Christmas Marche at the foot of the building until 25 December.",""),
+ ("odori-park","intro","the White Illumination and Munich Christmas Market until 25 December, and the Snow Festival's","the White Illumination and Munich Christmas Market in December, and the Snow Festival's"),
+ ("odori-park","hl","Illumination + Christmas market to 25 Dec",""),
+ ("kanemori","ot.worth","and, until 25 December, the floating Christmas tree.","and, in December, the floating Christmas tree."),
+ ("kanemori","intro","with fireworks every evening at 18:00 until 25 December.","with fireworks at 18:00 each evening from 1 to 25 December."),
+ ("kanemori","hl","Christmas Fantasy: 1–25 Dec, fireworks 18:00",""),
+ ("kurama-kibune","hl","Cable car closed 21–25 Dec 2026 (you can walk up)",""),
+ ("kurama-kibune","av.note","Cable car closed 21–25 Dec 2026 for inspection.",""),
+ ("tokyo-tower","intro"," In December there's a free Christmas market at its foot.",""),
+ ("abeno-harukas","intro"," It pairs with Tennoji Park's Christmas market in December.",""),
+ ("white-illumination","why","Japan's first illumination, in Odori Park until 25 December; Ekimae-dori stays lit until 11 February.","Japan's first illumination: Odori Park's lights run to 25 December, and Ekimae-dori stays lit until 11 February."),
+ ("white-illumination","hook","Japan's first illumination, in Odori Park until 25 December; Ekimae-dori stays lit until 11 February.","Japan's first illumination: Odori Park's lights run to 25 December, and Ekimae-dori stays lit until 11 February."),
+ ("kyushu-national-museum","av.note","Official Fukuoka Prefecture tourism page (crossroadfukuoka.jp) read 25 Dec 2026. ",""),
+ ("nagasaki-day-trip","av.note","Train facts from our guide (JR Kyushu, checked 1 Dec 2026). Glover Garden hours and fees from its Go Local Tourism Japan listing (gltjp.com), read 25 Dec 2026; summer evenings run later.","Glover Garden stays open later on summer evenings."),
+ ("hakata-machiya","av.note","From the museum's Go Local Tourism Japan listing (gltjp.com), read 25 Dec 2026. ",""),
+ ("marine-world","av.note","From Fukuoka City's official tourist site (gofukuoka.jp), read 25 Dec 2026; the page gives no admission prices, so check the aquarium's own site. ","Admission prices aren't listed here: check the aquarium's own site. "),
+ ("nokonoshima-island-park","av.note","From Fukuoka Prefecture's official tourism page (crossroadfukuoka.jp), read 25 Dec 2026. ",""),
+ ("mojiko-retro","av.note","From crossroadfukuoka.jp (spot 13184 + Mojiko article) and mojiko.info access page, read 25 Dec. Hours and fees vary by building; the pages don't list them.","Hours and fees vary by building."),
+ ("canal-city","av.note","Hours from our first-trip guide (checked 24 Dec) and gltjp.com read 25 Dec; Canal Illumination dates from canalcity.co.jp read 25 Dec. ",""),
+ ("ohori-park","av.note","Garden hours, fee and closures from our first-trip guide (checked 24 Dec 2026); history and boats from ohorikouen.jp, read 25 Dec 2026. ",""),
+ ("kushida-shrine","av.note","Hours from our first-trip guide (checked 24 Dec 2026); history, float and ginkgo from crossroadfukuoka.jp and gofukuoka.jp, read 25 Dec 2026. ",""),
+ ("yanagawa-boat","v","About 4 hours from Tenjin (boat about 1 hour)","Boat about 1 hour"),
+ ("churaumi-aquarium","v","A full day from Naha (2–3 hours inside)","2–3 hours inside"),
+ ("zamami-whale-watching","v","A full day from Naha (tour 1–2 hours)","Tour 1–2 hours"),
+ ("harry-potter-studio","hl","Tickets online only, from the official site, for a timed entry; nothing sold at the door","Tickets online only, for a timed entry; nothing sold at the door"),
+]
+def _audit_fix(places):
+    import re as _re
+    P={p["id"]:p for p in places}
+    for i,f,old,new in AUDIT_FIX:
+        p=P.get(i); ok=False
+        if p:
+            o=p; ks=f.split(".")
+            for k in ks[:-1]: o=o.get(k) if isinstance(o,dict) else None
+            k=ks[-1]
+            if isinstance(o,dict):
+                cur=o.get(k)
+                if isinstance(cur,list):
+                    if old in cur:
+                        ok=True
+                        o[k]=[new if x==old else x for x in cur if not (x==old and new=="")]
+                elif isinstance(cur,str) and old in cur:
+                    ok=True; o[k]=cur.replace(old,new).strip()
+        if not ok: print("audit-fix skipped:",i,f)
+    for p in places:   # S153: "Fukuoka Tower (234 m, on the beach at Momochi)" -> "Fukuoka Tower"; the description already is the hook line
+        if p.get("region") in ("fukuoka","okinawa") and p.get("ty")!="station":
+            m=_re.match(r"^(.{6,}?)\s+\(([^()]{12,})\)$",p["n"])
+            if m:
+                if p["n"] not in p["al"]: p["al"].append(p["n"])
+                p["n"]=m.group(1)
+_audit_fix(places)
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 
