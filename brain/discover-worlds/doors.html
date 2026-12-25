@@ -34,7 +34,7 @@ footer{padding:0 18px 60px;color:#c0bbda;font-size:14px;max-width:1420px;margin:
 <a class="shop" href="/shopping-guide/" onclick="try{gtag('event','shop_entry',{from:'discover-home',pos:'bottom'})}catch(e){}"><span>Shopping in Japan too? We checked what's really cheaper there. Free lists.</span><span aria-hidden="true">›</span></a></section></main><footer>City drawings by Japan by Station. © 2026</footer>
 <script>
 (()=>{
-const d=document,RM=matchMedia('(prefers-reduced-motion: reduce)').matches,ev=c=>{try{gtag('event','world_door',{city:c,v:3,transport_type:'beacon'})}catch(e){}};
+const d=document,RM=matchMedia('(prefers-reduced-motion: reduce)').matches,ev=c=>{try{gtag('event','world_door',{region:c,v:3,transport_type:'beacon'})}catch(e){}};
 const rel=(a,e)=>{const b=a.getBoundingClientRect(),q=e.touches?e.touches[0]:e;return[q.clientX-b.left,q.clientY-b.top]};
 const live=(a,f)=>{let on=0;const g=t=>{if(!on)return;f(t);requestAnimationFrame(g)};new IntersectionObserver(E=>{const v=E[0].isIntersecting;if(v&&!on){on=1;requestAnimationFrame(g)}else if(!v)on=0}).observe(a)};
 const cv=(a,o={})=>{const c=a.querySelector('canvas'),x=c.getContext('2d'),q=Math.min(devicePixelRatio||1,1.5);o.x=x;o.c=c;let w=0;o.fit=()=>{if(c.clientWidth===w)return;w=o.W=c.clientWidth;o.H=c.clientHeight;c.width=o.W*q;c.height=o.H*q;x.setTransform(q,0,0,q,0,0);if(o.size)o.size()};addEventListener('resize',o.fit);return o};
