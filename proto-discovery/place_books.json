@@ -168,7 +168,7 @@
   "kamigamo-shrine": "-",
   "nishijin-textile-center": "-",
   "horyuji": "-",
-  "nezu-shrine": "-",
+  "nezu-shrine": "tokyo-ic-card-or-subway-pass",
   "asahidake-ropeway": "-",
   "katsura-villa": "-",
   "shugakuin-villa": "-",
@@ -178,7 +178,7 @@
   "kyoto-zoo": "-",
   "toji": "-",
   "hakodate-british-consulate": "-",
-  "imperial-east-gardens": "-",
+  "imperial-east-gardens": "tokyo-ic-card-or-subway-pass",
   "hasedera-nara": "-",
   "muroji": "-",
   "omiwa-shrine": "-",
@@ -194,7 +194,16 @@
   "letao": "-",
   "masazushi": "-",
   "isezushi": "-",
-  "rokkatei-otaru": "-"
+  "rokkatei-otaru": "-",
+  "kurama-onsen": "-",
+  "fufu-no-yu": "-",
+  "jojakkoji": "-",
+  "gioji": "-",
+  "shorenin": "-",
+  "daitokuji": "-",
+  "kyoto-station-skyway": "-",
+  "hakodate-tropical-garden": "-",
+  "zojoji-setsubun": "tokyo-ic-card-or-subway-pass"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -681,6 +690,15 @@
     [
      "See the 1-day passport on Klook",
      "https://japanbystation.com/go/klook/tokyo-disneyland"
+    ]
+   ]
+  },
+  "zeniarai-benten": {
+   "t": "Coming to Kamakura from Tokyo with Enoshima on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
+   "opts": [
+    [
+     "See the Freepass on Klook",
+     "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
     ]
    ]
   }

@@ -144,6 +144,15 @@ XT = {
  "otagi-nenbutsuji": "Meet 1,200 Stone Statues With Faces of Their Own", "kyoto-zoo": "Spend a Morning With Gorillas and Goats at Kyoto's Zoo",
  "toji": "Stand Under Japan's Tallest Wooden Pagoda", "imperial-east-gardens": "Climb the Stone Base of Edo Castle's Lost Keep",
  "hakodate-british-consulate": "Take Afternoon Tea in Hakodate's Old British Consulate",
+ "kurama-onsen": "Soak in an Open-Air Hot Spring in Kurama's Cedar Hills",
+ "fufu-no-yu": "Warm Up in Arashiyama's Hot Spring After the Temples",
+ "jojakkoji": "Climb Mount Ogura's Quiet Temple Above Arashiyama",
+ "gioji": "Step Into Gio-ji's Moss Garden and Its Heike Story",
+ "shorenin": "Sip Green Tea Facing Shoren-in's Garden",
+ "daitokuji": "Wander a Walled Zen Temple Town of Rock Gardens",
+ "kyoto-station-skyway": "Walk a Glass Skyway 45 m Above Kyoto Station",
+ "zeniarai-benten": "Wash Your Coins in Kamakura's Cave Spring",
+ "hakodate-tropical-garden": "Watch Snow Monkeys Soak in a Hakodate Hot Spring",
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
@@ -305,6 +314,14 @@ FIX = {
  "toji": dict(walk="About 15 min on foot from Kyoto Station (Hachijo exit); 10 min from Kintetsu Toji"),
  "imperial-east-gardens": dict(walk="About 5 min from Otemachi (exit C13a) or Takebashi (exit 1a); 15 min from Tokyo Station (Marunouchi North exit)"),
  "hakodate-british-consulate": dict(walk="About 5 min on foot from the Suehirocho tram stop"),
+ "kurama-onsen": dict(walk="About 13 min on foot from Eizan Railway Kurama Station"),
+ "jojakkoji": dict(walk="About 15 min on foot from Randen Arashiyama"),
+ "gioji": dict(walk="A little north of Jojakko-ji, on foot from Randen Arashiyama"),
+ "shorenin": dict(walk="About 5 min on foot from Higashiyama Station (Tozai Line); 3 min from the Jingu-michi bus stop"),
+ "daitokuji": dict(walk="About 15 min on foot from Kitaoji Station (Karasuma Line); bus 101/205/206 to Daitokuji-mae"),
+ "kyoto-station-skyway": dict(walk="Inside Kyoto Station: 171 steps up the Grand Staircase to the 10th floor"),
+ "zeniarai-benten": dict(walk="About 20 min on foot from JR Kamakura Station (west exit)"),
+ "hakodate-tropical-garden": dict(walk="About 15 min on foot from the Yunokawa tram stop"),
 }
 ADD = {"kobe-port-tower": ["daytrip"], "cupnoodles-yokohama": ["daytrip"], "itami-sky-park": ["daytrip"], "cup-noodles": ["daytrip"], "expo-park": ["daytrip"], "hirakata-park": ["daytrip"]}
 DROP = {"castle-illuminage": ["kids"], "namba-hikari-tabi": ["kids"], "tenshiba-xmas": ["kids"], "osaka-castle": ["rainy"]}
