@@ -1,12 +1,12 @@
 # 誰賺誰賠｜國際財經 — daily posts guide (separate from Japan by Station)
 Page: https://www.facebook.com/BeneathTheLedger (profile id 61597926095470). Report to Ling in simplified Chinese; posts are published in TRADITIONAL Chinese (Taiwan wording: 川普, 晶片, 飛彈, 煞車片, 網路).
-Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Example he approved: `example-post1.txt`. Always read it first.
+Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
-2. Pick 6 stories from the last 2–3 days: the biggest, most talked-about international NEWS, lively and mixed (not 6 on the same country or person). See "Topics". First use unpublished files in ready/ whose facts still hold. Follow up earlier stories when there is real news.
+2. Pick 5 text stories (plus a different one for the Reel) from the last 2–3 days: the biggest, most talked-about international NEWS, lively and mixed (not 6 on the same country or person). See "Topics". First use unpublished files in ready/ whose facts still hold. Follow up earlier stories when there is real news.
 3. Facts: at least 2 reliable sources per story, checked in this run. Keep a source list in log.md, NOT in the post. If a fact is unclear, drop it. If a story went out of date, rewrite or skip it. Never fill a slot with a weak or unverified story; fewer posts is fine.
-4. Write, make image, schedule in Facebook at 09:00, 11:00, 13:00, 16:00, 19:00, 22:00 MYT (skip times already past or already filled).
+4. Write, make image, schedule the 5 text posts in Facebook at 11:00, 13:00, 16:00, 19:00, 22:00 MYT (26 Dec: 09:00 is already filled, so 11:00, 13:00, 16:00 and 19:00 or 22:00). The Reel goes out at 08:30 (trial from 26 Dec) (skip times already past or already filled).
 5. log.md: date, time, topic, stance, sources, image photo id. Move used files from ready/ to done/. `python3 jbs.py save "News page: daily posts"`.
 6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
 
@@ -18,6 +18,15 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 - Economy stays one strong part of the mix; a big story does not need a money angle to qualify. When there is one, use 誰賺 / 誰賠; when there is none (e.g. deaths), end with who gains or loses politically or who pays the price, without joking.
 - Readers: expected mostly Taiwan and Hong Kong, not known yet; check Page insights once there is data. Traditional Chinese, wording both understand.
 - Unchanged: every fact needs 2 sources, claims by one side in a war or dispute are attributed to that side, and the wording rules below still apply.
+
+## Dates (Ling, 26 Dec 00:18) — posts, captions and Reels
+- People read days later. Never write a bare weekday or 昨天 / 這個星期 / 上週: give the full date with the weekday, e.g. 「12 月 23 日星期三」. After the first full date, a clear 「隔天」 is fine. CHECK the weekday with a calendar command (Ling wrote 22 Dec = Wednesday; it was Tuesday).
+- Write each story as of the moment. It does not have to be updated because something changed later; a real new development becomes its own new post.
+
+## Reel (one a day, kit in brain/news/reel, README first)
+- About 1.5–2 minutes, vertical, the approved paper texture style, narrator = voice-narrator.wav, Mandarin check must pass, bold stance, neighbour only where he fits. Own caption in Traditional Chinese, 5 hashtags.
+- Make it the day before so it is ready for 08:30. Push the mp4 to the separate branch news-media (never to studio or main).
+- UPLOAD LIMIT: Facebook's page blocks loading the mp4 from a web address. Do not work around that. Until this Page is connected through the official Facebook API (Ling's own consent), the video file must be chosen in the file window by Ling.
 
 ## Post layout (900–1,000 characters)
 - Line 1: what happened (hook). Line 2: `#我直接講結論：` + our verdict. No blank line between them.
