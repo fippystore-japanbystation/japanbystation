@@ -14,9 +14,10 @@ def panel(ed,v,name):
 <p class="ln"><b class="num" data-n="{n.replace(',','')}">{n}</b> pieces cheaper in Japan, from {br} brands. Typical saving {sv} a piece.</p>
 <div class="tags">{tags}</div>
 <p class="sum" aria-live="polite">Tap a tag to see the Japan price.</p>
-<div class="bt"><a class="nb solid" href="/shopping-guide/{slug}/#free" data-g="{gid}" data-w="free">Get {fr} free, no email</a><a class="nb" href="/shopping-guide/{slug}/" data-g="{gid}" data-w="open">See the full guide, {pr}</a></div></div>'''
+<div class="bt"><a class="nb solid" href="/shopping-guide/v2/{slug}/#free" data-g="{gid}" data-w="free">Get {fr} free, no email</a><a class="nb" href="/shopping-guide/v2/{slug}/" data-g="{gid}" data-w="open">See the full guide, {pr}</a></div></div>'''
+enter=lambda v,ed,t:f'<a class="ent pn" data-ed="{ed}" href="/shopping-guide/v2/{v[0]}/" data-g="{v[0]}" data-w="enter" aria-label="Enter the {t} shop"><span>Step inside ›</span></a>'
 shops=''.join(f'''<section class="shop {k}" aria-labelledby="h-{k}"><div class="awn"><h2 class="neon" id="h-{k}">{t}</h2><span class="jp neon2" lang="ja" aria-hidden="true">{jp}</span></div>
-<div class="win"><div class="pic" style="background-image:url({im});background-position:{pos}"></div><div class="body"><p class="what">{d}, with the Tokyo and Osaka stores.</p>{panel('us',E['us'],t)}{panel('asia',E['asia'],t)}</div><div class="shut" aria-hidden="true"></div></div></section>''' for k,t,jp,d,im,pos,E in SH)
+<div class="win"><div class="pic" style="background-image:url({im});background-position:{pos}">{enter(E['us'],'us',t)}{enter(E['asia'],'asia',t)}</div><div class="body"><p class="what">{d}, with the Tokyo and Osaka stores.</p>{panel('us',E['us'],t)}{panel('asia',E['asia'],t)}</div><div class="shut" aria-hidden="true"></div></div></section>''' for k,t,jp,d,im,pos,E in SH)
 P=f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Japan Shopping Guides: What's Cheaper in Japan | Japan by Station</title>
@@ -24,6 +25,7 @@ P=f'''<!DOCTYPE html>
 <link rel="icon" type="image/png" href="/shopping-guide/branded-luxury/img/favicon.png"><meta name="theme-color" content="#0a0a16">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Tilt+Neon&family=Inter:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@500&display=swap" rel="stylesheet">
 <style>
+@view-transition{{navigation:auto}}
 :root{{color-scheme:dark;--bg:#0a0a16;--wall:#12122a;--ink:#f4f1ff;--soft:#b9b5d6;--pink:#ff4f9a;--cyan:#3fe0ff;--amber:#ffb649;--line:#2b2a4d}}
 *{{box-sizing:border-box}}html{{background:var(--bg)}}body{{margin:0;color:var(--ink);font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}}
 a{{color:inherit}}.wrap{{max-width:1080px;margin:0 auto;padding:0 20px}}
@@ -52,6 +54,7 @@ main{{position:relative;padding:10px 0 60px}}.shop{{--c:var(--pink);margin:56px 
 .win{{position:relative;overflow:hidden;border-radius:18px;border:2px solid var(--c);background:var(--wall);box-shadow:0 0 12px color-mix(in srgb,var(--c) 70%,transparent),0 0 60px color-mix(in srgb,var(--c) 26%,transparent)}}
 .js .shop:not(.on) .win{{border-color:#35335a;box-shadow:none}}.win{{transition:border-color .5s .3s,box-shadow .8s .3s}}
 .pic{{height:clamp(190px,30vw,320px);background-size:cover;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}}
+.pic{{position:relative}}.ent{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-decoration:none;margin:0!important}}.ent span{{font:400 clamp(24px,4vw,34px)/1 "Tilt Neon",Inter,sans-serif;color:#fff;padding:15px 26px 14px;border-radius:32px;border:2px solid var(--c);background:rgba(8,8,20,.72);box-shadow:0 0 18px color-mix(in srgb,var(--c) 70%,transparent);text-shadow:0 0 10px var(--c);transition:background .25s,color .25s}}.ent:hover span{{background:var(--c);color:#12040c;text-shadow:none}}
 .body{{padding:0 clamp(18px,4vw,40px) 34px;margin-top:-22px;position:relative}}.what{{color:#d3cfea;margin:0 0 18px}}
 .ln{{font-size:clamp(18px,2.3vw,22px);line-height:1.4;margin:0 0 24px;max-width:36em}}.num{{font:400 clamp(50px,9vw,78px)/1 "Tilt Neon",Inter,sans-serif;display:block;color:#fff;text-shadow:0 0 .05em #fff,0 0 .2em var(--c),0 0 .6em var(--c);font-variant-numeric:tabular-nums}}
 .js[data-ed=us] [data-ed=asia].pn,.js[data-ed=asia] [data-ed=us].pn{{display:none}}.pn+.pn{{margin-top:44px}}.js .pn+.pn{{margin-top:0}}
@@ -95,7 +98,7 @@ if(!j)setInterval(()=>{{const i=L[3];off(i);setTimeout(()=>on(i),70);setTimeout(
 const open=s=>{{if(s.classList.contains('on'))return;s.classList.add('on');setTimeout(()=>$('.pn[data-ed='+ed+'] .num',s).forEach(count),650)}};
 if('IntersectionObserver'in window&&!RM){{const io=new IntersectionObserver(E=>E.forEach(e=>{{if(e.isIntersecting){{open(e.target);io.unobserve(e.target)}}}}),{{threshold:0,rootMargin:'0px 0px -28% 0px'}});$('.shop').forEach(s=>io.observe(s))}}else $('.shop').forEach(s=>s.classList.add('on'));
 /* price tags */
-$('.pn').forEach(p=>{{const T=$('.tag',p),o=$('.sum',p)[0],c=p.dataset.c;T.forEach(t=>t.onclick=()=>{{t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true');const on=T.filter(x=>x.getAttribute('aria-pressed')==='true'),s=on.reduce((a,x)=>a+ +x.dataset.save,0);o.innerHTML=on.length?'<b>'+c+s.toLocaleString('en-US')+'</b> saved on '+(on.length===1?'one piece':on.length+' pieces')+', before the tax refund.':'Tap a tag to see the Japan price.';ev('shop_tag_flip',{{n:on.length}})}})}});
+$('.pn:not(.ent)').forEach(p=>{{const T=$('.tag',p),o=$('.sum',p)[0],c=p.dataset.c;T.forEach(t=>t.onclick=()=>{{t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true');const on=T.filter(x=>x.getAttribute('aria-pressed')==='true'),s=on.reduce((a,x)=>a+ +x.dataset.save,0);o.innerHTML=on.length?'<b>'+c+s.toLocaleString('en-US')+'</b> saved on '+(on.length===1?'one piece':on.length+' pieces')+', before the tax refund.':'Tap a tag to see the Japan price.';ev('shop_tag_flip',{{n:on.length}})}})}});
 $('[data-g]').forEach(a=>a.addEventListener('click',()=>ev('shop_hub_click',{{edition:a.dataset.g,cta:a.dataset.w}})));
 /* rain and passing lights */
 if(!RM){{const cv=d.getElementById('rain'),x=cv.getContext('2d');let W,H,D,run=true,mx=-999,my=-999;const C=['255,79,154','63,224,255','255,182,73'];let R=[],B=[];
