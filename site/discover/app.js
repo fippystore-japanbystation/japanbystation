@@ -376,9 +376,9 @@ const partnerOf = u => /expedia/.test(u) ? "Expedia" : /agoda/.test(u) ? "Agoda"
 function bookFor(slugs) { for (const s of slugs) { if (s === "-") return null; const b = (D.books || {})[s]; if (b) return [s, b] } return null }
 function bookBox(slugs, title, from) {
   const hit = bookFor(slugs); if (!hit) return ""; const [s, b] = hit;
-  const isPass = /subway ticket|amazing pass|freepass|area pass|rail pass/i.test(b.t); if (isPass && title === "Rather book it?") title = "A pass that can help here";   /* audit 24 Dec */
+  const isPass = /subway ticket|amazing pass|freepass|area pass|rail pass/i.test(b.t); if (isPass && title === "Book before you go") title = "A pass that can help here";   /* audit 24 Dec */
   const opts = b.opts.map(([l, u]) => `<a class="bk" href="${esc(u)}" target="_blank" rel="sponsored noopener" onclick="ev('discover_affiliate_click',{partner:'${partnerOf(u)}',guide:'${s}',from:'${from}'})"><b>${esc(l === "Book it" ? (isPass ? "See the pass on " : "See it on ") + partnerOf(u) : l)}</b><span>${partnerOf(u)} ${SV(IC.arrow, 13)}</span></a>`).join("");
-  return `<section class="bookbox"><div class="th">${esc(title || "Rather book it?")}</div><p>${esc(b.t)}</p>${opts}<p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
+  return `<section class="bookbox"><div class="th">${esc(title || "Book before you go")}</div><p>${esc(b.t)}</p>${opts}<p class="bkn">Booking through these links helps keep our guides free. Same price for you.</p></section>`;
 }
 // Ling 20 Dec 21:57: every place page should lead somewhere useful. When this place has nothing real to book, suggest
 // 2 nearby Discover places that do (stays inside Discover, soft wording, no "book on Klook" line here).
@@ -467,7 +467,7 @@ function moreBook(p, cur) {
 function slot2(p) {
   if (p.kind === "station") return { h: "", shop: false };
   if (p.kind === "stay") return { h: p.bk && p.bk !== "-" ? bookBox([p.bk], "Check rooms for your dates", "place") : "", shop: false };   /* audit 25 Dec: a stay page shows its OWN hotel's tracked line (place_books), never the guide's tour line */
-  const b = bookBox([p.bk, p.g].filter(Boolean), "Rather book it?", "place");
+  const b = bookBox([p.bk, p.g].filter(Boolean), "Book before you go", "place");
   let L = [];
   if (/hakone/i.test(p.area + " " + p.n) && D.books["hakone-base-yumoto-gora-lake-ashi"]) L = [["hakone-base-yumoto-gora-lake-ashi", "Hakone"]];
   else if (!outOfTown(p)) L = (HOTELS[p.region] || []).filter(x => x[0][0] === "@" || D.books[x[0]]);
@@ -809,7 +809,7 @@ function search() {
   const sc = (txt, title) => { txt = txt.toLowerCase(); title = (title || "").toLowerCase(); let s = 0; /* audit 25 Dec: a word matches from its start ("tea" no longer finds "steam train") */ const has = (x, t) => new RegExp("(^|[^a-z0-9])" + t.replace(/[^\w']/g, "")).test(x); for (const t of toks) { if (has(title, t)) s += 5; else if (has(txt, t)) s += 2; else s -= 3 } return s };
   const R = tripR();
   /* audit 24 Dec: topic words find the places of that kind ("observation deck" = every view deck, "temple" = every temple), not only names that hold the exact word */
-  const TOPIC = [[/\b(observation|observatory|observatories|decks?|skyline|viewpoints?|lookouts?|city views?)\b/, p => p.ty === "views"], [/\b(temples?|shrines?)\b/, p => p.tags.includes("temple") || p.tags.includes("shrine")], [/\bmuseums?\b/, p => p.tags.includes("museum")], [/\bgardens?\b/, p => p.tags.includes("garden")]];
+  const TOPIC = [[/\b(observation|observatory|observatories|decks?|skyline|viewpoints?|lookouts?|city views?)\b/, p => p.ty === "views"], [/\b(temples?|shrines?)\b/, p => p.tags.includes("temple") || p.tags.includes("shrine")], [/\bmuseums?\b/, p => p.tags.includes("museum")], [/\bgardens?\b/, p => p.tags.includes("garden")], /* Ling 25 Dec 14:20: "tickets / book / tours" list the places that have a booking box; "pass" the places with a pass */ [/\b(tickets?|book|booking|bookable|tours?)\b/, p => { const h = p.kind !== "stay" && bookFor([p.bk, p.g].filter(Boolean)); return !!h && /\/go\/klook\//.test(JSON.stringify(h[1].opts)) }], [/\b(pass|passes)\b/, p => { const h = p.kind !== "stay" && bookFor([p.bk, p.g].filter(Boolean)); return !!h && /subway ticket|amazing pass|freepass|area pass|rail pass/i.test(h[1].t) }]];
   const topicF = TOPIC.filter(x => x[0].test(" " + q.toLowerCase() + " ")).map(x => x[1]); const isTopic = p => topicF.some(f => f(p));
   let html = `<div class="narrow"><form class="search-in" onsubmit="location.hash='#/search?q='+encodeURIComponent(this.q.value);return false">${SV(IC.search, 18)}<input name="q" value="${esc(q)}" placeholder="Try: ${esc(RC.tryQ[0])}" ${q ? "" : "autofocus"}><button class="addb">Search</button></form>`;
   if (!q) { html += `<div class="grp">Try</div><div class="intent">${RC.tryQ.map(x => `<a href="#/search?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>`; V().innerHTML = html; return }
