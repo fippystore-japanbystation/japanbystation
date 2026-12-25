@@ -3301,3 +3301,8 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - Discover: no new event pages; ended events are hidden (24 Dec rule). Guides: no new dated pages; existing Christmas / New Year pages stay online and get the "over for this season" line when they end.
 - Nightly-review proposal 5 approved by Ling ("5号"): the Sapporo vs Reel's DM uses the Sapporo day-tour booking line that has sold.
 - DISCOVER CONTENT RUN now fires EVERY HOUR at :17 (Ling: "可以跑多一些"). Each run stays the same size (9 places: 7 new-city + 2, then one conversion item, then the top-20 DM keywords job); if the previous run's commit is under 10 minutes old, wait and pull first. Quality rules unchanged: every fact from our guide or an official page read in that run.
+
+## CORRECTION 25 Dec 10:06 (Ling: "Discover 我说的是 audit，是今天过后就可以结束了，今天过后就恢复正常")
+- The line above "DISCOVER CONTENT RUN now fires EVERY HOUR" is withdrawn: the content run is back to every 2 hours (:17, even hours) for today. What Ling wanted more of is the AUDIT: the Discover audit task runs EVERY HOUR at :47 today (25 Dec) only; each run as written (5 walk-throughs + 40 pages + small fixes; report-only when a Discover commit is under 20 minutes old).
+- After today everything goes back to normal (main chat, 26 Dec 00:05): audit back to every 3 hours (47 1-22/3), Discover content back to its normal daily schedule, Reels producer back to normal, guides sprint off, 4 extra posting slots removed.
+- Gumroad names (Ling 10:07, edition first): "US Edition: 1,599 Luxury & Designer Items Cheaper in Japan" · "Asia Edition: 1,565 Luxury & Designer Items Cheaper in Japan" · "US Edition: 999 Travel Gear, Wallets & Sunglasses Cheaper in Japan". Site cards keep their own wording.
