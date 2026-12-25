@@ -296,6 +296,18 @@
   "imperial-new-year": [
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/KukyoSeimonIshibashi.jpg/960px-KukyoSeimonIshibashi.jpg",
    "Photo: KENPEI, CC BY-SA 3.0, Wikimedia Commons"
+  ],
+  "tanukikoji": [
+   "https://images.pexels.com/photos/11759687/pexels-photo-11759687.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "Photo: Pexels"
+  ],
+  "sakishima-observatory": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Osaka_Prefectural_Government_Sakishima_Building.jpg/960px-Osaka_Prefectural_Government_Sakishima_Building.jpg",
+   "Photo: Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons"
+  ],
+  "kyoto-imperial-palace": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Kyoto-gosho_Shishinden_zenkei-2.JPG/1280px-Kyoto-gosho_Shishinden_zenkei-2.JPG",
+   "Photo: Saigen Jiro, CC0, via Wikimedia Commons"
   ]
  }
 }

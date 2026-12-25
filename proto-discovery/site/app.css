@@ -463,3 +463,6 @@ details.gblk[open]>summary::after{content:"\2212"}
 
 /* audit 25 Dec (S117): on a phone the header search pill says "Search" and never runs under the Your trip button */
 .sbtn{overflow:hidden}.sbtn i{font-style:normal}.sbtn svg{flex:none}@media(max-width:700px){.sbtn i{display:none}}@media(max-width:560px){.sbtn span{display:none}.sbtn{flex:0 0 auto;margin-left:auto;padding:10px 12px}}
+
+/* audit 25 Dec 14:00: guide step lists start with a label or a time in a <span> ("Subway", "9:00"); it ran into the text ("SubwayFrom any…") */
+.pdeep .dbody li>span:first-child{font-weight:700;color:#b5452e;margin-right:7px}

@@ -20,6 +20,18 @@ for _p in _P:
 _pi=_j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"place_imgs.json")))["map"]   # Ling 20 Dec 22:24: photos for places that had none
 for _p in _P:
     if not _p.get("img") and _p.get("id") in _pi: _p["img"],_p["credit"]=_pi[_p["id"]]
+# audit 25 Dec 14:00 (S144): gg=1 when the place's guide never names it (a general guide) -> the button says "More for your trip:" instead of "Read the full guide:"
+def _gtxt(_s,_c={}):
+    if _s not in _c:
+        _f="/root/jbs/main/%s.html"%_s
+        _c[_s]=re.sub(r"<[^>]+>"," ",open(_f).read()).lower() if os.path.exists(_f) else None
+    return _c[_s]
+for _p in _P:
+    if _p.get("ty") in ("food","station") or not _p.get("g"): continue
+    _t=_gtxt(_p["g"])
+    if _t is None: continue
+    _w=set([re.sub(r"\s*\(.*","",_p["n"])]+list(_p.get("al",[])))
+    if not any(len(_x)>3 and _x.lower() in _t for _x in _w): _p["gg"]=1
 _j.dump(_D,open(_dp,"w"),ensure_ascii=False,separators=(",",":"))
 import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pl_build.py")], check=True)   # 18 Dec: full write-ups
 # Phase 1 sprint (24 Dec, audit S20): plain klook.com/activity/<id> links inside the fed-in guide text -> our tracked /go/klook/<slug> when affiliate/links.csv has that product

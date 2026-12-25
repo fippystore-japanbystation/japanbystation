@@ -421,7 +421,7 @@ function glance(p) {
   if (p.walk) t.push([t.length ? "Then walk" : "From the station", p.walk]);
   t.push(["Visit", p.v]);
   if (a.price) t.push(["Price", a.price.split(" · ")[0]]);
-  if (a.hours) t.push(["Hours", a.hours.split(" (")[0].split(" · ")[0]]);
+  if (a.hours) { const hp = a.hours.split(" · "); t.push(["Hours", hp[0].split(" (")[0] + (hp.length > 1 ? ", more below" : "")]) }  /* audit 25 Dec: the tile showed only the first part ("Mon–Tue 9:00–20:00") as if those were all the hours */
   if (!a.hours && !a.price && p.season && p.season !== "All year") t.push(["When", p.season]);
   t.push(["Access", p.car ? "Car or tour" : "No car needed"]);
   return `<div class="glance">${t.slice(0, 5).map(x => `<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div>`;
@@ -476,7 +476,7 @@ function slot2(p) {
   return { h: (b || "") + moreBook(p, cur ? cur[1].opts[0][1] : null) + (x ? hotelBox(x[0], x[1], p) : ""), shop: false };
 }
 function slot3(p, gsrc, shop) {
-  const g = gsrc && D.guides[gsrc] ? `<a class="fullbtn" id="fullg" href="${gurl(gsrc)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${gsrc}'})"><span>Read the full guide: <b>${esc(shortT(gsrc))}</b></span>${SV(IC.arrow, 16)}</a>` : "";
+  const g = gsrc && D.guides[gsrc] ? `<a class="fullbtn" id="fullg" href="${gurl(gsrc)}" onclick="ev('discover_deep_guide',{place:'${p.id}',guide:'${gsrc}'})"><span>${p.gg ? "More for your trip:" : "Read the full guide:"} <b>${esc(shortT(gsrc))}</b></span>${SV(IC.arrow, 16)}</a>` : "";
   return `<div class="slot3">${shopBanner(p)}${g}</div>`;
 }
 // Ling 23 Dec 20:02: ONE nearby block per place page (no duplicates), clean sidebar facts, guide fed into the page.
@@ -1440,6 +1440,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=48").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=49").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
