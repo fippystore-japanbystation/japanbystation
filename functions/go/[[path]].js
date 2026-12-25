@@ -351,7 +351,8 @@ const MAP = {
 "klook/hokuriku-arch-pass": "https://klook.tpx.lu/PzHiczfl",
 "klook/shirakawago-from-kanazawa": "https://klook.tpx.lu/IY6ktdUe",
 "klook/hokuriku-arch-pass-is-it-worth-it-tokyo": "https://klook.tpx.lu/PzHiczfl",
-"klook/kanazawa-first-trip-how-many-days-how-to": "https://klook.tpx.lu/IY6ktdUe"
+"klook/kanazawa-first-trip-how-many-days-how-to": "https://klook.tpx.lu/IY6ktdUe",
+"expedia/hilton-tokyo": "https://expedia.com/affiliate/Kd18Wfz"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
