@@ -3646,3 +3646,10 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - Rest of 25 Dec: Discover content 2 more runs (16:17, 20:17); guides sprint 2 runs (17:02, 21:02); Reels producer back to its normal 5 runs a day; Discover audit every 3 hours; updates to Ling every 6 hours (next 21:30).
 - After that, as already planned: Discover content every 6 hours, guides sprint off, daily report 08:37. Audit pauses on 28 Dec (Ling: "大约做三天就暂时暂停"). IG engagement comments: one a day.
 - FUKUOKA is wired: n8n DISC2 (version 6ecf486f) and build.py region tags. New links: /go/klook/hokuriku-arch-pass, /go/klook/shirakawago-from-kanazawa (DM lines set; guides sprint: add the cards on the two pages).
+
+## HOTEL BOXES IN DISCOVER: AGODA vs TRIP.COM TEST (Ling 25 Dec 16:05: "我赞同…agoda也可以开始share，trip呢" + "每个地方酒店我写两个，我自己选") — DISCOVER CONTENT RUN, from the next run, instead of the "5 booking boxes for existing places"
+- WHY: a comparable site (theluns.com) reports far more commission per click from Trip.com and Agoda than from Klook (its own small sample). We have all three accounts: Agoda (CJ, _AGODA in build.py), Trip.com (direct, _TRIP), Expedia (direct). Today Discover's booking boxes are almost all Klook, none Agoda or Trip.com.
+- WHAT: one hotel box "Stay near <area>" on Discover pages where people really sleep over or need a base (onsen towns, day trips worth a night, city-area pages, station / arrival pages). NOT on every place. The Klook box stays first where a product matches; the hotel box comes right after it.
+- TEST: alternate by area, one area = Agoda, the next = Trip.com, about equal numbers; do not put both on one page. Existing Expedia boxes stay. Links only as tracked /go/agoda/<area>-hotel or /go/trip/<area>-hotel rows. Main chat compares clicks and bookings on 8 Jan.
+- NAMED HOTELS: Ling picks two hotels per area himself and sends the names to the main chat. Until then use the AREA link; never choose or name a hotel for him. When he sends names, verify each hotel exists on the platform and is in that area before linking.
+- DMs do not change (max 2 links, one booking line). Log the areas done and which platform each got.
