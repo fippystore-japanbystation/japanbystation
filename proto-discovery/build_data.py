@@ -215,7 +215,7 @@ from avail_def import A
 # v3.1 (Ling 17 Dec 18:07/18:18): ordinary restaurants leave discovery; only real food experiences stay.
 EXPF={"sankaku-market","furano-cheese","furano-winery","beer-garden","nijo-market","curb-market","hakodate-asaichi","susukino","ramen-yokocho","ramen-dojo-chitose","letao",
       "ekini-market","donburi-yokocho","kuromon","kizu-market","tsuruhashi","dotonbori","tsukiji","ameyoko","togoshi-ginza","monja-street","komagata-dozeu","chanko-kirishima",
-      "ningyocho-sweets","yokohama-chinatown","tenjinbashisuji","nishiki-market","shigetsu","akashi-uonotana","osaka-central-market","sunamachi-ginza","fukuoka-yatai","itoshima-oyster-huts","hakata-hankyu-mentaiko"}
+      "ningyocho-sweets","yokohama-chinatown","tenjinbashisuji","nishiki-market","shigetsu","akashi-uonotana","osaka-central-market","sunamachi-ginza","fukuoka-yatai","itoshima-oyster-huts","hakata-hankyu-mentaiko","makishi-market"}
 FG={"food-near-sapporo-station":"st-sapporo","food-near-namba-station":"st-namba","food-near-osaka-umeda-station":"st-osaka","shin-osaka-station-food-and-lockers":"st-shinosaka",
     "food-near-shibuya-station":"st-shibuya","food-near-kyoto-station":"st-kyoto","food-near-shinjuku-station":"st-shinjuku","food-near-tokyo-station":"st-tokyo","food-near-ueno-station":"st-ueno"}
 for p in places:

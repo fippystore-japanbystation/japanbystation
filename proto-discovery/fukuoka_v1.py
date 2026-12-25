@@ -170,6 +170,26 @@ add("nokonoshima-island-park", "Nokonoshima Island Park (10 min by ferry, flower
     av=A(hours="Mon–Sat 9:00–17:30; Sundays and holidays 9:00–18:30 (same as weekdays in winter)", price="Adults ¥1,500 · elementary and junior high ¥800 · age 3+ ¥500", status="verified", checked="2026-12-25", src=NK, note="From Fukuoka Prefecture's official tourism page (crossroadfukuoka.jp), read 25 Dec 2026. Bloom times depend on the weather."),
     q="のこのしまアイランドパーク")
 
+CC = "https://www.gltjp.com/en/directory/item/13873"
+add("canal-city", "Canal City Hakata (a 180 m canal and hourly fountain shows)", "town", "Hakata", FT1,
+    "Wander a curving 180 m canal through a whole complex of shops, cinema and theatre, and catch the fountain show that plays every hour.",
+    "Canal City Hakata is a 43,500 m² entertainment complex between Hakata Station and Tenjin, built around a 180 m canal that curves through the middle. Shops, restaurants, a 13-screen cinema, a theatre, an amusement area and two hotels sit on its terraces, and the fountain show at Sun Plaza Stage plays every hour, with the water columns lit at night. In winter the Canal Illumination lights up the complex. It's free to walk in, so it's an easy hour or two on a rainy day or between Hakata and the yatai in the evening. Shops are open 10:00–21:00 and restaurants 11:00–23:00, every day, though hours vary by shop. It's about 10 minutes on foot from Hakata Station, or 7 from Gion Station on the subway Airport Line.",
+    "1–2 hours", ["shopping", "indoor", "rainy", "night", "free", "kids", "nocar"], al=["Canal City", "Canal City Hakata", "キャナルシティ博多", "Canal Aqua Panorama"],
+    tt="About 10 min on foot from Hakata Station; 7 min from Gion Station (subway Airport Line)",
+    hl=["A 180 m canal through a 43,500 m² complex of shops, cinema, theatre and two hotels", "Fountain show at Sun Plaza Stage every hour, lit at night", "Canal Illumination through the winter", "Free to enter; shops 10:00–21:00, restaurants 11:00–23:00", "About 10 min on foot from Hakata Station"],
+    av=A(hours="Shops 10:00–21:00 · restaurants 11:00–23:00 (varies by shop)", price="Free to enter", status="verified", checked="2026-12-25", src=CC,
+         events=[E("Canal Illumination", "2026-11-13", "2027-02-28", "Winter lights around the canal")], note="Hours from our first-trip guide (checked 24 Dec) and gltjp.com read 25 Dec; Canal Illumination dates from canalcity.co.jp read 25 Dec. Year-end and New Year hours differ."),
+    q="キャナルシティ博多")
+MJ = "https://www.crossroadfukuoka.jp/en/spot/13184"
+add("mojiko-retro", "Mojiko Retro (an old trading port on the Kanmon Strait)", "town", "Mojiko (Kitakyushu)", FT1,
+    "Walk a Meiji-era port town on the Kanmon Strait, watch the drawbridge rise for a ship and eat baked curry under melted cheese.",
+    "Mojiko Retro is the old harbour quarter of Moji in Kitakyushu, at the northern tip of Kyushu. The port opened in 1889 and grew rich as an international trading port, and its Western-style buildings still stand around the water: JR Mojiko Station (1914, an Important Cultural Property), the Former Moji Mitsui Club (1921, where Albert Einstein and his wife stayed in 1922), the Former Osaka Shosen building (1917) and the red-brick Former Moji Customs (1912). Blue Wing Moji, a 108 m pedestrian drawbridge, slowly lifts when a ship passes, and the Mojiko Retro Observation Room, 103 m up, looks out over the streets and the Kanmon Strait. The local dish is yaki-curry, curry baked in a bowl under melted cheese, served by at least 20 restaurants. The buildings are lit in the evening, and in winter the Mojiko Retro Roman Illumination lights the area. From Hakata, take the Shinkansen to Kokura (about 16 min) and the JR line to Mojiko (about 15 min); the district starts right outside the station.",
+    "Half a day", ["history", "walk", "views", "food", "photo", "night", "daytrip", "nocar"], al=["Mojiko", "Mojiko Retro", "門司港レトロ", "門司港", "Blue Wing Moji", "yaki-curry", "Kanmon Strait"],
+    tt="Shinkansen Hakata → Kokura about 16 min, then JR to Mojiko about 15 min (the slow JR line all the way is longer)",
+    hl=["Meiji and early-Showa buildings round an old trading port (opened 1889)", "Mojiko Station 1914; Einstein stayed at the Mitsui Club in 1922", "Blue Wing Moji: a 108 m pedestrian drawbridge that lifts for ships", "Observation Room 103 m up over the Kanmon Strait", "Yaki-curry, baked under cheese, at 20+ restaurants"],
+    av=A(price="Free to walk; each building sets its own fee", status="partial", checked="2026-12-25", src=MJ, note="From crossroadfukuoka.jp (spot 13184 + Mojiko article) and mojiko.info access page, read 25 Dec. Hours and fees vary by building; the pages don't list them."),
+    q="門司港駅")
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-hakata", "Hakata Station", "Hakata", "hakata-station-which-exit", "JR and Shinkansen, the Kuko subway to the airport (about 5 min) and Hakata Bus Terminal for Dazaifu and Fukuoka Tower.", ["Hakata Station", "Hakata"], "博多駅"),

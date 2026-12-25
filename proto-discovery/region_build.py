@@ -8,6 +8,7 @@ from osaka_v1 import OS
 from tokyo_v1 import TK
 from kyoto_v1 import KY
 from fukuoka_v1 import FK   # 25 Dec: Fukuoka region (hidden until 12+ places)
+from okinawa_v1 import OK   # 25 Dec 16:20 run: Okinawa region (hidden until 12+ places)
 from ourtake_rg import OT_RG   # 20 Dec: Our Take for Osaka and Tokyo
 
 def meta(s):
@@ -27,9 +28,9 @@ def geocode(q):
     return v
 
 # region boxes to reject wrong geocodes
-BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5), "kyoto": (34.7, 35.8, 135.0, 136.1), "fukuoka": (33.1, 33.8, 130.0, 130.7)}
+BOX = {"osaka": (34.2, 35.1, 135.0, 135.8), "tokyo": (34.6, 36.9, 138.5, 140.5), "kyoto": (34.7, 35.8, 135.0, 136.1), "fukuoka": (33.1, 33.8, 130.0, 130.7), "okinawa": (26.0, 26.8, 127.6, 128.4)}
 XIMG = {"snow-monkeys"}  # use the guide hero (its alt names the place differently)
-XBOX = {"nagasaki-day-trip": (32.7, 32.8, 129.8, 129.9), "takeo-onsen": (33.15, 33.25, 129.95, 130.1), "yufuin": (33.2, 33.35, 131.3, 131.42), "beppu-hells": (33.25, 33.35, 131.43, 131.53), "hasedera-nara": (34.4, 34.8, 135.6, 136.1), "muroji": (34.4, 34.8, 135.6, 136.1), "omiwa-shrine": (34.4, 34.8, 135.6, 136.1), "imaicho": (34.4, 34.8, 135.6, 136.1), "kashihara-jingu": (34.4, 34.8, 135.6, 136.1), "yamanobe-no-michi": (34.4, 34.8, 135.6, 136.1), "hozanji": (34.4, 34.8, 135.6, 136.1), "isuien": (34.6, 34.8, 135.7, 136.0), "kofukuji": (34.6, 34.8, 135.7, 136.0), "yoshikien": (34.6, 34.8, 135.7, 136.0), "heijo-palace": (34.6, 34.8, 135.7, 136.0), "yakushiji": (34.6, 34.8, 135.7, 136.0), "toshodaiji": (34.6, 34.8, 135.7, 136.0), "shin-yakushiji": (34.6, 34.8, 135.7, 136.0), "hikone-castle": (35.2, 35.35, 136.15, 136.35), "nara-national-museum": (34.6, 34.8, 135.7, 136.0), "engyoji": (34.85, 34.95, 134.6, 134.72), "kobe-luminarie": (34.65, 34.72, 135.15, 135.22), "kasuga-mantoro": (34.6, 34.75, 135.75, 135.9), "nara-rurie": (34.6, 34.75, 135.75, 135.9), "domyoji-plum": (34.5, 34.62, 135.55, 135.65), "yeti": (35.2, 35.4, 138.7, 138.95), "fujiten": (35.35, 35.55, 138.6, 138.85), "iwappara": (36.8, 37.1, 138.6, 139.0), "snow-monkeys": (36.5, 37.0, 138.2, 138.7), "nara-deer": (34.6, 34.8, 135.7, 136.0),
+XBOX = {"kerama-islands": (26.1, 26.3, 127.2, 127.4), "zamami-whale-watching": (26.1, 26.3, 127.2, 127.4), "mojiko-retro": (33.9, 34.0, 130.9, 131.0), "nagasaki-day-trip": (32.7, 32.8, 129.8, 129.9), "takeo-onsen": (33.15, 33.25, 129.95, 130.1), "yufuin": (33.2, 33.35, 131.3, 131.42), "beppu-hells": (33.25, 33.35, 131.43, 131.53), "hasedera-nara": (34.4, 34.8, 135.6, 136.1), "muroji": (34.4, 34.8, 135.6, 136.1), "omiwa-shrine": (34.4, 34.8, 135.6, 136.1), "imaicho": (34.4, 34.8, 135.6, 136.1), "kashihara-jingu": (34.4, 34.8, 135.6, 136.1), "yamanobe-no-michi": (34.4, 34.8, 135.6, 136.1), "hozanji": (34.4, 34.8, 135.6, 136.1), "isuien": (34.6, 34.8, 135.7, 136.0), "kofukuji": (34.6, 34.8, 135.7, 136.0), "yoshikien": (34.6, 34.8, 135.7, 136.0), "heijo-palace": (34.6, 34.8, 135.7, 136.0), "yakushiji": (34.6, 34.8, 135.7, 136.0), "toshodaiji": (34.6, 34.8, 135.7, 136.0), "shin-yakushiji": (34.6, 34.8, 135.7, 136.0), "hikone-castle": (35.2, 35.35, 136.15, 136.35), "nara-national-museum": (34.6, 34.8, 135.7, 136.0), "engyoji": (34.85, 34.95, 134.6, 134.72), "kobe-luminarie": (34.65, 34.72, 135.15, 135.22), "kasuga-mantoro": (34.6, 34.75, 135.75, 135.9), "nara-rurie": (34.6, 34.75, 135.75, 135.9), "domyoji-plum": (34.5, 34.62, 135.55, 135.65), "yeti": (35.2, 35.4, 138.7, 138.95), "fujiten": (35.35, 35.55, 138.6, 138.85), "iwappara": (36.8, 37.1, 138.6, 139.0), "snow-monkeys": (36.5, 37.0, 138.2, 138.7), "nara-deer": (34.6, 34.8, 135.7, 136.0),
         "himeji-castle": (34.7, 35.0, 134.5, 134.9), "todaiji-kasuga": (34.6, 34.8, 135.7, 136.0), "gala-yuzawa": (36.8, 37.1, 138.6, 139.0), "ginzan-onsen": (38.3, 38.8, 140.2, 140.7), "kinosaki-onsen": (35.5, 35.75, 134.7, 134.9), "koyasan": (34.15, 34.3, 135.5, 135.7), "wakayama-castle": (34.15, 34.3, 135.1, 135.25), "omihachiman-boat": (35.05, 35.2, 136.0, 136.2), "atami": (35.0, 35.2, 139.0, 139.15), "akashi-uonotana": (34.6, 34.7, 134.9, 135.05), "naramachi": (34.6, 34.75, 135.75, 135.9), "asuka": (34.4, 34.55, 135.75, 135.9), "michigan-cruise": (34.95, 35.1, 135.8, 135.95), "wakakusa-yamayaki": (34.6, 34.8, 135.75, 135.95)}  # 23 Dec  # 22 Dec  # 21 Dec  # day trips outside the region box (19 Dec)
 def inbox(ll, r, pid=None):
     if not ll: return False
@@ -108,7 +109,7 @@ def closed_txt(H):
 
 FOOD_GUIDES = {"osaka": [("food-near-namba-station", "Namba", "st-namba"), ("food-near-osaka-umeda-station", "Umeda", "st-osaka"), ("shin-osaka-station-food-and-lockers", "Shin-Osaka", "st-shinosaka")],
                "tokyo": [("food-near-shibuya-station", "Shibuya", "st-shibuya"), ("food-near-shinjuku-station", "Shinjuku", "st-shinjuku"), ("food-near-tokyo-station", "Tokyo Station", "st-tokyo"), ("food-near-ueno-station", "Ueno", "st-ueno")],
-               "kyoto": [("food-near-kyoto-station", "Kyoto Station", "st-kyoto")], "fukuoka": []}
+               "kyoto": [("food-near-kyoto-station", "Kyoto Station", "st-kyoto")], "fukuoka": [], "okinawa": []}
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
 
 def picks(region, secs, STLL):
@@ -150,14 +151,14 @@ Q2 = {"fukuoka-yatai": ("中洲川端駅", "Pin at Nakasu-Kawabata Station; the 
 NOFIG = {"teamlab-forest-fukuoka", "fukuoka-tower", "nanzoin", "itoshima-oyster-huts", "heijo-palace", "midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani", "imperial-new-year"}  # 23 Dec: imperial-new-year auto-matched an autumn ginkgo avenue photo
 def build():
     places = []; stations = {}
-    for region, city, L in [("osaka", "Osaka", OS), ("tokyo", "Tokyo", TK), ("kyoto", "Kyoto", KY), ("fukuoka", "Fukuoka", FK)]:
+    for region, city, L in [("osaka", "Osaka", OS), ("tokyo", "Tokyo", TK), ("kyoto", "Kyoto", KY), ("fukuoka", "Fukuoka", FK), ("okinawa", "Okinawa", OK)]:
         secs = sections(city)
         STLL = {}
         for q in L:
             if q["ty"] == "station":
                 ll = geocode(q["q"]); sid = "st-" + q["id"].replace("-station", "").replace("osaka-", "osaka")
                 STLL[{"osaka": "st-osaka", "namba": "st-namba", "shinosaka": "st-shinosaka", "tennoji": "st-tennoji"}.get(q["id"].replace("-station", ""), "st-" + q["id"].replace("-station", ""))] = ll
-        for k, ll in STLL.items(): stations[k] = dict(n={"st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji", "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-ikebukuro": "Ikebukuro", "st-asakusa": "Asakusa", "st-kyoto": "Kyoto Station", "st-kawaramachi": "Kawaramachi / Gion", "st-karasuma": "Karasuma / Shijo", "st-hakata": "Hakata Station", "st-tenjin": "Tenjin"}[k], ll=ll)
+        for k, ll in STLL.items(): stations[k] = dict(n={"st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji", "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-ikebukuro": "Ikebukuro", "st-asakusa": "Asakusa", "st-kyoto": "Kyoto Station", "st-kawaramachi": "Kawaramachi / Gion", "st-karasuma": "Karasuma / Shijo", "st-hakata": "Hakata Station", "st-tenjin": "Tenjin", "st-kenchomae": "Kenchomae (Kokusai-dori)", "st-naha-airport": "Naha Airport"}[k], ll=ll)
         for q in L:
             ll = geocode(q["q"]) if q.get("q") else None
             if ll and not inbox(ll, region, q["id"]): ll = None

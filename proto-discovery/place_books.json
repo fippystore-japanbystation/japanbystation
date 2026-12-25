@@ -230,7 +230,12 @@
   "hakata-machiya": "-",
   "hakata-hankyu-mentaiko": "-",
   "marine-world": "-",
-  "nokonoshima-island-park": "-"
+  "nokonoshima-island-park": "-",
+  "shuri-castle": "-",
+  "makishi-market": "-",
+  "okinawa-peace-park": "-",
+  "canal-city": "-",
+  "mojiko-retro": "-"
  },
  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
  "own": {
@@ -798,6 +803,42 @@
     [
      "See the JR TOKYO Wide Pass on Klook",
      "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+    ]
+   ]
+  },
+  "churaumi-aquarium": {
+   "t": "Rather not do the long bus ride on your own? There's a day bus tour from Naha that stops at Churaumi Aquarium. Check the stop list and how long you get at the aquarium.",
+   "opts": [
+    [
+     "See the bus tour on Klook",
+     "https://japanbystation.com/go/klook/churaumi-bus-tour"
+    ]
+   ]
+  },
+  "okinawa-world": {
+   "t": "Okinawa World tickets are on Klook. Read which areas the listing covers (the cave, the village, the habu park) and compare it with the counter price.",
+   "opts": [
+    [
+     "See tickets on Klook",
+     "https://japanbystation.com/go/klook/okinawa-world"
+    ]
+   ]
+  },
+  "kerama-islands": {
+   "t": "The other way to see the Kerama sea: a snorkelling boat tour from Naha that comes back the same day. Read which months it runs, what's included and what happens when the sea is rough.",
+   "opts": [
+    [
+     "See the Kerama day tour on Klook",
+     "https://japanbystation.com/go/klook/kerama-snorkel-tour"
+    ]
+   ]
+  },
+  "zamami-whale-watching": {
+   "t": "Only half a day for whales? Whale watching cruises from Naha are on Klook; read the season dates, the boat time and what the listing says about days with no whales or rough sea.",
+   "opts": [
+    [
+     "See whale watching on Klook",
+     "https://japanbystation.com/go/klook/okinawa-whale-watching"
     ]
    ]
   }
