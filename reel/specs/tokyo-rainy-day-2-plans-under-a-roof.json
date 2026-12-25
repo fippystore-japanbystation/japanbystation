@@ -1,0 +1,199 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-rainy-day-2-plans-under-a-roof",
+ "format": "shopping",
+ "angle": "rainy-day",
+ "viral": true,
+ "keyword": "SHOPPING",
+ "guide": "tokyo-rainy-day-indoor-things-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping",
+ "opening_type": "a-scene",
+ "hook_type": "rainy-day plans for everyone in Tokyo: the answer (2 named indoor plans) right in the hook; daily viral shopping Reel",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "pexels:37014907 rainy Tokyo side street, a train rolls across the level crossing behind a car with umbrellas (moving)",
+ "emph": [
+  "90 minutes",
+  "2,700",
+  "free",
+  "8th floor",
+  "70"
+ ],
+ "pronounce": [
+  "Sumida",
+  "Skytree",
+  "Toyosu",
+  "Senkyaku Banrai"
+ ],
+ "hook": {
+  "tag": "TOKYO RAINY DAY",
+  "lines": [
+   "Raining in Tokyo?",
+   "2 plans under a roof"
+  ],
+  "short": "Rainy Tokyo?|2 plans under a roof"
+ },
+ "cover": {
+  "title": "Raining in Tokyo?|[2 plans under a roof]",
+  "category": "TOKYO RAINY DAY",
+  "color": "sky",
+  "clip": "rt_37014907.mp4",
+  "t": 1.5
+ },
+ "promise": "From our guide tokyo-rainy-day-indoor-things-to-book (hours, rules checked 25 Dec 2026 on sumida-aquarium.com and GO TOKYO): Sumida Aquarium on 5F-6F of Tokyo Skytree Town Solamachi, right next to Tokyo Skytree Station, ~5 min from Oshiage through the building (no umbrella); Magellanic penguins in a two-storey pool; plan about 1.5 h; adults ¥2,700; leave and come back with a hand stamp. Toyosu Senkyaku Banrai (opened Feb 2024, about 70 shops and restaurants): roofed garden on the 8F with a long hot-spring footbath over Tokyo Bay, free, 9:00-22:00; shops and 2F/3F food floors close ~18:00, restaurants mostly 10:00-22:00; Shijo-mae (Yurikamome) ~4 min. Shopping ending by rule.",
+ "clip_sources": {
+  "rt_37014907": "pexels video 37014907",
+  "rt_39514032": "pexels video 39514032",
+  "rt_30795891": "pexels video 30795891",
+  "rt_c_peng": "Wikimedia Commons, Souka Kinmei, CC BY 4.0 (Sumida Aquarium penguins)",
+  "rt_c_jelly": "Wikimedia Commons, Hal 0005, CC BY-SA 4.0 (Jellyfish in Sumida Aquarium)",
+  "rt_c_edo": "Wikimedia Commons, Souka Kinmei, CC BY 4.0 (Sumida Aquarium goldfish zone)",
+  "rt_c_sumi1": "Wikimedia Commons, Evelyn-rose, CC0 (Sumida Aquarium penguin pool)",
+  "rt_c_tsb": "Wikimedia Commons, Fred Cherrygarden, CC BY-SA 4.0 (Toyosu Senkyaku Banrai)",
+  "rt_c_foot": "Wikimedia Commons, Fotointheworld, CC BY 4.0 (8F footbath garden)",
+  "rt_c_edomae": "Wikimedia Commons, Fotointheworld, CC BY 4.0 (Senkyaku Banrai 2F)",
+  "rt_c_fest": "Wikimedia Commons, Fotointheworld, CC BY 4.0 (Senkyaku Banrai 1F)",
+  "rt_19960842": "pexels video 19960842"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "rt_37014907.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Raining in Tokyo? Two plans under a roof.",
+     "Raining in Tokyo? 2 plans under a roof."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "rt_39514032.mp4",
+     0.0
+    ],
+    [
+     "rt_c_sumi1.jpg",
+     0
+    ],
+    [
+     "rt_c_peng.jpg",
+     0
+    ],
+    [
+     "rt_c_jelly.jpg",
+     0
+    ],
+    [
+     "rt_c_edo.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Sumida Aquarium, under Skytree.",
+     "1: Sumida Aquarium, under Skytree."
+    ],
+    [
+     "It's inside the shopping centre, next to Tokyo Skytree Station.",
+     "Inside the mall, next to Skytree Station."
+    ],
+    [
+     "Penguins swim in a two-storey pool. Plan about ninety minutes.",
+     "Penguins in a 2-storey pool. About 90 minutes."
+    ],
+    [
+     "Adults pay two thousand seven hundred yen, and a hand stamp lets you pop out to the shops and come back.",
+     "Adults ¥2,700. Hand stamp: shop, then come back."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Sumida Aquarium",
+    "small": "Under Skytree · about 90 min"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "rt_30795891.mp4",
+     0.0
+    ],
+    [
+     "rt_c_tsb.jpg",
+     0
+    ],
+    [
+     "rt_c_foot.jpg",
+     0
+    ],
+    [
+     "rt_c_edomae.jpg",
+     0
+    ],
+    [
+     "rt_c_fest.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the free footbath at Toyosu.",
+     "2: the free footbath at Toyosu."
+    ],
+    [
+     "On the eighth floor of Toyosu Senkyaku Banrai, a roofed hot-spring footbath faces Tokyo Bay.",
+     "8th floor: a roofed hot-spring footbath over the bay."
+    ],
+    [
+     "It's free, nine a.m. to ten p.m.",
+     "Free, 9 am to 10 pm."
+    ],
+    [
+     "Downstairs are about seventy shops and restaurants. The shops close around six.",
+     "About 70 shops and restaurants. Shops close ~6 pm."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Toyosu footbath",
+    "small": "Free · 8th floor · 9 am to 10 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "rt_19960842.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Raining in Tokyo? 2 plans under a roof 🌧️🐧\nTokyo shopping\n\n1️⃣ Sumida Aquarium, under Skytree\nIt's on the 5th and 6th floors of the Tokyo Skytree Town shopping centre, right next to Tokyo Skytree Station (about 5 minutes from Oshiage through the building, no umbrella needed). Magellanic penguins swim in a two-storey pool, jellyfish pulse in blue light, and there's an Edo-style goldfish room. Plan about 90 minutes. Adults ¥2,700. A hand stamp lets you leave, shop, and come back.\n\n2️⃣ The free footbath at Toyosu\nToyosu Senkyaku Banrai, the Edo-style market street next to the Toyosu fish market, has a roofed garden on the 8th floor with a long hot-spring footbath looking over Tokyo Bay. Free, 9:00–22:00. Bring a small towel. Downstairs there are about 70 shops and restaurants (shops and the food floors close around 18:00; most restaurants run 10:00–22:00). Shijo-mae Station (Yurikamome) is about 4 minutes away.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips: Pexels. Photos: Wikimedia Commons (Souka Kinmei CC BY 4.0, Hal 0005 CC BY-SA 4.0, Evelyn-rose CC0, Fred Cherrygarden CC BY-SA 4.0, Fotointheworld CC BY 4.0).\n\n#Tokyo #TokyoRainyDay #Skytree #Toyosu #JapanTravel"
+}

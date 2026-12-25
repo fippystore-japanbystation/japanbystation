@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-rainy-day-2-plans-under-a-roof",
+ "spec": "reel/specs/tokyo-rainy-day-2-plans-under-a-roof.json",
+ "video": "reel/out/tokyo-rainy-day-2-plans-under-a-roof.mp4",
+ "why_in_set": "Daily viral shopping Reel 25/26 Dec ~00:00 MYT, angle rainy-day, SHOPPING ending: Sumida Aquarium under Skytree (inside the shopping centre next to Tokyo Skytree Station, penguins in a 2-storey pool, ~90 min, adults ¥2,700, hand-stamp re-entry) + free 8F hot-spring footbath at Toyosu Senkyaku Banrai (9:00-22:00, ~70 shops/restaurants, shops close ~18:00). ~35 s.",
+ "judge": {
+  "J1 visuals match each sentence (rainy Tokyo street with train opener, Skytree in cloud, Sumida Aquarium penguin pool x2, jellyfish, goldfish room, Tokyo waterfront, Senkyaku Banrai street, 8F footbath garden, 2F plaza, 1F cafe, rainy night street CTA)": {"pass": true, "why": "every shot named on screen is the real place (Commons photos of Sumida Aquarium and Toyosu Senkyaku Banrai); the opener, the waterfront and the CTA clips are unlabelled Japan B-roll; spring-blossom clip removed after the stills check"},
+  "J2 facts from our guide tokyo-rainy-day-indoor-things-to-book (checked 25 Dec 2026 on sumida-aquarium.com + GO TOKYO)": {"pass": true, "why": "5F-6F Solamachi next to Tokyo Skytree Station, no umbrella; 2-storey penguin pool; ~1.5 h; adults ¥2,700; re-entry with hand stamp; footbath 8F roofed, free, 9:00-22:00; ~70 shops and restaurants; shops close ~18:00"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "footbath photo shows adults side-on at a distance; street clips are wide"}
+ }
+}

@@ -94,6 +94,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 25 Dec 15:10 MYT: pexels 31387236 (nara-overhyped-vs-worth-it, f vs-overhyped) · 39183838 (tokyo-new-year-packed-vs-worth-it, f vs P)
 - 25 Dec 17:20 MYT: pexels 41050702 (fukuoka-skip-these-3-go-here, f vs-skip)
 - 25 Dec 19:10 MYT: pexels 30880166 (tokyo-dinner-cruise-worth-13200-yen, a, payoff1s, must-book)
+- 26 Dec 00:20 MYT: pexels 37014907 (tokyo-rainy-day-2-plans-under-a-roof, a, viral shopping rainy-day)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
