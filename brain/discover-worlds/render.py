@@ -1,8 +1,8 @@
-"""Draws scenes/<city>.js to site/discover/v3/art/<city>-day.webp and -night.webp and scenes/out.json (hot spots). Usage: render.py osaka kyoto ..."""
+"""Draws scenes/<city>.js to site/discover/art/<city>-day.webp and -night.webp and scenes/out.json (hot spots). Usage: render.py osaka kyoto ..."""
 import sys,os,io,json
 from playwright.sync_api import sync_playwright
 from PIL import Image
-H=os.path.dirname(os.path.abspath(__file__));O=os.path.join(H,'../../site/discover/v3/art');os.makedirs(O,exist_ok=True);J=os.path.join(H,'scenes/out.json');out=json.load(open(J)) if os.path.exists(J) else {}
+H=os.path.dirname(os.path.abspath(__file__));O=os.path.join(H,'../../site/discover/art');os.makedirs(O,exist_ok=True);J=os.path.join(H,'scenes/out.json');out=json.load(open(J)) if os.path.exists(J) else {}
 F='<link href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Shippori+Mincho:wght@600;800&family=Tilt+Neon&family=Unbounded:wght@600&display=block" rel="stylesheet">'
 with sync_playwright() as q:
     b=q.chromium.launch();g=b.new_page(viewport={'width':1200,'height':640},device_scale_factor=1.7)
