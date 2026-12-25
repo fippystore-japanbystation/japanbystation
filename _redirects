@@ -1,4 +1,5 @@
 /shopping-guide/things-cheaper-in-japan/ /shopping-guide/branded-luxury/ 301
+/shopping-guide/v2/* /shopping-guide/:splat 301
 /shopping-guide/sunglasses-wallets-travel-gear/ /shopping-guide/travel-gear-accessories/ 301
 /shopping-guide/sunglasses-wallets-travel-gear /shopping-guide/travel-gear-accessories/ 301
 /shopping-guide/luxury-brand/ /shopping-guide/branded-luxury/ 301
