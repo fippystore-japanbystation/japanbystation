@@ -3827,5 +3827,7 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 
 
 ## Discover "every city its own world" TRIAL (26 Dec, main chat only)
-- /discover/v3/ is a trial for Ling: noindex, not in the sitemap, not linked. Do NOT link it, copy it over /discover/, or edit its index.html by hand. The live Discover stays as it is until Ling says so.
-- Source: brain/discover-worlds/template.html + make.py (run from repo root; reads site/discover/data.json, 24 Osaka places). Only Osaka is playable; the other 5 doors open the live Discover region.
+- /discover/v3/ (entrance) and /discover/v3/<osaka|kyoto|tokyo|hokkaido|fukuoka|okinawa>/ are a trial for Ling: noindex, not in the sitemap, not linked. Do NOT link them, copy them over /discover/, or edit the built files by hand. The live Discover stays as it is until Ling says so.
+- Source: brain/discover-worlds/. make.py = pages + place tables (W: good from/to, best start, minutes, name, area) from site/discover/data.json; world.js / base.css = shared engine and one theme per city; doors.html = entrance; scenes/<city>.js = the drawing, rendered to day/night pictures by render.py (only when a drawing changes); labels.json = booking button text by /go/ link (always say what the link opens).
+- Each city keeps its OWN art style and its own thing to play with: Osaka neon, Kyoto woodblock + lantern, Tokyo city pop from a train window, Hokkaido paper snow + frost to wipe, Fukuoka manga + curtain, Okinawa sea + fish. Never reuse one city's style in another.
+- Places with no photo show a crop of our drawing. When a photo is added in data.json, rerun make.py.
