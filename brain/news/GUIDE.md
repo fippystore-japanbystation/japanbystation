@@ -17,8 +17,11 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 
 ## Publishing route (Ling, 26 Dec 00:44: go through his computer; he does not use vidIQ)
 - NOT vidIQ: he has not connected it and does not want it. Do not suggest it again.
-- Now: Facebook's own Schedule in the built-in browser (section below). His computer must be on while scheduling; afterwards Facebook publishes by itself.
-- Proposed, waiting for Ling's OK: a separate n8n workflow for this Page with its own Page token (pasted by Ling), so no file window and no profile switching. Until he agrees, build nothing in n8n.
+- FIRST CHOICE since 26 Dec 01:00 (Ling OK'd it): own n8n workflow 「誰賺誰賠 · Facebook 發文」 (id 8JGyppFmqpLv7O2L, separate from every JBS workflow; source brain/news/n8n/). It reads brain/news/queue.json from GitHub every 5 minutes while his computer is on and hands each post to Facebook with its time, so Facebook publishes it by itself. No browser, no profile switch, no file window.
+  - READY ONLY when http://localhost:5678/webhook/wzwp-status (read in the built-in browser) shows token.ok true, or log.md says "n8n route confirmed". Until then use Facebook's own Schedule in the built-in browser.
+  - Add posts to queue.json: {"items":[{"id":"2026-12-27-0830-slug","type":"photo" or "video","message":"full text","media":"https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/<branch>/<path>","at":"2026-12-27T08:30:00+08:00"}]}. Push the image/video first. Unique id, never reused; keep items at least 2 days, then remove old ones. Put them in as early as possible (the computer must be on at some point before the time; up to 3 h late it still publishes, after that it is marked missed).
+  - Check wzwp-status when the browser is reachable: scheduled / published / error / unknown / missed. "unknown" = look on Facebook before queueing again under a new id. Never schedule one post by both routes.
+  - The token is pasted by Ling only (n8n credential 「誰賺誰賠 Page token」). Never read, print or commit it. Do not touch JBS workflows or tokens.
 - AI LABEL (Ling, 26 Dec 00:44 and 00:47): do NOT turn on Facebook's AI label; he adds it himself if needed. Put only the words 「AI voice」 on its own line before the hashtags of the Reel caption. No sentence like 「旁白為 AI 配音」.
 
 ## Sharing the browser with the Japan by Station chat
