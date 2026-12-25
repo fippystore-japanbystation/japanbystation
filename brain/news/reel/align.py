@@ -7,8 +7,8 @@ A=sherpa_onnx.OfflineRecognizer.from_sense_voice(model=D+'/model.onnx',tokens=D+
 def asr(x,sr):
     s=A.create_stream();s.accept_waveform(sr,x.astype(np.float32));A.decode_stream(s);return s.result.tokens,s.result.timestamps
 def tight(x,sr,mx):
-    h=int(sr*.01);e=np.array([np.sqrt(np.mean(x[i:i+h]**2)) for i in range(0,len(x)-h,h)]);q=e<max(.012,e.max()*.03)
-    on=np.where(~q)[0];a,b=max(0,on[0]-3),min(len(q),on[-1]+9);keep=[];run=0
+    h=int(sr*.01);e=np.array([np.sqrt(np.mean(x[i:i+h]**2)) for i in range(0,len(x)-h,h)]);q=e<(max(.012,e.max()*.03) if mx<.3 else e.max()*.008)
+    on=np.where(~q)[0];a,b=max(0,on[0]-(3 if mx<.3 else 8)),min(len(q),on[-1]+9);keep=[];run=0
     for i in range(a,b):
         run=run+1 if q[i] else 0
         keep.append(run<=mx*100)
@@ -25,11 +25,11 @@ from difflib import SequenceMatcher
 SR=24000;t=0.12;seg=[];mix=[]
 GAP={'01':.18,'04':.16,'05':.22,'06':.3,'07':.26,'10':.35,'12':.32,'13':.38}
 for (i,sp,tx,cap) in S:
-    src=f'wav/{i}.wav' if sp=='n' else 'wav/05_1.wav'
-    x,sr=sf.read(src);x=x/np.abs(x).max()*.9;y=tight(x,sr,.26);sf.write('/tmp/a.wav',y,sr)
-    tempo=1.09 if sp=='n' else 1.04
-    subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/a.wav','-af',f'atempo={tempo}','-ar',str(SR),f'wav/f{i}.wav'],check=True)
-    y,_=sf.read(f'wav/f{i}.wav');tk,ts=asr(y,SR)
+    src=f'wav2/{i}.wav'
+    x,sr=sf.read(src);x=x*.1/np.sqrt(np.mean(x[np.abs(x)>np.abs(x).max()*.05]**2));x=np.tanh(x*1.0);y=tight(x,sr,.26 if sp=='n' else .38);sf.write('/tmp/a.wav',y,sr)
+    tempo=1.05 if sp=='n' else 1.12
+    subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/a.wav','-af',f'atempo={tempo}','-ar',str(SR),f'wav2/f{i}.wav'],check=True)
+    y,_=sf.read(f'wav2/f{i}.wav');tk,ts=asr(y,SR)
     hyp='';tm=[]
     for a,b in zip(tk,ts):
         for ch in norm(a): hyp+=ch;tm.append(b)
@@ -44,7 +44,7 @@ for (i,sp,tx,cap) in S:
     for c in cap:
         n=norm(c);L=len(n)
         if re.search(r'\d|%',c): # locate by first/last chinese chars
-            f=n[:2]
+            f='对零' if c.startswith('對 0') else n[:2]
             q=ref.find(f,p) if n and not c[0].isdigit() else p
             q=q if q>=0 else p
         else: q=ref.find(n,p); assert q>=0,(c,ref[p:])

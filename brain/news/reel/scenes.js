@@ -43,10 +43,10 @@ t=>{cover(clip('tick',Math.max(0,t-seg(1).s-14),180),0,0,W,H,1.05);g.fillStyle='
 // 06
 t=>{const s=seg(5).s;if(t<c(5,3)-.05){SC[4](t,1);g.fillStyle=`rgba(5,6,12,${.3*P(t,s,.3)})`;g.fillRect(0,0,W,H);
   const A=piece('q1',560,190,'paper',{seed:61,draw:()=>txt('你有買嗎？',280,98,98,{c:INK})}),B=piece('q2',420,220,'yellow',{seed:63,draw:()=>txt('沒有。',210,112,128,{c:INK})});
-  if(t>c(5,1))at(360,520,-3,back(P(t,c(5,1),.25)),()=>g.drawImage(A,-A.width/2,-A.height/2));if(t>c(5,2))at(700,800,3,back(P(t,c(5,2)+.35,.25)),()=>g.drawImage(B,-B.width/2,-B.height/2))}
- else{bg('news',1.05);hit(t,c(5,4)+1.15,14);const e=P(t,c(5,3)-.05,.25);at(W/2,640,-2,mix(1.2,1,eo(e)),()=>{const k=ink('xt','稀土',400,{c:INK,f:SERIF});g.drawImage(k,-k.width/2,-k.height/2)});
-  g.fillStyle=INK;g.fillRect(120,900,840*eo(e),7);txt('名詞',120,960,42,{al:'left',c:'#6a5c4a',w:700});const S='一種很少見的泥土';const n=Math.floor(P(t,c(5,4)-.05,1.0)*S.length+.001);txt(S.slice(0,n),540-tw(S,104,HAND,700)/2,1080,104,{al:'left',f:HAND,w:700,c:'#20407c'});
-  slam(stamp('wr','才怪',150,RED),t,c(5,4)+1.15,800,820,-14)}},
+  if(t>c(5,1))at(360,520,-3,back(P(t,c(5,1),.25)),()=>g.drawImage(A,-A.width/2,-A.height/2));if(t>c(5,2))at(700,800,3,back(P(t,c(5,2)+.12,.22)),()=>g.drawImage(B,-B.width/2,-B.height/2))}
+ else{bg('news',1.05);hit(t,c(5,4)+.78,14);const e=P(t,c(5,3)-.05,.25);at(W/2,640,-2,mix(1.2,1,eo(e)),()=>{const k=ink('xt','稀土',400,{c:INK,f:SERIF});g.drawImage(k,-k.width/2,-k.height/2)});
+  g.fillStyle=INK;g.fillRect(120,900,840*eo(e),7);txt('名詞',120,960,42,{al:'left',c:'#6a5c4a',w:700});const S='一種很少見的泥土';const n=Math.floor(P(t,c(5,4)-.05,.65)*S.length+.001);txt(S.slice(0,n),540-tw(S,104,HAND,700)/2,1080,104,{al:'left',f:HAND,w:700,c:'#20407c'});
+  slam(stamp('wr','才怪',150,RED),t,c(5,4)+.72,800,820,-14)}},
 // 07 blueprint
 t=>{const m=c(6,1),ph=c(6,2),mi=c(6,3),al=c(6,4),mg=c(6,5)-.05,cd=c(6,8)-.05;
  if(t<mg){bg('blue',1.04);g.strokeStyle='rgba(190,215,245,.10)';g.lineWidth=2;for(let i=0;i<=18;i++){g.beginPath();g.moveTo(i*60,0);g.lineTo(i*60,H);g.stroke()}for(let i=0;i<=32;i++){g.beginPath();g.moveTo(0,i*60);g.lineTo(W,i*60);g.stroke()}

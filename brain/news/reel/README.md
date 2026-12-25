@@ -5,6 +5,6 @@ Web files belong in a web/ folder with d3-geo, topojson-client, world-atlas, pla
 
 ## Voice rules (Ling, 25 Dec 2026)
 - MANDARIN only. Feed the voice model SIMPLIFIED text: Traditional text made Qwen3-TTS speak CANTONESE and Ling rejected it. Captions stay Traditional.
-- Not uncle_fu (sounds mainland). Narrator: young man, neutral standard Mandarin like Douyin/CapCut explainers. Neighbour: an older man. Final voices not chosen yet.
+- Not uncle_fu (sounds mainland). Narrator: young man, neutral standard Mandarin like Douyin/CapCut explainers. Neighbour: an older man. CHOSEN 25 Dec 23:44: narrator = voice-narrator.wav (AI-made, no real person); clone it with Qwen3-TTS-12Hz-1.7B-Base for every line (dub.py; reference text is in the file). Neighbour = voice-neighbour.wav, used in the sample, Ling has not commented on it yet.
 - Run check_voice.py on every clip: lang must be <|zh|> in all three parts and no Cantonese characters; otherwise remake it. Never send Ling a clip that fails.
 - BreezyVoice was tried: words came out wrong, do not use.
