@@ -1,0 +1,23 @@
+{
+ "id": "biggest-savings",
+ "slides": [
+  {"t": "cover", "photo": "sgate", "sticker": "MOST vs LEAST",
+   "h": "Which designer buys save the <span class=red>most</span> in Japan?",
+   "sub": "Some pieces are 60% less than in the US. Some only 8%."},
+  {"t": "items", "photo": "ginzal", "h": "Saves the <span class=red>most</span><br>53–60% less",
+   "items": [["Maison Kitsuné", "Faded Red", "x Kuro long sleeve tee"],
+             ["Onitsuka Tiger", "Women's", "Mexico 66 Deluxe, Nippon Made"],
+             ["Needles", "Crew Neck", "Poly Smooth track crew neck"]]},
+  {"t": "items", "photo": "mido", "h": "Saves the least<br>only 8–13% less",
+   "items": [["Rolex", "Datejust", "Datejust 31, steel and gold"],
+             ["Omega", "Ladymatic", "De Ville Ladymatic 34 mm"],
+             ["Dior", "Book Tote", "Small Book Tote, Oblique"]]},
+  {"t": "tips", "photo": "sday", "h": "How to <span class=red>read</span> the gap",
+   "tips": ["Japanese brands like Onitsuka Tiger, Needles and Issey Miyake save about 50–59%.",
+            "Big watches save the most dollars: up to $3,934 on one Breitling.",
+            "Japan prices here are before the tax refund.",
+            "Bring your passport. Shops need it for tax-free."]},
+  {"t": "cta", "photo": "ginza", "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."}
+ ]
+}

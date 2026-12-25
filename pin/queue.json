@@ -2980,5 +2980,24 @@
   "posted": true,
   "pin_id": "724516658861483250",
   "posted_at": "2026-12-24 19:5x"
+ },
+ {
+  "id": "car-biggest-savings",
+  "type": "carousel",
+  "priority": "shopping",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_car_biggestsavings",
+  "title": "What to buy in Japan: designer pieces that save the most (and the least)",
+  "description": "Not every designer buy is a deal in Japan. A Maison Kitsuné tee is 60% less than in the US, but a Rolex Datejust is only 8% less. Swipe to see which is which before you shop. #JapanShopping #WhatToBuyInJapan #TokyoShopping",
+  "alt_text": "Five slides over Shinsaibashi, Ginza and Midosuji street photos: the designer pieces that save the most in Japan (Maison Kitsuné tee, Onitsuka Tiger Mexico 66, Needles crew neck, 53–60% less), the ones that save the least (Rolex, Omega, Dior, 8–13% less), 4 tips, and the free list of 50 things cheaper in Japan.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/biggest-savings/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/biggest-savings/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/biggest-savings/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/biggest-savings/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/biggest-savings/5.jpg?v=1"
+  ],
+  "note": "25 Dec 19:17 run; new gen.py set (numbers from free_guide_50)"
  }
 ]
