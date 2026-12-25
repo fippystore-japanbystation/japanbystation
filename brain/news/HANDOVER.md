@@ -15,6 +15,8 @@ Passive income through Facebook Content Monetization. Ling's overall goal for si
 - Reply in simplified Chinese, short. He likes the neighbour, a bold stance and this length. He rejected: hand-drawn images, "資料照片" captions, source lines in posts, short "why it matters to you" pieces, a named neighbour, copying his ideas back to him.
 - He wants comments answered in time; show him the first reply wording for this Page before sending any.
 
+- 25 Dec 21:28: he wants real news including politics, religion, war and Trump, told specifically, no dodging ("很讨厌"). Audience: Taiwan and Hong Kong. He already has a Shopee Affiliate account for Malaysia; do not raise eligibility again.
+
 ## To do next
 1. After each daily run check log.md and the Planner; tell Ling what went out.
 2. Follow up post 1 when Trump signs the bill.

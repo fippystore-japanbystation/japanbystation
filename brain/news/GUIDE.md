@@ -4,11 +4,18 @@ Ling approved on 25 Dec 2026: 6 posts a day, published without his review. Examp
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
-2. Pick 6 stories from the last 2–3 days: international economy/business/companies/trade/markets, lively and mixed (not 6 on the same country). First use unpublished files in ready/ whose facts still hold. Follow up earlier stories when there is real news.
+2. Pick 6 stories from the last 2–3 days: the biggest, most talked-about international NEWS, lively and mixed (not 6 on the same country or person). See "Topics". First use unpublished files in ready/ whose facts still hold. Follow up earlier stories when there is real news.
 3. Facts: at least 2 reliable sources per story, checked in this run. Keep a source list in log.md, NOT in the post. If a fact is unclear, drop it. If a story went out of date, rewrite or skip it. Never fill a slot with a weak or unverified story; fewer posts is fine.
 4. Write, make image, schedule in Facebook at 09:00, 11:00, 13:00, 16:00, 19:00, 22:00 MYT (skip times already past or already filled).
 5. log.md: date, time, topic, stance, sources, image photo id. Move used files from ready/ to done/. `python3 jbs.py save "News page: daily posts"`.
 6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
+
+## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
+- News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
+- Be specific, not general: name the people, countries, parties, places, dates and numbers, and who did or said what.
+- Economy stays one strong part of the mix; a big story does not need a money angle to qualify. When there is one, use 誰賺 / 誰賠; when there is none (e.g. deaths), end with who gains or loses politically or who pays the price, without joking.
+- Readers: mainly Taiwan and Hong Kong. Traditional Chinese, wording both understand.
+- Unchanged: every fact needs 2 sources, claims by one side in a war or dispute are attributed to that side, and the wording rules below still apply.
 
 ## Post layout (900–1,000 characters)
 - Line 1: what happened (hook). Line 2: `#我直接講結論：` + our verdict. No blank line between them.
