@@ -16,7 +16,7 @@ E = lambda name, d1, d2, note="", approx=False: dict(name=name, d=[d1, d2], note
 AV = {
 "otaru-canal": A(hours="Lamps lit from dusk (about 16:00 in Dec)", price="Free", status="verified", checked="2026-11-25", src="otaru-from-sapporo-half-day-or-overnight",
    events=[E("Otaru Snow Light Path", "2027-02-06", "2027-02-13", "Candles along the canal, 17:00–21:00")], note="Public canal path, open at all hours."),
-"otaru-snow-light": A("event", open=[["2027-02-06", "2027-02-13"]], outside="closed", hours="17:00–21:00", price="Free", status="verified", checked="2026-12-14", src="otaru-snow-light-path-2027", note="Dates from the tourism boards; the organiser hasn't posted 2027 yet."),
+"otaru-snow-light": A("event", open=[["2027-02-06", "2027-02-13"]], outside="closed", hours="17:00–21:00", price="Free", status="verified", checked="2026-12-14", src="otaru-snow-light-path-2027"),
 "sankaku-market": A(closed=[["2027-01-01", "2027-01-01"]], hours="6:00–17:00", status="verified", checked="2026-11-25", src="otaru-from-sapporo-half-day-or-overnight"),
 "otaru-aquarium": A(open=[["2026-12-12", "2027-02-23"]], closed=[["2026-11-24", "2026-12-11"], ["2027-02-24", None]], hours="10:00–16:00 (last entry 15:30)", price="Adults ¥1,300 · school kids ¥500 · 3+ ¥300", status="verified", checked="2026-12-11", src="otaru-aquarium-in-winter-with-kids",
    events=[E("Penguin walk on the snow", "2026-12-12", "2027-02-23", "11:30, 12:40, 13:30, 14:40"), E("Winter Guide walk (grade 5+)", "2027-01-20", "2027-02-07", "Selected days, book ahead")], note="Closes from 24 February until the spring season; the 2027 reopening date isn't out yet."),

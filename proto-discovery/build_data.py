@@ -122,6 +122,24 @@ def llof(k):
     if k in GEO3: return GEO3[k]
     if k in GV["geo"]: return GV["geo"][k]
     return PIDX[k]["ll"] if k in PIDX else None
+# audit 25 Dec S126: restaurant-entry opening line in plain words (no "Open Open", no "Open From", no "at 1 min from")
+def _fopen(h):
+    h=h.rstrip(".")
+    if re.match(r"(?i)open\b",h): return h
+    if re.match(r"Published\b",h): return h
+    if re.match(r"To \d",h): h="until"+h[2:]
+    if re.match(r"(Lunch|Weekday lunch)\b",h): h="for "+h[0].lower()+h[1:]
+    if re.match(r"(From|Until|Weekday|Weekdays|Evenings?|Daily)\b",h): h=h[0].lower()+h[1:]
+    return "Open "+h
+def _fwhere(x):
+    c=x["cuisine"]; w=x["where"]
+    if x.get("g")=="food-near-sapporo-station" and re.search(r"\d+ min\b",w) and not re.search(r"(?i)exit|station",w):
+        w=re.sub(r"(\d+ min)\b",r"\1 from Sapporo Station",w,count=1)
+    if not w: return c
+    if w.lower().startswith(c.lower().split(" (")[0]): return w
+    if re.match(r"Take-away",w) and "take-away" in c.lower(): return c
+    if re.match(r"(\d|Under|Near|Basement|Take-away)",w): return c+": "+w[0].lower()+w[1:]
+    return c+" at "+w
 for x in FOOD:
     ml=", ".join(MEALN[c] for c in x["meals"])
     rv="required" if x["reserve"] and ("book" in x["reserve"].lower() and "no book" not in x["reserve"].lower()) and x["id"] in ("ichiryuan",) else ("recommended" if x["reserve"] and "book" in x["reserve"].lower() and "no book" not in x["reserve"].lower() else None)
@@ -129,7 +147,7 @@ for x in FOOD:
     if x["hol"]: av["hol"]=x["hol"]
     if x["holnote"]: av["holnote"]=x["holnote"]
     why=x["dishes"]+"."+(" "+x["hours"]+"." if x["hours"] else "")
-    intro=f'{x["cuisine"]} at {x["where"]}. {x["dishes"]}.'+(f' Open {x["hours"]}.' if x["hours"] else " Hours aren't in our guide yet.")+(f' {x["price"]}.' if x["price"] else "")+(f' {x["note"]}' if x["note"] else "")
+    intro=f'{_fwhere(x)}. {x["dishes"]}.'+(f' {_fopen(x["hours"])}.' if x["hours"] else " Hours aren't in our guide yet.")+(f' {x["price"]}.' if x["price"] else "")+(f' {x["note"]}' if x["note"] else "")
     hl=[h for h in [x["dishes"], ("Hours: "+x["hours"]) if x["hours"] else "", ("Price: "+x["price"]) if x["price"] else "", ("Payment: "+x["pay"]) if x["pay"] else "", x["reserve"], ("Good for: "+ml)] if h]
     gs,nm=mentions_for([x["n"].split(" (")[0]],x["g"])
     ll=GEO3.get(x["id"]); area="Hakodate" if x["nbh"].startswith("Hakodate") else "Sapporo"
