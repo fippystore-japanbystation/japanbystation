@@ -3434,3 +3434,7 @@ NOT MADE, on purpose: Ghibli Museum (the museum warns about resold tickets) and 
 - DISCOVER CONTENT RUN: all 9 new places of a run go to the new cities (Fukuoka → Okinawa → Nagoya → Hiroshima + Miyajima, to 20 each, then 30; then Kobe, Nara, Kanazawa). Tokyo and Osaka (200+ each) get a new place only when it is a must-go that is missing or something really special; at most 1 a run, and say why in the log. Hokkaido and Kyoto: same rule.
 - The run's "5 booking boxes for existing places" and "one small improvement" stay: for Tokyo / Osaka the work is now REPAIR (missing photo, thin page, missing booking box, wrong facts, DM-ready keywords), not growth.
 - DISCOVER AUDIT: unchanged; its fixes are the repair work for the four existing regions.
+
+## DISCOVER CONTENT RUN AFTER TONIGHT: 4 RUNS A DAY (Ling 25 Dec 11:39: "今晚过后 discover 是一天4轮，等于6小时一次…还是尽量先增加吧")
+- From 26 Dec 00:05 the Discover content task runs every 6 hours (main chat sets cron `17 */6`), 9 places a run = 36 a day, all for the new cities (rules in the two sections above). Today it stays every 2 hours.
+- 26 Dec 00:05 wind-down, final list (main chat): Discover content → `17 */6`; Discover audit → `47 1-22/3`; Reels producer → `51 0,3,9,15,20`; guides sprint task off; 4 extra posting slots removed from YK10.
