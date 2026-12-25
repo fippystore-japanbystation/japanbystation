@@ -1,0 +1,198 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-8am-arrival-drop-your-bags-first",
+ "format": "viral",
+ "viral": true,
+ "test": "direct",
+ "direct": "a-or-b",
+ "keyword": "LUGGAGE",
+ "guide": "tokyo-early-arrival-luggage",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo arrival",
+ "opening_type": "a-scene",
+ "hook_type": "payoff first: early arrival -> sort the bags before anything else; hotel or apartment decides where they go",
+ "opening_clip": "pexels:31065547 orange JR commuter train sliding along a Tokyo viaduct past shops, daytime (moving)",
+ "emph": [
+  "4 p.m.",
+  "8 hours",
+  "¥1,000",
+  "free",
+  "front desk"
+ ],
+ "pronounce": [],
+ "promise": "Facts from our guide tokyo-early-arrival-luggage (live on japanbystation.com, read this run 26 Dec 2026): staffed hotel front desks (e.g. Sotetsu Fresa Inn Tokyo-Toyocho FAQ, desk 24 h) keep bags before check-in on the same day, not oversized/large quantities; the self check-in flat we priced (Kinshicho) has an unmanned desk, check-in 16:00-22:00, no luggage storage listed -> 8 h gap after an 8 a.m. landing; ask the host in writing for a named drop-off point; JR East usual locker prices L ¥900-1,000 (S ¥500, M ¥700-800), first to last train; locker at the station nearest where you sleep. More in the guide: Ueno LL/L locker counts by gate, reservable Multi ecube lockers, same-day airport-to-hotel delivery (JAL Haneda T3 ¥4,500/bag).",
+ "hook": {
+  "tag": "TOKYO ARRIVAL",
+  "lines": [
+   "Tokyo at 8 a.m.?",
+   "Drop your bags first"
+  ],
+  "short": "Tokyo at 8 a.m.?|Drop bags first"
+ },
+ "cover": {
+  "title": "Landing in Tokyo at 8 a.m.?|[Drop your bags first]",
+  "category": "TOKYO ARRIVAL",
+  "color": "sun",
+  "clip": "la_train.mp4",
+  "t": 1.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "la_train.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo at 8 a.m.? Drop your bags first.",
+     "Tokyo at 8 a.m.? Drop your bags first."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "la_c_lobby.jpg",
+     0
+    ],
+    [
+     "la_street.mp4",
+     0.0
+    ],
+    [
+     "la_alley.mp4",
+     0.0
+    ],
+    [
+     "la_c_haneda_t3.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a hotel with a front desk.",
+     "1: a hotel with a front desk."
+    ],
+    [
+     "Most staffed hotels keep your bags before check-in, free, the same day.",
+     "Most keep your bags before check-in. Free, same day."
+    ],
+    [
+     "Check the hotel's FAQ says so before you book.",
+     "Check the hotel's FAQ before you book."
+    ],
+    [
+     "Then drop them on your way from the airport, and go explore.",
+     "Drop them on your way from the airport."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Hotel: the desk keeps bags",
+    "small": "Free, same day · check the FAQ"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "la_flats.mp4",
+     0.0
+    ],
+    [
+     "la_c_checkin.jpg",
+     0
+    ],
+    [
+     "la_c_locker2.jpg",
+     0
+    ],
+    [
+     "la_c_locker1.jpg",
+     0
+    ],
+    [
+     "la_tracks.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: an apartment? Check-in may be 4 p.m.",
+     "2: an apartment? Check-in may be 4 p.m."
+    ],
+    [
+     "The flat we checked has no staff and no bag storage.",
+     "The flat we checked: no staff, no bag storage."
+    ],
+    [
+     "Land at 8, and that's 8 hours with your suitcase.",
+     "Land at 8 = 8 hours with your suitcase."
+    ],
+    [
+     "Ask the host for a drop-off point in writing, or use a large station locker, about one thousand yen.",
+     "Ask the host in writing, or a large locker, about ¥1,000."
+    ],
+    [
+     "Send this to whoever booked the flights.",
+     "Send this to whoever booked the flights."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Apartment: check-in 16:00",
+    "small": "Ask for a drop-off, or an L locker"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "la_tokyostn.mp4",
+     0.0
+    ],
+    [
+     "la_subway.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo arrival guide.",
+     "Comment DM for our full Tokyo arrival guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Landing in Tokyo at 8 a.m.? Drop your bags first 🧳✈️\nTokyo arrival\n\n1️⃣ Hotel: the front desk keeps your bags\nMost staffed hotels in Tokyo hold your luggage before check-in on the day you arrive, at no charge. Check the hotel's FAQ before you book (very big or many cases: ask first). Drop the bags on your way from the airport and spend the morning with a day bag.\n\n2️⃣ Apartment: check-in may be 4 p.m.\nThe self check-in flat we checked has no staff, check-in from 16:00 to 22:00 and no luggage storage. Land at 8 a.m. and that's 8 hours with your suitcase. Ask the host in writing for a drop-off point (a named place with hours), or use a large station locker at the station nearest your flat: about ¥900–1,000 for an L locker, from the first to the last train.\n\n📤 Send this to whoever booked the flights.\n💬 Comment DM for our full Tokyo arrival guide.\n\n🎥📷 Video clips: Pexels. Photos: Wikimedia Commons (Fotointheworld CC BY 4.0, MaedaAkihiko CC BY-SA 4.0, Syced CC0, TKdows 2026 CC0).\n\n#Tokyo #JapanTravel #JapanTips #FirstTimeInJapan #TravelHacks",
+ "clip_sources": {
+  "la_train": "pexels video 31065547",
+  "la_street": "pexels video 32979957",
+  "la_alley": "pexels video 36848806",
+  "la_flats": "pexels video 31979796",
+  "la_tracks": "pexels video 35978144",
+  "la_tokyostn": "pexels video 18910159",
+  "la_c_lobby": "Wikimedia Commons, Fotointheworld, CC BY 4.0 (HOTEL GROOVE SHINJUKU Lobby at 18F 2024)",
+  "la_c_haneda_t3": "Wikimedia Commons, MaedaAkihiko, CC BY-SA 4.0 (Tokyo-International-Airport T3 Arrival-lobby)",
+  "la_c_checkin": "Wikimedia Commons, Syced, CC0 (Checkin checkout terminal at the reception of a hotel in Japan)",
+  "la_c_locker1": "Wikimedia Commons, TKdows 2026, CC0 (Osaka Station baggage coin lockers June 2026 01)",
+  "la_c_locker2": "Wikimedia Commons, TKdows 2026, CC0 (Osaka Station baggage coin lockers June 2026 02)",
+  "la_subway": "pexels video 30364860"
+ }
+}

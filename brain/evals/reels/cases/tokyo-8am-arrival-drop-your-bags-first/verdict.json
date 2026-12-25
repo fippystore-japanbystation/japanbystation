@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-8am-arrival-drop-your-bags-first",
+ "spec": "reel/specs/tokyo-8am-arrival-drop-your-bags-first.json",
+ "video": "reel/out/tokyo-8am-arrival-drop-your-bags-first.mp4",
+ "why_in_set": "Viral travel Reel 26 Dec (~04:51 MYT run): early Tokyo arrival, hotel desk vs apartment check-in 16:00, L locker ~¥1,000; LUGGAGE guide had no Reel yet",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo commuter train, hotel lobby, Tokyo street + alley, Haneda arrival lobby, Japanese apartments, unmanned check-in terminal, station coin lockers, Yamanote tracks, Tokyo Station at night)": {"pass": true, "why": "lockers are Osaka Station (CC0) shown without a place label; lobby photo unlabelled"},
+  "J2 facts from the page (tokyo-early-arrival-luggage, read 26 Dec 2026)": {"pass": true, "why": "front desk keeps bags same day free, FAQ check, flat check-in 16:00-22:00 no storage, 8 h gap, L locker ¥900-1,000 first-last train"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "two distant cyclists in the alley clip, distant walkers only"}
+ }
+}
