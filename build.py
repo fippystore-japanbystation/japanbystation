@@ -1799,6 +1799,19 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "fuji-q-highland-tickets-which-pass-to-buy-and-how-to-get-there-from-tokyo.html":("a highway bus seat from Tokyo to Fuji-Q Highland","https://klook.tpx.lu/bpTOFV6x"),   # 25 Dec guides sprint run 10: FUJIQ = klook/tokyo-fuji-highway-bus
+ "nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it.html":("a guided Nikko day tour from Tokyo (a coach tour, not the pass)","https://klook.tpx.lu/BeAf8nug"),   # 25 Dec guides sprint run 10: NIKKOPASS = klook/nikko (tour; the pass itself needs a tracked link)
+ "fukuoka-tower-tickets-hours-best-time-how-to-get-there.html":("a Fukuoka Tower ticket","https://klook.tpx.lu/Ss6k7Jdz"),   # 25 Dec guides sprint run 10: wired klook/fukuoka-tower (link made 25 Dec 09:40)
+ "haruka-one-way-ticket-from-kansai-airport-is-it-worth-it-how-to-buy.html":("a JR Haruka airport express ticket","https://klook.tpx.lu/pGa8q3nC"),   # 25 Dec guides sprint run 10: wired klook/haruka-express (link made 25 Dec 09:40)
+ "yufuin-day-trip-from-fukuoka-train-bus-or-tour.html":("the JR Kyushu Rail Pass for Northern Kyushu (only if Yufuin is not your only long train ride)","https://klook.tpx.lu/VQLxPKle"),   # 25 Dec guides sprint run 10: wired klook/kyushu-rail-pass (link made 25 Dec 09:40)
+ "kerama-islands-day-trip-from-naha-tokashiki-or-zamami.html":("a Kerama snorkelling day tour from Naha","https://klook.tpx.lu/eldlubvu"),   # 25 Dec guides sprint run 10: wired klook/kerama-snorkel-tour (link made 25 Dec 09:40)
+ "legoland-japan-nagoya-tickets-prices-how-to-get-there.html":("LEGOLAND Japan tickets in Nagoya","https://klook.tpx.lu/zAgY8ZmJ"),   # 25 Dec guides sprint run 10: wired klook/legoland-japan (link made 25 Dec 09:40)
+ "northern-okinawa-in-one-day-bus-tour-or-rental-car.html":("a northern Okinawa bus day tour from Naha","https://klook.tpx.lu/bL9addZ1"),   # 25 Dec guides sprint run 10: wired klook/churaumi-bus-tour (link made 25 Dec 09:40)
+ "okinawa-world-gyokusendo-cave-from-naha-tickets-bus.html":("an Okinawa World ticket","https://klook.tpx.lu/zf9SCYhe"),   # 25 Dec guides sprint run 10: wired klook/okinawa-world (link made 25 Dec 09:40)
+ "nagoya-port-aquarium-tickets-show-times-how-to-get-there.html":("a Port of Nagoya Public Aquarium ticket","https://klook.tpx.lu/a5g98PhT"),   # 25 Dec guides sprint run 10: wired klook/nagoya-aquarium (link made 25 Dec 09:40)
+ "fukuoka-first-trip-how-many-days-how-to-get-there.html":("your Shinkansen ticket from Osaka to Hakata","https://klook.tpx.lu/ry1hjyY1"),   # 25 Dec guides sprint run 10: wired klook/sanyo-shinkansen (link made 25 Dec 09:40)
+ "tokyo-street-go-kart-which-driving-permit-you-need.html":("a street go-kart ride in Tokyo (bring the right paper driving permit)","https://klook.tpx.lu/aV2FYNYr"),   # 25 Dec guides sprint run 10: wired klook/tokyo-go-kart (link made 25 Dec 09:40)
+ "teamlab-forest-fukuoka-tickets-what-to-expect-boss-ezo.html":("a teamLab Forest Fukuoka ticket","https://klook.tpx.lu/JWOsOnc2"),   # 25 Dec guides sprint run 10: wired klook/teamlab-forest-fukuoka (link made 25 Dec 09:40)
  "tokyo-rainy-day-indoor-things-to-book.html":("a teamLab Planets timed ticket","https://klook.tpx.lu/fE4JyQsL"),   # 25 Dec BK10 TOKYORAIN = klook/teamlab-planets (Klook 25300)
  "nikko-and-lake-chuzenji-in-one-day.html":("a Nikko day tour from Tokyo","https://klook.tpx.lu/BeAf8nug"),   # 25 Dec Reels producer: CHUZENJI Reel (nikko winter) = klook/nikko
  "hiroshima-first-trip-how-many-days-where-to-stay-how-to-get-there.html":("the JR Kansai-Hiroshima Area Pass (only if you come from Osaka or Kyoto and go back)","https://klook.tpx.lu/CS8pOCzP"),   # 25 Dec guides sprint run 9: HIROSHIMAFIRST = klook/japan-rail-pass-when-it-pays-2 (Kansai-Hiroshima pass)
