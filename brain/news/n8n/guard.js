@@ -1,0 +1,22 @@
+// Stops unless the token belongs to 誰賺誰賠, and never posts the same text twice.
+const S = $getWorkflowStaticData('global');
+const it = $('Pick').first().json;
+const r = $input.first().json;
+const p = r.body || r;
+if (!p || !p.id || p.error) {
+  S.token = { ok: false, at: new Date().toISOString(), error: (p && p.error && p.error.message) || 'no answer from Facebook' };
+  return [];
+}
+if (!String(p.name || '').includes('誰賺誰賠')) {
+  S.token = { ok: false, at: new Date().toISOString(), error: 'WRONG PAGE: ' + p.name };
+  return [];
+}
+S.token = { ok: true, at: new Date().toISOString(), page: p.name };
+const line = t => String(t || '').split('\n')[0].trim();
+const seen = [...((p.scheduled_posts || {}).data || []), ...((p.posts || {}).data || [])];
+const twin = seen.find(x => line(x.message) === line(it.message));
+if (twin) { S.items[it.id] = { state: 'already on Facebook', post: twin.id, at: it.at, tries: 0 }; return []; }
+const f = it.type === 'photo' ? { url: it.media, caption: it.message } : { file_url: it.media, description: it.message };
+if (it.later) { f.published = 'false'; f.unpublished_content_type = 'SCHEDULED'; f.scheduled_publish_time = it.unix; }
+const body = Object.entries(f).map(([k, v]) => encodeURIComponent(k) + '=' + encodeURIComponent(v)).join('&');
+return [{ json: { id: it.id, at: it.at, later: it.later, url: 'https://graph.facebook.com/v25.0/' + p.id + '/' + (it.type === 'photo' ? 'photos' : 'videos'), body } }];
