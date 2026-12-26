@@ -64,6 +64,13 @@ Ling's daily plan: 5 text posts + 4 Reels a day from 27 Dec 2026 (Ling, 26 Dec 1
 - NUMBER OF REELS (Ling, 26 Dec 17:17, replaces 2 a day): 4 REELS A DAY from 27 Dec: 10:00, 14:15, 18:00, 20:30. Text posts do not change (5 a day). Never the same story twice on one day.
   Speed comes from reusing the kit; facts, voice check and a still of every caption are never skipped.
 - COMPUTER OFF (Ling, 26 Dec 17:19): his computer is off 27 Dec from 10:00 for about 5 hours. Everything for 27 Dec (4 Reels and all 5 texts) must be SCHEDULED IN FACEBOOK before 09:45 that day. Once scheduled, Facebook publishes by itself. In general: make Reels a day ahead.
+- LING'S ANSWERS (26 Dec 18:31, from 4 questions; overrides anything older that differs):
+  1. No drawn characters (no coin heads, robots, cartoon people). Real-photo paper cut-outs of people are fine. Main pictures = the event, the companies, places, products, numbers, charts.
+  2. Main topics: big events of AI giants; US economy and US shares; US-China and government policy. Platform fees were offered and NOT chosen.
+  3. Two ways of telling, mixed within a day: cause-and-effect (before / what happened / why / who it touches) and quick report (what happened today, key numbers, fast).
+  4. Always a real, recent, international news event with company names, dates, amounts.
+  5. Ford rehire and Musk wealth Reels were NOT chosen for 27 Dec; do not post them.
+  Do not change direction again on a passing remark; if something is unclear, ask him first.
 - BIG COUNTRIES, BIG PEOPLE (Ling, 26 Dec 18:10, for Reels AND new text posts; overrides every older topic list): news about the USA first, then China and other major powers: US economy, US shares, big US / Chinese companies, US-China, AI giants, what Elon Musk and other world-famous people say or do. NOT small-country news (Thailand, Malaysia...), NOT stories made for online sellers, NOT sleep / health / studies. Example he accepts: the OpenAI / SoftBank data centre whose financing suddenly stopped. T2 research and T7 sellers are dropped.
 - NEWS ONLY (Ling, 26 Dec 17:52 and again 18:01: "千万不要"; comes before everything about topics): every Reel is a NEWS EVENT that just happened: who, when, what, how much money. The first 5 seconds say the news itself, with a date within the first 10 s. NOT allowed as Reels: scientific studies ("29% changed their mind after talking to AI"), health, sleep, brain, life tips, timeless explainers. The deep part (why, what it means, who wins, who loses) comes after the news.
 - STYLE TEST (Ling, 26 Dec 17:19 + 17:22; comes before LOOK), 27-30 Dec, every day 3 PAPER CUT-OUT + 1 ANIMATION:
