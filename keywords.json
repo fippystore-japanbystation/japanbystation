@@ -10736,6 +10736,43 @@
   },
   "region": "osaka"
  },
+ "TOKYONIGHT": {
+  "url": "https://japanbystation.com/tokyo-winter-evenings-to-book",
+  "title": "Tokyo Winter Evenings to Book: Shibuya Sky at Sunset, Tokyo Tower's Top Deck, a Yakatabune Dinner Cruise and a Shinjuku Food Night",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Sunset in Tokyo is about 16:30 all December, which leaves long winter evenings. Four worth booking: Shibuya Sky's open roof at sunset, Tokyo Tower's Top Deck at 250 m, a houseboat dinner cruise on Tokyo Bay, and a Shinjuku food night with a local guide.",
+    "A little of what's inside: Sunset in Tokyo is about 16:30 all December, which leaves long winter evenings. Four worth booking: Shibuya Sky's open roof at sunset, Tokyo Tower's Top Deck at 250 m, a houseboat dinner cruise on Tokyo Bay, and a Shinjuku food night with a local guide.",
+    "What you'll find in there: Sunset in Tokyo is about 16:30 all December, which leaves long winter evenings. Four worth booking: Shibuya Sky's open roof at sunset, Tokyo Tower's Top Deck at 250 m, a houseboat dinner cruise on Tokyo Bay, and a Shinjuku food night with a local guide."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Tokyo evenings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Tokyo evenings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tokyo-winter-evenings-to-book",
+   "opts": [
+    [
+     "Shibuya Sky, for the sunset",
+     "https://japanbystation.com/go/klook/tokyo-winter-evenings-to-book"
+    ],
+    [
+     "Tokyo Tower, with the Top Deck Tour option",
+     "https://japanbystation.com/go/klook/tokyo-winter-evenings-to-book-2"
+    ],
+    [
+     "A yakatabune dinner cruise on Tokyo Bay",
+     "https://japanbystation.com/go/klook/tokyo-winter-evenings-to-book-3"
+    ],
+    [
+     "A Tokyo food tour",
+     "https://japanbystation.com/go/klook/tokyo-winter-evenings-to-book-4"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
