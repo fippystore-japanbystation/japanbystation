@@ -64,6 +64,7 @@ Ling's daily plan: 5 text posts + 4 Reels a day from 27 Dec 2026 (Ling, 26 Dec 1
 - NUMBER OF REELS (Ling, 26 Dec 17:17, replaces 2 a day): 4 REELS A DAY from 27 Dec: 10:00, 14:15, 18:00, 20:30. Text posts do not change (5 a day). Never the same story twice on one day.
   Speed comes from reusing the kit; facts, voice check and a still of every caption are never skipped.
 - COMPUTER OFF (Ling, 26 Dec 17:19): his computer is off 27 Dec from 10:00 for about 5 hours. Everything for 27 Dec (4 Reels and all 5 texts) must be SCHEDULED IN FACEBOOK before 09:45 that day. Once scheduled, Facebook publishes by itself. In general: make Reels a day ahead.
+- EVENTS, NOT PERCENTAGES (Ling, 26 Dec 20:37): never open or build a Reel or text on "shares fell / rose X%". Every story is an EVENT: a company or a leader did something (signed, bought, sued, quit, stopped, launched, banned). Open with that event. Share prices may appear only as one small result line inside. US economy / shares stories need an event too (a company collapses, a deal, a Fed decision and why).
 - LING'S ANSWERS (26 Dec 18:31, from 4 questions; overrides anything older that differs):
   1. No drawn characters (no coin heads, robots, cartoon people). Real-photo paper cut-outs of people are fine. Main pictures = the event, the companies, places, products, numbers, charts.
   2. Main topics: big events of AI giants; US economy and US shares; US-China and government policy. Platform fees were offered and NOT chosen.

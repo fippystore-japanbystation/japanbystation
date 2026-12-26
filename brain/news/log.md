@@ -52,3 +52,5 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 30 Dec 20:30 | paper cut-out | | | | | | | |
 Rule change Ling 26 Dec 17:19: 4 Reels a day, all textured paper cut-out for 4 days, no more full 3D.
 Reels 27 Dec (changed 26 Dec 18:35 after Ling's answers): 10:00 US tracker law for AI chips, Trump says he will sign (cause-and-effect; Al Jazeera, Yahoo News, Reuters); 14:15 AI experts quit (TechCrunch, no robots); 18:00 US shares fell almost 12% and came back (quick report; AP, Quartz, TheStreet, US Bank, Barrington); 20:30 OpenAI/SoftBank data centre funding paused (cinematic). Ford rehire and Musk wealth NOT chosen by Ling; Ford moved to 20 Jan 2027 14:00.
+
+26 Dec 20:37 Ling: no 'shares fell X%' stories, events only. US shares Reel (27 Dec 18:00) moved to 20 Jan 2027 18:00, not used; replaced by an event Reel.
