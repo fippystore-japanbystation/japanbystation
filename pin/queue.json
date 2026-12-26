@@ -3002,5 +3002,24 @@
   "posted": true,
   "pin_id": "724516658861496983",
   "posted_at": "2026-12-25 19:3x"
+ },
+ {
+  "id": "car-namba-food-halls",
+  "type": "carousel",
+  "priority": "shopping",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
+  "title": "Osaka food halls: Takashimaya Namba or Daimaru Shinsaibashi basement?",
+  "description": "Hungry in Osaka after the shops close? Daimaru Shinsaibashi's B2 food hall keeps serving until 22:00, while Takashimaya in Namba sells famous sweets from all over Japan at one counter and even brews its own rice sake. The two are just one subway stop apart. #OsakaFood #OsakaShopping #JapanTravel",
+  "alt_text": "Five slides: the ornate ceiling and shop counters inside Daimaru Shinsaibashi, titled Osaka food halls: Takashimaya or Daimaru?; the stone facade of Takashimaya Osaka at Namba; maple-leaf momiji manju cakes, one cut open; a glass of cloudy doburoku rice sake; the Daimaru Shinsaibashi building on Midosuji.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/namba-food-halls/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/namba-food-halls/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/namba-food-halls/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/namba-food-halls/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/namba-food-halls/5.jpg?v=1"
+  ],
+  "note": "26 Dec 19:17 run (slot B); photos from the guide (Commons); builder pin/carousels/mk_guide_car.py"
  }
 ]
