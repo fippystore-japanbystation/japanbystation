@@ -3860,3 +3860,5 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Source: brain/links-page/make.py -> brain/links-page/links.html (run it, then save and deploy). build.py copies it over the older card page; _MB (booking tickets) still lives in build.py. Main chat only.
 - Board names max 14 letters and always readable: only the Discover row changes text. Order: Discover, Shopping, Hotels, Sapporo, Tours, Airport, eSIM. No fake urgency words on the board.
 - TRACK (daily report on 2 Jan 2027): people on /links who clicked anything, 19-25 Dec against 27 Dec-2 Jan (pageviews of /links; affiliate_click and next pages from /links). New event links_click has Item = row or city. If clicks per visitor clearly drop, tell Ling and go back by deleting the block in build.py.
+
+- 26 Dec 08:50 (main chat): YK10 back to 16 posting slots (4 sprint slots removed). DISC2 + build.py _REGC now include okinawa and nagoya. Links page: no photo credit line (Ling 08:40); only photos that need no credit may be used there. Nagoya reached 16 places in Discover: its own city drawing is the main chat's next one.
