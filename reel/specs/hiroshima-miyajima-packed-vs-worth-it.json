@@ -1,0 +1,249 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "hiroshima-miyajima-packed-vs-worth-it",
+ "format": "vs",
+ "test": "vs",
+ "viral": false,
+ "keyword": "MIYAJIMA",
+ "guide": "hiroshima-miyajima-one-day",
+ "music": "m_tokyostroll.mp3",
+ "series": "Hiroshima + Miyajima",
+ "angle": "city-edition",
+ "ending_kind": "city",
+ "opening_type": "f-packed-vs-worth-it",
+ "source": "main chat 26 Dec 09:00 / nightly review 26 Dec proposal 1 (crowd-contrast editions for new Discover cities: Nagoya done, now Hiroshima + Miyajima, then Okinawa)",
+ "hook_type": "PACKED / WORTH IT (wording P; last vs Reels were A Nagoya, A Kanazawa, D Nara). 3 pairs in the order of a real day: museum door queue -> 7:30 online slot; Ueno eel dining-room queue -> bento counter from 9:00 eaten on the ferry; Miyajima at midday -> after dark (lit to 23:00, last JR ferry 22:14).",
+ "opening_clip": "pexels:32027895 Miyajima Great Torii in the sea, vertical, moving water (first use as an opening)",
+ "emph": [
+  "8:30",
+  "7:30",
+  "¥200",
+  "9",
+  "¥2,430",
+  "11",
+  "10:14"
+ ],
+ "pronounce": [
+  "Hiroshima",
+  "Miyajima",
+  "Ueno"
+ ],
+ "promise": "vs Reel (PACKED / WORTH IT), Hiroshima + Miyajima edition. Facts from our guides: hiroshima-peace-memorial-museum-how-long (1 Dec: winter 7:30-18:00, ¥200, ~90 min, WEB ticket needed for 7:30-8:30 and 16:30-17:30, door tickets from 8:30, the museum may hold entry when full; closed 30-31 Dec) + hiroshima-miyajima-one-day (24 Nov / 16 Dec: museum quietest before 8:30; Ueno 1 min from JR Miyajimaguchi, bento counter from 9:00, dining room from ~10:00, closes when sold out); hiroshima-food-beyond-okonomiyaki (1 Dec: seats not reservable, bento ¥2,430/¥2,700/¥3,240, dining room from ¥2,700); miyajima-at-night-last-ferry-winter (3 Dec, operators' sites: torii + shrine lit from 30 min after sunset to 23:00; JR ferry last from Miyajima 22:14 on the normal timetable, busy-day/New Year timetables differ; 'anyone who found the island too crowded at midday'). DM MIYAJIMA = one-day guide: tide check, JR vs tram vs boat, where to stay, eat = more than the Reel.",
+ "hook": {
+  "tag": "HIROSHIMA",
+  "lines": [
+   "Packed vs worth it:",
+   "Hiroshima + Miyajima"
+  ],
+  "short": "Packed vs worth it:|Hiroshima + Miyajima"
+ },
+ "cover": {
+  "title": "Packed vs worth it:|[Hiroshima + Miyajima]",
+  "category": "HIROSHIMA + MIYAJIMA",
+  "color": "coral",
+  "clip": "hm_32027895.mp4",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hm_32027895.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Packed versus worth it: Hiroshima and Miyajima.",
+     "Packed vs worth it: Hiroshima + Miyajima"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hm_museum.jpg",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Museum door queue"
+     }
+    ],
+    [
+     "hm_11023781.mp4",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Peace Park at 7:30"
+     }
+    ],
+    [
+     "hm_cenotaph.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the Peace Museum door queue. Door tickets only start at eight thirty.",
+     "1: Peace Museum door queue. Door tickets from 8:30."
+    ],
+    [
+     "Book the seven thirty slot online. It's the quietest hour.",
+     "Book the 7:30 slot online. Quietest hour."
+    ],
+    [
+     "Two hundred yen. Give it about ninety minutes.",
+     "¥200. Give it about 90 minutes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Peace Museum at 7:30",
+    "small": "¥200 · book the slot online"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hm_anago.jpg",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Eel rice dining room"
+     }
+    ],
+    [
+     "hm_38462469.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Eel bento on the ferry"
+     }
+    ],
+    [
+     "hm_41130963.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: the eel rice queue at Ueno. You can't book a seat.",
+     "2: Eel rice queue at Ueno. No bookings."
+    ],
+    [
+     "Its bento counter opens at nine, an hour before the dining room.",
+     "Bento counter opens at 9, an hour earlier."
+    ],
+    [
+     "Eat it on the ferry. Boxes from two thousand four hundred and thirty yen.",
+     "Eat it on the ferry. From ¥2,430."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Eel bento, Ueno",
+    "small": "from ¥2,430 · 1 min from JR Miyajimaguchi"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hm_31358755.mp4",
+     0,
+     {
+      "tag": "PACKED",
+      "color": "red",
+      "place": "Miyajima at midday"
+     }
+    ],
+    [
+     "hm_torii_night.jpg",
+     0,
+     {
+      "tag": "WORTH IT",
+      "color": "green",
+      "place": "Miyajima after dark"
+     }
+    ],
+    [
+     "hm_shrine_night.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: Miyajima at midday, the busiest time.",
+     "3: Miyajima at midday? The busiest time."
+    ],
+    [
+     "Stay till dark. The gate is lit until eleven.",
+     "Stay till dark. The gate is lit till 11 pm."
+    ],
+    [
+     "The last JR ferry back is at ten fourteen. Send this to whoever you're going with.",
+     "Last JR ferry back: 10:14 pm. Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Miyajima after dark",
+    "small": "lit to 23:00 · last JR ferry 22:14"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hm_41035964.mp4",
+     0
+    ],
+    [
+     "hm_30815440.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hiroshima and Miyajima guide.",
+     "Comment DM for our full Hiroshima + Miyajima guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Packed vs worth it: Hiroshima + Miyajima ⛩️🍱\nHiroshima + Miyajima\n\n1️⃣ The Peace Museum door queue → the 7:30 slot\nIn winter the Peace Memorial Museum opens at 7:30, but tickets at the door only start at 8:30, and it may hold the queue when the rooms are full. Book the 7:30–8:30 slot online: it's the quietest hour. ¥200, and give it about 90 minutes. Closed 30–31 December.\n\n2️⃣ The eel rice queue at Ueno → the bento on the ferry\nAnagomeshi Ueno, 1 minute from JR Miyajimaguchi, doesn't take seat bookings. Its bento counter opens at 9:00, an hour before the dining room: boxes from ¥2,430, and the ferry pier is a minute away. It closes when it sells out.\n\n3️⃣ Miyajima at midday → Miyajima after dark\nMidday is when the island is busiest. The Great Torii and the shrine are lit from about 30 minutes after sunset until 23:00, and on the normal timetable the last JR ferry back leaves at 22:14 (busy-day and New Year timetables differ, so check on the day). The shrine itself closes at 17:00 in December and 17:30 from 4 January, so go inside before sunset.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Hiroshima + Miyajima guide: the tide check for the floating gate, train vs tram vs boat, and where to stay.\n\n🎥📷 Video clips: Pexels. Photos: Pexels and, via Wikimedia Commons, Taisyo (CC BY-SA 3.0), TimMilesWright (CC0), ノボホショコロトソ (CC BY 4.0), Josep M. Gracia (CC BY-SA 4.0), MaedaAkihiko (CC BY-SA 4.0).\n\n#Hiroshima #Miyajima #Itsukushima #JapanTravel #JapanWinter",
+ "clip_sources": {
+  "hm_32027895.mp4": "Pexels video 32027895 (Itsukushima Great Torii in the sea, vertical)",
+  "hm_museum.jpg": "Commons: Hiroshima Peace Memorial Museum 2008 01.JPG, Taisyo, CC BY-SA 3.0",
+  "hm_11023781.mp4": "Pexels video 11023781 (A-Bomb Dome by the river, time-lapse)",
+  "hm_cenotaph.jpg": "Commons: Hiroshima Peace Memorial Park cenotaph.jpg, TimMilesWright, CC0",
+  "hm_anago.jpg": "Commons: Anago-meshi あなごめし.jpg (Ueno, Miyajimaguchi), ノボホショコロトソ, CC BY 4.0",
+  "hm_38462469.jpg": "Pexels photo 38462469 (JR West ferry to Miyajima)",
+  "hm_41130963.mp4": "Pexels video 41130963 (Itsukushima floating torii)",
+  "hm_31358755.mp4": "Pexels video 31358755 (people under the Great Torii at low tide, Miyajima)",
+  "hm_torii_night.jpg": "Commons: MY - Great torii of Itsukushima Shrine at night, Miyajima, Japan, 2015.jpg, Josep M. Gracia, CC BY-SA 4.0",
+  "hm_shrine_night.jpg": "Commons: Itsukushima-Shrine Night.jpg, MaedaAkihiko, CC BY-SA 4.0",
+  "hm_41035964.mp4": "Pexels video 41035964 (Hiroshima aerial at twilight)",
+  "hm_30815440.mp4": "Pexels video 30815440 (sunrise at the Itsukushima torii)"
+ }
+}

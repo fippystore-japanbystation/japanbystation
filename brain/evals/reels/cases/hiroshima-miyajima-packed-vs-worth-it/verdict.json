@@ -1,0 +1,20 @@
+{
+ "slug": "hiroshima-miyajima-packed-vs-worth-it",
+ "spec": "reel/specs/hiroshima-miyajima-packed-vs-worth-it.json",
+ "video": "reel/out/hiroshima-miyajima-packed-vs-worth-it.mp4",
+ "why_in_set": "26 Dec ~23:51 MYT run: first Hiroshima + Miyajima vs Reel (PACKED / WORTH IT): museum door queue -> 7:30 online slot; Ueno eel dining room -> bento from 9:00 on the ferry; Miyajima midday -> lit until 23:00, last JR ferry 22:14",
+ "judge": {
+  "J1 visuals match each sentence (Itsukushima torii, Peace Museum building, A-Bomb Dome/Peace Park, Cenotaph, Ueno anagomeshi, JR ferry, torii by day, people at the torii at midday, torii + shrine lit at night, Hiroshima aerial, torii at sunrise)": {
+   "pass": true,
+   "why": "all Hiroshima/Miyajima footage or photos; no place label on a shot of another place"
+  },
+  "J2 facts from our guides (museum-how-long 1 Dec, one-day 24 Nov/16 Dec, food 1 Dec, Miyajima night 3 Dec, from official pages)": {
+   "pass": true,
+   "why": "8:30 door tickets, 7:30 WEB slot, ¥200, ~90 min; bento 9:00 + ¥2,430, no seat bookings; lit to 23:00, last JR ferry 22:14 (normal timetable, caption notes holiday timetables)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "visitors small and mostly from behind; the evening-shops photo with a child was not used"
+  }
+ }
+}
