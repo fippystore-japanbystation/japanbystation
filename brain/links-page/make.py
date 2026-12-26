@@ -46,7 +46,7 @@ h2{font-size:21px;line-height:1.25;font-weight:800;letter-spacing:-.01em;margin:
 <nav class="bd" aria-label="Links"><div class="bh"><span>Where to first?</span><span class="jt">Japan time <span class="fl ck" id="ck" aria-hidden="true">'''+''.join(cell(x) for x in '00:00')+'''</span></span></div>'''+rows+'''</nav>
 <h2>Or get on at a city</h2><section class="tn" id="tn"><div class="cars"><div class="car">'''+wins+'''</div></div></section>
 <h2>Worth booking ahead</h2><section class="tks">'''+tix+'''</section>
-<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">DM us on Instagram</a>, we read every message.<br>Some links earn us a small commission at no extra cost to you.<br>Photos: Tokumeigakarinoaoshima (CC BY-SA 4.0), Sasa0403 (CC BY-SA 4.0) and 名古屋太郎 (CC BY-SA 3.0) via Wikimedia Commons; Pexels.</p></main>
+<p class="fine">Questions? <a href="https://www.instagram.com/japanbystation/">DM us on Instagram</a>, we read every message.<br>Some links earn us a small commission at no extra cost to you.</p></main>
 <script>(function(){var d=document,m=d.getElementById('m'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches,AB='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
 function put(s,c){s.textContent=c===' '?'\\u00a0':c;s.dataset.c=c;if(!RM){s.classList.remove('f');void s.offsetWidth;s.classList.add('f')}}
 /* every letter flaps through a few others before it lands; the link works the whole time */

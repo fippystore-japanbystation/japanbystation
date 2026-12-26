@@ -1,1 +1,8 @@
-links.html	image alt missing/short: <img src="/icons/mb-usj.jpg" alt="" width="56" height="56">
+links.html	description 47 chars (aim 120-160; add "seo_desc")
+links.html	image alt missing/short: <img src="/icons/favicon-96.png?v=2" alt="" width="44" height="44">
+links.html	image alt missing/short: <img src="/discover/art/win-okinawa.webp" alt="" loading="lazy" width="150" height="128">
+links.html	image alt missing/short: <img src="/icons/mb-usj.jpg" alt="" loading="lazy" width="92" height="92">
+links.html	image alt missing/short: <img src="/icons/mb-teamlab.jpg" alt="" loading="lazy" width="92" height="92">
+links.html	image alt missing/short: <img src="/icons/mb-sky.jpg" alt="" loading="lazy" width="92" height="92">
+links.html	image alt missing/short: <img src="/icons/mb-fuji.jpg" alt="" loading="lazy" width="92" height="92">
+links.html	image alt missing/short: <img src="/icons/mb-narita.jpg" alt="" loading="lazy" width="92" height="92">
