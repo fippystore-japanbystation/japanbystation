@@ -1385,3 +1385,15 @@ Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · M
 - Yoshida udon 001.jpg (Miura Udon niku udon, Fujiyoshida) · Ocdp · CC0 · https://commons.wikimedia.org/wiki/File:Yoshida_udon_001.jpg
 - kept: Kawaguchiko6776 + 6783 (lumoplank, CC0), JR East E353 Fuji Excursion at Kawaguchiko (Suikotei, CC BY-SA 4.0); dropped Shimoyoshida Station Platform from the page
 - Also on Commons, unused: Houtou by yoppy.jpg (CC BY 2.0, Kosaku hoto packet 2006), Chuurei-tou Fujiyoshida (reggiepen, CC BY 2.0, sakura), Arakura Fuji-sengen-jinja Shrine 20241022 (CC BY 4.0)
+
+- 26 Dec BK11 tokyo-winter-evenings-to-book (TOKYONIGHT), all Wikimedia Commons, licences checked 26 Dec 2026 via the API:
+  hero 2019_Tokyo_Tower_at_night_01.jpg · Kakidai · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:2019_Tokyo_Tower_at_night_01.jpg
+  Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg · Kakidai · CC BY-SA 4.0 (also fb-tokyonight-1)
+  Tokyo_Tower_and_Skyscrapers_from_Shibuya_Sky_Observation_Deck_(53416648661).jpg · Stephen Kelly · CC BY 2.0
+  Tokyo_Tower_(53081173611).jpg (Top Deck interior) + Tokyo_Tower_(53080616112).jpg (Top Deck Gate) · Dick Thomas Johnson · CC BY 2.0
+  Rainbow_Bridge_and_Party_Boats_レインボーブリッジと屋形船_-_panoramio.jpg · AMANO Jun-ichi · CC BY 3.0
+  Inside_yakatabune_-_Tokyo_area_-_March_6_2019.jpeg · Nesnad · CC BY 4.0
+  Sukiyaki_01.jpg · ajari · CC BY 2.0 (the dish)
+  Omoide_Yokocho_(53149784806).jpg · Dick Thomas Johnson · CC BY 2.0
+  2024-10-20_Shinjuku_Golden_Gai_at_night.jpg · Alexkom000 · CC BY 4.0
+  Marunouchi_Illumination_2022_(52646011207).jpg · Dick Thomas Johnson · CC BY 2.0
