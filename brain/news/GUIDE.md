@@ -24,7 +24,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
   - Add posts to queue.json: {"items":[{"id":"2026-12-27-0830-slug","type":"photo" or "video","message":"full text","media":"https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/<branch>/<path>","at":"2026-12-27T08:30:00+08:00"}]}. Push the image/video first. Unique id, never reused; keep items at least 2 days, then remove old ones. Put them in as early as possible (the computer must be on at some point before the time; up to 3 h late it still publishes, after that it is marked missed).
   - Check wzwp-status when the browser is reachable: scheduled / published / error / unknown / missed. "unknown" = look on Facebook before queueing again under a new id. Never schedule one post by both routes.
   - The token is pasted by Ling only (n8n credential 「誰賺誰賠 Page token」). Never read, print or commit it. Do not touch JBS workflows or tokens.
-- AI LABEL (Ling, 26 Dec 00:44 and 00:47): do NOT turn on Facebook's AI label; he adds it himself if needed. Put only the words 「AI voice」 on its own line before the hashtags of the Reel caption. No sentence like 「旁白為 AI 配音」.
+- AI WORDS (Ling, 26 Dec 10:06, replaces the earlier rule): never write 「AI voice」 or any other line about AI voice, in the Reel, its caption or a comment. Do not turn on Facebook's AI label; he sets it himself.
 
 ## Sharing the browser with the Japan by Station chat
 - Both chats use the same Facebook login; the profile switch applies to every tab. Japan by Station's Reels, FB posts and DMs run through n8n and are not affected; only work done by hand on facebook.com is.
