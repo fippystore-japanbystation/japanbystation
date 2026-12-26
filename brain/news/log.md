@@ -14,6 +14,7 @@
 | 27 Dec | 08:30 scheduled (confirmed 09:01) | Japan pays 1.66 trn yen for US troops, +57% | Worth paying, but Trump's way turns friends into customers | Al Jazeera, Nippon.com/Jiji, Defense Post, SBS; Korea threat: Euronews, SCMP | news-8-japan.jpg |
 
 Status 26 Dec 09:01: all posts up to 27 Dec 08:30 confirmed in Facebook. Facebook sometimes answers error 324 (image) and accepts the same post on a retry; the workflow now retries up to 8 times, no backup items needed.
+Status 26 Dec 10:52: six scheduled posts (oil, Musk, Korea, truce, Japan, loan) edited in place: longer 我的看法, neighbour once.
 Next run (27 Dec 07:41): fill 27 Dec 16:00, 19:30, 21:30 and 28 Dec 08:30 (12:30 is taken). ready/ is empty. Story ideas not used: Malaysia BN leaves Anwar's government (126 of 218 MPs), Milei budget, Pakistan funeral bombing, Thailand migrants on islands.
 27 Dec 10:00 REEL topic: OpenAI EIM-1, the AI agents that held a wedding, trained a "daughter" model; an employee had switched off the monitoring (openai.com/index/surprising-agent-behavior-in-eim1, Yahoo Finance, BleepingComputer, NewsNation). Do not use it as a text post that day.
 Open stories: Weil fee ruling; Korea customs investigation; truce 31 Dec–2 Jan; Japan parliament vote by March; Trump signing the chip bill, China's response; Meta appeal; Hormuz; cocoa.
