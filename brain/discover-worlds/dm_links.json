@@ -62,7 +62,14 @@
   "TOTORO": "tokyo/ghibli-museum/",
   "NARA": "osaka/nara/",
   "DEER": "osaka/nara/",
-  "HOKUTO": ""
+  "HOKUTO": "",
+  "GHIBLIPARK": "nagoya/ghibli-park/",
+  "LEGOJAPAN": "nagoya/legoland-japan/",
+  "ORCA": "nagoya/nagoya-aquarium/",
+  "MAGLEV": "nagoya/scmaglev-railway-park/",
+  "TAKAYAMA": "nagoya/takayama-day-trip/",
+  "HIDA": "nagoya/takayama-day-trip/",
+  "NABANA": "nagoya/nabana-no-sato/"
  },
  "guides": {
   "nifrel-two-hours": "osaka/?see=nifrel",

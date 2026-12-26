@@ -208,7 +208,14 @@
  },
  "A winter day, timed": {
   "t": "How to do it as a day trip from Nagoya",
-  "auto": 1
+  "ol": [
+   "Take the Hida limited express from Nagoya to Takayama.",
+   "Walk about 10 minutes east to the <b>Miyagawa morning market</b>: about 700 m of stalls along the river. Go here first, because it ends at noon.",
+   "Hida beef nigiri at <b>Hida Kotte-ushi</b> in the old town. It's served on a rice cracker to take away, and the line can be long.",
+   "Or have a bowl of Takayama ramen at <b>Menya Shirakawa</b>: thin noodles in a soy broth, lunch only, closed Tuesdays.",
+   "<b>Takayama Jinya</b>, the old Edo-period government office: ¥500, about 30 minutes, last entry 16:00 in winter.",
+   "Take the Hida back to Nagoya."
+  ]
  },
  "best": {
   "otaru-aquarium": "Late morning, so you catch the dolphin show and then the penguin walk.",
@@ -246,5 +253,8 @@
    "kuzukiri at Kagizen before 17:30, the 18:00 Gion Corner show",
    "kuzukiri at Kagizen, the Gion Corner show"
   ]
- ]
+ ],
+ "23 January: Wakakusa Yamayaki, the hill on fire": {
+  "keep": 1
+ }
 }

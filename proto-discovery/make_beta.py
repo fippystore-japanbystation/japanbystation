@@ -74,6 +74,7 @@ h = h if PREVIEW else h.replace("</head>", '<script>(function(){try{if(localStor
 h = h.replace('<button class="demo" id="demoBtn">Journeys</button>', '<button class="demo" id="demoBtn" hidden>Journeys</button>')
 if not PREVIEW:   # 26 Dec (Ling: the city worlds replace the Discover home): the app lives in /discover/all/; /discover/index.html belongs to brain/discover-worlds/make.py, never write it here
     h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<script>/* 26 Dec: the app is served from /discover/all/ but keeps its old address */if(location.pathname.indexOf(\'/discover/all\')===0)history.replaceState(null,\'\',\'/discover/\'+location.search+(location.hash||\'#/\'))</script>', 1).replace('class="brand" href="#/"', 'class="brand" href="/discover/"').replace('href="app.css', 'href="/discover/app.css').replace('src="app.js', 'src="/discover/app.js')
+    h = h.replace("(location.hash||'#/'))</script>", "(location.hash||'#/'))</script>"+open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"to_new.html"),encoding="utf-8").read(), 1)   # places open in the new standard
     os.makedirs(os.path.join(DST, "all"), exist_ok=True)
 open(os.path.join(DST, "index.html" if PREVIEW else "all/index.html"), "w").write(h)
 css = open(os.path.join(DST, "app.css")).read()

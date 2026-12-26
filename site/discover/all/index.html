@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>/* 26 Dec: the app is served from /discover/all/ but keeps its old address */if(location.pathname.indexOf('/discover/all')===0)history.replaceState(null,'','/discover/'+location.search+(location.hash||'#/'))</script>
+<script>/* 26 Dec: the app is served from /discover/all/ but keeps its old address */if(location.pathname.indexOf('/discover/all')===0)history.replaceState(null,'','/discover/'+location.search+(location.hash||'#/'))</script><script>/* 26 Dec 12:13 (Ling): every place opens in the new standard, a pop-up in the city world or its own page (to.json from brain/discover-worlds/make.py) */(function(){var M,H=document.documentElement,id=function(){return (/^#\/place\/([\w-]+)/.exec(location.hash)||[])[1]},go=function(){var i=id();if(i&&M&&M[i]){H.style.display='none';location.replace('/discover/'+M[i]);return 1}};if(id()){H.style.display='none';setTimeout(function(){if(!(id()&&M&&M[id()]))H.style.display=''},2500)}addEventListener('hashchange',function(e){if(go())e.stopImmediatePropagation()});addEventListener('pageshow',function(e){if(e.persisted)H.style.display=''});fetch('/discover/to.json').then(function(r){return r.json()}).then(function(j){M=j;if(!go())H.style.display=''}).catch(function(){H.style.display=''})})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
 <meta name="description" content="Explore Hokkaido, Osaka, Tokyo and Kyoto. Search places, food and day plans from our checked guides, with opening info for your dates.">

@@ -234,5 +234,25 @@
     "kobe-harborland"
    ]
   }
+ },
+ "nagoya": {
+  "castle-and-osu": {
+   "title": "Half a day in Nagoya: the castle and Osu",
+   "guide": "nagoya-castle-and-osu-half-day",
+   "intro": "See the castle first, then go to Osu for street food and shopping. They're a short subway ride apart.",
+   "places": [
+    "nagoya-castle",
+    "osu"
+   ]
+  },
+  "toyota": {
+   "title": "Toyota museums in Nagoya: which one to pick",
+   "guide": "toyota-museum-in-nagoya-or-toyota-plant-tour-which-one-and-how-to-book",
+   "intro": "There are two. One is in the city and shows how things are made. The other is further out and is all about cars.",
+   "places": [
+    "toyota-commemorative-museum",
+    "toyota-automobile-museum"
+   ]
+  }
  }
 }

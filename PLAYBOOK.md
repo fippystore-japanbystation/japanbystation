@@ -3898,3 +3898,14 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Discover: brain/discover-worlds/notime.json rewrites the old timed sections (by section title); make.py prints "clock lists stripped by rule" when a new one turns up: write proper steps for it. My trip shows Morning / Midday / Afternoon / Evening.
 - Guides: Discover content agent and guide agent turn the timed plans in the existing guides into plain steps, 10 a run, most-visited first. No new guide gets one.
 - Pop-ups show all details open. On multi-place pages the details sit behind a solid button "Tap for more details". Never write "Want to know more?".
+
+## OLD FIRST, NEW LATER (Ling 26 Dec 12:13: "先把旧的改好…然后才开始加新内容") - READ THIS BEFORE ANY DISCOVER RUN
+- STOP adding new places, new collections and new Discover pages until this list is done. The Discover content agent only repairs, in this order:
+  1. Photos: places with none ("single pages without a photo" and "under 2 photos" in make.py's output). Real, free-licence photo of THAT place, saved as webp (1280 wide) in site/discover/art/pl-<id>.webp, entry in brain/discover-worlds/sheets.json "ph".
+  2. Text: places that still have the two long paragraphs. Write three short ones in simple spoken English in sheets.json "tx" (facts only from pl/<id>.json and its guide). 15 a run, most-DM'd first.
+  3. Hand-written Skip / Go here pages for the vs Reels that still send a guide.
+  4. Timed plans in the old guides -> plain steps, 10 a run.
+  5. Over or out-of-season notes: remove or reword.
+- Report each run: how many done, how many left in 1-4. When 1-3 are at zero, tell the main chat; only then do new places start, in this same standard.
+- Every place now opens in the standard: site/discover/to.json (from make.py) sends the list, map, search and all old #/place/ links to the pop-up or the place's page. Nagoya has its own colours, pages only, until its city is drawn.
+- Reels, news and fixes of wrong facts are not affected by this stop.
