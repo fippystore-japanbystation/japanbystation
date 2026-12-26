@@ -118,8 +118,10 @@ def noclock(b):  # Ling 26 Dec 11:59: no 'do this at 12:45' lists
         LEFT.append(b['t']);h=re.sub(r'(<li[^>]*>)\s*<span>[^<]*</span>\s*',r'\1',h).replace('<ol>','<ol class="st_">')
     return dict(b,t=n.get('t') or b['t'],html=h)
 DROP=[];ST=collections.Counter()
+STAYLIVE='expedia/koko-asakusa-tawaramachi' in open('affiliate/links.csv').read()
 def strip(kind,i,c):
     h=hotel(i,c)
+    if kind=='hotel' and h and h[0]=='Tokyo' and STAYLIVE: return '<a class="mid" href="/discover/tokyo/where-to-stay/" data-w="mid-stay"><span><b>Will your suitcases open in a Tokyo hotel room?</b> What to check, and three hotels we picked.</span><i aria-hidden="true">›</i></a>'
     if kind=='hotel' and h: return f'<a class="mid" href="{h[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="mid-hotel"><span><b>Staying in {h[0]}?</b> Compare hotels by area and price for your dates.</span><i aria-hidden="true">›</i></a>'
     return f'<a class="mid" href="/shopping-guide/" data-w="mid-shop"><span><b>Shopping in Japan too?</b> We checked what\'s really cheaper there. The lists are free.</span><i aria-hidden="true">›</i></a>'
 def block(i,c,q,sheet,mid=True):

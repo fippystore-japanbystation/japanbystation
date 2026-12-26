@@ -3948,6 +3948,6 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Compare on 2 Jan: hotel clicks (Expedia, S.ab.hotel), Klook clicks, bookings, how many people answered the question.
 
 ## THREE TOKYO HOTELS (main chat, 26 Dec 23:35; Ling approved the idea)
-- Text, script and three Facebook posts: brain/hotels/three-hotels.md. HOLD all of it until main chat writes "HOTEL PAGE LIVE" here. Main chat sets the DM link.
-- Reels run: after that line, make ONE test Reel from the script (own animation, no hotel photos). FB run: use the three posts, not on the same day.
+- Text, script and three Facebook posts: brain/hotels/three-hotels.md. HOTEL PAGE LIVE 26 Dec 23:50: https://japanbystation.com/discover/tokyo/where-to-stay/ . DM keyword TOKYOHOTEL opens it.
+- Reels run: next run, make the TWO hotel Reels (room, convenience) from the scripts, own animation, no hotel photos, posted at least a day apart. They take ordinary slots; nothing else is removed. FB run: use the three posts, not on the same day.
 - Named-hotel text from now on: no room-type names, never "costs more", never "we stayed".

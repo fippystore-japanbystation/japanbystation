@@ -2052,6 +2052,11 @@ _kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/branded-luxury
   "Quick look at what's inside: what's worth buying in Japan by category, the tax-free steps, and a free list of 50 to start with, no email needed.",
   "What's in it: the pieces that cost less in Japan, the brands that don't, and a free list of 50 you can download straight away, no email needed."]}}
 # Ling 21 Dec 08:10: auto DMs must not compare with US prices ("自动 DM 这一些不要"); website wording changes later.
+# Ling 26 Dec 23:20: three Tokyo hotels page (brain/hotels/three-hotels.md). Hotel Reels use this keyword.
+_hl3=["If none of the three is free on your dates, you can compare other Tokyo hotels in one search, with the map open. It's on Expedia here if it helps:"]
+_kw["TOKYOHOTEL"]={"url":"https://japanbystation.com/discover/tokyo/where-to-stay/","disc":"https://japanbystation.com/discover/tokyo/where-to-stay/","title":"Three Tokyo hotels where your suitcases fit","region":"tokyo",
+ "teaser":{"lines":["We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."]},
+ "book":{"text":_hl3[0],"lines":_hl3,"url":"https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip","partner":"hotel"}}
 for _a in ("SHOP","CHEAPER","LUXURY","SHOPPINGGUIDE","THINGSCHEAPER"): _kw.setdefault(_a,_kw["SHOPPING"])
 # Ling 21 Dec 23:28: kinetic "we did the homework" shopping-guide Reels for everyone incl. Asia: DM goes to the hub (US + Asia Edition, both free lists, no email)
 _kw["SHOPALL"]={"url":"https://japanbystation.com/shopping-guide/","title":"Japan Shopping Guides",
