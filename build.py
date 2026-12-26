@@ -2091,6 +2091,10 @@ def _gosub(_b,_gslug):
     return _b
 for _k,_v in list(_kw.items()):
     if isinstance(_v,dict) and _v.get("book"): _kw[_k]=dict(_v,book=_gosub(_v["book"],_v["url"].rsplit("/",1)[-1]))
+for _k9,_u9 in _DMW["keywords"].items():   # aliases copy their guide's keyword: the exact keyword wins; empty = keeps the guide
+    if _k9 in _kw:
+        _kw[_k9]=dict(_kw[_k9]); _kw[_k9].pop("disc",None)
+        if _u9: _kw[_k9]["disc"]="https://japanbystation.com/discover/"+_u9
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
