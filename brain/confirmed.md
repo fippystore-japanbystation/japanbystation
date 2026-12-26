@@ -31,3 +31,4 @@ Rule for "confirmed": at least 5 Reels (or 7 days of site data) on each side, ju
 
 ## OVERTURNED
 - "Animated Reels are low because they open on animation" (main chat, 24 Dec 15:22) — wrong: they open on real footage; the frames show the delay to the payoff instead.
+- IG bio changed 26 Dec ~13:58 (Ling OK): "See Japan city by city / What's worth it, where to eat & stay / Questions? DM us / Tap for free guides". Keep it about 110 characters: Instagram hides the rest behind "more". Links can only be edited in the phone app: Ling to put japanbystation.com/links first with the title "Explore Japan city by city" and take the Facebook Page link out (it was showing first). Compare /links visits 2 Jan.
