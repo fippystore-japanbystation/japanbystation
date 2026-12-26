@@ -33,7 +33,7 @@ REEL STYLES: 26 Dec 10:00 cocoa = S1 (slow opening); 26 Dec 18:00 AI conscious =
 REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up, not counted)
 | Reel | Style | Topic | Views | Viewers | 3-s views | Avg watch | Drop | Reactions / comments / follows |
 |---|---|---|---|---|---|---|---|---|
-| 26 Dec 18:00 | S2 3D character | AI conscious? | | | | | | |
+| 26 Dec 18:00 | 3D character (not counted) | AI conscious? | | | | | | |
 | 27 Dec 10:00 | S1 collage | | | | | | | |
 | 27 Dec 14:15 | S4 words and numbers | | | | | | | |
 | 27 Dec 18:00 | S3 footage | | | | | | | |

@@ -1,6 +1,6 @@
 # 誰賺誰賠｜國際財經 — daily posts guide (separate from Japan by Station)
 Page: https://www.facebook.com/BeneathTheLedger (profile id 61597926095470). Report to Ling in simplified Chinese; posts are published in TRADITIONAL Chinese (Taiwan wording: 川普, 晶片, 飛彈, 煞車片, 網路).
-Ling's daily plan: 5 text posts + 2 Reels a day from 27 Dec 2026 (he asked for one more Reel, 26 Dec 13:48), published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
+Ling's daily plan: 5 text posts + 4 Reels a day from 27 Dec 2026 (Ling, 26 Dec 17:17), published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
@@ -11,7 +11,7 @@ Ling's daily plan: 5 text posts + 2 Reels a day from 27 Dec 2026 (he asked for o
 6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
 
 ## Posting times (Ling, 26 Dec 00:38; all MYT)
-- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reels: 10:00 (Ling, 26 Dec 00:44) and 18:00 (second Reel, from 27 Dec). Total 7 a day. The Reels are made in Ling's main chat, never by the morning text task. The two Reels are different stories and different types.
+- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reels: 10:00, 14:15, 18:00, 20:30. Total 9 a day. The Reels are made in Ling's main chat, never by the morning text task. The four Reels are different stories and different types.
 - The morning run is at 07:41, so each run fills TODAY 12:30, 16:00, 19:30, 21:30 and TOMORROW 08:30. Skip slots already filled.
 - 26 Dec only: the first text post (Meta) is already scheduled at 09:00 and the Reel at 10:00. Leave both; do not add another morning post that day.
 
@@ -59,7 +59,7 @@ Ling's daily plan: 5 text posts + 2 Reels a day from 27 Dec 2026 (he asked for o
 - People read days later. Never write a bare weekday or 昨天 / 這個星期 / 上週: give the full date with the weekday, e.g. 「12 月 23 日星期三」. After the first full date, a clear 「隔天」 is fine. CHECK the weekday with a calendar command (Ling wrote 22 Dec = Wednesday; it was Tuesday).
 - Write each story as of the moment. It does not have to be updated because something changed later; a real new development becomes its own new post.
 
-## Reel (one a day, kit in brain/news/reel, README first)
+## Reel (four a day, kit in brain/news/reel, README first)
 - OPENING (26 Dec: first Reel had average watch 2 s, biggest drop at 0:02, 4 three-second views out of 49): the surprise must be SEEN and HEARD inside the first second. First spoken words = the strange or unfair result, never the background. First frame already shows the contradiction and is moving; no single static photo with one word on it, no slow zoom, no build-up. Something new on screen about every second for the first 5 s. The second scene must not be an empty chart, a date or a history lesson. Bad: 「可可從最高點，跌了一半多…巧克力卻越賣越貴」 (surprise at 3 s). Good: 「巧克力越賣越貴，可是可可，明明跌了一半！」 Test: mute it and show only the first second; would a stranger ask "what?"
 - NUMBER OF REELS (Ling, 26 Dec 17:17, replaces 2 a day): 4 REELS A DAY from 27 Dec: 10:00, 14:15, 18:00, 20:30. Text posts do not change (5 a day). Never the same story twice on one day.
   Making: evening before (from 19:42) = 10:00 and 14:15; same day (from 13:42) = 18:00 and 20:30, newest news first. Speed comes from reusing the kit (voice, timing, sound, filming code, transitions); facts, voice check and a still of every caption are never skipped. A slot that cannot be ready in good quality is moved later the same day; tell Ling.
