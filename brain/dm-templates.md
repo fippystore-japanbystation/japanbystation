@@ -33,3 +33,8 @@ These are our picks: {link}. Any food you really want to try?
 
 ## Status 11 Dec
 API test: page token has instagram_manage_messages, but /conversations?platform=instagram returns only the thread with lingcwei (an app-role user). Standard access = message data only for app-role users; reading public DMs needs Advanced Access via Meta App Review (+ business verification). Sending private replies to comments works (keyword flow).
+
+## Answers to "When are you going?" (Ling 26 Dec 22:01) - the auto DM now asks this; n8n stays quiet on the answer, YOU reply (status 'answer' in dmDone, or simply an unanswered message in the inbox)
+- 2-3 short messages, friendly, Ling's usual tone. 1) react to their month/plan, 2) one useful thing for that month or city, 3) one booking only if it fits:
+  going within ~4 weeks -> what needs a date (Shibuya Sky, teamLab, USJ, a day tour, our /go/klook/ link); later -> hotels in their city (/go/expedia/ link) or nothing to book yet, just offer help.
+- Stop after 2-3 replies per person. Log their month in brain/dm-chat-log.md ("goes: Mar 2027, Osaka + Kyoto").
