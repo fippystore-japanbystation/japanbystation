@@ -949,7 +949,8 @@
     "Once you know whether you're driving, you can compare rooms for your dates in one search and check parking in the filters. It's on Expedia here if it helps:"
    ],
    "url": "https://japanbystation.com/go/expedia/naha-where-to-stay-do-you-need-a-car"
-  }
+  },
+  "region": "okinawa"
  },
  "NANKAI": {
   "url": "https://japanbystation.com/namba-station-which-namba",
@@ -1160,7 +1161,8 @@
     "A little of what's inside: Japan's big light tunnel near Nagoya: 2026 dates, ticket prices with the ¥1,000 voucher, and the bus or Kintetsu set ticket to get there.",
     "What you'll find in there: Japan's big light tunnel near Nagoya: 2026 dates, ticket prices with the ¥1,000 voucher, and the bus or Kintetsu set ticket to get there."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "TENSHIBA": {
   "url": "https://japanbystation.com/osaka-christmas-markets-2026",
@@ -1571,7 +1573,8 @@
     "A little of what's inside: Sakura-dori or Taiko-dori? Which side for the subway, the airport train, Kintetsu and the JR buses, plus kishimen on the platform and a saveable exit card.",
     "What you'll find in there: Sakura-dori or Taiko-dori? Which side for the subway, the airport train, Kintetsu and the JR buses, plus kishimen on the platform and a saveable exit card."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "DOTONBORI": {
   "url": "https://japanbystation.com/namba-station-exit-for-dotonbori",
@@ -1712,7 +1715,8 @@
     "A little of what's inside: Coffee that comes with free toast, spaghetti fried in lard, wings you snap in two and eel eaten in three rounds.",
     "What you'll find in there: Coffee that comes with free toast, spaghetti fried in lard, wings you snap in two and eel eaten in three rounds."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "SAKAE": {
   "url": "https://japanbystation.com/nagoya-worth-a-night-meieki-or-sakae",
@@ -1723,7 +1727,8 @@
     "A little of what's inside: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more.",
     "What you'll find in there: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "WHALE": {
   "url": "https://japanbystation.com/naha-okinawa-in-winter",
@@ -1739,7 +1744,8 @@
    "short": "Okinawa in winter",
    "pick": "go for the humpback whales off Kerama, from late December.",
    "label": "Full guide"
-  }
+  },
+  "region": "okinawa"
  },
  "KAKINOHA": {
   "url": "https://japanbystation.com/nara-local-food-chagayu-kakinoha",
@@ -1772,7 +1778,8 @@
     "A little of what's inside: Soba without buckwheat, pork ribs on noodles, rice for winter and a doughnut named 'sugar fried': what Naha actually eats.",
     "What you'll find in there: Soba without buckwheat, pork ribs on noodles, rice for winter and a doughnut named 'sugar fried': what Naha actually eats."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "CHURAUMI": {
   "url": "https://japanbystation.com/churaumi-aquarium-from-naha-without-a-car",
@@ -1783,7 +1790,8 @@
     "A little of what's inside: The Yanbaru Express bus does it for ¥2,000 with no booking. Board at Kokusai-dori at 8:40 and the last bus back leaves at 17:15.",
     "What you'll find in there: The Yanbaru Express bus does it for ¥2,000 with no booking. Board at Kokusai-dori at 8:40 and the last bus back leaves at 17:15."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "MINAMOA": {
   "url": "https://japanbystation.com/hiroshima-station-which-exit",
@@ -1805,7 +1813,8 @@
     "A little of what's inside: A gold-shachi box of ebi senbei, a miso-katsu burger, Ise's Akafuku at a table, and a bread counter that opens at 7:30.",
     "What you'll find in there: A gold-shachi box of ebi senbei, a miso-katsu burger, Ise's Akafuku at a table, and a bread counter that opens at 7:30."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "MAKISHI": {
   "url": "https://japanbystation.com/makishi-public-market-mochiage-how-it-works",
@@ -1816,7 +1825,8 @@
     "A little of what's inside: Buy the fish on the 1st floor, eat it on the 2nd. Mochiage last order 19:45, and the market opens every day in December.",
     "What you'll find in there: Buy the fish on the 1st floor, eat it on the 2nd. Mochiage last order 19:45, and the market opens every day in December."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "OSU": {
   "url": "https://japanbystation.com/nagoya-castle-and-osu-half-day",
@@ -1827,7 +1837,8 @@
     "A little of what's inside: Castle at 9:00, Osu by lunch, back at Nagoya Station mid-afternoon. Three subway rides, ¥660 in all.",
     "What you'll find in there: Castle at 9:00, Osu by lunch, back at Nagoya Station mid-afternoon. Three subway rides, ¥660 in all."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "NAGOYAJO": {
   "url": "https://japanbystation.com/nagoya-castle-and-osu-half-day",
@@ -1838,7 +1849,8 @@
     "A little of what's inside: Castle at 9:00, Osu by lunch, back at Nagoya Station mid-afternoon. Three subway rides, ¥660 in all.",
     "What you'll find in there: Castle at 9:00, Osu by lunch, back at Nagoya Station mid-afternoon. Three subway rides, ¥660 in all."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "GHIBLI": {
   "url": "https://japanbystation.com/nagoya-to-ghibli-park-linimo-or-bus",
@@ -1849,7 +1861,8 @@
     "A little of what's inside: Subway + Linimo: about 45 minutes, ¥710, your IC card works. But no ticket, no entry: they sell out on the 10th, two months ahead.",
     "What you'll find in there: Subway + Linimo: about 45 minutes, ¥710, your IC card works. But no ticket, no entry: they sell out on the 10th, two months ahead."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "KOKUSAI": {
   "url": "https://japanbystation.com/naha-airport-to-kokusai-dori-yui-rail",
@@ -1860,7 +1873,8 @@
     "A little of what's inside: Kenchomae for the west end, Makishi for the east end. 13–16 minutes, ¥290–320, and your Suica works.",
     "What you'll find in there: Kenchomae for the west end, Makishi for the east end. 13–16 minutes, ¥290–320, and your Suica works."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "YUIRAIL": {
   "url": "https://japanbystation.com/naha-airport-to-kokusai-dori-yui-rail",
@@ -1871,7 +1885,8 @@
     "A little of what's inside: Kenchomae for the west end, Makishi for the east end. 13–16 minutes, ¥290–320, and your Suica works.",
     "What you'll find in there: Kenchomae for the west end, Makishi for the east end. 13–16 minutes, ¥290–320, and your Suica works."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "SENBEI": {
   "url": "https://japanbystation.com/nara-deer-rules-crackers-bowing",
@@ -2190,7 +2205,8 @@
     "A little of what's inside: A free Christmas market until 25 December, a tree show every 20 minutes at the station, and street lights in Sakae until midnight.",
     "What you'll find in there: A free Christmas market until 25 December, a tree show every 20 minutes at the station, and street lights in Sakae until midnight."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "NAMBAKYOTO": {
   "url": "https://japanbystation.com/namba-station-to-kyoto-station",
@@ -2351,7 +2367,8 @@
     "A little of what's inside: The red main hall is back since 23 Nov 2026. ¥1,000, and the interior needs a free timed booking.",
     "What you'll find in there: The red main hall is back since 23 Nov 2026. ¥1,000, and the interior needs a free timed booking."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "SEIDEN": {
   "url": "https://japanbystation.com/shuri-castle-2026-seiden-reopened",
@@ -2362,7 +2379,8 @@
     "A little of what's inside: The red main hall is back since 23 Nov 2026. ¥1,000, and the interior needs a free timed booking.",
     "What you'll find in there: The red main hall is back since 23 Nov 2026. ¥1,000, and the interior needs a free timed booking."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "UMIKAJI": {
   "url": "https://japanbystation.com/umikaji-terrace-from-naha-airport",
@@ -2373,7 +2391,8 @@
     "A little of what's inside: ¥250 and about 15–20 minutes by bus from the airport. Go for the sunset, catch the bus back by 20:53.",
     "What you'll find in there: ¥250 and about 15–20 minutes by bus from the airport. Go for the sunset, catch the bus back by 20:53."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "OBANZAI": {
   "url": "https://japanbystation.com/kyoto-local-food-obanzai-nishin-soba",
@@ -2536,7 +2555,8 @@
     "A little of what's inside: Toast and egg free with your coffee: five breakfast spots by Nagoya Station, from 6:30, with walk times.",
     "What you'll find in there: Toast and egg free with your coffee: five breakfast spots by Nagoya Station, from 6:30, with walk times."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "HATSUMODE": {
   "url": "https://japanbystation.com/new-year-in-tokyo-2026-2027",
@@ -5214,7 +5234,8 @@
     "A little of what's inside: Train for a day trip (2 h 15 from 8:43), bus to save ¥2,840 each way. Stay one night for the 7:00 morning market and Shirakawa-go.",
     "What you'll find in there: Train for a day trip (2 h 15 from 8:43), bus to save ¥2,840 each way. Stay one night for the 7:00 morning market and Shirakawa-go."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "HIDA": {
   "url": "https://japanbystation.com/takayama-day-trip-from-nagoya-train-or-bus",
@@ -5225,7 +5246,8 @@
     "A little of what's inside: Train for a day trip (2 h 15 from 8:43), bus to save ¥2,840 each way. Stay one night for the 7:00 morning market and Shirakawa-go.",
     "What you'll find in there: Train for a day trip (2 h 15 from 8:43), bus to save ¥2,840 each way. Stay one night for the 7:00 morning market and Shirakawa-go."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "TOKYOGROUP": {
   "url": "https://japanbystation.com/tokyo-four-friends-two-rooms-or-apartment",
@@ -9763,7 +9785,8 @@
     "A little of what's inside: Yes: bus 20, 28, 29 or 120 from Naha Bus Terminal, about 1 hour, ¥840, no booking. Go in mid-afternoon, stay for sunset and the lights, and take a bus back before about 21:00.",
     "What you'll find in there: Yes: bus 20, 28, 29 or 120 from Naha Bus Terminal, about 1 hour, ¥840, no booking. Go in mid-afternoon, stay for sunset and the lights, and take a bus back before about 21:00."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "FUJIQ": {
   "url": "https://japanbystation.com/fuji-q-highland-tickets-which-pass-to-buy-and-how-to-get-there-from-tokyo",
@@ -9799,7 +9822,8 @@
     "A little of what's inside: Most first-time visitors should buy the O-Sanpo Day Pass Standard: ¥3,300 on weekdays, ¥3,800 at weekends. Tickets go on sale on the 10th at 14:00 Japan time, two months ahead, and none are sold at the park.",
     "What you'll find in there: Most first-time visitors should buy the O-Sanpo Day Pass Standard: ¥3,300 on weekdays, ¥3,800 at weekends. Tickets go on sale on the 10th at 14:00 Japan time, two months ahead, and none are sold at the park."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "ONEWAY": {
   "url": "https://japanbystation.com/haruka-one-way-ticket-from-kansai-airport-is-it-worth-it-how-to-buy",
@@ -10083,7 +10107,8 @@
     "Whenever you're ready, a Kerama snorkelling day tour from Naha is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/kerama-islands-day-trip-from-naha"
-  }
+  },
+  "region": "okinawa"
  },
  "KINGDOM": {
   "url": "https://japanbystation.com/kobe-animal-kingdom-tickets-how-to-get-there-is-it-worth-the-trip",
@@ -10192,7 +10217,8 @@
     "Whenever you're ready, LEGOLAND Japan tickets in Nagoya is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/legoland-japan-nagoya-tickets-prices-how"
-  }
+  },
+  "region": "nagoya"
  },
  "MISEN": {
   "url": "https://japanbystation.com/miyajima-ropeway-and-mount-misen-tickets-hours-is-it-worth-it",
@@ -10227,7 +10253,8 @@
     "Whenever you're ready, your Shinkansen tickets is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/nagoya-first-trip-how-many-days-how-to"
-  }
+  },
+  "region": "nagoya"
  },
  "ORCA": {
   "url": "https://japanbystation.com/nagoya-port-aquarium-tickets-show-times-how-to-get-there",
@@ -10251,7 +10278,8 @@
     "Whenever you're ready, a Port of Nagoya Public Aquarium ticket is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/nagoya-port-aquarium-tickets-show-times"
-  }
+  },
+  "region": "nagoya"
  },
  "NIKKOPASS": {
   "url": "https://japanbystation.com/nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it",
@@ -10300,7 +10328,8 @@
     "Whenever you're ready, a northern Okinawa bus day tour from Naha is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/northern-okinawa-in-one-day-bus-tour-or"
-  }
+  },
+  "region": "okinawa"
  },
  "OKINAWAFIRST": {
   "url": "https://japanbystation.com/okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there",
@@ -10311,7 +10340,8 @@
     "A little of what's inside: Plan three nights at least, four or five if you want beach time. Fly: about 2 h 20 from Haneda, about 1 h 50 from Kansai. Stay in Naha without a car, or split the trip with a west-coast resort 1 to 2 hours up the island by bus.",
     "What you'll find in there: Plan three nights at least, four or five if you want beach time. Fly: about 2 h 20 from Haneda, about 1 h 50 from Kansai. Stay in Naha without a car, or split the trip with a west-coast resort 1 to 2 hours up the island by bus."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "HIMEYURI": {
   "url": "https://japanbystation.com/okinawa-peace-memorial-park-and-himeyuri-museum-from-naha-by-bus",
@@ -10322,7 +10352,8 @@
     "A little of what's inside: Bus 89 from Naha to Itoman, then bus 82 past both sites: 6 to 8 hours in all, about ¥2,540 in fares. Himeyuri ¥450, Peace Memorial Museum ¥300. Bus 82 runs 11 or 12 times a day.",
     "What you'll find in there: Bus 89 from Naha to Itoman, then bus 82 past both sites: 6 to 8 hours in all, about ¥2,540 in fares. Himeyuri ¥450, Peace Memorial Museum ¥300. Bus 82 runs 11 or 12 times a day."
    ]
-  }
+  },
+  "region": "okinawa"
  },
  "GYOKUSENDO": {
   "url": "https://japanbystation.com/okinawa-world-gyokusendo-cave-from-naha-tickets-bus",
@@ -10346,7 +10377,8 @@
     "Whenever you're ready, an Okinawa World ticket is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/okinawa-world-gyokusendo-cave-from-naha"
-  }
+  },
+  "region": "okinawa"
  },
  "RABBIT": {
   "url": "https://japanbystation.com/okunoshima-rabbit-island-from-hiroshima-how-to-get-there-ferry-times",
@@ -10404,7 +10436,8 @@
     "A little of what's inside: Worth it for train fans and families, and cheap: adults ¥1,200, school students ¥500. The simulators cost ¥100–¥500 and are sold first come, first served on the day, with no lottery. It is 24 minutes from Nagoya Station and closed on Tuesdays.",
     "What you'll find in there: Worth it for train fans and families, and cheap: adults ¥1,200, school students ¥500. The simulators cost ¥100–¥500 and are sold first come, first served on the day, with no lottery. It is 24 minutes from Nagoya Station and closed on Tuesdays."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "LAQUA": {
   "url": "https://japanbystation.com/spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule",
@@ -10675,7 +10708,8 @@
     "A little of what's inside: Most visitors should pick the Toyota Commemorative Museum in Nagoya: ¥1,000, about 5 minutes by taxi from Nagoya Station. Car fans: the Automobile Museum in Nagakute, ¥1,200. Toyota's plant tours have been suspended since July 2021.",
     "What you'll find in there: Most visitors should pick the Toyota Commemorative Museum in Nagoya: ¥1,000, about 5 minutes by taxi from Nagoya Station. Car fans: the Automobile Museum in Nagakute, ¥1,200. Toyota's plant tours have been suspended since July 2021."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "TSUTENKAKU": {
   "url": "https://japanbystation.com/tsutenkaku-tower-tickets-is-it-worth-going-up",
@@ -10783,7 +10817,8 @@
     "Once you know whether you're driving, you can compare rooms for your dates in one search and check parking in the filters. It's on Expedia here if it helps:"
    ],
    "url": "https://japanbystation.com/go/expedia/naha-where-to-stay-do-you-need-a-car"
-  }
+  },
+  "region": "okinawa"
  },
  "HIROSHIMA": {
   "url": "https://japanbystation.com/hiroshima-first-trip-how-many-days-where-to-stay-how-to-get-there",
@@ -10818,7 +10853,8 @@
     "A little of what's inside: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more.",
     "What you'll find in there: A night in Nagoya fits neatly between Tokyo and Osaka. The catch is the ticket: book two halves and you pay ¥3,060 more."
    ]
-  }
+  },
+  "region": "nagoya"
  },
  "PLANNER": {
   "url": "https://japanbystation.com/plan/hokkaido-winter/",
