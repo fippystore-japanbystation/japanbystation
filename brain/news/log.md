@@ -12,6 +12,7 @@
 | 26 Dec | 21:30 queued (n8n) | Ukraine-Russia Christmas truce ends, no extension | The side refusing to extend carries most blame | Al Jazeera, AFP via FMT, Euronews, SCMP/AFP, Fox/AP, pollar; 17 dead: CBS, France 24, Times of Israel (headlines) | news-7-truce.jpg |
 | 27 Dec | 08:30 queued (n8n) | Japan pays 1.66 trn yen for US troops, +57% | Worth paying, but Trump's way turns friends into customers | Al Jazeera, Nippon.com/Jiji, Defense Post, SBS; Korea threat: Euronews, SCMP | news-8-japan.jpg |
 
+Status check 26 Dec 07:58-08:13: wzwp-status could NOT be read (browser tool: "password box is showing or page could not be checked"), so the 4 queued posts are not confirmed in Facebook. Check wzwp-status or Planner before requeueing anything.
 Next run (27 Dec 07:41): fill 27 Dec 12:30, 16:00, 19:30, 21:30 and 28 Dec 08:30. ready/ is empty. Story ideas not used: Malaysia BN leaves Anwar's government (126 of 218 MPs), Milei budget, Pakistan funeral bombing, Thailand migrants on islands.
 Before 20 Jan 2027: the two moved posts must be deleted or replaced.
 Open stories: Weil fee ruling; Korea customs investigation; truce 31 Dec–2 Jan; Japan parliament vote by March; Trump signing the chip bill, China's response; Meta appeal; Hormuz; cocoa.
