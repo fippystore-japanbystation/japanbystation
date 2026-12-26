@@ -32,7 +32,7 @@ def place(i,t,city):
         if bk['t']=="If you'd rather have the transport sorted": bk=dict(bk,t="If you'd rather have the transport sorted, there are drift ice tours from Sapporo.")
         u=bk['opts'][0][1];o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or 'See details on Klook'];USED[u.split('/')[-1]].append((i,bk['t']))
     return o
-PH={'fukuoka-tower':('fk-tower-sunset.webp','Hirho, CC BY-SA 4.0')}  # places without a photo in data.json
+PH=json.load(open(R+'photos.json'))  # places without a photo in data.json: [file in art/, author + licence]
 USED=collections.defaultdict(list)
 FONT={'nagoya':'Zilla+Slab:wght@600','osaka':'Tilt+Neon','kyoto':'Shippori+Mincho:wght@600','tokyo':'Unbounded:wght@600','hokkaido':'Josefin+Sans:wght@300;400','fukuoka':'Yusei+Magic','okinawa':'Baloo+2:wght@700'}
 HEAD='''<!DOCTYPE html>
