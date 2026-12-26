@@ -34,7 +34,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 ## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
 - News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
 - MIX (Ling, 26 Dec 08:35): economy and AI news come first, then trade and e-commerce. Guide for the 6 posts of a day, a direction and not a fixed quota: about 2 economy / companies / prices, 1-2 AI (new models, chips, jobs, lawsuits, regulation, scams, who earns from it), 1 trade or e-commerce (tariffs, shipping, Shopee, Temu, TikTok Shop, Amazon, Alibaba, sellers and buyers), 1-2 world news (politics, war, society). Big news still wins. AI posts in plain words: what changes for ordinary people, their job and their wallet. Never affiliate or sales talk.
-- EIGHT CONTENT TYPES, ON TRIAL from 27 Dec (Ling, 26 Dec 10:58 and 11:00: more variants, vivid and about us). REMOVED by Ling, do not use: scam warnings (old T6) and A-against-B duels (old T10). Write the type in the log (e.g. "T2") so results can be compared after a week.
+- NINE CONTENT TYPES, ON TRIAL from 27 Dec (Ling, 26 Dec 10:58 and 11:00: more variants, vivid and about us). REMOVED by Ling, do not use: scam warnings (old T6). Write the type in the log (e.g. "T2") so results can be compared after a week.
   T1 大人物說了什麼 (Musk, Gates, Huang, Altman... what they said, what they said before, do we believe it)
   T2 研究說 (a new study about people like us: money, sleep, work, children, phones)
   T3 AI 新突破 (what it can do now that it could not last month, told so a parent understands)
@@ -43,6 +43,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
   T7 網購和賣家 (Shopee, TikTok Shop, Temu, Amazon: fees, rules, who pays)
   T8 發展到哪裡了 (Ling's own shape, replaces plain "how much is this"): one thing everybody has heard of, e.g. humanoid robots, self-driving taxis, flying cars, lab meat. How many years it took, what it can and cannot do today, when people expect it to be common, the expected price, will many people buy, really useful or a gimmick (噱頭)? Take a side. End: would you buy it?
   T9 後來怎麼樣了 (a famous story or promise from 1-5 years ago: what happened)
+  T10 兩邊比一比 (Ling 11:45: fine ONLY when built on facts): e.g. whose home robot arrives first, China's or America's? How far each side's research is, what each can do, when, expected price. Facts for both sides, then our verdict. Now and then, not every day.
   Daily mix of the 5 texts: 2 world / economy / trade news, 1 of T1 or T3, 1 of T2 or T5, 1 from the rest. Do not use the same type twice a day. A really big story may replace any slot.
   Studies: say who did it, how many people, and whether it only shows a link; "有關" is not "造成". Never turn one small study into a fact about everyone. Skip suicide, self-harm and medical advice.
   Layout may differ by type (T4 can be shorter, about 700-900 characters); still one neighbour at most, one stance, one easy question.
@@ -59,6 +60,8 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 - Write each story as of the moment. It does not have to be updated because something changed later; a real new development becomes its own new post.
 
 ## Reel (one a day, kit in brain/news/reel, README first)
+- OPENING (26 Dec: first Reel had average watch 2 s, biggest drop at 0:02, 4 three-second views out of 49): the surprise must be SEEN and HEARD inside the first second. First spoken words = the strange or unfair result, never the background. First frame already shows the contradiction and is moving; no single static photo with one word on it, no slow zoom, no build-up. Something new on screen about every second for the first 5 s. The second scene must not be an empty chart, a date or a history lesson. Bad: 「可可從最高點，跌了一半多…巧克力卻越賣越貴」 (surprise at 3 s). Good: 「巧克力越賣越貴，可是可可，明明跌了一半！」 Test: mute it and show only the first second; would a stranger ask "what?"
+- Change ONE thing at a time: now only the opening. Log for each Reel: views, viewers, 3-second views, average watch, drop point. After about 5 Reels compare and decide on length and pace.
 - About 1.5–2 minutes, vertical, the approved paper texture style, narrator = voice-narrator.wav, Mandarin check must pass, bold stance, neighbour only where he fits. Own caption in Traditional Chinese, 5 hashtags.
 - TOPIC AND TONE (Ling, 26 Dec 01:25): everyday, fun stories people have an opinion on (food, prices, shopping, work, love) before heavy politics. Visual surprise every few seconds: one drawn gag per point (cocoa bean rolling down the chart, 100 chocolate squares, price lift vs stairs). Model: reel/cocoa.
 - ENDING, every Reel: 1) a question that is easy to answer, best as A / B, "留言 A 或 B", 2) then 追蹤我們. Same two in the caption. Text posts also end with a question and now and then a follow line.
@@ -73,6 +76,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 - Short sentences grouped in 2–3 lines, blank line between groups.
 - Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
 - NO source line. Write the place's own time (美國時間 / 當地時間).
+- INVITE TO FOLLOW (Ling, 26 Dec 11:45): every new text post ends with one short, friendly line asking people to follow, just before or after the question, worded differently each time and tied to the story, e.g. 「想知道後來怎麼樣，歡迎追蹤我們。」「喜歡這樣聽國際新聞，歡迎追蹤 誰賺誰賠。」 Posts already scheduled stay as they are.
 - NEIGHBOUR ONCE (Ling, 26 Dec 10:17): he appears in ONE place per post, one short scene, never again later and never in the ending.
 - REPEATED EVENTS NEED FEELING (Ling, 26 Dec 10:54): when something has happened again and again (ceasefires, tariff delays, "last" deadlines, summits that end with nothing), do not report it flat as if it were new. Open with a tired, fed-up "又來了" feeling, e.g. 「又停火了。這次又能撐幾天？」, and say how many times it has happened (number and dates checked). A little emotion, like a person who has followed it for years. With deaths: angry or weary is fine, jokes are not.
 - 我的看法 LONGER (Ling, 26 Dec 10:17 and 10:54): about 300 characters (250–340, count them), the deepest part of the post, in plain everyday words (Ling: deep, but simple and direct, no professional terms; if a term is needed, explain it the way you would tell a friend). Say the stance, the reason, the best argument of the other side and why it does or does not convince, what it means for ordinary people, and what we would do or watch next. No new facts there without a source.

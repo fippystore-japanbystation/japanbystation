@@ -1,0 +1,5 @@
+# Invites to people who reacted (checked every 6 hours since 26 Dec)
+
+| Time (MYT) | People invited | Note |
+|---|---|---|
+| 26 Dec 11:55 | 0 | nobody to invite yet |
