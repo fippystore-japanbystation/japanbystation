@@ -24,12 +24,14 @@ def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     _ot=p.get('ot') or {}
     o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0]],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
+    if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
     if bk:
         if bk['t']=="If you'd rather have the transport sorted": bk=dict(bk,t="If you'd rather have the transport sorted, there are drift ice tours from Sapporo.")
         u=bk['opts'][0][1];o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or 'See details on Klook'];USED[u.split('/')[-1]].append((i,bk['t']))
     return o
+PH={'fukuoka-tower':('fk-tower-sunset.webp','Hirho, CC BY-SA 4.0')}  # places without a photo in data.json
 USED=collections.defaultdict(list)
 FONT={'osaka':'Tilt+Neon','kyoto':'Shippori+Mincho:wght@600','tokyo':'Unbounded:wght@600','hokkaido':'Josefin+Sans:wght@300;400','fukuoka':'Yusei+Magic','okinawa':'Baloo+2:wght@700'}
 HEAD='''<!DOCTYPE html>
@@ -54,7 +56,7 @@ for c in ORD:
     X=CITY[c];S=SC[c];P=[place(i,t,c) for i,t in W[c].items()];ids={p['i'] for p in P};miss=[h[0] for h in S['hot'] if h[0] not in ids];assert not miss,(c,miss)
     bad=[p['i'] for p in P if not p['im'] and 'cr' not in p];
     if bad: print(c,'no photo or drawing:',bad)
-    data=dict(key=c,name=X['name'],w=S['w'],h=S['h'],places=P,hot=[[h[0],h[1],h[7]] for h in S['hot']],**{k:X[k] for k in('at','dusk','end','artbg','crop0','moods','sample')},trip=X.get('trip',0),reels={k:dict(t=r['title'],p=[[i,s] for i,s in r['places'].items() if i in ids]) for k,r in RL.get(c,{}).items()});assert all(i in ids for i in X['sample'])
+    data=dict(key=c,name=X['name'],w=S['w'],h=S['h'],places=P,hot=[[h[0],h[1],h[7]] for h in S['hot']],**{k:X[k] for k in('at','dusk','end','artbg','crop0','moods','sample')},trip=X.get('trip',0));assert all(i in ids for i in X['sample'])
     A=f'../art/{c}-';va=ver(O+f'art/{c}-day.webp');n=X['name'];w1='trip' if X.get('trip') else 'day'
     pg=head(f'{n}: what to do from morning to night · Discover Japan',f'Walk through {n} from morning to night, see what is good at each hour, keep the places you like and get your own {w1} plan.',c+'/',c)+fonts([FONT[c]])+f'''<link rel="stylesheet" href="../w.css?v={ver(O+'w.css')}"><link rel="preload" as="image" href="{A}day.webp?v={va}"></head><body class="{c}">
 <header class="top"><a href="../">‹ All cities</a><span class="tr"><button class="shb" id="shc" type="button" aria-label="Share {n}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7.500 7.500L12 3l4.500 4.500M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button><button class="dayb" id="dayb" type="button">My {w1}</button></span></header>
@@ -71,6 +73,20 @@ for c in ORD:
 <dialog id="dlg" aria-labelledby="dt"></dialog><div class="toast" id="toast" role="status"></div>
 <script type="application/json" id="data">{json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')}</script><script src="../w.js?v={ver(O+'w.js')}"></script>{CLA}</body></html>'''
     os.makedirs(O+c,exist_ok=True);open(O+c+'/index.html','w').write(pg);print(c,len(P),'places',sum(1 for p in P if not p['im']),'drawn',len(pg)//1024,'KB')
+# one full page per multi-place Reel (reels.json): /discover/<city>/<slug>/
+def reel(c,sl,r):
+    X=CITY[c];n=X['name'];w1='trip' if X.get('trip') else 'day';S='';ids=list(r['places']);fig=lambda f,e='': f'<figure><img src="../../art/{f[0]}?v={ver(O+"art/"+f[0])}" alt="{esc(f[1])}"{e}><figcaption>Photo: {esc(f[2])}, via Wikimedia Commons</figcaption></figure>'
+    for k,(i,q) in enumerate(r['places'].items()):
+        assert i in W[c],(sl,i);p=place(i,W[c][i],c);pl=json.load(open(O+f'pl/{i}.json'));H=D[i].get('hl') or []
+        more=''.join(f'<h3>{esc(b["t"])}</h3>{b["html"]}' for b in (pl.get('how'),pl.get('about')) if b)
+        S+=f"""<section class="rs" id="{i}">{fig(q['ph'][0],'' if k==0 else ' loading="lazy"')}<h2>{esc(q['h'])}</h2><p class="mt">{esc(p['a'])} · {esc(p['v'])}</p><div class="sg"><p class="no"><b>Skip</b><span>{esc(q['skip'])}</span></p><p class="ok"><b>Go here</b>{esc(q['go'])}</p></div><p>{'</p><p>'.join(esc(x) for x in q['tx'][:2])}</p>{fig(q['ph'][1],' loading="lazy"')}<p>{'</p><p>'.join(esc(x) for x in q['tx'][2:])}</p><ul>{''.join(f'<li>{esc(h)}</li>' for h in H)}</ul>"""+(f'<details data-i="{i}"><summary>Want to know more?</summary>{more}</details>' if more else '')+(f"""<div class="box"><p>{esc(p['b'][0])}</p><a class="btn f" href="{esc(p['b'][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p['b'][2])}</a></div>""" if p.get('b') else '')+'</section>'
+    y=r['day'];e=r['end'];g=r['guide']
+    S+=f"""<section class="rs" id="one-day"><h2>{esc(y['h'])}</h2><p>{esc(y['tx'])}</p><ol>{''.join(f'<li><span>{esc(a)}</span>{esc(b)}</li>' for a,b in y['steps'])}</ol><div class="bar"><button class="btn f" type="button" id="ka">Put all {len(ids)} in my {w1}</button><a class="btn" href="../">Look around {n}</a></div></section><section class="rs"><div class="box"><p>{esc(e['t'])}</p><a class="btn f" href="{esc(e['u'])}" target="_blank" rel="sponsored nofollow noopener" data-b="end">{esc(e['b'])}</a></div><a class="shop" style="margin-top:20px" href="/shopping-guide/"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a><div class="bar" style="margin-top:20px"><a class="btn" href="{g[0]}">{esc(g[1])}</a></div></section>"""
+    pg=head(r['title'],r['desc'],f'{c}/{sl}/',c).replace('content="index, follow"','content="noindex, follow"')+fonts([FONT[c]])+f"""<link rel="stylesheet" href="../../w.css?v={ver(O+'w.css')}"></head><body class="{c}"><header class="top"><a href="../">‹ {n}</a><a class="dayb" href="../#day">My {w1}</a></header><main class="rp"><h1>{esc(r['title'])}</h1><p class="in">{esc(r['intro'])}</p><nav class="toc" aria-label="On this page">{''.join(f'<a href="#{i}">{esc(q["h"].split(":")[0])}</a>' for i,q in r['places'].items())}<a href="#one-day">One-day plan</a></nav>{S}</main><footer><p>Check opening hours for your date.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>
+<script>(function(){{var K='{c}',L={json.dumps(ids)},R='{sl}',ev=function(n,p){{try{{p.region=K;p.item=R;p.transport_type='beacon';gtag('event',n,p)}}catch(e){{}}}},A=function(s){{return [].slice.call(document.querySelectorAll(s))}};ev('world_dm_open',{{}});A('[data-b]').forEach(function(b){{b.onclick=function(){{ev('world_book',{{place:b.dataset.b,from:'reel'}})}}}});A('details').forEach(function(b){{b.ontoggle=function(){{if(b.open)ev('world_open',{{place:b.dataset.i,from:'reel'}})}}}});document.getElementById('ka').onclick=function(){{var k=[];try{{k=JSON.parse(localStorage.getItem('jbsDay_'+K)||'[]')}}catch(e){{}}L.forEach(function(i){{if(k.indexOf(i)<0)k.push(i)}});try{{localStorage.setItem('jbsDay_'+K,JSON.stringify(k))}}catch(e){{}}ev('world_keep',{{from:'reel'}});location.href='../#day'}}}})()</script>{CLA}</body></html>"""
+    os.makedirs(O+f'{c}/{sl}',exist_ok=True);open(O+f'{c}/{sl}/index.html','w').write(pg);print('reel page',c,sl,len(pg)//1024,'KB')
+for c,t in RL.items():
+    if c in CITY: [reel(c,k,r) for k,r in t.items()]
 # door pictures: x, y, w, h in scene units
 DR={'osaka':(1300,60,470,570,'night','#160f36','#3b1650'),'kyoto':(880,110,480,530,'day','#cfd6c0','#f6e2b4'),'tokyo':(620,30,520,610,'night','#1b0d5a','#c2307f'),'hokkaido':(660,150,480,490,'day','#b7d6ea','#f6fafc'),'fukuoka':(800,60,470,570,'night','#1a1626','#1a1626'),'okinawa':(560,150,500,610,'day','#4cc3ec','#b9f0f0')}
 def door(c,box,t,c1,c2,f):

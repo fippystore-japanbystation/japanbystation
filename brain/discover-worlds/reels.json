@@ -1,9 +1,29 @@
 {
-"_note": "What a DM link opens: /discover/<city>/?see=<place id> opens that place; ?see=<key below> opens the places of one Reel. tip = what the Reel says about that place, one or two short sentences. The places must be in places.json.",
+"_note": "One full page per multi-place Reel: /discover/<city>/<slug>/ . Facts only from our checked guides and the Reel. Per place: skip (what the Reel says to skip) / go / lead paragraphs / photos [file in site/discover/art, alt, credit]. The page adds key points, 'Want to know more?' (getting there + details from pl/<id>.json) and the booking box last by itself. Places must be in places.json.",
 "fukuoka": {
- "skip-3": {"title": "Where to go in Fukuoka", "places": {
-  "dazaifu-tenmangu": "See the 1591 main hall, open at the front again since September. The gates open at 6:30.",
-  "fukuoka-tower": "Go up 30 minutes before sunset. One ticket covers daylight, sunset and the city lights.",
-  "fukuoka-yatai": "Start in Tenjin around 6 pm for an easy seat, then see the Nakasu lanterns on the river later."}}
-}
+ "where-to-go": {
+  "title": "Going to Fukuoka? Skip these 3, go here",
+  "desc": "Three swaps for a first trip to Fukuoka: when to see the food stalls, the hall at Dazaifu and Fukuoka Tower, with times, prices and how to get there.",
+  "intro": "The food stalls, Dazaifu and Fukuoka Tower are on almost every first trip to Fukuoka. All three are worth it. What changes the visit is the hour you go and which part you walk to.",
+  "places": {
+   "fukuoka-yatai": {"h": "The food stalls: Tenjin at 6 pm", "skip": "Nakasu's river stalls at 8 pm", "go": "Tenjin's stalls at 6 pm, then the river",
+    "tx": ["Yatai are street stalls with about ten seats each. They're set up on the pavement every evening and gone by morning, and you eat elbow to elbow with strangers: tonkotsu ramen, yakitori, oden, and the one locals talk about, stir-fried yaki-ramen.",
+     "The famous row is along the river in Nakasu, and it's busiest from 7 to 10 pm. So start in Tenjin instead. Walk along Watanabe-dori around 6 pm while the stalls finish setting up, which is the easiest time to get a seat. Have one drink and one dish, then walk about 15 minutes to Nakasu to see the lanterns on the water and pick a second stall.",
+     "Bring cash, because only about one stall in ten takes cards. If it's raining hard, keep this for another night: many stalls won't open."],
+    "ph": [["fk-yatai-nakasu.webp", "The lit row of food stalls in Nakasu at night", "Yoshikazu TAKADA, CC BY 2.0"], ["fk-yatai-tenjin.webp", "A stall being set up on Watanabe-dori in Tenjin", "Hirho, CC BY 4.0"]]},
+   "dazaifu-tenmangu": {"h": "Dazaifu: the 1591 main hall", "skip": "The hall with trees on its roof", "go": "The 1591 main hall, open again",
+    "tx": ["Dazaifu Tenmangu is the head shrine of Tenjin, the god of learning, about 30 minutes from Tenjin by train. For the last few years people came for a temporary hall with a small forest growing on its roof. That hall is being taken down.",
+     "The real one is back. The main hall was built in 1591, its restoration is finished, and since September you can stand in front of it again. On the way in you cross three arched bridges over a pond: they stand for the past, the present and the future. Look for the 11 ox statues too. Stroking the head is said to make you wiser.",
+     "Come in the morning, before the crowds. Entry is free. On the street back to the station, buy an umegae-mochi while it's hot: a toasted rice cake with sweet red bean inside. From 1 to 3 January the shrine is packed, so pick another day if you can."],
+    "ph": [["fk-dazaifu-hall.webp", "The 1591 main hall of Dazaifu Tenmangu", "ScribblingGeek, CC BY-SA 4.0"], ["fk-dazaifu-bridge.webp", "The arched bridge over the pond at Dazaifu Tenmangu", "Immanuelle, CC BY 4.0"]]},
+   "fukuoka-tower": {"h": "Fukuoka Tower: 30 minutes before sunset", "skip": "Going up at midday", "go": "Going up 30 minutes before sunset",
+    "tx": ["Fukuoka Tower is a 234 m tower covered in mirror glass, right on the beach at Momochi. A lift takes you to the top room at 123 m. You see the city and the mountains on one side, and Hakata Bay with its islands on the other.",
+     "A ticket costs ¥1,000 at any hour, and there's no time limit upstairs. So be at the counter about half an hour before sunset. You get the bay in daylight, then the sunset, then the city lights, all on the same ticket. Once you come down you can't go back up, so stay until it's dark.",
+     "Look at the sky before you buy, because tickets can't be changed or refunded. On a cloudy day, leave it. If you're early, walk on the beach behind the tower. The sunset photo above was taken there."],
+    "ph": [["fk-tower-sunset.webp", "Fukuoka Tower and the beach at Momochi at sunset", "Hirho, CC BY-SA 4.0"], ["fk-tower-night.webp", "Fukuoka Tower lit up after dark, seen from Marizon", "Hirho, CC BY-SA 4.0"]]}
+  },
+  "day": {"h": "All three in one day", "tx": "They fit in one day if you go in this order.", "steps": [["Morning", "Dazaifu. Train from Tenjin, the main hall first, then the shops on the way back."], ["Late afternoon", "Bus to Fukuoka Tower, about 20 minutes from Tenjin. Be there half an hour before sunset."], ["Evening", "Bus back to Tenjin for your first stall, then walk to the river in Nakasu."]]},
+  "end": {"t": "Coming from Osaka? The Shinkansen to Hakata takes about 2.5 hours. You can reserve the seat before you go.", "u": "https://japanbystation.com/go/klook/fukuoka-first-trip-how-many-days-how-to", "b": "See Shinkansen tickets"},
+  "guide": ["/fukuoka-first-trip-how-many-days-how-to-get-there", "Read our full Fukuoka guide"]
+ }}
 }
