@@ -27,3 +27,5 @@ Ideas found 26 Dec 11:00 (check again before writing): T2 five minutes with an A
 Open stories: Weil fee ruling; Korea customs investigation; Japan parliament vote by March; Trump signing the chip bill, China's response; Meta appeal.
 
 Status 26 Dec 17:05: Korea, rental photos, Japan and loan posts are being edited in place: more line breaks, ending line without 繼續追 (queue ids edit-space-*).
+
+REEL STYLES: 26 Dec 10:00 cocoa = S1 (slow opening); 26 Dec 18:00 AI conscious = S2; 27 Dec 10:00 = S1 collage (Ling 16:53: try different styles, he likes the first one).
