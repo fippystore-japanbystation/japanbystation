@@ -357,7 +357,8 @@ const MAP = {
 "klook/tokyo-winter-evenings-to-book-2": "https://klook.tpx.lu/zbyyPD27",
 "klook/tokyo-winter-evenings-to-book-3": "https://klook.tpx.lu/0se9TE2d",
 "klook/tokyo-winter-evenings-to-book-4": "https://klook.tpx.lu/Gvz0p9Ds",
-"klook/hakone-big-suitcase-forward-carry-store": "https://klook.tpx.lu/QWSt8hvG"
+"klook/hakone-big-suitcase-forward-carry-store": "https://klook.tpx.lu/QWSt8hvG",
+"klook/okinawa-first-trip-how-many-days-naha-or": "https://klook.tpx.lu/bL9addZ1"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
