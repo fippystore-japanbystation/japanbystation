@@ -61,12 +61,15 @@ Ling's daily plan: 5 text posts + 2 Reels a day from 27 Dec 2026 (he asked for o
 
 ## Reel (one a day, kit in brain/news/reel, README first)
 - OPENING (26 Dec: first Reel had average watch 2 s, biggest drop at 0:02, 4 three-second views out of 49): the surprise must be SEEN and HEARD inside the first second. First spoken words = the strange or unfair result, never the background. First frame already shows the contradiction and is moving; no single static photo with one word on it, no slow zoom, no build-up. Something new on screen about every second for the first 5 s. The second scene must not be an empty chart, a date or a history lesson. Bad: 「可可從最高點，跌了一半多…巧克力卻越賣越貴」 (surprise at 3 s). Good: 「巧克力越賣越貴，可是可可，明明跌了一半！」 Test: mute it and show only the first second; would a stranger ask "what?"
+- AI NEWS REELS MUST BE FAST (Ling, 26 Dec 13:54): it just happened, so make it and post it the same day, before everybody has it; people share what is new. Opening with a strong impact: characters or objects crash in, confetti / flash / shake, a bell or boom, big words slam in, all inside the first 1.5 s. Whole Reel moves fast: about 55-65 s, a new picture every 0.7-1.5 s. Model: reel/wedding (robot characters in scenes.js can be reused in new situations, but the opening must be new each time).
+- TIMING: the 18:00 Reel is made the same day from the newest AI / world news; the 10:00 Reel is made the evening before.
+- Voice kit: if a line hangs, kill dub.py, change the seed, keep max_new_tokens=220.
 - Change ONE thing at a time: now only the opening. Log for each Reel: views, viewers, 3-second views, average watch, drop point. After about 5 Reels compare and decide on length and pace.
 - About 1.5–2 minutes, vertical, the approved paper texture style, narrator = voice-narrator.wav, Mandarin check must pass, bold stance, neighbour only where he fits. Own caption in Traditional Chinese, 5 hashtags.
 - TOPIC AND TONE (Ling, 26 Dec 01:25): everyday, fun stories people have an opinion on (food, prices, shopping, work, love) before heavy politics. Visual surprise every few seconds: one drawn gag per point (cocoa bean rolling down the chart, 100 chocolate squares, price lift vs stairs). Model: reel/cocoa.
 - ENDING, every Reel: 1) a question that is easy to answer, best as A / B, "留言 A 或 B", 2) then 追蹤我們. Same two in the caption. Text posts also end with a question and now and then a follow line.
 - Keep the mp4 under 95 MB (GitHub limit).
-- Make it the day before so it is ready for 10:00. Push the mp4 to the separate branch news-media (never to studio or main).
+- Push the mp4 to the separate branch news-media (never to studio or main).
 - Upload: see "Publishing route". In the browser route Facebook blocks loading the mp4 from a web address (do not work around it), so there Ling has to choose the file himself.
 
 ## Post layout (1,000–1,250 characters since 26 Dec)
