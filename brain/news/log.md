@@ -62,3 +62,5 @@ IDEAS 28 Dec (not AI, events): YouTube sued 8 Dec (Super Chat on iPhone: creator
 27 Dec texts, written 26 Dec 21:35: 16:00 China 11-month surplus US$1.16tn (Reuters 8 Dec, Trading Economics, Finimize); 19:30 BoJ 1.5% (BoJ via Babypips, MarketPulse, Nacionale/Al Jazeera; mortgage example = own calculation); 21:30 Korea nuclear-powered submarine (AP, IntelliNews, Kyunghyang, TWZ for 2003 '362'). Images Pexels 17737857, 29916107, 9689359.
 
 THEMES 27 Dec: 08:30 Japan US troops [geopolitics]; 10:00 chip tracker [AI]; 12:30 loan case [US-markets]; 14:15 AI experts quit [AI]; 16:00 China surplus [China-Asia]; 18:00 car without steering wheel [invention]; 19:30 Bank of Japan [China-Asia]; 20:30 data centre financing [AI]; 21:30 Korea submarine [geopolitics].
+
+26 Dec 23:55: 27 Dec 19:30 changed from Bank of Japan (moved to 20 Jan 2027) to AI new materials [invention] (EurekAlert 14 Jul, Tech Xplore, The Neuron 22 Dec, KAIST 20 Dec via Herald; Pexels 2760241). 16:00 surplus re-queued with a clear image title, old version moved to 20 Jan.
