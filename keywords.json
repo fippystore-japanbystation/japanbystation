@@ -1169,7 +1169,8 @@
     "What you'll find in there: Japan's big light tunnel near Nagoya: 2026 dates, ticket prices with the ¥1,000 voucher, and the bus or Kintetsu set ticket to get there."
    ]
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/nabana-no-sato/"
  },
  "TENSHIBA": {
   "url": "https://japanbystation.com/osaka-christmas-markets-2026",
@@ -1853,6 +1854,7 @@
     "What you'll find in there: Castle at 9:00, Osu by lunch, back at Nagoya Station mid-afternoon. Three subway rides, ¥660 in all."
    ]
   },
+  "disc": "https://japanbystation.com/discover/nagoya/castle-and-osu/",
   "region": "nagoya"
  },
  "NAGOYAJO": {
@@ -1865,6 +1867,7 @@
     "What you'll find in there: Castle at 9:00, Osu by lunch, back at Nagoya Station mid-afternoon. Three subway rides, ¥660 in all."
    ]
   },
+  "disc": "https://japanbystation.com/discover/nagoya/castle-and-osu/",
   "region": "nagoya"
  },
  "GHIBLI": {
@@ -5280,7 +5283,8 @@
     "What you'll find in there: Train for a day trip (2 h 15 from 8:43), bus to save ¥2,840 each way. Stay one night for the 7:00 morning market and Shirakawa-go."
    ]
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/takayama-day-trip/"
  },
  "HIDA": {
   "url": "https://japanbystation.com/takayama-day-trip-from-nagoya-train-or-bus",
@@ -5292,7 +5296,8 @@
     "What you'll find in there: Train for a day trip (2 h 15 from 8:43), bus to save ¥2,840 each way. Stay one night for the 7:00 morning market and Shirakawa-go."
    ]
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/takayama-day-trip/"
  },
  "TOKYOGROUP": {
   "url": "https://japanbystation.com/tokyo-four-friends-two-rooms-or-apartment",
@@ -9902,7 +9907,8 @@
     "What you'll find in there: Most first-time visitors should buy the O-Sanpo Day Pass Standard: ¥3,300 on weekdays, ¥3,800 at weekends. Tickets go on sale on the 10th at 14:00 Japan time, two months ahead, and none are sold at the park."
    ]
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/ghibli-park/"
  },
  "ONEWAY": {
   "url": "https://japanbystation.com/haruka-one-way-ticket-from-kansai-airport-is-it-worth-it-how-to-buy",
@@ -10301,7 +10307,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/legoland-japan-nagoya-tickets-prices-how"
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/legoland-japan/"
  },
  "MISEN": {
   "url": "https://japanbystation.com/miyajima-ropeway-and-mount-misen-tickets-hours-is-it-worth-it",
@@ -10362,7 +10369,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/nagoya-port-aquarium-tickets-show-times"
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/nagoya-aquarium/"
  },
  "NIKKOPASS": {
   "url": "https://japanbystation.com/nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it",
@@ -10523,7 +10531,8 @@
     "What you'll find in there: Worth it for train fans and families, and cheap: adults ¥1,200, school students ¥500. The simulators cost ¥100–¥500 and are sold first come, first served on the day, with no lottery. It is 24 minutes from Nagoya Station and closed on Tuesdays."
    ]
   },
-  "region": "nagoya"
+  "region": "nagoya",
+  "disc": "https://japanbystation.com/discover/nagoya/scmaglev-railway-park/"
  },
  "LAQUA": {
   "url": "https://japanbystation.com/spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule",
@@ -10796,6 +10805,7 @@
     "What you'll find in there: Most visitors should pick the Toyota Commemorative Museum in Nagoya: ¥1,000, about 5 minutes by taxi from Nagoya Station. Car fans: the Automobile Museum in Nagakute, ¥1,200. Toyota's plant tours have been suspended since July 2021."
    ]
   },
+  "disc": "https://japanbystation.com/discover/nagoya/toyota/",
   "region": "nagoya"
  },
  "TSUTENKAKU": {
