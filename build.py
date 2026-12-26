@@ -1686,6 +1686,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "hakone-big-suitcase-forward-carry-store.html":["If your Hakone night includes the ropeway and the lake boat: the Hakone Freepass covers the Odakyu train from Shinjuku and back plus Hakone's buses, ropeway and boat for 2 days (¥7,100 from Shinjuku). For a ryokan-only night, single IC fares come out cheaper. It's on Klook here if it helps:"],   # 26 Dec self-review #21 HAKONE
  "tokyo-rainy-day-indoor-things-to-book.html":["The one to book first on a rainy day: teamLab Planets in Toyosu. It sells no tickets at the door, and wet days fill up (open 8:00–22:00, 20:30 from 31 Dec to 2 Jan, closed 14 Jan). Timed tickets are on Klook here if it helps:"],   # 25 Dec BK10 TOKYORAIN
  "tokyo-winter-evenings-to-book.html":["The one to book first: a Shibuya Sky slot about 30 minutes before sunset (sunset is about 16:30 in December), then stay into the night view; there's no time limit once you're in. Tickets go on sale two weeks ahead and are on Klook here if it helps:"],   # 26 Dec BK11 TOKYONIGHT
  "tokyo-night-walks.html":["For hopping between night spots (Asakusa, Shinjuku, Shibuya): the Tokyo Subway Ticket covers every Tokyo Metro and Toei line for 24, 48 or 72 hours (¥1,000 / ¥1,500 / ¥2,000), so you just tap through. It's on Klook here if it helps:"],   # 22 Dec self-review #14 NIGHTWALKS
@@ -1813,6 +1814,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "hakone-big-suitcase-forward-carry-store.html":("the Hakone Freepass","https://klook.tpx.lu/QWSt8hvG"),   # 26 Dec self-review #21: HAKONE Reel (hakone-one-night-leave-the-suitcase), link already used for FREEPASS
  "hokuriku-arch-pass-is-it-worth-it-tokyo-kanazawa-kyoto-osaka.html":("the Hokuriku Arch Pass","https://klook.tpx.lu/PzHiczfl"),   # main chat 25 Dec 15:35
  "kanazawa-first-trip-how-many-days-how-to-get-there-from-tokyo-osaka-kyoto.html":("the Shirakawa-go and Takayama day tour from Kanazawa","https://klook.tpx.lu/IY6ktdUe"),   # main chat 25 Dec 15:35
  "jr-tokyo-wide-pass-is-it-worth-it-which-trips-make-it-pay.html":("the JR Tokyo Wide Pass","https://klook.tpx.lu/hLGyREds"),   # main chat 25 Dec 13:40
