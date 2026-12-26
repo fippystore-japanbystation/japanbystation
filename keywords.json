@@ -13293,6 +13293,26 @@
    ]
   }
  },
+ "TOKYOHOTEL": {
+  "url": "https://japanbystation.com/discover/tokyo/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/tokyo/where-to-stay/",
+  "title": "Three Tokyo hotels where your suitcases fit",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.",
+    "There's a short list of what to check before you book, then three hotels, each for a different kind of trip."
+   ]
+  },
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Tokyo hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Tokyo hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip",
+   "partner": "hotel"
+  }
+ },
  "SHOP": {
   "url": "https://japanbystation.com/shopping-guide/branded-luxury/",
   "title": "Japan Shopping Guide",
