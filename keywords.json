@@ -376,7 +376,8 @@
     "What you'll find in there: Sunny morning: Kiyosumi Gardens ¥150 from 9:00. Rainy afternoon: MOT Collection ¥500 (16 Dec 2026)."
    ]
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=kiyosumi-garden"
  },
  "PLANES": {
   "url": "https://japanbystation.com/itami-sky-park-without-a-car",
@@ -533,7 +534,8 @@
     "What you'll find in there: Gyoen's last entry is 16:00 in winter. After that, the free observatory or Shinjuku-sanchome."
    ]
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=shinjuku-gyoen"
  },
  "YOYOGI": {
   "url": "https://japanbystation.com/shibuya-quiet-base-yoyogi",
@@ -693,6 +695,7 @@
     "We cover 3 markets where Osaka people shop for dinner, with hours and closing days."
    ]
   },
+  "disc": "https://japanbystation.com/discover/osaka/local-markets/",
   "dml": {},
   "book": {
    "text": "If you want someone to show you how the stalls work: there are Osaka food tours where a local guide orders for you and explains what you're eating. It's on Klook here if it helps:",
@@ -723,7 +726,8 @@
    "pick": "come after six for the standing bars.",
    "label": "Full guide"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=tenjinbashisuji"
  },
  "ARRIVE": {
   "url": "https://japanbystation.com/tokyo-airport-which-train",
@@ -986,7 +990,8 @@
    "short": "Nara",
    "pick": "stay one night if you can, the deer are calm before the crowds.",
    "label": "Full guide"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/nara/"
  },
  "UMEDA": {
   "url": "https://japanbystation.com/osaka-station-vs-umeda",
@@ -1673,7 +1678,8 @@
     "What you'll find in there: From 1h20 with one change across the platform. ¥6,490 at the counter, ¥3,400 if you book online a week ahead."
    ]
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=nagasaki-day-trip"
  },
  "KAMOME": {
   "url": "https://japanbystation.com/hakata-to-nagasaki-relay-kamome",
@@ -1685,6 +1691,7 @@
     "What you'll find in there: From 1h20 with one change across the platform. ¥6,490 at the counter, ¥3,400 if you book online a week ahead."
    ]
   },
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=nagasaki-day-trip",
   "region": "fukuoka"
  },
  "ANAGO": {
@@ -1771,7 +1778,8 @@
     "A little of what's inside: Namba: one train, 41 minutes, ¥680, deer 5 minutes from the gate. Umeda: about an hour, whichever way you go.",
     "What you'll find in there: Namba: one train, 41 minutes, ¥680, deer 5 minutes from the gate. Umeda: about an hour, whichever way you go."
    ]
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/nara/"
  },
  "SOKI": {
   "url": "https://japanbystation.com/okinawa-food-beyond-taco-rice",
@@ -2279,7 +2287,6 @@
     "What you'll find in there: Otaru is the easy yes. Jozankei for an onsen day, Asahikawa only with an 8:00 start for the zoo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/#/c/extra-day",
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -2306,7 +2313,8 @@
    "pick": "Asahikawa only works with an 8:00 start for the zoo.",
    "label": "Compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo"
  },
  "JOZANKEI": {
   "url": "https://japanbystation.com/sapporo-extra-day-otaru-jozankei-asahikawa",
@@ -2318,7 +2326,6 @@
     "What you'll find in there: Otaru is the easy yes. Jozankei for an onsen day, Asahikawa only with an 8:00 start for the zoo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/#/c/extra-day",
   "book": {
    "text": "If you'd rather have the day sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -2345,7 +2352,8 @@
    "pick": "Otaru is the easy yes, Jozankei if you want an onsen day.",
    "label": "Compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/jozankei/"
  },
  "RAPID": {
   "url": "https://japanbystation.com/shin-osaka-to-kyoto-station",
@@ -2492,7 +2500,8 @@
     "What you'll find in there: About 2 hours on the Sonic. ¥6,910 at the station, ¥2,950 if you book online 3 days ahead."
    ]
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=beppu-hells"
  },
  "SONIC": {
   "url": "https://japanbystation.com/hakata-to-beppu-sonic-or-bus",
@@ -2504,6 +2513,7 @@
     "What you'll find in there: About 2 hours on the Sonic. ¥6,910 at the station, ¥2,950 if you book online 3 days ahead."
    ]
   },
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=beppu-hells",
   "region": "fukuoka"
  },
  "HIROSHIMALOCKER": {
@@ -2698,6 +2708,7 @@
     "We cover how many trains run, how long it takes, and how to pay less by booking online."
    ]
   },
+  "disc": "https://japanbystation.com/discover/hokkaido/hakodate/",
   "dml": {
    "short": "getting from Sapporo to Hakodate"
   },
@@ -3907,7 +3918,8 @@
    "pick": "walk 5 minutes to Chikko for dinner, the mall food court shuts at 8.",
    "label": "Full guide"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=kaiyukan"
  },
  "RINKU": {
   "url": "https://japanbystation.com/kansai-airport-8am-flight-where-to-sleep",
@@ -3969,6 +3981,7 @@
     "What you'll find in there: Start uphill in Kitano at 10:00, lunch by noon, walk downhill to the harbour, and ride back to Osaka in 25 minutes."
    ]
   },
+  "disc": "https://japanbystation.com/discover/osaka/kobe/",
   "book": {
    "text": "If you'd rather not plan the trains: there are Kobe day tours from Osaka with Kitano, Chinatown and the harbour, guide and transport sorted. It's on Klook here if it helps:",
    "lines": [
@@ -5659,7 +5672,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/sapporo-station-to-jozankei-onsen-bus"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/jozankei/"
  },
  "KOIBITO": {
   "url": "https://japanbystation.com/shiroi-koibito-park-winter-illumination-2026",
@@ -8057,7 +8071,8 @@
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/wakasagi-barato/"
  },
  "ICEFISHING": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -8081,7 +8096,8 @@
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/wakasagi-barato/"
  },
  "WAKASAGI": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -8105,7 +8121,8 @@
    "pick": "take the morning trip, you're back by lunch and the afternoon is free.",
    "label": "All 3 ways compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/wakasagi-barato/"
  },
  "SMELT": {
   "url": "https://japanbystation.com/ice-fishing-near-sapporo-wakasagi",
@@ -8117,6 +8134,7 @@
     "What you'll find in there: From Sapporo Station for ¥7,000, with hotel pick-up, or a heated hut for ¥2,200: three ways to fish through the ice and eat your catch."
    ]
   },
+  "disc": "https://japanbystation.com/discover/hokkaido/wakasagi-barato/",
   "book": {
    "text": "If you'd rather not sort transport and gear: there's a half-day ice fishing tour with hotel pick-up in Sapporo, a tent on the ice, a guide, and your catch fried as tempura on the spot. It's on Klook here if it helps:",
    "lines": [
@@ -8141,6 +8159,7 @@
     "What you'll find in there: From Sapporo Station for ¥7,000, with hotel pick-up, or a heated hut for ¥2,200: three ways to fish through the ice and eat your catch."
    ]
   },
+  "disc": "https://japanbystation.com/discover/hokkaido/wakasagi-barato/",
   "book": {
    "text": "If you'd rather not sort transport and gear: there's a half-day ice fishing tour with hotel pick-up in Sapporo, a tent on the ice, a guide, and your catch fried as tempura on the spot. It's on Klook here if it helps:",
    "lines": [
@@ -9292,7 +9311,8 @@
     "What you'll find in there: From Tenjin: Nishitetsu train, about 30 minutes, ¥480. From Hakata: direct bus, 40 minutes, ¥800. The shrine is free; allow 2–3 hours, or 4 with the museum."
    ]
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=dazaifu-tenmangu"
  },
  "ENODEN": {
   "url": "https://japanbystation.com/enoshima-kamakura-freepass-worth-it-from-shinjuku",
@@ -9368,7 +9388,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/fukuoka-tower-tickets-hours-best-time"
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=fukuoka-tower"
  },
  "TOTORO": {
   "url": "https://japanbystation.com/ghibli-museum-mitaka-tickets-how-to-get-them",
@@ -9380,7 +9401,8 @@
     "What you'll find in there: No tickets at the door. Sales open at 10:00 Japan time on the 10th for the whole next month, on Lawson Ticket. Adults ¥1,000, seven entry times from 10:00 to 16:00."
    ]
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/ghibli-museum/"
  },
  "POTTER": {
   "url": "https://japanbystation.com/harry-potter-studio-tour-tokyo-tickets-how-to-book",
@@ -9405,7 +9427,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/harry-potter-studio-tour-tokyo-tickets"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/harry-potter-studio/"
  },
  "HOZUGAWA": {
   "url": "https://japanbystation.com/hozugawa-river-boat-ride-kameoka-to-arashiyama",
@@ -9430,7 +9453,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/hozugawa-river-boat-ride-kameoka-to"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=hozugawa-boat"
  },
  "WHALESHARK": {
   "url": "https://japanbystation.com/kaiyukan-tickets-best-time-to-visit",
@@ -9455,7 +9479,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/kaiyukan-tickets-best-time-to-visit"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=kaiyukan"
  },
  "KYOTOFIRST": {
   "url": "https://japanbystation.com/kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there",
@@ -9517,7 +9542,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/kyoto-kimono-rental-where-to-rent-what"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kyoto-kimono"
  },
  "KACHIKACHI": {
   "url": "https://japanbystation.com/mt-fuji-panoramic-ropeway-kawaguchiko-worth-it-queue",
@@ -9554,7 +9580,8 @@
     "What you'll find in there: About 25 minutes by train from Hakata. Reclining Buddha open 9:00–17:00, ¥500 for visitors from abroad. Cover shoulders, midriff and knees, or you won't get in."
    ]
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=nanzoin"
  },
  "AIRPORTBUS": {
   "url": "https://japanbystation.com/narita-or-haneda-limousine-bus-or-train-to-your-hotel",
@@ -9674,7 +9701,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/sagano-romantic-train-tickets-arashiyama"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/sagano-romantic-train/"
  },
  "PUROLAND": {
   "url": "https://japanbystation.com/sanrio-puroland-tickets-prices-which-day-how-to-get-there",
@@ -9761,7 +9789,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/teamlab-forest-fukuoka-tickets-what-to"
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=teamlab-forest-fukuoka"
  },
  "DISNEY": {
   "url": "https://japanbystation.com/tokyo-disneyland-or-disneysea-which-park-which-ticket",
@@ -9811,7 +9840,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/yufuin-day-trip-from-fukuoka-train-bus"
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=yufuin"
  },
  "ARTPOOL": {
   "url": "https://japanbystation.com/21st-century-museum-kanazawa-tickets-swimming-pool-closed-days",
@@ -9834,7 +9864,8 @@
     "What you'll find in there: Yes: bus 20, 28, 29 or 120 from Naha Bus Terminal, about 1 hour, ¥840, no booking. Go in mid-afternoon, stay for sunset and the lights, and take a bus back before about 21:00."
    ]
   },
-  "region": "okinawa"
+  "region": "okinawa",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=american-village"
  },
  "FUJIQ": {
   "url": "https://japanbystation.com/fuji-q-highland-tickets-which-pass-to-buy-and-how-to-get-there-from-tokyo",
@@ -9908,7 +9939,8 @@
     "What you'll find in there: Yes, on a clear evening: ¥2,200 at the 16th-floor counter or ¥1,980 online by the day before, open 9:00–22:00. Go up 30–40 minutes before sunset and stay for the lights."
    ]
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=abeno-harukas"
  },
  "GOLDLEAF": {
   "url": "https://japanbystation.com/higashi-chaya-kanazawa-which-teahouse-to-enter-gold-leaf-workshop",
@@ -10156,7 +10188,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/kerama-islands-day-trip-from-naha"
   },
-  "region": "okinawa"
+  "region": "okinawa",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=kerama-islands"
  },
  "KINGDOM": {
   "url": "https://japanbystation.com/kobe-animal-kingdom-tickets-how-to-get-there-is-it-worth-the-trip",
@@ -10180,7 +10213,8 @@
     "Whenever you're ready, a Kobe Animal Kingdom ticket is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/kobe-animal-kingdom-tickets-how-to-get"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/kobe-animal-kingdom/"
  },
  "PORTTOWER": {
   "url": "https://japanbystation.com/kobe-port-tower-tickets-is-it-worth-going-up",
@@ -10204,7 +10238,8 @@
     "Whenever you're ready, a Kobe Port Tower ticket is on Klook here:"
    ],
    "url": "https://japanbystation.com/go/klook/kobe-port-tower-tickets-is-it-worth"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/kobe-port-tower/"
  },
  "TEACEREMONY": {
   "url": "https://japanbystation.com/kyoto-tea-ceremony-which-kind-to-book-what-it-costs-how-long",
@@ -10377,7 +10412,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/northern-okinawa-in-one-day-bus-tour-or"
   },
-  "region": "okinawa"
+  "region": "okinawa",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=kouri-manzamo"
  },
  "OKINAWAFIRST": {
   "url": "https://japanbystation.com/okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there",
@@ -10401,7 +10437,8 @@
     "What you'll find in there: Bus 89 from Naha to Itoman, then bus 82 past both sites: 6 to 8 hours in all, about ¥2,540 in fares. Himeyuri ¥450, Peace Memorial Museum ¥300. Bus 82 runs 11 or 12 times a day."
    ]
   },
-  "region": "okinawa"
+  "region": "okinawa",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=okinawa-peace-park"
  },
  "GYOKUSENDO": {
   "url": "https://japanbystation.com/okinawa-world-gyokusendo-cave-from-naha-tickets-bus",
@@ -10426,7 +10463,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/okinawa-world-gyokusendo-cave-from-naha"
   },
-  "region": "okinawa"
+  "region": "okinawa",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=okinawa-world"
  },
  "RABBIT": {
   "url": "https://japanbystation.com/okunoshima-rabbit-island-from-hiroshima-how-to-get-there-ferry-times",
@@ -10696,7 +10734,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/tokyo-street-go-kart-which-driving"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/tokyo-go-kart/"
  },
  "FUJIBUS": {
   "url": "https://japanbystation.com/tokyo-to-mt-fuji-highway-bus-how-to-book-which-stop-to-get-off",
@@ -10884,7 +10923,8 @@
    "short": "Nara",
    "pick": "stay one night if you can, the deer are calm before the crowds.",
    "label": "Full guide"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/nara/"
  },
  "OKINAWA": {
   "url": "https://japanbystation.com/naha-where-to-stay-do-you-need-a-car",
