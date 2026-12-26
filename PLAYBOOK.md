@@ -3876,7 +3876,7 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 
 ## DM LINK -> THAT PLACE, OR A FULL PAGE FOR A MULTI-PLACE REEL (Ling 26 Dec 11:13; TRIAL, no DM changed yet)
 - Reel about ONE place: /discover/<city>/?see=<place id> opens its sheet: photo, short read, key points, keep, "Want to know more?", and the Klook box LAST (Ling: affiliate goes at the bottom).
-- Reel about SEVERAL places: a pop-up with one line each is too thin (Ling). It gets a FULL PAGE /discover/<city>/<slug>/ written in brain/discover-worlds/reels.json (example fukuoka/where-to-go): intro, then per place Skip / Go here, three short paragraphs, 2 real photos (the Reel's own, webp in site/discover/art, with credit), key points, "Want to know more?" (added automatically from pl/<id>.json), booking box last; then the one-day order, one booking box, shopping guide, full guide. Simple spoken English, facts only from our checked guides. noindex (the guides are the Google pages).
+- Reel about SEVERAL places: a pop-up with one line each is too thin (Ling). It gets a FULL PAGE /discover/<city>/<slug>/ written in brain/discover-worlds/reels.json (example fukuoka/where-to-go): intro, then per place Skip / Go here, three short paragraphs, 2 real photos (the Reel's own, webp in site/discover/art, with credit), key points, details (added automatically from pl/<id>.json), booking box last; then the one-day order, one booking box, shopping guide, full guide. Simple spoken English, facts only from our checked guides. noindex (the guides are the Google pages).
 - GA4: world_dm_open, world_open, world_book, world_keep with Item = slug.
 - Main chat only until Ling OKs; then keywords.json "disc" switches, most-used and queued Reels first. Transport, eSIM and luggage keywords keep their guide.
 
@@ -3892,3 +3892,9 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Pop-up and page now also have: a coloured strip after the text when it's long (hotel, or the free shopping lists) and a related offer at the end (the place's own booking; else a bookable place nearby; else a hotel in that town). Never two strips, never invented links.
 - Phone Back: closes the pop-up and stays in the city; coming back from a guide shows the same place again. Don't break this when editing world.js.
 - TO DO for the Discover content agent: hand-written pages for the vs / 3-places Reels that still send a guide (Sapporo winter, Kyoto days, Tokyo, Otaru, Kanazawa, Nagoya, Nara, Osaka editions), queued Reels first.
+
+## NO CLOCK PLANS (Ling 26 Dec 11:59, all content: Discover, new guides, Reels pages)
+- Never tell people what to do at what hour ("12:45 seafood bowl, 14:30 street"). It puts off everyone whose day doesn't match. Write the same route as plain steps, or morning / afternoon / after dark. Facts stay: opening hours, last entry, show and train times, "it closes at 16:00".
+- Discover: brain/discover-worlds/notime.json rewrites the old timed sections (by section title); make.py prints "clock lists stripped by rule" when a new one turns up: write proper steps for it. My trip shows Morning / Midday / Afternoon / Evening.
+- Guides: Discover content agent and guide agent turn the timed plans in the existing guides into plain steps, 10 a run, most-visited first. No new guide gets one.
+- Pop-ups show all details open. On multi-place pages the details sit behind a solid button "Tap for more details". Never write "Want to know more?".

@@ -69,7 +69,7 @@ for c in ORD:
 <section class="sec" id="day"><h2>Your {w1} in {n}</h2><p id="dsub"></p><div id="days"></div><div class="bar" id="dbar"></div></section>
 <div style="padding:0 18px"><a class="shop" href="/shopping-guide/" data-ev="shop"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a></div>
 <section class="sec"><h2>More of Japan</h2><p>There are {cnt[c]} things to do in {n} in our full list, and five more cities to walk through.</p><div class="bar"><a class="btn" href="/discover/all/#/r/{c}">See all {cnt[c]} in {n}</a></div><details class="allp"><summary>The {len(P)} places in this walk</summary><ul>{''.join(f'<li><a href="/discover/place/{p["i"]}/">{esc(p["n"])}</a></li>' for p in P)}</ul></details><div class="oth">{''.join(f'<a href="../{o}/" style="background-image:url(../art/{o}-door.webp)">{CITY[o]["name"]}</a>' for o in ORD if o!=c)}</div></section></main>
-<footer><p>Times are a suggestion, not a timetable: leave room to get around, and check opening hours for your date.</p><p>Photo credits are on each place. City drawings by Japan by Station.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>
+<footer><p>The order is only a suggestion. Go at your own pace, and check opening hours for your date.</p><p>Photo credits are on each place. City drawings by Japan by Station.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>
 <dialog id="dlg" aria-labelledby="dt"></dialog><div class="toast" id="toast" role="status"></div>
 <script type="application/json" id="data">{json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')}</script><script src="../w.js?v={ver(O+'w.js')}"></script>{CLA}</body></html>'''
     os.makedirs(O+c,exist_ok=True);open(O+c+'/index.html','w').write(pg);print(c,len(P),'places',sum(1 for p in P if not p['im']),'drawn',len(pg)//1024,'KB')
@@ -104,6 +104,18 @@ def ended(x):  # drop a paragraph or list line about something that is over
                 return o_ if len(parts)>2 and all(o_.count('<'+k_)==o_.count('</'+k_) for k_ in ('p','li','b','a')) else ''
         return m.group(0)
     return re.sub(r'<(p|li)\b[^>]*>(?:(?!</?\1\b).)*</\1>',f,x,flags=re.S)
+NT=json.load(open(R+'notime.json'));LEFT=[]
+def noclock(b):  # Ling 26 Dec 11:59: no 'do this at 12:45' lists
+    import re
+    n=NT.get(b['t']) or {};h=b['html']
+    if n.get('hide'): return None
+    if n.get('ol'):
+        h=re.sub(r'<ol\b.*?</ol>','<ol class="st_">'+''.join(f'<li>{x}</li>' for x in n['ol'])+'</ol>',h,count=1,flags=re.S)
+    for x_,y_ in NT['subs']:
+        w_=x_.split(' ');h=re.sub(r'(?:\s|<[^>]*>)*'.join(map(re.escape,w_)),lambda m:y_,h)
+    if re.search(r'<li[^>]*>\s*<span>\s*\d{1,2}:\d\d',h):
+        LEFT.append(b['t']);h=re.sub(r'(<li[^>]*>)\s*<span>[^<]*</span>\s*',r'\1',h).replace('<ol>','<ol class="st_">')
+    return dict(b,t=n.get('t') or b['t'],html=h)
 DROP=[];ST=collections.Counter()
 def strip(kind,i,c):
     h=hotel(i,c)
@@ -114,15 +126,16 @@ def block(i,c,q,sheet,mid=True):
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
     if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if x['u'] not in (p['im'],)][:2-len(ph)]
     main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else p['n']);H=D[i].get('hl') or []
-    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
+    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
     if not bl and p['tx'] and p['tx'] not in tx: more=f'<p>{esc(p["tx"])}</p>'
+    if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
     A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
     nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and hotel(i,c)
     long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid else ''
     A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
-    Z=(f'<details data-i="{i}"><summary>Want to know more?</summary>{more}</details>' if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
+    Z=((f'<div class="more">{more}</div>' if sheet else f'<details data-i="{i}"><summary><span class="a">Tap for more details</span><span class="b">Hide details</span></summary>{more}</details>') if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
     if not p.get('b') and sheet:
         if nb: n_=place(nb,W[c][nb],c);Z+=f'<div class="box"><p><b>Also near here: {esc(n_["n"])}.</b> {esc(n_["b"][0])}</p><a class="btn f" href="{esc(n_["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{nb}" data-w="near">{esc(n_["b"][2])}</a></div>'
         elif endhotel: Z+=f'<div class="box"><p><b>Staying the night in {endhotel[0]}?</b> Compare hotels by area and price for your dates, with the map open.</p><a class="btn f" href="{endhotel[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="end-hotel">See {endhotel[0]} hotels</a></div>'
@@ -134,7 +147,7 @@ for c in ORD:
     for i in W[c]:
         A_,Z_,np,m_,nt=block(i,c,{k:v for k,v in RP.get(i,{}).items()},True);open(O+f'sh/{i}.json','w').write(json.dumps({'a':A_,'z':Z_},ensure_ascii=False));ST[f'{np} photos']+=1;ST['more' if m_ else 'no more']+=1;ST[f'{nt} paragraphs']+=1
         if np<2: N2.append(i)
-print('sheets',dict(ST));print('dropped, over:',DROP);print('under 2 photos:',' '.join(N2))
+print('sheets',dict(ST));print('clock lists stripped by rule:',sorted(set(LEFT)));print('dropped, over:',DROP);print('under 2 photos:',' '.join(N2))
 # one full page per multi-place Reel (reels.json): /discover/<city>/<slug>/
 def reel(c,sl,r):
     X=CITY[c];n=X['name'];w1='trip' if X.get('trip') else 'day';S='';ids=list(r['places']);one=len(ids)==1;walk=all(i in W[c] for i in ids);mids=1 if len(ids)>1 else 0
