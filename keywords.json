@@ -1660,7 +1660,7 @@
     "What you'll find in there: Dazaifu is 28 minutes and ¥480 from Tenjin. Yanagawa's kotatsu boats and Itoshima's oyster huts need more time: which half-day escape fits."
    ]
   },
-  "disc": "https://japanbystation.com/discover/fukuoka/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=yanagawa-boat",
   "region": "fukuoka"
  },
  "NAGASAKI": {
@@ -1743,7 +1743,7 @@
     "What you'll find in there: 17°C in January, a 22°C sea, humpback whales off the Kerama Islands and Japan's first cherry blossoms: who winter Okinawa suits, and who it doesn't."
    ]
   },
-  "disc": "https://japanbystation.com/discover/okinawa/winter/",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=zamami-whale-watching",
   "dm": {
    "short": "Okinawa in winter",
    "pick": "go for the humpback whales off Kerama, from late December.",
@@ -2156,7 +2156,7 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/kyoto/uji/",
   "region": "kyoto"
  },
  "FUSHIMI": {
@@ -2169,7 +2169,7 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/kyoto/uji/",
   "region": "kyoto"
  },
  "OHARA": {
@@ -2182,7 +2182,7 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/kyoto/uji/",
   "region": "kyoto"
  },
  "KURAMA": {
@@ -2195,7 +2195,7 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/kyoto/uji/",
   "region": "kyoto"
  },
  "TORII": {
@@ -3177,7 +3177,7 @@
     "What you'll find in there: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/",
   "region": "tokyo"
  },
  "ODAIBA": {
@@ -3190,7 +3190,7 @@
     "What you'll find in there: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/",
   "region": "tokyo"
  },
  "NIKKO": {
@@ -4340,7 +4340,7 @@
     "What you'll find in there: Morning start: shrine first. After noon: sake first (last entry 16:00), shrine at dusk. Full hike + sake fits only from about 9:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/fushimi/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=gekkeikan",
   "book": {
    "text": "If you want more than the museum: there are Fushimi sake tours with an English-speaking guide and more breweries. It's on Klook here if it helps:",
    "lines": [
@@ -4360,7 +4360,7 @@
     "What you'll find in there: Morning start: shrine first. After noon: sake first (last entry 16:00), shrine at dusk. Full hike + sake fits only from about 9:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/fushimi/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=gekkeikan",
   "book": {
    "text": "If you want more than the museum: there are Fushimi sake tours with an English-speaking guide and more breweries. It's on Klook here if it helps:",
    "lines": [
@@ -4645,7 +4645,7 @@
     "What you'll find in there: Noon start: JR from Osaka 12:00 → Uji 13:07 (¥960). Temple first for a Phoenix Hall slot, matcha before the 16:00 cut-off."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/uji/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=byodoin",
   "book": {
    "text": "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:",
    "lines": [
@@ -4665,7 +4665,7 @@
     "What you'll find in there: Noon start: JR from Osaka 12:00 → Uji 13:07 (¥960). Temple first for a Phoenix Hall slot, matcha before the 16:00 cut-off."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/uji/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=byodoin",
   "book": {
    "text": "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:",
    "lines": [
@@ -5326,7 +5326,7 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/local-markets/",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -5350,7 +5350,7 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/local-markets/",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -5374,7 +5374,7 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/local-markets/",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -5398,7 +5398,7 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/local-markets/",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -6209,7 +6209,7 @@
     "What you'll find in there: Skytree's 350 m deck from ¥1,800 online is the higher view; Tokyo Tower's 150 m deck is ¥1,500, open until 23:00, and you can climb 600 stairs to it."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/towers/",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=skytree",
   "book": {
    "text": "If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:",
    "lines": [
@@ -6234,7 +6234,7 @@
     "What you'll find in there: Skytree's 350 m deck from ¥1,800 online is the higher view; Tokyo Tower's 150 m deck is ¥1,500, open until 23:00, and you can climb 600 stairs to it."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/towers/",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=skytree",
   "book": {
    "text": "If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:",
    "lines": [
@@ -6376,7 +6376,7 @@
     "What you'll find in there: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/philosophers-path/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji",
   "region": "kyoto"
  },
  "GINKAKUJI": {
@@ -6389,7 +6389,7 @@
     "What you'll find in there: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/philosophers-path/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji",
   "region": "kyoto"
  },
  "PHILOSOPHER": {
@@ -6402,7 +6402,7 @@
     "What you'll find in there: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/philosophers-path/",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji",
   "region": "kyoto"
  },
  "GION": {
