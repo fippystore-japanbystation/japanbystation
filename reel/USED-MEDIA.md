@@ -38,3 +38,4 @@
 - kyoto-station-gifts-go-on-a-saturday hook re-render (26 Dec): pexels 12463020, 8963587.
 
 - okinawa-winter-skip-these-3-go-here (26 Dec): pexels 35282105, 33015661, 27573428, 9944800; Commons 広福門の入り口側, 漏刻門の階段下, 瑞泉門の入り口側 (岩崎智宏), Whale Shark - Churaumi aquarium (pelican), Whale shark at Churauma Aquarium (Mokkie), Main tank of the Kuroshio Sea (そらみみ), Yanbaru Express Bus 230 (Richard, enjoy my life!), American Village morning Jan 2025 R12S 01 (Naha Mama Pavilionz), American Village - panoramio (Toshihiro Matsui)
+- tokyo-hotel-will-your-suitcases-open (27 Dec 09:40 MYT): pexels 18996107 (opening), 31024383, 30995856, 31177623, 30974999, 30989331, 29575342, 31201767; own animation cutaway_hotelroom.py (new top-down floor-plan set: 11 m2 room vs 28 m2 room, suitcases to scale). Not Japan, never use: pexels 13264803 (European station, bikes), 18830028 (unknown city).

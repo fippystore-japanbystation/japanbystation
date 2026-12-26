@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-hotel-will-your-suitcases-open",
+ "format": "hotel",
+ "test": "hotel-room",
+ "viral": false,
+ "keyword": "TOKYOHOTEL",
+ "guide": "discover/tokyo/where-to-stay",
+ "music": "m_tokyostroll.mp3",
+ "series": "Three Tokyo hotels",
+ "angle": "hotel-room-size",
+ "ending_kind": "city",
+ "opening_type": "d-question-answer",
+ "source": "main chat 26 Dec 23:35 (THREE TOKYO HOTELS; Ling 26 Dec 23:34: one Reel about the room, one about convenience); script from brain/hotels/three-hotels.md Reel 1, hook shortened to 8 words",
+ "hook_type": "worry first, hotel last: room size (11–17 m2 vs 25+ m2), own top-down floor-plan animation to scale, no hotel photos",
+ "opening_clip": "pexels:18996107 moving low-angle shot through the Shinjuku skyscrapers (Docomo tower), first use",
+ "cutaway": "built by a fit step (cutaway_fit_hotelroom.py): anchors map each spoken clause to its animation beat; files th_cut* via cutaway_hotelroom.py --plain --pw",
+ "emph": [
+  "11",
+  "17",
+  "25",
+  "28",
+  "door",
+  "four"
+ ],
+ "pronounce": [
+  "Shinjuku"
+ ],
+ "promise": "Facts only from brain/hotels/hilton-tokyo.md + three-hotels.md (read 25–26 Dec): APA Kabukicho Tower / Kabukicho Chuo rooms 11 / 12 / 17 m2 (apahotel.com); Hilton Tokyo twin about 28 m2 (travel.yahoo.co.jp 00000029); 'two people with big suitcases: 25 m2 or more' and 'four: a bedroom with a door, sleeps 4 only counts beds' = the page's own advice. No room-type names, no 'costs more', no 'we stayed', no hotel photos. DM TOKYOHOTEL = /discover/tokyo/where-to-stay/ (three hotels + what to check) = more than the Reel.",
+ "hook": {
+  "tag": "TOKYO HOTELS",
+  "lines": [
+   "Will both suitcases",
+   "open in your room?"
+  ],
+  "short": "Will your|suitcases open?"
+ },
+ "cover": {
+  "title": "Tokyo hotel?|[Will both suitcases open?]",
+  "category": "TOKYO HOTELS",
+  "color": "coral",
+  "clip": "th_18996107.mp4",
+  "t": 2.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "th_18996107.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Will both suitcases open in your Tokyo room?",
+     "Will both suitcases open in your Tokyo room?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "th_cut1.mp4"
+    ],
+    [
+     "th_cut2.mp4"
+    ],
+    [
+     "th_cut3.mp4"
+    ],
+    [
+     "th_cut4.mp4"
+    ],
+    [
+     "th_31024383.mp4",
+     0
+    ],
+    [
+     "th_30995856.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Some hotel rooms around Shinjuku are only eleven to seventeen square metres.",
+     "Some hotel rooms around Shinjuku are only 11 to 17 square metres."
+    ],
+    [
+     "Open one suitcase, and the other person waits on the bed.",
+     "Open one suitcase, and the other person waits on the bed."
+    ],
+    [
+     "So check the room size before you book.",
+     "So check the room size before you book."
+    ],
+    [
+     "Two people with big suitcases? Aim for twenty-five square metres or more.",
+     "Two people with big suitcases? Aim for 25 square metres or more."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Check the room size",
+    "small": "2 people + big bags: 25 m² or more"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "th_30974999.mp4",
+     0
+    ],
+    [
+     "th_30989331.mp4",
+     0
+    ],
+    [
+     "th_cut5.mp4"
+    ],
+    [
+     "th_cut6.mp4"
+    ],
+    [
+     "th_cut7.mp4"
+    ],
+    [
+     "th_cut8.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Four of you? Look for a bedroom with a door.",
+     "Four of you? Look for a bedroom with a door."
+    ],
+    [
+     "Sleeps four only counts the beds.",
+     "\"Sleeps 4\" only counts the beds."
+    ],
+    [
+     "For two, Hilton Tokyo in Shinjuku works well.",
+     "For two, Hilton Tokyo in Shinjuku works well."
+    ],
+    [
+     "About twenty-eight square metres, so both bags stay open.",
+     "About 28 square metres, so both bags stay open."
+    ],
+    [
+     "We picked two more: one for families, one on a quiet local street.",
+     "We picked two more: one for families, one on a quiet local street."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Four of you? Get a door",
+    "small": "For two: Hilton Tokyo, about 28 m²"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "th_29575342.mp4",
+     0
+    ],
+    [
+     "th_31201767.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you all three.",
+     "Comment DM and we'll send you all three."
+    ]
+   ]
+  }
+ ],
+ "caption": "Will both suitcases open in your Tokyo hotel room? 🧳🏙️\nTokyo hotels\n\n1️⃣ Check the room size before you book\nSome hotel rooms around Shinjuku are only 11 to 17 square metres. Open one suitcase and the other person sits on the bed and waits. For two people with big suitcases, look for about 25 square metres or more, then check the walk from the station with your bags in mind.\n\n2️⃣ Four of you? Look for a bedroom with a door\n\"Sleeps 4\" only counts the beds. Search for two bedrooms, look at the floor plan and count the toilets. For two people, Hilton Tokyo in Nishi-Shinjuku works well: about 28 square metres, so both suitcases can stay open, and the airport bus stops at the hotel.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you all three: one for big suitcases, one for a family of four, one on a quiet local street.\n\n🎥 Video clips: Pexels. Animation: Japan by Station.\n\n#Tokyo #TokyoHotel #Shinjuku #JapanTravel #TokyoTravel",
+ "clip_sources": {
+  "th_18996107.mp4": "pexels 18996107",
+  "th_29575342.mp4": "pexels 29575342",
+  "th_30974999.mp4": "pexels 30974999",
+  "th_31024383.mp4": "pexels 31024383",
+  "th_31201767.mp4": "pexels 31201767",
+  "th_30989331.mp4": "pexels 30989331",
+  "th_30995856.mp4": "pexels 30995856",
+  "th_cut*.mp4": "own animation cutaway_hotelroom.py",
+  "th_31177623.mp4": "pexels 31177623"
+ },
+ "sfx": [
+  [
+   9.28,
+   "stamp_no"
+  ],
+  [
+   25.86,
+   "stamp_yes"
+  ]
+ ]
+}

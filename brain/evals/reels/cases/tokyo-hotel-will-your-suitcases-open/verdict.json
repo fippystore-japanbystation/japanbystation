@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-hotel-will-your-suitcases-open",
+ "spec": "reel/specs/tokyo-hotel-will-your-suitcases-open.json",
+ "video": "reel/out/tokyo-hotel-will-your-suitcases-open.mp4",
+ "why_in_set": "Reels producer 27 Dec ~08:51 MYT: THREE TOKYO HOTELS Reel 1 (room) from brain/hotels/three-hotels.md (main chat 26 Dec 23:35, Ling 23:34), TOKYOHOTEL, own top-down floor-plan animation to scale; 34.3 s.",
+ "judge": {
+  "J1 visuals match each sentence (Shinjuku towers at 0 s; 11 m2 plan while 11-17 m2 is said, A opens on 'open one suitcase', B's lid hits it, 2nd person waits on the bed; room grows to 28 m2 on the Hilton line, both open, someone walks past)": {"pass": true, "why": "checked on 14 frames of the full render; Tokyo skyline / Akihabara street clips are unlabelled general Tokyo"},
+  "J2 facts from brain/hotels/hilton-tokyo.md + three-hotels.md (APA Kabukicho 11/12/17 m2, Hilton twin ~28 m2, read 25 Dec)": {"pass": true, "why": "no room-type names, no price claims, no 'we stayed', no hotel photos"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people close; animation figures faceless"}
+ }
+}

@@ -40,6 +40,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 | shopkinetic | kinetic-typography shopping-guide Reel ("we did the homework"), 15–25 s, numbers count up, guide phone pages slide in; renderer reel/kinetic.py; keyword SHOPALL | TEST from 22 Dec | ~1 (inside the 2 shopping a day) | Ling 21 Dec 23:28 + 23:31 |
 | vs | (WORDING CHANGED 22 Dec 21:32: tags are SKIP / GO HERE (A, test vs-skip) or OVERHYPED / WORTH IT (D, test vs-overhyped), alternate; and since 23 Dec 08:41 ALSO P "Packed vs worth it" (test vs) — Osaka #1 = 7,577 views / 332 saves / 121 shares at 13 h; rotate P, A, D) vs Reel: 3 pairs, red / green tag per shot (reelkit clip label), one fact with a number per alternative; #1 osaka-packed-vs-worth-it-1 (22 Dec) | TEST from 22 Dec | ~1 (2/day for 3 days per Ling) | Ling 22 Dec 12:22 + 12:27 |
 | wrongway | (23 Dec 19:30: animated ones so far kushikatsu, dotonbori touts, hiroshima tram, soup curry; footage-only monjayaki) "First time at X? WRONG WAY / RIGHT WAY + why" etiquette Reel, real footage, 2 mistakes, 25–35 s (idea from @thejapanlogic, never their art) | APPROVED 23 Dec 17:44/17:49 as a hybrid (B-roll + our own cutaway, stamps with shake + stamp_no / stamp_yes sound): 3 made + 3 posted a day | — | compare with vs after 6 |
+| hotel | THREE TOKYO HOTELS Reels (brain/hotels/three-hotels.md): worry first, hotel last, own animation, no hotel photos, keyword TOKYOHOTEL; #1 room (tokyo-hotel-will-your-suitcases-open, 27 Dec), #2 convenience (tokyo-hotel-8-minutes-with-suitcases) still to make, ≥ 1 day apart | TEST from 27 Dec | 2 total, compare after 48 h | main chat 26 Dec 23:35 (Ling 23:34) |
 | routes | route-card carousels | PAUSED | 0 | 3 reach (carousels only reach followers), 1 Dec |
 
 ## RESULTS (self-review fills this; median at ≥12 h old; views · avg watch % · comments/1k · DMs · saves · shares · n)
@@ -101,6 +102,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 26 Dec 18:00 MYT: commons Nagoya csl snow piled up → pexels 19714341 (nagoya-first-time-skip-these-3-go-here, f vs-skip) · kyoto gifts re-title keeps 12463020
 - 26 Dec 23:55 MYT: pexels 32027895 (hiroshima-miyajima-packed-vs-worth-it, f vs P)
 - 26 Dec 21:10 MYT: pexels 35282105 (okinawa-winter-skip-these-3-go-here, f vs-skip)
+- 27 Dec 09:40 MYT: pexels 18996107 (tokyo-hotel-will-your-suitcases-open, d, Shinjuku towers moving low angle)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
