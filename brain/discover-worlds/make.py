@@ -6,7 +6,7 @@ from PIL import Image
 R='brain/discover-worlds/';O='site/discover/';d=json.load(open('site/discover/data.json'));B=d['books'];D={p['id']:p for p in d['places']};SC=json.load(open(R+'scenes/out.json'))
 cnt=collections.Counter(p['region'] for p in d['places'] if p.get('region') and not p.get('rest') and not p.get('hidden') and p.get('ty') not in('station','stay') and p.get('kind')!='foodgroup')
 # places.json: hours as numbers (17.5 = 17:30); good_from/good_to = when it is good to be there (inside opening hours); best = best start; area = places that share a day
-_W=json.load(open(R+'places.json'));W={c:{i:(v['good_from'],v['good_to'],v['best'],v['minutes'],v['name'])+((v['area'],) if v.get('area') else ()) for i,v in t.items() if i in D and not D[i].get('hidden')} for c,t in _W.items()}
+RL=json.load(open(R+'reels.json'));_W=json.load(open(R+'places.json'));W={c:{i:(v['good_from'],v['good_to'],v['best'],v['minutes'],v['name'])+((v['area'],) if v.get('area') else ()) for i,v in t.items() if i in D and not D[i].get('hidden')} for c,t in _W.items()}
 CITY={
 'osaka':dict(name='Osaka',jp='大阪',at=.62,dusk=17.2,end=19.5,artbg='#93cbe9',crop0=[1290,200,430,300],end1='Morning markets',end2='Neon night',moods=[(0,'The fish markets are already busy.'),(9,'Castle and temples, before the crowds.'),(12,'Boats, museums and long lunch streets.'),(16,'Get up high. The sun is going down.'),(18,'The signs are on. Go down to the canal.'),(21.5,'Lanterns, late noodles and a long hot bath.')],sample=['kuromon','osaka-castle','gozabune','umeda-sky','tombori-cruise','dotonbori','hozenji-yokocho'],line='Markets at sunrise, neon on the canal after dark.'),
 'kyoto':dict(name='Kyoto',jp='京都',at=.42,dusk=16.8,end=19,artbg='#f0dcb0',crop0=[880,200,480,312],end1='Before the crowds',end2='Lantern light',moods=[(0,'The gates are empty at this hour. Go now.'),(9,'Gardens open. Walk slowly.'),(12,'Markets, tea and the quiet temples.'),(16,'Last light on the old streets.'),(18,'Carry the lantern. See who is still out.'),(21.5,'Shrines stay open. The city goes quiet.')],sample=['fushimi-inari','kiyomizu-dera','nishiki-market','nijo-castle','kyoto-tower','gion'],line='Carry the lantern through the old streets.'),
@@ -22,7 +22,8 @@ LB.update(json.load(open(R+'labels.json')) if os.path.exists(R+'labels.json') el
 esc=html.escape
 def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
-    o=dict(i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0]],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
+    _ot=p.get('ot') or {}
+    o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0]],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
     if bk:
@@ -53,7 +54,7 @@ for c in ORD:
     X=CITY[c];S=SC[c];P=[place(i,t,c) for i,t in W[c].items()];ids={p['i'] for p in P};miss=[h[0] for h in S['hot'] if h[0] not in ids];assert not miss,(c,miss)
     bad=[p['i'] for p in P if not p['im'] and 'cr' not in p];
     if bad: print(c,'no photo or drawing:',bad)
-    data=dict(key=c,name=X['name'],w=S['w'],h=S['h'],places=P,hot=[[h[0],h[1],h[7]] for h in S['hot']],**{k:X[k] for k in('at','dusk','end','artbg','crop0','moods','sample')},trip=X.get('trip',0));assert all(i in ids for i in X['sample'])
+    data=dict(key=c,name=X['name'],w=S['w'],h=S['h'],places=P,hot=[[h[0],h[1],h[7]] for h in S['hot']],**{k:X[k] for k in('at','dusk','end','artbg','crop0','moods','sample')},trip=X.get('trip',0),reels={k:dict(t=r['title'],p=[[i,s] for i,s in r['places'].items() if i in ids]) for k,r in RL.get(c,{}).items()});assert all(i in ids for i in X['sample'])
     A=f'../art/{c}-';va=ver(O+f'art/{c}-day.webp');n=X['name'];w1='trip' if X.get('trip') else 'day'
     pg=head(f'{n}: what to do from morning to night · Discover Japan',f'Walk through {n} from morning to night, see what is good at each hour, keep the places you like and get your own {w1} plan.',c+'/',c)+fonts([FONT[c]])+f'''<link rel="stylesheet" href="../w.css?v={ver(O+'w.css')}"><link rel="preload" as="image" href="{A}day.webp?v={va}"></head><body class="{c}">
 <header class="top"><a href="../">‹ All cities</a><span class="tr"><button class="shb" id="shc" type="button" aria-label="Share {n}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7.500 7.500L12 3l4.500 4.500M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button><button class="dayb" id="dayb" type="button">My {w1}</button></span></header>

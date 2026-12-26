@@ -1,0 +1,9 @@
+{
+"_note": "What a DM link opens: /discover/<city>/?see=<place id> opens that place; ?see=<key below> opens the places of one Reel. tip = what the Reel says about that place, one or two short sentences. The places must be in places.json.",
+"fukuoka": {
+ "skip-3": {"title": "Where to go in Fukuoka", "places": {
+  "dazaifu-tenmangu": "See the 1591 main hall, open at the front again since September. The gates open at 6:30.",
+  "fukuoka-tower": "Go up 30 minutes before sunset. One ticket covers daylight, sunset and the city lights.",
+  "fukuoka-yatai": "Start in Tenjin around 6 pm for an easy seat, then see the Nakasu lanterns on the river later."}}
+}
+}
