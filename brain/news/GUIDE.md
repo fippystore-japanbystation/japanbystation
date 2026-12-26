@@ -17,7 +17,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 
 ## Publishing route (Ling, 26 Dec 00:44: go through his computer; he does not use vidIQ)
 - NOT vidIQ: he has not connected it and does not want it. Do not suggest it again.
-- FIRST CHOICE since 26 Dec 01:00 (Ling OK'd it): own n8n workflow 「誰賺誰賠 · Facebook 發文」 (id 8JGyppFmqpLv7O2L, separate from every JBS workflow; source brain/news/n8n/). It reads brain/news/queue.json from GitHub every 5 minutes while his computer is on and hands each post to Facebook with its time, so Facebook publishes it by itself. No browser, no profile switch, no file window.
+- FIRST CHOICE since 26 Dec 01:00 (Ling OK'd it): own n8n workflow 「誰賺誰賠 · Facebook 發文」 (id 8JGyppFmqpLv7O2L, separate from every JBS workflow; source brain/news/n8n/). It reads brain/news/queue.json from GitHub every 5 minutes while his computer is on and hands each post to Facebook with its time, so Facebook publishes it by itself. No browser, no profile switch, no file window. Item type "edit" replaces the text of a scheduled post (same first line), "move" changes its time.
   - n8n ROUTE CONFIRMED for photo posts 26 Dec 01:18 (token ok for 誰賺誰賠, never expires; first post scheduled in Facebook). Video route confirmed 26 Dec 02:05. A queue item with type "move" (message = first line, at = new time) changes the time of a post that is already scheduled.
   - Use the queue for every post. Browser Schedule only if the queue fails.
   - If n8n does not answer, wait some minutes and look again (it froze 01:12-01:18 on 26 Dec, all workflows, then came back by itself).
@@ -54,13 +54,15 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 - Make it the day before so it is ready for 10:00. Push the mp4 to the separate branch news-media (never to studio or main).
 - Upload: see "Publishing route". In the browser route Facebook blocks loading the mp4 from a web address (do not work around it), so there Ling has to choose the file himself.
 
-## Post layout (900–1,000 characters)
+## Post layout (1,100–1,400 characters since 26 Dec)
 - Line 1: what happened (hook). Line 2: `#我直接講結論：` + our verdict. No blank line between them.
 - Divider `= = = = = = = = = = = =` with a blank line before and after, between every section.
 - Story section; then 【小標題】 sections explaining why; then 【我的看法：…】; then 誰賺 / 誰賠, "我們會繼續追", one easy question.
 - Short sentences grouped in 2–3 lines, blank line between groups.
 - Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
 - NO source line. Write the place's own time (美國時間 / 當地時間).
+- NEIGHBOUR ONCE (Ling, 26 Dec 10:17): he appears in ONE place per post, one short scene, never again later and never in the ending.
+- 我的看法 LONGER (Ling, 26 Dec 10:17): 300–450 characters, the deepest part of the post. Say the stance, the reason, the best argument of the other side and why it does or does not convince, what it means for ordinary people, and what we would do or watch next. No new facts there without a source.
 - 我鄰居 (Ling, 25 Dec 21:33; replaces earlier versions): a nameless third person, NOT a 100% comic character. Not needed in every post. Two modes:
   - Light story: he half-understands, repeats hearsay or has an odd idea; up to 2 short funny moments, new jokes every time. A wrong claim is followed by the facts.
   - Serious story (some people hurt or killed, but not a disaster or mass-casualty event): he may appear once, indirectly, to discuss: a plain, sensible question from an outsider that a reader would also ask, which the post then answers with facts. No joke, no hearsay, no silly remark.

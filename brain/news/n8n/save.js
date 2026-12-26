@@ -6,7 +6,7 @@ const old = S.items[it.id] || { tries: 0 };
 const tries = (old.tries || 0) + 1;
 const when = new Date().toISOString();
 if (b && b.id) S.items[it.id] = { state: it.later ? 'scheduled' : 'published', post: b.post_id || b.id, at: it.at, when, tries };
-else if (b && b.success === true) S.items[it.id] = { state: 'moved', at: it.at, when, tries };
+else if (b && b.success === true) S.items[it.id] = { state: it.edit ? 'edited' : 'moved', at: it.at, when, tries };
 else if (b && b.error && b.error.code) S.items[it.id] = { state: 'error', error: String(b.error.error_user_msg || b.error.message).slice(0, 300), code: b.error.code, at: it.at, when, tries };
 else S.items[it.id] = { state: 'unknown', error: 'no clear answer; check Facebook before trying again', at: it.at, when, tries };
 const keys = Object.keys(S.items); if (keys.length > 200) for (const k of keys.slice(0, keys.length - 200)) delete S.items[k];

@@ -15,10 +15,10 @@ S.token = { ok: true, at: new Date().toISOString(), page: p.name };
 const line = t => String(t || '').split('\n')[0].trim();
 const seen = [...((p.scheduled_posts || {}).data || []), ...((p.posts || {}).data || [])];
 const twin = seen.find(x => line(x.message) === line(it.message));
-if (it.type === 'move') {
+if (it.type === 'move' || it.type === 'edit') {
   const s = ((p.scheduled_posts || {}).data || []).find(x => line(x.message) === line(it.message));
   if (!s) { S.items[it.id] = { state: 'error', error: 'no scheduled post with this first line', at: it.at, tries: 3 }; return []; }
-  return [{ json: { id: it.id, at: it.at, later: true, url: 'https://graph.facebook.com/v25.0/' + s.id, body: 'scheduled_publish_time=' + it.unix } }];
+  return [{ json: { id: it.id, at: it.at, later: true, url: 'https://graph.facebook.com/v25.0/' + s.id, edit: it.type === 'edit', body: it.type === 'edit' ? 'message=' + encodeURIComponent(it.message) : 'scheduled_publish_time=' + it.unix } }];
 }
 if (twin) { S.items[it.id] = { state: 'already on Facebook', post: twin.id, at: it.at, tries: 0 }; return []; }
 const f = it.type === 'photo' ? { url: it.media, caption: it.message } : { file_url: it.media, description: it.message };
