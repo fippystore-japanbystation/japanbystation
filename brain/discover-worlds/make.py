@@ -169,7 +169,7 @@ for k,v in MP.items():
     elif D[i].get('region') in CITY and os.path.exists(O+f'pl/{i}.json') and json.load(open(O+f'pl/{i}.json')).get('sum'): DK[k]=f'{D[i]["region"]}/{i}/';solo.add(i)
 solo|={u.split('/')[1] for u in list(DG.values())+list(DK.values()) if u.count('/')==2 and u not in PG and u.split('/')[1] in D}
 for i in sorted(solo): p_=T(i,D[i]['region'])[4];reel(D[i]['region'],i,dict(title=p_,desc=(D[i].get('hook') or p_),places={i:{}}))
-for u in list(DG.values())+list(DK.values()): assert ('?see=' in u and u.split('=')[1] in IN) or u in PG,u
+for u in list(DG.values())+list(DK.values()): assert not u or ('?see=' in u and u.split('=')[1] in IN) or u in PG,u
 json.dump({'guides':DG,'keywords':DK},open(R+'dm_out.json','w'),indent=0,sort_keys=True);print('pages',len(PG),'single',len(solo),'| DM: guides',len(DG),'keywords',len(DK))
 # door pictures: x, y, w, h in scene units
 DR={'osaka':(1300,60,470,570,'night','#160f36','#3b1650'),'kyoto':(880,110,480,530,'day','#cfd6c0','#f6e2b4'),'tokyo':(620,30,520,610,'night','#1b0d5a','#c2307f'),'hokkaido':(660,150,480,490,'day','#b7d6ea','#f6fafc'),'fukuoka':(800,60,470,570,'night','#1a1626','#1a1626'),'okinawa':(560,150,500,610,'day','#4cc3ec','#b9f0f0')}

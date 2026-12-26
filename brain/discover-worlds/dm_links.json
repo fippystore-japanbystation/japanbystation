@@ -1,7 +1,42 @@
 {
-"_note": "Which Discover page a DM keyword opens (Ling 26 Dec 11:42: old Reels too). keywords: one keyword -> path. guides: every keyword of that guide -> path. build.py uses these first, then dm_discover_map.json (ready places -> /discover/<city>/?see=<id>, or /discover/<city>/<id>/ when the place is not in the walk). Only where the page answers the Reel: transport, luggage, eSIM, hotels, food halls and dated events keep the guide.",
-"keywords": {"FUKUOKAFIRST": "fukuoka/where-to-go/", "OTARU": "hokkaido/otaru-day/"},
-"guides": {
- "nifrel-two-hours": "osaka/?see=nifrel", "okinawa-food-beyond-taco-rice": "okinawa/?see=okinawa-soba", "umikaji-terrace-from-naha-airport": "okinawa/?see=umikaji-terrace", "makishi-public-market-mochiage-how-it-works": "okinawa/?see=makishi-market", "churaumi-aquarium-from-naha-without-a-car": "okinawa/?see=churaumi-aquarium", "fukuoka-yatai-how-they-work": "fukuoka/?see=fukuoka-yatai", "shuri-castle-2026-seiden-reopened": "okinawa/?see=shuri-castle", "yoichi-whisky-distillery-from-otaru": "hokkaido/nikka-yoichi/"
-}
+ "_note": "Which Discover page a DM keyword opens (Ling 26 Dec 11:42: old Reels too). keywords: one keyword -> path. guides: every keyword of that guide -> path. build.py uses these first, then dm_discover_map.json (ready places -> /discover/<city>/?see=<id>, or /discover/<city>/<id>/ when the place is not in the walk). Only where the page answers the Reel: transport, luggage, eSIM, hotels, food halls and dated events keep the guide. An empty path = this keyword keeps the guide.",
+ "keywords": {
+  "FUKUOKAFIRST": "fukuoka/where-to-go/",
+  "OTARU": "hokkaido/otaru-day/",
+  "TSUKIJI": "tokyo/?see=tsukiji",
+  "AMEYOKO": "tokyo/?see=ameyoko",
+  "TOGOSHI": "tokyo/?see=togoshi-ginza",
+  "SKYTREE": "tokyo/?see=skytree",
+  "TOKYOTOWER": "tokyo/?see=tokyo-tower",
+  "PLANETS": "tokyo/?see=teamlab-planets",
+  "BORDERLESS": "tokyo/?see=teamlab-borderless",
+  "KAWAGOE": "tokyo/kawagoe/",
+  "ODAIBA": "",
+  "UJI": "kyoto/uji/",
+  "FUSHIMI": "kyoto/fushimi/",
+  "OHARA": "kyoto/?see=sanzen-in",
+  "KURAMA": "kyoto/?see=kurama-kibune",
+  "OKOCHI": "kyoto/?see=okochi-sanso",
+  "BYODOIN": "kyoto/?see=byodoin",
+  "GEKKEIKAN": "kyoto/?see=gekkeikan",
+  "GINKAKU": "kyoto/?see=ginkakuji",
+  "GINKAKUJI": "kyoto/?see=ginkakuji",
+  "NINGLE": "hokkaido/?see=ningle-terrace",
+  "OKURAYAMA": "hokkaido/?see=okurayama",
+  "SKIJUMP": "hokkaido/?see=okurayama",
+  "HORSESLEIGH": "",
+  "NAKAJIMAPARK": "",
+  "WHALE": "okinawa/?see=zamami-whale-watching",
+  "YANAGAWA": "fukuoka/?see=yanagawa-boat"
+ },
+ "guides": {
+  "nifrel-two-hours": "osaka/?see=nifrel",
+  "okinawa-food-beyond-taco-rice": "okinawa/?see=okinawa-soba",
+  "umikaji-terrace-from-naha-airport": "okinawa/?see=umikaji-terrace",
+  "makishi-public-market-mochiage-how-it-works": "okinawa/?see=makishi-market",
+  "churaumi-aquarium-from-naha-without-a-car": "okinawa/?see=churaumi-aquarium",
+  "fukuoka-yatai-how-they-work": "fukuoka/?see=fukuoka-yatai",
+  "shuri-castle-2026-seiden-reopened": "okinawa/?see=shuri-castle",
+  "yoichi-whisky-distillery-from-otaru": "hokkaido/nikka-yoichi/"
+ }
 }
