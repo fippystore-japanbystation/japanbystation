@@ -1,0 +1,250 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "nagoya-first-time-skip-these-3-go-here",
+ "format": "vs",
+ "test": "vs-skip",
+ "viral": false,
+ "keyword": "NAGOYAFIRST",
+ "guide": "nagoya-first-trip-how-many-days-how-to-get-there",
+ "music": "m_tokyostroll.mp3",
+ "series": "Nagoya first trip",
+ "angle": "city-edition",
+ "ending_kind": "city",
+ "opening_type": "f-skip-go-here",
+ "source": "nightly review 26 Dec proposal 1 (crowd-contrast editions for new Discover cities: Nagoya first)",
+ "hook_type": "SKIP / GO HERE (wording A), FIRST Nagoya Reel of any kind. 3 pairs from our Nagoya guides: closed castle keep -> Honmaru Palace; paying for breakfast -> morning service; suspended Toyota plant tour -> Toyota Commemorative Museum.",
+ "opening_clip": "commons: Nagoya csl snow piled up.jpg (castle keep above snow, push-in) -> pexels:19714341 Nagoya intersection by day (moving, cut at ~1.2 s)",
+ "emph": [
+  "16:00",
+  "¥1,000",
+  "11",
+  "1933",
+  "¥500",
+  "2021"
+ ],
+ "pronounce": [
+  "Nagoya",
+  "Honmaru",
+  "Komeda",
+  "Matsuba",
+  "Toyota"
+ ],
+ "promise": "vs Reel (SKIP / GO HERE), first Nagoya edition. Facts from our guides: nagoya-castle-and-osu-half-day + nagoya-first-trip (castle official site read 25 Dec 2026: keep closed inside for age/earthquake resistance, Hommaru Palace open, ¥1,000, 9:00-16:30, palace last entry 16:00, ~10 min walk from the gates, closed 29 Dec-1 Jan); nagoya-odd-foods (1 Dec: morning service = drink comes with toast + egg; Komeda's until 11:00; Kissa Matsuba since 1933, ¥500 blend with half toast, bean paste, boiled egg until 12:00, closed Wed); toyota-museum guide (25 Dec: plant tours suspended since 12 July 2021 'until further notice'; Commemorative Museum ¥1,000, staff run machines, 3 min from Sako Station, closed Mondays and over New Year from 26 Dec). DM NAGOYAFIRST = first-trip guide: how many days, Shinkansen times/fares, airport train, passes, New Year closures = more than the Reel.",
+ "hook": {
+  "tag": "NAGOYA",
+  "lines": [
+   "First time in Nagoya?",
+   "Skip these 3, go here"
+  ],
+  "short": "Nagoya:|skip these 3"
+ },
+ "cover": {
+  "title": "First time in Nagoya?|[Skip these 3, go here]",
+  "category": "NAGOYA FIRST TRIP",
+  "color": "sky",
+  "clip": "ng_castle_snow.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ng_castle_snow.jpg",
+     0
+    ],
+    [
+     "ng_19714341.mp4",
+     0.3
+    ]
+   ],
+   "clauses": [
+    [
+     "First time in Nagoya? Skip these three. Go here.",
+     "First time in Nagoya? Skip these 3. Go here."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ng_keep.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Castle keep: closed inside"
+     }
+    ],
+    [
+     "ng_palace_out.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Honmaru Palace"
+     }
+    ],
+    [
+     "ng_screen.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: climbing Nagoya Castle's keep. It's closed inside.",
+     "One: climbing the castle keep? Closed inside."
+    ],
+    [
+     "Go for the Honmaru Palace, the lord's palace, rebuilt on its site.",
+     "Go for the Honmaru Palace, rebuilt on its site."
+    ],
+    [
+     "One thousand yen. Last entry is four p.m., so do it first.",
+     "¥1,000. Last entry 4 pm: do it first."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Honmaru Palace",
+    "small": "¥1,000 · last entry 16:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ng_station.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Paying for breakfast"
+     }
+    ],
+    [
+     "ng_komeda.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Coffee with free toast"
+     }
+    ],
+    [
+     "ng_ogura.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: paying for breakfast.",
+     "Two: paying for breakfast?"
+    ],
+    [
+     "Order a coffee at Komeda's before eleven. Toast and an egg come free.",
+     "Coffee at Komeda's before 11: toast + egg free."
+    ],
+    [
+     "Or Kissa Matsuba, since nineteen thirty-three: five hundred yen, with red bean toast.",
+     "Kissa Matsuba, since 1933: ¥500, red bean toast."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Morning service",
+    "small": "Order coffee, toast + egg free"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ng_19714340.mp4",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Toyota plant tour"
+     }
+    ],
+    [
+     "ng_toyota_pav.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Toyota museum in Nagoya"
+     }
+    ],
+    [
+     "ng_loom.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: the Toyota factory tour. Suspended since twenty twenty-one.",
+     "Three: Toyota factory tour? Suspended since 2021."
+    ],
+    [
+     "Go to the Toyota museum in Nagoya. One thousand yen.",
+     "Go to the Toyota museum in Nagoya. ¥1,000."
+    ],
+    [
+     "Staff run real looms in front of you. Send this to whoever you're going with.",
+     "Staff run real looms. Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Toyota museum, Nagoya",
+    "small": "¥1,000 · 3 min from Sako Station"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ng_station_night.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Nagoya guide.",
+     "Comment DM for our full Nagoya guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "First time in Nagoya? Skip these 3, go here 🏯☕\nNagoya first trip\n\n1️⃣ Climbing the castle keep → the Honmaru Palace\nNagoya Castle's keep is closed inside (age and earthquake safety). The ¥1,000 ticket gets you the grounds, the corner turrets and the rebuilt Honmaru Palace, the lord's palace on its original site. Open 9:00–16:30, last entry to the palace 16:00 and it's about 10 minutes' walk from the gates, so go there first. Closed 29 December–1 January.\n\n2️⃣ Paying for breakfast → morning service\nIn Nagoya's cafés a morning drink comes with breakfast. At Komeda's, order a coffee before 11:00 and toast plus an egg come with it. Kissa Matsuba (since 1933): the ¥500 blend comes with half a toast, red bean paste and a boiled egg until 12:00, closed Wednesdays.\n\n3️⃣ The Toyota plant tour → the Toyota museum in Nagoya\nToyota's plant tours have been suspended since July 2021. The Toyota Commemorative Museum of Industry and Technology is in Nagoya itself, 3 minutes' walk from Sako Station: ¥1,000, and staff run the looms and machines in front of you. Closed Mondays and over New Year.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Nagoya guide: how many days, the Shinkansen from Tokyo or Osaka, the airport train and which day pass.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 名古屋太郎 (CC BY-SA 3.0), Tomio344456 (CC BY-SA 4.0), Hyppolyte de Saint-Rambert (CC BY 4.0), Gryffindor (public domain), FZHS (CC0), 円周率３パーセント (CC BY-SA 4.0), Naotake Murayama (CC BY 2.0), Morio (CC BY-SA 3.0), Joyofmuseums (CC BY-SA 4.0), Christophe95 (CC BY-SA 4.0).\n\n#Nagoya #NagoyaCastle #Aichi #JapanTravel #JapanWinter",
+ "clip_sources": {
+  "ng_castle_snow.jpg": "Commons: Nagoya csl snow piled up.jpg, 名古屋太郎, CC BY-SA 3.0",
+  "ng_19714341.mp4": "Pexels video 19714341 (pedestrians crossing a busy intersection in Nagoya)",
+  "ng_keep.jpg": "Commons: Main Tower Keep & Southwest Corner Watchtower in Meijo Park, Hommaru Naka Ward Nagoya 2021.jpg, Tomio344456, CC BY-SA 4.0",
+  "ng_palace_out.jpg": "Commons: Nagoya-jō (Nagoya Naka-ku)Honmaru palace hdsr S5 09.jpg, Hyppolyte de Saint-Rambert, CC BY 4.0",
+  "ng_screen.jpg": "Commons: Nagoya Castle Honmaru Goten (61).JPG, Gryffindor, public domain",
+  "ng_station.jpg": "Commons: Nagoya Station JR Central Towers and JR Gate Tower.jpg, FZHS, CC0",
+  "ng_komeda.jpg": "Commons: Komeda's Morning Set 20200805.jpg, 円周率３パーセント, CC BY-SA 4.0",
+  "ng_ogura.jpg": "Commons: Ogura Toast (Toast with Sweet Red Bean Paste) (6639292463).jpg, Naotake Murayama, CC BY 2.0",
+  "ng_19714340.mp4": "Pexels video 19714340 (busy street in Nagoya)",
+  "ng_toyota_pav.jpg": "Commons: Toyota Commemorative Museum of Industry and Technology - Textile Machinery Pavilion.jpg, Morio, CC BY-SA 3.0",
+  "ng_loom.jpg": "Commons: Toyoda Automatic Loom - Joy of Museums - Toyota Commemorative Museum of Industry and Technology.jpg, Joyofmuseums, CC BY-SA 4.0",
+  "ng_station_night.jpg": "Commons: JR Gate Tower and JR Central Towers at night.jpg, Christophe95, CC BY-SA 4.0"
+ }
+}

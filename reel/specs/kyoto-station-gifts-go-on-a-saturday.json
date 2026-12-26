@@ -37,13 +37,13 @@
  "hook": {
   "tag": "KYOTO STATION",
   "lines": [
-   "Kyoto Station gifts?",
-   "Go on a Saturday"
+   "Gifts at Kyoto Station?",
+   "Try the food hall"
   ],
-  "short": "Kyoto Station gifts?|Go on a Saturday"
+  "short": "Kyoto Station gifts?|Try the food hall"
  },
  "cover": {
-  "title": "Kyoto Station gifts?|[Go on a Saturday]",
+  "title": "Gifts at Kyoto Station?|[Try the food hall downstairs]",
   "category": "KYOTO SHOPPING",
   "color": "pink",
   "clip": "ky_esc.mp4",
@@ -62,8 +62,8 @@
    ],
    "clauses": [
     [
-     "Kyoto Station gifts? Go on a Saturday.",
-     "Kyoto Station gifts? Go on a Saturday."
+     "Gifts at Kyoto Station? Try the food hall.",
+     "Gifts at Kyoto Station? Try the food hall."
     ]
    ]
   },
@@ -167,5 +167,6 @@
    ]
   }
  ],
- "caption": "Kyoto Station gifts? Go on a Saturday 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel"
+ "caption": "Gifts at Kyoto Station? Try the food hall downstairs 🍡🎁\nKyoto shopping\n\n1️⃣ The food hall is inside the station\nJR Kyoto Isetan's food floors (B1 and B2) are inside Kyoto Station, open 10:00–20:00. On B1, famous Kyoto sweet shops only come in on set days: on Saturdays from 11:00, rice cakes wrapped in red bean paste, 3 for ¥721 (December list; set days can change, so check the store's monthly list).\n\n2️⃣ For the flight home, pick what keeps\nFresh rice cakes last a day or two. A sweet bean jelly (yokan) sold only in Kyoto keeps about a year: 3 bars ¥1,274. Spending ¥5,000 or more before tax in one store on one day? Ask for tax-free on what you take home.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips and photos: Pexels.\n\n#Kyoto #KyotoStation #JapanShopping #JapaneseSweets #JapanTravel",
+ "retitle_note": "26 Dec ~18:10 MYT: re-titled per nightly review 26 Dec proposal 4a / main chat 26 Dec 09:00 (dated-day title 'Go on a Saturday' -> 'Try the food hall'; Saturday stays inside point 1). Only the hook was re-rendered (new kit render of the hook with Pexels 12463020 escalator + 8963587 mochi, spliced at 2.8 s onto the queued video from 2.6 s); slug, keyword, ending unchanged."
 }

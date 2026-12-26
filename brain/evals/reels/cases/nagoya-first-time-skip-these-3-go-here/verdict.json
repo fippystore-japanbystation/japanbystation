@@ -1,0 +1,11 @@
+{
+ "slug": "nagoya-first-time-skip-these-3-go-here",
+ "spec": "reel/specs/nagoya-first-time-skip-these-3-go-here.json",
+ "video": "reel/out/nagoya-first-time-skip-these-3-go-here.mp4",
+ "why_in_set": "v3 run 26 Dec ~18:00 MYT: first Nagoya Reel (nightly review 26 Dec proposal 1), vs SKIP/GO HERE: castle keep closed -> Honmaru Palace, paying for breakfast -> morning service, Toyota plant tour suspended -> Toyota museum",
+ "judge": {
+  "J1 visuals match each sentence (Nagoya Castle in snow, Nagoya street clips, keep + turret, Honmaru Palace roof, palace screen, Komeda morning set, ogura toast, Toyota museum textile pavilion + automatic loom, Nagoya Station at night)": {"pass": true, "why": "all Nagoya: Commons photos of the real places; the two Pexels clips are Nagoya streets (Pexels describes them as Nagoya), the 'Toyota plant tour' SKIP tag sits on a Nagoya street clip, not labelled as a factory"},
+  "J2 facts from our guides (castle + Toyota checked on official pages 25 Dec 2026, morning service 1 Dec 2026)": {"pass": true, "why": "keep closed inside, palace ¥1,000, last entry 16:00; Komeda morning until 11:00; Kissa Matsuba 1933, ¥500; plant tours suspended since July 2021; museum ¥1,000, live machine demos"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street clips from a raised walkway, people small; the palace photo with a seated man was dropped"}
+ }
+}
