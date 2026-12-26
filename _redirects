@@ -1,3 +1,4 @@
+/discover/links-try/* /links 301
 /discover/v3/* /discover/:splat 301
 /discover/v2/* /discover/ 301
 /shopping-guide/things-cheaper-in-japan/ /shopping-guide/branded-luxury/ 301
