@@ -37,17 +37,18 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 27 Dec 10:00 | paper cut-out | | | | | | | |
 | 27 Dec 14:15 | paper cut-out | | | | | | | |
 | 27 Dec 18:00 | paper cut-out | | | | | | | |
-| 27 Dec 20:30 | paper cut-out | | | | | | | |
+| 27 Dec 20:30 | cinematic 2D animation | | | | | | | |
 | 28 Dec 10:00 | paper cut-out | | | | | | | |
 | 28 Dec 14:15 | paper cut-out | | | | | | | |
-| 28 Dec 18:00 | paper cut-out | | | | | | | |
+| 28 Dec 18:00 | cinematic 2D animation | | | | | | | |
 | 28 Dec 20:30 | paper cut-out | | | | | | | |
-| 29 Dec 10:00 | paper cut-out | | | | | | | |
+| 29 Dec 10:00 | cinematic 2D animation | | | | | | | |
 | 29 Dec 14:15 | paper cut-out | | | | | | | |
 | 29 Dec 18:00 | paper cut-out | | | | | | | |
 | 29 Dec 20:30 | paper cut-out | | | | | | | |
 | 30 Dec 10:00 | paper cut-out | | | | | | | |
-| 30 Dec 14:15 | paper cut-out | | | | | | | |
+| 30 Dec 14:15 | cinematic 2D animation | | | | | | | |
 | 30 Dec 18:00 | paper cut-out | | | | | | | |
 | 30 Dec 20:30 | paper cut-out | | | | | | | |
 Rule change Ling 26 Dec 17:19: 4 Reels a day, all textured paper cut-out for 4 days, no more full 3D.
+Reels 27 Dec (being made 26 Dec evening): 10:00 fired for AI, called back (Ford 350, Forrester 55%); 14:15 AI experts quit (TechCrunch 'pace-quitting'); 18:00 five minutes with AI changes minds (PNAS Nexus); 20:30 sleep habits and brain ageing (Alzheimer's & Dementia, 23,000 people). Do not use these for texts on 27 Dec.
