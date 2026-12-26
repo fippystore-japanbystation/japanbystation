@@ -86,5 +86,5 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 2. Open https://www.facebook.com/post/create. Paste the text into the contenteditable with a ClipboardEvent('paste') + DataTransfer text/plain. Load the raw image with crossOrigin='anonymous' → canvas → toBlob → File → input[type=file] + change event. Confirm the text is identical and the image shows.
 3. "More post options" (narrow window) or "Schedule" → Schedule for later → click a suggested time to fill the date → set the right date → triple-click Time, type HH:MM, pick it from the list → Done → "Schedule Post" (real mouse clicks). Expect "Your post is scheduled."
 4. Check Planner in Creator Dashboard first and last so nothing is scheduled twice.
-5. At the end switch back: avatar → `[aria-label="Switch to Japan by Station"]`, verify, close the tab.
+5. At the end switch back: avatar → `[aria-label="Switch to Japan by Station"]`, verify, close the tab. If Japan by Station is not in the short list, open "See all profiles" and click it there.
 Never type passwords, never boost or pay, never accept terms. If signed out or the computer is off, stop and tell Ling plainly.
