@@ -34,6 +34,20 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 ## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
 - News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
 - MIX (Ling, 26 Dec 08:35): economy and AI news come first, then trade and e-commerce. Guide for the 6 posts of a day, a direction and not a fixed quota: about 2 economy / companies / prices, 1-2 AI (new models, chips, jobs, lawsuits, regulation, scams, who earns from it), 1 trade or e-commerce (tariffs, shipping, Shopee, Temu, TikTok Shop, Amazon, Alibaba, sellers and buyers), 1-2 world news (politics, war, society). Big news still wins. AI posts in plain words: what changes for ordinary people, their job and their wallet. Never affiliate or sales talk.
+- TEN CONTENT TYPES, ON TRIAL from 27 Dec (Ling, 26 Dec 10:58: more variants, vivid and about us; ideas 1-10 are Claude's, he may drop some). Write the type in the log (e.g. "T2") so results can be compared after a week.
+  T1 大人物說了什麼 (Musk, Gates, Huang, Altman... what they said, what they said before, do we believe it)
+  T2 研究說 (a new study about people like us: money, sleep, work, children, phones)
+  T3 AI 新突破 (what it can do now that it could not last month, told so a parent understands)
+  T4 AI 出糗 / AI 怪事 (funny or strange AI behaviour)
+  T5 你的飯碗 (jobs, pay, layoffs, rehiring)
+  T6 小心被騙 (new scams: how it works, how to spot it; never blame the victim)
+  T7 網購和賣家 (Shopee, TikTok Shop, Temu, Amazon: fees, rules, who pays)
+  T8 這個東西多少錢 (one object or price, and why: robot, coffee, eggs, chips)
+  T9 後來怎麼樣了 (a famous story or promise from 1-5 years ago: what happened)
+  T10 兩邊對打 (two countries / companies / people, one question, readers choose A or B)
+  Daily mix of the 5 texts: 2 world / economy / trade news, 1 of T1 or T3, 1 of T2 or T5, 1 from the rest. Do not use the same type twice a day. A really big story may replace any slot.
+  Studies: say who did it, how many people, and whether it only shows a link; "有關" is not "造成". Never turn one small study into a fact about everyone. Skip suicide, self-harm and medical advice.
+  Layout may differ by type (T4, T8, T10 can be shorter, about 700-900 characters); still one neighbour at most, one stance, one easy question.
 - WHAT TO PICK (Ling, 26 Dec 09:03): the big picture and well-known events that ordinary people are interested in. First look at: urgent AI news; what Elon Musk or other big names (Altman, Jensen Huang, Trump, Xi, Buffett, central bank heads...) just said; then trade and e-commerce. Test: would someone who does not follow business know the name or care about it? Niche company or finance stories only when nothing bigger is open. Each run: search "Elon Musk says" + date, "AI news" + date, and trade / e-commerce + date before choosing. Quote people exactly, give the date, and check what they said before on the same subject.
 - Be specific, not general: name the people, countries, parties, places, dates and numbers, and who did or said what.
 - Truly international, not just America (Ling, 25 Dec 21:34): the 6 posts of a day cover at least 4 different countries or regions (Europe, Middle East, East Asia, South-East Asia, South Asia, Africa, Latin America, Oceania...). Normally at most 2 are mainly about the US; more only on a day when the US really is the big news. Search non-US outlets too (BBC, Al Jazeera, DW, France 24, Nikkei Asia, CNA, SCMP...).
