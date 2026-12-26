@@ -1,31 +1,238 @@
 {
-"_note": "Multi-place pages made from the places themselves (same block as the pop-up). intro = two simple sentences. The keywords of 'guide' open this page. Hand-written pages with Skip / Go here live in reels.json.",
-"tokyo": {
- "local-markets": {"title": "Tokyo markets: which one to pick", "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi", "intro": "Each of these feels different: one is for a seafood breakfast, one is loud and open every day, and two are streets where locals do their shopping. Pick the one that fits your day.", "places": ["tsukiji","ameyoko","togoshi-ginza","sunamachi-ginza"]},
- "teamlab": {"title": "teamLab in Tokyo: Planets or Borderless?", "guide": "teamlab-planets-or-borderless", "intro": "There are two teamLab museums in Tokyo, and one is enough for most trips. In Planets you walk barefoot through water. In Borderless you keep your shoes on and get lost.", "places": ["teamlab-planets","teamlab-borderless"]},
- "towers": {"title": "Tokyo Skytree or Tokyo Tower?", "guide": "tokyo-skytree-or-tokyo-tower", "intro": "Skytree is much higher, so the city looks like a map. Tokyo Tower is lower, so the lights feel closer. You only need one of them.", "places": ["skytree","tokyo-tower"]},
- "with-kids": {"title": "Tokyo with kids on a cold or rainy day", "guide": "tokyo-with-kids-winter-indoor-days", "intro": "Three easy ones to start with. Two are next to each other in Ueno Park, and the aquarium stays open into the evening.", "places": ["kahaku","ueno-zoo","sumida-aquarium"]},
- "half-day-trips": {"title": "Half a day free in Tokyo? Go here", "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba", "intro": "You don't need a whole day to get out of the city. These two are close enough to be back for dinner.", "places": ["kamakura","kawagoe"]},
- "yokohama": {"title": "An afternoon and dinner in Yokohama", "guide": "yokohama-chinatown-dinner-from-tokyo", "intro": "Yokohama is a short train ride from Tokyo. See the harbour first, then have dinner in Chinatown.", "places": ["yokohama-osanbashi","cupnoodles-yokohama","yokohama-chinatown"]}
-},
-"kyoto": {
- "arashiyama": {"title": "Arashiyama without the crowds", "guide": "arashiyama-without-the-crowds", "intro": "Come early and walk in this order, so you're always a step ahead of the crowd. You also never walk back the way you came.", "places": ["arashiyama-bamboo","tenryuji","okochi-sanso","jojakkoji"]},
- "philosophers-path": {"title": "Ginkaku-ji and the Philosopher's Path", "guide": "ginkakuji-philosophers-path-winter", "intro": "Do this one on foot. Start at Nanzen-ji in the morning, follow the canal north, and finish at the Silver Pavilion.", "places": ["nanzenji","philosophers-path","honen-in","ginkakuji"]},
- "half-day-trips": {"title": "Half a day free in Kyoto? Go here", "guide": "kyoto-half-day-uji-fushimi-ohara-kurama", "intro": "Four places just outside the busy centre. Uji is for tea, Fushimi for sake, and Ohara and Kurama are for quiet and trees.", "places": ["byodoin","gekkeikan","sanzen-in","kurama-kibune"]},
- "fushimi": {"title": "Fushimi Inari, then the sake town", "guide": "fushimi-inari-and-sake-district-which-order", "intro": "Do the orange gates first thing in the morning and the sake after lunch. They're a few stops apart on the same train line.", "places": ["fushimi-inari","gekkeikan"]},
- "uji": {"title": "Half a day in Uji", "guide": "uji-noon-start-byodoin-or-matcha-first", "intro": "Uji is Kyoto's tea town. See the Phoenix Hall first, cross the river to the old shrine, then sit down for tea.", "places": ["byodoin","ujigami-shrine","uji-gyokuro"]}
-},
-"hokkaido": {
- "otaru-day": {"title": "A day in Otaru", "guide": "otaru-from-sapporo-half-day-or-overnight", "intro": "Otaru is an easy train ride from Sapporo. Have seafood at the market, walk the old shopping street, and be at the canal when the lamps come on.", "places": ["sankaku-market","sakaimachi","otaru-canal","canal-cruise"]},
- "furano-winter": {"title": "Furano in winter", "guide": "furano-in-winter-from-sapporo", "intro": "Lunch and cheese first, wine if you like it, then the cabins in the forest when it gets dark.", "places": ["furano-cheese","furano-winery","ningle-terrace"]},
- "furano-summer": {"title": "Lavender in Furano and the Blue Pond", "guide": "furano-lavender-biei-blue-pond-from-sapporo", "intro": "In summer people come here for the flower fields. These are the ones to see, and the Blue Pond is close enough for the same day.", "places": ["farm-tomita","hinode-park","blue-pond"]},
- "snow-fun": {"title": "Snow fun in Sapporo without skiing", "guide": "sapporo-snow-fun-without-skiing", "intro": "You don't have to ski to play in the snow. All three of these are in or near the city.", "places": ["dome-snow","takino","snowmobile-land"]},
- "winter-half-day": {"title": "Half a winter day in Sapporo", "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing", "intro": "Half a day is enough for any of these. Stand at the top of the Olympic ski jump, or go somewhere quiet in the snow.", "places": ["okurayama","historical-village","moerenuma"]}
-},
-"fukuoka": {
- "half-day-trips": {"title": "Half a day free in Fukuoka? Go here", "guide": "fukuoka-half-day-dazaifu-yanagawa-itoshima", "intro": "A shrine, a slow boat with a heated table, or oysters you grill yourself. All three are an easy trip from the city.", "places": ["dazaifu-tenmangu","yanagawa-boat","itoshima-oyster-huts"]}
-},
-"okinawa": {
- "winter": {"title": "Okinawa in winter: what to do", "guide": "naha-okinawa-in-winter", "intro": "It's too cool to swim, but it's a good time to come. Whales are close to the islands, the castle is open again, and the aquarium is good in any weather.", "places": ["shuri-castle","zamami-whale-watching","churaumi-aquarium"]}
-}
+ "_note": "Multi-place pages made from the places themselves (same block as the pop-up). intro = two simple sentences. The keywords of 'guide' open this page. Hand-written pages with Skip / Go here live in reels.json.",
+ "tokyo": {
+  "local-markets": {
+   "title": "Tokyo markets: which one to pick",
+   "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+   "intro": "Each of these feels different: one is for a seafood breakfast, one is loud and open every day, and two are streets where locals do their shopping. Pick the one that fits your day.",
+   "places": [
+    "tsukiji",
+    "ameyoko",
+    "togoshi-ginza",
+    "sunamachi-ginza"
+   ]
+  },
+  "teamlab": {
+   "title": "teamLab in Tokyo: Planets or Borderless?",
+   "guide": "teamlab-planets-or-borderless",
+   "intro": "There are two teamLab museums in Tokyo, and one is enough for most trips. In Planets you walk barefoot through water. In Borderless you keep your shoes on and get lost.",
+   "places": [
+    "teamlab-planets",
+    "teamlab-borderless"
+   ]
+  },
+  "towers": {
+   "title": "Tokyo Skytree or Tokyo Tower?",
+   "guide": "tokyo-skytree-or-tokyo-tower",
+   "intro": "Skytree is much higher, so the city looks like a map. Tokyo Tower is lower, so the lights feel closer. You only need one of them.",
+   "places": [
+    "skytree",
+    "tokyo-tower"
+   ]
+  },
+  "with-kids": {
+   "title": "Tokyo with kids on a cold or rainy day",
+   "guide": "tokyo-with-kids-winter-indoor-days",
+   "intro": "Three easy ones to start with. Two are next to each other in Ueno Park, and the aquarium stays open into the evening.",
+   "places": [
+    "kahaku",
+    "ueno-zoo",
+    "sumida-aquarium"
+   ]
+  },
+  "half-day-trips": {
+   "title": "Half a day free in Tokyo? Go here",
+   "guide": "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
+   "intro": "You don't need a whole day to get out of the city. These two are close enough to be back for dinner.",
+   "places": [
+    "kamakura",
+    "kawagoe"
+   ]
+  },
+  "yokohama": {
+   "title": "An afternoon and dinner in Yokohama",
+   "guide": "yokohama-chinatown-dinner-from-tokyo",
+   "intro": "Yokohama is a short train ride from Tokyo. See the harbour first, then have dinner in Chinatown.",
+   "places": [
+    "yokohama-osanbashi",
+    "cupnoodles-yokohama",
+    "yokohama-chinatown"
+   ]
+  }
+ },
+ "kyoto": {
+  "arashiyama": {
+   "title": "Arashiyama without the crowds",
+   "guide": "arashiyama-without-the-crowds",
+   "intro": "Come early and walk in this order, so you're always a step ahead of the crowd. You also never walk back the way you came.",
+   "places": [
+    "arashiyama-bamboo",
+    "tenryuji",
+    "okochi-sanso",
+    "jojakkoji"
+   ]
+  },
+  "philosophers-path": {
+   "title": "Ginkaku-ji and the Philosopher's Path",
+   "guide": "ginkakuji-philosophers-path-winter",
+   "intro": "Do this one on foot. Start at Nanzen-ji in the morning, follow the canal north, and finish at the Silver Pavilion.",
+   "places": [
+    "nanzenji",
+    "philosophers-path",
+    "honen-in",
+    "ginkakuji"
+   ]
+  },
+  "half-day-trips": {
+   "title": "Half a day free in Kyoto? Go here",
+   "guide": "kyoto-half-day-uji-fushimi-ohara-kurama",
+   "intro": "Four places just outside the busy centre. Uji is for tea, Fushimi for sake, and Ohara and Kurama are for quiet and trees.",
+   "places": [
+    "byodoin",
+    "gekkeikan",
+    "sanzen-in",
+    "kurama-kibune"
+   ]
+  },
+  "fushimi": {
+   "title": "Fushimi Inari, then the sake town",
+   "guide": "fushimi-inari-and-sake-district-which-order",
+   "intro": "Do the orange gates first thing in the morning and the sake after lunch. They're a few stops apart on the same train line.",
+   "places": [
+    "fushimi-inari",
+    "gekkeikan"
+   ]
+  },
+  "uji": {
+   "title": "Half a day in Uji",
+   "guide": "uji-noon-start-byodoin-or-matcha-first",
+   "intro": "Uji is Kyoto's tea town. See the Phoenix Hall first, cross the river to the old shrine, then sit down for tea.",
+   "places": [
+    "byodoin",
+    "ujigami-shrine",
+    "uji-gyokuro"
+   ]
+  }
+ },
+ "hokkaido": {
+  "otaru-day": {
+   "title": "A day in Otaru",
+   "guide": "otaru-from-sapporo-half-day-or-overnight",
+   "intro": "Otaru is an easy train ride from Sapporo. Have seafood at the market, walk the old shopping street, and be at the canal when the lamps come on.",
+   "places": [
+    "sankaku-market",
+    "sakaimachi",
+    "otaru-canal",
+    "canal-cruise"
+   ]
+  },
+  "furano-winter": {
+   "title": "Furano in winter",
+   "guide": "furano-in-winter-from-sapporo",
+   "intro": "Lunch and cheese first, wine if you like it, then the cabins in the forest when it gets dark.",
+   "places": [
+    "furano-cheese",
+    "furano-winery",
+    "ningle-terrace"
+   ]
+  },
+  "furano-summer": {
+   "title": "Lavender in Furano and the Blue Pond",
+   "guide": "furano-lavender-biei-blue-pond-from-sapporo",
+   "intro": "In summer people come here for the flower fields. These are the ones to see, and the Blue Pond is close enough for the same day.",
+   "places": [
+    "farm-tomita",
+    "hinode-park",
+    "blue-pond"
+   ]
+  },
+  "snow-fun": {
+   "title": "Snow fun in Sapporo without skiing",
+   "guide": "sapporo-snow-fun-without-skiing",
+   "intro": "You don't have to ski to play in the snow. All three of these are in or near the city.",
+   "places": [
+    "dome-snow",
+    "takino",
+    "snowmobile-land"
+   ]
+  },
+  "winter-half-day": {
+   "title": "Half a winter day in Sapporo",
+   "guide": "sapporo-half-day-winter-ski-jump-sleigh-skiing",
+   "intro": "Half a day is enough for any of these. Stand at the top of the Olympic ski jump, or go somewhere quiet in the snow.",
+   "places": [
+    "okurayama",
+    "historical-village",
+    "moerenuma"
+   ]
+  },
+  "hakodate": {
+   "title": "What to do in Hakodate",
+   "guide": "sapporo-to-hakodate-hokuto",
+   "intro": "Hakodate is far from Sapporo, so stay a night if you can. Then you get the night view and the morning market without rushing.",
+   "places": [
+    "hakodate-asaichi",
+    "goryokaku-tower",
+    "kanemori",
+    "mt-hakodate"
+   ]
+  }
+ },
+ "fukuoka": {
+  "half-day-trips": {
+   "title": "Half a day free in Fukuoka? Go here",
+   "guide": "fukuoka-half-day-dazaifu-yanagawa-itoshima",
+   "intro": "A shrine, a slow boat with a heated table, or oysters you grill yourself. All three are an easy trip from the city.",
+   "places": [
+    "dazaifu-tenmangu",
+    "yanagawa-boat",
+    "itoshima-oyster-huts"
+   ]
+  }
+ },
+ "okinawa": {
+  "winter": {
+   "title": "Okinawa in winter: what to do",
+   "guide": "naha-okinawa-in-winter",
+   "intro": "It's too cool to swim, but it's a good time to come. Whales are close to the islands, the castle is open again, and the aquarium is good in any weather.",
+   "places": [
+    "shuri-castle",
+    "zamami-whale-watching",
+    "churaumi-aquarium"
+   ]
+  }
+ },
+ "osaka": {
+  "local-markets": {
+   "title": "Osaka markets: which one to pick",
+   "guide": "osaka-local-markets",
+   "intro": "Kuromon is the famous one. Kizu is where chefs shop, and the Central Market is for a sushi breakfast. Go in the morning, whichever you pick.",
+   "places": [
+    "kuromon",
+    "kizu-market",
+    "osaka-central-market"
+   ]
+  },
+  "nara": {
+   "title": "A day in Nara",
+   "guide": "nara-park-from-umeda-or-namba",
+   "intro": "Nara is an easy train ride from Osaka. The deer, the Great Buddha and the lantern shrine are all in one park, so you can walk it.",
+   "places": [
+    "nara-deer",
+    "kofukuji",
+    "todaiji-kasuga",
+    "naramachi"
+   ]
+  },
+  "kobe": {
+   "title": "A day in Kobe",
+   "guide": "kobe-kitano-and-waterfront-in-one-day",
+   "intro": "Start up the hill with the old foreign houses and work your way down to the water. Chinatown is on the way.",
+   "places": [
+    "kobe-kitano",
+    "nankinmachi",
+    "kobe-harborland"
+   ]
+  }
+ }
 }
