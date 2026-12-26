@@ -29,3 +29,16 @@ Open stories: Weil fee ruling; Korea customs investigation; Japan parliament vot
 Status 26 Dec 17:05: Korea, rental photos, Japan and loan posts are being edited in place: more line breaks, ending line without 繼續追 (queue ids edit-space-*).
 
 REEL STYLES: 26 Dec 10:00 cocoa = S1 (slow opening); 26 Dec 18:00 AI conscious = S2; 27 Dec 10:00 = S1 collage (Ling 16:53: try different styles, he likes the first one).
+
+REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up, not counted)
+| Reel | Style | Topic | Views | Viewers | 3-s views | Avg watch | Drop | Reactions / comments / follows |
+|---|---|---|---|---|---|---|---|---|
+| 26 Dec 18:00 | S2 3D character | AI conscious? | | | | | | |
+| 27 Dec 10:00 | S1 collage | | | | | | | |
+| 27 Dec 18:00 | S3 footage | | | | | | | |
+| 28 Dec 10:00 | S4 3D objects | | | | | | | |
+| 28 Dec 18:00 | S2 3D character | | | | | | | |
+| 29 Dec 10:00 | S3 footage | | | | | | | |
+| 29 Dec 18:00 | S1 collage | | | | | | | |
+| 30 Dec 10:00 | S2 3D character | | | | | | | |
+| 30 Dec 18:00 | S4 3D objects | | | | | | | |
