@@ -34,20 +34,20 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | Reel | Style | Topic | Views | Viewers | 3-s views | Avg watch | Drop | Reactions / comments / follows |
 |---|---|---|---|---|---|---|---|---|
 | 26 Dec 18:00 | 3D character (not counted) | AI conscious? | | | | | | |
-| 27 Dec 10:00 | S1 collage | | | | | | | |
-| 27 Dec 14:15 | S4 words and numbers | | | | | | | |
-| 27 Dec 18:00 | S3 footage | | | | | | | |
-| 27 Dec 20:30 | S2 collage + characters | | | | | | | |
-| 28 Dec 10:00 | S2 collage + characters | | | | | | | |
-| 28 Dec 14:15 | S1 collage | | | | | | | |
-| 28 Dec 18:00 | S4 words and numbers | | | | | | | |
-| 28 Dec 20:30 | S3 footage | | | | | | | |
-| 29 Dec 10:00 | S3 footage | | | | | | | |
-| 29 Dec 14:15 | S2 collage + characters | | | | | | | |
-| 29 Dec 18:00 | S1 collage | | | | | | | |
-| 29 Dec 20:30 | S4 words and numbers | | | | | | | |
-| 30 Dec 10:00 | S4 words and numbers | | | | | | | |
-| 30 Dec 14:15 | S3 footage | | | | | | | |
-| 30 Dec 18:00 | S2 collage + characters | | | | | | | |
-| 30 Dec 20:30 | S1 collage | | | | | | | |
-Rule change Ling 26 Dec 17:17: 4 Reels a day, as little 3D as possible.
+| 27 Dec 10:00 | paper cut-out | | | | | | | |
+| 27 Dec 14:15 | paper cut-out | | | | | | | |
+| 27 Dec 18:00 | paper cut-out | | | | | | | |
+| 27 Dec 20:30 | paper cut-out | | | | | | | |
+| 28 Dec 10:00 | paper cut-out | | | | | | | |
+| 28 Dec 14:15 | paper cut-out | | | | | | | |
+| 28 Dec 18:00 | paper cut-out | | | | | | | |
+| 28 Dec 20:30 | paper cut-out | | | | | | | |
+| 29 Dec 10:00 | paper cut-out | | | | | | | |
+| 29 Dec 14:15 | paper cut-out | | | | | | | |
+| 29 Dec 18:00 | paper cut-out | | | | | | | |
+| 29 Dec 20:30 | paper cut-out | | | | | | | |
+| 30 Dec 10:00 | paper cut-out | | | | | | | |
+| 30 Dec 14:15 | paper cut-out | | | | | | | |
+| 30 Dec 18:00 | paper cut-out | | | | | | | |
+| 30 Dec 20:30 | paper cut-out | | | | | | | |
+Rule change Ling 26 Dec 17:19: 4 Reels a day, all textured paper cut-out for 4 days, no more full 3D.
