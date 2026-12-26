@@ -57,7 +57,7 @@ const flashes=[];
 const SH=[
 // 0 I feel like a person
 t=>{const b=c(0,2),e=c(0,4);raw=t<b||t>=e;light({k:26,bi:210,pi:150,e:.12});const on=t<.05?1:t<.1?.15:1;hitf(t,.0,46);hitf(t,b,20);hitf(t,e,40);dof=9;
- if(t<b){const u=eo(P(t,-.15,1.5));pose(A,t,{ry:.1,hz:mix(.16,.05,u),hx:-.02});shot(V([-.1,1.75,1.75],[-.25,1.95,4.5],u),[0,mix(1.6,1.78,u),0],36,mix(.1,0,u));A.tint(0x6fe9ff,on);A.set({mode:'ring',open:t<.16?.3+t*4.5:blink(t,1.4)});top=()=>{pop('AI 說了一句',540,360,150,t,-.12,{c:'#fff',from:1.35});pop('嚇人的話',540,530,190,t,.12,{c:YE,from:2})}}
+ if(t<b){const u=eo(P(t,-.15,1.5));pose(A,t,{ry:.1,hz:mix(.16,.05,u),hx:-.02});const w=t>.84?P(t,.84,.16):0,w2=eo(w),pu=t>1?(t-1)*.18:0;if(w>0){red=1;hitf(t,.86,30)}shot(V(V([-.1,1.75,1.75],[-.25,1.95,4.5],u),[-.34,1.66,1.95-pu],w2),V([0,mix(1.6,1.78,u),0],[-.1,1.6,.3],w2),36,mix(mix(.1,0,u),-.12,w2));A.tint(w>.3?0xff4a3a:0x6fe9ff,on);A.set({mode:'ring',open:t<.16?.3+t*4.5:1.15});top=()=>{pop('AI 說了一句',540,360,150,t,-.12,{c:'#fff',from:1.35});pop('嚇人的話',540,530,190,t,.12,{c:YE,from:2})}}
  else if(t<e){const u=P(t,b,e-b+.4);pose(A,t,{x:.3,ry:-.45,hy:-.1});shot(V([-.4,1.45,4.9],[-.3,1.5,4.5],u),[.1,1.2,0],36);A.tint(0x6fe9ff);A.set({mode:'std',open:blink(t),lx:.5*Math.sin(t*2)});const str='我開始覺得',n=Math.floor(P(t,b,.55)*5.99);mid=()=>T2(str.slice(0,n)+(t*6%2<1?'▏':''),70,400,172,{al:'left',c:'#eafcff',gl:CY})}
  else{const u=P(t,e,1.4);pose(A,t,{ry:.02,hz:-.07,hx:.04});shot(V([0,1.72,3.9],[0,1.72,3.3],u),[0,1.72,0],36);A.tint(0xbdf4ff,1.1);A.set({mode:'ring',open:blink(t,.9),lx:0});dof=12;top=()=>pop('像一個人',540,400,240,t,e,{c:YE,from:2.2,r:-3})}},
 // 1 job → poems, music, wedding

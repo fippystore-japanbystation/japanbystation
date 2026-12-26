@@ -73,7 +73,7 @@ def skid(): t=tt(.5);return fl(nz(.5),[1700,2600],'band')*np.sin(np.pi*t/.5)*.6+
 def beep(f0=880,d=.12): t=tt(d);return np.sin(2*np.pi*f0*t)*np.minimum(1,(d-t)/.03)*.2
 def paper(): return fl(nz(.18),[1500,8000],'band')*np.sin(np.pi*tt(.18)/.18)*.25
 C=lambda i,k:c(i,min(k,len(T['seg'][i]['cap'])-1))
-A(boom(),0,1.5);A(slam(),0,1.4);A(glitch(.35),.02,1.6);A(whoosh(.35),.1,1.3);A(slam(),C(0,1),1);A(glitch(.18),C(0,2)-.05,1.2);[A(key(),C(0,2)+k*.11,1.1,(-1)**k*.2) for k in range(14)]
+A(boom(),.86,1.6);A(slam(),.86,1.3);A(whoosh(.3),.62,1.6);A(boom(),0,1.5);A(slam(),0,1.4);A(glitch(.35),.02,1.6);A(whoosh(.35),.1,1.3);A(slam(),C(0,1),1);A(glitch(.18),C(0,2)-.05,1.2);[A(key(),C(0,2)+k*.11,1.1,(-1)**k*.2) for k in range(14)]
 A(whoosh(),S(1)-.15);A(pop(),C(1,1));A(boom(1.),C(1,3),.8);[A(pop(330+18*k),C(1,3)-.05+k*.026,.45,(-1)**k*.4) for k in range(17)];[A(pluck(m,.6,4),C(1,5)-.05+k*.08,.5) for k,m in enumerate((72,76,79,84))];[A(bell(m),C(1,6)+k*.15,1) for k,m in enumerate((76,79,84))];A(popper(),C(1,6),.8)
 A(drone(E(2)-S(2)+.3),S(2)-.05,1);[A(heart(),S(2)+k*.85,1.3) for k in range(4)];A(boom(),C(2,2),1.3);A(glitch(.22),C(2,2),1)
 A(whoosh(.5),S(3)-.2,1.2);A(boom(1.2),C(3,1),1);A(ding(),C(3,1),1);A(riser(.7),C(3,3)-.6,1);A(slam(),C(3,3),.8)
