@@ -20,6 +20,6 @@ for (const it of list.sort((a, b) => Date.parse(a.at) - Date.parse(b.at))) {
   if (min < -180) { S.items[it.id] = { state: 'missed', at: it.at, tries: st ? st.tries : 0 }; continue; }
   if (min > 0 && min < 15) continue;          // too close to schedule: goes out at its time
   if (min > 28 * 1440) continue;
-  return [{ json: { id: it.id, type: it.type, message: it.message, media: it.media, at: it.at, unix: Math.floor(at / 1000), later: min >= 15 } }];
+  return [{ json: { id: it.id, type: it.type, message: it.message, find: it.find, media: it.media, at: it.at, unix: Math.floor(at / 1000), later: min >= 15 } }];
 }
 return [];
