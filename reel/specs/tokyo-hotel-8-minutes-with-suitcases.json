@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-hotel-8-minutes-with-suitcases",
+ "format": "hotel",
+ "test": "hotel-convenience",
+ "viral": false,
+ "keyword": "TOKYOHOTEL",
+ "guide": "discover/tokyo/where-to-stay",
+ "music": "m_tokyostroll.mp3",
+ "series": "Three Tokyo hotels",
+ "angle": "hotel-station-access",
+ "ending_kind": "city",
+ "opening_type": "d-question-answer",
+ "source": "main chat 26 Dec 23:35 (THREE TOKYO HOTELS; Ling 26 Dec 23:34: one Reel about the room, one about convenience); script from brain/hotels/three-hotels.md Reel 2, hook shortened to 8 words",
+ "hook_type": "worry first, hotel last: the walk from the station with two big bags (stairs, no lift) vs an airport bus that stops at the hotel; own side-view animation, no hotel photos",
+ "opening_clip": "pexels:36848779 Tokyo side street walking towards a level crossing as a train passes (bright, moving), first use",
+ "cutaway": "built by a fit step (cutaway_fit_hotelwalk.py): anchors map each spoken clause to its animation beat; files hw_cut* via cutaway_hotelwalk.py --plain --pw",
+ "emph": [
+  "8",
+  "lift",
+  "1,400",
+  "two minutes",
+  "door"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Asakusa",
+  "Haneda"
+ ],
+ "promise": "Facts only from brain/hotels/hilton-tokyo.md + three-hotels.md (read 25–26 Dec): Hilton Tokyo — the airport bus stops at the hotel, Haneda ¥1,400 / Narita ¥3,600 per adult (hilton.com); KOKO HOTEL Residence Asakusa Tawaramachi — Tawaramachi Station 2 min (Expedia listing). 'Not every exit has a lift' and 'count your train changes' = the page's own advice, no numbers invented. No room-type names, no 'costs more', no 'we stayed', no hotel photos. DM TOKYOHOTEL = /discover/tokyo/where-to-stay/ (three hotels + what to check) = more than the Reel.",
+ "hook": {
+  "tag": "TOKYO HOTELS",
+  "lines": [
+   "8 minutes from the station?",
+   "Now add suitcases."
+  ],
+  "short": "8 minutes|from the station?"
+ },
+ "cover": {
+  "title": "Tokyo hotel?|[8 minutes with suitcases?]",
+  "category": "TOKYO HOTELS",
+  "color": "coral",
+  "clip": "hw_36848779.mp4",
+  "t": 2.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hw_36848779.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Eight minutes from the station? Now add suitcases.",
+     "8 minutes from the station? Now add suitcases."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hw_18672145.mp4",
+     0
+    ],
+    [
+     "hw_27606274.mp4",
+     0
+    ],
+    [
+     "hw_cut1.mp4"
+    ],
+    [
+     "hw_cut2.mp4"
+    ],
+    [
+     "hw_cut3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Before you book a Tokyo hotel, open the map.",
+     "Before you book a Tokyo hotel, open the map."
+    ],
+    [
+     "Count the train changes from the airport.",
+     "Count the train changes from the airport."
+    ],
+    [
+     "Then check which station exit has a lift.",
+     "Then check which station exit has a lift."
+    ],
+    [
+     "Not every exit does.",
+     "Not every exit does."
+    ],
+    [
+     "And stairs with two big bags are the slow part.",
+     "And stairs with two big bags are the slow part."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Check the way in",
+    "small": "Train changes + an exit with a lift"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hw_cut4.mp4"
+    ],
+    [
+     "hw_cut5.mp4"
+    ],
+    [
+     "hw_cut6.mp4"
+    ],
+    [
+     "hw_19743476.mp4",
+     0
+    ],
+    [
+     "hw_6444300.mp4",
+     0
+    ],
+    [
+     "hw_37605915.mp4",
+     0
+    ],
+    [
+     "hw_cut7.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Or skip the trains: find an airport bus to the hotel.",
+     "Or skip the trains: find an airport bus to the hotel."
+    ],
+    [
+     "At Hilton Tokyo in Shinjuku, it stops at the hotel.",
+     "At Hilton Tokyo in Shinjuku, it stops at the hotel."
+    ],
+    [
+     "From Haneda, that's fourteen hundred yen.",
+     "From Haneda, that's ¥1,400."
+    ],
+    [
+     "Prefer the subway? KOKO Hotel Residence in Asakusa is two minutes from the station.",
+     "Prefer the subway? KOKO HOTEL Residence in Asakusa is 2 minutes from the station."
+    ],
+    [
+     "We compared three hotels on one page.",
+     "We compared three hotels on one page."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Or take the bus to the door",
+    "small": "Hilton Tokyo: the airport bus stops there"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hw_29575342.mp4",
+     0
+    ],
+    [
+     "hw_36462422.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send it to you.",
+     "Comment DM and we'll send it to you."
+    ]
+   ]
+  }
+ ],
+ "caption": "8 minutes from the station? Now add two big suitcases 🧳🚇\nTokyo hotels\n\n1️⃣ Check the way in before you book\nOpen the map and count the train changes from the airport. Then check which station exit has a lift: not every exit does, and stairs with two big bags are the slow part.\n\n2️⃣ Or take the bus to the door\nSome hotels have an airport bus that stops right there. At Hilton Tokyo in Nishi-Shinjuku it's ¥1,400 per adult from Haneda (¥3,600 from Narita), so you skip the trains completely. Prefer the subway? KOKO HOTEL Residence Asakusa Tawaramachi is about 2 minutes from Tawaramachi Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you our page with all three hotels and what to check.\n\n🎥 Video clips: Pexels. Animation: Japan by Station.\n\n#Tokyo #TokyoHotel #Shinjuku #JapanTravel #TokyoTravel",
+ "clip_sources": {
+  "hw_36848779.mp4": "pexels 36848779",
+  "hw_18672145.mp4": "pexels 18672145",
+  "hw_27606274.mp4": "pexels 27606274",
+  "hw_6444300.mp4": "pexels 6444300",
+  "hw_37605915.mp4": "pexels 37605915",
+  "hw_19743476.mp4": "pexels 19743476",
+  "hw_29575342.mp4": "pexels 29575342",
+  "hw_36462422.mp4": "pexels 36462422",
+  "hw_cut*.mp4": "own animation cutaway_hotelwalk.py"
+ },
+ "sfx": [
+  [
+   9.71,
+   "stamp_no"
+  ],
+  [
+   16.97,
+   "stamp_yes"
+  ]
+ ]
+}

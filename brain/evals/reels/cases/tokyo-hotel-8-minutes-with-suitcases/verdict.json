@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-hotel-8-minutes-with-suitcases",
+ "spec": "reel/specs/tokyo-hotel-8-minutes-with-suitcases.json",
+ "video": "reel/out/tokyo-hotel-8-minutes-with-suitcases.mp4",
+ "why_in_set": "Reels producer 27 Dec ~11:51 MYT: THREE TOKYO HOTELS Reel 2 (convenience) from brain/hotels/three-hotels.md (main chat 26 Dec 23:35, Ling 23:34), TOKYOHOTEL, own side-view animation (walk + minutes, stairs with no lift, airport bus stops at the hotel); 31.3 s.",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo side street at 0 s; Kabukicho street on 'open the map'; station gates on 'train changes'; walker with 2 bags + minute chip, stairs + NO LIFT on 'not every exit does'; bus pulls up to the hotel on the Hilton line; buses on the fare; Tokyo Metro train on 'prefer the subway')": {"pass": true, "why": "checked on 14 frames of the full render; footage unlabelled general Tokyo"},
+  "J2 facts from brain/hotels/hilton-tokyo.md + three-hotels.md (Hilton airport bus stops at the hotel, Haneda ¥1,400; KOKO Tawaramachi 2 min; read 25-26 Dec)": {"pass": true, "why": "no room-type names, no price claims beyond the bus fare, no 'we stayed', no hotel photos"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "station gates clip: motion-blurred commuters, no faces close; animation figures faceless"}
+ }
+}
