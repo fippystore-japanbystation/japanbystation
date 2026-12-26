@@ -1988,6 +1988,8 @@ _kw={}
 import json as _json_dmh
 try: _DMDISC={k:(("c/"+v["collection"]) if v.get("collection") else ("place/"+v["place"])) for k,v in _json_dmh.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"proto-discovery","tools","dm_discover_map.json"),encoding="utf-8"))["map"].items() if isinstance(v,dict) and v.get("ready") is True and v.get("reviewed") and (v.get("place") or v.get("collection"))}
 except Exception: _DMDISC={}
+try: _DMW=_json_dmh.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"brain","discover-worlds","dm_out.json"),encoding="utf-8"))
+except Exception: _DMW={"guides":{},"keywords":{}}
 try: _DMH={k:v for k,v in _json_dmh.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"brain","dm-human-lines.json"),encoding="utf-8")).items() if not k.startswith("_")}
 except Exception: _DMH={}
 for g in sorted(ALLG,key=lambda g:g.get("date","")):
@@ -2001,6 +2003,8 @@ for g in sorted(ALLG,key=lambda g:g.get("date","")):
     # Ling 23 Dec 22:29: the hint must sound like a person ("we cover 3 places, quiet streets…"). Hand-written lines win (brain/dm-human-lines.json).
     _dsc1=_DMDISC.get(k)   # Ling 23 Dec 22:33/22:39: DMs send the Discover place page when Phase 1 says it is ready (proto-discovery/tools/dm_discover_map.json)
     if _dsc1: _kw[k]["disc"]="https://japanbystation.com/discover/#/"+_dsc1
+    _dsc2=_DMW["keywords"].get(k) or _DMW["guides"].get(g["slug"][:-5])   # Ling 26 Dec 11:42: every DM (old Reels too) opens that place's pop-up or its page in the city worlds (brain/discover-worlds/dm_links.json, make.py)
+    if _dsc2: _kw[k]["disc"]="https://japanbystation.com/discover/"+_dsc2
     _dmh1=_DMH.get(k)
     if _dmh1:
         _kw[k]["teaser"]={"lines":[_dmh1[0]]}

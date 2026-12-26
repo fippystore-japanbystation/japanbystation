@@ -81,38 +81,96 @@ RP={i:q for t in RL.values() if isinstance(t,dict) for r in t.values() for i,q i
 def fig(f,e='',k=''):
     s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) else 'Photo: '+f[2]+', via Wikimedia Commons'
     return f'<figure{k}><img src="{esc(s)}" alt="{esc(f[1])}"{e}><figcaption>{esc(cr)}</figcaption></figure>'
-def block(i,c,q,sheet):
-    p=place(i,W[c][i],c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];ph=list(q.get('ph') or s.get('ph') or [])
+# hotels we can really link to, by city; HOT_AREA = places that need another town (or none: None)
+HOT={'osaka':('Osaka','/go/expedia/osaka-hotels-by-budget'),'kyoto':('Kyoto','/go/expedia/kyoto-where-to-stay-first-trip'),'tokyo':('Tokyo','/go/expedia/tokyo-where-to-stay-first-trip'),'hokkaido':('Sapporo','/go/expedia/sapporo-where-to-stay-first-trip'),'fukuoka':('Fukuoka','/go/expedia/fukuoka-where-to-stay-first-trip'),'okinawa':('Naha','/go/expedia/naha-where-to-stay-do-you-need-a-car')}
+HOT_AREA={'Otaru':('Otaru','/go/agoda/otaru-hotel'),'Hakodate':None,'Abashiri':None,'Noboribetsu':None,'Biei and Furano':None,'Asahikawa':None,'Arima':None,'Nagasaki':None,'Yufuin':None,'Beppu':None,'Takeo':None,'Nara':None}
+def T(i,c): return W[c][i] if i in W[c] else (0,0,0,0,D[i].get('name') or D[i].get('n') or i,D[i].get('area') or '')
+for _z in ('Niseko','Sounkyo','Tomamu','Kinosaki','Koyasan','Kusatsu (Gunma)','Amanohashidate','Nikko','Yuzawa (Niigata)','Atami','Kawazu','Jigokudani','Lake Kawaguchi','Kawaguchiko','Himeji','Yoichi','Furano','Biei'): HOT_AREA[_z]=None
+def hotel(i,c): t_=T(i,c);z=(t_[5] if len(t_)>5 else '');h=HOT_AREA[z] if z in HOT_AREA else HOT[c];return h and (h[0],'https://japanbystation.com'+h[1])
+SHOPPY={'food','town'}
+def near(i,c):  # another place in the same part of town that can be booked
+    t_=T(i,c);z=t_[5] if len(t_)>5 else '';L=[]
+    for j in W[c]:
+        if j==i: continue
+        same=D[j].get('area')==D[i].get('area') or (z and len(W[c][j])>5 and W[c][j][5]==z)
+        if same and place(j,W[c][j],c).get('b'): L.append(j)
+    return L[sum(map(ord,i))%len(L)] if L else None
+def ended(x):  # drop a paragraph or list line about something that is over
+    import re,datetime
+    def f(m):
+        for a in re.finditer(r'(?:[Uu]ntil|[–-])\s?(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (20\d\d)',re.sub('<.*?>','',m.group(0))):
+            if datetime.datetime.strptime(' '.join(a.groups()),'%d %B %Y').date()<datetime.date.today(): 
+                parts=re.split(r'(?<=[.!?])\s+(?=[A-Z<])',m.group(0));keep=[x_ for x_ in parts if a.group(0) not in re.sub('<.*?>','',x_)];o_=' '.join(keep);DROP.append(re.sub('<.*?>','',m.group(0)).strip()[:80])
+                return o_ if len(parts)>2 and all(o_.count('<'+k_)==o_.count('</'+k_) for k_ in ('p','li','b','a')) else ''
+        return m.group(0)
+    return re.sub(r'<(p|li)\b[^>]*>(?:(?!</?\1\b).)*</\1>',f,x,flags=re.S)
+DROP=[];ST=collections.Counter()
+def strip(kind,i,c):
+    h=hotel(i,c)
+    if kind=='hotel' and h: return f'<a class="mid" href="{h[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="mid-hotel"><span><b>Staying in {h[0]}?</b> Compare hotels by area and price for your dates.</span><i aria-hidden="true">›</i></a>'
+    return f'<a class="mid" href="/shopping-guide/" data-w="mid-shop"><span><b>Shopping in Japan too?</b> We checked what\'s really cheaper there. The lists are free.</span><i aria-hidden="true">›</i></a>'
+def block(i,c,q,sheet,mid=True):
+    p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];ph=list(q.get('ph') or s.get('ph') or [])
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
     if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if x['u'] not in (p['im'],)][:2-len(ph)]
     main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else p['n']);H=D[i].get('hl') or []
-    bl=[b for b in (pl.get('how'),pl.get('about')) if b];more=''.join(f'<h3>{esc(b["t"])}</h3>{b["html"]}' for b in bl)
+    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
     if not bl and p['tx'] and p['tx'] not in tx: more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
     A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
-    A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
+    nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and hotel(i,c)
+    long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid else ''
+    A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
     Z=(f'<details data-i="{i}"><summary>Want to know more?</summary>{more}</details>' if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
+    if not p.get('b') and sheet:
+        if nb: n_=place(nb,W[c][nb],c);Z+=f'<div class="box"><p><b>Also near here: {esc(n_["n"])}.</b> {esc(n_["b"][0])}</p><a class="btn f" href="{esc(n_["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{nb}" data-w="near">{esc(n_["b"][2])}</a></div>'
+        elif endhotel: Z+=f'<div class="box"><p><b>Staying the night in {endhotel[0]}?</b> Compare hotels by area and price for your dates, with the map open.</p><a class="btn f" href="{endhotel[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="end-hotel">See {endhotel[0]} hotels</a></div>'
+    ST['end: '+('own' if p.get('b') else 'nearby' if nb else 'hotel' if endhotel else 'none')]+=1;ST['mid: '+('hotel' if 'mid-hotel' in MS else 'shop' if MS else 'none')]+=1
     if sheet and D[i].get('g'): Z+=f'<div class="bar gd"><a class="btn" href="/{D[i]["g"]}">Read the full guide</a></div>'
     return A,Z,len(ph),bool(more),len(tx)
-os.makedirs(O+'sh',exist_ok=True);ST=collections.Counter();N2=[]
+os.makedirs(O+'sh',exist_ok=True);ST.clear();N2=[]
 for c in ORD:
     for i in W[c]:
         A_,Z_,np,m_,nt=block(i,c,{k:v for k,v in RP.get(i,{}).items()},True);open(O+f'sh/{i}.json','w').write(json.dumps({'a':A_,'z':Z_},ensure_ascii=False));ST[f'{np} photos']+=1;ST['more' if m_ else 'no more']+=1;ST[f'{nt} paragraphs']+=1
         if np<2: N2.append(i)
-print('sheets',dict(ST));print('under 2 photos:',' '.join(N2))
+print('sheets',dict(ST));print('dropped, over:',DROP);print('under 2 photos:',' '.join(N2))
 # one full page per multi-place Reel (reels.json): /discover/<city>/<slug>/
 def reel(c,sl,r):
-    X=CITY[c];n=X['name'];w1='trip' if X.get('trip') else 'day';S='';ids=list(r['places'])
-    for i,q in r['places'].items():
-        assert i in W[c],(sl,i);a_,z_=block(i,c,q,False)[:2];S+=f'<section class="rs" id="{i}">{a_}{z_}</section>'
-    y=r['day'];e=r['end'];g=r['guide']
-    S+=f"""<section class="rs" id="one-day"><h2>{esc(y['h'])}</h2><p>{esc(y['tx'])}</p><ol>{''.join(f'<li><span>{esc(a)}</span>{esc(b)}</li>' for a,b in y['steps'])}</ol><div class="bar"><button class="btn f" type="button" id="ka">Put all {len(ids)} in my {w1}</button><a class="btn" href="../">Look around {n}</a></div></section><section class="rs"><div class="box"><p>{esc(e['t'])}</p><a class="btn f" href="{esc(e['u'])}" target="_blank" rel="sponsored nofollow noopener" data-b="end">{esc(e['b'])}</a></div><a class="shop" style="margin-top:20px" href="/shopping-guide/"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a><div class="bar" style="margin-top:20px"><a class="btn" href="{g[0]}">{esc(g[1])}</a></div></section>"""
-    pg=head(r['title'],r['desc'],f'{c}/{sl}/',c).replace('content="index, follow"','content="noindex, follow"')+fonts([FONT[c]])+f"""<link rel="stylesheet" href="../../w.css?v={ver(O+'w.css')}"></head><body class="{c}"><header class="top"><a href="../">‹ {n}</a><a class="dayb" href="../#day">My {w1}</a></header><main class="rp"><h1>{esc(r['title'])}</h1><p class="in">{esc(r['intro'])}</p><nav class="toc" aria-label="On this page">{''.join(f'<a href="#{i}">{esc(q["h"].split(":")[0])}</a>' for i,q in r['places'].items())}<a href="#one-day">One-day plan</a></nav>{S}</main><footer><p>Check opening hours for your date.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>
-<script>(function(){{var K='{c}',L={json.dumps(ids)},R='{sl}',ev=function(n,p){{try{{p.region=K;p.item=R;p.transport_type='beacon';gtag('event',n,p)}}catch(e){{}}}},A=function(s){{return [].slice.call(document.querySelectorAll(s))}};ev('world_dm_open',{{}});A('[data-b]').forEach(function(b){{b.onclick=function(){{ev('world_book',{{place:b.dataset.b,from:'reel'}})}}}});A('details').forEach(function(b){{b.ontoggle=function(){{if(b.open)ev('world_open',{{place:b.dataset.i,from:'reel'}})}}}});document.getElementById('ka').onclick=function(){{var k=[];try{{k=JSON.parse(localStorage.getItem('jbsDay_'+K)||'[]')}}catch(e){{}}L.forEach(function(i){{if(k.indexOf(i)<0)k.push(i)}});try{{localStorage.setItem('jbsDay_'+K,JSON.stringify(k))}}catch(e){{}}ev('world_keep',{{from:'reel'}});location.href='../#day'}}}})()</script>{CLA}</body></html>"""
-    os.makedirs(O+f'{c}/{sl}',exist_ok=True);open(O+f'{c}/{sl}/index.html','w').write(pg);print('reel page',c,sl,len(pg)//1024,'KB')
+    X=CITY[c];n=X['name'];w1='trip' if X.get('trip') else 'day';S='';ids=list(r['places']);one=len(ids)==1;walk=all(i in W[c] for i in ids);mids=1 if len(ids)>1 else 0
+    for k_,(i,q) in enumerate(r['places'].items()):
+        a_,z_=block(i,c,q,one,k_==mids)[:2]
+        if one: a_=a_.replace('<h2 id=dt>','<h1>').replace('</h2>','</h1>',1)
+        S+=f'<section class="rs" id="{i}">{a_}{z_}</section>'
+    y=r.get('day');e=r.get('end');g=r.get('guide');F=''
+    if y: F+=f"""<h2>{esc(y['h'])}</h2><p>{esc(y['tx'])}</p><ol>{''.join(f'<li><span>{esc(a)}</span>{esc(b)}</li>' for a,b in y['steps'])}</ol>"""
+    F+='<div class="bar">'+(f'<button class="btn f" type="button" id="ka">{"Keep it for my "+w1 if one else f"Put all {len(ids)} in my {w1}"}</button>' if walk else '')+f'<a class="btn" href="../">Look around {n}</a></div>'
+    S+=f'<section class="rs" id="one-day">{F}</section>'
+    if not e and not one: h=HOT[c];e=dict(t=f'Staying the night in {h[0]}? Compare hotels by area and price for your dates, with the map open.',u='https://japanbystation.com'+h[1],b=f'See {h[0]} hotels')
+    S+='<section class="rs">'+(f"""<div class="box"><p>{esc(e['t'])}</p><a class="btn f" href="{esc(e['u'])}" target="_blank" rel="sponsored nofollow noopener" data-b="end">{esc(e['b'])}</a></div>""" if e else '')+f"""<a class="shop" style="margin-top:20px" href="/shopping-guide/"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a>"""+(f'<div class="bar" style="margin-top:20px"><a class="btn" href="{g[0]}">{esc(g[1])}</a></div>' if g and not one else '')+'</section>'
+    toc='' if one else '<nav class="toc" aria-label="On this page">'+''.join(f'<a href="#{i}">{esc((q.get("h") or T(i,c)[4]).split(":")[0])}</a>' for i,q in r['places'].items())+('<a href="#one-day">One-day plan</a>' if y else '')+'</nav>'
+    top='' if one else f'<h1>{esc(r["title"])}</h1><p class="in">{esc(r["intro"])}</p>{toc}'
+    pg=head(r['title'],r['desc'],f'{c}/{sl}/',c).replace('content="index, follow"','content="noindex, follow"')+fonts([FONT[c]])+f"""<link rel="stylesheet" href="../../w.css?v={ver(O+'w.css')}"></head><body class="{c}"><header class="top"><a href="../">‹ {n}</a>{f'<a class="dayb" href="../#day">My {w1}</a>' if walk else ''}</header><main class="rp{' one' if one else ''}">{top}{S}</main><footer><p>Check opening hours for your date.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>
+<script>(function(){{var K='{c}',L={json.dumps(ids)},R='{sl}',ev=function(n,p){{try{{p.region=K;p.item=R;p.transport_type='beacon';gtag('event',n,p)}}catch(e){{}}}},A=function(s){{return [].slice.call(document.querySelectorAll(s))}},ka=document.getElementById('ka');ev('world_dm_open',{{}});A('[data-b]').forEach(function(b){{b.onclick=function(){{ev('world_book',{{place:b.dataset.b,from:b.dataset.w||'reel'}})}}}});A('[data-w="mid-shop"]').forEach(function(b){{b.onclick=function(){{ev('world_shop',{{}})}}}});A('details').forEach(function(b){{b.ontoggle=function(){{if(b.open)ev('world_more',{{place:b.dataset.i,from:'reel'}})}}}});if(ka)ka.onclick=function(){{var k=[];try{{k=JSON.parse(localStorage.getItem('jbsDay_'+K)||'[]')}}catch(e){{}}L.forEach(function(i){{if(k.indexOf(i)<0)k.push(i)}});try{{localStorage.setItem('jbsDay_'+K,JSON.stringify(k))}}catch(e){{}}ev('world_keep',{{from:'reel'}});location.href='../#day'}}}})()</script>{CLA}</body></html>"""
+    os.makedirs(O+f'{c}/{sl}',exist_ok=True);open(O+f'{c}/{sl}/index.html','w').write(pg);PG.append(f'{c}/{sl}/')
+PG=[]
 for c,t in RL.items():
     if c in CITY: [reel(c,k,r) for k,r in t.items()]
+# multi-place pages made from the places themselves (pages.json), and single pages for places a DM opens that are not in the walk
+LK=json.load(open(R+'dm_links.json'));DG=dict(LK['guides']);DK=dict(LK['keywords'])
+for c,t in json.load(open(R+'pages.json')).items():
+    if c in CITY:
+        for k,r in t.items(): reel(c,k,dict(title=r['title'],desc=r['intro'],intro=r['intro'],places={i:{} for i in r['places']},guide=['/'+r['guide'],'Read the full guide']));DG.setdefault(r['guide'],f'{c}/{k}/')
+MP=json.load(open('proto-discovery/tools/dm_discover_map.json'))['map'];IN={i:c for c in ORD for i in W[c]};solo=set()
+for k,v in MP.items():
+    i=v.get('place') if isinstance(v,dict) and v.get('ready') and v.get('reviewed') else None
+    if not i or k in DK or v.get('guide') in DG or i not in D: continue
+    if i in IN: DK[k]=f'{IN[i]}/?see={i}'
+    elif D[i].get('region') in CITY and os.path.exists(O+f'pl/{i}.json') and json.load(open(O+f'pl/{i}.json')).get('sum'): DK[k]=f'{D[i]["region"]}/{i}/';solo.add(i)
+solo|={u.split('/')[1] for u in list(DG.values())+list(DK.values()) if u.count('/')==2 and u not in PG and u.split('/')[1] in D}
+for i in sorted(solo): p_=T(i,D[i]['region'])[4];reel(D[i]['region'],i,dict(title=p_,desc=(D[i].get('hook') or p_),places={i:{}}))
+for u in list(DG.values())+list(DK.values()): assert ('?see=' in u and u.split('=')[1] in IN) or u in PG,u
+json.dump({'guides':DG,'keywords':DK},open(R+'dm_out.json','w'),indent=0,sort_keys=True);print('pages',len(PG),'single',len(solo),'| DM: guides',len(DG),'keywords',len(DK))
 # door pictures: x, y, w, h in scene units
 DR={'osaka':(1300,60,470,570,'night','#160f36','#3b1650'),'kyoto':(880,110,480,530,'day','#cfd6c0','#f6e2b4'),'tokyo':(620,30,520,610,'night','#1b0d5a','#c2307f'),'hokkaido':(660,150,480,490,'day','#b7d6ea','#f6fafc'),'fukuoka':(800,60,470,570,'night','#1a1626','#1a1626'),'okinawa':(560,150,500,610,'day','#4cc3ec','#b9f0f0')}
 def door(c,box,t,c1,c2,f):
