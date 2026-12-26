@@ -3862,3 +3862,8 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - TRACK (daily report on 2 Jan 2027): people on /links who clicked anything, 19-25 Dec against 27 Dec-2 Jan (pageviews of /links; affiliate_click and next pages from /links). New event links_click has Item = row or city. If clicks per visitor clearly drop, tell Ling and go back by deleting the block in build.py.
 
 - 26 Dec 08:50 (main chat): YK10 back to 16 posting slots (4 sprint slots removed). DISC2 + build.py _REGC now include okinawa and nagoya. Links page: no photo credit line (Ling 08:40); only photos that need no credit may be used there. Nagoya reached 16 places in Discover: its own city drawing is the main chat's next one.
+
+## MAIN CHAT 26 Dec 09:00 — from the nightly review (brain/proposed/2026-12-26.md); do these first
+- DONE by main chat: "season over" line on the 2 Osaka and 2 Tokyo Christmas/lights pages. WEBSITE PRODUCER, 28 Dec: change "Still on: Shibuya's Blue Cave until 27 December" (tokyo-winter-illuminations-2026) to ended; 1 Jan: same for Midosuji (osaka-winter-lights-2026).
+- REELS PRODUCER, next 3 runs: one crowd-contrast Reel each for Nagoya, then Hiroshima + Miyajima, then Okinawa (proposal 1). Also re-title kyoto-station-gifts-go-on-a-saturday (cover, first spoken line, caption line 1) and the grader changes in proposal 4. Check that the queued Sagano train Reel says the current train's last run is 29 Dec.
+- WEBSITE PRODUCER / DISCOVER AUDIT, FIRST item of the next run: proposal 3, the overdue facts (third time asked: Asahiyama 9/34, Takino 31, DOME 30, Klook prices and stops on sapporo-winter-day-trips-to-book 17/128, Furano Winery 32, Takashimaya 102, line 114, Odori + Munich ended 5-6). Log each line as re-checked with its source.
