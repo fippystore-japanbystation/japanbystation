@@ -20,10 +20,10 @@ Status 26 Dec 09:01: all posts up to 27 Dec 08:30 confirmed in Facebook. Faceboo
 Status 26 Dec 10:52: six scheduled posts (oil, Musk, Korea, truce, Japan, loan) edited in place: longer 我的看法, neighbour once.
 REEL RESULTS | 26 Dec cocoa, read 11:55 (2 h old): 49 views, 23 viewers, 3-second views 4, average 2 s, drop at 0:02, all from the Reels feed, all non-followers, 0 reactions.
 Next run (27 Dec 07:41): one of the day's texts = T8 humanoid robots (promised to Ling); fill 27 Dec 16:00, 19:30, 21:30 and 28 Dec 08:30 (12:30 is taken). ready/ is empty. Story ideas not used: Malaysia BN leaves Anwar's government (126 of 218 MPs), Milei budget, Pakistan funeral bombing, Thailand migrants on islands.
-27 Dec 10:00 REEL topic (made 26 Dec evening), first choice: Ford and others fired people for AI, then asked the old engineers back (T5; check the facts and dates first; take a fresher story if there is one). Do not use it as a text post that day.
+(OLD, not used) 27 Dec 10:00 REEL topic: Ford and others fired people for AI, then asked the old engineers back (T5; check the facts and dates first; take a fresher story if there is one). Do not use it as a text post that day.
 Feedback Ling 26 Dec 15:57 on the wedding Reel: characters too cartoon / flat 2D / too simple, not enough useful information. Replaced the same day by a 3D, deeper version (reel/3d); next Reels follow LOOK and USEFUL INFORMATION in GUIDE.md.
 EIM-1 story: used as the Reel of 26 Dec 18:00. Do not use it again.
-Ideas found 26 Dec 11:00 (check again before writing): T2 five minutes with an AI chatbot made 29% drop a false belief (ScienceDaily 24 Dec); T2 financially secure people sleep 11 min more, 12,000+ people, JAMA Network Open; T3 Science magazine's Breakthrough of the Year = AI in maths, many proofs not yet checked by people; T5 Ford rehired 350 veteran engineers, Forrester 55% regret AI layoffs; T1 Bill Gates 4 Dec letter: many jobs gone for good, tax rules should favour people; T7 Thailand asked Shopee, Lazada, TikTok on 14 Dec to put fees back to January 2026 level until May 2027; T8 humanoid robots: how far are they (walking one from US$4,900, home robot NEO US$20,000, home deliveries still awaited), useful or gimmick; T9 Klarna: replaced staff with AI, then hired people again.
+OLD ideas, DO NOT USE the T2 / health / small-country ones (26 Dec 11:00): T2 five minutes with an AI chatbot made 29% drop a false belief (ScienceDaily 24 Dec); T2 financially secure people sleep 11 min more, 12,000+ people, JAMA Network Open; T3 Science magazine's Breakthrough of the Year = AI in maths, many proofs not yet checked by people; T5 Ford rehired 350 veteran engineers, Forrester 55% regret AI layoffs; T1 Bill Gates 4 Dec letter: many jobs gone for good, tax rules should favour people; T7 Thailand asked Shopee, Lazada, TikTok on 14 Dec to put fees back to January 2026 level until May 2027; T8 humanoid robots: how far are they (walking one from US$4,900, home robot NEO US$20,000, home deliveries still awaited), useful or gimmick; T9 Klarna: replaced staff with AI, then hired people again.
 Open stories: Weil fee ruling; Korea customs investigation; Japan parliament vote by March; Trump signing the chip bill, China's response; Meta appeal.
 
 Status 26 Dec 17:05: Korea, rental photos, Japan and loan posts are being edited in place: more line breaks, ending line without 繼續追 (queue ids edit-space-*).
@@ -34,10 +34,10 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | Reel | Style | Topic | Views | Viewers | 3-s views | Avg watch | Drop | Reactions / comments / follows |
 |---|---|---|---|---|---|---|---|---|
 | 26 Dec 18:00 | 3D character (not counted) | AI conscious? | | | | | | |
-| 27 Dec 10:00 | paper cut-out | | | | | | | |
-| 27 Dec 14:15 | paper cut-out | | | | | | | |
-| 27 Dec 18:00 | paper cut-out | | | | | | | |
-| 27 Dec 20:30 | cinematic 2D animation | | | | | | | |
+| 27 Dec 10:00 | paper cut-out | chip tracker law | | | | | | |
+| 27 Dec 14:15 | paper cut-out | AI experts quit | | | | | | |
+| 27 Dec 18:00 | paper cut-out | US shares -12% and back | | | | | | |
+| 27 Dec 20:30 | cinematic 2D animation | OpenAI data centre paused | | | | | | |
 | 28 Dec 10:00 | paper cut-out | | | | | | | |
 | 28 Dec 14:15 | paper cut-out | | | | | | | |
 | 28 Dec 18:00 | cinematic 2D animation | | | | | | | |
@@ -51,4 +51,4 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 30 Dec 18:00 | paper cut-out | | | | | | | |
 | 30 Dec 20:30 | paper cut-out | | | | | | | |
 Rule change Ling 26 Dec 17:19: 4 Reels a day, all textured paper cut-out for 4 days, no more full 3D.
-Reels 27 Dec (being made 26 Dec evening): 10:00 fired for AI, called back (Ford 350, Forrester 55%); 14:15 AI experts quit (TechCrunch 'pace-quitting'); 18:00 five minutes with AI changes minds (PNAS Nexus); 20:30 sleep habits and brain ageing (Alzheimer's & Dementia, 23,000 people). Do not use these for texts on 27 Dec.
+Reels 27 Dec (changed 26 Dec 18:35 after Ling's answers): 10:00 US tracker law for AI chips, Trump says he will sign (cause-and-effect; Al Jazeera, Yahoo News, Reuters); 14:15 AI experts quit (TechCrunch, no robots); 18:00 US shares fell almost 12% and came back (quick report; AP, Quartz, TheStreet, US Bank, Barrington); 20:30 OpenAI/SoftBank data centre funding paused (cinematic). Ford rehire and Musk wealth NOT chosen by Ling; Ford moved to 20 Jan 2027 14:00.
