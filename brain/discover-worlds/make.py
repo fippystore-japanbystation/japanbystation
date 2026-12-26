@@ -30,7 +30,7 @@ def place(i,t,city):
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
     if bk:
         if bk['t']=="If you'd rather have the transport sorted": bk=dict(bk,t="If you'd rather have the transport sorted, there are drift ice tours from Sapporo.")
-        u=bk['opts'][0][1];o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or 'See details on Klook'];USED[u.split('/')[-1]].append((i,bk['t']))
+        u=bk['opts'][0][1];o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or ('See the rooms on Expedia' if '/expedia/' in u else 'See details on Klook')];USED[u.split('/')[-1]].append((i,bk['t']))
     return o
 PH=json.load(open(R+'photos.json'))  # places without a photo in data.json: [file in art/, author + licence]
 USED=collections.defaultdict(list)
@@ -80,7 +80,7 @@ for c in ORD:
 SH=json.load(open(R+'sheets.json')) if os.path.exists(R+'sheets.json') else {}
 RP={i:q for t in RL.values() if isinstance(t,dict) for r in t.values() for i,q in r['places'].items()}
 def fig(f,e='',k=''):
-    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) else 'Photo: '+f[2]+', via Wikimedia Commons'
+    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) or 'via Expedia' in f[2] else 'Photo: '+f[2]+', via Wikimedia Commons'
     return f'<figure{k}><img src="{esc(s)}" alt="{esc(f[1])}"{e}><figcaption>{esc(cr)}</figcaption></figure>'
 # hotels we can really link to, by city; HOT_AREA = places that need another town (or none: None)
 HOT={'osaka':('Osaka','/go/expedia/osaka-hotels-by-budget'),'kyoto':('Kyoto','/go/expedia/kyoto-where-to-stay-first-trip'),'tokyo':('Tokyo','/go/expedia/tokyo-where-to-stay-first-trip'),'hokkaido':('Sapporo','/go/expedia/sapporo-where-to-stay-first-trip'),'fukuoka':('Fukuoka','/go/expedia/fukuoka-where-to-stay-first-trip'),'okinawa':('Naha','/go/expedia/naha-where-to-stay-do-you-need-a-car')}
@@ -134,7 +134,7 @@ def block(i,c,q,sheet,mid=True):
     A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
     nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and hotel(i,c)
-    long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid else ''
+    long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid and D[i].get('ty')!='stay' else ''  # a named hotel's page sells that hotel only
     A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
     Z=((f'<div class="more">{more}</div>' if sheet else f'<details data-i="{i}"><summary><span class="a">Tap for more details</span><span class="b">Hide details</span></summary>{more}</details>') if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
     if not p.get('b') and sheet:
@@ -175,6 +175,7 @@ LK=json.load(open(R+'dm_links.json'));DG=dict(LK['guides']);DK=dict(LK['keywords
 for c,t in json.load(open(R+'pages.json')).items():
     if c in CITY:
         for k,r in t.items(): reel(c,k,dict(title=r['title'],desc=r['intro'],intro=r['intro'],places={i:{} for i in r['places']},guide=['/'+r['guide'],'Read the full guide']));DG.setdefault(r['guide'],f'{c}/{k}/')
+exec(open(R+'stay.py').read())  # hotel comparison pages (hotels.json)
 MP=json.load(open('proto-discovery/tools/dm_discover_map.json'))['map'];IN={i:c for c in ORD for i in W[c]};solo=set()
 for k,v in MP.items():
     i=v.get('place') if isinstance(v,dict) and v.get('ready') and v.get('reviewed') else None

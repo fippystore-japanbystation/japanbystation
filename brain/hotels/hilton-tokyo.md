@@ -7,7 +7,7 @@ HOOK: Hilton Tokyo, Shinjuku: about 300 sq ft, when many rooms nearby are 120 to
 ABOUT (Ling 25 Dec 16:14-16:15: lively; lead with the small-room shock)
 The first surprise in Tokyo is often the hotel room. You open the door, put your suitcase down, and the floor is gone. Rooms of 100 to 200 square feet are normal here. One of you unpacks while the other sits on the bed and waits.
 
-If your budget allows it, this is where we'd spend a bit more. At Hilton Tokyo a standard twin is about 300 square feet (28 m²). Both suitcases open at the same time, the stroller has a corner, and nobody has to climb over anybody to reach the bathroom. It's an international hotel, so it feels familiar from the first minute, but the windows have Japanese paper screens. Slide them open and the towers of Shinjuku are right there.
+That's why this one is on our list. At Hilton Tokyo a standard twin is about 300 square feet (28 m²). Both suitcases open at the same time, the stroller has a corner, and nobody has to climb over anybody to reach the bathroom. It's an international hotel, so it feels familiar from the first minute, but the windows have Japanese paper screens. Slide them open and the towers of Shinjuku are right there.
 
 A DAY FROM HERE (new section, after the booking box)
 Morning: Shinjuku Central Park is next door, so the kids can run before breakfast. Then it's two minutes to the Marunouchi Line, or about ten on foot to Shinjuku Station.

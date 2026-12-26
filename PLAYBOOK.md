@@ -3946,3 +3946,8 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - The closing line now asks when they're going. When someone answers with a date or a plan, n8n stays quiet and the DM-reply task answers within its run: 2-3 short friendly messages. First react to their plan and give one useful thing for that month or city, then ONE booking that fits how soon they go. Going within about 4 weeks: tickets that sell out or need a date (Shibuya Sky, teamLab, USJ, day tours). Later than that: hotel for their city, or nothing to book yet, just help. Never push twice. Write the month they said in brain/dm-chat-log.md so we can see who goes soon.
 - Reels mix: must-book topics 2 a day (was 1), inside the same total; not more. In "skip these 3, go here" Reels at least one Go-here should be a place people book, when it's truly the better pick. Never a pure ticket/logistics "skip 3" (240 views).
 - Compare on 2 Jan: hotel clicks (Expedia, S.ab.hotel), Klook clicks, bookings, how many people answered the question.
+
+## THREE TOKYO HOTELS (main chat, 26 Dec 23:35; Ling approved the idea)
+- Text, script and three Facebook posts: brain/hotels/three-hotels.md. HOLD all of it until main chat writes "HOTEL PAGE LIVE" here. Main chat sets the DM link.
+- Reels run: after that line, make ONE test Reel from the script (own animation, no hotel photos). FB run: use the three posts, not on the same day.
+- Named-hotel text from now on: no room-type names, never "costs more", never "we stayed".
