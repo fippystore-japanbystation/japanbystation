@@ -1,0 +1,262 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "okinawa-winter-skip-these-3-go-here",
+ "format": "vs",
+ "test": "vs-skip",
+ "viral": false,
+ "keyword": "OKINAWAFIRST",
+ "guide": "okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there",
+ "music": "m_tokyostroll.mp3",
+ "series": "Okinawa this winter",
+ "angle": "city-edition",
+ "ending_kind": "city",
+ "opening_type": "f-skip-go-here",
+ "source": "main chat 26 Dec 09:00 / nightly review 26 Dec proposal 1 (crowd-contrast editions: Nagoya done, Hiroshima + Miyajima done, now Okinawa)",
+ "hook_type": "SKIP / GO HERE (wording A; last vs Reels were A Nagoya, A Kanazawa, D Nara, P Hiroshima). 3 pairs, all about the big draws of a first Okinawa trip: Shuri Castle busy 8:30-11 -> 12-14 or after 17 (park's own quiet hours); Churaumi 17:00 whale shark feeding by bus (last bus 17:15) -> 15:00 feeding; American Village in the morning -> late afternoon to sunset. First Okinawa vs Reel (whales already done in naha-okinawa-in-winter, 2 Dec, so not repeated).",
+ "opening_clip": "pexels:35282105 aerial of a long bridge over turquoise sea and a rocky islet, Okinawa (Kouri Bridge look; not labelled on screen), moving drone shot, first use",
+ "emph": [
+  "8:30",
+  "11",
+  "2",
+  "5",
+  "¥1,000",
+  "5:15",
+  "3",
+  "¥2,000",
+  "¥840"
+ ],
+ "pronounce": [
+  "Okinawa",
+  "Shuri",
+  "Churaumi",
+  "Kokusai"
+ ],
+ "promise": "vs Reel (SKIP / GO HERE), Okinawa edition. Facts only from our guides: shuri-castle-2026-seiden-reopened (checked 3 Dec, park site: ¥1,000 from 23 Nov 2026; interior needs a free timed slot booked online; park crowd forecast 8:30-11:00 busiest, 12:00-14:00 and after 17:00 quietest; Dec-Mar paid area 8:30-18:00, last entry 17:30; Shuri Station ~20 min uphill walk) · churaumi-aquarium-from-naha-without-a-car (checked 2 Dec, operators: Yanbaru Express from Kencho-kitaguchi on Kokusai-dori ~2 h 15, ¥2,000, no booking, IC cards OK; whale shark feeding 15:00 and 17:00; last Yanbaru Express back 17:15 from Kinen-koen-mae, ~10 min walk from the aquarium; 'Plan on the 15:00 one'; ticket ¥2,180, 8:30-18:30 until March) · american-village-chatan-from-naha-without-a-car-is-it-worth-it (checked 25 Dec, Okinawa Bus: routes 20/28/29/120 from Naha Bus Terminal ~1 h, ¥840, no booking; 'worth it as a half day that ends at sunset… not a full day'; last useful bus back ~21:00). DM OKINAWAFIRST = first-trip guide (how many nights, Naha or a resort, flights, airport to the city, car or not) = more than the Reel.",
+ "hook": {
+  "tag": "OKINAWA EDITION",
+  "lines": [
+   "Okinawa in winter?",
+   "Skip these 3, go here"
+  ],
+  "short": "Okinawa:|skip these 3"
+ },
+ "cover": {
+  "title": "Okinawa in winter?|[Skip these 3, go here]",
+  "category": "OKINAWA THIS WINTER",
+  "color": "sky",
+  "clip": "ok_35282105.mp4",
+  "t": 2.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ok_35282105.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Okinawa in winter? Skip these three, go here.",
+     "Okinawa in winter? Skip these 3. Go here."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ok_kofukumon.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Shuri Castle, 8:30–11 am"
+     }
+    ],
+    [
+     "ok_rokokumon.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Shuri, 12–2 or after 5 pm"
+     }
+    ],
+    [
+     "ok_zuisenmon.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Shuri Castle from eight thirty to eleven. The busiest hours.",
+     "1: Shuri Castle, 8:30 to 11? The busiest hours."
+    ],
+    [
+     "Go from noon to two, or after five. The park's own quiet hours.",
+     "Noon to 2, or after 5. The park's quiet hours."
+    ],
+    [
+     "A thousand yen. Book the free inside slot online.",
+     "¥1,000. Book the free inside slot online."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Shuri Castle, 12–2 or after 5",
+    "small": "¥1,000 · free inside slot, book online"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ok_ws_pelican.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Churaumi's 5 pm feeding, by bus"
+     }
+    ],
+    [
+     "ok_kuroshio_sora.jpg",
+     0
+    ],
+    [
+     "ok_yanbaru.jpg",
+     0
+    ],
+    [
+     "ok_ws_mokkie.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "The 3 pm feeding"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Churaumi's five p.m. whale shark feeding, by bus.",
+     "2: Churaumi's 5 pm whale shark feeding, by bus?"
+    ],
+    [
+     "The last bus back leaves at five fifteen.",
+     "Last bus back: 5:15."
+    ],
+    [
+     "Watch the three p.m. one. The bus is two thousand yen.",
+     "Watch the 3 pm one. Bus: ¥2,000."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Churaumi: the 3 pm feeding",
+    "small": "Bus ¥2,000 · last bus back 17:15"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ok_av_morning.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "American Village, morning"
+     }
+    ],
+    [
+     "ok_av_pano.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Late afternoon"
+     }
+    ],
+    [
+     "ok_33015661.mp4",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Stay for the sunset"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: American Village in the morning. It's not a full day.",
+     "3: American Village in the morning? Not a full day."
+    ],
+    [
+     "Go late afternoon, stay for sunset. One hour by bus, eight hundred forty yen.",
+     "Late afternoon, stay for sunset. 1 h by bus, ¥840."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "American Village at sunset",
+    "small": "Bus ¥840 · about 1 hour from Naha"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ok_27573428.mp4",
+     0
+    ],
+    [
+     "ok_9944800.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Okinawa guide.",
+     "Comment DM for our full Okinawa guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Okinawa in winter? Skip these 3, go here 🏯🦈\nOkinawa this winter\n\n1️⃣ Shuri Castle at 8:30–11 → noon to 2, or after 5 pm\nThe castle park's own crowd forecast says 8:30–11:00 is the busiest stretch, and 12:00–14:00 and after 17:00 are the quietest. Entry is ¥1,000 since the main hall reopened on 23 November; going inside the hall needs a timed slot, booked online at no extra cost. Winter hours: paid area 8:30–18:00, last entry 17:30. From Yui Rail Shuri Station it's about 20 minutes uphill on foot.\n\n2️⃣ Churaumi's 5 pm whale shark feeding by bus → the 3 pm one\nThe whale shark feeding in the Kuroshio Sea tank is at 15:00 and 17:00 (it can be cancelled if the animals aren't well). The last Yanbaru Express bus back to Naha leaves at 17:15 from Kinen-koen-mae, about 10 minutes' walk away, so plan on the 15:00 one. The bus from Kencho-kitaguchi on Kokusai-dori takes about 2 h 15, ¥2,000, no booking, IC cards OK. Aquarium ¥2,180.\n\n3️⃣ American Village in the morning → late afternoon, then the sunset\nIt's a half day, not a full one: free to walk around, best when the sun goes down and the lights come on. Route buses 20, 28, 29 or 120 from Naha Bus Terminal take about an hour, ¥840, no booking (the fare box gives no change). The last useful bus back to Naha is around 21:00.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Okinawa guide: how many days, Naha or a beach resort, and getting there from Tokyo or Osaka.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 岩崎智宏 (CC BY 4.0), pelican (CC BY-SA 2.0), Mokkie (CC BY-SA 3.0), そらみみ (CC BY-SA 4.0), Richard, enjoy my life! (CC BY-SA 2.0), Naha Mama Pavilionz (CC0), Toshihiro Matsui (CC BY-SA 3.0).\n\n#Okinawa #Naha #OkinawaTravel #JapanTravel #JapanWinter",
+ "clip_sources": {
+  "ok_35282105.mp4": "Pexels video 35282105 (aerial of a long ocean bridge, Okinawa tag, location Japan)",
+  "ok_kofukumon.jpg": "Commons: 広福門の入り口側.jpg (Shuri Castle Kofukumon, 23 Nov 2026), 岩崎智宏, CC BY 4.0",
+  "ok_rokokumon.jpg": "Commons: 漏刻門の階段下.jpg (Shuri Castle Rokokumon, 23 Nov 2026), 岩崎智宏, CC BY 4.0",
+  "ok_zuisenmon.jpg": "Commons: 瑞泉門の入り口側.jpg (Shuri Castle Zuisenmon, 23 Nov 2026), 岩崎智宏, CC BY 4.0",
+  "ok_ws_pelican.jpg": "Commons: Whale Shark - Churaumi aquarium, Okinawa, Japan.jpg, pelican, CC BY-SA 2.0",
+  "ok_ws_mokkie.jpg": "Commons: Whale shark at Churauma Aquarium, Okinawa.jpg, Mokkie, CC BY-SA 3.0",
+  "ok_yanbaru.jpg": "Commons: Yanbaru Express Bus Okinawa 230 A 12-21 20141215.jpg, Richard, enjoy my life!, CC BY-SA 2.0",
+  "ok_av_morning.jpg": "Commons: P 日本 Japan 沖繩 OKINAWA Mihama … American Village morning January 2025 R12S 01.jpg, Naha Mama Pavilionz, CC0",
+  "ok_av_pano.jpg": "Commons: American Village - panoramio.jpg, Toshihiro Matsui, CC BY-SA 3.0",
+  "ok_33015661.mp4": "Pexels video 33015661 (Okinawa coastline at sunset, aerial)",
+  "ok_27573428.mp4": "Pexels video 27573428 (Okinawa monorail cab view)",
+  "ok_9944800.mp4": "Pexels video 9944800 (Okinawa cityscape at night)",
+  "ok_kuroshio_sora.jpg": "Commons: Main tank of the Kuroshio Sea in Okinawa Churaumi Aquarium.JPG, そらみみ, CC BY-SA 4.0"
+ }
+}

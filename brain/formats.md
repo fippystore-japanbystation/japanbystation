@@ -100,6 +100,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 26 Dec 01:20 MYT: commons Kenrokuen in winter 01 → pexels 31150391 (kanazawa-winter-skip-these-3-go-here, f vs-skip)
 - 26 Dec 18:00 MYT: commons Nagoya csl snow piled up → pexels 19714341 (nagoya-first-time-skip-these-3-go-here, f vs-skip) · kyoto gifts re-title keeps 12463020
 - 26 Dec 23:55 MYT: pexels 32027895 (hiroshima-miyajima-packed-vs-worth-it, f vs P)
+- 26 Dec 21:10 MYT: pexels 35282105 (okinawa-winter-skip-these-3-go-here, f vs-skip)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)

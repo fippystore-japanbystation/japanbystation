@@ -1,0 +1,20 @@
+{
+ "slug": "okinawa-winter-skip-these-3-go-here",
+ "spec": "reel/specs/okinawa-winter-skip-these-3-go-here.json",
+ "video": "reel/out/okinawa-winter-skip-these-3-go-here.mp4",
+ "why_in_set": "vs Reel 26 Dec ~21:00 MYT, wording A (SKIP / GO HERE), first Okinawa vs edition (main chat 26 Dec 09:00 series: Nagoya, Hiroshima + Miyajima, Okinawa), 3 pairs: Shuri Castle 8:30-11 (park's busiest) -> 12-14 or after 17 (quiet hours, ¥1,000, free interior slot online); Churaumi 17:00 whale shark feeding by bus (last Yanbaru Express 17:15) -> 15:00 feeding (bus ¥2,000); American Village in the morning -> late afternoon to sunset (bus ~1 h, ¥840). 34.9 s, OKINAWAFIRST.",
+ "judge": {
+  "J1 visuals match each sentence (Kouri-type bridge aerial opener, Shuri Kofukumon with visitors, Rokokumon empty steps, Zuisenmon, Churaumi Kuroshio tank x3, Yanbaru Express bus, American Village from a hotel at 07:08, American Village by day, Okinawa coast at sunset, monorail cab, Okinawa night)": {
+   "pass": true,
+   "why": "labelled shots are the named places (Commons file names); the GO HERE whale-shark tag appears with the spoken 'Watch the 3 pm one' after re-ordering the k2 clips; sunset clip tagged only 'Stay for the sunset', not Chatan"
+  },
+  "J2 facts from our guides (shuri-castle-2026-seiden-reopened 3 Dec, churaumi-aquarium-from-naha-without-a-car 2 Dec, american-village-chatan 25 Dec)": {
+   "pass": true,
+   "why": "8:30-11 busiest / 12-14 + after 17 quietest, ¥1,000, free timed interior slot; feedings 15:00 + 17:00, last bus 17:15, ¥2,000; route bus ~1 h ¥840, half day ending at sunset"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "Shuri visitors small/mid-distance adults; aquarium crowds are silhouettes; monorail driver seen from behind; Kankaimon/Hoshinmon photos with a child not used"
+  }
+ }
+}
