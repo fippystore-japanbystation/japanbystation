@@ -1,1 +1,1 @@
-
+links.html	image alt missing/short: <img src="/icons/mb-usj.jpg" alt="" width="56" height="56">
