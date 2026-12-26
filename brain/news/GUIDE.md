@@ -1,6 +1,6 @@
 # 誰賺誰賠｜國際財經 — daily posts guide (separate from Japan by Station)
 Page: https://www.facebook.com/BeneathTheLedger (profile id 61597926095470). Report to Ling in simplified Chinese; posts are published in TRADITIONAL Chinese (Taiwan wording: 川普, 晶片, 飛彈, 煞車片, 網路).
-Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
+Ling's daily plan: 5 text posts + 2 Reels a day from 27 Dec 2026 (he asked for one more Reel, 26 Dec 13:48), published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
@@ -11,7 +11,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 6. Tell Ling in 3–5 short lines: titles + times, anything skipped.
 
 ## Posting times (Ling, 26 Dec 00:38; all MYT)
-- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reel: 10:00 (Ling, 26 Dec 00:44). Total 6 a day.
+- Text posts: 08:30, 12:30, 16:00, 19:30, 21:30. Reels: 10:00 (Ling, 26 Dec 00:44) and 18:00 (second Reel, from 27 Dec). Total 7 a day. The Reels are made in Ling's main chat, never by the morning text task. The two Reels are different stories and different types.
 - The morning run is at 07:41, so each run fills TODAY 12:30, 16:00, 19:30, 21:30 and TOMORROW 08:30. Skip slots already filled.
 - 26 Dec only: the first text post (Meta) is already scheduled at 09:00 and the Reel at 10:00. Leave both; do not add another morning post that day.
 
@@ -78,7 +78,8 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 - NO source line. Write the place's own time (美國時間 / 當地時間).
 - INVITE TO FOLLOW (Ling, 26 Dec 11:45, corrected 11:52 and 11:53): every new text post ends with one short, friendly line asking people to follow. The reason = we keep SHARING more interesting things that people should know: world events, AI, the economy, scientific research, anything of that kind. Do NOT say 每天更新 / 我們每天都會…, do NOT say 「講給你聽」, do NOT say 「想知道後來怎麼樣」. Examples: 「還有更多有趣、值得知道的事，我們會一直分享，歡迎追蹤我們。」「國際大事、AI、科學研究，有意思的我們都會分享，歡迎追蹤。」「這種大家應該知道的事，我們還會分享更多，喜歡就追蹤我們。」 Word it differently each time and name the field that fits the post (research post: 科學研究; AI post: AI 的新發展). Now and then the line may use the Page's own idea instead: 「真正的輸贏，往往藏在背後。我們會直接說出我們的看法，歡迎追蹤。」 Never promise to follow up every story (Ling, 26 Dec 12:06). Same idea for the ending of Reels (no 「每天一條」). Posts already scheduled stay as they are.
 - NEIGHBOUR ONCE (Ling, 26 Dec 10:17): he appears in ONE place per post, one short scene, never again later and never in the ending.
-- REPEATED EVENTS NEED FEELING (Ling, 26 Dec 10:54): when something has happened again and again (ceasefires, tariff delays, "last" deadlines, summits that end with nothing), do not report it flat as if it were new. Open with a tired, fed-up "又來了" feeling, e.g. 「又停火了。這次又能撐幾天？」, and say how many times it has happened (number and dates checked). A little emotion, like a person who has followed it for years. With deaths: angry or weary is fine, jokes are not.
+- FRESH EVENTS ONLY (Ling, 26 Dec 13:48, comes before everything else in this list): no more oil price posts or Reels. Do not write about things that just keep repeating: oil, gold, shares or currencies going up and down, another round of the same talks, another ordinary ceasefire or tariff delay. Test: did something happen that has NOT happened before, or is there a new fact that would surprise people? If it is only "up again / down again / again postponed", drop it. This also covers "about 2 economy / prices" in MIX: economy stories must be a new event (a new law, a company doing something odd, a first time, a record with a story behind it).
+- If a repeated event really has a new turn worth telling (e.g. a truce that becomes a real peace deal), write it with the tired "又來了" feeling of someone who has followed it for years (Ling, 26 Dec 10:54), never flat. With deaths: angry or weary is fine, jokes are not.
 - 我的看法 LONGER (Ling, 26 Dec 10:17 and 10:54): about 300 characters (250–340, count them), the deepest part of the post, in plain everyday words (Ling: deep, but simple and direct, no professional terms; if a term is needed, explain it the way you would tell a friend). Say the stance, the reason, the best argument of the other side and why it does or does not convince, what it means for ordinary people, and what we would do or watch next. No new facts there without a source.
 - 我鄰居 (Ling, 25 Dec 21:33; replaces earlier versions): a nameless third person, NOT a 100% comic character. Not needed in every post. Two modes:
   - Light story: he half-understands, repeats hearsay or has an odd idea; up to 2 short funny moments, new jokes every time. A wrong claim is followed by the facts.
