@@ -2099,7 +2099,32 @@ for _k9,_u9 in _DMW["keywords"].items():   # aliases copy their guide's keyword:
     if _k9 in _kw:
         _kw[_k9]=dict(_kw[_k9]); _kw[_k9].pop("disc",None)
         if _u9: _kw[_k9]["disc"]="https://japanbystation.com/discover/"+_u9
-open(f"{OUT}/keywords.json","w").write(_json.dumps(_kw,ensure_ascii=False,indent=1))
+# HOTEL LINE (Ling 26 Dec 22:01): a DM with nothing to book gets ONE booking line too: the place's own ticket/tour if Discover has one, else hotels in that town (Expedia). Only in keywords.json (n8n), so Facebook posts are unchanged.
+_HOTL=["Still need a place to stay in {c}? You can compare rooms for your dates in one search, with the map to check the walk to the station. It's on Expedia here if it helps:",
+       "If you haven't booked your hotel in {c} yet: one search shows the rooms for your dates, and you can sort them by price or area. It's on Expedia here if it helps:"]
+_HOTU={"osaka":("Osaka","osaka-hotels-by-budget"),"kyoto":("Kyoto","kyoto-where-to-stay-first-trip"),"tokyo":("Tokyo","tokyo-where-to-stay-first-trip"),"hokkaido":("Sapporo","sapporo-where-to-stay-first-trip"),"fukuoka":("Fukuoka","fukuoka-where-to-stay-first-trip"),"okinawa":("Naha","naha-where-to-stay-do-you-need-a-car"),"kanazawa":("Kanazawa","kanazawa-where-to-stay-station-korinbo"),"hakone":("Hakone","hakone-base-yumoto-gora-lake-ashi")}
+def _hotc(_s,_r):   # which town's hotels; None = no fitting link, the DM keeps the Discover line
+    if re.search(r"^(plan|shopping-guide)|hiroshima|miyajima|itsukushima|onomichi|okunoshima|nagoya|toyota|ghibli-park|takayama|nabana|scmaglev|hakodate|matsumae|tomamu|luxury-hotels|kawaguchi|kusatsu|atami|gala-yuzawa|disney-hotel|japan-luggage|japan-what-to-book|christmas-in-japan|japanese-christmas|quiet-spots",_s): return None
+    if "hakone" in _s or _s.startswith("gora-"): return "hakone"
+    if re.search("kanazawa|kenrokuen|higashi-chaya",_s): return "kanazawa"
+    if re.search("lake-biwa|omihachiman",_s): return "kyoto"
+    if re.search("nara|kobe|arima|akashi|asuka|takarazuka|wakayama|koyasan|yoshino|rokko",_s): return "osaka"
+    return _r if _r in _HOTU else None
+_dj=_json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"site","discover","data.json"))); _djp={p["id"]:p for p in _dj["places"]}
+_NOOWN={"tokyo-ic-card-or-subway-pass","pb-kawaguchi-bike","pb-nagasaki-day-trip","pb-beppu-hells","pb-kusatsu-onsen"}   # not about the place itself, or our own text says it is dearer
+_kwout={}; _hn=[0,0]
+for _k,_v in _kw.items():
+    _kwout[_k]=_v
+    if not isinstance(_v,dict) or _v.get("book") or not _v.get("url"): continue
+    _d=_v.get("disc") or ""; _i=_d.split("see=")[1] if "?see=" in _d else _d.rstrip("/").split("/")[-1]
+    _b=_djp.get(_i,{}).get("bk"); _B=_dj["books"].get(_b) if _b and _b not in _NOOWN else None
+    if _B and _B.get("opts") and "/go/klook/" in _B["opts"][0][1]:
+        _x=_B["t"].rstrip()+(" Here it is if it helps:" if "on Klook" in _B["t"] else " It's on Klook here if it helps:")
+        _kwout[_k]=dict(_v,book={"text":_x,"lines":[_x],"url":_B["opts"][0][1]}); _hn[0]+=1; continue
+    _c=_hotc(_v["url"].split(".com/")[-1],_v.get("region"))
+    if _c: _l=[x.replace("{c}",_HOTU[_c][0]) for x in _HOTL]; _kwout[_k]=dict(_v,book={"text":_l[0],"lines":_l,"url":"https://japanbystation.com/go/expedia/"+_HOTU[_c][1],"partner":"hotel"}); _hn[1]+=1
+print("DM booking lines added: own ticket",_hn[0],"hotel",_hn[1],"| still none",sum(1 for v in _kwout.values() if isinstance(v,dict) and not v.get("book")))
+open(f"{OUT}/keywords.json","w").write(_json.dumps(_kwout,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 
 # designed Facebook images (fbimg.py) are published at /fbimg/<id>.jpg
