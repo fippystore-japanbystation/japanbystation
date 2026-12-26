@@ -1,0 +1,2 @@
+Paper cut-out + cinematic Reel kit (26 Dec 2026). No drawn characters. Steps: write lines in scripts.py -> dl.sh (voice) -> check_voice.py -> align.py r -> audio.py r -> stills (web/film.mjs) -> film.sh r -> push mp4 to news-media (<95 MB) -> queue.json.
+g = chip law (cause-and-effect sample), h = US shares (quick report sample), d = cinematic sample (cine.js). lib_news.js = chip, pin, law paper, price board. Photos: Pexels ids in NEED.p, downloaded to ph/.

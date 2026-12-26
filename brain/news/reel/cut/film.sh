@@ -1,0 +1,1 @@
+r=$1; cd /home/claude/cut/web; RR=$r node film.mjs film 0 99999 ../out/$r.mp4 && cd ../out && ffmpeg -v error -y -i $r.mp4 -i ../mix-$r.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart $r-final.mp4 && echo OK $r $(date +%T) $(stat -c %s $r-final.mp4)
