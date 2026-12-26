@@ -184,8 +184,8 @@
     "What you'll find in there: Catching the 14:58 train? Ride to the bridge and back. Got until 16:48? Take the north shore to Oishi Park. Windy? The Red Line bus does it in 27 minutes."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawaguchi-bike/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kawaguchi-bike/"
  },
  "EXCURSION": {
   "url": "https://japanbystation.com/tokyo-to-kawaguchiko-big-suitcase-bus-or-train",
@@ -388,8 +388,8 @@
     "What you'll find in there: Hankyu to Itami + city bus 25 = ¥490 each way. Best day: go out via the airport deck, back via the bus."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/itami-sky-park/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/itami-sky-park/"
  },
  "YANAKA": {
   "url": "https://japanbystation.com/yanaka-ginza-which-direction",
@@ -401,8 +401,8 @@
     "What you'll find in there: Nippori → down the Yuyake Dandan steps → Sendagi. Reverse it and the steps come last, uphill."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=yanaka-ginza",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=yanaka-ginza"
  },
  "FUKAGAWA": {
   "url": "https://japanbystation.com/monzen-nakacho-market-day",
@@ -414,8 +414,8 @@
     "What you'll find in there: Quiet morning: a Tuesday–Friday that isn't the 1st, 15th or 28th. Antiques: Sunday 27 Dec, then 10, 24 and 31 Jan 2027."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/fukagawa-fudoson/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/fukagawa-fudoson/"
  },
  "NIFREL": {
   "url": "https://japanbystation.com/nifrel-two-hours",
@@ -476,8 +476,8 @@
     "What you'll find in there: Free sharpening demo every Friday 13:30–15:00, no booking. Forges want 10–15 days' notice."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/sakai-crafts/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/sakai-crafts/"
  },
  "NAKAZAKI": {
   "url": "https://japanbystation.com/nakazakicho-vs-umeda-hotel",
@@ -508,7 +508,6 @@
     "What you'll find in there: Inside the main hall: go early. Lit-up photos: go after dinner. Nakamise shops: midday."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=sensoji",
   "book": {
    "text": "If you want the kimono photos: you can book a kimono rental in Asakusa, early slots are best for the quiet morning. It's on Klook here if it helps:",
    "lines": [
@@ -521,7 +520,8 @@
    "pick": "go early for the main hall, after dinner for the lit-up photos.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=sensoji"
  },
  "GARDEN": {
   "url": "https://japanbystation.com/shinjuku-two-hours-before-dinner",
@@ -583,8 +583,8 @@
     "What you'll find in there: Umeda at 13:00 works: falls by 14:15, back before dark. The shorter walk, and the Christmas light-up on 24–27 December."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/minoh-falls/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/minoh-falls/"
  },
  "SCRAMBLE": {
   "url": "https://japanbystation.com/shibuya-crossing-view",
@@ -596,8 +596,8 @@
     "What you'll find in there: Free from Hachiko Square, a drink for the Starbucks window, ¥1,800 for the MAG8 rooftop or ¥2,700+ for Shibuya Sky. Which view fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=shibuya-crossing",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=shibuya-crossing"
  },
  "SHINJUKU": {
   "url": "https://japanbystation.com/shinjuku-which-station",
@@ -626,8 +626,8 @@
     "What you'll find in there: ¥500 cup on the day, a 70-minute noodle workshop you must book, or the free museum. Which one fits your visit."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=cup-noodles",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=cup-noodles"
  },
  "PRIVACY": {
   "url": "https://japanbystation.com/namba-5000-yen-private-room",
@@ -851,8 +851,8 @@
     "What you'll find in there: What the paid escalator really covers, the boat that saves the climb back, and a flat shore day with an island view."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/enoshima/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/enoshima/"
  },
  "INARI": {
   "url": "https://japanbystation.com/fushimi-inari-dawn-day-or-after-dark",
@@ -864,8 +864,8 @@
     "What you'll find in there: Dawn for empty torii, the afternoon only if you climb past Yotsutsuji, and after dark only on the lit lower paths."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=fushimi-inari",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=fushimi-inari"
  },
  "ROPEWAY": {
   "url": "https://japanbystation.com/gora-to-lake-ashi-bus-or-ropeway",
@@ -912,8 +912,8 @@
     "What you'll find in there: Hase's temples close around 16:30, the sun sets around then in winter and Hachimangu stays open to 20:00. Do them in that order."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kamakura/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kamakura/"
  },
  "HARUKA": {
   "url": "https://japanbystation.com/kansai-airport-to-kyoto",
@@ -1151,8 +1151,8 @@
     "What you'll find in there: No bus links the falls and the daruma temple. Ride up to Katsuo-ji, walk 80 minutes downhill past the falls instead."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/katsuoji/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/katsuoji/"
  },
  "NABANA": {
   "url": "https://japanbystation.com/nabana-no-sato-illumination-2026",
@@ -1186,7 +1186,6 @@
     "We go through the half-day and the overnight version, what time the canal lamps come on, and which one fits winter."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/otaru-day/",
   "dml": {},
   "book": {
    "text": "If you're a group and want some snow play too: there's a day tour from Sapporo with Otaru canal, Shiroi Koibito Park and a snow park in one day. It needs 4 or more people to run. It's on Klook here if it helps:",
@@ -1200,7 +1199,8 @@
    "pick": "go after lunch and stay until the canal lamps come on at about four.",
    "label": "Full route from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/otaru-day/"
  },
  "ODORI": {
   "url": "https://japanbystation.com/sapporo-in-december-2026",
@@ -1588,7 +1588,6 @@
     "What you'll find in there: Exit 14, about 3 minutes. Plus the lift, the right train car, and what's covered up until spring 2027."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=dotonbori",
   "book": {
    "text": "Fun one while you're there: a short boat ride under the Dotonbori bridges, a few minutes from the exit. It's on Klook here if it helps:",
    "lines": [
@@ -1601,7 +1600,8 @@
    "pick": "take Exit 14, it's about 3 minutes.",
    "label": "Full guide"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=dotonbori"
  },
  "HACHIKO": {
   "url": "https://japanbystation.com/food-near-shibuya-station",
@@ -1660,8 +1660,8 @@
     "What you'll find in there: Dazaifu is 28 minutes and ¥480 from Tenjin. Yanagawa's kotatsu boats and Itoshima's oyster huts need more time: which half-day escape fits."
    ]
   },
-  "disc": "https://japanbystation.com/discover/fukuoka/?see=yanagawa-boat",
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/?see=yanagawa-boat"
  },
  "NAGASAKI": {
   "url": "https://japanbystation.com/hakata-to-nagasaki-relay-kamome",
@@ -1743,13 +1743,13 @@
     "What you'll find in there: 17°C in January, a 22°C sea, humpback whales off the Kerama Islands and Japan's first cherry blossoms: who winter Okinawa suits, and who it doesn't."
    ]
   },
-  "disc": "https://japanbystation.com/discover/okinawa/?see=zamami-whale-watching",
   "dm": {
    "short": "Okinawa in winter",
    "pick": "go for the humpback whales off Kerama, from late December.",
    "label": "Full guide"
   },
-  "region": "okinawa"
+  "region": "okinawa",
+  "disc": "https://japanbystation.com/discover/okinawa/?see=zamami-whale-watching"
  },
  "KAKINOHA": {
   "url": "https://japanbystation.com/nara-local-food-chagayu-kakinoha",
@@ -1905,14 +1905,14 @@
     "What you'll find in there: Crackers only, one at a time, no teasing. 110 people were hurt in 9 months, 73% of them visitors from abroad."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/nara-deer/",
   "book": {
    "text": "If you want it easy: Nara day tours from Osaka or Kyoto with a guide who knows where the deer gather, plus Todai-ji and Kasuga Taisha in one morning. It's on Klook here if it helps:",
    "lines": [
     "If you want it easy: Nara day tours from Osaka or Kyoto with a guide who knows where the deer gather, plus Todai-ji and Kasuga Taisha in one morning. It's on Klook here if it helps:"
    ],
    "url": "https://japanbystation.com/go/klook/nara-deer-rules-crackers-bowing"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/nara-deer/"
  },
  "WAKAKUSA": {
   "url": "https://japanbystation.com/nara-in-winter-2026-2027",
@@ -2007,8 +2007,8 @@
     "What you'll find in there: Bamboo by 8:30, Tenryu-ji at opening, then north to a hilltop villa garden with matcha while everyone else heads for the bridge."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/arashiyama/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=okochi-sanso"
  },
  "DAIMARU": {
   "url": "https://japanbystation.com/daimaru-sapporo-food-hall",
@@ -2156,8 +2156,8 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/uji/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/uji/"
  },
  "FUSHIMI": {
   "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
@@ -2169,8 +2169,8 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/uji/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/fushimi/"
  },
  "OHARA": {
   "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
@@ -2182,8 +2182,8 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/uji/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=sanzen-in"
  },
  "KURAMA": {
   "url": "https://japanbystation.com/kyoto-half-day-uji-fushimi-ohara-kurama",
@@ -2195,8 +2195,8 @@
     "What you'll find in there: Fushimi is 10 minutes away, Uji 24, Ohara about an hour, Kurama–Kibune a real hike. Which half day fits you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/uji/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kurama-kibune"
  },
  "TORII": {
   "url": "https://japanbystation.com/miyajima-at-night-last-ferry-winter",
@@ -2613,7 +2613,6 @@
     "What you'll find in there: ¥1,200 buys an 8-floor museum, a 50 m view and Toyotomi's buried walls. Short on time? The park is free."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=osaka-castle",
   "book": {
    "text": "If you decide to go inside: with a ticket bought ahead you walk past the ticket counter queue, which gets long on busy days. It's on Klook here if it helps:",
    "lines": [
@@ -2626,7 +2625,8 @@
    "pick": "short on time? The park is free and the walls are the best part.",
    "label": "Full guide"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=osaka-castle"
  },
  "MIDOSUJI": {
   "url": "https://japanbystation.com/osaka-winter-lights-2026",
@@ -2858,8 +2858,8 @@
     "What you'll find in there: B1 outside the Yaesu gates, 10:00–20:30, 33 shops: where Tokyo Character Street is and how long to allow before your train."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=character-street",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=character-street"
  },
  "MARUNOUCHI": {
   "url": "https://japanbystation.com/tokyo-winter-illuminations-2026",
@@ -2931,7 +2931,6 @@
     "We cover which ticket to book first, how getting into Super Nintendo World works, and the train to take."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/usj/",
   "dml": {},
   "book": {
    "text": "If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:",
@@ -2945,7 +2944,8 @@
    "pick": "buy your Studio Pass early, prices only go up as a date sells.",
    "label": "What to book"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/usj/"
  },
  "UNIVERSAL": {
   "url": "https://japanbystation.com/usj-tickets-what-to-book",
@@ -2955,7 +2955,6 @@
     "We cover which ticket to book first, how getting into Super Nintendo World works, and the train to take."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/usj/",
   "dml": {},
   "book": {
    "text": "If Super Nintendo World is a must: there are Express Passes that include timed entry to it and cut the long ride queues, and they can sell out on busy days, so check your date early. It's on Klook here if it helps:",
@@ -2969,7 +2968,8 @@
    "pick": "buy your Studio Pass early, prices only go up as a date sells.",
    "label": "What to book"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/usj/"
  },
  "UENO": {
   "url": "https://japanbystation.com/food-near-ueno-station",
@@ -3177,8 +3177,8 @@
     "What you'll find in there: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/"
  },
  "ODAIBA": {
   "url": "https://japanbystation.com/tokyo-half-day-kamakura-yokohama-kawagoe-odaiba",
@@ -3190,7 +3190,6 @@
     "What you'll find in there: Odaiba for ¥650 return, Kawagoe's old warehouses, Yokohama by the water or Kamakura's Great Buddha: what four hours buys you from Tokyo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/",
   "region": "tokyo"
  },
  "NIKKO": {
@@ -3368,8 +3367,8 @@
     "What you'll find in there: Two hours in Atami cost about ¥1,970 extra between Tokyo and Kyoto. Lunch by the station is easy; the sea needs a taxi back up the hill."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/atami/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/atami/"
  },
  "GINZA": {
   "url": "https://japanbystation.com/ginza-food-halls-mitsukoshi-matsuya-ginza-six",
@@ -3401,7 +3400,6 @@
     "What you'll find in there: Kids' rides are ¥300–600 each and the pass is ¥2,100 for under-6s, so an afternoon of 3–5 small rides is cheaper pay-as-you-go."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/hirakata-park/",
   "book": {
    "text": "You can get the entry e-ticket in English before you go (ride tickets are still bought inside on the day). It's on Klook here if it helps:",
    "lines": [
@@ -3409,7 +3407,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/hirakata-park-after-lunch-pass-or-pay"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/hirakata-park/"
  },
  "HIRAPA": {
   "url": "https://japanbystation.com/hirakata-park-after-lunch-pass-or-pay-per-ride",
@@ -3421,7 +3420,6 @@
     "What you'll find in there: Kids' rides are ¥300–600 each and the pass is ¥2,100 for under-6s, so an afternoon of 3–5 small rides is cheaper pay-as-you-go."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/hirakata-park/",
   "book": {
    "text": "You can get the entry e-ticket in English before you go (ride tickets are still bought inside on the day). It's on Klook here if it helps:",
    "lines": [
@@ -3429,7 +3427,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/hirakata-park-after-lunch-pass-or-pay"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/hirakata-park/"
  },
  "HONKAWAGOE": {
   "url": "https://japanbystation.com/kawagoe-with-parents-which-station",
@@ -3441,8 +3440,8 @@
     "What you'll find in there: Hon-Kawagoe plus a 4-minute bus beats a 25-minute walk from Kawagoe Station. Then walk the old street one way and ride home from the far end."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/"
  },
  "KOEDO": {
   "url": "https://japanbystation.com/kawagoe-with-parents-which-station",
@@ -3454,8 +3453,8 @@
     "What you'll find in there: Hon-Kawagoe plus a 4-minute bus beats a 25-minute walk from Kawagoe Station. Then walk the old street one way and ride home from the far end."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kawagoe/"
  },
  "KITAHAMA": {
   "url": "https://japanbystation.com/kitahama-sunday-breakfast-by-the-river",
@@ -3479,8 +3478,8 @@
     "What you'll find in there: Split at the top of the cable car: hikers reach the summit in about 40 minutes, everyone else takes the gentle slope to Yakuoin temple. Meet for soba by the station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/takao/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/takao/"
  },
  "NAMBAFOOD": {
   "url": "https://japanbystation.com/namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
@@ -3516,7 +3515,6 @@
     "What you'll find in there: Yes in one day: 7:50 from Asakusa, Toshogu by 10:00, a lake bus by 13:30, Kegon Falls, and the 17:44 SPACIA X home. Here's when to drop the lake."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/nikko/",
   "book": {
    "text": "If it helps, here's the direct link on Klook to book a Nikko day tour from Tokyo:",
    "lines": [
@@ -3530,7 +3528,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/nikko-and-lake-chuzenji-in-one-day"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/nikko/"
  },
  "KEGON": {
   "url": "https://japanbystation.com/nikko-and-lake-chuzenji-in-one-day",
@@ -3542,7 +3541,6 @@
     "What you'll find in there: Yes in one day: 7:50 from Asakusa, Toshogu by 10:00, a lake bus by 13:30, Kegon Falls, and the 17:44 SPACIA X home. Here's when to drop the lake."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/nikko/",
   "book": {
    "text": "If it helps, here's the direct link on Klook to book a Nikko day tour from Tokyo:",
    "lines": [
@@ -3556,7 +3554,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/nikko-and-lake-chuzenji-in-one-day"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/nikko/"
  },
  "NODA": {
   "url": "https://japanbystation.com/noda-osaka-base-for-umeda",
@@ -3611,8 +3610,8 @@
     "What you'll find in there: Settsukyo is 35 minutes and ¥510 from Osaka Station. Buses back run every few minutes; in winter, plan around the 16:50 sunset instead."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/settsukyo/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/settsukyo/"
  },
  "TAKATSUKI": {
   "url": "https://japanbystation.com/settsukyo-half-day-from-osaka",
@@ -3624,8 +3623,8 @@
     "What you'll find in there: Settsukyo is 35 minutes and ¥510 from Osaka Station. Buses back run every few minutes; in winter, plan around the 16:50 sunset instead."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/settsukyo/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/settsukyo/"
  },
  "SHINSAIBASHI": {
   "url": "https://japanbystation.com/shinsaibashi-15000-yen-room-two-suitcases",
@@ -3673,8 +3672,8 @@
     "What you'll find in there: If you only eat one Tokyo-born dish, make it monja: cook it yourself at the table in Tsukishima, at a shop from 1950 or one where staff do it for you."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=monja-street",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=monja-street"
  },
  "IKAYAKI": {
   "url": "https://japanbystation.com/umeda-food-halls-hankyu-or-hanshin",
@@ -3750,7 +3749,6 @@
     "We cover the penguin walk times, the early closing and how to get there from Sapporo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo",
   "dml": {},
   "book": {
    "text": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:",
@@ -3764,7 +3762,8 @@
    "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo"
  },
  "PENGUIN": {
   "url": "https://japanbystation.com/asahiyama-zoo-in-winter-from-sapporo",
@@ -3774,7 +3773,6 @@
     "We cover the penguin walk times, the early closing and how to get there from Sapporo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo",
   "dml": {},
   "book": {
    "text": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:",
@@ -3788,7 +3786,8 @@
    "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo"
  },
  "PENGUINS": {
   "url": "https://japanbystation.com/asahiyama-zoo-in-winter-from-sapporo",
@@ -3798,7 +3797,6 @@
     "We cover the penguin walk times, the early closing and how to get there from Sapporo."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo",
   "dml": {},
   "book": {
    "text": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick. It's on Klook here if it helps:",
@@ -3812,7 +3810,8 @@
    "pick": "leave Sapporo early, the zoo shuts at 3:30 pm in winter.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=asahiyama-zoo"
  },
  "FURANO": {
   "url": "https://japanbystation.com/furano-in-winter-from-sapporo",
@@ -3870,7 +3869,6 @@
     "We cover free wine tasting, butter making, Ningle Terrace at dusk, and how to get there in winter."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/furano-winter/",
   "dml": {},
   "book": {
    "text": "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark. It's on Klook here if it helps:",
@@ -3884,7 +3882,8 @@
    "pick": "be at Ningle Terrace at dusk, when the cabins light up.",
    "label": "Full route from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=ningle-terrace"
  },
  "KAIYUKAN": {
   "url": "https://japanbystation.com/kaiyukan-dinner-after-the-aquarium",
@@ -3939,8 +3938,8 @@
     "What you'll find in there: Kishiwada is 26 minutes and ¥540 from Namba: a ¥300 castle, the danjiri float museum for rainy days, and kashimin-yaki for lunch."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/kishiwada-castle/",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/kishiwada-castle/"
  },
  "KOBEBEEF": {
   "url": "https://japanbystation.com/kobe-beef-8000-yen-lunch-or-dinner",
@@ -4000,14 +3999,14 @@
     "What you'll find in there: Hakutsuru, then Kiku-Masamune 10 minutes away: both free, both close at 16:30, so be in Sumiyoshi by 14:30."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/nada-sake/",
   "book": {
    "text": "If you want the tastings explained: there's a sake brewery walking tour in Nada with an English-speaking guide. The museums are free without one too. It's on Klook here if it helps:",
    "lines": [
     "If you want the tastings explained: there's a sake brewery walking tour in Nada with an English-speaking guide. The museums are free without one too. It's on Klook here if it helps:"
    ],
    "url": "https://japanbystation.com/go/klook/nada-sake-two-breweries-after-lunch"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/nada-sake/"
  },
  "OTEMON": {
   "url": "https://japanbystation.com/osaka-castle-which-side-to-stay",
@@ -4257,7 +4256,6 @@
     "What you'll find in there: From Osaka you get about 6 hours at Amanohashidate (10:39–16:53) for ¥11,590 return: enough for one viewpoint and the sandbar, or a bike-and-boat crossing to Kasamatsu."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/amanohashidate/",
   "book": {
    "text": "Easier way: day tours from Osaka or Kyoto with the transport sorted, and many add Ine's boathouses, which are hard to fit in by train. It's on Klook here if it helps:",
    "lines": [
@@ -4265,7 +4263,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/amanohashidate-day-trip-from-osaka-how"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/amanohashidate/"
  },
  "AMANOHASHIDATE": {
   "url": "https://japanbystation.com/amanohashidate-day-trip-from-osaka-how-much-time",
@@ -4277,7 +4276,6 @@
     "What you'll find in there: From Osaka you get about 6 hours at Amanohashidate (10:39–16:53) for ¥11,590 return: enough for one viewpoint and the sandbar, or a bike-and-boat crossing to Kasamatsu."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/amanohashidate/",
   "book": {
    "text": "Easier way: day tours from Osaka or Kyoto with the transport sorted, and many add Ine's boathouses, which are hard to fit in by train. It's on Klook here if it helps:",
    "lines": [
@@ -4285,7 +4283,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/amanohashidate-day-trip-from-osaka-how"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/amanohashidate/"
  },
  "BAMBOO": {
   "url": "https://japanbystation.com/arashiyama-overnight-for-first-light",
@@ -4340,7 +4339,6 @@
     "What you'll find in there: Morning start: shrine first. After noon: sake first (last entry 16:00), shrine at dusk. Full hike + sake fits only from about 9:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=gekkeikan",
   "book": {
    "text": "If you want more than the museum: there are Fushimi sake tours with an English-speaking guide and more breweries. It's on Klook here if it helps:",
    "lines": [
@@ -4348,7 +4346,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/fushimi-inari-and-sake-district-which"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=gekkeikan"
  },
  "SAKE": {
   "url": "https://japanbystation.com/fushimi-inari-and-sake-district-which-order",
@@ -4380,7 +4379,6 @@
     "What you'll find in there: Castle + garden + lunch fits: leave Osaka at 9:06, be back on the 16:41 (Osaka 17:43). Decide on the garden by 14:45."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/himeji-castle/",
   "book": {
    "text": "You can get the Himeji Castle ticket ahead and skip the counter line in the morning. It's on Klook here if it helps:",
    "lines": [
@@ -4392,7 +4390,8 @@
    "short": "Himeji Castle",
    "pick": "be on the 16:41 train back and you're in Osaka by six.",
    "label": "Full plan"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/osaka/himeji-castle/"
  },
  "SPLURGE": {
   "url": "https://japanbystation.com/hokkaido-luxury-hotels-winter",
@@ -4440,8 +4439,8 @@
     "What you'll find in there: Komyo-ji without a car: bus ¥230 from JR Nagaokakyo, about twice an hour back, free entry outside autumn. Add Nagaoka Tenmangu's pond."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/komyo-ji/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/komyo-ji/"
  },
  "NAGAOKAKYO": {
   "url": "https://japanbystation.com/komyo-ji-nagaokakyo-without-a-car",
@@ -4453,8 +4452,8 @@
     "What you'll find in there: Komyo-ji without a car: bus ¥230 from JR Nagaokakyo, about twice an hour back, free entry outside autumn. Add Nagaoka Tenmangu's pond."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/komyo-ji/",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/komyo-ji/"
  },
  "BIWAKO": {
   "url": "https://japanbystation.com/lake-biwa-which-station-for-the-water",
@@ -4523,7 +4522,6 @@
     "What you'll find in there: Ski-in/ski-out at Hanazono with a ski valet, night skiing till 8 pm, and suites with a private onsen. In photos."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/park-hyatt-niseko/",
   "book": {
    "text": "If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:",
    "lines": [
@@ -4531,7 +4529,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/park-hyatt-niseko-hanazono-ski-stay"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/park-hyatt-niseko/"
  },
  "NISEKOHOTEL": {
   "url": "https://japanbystation.com/park-hyatt-niseko-hanazono-ski-stay",
@@ -4543,7 +4542,6 @@
     "What you'll find in there: Ski-in/ski-out at Hanazono with a ski valet, night skiing till 8 pm, and suites with a private onsen. In photos."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/park-hyatt-niseko/",
   "book": {
    "text": "If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:",
    "lines": [
@@ -4551,7 +4549,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/park-hyatt-niseko-hanazono-ski-stay"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/park-hyatt-niseko/"
  },
  "HANAZONO": {
   "url": "https://japanbystation.com/park-hyatt-niseko-hanazono-ski-stay",
@@ -4563,7 +4562,6 @@
     "What you'll find in there: Ski-in/ski-out at Hanazono with a ski valet, night skiing till 8 pm, and suites with a private onsen. In photos."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/park-hyatt-niseko/",
   "book": {
    "text": "If Park Hyatt is the one: you can check rooms and prices for your dates there, right at the Hanazono side of the mountain. It's on Klook here if it helps:",
    "lines": [
@@ -4571,7 +4569,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/park-hyatt-niseko-hanazono-ski-stay"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/park-hyatt-niseko/"
  },
  "TAKARAZUKA": {
   "url": "https://japanbystation.com/takarazuka-half-day-without-a-theatre-ticket",
@@ -4645,7 +4644,6 @@
     "What you'll find in there: Noon start: JR from Osaka 12:00 → Uji 13:07 (¥960). Temple first for a Phoenix Hall slot, matcha before the 16:00 cut-off."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=byodoin",
   "book": {
    "text": "Nice add-on in Uji: you can grind or whisk your own matcha with a host, booked ahead for a set time. It's on Klook here if it helps:",
    "lines": [
@@ -4653,7 +4651,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/uji-noon-start-byodoin-or-matcha-first"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=byodoin"
  },
  "MATCHA": {
   "url": "https://japanbystation.com/uji-noon-start-byodoin-or-matcha-first",
@@ -4769,7 +4768,6 @@
     "What you'll find in there: The free night lights, what you see once snow settles, the last bus back at 18:05, and when an evening tour from Sapporo is easier."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond",
   "book": {
    "text": "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:",
    "lines": [
@@ -4782,7 +4780,8 @@
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond"
  },
  "BLUEPOND": {
   "url": "https://japanbystation.com/biei-blue-pond-winter-from-sapporo",
@@ -4794,7 +4793,6 @@
     "What you'll find in there: The free night lights, what you see once snow settles, the last bus back at 18:05, and when an evening tour from Sapporo is easier."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond",
   "book": {
    "text": "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:",
    "lines": [
@@ -4807,7 +4805,8 @@
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond"
  },
  "AOIIKE": {
   "url": "https://japanbystation.com/biei-blue-pond-winter-from-sapporo",
@@ -4819,7 +4818,6 @@
     "What you'll find in there: The free night lights, what you see once snow settles, the last bus back at 18:05, and when an evening tour from Sapporo is easier."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond",
   "book": {
    "text": "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:",
    "lines": [
@@ -4832,7 +4830,8 @@
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond"
  },
  "SNOWTREE": {
   "url": "https://japanbystation.com/biei-blue-pond-winter-from-sapporo",
@@ -4844,7 +4843,6 @@
     "What you'll find in there: The free night lights, what you see once snow settles, the last bus back at 18:05, and when an evening tour from Sapporo is easier."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond",
   "book": {
    "text": "Btw getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow. It's on Klook here if it helps:",
    "lines": [
@@ -4857,7 +4855,8 @@
    "pick": "check the last bus back, it leaves at 18:05.",
    "label": "Full plan from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=blue-pond"
  },
  "NOZOMI": {
   "url": "https://japanbystation.com/hiroshima-day-trip-from-osaka-or-kyoto",
@@ -4933,7 +4932,6 @@
     "What you'll find in there: Shinkansen to Nagano, then the Ex24 bus (¥6,800 with entry, book online). Tokyo 6:16 puts you at the monkeys soon after 9:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/snow-monkeys/",
   "book": {
    "text": "If you'd rather skip the bullet train, the bus pass and the icy trail planning: there's a day coach tour from Shinjuku with an English guide that includes the park ticket, about 2 hours with the monkeys and a beef sukiyaki lunch, back in Shinjuku around 20:00. It's on Klook here if it helps:",
    "lines": [
@@ -4945,7 +4943,8 @@
    "short": "snow monkeys from Tokyo",
    "pick": "take the 6:16 from Tokyo to see them soon after 9:00.",
    "label": "Full route"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/tokyo/snow-monkeys/"
  },
  "JIGOKUDANI": {
   "url": "https://japanbystation.com/jigokudani-snow-monkeys-from-tokyo",
@@ -4957,7 +4956,6 @@
     "What you'll find in there: Shinkansen to Nagano, then the Ex24 bus (¥6,800 with entry, book online). Tokyo 6:16 puts you at the monkeys soon after 9:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/snow-monkeys/",
   "book": {
    "text": "If you'd rather skip the bullet train, the bus pass and the icy trail planning: there's a day coach tour from Shinjuku with an English guide that includes the park ticket, about 2 hours with the monkeys and a beef sukiyaki lunch, back in Shinjuku around 20:00. It's on Klook here if it helps:",
    "lines": [
@@ -4969,7 +4967,8 @@
    "short": "snow monkeys from Tokyo",
    "pick": "take the 6:16 from Tokyo to see them soon after 9:00.",
    "label": "Full route"
-  }
+  },
+  "disc": "https://japanbystation.com/discover/tokyo/snow-monkeys/"
  },
  "KENROKUEN": {
   "url": "https://japanbystation.com/kenrokuen-in-winter-yukitsuri-hours",
@@ -5088,7 +5087,6 @@
     "What you'll find in there: The reserved airport bus (book by noon the day before), what the All Mountain pass costs on your dates, and night skiing on the same ticket."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/niseko-united/",
   "book": {
    "text": "If you're coming from Sapporo, there's a Grand Hirafu lift pass that comes with the round-trip bus from central Sapporo, so the transport and the ticket are both sorted in one booking. It's on Klook here if it helps:",
    "lines": [
@@ -5101,7 +5099,8 @@
    "pick": "book the airport bus by noon the day before.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/niseko-united/"
  },
  "HIRAFU": {
   "url": "https://japanbystation.com/niseko-first-ski-trip-from-new-chitose",
@@ -5113,7 +5112,6 @@
     "What you'll find in there: The reserved airport bus (book by noon the day before), what the All Mountain pass costs on your dates, and night skiing on the same ticket."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/niseko-united/",
   "book": {
    "text": "If you're coming from Sapporo, there's a Grand Hirafu lift pass that comes with the round-trip bus from central Sapporo, so the transport and the ticket are both sorted in one booking. It's on Klook here if it helps:",
    "lines": [
@@ -5126,7 +5124,8 @@
    "pick": "book the airport bus by noon the day before.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/niseko-united/"
  },
  "THUNDERBIRD": {
   "url": "https://japanbystation.com/osaka-to-kanazawa-thunderbird-tsuruga",
@@ -5160,7 +5159,6 @@
     "What you'll find in there: Penguins walking on the snow four times a day, the winter hours and prices, the indoor show times, and the 20-minute bus from Otaru Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=otaru-aquarium",
   "book": {
    "text": "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:",
    "lines": [
@@ -5173,7 +5171,8 @@
    "pick": "time it for a penguin walk, they run four times a day.",
    "label": "Times, prices and the bus"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=otaru-aquarium"
  },
  "AQUARIUM": {
   "url": "https://japanbystation.com/otaru-aquarium-in-winter-with-kids",
@@ -5185,7 +5184,6 @@
     "What you'll find in there: Penguins walking on the snow four times a day, the winter hours and prices, the indoor show times, and the 20-minute bus from Otaru Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=otaru-aquarium",
   "book": {
    "text": "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run. It's on Klook here if it helps:",
    "lines": [
@@ -5198,7 +5196,8 @@
    "pick": "time it for a penguin walk, they run four times a day.",
    "label": "Times, prices and the bus"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=otaru-aquarium"
  },
  "SAPPOROLIFT": {
   "url": "https://japanbystation.com/sapporo-station-step-free-lifts",
@@ -5326,7 +5325,6 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -5340,7 +5338,8 @@
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji"
  },
  "AMEYOKO": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5350,7 +5349,6 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -5364,7 +5362,8 @@
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=ameyoko"
  },
  "TOGOSHI": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5374,7 +5373,6 @@
     "We cover 4 markets, the best hours for each and the days they shut."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=tsukiji",
   "dml": {},
   "book": {
    "text": "If you want someone to pick the stalls for you: there are Tsukiji food walks with a guide who explains what you're tasting. Just check the tour runs on a market day. It's on Klook here if it helps:",
@@ -5388,7 +5386,8 @@
    "pick": "go to Tsukiji 9:00 to 13:00, and not on most Wednesdays or Sundays.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=togoshi-ginza"
  },
  "SUNAMACHI": {
   "url": "https://japanbystation.com/tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
@@ -5444,8 +5443,8 @@
     "What you'll find in there: Ice bar, ice church, an ice hotel and fireworks every night, 17:00–22:00 from 20 December. By train it's a 2½-hour visit unless you stay."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/"
  },
  "ICEVILLAGE": {
   "url": "https://japanbystation.com/tomamu-ice-village-2026-2027",
@@ -5457,8 +5456,8 @@
     "What you'll find in there: Ice bar, ice church, an ice hotel and fireworks every night, 17:00–22:00 from 20 December. By train it's a 2½-hour visit unless you stay."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/"
  },
  "HAKATALIFT": {
   "url": "https://japanbystation.com/hakata-station-step-free-lifts",
@@ -5494,13 +5493,13 @@
     "What you'll find in there: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=kiyomizu-dera",
   "dm": {
    "short": "Kiyomizu-dera",
    "pick": "gates open at 6:00, go early for the quiet.",
    "label": "Full route"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kiyomizu-dera"
  },
  "GOJOZAKA": {
   "url": "https://japanbystation.com/kiyomizu-dera-from-kyoto-station",
@@ -5512,13 +5511,13 @@
     "What you'll find in there: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=kiyomizu-dera",
   "dm": {
    "short": "Kiyomizu-dera",
    "pick": "gates open at 6:00, go early for the quiet.",
    "label": "Full route"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kiyomizu-dera"
  },
  "CHAWANZAKA": {
   "url": "https://japanbystation.com/kiyomizu-dera-from-kyoto-station",
@@ -5530,13 +5529,13 @@
     "What you'll find in there: Bus 206 or 100 to Gojozaka (¥230), then a 10-minute climb. Gates open at 6:00 all winter; ¥500. Weekends, the EX100 express does it in about 12 minutes for ¥500."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=kiyomizu-dera",
   "dm": {
    "short": "Kiyomizu-dera",
    "pick": "gates open at 6:00, go early for the quiet.",
    "label": "Full route"
   },
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kiyomizu-dera"
  },
  "KYOTOLIFT": {
   "url": "https://japanbystation.com/kyoto-station-step-free-lifts",
@@ -5560,8 +5559,8 @@
     "What you'll find in there: Go on a weekday: entry is ¥1,000 instead of ¥3,000. Book the Blue Liner bus, or you'll leave before the lights are at their best."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/shikotsu-ice/",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/shikotsu-ice/"
  },
  "HYOTO": {
   "url": "https://japanbystation.com/lake-shikotsu-ice-festival-2027",
@@ -5573,8 +5572,8 @@
     "What you'll find in there: Go on a weekday: entry is ¥1,000 instead of ¥3,000. Book the Blue Liner bus, or you'll leave before the lights are at their best."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/shikotsu-ice/",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/shikotsu-ice/"
  },
  "MOIWA": {
   "url": "https://japanbystation.com/mount-moiwa-ropeway-night-view",
@@ -5586,7 +5585,6 @@
     "What you'll find in there: ¥2,100 return, last ride up 21:30. In December the sun sets about 16:00: be at the top by then, and go down before the after-sunset rush."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=moiwa",
   "book": {
    "text": "If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:",
    "lines": [
@@ -5599,7 +5597,8 @@
    "pick": "be at the top by 16:00 in December for the sunset.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=moiwa"
  },
  "MOIWAYAMA": {
   "url": "https://japanbystation.com/mount-moiwa-ropeway-night-view",
@@ -5611,7 +5610,6 @@
     "What you'll find in there: ¥2,100 return, last ride up 21:30. In December the sun sets about 16:00: be at the top by then, and go down before the after-sunset rush."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=moiwa",
   "book": {
    "text": "If you're going up for the night view: there's a round-trip ticket for the ropeway and the mini cable car, you just swap the voucher at the counter. Bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:",
    "lines": [
@@ -5624,7 +5622,8 @@
    "pick": "be at the top by 16:00 in December for the sunset.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=moiwa"
  },
  "FURANOBUS": {
   "url": "https://japanbystation.com/new-chitose-airport-to-furano-winter",
@@ -5672,7 +5671,6 @@
     "What you'll find in there: Come at 14:30, not at dusk: the factory closes its doors at 16:30, the free lights start at 16:00, and you get both for ¥1,200 and a ¥290 subway ride."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=shiroi-koibito",
   "book": {
    "text": "If you want to go inside: the park ticket covers the paid area with the factory and the chocolate exhibits, and the winter lights outside are free anyway. It's on Klook here if it helps:",
    "lines": [
@@ -5685,7 +5683,8 @@
    "pick": "come at 14:30, not at dusk, to get the factory and the lights.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=shiroi-koibito"
  },
  "SOUNKYO": {
   "url": "https://japanbystation.com/sounkyo-ice-waterfall-festival-2027",
@@ -5697,7 +5696,6 @@
     "What you'll find in there: 23 Jan–7 Mar 2027 by the river at Sounkyo Onsen: ¥1,000, lit until 21:30. Asahikawa bus ~110 min, so stay the night."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/sounkyo-ice/",
   "book": {
    "text": "If you'd rather not do the buses: there's a 12-hour day tour from Sapporo with the Garinko icebreaker and the Sounkyo ice festival. Lunch isn't included and drift ice isn't promised. It's on Klook here if it helps:",
    "lines": [
@@ -5705,7 +5703,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/sounkyo-ice-waterfall-festival-2027"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/sounkyo-ice/"
  },
  "HYOBAKU": {
   "url": "https://japanbystation.com/sounkyo-ice-waterfall-festival-2027",
@@ -5717,7 +5716,6 @@
     "What you'll find in there: 23 Jan–7 Mar 2027 by the river at Sounkyo Onsen: ¥1,000, lit until 21:30. Asahikawa bus ~110 min, so stay the night."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/sounkyo-ice/",
   "book": {
    "text": "If you'd rather not do the buses: there's a 12-hour day tour from Sapporo with the Garinko icebreaker and the Sounkyo ice festival. Lunch isn't included and drift ice isn't promised. It's on Klook here if it helps:",
    "lines": [
@@ -5725,7 +5723,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/sounkyo-ice-waterfall-festival-2027"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/sounkyo-ice/"
  },
  "TEAMLAB": {
   "url": "https://japanbystation.com/teamlab-planets-or-borderless",
@@ -5750,8 +5749,8 @@
     "What you'll find in there: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/teamlab/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=teamlab-planets"
  },
  "BORDERLESS": {
   "url": "https://japanbystation.com/teamlab-planets-or-borderless",
@@ -5763,8 +5762,8 @@
     "What you'll find in there: Planets: barefoot, water up to the knee, ¥3,800, open to end of 2027. Borderless: no map, wander for hours, ¥3,400. Both need a timed ticket."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/teamlab/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=teamlab-borderless"
  },
  "FLOATING": {
   "url": "https://japanbystation.com/umeda-sky-building-from-osaka-station",
@@ -5776,7 +5775,6 @@
     "What you'll find in there: ¥2,000, open to 22:30. From JR Osaka Station's 3F Renrakubashi gate it's 11 official steps; arrive about 16:30 in December for sunset and the lights."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=umeda-sky",
   "book": {
    "text": "If you're going for sunset: you can get the Kuchu Teien Observatory ticket ahead (the building's own site points to this one), so you go straight up instead of queuing at the counter. It's on Klook here if it helps:",
    "lines": [
@@ -5789,7 +5787,8 @@
    "pick": "arrive about 16:30 for sunset and then the lights.",
    "label": "Full guide"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=umeda-sky"
  },
  "KUCHUTEIEN": {
   "url": "https://japanbystation.com/umeda-sky-building-from-osaka-station",
@@ -5801,7 +5800,6 @@
     "What you'll find in there: ¥2,000, open to 22:30. From JR Osaka Station's 3F Renrakubashi gate it's 11 official steps; arrive about 16:30 in December for sunset and the lights."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=umeda-sky",
   "book": {
    "text": "If you're going for sunset: you can get the Kuchu Teien Observatory ticket ahead (the building's own site points to this one), so you go straight up instead of queuing at the counter. It's on Klook here if it helps:",
    "lines": [
@@ -5814,7 +5812,8 @@
    "pick": "arrive about 16:30 for sunset and then the lights.",
    "label": "Full guide"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=umeda-sky"
  },
  "ASAICHI": {
   "url": "https://japanbystation.com/hakodate-morning-market-breakfast",
@@ -5826,8 +5825,8 @@
     "What you'll find in there: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=hakodate-asaichi",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=hakodate-asaichi"
  },
  "HAKODATEMARKET": {
   "url": "https://japanbystation.com/hakodate-morning-market-breakfast",
@@ -5839,8 +5838,8 @@
     "What you'll find in there: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=hakodate-asaichi",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=hakodate-asaichi"
  },
  "IKATSURI": {
   "url": "https://japanbystation.com/hakodate-morning-market-breakfast",
@@ -5852,8 +5851,8 @@
     "What you'll find in there: Opens 6:00 from January to April (5:00 in December), a minute from JR Hakodate. Squid fishing from 7:00, seafood bowls from about ¥2,100, lockers for your case."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=hakodate-asaichi",
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=hakodate-asaichi"
  },
  "KINKAKU": {
   "url": "https://japanbystation.com/kinkakuji-from-kyoto-station",
@@ -5865,8 +5864,8 @@
     "What you'll find in there: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=kinkakuji",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kinkakuji"
  },
  "KINKAKUJI": {
   "url": "https://japanbystation.com/kinkakuji-from-kyoto-station",
@@ -5878,8 +5877,8 @@
     "What you'll find in there: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=kinkakuji",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kinkakuji"
  },
  "GOLDENPAVILION": {
   "url": "https://japanbystation.com/kinkakuji-from-kyoto-station",
@@ -5891,8 +5890,8 @@
     "What you'll find in there: Subway to Kitaoji (13 min, ¥260) and bus 204/205 (about 11 min, ¥230) beats the 40-minute bus 205 crawl. Open 9:00–17:00 every day, ¥500."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=kinkakuji",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=kinkakuji"
  },
  "NISHIKI": {
   "url": "https://japanbystation.com/nishiki-market-kyoto-hours-what-to-eat",
@@ -5904,8 +5903,8 @@
     "What you'll find in there: Most shops open about 10:00 and close 17:00–18:00. Go on a weekday at 10, eat at the stall where you buy (the market's one rule)."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=nishiki-market",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=nishiki-market"
  },
  "DASHIMAKI": {
   "url": "https://japanbystation.com/nishiki-market-kyoto-hours-what-to-eat",
@@ -5917,8 +5916,8 @@
     "What you'll find in there: Most shops open about 10:00 and close 17:00–18:00. Go on a weekday at 10, eat at the stall where you buy (the market's one rule)."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=nishiki-market",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=nishiki-market"
  },
  "NOBORIBETSU": {
   "url": "https://japanbystation.com/noboribetsu-onsen-from-sapporo-day-trip-or-night",
@@ -5930,7 +5929,6 @@
     "What you'll find in there: JR Hokuto + bus: about ¥10,680 return and 5½ hours in town. The ¥3,800 highway bus runs once a day, so it suits a night, not a day trip."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/noboribetsu-onsen/",
   "book": {
    "text": "If you'd rather not juggle the train and the onsen bus in the snow: there's a one-day bus tour from Sapporo that does Noboribetsu's Hell Valley and Lake Toya with the snowy view of Mt Yotei, back the same evening. It's on Klook here if it helps:",
    "lines": [
@@ -5943,7 +5941,8 @@
    "pick": "go by train for a day trip, the cheap bus suits a night.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/noboribetsu-onsen/"
  },
  "HELLVALLEY": {
   "url": "https://japanbystation.com/noboribetsu-onsen-from-sapporo-day-trip-or-night",
@@ -5955,7 +5954,6 @@
     "What you'll find in there: JR Hokuto + bus: about ¥10,680 return and 5½ hours in town. The ¥3,800 highway bus runs once a day, so it suits a night, not a day trip."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/noboribetsu-onsen/",
   "book": {
    "text": "If you'd rather not juggle the train and the onsen bus in the snow: there's a one-day bus tour from Sapporo that does Noboribetsu's Hell Valley and Lake Toya with the snowy view of Mt Yotei, back the same evening. It's on Klook here if it helps:",
    "lines": [
@@ -5968,7 +5966,8 @@
    "pick": "go by train for a day trip, the cheap bus suits a night.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/noboribetsu-onsen/"
  },
  "DRIVES": {
   "url": "https://japanbystation.com/osaka-winter-drives-kobe-omihachiman-nara",
@@ -6035,7 +6034,6 @@
     "We cover the two ways to visit, what each costs now, and the lamb restaurant next door."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=beer-museum",
   "dml": {},
   "book": {
    "text": "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:",
@@ -6049,7 +6047,8 @@
    "pick": "pay ¥2,000 for the guided tour, two beers are included.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=beer-museum"
  },
  "SAPPOROBEER": {
   "url": "https://japanbystation.com/sapporo-beer-museum-and-beer-garden",
@@ -6059,7 +6058,6 @@
     "We cover the two ways to visit, what each costs now, and the lamb restaurant next door."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=beer-museum",
   "dml": {},
   "book": {
    "text": "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:",
@@ -6073,7 +6071,8 @@
    "pick": "pay ¥2,000 for the guided tour, two beers are included.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=beer-museum"
  },
  "BIERGARTEN": {
   "url": "https://japanbystation.com/sapporo-beer-museum-and-beer-garden",
@@ -6083,7 +6082,6 @@
     "We cover the two ways to visit, what each costs now, and the lamb restaurant next door."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=beer-museum",
   "dml": {},
   "book": {
    "text": "If you want dinner after the museum: the beer garden next door does an all-you-can-eat Genghis Khan lamb BBQ (some plans with crab and free-flow beer), and you can book your table ahead. It's on Klook here if it helps:",
@@ -6097,7 +6095,8 @@
    "pick": "pay ¥2,000 for the guided tour, two beers are included.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=beer-museum"
  },
  "SKI": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -6109,7 +6108,6 @@
     "What you'll find in there: Ski, snowboard or sled: Sapporo Teine's beginner zone, about 40 minutes from Sapporo Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/teine/",
   "book": {
    "text": "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:",
    "lines": [
@@ -6122,7 +6120,8 @@
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/teine/"
  },
  "TEINE": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -6134,7 +6133,6 @@
     "What you'll find in there: Ski, snowboard or sled: Sapporo Teine's beginner zone, about 40 minutes from Sapporo Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/teine/",
   "book": {
    "text": "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:",
    "lines": [
@@ -6147,7 +6145,8 @@
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/teine/"
  },
  "SLED": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -6159,7 +6158,6 @@
     "What you'll find in there: Ski, snowboard or sled: Sapporo Teine's beginner zone, about 40 minutes from Sapporo Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/teine/",
   "book": {
    "text": "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:",
    "lines": [
@@ -6172,7 +6170,8 @@
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/teine/"
  },
  "SNOWBOARD": {
   "url": "https://japanbystation.com/sapporo-teine-ski-snowboard-or-sled",
@@ -6184,7 +6183,6 @@
     "What you'll find in there: Ski, snowboard or sled: Sapporo Teine's beginner zone, about 40 minutes from Sapporo Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/teine/",
   "book": {
    "text": "If you'd rather not sort the bus and tickets yourself: there's a Teine ski day from Sapporo with hotel pick-up, the bus and your lift ticket in one booking. It's on Klook here if it helps:",
    "lines": [
@@ -6197,7 +6195,8 @@
    "pick": "start in the beginner zone, it's about 40 minutes from Sapporo.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/teine/"
  },
  "SKYTREE": {
   "url": "https://japanbystation.com/tokyo-skytree-or-tokyo-tower",
@@ -6209,7 +6208,6 @@
     "What you'll find in there: Skytree's 350 m deck from ¥1,800 online is the higher view; Tokyo Tower's 150 m deck is ¥1,500, open until 23:00, and you can climb 600 stairs to it."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=skytree",
   "book": {
    "text": "If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:",
    "lines": [
@@ -6222,7 +6220,8 @@
    "pick": "book Skytree online for the higher view.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=skytree"
  },
  "TOKYOTOWER": {
   "url": "https://japanbystation.com/tokyo-skytree-or-tokyo-tower",
@@ -6234,7 +6233,6 @@
     "What you'll find in there: Skytree's 350 m deck from ¥1,800 online is the higher view; Tokyo Tower's 150 m deck is ¥1,500, open until 23:00, and you can climb 600 stairs to it."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=skytree",
   "book": {
    "text": "If Skytree is your pick: you can get the Tembo Deck ticket for your date in English before you go, so you skip the ticket counter on the 4th floor. It's on Klook here if it helps:",
    "lines": [
@@ -6247,7 +6245,8 @@
    "pick": "book Skytree online for the higher view.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=tokyo-tower"
  },
  "RYUHYO": {
   "url": "https://japanbystation.com/abashiri-drift-ice-cruise-aurora",
@@ -6259,7 +6258,6 @@
     "What you'll find in there: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=abashiri-aurora",
   "book": {
    "text": "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -6286,7 +6284,8 @@
    "pick": "go from mid-February to early March, and don't plan it for your last day.",
    "label": "All 3 ways from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=abashiri-aurora"
  },
  "DRIFTICE": {
   "url": "https://japanbystation.com/abashiri-drift-ice-cruise-aurora",
@@ -6298,7 +6297,6 @@
     "What you'll find in there: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=abashiri-aurora",
   "book": {
    "text": "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -6325,7 +6323,8 @@
    "pick": "go from mid-February to early March, and don't plan it for your last day.",
    "label": "All 3 ways from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=abashiri-aurora"
  },
  "ABASHIRI": {
   "url": "https://japanbystation.com/abashiri-drift-ice-cruise-aurora",
@@ -6337,7 +6336,6 @@
     "What you'll find in there: The Aurora icebreaker is ¥7,000 for about an hour on the Sea of Okhotsk. Ice is likeliest from mid-February to early March, and never guaranteed."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/?see=abashiri-aurora",
   "book": {
    "text": "If you'd rather have the transport sorted, these are on Klook, pick the one that fits:",
    "lines": [
@@ -6364,7 +6362,8 @@
    "pick": "go from mid-February to early March, and don't plan it for your last day.",
    "label": "All 3 ways from Sapporo"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=abashiri-aurora"
  },
  "GINKAKU": {
   "url": "https://japanbystation.com/ginkakuji-philosophers-path-winter",
@@ -6376,8 +6375,8 @@
     "What you'll find in there: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji"
  },
  "GINKAKUJI": {
   "url": "https://japanbystation.com/ginkakuji-philosophers-path-winter",
@@ -6389,8 +6388,8 @@
     "What you'll find in there: Entry doubled to ¥1,000 in April 2026; winter hours 9:00–16:30. Ride the subway to Keage, walk the 2 km Philosopher's Path north, and finish at the pavilion."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=ginkakuji"
  },
  "PHILOSOPHER": {
   "url": "https://japanbystation.com/ginkakuji-philosophers-path-winter",
@@ -6415,8 +6414,8 @@
     "What you'll find in there: Hanamikoji is a public street and stays open; the private side lanes carry ¥10,000 fine signs. Never follow or photograph maiko without asking."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=gion",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=gion"
  },
  "HANAMIKOJI": {
   "url": "https://japanbystation.com/gion-kyoto-rules-where-to-walk",
@@ -6428,8 +6427,8 @@
     "What you'll find in there: Hanamikoji is a public street and stays open; the private side lanes carry ¥10,000 fine signs. Never follow or photograph maiko without asking."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=gion",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=gion"
  },
  "HOKKAIDOSAKURA": {
   "url": "https://japanbystation.com/hokkaido-cherry-blossom-may-goryokaku-matsumae",
@@ -6538,7 +6537,6 @@
     "What you'll find in there: Pink cherries in February, 2 h 40 from Tokyo: Kawazu's festival runs 6 Feb–7 Mar 2027 with lights 18:00–21:00. Atami's Itokawa trees come first, from early January."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawazu/",
   "book": {
    "text": "If you'd rather not plan the trains: there are day tours from Tokyo in February that do the Kawazu river and strawberry picking, some with a stop in Shuzenji. They leave before the night lights, so pick the train if you want those. It's on Klook here if it helps:",
    "lines": [
@@ -6551,7 +6549,8 @@
    "pick": "go on an evening, the trees are lit 18:00 to 21:00.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kawazu/"
  },
  "ITOKAWA": {
   "url": "https://japanbystation.com/kawazu-zakura-early-cherry-blossom-february",
@@ -6563,7 +6562,6 @@
     "What you'll find in there: Pink cherries in February, 2 h 40 from Tokyo: Kawazu's festival runs 6 Feb–7 Mar 2027 with lights 18:00–21:00. Atami's Itokawa trees come first, from early January."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kawazu/",
   "book": {
    "text": "If you'd rather not plan the trains: there are day tours from Tokyo in February that do the Kawazu river and strawberry picking, some with a stop in Shuzenji. They leave before the night lights, so pick the train if you want those. It's on Klook here if it helps:",
    "lines": [
@@ -6576,7 +6574,8 @@
    "pick": "go on an evening, the trees are lit 18:00 to 21:00.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kawazu/"
  },
  "KUROMON": {
   "url": "https://japanbystation.com/kuromon-market-osaka-worth-it",
@@ -6588,8 +6587,8 @@
     "What you'll find in there: Go Monday to Saturday before noon: many fishmongers close by 16:00–17:00 and on Sundays. Eat at the shop or in the free rest area."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=kuromon",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=kuromon"
  },
  "NIPPOMBASHI": {
   "url": "https://japanbystation.com/kuromon-market-osaka-worth-it",
@@ -6601,8 +6600,8 @@
     "What you'll find in there: Go Monday to Saturday before noon: many fishmongers close by 16:00–17:00 and on Sundays. Eat at the shop or in the free rest area."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/?see=kuromon",
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/?see=kuromon"
  },
  "KYOTOSAKURA": {
   "url": "https://japanbystation.com/kyoto-cherry-blossom-spots-by-station",
@@ -6650,8 +6649,8 @@
     "What you'll find in there: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=meiji-jingu",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=meiji-jingu"
  },
  "HARAJUKU": {
   "url": "https://japanbystation.com/meiji-jingu-harajuku-hours-how-long",
@@ -6663,8 +6662,8 @@
     "What you'll find in there: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=meiji-jingu",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=meiji-jingu"
  },
  "TAKESHITA": {
   "url": "https://japanbystation.com/meiji-jingu-harajuku-hours-how-long",
@@ -6676,8 +6675,8 @@
     "What you'll find in there: Free, open sunrise to sunset (6:40–16:00 in December), about an hour for the shrine. One minute from JR Harajuku; Takeshita Street is across the road."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=meiji-jingu",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=meiji-jingu"
  },
  "NIJO": {
   "url": "https://japanbystation.com/nijo-castle-kyoto-hours-tickets",
@@ -6689,8 +6688,8 @@
     "What you'll find in there: ¥1,300 gets you the castle and the National Treasure palace; allow 1–1.5 hours. In December and January the palace is shut on Tuesdays. 13 minutes by subway from Kyoto Station."
    ]
   },
-  "disc": "https://japanbystation.com/discover/kyoto/?see=nijo-castle",
-  "region": "kyoto"
+  "region": "kyoto",
+  "disc": "https://japanbystation.com/discover/kyoto/?see=nijo-castle"
  },
  "OSAKASAKURA": {
   "url": "https://japanbystation.com/osaka-cherry-blossom-spots-by-station",
@@ -6757,7 +6756,6 @@
     "What you'll find in there: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/otaru-snow-light/",
   "book": {
    "text": "If you have another day free that week, these day tours from Sapporo are on Klook, pick the one that fits:",
    "lines": [
@@ -6779,7 +6777,8 @@
     ]
    ]
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/otaru-snow-light/"
  },
  "YUKIAKARI": {
   "url": "https://japanbystation.com/otaru-snow-light-path-2027",
@@ -6791,7 +6790,6 @@
     "What you'll find in there: 6–13 February 2027 (confirmed by the organiser), free, candles lit 17:00–21:00 along Otaru Canal and the old Temiya Line. 41 minutes from Sapporo; the last train back is 23:08."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/otaru-snow-light/",
   "book": {
    "text": "If you have another day free that week, these day tours from Sapporo are on Klook, pick the one that fits:",
    "lines": [
@@ -6813,7 +6811,8 @@
     ]
    ]
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/otaru-snow-light/"
  },
  "SHIBUYASKY": {
   "url": "https://japanbystation.com/shibuya-sky-tickets-sunset",
@@ -6825,7 +6824,6 @@
     "What you'll find in there: ¥2,700 online for a slot before 15:00, ¥3,400 after; the counter costs ¥300 more and can't sell a slot that's gone online. Sunset in December is about 16:30."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/?see=shibuya-sky",
   "book": {
    "text": "If you want a sunset slot: Shibuya Sky tickets are for a set entry time and the sunset ones go first, so book once your date is fixed. Bring your passport, they check it at the door now. It's on Klook here if it helps:",
    "lines": [
@@ -6838,7 +6836,8 @@
    "pick": "book a slot before 15:00 online, it's ¥700 cheaper.",
    "label": "Full guide"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/?see=shibuya-sky"
  },
  "KITACA": {
   "url": "https://japanbystation.com/suica-in-hokkaido-where-it-works",
@@ -7555,7 +7554,6 @@
     "What you'll find in there: 8:30 train to Shimoyoshida, 398 steps to the red pagoda, hoto for lunch, Oishi Park after 13:00, and the 17:41 train home."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/chureito/",
   "book": {
    "text": "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:",
    "lines": [
@@ -7568,7 +7566,8 @@
    "pick": "do the red pagoda in the morning, the lake after lunch.",
    "label": "Full plan"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/chureito/"
  },
  "MTFUJI": {
   "url": "https://japanbystation.com/mt-fuji-lake-kawaguchi-one-day-from-tokyo",
@@ -7580,7 +7579,6 @@
     "What you'll find in there: 8:30 train to Shimoyoshida, 398 steps to the red pagoda, hoto for lunch, Oishi Park after 13:00, and the 17:41 train home."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/chureito/",
   "book": {
    "text": "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:",
    "lines": [
@@ -7593,7 +7591,8 @@
    "pick": "do the red pagoda in the morning, the lake after lunch.",
    "label": "Full plan"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/chureito/"
  },
  "KAWAGUCHIKO": {
   "url": "https://japanbystation.com/mt-fuji-lake-kawaguchi-one-day-from-tokyo",
@@ -7605,7 +7604,6 @@
     "What you'll find in there: 8:30 train to Shimoyoshida, 398 steps to the red pagoda, hoto for lunch, Oishi Park after 13:00, and the 17:41 train home."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/chureito/",
   "book": {
    "text": "If you'd rather not plan the trains and buses: there are Mt Fuji day tours from Tokyo that do the driving for you. Book once the forecast looks clearer and check the free cancellation deadline. It's on Klook here if it helps:",
    "lines": [
@@ -7618,7 +7616,8 @@
    "pick": "do the red pagoda in the morning, the lake after lunch.",
    "label": "Full plan"
   },
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/chureito/"
  },
  "FLYHOME": {
   "url": "https://japanbystation.com/new-chitose-airport-before-your-flight-home",
@@ -8227,7 +8226,6 @@
     "What you'll find in there: Three half days without a car: the Olympic ski jump, a ¥250 horse sleigh, or skiing in a city park."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/winter-half-day/",
   "book": {
    "text": "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:",
    "lines": [
@@ -8240,7 +8238,8 @@
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=okurayama"
  },
  "OKURAYAMA": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -8252,7 +8251,6 @@
     "What you'll find in there: Three half days without a car: the Olympic ski jump, a ¥250 horse sleigh, or skiing in a city park."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/winter-half-day/",
   "book": {
    "text": "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:",
    "lines": [
@@ -8265,7 +8263,8 @@
    "pick": "go on a snowy Saturday or Sunday and get your horse sleigh ticket at nine.",
    "label": "All 3 compared"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/?see=okurayama"
  },
  "HORSESLEIGH": {
   "url": "https://japanbystation.com/sapporo-half-day-winter-ski-jump-sleigh-skiing",
@@ -8277,7 +8276,6 @@
     "What you'll find in there: Three half days without a car: the Olympic ski jump, a ¥250 horse sleigh, or skiing in a city park."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/winter-half-day/",
   "book": {
    "text": "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:",
    "lines": [
@@ -8302,7 +8300,6 @@
     "What you'll find in there: Three half days without a car: the Olympic ski jump, a ¥250 horse sleigh, or skiing in a city park."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/winter-half-day/",
   "book": {
    "text": "If you have one more evening: the Mt. Moiwa ropeway is the night view we'd add. You just swap the voucher at the counter, and bring a warm jacket, it's a lot colder at the top. It's on Klook here if it helps:",
    "lines": [
@@ -8399,7 +8396,6 @@
     "What you'll find in there: 4–11 Feb 2027, free. Odori's big snow sculptures are lit to 22:00, Susukino's ice to 23:00; kids' snow slides at Tsudome 10:00–16:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/snow-festival/",
   "book": {
    "text": "If you have a day outside the city that week, these day tours from Sapporo are on Klook, pick the one that fits:",
    "lines": [
@@ -8426,7 +8422,8 @@
    "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/snow-festival/"
  },
  "YUKIMATSURI": {
   "url": "https://japanbystation.com/sapporo-snow-festival-2027",
@@ -8438,7 +8435,6 @@
     "What you'll find in there: 4–11 Feb 2027, free. Odori's big snow sculptures are lit to 22:00, Susukino's ice to 23:00; kids' snow slides at Tsudome 10:00–16:00."
    ]
   },
-  "disc": "https://japanbystation.com/discover/hokkaido/snow-festival/",
   "book": {
    "text": "If you have a day outside the city that week, these day tours from Sapporo are on Klook, pick the one that fits:",
    "lines": [
@@ -8465,7 +8461,8 @@
    "pick": "see Odori's sculptures after dark, they're lit until 22:00.",
    "label": "Full guide"
   },
-  "region": "hokkaido"
+  "region": "hokkaido",
+  "disc": "https://japanbystation.com/discover/hokkaido/snow-festival/"
  },
  "GARAKU": {
   "url": "https://japanbystation.com/sapporo-soup-curry-how-to-order",
@@ -8972,8 +8969,8 @@
     "What you'll find in there: Tokyo Station to a ski slope in 71 minutes: the Shinkansen stops inside GALA Yuzawa's ski centre. Times, a full-day cost table and what non-skiers do."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/gala-yuzawa/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/gala-yuzawa/"
  },
  "HOKKAIDOTOURS": {
   "url": "https://japanbystation.com/hokkaido-winter-tours-to-book-beyond-sapporo",
@@ -9207,7 +9204,6 @@
     "What you'll find in there: Osaka to Kinosaki's six bathhouses in 2 h 44 with no change. Train vs bus vs tour, the last train home, which baths close on which day, and crab from ¥1,100."
    ]
   },
-  "disc": "https://japanbystation.com/discover/osaka/kinosaki-onsen/",
   "book": {
    "text": "If it helps, here's the direct link on Klook to book the Kounotori train from Osaka to Kinosaki Onsen:",
    "lines": [
@@ -9221,7 +9217,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/kinosaki-onsen-from-osaka-winter-crab"
   },
-  "region": "osaka"
+  "region": "osaka",
+  "disc": "https://japanbystation.com/discover/osaka/kinosaki-onsen/"
  },
  "KUSATSU": {
   "url": "https://japanbystation.com/kusatsu-onsen-from-tokyo-bus-or-train",
@@ -9233,8 +9230,8 @@
     "What you'll find in there: Tokyo to Kusatsu's steaming Yubatake by bus for ¥4,000 or by train in under 3 hours. Last ways home, the bath pass, free baths and where to eat."
    ]
   },
-  "disc": "https://japanbystation.com/discover/tokyo/kusatsu-onsen/",
-  "region": "tokyo"
+  "region": "tokyo",
+  "disc": "https://japanbystation.com/discover/tokyo/kusatsu-onsen/"
  },
  "SAPPORONIGHT": {
   "url": "https://japanbystation.com/sapporo-winter-evenings-to-book",
@@ -9332,7 +9329,6 @@
     "What you'll find in there: Two full days covers the city and a half day in Dazaifu; add a third for a day trip. From Tokyo, fly (about 2 hours) or ride the Nozomi (about 5 hours, ¥23,610). From Shin-Osaka the Shinkansen takes about 2.5 hours."
    ]
   },
-  "disc": "https://japanbystation.com/discover/fukuoka/where-to-go/",
   "book": {
    "text": "If it helps, here's the direct link on Klook to book your Shinkansen ticket from Osaka to Hakata:",
    "lines": [
@@ -9346,7 +9342,8 @@
    ],
    "url": "https://japanbystation.com/go/klook/fukuoka-first-trip-how-many-days-how-to"
   },
-  "region": "fukuoka"
+  "region": "fukuoka",
+  "disc": "https://japanbystation.com/discover/fukuoka/where-to-go/"
  },
  "MOMOCHI": {
   "url": "https://japanbystation.com/fukuoka-tower-tickets-hours-best-time-how-to-get-there",
