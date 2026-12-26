@@ -62,7 +62,7 @@ Ling's daily plan since 26 Dec 2026 00:18: 1 Reel + 5 text posts a day, publishe
 - Last line: exactly 5 hashtags: #誰賺誰賠 + one human "talking" tag + topic tags + #國際財經.
 - NO source line. Write the place's own time (美國時間 / 當地時間).
 - NEIGHBOUR ONCE (Ling, 26 Dec 10:17): he appears in ONE place per post, one short scene, never again later and never in the ending.
-- 我的看法 LONGER (Ling, 26 Dec 10:17): 300–450 characters, the deepest part of the post. Say the stance, the reason, the best argument of the other side and why it does or does not convince, what it means for ordinary people, and what we would do or watch next. No new facts there without a source.
+- 我的看法 LONGER (Ling, 26 Dec 10:17): 300–450 characters, the deepest part of the post, in plain everyday words (Ling: deep, but simple and direct, no professional terms; if a term is needed, explain it the way you would tell a friend). Say the stance, the reason, the best argument of the other side and why it does or does not convince, what it means for ordinary people, and what we would do or watch next. No new facts there without a source.
 - 我鄰居 (Ling, 25 Dec 21:33; replaces earlier versions): a nameless third person, NOT a 100% comic character. Not needed in every post. Two modes:
   - Light story: he half-understands, repeats hearsay or has an odd idea; up to 2 short funny moments, new jokes every time. A wrong claim is followed by the facts.
   - Serious story (some people hurt or killed, but not a disaster or mass-casualty event): he may appear once, indirectly, to discuss: a plain, sensible question from an outsider that a reader would also ask, which the post then answers with facts. No joke, no hearsay, no silly remark.
