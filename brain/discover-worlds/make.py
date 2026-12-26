@@ -56,7 +56,7 @@ for c in ORD:
     X=CITY[c];S=SC[c];P=[place(i,t,c) for i,t in W[c].items()];ids={p['i'] for p in P};miss=[h[0] for h in S['hot'] if h[0] not in ids];assert not miss,(c,miss)
     bad=[p['i'] for p in P if not p['im'] and 'cr' not in p];
     if bad: print(c,'no photo or drawing:',bad)
-    data=dict(key=c,name=X['name'],w=S['w'],h=S['h'],places=P,hot=[[h[0],h[1],h[7]] for h in S['hot']],**{k:X[k] for k in('at','dusk','end','artbg','crop0','moods','sample')},trip=X.get('trip',0));assert all(i in ids for i in X['sample'])
+    data=dict(key=c,name=X['name'],w=S['w'],h=S['h'],places=P,hot=[[h[0],h[1],h[7]] for h in S['hot']],**{k:X[k] for k in('at','dusk','end','artbg','crop0','moods','sample')},trip=X.get('trip',0),sv=hashlib.md5((open(R+'make.py').read()+json.dumps([RL,open(R+'sheets.json').read() if os.path.exists(R+'sheets.json') else '',cnt.total(),open('site/discover/data.json').read()])).encode()).hexdigest()[:7]);assert all(i in ids for i in X['sample'])
     A=f'../art/{c}-';va=ver(O+f'art/{c}-day.webp');n=X['name'];w1='trip' if X.get('trip') else 'day'
     pg=head(f'{n}: what to do from morning to night · Discover Japan',f'Walk through {n} from morning to night, see what is good at each hour, keep the places you like and get your own {w1} plan.',c+'/',c)+fonts([FONT[c]])+f'''<link rel="stylesheet" href="../w.css?v={ver(O+'w.css')}"><link rel="preload" as="image" href="{A}day.webp?v={va}"></head><body class="{c}">
 <header class="top"><a href="../">‹ All cities</a><span class="tr"><button class="shb" id="shc" type="button" aria-label="Share {n}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7.500 7.500L12 3l4.500 4.500M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button><button class="dayb" id="dayb" type="button">My {w1}</button></span></header>
@@ -73,13 +73,39 @@ for c in ORD:
 <dialog id="dlg" aria-labelledby="dt"></dialog><div class="toast" id="toast" role="status"></div>
 <script type="application/json" id="data">{json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')}</script><script src="../w.js?v={ver(O+'w.js')}"></script>{CLA}</body></html>'''
     os.makedirs(O+c,exist_ok=True);open(O+c+'/index.html','w').write(pg);print(c,len(P),'places',sum(1 for p in P if not p['im']),'drawn',len(pg)//1024,'KB')
+# ONE standard for a place (Ling 26 Dec 11:34): block() makes the same thing for the pop-up sheet (site/discover/sh/<id>.json, read by world.js) and for a place on a multi-place page.
+# Order: photo, name, area + time, Skip / Go here (only when a Reel really compares), text, second photo, more text, key points, [keep buttons], Want to know more?, Klook box, full guide.
+# sheets.json (by place id) and reels.json override the text and photos: tx = three short paragraphs, ph = [[file or url, alt, credit], [..]]
+SH=json.load(open(R+'sheets.json')) if os.path.exists(R+'sheets.json') else {}
+RP={i:q for t in RL.values() if isinstance(t,dict) for r in t.values() for i,q in r['places'].items()}
+def fig(f,e='',k=''):
+    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) else 'Photo: '+f[2]+', via Wikimedia Commons'
+    return f'<figure{k}><img src="{esc(s)}" alt="{esc(f[1])}"{e}><figcaption>{esc(cr)}</figcaption></figure>'
+def block(i,c,q,sheet):
+    p=place(i,W[c][i],c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];ph=list(q.get('ph') or s.get('ph') or [])
+    if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
+    if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if x['u'] not in (p['im'],)][:2-len(ph)]
+    main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else p['n']);H=D[i].get('hl') or []
+    bl=[b for b in (pl.get('how'),pl.get('about')) if b];more=''.join(f'<h3>{esc(b["t"])}</h3>{b["html"]}' for b in bl)
+    if not bl and p['tx'] and p['tx'] not in tx: more=f'<p>{esc(p["tx"])}</p>'
+    if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
+    A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
+    if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
+    A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
+    Z=(f'<details data-i="{i}"><summary>Want to know more?</summary>{more}</details>' if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
+    if sheet and D[i].get('g'): Z+=f'<div class="bar gd"><a class="btn" href="/{D[i]["g"]}">Read the full guide</a></div>'
+    return A,Z,len(ph),bool(more),len(tx)
+os.makedirs(O+'sh',exist_ok=True);ST=collections.Counter();N2=[]
+for c in ORD:
+    for i in W[c]:
+        A_,Z_,np,m_,nt=block(i,c,{k:v for k,v in RP.get(i,{}).items()},True);open(O+f'sh/{i}.json','w').write(json.dumps({'a':A_,'z':Z_},ensure_ascii=False));ST[f'{np} photos']+=1;ST['more' if m_ else 'no more']+=1;ST[f'{nt} paragraphs']+=1
+        if np<2: N2.append(i)
+print('sheets',dict(ST));print('under 2 photos:',' '.join(N2))
 # one full page per multi-place Reel (reels.json): /discover/<city>/<slug>/
 def reel(c,sl,r):
-    X=CITY[c];n=X['name'];w1='trip' if X.get('trip') else 'day';S='';ids=list(r['places']);fig=lambda f,e='': f'<figure><img src="../../art/{f[0]}?v={ver(O+"art/"+f[0])}" alt="{esc(f[1])}"{e}><figcaption>Photo: {esc(f[2])}, via Wikimedia Commons</figcaption></figure>'
-    for k,(i,q) in enumerate(r['places'].items()):
-        assert i in W[c],(sl,i);p=place(i,W[c][i],c);pl=json.load(open(O+f'pl/{i}.json'));H=D[i].get('hl') or []
-        more=''.join(f'<h3>{esc(b["t"])}</h3>{b["html"]}' for b in (pl.get('how'),pl.get('about')) if b)
-        S+=f"""<section class="rs" id="{i}">{fig(q['ph'][0],'' if k==0 else ' loading="lazy"')}<h2>{esc(q['h'])}</h2><p class="mt">{esc(p['a'])} · {esc(p['v'])}</p><div class="sg"><p class="no"><b>Skip</b><span>{esc(q['skip'])}</span></p><p class="ok"><b>Go here</b>{esc(q['go'])}</p></div><p>{'</p><p>'.join(esc(x) for x in q['tx'][:2])}</p>{fig(q['ph'][1],' loading="lazy"')}<p>{'</p><p>'.join(esc(x) for x in q['tx'][2:])}</p><ul>{''.join(f'<li>{esc(h)}</li>' for h in H)}</ul>"""+(f'<details data-i="{i}"><summary>Want to know more?</summary>{more}</details>' if more else '')+(f"""<div class="box"><p>{esc(p['b'][0])}</p><a class="btn f" href="{esc(p['b'][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p['b'][2])}</a></div>""" if p.get('b') else '')+'</section>'
+    X=CITY[c];n=X['name'];w1='trip' if X.get('trip') else 'day';S='';ids=list(r['places'])
+    for i,q in r['places'].items():
+        assert i in W[c],(sl,i);a_,z_=block(i,c,q,False)[:2];S+=f'<section class="rs" id="{i}">{a_}{z_}</section>'
     y=r['day'];e=r['end'];g=r['guide']
     S+=f"""<section class="rs" id="one-day"><h2>{esc(y['h'])}</h2><p>{esc(y['tx'])}</p><ol>{''.join(f'<li><span>{esc(a)}</span>{esc(b)}</li>' for a,b in y['steps'])}</ol><div class="bar"><button class="btn f" type="button" id="ka">Put all {len(ids)} in my {w1}</button><a class="btn" href="../">Look around {n}</a></div></section><section class="rs"><div class="box"><p>{esc(e['t'])}</p><a class="btn f" href="{esc(e['u'])}" target="_blank" rel="sponsored nofollow noopener" data-b="end">{esc(e['b'])}</a></div><a class="shop" style="margin-top:20px" href="/shopping-guide/"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a><div class="bar" style="margin-top:20px"><a class="btn" href="{g[0]}">{esc(g[1])}</a></div></section>"""
     pg=head(r['title'],r['desc'],f'{c}/{sl}/',c).replace('content="index, follow"','content="noindex, follow"')+fonts([FONT[c]])+f"""<link rel="stylesheet" href="../../w.css?v={ver(O+'w.css')}"></head><body class="{c}"><header class="top"><a href="../">‹ {n}</a><a class="dayb" href="../#day">My {w1}</a></header><main class="rp"><h1>{esc(r['title'])}</h1><p class="in">{esc(r['intro'])}</p><nav class="toc" aria-label="On this page">{''.join(f'<a href="#{i}">{esc(q["h"].split(":")[0])}</a>' for i,q in r['places'].items())}<a href="#one-day">One-day plan</a></nav>{S}</main><footer><p>Check opening hours for your date.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>
