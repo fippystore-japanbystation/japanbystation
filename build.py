@@ -1686,6 +1686,7 @@ DMBOOK_OPTS={
  "osaka-one-extra-day-kobe-nara-kyoto-himeji.html":(_OI,[("Nara day tour","https://klook.tpx.lu/iXjpRfzo"),("Kobe day tour","https://klook.tpx.lu/eXIEXdnK"),("Himeji Castle tickets","https://klook.tpx.lu/9LvogwsA")]),
 }
 DMBOOK_CUSTOM={
+ "okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there.html":["If Churaumi is on your list and you won't drive: a bus day tour from Naha does the aquarium, Kouri Island and Cape Manzamo in one day, back in Naha by evening, with no rental car or permit needed. Check the stop list and pick-up point before you book. It's on Klook here if it helps:"],   # 26 Dec self-review #22 OKINAWAFIRST
  "hakone-big-suitcase-forward-carry-store.html":["If your Hakone night includes the ropeway and the lake boat: the Hakone Freepass covers the Odakyu train from Shinjuku and back plus Hakone's buses, ropeway and boat for 2 days (¥7,100 from Shinjuku). For a ryokan-only night, single IC fares come out cheaper. It's on Klook here if it helps:"],   # 26 Dec self-review #21 HAKONE
  "tokyo-rainy-day-indoor-things-to-book.html":["The one to book first on a rainy day: teamLab Planets in Toyosu. It sells no tickets at the door, and wet days fill up (open 8:00–22:00, 20:30 from 31 Dec to 2 Jan, closed 14 Jan). Timed tickets are on Klook here if it helps:"],   # 25 Dec BK10 TOKYORAIN
  "tokyo-winter-evenings-to-book.html":["The one to book first: a Shibuya Sky slot about 30 minutes before sunset (sunset is about 16:30 in December), then stay into the night view; there's no time limit once you're in. Tickets go on sale two weeks ahead and are on Klook here if it helps:"],   # 26 Dec BK11 TOKYONIGHT
@@ -1814,6 +1815,7 @@ DMBOOK_LINES=["If it helps, here's the direct link on Klook to book {x}:",
  "We get asked where to book {x} a lot, so here's the Klook link:",
  "Whenever you're ready, {x} is on Klook here:"]
 DMBOOK={
+ "okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there.html":("a Churaumi and northern Okinawa bus day tour from Naha","https://klook.tpx.lu/bL9addZ1"),   # 26 Dec self-review #22: OKINAWAFIRST Reel (okinawa-winter-skip-these-3-go-here), link already used on northern-okinawa page
  "hakone-big-suitcase-forward-carry-store.html":("the Hakone Freepass","https://klook.tpx.lu/QWSt8hvG"),   # 26 Dec self-review #21: HAKONE Reel (hakone-one-night-leave-the-suitcase), link already used for FREEPASS
  "hokuriku-arch-pass-is-it-worth-it-tokyo-kanazawa-kyoto-osaka.html":("the Hokuriku Arch Pass","https://klook.tpx.lu/PzHiczfl"),   # main chat 25 Dec 15:35
  "kanazawa-first-trip-how-many-days-how-to-get-there-from-tokyo-osaka-kyoto.html":("the Shirakawa-go and Takayama day tour from Kanazawa","https://klook.tpx.lu/IY6ktdUe"),   # main chat 25 Dec 15:35
