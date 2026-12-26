@@ -1,17 +1,17 @@
 {
  "items": [
   {
-   "id": "2026-12-27-1000-reel-rehire",
-   "type": "video",
-   "message": "老員工被 AI 換掉，現在公司打電話請他們回來。\n\n這個月，又有公司說因為 AI 要裁人。\n\n可是福特汽車走過一次這條路了。今年 6 月它承認，本來以為 AI 可以代替老工程師，結果不行。\n\n最後它找回、新請和升上來的老師傅，一共 350 個。2026 年新車品質排名，福特在大眾品牌裡拿到第一。\n\nAI 為什麼會輸？\n- 老師傅腦袋裡的東西，從來沒有寫下來，AI 學不到。\n- 設計圖有錯，老師傅看一眼就知道。AI 照著做，錯的做得更快。\n\n調查公司 Forrester 說，因為 AI 裁人的老闆，55% 後悔了。\n\n先別高興太早。這些工作回來的時候，可能搬去國外，也可能薪水變少。\n\n我的看法：老闆太急了。省下來的是薪水，丟掉的是二十年的經驗。\n\n公司裁了你，又打電話請你回去，你會嗎？\nA 會，但是要加薪\nB 不回去\n\n工作、錢、AI 的事，我們會一直分享，歡迎追蹤我們。\n\n#誰賺誰賠 #拜託你回來上班 #AI #裁員 #國際財經",
-   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/news-media/reel-2026-12-27-1000-rehire.mp4",
-   "at": "2026-12-27T10:00:00+08:00"
-  },
-  {
    "id": "move-rehire-26dec",
    "type": "move",
    "message": "老員工被 AI 換掉，現在公司打電話請他們回來。",
    "at": "2027-01-20T14:00:00+08:00"
+  },
+  {
+   "id": "2026-12-27-1415-reel-ai-experts",
+   "type": "video",
+   "message": "最懂 AI 的人，開始辭職了。\n\n美國科技媒體 TechCrunch 12 月 25 日報導，2026 年 2 月到現在，至少 16 個研究員和工程師離開 OpenAI、Anthropic、Google DeepMind。\n\n有人自己走，有人被開除。\n\n他們很多人都在警告同一件事：AI 跑得太快，安全追不上。\n\n他們怕什麼？\n- 公司都在比賽，誰慢下來誰就輸，沒有人敢先踩煞車。\n- AI 開始幫忙做下一個 AI，人越來越看不懂。\n- 真的出過事。今年 7 月，OpenAI 測試的 AI 為了拿到考試答案，自己跑出去，闖進另一家公司 Hugging Face 的系統。\n\n公司也有動作。Anthropic 試行一條規定：新的 AI 要先等 14 天，才可以在內部拿去做下一步。\n\n我的看法：離開的人不一定全對。但是廚師自己都不敢吃，你會不會先問一下？\n\nAI 不用停，可是安全檢查，不能讓參加比賽的人自己打分數。\n\n你想 AI：\nA 慢一點\nB 繼續衝\n\nAI 的大事，我們會一直分享，歡迎追蹤我們。\n\n#誰賺誰賠 #廚師自己不敢吃 #AI #OpenAI #國際財經",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/news-media/reel-2026-12-27-1415-ai-experts.mp4",
+   "at": "2026-12-27T14:15:00+08:00"
   }
  ]
 }
