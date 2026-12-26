@@ -3856,6 +3856,7 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
   shinjuku-station-soba-at-620-ramen-all-night — food (2 places, real names), test payoff1s (broth poured into ramen at 0 s), opening b, SLURP → food-near-shinjuku-station (had no Reel), ending_kind city "Comment DM for all 30 Shinjuku places, by exit." Title "Shinjuku: soba at 6:20, ramen all night" (8 spoken words). 1 Kameya, West Exit 2 min, 8-seat soba counter in Omoide Yokocho, ten-tama soba ~¥600, 6:20 Mon–Sat, cash, closed Sun → BERG in the station from 7:00 · 2 Nagi, Golden Gai, East Exit 6 min, dried-sardine ramen ~¥1,000, 24 h, steep stairs; udon: Tsurutontan to 8 a.m. Mon–Sat. Facts from the guide (checked 26–30 Nov). 37.8 s. Footage in reel/USED-MEDIA.md.
   Next runs: dd-b pair 5 (ramen) twin still open; must-book Reels (0 on 26 Dec so far).
 
-## LINKS PAGE TRIAL "station departure board" (26 Dec 08:30, main chat only)
-- /discover/links-try/ is a trial for Ling: noindex, not linked. Do not link it and do not replace /links until he says so. Source: brain/links-page/make.py (board texts max 14 letters, no fake urgency on the board). The live /links stays in build.py.
-- If it goes live: compare clicks per visitor on /links for the 7 days before and after; go back if it drops.
+## LINKS PAGE = STATION DEPARTURE BOARD (Ling 26 Dec 08:37, LIVE at /links)
+- Source: brain/links-page/make.py -> brain/links-page/links.html (run it, then save and deploy). build.py copies it over the older card page; _MB (booking tickets) still lives in build.py. Main chat only.
+- Board names max 14 letters and always readable: only the Discover row changes text. Order: Discover, Shopping, Hotels, Sapporo, Tours, Airport, eSIM. No fake urgency words on the board.
+- TRACK (daily report on 2 Jan 2027): people on /links who clicked anything, 19-25 Dec against 27 Dec-2 Jan (pageviews of /links; affiliate_click and next pages from /links). New event links_click has Item = row or city. If clicks per visitor clearly drop, tell Ling and go back by deleting the block in build.py.

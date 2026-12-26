@@ -1,9 +1,6 @@
-"""Links page trial (station departure board) -> site/discover/links-try/index.html. Run from the repo root."""
-import re,random
-random.seed(4);P='site/discover/links-try/index.html';OLD=open(P).read() if '<header class="top">' in open(P).read() else ''
-import os
-S='brain/links-page/scene.svg'
-if not os.path.exists(S): open(S,'w').write(re.search(r'<header class="top">(<svg.*?</svg>)',OLD,re.S)[1])
+"""Links page (station departure board, live since 26 Dec) -> brain/links-page/links.html; build.py puts it at /links. Run from the repo root, then deploy."""
+import re
+P='brain/links-page/links.html';S='brain/links-page/scene.svg'
 scene=open(S).read();ns={};exec(re.search(r'^_MB=\[.*$',open('build.py').read(),re.M)[0],ns)
 SP=' target="_blank" rel="sponsored noopener"'
 # texts (first = main, only Discover flips on to other texts: every other name must always be readable), what it is, link, sponsored, platform colour, key. Max 14 letters.
@@ -17,10 +14,10 @@ ROWS=[(['DISCOVER JAPAN','DISCOVER OSAKA','DISCOVER KYOTO','DISCOVER TOKYO'],'Wa
 N=14;cell=lambda ch:f'<s data-c="{ch}">{ch if ch!=" " else "&nbsp;"}</s>'
 rows=''.join(f'<a class="r" href="{u}"{SP if sp else ""} data-k="{k}" data-t="{"|".join(T)}" aria-label="{T[0].title()}: {d}"><em style="background:{c}">{i+1}</em><span class="tx" aria-hidden="true"><span class="fl">{"".join(cell(x) for x in T[0].ljust(N))}</span><i>{d}</i></span></a>' for i,(T,d,u,sp,c,k) in enumerate(ROWS))
 C=['osaka','kyoto','tokyo','hokkaido','fukuoka','okinawa']
-wins=''.join(f'<a href="/discover/{c}/" data-k="city_{c}"><img src="{c}.webp" alt="" loading="lazy" width="150" height="128"><b>{c.title()}</b></a>' for c in C)
+wins=''.join(f'<a href="/discover/{c}/" data-k="city_{c}"><img src="/discover/art/win-{c}.webp" alt="" loading="lazy" width="150" height="128"><b>{c.title()}</b></a>' for c in C)
 tix=''.join(f'<a class="tk" href="{u}"{SP} data-k="{k}"><img src="/icons/mb-{im}.jpg" alt="" loading="lazy" width="92" height="92"><span><b>{n}</b><i>{s}</i><u>See tickets</u></span></a>'.replace('See tickets','See tours' if 'tour' in n else 'See tickets') for u,n,s,k,im in ns['_MB'])
 html='''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><link rel="canonical" href="https://japanbystation.com/links"><meta property="og:title" content="Japan by Station · Links"><meta property="og:description" content="Free Japan guides, day plans, shopping lists, hotels and tickets."><meta property="og:url" content="https://japanbystation.com/links"><meta property="og:type" content="website"><meta property="og:image" content="https://japanbystation.com/discover/art/og-home.jpg"><meta name="twitter:card" content="summary_large_image">
 <title>Japan by Station · Links</title><meta name="description" content="Guides, shopping, hotels and tickets for Japan."><link rel="icon" type="image/png" href="/icons/favicon-96.png?v=2"><meta name="theme-color" content="#14161c">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -64,5 +61,5 @@ R.forEach(function(r,i){setTimeout(function(){flip(r.querySelector('.fl'),r.data
 if(!RM){var k=0;setInterval(function(){if(d.hidden||scrollY>500)return;var i=k++%2?1+(k>>1)%(R.length-1):0,T=R[i].dataset.t.split('|');at[i]=(at[i]+1)%T.length;flip(R[i].querySelector('.fl'),T[at[i]].padEnd(14),1)},3600)}
 var tn=d.getElementById('tn');new IntersectionObserver(function(E,o){if(E[0].isIntersecting){tn.classList.add('go');o.disconnect()}},{threshold:.25}).observe(tn);
 d.querySelectorAll('.tk').forEach(function(t){t.addEventListener('click',function(){t.classList.add('pu')})});
-d.addEventListener('click',function(e){var a=e.target.closest('[data-k]');if(a)try{gtag('event','links_click',{item:a.dataset.k,from:'links-try',transport_type:'beacon'})}catch(x){}})})()</script></body></html>'''
+d.addEventListener('click',function(e){var a=e.target.closest('[data-k]');if(a)try{gtag('event','links_click',{item:a.dataset.k,from:'links',transport_type:'beacon'})}catch(x){}})})()</script><script>(function(){try{if(/[?&]team=1/.test(location.search)||localStorage.getItem("jbs_team"))return}catch(e){}(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zj80uizxew")})();</script></body></html>'''
 open(P,'w').write(html);print(len(html))
