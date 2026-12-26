@@ -35,10 +35,19 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 |---|---|---|---|---|---|---|---|---|
 | 26 Dec 18:00 | S2 3D character | AI conscious? | | | | | | |
 | 27 Dec 10:00 | S1 collage | | | | | | | |
+| 27 Dec 14:15 | S4 words and numbers | | | | | | | |
 | 27 Dec 18:00 | S3 footage | | | | | | | |
-| 28 Dec 10:00 | S4 3D objects | | | | | | | |
-| 28 Dec 18:00 | S2 3D character | | | | | | | |
+| 27 Dec 20:30 | S2 collage + characters | | | | | | | |
+| 28 Dec 10:00 | S2 collage + characters | | | | | | | |
+| 28 Dec 14:15 | S1 collage | | | | | | | |
+| 28 Dec 18:00 | S4 words and numbers | | | | | | | |
+| 28 Dec 20:30 | S3 footage | | | | | | | |
 | 29 Dec 10:00 | S3 footage | | | | | | | |
+| 29 Dec 14:15 | S2 collage + characters | | | | | | | |
 | 29 Dec 18:00 | S1 collage | | | | | | | |
-| 30 Dec 10:00 | S2 3D character | | | | | | | |
-| 30 Dec 18:00 | S4 3D objects | | | | | | | |
+| 29 Dec 20:30 | S4 words and numbers | | | | | | | |
+| 30 Dec 10:00 | S4 words and numbers | | | | | | | |
+| 30 Dec 14:15 | S3 footage | | | | | | | |
+| 30 Dec 18:00 | S2 collage + characters | | | | | | | |
+| 30 Dec 20:30 | S1 collage | | | | | | | |
+Rule change Ling 26 Dec 17:17: 4 Reels a day, as little 3D as possible.
