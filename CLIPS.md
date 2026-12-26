@@ -1397,3 +1397,14 @@ Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · M
   Omoide_Yokocho_(53149784806).jpg · Dick Thomas Johnson · CC BY 2.0
   2024-10-20_Shinjuku_Golden_Gai_at_night.jpg · Alexkom000 · CC BY 4.0
   Marunouchi_Illumination_2022_(52646011207).jpg · Dick Thomas Johnson · CC BY 2.0
+
+## 26 Dec 2026 · kansai-airport-8am-flight-where-to-sleep (UPDATE, 17:41 run) — Wikimedia Commons, checked 26 Dec
+  JR_Nankai_Rinku_Town_Station.jpg · KishujiRapid · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_Nankai_Rinku_Town_Station.jpg
+  Rinku-town_Station_Platform_20230513.jpg · トレインファン · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Rinku-town_Station_Platform_20230513.jpg
+  Rinku_premium_outlets01s3200.jpg · 663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Rinku_premium_outlets01s3200.jpg
+  Sky_Gate_Bridge_R_20250830_175558.jpg · Taufik · CC0 · https://commons.wikimedia.org/wiki/File:Sky_Gate_Bridge_R_20250830_175558.jpg
+  JP ... Kansai International Airport AeroPlaza mall footbridge passageway June 2026 N13P 01.jpg · TKdows 2026 · CC0
+  Kansai_International_Airport_Terminal2.JPG · Kirakirameister · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Kansai_International_Airport_Terminal2.JPG
+  Hotel_Nikko_Kansai_Airport_Front_Entrance.JPG · Kirakirameister · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Hotel_Nikko_Kansai_Airport_Front_Entrance.JPG
+  Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg · Ken H. · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg
+  (kept from 9 Dec: Kansai_Airport_Station01s5s3200.jpg 663highland CC BY 2.5; Nankai_Namba-STA_Platforms.jpg MaedaAkihiko CC0)
