@@ -1,6 +1,18 @@
 # 誰賺誰賠｜國際財經 — daily posts guide (separate from Japan by Station)
 Page: https://www.facebook.com/BeneathTheLedger (profile id 61597926095470). Report to Ling in simplified Chinese; posts are published in TRADITIONAL Chinese (Taiwan wording: 川普, 晶片, 飛彈, 煞車片, 網路).
-Ling's daily plan: 5 text posts + 4 Reels a day from 27 Dec 2026 (Ling, 26 Dec 17:17), published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
+Ling's daily plan: 5 text posts + 4 Reels a day 27-29 Dec 2026, then 5 texts + 2 Reels from 30 Dec (Ling, 26 Dec 23:31), published without his review. The Reel and the text posts of the same day never cover the same story. Example he approved: `example-post1.txt`. Always read it first.
+
+## NEWEST DECISIONS (Ling, 26 Dec 23:31, after the research report). These override every older line below that differs.
+1. AMOUNT: from WEDNESDAY 30 DEC 2026: 7 a day = 2 Reels (10:00, 20:30) + 5 texts (08:30, 12:30, 16:00, 19:30, 21:30). 27, 28 and 29 Dec stay at 4 Reels + 5 texts.
+2. READER: NOT written for workers ("不需要针对打工人"). Write for people who are curious about the world, above all people who invest in US shares, some of them experienced, who want fairly TIMELY news. Drop the fixed 'what happens to workers' section; jobs may appear only where they matter to the story. The heart is now: what really happened, the cause behind it, which INDUSTRY or country gains or loses, what most people overlook, what could prove us wrong, what to watch next (a date, a number, a decision). An experienced reader must learn something; every term is still explained in plain words.
+3. TIMELY: of the 5 texts a day about 3 are events of the last 48 hours that move an industry, a country or US markets; about 2 are new inventions / science / big background. Same balance for the Reels. Still events, never 'shares fell X%'. Still industry first: a company may be the example, not the subject. Topics he refused in the filters below stay refused.
+4. NEVER investment advice: no buy / sell / get in / target price, no recommended shares, funds or coins, no trading-platform links. Finance texts end with 「這是知識分享，不是投資建議。」 before the hashtags.
+5. NO AI-made real people (no generated faces, no AI presenter). Real-photo cut-outs as before.
+6. Shopee affiliate: his reason for mentioning Malaysia. NOT now. Raise it again only when the Page has 500 followers.
+7. TEST: 27-28 Dec he does not look; run everything alone and report every day in the main chat. Tag every post in log.md with ONE theme so results can be compared: [AI] [invention] [China-Asia] [US-markets] [geopolitics] [industry]. Record about 24 h after posting: views, 3-second views and average watch (Reels), reactions, comments, shares, new followers. Few numbers = say so, do not conclude.
+8. STYLE TEST: 28-29 Dec as planned; from 30 Dec one paper cut-out + one cinematic animation a day.
+9. 28 DEC TEXTS: 08:30 AI inventing new materials (stays). The run of 28 Dec picks for 12:30, 16:00, 19:30, 21:30 about 3 timely events and 1 from the approved list (synthetic cell, forever chemicals, mirror life, quantum and bitcoin key); the rest of the list goes to later days.
+10. From the report, adopted: rotate layouts, real questions instead of 'comment +1 / share this', only own or licensed pictures, say what is not proven yet. NOT adopted: its worker angle and its 'five effects on workers' series.
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
