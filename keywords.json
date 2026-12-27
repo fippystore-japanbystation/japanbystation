@@ -6882,7 +6882,14 @@
    ]
   },
   "region": "nagoya",
-  "disc": "https://japanbystation.com/discover/nagoya/takayama-day-trip/"
+  "disc": "https://japanbystation.com/discover/nagoya/takayama-day-trip/",
+  "book": {
+   "text": "Starting from Kanazawa instead of Nagoya? A day bus tour that visits both Shirakawa-go and Takayama can be booked in English on Klook. Here it is if it helps:",
+   "lines": [
+    "Starting from Kanazawa instead of Nagoya? A day bus tour that visits both Shirakawa-go and Takayama can be booked in English on Klook. Here it is if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/shirakawago-from-kanazawa"
+  }
  },
  "HIDA": {
   "url": "https://japanbystation.com/takayama-day-trip-from-nagoya-train-or-bus",
@@ -6895,7 +6902,14 @@
    ]
   },
   "region": "nagoya",
-  "disc": "https://japanbystation.com/discover/nagoya/takayama-day-trip/"
+  "disc": "https://japanbystation.com/discover/nagoya/takayama-day-trip/",
+  "book": {
+   "text": "Starting from Kanazawa instead of Nagoya? A day bus tour that visits both Shirakawa-go and Takayama can be booked in English on Klook. Here it is if it helps:",
+   "lines": [
+    "Starting from Kanazawa instead of Nagoya? A day bus tour that visits both Shirakawa-go and Takayama can be booked in English on Klook. Here it is if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/shirakawago-from-kanazawa"
+  }
  },
  "TOKYOGROUP": {
   "url": "https://japanbystation.com/tokyo-four-friends-two-rooms-or-apartment",
