@@ -3974,3 +3974,9 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Pages /discover/<tokyo|osaka|kyoto>/where-to-stay/ from brain/discover-worlds/hotels.json + stay.py; drawings iso.js + room.js / osaka.js / kyoto.js. Keywords TOKYOHOTEL, OSAKAHOTEL, KYOTOHOTEL. Main chat makes the next cities (Sapporo, Fukuoka).
 - End of every page: direct "Book <hotel name>" buttons (Ling), "Before you pay", next steps. The hotel strip in Tokyo / Osaka / Kyoto places opens these pages.
 - REELS RUN: after the two Tokyo hotel Reels, make one Osaka and one Kyoto Reel from brain/hotels/osaka-kyoto-hotels.md. At most one hotel Reel a day.
+
+## MAIN CHAT 27 Dec 10:30: HOTEL MAIN PAGE + SIX CITIES (Ling 09:14)
+- Main page: https://japanbystation.com/discover/where-to-stay/ : pick Tokyo, Osaka, Kyoto, Hokkaido, Fukuoka or Okinawa; "Somewhere else" goes straight to Expedia (/go/expedia/hotels-anywhere). The HOTELS row on /links opens it. DM keyword JAPANHOTEL for general "where to stay in Japan" content.
+- New city pages: hokkaido (Sapporo: suitcases in snow, SAPPOROHOTEL), fukuoka (food stalls, how far is your bed, FUKUOKAHOTEL), okinawa (no car: does the airport bus stop at the hotel, OKINAWAHOTEL). Same rules as THREE HOTELS PER CITY: Expedia links only, no "we stayed", never say a hotel costs more, max one hotel Reel a day.
+- Reel ideas in order after Osaka and Kyoto: Sapporo (snow), Okinawa (bus stop), Fukuoka (stalls), then one general Reel for the main page.
+- Only the main chat edits hotels.json, stay.py and the scenes.

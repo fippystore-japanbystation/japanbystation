@@ -1,5 +1,5 @@
 {
- "_note": "Hotel comparison pages (Ling 26 Dec 23:03-23:20): worry first, how to choose, then three hotels that each fix a different worry. Rules: no room-type names, never say a hotel costs more, never write that we stayed. Photos from Expedia, so each hotel links ONLY to its own Expedia link. A page goes live only when every slug is active in affiliate/links.csv. 27 Dec 08:39 Ling: light background, easy to read, short paragraphs, pictures early, small animations. The page has its own light style (stay.py), not the city theme. 27 Dec 08:55 Ling: direct book buttons with the hotel names at the end, plus something useful; same idea for Osaka, Kyoto and other big cities. Each city has its OWN worry and its own drawing (scene).",
+ "_note": "Hotel comparison pages (Ling 26 Dec 23:03-23:20): worry first, how to choose, then three hotels that each fix a different worry. Rules: no room-type names, never say a hotel costs more, never write that we stayed. Photos from Expedia, so each hotel links ONLY to its own Expedia link. A page goes live only when every slug is active in affiliate/links.csv. 27 Dec 08:39 Ling: light background, easy to read, short paragraphs, pictures early, small animations. The page has its own light style (stay.py), not the city theme. 27 Dec 08:55 Ling: direct book buttons with the hotel names at the end, plus something useful; same idea for Osaka, Kyoto and other big cities. Each city has its OWN worry and its own drawing (scene). 27 Dec 09:14 Ling: main page /discover/where-to-stay/ (pick a city, Somewhere else = Expedia), red X / green tick buttons, Hokkaido + Fukuoka + Okinawa added. After changing a scene: run stills.py, then make.py.",
  "tokyo": {
   "where-to-stay": {
    "title": "Will your suitcases open in a Tokyo hotel room?",
@@ -740,6 +740,756 @@
      "/discover/kyoto/",
      "What to do in Kyoto",
      "Walk through the city from morning to night"
+    ]
+   ]
+  }
+ },
+ "hokkaido": {
+  "where-to-stay": {
+   "title": "Two suitcases, fresh snow. How far is your Sapporo hotel?",
+   "desc": "Ten minutes on the map feels longer in snow with suitcases. What to check before you book in Sapporo, and three hotels for three kinds of trip.",
+   "intro": [
+    "Ten minutes on the map is easy in summer. In winter the wheels stop turning, and you end up carrying both bags.",
+    "So look at the last bit of the trip first: from the train to the hotel door."
+   ],
+   "scene": "sapporo",
+   "h": 290,
+   "caps": [
+    "On the street: the wheels get stuck",
+    "Joined to the station: no snow at all"
+   ],
+   "tabs": [
+    "In the snow",
+    "Indoors"
+   ],
+   "aria": "A drawing of Sapporo in the snow. In one version a traveller pulls two suitcases along a snowy street to a hotel far away. In the other the traveller walks indoors from the station straight into the hotel.",
+   "ck_h": "Check four things before you book",
+   "ck_i": "They work for any hotel in Sapporo.",
+   "checks": [
+    [
+     "map",
+     "The walk from the train",
+     "Look at it on the map. In winter, a hotel near a subway exit saves you a lot of snow."
+    ],
+    [
+     "size",
+     "The size",
+     "Winter coats and boots need room too. Two people with big suitcases? About 24 m² (260 sq ft) or more."
+    ],
+    [
+     "door",
+     "A door, not just beds",
+     "\"Sleeps 4\" only counts beds. Check if there's a door between you and the kids."
+    ],
+    [
+     "moon",
+     "The street at night",
+     "Susukino is great for dinner and busy until late. Odori and the station side are calmer."
+    ]
+   ],
+   "pick_h": "Which one sounds like you?",
+   "hotels": [
+    {
+     "id": "nikko",
+     "who": "Off the train and inside",
+     "n": "JR Tower Hotel Nikko Sapporo",
+     "ar": "Sapporo Station",
+     "slug": "expedia/jr-tower-hotel-nikko-sapporo",
+     "cr": "JR Tower Hotel Nikko Sapporo",
+     "ph": [
+      [
+       "nikko-sapporo-1",
+       "Two beds and the city lights"
+      ],
+      [
+       "nikko-sapporo-2",
+       "The view in daytime"
+      ],
+      [
+       "nikko-sapporo-3",
+       "The hot spring bath, high above the city"
+      ],
+      [
+       "nikko-sapporo-4",
+       "The hotel is in the tall tower"
+      ]
+     ],
+     "lead": "You never have to step into the snow.",
+     "tx": [
+      "The airport train takes less than 40 minutes. The hotel is in the tower on top of the station, about 3 minutes from the ticket gate, and you walk there indoors.",
+      "Day trips get easier too. Trains to Otaru and Asahikawa leave from downstairs, so nobody has to stand outside at seven in the morning.",
+      "And after a cold day there's a hot spring bath on the 22nd floor, with the whole city below you."
+     ],
+     "fx": [
+      "Joined to Sapporo Station",
+      "From 24 m² (260 sq ft) for two",
+      "Hot spring bath with a view"
+     ],
+     "no": "you want the bath with your kids. It's for guests aged 18 and over, and it costs extra.",
+     "why": "Best if you arrive with big bags in winter.",
+     "b": "See rooms at JR Tower Nikko",
+     "s": "JR Tower Nikko",
+     "bk": "Book JR Tower Hotel Nikko Sapporo"
+    },
+    {
+     "id": "randor",
+     "who": "Four of you",
+     "n": "Randor Hotel Sapporo Heritage",
+     "ar": "Susukino",
+     "slug": "expedia/randor-hotel-sapporo-heritage",
+     "cr": "Randor Hotel Sapporo Heritage",
+     "ph": [
+      [
+       "randor-heritage-1",
+       "A table for four"
+      ],
+      [
+       "randor-heritage-2",
+       "Two big beds and a sofa"
+      ],
+      [
+       "randor-heritage-3",
+       "The kitchen"
+      ],
+      [
+       "randor-heritage-4",
+       "One of the bigger floor plans: look for the doors"
+      ]
+     ],
+     "lead": "The kids sleep. You stay up.",
+     "tx": [
+      "One small room, four people, and at nine the lights go off for everyone. That's a normal family night in Japan.",
+      "Here you can pick a place with two bedrooms, so there's a door between you and them. There's a table where all of you can sit, and a kitchen for crab from the market.",
+      "Every place has its own washing machine. After a day in the snow, that's what you'll be happy about. The hotel opened in summer 2026."
+     ],
+     "fx": [
+      "Two-bedroom places available",
+      "Kitchen and washer inside",
+      "7 min to Susukino Station"
+     ],
+     "no": "you want quiet streets. Susukino is where Sapporo goes out at night.",
+     "why": "Best if you're four and want a door in between.",
+     "b": "See rooms at Randor",
+     "s": "Randor",
+     "bk": "Book Randor Hotel Sapporo Heritage"
+    },
+    {
+     "id": "cross",
+     "who": "A hot bath after the cold",
+     "n": "Cross Hotel Sapporo",
+     "ar": "Between the station and Odori",
+     "slug": "expedia/cross-hotel-sapporo",
+     "cr": "Cross Hotel Sapporo",
+     "ph": [
+      [
+       "cross-sapporo-1",
+       "The bath on the top floor"
+      ],
+      [
+       "cross-sapporo-2",
+       "Room to sit down"
+      ],
+      [
+       "cross-sapporo-3",
+       "The same bath at night"
+      ],
+      [
+       "cross-sapporo-4",
+       "The entrance"
+      ]
+     ],
+     "lead": "Cold feet? Go up to the top floor.",
+     "tx": [
+      "You've been outside all day and you can't feel your toes. There's a big bath on the top floor, with the city lights in the window.",
+      "The hotel sits between Sapporo Station and Odori Park. The park, the clock tower and the TV tower are all an easy walk.",
+      "So you can go out for soup curry, come back, warm up, and go straight to bed."
+     ],
+     "fx": [
+      "4 to 6 min to Odori Station",
+      "Big bath on the top floor",
+      "Between the station and the park"
+     ],
+     "no": "you're shy about shared baths. You go in without a swimsuit, men and women separately.",
+     "why": "Best if you want to warm up every evening.",
+     "b": "See rooms at Cross Hotel",
+     "s": "Cross Hotel",
+     "bk": "Book Cross Hotel Sapporo"
+    }
+   ],
+   "tab_h": "The three side by side",
+   "tab": [
+    [
+     "Space",
+     "From 24 m² for two",
+     "Two bedrooms if you pick one",
+     "From 23 m² with two beds"
+    ],
+    [
+     "Bedroom with a door",
+     "No, one room",
+     "Yes, in the two-bedroom ones",
+     "No, one room"
+    ],
+    [
+     "Kitchen and washer",
+     "No",
+     "Both",
+     "No"
+    ],
+    [
+     "Nearest station",
+     "Same building",
+     "7 min",
+     "4 to 6 min"
+    ],
+    [
+     "The walk in winter",
+     "None, it's indoors",
+     "Take a taxi with big bags",
+     "About 9 min from the train"
+    ],
+    [
+     "In the evening",
+     "Hot spring bath (18+)",
+     "Dinner all around you",
+     "Bath on the top floor"
+    ]
+   ],
+   "guide": [
+    "/sapporo-where-to-stay-first-trip",
+    "Not sure which area? Read our Sapporo guide"
+   ],
+   "before": [
+    "Before you pay",
+    [
+     [
+      "Put in everyone, with the children's ages",
+      "The rooms and beds you see change with it."
+     ],
+     [
+      "Read the size and the beds once more",
+      "One hotel can have very different rooms."
+     ],
+     [
+      "Check the free cancellation date",
+      "Put it in your phone, in case your plans move."
+     ]
+    ]
+   ],
+   "strip": [
+    "Two suitcases, fresh snow. How far is your Sapporo hotel?",
+    "What to check, and three hotels we picked."
+   ],
+   "next": [
+    [
+     "/new-chitose-airport-to-sapporo",
+     "From New Chitose Airport to Sapporo",
+     "The train, the bus and what they cost"
+    ],
+    [
+     "/discover/hokkaido/",
+     "What to do in Hokkaido",
+     "Sapporo, Otaru, the penguins and the hot springs"
+    ]
+   ]
+  }
+ },
+ "fukuoka": {
+  "where-to-stay": {
+   "title": "Dinner at the food stalls in Fukuoka. How far is your bed?",
+   "desc": "The river stalls open after dark and you'll want to walk home. What to check before you book in Fukuoka, and three hotels for three kinds of trip.",
+   "intro": [
+    "You sit at a tiny stall by the river, eat ramen, talk to strangers. That's the evening people remember from Fukuoka.",
+    "Then you have to get home. From some hotels that's two minutes. From others it's about twenty."
+   ],
+   "scene": "fukuoka",
+   "h": 290,
+   "caps": [
+    "Far away: about 20 minutes on foot",
+    "Next to the river: two minutes to bed"
+   ],
+   "tabs": [
+    "Too far",
+    "2 minutes"
+   ],
+   "aria": "A drawing of the food stalls by the river in Fukuoka at night. In one version a full and tired traveller walks a long way to the hotel. In the other the hotel is right behind the stalls.",
+   "ck_h": "Check four things before you book",
+   "ck_i": "They work for any hotel in Fukuoka.",
+   "checks": [
+    [
+     "map",
+     "What you do every day",
+     "Day trips by train? Stay near Hakata Station. Evenings at the stalls? Stay near Nakasu."
+    ],
+    [
+     "bus",
+     "Which airport terminal",
+     "The subway leaves from the domestic one. From an international flight you take a free shuttle bus first."
+    ],
+    [
+     "door",
+     "A door, not just beds",
+     "\"Sleeps 4\" only counts beds. Check if there's a door between you and the kids."
+    ],
+    [
+     "moon",
+     "The street at night",
+     "Nakasu is lively until late. If you sleep lightly, stay a few streets away."
+    ]
+   ],
+   "pick_h": "Which one sounds like you?",
+   "hotels": [
+    {
+     "id": "miyako",
+     "who": "Trains every morning",
+     "n": "Miyako Hotel Hakata",
+     "ar": "Hakata Station",
+     "slug": "expedia/miyako-hotel-hakata",
+     "cr": "Miyako Hotel Hakata",
+     "ph": [
+      [
+       "miyako-hakata-1",
+       "The pool on the top floor"
+      ],
+      [
+       "miyako-hakata-2",
+       "A room with big windows"
+      ],
+      [
+       "miyako-hakata-3",
+       "The bath"
+      ],
+      [
+       "miyako-hakata-4",
+       "The hotel, across from the station"
+      ]
+     ],
+     "lead": "Five minutes from the airport. Really.",
+     "tx": [
+      "The subway from the domestic terminal takes about 5 minutes to Hakata. Then you walk underground, straight into the hotel. No street, no rain.",
+      "It works the other way too. Nagasaki, Beppu and Kumamoto start from the station next door, so you can sleep a little longer before a day trip.",
+      "When you come back tired, there's a bath and a pool on the top floor."
+     ],
+     "fx": [
+      "1 min to Hakata Station, underground",
+      "About 30 m² (320 sq ft)",
+      "Bath and pool on top"
+     ],
+     "no": "you want to walk home from the stalls. They're two subway stops away.",
+     "why": "Best if you take trains to other cities.",
+     "b": "See rooms at Miyako",
+     "s": "Miyako",
+     "bk": "Book Miyako Hotel Hakata"
+    },
+    {
+     "id": "amistad",
+     "who": "Four of you",
+     "n": "Amistad Hotel Fukuoka",
+     "ar": "Near Canal City",
+     "slug": "expedia/amistad-hotel-fukuoka",
+     "cr": "Amistad Hotel Fukuoka",
+     "ph": [
+      [
+       "amistad-fukuoka-1",
+       "Sofas, a counter and beds"
+      ],
+      [
+       "amistad-fukuoka-2",
+       "Two double beds side by side"
+      ],
+      [
+       "amistad-fukuoka-3",
+       "A table for four"
+      ],
+      [
+       "amistad-fukuoka-4",
+       "The big one on a floor plan: four double beds"
+      ]
+     ],
+     "lead": "Everyone gets a big bed.",
+     "tx": [
+      "Most hotels put four people on two small beds and a sofa. The big one here is about 62 m² (670 sq ft) and has four double beds, in two separate sleeping areas.",
+      "There's a kitchen, two sofas and a washing machine. You can come back with things from the food hall and eat together at the table.",
+      "Canal City is about 4 minutes away, for a rainy afternoon with the kids."
+     ],
+     "fx": [
+      "62 m² with four double beds",
+      "Kitchen and washer",
+      "4 min to Canal City"
+     ],
+     "no": "you want your room cleaned every day. For long stays it's only every few days.",
+     "why": "Best if four of you want real beds.",
+     "b": "See rooms at Amistad",
+     "s": "Amistad",
+     "bk": "Book Amistad Hotel Fukuoka"
+    },
+    {
+     "id": "palazzo",
+     "who": "Dinner by the river",
+     "n": "Hotel Il Palazzo",
+     "ar": "Haruyoshi, by the Nakasu stalls",
+     "slug": "expedia/hotel-il-palazzo-fukuoka",
+     "cr": "Hotel Il Palazzo",
+     "ph": [
+      [
+       "palazzo-fukuoka-1",
+       "The red building by the river"
+      ],
+      [
+       "palazzo-fukuoka-2",
+       "A room with chairs by the window"
+      ],
+      [
+       "palazzo-fukuoka-3",
+       "A deep round bath"
+      ],
+      [
+       "palazzo-fukuoka-4",
+       "The lounge downstairs"
+      ]
+     ],
+     "lead": "One more bowl? You live here.",
+     "tx": [
+      "The Nakasu stalls are about 120 metres away. You can go early, look which one has two free seats, and come back if it's full.",
+      "And you don't have to watch the clock. No last train, no taxi, just around the corner and up.",
+      "The building is a bit famous too: the Italian architect Aldo Rossi designed it. It's the red one you'll spot from the river."
+     ],
+     "fx": [
+      "2 min to the food stalls",
+      "6 min to Tenjin-minami Station",
+      "From 27 m² (290 sq ft)"
+     ],
+     "no": "you leave on early trains. Hakata Station is about 20 minutes on foot.",
+     "why": "Best if the evenings are the reason you came.",
+     "b": "See rooms at Il Palazzo",
+     "s": "Il Palazzo",
+     "bk": "Book Hotel Il Palazzo"
+    }
+   ],
+   "tab_h": "The three side by side",
+   "tab": [
+    [
+     "Space",
+     "About 30 m²",
+     "62 m² for four",
+     "From 27 m²"
+    ],
+    [
+     "Two sleeping areas",
+     "No, one room",
+     "Yes, in the big one",
+     "No, one room"
+    ],
+    [
+     "Kitchen and washer",
+     "No",
+     "Both, in the big one",
+     "No"
+    ],
+    [
+     "Nearest station",
+     "1 min, underground",
+     "8 min",
+     "6 min"
+    ],
+    [
+     "Food stalls by the river",
+     "Two subway stops",
+     "Walk through Canal City",
+     "2 min"
+    ],
+    [
+     "Day trips by train",
+     "Next door",
+     "Short walk to Hakata",
+     "About 20 min on foot"
+    ]
+   ],
+   "guide": [
+    "/fukuoka-where-to-stay-first-trip",
+    "Not sure which area? Read our Fukuoka guide"
+   ],
+   "before": [
+    "Before you pay",
+    [
+     [
+      "Put in everyone, with the children's ages",
+      "The rooms and beds you see change with it."
+     ],
+     [
+      "Read the size and the beds once more",
+      "One hotel can have very different rooms."
+     ],
+     [
+      "Check the free cancellation date",
+      "Put it in your phone, in case your plans move."
+     ]
+    ]
+   ],
+   "strip": [
+    "Dinner at the food stalls in Fukuoka. How far is your bed?",
+    "What to check, and three hotels we picked."
+   ],
+   "next": [
+    [
+     "/fukuoka-yatai-how-they-work",
+     "How the food stalls work",
+     "What to order, what it costs and how to sit down"
+    ],
+    [
+     "/discover/fukuoka/",
+     "What to do in Fukuoka",
+     "Shrines, food and the easy day trips"
+    ]
+   ]
+  }
+ },
+ "okinawa": {
+  "where-to-stay": {
+   "title": "No car in Okinawa. Does the airport bus stop at your hotel?",
+   "desc": "Some Okinawa hotels have the airport bus right at the door, others are a long hot walk from the stop. What to check, and three hotels that work without a car.",
+   "intro": [
+    "Okinawa has one short train line, and it stays around Naha. For the beaches you need a bus or a car.",
+    "The good news: the airport bus stops right at the door of some hotels. You just have to pick one of those."
+   ],
+   "scene": "okinawa",
+   "h": 286,
+   "caps": [
+    "Wrong stop: a long hot walk",
+    "Right hotel: the bus stops at the door"
+   ],
+   "tabs": [
+    "Far away",
+    "At the door"
+   ],
+   "aria": "A drawing of the Okinawa coast. In one version the bus leaves a traveller far away and he walks along the hot road with two suitcases. In the other the airport bus stops right at the hotel.",
+   "ck_h": "Check four things before you book",
+   "ck_i": "They work for any hotel in Okinawa.",
+   "checks": [
+    [
+     "bus",
+     "The airport bus",
+     "Look for your hotel's own name on the airport limousine bus list. Some lines only run a few times a day."
+    ],
+    [
+     "map",
+     "How far north it is",
+     "Naha is close to the airport. Resorts in Onna are 1.5 to 2 hours away by bus."
+    ],
+    [
+     "door",
+     "A door, not just beds",
+     "\"Sleeps 4\" only counts beds. Check if there's a door between you and the kids."
+    ],
+    [
+     "moon",
+     "What's outside in the evening",
+     "No car means you eat close by. Check that there's more than one place for dinner."
+    ]
+   ],
+   "pick_h": "Which one sounds like you?",
+   "hotels": [
+    {
+     "id": "collective",
+     "who": "Food, shops and the train",
+     "n": "Hotel Collective",
+     "ar": "Kokusai-dori, Naha",
+     "slug": "expedia/hotel-collective-naha",
+     "cr": "Hotel Collective",
+     "ph": [
+      [
+       "collective-naha-1",
+       "Right on Kokusai-dori"
+      ],
+      [
+       "collective-naha-2",
+       "The pool at sunset"
+      ],
+      [
+       "collective-naha-3",
+       "Breakfast"
+      ],
+      [
+       "collective-naha-4",
+       "The lobby"
+      ]
+     ],
+     "lead": "Walk out, and you're in the middle of it.",
+     "tx": [
+      "You land, take the monorail for about 15 minutes, and walk a few minutes to the hotel. No car, no parking, no driving on the left on day one.",
+      "Kokusai-dori is outside the door, with shops, music and steak places until late. The market street is about 3 minutes away.",
+      "It's also the easy choice for boat trips. Ferries to the small islands leave from Tomari Port, about 12 minutes on foot."
+     ],
+     "fx": [
+      "8 min to the monorail",
+      "About 30 m² (320 sq ft)",
+      "Pool in the warm months"
+     ],
+     "no": "you want sand outside your window. This is the city.",
+     "why": "Best if you don't want to drive at all.",
+     "b": "See rooms at Collective",
+     "s": "Collective",
+     "bk": "Book Hotel Collective"
+    },
+    {
+     "id": "kafuu",
+     "who": "Four of you, and the sea",
+     "n": "Kafuu Resort Fuchaku Condo Hotel",
+     "ar": "Onna, on the west coast",
+     "slug": "expedia/kafuu-resort-fuchaku-condo-hotel",
+     "cr": "Kafuu Resort Fuchaku Condo Hotel",
+     "ph": [
+      [
+       "kafuu-onna-1",
+       "A living room with the sea outside"
+      ],
+      [
+       "kafuu-onna-2",
+       "The pool and the hotel"
+      ],
+      [
+       "kafuu-onna-3",
+       "A bath with a view"
+      ],
+      [
+       "kafuu-onna-4",
+       "A table by the window"
+      ]
+     ],
+     "lead": "It's more like a flat by the sea.",
+     "tx": [
+      "With kids you don't need a fancy lobby. You need space, a washing machine and somewhere to put the wet towels.",
+      "The places here start at about 55 m² (590 sq ft), with a separate bedroom, a living room, a kitchen and a sea view. Some have four real beds.",
+      "The airport bus stops at the hotel. It takes a while, but nobody has to drive, and the beach is a few minutes on foot."
+     ],
+     "fx": [
+      "The airport bus stops here",
+      "From 55 m² (590 sq ft)",
+      "Kitchen, washer, sea view"
+     ],
+     "no": "you want to be out quickly after landing. The bus takes 1.5 to 2 hours.",
+     "why": "Best if four of you want space by the sea.",
+     "b": "See rooms at Kafuu Resort",
+     "s": "Kafuu Resort",
+     "bk": "Book Kafuu Resort Fuchaku"
+    },
+    {
+     "id": "chatan",
+     "who": "Sunset, then dinner on foot",
+     "n": "Hilton Okinawa Chatan Resort",
+     "ar": "American Village, Chatan",
+     "slug": "expedia/hilton-okinawa-chatan-resort",
+     "cr": "Hilton Okinawa Chatan Resort",
+     "ph": [
+      [
+       "chatan-hilton-1",
+       "Sunset from the lobby"
+      ],
+      [
+       "chatan-hilton-2",
+       "A room with a terrace"
+      ],
+      [
+       "chatan-hilton-3",
+       "The pools in the evening"
+      ],
+      [
+       "chatan-hilton-4",
+       "The walk along the sea"
+      ]
+     ],
+     "lead": "The beach is a walk. So is dinner.",
+     "tx": [
+      "At most beach hotels you eat where you sleep, because there's nothing else around. Not here.",
+      "American Village is right outside, with small shops, cafes and burgers by the sea. Sunset Beach is about 6 minutes on foot, and yes, the sun goes down right there.",
+      "The airport bus stops at the hotel, so you can have the beach and the evening without a car."
+     ],
+     "fx": [
+      "The airport bus stops here",
+      "About 36 m² (390 sq ft)",
+      "1 min to American Village"
+     ],
+     "no": "you're looking for an empty beach. This is a lively spot.",
+     "why": "Best if you want a beach and places to eat.",
+     "b": "See rooms at Hilton Chatan",
+     "s": "Hilton Chatan",
+     "bk": "Book Hilton Okinawa Chatan"
+    }
+   ],
+   "tab_h": "The three side by side",
+   "tab": [
+    [
+     "Space",
+     "About 30 m²",
+     "From 55 m²",
+     "About 36 m²"
+    ],
+    [
+     "Bedroom with a door",
+     "No, one room",
+     "Yes",
+     "No, one room"
+    ],
+    [
+     "Kitchen and washer",
+     "No",
+     "Both",
+     "No"
+    ],
+    [
+     "From the airport",
+     "Monorail, then a walk",
+     "Bus to the door, 1.5 to 2 h",
+     "Bus to the door, 1 to 1.5 h"
+    ],
+    [
+     "Beach",
+     "A bus ride away",
+     "A few minutes",
+     "6 min"
+    ],
+    [
+     "Dinner on foot",
+     "Lots",
+     "A few places",
+     "Lots"
+    ]
+   ],
+   "guide": [
+    "/naha-where-to-stay-do-you-need-a-car",
+    "Do you need a car? Read our Naha guide"
+   ],
+   "before": [
+    "Before you pay",
+    [
+     [
+      "Put in everyone, with the children's ages",
+      "The rooms and beds you see change with it."
+     ],
+     [
+      "Read the size and the beds once more",
+      "One hotel can have very different rooms."
+     ],
+     [
+      "Check the free cancellation date",
+      "Put it in your phone, in case your plans move."
+     ]
+    ]
+   ],
+   "strip": [
+    "No car in Okinawa. Does the airport bus stop at your hotel?",
+    "What to check, and three hotels that work without a car."
+   ],
+   "next": [
+    [
+     "/okinawa-first-trip-how-many-days-naha-or-a-resort-how-to-get-there",
+     "Your first trip to Okinawa",
+     "How many days, and Naha or a resort"
+    ],
+    [
+     "/discover/okinawa/",
+     "What to do in Okinawa",
+     "Castles, whales, caves and white terraces"
     ]
    ]
   }

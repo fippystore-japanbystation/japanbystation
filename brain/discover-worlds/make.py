@@ -118,7 +118,7 @@ def noclock(b):  # Ling 26 Dec 11:59: no 'do this at 12:45' lists
         LEFT.append(b['t']);h=re.sub(r'(<li[^>]*>)\s*<span>[^<]*</span>\s*',r'\1',h).replace('<ol>','<ol class="st_">')
     return dict(b,t=n.get('t') or b['t'],html=h)
 DROP=[];ST=collections.Counter()
-_lk=open('affiliate/links.csv').read();STAYS={CITY[c]['name']:(c,v['where-to-stay']) for c,v in json.load(open(R+'hotels.json')).items() if c in CITY and all(h['slug']+',' in _lk for h in v['where-to-stay']['hotels'])}
+_lk=open('affiliate/links.csv').read();STAYS={HOT[c][0]:(c,v['where-to-stay']) for c,v in json.load(open(R+'hotels.json')).items() if c in CITY and all(h['slug']+',' in _lk for h in v['where-to-stay']['hotels'])}
 def strip(kind,i,c):
     h=hotel(i,c)
     if kind=='hotel' and h and h[0] in STAYS: k,v=STAYS[h[0]];return f'<a class="mid" href="/discover/{k}/where-to-stay/" data-w="mid-stay"><span><b>{esc(v["strip"][0])}</b> {esc(v["strip"][1])}</span><i aria-hidden="true">›</i></a>'
