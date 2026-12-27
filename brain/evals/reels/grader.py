@@ -62,6 +62,14 @@ def grade(slug):
     _bad = re.search(r"(visitors|tourists|most people|people)\s+(never|don't|do not|always miss|miss)", _hk + " " + _cap1)
     _bare = re.search(r"(three|3) things( to know)?( first| before you go)?[.!?]?\s*$", _hk.strip()) and not re.search(r"(save|skip|best|easy|cheap|free|wish|so you|without|how to|that |stops|loved)", _hk)
     q("Q15 hook names the viewer's payoff (not others' mistakes, not a bare '3 things to know')", not _bad and not _bare, _hk[:80])
+    # Q19 (Ling 27 Dec 10:48): the voice must not read the opening title. Reels made before that are listed in old_openings.txt.
+    _old = set(open(os.path.join(HERE, "old_openings.txt")).read().split())
+    if slug not in _old:
+        _nw = {"1":"one","2":"two","3":"three","4":"four","5":"five","6":"six","7":"seven","8":"eight","9":"nine"}
+        _st = set("a an the in at on of to for from with and or is are it its your you this that these do does don t s not if by be can what which".split())
+        _tk = lambda x: {re.sub(r"(ing|es|s)$", "", _nw.get(w, w)) for w in re.findall(r"[a-z0-9]+", x.lower())} - _st - {""}
+        _tt = _tk(" ".join(s["hook"]["lines"])); _sv = _tk(_hk); _same = _tt & _sv
+        q("Q19 the opening voice says something new, not the title on screen", len(_same) <= max(1, len(_tt) / 3) if len(_tt) > 2 else len(_same) < max(1, len(_tt)), "said again: " + ", ".join(sorted(_same)))
 # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
     # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
     wps = 2.6 * sp_
