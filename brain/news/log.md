@@ -92,3 +92,5 @@ Page monetisation: Affiliate partnerships 'You're in, eligible to start earning'
 Meta since 2 Dec 2026: realistic AI audio / video / photos without the AI label are not recommended to new people (creators.facebook.com, 'Evolving our approach...'); label itself is not penalised. Told Ling 27 Dec.
 
 TOTALS read 27 Dec ~17:35: page views 916 up to 26 Dec + 231 on 27 Dec posts = about 1,147. Reels: 26 Dec 18:00 255/232, 14:15 AI experts 202/144, cocoa 214/193, chip tracker 1/0 = 672 views, 569 viewers added up (same person can count twice). Texts 2-4 viewers each. Page-level country data: not enough data yet, so 80.9% Taiwan comes from ONE Reel (232 viewers).
+
+OPENING CHANGED BACK (Ling, 27 Dec 22:44): no more 我直接講結論, no verdict first, 我 not 我們 (GUIDE 11c, 11q). First numbers: verdict-first texts 27 Dec 12:30 13/3, 16:00 0/0 after 1.5 h; earlier hook-first texts 26 Dec 26-53 views / 2-4 viewers after a day or more. 28 Dec 08:30 drones text re-edited. Reels of 28 Dec are already scheduled with 追蹤我們 spoken; new ones from 29 Dec follow 11q.
