@@ -1,5 +1,5 @@
 {
- "_note": "Special stays (Ling 27 Dec 12:36 + 14:34): unusual hotels only, kept APART from the where-to-stay city pages: own page, own look, no links between them. Checked on Expedia first: every hotel here had rooms for 3 Feb or 10 Mar 2027 on 27 Dec. Dropped: Benesse House and Ryotei Hanayura (no rooms on two dates), Henn na Hotel (no photo of the robots). Expedia link + Expedia photos only (Tokyo Station pictures 1 and 2 are the station, Wikimedia). LIVE false = noindex, not in the sitemap, linked from nowhere, until Ling decides where it goes. Links page keeps going to /discover/where-to-stay/. | v2, Ling 27 Dec 18:21: cover not a question; prison and Tokyo Station out (photos not attractive, group not wanted); page is now baths and hot springs, one per place, north to south; the photo must show what the title says.",
+ "_note": "Special stays (Ling 27 Dec 12:36 + 14:34): unusual hotels only, kept APART from the where-to-stay city pages: own page, own look, no links between them. Checked on Expedia first: every hotel here had rooms for 3 Feb or 10 Mar 2027 on 27 Dec. Dropped: Benesse House and Ryotei Hanayura (no rooms on two dates), Henn na Hotel (no photo of the robots). Expedia link + Expedia photos only (Tokyo Station pictures 1 and 2 are the station, Wikimedia). LIVE false = noindex, not in the sitemap, linked from nowhere, until Ling decides where it goes. Links page keeps going to /discover/where-to-stay/. | v2, Ling 27 Dec 18:21: cover not a question; prison and Tokyo Station out (photos not attractive, group not wanted); page is now baths and hot springs, one per place, north to south; the photo must show what the title says. | 27 Dec 20:19 Ling: ok, wants more vivid writing: \"mo\" = two short scenes per place (in the water / after the bath). Never write as if we stayed there.",
  "live": false,
  "title": "Baths worth the trip: 8 hotels in Japan, from Hokkaido to Beppu",
  "desc": "Eight places in Japan where the bath is the reason to stay: a snowy lake, the sea, a forest and the lights of Osaka and Tokyo. What to know before you book.",
@@ -50,7 +50,17 @@
     "The view from a room"
    ],
    "cr": "The Lake View Toya Nonokaze Resort, via Expedia",
-   "pos": "40%"
+   "pos": "40%",
+   "mo": [
+    [
+     "Cold face, warm shoulders",
+     "In winter the air is so cold that you can see your breath. So you slide down until the water reaches your chin. Steam drifts over the edge, the lake turns from blue to grey, and nobody says very much."
+    ],
+    [
+     "Fireworks over the lake",
+     "From late April to the end of October there are fireworks over the water every night, unless the weather is bad. They last about 20 minutes, and you see their light on the lake too. Then you go back for one more bath."
+    ]
+   ]
   },
   {
    "id": "yuen",
@@ -85,7 +95,17 @@
     "Shinjuku from a room",
     "A corner room"
    ],
-   "cr": "Onsen Ryokan Yuen Shinjuku, via Expedia"
+   "cr": "Onsen Ryokan Yuen Shinjuku, via Expedia",
+   "mo": [
+    [
+     "Up here, you only hear water",
+     "Down on the street there are trains, neon signs and people everywhere. Up here, water runs into the bath and that is all. You lean back, look past the wooden screen, and there is just sky."
+    ],
+    [
+     "Then go to bed in your robe",
+     "The best part is what you don't have to do. No shoes, no train, no wet hair outside in the cold. Take the lift down, make some tea and look out at the towers of Shinjuku."
+    ]
+   ]
   },
   {
    "id": "pearl",
@@ -120,7 +140,17 @@
     "The terrace at sunset",
     "A bath on the garden side"
    ],
-   "cr": "PEARL STAR HOTEL ATAMI, via Expedia"
+   "cr": "PEARL STAR HOTEL ATAMI, via Expedia",
+   "mo": [
+    [
+     "Stay until your fingers go wrinkly",
+     "Nobody is waiting for you to finish. When you get too hot, sit on the terrace in your robe and feel the wind from the sea. When you get cold, climb back in. Do it again."
+    ],
+    [
+     "The beach lights up at night",
+     "In the evening soft lights come on along the sand, and you can walk under the palm trees. On some nights there are fireworks over the bay, even in winter. In the day, eat your way down the old shopping streets next to the station."
+    ]
+   ]
   },
   {
    "id": "suishoen",
@@ -154,7 +184,17 @@
     "A room"
    ],
    "cr": "Hakone Suishoen, via Expedia",
-   "pl": "Hakone"
+   "pl": "Hakone",
+   "mo": [
+    [
+     "Leaves, water, nothing else",
+     "You lie back and hear the wind in the trees and the water running in. In early summer the hills of Hakone are bright green. In November they turn red and orange. Snow is possible in winter, and then you may never want to get out."
+    ],
+    [
+     "Dinner in an old family villa",
+     "The house here was built about a hundred years ago for the Mitsui family, one of the richest in Japan. A Japanese dinner comes as many small dishes, each one almost too pretty to eat. Then you walk back to your room, and your bath is still hot."
+    ]
+   ]
   },
   {
    "id": "suiran",
@@ -189,7 +229,17 @@
     "The garden in the evening",
     "The wooden bath you can reserve"
    ],
-   "cr": "Suiran, A Luxury Collection Hotel, Kyoto, via Expedia"
+   "cr": "Suiran, A Luxury Collection Hotel, Kyoto, via Expedia",
+   "mo": [
+    [
+     "Warm wood and green hills",
+     "First pour a little water over your shoulders. Then climb in and let your arms rest on the wooden edge. The hill is right in front of you, close enough to see the trees move."
+    ],
+    [
+     "The river when everyone has gone",
+     "The hotel is beside the river. After dark the day trippers are gone, the shops are shut and you can hear the water. Togetsukyo, the famous long bridge, is about 6 minutes away on foot. In the day you share it with hundreds of people."
+    ]
+   ]
   },
   {
    "id": "candeo",
@@ -226,7 +276,17 @@
    "cr": "Candeo Hotels Osaka The Tower, via Expedia",
    "pl": "Osaka",
    "top": 1,
-   "sky": 1
+   "sky": 1,
+   "mo": [
+    [
+     "Watch the lights come on",
+     "Get in just before sunset. The sky turns pink, a few windows light up, then a few hundred, and soon the whole city is shining. You are still in the water, and you haven't moved."
+    ],
+    [
+     "Hot, windy, warm",
+     "Do it like the regulars. Sit in the sauna until you can't any more, step outside and feel the wind on your skin, then slide into the warm water. After a full day of walking in Osaka, your legs will thank you."
+    ]
+   ]
   },
   {
    "id": "infinito",
@@ -260,7 +320,17 @@
     "A room with an ocean view",
     "Another ocean-view room"
    ],
-   "cr": "INFINITO HOTEL & SPA Nanki Shirahama, via Expedia"
+   "cr": "INFINITO HOTEL & SPA Nanki Shirahama, via Expedia",
+   "mo": [
+    [
+     "An emperor's kind of holiday",
+     "People have come to Shirahama to bathe for more than a thousand years. Old books say even an emperor made the trip. The hot spring water still flows in fresh, and all you do is sit there and look at the sea."
+    ],
+    [
+     "Stay for the sunset",
+     "Near the beach is a tiny island with a round hole through the middle. In the evening the sky behind it turns orange, and everybody stops to look. Then go back up the hill and catch the last light from the bath."
+    ]
+   ]
   },
   {
    "id": "suginoi",
@@ -295,7 +365,17 @@
    ],
    "cr": "Beppu SUGINOI HOTEL, via Expedia",
    "pl": "Beppu",
-   "top": 2
+   "top": 2,
+   "mo": [
+    [
+     "A whole town is steaming",
+     "Look down at Beppu and you see white steam rising between the houses. There is hot spring water right under the streets. At night the town lights curve around the dark bay, and you see all of it from the water."
+    ],
+    [
+     "Eat dinner cooked by the ground",
+     "In the Kannawa area, people cook vegetables, meat and fish in hot spring steam. You choose your basket, put it in the steam and wait. Lift the lid and everything disappears in a white cloud. Children love it."
+    ]
+   ]
   },
   {
    "id": "seiryu",
@@ -331,7 +411,17 @@
     "A room with the pagoda outside"
    ],
    "cr": "The Hotel Seiryu Kyoto Kiyomizu, via Expedia",
-   "pl": "Kyoto"
+   "pl": "Kyoto",
+   "mo": [
+    [
+     "You sleep where children learned to read",
+     "Big windows, high ceilings, long corridors. You can almost hear somebody running late for class. Now there is a soft bed instead of desks, and nobody rings a bell in the morning."
+    ],
+    [
+     "When the hill goes quiet",
+     "In the day the streets around here are full. In the evening the souvenir shops close, the lamps come on, and the pagoda stands there against the dark sky. Everybody else is looking for a bus. You are already home."
+    ]
+   ]
   },
   {
    "id": "ekoin",
@@ -366,7 +456,17 @@
     "The bath"
    ],
    "cr": "Koyasan Syukubo Ekoin, via Expedia",
-   "pl": "Koyasan"
+   "pl": "Koyasan",
+   "mo": [
+    [
+     "Fire and drums before breakfast",
+     "You sit on the floor, still sleepy. The monks chant low and slow, and the air smells of incense. Then the fire jumps up, the drum gets louder, and suddenly you are wide awake."
+    ],
+    [
+     "The forest at night",
+     "Okunoin has old stone lanterns and very tall trees. You walk slowly, and your own steps are the loudest thing you hear. If that sounds a little scary, join a night tour with a guide."
+    ]
+   ]
   }
  ],
  "tab_h": "Which bath is right for you?",
