@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "akihabara": "Dig Through Anime, Games and Retro Shops in Akihabara",
+ "harajuku-takeshita": "Eat a Crepe and Shoot Purikura on Takeshita Street",
+ "ueno-park": "Spend a Day Among Museums, a Zoo and a Lotus Pond in Ueno Park",
+ "inokashira-park": "Row a Boat on Inokashira Pond in Kichijoji",
+ "amerikamura": "Hunt Vintage Clothes and Records in Amerikamura",
+ "shinsaibashi-suji": "Shop Osaka's Covered Arcade, Shinsaibashi to Namba",
+ "shinsekai": "Walk Shinsekai's Neon Streets Under Tsutenkaku",
+ "nakazakicho": "Café-Hop Nakazakicho's Old Row Houses",
+ "hakodate-motomachi": "Walk Down Hachiman-zaka to Hakodate Port",
  "toyota-commemorative-museum": "Watch Century-Old Looms Run Where Toyota Began",
  "toyota-automobile-museum": "Walk Past 150 Cars, From the First Benz to Today",
  "takayama-day-trip": "Ride Into the Mountains for Takayama's Morning Market",
@@ -219,6 +228,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "akihabara": dict(walk="About 5 min on foot from JR Akihabara Station (Electric Town exit)"),
+ "harajuku-takeshita": dict(walk="Starts across the road from JR Harajuku Station (Takeshita exit)"),
+ "ueno-park": dict(walk="About 5 min on foot from JR Ueno Station (Park exit)"),
+ "inokashira-park": dict(walk="About 5 min on foot from Kichijoji Station; 1 min from Inokashira-koen Station"),
+ "amerikamura": dict(walk="About 3 min on foot from Shinsaibashi Station"),
+ "shinsaibashi-suji": dict(walk="About 1 min on foot from Shinsaibashi Station"),
+ "shinsekai": dict(walk="Next to Ebisucho Station; about 3 min on foot from Dobutsuen-mae Station"),
+ "nakazakicho": dict(walk="Next to Nakazakicho Station; about 12–15 min on foot from Osaka Station"),
+ "hakodate-motomachi": dict(walk="About 5 min on foot from the Suehirocho tram stop"),
  "toyota-commemorative-museum": dict(walk="3 min on foot from Meitetsu Sako Station; 10 min from Kamejima Station, Exit 2"),
  "toyota-automobile-museum": dict(walk="About 5 min on foot from Exit 1 of Geidai-dori Station (Linimo)"),
  "takayama-day-trip": dict(walk="About 10 min on foot east from JR Takayama Station to the Miyagawa morning market"),

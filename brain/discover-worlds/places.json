@@ -30,7 +30,11 @@
  "arima-onsen":{"good_from": 8, "good_to": 21.5, "best": 14, "minutes": 180, "name": "Arima Onsen", "area": "Arima"},
  "osaka-science-museum":{"good_from": 9.5, "good_to": 16.5, "best": 13, "minutes": 150, "name": "Osaka Science Museum"},
  "todaiji-kasuga":{"good_from": 8, "good_to": 16.5, "best": 9, "minutes": 240, "name": "Todai-ji and Kasuga Taisha", "area": "Nara"},
- "kofukuji":{"good_from": 9, "good_to": 16.5, "best": 14, "minutes": 50, "name": "Kofuku-ji", "area": "Nara"}
+ "kofukuji":{"good_from": 9, "good_to": 16.5, "best": 14, "minutes": 50, "name": "Kofuku-ji", "area": "Nara"},
+ "amerikamura":{"good_from": 12, "good_to": 20, "best": 15, "minutes": 90, "name": "Amerikamura"},
+ "shinsaibashi-suji":{"good_from": 11, "good_to": 20, "best": 11, "minutes": 90, "name": "Shinsaibashi-suji"},
+ "shinsekai":{"good_from": 11, "good_to": 21, "best": 17, "minutes": 90, "name": "Shinsekai"},
+ "nakazakicho":{"good_from": 12, "good_to": 18, "best": 14, "minutes": 90, "name": "Nakazakicho"}
 },
 "kyoto":{
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
@@ -88,7 +92,11 @@
  "shibuya-crossing":{"good_from": 9, "good_to": 23.5, "best": 20, "minutes": 30, "name": "Shibuya Crossing"},
  "tocho":{"good_from": 9.5, "good_to": 21.5, "best": 20, "minutes": 45, "name": "Tokyo Government Building"},
  "yakatabune":{"good_from": 17, "good_to": 20, "best": 18.5, "minutes": 90, "name": "Yakatabune dinner boat"},
- "spa-laqua":{"good_from": 11, "good_to": 24, "best": 21.5, "minutes": 150, "name": "Spa LaQua"}
+ "spa-laqua":{"good_from": 11, "good_to": 24, "best": 21.5, "minutes": 150, "name": "Spa LaQua"},
+ "akihabara":{"good_from": 11, "good_to": 20, "best": 14, "minutes": 150, "name": "Akihabara"},
+ "harajuku-takeshita":{"good_from": 11, "good_to": 19, "best": 11, "minutes": 60, "name": "Takeshita Street"},
+ "ueno-park":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 180, "name": "Ueno Park"},
+ "inokashira-park":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 120, "name": "Inokashira Park, Kichijoji", "area": "Kichijoji"}
 },
 "hokkaido":{
  "sankaku-market":{"good_from": 6, "good_to": 16, "best": 8, "minutes": 60, "name": "Sankaku Market", "area": "Otaru"},
@@ -120,7 +128,8 @@
  "jigokudani":{"good_from": 7, "good_to": 21, "best": 11, "minutes": 90, "name": "Jigokudani, Hell Valley", "area": "Noboribetsu"},
  "oyunuma":{"good_from": 8, "good_to": 17, "best": 13, "minutes": 30, "name": "Oyunuma hot lake", "area": "Noboribetsu"},
  "abashiri-aurora":{"good_from": 9, "good_to": 15.5, "best": 11, "minutes": 60, "name": "Abashiri icebreaker cruise", "area": "Abashiri"},
- "drift-ice-museum":{"good_from": 9, "good_to": 16, "best": 13, "minutes": 60, "name": "Drift ice museum", "area": "Abashiri"}
+ "drift-ice-museum":{"good_from": 9, "good_to": 16, "best": 13, "minutes": 60, "name": "Drift ice museum", "area": "Abashiri"},
+ "hakodate-motomachi":{"good_from": 9, "good_to": 17, "best": 14.5, "minutes": 60, "name": "Hachiman-zaka and Motomachi", "area": "Hakodate"}
 },
 "fukuoka":{
  "kushida-shrine":{"good_from": 6, "good_to": 21.5, "best": 9, "minutes": 40, "name": "Kushida Shrine"},

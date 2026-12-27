@@ -1986,5 +1986,40 @@
    "a": "A Nagoya morning set: thick toast spread with sweet red bean paste next to a cup of coffee",
    "c": "Photo: Hajime NAKANO, CC BY 2.0, via Wikimedia Commons"
   }
+ ],
+ "ueno-park": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/National_Museum_of_Nature_and_Science.jpg/960px-National_Museum_of_Nature_and_Science.jpg",
+   "a": "View over the trees of Ueno Park from the National Museum of Nature and Science",
+   "c": "Photo: Syced, CC0, via Wikimedia Commons"
+  }
+ ],
+ "shinsaibashi-suji": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/DAIMARU_Shinsaibashi_2010-1.jpg/960px-DAIMARU_Shinsaibashi_2010-1.jpg",
+   "a": "The Shinsaibashi-suji covered arcade beside the Daimaru Shinsaibashi department store",
+   "c": "Photo: MASA, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "shinsekai": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Gate_of_Osaka_Shinsekai_near_Ebisucho_Station_at_night.jpg/960px-Gate_of_Osaka_Shinsekai_near_Ebisucho_Station_at_night.jpg",
+   "a": "The lit gate of Tsutenkaku-Hondori near Ebisucho Station at night",
+   "c": "Photo: そらみみ, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "nakazakicho": [
+  {
+   "u": "https://images.pexels.com/photos/32476047/pexels-photo-32476047.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "a": "A narrow alley with a small café in Nakazakicho, Osaka",
+   "c": "Photo: Pexels"
+  }
+ ],
+ "hakodate-motomachi": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/JP-01_Hakodate_Hachimanzaka.JPG/960px-JP-01_Hakodate_Hachimanzaka.JPG",
+   "a": "Looking down Hachiman-zaka to Hakodate Port on a grey winter day",
+   "c": "Photo: Tatata, CC BY-SA 4.0, via Wikimedia Commons"
+  }
  ]
 }
