@@ -3663,6 +3663,6 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 
 
 ## Special stays page (main chat, 27 Dec 14:34)
-- `/discover/special-stays/` = unusual hotels only (old prison, train station, old school, temple, three baths). Text `brain/discover-worlds/special.json`, code `special.py`. Own look; Ling: do NOT mix with the where-to-stay city pages, no links between them, and the Links page keeps going to `/discover/where-to-stay/`.
+- `/discover/special-stays/` = "Baths worth the trip": eight hotels with a bath worth the stay, one per place from Hokkaido to Beppu, plus an old school and a temple (27 Dec 18:21: Ling dropped the prison and Tokyo Station; no question as the cover; the photo must show what the title says). Text `brain/discover-worlds/special.json`, code `special.py`. Own look; Ling: do NOT mix with the where-to-stay city pages, no links between them, and the Links page keeps going to `/discover/where-to-stay/`.
 - HIDDEN for now (noindex, not in the sitemap). Agents: do not link to it, post it or make a Reel for it until main chat says it is live. Ling decides where it goes.
 - A hotel gets in only after a check on Expedia: listing exists, rooms on a real date, photos that show the special thing.

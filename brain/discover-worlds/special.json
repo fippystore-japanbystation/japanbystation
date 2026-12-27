@@ -1,36 +1,436 @@
-{"_note":"Special stays (Ling 27 Dec 12:36 + 14:34): unusual hotels only, kept APART from the where-to-stay city pages: own page, own look, no links between them. Checked on Expedia first: every hotel here had rooms for 3 Feb or 10 Mar 2027 on 27 Dec. Dropped: Benesse House and Ryotei Hanayura (no rooms on two dates), Henn na Hotel (no photo of the robots). Expedia link + Expedia photos only (Tokyo Station pictures 1 and 2 are the station, Wikimedia). LIVE false = noindex, not in the sitemap, linked from nowhere, until Ling decides where it goes. Links page keeps going to /discover/where-to-stay/.",
-"live":false,
-"title":"Seven unusual places to stay in Japan","desc":"An old prison, a school, a train station, a temple and three baths worth the trip. What makes each stay special, and what to know before you book.",
-"h1":"Would you sleep in a prison?","sub":"Or a school, a train station or a temple? Seven unusual nights in Japan, and three of them come with an incredible bath.",
-"groups":[["Buildings with a past","nara tkstation seiryu ekoin"],["Baths worth the trip","candeo suishoen suginoi"]],
-"hotels":[
-{"id":"nara","top":2,"pos":"88%","slug":"expedia/hoshinoya-nara-prison","s":"The old prison","h":"Spend a night in a prison from 1908","n":"HOSHINOYA Nara Prison","ar":"Nara","bk":"Book HOSHINOYA Nara Prison",
-"tx":["The prisoners are long gone, but the red brick is still here. Each room is made from several old cells joined together, so you get high ceilings, thick walls and space to breathe.","The building is protected by Japan as an Important Cultural Property. There are only 48 rooms, and each one sleeps two at most, so this is a night for a couple or two friends."],
-"kn":[["Getting there","About 10 minutes by taxi from JR Nara Station."],["Good to know","You wake up a short walk from Nara Park, before most day trippers arrive."],["Think twice if","You are travelling with children, or a prison would keep you awake."]],
-"ph":["The old prison gate at night","A room, with the original brick wall","The brick arches inside","The lounge"],"cr":"HOSHINOYA Nara Prison, via Expedia"},
-{"id":"tkstation","slug":"expedia/tokyo-station-hotel","s":"The train station","h":"Sleep inside Tokyo Station","n":"The Tokyo Station Hotel","ar":"Tokyo","bk":"Book The Tokyo Station Hotel",
-"tx":["See the small windows around this dome? Some of them are hotel rooms. Thousands of people hurry through the ticket gates below, and you watch them in your pyjamas.","The hotel opened in 1915, inside the red-brick station building. After dinner, your train home is the lift."],
-"kn":[["Pick the right room","Only some rooms look into the dome. Look for the words Dome Side in the room name."],["Getting there","The entrance is beside the Marunouchi South Exit."],["Bath rules","The spa is for adults only, and guests with tattoos can't use its baths."]],
-"ph":["The dome, with hotel windows around it","The station building at night. The hotel is inside","A room","Window seats in a room"],"cr":"The Tokyo Station Hotel, via Expedia","crs":["Nanashino Densyaku, CC BY-SA 3.0, via Wikimedia Commons","Nanashino Densyaku, CC BY-SA 3.0, via Wikimedia Commons"]},
-{"id":"seiryu","pos":"70%","slug":"expedia/hotel-seiryu-kyoto-kiyomizu","s":"The old school","h":"Go back to school in Kyoto","n":"The Hotel Seiryu Kyoto Kiyomizu","ar":"Kyoto","bk":"Book The Hotel Seiryu",
-"tx":["Children studied here from 1933 until the school closed in 2011. The arched windows and long corridors stayed. You have breakfast in the old school hall, with more than 1,100 books around you.","Then look outside. Yasaka Pagoda is so close that it fills the lounge window."],
-"kn":[["Getting there","It is on the hill to Kiyomizu-dera, about 8 minutes on foot from the temple. Take a taxi if you have big bags."],["Ask for","A private bath. There are three, built inside the old hall, and you need to reserve."],["With small children","Under-sixes can't eat in the restaurant, so breakfast comes to your room."]],
-"ph":["Yasaka Pagoda from the hotel, in cherry blossom season","The guest lounge","The old school windows","A room with the pagoda outside"],"cr":"The Hotel Seiryu Kyoto Kiyomizu, via Expedia"},
-{"id":"ekoin","slug":"expedia/koyasan-ekoin","s":"The temple","h":"Wake up to monks chanting","n":"Koyasan Syukubo Ekoin","ar":"Koyasan, 2 hours from Osaka","bk":"Book a night at Ekoin",
-"tx":["This is a working temple on a mountain. At 7 in the morning you sit with the monks for the morning service (the time can change in winter). Half an hour later they light a fire and pray in front of it.","The evening is just as special. You try meditation at 4:30, eat a temple dinner with no meat or fish, then walk to Okunoin, a huge old cemetery in the forest, a few steps from the gate."],
-"kn":[["Be there by","4 pm, if you want the meditation. Dinner is at 5:30 and late guests can miss it."],["The bath","Shared, for men and women separately. Some rooms have their own."],["Think twice if","You want a late night, a big breakfast with eggs, or thick walls."]],
-"ph":["The temple garden","A room with a heated table and the garden outside","Tatami mats and autumn leaves","The bath"],"cr":"Koyasan Syukubo Ekoin, via Expedia"},
-{"id":"candeo","pos":"42%","slug":"expedia/candeo-osaka-the-tower","s":"The bath in the sky","h":"Take a bath 127 metres above Osaka","n":"Candeo Hotels Osaka The Tower","ar":"Osaka, near Umeda","bk":"Book Candeo Osaka The Tower",
-"tx":["The water runs right to the edge, and after that there is only sky. It holds the Guinness World Record for the highest open-air infinity public bath.","It is on the 31st floor and only for hotel guests. Go at sunset, or go at midnight when the city is lit up. It stays open all night."],
-"kn":[["Tattoos","Welcome. That is rare for a shared bath in Japan."],["The water","Heated water, not a hot spring."],["What to wear","Nothing. No swimsuits. Men and women have separate baths."]],
-"ph":["The bath on the 31st floor","The sauna, with the city below","A room at night"],"cr":"Candeo Hotels Osaka The Tower, via Expedia"},
-{"id":"suishoen","slug":"expedia/hakone-suishoen","s":"The bath that is all yours","h":"A hot spring outside your own room","n":"Hakone Suishoen","ar":"Hakone, 2 to 2.5 hours from Tokyo","bk":"Book Hakone Suishoen",
-"tx":["Slide the door open and the bath is there, outside, with trees around it. It is real hot spring water and nobody else uses it. You can get in before breakfast, after dinner, or at 2 in the morning.","All 23 rooms have one, so you can't pick the wrong room. It is a lovely answer if you feel shy about bathing with strangers."],
-"kn":[["Tattoos","No problem in your own bath. The shared bath doesn't allow them."],["Getting there","Train to Kowakudani Station, then the hotel's shuttle. Reserve it."],["Don't be late","Check-in ends at 8 pm."]],
-"ph":["A bath on a private deck","Another room's bath","A room"],"cr":"Hakone Suishoen, via Expedia"},
-{"id":"suginoi","slug":"expedia/suginoi-hotel-beppu","s":"The bath above the sea","h":"Hot springs stacked like rice terraces","n":"Beppu SUGINOI HOTEL","ar":"Beppu, about 2 hours from Fukuoka","bk":"Book Suginoi Hotel",
-"tx":["Beppu is one of Japan's great hot spring towns, and this hotel sits high above it. The open-air bath has five levels, one below the other, all facing the bay.","There is also a bowling alley, an arcade and big buffets, so children are never bored. This is the easy choice for a family."],
-"kn":[["Tattoos","Not allowed in the baths."],["Getting there","Free shuttle from Beppu Station, about 10 minutes."],["Bathing","Men and women have separate baths. Children of 7 and over go with their own side."]],
-"ph":["The top of the five-level bath","The baths after dark","A room"],"cr":"Beppu SUGINOI HOTEL, via Expedia"}],
-"tab_h":"Which bath is right for you?","tab":[["","Osaka","Hakone","Beppu"],["Real hot spring?","No","Yes","Yes"],["Tattoos okay?","Yes","In your own bath","No"],["Alone in the water?","No","Yes","No"],["Best for","A city trip","Couples, shy bathers","Families"]],
-"tip_h":"One is enough","tip":"Pick one special night and build the trip around it. Arrive early, stay in, and don't plan a long day trip. You came for the hotel."}
+{
+ "_note": "Special stays (Ling 27 Dec 12:36 + 14:34): unusual hotels only, kept APART from the where-to-stay city pages: own page, own look, no links between them. Checked on Expedia first: every hotel here had rooms for 3 Feb or 10 Mar 2027 on 27 Dec. Dropped: Benesse House and Ryotei Hanayura (no rooms on two dates), Henn na Hotel (no photo of the robots). Expedia link + Expedia photos only (Tokyo Station pictures 1 and 2 are the station, Wikimedia). LIVE false = noindex, not in the sitemap, linked from nowhere, until Ling decides where it goes. Links page keeps going to /discover/where-to-stay/. | v2, Ling 27 Dec 18:21: cover not a question; prison and Tokyo Station out (photos not attractive, group not wanted); page is now baths and hot springs, one per place, north to south; the photo must show what the title says.",
+ "live": false,
+ "title": "Baths worth the trip: 8 hotels in Japan, from Hokkaido to Beppu",
+ "desc": "Eight places in Japan where the bath is the reason to stay: a snowy lake, the sea, a forest and the lights of Osaka and Tokyo. What to know before you book.",
+ "h1": "Baths worth the trip",
+ "sub": "Eight places in Japan where you stay for the water, from a snowy lake in Hokkaido to the bay in Beppu.",
+ "groups": [
+  [
+   "Pick a place",
+   "toya yuen pearl suishoen suiran candeo infinito suginoi"
+  ],
+  [
+   "Two more, for the story",
+   "seiryu ekoin"
+  ]
+ ],
+ "hotels": [
+  {
+   "id": "toya",
+   "slug": "expedia/lake-view-toya-nonokaze",
+   "pl": "Lake Toya",
+   "s": "A bath beside a snowy lake",
+   "h": "Soak beside a snowy lake in Hokkaido",
+   "n": "The Lake View Toya Nonokaze Resort",
+   "ar": "Lake Toya, Hokkaido",
+   "bk": "Book The Lake View Toya",
+   "tx": [
+    "The bath is on the roof, and the water seems to run straight into the lake. In winter the mountains across the water turn white, and you sit there warm up to your neck.",
+    "Every room looks at the lake too. After dinner, change into your robe, put your feet up and watch it get dark."
+   ],
+   "kn": [
+    [
+     "Getting there",
+     "The hotel runs a bus from Sapporo Station. Reserve it before you go. By train, get off at Toya Station, then take a local bus or taxi."
+    ],
+    [
+     "Want it to yourself?",
+     "Some rooms have their own hot spring bath with the lake view."
+    ],
+    [
+     "Tattoos",
+     "Not allowed in the shared baths."
+    ]
+   ],
+   "ph": [
+    "The rooftop bath and Lake Toya in winter",
+    "The big indoor bath",
+    "Hot spring water with the lake outside",
+    "The view from a room"
+   ],
+   "cr": "The Lake View Toya Nonokaze Resort, via Expedia",
+   "pos": "40%"
+  },
+  {
+   "id": "yuen",
+   "slug": "expedia/yuen-shinjuku",
+   "pl": "Tokyo",
+   "s": "A hot spring in the sky",
+   "h": "A hot spring above the streets of Shinjuku",
+   "n": "Onsen Ryokan Yuen Shinjuku",
+   "ar": "Shinjuku, Tokyo",
+   "bk": "Book Yuen Shinjuku",
+   "tx": [
+    "You walk around Tokyo all day, then take the lift to the 18th floor. The outdoor bath is filled with hot spring water brought in from Hakone, and the city is right there below you.",
+    "It feels like a small Japanese inn, with robes and tatami, but you are still in the middle of Shinjuku. You don't need to leave Tokyo to try a hot spring."
+   ],
+   "kn": [
+    [
+     "The water",
+     "Only the outdoor bath is hot spring water. The indoor one is normal heated water."
+    ],
+    [
+     "Rooms",
+     "Small, and best for two people with not too many bags."
+    ],
+    [
+     "Tattoos",
+     "Ask the hotel before you book. We found different answers."
+    ]
+   ],
+   "ph": [
+    "The outdoor bath on the 18th floor",
+    "The indoor bath, with the city outside",
+    "Shinjuku from a room",
+    "A corner room"
+   ],
+   "cr": "Onsen Ryokan Yuen Shinjuku, via Expedia"
+  },
+  {
+   "id": "pearl",
+   "slug": "expedia/pearl-star-atami",
+   "pl": "Atami",
+   "s": "Your own bath by the sea",
+   "h": "Your own hot spring, facing the sea",
+   "n": "PEARL STAR HOTEL ATAMI",
+   "ar": "Atami, under an hour from Tokyo by bullet train",
+   "bk": "Book Pearl Star Atami",
+   "tx": [
+    "Every room here has its own hot spring bath. In the sea-view rooms you lie in the water and look at the bay, with palm trees and nobody next to you.",
+    "The beach is across the road. It is an easy one-night escape from Tokyo, because you walk from the station."
+   ],
+   "kn": [
+    [
+     "Pick the right room",
+     "Not every room faces the sea. Look for Ocean View and Open-air Bath in the room name."
+    ],
+    [
+     "Getting there",
+     "About 10 minutes on foot from Atami Station."
+    ],
+    [
+     "Tattoos",
+     "No problem in your own bath."
+    ]
+   ],
+   "ph": [
+    "A private bath with the sea outside",
+    "The bath and the terrace",
+    "The terrace at sunset",
+    "A bath on the garden side"
+   ],
+   "cr": "PEARL STAR HOTEL ATAMI, via Expedia"
+  },
+  {
+   "id": "suishoen",
+   "slug": "expedia/hakone-suishoen",
+   "s": "A bath outside your room",
+   "h": "A hot spring outside your room in Hakone",
+   "n": "Hakone Suishoen",
+   "ar": "Hakone, 2 to 2.5 hours from Tokyo",
+   "bk": "Book Hakone Suishoen",
+   "tx": [
+    "Slide the door open and the bath is there, outside, with trees around it. It is real hot spring water and nobody else uses it. You can get in before breakfast, after dinner, or at 2 in the morning.",
+    "All 23 rooms have one, so you can't pick the wrong room. It is a lovely answer if you feel shy about bathing with strangers."
+   ],
+   "kn": [
+    [
+     "Tattoos",
+     "No problem in your own bath. The shared bath doesn't allow them."
+    ],
+    [
+     "Getting there",
+     "Train to Kowakudani Station, then the hotel's shuttle. Reserve it."
+    ],
+    [
+     "Don't be late",
+     "Check-in ends at 8 pm."
+    ]
+   ],
+   "ph": [
+    "A bath on a private deck",
+    "Another room's bath",
+    "A room"
+   ],
+   "cr": "Hakone Suishoen, via Expedia",
+   "pl": "Hakone"
+  },
+  {
+   "id": "suiran",
+   "slug": "expedia/suiran-kyoto",
+   "pl": "Kyoto",
+   "s": "A wooden bath in the forest",
+   "h": "A wooden bath with a forest view in Kyoto",
+   "n": "Suiran, A Luxury Collection Hotel, Kyoto",
+   "ar": "Arashiyama, Kyoto",
+   "bk": "Book Suiran Kyoto",
+   "tx": [
+    "Arashiyama is packed in the day. In the evening the crowds go home, and you are in a wooden bath on your own terrace, looking at green hills.",
+    "The bamboo grove is about 10 minutes away on foot. Stay the night and you can be there before the crowds come back."
+   ],
+   "kn": [
+    [
+     "Pick the right room",
+     "17 of the 39 rooms have an open-air hot spring bath. Check for it in the room name."
+    ],
+    [
+     "No bath in your room?",
+     "There are two private baths, one wooden and one with rocks. You reserve them, and they can cost extra."
+    ],
+    [
+     "Tattoos",
+     "No problem in a private bath."
+    ]
+   ],
+   "ph": [
+    "A private bath on a room terrace",
+    "The rock bath at night",
+    "The garden in the evening",
+    "The wooden bath you can reserve"
+   ],
+   "cr": "Suiran, A Luxury Collection Hotel, Kyoto, via Expedia"
+  },
+  {
+   "id": "candeo",
+   "pos": "46%",
+   "slug": "expedia/candeo-osaka-the-tower",
+   "s": "A bath above the city lights",
+   "h": "An open-air bath 31 floors above Osaka",
+   "n": "Candeo Hotels Osaka The Tower",
+   "ar": "Osaka, near Umeda",
+   "bk": "Book Candeo Osaka The Tower",
+   "tx": [
+    "You sit in warm water, the edge disappears, and all of Osaka is below you. It holds a Guinness World Record for its height, 127 metres up. The sauna next to it looks down on the city too.",
+    "It is only for hotel guests and it stays open all night. Go after dinner, when it is quiet and the whole city is lit up."
+   ],
+   "kn": [
+    [
+     "Tattoos",
+     "Welcome. That is rare for a shared bath in Japan."
+    ],
+    [
+     "The water",
+     "Heated water, not a hot spring."
+    ],
+    [
+     "What to wear",
+     "Nothing. No swimsuits. Men and women have separate baths."
+    ]
+   ],
+   "ph": [
+    "The bath on the 31st floor",
+    "The sauna, with the city below",
+    "A room at night"
+   ],
+   "cr": "Candeo Hotels Osaka The Tower, via Expedia",
+   "pl": "Osaka",
+   "top": 1,
+   "sky": 1
+  },
+  {
+   "id": "infinito",
+   "slug": "expedia/infinito-shirahama",
+   "pl": "Shirahama",
+   "s": "A bath above the ocean",
+   "h": "A bath above the ocean in Shirahama",
+   "n": "INFINITO HOTEL & SPA Nanki Shirahama",
+   "ar": "Shirahama, about 2 hours 20 minutes from Shin-Osaka by train",
+   "bk": "Book Infinito Shirahama",
+   "tx": [
+    "Shirahama is Osaka's beach town, with white sand and very old hot springs. This hotel is on the hill above it, so the bath looks over the trees and out to the open sea.",
+    "Some rooms have their own bath like the one in this photo. The big shared bath has the same ocean view."
+   ],
+   "kn": [
+    [
+     "Getting there",
+     "A free shuttle picks you up at Shirahama Station. Reserve it first."
+    ],
+    [
+     "Want it to yourself?",
+     "Look for Open-air Bath in the room name."
+    ],
+    [
+     "Tattoos",
+     "Fine in your own bath. Ask first about the shared one."
+    ]
+   ],
+   "ph": [
+    "A private bath looking out to sea",
+    "A room with an ocean view",
+    "Another ocean-view room"
+   ],
+   "cr": "INFINITO HOTEL & SPA Nanki Shirahama, via Expedia"
+  },
+  {
+   "id": "suginoi",
+   "slug": "expedia/suginoi-hotel-beppu",
+   "s": "Hot springs above the bay",
+   "h": "Hot springs stacked like rice terraces",
+   "n": "Beppu SUGINOI HOTEL",
+   "ar": "Beppu, about 2 hours from Fukuoka",
+   "bk": "Book Suginoi Hotel",
+   "tx": [
+    "Beppu is one of Japan's great hot spring towns, and this hotel sits high above it. The open-air bath has five levels, one below the other, all facing the bay.",
+    "There is also a bowling alley, an arcade and big buffets, so children are never bored. This is the easy choice for a family."
+   ],
+   "kn": [
+    [
+     "Tattoos",
+     "Not allowed in the baths."
+    ],
+    [
+     "Getting there",
+     "Free shuttle from Beppu Station, about 10 minutes."
+    ],
+    [
+     "Bathing",
+     "Men and women have separate baths. Children of 7 and over go with their own side."
+    ]
+   ],
+   "ph": [
+    "The top of the five-level bath",
+    "The baths after dark",
+    "A room"
+   ],
+   "cr": "Beppu SUGINOI HOTEL, via Expedia",
+   "pl": "Beppu",
+   "top": 2
+  },
+  {
+   "id": "seiryu",
+   "pos": "70%",
+   "slug": "expedia/hotel-seiryu-kyoto-kiyomizu",
+   "s": "An old school",
+   "h": "Go back to school in Kyoto",
+   "n": "The Hotel Seiryu Kyoto Kiyomizu",
+   "ar": "Kyoto",
+   "bk": "Book The Hotel Seiryu",
+   "tx": [
+    "Children studied here from 1933 until the school closed in 2011. The arched windows and long corridors stayed. You have breakfast in the old school hall, with more than 1,100 books around you.",
+    "Then look outside. Yasaka Pagoda is so close that it fills the lounge window."
+   ],
+   "kn": [
+    [
+     "Getting there",
+     "It is on the hill to Kiyomizu-dera, about 8 minutes on foot from the temple. Take a taxi if you have big bags."
+    ],
+    [
+     "Ask for",
+     "A private bath. There are three, built inside the old hall, and you need to reserve."
+    ],
+    [
+     "With small children",
+     "Under-sixes can't eat in the restaurant, so breakfast comes to your room."
+    ]
+   ],
+   "ph": [
+    "Yasaka Pagoda from the hotel, in cherry blossom season",
+    "The guest lounge",
+    "The old school windows",
+    "A room with the pagoda outside"
+   ],
+   "cr": "The Hotel Seiryu Kyoto Kiyomizu, via Expedia",
+   "pl": "Kyoto"
+  },
+  {
+   "id": "ekoin",
+   "slug": "expedia/koyasan-ekoin",
+   "s": "A mountain temple",
+   "h": "A quiet night in a mountain temple",
+   "n": "Koyasan Syukubo Ekoin",
+   "ar": "Koyasan, 2 hours from Osaka",
+   "bk": "Book a night at Ekoin",
+   "tx": [
+    "This is a working temple, and you sleep in it. Your room has tatami mats and looks out at a garden like this one. Dinner is temple food, with no meat or fish.",
+    "At 7 in the morning you sit with the monks while they chant (the time can change in winter). Half an hour later they light a fire and pray in front of it. In the evening, walk to Okunoin, a huge old cemetery in the forest, a few steps from the gate."
+   ],
+   "kn": [
+    [
+     "Be there by",
+     "4 pm, if you want the meditation. Dinner is at 5:30 and late guests can miss it."
+    ],
+    [
+     "The bath",
+     "Shared, for men and women separately. Some rooms have their own."
+    ],
+    [
+     "Think twice if",
+     "You want a late night, a big breakfast with eggs, or thick walls."
+    ]
+   ],
+   "ph": [
+    "The temple garden",
+    "A room with a heated table and the garden outside",
+    "Tatami mats and autumn leaves",
+    "The bath"
+   ],
+   "cr": "Koyasan Syukubo Ekoin, via Expedia",
+   "pl": "Koyasan"
+  }
+ ],
+ "tab_h": "Which bath is right for you?",
+ "tab": [
+  [
+   "",
+   "Real hot spring?",
+   "Your own bath?",
+   "Tattoos?"
+  ],
+  [
+   "Lake Toya",
+   "Yes",
+   "Some rooms",
+   "In your own bath"
+  ],
+  [
+   "Tokyo",
+   "Outdoor bath only",
+   "No",
+   "Ask first"
+  ],
+  [
+   "Atami",
+   "Yes",
+   "Every room",
+   "In your own bath"
+  ],
+  [
+   "Hakone",
+   "Yes",
+   "Every room",
+   "In your own bath"
+  ],
+  [
+   "Kyoto",
+   "Yes",
+   "Some rooms",
+   "In a private bath"
+  ],
+  [
+   "Osaka",
+   "No, heated water",
+   "No",
+   "Yes, welcome"
+  ],
+  [
+   "Shirahama",
+   "Yes",
+   "Some rooms",
+   "In your own bath"
+  ],
+  [
+   "Beppu",
+   "Yes",
+   "No",
+   "No"
+  ]
+ ],
+ "tip_h": "One is enough",
+ "tip": "Pick one special night and build the trip around it. Arrive early, stay in, and don't plan a long day trip. You came for the hotel.",
+ "cover": [
+  "suginoi",
+  1,
+  "Beppu SUGINOI HOTEL"
+ ]
+}
