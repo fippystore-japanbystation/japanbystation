@@ -1548,6 +1548,8 @@ import subprocess as _spw, sys as _sysw   # 26 Dec: Discover home + six city wor
 _wr=_spw.run([_sysw.executable, os.path.join("brain","discover-worlds","make.py")], cwd=os.path.dirname(os.path.abspath(__file__)), capture_output=True, text=True)
 print("discover worlds:", "ok" if _wr.returncode==0 else "FAILED, using the last built pages: "+_wr.stderr[-400:])
 urls+=[("https://japanbystation.com/discover/"+_c, "discover/"+_c+"index.html") for _c in ("osaka/","kyoto/","tokyo/","hokkaido/","fukuoka/","okinawa/")]
+import glob as _gsh  # hotel pages (main page + six cities)
+urls+=[("https://japanbystation.com/"+_p.replace(os.sep,"/")[len("site/"):-len("index.html")], _p.replace(os.sep,"/")[len("site/"):]) for _p in sorted(_gsh.glob("site/discover/where-to-stay/index.html")+_gsh.glob("site/discover/*/where-to-stay/index.html"))]
 urls+= _dst.build(os.path.join(SRC,"discover"), os.path.join(OUT,"discover"), {k:v.get("title") for k,v in GMETA.items()})
 today=_dt.date.today().isoformat()
 urls.append(("https://japanbystation.com/shopping-guide/branded-luxury/","shopping-guide/branded-luxury/index.html"))  # Ling 20 Dec: shopping guide landing page in the sitemap
