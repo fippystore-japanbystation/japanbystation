@@ -13,7 +13,7 @@
 | China cars / trade surplus | text | 27 Dec 16:00 |
 | Cell from non-living parts; forever chemicals; mirror life; 13 quantum computers and bitcoin key | text | open |
 | Robots building robots; what stays after an AI bubble; 6 of 10 new factory robots in China | open | open |
-| The whole developed world has fewer children: how the culture changed; Korea's births rising again (tell it as NEWS: Korea's births 2026, governments; Ling widened it 27 Dec 10:09, was 'China fewer children') | Reel | planned 30 Dec 20:30 |
+| The world has fewer and fewer children (WORLD story: rates fall almost everywhere, 1-2 reasons; Korea only as the example that rises again and why; NOT a Korea story; Ling 27 Dec 10:50). Say 'one of the few that rise', not 'the only one': Japan also reported a small rise in the first half of 2026 (BigGo, check) | Reel | planned 30 Dec 20:30 |
 | China: 'involution' price war; property; solar factories keep expanding; chip exports value vs number; factories to India / Vietnam | open | open |
 | Taiwan outruns Korea; US voters and data centres; AI hot but few jobs; AI data-centre debt from the opposite side | open | open |
 | Food prices after El Nino (rice, palm oil) | text | open |
