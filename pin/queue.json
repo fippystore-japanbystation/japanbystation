@@ -3024,5 +3024,25 @@
   "posted": true,
   "pin_id": "724516658861513064",
   "posted_at": "2026-12-26 19:3x"
+ },
+ {
+  "id": "car-tokyo-evenings",
+  "type": "carousel",
+  "priority": null,
+  "board": "tokyo-travel-guide",
+  "board_id": "724516727494082131",
+  "link": "https://japanbystation.com/tokyo-winter-evenings-to-book",
+  "title": "Tokyo winter evenings: Shibuya Sky at sunset, Tokyo Tower Top Deck, houseboat dinner",
+  "description": "In Tokyo the sun sets around 16:30 all December, so the best part of a winter day comes early. Catch it from Shibuya Sky's open roof 229 m up, ride to Tokyo Tower's Top Deck at 250 m, or eat sukiyaki on a houseboat under Rainbow Bridge. #TokyoTravel #JapanInWinter #TokyoNightView",
+  "alt_text": "Five slides: Tokyo Tower glowing among the city lights at night, titled Tokyo winter evenings: 4 worth booking; the glass-edged open roof of Shibuya Sky above the city; visitors among mirrored panels on Tokyo Tower's Top Deck; Rainbow Bridge lit up at night with houseboats on the bay; lantern-lit yakitori stalls in Shinjuku's Omoide Yokocho.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/tokyo-evenings/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-evenings/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-evenings/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-evenings/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/tokyo-evenings/5.jpg?v=1"
+  ],
+  "note": "27 Dec 19:17 run (slot C); photos from the guide (Commons); builder pin/carousels/mk_guide_car.py tokyo-evenings.json",
+  "posted": false
  }
 ]
