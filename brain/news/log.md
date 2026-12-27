@@ -33,7 +33,8 @@ REEL STYLES: 26 Dec 10:00 cocoa = S1 (slow opening); 26 Dec 18:00 AI conscious =
 REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up, not counted)
 | Reel | Style | Topic | Views | Viewers | 3-s views | Avg watch | Drop | Reactions / comments / follows |
 |---|---|---|---|---|---|---|---|---|
-| 26 Dec 18:00 | 3D character (not counted) | AI conscious? | | | | | | |
+| 26 Dec 10:00 | flat paper (not counted) | chocolate dearer, cocoa cheaper | 213 | 192 | 54 | 5 s | | 1 / 0 / 1 |
+| 26 Dec 18:00 | 3D character (not counted) | AI conscious? | 243 | 202 | 94 | 11 s | | 1 / 0 / 0 |
 | 27 Dec 10:00 | paper cut-out | chip tracker law | | | | | | |
 | 27 Dec 14:15 | paper cut-out | AI experts quit | | | | | | |
 | 27 Dec 18:00 | paper cut-out | US shares -12% and back | | | | | | |
@@ -72,3 +73,5 @@ THEMES 27 Dec: 08:30 Japan US troops [geopolitics]; 10:00 chip tracker [AI]; 12:
 Status 27 Dec 08:20: 28 Dec 08:30 (Taiwan drones) is in queue.json since 07:49, NOT confirmed in Facebook: the built-in browser refused to read wzwp-status (its password-box guard; 4 tries). Computer was on and n8n answered. Next chat with a working browser: check it before 28 Dec 08:30, do not queue it a second time.
 
 Status 27 Dec ~08:55: CONFIRMED by Ling's screenshot of wzwp-status: 28 Dec 08:30 drones scheduled (post 122101706025597536, 5 tries; 16-drone-b found it 'already on Facebook', no double). 27 Dec 16:00 = 17-cars scheduled, surplus moved to 20 Jan; 19:30 AI material and 21:30 submarine scheduled.
+
+RESULTS read 27 Dec 09:35 (content library; columns views / viewers): TEXTS: 25 Dec 20:26 US-China chip bill 68/4; 26 Dec 09:00 Meta 53/3 [AI]; 12:30 oil 34/2; 16:00 Musk 30/3 [AI]; 19:30 Korea customs hack 30/3; 21:30 AI rental photos 12/3 [AI]; 27 Dec 08:30 Japan troops 0/0 after 1 h. REELS: 213/192 and 243/202. So texts reach only 2-4 people (nearly nobody new); Reels reach about 200 strangers each. AI Reel held viewers twice as long (11 s vs 5 s). Followers: 2.
