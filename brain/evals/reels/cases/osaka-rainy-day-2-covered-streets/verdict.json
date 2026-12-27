@@ -1,0 +1,11 @@
+{
+ "slug": "osaka-rainy-day-2-covered-streets",
+ "spec": "reel/specs/osaka-rainy-day-2-covered-streets.json",
+ "video": "reel/out/osaka-rainy-day-2-covered-streets.mp4",
+ "why_in_set": "v3 run 28 Dec ~11:55 MYT: daily VIRAL SHOPPING Reel (angle rainy-day, Osaka port of the Tokyo rainy-day viral): Tenjinbashisuji 2.6 km / ~800 shops / ~40 min, Tenma 1 stop from Osaka Station on the Loop Line; Shinsaibashi-suji ~600 m roofed / ~180 shops / 1 min from Shinsaibashi Station, south end by Dotonbori; 30.7 s",
+ "judge": {
+  "J1 visuals match each sentence (rainy street, long roofed arcades, Osaka Station with Loop Line train, Minami arcades, Dotonbori canal)": {"pass": true, "why": "Pexels 17422379 (Shinsekai sign, mis-described as Shinsaibashi) removed; remaining arcade clips are Osaka, no other place name on screen; CTA arcade clip carries no place label"},
+  "J2 facts from osaka-info.jp (read 28 Dec 2026) and our Tenma guide": {"pass": true, "why": "2.6 km, ~800 shops, ~40 min; ~600 m roofed, ~180 stores, 1 min from Shinsaibashi Station; 'said to be' kept for the longest claim"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds walk at mid distance; the close walker CTA clip (39514427) was replaced"}
+ }
+}

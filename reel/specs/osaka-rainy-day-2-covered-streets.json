@@ -1,0 +1,194 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-rainy-day-2-covered-streets",
+ "format": "shopping",
+ "angle": "rainy-day",
+ "viral": true,
+ "keyword": "SHOPPING",
+ "guide": "tenma-tenjinbashisuji-local-guide",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka shopping",
+ "opening": "split",
+ "opening_type": "a-scene",
+ "source": "daily viral shopping Reel 28 Dec; last shopping angle = depachika (Osaka gifts 27 Dec) → rainy-day, ported from the Tokyo rainy-day viral (26 Dec) to Osaka",
+ "hook_type": "rainy-day plan for everyone in Osaka: two named roofed shopping streets with length + shop count, payoff in the hook",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "pexels:41567943 rainy city street, people with clear umbrellas crossing on wet asphalt (moving)",
+ "emph": [
+  "2.6",
+  "800",
+  "40",
+  "600",
+  "180"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Tenjinbashisuji",
+  "Tenma",
+  "Shinsaibashi",
+  "Shinsaibashi-suji",
+  "Dotonbori"
+ ],
+ "hook": {
+  "tag": "OSAKA RAINY DAY",
+  "lines": [
+   "Raining in Osaka?",
+   "2 streets with a roof"
+  ],
+  "short": "Rainy Osaka?|2 covered streets"
+ },
+ "cover": {
+  "title": "Raining in Osaka?|[2 covered shopping streets]",
+  "category": "OSAKA RAINY DAY",
+  "color": "sky",
+  "clip": "or_36549267.mp4",
+  "t": 2.0
+ },
+ "promise": "Facts read 28 Dec 2026 on osaka-info.jp (official Osaka tourism): Tenjinbashisuji ~2.6 km, said to be Japan's longest shopping street, ~800 shops, ~40 min to walk end to end, stations Tenma (JR Loop Line), Ogimachi, Minamimorimachi, Tenjinbashisuji 6-chome; our guide tenma-tenjinbashisuji-local-guide: covered end to end, JR Tenma one stop from Osaka Station, JR Pass valid. Shinsaibashi-suji: roofed arcade ~600 m (street ~580 m), ~180 stores, from south of Nagahori-dori to Soemoncho-dori (Dotonbori side), 1 min from Shinsaibashi Station (Midosuji Line). Shopping ending by rule.",
+ "clip_sources": {
+  "or_41567943": "pexels video 41567943",
+  "or_36549267": "pexels video 36549267",
+  "or_36549266": "pexels video 36549266",
+  "or_30484176": "pexels video 30484176",
+  "or_36777798": "pexels video 36777798",
+  "or_36549265": "pexels video 36549265",
+  "or_38495834": "pexels video 38495834",
+  "or_39334669": "pexels video 39334669",
+  "or_38495830": "pexels video 38495830",
+  "or_10677739": "pexels video 10677739"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "or_41567943.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Raining in Osaka? Shop under a roof.",
+     "Raining in Osaka? Shop under a roof."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "or_36549267.mp4",
+     0.0
+    ],
+    [
+     "or_36549265.mp4",
+     0.0
+    ],
+    [
+     "or_36549266.mp4",
+     0.0
+    ],
+    [
+     "or_39334669.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Tenjinbashisuji, two point six kilometres.",
+     "1: Tenjinbashisuji, 2.6 km"
+    ],
+    [
+     "It's said to be Japan's longest shopping street, roofed end to end.",
+     "Said to be Japan's longest. Roofed end to end."
+    ],
+    [
+     "About eight hundred shops, forty minutes end to end.",
+     "About 800 shops. 40 min end to end."
+    ],
+    [
+     "Tenma is one stop from Osaka Station, on the JR Loop Line.",
+     "Tenma: 1 stop from Osaka Station, JR Loop Line."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Tenjinbashisuji",
+    "small": "2.6 km · about 800 shops"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "or_38495834.mp4",
+     0.0
+    ],
+    [
+     "or_30484176.mp4",
+     0.0
+    ],
+    [
+     "or_38495830.mp4",
+     0.0
+    ],
+    [
+     "or_36777798.mp4",
+     2.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Shinsaibashi-suji, six hundred metres.",
+     "2: Shinsaibashi-suji, 600 m"
+    ],
+    [
+     "About a hundred and eighty shops, one minute from Shinsaibashi Station.",
+     "About 180 shops. 1 min from Shinsaibashi Station."
+    ],
+    [
+     "Walk it south and you come out right by Dotonbori.",
+     "Walk south: you come out by Dotonbori."
+    ],
+    [
+     "Send this to whoever's packing the umbrella.",
+     "Send this to whoever packs the umbrella."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Shinsaibashi-suji",
+    "small": "600 m · about 180 shops"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "or_10677739.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Raining in Osaka? 2 covered shopping streets ☔🛍️\nOsaka shopping\n\n1️⃣ Tenjinbashisuji, 2.6 km under a roof\nSaid to be Japan's longest shopping street: about 800 shops, roofed end to end, about 40 minutes if you walk the whole thing without stopping (you won't). Mostly small, family-run shops and food stalls priced for locals. Take the JR Osaka Loop Line one stop from Osaka Station to Tenma (a JR Pass covers it); Ogimachi, Minamimorimachi and Tenjinbashisuji 6-chome on the Sakaisuji subway line also sit on the street.\n\n2️⃣ Shinsaibashi-suji, 600 m under a roof\nAbout 180 shops in a roofed arcade, one minute from Shinsaibashi Station on the Midosuji Line. Walk it south and you come out right by Dotonbori, so you can shop dry and still see the canal lights after dark.\n\nShop hours vary by store, and some close over New Year, so check before you go.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video clips: Pexels.\n\n#Osaka #OsakaShopping #Shinsaibashi #Tenjinbashisuji #JapanTravel",
+ "footage_note": "Pexels 17422379 is SHINSEKAI (Tsutenkaku Hondori sign), not Shinsaibashi despite its description: removed. 38495834/30484176/38495830 = Osaka Minami roofed arcades (Shinsaibashi/Dotonbori side), no other place named on screen."
+}

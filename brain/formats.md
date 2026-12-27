@@ -107,6 +107,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 27 Dec 16:00 MYT: pexels 31453316 (osaka-lunch-packed-vs-worth-it, f vs P, Dotonbori time-lapse) · 32603368 (japan-customs-cold-pills-and-jerky, c, viral shopping, J-AIR jet taxiing at dusk)
 - 27 Dec 21:00 MYT: pexels 31150442 (sapporo-lamb-barbecue-all-you-can-eat-4500, b, Sapporo snowy night street, direct price-now, must-book) · 36017334 (osaka-gifts-two-food-halls-one-stop-apart, d, food-hall counter, payoff1s, shopping depachika; last opener use 22 Dec) · 31295805 (yokohama-chinatown-dinner-37-min-from-shibuya, d, Yokohama Chinatown gate at night, payoff1s, food)
 - 28 Dec 01:50 MYT: pexels 39438148 (osaka-hotel-near-namba-which-namba, d, Dotonbori canal evening, hotel) · 29266034 → commons Ghibli Museum ivy wall (Jakub Hałun) (ghibli-museum-tickets-on-sale-the-10th, b, viral must-book) · 37590959 (shibuya-sky-sold-out-try-tokyo-city-view, a, Shibuya Crossing from above, direct a-or-b, must-book)
+- 28 Dec 12:10 MYT: pexels 41567943 (osaka-rainy-day-2-covered-streets, a, rainy street with clear umbrellas, viral shopping rainy-day)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
