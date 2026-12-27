@@ -1,0 +1,206 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "yokohama-chinatown-dinner-37-min-from-shibuya",
+ "format": "food",
+ "test": "payoff1s",
+ "viral": false,
+ "keyword": "YOKOHAMA",
+ "guide": "yokohama-chinatown-dinner-from-tokyo",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo food",
+ "angle": "day-and-place: an evening out from Tokyo (train, last orders, two named dinners)",
+ "opening": "split",
+ "opening_type": "d-scene",
+ "source": "food Reel (3 a day; today Fukuoka breakfast + Osaka lunch); guide had no Reel yet",
+ "hook_type": "evening question for anyone staying in Tokyo: is Chinatown dinner worth the ride? the number first (37 min, one train, ¥533), then two named dinners with prices",
+ "opening_clip": "pexels:31295805 Yokohama Chinatown gate (中華街) lit at night, traffic passing (moving; first use)",
+ "promise": "Facts from our guide yokohama-chinatown-dinner-from-tokyo (checked 7 Dec 2026; Yahoo! Transit search for Wed 16 Dec 2026): Shibuya → Motomachi-Chukagai 37 min direct, IC ¥533; Shinjuku-sanchome ~50 min direct, Ikebukuro ~52 min direct; last direct back to Shibuya 22:51 in that search; kitchens' last orders ~21:00, leave Tokyo by ~17:30. Jukei Hanten Shinkan: Sichuan, known for mapo tofu, ~1 min from Exit 2, dinner budget up to ~¥6,000, open Mondays, LO 21:00. Manchinro Honten: Cantonese, founded 1892, shark fin + Peking duck, ~¥10,000 a head, closed Mondays except holidays. The DM page adds the Osanbashi pier walk, a both-plan, Tokyo Station route and the verdict = more than the Reel.",
+ "emph": [
+  "37",
+  "533",
+  "9",
+  "5:30",
+  "6,000",
+  "1892",
+  "10,000"
+ ],
+ "pronounce": [
+  "Yokohama",
+  "Shibuya",
+  "Shinjuku-sanchome",
+  "Ikebukuro",
+  "Jukei Hanten",
+  "Manchinro",
+  "Sichuan"
+ ],
+ "hook": {
+  "tag": "TOKYO FOOD",
+  "lines": [
+   "Dinner in Yokohama Chinatown?",
+   "37 min from Shibuya"
+  ],
+  "short": "Chinatown dinner|from Tokyo"
+ },
+ "cover": {
+  "title": "Dinner in Yokohama Chinatown?|[37 min from Shibuya]",
+  "category": "TOKYO FOOD",
+  "color": "coral",
+  "clip": "yc_31295805.mp4",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "yc_31295805.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Shibuya trains run straight into Yokohama Chinatown.",
+     "Shibuya trains run straight to Chinatown"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "yc_y7.jpg",
+     0
+    ],
+    [
+     "yc_31065547.mp4",
+     0
+    ],
+    [
+     "yc_y6.jpg",
+     0
+    ],
+    [
+     "yc_18873700.mp4",
+     0
+    ],
+    [
+     "yc_20781084.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it's 533 yen, and you don't change trains.",
+     "1: ¥533, no change"
+    ],
+    [
+     "Shinjuku-sanchome and Ikebukuro run through too.",
+     "Shinjuku-sanchome, Ikebukuro: direct too"
+    ],
+    [
+     "Kitchens take last orders around 9, so leave Tokyo by 5:30.",
+     "Last orders ~9 pm. Leave by 5:30."
+    ],
+    [
+     "The last direct train back to Shibuya left at 10:51 in our search.",
+     "Last direct back to Shibuya: 22:51"
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "¥533, no change",
+    "small": "Shibuya 37 min · leave Tokyo by 17:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "yc_y1.jpg",
+     0
+    ],
+    [
+     "yc_y4.jpg",
+     0
+    ],
+    [
+     "yc_y8.jpg",
+     0
+    ],
+    [
+     "yc_y3.jpg",
+     0
+    ],
+    [
+     "yc_y2.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: for mapo tofu, Jukei Hanten, one minute from exit 2.",
+     "2: Mapo tofu: Jukei Hanten, Exit 2"
+    ],
+    [
+     "Sichuan cooking, up to about 6,000 yen, and it's open on Mondays.",
+     "Sichuan, up to ~¥6,000. Open Mondays."
+    ],
+    [
+     "Big night out? Manchinro, since 1892, for Peking duck. About 10,000 yen a head.",
+     "Manchinro, since 1892: ~¥10,000 a head"
+    ],
+    [
+     "Closed on Mondays.",
+     "Manchinro: closed Mondays"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Mapo tofu, open Mondays",
+    "small": "Manchinro ~¥10,000 · shut Mon"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "yc_30352449.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Yokohama guide.",
+     "Comment DM for our full Yokohama guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Dinner in Yokohama Chinatown? 37 min from Shibuya 🥟🌃\nTokyo food\n\n1️⃣ One train, ¥533, no change\nFrom Shibuya the train runs straight through to Motomachi-Chukagai in about 37 minutes (IC ¥533). From Shinjuku-sanchome or Ikebukuro it's direct too, about 50 minutes. Kitchens take last orders around 21:00, so leave Tokyo by about 17:30. In our weekday search the last direct train back to Shibuya left at 22:51; check yours on the day.\n\n2️⃣ Two dinners, two budgets\nJukei Hanten Shinkan (Sichuan) is known for its mapo tofu, about 1 minute from Exit 2, dinner up to about ¥6,000, and it's open on Mondays. For the big night out, Manchinro (Cantonese, since 1892): Peking duck and shark fin, about ¥10,000 a head, closed on Mondays except holidays, and closed on 4 January.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Yokohama guide: the free harbour pier for the night view, and how to fit both in one evening.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: MaedaAkihiko (CC BY-SA 4.0), pelican (CC BY-SA 2.0), そらみみ (CC BY-SA 3.0), Abasaa (public domain), Ishikawa Ken (CC BY-SA 2.0), 経済特区 (CC BY-SA 4.0).\n\n#Yokohama #YokohamaChinatown #TokyoFood #JapanTravel #JapanFood",
+ "clip_sources": {
+  "yc_31295805.mp4": "Pexels video 31295805 (Yokohama Chinatown gate at night), first 8 s",
+  "yc_31065547.mp4": "Pexels video 31065547 (commuter train passing, not labelled), first 8 s",
+  "yc_18873700.mp4": "Pexels video 18873700 (Yokohama harbour skyline time-lapse at night), first 10 s",
+  "yc_20781084.mp4": "Pexels video 20781084 (Minato Mirai at night over the water), first 8 s",
+  "yc_30352449.mp4": "Pexels video 30352449 (Chinatown building lit at night), first 3.2 s (before a passer-by walks into frame)",
+  "yc_y1.jpg": "Commons: Mapo tofu (麻婆豆腐) (4281565846).jpg, pelican, CC BY-SA 2.0 (the dish, not the restaurant's)",
+  "yc_y2.jpg": "Commons: 萬珍楼(2020-12-12) 02.jpg, 経済特区, CC BY-SA 4.0",
+  "yc_y3.jpg": "Commons: 北京烤鴨 Peking duck, Yokohama Chinatown - Jan 31, 2020.jpg, Ishikawa Ken, CC BY-SA 2.0",
+  "yc_y4.jpg": "Commons: Guandimiao Temple in Yokohama Chinatown at night.JPG, そらみみ, CC BY-SA 3.0",
+  "yc_y6.jpg": "Commons: Motomachi-Chukagai-STA East-Gate.jpg, MaedaAkihiko, CC BY-SA 4.0",
+  "yc_y7.jpg": "Commons: Motomachi-Chukagai-STA Home.jpg, MaedaAkihiko, CC BY-SA 4.0",
+  "yc_y8.jpg": "Commons: Manchinro.JPG, Abasaa, public domain"
+ }
+}

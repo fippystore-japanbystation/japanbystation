@@ -1,0 +1,11 @@
+{
+ "slug": "yokohama-chinatown-dinner-37-min-from-shibuya",
+ "spec": "reel/specs/yokohama-chinatown-dinner-37-min-from-shibuya.json",
+ "video": "reel/out/yokohama-chinatown-dinner-37-min-from-shibuya.mp4",
+ "why_in_set": "v3 run 27 Dec ~21:00 MYT: food Reel (day-and-place evening from Tokyo), test payoff1s, opening split: Shibuya→Chinatown 37 min direct ¥533, last orders ~21:00, last direct back 22:51; Jukei Hanten mapo tofu (open Mondays, up to ~¥6,000) vs Manchinro since 1892 (~¥10,000, closed Mondays)",
+ "judge": {
+  "J1 visuals match each sentence (Chinatown gate, Motomachi-Chukagai station, Yokohama harbour at night, mapo tofu, Manchinro, Peking duck)": {"pass": true, "why": "station and Chinatown photos are the real places; the passing train is unlabelled; mapo tofu photo is the dish, not labelled as the restaurant"},
+  "J2 facts from our guide (checked 7 Dec 2026, Yahoo! Transit 16 Dec weekday)": {"pass": true, "why": "fares, times and restaurant facts as on the page; caption says check the last train on the day"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street shots wide; the 30352449 clip cut before a passer-by walks close"}
+ }
+}

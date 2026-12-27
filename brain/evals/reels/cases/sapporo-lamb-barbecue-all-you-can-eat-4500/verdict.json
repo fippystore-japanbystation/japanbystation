@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-lamb-barbecue-all-you-can-eat-4500",
+ "spec": "reel/specs/sapporo-lamb-barbecue-all-you-can-eat-4500.json",
+ "video": "reel/out/sapporo-lamb-barbecue-all-you-can-eat-4500.mp4",
+ "why_in_set": "v3 run 27 Dec ~21:00 MYT: booking-page Reel (sapporo-winter-evenings-to-book, 2nd Reel), test direct price-now, opening split: Sapporo Beer Garden lamb all-you-can-eat ¥4,500/120 min, which course, book or walk in",
+ "judge": {
+  "J1 visuals match each sentence (Sapporo snowy night, domed lamb grills, lamb platter, beer glasses, the brick brewery building)": {"pass": true, "why": "lamb photos are the dish (not labelled as the Beer Garden's own); brick building = the old Sapporo brewery next to the halls"},
+  "J2 facts from our guides (Kaitakushikan course page checked 13 Dec, Poplar Hall 17 Dec, evenings page 22 Dec)": {"pass": true, "why": "prices, kids price, drinks, same-course rule, bus 7 min, crab cut-off all as on the pages"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "one torso/hand at a grill, faces only far and dark; the child photo (bg2) was not used"}
+ }
+}

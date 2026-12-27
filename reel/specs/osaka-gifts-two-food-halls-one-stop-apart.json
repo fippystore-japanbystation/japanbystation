@@ -1,0 +1,205 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-gifts-two-food-halls-one-stop-apart",
+ "format": "shopping",
+ "angle": "depachika",
+ "test": "payoff1s",
+ "viral": false,
+ "keyword": "SHOPPING",
+ "guide": "namba-shinsaibashi-food-halls-takashimaya-or-daimaru",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka shopping",
+ "opening": "split",
+ "opening_type": "d-scene",
+ "source": "shopping Reel (1 in 4; today's other shopping = customs viral); last shopping angles: rainy-day, customs, kinetic, area-day → depachika (Namba/Shinsaibashi pair, no Reel yet)",
+ "hook_type": "gift question for everyone in Osaka: two department-store food halls one subway stop apart, each good for a different gift (all of Japan vs only Osaka)",
+ "grader_note": "Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide.",
+ "opening_clip": "pexels:36017334 food-hall counter, a hand picks up a packed sushi box (moving; payoff = a food hall at 0 s; last used as an opener 22 Dec)",
+ "promise": "Facts from our guide namba-shinsaibashi-food-halls-takashimaya-or-daimaru (official store pages checked 8 Dec 2026): Takashimaya Osaka is connected to Nankai Namba Station (Kansai Airport line); B1 Meika Hyakusen counter stocks well-known regional sweets from Hokkaido to Kyushu (e.g. Hiroshima's momiji manju); basement closes 20:00 (restaurant floors 7-9F to 23:00). Daimaru Shinsaibashi is one Midosuji Line stop away (¥190) or a walk up the arcade; its sweets list flags Osaka/Daimaru-only items (red-bean roll cake ¥432, pudding canelé ¥360, as of 25 Nov 2026); B2 food hall 11:00-22:00, most last orders 21:00; tax-free counter 4F south building 12:00-20:00. No brand/product names, no prices compared with other countries.",
+ "emph": [
+  "190",
+  "432",
+  "8",
+  "10",
+  "4th"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Namba",
+  "Nankai",
+  "Takashimaya",
+  "Daimaru",
+  "Shinsaibashi",
+  "Kansai"
+ ],
+ "hook": {
+  "tag": "OSAKA SHOPPING",
+  "lines": [
+   "Gifts in Osaka?",
+   "2 food halls, 1 stop apart"
+  ],
+  "short": "Osaka gifts|2 food halls"
+ },
+ "cover": {
+  "title": "Gifts in Osaka?|[2 food halls, 1 stop apart]",
+  "category": "OSAKA SHOPPING",
+  "color": "sun",
+  "clip": "nf_b07.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nf_36017334.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Namba's two big food halls sell different gifts.",
+     "Namba's 2 food halls: different gifts"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nf_b06.jpg",
+     0
+    ],
+    [
+     "nf_b01.jpg",
+     0
+    ],
+    [
+     "nf_b07.jpg",
+     0
+    ],
+    [
+     "nf_b12.jpg",
+     0
+    ],
+    [
+     "nf_30484174.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Takashimaya, right on Nankai Namba Station.",
+     "1: Takashimaya, on Nankai Namba"
+    ],
+    [
+     "In the basement, one counter sells famous sweets from all over Japan.",
+     "Basement: sweets from all over Japan"
+    ],
+    [
+     "Like Hiroshima's maple-leaf cakes.",
+     "Like Hiroshima's maple cakes"
+    ],
+    [
+     "Flying home from Kansai? Shop here, then take the Nankai train.",
+     "Kansai flight? Shop, then the Nankai train"
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Takashimaya: all of Japan",
+    "small": "basement · on Nankai Namba · till 8 pm"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nf_b04.jpg",
+     0
+    ],
+    [
+     "nf_w1.jpg",
+     0
+    ],
+    [
+     "nf_w2.jpg",
+     0
+    ],
+    [
+     "nf_b02.jpg",
+     0
+    ],
+    [
+     "nf_b09.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Daimaru Shinsaibashi, one subway stop north, 190 yen.",
+     "2: Daimaru Shinsaibashi. 1 stop, ¥190"
+    ],
+    [
+     "Its sweets list marks the ones sold only in Osaka, from 432 yen.",
+     "Osaka-only sweets, from ¥432"
+    ],
+    [
+     "The food hall two floors down serves dinner until 10.",
+     "2 floors down: dinner till 10 pm"
+    ],
+    [
+     "Tax-free counter: fourth floor, south building.",
+     "Tax-free: 4th floor, south building"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Daimaru: only Osaka",
+    "small": "from ¥432 · dinner till 10 pm"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nf_b03.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Gifts in Osaka? 2 food halls, 1 stop apart 🎁🍡\nOsaka shopping\n\n1️⃣ Takashimaya Osaka: sweets from all over Japan\nIt sits right on Nankai Namba Station, the line to Kansai Airport, so it's an easy last stop before your flight. In the basement, one counter stocks famous regional sweets from Hokkaido to Kyushu, so you can buy Hiroshima's maple-leaf cakes without going to Hiroshima. Some items only arrive on set days. The basement closes at 20:00; the restaurant floors (7F–9F) stay open later.\n\n2️⃣ Daimaru Shinsaibashi: sweets you only find in Osaka\nOne Midosuji Line stop north (¥190), or a walk up the Shinsaibashi-suji arcade. The store's sweets list flags the ones sold only here or only in Osaka, like a red-bean roll cake (¥432) or a pudding canelé (¥360). The B2 food hall serves dinner until 22:00, most last orders at 21:00. Tax-free counter: 4th floor, south building (12:00–20:00).\n\nNew Year: store hours change over the holidays, so check before you go.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: ayustety (CC BY-SA 2.0), Dom Pates (CC BY 2.0), Tokumeigakarinoaoshima (CC0 / CC BY-SA 4.0), 663highland (CC BY 2.5), 毒島みるく (CC0), Mc681 (CC BY-SA 4.0), Yuya Tamai (CC BY 2.0), Hajime NAKANO (CC BY 2.0), Hideto KOBAYASHI (CC BY 2.0).\n\n#Osaka #OsakaShopping #Namba #JapanTravel #Depachika",
+ "clip_sources": {
+  "nf_36017334.mp4": "Pexels video 36017334 (sushi boxes at a Japanese food counter), first 8 s",
+  "nf_30484174.mp4": "Pexels video 30484174 (Namba at night), 2-10 s",
+  "nf_b01.jpg": "Commons: Depachika.jpg, ayustety, CC BY-SA 2.0 (a depachika, not labelled)",
+  "nf_b02.jpg": "Commons: Items in Yokohama department store (5843418699).jpg, Dom Pates, CC BY 2.0 (not labelled)",
+  "nf_b03.jpg": "Commons: Daimaru Shinsaibashi Store.JPG, Tokumeigakarinoaoshima, CC0",
+  "nf_b04.jpg": "Commons: Daimaru Shinsaibashi Store Main Building.jpg, Tokumeigakarinoaoshima, CC BY-SA 4.0",
+  "nf_b06.jpg": "Commons: Nankai namba station03s3872.jpg, 663highland, CC BY 2.5 (Takashimaya above Nankai Namba)",
+  "nf_b07.jpg": "Commons: Momiji manju of Fujiiya.jpg, 毒島みるく, CC0",
+  "nf_b09.jpg": "Commons: Shinsaibashi-suji 201408.JPG, Mc681, CC BY-SA 4.0",
+  "nf_b12.jpg": "Commons: 高島屋 デパ地下弁当 2009 (3645261461).jpg, Yuya Tamai, CC BY 2.0",
+  "nf_w1.jpg": "Commons: 和菓子 2017 (34079468092).jpg, Hajime NAKANO, CC BY 2.0 (Japanese sweets, not labelled)",
+  "nf_w2.jpg": "Commons: Wagashi (8563935205).jpg, Hideto KOBAYASHI, CC BY 2.0 (not labelled)"
+ }
+}

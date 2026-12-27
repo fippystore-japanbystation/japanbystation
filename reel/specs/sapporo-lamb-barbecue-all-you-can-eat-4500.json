@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-lamb-barbecue-all-you-can-eat-4500",
+ "format": "daytrip",
+ "test": "direct",
+ "direct": "price-now",
+ "viral": false,
+ "keyword": "SAPPORONIGHT",
+ "guide": "sapporo-winter-evenings-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Hokkaido this winter",
+ "angle": "must-book: which course, book or walk in",
+ "opening": "split",
+ "opening_type": "b-number",
+ "source": "booking-page round (sapporo-winter-evenings-to-book had 1 Reel; DM SALES must-book 2 a day); its DM lists the Sapporo Beer Garden lamb buffet on Klook",
+ "hook_type": "price-first: all-you-can-eat lamb barbecue in Sapporo, ¥4,500 for 120 min; the viewer's question = which course and do I need to book",
+ "opening_clip": "pexels:31150442 Sapporo street at night in heavy snow, lit trees, cars (moving; not an opener in the last 7 days)",
+ "promise": "Facts from our guides sapporo-winter-evenings-to-book (checked 22 Dec 2026) and sapporo-beer-museum-and-beer-garden (Kaitakushikan course page, checked 13 Dec 2026; Poplar Hall reopening checked 17 Dec): Kaitakushikan winter courses from 1 Dec, 120 min all-you-can-eat, last order at 100 min: Teiban ¥4,500 (child ¥2,500) lamb + chicken + pork jingisukan, Ichi-oshi ¥5,000, Ramu-zukushi ¥8,000 = a dozen lamb cuts; all-you-can-drink +¥2,000 (soft drinks ¥900); the whole table takes the same course; crab add-on +¥3,500 booked by 16:00 the day before. Open 11:30-21:00 (LO 20:40), closed 31 Dec. Poplar Hall: lunch and dinner from 27 Dec, full reopening 1 Jan 2027. Bus 188 from Sapporo Station North Exit stop 2, about 7 min. Book for weekends / Snow Festival week (own reservation centre, website or Klook with dinner starts 17:00-19:50). The DM page adds Mt Moiwa, a Susukino food night and Jozankei = more than the Reel.",
+ "emph": [
+  "4,500",
+  "120",
+  "2,500",
+  "8,000",
+  "2,000",
+  "7",
+  "3,500"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "All-you-can-eat lamb",
+   "in Sapporo: ¥4,500"
+  ],
+  "short": "Sapporo lamb BBQ|¥4,500, 2 hours"
+ },
+ "cover": {
+  "title": "All-you-can-eat lamb|[in Sapporo: ¥4,500]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "coral",
+  "clip": "sl_tsk.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sl_31150442.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo Beer Garden's lamb barbecue runs two hours.",
+     "Sapporo Beer Garden: 2 hours of lamb"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sl_j1.jpg",
+     0
+    ],
+    [
+     "sl_tsk.jpg",
+     0
+    ],
+    [
+     "sl_j5.jpg",
+     0
+    ],
+    [
+     "sl_5847918.mp4",
+     0
+    ],
+    [
+     "sl_j2.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: the cheapest course is 4,500 yen.",
+     "1: Cheapest course: ¥4,500"
+    ],
+    [
+     "Lamb, chicken and pork on a domed grill, for 120 minutes. Kids pay 2,500.",
+     "Lamb, chicken, pork. 120 min. Kids ¥2,500."
+    ],
+    [
+     "8,000 yen gets a dozen lamb cuts.",
+     "¥8,000: a dozen lamb cuts"
+    ],
+    [
+     "Drinks are 2,000 more, and the whole table takes the same course.",
+     "Drinks +¥2,000. Same course for the table."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "¥4,500 for 120 min",
+    "small": "kids ¥2,500 · drinks +¥2,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sl_bmf.jpg",
+     0
+    ],
+    [
+     "sl_31150440.mp4",
+     0
+    ],
+    [
+     "sl_j6.jpg",
+     0
+    ],
+    [
+     "sl_gk.jpg",
+     0
+    ],
+    [
+     "sl_j3.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book for weekends and Snow Festival week.",
+     "2: Weekend? Snow Festival? Book."
+    ],
+    [
+     "The big hall is fully back on 1 January.",
+     "Big hall fully back: 1 January"
+    ],
+    [
+     "From Sapporo Station's North Exit, bus stop 2: about seven minutes.",
+     "North Exit, bus stop 2: ~7 min"
+    ],
+    [
+     "Want crab too? It's 3,500 extra, booked by 4 p.m. the day before.",
+     "Crab: +¥3,500, book by 4 pm the day before"
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Book weekends",
+    "small": "bus ~7 min · crab by 4 pm the day before"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sl_bm.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Sapporo guide.",
+     "Comment DM for our full Sapporo guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "All-you-can-eat lamb in Sapporo: ¥4,500 🐑🔥\nHokkaido this winter\n\n1️⃣ Which course\nSapporo Beer Garden's brick hall (Kaitakushikan) grills Genghis Khan lamb on a domed pan at your table. Every winter course is 120 minutes, last order at 100: ¥4,500 (lamb, chicken and pork; children ¥2,500), ¥5,000, or ¥8,000 for a dozen lamb cuts. All-you-can-drink is ¥2,000 more (soft drinks ¥900), and everyone at the table takes the same course.\n\n2️⃣ Book or walk in\nBook for a weekend dinner or Snow Festival week. The big Poplar Hall is back for lunch and dinner and reopens fully on 1 January. Bus 188 from Sapporo Station's North Exit, stop 2, takes about 7 minutes. The crab add-on (+¥3,500) has to be booked by 16:00 the day before. Open 11:30–21:00, closed 31 December. It's smoky: leave the good jacket at the hotel.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Sapporo guide: Mt Moiwa at sunset, a Susukino food night and a Jozankei onsen afternoon too.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: pelican (CC BY-SA 2.0), Gpx-evo (CC BY-SA 3.0), くろふね (CC BY 4.0), Raita Futo (CC BY 2.0), Savannah Rivka (CC BY-SA 4.0), Douglas Perkins (CC0), Adam Jones (CC BY-SA 2.0), MIKI Yoshihito / MrPanyGoff (CC BY 2.0).\n\n#Sapporo #Hokkaido #JapanWinter #JapanFood #JapanTravel",
+ "clip_sources": {
+  "sl_31150442.mp4": "Pexels video 31150442 (Sapporo snowy street at night, lit trees), first 6 s",
+  "sl_5847918.mp4": "Pexels video 5847918 (beer glasses on a bar table), first 8 s",
+  "sl_31150440.mp4": "Pexels video 31150440 (Sapporo snowy street at night), first 9 s",
+  "sl_tsk.jpg": "Commons: Tsukisappu genghis khan club genghis khan.JPG, Gpx-evo, CC BY-SA 3.0 (the dish, not the Beer Garden)",
+  "sl_gk.jpg": "Commons: Genghis Khan dish.jpg, Douglas Perkins, CC0",
+  "sl_bmf.jpg": "Commons: Facade of Old Sapporo Factory - Now Sapporo Beer Museum (47971117886).jpg, Adam Jones, CC BY-SA 2.0",
+  "sl_bm.jpg": "Commons: Sapporo Beer Museum.jpg, MIKI Yoshihito / MrPanyGoff, CC BY 2.0",
+  "sl_j1.jpg": "Commons: Lamb BBQ (Genghis Khan) (18368885939).jpg, pelican, CC BY-SA 2.0",
+  "sl_j2.jpg": "Commons: Jingisukan (32663955448).jpg, Raita Futo, CC BY 2.0",
+  "sl_j5.jpg": "Commons: ラムづくしプレート（ジンギスカン・千葉ビール園）20231216-P1035604.jpg, くろふね, CC BY 4.0 (a lamb platter, not Sapporo's)",
+  "sl_j6.jpg": "Commons: Yakiniku on braziers at 成吉思汗 だるま in Sapporo, Japan (244).jpg, Savannah Rivka, CC BY-SA 4.0",
+  "sl_j3.jpg": "Commons: Jingisukan (46537378761).jpg, Raita Futo, CC BY 2.0"
+ }
+}
