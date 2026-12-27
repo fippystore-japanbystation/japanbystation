@@ -1,0 +1,187 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "shibuya-sky-sold-out-try-tokyo-city-view",
+ "format": "contrast",
+ "keyword": "ROPPONGI",
+ "guide": "shibuya-sky-sold-out-tokyo-city-view-roppongi-hills",
+ "music": "m_tokyostroll.mp3",
+ "angle": "must-book-sold-out-alternative",
+ "ending_kind": "guide",
+ "opening_type": "d-scene",
+ "source": "must-book #2 of the day; first Reel for shibuya-sky-sold-out-tokyo-city-view-roppongi-hills (guide checked 24 Dec 2026, Klook line in the ROPPONGI DM); direct test a-or-b",
+ "hook_type": "a real problem (sold-out Shibuya Sky) + the named fix with two numbers (higher, cheaper); then the one catch (glass)",
+ "opening_clip": "pexels 37590959: Shibuya Crossing from high above, daytime, people flowing (moving), then Mori Tower low-angle push (31044238)",
+ "promise": "Facts only from the live guide shibuya-sky-sold-out-tokyo-city-view-roppongi-hills (official tcv.roppongihills.com, shibuya-scramble-square.com, metro.tokyo.lg.jp read 24 Dec 2026): Tokyo City View 52F Mori Tower, 250 m above sea level, adult ¥2,200 online, 10:00-22:00 (last entry 21:30), Tokyo Tower close; Shibuya Sky 229 m, ¥2,700 online until 14:59 / ¥3,400 from 15:00; Sky Deck (rooftop) no longer opens to the public (announced 19 Apr 2024); guide's tip 30 min before sunset; reflections after dark: hold the phone close to the glass; Hibiya Line Exit 1C about 3 min. Guide has more: the free Tokyo Metropolitan Government deck, New Year hours, Museum Cone entrance, lockers, February closures.",
+ "hook": {
+  "tag": "TOKYO VIEWS",
+  "lines": [
+   "Shibuya Sky sold out?",
+   "Try Tokyo City View"
+  ],
+  "short": "Shibuya Sky|sold out?"
+ },
+ "cover": {
+  "title": "Shibuya Sky sold out?|[Try Tokyo City View]",
+  "category": "TOKYO VIEWS",
+  "color": "coral",
+  "clip": "tc_41366564.mp4",
+  "t": 2.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tc_37590959.mp4",
+     0
+    ],
+    [
+     "tc_31044238.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo City View, in Roppongi, is higher and cheaper.",
+     "Tokyo City View, in Roppongi, is higher and cheaper."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tc_31044170.mp4",
+     0
+    ],
+    [
+     "tc_31044171.mp4",
+     0
+    ],
+    [
+     "tc_41366564.mp4",
+     0
+    ],
+    [
+     "tc_37444076.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "It's on the fifty-second floor, two hundred and fifty metres up.",
+     "It's on the 52nd floor, 250 m up."
+    ],
+    [
+     "Adults pay twenty-two hundred yen online, at least five hundred less than Shibuya Sky.",
+     "Adults pay ¥2,200 online, at least ¥500 less than Shibuya Sky."
+    ],
+    [
+     "Tokyo Tower stands right in front of you, and it's open until ten every night.",
+     "Tokyo Tower stands right in front of you, and it's open until 10 every night."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Higher, cheaper, open to 10 p.m.",
+    "small": "52nd floor · ¥2,200 online"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tc_30995856.mp4",
+     0
+    ],
+    [
+     "tc_31044178.mp4",
+     0
+    ],
+    [
+     "hw2_36462422.mp4",
+     0
+    ],
+    [
+     "tc_6444300.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "The catch: it's all behind glass. The rooftop deck no longer opens.",
+     "The catch: it's all behind glass. The rooftop deck no longer opens."
+    ],
+    [
+     "So book about thirty minutes before sunset, and hold your phone close to the window after dark.",
+     "So book about 30 minutes before sunset, and hold your phone close to the window after dark."
+    ],
+    [
+     "From the Hibiya Line, take Exit 1C. It's about three minutes.",
+     "From the Hibiya Line, take Exit 1C. It's about 3 minutes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "The catch: it's behind glass",
+    "small": "Go 30 min before sunset"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tc_31044177.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo views guide.",
+     "Comment DM for our full Tokyo views guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shibuya Sky sold out? Try Tokyo City View 🌃🗼\nTokyo views\n\n1️⃣ Higher, cheaper, open to 10 p.m.\nTokyo City View is on the 52nd floor of Roppongi Hills Mori Tower, 250 m above sea level (Shibuya Sky: 229 m). Adults pay ¥2,200 online; Shibuya Sky is ¥2,700 online until 14:59 and ¥3,400 from 15:00. Tokyo Tower stands right in front of you, and it's open 10:00–22:00 (last entry 21:30), also over New Year.\n\n2️⃣ The catch: it's behind glass\nThe rooftop Sky Deck no longer opens to the public, so if standing in the open air is the whole point, keep trying Shibuya Sky. Otherwise book a slot about 30 minutes before sunset and stay until Tokyo Tower lights up; after dark, hold your phone close to the glass to cut reflections. Hibiya Line Exit 1C is about 3 minutes away.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo views guide, with the free deck we'd pick as a third choice.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #ShibuyaSky #Roppongi #TokyoTower #JapanTravel",
+ "opening": "split",
+ "emph": [
+  "250",
+  "2,200",
+  "10",
+  "glass",
+  "sunset"
+ ],
+ "pronounce": [
+  "Roppongi",
+  "Hibiya"
+ ],
+ "viral": false,
+ "must_book": true,
+ "test": "direct",
+ "clip_sources": {
+  "tc_37590959.mp4": "pexels 37590959",
+  "tc_31044238.mp4": "pexels 31044238",
+  "tc_31044170.mp4": "pexels 31044170",
+  "tc_31044171.mp4": "pexels 31044171",
+  "tc_41366564.mp4": "pexels 41366564",
+  "tc_37444076.mp4": "pexels 37444076",
+  "tc_30995856.mp4": "pexels 30995856",
+  "hw2_36462422.mp4": "pexels 36462422",
+  "tc_6444300.mp4": "pexels 6444300",
+  "tc_31044177.mp4": "pexels 31044177",
+  "tc_31044178.mp4": "pexels 31044178"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "shibuya-sky-sold-out-try-tokyo-city-view",
+ "spec": "reel/specs/shibuya-sky-sold-out-try-tokyo-city-view.json",
+ "video": "reel/out/shibuya-sky-sold-out-try-tokyo-city-view.mp4",
+ "why_in_set": "v3 run 28 Dec ~01:50 MYT: must-book #2 (first Reel for shibuya-sky-sold-out-tokyo-city-view-roppongi-hills, keyword ROPPONGI with a Klook line), format contrast, test direct (a-or-b), opening split",
+ "judge": {
+  "J1 visuals match each sentence (Shibuya Crossing from above, Mori Tower, Tokyo from high up, Tokyo Tower at night and its base, view through glass, subway train)": {"pass": true, "why": "aerial clips are not labelled as the Roppongi deck; Mori Tower clip is the real building"},
+  "J2 facts from the live guide (official pages read 24 Dec 2026)": {"pass": true, "why": "52F, 250 m, ¥2,200 online vs Shibuya Sky ¥2,700/¥3,400, open to 22:00, rooftop deck closed, 30 min before sunset tip, Exit 1C ~3 min"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "crowds only from far above; no faces"}
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "ghibli-museum-tickets-on-sale-the-10th",
+ "spec": "reel/specs/ghibli-museum-tickets-on-sale-the-10th.json",
+ "video": "reel/out/ghibli-museum-tickets-on-sale-the-10th.mp4",
+ "why_in_set": "v3 run 28 Dec ~01:30 MYT: daily viral travel Reel + must-book (first Reel for ghibli-museum-mitaka-tickets-how-to-get-them, keyword TOTORO), opening split, Chuo Line clip then the museum's ivy wall at ~1.3 s",
+ "judge": {
+  "J1 visuals match each sentence (Chuo Line at Ochanomizu, the museum's own buildings, Inokashira Park path, Tokyo trains)": {"pass": true, "why": "museum photos only of buildings and garden; photos with Totoro or other characters (ticket booth, bus, rooftop robot, cat tap) were left out"},
+  "J2 facts from the live guide (official pages read 24 Dec 2026)": {"pass": true, "why": "10:00 JST on the 10th for next month, Feb on 10 Jan, Lawson Ticket English site, fake-site warning, entry on the hour 10-16, within 1 hour, stay to 18:00, ¥1,000 adults, closed Tuesdays (+27 Dec-2 Jan in the caption)"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "visitors only small and far in the courtyard photo; path photo has distant cyclists"}
+ }
+}

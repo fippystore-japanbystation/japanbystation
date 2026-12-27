@@ -1,0 +1,181 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "ghibli-museum-tickets-on-sale-the-10th",
+ "format": "viral",
+ "viral": true,
+ "keyword": "TOTORO",
+ "guide": "ghibli-museum-mitaka-tickets-how-to-get-them",
+ "music": "m_tokyostroll.mp3",
+ "angle": "must-book-ticket-rule",
+ "ending_kind": "guide",
+ "opening_type": "d-scene",
+ "source": "viral try (everyone going to Tokyo with a Ghibli fan) + must-book topic; guide ghibli-museum-mitaka-tickets-how-to-get-them had no Reel yet",
+ "hook_type": "a rule people only learn too late (no tickets at the door) + the exact sale moment; first frame = the museum itself",
+ "opening_clip": "pexels 29266034: Ochanomizu, red Marunouchi + orange Chuo Line trains under a blue sky (moving), then the museum's ivy wall photo at ~1.3 s",
+ "promise": "Facts only from the live guide ghibli-museum-mitaka-tickets-how-to-get-them (official ghibli-museum.jp + l-tike.com pages read 24 Dec 2026; facts.md line 225): advance only, nothing sold at the museum; on sale 10:00 JST on the 10th for the following month (February on 10 January); Lawson Ticket English site for overseas buyers; fake-site warning 11 Dec 2026; entry times on the hour 10:00-16:00, enter within 1 hour, stay until 18:00; ¥1,000 age 19+; closed Tuesdays. No Ghibli characters on screen (building photos only, no figures). The guide has more: other ages' prices, the JTB bus tour, the Lawson phone-number catch, closed dates 27 Dec-2 Jan, how to get there, the film rota.",
+ "hook": {
+  "tag": "TOKYO TICKETS",
+  "lines": [
+   "Ghibli Museum tickets?",
+   "On sale the 10th"
+  ],
+  "short": "Ghibli Museum|tickets"
+ },
+ "cover": {
+  "title": "Ghibli Museum tickets?|[On sale the 10th]",
+  "category": "TOKYO TICKETS",
+  "color": "coral",
+  "clip": "gm_c_ivy.jpg",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "gm_29266034.mp4",
+     0
+    ],
+    [
+     "gm_c_ivy.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo's Ghibli Museum sells nothing at the door.",
+     "Tokyo's Ghibli Museum sells nothing at the door."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "gm_c_entrance.jpg"
+    ],
+    [
+     "gm_c_wide.jpg"
+    ],
+    [
+     "gm_c_courtyard.jpg"
+    ],
+    [
+     "gm_c_roof.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Tickets go on sale on the tenth, at ten a.m. Japan time.",
+     "Tickets go on sale on the 10th, at 10 a.m. Japan time."
+    ],
+    [
+     "That's for all of next month, so February opens on January the tenth.",
+     "That's for all of next month, so February opens on 10 January."
+    ],
+    [
+     "Buy on Lawson Ticket's English site. The museum has warned about fake ticket sites.",
+     "Buy on Lawson Ticket's English site. The museum has warned about fake ticket sites."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "On sale the 10th, 10 a.m. Japan time",
+    "small": "For the whole of next month"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "gm_c_garden.jpg"
+    ],
+    [
+     "gm_c_path.jpg"
+    ],
+    [
+     "gm_38172679.mp4",
+     0
+    ],
+    [
+     "gm_c_tower.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Your ticket has one date and one entry time, on the hour from ten to four.",
+     "Your ticket has 1 date and 1 entry time, on the hour from 10 to 4."
+    ],
+    [
+     "Go in within an hour of it, then stay until six.",
+     "Go in within an hour of it, then stay until 6."
+    ],
+    [
+     "Adults pay a thousand yen, and it's closed on Tuesdays.",
+     "Adults pay ¥1,000, and it's closed on Tuesdays."
+    ],
+    [
+     "Send this to the Ghibli fan in your group.",
+     "Send this to the Ghibli fan in your group."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "One date, one entry time",
+    "small": "¥1,000 adults · closed Tuesdays"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "gm_41547304.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Ghibli Museum guide.",
+     "Comment DM for our full Ghibli Museum guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ghibli Museum tickets? On sale the 10th 🎟️🌿\nTokyo tickets\n\n1️⃣ On sale the 10th, 10 a.m. Japan time\nThe Ghibli Museum in Mitaka sells nothing at the door. Tickets go on sale at 10:00 Japan time on the 10th of each month, for the whole of the following month: February opens on 10 January. A time slot stops selling when it's full. From abroad, buy on Lawson Ticket's English site; the museum has warned about fake ticket sites.\n\n2️⃣ One date, one entry time\nEvery ticket is for one date and one entry time, on the hour from 10:00 to 16:00. Go in within an hour of yours, then stay until closing at 18:00. Adults (19+) pay ¥1,000. Closed on Tuesdays, and from 27 December to 2 January.\n\n📤 Send this to the Ghibli fan in your group.\n💬 Comment DM for our full Ghibli Museum guide: prices for every age, the one bus tour that includes entry, and how to get there from Shinjuku.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Jakub Hałun (CC BY 4.0), Rob Young (CC BY 2.0), Fotointheworld (CC BY 4.0), Douglaspperkins (public domain), Madame Tatillonne (CC BY-SA 4.0), Olivier Lejade (CC BY-SA 2.0), Guilhem Vellut (CC BY 2.0).\n\n#GhibliMuseum #Tokyo #Mitaka #JapanTravel #TokyoTravel",
+ "opening": "split",
+ "must_book": true,
+ "emph": [
+  "10th",
+  "10 a.m.",
+  "one hour",
+  "1,000",
+  "Tuesdays"
+ ],
+ "pronounce": [
+  "Mitaka"
+ ],
+ "clip_sources": {
+  "gm_c_ivy.jpg": "commons Ghibli Museum, Mitaka, Tokyo, 20240823 1131 5545.jpg (Jakub Hałun, CC BY 4.0)",
+  "gm_c_entrance.jpg": "commons Ghibli Museum, Mitaka (9406835593).jpg (Rob Young, CC BY 2.0)",
+  "gm_c_wide.jpg": "commons Ghibli Museum 2024.JPG (Fotointheworld, CC BY 4.0)",
+  "gm_c_roof.jpg": "commons Ghibli Museum.jpg (Douglaspperkins, PD)",
+  "gm_c_garden.jpg": "commons Extérieur du Musée Ghibli.jpg (Madame Tatillonne, CC BY-SA 4.0)",
+  "gm_c_tower.jpg": "commons Ghibli Museum 01.jpg (Olivier Lejade, CC BY-SA 2.0)",
+  "gm_29266034.mp4": "pexels 29266034 (Ochanomizu, Chuo Line + Marunouchi Line trains)",
+  "gm_38172679.mp4": "pexels 38172679 (train at a level crossing at sunset)",
+  "gm_41547304.mp4": "pexels 41547304 (Tokyo trains from above)",
+  "gm_c_path.jpg": "commons Inokashira Park @ Kichijoji (9431557927).jpg (Guilhem Vellut, CC BY 2.0)",
+  "gm_c_courtyard.jpg": "commons Ghibli Museum Courtyard 2024.jpg (Fotointheworld, CC BY 4.0)"
+ }
+}

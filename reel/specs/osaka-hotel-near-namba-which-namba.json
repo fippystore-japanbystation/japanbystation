@@ -1,0 +1,205 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-hotel-near-namba-which-namba",
+ "format": "hotel",
+ "test": "hotel-osaka-namba",
+ "viral": false,
+ "keyword": "OSAKAHOTEL",
+ "guide": "discover/osaka/where-to-stay",
+ "music": "m_tokyostroll.mp3",
+ "series": "Three hotels per city (Osaka)",
+ "angle": "hotel-which-station",
+ "ending_kind": "city",
+ "opening_type": "d-question-answer",
+ "source": "brain/hotels/osaka-kyoto-hotels.md OSAKA script (main chat 27 Dec, Ling 27 Dec 08:55 + 11:11 title); hotel Reels max 1 a day, Osaka first on 28 Dec",
+ "hook_type": "worry first, hotel last: 'near Namba' can mean four stations and the airport train stops at one; own top-down map animation, no hotel photos",
+ "opening_clip": "pexels:39438148 Dotonbori canal in the evening, slow boat-level move along the lit riverside (bright, moving), first use",
+ "cutaway": "built by a fit step (cutaway_fit_hotelnamba.py): anchors map each spoken clause to its animation beat; files on_cut* via cutaway_hotelnamba.py --plain --pw",
+ "emph": [
+  "four",
+  "Nankai Namba",
+  "lift",
+  "three"
+ ],
+ "pronounce": [
+  "Namba",
+  "Nankai",
+  "Dotonbori",
+  "Dojima"
+ ],
+ "promise": "Facts only from brain/hotels/osaka-kyoto-hotels.md (read 27 Dec: swissotel / osaka-info.jp) and the live page /discover/osaka/where-to-stay/: four stations are called Namba (Nankai Namba, Osaka Metro Namba, Kintetsu/Hanshin Osaka-Namba, JR Namba); the airport train (Nankai) stops at Nankai Namba; Swissotel Nankai Osaka sits right above Nankai Namba Station. No walking minutes (none checked), no room-type names, no 'costs more', no 'we stayed', no hotel photos. DM OSAKAHOTEL = the page with all three hotels (Swissotel Nankai, Fraser Residence Nankai for four, Zentis for food away from Dotonbori) = more than the Reel.",
+ "hook": {
+  "tag": "OSAKA HOTELS",
+  "lines": [
+   "Some Osaka hotels say",
+   "\"near Namba\".",
+   "BUT which Namba?"
+  ],
+  "short": "Near Namba?|BUT which Namba?"
+ },
+ "cover": {
+  "title": "Osaka hotel \"near Namba\"?|[BUT which Namba?]",
+  "category": "OSAKA HOTELS",
+  "color": "coral",
+  "clip": "on_39438148.mp4",
+  "t": 2.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "on_39438148.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka has four stations called Namba.",
+     "Osaka has 4 stations called Namba."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "on_cut1.mp4"
+    ],
+    [
+     "on_cut2.mp4"
+    ],
+    [
+     "on_cut3.mp4"
+    ],
+    [
+     "on_cut4.mp4"
+    ],
+    [
+     "on_34448615.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "The airport train only stops at one: Nankai Namba.",
+     "The airport train only stops at one: Nankai Namba."
+    ],
+    [
+     "The other three are a walk away, underground, with your suitcases.",
+     "The other 3 are a walk away, underground, with your suitcases."
+    ],
+    [
+     "So before you book, type Nankai Namba into your map, not just Namba.",
+     "So before you book, type Nankai Namba into your map, not just Namba."
+    ],
+    [
+     "Then check the walk to the hotel.",
+     "Then check the walk to the hotel."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Type Nankai Namba, not Namba",
+    "small": "The airport train stops only there"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "on_cut5.mp4"
+    ],
+    [
+     "on_c_rapit.jpg"
+    ],
+    [
+     "on_c_platforms.jpg"
+    ],
+    [
+     "on_c_terminal.jpg"
+    ],
+    [
+     "on_39514427.mp4",
+     0
+    ],
+    [
+     "on_36690405.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Swissotel Nankai is right above that station.",
+     "Swissotel Nankai is right above that station."
+    ],
+    [
+     "You get off the train and take the lift.",
+     "You get off the train and take the lift."
+    ],
+    [
+     "Travelling as four? Fraser Residence Nankai has two bedrooms and two bathrooms.",
+     "Travelling as 4? Fraser Residence Nankai has 2 bedrooms and 2 bathrooms."
+    ],
+    [
+     "Want good food away from the Dotonbori crowds? Zentis, by the river in Dojima.",
+     "Want good food away from the Dotonbori crowds? Zentis, by the river in Dojima."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Or stay right above it",
+    "small": "Swissotel Nankai: off the train, into the lift"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "on_c_platforms2.jpg"
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send you all three.",
+     "Comment DM and we'll send you all three."
+    ]
+   ]
+  }
+ ],
+ "caption": "Some Osaka hotels say \"near Namba\". BUT which Namba? 🧳🚉\nOsaka hotels\n\n1️⃣ Type Nankai Namba, not just Namba\nOsaka has four stations called Namba: Nankai Namba, Osaka Metro Namba, Kintetsu/Hanshin Osaka-Namba and JR Namba. The airport train from Kansai Airport only stops at Nankai Namba. The others are a walk away, mostly underground, and that walk is long with suitcases. So before you book, put Nankai Namba into your map and check the walk to the hotel door.\n\n2️⃣ Or stay right above the station\nSwissotel Nankai Osaka sits right on top of Nankai Namba Station: off the airport train and into the lift. Travelling as four? Fraser Residence Nankai has two-bedroom apartments with two bathrooms. Want good food away from the Dotonbori crowds? Zentis Osaka, by the river in Dojimahama, with small restaurants around it.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send you all three hotels and what to check before you book.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: MaedaAkihiko (CC0, CC BY-SA 4.0), Minseong Kim (CC BY-SA 4.0), Cheng-en Cheng (CC BY-SA 2.0). Animation: Japan by Station.\n\n#Osaka #OsakaHotel #Namba #JapanTravel #OsakaTravel",
+ "opening": "split",
+ "clip_sources": {
+  "on_39438148.mp4": "pexels 39438148",
+  "on_34448615.mp4": "pexels 34448615",
+  "on_39514427.mp4": "pexels 39514427",
+  "on_c_rapit.jpg": "commons File:Nankai Series50000.jpg (MaedaAkihiko, CC BY-SA 4.0)",
+  "on_c_platforms.jpg": "commons File:Nankai Namba-STA Platforms.jpg (MaedaAkihiko, CC0)",
+  "on_cut*.mp4": "own animation cutaway_hotelnamba.py",
+  "on_36690405.mp4": "pexels 36690405",
+  "on_c_terminal.jpg": "commons File:Nankai Namba Terminal.jpg (Minseong Kim, CC BY-SA 4.0)",
+  "on_c_platforms2.jpg": "commons File:Nankai Namba Station platforms (50101074727).jpg (Cheng-en Cheng, CC BY-SA 2.0)"
+ },
+ "sfx": [
+  [
+   7.51,
+   "stamp_no"
+  ],
+  [
+   16.98,
+   "stamp_yes"
+  ]
+ ]
+}
