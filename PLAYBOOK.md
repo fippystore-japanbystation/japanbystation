@@ -3969,3 +3969,8 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - WEBSITE PRODUCER, FIRST item of the next run (4th time asked): facts.md lines still open: Klook prices + tour stops used on sapporo-winter-day-trips-to-book (17, 128), Furano Winery (32), Meitetsu / Ghibli shuttle (101), Takashimaya Osaka (102), Sapporo–Asahiyama timetable (114). Write "RE-CHECKED <date>" on each. Add lines for the Reel dates: Nagoya Castle closed 29 Dec–1 Jan, Peace Memorial Museum 30–31 Dec, Spa LaQua peak 26 Dec–3 Jan, Meiji Jingu 1–3 Jan.
 - REELS PRODUCER, inside the normal count: next two crowd-contrast Reels = Fukuoka food, then Osaka food (review proposal 3). At least one Go-here should be bookable when it is truly the better pick.
 - WAITING FOR LING: review proposal 2 (Hokkaido day-tour DMs link to our compare page instead of straight to Klook). Do not change it before he says yes.
+
+## THREE HOTELS PER CITY (main chat, 27 Dec 10:00, LIVE: Tokyo, Osaka, Kyoto)
+- Pages /discover/<tokyo|osaka|kyoto>/where-to-stay/ from brain/discover-worlds/hotels.json + stay.py; drawings iso.js + room.js / osaka.js / kyoto.js. Keywords TOKYOHOTEL, OSAKAHOTEL, KYOTOHOTEL. Main chat makes the next cities (Sapporo, Fukuoka).
+- End of every page: direct "Book <hotel name>" buttons (Ling), "Before you pay", next steps. The hotel strip in Tokyo / Osaka / Kyoto places opens these pages.
+- REELS RUN: after the two Tokyo hotel Reels, make one Osaka and one Kyoto Reel from brain/hotels/osaka-kyoto-hotels.md. At most one hotel Reel a day.

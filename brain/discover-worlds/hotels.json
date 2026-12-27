@@ -1,5 +1,5 @@
 {
- "_note": "Hotel comparison pages (Ling 26 Dec 23:03-23:20): worry first, how to choose, then three hotels that each fix a different worry. Rules: no room-type names, never say a hotel costs more, never write that we stayed. Photos from Expedia, so each hotel links ONLY to its own Expedia link. A page goes live only when every slug is active in affiliate/links.csv. 27 Dec 08:39 Ling: light background, easy to read, short paragraphs, pictures early, small animations. The page has its own light style (stay.py), not the city theme.",
+ "_note": "Hotel comparison pages (Ling 26 Dec 23:03-23:20): worry first, how to choose, then three hotels that each fix a different worry. Rules: no room-type names, never say a hotel costs more, never write that we stayed. Photos from Expedia, so each hotel links ONLY to its own Expedia link. A page goes live only when every slug is active in affiliate/links.csv. 27 Dec 08:39 Ling: light background, easy to read, short paragraphs, pictures early, small animations. The page has its own light style (stay.py), not the city theme. 27 Dec 08:55 Ling: direct book buttons with the hotel names at the end, plus something useful; same idea for Osaka, Kyoto and other big cities. Each city has its OWN worry and its own drawing (scene).",
  "tokyo": {
   "where-to-stay": {
    "title": "Will your suitcases open in a Tokyo hotel room?",
@@ -72,7 +72,9 @@
      "no": "you want small local restaurants right outside. This side of Shinjuku is office towers, and calm after work.",
      "why": "Best if you want the airport bus to stop at the door.",
      "b": "See rooms at Hilton Tokyo",
-     "lead": "You get off the airport bus, and you're there."
+     "lead": "You get off the airport bus, and you're there.",
+     "s": "Hilton",
+     "bk": "Book Hilton Tokyo"
     },
     {
      "id": "mimaru",
@@ -112,7 +114,9 @@
      "no": "you need two toilets. Most of these have one for everyone.",
      "why": "Best if four of you want two real bedrooms.",
      "b": "See rooms at MIMARU SUITES",
-     "lead": "The kids fall asleep. You close the door."
+     "lead": "The kids fall asleep. You close the door.",
+     "s": "MIMARU",
+     "bk": "Book MIMARU SUITES Tokyo Asakusa"
     },
     {
      "id": "koko",
@@ -152,7 +156,9 @@
      "no": "you like your bed made every day. The room is cleaned every third night.",
      "why": "Best if you want a quiet local street and your own kitchen.",
      "b": "See rooms at KOKO HOTEL",
-     "lead": "Wake up where people in Tokyo live."
+     "lead": "Wake up where people in Tokyo live.",
+     "s": "KOKO",
+     "bk": "Book KOKO HOTEL Residence Asakusa"
     }
    ],
    "tab_h": "The three side by side",
@@ -197,6 +203,544 @@
    "guide": [
     "/tokyo-where-to-stay-first-trip",
     "Not sure which area? Read our Tokyo guide"
+   ],
+   "scene": "room",
+   "h": 286,
+   "caps": [
+    "11 m²: one opens, the other stays shut",
+    "28 m²: both can stay open"
+   ],
+   "tabs": [
+    "11 m² room",
+    "28 m² room"
+   ],
+   "aria": "Two hotel rooms drawn at the same scale. In 11 square metres only one suitcase opens. In 28 square metres both do.",
+   "before": [
+    "Before you pay",
+    [
+     [
+      "Put in everyone, with the children's ages",
+      "The rooms and beds you see change with it."
+     ],
+     [
+      "Read the size and the beds once more",
+      "One hotel can have very different rooms."
+     ],
+     [
+      "Check the free cancellation date",
+      "Put it in your phone, in case your plans move."
+     ]
+    ]
+   ],
+   "strip": [
+    "Will your suitcases open in a Tokyo hotel room?",
+    "What to check, and three hotels we picked."
+   ],
+   "next": [
+    [
+     "/narita-or-haneda-limousine-bus-or-train-to-your-hotel",
+     "From Narita or Haneda to your hotel",
+     "Bus or train, and what each one costs"
+    ],
+    [
+     "/discover/tokyo/",
+     "What to do in Tokyo",
+     "Walk through the city from morning to night"
+    ]
+   ]
+  }
+ },
+ "osaka": {
+  "where-to-stay": {
+   "title": "Your Osaka hotel is near Namba. Which Namba?",
+   "desc": "Four stations in Osaka are called Namba and the airport train stops at only one. What to check before you book, and three Osaka hotels for three kinds of trip.",
+   "intro": [
+    "Four stations share that name. The train from Kansai Airport only stops at one of them, Nankai Namba.",
+    "They're joined by long underground passages. Book next to the wrong one, and your first walk in Osaka is with your suitcases."
+   ],
+   "scene": "osaka",
+   "h": 288,
+   "caps": [
+    "Wrong Namba: 7 more minutes on foot",
+    "Nankai Namba: the train stops here"
+   ],
+   "tabs": [
+    "Wrong Namba",
+    "Right Namba"
+   ],
+   "aria": "A drawing of Namba. In one version a traveller walks about seven minutes through the crowd with two suitcases. In the other the airport train stops under the hotel and a lift goes up to check-in.",
+   "ck_h": "Check four things before you book",
+   "ck_i": "They work for any hotel in Osaka.",
+   "checks": [
+    [
+     "map",
+     "Which Namba it means",
+     "Type \"Nankai Namba\" into your map app, not just \"Namba\". That's where the airport train stops."
+    ],
+    [
+     "size",
+     "The size",
+     "Two people with big suitcases? Look for about 25 m² (270 sq ft) or more."
+    ],
+    [
+     "door",
+     "A door, not just beds",
+     "\"Sleeps 4\" only counts beds. Check if there's a door between you and the kids."
+    ],
+    [
+     "moon",
+     "The street at night",
+     "The Dotonbori side stays loud late. A few streets away is enough."
+    ]
+   ],
+   "pick_h": "Which one sounds like you?",
+   "hotels": [
+    {
+     "id": "swissotel",
+     "who": "Straight from the airport train",
+     "n": "Swissôtel Nankai Osaka",
+     "ar": "Namba",
+     "slug": "expedia/swissotel-nankai-osaka",
+     "cr": "Swissôtel Nankai Osaka",
+     "ph": [
+      [
+       "swissotel-osaka-1",
+       "Breakfast with a view"
+      ],
+      [
+       "swissotel-osaka-2",
+       "The lobby lounge"
+      ],
+      [
+       "swissotel-osaka-3",
+       "The indoor pool"
+      ],
+      [
+       "swissotel-osaka-4",
+       "One of the larger rooms"
+      ]
+     ],
+     "lead": "The train stops. You take the lift.",
+     "tx": [
+      "The airport train ends at Nankai Namba, and this hotel is right above it. About 40 minutes after your train leaves the airport, you're upstairs.",
+      "Going home works the same way. No taxi, no underground maze, no dragging bags past the dinner crowd.",
+      "Dotonbori is about 10 minutes on foot, so you can go for takoyaki at ten at night and still be in bed by eleven."
+     ],
+     "fx": [
+      "Above Nankai Namba Station",
+      "From 26 m² (280 sq ft)",
+      "Indoor pool"
+     ],
+     "no": "you'll take JR trains to Kyoto every day. Around Osaka Station is easier for that.",
+     "why": "Best if you want the airport train under your hotel.",
+     "b": "See rooms at Swissôtel",
+     "s": "Swissôtel",
+     "bk": "Book Swissôtel Nankai Osaka"
+    },
+    {
+     "id": "fraser",
+     "who": "Four of you",
+     "n": "Fraser Residence Nankai Osaka",
+     "ar": "Namba",
+     "slug": "expedia/fraser-residence-nankai-osaka",
+     "cr": "Fraser Residence Nankai Osaka",
+     "ph": [
+      [
+       "fraser-osaka-1",
+       "A living room with a real sofa"
+      ],
+      [
+       "fraser-osaka-2",
+       "The lobby"
+      ],
+      [
+       "fraser-osaka-3",
+       "The lounge"
+      ],
+      [
+       "fraser-osaka-4",
+       "The building near Nankai Namba"
+      ]
+     ],
+     "lead": "Two bedrooms, two bathrooms, no queue.",
+     "tx": [
+      "Four people, one bathroom, everyone wants to leave at nine. You know how that goes.",
+      "The two-bedroom apartments here are 77 m² (about 830 sq ft), with a living room, a kitchen and two bathrooms. Parents get a big bed, the kids get their own room.",
+      "There's a washer-dryer inside, so a week of clothes fits in half the bags. And it's about 3 minutes from the airport train."
+     ],
+     "fx": [
+      "3 min to Nankai Namba",
+      "77 m² with two bedrooms",
+      "Kitchen and washer-dryer"
+     ],
+     "no": "all four of you need your own bed. It's one big bed and two single ones.",
+     "why": "Best if four of you want two bedrooms and two bathrooms.",
+     "b": "See rooms at Fraser Residence",
+     "s": "Fraser",
+     "bk": "Book Fraser Residence Nankai Osaka"
+    },
+    {
+     "id": "zentis",
+     "who": "Dinner outside, without the crowd",
+     "n": "Zentis Osaka",
+     "ar": "Kitashinchi, near Osaka Station",
+     "slug": "expedia/zentis-osaka",
+     "cr": "Zentis Osaka",
+     "ph": [
+      [
+       "zentis-osaka-1",
+       "A room with two beds"
+      ],
+      [
+       "zentis-osaka-2",
+       "A sofa by the window"
+      ],
+      [
+       "zentis-osaka-3",
+       "The stairs in the lobby"
+      ],
+      [
+       "zentis-osaka-4",
+       "A bathroom with a tub"
+      ]
+     ],
+     "lead": "Turn right for dinner, left for the river.",
+     "tx": [
+      "Dotonbori is fun for an evening. It's less fun when it starts at your front door.",
+      "This one is up north, between Osaka Station and the river. Small restaurants fill the streets next door, and it's where people who work in Osaka go to eat.",
+      "Rooms are about 25 m² (270 sq ft) and up. Downstairs there's free coffee and tea for guests, and a laundry room for the middle of your trip."
+     ],
+     "fx": [
+      "4 min to Kitashinchi Station",
+      "9 min to Osaka Station",
+      "Free coffee and tea downstairs"
+     ],
+     "no": "you want the airport train close by. That one leaves from Namba, in the south.",
+     "why": "Best if you like good food nearby and fewer tourists.",
+     "b": "See rooms at Zentis Osaka",
+     "s": "Zentis",
+     "bk": "Book Zentis Osaka"
+    }
+   ],
+   "tab_h": "The three side by side",
+   "tab": [
+    [
+     "Space",
+     "From 26 m²",
+     "77 m² for four",
+     "From 25 m²"
+    ],
+    [
+     "Bedroom with a door",
+     "No, one room",
+     "Yes, two bedrooms",
+     "No, one room"
+    ],
+    [
+     "Kitchen and washer",
+     "No",
+     "Both",
+     "Laundry room"
+    ],
+    [
+     "Nearest station",
+     "Right below",
+     "3 min",
+     "4 min"
+    ],
+    [
+     "From the airport",
+     "Direct train, then a lift",
+     "Direct train, then 3 min",
+     "One change, then a walk"
+    ],
+    [
+     "Outside at night",
+     "Busy, lots to eat",
+     "Busy, lots to eat",
+     "Small restaurants, the river"
+    ]
+   ],
+   "guide": [
+    "/osaka-hotels-by-budget",
+    "Looking for something else? See more Osaka hotels"
+   ],
+   "before": [
+    "Before you pay",
+    [
+     [
+      "Put in everyone, with the children's ages",
+      "The rooms and beds you see change with it."
+     ],
+     [
+      "Read the size and the beds once more",
+      "One hotel can have very different rooms."
+     ],
+     [
+      "Check the free cancellation date",
+      "Put it in your phone, in case your plans move."
+     ]
+    ]
+   ],
+   "strip": [
+    "Your Osaka hotel is near Namba. Which Namba?",
+    "Four stations share the name. What to check, and three hotels we picked."
+   ],
+   "next": [
+    [
+     "/kansai-airport-to-osaka",
+     "From Kansai Airport to Osaka",
+     "Which train goes to your hotel"
+    ],
+    [
+     "/discover/osaka/",
+     "What to do in Osaka",
+     "Walk through the city from morning to night"
+    ]
+   ]
+  }
+ },
+ "kyoto": {
+  "where-to-stay": {
+   "title": "Can you take two suitcases on a Kyoto bus?",
+   "desc": "Kyoto asks travellers not to bring big bags on city buses. What to check before you book, and three Kyoto hotels you can reach without a bus.",
+   "intro": [
+    "The city asks you not to. And if the driver thinks your bags are too big, you may not get on.",
+    "So look for a hotel you can reach without a bus. It makes the first hour in Kyoto much nicer."
+   ],
+   "scene": "kyoto",
+   "h": 278,
+   "caps": [
+    "By bus: big bags may not get on",
+    "Near the station: just walk to the door"
+   ],
+   "tabs": [
+    "By bus",
+    "On foot"
+   ],
+   "aria": "A drawing of Kyoto Station. In one version a full city bus leaves without a traveller who has two big suitcases. In the other the traveller walks from the station to the hotel door.",
+   "ck_h": "Check four things before you book",
+   "ck_i": "They work for any hotel in Kyoto.",
+   "checks": [
+    [
+     "bus",
+     "A way in without a bus",
+     "On foot from Kyoto Station, by subway, or a short taxi. The city itself suggests taxis and trains for big bags."
+    ],
+    [
+     "map",
+     "A stop on the Karasuma Line",
+     "This subway runs straight up from Kyoto Station, so you don't change trains."
+    ],
+    [
+     "size",
+     "The size",
+     "Two people with big suitcases? Look for about 25 m² (270 sq ft) or more."
+    ],
+    [
+     "door",
+     "A door, not just beds",
+     "\"Sleeps 4\" only counts beds. Check if there's a door between you and the kids."
+    ]
+   ],
+   "pick_h": "Which one sounds like you?",
+   "hotels": [
+    {
+     "id": "granvia",
+     "who": "No bus, no taxi, no walk",
+     "n": "Hotel Granvia Kyoto",
+     "ar": "Kyoto Station",
+     "slug": "expedia/hotel-granvia-kyoto",
+     "cr": "Hotel Granvia Kyoto",
+     "ph": [
+      [
+       "granvia-kyoto-1",
+       "A room with Kyoto Tower outside"
+      ],
+      [
+       "granvia-kyoto-2",
+       "The hotel is part of the station"
+      ],
+      [
+       "granvia-kyoto-3",
+       "The indoor pool"
+      ],
+      [
+       "granvia-kyoto-4",
+       "Looking out over Kyoto"
+      ]
+     ],
+     "lead": "You're in the station. So is your hotel.",
+     "tx": [
+      "Come out of the central gate, take the escalator, and you're at the front desk. Rain or snow, you never step outside with your bags.",
+      "It also makes day trips easy. Nara, Osaka and Uji all leave from downstairs, and so does the airport train.",
+      "Rooms start at about 26 m² (280 sq ft), and some look straight at Kyoto Tower."
+     ],
+     "fx": [
+      "Inside Kyoto Station",
+      "Airport train downstairs",
+      "Indoor pool"
+     ],
+     "no": "you want old wooden houses outside your window. Around the station it's shops and offices.",
+     "why": "Best if you want to skip buses completely.",
+     "b": "See rooms at Hotel Granvia",
+     "s": "Granvia",
+     "bk": "Book Hotel Granvia Kyoto"
+    },
+    {
+     "id": "mimaru",
+     "who": "Four of you",
+     "n": "MIMARU SUITES Kyoto Central",
+     "ar": "Karasuma Oike",
+     "slug": "expedia/mimaru-suites-kyoto-central",
+     "cr": "MIMARU SUITES Kyoto Central",
+     "ph": [
+      [
+       "mimaru-kyoto-1",
+       "The table, sofa and kitchen"
+      ],
+      [
+       "mimaru-kyoto-2",
+       "One of the bedrooms"
+      ],
+      [
+       "mimaru-kyoto-3",
+       "A corner with tatami mats"
+      ],
+      [
+       "mimaru-kyoto-4",
+       "Another living space"
+      ]
+     ],
+     "lead": "Two bedrooms. Two toilets. Nobody waits.",
+     "tx": [
+      "Kyoto days start early, because the temples are best before the crowds. That's hard with four people and one bathroom.",
+      "Every apartment here has two bedrooms, two bathrooms and two toilets in 85 m² (about 915 sq ft). There are four single beds, so nobody shares.",
+      "You can cook, wash clothes, and put the kids to bed behind a closed door. The subway from Kyoto Station is direct."
+     ],
+     "fx": [
+      "3 min to Karasuma Oike Station",
+      "85 m² (915 sq ft)",
+      "Kitchen and washer-dryer"
+     ],
+     "no": "you want a pool and restaurants downstairs. This is more like your own flat.",
+     "why": "Best if four of you want space and two bathrooms.",
+     "b": "See rooms at MIMARU SUITES",
+     "s": "MIMARU",
+     "bk": "Book MIMARU SUITES Kyoto Central"
+    },
+    {
+     "id": "kanra",
+     "who": "You want it to feel like Kyoto",
+     "n": "Hotel Kanra Kyoto",
+     "ar": "Gojo, one stop from Kyoto Station",
+     "slug": "expedia/hotel-kanra-kyoto",
+     "cr": "Hotel Kanra Kyoto",
+     "ph": [
+      [
+       "kanra-kyoto-1",
+       "Tatami mats and a low table"
+      ],
+      [
+       "kanra-kyoto-2",
+       "The wooden bath"
+      ],
+      [
+       "kanra-kyoto-3",
+       "Tea at the table"
+      ],
+      [
+       "kanra-kyoto-4",
+       "A room with two beds"
+      ]
+     ],
+     "lead": "Shoes off, tatami mats, a wooden bath.",
+     "tx": [
+      "Many people want one night that feels like old Japan, but not a strict dinner time or a futon on the floor.",
+      "Here every room has tatami mats and a bath made of cypress wood. You still sleep in a real bed, and you still come and go as you like.",
+      "It's one subway stop from Kyoto Station, or about 12 minutes on foot. After a day of temples, fill the bath and don't go anywhere."
+     ],
+     "fx": [
+      "2 min to Gojo Station",
+      "Tatami in every room",
+      "Cypress wood bath"
+     ],
+     "no": "you have two very big suitcases. One guest found it hard to open both next to the tatami.",
+     "why": "Best if you want tatami and a wooden bath, with a real bed.",
+     "b": "See rooms at Hotel Kanra",
+     "s": "Kanra",
+     "bk": "Book Hotel Kanra Kyoto"
+    }
+   ],
+   "tab_h": "The three side by side",
+   "tab": [
+    [
+     "Space",
+     "From 26 m²",
+     "85 m² for four",
+     "From about 30 m²"
+    ],
+    [
+     "Bedroom with a door",
+     "No, one room",
+     "Yes, two bedrooms",
+     "No, one room"
+    ],
+    [
+     "Bath",
+     "In your room",
+     "Two bathrooms",
+     "Cypress wood bath"
+    ],
+    [
+     "From Kyoto Station",
+     "You're there",
+     "Direct subway, then 3 min",
+     "One stop, then 2 min"
+    ],
+    [
+     "Outside at night",
+     "Station shops and food",
+     "Quiet city streets",
+     "A temple, a wide avenue"
+    ]
+   ],
+   "guide": [
+    "/kyoto-where-to-stay-first-trip",
+    "Not sure which area? Read our Kyoto guide"
+   ],
+   "before": [
+    "Before you pay",
+    [
+     [
+      "Put in everyone, with the children's ages",
+      "The rooms and beds you see change with it."
+     ],
+     [
+      "Read the size and the beds once more",
+      "One hotel can have very different rooms."
+     ],
+     [
+      "Check the free cancellation date",
+      "Put it in your phone, in case your plans move."
+     ]
+    ]
+   ],
+   "strip": [
+    "Can you take two suitcases on a Kyoto bus?",
+    "What to check before you book, and three hotels you can reach without one."
+   ],
+   "next": [
+    [
+     "/kansai-airport-to-kyoto",
+     "From Kansai Airport to Kyoto",
+     "The direct train and the other ways"
+    ],
+    [
+     "/discover/kyoto/",
+     "What to do in Kyoto",
+     "Walk through the city from morning to night"
+    ]
    ]
   }
  }

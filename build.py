@@ -2057,6 +2057,12 @@ _hl3=["If none of the three is free on your dates, you can compare other Tokyo h
 _kw["TOKYOHOTEL"]={"url":"https://japanbystation.com/discover/tokyo/where-to-stay/","disc":"https://japanbystation.com/discover/tokyo/where-to-stay/","title":"Three Tokyo hotels where your suitcases fit","region":"tokyo",
  "teaser":{"lines":["We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."]},
  "book":{"text":_hl3[0],"lines":_hl3,"url":"https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip","partner":"hotel"}}
+# Ling 27 Dec 08:55: the same three-hotel pages for Osaka and Kyoto
+for _hk,_hc,_hg,_ht in (("OSAKAHOTEL","osaka","osaka-hotels-by-budget",["We picked three: one right above the airport train, one for a family of four, and one for good dinners without the Dotonbori crowd.","First how to tell which Namba your hotel means, then three hotels, each for a different kind of trip."]),
+                        ("KYOTOHOTEL","kyoto","kyoto-where-to-stay-first-trip",["We picked three you can reach without a bus: one inside the station, one for a family of four, and one with tatami and a wooden bath.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."])):
+    _hn2=_hc.capitalize(); _hl4=[f"If none of the three is free on your dates, you can compare other {_hn2} hotels in one search, with the map open. It's on Expedia here if it helps:"]
+    _hu=f"https://japanbystation.com/discover/{_hc}/where-to-stay/"
+    _kw[_hk]={"url":_hu,"disc":_hu,"title":f"Three {_hn2} hotels for three kinds of trip","region":_hc,"teaser":{"lines":_ht},"book":{"text":_hl4[0],"lines":_hl4,"url":"https://japanbystation.com/go/expedia/"+_hg,"partner":"hotel"}}
 for _a in ("SHOP","CHEAPER","LUXURY","SHOPPINGGUIDE","THINGSCHEAPER"): _kw.setdefault(_a,_kw["SHOPPING"])
 # Ling 21 Dec 23:28: kinetic "we did the homework" shopping-guide Reels for everyone incl. Asia: DM goes to the hub (US + Asia Edition, both free lists, no email)
 _kw["SHOPALL"]={"url":"https://japanbystation.com/shopping-guide/","title":"Japan Shopping Guides",
