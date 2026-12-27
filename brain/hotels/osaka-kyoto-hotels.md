@@ -6,7 +6,7 @@ Every city gets its OWN worry and its own drawing; never repeat the suitcase-in-
 - Facts read 27 Dec: swissotel / osaka-info.jp / hotels.com (26 m2), Fraser official + nipponstays (77 m2), osaka-info.jp (Zentis walks, laundry, free coffee), Rakuten + Agoda (Granvia), uds-hotels.com (Kanra).
 
 ## REELS (one each; own drawn animation from the page's scene idea + city footage; no hotel photos; 30-40 s; ending "Comment DM")
-OSAKA, slug osaka-hotel-near-namba-which-namba. On-screen title: "Your Osaka hotel is near Namba. Which Namba?"
+OSAKA, slug osaka-hotel-near-namba-which-namba. On-screen title: 'Some Osaka hotels say "near Namba". BUT which Namba?' (3 lines; BUT in capitals, Ling 27 Dec 11:11)
 (opening rule 27 Dec: same topic, other words, clear without the title)
 "Osaka has four stations called Namba. The airport train only stops at one, Nankai Namba. The others are a walk away, underground, with your suitcases. So before you book, type Nankai Namba into your map, not just Namba, and check the walk to the hotel. Swissotel Nankai is right above that station, so you get off the train and take the lift. Travelling as four, or want good food without the Dotonbori crowd? We picked one for each. Comment DM and we'll send you all three."
 KYOTO, slug kyoto-hotel-suitcases-on-the-bus. On-screen title: "Can you take suitcases on a Kyoto bus?"

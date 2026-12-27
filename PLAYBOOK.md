@@ -254,7 +254,7 @@ For EVERY new guide, also write TWO Facebook posts as `site/fbposts/<id>.json` â
       "Don't touch the door of a Japanese taxi" -> "Japanese taxi doors open and close by themselves."
       "Never stand your chopsticks in the rice" -> "Chopsticks standing in rice mean a funeral."
       "Don't pay when you board a bus in Japan" -> "On many Japanese buses, you pay last."
-      "Your Osaka hotel is near Namba. Which Namba?" -> "Osaka has four stations called Namba."
+      'Some Osaka hotels say "near Namba". BUT which Namba?' (3 lines; BUT in capitals, Ling 27 Dec 11:11) -> "Osaka has four stations called Namba."
       "Can you take suitcases on a Kyoto bus?" -> "Kyoto buses can refuse big suitcases."
     - Point 1 goes on from there and does not say the opening again. Point 1 still starts by ~3 s. No filler ("Here's why", "Let me explain").
     - Grader Q19 checks two things: the voice names the topic of the title, and it brings at least two new words of content.

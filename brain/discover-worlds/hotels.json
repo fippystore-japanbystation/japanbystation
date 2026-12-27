@@ -252,7 +252,7 @@
  },
  "osaka": {
   "where-to-stay": {
-   "title": "Your Osaka hotel is near Namba. Which Namba?",
+   "title": "Some Osaka hotels say \"near Namba\". BUT which Namba?",
    "desc": "Four stations in Osaka are called Namba and the airport train stops at only one. What to check before you book, and three Osaka hotels for three kinds of trip.",
    "intro": [
     "Four stations share that name. The train from Kansai Airport only stops at one of them, Nankai Namba.",
@@ -483,7 +483,7 @@
     ]
    ],
    "strip": [
-    "Your Osaka hotel is near Namba. Which Namba?",
+    "Some Osaka hotels say \"near Namba\". BUT which Namba?",
     "Four stations share the name. What to check, and three hotels we picked."
    ],
    "next": [
