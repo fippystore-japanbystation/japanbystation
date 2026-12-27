@@ -37,12 +37,12 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 26 Dec 18:00 | 3D character (not counted) | AI conscious? | 243 | 202 | 94 | 11 s | | 1 / 0 / 0 |
 | 27 Dec 10:00 | paper cut-out | chip tracker law | | | | | | |
 | 27 Dec 14:15 | paper cut-out | AI experts quit | | | | | | |
-| 27 Dec 18:00 | paper cut-out | US shares -12% and back | | | | | | |
+| 27 Dec 18:00 | paper cut-out | Cybercab without steering wheel | | | | | | |
 | 27 Dec 20:30 | cinematic 2D animation | OpenAI data centre paused | | | | | | |
-| 28 Dec 10:00 | paper cut-out | | | | | | | |
-| 28 Dec 14:15 | paper cut-out | | | | | | | |
-| 28 Dec 18:00 | cinematic 2D animation | | | | | | | |
-| 28 Dec 20:30 | paper cut-out | | | | | | | |
+| 28 Dec 10:00 | paper cut-out | countries slowly disappearing (sad) | | | | | | |
+| 28 Dec 14:15 | paper cut-out | artificial sun 5.5 h (wonder) | | | | | | |
+| 28 Dec 18:00 | cinematic 2D animation | record El Nino, drought (worry) | | | | | | |
+| 28 Dec 20:30 | paper cut-out | 50,000 humanoid robots (surprise + a little fear) | | | | | | |
 | 29 Dec 10:00 | cinematic 2D animation | | | | | | | |
 | 29 Dec 14:15 | paper cut-out | | | | | | | |
 | 29 Dec 18:00 | paper cut-out | | | | | | | |
@@ -75,3 +75,9 @@ Status 27 Dec 08:20: 28 Dec 08:30 (Taiwan drones) is in queue.json since 07:49, 
 Status 27 Dec ~08:55: CONFIRMED by Ling's screenshot of wzwp-status: 28 Dec 08:30 drones scheduled (post 122101706025597536, 5 tries; 16-drone-b found it 'already on Facebook', no double). 27 Dec 16:00 = 17-cars scheduled, surplus moved to 20 Jan; 19:30 AI material and 21:30 submarine scheduled.
 
 RESULTS read 27 Dec 09:35 (content library; columns views / viewers): TEXTS: 25 Dec 20:26 US-China chip bill 68/4; 26 Dec 09:00 Meta 53/3 [AI]; 12:30 oil 34/2; 16:00 Musk 30/3 [AI]; 19:30 Korea customs hack 30/3; 21:30 AI rental photos 12/3 [AI]; 27 Dec 08:30 Japan troops 0/0 after 1 h. REELS: 213/192 and 243/202. So texts reach only 2-4 people (nearly nobody new); Reels reach about 200 strangers each. AI Reel held viewers twice as long (11 s vs 5 s). Followers: 2.
+
+
+REELS 28 DEC (made 27 Dec 13:42-14:53; letters j k n m; emotion of each in the table; no A/B endings). Queue ids 2026-12-28-1000-countries, -1415-sun, -1800-elnino, -2030-robots; computer was off, so NOT confirmed in Facebook yet.
+Sources: countries: Musk's X post 24 Dec (Agora, NewsBreak, jin115, Dot Dot News), Lancet/IHME 20 Mar 2024 (198 of 204), MEXT closed public schools 2004-2023 = 8,850 (isvd), housing survey 2023 = 9.0 m empty, 13.8% (calminvest), Korea +13.9% (AJP, Xinhua, WaPo). 4,200 / 1,900 a day = own division by 304 days. Sun: Yahoo/LiveScience 17 Dec, mlq.ai, rocketpunch, casrai, note.com (not independently verified, temperature not disclosed; 10 m degrees belongs to the 8 Dec run; BEST end 2027), Wikipedia SPARC (2027). El Nino: WMO 3 + 22 Dec, Down To Earth (3.7 C in January), Inquisitr (NOAA says not a record), Asia Daily 12 Dec (Philippines 75 days of rice), Paral Aug (Indonesia salt seeding). Robots: FT 24 Dec via cryptobriefing, que.com, archynewsy; Insurance Journal 31 Aug (20% of a human).
+FACES 28 Dec (rest 3 days): gran, oldt, worker, doc, blue, bald, apron, sit; robots rb1-rb5, botw, pepper. Neighbour in robots only.
+Themes: 10:00 [industry/world], 14:15 [invention], 18:00 [world/food], 20:30 [AI].

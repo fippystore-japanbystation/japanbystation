@@ -1,10 +1,10 @@
 # Topics Ling picked or suggested (status: planned date / open / done)
 | Topic | Form | Status |
 |---|---|---|
-| Artificial sun 5.5 h | Reel | planned 28 Dec |
-| China's 50,000+ humanoid robots | Reel | planned 28 Dec |
+| Artificial sun 5.5 h | Reel | MADE, queued 28 Dec 14:15 |
+| China's 50,000+ humanoid robots | Reel | MADE, queued 28 Dec 20:30 |
 | US-China Moon race | Reel | planned 30 Dec 20:30 |
-| Drought / record El Nino, how countries prepare | Reel (cinematic) | planned 28 Dec 18:00 |
+| Drought / record El Nino, how countries prepare | Reel (cinematic) | MADE, queued 28 Dec 18:00 |
 | Planet sending radio signals (Beta Pictoris b) | Reel (cinematic) | planned 29 Dec 10:00 |
 | Mind-controlled games | Reel | planned 29 Dec |
 | Malls become places to eat (Ling's own idea; told as an INDUSTRY story: department stores leave, rents, landlords, not as a lifestyle story) | Reel | planned 29 Dec 20:30 |
@@ -13,7 +13,7 @@
 | China cars / trade surplus | text | 27 Dec 16:00 |
 | Cell from non-living parts; forever chemicals; mirror life; 13 quantum computers and bitcoin key | text | open |
 | Robots building robots; what stays after an AI bubble; 6 of 10 new factory robots in China | open | open |
-| COUNTRIES SLOWLY DISAPPEARING (Ling 27 Dec 10:51; replaces the 'fewer children' angle): Musk 24 Dec 2026, Japan, the research, Korea as an exception thanks to policy | Reel | planned 28 Dec 10:00 (Musk's post is fresh) |
+| COUNTRIES SLOWLY DISAPPEARING (Ling 27 Dec 10:51; replaces the 'fewer children' angle): Musk 24 Dec 2026, Japan, the research, Korea as an exception thanks to policy | Reel | MADE, queued 28 Dec 10:00 (Musk's post is fresh) |
 | China: 'involution' price war; property; solar factories keep expanding; chip exports value vs number; factories to India / Vietnam | open | open |
 | Taiwan outruns Korea; US voters and data centres; AI hot but few jobs; AI data-centre debt from the opposite side | open | open |
 | Food prices after El Nino (rice, palm oil) | text | open |
