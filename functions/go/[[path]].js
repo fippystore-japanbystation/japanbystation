@@ -376,7 +376,11 @@ const MAP = {
 "expedia/hotel-collective-naha": "https://expedia.com/affiliate/rSJvJDj",
 "expedia/kafuu-resort-fuchaku-condo-hotel": "https://expedia.com/affiliate/1dYlVwi",
 "expedia/hilton-okinawa-chatan-resort": "https://expedia.com/affiliate/gmwW59i",
-"expedia/hotels-anywhere": "https://expedia.com/affiliate/eobDrpf"
+"expedia/hotels-anywhere": "https://expedia.com/affiliate/eobDrpf",
+"klook/osaka-winter-evenings-to-book": "https://klook.tpx.lu/MO1IcfRw",
+"klook/osaka-winter-evenings-to-book-2": "https://klook.tpx.lu/Sz9EZgUw",
+"klook/osaka-winter-evenings-to-book-3": "https://klook.tpx.lu/XQZMNB9c",
+"klook/osaka-winter-evenings-to-book-4": "https://klook.tpx.lu/wt64QsrT"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

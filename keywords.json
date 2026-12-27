@@ -13116,6 +13116,43 @@
   },
   "region": "tokyo"
  },
+ "OSAKANIGHT": {
+  "url": "https://japanbystation.com/osaka-winter-evenings-to-book",
+  "title": "Osaka Winter Evenings to Book: Umeda Sky at Sunset, a Kotatsu 300 m Up at Harukas, a Dotonbori River Cruise and Kaiyukan After Dark",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: The sun sets in Osaka at about 16:55 around New Year, which leaves long winter evenings. Four worth booking: Umeda Sky's open-air roof at sunset, a kotatsu with oden 300 m up at Harukas, a boat under Dotonbori's neon, and Kaiyukan's night lighting.",
+    "A little of what's inside: The sun sets in Osaka at about 16:55 around New Year, which leaves long winter evenings. Four worth booking: Umeda Sky's open-air roof at sunset, a kotatsu with oden 300 m up at Harukas, a boat under Dotonbori's neon, and Kaiyukan's night lighting.",
+    "What you'll find in there: The sun sets in Osaka at about 16:55 around New Year, which leaves long winter evenings. Four worth booking: Umeda Sky's open-air roof at sunset, a kotatsu with oden 300 m up at Harukas, a boat under Dotonbori's neon, and Kaiyukan's night lighting."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Osaka evenings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Osaka evenings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/osaka-winter-evenings-to-book",
+   "opts": [
+    [
+     "Umeda Sky, for the sunset on the open roof",
+     "https://japanbystation.com/go/klook/osaka-winter-evenings-to-book"
+    ],
+    [
+     "Harukas 300, the highest deck",
+     "https://japanbystation.com/go/klook/osaka-winter-evenings-to-book-2"
+    ],
+    [
+     "A Dotonbori river cruise",
+     "https://japanbystation.com/go/klook/osaka-winter-evenings-to-book-3"
+    ],
+    [
+     "Kaiyukan, for the night lighting",
+     "https://japanbystation.com/go/klook/osaka-winter-evenings-to-book-4"
+    ]
+   ]
+  },
+  "region": "osaka"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
