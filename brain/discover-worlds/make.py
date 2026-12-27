@@ -40,6 +40,14 @@ LB={'osaka-amazing-pass':'See the Amazing Pass','osaka-local-markets':'See food 
 'fushimi-inari-and-sake-district-which':None,'tokyo-ic-card-or-subway-pass':'See the subway pass','kyushu-rail-pass':'See the Kyushu rail pass'}
 LB.update(json.load(open(R+'labels.json')) if os.path.exists(R+'labels.json') else {})
 esc=html.escape
+NOBOX_G={'how-many-days-in-kyoto-winter','tokyo-with-kids-winter-indoor-days','sapporo-station-which-exit','mount-takao-cable-car-split-the-group','namba-station-which-namba','himeji-castle-and-garden-back-in-osaka-by-six','sapporo-winter-evenings-to-book','hokkaido-winter-festivals-2027'}  # only for places marked '-' in place_books.json
+NOBOX_I={'yukitoro'}  # the guide's day tours go elsewhere
+OPT={'susukino-food-night':2,'showa-shinzan':2}  # which of the guide's options is this place's own
+KEEPBR={'imperial-new-year','hari-kuyo','red-brick-office','kobe-earthquake-museum'}
+def short(n,i): return n if i in KEEPBR else _re.sub(r' \([^)]*\)$','',n)  # page heading: the name, without the description in brackets (it wrapped to 3-4 lines on a phone)
+def _pk(u): return _re.sub(r'^\d+px-','',urllib.parse.unquote(u.split('?')[0].split('/')[-1]))  # one photo, whatever size or host it is served from
+def repeats(t,rest):  # is this paragraph only the text above it again?
+    w=lambda x:set(_re.findall(r'[a-z0-9¥]{4,}',x.lower()));a=w(t);return bool(a) and len(a&w(rest))/len(a)>=.75
 def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     _ot=p.get('ot') or {}
@@ -47,9 +55,13 @@ def place(i,t,city):
     if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
+    if p.get('bk')=='-' and p.get('g') in NOBOX_G or i in NOBOX_I: bk=None  # audit 27 Dec: the guide's line sells another product (Sumida Aquarium on Sanrio Puroland, an airport van on the Clock Tower)
     if bk:
         if bk['t']=="If you'd rather have the transport sorted": bk=dict(bk,t="If you'd rather have the transport sorted, there are drift ice tours from Sapporo.")
-        u=bk['opts'][0][1];o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or ('See the rooms on Expedia' if '/expedia/' in u else 'See details on Klook')];USED[u.split('/')[-1]].append((i,bk['t']))
+        _o=bk['opts'][OPT.get(i,0)];u=_o[1]
+        if '/klook/' in u and bk['t'].endswith((' is',' are')): bk=dict(bk,t=bk['t']+' on Klook.')  # the sentence was cut where the guide had its link
+        elif '/klook/' in u and not bk['t'].rstrip().endswith(('.','!','?',')')): bk=dict(bk,t=bk['t'].rstrip()+': '+_o[0]+', on Klook.')
+        o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or ('See the rooms on Expedia' if '/expedia/' in u else 'See details on Klook')];USED[u.split('/')[-1]].append((i,bk['t']))
     return o
 PH=json.load(open(R+'photos.json'))  # places without a photo in data.json: [file in art/, author + licence]
 USED=collections.defaultdict(list)
@@ -146,12 +158,24 @@ def strip(kind,i,c):
 def block(i,c,q,sheet,mid=True):
     p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];tx=tx if i in XKEEP else [y_ for y_ in map(nox,tx) if y_.strip()];ph=list(q.get('ph') or s.get('ph') or [])
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
-    if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if x['u'] not in (p['im'],)][:2-len(ph)]
-    main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else p['n']);H=D[i].get('hl') or [];H=H if i in XKEEP else [y_ for y_ in H if 'Christmas' not in y_]
+    if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if _pk(x['u']) not in {_pk(y[0]) for y in ph}|{_pk(p['im'] or '')}][:2-len(ph)]
+    main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else (p['n'] if i in W.get(c,{}) else short(p['n'],i)));H=D[i].get('hl') or [];H=H if i in XKEEP else [y_ for y_ in H if 'Christmas' not in y_]
     bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
-    if not bl and p['tx'] and p['tx'] not in tx: more=f'<p>{esc(p["tx"])}</p>'
+    if not bl and p['tx'] and p['tx'] not in tx and not repeats(p['tx'],' '.join(tx)+' '+' '.join(H)): more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
+    if more and ph:  # audit 27 Dec: the details showed the top photo a second time (122 places); the credit moves up when the top one only said "credited in our guide"
+        _u2=[_pk(x[0]) for x in ph[:2]]
+        def _df(m):
+            nonlocal main
+            ks=[_pk(u) for u in _re.findall(r'<img[^>]+src="([^"]+)"',m.group(0))]
+            if not ks or any(k not in _u2 for k in ks): return m.group(0)
+            cap=_re.search(r'<figcaption>(.*?)</figcaption>',m.group(0),flags=_re.S);cr=html.unescape(_re.sub('<[^>]+>','',cap.group(1))).strip() if cap else '';cr=cr[cr.find('Photo:'):] if 'Photo:' in cr else ''
+            which=_u2.index(ks[0]);vague='credited in our guide' in ph[which][2]
+            if vague and (which or not cr): return m.group(0)
+            if vague: main=_re.sub(r'<figcaption>.*?</figcaption>',lambda _:'<figcaption>'+esc(cr)+'</figcaption>',main,count=1,flags=_re.S)
+            ST['same photo taken out of the details']+=1;return ''
+        more=_re.sub(r'<figure\b.*?</figure>',_df,more,flags=_re.S)
     A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
     nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and hotel(i,c)
@@ -227,6 +251,8 @@ door('kyoto',DR['kyoto'][:4],'night','#0c1130','#3a3560','kyoto-door-n');door('o
 T=open(R+'doors.html').read()
 for c in ORD: T=T.replace('{{%s}}'%c,str(cnt[c])).replace('{{%s.line}}'%c,CITY[c]['line'])
 open(O+'index.html','w').write((head('Discover Japan: walk into Osaka, Kyoto, Tokyo, Hokkaido, Fukuoka or Okinawa','Pick a city, walk through it from morning to night, keep what you like and get your own day plan. Every place checked one by one.','','home',ROUTE)+fonts(FONT.values())+T).replace('</body>',CLA+'</body>').replace('{{v}}',ver(O+'w.css')))
+if not W['nagoya'] and os.path.isdir(O+'nagoya'):  # audit 27 Dec: /discover/nagoya/ was a 404 (pages only, no walk drawn yet): it opens the Nagoya list
+    open(O+'nagoya/index.html','w').write('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Nagoya · Discover Japan</title><meta http-equiv="refresh" content="0; url=/discover/all/#/r/nagoya"><script>location.replace("/discover/all/#/r/nagoya")</script></head><body><p><a href="/discover/all/#/r/nagoya">Things to do in Nagoya</a></p></body></html>')
 print('\nbooking links by label:');[print(' ',LB.get(k) or 'DEFAULT',k,'|',v[0][1][:120],'|',','.join(i for i,_ in v)) for k,v in USED.items()]
 
 print('\nin Discover but not in the walk yet:')
