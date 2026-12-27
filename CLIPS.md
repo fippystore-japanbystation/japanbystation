@@ -1415,3 +1415,13 @@ Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · M
 - View of Abeno Harukas Building at night.jpg · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:View_of_Abeno_Harukas_Building_at_night.jpg · Harukas section (new)
 - Kani Doraku Dotombori honten on 21st October 2020.jpg · Tokumeigakarinoaoshima · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kani_Doraku_Dotombori_honten_on_21st_October_2020.jpg · this shop (new)
 - reused (already logged): Osaka Umeda Sky Building Aussichtsplattform 1 (Zairon, CC BY-SA 4.0); 20100715 Osaka Umeda Sky Building escalator 1855 (Jakub Hałun, CC BY-SA 4.0); Abeno Harukas SKY GARDEN 300 (Project Kei, CC BY-SA 4.0; also fb-osakanight-1 image); Kushikatsu Daruma (49252548502) (Dick Thomas Johnson, CC BY 2.0); Dotonbori river cruise.JPG (Tokumeigakarinoaoshima, CC0); Kaiyukan Manta and Whale shark (SR EXR, CC0); Night-time view from Tempozan Ferris Wheel to Osaka (Rwendland, CC BY-SA 4.0)
+
+## shin-osaka-vs-osaka-station UPDATE (27 Dec 2026 17:41 run) — Wikimedia Commons, 1280px thumbs, all load-checked in the built-in browser 27 Dec 2026
+- JR Shin-Ōsaka Station Shinkansen Central Gate.jpg · Mister0124 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JR_Shin-%C5%8Csaka_Station_Shinkansen_Central_Gate.jpg · hero + fb-shinosaka-1
+- Platform of Shin-Osaka Station (Tokaido-Sanyo Shinkansen).JPG · そらみみ (Soramimi) · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Platform_of_Shin-Osaka_Station_(Tokaido-Sanyo_Shinkansen).JPG
+- Shin-Osaka-Station-Midosuji-Line-centralgate.jpg · Kansai-good · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Shin-Osaka-Station-Midosuji-Line-centralgate.jpg
+- JP Osaka JR Osaka Station Umekita Area Underground gate platform June 2026 N13P 01.jpg · TKdows 2026 · CC0 · https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E5%A4%A7%E9%98%AA_Osaka_n_JR_Osaka_Station_Umekita_Area_Underground_gate_platform_June_2026_N13P_01.jpg
+- Osaka Station City 2024-06.jpg · Mr.ちゅらさん · CC0 · https://commons.wikimedia.org/wiki/File:Osaka_Station_City_2024-06.jpg
+- Okonomiyaki cooking on teppan Osaka.jpg · Lianguanlun · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg (reused)
+- Bukkake udon by Heroic Beer.jpg · Heroic Beer (Flickr) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Bukkake_udon_by_Heroic_Beer.jpg (reused)
+- JRW 281 Haruka at Shin-Osaka Station 2012-12-03.jpg · kazokuda · CC0 · https://commons.wikimedia.org/wiki/File:JRW_281_Haruka_at_Shin-Osaka_Station_2012-12-03.jpg
