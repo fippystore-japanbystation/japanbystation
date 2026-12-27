@@ -122,8 +122,15 @@ def add_reel(slugs):
     for s, ig in igs.items(): shutil.copy(ig, os.path.join(MEDIA, s + ".mp4"))
     for f in os.listdir(MEDIA):
         if f.endswith(".mp4") and f[:-4] not in keep: os.remove(os.path.join(MEDIA, f))
-    sh("git checkout -q --orphan tmp && git add -A && git commit -qm 'Reel media (recent only)' && "
-       "git branch -D media -q 2>/dev/null; git branch -m media && git push -q -f origin media", cwd=MEDIA)
+    try:
+        sh("git checkout -q --orphan tmp && git add -A && git commit -qm 'Reel media (recent only)' && "
+           "git branch -D media -q 2>/dev/null; git branch -m media && git push -q -f origin media", cwd=MEDIA)
+    except Exception:
+        # 27 Dec: the orphan rebuild passed GitHub's 2 GiB pack limit (all 234 queued slugs are kept, posted ones too).
+        # Fall back to an ordinary commit on top of origin/media that only adds the new videos (nothing is deleted).
+        pull(MEDIA, "media")
+        for s, ig in igs.items(): shutil.copy(ig, os.path.join(MEDIA, s + ".mp4"))
+        sh("git add -A && git commit -qm 'Reel media: " + ", ".join(igs) + " (incremental)' && git push -q origin media", cwd=MEDIA)
     q["updated"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
     json.dump(q, open(qp, "w"), ensure_ascii=False, indent=1)
     commit_push(MAIN, "Queue reels: " + ", ".join(slugs), "main")

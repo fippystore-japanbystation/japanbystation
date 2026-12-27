@@ -1,0 +1,218 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "fukuoka-food-ramen-and-mentaiko-at-breakfast",
+ "format": "vs",
+ "test": "vs-skip",
+ "viral": false,
+ "keyword": "GOMASABA",
+ "guide": "fukuoka-food-beyond-tonkotsu-ramen",
+ "music": "m_japansnacks.mp3",
+ "series": "Fukuoka food",
+ "angle": "food-edition",
+ "ending_kind": "city",
+ "opening_type": "d-question-instant-answer",
+ "source": "main chat 27 Dec 09:00 / nightly review 27 Dec proposal 3a (crowd contrast, Fukuoka food edition; NEXT: Osaka food)",
+ "hook_type": "SKIP / GO HERE (wording A) as a food edition: two pairs that share one less-known answer, go at breakfast. The yatai pair is NOT repeated (fukuoka-skip-these-3-go-here already used Nakasu vs Tenjin). Bookable go-here: none truly better here (the food guide's food-tour box is a plain Klook search, no tracked link: NEEDS A TRACKED LINK).",
+ "opening_clip": "pexels:31387233 tonkotsu ramen from above, chopsticks lifting the thin noodles (moving; first use as an opening)",
+ "emph": [
+  "6",
+  "1952",
+  "¥1,000",
+  "7",
+  "¥2,000"
+ ],
+ "pronounce": [
+  "Fukuoka",
+  "Nagahamaya",
+  "mentaiko",
+  "Mentaiju",
+  "Hakata"
+ ],
+ "promise": "Food crowd-contrast (skip / go here), Fukuoka. Facts from our guide fukuoka-food-beyond-tonkotsu-ramen (checked 25 Nov 2026, sources Japan Guide Map + Crossroad Fukuoka) and re-checked this run (27 Dec): Ganso Nagahamaya started 1952 as a stall for Nagahama fish-market workers, opens early morning (guide 6:00; gltjp now lists 5:00 -> Reel says 'open by 6 a.m.') to 1:45, ~¥1,000, ticket machine, say your noodle firmness, cash only, closed 31 Dec-5 Jan (gltjp 14441). Ganso Hakata Mentaiju, Nishinakasu: 7:00-22:30 every day (gnavi fan7000 + crossroadfukuoka 15262: closed at New Year), whole kombu-wrapped roe on rice, about ¥2,000-3,000, four sauce strengths, numbered ticket at lunch (guide). DM GOMASABA = the 6-dish food guide (udon, goma saba, motsunabe, mizutaki) = more than the Reel.",
+ "hook": {
+  "tag": "FUKUOKA FOOD",
+  "lines": [
+   "Ramen and mentaiko in Fukuoka?",
+   "Go at breakfast"
+  ],
+  "short": "Fukuoka food:|go at breakfast"
+ },
+ "cover": {
+  "title": "Ramen and mentaiko in Fukuoka?|[Go at breakfast]",
+  "category": "FUKUOKA FOOD",
+  "color": "sun",
+  "clip": "fkb_31387233.mp4",
+  "t": 0.5
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fkb_31387233.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "In Fukuoka, eat ramen and mentaiko for breakfast.",
+     "Ramen + mentaiko? Breakfast."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fkb_31387396.mp4",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "The dinner ramen queue"
+     }
+    ],
+    [
+     "fkb_ng_ent.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Ganso Nagahamaya, early"
+     }
+    ],
+    [
+     "fkb_ng_meal.jpg",
+     0
+    ],
+    [
+     "fkb_ng22_02.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: skip the dinner ramen queue.",
+     "1: Skip the dinner ramen queue."
+    ],
+    [
+     "Ganso Nagahamaya is open by six a.m. It began in 1952, feeding fish-market workers.",
+     "Ganso Nagahamaya: open by 6 a.m. Since 1952."
+    ],
+    [
+     "Buy a ticket, about a thousand yen, cash. Then say how firm you want the noodles.",
+     "Ticket ~¥1,000, cash. Say how firm."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Ramen at Nagahamaya",
+    "small": "Open by 6 a.m. · ~¥1,000 · cash"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fkb_mt_kiosk.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Only a box to take home"
+     }
+    ],
+    [
+     "fkb_mt_market.jpg",
+     0
+    ],
+    [
+     "fkb_mt_don.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Mentaiko on rice at 7"
+     }
+    ],
+    [
+     "fkb_mt_ocdp.jpg",
+     0
+    ],
+    [
+     "fkb_mt_ayu.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: mentaiko, spicy cod roe. Most visitors just buy a box to take home.",
+     "2: Mentaiko only as a box to take home?"
+    ],
+    [
+     "Eat it on rice at Ganso Hakata Mentaiju instead. It opens at seven.",
+     "Eat it on rice. Mentaiju opens at 7."
+    ],
+    [
+     "A whole roe on rice, about two to three thousand yen. At lunch you wait with a numbered ticket.",
+     "Whole roe, ~¥2,000–3,000. Lunch = numbered ticket."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Mentaiko on rice at 7",
+    "small": "Mentaiju · ~¥2,000–3,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fkb_32079491.mp4",
+     0
+    ],
+    [
+     "fkb_ng01.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Fukuoka food guide.",
+     "Comment DM for our full Fukuoka food guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Ramen and mentaiko in Fukuoka? Go at breakfast 🍜🌅\nFukuoka food\n\n1️⃣ The dinner ramen queue → Ganso Nagahamaya, early\nNagahamaya started in 1952 as a street stall feeding workers from the Nagahama fish market, and it's open by 6 a.m. (to 1:45 at night). Buy a ticket from the machine (about ¥1,000, cash only), then tell the staff how firm you want the noodles: locals go a little firm. Still hungry? Keep the soup and order kaedama, a second serving of noodles. Closed 31 December to 5 January.\n\n2️⃣ Mentaiko only as a box to take home → mentaiko on rice at 7 a.m.\nMentaiko is spicy cod roe, and most visitors buy it as a box at the airport. Ganso Hakata Mentaiju in Nishinakasu (5 minutes from Tenjin or Nakasu-Kawabata) opens at 7:00: a whole kombu-wrapped roe on rice, one of four sauce strengths, about ¥2,000–3,000. At lunch you take a numbered ticket and wait. Closed over New Year.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Fukuoka food guide: soft Hakata udon, raw mackerel at lunch, and two hot pots locals finish with noodles.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Cheng-en Cheng (CC BY-SA 2.0), 経済特区 (CC BY-SA 4.0), Muyo (CC BY-SA 4.0), くーさん (CC BY 2.0), Chester Siu (public domain), Ocdp (CC0), Masahiko OHKUBO (CC BY 2.0), ayustety (CC BY-SA 2.0).\n\n#Fukuoka #Hakata #FukuokaFood #JapanTravel #JapanFood",
+ "clip_sources": {
+  "fkb_31387233.mp4": "Pexels video 31387233 (tonkotsu ramen from above), trimmed 5.5-12.1 s",
+  "fkb_31387396.mp4": "Pexels video 31387396 (noodles lifted with steam)",
+  "fkb_32079491.mp4": "Pexels video 32079491 (river and cityscape in Fukuoka), first 11 s",
+  "fkb_ng_ent.jpg": "Commons: 2014-09-01 entrance of the Ganso Nagahamaya ramen restaurant in Fukuoka.jpg, Cheng-en Cheng, CC BY-SA 2.0",
+  "fkb_ng22_02.jpg": "Commons: 元祖長浜屋IMG 20220116 192521 02.jpg, 経済特区, CC BY-SA 4.0",
+  "fkb_mt_kiosk.jpg": "Commons: 明太子キオスク 2010 (4426346089).jpg, くーさん, CC BY 2.0",
+  "fkb_mt_market.jpg": "Commons: Mentaiko from a Fish Market in Fukuoka.jpg, Chester Siu, public domain",
+  "fkb_mt_don.jpg": "Commons: Mentai-don.jpg, Masahiko OHKUBO, CC BY 2.0 (illustrative mentaiko on rice, not Mentaiju)",
+  "fkb_ng_meal.jpg": "Commons: 2014-09-01 meal at the Ganso Nagahamaya ramen restaurant in Fukuoka.jpg, Cheng-en Cheng, CC BY-SA 2.0",
+  "fkb_mt_ocdp.jpg": "Commons: Karashimentaiko 001.jpg, Ocdp, CC0",
+  "fkb_mt_ayu.jpg": "Commons: Mentaiko by ayustety in Tokyo.jpg, ayustety, CC BY-SA 2.0",
+  "fkb_ng01.jpg": "Commons: Ganso Nagahamaya01.jpg, Muyo, CC BY-SA 4.0"
+ }
+}
