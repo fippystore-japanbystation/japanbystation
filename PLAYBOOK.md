@@ -3660,3 +3660,9 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - The audit may make small changes in every city world (text rules and data in make.py, sheets.json, places.json, build_data.py). Drawings, world.js, base.css, hotels.json and stay.py stay with the main chat.
 - Search in the app covers every city (the picked city first, then "In other cities"). Counts on the walks and in the list come from the same rule (hidden and ended places are not counted).
 - PHOTOS may be changed by the audit and the photo run: a wrong photo comes off even when no better one is ready (the page then shows no photo or our drawing). Christmas photos are not used.
+
+
+## Special stays page (main chat, 27 Dec 14:34)
+- `/discover/special-stays/` = unusual hotels only (old prison, train station, old school, temple, three baths). Text `brain/discover-worlds/special.json`, code `special.py`. Own look; Ling: do NOT mix with the where-to-stay city pages, no links between them, and the Links page keeps going to `/discover/where-to-stay/`.
+- HIDDEN for now (noindex, not in the sitemap). Agents: do not link to it, post it or make a Reel for it until main chat says it is live. Ling decides where it goes.
+- A hotel gets in only after a check on Expedia: listing exists, rooms on a real date, photos that show the special thing.

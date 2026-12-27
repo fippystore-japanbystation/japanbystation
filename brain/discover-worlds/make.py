@@ -221,6 +221,7 @@ for c,t in json.load(open(R+'pages.json')).items():
     if c in CITY:
         for k,r in t.items(): reel(c,k,dict(title=r['title'],desc=r['intro'],intro=r['intro'],places={i:{} for i in r['places']},guide=['/'+r['guide'],'Read the full guide']));DG.setdefault(r['guide'],f'{c}/{k}/')
 exec(open(R+'stay.py').read())  # hotel comparison pages (hotels.json)
+exec(open(R+'special.py').read())  # unusual hotels, own page and look (special.json); noindex until live
 MP=json.load(open('proto-discovery/tools/dm_discover_map.json'))['map'];IN={i:c for c in ORD for i in W[c]};solo=set()
 for k,v in MP.items():
     i=v.get('place') if isinstance(v,dict) and v.get('ready') and v.get('reviewed') else None
