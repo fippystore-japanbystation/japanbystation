@@ -3980,3 +3980,5 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - New city pages: hokkaido (Sapporo: suitcases in snow, SAPPOROHOTEL), fukuoka (food stalls, how far is your bed, FUKUOKAHOTEL), okinawa (no car: does the airport bus stop at the hotel, OKINAWAHOTEL). Same rules as THREE HOTELS PER CITY: Expedia links only, no "we stayed", never say a hotel costs more, max one hotel Reel a day.
 - Reel ideas in order after Osaka and Kyoto: Sapporo (snow), Okinawa (bus stop), Fukuoka (stalls), then one general Reel for the main page.
 - Only the main chat edits hotels.json, stay.py and the scenes.
+
+- 27 Dec 10:50 (Ling 09:38): hotel main page restyled: real photos, premium and calm, no cartoon pictures there. HOTELS is now number 4 of 7 (the middle) on /links.
