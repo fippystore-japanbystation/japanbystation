@@ -22,14 +22,14 @@ def strings(ms,d):
     x=fl(x,1300,'low');return x*np.minimum(1,t/.9)*np.minimum(1,(d-t)/.9)/len(ms)
 def kick(): t=tt(.35);return np.sin(2*np.pi*(46*t+22*(1-np.exp(-t*26))/6))*np.exp(-t*11)
 def hat(): x=rng.standard_normal(int(.05*SR));return fl(x,7500,'high')*np.exp(-tt(.05)*90)
-BPM={'a':112,'b':100,'c':118,'d':74,'g':108,'h':120,'i':112,'j':72,'k':104,'m':116,'n':70}[R_];b=60/BPM;bar=4*b
-prog={'a':[(45,[57,60,64]),(41,[57,60,65]),(48,[55,60,64]),(43,[55,59,62])],'b':[(38,[57,62,65]),(46,[58,62,65]),(41,[57,60,65]),(45,[57,61,64])],'c':[(43,[55,59,62]),(40,[55,59,64]),(48,[55,60,64]),(38,[57,62,66])],'d':[(45,[57,60,64]),(41,[57,60,65]),(38,[57,62,65]),(40,[56,59,64])],'j':[(45,[57,60,64]),(41,[57,60,65]),(48,[55,60,64]),(40,[56,59,64])],'k':[(41,[57,60,65]),(43,[55,59,62]),(45,[57,60,64]),(48,[55,60,64])],'m':[(38,[57,62,65]),(41,[57,60,65]),(36,[55,60,64]),(43,[55,59,62])],'n':[(38,[57,62,65]),(46,[58,62,65]),(43,[55,58,62]),(45,[57,61,64])],'g':[(45,[57,60,64]),(43,[55,59,62]),(41,[57,60,65]),(40,[56,59,64])],'i':[(43,[55,59,62]),(40,[55,59,64]),(48,[55,60,64]),(38,[57,62,66])],'h':[(48,[55,60,64]),(45,[57,60,64]),(41,[57,60,65]),(43,[55,59,62])]}[R_]
+BPM={'a':112,'b':100,'c':118,'d':74,'g':108,'h':120,'i':112,'j':72,'k':104,'m':116,'n':70,'p':70,'q':96,'r':92}[R_];b=60/BPM;bar=4*b
+prog={'a':[(45,[57,60,64]),(41,[57,60,65]),(48,[55,60,64]),(43,[55,59,62])],'b':[(38,[57,62,65]),(46,[58,62,65]),(41,[57,60,65]),(45,[57,61,64])],'c':[(43,[55,59,62]),(40,[55,59,64]),(48,[55,60,64]),(38,[57,62,66])],'d':[(45,[57,60,64]),(41,[57,60,65]),(38,[57,62,65]),(40,[56,59,64])],'j':[(45,[57,60,64]),(41,[57,60,65]),(48,[55,60,64]),(40,[56,59,64])],'k':[(41,[57,60,65]),(43,[55,59,62]),(45,[57,60,64]),(48,[55,60,64])],'m':[(38,[57,62,65]),(41,[57,60,65]),(36,[55,60,64]),(43,[55,59,62])],'n':[(38,[57,62,65]),(46,[58,62,65]),(43,[55,58,62]),(45,[57,61,64])],'p':[(38,[57,62,65]),(46,[58,62,65]),(43,[55,58,62]),(45,[57,61,64])],'q':[(38,[57,62,65]),(41,[57,60,65]),(36,[55,60,64]),(45,[57,61,64])],'r':[(41,[57,60,65]),(43,[55,59,62]),(45,[57,60,64]),(48,[55,60,64])],'g':[(45,[57,60,64]),(43,[55,59,62]),(41,[57,60,65]),(40,[56,59,64])],'i':[(43,[55,59,62]),(40,[55,59,64]),(48,[55,60,64]),(38,[57,62,66])],'h':[(48,[55,60,64]),(45,[57,60,64]),(41,[57,60,65]),(43,[55,59,62])]}[R_]
 def clap(): return fl(rng.standard_normal(int(.12*SR)),[900,5200],'band')*np.exp(-tt(.12)*38)
 t=0;i=0
 nS=len(T['seg'])
 while t<T['end']-1.6:
     r,ch=prog[i%4]
-    if R_ in 'dnj':
+    if R_ in 'dnjp':
         add(mus,strings([r,ch[0],ch[1],ch[2]],bar+.9),t-.3,.62)
         for k,m in enumerate((ch[0],ch[2],ch[1]+12,ch[2],ch[0]+12,ch[2],ch[1],ch[2])): add(mus,pluck(m+12,1.5,5),t+k*b/2,.17,(-1)**k*.5)
         add(mus,bass(r-12 if r>43 else r,1.2),t,.4);add(mus,bass(r-12 if r>43 else r,.8),t+2.5*b,.22)
@@ -91,12 +91,12 @@ def tada(t0):
     for k,m in enumerate((76,79,84,88)): A(bell(m),t0+k*.08,.8)
 KEYW=re.compile(open(f'web/s_{R_}.js').read().split('KEY=/',1)[1].split('/;',1)[0])
 for i,q in enumerate(T['seg']):
-    if R_ in 'dn': A(whoosh(.6),q['s']-.3,.8);A(boom(1.2),q['s'],.35)
+    if R_ in 'dnp': A(whoosh(.6),q['s']-.3,.8);A(boom(1.2),q['s'],.35)
     else: A(rip(.3),q['s']-.12,1.1);A(whoosh(.35),q['s']-.15,1);
     for k,(a_,x_) in enumerate(zip(q['cap'],q['txt'])):
         if k==0: continue
-        if KEYW.search(x_): A(slam(),a_,.75 if R_ not in 'dn' else .4);(A(paper(),a_-.05,1.2) if R_ not in 'dn' else A(bell(72+k*2),a_,.45))
-        else: A(paper() if (k+i)%2 else pop(380+40*k),a_-.05,.9 if R_ not in 'dn' else .4,(-1)**k*.3)
+        if KEYW.search(x_): A(slam(),a_,.75 if R_ not in 'dnp' else .4);(A(paper(),a_-.05,1.2) if R_ not in 'dnp' else A(bell(72+k*2),a_,.45))
+        else: A(paper() if (k+i)%2 else pop(380+40*k),a_-.05,.9 if R_ not in 'dnp' else .4,(-1)**k*.3)
 A(boom(),0,1.4);A(slam(),.12,1.5)
 if R_=='a':
     A(glitch(.3),.1,1);A(slam(),C(0,1),1.2);[A(phone(),C(0,1)+.15+k*.85,1.2) for k in range(2)];A(boom(),C(1,4),1.4);A(slam(),C(1,4)+.02,1.3);[A(tick(),C(1,4)-.2+k*.05,1.3) for k in range(16)];tada(C(2,5));[A(paper(),C(4,5)+k*.05,1,rng.uniform(-.6,.6)) for k in range(18)];A(crash(),C(5,4),.8);A(boom(),C(7,4)+.2,1.2);[A(phone(),S(9)+k*.9,1) for k in range(2)]
@@ -117,6 +117,12 @@ if R_=='m':
     A(beep(660,.1),.05,1.2);A(beep(990,.12),.18,1.2);A(boom(2),C(0,1),1.7);[A(slam(),C(0,1)+k*.12,.8) for k in range(4)];[A(tick(),C(1,2)+k*.03,1.2) for k in range(20)];tada(C(1,3));A(drop(),C(2,2),1.4);[A(boing(),C(3,1)+k*.3,1) for k in range(4)];[A(tick(),C(4,3)+k*.08,1.5) for k in range(12)];A(ding(),C(4,4)+.15,1.6);A(crash(),C(5,3)+.35,1.1);A(shatter(),C(5,3)+.35,1);[A(beep(500+rng.integers(0,600),.07),C(5,4)+k*.12,.8) for k in range(7)];A(drop(),C(6,2),1.3);A(riser(.6),C(6,3),1);[A(slam(),C(7,1)+.1+k*.09,.55) for k in range(11)];A(boom(),C(7,1)+.3,1.3);tada(C(8,1));A(crash(),C(9,3)+.3,.9);A(boing(),C(10,1),1.2);A(ding(),C(10,2)+.15,1.6);A(boom(2),C(10,3),1.3);A(drone(2),C(10,4),1.6);A(heart(),C(10,4)+.5,2)
 if R_=='n':
     A(riser(.8),0,1.2);A(boom(2),.1,1.5);A(waves(2),0,1.4);A(boom(2.2),C(0,2),1.6);A(drone(2),C(0,1),.8);A(riser(1),C(1,3)-.7,1.2);A(boom(2),C(1,3),1.4);A(whoosh(1.4),S(2)+.2,2);A(whoosh(1.2),C(2,1),1.8);A(waves(3),C(2,3),1.6);A(whoosh(1.4),C(3,1)-.2,2.2);A(waves(2),C(3,2),1.6);A(drone(2.4),S(4),1);A(waves(3),C(4,2),2.2);A(boom(2),C(4,3),1.3);A(drop(),C(5,1),1.2);[A(tick(),C(5,2)+.1+k*.1,2) for k in range(5)];[A(slam(),S(6)+.2+k*.09,.45) for k in range(15)];A(whoosh(1.8),S(7),3);[A(coin(),C(7,1)+k*.07,.3) for k in range(12)];A(waves(2),C(7,2),1.8);A(waves(3.5),S(9),2);A(drop(),C(9,2),1.4);[A(pop(700),C(9,2)+1.1+k*1.25,1.4) for k in range(3)];A(boom(2.2),C(9,3),1.5);tada(S(10)+.3)
+if R_=='p':
+    A(riser(.8),0,1.2);A(boom(2.4),.1,1.6);A(drone(3),0,.9);A(boom(2.2),C(0,2),1.5);A(riser(1),C(1,3)-.8,1.2);A(boom(2),C(1,3)+.3,1.4);A(whoosh(1.4),C(2,2),2);A(waves(3),C(2,3),1.6);A(whoosh(1.4),C(3,1)-.2,2.2);A(waves(2.4),C(3,2),1.6);A(drone(2.4),C(4,1),1);A(waves(3),C(4,3),2.2);A(boom(2),C(4,4),1.3);A(drop(),C(5,2),1.2);A(boom(2.2),C(6,1),1.5);[A(tick(),C(6,1)+k*.05,1.3) for k in range(18)];[A(slam(),S(7)+.2+k*.09,.4) for k in range(15)];A(whoosh(1.8),S(8),3);A(waves(2),C(8,2),1.8);A(bell(76),C(10,1),1);A(bell(79),C(10,2),1);A(bell(83),C(10,3),1);A(waves(3.5),S(11),2);A(drop(),C(11,2),1.4);[A(pop(700),C(11,2)+1.1+k*1.25,1.4) for k in range(3)];A(boom(2.2),C(11,3),1.5);tada(S(12)+.3)
+if R_=='q':
+    A(boom(2),.05,1.6);A(riser(.8),.2,1);A(slam(),C(0,2)+.1,1.6);A(boom(2),C(0,2)+.1,1.5);A(whoosh(.8),C(1,1),1.4);tada(C(1,2));A(drop(),C(2,3),1.4);[A(slam(),C(3,k),.8) for k in(1,2,3)];[A(tick(),C(4,2)+k*.09,1.5) for k in range(16)];A(crash(),C(5,3)+.35,.9);A(shatter(),C(5,3)+.35,.9);A(drop(),C(6,2),1.3);A(riser(.6),C(6,3),1);A(riser(1),C(7,3)-.4,1.3);[A(coin(),C(7,3)+k*.06,.7) for k in range(14)];[A(slam(),C(8,1)+.1+k*.09,.5) for k in range(11)];A(boom(2),C(8,2),1.4);tada(C(9,1));A(crash(),C(9,3)+.3,.7);A(bell(76),C(10,2),1.2);A(ding(),C(11,1)+.15,1.4);A(boom(2),C(11,2),1.3);A(drone(2.6),C(11,3),1.4);A(heart(),C(11,4)+.3,2)
+if R_=='r':
+    A(riser(.7),0,1);A(slam(),C(0,1)+.4,1.7);A(boom(2),C(0,1)+.4,1.7);tada(C(0,2)+.1);[A(tick(),C(1,3)+k*.05,1.4) for k in range(20)];A(whoosh(.6),C(2,1),1.4);A(crash(),C(2,2)+.45,1);A(boom(2),C(2,3),1.4);A(waves(2),C(3,1),2);tada(C(3,2));A(riser(1),C(4,1),1.3);A(boom(),C(4,1)+.6,1.4);A(drop(),C(4,2),1.4);[A(pop(420),C(5,1)+k*.06,.7) for k in range(12)];A(bell(84),C(5,3),1.4);A(whoosh(.8),C(6,2),1.2);tada(C(6,3));A(drop(),C(7,1),1.5);A(slam(),C(7,3)+.05,1.5);A(boom(),C(8,3),1.3);[A(slam(),C(9,k),.6) for k in(1,3)];[A(bell(72+k),C(10,1)+k*.05,.35) for k in range(12)];A(crash(),C(10,2)+.5,.7);A(riser(1.4),S(11),.9);A(boom(2.4),C(11,3),1.5)
 if R_=='h':
     A(drop(),.05,1.6);A(boom(2),.1,1.5);tada(C(0,1));[A(tick(),C(1,1)+k*.05,1.4) for k in range(15)];tada(C(1,2));A(drop(),C(2,1),1.4);A(crash(),C(2,2),.9);[A(coin(),C(3,1)+k*.09,.7) for k in range(14)];[A(slam(),C(4,2)+k*.16,.8) for k in range(3)];A(riser(1),S(5)-.7,1.2);A(boom(),S(5),1.5);[A(coin(),C(5,2)+k*.06,.9) for k in range(18)];[A(tick(),C(6,1)+k*.09,2) for k in range(7)];A(slam(),C(6,3)+.1,1.4);A(drop(),C(7,1),1.5);A(boom(2),C(7,1),1.4);[A(coin(),C(8,2)+k*.12,.7) for k in range(9)];tada(C(9,1));A(crash(),C(9,3),.6)
 if R_=='d':
@@ -126,6 +132,6 @@ v=fl(v,75,'high');v=v+.22*fl(v,[2500,6500],'band')
 env=np.sqrt(np.maximum(fl(v*v,9,'low',1),1e-9));ref=np.percentile(env[env>.02],70);g=np.where(env>ref,(ref/env)**.45,1);v=v*g;v/=np.abs(v).max()
 e2=np.sqrt(np.maximum(fl(v*v,4,'low',1),0));duck=1-.55*np.clip(e2/.12,0,1)
 mus/=np.abs(mus).max();fx/=np.abs(fx).max()
-o=v[:,None]*.85+mus*(.30 if R_ not in 'dn' else .4)*duck[:,None]+fx*.42
+o=v[:,None]*.85+mus*(.30 if R_ not in 'dnp' else .4)*duck[:,None]+fx*.42
 fade=np.ones(N);k=int(.7*SR);fade[-k:]=np.linspace(1,0,k)**1.3;o*=fade[:,None];o=np.tanh(o*1.05)
 sf.write(f'mix-{R_}.wav',o,SR);print('voice/music rms',np.sqrt(np.mean((v*.85)**2)),np.sqrt(np.mean((mus*.3*duck[:,None])**2)),np.sqrt(np.mean((fx*.42)**2)))
