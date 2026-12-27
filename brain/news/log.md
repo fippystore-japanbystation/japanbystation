@@ -94,3 +94,14 @@ Meta since 2 Dec 2026: realistic AI audio / video / photos without the AI label 
 TOTALS read 27 Dec ~17:35: page views 916 up to 26 Dec + 231 on 27 Dec posts = about 1,147. Reels: 26 Dec 18:00 255/232, 14:15 AI experts 202/144, cocoa 214/193, chip tracker 1/0 = 672 views, 569 viewers added up (same person can count twice). Texts 2-4 viewers each. Page-level country data: not enough data yet, so 80.9% Taiwan comes from ONE Reel (232 viewers).
 
 OPENING CHANGED BACK (Ling, 27 Dec 22:44): no more 我直接講結論, no verdict first, 我 not 我們 (GUIDE 11c, 11q). First numbers: verdict-first texts 27 Dec 12:30 13/3, 16:00 0/0 after 1.5 h; earlier hook-first texts 26 Dec 26-53 views / 2-4 viewers after a day or more. 28 Dec 08:30 drones text re-edited. Reels of 28 Dec are already scheduled with 追蹤我們 spoken; new ones from 29 Dec follow 11q.
+
+28 Dec morning run (07:41), queued for n8n about 08:05 (layout: hook first, no verdict line, 我, no A/B ending, no neighbour):
+| MYT | Topic | Theme | Emotion | Stance | Sources | Image (Pexels) |
+|---|---|---|---|---|---|---|
+| 28 Dec 12:30 | Trump message: attack on Taiwan 'inevitable' because of the chip bill; he will not sign and not veto (NEW turn of the 25 Dec story) | [geopolitics] | hurt | His sentence harms Taiwan more than the bill | Axios, TechCrunch, SiliconANGLE (331-0), Storm Media x2, UDN Money 28 + 19 Dec (MOFA quote is from 19 Dec); law starts 1 or 2 Jan, sources differ, so '1 月初' | 23106806 |
+| 28 Dec 16:00 | US moves 22 tanker planes to Florida, warship off Cuba | [geopolitics] | heavy | Cutting the oil, then saying the country fails, is wrong | Al Jazeera 27 Dec, Taipei Times/AFP 28 Dec, Business Standard/CNN, Forbes, Wikipedia 2026 in Cuba | 16658562 (KC-135) |
+| 28 Dec 19:30 | AI-assisted hackers hit 50+ Chinese payment firms, 24 Dec | [AI] | anger | A person must press the last button | Daily Star/Reuters, Caixin via Sina, NBD, ifeng, Longbridge (Kingdee notice), TechCrunch 27 Dec | 5240545 |
+| 28 Dec 21:30 | SpudCell, cell from non-living parts (Ling's approved list) | [invention] | wonder | Go on, but make rules now | Scientific American via Yahoo 24 Dec, SingularityHub, TNW; preprint, not peer-reviewed | 9085814 |
+| 29 Dec 08:30 | China export licence for robot dogs from 29 Dec | [industry] | amused, then worried | Right to control, rules too vague | Humanoids Daily, theterminal.space, Sohu, Lapaas; FCC 28 Jul: THG News, robot24 | 29393022 |
+Not used: SK hynix HBM4E, AI debt insurance record (FT 27 Dec, only one readable source), AI word of the year in Japan, 30 robot makers failed.
+Do not repeat robot dogs or drones in the 29 Dec texts. Open: when the chip law starts and how China answers; Trump's decision on Cuba (first weeks of January).
