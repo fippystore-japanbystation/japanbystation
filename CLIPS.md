@@ -1408,3 +1408,10 @@ Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · M
   Hotel_Nikko_Kansai_Airport_Front_Entrance.JPG · Kirakirameister · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Hotel_Nikko_Kansai_Airport_Front_Entrance.JPG
   Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg · Ken H. · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg
   (kept from 9 Dec: Kansai_Airport_Station01s5s3200.jpg 663highland CC BY 2.5; Nankai_Namba-STA_Platforms.jpg MaedaAkihiko CC0)
+
+## 27 Dec 2026 09:41 website run (BK12 osaka-winter-evenings-to-book, OSAKANIGHT) — Wikimedia Commons, 1280px thumbs, licences read from the Commons API 27 Dec
+- Night view from Umeda Sky Building (south side) 20250830.jpg · 掬茶 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Night_view_from_Umeda_Sky_Building_(south_side)_20250830.jpg · hero (new)
+- Dotonbori river night.jpg · Emma0mb · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Dotonbori_river_night.jpg · Tombori section (new)
+- View of Abeno Harukas Building at night.jpg · そらみみ · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:View_of_Abeno_Harukas_Building_at_night.jpg · Harukas section (new)
+- Kani Doraku Dotombori honten on 21st October 2020.jpg · Tokumeigakarinoaoshima · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kani_Doraku_Dotombori_honten_on_21st_October_2020.jpg · this shop (new)
+- reused (already logged): Osaka Umeda Sky Building Aussichtsplattform 1 (Zairon, CC BY-SA 4.0); 20100715 Osaka Umeda Sky Building escalator 1855 (Jakub Hałun, CC BY-SA 4.0); Abeno Harukas SKY GARDEN 300 (Project Kei, CC BY-SA 4.0; also fb-osakanight-1 image); Kushikatsu Daruma (49252548502) (Dick Thomas Johnson, CC BY 2.0); Dotonbori river cruise.JPG (Tokumeigakarinoaoshima, CC0); Kaiyukan Manta and Whale shark (SR EXR, CC0); Night-time view from Tempozan Ferris Wheel to Osaka (Rwendland, CC BY-SA 4.0)
