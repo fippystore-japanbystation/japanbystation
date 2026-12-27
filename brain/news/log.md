@@ -70,3 +70,5 @@ THEMES 27 Dec: 08:30 Japan US troops [geopolitics]; 10:00 chip tracker [AI]; 12:
 27 Dec 08:00: 16:00 surplus rewritten around cars (Reuters/CPCA via The Standard, TimesLive), new image; v2 moved to 20 Jan.
 
 Status 27 Dec 08:20: 28 Dec 08:30 (Taiwan drones) is in queue.json since 07:49, NOT confirmed in Facebook: the built-in browser refused to read wzwp-status (its password-box guard; 4 tries). Computer was on and n8n answered. Next chat with a working browser: check it before 28 Dec 08:30, do not queue it a second time.
+
+Status 27 Dec ~08:55: CONFIRMED by Ling's screenshot of wzwp-status: 28 Dec 08:30 drones scheduled (post 122101706025597536, 5 tries; 16-drone-b found it 'already on Facebook', no double). 27 Dec 16:00 = 17-cars scheduled, surplus moved to 20 Jan; 19:30 AI material and 21:30 submarine scheduled.
