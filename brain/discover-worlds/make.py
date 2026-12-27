@@ -51,7 +51,7 @@ def repeats(t,rest):  # is this paragraph only the text above it again?
 def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     _ot=p.get('ot') or {}
-    o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0]],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
+    o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0] and c[0]<=(_dt.date.today()+_dt.timedelta(days=60)).isoformat()],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
     if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
@@ -61,7 +61,7 @@ def place(i,t,city):
         _o=bk['opts'][OPT.get(i,0)];u=_o[1]
         if '/klook/' in u and bk['t'].endswith((' is',' are')): bk=dict(bk,t=bk['t']+' on Klook.')  # the sentence was cut where the guide had its link
         elif '/klook/' in u and not bk['t'].rstrip().endswith(('.','!','?',')')): bk=dict(bk,t=bk['t'].rstrip()+': '+_o[0]+', on Klook.')
-        o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or ('See the rooms on Expedia' if '/expedia/' in u else 'See details on Klook')];USED[u.split('/')[-1]].append((i,bk['t']))
+        o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or ('See hotels on Expedia' if '/expedia/' in u else 'See details on Klook')];USED[u.split('/')[-1]].append((i,bk['t']))
     return o
 PH=json.load(open(R+'photos.json'))  # places without a photo in data.json: [file in art/, author + licence]
 USED=collections.defaultdict(list)
@@ -111,7 +111,7 @@ for c in ORD:
 SH=json.load(open(R+'sheets.json')) if os.path.exists(R+'sheets.json') else {}
 RP={i:q for t in RL.values() if isinstance(t,dict) for r in t.values() for i,q in r['places'].items()}
 def fig(f,e='',k=''):
-    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) or 'via Expedia' in f[2] else 'Photo: '+f[2]+', via Wikimedia Commons'
+    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) or 'via Expedia' in f[2] else f[2] if 'Photo:' in f[2] else 'Photo: '+f[2]+('' if 'Wikimedia Commons' in f[2] else ', via Wikimedia Commons')  # audit 27 Dec: a credit that already says "Photo:" or Wikimedia Commons is not wrapped again
     return f'<figure{k}><img src="{esc(s)}" alt="{esc(f[1])}"{e}><figcaption>{esc(cr)}</figcaption></figure>'
 # hotels we can really link to, by city; HOT_AREA = places that need another town (or none: None)
 HOT={'osaka':('Osaka','/go/expedia/osaka-hotels-by-budget'),'kyoto':('Kyoto','/go/expedia/kyoto-where-to-stay-first-trip'),'tokyo':('Tokyo','/go/expedia/tokyo-where-to-stay-first-trip'),'hokkaido':('Sapporo','/go/expedia/sapporo-where-to-stay-first-trip'),'fukuoka':('Fukuoka','/go/expedia/fukuoka-where-to-stay-first-trip'),'okinawa':('Naha','/go/expedia/naha-where-to-stay-do-you-need-a-car')}
@@ -160,7 +160,7 @@ def block(i,c,q,sheet,mid=True):
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
     if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if _pk(x['u']) not in {_pk(y[0]) for y in ph}|{_pk(p['im'] or '')}][:2-len(ph)]
     main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else (p['n'] if i in W.get(c,{}) else short(p['n'],i)));H=D[i].get('hl') or [];H=H if i in XKEEP else [y_ for y_ in H if 'Christmas' not in y_]
-    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
+    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];more=''.join((_re.sub(r'^(\s*<h[2-5][^>]*>)\s*\d+\s*[.·]\s*',r'\1',b["html"],count=1) if _re.match(r'\s*<h[2-5]',b["html"]) else f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}') for b in bl)  # audit 27 Dec (W8): "Eight things to do in January, with the exit and the catch" above one place
     if not bl and p['tx'] and p['tx'] not in tx and not repeats(p['tx'],' '.join(tx)+' '+' '.join(H)): more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
@@ -206,7 +206,7 @@ def reel(c,sl,r):
     F+='<div class="bar">'+(f'<button class="btn f" type="button" id="ka">{"Keep it for my "+w1 if one else f"Put all {len(ids)} in my {w1}"}</button>' if walk else '')+f'<a class="btn" href="{UP}">Look around {n}</a></div>'
     S+=f'<section class="rs" id="one-day">{F}</section>'
     if not e and not one and c in HOT: h=HOT[c];e=dict(t=f'Staying the night in {h[0]}? Compare hotels by area and price for your dates, with the map open.',u='https://japanbystation.com'+h[1],b=f'See {h[0]} hotels')
-    S+='<section class="rs">'+(f"""<div class="box"><p>{esc(e['t'])}</p><a class="btn f" href="{esc(e['u'])}" target="_blank" rel="sponsored nofollow noopener" data-b="end">{esc(e['b'])}</a></div>""" if e else '')+f"""<a class="shop" style="margin-top:20px" href="/shopping-guide/"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a>"""+(f'<div class="bar" style="margin-top:20px"><a class="btn" href="{g[0]}">{esc(g[1])}</a></div>' if g and not one else '')+'</section>'
+    S+='<section class="rs">'+(f"""<div class="box"><p>{esc(e['t'])}</p><a class="btn f" href="{esc(e['u'])}" target="_blank" rel="sponsored nofollow noopener" data-b="end">{esc(e['b'])}</a></div>""" if e else '')+('' if one and 'data-w="mid-shop"' in S else f"""<a class="shop" style="margin-top:20px" href="/shopping-guide/"><span>Shopping in {n} too? We checked what's really cheaper in Japan. Free lists.</span><span aria-hidden="true">›</span></a>""")+(f'<div class="bar" style="margin-top:20px"><a class="btn" href="{g[0]}">{esc(g[1])}</a></div>' if g and not one else '')+'</section>'
     toc='' if one else '<nav class="toc" aria-label="On this page">'+''.join(f'<a href="#{i}">{esc((q.get("h") or T(i,c)[4]).split(":")[0])}</a>' for i,q in r['places'].items())+('<a href="#one-day">One-day plan</a>' if y else '')+'</nav>'
     top='' if one else f'<h1>{esc(r["title"])}</h1><p class="in">{esc(r["intro"])}</p>{toc}'
     pg=head(r['title'],r['desc'],f'{c}/{sl}/',c if c in ORD else 'home').replace('content="index, follow"','content="noindex, follow"')+fonts([FONT[c]])+f"""<link rel="stylesheet" href="../../w.css?v={ver(O+'w.css')}"></head><body class="{c}"><header class="top"><a href="{UP}">‹ {n}</a>{f'<a class="dayb" href="../#day">My {w1}</a>' if walk else ''}</header><main class="rp{' one' if one else ''}">{top}{S}</main><footer><p>Check opening hours for your date.</p><p>Some booking links pay us a small commission. It costs you nothing extra. © 2026 Japan by Station</p></footer>

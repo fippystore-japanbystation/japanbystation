@@ -265,6 +265,10 @@ for _p in places:
 # Stale dates of things already over (S-date list of run 18), source notes in visitor text (S155), descriptions in brackets after Fukuoka / Okinawa names (S153),
 # visit length = time at the place (S154), harry-potter "official site" vs the Klook box (S161). A line that no longer matches is skipped (printed as "audit-fix skipped").
 AUDIT_FIX=[
+ ("umekita-lights","intro",", with GRAND GREEN HOLIDAY on the park lawn in December: a heated clear dome and a tree.","."),
+ ("umekita-lights","hl","GRAND GREEN HOLIDAY 5–27 Dec",""),  # audit 27 Dec: over
+ ("nakanoshima-lights","hl","Projection mapping: 11–25 Dec, 17:30–21:30, about 10 min, last show 21:20","The projection mapping and the Light Market ended on 25 Dec"),
+ ("nakanoshima-lights","hl","Light Market by Naniwabashi Station: 11–25 Dec, 16:00–22:00",""),
  ("owakudani","hl","Owakudani–Sounzan closed 7–24 Dec 2026",""),
  ("niseko-united","hl","12–23 Dec and 1–22 Mar: adults ¥12,600 a day, children 4–12 ¥7,600","1–22 Mar: adults ¥12,600 a day, children 4–12 ¥7,600"),
  ("niseko-united","hl","24 Dec – 28 Feb (peak): adults ¥13,500, children ¥8,100","To 28 Feb (peak): adults ¥13,500, children ¥8,100"),
