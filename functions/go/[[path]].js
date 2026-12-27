@@ -366,7 +366,17 @@ const MAP = {
 "expedia/zentis-osaka": "https://expedia.com/affiliate/yUN0BB7",
 "expedia/hotel-granvia-kyoto": "https://expedia.com/affiliate/V8twuVj",
 "expedia/mimaru-suites-kyoto-central": "https://expedia.com/affiliate/5Fx3e3e",
-"expedia/hotel-kanra-kyoto": "https://expedia.com/affiliate/skvWkfL"
+"expedia/hotel-kanra-kyoto": "https://expedia.com/affiliate/skvWkfL",
+"expedia/jr-tower-hotel-nikko-sapporo": "https://expedia.com/affiliate/WnXJAJf",
+"expedia/randor-hotel-sapporo-heritage": "https://expedia.com/affiliate/3C2yqzd",
+"expedia/cross-hotel-sapporo": "https://expedia.com/affiliate/7w3wjTz",
+"expedia/miyako-hotel-hakata": "https://expedia.com/affiliate/g2s9rAa",
+"expedia/amistad-hotel-fukuoka": "https://expedia.com/affiliate/rAiIySz",
+"expedia/hotel-il-palazzo-fukuoka": "https://expedia.com/affiliate/sfwbcIs",
+"expedia/hotel-collective-naha": "https://expedia.com/affiliate/rSJvJDj",
+"expedia/kafuu-resort-fuchaku-condo-hotel": "https://expedia.com/affiliate/1dYlVwi",
+"expedia/hilton-okinawa-chatan-resort": "https://expedia.com/affiliate/gmwW59i",
+"expedia/hotels-anywhere": "https://expedia.com/affiliate/eobDrpf"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

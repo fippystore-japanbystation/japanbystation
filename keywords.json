@@ -5839,16 +5839,24 @@
   "region": "hokkaido"
  },
  "HOKKAIDOHOTEL": {
-  "url": "https://japanbystation.com/hokkaido-luxury-hotels-winter",
-  "title": "Hokkaido Luxury Hotels for Winter: 5 Stays Worth the Splurge",
+  "url": "https://japanbystation.com/discover/hokkaido/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/hokkaido/where-to-stay/",
+  "title": "Three Sapporo hotels for three kinds of trip",
+  "region": "hokkaido",
   "teaser": {
    "lines": [
-    "Here's what we get into: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan.",
-    "A little of what's inside: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan.",
-    "What you'll find in there: Ski-in hotels in Niseko, a hilltop resort over Lake Toya, suites with private saunas at Tomamu, and an onsen hotel on Lake Akan."
+    "We picked three: one you reach from the train without going outside, one for a family of four, and one with a big hot bath on the top floor.",
+    "First what to check when there's snow on the street, then three hotels, each for a different kind of trip."
    ]
   },
-  "region": "hokkaido"
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Sapporo hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Sapporo hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/sapporo-where-to-stay-first-trip",
+   "partner": "hotel"
+  }
  },
  "KOMYOJI": {
   "url": "https://japanbystation.com/komyo-ji-nagaokakyo-without-a-car",
@@ -13350,6 +13358,85 @@
     "If none of the three is free on your dates, you can compare other Kyoto hotels in one search, with the map open. It's on Expedia here if it helps:"
    ],
    "url": "https://japanbystation.com/go/expedia/kyoto-where-to-stay-first-trip",
+   "partner": "hotel"
+  }
+ },
+ "SAPPOROHOTEL": {
+  "url": "https://japanbystation.com/discover/hokkaido/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/hokkaido/where-to-stay/",
+  "title": "Three Sapporo hotels for three kinds of trip",
+  "region": "hokkaido",
+  "teaser": {
+   "lines": [
+    "We picked three: one you reach from the train without going outside, one for a family of four, and one with a big hot bath on the top floor.",
+    "First what to check when there's snow on the street, then three hotels, each for a different kind of trip."
+   ]
+  },
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Sapporo hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Sapporo hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/sapporo-where-to-stay-first-trip",
+   "partner": "hotel"
+  }
+ },
+ "FUKUOKAHOTEL": {
+  "url": "https://japanbystation.com/discover/fukuoka/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/fukuoka/where-to-stay/",
+  "title": "Three Fukuoka hotels for three kinds of trip",
+  "region": "fukuoka",
+  "teaser": {
+   "lines": [
+    "We picked three: one next to the station for day trips, one with four big beds for a family, and one two minutes from the food stalls.",
+    "First which side of the city fits your days, then three hotels, each for a different kind of trip."
+   ]
+  },
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Fukuoka hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Fukuoka hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/fukuoka-where-to-stay-first-trip",
+   "partner": "hotel"
+  }
+ },
+ "OKINAWAHOTEL": {
+  "url": "https://japanbystation.com/discover/okinawa/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/okinawa/where-to-stay/",
+  "title": "Three Okinawa hotels for three kinds of trip",
+  "region": "okinawa",
+  "teaser": {
+   "lines": [
+    "We picked three that work without a car: one in the middle of Naha, one like a flat by the sea for four, and one with a beach and dinner on foot.",
+    "First how to check if the airport bus stops at your hotel, then three hotels, each for a different kind of trip."
+   ]
+  },
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Okinawa hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Okinawa hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/naha-where-to-stay-do-you-need-a-car",
+   "partner": "hotel"
+  }
+ },
+ "JAPANHOTEL": {
+  "url": "https://japanbystation.com/discover/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/where-to-stay/",
+  "title": "Where to stay in Japan",
+  "teaser": {
+   "lines": [
+    "Pick your city there. For each one we wrote down what to check before you book, and three hotels for three kinds of trip.",
+    "Six cities in it, with three hotels each, and the one thing people only notice when they arrive with suitcases."
+   ]
+  },
+  "book": {
+   "text": "Going somewhere that's not on the list? You can search the rest of Japan on Expedia here if it helps:",
+   "lines": [
+    "Going somewhere that's not on the list? You can search the rest of Japan on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/hotels-anywhere",
    "partner": "hotel"
   }
  },
