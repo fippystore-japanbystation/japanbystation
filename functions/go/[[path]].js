@@ -360,7 +360,13 @@ const MAP = {
 "klook/hakone-big-suitcase-forward-carry-store": "https://klook.tpx.lu/QWSt8hvG",
 "klook/okinawa-first-trip-how-many-days-naha-or": "https://klook.tpx.lu/bL9addZ1",
 "expedia/mimaru-suites-asakusa": "https://expedia.com/affiliate/JDhFV4S",
-"expedia/koko-asakusa-tawaramachi": "https://expedia.com/affiliate/z8YQ0L9"
+"expedia/koko-asakusa-tawaramachi": "https://expedia.com/affiliate/z8YQ0L9",
+"expedia/swissotel-nankai-osaka": "https://expedia.com/affiliate/a1TdLcU",
+"expedia/fraser-residence-nankai-osaka": "https://expedia.com/affiliate/jcHvrMC",
+"expedia/zentis-osaka": "https://expedia.com/affiliate/yUN0BB7",
+"expedia/hotel-granvia-kyoto": "https://expedia.com/affiliate/V8twuVj",
+"expedia/mimaru-suites-kyoto-central": "https://expedia.com/affiliate/5Fx3e3e",
+"expedia/hotel-kanra-kyoto": "https://expedia.com/affiliate/skvWkfL"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();

@@ -13313,6 +13313,46 @@
    "partner": "hotel"
   }
  },
+ "OSAKAHOTEL": {
+  "url": "https://japanbystation.com/discover/osaka/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/osaka/where-to-stay/",
+  "title": "Three Osaka hotels for three kinds of trip",
+  "region": "osaka",
+  "teaser": {
+   "lines": [
+    "We picked three: one right above the airport train, one for a family of four, and one for good dinners without the Dotonbori crowd.",
+    "First how to tell which Namba your hotel means, then three hotels, each for a different kind of trip."
+   ]
+  },
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Osaka hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Osaka hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/osaka-hotels-by-budget",
+   "partner": "hotel"
+  }
+ },
+ "KYOTOHOTEL": {
+  "url": "https://japanbystation.com/discover/kyoto/where-to-stay/",
+  "disc": "https://japanbystation.com/discover/kyoto/where-to-stay/",
+  "title": "Three Kyoto hotels for three kinds of trip",
+  "region": "kyoto",
+  "teaser": {
+   "lines": [
+    "We picked three you can reach without a bus: one inside the station, one for a family of four, and one with tatami and a wooden bath.",
+    "There's a short list of what to check before you book, then three hotels, each for a different kind of trip."
+   ]
+  },
+  "book": {
+   "text": "If none of the three is free on your dates, you can compare other Kyoto hotels in one search, with the map open. It's on Expedia here if it helps:",
+   "lines": [
+    "If none of the three is free on your dates, you can compare other Kyoto hotels in one search, with the map open. It's on Expedia here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/expedia/kyoto-where-to-stay-first-trip",
+   "partner": "hotel"
+  }
+ },
  "SHOP": {
   "url": "https://japanbystation.com/shopping-guide/branded-luxury/",
   "title": "Japan Shopping Guide",
