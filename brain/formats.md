@@ -104,6 +104,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 26 Dec 21:10 MYT: pexels 35282105 (okinawa-winter-skip-these-3-go-here, f vs-skip)
 - 27 Dec 09:40 MYT: pexels 18996107 (tokyo-hotel-will-your-suitcases-open, d, Shinjuku towers moving low angle)
 - 27 Dec 12:20 MYT: pexels 36848779 (tokyo-hotel-8-minutes-with-suitcases, d, Tokyo side street + level crossing)
+- 27 Dec 16:00 MYT: pexels 31453316 (osaka-lunch-packed-vs-worth-it, f vs P, Dotonbori time-lapse) · 32603368 (japan-customs-cold-pills-and-jerky, c, viral shopping, J-AIR jet taxiing at dusk)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)

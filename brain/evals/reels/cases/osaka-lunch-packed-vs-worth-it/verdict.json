@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-lunch-packed-vs-worth-it",
+ "spec": "reel/specs/osaka-lunch-packed-vs-worth-it.json",
+ "video": "reel/out/osaka-lunch-packed-vs-worth-it.mp4",
+ "why_in_set": "v3 run 27 Dec ~16:00 MYT: Osaka food crowd-contrast (P wording): Namba food streets at noon -> nikusui at Chitose (~¥900, lunch only, closed Tue+Fri, cash); takoyaki queue -> Jiyuken mixed curry since 1910 (~¥800, no cards, closed Mon)",
+ "judge": {
+  "J1 visuals match each sentence (Dotonbori/Namba crowds, nikusui at Chitose, NGK theatre, Jiyuken curry + shop front, takoyaki)": {
+   "pass": true,
+   "why": "Pexels Osaka clips + Commons photos of the actual dishes and shops; checked on the final render"
+  },
+  "J2 facts from sources checked this run (our guide food-near-namba-station; tabelog 27002763; gltjp 13233)": {
+   "pass": true,
+   "why": "hours, closed days, prices, cash, 1910"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowd time-lapse and arcade at a distance; one older man small beside the Jiyuken shop front"
+  }
+ }
+}

@@ -1269,6 +1269,7 @@ Check after 7 and 14 days in Travelpayouts (Klook): clicks and bookings per acti
 - #7 ramen ticket machine (+ spare "free water, self-service") → ramen-shop-japan-dont-sit-down-first (24 Dec)
 - #28 pay in yen + #43 bring some cash (not animated, viral) → card-in-japan-choose-yen-carry-cash (24 Dec)
 - #14 passport + #24 found a wallet (not animated, footage + stamps) → japan-passport-and-lost-wallet-2-rules (24 Dec)
+- #13 medicines + #23 meat products (not animated, footage, viral with the shopping ending) → japan-customs-cold-pills-and-jerky (27 Dec)
 
 ## DISCOVER 7-DAY ANALYSIS + SITE FUNNEL, GA4 18–24 Dec (main chat, read 24 Dec 20:20 MYT; 23 Dec is polluted by our own checks, 24 Dec is a part day)
 - Site: 379 sessions, 362 users, 568 views (1.5 views/session), engagement rate 65%, 17 s; baseline 10–16 Dec: 432 sessions, 549 views. Channels: Organic Social 183 (15 s, 6 key events), Direct 154 (11 s), AI Assistant 22 (29 s, 4 key events), Referral 10, Unassigned 10, Organic Search 4.
