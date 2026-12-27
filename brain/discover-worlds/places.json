@@ -38,7 +38,10 @@
  "solaniwa-onsen":{"good_from": 11, "good_to": 22, "best": 18, "minutes": 150, "name": "Solaniwa Onsen"},
  "gangoji":{"good_from": 9, "good_to": 16.5, "best": 10, "minutes": 45, "name": "Gango-ji", "area": "Nara"},
  "atoa-kobe":{"good_from": 10, "good_to": 18.5, "best": 14, "minutes": 105, "name": "átoa aquarium", "area": "Kobe"},
- "kurokabe-square":{"good_from": 10, "good_to": 17.5, "best": 11, "minutes": 150, "name": "Kurokabe Square", "area": "Nagahama"}
+ "kurokabe-square":{"good_from": 10, "good_to": 17.5, "best": 11, "minutes": 150, "name": "Kurokabe Square", "area": "Nagahama"},
+ "naniwa-no-yu":{"good_from": 10, "good_to": 23.5, "best": 19, "minutes": 90, "name": "Naniwa no Yu hot spring"},
+ "kishi-station":{"good_from": 10, "good_to": 15.5, "best": 11, "minutes": 90, "name": "Kishi Station cat", "area": "Wakayama"},
+ "osaka-natural-history":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 90, "name": "Natural History Museum"}
 },
 "kyoto":{
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
@@ -104,7 +107,11 @@
  "omoide-yokocho":{"good_from": 16, "good_to": 22.5, "best": 18, "minutes": 60, "name": "Omoide Yokocho"},
  "ginza":{"good_from": 11, "good_to": 20, "best": 13, "minutes": 150, "name": "Ginza"},
  "nakano-broadway":{"good_from": 11, "good_to": 19.5, "best": 14, "minutes": 90, "name": "Nakano Broadway"},
- "senkyaku-banrai":{"good_from": 10, "good_to": 21.5, "best": 16, "minutes": 120, "name": "Toyosu Senkyaku Banrai"}
+ "senkyaku-banrai":{"good_from": 10, "good_to": 21.5, "best": 16, "minutes": 120, "name": "Toyosu Senkyaku Banrai"},
+ "gotokuji":{"good_from": 6, "good_to": 16, "best": 9, "minutes": 60, "name": "Gotokuji lucky cats"},
+ "golden-gai":{"good_from": 20, "good_to": 23, "best": 20.5, "minutes": 90, "name": "Golden Gai"},
+ "kagurazaka":{"good_from": 10, "good_to": 18, "best": 11, "minutes": 90, "name": "Kagurazaka"},
+ "sankeien":{"good_from": 9, "good_to": 16.5, "best": 9.5, "minutes": 90, "name": "Sankeien Garden", "area": "Yokohama"}
 },
 "hokkaido":{
  "sankaku-market":{"good_from": 6, "good_to": 16, "best": 8, "minutes": 60, "name": "Sankaku Market", "area": "Otaru"},

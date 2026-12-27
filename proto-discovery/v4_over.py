@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "gotokuji": "Find the Thousand Lucky Cats at Gotokuji Temple",
+ "golden-gai": "Bar-Hop Tiny Bars in Shinjuku's Golden Gai",
+ "kagurazaka": "Wander Kagurazaka's Cobbled Geisha Lanes",
+ "sankeien": "Stroll Past a Kyoto Pagoda in Yokohama's Sankeien Garden",
+ "naniwa-no-yu": "Soak in a Rooftop Hot Spring in the Middle of Osaka",
+ "kishi-station": "Meet the Cat Stationmaster at Kishi Station",
+ "osaka-natural-history": "Walk Under Whale Skeletons at Osaka's Natural History Museum",
+ "biwako-valley": "Ride Up to the Snow Above Lake Biwa",
+ "akan-ainu-kotan": "Watch Ainu Dance at Lake Akan's Ainu Village",
  "omoide-yokocho": "Grab a Stool in Shinjuku's Lantern-Lit Yakitori Alley",
  "ginza": "Walk Ginza's Car-Free Main Street Past the Wako Clock",
  "nakano-broadway": "Hunt Rare Figures and Old Manga at Nakano Broadway",
@@ -237,6 +246,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "gotokuji": dict(walk="About 5 min on foot from Miyanosaka (Tokyu Setagaya Line); about 15 min from Gotokuji Station (Odakyu Line)"),
+ "golden-gai": dict(walk="About 5 min on foot from Shinjuku Station (east side)"),
+ "kagurazaka": dict(walk="Starts at Iidabashi Station; Kagurazaka Station (Tozai Line) is near the top of the slope"),
+ "sankeien": dict(walk="About 5 min on foot from the Sankeien-iriguchi bus stop"),
+ "naniwa-no-yu": dict(walk="Near Tenjinbashisuji 6-chome Station; about 8 min on foot from the shopping street"),
+ "kishi-station": dict(walk="The train stops at the station itself (last stop of the Kishigawa Line)"),
+ "osaka-natural-history": dict(walk="About 10 min on foot from Nagai Station (Midosuji Line)"),
+ "biwako-valley": dict(walk="Bus from JR Shiga Station to the ropeway"),
+ "akan-ainu-kotan": dict(walk="In Lake Akan Onsen town"),
  "omoide-yokocho": dict(walk="About 2 min on foot from Shinjuku Station (West side)"),
  "ginza": dict(walk="Next to Ginza Station; about 5 min on foot from JR Yurakucho Station"),
  "nakano-broadway": dict(walk="About 5 min on foot from JR Nakano Station (Chuo Line)"),
