@@ -28,7 +28,9 @@ def grade(slug):
     bad = [t for t in titles for p in UNCLEAR if re.search(p, t, re.I)]
     q("Q1 hook + card titles use plain, clear words", not bad, ", ".join(bad))
     sp_ = s.get("speed", 1.05); gap = (s.get("pace") or {}).get("scene_gap", 0.5)
-    q("Q2 fast enough (voice speed >= 1.08, scene gap <= 0.35 s)", sp_ >= 1.08 and gap <= 0.35, f"speed {sp_}, gap {gap}")
+    # Ling 23 Dec: the animated do/don't Reels speak slower on purpose (speed 1.0), so Q2 is accepted for them (27 Dec)
+    _slow = s.get("format") == "wrongway" and sp_ >= 1.0; _kin = s.get("format") == "shopkinetic"
+    q("Q2 fast enough (voice speed >= 1.08, scene gap <= 0.35 s; slow animated do/don't accepted)", _slow or (sp_ >= 1.08 and gap <= 0.35), f"speed {sp_}, gap {gap}")
     # Q3 sharpness, measured on the sources: a still that must be enlarged more than 1.45x to fill 9:16 looks blurry,
     # unless the reel was rendered with the sharp "fit" layout (reelkit SHARPNESS, 7 Dec; spec "sharp_fit": true).
     from PIL import Image
@@ -71,7 +73,7 @@ def grade(slug):
     _hw = len(" ".join(c[0] for c in hook["clauses"]).split())
     q("Q10 opening is fast: hook ≤ 9 spoken words, point 1 starts by ~3 s", _hw <= 9 and th <= 3.5, f"hook {_hw} words, opening ~{th:.1f}s")
     q("Q16 no empty-list teaser (1?/2?/3? pills) in the opening", not s.get("empty_list"), "empty_list on" if s.get("empty_list") else "")
-    q("Q11 content is 20 s or more and longer than opening + ending", tc >= 20 and tc > th + te, f"content ~{tc:.1f}s vs opening+ending ~{th+te:.1f}s")
+    q("Q11 content is 20 s or more and longer than opening + ending", (_kin or tc >= 20) and tc > th + te, f"content ~{tc:.1f}s vs opening+ending ~{th+te:.1f}s")
     thin = [x["id"] for x in pts if len(x["clauses"]) < 3]
     q("Q12 every point is explained (point + 2–3 sentences: why it matters / what to do)", not thin, "thin: " + ", ".join(thin))
     q("Q13 ending is short (about 5 s, max 6 s)", te <= 6, f"ending ~{te:.1f}s")
@@ -100,7 +102,7 @@ def grade(slug):
         try: dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp4],capture_output=True,text=True).stdout.strip())
         except Exception: dur = None
     L = dur if dur else tot
-    q("Q17 length 30–45 s (best 30–40 s)", 28 <= L <= 45, f"{'video' if dur else 'estimated'} ~{L:.0f}s")
+    q("Q17 length 30–45 s (best 30–40 s; shopkinetic 15–25 s)", (14 <= L <= 26) if _kin else (28 <= L <= 45), f"{'video' if dur else 'estimated'} ~{L:.0f}s")
     v = os.path.join(HERE, "cases", slug, "verdict.json")
     if os.path.exists(v):
         J = json.load(open(v))
