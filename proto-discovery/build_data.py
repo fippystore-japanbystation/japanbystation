@@ -300,6 +300,21 @@ AUDIT_FIX=[
  ("churaumi-aquarium","v","A full day from Naha (2–3 hours inside)","2–3 hours inside"),
  ("zamami-whale-watching","v","A full day from Naha (tour 1–2 hours)","Tour 1–2 hours"),
  ("harry-potter-studio","hl","Tickets online only, from the official site, for a timed entry; nothing sold at the door","Tickets online only, for a timed entry; nothing sold at the door"),
+ # Ling 27 Dec 14:10: no Christmas events in Discover; market places link to the market guide; wrong photos out
+ ("nijo-market","g","sapporo-where-to-stay-first-trip","sapporo-where-locals-eat"),
+ ("kanemori","why","Hakodate's bay-side brick warehouses: shops, a beer hall and, in December, the Christmas Fantasy tree.","Hakodate's bay-side brick warehouses: shops and a beer hall."),
+ ("kanemori","hook","Hakodate's bay-side brick warehouses: shops, a beer hall and, in December, the Christmas Fantasy tree.","Hakodate's bay-side brick warehouses: shops and a beer hall."),
+ ("kanemori","ot.worth","Hakodate's evening walk: the bay, the warehouses and, in December, the floating Christmas tree.","Hakodate's evening walk: the bay and the warehouses."),
+ ("kanemori","ot.best","Dusk; fireworks at 18:00 during Christmas Fantasy.","Dusk."),
+ ("ashikaga-lights","why",", from Christmas trees to a new year show",""),
+ ("ashikaga-lights","hook",", from Christmas trees to a new year show",""),
+ ("ashikaga-lights","intro"," The show changes through the season, with a Christmas Fantasy from late November and a New Year Illumination from New Year's Day, and includes a lit rose garden and reflections on the water."," The show includes a New Year Illumination from New Year's Day, a lit rose garden and reflections on the water."),
+ ("ashikaga-lights","hl","Christmas Fantasy from late November; New Year Illumination from 1 January","New Year Illumination from 1 January"),
+ ("odori-park","intro","the White Illumination and Munich Christmas Market in December","the White Illumination in December"),
+ ("minoh-falls","intro","; on 24–27 December the falls are lit in Christmas colours",""),
+ ("nakanoshima-lights","intro"," Only one evening before Christmas? Come here for the mapping, then walk a stretch of Midosuji.",""),
+ ("midtown-ice-rink","img","https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tokyo_Midtown_Garden_Christmas_Illumination_20131225-1.jpg/960px-Tokyo_Midtown_Garden_Christmas_Illumination_20131225-1.jpg",""),
+ ("midtown-ice-rink","credit","Photo: 掬茶, CC BY-SA 3.0, via Wikimedia Commons",""),
 ]
 def _audit_fix(places):
     import re as _re
@@ -319,6 +334,26 @@ def _audit_fix(places):
                 elif isinstance(cur,str) and old in cur:
                     ok=True; o[k]=cur.replace(old,new).strip()
         if not ok: print("audit-fix skipped:",i,f)
+    # Ling 27 Dec 14:10: Christmas events are out of Discover (a separate page later). The 7 Christmas places are hidden
+    # (make.py sends their old links to the city), and Christmas sentences leave the other places.
+    XHIDE={"shiba-xmas","roppongi-xmas","midtown-lights","sky-xmas","tenshiba-xmas","munich-xmas","hakodate-xmas"}
+    XKEEP={"blue-pond","santa-maria-cruise"}   # Biei's "Christmas Tree" is a tree; Santa Maria is a ship
+    def _nox(t):
+        if "Christmas" not in t or "Christmas and New Year" in t: return t
+        parts=_re.split(r"(?<=[.!?])\s+(?=[A-Z])",t); keep=[x for x in parts if "Christmas" not in x]
+        return " ".join(keep) if keep else t
+    for p in places:
+        if p["id"] in XHIDE: p["hidden"]=True; continue
+        if p["id"] in XKEEP: continue
+        for k in ("why","hook","intro"):
+            if isinstance(p.get(k),str): p[k]=_nox(p[k])
+        if isinstance(p.get("ot"),dict):
+            for k,v in list(p["ot"].items()):
+                if isinstance(v,str): p["ot"][k]=_nox(v)
+        if isinstance(p.get("hl"),list): p["hl"]=[x for x in p["hl"] if "Christmas" not in x]
+        if isinstance(p.get("av"),dict) and isinstance(p["av"].get("events"),list): p["av"]["events"]=[e for e in p["av"]["events"] if "Christmas" not in str(e.get("name") if isinstance(e,dict) else e)]
+        for k in ("why","hook","intro"):
+            if "Christmas" in (p.get(k) or "") and "Christmas and New Year" not in p[k]: print("christmas left:",p["id"],k)
     for p in places:   # S153: "Fukuoka Tower (234 m, on the beach at Momochi)" -> "Fukuoka Tower"; the description already is the hook line
         if p.get("region") in ("fukuoka","okinawa","nagoya") and p.get("ty")!="station":
             m=_re.match(r"^(.{6,}?)\s+\(([^()]{12,})\)$",p["n"])

@@ -63,7 +63,7 @@ def _clean_inner(h):
 def build(src_discover, out_discover, guide_titles=None):
     data = json.load(open(os.path.join(src_discover, "data.json")))
     books = data.get("books", {})
-    places = [p for p in data["places"] if p.get("kind") == "place" and p.get("ty") not in SKIP_TY and not p.get("rest")]
+    places = [p for p in data["places"] if p.get("kind") == "place" and p.get("ty") not in SKIP_TY and not p.get("rest") and not p.get("hidden")]
     byreg = {}
     for p in places: byreg.setdefault(p.get("region") or "other", []).append(p)
     urls = []

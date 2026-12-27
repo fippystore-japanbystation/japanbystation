@@ -4,6 +4,25 @@
 import json,collections,html,os,hashlib
 from PIL import Image
 R='brain/discover-worlds/';O='site/discover/';d=json.load(open('site/discover/data.json'));B=d['books'];D={p['id']:p for p in d['places']};SC=json.load(open(R+'scenes/out.json'))
+# Ling 27 Dec 14:10: a dated event that is over gets no page, no card and no booking button (its old links open the city); Christmas places are hidden in build_data.py
+import datetime as _dt,re as _re
+for _p in d['places']:
+    _v=_p.get('av') or {}
+    if _v.get('kind')=='event' and _v.get('open') and all(o_[1]<_dt.date.today().isoformat() for o_ in _v['open']): _p['hidden']=True
+XKEEP={'blue-pond','santa-maria-cruise'}  # Biei's "Christmas Tree" is a tree; Santa Maria is a ship
+def nox(t):  # plain text: drop the sentences about Christmas events
+    if 'Christmas' not in t or 'Christmas and New Year' in t: return t
+    return ' '.join(x_ for x_ in _re.split(r'(?<=[.!?])\s+(?=[A-Z])',t) if 'Christmas' not in x_)
+def noxh(h):  # guide html: drop Christmas figures, headings, and sentences inside <p> / <li>
+    if 'hristmas' not in h: return h
+    h=_re.sub(r'<figure\b(?:(?!</figure>).)*?hristmas(?:(?!</figure>).)*</figure>','',h,flags=_re.S)
+    h=_re.sub(r'<(h[2-5])\b[^>]*>(?:(?!</\1>).)*hristmas(?:(?!</\1>).)*</\1>','',h,flags=_re.S)
+    def f(m):
+        t_=m.group(0)
+        if 'hristmas' not in t_ or 'Christmas and New Year' in t_: return t_
+        a_,b_=t_.index('>')+1,t_.rindex('<');keep=[x_ for x_ in _re.split(r'(?<=[.!?])\s+(?=[A-Z<])',t_[a_:b_]) if 'hristmas' not in x_];o_=' '.join(keep)
+        return t_[:a_]+o_+t_[b_:] if _re.sub('<[^>]*>','',o_).strip() and all(o_.count('<'+k_)==o_.count('</'+k_) for k_ in ('b','a','i','em','strong','span')) else ''
+    return _re.sub(r'<(p|li)\b[^>]*>(?:(?!</?\1\b).)*</\1>',f,h,flags=_re.S)
 cnt=collections.Counter(p['region'] for p in d['places'] if p.get('region') and not p.get('rest') and not p.get('hidden') and p.get('ty') not in('station','stay') and p.get('kind')!='foodgroup')
 # places.json: hours as numbers (17.5 = 17:30); good_from/good_to = when it is good to be there (inside opening hours); best = best start; area = places that share a day
 RL=json.load(open(R+'reels.json'));_W=json.load(open(R+'places.json'));W={c:{i:(v['good_from'],v['good_to'],v['best'],v['minutes'],v['name'])+((v['area'],) if v.get('area') else ()) for i,v in t.items() if i in D and not D[i].get('hidden')} for c,t in _W.items()}
@@ -125,11 +144,11 @@ def strip(kind,i,c):
     if kind=='hotel' and h: return f'<a class="mid" href="{h[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="mid-hotel"><span><b>Staying in {h[0]}?</b> Compare hotels by area and price for your dates.</span><i aria-hidden="true">›</i></a>'
     return f'<a class="mid" href="/shopping-guide/" data-w="mid-shop"><span><b>Shopping in Japan too?</b> We checked what\'s really cheaper there. The lists are free.</span><i aria-hidden="true">›</i></a>'
 def block(i,c,q,sheet,mid=True):
-    p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];ph=list(q.get('ph') or s.get('ph') or [])
+    p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];tx=tx if i in XKEEP else [y_ for y_ in map(nox,tx) if y_.strip()];ph=list(q.get('ph') or s.get('ph') or [])
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
     if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if x['u'] not in (p['im'],)][:2-len(ph)]
-    main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else p['n']);H=D[i].get('hl') or []
-    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
+    main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else p['n']);H=D[i].get('hl') or [];H=H if i in XKEEP else [y_ for y_ in H if 'Christmas' not in y_]
+    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];more=''.join(f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}' for b in bl)
     if not bl and p['tx'] and p['tx'] not in tx: more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
@@ -181,7 +200,7 @@ exec(open(R+'stay.py').read())  # hotel comparison pages (hotels.json)
 MP=json.load(open('proto-discovery/tools/dm_discover_map.json'))['map'];IN={i:c for c in ORD for i in W[c]};solo=set()
 for k,v in MP.items():
     i=v.get('place') if isinstance(v,dict) and v.get('ready') and v.get('reviewed') else None
-    if not i or k in DK or v.get('guide') in DG or i not in D: continue
+    if not i or k in DK or v.get('guide') in DG or i not in D or D[i].get('hidden'): continue
     if i in IN: DK[k]=f'{IN[i]}/?see={i}'
     elif D[i].get('region') in CITY and os.path.exists(O+f'pl/{i}.json') and json.load(open(O+f'pl/{i}.json')).get('sum'): DK[k]=f'{D[i]["region"]}/{i}/';solo.add(i)
 solo|={u.split('/')[1] for u in list(DG.values())+list(DK.values()) if u.count('/')==2 and u not in PG and u.split('/')[1] in D}
@@ -189,7 +208,12 @@ for p in d['places']:  # Ling 26 Dec 12:13: all old places first, new ones later
     i=p['id']
     if i in IN or p.get('hidden') or p.get('rest') or p.get('kind')=='foodgroup' or p.get('ty')=='station' or p.get('region') not in CITY: continue
     if os.path.exists(O+f'pl/{i}.json') and json.load(open(O+f'pl/{i}.json')).get('sum'): solo.add(i)
-json.dump({**{i:f'{c}/?see={i}' for i,c in IN.items()},**{i:f"{D[i]['region']}/{i}/" for i in solo}},open(O+'to.json','w'),separators=(',',':'))
+GONE={p['id']:p['region'] for p in d['places'] if p.get('hidden') and p.get('region') in CITY and p['id'] not in IN and p['id'] not in solo and not p.get('rest') and p.get('ty')!='station'}
+json.dump({**{i:f'{c}/' for i,c in GONE.items()},**{i:f'{c}/?see={i}' for i,c in IN.items()},**{i:f"{D[i]['region']}/{i}/" for i in solo}},open(O+'to.json','w'),separators=(',',':'))
+for i,c in GONE.items():  # the old page address stays alive and opens the city
+    if os.path.isdir(O+f'{c}/{i}'): open(O+f'{c}/{i}/index.html','w').write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>{esc(CITY[c]["name"])} · Discover Japan</title><link rel="canonical" href="https://japanbystation.com/discover/{c}/"><meta http-equiv="refresh" content="0; url=/discover/{c}/"><script>location.replace("/discover/{c}/")</script></head><body><p><a href="/discover/{c}/">Look around {esc(CITY[c]["name"])}</a></p></body></html>')
+    if os.path.exists(O+f'sh/{i}.json'): os.remove(O+f'sh/{i}.json')
+print('gone (hidden or over), old links open the city:',' '.join(sorted(GONE)))
 for i in sorted(solo): p_=T(i,D[i]['region'])[4];reel(D[i]['region'],i,dict(title=p_,desc=(D[i].get('hook') or p_),places={i:{}}))
 for u in list(DG.values())+list(DK.values()): assert not u or ('?see=' in u and u.split('=')[1] in IN) or u in PG,u
 NP=[i for i in sorted(solo) if '<img' not in open(O+f"{D[i]['region']}/{i}/index.html").read()];print('clock lists stripped by rule (all):',sorted(set(LEFT)));print('single pages without a photo:',len(NP),' '.join(NP))

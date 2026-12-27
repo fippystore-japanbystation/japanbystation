@@ -895,8 +895,11 @@ function search() {
     if (!it.has("daytrip")) body += gBlock();
   } else body += gBlock();
   if (gOut.length && !c.route && !c.near) body += `<details class="all"><summary>Similar in other regions (${gOut.length})</summary><div class="glist">${gOut.slice(0, 8).map(([s]) => glink(s)).join("")}</div></details>`;
+  /* Ling 27 Dec (audit W1): search covers every city, not only the one picked; the picked city comes first */
+  if (!c.route && !c.near && !c.from && !c.area && toks.length) { const oth = ALLP.filter(p => p.region !== RGN && REGIONS[p.region] && !REGIONS[p.region].hidden && !p.rest && p.kind !== "foodgroup" && p.kind !== "station" && p.kind !== "stay" && !(p.av && p.av.kind === "event" && evInfo(p) && evInfo(p).st === "past")).map(p => [p, sc([p.n, (p.al || []).join(" "), p.area, p.why, p.tags.join(" ")].join(" "), p.n + " " + p.area) + (isTopic(p) ? 6 : 0)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).map(x => x[0]); const orow = p => lrow(p, REGIONS[p.region].name + " · " + p.area + " · " + p.v, R);
+    if (oth.length) body += `<div class="grp">In other cities (${oth.length})</div>${oth.slice(0, 8).map(orow).join("")}${oth.length > 8 ? `<details class="all"><summary>${Math.min(oth.length, 40) - 8} more</summary>${oth.slice(8, 40).map(orow).join("")}</details>` : ""}` }
   if (!body.trim()) body = `<div class="empty">Nothing matches “${esc(q)}” yet. Try fewer words, or <a class="lnk" href="#/explore">explore by interest</a>.</div>`;
-  html += `<div class="narrow">${body}<p class="note">Searching ${Object.keys(D.guides).length} guides and ${D.places.length} ${esc(RC.name)} places, events and stations. Switch region at the top of Discover.</p></div>`;
+  html += `<div class="narrow">${body}<p class="note">Searching ${Object.keys(D.guides).length} guides and ${ALLP.filter(p => !p.rest && p.kind !== "foodgroup").length} places in every city. ${esc(RC.name)} comes first.</p></div>`;
   V().innerHTML = html;
 }
 
@@ -1253,7 +1256,7 @@ window.hideDemo = () => $("#demo").classList.add("hidden");
 // ---------- REGIONS (v3, 17 Dec 2026): Hokkaido, Osaka, Tokyo; Kyoto added 18 Dec ----------
 const TAGF = (...t) => p => t.some(x => p.tags.includes(x));
 const COLS_OS = [
-  { id: "lights", t: "Lights & Christmas Markets", kick: "Osaka this winter", s: "Free light-ups, markets and the castle after dark", f: TAGF("illumination", "xmas"), img: "nakanoshima-lights" },
+  { id: "lights", t: "Winter Lights", kick: "Osaka this winter", s: "Free light-ups and the castle after dark", f: TAGF("illumination", "xmas"), img: "nakanoshima-lights" },
   { id: "eat", t: "Food Experiences", s: "Markets, food streets and a guided food night", f: p => p.ty === "food" || p.tags.includes("food") && p.ty !== "station", img: "kuromon" },
   { id: "local", t: "Osaka Beyond Dotonbori", s: "Markets, shopping streets and shrines where Osaka actually lives", f: p => p.id !== "dotonbori" && (p.tags.includes("local") || p.tags.includes("market") || ["Tenma", "Kitahama", "Sumiyoshi"].includes(p.area)) && p.ty !== "station", img: "tenjinbashisuji" },
   { id: "views", t: "Views & Night", s: "Rooftops, towers and the city lit up", f: TAGF("views"), img: "umeda-sky" },
@@ -1265,7 +1268,7 @@ const COLS_OS = [
   { id: "sakura", t: "Cherry Blossom", s: "Where to go in early April", f: TAGF("sakura"), img: "kema-sakura" },
 ];
 const COLS_TK = [
-  { id: "lights", t: "Lights & Christmas Markets", kick: "Tokyo this winter", s: "Free light-ups and the markets, to 25 December", f: TAGF("illumination", "xmas"), img: "ao-no-dokutsu" },
+  { id: "lights", t: "Winter Lights", kick: "Tokyo this winter", s: "Free light-ups on winter evenings", f: TAGF("illumination", "xmas"), img: "ao-no-dokutsu" },
   { id: "eat", t: "Food Experiences", s: "Markets, monjayaki, old Edo dishes and sweets", f: p => p.ty === "food" || p.tags.includes("food") && p.ty !== "station", img: "tsukiji" },
   { id: "local", t: "A Different Side of Tokyo", s: "Old shopping streets, temple markets and quiet gardens", f: p => p.tags.includes("local") || ["Yanaka", "Kiyosumi", "Monzen-Nakacho", "Ningyocho", "Togoshi", "Tsukishima", "Ryogoku"].includes(p.area), img: "yanaka-ginza" },
   { id: "views", t: "Views & Night", s: "Towers, rooftops and the crossing", f: TAGF("views"), img: "shibuya-sky" },
@@ -1328,7 +1331,7 @@ const REGIONS = {
     START: { "st-osaka": "Osaka / Umeda", "st-namba": "Namba", "st-shinosaka": "Shin-Osaka", "st-tennoji": "Tennoji" },
     AREAS: { "": "All of Osaka", kita: "Umeda & Kita", minami: "Namba & Minami", castle: "Castle, Tenma & Kitahama", south: "Tennoji & south", bay: "Bay area & USJ", out: "Day trips" },
     AREA_OF: p => ({ Umeda: "kita", "Shin-Osaka": "kita", Nakanoshima: "kita", Namba: "minami", "Osaka Castle": "castle", Tenma: "castle", Kitahama: "castle", Tennoji: "south", Sumiyoshi: "south", "Bay Area": "bay" })[p.area] || "out",
-    COLS: COLS_OS, SUBS: [["illumination", "Lights"], ["xmas", "Christmas"], ["food", "Food"], ["views", "Views"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["market", "Markets"], ["daytrip", "Day trips"]],
+    COLS: COLS_OS, SUBS: [["illumination", "Lights"], ["food", "Food"], ["views", "Views"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["market", "Markets"], ["daytrip", "Day trips"]],
     STEPS: [["when", "When should I go?", "Winter is lights and markets; cherry blossom peaks in early April.", ["osaka-in-january-2027", "osaka-winter-lights-2026", "osaka-cherry-blossom-spots-by-station"]],
       ["days", "How many days do I need?", "", ["osaka-one-extra-day-kobe-nara-kyoto-himeji", "osaka-half-day-free-4-escapes"], "daytrip"],
       ["stay", "Where should I stay?", "", ["osaka-hotels-by-budget", "namba-or-tennoji-30000-yen", "nakazakicho-vs-umeda-hotel", "osaka-night-owls"]],
@@ -1341,7 +1344,7 @@ const REGIONS = {
       umeda: { city: "Umeda", st: "st-osaka", hero: "umeda-sky", heroG: "osaka-station-vs-umeda", r: 1.6, intro: "Osaka Station and the Umeda stations around it. Distances below are straight-line from Osaka Station, not door to door." } },
     hero: { t: "Discover Osaka", s: "Vibrant streets, historic neighbourhoods and unforgettable escapes beyond the city.", cta: "Explore Osaka", img: "img/hero-osaka.jpg", imgM: "img/hero-osaka-m.jpg", credit: "Photo: Jeremy de Blok, Pexels (Shinsekai)", pos: "50% 24%" },
     stories: [{ c: "daytrip", kick: "Half a day out", t: "Beyond Osaka", s: () => `${colPlaces(COL("daytrip")).length} waterfalls, valleys, castles and crafts by train.`, p: "minoh-falls", g: "minoh-falls-autumn-afternoon" },
-      { c: "lights", kick: "Osaka this winter", t: "Lights & Christmas Markets", s: () => `${colPlaces(COL("lights")).length} free light-ups and markets from our guides.`, p: "nakanoshima-lights", g: "osaka-winter-lights-2026", months: [11, 12, 1, 2], events: 1 },
+      { c: "lights", kick: "Osaka this winter", t: "Winter Lights", s: () => `${colPlaces(COL("lights")).length} free light-ups from our guides.`, p: "nakanoshima-lights", g: "osaka-winter-lights-2026", months: [11, 12, 1, 2], events: 1 },
       { c: "sakura", kick: "Osaka in spring", t: "Cherry Blossom", s: () => `${colPlaces(COL("sakura")).length} spots, by station.`, p: "kema-sakura", g: "osaka-cherry-blossom-spots-by-station", months: [3, 4] },
       { c: "local", kick: "Where Osaka lives", t: "Osaka Beyond Dotonbori", s: () => `${colPlaces(COL("local")).length} markets, shopping streets and shrines.`, p: "tenjinbashisuji", g: "tenma-tenjinbashisuji-local-guide" }],
     feel: ["local", "eat", "views", "kids", "rainy", "free", "lights", "markets"], beyond: ["daytrip"], beyondT: "Half a day out of the city", beyondS: "Waterfalls, valleys and castles by train.",
@@ -1353,7 +1356,7 @@ const REGIONS = {
     START: { "st-tokyo": "Tokyo Station", "st-shinjuku": "Shinjuku", "st-shibuya": "Shibuya", "st-ueno": "Ueno", "st-asakusa": "Asakusa", "st-ikebukuro": "Ikebukuro" },
     AREAS: { "": "All of Tokyo", west: "Shinjuku, Shibuya & Harajuku", central: "Tokyo Station, Marunouchi & Tsukiji", east: "Asakusa, Ueno & Yanaka", river: "Kiyosumi, Ryogoku & Tsukishima", south: "Roppongi, Shiba & Toyosu", out: "Day trips" },
     AREA_OF: p => ({ Shinjuku: "west", Shibuya: "west", Harajuku: "west", Setagaya: "west", "Naka-Meguro": "west", "Tokyo Station": "central", Marunouchi: "central", Tsukiji: "central", Kudanshita: "central", Ningyocho: "central", Yotsuya: "central", Suidobashi: "central", Asakusa: "east", Ueno: "east", Yanaka: "east", Komagome: "east", Oshiage: "east", Kiyosumi: "river", "Monzen-Nakacho": "river", Ryogoku: "river", Tsukishima: "river", Roppongi: "south", Shiba: "south", Toyosu: "south", Azabudai: "south", "Tokyo Bay": "south", Togoshi: "south" })[p.area] || "out",
-    COLS: COLS_TK, SUBS: [["illumination", "Lights"], ["xmas", "Christmas"], ["food", "Food"], ["views", "Views"], ["temple", "Temples"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["daytrip", "Day trips"]],
+    COLS: COLS_TK, SUBS: [["illumination", "Lights"], ["food", "Food"], ["views", "Views"], ["temple", "Temples"], ["kids", "With kids"], ["rainy", "Rainy day"], ["free", "Free"], ["daytrip", "Day trips"]],
     STEPS: [["when", "When should I go?", "Winter is clear skies, lights and Fuji views; cherry blossom peaks in late March.", ["tokyo-in-january-2027", "tokyo-winter-illuminations-2026", "tokyo-cherry-blossom-spots-by-station"]],
       ["days", "How many days do I need?", "", ["tokyo-one-extra-day-nikko-hakone-fuji-kamakura", "tokyo-half-day-kamakura-yokohama-kawagoe-odaiba"], "daytrip"],
       ["stay", "Where should I stay?", "", ["tokyo-where-to-stay-first-trip", "shinjuku-which-station", "tokyo-last-train-times-and-where-to-stay"]],
@@ -1369,7 +1372,7 @@ const REGIONS = {
       asakusa: { city: "Asakusa", st: "st-asakusa", hero: "sensoji", heroG: "sensoji-morning-or-evening", r: 1.5, intro: "Senso-ji morning or night, old Edo food and the river. Distances below are straight-line from Asakusa Station." } },
     hero: { t: "Discover Tokyo", s: "Iconic skylines, hidden neighbourhoods and remarkable day trips beyond the city.", cta: "Explore Tokyo", img: "img/hero-tokyo.jpg", imgM: "img/hero-tokyo-m.jpg", credit: "Photo: Phil Evenden, Pexels (Tokyo)", pos: "50% 50%", posM: "40% 50%" },
     stories: [{ c: "daytrip", kick: "One more day", t: "Beyond Tokyo", s: () => `${colPlaces(COL("daytrip")).length} day trips: Fuji, Kamakura, Hakone, Nikko and more.`, p: "chureito", g: "mt-fuji-lake-kawaguchi-one-day-from-tokyo" },
-      { c: "lights", kick: "Tokyo this winter", t: "Lights & Christmas Markets", s: () => `${colPlaces(COL("lights")).length} light-ups and markets from our guides.`, p: "ao-no-dokutsu", g: "tokyo-winter-illuminations-2026", months: [11, 12, 1, 2], events: 1 },
+      { c: "lights", kick: "Tokyo this winter", t: "Winter Lights", s: () => `${colPlaces(COL("lights")).length} light-ups from our guides.`, p: "ao-no-dokutsu", g: "tokyo-winter-illuminations-2026", months: [11, 12, 1, 2], events: 1 },
       { c: "sakura", kick: "Tokyo in spring", t: "Cherry Blossom", s: () => `${colPlaces(COL("sakura")).length} spots, by station.`, p: "chidorigafuchi", g: "tokyo-cherry-blossom-spots-by-station", months: [3, 4] },
       { c: "local", kick: "Old Tokyo", t: "A Different Side of Tokyo", s: () => `${colPlaces(COL("local")).length} old shopping streets, temple markets and gardens.`, p: "yanaka-ginza", g: "yanaka-ginza-which-direction" }],
     feel: ["local", "temples", "views", "eat", "kids", "rainy", "free", "lights"], beyond: ["daytrip"], beyondT: "One more day out of Tokyo", beyondS: "Fuji, Kamakura, Hakone and Nikko.",
@@ -1491,6 +1494,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=56").then(r => r.json()).then(d => { D = d; ALLP = D.places; ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=57").then(r => r.json()).then(d => { D = d; ALLP = D.places.filter(p => !p.hidden); /* Ling 27 Dec: Christmas events are out */ ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
