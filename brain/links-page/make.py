@@ -7,7 +7,7 @@ SP=' target="_blank" rel="sponsored noopener"'
 ROWS=[(['DISCOVER JAPAN','DISCOVER OSAKA','DISCOVER KYOTO','DISCOVER TOKYO'],'Walk through six cities, plan your day','/discover/',0,'#ffcf3f','discover'),
 (['SHOPPING GUIDE'],"What's really worth buying in Japan",'/shopping-guide/',0,'#ff6fae','shopping'),
 (['SAPPORO TRIPS'],'Three winter day trips, compared','/sapporo-winter-day-trips-to-book',0,'#8fe0f5','sapporo'),
-(['COMFY HOTELS'],'Come back to a soft bed after 20,000 steps','/discover/where-to-stay/',0,'#6fa8ff','hotels'),
+(['COMFY HOTELS'],'A soft bed after 20,000 steps','/discover/where-to-stay/',0,'#6fa8ff','hotels'),
 (['TOURS'],'Activities that turn a trip into memories','https://klook.tpx.lu/p5bSJwgi',1,'#ff8a5c','tours'),
 (['AIRPORT RIDE'],'Fixed price, booked before you land','https://tpx.lu/zuoweYi4',1,'#7fd99a','transfer'),
 (['ESIM'],'Online the moment you land','https://klook.tpx.lu/8HEpdIOt',1,'#c3a6ff','esim')]
