@@ -2629,7 +2629,7 @@ ROTATION POINTER: Tokyo next id = gyoku-shibuya (Tokyo index 154 of 232, restaur
 TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 178 · lap 2 so far 250 ids seen, 205 scored, 153 passing all checks, 201 of 205 with a booking / interest box, enough info on all 30 today. TODAY 28 Dec: 40 pages checked in one run, 30 scored, 15 passing.
 LOG LENGTH: roll runs 11–19 (25 Dec) into a summary on 28 Dec evening.
 
-### 28 Dec 2026, 04:50–05:45 MYT — run 25 (LIVE after the deploy, see the last line), walk-throughs + 40 pages + FIXES
+### 28 Dec 2026, 04:50–05:15 MYT — run 25 (LIVE, verified by curl 05:12: /discover/osaka/den-den-town/, sh/yakatabune.json and sh/hoheikyo.json carry the fixes; app.js?v=70, app.css?v=37 unchanged; commits "Discover audit: 28 Dec 05:40" on studio and main), walk-throughs + 40 pages + FIXES
 Last other Discover commit 02:12 (the audit's own log); content run 00:45; nothing newer at the pull. GA / Clarity: 0 requests finished in all 5 visitors (4–22 aborted each) and in every local check. No horizontal scroll at 390 or 1440, no page errors (only the harmless "ViewTransition" notice). Nothing blocks visitors; no message to Ling. PACE CUT note of run 24 still stands (the task still fires).
 VISITORS (live site):
 1. Phone, Tokyo date night from 18:30 (21 places): doors → Tokyo → Monja Street, Yakatabune dinner boat, Tokyo Tower pop-ups → keep 3 → My day.
