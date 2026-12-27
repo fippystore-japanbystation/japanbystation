@@ -239,20 +239,25 @@ For EVERY new guide, also write TWO Facebook posts as `site/fbposts/<id>.json` �
 - HOOK GATE (Ling, 26 Nov 00:34: "still 7 a day, but put a very strong, very RELATED hook up front"). This sits next to ONE STORY at the top of the Reel rules.
   * DATA (25 Nov snapshot): winners = a specific situation or problem + a concrete payoff. Night owls 1,286 reach (9.5 s average watch, 16 saves, 9 shares), Namba 404, Kuromon alternative 323, Sapporo winter 276–388. Losers stayed at 120–160 reach (4.5–6 s watch, 0–1 saves): generic stay-area or A-or-B hooks ("A few days in Kyoto?", "Quiet mornings near Shibuya?", "Four friends: apartment or 2 rooms?", "Solo on ¥5,000?"). IG decides a Reel's fate in its first day: if the hook loses people in 2 seconds, it never leaves the test group.
   * Before rendering, write 5 hook candidates and score each one yes/no on these 5 checks. Only a 5/5 hook ships:
-    1. RELATED: cover title = opening title on screen = first shot = the ONE promise. The VOICE does NOT read that title (Ling 27 Dec 10:48, see OPENING: TITLE AND VOICE ARE DIFFERENT). The first frame shows exactly what the hook says (food hook = the dish on screen at 0.0 s; snow hook = snow).
+    1. RELATED: cover title = opening title on screen = first shot = the ONE promise. The VOICE does NOT read that title (Ling 27 Dec 10:48, see OPENING: SAME TOPIC, DIFFERENT WORDS). The first frame shows exactly what the hook says (food hook = the dish on screen at 0.0 s; snow hook = snow).
     2. PAYOFF IN 2 SECONDS: it names something people want (a dish, an experience, a view, a fix for a real problem), not just an area name.
     3. SPECIFIC: a stranger knows after one read who it's for and what they get.
     4. TENSION: a mistake, a surprise, a contrast, a number or "most people miss": a reason to need the next 3 seconds.
     5. SAVEABLE BODY: the Reel then delivers 2+ named things worth saving (places to eat, an experience, a route), all on the guide page.
   * If no candidate gets 5/5, change the angle (lead with the best food or experience on that page) instead of shipping a weak hook. "Where to stay" is never the hook: the area goes in the middle or the caption.
-  * OPENING: TITLE AND VOICE ARE DIFFERENT (Ling 27 Dec 10:48: "开始的句子和标题都一样…不要再跟重复一样的话，几秒钟浪费了"). This beats every older line or example where the voice says the title. From now on, all new Reels, every format:
-    - The title on screen names the topic (max 8 words, readable in one second). People read it by themselves.
-    - The voice starts at once with the NEXT thing: the reason, what happens if you don't, or the surprising fact (max 9 words). Then point 1.
-    - Never read the title out loud, not even in other words. No filler either ("Here's why", "Let me explain", "You need to know this").
-    - The first spoken line must make sense while you look at the title, and must be a checked fact from the guide.
-    - Examples: "Taxi in Japan? / Don't touch the door" -> voice "The driver opens it for you." · "Never stand chopsticks / in your rice" -> "It looks like a Japanese funeral." · "Bus in Japan? / Don't pay when you board" -> "You pay when you get off." · "Which Namba?" -> "Four stations in Osaka share that name." · Skip / Go here: title "Kanazawa in winter? / Skip these 3, go here" -> the voice goes straight to number one, no opening sentence needed beyond a few words.
-    - Point 1 may not repeat the opening line either. The opening line replaces words, it doesn't add seconds: point 1 still starts by ~3 s.
-    - Grader Q19 fails a new Reel when more than a third of the title's words are spoken in the opening. Rewrite the spoken line, not the title.
+  * OPENING: SAME TOPIC, DIFFERENT WORDS (Ling 27 Dec 10:48 + 10:53). This beats every older line or example where the voice reads the title. All new Reels, every format:
+    - TITLE on screen: a clear, full sentence or question that says WHAT and WHERE (max 9 words). Someone who only sees the title knows the topic. Never a fragment such as "Which Namba?".
+    - VOICE: says the same topic again in OTHER words and adds one new thing (the reason or the surprising fact), max 8 words. It names the thing itself (taxi doors, chopsticks, the Kyoto bus), so someone who only LISTENS, or never read the title, also knows the topic.
+    - WRONG 1: reading the title out loud (wastes 2-3 seconds). WRONG 2 (Ling 10:53: "跟内容扯不上，完全不知道里面在说什么"): a line that only works with the title, e.g. "The driver opens it for you.", "You pay when you get off.", "It looks like a funeral.": no it / that / this / they without naming the thing.
+    - TEST before rendering: cover the title and read only the spoken line; then cover the line and read only the title. Both must be clear on their own.
+    - Examples (title -> voice):
+      "Don't touch the door of a Japanese taxi" -> "Japanese taxi doors open and close by themselves."
+      "Never stand your chopsticks in the rice" -> "Chopsticks standing in rice mean a funeral."
+      "Don't pay when you board a bus in Japan" -> "On many Japanese buses, you pay last."
+      "Your Osaka hotel is near Namba. Which Namba?" -> "Osaka has four stations called Namba."
+      "Can you take suitcases on a Kyoto bus?" -> "Kyoto buses can refuse big suitcases."
+    - Point 1 goes on from there and does not say the opening again. Point 1 still starts by ~3 s. No filler ("Here's why", "Let me explain").
+    - Grader Q19 checks two things: the voice names the topic of the title, and it brings at least two new words of content.
   * First spoken word at 0.0–0.3 s (no silent intro, no logo), first cut within 1.5 s, the hook text big on screen from frame 1.
   * Write the hook type in the spec ("hook_type") and log 24 h reach + average watch in PERF.md. Every 7 days, drop the weakest hook type and do more of the best.
 - ONE STORY, ONE PROMISE (Ling, 25 Nov 23:33, about "Quiet mornings near Shibuya? / Don't leave Shibuya" over night crowds, ending "DM us YOYOGI"): this beats every other Reel rule.
@@ -3998,7 +4003,7 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
   MEDIA BRANCH FULL: add-reel's orphan rebuild of the media branch failed ("pack exceeds maximum allowed size (2.00 GiB)": it keeps every queue item, posted ones too, 2.1 GB). This run pushed the new mp4 as an ordinary commit on top of origin/media; jbs.py add_reel now falls back to that automatically (nothing deleted). MAIN CHAT: decide whether add_reel may drop videos of Reels posted more than N days ago, or the branch keeps growing (each incremental commit stays in history).
   Footage notes: Pexels 31387233 / 31387396 = tonkotsu bowls with noodles lifted (31387396 already a clip in japanese-restaurant-3-mistakes), 32079491 = Fukuoka river + city (daytime, calm, 4K → scale), 33400919 = shoyu-style bowl being garnished (vertical, not tonkotsu). No Pexels mentaiko video. Commons: Ganso Nagahamaya — Cheng-en Cheng 2014 entrance at night + bowl (CC BY-SA 2.0), 経済特区 2022 series IMG_20220116_192521_01–08 (bowl, condiments, storefront at night; CC BY-SA 4.0), Muyo storefront by day; mentaiko — 明太子キオスク 2010 (Hakata station kiosk, くーさん CC BY 2.0), Chester Siu box (PD), Karashimentaiko 001 (Ocdp CC0), ayustety bowl (CC BY-SA 2.0), Mentai-don (Masahiko OHKUBO CC BY 2.0; only the 960px thumb downloads). No Commons photo of Mentaiju. "Fukuoka City Fish Market Center" photos are grey office buildings — not useful.
 
-## MAIN CHAT 27 Dec 11:00: REELS OPENING CHANGED (Ling 10:48) — READ FIRST
-- All of the last 60 Reels said their title out loud. That wasted the first 2-3 seconds. From the next Reel on: title on screen, voice says something NEW. Full rule + examples: HOOK GATE, "OPENING: TITLE AND VOICE ARE DIFFERENT". Grader Q19 checks it.
+## MAIN CHAT 27 Dec 11:10: REELS OPENING CHANGED (Ling 10:48, corrected 10:53) — READ FIRST
+- The last 60 Reels said their title out loud and wasted 2-3 seconds. From the next Reel on: a clear title on screen, and the voice says the SAME TOPIC in other words plus one new thing. Both must be clear on their own. Full rule + examples: HOOK GATE, "OPENING: SAME TOPIC, DIFFERENT WORDS". Grader Q19 checks it. (An 11:00 version of this rule said "the voice goes to the next thing": withdrawn.)
 - Reels that are already rendered and waiting stay as they are. The scripts in brain/hotels/osaka-kyoto-hotels.md have the new openings.
 - Log it: spec "opening": "split" for the new kind. After 48 h compare views, average watch and 3-second hold with the old kind (say-the-title) in PERF.md, and tell the main chat after the first 8.

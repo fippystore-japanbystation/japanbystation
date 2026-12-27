@@ -6,10 +6,10 @@ Every city gets its OWN worry and its own drawing; never repeat the suitcase-in-
 - Facts read 27 Dec: swissotel / osaka-info.jp / hotels.com (26 m2), Fraser official + nipponstays (77 m2), osaka-info.jp (Zentis walks, laundry, free coffee), Rakuten + Agoda (Granvia), uds-hotels.com (Kanra).
 
 ## REELS (one each; own drawn animation from the page's scene idea + city footage; no hotel photos; 30-40 s; ending "Comment DM")
-OSAKA, slug osaka-hotel-near-namba-which-namba. On-screen opening: "Which Namba?"
-(new opening rule 27 Dec: the voice does not say the title)
-"Four stations in Osaka share that name. The airport train only stops at one, Nankai Namba. The others are a walk away, underground, with your suitcases. So before you book, type Nankai Namba into your map, not just Namba, and check the walk to the hotel. Swissotel Nankai is right above that station, so you get off the train and take the lift. Travelling as four, or want good food without the Dotonbori crowd? We picked one for each. Comment DM and we'll send you all three."
-KYOTO, slug kyoto-hotel-suitcases-on-the-bus. On-screen opening: "Suitcases on a Kyoto bus?"
-(new opening rule 27 Dec: the voice does not say the title)
-"The driver can say no. If your bags are too big, you wait on the pavement while the bus leaves. So pick a hotel you can reach without a bus. Look for two things. It's a short walk from Kyoto Station, or it's near the Karasuma Line, the subway that runs straight up from the station. Hotel Granvia is inside the station, so you never step outside with your bags. We also picked one for a family of four, and one with tatami and a wooden bath. Comment DM and we'll send you all three."
+OSAKA, slug osaka-hotel-near-namba-which-namba. On-screen title: "Your Osaka hotel is near Namba. Which Namba?"
+(opening rule 27 Dec: same topic, other words, clear without the title)
+"Osaka has four stations called Namba. The airport train only stops at one, Nankai Namba. The others are a walk away, underground, with your suitcases. So before you book, type Nankai Namba into your map, not just Namba, and check the walk to the hotel. Swissotel Nankai is right above that station, so you get off the train and take the lift. Travelling as four, or want good food without the Dotonbori crowd? We picked one for each. Comment DM and we'll send you all three."
+KYOTO, slug kyoto-hotel-suitcases-on-the-bus. On-screen title: "Can you take suitcases on a Kyoto bus?"
+(opening rule 27 Dec: same topic, other words, clear without the title)
+"Kyoto buses can refuse big suitcases. Then you wait on the pavement while the bus leaves. So pick a hotel you can reach without a bus. Look for two things. It's a short walk from Kyoto Station, or it's near the Karasuma Line, the subway that runs straight up from the station. Hotel Granvia is inside the station, so you never step outside with your bags. We also picked one for a family of four, and one with tatami and a wooden bath. Comment DM and we'll send you all three."
 NEXT CITIES (main chat): Sapporo, then Fukuoka. Sapporo worry idea: pulling suitcases through snow. Fukuoka: Hakata or Tenjin.
