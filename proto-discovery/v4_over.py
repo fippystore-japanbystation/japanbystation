@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "omoide-yokocho": "Grab a Stool in Shinjuku's Lantern-Lit Yakitori Alley",
+ "ginza": "Walk Ginza's Car-Free Main Street Past the Wako Clock",
+ "nakano-broadway": "Hunt Rare Figures and Old Manga at Nakano Broadway",
+ "senkyaku-banrai": "Warm Your Feet in a Free Hot-Spring Bath Over Tokyo Bay",
+ "solaniwa-onsen": "Soak in Open-Air Hot-Spring Baths in a Yukata at Solaniwa",
+ "gangoji": "See Japan's Oldest Roof Tiles at Gango-ji in Naramachi",
+ "atoa-kobe": "Walk Through Light Art and Giant Fish Tanks at Kobe's átoa",
+ "kurokabe-square": "Browse Glass Studios in Nagahama's Old Castle Town",
+ "yunokawa-onsen": "Soak by the Sea in Hakodate's Hot-Spring Town",
  "akihabara": "Dig Through Anime, Games and Retro Shops in Akihabara",
  "harajuku-takeshita": "Eat a Crepe and Shoot Purikura on Takeshita Street",
  "ueno-park": "Spend a Day Among Museums, a Zoo and a Lotus Pond in Ueno Park",
@@ -228,6 +237,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "omoide-yokocho": dict(walk="About 2 min on foot from Shinjuku Station (West side)"),
+ "ginza": dict(walk="Next to Ginza Station; about 5 min on foot from JR Yurakucho Station"),
+ "nakano-broadway": dict(walk="About 5 min on foot from JR Nakano Station (Chuo Line)"),
+ "senkyaku-banrai": dict(walk="About 4 min on foot from Shijo-mae Station (Yurikamome)"),
+ "solaniwa-onsen": dict(walk="Right next to Bentencho Station"),
+ "gangoji": dict(walk="About 15 min on foot from Kintetsu Nara Station; about 20 min from JR Nara"),
+ "atoa-kobe": dict(walk="About 15 min on foot from Motomachi Station; about 18 min from Sannomiya"),
+ "kurokabe-square": dict(walk="About 5 min on foot from JR Nagahama Station"),
+ "yunokawa-onsen": dict(walk="About 30 min by tram from JR Hakodate Station"),
  "akihabara": dict(walk="About 5 min on foot from JR Akihabara Station (Electric Town exit)"),
  "harajuku-takeshita": dict(walk="Starts across the road from JR Harajuku Station (Takeshita exit)"),
  "ueno-park": dict(walk="About 5 min on foot from JR Ueno Station (Park exit)"),

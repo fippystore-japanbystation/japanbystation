@@ -34,7 +34,11 @@
  "amerikamura":{"good_from": 12, "good_to": 20, "best": 15, "minutes": 90, "name": "Amerikamura"},
  "shinsaibashi-suji":{"good_from": 11, "good_to": 20, "best": 11, "minutes": 90, "name": "Shinsaibashi-suji"},
  "shinsekai":{"good_from": 11, "good_to": 21, "best": 17, "minutes": 90, "name": "Shinsekai"},
- "nakazakicho":{"good_from": 12, "good_to": 18, "best": 14, "minutes": 90, "name": "Nakazakicho"}
+ "nakazakicho":{"good_from": 12, "good_to": 18, "best": 14, "minutes": 90, "name": "Nakazakicho"},
+ "solaniwa-onsen":{"good_from": 11, "good_to": 22, "best": 18, "minutes": 150, "name": "Solaniwa Onsen"},
+ "gangoji":{"good_from": 9, "good_to": 16.5, "best": 10, "minutes": 45, "name": "Gango-ji", "area": "Nara"},
+ "atoa-kobe":{"good_from": 10, "good_to": 18.5, "best": 14, "minutes": 105, "name": "átoa aquarium", "area": "Kobe"},
+ "kurokabe-square":{"good_from": 10, "good_to": 17.5, "best": 11, "minutes": 150, "name": "Kurokabe Square", "area": "Nagahama"}
 },
 "kyoto":{
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
@@ -96,7 +100,11 @@
  "akihabara":{"good_from": 11, "good_to": 20, "best": 14, "minutes": 150, "name": "Akihabara"},
  "harajuku-takeshita":{"good_from": 11, "good_to": 19, "best": 11, "minutes": 60, "name": "Takeshita Street"},
  "ueno-park":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 180, "name": "Ueno Park"},
- "inokashira-park":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 120, "name": "Inokashira Park, Kichijoji", "area": "Kichijoji"}
+ "inokashira-park":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 120, "name": "Inokashira Park, Kichijoji", "area": "Kichijoji"},
+ "omoide-yokocho":{"good_from": 16, "good_to": 22.5, "best": 18, "minutes": 60, "name": "Omoide Yokocho"},
+ "ginza":{"good_from": 11, "good_to": 20, "best": 13, "minutes": 150, "name": "Ginza"},
+ "nakano-broadway":{"good_from": 11, "good_to": 19.5, "best": 14, "minutes": 90, "name": "Nakano Broadway"},
+ "senkyaku-banrai":{"good_from": 10, "good_to": 21.5, "best": 16, "minutes": 120, "name": "Toyosu Senkyaku Banrai"}
 },
 "hokkaido":{
  "sankaku-market":{"good_from": 6, "good_to": 16, "best": 8, "minutes": 60, "name": "Sankaku Market", "area": "Otaru"},
