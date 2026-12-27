@@ -3982,3 +3982,4 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Only the main chat edits hotels.json, stay.py and the scenes.
 
 - 27 Dec 10:50 (Ling 09:38): hotel main page restyled: real photos, premium and calm, no cartoon pictures there. HOTELS is now number 4 of 7 (the middle) on /links.
+- 27 Dec (Ling 09:51), replaces the note above for the lower part: photo on top stays; the city cards are the moving drawings (wrong, then right), each on its own city backdrop. Last button: Book your preferred hotel. Reels about hotels may reuse this look.

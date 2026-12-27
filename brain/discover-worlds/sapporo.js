@@ -4,7 +4,7 @@ function fir(x,y,s){shade(x-.2,y-.2,.4,.4,.1);ln(P(x,y,0),P(x,y,.3*s),'#7a5436',
 function snowman(x,y,now){var p=P(x,y,0),a=Math.sin(now/260)*.45;shade(x-.18,y-.18,.36,.36,.1);ln([p[0]+6,p[1]-13],[p[0]+13,p[1]-19-a*6],'#7a5436',1.6);ln([p[0]-6,p[1]-13],[p[0]-12,p[1]-9],'#7a5436',1.6);dot([p[0],p[1]-6],8,'#eef4f8');dot([p[0],p[1]-6.500],7.400,'#fff');dot([p[0],p[1]-17],5.600,'#fff');X.fillStyle='#c2185b';X.fillRect(p[0]-5,p[1]-13.500,10,2.600);dot([p[0]-1.800,p[1]-18],.8,'#222');dot([p[0]+2,p[1]-18],.8,'#222');poly([[p[0],p[1]-17],[p[0]+5,p[1]-16],[p[0],p[1]-15.600]],'#f2802e');X.fillStyle='#33405f';X.fillRect(p[0]-5,p[1]-23,10,1.800);X.fillRect(p[0]-3.200,p[1]-28,6.400,5.500)}
 function cap2(x,y,w,d,z){box(x-.05,y-.05,z,w+.1,d+.1,.12,'#fff','#eaf2f8','#d8e4ee')}
 function lampS(x,y,now){ln(P(x,y,0),P(x,y,1.5),'#4a5568',2);var p=P(x,y,1.6),g=X.createRadialGradient(p[0],p[1],1,p[0],p[1],20);g.addColorStop(0,'rgba(255,216,130,.75)');g.addColorStop(1,'rgba(255,216,130,0)');X.fillStyle=g;X.fillRect(p[0]-20,p[1]-20,40,40);dot(p,3.600,'#fff0c2')}
-function scene(cur,e,first,now){X.clearRect(0,0,W,H);scale(26,.8);ox=W/2-(L-D)*A/2;oy=78;var i,j;slab(L,D,'#f4f8fb','#cbd9e6','#b2c4d4');
+function scene(cur,e,first,now){X.clearRect(0,0,W,H);scale(26,.8);ox=W/2-(L-D)*A/2;oy=86;var i,j;slab(L,D,'#f4f8fb','#cbd9e6','#b2c4d4');
  flat(0,2.55,.004,L,1.05,'#cfdae4');for(i=0;i<11;i++)flat(i*.88+.1,3.04,.006,.42,.06,'rgba(255,255,255,.9)');ln(P(0,2.8,.006),P(L,2.8,.006),'rgba(255,255,255,.75)',2);ln(P(0,3.35,.006),P(L,3.35,.006),'rgba(255,255,255,.75)',2);
  X.save();clipTo(L,D,7);
  // hotel in the tower on top of the station

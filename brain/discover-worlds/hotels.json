@@ -1,5 +1,5 @@
 {
- "_note": "Hotel comparison pages (Ling 26 Dec 23:03-23:20): worry first, how to choose, then three hotels that each fix a different worry. Rules: no room-type names, never say a hotel costs more, never write that we stayed. Photos from Expedia, so each hotel links ONLY to its own Expedia link. A page goes live only when every slug is active in affiliate/links.csv. 27 Dec 08:39 Ling: light background, easy to read, short paragraphs, pictures early, small animations. The page has its own light style (stay.py), not the city theme. 27 Dec 08:55 Ling: direct book buttons with the hotel names at the end, plus something useful; same idea for Osaka, Kyoto and other big cities. Each city has its OWN worry and its own drawing (scene). 27 Dec 09:14 Ling: main page /discover/where-to-stay/ (pick a city, Somewhere else = Expedia), red X / green tick buttons, Hokkaido + Fukuoka + Okinawa added. 09:38 Ling: the main page must look grown-up and premium, real photos, no cartoons; own look = night-to-dusk colours, Marcellus headings, navy buttons (city pages use the same colours and headings, and keep their drawing).",
+ "_note": "Hotel comparison pages (Ling 26 Dec 23:03-23:20): worry first, how to choose, then three hotels that each fix a different worry. Rules: no room-type names, never say a hotel costs more, never write that we stayed. Photos from Expedia, so each hotel links ONLY to its own Expedia link. A page goes live only when every slug is active in affiliate/links.csv. 27 Dec 08:39 Ling: light background, easy to read, short paragraphs, pictures early, small animations. The page has its own light style (stay.py), not the city theme. 27 Dec 08:55 Ling: direct book buttons with the hotel names at the end, plus something useful; same idea for Osaka, Kyoto and other big cities. Each city has its OWN worry and its own drawing (scene). 27 Dec 09:14 Ling: main page /discover/where-to-stay/ (pick a city, Somewhere else = Expedia), red X / green tick buttons, Hokkaido + Fukuoka + Okinawa added. 09:38 Ling: the main page must look grown-up and premium, real photos, no cartoons; own look = night-to-dusk colours, Marcellus headings, navy buttons (city pages use the same colours and headings, and keep their drawing). 09:51 Ling: top photo stays; the city cards below are the moving drawings again, each on its own city backdrop (backdrops.py), last button says Book your preferred hotel.",
  "tokyo": {
   "where-to-stay": {
    "title": "Will your suitcases open in a Tokyo hotel room?",
@@ -753,7 +753,7 @@
     "So look at the last bit of the trip first: from the train to the hotel door."
    ],
    "scene": "sapporo",
-   "h": 290,
+   "h": 298,
    "caps": [
     "On the street: the wheels get stuck",
     "Joined to the station: no snow at all"
