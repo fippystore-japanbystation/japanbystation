@@ -339,6 +339,23 @@ OWN PAGE 25 Dec: 38 followers (+2). Text posts: Todaiji winter hours (fb-deer-1)
 - 26 Dec · Tiffany Kwan (creator) · "planning a trip? save this so you don't make a classic tourist mistake" · 49 / 1 / 1 · mid, no shares (generic)
 - 26 Dec · Tessomewhere (creator) · "I've planned 7 trips since 2013; for your first in 2027, this is the order I'd do it in" · 2 / 1 · low (authority line without a hook fact)
 - 26 Dec · Good Japan (page) · "travel mistakes you won't notice" + hashtags only · 1 · low
+- 27 Dec · Hokkaido Local Guide (4.9K, AI-labelled video posts) · "you're ordering the wrong ramen here" + which broth belongs to which city + where to try all 3 · 76 / 2 / 7 · ~usual (page median ≈ 70)
+- 27 Dec · Hokkaido Local Guide · "doing <port city> as a day trip? you'll miss the night view" + train time + last ropeway time · 26 / 1 / 2 · below usual (a "don't do it" with no fix in line 1)
+- 27 Dec · Hokkaido Local Guide (re-read) · "you're crossing <city> the hard way in the snow" · 310 / 7 / 39 at ~3 days (252 / 30 shares on 26 Dec) · ~4× usual, still growing
+- 27 Dec · japan-guide.com (104K) · monthly news roundup + "look back on the year" · 20 / 3 · low for them
+- 27 Dec · japan-guide.com · question opener about whether redeveloping an old market saves or harms it · 22 / 1 · low (debate question without a visual payoff)
+- 27 Dec · JapanTravel (220K) · history-story opener: how a hidden faith survived in secret for centuries (with place) · 467 / 8 / 30 · ~2× usual (story + place + video)
+- 27 Dec · JapanTravel · creator tastes aged v fresh beef side by side ("what do 100 days do to it?") · 39 / 1 / 2 · low (restaurant feature)
+- 27 Dec · JapanTravel · "lucky day for Tokyo visitors" (event/deal teaser) · 25 / 2 · low (teaser, payoff hidden)
+- 27 Dec · Toida Japan Travel (creator page) · "<capital> made easy: explore it by area" (area-by-area overview) · 1.8K / 28 / 197 · page high; the same post re-shared later 68 / 2 / 14 (26× lower: first share took the reach)
+- 27 Dec · Maha in Japan (creator) · "a friend just booked for next month, here's what I told her" · 10 / 3 / 1 · low-mid
+- 27 Dec · Sophia Sollie (UGC creator) · "first trip? save this, the little things make it easier" · 7 · low (generic)
+- 27 Dec · Explore Japan Daily (page) · "12 mistakes that cost time and money" + "most are planning mistakes, not bad luck" · 2 / 1 · low (a number of mistakes with no place = generic)
+- 27 Dec · Luca Castagnini Photography · "6 practical tips beyond the usual advice" (video) · 6 · low
+- 27 Dec · Japan Free & Easy (page, AI-labelled) · "think it's free in Japan? think again" · 11 / 2 · low
+- 27 Dec · Japan Travel Tips (GROUP post, not a page) · member's first-person onsen-town story + the direct bus from 3 Tokyo stations + "stay at least 2 nights" · 147 / 17 / 15 · high for a group post (first-person + exact route)
+- 27 Dec · OUR PAGE · Fukuoka yatai "5 small things first-timers get wrong" (practical-with-link, fb-yatai-2) · 0 views at 7 h · P2 unchanged (40 followers)
+- 27 Dec NOTE: generic "N tips / N mistakes / save this" openers with no place stayed at 2–11 on 5 pages today; the posts that beat their page's usual named ONE place or route and a concrete cost (Hokkaido "hard way" 39 shares, Toida area overview 197 shares, JapanTravel story 467). Confirms Profile v1 rules 2A + 3; adds: an AREA-BY-AREA overview of a big city is a share magnet (→ PERF E62).
 Progress (26 Dec): 13 new samples + 2 re-checks from 14 pages/creators (new sources: Japan Life, DocSammy Travels, Gem Giner, Lois Tipid Trips, Thara Fajardo, Trip Expedia, Giashin Lor, Kavitha Sivakumar, Lizq, Tiffany Kwan, Tessomewhere, Good Japan) → ≈ 366 samples from ≈ 101 pages/creators. Learning: (1) the 3 highest-share posts are all complete lists or itineraries (Japan Life 87 shares, DocSammy 79 > its reactions) = people send/save "the whole plan"; (2) "rules changed again for 2027" gets more comments/shares than reactions (Lizq) = rule change keeps working (as power bank / tax-free on HLG); (3) generic "save this so you don't make a mistake" without a place or fact stays at 1–49 with ~0 shares; (4) HLG's route-contrast opener climbed to 252 / 30 in a day. All fit Profile v1. → PERF E61.
 OWN PAGE 26 Dec: 39 followers (+1). Text posts: Isetan Shinjuku B1 (fb-isetan-1) 3 at 7 h, Todaiji winter hours (fb-deer-1) 11 at 31 h (best text post of the week, 0 reactions), gift boxes 4 (final). P2 unchanged. DECISION of 29 Nov stands: Profile v1 is the default, proven on competitor pages, NOT on our own; A/B/C restarts at ~200 followers.
 
