@@ -41,7 +41,7 @@ LB={'osaka-amazing-pass':'See the Amazing Pass','osaka-local-markets':'See food 
 LB.update(json.load(open(R+'labels.json')) if os.path.exists(R+'labels.json') else {})
 esc=html.escape
 NOBOX_G={'how-many-days-in-kyoto-winter','tokyo-with-kids-winter-indoor-days','sapporo-station-which-exit','mount-takao-cable-car-split-the-group','namba-station-which-namba','himeji-castle-and-garden-back-in-osaka-by-six','sapporo-winter-evenings-to-book','hokkaido-winter-festivals-2027'}  # only for places marked '-' in place_books.json
-NOBOX_I={'yukitoro'}  # the guide's day tours go elsewhere
+NOBOX_I={'yukitoro','nakagusuku-castle','sefa-utaki'}  # the guide's day tours go elsewhere
 OPT={'susukino-food-night':2,'showa-shinzan':2}  # which of the guide's options is this place's own
 KEEPBR={'imperial-new-year','hari-kuyo','red-brick-office','kobe-earthquake-museum'}
 def short(n,i): return n if i in KEEPBR else _re.sub(r' \([^)]*\)$','',n)  # page heading: the name, without the description in brackets (it wrapped to 3-4 lines on a phone)
@@ -52,6 +52,7 @@ def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     _ot=p.get('ot') or {}
     o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0] and c[0]<=(_dt.date.today()+_dt.timedelta(days=60)).isoformat()],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
+    if o['p'].lower().startswith('no fee listed'): o['p']=''  # audit 27 Dec: 'No fee listed' is our note, not a price for the card
     if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
@@ -160,7 +161,7 @@ def block(i,c,q,sheet,mid=True):
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
     if len(ph)<2: ph+=[[x['u'],x['a'],x['c']] for x in (pl.get('ph') or []) if _pk(x['u']) not in {_pk(y[0]) for y in ph}|{_pk(p['im'] or '')}][:2-len(ph)]
     main=fig(ph[0],'',' class="m"') if ph else '';h=esc(q.get('h') if not sheet and q.get('h') else (p['n'] if i in W.get(c,{}) else short(p['n'],i)));H=D[i].get('hl') or [];H=H if i in XKEEP else [y_ for y_ in H if 'Christmas' not in y_]
-    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];more=''.join((_re.sub(r'^(\s*<h[2-5][^>]*>)\s*\d+\s*[.·]\s*',r'\1',b["html"],count=1) if _re.match(r'\s*<h[2-5]',b["html"]) else f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}') for b in bl)  # audit 27 Dec (W8): "Eight things to do in January, with the exit and the catch" above one place
+    bl=[pl[k] for k in ('how','about') if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];bl=[dict(b,t=_re.sub(r'^\d+\s*·\s*','',b['t']),html=b['html']+'</div>'*max(0,len(_re.findall(r'<div\b',b['html']))-b['html'].count('</div>'))) for b in bl];more=''.join((_re.sub(r'^(\s*<h[2-5][^>]*>)\s*\d+\s*[.·]\s*',r'\1',b["html"],count=1) if _re.match(r'\s*<h[2-5]',b["html"]) else f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}') for b in bl)  # audit 27 Dec (W8): "Eight things to do in January, with the exit and the catch" above one place
     if not bl and p['tx'] and p['tx'] not in tx and not repeats(p['tx'],' '.join(tx)+' '+' '.join(H)): more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more

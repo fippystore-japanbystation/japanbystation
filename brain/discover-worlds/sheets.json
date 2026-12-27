@@ -157,5 +157,8 @@
 "meguro-river": {"hide": ["how"]},
 "tenmangu": {"hide": ["how"]},
 "nagoya-castle": {"hide": ["how"]},
-"fukagawa-fudoson": {"hide": ["about"]}
+"fukagawa-fudoson": {"hide": ["about"]},
+"sumiyoshi": {"hide": ["how"]},
+"toji-market": {"hide": ["how"]},
+"mt-hakodate": {"hide": ["how"]}
 }
