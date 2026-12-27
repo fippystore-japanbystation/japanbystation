@@ -3,7 +3,7 @@
 |---|---|---|
 | Artificial sun 5.5 h | Reel | planned 28 Dec |
 | China's 50,000+ humanoid robots | Reel | planned 28 Dec |
-| US-China Moon race | Reel | planned 28 Dec |
+| US-China Moon race | Reel | planned 30 Dec 20:30 |
 | Drought / record El Nino, how countries prepare | Reel (cinematic) | planned 28 Dec 18:00 |
 | Planet sending radio signals (Beta Pictoris b) | Reel (cinematic) | planned 29 Dec 10:00 |
 | Mind-controlled games | Reel | planned 29 Dec |
@@ -13,7 +13,7 @@
 | China cars / trade surplus | text | 27 Dec 16:00 |
 | Cell from non-living parts; forever chemicals; mirror life; 13 quantum computers and bitcoin key | text | open |
 | Robots building robots; what stays after an AI bubble; 6 of 10 new factory robots in China | open | open |
-| The world has fewer and fewer children (WORLD story: rates fall almost everywhere, 1-2 reasons; Korea only as the example that rises again and why; NOT a Korea story; Ling 27 Dec 10:50). Say 'one of the few that rise', not 'the only one': Japan also reported a small rise in the first half of 2026 (BigGo, check) | Reel | planned 30 Dec 20:30 |
+| COUNTRIES SLOWLY DISAPPEARING (Ling 27 Dec 10:51; replaces the 'fewer children' angle): Musk 24 Dec 2026, Japan, the research, Korea as an exception thanks to policy | Reel | planned 28 Dec 10:00 (Musk's post is fresh) |
 | China: 'involution' price war; property; solar factories keep expanding; chip exports value vs number; factories to India / Vietnam | open | open |
 | Taiwan outruns Korea; US voters and data centres; AI hot but few jobs; AI data-centre debt from the opposite side | open | open |
 | Food prices after El Nino (rice, palm oil) | text | open |
@@ -24,3 +24,5 @@ Notes, planet radio signal: announced 22 SEPTEMBER 2026 (ScienceAlert re-posted 
 WIDEN THE LENS (Ling, 27 Dec 10:09): a topic about one country becomes stronger as a change in the whole developed world and its culture ("全世界先进国、全球化的 culture 这类型"). Ask for every idea: is this happening in many countries, what changed in how people live? The country is then the example. NOT lifestyle topics (Ling, 27 Dec 10:49, refused all four): living alone, pets as family, eating out as a habit, fewer friends met. They are not news.
 
 Notes, fewer children (re-check before recording): two thirds of the world's people live in countries below 2.1 children per woman (PRB 2026); world average about 4 -> 2.2 in 50 years; UNFPA survey 14 countries, 14,000 people (June 2025): 39% name money, Korea 58%, Sweden 19%; about 1 in 5 expect fewer children than they want; phones / social media = an argument in the Financial Times (May 2026), not proven. NEW: South Korea births first 10 months of 2026 +13.9% to 243,312, rate 0.90 in Q3 (was 0.72 in 2023); reasons named: more marriages after COVID, policy, companies' support, and more women aged 30-34 (part of it is only this bigger age group). Washington Post editorial 24 Dec.
+
+Notes, countries disappearing: do NOT talk about family life or why couples have few children at length; national level. Order: (1) Musk on 24 Dec 2026 re-posted Japan's figures and wrote that Japan and many other countries are heading for disappearance (Dot Dot News 25 Dec; find a second source / his post before quoting; he said the same in May 2022); (2) Japan first 10 months of 2026: 583,728 births, 1,276,640 deaths, about 219 deaths per 100 births; 2025: 671,236 births, 1,589,489 deaths, 19th year of natural decline; (3) research: Lancet 2024: by 2100 97% of countries (198 of 204) have too few births to keep their population, only 26 still growing; Lancet 2020: 23 countries lose more than half, Japan from 128 to about 60 million; (4) what happens to a country: fewer workers and taxpayers, empty towns, army, pensions; who steps in: robots, immigration (look up one figure each); (5) Korea exception: births +13.9% first 10 months of 2026, policy since 2024 + marriages, company money; still 0.9, far below 2.1; (6) other view: researchers say shrink, not vanish; policy can slow it. 'Disappear' = Musk's word, attribute it. Title idea 「很多國家正在慢慢消失！／日本死的人，是出生的兩倍多」.
