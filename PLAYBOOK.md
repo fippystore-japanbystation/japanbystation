@@ -3660,3 +3660,8 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - The 3-hourly audit is off after run 28. CONTENT RUN: the open list is run 28's "NEEDS CONTENT" (t38; S180 / S190 repeated details; photos S187 / S188; photo credits), then run 27's. Finish these old places before adding new ones.
 - By 1 Jan: white-illumination, nakajima-park, red-brick-office must stop pointing to sapporo-in-december-2026.
 - MAIN CHAT: tracked hotel links and the "Also near here" distance (S191).
+
+## BOT STOP ON /go/ LINKS (Ling OK 28 Dec 21:09)
+- From 27 Dec a bot on China desktop opens our /go/ links one by one (27 Dec 22 of 32 clicks, 28 Dec 60 of 63 by 21:05; none on 24-26 Dec). Visitors from China on a computer now get a "Continue to Klook" button page first; phones and all other countries go straight through. Code: build.py _GOJS.
+- Reports: count clicks without China desktop. Check 29 Dec: China clicks after 21:30 MYT should be near 0. If not, tighten.
+- Real clicks fell 31 -> 10 -> 3 (26, 27, 28 Dec): find out why (DMs, visitors).
