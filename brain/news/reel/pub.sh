@@ -1,0 +1,3 @@
+# usage: pub.sh files...
+set -e
+U=$(git -C /home/claude/jbs-news remote get-url origin); rm -rf /tmp/nm2; mkdir /tmp/nm2; cd /tmp/nm2; git init -q -b news-media; for f in "$@"; do cp "$f" .; done; ls -la *.mp4 | awk '{print $5,$9}'; git add .; git -c user.name=ling -c user.email=l@x commit -qm "news media"; git push -qf "$U" news-media:news-media 2>&1 | grep -v "remote:\|negot\|acknow" || true; echo pushed
