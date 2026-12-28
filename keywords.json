@@ -1463,24 +1463,28 @@
  },
  "ISETAN": {
   "url": "https://japanbystation.com/isetan-shinjuku-food-hall-what-to-buy",
-  "title": "Isetan Shinjuku Food Hall: Would You Try These?",
+  "title": "Isetan Shinjuku Food Hall (B1): What to Buy First, Hours, and the New Year Dates",
   "teaser": {
    "lines": [
-    "Here's what we get into: Prawn heads fried to a crunch, crackers sold twice a month, an Isetan-only pudding: Tokyo's most famous food basement, oddest first.",
-    "A little of what's inside: Prawn heads fried to a crunch, crackers sold twice a month, an Isetan-only pudding: Tokyo's most famous food basement, oddest first.",
-    "What you'll find in there: Prawn heads fried to a crunch, crackers sold twice a month, an Isetan-only pudding: Tokyo's most famous food basement, oddest first."
+    "Here's what we get into: Prawn heads in the morning, a dorayaki sold 3 days a month, Isetan-only sweets from ¥432, and this winter's closed days.",
+    "A little of what's inside: Prawn heads in the morning, a dorayaki sold 3 days a month, Isetan-only sweets from ¥432, and this winter's closed days.",
+    "What you'll find in there: Prawn heads in the morning, a dorayaki sold 3 days a month, Isetan-only sweets from ¥432, and this winter's closed days."
    ]
   },
-  "region": "tokyo",
   "book": {
-   "text": "Still need a place to stay in Tokyo? You can compare rooms for your dates in one search, with the map to check the walk to the station. It's on Expedia here if it helps:",
+   "text": "If it helps, here's the direct link on Klook to book a Tokyo food tour:",
    "lines": [
-    "Still need a place to stay in Tokyo? You can compare rooms for your dates in one search, with the map to check the walk to the station. It's on Expedia here if it helps:",
-    "If you haven't booked your hotel in Tokyo yet: one search shows the rooms for your dates, and you can sort them by price or area. It's on Expedia here if it helps:"
+    "If it helps, here's the direct link on Klook to book a Tokyo food tour:",
+    "Some people like to book a Tokyo food tour in advance, so here's the Klook link in case that's you:",
+    "In case you'd rather sort out a Tokyo food tour before the trip, this is the Klook link we'd use:",
+    "Not a must, but if you like having things booked ahead, a Tokyo food tour is on Klook here:",
+    "A small tip from us: booking a Tokyo food tour in advance means one less thing to figure out on the day. Here's the Klook link:",
+    "We get asked where to book a Tokyo food tour a lot, so here's the Klook link:",
+    "Whenever you're ready, a Tokyo food tour is on Klook here:"
    ],
-   "url": "https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip",
-   "partner": "hotel"
-  }
+   "url": "https://japanbystation.com/go/klook/isetan-shinjuku-food-hall-what-to-buy"
+  },
+  "region": "tokyo"
  },
  "JOYA": {
   "url": "https://japanbystation.com/kyoto-in-december-2026",

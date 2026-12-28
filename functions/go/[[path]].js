@@ -384,7 +384,8 @@ const MAP = {
 "klook/kyoto-winter-experiences-to-book": "https://klook.tpx.lu/dxGpTtAq",
 "klook/kyoto-winter-experiences-to-book-2": "https://klook.tpx.lu/ehHgahS6",
 "klook/kyoto-winter-experiences-to-book-3": "https://klook.tpx.lu/ePmbAedk",
-"klook/kyoto-winter-experiences-to-book-4": "https://klook.tpx.lu/jwkrV2pF"
+"klook/kyoto-winter-experiences-to-book-4": "https://klook.tpx.lu/jwkrV2pF",
+"klook/isetan-shinjuku-food-hall-what-to-buy": "https://klook.tpx.lu/Gvz0p9Ds"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
