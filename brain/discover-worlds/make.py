@@ -179,7 +179,7 @@ def block(i,c,q,sheet,mid=True):
     for _a,_b in TXFIX.get(i,()): more=more.replace(_a,_b)
     more=_re.sub(r'<p>(?:(?!</p>).){0,200}:\s*</p>\s*(?=<h[2-5]|$)','',more,flags=_re.S)  # audit 28 Dec: a lead-in left hanging after the guide's own link was taken out ("Sleeping on the island is the other way to do it:")
     if p.get('b'): more=_re.sub(r'<div>(?:(?!</?div\b).)*?<a\b[^>]*href="'+_re.escape(p['b'][1])+r'"(?:(?!</?div\b).)*?</div>','',more,flags=_re.S)  # audit 28 Dec: the guide's own booking prompt right above our box with the same link (tsutenkaku)
-    if not bl and p['tx'] and p['tx'] not in tx and not repeats(p['tx'],' '.join(tx)+' '+' '.join(H)): more=f'<p>{esc(p["tx"])}</p>'
+    if not bl and p['tx'] and 'intro' not in (s.get('hide') or []) and p['tx'] not in tx and not repeats(p['tx'],' '.join(tx)+' '+' '.join(H)): more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
     if p['gk']: more='<dl class="gk">'+''.join(f'<dt>{g[0]}</dt><dd>{esc(g[1])}</dd>' for g in p['gk'])+'</dl>'+more
     if more and ph:  # audit 27 Dec: the details showed the top photo a second time (122 places); the credit moves up when the top one only said "credited in our guide"

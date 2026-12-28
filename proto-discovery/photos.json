@@ -2147,5 +2147,33 @@
    "a": "The Sumida River at Azumabashi by the Asakusa pier, with Tokyo Skytree behind",
    "c": "Photo: Pexels"
   }
+ ],
+ "osaka-fine-arts": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Osaka_City_Museum_of_Fine_Arts_2014.jpg/960px-Osaka_City_Museum_of_Fine_Arts_2014.jpg",
+   "a": "The museum from above, among the trees of Tennoji Park",
+   "c": "Photo: othree, CC BY 2.0, via Wikimedia Commons"
+  }
+ ],
+ "koshien-museum": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/2015_0610_Ivy_of_Koshien_Stadium.jpg/960px-2015_0610_Ivy_of_Koshien_Stadium.jpg",
+   "a": "Ivy and banners on the arches of Koshien Stadium",
+   "c": "Photo: Hirojin taja, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "edo-wonderland": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Nikko_Edo-Mura_2.jpg/960px-Nikko_Edo-Mura_2.jpg",
+   "a": "A stage show with a samurai and an oiran at Edo Wonderland",
+   "c": "Photo: Gene Jackson, CC BY-SA 2.0, via Wikimedia Commons"
+  }
+ ],
+ "ryuhyo-train": [
+  {
+   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/JRH_Senmo-Main-Line_H100-44.jpg/960px-JRH_Senmo-Main-Line_H100-44.jpg",
+   "a": "A JR Hokkaido local train on the snowy Senmo Line",
+   "c": "Photo: MaedaAkihiko, CC0, via Wikimedia Commons"
+  }
  ]
 }

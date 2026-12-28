@@ -149,8 +149,8 @@ Q2 = {"fukuoka-yatai": ("中洲川端駅", "Pin at Nakasu-Kawabata Station; the 
       "kema-sakura": ("桜ノ宮駅", "Pin at JR Sakuranomiya Station, about 2 min from the park"), "teamlab-planets": ("新豊洲駅", "Pin at Shin-Toyosu Station, 3 min from Exit 1A"),
       "toy-museum": ("四谷三丁目駅", "Pin at Yotsuya-sanchome Station, not the museum door"),
       "sunamachi-ginza": ("北砂二丁目", "Pin in Kitasuna 2-chome, by the bus stop where the street starts")}
-NOHERO = {"toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium"}
-NOFIG = {"toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium", "teamlab-forest-fukuoka", "fukuoka-tower", "nanzoin", "itoshima-oyster-huts", "heijo-palace", "midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani", "imperial-new-year"}  # 23 Dec: imperial-new-year auto-matched an autumn ginkgo avenue photo
+NOHERO = {"naritasan", "toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium"}
+NOFIG = {"naritasan", "toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium", "teamlab-forest-fukuoka", "fukuoka-tower", "nanzoin", "itoshima-oyster-huts", "heijo-palace", "midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani", "imperial-new-year"}  # 23 Dec: imperial-new-year auto-matched an autumn ginkgo avenue photo
 def build():
     places = []; stations = {}
     for region, city, L in [("osaka", "Osaka", OS), ("tokyo", "Tokyo", TK), ("kyoto", "Kyoto", KY), ("fukuoka", "Fukuoka", FK), ("okinawa", "Okinawa", OK), ("nagoya", "Nagoya", NG)]:

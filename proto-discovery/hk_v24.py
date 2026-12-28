@@ -377,3 +377,13 @@ add("nakajima-xc-ski", "Cross-country skiing in Nakajima Park, Sapporo (first ti
     season="4 Jan – 28 Feb 2027",
     av=A("experience", open=[["2027-01-04", "2027-02-28"]], outside="closed", hours="10:00–16:00 (to 20:00 from 23 Jan to 7 Feb, last rental 19:30)", price="Rental ¥1,500 (visitors); minors and high school students free", status="verified", checked="2026-12-17", src=SHD, note="Popular sizes can run out when it's busy."),
     )
+# 28 Dec 18:21 run (our guide, facts checked in it 14 Dec 2026 against JR Hokkaido's press release)
+ADI = "abashiri-drift-ice-cruise-aurora"
+add("ryuhyo-train", "Ryuhyo Monogatari, the sea-ice train (Abashiri to Shiretoko-Shari)", "experience", "Abashiri", ADI,
+    "Ride JR Hokkaido's winter-only local train along the Okhotsk coast from Abashiri towards Shiretoko, watching the drift ice from your window.",
+    "Every winter JR Hokkaido runs the Ryuhyo Monogatari ('drift ice story'), an all-reserved local train along the Okhotsk Sea coast from Abashiri to Shiretoko-Shari, passing Kitahama and Hama-Koshimizu on the way. It's a slow, inexpensive way to see the sea ice from land, and a good pairing with the Aurora icebreaker cruise from Abashiri. On a day when the boat is cancelled by wind or ice, the train may be your best view of the frozen coast. In 2027 it runs from 30 January to 28 February, leaving Abashiri at 9:50 and 13:04. All seats are reserved, so book a seat before the day.",
+    "Half a day", ["train", "driftice", "winter", "views", "nature", "nocar", "beyond"], al=["Ryuhyo Monogatari", "Ryuhyo Monogatari train", "drift ice train", "sea ice train", "Senmo Line winter train", "流氷物語号", "流氷物語"],
+    season="30 Jan – 28 Feb 2027",
+    tt="Starts at JR Abashiri Station; runs along the coast to Shiretoko-Shari",
+    hl=["Winter-only local train along the Okhotsk coast", "Abashiri to Shiretoko-Shari via Kitahama and Hama-Koshimizu", "2027: 30 Jan–28 Feb, leaves Abashiri 9:50 and 13:04", "All seats reserved", "A view of the ice from land, even when the icebreaker is cancelled"],
+    av=A("experience", open=[["2027-01-30", "2027-02-28"]], outside="closed", hours="Leaves Abashiri at 9:50 and 13:04", price="", reserve="required", rnote="All-reserved train: book a seat.", status="verified", checked="2026-12-14", src=ADI, note="Dates, departures, route and all-reserved seating from our drift-ice guide, which took them from JR Hokkaido's winter 2026–27 press release (22 Oct 2026). Fare isn't in our guide."))

@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "doguyasuji": "Shop Where Osaka's Chefs Shop on Kitchen-Tool Street",
+ "osaka-fine-arts": "See Japanese and Chinese Treasures in a 1936 Tennoji Museum",
+ "nakanoshima-park": "Stroll Osaka's First Park on an Island Between Two Rivers",
+ "koshien-museum": "Walk Onto Koshien, Japan's Baseball Shrine, on a Stadium Tour",
+ "naritasan": "Walk Narita's Old Street Up to a Thousand-Year-Old Temple",
+ "odawara-castle": "Climb Odawara Castle for a View Over Sagami Bay",
+ "zojoji": "See the Shoguns' Temple with Tokyo Tower Rising Behind",
+ "edo-wonderland": "Dress Up as a Samurai or Ninja in an Edo-Era Town",
+ "ryuhyo-train": "Watch the Drift Ice from a Winter Train on the Okhotsk Coast",
  "glion-museum": "Walk Among Classic Cars in Osaka's Red-Brick Warehouses",
  "ishiyama-dera": "Climb Ishiyama-dera, Where The Tale of Genji Began",
  "kimiidera": "Climb Kimii-dera's 231 Steps for a View Over Wakanoura Bay",
@@ -255,6 +264,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "doguyasuji": dict(walk="About 3 min on foot from Namba Station; 5 min from Nippombashi"),
+ "osaka-fine-arts": dict(walk="About 10 min on foot from Tennoji Station"),
+ "nakanoshima-park": dict(walk="Right outside Yodoyabashi Station and Kitahama Station exit 1"),
+ "koshien-museum": dict(walk="About 7 min on foot from Hanshin Koshien Station"),
+ "naritasan": dict(walk="About 10 min on foot from JR or Keisei Narita Station"),
+ "odawara-castle": dict(walk="About 10 min on foot from Odawara Station"),
+ "zojoji": dict(walk="About 3 min on foot from Onarimon or Shibakoen Station (Mita Line)"),
+ "edo-wonderland": dict(walk="About 10 min by taxi from Kinugawa-Onsen Station"),
+ "ryuhyo-train": dict(walk="Board at JR Abashiri Station"),
  "glion-museum": dict(walk="About 5 min on foot from Osakako Station (Chuo Line), exit 4 or 6"),
  "ishiyama-dera": dict(walk="About 10 min on foot from Ishiyamadera Station (Keihan Ishiyama Sakamoto Line)"),
  "kimiidera": dict(walk="Short walk from JR Kimiidera Station; then 231 steps up"),
