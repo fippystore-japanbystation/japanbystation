@@ -41,7 +41,11 @@
  "kurokabe-square":{"good_from": 10, "good_to": 17.5, "best": 11, "minutes": 150, "name": "Kurokabe Square", "area": "Nagahama"},
  "naniwa-no-yu":{"good_from": 10, "good_to": 23.5, "best": 19, "minutes": 90, "name": "Naniwa no Yu hot spring"},
  "kishi-station":{"good_from": 10, "good_to": 15.5, "best": 11, "minutes": 90, "name": "Kishi Station cat", "area": "Wakayama"},
- "osaka-natural-history":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 90, "name": "Natural History Museum"}
+ "osaka-natural-history":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 90, "name": "Natural History Museum"},
+ "glion-museum":{"good_from": 11, "good_to": 16.5, "best": 14, "minutes": 60, "name": "GLION classic cars"},
+ "ishiyama-dera":{"good_from": 8, "good_to": 15.5, "best": 9, "minutes": 75, "name": "Ishiyama-dera", "area": "Otsu"},
+ "kimiidera":{"good_from": 8, "good_to": 16.5, "best": 10, "minutes": 60, "name": "Kimii-dera", "area": "Wakayama"},
+ "osaka-farmhouse-museum":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 90, "name": "Old farmhouse museum", "area": "Toyonaka"}
 },
 "kyoto":{
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
@@ -111,7 +115,11 @@
  "gotokuji":{"good_from": 6, "good_to": 16, "best": 9, "minutes": 60, "name": "Gotokuji lucky cats"},
  "golden-gai":{"good_from": 20, "good_to": 23, "best": 20.5, "minutes": 90, "name": "Golden Gai"},
  "kagurazaka":{"good_from": 10, "good_to": 18, "best": 11, "minutes": 90, "name": "Kagurazaka"},
- "sankeien":{"good_from": 9, "good_to": 16.5, "best": 9.5, "minutes": 90, "name": "Sankeien Garden", "area": "Yokohama"}
+ "sankeien":{"good_from": 9, "good_to": 16.5, "best": 9.5, "minutes": 90, "name": "Sankeien Garden", "area": "Yokohama"},
+ "fuji-q-highland":{"good_from": 10, "good_to": 16, "best": 10, "minutes": 420, "name": "Fuji-Q Highland", "area": "Fuji-Q"},
+ "kabukiza":{"good_from": 11, "good_to": 20, "best": 16.5, "minutes": 90, "name": "Kabukiza single act"},
+ "tokyo-water-bus":{"good_from": 10.5, "good_to": 16, "best": 14, "minutes": 60, "name": "Asakusa water bus"},
+ "shimokitazawa":{"good_from": 12, "good_to": 19, "best": 14, "minutes": 150, "name": "Shimokitazawa"}
 },
 "hokkaido":{
  "sankaku-market":{"good_from": 6, "good_to": 16, "best": 8, "minutes": 60, "name": "Sankaku Market", "area": "Otaru"},

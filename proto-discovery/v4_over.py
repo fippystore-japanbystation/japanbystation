@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "glion-museum": "Walk Among Classic Cars in Osaka's Red-Brick Warehouses",
+ "ishiyama-dera": "Climb Ishiyama-dera, Where The Tale of Genji Began",
+ "kimiidera": "Climb Kimii-dera's 231 Steps for a View Over Wakanoura Bay",
+ "osaka-farmhouse-museum": "Step Inside 12 Old Farmhouses in a North Osaka Wood",
+ "fuji-q-highland": "Ride Roller Coasters Under Mt Fuji at Fuji-Q Highland",
+ "kabukiza": "Watch One Act of Kabuki at Ginza's Kabukiza",
+ "tokyo-water-bus": "Sail from Asakusa to Odaiba on a Spaceship-Style Water Bus",
+ "shimokitazawa": "Dig for Vintage Clothes and Records in Shimokitazawa",
+ "nakajima-xc-ski": "Try Cross-Country Skiing in a Sapporo City Park",
  "gotokuji": "Find the Thousand Lucky Cats at Gotokuji Temple",
  "golden-gai": "Bar-Hop Tiny Bars in Shinjuku's Golden Gai",
  "kagurazaka": "Wander Kagurazaka's Cobbled Geisha Lanes",
@@ -246,6 +255,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "glion-museum": dict(walk="About 5 min on foot from Osakako Station (Chuo Line), exit 4 or 6"),
+ "ishiyama-dera": dict(walk="About 10 min on foot from Ishiyamadera Station (Keihan Ishiyama Sakamoto Line)"),
+ "kimiidera": dict(walk="Short walk from JR Kimiidera Station; then 231 steps up"),
+ "osaka-farmhouse-museum": dict(walk="About 15 min on foot from Ryokuchi-koen Station (Kita-Osaka Kyuko Line)"),
+ "fuji-q-highland": dict(walk="The highway bus stops next to the park; Fujikyu-Highland Station is at the second entrance"),
+ "kabukiza": dict(walk="Higashi-ginza Station Exit 3 leads into the building; about 5 min on foot from Ginza Station"),
+ "tokyo-water-bus": dict(walk="Pier by Azumabashi, 1 min on foot from Asakusa Station (Ginza Line)"),
+ "shimokitazawa": dict(walk="Starts at Shimokitazawa Station (Odakyu and Keio Inokashira lines)"),
+ "nakajima-xc-ski": dict(walk="About 5 min on foot from Horohira-bashi Station Exit 1 (Namboku Line)"),
  "gotokuji": dict(walk="About 5 min on foot from Miyanosaka (Tokyu Setagaya Line); about 15 min from Gotokuji Station (Odakyu Line)"),
  "golden-gai": dict(walk="About 5 min on foot from Shinjuku Station (east side)"),
  "kagurazaka": dict(walk="Starts at Iidabashi Station; Kagurazaka Station (Tozai Line) is near the top of the slope"),
