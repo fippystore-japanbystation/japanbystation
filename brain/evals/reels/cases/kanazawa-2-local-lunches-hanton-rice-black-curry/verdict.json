@@ -1,0 +1,20 @@
+{
+ "slug": "kanazawa-2-local-lunches-hanton-rice-black-curry",
+ "spec": "reel/specs/kanazawa-2-local-lunches-hanton-rice-black-curry.json",
+ "video": "reel/out/kanazawa-2-local-lunches-hanton-rice-black-curry.mp4",
+ "why_in_set": "v3 run 29 Dec ~04:30 MYT: food list (test moretips N=2 + payoff1s), opening split: hanton rice at Grill Otsuka ¥1,350 (since 1967, shut Wed, no cards, PayPay) + Kanazawa curry at Turban Curry main store (3 min from Korinbo, daily, ~¥1,000)",
+ "judge": {
+  "J1 visuals match each sentence (hanton rice, Katamachi streets, Kanazawa curry, Turban Curry storefront, Korinbo, Tsuzumimon gate)": {
+   "pass": true,
+   "why": "dish photos are the dishes; Turban Curry storefront is that shop; night street clip in the hook and snowy temple roof at the end are unlabelled; Korean-sign neon clip replaced after the stills check"
+  },
+  "J2 facts from our guide (checked 3 Dec 2026)": {
+   "pass": true,
+   "why": "prices, hours and closing days as on kanazawa-local-food-hanton-curry-oden; kani-men (ends ~31 Dec) deliberately not mentioned"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street photos wide; Omicho crowd photo (face close) not used"
+  }
+ }
+}

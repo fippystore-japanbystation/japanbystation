@@ -1,0 +1,217 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "viral": false,
+ "music": "m_kyotoriver.mp3",
+ "slug": "koyasan-day-trip-from-osaka-7-hours-up-top",
+ "format": "daytrip",
+ "angle": "must-book: Koyasan as a day trip from Namba, how much time you really get + the ticket that covers the buses",
+ "keyword": "KOYASAN",
+ "guide": "koyasan-day-trip-or-temple-stay",
+ "series": "Osaka day trips",
+ "ending_kind": "city",
+ "opening_type": "d-scene",
+ "source": "guide koyasan-day-trip-or-temple-stay (0 Reels before this one; facts checked 11 Dec 2026, Yahoo Transit + Nankai price list); KOYASAN DM already carries the Klook World Heritage ticket line",
+ "hook_type": "verdict with a number: a day trip gives about 7 hours on the mountain; then the ticket that makes it work",
+ "opening_clip": "Commons Koyasan-Okunoin-sando (cedar approach, push-in) -> pexels:37319618 road through a tall cedar forest (moving, unlabelled) at ~1 s",
+ "emph": [
+  "7",
+  "7:14",
+  "16:30",
+  "3,980",
+  "2",
+  "4,360"
+ ],
+ "pronounce": [
+  "Koyasan",
+  "Namba",
+  "Okunoin",
+  "Osaka"
+ ],
+ "promise": "Facts from the live guide koyasan-day-trip-or-temple-stay (checked 11 Dec 2026): Namba 07:14 express -> Hashimoto -> Gokurakubashi -> cable car ~5 min -> Koyasan 09:14 (2 h, ¥1,430); bus ~10 min into town, the road from the top station can't be walked; ~7 h up top 09:14-16:24; Koyasan 16:24 -> Namba 18:20; later 16:52 / last 20:45. Okunoin first: cedar forest + graves to the Torodo (hall of lanterns), open 6:00-17:00; Kongobuji ¥1,000, Konpon Daito + Kondo ¥500 each, last visitors 16:30. Koyasan World Heritage Digital Ticket ¥3,980 = return train + 2 days of Koyasan buses + hall discounts; without it about ¥4,360. Night adds Okunoin after dark (tour ~¥6,000), 7:00 morning service, shojin dinner; temple rooms from ¥26,400 for two with meals (Hojoin, 13 Jan 2027). Year-end: Kongobuji special hall schedule 26 Dec 2026-4 Jan 2027.",
+ "hook": {
+  "tag": "OSAKA DAY TRIPS",
+  "lines": [
+   "Koyasan as a day trip from Osaka?",
+   "You get about 7 hours"
+  ],
+  "short": "Koyasan day trip|7 hours up top"
+ },
+ "cover": {
+  "title": "Koyasan as a day trip from Osaka?|[You get about 7 hours]",
+  "category": "OSAKA DAY TRIPS",
+  "color": "mint",
+  "clip": "ky_okuno1.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ky_sando.jpg",
+     0
+    ],
+    [
+     "ky_37319618.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Koyasan's temple town is two hours from Namba.",
+     "Koyasan's temple town: 2 hours from Namba."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ky_namba.jpg",
+     0
+    ],
+    [
+     "ky_cable2.jpg",
+     0
+    ],
+    [
+     "ky_toro2.jpg",
+     0
+    ],
+    [
+     "ky_daito.jpg",
+     0
+    ],
+    [
+     "ky_31386838.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: a day trip gives you about seven hours up top.",
+     "1: Day trip = ~7 hours up top"
+    ],
+    [
+     "Leave Namba at seven fourteen. Train, then cable car, and you're up by nine fourteen.",
+     "Namba 7:14, up top by 9:14"
+    ],
+    [
+     "Do Okunoin first: the cedar forest walk to the hall of lanterns.",
+     "Okunoin first: cedars + lantern hall"
+    ],
+    [
+     "Halls close to visitors at four thirty. You're back in Namba by six twenty.",
+     "Halls: last entry 16:30. Namba by 18:20."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "About 7 hours up top",
+    "small": "Namba 7:14 · back 18:20"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ky_kstation.jpg",
+     0
+    ],
+    [
+     "ky_kongo.jpg",
+     0
+    ],
+    [
+     "ky_jizo.jpg",
+     0
+    ],
+    [
+     "ky_rosoku.jpg",
+     0
+    ],
+    [
+     "ky_32166373.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: get the World Heritage ticket, thirty-nine eighty.",
+     "2: World Heritage ticket, ¥3,980"
+    ],
+    [
+     "It covers the return train and two days of mountain buses.",
+     "Return train + 2 days of buses"
+    ],
+    [
+     "You can't walk from the cable car into town, so you need the bus anyway.",
+     "No path from the cable car: take the bus."
+    ],
+    [
+     "For Okunoin after dark, sleep one night in a temple. Send this to whoever you're going with.",
+     "After dark: sleep in a temple."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "World Heritage ticket",
+    "small": "¥3,980 · train + 2 days of buses"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ky_trees.jpg",
+     0
+    ],
+    [
+     "ky_graves.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Koyasan guide.",
+     "Comment DM for our full Koyasan guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Koyasan as a day trip from Osaka? You get about 7 hours ⛩️🌲\nOsaka day trips\n\n1️⃣ About 7 hours up top\nThe 07:14 express from Nankai Namba runs to Hashimoto; change to the mountain train, then the cable car, and you're on Koyasan at 09:14 (about 2 hours, ¥1,430 each way). Do Okunoin first: the walk through the cedar forest and the graves to the Torodo, the hall of lanterns (open 6:00–17:00). Kongobuji (¥1,000) and the Danjo Garan's halls (¥500 each) take their last visitors at 16:30. The 16:24 down reaches Namba at 18:20. Over New Year (to 4 January) Kongobuji runs special hall hours, so check before you go.\n\n2️⃣ Get the World Heritage ticket: ¥3,980\nIt covers the return train from Namba plus two days of Koyasan buses (and discounts at the halls). You can't walk the road from the top cable-car station into town, so you need the bus anyway; without the ticket it's about ¥4,360.\n\nWant Okunoin after dark and the 7:00 morning service? That's what a temple night is for: rooms with dinner and breakfast start at about ¥26,400 for two.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Koyasan guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: KENPEI (CC BY-SA 3.0), Fabio Achilli (CC BY 2.0), DimiTalen (CC0), Giovanni Cardinali (CC0), 663highland (CC BY 2.5), Josep M. Gracia (CC BY-SA 4.0), Naokijp (CC BY-SA 4.0).\n\n#Koyasan #MountKoya #Wakayama #OsakaTravel #JapanTravel",
+ "clip_sources": {
+  "ky_37319618.mp4": "Pexels video 37319618 (road through a tall cedar forest, unlabelled)",
+  "ky_31386838.mp4": "Pexels video 31386838 (misty forested mountains, Japan)",
+  "ky_32166373.mp4": "Pexels video 32166373 (Japanese vegetarian-style meal served at a low table, unlabelled)",
+  "ky_sando.jpg": "Commons: Koyasan-Okunoin-sando.jpg, KENPEI, CC BY-SA 3.0",
+  "ky_namba.jpg": "Commons: Nankai 6000 series Namba Station (44172880441).jpg, Fabio Achilli, CC BY 2.0",
+  "ky_cable2.jpg": "Commons: Cable Car from Gokurakubashi to Koyasan (44172828521).jpg, Fabio Achilli, CC BY 2.0",
+  "ky_toro2.jpg": "Commons: Lanterns inside Toro-do, Okunoin, Koyasan, 2016 (2).jpg, DimiTalen, CC0",
+  "ky_daito.jpg": "Commons: Danjō Garan Konpon Daitō in 2025.jpg, Giovanni Cardinali, CC0",
+  "ky_kstation.jpg": "Commons: Koyasan Station (42364835730).jpg, Fabio Achilli, CC BY 2.0",
+  "ky_kongo.jpg": "Commons: Kongobuji Koyasan01n4272.jpg, 663highland, CC BY 2.5",
+  "ky_jizo.jpg": "Commons: OKU - Jizo statues beside a stream at Okunoin, Koyasan, Japan, 2015.jpg, Josep M. Gracia, CC BY-SA 4.0",
+  "ky_rosoku.jpg": "Commons: Koyasan Okunoin Rosoku02.jpg, Naokijp, CC BY-SA 4.0",
+  "ky_trees.jpg": "Commons: OKU - Temple buildings among trees at Okunoin, Koyasan, Japan, 2015.jpg, Josep M. Gracia, CC BY-SA 4.0",
+  "ky_graves.jpg": "Commons: OKU - Graves in Okunoin Cemetery, Koyasan, Japan, 2015.jpg, Josep M. Gracia, CC BY-SA 4.0",
+  "ky_okuno1.jpg": "Commons: View of Toro-do from Gobyo-bashi, Okunoin, Koyasan, 2016.jpg, DimiTalen, CC0 (cover)"
+ }
+}

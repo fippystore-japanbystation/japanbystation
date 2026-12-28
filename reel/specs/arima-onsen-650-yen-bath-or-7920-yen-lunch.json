@@ -1,0 +1,215 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "viral": false,
+ "music": "m_japansnacks.mp3",
+ "slug": "arima-onsen-650-yen-bath-or-7920-yen-lunch",
+ "format": "daytrip",
+ "test": "direct",
+ "direct": "a-or-b",
+ "angle": "must-book a-or-b: Arima from Osaka, bath only (¥650) or a ryokan lunch-and-bath day plan (¥7,920)",
+ "keyword": "ARIMA",
+ "guide": "arima-onsen-day-bath-or-overnight",
+ "series": "Osaka day trips",
+ "ending_kind": "city",
+ "opening_type": "a-scene",
+ "source": "guide arima-onsen-day-bath-or-overnight (0 Reels before this one; facts checked 9 Dec 2026). DM: ARIMA keeps its guide + Discover place link (/discover/osaka/?see=arima-onsen, whose sheet ends with the Klook box); NOT changed this run: the only Arima day-trip link we have (Klook 177190 Mt Rokko + Arima) is an untracked klook.com URL, and DMBOOK lines use tracked tpx.lu links — main chat can add one.",
+ "hook_type": "a-or-b decision with both prices in the title: ¥650 public bath vs ¥7,920 ryokan lunch + baths",
+ "opening_clip": "Commons Arima Onsen Yumotozaka (evening lane, push-in) -> pexels:41024231 steam rising from a fenced stone spring (moving, unlabelled) at ~1 s",
+ "emph": [
+  "650",
+  "800",
+  "1,400",
+  "7,920",
+  "11:30",
+  "15:00"
+ ],
+ "pronounce": [
+  "Arima",
+  "Umeda",
+  "Kin no Yu",
+  "Hyoe Koyokaku",
+  "Osaka"
+ ],
+ "promise": "Facts from the live guide arima-onsen-day-bath-or-overnight (checked 9 Dec 2026): Kin no Yu = kinsen (iron-rich, rust-brown) public bath ~5 min from Arima Onsen Station, 8:00-22:00 (last entry 21:30), ¥650 weekdays, ¥800 weekends/holidays/New Year/GW/Obon, closed 2nd + 4th Tue and 1 Jan; direct bus Umeda (Hankyu Sanbangai) ¥1,400 ~75 min, last direct bus back ~17:33 weekdays; train ¥1,050 ~70 min, 3 changes. Hyoe Koyokaku day plan 'Hiru no Tamatebako' ¥7,920 pp (two sharing): bento with sashimi + small seasonal hot pot, towels, ryokan baths 11:30-16:00 (max 4.5 h), book by 15:00 the day before, prepaid, free cancel to 23:59 two days before. Night with dinner + breakfast from ~¥44,000 each.",
+ "hook": {
+  "tag": "OSAKA DAY TRIPS",
+  "lines": [
+   "Arima Onsen from Osaka:",
+   "¥650 bath or ¥7,920 lunch?"
+  ],
+  "short": "Arima Onsen|¥650 or ¥7,920?"
+ },
+ "cover": {
+  "title": "Arima Onsen from Osaka:|[¥650 bath or ¥7,920 lunch?]",
+  "category": "OSAKA DAY TRIPS",
+  "color": "coral",
+  "clip": "ar_kinnoyu2.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ar_yumoto.jpg",
+     0
+    ],
+    [
+     "ar_41024231.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Arima's gold hot spring: seventy minutes from Umeda.",
+     "Arima's gold hot spring: 70 min from Umeda."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ar_kinnoyu3.jpg",
+     0
+    ],
+    [
+     "ar_tw.jpg",
+     0
+    ],
+    [
+     "ar_kinsen2.jpg",
+     0
+    ],
+    [
+     "ar_station.jpg",
+     0
+    ],
+    [
+     "ar_kinnoyu4.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: just a soak? Kin no Yu, six hundred and fifty yen.",
+     "1: Just a soak? Kin no Yu, ¥650"
+    ],
+    [
+     "Rust-brown water, so full of iron it hides your feet.",
+     "Rust-brown, iron-rich water."
+    ],
+    [
+     "Eight hundred at weekends and New Year. Closed the second and fourth Tuesdays.",
+     "¥800 weekends + New Year. Shut 2nd/4th Tue."
+    ],
+    [
+     "Direct bus from Umeda: fourteen hundred yen. The last one back is around five thirty.",
+     "Bus from Umeda ¥1,400. Last back ~17:30."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Kin no Yu public bath",
+    "small": "¥650 weekdays · 8:00–22:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ar_32166373.mp4",
+     0
+    ],
+    [
+     "ar_hyoe2.jpg",
+     0
+    ],
+    [
+     "ar_26820693.mp4",
+     0
+    ],
+    [
+     "ar_river.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: lunch too? A ryokan day plan, seventy-nine twenty.",
+     "2: Lunch too? Ryokan day plan, ¥7,920"
+    ],
+    [
+     "At Hyoe Koyokaku: a lunch box with sashimi and a small hot pot.",
+     "Hyoe Koyokaku: sashimi + small hot pot"
+    ],
+    [
+     "Then its baths from eleven thirty to four. No room needed.",
+     "Baths 11:30–16:00. No room needed."
+    ],
+    [
+     "Book by three p.m. the day before. Send this to whoever you're going with.",
+     "Book by 15:00 the day before."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Ryokan lunch + baths",
+    "small": "¥7,920 · baths 11:30–16:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ar_kobe01.jpg",
+     0
+    ],
+    [
+     "ar_36672923.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Arima guide.",
+     "Comment DM for our full Arima guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Arima Onsen from Osaka: ¥650 bath or ¥7,920 lunch? ♨️🍱\nOsaka day trips\n\n1️⃣ Just a soak? Kin no Yu, ¥650\nArima's famous \"gold\" water is rust-brown and so iron-rich it hides your feet. Kin no Yu is about 5 minutes' walk from Arima Onsen Station, open 8:00–22:00 (last entry 21:30): ¥650 on weekdays, ¥800 at weekends, on holidays and over New Year. Closed the 2nd and 4th Tuesdays and on 1 January. Getting there: the direct bus from Umeda is ¥1,400 (about 75 minutes, no changes; the last one back leaves around 17:33 on weekdays), or the train for ¥1,050 with three changes.\n\n2️⃣ Lunch too? A ryokan day plan, ¥7,920\nAt Hyoe Koyokaku, one of the town's big old ryokan, the day plan is ¥7,920 each (two sharing a table): a lunch box with sashimi and a small seasonal hot pot, towels, and the ryokan's baths from 11:30 to 16:00. No room, so it's bath, lunch, bath again. Book by 15:00 the day before (prepaid).\n\nWant the evening too? A night with dinner and breakfast starts at about ¥44,000 each.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Arima guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 663highland (CC BY 2.5), そらみみ (CC BY-SA 4.0), SHANGCHIEH (CC BY-SA 2.0), Mass Ave 975 (CC BY-SA 3.0), Abasaa (public domain), Wpcpey (CC BY-SA 4.0).\n\n#ArimaOnsen #Onsen #Kobe #OsakaTravel #JapanTravel",
+ "clip_sources": {
+  "ar_41024231.mp4": "Pexels video 41024231 (steam rising from a fenced stone spring, unlabelled)",
+  "ar_26820693.mp4": "Pexels video 26820693 (outdoor hot spring in a forest, unlabelled)",
+  "ar_36672923.mp4": "Pexels video 36672923 (noren curtain in the breeze)",
+  "ar_yumoto.jpg": "Commons: Arima Onsen Yumotozaka01s3200.jpg, 663highland, CC BY 2.5",
+  "ar_kinnoyu3.jpg": "Commons: Kinnoyu Public Bathing in Arima Onsen.JPG, そらみみ, CC BY-SA 4.0",
+  "ar_tw.jpg": "Commons: 有馬温泉 (43294743334).jpg, SHANGCHIEH from TAIPEI, CC BY-SA 2.0",
+  "ar_kinsen2.jpg": "Commons: Kinsen02.JPG, Mass Ave 975, CC BY-SA 3.0",
+  "ar_station.jpg": "Commons: Arima-Onsen Station 20141008.JPG, そらみみ, CC BY-SA 4.0",
+  "ar_hyoe2.jpg": "Commons: Hyoe Koyokaku 01.JPG, Abasaa, public domain",
+  "ar_river.jpg": "Commons: Arima Onsen River 2013.jpg, Wpcpey, CC BY-SA 4.0",
+  "ar_kobe01.jpg": "Commons: Arima Onsen Kobe01s5s4272.jpg, 663highland, CC BY 2.5",
+  "ar_kinnoyu2.jpg": "Commons: Kin-no-yu Arima Onsen01s3200.jpg, 663highland, CC BY 2.5 (cover)",
+  "ar_kinnoyu4.jpg": "Commons: Kin-no-yu Arima Onsen03s3s.jpg, 663highland, CC BY 2.5",
+  "ar_32166373.mp4": "Pexels video 32166373 (Japanese set meal served at a low table, unlabelled)"
+ }
+}

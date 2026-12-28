@@ -1,0 +1,212 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "viral": false,
+ "music": "m_japansnacks.mp3",
+ "slug": "kanazawa-2-local-lunches-hanton-rice-black-curry",
+ "format": "food",
+ "test": "moretips",
+ "angle": "day-and-place food: Kanazawa's own two lunches, where, price, closing day",
+ "keyword": "HANTON",
+ "guide": "kanazawa-local-food-hanton-curry-oden",
+ "series": "Kanazawa food",
+ "ending_kind": "moretips",
+ "opening_type": "e-besides",
+ "source": "guide kanazawa-local-food-hanton-curry-oden (0 Reels before this one; facts checked 3 Dec 2026, Grill Otsuka + Visit Kanazawa)",
+ "hook_type": "food list with real names and prices: hanton rice (Grill Otsuka ¥1,350) + Kanazawa curry (Turban Curry ~¥1,000); 2 more dishes promised in the guide",
+ "opening_clip": "Commons Hanton rice.jpg (the dish, push-in, payoff at 0 s) -> pexels:31387614 Japanese street corner at night (moving, unlabelled) at ~1 s",
+ "test2": "payoff1s",
+ "more": [
+  "3. Kanazawa oden, and a crab packed into its own shell",
+  "4. The safe classic: a seafood bowl at Omicho, from 7:00"
+ ],
+ "emph": [
+  "1967",
+  "¥1,350",
+  "3",
+  "1,000"
+ ],
+ "pronounce": [
+  "Kanazawa",
+  "Katamachi",
+  "Otsuka",
+  "Korinbo",
+  "hanton"
+ ],
+ "promise": "Facts from the live guide kanazawa-local-food-hanton-curry-oden (checked 3 Dec 2026): hanton rice = ketchup rice, thin omelette, fried white fish, ketchup + tartar; staff meal 1967, on Grill Otsuka's menu months later; Grill Otsuka, Katamachi, since 1957, ¥1,350 (small ¥1,250, large ¥1,600), 11:00-15:20 + 17:00-20:30, closed Wednesdays, no credit cards, PayPay works; eat the fish first while crisp. Kanazawa curry: 'almost chocolate' colour, thick, pork cutlet + shredded cabbage (tourism association); Turban Curry main store, Hirosaka, 3 min from Korinbo bus stop, 11:00-20:30 every day, katsu curry ~¥1,000 or less. Guide's other 2 dishes (h2): oden (kani-men ends ~end Dec, not mentioned), Omicho seafood bowl from 7:00.",
+ "hook": {
+  "tag": "KANAZAWA FOOD",
+  "lines": [
+   "Kanazawa's 2 local lunches:",
+   "hanton rice and black curry"
+  ],
+  "short": "Kanazawa|2 local lunches"
+ },
+ "cover": {
+  "title": "Kanazawa's 2 local lunches:|[hanton rice and black curry]",
+  "category": "KANAZAWA FOOD",
+  "color": "sun",
+  "clip": "kz_hanton3.jpg",
+  "t": 0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kz_hanton1.jpg",
+     0
+    ],
+    [
+     "kz_31387614.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kanazawa's own lunch: ketchup rice under fried fish.",
+     "Kanazawa's own lunch: ketchup rice under fried fish."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kz_hanton3.jpg",
+     0
+    ],
+    [
+     "kz_kata3.jpg",
+     0
+    ],
+    [
+     "kz_kata2.jpg",
+     0
+    ],
+    [
+     "kz_kata1.jpg",
+     0
+    ],
+    [
+     "kz_kata4.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: hanton rice, at Grill Otsuka in Katamachi.",
+     "1: Hanton rice, Grill Otsuka"
+    ],
+    [
+     "Omelette on ketchup rice, fried fish, tartar. A staff meal there in 1967.",
+     "Ketchup rice, fried fish, tartar. Since 1967."
+    ],
+    [
+     "Thirteen fifty yen. Eat the fish first, while it's crisp.",
+     "¥1,350. Eat the fish first."
+    ],
+    [
+     "Closed Wednesdays, and no credit cards. PayPay works.",
+     "Shut Wed. No cards; PayPay OK."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Hanton rice",
+    "small": "Grill Otsuka · ¥1,350 · not Wed"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kz_curry3.jpg",
+     0
+    ],
+    [
+     "kz_curry1.jpg",
+     0
+    ],
+    [
+     "kz_turban.jpg",
+     0
+    ],
+    [
+     "kz_korinbo.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Kanazawa curry, almost black and very thick.",
+     "2: Kanazawa curry, almost black"
+    ],
+    [
+     "It comes with a pork cutlet and a pile of shredded cabbage.",
+     "Pork cutlet + shredded cabbage"
+    ],
+    [
+     "Turban Curry's main shop is three minutes from the Korinbo bus stop.",
+     "Turban Curry: 3 min from Korinbo"
+    ],
+    [
+     "Open every day, about a thousand yen. Send this to whoever you're going with.",
+     "Every day 11:00–20:30, ~¥1,000"
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Kanazawa curry",
+    "small": "Turban Curry · ~¥1,000 · daily"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kz_tsuzumi.jpg",
+     0
+    ],
+    [
+     "kz_31150391.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two more Kanazawa foods in our full guide. Comment D M and we'll send it.",
+     "2 more Kanazawa foods in our guide. Comment DM."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kanazawa's 2 local lunches: hanton rice and black curry 🍳🍛\nKanazawa food\n\n1️⃣ Hanton rice at Grill Otsuka\nKetchup rice under a thin omelette, fried white fish, ketchup and tartar sauce. It started as a staff meal in 1967 at Grill Otsuka in Katamachi (open since 1957), and it's still ¥1,350 there (small ¥1,250, large ¥1,600). Eat the fish first, while it's crisp. 11:00–15:20 and 17:00–20:30, closed Wednesdays. No credit cards; PayPay works.\n\n2️⃣ Kanazawa curry at Turban Curry\nThick, almost black curry with a pork cutlet on top and a pile of shredded cabbage. Turban Curry's main shop in Hirosaka is 3 minutes from the Korinbo bus stop, between Kenrokuen and the shopping streets: 11:00–20:30, open every day, a katsu curry for about ¥1,000.\n\n📤 Send this to whoever you're going with.\n💬 2 more Kanazawa foods in our full guide. Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: 阪神なんば線 (CC0), 経済特区 (CC0), NevinThompson (CC BY-SA 4.0), Nryate (CC BY-SA 4.0), Hirorinmasa (CC BY-SA 3.0), pelican (CC BY-SA 2.0), whity (CC BY 2.0), 博柳 (CC BY 3.0), そらみみ (CC BY-SA 4.0).\n\n#Kanazawa #KanazawaFood #JapaneseFood #JapanTravel #Ishikawa",
+ "clip_sources": {
+  "kz_31150391.mp4": "Pexels video 31150391 (snow falling on a Japanese temple roof)",
+  "kz_hanton1.jpg": "Commons: Hanton rice.jpg, 阪神なんば線, CC0",
+  "kz_hanton3.jpg": "Commons: ハントンライス20241030 211241211 02.jpg, 経済特区, CC0",
+  "kz_kata2.jpg": "Commons: Street corner with restaurants in Katamachi, Kanazawa, March 2026.jpg, NevinThompson, CC BY-SA 4.0",
+  "kz_kata3.jpg": "Commons: Katamachi Crossing.jpg, Nryate, CC BY-SA 4.0",
+  "kz_kata4.jpg": "Commons: Kanazawa Katamachi.jpg, Hirorinmasa, CC BY-SA 3.0",
+  "kz_curry3.jpg": "Commons: Kanazawa Curry (31151752452).jpg, pelican, CC BY-SA 2.0",
+  "kz_curry1.jpg": "Commons: 金沢カレー (11263913385).jpg, whity, CC BY 2.0",
+  "kz_turban.jpg": "Commons: ターバンカレー本店 - panoramio.jpg, 博柳, CC BY 3.0",
+  "kz_korinbo.jpg": "Commons: Korinbo 2012.jpg, Hirorinmasa, CC BY-SA 3.0",
+  "kz_tsuzumi.jpg": "Commons: Tsuzumimon Gate in front of Kanazawa Station at night 20150120.JPG, そらみみ, CC BY-SA 4.0",
+  "kz_kata1.jpg": "Commons: Katamachi Scramble.jpg, Hirorinmasa, CC BY-SA 3.0",
+  "kz_31387614.mp4": "Pexels video 31387614 (Japanese street corner at night, unlabelled)"
+ }
+}

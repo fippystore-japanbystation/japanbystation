@@ -1,0 +1,20 @@
+{
+ "slug": "arima-onsen-650-yen-bath-or-7920-yen-lunch",
+ "spec": "reel/specs/arima-onsen-650-yen-bath-or-7920-yen-lunch.json",
+ "video": "reel/out/arima-onsen-650-yen-bath-or-7920-yen-lunch.mp4",
+ "why_in_set": "v3 run 29 Dec ~04:30 MYT: daytrip a-or-b (test direct), must-book from Osaka, opening split: Kin no Yu ¥650 weekdays / ¥800 weekends + New Year, shut 2nd/4th Tue + 1 Jan, bus from Umeda ¥1,400, last back ~17:33; Hyoe Koyokaku day plan ¥7,920, baths 11:30-16:00, book by 15:00 the day before",
+ "judge": {
+  "J1 visuals match each sentence (Arima lanes, Kin no Yu building, rust-brown water, Arima station, Hyoe Koyokaku building, Arima river)": {
+   "pass": true,
+   "why": "all named-place photos are Arima Commons photos; steam clip, set-meal clip and forest bath clip are unlabelled generic Japan footage under general lines; meal clip moved before the Hyoe line so the building photo carries the name"
+  },
+  "J2 facts from our guide (checked 9 Dec 2026)": {
+   "pass": true,
+   "why": "prices, hours, closing days, bus and day-plan terms as on arima-onsen-day-bath-or-overnight"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "foot-bath and street photos show people at mid distance, mostly from behind"
+  }
+ }
+}
