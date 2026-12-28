@@ -1,0 +1,20 @@
+{
+ "slug": "hozu-river-boat-kyoto-winter-worth-it",
+ "spec": "reel/specs/hozu-river-boat-kyoto-winter-worth-it.json",
+ "video": "reel/out/hozu-river-boat-kyoto-winter-worth-it.mp4",
+ "why_in_set": "v3 run 28 Dec ~15:51 MYT: first Reel for booking page kyoto-winter-experiences-to-book (KYOTOWINTER, DM opts incl. the Klook Hozu River boat line); payoff1s (boatman poling at 0 s): 16 km, ~2 h, winter boats 10:00/11:30/13:00/14:30, from ~US$41; no boats 29 Dec-4 Jan, open boat no heating, JR to Kameoka not Saga-Arashiyama",
+ "judge": {
+  "J1 visuals match each sentence (Arashiyama boats, boatman poling, Togetsukyo, Kyoto riverside)": {
+   "pass": true,
+   "why": "Pexels Arashiyama/Hozu-river boat clips (summer green: no winter clip of the boats exists); no other river labelled as the Hozu"
+  },
+  "J2 facts from our guide (official pages read 28 Dec 2026)": {
+   "pass": true,
+   "why": "16 km, ~2 h, 4 winter boats, Klook from ~US$41, closed 29 Dec-4 Jan, open boat without heating, JR Sagano Line to Kameoka"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "boatman from behind; Kyoto Station crowd mid distance"
+  }
+ }
+}

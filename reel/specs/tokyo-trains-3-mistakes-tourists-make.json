@@ -1,0 +1,269 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-trains-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "angle": "tokyo-trains (no luggage mistake)",
+ "keyword": "SUICA",
+ "guide": "tokyo-ic-card-or-subway-pass",
+ "music": "m_japansnacks.mp3",
+ "series": "First time in Japan",
+ "opening": "split",
+ "source": "main chat 28 Dec 09:00 (nightly review): next dd-b = '... on Tokyo's trains' (no luggage mistake, Ling 28 Dec 08:48). Footage-only wrongway with WRONG WAY / RIGHT WAY tags (like monjayaki), no new animation this run.",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes at a real setting (Tokyo's trains), WRONG WAY / RIGHT WAY tags on real footage",
+ "opening_clip": "pexels:35978144 (from 14 s) green-striped JR Yamanote Line train sliding past a city track bed under blue sky (vertical, moving)",
+ "emph": [
+  "3",
+  "9:30",
+  "JR"
+ ],
+ "pronounce": [
+  "PASMO"
+ ],
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 mistakes tourists make",
+   "on Tokyo's trains"
+  ],
+  "short": "Tokyo trains|3 mistakes"
+ },
+ "cover": {
+  "title": "3 mistakes tourists make|[on Tokyo's trains]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "sky",
+  "clip": "tt_maru.mp4",
+  "t": 1.0
+ },
+ "promise": "Facts read 28 Dec 2026: Tokyo Metro 'Things to Consider When Riding the Subway' (tokyometro.jp/en/tips/considerations): women-only cars in the morning rush, from the first train to around 9:30 (times vary by line), for women plus elementary-school children and younger, passengers with disabilities and their caregivers; boarding areas marked with a 'Women Only' sign on the platform; set phones to silent and refrain from talking on them; turn phones off near priority seats during rush hour. Our guide tokyo-ic-card-or-subway-pass (checked Dec 2026): Tokyo Subway Ticket ¥1,000/¥1,500/¥2,000 (24/48/72 h) covers every Tokyo Metro and Toei line, not JR; the Yamanote loop is JR; IC cards (Suica/PASMO) open every gate in Tokyo.",
+ "grader_note": "Footage-only do/don't (like monjayaki-first-time-dont-pour-it-all): WRONG WAY / RIGHT WAY clip tags instead of an animated cutaway. No sign of a women-only car exists in free footage, so the platform clips are unlabelled Tokyo platforms.",
+ "clip_sources": {
+  "tt_yamanote": "pexels video 35978144",
+  "tt_maru": "pexels video 34777715",
+  "tt_yplat": "pexels video 41023788",
+  "tt_gates": "pexels video 39403962",
+  "tt_man": "pexels video 7251760",
+  "tt_phones": "pexels video 31801550",
+  "tt_metro": "pexels video 6444300",
+  "tt_red": "pexels video 12689437",
+  "tt_plat": "pexels video 30364860",
+  "tt_snow": "pexels video 31319187",
+  "tt_tozai": "pexels video 5755152",
+  "tt_purple": "pexels video 38214997",
+  "tt_odakyu": "pexels video 33441920",
+  "tt_hall": "pexels video 27606274",
+  "tt_night": "pexels video 35488267"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tt_yamanote.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Riding Tokyo's trains? Avoid these on day one.",
+     "Riding Tokyo's trains? Avoid these on day one."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tt_maru.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_red.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_plat.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_tozai.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Tokyo trains"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't board the Women Only car in the morning rush.",
+     "1: don't board the Women Only car in the morning rush"
+    ],
+    [
+     "Until about nine thirty, it's for women, young kids and riders with disabilities.",
+     "Until ~9:30: women, young kids, riders with disabilities."
+    ],
+    [
+     "Look for the Women Only sign on the platform, and use the next car.",
+     "Check the platform sign, use the next car."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tt_phones.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_purple.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_snow.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_hall.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't take a phone call on board.",
+     "2: don't take calls on board"
+    ],
+    [
+     "Set it to silent, and don't talk on it.",
+     "Phone on silent, no talking."
+    ],
+    [
+     "Near the priority seats at rush hour, switch it off.",
+     "Priority seats at rush hour: switch it off."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "tt_yplat.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_man.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_gates.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Tokyo trains"
+     }
+    ],
+    [
+     "tt_metro.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Tokyo trains"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't use your subway pass on the JR Yamanote Line.",
+     "3: subway pass on the JR Yamanote Line? No"
+    ],
+    [
+     "The Tokyo Subway Ticket covers Metro and Toei lines, not JR.",
+     "Subway Ticket: Metro + Toei, not JR."
+    ],
+    [
+     "Tap a Suica or PASMO card there: it opens every gate.",
+     "Suica or PASMO opens every gate."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tt_odakyu.mp4",
+     0.0
+    ],
+    [
+     "tt_night.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo trains guide.",
+     "Comment DM for our full Tokyo trains guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 mistakes tourists make on Tokyo's trains 🚃\nFirst time in Japan\n\n1️⃣ Don't board the Women Only car in the morning rush\nOn lines that have them, women-only cars run from the first train to about 9:30 (times vary by line). They're for women, children of elementary-school age and younger, and passengers with disabilities and their carers. The boarding spot is marked with a \"Women Only\" sign on the platform: use the next car.\n\n2️⃣ Don't take a phone call on board\nTokyo Metro asks riders to set phones to silent and not talk on them during the ride, and to switch them off near the priority seats at rush hour.\n\n3️⃣ Don't use your subway pass on the JR Yamanote Line\nThe Tokyo Subway Ticket (¥1,000 / ¥1,500 / ¥2,000 for 24 / 48 / 72 hours) covers every Tokyo Metro and Toei line, but not JR, and the Yamanote loop is JR. A Suica or PASMO card opens every gate in Tokyo.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo trains guide.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanTravel #TokyoTrains #FirstTimeInJapan"
+}

@@ -109,6 +109,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 28 Dec 01:50 MYT: pexels 39438148 (osaka-hotel-near-namba-which-namba, d, Dotonbori canal evening, hotel) · 29266034 → commons Ghibli Museum ivy wall (Jakub Hałun) (ghibli-museum-tickets-on-sale-the-10th, b, viral must-book) · 37590959 (shibuya-sky-sold-out-try-tokyo-city-view, a, Shibuya Crossing from above, direct a-or-b, must-book)
 - 28 Dec 12:10 MYT: pexels 41567943 (osaka-rainy-day-2-covered-streets, a, rainy street with clear umbrellas, viral shopping rainy-day)
 - 28 Dec 10:20 MYT: pexels 36777798 (dotonbori-boat-20-minutes-2000-yen-worth-it, a, Dotonbori canal at night with boats, direct price-now, must-book) · 40047465 (convenience-store-japan-3-mistakes-tourists-make, b, hand pulling an onigiri from a paper bag, dd-b shopping konbini; 36017334 was the 27 Dec opener so it moved inside) · 20085631 (shinjuku-food-tour-first-night-then-alone, d, skewers grilling over flames, payoff1s, must-book)
+- 28 Dec 16:50 MYT: pexels 5854716 (hozu-river-boat-kyoto-winter-worth-it, a, boatman poling a wooden boat, payoff1s, must-book) · 35978144 (tokyo-trains-3-mistakes-tourists-make, b, Yamanote train sliding past, dd-b footage-only) · 37958905 (osaka-sunset-umeda-sky-or-harukas, a, Umeda Sky Building tilt, direct a-or-b, must-book)
 - 25 Dec 11:20 MYT: pexels 37738769 (japan-send-your-suitcase-to-the-next-hotel, b, viral) · 32220756 (kyoto-sagano-train-off-in-winter-book-30-days-ahead, a, must-book)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)

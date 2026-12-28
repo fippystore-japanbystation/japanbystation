@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-sunset-umeda-sky-or-harukas",
+ "spec": "reel/specs/osaka-sunset-umeda-sky-or-harukas.json",
+ "video": "reel/out/osaka-sunset-umeda-sky-or-harukas.mp4",
+ "why_in_set": "v3 run 28 Dec ~15:51 MYT: 2nd Reel for booking page osaka-winter-evenings-to-book (OSAKANIGHT, DM opts incl. Umeda Sky + Harukas 300 Klook lines); direct a-or-b: clear evening = Umeda Sky open roof 173 m ¥2,000, 30 min before sunset (~16:25 New Year), no umbrellas; cold night = Harukas 300 ~300 m behind glass, 58F kotatsu to 28 Mar, oden ¥2,480 each/hour",
+ "judge": {
+  "J1 visuals match each sentence (Umeda Sky Building, Osaka skyline/river, oden pot, Dotonbori CTA)": {
+   "pass": true,
+   "why": "no Harukas footage exists on Pexels: the Harukas card sits on the oden pot, not on another tower; Shinsekai/Umeda street clips unlabelled"
+  },
+  "J2 facts from our guide (official pages read 27 Dec 2026)": {
+   "pass": true,
+   "why": "173 m open roof, ¥2,000, last entry 22:00, sunset ~16:55 → arrive ~16:25, umbrellas banned; Harukas 300 m, kotatsu until 28 Mar 2027, oden ¥2,480 per person per hour (2+)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "no people close"
+  }
+ }
+}

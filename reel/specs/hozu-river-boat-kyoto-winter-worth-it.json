@@ -1,0 +1,217 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "hozu-river-boat-kyoto-winter-worth-it",
+ "format": "daytrip",
+ "angle": "must-book: is it worth it in winter + the dates and cold to check before booking",
+ "test": "payoff1s",
+ "keyword": "KYOTOWINTER",
+ "guide": "kyoto-winter-experiences-to-book",
+ "music": "m_japansnacks.mp3",
+ "series": "Kyoto this winter",
+ "opening": "split",
+ "opening_type": "a-scene",
+ "source": "booking page kyoto-winter-experiences-to-book (0 Reels before this one), section 1 'Two hours down the Hozu gorge on an open wooden boat'; KYOTOWINTER DM opts include the Hozu River boat Klook line",
+ "hook_type": "worth-it decision on one bookable winter activity, then the closure dates and the cold",
+ "opening_clip": "pexels:5854716 boatman in a dark jacket poling a long wooden boat on a green river (moving, from the stern)",
+ "emph": [
+  "2",
+  "16",
+  "10:00",
+  "41",
+  "29",
+  "4"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Kameoka",
+  "Arashiyama"
+ ],
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto's 2-hour river boat:",
+   "worth it in winter?"
+  ],
+  "short": "Hozu River boat|worth it?"
+ },
+ "cover": {
+  "title": "Kyoto's 2-hour river boat:|[worth it in winter?]",
+  "category": "KYOTO THIS WINTER",
+  "color": "sky",
+  "clip": "hz_row.mp4",
+  "t": 1.0
+ },
+ "promise": "Facts from our guide kyoto-winter-experiences-to-book (timetables, closures and what's included checked 28 Dec 2026 on the official sites): Hozu River boat from Kameoka to Arashiyama, 16 km, about two hours in winter, boatmen with poles, oars and rudder; winter timetable 14 Dec 2026 - 9 Mar 2027, regular boats 10:00, 11:30, 13:00, 14:30; Klook ticket from about US$41; no boats 29 Dec - 4 Jan and on 1 and 10 Feb 2027; no heating, boats run open this winter, gloves and hat; umbrellas not allowed; JR Sagano line from Kyoto Station to Kameoka (not Saga-Arashiyama), pier about 8-10 min from the north exit; under 80 cm can't ride.",
+ "clip_sources": {
+  "hz_pole": "pexels video 5854716",
+  "hz_dock": "pexels video 5854713",
+  "hz_boats": "pexels video 5854714",
+  "hz_dock2": "pexels video 5854715",
+  "hz_roof": "pexels video 5854717",
+  "hz_row": "pexels video 5854718",
+  "hz_trees": "pexels video 19323473",
+  "hz_bridge": "pexels video 32220756",
+  "hz_weir": "pexels video 17982744",
+  "hz_mist": "pexels video 31385442",
+  "hz_station": "pexels video 20666366",
+  "hz_bamboo": "pexels video 36013477",
+  "hz_lane": "pexels video 32111766"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hz_pole.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two hours down a Kyoto gorge, by boat.",
+     "2 hours down a Kyoto gorge, by boat."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hz_row.mp4",
+     0.0
+    ],
+    [
+     "hz_trees.mp4",
+     0.0
+    ],
+    [
+     "hz_roof.mp4",
+     2.0
+    ],
+    [
+     "hz_weir.mp4",
+     0.0
+    ],
+    [
+     "hz_bridge.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: yes, on a clear, dry day.",
+     "1: yes, on a clear, dry day"
+    ],
+    [
+     "You ride sixteen kilometres down a gorge, from Kameoka to Arashiyama.",
+     "16 km down a gorge, Kameoka to Arashiyama."
+    ],
+    [
+     "It takes about two hours, and the boatmen steer with long poles.",
+     "About 2 hours, steered by pole."
+    ],
+    [
+     "Winter boats leave at ten, eleven thirty, one, and two thirty.",
+     "Boats 10:00, 11:30, 13:00, 14:30."
+    ],
+    [
+     "Booked ahead, tickets start at about forty-one US dollars.",
+     "Booked ahead: from about US$41."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "2 hours · 16 km",
+    "small": "boats 10:00 · 11:30 · 13:00 · 14:30"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hz_dock.mp4",
+     0.0
+    ],
+    [
+     "hz_boats.mp4",
+     0.0
+    ],
+    [
+     "hz_mist.mp4",
+     0.0
+    ],
+    [
+     "hz_station.mp4",
+     0.0
+    ],
+    [
+     "hz_dock2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: check the dates before you book.",
+     "2: check the dates first"
+    ],
+    [
+     "There are no boats from December twenty-ninth to January fourth.",
+     "No boats 29 Dec to 4 Jan."
+    ],
+    [
+     "It's an open boat with no heating, so bring gloves and a hat.",
+     "Open boat, no heating: gloves and a hat."
+    ],
+    [
+     "Take the JR train to Kameoka, not to Saga-Arashiyama.",
+     "JR to Kameoka, not Saga-Arashiyama."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "No boats 29 Dec–4 Jan",
+    "small": "open boat · no heating"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hz_bamboo.mp4",
+     0.0
+    ],
+    [
+     "hz_lane.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kyoto guide.",
+     "Comment DM for our full Kyoto guide."
+    ],
+    [
+     "Follow for more Kyoto tips.",
+     "Follow for more Kyoto tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto's 2-hour river boat: worth it in winter? 🛶❄️\nKyoto this winter\n\n1️⃣ Yes, on a clear, dry day\nThe Hozu River boat runs 16 km down a mountain gorge, from Kameoka to Arashiyama, in about two hours, with boatmen steering a long wooden boat with poles and oars. Winter boats leave at 10:00, 11:30, 13:00 and 14:30 (14 Dec to 9 Mar). Booked ahead, tickets start at about US$41; the 10:00 boat lands you in Arashiyama in time for lunch.\n\n2️⃣ Check the dates before you book\nNo boats from 29 December to 4 January, or on 1 and 10 February, and high water can cancel a day. The boat is open, with no heating: dress for two hours sitting still outdoors, with gloves and a hat (no umbrellas). Take the JR Sagano Line from Kyoto Station to Kameoka, not Saga-Arashiyama, where you finish. Children under 80 cm can't ride.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kyoto guide.\n\n🎥 Video clips: Pexels.\n\n#Kyoto #Arashiyama #KyotoTravel #JapanTravel #JapanWinter"
+}

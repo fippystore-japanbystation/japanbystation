@@ -1,0 +1,216 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "osaka-sunset-umeda-sky-or-harukas",
+ "format": "daytrip",
+ "angle": "must-book: which of two evening decks, by weather (open roof vs warm kotatsu)",
+ "test": "direct",
+ "direct": "a-or-b",
+ "keyword": "OSAKANIGHT",
+ "guide": "osaka-winter-evenings-to-book",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka evenings",
+ "opening": "split",
+ "opening_type": "a-scene",
+ "source": "booking page osaka-winter-evenings-to-book (1 Reel before this one: the Dotonbori boat), sections 1 'Umeda Sky's open-air roof' and 2 'Oden under a kotatsu at Harukas'; OSAKANIGHT DM opts include the Klook Umeda Sky and Harukas 300 lines",
+ "hook_type": "a-or-b decision between two bookable sunset decks: pick by the weather",
+ "opening_clip": "pexels:37958905 Umeda Sky Building's twin towers and the ring on top, camera tilting up from the garden (vertical, moving)",
+ "emph": [
+  "173",
+  "2,000",
+  "30",
+  "300",
+  "2,480",
+  "28"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Umeda",
+  "Harukas",
+  "kotatsu",
+  "oden"
+ ],
+ "hook": {
+  "tag": "OSAKA EVENINGS",
+  "lines": [
+   "Osaka sunset:",
+   "Umeda Sky or Harukas?"
+  ],
+  "short": "Umeda Sky|or Harukas?"
+ },
+ "cover": {
+  "title": "Osaka sunset:|[Umeda Sky or Harukas?]",
+  "category": "OSAKA EVENINGS",
+  "color": "sky",
+  "clip": "os_umeda.mp4",
+  "t": 3.0
+ },
+ "promise": "Facts from our guide osaka-winter-evenings-to-book (official pages read 27 Dec 2026; sunset times NAOJ): Umeda Sky Kuchu Teien open-air rooftop ring 173 m up, open 9:30-22:30, last entry 22:00, adults ¥2,000 on the official site, arrive ~30 min before sunset (about 16:25 at New Year), no umbrellas on the roof, heavy rain can close it. Harukas 300 about 300 m, Osaka's highest deck, glass on every side; 58F Sky Garden kotatsu until 28 March 2027, weekdays 17:00-21:45, weekends/holidays from 11:30; oden set ¥2,480 a person for an hour (2+ people, drinks extra), observatory ticket still needed; same-day tickets only at the 16F counter, buy ahead to go straight to the gate; last entry 21:30.",
+ "clip_sources": {
+  "os_umeda": "pexels video 37958905",
+  "os_train": "pexels video 39334669",
+  "os_castle": "pexels video 6536428",
+  "os_river": "pexels video 19874283",
+  "os_night": "pexels video 17422259",
+  "os_shinsekai": "pexels video 31980659",
+  "os_oden": "pexels video 30776363",
+  "os_oden2": "pexels video 30776304",
+  "os_oden3": "pexels video 30776422",
+  "os_morning": "pexels video 31387479",
+  "os_canal": "pexels video 39282626",
+  "os_dusk": "pexels video 13207061",
+  "os_dt": "pexels video 38495787"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "os_umeda.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka sunset: open roof, or warm table?",
+     "Osaka sunset: open roof, or warm table?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "os_train.mp4",
+     0.0
+    ],
+    [
+     "os_castle.mp4",
+     0.0
+    ],
+    [
+     "os_river.mp4",
+     0.0
+    ],
+    [
+     "os_dusk.mp4",
+     0.0
+    ],
+    [
+     "os_shinsekai.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: clear evening? Umeda Sky.",
+     "1: clear evening? Umeda Sky"
+    ],
+    [
+     "An open-air roof, a hundred and seventy-three metres up, for two thousand yen.",
+     "Open-air roof, 173 m up, ¥2,000."
+    ],
+    [
+     "Get there thirty minutes before sunset, about four twenty-five at New Year.",
+     "30 min before sunset: ~16:25 at New Year."
+    ],
+    [
+     "No umbrellas, and heavy rain can close it.",
+     "No umbrellas. Heavy rain can close it."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "Umeda Sky · 173 m",
+    "small": "open roof · ¥2,000"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "os_oden.mp4",
+     0.0
+    ],
+    [
+     "os_night.mp4",
+     0.0
+    ],
+    [
+     "os_oden2.mp4",
+     0.0
+    ],
+    [
+     "os_morning.mp4",
+     0.0
+    ],
+    [
+     "os_oden3.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: cold night? Harukas 300.",
+     "2: cold night? Harukas 300"
+    ],
+    [
+     "Osaka's highest deck, three hundred metres up, behind glass.",
+     "Osaka's highest deck, 300 m, behind glass."
+    ],
+    [
+     "Until March twenty-eighth, the fifty-eighth floor has kotatsu, heated tables.",
+     "Until 28 Mar: kotatsu heated tables, 58F."
+    ],
+    [
+     "An hour with an oden pot: two thousand four hundred and eighty yen each.",
+     "1 hour with oden: ¥2,480 each."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Harukas 300 · 300 m",
+    "small": "kotatsu + oden ¥2,480 · to 28 Mar"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "os_canal.mp4",
+     0.0
+    ],
+    [
+     "os_dt.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka guide.",
+     "Comment DM for our full Osaka guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Osaka at sunset: Umeda Sky or Harukas? 🌇🍢\nOsaka evenings\n\n1️⃣ Clear evening? Umeda Sky\nThe Kuchu Teien is an open-air ring on the roof, 173 m up, with nothing above you and Osaka on every side. Adults ¥2,000; open until 22:30 (last entry 22:00). Arrive about 30 minutes before sunset (around 16:25 at New Year, 17:00 by early February) and stay into the dark. No umbrellas on the roof, and heavy rain can close it.\n\n2️⃣ Cold or windy? Harukas 300\nOsaka's highest deck, about 300 m up, with glass on every side. Until 28 March the 58th-floor Sky Garden has kotatsu, low heated tables: an hour with an oden pot is ¥2,480 a person (two or more, drinks extra), weekdays from 17:00. You still need the deck ticket: same-day tickets are only sold on the 16th floor, so buy ahead to go straight to the gate.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Osaka guide.\n\n🎥 Video clips: Pexels.\n\n#Osaka #OsakaTravel #Umeda #JapanTravel #OsakaNight"
+}
