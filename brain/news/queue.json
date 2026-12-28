@@ -340,6 +340,34 @@
    "of": "2026-12-27-2030-reel-openai-datacentre",
    "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-27-2030-openai-b.jpg",
    "at": "2026-12-28T18:08:00+08:00"
+  },
+  {
+   "id": "cine-2026-12-29-1000-planet-radio",
+   "type": "thumb",
+   "of": "2026-12-29-1000-planet-radio",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-cine-2026-12-29-1000-planet-radio.jpg",
+   "at": "2026-12-28T20:10:00+08:00"
+  },
+  {
+   "id": "cine-2026-12-29-1415-brain",
+   "type": "thumb",
+   "of": "2026-12-29-1415-brain",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-cine-2026-12-29-1415-brain.jpg",
+   "at": "2026-12-28T20:11:00+08:00"
+  },
+  {
+   "id": "cine-2026-12-29-1800-electricians",
+   "type": "thumb",
+   "of": "2026-12-29-1800-electricians",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-cine-2026-12-29-1800-electricians.jpg",
+   "at": "2026-12-28T20:12:00+08:00"
+  },
+  {
+   "id": "cine-2026-12-29-2030-malls",
+   "type": "thumb",
+   "of": "2026-12-29-2030-malls",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-cine-2026-12-29-2030-malls.jpg",
+   "at": "2026-12-28T20:13:00+08:00"
   }
  ]
 }

@@ -129,3 +129,5 @@ Status 28 Dec 16:19: all four 29 Dec Reels CONFIRMED scheduled in wzwp-status (p
 
 28 Dec 18:28 Ling: cover not readable in the phone feed, add thumbnails. Done: new cover step in n8n (branch Cover? > Get picture > Set cover, workflow version 704d40d1), first cover (El Nino) set 18:35 and seen on the Page's Reels tab. Covers made for all Reels of 28 and 29 Dec + the OpenAI one.
 SEEN 28 Dec 18:48 on the Reels tab: El Nino (CINEMATIC) 258 views after 48 minutes; artificial sun (paper, 14:15) 3; countries (paper, 10:00) 0; OpenAI (cinematic) 839; Cybercab 4, chip tracker 3 (paper). Paper cut-out Reels are hardly being spread, cinematic ones are: check in the 29 Dec 09:15 report, and use CINEMATIC for 30 Dec.
+
+Cover style: Reels of 27 (OpenAI) and 28 Dec = flat bold; 29 Dec (all four) = cinematic (Ling 28 Dec 20:28).
