@@ -12,6 +12,7 @@ if (!String(p.name || '').includes('誰賺誰賠')) {
   return [];
 }
 S.token = { ok: true, at: new Date().toISOString(), page: p.name };
+if (it.type === 'thumb') return [{ json: { id: it.id, at: it.at, thumb: true, media: it.media, url: 'https://graph.facebook.com/v25.0/' + it.video + '/thumbnails' } }];
 const line = t => String(t || '').split('\n')[0].trim();
 const seen = [...((p.scheduled_posts || {}).data || []), ...((p.posts || {}).data || [])];
 const twin = seen.find(x => line(x.message) === line(it.message));

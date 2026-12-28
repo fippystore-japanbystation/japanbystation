@@ -17,8 +17,13 @@ http("w4","Page",660,{"url":"https://graph.facebook.com/v25.0/me?fields=id,name,
 code("w5","Guard",880,"guard.js"),
 http("w6","Post",1100,{"method":"POST","url":"={{ $json.url }}","sendBody":True,"contentType":"form-urlencoded","specifyBody":"string","body":"={{ $json.body }}","options":{**full,"timeout":290000}}),
 code("w7","Save",1320,"save.js"),
+{"id":"w10","name":"Cover?","type":"n8n-nodes-base.if","typeVersion":2,"position":[990,-160],"parameters":{"conditions":{"options":{"caseSensitive":True,"leftValue":"","typeValidation":"loose"},"conditions":[{"id":"c1","leftValue":"={{ $json.thumb === true }}","rightValue":True,"operator":{"type":"boolean","operation":"true","singleValue":True}}],"combinator":"and"},"options":{}}},
+http("w11","Get picture",1100-0,{"url":"={{ $json.media }}","options":{"response":{"response":{"responseFormat":"file"}},"timeout":60000}},False),
+http("w12","Set cover",1210,{"method":"POST","url":"={{ $('Guard').first().json.url }}","sendBody":True,"contentType":"multipart-form-data","bodyParameters":{"parameters":[{"parameterType":"formData","name":"is_preferred","value":"true"},{"parameterType":"formBinaryData","name":"source","inputDataFieldName":"data"}]},"options":{**full,"timeout":120000}}),
 {"id":"w8","name":"Status","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[0,260],"webhookId":"wzwp-status","parameters":{"path":"wzwp-status","responseMode":"lastNode","options":{}}},
 code("w9","Read state",220,"status.js",260)],
-"connections":{"Every 5 minutes":L("Queue"),"Queue":L("Pick"),"Pick":L("Page"),"Page":L("Guard"),"Guard":L("Post"),"Post":L("Save"),"Status":L("Read state")}}
+"connections":{"Every 5 minutes":L("Queue"),"Queue":L("Pick"),"Pick":L("Page"),"Page":L("Guard"),"Guard":L("Cover?"),"Cover?":{"main":[[{"node":"Get picture","type":"main","index":0}],[{"node":"Post","type":"main","index":0}]]},"Get picture":L("Set cover"),"Set cover":L("Save"),"Post":L("Save"),"Status":L("Read state")}}
+for n in wf["nodes"]:
+    if n["name"] in("Get picture","Set cover"): n["position"][1]=-320
 json.dump(wf,open("workflow.json","w"),ensure_ascii=False)
 print(len(json.dumps(wf,ensure_ascii=False)))
