@@ -1,0 +1,159 @@
+{
+ "otaru-from-sapporo-half-day-or-overnight": {
+  "t": "If you're a group and want some snow play too: there's a day tour from Sapporo with Otaru canal, Shiroi Koibito Park and a snow park in one day. It needs 4 or more people to run.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/otaru-from-sapporo-half-day-or-overnight"
+   ]
+  ]
+ },
+ "sapporo-in-december-2026": {
+  "t": "If you want a snow day without planning it: there's a day tour that leaves from the TV Tower in Odori with a snow park, Otaru's canal and Shiroi Koibito Park.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/sapporo-in-december-2026"
+   ]
+  ]
+ },
+ "sapporo-extra-day-otaru-jozankei-asahikawa": {
+  "t": "If you'd rather have the day sorted",
+  "opts": [
+   [
+    "Otaru + Yoichi whisky day tour",
+    "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei"
+   ],
+   [
+    "Asahiyama Zoo penguins day tour",
+    "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei-2"
+   ],
+   [
+    "Snow park + Otaru canal + Shiroi Koibito Park",
+    "https://japanbystation.com/go/klook/sapporo-extra-day-otaru-jozankei-3"
+   ]
+  ]
+ },
+ "sapporo-winter-things-i-wish-i-knew": {
+  "t": "If you want one easy day out of the city: there's a Noboribetsu + Lake Toya day tour from Sapporo, the steaming Hell Valley and the lake without working out the trains.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/sapporo-winter-things-i-wish-i-knew"
+   ]
+  ]
+ },
+ "asahiyama-zoo-in-winter-from-sapporo": {
+  "t": "If you'd rather not juggle the train and the bus: there's a day tour from Sapporo with the zoo and the penguin walk, then Ningle Terrace or the Blue Pond depending on the route you pick.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/asahiyama-zoo-in-winter-from-sapporo"
+   ]
+  ]
+ },
+ "furano-in-winter-from-sapporo": {
+  "t": "If you want Ningle Terrace lit up without driving on snow: there's a later-start tour from Sapporo with Shikisai-no-Oka, the Blue Pond lit up and Ningle Terrace after dark.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/furano-in-winter-from-sapporo"
+   ]
+  ]
+ },
+ "biei-blue-pond-winter-from-sapporo": {
+  "t": "Getting to the Blue Pond in winter takes a bit of planning. There's a day tour from Sapporo that does the Blue Pond when it's lit up, plus Ningle Terrace and the Shikisai-no-Oka snow fields, so you don't have to work out any buses in the snow.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/biei-blue-pond-winter-from-sapporo"
+   ]
+  ]
+ },
+ "otaru-aquarium-in-winter-with-kids": {
+  "t": "If you have one more day with the kids: there's a day tour from Sapporo with a snow park, Otaru canal and Shiroi Koibito Park, so no trains or buses to plan. It needs 4 or more people to run.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/otaru-aquarium-in-winter-with-kids"
+   ]
+  ]
+ },
+ "noboribetsu-onsen-from-sapporo-day-trip-or-night": {
+  "t": "If you'd rather not juggle the train and the onsen bus in the snow: there's a one-day bus tour from Sapporo that does Noboribetsu's Hell Valley and Lake Toya with the snowy view of Mt Yotei, back the same evening.",
+  "opts": [
+   [
+    "Book it",
+    "https://japanbystation.com/go/klook/noboribetsu-onsen-from-sapporo-day-trip"
+   ]
+  ]
+ },
+ "otaru-snow-light-path-2027": {
+  "t": "If you have another day free that week, these day tours from Sapporo are",
+  "opts": [
+   [
+    "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+    "https://japanbystation.com/go/klook/otaru-snow-light-path-2027"
+   ],
+   [
+    "Noboribetsu Hell Valley + Lake Toya",
+    "https://japanbystation.com/go/klook/otaru-snow-light-path-2027-2"
+   ],
+   [
+    "Icebreaker + Sounkyo ice festival (about 12.5 hours, bring lunch)",
+    "https://japanbystation.com/go/klook/otaru-snow-light-path-2027-3"
+   ]
+  ]
+ },
+ "hokkaido-without-a-car-in-winter": {
+  "t": "If you'd rather have the day sorted",
+  "opts": [
+   [
+    "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+    "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-2"
+   ],
+   [
+    "Noboribetsu Hell Valley + Lake Toya",
+    "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter"
+   ],
+   [
+    "Sapporo-Furano rail pass, if you go by train",
+    "https://japanbystation.com/go/klook/hokkaido-without-a-car-in-winter-3"
+   ]
+  ]
+ },
+ "sapporo-snow-festival-2027": {
+  "t": "If you have a day outside the city that week, these day tours from Sapporo are",
+  "opts": [
+   [
+    "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+    "https://japanbystation.com/go/klook/sapporo-snow-festival-2027"
+   ],
+   [
+    "Noboribetsu Hell Valley + Lake Toya",
+    "https://japanbystation.com/go/klook/sapporo-snow-festival-2027-2"
+   ],
+   [
+    "Snow park + Otaru canal + Shiroi Koibito Park",
+    "https://japanbystation.com/go/klook/sapporo-snow-festival-2027-3"
+   ]
+  ]
+ },
+ "hokkaido-rental-car-in-winter": {
+  "t": "If you'd rather have the day sorted",
+  "opts": [
+   [
+    "Penguins at Asahiyama Zoo (route with Ningle Terrace or the Blue Pond)",
+    "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter"
+   ],
+   [
+    "Noboribetsu Hell Valley + Lake Toya",
+    "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-2"
+   ],
+   [
+    "Sapporo-Furano rail pass, if you go by train",
+    "https://japanbystation.com/go/klook/hokkaido-rental-car-in-winter-3"
+   ]
+  ]
+ }
+}

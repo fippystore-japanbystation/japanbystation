@@ -41,7 +41,7 @@ LB={'osaka-amazing-pass':'See the Amazing Pass','osaka-local-markets':'See food 
 LB.update(json.load(open(R+'labels.json')) if os.path.exists(R+'labels.json') else {})
 esc=html.escape
 NOBOX_G={'how-many-days-in-kyoto-winter','tokyo-with-kids-winter-indoor-days','sapporo-station-which-exit','mount-takao-cable-car-split-the-group','namba-station-which-namba','himeji-castle-and-garden-back-in-osaka-by-six','sapporo-winter-evenings-to-book','hokkaido-winter-festivals-2027'}  # only for places marked '-' in place_books.json
-NOBOX_I={'yukitoro','nakagusuku-castle','sefa-utaki','nakano-broadway','senkyaku-banrai','kurokabe-square','naniwa-no-yu'}  # the guide's day tours go elsewhere; audit 28 Dec: the rainy-day guide's line opens teamLab Planets tickets, the Lake Biwa guide's line is Kyoto hotels inside the Osaka walk
+NOBOX_I={'yukitoro','nakagusuku-castle','sefa-utaki','nakano-broadway','senkyaku-banrai','kurokabe-square','naniwa-no-yu','omo5-otaru','hotel-nord-otaru','dormy-inn-otaru'}  # the guide's day tours go elsewhere; audit 28 Dec: the rainy-day guide's line opens teamLab Planets tickets, the Lake Biwa guide's line is Kyoto hotels inside the Osaka walk
 OPT={'susukino-food-night':2,'showa-shinzan':2}  # which of the guide's options is this place's own
 KEEPBR={'imperial-new-year','hari-kuyo','red-brick-office','kobe-earthquake-museum'}
 # audit 28 Dec: "Read the full guide" opens the guide written about THIS place when we have one (Ling 27 Dec: a market links to the market); the button only, the box and details stay
@@ -49,6 +49,8 @@ GFIX={'tsutenkaku':'tsutenkaku-tower-tickets-is-it-worth-going-up','tombori-crui
 GFIX={k:v for k,v in GFIX.items() if os.path.exists('site/'+v+'.html') or os.path.exists('/root/jbs/main/'+v+'.html')}
 BOXPRE={'den-den-town':'Eating at Kuromon Market next door?','amerikamura':"Curious about Osaka's street snacks?",'togoshi-ginza':'Going to Tsukiji Market too?','sunamachi-ginza':'Going to Tsukiji Market too?'}
 BOXSUB={'nakazakicho':('Whichever side you pick, you can','Thinking of staying near here? You can')}  # audit 28 Dec: the hotel guide's 'whichever side you pick' means nothing on the place
+# audit 28 Dec 11:00: a dated sentence of the guide part that is now behind us, reworded from the guide's own current line (place: [(old, new)])
+TXFIX={'beer-garden':[('has been closed for renovation and reopens for dinner on 26 December 2026 (a preview from 17:00), for lunch and dinner from 27 December, and fully from 1 January 2027.','was closed for renovation until late December and is fully back from 1 January 2027.')]}
 NOGUIDE={'akan-ainu-kotan','tsurui-crane-sanctuary'}  # audit 28 Dec (Ling 27 Dec): the only guide is the luxury-hotels guide, which is about hotels, not the place: no 'Read the full guide'  # audit 28 Dec: the food-tour line talked about "the stalls" on an electronics street
 def short(n,i): return n if i in KEEPBR else _re.sub(r' \([^)]*\)$','',n)  # page heading: the name, without the description in brackets (it wrapped to 3-4 lines on a phone)
 def _pk(u): return _re.sub(r'^\d+px-','',urllib.parse.unquote(u.split('?')[0].split('/')[-1]))  # one photo, whatever size or host it is served from
@@ -172,6 +174,8 @@ def block(i,c,q,sheet,mid=True):
     bl=[pl[k] for k in (('about','how') if s.get('first')=='about' else ('how','about')) if pl.get(k) and k not in (s.get('hide') or [])];bl=[x for x in map(noclock,bl) if x];bl=bl if i in XKEEP else [dict(b,t=_re.sub(r',? and [^,:]*Christmas[^,:]*$','',b['t']),html=noxh(b['html'])) for b in bl];bl=[b for b in bl if 'Christmas' not in b['t']];bl=[dict(b,t=_re.sub(r'^(?:\d+\s*·|[A-F]\s*[.·])\s*(?=[A-Z])','',b['t']),html=b['html']+'</div>'*max(0,len(_re.findall(r'<div\b',b['html']))-b['html'].count('</div>'))) for b in bl];more=''.join((_re.sub(r'^(\s*<h[2-5][^>]*>)\s*\d+\s*[.·]\s*',r'\1',b["html"],count=1) if _re.match(r'\s*<h[2-5]',b["html"]) else f'<h3>{esc(b["t"])}</h3>{ended(b["html"])}') for b in bl)  # audit 27 Dec (W8): "Eight things to do in January, with the exit and the catch" above one place
     more=_re.sub(r'(<h[2-5][^>]*>)\s*\d{1,2}\.\s+(?=[A-Z])',r'\1',more)
     more=_re.sub(r'(<h[2-5][^>]*>)\s*[A-F]\s*[.·]\s+(?=[A-Z])',r'\1',more)  # audit 28 Dec: "B · Jozankei: a hot-spring valley", "A. The full day": the guide's option letter means nothing on one place  # audit 28 Dec: "3. Domyoji Tenmangu: 800 trees at eye level" is the guide's list number
+    for _a,_b in TXFIX.get(i,()): more=more.replace(_a,_b)
+    more=_re.sub(r'<p>(?:(?!</p>).){0,200}:\s*</p>\s*(?=<h[2-5]|$)','',more,flags=_re.S)  # audit 28 Dec: a lead-in left hanging after the guide's own link was taken out ("Sleeping on the island is the other way to do it:")
     if p.get('b'): more=_re.sub(r'<div>(?:(?!</?div\b).)*?<a\b[^>]*href="'+_re.escape(p['b'][1])+r'"(?:(?!</?div\b).)*?</div>','',more,flags=_re.S)  # audit 28 Dec: the guide's own booking prompt right above our box with the same link (tsutenkaku)
     if not bl and p['tx'] and p['tx'] not in tx and not repeats(p['tx'],' '.join(tx)+' '+' '.join(H)): more=f'<p>{esc(p["tx"])}</p>'
     if p['gk']: p['gk']=[[g[0],NT['best'].get(i,g[1]) if g[0]=='Best time' else g[1]] for g in p['gk']]
@@ -190,7 +194,7 @@ def block(i,c,q,sheet,mid=True):
         more=_re.sub(r'<figure\b.*?</figure>',_df,more,flags=_re.S)
     A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
-    nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and D[i].get('ty')!='stay' and hotel(i,c)
+    nb=None if p.get('b') or D[i].get('ty')=='stay' else near(i,c);endhotel=not p.get('b') and not nb and D[i].get('ty')!='stay' and hotel(i,c)
     long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid and D[i].get('ty')!='stay' else ''  # a named hotel's page sells that hotel only
     A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
     Z=((f'<div class="more">{more}</div>' if sheet else f'<details data-i="{i}"><summary><span class="a">Tap for more details</span><span class="b">Hide details</span></summary>{more}</details>') if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')

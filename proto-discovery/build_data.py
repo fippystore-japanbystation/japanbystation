@@ -179,10 +179,16 @@ st={k:dict(n=v,ll=G[k]) for k,v in STATIONS.items()}
 from hakodate_v23 import GAPS_HK
 # booking lines already approved for the DMs (keywords.json "book"), keyed by guide slug (Ling 17 Dec 09:51: affiliate in Discover)
 _KW=json.load(open("/root/jbs/main/keywords.json")); BOOKS={}
+# Audit 28 Dec: build.py's HOKKAIDO DAY-TOUR TEST sends 13 DM booking lines to our own compare page (partner "page", no /go/ link). That test is about DMs.
+# A Discover box keeps the tracked line it had before the test (books_keep.json), so no button says "Klook" and opens our own page. When the test block is deleted this does nothing.
+_BKEEP=json.load(open("/home/claude/proto/books_keep.json")) if __import__("os").path.exists("/home/claude/proto/books_keep.json") else {}
 for _v in _KW.values():
     if isinstance(_v,dict) and _v.get("book"):
         _b=_v["book"]; _s=_v["url"].rstrip("/").split("/")[-1]
         if _s in BOOKS: continue
+        if "/go/" not in (_b.get("url") or "") and not _b.get("opts"):
+            if _s in _BKEEP: BOOKS[_s]=_BKEEP[_s]
+            continue
         _t=re.sub(r"\s*(It's|They're|these are|It is)?\s*on (Klook|Expedia|Agoda|Trip\.com)[^:]*:\s*$","",_b["text"]).strip().rstrip(",:")
         _t=re.sub(r"^(Btw|BTW|By the way|Oh,? and|Also|And)[,:]?\s+","",_t); _t=_t[:1].upper()+_t[1:]
         BOOKS[_s]={"t":_t,"opts":_b.get("opts") or [["Book it", _b["url"]]]}
