@@ -387,9 +387,26 @@ const MAP = {
 "klook/kyoto-winter-experiences-to-book-4": "https://klook.tpx.lu/jwkrV2pF",
 "klook/isetan-shinjuku-food-hall-what-to-buy": "https://klook.tpx.lu/Gvz0p9Ds"
 };
-export function onRequestGet({ params }) {
+
+const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
+const find = params => {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
-  const to = Object.prototype.hasOwnProperty.call(MAP, slug) ? MAP[slug] : null;
-  if (!to) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain', 'x-robots-tag': 'noindex' } });
-  return new Response(null, { status: 302, headers: { 'location': to, 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer-when-downgrade' } });
+  return { slug, to: Object.prototype.hasOwnProperty.call(MAP, slug) ? MAP[slug] : null };
+};
+const missing = () => new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain', 'x-robots-tag': 'noindex' } });
+const go = (to, status) => new Response(null, { status, headers: { 'location': to, 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer-when-downgrade' } });
+const ask = request => {
+  const c = (request.cf && request.cf.country) || request.headers.get('cf-ipcountry') || '';
+  return c === 'CN' && !/Mobi|Android|iPhone|iPad/i.test(request.headers.get('user-agent') || '');
+};
+export function onRequestGet({ params, request }) {
+  const { slug, to } = find(params);
+  if (!to) return missing();
+  if (!ask(request)) return go(to, 302);
+  const n = NAMES[slug.split('/')[0]] || 'the booking site';
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Continue to ${n}</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;background:#f7f5f0;color:#222;text-align:center}main{padding:24px}button{font:600 17px system-ui,sans-serif;background:#c8452d;color:#fff;border:0;border-radius:10px;padding:14px 26px;cursor:pointer}</style></head><body><main><p>You're leaving Japan by Station.</p><form method="post"><button type="submit">Continue to ${n}</button></form></main></body></html>`, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' } });
+}
+export function onRequestPost({ params }) {
+  const { to } = find(params);
+  return to ? go(to, 303) : missing();
 }
