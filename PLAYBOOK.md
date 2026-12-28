@@ -3936,3 +3936,9 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - dd-a vs dd-b RESULT (24–27 Dec posts, read 28 Dec 08:50; small sample): dd-b "3 mistakes tourists make at <place>" (4 Reels) median 1,412 views, 10.3 s, 17 saves per 1,000 views (8 without the bullet train one); dd-a one rule (5) median 1,226 views, 9.3 s, 6 saves. → REELS PRODUCER: animated do/don't = dd-b by default, a real SETTING in the title (train, ryokan, restaurant), not a ticket or temple-in-general topic; keep about 1 in 4 as dd-a.
 - REELS PRODUCER, inside the normal count: next two dd-b = "3 mistakes tourists make at a Japanese convenience store", then "... on Tokyo's trains".
 - WEBSITE PRODUCER: 1 January: osaka-winter-lights-2026, mark Midosuji and Nakanoshima as ended (31 Dec). Finish facts line 17 (the remaining Klook prices).
+
+## NO MORE SUITCASE TOPICS (Ling, 28 Dec 08:48: "后续不要再有行李箱的问题")
+- Reels, carousels, FB posts, Pins and new Discover / hotel / guide topics: nothing built on suitcases, luggage, bag drop or luggage forwarding. Not as a hook, title, or one of the key points. This replaces every earlier note that lists such a topic as next (tokyo-early-arrival-luggage, 8 a.m. bags, takkyubin, suitcase bus, "suitcases in snow").
+- Taken out of the queue, never re-queue: tokyo-hotel-8-minutes-with-suitcases, tokyo-airport-big-suitcases-take-the-bus. The new "Tokyo's trains: 3 mistakes" Reel must not use a luggage mistake.
+- Hotel Reels: use other worries (which station, noise, room for four, early flight, breakfast, the bath). 
+- Already live posts and guide pages stay. Someone asks about luggage in a DM: still answer.

@@ -80,6 +80,9 @@ def grade(slug):
         _t20 = " ".join(s["hook"]["lines"]).lower(); _num = re.search(r"\d|¥|yen|free|sold out", _t20.replace("3 mistakes", ""))
         _prep = re.search(r"\be-?sim\b|\binstall\b|\bapps?\b|before you fly|train or bus|bus or train|\bbook(ing)?\b.*(ticket|mistake)", _t20)
         q("Q20 not a prep-only topic (eSIM, apps, booking steps, train-or-bus with no money or time in the title)", not _prep or _num, _t20[:80])
+    # Q21 (Ling 28 Dec 08:48: "后续不要再有行李箱的问题"): no suitcase / luggage topic in a new Reel. Applies to every Reel not yet posted.
+    if slug not in _old:
+        q("Q21 not a suitcase / luggage Reel", not re.search(r"suitcase|luggage|baggage|\bbags\b", " ".join(s["hook"]["lines"]) + " " + _hk, re.I), _hk[:80])
 # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
     # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
     wps = 2.6 * sp_
