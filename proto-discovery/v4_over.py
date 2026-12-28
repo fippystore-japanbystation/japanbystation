@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "iga-ninja-museum": "Explore a Trick Ninja House and Throw Shuriken in Iga",
+ "shirahama-sakinoyu": "Soak in an Ancient Rock Bath as Pacific Waves Crash at Shirahama",
+ "shigaraki": "Meet a Thousand Tanuki and Make Your Own in Pottery Town Shigaraki",
+ "awashima-shrine": "Visit the Seaside Shrine Filled With Thousands of Dolls in Kada",
+ "odaiba": "Watch Rainbow Bridge Light Up and a Bay Fountain Show in Odaiba",
+ "nokogiriyama": "Peek Into Hell From a Cliff Ledge on Mt Nokogiri",
+ "tobu-world-square": "Walk From the Pyramids to the Great Wall at 1/25 Scale",
+ "mount-mitake": "Ride a Cable Car to a Mountain Shrine and Mossy Falls on Mt Mitake",
+ "kussharo-sunayu": "Dig Your Own Hot Spring by the Swans of Lake Kussharo",
  "akashi-planetarium": "Stand on Japan's Time Meridian and Watch the Stars in Akashi",
  "kobe-maritime-museum": "Steer a Ship and Sit in a Bullet Train on Kobe's Harbour",
  "minpaku": "Travel Round the World in One Afternoon at Minpaku",
@@ -273,6 +282,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "iga-ninja-museum": dict(walk="About 10 min on foot from Uenoshi Station (Iga Railway)"),
+ "shirahama-sakinoyu": dict(walk="About 5 min on foot from the Yuzaki bus stop (Meiko Bus from JR Shirahama, about 15 min)"),
+ "shigaraki": dict(walk="Pottery Quarter walk starts at Shigaraki Station; Tanuki Mura about 7 min from Kumoi Station"),
+ "awashima-shrine": dict(walk="About 20 min on foot from Kada Station (Nankai Kada Line)"),
+ "odaiba": dict(walk="3 min on foot from Daiba Station (Yurikamome) to Odaiba Seaside Park"),
+ "nokogiriyama": dict(walk="About 8 min on foot from JR Hama-Kanaya Station to the ropeway"),
+ "tobu-world-square": dict(walk="About 1 min on foot from Tobu World Square Station"),
+ "mount-mitake": dict(walk="Bus about 10 min from JR Mitake Station to the cable car"),
+ "kussharo-sunayu": dict(walk="Drive: about 60 min from Memanbetsu Airport"),
  "akashi-planetarium": dict(walk="3 min on foot from Sanyo Hitomarumae Station; about 15 min from JR Akashi"),
  "kobe-maritime-museum": dict(walk="About 10 min on foot from Minato Motomachi Station (Kaigan Line)"),
  "minpaku": dict(walk="About 15 min on foot from Bampaku-kinen-koen Station (Osaka Monorail)"),
