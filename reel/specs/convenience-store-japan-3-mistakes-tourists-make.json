@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": true,
+ "slug": "convenience-store-japan-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "angle": "konbini",
+ "opening": "split",
+ "keyword": "SHOPPING",
+ "guide": "shopping-guide",
+ "ending_kind": "shopping",
+ "music": "m_japansnacks.mp3",
+ "series": "First time in Japan",
+ "source": "main chat 28 Dec 09:00 (nightly review): next dd-b = '3 mistakes tourists make at a Japanese convenience store'; shopping Reel of the run (last shopping angle rainy-day) with the SHOPPING ending",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes at a real setting, first named mistake + DON'T stamp by ~3.5 s, short animated inserts, real footage between",
+ "opening_clip": "pexels:40047465 hand pulling an onigiri rice ball out of a brown paper bag (vertical, moving, close)",
+ "grader_note": "Q2 speed 1.0 on purpose for the animated do/don't format (accepted). Shopping Reel: ending is the SHOPPING guide line by rule (Ling 21 Dec 08:00), not a <place> guide. Store signs visible in two exterior clips are footage only; no brand or product named in text, voice or caption.",
+ "emph": [
+  "3",
+  "8",
+  "10",
+  "2020"
+ ],
+ "pronounce": [],
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 mistakes tourists make",
+   "at a Japanese convenience store"
+  ],
+  "short": "Convenience store|3 mistakes"
+ },
+ "cover": {
+  "title": "3 mistakes tourists make|[at a Japanese convenience store]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "sky",
+  "clip": "kb_park.mp4",
+  "t": 1.0
+ },
+ "promise": "Facts read 28 Dec 2026: Time Out Tokyo (stores-in-japan-will-start-charging-a-fee-for-plastic-bags-from-july-1): national law from 1 July 2020, all supermarkets, convenience stores and retailers must charge for single-use plastic bags, minimum ¥1; the big convenience chains set ¥3 (¥5 extra-large at one). Unseen Japan (konbini-eat-in-rules-japan): take-out taxed 8%, eating in 10% (since Oct 2019); the rate is set at checkout by what the customer says; stores post signs asking you to declare. Time Out Tokyo (how-to-dispose-of-rubbish-in-tokyo): public bins are scarce, hold on to your rubbish; convenience stores have bins, mainly for what you buy there.",
+ "cutaway": "built by cutaway_fit_konbini.py: each mistake = one animated DON'T insert, real footage, one animated DO THIS insert; files kb_k*cut* via cutaway_konbini.py --plain --pw (new set: bright store counter, bag ¥3, take-out 8% / eat-in 10% receipt with EAT-IN seat, crossed-out street bin → rubbish pouch + store bin BOUGHT HERE)",
+ "clip_sources": {
+  "kb_sushi": "pexels video 36017334",
+  "kb_lawson": "pexels video 40101514",
+  "kb_park": "pexels video 37376123",
+  "kb_onigiri": "pexels video 40047465",
+  "kb_cyc": "pexels video 36848806",
+  "kb_street": "pexels video 36673003",
+  "kb_quiet": "pexels video 35306935",
+  "kb_street2": "pexels video 32979972",
+  "kb_vend": "pexels video 37420483",
+  "kb_aerial": "pexels video 40760259",
+  "kb_k*cut*": "cutaway_konbini.py (own animation, drawn new 28 Dec)"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "kb_onigiri.mp4",
+     0.0
+    ],
+    [
+     "kb_lawson.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Japan's convenience stores: small mistakes cost yen.",
+     "Japan's convenience stores: small mistakes cost yen."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "kb_k1cut1.mp4"
+    ],
+    [
+     "kb_sushi.mp4",
+     0.0
+    ],
+    [
+     "kb_cyc.mp4",
+     0.0
+    ],
+    [
+     "kb_vend.mp4",
+     0.0
+    ],
+    [
+     "kb_k1cut2.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't expect a free bag.",
+     "One: don't expect a free bag."
+    ],
+    [
+     "Since 2020, shops in Japan must charge for plastic bags, about three yen at the big chains.",
+     "Since 2020, shops in Japan must charge for plastic bags. About ¥3 at the big chains."
+    ],
+    [
+     "Carry a small bag, or just say no bag.",
+     "Carry a small bag, or just say no bag."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Bring your own bag",
+    "small": "plastic bags cost about ¥3"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "kb_k2cut1.mp4"
+    ],
+    [
+     "kb_k2cut2.mp4"
+    ],
+    [
+     "kb_street.mp4",
+     0.0
+    ],
+    [
+     "kb_k2cut3.mp4"
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: eating it inside? Don't pay the take-out price.",
+     "Two: eating it inside? Don't pay the take-out price."
+    ],
+    [
+     "Take-out food is taxed at eight percent, eating in at ten.",
+     "Take-out food: 8% tax. Eating in: 10%."
+    ],
+    [
+     "Tell the cashier eat-in, then use the seats.",
+     "Tell the cashier \"eat-in\", then use the seats."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Say \"eat-in\" at the till",
+    "small": "take-out 8% · eat-in 10%"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "kb_k3cut1.mp4"
+    ],
+    [
+     "kb_quiet.mp4",
+     0.0
+    ],
+    [
+     "kb_k3cut2.mp4"
+    ],
+    [
+     "kb_street2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't hunt the streets for a bin.",
+     "Three: don't hunt the streets for a bin."
+    ],
+    [
+     "Japan has very few public bins.",
+     "Japan has very few public bins."
+    ],
+    [
+     "Keep a small bag for rubbish. Store bins are for what you bought there.",
+     "Keep a small bag for rubbish. Store bins are for what you bought there."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Keep a rubbish bag",
+    "small": "few bins on the street"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "kb_park.mp4",
+     0.0
+    ],
+    [
+     "kb_aerial.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 mistakes tourists make at a Japanese convenience store 🏪\nFirst time in Japan\n\n1️⃣ Don't expect a free bag\nSince July 2020, every shop in Japan must charge for plastic bags. At the big convenience store chains it's about ¥3. Carry a small foldable bag, or just say no bag.\n\n2️⃣ Eating it inside? Don't pay the take-out price\nTake-out food is taxed at 8%, eating in at 10%, and the rate is set by what you tell the cashier. Say \"eat-in\" when you pay, then use the seats.\n\n3️⃣ Don't hunt the streets for a bin\nJapan has very few public bins. Keep a small bag for your rubbish and take it back to your hotel. Convenience store bins are mainly for what you bought there.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video clips: Pexels. Animation: Japan by Station.\n\n#JapanTravel #JapanTips #Konbini #FirstTimeInJapan #Tokyo",
+ "sfx": [
+  [
+   4.72,
+   "stamp_no"
+  ],
+  [
+   12.66,
+   "stamp_yes"
+  ],
+  [
+   16.59,
+   "stamp_no"
+  ],
+  [
+   21.65,
+   "stamp_yes"
+  ],
+  [
+   24.5,
+   "stamp_no"
+  ],
+  [
+   28.26,
+   "stamp_yes"
+  ]
+ ]
+}

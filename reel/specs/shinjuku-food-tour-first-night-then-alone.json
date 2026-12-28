@@ -1,0 +1,204 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "shinjuku-food-tour-first-night-then-alone",
+ "format": "daytrip",
+ "angle": "must-book: tour or on your own (evening)",
+ "test": "payoff1s",
+ "keyword": "TOKYONIGHT",
+ "guide": "tokyo-winter-evenings-to-book",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo evenings",
+ "opening": "split",
+ "opening_type": "d-dish",
+ "source": "booking page tokyo-winter-evenings-to-book (0 Reels before this one), section 4 'A Shinjuku food night with a local guide'; DM opts include the Klook food tour line (DMBOOK_OPTS)",
+ "hook_type": "must-book decision: is the guided food night worth it, with the price, the 15 dishes and when to go alone",
+ "opening_clip": "pexels:20085631 yakitori skewers grilling over flames on a small table grill (vertical, moving) — the food night shown at 0.0 s",
+ "emph": [
+  "15",
+  "4",
+  "82",
+  "20",
+  "Omoide Yokocho",
+  "Golden Gai"
+ ],
+ "pronounce": [
+  "Shinjuku",
+  "Omoide",
+  "Yokocho",
+  "Kabukicho"
+ ],
+ "hook": {
+  "tag": "TOKYO EVENINGS",
+  "lines": [
+   "Is a Shinjuku food tour",
+   "worth it?"
+  ],
+  "short": "Shinjuku food tour|worth it?"
+ },
+ "cover": {
+  "title": "Is a Shinjuku food tour|[worth it?]",
+  "category": "TOKYO EVENINGS",
+  "color": "sun",
+  "clip": "sj_lantern.mp4",
+  "t": 2.0
+ },
+ "promise": "Facts read 28 Dec 2026 on the Klook activity page 135817 (Tokyo: Shinjuku Food Tour with 15 Dishes and 4 Local Eateries): 3 hr, English-speaking guide, small join-in group, food at 1 stall + 1 izakaya + 1 traditional eatery + 1 gastrobar, US$81.69 (shown as 20% off), free cancellation with 24 hours' notice, meet by the west side of Shinjuku Station, return ~20:00, legal drinking age 20 with ID. Our guide tokyo-winter-evenings-to-book (checked 26-27 Dec): Omoide Yokocho by the west exit = lane of yakitori counters; Golden Gai beyond Kabukicho = tiny bars in a few narrow streets; tour for the first night, alone from the second.",
+ "clip_sources": {
+  "sj_open": "pexels video 20085631",
+  "sj_neon": "pexels video 39944117",
+  "sj_kabuki": "pexels video 32284504",
+  "sj_lantern": "pexels video 11384998",
+  "sj_daruma": "pexels video 11384976",
+  "sj_yakitori": "pexels video 32980009 (from 5 s)",
+  "sj_street": "pexels video 32979982",
+  "sj_alley": "pexels video 3941990",
+  "sj_rain": "pexels video 30488069",
+  "sj_izakaya": "pexels video 30422969",
+  "sj_night2": "pexels video 31387614"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sj_open.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "A guided Shinjuku food night? Worth it once.",
+     "A guided Shinjuku food night? Worth it once."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sj_neon.mp4",
+     0.0
+    ],
+    [
+     "sj_kabuki.mp4",
+     0.0
+    ],
+    [
+     "sj_lantern.mp4",
+     0.0
+    ],
+    [
+     "sj_daruma.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: book it for your first night.",
+     "1: book it for night one"
+    ],
+    [
+     "Three hours, about fifteen dishes at four small eateries.",
+     "3 hours. About 15 dishes at 4 small eateries."
+    ],
+    [
+     "Menus are often Japanese only, and it's hard to know which doors welcome visitors.",
+     "Menus are often Japanese only. Hard to know which doors welcome visitors."
+    ],
+    [
+     "We saw it from about eighty two US dollars, free to cancel a day ahead.",
+     "From about US$82. Free to cancel a day ahead."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Night one: book it",
+    "small": "3 h · ~15 dishes · 4 eateries"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sj_yakitori.mp4",
+     0.0
+    ],
+    [
+     "sj_street.mp4",
+     0.0
+    ],
+    [
+     "sj_alley.mp4",
+     0.0
+    ],
+    [
+     "sj_rain.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: from night two, go on your own.",
+     "2: night two, go on your own"
+    ],
+    [
+     "Omoide Yokocho, by the west exit, is a lane of yakitori counters.",
+     "Omoide Yokocho, by the west exit: a lane of yakitori counters."
+    ],
+    [
+     "Golden Gai, past Kabukicho, packs tiny bars into a few narrow streets.",
+     "Golden Gai, past Kabukicho: tiny bars in a few narrow streets."
+    ],
+    [
+     "You must be twenty to drink, so carry your ID.",
+     "You must be 20 to drink. Carry your ID."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Night two: on your own",
+    "small": "Omoide Yokocho · Golden Gai"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sj_izakaya.mp4",
+     0.0
+    ],
+    [
+     "sj_night2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Tokyo evenings guide.",
+     "Comment DM for our full Tokyo evenings guide."
+    ],
+    [
+     "Follow for more Tokyo tips.",
+     "Follow for more Tokyo tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Is a Shinjuku food tour worth it? 🏮🍢\nTokyo evenings\n\n1️⃣ Night one: book it\nAbout 3 hours with an English-speaking local guide and a small group: around 15 dishes at 4 small eateries (a stall, an izakaya, a traditional place and a bar), with sake or other local drinks at some stops. Menus are often only in Japanese and it's hard to tell which doors welcome visitors, so on your first night a guide saves a lot of guessing. When we checked it started from about US$82, free to cancel with 24 hours' notice. Eat a light lunch.\n\n2️⃣ Night two: go on your own\nOmoide Yokocho, by Shinjuku's west exit, is a lane of yakitori counters. Golden Gai, past Kabukicho, packs tiny bars into a few narrow streets. You must be 20 to drink in Japan, so carry ID. Some places are up stairs or in basements with no lift.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Tokyo evenings guide.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #Shinjuku #TokyoFood #JapanTravel #TokyoNightlife"
+}

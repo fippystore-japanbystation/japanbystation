@@ -1,0 +1,209 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "dotonbori-boat-20-minutes-2000-yen-worth-it",
+ "format": "daytrip",
+ "angle": "must-book: is it worth it, when to go, the catch (evening activity)",
+ "test": "direct",
+ "direct": "price-now",
+ "keyword": "OSAKANIGHT",
+ "guide": "osaka-winter-evenings-to-book",
+ "music": "m_japansnacks.mp3",
+ "series": "Osaka evenings",
+ "opening": "split",
+ "opening_type": "a-scene",
+ "source": "booking page osaka-winter-evenings-to-book (0 Reels before this one), section 3 'Twenty minutes on a boat under Dotonbori's neon'; DM opts include the Klook Dotonbori river cruise line (DMBOOK_OPTS)",
+ "hook_type": "price-now decision on one bookable activity: what ¥2,000 buys (20 min, 9 bridges), when to fit it in, and the open-boat catch",
+ "opening_clip": "pexels:36777798 Dotonbori canal at night under the running-man sign, boats on the water, crowds on the bridge (moving)",
+ "emph": [
+  "20",
+  "2,000",
+  "9",
+  "11",
+  "21",
+  "10"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Dotonbori",
+  "Kaiyukan"
+ ],
+ "hook": {
+  "tag": "OSAKA EVENINGS",
+  "lines": [
+   "Dotonbori by boat:",
+   "is ¥2,000 worth it?"
+  ],
+  "short": "Dotonbori boat|¥2,000?"
+ },
+ "cover": {
+  "title": "Dotonbori by boat:|[is ¥2,000 worth it?]",
+  "category": "OSAKA EVENINGS",
+  "color": "sky",
+  "clip": "dt_cruise.mp4",
+  "t": 2.0
+ },
+ "promise": "Facts from our guide osaka-winter-evenings-to-book (official Tombori River Cruise pages read 27 Dec 2026): about 20 minutes, from Tazaemonbashi pier, under nine bridges, crew guide tells their story; boats on the hour and half past, 11:00-21:00, runs through New Year; set-boat tickets on the day at the pier (counter from 10:00) or online up to 10 minutes before departure; adults ¥2,000, one preschool child per adult free; pier on the north-bank canal walkway; open boat, no roof, raincoats handed out in light rain, umbrellas not allowed, weather/river works/events can cancel; rainy or windy evening: swap to Kaiyukan (all indoors).",
+ "clip_sources": {
+  "dt_open": "pexels video 36777798",
+  "dt_cruise": "pexels video 29006525",
+  "dt_lant": "pexels video 39282626",
+  "dt_walk": "pexels video 38495752",
+  "dt_canal": "pexels video 13017526",
+  "dt_a": "pexels video 38495787",
+  "dt_b": "pexels video 14162896",
+  "dt_c": "pexels video 33798766",
+  "dt_boats": "pexels video 41333470",
+  "dt_arcade": "pexels video 38495830",
+  "dt_f": "pexels video 31923752",
+  "dt_g": "pexels video 30484173"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "dt_open.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Osaka's canal boat: twenty minutes under the neon.",
+     "Osaka's canal boat: 20 minutes under the neon."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "dt_cruise.mp4",
+     0.0
+    ],
+    [
+     "dt_lant.mp4",
+     0.0
+    ],
+    [
+     "dt_a.mp4",
+     0.0
+    ],
+    [
+     "dt_canal.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: yes, as a short add-on before dinner.",
+     "1: yes, as an add-on before dinner"
+    ],
+    [
+     "You pass under nine bridges, and a guide on board tells their story.",
+     "Under 9 bridges, with a guide on board."
+    ],
+    [
+     "Boats leave every half hour, eleven a.m. to nine p.m.",
+     "Every half hour, 11 am to 9 pm."
+    ],
+    [
+     "Adults pay two thousand yen. One preschool child per adult rides free.",
+     "Adults ¥2,000. 1 preschooler per adult rides free."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "20 min · ¥2,000",
+    "small": "every half hour, 11:00 to 21:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "dt_boats.mp4",
+     0.0
+    ],
+    [
+     "dt_b.mp4",
+     0.0
+    ],
+    [
+     "dt_walk.mp4",
+     0.0
+    ],
+    [
+     "dt_c.mp4",
+     0.0
+    ],
+    [
+     "dt_f.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: it's an open boat, with no roof.",
+     "2: open boat, no roof"
+    ],
+    [
+     "Umbrellas aren't allowed. In light rain they hand out raincoats.",
+     "No umbrellas. Raincoats in light rain."
+    ],
+    [
+     "Tickets are for a set boat: buy at the pier, or online up to ten minutes before.",
+     "Set-boat tickets: at the pier, or online up to 10 min before."
+    ],
+    [
+     "Rainy or windy night? Swap to the Kaiyukan aquarium, it's all indoors.",
+     "Rain or wind? Swap to Kaiyukan aquarium, all indoors."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Open boat, no roof",
+    "small": "rain or wind: aquarium instead"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "dt_arcade.mp4",
+     0.0
+    ],
+    [
+     "dt_g.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Osaka evenings guide.",
+     "Comment DM for our full Osaka evenings guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Dotonbori by boat: is ¥2,000 worth it? 🛶🌃\nOsaka evenings\n\n1️⃣ Yes, as a short add-on before dinner\nThe river cruise takes about 20 minutes: you sit low in a small boat, pass under nine bridges of Dotonbori, and a guide from the crew tells the story of each one. Boats leave on the hour and half past, 11:00 to 21:00. Adults ¥2,000; one preschool child per adult rides free. Then eat along the canal.\n\n2️⃣ It's an open boat, with no roof\nUmbrellas aren't allowed; in light rain they hand out simple raincoats, and weather can cancel sailings. Tickets are for a set boat: buy them at the pier on the north-bank canal walkway (the counter opens at 10:00) or online up to 10 minutes before. On a rainy or windy night, swap to the Kaiyukan aquarium, which is all indoors.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Osaka evenings guide.\n\n🎥 Video clips: Pexels.\n\n#Osaka #Dotonbori #OsakaTravel #JapanTravel #OsakaNight"
+}

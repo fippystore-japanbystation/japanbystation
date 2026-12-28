@@ -1,0 +1,20 @@
+{
+ "slug": "shinjuku-food-tour-first-night-then-alone",
+ "spec": "reel/specs/shinjuku-food-tour-first-night-then-alone.json",
+ "video": "reel/out/shinjuku-food-tour-first-night-then-alone.mp4",
+ "why_in_set": "v3 run 28 Dec ~10:00 MYT: first Reel for booking page tokyo-winter-evenings-to-book (TOKYONIGHT, DM opts incl. Klook food tour); tour on night one (3 h, ~15 dishes, 4 eateries, ~US$82, free cancel 24 h) vs alone from night two (Omoide Yokocho, Golden Gai, 20+ with ID); 36.1 s, opening split, payoff1s",
+ "judge": {
+  "J1 visuals match each sentence (skewers on the grill at 0 s, Shinjuku neon, Kabukicho gate, izakaya lantern, yakitori lanes)": {
+   "pass": true,
+   "why": "all Pexels Japan night clips; no on-screen label names a place the clip isn't (cards say Omoide Yokocho · Golden Gai as the point, over generic lanes)"
+  },
+  "J2 facts from the Klook activity page (read 28 Dec) and our guide": {
+   "pass": true,
+   "why": "US$81.69, 3 hr, 15 dishes, 4 eateries, 24 h free cancel, 20+ with ID; Omoide Yokocho / Golden Gai lines from the guide"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "hand only in the opener; walkers from behind or mid distance; izakaya diners small in the CTA"
+  }
+ }
+}

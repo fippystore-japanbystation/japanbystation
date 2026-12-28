@@ -1,0 +1,20 @@
+{
+ "slug": "convenience-store-japan-3-mistakes-tourists-make",
+ "spec": "reel/specs/convenience-store-japan-3-mistakes-tourists-make.json",
+ "video": "reel/out/convenience-store-japan-3-mistakes-tourists-make.mp4",
+ "why_in_set": "v3 run 28 Dec ~10:00 MYT: dd-b '3 mistakes tourists make at a Japanese convenience store' (main chat 28 Dec 09:00), shopping Reel (angle konbini, SHOPPING ending): bag ¥3 since 2020 / take-out 8% vs eat-in 10% / few public bins, store bins for what you bought; new animation cutaway_konbini.py",
+ "judge": {
+  "J1 visuals match each sentence (store food shelf, konbini exteriors, Japanese streets; animated bag / receipt / bin inserts)": {
+   "pass": true,
+   "why": "all footage is Japan; non-Japan konbini clips (Bangkok, Guangzhou, Malaysia-style counter) rejected"
+  },
+  "J2 facts from Time Out Tokyo x2 + Unseen Japan (read 28 Dec 2026)": {
+   "pass": true,
+   "why": "bag charge law 1 Jul 2020, big chains ¥3; 8% take-out vs 10% eat-in set by what you tell the cashier; scarce public bins, store bins mainly for their own purchases"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "hand only in the opener and onigiri clip; cyclists small and mid distance"
+  }
+ }
+}
