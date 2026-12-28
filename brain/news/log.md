@@ -114,3 +114,4 @@ Status 28 Dec 09:03: ALL FIVE CONFIRMED. 28 Dec 12:30, 16:00, 19:30, 21:30 seen 
 
 Ling 28 Dec 09:50: no more stories like the Cybercab Reel (brand named, logo / product not shown). GUIDE 11t.
 Corrected 09:51: brand stories are allowed as TEXT, not as Reels (GUIDE 11t).
+Ling 28 Dec 10:55: keep long-term world changes as the main direction, only 1-2 fresh news a day (GUIDE 11u).
