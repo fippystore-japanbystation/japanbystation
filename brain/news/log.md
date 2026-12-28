@@ -126,3 +126,6 @@ Reels 29 Dec made 28 Dec 13:42-16:45, ALL FOUR CINEMATIC (plan was 1 of 4; the c
 Fix during production: w12 said 約約人 (stutter; the full-line check missed it, the check on the mixed audio in align.py showed it), line made again with SEED=77. Always read the align.py differences BEFORE filming. Use slim2.sh (crf 24) for files under 50 MB.
 
 Status 28 Dec 16:19: all four 29 Dec Reels CONFIRMED scheduled in wzwp-status (planet 2 tries, the rest 1). 30 Dec Reel job set for 29 Dec 13:42.
+
+28 Dec 18:28 Ling: cover not readable in the phone feed, add thumbnails. Done: new cover step in n8n (branch Cover? > Get picture > Set cover, workflow version 704d40d1), first cover (El Nino) set 18:35 and seen on the Page's Reels tab. Covers made for all Reels of 28 and 29 Dec + the OpenAI one.
+SEEN 28 Dec 18:48 on the Reels tab: El Nino (CINEMATIC) 258 views after 48 minutes; artificial sun (paper, 14:15) 3; countries (paper, 10:00) 0; OpenAI (cinematic) 839; Cybercab 4, chip tracker 3 (paper). Paper cut-out Reels are hardly being spread, cinematic ones are: check in the 29 Dec 09:15 report, and use CINEMATIC for 30 Dec.
