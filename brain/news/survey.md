@@ -1,0 +1,20 @@
+# Daily survey of English posts that outperform (Ling, 28 Dec 08:46)
+He asked: every day one round over other people's ENGLISH posts (text, X) in our niches; find the ones that OUTPERFORM; think which could become a Chinese post of ours, from a DIFFERENT angle, never a copy.
+
+How (about 15 minutes, once each morning with the 09:15 report):
+1. X without signing in: built-in browser, own tab, x.com/<account>. Shows the newest 4-6 posts; read `article [role=group]` aria-label = replies, reposts, likes, bookmarks, views. Accounts: KobeissiLetter, unusual_whales, SemiAnalysis_, HedgieMarkets, spectatorindex, Polymarket, CyberRobooo, shen_shiwei, pubity, zerohedge. (Useless for us: MarioNawfal, Rainmaker1973, WallStreetApes.) Never sign in, like, follow or comment.
+2. Hacker News top 30 of the day (github.com/meixger/hackernews-daily issues).
+3. OUTPERFORM = clearly above that account's own other posts of about the same age (2x or more), not just a big number. Newer posts have fewer views: compare fairly.
+4. Filter with GUIDE topics (no rates, oil, share moves, Malaysia, pure US party politics, deaths for clicks). Then: is it true (2+ sources)? What did they leave out? What is OUR angle, with Taiwan or the whole world in it?
+5. Never translate, never keep their order, title, picture or jokes. New facts, own structure, own opinion. Name the original research where its figures are used.
+6. Save the round below, at most 3 picks; max 1 Reel or 1 text a day from the survey. Compare its results with our normal posts after a week.
+
+## 28 Dec 2026 (round 1)
+| Post | Numbers | Same account otherwise | Our angle | Status |
+|---|---|---|---|---|
+| SemiAnalysis, electricians could earn US$1m by 2029 | 107K views, 802 likes, 382 saves | 12-47K views, 58-240 likes | The research itself says ~260,000 qualified by end 2028, ~160,000 needed on site: the problem is WHERE they are (Virginia needs 14,000, has 7,700). Money and chips are ready, the bottleneck is hands. Taiwan: 104.com.tw electrician median about NT$45,000 a month. US$1m is a model with two extreme assumptions, say so | PICK: Reel 29 Dec 18:00 |
+| Georgia family lost its home for data-centre power | 33.5K views, small account; HN 313 points, 340 comments | - | Who pays for AI on the ground: 35-mile power line, 300+ parcels. The line is a power line, NOT a data centre on her land: the viral post is imprecise | open |
+| HN: everyone is building, no one is using | 1,532 points, 1,083 comments, no 1 | no 2: 915 | AI made making things cheap; what is scarce now is attention and trust | open |
+| unusual_whales: US first-time buyers are 40 | 185K views, 3,384 likes | 80-133K views, 357-820 likes | Old news (NAR 5 Nov, 40 also last year); with a mortgage 38 | only if a Taiwan figure is found |
+| OpenAI agents' 'daughter' | 15K vs 9-11K | | Futurism says the story was wrong: 'how a false AI story spreads' | needs checking |
+Seen but not for us: Trump on the Fed, Cuba, box office, futures.
