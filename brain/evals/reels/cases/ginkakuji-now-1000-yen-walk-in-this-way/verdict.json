@@ -1,0 +1,20 @@
+{
+ "slug": "ginkakuji-now-1000-yen-walk-in-this-way",
+ "spec": "reel/specs/ginkakuji-now-1000-yen-walk-in-this-way.json",
+ "video": "reel/out/ginkakuji-now-1000-yen-walk-in-this-way.mp4",
+ "why_in_set": "v3 run 28 Dec ~21:00 MYT: list / changed-this-year (test direct price-now): Ginkaku-ji ¥1,000 since Apr 2026, winter 9:00-16:30, pavilion never open inside; subway to Keage 15 min ¥260 + 2 km canal path, Honen-in quieter, Omen udon ~¥1,150",
+ "judge": {
+  "J1 visuals match each sentence (Ginkaku-ji garden video, Ginkaku-ji in snow, Ginshadan, Kyoto Station, canal path, Honen-in gate, udon (unlabelled), Kyoto street)": {
+   "pass": true,
+   "why": "real places for named places; generic shots are not labelled as a named place"
+  },
+  "J2 facts from our guide (guide ginkakuji-philosophers-path-winter, checked 14 Dec 2026 (official site, Kyoto City Tourism Association, Jorudan))": {
+   "pass": true,
+   "why": "numbers and hours as on the page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds only at a distance or from behind"
+  }
+ }
+}

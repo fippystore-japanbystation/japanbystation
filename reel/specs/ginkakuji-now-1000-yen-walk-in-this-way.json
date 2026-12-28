@@ -1,0 +1,208 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "viral": false,
+ "slug": "ginkakuji-now-1000-yen-walk-in-this-way",
+ "format": "list",
+ "test": "direct",
+ "angle": "changed this year (price doubled) + the better way in",
+ "keyword": "GINKAKU",
+ "guide": "ginkakuji-philosophers-path-winter",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto this winter",
+ "ending_kind": "city",
+ "opening_type": "b-number",
+ "direct_kind": "price-now",
+ "source": "guide ginkakuji-philosophers-path-winter (0 Reels before this one; facts checked 14 Dec 2026 from Ginkaku-ji official site, Kyoto City Tourism Association, Jorudan)",
+ "hook_type": "changed this year: Ginkaku-ji's ticket doubled to ¥1,000 (Apr 2026) -> is it still worth it + the subway/walk route that skips the bus queue",
+ "opening_clip": "pexels:31358765 Ginkaku-ji garden, slow moving shot with the pavilion behind pines (vertical; first use)",
+ "emph": [
+  "¥1,000",
+  "4:30",
+  "15",
+  "¥260",
+  "2"
+ ],
+ "pronounce": [
+  "Ginkaku-ji",
+  "Keage",
+  "Honen-in",
+  "Nanzen-ji",
+  "Omen",
+  "Kyoto"
+ ],
+ "promise": "Facts from the live guide ginkakuji-philosophers-path-winter (checked 14 Dec 2026): entry ¥1,000 since 1 Apr 2026 (double the old price); winter hours 9:00-16:30 every day; the pavilion (Kannon-do) is never open inside, seen from outside; route loops past the Ginshadan raked sand and the Kogetsudai sand cone, then a hillside viewpoint over the pavilion and the city; cash or omairi Pay. Route: subway Kyoto Station -> Keage (Karasuma Line, change to Tozai at Karasuma Oike) 15 min ¥260; Philosopher's Path about 2 km north beside the canal; Honen-in just off the path, quieter (Kyoto tourism association), thatched gate, open 6:00-16:00; Omen Ginkakuji honten dipping udon about ¥1,150, closed 30 Dec-2 Jan and some Thursdays. Guide has more than the Reel: Nanzen-ji, EX100 bus, Togu-do, Omen hours.",
+ "hook": {
+  "tag": "KYOTO THIS WINTER",
+  "lines": [
+   "Kyoto's Silver Pavilion",
+   "now costs ¥1,000"
+  ],
+  "short": "Silver Pavilion|now ¥1,000"
+ },
+ "cover": {
+  "title": "Kyoto's Silver Pavilion|[now costs ¥1,000]",
+  "category": "KYOTO THIS WINTER",
+  "color": "lilac",
+  "clip": "gin_31358765.mp4",
+  "t": 1.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "gin_31358765.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto's Ginkaku-ji ticket doubled. Still worth it?",
+     "Ginkaku-ji's ticket doubled. Still worth it?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "gin_snow1.jpg",
+     0
+    ],
+    [
+     "gin_ginshadan.jpg",
+     0
+    ],
+    [
+     "gin_snow3.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: yes, if you come for the garden.",
+     "1: Yes, for the garden."
+    ],
+    [
+     "You never go inside the pavilion. It's always closed.",
+     "The pavilion is never open inside."
+    ],
+    [
+     "You walk past a sea of raked white sand, then climb to a view over Kyoto.",
+     "Raked sand, then a hillside view."
+    ],
+    [
+     "In winter it's open nine to four thirty, every day.",
+     "Winter: 9:00 to 4:30, daily."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "1",
+    "title": "¥1,000 since April",
+    "small": "9:00–4:30 · pavilion closed inside"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "gin_29449006.mp4",
+     0
+    ],
+    [
+     "gin_path.jpg",
+     0
+    ],
+    [
+     "gin_41511423.mp4",
+     0
+    ],
+    [
+     "gin_honenin.jpg",
+     0
+    ],
+    [
+     "gin_38132713.mp4",
+     0
+    ],
+    [
+     "gin_31358763.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: skip the bus. Take the subway to Keage.",
+     "2: Skip the bus. Subway to Keage."
+    ],
+    [
+     "Fifteen minutes from Kyoto Station, two hundred sixty yen.",
+     "15 min from Kyoto Station, ¥260"
+    ],
+    [
+     "Walk two kilometres north along the canal path to the gate.",
+     "Walk 2 km north on the canal path."
+    ],
+    [
+     "Honen-in, just off the path, is much quieter.",
+     "Honen-in: much quieter."
+    ],
+    [
+     "Then dipping udon at Omen, about eleven fifty yen.",
+     "Udon at Omen ~¥1,150."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Subway to Keage, then walk",
+    "small": "15 min · ¥260 · 2 km canal path"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "gin_32111766.mp4",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Ginkaku-ji guide.",
+     "Comment DM for our full Ginkaku-ji guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Kyoto's Silver Pavilion now costs ¥1,000 🏯❄️\nKyoto this winter\n\n1️⃣ Still worth it, for the garden\nGinkaku-ji's ticket doubled to ¥1,000 on 1 April 2026. The pavilion itself is never open inside: you walk past the raked white-sand garden and the sand cone, then climb the hillside path to a view over the pavilion and the city. Winter hours are 9:00–16:30, every day.\n\n2️⃣ Skip the bus queue: subway to Keage, then walk\nFrom Kyoto Station take the subway to Keage (change at Karasuma Oike): about 15 minutes, ¥260. Walk north past Nanzen-ji and along the canal-side Philosopher's Path, about 2 km, to Ginkaku-ji. Step off the path at Honen-in, much quieter, with its thatched gate. Warm up with dipping udon at Omen, about ¥1,150 (closed 30 Dec–2 Jan).\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Ginkaku-ji guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Norihiro Kataoka (CC BY-SA 2.0), DimiTalen (CC0), そらみみ Soramimi (CC BY-SA 3.0), Tetsuhiro Terada (CC BY 2.0).\n\n#Kyoto #Ginkakuji #KyotoTravel #JapanTravel #JapanWinter",
+ "clip_sources": {
+  "gin_31358765.mp4": "Pexels video 31358765 (Ginkaku-ji zen garden), first 9 s",
+  "gin_29449006.mp4": "Pexels video 29449006 (Kyoto Station interior at night)",
+  "gin_41511423.mp4": "Pexels video 41511423 (Kyoto canal path, autumn trees)",
+  "gin_38132713.mp4": "Pexels video 38132713 (udon noodles mixed and served; not labelled as Omen)",
+  "gin_snow1.jpg": "Commons: Ginkakuji temple in snow - Feb 14, 2014 (1).jpg, Norihiro Kataoka, CC BY-SA 2.0",
+  "gin_snow3.jpg": "Commons: Ginkakuji temple in snow - Feb 14, 2014 (3).jpg, Norihiro Kataoka, CC BY-SA 2.0",
+  "gin_ginshadan.jpg": "Commons: View of Ginshadan, Kogetsudai and the Silver Pavilion, Ginkaku-ji, Kyoto, 2016.jpg, DimiTalen, CC0",
+  "gin_path.jpg": "Commons: Philosopher's Walk and Biwako Canal from Ginkakujibashi Bridge.JPG, そらみみ (Soramimi), CC BY-SA 3.0",
+  "gin_honenin.jpg": "Commons: Gate, Honen-in temple, Kyoto - Oct 14, 2016.jpg, Tetsuhiro Terada, CC BY 2.0",
+  "gin_32111766.mp4": "Pexels video 32111766 (traditional Kyoto street with wooden houses)",
+  "gin_31358763.mp4": "Pexels video 31358763 (Kyoto temple hall and garden pond; unlabelled, under the send line only)"
+ }
+}

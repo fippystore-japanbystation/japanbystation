@@ -1,0 +1,20 @@
+{
+ "slug": "kobe-day-from-osaka-start-uphill-end-by-the-sea",
+ "spec": "reel/specs/kobe-day-from-osaka-start-uphill-end-by-the-sea.json",
+ "video": "reel/out/kobe-day-from-osaka-start-uphill-end-by-the-sea.mp4",
+ "why_in_set": "v3 run 28 Dec ~21:00 MYT: daytrip must-book (KITANO, Klook Kobe day tour in the DM), payoff1s: Kitano first by 10:00 (15 min uphill, Weathercock House ¥500/¥800, last entry 16:45, shut 3rd Tue) -> Kobe beef lunch at noon (Mouriya since 1885, ~¥13,000) -> Chinatown pork buns -> Port Tower, 25 min to Osaka",
+ "judge": {
+  "J1 visuals match each sentence (Kobe harbour, Weathercock House (3 photos), Kobe beef dish (not labelled as Mouriya), Nankinmachi, Port Tower, Meriken Park, Harborland at night)": {
+   "pass": true,
+   "why": "real places for named places; generic shots are not labelled as a named place"
+  },
+  "J2 facts from our guide (guide kobe-kitano-and-waterfront-in-one-day, checked 9 Dec 2026)": {
+   "pass": true,
+   "why": "numbers and hours as on the page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds only at a distance or from behind"
+  }
+ }
+}
