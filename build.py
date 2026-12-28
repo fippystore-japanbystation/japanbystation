@@ -2148,6 +2148,24 @@ for _k,_v in _kw.items():
     _c=_hotc(_v["url"].split(".com/")[-1],_v.get("region"))
     if _c: _l=[x.replace("{c}",_HOTU[_c][0]) for x in _HOTL]; _kwout[_k]=dict(_v,book={"text":_l[0],"lines":_l,"url":"https://japanbystation.com/go/expedia/"+_HOTU[_c][1],"partner":"hotel"}); _hn[1]+=1
 print("DM booking lines added: own ticket",_hn[0],"hotel",_hn[1],"| still none",sum(1 for v in _kwout.values() if isinstance(v,dict) and not v.get("book")))
+# HOKKAIDO DAY-TOUR TEST (Ling OK 28 Dec 08:48, compare 1 Jan, then 8 Jan): the booking line of these guides goes to OUR compare page, not straight to Klook
+# (Dec: 37 website clicks -> 2 bookings, ~145 clicks with a SubID -> 0). Greeting, hint and the "when are you going?" closer stay: he wants the engagement kept.
+# Undo: delete this block. n8n still counts these lines under S.ab.klook.
+_HT={"asahiyama-zoo-in-winter-from-sapporo":"penguins","biei-blue-pond-winter-from-sapporo":"penguins","furano-in-winter-from-sapporo":"penguins",
+ "otaru-from-sapporo-half-day-or-overnight":"otaru","sapporo-in-december-2026":"otaru","otaru-aquarium-in-winter-with-kids":"otaru",
+ "noboribetsu-onsen-from-sapporo-day-trip-or-night":"noboribetsu","sapporo-winter-things-i-wish-i-knew":"","sapporo-extra-day-otaru-jozankei-asahikawa":"",
+ "sapporo-snow-festival-2027":"","hokkaido-without-a-car-in-winter":"","hokkaido-rental-car-in-winter":"","otaru-snow-light-path-2027":""}
+_HL={"penguins":["Thinking of doing it as a day tour? We compared the 3 we'd book from Sapporo, the penguins and Blue Pond one is first, with what you see and the price:"],
+ "otaru":["Want Otaru and some snow play in one day? We compared the 3 day tours we'd book from Sapporo, this one is in there with what you see and the price:"],
+ "noboribetsu":["Rather not plan the trains and buses in the snow? We compared the 3 day tours we'd book from Sapporo, Hell Valley and Lake Toya is one of them:"],
+ "":["Got a free day around Sapporo? We compared the 3 day tours we'd book, with what you see, how long and the price, so you can pick the one that fits:"]}
+_htn=0
+for _k,_v in list(_kwout.items()):
+    _sl=(_v.get("url") or "").rsplit("/",1)[-1] if isinstance(_v,dict) else ""
+    if _sl in _HT and _v.get("book"):
+        _a=_HT[_sl]; _v=dict(_v); _v["book"]={"text":_HL[_a][0],"lines":_HL[_a],"url":"https://japanbystation.com/sapporo-winter-day-trips-to-book"+("#"+_a if _a else ""),"partner":"page"}
+        _kwout[_k]=_v; _htn+=1
+print("hokkaido day-tour test keywords:",_htn)
 open(f"{OUT}/keywords.json","w").write(_json.dumps(_kwout,ensure_ascii=False,indent=1))
 print("keywords:",len(_kw))
 

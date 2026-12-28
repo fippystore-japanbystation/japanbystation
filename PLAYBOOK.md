@@ -3942,3 +3942,8 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 - Taken out of the queue, never re-queue: tokyo-hotel-8-minutes-with-suitcases, tokyo-airport-big-suitcases-take-the-bus. The new "Tokyo's trains: 3 mistakes" Reel must not use a luggage mistake.
 - Hotel Reels: use other worries (which station, noise, room for four, early flight, breakfast, the bath). 
 - Already live posts and guide pages stay. Someone asks about luggage in a DM: still answer.
+
+## TEST: HOKKAIDO DAY-TOUR DMs -> OUR COMPARE PAGE (Ling OK 28 Dec 08:48)
+- The booking line of the Hokkaido day-tour keywords (penguins, Blue Pond, Furano/Ningle, Otaru, Noboribetsu, Snow Festival, Sapporo tips...) now links to sapporo-winter-day-trips-to-book (right section), not Klook. Code: build.py block "HOKKAIDO DAY-TOUR TEST". Greeting, hint and "When are you going?" stay: Ling wants every DM to keep the engagement.
+- Tickets (snow park, Moiwa, Niseko lift pass, ice festival, Yoichi) are NOT in the test. n8n still counts these lines in S.ab.klook, so from 28 Dec 09:30 klook in S.ab is no longer only Klook links.
+- Judge 1 Jan and 8 Jan: visits to that page from Instagram, clicks from it, bookings. Small numbers = say so.
