@@ -124,3 +124,5 @@ Reels 29 Dec made 28 Dec 13:42-16:45, ALL FOUR CINEMATIC (plan was 1 of 4; the c
 | 18:00 electricians | [AI] | surprise | 87 s | SemiAnalysis 12 Dec 2026, KuCoin / moomoo news, 456xresearch; 104 for Taiwan pay (median NT$45,000) |
 | 20:30 malls | [industry] | warm | 81 s | Institute 未來流通研究所, ctee, Huxiu Jul 2026, Cistri/Urbis Aug 2026, nextapple 31 Mar 2026 |
 Fix during production: w12 said 約約人 (stutter; the full-line check missed it, the check on the mixed audio in align.py showed it), line made again with SEED=77. Always read the align.py differences BEFORE filming. Use slim2.sh (crf 24) for files under 50 MB.
+
+Status 28 Dec 16:19: all four 29 Dec Reels CONFIRMED scheduled in wzwp-status (planet 2 tries, the rest 1). 30 Dec Reel job set for 29 Dec 13:42.
