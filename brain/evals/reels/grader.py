@@ -74,6 +74,12 @@ def grade(slug):
         _named = [w for w in _sv if any(_sm(w, x) for x in _tt)]; _new = [w for w in _sv if w not in _named]
         q("Q19a the opening voice names the topic, clear without the title", _named, _hk[:80])
         q("Q19b the opening voice is not the title again (2+ new content words)", len(_new) >= 2, "new words: " + (", ".join(sorted(_new)) or "none"))
+    # Q20 (28 Dec, nightly review): "prep" topics with no place pain lose every time although everything else passes
+    # (eSIM before you fly 201 views, "Snow day from Tokyo? Train or bus?" 241, Tokyo tickets 3 mistakes 569). Older queued Reels are exempt.
+    if slug not in _old:
+        _t20 = " ".join(s["hook"]["lines"]).lower(); _num = re.search(r"\d|¥|yen|free|sold out", _t20.replace("3 mistakes", ""))
+        _prep = re.search(r"\be-?sim\b|\binstall\b|\bapps?\b|before you fly|train or bus|bus or train|\bbook(ing)?\b.*(ticket|mistake)", _t20)
+        q("Q20 not a prep-only topic (eSIM, apps, booking steps, train-or-bus with no money or time in the title)", not _prep or _num, _t20[:80])
 # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
     # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
     wps = 2.6 * sp_

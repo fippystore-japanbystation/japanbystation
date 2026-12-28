@@ -22,8 +22,9 @@ Rule for "confirmed": at least 5 Reels (or 7 days of site data) on each side, ju
 - Dated-day titles ("Go on January 2", "Land on the 15th", "Go on a weekday") are weak: 210 / 203 / 313 views at 20–24 h (n = 3) and break Ling's no-date rule.
 - First day with must-book links on Discover + /links "Most booked": Klook clicks 10 on 24 Dec vs 2–9 the days before (one day: not a trend yet).
 
+- Animated "3 mistakes tourists make at <setting>" (dd-b) beats one-rule do/don't (dd-a): median 1,412 vs 1,226 views, 10.3 vs 9.3 s, 17 vs 6 saves per 1,000 views (n = 4 vs 5, read 28 Dec; one Reel, bullet train 2,855 / 79 saves, carries much of it).
+
 ## BEING TESTED NOW
-- Animated do/don't: dd-a (one rule, as before) vs dd-b (3 costly mistakes, payoff by 3 s, short animation inserts, same-topic DM ending). 24–27 Dec posts, result 28 Dec. Metrics at 24 h: views, avg watch, saves, shares, DMs per 1,000 views.
 - "Overhyped / Worth it" wording vs "Packed vs worth it" vs "Skip / Go here".
 - DMs that link a Discover place page (124 keywords since 24 Dec 08:32) vs guide page: clicks on the booking box, time on page.
 - Must-book topics (from 24 Dec): DMs and affiliate clicks per Reel vs the rest.
