@@ -49,7 +49,11 @@
  "doguyasuji":{"good_from": 10, "good_to": 18, "best": 11, "minutes": 45, "name": "Doguyasuji kitchen street"},
  "osaka-fine-arts":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 90, "name": "City Museum of Fine Arts"},
  "nakanoshima-park":{"good_from": 8, "good_to": 17, "best": 15, "minutes": 45, "name": "Nakanoshima Park"},
- "koshien-museum":{"good_from": 10, "good_to": 15.5, "best": 11, "minutes": 90, "name": "Koshien museum", "area": "Nishinomiya"}
+ "koshien-museum":{"good_from": 10, "good_to": 15.5, "best": 11, "minutes": 90, "name": "Koshien museum", "area": "Nishinomiya"},
+ "akashi-planetarium":{"good_from": 9.5, "good_to": 15, "best": 13, "minutes": 105, "name": "Akashi Planetarium", "area": "Akashi"},
+ "kobe-maritime-museum":{"good_from": 10, "good_to": 16, "best": 14, "minutes": 90, "name": "Kobe Maritime Museum", "area": "Kobe"},
+ "minpaku":{"good_from": 10, "good_to": 15, "best": 13, "minutes": 105, "name": "Minpaku ethnology museum", "area": "Suita"},
+ "lake-biwa-museum":{"good_from": 9.5, "good_to": 14, "best": 10, "minutes": 150, "name": "Lake Biwa Museum", "area": "Kusatsu"}
 },
 "kyoto":{
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
@@ -126,7 +130,11 @@
  "shimokitazawa":{"good_from": 12, "good_to": 19, "best": 14, "minutes": 150, "name": "Shimokitazawa"},
  "odawara-castle":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 75, "name": "Odawara Castle", "area": "Odawara"},
  "zojoji":{"good_from": 9, "good_to": 16.5, "best": 15.5, "minutes": 45, "name": "Zojo-ji"},
- "edo-wonderland":{"good_from": 9.5, "good_to": 13, "best": 10, "minutes": 240, "name": "Edo Wonderland", "area": "Kinugawa"}
+ "edo-wonderland":{"good_from": 9.5, "good_to": 13, "best": 10, "minutes": 240, "name": "Edo Wonderland", "area": "Kinugawa"},
+ "railway-museum":{"good_from": 10, "good_to": 13, "best": 10, "minutes": 240, "name": "Railway Museum", "area": "Omiya"},
+ "tsukiji-hongwanji":{"good_from": 7, "good_to": 15.5, "best": 8, "minutes": 45, "name": "Tsukiji Hongwanji"},
+ "yokohama-red-brick":{"good_from": 11, "good_to": 18, "best": 15, "minutes": 90, "name": "Red Brick Warehouse", "area": "Yokohama"},
+ "ikaho-onsen":{"good_from": 10, "good_to": 16, "best": 11, "minutes": 240, "name": "Ikaho Onsen", "area": "Ikaho"}
 },
 "hokkaido":{
  "sankaku-market":{"good_from": 6, "good_to": 16, "best": 8, "minutes": 60, "name": "Sankaku Market", "area": "Otaru"},
@@ -159,7 +167,8 @@
  "oyunuma":{"good_from": 8, "good_to": 17, "best": 13, "minutes": 30, "name": "Oyunuma hot lake", "area": "Noboribetsu"},
  "abashiri-aurora":{"good_from": 9, "good_to": 15.5, "best": 11, "minutes": 60, "name": "Abashiri icebreaker cruise", "area": "Abashiri"},
  "drift-ice-museum":{"good_from": 9, "good_to": 16, "best": 13, "minutes": 60, "name": "Drift ice museum", "area": "Abashiri"},
- "hakodate-motomachi":{"good_from": 9, "good_to": 17, "best": 14.5, "minutes": 60, "name": "Hachiman-zaka and Motomachi", "area": "Hakodate"}
+ "hakodate-motomachi":{"good_from": 9, "good_to": 17, "best": 14.5, "minutes": 60, "name": "Hachiman-zaka and Motomachi", "area": "Hakodate"},
+ "nixe":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 150, "name": "Marine Park Nixe", "area": "Noboribetsu"}
 },
 "fukuoka":{
  "kushida-shrine":{"good_from": 6, "good_to": 21.5, "best": 9, "minutes": 40, "name": "Kushida Shrine"},

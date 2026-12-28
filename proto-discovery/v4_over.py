@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "akashi-planetarium": "Stand on Japan's Time Meridian and Watch the Stars in Akashi",
+ "kobe-maritime-museum": "Steer a Ship and Sit in a Bullet Train on Kobe's Harbour",
+ "minpaku": "Travel Round the World in One Afternoon at Minpaku",
+ "lake-biwa-museum": "Walk Through a Lake Biwa Tunnel Tank and Meet Baikal Seals",
+ "railway-museum": "Drive a Shinkansen Simulator Among 36 Real Trains in Omiya",
+ "tsukiji-hongwanji": "Step Into Tokyo's Temple Built Like Ancient India",
+ "yokohama-red-brick": "Wander Yokohama's Century-Old Red Brick Warehouses by the Harbour",
+ "ikaho-onsen": "Climb 365 Stone Steps Through Ikaho's Hot-Spring Town",
+ "nixe": "See Penguins Parade at an Aquarium Inside a Castle in Noboribetsu",
  "doguyasuji": "Shop Where Osaka's Chefs Shop on Kitchen-Tool Street",
  "osaka-fine-arts": "See Japanese and Chinese Treasures in a 1936 Tennoji Museum",
  "nakanoshima-park": "Stroll Osaka's First Park on an Island Between Two Rivers",
@@ -264,6 +273,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "akashi-planetarium": dict(walk="3 min on foot from Sanyo Hitomarumae Station; about 15 min from JR Akashi"),
+ "kobe-maritime-museum": dict(walk="About 10 min on foot from Minato Motomachi Station (Kaigan Line)"),
+ "minpaku": dict(walk="About 15 min on foot from Bampaku-kinen-koen Station (Osaka Monorail)"),
+ "lake-biwa-museum": dict(walk="Short walk from the museum bus stop (bus from JR Kusatsu, about 25 min)"),
+ "railway-museum": dict(walk="1 min on foot from Tetsudo-Hakubutsukan Station (New Shuttle)"),
+ "tsukiji-hongwanji": dict(walk="Directly connected to Tsukiji Station exit 1 (Hibiya Line)"),
+ "yokohama-red-brick": dict(walk="About 6 min on foot from Bashamichi or Nihon-odori Station"),
+ "ikaho-onsen": dict(walk="About 25 min by bus from JR Shibukawa Station"),
+ "nixe": dict(walk="About 5 min on foot from JR Noboribetsu Station"),
  "doguyasuji": dict(walk="About 3 min on foot from Namba Station; 5 min from Nippombashi"),
  "osaka-fine-arts": dict(walk="About 10 min on foot from Tennoji Station"),
  "nakanoshima-park": dict(walk="Right outside Yodoyabashi Station and Kitahama Station exit 1"),
