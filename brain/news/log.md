@@ -113,3 +113,4 @@ RESULTS read 28 Dec 08:50 (views / viewers / avg s / 3-s views / 1-min views): 2
 Status 28 Dec 09:03: ALL FIVE CONFIRMED. 28 Dec 12:30, 16:00, 19:30, 21:30 seen in the Facebook Planner (08:47); 29 Dec 08:30 robotdog = scheduled in n8n (post 122102619633597536, 08:55). Ling: do not ask him to check n8n or sign in again; the way that works is in GUIDE.md, Publishing route, HOW TO CONFIRM.
 
 Ling 28 Dec 09:50: no more stories like the Cybercab Reel (brand named, logo / product not shown). GUIDE 11t.
+Corrected 09:51: brand stories are allowed as TEXT, not as Reels (GUIDE 11t).
