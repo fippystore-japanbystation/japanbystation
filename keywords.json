@@ -13029,6 +13029,48 @@
   },
   "region": "osaka"
  },
+ "KYOTOWINTER": {
+  "url": "https://japanbystation.com/kyoto-winter-experiences-to-book",
+  "title": "Kyoto Winter Experiences to Book: The Hozu River by Open Boat, a Kimono Day in Higashiyama, Stone-Ground Matcha in Uji and Fushimi's Sake Breweries",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Kyoto is quiet, cold and clear in winter. Four things worth booking: the Hozu River by open wooden boat, a kimono day up to Kiyomizu-dera, grinding matcha on a stone mill in Uji, and Fushimi's sake breweries while they're brewing.",
+    "A little of what's inside: Kyoto is quiet, cold and clear in winter. Four things worth booking: the Hozu River by open wooden boat, a kimono day up to Kiyomizu-dera, grinding matcha on a stone mill in Uji, and Fushimi's sake breweries while they're brewing.",
+    "What you'll find in there: Kyoto is quiet, cold and clear in winter. Four things worth booking: the Hozu River by open wooden boat, a kimono day up to Kiyomizu-dera, grinding matcha on a stone mill in Uji, and Fushimi's sake breweries while they're brewing."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Kyoto winter experiences are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Kyoto winter experiences are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/kyoto-winter-experiences-to-book",
+   "opts": [
+    [
+     "The Hozu River by wooden boat",
+     "https://japanbystation.com/go/klook/kyoto-winter-experiences-to-book"
+    ],
+    [
+     "A kimono day in Higashiyama",
+     "https://japanbystation.com/go/klook/kyoto-winter-experiences-to-book-2"
+    ],
+    [
+     "Stone-ground matcha in Uji",
+     "https://japanbystation.com/go/klook/kyoto-winter-experiences-to-book-3"
+    ],
+    [
+     "A Fushimi sake walk",
+     "https://japanbystation.com/go/klook/kyoto-winter-experiences-to-book-4"
+    ]
+   ]
+  },
+  "dm": {
+   "short": "Kyoto winter experiences",
+   "pick": "take an early Hozu River boat (10:00 or 11:30): two hours down the gorge on an open wooden boat, no heating, so dress warm.",
+   "label": "Hozu boat, kimono, Uji matcha, Fushimi sake"
+  },
+  "region": "kyoto"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",

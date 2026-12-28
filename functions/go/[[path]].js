@@ -380,7 +380,11 @@ const MAP = {
 "klook/osaka-winter-evenings-to-book": "https://klook.tpx.lu/MO1IcfRw",
 "klook/osaka-winter-evenings-to-book-2": "https://klook.tpx.lu/Sz9EZgUw",
 "klook/osaka-winter-evenings-to-book-3": "https://klook.tpx.lu/XQZMNB9c",
-"klook/osaka-winter-evenings-to-book-4": "https://klook.tpx.lu/wt64QsrT"
+"klook/osaka-winter-evenings-to-book-4": "https://klook.tpx.lu/wt64QsrT",
+"klook/kyoto-winter-experiences-to-book": "https://klook.tpx.lu/dxGpTtAq",
+"klook/kyoto-winter-experiences-to-book-2": "https://klook.tpx.lu/ehHgahS6",
+"klook/kyoto-winter-experiences-to-book-3": "https://klook.tpx.lu/ePmbAedk",
+"klook/kyoto-winter-experiences-to-book-4": "https://klook.tpx.lu/jwkrV2pF"
 };
 export function onRequestGet({ params }) {
   const slug = (Array.isArray(params.path) ? params.path : [params.path]).join('/').toLowerCase();
