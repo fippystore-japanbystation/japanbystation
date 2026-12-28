@@ -13,7 +13,11 @@
 | Korea nuclear-powered submarine | text | 27 Dec 21:30 |
 | China cars / trade surplus | text | 27 Dec 16:00 |
 | Cell from non-living parts | text | MADE, queued 28 Dec 21:30 |
-| Forever chemicals; mirror life; 13 quantum computers and bitcoin key | text | open |
+| Forever chemicals | text | MADE, queued 29 Dec 21:30 |
+| 13 quantum computers and bitcoin key | text | MADE, queued 29 Dec 19:30 |
+| Who pays for AI's power lines (survey pick) | text | MADE, queued 29 Dec 12:30 |
+| Everyone builds AI apps, few use them (survey pick) | text | MADE, queued 30 Dec 08:30 |
+| Mirror life | text | open |
 | Robots building robots; what stays after an AI bubble; 6 of 10 new factory robots in China | open | open |
 | COUNTRIES SLOWLY DISAPPEARING (Ling 27 Dec 10:51; replaces the 'fewer children' angle): Musk 24 Dec 2026, Japan, the research, Korea as an exception thanks to policy | Reel | MADE, queued 28 Dec 10:00 (Musk's post is fresh) |
 | China: 'involution' price war; property; solar factories keep expanding; chip exports value vs number; factories to India / Vietnam | open | open |
