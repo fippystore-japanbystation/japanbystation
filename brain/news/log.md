@@ -105,3 +105,5 @@ OPENING CHANGED BACK (Ling, 27 Dec 22:44): no more 我直接講結論, no verdic
 | 29 Dec 08:30 | China export licence for robot dogs from 29 Dec | [industry] | amused, then worried | Right to control, rules too vague | Humanoids Daily, theterminal.space, Sohu, Lapaas; FCC 28 Jul: THG News, robot24 | 29393022 |
 Not used: SK hynix HBM4E, AI debt insurance record (FT 27 Dec, only one readable source), AI word of the year in Japan, 30 robot makers failed.
 Do not repeat robot dogs or drones in the 29 Dec texts. Open: when the chip law starts and how China answers; Trump's decision on Cuba (first weeks of January).
+
+Status 28 Dec 08:27: the five posts above are pushed (07:57, images answer 200) but NOT confirmed in Facebook: the built-in browser again refused to read wzwp-status (password-box guard; tried 07:58, 08:08, 08:27). The computer's desktop app answered. The pane was closed at the start, so the status page opened in the tab named seed; it was closed again afterwards. Next chat: look at wzwp-status or the Page before 12:30, do not queue the posts a second time.
