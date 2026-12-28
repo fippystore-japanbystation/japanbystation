@@ -1425,3 +1425,11 @@ Commons used: ガリンコ号２出航 - panoramio.jpg (hj695gz, CC BY 3.0) · M
 - Okonomiyaki cooking on teppan Osaka.jpg · Lianguanlun · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_on_teppan_Osaka.jpg (reused)
 - Bukkake udon by Heroic Beer.jpg · Heroic Beer (Flickr) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Bukkake_udon_by_Heroic_Beer.jpg (reused)
 - JRW 281 Haruka at Shin-Osaka Station 2012-12-03.jpg · kazokuda · CC0 · https://commons.wikimedia.org/wiki/File:JRW_281_Haruka_at_Shin-Osaka_Station_2012-12-03.jpg
+
+## kyoto-winter-experiences-to-book (28 Dec 2026, BK13 KYOTOWINTER) — Wikimedia Commons, licences checked on each file page 28 Dec 2026 (new ones; the others are already logged for the Fushimi / Uji / kimono guides)
+- Kiyomizudera Snow.JPG (hero) · 애콜라이트 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Kiyomizudera_Snow.JPG · Kiyomizu-dera in snow, 14 Feb 2011
+- Hozugawa-Kudari 201126b.jpg · 江戸村のとくぞう · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Hozugawa-Kudari_201126b.jpg · bow boatman in a rapid, 26 Nov 2020 (also fb-kyotowinter-1); a/c–p in the same set are similar
+- Hozukyo.jpg · Laichuan Yinfu · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Hozukyo.jpg · Hozu gorge from JR Hozukyo Station, 10 Jan 2008 (winter)
+- Byodoin Phoenix Hall Uji 10-1R.jpg · Oilstreet · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_10-1R.jpg · 12 Mar 2010
+- Visiting Kiyomizu-dera Temple, Kyoto (23410599893).jpg · John Gillespie (Flickr) · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Visiting_Kiyomizu-dera_Temple,_Kyoto_(23410599893).jpg · visitor in a rented kimono, Oct 2015
+- Unused candidates: Byodoin 10-2R/3R/4R (Oilstreet), Kyoto-Byodoin_Phoenix_Hall-xl (ganden CC BY 4.0), 保津川下り (41961334931) (whity CC BY 2.0), Ladies in Kimono in Kiyomizu-dera June 2015 (Kristoffer Trolle CC BY 2.0)
