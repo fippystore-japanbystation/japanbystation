@@ -43,10 +43,10 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 28 Dec 14:15 | paper cut-out | artificial sun 5.5 h (wonder) | | | | | | |
 | 28 Dec 18:00 | cinematic 2D animation | record El Nino, drought (worry) | | | | | | |
 | 28 Dec 20:30 | paper cut-out | 50,000 humanoid robots (surprise + a little fear) | | | | | | |
-| 29 Dec 10:00 | cinematic 2D animation | | | | | | | |
-| 29 Dec 14:15 | paper cut-out | | | | | | | |
-| 29 Dec 18:00 | paper cut-out | | | | | | | |
-| 29 Dec 20:30 | paper cut-out | | | | | | | |
+| 29 Dec 10:00 | cinematic 2D animation | planet radio signal, Beta Pictoris b (wonder) | | | | | | |
+| 29 Dec 14:15 | cinematic 2D animation | Neuralink, games by thought (moved) | | | | | | |
+| 29 Dec 18:00 | cinematic 2D animation | AI is short of electricians (surprise; survey pick) | | | | | | |
+| 29 Dec 20:30 | cinematic 2D animation | malls become places to eat (warm) | | | | | | |
 | 30 Dec 10:00 | paper cut-out | | | | | | | |
 | 30 Dec 14:15 | cinematic 2D animation | | | | | | | |
 | 30 Dec 18:00 | paper cut-out | | | | | | | |
@@ -115,3 +115,12 @@ Status 28 Dec 09:03: ALL FIVE CONFIRMED. 28 Dec 12:30, 16:00, 19:30, 21:30 seen 
 Ling 28 Dec 09:50: no more stories like the Cybercab Reel (brand named, logo / product not shown). GUIDE 11t.
 Corrected 09:51: brand stories are allowed as TEXT, not as Reels (GUIDE 11t).
 Ling 28 Dec 10:55: keep long-term world changes as the main direction, only 1-2 fresh news a day (GUIDE 11u).
+
+Reels 29 Dec made 28 Dec 13:42-16:45, ALL FOUR CINEMATIC (plan was 1 of 4; the cinematic OpenAI Reel had by far the best result, so paper faces rest; style and topic therefore change together, read the comparison with care):
+| Reel | Theme | Emotion | Length | Sources |
+|---|---|---|---|---|
+| 10:00 planet | [invention] | wonder | 92 s | arXiv 2609.16720 (preprint), sci.news, Yahoo Tech, phys.org |
+| 14:15 Neuralink | [invention] | moved | 89 s | Neura Pod, Korben, geekblog, gta6track; China NEO: UDN/CNA 13 Mar 2026, ctee, Yahoo TW, scooptw |
+| 18:00 electricians | [AI] | surprise | 87 s | SemiAnalysis 12 Dec 2026, KuCoin / moomoo news, 456xresearch; 104 for Taiwan pay (median NT$45,000) |
+| 20:30 malls | [industry] | warm | 81 s | Institute 未來流通研究所, ctee, Huxiu Jul 2026, Cistri/Urbis Aug 2026, nextapple 31 Mar 2026 |
+Fix during production: w12 said 約約人 (stutter; the full-line check missed it, the check on the mixed audio in align.py showed it), line made again with SEED=77. Always read the align.py differences BEFORE filming. Use slim2.sh (crf 24) for files under 50 MB.

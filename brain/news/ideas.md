@@ -5,10 +5,10 @@
 | China's 50,000+ humanoid robots | Reel | MADE, queued 28 Dec 20:30 |
 | US-China Moon race | Reel | planned 30 Dec 20:30 |
 | Drought / record El Nino, how countries prepare | Reel (cinematic) | MADE, queued 28 Dec 18:00 |
-| Planet sending radio signals (Beta Pictoris b) | Reel (cinematic) | planned 29 Dec 10:00 |
-| Mind-controlled games | Reel | planned 29 Dec |
-| Malls become places to eat (Ling's own idea; told as an INDUSTRY story: department stores leave, rents, landlords, not as a lifestyle story) | Reel | planned 29 Dec 20:30 |
-| AI's bottleneck: electricians (survey pick 28 Dec; see survey.md) | Reel (cinematic) | planned 29 Dec 18:00 |
+| Planet sending radio signals (Beta Pictoris b) | Reel (cinematic) | MADE, queued 29 Dec 10:00 |
+| Mind-controlled games (Neuralink) | Reel (cinematic) | MADE, queued 29 Dec 14:15 |
+| Malls become places to eat (Ling's own idea; told as an INDUSTRY story: department stores leave, rents, landlords, not as a lifestyle story) | Reel (cinematic) | MADE, queued 29 Dec 20:30 |
+| AI's bottleneck: electricians (survey pick 28 Dec; see survey.md) | Reel (cinematic) | MADE, queued 29 Dec 18:00 |
 | AI invents new materials | text | 27 Dec 19:30 |
 | Korea nuclear-powered submarine | text | 27 Dec 21:30 |
 | China cars / trade surplus | text | 27 Dec 16:00 |

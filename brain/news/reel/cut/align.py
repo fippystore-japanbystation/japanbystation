@@ -30,7 +30,7 @@ GAP={'01':.24,'02':.2,'03':.3,'04':.22,'05':.24,'06':.22,'07':.26,'08':.3,'09':.
 for (i,sp,tx,cap,spk) in S:
     src=f'wav2/{R_}{i}.wav'
     x,sr=sf.read(src);x=x*.1/np.sqrt(np.mean(x[np.abs(x)>np.abs(x).max()*.05]**2));x=np.tanh(x*1.0);y=tight(x,sr,.26 if sp=='n' else .38);sf.write('/tmp/a.wav',y,sr)
-    tempo=1.12 if R_ not in 'dnjp' else 1.07 if R_!='j' else 1.1
+    tempo=1.12 if R_ not in 'dnjptuvw' else 1.07 if R_!='j' else 1.1
     subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/a.wav','-af',f'atempo={tempo}','-ar',str(SR),f'wav2/f{R_}{i}.wav'],check=True)
     y,_=sf.read(f'wav2/f{R_}{i}.wav');tk,ts=asr(y,SR)
     hyp='';tm=[]
