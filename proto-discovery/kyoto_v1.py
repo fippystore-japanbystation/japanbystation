@@ -225,9 +225,9 @@ else:   # every other month: only what the shrine's own page says, plus the bus 
         av=A("event", open=[[_kt.isoformat(), _kt.isoformat()]], outside="unknown", hours="Stalls all day; grounds lit up from sunset", price="Free to browse", status="verified", checked="2026-12-24", src=KDc, note="Held on the 25th of every month; the day's details are from the shrine's own page (kitanotenmangu.or.jp/event, read 24 Dec 2026). Stall hours are not listed there."), q="北野天満宮")
 add("joya-no-kane", "New Year's Eve temple bells", "event", "Higashiyama", KDc,
     "Strike a temple bell yourself on 31 December, or watch 17 monks ring Chion-in's 70-tonne bell.",
-    "On New Year's Eve temples strike their bells 108 times to clear away the year's desires. At Kodaiji you can ring it yourself (numbered tickets from 22:00, 108 groups); Shinnyo-do, Eikando, Mibu-dera and Chion-ji let anyone in the queue take a turn. Watching Chion-in's giant bell is by advance application; its trial ringing on 27 December is free to watch.",
+    "On New Year's Eve temples strike their bells 108 times to clear away the year's desires. At Kodaiji you can ring it yourself (numbered tickets from 22:00, 108 groups); Shinnyo-do, Eikando, Mibu-dera and Chion-ji let anyone in the queue take a turn. Watching Chion-in's giant bell is by advance application.",
     "2–3 hours", ["night", "culture", "temple", "winter"], al=["Joya no kane", "Chion-in", "Kodaiji", "Shinnyo-do", "Eikando", "New Year's Eve bells"],
-    hl=["31 Dec: Kodaiji from 23:45, tickets from 22:00", "Shinnyo-do from 23:45; Eikando queue 23:00–24:30", "Chion-in watching by application, ¥3,000", "Chion-in trial ringing 27 Dec, 14:00, free", "Early option: Myoman-ji 15:00–17:00"],
+    hl=["31 Dec: Kodaiji from 23:45, tickets from 22:00", "Shinnyo-do from 23:45; Eikando queue 23:00–24:30", "Chion-in watching by application, ¥3,000", "Early option: Myoman-ji 15:00–17:00"],
     av=A("event", open=[["2026-12-27", "2026-12-31"]], outside="closed", hours="31 Dec, mostly from 23:30", status="verified", checked="2026-11-25", src=KDc,
          events=[E("Chion-in trial ringing", "2026-12-27", "2026-12-27", "14:00, free to watch"), E("New Year's Eve bells", "2026-12-31", "2026-12-31", "From about 23:30")]), q="高台寺")
 

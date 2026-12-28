@@ -41,13 +41,15 @@ LB={'osaka-amazing-pass':'See the Amazing Pass','osaka-local-markets':'See food 
 LB.update(json.load(open(R+'labels.json')) if os.path.exists(R+'labels.json') else {})
 esc=html.escape
 NOBOX_G={'how-many-days-in-kyoto-winter','tokyo-with-kids-winter-indoor-days','sapporo-station-which-exit','mount-takao-cable-car-split-the-group','namba-station-which-namba','himeji-castle-and-garden-back-in-osaka-by-six','sapporo-winter-evenings-to-book','hokkaido-winter-festivals-2027'}  # only for places marked '-' in place_books.json
-NOBOX_I={'yukitoro','nakagusuku-castle','sefa-utaki','nakano-broadway','senkyaku-banrai','kurokabe-square'}  # the guide's day tours go elsewhere; audit 28 Dec: the rainy-day guide's line opens teamLab Planets tickets, the Lake Biwa guide's line is Kyoto hotels inside the Osaka walk
+NOBOX_I={'yukitoro','nakagusuku-castle','sefa-utaki','nakano-broadway','senkyaku-banrai','kurokabe-square','naniwa-no-yu'}  # the guide's day tours go elsewhere; audit 28 Dec: the rainy-day guide's line opens teamLab Planets tickets, the Lake Biwa guide's line is Kyoto hotels inside the Osaka walk
 OPT={'susukino-food-night':2,'showa-shinzan':2}  # which of the guide's options is this place's own
 KEEPBR={'imperial-new-year','hari-kuyo','red-brick-office','kobe-earthquake-museum'}
 # audit 28 Dec: "Read the full guide" opens the guide written about THIS place when we have one (Ling 27 Dec: a market links to the market); the button only, the box and details stay
 GFIX={'tsutenkaku':'tsutenkaku-tower-tickets-is-it-worth-going-up','tombori-cruise':'osaka-river-cruises-which-one-tombori-aqua-liner-or-castle-boat','aqua-liner':'osaka-river-cruises-which-one-tombori-aqua-liner-or-castle-boat','tempozan-wheel':'tempozan-ferris-wheel-and-santa-maria-cruise-osaka-are-they-worth-it','santa-maria-cruise':'tempozan-ferris-wheel-and-santa-maria-cruise-osaka-are-they-worth-it','kids-plaza-osaka':'legoland-discovery-center-osaka-or-kids-plaza-osaka-which-one','legoland-osaka':'legoland-discovery-center-osaka-or-kids-plaza-osaka-which-one','kobe-animal-kingdom':'kobe-animal-kingdom-tickets-how-to-get-there-is-it-worth-the-trip','kobe-port-tower':'kobe-port-tower-tickets-is-it-worth-going-up','sumida-aquarium':'sumida-aquarium-or-sunshine-aquarium-which-one-to-pick','sunshine-aquarium':'sumida-aquarium-or-sunshine-aquarium-which-one-to-pick','sumo-ryogoku':'sumo-tickets-tokyo-how-to-buy-ryogoku-kokugikan','yakatabune':'tokyo-bay-yakatabune-dinner-cruise-is-it-worth-it-how-to-book','ghibli-museum':'ghibli-museum-mitaka-tickets-how-to-get-them','tokyo-disneyland':'tokyo-disneyland-or-disneysea-which-park-which-ticket','harry-potter-studio':'harry-potter-studio-tour-tokyo-tickets-how-to-book','spa-laqua':'spa-laqua-tokyo-dome-is-it-worth-it-prices-hours-tattoo-rule','sanrio-puroland':'sanrio-puroland-tickets-prices-which-day-how-to-get-there','tokyo-city-view':'shibuya-sky-sold-out-tokyo-city-view-roppongi-hills','fuji-panoramic-ropeway':'mt-fuji-panoramic-ropeway-kawaguchiko-worth-it-queue','philosophers-path':'ginkakuji-philosophers-path-winter','kyoto-imperial-palace':'kyoto-imperial-palace-katsura-shugakuin-how-to-book','hozugawa-boat':'hozugawa-river-boat-ride-kameoka-to-arashiyama'}
 GFIX={k:v for k,v in GFIX.items() if os.path.exists('site/'+v+'.html') or os.path.exists('/root/jbs/main/'+v+'.html')}
-BOXPRE={'den-den-town':'Eating at Kuromon Market next door?'}  # audit 28 Dec: the food-tour line talked about "the stalls" on an electronics street
+BOXPRE={'den-den-town':'Eating at Kuromon Market next door?','amerikamura':"Curious about Osaka's street snacks?",'togoshi-ginza':'Going to Tsukiji Market too?','sunamachi-ginza':'Going to Tsukiji Market too?'}
+BOXSUB={'nakazakicho':('Whichever side you pick, you can','Thinking of staying near here? You can')}  # audit 28 Dec: the hotel guide's 'whichever side you pick' means nothing on the place
+NOGUIDE={'akan-ainu-kotan','tsurui-crane-sanctuary'}  # audit 28 Dec (Ling 27 Dec): the only guide is the luxury-hotels guide, which is about hotels, not the place: no 'Read the full guide'  # audit 28 Dec: the food-tour line talked about "the stalls" on an electronics street
 def short(n,i): return n if i in KEEPBR else _re.sub(r' \([^)]*\)$','',n)  # page heading: the name, without the description in brackets (it wrapped to 3-4 lines on a phone)
 def _pk(u): return _re.sub(r'^\d+px-','',urllib.parse.unquote(u.split('?')[0].split('/')[-1]))  # one photo, whatever size or host it is served from
 def repeats(t,rest):  # is this paragraph only the text above it again?
@@ -67,6 +69,7 @@ def place(i,t,city):
         if '/klook/' in u and bk['t'].endswith((' is',' are')): bk=dict(bk,t=bk['t']+' on Klook.')  # the sentence was cut where the guide had its link
         elif '/klook/' in u and not bk['t'].rstrip().endswith(('.','!','?',')')): bk=dict(bk,t=bk['t'].rstrip()+': '+_o[0]+', on Klook.')
         if i in BOXPRE: bk=dict(bk,t=BOXPRE[i]+' '+bk['t'])
+        if i in BOXSUB: bk=dict(bk,t=bk['t'].replace(*BOXSUB[i]))
         o['b']=[bk['t'],u,LB.get(u.split('/')[-1]) or ('See hotels on Expedia' if '/expedia/' in u else 'See details on Klook')];USED[u.split('/')[-1]].append((i,bk['t']))
     return o
 PH=json.load(open(R+'photos.json'))  # places without a photo in data.json: [file in art/, author + licence]
@@ -123,7 +126,7 @@ def fig(f,e='',k=''):
 HOT={'osaka':('Osaka','/go/expedia/osaka-hotels-by-budget'),'kyoto':('Kyoto','/go/expedia/kyoto-where-to-stay-first-trip'),'tokyo':('Tokyo','/go/expedia/tokyo-where-to-stay-first-trip'),'hokkaido':('Sapporo','/go/expedia/sapporo-where-to-stay-first-trip'),'fukuoka':('Fukuoka','/go/expedia/fukuoka-where-to-stay-first-trip'),'okinawa':('Naha','/go/expedia/naha-where-to-stay-do-you-need-a-car')}
 HOT_AREA={'Otaru':('Otaru','/go/agoda/otaru-hotel'),'Hakodate':None,'Abashiri':None,'Noboribetsu':None,'Biei and Furano':None,'Asahikawa':None,'Arima':None,'Nagasaki':None,'Yufuin':None,'Beppu':None,'Takeo':None,'Nara':None}
 def T(i,c): return W[c][i] if i in W[c] else (0,0,0,0,D[i].get('name') or D[i].get('n') or i,D[i].get('area') or '')
-for _z in ('Niseko','Sounkyo','Tomamu','Kinosaki','Koyasan','Kusatsu (Gunma)','Amanohashidate','Nikko','Yuzawa (Niigata)','Atami','Kawazu','Jigokudani','Lake Kawaguchi','Kawaguchiko','Himeji','Yoichi','Furano','Biei'): HOT_AREA[_z]=None
+for _z in ('Niseko','Sounkyo','Tomamu','Kinosaki','Koyasan','Kusatsu (Gunma)','Amanohashidate','Nikko','Yuzawa (Niigata)','Atami','Kawazu','Jigokudani','Lake Kawaguchi','Kawaguchiko','Himeji','Yoichi','Furano','Biei','Lake Akan','Kushiro','Matsumae','Onuma','Higashikawa','Yunokawa'): HOT_AREA[_z]=None  # audit 28 Dec: hours from Sapporo (east Hokkaido, the Hakodate side, Asahidake): no Sapporo hotel box
 def hotel(i,c): t_=T(i,c);z=(t_[5] if len(t_)>5 else '');h=HOT_AREA[z] if z in HOT_AREA else HOT.get(c);return h and (h[0],'https://japanbystation.com'+h[1])
 SHOPPY={'food','town'}
 def near(i,c):  # another place in the same part of town that can be booked
@@ -187,7 +190,7 @@ def block(i,c,q,sheet,mid=True):
         more=_re.sub(r'<figure\b.*?</figure>',_df,more,flags=_re.S)
     A=main+f'<h2{" id=dt" if sheet else ""}>{h}</h2><p class="mt">{esc(p["a"])} · {esc(p["v"])}</p>'
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
-    nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and hotel(i,c)
+    nb=None if p.get('b') else near(i,c);endhotel=not p.get('b') and not nb and D[i].get('ty')!='stay' and hotel(i,c)
     long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid and D[i].get('ty')!='stay' else ''  # a named hotel's page sells that hotel only
     A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
     Z=((f'<div class="more">{more}</div>' if sheet else f'<details data-i="{i}"><summary><span class="a">Tap for more details</span><span class="b">Hide details</span></summary>{more}</details>') if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
@@ -195,7 +198,7 @@ def block(i,c,q,sheet,mid=True):
         if nb: n_=place(nb,W[c][nb],c);Z+=f'<div class="box"><p><b>Also near here: {esc(n_["n"])}.</b> {esc(n_["b"][0])}</p><a class="btn f" href="{esc(n_["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{nb}" data-w="near">{esc(n_["b"][2])}</a></div>'
         elif endhotel: Z+=f'<div class="box"><p><b>Staying the night in {endhotel[0]}?</b> Compare hotels by area and price for your dates, with the map open.</p><a class="btn f" href="{endhotel[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="end-hotel">See {endhotel[0]} hotels</a></div>'
     ST['end: '+('own' if p.get('b') else 'nearby' if nb else 'hotel' if endhotel else 'none')]+=1;ST['mid: '+('hotel' if 'mid-hotel' in MS else 'shop' if MS else 'none')]+=1
-    if sheet and D[i].get('g'): Z+=f'<div class="bar gd"><a class="btn" href="/{GFIX.get(i,D[i]["g"])}">Read the full guide</a></div>'
+    if sheet and D[i].get('g') and i not in NOGUIDE: Z+=f'<div class="bar gd"><a class="btn" href="/{GFIX.get(i,D[i]["g"])}">Read the full guide</a></div>'
     return A,Z,len(ph),bool(more),len(tx)
 os.makedirs(O+'sh',exist_ok=True);ST.clear();N2=[]
 for c in ORD:
