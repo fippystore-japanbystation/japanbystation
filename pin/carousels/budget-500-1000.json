@@ -1,0 +1,23 @@
+{
+ "id": "budget-500-1000",
+ "slides": [
+  {"t": "cover", "photo": "sday", "sticker": "$500–$1,000 BUDGET",
+   "h": "Designer buys from <span class=red>$500 to $1,000</span> in Japan",
+   "sub": "Six pieces in this price range, $98 to $212 less than in the US."},
+  {"t": "items", "photo": "snight", "h": "Around $550–$650",
+   "items": [["Loewe", "Key Case", "Anagram key case, calfskin"],
+             ["Loewe", "Coin", "Anagram coin cardholder"],
+             ["Miu Miu", "Scarf", "Wool and cashmere scarf"]]},
+  {"t": "items", "photo": "ginzal", "h": "Around $800–$900",
+   "items": [["Prada", "Coin Purse", "Saffiano wallet with coin purse"],
+             ["Bvlgari", "Braided", "Serpenti Forever chain bracelet"],
+             ["Ferragamo", "Ballet Flat", "New Vara Plate ballet flat"]]},
+  {"t": "tips", "photo": "mido", "h": "Before you <span class=red>pay</span>",
+   "tips": ["These six save about 15–27% vs the US price.",
+            "Japan prices here are before the tax refund.",
+            "Bring your passport. Shops need it for tax-free.",
+            "Show the staff a photo or the model code."]},
+  {"t": "cta", "photo": "sgate", "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."}
+ ]
+}
