@@ -1,0 +1,20 @@
+{
+ "slug": "fushimi-inari-keep-climbing-past-the-first-gates",
+ "spec": "reel/specs/fushimi-inari-keep-climbing-past-the-first-gates.json",
+ "video": "reel/out/fushimi-inari-keep-climbing-past-the-first-gates.mp4",
+ "why_in_set": "v3 run 29 Dec ~01:00 MYT: viral travel (Kyoto's big draw, first stand-alone Fushimi Inari Reel), payoff1s (torii tunnel at 0.0 s), opening split; 1 don't stop at the bottom: Yotsutsuji 30-45 min up, fewer people, view; 2 inari sushi at the gate: Inafuku (3 min, 9:00, closed Tue, cash/PayPay), Nezameya quail skewers ¥900. Dawn/5:33 left out on purpose (already a pair in kyoto-sights-packed-vs-worth-it)",
+ "judge": {
+  "J1 visuals match each sentence (torii tunnels, main gate, crowd at the bottom, Kyoto river view, inari sushi photo, Nezameya storefront under 'Nezameya', ema boards)": {
+   "pass": true,
+   "why": "all Fushimi Inari footage except the Kyoto river aerial (said as 'a view over Kyoto') and the inari sushi photo (the dish, not labelled as a shop's); a Nezu-shrine-looking clip (39545390) and a Hamamatsu-bound train were removed"
+  },
+  "J2 facts from our guide (checked 24 Nov 2026)": {
+   "pass": true,
+   "why": "every number on the guide page"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people from behind or mid-distance; clips with faces close (17431628) and a child (39545390) cut"
+  }
+ }
+}

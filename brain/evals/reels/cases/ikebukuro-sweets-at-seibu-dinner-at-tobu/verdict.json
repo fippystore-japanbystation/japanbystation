@@ -1,0 +1,11 @@
+{
+ "slug": "ikebukuro-sweets-at-seibu-dinner-at-tobu",
+ "spec": "reel/specs/ikebukuro-sweets-at-seibu-dinner-at-tobu.json",
+ "video": "reel/out/ikebukuro-sweets-at-seibu-dinner-at-tobu.mp4",
+ "why_in_set": "v3 run 29 Dec ~01:00 MYT: daily viral SHOPPING Reel (angle area-evening), payoff1s (sweets being torched at 0.0 s), opening split; Seibu east side 181 shops / 25 cake shops / 13 open kitchens / ~400 bento kinds; Tobu west side, basement to ~20:00, 11F-15F 40+ restaurants to ~22:00; ending SHOPPING",
+ "judge": {
+  "J1 visuals match each sentence (Seibu and Tobu exteriors are the real stores; sweets, bento, restaurant food and a station concourse are unlabelled generic Japan)": {"pass": true, "why": "no other place name on screen over the generic clips; a clip showing the Azabudai Hills Market sign and a Kabukicho street were dropped"},
+  "J2 facts from our guide (checked 9 Dec 2026)": {"pass": true, "why": "all numbers on the page; no brand or product names, no prices"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "hands only, station walkers blurred in motion"}
+ }
+}

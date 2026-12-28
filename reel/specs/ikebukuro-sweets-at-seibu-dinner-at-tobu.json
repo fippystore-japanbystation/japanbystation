@@ -1,0 +1,202 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "ikebukuro-sweets-at-seibu-dinner-at-tobu",
+ "format": "shopping",
+ "viral": true,
+ "angle": "area-evening (two department stores at one station: sweets basement, then restaurant floors)",
+ "test": "payoff1s",
+ "keyword": "SHOPPING",
+ "guide": "shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping",
+ "opening": "split",
+ "opening_type": "d-food",
+ "grader_note": "shopping Reel: ending is 'Comment DM for our free Japan shopping guide.' (keyword SHOPPING) by Ling's 21 Dec rule; no brand or product names, no prices compared.",
+ "source": "guide shibuya-ikebukuro-food-halls-tokyu-seibu-tobu (store pages checked 9 Dec 2026; Tobu hours from Walkerplus Nov 2026); first Ikebukuro Reel",
+ "hook_type": "day-and-place food: one station, two stores, one evening",
+ "opening_clip": "pexels:36232992 cream buns torched in a Japanese shop counter (vertical, moving) - sweets being made at 0.0 s",
+ "emph": [
+  "181",
+  "25",
+  "13",
+  "400",
+  "40",
+  "11",
+  "15"
+ ],
+ "pronounce": [
+  "Ikebukuro",
+  "Seibu",
+  "Tobu"
+ ],
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "Shopping in Ikebukuro?",
+   "Sweets at Seibu, dinner at Tobu"
+  ],
+  "short": "Ikebukuro|sweets, then dinner"
+ },
+ "cover": {
+  "title": "Shopping in Ikebukuro?|[Sweets at Seibu, dinner at Tobu]",
+  "category": "TOKYO SHOPPING",
+  "color": "coral",
+  "clip": "ik_torch.mp4",
+  "t": 2.0
+ },
+ "promise": "Facts from our guide (checked 9 Dec 2026): Seibu Ikebukuro basement rebuilt 2025, B1 sweets reopened 17 Sep, B2 deli 25 Sep, 181 shops (41 new); about 25 fresh-cake shops; 13 counters with kitchens in the shop; Ryutsu News: 85 bento brands, about 400 kinds across the store; 10:00-21:00 Mon-Sat, to 20:00 Sun/holidays; no restaurant floor (cafes on 4F/6F). Tobu on the west side of the station, Seibu on the east (not one building); Tobu food floors to about 20:00 (Walkerplus), restaurant floors 11F-15F, 40-plus restaurants, to about 22:00; Tobu closes 1 Jan.",
+ "clip_sources": {
+  "ik_torch": "pexels video 36232992",
+  "ik_seibu": "Wikimedia Commons 'Seibu Ikebukuro Main Store (1).jpg', Kakidai, CC BY-SA 4.0",
+  "ik_mochi": "pexels video 9346262",
+  "ik_sushi": "pexels video 36017334",
+  "ik_tobu": "Wikimedia Commons 'Ikebukuro Station Tobu Department Store 2020-09-02.jpg', nakashi, CC BY-SA 2.0",
+  "ik_fake": "pexels video 31387510",
+  "ik_oden": "pexels video 30776363",
+  "ik_commute": "pexels video 30383468",
+  "ik_udon": "pexels video 31387508",
+  "ik_kaiten": "pexels video 31387727",
+  "ik_seibub1": "Wikimedia Commons 'Seibu Ikebukuro Main Store north entrance of first basement floor 2023-11-09.jpg', Asanagi, CC0"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ik_torch.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Ikebukuro Station has two huge food basements.",
+     "Ikebukuro Station has two huge food basements."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ik_seibu.jpg",
+     0.0
+    ],
+    [
+     "ik_seibub1.jpg",
+     0.0
+    ],
+    [
+     "ik_mochi.mp4",
+     0.0
+    ],
+    [
+     "ik_sushi.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Seibu, on the east side, for sweets.",
+     "1: Seibu, east side, for sweets"
+    ],
+    [
+     "Its basement reopened in 2025 with a hundred and eighty-one shops.",
+     "Rebuilt in 2025: 181 shops."
+    ],
+    [
+     "About twenty-five cake shops, and thirteen counters where you watch it being made.",
+     "~25 cake shops, 13 made in front of you."
+    ],
+    [
+     "Below that: around four hundred kinds of bento across the store.",
+     "~400 kinds of bento across the store."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Seibu · east side",
+    "small": "sweets + bento · to 21:00 (Sun 20:00)"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ik_tobu.jpg",
+     0.0
+    ],
+    [
+     "ik_fake.mp4",
+     0.0
+    ],
+    [
+     "ik_oden.mp4",
+     0.0
+    ],
+    [
+     "ik_commute.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Tobu, on the west side, for dinner.",
+     "2: Tobu, west side, for dinner"
+    ],
+    [
+     "Its food basement closes first, at about eight.",
+     "Food basement closes ~20:00."
+    ],
+    [
+     "But floors eleven to fifteen have over forty restaurants, open until about ten.",
+     "11F–15F: 40+ restaurants, to ~22:00."
+    ],
+    [
+     "Seibu has no restaurant floor, so do sweets first, then cross the station.",
+     "Sweets first, then cross the station."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Tobu · west side",
+    "small": "11F–15F · 40+ restaurants · to ~22:00"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ik_kaiten.mp4",
+     0.0
+    ],
+    [
+     "ik_udon.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Shopping in Ikebukuro? Sweets at Seibu, dinner at Tobu 🍰🍜\nTokyo shopping\n\n1️⃣ Seibu, east side: sweets and bento\nSeibu Ikebukuro rebuilt its food basement in 2025: 181 shops, about 25 of them fresh-cake shops, and 13 counters where you watch things being made. The deli floor below has bento for a train picnic, around 400 kinds across the store. Open 10:00–21:00, to 20:00 on Sundays and holidays. There's no restaurant floor upstairs, only cafés.\n\n2️⃣ Tobu, west side: dinner upstairs\nTobu is on the other side of the station, not the same building. Its food basement closes first, at about 20:00, but the restaurant floors (11F to 15F) have 40-plus restaurants open until about 22:00. So: Seibu's basement before 20:00, then across the station to Tobu for dinner. Tobu is closed on 1 January.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video clips: Pexels. 📷 Photos: Kakidai (CC BY-SA 4.0), Asanagi (CC0) and nakashi (CC BY-SA 2.0), via Wikimedia Commons.\n\n#Ikebukuro #Tokyo #TokyoFood #JapanTravel #Japan"
+}

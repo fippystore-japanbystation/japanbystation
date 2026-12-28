@@ -1,0 +1,210 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "fushimi-inari-keep-climbing-past-the-first-gates",
+ "format": "viral",
+ "viral": true,
+ "angle": "the big draw everyone visits: how far up (past the jam at the bottom) + the snack at the gate; dawn/5:33 is NOT repeated (already in kyoto-sights-packed-vs-worth-it)",
+ "test": "payoff1s",
+ "keyword": "INARI",
+ "guide": "fushimi-inari-dawn-day-or-after-dark",
+ "music": "m_kyotoriver.mp3",
+ "series": "Kyoto like a local",
+ "opening": "split",
+ "opening_type": "b-scene",
+ "source": "guide fushimi-inari-dawn-day-or-after-dark (facts checked 24 Nov 2026): no Reel on Fushimi Inari before this one",
+ "hook_type": "contrast: the crowd stops at the bottom, the payoff is higher up / earlier",
+ "opening_clip": "pexels:20666879 walking through the Senbon Torii tunnel of orange gates (vertical, moving forward) - the gates on screen at 0.0 s",
+ "emph": [
+  "30",
+  "45",
+  "900",
+  "3",
+  "9"
+ ],
+ "pronounce": [
+  "Fushimi",
+  "Inari",
+  "Yotsutsuji",
+  "Inafuku",
+  "Nezameya"
+ ],
+ "hook": {
+  "tag": "KYOTO",
+  "lines": [
+   "At Fushimi Inari,",
+   "keep climbing past the first gates"
+  ],
+  "short": "Fushimi Inari|keep climbing"
+ },
+ "cover": {
+  "title": "At Fushimi Inari,|[keep climbing past the first gates]",
+  "category": "KYOTO",
+  "color": "coral",
+  "clip": "fi_tun2.mp4",
+  "t": 1.5
+ },
+ "promise": "Facts from our guide fushimi-inari-dawn-day-or-after-dark (checked 24 Nov 2026): grounds never close, entry free; busy roughly 9:00-18:00 with the jam at the bottom (many see the main hall and first gates, then leave); crowd thins higher up; Yotsutsuji = junction about halfway up, 30-45 min, teahouses + view over southern Kyoto; full summit loop 2-3 h; first JR local from Kyoto Station 5:33 on weekdays, Inari Station right by the big torii; sunrise ~7:05 end of December; after dark the lower torii are lit, most of the loop above has no lights. Inafuku 3 min from JR Inari, 9:00-17:00 (LO 16:30), closed Tue, cash or PayPay; Nezameya 2 min, grilled quail skewers ¥900 + inari sushi, 10:00-16:00 or until sold out, irregular closing days.",
+ "clip_sources": {
+  "fi_tun2": "pexels video 20666879",
+  "fi_main": "pexels video 9494252",
+  "fi_night": "pexels video 17431759",
+  "fi_tun3": "pexels video 17431744",
+  "fi_kyoto": "pexels video 38556433",
+  "fi_walk": "pexels video 20666881",
+  "fi_posts": "pexels video 17517986",
+  "fi_tun4": "pexels video 17431770",
+  "fi_inari": "Wikimedia Commons 'Inarizushi by jetalone in Tokyo.jpg', jetalone, CC BY 2.0",
+  "fi_street": "Wikimedia Commons 'Streets near Fushimi Inari-taisha, May 2017.jpg' (Nezameya storefront), Celuici, CC BY-SA 3.0",
+  "fi_a": "pexels video 19804102",
+  "fi_c": "pexels video 17431701"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fi_tun2.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Fushimi Inari's crowds thin as you climb.",
+     "Fushimi Inari's crowds thin as you climb."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fi_main.mp4",
+     0.0
+    ],
+    [
+     "fi_night.mp4",
+     0.0
+    ],
+    [
+     "fi_walk.mp4",
+     0.0
+    ],
+    [
+     "fi_kyoto.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't stop at the bottom.",
+     "1: don't stop at the bottom"
+    ],
+    [
+     "Many visitors see the main hall and the first gates, then leave.",
+     "Many see the main hall + first gates, then leave."
+    ],
+    [
+     "Keep going to Yotsutsuji, thirty to forty-five minutes up.",
+     "Keep going: Yotsutsuji, 30–45 min up."
+    ],
+    [
+     "Teahouses, fewer people, and a view over southern Kyoto.",
+     "Teahouses, fewer people, a view over Kyoto."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Climb to Yotsutsuji",
+    "small": "30–45 min up · fewer people"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fi_inari.jpg",
+     0.0
+    ],
+    [
+     "fi_tun3.mp4",
+     0.0
+    ],
+    [
+     "fi_a.mp4",
+     0.0
+    ],
+    [
+     "fi_street.jpg",
+     0.0
+    ],
+    [
+     "fi_posts.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: then eat inari sushi at the gate.",
+     "2: inari sushi at the gate"
+    ],
+    [
+     "Rice in sweet fried tofu: this shrine's own snack.",
+     "Rice in sweet fried tofu: the shrine's snack."
+    ],
+    [
+     "Inafuku, three minutes from JR Inari, opens at nine. Cash or PayPay, closed Tuesdays.",
+     "Inafuku: 3 min from JR Inari, from 9:00, closed Tue."
+    ],
+    [
+     "Nezameya grills quail skewers, nine hundred yen, until they sell out.",
+     "Nezameya: quail skewers ¥900, till sold out."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Inari sushi at the gate",
+    "small": "Inafuku · Nezameya · 2–3 min from JR Inari"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fi_tun4.mp4",
+     0.0
+    ],
+    [
+     "fi_c.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Fushimi Inari guide.",
+     "Comment DM for our full Fushimi Inari guide."
+    ],
+    [
+     "Follow for more Kyoto tips.",
+     "Follow for more Kyoto tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "At Fushimi Inari, keep climbing past the first gates ⛩️🦊\nKyoto like a local\n\n1️⃣ Don't stop at the bottom\nThe jam at Fushimi Inari is at the start: many visitors see the main hall and the first gates, then turn back. Keep walking to Yotsutsuji, the junction about halfway up, 30–45 minutes on steady stone steps. There are teahouses, far fewer people, and a view over southern Kyoto. The full loop over the summit takes about 2–3 hours. Entry is free and the grounds never close.\n\n2️⃣ Then eat inari sushi at the gate\nInari sushi, rice packed in sweet fried tofu, is the classic snack of this shrine's approach. Inafuku, 3 minutes from JR Inari Station, makes it with sesame and burdock (9:00–17:00, closed Tuesdays, cash or PayPay). Nezameya, 2 minutes from the station, grills quail skewers (¥900) next to its inari sushi, 10:00–16:00 or until sold out.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Fushimi Inari guide.\n\n🎥 Video clips: Pexels. 📷 Photos: jetalone (CC BY 2.0) and Celuici (CC BY-SA 3.0), via Wikimedia Commons.\n\n#Kyoto #FushimiInari #KyotoTravel #JapanTravel #Japan"
+}
