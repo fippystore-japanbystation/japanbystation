@@ -284,6 +284,55 @@
    "of": "2026-12-28-1800-elnino-v2",
    "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-28-1800-elnino.jpg",
    "at": "2026-12-28T18:00:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-28-2030-robots-v2",
+   "type": "thumb",
+   "of": "2026-12-28-2030-robots-v2",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-28-2030-robots.jpg",
+   "at": "2026-12-28T18:01:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-29-1000-planet-radio",
+   "type": "thumb",
+   "of": "2026-12-29-1000-planet-radio",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-29-1000-planet-radio.jpg",
+   "at": "2026-12-28T18:02:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-28-1415-sun-v2",
+   "type": "thumb",
+   "of": "2026-12-28-1415-sun-v2",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-28-1415-sun.jpg",
+   "at": "2026-12-28T18:03:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-28-1000-countries",
+   "type": "thumb",
+   "of": "2026-12-28-1000-countries",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-28-1000-countries.jpg",
+   "at": "2026-12-28T18:04:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-29-1415-brain",
+   "type": "thumb",
+   "of": "2026-12-29-1415-brain",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-29-1415-brain.jpg",
+   "at": "2026-12-28T18:05:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-29-1800-electricians",
+   "type": "thumb",
+   "of": "2026-12-29-1800-electricians",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-29-1800-electricians.jpg",
+   "at": "2026-12-28T18:06:00+08:00"
+  },
+  {
+   "id": "cover-2026-12-29-2030-malls",
+   "type": "thumb",
+   "of": "2026-12-29-2030-malls",
+   "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-2026-12-29-2030-malls.jpg",
+   "at": "2026-12-28T18:07:00+08:00"
   }
  ]
 }
