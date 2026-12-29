@@ -143,3 +143,13 @@ CONTENT MONETISATION FORM (Ling, 28 Dec 21:43): he waits and applies only when t
 | 29 Dec 21:30 | PFAS taken apart by a palladium membrane (Ling's approved list) | [invention] | hope | Who makes it should pay to clean it | ScienceDaily 7 + 20 Dec, ZME Science 20 Oct (PNAS), Taiwan water.moenv.gov.tw, Smart Water Magazine (EPA) | 416528 |
 | 30 Dec 08:30 | 560,000 new apps in half a year, downloads +2% (survey pick) | [AI] | wistful | Being able to make it is only the entry ticket | TechSpot + Business Model Analyst (Sensor Tower / NYT 20 Jul), Demirer et al. paper, Unusual Whales on the FT chart 17 Dec | 577585 |
 Open: UN Security Council on Cuba 29 Dec; new US Congress 3 Jan (war powers); bitcoin developers' draft by end of January. Next text from the approved list: mirror life. From 30 Dec only 3 texts a day (08:30, 12:30, 21:30).
+
+RESULTS READ 29 Dec 08:10 (Ling asked: really Taiwan?):
+| Reel | Style | Views | Viewers | Avg | Follows |
+|---|---|---|---|---|---|
+| El Nino 28 Dec 18:00 | cinematic | 8,494 | 7,895 | 27 s | 19 |
+| Robots 28 Dec 20:30 | paper | 1 | 1 | 28 s | 0 |
+| Artificial sun 28 Dec 14:15 | paper | 5 | 4 | 2 s | 0 |
+| Countries 28 Dec 10:00 | paper | 2 | 2 | 3 s | 0 |
+El Nino: Taiwan 89.8%, HK 3%, MY 2.4%, US 1.5%, SG 1.1%; age 45-54 26.3%, 55-64 27.6%, 65+ 24%, 35-44 13.9%; more men; 99% from the Reels feed; 65 reactions, 3 comments, 2 shares; 32% watched. Followers 22. Country is shown per Reel: Post insights > Who viewed your content > Top countries; the Audience page (followers) still says not enough data.
+TAIWAN AFFILIATE research 29 Dec: plan = after 500 followers, iChannels 通路王 first (non-Taiwan members can be paid by bank transfer from NT$2,000; carries 博客來 books), Affiliates.One second (from US$100, bank or PayPal); Shopee Taiwan base rate only 1% and asks for ID + bank account, overseas applicants not confirmed. Ling applies himself (ID, tax, terms). Fits viewers aged 45+: books on money/history/AI, water storage and power for storms, home.
