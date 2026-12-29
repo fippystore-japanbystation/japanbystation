@@ -3869,3 +3869,4 @@ Fix the weakest of the three, one change per page per run, and log before / afte
 - Try the report's first change: a booking card on the FIRST SCREEN of the pages DMs land on (what you get, 3 short facts we checked, one button that names the product). Main chat shows Ling one example first, then does the 10 most-DM'd pages.
 - 0% products (food & dining, events, shopping vouchers, eSIM top-up, flights, Kaiyukan ticket, USJ Express Pass...) get NO booking card or box. Not replaced by a loosely related product.
 - Focus on KLOOK. CJ (Agoda) and Expedia brought nothing so far: no new work on them; existing links stay until Ling decides.
+- BOOKING CARD (Ling 29 Dec 23:55): look approved. NO "Paid link / affiliate / commission" line inside or next to the card (the site's existing disclosure stays where it already is). DM hotel links stay on Expedia, no change. The card goes on the Discover place page / pop-up a DM opens, not on the links page.
