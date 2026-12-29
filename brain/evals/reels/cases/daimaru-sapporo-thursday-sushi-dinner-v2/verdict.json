@@ -1,0 +1,20 @@
+{
+ "slug": "daimaru-sapporo-thursday-sushi-dinner-v2",
+ "spec": "reel/specs/daimaru-sapporo-thursday-sushi-dinner-v2.json",
+ "video": "reel/out/daimaru-sapporo-thursday-sushi-dinner-v2.mp4",
+ "why_in_set": "v3 run 29 Dec ~21:00 MYT: recut of the top-share Daimaru Thursday sushi Reel, new hook (2 sale days), new first clip (tuna loin sliced), Friday deli point instead of the only-here gift; payoff1s; facts re-read on daimaru.co.jp 29 Dec (no sale 31 Dec, closed 1-2 Jan)",
+ "judge": {
+  "J1 visuals match each sentence (tuna being sliced, Daimaru Sapporo outside, tuna show, fatty tuna, fish/sushi packs, food hall, zangi)": {
+   "pass": true,
+   "why": "Daimaru exterior and food-hall photos are the real store; tuna clip, tuna-show photo and packs are generic Japan food shots, unlabelled; zangi photo is the dish"
+  },
+  "J2 facts from our guide + daimaru.co.jp read 29 Dec 2026": {
+   "pass": true,
+   "why": "13:00 tuna show, same price after, 2 packs ¥1,000, Friday deli 10-20% off, zangi ¥180, 3 min from West gate; New Year closures in voice + caption"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "tuna clip shows only hands and gloves; food-hall photo has shoppers at mid distance; the show photo has staff on stage"
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "slug": "tokyo-station-character-street-outside-the-gates",
+ "format": "shopping",
+ "viral": false,
+ "angle": "souvenirs (character goods at Tokyo Station, before a train; no brand names)",
+ "test": "payoff1s",
+ "keyword": "SHOPPING",
+ "guide": "tokyo-station-character-street",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping",
+ "opening_type": "b-place",
+ "hook_type": "one station, one floor: what's there and how long to give it",
+ "opening_clip": "pexels:20162399 Tokyo Station tracks with Shinkansen and local trains moving, glass towers behind (moving at 0.0 s)",
+ "grader_note": "shopping Reel: ending is 'Comment DM for our free Japan shopping guide.' (keyword SHOPPING) by Ling's 21 Dec rule; no brand or product names said or written (photos show shop signs as they are).",
+ "source": "guide tokyo-station-character-street (Tokyo Station Ichibangai official site, 6 Dec 2026); New Year hours from the official PDF hour1.pdf (updated 25 Dec 2026), read 29 Dec 2026. First Character Street Reel; tokyo-station-gifts-which-place covered food gifts (GranSta / Daimaru), not this floor.",
+ "emph": [
+  "33",
+  "10",
+  "8",
+  "6",
+  "45",
+  "100"
+ ],
+ "pronounce": [
+  "Yaesu"
+ ],
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "Tokyo Station:",
+   "33 character shops outside the gates"
+  ],
+  "short": "Tokyo Station|33 character shops"
+ },
+ "cover": {
+  "title": "Tokyo Station:|[33 character shops] outside the gates",
+  "category": "TOKYO SHOPPING",
+  "color": "coral",
+  "clip": "cs_street.jpg",
+  "t": 0
+ },
+ "promise": "tokyoeki-1bangai.co.jp read 29 Dec 2026: Character Street on B1 (three shops on 1F) of Tokyo Station Ichibangai, outside the ticket gates by the Yaesu Underground Central gate; 33 shops on our guide (official list 6 Dec; the live category list shows ~35 incl. pop-ups); usual hours 10:00-20:30; New Year PDF: 31 Dec 10:00-20:00, 1 Jan 10:00/11:00-18:00, 2 Jan 10:00-20:00, 3 Jan 10:00-20:30; anime, game and TV-channel shops; Gashapon shop cash only (guide); Tokyo Ramen Street on the same B1 floor; guide suggests ~45 min before a Shinkansen, shop before the gate.",
+ "clip_sources": {
+  "cs_yard": "pexels video 20162399",
+  "cs_dome": "pexels video 31120147",
+  "cs_plaza": "pexels video 10690428",
+  "cs_metro": "pexels video 34777715",
+  "cs_gate": "Wikimedia Commons 'JRE-Tokyo-STA Yaesu-underground-central-Gate.jpg', MaedaAkihiko, CC BY-SA 4.0",
+  "cs_gate2": "Wikimedia Commons 'JR Tokyo Station Yaesu Underground Central Gates.jpg', Mister0124, CC BY-SA 4.0",
+  "cs_street": "Wikimedia Commons 'Tokyo station \"Ichibangai - Character Street\".jpg', Dr.yellow, CC BY-SA 4.0",
+  "cs_empty": "Wikimedia Commons 'Coronavirus special holiday Tokyo Character Street.jpg', 電車(新幹線)でゴー！, CC BY-SA 4.0",
+  "cs_gacha": "Wikimedia Commons 'Yellow Gashapon Machines.jpg', Ominae, CC BY-SA 4.0",
+  "cs_cs2010": "Wikimedia Commons 'Tokyo Character Street (5282387073).jpg', DozoDomo, CC BY-SA 2.0"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "cs_yard.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo Station's character shops: no train ticket needed.",
+     "Tokyo Station's character shops: no train ticket needed."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "cs_gate.jpg",
+     0.0
+    ],
+    [
+     "cs_street.jpg",
+     0.0
+    ],
+    [
+     "cs_cs2010.jpg",
+     0.0
+    ],
+    [
+     "cs_empty.jpg",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: it's outside the gates.",
+     "1: it's outside the gates"
+    ],
+    [
+     "Take the Yaesu Underground Central gate, and it starts right there.",
+     "Yaesu Underground Central gate: right there."
+    ],
+    [
+     "Thirty-three shops for anime, games and the TV channels' own goods.",
+     "33 shops: anime, games, TV channels."
+    ],
+    [
+     "Open ten to eight thirty, and over New Year too, until six on January first.",
+     "10:00–20:30 · 1 Jan to 18:00."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "Outside the gates",
+    "small": "Yaesu side · B1 · 33 shops"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "cs_dome.mp4",
+     0.0
+    ],
+    [
+     "cs_gate2.jpg",
+     0.0
+    ],
+    [
+     "cs_gacha.jpg",
+     0.0
+    ],
+    [
+     "cs_metro.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: before a bullet train, give it forty-five minutes.",
+     "2: before a bullet train, give it 45 min"
+    ],
+    [
+     "Shop first, then go through the gate. Your train is close on this side.",
+     "Shop first, then the gate."
+    ],
+    [
+     "The capsule-toy shop takes cash only, so keep some hundred-yen coins.",
+     "Capsule toys: cash only, bring ¥100 coins."
+    ],
+    [
+     "Send this to whoever's buying the souvenirs.",
+     "Send this to whoever's buying the souvenirs."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "Before your train",
+    "small": "45 min · shop, then the gate"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "cs_plaza.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo Station: 33 character shops outside the gates 🧸🚄\nTokyo shopping\n\n1️⃣ It's outside the ticket gates\nTokyo Character Street is one floor down in Tokyo Station Ichibangai, right by the Yaesu Underground Central gate, so you don't need a train ticket to go in. About 33 shops for anime, games and the TV channels' own goods, a few of them upstairs on 1F. Usually open 10:00–20:30. Over New Year: 31 Dec 10:00–20:00, 1 Jan until 18:00, 2 Jan 10:00–20:00.\n\n2️⃣ Before a bullet train, give it 45 minutes\nShop first, then go through the gate: on the Yaesu side the platforms are a short walk. The capsule-toy shop takes cash only, so keep some ¥100 coins. Tokyo Ramen Street is on the same floor if you want lunch before the train.\n\n📤 Send this to whoever's buying the souvenirs.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video clips: Pexels. 📷 Photos: MaedaAkihiko, Mister0124, Dr.yellow, 電車(新幹線)でゴー！, Ominae and DozoDomo (CC BY-SA 4.0 / 2.0), via Wikimedia Commons.\n\n#TokyoStation #Tokyo #TokyoShopping #JapanTravel #Japan"
+}

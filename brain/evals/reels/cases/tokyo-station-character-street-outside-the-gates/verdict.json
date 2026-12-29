@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-station-character-street-outside-the-gates",
+ "spec": "reel/specs/tokyo-station-character-street-outside-the-gates.json",
+ "video": "reel/out/tokyo-station-character-street-outside-the-gates.mp4",
+ "why_in_set": "v3 run 29 Dec ~21:00 MYT: shopping Reel (angle souvenirs, SHOPPING ending), payoff1s, Tokyo Station Character Street outside the gates, New Year hours from the official PDF (25 Dec update); no brand names said or written",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo Station tracks, Yaesu Underground Central gate, Character Street entrance and shops, gates, capsule toys)": {
+   "pass": true,
+   "why": "gate and Character Street photos are the real places; the Marunouchi dome / subway clips sit under general lines, unlabelled; capsule-toy photo is generic"
+  },
+  "J2 facts from our guide + tokyoeki-1bangai.co.jp read 29 Dec 2026": {
+   "pass": true,
+   "why": "outside the gates by the Yaesu Underground Central gate, 33 shops, 10:00-20:30, 1 Jan to 18:00, capsule-toy shop cash only, 45 min before a Shinkansen"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "shoppers mid-distance or from behind; plaza clip wide"
+  }
+ }
+}
