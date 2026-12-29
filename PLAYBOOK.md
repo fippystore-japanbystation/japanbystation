@@ -3837,3 +3837,8 @@ Ling: "不要说这种错误，不要这样做。我们做的是其他的，就�
   2. Hokkaido: "Sapporo in January: 3 things that are different from December", "Otaru or Noboribetsu for your one free day", "Sapporo Snow Festival 2027: which nights to book first", "Hokkaido in February: how many days", "Flying into New Chitose after dark: your first evening", "Sapporo food: packed vs worth it".
   3. Tokyo general: "Going to Tokyo in 2027? 3 things changed" (only real changes we can source), "How many days in Tokyo: 3, 5 or 7" (new cut), "Tokyo food halls / night views / day trips: packed vs worth it", "Leaving from Haneda or Narita? Do this before security".
 - A general request (a city, "information please") gets ONE starter guide in the DM, as before.
+
+## DISCOVER: NEW PLACES AGAIN (Ling 29 Dec 23:03: "discover还是开始做，就算GA卡着也无所谓，毕竟我不靠它带来visitor。做好很多了我们才去修复。其他地方还是可以继续做")
+- This replaces the 13:57 limit for Discover: new Discover places are made again, the Google drop is dealt with later. Only new GUIDE ARTICLES stay at 2 a day until 15 Jan.
+- DISCOVER CONTENT RUN, every run: about 6 new places for the current new city + 3 old places from the audit's NEEDS CONTENT list (thin text, repeated details, missing photo). The 4-a-day audit keeps fixing small things.
+- CITY ORDER (live 29 Dec: Tokyo 256, Osaka 250, Hokkaido 181, Kyoto 111, Fukuoka 22, Okinawa 22, Nagoya 16): Nagoya to 20 -> Hiroshima + Miyajima (new region, hidden until 12, to 20) -> Kobe -> Nara -> Kanazawa -> then Fukuoka, Okinawa, Nagoya, Hiroshima to 30. Activities and things to do first. Facts only from our guides or official pages read that day.
