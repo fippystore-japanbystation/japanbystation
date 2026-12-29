@@ -173,12 +173,22 @@ def strip(kind,i,c):
 # 3 facts we checked ourselves, one button that names the product. Klook only, never a 0% product, no price, no rating or photo taken from Klook,
 # no "paid link" line in the card. Keyed by place id; the usual box at the end stays. Clicks are counted apart (data-w="top").
 TOPCARD={
+ # 30 Dec (Ling OK 00:10): 9 more, every line taken from our own booking line for that place. Tours and activities only (no 0% product, no passes).
+ 'blue-pond':{'h':'Day tour from Sapporo','pts':['From Sapporo and back, with no buses to work out in the snow','The Blue Pond when it is lit up','Ningle Terrace and the Shikisai-no-Oka snow fields on the same day'],'btn':'See the Blue Pond tour on Klook'},
+ 'ningle-terrace':{'h':'Later-start tour from Sapporo','pts':['No driving on snow','Ningle Terrace after dark','Shikisai-no-Oka and the Blue Pond lit up on the way'],'btn':'See the Furano tour on Klook'},
+ 'todaiji-kasuga':{'h':'Nara day tour from Osaka or Kyoto','pts':['Leaves from Osaka or Kyoto','A guide who knows where the deer gather','Todai-ji and Kasuga Taisha in one morning'],'btn':'See Nara day tours on Klook'},
+ 'tsukiji':{'h':'Tsukiji food walk with a guide','pts':['A guide picks the stalls for you','They explain what you are tasting','Check that the walk runs on a market day'],'btn':'See Tsukiji food walks on Klook'},
+ 'churaumi-aquarium':{'h':'Day bus tour from Naha','pts':['From Naha, without the long bus ride on your own','Stops at Churaumi Aquarium','Check the stop list and how long you get at the aquarium'],'btn':'See the day bus tour on Klook'},
+ 'yufuin':{'h':'Day tour from Fukuoka','pts':['From Fukuoka, with no trains and buses to plan','Yufuin is one of the stops','Check the stop list and how long you get in Yufuin'],'btn':'See Yufuin day tours on Klook'},
+ 'zamami-whale-watching':{'h':'Whale watching cruise from Naha','pts':['Leaves from Naha','Fits into half a day','Read the season dates and what the listing says about days with no whales or rough sea'],'btn':'See whale cruises on Klook'},
+ 'byodoin':{'h':'Matcha class in Uji','pts':['Grind or whisk your own matcha','With a host','Booked ahead for a set time'],'btn':'See matcha classes on Klook'},
+ 'moiwa':{'h':'Round-trip ropeway ticket','pts':['Covers the ropeway and the mini cable car, up and down','You swap the voucher at the counter'],'btn':'See the ropeway ticket on Klook'},
  'asahiyama-zoo':{'h':'Day tour from Sapporo','pts':['From Sapporo and back in one day, about 10 hours','The zoo first, then the Blue Pond or Ningle Terrace, depending on the route you pick','The guide speaks English and Chinese'],'btn':'See the zoo tour on Klook'},
 }
 def topcard(i,p):
     t=TOPCARD.get(i)
     if not t or not p.get('b') or '/go/klook/' not in p['b'][1]: return ''
-    return f'<div class="box top"><p class="ey">Easiest way to do this</p><h3>{esc(t["h"])}</h3><ul>'+''.join(f'<li>{esc(x)}</li>' for x in t['pts'])+f'</ul><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="top">{esc(t["btn"])}</a></div>'
+    return f'<div class="box tbk"><p class="ey">Easiest way to do this</p><h3>{esc(t["h"])}</h3><ul>'+''.join(f'<li>{esc(x)}</li>' for x in t['pts'])+f'</ul><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="top">{esc(t["btn"])}</a></div>'
 def block(i,c,q,sheet,mid=True):
     p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];tx=tx if i in XKEEP else [y_ for y_ in map(nox,tx) if y_.strip()];ph=list(q.get('ph') or s.get('ph') or [])
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
