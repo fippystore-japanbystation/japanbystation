@@ -170,3 +170,5 @@ ZERO-VIEW PROBLEM IS BACK: 3 of 4 Reels of 28 Dec got 1-5 views (27 Dec: 2 of 4;
 | 20:30 | o: US and China to the Moon | [invention] | looking forward | phys.org / NST 24-25 Dec, Science 23 Aug, space.com, Artemis pages: Artemis II Apr 2026, III 2027 docking, IV 2028; China before 2030, Chang'e-7 stopped 23 Aug -> 2027; bases ~2030 / 2035 |
 
 COMMENT REPLIES (Ling, 29 Dec 13:55): the El Nino comment 'why the Pacific, not the Atlantic?' needs NO reply. Do not ask again. Still no replies to comments unless he says yes.
+
+SEEN 29 Dec 15:36 (Reels tab): planet (cinematic, today 10:00) 603 views after 5.5 h; brain games (today 14:15) 0 after 80 minutes; El Nino 11K; OpenAI 854. Lengths of the 30 Dec Reels: x 89 s, y 89 s, z 100 s, o 95 s. Voice lines o07 and y08 redone (stutter / unclear word).
