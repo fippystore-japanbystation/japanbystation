@@ -118,6 +118,8 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 
 - 29 Dec 10:40 MYT: pexels 31387726 (conveyor-sushi-japan-3-mistakes-tourists-make, b, kaiten belt + menu board, dd-b) · 37564964 (sapporo-day-trips-2-plans-to-skip-in-winter, a, JR Hokkaido train in snow, vs-skip; last opener 22 Dec) · commons Depachika.jpg → pexels 36017334 inside (food-hall-japan-3-mistakes-tourists-make, b, dd-b shopping depachika)
 
+- 29 Dec 16:00–16:45 MYT: pexels 41365481 (japan-rail-pass-3-mistakes-tourists-make, b, N700 nose at Kyoto Station, dd-b) · 29715106 (niseko-ski-rental-what-it-costs-per-day, a, chairlift POV with skis, direct price-now) · Commons Japan Kawagoe (Balabd) -> pexels 38702452 (kawagoe-from-tokyo-which-station, a, bell tower street -> Seibu train, direct a-or-b)
+
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
 - ctaplan Reels (5): Hokkaido days 3,275 views / 14.5 s / 7 DMs · Jan or Feb 2,808 / 14.2 s / 41 saves / 2 DMs · Tokyo days 1,835 / 9.7 s / 21 saves / 2 DMs · Kyoto 2 or 3 days 770 / 6.7 s / 2 DMs · Osaka 2 or 4 days 634 / 6.2 s / 1 DM.
 - Same-age normal-CTA Reels (median per day): 19 Dec 1,987 views / 11.3 s / 0.97 comments per 1k; 20 Dec 1,889 / 8.5 s / 0.64; 21 Dec 1,147 / 7.2 s / 0.65.

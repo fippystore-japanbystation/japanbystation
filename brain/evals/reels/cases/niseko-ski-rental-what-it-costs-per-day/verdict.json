@@ -1,0 +1,20 @@
+{
+ "slug": "niseko-ski-rental-what-it-costs-per-day",
+ "spec": "reel/specs/niseko-ski-rental-what-it-costs-per-day.json",
+ "video": "reel/out/niseko-ski-rental-what-it-costs-per-day.mp4",
+ "why_in_set": "v3 run 29 Dec ~16:10 MYT: direct price-now, self-review MAKE NEXT 3: Niseko Sports skis+boots ¥8,500/day, ¥33,000/5 days, clothing ¥4,000, helmet ¥2,500; book online 4+ days ahead, pick up from 3 pm the day before, free storage + wax",
+ "judge": {
+  "J1 visuals match each sentence (ski slopes, Grand Hirafu buildings)": {
+   "pass": true,
+   "why": "prices never over the .Base photo; Pexels ski clips are not labelled as a resort; a posing person clip (36017471) was removed"
+  },
+  "J2 facts from the Niseko Sports page read 29 Dec": {
+   "pass": true,
+   "why": "numbers as on the page, written to facts.md"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street and slope shots are wide; faces small"
+  }
+ }
+}

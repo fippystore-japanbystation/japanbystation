@@ -1,0 +1,20 @@
+{
+ "slug": "japan-rail-pass-3-mistakes-tourists-make",
+ "spec": "reel/specs/japan-rail-pass-3-mistakes-tourists-make.json",
+ "video": "reel/out/japan-rail-pass-3-mistakes-tourists-make.mp4",
+ "why_in_set": "v3 run 29 Dec ~16:00 MYT: dd-b footage-only (WRONG WAY / RIGHT WAY tags), self-review MAKE NEXT 1: agency ¥53,000 vs official ¥50,000, 7 days in a row, Nozomi ¥4,960 extra / Hikari included",
+ "judge": {
+  "J1 visuals match each sentence (pass booklet, tickets, Shinkansen, platforms)": {
+   "pass": true,
+   "why": "pass photos under the buying point; Nozomi photo under the Nozomi line; generic Shinkansen clips unlabelled"
+  },
+  "J2 facts from the official price page (read 29 Dec) and our guide (16 Dec)": {
+   "pass": true,
+   "why": "prices as on japanrailpass.net; Nozomi/Hikari as in the guide; caption says prices can change"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street and slope shots are wide; faces small"
+  }
+ }
+}

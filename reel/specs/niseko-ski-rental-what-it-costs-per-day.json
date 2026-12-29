@@ -1,0 +1,184 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "niseko-ski-rental-what-it-costs-per-day",
+ "format": "list",
+ "test": "direct",
+ "direct": "price-now",
+ "angle": "Niseko gear rental: price per day + how to book/pick up (not the bus-gap or '3 things' angles of earlier Niseko Reels)",
+ "keyword": "NISEKO",
+ "guide": "niseko-first-ski-trip-from-new-chitose",
+ "ending_kind": "city",
+ "music": "m_petals.mp3",
+ "series": "Hokkaido this winter",
+ "opening": "split",
+ "source": "self-review 29 Dec 13:15 MAKE NEXT (3): Niseko first ski trip, rent your gear there or bring it (the first DM booking of the month was a Niseko ski + wear rental on Klook, 29 Dec).",
+ "opening_type": "a-scene",
+ "hook_type": "direct price-now: the rental price per day in the first spoken line, skis on screen from frame 1",
+ "opening_clip": "pexels:29715106 chairlift POV over a birch forest in deep snow, skis dangling in frame (vertical, moving; not an opener before)",
+ "emph": [
+  "8,500",
+  "33,000",
+  "4,000",
+  "2,500",
+  "4",
+  "3"
+ ],
+ "pronounce": [
+  "Niseko"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Renting skis in Niseko?",
+   "What it costs per day"
+  ],
+  "short": "Niseko ski rental|per day"
+ },
+ "cover": {
+  "title": "Renting skis in Niseko?|[What it costs per day]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nk_base.jpg",
+  "t": 0
+ },
+ "promise": "Read 29 Dec 2026 on hanazononiseko.com (Niseko Sports rental page, 2026-27, open 28 Nov 2026 to 11 Apr 2027): Adult Sports Economy skis/snowboard & boots ¥8,500 for 1 day, ¥33,000 for 5 days (skis/board only ¥6,500 a day); Premium & boots ¥10,500 a day; adult jacket or pants ¥4,000 a day each; helmet ¥2,500 a day; online bookings up to 4 days before the start date, after that visit a store; perks: early pick-up from 3 pm the day before, free overnight storage, free hot wax. Guide niseko-first-ski-trip-from-new-chitose (checked 11 Dec) gives more than the Reel: the reserved airport bus (¥6,000, book by noon the day before, skis in a case, no boots on the bus), the All Mountain pass prices and consecutive-day rule, night skiing on the day ticket, dinner bookings in peak weeks.",
+ "grader_note": "Footage: Pexels ski clips with no location given (Japanese-looking powder slopes, birch forest); on-screen text never names a resort over them. Commons photos of Grand Hirafu (.Base, lift ticket centre, Welcome Center, Mountain Center) are real Niseko; prices on screen are labelled Niseko Sports and never shown over the .Base photo.",
+ "clip_sources": {
+  "nk_29715106": "pexels video 29715106",
+  "nk_35765142": "pexels video 35765142",
+  "nk_35803566": "pexels video 35803566",
+  "nk_35803565": "pexels video 35803565",
+  "nk_35803561": "pexels video 35803561",
+  "nk_29822946": "pexels video 29822946",
+  "nk_base": "Wikimedia Commons NISEKO HIRAFU Area BASE.jpg (MIKI Yoshihito, CC BY 2.0)",
+  "nk_ticket": "Wikimedia Commons Niseko-grand-hirafu-lift-ticket-center.jpg (Oga, public domain)",
+  "nk_welcome": "Wikimedia Commons Grand HIRAFU Welcome Center.jpg (Excellent moniteur de ski, CC BY-SA 4.0)",
+  "nk_mtc": "Wikimedia Commons Grand HIRAFU Mountain Center and Annex.jpg (Excellent moniteur de ski, CC BY-SA 4.0)",
+  "nk_35803567": "pexels video 35803567"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nk_29715106.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Niseko ski rental: eighty-five hundred yen a day.",
+     "Niseko ski rental: ¥8,500 a day."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_35803566.mp4",
+     0.0
+    ],
+    [
+     "nk_35765142.mp4",
+     0.0
+    ],
+    [
+     "nk_ticket.jpg",
+     0
+    ],
+    [
+     "nk_29822946.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: what it costs.",
+     "1: what it costs"
+    ],
+    [
+     "At Niseko Sports, a basic set with boots is eighty-five hundred for one day, thirty-three thousand for five.",
+     "Niseko Sports: ¥8,500 a day, ¥33,000 for 5 days"
+    ],
+    [
+     "A jacket or pants adds four thousand a day each. A helmet, twenty-five hundred.",
+     "Jacket or pants +¥4,000/day. Helmet +¥2,500."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "nk_mtc.jpg",
+     0
+    ],
+    [
+     "nk_base.jpg",
+     0
+    ],
+    [
+     "nk_35803565.mp4",
+     0.0
+    ],
+    [
+     "nk_welcome.jpg",
+     0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: book it online, at least four days before.",
+     "2: book online, 4+ days before"
+    ],
+    [
+     "Then pick it up from three p m the day before you ski.",
+     "Pick up from 3 pm the day before."
+    ],
+    [
+     "They store it overnight and wax it for free, so day one starts on the lift.",
+     "Free overnight storage + wax."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "nk_35803567.mp4",
+     0.0
+    ],
+    [
+     "nk_35803561.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Niseko guide.",
+     "Comment DM for our full Niseko guide."
+    ],
+    [
+     "Follow for more Hokkaido tips.",
+     "Follow for more Hokkaido tips."
+    ]
+   ]
+  }
+ ],
+ "caption": "Renting skis in Niseko? What it costs per day ⛷️❄️\nHokkaido this winter\n\n1️⃣ What it costs\nAt Niseko Sports (2026-27 prices), a basic adult set of skis or snowboard + boots is ¥8,500 for 1 day and ¥33,000 for 5 days (premium set ¥10,500 a day). A jacket or pants adds ¥4,000 a day each, a helmet ¥2,500.\n\n2️⃣ Book it the right way\nBook online at least 4 days before you start; after that you have to walk into a store. Pick your gear up from 3 pm the day before you ski. Overnight storage and a hot wax are free, so your first morning starts on the lift, not in a queue.\n\nBringing your own skis? The airport bus to Niseko only takes skis and boards in a proper case, and no ski boots on your feet.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Niseko guide.\n\n🎥 Video clips: Pexels. Photos: Wikimedia Commons (MIKI Yoshihito CC BY 2.0, Oga PD, Excellent moniteur de ski CC BY-SA 4.0).\n\n#Niseko #Hokkaido #JapanSki #JapanTravel #HokkaidoWinter"
+}
