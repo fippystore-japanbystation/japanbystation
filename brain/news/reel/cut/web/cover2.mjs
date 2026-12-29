@@ -7,7 +7,7 @@ const B=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--
 for(const j of J){const p=await B.newPage();p.on('pageerror',e=>console.log(j.r,'ERR',e.message));
 await p.goto(`http://localhost:${srv.address().port}/index.html?r=${j.r}`);await p.evaluate(()=>boot());
 const d=await p.evaluate(async j=>{for(const n of['TT','caption','H1','strip'])if(typeof window[n]=='function')window[n]=()=>{};
-await frame(j.t,Math.round(j.t*30));const c=document.createElement('canvas');c.width=1080;c.height=1920;const g=c.getContext('2d');const z=j.z??1.12;g.filter='brightness(1.12) saturate(1.12)';g.drawImage(cv,(1080-1080*z)/2+(j.ox??0),j.oy??0,1080*z,1920*z);g.filter='none';
+window.NOBUG=1;await frame(j.t,Math.round(j.t*30));const c=document.createElement('canvas');c.width=1080;c.height=1920;const g=c.getContext('2d');const z=j.z??1.12;g.filter='brightness(1.12) saturate(1.12)';g.drawImage(cv,(1080-1080*z)/2+(j.ox??0),j.oy??0,1080*z,1920*z);g.filter='none';
 
 const F=s=>`900 ${s}px "Noto Serif CJK TC"`,FS=s=>`900 ${s}px "Noto Sans CJK TC"`;await document.fonts.load(F(80),j.a+j.b);
 const lin=(x0,y0,x1,y1,...q)=>{const G=g.createLinearGradient(x0,y0,x1,y1);q.forEach(([p,c])=>G.addColorStop(p,c));return G},rad=(x,y,r0,r1,...q)=>{const G=g.createRadialGradient(x,y,r0,x,y,r1);q.forEach(([p,c])=>G.addColorStop(p,c));return G};

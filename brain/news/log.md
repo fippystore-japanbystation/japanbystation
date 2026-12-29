@@ -47,10 +47,10 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 29 Dec 14:15 | cinematic 2D animation | Neuralink, games by thought (moved) | | | | | | |
 | 29 Dec 18:00 | cinematic 2D animation | AI is short of electricians (surprise; survey pick) | | | | | | |
 | 29 Dec 20:30 | cinematic 2D animation | malls become places to eat (warm) | | | | | | |
-| 30 Dec 10:00 | paper cut-out | | | | | | | |
+| 30 Dec 10:00 | cinematic 2D animation | | | | | | | |
 | 30 Dec 14:15 | cinematic 2D animation | | | | | | | |
-| 30 Dec 18:00 | paper cut-out | | | | | | | |
-| 30 Dec 20:30 | paper cut-out | | | | | | | |
+| 30 Dec 18:00 | cinematic 2D animation | | | | | | | |
+| 30 Dec 20:30 | cinematic 2D animation | | | | | | | |
 Rule change Ling 26 Dec 17:19: 4 Reels a day, all textured paper cut-out for 4 days, no more full 3D.
 Reels 27 Dec (changed 26 Dec 18:35 after Ling's answers): 10:00 US tracker law for AI chips, Trump says he will sign (cause-and-effect; Al Jazeera, Yahoo News, Reuters); 14:15 AI experts quit (TechCrunch, no robots); 18:00 US shares fell almost 12% and came back (quick report; AP, Quartz, TheStreet, US Bank, Barrington); 20:30 OpenAI/SoftBank data centre funding paused (cinematic). Ford rehire and Musk wealth NOT chosen by Ling; Ford moved to 20 Jan 2027 14:00.
 
@@ -160,3 +160,11 @@ Status 29 Dec 08:25: ALL FIVE CONFIRMED scheduled in the n8n state (07:55-08:15,
 
 REPORT 29 Dec 09:20. Texts of 28 Dec (views/viewers): 08:30 Taiwan drones 19/3, 12:30 chip bill and Taiwan 13/3, 16:00 Cuba tankers 19/4, 19:30 AI hack 13/2, 21:30 cell 7/5. Followers 24 (4 the day before), 21 from the El Nino Reel. All views 98.7% from the Reels feed.
 ZERO-VIEW PROBLEM IS BACK: 3 of 4 Reels of 28 Dec got 1-5 views (27 Dec: 2 of 4; 26 Dec: 0 of 2). Two possible reasons, not proven: (a) paper style, (b) a new Page gets only 1-2 Reels a day pushed, the rest wait. TEST = 29 Dec: all four are cinematic. If again only 1-2 are pushed, the reason is the NUMBER of Reels: then propose 2 a day to Ling.
+
+30 Dec Reels (made 29 Dec 13:42 job; ALL FOUR cinematic, titles at y >= 300, own cinematic cover each):
+| MYT | Topic | Theme | Emotion | Sources |
+|---|---|---|---|---|
+| 10:00 | x: three new AI models a day (survey pick) | [AI] | tired | SemiAnalysis 28 Dec (Threads/X), thequotetweet, theinference.org, hyperight, KuCoin: 228/118/61 models, 88 companies, big four 31, median 12bn -> 2bn parameters, 235bn -> 9bn for 80 points; Anthropic compute US$4.38bn -> 18.81bn (first nine months) |
+| 14:15 | y: one-person companies | [AI] | admiration | Stripe blog on solo founders (only Atlas users: 63%, -23% / +19%, 34x -> 61x, 10 vs 3 countries, B2B 4x+, 30% vs 8%, teams +53%); Gigazine, cw.com.tw 5143700 (US$1m more than doubled, US$10m about tripled 2023-25) |
+| 18:00 | z: food after El Nino (follow-up of the hit) | [industry] | heavy heart | FAO 4 Dec (reliefweb), PNA/Anadolu 24 Dec, Manila Times 25 Dec, invezz 17 Dec, commoditylens (World Bank, USDA): Thai rice US$512, India monsoon 87%, 154 -> 147 Mt, 35%, 11% traded, palm oil +9.6%, fishmeal US$3,450, stocks 979.9 Mt, food +7% 2027, +49m people |
+| 20:30 | o: US and China to the Moon | [invention] | looking forward | phys.org / NST 24-25 Dec, Science 23 Aug, space.com, Artemis pages: Artemis II Apr 2026, III 2027 docking, IV 2028; China before 2030, Chang'e-7 stopped 23 Aug -> 2027; bases ~2030 / 2035 |

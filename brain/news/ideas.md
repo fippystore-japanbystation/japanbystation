@@ -3,7 +3,7 @@
 |---|---|---|
 | Artificial sun 5.5 h | Reel | MADE, queued 28 Dec 14:15 |
 | China's 50,000+ humanoid robots | Reel | MADE, queued 28 Dec 20:30 |
-| US-China Moon race | Reel | planned 30 Dec 20:30 |
+| US-China Moon race | Reel | MADE, 30 Dec 20:30 |
 | Drought / record El Nino, how countries prepare | Reel (cinematic) | MADE, queued 28 Dec 18:00 |
 | Planet sending radio signals (Beta Pictoris b) | Reel (cinematic) | MADE, queued 29 Dec 10:00 |
 | Mind-controlled games (Neuralink) | Reel (cinematic) | MADE, queued 29 Dec 14:15 |
@@ -35,4 +35,6 @@ Notes, countries disappearing: do NOT talk about family life or why couples have
 
 IDEA (Ling, 29 Dec: AI one-person companies are fine), Reel or text, not made yet: "One person, one company". Checked start: Stripe (stripe.com/blog/top-solo-founder-traits, May 2026): 63% of C corps formed through Stripe Atlas in Q2 2026 had one founder, a record; but the middle founder's first six-month revenue in 2025 fell 23%, the top 10% rose 19%, gap 61 times (34 times four years ago). cw.com.tw/article/5143700: one-person businesses on Stripe above US$1m doubled 2023-2025, above US$10m nearly tripled. Angle: starting got easy, earning did not.
 
-SURVEY PICKS 29 Dec: 'three new AI models a day' = Reel 30 Dec (verify first); 'a company that fires people for you' (Deel) = text, open; AI break-ins 91 times = reserve.
+SURVEY PICKS 29 Dec: 'three new AI models a day' = MADE, Reel 30 Dec 10:00; 'a company that fires people for you' (Deel) = text, open; AI break-ins 91 times = reserve.
+
+MADE 29 Dec for 30 Dec: AI models a day (10:00), one-person companies (14:15), food after El Nino (18:00), Moon race (20:30).
