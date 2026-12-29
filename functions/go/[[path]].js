@@ -398,7 +398,8 @@ const MAP = {
 "klook/snow-wall-kanazawa": "https://klook.tpx.lu/3moHuP95",
 "klook/snow-wall-tokyo": "https://klook.tpx.lu/4FQKzIkT",
 "klook/fukuoka-strawberry": "https://klook.tpx.lu/CQsm5PrH",
-"klook/osaka-strawberry-nabana": "https://klook.tpx.lu/duyulQG3"
+"klook/osaka-strawberry-nabana": "https://klook.tpx.lu/duyulQG3",
+"klook/niseko-first-ski-trip-from-new-chitose-2": "https://klook.tpx.lu/SiQerLTF"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
