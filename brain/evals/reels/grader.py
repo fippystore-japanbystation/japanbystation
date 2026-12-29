@@ -83,6 +83,10 @@ def grade(slug):
     # Q21 (Ling 28 Dec 08:48: "后续不要再有行李箱的问题"): no suitcase / luggage topic in a new Reel. Applies to every Reel not yet posted.
     if slug not in _old:
         q("Q21 not a suitcase / luggage Reel", not re.search(r"suitcase|luggage|baggage|\bbags\b", " ".join(s["hook"]["lines"]) + " " + _hk, re.I), _hk[:80])
+    # Q22 (Ling 29 Dec 22:53: "不要说这种错误，不要这样做"): the rule / etiquette / "mistakes" format is paused. New Reels only.
+    if slug not in _old:
+        _t22 = " ".join(s["hook"]["lines"])
+        q("Q22 not a rule / mistakes / don't-do-this Reel (paused)", s.get("format") not in ("wrongway", "dd-a", "dd-b") and not re.search(r"mistakes? tourists make|\b(never|don.t)\b.*\b(in|at) (japan|a japanese|an onsen|a shrine|a temple)|^in japan,? (never|don.t)", _t22, re.I), _t22[:80])
 # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
     # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
     wps = 2.6 * sp_

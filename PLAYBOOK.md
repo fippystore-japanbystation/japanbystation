@@ -3822,6 +3822,18 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
   1. Hokkaido / winter-trip PLANNING back to 4-5 of 13 a day, in the shape of the hits: "X changed this year", "do this before <step>", "how many days", "train or bus", "<place> isn't free anymore", first-timer mistakes for a Hokkaido winter trip. Real numbers, 2-3 points, no luggage topics. Put them at the FRONT of the queue.
   2. Single place / "is <one attraction> worth it" / a price as the whole hook: at most 2 a day, never 2 in a row.
   3. vs Reels stay 2 a day (they made the two biggest DM days).
-  4. Rule / "3 mistakes" Reels: still 3 a day until Ling answers (main chat proposed 2). Each one must end on a guide the viewer now needs for THAT setting ("DM for our Tokyo train guide: which pass, which exit"), not a rotated one.
+  4. Rule / "3 mistakes" / "don't do this" Reels: STOPPED, see "NO MORE RULE REELS" below.
   5. Every ending names one concrete thing the guide adds that the Reel did not give.
 - SELF-REVIEW + daily report: from 30 Dec always list per day: Hokkaido Reels made / posted, DMs per 1,000 views by type (hokkaido, vs, rule, other), DMs from Reels under 48 h old vs older. A type that falls under 3 a day without a decision is a FAILURE to report first.
+
+## NO MORE RULE REELS; GUIDES PEOPLE WANT (Ling 29 Dec 22:53)
+Ling: "不要说这种错误，不要这样做。我们做的是其他的，就北海道啊、冬天这些活动都可以试试看，跟着爆款，而且有人 DM 的… 我们要的是比较人家会想要的攻略。"
+- Format wrongway / dd-a / dd-b (etiquette, "3 mistakes tourists make", "don't do this in Japan") is PAUSED: make no new ones (grader Q22). This replaces "3 rule Reels with animation every day" (23 Dec) and the 28-29 Dec lines that order more of them (conveyor-belt sushi, medicine, food hall...). The two already in the queue may post; nothing is pulled.
+- The goal of every Reel: someone planning a trip wants the GUIDE behind it. Daily 13 = Hokkaido winter planning 5 · winter activities / day trips people plan around 2 · vs 2 · Tokyo / Osaka / Kyoto general planning 2 · shopping 2.
+- COPY THE SHAPE OF THE HITS (views / DMs): "Sapporo Beer Museum isn't free anymore" 14,652 / 10 · "Flying home from New Chitose? Do this before security" 13,387 / 17 · "Going to Hokkaido? 3 things changed this year" 9,213 / 11 · "Taking your Suica to Hokkaido? 3 things before you tap" 5,519 / 15 · "How many days in Hokkaido this winter? 3, 5 or 7" 3,538 / 5 · "Packed vs worth it: Osaka edition" 17,926 / 23 · "Tokyo markets: skip these 3, go here instead" 27,091 / 18 · "Going to Fukuoka? Skip these 3, go here" 5,143 / 6.
+  Shapes: (a) something CHANGED this year (price, rule, timetable); (b) do this BEFORE a step everyone takes (flying home, tapping in, landing late); (c) how many days / which month / which base; (d) the famous one vs 3 better ones, by category.
+- NEXT, in this order (facts from our guides + official pages, no invented changes; none about luggage):
+  1. Tokyo / Osaka / Sapporo on 31 Dec to 3 Jan: what is open, what closes, trains all night (a follower asked on 29 Dec for general New Year information, not only food). DM = the New Year guide of that city. Make these first, they expire on 3 Jan.
+  2. Hokkaido: "Sapporo in January: 3 things that are different from December", "Otaru or Noboribetsu for your one free day", "Sapporo Snow Festival 2027: which nights to book first", "Hokkaido in February: how many days", "Flying into New Chitose after dark: your first evening", "Sapporo food: packed vs worth it".
+  3. Tokyo general: "Going to Tokyo in 2027? 3 things changed" (only real changes we can source), "How many days in Tokyo: 3, 5 or 7" (new cut), "Tokyo food halls / night views / day trips: packed vs worth it", "Leaving from Haneda or Narita? Do this before security".
+- A general request (a city, "information please") gets ONE starter guide in the DM, as before.
