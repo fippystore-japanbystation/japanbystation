@@ -172,3 +172,5 @@ ZERO-VIEW PROBLEM IS BACK: 3 of 4 Reels of 28 Dec got 1-5 views (27 Dec: 2 of 4;
 COMMENT REPLIES (Ling, 29 Dec 13:55): the El Nino comment 'why the Pacific, not the Atlantic?' needs NO reply. Do not ask again. Still no replies to comments unless he says yes.
 
 SEEN 29 Dec 15:36 (Reels tab): planet (cinematic, today 10:00) 603 views after 5.5 h; brain games (today 14:15) 0 after 80 minutes; El Nino 11K; OpenAI 854. Lengths of the 30 Dec Reels: x 89 s, y 89 s, z 100 s, o 95 s. Voice lines o07 and y08 redone (stutter / unclear word).
+
+MONETIZE SCREEN (Ling's phone, 30 Dec 07:48): the Page is on the "Content monetization waitlist" (waiting for an invite; whether he sent the form is not known). Last 28 days: average Reel watch time 26.9 s, similar monetizing creators 34.1 s; 14.8K views. Goal: watch time 34 s+ -> stronger first 10 seconds, a new question or turn every 10-15 s. "Affiliate partnerships" is open and Facebook offers to add matched products to Reels: not used for now (affiliate from 500 followers, Ling's decision).
