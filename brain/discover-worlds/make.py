@@ -169,6 +169,16 @@ def strip(kind,i,c):
     if kind=='hotel' and h and h[0] in STAYS: k,v=STAYS[h[0]];return f'<a class="mid" href="/discover/{k}/where-to-stay/" data-w="mid-stay"><span><b>{esc(v["strip"][0])}</b> {esc(v["strip"][1])}</span><i aria-hidden="true">›</i></a>'
     if kind=='hotel' and h: return f'<a class="mid" href="{h[1]}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="mid-hotel"><span><b>Staying in {h[0]}?</b> Compare hotels by area and price for your dates.</span><i aria-hidden="true">›</i></a>'
     return f'<a class="mid" href="/shopping-guide/" data-w="mid-shop"><span><b>Shopping in Japan too?</b> We checked what\'s really cheaper there. The lists are free.</span><i aria-hidden="true">›</i></a>'
+# Ling 29 Dec 23:57 (trial, one place first): a booking card on the first screen, right under the opening two paragraphs. What you get,
+# 3 facts we checked ourselves, one button that names the product. Klook only, never a 0% product, no price, no rating or photo taken from Klook,
+# no "paid link" line in the card. Keyed by place id; the usual box at the end stays. Clicks are counted apart (data-w="top").
+TOPCARD={
+ 'asahiyama-zoo':{'h':'Day tour from Sapporo','pts':['From Sapporo and back in one day, about 10 hours','The zoo first, then the Blue Pond or Ningle Terrace, depending on the route you pick','The guide speaks English and Chinese'],'btn':'See the zoo tour on Klook'},
+}
+def topcard(i,p):
+    t=TOPCARD.get(i)
+    if not t or not p.get('b') or '/go/klook/' not in p['b'][1]: return ''
+    return f'<div class="box top"><p class="ey">Easiest way to do this</p><h3>{esc(t["h"])}</h3><ul>'+''.join(f'<li>{esc(x)}</li>' for x in t['pts'])+f'</ul><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="top">{esc(t["btn"])}</a></div>'
 def block(i,c,q,sheet,mid=True):
     p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];tx=tx if i in XKEEP else [y_ for y_ in map(nox,tx) if y_.strip()];ph=list(q.get('ph') or s.get('ph') or [])
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
@@ -199,7 +209,7 @@ def block(i,c,q,sheet,mid=True):
     if q.get('skip'): A+=f'<div class="sg"><p class="no"><b>Skip</b><span>{esc(q["skip"])}</span></p><p class="ok"><b>Go here</b>{esc(q["go"])}</p></div>'
     nb=None if p.get('b') or D[i].get('ty')=='stay' else near(i,c);endhotel=not p.get('b') and not nb and D[i].get('ty')!='stay' and hotel(i,c)
     long=sum(map(len,tx))>=520 or len(ph)>1;MS=strip('shop' if endhotel or D[i].get('ty') in SHOPPY or not hotel(i,c) else 'hotel',i,c) if long and mid and D[i].get('ty')!='stay' else ''  # a named hotel's page sells that hotel only
-    A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
+    A+=''.join(f'<p>{esc(x)}</p>' for x in tx[:2])+topcard(i,p)+(fig(ph[1],' loading="lazy"') if len(ph)>1 else '')+''.join(f'<p>{esc(x)}</p>' for x in tx[2:])+MS+('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in H)+'</ul>' if H else '')
     Z=((f'<div class="more">{more}</div>' if sheet else f'<details data-i="{i}"><summary><span class="a">Tap for more details</span><span class="b">Hide details</span></summary>{more}</details>') if more else '')+(f'<div class="box"><p>{esc(p["b"][0])}</p><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}">{esc(p["b"][2])}</a></div>' if p.get('b') else '')
     if not p.get('b') and sheet:
         if nb: n_=place(nb,W[c][nb],c);Z+=f'<div class="box"><p><b>Also near here: {esc(n_["n"])}.</b> {esc(n_["b"][0])}</p><a class="btn f" href="{esc(n_["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{nb}" data-w="near">{esc(n_["b"][2])}</a></div>'
