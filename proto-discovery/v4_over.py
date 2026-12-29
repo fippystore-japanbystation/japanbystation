@@ -1,5 +1,7 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "fukuoka-strawberry-picking": "Eat All the Strawberries You Can Pick in a Fukuoka Greenhouse",
+ "tateyama-snow-wall": "Walk Between Giant Walls of Snow in Spring",
  "iga-ninja-museum": "Explore a Trick Ninja House and Throw Shuriken in Iga",
  "shirahama-sakinoyu": "Soak in an Ancient Rock Bath as Pacific Waves Crash at Shirahama",
  "shigaraki": "Meet a Thousand Tanuki and Make Your Own in Pottery Town Shigaraki",

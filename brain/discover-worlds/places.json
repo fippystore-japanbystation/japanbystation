@@ -197,6 +197,7 @@
  "fukuoka-tower":{"good_from": 9.5, "good_to": 21.5, "best": 17.5, "minutes": 45, "name": "Fukuoka Tower"},
  "fukuoka-yatai":{"good_from": 18.5, "good_to": 23.5, "best": 19.5, "minutes": 150, "name": "Street food stalls"},
  "hakata-hankyu-mentaiko":{"good_from": 10, "good_to": 19.5, "best": 16.5, "minutes": 30, "name": "Mentaiko at Hakata Hankyu"},
+ "fukuoka-strawberry-picking":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 60, "name": "Strawberry picking", "area": "Yame & Kurume"},
  "nokonoshima-island-park":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Nokonoshima Island Park", "area": "Nokonoshima"},
  "marine-world":{"good_from": 10, "good_to": 15.5, "best": 11, "minutes": 150, "name": "Marine World", "area": "Uminonakamichi"},
  "dazaifu-tenmangu":{"good_from": 6.5, "good_to": 17.5, "best": 9, "minutes": 120, "name": "Dazaifu Tenmangu", "area": "Dazaifu"},

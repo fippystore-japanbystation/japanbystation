@@ -131,6 +131,18 @@ add("inuyama-castle", "Inuyama Castle", "sight", "Inuyama", FT,
     av=A(closed=[["2026-12-29", "2026-12-31"]], hours="9:00–17:00 (last entry 16:30)", price="Adults ¥1,000 · elementary and junior high ¥200 · preschool free", status="verified", checked="2026-12-26", src=FT, note="Hours, fees and closing days from inuyamajo.jp (opening hours and fees page) read 26 Dec 2026; history, views, castle town and the 30-min train from gltjp.com article 21414 read 26 Dec 2026; the ¥1,630 Meitetsu ticket from our first-trip Nagoya guide, checked 25 Dec 2026."),
     q="犬山城", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG", "Photo: ThorstenS, CC BY-SA 3.0, via Wikimedia Commons"))
 
+
+# 30 Dec 00:16 (Ling: February-April things to do that are not all cherry blossom)
+AR = "https://www.alpen-route.com/en/"
+add("tateyama-snow-wall", "Tateyama snow wall (walk between walls of snow in spring)", "nature", "Murodo (Toyama)", FT,
+    "Walk along a mountain road cut through the snow, with white walls far taller than a bus on both sides, in the middle of spring.",
+    "From the Toyama side you take a cable car and then a bus from Tateyama Station up to Murodo, where the walk starts. From the Nagano side it's an electric bus, a cable car and a ropeway from Ogizawa, past Kurobe Dam. Private cars can't drive the route. In 2026 the return trip to Murodo cost ¥7,380 from Tateyama Station or ¥12,300 from Ogizawa, and the walk was open 9:30 to 15:00. It can feel below freezing in the wind in April, even when the cities are warm, and bad weather can close the walk for the day.",
+    "A full day", ["nature", "snow", "spring", "views", "mountains", "daytrip", "nocar", "photo"], al=["Tateyama snow wall", "snow wall", "Yuki-no-Otani", "雪の大谷", "Tateyama Kurobe Alpine Route", "立山黒部アルペンルート", "Murodo", "snow corridor"],
+    tt="Cable car and bus up from Tateyama Station on the Toyama side, or bus, cable car and ropeway from Ogizawa on the Nagano side; no private cars",
+    hl=["A walk of about 500 m between walls of snow", "Highest just after the mid-April opening", "The walk itself is free with your ticket up", "The route opens 15 April 2027 and closes for winter after 30 November", "Dress for winter: warm hat, gloves, waterproof shoes, sunglasses"],
+    av=A(open=[["2027-04-15", "2027-06-25"]], hours="Walk 9:30–15:00 in 2026", price="2026 fares: ¥7,380 return from Tateyama Station to Murodo, or ¥12,300 return from Ogizawa", reserve="recommended", rnote="Spring days get busy, so book the ride up or a tour ahead.", status="partial", checked="2026-12-30", src=AR, note="The route's 2027 opening day is confirmed. The end date of the snow walk and the 2027 fares are not out yet; in 2026 the walk ran until 25 June."),
+    season="Mid-April to late June", months=[4, 5, 6], q="室堂ターミナル", img=("/discover/art/pl-tateyama-snow-wall.webp", "Photo: くろふね, CC BY-SA 4.0, via Wikimedia Commons"))
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-nagoya", "Nagoya Station", "Meieki", "nagoya-station-which-exit", "Shinkansen, JR, subway, Meitetsu, Kintetsu and the Aonami Line to LEGOLAND and the railway park.", ["Nagoya Station", "名古屋駅", "Meieki"], "名古屋駅"),

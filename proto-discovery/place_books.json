@@ -1,1020 +1,1050 @@
 {
- "_note": "Ling 20 Dec 21:38: Discover place pages carry the booking box themselves. place id -> guide slug whose booking line (data.json books) matches THIS place. Only real matches; never a loosely related product. A value of '-' means: no booking box on this place even if its guide has a booking line for another product (21 Dec). 23 Dec walkthrough: 30 places set to '-' whose guide's line sells a different product (e.g. Sumida Aquarium tickets on the science museum, Skytree tickets on Tokyo Tower, an airport van on the Clock Tower).",
- "map": {
-  "owakudani": "hakone-freepass-ryokan-one-night",
-  "hakone-open-air-museum": "hakone-freepass-ryokan-one-night",
-  "hakone-yuryo": "hakone-freepass-ryokan-one-night",
-  "arashiyama-bamboo": "arashiyama-overnight-for-first-light",
-  "tenryuji": "arashiyama-overnight-for-first-light",
-  "okochi-sanso": "arashiyama-overnight-for-first-light",
-  "byodoin": "uji-noon-start-byodoin-or-matcha-first",
-  "fushimi-inari": "fushimi-inari-and-sake-district-which-order",
-  "kuromon": "osaka-local-markets",
-  "tenjinbashisuji": "osaka-local-markets",
-  "tsutenkaku": "osaka-winter-unique-things-to-book",
-  "castle-illuminage": "osaka-castle-inside-or-just-the-park",
-  "sky-xmas": "umeda-sky-building-from-osaka-station",
-  "shibuya-crossing": "shibuya-sky-tickets-sunset",
-  "lake-ashi": "hakone-freepass-ryokan-one-night",
-  "todaiji-kasuga": "nara-deer-rules-crackers-bowing",
-  "meguro-river": "tokyo-night-sakura-illuminations",
-  "chidorigafuchi": "tokyo-night-sakura-illuminations",
-  "midtown-lights": "tokyo-night-sakura-illuminations",
-  "ishikari-snowshoe": "-",
-  "tombori-cruise": "namba-station-exit-for-dotonbori",
-  "garinko": "hokkaido-winter-tours-to-book-beyond-sapporo",
-  "asahikawa-winter-festival": "hokkaido-rail-pass-which-one-pays",
-  "kawaguchi-bike": "mt-fuji-winter-day-tour-which-to-book",
-  "tocho": "tokyo-night-walks",
-  "roppongi-xmas": "tokyo-night-walks",
-  "okurayama": "-",
-  "historical-village": "-",
-  "niseko-snowshoe": "-",
-  "kiroro": "-",
-  "sunamachi-ginza": "-",
-  "osaka-central-market": "-",
-  "aqua-liner": "-",
-  "osaka-free-ferries": "-",
-  "hankyu-valentine": "-",
-  "ghibli-museum": "-",
-  "shimokitazawa-tengu": "-",
-  "yokohama-osanbashi": "-",
-  "tokyo-disneyland": "-",
-  "onuma-snow-ice": "-",
-  "hozenji-yokocho": "-",
-  "tempozan-wheel": "-",
-  "osaka-history-museum": "-",
-  "moerenuma": "-",
-  "kahaku": "tokyo-ic-card-or-subway-pass",
-  "ueno-zoo": "tokyo-ic-card-or-subway-pass",
-  "toy-museum": "-",
-  "t38": "-",
-  "clock-tower": "-",
-  "yoshitsune": "-",
-  "nijo-market": "-",
-  "meidai-nigirimeshi": "-",
-  "chikko-yokocho": "-",
-  "yakatabune": "-",
-  "tokyo-tower": "-",
-  "takino": "-",
-  "snowmobile-land": "-",
-  "white-illumination": "-",
-  "munich-xmas": "-",
-  "nakajima-park": "-",
-  "red-brick-office": "-",
-  "odori-park": "-",
-  "snow-festival": "-",
-  "snow-sports-park": "-",
-  "otaru-snow-light": "-",
-  "otaru-art-base": "-",
-  "hakodate-winter-fireworks": "-",
-  "bibai-snow-park": "-",
-  "otaru-aquarium": "-",
-  "tenguyama": "-",
-  "temiya-line": "-",
-  "furano-cheese": "-",
-  "furano-winery": "-",
-  "kobe-animal-kingdom": "-",
-  "engyoji": "-",
-  "osaka-science-museum": "-",
-  "daisen-kofun": "-",
-  "toyosu-market": "-",
-  "sunshine-aquarium": "-",
-  "hamarikyu": "tokyo-ic-card-or-subway-pass",
-  "spa-laqua": "tokyo-ic-card-or-subway-pass",
-  "fukagawa-fudoson": "tokyo-ic-card-or-subway-pass",
-  "yushima-tenjin": "tokyo-ic-card-or-subway-pass",
-  "koishikawa-korakuen": "tokyo-ic-card-or-subway-pass",
-  "hokusai-museum": "tokyo-ic-card-or-subway-pass",
-  "kiyosumi-garden": "tokyo-ic-card-or-subway-pass",
-  "kobe-port-tower": "kobe-kitano-and-waterfront-in-one-day",
-  "kobe-lunar-new-year": "kobe-kitano-and-waterfront-in-one-day",
-  "legoland-osaka": "-",
-  "namba-yasaka": "-",
-  "kappabashi": "tokyo-ic-card-or-subway-pass",
-  "cupnoodles-yokohama": "-",
-  "ashikaga-lights": "-",
-  "edo-tokyo-open-air": "-",
-  "chikaho": "-",
-  "meiji-jingu": "tokyo-ic-card-or-subway-pass",
-  "shinjuku-gyoen": "tokyo-ic-card-or-subway-pass",
-  "edo-tokyo-museum": "tokyo-ic-card-or-subway-pass",
-  "tomioka-antique-market": "tokyo-ic-card-or-subway-pass",
-  "monja-street": "tokyo-ic-card-or-subway-pass",
-  "nunobiki-herb": "-",
-  "kobe-oji-zoo": "-",
-  "hanayashiki": "-",
-  "hitsujigaoka": "-",
-  "nara-national-museum": "-",
-  "nihon-minkaen": "-",
-  "raumen-museum": "-",
-  "nmwa": "-",
-  "fukagawa-edo-museum": "tokyo-ic-card-or-subway-pass",
-  "yanaka-ginza": "tokyo-ic-card-or-subway-pass",
-  "harry-potter-studio": "tokyo-ic-card-or-subway-pass",
-  "asakusa-kabuki": "tokyo-ic-card-or-subway-pass",
-  "hikone-castle": "-",
-  "maiko-promenade": "-",
-  "den-den-town": "-",
-  "nakanoshima-museum": "-",
-  "sanrio-puroland": "-",
-  "fujiko-museum": "-",
-  "hakkeijima": "-",
-  "upopoy": "-",
-  "oshino-hakkai": "mt-fuji-lake-kawaguchi-one-day-from-tokyo",
-  "kyoto-imperial-palace": "-",
-  "sanjusangendo": "-",
-  "kyoto-railway-museum": "-",
-  "kyoto-aquarium": "-",
-  "yasaka-shrine": "-",
-  "sannenzaka-ninenzaka": "-",
-  "kyoto-tower": "-",
-  "dome-city-lights": "tokyo-ic-card-or-subway-pass",
-  "midtown-ice-rink": "tokyo-ic-card-or-subway-pass",
-  "tofukuji": "-",
-  "kyoto-manga-museum": "-",
-  "nishi-hongwanji": "-",
-  "higashi-honganji": "-",
-  "isuien": "-",
-  "kofukuji": "-",
-  "yoshikien": "-",
-  "heijo-palace": "-",
-  "yakushiji": "-",
-  "toshodaiji": "-",
-  "shin-yakushiji": "-",
-  "kawasaki-daishi": "-",
-  "hokkaido-museum": "-",
-  "ikuta-shrine": "-",
-  "kobe-anpanman": "-",
-  "kobe-suma-seaworld": "-",
-  "kobe-earthquake-museum": "-",
-  "small-worlds": "-",
-  "maruyama-zoo": "-",
-  "nankinmachi": "kobe-kitano-and-waterfront-in-one-day",
-  "kobe-harborland": "kobe-kitano-and-waterfront-in-one-day",
-  "monkey-park-iwatayama": "-",
-  "kyoto-national-museum": "-",
-  "shimogamo-shrine": "-",
-  "daigoji": "-",
-  "kyoto-botanical-garden": "-",
-  "uzumasa-kyoto-village": "-",
-  "ninnaji": "-",
-  "tsurui-crane-sanctuary": "-",
-  "park-hyatt-niseko": "park-hyatt-niseko-hanazono-ski-stay",
-  "kenninji": "-",
-  "kodaiji": "-",
-  "chion-in": "-",
-  "eikando": "-",
-  "kamigamo-shrine": "-",
-  "nishijin-textile-center": "-",
-  "horyuji": "-",
-  "nezu-shrine": "tokyo-ic-card-or-subway-pass",
-  "asahidake-ropeway": "-",
-  "katsura-villa": "-",
-  "shugakuin-villa": "-",
-  "sento-palace": "-",
-  "honen-in": "-",
-  "otagi-nenbutsuji": "-",
-  "kyoto-zoo": "-",
-  "toji": "-",
-  "hakodate-british-consulate": "-",
-  "imperial-east-gardens": "tokyo-ic-card-or-subway-pass",
-  "hasedera-nara": "-",
-  "muroji": "-",
-  "omiwa-shrine": "-",
-  "imaicho": "-",
-  "kashihara-jingu": "-",
-  "yamanobe-no-michi": "-",
-  "hozanji": "-",
-  "jindaiji": "-",
-  "tanukikoji": "-",
-  "ameyoko": "tokyo-ic-card-or-subway-pass",
-  "sankaku-market": "-",
-  "takinami": "-",
-  "letao": "-",
-  "masazushi": "-",
-  "isezushi": "-",
-  "rokkatei-otaru": "-",
-  "kurama-onsen": "-",
-  "fufu-no-yu": "-",
-  "jojakkoji": "-",
-  "gioji": "-",
-  "shorenin": "-",
-  "daitokuji": "-",
-  "kyoto-station-skyway": "-",
-  "hakodate-tropical-garden": "-",
-  "zojoji-setsubun": "tokyo-ic-card-or-subway-pass",
-  "murin-an": "-",
-  "matsuo-taisha": "-",
-  "taizoin": "-",
-  "kimono-forest": "-",
-  "kyocera-museum": "-",
-  "museum-of-kyoto": "-",
-  "ujigami-shrine": "-",
-  "tokyo-national-museum": "tokyo-ic-card-or-subway-pass",
-  "hokudai-museum": "-",
-  "paul-stellar": "-",
-  "boulange": "-",
-  "kinotoya-odori": "-",
-  "milk-mura": "-",
-  "sandria": "-",
-  "arinko": "-",
-  "dazaifu-tenmangu": "-",
-  "nanzoin": "-",
-  "fukuoka-yatai": "-",
-  "yanagawa-boat": "-",
-  "itoshima-oyster-huts": "-",
-  "kyushu-national-museum": "-",
-  "ohori-park": "-",
-  "kushida-shrine": "-",
-  "hakata-machiya": "-",
-  "hakata-hankyu-mentaiko": "-",
-  "marine-world": "-",
-  "nokonoshima-island-park": "-",
-  "shuri-castle": "-",
-  "makishi-market": "-",
-  "okinawa-peace-park": "-",
-  "canal-city": "-",
-  "mojiko-retro": "-",
-  "american-village": "-",
-  "umikaji-terrace": "-",
-  "kokusai-dori": "-",
-  "tamaudun": "-",
-  "okinawa-prefectural-museum": "-",
-  "naminoue-shrine": "-",
-  "nakijin-castle": "-",
-  "sefa-utaki": "-",
-  "nakagusuku-castle": "-",
-  "southeast-botanical-gardens": "-",
-  "ryukyu-mura": "-",
-  "okinawa-soba": "-",
-  "nagoya-castle": "-",
-  "ghibli-park": "-",
-  "scmaglev-railway-park": "-",
-  "toyota-commemorative-museum": "-",
-  "toyota-automobile-museum": "-",
-  "takayama-day-trip": "-",
-  "nabana-no-sato": "-",
-  "atsuta-shrine": "-",
-  "osu": "-",
-  "nagoya-takashimaya-food-hall": "-",
-  "nagoya-morning-service": "-",
-  "inuyama-castle": "-",
-  "harajuku-takeshita": "-",
-  "ueno-park": "-",
-  "inokashira-park": "-",
-  "amerikamura": "-",
-  "shinsaibashi-suji": "-",
-  "nakazakicho": "-",
-  "hakodate-motomachi": "-",
-  "omoide-yokocho": "-",
-  "ginza": "-",
-  "nakano-broadway": "-",
-  "senkyaku-banrai": "-",
-  "solaniwa-onsen": "-",
-  "gangoji": "-",
-  "atoa-kobe": "-",
-  "kurokabe-square": "-",
-  "yunokawa-onsen": "-",
-  "gotokuji": "-",
-  "golden-gai": "-",
-  "kagurazaka": "-",
-  "sankeien": "-",
-  "naniwa-no-yu": "-",
-  "kishi-station": "-",
-  "osaka-natural-history": "-",
-  "biwako-valley": "-",
-  "akan-ainu-kotan": "-",
-  "glion-museum": "-",
-  "ishiyama-dera": "-",
-  "kimiidera": "-",
-  "osaka-farmhouse-museum": "-",
-  "kabukiza": "-",
-  "tokyo-water-bus": "-",
-  "shimokitazawa": "-",
-  "nakajima-xc-ski": "-",
-  "doguyasuji": "-",
-  "osaka-fine-arts": "-",
-  "nakanoshima-park": "-",
-  "koshien-museum": "-",
-  "naritasan": "-",
-  "odawara-castle": "-",
-  "zojoji": "-",
-  "edo-wonderland": "-",
-  "ryuhyo-train": "-",
-  "akashi-planetarium": "-",
-  "kobe-maritime-museum": "-",
-  "minpaku": "-",
-  "lake-biwa-museum": "-",
-  "railway-museum": "-",
-  "tsukiji-hongwanji": "-",
-  "yokohama-red-brick": "-",
-  "ikaho-onsen": "-",
-  "nixe": "-",
-  "iga-ninja-museum": "-",
-  "shirahama-sakinoyu": "-",
-  "shigaraki": "-",
-  "awashima-shrine": "-",
-  "odaiba": "-",
-  "nokogiriyama": "-",
-  "tobu-world-square": "-",
-  "mount-mitake": "-",
-  "kussharo-sunayu": "-",
-  "mii-dera": "-",
-  "hiyoshi-taisha": "-",
-  "chogosonshi-ji": "-",
-  "adventure-world": "-",
-  "nezu-museum": "-",
-  "omiya-bonsai": "-",
-  "mount-tsukuba": "-",
-  "kinugawa-onsen": "nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it",
-  "lake-mashu": "-"
- },
- "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
- "own": {
-  "teamlab-planets": {
-   "t": "If you'd rather have the ticket sorted before you go, teamLab Planets tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/teamlab-planets"
-    ]
-   ]
-  },
-  "teamlab-borderless": {
-   "t": "If you'd rather have the ticket sorted before you go, teamLab Borderless tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/teamlab-borderless"
-    ]
-   ]
-  },
-  "legoland-osaka": {
-   "t": "If you'd rather have the ticket sorted before you go, LEGOLAND Discovery Center Osaka tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/legoland-osaka"
-    ]
-   ]
-  },
-  "kobe-animal-kingdom": {
-   "t": "If you'd rather have the ticket sorted before you go, Kobe Animal Kingdom admission is on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/kobe-animal-kingdom"
-    ]
-   ]
-  },
-  "spa-laqua": {
-   "t": "If you'd rather have the ticket sorted before you go, Spa LaQua admission is on Klook.",
-   "opts": [
-    [
-     "See admission on Klook",
-     "https://japanbystation.com/go/klook/spa-laqua"
-    ]
-   ]
-  },
-  "sunshine-aquarium": {
-   "t": "If you'd rather have the ticket sorted before you go, Sunshine Aquarium tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/sunshine-aquarium"
-    ]
-   ]
-  },
-  "tokyo-tower": {
-   "t": "If you'd rather have the ticket sorted before you go, Tokyo Tower tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/tokyo-tower"
-    ]
-   ]
-  },
-  "kobe-port-tower": {
-   "t": "If you'd rather have the ticket sorted before you go, Kobe Port Tower tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/kobe-port-tower"
-    ]
-   ]
-  },
-  "tokyo-disneyland": {
-   "t": "If you'd rather have the ticket sorted before you go, the Tokyo Disney Resort 1-day passport is on Klook.",
-   "opts": [
-    [
-     "See the 1-day passport on Klook",
-     "https://japanbystation.com/go/klook/tokyo-disneyland"
-    ]
-   ]
-  },
-  "tenguyama": {
-   "t": "If you'd rather have the ticket sorted before you go, the Mt Tengu ropeway round-trip ticket is on Klook.",
-   "opts": [
-    [
-     "See the ropeway ticket on Klook",
-     "https://japanbystation.com/go/klook/tenguyama"
-    ]
-   ]
-  },
-  "otaru-aquarium": {
-   "t": "If you'd rather have the ticket sorted before you go, Otaru Aquarium admission is on Klook.",
-   "opts": [
-    [
-     "See admission on Klook",
-     "https://japanbystation.com/go/klook/otaru-aquarium"
-    ]
-   ]
-  },
-  "tempozan-wheel": {
-   "t": "If you'd rather have the ticket sorted before you go, the Tempozan Giant Ferris Wheel ticket is on Klook.",
-   "opts": [
-    [
-     "See the ticket on Klook",
-     "https://japanbystation.com/go/klook/tempozan-wheel"
-    ]
-   ]
-  },
-  "kids-plaza-osaka": {
-   "t": "If you'd rather have the ticket sorted before you go, Kids Plaza Osaka admission is on Klook.",
-   "opts": [
-    [
-     "See admission on Klook",
-     "https://japanbystation.com/go/klook/kids-plaza-osaka"
-    ]
-   ]
-  },
-  "kamakura": {
-   "t": "Doing Kamakura and Enoshima on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
-   "opts": [
-    [
-     "See the Freepass on Klook",
-     "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
-    ]
-   ]
-  },
-  "enoshima": {
-   "t": "Doing Enoshima and Kamakura on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
-   "opts": [
-    [
-     "See the Freepass on Klook",
-     "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
-    ]
-   ]
-  },
-  "takao": {
-   "t": "The Keio 1-day ticket that comes with the Mt Takao cable car is on Klook, if you'd rather have it sorted before you go.",
-   "opts": [
-    [
-     "See the Keio ticket on Klook",
-     "https://japanbystation.com/go/klook/takao"
-    ]
-   ]
-  },
-  "karuizawa-prince-snow": {
-   "t": "The Karuizawa Prince 1-day lift ticket is on Klook. Bullet train to Karuizawa, then about 10 minutes on foot from the South Exit; primary-school kids ride free.",
-   "opts": [
-    [
-     "See the lift ticket on Klook",
-     "https://japanbystation.com/go/klook/karuizawa-prince-snow"
-    ]
-   ]
-  },
-  "snowmobile-land": {
-   "t": "Prefer someone else to plan it? The Snowmobile Land tour comes with hotel pick-up: 60 or 90 minutes, gear lent, no licence needed; lamb BBQ option. Minimum 2 people.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/snowmobile-land"
-    ]
-   ]
-  },
-  "kiroro": {
-   "t": "There's a Kiroro bus + 6-hour lift pass package: 7:00 from Sapporo Station, with Fast Track on the gondola before it opens.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/kiroro"
-    ]
-   ]
-  },
-  "takino": {
-   "t": "Entry to Takino Snow World is free; this package adds snow-wear rental, so you can go in normal clothes.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/takino"
-    ]
-   ]
-  },
-  "shikotsu-ice": {
-   "t": "Prefer not to drive? There's a Lake Shikotsu Ice Festival half-day tour: 15:00 from Sapporo, back about 20:00, festival entry included.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/shikotsu-ice"
-    ]
-   ]
-  },
-  "ishikari-snowshoe": {
-   "t": "The Ishikari coast snowshoe walk is on Klook: private group of 2-6, hotel pick-up at 9:00, onigiri picnic, back at 14:00.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/ishikari-snowshoe"
-    ]
-   ]
-  },
-  "bibai-snow-park": {
-   "t": "No car? There's a day tour from Sapporo with Otaru Canal, Bibai Snow Park and Shiroi Koibito Park: 10 hours, and it needs at least 4 people to run.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/bibai-snow-park"
-    ]
-   ]
-  },
-  "koyasan": {
-   "t": "Going up for the day? The Koyasan World Heritage ticket bundles the return train from Osaka with two days of mountain buses, so you're not buying a bus fare at every stop.",
-   "opts": [
-    [
-     "See the ticket on Klook",
-     "https://japanbystation.com/go/klook/koyasan"
-    ]
-   ]
-  },
-  "kinosaki-onsen": {
-   "t": "Prefer someone else to plan it? There's a Kinosaki Onsen crab lunch day tour: 07:30 to 18:45 from Osaka, with 1 h 20 in Kinosaki; Japanese-speaking guide, bath tickets extra.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/kinosaki-onsen"
-    ]
-   ]
-  },
-  "kusatsu-onsen": {
-   "t": "Coming from Karuizawa? The Kusakaru bus Karuizawa ↔ Kusatsu Onsen sells a one-way ticket you can book in English; if a bus is full, take the next one.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/kusatsu-onsen"
-    ]
-   ]
-  },
-  "nikko": {
-   "t": "Prefer someone else to plan it? There's a Nikko + Kegon Falls day tour from Tokyo: Toshogu, Lake Chuzenji and the falls; from January on Tuesdays, Thursdays and Saturdays.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/nikko"
-    ]
-   ]
-  },
-  "yakatabune": {
-   "t": "The yakatabune dinner cruise for two is on Klook: 90 minutes on Tokyo Bay, sukiyaki and live shamisen.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/yakatabune"
-    ]
-   ]
-  },
-  "yeti": {
-   "t": "There's a Yeti snow day from Shinjuku: sledding, a 2-hour first lesson or a ski pass at the foot of Mt Fuji, with the round-trip bus.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/yeti"
-    ]
-   ]
-  },
-  "fujiten": {
-   "t": "There's a Fujiten snow play + Oishi Park tour: ski, board or sled on Fuji's north side, then Fuji across Lake Kawaguchi; about 11 hours.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/fujiten"
-    ]
-   ]
-  },
-  "iwappara": {
-   "t": "Iwappara is easier as a tour from Tokyo: there's an Iwappara ski and sledding day trip. Book once the slopes are open.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/iwappara"
-    ]
-   ]
-  },
-  "gala-yuzawa": {
-   "t": "Rather sort it before you leave Tokyo? GALA Yuzawa lift tickets with rental options can be booked in English and shown on your phone; compare with the resort's own web price first.",
-   "opts": [
-    [
-     "See prices on Klook",
-     "https://japanbystation.com/go/klook/gala-yuzawa"
-    ]
-   ]
-  },
-  "aqua-liner": {
-   "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Aqua-Liner (a ¥2,000 ticket) along with the subway and other sights.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "gozabune": {
-   "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Gozabune boat (a ¥1,800 ticket) along with the subway and other sights.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "hep-five-wheel": {
-   "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the HEP FIVE Ferris wheel (a ¥1,000 ride) along with the subway and other sights.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "osaka-history-museum": {
-   "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the Osaka Museum of History's regular exhibition along with the subway and other sights, such as the Osaka Castle keep close by.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "shitennoji": {
-   "t": "Doing a full sightseeing day? Shitennoji is on the Osaka Amazing Pass's list of included sights, along with the subway, Tsutenkaku and Tennoji Zoo nearby.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "osaka-food-tour": {
-   "t": "If you'd like a guide to order for you: there are Osaka food tours on Klook where a local guide takes you round and explains what you're eating.",
-   "opts": [
-    [
-     "See Osaka food tours on Klook",
-     "https://japanbystation.com/go/klook/osaka-local-markets"
-    ]
-   ]
-  },
-  "tennoji-zoo": {
-   "t": "Doing a full sightseeing day? Tennoji Zoo is on the Osaka Amazing Pass's list of included sights, along with the subway, Shitennoji and Tsutenkaku nearby.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "osaka-housing-museum": {
-   "t": "Doing a full sightseeing day? The Osaka Museum of Housing and Living is on the Osaka Amazing Pass's list of included sights, along with the subway (the museum itself is closed until 5 January 2027).",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "sakishima-observatory": {
-   "t": "If you'd rather have the ticket sorted before you go, Sakishima Cosmo Tower Observatory tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/sakishima-observatory"
-    ]
-   ]
-  },
-  "tokyo-city-view": {
-   "t": "If you'd rather have the ticket sorted before you go, Tokyo City View tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/roppongi-hills-view"
-    ]
-   ]
-  },
-  "tsutenkaku": {
-   "t": "If you'd rather have the ticket sorted before you go, Tsutenkaku admission tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/tsutenkaku"
-    ]
-   ]
-  },
-  "castle-illuminage": {
-   "t": "If you'd rather have the ticket sorted before you go, Osaka Castle Illuminage tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/castle-illuminage"
-    ]
-   ]
-  },
-  "sagano-romantic-train": {
-   "t": "If you'd rather have the ticket sorted before you go, Sagano Romantic Train tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/sagano-romantic-train"
-    ]
-   ]
-  },
-  "kyoto-kimono": {
-   "t": "Want the booking done before you arrive? A one-day kimono rental at Yumeyakata, one of the shops in our guide, is on Klook.",
-   "opts": [
-    [
-     "See the kimono rental on Klook",
-     "https://japanbystation.com/go/klook/kimono-kyoto"
-    ]
-   ]
-  },
-  "santa-maria-cruise": {
-   "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the Santa Maria day cruise (a ¥2,000 ticket) along with the subway and other sights.",
-   "opts": [
-    [
-     "See the Osaka Amazing Pass on Klook",
-     "https://japanbystation.com/go/klook/osaka-amazing-pass"
-    ]
-   ]
-  },
-  "fuji-panoramic-ropeway": {
-   "t": "If you'd rather have the ticket sorted before you go, the Mt. Fuji Panoramic Ropeway round trip is on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/fuji-panoramic-ropeway"
-    ]
-   ]
-  },
-  "fushimi-inari": {
-   "t": "Going on to Fushimi's sake district after the shrine? There are sake tours there with an English-speaking guide.",
-   "opts": [
-    [
-     "See sake tours on Klook",
-     "https://japanbystation.com/go/klook/fushimi-inari-and-sake-district-which"
-    ]
-   ]
-  },
-  "abeno-harukas": {
-   "t": "If you'd rather have the ticket sorted before you go, HARUKAS 300 observatory tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/harukas-300"
-    ]
-   ]
-  },
-  "hozugawa-boat": {
-   "t": "If you'd rather have the boat sorted before you go, the Hozugawa river boat ride from Kameoka to Arashiyama is on Klook.",
-   "opts": [
-    [
-     "See the boat ride on Klook",
-     "https://japanbystation.com/go/klook/hozugawa-boat"
-    ]
-   ]
-  },
-  "harry-potter-studio": {
-   "t": "If you'd rather have the ticket sorted before you go, Warner Bros. Studio Tour Tokyo – The Making of Harry Potter tickets are on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/harry-potter-studio-tour"
-    ]
-   ]
-  },
-  "rokko-snow": {
-   "t": "If you'd rather have it sorted before you go, Rokkosan Snow Park admission is on Klook.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/rokko-snow"
-    ]
-   ]
-  },
-  "tokyo-disneysea": {
-   "t": "If you'd rather have the ticket sorted before you go, the Tokyo Disney Resort 1-day passport is on Klook.",
-   "opts": [
-    [
-     "See the 1-day passport on Klook",
-     "https://japanbystation.com/go/klook/tokyo-disneyland"
-    ]
-   ]
-  },
-  "zeniarai-benten": {
-   "t": "Coming to Kamakura from Tokyo with Enoshima on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
-   "opts": [
-    [
-     "See the Freepass on Klook",
-     "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
-    ]
-   ]
-  },
-  "tokyo-go-kart": {
-   "t": "If your permit is sorted, the Akihabara street go-kart tour can be booked in English on Klook.",
-   "opts": [
-    [
-     "See the go-kart tour on Klook",
-     "https://japanbystation.com/go/klook/tokyo-go-kart"
-    ]
-   ]
-  },
-  "fukuoka-tower": {
-   "t": "If you'd rather have the ticket sorted before you go, Fukuoka Tower tickets are on Klook. Read what the listing includes and compare it with the counter price.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/fukuoka-tower"
-    ]
-   ]
-  },
-  "teamlab-forest-fukuoka": {
-   "t": "teamLab Forest Fukuoka tickets are on Klook, in English. Check the date rule on the listing and compare it with the price above.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/teamlab-forest-fukuoka"
-    ]
-   ]
-  },
-  "yufuin": {
-   "t": "Would you rather not plan trains and buses? Day tours from Fukuoka that include Yufuin are on Klook; check the stop list and how long you get in Yufuin itself.",
-   "opts": [
-    [
-     "See the Yufuin day tour on Klook",
-     "https://japanbystation.com/go/klook/yufuin-day-tour"
-    ]
-   ]
-  },
-  "beppu-hells": {
-   "t": "Doing Beppu plus Nagasaki or Kumamoto? The JR Kyushu Rail Pass (Northern Kyushu) covers the Sonic and is on Klook; on Beppu alone, the online train fare is cheaper.",
-   "opts": [
-    [
-     "See the Northern Kyushu pass on Klook",
-     "https://japanbystation.com/go/klook/kyushu-rail-pass"
-    ]
-   ]
-  },
-  "nagasaki-day-trip": {
-   "t": "Doing Nagasaki plus Beppu or another Kyushu trip? The JR Kyushu Rail Pass (Northern Kyushu) covers both Kamome trains and is on Klook; for Nagasaki alone, JR Kyushu's online fare is cheaper.",
-   "opts": [
-    [
-     "See the Northern Kyushu pass on Klook",
-     "https://japanbystation.com/go/klook/kyushu-rail-pass"
-    ]
-   ]
-  },
-  "takeo-onsen": {
-   "t": "Going on to Nagasaki and other Kyushu towns? The JR Kyushu Rail Pass (Northern Kyushu) covers the Relay Kamome to Takeo-Onsen and is on Klook; for one trip, compare it with the online fares.",
-   "opts": [
-    [
-     "See the Northern Kyushu pass on Klook",
-     "https://japanbystation.com/go/klook/kyushu-rail-pass"
-    ]
-   ]
-  },
-  "kawaguchi-bike": {
-   "t": "Doing Lake Kawaguchi plus a second trip such as Nikko or GALA Yuzawa within three days? The JR TOKYO Wide Pass covers JR East limited expresses and the Fujikyu line to Kawaguchiko (get a Fuji Excursion seat ticket before boarding) and is on Klook; for Kawaguchiko alone it doesn't pay, so compare the fares first.",
-   "opts": [
-    [
-     "See the JR TOKYO Wide Pass on Klook",
-     "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
-    ]
-   ]
-  },
-  "churaumi-aquarium": {
-   "t": "Rather not do the long bus ride on your own? There's a day bus tour from Naha that stops at Churaumi Aquarium. Check the stop list and how long you get at the aquarium.",
-   "opts": [
-    [
-     "See the bus tour on Klook",
-     "https://japanbystation.com/go/klook/churaumi-bus-tour"
-    ]
-   ]
-  },
-  "okinawa-world": {
-   "t": "Okinawa World tickets are on Klook. Read which areas the listing covers (the cave, the village, the habu park) and compare it with the counter price.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/okinawa-world"
-    ]
-   ]
-  },
-  "kerama-islands": {
-   "t": "The other way to see the Kerama sea: a snorkelling boat tour from Naha that comes back the same day. Read which months it runs, what's included and what happens when the sea is rough.",
-   "opts": [
-    [
-     "See the Kerama day tour on Klook",
-     "https://japanbystation.com/go/klook/kerama-snorkel-tour"
-    ]
-   ]
-  },
-  "zamami-whale-watching": {
-   "t": "Only half a day for whales? Whale watching cruises from Naha are on Klook; read the season dates, the boat time and what the listing says about days with no whales or rough sea.",
-   "opts": [
-    [
-     "See whale watching on Klook",
-     "https://japanbystation.com/go/klook/okinawa-whale-watching"
-    ]
-   ]
-  },
-  "hilton-tokyo": {
-   "t": "Want to see inside before you decide? All the room photos, sizes and tonight's prices are on Expedia. With kids, look at the twin rooms first.",
-   "opts": [
-    [
-     "See room photos and prices",
-     "https://japanbystation.com/go/expedia/hilton-tokyo"
-    ]
-   ]
-  },
-  "kouri-manzamo": {
-   "t": "No car? A day bus tour from Naha covers the north. Check the stop list first: not every tour crosses to Kouri Island, and the minutes at each stop are fixed.",
-   "opts": [
-    [
-     "See the bus tour on Klook",
-     "https://japanbystation.com/go/klook/churaumi-bus-tour"
-    ]
-   ]
-  },
-  "legoland-japan": {
-   "t": "LEGOLAND Japan's 1-Day ticket is on Klook, in English and in your own currency. Read the listing before you pay: it should say whether the ticket is for a fixed date, which ages count as a child and how you enter with it. Then compare the price for your date with the park's own price.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/legoland-japan"
-    ]
-   ]
-  },
-  "nagoya-aquarium": {
-   "t": "Like to have the ticket ready before you go? Port of Nagoya Public Aquarium tickets are on Klook; read what the listing includes and compare it with the counter price.",
-   "opts": [
-    [
-     "See tickets on Klook",
-     "https://japanbystation.com/go/klook/nagoya-aquarium"
-    ]
-   ]
-  },
-  "akihabara": {
-   "t": "If your driving permit is sorted, the Akihabara street go-kart tour starts here and can be booked in English on Klook.",
-   "opts": [
-    [
-     "See the go-kart tour on Klook",
-     "https://japanbystation.com/go/klook/tokyo-go-kart"
-    ]
-   ]
-  },
-  "shinsekai": {
-   "t": "Going up Tsutenkaku, the tower in the middle of Shinsekai? Admission tickets are on Klook.",
-   "opts": [
-    [
-     "See Tsutenkaku tickets on Klook",
-     "https://japanbystation.com/go/klook/tsutenkaku"
-    ]
-   ]
-  },
-  "takayama-day-trip": {
-   "t": "Starting from Kanazawa instead of Nagoya? A day bus tour that visits both Shirakawa-go and Takayama can be booked in English on Klook.",
-   "opts": [
-    [
-     "See the day tour on Klook",
-     "https://japanbystation.com/go/klook/shirakawago-from-kanazawa"
-    ]
-   ]
-  },
-  "fuji-q-highland": {
-   "t": "Going for the big coasters? The Fuji-Q Highland ticket can be booked in English on Klook. Check the date's price and the park's calendar first: passes aren't refunded if weather stops the rides.",
-   "opts": [
-    [
-     "See Fuji-Q tickets on Klook",
-     "https://japanbystation.com/go/klook/fuji-q-highland"
-    ]
-   ]
-  },
-  "edo-wonderland": {
-   "t": "Coming from Tokyo in winter? A 2-day tour on Klook stops at Edo Wonderland on the way to Ginzan Onsen's snowy street and the Zao snow monsters, with a night at a hot-spring hotel. Check the day's stops in the listing before you book.",
-   "opts": [
-    [
-     "See the 2-day tour on Klook",
-     "https://japanbystation.com/go/klook/tokyo-winter-unique-things-to-book"
-    ]
-   ]
+  "_note": "Ling 20 Dec 21:38: Discover place pages carry the booking box themselves. place id -> guide slug whose booking line (data.json books) matches THIS place. Only real matches; never a loosely related product. A value of '-' means: no booking box on this place even if its guide has a booking line for another product (21 Dec). 23 Dec walkthrough: 30 places set to '-' whose guide's line sells a different product (e.g. Sumida Aquarium tickets on the science museum, Skytree tickets on Tokyo Tower, an airport van on the Clock Tower).",
+  "map": {
+    "owakudani": "hakone-freepass-ryokan-one-night",
+    "hakone-open-air-museum": "hakone-freepass-ryokan-one-night",
+    "hakone-yuryo": "hakone-freepass-ryokan-one-night",
+    "arashiyama-bamboo": "arashiyama-overnight-for-first-light",
+    "tenryuji": "arashiyama-overnight-for-first-light",
+    "okochi-sanso": "arashiyama-overnight-for-first-light",
+    "byodoin": "uji-noon-start-byodoin-or-matcha-first",
+    "fushimi-inari": "fushimi-inari-and-sake-district-which-order",
+    "kuromon": "osaka-local-markets",
+    "tenjinbashisuji": "osaka-local-markets",
+    "tsutenkaku": "osaka-winter-unique-things-to-book",
+    "castle-illuminage": "osaka-castle-inside-or-just-the-park",
+    "sky-xmas": "umeda-sky-building-from-osaka-station",
+    "shibuya-crossing": "shibuya-sky-tickets-sunset",
+    "lake-ashi": "hakone-freepass-ryokan-one-night",
+    "todaiji-kasuga": "nara-deer-rules-crackers-bowing",
+    "meguro-river": "tokyo-night-sakura-illuminations",
+    "chidorigafuchi": "tokyo-night-sakura-illuminations",
+    "midtown-lights": "tokyo-night-sakura-illuminations",
+    "ishikari-snowshoe": "-",
+    "tombori-cruise": "namba-station-exit-for-dotonbori",
+    "garinko": "hokkaido-winter-tours-to-book-beyond-sapporo",
+    "asahikawa-winter-festival": "hokkaido-rail-pass-which-one-pays",
+    "kawaguchi-bike": "mt-fuji-winter-day-tour-which-to-book",
+    "tocho": "tokyo-night-walks",
+    "roppongi-xmas": "tokyo-night-walks",
+    "okurayama": "-",
+    "historical-village": "-",
+    "niseko-snowshoe": "-",
+    "kiroro": "-",
+    "sunamachi-ginza": "-",
+    "osaka-central-market": "-",
+    "aqua-liner": "-",
+    "osaka-free-ferries": "-",
+    "hankyu-valentine": "-",
+    "ghibli-museum": "-",
+    "shimokitazawa-tengu": "-",
+    "yokohama-osanbashi": "-",
+    "tokyo-disneyland": "-",
+    "onuma-snow-ice": "-",
+    "hozenji-yokocho": "-",
+    "tempozan-wheel": "-",
+    "osaka-history-museum": "-",
+    "moerenuma": "-",
+    "kahaku": "tokyo-ic-card-or-subway-pass",
+    "ueno-zoo": "tokyo-ic-card-or-subway-pass",
+    "toy-museum": "-",
+    "t38": "-",
+    "clock-tower": "-",
+    "yoshitsune": "-",
+    "nijo-market": "-",
+    "meidai-nigirimeshi": "-",
+    "chikko-yokocho": "-",
+    "yakatabune": "-",
+    "tokyo-tower": "-",
+    "takino": "-",
+    "snowmobile-land": "-",
+    "white-illumination": "-",
+    "munich-xmas": "-",
+    "nakajima-park": "-",
+    "red-brick-office": "-",
+    "odori-park": "-",
+    "snow-festival": "-",
+    "snow-sports-park": "-",
+    "otaru-snow-light": "-",
+    "otaru-art-base": "-",
+    "hakodate-winter-fireworks": "-",
+    "bibai-snow-park": "-",
+    "otaru-aquarium": "-",
+    "tenguyama": "-",
+    "temiya-line": "-",
+    "furano-cheese": "-",
+    "furano-winery": "-",
+    "kobe-animal-kingdom": "-",
+    "engyoji": "-",
+    "osaka-science-museum": "-",
+    "daisen-kofun": "-",
+    "toyosu-market": "-",
+    "sunshine-aquarium": "-",
+    "hamarikyu": "tokyo-ic-card-or-subway-pass",
+    "spa-laqua": "tokyo-ic-card-or-subway-pass",
+    "fukagawa-fudoson": "tokyo-ic-card-or-subway-pass",
+    "yushima-tenjin": "tokyo-ic-card-or-subway-pass",
+    "koishikawa-korakuen": "tokyo-ic-card-or-subway-pass",
+    "hokusai-museum": "tokyo-ic-card-or-subway-pass",
+    "kiyosumi-garden": "tokyo-ic-card-or-subway-pass",
+    "kobe-port-tower": "kobe-kitano-and-waterfront-in-one-day",
+    "kobe-lunar-new-year": "kobe-kitano-and-waterfront-in-one-day",
+    "legoland-osaka": "-",
+    "namba-yasaka": "-",
+    "kappabashi": "tokyo-ic-card-or-subway-pass",
+    "cupnoodles-yokohama": "-",
+    "ashikaga-lights": "-",
+    "edo-tokyo-open-air": "-",
+    "chikaho": "-",
+    "meiji-jingu": "tokyo-ic-card-or-subway-pass",
+    "shinjuku-gyoen": "tokyo-ic-card-or-subway-pass",
+    "edo-tokyo-museum": "tokyo-ic-card-or-subway-pass",
+    "tomioka-antique-market": "tokyo-ic-card-or-subway-pass",
+    "monja-street": "tokyo-ic-card-or-subway-pass",
+    "nunobiki-herb": "-",
+    "kobe-oji-zoo": "-",
+    "hanayashiki": "-",
+    "hitsujigaoka": "-",
+    "nara-national-museum": "-",
+    "nihon-minkaen": "-",
+    "raumen-museum": "-",
+    "nmwa": "-",
+    "fukagawa-edo-museum": "tokyo-ic-card-or-subway-pass",
+    "yanaka-ginza": "tokyo-ic-card-or-subway-pass",
+    "harry-potter-studio": "tokyo-ic-card-or-subway-pass",
+    "asakusa-kabuki": "tokyo-ic-card-or-subway-pass",
+    "hikone-castle": "-",
+    "maiko-promenade": "-",
+    "den-den-town": "-",
+    "nakanoshima-museum": "-",
+    "sanrio-puroland": "-",
+    "fujiko-museum": "-",
+    "hakkeijima": "-",
+    "upopoy": "-",
+    "oshino-hakkai": "mt-fuji-lake-kawaguchi-one-day-from-tokyo",
+    "kyoto-imperial-palace": "-",
+    "sanjusangendo": "-",
+    "kyoto-railway-museum": "-",
+    "kyoto-aquarium": "-",
+    "yasaka-shrine": "-",
+    "sannenzaka-ninenzaka": "-",
+    "kyoto-tower": "-",
+    "dome-city-lights": "tokyo-ic-card-or-subway-pass",
+    "midtown-ice-rink": "tokyo-ic-card-or-subway-pass",
+    "tofukuji": "-",
+    "kyoto-manga-museum": "-",
+    "nishi-hongwanji": "-",
+    "higashi-honganji": "-",
+    "isuien": "-",
+    "kofukuji": "-",
+    "yoshikien": "-",
+    "heijo-palace": "-",
+    "yakushiji": "-",
+    "toshodaiji": "-",
+    "shin-yakushiji": "-",
+    "kawasaki-daishi": "-",
+    "hokkaido-museum": "-",
+    "ikuta-shrine": "-",
+    "kobe-anpanman": "-",
+    "kobe-suma-seaworld": "-",
+    "kobe-earthquake-museum": "-",
+    "small-worlds": "-",
+    "maruyama-zoo": "-",
+    "nankinmachi": "kobe-kitano-and-waterfront-in-one-day",
+    "kobe-harborland": "kobe-kitano-and-waterfront-in-one-day",
+    "monkey-park-iwatayama": "-",
+    "kyoto-national-museum": "-",
+    "shimogamo-shrine": "-",
+    "daigoji": "-",
+    "kyoto-botanical-garden": "-",
+    "uzumasa-kyoto-village": "-",
+    "ninnaji": "-",
+    "tsurui-crane-sanctuary": "-",
+    "park-hyatt-niseko": "park-hyatt-niseko-hanazono-ski-stay",
+    "kenninji": "-",
+    "kodaiji": "-",
+    "chion-in": "-",
+    "eikando": "-",
+    "kamigamo-shrine": "-",
+    "nishijin-textile-center": "-",
+    "horyuji": "-",
+    "nezu-shrine": "tokyo-ic-card-or-subway-pass",
+    "asahidake-ropeway": "-",
+    "katsura-villa": "-",
+    "shugakuin-villa": "-",
+    "sento-palace": "-",
+    "honen-in": "-",
+    "otagi-nenbutsuji": "-",
+    "kyoto-zoo": "-",
+    "toji": "-",
+    "hakodate-british-consulate": "-",
+    "imperial-east-gardens": "tokyo-ic-card-or-subway-pass",
+    "hasedera-nara": "-",
+    "muroji": "-",
+    "omiwa-shrine": "-",
+    "imaicho": "-",
+    "kashihara-jingu": "-",
+    "yamanobe-no-michi": "-",
+    "hozanji": "-",
+    "jindaiji": "-",
+    "tanukikoji": "-",
+    "ameyoko": "tokyo-ic-card-or-subway-pass",
+    "sankaku-market": "-",
+    "takinami": "-",
+    "letao": "-",
+    "masazushi": "-",
+    "isezushi": "-",
+    "rokkatei-otaru": "-",
+    "kurama-onsen": "-",
+    "fufu-no-yu": "-",
+    "jojakkoji": "-",
+    "gioji": "-",
+    "shorenin": "-",
+    "daitokuji": "-",
+    "kyoto-station-skyway": "-",
+    "hakodate-tropical-garden": "-",
+    "zojoji-setsubun": "tokyo-ic-card-or-subway-pass",
+    "murin-an": "-",
+    "matsuo-taisha": "-",
+    "taizoin": "-",
+    "kimono-forest": "-",
+    "kyocera-museum": "-",
+    "museum-of-kyoto": "-",
+    "ujigami-shrine": "-",
+    "tokyo-national-museum": "tokyo-ic-card-or-subway-pass",
+    "hokudai-museum": "-",
+    "paul-stellar": "-",
+    "boulange": "-",
+    "kinotoya-odori": "-",
+    "milk-mura": "-",
+    "sandria": "-",
+    "arinko": "-",
+    "dazaifu-tenmangu": "-",
+    "nanzoin": "-",
+    "fukuoka-yatai": "-",
+    "yanagawa-boat": "-",
+    "itoshima-oyster-huts": "-",
+    "kyushu-national-museum": "-",
+    "ohori-park": "-",
+    "kushida-shrine": "-",
+    "hakata-machiya": "-",
+    "hakata-hankyu-mentaiko": "-",
+    "marine-world": "-",
+    "nokonoshima-island-park": "-",
+    "shuri-castle": "-",
+    "makishi-market": "-",
+    "okinawa-peace-park": "-",
+    "canal-city": "-",
+    "mojiko-retro": "-",
+    "american-village": "-",
+    "umikaji-terrace": "-",
+    "kokusai-dori": "-",
+    "tamaudun": "-",
+    "okinawa-prefectural-museum": "-",
+    "naminoue-shrine": "-",
+    "nakijin-castle": "-",
+    "sefa-utaki": "-",
+    "nakagusuku-castle": "-",
+    "southeast-botanical-gardens": "-",
+    "ryukyu-mura": "-",
+    "okinawa-soba": "-",
+    "nagoya-castle": "-",
+    "ghibli-park": "-",
+    "scmaglev-railway-park": "-",
+    "toyota-commemorative-museum": "-",
+    "toyota-automobile-museum": "-",
+    "takayama-day-trip": "-",
+    "atsuta-shrine": "-",
+    "osu": "-",
+    "nagoya-takashimaya-food-hall": "-",
+    "nagoya-morning-service": "-",
+    "inuyama-castle": "-",
+    "harajuku-takeshita": "-",
+    "ueno-park": "-",
+    "inokashira-park": "-",
+    "amerikamura": "-",
+    "shinsaibashi-suji": "-",
+    "nakazakicho": "-",
+    "hakodate-motomachi": "-",
+    "omoide-yokocho": "-",
+    "ginza": "-",
+    "nakano-broadway": "-",
+    "senkyaku-banrai": "-",
+    "solaniwa-onsen": "-",
+    "gangoji": "-",
+    "atoa-kobe": "-",
+    "kurokabe-square": "-",
+    "yunokawa-onsen": "-",
+    "gotokuji": "-",
+    "golden-gai": "-",
+    "kagurazaka": "-",
+    "sankeien": "-",
+    "naniwa-no-yu": "-",
+    "kishi-station": "-",
+    "osaka-natural-history": "-",
+    "biwako-valley": "-",
+    "akan-ainu-kotan": "-",
+    "glion-museum": "-",
+    "ishiyama-dera": "-",
+    "kimiidera": "-",
+    "osaka-farmhouse-museum": "-",
+    "kabukiza": "-",
+    "tokyo-water-bus": "-",
+    "shimokitazawa": "-",
+    "nakajima-xc-ski": "-",
+    "doguyasuji": "-",
+    "osaka-fine-arts": "-",
+    "nakanoshima-park": "-",
+    "koshien-museum": "-",
+    "naritasan": "-",
+    "odawara-castle": "-",
+    "zojoji": "-",
+    "edo-wonderland": "-",
+    "ryuhyo-train": "-",
+    "akashi-planetarium": "-",
+    "kobe-maritime-museum": "-",
+    "minpaku": "-",
+    "lake-biwa-museum": "-",
+    "railway-museum": "-",
+    "tsukiji-hongwanji": "-",
+    "yokohama-red-brick": "-",
+    "ikaho-onsen": "-",
+    "nixe": "-",
+    "iga-ninja-museum": "-",
+    "shirahama-sakinoyu": "-",
+    "shigaraki": "-",
+    "awashima-shrine": "-",
+    "odaiba": "-",
+    "nokogiriyama": "-",
+    "tobu-world-square": "-",
+    "mount-mitake": "-",
+    "kussharo-sunayu": "-",
+    "mii-dera": "-",
+    "hiyoshi-taisha": "-",
+    "chogosonshi-ji": "-",
+    "adventure-world": "-",
+    "nezu-museum": "-",
+    "omiya-bonsai": "-",
+    "mount-tsukuba": "-",
+    "kinugawa-onsen": "nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it",
+    "lake-mashu": "-"
+  },
+  "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
+  "own": {
+    "teamlab-planets": {
+      "t": "If you'd rather have the ticket sorted before you go, teamLab Planets tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/teamlab-planets"
+        ]
+      ]
+    },
+    "teamlab-borderless": {
+      "t": "If you'd rather have the ticket sorted before you go, teamLab Borderless tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/teamlab-borderless"
+        ]
+      ]
+    },
+    "legoland-osaka": {
+      "t": "If you'd rather have the ticket sorted before you go, LEGOLAND Discovery Center Osaka tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/legoland-osaka"
+        ]
+      ]
+    },
+    "kobe-animal-kingdom": {
+      "t": "If you'd rather have the ticket sorted before you go, Kobe Animal Kingdom admission is on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/kobe-animal-kingdom"
+        ]
+      ]
+    },
+    "spa-laqua": {
+      "t": "If you'd rather have the ticket sorted before you go, Spa LaQua admission is on Klook.",
+      "opts": [
+        [
+          "See admission on Klook",
+          "https://japanbystation.com/go/klook/spa-laqua"
+        ]
+      ]
+    },
+    "sunshine-aquarium": {
+      "t": "If you'd rather have the ticket sorted before you go, Sunshine Aquarium tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/sunshine-aquarium"
+        ]
+      ]
+    },
+    "tokyo-tower": {
+      "t": "If you'd rather have the ticket sorted before you go, Tokyo Tower tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/tokyo-tower"
+        ]
+      ]
+    },
+    "kobe-port-tower": {
+      "t": "If you'd rather have the ticket sorted before you go, Kobe Port Tower tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/kobe-port-tower"
+        ]
+      ]
+    },
+    "tokyo-disneyland": {
+      "t": "If you'd rather have the ticket sorted before you go, the Tokyo Disney Resort 1-day passport is on Klook.",
+      "opts": [
+        [
+          "See the 1-day passport on Klook",
+          "https://japanbystation.com/go/klook/tokyo-disneyland"
+        ]
+      ]
+    },
+    "tenguyama": {
+      "t": "If you'd rather have the ticket sorted before you go, the Mt Tengu ropeway round-trip ticket is on Klook.",
+      "opts": [
+        [
+          "See the ropeway ticket on Klook",
+          "https://japanbystation.com/go/klook/tenguyama"
+        ]
+      ]
+    },
+    "otaru-aquarium": {
+      "t": "If you'd rather have the ticket sorted before you go, Otaru Aquarium admission is on Klook.",
+      "opts": [
+        [
+          "See admission on Klook",
+          "https://japanbystation.com/go/klook/otaru-aquarium"
+        ]
+      ]
+    },
+    "tempozan-wheel": {
+      "t": "If you'd rather have the ticket sorted before you go, the Tempozan Giant Ferris Wheel ticket is on Klook.",
+      "opts": [
+        [
+          "See the ticket on Klook",
+          "https://japanbystation.com/go/klook/tempozan-wheel"
+        ]
+      ]
+    },
+    "kids-plaza-osaka": {
+      "t": "If you'd rather have the ticket sorted before you go, Kids Plaza Osaka admission is on Klook.",
+      "opts": [
+        [
+          "See admission on Klook",
+          "https://japanbystation.com/go/klook/kids-plaza-osaka"
+        ]
+      ]
+    },
+    "kamakura": {
+      "t": "Doing Kamakura and Enoshima on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
+      "opts": [
+        [
+          "See the Freepass on Klook",
+          "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+        ]
+      ]
+    },
+    "enoshima": {
+      "t": "Doing Enoshima and Kamakura on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
+      "opts": [
+        [
+          "See the Freepass on Klook",
+          "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+        ]
+      ]
+    },
+    "takao": {
+      "t": "The Keio 1-day ticket that comes with the Mt Takao cable car is on Klook, if you'd rather have it sorted before you go.",
+      "opts": [
+        [
+          "See the Keio ticket on Klook",
+          "https://japanbystation.com/go/klook/takao"
+        ]
+      ]
+    },
+    "karuizawa-prince-snow": {
+      "t": "The Karuizawa Prince 1-day lift ticket is on Klook. Bullet train to Karuizawa, then about 10 minutes on foot from the South Exit; primary-school kids ride free.",
+      "opts": [
+        [
+          "See the lift ticket on Klook",
+          "https://japanbystation.com/go/klook/karuizawa-prince-snow"
+        ]
+      ]
+    },
+    "snowmobile-land": {
+      "t": "Prefer someone else to plan it? The Snowmobile Land tour comes with hotel pick-up: 60 or 90 minutes, gear lent, no licence needed; lamb BBQ option. Minimum 2 people.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/snowmobile-land"
+        ]
+      ]
+    },
+    "kiroro": {
+      "t": "There's a Kiroro bus + 6-hour lift pass package: 7:00 from Sapporo Station, with Fast Track on the gondola before it opens.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/kiroro"
+        ]
+      ]
+    },
+    "takino": {
+      "t": "Entry to Takino Snow World is free; this package adds snow-wear rental, so you can go in normal clothes.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/takino"
+        ]
+      ]
+    },
+    "shikotsu-ice": {
+      "t": "Prefer not to drive? There's a Lake Shikotsu Ice Festival half-day tour: 15:00 from Sapporo, back about 20:00, festival entry included.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/shikotsu-ice"
+        ]
+      ]
+    },
+    "ishikari-snowshoe": {
+      "t": "The Ishikari coast snowshoe walk is on Klook: private group of 2-6, hotel pick-up at 9:00, onigiri picnic, back at 14:00.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/ishikari-snowshoe"
+        ]
+      ]
+    },
+    "bibai-snow-park": {
+      "t": "No car? There's a day tour from Sapporo with Otaru Canal, Bibai Snow Park and Shiroi Koibito Park: 10 hours, and it needs at least 4 people to run.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/bibai-snow-park"
+        ]
+      ]
+    },
+    "koyasan": {
+      "t": "Going up for the day? The Koyasan World Heritage ticket bundles the return train from Osaka with two days of mountain buses, so you're not buying a bus fare at every stop.",
+      "opts": [
+        [
+          "See the ticket on Klook",
+          "https://japanbystation.com/go/klook/koyasan"
+        ]
+      ]
+    },
+    "kinosaki-onsen": {
+      "t": "Prefer someone else to plan it? There's a Kinosaki Onsen crab lunch day tour: 07:30 to 18:45 from Osaka, with 1 h 20 in Kinosaki; Japanese-speaking guide, bath tickets extra.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/kinosaki-onsen"
+        ]
+      ]
+    },
+    "kusatsu-onsen": {
+      "t": "Coming from Karuizawa? The Kusakaru bus Karuizawa ↔ Kusatsu Onsen sells a one-way ticket you can book in English; if a bus is full, take the next one.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/kusatsu-onsen"
+        ]
+      ]
+    },
+    "nikko": {
+      "t": "Prefer someone else to plan it? There's a Nikko + Kegon Falls day tour from Tokyo: Toshogu, Lake Chuzenji and the falls; from January on Tuesdays, Thursdays and Saturdays.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/nikko"
+        ]
+      ]
+    },
+    "yakatabune": {
+      "t": "The yakatabune dinner cruise for two is on Klook: 90 minutes on Tokyo Bay, sukiyaki and live shamisen.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/yakatabune"
+        ]
+      ]
+    },
+    "yeti": {
+      "t": "There's a Yeti snow day from Shinjuku: sledding, a 2-hour first lesson or a ski pass at the foot of Mt Fuji, with the round-trip bus.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/yeti"
+        ]
+      ]
+    },
+    "fujiten": {
+      "t": "There's a Fujiten snow play + Oishi Park tour: ski, board or sled on Fuji's north side, then Fuji across Lake Kawaguchi; about 11 hours.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/fujiten"
+        ]
+      ]
+    },
+    "iwappara": {
+      "t": "Iwappara is easier as a tour from Tokyo: there's an Iwappara ski and sledding day trip. Book once the slopes are open.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/iwappara"
+        ]
+      ]
+    },
+    "gala-yuzawa": {
+      "t": "Rather sort it before you leave Tokyo? GALA Yuzawa lift tickets with rental options can be booked in English and shown on your phone; compare with the resort's own web price first.",
+      "opts": [
+        [
+          "See prices on Klook",
+          "https://japanbystation.com/go/klook/gala-yuzawa"
+        ]
+      ]
+    },
+    "aqua-liner": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Aqua-Liner (a ¥2,000 ticket) along with the subway and other sights.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "gozabune": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass covers the Gozabune boat (a ¥1,800 ticket) along with the subway and other sights.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "hep-five-wheel": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the HEP FIVE Ferris wheel (a ¥1,000 ride) along with the subway and other sights.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "osaka-history-museum": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the Osaka Museum of History's regular exhibition along with the subway and other sights, such as the Osaka Castle keep close by.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "shitennoji": {
+      "t": "Doing a full sightseeing day? Shitennoji is on the Osaka Amazing Pass's list of included sights, along with the subway, Tsutenkaku and Tennoji Zoo nearby.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "osaka-food-tour": {
+      "t": "If you'd like a guide to order for you: there are Osaka food tours on Klook where a local guide takes you round and explains what you're eating.",
+      "opts": [
+        [
+          "See Osaka food tours on Klook",
+          "https://japanbystation.com/go/klook/osaka-local-markets"
+        ]
+      ]
+    },
+    "tennoji-zoo": {
+      "t": "Doing a full sightseeing day? Tennoji Zoo is on the Osaka Amazing Pass's list of included sights, along with the subway, Shitennoji and Tsutenkaku nearby.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "osaka-housing-museum": {
+      "t": "Doing a full sightseeing day? The Osaka Museum of Housing and Living is on the Osaka Amazing Pass's list of included sights, along with the subway (the museum itself is closed until 5 January 2027).",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "sakishima-observatory": {
+      "t": "If you'd rather have the ticket sorted before you go, Sakishima Cosmo Tower Observatory tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/sakishima-observatory"
+        ]
+      ]
+    },
+    "tokyo-city-view": {
+      "t": "If you'd rather have the ticket sorted before you go, Tokyo City View tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/roppongi-hills-view"
+        ]
+      ]
+    },
+    "tsutenkaku": {
+      "t": "If you'd rather have the ticket sorted before you go, Tsutenkaku admission tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/tsutenkaku"
+        ]
+      ]
+    },
+    "castle-illuminage": {
+      "t": "If you'd rather have the ticket sorted before you go, Osaka Castle Illuminage tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/castle-illuminage"
+        ]
+      ]
+    },
+    "sagano-romantic-train": {
+      "t": "If you'd rather have the ticket sorted before you go, Sagano Romantic Train tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/sagano-romantic-train"
+        ]
+      ]
+    },
+    "kyoto-kimono": {
+      "t": "Want the booking done before you arrive? A one-day kimono rental at Yumeyakata, one of the shops in our guide, is on Klook.",
+      "opts": [
+        [
+          "See the kimono rental on Klook",
+          "https://japanbystation.com/go/klook/kimono-kyoto"
+        ]
+      ]
+    },
+    "santa-maria-cruise": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass includes the Santa Maria day cruise (a ¥2,000 ticket) along with the subway and other sights.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "fuji-panoramic-ropeway": {
+      "t": "If you'd rather have the ticket sorted before you go, the Mt. Fuji Panoramic Ropeway round trip is on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/fuji-panoramic-ropeway"
+        ]
+      ]
+    },
+    "fushimi-inari": {
+      "t": "Going on to Fushimi's sake district after the shrine? There are sake tours there with an English-speaking guide.",
+      "opts": [
+        [
+          "See sake tours on Klook",
+          "https://japanbystation.com/go/klook/fushimi-inari-and-sake-district-which"
+        ]
+      ]
+    },
+    "abeno-harukas": {
+      "t": "If you'd rather have the ticket sorted before you go, HARUKAS 300 observatory tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/harukas-300"
+        ]
+      ]
+    },
+    "hozugawa-boat": {
+      "t": "If you'd rather have the boat sorted before you go, the Hozugawa river boat ride from Kameoka to Arashiyama is on Klook.",
+      "opts": [
+        [
+          "See the boat ride on Klook",
+          "https://japanbystation.com/go/klook/hozugawa-boat"
+        ]
+      ]
+    },
+    "harry-potter-studio": {
+      "t": "If you'd rather have the ticket sorted before you go, Warner Bros. Studio Tour Tokyo – The Making of Harry Potter tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/harry-potter-studio-tour"
+        ]
+      ]
+    },
+    "rokko-snow": {
+      "t": "If you'd rather have it sorted before you go, Rokkosan Snow Park admission is on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/rokko-snow"
+        ]
+      ]
+    },
+    "tokyo-disneysea": {
+      "t": "If you'd rather have the ticket sorted before you go, the Tokyo Disney Resort 1-day passport is on Klook.",
+      "opts": [
+        [
+          "See the 1-day passport on Klook",
+          "https://japanbystation.com/go/klook/tokyo-disneyland"
+        ]
+      ]
+    },
+    "zeniarai-benten": {
+      "t": "Coming to Kamakura from Tokyo with Enoshima on the same trip? The digital Enoshima-Kamakura Freepass is on Klook.",
+      "opts": [
+        [
+          "See the Freepass on Klook",
+          "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+        ]
+      ]
+    },
+    "tokyo-go-kart": {
+      "t": "If your permit is sorted, the Akihabara street go-kart tour can be booked in English on Klook.",
+      "opts": [
+        [
+          "See the go-kart tour on Klook",
+          "https://japanbystation.com/go/klook/tokyo-go-kart"
+        ]
+      ]
+    },
+    "fukuoka-tower": {
+      "t": "If you'd rather have the ticket sorted before you go, Fukuoka Tower tickets are on Klook. Read what the listing includes and compare it with the counter price.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/fukuoka-tower"
+        ]
+      ]
+    },
+    "teamlab-forest-fukuoka": {
+      "t": "teamLab Forest Fukuoka tickets are on Klook, in English. Check the date rule on the listing and compare it with the price above.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/teamlab-forest-fukuoka"
+        ]
+      ]
+    },
+    "yufuin": {
+      "t": "Would you rather not plan trains and buses? Day tours from Fukuoka that include Yufuin are on Klook; check the stop list and how long you get in Yufuin itself.",
+      "opts": [
+        [
+          "See the Yufuin day tour on Klook",
+          "https://japanbystation.com/go/klook/yufuin-day-tour"
+        ]
+      ]
+    },
+    "beppu-hells": {
+      "t": "Doing Beppu plus Nagasaki or Kumamoto? The JR Kyushu Rail Pass (Northern Kyushu) covers the Sonic and is on Klook; on Beppu alone, the online train fare is cheaper.",
+      "opts": [
+        [
+          "See the Northern Kyushu pass on Klook",
+          "https://japanbystation.com/go/klook/kyushu-rail-pass"
+        ]
+      ]
+    },
+    "nagasaki-day-trip": {
+      "t": "Doing Nagasaki plus Beppu or another Kyushu trip? The JR Kyushu Rail Pass (Northern Kyushu) covers both Kamome trains and is on Klook; for Nagasaki alone, JR Kyushu's online fare is cheaper.",
+      "opts": [
+        [
+          "See the Northern Kyushu pass on Klook",
+          "https://japanbystation.com/go/klook/kyushu-rail-pass"
+        ]
+      ]
+    },
+    "takeo-onsen": {
+      "t": "Going on to Nagasaki and other Kyushu towns? The JR Kyushu Rail Pass (Northern Kyushu) covers the Relay Kamome to Takeo-Onsen and is on Klook; for one trip, compare it with the online fares.",
+      "opts": [
+        [
+          "See the Northern Kyushu pass on Klook",
+          "https://japanbystation.com/go/klook/kyushu-rail-pass"
+        ]
+      ]
+    },
+    "kawaguchi-bike": {
+      "t": "Doing Lake Kawaguchi plus a second trip such as Nikko or GALA Yuzawa within three days? The JR TOKYO Wide Pass covers JR East limited expresses and the Fujikyu line to Kawaguchiko (get a Fuji Excursion seat ticket before boarding) and is on Klook; for Kawaguchiko alone it doesn't pay, so compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "churaumi-aquarium": {
+      "t": "Rather not do the long bus ride on your own? There's a day bus tour from Naha that stops at Churaumi Aquarium. Check the stop list and how long you get at the aquarium.",
+      "opts": [
+        [
+          "See the bus tour on Klook",
+          "https://japanbystation.com/go/klook/churaumi-bus-tour"
+        ]
+      ]
+    },
+    "okinawa-world": {
+      "t": "Okinawa World tickets are on Klook. Read which areas the listing covers (the cave, the village, the habu park) and compare it with the counter price.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/okinawa-world"
+        ]
+      ]
+    },
+    "kerama-islands": {
+      "t": "The other way to see the Kerama sea: a snorkelling boat tour from Naha that comes back the same day. Read which months it runs, what's included and what happens when the sea is rough.",
+      "opts": [
+        [
+          "See the Kerama day tour on Klook",
+          "https://japanbystation.com/go/klook/kerama-snorkel-tour"
+        ]
+      ]
+    },
+    "zamami-whale-watching": {
+      "t": "Only half a day for whales? Whale watching cruises from Naha are on Klook; read the season dates, the boat time and what the listing says about days with no whales or rough sea.",
+      "opts": [
+        [
+          "See whale watching on Klook",
+          "https://japanbystation.com/go/klook/okinawa-whale-watching"
+        ]
+      ]
+    },
+    "hilton-tokyo": {
+      "t": "Want to see inside before you decide? All the room photos, sizes and tonight's prices are on Expedia. With kids, look at the twin rooms first.",
+      "opts": [
+        [
+          "See room photos and prices",
+          "https://japanbystation.com/go/expedia/hilton-tokyo"
+        ]
+      ]
+    },
+    "kouri-manzamo": {
+      "t": "No car? A day bus tour from Naha covers the north. Check the stop list first: not every tour crosses to Kouri Island, and the minutes at each stop are fixed.",
+      "opts": [
+        [
+          "See the bus tour on Klook",
+          "https://japanbystation.com/go/klook/churaumi-bus-tour"
+        ]
+      ]
+    },
+    "legoland-japan": {
+      "t": "LEGOLAND Japan's 1-Day ticket is on Klook, in English and in your own currency. Read the listing before you pay: it should say whether the ticket is for a fixed date, which ages count as a child and how you enter with it. Then compare the price for your date with the park's own price.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/legoland-japan"
+        ]
+      ]
+    },
+    "nagoya-aquarium": {
+      "t": "Like to have the ticket ready before you go? Port of Nagoya Public Aquarium tickets are on Klook; read what the listing includes and compare it with the counter price.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/nagoya-aquarium"
+        ]
+      ]
+    },
+    "akihabara": {
+      "t": "If your driving permit is sorted, the Akihabara street go-kart tour starts here and can be booked in English on Klook.",
+      "opts": [
+        [
+          "See the go-kart tour on Klook",
+          "https://japanbystation.com/go/klook/tokyo-go-kart"
+        ]
+      ]
+    },
+    "shinsekai": {
+      "t": "Going up Tsutenkaku, the tower in the middle of Shinsekai? Admission tickets are on Klook.",
+      "opts": [
+        [
+          "See Tsutenkaku tickets on Klook",
+          "https://japanbystation.com/go/klook/tsutenkaku"
+        ]
+      ]
+    },
+    "takayama-day-trip": {
+      "t": "Starting from Kanazawa instead of Nagoya? A day bus tour that visits both Shirakawa-go and Takayama can be booked in English on Klook.",
+      "opts": [
+        [
+          "See the day tour on Klook",
+          "https://japanbystation.com/go/klook/shirakawago-from-kanazawa"
+        ]
+      ]
+    },
+    "fuji-q-highland": {
+      "t": "Going for the big coasters? The Fuji-Q Highland ticket can be booked in English on Klook. Check the date's price and the park's calendar first: passes aren't refunded if weather stops the rides.",
+      "opts": [
+        [
+          "See Fuji-Q tickets on Klook",
+          "https://japanbystation.com/go/klook/fuji-q-highland"
+        ]
+      ]
+    },
+    "edo-wonderland": {
+      "t": "Coming from Tokyo in winter? A 2-day tour on Klook stops at Edo Wonderland on the way to Ginzan Onsen's snowy street and the Zao snow monsters, with a night at a hot-spring hotel. Check the day's stops in the listing before you book.",
+      "opts": [
+        [
+          "See the 2-day tour on Klook",
+          "https://japanbystation.com/go/klook/tokyo-winter-unique-things-to-book"
+        ]
+      ]
+    },
+    "fukuoka-strawberry-picking": {
+      "t": "No car? There's a day tour from Fukuoka that goes to a strawberry farm, then Yanagawa and the Tosu outlet mall. It runs with strawberries from January to April; pick the strawberry route.",
+      "opts": [
+        [
+          "See the strawberry tour on Klook",
+          "https://japanbystation.com/go/klook/fukuoka-strawberry"
+        ]
+      ]
+    },
+    "tateyama-snow-wall": {
+      "t": "Rather not piece the mountain transport together? There's a 2-day tour from Nagoya with the snow wall and the Kamikochi valley.",
+      "opts": [
+        [
+          "See the 2-day tour from Nagoya on Klook",
+          "https://japanbystation.com/go/klook/snow-wall-nagoya"
+        ],
+        [
+          "See the 1-day tour from Kanazawa on Klook",
+          "https://japanbystation.com/go/klook/snow-wall-kanazawa"
+        ]
+      ]
+    },
+    "nabana-no-sato": {
+      "t": "Coming from Osaka? There's a day tour with an English-speaking guide that does strawberry picking in Shiga, the Nagashima outlet mall and the lights here in the evening.",
+      "opts": [
+        [
+          "See the day tour from Osaka on Klook",
+          "https://japanbystation.com/go/klook/osaka-strawberry-nabana"
+        ]
+      ]
+    }
   }
- }
 }

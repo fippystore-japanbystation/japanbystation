@@ -190,6 +190,18 @@ add("mojiko-retro", "Mojiko Retro (an old trading port on the Kanmon Strait)", "
     av=A(price="Free to walk; each building sets its own fee", status="partial", checked="2026-12-25", src=MJ, note="From crossroadfukuoka.jp (spot 13184 + Mojiko article) and mojiko.info access page, read 25 Dec. Hours and fees vary by building; the pages don't list them."),
     q="門司港駅")
 
+
+# 30 Dec 00:16 (Ling: February-April things to do that are not all cherry blossom; fruit picking)
+SB = "https://www.crossroadfukuoka.jp/en/articles/fruitpicking"
+add("fukuoka-strawberry-picking", "Strawberry picking near Fukuoka (all you can eat)", "experience", "Yame & Kurume", FT1,
+    "Walk into a warm greenhouse and eat strawberries straight off the plant, including Amaou, the big sweet one that only grows in Fukuoka.",
+    "At the farms we checked, adults pay about ¥2,000 to ¥2,800 and children less. Prices often drop in April and May, when the season winds down. Amaou is the one to look for, and some farms grow several kinds side by side so you can taste the difference. Many farms want a booking, and some close early when the ripe berries run out, so mornings are the safer choice. Not here in spring? The same area has blueberry picking in July and August, figs from August to October, and mandarins in autumn.",
+    "About an hour at the farm; a full day with a tour", ["food", "fruit", "spring", "winter", "kids", "family", "couples", "indoor", "rainy", "daytrip"], al=["strawberry picking", "ichigo-gari", "いちご狩り", "Amaou", "あまおう", "fruit picking", "strawberry farm Fukuoka"],
+    car=True, tt="Yame is south of Fukuoka city; farms are a drive from the nearest station, or go by day tour from Fukuoka",
+    hl=["All you can eat for 30 to 60 minutes, depending on the farm", "Amaou strawberries only grow in Fukuoka", "Farms we checked: about ¥2,000 to ¥2,800 for adults, less for children", "In greenhouses, so rain is fine", "Other seasons: blueberries July and August, figs August to October"],
+    av=A(open=[["2027-01-03", "2027-05-15"]], hours="Most farms open in the morning and stop when the ripe berries run out", price="About ¥2,000–2,800 for adults at the farms we checked, by farm and month", reserve="recommended", rnote="Many farms want a booking, and weekends fill up.", status="partial", checked="2026-12-30", src=SB, note="Seasons differ by farm: some open in December, many run to mid or late May."),
+    season="January to mid-May", months=[1, 2, 3, 4, 5], q="べんがら村 八女市", img=("/discover/art/pl-fukuoka-strawberry-picking.webp", "Photo: Masahiko OHKUBO, CC BY 2.0, via Wikimedia Commons (a farm on Awaji Island)"))
+
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
     ("st-hakata", "Hakata Station", "Hakata", "hakata-station-which-exit", "JR and Shinkansen, the Kuko subway to the airport (about 5 min) and Hakata Bus Terminal for Dazaifu and Fukuoka Tower.", ["Hakata Station", "Hakata"], "博多駅"),
