@@ -184,3 +184,6 @@ MONETIZE SCREEN (Ling's phone, 30 Dec 07:48): the Page is on the "Content moneti
 31 DEC REELS: do not use AI bubble / AI spending on 31 Dec (text 08:30 has it).
 
 WAITLIST: Ling did NOT send the form (30 Dec 07:50); the system put the Page on the waitlist by itself. At 1,000 followers only check whether the form is still offered; remind him only if it is.
+
+SEEN 30 Dec 07:58: El Nino 92K views, 1.8K reactions, 30 comments, 333 shares; planet 6.8K; the three newer Reels of 29 Dec 912 / 317 / 119 (which is which: check in the 09:15 report). So all four cinematic Reels of 29 Dec got some push.
+COMMENTS (30): about a third are prayers, several are politics or insults, few real questions; one says the voice has a mainland accent. Proposal sent to Ling 30 Dec: hand-made replies 3 times a day to real questions and good points only, a like for kind words, hide vulgar insults, no reply to politics; NOTHING is sent until he says yes to the wording.
