@@ -35,14 +35,14 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 |---|---|---|---|---|---|---|---|---|
 | 26 Dec 10:00 | flat paper (not counted) | chocolate dearer, cocoa cheaper | 213 | 192 | 54 | 5 s | | 1 / 0 / 1 |
 | 26 Dec 18:00 | 3D character (not counted) | AI conscious? | 243 | 202 | 94 | 11 s | | 1 / 0 / 0 |
-| 27 Dec 10:00 | paper cut-out | chip tracker law | | | | | | |
-| 27 Dec 14:15 | paper cut-out | AI experts quit | | | | | | |
-| 27 Dec 18:00 | paper cut-out | Cybercab without steering wheel | | | | | | |
-| 27 Dec 20:30 | cinematic 2D animation | OpenAI data centre paused | | | | | | |
-| 28 Dec 10:00 | paper cut-out | countries slowly disappearing (sad) | | | | | | |
-| 28 Dec 14:15 | paper cut-out | artificial sun 5.5 h (wonder) | | | | | | |
-| 28 Dec 18:00 | cinematic 2D animation | record El Nino, drought (worry) | | | | | | |
-| 28 Dec 20:30 | paper cut-out | 50,000 humanoid robots (surprise + a little fear) | | | | | | |
+| 27 Dec 10:00 | paper cut-out | chip tracker law | 5 | 4 | 3 | 13 s | | 0 |
+| 27 Dec 14:15 | paper cut-out | AI experts quit | 232 (28 Dec) | 205 | | 11 s | | |
+| 27 Dec 18:00 | paper cut-out | Cybercab without steering wheel | 6 | 4 | 6 | 28 s | | 0 |
+| 27 Dec 20:30 | cinematic 2D animation | OpenAI data centre paused | 842 | 613 (28 Dec) | | 20 s | | follows 3 |
+| 28 Dec 10:00 | paper cut-out | countries slowly disappearing (sad) | 2 | 2 | 1 | 3 s | | 0 |
+| 28 Dec 14:15 | paper cut-out | artificial sun 5.5 h (wonder) | 5 | 4 | 0 | 2 s | | 0 |
+| 28 Dec 18:00 | cinematic 2D animation | record El Nino, drought (worry) | 8,722 (15 h) | 8,052 | 4,376 | 27 s | 0:02 | 65 / 3 / 21 |
+| 28 Dec 20:30 | paper cut-out | 50,000 humanoid robots (surprise + a little fear) | 1 | 1 | 1 | 28 s | | 0 |
 | 29 Dec 10:00 | cinematic 2D animation | planet radio signal, Beta Pictoris b (wonder) | | | | | | |
 | 29 Dec 14:15 | cinematic 2D animation | Neuralink, games by thought (moved) | | | | | | |
 | 29 Dec 18:00 | cinematic 2D animation | AI is short of electricians (surprise; survey pick) | | | | | | |
@@ -157,3 +157,6 @@ TAIWAN AFFILIATE research 29 Dec: plan = after 500 followers, iChannels 通路�
 Status 29 Dec 08:25: ALL FIVE CONFIRMED scheduled in the n8n state (07:55-08:15, 1 try each; posts 122103572319597536, ...574743..., ...582051..., ...584877..., ...587775...). Facebook Planner not used: the browser profile was Japan by Station and was left alone. The closed pane opens its first page in the tab seed; it was set back to http://localhost:5678.
 
 29 Dec 09:05: Cuba strike text was moved away by my mistake and put back to 29 Dec 16:00: a big world event is wanted, only politician talk is not (GUIDE 11y).
+
+REPORT 29 Dec 09:20. Texts of 28 Dec (views/viewers): 08:30 Taiwan drones 19/3, 12:30 chip bill and Taiwan 13/3, 16:00 Cuba tankers 19/4, 19:30 AI hack 13/2, 21:30 cell 7/5. Followers 24 (4 the day before), 21 from the El Nino Reel. All views 98.7% from the Reels feed.
+ZERO-VIEW PROBLEM IS BACK: 3 of 4 Reels of 28 Dec got 1-5 views (27 Dec: 2 of 4; 26 Dec: 0 of 2). Two possible reasons, not proven: (a) paper style, (b) a new Page gets only 1-2 Reels a day pushed, the rest wait. TEST = 29 Dec: all four are cinematic. If again only 1-2 are pushed, the reason is the NUMBER of Reels: then propose 2 a day to Ling.

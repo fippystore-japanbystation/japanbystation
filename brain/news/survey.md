@@ -18,3 +18,11 @@ How (about 15 minutes, once each morning with the 09:15 report):
 | unusual_whales: US first-time buyers are 40 | 185K views, 3,384 likes | 80-133K views, 357-820 likes | Old news (NAR 5 Nov, 40 also last year); with a mortgage 38 | only if a Taiwan figure is found |
 | OpenAI agents' 'daughter' | 15K vs 9-11K | | Futurism says the story was wrong: 'how a false AI story spreads' | needs checking |
 Seen but not for us: Trump on the Fed, Cuba, box office, futures.
+
+## 29 Dec 2026 (round 2; X only, Hacker News list not reachable today)
+| Post | Numbers | Same account otherwise | Our angle | Status |
+|---|---|---|---|---|
+| SemiAnalysis: 228 new AI models in Q4 2026 (118 in Q3, 61 in Q2), about 3 a day | 68K views, 445 likes, 126 saves | 35-49K views, 92-249 likes | Making a model got easy, earning from it did not: who uses three new models a day, who pays, what happens to those nobody uses? Check the count method and a second source | PICK: Reel 30 Dec (if it verifies) |
+| Kobeissi / Benioff: AI-assisted break-ins 91 times as many in November as in July (CrowdStrike) | 125K views, 500 likes | 78-151K | We told an AI hack story on 28 Dec; later as a Reel: what ordinary people should do | reserve |
+| Hedgie: Deel sells a service that handles firing workers (5% of salary a year) | 10.7K, normal for the account | 9-15K | A company that earns when others fire people | idea for a text, brand story = text only |
+Not for us: Fed bets, Burry, options, Cuba drone pictures.
