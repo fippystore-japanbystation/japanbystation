@@ -101,7 +101,7 @@ add("yoichi-station", "Yoichi Station", "station", "Yoichi", "yoichi-whisky-dist
 
 # ---------------- Sapporo ----------------
 SD = "sapporo-in-december-2026"
-add("white-illumination", "Sapporo White Illumination", "event", "Sapporo", SD,
+add("white-illumination", "Sapporo White Illumination", "event", "Sapporo", "sapporo-winter-activities-to-book",
     "Japan's first illumination, in Odori Park until 25 December; Ekimae-dori stays lit until 11 February.",
     "The organisers call it Japan's first illumination: it began in 1981 with about 1,000 bulbs. In 2026, its 46th year, Odori Park is lit until 25 December, and the lights along Ekimae-dori, above the Chi-Ka-Ho walkway, stay on until 11 February 2027. The Red Brick Office joins this year, lit in blue.",
     "Evening", ["free", "nocar", "illumination", "romantic", "night"], al=["White Illumination", "Sapporo White Illumination", "illumination"], geo="odori-park",
@@ -126,7 +126,7 @@ add("maruyama-park", "Maruyama Park", "nature", "Sapporo", "hokkaido-cherry-blos
     "Sapporo's cherry-blossom picnic spot, on the edge of the Maruyama forest, with about 120 trees that run straight into Hokkaido Shrine's grounds. Maruyama-koen subway station is close by.",
     "1 hour", ["nocar", "free", "nature", "sakura"], al=["Maruyama", "Maruyama-koen"],
     av=A(price="Free", status="partial", src="hokkaido-cherry-blossom-may-goryokaku-matsumae", note="A public park.", events=[E("Cherry blossom", "2027-04-20", "2027-05-12", "Full bloom 24 Apr in 2026 (normal 6 May)", True)]))
-add("nakajima-park", "Nakajima Park", "sight", "Sapporo", SD,
+add("nakajima-park", "Nakajima Park", "sight", "Sapporo", "sapporo-half-day-winter-ski-jump-sleigh-skiing",
     "In January, SNOWFISH: big balloon creatures that light up and react to people.",
     "A park south of Susukino. From 9 to 28 January 2027 it hosts SNOWFISH by the art group ENESS: big balloon creatures with large eyes whose light and sound react to people, some of which you can walk inside.",
     "1 hour", ["nocar", "free", "kids", "illumination"], al=["Nakajima Koen", "SNOWFISH"],
@@ -136,7 +136,7 @@ add("t38", "T38 Observation Deck (JR Tower)", "views", "Sapporo", "sapporo-stati
     "The observation deck on the 38th floor of JR Tower, right above Sapporo Station. It stays open until 22:00, so you can see the city's lights and the snowy grid of streets on your first night without leaving the station.",
     "1 hour", ["views", "night", "nocar", "indoor", "rainy"], al=["T38", "JR Tower", "JR Tower observation"], t=3, tt="In the station building",
     av=A(hours="Until 22:00 (last entry 21:30)", status="partial", checked="2026-11-25", src="sapporo-station-which-exit"))
-add("red-brick-office", "Red Brick Office (Former Hokkaido Government Office)", "sight", "Sapporo", SD,
+add("red-brick-office", "Red Brick Office (Former Hokkaido Government Office)", "sight", "Sapporo", "sapporo-winter-activities-to-book",
     "The former Hokkaido Government building, lit in blue for the 2026 illumination.",
     "The red-brick former Hokkaido Government building, a few minutes' walk from Sapporo Station. In winter 2026 it joins the White Illumination for the first time, lit in blue after dark, with Akapla, the plaza in front, wrapped in lights.",
     "30 min", ["free", "nocar", "photo", "history", "illumination"], al=["Red Brick Office", "Former Hokkaido Government Office", "Akarenga"],

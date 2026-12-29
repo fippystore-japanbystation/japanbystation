@@ -113,10 +113,11 @@
   "tt": "Tour with hotel pick-up by shuttle bus; the operator emails your pick-up time the day before",
   "price": "From about US$116 on Klook, minimum 2 people",
   "hl": [
-   "About 90 km of dedicated snowmobile course",
-   "No licence needed: you ride behind a guide",
-   "60- or 90-minute rides",
-   "Jacket, trousers, boots, helmet and gloves are lent"
+   "About 90 km of dedicated snowmobile course in the hills west of Sapporo",
+   "No licence needed: first-timers ride out behind a guide",
+   "60- or 90-minute rides; jacket, trousers, boots, helmet and gloves are lent",
+   "Add-on worth having: a lamb barbecue (Genghis Khan) out in the snow",
+   "Hotel pick-up tours; the Klook package needs at least 2 people"
   ],
   "src": "sapporo-snow-fun-without-skiing"
  },
@@ -126,7 +127,15 @@
  },
  "t38": {
   "tt_force": "38th floor of JR Tower, above the platforms: you don't leave Sapporo Station",
-  "src": "sapporo-station-which-exit"
+  "src": "sapporo-station-which-exit",
+  "hl": [
+   "Observation deck on the 38th floor of JR Tower, right above Sapporo Station",
+   "Open until 22:00 (last entry 21:30): see Sapporo lit up on your first night",
+   "Adults ¥740",
+   "Easy-to-miss entrance: Stellar Place's Center Elevator II up to the East 6F entrance",
+   "About an hour is enough"
+  ],
+  "price": "Adults ¥740"
  },
  "wakasagi-barato": {
   "tt": "Meet at the Lawson on the ground floor of Sapporo L-Plaza, about 5 minutes' walk from Sapporo Station by Exit 12 on the north side; the van takes about 30 minutes",
@@ -214,7 +223,9 @@
   "hl": [
    "Sleds and tubes, no skiing needed",
    "Day tour with Otaru and Shiroi Koibito Park: about 10 hours, about US$53",
-   "The tour needs at least 4 people to run"
+   "In Otaru, walk the canal or pick the aquarium instead (our choice with kids)",
+   "The day ends at Shiroi Koibito Park, where Hokkaido's white-chocolate biscuits are made",
+   "The tour needs at least 4 people to run, so book a few days ahead"
   ],
   "src": "sapporo-winter-day-trips-to-book",
   "watch": "The day tour needs at least 4 people to run, so book a few days ahead."
@@ -431,5 +442,25 @@
   ],
   "src": "otaru-from-sapporo-half-day-or-overnight",
   "watch": "It's about 7–9 minutes' walk from the station with luggage."
+ },
+ "airport-onsen": {
+  "hl": [
+   "A real hot spring on the 4th floor of the domestic terminal",
+   "Open 10:00 until 9:00 the next morning (last entry 7:30)",
+   "¥2,600 (elementary-school children ¥1,300, younger free), towels and a robe included",
+   "After 1:00 it's ¥2,000 more: you rest in a reclining chair, not a bed",
+   "No tattoos, and no stickers that look like tattoos"
+  ],
+  "src": "new-chitose-airport-before-your-flight-home"
+ },
+ "royce-world": {
+  "hl": [
+   "A working chocolate factory behind glass, 3rd floor of the building joining the two terminals",
+   "Free, and you don't book",
+   "Factory 8:30–17:30; bakery from 9:00; shop 8:00–19:00",
+   "A small cacao museum and chocolate tins from around the world",
+   "A corridor with windows, not a tour: about 20 minutes, more with kids"
+  ],
+  "src": "new-chitose-airport-before-your-flight-home"
  }
 }
