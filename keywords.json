@@ -13075,6 +13075,39 @@
   },
   "region": "kyoto"
  },
+ "HAKODATEWINTER": {
+  "url": "https://japanbystation.com/hakodate-winter-things-to-book",
+  "title": "Hakodate in Winter: What to Book. Mt Hakodate After Dark, Goryokaku's Star in the Snow, the Morning Market With a Local, and the 2-Day Tour From Sapporo",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Hakodate in winter: the night view from Mt Hakodate by ropeway, the star fort under snow from Goryokaku Tower, the morning market with a local guide, and a 2-day tour from Sapporo. What each feels like, the timing, the catch.",
+    "A little of what's inside: Hakodate in winter: the night view from Mt Hakodate by ropeway, the star fort under snow from Goryokaku Tower, the morning market with a local guide, and a 2-day tour from Sapporo. What each feels like, the timing, the catch.",
+    "What you'll find in there: Hakodate in winter: the night view from Mt Hakodate by ropeway, the star fort under snow from Goryokaku Tower, the morning market with a local guide, and a 2-day tour from Sapporo. What each feels like, the timing, the catch."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Hakodate winter bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Hakodate winter bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://www.klook.com/en-US/activity/45064-goryokaku-tower-ticket-hokkaido/",
+   "opts": [
+    [
+     "Goryokaku Tower above the snowy star fort",
+     "https://www.klook.com/en-US/activity/45064-goryokaku-tower-ticket-hokkaido/"
+    ],
+    [
+     "The morning market with a local guide",
+     "https://www.klook.com/en-US/activity/224036-hakodate-morning-market-1-5-hour-private-food-tour/"
+    ],
+    [
+     "2 days from Sapporo via Lake Toya",
+     "https://www.klook.com/en-US/activity/198570-2days-sapporo-hakodate-no-hotel-lakes-volcanoes-night-views-seafood/"
+    ]
+   ]
+  },
+  "region": "hokkaido"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
