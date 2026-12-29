@@ -168,3 +168,5 @@ ZERO-VIEW PROBLEM IS BACK: 3 of 4 Reels of 28 Dec got 1-5 views (27 Dec: 2 of 4;
 | 14:15 | y: one-person companies | [AI] | admiration | Stripe blog on solo founders (only Atlas users: 63%, -23% / +19%, 34x -> 61x, 10 vs 3 countries, B2B 4x+, 30% vs 8%, teams +53%); Gigazine, cw.com.tw 5143700 (US$1m more than doubled, US$10m about tripled 2023-25) |
 | 18:00 | z: food after El Nino (follow-up of the hit) | [industry] | heavy heart | FAO 4 Dec (reliefweb), PNA/Anadolu 24 Dec, Manila Times 25 Dec, invezz 17 Dec, commoditylens (World Bank, USDA): Thai rice US$512, India monsoon 87%, 154 -> 147 Mt, 35%, 11% traded, palm oil +9.6%, fishmeal US$3,450, stocks 979.9 Mt, food +7% 2027, +49m people |
 | 20:30 | o: US and China to the Moon | [invention] | looking forward | phys.org / NST 24-25 Dec, Science 23 Aug, space.com, Artemis pages: Artemis II Apr 2026, III 2027 docking, IV 2028; China before 2030, Chang'e-7 stopped 23 Aug -> 2027; bases ~2030 / 2035 |
+
+COMMENT REPLIES (Ling, 29 Dec 13:55): the El Nino comment 'why the Pacific, not the Atlantic?' needs NO reply. Do not ask again. Still no replies to comments unless he says yes.
