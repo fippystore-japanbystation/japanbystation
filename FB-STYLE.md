@@ -366,6 +366,20 @@ OWN PAGE 25 Dec: 38 followers (+2). Text posts: Todaiji winter hours (fb-deer-1)
 - 28 Dec · JapanTravel (220K) · "most people stay on the bullet train to <famous city>, getting off one stop early was our best decision" · 532 / 20 / 16 · ~2–3× usual
 - 28 Dec · JapanTravel · "<big station> is practically a city of its own" · 367 / 14 / 46 · ~2× usual, shares high (station pain everyone knows)
 - 28 Dec · JapanTravel · "would you sleep in this former prison?" (a hotel that was a prison until 2017) · 326 / 31 / 37 · ~2× usual, comments high (would-you question)
+- 29 Dec · METHOD: Hokkaido Local Guide read directly (feed stalled after 1 post), japan-guide.com page (stalled after 1 post) + 4 FB post searches ("japan travel january 2027", "japan new year travel tips", "tokyo osaka travel tip", "japan travel tips winter tourists"); personal trip albums and non-English agency posts skipped; search results over-represent older strong posts, so "usual" is rough.
+- 29 Dec · Hokkaido Local Guide (5.3K, usual ≈ 70) · "you can miss <town>'s best night by arriving too early" · 31 / 1 / 3 at hours · too young
+- 29 Dec · Toida Japan Travel (verified) · "planning a Japan trip in 2027? save this calendar" (one calendar image) · 398 / 21 / 164 · ~5× its usual, shares ≈ 40 % of reactions (earlier in Dec)
+- 29 Dec · Toida Japan Travel · "snow in Tokyo? what every tourist should know" (album) · 5 / 1 / 1 · well below usual
+- 29 Dec · DocSammy Travels · "<city> & <region>: 8-day complete itinerary and guide" (long post, album) · 67 / 3 / 79 · shares > reactions
+- 29 Dec · DocSammy Travels · "there's much more to <region> than <its big city>" · 147 / 13 / 8 · reactions high, shares low
+- 29 Dec · Travel to Sendai · "New Year holidays 2026–27 in <city>: things to do + tips" (dated list) · 44 / 1 / 6 · ~usual for a city page
+- 29 Dec · japan-guide.com (104K) · "<month> travel news + our most popular stories of the year" · 23 / 3 · below its recent 37–111
+- 29 Dec · Tokyo Volunteer Guide · "experience New Year preparations at <market street>" · 23 / 3 · usual
+- 29 Dec · Japan.tokyo.official (group, AI-labelled) · "every month in Japan brings a different adventure" (month list) · 8 / 2 · low
+- 29 Dec · Giashin Lor (creator) · "6 things I'm glad I did before my Japan trip" · 20 / 1 / 7 · shares good for a small page
+- 29 Dec · Neo Inn Tengachaya (inn page) · "shopping in <city>? don't miss these 10 spots" (caps headline) · 8 · low
+- 29 Dec · Mild Pimchanok (creator) · "one thing I learned on my last <region> trip: check the weather" · 6 / 2 · low
+Learning 29 Dec (n = 12 / 10 pages): reference posts people keep (calendar, full itinerary) get shares ≥ 40 % of reactions; "what you should know" / teaser lists without a concrete date, time or cost stay low (Toida snow 5, Neo Inn 8, month list 8). Consistent with Profile v1 (concrete line 1 + no link). Our own text posts: 3 practical-with-link in a row at 1–15 views → the E66 calendar card is the next no-link test.
 - 28 Dec · JapanTravel · "three spots, three completely different experiences, all in one prefecture" · 146 / 13 · ~usual
 - 28 Dec · Maha in Japan (creator) · "travel tips for first-time visitors" (list) · 148 / 33 · ~10× her usual (end-of-year planning season lifts generic first-timer lists)
 - 28 Dec · Toida Japan Travel (creator page, AI-labelled) · bold "<capital> travel cheat sheet: explore like a local" · 320 / 75 · high (complete one-city list again, see 27 Dec area overview)

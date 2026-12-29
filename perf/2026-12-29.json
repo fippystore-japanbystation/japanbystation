@@ -1,0 +1,787 @@
+{
+"at": "2026-12-29T12:16:02.399Z",
+"source": "stats webhook jbs-stats-r2x, fetched inside a localhost tab (plain load stalls; ~6 min); compact transcription: ig = [posted_utc, first line, reach, views, saved, shares, likes, comments, avg_watch_s]; fb_posts = first 22 of 40 [posted_utc, first line, reactions, comments, post_media_view, post_clicks, kind]; fb_reels = first 14 of 30 [posted_utc, first line, plays, avg_watch_s, likes]. ga4_2026_12_28 added by the perf run.",
+"ig_account": {
+"followers_count": 1184,
+"media_count": 360
+},
+"fb_page": {
+"followers_count": 42,
+"fan_count": 42
+},
+"ga4_2026_12_28": {
+"sessions": 60,
+"engaged": 34,
+"key_events": 1,
+"channels": {
+"Direct": [
+37,
+"8s",
+1
+],
+"Organic Social": [
+17,
+"2s"
+],
+"AI Assistant": [
+4,
+"17s"
+],
+"Organic Search": [
+1,
+"1m28s"
+],
+"Referral": [
+1,
+"4m06s"
+],
+"Unassigned": [
+1,
+"0s"
+]
+},
+"note": "Cloudflare not read (signed out)"
+},
+"ig": [
+[
+"2026-12-29T11:52",
+"In Harajuku, see the shrine before the shops",
+7,
+12,
+0,
+0,
+0,
+0,
+8.1
+],
+[
+"2026-12-29T10:04",
+"Arima Onsen from Osaka: ¥650 bath or ¥7,920 lunch?",
+148,
+158,
+0,
+0,
+2,
+0,
+4.3
+],
+[
+"2026-12-29T08:17",
+"Dinner in Yokohama Chinatown? 37 min from Shibuya",
+304,
+348,
+1,
+0,
+4,
+0,
+6.2
+],
+[
+"2026-12-29T06:14",
+"3 mistakes tourists make at conveyor-belt sushi",
+1425,
+1592,
+4,
+1,
+6,
+0,
+13.1
+],
+[
+"2026-12-29T04:30",
+"Kyoto kimono rentals go back by 5:30 pm",
+223,
+244,
+0,
+1,
+2,
+0,
+5.6
+],
+[
+"2026-12-29T02:43",
+"Gifts in Osaka? 2 food halls, 1 stop apart",
+1311,
+1498,
+32,
+9,
+9,
+2,
+9.3
+],
+[
+"2026-12-29T01:09",
+"At Fushimi Inari, keep climbing past the first gates",
+323,
+368,
+3,
+1,
+0,
+0,
+10.3
+],
+[
+"2026-12-28T23:32",
+"Is a Shinjuku food tour worth it?",
+204,
+234,
+2,
+0,
+0,
+0,
+4.0
+],
+[
+"2026-12-28T20:23",
+"Osaka at sunset: Umeda Sky or Harukas?",
+275,
+318,
+5,
+0,
+1,
+0,
+6.0
+],
+[
+"2026-12-28T18:54",
+"Kusatsu hot springs? Take the ¥4,000 bus",
+237,
+262,
+2,
+2,
+0,
+0,
+4.5
+],
+[
+"2026-12-28T17:14",
+"Shibuya Sky sold out? Try Tokyo City View",
+253,
+276,
+1,
+0,
+1,
+0,
+5.5
+],
+[
+"2026-12-28T15:29",
+"Dotonbori by boat: is ¥2,000 worth it?",
+231,
+259,
+2,
+0,
+0,
+0,
+4.7
+],
+[
+"2026-12-28T13:32",
+"3 mistakes tourists make on Tokyo's trains",
+1597,
+1830,
+25,
+3,
+17,
+0,
+12.0
+],
+[
+"2026-12-28T11:51",
+"Ghibli Museum tickets? On sale the 10th",
+1301,
+1471,
+27,
+5,
+9,
+0,
+6.6
+],
+[
+"2026-12-28T10:03",
+"Some Osaka hotels say \"near Namba\". BUT which Namba?",
+1730,
+1965,
+34,
+9,
+10,
+2,
+9.9
+],
+[
+"2026-12-28T08:19",
+"Nikko's shrines and frozen falls in one winter day",
+783,
+875,
+10,
+5,
+10,
+0,
+6.5
+],
+[
+"2026-12-28T06:12",
+"3 mistakes tourists make at a Japanese convenience store",
+1928,
+2224,
+25,
+5,
+25,
+0,
+16.0
+],
+[
+"2026-12-28T04:33",
+"Kamakura and Enoshima in one day? Get the ¥1,640 pass",
+1351,
+1580,
+47,
+24,
+23,
+6,
+9.2
+],
+[
+"2026-12-28T02:50",
+"Your USJ ticket won't get you into Mario",
+1535,
+1704,
+12,
+25,
+6,
+0,
+7.6
+],
+[
+"2026-12-28T01:08",
+"Ramen and mentaiko in Fukuoka? Go at breakfast",
+818,
+893,
+11,
+1,
+8,
+0,
+8.4
+],
+[
+"2026-12-27T23:34",
+"Will both suitcases open in your Tokyo hotel room?",
+1085,
+1181,
+1,
+0,
+3,
+0,
+10.9
+],
+[
+"2026-12-27T20:28",
+"Shibuya's food hall deli gets cheaper after 8 pm",
+1767,
+1910,
+44,
+10,
+13,
+0,
+8.2
+],
+[
+"2026-12-27T18:54",
+"Packed vs worth it: lunch in Osaka",
+1168,
+1290,
+21,
+4,
+13,
+5,
+7.8
+],
+[
+"2026-12-27T17:15",
+"2 things you can't bring into Japan",
+3014,
+3650,
+36,
+55,
+20,
+0,
+14.3
+],
+[
+"2026-12-27T15:21",
+"Old Tokyo sweets? 3 for under ¥1,200",
+568,
+633,
+5,
+1,
+4,
+0,
+6.8
+],
+[
+"2026-12-27T13:31",
+"All-you-can-eat lamb in Sapporo: ¥4,500",
+1621,
+1840,
+23,
+14,
+23,
+2,
+7.3
+],
+[
+"2026-12-27T11:53",
+"Changing cities in Japan? Send your suitcase ahead",
+1487,
+1671,
+24,
+17,
+10,
+0,
+7.0
+],
+[
+"2026-12-27T10:07",
+"Packed vs worth it: Hiroshima + Miyajima",
+1558,
+1762,
+28,
+7,
+17,
+0,
+8.3
+],
+[
+"2026-12-27T08:24",
+"One night in Hakone? Don't bring the suitcase",
+1099,
+1216,
+9,
+2,
+4,
+0,
+8.3
+],
+[
+"2026-12-27T06:16",
+"Shopping in Japan? Skip the research",
+835,
+953,
+9,
+1,
+10,
+8,
+6.5
+],
+[
+"2026-12-27T04:33",
+"3 mistakes tourists make at a Japanese restaurant",
+1380,
+1549,
+12,
+2,
+18,
+0,
+11.4
+],
+[
+"2026-12-27T02:48",
+"Okinawa in winter? Skip these 3, go here",
+1041,
+1158,
+20,
+6,
+7,
+2,
+9.8
+],
+[
+"2026-12-27T01:14",
+"Install your Japan eSIM before you fly",
+191,
+220,
+1,
+0,
+0,
+0,
+5.1
+],
+[
+"2026-12-26T23:32",
+"3 mistakes tourists make on the bullet train",
+2548,
+2911,
+81,
+18,
+20,
+4,
+11.9
+],
+[
+"2026-12-26T20:28",
+"Snow day from Tokyo? Train or bus?",
+224,
+265,
+0,
+1,
+1,
+2,
+6.3
+],
+[
+"2026-12-26T18:53",
+"First time in Nagoya? Skip these 3, go here",
+1088,
+1239,
+14,
+7,
+11,
+0,
+8.0
+],
+[
+"2026-12-26T17:18",
+"3 mistakes tourists make at a Japanese inn (ryokan)",
+1328,
+1450,
+16,
+5,
+18,
+0,
+10.6
+],
+[
+"2026-12-26T15:26",
+"At a ramen shop in Japan, buy the ticket before you sit",
+1218,
+1392,
+13,
+9,
+10,
+0,
+8.8
+],
+[
+"2026-12-26T13:37",
+"Eating sushi in Japan? Dip the fish, not the rice",
+1128,
+1239,
+2,
+1,
+6,
+3,
+9.3
+],
+[
+"2026-12-26T11:47",
+"Landing in Tokyo at 8 a.m.? Drop your bags first",
+1581,
+1755,
+12,
+1,
+8,
+2,
+8.8
+]
+],
+"fb_posts": [
+[
+"2026-12-29T10:05",
+"Arima Onsen from Osaka: ¥650 bath or ¥7,920 lunch?",
+0,
+0,
+30,
+0,
+"reel"
+],
+[
+"2026-12-29T05:27",
+"A dorayaki with butter inside, sold only at Isetan Shinjuku...",
+0,
+0,
+1,
+0,
+"text fb-isetan-2 practical-with-link"
+],
+[
+"2026-12-29T04:31",
+"Kyoto kimono rentals go back by 5:30 pm",
+0,
+0,
+76,
+0,
+"reel"
+],
+[
+"2026-12-28T23:33",
+"Is a Shinjuku food tour worth it?",
+0,
+0,
+138,
+0,
+"reel"
+],
+[
+"2026-12-28T10:04",
+"Some Osaka hotels say \"near Namba\". BUT which Namba?",
+0,
+0,
+215,
+0,
+"reel"
+],
+[
+"2026-12-28T05:28",
+"Most people at Fushimi Inari walk the first stretch of red gates...",
+0,
+0,
+15,
+0,
+"text fb-inari-2 practical-with-link"
+],
+[
+"2026-12-28T02:50",
+"Your USJ ticket won't get you into Mario",
+0,
+0,
+263,
+0,
+"reel"
+],
+[
+"2026-12-27T23:35",
+"Will both suitcases open in your Tokyo hotel room?",
+0,
+0,
+175,
+0,
+"reel"
+],
+[
+"2026-12-27T05:20",
+"Most first-timers walk up to a Fukuoka yatai...",
+0,
+0,
+3,
+0,
+"text fb-yatai-2 practical-with-link"
+],
+[
+"2026-12-27T01:15",
+"Install your Japan eSIM before you fly",
+0,
+0,
+67,
+1,
+"reel"
+],
+[
+"2026-12-26T23:33",
+"3 mistakes tourists make on the bullet train",
+1,
+1,
+299,
+0,
+"reel"
+],
+[
+"2026-12-26T18:54",
+"First time in Nagoya? Skip these 3, go here",
+0,
+0,
+344,
+0,
+"reel"
+],
+[
+"2026-12-26T10:02",
+"Kanazawa in winter? Skip these 3, go here",
+0,
+0,
+194,
+4,
+"reel"
+],
+[
+"2026-12-26T06:14",
+"In Japan, never stand your chopsticks up in rice",
+1,
+0,
+151,
+0,
+"reel"
+],
+[
+"2026-12-26T05:21",
+"Tokyo's most famous food basement sells prawn heads...",
+0,
+0,
+3,
+0,
+"text"
+],
+[
+"2026-12-25T18:55",
+"Overhyped vs worth it: Nara edition",
+0,
+0,
+49,
+0,
+"reel"
+],
+[
+"2026-12-25T17:13",
+"In Japanese inns and homes, take your shoes off before the step",
+1,
+1,
+285,
+1,
+"reel"
+],
+[
+"2026-12-25T06:17",
+"Visiting Gion? Don't walk the side lanes",
+1,
+0,
+113,
+1,
+"reel"
+],
+[
+"2026-12-25T05:21",
+"In winter, Todaiji's Great Buddha Hall closes at 17:00...",
+0,
+0,
+11,
+0,
+"text"
+],
+[
+"2026-12-25T04:28",
+"At a shrine in Japan, don't drink from the ladle",
+0,
+0,
+198,
+1,
+"reel"
+],
+[
+"2026-12-25T01:12",
+"Booking Tokyo tickets? Skip these 3 mistakes",
+1,
+0,
+25,
+0,
+"reel"
+],
+[
+"2026-12-24T22:04",
+"Taxi in Japan? Don't touch the door",
+0,
+0,
+220,
+0,
+"reel"
+]
+],
+"fb_reels": [
+[
+"2026-12-29T10:04",
+"Arima Onsen from Osaka",
+28,
+2.1,
+0
+],
+[
+"2026-12-29T04:31",
+"Kyoto kimono rentals",
+72,
+4.5,
+0
+],
+[
+"2026-12-28T23:32",
+"Shinjuku food tour",
+130,
+3.3,
+0
+],
+[
+"2026-12-28T10:03",
+"which Namba?",
+195,
+5.6,
+0
+],
+[
+"2026-12-28T02:50",
+"USJ Mario",
+247,
+3.7,
+0
+],
+[
+"2026-12-27T23:35",
+"suitcases hotel room",
+164,
+3.1,
+0
+],
+[
+"2026-12-27T01:14",
+"eSIM",
+62,
+4.8,
+0
+],
+[
+"2026-12-26T23:32",
+"bullet train 3 mistakes",
+270,
+9.7,
+1
+],
+[
+"2026-12-26T18:53",
+"Nagoya skip-3",
+306,
+7.2,
+0
+],
+[
+"2026-12-26T10:02",
+"Kanazawa skip-3",
+177,
+7.0,
+0
+],
+[
+"2026-12-26T06:13",
+"chopsticks",
+138,
+7.3,
+1
+],
+[
+"2026-12-25T18:54",
+"Nara overhyped",
+47,
+5.9,
+0
+],
+[
+"2026-12-25T17:12",
+"shoes off",
+265,
+4.4,
+1
+],
+[
+"2026-12-25T06:17",
+"Gion side lanes",
+104,
+6.2,
+1
+]
+]
+}
