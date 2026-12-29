@@ -1,0 +1,241 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "sapporo-day-trips-2-plans-to-skip-in-winter",
+ "format": "vs",
+ "test": "vs-skip",
+ "viral": false,
+ "keyword": "SAPPOROWINTER",
+ "guide": "sapporo-winter-day-trips-to-book",
+ "music": "m_petals.mp3",
+ "series": "Hokkaido this winter",
+ "angle": "day trips from Sapporo",
+ "opening": "split",
+ "source": "main chat 29 Dec 09:00 (nightly review): next (3) 'Sapporo day trips: packed vs worth it', DM leads to sapporo-winter-day-trips-to-book (the only page with bookings). Wording A (SKIP / GO HERE) because neither pair is about crowds: both are 'the plan people make' vs 'the plan that works' in winter; last vs Reel in the queue was osaka-lunch (P).",
+ "opening_type": "a-skip-or-go",
+ "hook_type": "vs-skip: 2 pairs, red SKIP / green GO tags per shot, one checked fact with a number per alternative",
+ "opening_clip": "pexels:37564964 JR Hokkaido train running through deep snow past houses (moving; last used as an opener 22 Dec, >7 days)",
+ "emph": [
+  "2",
+  "5",
+  "9",
+  "10"
+ ],
+ "pronounce": [
+  "Biei",
+  "Toya"
+ ],
+ "hook": {
+  "tag": "SAPPORO THIS WINTER",
+  "lines": [
+   "Day trips from Sapporo:",
+   "2 plans to skip in winter"
+  ],
+  "short": "Sapporo day trips?|Skip these 2 plans"
+ },
+ "cover": {
+  "title": "Day trips from Sapporo:|[2 plans to skip in winter]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sd_bpn01.jpg",
+  "t": 0
+ },
+ "promise": "Facts from our live guides, read 29 Dec 2026: biei-blue-pond-winter-from-sapporo (Biei Town light-up 22 Oct 2026 - 21 Apr 2027, every night, free, no booking; lights on 16:30 in Dec, 17:00 in Jan, 17:30 Feb, 18:00 Mar; off at 21:00; can be cancelled in bad weather; once snow settles on the pond you won't see blue water, it is a white surface with pale dead larches, the turquoise is a spring-to-autumn daytime sight; evening tours from Sapporo put the pond last, after dark, back in Sapporo ~20:30-22:00). noboribetsu-onsen-from-sapporo-day-trip-or-night (by train Hell Valley already fills the day, Sapporo 08:43 -> back 18:23; the Hokuto express stops at both Noboribetsu and Toya but each place needs its own bus from the station, so don't squeeze both into a winter day by train; the day tour takes about 10 hours: Lake Toya viewpoint, lakeside onsen town, Showa-shinzan, Jigokudani; Lake Toya almost never freezes, ~180 m deep (MLIT database)). sapporo-winter-day-trips-to-book: Noboribetsu Hell Valley + Lake Toya tour ~10 h, from ~US$44 (Klook, 6 Dec).",
+ "clip_sources": {
+  "sd_37564964": "pexels video 37564964",
+  "sd_31576431": "pexels video 31576431",
+  "sd_36017470": "pexels video 36017470",
+  "sd_31257746": "pexels video 31257746",
+  "sd_bpsum2": "Wikimedia Commons Biei6073 - 54989988739 (lumoplank, CC0)",
+  "sd_bpsum": "Wikimedia Commons Hokkaido - Biei, blue pond (9962205026) (ray.k, CC BY 2.0)",
+  "sd_bpn01": "Wikimedia Commons Shirogane Blue Pond by night, April 2023 01 (Calistemon, CC BY-SA 4.0)",
+  "sd_bpn13": "Wikimedia Commons Shirogane Blue Pond by night, April 2023 13 (Calistemon, CC BY-SA 4.0)",
+  "sd_bpnag8": "Wikimedia Commons Blue Pond 8 (234402869) (Tomoki Nagahira, CC BY 3.0)",
+  "sd_jig1": "Wikimedia Commons Noboribetsu-jigokudani.JPG (Prosperosity, CC BY-SA 3.0, Dec 2012)",
+  "sd_jig2": "Wikimedia Commons Jigokudani (37826664214) (Benny Ang, CC BY 2.0, Dec 2016)",
+  "sd_toya1": "Wikimedia Commons Toya 20161230141627 (32165553696) (inunami, CC BY 2.0)",
+  "sd_toya2": "Wikimedia Commons Toya 20161230141644 (32085343181) (inunami, CC BY 2.0)"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sd_37564964.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two Sapporo day trips work better another way.",
+     "Two Sapporo day trips work better another way."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sd_bpsum2.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Blue Pond by day in winter"
+     }
+    ],
+    [
+     "sd_bpsum.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Blue water = spring to autumn"
+     }
+    ],
+    [
+     "sd_bpn01.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Blue Pond after dark: free"
+     }
+    ],
+    [
+     "sd_bpn13.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "January: lights 5 pm to 9 pm"
+     }
+    ],
+    [
+     "sd_bpnag8.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Evening tour from Sapporo"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: skip Biei's Blue Pond by day in winter.",
+     "1: skip the Blue Pond by day in winter"
+    ],
+    [
+     "Under snow, the blue water is gone. It's a white surface.",
+     "Under snow: no blue water, just white."
+    ],
+    [
+     "Go after dark. The lights are free every night, on at 5 in January, off at 9.",
+     "After dark: free lights, Jan 5 pm to 9 pm."
+    ],
+    [
+     "An evening tour from Sapporo ends there, so there's no last bus to chase.",
+     "Evening tour ends there. No last bus to chase."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sd_jig1.jpg",
+     0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Hell Valley + Lake Toya by train"
+     }
+    ],
+    [
+     "sd_31576431.mp4",
+     0.0,
+     {
+      "tag": "SKIP",
+      "color": "red",
+      "place": "Each needs its own bus"
+     }
+    ],
+    [
+     "sd_jig2.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Hell Valley alone by train"
+     }
+    ],
+    [
+     "sd_toya2.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Or a 10-hour tour: both"
+     }
+    ],
+    [
+     "sd_toya1.jpg",
+     0,
+     {
+      "tag": "GO HERE",
+      "color": "green",
+      "place": "Lake Toya: rarely freezes"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: skip Hell Valley and Lake Toya by train in one day.",
+     "2: skip Hell Valley + Lake Toya by train in 1 day"
+    ],
+    [
+     "Each needs its own bus from the station.",
+     "Each needs its own bus from the station."
+    ],
+    [
+     "Do Hell Valley alone by train, or a ten-hour tour for both.",
+     "Hell Valley alone by train, or a 10-hour tour for both."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sd_36017470.mp4",
+     0.0
+    ],
+    [
+     "sd_31257746.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for all 3 Sapporo day trips worth booking.",
+     "Comment DM for all 3 Sapporo day trips worth booking."
+    ]
+   ]
+  }
+ ],
+ "caption": "Day trips from Sapporo: 2 plans to skip in winter ❄️🚃\nHokkaido this winter\n\n1️⃣ Skip Biei's Blue Pond by day → go after dark\nOnce snow settles on the pond, you won't see the famous blue water: it's a white surface with pale trees standing in it. The turquoise is a spring-to-autumn daytime sight. After dark the light-up is free every night until 21 April: on at 17:00 in January (17:30 in February), off at 21:00, and it can be cancelled in bad weather. An evening tour from Sapporo puts the pond last, so there's no last bus to chase.\n\n2️⃣ Skip Hell Valley and Lake Toya by train in one day → pick one way\nThe express train stops at both Noboribetsu and Toya, but each place needs its own bus from the station, and Hell Valley alone fills a winter day by train. Want both? A day tour of about 10 hours does Lake Toya, Showa-shinzan and Hell Valley. Lake Toya almost never freezes (it's about 180 m deep), so you get open water with snowy hills.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for all 3 Sapporo day trips worth booking.\n\n📷 Photos: lumoplank, ray.k, Calistemon, Tomoki Nagahira, Prosperosity, Benny Ang, inunami via Wikimedia Commons. 🎥 Video clips: Pexels.\n\n#Sapporo #Hokkaido #HokkaidoWinter #JapanTravel #SapporoTravel"
+}

@@ -1,0 +1,67 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {"scene_gap": 0.3, "sentence_gap": 0.08},
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "conveyor-sushi-japan-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "angle": "conveyor-belt sushi (not the dip-the-fish rule)",
+ "keyword": "EKIBEN",
+ "guide": "food-near-tokyo-station",
+ "music": "m_japansnacks.mp3",
+ "series": "First time in Japan",
+ "opening": "split",
+ "source": "main chat 29 Dec 09:00 (nightly review): next (4) '3 mistakes tourists make at conveyor-belt sushi', not the dip-the-fish rule. Footage-only wrongway with WRONG WAY / RIGHT WAY clip tags (like tokyo-trains-3-mistakes-tourists-make).",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes at a real setting (conveyor-belt sushi), WRONG WAY / RIGHT WAY tags on real footage",
+ "opening_clip": "pexels:31387726 plates of sushi gliding along a kaiten belt under a red tuna menu board (vertical, moving; first use)",
+ "emph": ["3", "100", "500"],
+ "pronounce": [],
+ "hook": {"tag": "FIRST TIME IN JAPAN", "lines": ["3 mistakes tourists make", "at conveyor-belt sushi"], "short": "Conveyor sushi|3 mistakes"},
+ "cover": {"title": "3 mistakes tourists make|[at conveyor-belt sushi]", "category": "FIRST TIME IN JAPAN", "color": "coral", "clip": "ks_31387709.mp4", "t": 1.0},
+ "promise": "Facts read 29 Dec 2026 on japan-guide.com 'Kaitenzushi (Conveyor Belt Sushi)' (e2036): do not put plates back onto the conveyor belt; do not touch plates on the belt unless you intend to take them; newer places have touch screens for ordering and the plates are delivered via the conveyor belt; plates of different colours and patterns show the price, from about 100 yen to 500 yen or more (some places charge one flat price); stack the empty plates, staff count them for the bill, pay at the register near the exit; green tea powder + a hot water dispenser at each seat. DM: our guide food-near-tokyo-station lists two conveyor-belt sushi places at Tokyo Station (Sanchoku Kaitenzushi Kantaro, Nemuro Hanamaru KITTE 5F).",
+ "grader_note": "Footage-only do/don't: WRONG WAY / RIGHT WAY clip tags instead of an animated cutaway. Footage is a real Japanese kaiten restaurant (Pexels 31387xxx series, shot in Osaka) but nothing on screen names a city, and the DM sends the Tokyo Station food guide.",
+ "clip_sources": {
+  "ks_31387726": "pexels video 31387726", "ks_31387686": "pexels video 31387686", "ks_31387710": "pexels video 31387710",
+  "ks_31387722": "pexels video 31387722", "ks_31387724": "pexels video 31387724", "ks_31387725": "pexels video 31387725",
+  "ks_31387709": "pexels video 31387709", "ks_31387715": "pexels video 31387715", "ks_34853109": "pexels video 34853109",
+  "ks_31387727": "pexels video 31387727", "ks_31387687": "pexels video 31387687", "ks_31387730": "pexels video 31387730"
+ },
+ "scenes": [
+  {"id": "hook", "clips": [["ks_31387726.mp4", 0.0]],
+   "clauses": [["Japan's sushi belts have rules nobody explains.", "Japan's sushi belts have rules nobody explains."]]},
+  {"id": "k1", "clips": [
+     ["ks_31387686.mp4", 0.0, {"tag": "WRONG WAY", "color": "red", "place": "Conveyor-belt sushi"}],
+     ["ks_31387710.mp4", 0.0, {"tag": "WRONG WAY", "color": "red", "place": "Conveyor-belt sushi"}],
+     ["ks_31387724.mp4", 0.0, {"tag": "RIGHT WAY", "color": "green", "place": "Conveyor-belt sushi"}]],
+   "clauses": [
+     ["One: don't put a plate back on the belt.", "1: don't put a plate back on the belt"],
+     ["Once you lift it, it's yours.", "Lift it = it's yours."],
+     ["And don't touch plates you're not going to take.", "Don't touch plates you won't take."]]},
+  {"id": "k2", "clips": [
+     ["ks_31387722.mp4", 0.0, {"tag": "WRONG WAY", "color": "red", "place": "Conveyor-belt sushi"}],
+     ["ks_31387725.mp4", 0.0, {"tag": "RIGHT WAY", "color": "green", "place": "Conveyor-belt sushi"}],
+     ["ks_31387715.mp4", 0.0, {"tag": "RIGHT WAY", "color": "green", "place": "Conveyor-belt sushi"}]],
+   "clauses": [
+     ["Two: don't wait for your fish to come round.", "2: don't wait for your fish to come round"],
+     ["Newer places have a touch screen at your seat.", "Newer places: a touch screen at your seat."],
+     ["Order there, and the plate rides the belt to you.", "Order there. It rides the belt to you."]]},
+  {"id": "k3", "clips": [
+     ["ks_31387709.mp4", 0.0, {"tag": "WRONG WAY", "color": "red", "place": "Conveyor-belt sushi"}],
+     ["ks_34853109.mp4", 0.0, {"tag": "RIGHT WAY", "color": "green", "place": "Conveyor-belt sushi"}],
+     ["ks_31387727.mp4", 0.0, {"tag": "RIGHT WAY", "color": "green", "place": "Conveyor-belt sushi"}]],
+   "clauses": [
+     ["Three: don't grab a plate before you check its colour.", "3: check the plate colour first"],
+     ["The colour is the price, from about 100 yen to 500 or more.", "Colour = price: ~¥100 to ¥500+"],
+     ["Stack your empties. Staff count them, and you pay by the exit.", "Stack plates. Staff count. Pay at the exit."],
+     ["Send this to whoever you're going with.", "Send this to whoever you're going with."]]},
+  {"id": "cta", "clips": [["ks_31387687.mp4", 0.0], ["ks_31387730.mp4", 2.0]],
+   "clauses": [["Comment D M for 2 conveyor sushi spots at Tokyo Station.", "Comment DM for 2 conveyor sushi spots at Tokyo Station."]]}
+ ],
+ "caption": "3 mistakes tourists make at conveyor-belt sushi 🍣\nFirst time in Japan\n\n1️⃣ Don't put a plate back on the belt\nOnce you've lifted a plate, it's yours. And don't touch plates you're not going to take.\n\n2️⃣ Don't wait for your fish to come round\nNewer conveyor-belt sushi places have a touch screen at your seat. Order there and your plate is sent to you on the belt.\n\n3️⃣ Don't grab a plate before you check its colour\nThe colour or pattern of the plate is the price, from about ¥100 to ¥500 or more (some places charge one flat price). Stack your empty plates: staff count them for the bill, and you pay at the register by the exit.\n\nBonus: the green tea is free and self-serve. Put a spoon of the powder in your cup and use the hot-water tap at your seat.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for 2 conveyor-belt sushi spots at Tokyo Station.\n\n🎥 Video clips: Pexels.\n\n#Sushi #JapanFood #JapanTravel #FirstTimeInJapan #TokyoFood"
+}

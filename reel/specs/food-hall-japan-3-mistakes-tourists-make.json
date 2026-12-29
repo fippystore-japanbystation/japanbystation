@@ -1,0 +1,253 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "food-hall-japan-3-mistakes-tourists-make",
+ "format": "wrongway",
+ "test": "dd-b",
+ "angle": "depachika",
+ "ending_kind": "shopping",
+ "keyword": "SHOPPING",
+ "guide": "shopping-guide/branded-luxury",
+ "music": "m_tokyostroll.mp3",
+ "series": "First time in Japan",
+ "opening": "split",
+ "source": "main chat 29 Dec 09:00 (nightly review): next (1) '3 mistakes tourists make in a Japanese food hall', dd-b, facts from our food-hall guides. Footage-only wrongway with WRONG WAY / RIGHT WAY tags. Shopping Reel of the run (angle depachika; last shopping in the queue = ikebukuro area-evening).",
+ "opening_type": "b-number-3-mistakes",
+ "hook_type": "dd-b: 3 mistakes at a real setting (department-store food hall), WRONG WAY / RIGHT WAY tags on real footage",
+ "opening_clip": "commons Depachika.jpg (ayustety, CC BY-SA 2.0; busy food-hall aisle, push-in) -> pexels 36017334 inside the same hook (hand moving past packed sushi)",
+ "grader_note": "Shopping ending (DM-ending wording check may fail by design). Footage-only do/don't with WRONG WAY / RIGHT WAY tags. No brand or product names spoken; the Seibu store sign is naturally in one Commons photo.",
+ "emph": [
+  "3",
+  "10",
+  "November"
+ ],
+ "pronounce": [],
+ "hook": {
+  "tag": "FIRST TIME IN JAPAN",
+  "lines": [
+   "3 mistakes tourists make",
+   "in a Japanese food hall"
+  ],
+  "short": "Japan food hall|3 mistakes"
+ },
+ "cover": {
+  "title": "3 mistakes tourists make|[in a Japanese food hall]",
+  "category": "FIRST TIME IN JAPAN",
+  "color": "sun",
+  "clip": "fh_36232992.mp4",
+  "t": 2.0
+ },
+ "promise": "Facts from our guide depachika-japan-food-halls-how-they-work (live, read 29 Dec 2026; its sources: JNTO, Time Out Tokyo, store floor guides, National Tax Agency): food halls are mostly take-away and eating by the display cases is frowned upon (Tokyu Toyoko added standing tables with bins in 2021 after complaints); use eat-in spots or the restaurant floors upstairs (Isetan Shinjuku 7F 11:00-22:00, Daimaru Tokyo 12F 11:00-22:00, 13F to 23:00); free samples: take one, say thank you, no need to buy; some counters run paid tastings of their most expensive items; tax-free since 1 Nov 2026: you pay tax at the till, the refund comes after customs confirms at the airport (scan passport before checking bags, within 90 days), minimum 5,000 yen before tax same store same day, food eaten in Japan doesn't qualify, if any item from a transaction is missing nothing on that transaction is refunded, keep gift boxes together and unopened.",
+ "clip_sources": {
+  "fh_depachika": "Wikimedia Commons Depachika.jpg (ayustety, CC BY-SA 2.0)",
+  "fh_36017334": "pexels video 36017334",
+  "fh_36232992": "pexels video 36232992",
+  "fh_9346262": "pexels video 9346262",
+  "fh_30899281": "pexels video 30899281",
+  "fh_okazu": "Wikimedia Commons おかず市場口 (3253532756) (Hiroaki Sakuma, CC BY-SA 2.0)",
+  "fh_tenmaya": "Wikimedia Commons Tenmaya-fukuyama-201909-07 (melvil, CC BY-SA 4.0)",
+  "fh_yokohama": "Wikimedia Commons Items in Yokohama department store (5843418699) (Dom Pates, CC BY 2.0)",
+  "fh_takabento": "Wikimedia Commons 高島屋 デパ地下弁当 2009 (3645261461) (Yuya Tamai, CC BY 2.0)",
+  "fh_narita2": "Wikimedia Commons Narita International Airport, Terminal 1, Departure Hall 2 (Terence Ong, CC BY 2.5)",
+  "fh_naritadep": "Wikimedia Commons Narita International Airport, Terminal 1, Departure Hall (Terence Ong, CC BY 2.5)",
+  "fh_37938554c": "pexels video 37938554 (cropped to the iron, no faces)",
+  "fh_34183483": "pexels video 34183483"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "fh_depachika.jpg",
+     0
+    ],
+    [
+     "fh_36017334.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Department-store food halls in Japan have quiet rules.",
+     "Japan's department-store food halls have quiet rules."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "fh_yokohama.jpg",
+     0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Eating by the counters"
+     }
+    ],
+    [
+     "fh_tenmaya.jpg",
+     0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "It's take-away"
+     }
+    ],
+    [
+     "fh_okazu.jpg",
+     0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Eat-in spots + upstairs"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "One: don't eat by the counters.",
+     "1: don't eat by the counters"
+    ],
+    [
+     "It's mostly take-away, and eating by the cases is frowned on.",
+     "Mostly take-away. Eating by the cases = frowned on."
+    ],
+    [
+     "Use the eat-in spots, or the restaurant floors upstairs, often open until 10.",
+     "Eat-in spots, or restaurants upstairs till ~10 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "fh_9346262.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Free sample? Take one"
+     }
+    ],
+    [
+     "fh_37938554c.mp4",
+     0.0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "No need to buy"
+     }
+    ],
+    [
+     "fh_30899281.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Not every tasting is free"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: don't assume every tasting is free.",
+     "2: not every tasting is free"
+    ],
+    [
+     "Free samples are common. Take one, say thank you, no need to buy.",
+     "Free sample: take one, say thanks, no need to buy."
+    ],
+    [
+     "But some counters charge for tastings of their best items.",
+     "Some counters charge for their best items."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "fh_takabento.jpg",
+     0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Opened = no refund"
+     }
+    ],
+    [
+     "fh_36232992.mp4",
+     0.0,
+     {
+      "tag": "WRONG WAY",
+      "color": "red",
+      "place": "Eaten in Japan = no refund"
+     }
+    ],
+    [
+     "fh_narita2.jpg",
+     0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Scan passport at the airport"
+     }
+    ],
+    [
+     "fh_naritadep.jpg",
+     0,
+     {
+      "tag": "RIGHT WAY",
+      "color": "green",
+      "place": "Before you check bags"
+     }
+    ]
+   ],
+   "clauses": [
+    [
+     "Three: don't open your tax-free food in Japan.",
+     "3: don't open your tax-free food in Japan"
+    ],
+    [
+     "Since November, you pay the tax, then get it back at the airport.",
+     "Since 1 Nov: pay tax, get it back at the airport."
+    ],
+    [
+     "Eat one item, and that whole receipt loses its refund.",
+     "Eat 1 item = that whole receipt loses the refund."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "fh_34183483.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "3 mistakes tourists make in a Japanese food hall 🍱\nFirst time in Japan\n\n1️⃣ Don't eat by the counters\nDepartment-store food halls are mostly take-away, and eating by the display cases is frowned on. Look for the eat-in spots, or go up to the restaurant floors, which often stay open until about 10 pm.\n\n2️⃣ Don't assume every tasting is free\nFree samples are common: take one, say thank you, and don't feel you have to buy. Some counters run paid tastings of their most expensive items.\n\n3️⃣ Don't open your tax-free food in Japan\nSince 1 November 2026 you pay the tax at the till and get it back after customs confirms the goods are leaving Japan: scan your passport at the airport before you check your bags, within 90 days. The minimum is ¥5,000 before tax, same store, same day. Food eaten in Japan doesn't qualify, and if any item from a purchase is missing, that whole purchase gets no refund, so keep gift boxes together and unopened.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our free Japan shopping guide.\n\n📷 Photos: ayustety, Dom Pates, melvil, Hiroaki Sakuma, Yuya Tamai, Terence Ong via Wikimedia Commons. 🎥 Video clips: Pexels.\n\n#JapanFood #Depachika #JapanTravel #FirstTimeInJapan #JapanShopping"
+}
