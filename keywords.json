@@ -1603,7 +1603,14 @@
    ]
   },
   "region": "nagoya",
-  "disc": "https://japanbystation.com/discover/nagoya/nabana-no-sato/"
+  "disc": "https://japanbystation.com/discover/nagoya/nabana-no-sato/",
+  "book": {
+   "text": "Coming from Osaka? There's a day tour with an English-speaking guide that does strawberry picking in Shiga, the Nagashima outlet mall and the lights here in the evening. It's on Klook here if it helps:",
+   "lines": [
+    "Coming from Osaka? There's a day tour with an English-speaking guide that does strawberry picking in Shiga, the Nagashima outlet mall and the lights here in the evening. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/osaka-strawberry-nabana"
+  }
  },
  "TENSHIBA": {
   "url": "https://japanbystation.com/osaka-christmas-markets-2026",
