@@ -1,5 +1,8 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "awaji-hanasajiki": "Walk a Hilltop of a Million Yellow Flowers Above the Sea on Awaji Island",
+ "kairakuen": "Walk Among 3,000 Plum Trees in One of Japan's Three Great Gardens",
+ "shiretoko-ice-walk": "Float in the Frozen Sea Between Drift Ice Floes in a Dry Suit",
  "fukuoka-strawberry-picking": "Eat All the Strawberries You Can Pick in a Fukuoka Greenhouse",
  "tateyama-snow-wall": "Walk Between Giant Walls of Snow in Spring",
  "arimatsu": "Walk an Edo-Era Tie-Dye Town on the Old Tokaido Road",
