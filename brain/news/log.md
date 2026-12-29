@@ -134,7 +134,7 @@ Cover style: Reels of 27 (OpenAI) and 28 Dec = flat bold; 29 Dec (all four) = ci
 
 CONTENT MONETISATION FORM (Ling, 28 Dec 21:43): he waits and applies only when the Page has over 1,000 followers. The daily report watches the follower number; at 1,000 remind him once. He fills in and submits it himself. Answers agreed on: Digital creator (+ Business), formats Reels + Photo, no other account shared. Text for 'Why are you interested': "I run a Chinese-language Page that explains world news, AI, science and the economy in plain words, mainly for readers in Taiwan. I publish original Reels and posts every day. Each one explains what happened, why it happened and what it means for ordinary people. Joining this program would help me put more time into research and better videos, and grow a community that enjoys learning about the world." (add the real reach numbers of that time)
 
-29 Dec morning run (07:41), queued for n8n about 08:10 (hook first, no verdict line, 我, no A/B ending, no neighbour):
+29 Dec morning run (07:41), queued for n8n 07:54 (hook first, no verdict line, 我, no A/B ending, no neighbour):
 | MYT | Topic | Theme | Emotion | Stance | Sources | Image (Pexels) |
 |---|---|---|---|---|---|---|
 | 29 Dec 12:30 | Georgia (US) power line, 35 miles, 300+ parcels, 70-80% for data centres; Taiwan's own rule (2 km from a power plant) | [AI] | anger | Who uses the power pays for the line | CBS 15 Jul, AI Weekly, Gadget Review (20+ years in the home), Utility Dive 16 Dec + positivecurrent (PSC 15 Dec), The Citizen; Taiwan: CNA 15 Jul, UDN 27 Jul | 3334038 |
@@ -153,3 +153,5 @@ RESULTS READ 29 Dec 08:10 (Ling asked: really Taiwan?):
 | Countries 28 Dec 10:00 | paper | 2 | 2 | 3 s | 0 |
 El Nino: Taiwan 89.8%, HK 3%, MY 2.4%, US 1.5%, SG 1.1%; age 45-54 26.3%, 55-64 27.6%, 65+ 24%, 35-44 13.9%; more men; 99% from the Reels feed; 65 reactions, 3 comments, 2 shares; 32% watched. Followers 22. Country is shown per Reel: Post insights > Who viewed your content > Top countries; the Audience page (followers) still says not enough data.
 TAIWAN AFFILIATE research 29 Dec: plan = after 500 followers, iChannels 通路王 first (non-Taiwan members can be paid by bank transfer from NT$2,000; carries 博客來 books), Affiliates.One second (from US$100, bank or PayPal); Shopee Taiwan base rate only 1% and asks for ID + bank account, overseas applicants not confirmed. Ling applies himself (ID, tax, terms). Fits viewers aged 45+: books on money/history/AI, water storage and power for storms, home.
+
+Status 29 Dec 08:25: ALL FIVE CONFIRMED scheduled in the n8n state (07:55-08:15, 1 try each; posts 122103572319597536, ...574743..., ...582051..., ...584877..., ...587775...). Facebook Planner not used: the browser profile was Japan by Station and was left alone. The closed pane opens its first page in the tab seed; it was set back to http://localhost:5678.
