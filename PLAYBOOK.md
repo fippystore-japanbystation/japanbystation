@@ -3857,3 +3857,10 @@ State 29 Dec: 379 of 858 places have a booking box. Without: Tokyo 145, Osaka 15
   A place whose own product exists on Klook but has no tracked link yet -> one line under "NEEDS A TRACKED LINK": place id · Klook activity URL · product name.
 - MAIN CHAT: makes the tracked links from that list in batches (Travelpayouts link generator, Sub ID = place id) on 30 Dec and 31 Dec, adds them to links.csv, and reports the counts to Ling both evenings: wired / related / nothing to book / still waiting.
 - Rules stay: never a loosely related product in the booking box, never "official", no urgency, no GetYourGuide.
+
+## 3 QUESTIONS FOR EVERY PAGE A DM LANDS ON (main chat 29 Dec 23:40, from a post Ling shared)
+For the pages that get the most DMs first (FLYHOME, KITACA, CHITOSE, LOCAL, TSUKIJI, HOKKAIDONEW, BEER, OTARU, SNOWFUN, FUKUOKAFIRST), read each as a first-time visitor on a phone and answer:
+1. DEMAND: is this what the Reel promised? The first screen must continue the Reel, not start a new topic.
+2. VALUE: is the person's question answered on this page without the full guide?
+3. MONEY: is there ONE booking button that fits, visible without a long scroll, and does it say what you get?
+Fix the weakest of the three, one change per page per run, and log before / after. Yardstick: sapporo-winter-day-trips-to-book (24 visitors, 10 clicks, 2 bookings); most other pages get 1 click from 10-25 visitors.
