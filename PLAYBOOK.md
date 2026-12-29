@@ -3842,3 +3842,10 @@ Ling: "不要说这种错误，不要这样做。我们做的是其他的，就�
 - This replaces the 13:57 limit for Discover: new Discover places are made again, the Google drop is dealt with later. Only new GUIDE ARTICLES stay at 2 a day until 15 Jan.
 - DISCOVER CONTENT RUN, every run: about 6 new places for the current new city + 3 old places from the audit's NEEDS CONTENT list (thin text, repeated details, missing photo). The 4-a-day audit keeps fixing small things.
 - CITY ORDER (live 29 Dec: Tokyo 256, Osaka 250, Hokkaido 181, Kyoto 111, Fukuoka 22, Okinawa 22, Nagoya 16): Nagoya to 20 -> Hiroshima + Miyajima (new region, hidden until 12, to 20) -> Kobe -> Nara -> Kanazawa -> then Fukuoka, Okinawa, Nagoya, Hiroshima to 30. Activities and things to do first. Facts only from our guides or official pages read that day.
+
+## DISCOVER PLACES STAND ON THEIR OWN (Ling 29 Dec 23:05: "discover做新的 也记得直接加affiliate在内了。不需要full guide也无所谓")
+- "New guide articles" = the stand-alone pages at japanbystation.com/<slug>. A new Discover place does NOT need one. No full guide = no "full guide" button on that place; never link a place to a loosely related article just to have one.
+- Every new place is complete by itself: 2 paragraphs on what it is, key points, price / ticket, station and how to get there, how long, good to know. It must hold at least 2 points more than any Reel that sends people to it.
+- AFFILIATE GOES IN WITH THE PLACE, same run: a tracked /go/ link that is THIS place's ticket, tour or pass. No fitting product = the next best related one (a day tour that includes it, the area's hotels on Expedia), else the free shopping guide card. Never "official", no urgency. A missing tracked link goes on "NEEDS A TRACKED LINK"; main chat makes those links every morning with the daily report.
+- Reels may send the DM to a Discover place with no article behind it. This replaces "every Reel needs a live guide page".
+- Stand-alone articles (max 2 a day): only compare-and-book pages like sapporo-winter-day-trips-to-book (the one page that brought bookings) and the New Year / seasonal pages DMs need.
