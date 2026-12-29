@@ -75,6 +75,6 @@ footer{padding:40px 18px 100px;color:var(--soft);font-size:14px;max-width:1080px
 .nagoya{--bg:#f4efe2;--ink:#1d2a24;--soft:#5b665c;--card:#fffdf6;--line:#cfc6ab;--acc:#1f5b45;--on:#fff;--acc2:#8a5a12;--acc3:#8a5a12;--yes:#1f5b45;--warn:#a5371f;--rad:8px;--cr:10px;--h2:600 clamp(34px,6.2vw,54px)/1.1 "Zilla Slab",serif;--h3:600 28px/1.2 "Zilla Slab",serif}
 
 /* Ling 29 Dec: booking card on the first screen of a place (trial) */
-.rs .box.top{display:block!important;margin:4px 0 18px!important;padding:14px 18px 18px;background:var(--card)}.rs .box.top .ey{margin:0 0 2px;font:700 12.5px/1.4 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}.rs .box.top h3{margin:0 0 10px;font:700 20px/1.25 Inter,sans-serif}
-.rs .box.top ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px}.rs .box.top li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.45}.rs .box.top li::before{content:"";position:absolute;left:3px;top:.32em;width:11px;height:6px;border-left:2.5px solid #2E9E5B;border-bottom:2.5px solid #2E9E5B;transform:rotate(-45deg)}
-.rs .box.top .btn{display:flex;width:100%;box-sizing:border-box;text-align:center}
+.rs .box.tbk{display:block!important;margin:4px 0 18px!important;padding:14px 18px 18px;background:var(--card)}.rs .box.tbk .ey{margin:0 0 2px;font:700 12.5px/1.4 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}.rs .box.tbk h3{margin:0 0 10px;font:700 20px/1.25 Inter,sans-serif}
+.rs .box.tbk ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px}.rs .box.tbk li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.45}.rs .box.tbk li::before{content:"";position:absolute;left:3px;top:.32em;width:11px;height:6px;border-left:2.5px solid #2E9E5B;border-bottom:2.5px solid #2E9E5B;transform:rotate(-45deg)}
+.rs .box.tbk .btn{display:flex;width:100%;box-sizing:border-box;text-align:center}
