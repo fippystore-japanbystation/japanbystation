@@ -3849,3 +3849,11 @@ Ling: "不要说这种错误，不要这样做。我们做的是其他的，就�
 - AFFILIATE GOES IN WITH THE PLACE, same run: a tracked /go/ link that is THIS place's ticket, tour or pass. No fitting product = the next best related one (a day tour that includes it, the area's hotels on Expedia), else the free shopping guide card. Never "official", no urgency. A missing tracked link goes on "NEEDS A TRACKED LINK"; main chat makes those links every morning with the daily report.
 - Reels may send the DM to a Discover place with no article behind it. This replaces "every Reel needs a live guide page".
 - Stand-alone articles (max 2 a day): only compare-and-book pages like sapporo-winter-day-trips-to-book (the one page that brought bookings) and the New Year / seasonal pages DMs need.
+
+## 2-DAY JOB: BOOKING LINKS ON OLD DISCOVER PLACES (Ling 29 Dec 23:11 "能否2天内settle"; due 31 Dec night)
+State 29 Dec: 379 of 858 places have a booking box. Without: Tokyo 145, Osaka 154, Hokkaido 116, Kyoto 58.
+- DISCOVER CONTENT RUN, 30 Dec = Hokkaido then Tokyo; 31 Dec = Osaka then Kyoto. In these two days this job comes BEFORE new places (new places: only what time is left).
+  For every place without a box, in this order: (1) an existing /go/ link in affiliate/links.csv that is THIS place's ticket / tour / pass -> wire it (place_books.json "own"); (2) else an existing day tour or pass that clearly includes the place, worded as that ("a day tour that stops here") -> wire it as the related block, last on the page; (3) else the area's hotel link (Expedia, existing city links) as the related block, only for areas people stay in; (4) nothing fits (a park, a shrine, a shop street with nothing to book) -> leave it and write the id under "NOTHING TO BOOK".
+  A place whose own product exists on Klook but has no tracked link yet -> one line under "NEEDS A TRACKED LINK": place id · Klook activity URL · product name.
+- MAIN CHAT: makes the tracked links from that list in batches (Travelpayouts link generator, Sub ID = place id) on 30 Dec and 31 Dec, adds them to links.csv, and reports the counts to Ling both evenings: wired / related / nothing to book / still waiting.
+- Rules stay: never a loosely related product in the booking box, never "official", no urgency, no GetYourGuide.
