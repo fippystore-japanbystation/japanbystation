@@ -29,7 +29,7 @@ g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
 const T=(s,y,max,cols,glow,cap)=>{g.font=F(100);const z=Math.min(cap,max/g.measureText(s).width*100);g.font=F(z);g.save();g.shadowColor=glow;g.shadowBlur=70;g.strokeStyle='#03040c';g.lineWidth=z*.15;g.strokeText(s,540,y);g.shadowBlur=26;g.shadowColor='rgba(0,0,0,.95)';g.shadowOffsetY=12;g.strokeText(s,540,y);g.restore();
 g.fillStyle='#5a2c08';if(cols[3])g.fillStyle=cols[3];g.fillText(s,540,y+z*.03);g.fillStyle=lin(0,y-z*.48,0,y+z*.48,[0,cols[0]],[.47,cols[1]],[.53,cols[2]],[1,cols[0]]);g.fillText(s,540,y);g.lineWidth=2;g.strokeStyle='rgba(255,255,255,.55)';g.strokeText(s,540,y-1);return z};
 g.font=FS(40);g.textAlign='left';g.fillStyle='#e0281e';g.fillRect(64,318,10,44);g.fillStyle='#fff';g.fillText('誰賺誰賠｜國際財經',90,341);g.textAlign='center';
-T(j.a,498,980,['#ffffff','#dfe9ff','#b4c6ea','#3a4668'],'rgba(120,170,255,.75)',206);T(j.b,730,980,['#fff3a8','#ffd437','#ffad14','#7a3a05'],'rgba(255,140,30,.95)',222);
+T(j.a,498,900,['#ffffff','#dfe9ff','#b4c6ea','#3a4668'],'rgba(120,170,255,.75)',206);T(j.b,730,900,['#fff3a8','#ffd437','#ffad14','#7a3a05'],'rgba(255,140,30,.95)',222);
 if(j.s){g.font=FS(68);const z=Math.min(68,900/g.measureText(j.s).width*68);g.font=FS(z);const w=g.measureText(j.s).width;g.save();g.shadowColor='#000';g.shadowBlur=24;g.lineWidth=13;g.strokeStyle='#03040c';g.strokeText(j.s,540,1540);g.restore();g.fillStyle='#fff';g.fillText(j.s,540,1540);g.fillStyle=lin(540-w/2-20,0,540+w/2+20,0,[0,'rgba(255,60,40,0)'],[.5,'#ff3b28'],[1,'rgba(255,60,40,0)']);g.fillRect(540-w/2-20,1466,w+40,6);g.fillRect(540-w/2-20,1596,w+40,6)}
 return c.toDataURL('image/jpeg',.92)},j);
 fs.writeFileSync(j.o,Buffer.from(d.slice(23),'base64'));console.log(j.o);await p.close()}
