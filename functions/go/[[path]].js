@@ -385,7 +385,8 @@ const MAP = {
 "klook/kyoto-winter-experiences-to-book-2": "https://klook.tpx.lu/ehHgahS6",
 "klook/kyoto-winter-experiences-to-book-3": "https://klook.tpx.lu/ePmbAedk",
 "klook/kyoto-winter-experiences-to-book-4": "https://klook.tpx.lu/jwkrV2pF",
-"klook/isetan-shinjuku-food-hall-what-to-buy": "https://klook.tpx.lu/Gvz0p9Ds"
+"klook/isetan-shinjuku-food-hall-what-to-buy": "https://klook.tpx.lu/Gvz0p9Ds",
+"expedia/shin-osaka-station-food-and-lockers": "https://expedia.com/affiliate/3QjdegA"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
