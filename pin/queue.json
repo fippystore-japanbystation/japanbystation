@@ -3067,5 +3067,23 @@
   "posted": true,
   "pin_id": "724516658861552016",
   "posted_at": "2026-12-28T19:45+08:00"
+ },
+ {
+  "id": "car-shibuya-food-halls",
+  "type": "carousel",
+  "priority": "shopping",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/shibuya-ikebukuro-food-halls-tokyu-seibu-tobu",
+  "title": "Tokyo food halls: Shibuya Tokyu, Seibu or Tobu Ikebukuro? Which basement for what",
+  "description": "Love a Tokyo food hall but not sure which one? In Shibuya, Tokyu Food Show Edge marks down its deli after 20:00. Seibu Ikebukuro's new basement has 181 shops for sweets, and Tobu has dinner upstairs until about 22:00. #TokyoFood #Depachika #TokyoShopping",
+  "alt_text": "Four slides: shoppers queueing at the Échiré pastry counter in Shibuya Scramble Square, titled Tokyo food halls: Tokyu, Seibu or Tobu?; glass deli counters on the B2 food floor of Shibuya Scramble Square; the Seibu basement entrance in Ikebukuro; the Tobu department store building in Ikebukuro.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/shibuya-food-halls/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/shibuya-food-halls/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/shibuya-food-halls/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/shibuya-food-halls/4.jpg?v=1"
+  ],
+  "note": "29 Dec 19:17 run (slot B); photos from the guide (Commons); builder pin/carousels/mk_guide_car.py"
  }
 ]
