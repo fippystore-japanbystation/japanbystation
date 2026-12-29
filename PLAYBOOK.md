@@ -3864,3 +3864,8 @@ For the pages that get the most DMs first (FLYHOME, KITACA, CHITOSE, LOCAL, TSUK
 2. VALUE: is the person's question answered on this page without the full guide?
 3. MONEY: is there ONE booking button that fits, visible without a long scroll, and does it say what you get?
 Fix the weakest of the three, one change per page per run, and log before / after. Yardstick: sapporo-winter-day-trips-to-book (24 visitors, 10 clicks, 2 bookings); most other pages get 1 click from 10-25 visitors.
+
+## MONETISATION DECISIONS (Ling 29 Dec 23:53, after the research report wf-776b6553)
+- Try the report's first change: a booking card on the FIRST SCREEN of the pages DMs land on (what you get, 3 short facts we checked, one button that names the product). Main chat shows Ling one example first, then does the 10 most-DM'd pages.
+- 0% products (food & dining, events, shopping vouchers, eSIM top-up, flights, Kaiyukan ticket, USJ Express Pass...) get NO booking card or box. Not replaced by a loosely related product.
+- Focus on KLOOK. CJ (Agoda) and Expedia brought nothing so far: no new work on them; existing links stay until Ling decides.
