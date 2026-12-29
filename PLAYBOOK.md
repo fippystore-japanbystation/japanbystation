@@ -3804,7 +3804,24 @@ Handled in its own chat, not by Japan by Station agents or the main chat. Files:
 
 ## HIGH-VALUE BOOKINGS (Ling 29 Dec 22:13: arrival in Hokkaido = one Reel only; the rest lean to ACTIVITIES and BOOKINGS; ski looks good; what is high value towards spring?)
 - Tracked links made (29 Dec): /go/klook/ car-driver-tokyo-fuji, car-driver-osaka-kyoto, car-driver-sapporo, teine-all-in, kokusai-ski-day, yuzawa-private-lesson, snow-wall-nagoya, snow-wall-nagano, snow-wall-kanazawa, snow-wall-tokyo. Read the product page before writing stops, prices or hours. The low "from US$14" on car charters is an add-on or deposit price, never quote it as the day price.
-- REELS PRODUCER, inside the normal 13 a day, no all-or-nothing: about 5 a day end on something bookable. From 30 Dec: 1 New Chitose / Hokkaido arrival Reel in total (this replaces the 29 Dec BOOKINGS note), then 1 ski Reel a day (first time skiing near Sapporo: what the all-in day includes; ski day from Tokyo; private lesson or group; gear rental or bring), 1 day tour or private car topic (Fuji + Hakone as a group of 4: tour bus or a car with a driver; Biei + Furano without driving on snow).
+- CANCELLED 29 Dec 22:26 (Ling: "倒不需要特别推… 需要的是高 DM 量"): no quota of ski / private car / bookable Reels. The new links stay for pages and for DMs where they fit.
 - SPRING: winter stays the focus. From mid-January 1 spring booking Reel a day, more in February: snow wall (Tateyama Kurobe, about mid-April to June), then sakura day tours, kimono in Kyoto in blossom week. No Reel states a 2027 snow-wall date before the official one is read.
 - WEBSITE PRODUCER (counts in the 2 new pages a day): 1. private car with a driver: when it beats a tour bus (Fuji, Kyoto/Nara, Biei); 2. snow wall 2027: from Nagoya, Kanazawa, Nagano or Tokyo.
 - Do not push for income: eSIM top-up, food, sumo / events, Kaiyukan and USJ Express tickets (0%). They stay on pages when they help the reader.
+
+## WHY DMs FELL: 16-19 Dec vs 27-29 Dec (main chat, 29 Dec 22:45; Graph API, DMs counted in the first 48 h of each Reel)
+| posted | Reels | views | DMs | DMs per 1,000 views | comments | Reels over 5,000 views | Hokkaido Reels |
+| 16-19 Dec | 49 | 108,168 | 72 | 0.67 | 202 | 4 | 30 |
+| 20-22 Dec | 38 | 66,961 | 35 | 0.52 | 104 | 1 | 14 |
+| 23-26 Dec | 56 | 102,273 | 34 | 0.33 | 99 | 2 | 3 |
+| 27-29 Dec | 37 | 43,783 | 12 | 0.27 | 33 | 0 | 1 |
+- By type, 16-29 Dec: Hokkaido trip Reels 48 -> 69 DMs (0.60 per 1,000, median 1,646 views, 4 of the 7 big hits); vs Reels 19 -> 40 (0.52); other 80 -> 37 (0.48, median 736, 33 under 500 views); rule / "3 mistakes" Reels 33 -> 7 DMs (0.14) although they get views (median 1,458) and watch time (11.5 s).
+- 29 Dec: 9 of 11 Reels under 500 views (single place / "is it worth it" / a price in the title). Of that day's 9 DMs, 7 came from Reels older than 48 h.
+- CAUSE 1: Hokkaido went from 30 of 49 to 1 of 37 without anyone deciding it (squeezed out by rule Reels, vs editions, general topics). CAUSE 2: rule Reels fill 3+ slots a day and nobody needs a guide after them. CAUSE 3: single-place Reels do not travel.
+- REELS PRODUCER, from the next run (Ling wants HIGH DM VOLUME; moderate change, not all-or-nothing):
+  1. Hokkaido / winter-trip PLANNING back to 4-5 of 13 a day, in the shape of the hits: "X changed this year", "do this before <step>", "how many days", "train or bus", "<place> isn't free anymore", first-timer mistakes for a Hokkaido winter trip. Real numbers, 2-3 points, no luggage topics. Put them at the FRONT of the queue.
+  2. Single place / "is <one attraction> worth it" / a price as the whole hook: at most 2 a day, never 2 in a row.
+  3. vs Reels stay 2 a day (they made the two biggest DM days).
+  4. Rule / "3 mistakes" Reels: still 3 a day until Ling answers (main chat proposed 2). Each one must end on a guide the viewer now needs for THAT setting ("DM for our Tokyo train guide: which pass, which exit"), not a rotated one.
+  5. Every ending names one concrete thing the guide adds that the Reel did not give.
+- SELF-REVIEW + daily report: from 30 Dec always list per day: Hokkaido Reels made / posted, DMs per 1,000 views by type (hokkaido, vs, rule, other), DMs from Reels under 48 h old vs older. A type that falls under 3 a day without a decision is a FAILURE to report first.
