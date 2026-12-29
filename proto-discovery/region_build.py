@@ -150,7 +150,7 @@ Q2 = {"fukuoka-yatai": ("中洲川端駅", "Pin at Nakasu-Kawabata Station; the 
       "toy-museum": ("四谷三丁目駅", "Pin at Yotsuya-sanchome Station, not the museum door"),
       "sunamachi-ginza": ("北砂二丁目", "Pin in Kitasuna 2-chome, by the bus stop where the street starts")}
 NOHERO = {"naritasan", "toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium"}
-NOFIG = {"naritasan", "toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium", "teamlab-forest-fukuoka", "fukuoka-tower", "nanzoin", "itoshima-oyster-huts", "heijo-palace", "midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani", "imperial-new-year"}  # 23 Dec: imperial-new-year auto-matched an autumn ginkgo avenue photo
+NOFIG = {"mirai-tower", "naritasan", "toyota-commemorative-museum", "toyota-automobile-museum", "atsuta-shrine", "legoland-japan", "scmaglev-railway-park", "nagoya-aquarium", "teamlab-forest-fukuoka", "fukuoka-tower", "nanzoin", "itoshima-oyster-huts", "heijo-palace", "midosuji-lights", "umekita-lights", "kaiyukan", "character-street", "marunouchi-lights", "owakudani", "imperial-new-year"}  # 23 Dec: imperial-new-year auto-matched an autumn ginkgo avenue photo
 def build():
     places = []; stations = {}
     for region, city, L in [("osaka", "Osaka", OS), ("tokyo", "Tokyo", TK), ("kyoto", "Kyoto", KY), ("fukuoka", "Fukuoka", FK), ("okinawa", "Okinawa", OK), ("nagoya", "Nagoya", NG)]:
@@ -175,7 +175,7 @@ def build():
                 if f: img, credit = f
             if q.get("img"): img, credit = q["img"]   # 20 Dec: explicit photo from one of our guides (other city tag), credited there
             if not img and q["id"] in XIMG: img = hero_of(q["g"]); credit = "hero:" + q["g"]
-            if not img and q["ty"] != "station" and q["id"] not in NOHERO:   # 26 Dec: guide hero is Nagoya Station, not the place
+            if not img and q["g"] and q["ty"] != "station" and q["id"] not in NOHERO:   # 30 Dec: stand-alone places (g=None) have no guide hero; 26 Dec: guide hero is Nagoya Station, not the place
                 d = meta(q["g"]); names = [q["n"].split(" (")[0]] + [a for a in q["al"] if len(a) > 4]
                 if d.get("hero") and any(re.search(r'\b' + re.escape(n) + r'\b', d.get("hero_alt", ""), re.I) for n in names):
                     img = hero_of(q["g"]); credit = "hero:" + q["g"]

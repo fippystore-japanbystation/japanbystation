@@ -2,6 +2,12 @@
 XT = {
  "fukuoka-strawberry-picking": "Eat All the Strawberries You Can Pick in a Fukuoka Greenhouse",
  "tateyama-snow-wall": "Walk Between Giant Walls of Snow in Spring",
+ "arimatsu": "Walk an Edo-Era Tie-Dye Town on the Old Tokaido Road",
+ "shirotori-garden": "Stroll From a Miniature Mountain to a Swan-Shaped Teahouse",
+ "mirai-tower": "Step Onto an Open-Air Balcony 100 m Up Nagoya's TV Tower",
+ "nagoya-science-museum": "Lie Under One of the World's Biggest Planetarium Domes in Nagoya",
+ "tokugawa-art-museum": "See the Shogun Family's Swords and Armour, Then Walk Their Garden",
+ "meiji-mura": "Step Into Meiji-Era Japan in a Village of 60 Rescued Buildings",
  "iga-ninja-museum": "Explore a Trick Ninja House and Throw Shuriken in Iga",
  "shirahama-sakinoyu": "Soak in an Ancient Rock Bath as Pacific Waves Crash at Shirahama",
  "shigaraki": "Meet a Thousand Tanuki and Make Your Own in Pottery Town Shigaraki",
@@ -293,6 +299,12 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "arimatsu": dict(walk="About 5 min on foot from Meitetsu Arimatsu Station"),
+ "shirotori-garden": dict(walk="About 10 min on foot from Atsuta-jingu-nishi Station"),
+ "mirai-tower": dict(walk="A short walk from Sakae or Hisaya-odori Station"),
+ "nagoya-science-museum": dict(walk="About 5 min (450 m) on foot from Fushimi Station Exit 4 or 5"),
+ "tokugawa-art-museum": dict(walk="3 min on foot from the Tokugawaen Shindeki bus stop; 10 min from JR Ozone Station south exit"),
+ "meiji-mura": dict(walk="From the Meijimura bus stop (Meitetsu bus)"),
  "iga-ninja-museum": dict(walk="About 10 min on foot from Uenoshi Station (Iga Railway)"),
  "shirahama-sakinoyu": dict(walk="About 5 min on foot from the Yuzaki bus stop (Meiko Bus from JR Shirahama, about 15 min)"),
  "shigaraki": dict(walk="Pottery Quarter walk starts at Shigaraki Station; Tanuki Mura about 7 min from Kumoi Station"),
