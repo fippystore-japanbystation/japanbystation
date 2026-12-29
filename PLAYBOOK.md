@@ -2438,7 +2438,7 @@ ROTATION POINTER: Tokyo next id = misoya-hachiro-shoten-shinjuku (Tokyo index 18
 TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 178 · lap 2 so far 416 ids seen, 334 scored, 209 passing all checks, 321 of 334 with a booking / interest box, enough info on 32 of 33 this run. TODAY 28 Dec: 206 pages checked in five runs, 159 scored, 71 passing.
 LOG LENGTH: roll runs 20–23 (27 Dec) on 30 Dec.
 
-### 29 Dec 2026, 19:50–20:45 MYT — run 29 (first run after the pause; 4 runs a day now: 01:47, 07:47, 13:47, 19:47), walk-throughs + 42 pages + FIXES
+### 29 Dec 2026, 19:50–20:15 MYT — run 29 (LIVE, verified by curl 20:11: sh/nezu-museum.json, sh/lake-mashu.json, sh/railway-museum.json and /discover/hokkaido/ramen-dojo-chitose/ carry the fixes; app.js?v=72, app.css?v=37, data.json unchanged; commits "Discover audit: 29 Dec 20:10" on studio and main; first run after the pause, 4 runs a day now: 01:47, 07:47, 13:47, 19:47), walk-throughs + 42 pages + FIXES
 Last other Discover commit at the start: 18:31 (content tidy-up), 80 min before this run's check. GA / Clarity: 0 requests finished in all 5 visitors (8–15 aborted each) and in the local checks (34 + 34 aborted). No horizontal scroll at 390 or 1440, no page errors (only the harmless "ViewTransition" notice). Nothing blocks visitors, so no message to Ling (not the 13:47 run).
 VISITORS (live site):
 1. Phone, family with children in Osaka on a rainy day: doors → Osaka → Kids Plaza, Kaiyukan, Science Museum pop-ups → keep 3 → My day (Morning / Midday / Afternoon, "Closed Mondays" on the Science Museum: good).
