@@ -47,6 +47,9 @@ Ling's daily plan: 5 text posts + 4 Reels a day 27-29 Dec 2026, then 3 texts + 4
     - AI stories go on as the main type (he likes them: data centres, power, jobs, money behind AI), together with other big changes of the world. Seen so far: El Nino 8,494 views, OpenAI data centre 842.
     - PAPER CUT-OUT Reels rest (28 Dec: 5, 2 and 1 views); make cinematic Reels.
     - Affiliate later (after 500 followers) only for shops that serve Taiwan: iChannels 通路王 first (its site lists momo, books.com.tw, Yahoo shopping), Affiliates.One second.
+11y. NO POLITICS (Ling, 29 Dec 09:03: "完全不要碰政治"). OVERRIDES every older line that says politics, war, elections, Trump or other leaders are open, incl. points under Topics. Not for us: wars and strikes, diplomacy fights, elections, parties, laws as a political fight, what a leader said, Taiwan-China. When a business or technology story touches a government rule, tell only what it means for money, companies and people, no side, no leader as the hero. In doubt: another story.
+    WHAT WE WANT (same message): BIG STORIES that are really USEFUL to the reader, mainly international money and business, big changes of the world, and AI in all its effects (jobs, one-person companies with AI, power, chips, money, daily life). A Taiwan or even a Malaysia story is fine when it is a big story of this kind; never local social news (crime, accidents, gossip).
+    HOW TO READ LING: his remarks are DIRECTIONS, not black and white rules ("总之不要以我说的话理解的太绝对，我不是非黑即白"). Shift the mix a little, keep the rest, never turn one remark into "only" or "never". Things already made stay (Taiwan pay, US$, malls, all fine). The only firm line in this message is politics.
 12. NO interest-rate topics at all, any country (Ling, 23:43). The Bank of Japan text was taken off 27 Dec.
 13. 27 Dec 19:30 is now 'AI invents new materials' (done). So 28 DEC 08:30 needs ANOTHER story: a timely event of the last 48 hours, or the cell made of non-living parts.
 
@@ -81,7 +84,7 @@ Ling's daily plan: 5 text posts + 4 Reels a day 27-29 Dec 2026, then 3 texts + 4
 - Check the profile right before every post. If it changed in the middle, stop and wait a few minutes: the other chat may be working.
 
 ## Topics (Ling, 25 Dec 21:28; this overrides any narrower wording such as "business stories only")
-- News first: tell what actually happened. Politics, religion, war, conflict, elections, Trump and other leaders are all open, as well as economy, companies and trade. Never skip, soften or blur a story because the subject is sensitive, or because of affiliate rules.
+- (Replaced 29 Dec by 11y: NO politics, war or elections.) News first: tell what actually happened, clearly and with facts: economy, companies, trade, technology, science, AI.
 - MIX (Ling, 26 Dec 08:35): economy and AI news come first, then trade and e-commerce. Guide for the 6 posts of a day, a direction and not a fixed quota: about 2 economy / companies / prices, 1-2 AI (new models, chips, jobs, lawsuits, regulation, scams, who earns from it), 1 trade or e-commerce (tariffs, shipping, Shopee, Temu, TikTok Shop, Amazon, Alibaba, sellers and buyers), 1-2 world news (politics, war, society). Big news still wins. AI posts in plain words: what changes for ordinary people, their job and their wallet. Never affiliate or sales talk.
 - NINE CONTENT TYPES, ON TRIAL from 27 Dec (Ling, 26 Dec 10:58 and 11:00: more variants, vivid and about us). REMOVED by Ling, do not use: scam warnings (old T6). Write the type in the log (e.g. "T2") so results can be compared after a week.
   T1 大人物說了什麼 (Musk, Gates, Huang, Altman... what they said, what they said before, do we believe it)

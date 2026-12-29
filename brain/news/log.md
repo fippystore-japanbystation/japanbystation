@@ -155,3 +155,5 @@ El Nino: Taiwan 89.8%, HK 3%, MY 2.4%, US 1.5%, SG 1.1%; age 45-54 26.3%, 55-64 
 TAIWAN AFFILIATE research 29 Dec: plan = after 500 followers, iChannels 通路王 first (non-Taiwan members can be paid by bank transfer from NT$2,000; carries 博客來 books), Affiliates.One second (from US$100, bank or PayPal); Shopee Taiwan base rate only 1% and asks for ID + bank account, overseas applicants not confirmed. Ling applies himself (ID, tax, terms). Fits viewers aged 45+: books on money/history/AI, water storage and power for storms, home.
 
 Status 29 Dec 08:25: ALL FIVE CONFIRMED scheduled in the n8n state (07:55-08:15, 1 try each; posts 122103572319597536, ...574743..., ...582051..., ...584877..., ...587775...). Facebook Planner not used: the browser profile was Japan by Station and was left alone. The closed pane opens its first page in the tab seed; it was set back to http://localhost:5678.
+
+29 Dec 09:05: Cuba strike text (29 Dec 16:00) moved to 20 Jan 2027, not deleted: Ling wants no politics (GUIDE 11y).
