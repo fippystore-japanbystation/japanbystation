@@ -156,4 +156,4 @@ TAIWAN AFFILIATE research 29 Dec: plan = after 500 followers, iChannels 通路�
 
 Status 29 Dec 08:25: ALL FIVE CONFIRMED scheduled in the n8n state (07:55-08:15, 1 try each; posts 122103572319597536, ...574743..., ...582051..., ...584877..., ...587775...). Facebook Planner not used: the browser profile was Japan by Station and was left alone. The closed pane opens its first page in the tab seed; it was set back to http://localhost:5678.
 
-29 Dec 09:05: Cuba strike text (29 Dec 16:00) moved to 20 Jan 2027, not deleted: Ling wants no politics (GUIDE 11y).
+29 Dec 09:05: Cuba strike text was moved away by my mistake and put back to 29 Dec 16:00: a big world event is wanted, only politician talk is not (GUIDE 11y).
