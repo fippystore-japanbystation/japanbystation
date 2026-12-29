@@ -182,3 +182,5 @@ MONETIZE SCREEN (Ling's phone, 30 Dec 07:48): the Page is on the "Content moneti
 | 30 Dec 21:30 | Mirror life: 38 scientists ask not to make it (Ling's approved list) | [invention] | respect | Mirror medicine yes, mirror organisms no | MIT Technology Review 15 Apr, Bulletin 21 Aug, CNTR Monitor 2026, The Biologist 20 Feb, UN Scientific Advisory Board page, Wikipedia (dates) | 4031369 |
 | 31 Dec 08:30 | What stays if the AI boom cools: US$750bn in 2026, mostly chips with 5-6 year lives; railways and fibre before (Ling's list 'what stays after an AI bubble') | [AI] | wistful | Ask whether the money buys power and buildings or chips | Yahoo Finance/Goldman 28 Jul, MLQ.ai (10-Qs), dailyhw (Alphabet, Microsoft calls), American Banker/BIS 29 Jun, Wikipedia Railway Mania, Deseret/NYT 18 Jun 2001, ceoeconomy (Kshirsagar, Azure), rillor (book lives, CoreWeave) | 4508748 |
 31 DEC REELS: do not use AI bubble / AI spending on 31 Dec (text 08:30 has it).
+
+WAITLIST: Ling did NOT send the form (30 Dec 07:50); the system put the Page on the waitlist by itself. At 1,000 followers only check whether the form is still offered; remind him only if it is.
