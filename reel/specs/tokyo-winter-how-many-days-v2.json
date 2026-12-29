@@ -1,0 +1,214 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "viral": false,
+ "slug": "tokyo-winter-how-many-days-v2",
+ "format": "recut",
+ "recut_of": "tokyo-winter-how-many-days",
+ "test": "ctaplan",
+ "angle": "how many days in Tokyo in winter: the verdict 5, because the winter day is short (new cut, Ling's 29 Dec 22:53 list 'How many days in Tokyo: 3, 5 or 7 (new cut)')",
+ "keyword": "TOKYODAYS",
+ "guide": "how-many-days-in-tokyo-winter",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo this winter",
+ "ending_kind": "guide-concrete",
+ "source": "PLAYBOOK 'NO MORE RULE REELS; GUIDES PEOPLE WANT' (Ling 29 Dec 22:53) NEXT 3: 'How many days in Tokyo: 3, 5 or 7' (new cut). Original tokyo-winter-how-many-days (21 Dec) listed 3/5/7 and opened on Shibuya; this cut gives the verdict (5) and WHY (short winter day), new first clip. Facts from our live guide how-many-days-in-tokyo-winter (checked 19 Dec 2026): sunset 16:29 mid-December (NAOJ), Meiji Jingu shuts 16:00 Dec / 16:20 Jan / 16:50 Feb, Senso-ji main hall 17:00, outdoor day ~8:00-16:30; Kamakura from Tokyo Station JR Yokosuka Line just under an hour, ¥1,040, no change; Fuji Excursion Shinjuku-Kawaguchiko ~1 h 52, ¥4,200 reserved; Yamanashi tourism: winter the best season to see Fuji; keep the Fuji day loose, go on the first clear morning.",
+ "opening_type": "b-place",
+ "hook_type": "verdict first: Tokyo in winter = 5 days, because it's dark before five; then what days 4 + 5 are",
+ "opening_clip": "pexels:29195779 Tokyo skyline with Skytree at sunset over the river (moving; never an opener before)",
+ "emph": [
+  "4:29",
+  "5",
+  "1,040",
+  "4,200"
+ ],
+ "pronounce": [
+  "Meiji",
+  "Jingu",
+  "Senso-ji",
+  "Kamakura",
+  "Shinjuku",
+  "Fuji",
+  "Tokyo"
+ ],
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Tokyo in winter?",
+   "Give it 5 days"
+  ],
+  "short": "Tokyo in winter?|Give it 5 days"
+ },
+ "cover": {
+  "title": "Tokyo in winter?|[Give it 5 days]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "tk5_36673464.mp4",
+  "t": 1.0
+ },
+ "promise": "Reel: 5 days, because the winter day is short (sunset 4:29 mid-Dec, Meiji Jingu shuts ~4, Senso-ji hall 5) -> 3 city days with outdoor sights first, evenings for food halls/views; days 4-5 = Kamakura (under 1 h, ¥1,040) and Fuji (Fuji Excursion ~2 h, ¥4,200, first clear morning). Guide adds: day-by-day 3/5/7 plans, 7 days with Nikko + a Hakone night, the Hakone ropeway closures, where to stay for each length (Shinjuku for 5), New Year changes, rainy-day swaps.",
+ "clip_sources": {
+  "tk5_29195779": "pexels video 29195779",
+  "tk5_36365140": "pexels video 36365140",
+  "tk5_5834340": "pexels video 5834340",
+  "tk5_39944117": "pexels video 39944117",
+  "tk5_38714056": "pexels video 38714056",
+  "tk5_34654526": "pexels video 34654526",
+  "tk5_35468443": "pexels video 35468443",
+  "tk5_36673248": "pexels video 36673248",
+  "tk5_20524668": "pexels video 20524668",
+  "tk5_41366564": "pexels video 41366564",
+  "tk5_32287884": "pexels video 32287884",
+  "tk5_36673464": "pexels video 36673464",
+  "tk5_31387598": "pexels video 31387598"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tk5_29195779.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Winter in Tokyo: it's dark before five.",
+     "Winter Tokyo: dark before 5"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tk5_32287884.mp4",
+     0.0
+    ],
+    [
+     "tk5_36365140.mp4",
+     0.0
+    ],
+    [
+     "tk5_5834340.mp4",
+     0.0
+    ],
+    [
+     "tk5_39944117.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: three days only covers the city.",
+     "1: 3 days = the city only"
+    ],
+    [
+     "In mid-December, the sun sets at four twenty-nine.",
+     "Mid-December sunset: 4:29 pm"
+    ],
+    [
+     "Meiji Jingu closes its gates around four, and Senso-ji's main hall at five.",
+     "Meiji Jingu ~4 pm, Senso-ji hall 5 pm"
+    ],
+    [
+     "So do outdoor sights first, and keep evenings for food halls and night views.",
+     "Outdoors first, evenings inside"
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "1",
+    "title": "3 days: the city only",
+    "small": "Sunset 4:29 pm in mid-December"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tk5_36673248.mp4",
+     0.0
+    ],
+    [
+     "tk5_38714056.mp4",
+     0.0
+    ],
+    [
+     "tk5_34654526.mp4",
+     0.0
+    ],
+    [
+     "tk5_35468443.mp4",
+     0.0
+    ],
+    [
+     "tk5_20524668.mp4",
+     0.0
+    ],
+    [
+     "tk5_36673464.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: days four and five are Kamakura and Mount Fuji.",
+     "2: Days 4 and 5, Kamakura and Fuji"
+    ],
+    [
+     "Kamakura's Great Buddha: under an hour from Tokyo Station, one thousand and forty yen.",
+     "Kamakura: under 1 h, ¥1,040"
+    ],
+    [
+     "Fuji is about two hours from Shinjuku by train, four thousand two hundred yen.",
+     "Fuji: ~2 h from Shinjuku, ¥4,200"
+    ],
+    [
+     "Winter is when Fuji hides least, so go on the first clear morning.",
+     "Go on the first clear morning"
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Days 4 + 5: Kamakura, Fuji",
+    "small": "Keep the Fuji day loose"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "tk5_41366564.mp4",
+     0.0
+    ],
+    [
+     "tk5_31387598.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send the 3, 5 and 7-day plans.",
+     "Comment DM: the 3, 5 and 7-day plans."
+    ]
+   ]
+  }
+ ],
+ "caption": "Tokyo in winter? Give it 5 days 🗼🗻\nTokyo this winter\n\n1️⃣ 3 days only covers the city\nIn mid-December the sun sets at 16:29. Meiji Jingu closes its gates at about 16:00 (16:20 in January), and Senso-ji's main hall at 17:00. So a winter day outdoors runs about 8:00–16:30: do the outdoor sights first and keep the evenings for food halls and night views.\n\n2️⃣ Days 4 and 5: Kamakura and Mt Fuji\nKamakura is just under an hour from Tokyo Station on the JR Yokosuka Line, ¥1,040, no change. For Fuji, the Fuji Excursion from Shinjuku takes about 1 h 52 to Kawaguchiko, ¥4,200 with a reserved seat. Winter is the best season to actually see Fuji, so keep that day loose and go on the first clear morning.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send our 3-, 5- and 7-day Tokyo plans: day by day, where to stay for each, and what the trains cost.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #MtFuji #JapanTravel"
+}

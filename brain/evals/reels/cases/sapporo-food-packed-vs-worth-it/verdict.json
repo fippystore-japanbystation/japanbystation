@@ -1,0 +1,11 @@
+{
+ "slug": "sapporo-food-packed-vs-worth-it",
+ "spec": "reel/specs/sapporo-food-packed-vs-worth-it.json",
+ "video": "reel/out/sapporo-food-packed-vs-worth-it.mp4",
+ "why_in_set": "v3 run 30 Dec ~04:00 MYT: vs (wording P) Hokkaido food edition from Ling's 29 Dec 22:53 list: Daruma at dinner -> its other branch from 11:30; Ramen Alley -> Sumire's main shop (Namboku Line to Nakanoshima + 10 min). JINGISUKAN.",
+ "judge": {
+  "J1 visuals match each sentence (snowy Sapporo night, Susukino koban street, jingisukan pans, Ramen Alley, Nakanoshima station, miso ramen)": {"pass": true, "why": "place photos are the real places; jingisukan and ramen photos are the dish, never labelled as Daruma or Sumire"},
+  "J2 facts from our guides (sapporo-everyday-eats checked 4 Dec, sapporo-where-locals-eat checked 24 Nov)": {"pass": true, "why": "hours, prices and the 17-shop alley as on the pages; caption adds the New Year check"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "Ramen Alley photo has passers-by at mid distance only"}
+ }
+}

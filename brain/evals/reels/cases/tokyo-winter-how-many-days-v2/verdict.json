@@ -1,0 +1,11 @@
+{
+ "slug": "tokyo-winter-how-many-days-v2",
+ "spec": "reel/specs/tokyo-winter-how-many-days-v2.json",
+ "video": "reel/out/tokyo-winter-how-many-days-v2.mp4",
+ "why_in_set": "v3 run 30 Dec ~04:30 MYT: recut (Ling's 29 Dec 22:53 list 'How many days in Tokyo: new cut') of tokyo-winter-how-many-days: verdict 5 days because winter Tokyo is dark before 5 (sunset 16:29, Meiji Jingu ~16:00, Senso-ji hall 17:00); days 4-5 Kamakura (<1 h, ¥1,040) + Fuji (~2 h from Shinjuku, ¥4,200, first clear morning). New first clip (Tokyo skyline at sunset). TOKYODAYS.",
+ "judge": {
+  "J1 visuals match each sentence (Tokyo at sunset, Meiji shrine in snow, Senso-ji lantern, Shinjuku at night, Great Buddha, Fuji + railway, Chureito pagoda)": {"pass": true, "why": "every place shot is the place named; Fuji shots arrive about a second after the word"},
+  "J2 facts from our guide how-many-days-in-tokyo-winter (checked 19 Dec 2026)": {"pass": true, "why": "sunset, shrine hours, fares and times as on the page"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "street and temple shots are wide"}
+ }
+}
