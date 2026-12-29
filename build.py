@@ -2170,7 +2170,8 @@ _HL={"penguins":["Thinking of doing it as a day tour? We compared the 3 we'd boo
  "noboribetsu":["Rather not plan the trains and buses in the snow? We compared the 3 day tours we'd book from Sapporo, Hell Valley and Lake Toya is one of them:"],
  "":["Got a free day around Sapporo? We compared the 3 day tours we'd book, with what you see, how long and the price, so you can pick the one that fits:"]}
 _htn=0
-for _k,_v in list(_kwout.items()):
+HOKKAIDO_PAGE_TEST=False   # Ling 29 Dec 14:10: a DM Klook link brought a booking -> booking lines go straight to Klook again
+for _k,_v in (list(_kwout.items()) if HOKKAIDO_PAGE_TEST else []):
     _sl=(_v.get("url") or "").rsplit("/",1)[-1] if isinstance(_v,dict) else ""
     if _sl in _HT and _v.get("book"):
         _a=_HT[_sl]; _v=dict(_v); _v["book"]={"text":_HL[_a][0],"lines":_HL[_a],"url":"https://japanbystation.com/sapporo-winter-day-trips-to-book"+("#"+_a if _a else ""),"partner":"page"}
