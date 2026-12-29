@@ -386,7 +386,17 @@ const MAP = {
 "klook/kyoto-winter-experiences-to-book-3": "https://klook.tpx.lu/ePmbAedk",
 "klook/kyoto-winter-experiences-to-book-4": "https://klook.tpx.lu/jwkrV2pF",
 "klook/isetan-shinjuku-food-hall-what-to-buy": "https://klook.tpx.lu/Gvz0p9Ds",
-"expedia/shin-osaka-station-food-and-lockers": "https://expedia.com/affiliate/3QjdegA"
+"expedia/shin-osaka-station-food-and-lockers": "https://expedia.com/affiliate/3QjdegA",
+"klook/car-driver-tokyo-fuji": "https://klook.tpx.lu/q64Oe1BZ",
+"klook/car-driver-osaka-kyoto": "https://klook.tpx.lu/cANmC8C1",
+"klook/car-driver-sapporo": "https://klook.tpx.lu/zzt79xmN",
+"klook/teine-all-in": "https://klook.tpx.lu/yXaznxS6",
+"klook/kokusai-ski-day": "https://klook.tpx.lu/esmp4XEs",
+"klook/yuzawa-private-lesson": "https://klook.tpx.lu/PX7SH4lW",
+"klook/snow-wall-nagoya": "https://klook.tpx.lu/qxh6bxa2",
+"klook/snow-wall-nagano": "https://klook.tpx.lu/ERNxKrXN",
+"klook/snow-wall-kanazawa": "https://klook.tpx.lu/3moHuP95",
+"klook/snow-wall-tokyo": "https://klook.tpx.lu/4FQKzIkT"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
