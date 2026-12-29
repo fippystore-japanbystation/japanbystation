@@ -11,6 +11,8 @@ UNCLEAR = [r"\bmeals?\b", r"costs? you", r"\btimed[- ]out\b", r"\bat any hour\b"
 ENGLISH = {"park","station","exit","tour","show","snow","food","night","day","trip","market","lights","tower","pass","ticket",
            "hotel","area","universal","studios","express","winter","bay","canal","zoo","pond","valley","lake","hot","spring",
            "the","and","sumo_show"}
+_Q23OLD = set(['','convenience-store-japan-3-mistakes-tourists-make', 'nikko-in-winter-on-the-lake-bus-by-130', 'osaka-hotel-near-namba-which-namba', 'ghibli-museum-tickets-on-sale-the-10th', 'tokyo-trains-3-mistakes-tourists-make', 'dotonbori-boat-20-minutes-2000-yen-worth-it', 'shibuya-sky-sold-out-try-tokyo-city-view', 'kusatsu-hot-springs-take-the-4000-yen-bus', 'osaka-sunset-umeda-sky-or-harukas', 'shinjuku-food-tour-first-night-then-alone', 'fushimi-inari-keep-climbing-past-the-first-gates', 'osaka-gifts-two-food-halls-one-stop-apart', 'kyoto-kimono-rental-back-by-530', 'conveyor-sushi-japan-3-mistakes-tourists-make', 'yokohama-chinatown-dinner-37-min-from-shibuya', 'arima-onsen-650-yen-bath-or-7920-yen-lunch', 'harajuku-shrine-before-the-shops', 'sapporo-day-trips-2-plans-to-skip-in-winter', 'japan-rail-pass-3-mistakes-tourists-make', 'sapporo-free-day-otaru-or-noboribetsu', 'shinjuku-station-soba-at-620-ramen-all-night', '_x', 'sapporo-food-packed-vs-worth-it', 'kawagoe-from-tokyo-which-station', 'sapporo-in-january-lights-and-penguins', 'osaka-rainy-day-2-covered-streets', 'daimaru-sapporo-thursday-sushi-dinner-v2', 'tokyo-winter-how-many-days-v2', 'kobe-day-from-osaka-start-uphill-end-by-the-sea', 'food-hall-japan-3-mistakes-tourists-make', 'nara-day-trip-eat-these-2-local-dishes', 'koyasan-day-trip-from-osaka-7-hours-up-top', 'ikebukuro-sweets-at-seibu-dinner-at-tobu', 'ginkakuji-now-1000-yen-walk-in-this-way', 'tokyo-rainy-day-2-plans-under-a-roof', 'hozu-river-boat-kyoto-winter-worth-it', 'kanazawa-2-local-lunches-hanton-rice-black-curry', 'spa-laqua-tokyo-hot-spring-after-7pm', 'tokyo-station-character-street-outside-the-gates', 'tokyo-dinner-cruise-worth-13200-yen'])  # queued before the rule
+
 def frames_sharpness(mp4, n=8):
     import cv2
     cap = cv2.VideoCapture(mp4); tot = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0); vals = []
@@ -87,6 +89,16 @@ def grade(slug):
     if slug not in _old:
         _t22 = " ".join(s["hook"]["lines"])
         q("Q22 not a rule / mistakes / don't-do-this Reel (paused)", s.get("format") not in ("wrongway", "dd-a", "dd-b") and not re.search(r"mistakes? tourists make|\b(never|don.t)\b.*\b(in|at) (japan|a japanese|an onsen|a shrine|a temple)|^in japan,? (never|don.t)", _t22, re.I), _t22[:80])
+    # Q23–Q25 (Ling 30 Dec 07:41, the Niseko rental Reel: "文法不对然后一直重复，opening糟糕"). Reels made from 30 Dec on.
+    if slug not in _old and slug not in _Q23OLD:
+        _cl = [c for x in S for c in x["clauses"]]; _hv = " ".join(c[0] for c in hook["clauses"])
+        q("Q23 spoken opening is a full sentence, not a label ('Niseko ski rental: ...')", ":" not in _hv and len(_hv.split()) >= 5, _hv[:90])
+        _lab = [c[0] for c in _cl if re.match(r"^(one|two|three|four|five)\s*:", c[0], re.I)]
+        q("Q24 points start with a real sentence ('First, you can rent the clothes too.'), not 'One: what it costs.'", not _lab, "; ".join(_lab)[:120])
+        _nw = lambda t: len(re.findall(r"[A-Za-z0-9¥']+", t))
+        _bad = [c[1] for c in _cl if re.search(r"(^|\s)\+|/day|\s\+\s", c[1]) or _nw(c[1]) < 0.7 * _nw(c[0])]
+        _nums = re.findall(r"¥[\d,]+", " ".join(s["hook"]["lines"]) + " " + " ".join(c[1] for c in _cl)); _rep = {n for n in _nums if _nums.count(n) > 1}
+        q("Q25 screen words = spoken words (no '+¥4,000/day' shorthand), and no price said twice", not _bad and not _rep, "; ".join(_bad)[:90] + " " + " ".join(_rep))
 # Q10–Q14 (Ling 7 Dec 10:46 + 10:54, after the Fukuoka yatai Reel): content is the point, not opening/ending.
     # Seconds are estimated from spoken words (about 2.6 words/s at speed 1.0) plus scene gaps.
     wps = 2.6 * sp_

@@ -1,0 +1,206 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "slug": "niseko-ski-rental-3-things-to-know",
+ "format": "list",
+ "keyword": "NISEKO",
+ "guide": "niseko-first-ski-trip-from-new-chitose",
+ "ending_kind": "city",
+ "music": "m_petals.mp3",
+ "series": "Hokkaido this winter",
+ "opening": "split",
+ "opening_type": "a-scene",
+ "hook_type": "plain promise title, voice says the most useful fact as a full sentence",
+ "opening_clip": "pexels:7165557 snowboarder in a yellow jacket lifting a pink board in a snowy forest",
+ "emph": [
+  "clothes",
+  "day",
+  "free"
+ ],
+ "pronounce": [
+  "Niseko"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Renting skis in Niseko?",
+   "3 things to know first"
+  ],
+  "short": "Renting skis in Niseko|3 things to know"
+ },
+ "cover": {
+  "title": "Renting skis in Niseko?|[3 things to know first]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sk_7165557.mp4",
+  "t": 3.0
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_7165557.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "You can land in Niseko without any ski gear.",
+     "You can land in Niseko without any ski gear."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_6286999.mp4",
+     1.0
+    ],
+    [
+     "sk_7406571.mp4",
+     0.0
+    ],
+    [
+     "sk_6286995.mp4",
+     0.0
+    ],
+    [
+     "sk_7406575.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "First, you can rent the clothes too.",
+     "First, you can rent the clothes too."
+    ],
+    [
+     "The same shops have jackets, pants and helmets.",
+     "The same shops have jackets, pants and helmets."
+    ],
+    [
+     "Goggles and gloves are only for sale, so pack your own.",
+     "Goggles and gloves are only for sale, so pack your own."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_35803559.mp4",
+     2.0
+    ],
+    [
+     "sk_7406601.mp4",
+     0.0
+    ],
+    [
+     "sk_7406579.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, pick it all up the day before.",
+     "Second, pick it all up the day before."
+    ],
+    [
+     "The big shops let you collect from three in the afternoon, for free.",
+     "The big shops let you collect from three in the afternoon, for free."
+    ],
+    [
+     "So on your first morning, you walk straight to the lift.",
+     "So on your first morning, you walk straight to the lift."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk_35282947.mp4",
+     1.0
+    ],
+    [
+     "sk_30754957.mp4",
+     0.5
+    ],
+    [
+     "sk_11714622.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Third, you can change your mind.",
+     "Third, you can change your mind."
+    ],
+    [
+     "With a premium set at Rhythm, you can swap skis for a snowboard for free.",
+     "With a premium set at Rhythm, you can swap skis for a snowboard for free."
+    ],
+    [
+     "If it snows overnight, ask for powder skis.",
+     "If it snows overnight, ask for powder skis."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk_35803558.mp4",
+     3.0
+    ],
+    [
+     "sk_6286998.mp4",
+     9.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Niseko guide.",
+     "Comment DM for our full Niseko guide."
+    ],
+    [
+     "Send this to whoever you're skiing with.",
+     "Send this to whoever you're skiing with."
+    ]
+   ]
+  }
+ ],
+ "recut_of": "niseko-ski-rental-what-it-costs-per-day",
+ "test": "know-first",
+ "angle": "things to know before renting: clothes too, pick up the day before, swap for free (no price list)",
+ "source": "Ling 30 Dec 07:41 + 07:44: the first cut repeated the price, had label-style grammar and a weak opening; \"things to know before you do\" instead of the cost.",
+ "promise": "Read 30 Dec 2026: rhythmjapan.com/rentals (jacket, pants, helmet rental; pick-up the day before; unlimited swaps on standard and premium packages; free shuttle to the store for the first fitting), Klook listing 126937 (goggles and gloves are sold, not rented; collect from 3 pm the day before; return by 10 am the day after; swap skis and snowboard free with Premium), hanazononiseko.com Niseko Sports (jackets, pants, helmets; early pick-up from 3 pm the day before). The guide gives more than the Reel: airport bus, lift pass prices, night skiing, dinner bookings.",
+ "grader_note": "Footage: Pexels snow-sport clips, no resort named over them. Recut of a posted Reel at Ling's request.",
+ "clip_sources": {
+  "sk_7165557": "pexels video 7165557",
+  "sk_6286999": "pexels video 6286999",
+  "sk_6286995": "pexels video 6286995",
+  "sk_7406575": "pexels video 7406575",
+  "sk_35803559": "pexels video 35803559",
+  "sk_7406601": "pexels video 7406601",
+  "sk_7406579": "pexels video 7406579",
+  "sk_30754957": "pexels video 30754957",
+  "sk_35803558": "pexels video 35803558",
+  "sk_35282947": "pexels video 35282947",
+  "sk_7406571": "pexels video 7406571",
+  "sk_11714622": "pexels video 11714622",
+  "sk_6286998": "pexels video 6286998"
+ },
+ "caption": "Renting skis in Niseko? 3 things to know first ⛷️❄️\n\n1️⃣ You can rent the clothes too\nJackets, pants and helmets are at the same shops as the skis and boards. Goggles and gloves are usually for sale only, so bring your own.\n\n2️⃣ Pick it all up the day before\nThe big rental shops let you collect your gear from 3 pm the day before, at no extra cost. Your first morning starts at the lift, not in a fitting queue.\n\n3️⃣ You can change your mind\nWith a premium set at Rhythm Niseko, you can swap between skis and a snowboard for free, or change to powder skis after a big snowfall.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM and we'll send you our full Niseko guide: the airport bus, the lift pass and night skiing.\n\n🎥 Video clips: Pexels.\n\n#Niseko #Hokkaido #JapanSki #JapanTravel #HokkaidoWinter"
+}
