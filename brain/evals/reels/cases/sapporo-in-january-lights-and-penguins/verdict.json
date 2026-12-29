@@ -1,0 +1,20 @@
+{
+ "slug": "sapporo-in-january-lights-and-penguins",
+ "spec": "reel/specs/sapporo-in-january-lights-and-penguins.json",
+ "video": "reel/out/sapporo-in-january-lights-and-penguins.mp4",
+ "why_in_set": "v3 run 30 Dec ~01:00 MYT: Hokkaido winter planning (Ling 29 Dec 22:53 list, 'Sapporo in January'), payoff1s, split opening: Odori lights ended 25 Dec / station street lit to 11 Feb / Minami 1-jo to 14 Mar; penguin walk 11:00 + 14:30 to mid-March, zoo shuts 15:30, ~2 h away",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Sapporo night footage (Pexels 31150xxx Sapporo series, unlabelled), Odori TV Tower illumination photos for the Odori line, Asahiyama penguin-walk photos, Lilac at Asahikawa on the '2 hours away' line"
+  },
+  "J2 facts from our guides (read 30 Dec 2026)": {
+   "pass": true,
+   "why": "every number is on the live guide pages named in spec 'source'"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "street and zoo shots are wide; no faces close"
+  }
+ }
+}

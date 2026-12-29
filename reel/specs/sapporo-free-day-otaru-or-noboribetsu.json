@@ -1,0 +1,201 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "opening": "split",
+ "viral": false,
+ "slug": "sapporo-free-day-otaru-or-noboribetsu",
+ "format": "daytrip",
+ "test": "direct",
+ "direct": "a-or-b",
+ "angle": "one free day from Sapporo: Otaru or Noboribetsu, by who it suits, with time + fare",
+ "keyword": "SAPPOROWINTER",
+ "guide": "sapporo-winter-day-trips-to-book",
+ "music": "m_kyotoriver.mp3",
+ "series": "Hokkaido this winter",
+ "ending_kind": "guide-concrete",
+ "source": "PLAYBOOK 'NO MORE RULE REELS; GUIDES PEOPLE WANT' (Ling 29 Dec 22:53) NEXT 2: 'Otaru or Noboribetsu for your one free day'. Facts from our live guides read 30 Dec 2026: otaru-from-sapporo-half-day-or-overnight (Rapid Airport 41 min / local 46, ¥800, IC card OK; winter half day after lunch, Sankaku Market 1 min from Otaru Station 6:00-17:00 closed 1 Jan; 63 gas lamps at dusk; Sapporo sunset ~16:00 in Dec) and noboribetsu-onsen-from-sapporo-day-trip-or-night (Hokuto 08:43, 70 min, ¥4,890 reserved + Donan bus ¥450 x2 = ¥10,680 return, ~5.5 h in town, back 18:23; Jigokudani free, loop ~20 min; day baths ¥550-2,500). DM page sapporo-winter-day-trips-to-book compares the 3 bookable day tours (penguins/Blue Pond, Otaru + snow park, Noboribetsu + Lake Toya).",
+ "opening_type": "b-place",
+ "hook_type": "direct a-or-b: two day trips, each with time, fare and who it suits",
+ "opening_clip": "pexels:31150436 historic building in snowy Sapporo, snow falling (moving at 0.0 s; not an opener before)",
+ "emph": [
+  "41",
+  "800",
+  "4",
+  "10,680",
+  "5",
+  "550"
+ ],
+ "pronounce": [
+  "Noboribetsu",
+  "Otaru"
+ ],
+ "hook": {
+  "tag": "SAPPORO THIS WINTER",
+  "lines": [
+   "One free day in Sapporo?",
+   "Otaru or Noboribetsu"
+  ],
+  "short": "Otaru or|Noboribetsu?"
+ },
+ "cover": {
+  "title": "One free day in Sapporo?|[Otaru or Noboribetsu]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "mint",
+  "clip": "on_canaln.jpg",
+  "t": 0
+ },
+ "promise": "Reel: Otaru 41 min ¥800 no booking, after lunch, market by the station, canal lamps ~16:00; Noboribetsu express + 15-min bus ~¥10,680 return, leave 8:43 for 5.5 h, Hell Valley free, day baths from ¥550. Guide (sapporo-winter-day-trips-to-book) adds: penguin + Blue Pond tour, Otaru + Bibai snow park tour (4+ people), Noboribetsu + Lake Toya tour, free White Illumination night.",
+ "clip_sources": {
+  "on_31150436": "pexels video 31150436",
+  "on_37565025": "pexels video 37565025",
+  "on_36219877": "pexels video 36219877",
+  "on_31150385": "pexels video 31150385",
+  "on_unga": "Wikimedia Commons 'Otaru-Unga.jpg', Sh1019, CC BY-SA 3.0",
+  "on_mkt": "Wikimedia Commons Sankaku Market, Otaru (32871715387), bryan..., CC BY-SA 2.0",
+  "on_canaln": "Wikimedia Commons 'Otaru Canal Night.jpg', Haha169, CC BY-SA 4.0",
+  "on_hokuto": "Wikimedia Commons 'Series Kiha261-ST1112 Hokuto-6.jpg', MaedaAkihiko, CC BY-SA 4.0",
+  "on_town": "Wikimedia Commons 'Noboribetsu hot spring resort01.JPG', 欅, CC BY-SA 3.0",
+  "on_jig8": "Wikimedia Commons 'Jigokudani (Hell Valley), Noboribetsu Onsen, Hokkaido, April 2023 08.jpg', Calistemon, CC BY-SA 4.0",
+  "on_nagono": "Wikimedia Commons 'Otaru Canal - panoramio - Nagono.jpg', Nagono, CC BY-SA 3.0"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "on_31150436.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Free day from Sapporo: canal town or hot springs?",
+     "Free day from Sapporo: canal town or hot springs?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "on_37565025.mp4",
+     0.0
+    ],
+    [
+     "on_unga.jpg",
+     0.0
+    ],
+    [
+     "on_mkt.jpg",
+     0.0
+    ],
+    [
+     "on_canaln.jpg",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One: Otaru, the easy one.",
+     "1: Otaru, the easy one"
+    ],
+    [
+     "Forty-one minutes by train, eight hundred yen, no booking.",
+     "41 min · ¥800 · no booking"
+    ],
+    [
+     "Go after lunch, eat at the market by the station, then walk to the canal.",
+     "Market lunch, then the canal"
+    ],
+    [
+     "In winter, its gas lamps come on at about four.",
+     "Canal lamps on ~16:00"
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "1",
+    "title": "Otaru: the easy one",
+    "small": "41 min · ¥800"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "on_hokuto.jpg",
+     0.0
+    ],
+    [
+     "on_town.jpg",
+     0.0
+    ],
+    [
+     "on_jig8.jpg",
+     0.0
+    ],
+    [
+     "on_36219877.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Two: Noboribetsu, for a hot spring.",
+     "2: Noboribetsu, for a hot spring"
+    ],
+    [
+     "Express train, then a fifteen-minute bus: about ten thousand seven hundred yen return.",
+     "Train + bus · ~¥10,680 return"
+    ],
+    [
+     "Leave at eight forty-three, and you get five and a half hours there.",
+     "Leave 8:43, get 5.5 h there"
+    ],
+    [
+     "Hell Valley is free, and day baths start at five hundred and fifty yen.",
+     "Hell Valley free · baths from ¥550"
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "2",
+    "title": "Noboribetsu: hot springs",
+    "small": "~¥10,680 return · 5.5 h there"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "on_nagono.jpg",
+     0.0
+    ],
+    [
+     "on_31150385.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M, and we'll send all three day trips compared.",
+     "Comment DM: all 3 day trips compared."
+    ]
+   ]
+  }
+ ],
+ "caption": "One free day in Sapporo? Otaru or Noboribetsu 🏮♨️\nHokkaido this winter\n\n1️⃣ Otaru, the easy one\nThe Rapid Airport train takes about 41 minutes, ¥800 one way, no booking (an IC card works). In winter go after lunch: seafood at Sankaku Market a minute from Otaru Station (6:00–17:00, closed 1 Jan), then walk down to the canal, where the gas lamps come on at dusk, about 16:00.\n\n2️⃣ Noboribetsu, for a hot spring\nLimited express to Noboribetsu Station (70 min), then a 15-minute bus up to the onsen town: about ¥10,680 return with a reserved seat. The 08:43 from Sapporo gives you about 5½ hours there, back in Sapporo at 18:23. Hell Valley is free and open all the time; hotel day baths cost ¥550–2,500. It's dark soon after 16:00, so see the valley first.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send all 3 Sapporo day trips compared.\n\n🎥 Video clips: Pexels. 📷 Photos: Sh1019, Nagono and 欅 (CC BY-SA 3.0), bryan... (CC BY-SA 2.0), Haha169, MaedaAkihiko and Calistemon (CC BY-SA 4.0), via Wikimedia Commons.\n\n#Otaru #Noboribetsu #Sapporo #Hokkaido #JapanTravel"
+}

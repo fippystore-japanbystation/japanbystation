@@ -119,6 +119,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 29 Dec 10:40 MYT: pexels 31387726 (conveyor-sushi-japan-3-mistakes-tourists-make, b, kaiten belt + menu board, dd-b) · 37564964 (sapporo-day-trips-2-plans-to-skip-in-winter, a, JR Hokkaido train in snow, vs-skip; last opener 22 Dec) · commons Depachika.jpg → pexels 36017334 inside (food-hall-japan-3-mistakes-tourists-make, b, dd-b shopping depachika)
 
 - 29 Dec 16:00–16:45 MYT: pexels 41365481 (japan-rail-pass-3-mistakes-tourists-make, b, N700 nose at Kyoto Station, dd-b) · 29715106 (niseko-ski-rental-what-it-costs-per-day, a, chairlift POV with skis, direct price-now) · Commons Japan Kawagoe (Balabd) -> pexels 38702452 (kawagoe-from-tokyo-which-station, a, bell tower street -> Seibu train, direct a-or-b)
+- 30 Dec 01:10 MYT: pexels 31150436 (sapporo-free-day-otaru-or-noboribetsu, b, old red-brick building in falling snow, direct a-or-b) · 31150440 (sapporo-in-january-lights-and-penguins, b, snowy Sapporo night with lit trees, payoff1s)
 - 29 Dec 21:00 MYT: pexels 30683352 (daimaru-sapporo-thursday-sushi-dinner-v2, b, tuna loin sliced, recut, payoff1s) · 20162399 (tokyo-station-character-street-outside-the-gates, b, Tokyo Station tracks with Shinkansen, shopping souvenirs, payoff1s)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
