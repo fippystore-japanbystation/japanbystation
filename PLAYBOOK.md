@@ -3935,3 +3935,10 @@ EVERY audit run, in this order:
 5. Only then layout and wording.
 Run log line: problems found by check.py / fixed · places read officially / wrong. Main chat reports these two numbers to Ling every day and re-reads 2 of the "ok" places itself.
 Pace: 10 a run x 4 runs = about 40 a day; places where people pay or that have dates come first, about 3 weeks for all. New places: official page read BEFORE they go live, with src_url (Discover content run).
+
+## AFTER CHRISTMAS: EVERGREEN FIRST, JANUARY TO MARCH SLOWLY (Ling 30 Dec 18:47) — for every producer
+- CHRISTMAS: nothing new about Christmas anywhere (Reels, Discover, guides, Pinterest, comments). The 7 Christmas guides stay online for next year but are no longer promoted: home spotlight, featured row and hub order changed by main chat 30 Dec. Christmas places in Discover were already hidden.
+- ORDER OF WORK: 1) EVERGREEN = things people can do and book any month (classes, decks, museums, theme parks, day tours, passes, food experiences), each with its Klook link when the product is bookable and not 0%. 2) GUIDES THAT HELP A BOOKING: "what to book", "which ticket", "is it worth it", "X or Y". 3) JANUARY TO MARCH, slowly: one seasonal item a run at most, the rest evergreen.
+- JANUARY TO MARCH, what we have: 54 dated places in Discover (Hokkaido 24, Tokyo 17, Osaka/Kansai 11, Kyoto 1, Okinawa 1; Fukuoka and Nagoya none). Fill the thin regions first. Candidates, each to be read on its OFFICIAL page before it is written (dates below are NOT checked, they are only ideas): plum blossom gardens in Kyoto, Osaka and Dazaifu; Todai-ji's Omizutori in Nara; the March sumo tournament in Osaka; Shirakawa-go light-up as a Discover place; Zao snow monsters; strawberry picking near Tokyo, Osaka and Nagoya; early cherry blossom (Kawazu is in); Okinawa cherry blossom and whale watching; March openings (Sagano train 1 March).
+- REELS (after the recuts): about 2 in 3 evergreen guide Reels, 1 in 3 January to March. One seasonal Reel a day at most for now. Each ends on a page that has a booking box.
+- DISCOVER AUDIT: FACTS FIRST stays the first job.

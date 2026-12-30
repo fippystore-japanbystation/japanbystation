@@ -15,6 +15,7 @@ bad=[]
 def add(k,p,m):
     if k not in allow.get(p['id'],[]): bad.append((k,p['id'],m))
 for p in P:
+    if p.get('hidden'): continue
     a=p.get('av') or {};w=W(p['id'].replace('-',' '));names=W(' '.join([p['n']]+(p.get('al') or [])))|w
     g=p.get('g') or ''
     if g and w and p.get('ty')!='food' and not (w&W(g.replace('-',' '))):          # A: another place's guide although an own guide exists

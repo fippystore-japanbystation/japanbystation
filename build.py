@@ -337,7 +337,8 @@ for _s,_m in GMETA.items():
 # Ling 1 Dec 17:18: events first, then things to do, then food, getting around, where to stay LAST
 def _rank(sl):
     m=GMETA.get(sl,{}); t=(sl+" "+m.get("cat","")+" "+m.get("title","")).lower()
-    if any(w in t for w in ("christmas","illumination","lights","festival","event","december","winter")): return 0
+    if "christmas" in t: return 8   # Ling 30 Dec: Christmas is over, its guides go under everything but hotels
+    if any(w in t for w in ("illumination","lights","festival","event","january","february","march","winter")): return 0
     if any(w in t for w in ("things to do","walk","day trip","temple","park","view","museum","falls","snow")): return 1
     if any(w in t for w in ("food","eat","ramen","market","depachika","breakfast","sweets","cake","chicken")): return 2
     if any(w in t for w in ("stay","hotel","room","ryokan","hostel","sleep","where to stay")): return 9
@@ -961,7 +962,8 @@ _tc=(f'<a class="city2 live" href="guides.html#tokyo"><img src="{purl("tokyo",80
 def _himg(g,w=1000):
     h=str(g.get("hero",""))
     return h if h.startswith("http") else f'https://images.pexels.com/photos/{h}/pexels-photo-{h}.jpeg?auto=compress&cs=tinysrgb&w={w}'
-SPOTLIGHT=[("tokyo-christmas-markets-2026","This December"),("osaka-christmas-markets-2026","This December"),("christmas-in-japan-what-to-eat","Christmas food"),("nabana-no-sato-illumination-2026","Winter lights")]
+# Ling 30 Dec 18:47: Christmas is over: evergreen + what can be booked + January to March first
+SPOTLIGHT=[("japan-what-to-book-before-you-go","Book before you go"),("hokkaido-winter-festivals-2027","January to March"),("japan-cherry-blossom-2027-when-and-where","Spring 2027"),("nabana-no-sato-illumination-2026","Winter lights")]
 _sp=[(GMETA[s+".html"],b) for s,b in SPOTLIGHT if (s+".html") in GMETA]
 _spot=""
 if _sp:
@@ -1076,7 +1078,7 @@ main .start3>.steps3,main .start3>.s3or,main .book3>.b3d,main .book3>p{max-width
 pages["index.html"]=(_h[0],_h[1],_b)
 # HOME v4 (Ling 7 Dec 13:09): the seasonal highlights straight under the hero (one big + 4 small), the old swipe carousel removed.
 # Edit FEATURED each season: the first one is the big card. Picks follow the Reels data (Hokkaido winter + "things to know" lead).
-FEATURED=[("sapporo-winter-things-i-wish-i-knew","Sapporo this winter"),("otaru-from-sapporo-half-day-or-overnight","Hokkaido"),("sapporo-in-december-2026","Until 25 Dec"),("sapporo-winter-day-trips-to-book","Day trips"),("osaka-christmas-markets-2026","Osaka in December")]
+FEATURED=[("sapporo-winter-things-i-wish-i-knew","Sapporo this winter"),("otaru-from-sapporo-half-day-or-overnight","Hokkaido"),("hokkaido-winter-festivals-2027","January to March"),("sapporo-winter-day-trips-to-book","Day trips"),("osaka-winter-unique-things-to-book","Osaka")]
 _fe=[(GMETA[s+".html"],lab) for s,lab in FEATURED if (s+".html") in GMETA]
 if len(_fe)>=3:
     _b=pages["index.html"][2]
@@ -1167,7 +1169,7 @@ HUBMETA={  # Ling 25 Nov: hub snippets must answer straight away, no "Every Japa
  "Okinawa":("Naha, Okinawa Guide: Where to Stay, Do You Need a Car?","Stay near Kokusai-dori and skip the car in Naha: the Yui Rail monorail reaches the airport in 13–16 min. Rent a car only for Churaumi and the north."),
  "Hiroshima":("Hiroshima Travel Guide: Miyajima, Trams, Station Exits","Hiroshima Station trams now leave from 2F, ¥240 a ride or ¥700 a day. Miyajima: JR 25–30 min plus a 10-min ferry, last boat back 22:14. Museum ¥200."),  # SEO 4 Dec run 1: hub now 8 guides; was "Hiroshima and Miyajima in One Day: Base, Tram or Train"
  "Nagoya":("Nagoya Travel Guide: Station Exits, Local Food, Nabana","At Nagoya Station, use the Sakura-dori exit for the subway, Meitetsu and Kintetsu. Plus free toast with a ¥500 coffee, Meieki or Sakae, Nabana no Sato."),  # SEO 1 Dec run 6: hub now 4 guides (exit, food, stopover, Nabana); was "Nagoya Day Trips: Nabana no Sato Illumination 2026"
- "Japan":("Japan Travel Guide: Christmas Food 2026 and Seasonal Tips","Christmas in Japan 2026: strawberry shortcake, jidori legs, Nagoya wings (25 for ¥3,300) and shanmeri. Konbini cakes are picked up 19–25 Dec."),
+ "Japan":("Japan Travel Guide: What to Book Before You Go, by Season","Skip the JR Pass for Tokyo–Kyoto–Osaka (¥50,000 vs about ¥28,800 in tickets). Set up an eSIM at home. Plus cherry blossom 2027 and seasonal guides.")   # 30 Dec: was the Christmas food title,
  "Kanazawa":("Kanazawa Travel Guide: Where to Stay, Kenrokuen, Omicho","Stay in Korinbo: Kenrokuen is 7 min on foot, the station 10 min by ¥220 bus. Tokyo is 2 h 34 min by Kagayaki. Plus hanton rice and crab oden."),
  "Shiga":("Shiga Day Trips from Kyoto and Osaka: Lake Biwa, Canal Boats","Biwako-hamaotsu puts you 3 min from the Lake Biwa shore (Osaka 54 min, ¥1,120). Omihachiman's 30-min canal boat is ¥1,500, every day 10:00–16:00."),  # 10 Dec run6: new hub
  "Nagano":("Nagano: Snow Monkeys From Tokyo in Winter","Shinkansen to Nagano (about 80 min), then the Ex24 express bus to the Jigokudani snow monkeys: ¥6,800 with park entry, ticket required from 5 Dec 2026."),  # 11 Dec: new hub
