@@ -6,3 +6,4 @@ links.html	image alt missing/short: <img src="/icons/mb-teamlab2.jpg" alt="" loa
 links.html	image alt missing/short: <img src="/icons/mb-sky.jpg" alt="" loading="lazy" width="92" height="92">
 links.html	image alt missing/short: <img src="/icons/mb-fuji2.jpg" alt="" loading="lazy" width="92" height="92">
 links.html	image alt missing/short: <img src="/icons/mb-narita.jpg" alt="" loading="lazy" width="92" height="92">
+tokyo-snow-day-trips-to-book.html	description 163 chars (aim 120-160; add "seo_desc")
