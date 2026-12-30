@@ -9,7 +9,7 @@
  "stack": false,
  "readable_v": 1,
  "speed": 1.1,
- "sharp_fit": true,
+ "sharp_fit": false,
  "opening": "split",
  "viral": false,
  "slug": "sapporo-in-january-lights-and-penguins",
@@ -23,8 +23,8 @@
  "ending_kind": "guide-concrete",
  "source": "PLAYBOOK 'NO MORE RULE REELS; GUIDES PEOPLE WANT' (Ling 29 Dec 22:53) NEXT 2: 'Sapporo in January: 3 things that are different from December' (made with 2 points for the 30-40 s rule). Facts from our live guides read 30 Dec 2026: sapporo-winter-day-trips-to-book (White Illumination: Ekimae-dori lit until 11 Feb 2027, Minami 1-jo-dori until 14 Mar 2027, Odori part + Munich Christmas Market ended 25 Dec; penguin walk started 20 Dec, daily 11:00 + 14:30 until about mid-March, zoo closed 30 Dec-1 Jan) and sapporo-winter-things-i-wish-i-knew (zoo open 10:30-15:30 in winter; Lilac ~85 min + 40-min bus).",
  "opening_type": "b-place",
- "hook_type": "changed since December: 2 concrete changes with dates",
- "opening_clip": "pexels:31150440 snowy Sapporo cityscape at night, cars moving (moving at 0.0 s; not an opener before)",
+ "hook_type": "plain promise title; voice says the two changes as one full sentence",
+ "opening_clip": "pexels:31150440 snowy Sapporo street with white-lit trees, cars moving (this Reel's own opener since 30 Dec 01:10, never posted; graded brighter for Q26)",
  "emph": [
   "25",
   "11",
@@ -42,7 +42,7 @@
    "Sapporo in January?",
    "2 things that changed"
   ],
-  "short": "Sapporo in January|What changed"
+  "short": "Sapporo in January|2 things changed"
  },
  "cover": {
   "title": "Sapporo in January?|[2 things that changed]",
@@ -53,31 +53,31 @@
  },
  "promise": "Reel: Odori lights + Christmas market ended 25 Dec; station street (Ekimae-dori) lit to 11 Feb, Minami 1-jo to 14 Mar, free; penguin walk daily 11:00 + 14:30 to ~mid-March, zoo shuts 15:30, ~2 h from Sapporo (85-min Lilac + 40-min bus). Guide adds: hidden ice + ¥1,000 grips, dark by 4 pm, small restaurants outside the city, airport train ¥1,230, layers indoors.",
  "clip_sources": {
-  "sj_31150440": "pexels video 31150440",
-  "sj_31150442": "pexels video 31150442",
   "sj_31150441": "pexels video 31150441",
   "sj_31150437": "pexels video 31150437",
-  "sj_wi": "Wikimedia Commons 'Sapporo White Illumination 2016 (184517201).jpeg', Sorah Fukumori, CC BY 3.0",
+  "sj_31150436": "pexels video 31150436",
+  "sj_37564964": "pexels video 37564964",
+  "sj_31150385": "pexels video 31150385",
+  "sj_31150391": "pexels video 31150391",
   "sj_pwalk": "Wikimedia Commons 'Walking Ohsama-Penguin at Asahiyama Zoo.JPG', 青子守歌, CC BY-SA 3.0",
   "sj_pback": "Wikimedia Commons 'Walking Penguins in Asahiyama Zoo (back).JPG', 青子守歌, CC BY-SA 3.0",
-  "sj_pkeyaki": "Wikimedia Commons 'Asahiyama zoo Penguin.jpg', 欅 (Keyaki), CC BY-SA 3.0",
-  "sj_lilac": "Wikimedia Commons 'Limited express Lilac and Kamui (Asahikawa Station).jpg', Mister0124, CC BY-SA 4.0",
-  "sj_wi2": "Wikimedia Commons 'Sapporo White Illumination 2016 (184517203).jpeg', Sorah Fukumori, CC BY 3.0",
-  "sj_tvt": "Wikimedia Commons 'Winter Night- Sapporo TV Tower.JPG', Chiranthi W., CC BY-SA 4.0"
+  "sj_31150390": "pexels video 31150390",
+  "sj_31150440b": "pexels video 31150440 (brightened)",
+  "sj_31150442": "pexels video 31150442"
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "sj_31150440.mp4",
+     "sj_31150440b.mp4",
      0.0
     ]
    ],
    "clauses": [
     [
-     "Sapporo after Christmas: the lights moved, penguins walk.",
-     "Sapporo after Christmas: lights moved, penguins walk."
+     "In January, Sapporo's lights move and penguins walk.",
+     "In January, Sapporo's lights move and penguins walk."
     ]
    ]
   },
@@ -85,105 +85,93 @@
    "id": "k1",
    "clips": [
     [
-     "sj_wi.jpg",
-     0.0
-    ],
-    [
      "sj_31150442.mp4",
      0.0
     ],
     [
      "sj_31150441.mp4",
+     2.0
+    ],
+    [
+     "sj_31150437.mp4",
      0.0
     ],
     [
-     "sj_wi2.jpg",
+     "sj_31150436.mp4",
      0.0
     ]
    ],
    "clauses": [
     [
-     "One: Odori's lights are gone.",
-     "1: Odori's lights are gone"
+     "First, the lights in Odori Park are gone.",
+     "First, the lights in Odori Park are gone."
     ],
     [
-     "The park lights and the Christmas market ended on December twenty-fifth.",
-     "Odori + Christmas market: ended 25 Dec"
+     "They ended with the Christmas market on December twenty-fifth.",
+     "They ended with the Christmas market on 25 December."
     ],
     [
-     "But the trees between the station and Odori stay lit until February eleventh.",
-     "Station street: lit to 11 Feb"
+     "But the trees from the station to Odori stay lit until February eleventh.",
+     "But the trees from the station to Odori stay lit until 11 February."
     ],
     [
-     "It's free, and Minami Ichi-jo street stays lit until March fourteenth.",
-     "Free · Minami 1-jo to 14 Mar"
+     "Minami Ichi-jo street stays lit until March fourteenth, and both are free.",
+     "Minami 1-jo street stays lit until 14 March, and both are free."
     ]
-   ],
-   "card": {
-    "color": "coral",
-    "kicker": "1",
-    "title": "Odori's lights are gone",
-    "small": "Station street lit to 11 Feb"
-   }
+   ]
   },
   {
    "id": "k2",
    "clips": [
     [
      "sj_pwalk.jpg",
-     0.0
+     0
     ],
     [
      "sj_pback.jpg",
-     0.0
+     0
     ],
     [
-     "sj_pkeyaki.jpg",
-     0.0
+     "sj_37564964.mp4",
+     1.0
     ],
     [
-     "sj_lilac.jpg",
+     "sj_31150385.mp4",
      0.0
     ]
    ],
    "clauses": [
     [
-     "Two: the penguins are walking.",
-     "2: the penguins are walking"
+     "Second, the penguins are walking at Asahiyama Zoo.",
+     "Second, the penguins are walking at Asahiyama Zoo."
     ],
     [
-     "At Asahiyama Zoo, king penguins walk through the snow, right past you.",
-     "King penguins walk past you"
+     "King penguins walk through the snow, right past you, at eleven and at two thirty.",
+     "King penguins walk through the snow, right past you, at 11:00 and at 14:30."
     ],
     [
-     "Every day at eleven and two thirty, until about mid-March.",
-     "11:00 + 14:30 · to mid-March"
+     "The walk runs every day until about mid-March.",
+     "The walk runs every day until about mid-March."
     ],
     [
-     "The zoo shuts at three thirty, and it's about two hours away, so leave early.",
-     "Zoo shuts 15:30 · ~2 h away"
+     "The zoo is two hours away and shuts at three thirty, so leave early.",
+     "The zoo is 2 hours away and shuts at 15:30, so leave early."
     ],
     [
      "Send this to whoever you're going with.",
      "Send this to whoever you're going with."
     ]
-   ],
-   "card": {
-    "color": "sky",
-    "kicker": "2",
-    "title": "The penguins are walking",
-    "small": "11:00 + 14:30 daily"
-   }
+   ]
   },
   {
    "id": "cta",
    "clips": [
     [
-     "sj_31150437.mp4",
+     "sj_31150391.mp4",
      0.0
     ],
     [
-     "sj_tvt.jpg",
+     "sj_31150390.mp4",
      0.0
     ]
    ],
@@ -195,5 +183,7 @@
    ]
   }
  ],
- "caption": "Sapporo in January? 2 things that changed ❄️🐧\nHokkaido this winter\n\n1️⃣ Odori's lights are gone\nThe White Illumination in Odori Park and the Christmas market ended on 25 December. The trees on Ekimae-dori, the street between Sapporo Station and Odori, stay lit until 11 February, and Minami 1-jo-dori until 14 March. Free, no booking.\n\n2️⃣ The penguins are walking\nAt Asahiyama Zoo the king penguins walk through the snow every day at 11:00 and 14:30 until about mid-March (11:00 only in March; cancelled in bad weather). The zoo is open 10:30–15:30 in winter and closed 30 Dec–1 Jan. It's about 85 minutes on the Lilac express plus a 40-minute bus, so leave Sapporo early.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our 7 Sapporo winter tips.\n\n🎥 Video clips: Pexels. 📷 Photos: Sorah Fukumori (CC BY 3.0), 青子守歌 and 欅 (Keyaki) (CC BY-SA 3.0), Mister0124 and Chiranthi W. (CC BY-SA 4.0), via Wikimedia Commons.\n\n#Sapporo #Hokkaido #HokkaidoWinter #JapanTravel #Japan"
+ "caption": "Sapporo in January? 2 things that changed ❄️🐧\nHokkaido this winter\n\n1️⃣ Odori's lights are gone\nThe White Illumination in Odori Park and the Christmas market ended on 25 December. The trees on Ekimae-dori, the street between Sapporo Station and Odori, stay lit until 11 February, and Minami 1-jo-dori until 14 March. Free, no booking.\n\n2️⃣ The penguins are walking\nAt Asahiyama Zoo the king penguins walk through the snow every day at 11:00 and 14:30 until about mid-March (11:00 only in March; cancelled in bad weather). The zoo is open 10:30–15:30 in winter and closed 30 Dec–1 Jan. It's about 85 minutes on the Lilac express plus a 40-minute bus, so leave Sapporo early.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our 7 Sapporo winter tips.\n\n🎥 Video clips: Pexels. 📷 Photos: 青子守歌 (CC BY-SA 3.0), via Wikimedia Commons.\n\n#Sapporo #Hokkaido #HokkaidoWinter #JapanTravel #Japan",
+ "recut_note": "30 Dec ~10:30 MYT recut (PLAYBOOK REEL WRITING FIX): full-sentence opening, 'First/Second' points, screen = spoken words, 2 photos only (penguins), bright graded opener.",
+ "grader_note": "Recut 30 Dec: removed from grader _Q23OLD so Q23-Q26 apply."
 }

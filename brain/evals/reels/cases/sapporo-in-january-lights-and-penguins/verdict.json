@@ -16,5 +16,22 @@
    "pass": true,
    "why": "street and zoo shots are wide; no faces close"
   }
+ },
+ "recut_30dec": {
+  "why": "Recut 30 Dec ~11:40 MYT (REEL WRITING FIX + bright opener): lit Sapporo street trees, Asahiyama penguin photos, JR Hokkaido train",
+  "judge": {
+   "J1 visuals match each sentence": {
+    "pass": true,
+    "why": "Sapporo night clips under the lights lines; 2 Asahiyama penguin photos under the penguin lines; JR Hokkaido train under 'two hours away'"
+   },
+   "J4 first spoken line is a full sentence; points start with First/Second; screen = spoken words": {
+    "pass": true,
+    "why": "checked on the stills sheet + grader Q23-Q26"
+   },
+   "J5 at most 2 photos, bright opening": {
+    "pass": true,
+    "why": "2 photos; Q26 passed"
+   }
+  }
  }
 }

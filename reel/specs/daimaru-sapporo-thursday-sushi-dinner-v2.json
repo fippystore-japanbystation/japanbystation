@@ -9,7 +9,7 @@
  "stack": false,
  "readable_v": 1,
  "speed": 1.1,
- "sharp_fit": true,
+ "sharp_fit": false,
  "opening": "split",
  "slug": "daimaru-sapporo-thursday-sushi-dinner-v2",
  "format": "recut",
@@ -24,8 +24,8 @@
  "series": "Hokkaido food",
  "source": "VIRAL TRY (c): re-cut of the top-share Daimaru Thursday sushi Reel with a new hook (two sale days, not 'sushi on Thursday'), a different first clip and a Friday point instead of the only-here gift. Facts re-checked on daimaru.co.jp 29 Dec 2026.",
  "opening_type": "b-food",
- "hook_type": "day-and-place food: one food hall, two cheap days",
- "opening_clip": "pexels:30683352 bluefin tuna loin being sliced, close (vertical, moving) - the tuna at 0.0 s (original opened on a bento shot)",
+ "hook_type": "plain promise title; voice names the two days as a full sentence",
+ "opening_clip": "pexels:36232990 sushi-counter chef cutting a tuna loin (bright, moving) -> 36017334 fish packs on a Japanese shelf (36017334 was the 27 Dec opener, so it moved second)",
  "emph": [
   "1",
   "2",
@@ -44,47 +44,51 @@
  "hook": {
   "tag": "HOKKAIDO FOOD",
   "lines": [
-   "Daimaru Sapporo:",
-   "come on Thursday or Friday"
+   "Daimaru Sapporo food hall?",
+   "2 sale days to know"
   ],
-  "short": "Daimaru Sapporo|2 cheap days"
+  "short": "Daimaru Sapporo|2 sale days"
  },
  "cover": {
-  "title": "Daimaru Sapporo:|come on [Thursday or Friday]",
+  "title": "Daimaru Sapporo food hall?|[2 sale days to know]",
   "category": "HOKKAIDO FOOD",
   "color": "coral",
-  "clip": "d2_otoro.jpg",
-  "t": 0
+  "clip": "d2_36232990.mp4",
+  "t": 1.0
  },
  "promise": "daimaru.co.jp/sapporo read 29 Dec 2026: news 14893 (Thursday fresh sale + Friday deli sale cancelled only on 24 and 31 Dec, Friday 25 Dec, meat day 29 Dec), news 15033 (closed 1-2 Jan; 3 Jan 9:30-20:00; normal from 4 Jan; 31 Dec B1 9:00-18:00). Guide daimaru-sapporo-food-hall (store pages checked 3 Dec, events 16 Dec): Thursday = Uo no Hokushin 2 packs for 1,000 yen from about 30-40 kinds or 1,000-yen Thursday sushi; tuna-cutting show from 13:00, then lean, medium-fatty and fatty tuna same price; Friday deli sale = dishes and breads sold only on Fridays + 10-20% off popular dishes; Naruto zangi 180 yen each; B1 10:00-20:00, about 3 min from JR West gate.",
  "clip_sources": {
+  "d2_packs": "pexels video 36017334 (brightened)",
   "d2_tuna": "pexels video 30683352",
-  "d2_packs": "pexels video 36017334",
-  "d2_onigiri": "pexels video 7250805",
-  "d2_roll": "pexels video 8547656",
-  "d2_lights": "pexels video 31150442",
-  "d2_snow": "pexels video 31150440",
-  "d2_ext": "Wikimedia Commons '001 Daimaru Sapporo.jpg', Braveheart, CC BY-SA 4.0",
-  "d2_ext2": "Wikimedia Commons 'Daimaru JR Sapporo Sta01n4272.jpg', 663highland, CC BY 2.5",
-  "d2_otoro": "Wikimedia Commons 'Maguro Otoro (fatty tuna) Nigiri.jpg', Zheng Zhou, CC BY-SA 4.0",
-  "d2_kiosk": "Wikimedia Commons 'Daimaru Sapporo Supermarket kiosk 2014.jpg', Wpcpey, CC BY-SA 4.0",
+  "d2_36232990": "pexels video 36232990",
+  "d2_6645788": "pexels video 6645788",
+  "d2_8547656": "pexels video 8547656",
+  "d2_36232992": "pexels video 36232992",
+  "d2_6645787": "pexels video 6645787",
+  "d2_7250805": "pexels video 7250805",
+  "sj_31150441": "pexels video 31150441",
+  "sj_31150437": "pexels video 31150437",
   "d2_zangi": "Wikimedia Commons 'Zangi of Katsuten.jpg', ノボホショコロトソ, CC BY-SA 4.0",
-  "d2_show": "Wikimedia Commons '202408031137 DSCN1854.jpg', ウィ貴公子, CC BY-SA 4.0 (a tuna-cutting show in Japan, not at Daimaru; unlabelled)",
-  "d2_snow2": "pexels video 31150437"
+  "d2_ext": "Wikimedia Commons '001 Daimaru Sapporo.jpg', Braveheart, CC BY-SA 4.0",
+  "d2_5789857": "pexels video 5789857"
  },
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "d2_tuna.mp4",
+     "d2_36232990.mp4",
+     0.0
+    ],
+    [
+     "d2_packs.mp4",
      0.0
     ]
    ],
    "clauses": [
     [
-     "Sapporo's Daimaru food hall has two sale days.",
-     "Sapporo's Daimaru food hall has two sale days."
+     "Daimaru's Sapporo basement has Thursday and Friday sales.",
+     "Daimaru's Sapporo basement has Thursday and Friday sales."
     ]
    ]
   },
@@ -92,122 +96,102 @@
    "id": "k1",
    "clips": [
     [
-     "d2_ext.jpg",
+     "d2_tuna.mp4",
      0.0
     ],
     [
-     "d2_show.jpg",
+     "d2_5789857.mp4",
      0.0
     ],
     [
-     "d2_otoro.jpg",
+     "d2_6645788.mp4",
      0.0
     ],
     [
-     "d2_packs.mp4",
-     0.0
-    ],
-    [
-     "d2_roll.mp4",
+     "d2_8547656.mp4",
      0.0
     ]
    ],
    "clauses": [
     [
-     "One: Thursday is fish day.",
-     "1: Thursday is fish day"
+     "First, Thursday is fish day.",
+     "First, Thursday is fish day."
     ],
     [
-     "At one p.m., a whole tuna is cut up at the fish counter.",
-     "13:00: a whole tuna is cut up."
+     "At one in the afternoon, a whole tuna is cut up at the fish counter.",
+     "At 1 pm, a whole tuna is cut up at the fish counter."
     ],
     [
-     "After that, lean and fatty tuna cost the same, so take the fatty.",
-     "Then lean = fatty price: take the fatty."
+     "After the show, lean and fatty tuna sell at the same price, so pick the fatty.",
+     "After the show, lean and fatty tuna sell at the same price, so pick the fatty."
     ],
     [
-     "Or pick any two fish packs for a thousand yen, from about thirty kinds.",
-     "2 fish packs ¥1,000, ~30 kinds."
-    ],
-    [
-     "Not this week: no sale on the thirty-first, and the store shuts January first and second.",
-     "No sale 31 Dec · closed 1–2 Jan."
+     "Or choose any two fish packs for a thousand yen, from about thirty kinds.",
+     "Or choose any 2 fish packs for ¥1,000, from about 30 kinds."
     ]
-   ],
-   "card": {
-    "color": "coral",
-    "kicker": "1",
-    "title": "Thursday · fish",
-    "small": "tuna show 13:00 · 2 packs ¥1,000"
-   }
+   ]
   },
   {
    "id": "k2",
    "clips": [
     [
-     "d2_kiosk.jpg",
+     "d2_36232992.mp4",
      0.0
     ],
     [
-     "d2_onigiri.mp4",
+     "d2_6645787.mp4",
      0.0
     ],
     [
      "d2_zangi.jpg",
+     0
+    ],
+    [
+     "d2_7250805.mp4",
      0.0
     ],
     [
-     "d2_ext2.jpg",
-     0.0
-    ],
-    [
-     "d2_snow2.mp4",
-     0.0
+     "d2_ext.jpg",
+     0
     ]
    ],
    "clauses": [
     [
-     "Two: Friday is deli day.",
-     "2: Friday is deli day"
+     "Second, Friday is deli day.",
+     "Second, Friday is deli day."
     ],
     [
-     "Some dishes and breads are sold only on Fridays.",
-     "Some dishes: Fridays only."
+     "Some dishes and breads are only sold on Fridays.",
+     "Some dishes and breads are only sold on Fridays."
     ],
     [
      "Popular dishes are ten to twenty percent off.",
-     "Popular dishes 10–20% off."
+     "Popular dishes are 10 to 20 percent off."
     ],
     [
-     "Add zangi, Hokkaido's fried chicken, at a hundred and eighty yen a piece.",
-     "Zangi: ¥180 a piece."
+     "Add zangi, Hokkaido's fried chicken, at one hundred eighty yen a piece.",
+     "Add zangi, Hokkaido's fried chicken, at ¥180 a piece."
     ],
     [
-     "It's three minutes from the station's west gate.",
-     "3 min from the JR West gate."
+     "The food hall is three minutes from the station's west gate.",
+     "The food hall is 3 minutes from the station's West gate."
     ],
     [
      "Send this to whoever you're going with.",
      "Send this to whoever you're going with."
     ]
-   ],
-   "card": {
-    "color": "sky",
-    "kicker": "2",
-    "title": "Friday · deli",
-    "small": "10–20% off · zangi ¥180"
-   }
+   ]
   },
   {
    "id": "cta",
    "clips": [
     [
-     "d2_snow.mp4",
-     0.0
+     "sj_31150441.mp4",
+     3.0
     ],
     [
-     "d2_lights.mp4",
-     0.0
+     "sj_31150437.mp4",
+     1.0
     ]
    ],
    "clauses": [
@@ -222,5 +206,7 @@
    ]
   }
  ],
- "caption": "Daimaru Sapporo: come on Thursday or Friday 🐟🍗\nHokkaido food\n\n1️⃣ Thursday is fish day\nAt 13:00 a whole tuna is cut up at the fish counter in the basement food hall. After the show, lean, medium-fatty and fatty tuna sell at the same price, so pick the fatty cuts. Or choose any 2 fish packs for ¥1,000 from about 30 kinds, or a ¥1,000 Thursday sushi.\n\n2️⃣ Friday is deli day\nSome dishes and breads are sold only on Fridays, and popular dishes are 10–20% off. Add zangi, Hokkaido's fried chicken, at ¥180 a piece.\n\nGood to know: no Thursday sale on 31 December, and the store is closed on 1 and 2 January (open again from 3 January, normal hours from 4 January). The food hall is about 3 minutes from the JR West gate of Sapporo Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Daimaru food hall guide.\n\n🎥 Video clips: Pexels. 📷 Photos: Braveheart, Zheng Zhou, Wpcpey, ノボホショコロトソ, ウィ貴公子 (CC BY-SA 4.0) and 663highland (CC BY 2.5), via Wikimedia Commons.\n\n#Sapporo #Hokkaido #SapporoFood #JapanTravel #Japan"
+ "caption": "Daimaru Sapporo food hall? 2 sale days to know 🐟🍗\nHokkaido food\n\n1️⃣ Thursday is fish day\nAt 13:00 a whole tuna is cut up at the fish counter in the basement food hall. After the show, lean, medium-fatty and fatty tuna sell at the same price, so pick the fatty cuts. Or choose any 2 fish packs for ¥1,000 from about 30 kinds, or a ¥1,000 Thursday sushi.\n\n2️⃣ Friday is deli day\nSome dishes and breads are sold only on Fridays, and popular dishes are 10–20% off. Add zangi, Hokkaido's fried chicken, at ¥180 a piece.\n\nGood to know: no Thursday sale on 31 December, and the store is closed on 1 and 2 January (open again from 3 January, normal hours from 4 January). The food hall is about 3 minutes from the JR West gate of Sapporo Station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Daimaru food hall guide.\n\n🎥 Video clips: Pexels. 📷 Photos: Braveheart and ノボホショコロトソ (CC BY-SA 4.0), via Wikimedia Commons.\n\n#Sapporo #Hokkaido #SapporoFood #JapanTravel #Japan",
+ "recut_note": "30 Dec ~10:50 MYT recut (PLAYBOOK REEL WRITING FIX + BRIGHT OPENINGS): full-sentence opening, First/Second points, screen = spoken words, 2 photos only, bright opener; New Year closures kept in the caption only.",
+ "grader_note": "Recut 30 Dec: removed from grader _Q23OLD so Q23-Q26 apply. Food clips are Japanese-style food footage, not labelled as Daimaru; only the exterior photo is Daimaru."
 }

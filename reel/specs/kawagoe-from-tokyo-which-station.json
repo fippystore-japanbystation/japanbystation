@@ -9,7 +9,7 @@
  "stack": false,
  "readable_v": 1,
  "speed": 1.1,
- "sharp_fit": true,
+ "sharp_fit": false,
  "slug": "kawagoe-from-tokyo-which-station",
  "format": "transport",
  "test": "direct",
@@ -23,17 +23,16 @@
  "opening": "split",
  "source": "self-review 29 Dec 13:15 MAKE NEXT (4): Kawagoe half day from Tokyo, which station and what it costs (Kamakura-pass style; carried). No Kawagoe Reel before.",
  "opening_type": "a-scene",
- "hook_type": "direct a-or-b: the old warehouse street with its bell tower at 0 s, then a Seibu train; two routes with time + fare",
- "opening_clip": "Commons 'Japan Kawagoe.jpg' (Balabd, CC BY 4.0, 17 Jan 2025: Toki no Kane bell tower over the warehouse street, push-in) -> pexels 38702452 Seibu commuter train passing old houses (moving) at ~1.3 s",
+ "hook_type": "plain promise title; voice gives the old street + under an hour as a full sentence",
+ "opening_clip": "Commons 'Japan Kawagoe.jpg' (Balabd, bell tower over the warehouse street, push-in, bright) -> pexels 36848779 Tokyo-area train at a level crossing (moving)",
  "emph": [
   "44",
   "1,200",
   "4",
-  "220",
-  "25",
+  "10",
+  "32",
   "481",
-  "7",
-  "230"
+  "20"
  ],
  "pronounce": [
   "Kawagoe",
@@ -44,34 +43,34 @@
  "hook": {
   "tag": "TOKYO DAY TRIPS",
   "lines": [
-   "Kawagoe from Tokyo:",
-   "which station gets you closest?"
+   "Kawagoe from Tokyo?",
+   "2 ways in, by where you stay"
   ],
-  "short": "Kawagoe from Tokyo|which station?"
+  "short": "Kawagoe from Tokyo|2 ways in"
  },
  "cover": {
-  "title": "Kawagoe from Tokyo:|[which station gets you closest?]",
+  "title": "Kawagoe from Tokyo?|[2 ways in, by where you stay]",
   "category": "TOKYO DAY TRIPS",
   "color": "coral",
   "clip": "kw_balabd.jpg",
   "t": 0
  },
  "promise": "All from our guide kawagoe-with-parents-which-station (facts checked 8 Dec 2026: Yahoo! Transit weekday search, Seibu, Tobu leaflet): Red Arrow KOEDO Seibu-Shinjuku/Takadanobaba to Hon-Kawagoe about 44 min, ¥1,200 one way (¥600 fare + ¥600 limited express; ¥200 more if bought on board), every seat reserved; Hon-Kawagoe East exit stand 5, any bus to Ichibangai 4 min ¥220, or about 10 min on foot. Tobu Tojo Line Ikebukuro to Kawagoe 25-32 min ¥481 (limited express no extra); Kawagoe Station 20-25 min on foot from the street; East exit stand 1 (Kawagoe 01) or 4 (Kawagoe 03) buses to Ichibangai 7 min ¥230; buses for the 'Hikawa Shrine' stop don't pass Ichibangai. Guide gives more than the Reel: route C (ride to Fuda-no-tsuji, walk south), Kashiya Yokocho, toilets, Seibu Kawagoe Pass, Koedo One Day bus pass, weekend traffic.",
- "grader_note": "Photos are real Kawagoe / Seibu Red Arrow KOEDO / station photos from Wikimedia Commons; the one moving clip (Pexels 38702452) is a Seibu commuter train, shown under the Shinjuku/Seibu hook, unlabelled.",
+ "grader_note": "Recut 30 Dec: removed from grader _Q23OLD so Q23-Q26 apply. Train/bus clips are generic Japanese commuter trains and buses, never labelled as a line; only the two photos are Kawagoe.",
  "clip_sources": {
-  "kw_38702452": "pexels video 38702452",
   "kw_balabd": "Wikimedia Commons Japan Kawagoe.jpg (Balabd, CC BY 4.0)",
-  "kw_koedo": "Wikimedia Commons Koedo-Series10000 RED ARROW.jpg (MaedaAkihiko, CC BY-SA 4.0)",
-  "kw_koedo7": "Wikimedia Commons Seibu-Series10000-10108F Koedo-7.jpg (MaedaAkihiko, CC BY-SA 4.0)",
-  "kw_honeast": "Wikimedia Commons Hon-Kawagoe-STA East.jpg (MaedaAkihiko, CC BY-SA 4.0)",
-  "kw_busstop": "Wikimedia Commons Kawagoe-STA East Bus-stop.jpg (MaedaAkihiko, CC BY-SA 4.0)",
-  "kw_aim01": "Wikimedia Commons Kawagoe Ichibangai -01.jpg (Aimaimyi, CC BY-SA 3.0)",
   "kw_aim04": "Wikimedia Commons Kawagoe Ichibangai -04.jpg (Aimaimyi, CC BY-SA 3.0)",
-  "kw_aim10": "Wikimedia Commons Kawagoe Ichibangai -10.jpg (Aimaimyi, CC BY-SA 3.0)",
-  "kw_kashiya": "Wikimedia Commons Kawagoe Kashiya Yokocho 2013-09.JPG (At by At, CC BY-SA 3.0)",
-  "kw_zair1": "Wikimedia Commons Kawagoe Toki no Kane 1.jpg (Zairon, CC BY-SA 4.0)",
-  "kw_zair6": "Wikimedia Commons Kawagoe Toki no Kane 6.jpg (Zairon, CC BY-SA 4.0)",
-  "kw_aim06": "Wikimedia Commons Kawagoe Ichibangai -06.jpg (Aimaimyi, CC BY-SA 3.0)"
+  "kw_36848779": "pexels video 36848779",
+  "kw_38702452": "pexels video 38702452",
+  "kw_40791316": "pexels video 40791316",
+  "kw_13309944": "pexels video 13309944",
+  "kw_31065547": "pexels video 31065547",
+  "kw_32111756": "pexels video 32111756",
+  "kw_41024187": "pexels video 41024187",
+  "kw_41024190": "pexels video 41024190",
+  "kw_34159531": "pexels video 34159531",
+  "kw_29252508": "pexels video 29252508",
+  "kw_35111168": "pexels video 35111168"
  },
  "scenes": [
   {
@@ -82,14 +81,14 @@
      0
     ],
     [
-     "kw_38702452.mp4",
+     "kw_36848779.mp4",
      0.0
     ]
    ],
    "clauses": [
     [
-     "Kawagoe's old town: under an hour from Tokyo.",
-     "Kawagoe's old town: under an hour from Tokyo."
+     "Kawagoe's old street is under an hour from Tokyo.",
+     "Kawagoe's old street is under an hour from Tokyo."
     ]
    ]
   },
@@ -97,34 +96,34 @@
    "id": "k1",
    "clips": [
     [
-     "kw_koedo7.jpg",
-     0
+     "kw_38702452.mp4",
+     0.0
     ],
     [
-     "kw_koedo.jpg",
-     0
+     "kw_40791316.mp4",
+     0.0
     ],
     [
-     "kw_honeast.jpg",
-     0
+     "kw_31065547.mp4",
+     0.0
     ],
     [
-     "kw_aim04.jpg",
-     0
+     "kw_29252508.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
-     "One: staying near Shinjuku? Take Seibu's Red Arrow to Hon-Kawagoe.",
-     "1: near Shinjuku? Red Arrow to Hon-Kawagoe"
+     "First, from Shinjuku, take Seibu's Red Arrow to Hon-Kawagoe.",
+     "First, from Shinjuku, take Seibu's Red Arrow to Hon-Kawagoe."
     ],
     [
-     "About forty-four minutes, twelve hundred yen, and every seat is reserved.",
-     "~44 min · ¥1,200 · every seat reserved"
+     "It takes about forty-four minutes, costs twelve hundred yen, and every seat is reserved.",
+     "It takes about 44 minutes, costs ¥1,200, and every seat is reserved."
     ],
     [
-     "Then a four-minute bus for two hundred and twenty yen, or ten minutes on foot.",
-     "Then bus 4 min ¥220, or 10 min on foot."
+     "From there, a bus takes four minutes to the old street, or you can walk it in ten.",
+     "From there, a bus takes 4 minutes to the old street, or you can walk it in 10."
     ]
    ]
   },
@@ -132,38 +131,46 @@
    "id": "k2",
    "clips": [
     [
-     "kw_busstop.jpg",
-     0
+     "kw_13309944.mp4",
+     0.0
     ],
     [
-     "kw_aim01.jpg",
-     0
+     "kw_35111168.mp4",
+     0.0
     ],
     [
-     "kw_zair6.jpg",
-     0
+     "kw_41024187.mp4",
+     0.0
     ],
     [
-     "kw_aim10.jpg",
-     0
+     "kw_32111756.mp4",
+     0.0
     ],
     [
-     "kw_aim06.jpg",
-     0
+     "kw_41024190.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
-     "Two: near Ikebukuro? The Tobu train to Kawagoe Station.",
-     "2: near Ikebukuro? Tobu train to Kawagoe Station"
+     "Second, from Ikebukuro, the Tobu train is cheaper.",
+     "Second, from Ikebukuro, the Tobu train is cheaper."
     ],
     [
-     "Up to thirty-two minutes, four hundred and eighty-one yen. But the old street is a twenty-minute walk.",
-     "≤32 min · ¥481. But a 20-min walk to the old street."
+     "It's about half an hour to Kawagoe Station.",
+     "It's about half an hour to Kawagoe Station."
     ],
     [
-     "So take the bus from stand one or four: seven minutes, two hundred and thirty yen. Not the Hikawa Shrine bus.",
-     "Bus from stand 1 or 4: 7 min, ¥230. Not the Hikawa Shrine bus."
+     "The fare is just four eighty-one yen, with no extra charge.",
+     "The fare is just ¥481, with no extra charge."
+    ],
+    [
+     "But the old street is a twenty-minute walk from there.",
+     "But the old street is a 20-minute walk from there."
+    ],
+    [
+     "So take the bus from stand one or four, not the Hikawa Shrine bus.",
+     "So take the bus from stand 1 or 4, not the Hikawa Shrine bus."
     ],
     [
      "Send this to whoever you're going with.",
@@ -175,12 +182,12 @@
    "id": "cta",
    "clips": [
     [
-     "kw_kashiya.jpg",
+     "kw_aim04.jpg",
      0
     ],
     [
-     "kw_zair1.jpg",
-     0
+     "kw_34159531.mp4",
+     0.0
     ]
    ],
    "clauses": [
@@ -195,5 +202,6 @@
    ]
   }
  ],
- "caption": "Kawagoe from Tokyo: which station gets you closest? 🏮🚃\nTokyo day trips\n\n1️⃣ Staying near Shinjuku? Seibu's Red Arrow to Hon-Kawagoe\nAbout 44 minutes from Seibu-Shinjuku, ¥1,200 one way, every seat reserved (¥200 more if you buy the express ticket on board). From the East exit, any bus to Ichibangai takes 4 minutes (¥220), or it's about 10 minutes on foot.\n\n2️⃣ Staying near Ikebukuro? The Tobu train to Kawagoe Station\n25–32 minutes, ¥481, no extra for the limited express. But the old warehouse street is a 20–25 minute walk, so take the bus from East exit stand 1 or 4: 7 minutes to Ichibangai, ¥230. Buses for the \"Hikawa Shrine\" stop don't pass the old street.\n\nTip: ride to Fuda-no-tsuji, the north end (the old sweet-shop alley is a minute away), and walk the street south, back towards the station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kawagoe guide.\n\n🎥 Video: Pexels. 📷 Photos: Wikimedia Commons (Balabd, MaedaAkihiko, Aimaimyi, Zairon, At by At), CC BY / CC BY-SA.\n\n#Kawagoe #TokyoDayTrip #JapanTravel #Saitama #TokyoTravel"
+ "caption": "Kawagoe from Tokyo? 2 ways in, by where you stay 🏮🚃\nTokyo day trips\n\n1️⃣ Staying near Shinjuku? Seibu's Red Arrow to Hon-Kawagoe\nAbout 44 minutes from Seibu-Shinjuku, ¥1,200 one way, every seat reserved (¥200 more if you buy the express ticket on board). From the East exit, any bus to Ichibangai takes 4 minutes (¥220), or it's about 10 minutes on foot.\n\n2️⃣ Staying near Ikebukuro? The Tobu train to Kawagoe Station\n25–32 minutes, ¥481, no extra for the limited express. But the old warehouse street is a 20–25 minute walk, so take the bus from East exit stand 1 or 4: 7 minutes to Ichibangai, ¥230. Buses for the \"Hikawa Shrine\" stop don't pass the old street.\n\nTip: ride to Fuda-no-tsuji, the north end (the old sweet-shop alley is a minute away), and walk the street south, back towards the station.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kawagoe guide.\n\n🎥 Video: Pexels. 📷 Photos: Wikimedia Commons (Balabd, CC BY 4.0; Aimaimyi, CC BY-SA 3.0).\n\n#Kawagoe #TokyoDayTrip #JapanTravel #Saitama #TokyoTravel",
+ "recut_note": "30 Dec ~11:10 MYT recut (PLAYBOOK REEL WRITING FIX): title 'Kawagoe from Tokyo? 2 ways in', full-sentence opening (no colon), First/Second points, screen = spoken words, 2 photos only (rest moving train/bus clips, unlabelled)."
 }

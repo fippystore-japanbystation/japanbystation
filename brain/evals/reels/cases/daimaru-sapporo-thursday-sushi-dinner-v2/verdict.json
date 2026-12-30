@@ -16,5 +16,22 @@
    "pass": true,
    "why": "tuna clip shows only hands and gloves; food-hall photo has shoppers at mid distance; the show photo has staff on stage"
   }
+ },
+ "recut_30dec": {
+  "why": "Recut 30 Dec ~11:40 MYT (REEL WRITING FIX + bright opener): fish packs opener, tuna cutting, deli/bread clips, zangi + Daimaru photos",
+  "judge": {
+   "J1 visuals match each sentence": {
+    "pass": true,
+    "why": "Japanese supermarket fish packs, tuna being cut, buns, zangi photo; food clips not labelled as Daimaru"
+   },
+   "J4 first spoken line is a full sentence; points start with First/Second; screen = spoken words": {
+    "pass": true,
+    "why": "checked on the stills sheet + grader Q23-Q26"
+   },
+   "J5 at most 2 photos, bright opening": {
+    "pass": true,
+    "why": "2 photos; Q26 passed"
+   }
+  }
  }
 }

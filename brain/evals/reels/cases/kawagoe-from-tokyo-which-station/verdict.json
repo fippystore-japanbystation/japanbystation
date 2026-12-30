@@ -16,5 +16,22 @@
    "pass": true,
    "why": "street and slope shots are wide; faces small"
   }
+ },
+ "recut_30dec": {
+  "why": "Recut 30 Dec ~11:40 MYT (REEL WRITING FIX): 2 photos (bell tower, Ichibangai) + moving Japanese train/bus clips, unlabelled; full-sentence opening; First/Second points",
+  "judge": {
+   "J1 visuals match each sentence": {
+    "pass": true,
+    "why": "Kawagoe photos for the town; generic Japanese commuter trains / buses / platforms for the transport lines, never labelled as a specific line"
+   },
+   "J4 first spoken line is a full sentence; points start with First/Second; screen = spoken words": {
+    "pass": true,
+    "why": "checked on the stills sheet + grader Q23-Q26"
+   },
+   "J5 at most 2 photos, bright opening": {
+    "pass": true,
+    "why": "2 photos; Q26 passed"
+   }
+  }
  }
 }

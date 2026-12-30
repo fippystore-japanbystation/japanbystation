@@ -122,6 +122,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 30 Dec 01:10 MYT: pexels 31150436 (sapporo-free-day-otaru-or-noboribetsu, b, old red-brick building in falling snow, direct a-or-b) · 31150440 (sapporo-in-january-lights-and-penguins, b, snowy Sapporo night with lit trees, payoff1s)
 - 29 Dec 21:00 MYT: pexels 30683352 (daimaru-sapporo-thursday-sushi-dinner-v2, b, tuna loin sliced, recut, payoff1s) · 20162399 (tokyo-station-character-street-outside-the-gates, b, Tokyo Station tracks with Shinkansen, shopping souvenirs, payoff1s)
 
+- 30 Dec 12:20 MYT (recuts, same slugs; never-posted versions replaced): commons Japan Kawagoe (Balabd) → pexels 36848779 (kawagoe-from-tokyo-which-station, b, bell tower then level-crossing train; 36848779 opened the withdrawn suitcase Reel, never posted) · pexels 31150440 graded (sapporo-in-january-lights-and-penguins, b, lit trees in snow; its own unposted 30 Dec opener) · 36232990 → 36017334 (daimaru-sapporo-thursday-sushi-dinner-v2, d, sushi-counter tuna cut; 36017334 opened 27 Dec so it moved second)
 - 30 Dec 04:00 MYT: pexels 31150437 (sapporo-food-packed-vs-worth-it, f vs P, snowy Sapporo night street) · 29195779 (tokyo-winter-how-many-days-v2, b, Tokyo skyline + Skytree at sunset, recut)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
