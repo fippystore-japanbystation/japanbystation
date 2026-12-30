@@ -222,3 +222,5 @@ Twist per Reel: e = tree roots of a 90m-year-old forest; s = "even without El Ni
 New kit: voxel flight over a height map (lib_e.js fly / under, images hm.png, hc.png made by mk.py), Antarctica outline (ant.js), hotCity, thermo, tube, vessel, dnaB. Letters e s f.
 
 Status 30 Dec 15:21: Reels of 31 Dec 14:15 antarctica (96 s), 18:00 heat-2027 (101 s), 20:30 blood-test (93 s) scheduled + cover set in the n8n state. Voice lines e10, f05, f07 redone (unclear words).
+
+COMMENT LOG 30 Dec 17:32 El Nino Reel: 0 replies, 1 like (a new prayer). Electrician Reel: 4 comments counted, 3 visible (1 vulgar, 2 pictures only), left alone. No comments seen on the other Reels and posts checked. Profile switched back. Note: when the browser pane is closed, preview_start opens its page IN the tab named seed; open the own tab with tabs_create instead.
