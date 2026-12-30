@@ -1045,6 +1045,177 @@
           "https://japanbystation.com/go/klook/osaka-strawberry-nabana"
         ]
       ]
+    },
+    "sanrio-puroland": {
+      "t": "Want your entry sorted before you go? Klook sells the park ticket for a set date.",
+      "opts": [
+        [
+          "See Puroland tickets on Klook",
+          "https://japanbystation.com/go/klook/sanrio-puroland"
+        ]
+      ]
+    },
+    "fujiko-museum": {
+      "t": "The museum sells no tickets at the door. Klook has the timed ticket for weekdays; for weekends and holidays, use the museum's own ticket site.",
+      "opts": [
+        [
+          "See weekday tickets on Klook",
+          "https://japanbystation.com/go/klook/fujiko-museum"
+        ]
+      ]
+    },
+    "hakkeijima": {
+      "t": "Klook sells the day pass for the aquariums and rides, or a ticket for the aquariums only.",
+      "opts": [
+        [
+          "See Sea Paradise tickets on Klook",
+          "https://japanbystation.com/go/klook/hakkeijima"
+        ]
+      ]
+    },
+    "nixe": {
+      "t": "You can buy the aquarium ticket ahead and show it on your phone.",
+      "opts": [
+        [
+          "See Nixe tickets on Klook",
+          "https://japanbystation.com/go/klook/nixe"
+        ]
+      ]
+    },
+    "tokyo-water-bus": {
+      "t": "This one is a different boat: the Tokyo Mizube Line, a river cruise that also runs between Asakusa and Odaiba. Himiko and Emeraldas are booked on their own operator's site.",
+      "opts": [
+        [
+          "See the Mizube Line cruise on Klook",
+          "https://japanbystation.com/go/klook/tokyo-water-bus"
+        ]
+      ]
+    },
+    "kawazu": {
+      "t": "Don't want to plan the trains? There's a day tour from Tokyo with the Kawazu cherry trees, 30 minutes of strawberry picking and a bamboo path in Shuzenji.",
+      "opts": [
+        [
+          "See the Kawazu day tour on Klook",
+          "https://japanbystation.com/go/klook/kawazu"
+        ]
+      ]
+    },
+    "shiretoko-ice-walk": {
+      "t": "The walk is done with a guide and a dry suit, so it needs a booking. Klook has it with the date you choose.",
+      "opts": [
+        [
+          "See the drift ice walk on Klook",
+          "https://japanbystation.com/go/klook/shiretoko-ice-walk"
+        ]
+      ]
+    },
+    "railway-museum": {
+      "t": "You can buy the museum ticket ahead and go straight in with it on your phone.",
+      "opts": [
+        [
+          "See Railway Museum tickets on Klook",
+          "https://japanbystation.com/go/klook/railway-museum"
+        ]
+      ]
+    },
+    "tomamu-ice": {
+      "t": "Staying in Sapporo? There's a day tour that visits the Ice Village and the Lake Shikotsu Ice Festival.",
+      "opts": [
+        [
+          "See the ice village tour on Klook",
+          "https://japanbystation.com/go/klook/tomamu-ice"
+        ]
+      ]
+    },
+    "raumen-museum": {
+      "t": "You can buy the entry ticket ahead. The ramen inside is paid for separately at each shop.",
+      "opts": [
+        [
+          "See museum tickets on Klook",
+          "https://japanbystation.com/go/klook/raumen-museum"
+        ]
+      ]
+    },
+    "t38": {
+      "t": "Klook sells the ticket for the T38 deck, so you can have it on your phone before you go up.",
+      "opts": [
+        [
+          "See T38 tickets on Klook",
+          "https://japanbystation.com/go/klook/t38"
+        ]
+      ]
+    },
+    "goryokaku-tower": {
+      "t": "Klook sells the tower ticket, so you can have it before you arrive.",
+      "opts": [
+        [
+          "See Goryokaku Tower tickets on Klook",
+          "https://japanbystation.com/go/klook/goryokaku-tower"
+        ]
+      ]
+    },
+    "small-worlds": {
+      "t": "Klook sells the entry ticket, so you can have it on your phone before you go.",
+      "opts": [
+        [
+          "See Small Worlds tickets on Klook",
+          "https://japanbystation.com/go/klook/small-worlds"
+        ]
+      ]
+    },
+    "hanayashiki": {
+      "t": "Klook sells tickets for the park, so you can have yours before you go.",
+      "opts": [
+        [
+          "See Hanayashiki tickets on Klook",
+          "https://japanbystation.com/go/klook/hanayashiki"
+        ]
+      ]
+    },
+    "meiji-mura": {
+      "t": "Klook sells the entry ticket, so you can have it before the bus ride out.",
+      "opts": [
+        [
+          "See Meiji-mura tickets on Klook",
+          "https://japanbystation.com/go/klook/meiji-mura"
+        ]
+      ]
+    },
+    "odawara-castle": {
+      "t": "Klook sells the ticket for the castle tower. Buy it at least a day ahead: it works from the day after you order.",
+      "opts": [
+        [
+          "See Odawara Castle tickets on Klook",
+          "https://japanbystation.com/go/klook/odawara-castle"
+        ]
+      ]
+    },
+    "okurayama": {
+      "t": "One ticket on Klook covers the chair lift and the Olympic Museum.",
+      "opts": [
+        [
+          "See lift + museum tickets on Klook",
+          "https://japanbystation.com/go/klook/okurayama"
+        ]
+      ]
+    },
+    "awaji-hanasajiki": {
+      "t": "No car? There's a day tour from Kyoto or Osaka with an hour at the flower fields and a fruit farm.",
+      "opts": [
+        [
+          "See the Awaji day tour on Klook",
+          "https://japanbystation.com/go/klook/awaji-hanasajiki"
+        ]
+      ]
+    },
+    "atami": {
+      "t": "There's a day tour from Shinjuku that follows Atami's coast road, then goes up Mt Omuro by lift and along the Jogasaki cliffs.",
+      "opts": [
+        [
+          "See the Atami coast tour on Klook",
+          "https://japanbystation.com/go/klook/atami"
+        ]
+      ]
     }
   }
 }
