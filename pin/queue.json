@@ -3088,5 +3088,26 @@
   "posted": true,
   "pin_id": "724516658861572109",
   "posted_at": "2026-12-29T19:4x+08:00"
+ },
+ {
+  "id": "car-osaka-evenings",
+  "type": "carousel",
+  "board": "osaka-travel-guide",
+  "board_id": "724516727494082130",
+  "link": "https://japanbystation.com/osaka-winter-evenings-to-book",
+  "title": "Osaka in winter: 4 evenings to book – Umeda Sky sunset, Harukas kotatsu, river cruise",
+  "description": "In Osaka the winter sun sets just before five, so the evening is the best part of the day. Walk Umeda Sky's open roof 173 m up as the city lights come on, or eat oden under a kotatsu on Harukas' 58th floor for ¥2,480 a person. #OsakaTravel #JapanWinter #Osaka",
+  "alt_text": "Five slides: Osaka's lit skyline at night from the Umeda Sky Building, titled Osaka winter evenings: 4 worth booking; the open-air rooftop ring of the Umeda Sky Building; the open Sky Garden deck inside Harukas 300; the Dotonbori canal at night; a whale shark and manta ray in Kaiyukan's big tank.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/osaka-evenings/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/osaka-evenings/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/osaka-evenings/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/osaka-evenings/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/osaka-evenings/5.jpg?v=1"
+  ],
+  "note": "30 Dec 19:17 run (slot C); photos from the guide (Commons); builder pin/carousels/mk_guide_car.py",
+  "posted": true,
+  "pin_id": "724516658861589903",
+  "posted_at": "2026-12-30T19:4x+08:00"
  }
 ]
