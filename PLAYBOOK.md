@@ -3821,3 +3821,7 @@ Model to copy: reel/specs/niseko-ski-rental-3-things-to-know.json. Rules (grader
 - FACTS: mark lines 28, 29, 98, 99, 100 done (season over); USJ ¥8,400 re-check 6 Jan.
 - FB 5 a day, one week: text posts 1-15 views, Reels 79-349. MAIN CHAT to propose to Ling: 5 Reels, no text post.
 - Bots: 29 Dec 27 Klook clicks, 5 China, but only 2 mobile; 25 desktop from 13 countries. 30 Dec morning 6, all China desktop (beergarden, igdm-nada). The bot stop leaks; count mobile + bookings as real.
+
+## FACEBOOK = 5 REELS A DAY, NO PHOTO POSTS (Ling 30 Dec 08:41 "直接换成5条 reels") — overrides every older FB volume rule
+- n8n changed 08:42: the 13:20 photo post is off; up to 5 of the IG Reels go to the Page, spread over the day. FB PRODUCER / GUIDES PRODUCER: stop writing and reformatting FB text posts (site/fbposts/). The files stay; nothing is deleted.
+- niseko-ski-rental-3-things-to-know was sent to the Page by hand at Ling's request.
