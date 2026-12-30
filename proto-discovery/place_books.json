@@ -327,7 +327,8 @@
     "omiya-bonsai": "-",
     "mount-tsukuba": "-",
     "kinugawa-onsen": "nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it",
-    "lake-mashu": "-"
+    "lake-mashu": "-",
+    "furano-ski": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1290,6 +1291,78 @@
         [
           "See the Osaka Amazing Pass on Klook",
           "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "kimono-rental-osaka": {
+      "t": "Klook sells this shop's kimono plans, so you can pick your date, time slot and plan before you go.",
+      "opts": [
+        [
+          "See kimono plans on Klook",
+          "https://japanbystation.com/go/klook/kimono-osaka"
+        ]
+      ]
+    },
+    "kamigata-ukiyoe": {
+      "t": "The Kamigata Ukiyoe Museum is on the Osaka Amazing Pass free list, so it's an easy extra on a day you also use the pass for boats and towers in Namba.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "sakai-rishonomori": {
+      "t": "Sakai Plaza of Rikyu and Akiko is on the Osaka Amazing Pass free list (the museums; the tea is paid separately).",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "sakuya-konohana": {
+      "t": "Sakuya Konohana Kan is on the Osaka Amazing Pass free list, so the greenhouse costs nothing extra on a pass day.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "teien-art-museum": {
+      "t": "Shirokanedai Station is on the Namboku and Mita lines, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on to the next stop.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "bunkyo-civic-lounge": {
+      "t": "Korakuen and Kasuga stations are on Tokyo Metro and Toei lines, so a Tokyo Subway Ticket covers the ride here and the rest of your day.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "sengakuji": {
+      "t": "Sengakuji Station is on the Toei Asakusa Line, which the Tokyo Subway Ticket covers, along with every Tokyo Metro line.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "origami-kaikan": {
+      "t": "Ochanomizu (Marunouchi Line) and Shin-ochanomizu (Chiyoda Line) are both covered by the Tokyo Subway Ticket, for a day of hopping around central Tokyo.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
         ]
       ]
     }

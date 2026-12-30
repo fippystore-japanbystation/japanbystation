@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "kimono-rental-osaka": "Dress Up in a Kimono and Spend the Day Walking Osaka in It",
+ "kamigata-ukiyoe": "See Osaka's Own Kabuki Woodblock Prints Beside Hozenji's Lantern Lane",
+ "sakai-rishonomori": "Drink Matcha in Sen no Rikyu's Home Town and Learn How Tea Began",
+ "sakuya-konohana": "Escape the Cold in a Giant Glass Greenhouse of 15,000 Plants",
+ "teien-art-museum": "Walk Through a Prince's Art Deco Mansion With Lalique Glass Doors",
+ "bunkyo-civic-lounge": "See Mt Fuji and Skytree for Free From a 25th-Floor City Hall Lounge",
+ "sengakuji": "Stand at the Graves of the 47 Ronin, Japan's Famous Loyal Samurai",
+ "origami-kaikan": "Watch Washi Being Hand-Dyed and Learn to Fold Origami in Ochanomizu",
+ "furano-ski": "Ski Central Hokkaido's Powder From the Furano Ropeway and Kitanomine Gondola",
  "sushi-class-tokyo": "Roll Your Own Sushi and Shape Nigiri in Asakusa, Then Eat It",
  "sushi-class-osaka": "Roll Your Own Sushi and Shape Nigiri Near Dotonbori, Then Eat It",
  "matcha-class-tokyo": "Whisk Your Own Bowl of Matcha With Real Tea Tools in Asakusa",
@@ -309,6 +318,14 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "kimono-rental-osaka": dict(walk="About 3 min on foot from Nippombashi Station Exit 5"),
+ "kamigata-ukiyoe": dict(walk="About 5 min on foot from Namba Station (Namba Walk Exit 16)"),
+ "sakai-rishonomori": dict(walk="About 1 min on foot from Shukuin Station (Hankai tram); 10 min from Nankai Sakai Station"),
+ "sakuya-konohana": dict(walk="About 10 min on foot from Tsurumi-ryokuchi Station"),
+ "teien-art-museum": dict(walk="About 6 min on foot from Shirokanedai Station Exit 1; 7 min from JR Meguro east exit"),
+ "bunkyo-civic-lounge": dict(walk="1 min on foot from Korakuen or Kasuga Station"),
+ "sengakuji": dict(walk="About 1 min on foot from Sengakuji Station Exit A2"),
+ "origami-kaikan": dict(walk="About 7 min on foot from Ochanomizu (Hijiribashi exit) or Shin-ochanomizu Station"),
  "arimatsu": dict(walk="About 5 min on foot from Meitetsu Arimatsu Station"),
  "shirotori-garden": dict(walk="About 10 min on foot from Atsuta-jingu-nishi Station"),
  "mirai-tower": dict(walk="A short walk from Sakae or Hisaya-odori Station"),
