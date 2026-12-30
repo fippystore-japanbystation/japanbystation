@@ -24,7 +24,7 @@
  "ending_kind": "guide-concrete",
  "source": "PLAYBOOK 'NO MORE RULE REELS; GUIDES PEOPLE WANT' (Ling 29 Dec 22:53) NEXT 3: 'How many days in Tokyo: 3, 5 or 7' (new cut). Original tokyo-winter-how-many-days (21 Dec) listed 3/5/7 and opened on Shibuya; this cut gives the verdict (5) and WHY (short winter day), new first clip. Facts from our live guide how-many-days-in-tokyo-winter (checked 19 Dec 2026): sunset 16:29 mid-December (NAOJ), Meiji Jingu shuts 16:00 Dec / 16:20 Jan / 16:50 Feb, Senso-ji main hall 17:00, outdoor day ~8:00-16:30; Kamakura from Tokyo Station JR Yokosuka Line just under an hour, ¥1,040, no change; Fuji Excursion Shinjuku-Kawaguchiko ~1 h 52, ¥4,200 reserved; Yamanashi tourism: winter the best season to see Fuji; keep the Fuji day loose, go on the first clear morning.",
  "opening_type": "b-place",
- "hook_type": "verdict first: Tokyo in winter = 5 days, because it's dark before five; then what days 4 + 5 are",
+ "hook_type": "full sentence: winter Tokyo gets dark before five (why 5 days)",
  "opening_clip": "pexels:29195779 Tokyo skyline with Skytree at sunset over the river (moving; never an opener before)",
  "emph": [
   "4:29",
@@ -69,8 +69,7 @@
   "tk5_20524668": "pexels video 20524668",
   "tk5_41366564": "pexels video 41366564",
   "tk5_32287884": "pexels video 32287884",
-  "tk5_36673464": "pexels video 36673464",
-  "tk5_31387598": "pexels video 31387598"
+  "tk5_36673464": "pexels video 36673464"
  },
  "scenes": [
   {
@@ -83,8 +82,8 @@
    ],
    "clauses": [
     [
-     "Winter in Tokyo: it's dark before five.",
-     "Winter Tokyo: dark before 5"
+     "In winter, Tokyo gets dark before five.",
+     "In winter, Tokyo gets dark before five."
     ]
    ]
   },
@@ -110,28 +109,22 @@
    ],
    "clauses": [
     [
-     "One: three days only covers the city.",
-     "1: 3 days = the city only"
+     "First, three days only covers the city.",
+     "First, 3 days only covers the city."
     ],
     [
      "In mid-December, the sun sets at four twenty-nine.",
-     "Mid-December sunset: 4:29 pm"
+     "In mid-December, the sun sets at 4:29."
     ],
     [
      "Meiji Jingu closes its gates around four, and Senso-ji's main hall at five.",
-     "Meiji Jingu ~4 pm, Senso-ji hall 5 pm"
+     "Meiji Jingu closes its gates around 4, and Senso-ji's main hall at 5."
     ],
     [
-     "So do outdoor sights first, and keep evenings for food halls and night views.",
-     "Outdoors first, evenings inside"
+     "So see the outdoor sights first, and keep evenings for food halls and night views.",
+     "So see the outdoor sights first, and keep evenings for food halls and night views."
     ]
-   ],
-   "card": {
-    "color": "sky",
-    "kicker": "1",
-    "title": "3 days: the city only",
-    "small": "Sunset 4:29 pm in mid-December"
-   }
+   ]
   },
   {
    "id": "k2",
@@ -163,32 +156,26 @@
    ],
    "clauses": [
     [
-     "Two: days four and five are Kamakura and Mount Fuji.",
-     "2: Days 4 and 5, Kamakura and Fuji"
+     "Second, use days four and five for Kamakura and Mount Fuji.",
+     "Second, use days 4 and 5 for Kamakura and Mount Fuji."
     ],
     [
-     "Kamakura's Great Buddha: under an hour from Tokyo Station, one thousand and forty yen.",
-     "Kamakura: under 1 h, ¥1,040"
+     "Kamakura's Great Buddha is under an hour from Tokyo Station, for ten forty yen.",
+     "Kamakura's Great Buddha is under an hour from Tokyo Station, for ¥1,040."
     ],
     [
-     "Fuji is about two hours from Shinjuku by train, four thousand two hundred yen.",
-     "Fuji: ~2 h from Shinjuku, ¥4,200"
+     "Fuji is about two hours from Shinjuku by train, for forty-two hundred yen.",
+     "Fuji is about 2 hours from Shinjuku by train, for ¥4,200."
     ],
     [
      "Winter is when Fuji hides least, so go on the first clear morning.",
-     "Go on the first clear morning"
+     "Winter is when Fuji hides least, so go on the first clear morning."
     ],
     [
      "Send this to whoever you're going with.",
      "Send this to whoever you're going with."
     ]
-   ],
-   "card": {
-    "color": "mint",
-    "kicker": "2",
-    "title": "Days 4 + 5: Kamakura, Fuji",
-    "small": "Keep the Fuji day loose"
-   }
+   ]
   },
   {
    "id": "cta",
@@ -204,11 +191,13 @@
    ],
    "clauses": [
     [
-     "Comment D M and we'll send the 3, 5 and 7-day plans.",
-     "Comment DM: the 3, 5 and 7-day plans."
+     "Comment D M and we'll send the three, five and seven-day plans.",
+     "Comment DM and we'll send the 3, 5 and 7-day plans."
     ]
    ]
   }
  ],
- "caption": "Tokyo in winter? Give it 5 days 🗼🗻\nTokyo this winter\n\n1️⃣ 3 days only covers the city\nIn mid-December the sun sets at 16:29. Meiji Jingu closes its gates at about 16:00 (16:20 in January), and Senso-ji's main hall at 17:00. So a winter day outdoors runs about 8:00–16:30: do the outdoor sights first and keep the evenings for food halls and night views.\n\n2️⃣ Days 4 and 5: Kamakura and Mt Fuji\nKamakura is just under an hour from Tokyo Station on the JR Yokosuka Line, ¥1,040, no change. For Fuji, the Fuji Excursion from Shinjuku takes about 1 h 52 to Kawaguchiko, ¥4,200 with a reserved seat. Winter is the best season to actually see Fuji, so keep that day loose and go on the first clear morning.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send our 3-, 5- and 7-day Tokyo plans: day by day, where to stay for each, and what the trains cost.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #MtFuji #JapanTravel"
+ "caption": "Tokyo in winter? Give it 5 days 🗼🗻\nTokyo this winter\n\n1️⃣ 3 days only covers the city\nIn mid-December the sun sets at 16:29. Meiji Jingu closes its gates at about 16:00 (16:20 in January), and Senso-ji's main hall at 17:00. So a winter day outdoors runs about 8:00–16:30: do the outdoor sights first and keep the evenings for food halls and night views.\n\n2️⃣ Days 4 and 5: Kamakura and Mt Fuji\nKamakura is just under an hour from Tokyo Station on the JR Yokosuka Line, ¥1,040, no change. For Fuji, the Fuji Excursion from Shinjuku takes about 1 h 52 to Kawaguchiko, ¥4,200 with a reserved seat. Winter is the best season to actually see Fuji, so keep that day loose and go on the first clear morning.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM and we'll send our 3-, 5- and 7-day Tokyo plans: day by day, where to stay for each, and what the trains cost.\n\n🎥 Video clips: Pexels.\n\n#Tokyo #TokyoTravel #JapanWinter #MtFuji #JapanTravel",
+ "recut_note": "30 Dec ~16:30 MYT recut (PLAYBOOK REEL WRITING FIX): full-sentence opening (no colon), First/Second points as sentences, screen = spoken words, no cards, all moving clips, bright opener (skyline at sunset).",
+ "grader_note": "Recut 30 Dec 16:30: removed from grader _Q23OLD so Q23-Q26 apply."
 }

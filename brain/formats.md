@@ -124,6 +124,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 
 - 30 Dec 12:20 MYT (recuts, same slugs; never-posted versions replaced): commons Japan Kawagoe (Balabd) → pexels 36848779 (kawagoe-from-tokyo-which-station, b, bell tower then level-crossing train; 36848779 opened the withdrawn suitcase Reel, never posted) · pexels 31150440 graded (sapporo-in-january-lights-and-penguins, b, lit trees in snow; its own unposted 30 Dec opener) · 36232990 → 36017334 (daimaru-sapporo-thursday-sushi-dinner-v2, d, sushi-counter tuna cut; 36017334 opened 27 Dec so it moved second)
 - 30 Dec 04:00 MYT: pexels 31150437 (sapporo-food-packed-vs-worth-it, f vs P, snowy Sapporo night street) · 29195779 (tokyo-winter-how-many-days-v2, b, Tokyo skyline + Skytree at sunset, recut)
+- 30 Dec 16:20 MYT (recuts, same slugs): pexels 29195779 (tokyo-winter-how-many-days-v2, b, skyline at sunset, kept) · 35145857 (kobe-day-from-osaka-start-uphill-end-by-the-sea, d, Kobe harbour, kept) · Commons Cha Gayu 20141001 brightened → pexels 37473036 (nara-day-trip-eat-these-2-local-dishes, e, kept)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
 - ctaplan Reels (5): Hokkaido days 3,275 views / 14.5 s / 7 DMs · Jan or Feb 2,808 / 14.2 s / 41 saves / 2 DMs · Tokyo days 1,835 / 9.7 s / 21 saves / 2 DMs · Kyoto 2 or 3 days 770 / 6.7 s / 2 DMs · Osaka 2 or 4 days 634 / 6.2 s / 1 DM.

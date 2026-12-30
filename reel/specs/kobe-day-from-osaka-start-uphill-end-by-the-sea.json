@@ -23,17 +23,14 @@
  "ending_kind": "city",
  "opening_type": "d-question-answer",
  "source": "guide kobe-kitano-and-waterfront-in-one-day (0 Reels before this one; KITANO DM carries the Klook Kobe day tour line klook.tpx.lu/eXIEXdnK); facts checked 9 Dec 2026",
- "hook_type": "one day trip from Osaka answered: the order (uphill first, harbour last) with times and prices; not a schedule read out",
- "opening_clip": "pexels:35145857 Kobe harbour with the city and hills behind, boat crossing (moving; first use)",
+ "hook_type": "full sentence: Kobe is under half an hour from Osaka",
+ "opening_clip": "pexels 35145857 Kobe harbour + skyline (moving, bright 145)",
  "emph": [
-  "25",
-  "10",
   "15",
-  "¥500",
-  "¥800",
+  "500",
   "1885",
-  "¥13,000",
-  "3"
+  "13,000",
+  "25"
  ],
  "pronounce": [
   "Kobe",
@@ -48,12 +45,12 @@
   "tag": "DAY TRIP FROM OSAKA",
   "lines": [
    "Kobe day trip from Osaka?",
-   "Walk it downhill"
+   "2 things to know first"
   ],
-  "short": "Kobe day trip|walk it downhill"
+  "short": "Kobe from Osaka|2 things to know"
  },
  "cover": {
-  "title": "Kobe day trip from Osaka?|[Walk it downhill]",
+  "title": "Kobe day trip from Osaka?|[2 things to know first]",
   "category": "DAY TRIP FROM OSAKA",
   "color": "sky",
   "clip": "kob_35145857.mp4",
@@ -65,13 +62,13 @@
    "clips": [
     [
      "kob_35145857.mp4",
-     0
+     0.0
     ]
    ],
    "clauses": [
     [
-     "Kobe: old houses up the hill, harbour last.",
-     "Kobe: hill houses first, harbour last."
+     "Kobe is under half an hour from Osaka.",
+     "Kobe is under half an hour from Osaka."
     ]
    ]
   },
@@ -79,124 +76,131 @@
    "id": "k1",
    "clips": [
     [
-     "kob_weathercock1.jpg",
-     0
-    ],
-    [
-     "kob_kazamidori.jpg",
-     0
+     "kob_19197545.mp4",
+     0.0
     ],
     [
      "kob_thomas2.jpg",
      0
     ],
     [
-     "kob_thomas.jpg",
-     0
+     "kob_38556439.mp4",
+     0.0
+    ],
+    [
+     "kob_38556445.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
-     "One: go up to Kitano first, by ten.",
-     "1: Kitano first, by 10:00."
+     "First, start at the top of the hill.",
+     "First, start at the top of the hill."
     ],
     [
-     "It's a fifteen-minute climb from Sannomiya. Do it fresh.",
-     "15-min climb from Sannomiya."
+     "Kitano's old foreign houses are fifteen minutes uphill from Sannomiya.",
+     "Kitano's old foreign houses are 15 minutes uphill from Sannomiya."
     ],
     [
-     "The Weathercock House is five hundred yen, or eight hundred with the house next door.",
-     "Weathercock House ¥500, ¥800 for two."
+     "So climb there first, while your legs are fresh.",
+     "So climb there first, while your legs are fresh."
     ],
     [
-     "Last entry four forty-five. Shut every third Tuesday.",
-     "Last entry 4:45. Shut 3rd Tuesdays."
+     "The Weathercock House costs five hundred yen, and last entry is four forty-five.",
+     "The Weathercock House costs ¥500, and last entry is 4:45."
     ]
-   ],
-   "card": {
-    "color": "sky",
-    "kicker": "1",
-    "title": "Kitano first, by 10:00",
-    "small": "15 min uphill · ¥500 / ¥800"
-   }
+   ]
   },
   {
    "id": "k2",
    "clips": [
     [
-     "kob_beef.jpg",
-     0
+     "kob_33338725.mp4",
+     0.0
+    ],
+    [
+     "kob_33338737.mp4",
+     0.0
+    ],
+    [
+     "kob_17418616.mp4",
+     0.0
     ],
     [
      "kob_nankin.jpg",
      0
     ],
     [
-     "kob_38556445.mp4",
-     0
-    ],
-    [
-     "kob_38556439.mp4",
-     0
-    ],
-    [
-     "kob_meriken.jpg",
-     0
+     "kob_17418597.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
-     "Two: walk down to a Kobe beef lunch at noon.",
-     "2: Kobe beef lunch at noon."
+     "Second, walk down for a Kobe beef lunch.",
+     "Second, walk down for a Kobe beef lunch."
     ],
     [
-     "Mouriya, a butcher's since 1885: book a table, about thirteen thousand yen.",
-     "Mouriya, since 1885, ~¥13,000, book"
+     "Mouriya has sold beef since 1885, so book a table for noon.",
+     "Mouriya has sold beef since 1885, so book a table for noon."
     ],
     [
-     "Keep walking down to Chinatown for pork buns. Cash only, three at least.",
-     "Chinatown pork buns: cash, 3 minimum."
+     "Lunch there is about thirteen thousand yen a person.",
+     "Lunch there is about ¥13,000 a person."
     ],
     [
-     "End at the Port Tower. Osaka is twenty-five minutes by train. Send this to whoever you're going with.",
-     "Port Tower, then 25 min to Osaka."
+     "Then keep walking down to Chinatown for pork buns, and bring cash.",
+     "Then keep walking down to Chinatown for pork buns, and bring cash."
+    ],
+    [
+     "End at the harbour. Osaka is twenty-five minutes back by train.",
+     "End at the harbour. Osaka is 25 minutes back by train."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
     ]
-   ],
-   "card": {
-    "color": "coral",
-    "kicker": "2",
-    "title": "Beef lunch, then downhill",
-    "small": "~¥13,000 · Chinatown · Port Tower"
-   }
+   ]
   },
   {
    "id": "cta",
    "clips": [
     [
+     "kob_17418615.mp4",
+     0.0
+    ],
+    [
      "kob_35145859.mp4",
-     0
+     0.0
     ]
    ],
    "clauses": [
     [
      "Comment D M for our full Kobe day guide.",
      "Comment DM for our full Kobe day guide."
+    ],
+    [
+     "Follow for more Osaka tips.",
+     "Follow for more Osaka tips."
     ]
    ]
   }
  ],
- "caption": "Kobe day trip from Osaka? Walk it downhill ⛰️⚓\nDay trip from Osaka\n\n1️⃣ Kitano first, by 10:00\nSannomiya is 28 minutes from Osaka-umeda on the Hankyu line (¥330) or 22 minutes on JR (¥420). Kitano's old foreign houses sit about 15 minutes uphill, so climb while you're fresh. The Weathercock House is ¥500, or ¥800 with Moegi House next door; last entry 16:45, closed the 3rd Tuesday of each month.\n\n2️⃣ Kobe beef lunch at noon, then all downhill\nWalk back down to Mouriya Honten, a butcher's shop in 1885 and now a Kobe beef steak house: book a 12:00 table, lunch averages about ¥13,000 a person. Then about 11 minutes down to Nankinmachi (Chinatown) for Roshoki's pork buns (since 1915, cash, 3 minimum; weekend queues can take an hour). Finish at Kobe Port Tower (¥1,200 with the rooftop deck) and ride home from JR Kobe Station: Osaka in 25 minutes.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kobe day guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Manish Prabhune (CC BY 4.0), alonfloc (CC BY 3.0), Haruhiko Okumura (CC BY 2.0), そらみみ Soramimi (CC BY-SA 4.0), ZhengZhou (CC BY-SA 4.0), 663highland (CC BY 2.5).\n\n#Kobe #KobeBeef #Osaka #JapanTravel #KansaiTravel",
+ "caption": "Kobe day trip from Osaka? 2 things to know first ⛰️⚓\nDay trip from Osaka\n\n1️⃣ Start at the top of the hill\nSannomiya is 28 minutes from Osaka-umeda on the Hankyu line (¥330) or 22 minutes on JR (¥420). Kitano's old foreign houses sit about 15 minutes uphill, so climb while you're fresh. The Weathercock House is ¥500, or ¥800 with Moegi House next door; last entry 16:45, closed the 3rd Tuesday of each month.\n\n2️⃣ Walk down for a Kobe beef lunch\nWalk back down to Mouriya Honten, a butcher's shop in 1885 and now a Kobe beef steak house: book a 12:00 table, lunch averages about ¥13,000 a person. Then about 11 minutes down to Nankinmachi (Chinatown) for Roshoki's pork buns (since 1915, cash, 3 minimum; weekend queues can take an hour). Finish at Kobe Port Tower (¥1,200 with the rooftop deck) and ride home from JR Kobe Station: Osaka in 25 minutes.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kobe day guide.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Haruhiko Okumura (CC BY 2.0), そらみみ Soramimi (CC BY-SA 4.0).\n\n#Kobe #KobeBeef #Osaka #JapanTravel #KansaiTravel",
  "clip_sources": {
   "kob_35145857.mp4": "Pexels video 35145857 (Kobe harbour and skyline)",
-  "kob_38556445.mp4": "Pexels video 38556445 (Kobe Port Tower, blue sky)",
-  "kob_38556439.mp4": "Pexels video 38556439 (Kobe Port Tower, blue sky, 2nd angle)",
+  "kob_19197545.mp4": "Pexels video 19197545 (Kobe from the hill)",
+  "kob_38556439.mp4": "Pexels video 38556439 (Kobe Port Tower)",
+  "kob_38556445.mp4": "Pexels video 38556445 (Kobe Port Tower)",
+  "kob_33338725.mp4": "Pexels video 33338725 (wagyu on a grill; not Mouriya)",
+  "kob_33338737.mp4": "Pexels video 33338737 (wagyu on a grill)",
+  "kob_17418615.mp4": "Pexels video 17418615 (busy street, unlabelled)",
+  "kob_17418597.mp4": "Pexels video 17418597 (BE KOBE sign, Meriken Park)",
   "kob_35145859.mp4": "Pexels video 35145859 (Kobe Harborland at night)",
-  "kob_weathercock1.jpg": "Commons: Weathercock House Kobe Kitano Ijinkan.jpg, Manish Prabhune, CC BY 4.0",
   "kob_thomas2.jpg": "Commons: Former Tohmas House 20130427-02.jpg, Haruhiko Okumura, CC BY 2.0",
-  "kob_thomas.jpg": "Commons: Thomas House 20150920.jpg, そらみみ (Soramimi), CC BY-SA 4.0",
-  "kob_beef.jpg": "Commons: Kobe beef meal served in a steakhouse in Kobe.jpeg, ZhengZhou, CC BY-SA 4.0 (the dish, not Mouriya's)",
   "kob_nankin.jpg": "Commons: View of Nankinmachi, Kobe 20150920.JPG, そらみみ (Soramimi), CC BY-SA 4.0",
-  "kob_kazamidori.jpg": "Commons: 風見鶏の館 - panoramio.jpg, alonfloc, CC BY 3.0",
-  "kob_meriken.jpg": "Commons: Kobe Meriken Park01bs3200.jpg, 663highland, CC BY 2.5"
- }
+  "kob_17418616.mp4": "Pexels video 17418616 (Kobe Nankinmachi gate)"
+ },
+ "recut_note": "30 Dec ~16:30 MYT recut (REEL WRITING FIX): title '2 things to know first', full-sentence opening, First/Second sentences, screen = spoken, 2 photos only, rest moving Kobe/beef clips (beef clips unlabelled, never called Mouriya).",
+ "grader_note": "Recut 30 Dec 16:30: removed from grader _Q23OLD."
 }

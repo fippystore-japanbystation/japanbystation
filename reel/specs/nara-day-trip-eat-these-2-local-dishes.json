@@ -23,19 +23,17 @@
  "ending_kind": "moretips",
  "opening_type": "e-besides",
  "source": "guide nara-local-food-chagayu-kakinoha (0 Reels before this one; facts checked 1 Dec 2026)",
- "hook_type": "food list with real names: tea porridge (Sabo Nonnon, from ¥1,485) + persimmon-leaf sushi (Tanaka, 1 min from Kintetsu-Nara); 2 more dishes promised in the guide",
- "opening_clip": "Commons 奈良県で食される大和雑煮と茶粥 (chagayu, push-in) -> pexels:37473036 Nara shopping street with lanterns (vertical, moving) at ~1 s",
+ "hook_type": "full sentence: Nara's oldest lunch is rice cooked in tea",
+ "opening_clip": "Commons Cha Gayu 20141001 (the dish in second 1) -> pexels 37473036 Nara lantern street",
  "more": [
   "2. Yoshino kuzu: a sweet made from a root",
   "3. Miwa somen: noodles that are only made in winter"
  ],
  "emph": [
-  "1,200",
-  "¥1,485",
-  "2",
+  "200",
+  "1,485",
   "1",
-  "9",
-  "7"
+  "2"
  ],
  "pronounce": [
   "Nara",
@@ -72,13 +70,13 @@
     ],
     [
      "nar_37473036.mp4",
-     0
+     0.0
     ]
    ],
    "clauses": [
     [
-     "Nara's own lunch: rice cooked in tea.",
-     "Nara's own lunch: rice cooked in tea."
+     "Nara's oldest lunch is rice cooked in tea.",
+     "Nara's oldest lunch is rice cooked in tea."
     ]
    ]
   },
@@ -86,46 +84,40 @@
    "id": "k1",
    "clips": [
     [
-     "nar_naramachi.jpg",
-     0
-    ],
-    [
-     "nar_chagayu.jpg",
-     0
-    ],
-    [
-     "nar_naramachi2.jpg",
-     0
-    ],
-    [
      "nar_17431597.mp4",
-     0
+     0.0
+    ],
+    [
+     "nar_5377164.mp4",
+     0.0
+    ],
+    [
+     "nar_8908333.mp4",
+     0.0
+    ],
+    [
+     "nar_17431599.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
-     "One: chagayu, rice porridge simmered in tea.",
-     "1: Chagayu: rice porridge in tea."
+     "First, have the tea porridge at Sabo Nonnon.",
+     "First, have the tea porridge at Sabo Nonnon."
     ],
     [
-     "Nara has eaten it for more than twelve hundred years.",
-     "Eaten here for 1,200+ years."
+     "It's an old townhouse in Naramachi, about two hundred years old.",
+     "It's an old townhouse in Naramachi, about 200 years old."
     ],
     [
-     "At Sabo Nonnon, an old townhouse, it comes in an iron pot, from fourteen eighty-five yen.",
-     "Sabo Nonnon, iron pot, from ¥1,485"
+     "The porridge comes in an iron pot with pickles, from fourteen eighty-five yen.",
+     "The porridge comes in an iron pot with pickles, from ¥1,485."
     ],
     [
-     "Lunch only, until two. Cash only, closed Mondays.",
-     "Lunch till 2:00. Cash. Shut Mondays."
+     "It's lunch only until two, cash only, and closed on Mondays.",
+     "It's lunch only until 2, cash only, and closed on Mondays."
     ]
-   ],
-   "card": {
-    "color": "mint",
-    "kicker": "1",
-    "title": "Tea porridge (chagayu)",
-    "small": "from ¥1,485 · lunch · cash"
-   }
+   ]
   },
   {
    "id": "k2",
@@ -135,81 +127,76 @@
      0
     ],
     [
-     "nar_kaki3.jpg",
-     0
+     "nar_7593615.mp4",
+     0.0
     ],
     [
      "nar_31387609.mp4",
-     0
+     0.0
     ],
     [
-     "nar_kaki2.jpg",
-     0
-    ],
-    [
-     "nar_vending.jpg",
-     0
+     "nar_32111776.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
-     "Two: kakinoha-zushi, sushi wrapped in a persimmon leaf.",
-     "2: Sushi in a persimmon leaf."
+     "Second, buy sushi wrapped in a persimmon leaf.",
+     "Second, buy sushi wrapped in a persimmon leaf."
     ],
     [
-     "Mackerel or salmon on pressed rice. Everybody likes this one.",
-     "Mackerel or salmon, pressed rice."
+     "It's mackerel or salmon on pressed rice.",
+     "It's mackerel or salmon on pressed rice."
     ],
     [
-     "Tanaka, a minute from Kintetsu-Nara, sells boxes nine to seven, daily.",
-     "Tanaka: 1 min from Kintetsu-Nara, 9–7"
+     "Tanaka sells boxes one minute from Kintetsu-Nara, nine to seven, every day.",
+     "Tanaka sells boxes 1 minute from Kintetsu-Nara, 9 to 7, every day."
     ],
     [
-     "Unwrap the leaf, eat it plain, no soy sauce. Buy a box for the train. Send this to whoever you're going with.",
-     "Unwrap. No soy sauce. Box for the train."
+     "Unwrap the leaf and eat it plain, with no soy sauce.",
+     "Unwrap the leaf and eat it plain, with no soy sauce."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
     ]
-   ],
-   "card": {
-    "color": "sun",
-    "kicker": "2",
-    "title": "Persimmon-leaf sushi",
-    "small": "Tanaka · 9:00–19:00 · every day"
-   }
+   ]
   },
   {
    "id": "cta",
    "clips": [
     [
-     "nar_naramachi3.jpg",
-     0
+     "nar_6645805.mp4",
+     0.0
     ],
     [
-     "nar_10257717.mp4",
-     0
+     "nar_8908334.mp4",
+     0.0
     ]
    ],
    "clauses": [
     [
      "Two more Nara foods in our full guide. Comment D M and we'll send it.",
-     "2 more Nara foods in our guide. Comment DM."
+     "2 more Nara foods in our full guide. Comment DM and we'll send it."
     ]
    ]
   }
  ],
- "caption": "Day trip to Nara? Eat these 2 local dishes 🍵🍣\nNara food\n\n1️⃣ Chagayu: rice porridge cooked in tea\nNara has eaten rice simmered in tea for more than 1,200 years. At Sabo Nonnon in Naramachi, a merchant's townhouse about 200 years old, it comes in an iron pot with Nara pickles and soup, from ¥1,485. Lunch only (11:30–14:00, weekends to 14:30), cash only, closed Mondays.\n\n2️⃣ Kakinoha-zushi: sushi wrapped in a persimmon leaf\nMackerel or salmon on pressed, vinegared rice, wrapped in a persimmon leaf. Tanaka's main shop (since 1903) is 1 minute from Kintetsu-Nara station and sells boxes 9:00–19:00, every day. Unwrap the leaf and eat it plain, without soy sauce. A box is the easy dinner on the train back.\n\n📤 Send this to whoever you're going with.\n💬 2 more Nara foods in our full guide. Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Degueulasse (CC BY 3.0), 沢庵師匠 (CC0), 663highland (CC BY 2.5), Maarten Heerlien (CC BY 2.0), ZhengZhou (CC BY-SA 4.0), Tomomarusan (CC BY-SA 3.0), Kyu3a (CC BY-SA 4.0), Nagono (CC BY-SA 3.0), Sashimiteishoku (CC0).\n\n#Nara #NaraFood #JapaneseFood #JapanTravel #KansaiTravel",
+ "caption": "Day trip to Nara? Eat these 2 local dishes 🍵🍣\nNara food\n\n1️⃣ Chagayu: rice porridge cooked in tea\nNara has eaten rice simmered in tea for more than 1,200 years. At Sabo Nonnon in Naramachi, a merchant's townhouse about 200 years old, it comes in an iron pot with Nara pickles and soup, from ¥1,485. Lunch only (11:30–14:00, weekends to 14:30), cash only, closed Mondays.\n\n2️⃣ Kakinoha-zushi: sushi wrapped in a persimmon leaf\nMackerel or salmon on pressed, vinegared rice, wrapped in a persimmon leaf. Tanaka's main shop (since 1903) is 1 minute from Kintetsu-Nara station and sells boxes 9:00–19:00, every day. Unwrap the leaf and eat it plain, without soy sauce. A box is the easy dinner on the train back.\n\n📤 Send this to whoever you're going with.\n💬 2 more Nara foods in our full guide. Comment DM and we'll send it.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Degueulasse (CC BY 3.0), ZhengZhou (CC BY-SA 4.0).\n\n#Nara #NaraFood #JapaneseFood #JapanTravel #KansaiTravel",
  "clip_sources": {
   "nar_37473036.mp4": "Pexels video 37473036 (Nara street with lanterns)",
   "nar_17431597.mp4": "Pexels video 17431597 (street in Nara)",
-  "nar_31387609.mp4": "Pexels video 31387609 (deer resting in Nara Park)",
+  "nar_17431599.mp4": "Pexels video 17431599 (Nara street with stalls)",
+  "nar_31387609.mp4": "Pexels video 31387609 (deer in Nara Park)",
+  "nar_32111776.mp4": "Pexels video 32111776 (Todai-ji)",
+  "nar_5377164.mp4": "Pexels video 5377164 (green tea poured, generic)",
+  "nar_8908333.mp4": "Pexels video 8908333 (rice and chopsticks, generic)",
+  "nar_7593615.mp4": "Pexels video 7593615 (salmon, generic)",
+  "nar_8908334.mp4": "Pexels video 8908334 (sushi being made, generic)",
   "nar_chagayu2.jpg": "Commons: Cha Gayu 20141001.jpg, Degueulasse, CC BY 3.0",
-  "nar_chagayu.jpg": "Commons: 奈良県で食される大和雑煮と茶粥.jpg, 沢庵師匠, CC0",
-  "nar_naramachi.jpg": "Commons: Naramachii01n3200.jpg, 663highland, CC BY 2.5",
-  "nar_naramachi2.jpg": "Commons: Street in Naramachi area (6156072416).jpg, Maarten Heerlien, CC BY 2.0",
   "nar_kakinoha.jpg": "Commons: Kakinoha (persimmon leaf) sushi in Nara.jpg, ZhengZhou, CC BY-SA 4.0",
-  "nar_kaki3.jpg": "Commons: Kakinohazusi.jpg, Tomomarusan, CC BY-SA 3.0",
-  "nar_kaki2.jpg": "Commons: Kakinoha-zushi - 1.jpg, Kyu3a, CC BY-SA 4.0",
-  "nar_10257717.mp4": "Pexels video 10257717 (temple in Nara City)",
-  "nar_naramachi3.jpg": "Commons: Naramachi - panoramio.jpg, Nagono, CC BY-SA 3.0",
-  "nar_vending.jpg": "Commons: Gojo Station (Nara) Kakinoha-sushi vending machine.jpg, Sashimiteishoku, CC0"
- }
+  "nar_6645805.mp4": "Pexels video 6645805 (food served, generic)"
+ },
+ "recut_note": "30 Dec ~16:30 MYT recut (REEL WRITING FIX): full-sentence opening, First/Second sentences, screen = spoken, 2 photos only, rest moving Nara + generic food clips (unlabelled).",
+ "grader_note": "Recut 30 Dec 16:30: removed from grader _Q23OLD."
 }
