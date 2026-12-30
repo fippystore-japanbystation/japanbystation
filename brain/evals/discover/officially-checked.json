@@ -93,5 +93,50 @@
   "on": "2026-12-30",
   "url": "https://www.biwako-valley.com/winter/",
   "found": "ok (30 cm; 3 courses + Snowland open)"
+ },
+ "tenguyama": {
+  "on": "2026-12-30",
+  "url": "https://tenguyama.ckk.chuo-bus.co.jp/en/hours-and-fees/",
+  "found": "ok on normal days (28 Nov 2026 - 28 Mar 2027, last car up 19:48, every 12 min, 2,000 yen return); MISSING on our page: New Year hours, 31 Dec and 2-3 Jan last car up 16:48, 1 Jan 15:48, while the card says 'last car up 19:48 in winter'"
+ },
+ "fukagawa-fudoson": {
+  "on": "2026-12-30",
+  "url": "https://fukagawafudou.gr.jp/faq/",
+  "found": "ok (goma 9:00, 11:00, 13:00, 15:00, 17:00; main hall 8:00-18:00; Tozai Line Exit 1, 2 min); the Tomioka Hachimangu antique market dates were not read on the organiser's page"
+ },
+ "fukuoka-strawberry-picking": {
+  "on": "2026-12-30",
+  "url": "https://www.crossroadfukuoka.jp/en/articles/ichigo",
+  "found": "ok (Amaou only in Fukuoka, 60-minute all-you-can-eat plans, booking asked, seasons of the other fruit); the 2,000-2,800 yen range is not on the prefecture's pages, not confirmed"
+ },
+ "kiyosumi-garden": {
+  "on": "2026-12-30",
+  "url": "https://www.tokyo-park.or.jp/park/kiyosumi/index.html",
+  "found": "ok"
+ },
+ "owakudani": {
+  "on": "2026-12-30",
+  "url": "https://www.hakonenavi.jp/hakone-ropeway/?page_id=2",
+  "found": "closure dates ok (7-24 Dec 2026, 12 Jan - 26 Feb 2027, replacement buses for ticket holders); DIFFERENT: official hours 9:00-17:00 Feb-Nov and 9:00-16:15 Dec-Jan, we write 'until 16:45, or 16:15 in December and January'; official ride about 25 min, we write about 30; the 2,000 yen fare is an image, not read"
+ },
+ "santa-maria-cruise": {
+  "on": "2026-12-30",
+  "url": "https://osaka-info.jp/spot/osaka-bay-cruise-santa-maria2022/",
+  "found": "ok (45 min, adults 2,000 yen from 1 Oct 2026, no day cruise 12 Jan - 5 Feb 2027, free with the pass); read on the Osaka tourism bureau's page because the operator's own pages came back as old copies; the 4,300 yen Kaiyukan set and 'no day cruise on 31 Dec' not confirmed"
+ },
+ "shinjuku-gyoen": {
+  "on": "2026-12-30",
+  "url": "https://policies.env.go.jp/national-garden/shinjukugyoen/guide/information/",
+  "found": "ok"
+ },
+ "takino": {
+  "on": "2026-12-30",
+  "url": "https://takinopark.com/en/news/takinosnowworld/",
+  "found": "ok (opened 23 Dec 2026, 9:00-16:00, 200 m tube course 'date not set', family slope fully open from 29 Dec); the 2,000 yen ski shuttle is not on this page, not confirmed"
+ },
+ "teine": {
+  "on": "2026-12-30",
+  "url": "https://sapporo-teine.com/snow/lift-time",
+  "found": "STALE on our page: 'prices weren't published when we checked (13 December)'. Official 2026-27: Snow-Land 2,300 yen, Debut Escalator ticket 2,300 yen, Snow Play pass 3,900 yen (both), adult 1-day lift 9,800 yen at the window / 8,800 online from 19 Dec to 7 Mar; Snow-Land mid-December to 7 March, 10:00-15:00, tubes from age 4 (also https://sapporo-teine.com/snow/park/beginner-area)"
  }
 }
