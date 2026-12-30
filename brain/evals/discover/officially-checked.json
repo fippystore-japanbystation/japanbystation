@@ -138,5 +138,50 @@
   "on": "2026-12-30",
   "url": "https://sapporo-teine.com/snow/lift-time",
   "found": "STALE on our page: 'prices weren't published when we checked (13 December)'. Official 2026-27: Snow-Land 2,300 yen, Debut Escalator ticket 2,300 yen, Snow Play pass 3,900 yen (both), adult 1-day lift 9,800 yen at the window / 8,800 online from 19 Dec to 7 Mar; Snow-Land mid-December to 7 March, 10:00-15:00, tubes from age 4 (also https://sapporo-teine.com/snow/park/beginner-area)"
+ },
+ "kaiyodo-miraiza": {
+  "on": "2026-12-31",
+  "url": "https://osaka-info.jp/en/spot/kaiyodo-miraiza",
+  "found": "ok (new place, written from this page)"
+ },
+ "keitakuen": {
+  "on": "2026-12-31",
+  "url": "https://osaka-info.jp/en/spot/keitakuen-garden/",
+  "found": "ok (new place, written from this page)"
+ },
+ "nagai-botanical-garden": {
+  "on": "2026-12-31",
+  "url": "https://osaka-info.jp/en/spot/nagai-botanical-garden/",
+  "found": "ok (new place, written from this page)"
+ },
+ "sakai-city-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/index.files/00_pamphlet_En_2026_08.pdf",
+  "found": "ok (new place, written from this page)"
+ },
+ "sword-museum": {
+  "on": "2026-12-31",
+  "url": "https://touken.or.jp/english",
+  "found": "ok (new place, written from this page)"
+ },
+ "science-museum-tokyo": {
+  "on": "2026-12-31",
+  "url": "https://www.gotokyo.org/en/spot/435/index.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "aqua-park-shinagawa": {
+  "on": "2026-12-31",
+  "url": "https://aqua-park.jp/en/aqua/info/index.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "sapporo-science-center": {
+  "on": "2026-12-31",
+  "url": "https://www.city.sapporo.jp/atsubetsu/shisetsu/kagakukan.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "yebisu-brewery": {
+  "on": "2026-12-31",
+  "url": "https://gltjp.com/en/directory/item/11224",
+  "found": "ok (new place, written from this page)"
  }
 }

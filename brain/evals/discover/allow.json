@@ -18,7 +18,8 @@
 "OWN-GUIDE"
 ],
 "kyoto-railway-museum": [
-"OWN-GUIDE"
+"OWN-GUIDE",
+"LINK-OTHER"
 ],
 "lake-toya": [
 "OWN-GUIDE"
@@ -123,6 +124,33 @@
 "LINK-OTHER"
 ],
 "teien-art-museum": [
+"LINK-OTHER"
+],
+"kaiyodo-miraiza": [
+"LINK-OTHER"
+],
+"keitakuen": [
+"LINK-OTHER"
+],
+"nagai-botanical-garden": [
+"LINK-OTHER"
+],
+"osaka-fine-arts": [
+"LINK-OTHER"
+],
+"osaka-natural-history": [
+"LINK-OTHER"
+],
+"sakai-city-museum": [
+"LINK-OTHER"
+],
+"science-museum-tokyo": [
+"LINK-OTHER"
+],
+"sword-museum": [
+"LINK-OTHER"
+],
+"yebisu-brewery": [
 "LINK-OTHER"
 ]
 }

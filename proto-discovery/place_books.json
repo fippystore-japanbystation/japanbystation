@@ -328,7 +328,9 @@
     "mount-tsukuba": "-",
     "kinugawa-onsen": "nikko-pass-world-heritage-area-or-all-area-which-one-is-it-worth-it",
     "lake-mashu": "-",
-    "furano-ski": "-"
+    "furano-ski": "-",
+    "aqua-park-shinagawa": "-",
+    "sapporo-science-center": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1372,6 +1374,96 @@
         [
           "See the Teine ski day on Klook",
           "https://japanbystation.com/go/klook/teine-all-in"
+        ]
+      ]
+    },
+    "kaiyodo-miraiza": {
+      "t": "The Kaiyodo Figure Museum is on the Osaka Amazing Pass free list, along with the Osaka Castle Museum next door, so one pass day covers both.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "keitakuen": {
+      "t": "Keitakuen Garden is on the Osaka Amazing Pass free list, as are Tennoji Zoo and Tsutenkaku nearby, so it costs nothing extra on a pass day.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "nagai-botanical-garden": {
+      "t": "Nagai Botanical Garden is on the Osaka Amazing Pass free list, and the pass's subway rides get you to Nagai Station on the Midosuji Line.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "sakai-city-museum": {
+      "t": "Sakai City Museum is on the Osaka Amazing Pass free list, along with Sakai Plaza of Rikyu and Akiko across town.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "osaka-natural-history": {
+      "t": "The Osaka Museum of Natural History is on the Osaka Amazing Pass free list, so it costs nothing extra on a pass day.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "osaka-fine-arts": {
+      "t": "The Osaka City Museum of Fine Arts is on the Osaka Amazing Pass free list, as is Keitakuen Garden beside it in Tennoji Park.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "sword-museum": {
+      "t": "Ryogoku Station is on the Toei Oedo Line, which the Tokyo Subway Ticket covers, along with every Tokyo Metro line.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "science-museum-tokyo": {
+      "t": "Kudanshita is on the Tozai, Hanzomon and Toei Shinjuku lines, all covered by the Tokyo Subway Ticket for a day of hopping around central Tokyo.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "kyoto-railway-museum": {
+      "t": "The Kyoto Railway Museum is one of the attractions you can pick with the Have Fun in Kansai Pass (choose 3 or 6 attractions around Osaka, Kyoto and Kobe, used within one week).",
+      "opts": [
+        [
+          "See the Have Fun in Kansai Pass on Klook",
+          "https://japanbystation.com/go/klook/kansai-fun-pass"
+        ]
+      ]
+    },
+    "yebisu-brewery": {
+      "t": "Ebisu Station is on the Hibiya Line, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on to the next stop.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
         ]
       ]
     }

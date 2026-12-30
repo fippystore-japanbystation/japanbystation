@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "kaiyodo-miraiza": "See 3,000 Anime and Monster Figures by Japan's Famous Figure Maker at Osaka Castle",
+ "keitakuen": "Stroll a Merchant Family's Pond Garden Hidden in Tennoji Park",
+ "nagai-botanical-garden": "Walk 24 Hectares of Gardens Round a Big Pond in South Osaka",
+ "sakai-city-museum": "See Japan's Giant Keyhole Tombs From the Air, Then the Finds Inside",
+ "yebisu-brewery": "Taste Beer Brewed Where Yebisu Was Born, in a Taproom Only Ebisu Has",
+ "sword-museum": "Look Closely at Gleaming Samurai Swords in a Quiet Ryogoku Museum",
+ "science-museum-tokyo": "Spend a Cold Day on Four Floors of Hands-On Science by the Imperial Palace",
+ "aqua-park-shinagawa": "Watch an Aquarium Light Show Two Minutes From Shinagawa Station",
+ "sapporo-science-center": "Feel Minus 30°C, Then Lie Back Under Hokkaido's Biggest Planetarium",
  "kimono-rental-osaka": "Dress Up in a Kimono and Spend the Day Walking Osaka in It",
  "kamigata-ukiyoe": "See Osaka's Own Kabuki Woodblock Prints Beside Hozenji's Lantern Lane",
  "sakai-rishonomori": "Drink Matcha in Sen no Rikyu's Home Town and Learn How Tea Began",
@@ -318,6 +327,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "kaiyodo-miraiza": dict(walk="About 15 min on foot from JR Morinomiya, Osakajo-koen or Tenmabashi Station"),
+ "keitakuen": dict(walk="About 5 min on foot from Tennoji Station"),
+ "nagai-botanical-garden": dict(walk="About 800 m on foot from Nagai Station Exit 3 (Midosuji Line)"),
+ "sakai-city-museum": dict(walk="About 6–7 min on foot from JR Mozu Station"),
+ "yebisu-brewery": dict(walk="About 8 min on foot from JR Ebisu Station; 10 min from the Hibiya Line station"),
+ "sword-museum": dict(walk="About 5 min on foot from Ryogoku Station Exit A1 (Toei Oedo Line); 7 min from JR Ryogoku"),
+ "science-museum-tokyo": dict(walk="About 8 min on foot from Kudanshita Station Exit 2"),
+ "aqua-park-shinagawa": dict(walk="About 2 min on foot from Shinagawa Station (Takanawa exit)"),
+ "sapporo-science-center": dict(walk="In front of Exit 1 of Shin-Sapporo Station (Tozai Line); 5 min from JR Shin-Sapporo"),
  "kimono-rental-osaka": dict(walk="About 3 min on foot from Nippombashi Station Exit 5"),
  "kamigata-ukiyoe": dict(walk="About 5 min on foot from Namba Station (Namba Walk Exit 16)"),
  "sakai-rishonomori": dict(walk="About 1 min on foot from Shukuin Station (Hankai tram); 10 min from Nankai Sakai Station"),

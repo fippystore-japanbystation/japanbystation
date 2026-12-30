@@ -495,10 +495,6 @@
   "Ueno Zoo is Japan's first zoo, opened in 1882, inside Ueno Park next to Tokyo's big museums. It's a gentle family day out in the middle of the city, with strollers to rent and nursing rooms, and it pairs with the National Museum of Nature and Science across the park.",
   "Adults pay ¥600, and children up to the end of elementary school go free. It's open 9:30–17:00 and closed on Mondays and over New Year; go in the morning, as some animals go in before closing. Note that the zoo keeps no giant pandas at the moment. It's by Ueno Station's Park Exit."
  ],
- "kahaku": [
-  "The National Museum of Nature and Science in Ueno Park is Tokyo's big science museum: dinosaur skeletons, a hall of stuffed animals and a gallery on Japan's nature and history fill an afternoon easily. It's an indoor day for children on a cold or grey day.",
-  "Adults pay ¥630, and high-school students and younger are free. It's open 9:00–17:00 and closed on Mondays. With Ueno Zoo across the park, two big sights cost a family of two adults and two children ¥2,460 in all. It's a short walk from Ueno Station's Park Exit."
- ],
  "sumida-aquarium": [
   "Sumida Aquarium sits inside Tokyo Skytree Town at the foot of the tower, a modern indoor aquarium with penguins and a giant spider crab. It's an easy pairing with the Skytree decks on a rainy day.",
   "Adults pay ¥2,700 and children ¥1,400 (¥900 from age 3, under-3s free). What you pay for is the timing: it's open until 20:00 with entry until 19:00, so it works after a museum day or on a Monday when Ueno is shut. Check the next feeding time on its homepage and plan around it."
@@ -1995,5 +1991,45 @@
  "furano-ski": [
   "A big ski area above the town of Furano in central Hokkaido, with two zones: one reached by a large ropeway and the other by a long gondola for stronger skiers. Runs go from gentle beginner slopes, the longest about 1.9 km, to steep 34° pitches, and there's night skiing in the late afternoon and evening.",
   "If someone in your group doesn't ski, there's snow rafting, tubing, snowmobiles and dog sledding nearby. Children 12 and under ski on a free lift ticket. In winter there's no direct train, so most people come on the ski bus from Sapporo or the bus from New Chitose Airport."
+ ],
+ "kaiyodo-miraiza": [
+  "A museum of more than 3,000 figures by Kaiyodo, the Osaka company behind many of Japan's best-known figures, in the basement of the historic MIRAIZA OSAKA-JO building in front of Osaka Castle's keep. Special-effects heroes and monsters, anime characters and animals fill ten themed areas, with box dioramas made by the museum.",
+  "It's indoors and steps from the keep, so it fits neatly into a castle visit on a cold or wet day, and the free-area shop has a big capsule-toy corner. It's free with the Osaka Amazing Pass; closing days are irregular, so check before you go."
+ ],
+ "keitakuen": [
+  "A classic Japanese strolling garden made for the Sumitomo merchant family and later given to Osaka City: a large pond with an island, wooded hills, stepping stones, bridges and a teahouse, designed by the gardener behind Kyoto's Maruyama Park.",
+  "It's tucked inside Tennoji Park, five minutes from Tennoji Station, so it's a quiet hour between Abeno Harukas, the zoo and Shinsekai. Entry is small change, children are free, and it's free with the Osaka Amazing Pass; it's closed on Mondays."
+ ],
+ "nagai-botanical-garden": [
+  "A large botanical garden in Nagai Park in south Osaka, about 24 hectares with some 1,200 kinds of plants in eleven themed gardens and water plants round a big pond.",
+  "It's a calm, open place for a walk away from the crowds, easy to reach on the Midosuji Line, with low entry and free entry for children; it's also free with the Osaka Amazing Pass. In winter it closes a little earlier, and it's shut on Mondays."
+ ],
+ "sakai-city-museum": [
+  "The city museum of Sakai stands right beside the Mozu tomb group, the giant keyhole-shaped burial mounds on the World Heritage list, including the one held to be Emperor Nintoku's. A free theater shows the mounds from the air on a 200-inch screen, which is the only way to grasp their size.",
+  "The paid galleries follow Sakai from the tomb-building age to its days as a rich merchant city famous for guns and knives. Entry is very cheap and free with the Osaka Amazing Pass, and it's a short walk from JR Mozu Station; pair it with the tomb itself or Sakai's knife shops."
+ ],
+ "sword-museum": [
+  "A museum that shows Japanese swords as works of art: polished blades from about a thousand years of sword-making, in specially made cases, run by the society that saved Japan's art swords after the war. A free ground-floor corner explains how a sword is made.",
+  "It's a quiet hour in Ryogoku, beside Kyu-Yasuda Garden and close to the sumo hall and the Hokusai Museum. Under-15s go free; it closes on Mondays and between exhibitions, so check the calendar before you go."
+ ],
+ "science-museum-tokyo": [
+  "A hands-on science museum in Kitanomaru Park, just north of the Imperial Palace: four floors of exhibits on science and technology made to be touched and tried, from bicycles to building and energy.",
+  "Many labels are in Japanese, but some rooms have English and children rarely need the words, which makes it a good warm pick for a cold or rainy day with kids. It's about eight minutes from Kudanshita Station."
+ ],
+ "aqua-park-shinagawa": [
+  "A city aquarium inside the Shinagawa Prince Hotel, two minutes from Shinagawa Station, built around light and sound: timed displays, a large jellyfish room, a merry-go-round of sea animals and a bar-café among coral tanks.",
+  "It's open late, so it works as an evening with kids or a date on a cold night, and as a stop before or after a Shinkansen. A couple of extra attractions cost a little more on top of entry."
+ ],
+ "sapporo-science-center": [
+  "Sapporo's hands-on science museum by Shin-Sapporo Station, with a snow-country twist: a play room kept at minus 30°C, plus exhibits on snow, auroras and space, and Hokkaido's largest planetarium dome.",
+  "It's a warm half-day with children when Sapporo's weather turns, and children up to junior high go free. The planetarium narration is in Japanese only; the museum closes on Mondays and some other days, so check before you go."
+ ],
+ "yebisu-brewery": [
+  "The home of Yebisu beer, in the part of Tokyo that took its name from the beer: a small history museum with an English audio guide, a working brewery inside, and a taproom pouring beers brewed on site, including one sold only here.",
+  "Entry is free and you pay by the glass, which makes it an easy, relaxed hour on a cold or rainy afternoon, with Ebisu Garden Place outside for dinner. It's a few minutes' walk from Ebisu Station and closes on Tuesdays."
+ ],
+ "kahaku": [
+  "The National Museum of Nature and Science in Ueno Park is Tokyo's big science museum: dinosaur skeletons, a hall of stuffed animals and a gallery on Japan's nature and history fill an afternoon easily. It's an indoor day for children on a cold or grey day.",
+  "Adults pay ¥630, and high-school students and younger are free. It's open 9:00–17:00 and closed on Mondays. With Ueno Zoo across the park, two big sights cost a family of two adults and two children ¥2,460 in all. It's a short walk from Ueno Station's Park Exit."
  ]
 }
