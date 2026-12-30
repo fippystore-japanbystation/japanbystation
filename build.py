@@ -2468,16 +2468,22 @@ const find = params => {
 };
 const missing = () => new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain', 'x-robots-tag': 'noindex' } });
 const go = (to, status) => new Response(null, { status, headers: { 'location': to, 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer-when-downgrade' } });
-const ask = request => {
+// 30 Dec (Ling 11:50: keep bots out of the click count, no extra tap for real people):
+// a browser jumps straight on by script; a program that only reads links never reaches the partner, so it is not counted.
+// Link-preview robots of the chat apps keep the plain 302, so DM preview cards look the same as before.
+const PREVIEW = /facebookexternalhit|facebookcatalog|Twitterbot|WhatsApp|TelegramBot|Slackbot|Discordbot|LinkedInBot|Pinterest/i;
+const cnDesk = request => {
   const c = (request.cf && request.cf.country) || request.headers.get('cf-ipcountry') || '';
   return c === 'CN' && !/Mobi|Android|iPhone|iPad/i.test(request.headers.get('user-agent') || '');
 };
 export function onRequestGet({ params, request }) {
   const { slug, to } = find(params);
   if (!to) return missing();
-  if (!ask(request)) return go(to, 302);
+  if (PREVIEW.test(request.headers.get('user-agent') || '')) return go(to, 302);
   const n = NAMES[slug.split('/')[0]] || 'the booking site';
-  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Continue to ${n}</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;background:#f7f5f0;color:#222;text-align:center}main{padding:24px}button{font:600 17px system-ui,sans-serif;background:#c8452d;color:#fff;border:0;border-radius:10px;padding:14px 26px;cursor:pointer}</style></head><body><main><p>You're leaving Japan by Station.</p><form method="post"><button type="submit">Continue to ${n}</button></form></main></body></html>`, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' } });
+  const wait = cnDesk(request);
+  const js = wait ? '' : `<script>(function(){var m=document.querySelector('main');function show(){m.style.visibility='visible'}if(navigator.webdriver){show();return}setTimeout(show,2500);location.replace(atob('${btoa(to)}'))})()</script>`;
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Continue to ${n}</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;background:#f7f5f0;color:#222;text-align:center}main{padding:24px}button{font:600 17px system-ui,sans-serif;background:#c8452d;color:#fff;border:0;border-radius:10px;padding:14px 26px;cursor:pointer}</style>${wait ? '' : '<noscript><style>main{visibility:visible!important}</style></noscript>'}</head><body><main${wait ? '' : ' style="visibility:hidden"'}><p>You're leaving Japan by Station.</p><form method="post"><button type="submit">Continue to ${n}</button></form></main>${js}</body></html>`, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer-when-downgrade' } });
 }
 export function onRequestPost({ params }) {
   const { to } = find(params);
@@ -2491,3 +2497,20 @@ open(os.path.join(OUT,"functions","go","[[path]].js"),"w").write(
  "const MAP = "+_json.dumps(_gomap_all,indent=0)+";\n"
  +_GOJS)
 print("go links (function):",len(_gomap_all))
+# 30 Dec: pages must not carry raw klook.tpx.lu links (programs that copy links from the page go straight to the partner). Known ones become our /go/ link.
+_rev={}
+for _k2,_u2 in _gomap_all.items():
+    if "tpx.lu/" in _u2: _rev.setdefault(_u2,"https://japanbystation.com/go/"+_k2)
+_nr=[0,set()]
+for _r,_d,_fs in os.walk(OUT):
+    if "functions" in _r.split(os.sep) or ".git" in _r.split(os.sep): continue
+    for _f in _fs:
+        if not _f.endswith((".html",".json")): continue
+        _p2=os.path.join(_r,_f); _t2=open(_p2,encoding="utf-8").read()
+        if "tpx.lu/" not in _t2: continue
+        def _sw(m):
+            if m.group(0) in _rev: _nr[0]+=1; return _rev[m.group(0)]
+            _nr[1].add(m.group(0)); return m.group(0)
+        _n2=re.sub(r"https://(?:klook\.)?tpx\.lu/[A-Za-z0-9]+",_sw,_t2)
+        if _n2!=_t2: open(_p2,"w",encoding="utf-8").write(_n2)
+print("raw partner links -> /go/:",_nr[0],"| no /go/ row yet:",sorted(_nr[1]))

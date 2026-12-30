@@ -3848,3 +3848,9 @@ Model to copy: reel/specs/niseko-ski-rental-3-things-to-know.json. Rules (grader
 - 30 Dec 08:38-11:31 MYT: 39 new Klook clicks, 31 of them in one hour (10:00-11:00 MYT). 45 clicks in all = 31 different links and 31 countries, nearly one click each (Mozambique, Uzbekistan, North Macedonia...), 25 Desktop / 20 "Mobile", 0 bookings = a bot that changes its country and pretends to be a phone. Neither "no China" nor "Mobile only" filters it.
 - Report clicks as: raw total + "likely bot" when many links get 1 click each from many countries inside an hour. Real signals = bookings, GA4 affiliate_click, and clicks on a link we sent by DM that day. Never call a day's raw clicks progress.
 - /go/ block unchanged (a check page for every country would cost real readers a tap; some guide pages also link to klook.tpx.lu directly).
+
+## /go/ LINKS JUMP BY SCRIPT (main chat 30 Dec 12:05; Ling: keep bots out, but no extra step for real people)
+- build.py _GOJS: a /go/ link now answers 200 with a tiny page that sends a browser straight to the partner (tested on iPhone Safari and Chrome: one tap, under half a second, Back works). A program that only copies links never reaches Klook. No script / automated browser / China desktop = the "Continue to" button. Chat-app preview robots still get a 302, so DM preview cards are unchanged.
+- CHECKING A /go/ LINK: 200 = fine, 404 = missing. A 302 check only works with user agent facebookexternalhit/1.1 (shows the target without opening it).
+- Raw klook.tpx.lu links on pages are changed to our /go/ link at the end of the build (91 on 30 Dec). Links in links.csv only; 8 others have no row yet (printed by the build).
+- A bot that runs a real browser can still get through. Judge: 31 Dec and 1 Jan reports, clicks per day against 30 Dec (45).
