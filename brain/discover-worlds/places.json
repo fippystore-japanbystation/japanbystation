@@ -1,5 +1,6 @@
 {
 "osaka":{
+ "sushi-class-osaka":{"good_from": 11, "good_to": 17, "best": 14, "minutes": 100, "name": "Sushi class"},
  "kizu-market":{"good_from": 6, "good_to": 10.5, "best": 7, "minutes": 60, "name": "Kizu Wholesale Market"},
  "osaka-central-market":{"good_from": 6, "good_to": 13, "best": 8.5, "minutes": 150, "name": "Osaka Central Market"},
  "kuromon":{"good_from": 9, "good_to": 16, "best": 9.5, "minutes": 90, "name": "Kuromon Market"},
@@ -65,6 +66,8 @@
  "awaji-hanasajiki":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 90, "name": "Awaji Hanasajiki", "area": "Awaji"}
 },
 "kyoto":{
+ "tea-ceremony-kyoto":{"good_from": 10, "good_to": 16, "best": 11, "minutes": 60, "name": "Tea ceremony in Gion"},
+ "rickshaw-arashiyama":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 30, "name": "Arashiyama rickshaw"},
  "fushimi-inari":{"good_from": 6, "good_to": 23, "best": 7, "minutes": 120, "name": "Fushimi Inari"},
  "kiyomizu-dera":{"good_from": 6, "good_to": 17, "best": 8, "minutes": 75, "name": "Kiyomizu-dera"},
  "arashiyama-bamboo":{"good_from": 6, "good_to": 17.5, "best": 7, "minutes": 30, "name": "Arashiyama bamboo grove"},
@@ -95,6 +98,9 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "sushi-class-tokyo":{"good_from": 11, "good_to": 17, "best": 14, "minutes": 100, "name": "Sushi class"},
+ "matcha-class-tokyo":{"good_from": 10, "good_to": 17, "best": 11, "minutes": 60, "name": "Matcha class"},
+ "rickshaw-asakusa":{"good_from": 9, "good_to": 16.5, "best": 10, "minutes": 30, "name": "Asakusa rickshaw"},
  "toyosu-market":{"good_from": 5, "good_to": 12, "best": 7, "minutes": 120, "name": "Toyosu Market"},
  "tsukiji":{"good_from": 8, "good_to": 13, "best": 9, "minutes": 90, "name": "Tsukiji Outer Market"},
  "sensoji":{"good_from": 6, "good_to": 22, "best": 7, "minutes": 60, "name": "Senso-ji"},
@@ -155,6 +161,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "sapporo-kokusai":{"good_from": 9, "good_to": 14, "best": 9, "minutes": 300, "name": "Sapporo Kokusai", "area": "Jozankei"},
  "sankaku-market":{"good_from": 6, "good_to": 16, "best": 8, "minutes": 60, "name": "Sankaku Market", "area": "Otaru"},
  "otaru-aquarium":{"good_from": 10, "good_to": 14.5, "best": 10, "minutes": 150, "name": "Otaru Aquarium", "area": "Otaru"},
  "sakaimachi":{"good_from": 9, "good_to": 17.5, "best": 13, "minutes": 90, "name": "Sakaimachi street", "area": "Otaru"},

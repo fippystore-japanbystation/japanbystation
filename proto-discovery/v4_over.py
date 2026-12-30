@@ -1,5 +1,12 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "sushi-class-tokyo": "Roll Your Own Sushi and Shape Nigiri in Asakusa, Then Eat It",
+ "sushi-class-osaka": "Roll Your Own Sushi and Shape Nigiri Near Dotonbori, Then Eat It",
+ "matcha-class-tokyo": "Whisk Your Own Bowl of Matcha With Real Tea Tools in Asakusa",
+ "tea-ceremony-kyoto": "Grind, Whisk and Drink Your Own Matcha at a Tea Ceremony in Gion",
+ "rickshaw-asakusa": "Ride a Rickshaw Through Asakusa's Back Streets From Kaminarimon",
+ "rickshaw-arashiyama": "Ride a Rickshaw Past the Bamboo and the River in Arashiyama",
+ "sapporo-kokusai": "Ski Deep Powder on Sapporo's Own Mountain, an Hour From the City",
  "awaji-hanasajiki": "Walk a Hilltop of a Million Yellow Flowers Above the Sea on Awaji Island",
  "kairakuen": "Walk Among 3,000 Plum Trees in One of Japan's Three Great Gardens",
  "shiretoko-ice-walk": "Float in the Frozen Sea Between Drift Ice Floes in a Dry Suit",

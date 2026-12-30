@@ -145,7 +145,8 @@ def picks(region, secs, STLL):
                             food=dict(ja=ja, cz=cz, cuisine=cz[0].title(), dishes=k.get("order", ""), meals=meals, nbh=nbh, where=where, lo="", pay=pay, reserve="", fam="", chk=k.get("checked", ""))))
     return out
 
-Q2 = {"fukuoka-yatai": ("中洲川端駅", "Pin at Nakasu-Kawabata Station; the riverside stalls are 5–8 min on foot"), "kizu-market": ("大国町駅", "Pin at Daikokucho Station; the market is 3 min from Exit 1"), "daruma-shinsekai": ("通天閣", "Pin at Tsutenkaku; the shop is a few minutes away"),
+Q2 = {"sushi-class-tokyo": ("浅草駅", "Pin at Asakusa Station; the class is at 2-17-9 Kaminarimon, about 1 min away"), "matcha-class-tokyo": ("浅草駅", "Pin at Asakusa Station; the class is at 2-17-9 Kaminarimon, about 1 min away"), "sushi-class-osaka": ("道頓堀", "Pin at Dotonbori; the class is nearby and its address comes with the booking"), "tea-ceremony-kyoto": ("祇園 東山区常盤町付近", "Pin in Gion; the tea room is at 169 Tokiwacho, Higashiyama-ku"),  # 30 Dec 12:20
+      "fukuoka-yatai": ("中洲川端駅", "Pin at Nakasu-Kawabata Station; the riverside stalls are 5–8 min on foot"), "kizu-market": ("大国町駅", "Pin at Daikokucho Station; the market is 3 min from Exit 1"), "daruma-shinsekai": ("通天閣", "Pin at Tsutenkaku; the shop is a few minutes away"),
       "kema-sakura": ("桜ノ宮駅", "Pin at JR Sakuranomiya Station, about 2 min from the park"), "teamlab-planets": ("新豊洲駅", "Pin at Shin-Toyosu Station, 3 min from Exit 1A"),
       "toy-museum": ("四谷三丁目駅", "Pin at Yotsuya-sanchome Station, not the museum door"),
       "sunamachi-ginza": ("北砂二丁目", "Pin in Kitasuna 2-chome, by the bus stop where the street starts")}

@@ -1216,6 +1216,78 @@
           "https://japanbystation.com/go/klook/atami"
         ]
       ]
+    },
+    "sushi-class-tokyo": {
+      "t": "Classes run at set times, so pick your date on Klook; you can add a sake set there too.",
+      "opts": [
+        [
+          "See sushi class dates on Klook",
+          "https://japanbystation.com/go/klook/sushi-class-tokyo"
+        ]
+      ]
+    },
+    "sushi-class-osaka": {
+      "t": "Classes run at set times, so pick your date on Klook; the meeting place near Dotonbori comes with the booking.",
+      "opts": [
+        [
+          "See sushi class dates on Klook",
+          "https://japanbystation.com/go/klook/sushi-class-osaka"
+        ]
+      ]
+    },
+    "matcha-class-tokyo": {
+      "t": "Klook sells this matcha class, so you can choose your date and time before you go.",
+      "opts": [
+        [
+          "See matcha class dates on Klook",
+          "https://japanbystation.com/go/klook/matcha-class-tokyo"
+        ]
+      ]
+    },
+    "tea-ceremony-kyoto": {
+      "t": "Klook sells this tea ceremony, with or without a kimono plan, so you can choose your time ahead.",
+      "opts": [
+        [
+          "See tea ceremony times on Klook",
+          "https://japanbystation.com/go/klook/tea-ceremony-kyoto"
+        ]
+      ]
+    },
+    "rickshaw-asakusa": {
+      "t": "The 12-minute ride is walk-up only, but longer Ebisuya rides can be booked ahead on Klook.",
+      "opts": [
+        [
+          "See Asakusa rickshaw rides on Klook",
+          "https://japanbystation.com/go/klook/rickshaw-asakusa"
+        ]
+      ]
+    },
+    "rickshaw-arashiyama": {
+      "t": "Longer Ebisuya rides in Arashiyama can be booked ahead on Klook, so you're not waiting at the stand.",
+      "opts": [
+        [
+          "See Arashiyama rickshaw rides on Klook",
+          "https://japanbystation.com/go/klook/rickshaw-arashiyama"
+        ]
+      ]
+    },
+    "sapporo-kokusai": {
+      "t": "No car? There's a day trip from Sapporo with the transfer and rental gear (ski wear, skis and boots), and an optional beginner lesson.",
+      "opts": [
+        [
+          "See the Sapporo Kokusai day trip on Klook",
+          "https://japanbystation.com/go/klook/kokusai-ski-day"
+        ]
+      ]
+    },
+    "glion-museum": {
+      "t": "GLION MUSEUM is on the Osaka Amazing Pass free list, so it's worth it on a day you also use the pass for boats and towers.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
     }
   }
 }
