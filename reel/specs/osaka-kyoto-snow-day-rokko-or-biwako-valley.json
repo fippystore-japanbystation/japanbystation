@@ -1,0 +1,236 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "osaka-kyoto-snow-day-rokko-or-biwako-valley",
+ "dm_early": true,
+ "keyword": "OSAKASNOW",
+ "guide": "discover/osaka/snow",
+ "series": "Osaka this winter",
+ "angle": "O1",
+ "dm_reason": "someone in Osaka or Kyoto who wants a day in the snow gets both places with how to get there, prices, what's open and where to book the Rokko snow park ticket with sled or ski rental",
+ "emph": [
+  "Rokko",
+  "Biwa",
+  "snow"
+ ],
+ "pronounce": [
+  "Rokkosan",
+  "Rokko",
+  "Biwako",
+  "Biwa",
+  "Arima",
+  "Onsen",
+  "Kobe"
+ ],
+ "hook": {
+  "tag": "OSAKA THIS WINTER",
+  "lines": [
+   "Want snow near Osaka or Kyoto?",
+   "2 places you can do in a day"
+  ],
+  "short": "Snow day|from Osaka|or Kyoto"
+ },
+ "cover": {
+  "title": "Want snow near Osaka or Kyoto?|[2 places you can do in a day]",
+  "category": "OSAKA THIS WINTER",
+  "color": "sky",
+  "clip": "s3_35803559.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:35803559 busy, bright snow area at a Japanese ski resort, people walking with boards",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "s3_35803559.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Real snow is about an hour's drive from Osaka.",
+     "Real snow is about an hour's drive from Osaka."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "s3_19197543.mp4",
+     4.0
+    ],
+    [
+     "s3_19197544.mp4",
+     0.0
+    ],
+    [
+     "s3_35803561.mp4",
+     0.0
+    ],
+    [
+     "s3_15352602.mp4",
+     0.0
+    ],
+    [
+     "s3_15985936.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Rokkosan Snow Park",
+    "small": "On Mount Rokko, above Kobe"
+   },
+   "clauses": [
+    [
+     "First, Rokkosan Snow Park sits on Mount Rokko, right above Kobe.",
+     "First, Rokkosan Snow Park sits on Mount Rokko, right above Kobe."
+    ],
+    [
+     "It has two gentle ski slopes, and Snow Land, where kids sled and build snowmen without skis.",
+     "It has two gentle ski slopes, and Snow Land, where kids sled and build snowmen without skis."
+    ],
+    [
+     "Entry is two thousand eight hundred yen, and half that from age three.",
+     "Entry is ¥2,800, and half that from age 3."
+    ],
+    [
+     "Without a car, a day tour adds Arima Onsen's hot springs afterwards.",
+     "Without a car, a day tour adds Arima Onsen's hot springs afterwards."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "s3_35062148.mp4",
+     0.0
+    ],
+    [
+     "s3_34671698.mp4",
+     0.0
+    ],
+    [
+     "s3_15459559.mp4",
+     0.0
+    ],
+    [
+     "s3_30754957.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Biwako Valley",
+    "small": "Snow above Lake Biwa"
+   },
+   "clauses": [
+    [
+     "Second, Biwako Valley is about an hour and a half from Osaka, and closer from Kyoto.",
+     "Second, Biwako Valley is about 1½ hours from Osaka, and closer from Kyoto."
+    ],
+    [
+     "A five-minute ropeway lifts you over eleven hundred metres, looking down on Lake Biwa.",
+     "A 5-minute ropeway lifts you over 1,100 metres, looking down on Lake Biwa."
+    ],
+    [
+     "The winter fee is five thousand yen, and covers the ropeway, the lifts and the terrace.",
+     "The winter fee is ¥5,000, and covers the ropeway, the lifts and the terrace."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "s3_20179800.mp4",
+     0.0
+    ],
+    [
+     "s3_38772219.mp4",
+     0.0
+    ],
+    [
+     "s3_11714622.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "A snow day, not a ski trip",
+    "small": "For first-timers and kids"
+   },
+   "clauses": [
+    [
+     "Third, these two are for a first time on snow, not a ski holiday.",
+     "Third, these two are for a first time on snow, not a ski holiday."
+    ],
+    [
+     "Rokko's snow is mostly machine-made, so check it's open on the morning you go.",
+     "Rokko's snow is mostly machine-made, so check it's open on the morning you go."
+    ],
+    [
+     "Both rent the gear, so bring warm clothes and gloves.",
+     "Both rent the gear, so bring warm clothes and gloves."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "s3_29715106.mp4",
+     0.0
+    ],
+    [
+     "s3_35803566.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Osaka snow day guide.",
+     "Comment DM for our Osaka snow day guide."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/osaka/snow/ and pl rokko-snow / biwako-valley (both read on official sites 30 Dec by main chat): Rokko ~1 h from Osaka by car, on Mt Rokko above Kobe, 2 gentle ski slopes + Snow Land, ¥2,800 junior high+ / ¥1,400 from 3, open to 7 Mar, mostly machine-made snow, day tour adds Arima Onsen; Biwako Valley ~1.5 h from Osaka, closer from Kyoto, ~5-min ropeway to 1,100 m+, ¥5,000 winter fee covers ropeway, lifts, terrace; for first time on snow and kids, not a ski holiday; both rent gear (PLAYBOOK O1 brief).",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: Rokko cable car + view over Kobe are real Kobe (Pexels Kobe series); no licensed winter photo of Biwako Valley exists on Commons/Pexels (Commons also rate-limited the sandbox), so its point runs on unlabelled Pexels ropeway/slope clips; no photos.",
+ "clip_sources": {
+  "s3_35803559": "pexels 35803559",
+  "s3_19197543": "pexels 19197543",
+  "s3_19197544": "pexels 19197544",
+  "s3_35803561": "pexels 35803561",
+  "s3_15985936": "pexels 15985936",
+  "s3_35062148": "pexels 35062148",
+  "s3_34671698": "pexels 34671698",
+  "s3_15459559": "pexels 15459559",
+  "s3_20179800": "pexels 20179800",
+  "s3_38772219": "pexels 38772219",
+  "s3_11714622": "pexels 11714622",
+  "s3_29715106": "pexels 29715106",
+  "s3_30754957": "pexels 30754957",
+  "s3_15352602": "pexels 15352602",
+  "s3_35803566": "pexels 35803566"
+ },
+ "caption": "Want snow near Osaka or Kyoto? 2 places you can do in a day ❄️🛷\nOsaka this winter\n\n1️⃣ Rokkosan Snow Park\nOn Mount Rokko, right above Kobe, about an hour's drive from Osaka. Two gentle ski slopes, plus Snow Land, where kids sled and build snowmen without skis. Entry is ¥2,800, and half that from age 3. Without a car, a day tour adds Arima Onsen's hot springs afterwards.\n\n2️⃣ Biwako Valley\nAbout 1½ hours from Osaka, and closer from Kyoto. A 5-minute ropeway lifts you over 1,100 metres, looking down on Lake Biwa. The winter fee is ¥5,000 and covers the ropeway, the lifts and the terrace.\n\n3️⃣ A snow day, not a ski trip\nThese two are for a first time on snow and for kids, not a ski holiday. Rokko's snow is mostly machine-made, so check it's open on the morning you go. Both rent the gear.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Osaka snow day guide.\n\n🎥 Video clips: Pexels.\n\n#osakawinter #kyotowinter #rokko #biwakovalley #snowjapan #osakawithkids"
+}

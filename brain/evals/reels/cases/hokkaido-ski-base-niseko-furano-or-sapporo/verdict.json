@@ -1,0 +1,20 @@
+{
+ "slug": "hokkaido-ski-base-niseko-furano-or-sapporo",
+ "spec": "reel/specs/hokkaido-ski-base-niseko-furano-or-sapporo.json",
+ "video": "reel/out/hokkaido-ski-base-niseko-furano-or-sapporo.mp4",
+ "why_in_set": "v3 run 30 Dec ~21:00 MYT: Hokkaido ski series H-C (pick your base: Niseko, Furano or day trips from Sapporo), kbyg-orig, dm_early; facts from /discover/hokkaido/ski/",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Niseko clips (gondola, slope, night skiing) and Niseko photo on the Niseko point, real Furano Commons photo on the Furano point, real Sapporo clip on the Sapporo point; other slope clips unlabelled"
+  },
+  "J2 facts only from the Discover page (main chat read the official sites 30 Dec)": {
+   "pass": true,
+   "why": "every number is on the page or its place files (¥13,500 to 28 Feb, ~3 h 33 min bus, Hirafu night 16-19, Furano kids free / ¥9,000, Teine ~40 min, Kokusai bus+lift ¥9,800)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "skiers wide or from behind; no child close-up"
+  }
+ }
+}

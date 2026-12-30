@@ -1,0 +1,244 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "hokkaido-ski-base-niseko-furano-or-sapporo",
+ "dm_early": true,
+ "keyword": "HOKKAIDOSKI",
+ "guide": "discover/hokkaido/ski",
+ "series": "Hokkaido this winter",
+ "angle": "H-C",
+ "dm_reason": "someone planning a Hokkaido ski trip gets all 5 resorts side by side (who each suits, how to get there from Sapporo or the airport, day prices) and where to book the pass, bus and gear",
+ "emph": [
+  "Niseko",
+  "Furano",
+  "Sapporo"
+ ],
+ "pronounce": [
+  "Niseko",
+  "Furano",
+  "Hirafu",
+  "Teine",
+  "Kokusai",
+  "Sapporo",
+  "Chitose",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Niseko, Furano or Sapporo?",
+   "Pick your Hokkaido ski base"
+  ],
+  "short": "Niseko, Furano|or Sapporo?|Pick your base"
+ },
+ "cover": {
+  "title": "Niseko, Furano or Sapporo?|[Pick your Hokkaido ski base]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "nk_35803567.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:35803567 Niseko gondola above a busy slope, skiers and snowboarders moving",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "nk_35803567.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Where you sleep decides your whole Hokkaido ski trip.",
+     "Where you sleep decides your whole Hokkaido ski trip."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "nk_p31112561.jpg"
+    ],
+    [
+     "s3_35803566.mp4",
+     0.5
+    ],
+    [
+     "nk_35803565.mp4",
+     0.0
+    ],
+    [
+     "s3_34671698.mp4",
+     0.0
+    ],
+    [
+     "nk_30974925.mp4",
+     1.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Niseko: the full ski trip",
+    "small": "4 ski areas, 1 pass"
+   },
+   "clauses": [
+    [
+     "First, Niseko is for a trip where skiing is the main reason.",
+     "First, Niseko is for a trip where skiing is the main reason."
+    ],
+    [
+     "Its four ski areas share one pass, thirteen thousand five hundred yen a day until the end of February.",
+     "Its 4 ski areas share one pass, ¥13,500 a day until the end of February."
+    ],
+    [
+     "From New Chitose Airport, the bus takes about three and a half hours.",
+     "From New Chitose Airport, the bus takes about 3½ hours."
+    ],
+    [
+     "Grand Hirafu even has night skiing, from four to seven p m.",
+     "Grand Hirafu even has night skiing, from 4 to 7 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "s3p_furano.jpg"
+    ],
+    [
+     "s3_38772219.mp4",
+     0.0
+    ],
+    [
+     "s3_20179800.mp4",
+     0.0
+    ],
+    [
+     "s3_11714622.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Furano: good with children",
+    "small": "Kids 12 and under ski free"
+   },
+   "clauses": [
+    [
+     "Second, Furano is the easy pick for families.",
+     "Second, Furano is the easy pick for families."
+    ],
+    [
+     "Children twelve and under get a free lift ticket.",
+     "Children 12 and under get a free lift ticket."
+    ],
+    [
+     "Adults pay nine thousand yen a day in the main season.",
+     "Adults pay ¥9,000 a day in the main season."
+    ],
+    [
+     "Anyone who doesn't ski can try snow rafting, tubing or dog sledding.",
+     "Anyone who doesn't ski can try snow rafting, tubing or dog sledding."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "s3_31150436.mp4",
+     0.0
+    ],
+    [
+     "s3_15985936.mp4",
+     0.0
+    ],
+    [
+     "s3_30754957.mp4",
+     0.0
+    ],
+    [
+     "s3_32080785.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Or keep your Sapporo hotel",
+    "small": "Ski days, city nights"
+   },
+   "clauses": [
+    [
+     "Third, you can stay in Sapporo and ski on day trips.",
+     "Third, you can stay in Sapporo and ski on day trips."
+    ],
+    [
+     "Teine is the closest, about forty minutes away, with gentle slopes for beginners.",
+     "Teine is the closest, about 40 minutes away, with gentle slopes for beginners."
+    ],
+    [
+     "For powder, the reserved bus to Sapporo Kokusai with a lift ticket is nine thousand eight hundred yen.",
+     "For powder, the reserved bus to Sapporo Kokusai with a lift ticket is ¥9,800."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "s3_29715106.mp4",
+     0.0
+    ],
+    [
+     "s3_35803561.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido ski guide: five resorts, lift prices and where to book.",
+     "Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/hokkaido/ski/ and pl niseko-united / furano-ski / teine / sapporo-kokusai: Niseko United 4 areas on one All Mountain pass, ¥13,500/day 24 Dec-28 Feb, airport bus ~3 h 33 min to Hirafu (¥6,000, not said), Grand Hirafu night skiing 16:00-19:00; Furano kids 12 and under free lift tickets, ¥9,000/day main season, snow rafting/tubing/dog sledding; Teine ~40 min from Sapporo, Olympia gentle slopes; Kokusai reserved ski bus + lift ticket ¥9,800.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: Niseko gondola/slope/night-ski clips are real Niseko (Pexels series, earlier Niseko Reels); Sapporo brick building clip real; Furano photo real (Commons, public domain); other slope clips Pexels, unlabelled.",
+ "clip_sources": {
+  "nk_35803567": "pexels 35803567",
+  "nk_p31112561": "pexels photo 31112561 (Niseko road, Mt Yotei)",
+  "s3_35803566": "pexels 35803566",
+  "nk_35803565": "pexels 35803565",
+  "nk_30974925": "pexels 30974925",
+  "s3p_furano": "Commons: Furano Snow Resort view1.JPG, wakimasa, public domain",
+  "s3_38772219": "pexels 38772219",
+  "s3_20179800": "pexels 20179800",
+  "s3_11714622": "pexels 11714622",
+  "s3_31150436": "pexels 31150436",
+  "s3_15985936": "pexels 15985936",
+  "s3_30754957": "pexels 30754957",
+  "s3_32080785": "pexels 32080785",
+  "s3_29715106": "pexels 29715106",
+  "s3_35803561": "pexels 35803561",
+  "s3_34671698": "pexels 34671698"
+ },
+ "caption": "Niseko, Furano or Sapporo? Pick your Hokkaido ski base ⛷️🏔️\nHokkaido this winter\n\n1️⃣ Niseko: the full ski trip\nFor a trip where skiing is the main reason. Niseko United's 4 ski areas (Grand Hirafu, Hanazono, Niseko Village, Annupuri) share one All Mountain pass, ¥13,500 a day until the end of February. The bus from New Chitose Airport takes about 3½ hours, and Grand Hirafu has night skiing from 4 to 7 pm.\n\n2️⃣ Furano: good with children\nChildren 12 and under get a free lift ticket, and adults pay ¥9,000 a day in the main season. Anyone who doesn't ski can try snow rafting, tubing or dog sledding.\n\n3️⃣ Or keep your Sapporo hotel\nSki on day trips: Sapporo Teine is the closest, about 40 minutes away, with gentle slopes for beginners. For powder, the reserved bus to Sapporo Kokusai with a lift ticket is ¥9,800.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book.\n\n📷🎥 Photo: wakimasa (public domain) via Wikimedia Commons. Video clips and Niseko photo: Pexels.\n\n#niseko #furano #hokkaidoski #skitrip #japanski #familyski"
+}

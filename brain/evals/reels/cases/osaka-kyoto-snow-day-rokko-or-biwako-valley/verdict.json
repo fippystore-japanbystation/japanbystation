@@ -1,0 +1,20 @@
+{
+ "slug": "osaka-kyoto-snow-day-rokko-or-biwako-valley",
+ "spec": "reel/specs/osaka-kyoto-snow-day-rokko-or-biwako-valley.json",
+ "video": "reel/out/osaka-kyoto-snow-day-rokko-or-biwako-valley.mp4",
+ "why_in_set": "v3 run 30 Dec ~21:00 MYT: Osaka snow O1 (Rokkosan Snow Park or Biwako Valley), kbyg-orig, dm_early; facts from /discover/osaka/snow/",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Kobe / Rokko cable car clips on the Rokko point; no licensed winter Biwako Valley picture found, its point uses unlabelled Pexels ropeway/slope clips (card names the place)"
+  },
+  "J2 facts only from the Discover page (main chat read the official sites 30 Dec)": {
+   "pass": true,
+   "why": "¥2,800 / half from 3, Snow Land, machine-made snow, Arima tour, 1.5 h, 5-min ropeway to 1,100 m+, ¥5,000 fee: all on the page; never called a ski trip or powder"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "skiers wide or from behind; no child close-up"
+  }
+ }
+}

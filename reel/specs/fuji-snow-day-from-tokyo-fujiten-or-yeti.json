@@ -1,0 +1,246 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "fuji-snow-day-from-tokyo-fujiten-or-yeti",
+ "dm_early": false,
+ "keyword": "TOKYOSKI",
+ "guide": "discover/tokyo/ski",
+ "series": "Tokyo this winter",
+ "angle": "T3",
+ "dm_reason": "someone in Tokyo who wants a snow day with Mt Fuji gets all 5 ski and snow places with how long each takes, who each suits and where to book the bus tour, lesson or lift ticket",
+ "emph": [
+  "Fuji",
+  "north",
+  "south"
+ ],
+ "pronounce": [
+  "Fujiten",
+  "Kawaguchi",
+  "Fuji",
+  "Yeti"
+ ],
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Snow with Mt Fuji behind you?",
+   "2 places near Tokyo, and which to pick"
+  ],
+  "short": "Snow + Mt Fuji|from Tokyo|2 places"
+ },
+ "cover": {
+  "title": "Snow with Mt Fuji behind you?|[2 places near Tokyo, and which to pick]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "s3_35468483.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:35468483 snow-capped Mt Fuji in a clear blue sky, slow move",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "s3_35468483.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "From Tokyo, you can sled right below Mount Fuji.",
+     "From Tokyo, you can sled right below Mt Fuji."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "s3_40021021.mp4",
+     0.0
+    ],
+    [
+     "s3_15459559.mp4",
+     0.0
+    ],
+    [
+     "s3_32080785.mp4",
+     0.0
+    ],
+    [
+     "s3_41317179.mp4",
+     0.0
+    ],
+    [
+     "s3_41356100.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Fujiten: the north side",
+    "small": "About 2 hours from Tokyo"
+   },
+   "clauses": [
+    [
+     "First, Fujiten is on the north side of Mount Fuji, about two hours from Tokyo.",
+     "First, Fujiten is on the north side of Mt Fuji, about 2 hours from Tokyo."
+    ],
+    [
+     "Some of your group can ski or snowboard while the others sled.",
+     "Some of your group can ski or snowboard while the others sled."
+    ],
+    [
+     "Small children get their own snow area, with a moving walkway back up.",
+     "Small children get their own snow area, with a moving walkway back up."
+    ],
+    [
+     "The usual tour also stops at Lake Kawaguchi, where Fuji sits across the water.",
+     "The usual tour also stops at Lake Kawaguchi, where Fuji sits across the water."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "s3p_yeti.jpg"
+    ],
+    [
+     "s3_20179800.mp4",
+     0.0
+    ],
+    [
+     "s3_15352602.mp4",
+     0.0
+    ],
+    [
+     "s3_15985937.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Yeti: the south side",
+    "small": "About 2½ hours by bus"
+   },
+   "clauses": [
+    [
+     "Second, Yeti is a small resort on the south side, about two and a half hours by bus.",
+     "Second, Yeti is a small resort on the south side, about 2½ hours by bus."
+    ],
+    [
+     "Its main run is about one kilometre long, and gentle at the top.",
+     "Its main run is about 1 km long, and gentle at the top."
+    ],
+    [
+     "That makes it good for a first lesson, and kids get their own sled slope.",
+     "That makes it good for a first lesson, and kids get their own sled slope."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "s3_39890998.mp4",
+     0.0
+    ],
+    [
+     "s3_11714622.mp4",
+     0.0
+    ],
+    [
+     "s3_19757067.mp4",
+     0.0
+    ],
+    [
+     "s3_30754957.mp4",
+     0.0
+    ],
+    [
+     "s3_35803566.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Which one to pick",
+    "small": "It depends on who's coming"
+   },
+   "clauses": [
+    [
+     "Third, pick by who's coming with you.",
+     "Third, pick by who's coming with you."
+    ],
+    [
+     "Fujiten suits a group where not everyone skis, and the lake makes it a sightseeing day too.",
+     "Fujiten suits a group where not everyone skis, and the lake makes it a sightseeing day too."
+    ],
+    [
+     "Yeti suits first-timers, and its tours come with sledding, or a two-hour lesson with the gear.",
+     "Yeti suits first-timers, and its tours come with sledding, or a 2-hour lesson with the gear."
+    ],
+    [
+     "Snow came late this winter, so check which slopes are open before you book.",
+     "Snow came late this winter, so check which slopes are open before you book."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "s3_38772219.mp4",
+     0.0
+    ],
+    [
+     "s3_29715106.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo ski guide: five places and where to book.",
+     "Comment DM for our Tokyo ski guide: 5 places and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/tokyo/ski/ and pl fujiten / yeti: Fujiten north side of Mt Fuji ~2 h from Tokyo, ski/snowboard or sled, small children's area with sled slope + moving walkway, usual tour adds Oishi Park on Lake Kawaguchi; Yeti south slope ~2.5 h by bus, main run ~1 km gentle at top, good for first lesson, separate sled slope; tours: sledding, 2-hour beginner lesson with gear, or gear + lift pass; snow came late this winter (PLAYBOOK), check slopes before booking.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: Mt Fuji and Lake Kawaguchi clips real; 1 real Commons photo (Yeti, public domain); slope clips Pexels, unlabelled.",
+ "clip_sources": {
+  "s3_35468483": "pexels 35468483",
+  "s3_41317179": "pexels 41317179",
+  "s3_41356100": "pexels 41356100",
+  "s3p_yeti": "Commons: Snowtown Yeti.JPG, Ski Mania, public domain",
+  "s3_20179800": "pexels 20179800",
+  "s3_15352602": "pexels 15352602",
+  "s3_15985937": "pexels 15985937",
+  "s3_39890998": "pexels 39890998",
+  "s3_11714622": "pexels 11714622",
+  "s3_40021021": "pexels 40021021",
+  "s3_19757067": "pexels 19757067",
+  "s3_38772219": "pexels 38772219",
+  "s3_29715106": "pexels 29715106",
+  "s3_15459559": "pexels 15459559",
+  "s3_35803566": "pexels 35803566",
+  "s3_32080785": "pexels 32080785",
+  "s3_30754957": "pexels 30754957"
+ },
+ "caption": "Snow with Mt Fuji behind you? 2 places near Tokyo, and which to pick 🗻❄️\nTokyo this winter\n\n1️⃣ Fujiten: the north side\nAbout 2 hours from Tokyo. Some of your group can ski or snowboard while the others sled, and small children get their own snow area with a moving walkway back up. The usual tour also stops at Lake Kawaguchi, where Fuji sits across the water.\n\n2️⃣ Yeti: the south side\nA small resort about 2½ hours from Tokyo by bus. Its main run is about 1 km long and gentle at the top, good for a first lesson, and kids get their own sled slope.\n\n3️⃣ Which one to pick\nFujiten suits a group where not everyone skis, and the lake makes it a sightseeing day too. Yeti suits first-timers: its tours come with sledding, or a 2-hour lesson with the gear. Snow came late this winter, so check which slopes are open before you book.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo ski guide: 5 places, how long each takes and where to book.\n\n📷🎥 Photo: Ski Mania (public domain) via Wikimedia Commons. Video clips: Pexels.\n\n#mtfuji #fujiten #snowtokyo #japanwinter #tokyowithkids"
+}

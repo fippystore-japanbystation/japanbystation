@@ -127,6 +127,7 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - 30 Dec 16:20 MYT (recuts, same slugs): pexels 29195779 (tokyo-winter-how-many-days-v2, b, skyline at sunset, kept) · 35145857 (kobe-day-from-osaka-start-uphill-end-by-the-sea, d, Kobe harbour, kept) · Commons Cha Gayu 20141001 brightened → pexels 37473036 (nara-day-trip-eat-these-2-local-dishes, e, kept)
 - 30 Dec 20:20 MYT: pexels 15985937 (hokkaido-first-time-skiing, b, busy beginner area + chairlift, kbyg-orig, ski angle H-A) · 15985936 (tokyo-ski-day-trip-3-places, b, ski angle T1) · 20179798 (hokkaido-powder-from-sapporo, d, snowboarder in fresh snow, ski angle H-B)
 - 30 Dec 21:00 MYT: pexels 35119650 brightened (karuizawa-ski-from-tokyo, b, snowy fields past a train window, ski angle T2)
+- 30 Dec 21:00–21:40 MYT: nk 35803567 (hokkaido-ski-base-niseko-furano-or-sapporo, b, Niseko gondola over busy slope, ski angle H-C) · pexels 35468483 (fuji-snow-day-from-tokyo-fujiten-or-yeti, b, Fuji in blue sky, ski angle T3) · 35803559 (osaka-kyoto-snow-day-rokko-or-biwako-valley, b, bright busy snow area, ski angle O1)
 
 ### RESULTS ctaplan + days (decided 22 Dec 20:10 MYT, 4 days of data)
 - ctaplan Reels (5): Hokkaido days 3,275 views / 14.5 s / 7 DMs · Jan or Feb 2,808 / 14.2 s / 41 saves / 2 DMs · Tokyo days 1,835 / 9.7 s / 21 saves / 2 DMs · Kyoto 2 or 3 days 770 / 6.7 s / 2 DMs · Osaka 2 or 4 days 634 / 6.2 s / 1 DM.
