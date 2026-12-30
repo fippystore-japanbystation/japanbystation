@@ -56,3 +56,5 @@ OPEN for later (big + touches people): 909 million people without secure water (
 PLAN 1 Jan Reels: weight-loss drug price halves (open with who loses: the people selling snacks); 18:00 = WATER, follow-up of El Nino (which places may run short in 2027, 909 million people without secure water; verify); two more by 12b / 12e / 12g.
 
 NEXT EPISODE (Ling, 30 Dec 18:41: tonight's mirror text stays as it is; the explain-first version is kept "for the next one, change it a little into another episode"): REEL on mirror bacteria, 1-2 minutes, 1 Jan 2027 (one of the two open slots, not 18:00). Source text: brain/news/example-mirror.txt. Order by GUIDE 12j: two hands and a glove -> what a mirror bacterium is -> why they wanted it (medicine) -> what if it gets out -> why 38 scientists said stop -> how sure is it. New title and first sentence, not those of 30 Dec, e.g. 「從鏡子裡走出來的細菌，誰擋得住？」. Do NOT queue the text itself again.
+
+CHANGE 30 Dec 18:49: Ling finds mirror bacteria maybe too complicated: the Reel is NOT made on 1 Jan unless he chooses it. The two open slots of 1 Jan go to the topics he picks from survey round 4 (no answer by 13:42: no 1 and no 2).

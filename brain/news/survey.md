@@ -9,6 +9,9 @@ How (about 15 minutes, once each morning with the 09:15 report):
 5. Never translate, never keep their order, title, picture or jokes. New facts, own structure, own opinion. Name the original research where its figures are used.
 6. Save the round below, at most 3 picks; max 1 Reel and 1 text a day from the survey (Ling, 28 Dec 09:14). Compare its results with our normal posts after a week.
 
+**NEW RULE (Ling, 30 Dec 18:49; replaces "once a day" and "at most 3 picks"):** TWO rounds a day, in his chat: 09:15 (with the report) and 20:15. Look at what is hot in English in the last 1-2 days (many likes, views, comments), choose the good ones, tell him in simple Chinese (what happened in one line, real numbers, our different angle, a proposed title), about 5 topics, numbered. HE DECIDES which are made; he answers with numbers. No answer by 13:42: make the ones marked first choice, together with the topics he already approved, and say so. Simple topics that everybody understands at once: mirror bacteria was "maybe too complicated, some people do not know it".
+Tools: vidIQ searches vidiq_x_trending_post_search and vidiq_reddit_trending_post_search (publishedWithin day, sort likes/score; 5 credits each, about 3-4 a round; the plan has 150 a cycle, check the balance; research only, never publish with it) + X accounts in the built-in browser + web search for the facts. Leave out politicians' quarrels, race, religion, rumours. Many viral posts are half true: verify before proposing and say what is not proven.
+
 ## 28 Dec 2026 (round 1)
 | Post | Numbers | Same account otherwise | Our angle | Status |
 |---|---|---|---|---|
@@ -34,3 +37,13 @@ Not for us: Fed bets, Burry, options, Cuba drone pictures.
 | Heat that cities saw once in ten years could come several times a year by 2100 (highest in Asia and Africa) | earth.com 29 Dec | Which cities first, what they already do; sequel to El Nino | MADE: Reel 31 Dec 18:00 (joined with the Met Office forecast for 2027) |
 | AI companies pay up to US$295,000 for people who win over residents near data centres | Tom's Hardware 29 Dec | When a machine needs neighbours' permission | PICK: text 31 Dec or 1 Jan |
 Reserve: economists who doubted it now say AI slows entry-level hiring (Stanford December update, AI-Weekly 29 Dec).
+
+## 30 Dec 2026 (round 4, 18:50; X + Reddit by likes)
+| No | Story | Numbers | Our angle | Status |
+|---|---|---|---|---|
+| 1 | AI checks research papers and finds suspicious numbers, cancer and Alzheimer papers among them; NIH will refer cases to investigators; Harvard Dataverse offline since 22 Dec | X 401K views, 19K likes; 240K, 11K | Did patients rely on wrong research? What a normal person can still trust. NOT proven: that the databases were closed to hide fraud (Harvard says security, back in January) | PROPOSED, first choice |
+| 2 | South Korea: 398,000 foreigners' visa / K-ETA records probably leaked, passport numbers (ministry, 29 Dec) | X 188K views, 692 reposts | Have you been to Korea? What a thief can do with a passport number, what to check | PROPOSED, first choice |
+| 3 | Flossie, the oldest living cat, 31 | Reddit 76K points (no 1) | How she got so old, two owners died before her; ending about parents and time | PROPOSED |
+| 4 | Japanese train staff point and call: said to cut mistakes by up to 85% | Reddit 12K points | Did I lock the door? A trick for forgetful people; verify the 85% study | PROPOSED |
+| 5 | Young people's office hiring falls with AI: France -28% aged 21-29 (Reuters) | X 192K views | Parents: what should children study now? | PROPOSED |
+Not proposed: Cuba air strike (big, but war and politics; ask), Netanyahu house, Gemini code theft (AI model, but something happened: reserve), "black hole star", human origins thread (racist use).
