@@ -18,7 +18,9 @@ H = {
 "kitaichi-glass": dict(holnote="Listed as having no regular closing day, but no New Year schedule is published. Check before visiting between 28 Dec and 5 Jan."),
 "music-box-museum": dict(holnote="Listed as open every day; travel listings don't cover New Year closures. Check before visiting between 28 Dec and 5 Jan."),
 "canal-cruise": dict(holnote="Our guide has no sailings on 1 January (restarting 2 January). Last season it also stopped on 31 December, so check before booking those days."),
-"tenguyama": dict(hours="Winter 9:00–20:00, last car up 19:48", holnote="Our guide: shorter hours over New Year (exact times not published yet). Check before visiting."),
+"tenguyama": dict(hours="Winter 9:00–20:00, last car up 19:48", src_url="https://tenguyama.ckk.chuo-bus.co.jp/en/hours-and-fees/", hol=["2026-12-28", "2027-01-05", "https://tenguyama.ckk.chuo-bus.co.jp/en/hours-and-fees/"],
+    special=[["2026-12-31", "2026-12-31", "Last car up 16:48, last car down 17:00"], ["2027-01-01", "2027-01-01", "Last car up 15:48, last car down 16:00"], ["2027-01-02", "2027-01-03", "Last car up 16:48, last car down 17:00"]],
+    holnote="Official: on 31 December and 2–3 January the last car up is 16:48 (down 17:00); on 1 January 15:48 (down 16:00). Other winter days 19:48."),  # audit 31 Dec: read on the operator's hours page
 "otaru-art-base": dict(weekly=[[3, "2026-11-01", "2027-04-30"]], status="partial", hours="About 10:00–16:00 in winter (sources differ)",
     holnote="Closed on Wednesdays from November to April (when a Wednesday is a holiday it opens and closes the next day). Closed over New Year; exact dates not published."),
 "takinami": dict(hol=["2026-12-28", "2027-01-05", ""], special=[["2026-12-31", "2027-01-03", "Special New Year hours"]], holnote="Our guide: closed only on 1 January, with special hours over New Year."),
@@ -55,3 +57,23 @@ H = {
     holnote="Official: open through New Year with shorter hours on 31 December–3 January (last season: last car up 17:30, observatory to 19:00)."),
 "hakodate-asaichi": dict(holnote="Open all year, but each shop sets its own days off; many take a break around 1 January."),
 }
+
+# audit 31 Dec 2026 (run 34): New Year closing days read on each place's OWN site today. These places said "closed over New Year"
+# without dates, so the walks offered them as "good now" on 31 Dec – 3 Jan.
+_NY31 = {
+ "railway-museum": dict(closed=[["2026-12-28", "2027-01-01"]], src_url="https://www.railway-museum.jp/news/pdf/20261206_3.pdf",
+    holnote="Official: open until 27 December 2026 and again from 2 January 2027."),
+ "science-museum-tokyo": dict(closed=[["2026-12-28", "2027-01-03"]], src_url="https://www.jsf.or.jp/guide/",
+    holnote="Official: closed 28 December to 3 January, and on some Wednesdays."),
+ "osaka-science-museum": dict(closed=[["2026-12-28", "2027-01-04"]], src_url="https://www.sci-museum.jp/info/calendar/",
+    holnote="Official: closed from 28 December to 4 January."),
+ "cup-noodles": dict(closed=[["2026-12-28", "2027-01-02"], ["2027-01-12", "2027-01-15"]], src_url="https://www.cupnoodles-museum.jp/en/osaka_ikeda/news/18182/",
+    holnote="Official: closed 28 December to 2 January for New Year, and 12–15 January 2027 for maintenance."),
+ "okinawa-prefectural-museum": dict(closed=[["2026-12-28", "2027-01-04"]], src_url="https://okimu.jp/guide/information/",
+    holnote="Official: closed 29 December 2026 to 3 January 2027; 28 December and 4 January are Mondays, its weekly closing day."),
+ "osaka-fine-arts": dict(closed=[["2026-12-28", "2027-01-04"]], src_url="https://www.osaka-art-museum.jp/information",
+    holnote="Official: closed 28 December to 4 January (the museum says the dates can change by year)."),
+}
+for _k, _v in _NY31.items():
+    _h = H.setdefault(_k, {}); _h["closed"] = list(_h.get("closed", [])) + _v["closed"]
+    _h["hol"] = ["2026-12-28", "2027-01-05", _v["src_url"]]; _h["src_url"] = _v["src_url"]; _h["holnote"] = _v["holnote"]

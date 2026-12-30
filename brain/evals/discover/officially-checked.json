@@ -95,9 +95,9 @@
   "found": "ok (30 cm; 3 courses + Snowland open)"
  },
  "tenguyama": {
-  "on": "2026-12-30",
+  "on": "2026-12-31",
   "url": "https://tenguyama.ckk.chuo-bus.co.jp/en/hours-and-fees/",
-  "found": "ok on normal days (28 Nov 2026 - 28 Mar 2027, last car up 19:48, every 12 min, 2,000 yen return); MISSING on our page: New Year hours, 31 Dec and 2-3 Jan last car up 16:48, 1 Jan 15:48, while the card says 'last car up 19:48 in winter'"
+  "found": "New Year hours were missing on our page: last car up 16:48 on 31 Dec and 2-3 Jan, 15:48 on 1 Jan (normal winter days 19:48, every 12 min, 2,000 yen: right). Fixed 31 Dec (watch-out, summary, special hours, walk hours by date)"
  },
  "fukagawa-fudoson": {
   "on": "2026-12-30",
@@ -135,9 +135,9 @@
   "found": "ok (opened 23 Dec 2026, 9:00-16:00, 200 m tube course 'date not set', family slope fully open from 29 Dec); the 2,000 yen ski shuttle is not on this page, not confirmed"
  },
  "teine": {
-  "on": "2026-12-30",
+  "on": "2026-12-31",
   "url": "https://sapporo-teine.com/snow/lift-time",
-  "found": "STALE on our page: 'prices weren't published when we checked (13 December)'. Official 2026-27: Snow-Land 2,300 yen, Debut Escalator ticket 2,300 yen, Snow Play pass 3,900 yen (both), adult 1-day lift 9,800 yen at the window / 8,800 online from 19 Dec to 7 Mar; Snow-Land mid-December to 7 March, 10:00-15:00, tubes from age 4 (also https://sapporo-teine.com/snow/park/beginner-area)"
+  "found": "stale 'prices weren't published' fixed 31 Dec: Snow-Land 2,300 yen, Debut Escalator 2,300 (counter only), Snow Play 3,900 (counter only), adult 1-day lift 9,800 counter / 8,800 online 19 Dec-7 Mar; Shirakaba No. 1 to 20:00, last ride 19:40 (also https://sapporo-teine.com/snow/lang/en/tickets/)"
  },
  "kaiyodo-miraiza": {
   "on": "2026-12-31",
@@ -166,8 +166,8 @@
  },
  "science-museum-tokyo": {
   "on": "2026-12-31",
-  "url": "https://www.gotokyo.org/en/spot/435/index.html",
-  "found": "ok (new place, written from this page)"
+  "url": "https://www.jsf.or.jp/guide/",
+  "found": "ok (9:30-16:50, last entry 16:00, adults 950 yen); New Year dates were missing: closed 28 Dec-3 Jan, some Wednesdays"
  },
  "aqua-park-shinagawa": {
   "on": "2026-12-31",
@@ -183,5 +183,30 @@
   "on": "2026-12-31",
   "url": "https://gltjp.com/en/directory/item/11224",
   "found": "ok (new place, written from this page)"
+ },
+ "railway-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.railway-museum.jp/news/pdf/20261206_3.pdf",
+  "found": "New Year dates were missing: open to 27 Dec 2026, again from 2 Jan 2027 (closed 28 Dec-1 Jan). Only the New Year days were read"
+ },
+ "osaka-science-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.sci-museum.jp/info/calendar/",
+  "found": "New Year dates were missing: closed 28 Dec-4 Jan. Only the closing days were read"
+ },
+ "cup-noodles": {
+  "on": "2026-12-31",
+  "url": "https://www.cupnoodles-museum.jp/en/osaka_ikeda/news/18182/",
+  "found": "New Year dates were missing: closed 28 Dec-2 Jan, and 12-15 Jan 2027 for maintenance. Only the closing days were read"
+ },
+ "okinawa-prefectural-museum": {
+  "on": "2026-12-31",
+  "url": "https://okimu.jp/guide/information/",
+  "found": "ok (9:00-18:00, Fri-Sat to 20:00, permanent exhibition 530 yen); New Year dates were missing: closed 29 Dec 2026-3 Jan 2027, plus Mondays 28 Dec and 4 Jan"
+ },
+ "osaka-fine-arts": {
+  "on": "2026-12-31",
+  "url": "https://www.osaka-art-museum.jp/information",
+  "found": "ok (9:30-17:00, last entry 16:30, closed Mondays; Keitakuen combined ticket 600 yen); New Year dates were missing: 28 Dec-4 Jan (the page says dates can change by year)"
  }
 }

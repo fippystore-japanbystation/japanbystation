@@ -175,6 +175,10 @@ for p in places:
     if h.get("holnote"): a["holnote"]=h["holnote"]
     a["holchk"]=HCHK
     if h.get("src_url") or h.get("hol"): a["checked"]=HCHK
+# DISCOVER AUDIT: FACTS FIRST (30 Dec): a place read on its official page carries that page and the date (brain/evals/discover/officially-checked.json)
+try:
+    _OC=json.load(open("/home/claude/jbs-studio/brain/evals/discover/officially-checked.json",encoding="utf-8"))
+except Exception: _OC={}
 st={k:dict(n=v,ll=G[k]) for k,v in STATIONS.items()}
 from hakodate_v23 import GAPS_HK
 # booking lines already approved for the DMs (keywords.json "book"), keyed by guide slug (Ling 17 Dec 09:51: affiliate in Discover)
@@ -364,6 +368,7 @@ def _audit_fix(places):
     # Ling 27 Dec 14:10: Christmas events are out of Discover (a separate page later). The 7 Christmas places are hidden
     # (make.py sends their old links to the city), and Christmas sentences leave the other places.
     XHIDE={"shiba-xmas","roppongi-xmas","midtown-lights","sky-xmas","tenshiba-xmas","munich-xmas","hakodate-xmas"}
+    XHIDE|={"ao-no-dokutsu"}   # audit 31 Dec: ended 27 Dec 2026 (check.py OVER); old links already open the Tokyo walk
     XKEEP={"blue-pond","santa-maria-cruise"}   # Biei's "Christmas Tree" is a tree; Santa Maria is a ship
     def _nox(t):
         if "Christmas" not in t or "Christmas and New Year" in t: return t
@@ -388,6 +393,19 @@ def _audit_fix(places):
                 if p["n"] not in p["al"]: p["al"].append(p["n"])
                 p["n"]=m.group(1)
 _audit_fix(places)
+# audit 31 Dec 2026: runs on ALL regions (the HOL loop above only sees Hokkaido; the other regions are added after it)
+from hol_def import _NY31
+for p in places:
+    a=p.get("av")
+    if not a: continue
+    h=_NY31.get(p["id"])
+    if h and p.get("region")!="hokkaido":
+        a["closed"]=(a.get("closed") or [])+[c for c in h["closed"] if c[:2] not in [x[:2] for x in (a.get("closed") or [])]]
+        a["hol"]=["2026-12-28","2027-01-05",h["src_url"]]; a["src_url"]=h["src_url"]; a["holnote"]=h["holnote"]
+    o=_OC.get(p["id"])
+    if o and o.get("url"):
+        if not a.get("src_url"): a["src_url"]=o["url"]
+        if (a.get("checked") or "")<o["on"]: a["checked"]=o["on"]
 json.dump(dict(places=places,guides=guides,stations=st,fromt=FROMT,gaps={"hakodate":GAPS_HK},books=BOOKS),open("/home/claude/proto/site/data.json","w"),ensure_ascii=False,separators=(",",":"))
 print(len(places),"places;",sum(1 for p in places if p["ll"]),"with coords;",sum(p["nment"] for p in places),"guide-section links;",len(guides),"guides indexed")
 

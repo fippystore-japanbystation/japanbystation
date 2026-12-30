@@ -47,7 +47,7 @@ INTRO = {
 "takino": ("Free entry, a free 200 m tube slide and free snowshoe loan on the edge of Sapporo. The tube course only opens once there's enough snow (last winter, 18 January), so check before you go.",
   ["Free entry and tube slide", "Tube course needs enough snow", "Ski Shuttle from central Sapporo from 26 Dec, ¥2,000"]),
 "teine": ("Beginner slopes, sledding and snow tubing about 40 minutes from Sapporo Station. The Olympia Zone at the bottom is built for first-timers and families, and the bunny slope has a moving walkway instead of a chairlift.",
-  ["About 40 min from Sapporo", "Snow play 10:00–15:00, ages 4+", "Mid-December to about mid-March"]),
+  ["About 40 min from Sapporo", "Snow play 10:00–15:00, ages 4+", "Snow-Land ¥2,300; with the moving walkway ¥3,900", "Mid-December to about mid-March"]),
 "tomamu-ice": ("A village built of ice that only exists after dark: an ice bar serving drinks in glasses of ice, and from 20 January an ice church and ice hotel. ¥600 entry, free for resort guests. Stay the night if you can: the last train back to Sapporo is 20:20.",
   ["20 Dec 2026 – 10 Mar 2027, 17:00–22:00", "¥600 · free for resort guests", "Last train back 20:20"]),
 "sounkyo-ice": ("Ice towers and tunnels by the river at Sounkyo Onsen, lit in colours until 21:30. It's about 110 minutes by bus from Asahikawa, so sleep in Sounkyo and ride the Kurodake Ropeway in the morning.",

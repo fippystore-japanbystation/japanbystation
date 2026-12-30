@@ -48,6 +48,6 @@ def risk(p):
     if p.get('ty')=='food': s-=3
     return s
 n=int(sys.argv[sys.argv.index('--next')+1]) if '--next' in sys.argv else 12
-L=sorted([p for p in P if p['id'] not in done and p.get('ty')!='station'],key=lambda p:(-risk(p),p['id']))
+L=sorted([p for p in P if p['id'] not in done and p.get('ty')!='station' and not p.get('hidden')],key=lambda p:(-risk(p),p['id']))
 print(f'\nNEXT {n} to read on their official site ({len(L)} left):')
 for p in L[:n]: print(f"{risk(p):3} {p['id']:32} {p['n'][:50]} | {(p.get('av') or {}).get('src_url') or 'no official page noted'}")

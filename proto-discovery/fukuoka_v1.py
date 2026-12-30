@@ -200,7 +200,7 @@ add("fukuoka-strawberry-picking", "Strawberry picking near Fukuoka (all you can 
     car=True, tt="Yame is south of Fukuoka city; farms are a drive from the nearest station, or go by day tour from Fukuoka",
     hl=["All you can eat for 30 to 60 minutes, depending on the farm", "Amaou strawberries only grow in Fukuoka", "Farms we checked: about ¥2,000 to ¥2,800 for adults, less for children", "In greenhouses, so rain is fine", "Other seasons: blueberries July and August, figs August to October"],
     av=A(open=[["2027-01-03", "2027-05-15"]], hours="Most farms open in the morning and stop when the ripe berries run out", price="About ¥2,000–2,800 for adults at the farms we checked, by farm and month", reserve="recommended", rnote="Many farms want a booking, and weekends fill up.", status="partial", checked="2026-12-30", src=SB, note="Seasons differ by farm: some open in December, many run to mid or late May."),
-    season="January to mid-May", months=[1, 2, 3, 4, 5], q="べんがら村 八女市", img=("/discover/art/pl-fukuoka-strawberry-picking.webp", "Photo: Masahiko OHKUBO, CC BY 2.0, via Wikimedia Commons (a farm on Awaji Island)"))
+    season="January to mid-May", months=[1, 2, 3, 4, 5], q="べんがら村 八女市", img=("/discover/art/pl-fukuoka-strawberry-picking-2.webp", "Photo: yuki5287, CC BY 2.0, via Wikimedia Commons"))
 
 # stations (no opening info)
 for sid, n, area, g, why, al, q in [
