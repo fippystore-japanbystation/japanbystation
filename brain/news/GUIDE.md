@@ -81,6 +81,7 @@ Ling's daily plan: 5 text posts + 4 Reels a day 27-29 Dec 2026, then 3 texts + 4
     HOW TO READ LING: his remarks are DIRECTIONS, not black and white rules ("总之不要以我说的话理解的太绝对，我不是非黑即白"). Shift the mix a little, keep the rest, never turn one remark into "only" or "never". Things already made stay (Taiwan pay, US$, malls, all fine). The firm line in this message is politician talk.
 12. NO interest-rate topics at all, any country (Ling, 23:43). The Bank of Japan text was taken off 27 Dec.
 13. 27 Dec 19:30 is now 'AI invents new materials' (done). So 28 DEC 08:30 needs ANOTHER story: a timely event of the last 48 hours, or the cell made of non-living parts.
+- **12n** (30 Dec 19:04): every Reel, also the ones already scheduled: after the spoken 「我的看法：…」 the ending question is 「你呢？你有什麼看法？／歡迎留言交流／也歡迎追蹤」 (replaces 「你怎麼看？」). A subject we already covered (e.g. Korea customs hack 26 Dec) is not told again: take the next question ("which country is next?", "will others follow?"). Predictions for the year ("2027 年，這 5 件事可能發生"): only with an institution's forecast behind each one, say how sure, tell Ling the list first, he decides.
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).

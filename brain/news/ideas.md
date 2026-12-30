@@ -63,3 +63,16 @@ REEL 1 Jan (Ling chose, 30 Dec 18:55): AI AUDITS RESEARCH PAPERS, deeper analysi
 Order (12j): what happened -> how AI finds it (same picture under two diseases, numbers from a random generator with seed 42) -> how many are real errors -> does it touch patients -> the rumour and what is known -> MY VIEW (12m) -> question.
 Ling's ending thought: if this happens more and more, people will trust less and less (he said "不信 AI"; I read it as: research, experts, and AI too, since AI also invents papers). My view to write: a mistake that is found is how science is supposed to work; the danger is the jump from "some papers are wrong" to "everything is fake", then people stop treatment that works. Trust should go to what was checked twice, not to a title, a journal or a machine. AI is a checker, it is also wrong two times in three here, so a person must look.
 PLAN 1 Jan: 10:00 weight-loss price cut; 14:15 AI audits research; 18:00 water after El Nino; 20:30 Korea passport leak (default) or his other choice.
+
+
+## 2027 predictions Reel (proposed to Ling 30 Dec 19:06, WAITING for his yes; planned 1 Jan 18:00 instead of the water Reel)
+1. 2027 hottest year on record (Met Office 1.58-1.82 C, central 1.70). Sure: high.
+2. Water rationing in a South-East Asian city Feb-Apr (FAO: inflows to several big reservoirs may fall below 10% of normal in Feb 2027; Selangor rationed in 2014). Medium-high.
+3. First rolling power cuts in the US blamed on AI data centres (PJM, 67m people, warning of 16 Dec: as early as summer 2027; 6.5 GW short 2027-28). Medium.
+4. Rice dearer, a country limits exports (El Nino harvests; India stopped exports in 2023; verify World Bank figure). Medium.
+5. An AI-assisted hack stops an important national service (Bloomberg "eight risks for 2027", 13 Dec; Korea hacked twice in a month). Medium-low: a risk, not a forecast.
+Spare: mass retractions after AI audits of papers.
+Ending: my view, then 「你呢？你覺得哪一個最可能？」. Verify every number again on the day.
+
+## Korea (1 Jan 20:30)
+Not a repeat of the 26 Dec customs text. Angle: second leak in a month (398,000 records, visa and entry sites, attacks from 13 Dec, figure provisional): which country's travel system is next, what a traveller can and cannot do.
