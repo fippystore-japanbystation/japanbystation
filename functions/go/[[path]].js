@@ -430,7 +430,10 @@ const MAP = {
 "klook/shiretoko-ice-walk": "https://klook.tpx.lu/oARJrLYK",
 "klook/railway-museum": "https://klook.tpx.lu/N9Ggsnrc",
 "klook/tomamu-ice": "https://klook.tpx.lu/RLwkxxfQ",
-"klook/raumen-museum": "https://klook.tpx.lu/WOLXNWzq"
+"klook/raumen-museum": "https://klook.tpx.lu/WOLXNWzq",
+"klook/noboribetsu-lake-toya-winter-things-to": "https://klook.tpx.lu/qxxaLJV2",
+"klook/noboribetsu-lake-toya-winter-things-to-2": "https://klook.tpx.lu/p0erHqYs",
+"klook/noboribetsu-lake-toya-winter-things-to-3": "https://klook.tpx.lu/zzt79xmN"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };

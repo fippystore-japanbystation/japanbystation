@@ -13274,6 +13274,72 @@
   },
   "region": "hokkaido"
  },
+ "TOYA": {
+  "url": "https://japanbystation.com/noboribetsu-lake-toya-winter-things-to-book",
+  "title": "Noboribetsu and Lake Toya in Winter: What to Book. Hell Valley Steaming in the Snow, Penguins at Nixe, the Bear Park Ropeway, and the Ice Festival Day",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Noboribetsu and Lake Toya in winter: Hell Valley and the lake in one day from Sapporo, Nixe's penguin parade, the Bear Park ropeway, and the Shikotsu Ice Festival day. What each feels like, the timing, the catch.",
+    "A little of what's inside: Noboribetsu and Lake Toya in winter: Hell Valley and the lake in one day from Sapporo, Nixe's penguin parade, the Bear Park ropeway, and the Shikotsu Ice Festival day. What each feels like, the timing, the catch.",
+    "What you'll find in there: Noboribetsu and Lake Toya in winter: Hell Valley and the lake in one day from Sapporo, Nixe's penguin parade, the Bear Park ropeway, and the Shikotsu Ice Festival day. What each feels like, the timing, the catch."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Noboribetsu and Lake Toya bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Noboribetsu and Lake Toya bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to",
+   "opts": [
+    [
+     "Hell Valley + Lake Toya in one day from Sapporo",
+     "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to"
+    ],
+    [
+     "Nixe's penguin parade, 5 minutes from the station",
+     "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to-2"
+    ],
+    [
+     "A private car from Sapporo, for families",
+     "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to-3"
+    ]
+   ]
+  },
+  "region": "hokkaido"
+ },
+ "NOBORIBETSUTOURS": {
+  "url": "https://japanbystation.com/noboribetsu-lake-toya-winter-things-to-book",
+  "title": "Noboribetsu and Lake Toya in Winter: What to Book. Hell Valley Steaming in the Snow, Penguins at Nixe, the Bear Park Ropeway, and the Ice Festival Day",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Noboribetsu and Lake Toya in winter: Hell Valley and the lake in one day from Sapporo, Nixe's penguin parade, the Bear Park ropeway, and the Shikotsu Ice Festival day. What each feels like, the timing, the catch.",
+    "A little of what's inside: Noboribetsu and Lake Toya in winter: Hell Valley and the lake in one day from Sapporo, Nixe's penguin parade, the Bear Park ropeway, and the Shikotsu Ice Festival day. What each feels like, the timing, the catch.",
+    "What you'll find in there: Noboribetsu and Lake Toya in winter: Hell Valley and the lake in one day from Sapporo, Nixe's penguin parade, the Bear Park ropeway, and the Shikotsu Ice Festival day. What each feels like, the timing, the catch."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these Noboribetsu and Lake Toya bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these Noboribetsu and Lake Toya bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to",
+   "opts": [
+    [
+     "Hell Valley + Lake Toya in one day from Sapporo",
+     "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to"
+    ],
+    [
+     "Nixe's penguin parade, 5 minutes from the station",
+     "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to-2"
+    ],
+    [
+     "A private car from Sapporo, for families",
+     "https://japanbystation.com/go/klook/noboribetsu-lake-toya-winter-things-to-3"
+    ]
+   ]
+  },
+  "region": "hokkaido"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
