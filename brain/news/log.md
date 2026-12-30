@@ -234,3 +234,5 @@ RESULTS 30 Dec 18:20: 719 followers. Monetize screen (28 days): average Reel wat
 30 Dec 18:41: explain-first rewrite of the 21:30 mirror text withdrawn before n8n took it (Ling: do not change it again); v2 of 18:30 goes out. The rewrite is the base for a Reel on 1 Jan (ideas.md).
 
 30 Dec 19:30 DECISIONS (Ling): texts paused, daily text task turned off (GUIDE 12o); scheduled Reels are not replaced for new rules (12p), so the four 31 Dec Reels stay v1; 2027 predictions Reel approved for 1 Jan 18:00 with his list incl. India-Pakistan (ideas.md). Spoken 我的看法 + 「你呢？你有什麼看法？」 starts with the 1 Jan Reels.
+
+COMMENT LOG 30 Dec 22:35 El Nino Reel: 3 replies, 5 likes; Electrician Reel: 1 reply, 1 like. Replies: 「真的有感。世界氣象組織的紀錄也是這樣，最熱的 11 年，全都在 2015 年以後。」 (WMO, State of the Global Climate 2025) / 「水庫清淤真的很重要，泥沙一多，能存的水就變少。遇到雨少的年，差別就更明顯了。」 / 「謝謝您，也祝您和家人平安。」 / 「有可能會走到那一步。不過每間房子的管線都不一樣，老房子更難處理，機器人要學會，應該還要一段時間。」 Food, planet and malls Reels: no comments. Profile switched back. Note: a reply can stay on "Posting..." for 1-2 minutes; do not send it again, wait and reload. The comment panel often opens by itself: look at a screenshot before clicking the comment icon.
