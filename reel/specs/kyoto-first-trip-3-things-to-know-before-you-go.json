@@ -1,0 +1,258 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "kyoto-first-trip-3-things-to-know-before-you-go",
+ "dm_early": true,
+ "keyword": "KYOTOFIRST",
+ "guide": "kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there",
+ "series": "Kyoto first trip",
+ "angle": "gateway",
+ "dm_reason": "someone planning a first Kyoto trip gets the day-count table, the trains from Tokyo, Osaka and Kansai Airport with fares, the three areas to stay compared and the opening basics for the first sights",
+ "emph": [
+  "Fushimi Inari",
+  "Kiyomizu-dera",
+  "Shijo"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Fushimi Inari",
+  "Kiyomizu-dera",
+  "Arashiyama",
+  "Kinkaku-ji",
+  "Higashiyama",
+  "Shijo",
+  "Nishiki",
+  "Gion",
+  "Nara",
+  "Osaka"
+ ],
+ "hook": {
+  "tag": "KYOTO FIRST TRIP",
+  "lines": [
+   "First trip to Kyoto?",
+   "3 things to know before you go"
+  ],
+  "short": "First Kyoto trip?|3 things|before you go"
+ },
+ "cover": {
+  "title": "First trip to Kyoto?|[3 things to know before you go]",
+  "category": "KYOTO FIRST TRIP",
+  "color": "sky",
+  "clip": "px_31363771.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:31363771 a quiet stone-paved Kyoto lane leading up to the Yasaka pagoda (moving, bright, no faces)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_31363771.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto's famous sights sit in four different directions.",
+     "Kyoto's famous sights sit in four different directions."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_32111763.mp4",
+     0.0
+    ],
+    [
+     "px_20666879.mp4",
+     0.0
+    ],
+    [
+     "px_32220756.mp4",
+     0.0
+    ],
+    [
+     "px_20666700.mp4",
+     0.0
+    ],
+    [
+     "px_20666735.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "First, give Kyoto two full days, and three nights if you can.",
+     "First, give Kyoto two full days, and three nights if you can."
+    ],
+    [
+     "Fushimi Inari is south, Kiyomizu-dera east, Arashiyama west and Kinkaku-ji north-west.",
+     "Fushimi Inari is south, Kiyomizu-dera east, Arashiyama west and Kinkaku-ji north-west."
+    ],
+    [
+     "They're too far apart to walk between.",
+     "They're too far apart to walk between."
+    ],
+    [
+     "Sleep in Kyoto, and you get the quiet hours: Kiyomizu-dera opens at six.",
+     "Sleep in Kyoto, and you get the quiet hours: Kiyomizu-dera opens at 6:00."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Give it 3 nights",
+    "small": "The sights are far apart"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_32111756.mp4",
+     0.0
+    ],
+    [
+     "px_41365481.mp4",
+     0.0
+    ],
+    [
+     "px_31358765.mp4",
+     0.0
+    ],
+    [
+     "px_20666702.mp4",
+     0.0
+    ],
+    [
+     "px_32111750.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, take the train where you can, and the bus second.",
+     "Second, take the train where you can, and the bus second."
+    ],
+    [
+     "Buses cost a flat two hundred thirty yen, but they're packed at rush hour.",
+     "Buses cost a flat ¥230, but they're packed at rush hour."
+    ],
+    [
+     "Fushimi Inari is nine minutes from Kyoto Station by JR, and Arashiyama about eleven.",
+     "Fushimi Inari is 9 minutes from Kyoto Station by JR, and Arashiyama about 11."
+    ],
+    [
+     "For Kiyomizu-dera, take the subway to Higashiyama and walk up.",
+     "For Kiyomizu-dera, take the subway to Higashiyama and walk up."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Trains first, buses second",
+    "small": "Buses are packed at rush hour"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_32111755.mp4",
+     0.0
+    ],
+    [
+     "px_31385441.mp4",
+     0.0
+    ],
+    [
+     "px_32111761.mp4",
+     0.0
+    ],
+    [
+     "px_35669448.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Third, pick where you sleep by how you'll spend your evenings.",
+     "Third, pick where you sleep by how you'll spend your evenings."
+    ],
+    [
+     "Near Kyoto Station is easiest for big bags and day trips to Nara or Osaka.",
+     "Near Kyoto Station is easiest for big bags and day trips to Nara or Osaka."
+    ],
+    [
+     "Downtown around Shijo puts dinner and Gion on foot.",
+     "Downtown around Shijo puts dinner and Gion on foot."
+    ],
+    [
+     "Budget for the hotel tax too: from two hundred yen per person, per night.",
+     "Budget for the hotel tax too: from ¥200 per person, per night."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Station or downtown?",
+    "small": "Plus a nightly hotel tax"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_32111766.mp4",
+     0.0
+    ],
+    [
+     "px_17433358.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Kyoto first-trip guide.",
+     "Comment DM for our full Kyoto first-trip guide."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from guide kyoto-first-trip-how-many-days-where-to-stay-how-to-get-there (official pages read 24 Dec 2026): two full days, three nights pick; Fushimi Inari south, Kiyomizu-dera + Gion east, Arashiyama far west, Kinkaku-ji north-west, can't walk between; Kiyomizu-dera opens 6:00; buses flat ¥230, crowded 7:00-9:00 and 18:00-19:00 (kyoto.travel); Fushimi Inari ~9 min JR Nara Line, Arashiyama ~11 min JR rapid, subway Kyoto Station-Higashiyama ~15 min ¥260; stay Kyoto Station (big bags, day trips Nara/Osaka) vs downtown Shijo-Karasuma/Kawaramachi (dinner, Nishiki, Gion on foot); accommodation tax per person per night from ¥200 (from 1 Mar 2026).",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: Pexels Kyoto clips, unlabelled; crowds far or from behind.",
+ "clip_sources": {
+  "px_31363771": "pexels 31363771",
+  "px_32111763": "pexels 32111763",
+  "px_20666879": "pexels 20666879",
+  "px_32220756": "pexels 32220756",
+  "px_20666700": "pexels 20666700",
+  "px_20666735": "pexels 20666735",
+  "px_32111756": "pexels 32111756",
+  "px_41365481": "pexels 41365481",
+  "px_31358765": "pexels 31358765",
+  "px_20666702": "pexels 20666702",
+  "px_32111750": "pexels 32111750",
+  "px_32111755": "pexels 32111755",
+  "px_31385441": "pexels 31385441",
+  "px_32111761": "pexels 32111761",
+  "px_35669448": "pexels 35669448",
+  "px_32111766": "pexels 32111766",
+  "px_17433358": "pexels 17433358"
+ },
+ "caption": "First trip to Kyoto? 3 things to know before you go ⛩️🚃\nKyoto first trip\n\n1️⃣ Give it 3 nights\nKyoto's famous places sit at the edges of the city: Fushimi Inari to the south, Kiyomizu-dera and Gion to the east, Arashiyama far to the west and Kinkaku-ji to the north-west. You can't walk between them, so plan two full days, and three nights if you can. Sleeping in Kyoto also gets you the quiet early hours: Kiyomizu-dera opens at 6:00.\n\n2️⃣ Trains first, buses second\nCity buses cost a flat ¥230, but Kyoto's own tourism site says they're most crowded from 7:00 to 9:00 and 18:00 to 19:00. Fushimi Inari is about 9 minutes from Kyoto Station on the JR Nara Line, Arashiyama about 11 minutes on a JR rapid, and for Kiyomizu-dera the subway to Higashiyama takes about 15 minutes, then you walk up through the old lanes.\n\n3️⃣ Station or downtown?\nStay near Kyoto Station for big bags and day trips to Nara or Osaka; stay downtown around Shijo if you want dinner, Nishiki Market and Gion on foot. Budget for Kyoto's accommodation tax, charged per person, per night, from ¥200 depending on the room price.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Kyoto first-trip guide.\n\n🎥 Video clips: Pexels.\n\n#kyoto #kyototrip #japantravel #kyototravel #japantrip"
+}

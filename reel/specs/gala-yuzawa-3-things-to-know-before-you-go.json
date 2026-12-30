@@ -1,0 +1,241 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "gala-yuzawa-3-things-to-know-before-you-go",
+ "dm_early": true,
+ "keyword": "TOKYOSKI",
+ "guide": "discover/tokyo/ski",
+ "series": "Tokyo this winter",
+ "angle": "T5",
+ "dm_reason": "someone adding a ski day to a Tokyo trip gets all 5 snow days from Tokyo side by side (how long each takes, prices, who it suits) and where to book the GALA lift ticket and rental",
+ "emph": [
+  "GALA",
+  "South Area",
+  "Thai"
+ ],
+ "pronounce": [
+  "GALA",
+  "Yuzawa",
+  "Tokyo"
+ ],
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "GALA Yuzawa:",
+   "3 things to know before you go"
+  ],
+  "short": "GALA Yuzawa|3 things|before you go"
+ },
+ "cover": {
+  "title": "GALA Yuzawa:|[3 things to know before you go]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "px_35204080.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:35204080 a JR East bullet train at a bright platform (moving)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_35204080.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "GALA Yuzawa's bullet train stops inside the ski centre.",
+     "GALA Yuzawa's bullet train stops inside the ski centre."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_41092399.mp4",
+     0.0
+    ],
+    [
+     "px_35119650.mp4",
+     0.0
+    ],
+    [
+     "px_36213675.mp4",
+     0.0
+    ],
+    [
+     "px_15985937.mp4",
+     0.0
+    ],
+    [
+     "px_35204079.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "First, it's the easiest ski day from Tokyo.",
+     "First, it's the easiest ski day from Tokyo."
+    ],
+    [
+     "The bullet train takes about seventy-five minutes, and it's six thousand eight hundred yen each way.",
+     "The bullet train takes about 75 minutes, and it's ¥6,800 each way."
+    ],
+    [
+     "You walk through the ticket gate, and the lift tickets, rental and gondola are all on that floor.",
+     "You walk through the ticket gate, and the lift tickets, rental and gondola are all on that floor."
+    ],
+    [
+     "Only some trains go all the way, so check that yours ends at GALA Yuzawa.",
+     "Only some trains go all the way, so check that yours ends at GALA Yuzawa."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The train stops inside",
+    "small": "About 75 min from Tokyo"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_11714622.mp4",
+     0.0
+    ],
+    [
+     "px_35803559.mp4",
+     0.0
+    ],
+    [
+     "px_15985936.mp4",
+     0.0
+    ],
+    [
+     "px_20179802.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, you don't have to bring any gear.",
+     "Second, you don't have to bring any gear."
+    ],
+    [
+     "You can rent skis, boards, jackets and trousers there, and take lessons in English, Chinese or Thai.",
+     "You can rent skis, boards, jackets and trousers there, and take lessons in English, Chinese or Thai."
+    ],
+    [
+     "A one-day lift ticket is seven thousand yen online, a thousand less than at the counter.",
+     "A 1-day lift ticket is ¥7,000 online, a thousand less than at the counter."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Rent it all there",
+    "small": "Lessons in English, Chinese, Thai"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_35803567.mp4",
+     0.0
+    ],
+    [
+     "px_15352602.mp4",
+     0.0
+    ],
+    [
+     "px_32080785.mp4",
+     0.0
+    ],
+    [
+     "px_30754957.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Third, only part of the mountain is open this season.",
+     "Third, only part of the mountain is open this season."
+    ],
+    [
+     "The South Area is closed all winter, and the snow came late.",
+     "The South Area is closed all winter, and the snow came late."
+    ],
+    [
+     "On December thirtieth, the Central Area had fifty centimetres of snow and four runs open.",
+     "On December 30th, the Central Area had 50 cm of snow and 4 runs open."
+    ],
+    [
+     "So check the resort's snow report before you buy your ticket.",
+     "So check the resort's snow report before you buy your ticket."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Only part is open",
+    "small": "South Area closed this season"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_15459559.mp4",
+     0.0
+    ],
+    [
+     "px_20179800.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo ski guide: five places and where to book.",
+     "Comment DM for our Tokyo ski guide: 5 places and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/tokyo/ski/ and pl gala-yuzawa + guide gala-yuzawa-ski-day-trip-from-tokyo (checked 20 Dec, snow 30 Dec): about 75 min from Tokyo, train stops inside the ski centre (gate on 2F with tickets, rental, lockers, gondola), ¥6,800 each way unreserved, only some trains run through (others Echigo-Yuzawa + shuttle); rent skis/boards/wear, schools in English/Chinese/Thai; 1-day ¥7,000 online / ¥8,000 counter; two preschoolers free per adult; South Area closed all 2026-27 season, opening postponed for lack of snow, 30 Dec 50 cm, 4 Central Area runs + snow play park.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: generic Pexels clips from Japan, never labelled as a resort; no strangers up close.",
+ "clip_sources": {
+  "px_35204080": "pexels 35204080",
+  "px_41092399": "pexels 41092399",
+  "px_35119650": "pexels 35119650",
+  "px_15985937": "pexels 15985937",
+  "px_35204079": "pexels 35204079",
+  "px_11714622": "pexels 11714622",
+  "px_35803559": "pexels 35803559",
+  "px_15985936": "pexels 15985936",
+  "px_20179802": "pexels 20179802",
+  "px_35803567": "pexels 35803567",
+  "px_15352602": "pexels 15352602",
+  "px_32080785": "pexels 32080785",
+  "px_30754957": "pexels 30754957",
+  "px_15459559": "pexels 15459559",
+  "px_20179800": "pexels 20179800",
+  "px_36213675": "pexels 36213675"
+ },
+ "caption": "GALA Yuzawa: 3 things to know before you go ⛷️🚄\nTokyo this winter\n\n1️⃣ The train stops inside\nGALA Yuzawa is about 75 minutes from Tokyo by bullet train (¥6,800 each way, unreserved). You walk off the platform, through the ticket gate, and the lift tickets, rental, lockers and gondola are on the same floor of the ski centre. Only some Tanigawa trains run through to GALA; the others stop at Echigo-Yuzawa, about 10 minutes away by shuttle bus.\n\n2️⃣ Rent it all there\nYou can rent skis, boards and ski wear, and the ski schools teach in English, Chinese and Thai. A 1-day gondola and lift ticket is ¥7,000 online or ¥8,000 at the counter this season, and up to two preschoolers ride free with each adult.\n\n3️⃣ Only part is open this season\nThe South Area is closed for the whole 2026–27 season, and the slopes opened late for lack of snow. On December 30 the resort reported 50 cm, with 4 runs in the Central Area and the snow play park open. Check the resort's snow report before you buy your lift ticket.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM for our Tokyo ski guide: 5 places, how long each takes and where to book.\n\n🎥 Video clips: Pexels.\n\n#galayuzawa #skitokyo #tokyodaytrip #japanski #tokyowinter"
+}

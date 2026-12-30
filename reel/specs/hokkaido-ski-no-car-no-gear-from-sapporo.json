@@ -1,0 +1,243 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "hokkaido-ski-no-car-no-gear-from-sapporo",
+ "dm_early": false,
+ "keyword": "HOKKAIDOSKI",
+ "guide": "discover/hokkaido/ski",
+ "series": "Hokkaido this winter",
+ "angle": "H-E",
+ "dm_reason": "someone staying in Sapporo without a car or gear gets all 5 Hokkaido resorts side by side (how to get there, day prices, who each suits) and the one day trip with transfer and rental to book",
+ "emph": [
+  "Kokusai",
+  "Teine",
+  "Kiroro"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Kokusai",
+  "Teine",
+  "Kiroro",
+  "Susukino",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "No car and no ski gear?",
+   "How a ski day from Sapporo works"
+  ],
+  "short": "No car, no gear?|Ski from Sapporo"
+ },
+ "cover": {
+  "title": "No car and no ski gear?|[How a ski day from Sapporo works]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "px_38772219.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:38772219 a snowboarder in a red jacket carving down a bright open slope (moving, far)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_38772219.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "You can ski near Sapporo without a car.",
+     "You can ski near Sapporo without a car."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_35803565.mp4",
+     0.0
+    ],
+    [
+     "px_29715106.mp4",
+     0.0
+    ],
+    [
+     "px_35803561.mp4",
+     0.0
+    ],
+    [
+     "px_15459559.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "First, Sapporo Kokusai has a day trip that does it all.",
+     "First, Sapporo Kokusai has a day trip that does it all."
+    ],
+    [
+     "It drives you from Sapporo to the mountains, about an hour each way, and back again.",
+     "It drives you from Sapporo to the mountains, about an hour each way, and back again."
+    ],
+    [
+     "The rental is included: ski wear, skis and boots.",
+     "The rental is included: ski wear, skis and boots."
+    ],
+    [
+     "You can add a beginner lesson, and a gondola takes you to the top.",
+     "You can add a beginner lesson, and a gondola takes you to the top."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Kokusai: ride and rental in one",
+    "small": "About an hour from Sapporo"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_15985937.mp4",
+     0.0
+    ],
+    [
+     "px_20179802.mp4",
+     0.0
+    ],
+    [
+     "px_11714622.mp4",
+     0.0
+    ],
+    [
+     "px_15985936.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, never skied before? Look at Teine.",
+     "Second, never skied before? Look at Teine."
+    ],
+    [
+     "It's the closest resort, about forty minutes from Sapporo Station.",
+     "It's the closest resort, about forty minutes from Sapporo Station."
+    ],
+    [
+     "An all-inclusive day leaves from Susukino, with the ski wear and gear included.",
+     "An all-inclusive day leaves from Susukino, with the ski wear and gear included."
+    ],
+    [
+     "Instructors teach in English or Chinese, on wide, gentle slopes.",
+     "Instructors teach in English or Chinese, on wide, gentle slopes."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Teine: lesson included",
+    "small": "From Susukino"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_31150437.mp4",
+     0.0
+    ],
+    [
+     "px_20179798.mp4",
+     0.0
+    ],
+    [
+     "px_30754957.mp4",
+     0.0
+    ],
+    [
+     "px_32080785.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Third, if you already ski, take the Kiroro bus.",
+     "Third, if you already ski, take the Kiroro bus."
+    ],
+    [
+     "It leaves Sapporo Station's North Exit at seven and gets there at eight fifteen.",
+     "It leaves Sapporo Station's North Exit at 7:00 and gets there at 8:15."
+    ],
+    [
+     "You get a six-hour lift pass, and Fast Track onto the gondola before it opens.",
+     "You get a six-hour lift pass, and Fast Track onto the gondola before it opens."
+    ],
+    [
+     "Gear isn't included, so rent it in Sapporo the day before.",
+     "Gear isn't included, so rent it in Sapporo the day before."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Kiroro: first on the gondola",
+    "small": "7:00 bus, 6-hour pass"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_31150436.mp4",
+     0.0
+    ],
+    [
+     "px_35803567.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido ski guide: five resorts, lift prices and where to book.",
+     "Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/hokkaido/ski/ and pl teine / sapporo-kokusai / kiroro + their booking boxes: Kokusai ~1 h by car from central Sapporo, gondola non-stop to the top, Klook day trip from Sapporo with transfer + rental (ski wear, skis, boots) + optional beginner lesson; Teine closest, ~40 min from Sapporo Station, Olympia wide gentle slopes, all-inclusive day from Susukino with English/Chinese instructors and wear + gear; Kiroro package bus Sapporo Stn North Exit 7:00 -> 8:15, 6-hour lift pass, Fast Track before the 9:00 gondola opening, rental and lunch not included, rent in Sapporo the day before.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: generic Pexels clips from Japan, never labelled as a resort; no strangers up close.",
+ "clip_sources": {
+  "px_38772219": "pexels 38772219",
+  "px_35803565": "pexels 35803565",
+  "px_29715106": "pexels 29715106",
+  "px_35803561": "pexels 35803561",
+  "px_15459559": "pexels 15459559",
+  "px_15985937": "pexels 15985937",
+  "px_20179802": "pexels 20179802",
+  "px_11714622": "pexels 11714622",
+  "px_15985936": "pexels 15985936",
+  "px_31150437": "pexels 31150437",
+  "px_20179798": "pexels 20179798",
+  "px_30754957": "pexels 30754957",
+  "px_32080785": "pexels 32080785",
+  "px_31150436": "pexels 31150436",
+  "px_35803567": "pexels 35803567"
+ },
+ "caption": "No car and no ski gear? How a ski day from Sapporo works ⛷️🚌\nHokkaido this winter\n\n1️⃣ Sapporo Kokusai: ride and rental in one\nSapporo Kokusai is about an hour from central Sapporo, with a gondola to the top. A day trip from Sapporo takes you there and back and includes the rental: ski wear, skis and boots. You can add a beginner lesson.\n\n2️⃣ Sapporo Teine: lesson included\nThe closest of the five resorts, about 40 minutes from Sapporo Station. An all-inclusive day leaves from Susukino with the ski wear and gear included, and the instructors teach in English or Chinese on the wide, gentle Olympia slopes.\n\n3️⃣ Kiroro: first on the gondola\nIf you already ski, the Kiroro package bus leaves Sapporo Station's North Exit at 7:00 and arrives at 8:15. You get a 6-hour lift pass and Fast Track boarding before the gondola opens to everyone at 9:00. Gear and lunch aren't included, so rent in Sapporo the day before.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book.\n\n🎥 Video clips: Pexels.\n\n#sapporo #hokkaidoski #firsttimeskiing #skijapan #sapporowinter"
+}
