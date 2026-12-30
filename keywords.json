@@ -13741,6 +13741,126 @@
    "url": "https://japanbystation.com/go/klook/gala-yuzawa"
   }
  },
+ "OSAKASNOW": {
+  "url": "https://japanbystation.com/discover/osaka/snow/",
+  "disc": "https://japanbystation.com/discover/osaka/snow/",
+  "title": "Snow near Osaka and Kyoto: where to go for a day",
+  "region": "osaka",
+  "teaser": {
+   "lines": [
+    "We cover 2 places you can reach in a day from Osaka or Kyoto: how long each takes, who it suits and what it costs.",
+    "There are 2 places in there, each with how long it takes, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "snow days from Osaka and Kyoto",
+   "pick": "with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "Rokkosan Snow Park admission is on Klook here if it helps:",
+   "lines": [
+    "Rokkosan Snow Park admission is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/rokko-snow"
+  }
+ },
+ "SNOWOSAKA": {
+  "url": "https://japanbystation.com/discover/osaka/snow/",
+  "disc": "https://japanbystation.com/discover/osaka/snow/",
+  "title": "Snow near Osaka and Kyoto: where to go for a day",
+  "region": "osaka",
+  "teaser": {
+   "lines": [
+    "We cover 2 places you can reach in a day from Osaka or Kyoto: how long each takes, who it suits and what it costs.",
+    "There are 2 places in there, each with how long it takes, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "snow days from Osaka and Kyoto",
+   "pick": "with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "Rokkosan Snow Park admission is on Klook here if it helps:",
+   "lines": [
+    "Rokkosan Snow Park admission is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/rokko-snow"
+  }
+ },
+ "OSAKASKI": {
+  "url": "https://japanbystation.com/discover/osaka/snow/",
+  "disc": "https://japanbystation.com/discover/osaka/snow/",
+  "title": "Snow near Osaka and Kyoto: where to go for a day",
+  "region": "osaka",
+  "teaser": {
+   "lines": [
+    "We cover 2 places you can reach in a day from Osaka or Kyoto: how long each takes, who it suits and what it costs.",
+    "There are 2 places in there, each with how long it takes, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "snow days from Osaka and Kyoto",
+   "pick": "with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "Rokkosan Snow Park admission is on Klook here if it helps:",
+   "lines": [
+    "Rokkosan Snow Park admission is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/rokko-snow"
+  }
+ },
+ "SKIOSAKA": {
+  "url": "https://japanbystation.com/discover/osaka/snow/",
+  "disc": "https://japanbystation.com/discover/osaka/snow/",
+  "title": "Snow near Osaka and Kyoto: where to go for a day",
+  "region": "osaka",
+  "teaser": {
+   "lines": [
+    "We cover 2 places you can reach in a day from Osaka or Kyoto: how long each takes, who it suits and what it costs.",
+    "There are 2 places in there, each with how long it takes, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "snow days from Osaka and Kyoto",
+   "pick": "with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "Rokkosan Snow Park admission is on Klook here if it helps:",
+   "lines": [
+    "Rokkosan Snow Park admission is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/rokko-snow"
+  }
+ },
+ "KYOTOSNOW": {
+  "url": "https://japanbystation.com/discover/osaka/snow/",
+  "disc": "https://japanbystation.com/discover/osaka/snow/",
+  "title": "Snow near Osaka and Kyoto: where to go for a day",
+  "region": "osaka",
+  "teaser": {
+   "lines": [
+    "We cover 2 places you can reach in a day from Osaka or Kyoto: how long each takes, who it suits and what it costs.",
+    "There are 2 places in there, each with how long it takes, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "snow days from Osaka and Kyoto",
+   "pick": "with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "Rokkosan Snow Park admission is on Klook here if it helps:",
+   "lines": [
+    "Rokkosan Snow Park admission is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/rokko-snow"
+  }
+ },
  "TOKYOHOTEL": {
   "url": "https://japanbystation.com/discover/tokyo/where-to-stay/",
   "disc": "https://japanbystation.com/discover/tokyo/where-to-stay/",
