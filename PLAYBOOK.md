@@ -2426,7 +2426,7 @@ ROTATION POINTER: next id = hozugawa-boat (Kyoto index 40 of 80 places, lap 2), 
 TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 178 · lap 2 so far 543 ids seen, 457 scored, 311 passing all checks, 423 of 457 with a booking / interest box, enough info on all 40 this run. TODAY 30 Dec: 85 pages checked in two runs, 82 scored, 67 passing after the fixes.
 LOG LENGTH: roll runs 24–28 (28 Dec) on 31 Dec.
 
-### 30 Dec 2026, 13:50–14:20 MYT — run 32 (DEPLOYSTATE), walk-throughs + 47 pages + FIXES + daily summary to Ling
+### 30 Dec 2026, 13:50–14:20 MYT — run 32 (LIVE, verified by curl 14:08: app.js?v=74, data.json?v=62, app.css?v=37; /discover/kyoto/kyoto-manga-museum/, tofukuji/, sento-palace/ and sh/honen-in.json carry the fixes; commits "Discover audit: 30 Dec 14:05" on studio and main), walk-throughs + 47 pages + FIXES + daily summary to Ling
 Last other Discover commit at the start: 12:40 (content run, +7 places), 70 min before this run's check. GA / Clarity: 0 requests finished in all 5 visitors (4–43 aborted each) and in the local checks (22 + 22 aborted). No horizontal scroll at 390 or 1440, no failed requests on our own host. One console error on the entrance when a door is tapped ("Transition was aborted because of invalid state", the view-transition call; the city opens normally): MAIN CHAT (doors.html), harmless.
 VISITORS (live site):
 1. Phone, first morning in Osaka at 08:30 (11 places): doors → Osaka → Osaka Central Market, Todai-ji and Kasuga, Kizu Market pop-ups → keep 3 → My day (2 days: Osaka Morning / Morning, Nara Morning; "Closed Sundays and 1 Jan to 4 Jan" on Kizu: good).
