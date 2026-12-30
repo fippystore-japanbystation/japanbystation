@@ -187,3 +187,6 @@ WAITLIST: Ling did NOT send the form (30 Dec 07:50); the system put the Page on 
 
 SEEN 30 Dec 07:58: El Nino 92K views, 1.8K reactions, 30 comments, 333 shares; planet 6.8K; the three newer Reels of 29 Dec 912 / 317 / 119 (which is which: check in the 09:15 report). So all four cinematic Reels of 29 Dec got some push.
 COMMENTS (30): about a third are prayers, several are politics or insults, few real questions; one says the voice has a mainland accent. Proposal sent to Ling 30 Dec: hand-made replies 3 times a day to real questions and good points only, a like for kind words, hide vulgar insults, no reply to politics; NOTHING is sent until he says yes to the wording.
+
+COMMENT LOG (no names): 30 Dec 08:01 El Nino Reel: 3 replies (approved wording), 9 likes (3 + 6 prayers). Profile switched back.
+How: act as 誰賺誰賠, open the Reel, click "Comment, N comments", sort by "Newest", load all by scrolling the comment panel to its end + "View more comments"; click Reply on the comment, the box is [role=textbox][aria-label="Reply to <name>"], paste with ClipboardEvent, look at a screenshot, press Enter.
