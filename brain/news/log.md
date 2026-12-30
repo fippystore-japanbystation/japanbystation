@@ -205,3 +205,5 @@ RESULTS 30 Dec 09:35: FOLLOWERS 636 (24 yesterday). El Nino 100,941 views, 80,49
 30 Dec 20:30 weight drug v2 (GUIDE 12c): first sentence "美國，剛剛批准一種減肥藥", stamp 美國批准 at 0.6 s, new cover 美國批准減肥藥 / 你敢用嗎？, caption line 1 names the drug. v1 moved to 20 Jan 19:00. Affiliate: Ling waits, ask again 6 Jan.
 
 30 Dec 10:58: weight drug v1 DELETED on Facebook (Ling: "旧版呢就删除了"). The other old versions on 20 Jan stay until he says so.
+
+30 Dec 11:20: all nine unused posts of 20 Jan 2027 DELETED on Facebook (Ling, 11:14: "之前说不要的全部都删除了"): US shares, chip law v1, Ford rehire, BoJ, surplus v1 and v2, AI wedding, Ukraine truce, food Reel v1. Nothing is parked on 20 Jan any more; do not queue them again.
