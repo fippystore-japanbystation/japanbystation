@@ -1080,7 +1080,7 @@ function savedPage() {
       const by = {}; ps.forEach(p => (by[p.area] = by[p.area] || []).push(p));
       for (const [a, l] of Object.entries(by)) html += `<div class="grp">${esc(a)} · ${l.length}</div>${l.map(p => lrow(p, tsub(p), T.d1 ? whenRange("trip") : null)).join("")}`;
       const first = ps.find(x => x.ll) || ps[0]; const fn = first.ll ? D.places.filter(x => x.id !== first.id && x.ll && x.kind !== "station" && km(first.ll, x.ll) <= 3) : [];
-      if (fn.length) html += `<section class="sec"><div class="sh2"><h2>Build around ${esc(first.n)}</h2><p class="sub">Within 3 km, from our guides.</p></div>${fn.map(x => lrow(x, fmtKm(km(first.ll, x.ll)) + " · " + TYNAME[x.ty] + " · " + x.v)).join("")}<a class="lnk sm" href="#/place/${first.id}">How to get there and Our Take ${SV(IC.arrow, 13)}</a></section>`;
+      if (fn.length) html += `<section class="sec"><div class="sh2"><h2>Build around ${esc(first.n)}</h2><p class="sub">Close by, from our guides.</p></div>${fn.sort((x, y) => km(first.ll, x.ll) - km(first.ll, y.ll)).slice(0, 8).map(x => lrow(x, TYNAME[x.ty] + " · " + x.v)).join("")}<a class="lnk sm" href="#/place/${first.id}">How to get there and Our Take ${SV(IC.arrow, 13)}</a></section>`;
     }
   } else if (tab === "lists") {
     html += `<form class="search-in" onsubmit="newList(this.n.value);return false"><input name="n" placeholder="New list, e.g. Hokkaido Feb 2027"><button class="addb">Add</button></form>`;
@@ -1495,6 +1495,6 @@ function route() {
   const RT = { c: () => collection(p[1]), place: () => place(p[1]), explore, map: mapPage, search, dest: () => p[1] ? hub(p[1]) : dests(), plan, saved: savedPage, guide: () => guide(p[1]), inspire, trip: tripPage, data: dataPage, route: () => qplan(p[1]) };
   (RT[p[0]] || notFound)();
 }
-fetch("data.json?v=61").then(r => r.json()).then(d => { D = d; ALLP = D.places.filter(p => !p.hidden); /* Ling 27 Dec: Christmas events are out */ ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
+fetch("data.json?v=62").then(r => r.json()).then(d => { D = d; ALLP = D.places.filter(p => !p.hidden); /* Ling 27 Dec: Christmas events are out */ ALLP.forEach(p => { p.region = p.region || "hokkaido"; PL[p.id] = p; if (p.tt && /in our sample/.test(p.tt)) p.tt = p.tt.replace(/~(\d+)h (\d+)m in our sample/, "about $1 h $2 min").replace(/\s+in our sample/, "") }); D.fromt = D.fromt || {};
   const u = new URLSearchParams(location.search).get("r"); setRegion((u && REGIONS[u]) ? u : (REGIONS[trip().dest] ? trip().dest : store.get("rgn", "hokkaido")));
   window.addEventListener("hashchange", route); route() });
