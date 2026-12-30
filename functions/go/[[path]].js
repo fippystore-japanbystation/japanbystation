@@ -443,16 +443,22 @@ const find = params => {
 };
 const missing = () => new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain', 'x-robots-tag': 'noindex' } });
 const go = (to, status) => new Response(null, { status, headers: { 'location': to, 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer-when-downgrade' } });
-const ask = request => {
+// 30 Dec (Ling 11:50: keep bots out of the click count, no extra tap for real people):
+// a browser jumps straight on by script; a program that only reads links never reaches the partner, so it is not counted.
+// Link-preview robots of the chat apps keep the plain 302, so DM preview cards look the same as before.
+const PREVIEW = /facebookexternalhit|facebookcatalog|Twitterbot|WhatsApp|TelegramBot|Slackbot|Discordbot|LinkedInBot|Pinterest/i;
+const cnDesk = request => {
   const c = (request.cf && request.cf.country) || request.headers.get('cf-ipcountry') || '';
   return c === 'CN' && !/Mobi|Android|iPhone|iPad/i.test(request.headers.get('user-agent') || '');
 };
 export function onRequestGet({ params, request }) {
   const { slug, to } = find(params);
   if (!to) return missing();
-  if (!ask(request)) return go(to, 302);
+  if (PREVIEW.test(request.headers.get('user-agent') || '')) return go(to, 302);
   const n = NAMES[slug.split('/')[0]] || 'the booking site';
-  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Continue to ${n}</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;background:#f7f5f0;color:#222;text-align:center}main{padding:24px}button{font:600 17px system-ui,sans-serif;background:#c8452d;color:#fff;border:0;border-radius:10px;padding:14px 26px;cursor:pointer}</style></head><body><main><p>You're leaving Japan by Station.</p><form method="post"><button type="submit">Continue to ${n}</button></form></main></body></html>`, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' } });
+  const wait = cnDesk(request);
+  const js = wait ? '' : `<script>(function(){var m=document.querySelector('main');function show(){m.style.visibility='visible'}if(navigator.webdriver){show();return}setTimeout(show,2500);location.replace(atob('${btoa(to)}'))})()</script>`;
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Continue to ${n}</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;background:#f7f5f0;color:#222;text-align:center}main{padding:24px}button{font:600 17px system-ui,sans-serif;background:#c8452d;color:#fff;border:0;border-radius:10px;padding:14px 26px;cursor:pointer}</style>${wait ? '' : '<noscript><style>main{visibility:visible!important}</style></noscript>'}</head><body><main${wait ? '' : ' style="visibility:hidden"'}><p>You're leaving Japan by Station.</p><form method="post"><button type="submit">Continue to ${n}</button></form></main>${js}</body></html>`, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer-when-downgrade' } });
 }
 export function onRequestPost({ params }) {
   const { to } = find(params);
