@@ -58,5 +58,30 @@
   "on": "2026-12-30",
   "url": "https://www.princehotels.com/en/ski/furano/index.html",
   "found": "ok (new place, written from this page)"
+ },
+ "gala-yuzawa": {
+  "on": "2026-12-30",
+  "url": "https://gala.co.jp/winter/hours-pricing/",
+  "found": "stale: said not open (now 50 cm, 4 runs); South Area closure missing; fixed"
+ },
+ "iwappara": {
+  "on": "2026-12-30",
+  "url": "https://iwa-ppara.com/gelandecond/20261230/",
+  "found": "stale: said opening postponed (now open, 6/20 runs, Sled Land closed); fixed"
+ },
+ "fujiten": {
+  "on": "2026-12-30",
+  "url": "https://www.fujiten.net/",
+  "found": "stale: said ski slopes not open (now 40 cm, 3 runs); fixed"
+ },
+ "yeti": {
+  "on": "2026-12-30",
+  "url": "https://www.yeti-resort.com/",
+  "found": "ok; status line refreshed (50-90 cm, 9:00-22:00)"
+ },
+ "karuizawa-prince-snow": {
+  "on": "2026-12-30",
+  "url": "https://www.princehotels.co.jp/ski/karuizawa/winter/",
+  "found": "ok; runs 3/14 -> 7/14"
  }
 }

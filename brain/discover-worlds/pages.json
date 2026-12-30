@@ -58,6 +58,53 @@
     "cupnoodles-yokohama",
     "yokohama-chinatown"
    ]
+  },
+  "ski": {
+   "title": "Skiing near Tokyo: which snow day fits you",
+   "desc": "Five ski and snow days you can do from Tokyo: how long each takes, who it suits, what it costs and where to book.",
+   "intro": "You don't have to fly to Hokkaido to ski. These five are all a day trip from Tokyo, and the right one depends on whether you want a proper ski day, Mt Fuji behind you, or just a day in the snow.",
+   "places": {
+    "gala-yuzawa": {
+     "h": "GALA Yuzawa: the easiest ski day from Tokyo",
+     "tx": [
+      "GALA Yuzawa is about 75 minutes from Tokyo by bullet train, and the train stops inside the ski centre: tickets, rental, lockers and the gondola are all on one floor. You can rent everything and take lessons in English, Chinese or Thai. A 1-day gondola and lift ticket is ¥8,000 at the counter or ¥7,000 online this season.",
+      "Pick it if you want a real ski day with the least effort. This season the South Area is closed, and on 30 December the resort had 50 cm of snow with 4 runs in the Central Area and the snow play park open."
+     ]
+    },
+    "karuizawa-prince-snow": {
+     "h": "Karuizawa Prince: ski in the morning, outlet mall after",
+     "tx": [
+      "Karuizawa is about an hour from Tokyo by bullet train, and the slopes are about 10 minutes on foot from where you get off, or a free shuttle. It makes its own snow, so it's open from late October to the end of March, and more than half of its 14 runs are for beginners. Children up to primary-school age ride the lifts free.",
+      "Pick it if your group is split: some ski, small children sled and ride the snow escalator in the Snowman Park, and the rest spend the day at the outlet mall next door."
+     ]
+    },
+    "fujiten": {
+     "h": "Fujiten: snow with Mt Fuji right behind you",
+     "tx": [
+      "Fujiten is a ski resort on the north side of Mt Fuji, about 2 hours from Tokyo. Some of the group can ski or snowboard while the others sled, and small children have their own area with a sled slope and a moving walkway back up.",
+      "Pick it if you want Mt Fuji and snow on the same day. The usual tour from Tokyo also stops at Oishi Park on Lake Kawaguchi, where Fuji sits across the water."
+     ]
+    },
+    "yeti": {
+     "h": "Yeti: a first ski lesson at the foot of Mt Fuji",
+     "tx": [
+      "Yeti is a small resort on the southern slope of Mt Fuji, about 2½ hours from Tokyo by bus. Its main run is about 1 km long and gentle at the top, which makes it good for a first lesson, and there's a separate sled slope for small children.",
+      "Pick it if nobody in your group has skied before. The bus tours from Tokyo come with sledding, a 2-hour beginner lesson with the gear, or the gear and a lift pass."
+     ]
+    },
+    "iwappara": {
+     "h": "Iwappara: Niigata snow and a 634-metre sled run",
+     "tx": [
+      "Iwappara is about 1½ hours from Tokyo: the bullet train to Echigo-Yuzawa, then about 10 minutes by bus. It's wide and open, with 20 runs and views of the Tanigawa mountains, and its Sled Land is one of Japan's longest sled runs at 634 metres.",
+      "Pick it for January and February. It runs on natural snow: on 30 December it was open with 40 cm and 6 of its 20 runs, and Sled Land hadn't opened yet."
+     ]
+    }
+   },
+   "end": {
+    "t": "Want someone to teach you? There's a private ski lesson in Yuzawa in English, Chinese or Thai, with the transfer included.",
+    "u": "https://japanbystation.com/go/klook/yuzawa-private-lesson",
+    "b": "See the private lesson on Klook"
+   }
   }
  },
  "kyoto": {

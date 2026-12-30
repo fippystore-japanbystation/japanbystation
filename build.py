@@ -2082,6 +2082,12 @@ _kw["HOKKAIDOSKI"]={"url":"https://japanbystation.com/discover/hokkaido/ski/","d
  "dm":{"short":"Hokkaido ski resorts","pick":"for a first day on snow, Sapporo Teine is the closest to the city.","label":"Full guide"},
  "book":{"text":"Easiest way to try it from Sapporo: a day trip to Sapporo Kokusai with the return transfer and ski gear rental, and you can add a beginner lesson. It's on Klook here if it helps:","lines":["Easiest way to try it from Sapporo: a day trip to Sapporo Kokusai with the return transfer and ski gear rental, and you can add a beginner lesson. It's on Klook here if it helps:"],"url":"https://japanbystation.com/go/klook/kokusai-ski-day"}}
 for _a in ("SKIHOKKAIDO","SKIRESORT","POWDER","HOKKAIDOSNOWBOARD"): _kw.setdefault(_a,_kw["HOKKAIDOSKI"])
+# Ling 30 Dec 19:31: Tokyo ski series (keyword TOKYOSKI) opens the 5-place page + one Klook line. Times are "from Tokyo" (the city), never "from Tokyo Station".
+_kw["TOKYOSKI"]={"url":"https://japanbystation.com/discover/tokyo/ski/","disc":"https://japanbystation.com/discover/tokyo/ski/","title":"Skiing near Tokyo: which snow day fits you","region":"tokyo",
+ "teaser":{"lines":["We compare 5 ski and snow days from Tokyo: how long each takes, who it suits and what it costs.","There are 5 places in there, each with how long it takes from Tokyo, who it suits and the price."]},
+ "dm":{"short":"ski days from Tokyo","pick":"for the least effort, GALA Yuzawa: the bullet train stops inside the ski centre.","label":"Full guide"},
+ "book":{"text":"The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:","lines":["The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:"],"url":"https://japanbystation.com/go/klook/gala-yuzawa"}}
+for _a in ("SKITOKYO","TOKYOSNOW","SNOWTOKYO","TOKYOSNOWBOARD"): _kw.setdefault(_a,_kw["TOKYOSKI"])
 _kw["TOKYOHOTEL"]={"url":"https://japanbystation.com/discover/tokyo/where-to-stay/","disc":"https://japanbystation.com/discover/tokyo/where-to-stay/","title":"Three Tokyo hotels where your suitcases fit","region":"tokyo",
  "teaser":{"lines":["We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."]},
  "book":{"text":_hl3[0],"lines":_hl3,"url":"https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip","partner":"hotel"}}
