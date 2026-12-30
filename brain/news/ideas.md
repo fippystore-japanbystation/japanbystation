@@ -47,4 +47,4 @@ DECIDED (Ling, 30 Dec 08:10) on the "close to daily life" list:
 
 MADE 30 Dec: new weight-loss drug itself (Reel 30 Dec 20:30). 31 Dec 10:00 = Moon race (moved). STILL TO MAKE: 31 Dec 14:15, 18:00, 20:30; 1 Jan: weight-loss drug price cut, who wins, who loses (follow-up, do not repeat the effect and side effects).
 
-PLAN 31 Dec Reels: 10:00 Moon (done), 14:15 / 18:00 / 20:30 = under Antarctica's ice; city heat; one AI or science story chosen at 13:42. 18:00 = the strongest nature story (slot of the hit).
+PLAN 31 Dec Reels: 10:00 Moon (done), 14:15 / 18:00 / 20:30 = under Antarctica's ice; city heat; one big story that touches ordinary people (health, food, water, safety, money), NOT an AI-model story (12e), chosen at 13:42. 18:00 = the strongest nature story (slot of the hit).
