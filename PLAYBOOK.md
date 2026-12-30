@@ -3980,3 +3980,16 @@ FORMAT TEST "kbyg-orig" (Reels producer, from the next run; spec "test": "kbyg-o
 - 1 a day in format (B) for a whole city.
 - The other slots: Reels already in the queue.
 - JUDGE at 72 h, main chat, 3 Jan and 6 Jan: avg watch (target 15 s), Reels over 5,000 views, DMs per 1,000 views, against the 30-40 s Reels of 22-30 Dec. If format (A) does not hold 12 s+, say so and stop it.
+
+## LING APPROVED THE FORMAT TEST (30 Dec 19:14): "跟着你说的做吧，我们给多一些细节内容… 45-55秒就做吧" — additions
+- kbyg-orig is ON: 45-55 s, three points with MORE detail in each (a name, a number, what to do), so a keen viewer finishes and still wants the rest by DM. The guide behind the DM must hold more than the Reel (the Reel gives 3, the page 5).
+- PHOTOS (Ling: "有些 pan out 的照片蛮不吸引我的"): no small photo sitting in the middle of a blurred copy of itself, and no photo that pulls back or drifts. A photo must fill the screen and be sharp: use files at least about 1,500 px wide, crop to vertical on the subject, or use a video clip. At most 1 small photo a Reel (grader Q27). Real photos of the real place stay: the hits used them.
+- Hokkaido stays the first region. No Santa / Christmas.
+- SMALL TEST "dm-early" on 2 of the 4 a day (spec "dm_early": true): after point 1, one small on-screen line "Full guide: comment DM" for about 2 s, no voice. Compare DMs per 1,000 views with the other two.
+- FACT from Travelpayouts: the two newest bookings (airport transfer, Niseko gear rental) both came from links sent in DMs, none from a page. A DM may carry the booking link directly: one Klook line, the one most people can use.
+
+## FIRST kbyg-orig REEL: HOKKAIDO SKI, WHICH RESORT (Ling's idea 30 Dec 19:14) — Discover content run + Reels producer, next runs
+1. DISCOVER PAGE first (content run): one page "Skiing in Hokkaido: which resort fits you" = 5 resorts, each with who it suits, ONE reason, how to get there from Sapporo or New Chitose, the day price, and its booking box. We have the places teine, sapporo-kokusai, kiroro, niseko-united, furano-ski and the tracked links klook/teine-all-in, klook/kokusai-ski-day, klook/kiroro, klook/niseko-first-ski-trip-from-new-chitose-2 (gear rental). teine has NO box yet: wire klook/teine-all-in. FACTS FIRST: read each resort's own site for 2026-27 season dates, lift prices, night skiing and the bus; open each Klook page and check it is bookable (not "Currently unavailable"). No "best" as our own claim: "pick by what you want" (first time on snow and close to the city / powder without changing hotel / a full ski trip). Rusutsu or Tomamu may replace one if the official facts are stronger.
+2. REEL (producer): "Skiing in Hokkaido? Pick your resort: 3 things first" (or the plainest wording that names the choice). THREE resorts in the Reel, one reason and one number each, 3-4 sentences a point; the page has all five. Ending: "Comment DM for our full Hokkaido ski guide: all 5 resorts, lift passes and gear rental." dm_reason: "someone planning a Hokkaido ski day gets which resort fits them and where to book the pass, gear and bus".
+3. DM (main chat wires it when the page is live): keyword SKI -> the new Discover page + ONE Klook line (the ski day with transfer and gear from Sapporo, the one most first-timers can use). SNOWBOARD and TEINE keep the Teine guide.
+4. Main chat reads the spec and the page before the Reel is queued.

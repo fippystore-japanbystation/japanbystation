@@ -140,6 +140,21 @@ def grade(slug):
       q("Q18 ending says 'N more ... in our full guide' and N matches the guide's headings", n >= 1 and not missing and said,
         ("no 'more' list in spec" if not n else "") + (" not in guide: " + "; ".join(missing) if missing else "") + ("" if said else f" ending doesn't say '{n} more'"))
     tot = sum(secs(x) for x in S)
+    # Q27 (Ling 30 Dec 19:14: small "zoomed-out" photos are not attractive): a photo too small to fill the screen is shown
+    # as a strip over a blurred copy of itself (reelkit SHARPNESS rule). At most 1 such photo a Reel; use a bigger photo or a video clip.
+    try:
+        from PIL import Image as _PI
+        _cd = s.get("clipdir", ""); _cd = _cd if os.path.isabs(_cd) else os.path.join(REEL, _cd)
+        _small = []
+        for _x in S:
+            for _c in _x.get("clips", []):
+                _f = _c[0] if isinstance(_c, (list, tuple)) else _c
+                if str(_f).lower().endswith((".jpg", ".jpeg", ".png", ".webp")) and os.path.exists(os.path.join(_cd, _f)):
+                    _w, _h = _PI.open(os.path.join(_cd, _f)).size
+                    if max(1080 / _w, 1920 / _h) > 1.45: _small.append(_f)
+        q("Q27 photos fill the screen (at most 1 small photo shown as a strip on a blurred background)", len(_small) <= 1, f"{len(_small)} small: " + ", ".join(_small[:5]))
+    except Exception as _e:
+        pass
     dur = None
     if os.path.exists(mp4):
         try: dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp4],capture_output=True,text=True).stdout.strip())
