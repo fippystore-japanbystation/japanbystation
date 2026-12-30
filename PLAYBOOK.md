@@ -3923,3 +3923,14 @@ Model to copy: reel/specs/niseko-ski-rental-3-things-to-know.json. Rules (grader
 - hozugawakudari.jp cannot be read by WebFetch, but opens in the built-in browser. When an operator's site fails in WebFetch, open it in the browser before writing "couldn't confirm".
 - AUDIT TASK (Discover audit, next runs): find other places whose `g` guide is about ANOTHER place while the place has its own guide (compare the place name with the guide slug/title), and places marked "All year" whose `av.closed` runs longer than 3 weeks. Fix them the same way, main chat's kyoto_v1.py entries are the model.
 - DONE by main chat 18:25: 22 more places (GFIX table) now also use their own guide on their /discover/place/ page and in data.json (build_data.py OWN_GUIDE; city worlds already did). Santa Maria cruise badge shows its dock closure. When a place gets its own guide, add it to BOTH tables. Still for the audit: owakudani (ropeway closure 12 Jan - 26 Feb 2027 vs "All year").
+
+## DISCOVER AUDIT: FACTS FIRST (Ling 30 Dec 18:06: "Discover Agent 必须要自己多做多 review，不要再有那么多错误") — overrides the order of work in every older audit rule
+ChatGPT, not us, found that the Hozugawa boat page described the train and that our boat guide said "heated". Cause: only 202 of 876 places name an official page; the rest copy OUR guides, and the audit compared Discover with our guides, so a wrong guide passed.
+EVERY audit run, in this order:
+1. `python3 brain/evals/discover/check.py --next 10`. Fix every problem line first (or add it to allow.json only if it is really right, with the reason in the run log).
+2. Read the next 10 places on their OFFICIAL site (operator, park, railway, city), not on our guide and not on a blog. WebSearch the official page, then WebFetch; if it fails, open it in the built-in browser. Compare: what it is, where to board/enter and the exit, price, hours, closed days and winter breaks, what is different THIS season, how to book, and where our booking and guide buttons lead. Read the page the way a visitor would: does every paragraph talk about THIS place?
+3. A wrong fact: grep the place's name in site/guides, brain/facts.md, brain/discover-worlds, reel/specs and keywords (DM lines) and correct it EVERYWHERE the same run, not only on the page where it was seen.
+4. Write each place into brain/evals/discover/officially-checked.json (on, url, found) and set av.src_url + checked. "ok" only if the official page was really read. Could not be read = leave it out and say so.
+5. Only then layout and wording.
+Run log line: problems found by check.py / fixed · places read officially / wrong. Main chat reports these two numbers to Ling every day and re-reads 2 of the "ok" places itself.
+Pace: 10 a run x 4 runs = about 40 a day; places where people pay or that have dates come first, about 3 weeks for all. New places: official page read BEFORE they go live, with src_url (Discover content run).

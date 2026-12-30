@@ -1,0 +1,17 @@
+{
+ "hozugawa-boat": {
+  "on": "2026-12-30",
+  "url": "https://www.hozugawakudari.jp/service/timetable",
+  "found": "wrong guide; winter boats said heated"
+ },
+ "sagano-romantic-train": {
+  "on": "2026-12-30",
+  "url": "https://www.sagano-kanko.co.jp/en/",
+  "found": "All year badge in winter break"
+ },
+ "t38": {
+  "on": "2026-12-30",
+  "url": "https://www.jr-tower.com/t38",
+  "found": "ok (New Year closure not on the page)"
+ }
+}
