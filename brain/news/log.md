@@ -220,3 +220,5 @@ COMMENT LOG 30 Dec 11:29 El Nino Reel: 2 replies, 4 likes. Replies: 「您的感
 | 20:30 | f: first multi-cancer blood test approved in the US | [health] | hope and fear | FDA 15 Dec 2026 via Quartz, Medscape, SEC filing of Grail, breastcancer.org, medicaldaily (panel 7-2-1; NHS-Galleri 140,000 missed main goal), world-today-journal (106 of 303) ; US$799. Product name only in the caption. |
 Twist per Reel: e = tree roots of a 90m-year-old forest; s = "even without El Nino"; f = 303 with cancer, 106 found, 197 got a clean report.
 New kit: voxel flight over a height map (lib_e.js fly / under, images hm.png, hc.png made by mk.py), Antarctica outline (ant.js), hotCity, thermo, tube, vessel, dnaB. Letters e s f.
+
+Status 30 Dec 15:21: Reels of 31 Dec 14:15 antarctica (96 s), 18:00 heat-2027 (101 s), 20:30 blood-test (93 s) scheduled + cover set in the n8n state. Voice lines e10, f05, f07 redone (unclear words).

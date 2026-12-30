@@ -50,4 +50,5 @@ MADE 30 Dec: new weight-loss drug itself (Reel 30 Dec 20:30). 31 Dec 10:00 = Moo
 PLAN 31 Dec Reels: 10:00 Moon (done), 14:15 / 18:00 / 20:30 = under Antarctica's ice; city heat; one big story that touches ordinary people (health, food, water, safety, money), NOT an AI-model story (12e), chosen at 13:42. 18:00 = the strongest nature story (slot of the hit).
 
 MADE 30 Dec for 31 Dec: under Antarctica's ice (14:15), 2027 hottest year + city heat (18:00), US approves cancer blood test (20:30).
+Status 30 Dec 15:21: all four Reels of 31 Dec confirmed scheduled + cover set.
 OPEN for later (big + touches people): 909 million people without secure water (UN University, 7 Dec 2026); first mRNA cancer vaccine that passed a large trial (melanoma, -42%); pancreatic cancer pill that doubled survival (Aug 2026).
