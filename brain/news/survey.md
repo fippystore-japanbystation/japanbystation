@@ -30,7 +30,7 @@ Not for us: Fed bets, Burry, options, Cuba drone pictures.
 ## 30 Dec 2026 (round 3; web only, follows GUIDE 12b: big events, nature, discovery)
 | Story | Source | Our angle | Status |
 |---|---|---|---|
-| Map of the land under Antarctica's ice: thousands of unknown hills and ridges (Science, 2026; in the year-end lists of BBC, Dhaka Tribune, Anadolu) | BBC / Yahoo 23 Dec, Dhaka Tribune 25 Dec | What lies under 2-4 km of ice, large parts below sea level: which coasts and cities care | PICK: Reel 31 Dec |
-| Heat that cities saw once in ten years could come several times a year by 2100 (highest in Asia and Africa) | earth.com 29 Dec | Which cities first, what they already do; sequel to El Nino | PICK: Reel 31 Dec (verify the study) |
+| Map of the land under Antarctica's ice: thousands of unknown hills and ridges (Science, 2026; in the year-end lists of BBC, Dhaka Tribune, Anadolu) | BBC / Yahoo 23 Dec, Dhaka Tribune 25 Dec | What lies under 2-4 km of ice, large parts below sea level: which coasts and cities care | MADE: Reel 31 Dec 14:15 |
+| Heat that cities saw once in ten years could come several times a year by 2100 (highest in Asia and Africa) | earth.com 29 Dec | Which cities first, what they already do; sequel to El Nino | MADE: Reel 31 Dec 18:00 (joined with the Met Office forecast for 2027) |
 | AI companies pay up to US$295,000 for people who win over residents near data centres | Tom's Hardware 29 Dec | When a machine needs neighbours' permission | PICK: text 31 Dec or 1 Jan |
 Reserve: economists who doubted it now say AI slows entry-level hiring (Stanford December update, AI-Weekly 29 Dec).

@@ -1,6 +1,7 @@
 import json,sys
 from scripts import R
 for k,L in R.items():
+    if len(sys.argv)>1 and k not in sys.argv[1]: continue
     if k in "bd": continue
     t=.08;S=[]
     for i,tx,cap,sp in L:
