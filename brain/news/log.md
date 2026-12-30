@@ -41,12 +41,12 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 27 Dec 20:30 | cinematic 2D animation | OpenAI data centre paused | 842 | 613 (28 Dec) | | 20 s | | follows 3 |
 | 28 Dec 10:00 | paper cut-out | countries slowly disappearing (sad) | 2 | 2 | 1 | 3 s | | 0 |
 | 28 Dec 14:15 | paper cut-out | artificial sun 5.5 h (wonder) | 5 | 4 | 0 | 2 s | | 0 |
-| 28 Dec 18:00 | cinematic 2D animation | record El Nino, drought (worry) | 8,722 (15 h) | 8,052 | 4,376 | 27 s | 0:02 | 65 / 3 / 21 |
+| 28 Dec 18:00 | cinematic 2D animation | record El Nino, drought (worry) | 100,941 (39 h) | 80,499 | 57,557 | 41 s (47%) | 0:02 | 1,995 / 40 / 619; shares 365 |
 | 28 Dec 20:30 | paper cut-out | 50,000 humanoid robots (surprise + a little fear) | 1 | 1 | 1 | 28 s | | 0 |
-| 29 Dec 10:00 | cinematic 2D animation | planet radio signal, Beta Pictoris b (wonder) | | | | | | |
-| 29 Dec 14:15 | cinematic 2D animation | Neuralink, games by thought (moved) | | | | | | |
-| 29 Dec 18:00 | cinematic 2D animation | AI is short of electricians (surprise; survey pick) | | | | | | |
-| 29 Dec 20:30 | cinematic 2D animation | malls become places to eat (warm) | | | | | | |
+| 29 Dec 10:00 | cinematic 2D animation | planet radio signal, Beta Pictoris b (wonder) | 6,851 (23 h) | 6,215 | 2,838 | 18 s | | 66 engagement / 0 / 11 |
+| 29 Dec 14:15 | cinematic 2D animation | Neuralink, games by thought (moved) | 255 (19 h) | 216 | 145 | 21 s | | 6 / 0 / 1 |
+| 29 Dec 18:00 | cinematic 2D animation | AI is short of electricians (surprise; survey pick) | 1,703 (15 h) | 1,414 | 905 | 26 s | | 20 / 0 / 6 |
+| 29 Dec 20:30 | cinematic 2D animation | malls become places to eat (warm) | 364 (13 h) | 337 | 182 | 15 s | | 4 / 0 / 0 |
 | 30 Dec 10:00 | cinematic 2D animation | | | | | | | |
 | 30 Dec 14:15 | cinematic 2D animation | | | | | | | |
 | 30 Dec 18:00 | cinematic 2D animation | | | | | | | |
@@ -199,3 +199,5 @@ Status 30 Dec 08:08: ALL THREE CONFIRMED scheduled in the n8n state (07:55-08:05
 
 30 Dec 20:30 = l: NEW WEIGHT-LOSS DRUG (Ling, 30 Dec 08:38: first a Reel only about the drug: found how, effect, trial, how many use it, side effects, how long; then "你敢用嗎？"; the price / who wins story stays 1 Jan). [invention], emotion: tempted and afraid, 102 s, first Reel with 11za/11zb: pen drops in (0-1 s), twist at about 48 % ("十個用藥的人，八個腸胃不舒服"), second turn 60 % (weight back after stopping). Moon Reel moved to 31 Dec 10:00, so the 13:42 job makes THREE Reels for 31 Dec: 14:15, 18:00, 20:30.
 Sources: FDA / Novo Nordisk 17 Dec 2026 (PR Newswire, AJMC): Glemway (CagriSema), REDEFINE 1, 3,417 people, 68 weeks, 20.4% regardless of adherence (22.7% if all stay on it), placebo ~3%; Healthline (about 80% digestive side effects vs 40%); label warnings (pancreatitis, gallbladder, NAION, thyroid C-cell tumours in rodents); Gallup via IMD (3% 2024 -> 11% 2026, for weight loss); Oxford / BMJ 8 Jan 2026 (37 studies, 9,341 adults, back at start in 1.5-2 years); SELECT (17,604 people with heart disease, -20%). Danish company, approved in the US: not "invented by America".
+
+RESULTS 30 Dec 09:35: FOLLOWERS 636 (24 yesterday). El Nino 100,941 views, 80,499 viewers, 619 follows; Taiwan 55.5%, MALAYSIA 29.1%, Singapore 4.1%, Hong Kong 3%, US 2.4%; age 55-64 26.5%, 45-54 26%, 65+ 22.8%, 35-44 16.6%, 25-34 7.3%. Robots Reel (28 Dec, paper) woke up to 30. ANSWER to the open test: all four cinematic Reels of 29 Dec were pushed (6,851 / 1,703 / 364 / 255), so 4 a day is not the problem; keep 4. Texts: PFAS 58, quantum 30, apps 6: texts reach almost nobody. 500 followers reached: affiliate reminder given to Ling 30 Dec (iChannels, he applies himself).
