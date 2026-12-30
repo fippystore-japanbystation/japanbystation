@@ -103,7 +103,8 @@
 "LINK-OTHER"
 ],
 "kabukiza": [
-"ALL-YEAR"
+"ALL-YEAR",
+"LINK-OTHER"
 ],
 "bunkyo-civic-lounge": [
 "LINK-OTHER"
@@ -151,6 +152,21 @@
 "LINK-OTHER"
 ],
 "yebisu-brewery": [
+"LINK-OTHER"
+],
+"nijigen-no-mori": [
+"LINK-OTHER"
+],
+"nunobiki-herb": [
+"LINK-OTHER"
+],
+"atoa-kobe": [
+"LINK-OTHER"
+],
+"kobe-suma-seaworld": [
+"LINK-OTHER"
+],
+"nezu-museum": [
 "LINK-OTHER"
 ]
 }

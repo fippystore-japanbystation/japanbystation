@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "himeji-central-park":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 300, "name": "Himeji Central Park", "area": "Himeji"},
+ "nijigen-no-mori":{"good_from": 10, "good_to": 16, "best": 10, "minutes": 240, "name": "Nijigen no Mori", "area": "Awaji Island"},
+ "sasayama":{"good_from": 9, "good_to": 16.5, "best": 10, "minutes": 180, "name": "Sasayama castle town", "area": "Tamba-Sasayama"},
+ "nachi-falls":{"good_from": 8, "good_to": 15, "best": 9, "minutes": 180, "name": "Nachi Falls", "area": "Kumano"},
  "kaiyodo-miraiza":{"good_from": 9.5, "good_to": 16.5, "best": 10, "minutes": 60, "name": "Kaiyodo figure museum", "area": "Osaka Castle"},
  "keitakuen":{"good_from": 9.5, "good_to": 16.5, "best": 10, "minutes": 45, "name": "Keitakuen Garden", "area": "Tennoji"},
  "nagai-botanical-garden":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 75, "name": "Nagai Botanical Garden", "area": "Nagai"},
@@ -106,6 +110,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "tokyo-joypolis":{"good_from": 11, "good_to": 17.5, "best": 13, "minutes": 210, "name": "Tokyo Joypolis"},
+ "yokohama-air-cabin":{"good_from": 10, "good_to": 20.5, "best": 16.5, "minutes": 30, "name": "Yokohama Air Cabin"},
+ "yunessun":{"good_from": 10, "good_to": 16, "best": 13, "minutes": 150, "name": "Yunessun"},
+ "tokyo-dome-attractions":{"good_from": 10, "good_to": 18, "best": 14, "minutes": 150, "name": "Tokyo Dome City Attractions"},
  "yebisu-brewery":{"good_from": 12, "good_to": 18, "best": 16, "minutes": 60, "name": "Yebisu Brewery"},
  "sword-museum":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 60, "name": "Japanese Sword Museum"},
  "science-museum-tokyo":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 150, "name": "Science Museum"},
@@ -177,6 +185,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "date-jidaimura":{"good_from": 9, "good_to": 14.5, "best": 10, "minutes": 150, "name": "Noboribetsu Date Jidaimura", "area": "Noboribetsu"},
  "sapporo-science-center":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 150, "name": "Sapporo Science Center", "area": "Shin-Sapporo"},
  "furano-ski":{"good_from": 8.5, "good_to": 15, "best": 9, "minutes": 360, "name": "Furano ski", "area": "Furano"},
  "sapporo-kokusai":{"good_from": 9, "good_to": 14, "best": 9, "minutes": 300, "name": "Sapporo Kokusai", "area": "Jozankei"},

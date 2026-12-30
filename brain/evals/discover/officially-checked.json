@@ -208,5 +208,50 @@
   "on": "2026-12-31",
   "url": "https://www.osaka-art-museum.jp/information",
   "found": "ok (9:30-17:00, last entry 16:30, closed Mondays; Keitakuen combined ticket 600 yen); New Year dates were missing: 28 Dec-4 Jan (the page says dates can change by year)"
+ },
+ "himeji-central-park": {
+  "on": "2026-12-31",
+  "url": "https://www.hyogo-tourism.jp/world/spot/detail_1053.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "nijigen-no-mori": {
+  "on": "2026-12-31",
+  "url": "https://nijigennomori.com/en/?p=17182",
+  "found": "ok (new place, written from this page)"
+ },
+ "sasayama": {
+  "on": "2026-12-31",
+  "url": "https://www.hyogo-tourism.jp/world/spot/detail_1082.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "nachi-falls": {
+  "on": "2026-12-31",
+  "url": "https://www.tb-kumano.jp/en/?p=363",
+  "found": "ok (new place, written from this page)"
+ },
+ "tokyo-joypolis": {
+  "on": "2026-12-31",
+  "url": "https://tokyo-joypolis.com/language/english",
+  "found": "ok (new place, written from this page)"
+ },
+ "yokohama-air-cabin": {
+  "on": "2026-12-31",
+  "url": "https://yokohama-air-cabin.jp/en/about",
+  "found": "ok (new place, written from this page)"
+ },
+ "yunessun": {
+  "on": "2026-12-31",
+  "url": "https://www.yunessun.com/en/guide/price.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "tokyo-dome-attractions": {
+  "on": "2026-12-31",
+  "url": "https://www.tokyo-dome.co.jp/en/at-raku/schedule-price",
+  "found": "ok (new place, written from this page)"
+ },
+ "date-jidaimura": {
+  "on": "2026-12-31",
+  "url": "https://edo-trip.jp/en/faq/",
+  "found": "ok (new place, written from this page)"
  }
 }

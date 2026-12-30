@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "himeji-central-park": "Drive Past Lions on a Safari, Then Skate the Winter Rink, Near Himeji",
+ "nijigen-no-mori": "Zipline Into the Mouth of a Life-Size Godzilla on Awaji Island",
+ "sasayama": "Walk an Edo Castle Town of White Walls and Black-Bean Bread in Tamba",
+ "nachi-falls": "Climb Ancient Stone Steps to Japan's Highest Single-Drop Waterfall",
+ "tokyo-joypolis": "Ride 20-Plus Indoor Coasters and VR Games on a Rainy Day in Odaiba",
+ "yokohama-air-cabin": "Float Over Yokohama's Harbour in a City Ropeway Cabin at Dusk",
+ "yunessun": "Soak in a Coffee Bath in Swimsuits at Hakone's Hot-Spring Theme Park",
+ "tokyo-dome-attractions": "Ride a Roller Coaster Through the Buildings in Central Tokyo",
+ "date-jidaimura": "Watch Ninja Leap a 10-Metre Fort in an Edo Town Near Noboribetsu",
  "kaiyodo-miraiza": "See 3,000 Anime and Monster Figures by Japan's Famous Figure Maker at Osaka Castle",
  "keitakuen": "Stroll a Merchant Family's Pond Garden Hidden in Tennoji Park",
  "nagai-botanical-garden": "Walk 24 Hectares of Gardens Round a Big Pond in South Osaka",
@@ -327,6 +336,12 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "nijigen-no-mori": dict(walk="About 20 min on foot from the Nijigen no Mori (Highway Oasis) bus stop to the Godzilla attraction"),
+ "sasayama": dict(walk="About 2 min on foot from the Nikai-machi bus stop; about 5 min to the Oshoin"),
+ "tokyo-joypolis": dict(walk="About 2 min on foot from Odaiba-kaihinkoen Station; 5 min from Tokyo Teleport"),
+ "yokohama-air-cabin": dict(walk="Right in front of JR Sakuragicho Station"),
+ "yunessun": dict(walk="Across the road from the Kowakien bus stop"),
+ "tokyo-dome-attractions": dict(walk="About 1 min on foot from Korakuen Station"),
  "kaiyodo-miraiza": dict(walk="About 15 min on foot from JR Morinomiya, Osakajo-koen or Tenmabashi Station"),
  "keitakuen": dict(walk="About 5 min on foot from Tennoji Station"),
  "nagai-botanical-garden": dict(walk="About 800 m on foot from Nagai Station Exit 3 (Midosuji Line)"),
