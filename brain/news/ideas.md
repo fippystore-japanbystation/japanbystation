@@ -39,3 +39,13 @@ IDEA (Ling, 29 Dec: AI one-person companies are fine), Reel or text, not made ye
 SURVEY PICKS 29 Dec: 'three new AI models a day' = MADE, Reel 30 Dec 10:00; 'a company that fires people for you' (Deel) = text, open; AI break-ins 91 times = reserve.
 
 MADE 29 Dec for 30 Dec: AI models a day (10:00), one-person companies (14:15), food after El Nino (18:00), Moon race (20:30).
+
+CLOSE TO DAILY LIFE (Ling, 30 Dec 08:05: "文字方面有哪一些比较贴近人们生活的大事件内容可以试试看放进去"): from 31 Dec, 1 of the 3 texts a day is a BIG world event that people feel at home (wallet, phone, food, health, travel, job). International, no local social news, no investment or medical advice. Verify again before writing:
+| Topic | Slot | Start facts (30 Dec) |
+|---|---|---|
+| Why the next phone costs more: AI eats the memory chips | text 31 Dec 12:30 | IDC 2 Dec: average smartphone US$586 (2026) -> US$682 (2027), +16.5%; PCs +15.7%; shipments 953 m, cheap phones hit hardest; relief not before 2028 |
+| Weight-loss drug at half price from 1 Jan, and the snack makers | text 1 Jan 08:30 | Novo Nordisk: Wegovy US list price about US$1,349 -> US$675 a month from 1 Jan 2027; 11% of US adults take such drugs (3% in 2024, IMD); snack sales. Business story, no health advice |
+| Will flights get 20% dearer? Two forecasts disagree | text, open | Ryanair's boss warns +15-20%; Amex GBT Air Monitor 2027 expects +0.3-0.4% on many routes |
+| Why the electricity bill rises although solar gets cheaper | text, open | grids, data centres; find examples from several countries |
+| Coffee and olive oil get cheaper: who notices it at the table? | text, open | check harvest and shop prices |
+Compare after a week with the other texts.

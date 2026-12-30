@@ -190,3 +190,5 @@ COMMENTS (30): about a third are prayers, several are politics or insults, few r
 
 COMMENT LOG (no names): 30 Dec 08:01 El Nino Reel: 3 replies (approved wording), 9 likes (3 + 6 prayers). Profile switched back.
 How: act as 誰賺誰賠, open the Reel, click "Comment, N comments", sort by "Newest", load all by scrolling the comment panel to its end + "View more comments"; click Reply on the comment, the box is [role=textbox][aria-label="Reply to <name>"], paste with ClipboardEvent, look at a screenshot, press Enter.
+
+MONETIZE (screenshot 30 Dec 08:01): "Your interest has been submitted ... we'll notify you when you become eligible". So the interest IS recorded: no more reminder at 1,000 followers. Views 28 days 14.8K = same as similar monetizing creators (14.8K); only watch time is behind (26.9 s vs 34.1 s).
