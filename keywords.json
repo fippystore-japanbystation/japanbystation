@@ -13861,6 +13861,102 @@
    "url": "https://japanbystation.com/go/klook/rokko-snow"
   }
  },
+ "WANDER": {
+  "url": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "title": "Half a day free in Tokyo? Go here",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "It's two places near Tokyo where half a day with no list works well: Kamakura and Kawagoe.",
+    "We cover Kamakura and Kawagoe, two places near Tokyo you can do in half a day with no list."
+   ]
+  },
+  "dm": {
+   "short": "places near Tokyo where you can just walk",
+   "pick": "with half a day, Kawagoe's old streets are the easiest to wander.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "And for Kyoto, the quiet side of Arashiyama is here:",
+   "lines": [
+    "And for Kyoto, the quiet side of Arashiyama is here:"
+   ],
+   "url": "https://japanbystation.com/discover/kyoto/arashiyama/"
+  }
+ },
+ "JUSTWALK": {
+  "url": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "title": "Half a day free in Tokyo? Go here",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "It's two places near Tokyo where half a day with no list works well: Kamakura and Kawagoe.",
+    "We cover Kamakura and Kawagoe, two places near Tokyo you can do in half a day with no list."
+   ]
+  },
+  "dm": {
+   "short": "places near Tokyo where you can just walk",
+   "pick": "with half a day, Kawagoe's old streets are the easiest to wander.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "And for Kyoto, the quiet side of Arashiyama is here:",
+   "lines": [
+    "And for Kyoto, the quiet side of Arashiyama is here:"
+   ],
+   "url": "https://japanbystation.com/discover/kyoto/arashiyama/"
+  }
+ },
+ "NOPLAN": {
+  "url": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "title": "Half a day free in Tokyo? Go here",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "It's two places near Tokyo where half a day with no list works well: Kamakura and Kawagoe.",
+    "We cover Kamakura and Kawagoe, two places near Tokyo you can do in half a day with no list."
+   ]
+  },
+  "dm": {
+   "short": "places near Tokyo where you can just walk",
+   "pick": "with half a day, Kawagoe's old streets are the easiest to wander.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "And for Kyoto, the quiet side of Arashiyama is here:",
+   "lines": [
+    "And for Kyoto, the quiet side of Arashiyama is here:"
+   ],
+   "url": "https://japanbystation.com/discover/kyoto/arashiyama/"
+  }
+ },
+ "NOLIST": {
+  "url": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "disc": "https://japanbystation.com/discover/tokyo/half-day-trips/",
+  "title": "Half a day free in Tokyo? Go here",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "It's two places near Tokyo where half a day with no list works well: Kamakura and Kawagoe.",
+    "We cover Kamakura and Kawagoe, two places near Tokyo you can do in half a day with no list."
+   ]
+  },
+  "dm": {
+   "short": "places near Tokyo where you can just walk",
+   "pick": "with half a day, Kawagoe's old streets are the easiest to wander.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "And for Kyoto, the quiet side of Arashiyama is here:",
+   "lines": [
+    "And for Kyoto, the quiet side of Arashiyama is here:"
+   ],
+   "url": "https://japanbystation.com/discover/kyoto/arashiyama/"
+  }
+ },
  "TOKYOHOTEL": {
   "url": "https://japanbystation.com/discover/tokyo/where-to-stay/",
   "disc": "https://japanbystation.com/discover/tokyo/where-to-stay/",
