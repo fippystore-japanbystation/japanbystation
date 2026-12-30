@@ -100,3 +100,4 @@ Korea: 2024 closures 1,008,282 (first time over a million); 5-year survival 36.5
 Answer in the last third: people who push the young to start a business promise "you earn more"; the numbers only prove "most did not close".
 Not proven / say so: Taiwan has no official survival rate by founder's age; income and payback are job-bank polls; Malaysia not checked (check before making; add one line if a solid number exists).
 Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. Verify every number again on the day; 我 not 我們.
+- TITLE of the 2 Jan startup Reel (30 Dec 19:40): Ling proposed 「創業 5 年，只剩 10%？」. The saying people quote is "1 year: 90% close; 5 years: 1% left", so "5 years 10%" is not what anyone says and we could not call it the common claim. Proposed back: 「創業 1 年，就倒 9 成？」 (same "only 10% left" feeling, exact saying). Use that unless Ling answers otherwise; never put a number in the title that the saying does not contain.
