@@ -1,0 +1,236 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "slug": "karuizawa-ski-from-tokyo-3-things-to-know",
+ "format": "list",
+ "test": "kbyg-orig",
+ "keyword": "TOKYOSKI",
+ "guide": "discover/tokyo/ski",
+ "series": "Tokyo this winter",
+ "dm_reason": "a family or split group in Tokyo picking one snow day gets all 5 ski places near Tokyo with travel times, who each suits and where to book the lift ticket",
+ "emph": [
+  "own snow",
+  "free",
+  "next door"
+ ],
+ "pronounce": [
+  "Karuizawa"
+ ],
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Ski, then the outlet mall?",
+   "Karuizawa: 3 things to know"
+  ],
+  "short": "Karuizawa from Tokyo|3 things to know"
+ },
+ "cover": {
+  "title": "Ski, then the outlet mall?|[Karuizawa: 3 things to know]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "skp_karu1.jpg",
+  "t": 0
+ },
+ "opening_clip": "pexels:35119650 snowy Japanese countryside sliding past a train window",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk2_35119650b.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Karuizawa's ski slopes are an hour from Tokyo.",
+     "Karuizawa's ski slopes are an hour from Tokyo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "skp_karu1.jpg"
+    ],
+    [
+     "sk2_10901872.mp4",
+     0.0
+    ],
+    [
+     "sk2_28454062.mp4",
+     0.5
+    ],
+    [
+     "sk2_32080785.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Snow from October to March",
+    "small": "It makes its own snow"
+   },
+   "clauses": [
+    [
+     "First, it's open even when other places have no snow.",
+     "First, it's open even when other places have no snow."
+    ],
+    [
+     "Karuizawa Prince makes its own snow, so it runs from late October to the end of March.",
+     "Karuizawa Prince makes its own snow, so it runs from late October to the end of March."
+    ],
+    [
+     "By the resort's own count, about ninety-five percent of days have no snow or rain.",
+     "By the resort's own count, about 95% of days have no snow or rain."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk2_30754957.mp4",
+     0.5
+    ],
+    [
+     "sk2_20179800.mp4",
+     1.0
+    ],
+    [
+     "sk2_36019048.mp4",
+     3.0
+    ],
+    [
+     "sk2_20179798.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Easy for a first family ski day",
+    "small": "Kids ride the lifts free"
+   },
+   "clauses": [
+    [
+     "Second, it's an easy first ski day for a family.",
+     "Second, it's an easy first ski day for a family."
+    ],
+    [
+     "More than half of its fourteen runs are for beginners.",
+     "More than half of its 14 runs are for beginners."
+    ],
+    [
+     "Children up to primary-school age ride the lifts for free.",
+     "Children up to primary-school age ride the lifts for free."
+    ],
+    [
+     "Small children can sled and ride the snow escalator in the Snowman Park.",
+     "Small children can sled and ride the snow escalator in the Snowman Park."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk2_7406579.mp4",
+     0.5
+    ],
+    [
+     "sk2_6286999.mp4",
+     0.5
+    ],
+    [
+     "sk2_11714622.mp4",
+     0.5
+    ],
+    [
+     "sk2_36213675.mp4",
+     0.0
+    ],
+    [
+     "sk2_20179802.mp4",
+     1.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Not skiing? The outlet mall",
+    "small": "Right next door"
+   },
+   "clauses": [
+    [
+     "Third, not everyone has to ski.",
+     "Third, not everyone has to ski."
+    ],
+    [
+     "The outlet mall is right next door, so the rest of your group can shop.",
+     "The outlet mall is right next door, so the rest of your group can shop."
+    ],
+    [
+     "You can rent everything, even the ski wear, but bring your own gloves, hat and goggles.",
+     "You can rent everything, even the ski wear, but bring your own gloves, hat and goggles."
+    ],
+    [
+     "Lockers and a cloakroom take bags, so you can come straight from the hotel.",
+     "Lockers and a cloakroom take bags, so you can come straight from the hotel."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk2_29715106.mp4",
+     3.0
+    ],
+    [
+     "sk2_38772219.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo ski guide: five places and where to book.",
+     "Comment DM for our Tokyo ski guide: 5 places and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/tokyo/ski/ and pl karuizawa-prince-snow (tokyo-snow-day-trips-to-book; resort site read by main chat 30 Dec): ~1 h from Tokyo by bullet train; own snow, open late October to end of March (31 Oct-31 Mar); resort's figure ~95% of days without snow or rain; more than half of 14 runs beginner; children up to primary-school age ride lifts free; Snowman Park with sledding and snow escalator; outlet mall next door; rent everything incl. wear, gloves/hats/goggles not rented.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Ling's T2 brief (30 Dec 19:31, he liked Karuizawa). 1 real Commons photo of Karuizawa Prince (public domain); the outlet photo could not be fetched (Commons 429), so k3 shows unlabelled snow clips; train clips are real Japan.",
+ "clip_sources": {
+  "skp_karu1": "Commons: Prince Snow Resort Karuizawa.JPG, Ski Mania, public domain",
+  "sk2_10901872": "pexels 10901872",
+  "sk2_28454062": "pexels 28454062",
+  "sk2_32080785": "pexels 32080785",
+  "sk2_30754957": "pexels 30754957",
+  "sk2_20179800": "pexels 20179800",
+  "sk2_36019048": "pexels 36019048",
+  "sk2_20179798": "pexels 20179798",
+  "sk2_7406579": "pexels 7406579",
+  "sk2_6286999": "pexels 6286999",
+  "sk2_11714622": "pexels 11714622",
+  "sk2_36213675": "pexels 36213675",
+  "sk2_20179802": "pexels 20179802",
+  "sk2_29715106": "pexels 29715106",
+  "sk2_38772219": "pexels 38772219",
+  "sk2_35119650b": "pexels 35119650 (brightened, eq 0.06 / gamma 1.1)"
+ },
+ "caption": "Ski, then the outlet mall? Karuizawa: 3 things to know ⛷️🛍️\nTokyo this winter\n\n1️⃣ It has snow from October to March\nKaruizawa Prince makes its own snow, so it's open from late October to the end of March, even when other places have none. By the resort's own count, about 95% of days have no snow or rain.\n\n2️⃣ An easy first ski day for a family\nMore than half of its 14 runs are for beginners, and children up to primary-school age ride the lifts free. Small children can sled and ride the snow escalator in the Snowman Park.\n\n3️⃣ Not everyone has to ski\nThe outlet mall is right next door. You can rent everything, ski wear included, but bring your own gloves, hat and goggles. Lockers and a cloakroom take bags, so you can come straight from the hotel.\n\nKaruizawa is about an hour from Tokyo by bullet train.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo ski guide: 5 places, how long each takes and where to book.\n\n📷🎥 Photo: Ski Mania (public domain) via Wikimedia Commons. Video clips: Pexels.\n\n#karuizawa #karuizawaski #tokyodaytrip #japanwithkids #tokyowinter"
+}

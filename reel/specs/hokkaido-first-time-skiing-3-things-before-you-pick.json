@@ -1,0 +1,249 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "slug": "hokkaido-first-time-skiing-3-things-before-you-pick",
+ "format": "list",
+ "test": "kbyg-orig",
+ "dm_early": true,
+ "keyword": "HOKKAIDOSKI",
+ "guide": "discover/hokkaido/ski",
+ "series": "Hokkaido this winter",
+ "dm_reason": "someone planning a first Hokkaido ski day gets all 5 resorts side by side (who each suits, how to get there, day price) and where to book the pass, gear and transfer",
+ "emph": [
+  "Teine",
+  "powder",
+  "rent"
+ ],
+ "pronounce": [
+  "Teine",
+  "Kokusai",
+  "Sapporo",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "First time skiing in Hokkaido?",
+   "3 things before you pick a resort"
+  ],
+  "short": "First ski trip|in Hokkaido?|3 things first"
+ },
+ "cover": {
+  "title": "First time skiing in Hokkaido?|[3 things before you pick a resort]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sk2_15985937.mp4",
+  "t": 2.0
+ },
+ "opening_clip": "pexels:15985937 chairlift over a busy, sunny beginner area at a Japanese ski resort",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk2_15985937.mp4",
+     0.5
+    ]
+   ],
+   "clauses": [
+    [
+     "You can learn to ski forty minutes from Sapporo.",
+     "You can learn to ski 40 minutes from Sapporo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "skp_teine1.jpg"
+    ],
+    [
+     "sk2_37564964.mp4",
+     1.0
+    ],
+    [
+     "sk2_31150436.mp4",
+     0.5
+    ],
+    [
+     "sk2_20179800.mp4",
+     0.5
+    ],
+    [
+     "sk2_10901872.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Start at Sapporo Teine",
+    "small": "The closest to the city"
+   },
+   "clauses": [
+    [
+     "First, start at Sapporo Teine, the closest resort to the city.",
+     "First, start at Sapporo Teine, the closest resort to the city."
+    ],
+    [
+     "It's about forty minutes from Sapporo Station by train and bus.",
+     "It's about 40 minutes from Sapporo Station by train and bus."
+    ],
+    [
+     "Its Olympia zone has wide, gentle slopes for beginners and families.",
+     "Its Olympia zone has wide, gentle slopes for beginners and families."
+    ],
+    [
+     "The Highland zone is for people who already ski.",
+     "The Highland zone is for people who already ski."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "skp_kok2.jpg"
+    ],
+    [
+     "sk2_15352602.mp4",
+     1.0
+    ],
+    [
+     "sk2_32080785.mp4",
+     0.0
+    ],
+    [
+     "sk2_15459559.mp4",
+     0.5
+    ],
+    [
+     "sk2_30754957.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Deep snow? Sapporo Kokusai",
+    "small": "About an hour from the city"
+   },
+   "clauses": [
+    [
+     "Second, for deep powder snow, look at Sapporo Kokusai.",
+     "Second, for deep powder snow, look at Sapporo Kokusai."
+    ],
+    [
+     "It's about an hour from the city, and has a snow escalator for first-timers.",
+     "It's about an hour from the city, and has a snow escalator for first-timers."
+    ],
+    [
+     "A reserved ski bus from Sapporo with a lift ticket is nine thousand eight hundred yen.",
+     "A reserved ski bus from Sapporo with a lift ticket is ¥9,800."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sk2_7406601.mp4",
+     0.0
+    ],
+    [
+     "sk2_6286999.mp4",
+     0.5
+    ],
+    [
+     "sk2_11714622.mp4",
+     0.5
+    ],
+    [
+     "sk2_31150441.mp4",
+     0.0
+    ],
+    [
+     "sk2_20179798.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "No need to buy gear",
+    "small": "Rent the wear too"
+   },
+   "clauses": [
+    [
+     "Third, you don't need to buy any gear.",
+     "Third, you don't need to buy any gear."
+    ],
+    [
+     "You can rent skis, boards, boots and even the ski wear.",
+     "You can rent skis, boards, boots and even the ski wear."
+    ],
+    [
+     "No car? A day trip from Sapporo to Sapporo Kokusai includes the transfer and the rental.",
+     "No car? A day trip from Sapporo to Sapporo Kokusai includes the transfer and the rental."
+    ],
+    [
+     "You can add a beginner lesson too.",
+     "You can add a beginner lesson too."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk2_29715106.mp4",
+     2.0
+    ],
+    [
+     "sk2_7165557.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido ski guide: five resorts, lift prices and where to book.",
+     "Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/hokkaido/ski/ (main chat 30 Dec 19:45, resorts read on their own sites) and site/discover/pl teine + sapporo-kokusai: Teine closest, ~40 min from Sapporo Station by JR + bus, Olympia beginners/families, Highland for skiers, rent boards/boots/wear; Kokusai ~1 h, deep powder, snow escalator, reserved ski bus + lift ¥9,800; Klook day trip with transfer + gear rental, beginner lesson add-on. The page has all 5 resorts, prices, buses and booking boxes.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: Pexels snow-sport clips (unlabelled, no resort named on screen over them) + 2 real Commons photos of Teine and Sapporo Kokusai; Sapporo street and JR Hokkaido train clips are real Hokkaido.",
+ "clip_sources": {
+  "sk2_15985937": "pexels 15985937",
+  "skp_teine1": "Commons: Sapporo Teine Ski Resort. (31025461710).jpg, MIKI Yoshihito, CC BY 2.0",
+  "sk2_37564964": "pexels 37564964",
+  "sk2_31150436": "pexels 31150436",
+  "sk2_20179800": "pexels 20179800",
+  "sk2_10901872": "pexels 10901872",
+  "skp_kok2": "Commons: Sapporo-kokusai Ski Area 20160226.jpg, Rsa, CC BY-SA 3.0",
+  "sk2_15352602": "pexels 15352602",
+  "sk2_32080785": "pexels 32080785",
+  "sk2_15459559": "pexels 15459559",
+  "sk2_30754957": "pexels 30754957",
+  "sk2_7406601": "pexels 7406601",
+  "sk2_6286999": "pexels 6286999",
+  "sk2_11714622": "pexels 11714622",
+  "sk2_31150441": "pexels 31150441",
+  "sk2_20179798": "pexels 20179798",
+  "sk2_29715106": "pexels 29715106",
+  "sk2_7165557": "pexels 7165557"
+ },
+ "caption": "First time skiing in Hokkaido? 3 things before you pick a resort ⛷️❄️\nHokkaido this winter\n\n1️⃣ Start at Sapporo Teine\nSapporo Teine is the closest resort to the city, about 40 minutes from Sapporo Station by train and bus. Its Olympia zone has wide, gentle slopes for beginners and families; the Highland zone is for people who already ski.\n\n2️⃣ Want deep snow? Look at Sapporo Kokusai\nSapporo Kokusai is about an hour from the city, known for powder snow, with a snow escalator for first-timers. A reserved ski bus from Sapporo with a lift ticket is ¥9,800.\n\n3️⃣ You don't need to buy gear\nYou can rent skis, boards, boots and even the ski wear. No car? There's a day trip from Sapporo to Sapporo Kokusai with the transfer and the rental, and you can add a beginner lesson.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM for our full Hokkaido ski guide: Teine, Sapporo Kokusai, Kiroro, Niseko and Furano side by side, with lift prices, buses and where to book.\n\n📷🎥 Photos: MIKI Yoshihito (CC BY 2.0) and Rsa (CC BY-SA 3.0) via Wikimedia Commons. Video clips: Pexels.\n\n#hokkaidoski #firsttimeskiing #sapporo #japanski #skijapan #hokkaidowinter"
+}

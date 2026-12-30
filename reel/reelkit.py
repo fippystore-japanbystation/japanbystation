@@ -153,7 +153,9 @@ def render(spec, tj, wd, stills=False):
     # Ling 19 Dec 18:19: Reels 30–40 s (max 45), 1–2 points. Hard stop so a long Reel can't be made by accident.
     _pts = [x for x in spec["scenes"] if re.fullmatch(r"k\d+", x["id"])]
     if len(_pts) < 2: raise SystemExit(f"STOP: {len(_pts)} point(s). Ling 19 Dec 18:33: at least 2 points per Reel (30-40 s, max 45 s).")
-    if tj["end"] > 45.5 and not stills: raise SystemExit(f"STOP: voice is {tj['end']:.0f}s. Ling 19 Dec: Reels must be 30-40 s, max 45. Shorten the text.")
+    # Ling 30 Dec 19:14: the "kbyg-orig" format test is 45-55 s (grader Q17 accepts 44-60)
+    _lim = 60.5 if str(spec.get("test", "")) == "kbyg-orig" else 45.5
+    if tj["end"] > _lim and not stills: raise SystemExit(f"STOP: voice is {tj['end']:.0f}s. Ling 19 Dec: Reels must be 30-40 s, max 45. Shorten the text.")
     cd = spec["clipdir"]; END = round(tj["end"] + 1.0, 2)
     S = {s["id"]: s for s in spec["scenes"]}; order = [s["id"] for s in spec["scenes"]]
     B = {}
@@ -372,6 +374,10 @@ def render(spec, tj, wd, stills=False):
                 rr(d, (x0 + 8, y + 8, x0 + 8 + w1, y + 68), 30, al(COL["coral"], a)); d.text((x0 + 28, y + 12), t1, font=f1, fill=al(INK, a))
                 d.text((x0 + 8 + w1 + 14, y + 20), t2, font=f2, fill=al(INK, a))
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
+        # Ling 30 Dec 19:14 "dm-early" test: after point 1, a small silent line "Full guide: comment DM" for about 2 s
+        if spec.get("dm_early") and len(order) > 3 and s == order[2] and lt < 2.2:
+            a_ = ease(lt / .25) * min(1, (2.2 - lt) / .3); fe = F(36); te_ = "Full guide: comment DM"; we = fe.getlength(te_) + 56
+            rr(d, (W/2 - we/2, 1500, W/2 + we/2, 1566), 33, al(CREAM, .94 * a_)); ctext(d, 1508, te_, fe, al(INK, a_))
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
         if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch", True) and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
         if s not in (order[0], order[-1]): vslabel(d, t)

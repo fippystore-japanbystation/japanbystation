@@ -1,0 +1,20 @@
+{
+ "slug": "karuizawa-ski-from-tokyo-3-things-to-know",
+ "spec": "reel/specs/karuizawa-ski-from-tokyo-3-things-to-know.json",
+ "video": "reel/out/karuizawa-ski-from-tokyo-3-things-to-know.mp4",
+ "why_in_set": "v3 run 30 Dec ~21:00 MYT: Tokyo ski series T2 (Karuizawa: own snow Oct-Mar, family first day, outlet mall next door), kbyg-orig; facts from /discover/tokyo/ski/ + pl karuizawa-prince-snow",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Commons photo of Karuizawa Prince; train-window clip is real Japan; sunny Pexels slope clips unlabelled; no mall footage (Commons 429), no place named over the wrong footage"
+  },
+  "J2 facts only from the ski Discover page": {
+   "pass": true,
+   "why": "every number is on the page or pl/karuizawa-prince-snow"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "adults only, mostly wide or from behind"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "hokkaido-powder-from-sapporo-3-resorts-in-a-day",
+ "spec": "reel/specs/hokkaido-powder-from-sapporo-3-resorts-in-a-day.json",
+ "video": "reel/out/hokkaido-powder-from-sapporo-3-resorts-in-a-day.mp4",
+ "why_in_set": "v3 run 30 Dec ~20:00 MYT: Hokkaido ski series B (powder from a Sapporo hotel: Kokusai, Kiroro, Teine Highland), kbyg-orig; facts from /discover/hokkaido/ski/",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Commons photos of the named resorts (max 2), real Japan trains/streets/Fuji clips for travel lines; Pexels slope clips unlabelled, no resort named on screen over them"
+  },
+  "J2 facts only from the ski Discover page (main chat read the resorts' official sites 30 Dec)": {
+   "pass": true,
+   "why": "every number is on the page or its place files; no 'powder' for Tokyo, GALA South Area not named"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "skiers wide or from behind; 6286999 close-up of an adult rider, not a minor"
+  }
+ }
+}

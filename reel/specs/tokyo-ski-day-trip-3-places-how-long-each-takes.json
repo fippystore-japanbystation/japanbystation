@@ -1,0 +1,257 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "slug": "tokyo-ski-day-trip-3-places-how-long-each-takes",
+ "format": "list",
+ "test": "kbyg-orig",
+ "dm_early": true,
+ "keyword": "TOKYOSKI",
+ "guide": "discover/tokyo/ski",
+ "series": "Tokyo this winter",
+ "dm_reason": "someone in Tokyo who wants one snow day gets all 5 ski and snow places with how long each takes, who each suits and where to book the lift ticket, lesson or bus tour",
+ "emph": [
+  "75",
+  "hour",
+  "Fuji"
+ ],
+ "pronounce": [
+  "Yuzawa",
+  "Karuizawa",
+  "Fuji"
+ ],
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Ski on a day trip from Tokyo?",
+   "3 places, and how long each takes"
+  ],
+  "short": "Ski from Tokyo?|3 day trips"
+ },
+ "cover": {
+  "title": "Ski on a day trip from Tokyo?|[3 places, and how long each takes]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "sk2_15985936.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:15985936 chairlifts over a sunny, busy Japanese ski slope",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk2_15985936.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "You can ski and still sleep in Tokyo tonight.",
+     "You can ski and still sleep in Tokyo tonight."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk2_41365481.mp4",
+     0.0
+    ],
+    [
+     "sk2_35119650.mp4",
+     0.5
+    ],
+    [
+     "sk2_36019048.mp4",
+     2.0
+    ],
+    [
+     "sk2_28454052.mp4",
+     0.5
+    ],
+    [
+     "sk2_15985937.mp4",
+     3.0
+    ],
+    [
+     "sk2_15459559.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "GALA Yuzawa",
+    "small": "About 75 minutes by bullet train"
+   },
+   "clauses": [
+    [
+     "First, GALA Yuzawa is the easiest ski day from Tokyo.",
+     "First, GALA Yuzawa is the easiest ski day from Tokyo."
+    ],
+    [
+     "It's about seventy-five minutes by bullet train, and the train stops inside the ski centre.",
+     "It's about 75 minutes by bullet train, and the train stops inside the ski centre."
+    ],
+    [
+     "Tickets, rental and the gondola are all on one floor.",
+     "Tickets, rental and the gondola are all on one floor."
+    ],
+    [
+     "A one-day lift ticket is seven thousand yen online.",
+     "A 1-day lift ticket is ¥7,000 online."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "skp_karu1.jpg"
+    ],
+    [
+     "sk2_37738769.mp4",
+     0.5
+    ],
+    [
+     "sk2_36213675.mp4",
+     0.0
+    ],
+    [
+     "sk2_28454062.mp4",
+     0.5
+    ],
+    [
+     "sk2_7406579.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Karuizawa Prince",
+    "small": "About an hour from Tokyo"
+   },
+   "clauses": [
+    [
+     "Second, Karuizawa Prince is about an hour from Tokyo.",
+     "Second, Karuizawa Prince is about an hour from Tokyo."
+    ],
+    [
+     "The slopes are ten minutes on foot from where you get off, or take the free shuttle.",
+     "The slopes are 10 minutes on foot from where you get off, or take the free shuttle."
+    ],
+    [
+     "More than half of its fourteen runs are for beginners.",
+     "More than half of its 14 runs are for beginners."
+    ],
+    [
+     "And there's an outlet mall next door for anyone who doesn't ski.",
+     "And there's an outlet mall next door for anyone who doesn't ski."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "skp_yeti1.jpg"
+    ],
+    [
+     "sk2_19756871.mp4",
+     0.0
+    ],
+    [
+     "sk2_35468443.mp4",
+     0.0
+    ],
+    [
+     "sk2_35468483.mp4",
+     0.5
+    ],
+    [
+     "sk2_7166176.mp4",
+     0.5
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Yeti, below Mt Fuji",
+    "small": "About 2½ hours by bus"
+   },
+   "clauses": [
+    [
+     "Third, Yeti is a small resort on the side of Mount Fuji.",
+     "Third, Yeti is a small resort on the side of Mt Fuji."
+    ],
+    [
+     "It's about two and a half hours from Tokyo by bus.",
+     "It's about 2½ hours from Tokyo by bus."
+    ],
+    [
+     "Its main run is about one kilometre long, and gentle at the top.",
+     "Its main run is about 1 kilometre long, and gentle at the top."
+    ],
+    [
+     "That makes it good for a first lesson.",
+     "That makes it good for a first lesson."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sk2_32080785.mp4",
+     2.0
+    ],
+    [
+     "sk2_38772219.mp4",
+     1.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo ski guide: five places and where to book.",
+     "Comment DM for our Tokyo ski guide: 5 places and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/tokyo/ski/ (main chat 30 Dec 19:37, all five resorts read on their own sites 30 Dec) and pl gala-yuzawa / karuizawa-prince-snow / yeti: GALA ~75 min by bullet train, train stops inside the ski centre, 1-day ticket ¥7,000 online (¥8,000 counter); Karuizawa ~1 h, slopes ~10 min on foot or free shuttle, more than half of 14 runs beginner, outlet mall next door; Yeti south slope of Fuji, ~2½ h by bus, A slope ~1 km gentle at the top, good for a first lesson. South Area of GALA not shown or named; no 'powder'.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: Shinkansen clips (real Japan), Fuji clips (real), Pexels slope clips unlabelled; 2 real Commons photos (Karuizawa Prince, Yeti; public domain).",
+ "clip_sources": {
+  "sk2_15985936": "pexels 15985936",
+  "sk2_41365481": "pexels 41365481",
+  "sk2_35119650": "pexels 35119650",
+  "sk2_36019048": "pexels 36019048",
+  "sk2_28454052": "pexels 28454052",
+  "sk2_15985937": "pexels 15985937",
+  "skp_karu1": "Commons: Prince Snow Resort Karuizawa.JPG, Ski Mania, public domain",
+  "sk2_37738769": "pexels 37738769",
+  "sk2_36213675": "pexels 36213675",
+  "sk2_28454062": "pexels 28454062",
+  "sk2_7406579": "pexels 7406579",
+  "skp_yeti1": "Commons: Snowtown Yeti.JPG, Ski Mania, public domain",
+  "sk2_19756871": "pexels 19756871",
+  "sk2_35468443": "pexels 35468443",
+  "sk2_35468483": "pexels 35468483",
+  "sk2_7166176": "pexels 7166176",
+  "sk2_32080785": "pexels 32080785",
+  "sk2_38772219": "pexels 38772219",
+  "sk2_15459559": "pexels 15459559"
+ },
+ "caption": "Ski on a day trip from Tokyo? 3 places, and how long each takes ⛷️🚄\nTokyo this winter\n\n1️⃣ GALA Yuzawa: about 75 minutes from Tokyo\nThe easiest ski day from Tokyo. The bullet train stops inside the ski centre, and a 1-day lift ticket is ¥7,000 online this season.\n\n2️⃣ Karuizawa Prince: about an hour from Tokyo\nThe slopes are about 10 minutes on foot from where you get off, or take the free shuttle. More than half of its 14 runs are for beginners, and the outlet mall is next door for anyone who doesn't ski.\n\n3️⃣ Yeti: about 2½ hours from Tokyo by bus\nA small resort on the side of Mt Fuji. Its main run is about 1 km long and gentle at the top, good for a first lesson with Fuji behind you.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo ski guide: 5 places, how long each takes and where to book.\n\n📷🎥 Photos: Ski Mania (public domain) via Wikimedia Commons. Video clips: Pexels.\n\n#skitokyo #galayuzawa #tokyodaytrip #japanski #tokyowinter"
+}
