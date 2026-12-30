@@ -13645,6 +13645,102 @@
    "url": "https://japanbystation.com/go/klook/kokusai-ski-day"
   }
  },
+ "TOKYOSKI": {
+  "url": "https://japanbystation.com/discover/tokyo/ski/",
+  "disc": "https://japanbystation.com/discover/tokyo/ski/",
+  "title": "Skiing near Tokyo: which snow day fits you",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "We compare 5 ski and snow days from Tokyo: how long each takes, who it suits and what it costs.",
+    "There are 5 places in there, each with how long it takes from Tokyo, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "ski days from Tokyo",
+   "pick": "for the least effort, GALA Yuzawa: the bullet train stops inside the ski centre.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:",
+   "lines": [
+    "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/gala-yuzawa"
+  }
+ },
+ "SKITOKYO": {
+  "url": "https://japanbystation.com/discover/tokyo/ski/",
+  "disc": "https://japanbystation.com/discover/tokyo/ski/",
+  "title": "Skiing near Tokyo: which snow day fits you",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "We compare 5 ski and snow days from Tokyo: how long each takes, who it suits and what it costs.",
+    "There are 5 places in there, each with how long it takes from Tokyo, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "ski days from Tokyo",
+   "pick": "for the least effort, GALA Yuzawa: the bullet train stops inside the ski centre.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:",
+   "lines": [
+    "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/gala-yuzawa"
+  }
+ },
+ "TOKYOSNOW": {
+  "url": "https://japanbystation.com/discover/tokyo/ski/",
+  "disc": "https://japanbystation.com/discover/tokyo/ski/",
+  "title": "Skiing near Tokyo: which snow day fits you",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "We compare 5 ski and snow days from Tokyo: how long each takes, who it suits and what it costs.",
+    "There are 5 places in there, each with how long it takes from Tokyo, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "ski days from Tokyo",
+   "pick": "for the least effort, GALA Yuzawa: the bullet train stops inside the ski centre.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:",
+   "lines": [
+    "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/gala-yuzawa"
+  }
+ },
+ "TOKYOSNOWBOARD": {
+  "url": "https://japanbystation.com/discover/tokyo/ski/",
+  "disc": "https://japanbystation.com/discover/tokyo/ski/",
+  "title": "Skiing near Tokyo: which snow day fits you",
+  "region": "tokyo",
+  "teaser": {
+   "lines": [
+    "We compare 5 ski and snow days from Tokyo: how long each takes, who it suits and what it costs.",
+    "There are 5 places in there, each with how long it takes from Tokyo, who it suits and the price."
+   ]
+  },
+  "dm": {
+   "short": "ski days from Tokyo",
+   "pick": "for the least effort, GALA Yuzawa: the bullet train stops inside the ski centre.",
+   "label": "Full guide"
+  },
+  "book": {
+   "text": "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:",
+   "lines": [
+    "The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/gala-yuzawa"
+  }
+ },
  "TOKYOHOTEL": {
   "url": "https://japanbystation.com/discover/tokyo/where-to-stay/",
   "disc": "https://japanbystation.com/discover/tokyo/where-to-stay/",
