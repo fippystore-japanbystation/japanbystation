@@ -14,7 +14,7 @@ INTRO = {
 "asahiyama-zoo": ("In winter the king penguins march through the snow right past you, the zoo's most famous sight. They walk at 11:00 and 14:30 once there's enough snow, and the winter day is short (10:30–15:30), so from Sapporo catch an early train.",
   ["Penguin walk 11:00 and 14:30 (snow permitting)", "Open 10:30–15:30 in winter", "Closed 30 December – 1 January", "Adults ¥1,000, junior high and under free"]),
 "blue-pond": ("In winter the pond freezes and the white dead trees stand in snow, lit blue every night by a free light-up. It doesn't look real. Lights come on at 16:30 in December; the last bus back is at 18:05, so time it carefully or join a tour.",
-  ["Free light-up every night until 21 April", "Lights from 16:30 in December", "Last bus back 18:05", "Snow and blue light, not blue water"]),
+  ["Free light-up every night until 21 April", "Lights from 16:30 in December, 17:00 in January, 17:30 in February", "Last bus back 18:05", "Snow and blue light, not blue water"]),
 "shirahige-falls": ("A waterfall that pours blue water into the Biei River near Shirogane Onsen; in winter it's framed by snow and ice.", ["Near Shirogane Onsen, Biei", "Often on tours with the Blue Pond"]),
 "ningle-terrace": ("A wooden boardwalk through the forest by the New Furano Prince Hotel, lined with tiny log-cabin craft shops. Go just as it gets dark: the cabins glow and the snow turns blue. It's one of our favourite moments in Hokkaido.",
   ["Best right at dusk", "Next to the New Furano Prince Hotel", "Our pick if you only keep one Furano stop"]),
