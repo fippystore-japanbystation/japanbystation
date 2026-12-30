@@ -76,3 +76,17 @@ Ending: my view, then 「你呢？你覺得哪一個最可能？」. Verify ever
 
 ## Korea (1 Jan 20:30)
 Not a repeat of the 26 Dec customs text. Angle: second leak in a month (398,000 records, visa and entry sites, attacks from 13 Dec, figure provisional): which country's travel system is next, what a traveller can and cannot do.
+
+
+## PLAN FOR 1 JAN 2027 (final, 30 Dec 19:30; this overrides the topic list inside the 13:42 reminder)
+- 10:00 weight-loss drug price cut (Wegovy about US$1,349 -> US$675; who loses first; no repeat of effects).
+- 14:15 AI audits research papers (deeper; long spoken view: if this goes on, people trust less and less).
+- 18:00 **2027 年，這 5 件事可能發生** (APPROVED by Ling 19:23-19:27 with his own list):
+  1. AI: an AI-assisted hack stops an important service (CFR Preventive Priorities Survey 2027, Tier I, high likelihood/high impact; Bloomberg: UK test, model breached a simulated network 12 of 12).
+  2. India and Pakistan fight again (Ling: say it directly). Basis: CFR survey, about 650 experts, 30 conflicts: Tier II, moderate likelihood, moderate impact, trigger = militant activity and repression in Indian-administered Kashmir; they fought in May 2025. Keep 可能; do not claim certainty. No Taiwan Strait item.
+  3. Big blackout: PJM (67m people) warned 16 Dec of controlled outages as early as summer 2027, AI data centres; 6.5 GW short 2027-28.
+  4. More countries with abnormal weather: hottest year (Met Office central 1.70 C), SE Asia drought/rationing Feb-Apr (FAO: reservoir inflows may fall below 10%), Atlantic hurricanes may return (Bloomberg).
+  5. El Nino pushes prices up: rice, cooking oil, export limits (verify World Bank/FAO numbers on the day).
+  Ending: spoken 我的看法, then 「你呢？你覺得哪一個最可能？／歡迎留言交流／也歡迎追蹤」.
+- 20:30 Korea: second leak in a month, "which country's system is next?" (not a repeat of the 26 Dec text).
+- Water-after-El-Nino Reel is folded into prediction 4/5; make it alone later only if needed.

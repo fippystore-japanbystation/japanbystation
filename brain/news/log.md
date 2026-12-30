@@ -232,3 +232,5 @@ RESULTS 30 Dec 18:20: 719 followers. Monetize screen (28 days): average Reel wat
 30 Dec 18:36: mirror life text (21:30) replaced by v2 with a new first line and picture (news-29-mirror-v2.jpg), scheduled; v1 deleted. Scheduled list complete: 30 Dec 20:30, 21:30; 31 Dec 08:30, 10:00, 14:15, 18:00, 20:30. NOTE: the scheduled list loads slowly and can show one row too few; wait 12 s and read it again before worrying. Food Reel v2: 235 views after 35 minutes.
 
 30 Dec 18:41: explain-first rewrite of the 21:30 mirror text withdrawn before n8n took it (Ling: do not change it again); v2 of 18:30 goes out. The rewrite is the base for a Reel on 1 Jan (ideas.md).
+
+30 Dec 19:30 DECISIONS (Ling): texts paused, daily text task turned off (GUIDE 12o); scheduled Reels are not replaced for new rules (12p), so the four 31 Dec Reels stay v1; 2027 predictions Reel approved for 1 Jan 18:00 with his list incl. India-Pakistan (ideas.md). Spoken 我的看法 + 「你呢？你有什麼看法？」 starts with the 1 Jan Reels.
