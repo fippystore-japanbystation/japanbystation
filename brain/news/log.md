@@ -203,3 +203,5 @@ Sources: FDA / Novo Nordisk 17 Dec 2026 (PR Newswire, AJMC): Glemway (CagriSema)
 RESULTS 30 Dec 09:35: FOLLOWERS 636 (24 yesterday). El Nino 100,941 views, 80,499 viewers, 619 follows; Taiwan 55.5%, MALAYSIA 29.1%, Singapore 4.1%, Hong Kong 3%, US 2.4%; age 55-64 26.5%, 45-54 26%, 65+ 22.8%, 35-44 16.6%, 25-34 7.3%. Robots Reel (28 Dec, paper) woke up to 30. ANSWER to the open test: all four cinematic Reels of 29 Dec were pushed (6,851 / 1,703 / 364 / 255), so 4 a day is not the problem; keep 4. Texts: PFAS 58, quantum 30, apps 6: texts reach almost nobody. 500 followers reached: affiliate reminder given to Ling 30 Dec (iChannels, he applies himself).
 
 30 Dec 20:30 weight drug v2 (GUIDE 12c): first sentence "美國，剛剛批准一種減肥藥", stamp 美國批准 at 0.6 s, new cover 美國批准減肥藥 / 你敢用嗎？, caption line 1 names the drug. v1 moved to 20 Jan 19:00. Affiliate: Ling waits, ask again 6 Jan.
+
+30 Dec 10:58: weight drug v1 DELETED on Facebook (Ling: "旧版呢就删除了"). The other old versions on 20 Jan stay until he says so.
