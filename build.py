@@ -2076,6 +2076,12 @@ _kw["SHOPPING"]={"url":"https://japanbystation.com/shopping-guide/branded-luxury
 # Ling 21 Dec 08:10: auto DMs must not compare with US prices ("自动 DM 这一些不要"); website wording changes later.
 # Ling 26 Dec 23:20: three Tokyo hotels page (brain/hotels/three-hotels.md). Hotel Reels use this keyword.
 _hl3=["If none of the three is free on your dates, you can compare other Tokyo hotels in one search, with the map open. It's on Expedia here if it helps:"]
+# Ling 30 Dec 19:19: Hokkaido ski series. Every Reel of the series (keyword HOKKAIDOSKI) opens the 5-resort page + one Klook line.
+_kw["HOKKAIDOSKI"]={"url":"https://japanbystation.com/discover/hokkaido/ski/","disc":"https://japanbystation.com/discover/hokkaido/ski/","title":"Skiing in Hokkaido: which resort fits you","region":"hokkaido",
+ "teaser":{"lines":["We compare 5 resorts: who each one suits, how to get there from Sapporo or the airport, and what a day costs.","There are 5 resorts in there, each with who it suits, the lift price and how to get there."]},
+ "dm":{"short":"Hokkaido ski resorts","pick":"for a first day on snow, Sapporo Teine is the closest to the city.","label":"Full guide"},
+ "book":{"text":"Easiest way to try it from Sapporo: a day trip to Sapporo Kokusai with the return transfer and ski gear rental, and you can add a beginner lesson. It's on Klook here if it helps:","lines":["Easiest way to try it from Sapporo: a day trip to Sapporo Kokusai with the return transfer and ski gear rental, and you can add a beginner lesson. It's on Klook here if it helps:"],"url":"https://japanbystation.com/go/klook/kokusai-ski-day"}}
+for _a in ("SKIHOKKAIDO","SKIRESORT","POWDER","HOKKAIDOSNOWBOARD"): _kw.setdefault(_a,_kw["HOKKAIDOSKI"])
 _kw["TOKYOHOTEL"]={"url":"https://japanbystation.com/discover/tokyo/where-to-stay/","disc":"https://japanbystation.com/discover/tokyo/where-to-stay/","title":"Three Tokyo hotels where your suitcases fit","region":"tokyo",
  "teaser":{"lines":["We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."]},
  "book":{"text":_hl3[0],"lines":_hl3,"url":"https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip","partner":"hotel"}}

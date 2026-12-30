@@ -176,6 +176,53 @@
     "kanemori",
     "mt-hakodate"
    ]
+  },
+  "ski": {
+   "title": "Skiing in Hokkaido: which resort fits you",
+   "desc": "Five Hokkaido ski resorts side by side: who each one suits, how to get there from Sapporo or New Chitose Airport, what a day costs and where to book.",
+   "intro": "The right resort depends on where you sleep and how much you ski. Here are five, from a first day on snow near Sapporo to a full ski trip.",
+   "places": {
+    "teine": {
+     "h": "Sapporo Teine: the closest, for a first day on snow",
+     "tx": [
+      "Sapporo Teine is the closest of these five to central Sapporo: about 40 minutes from Sapporo Station by train and bus. It has two zones. Olympia has wide, gentle slopes for beginners and families, and Highland is for people who already ski.",
+      "Pick it if you're staying in Sapporo and want to try skiing or snowboarding without a long ride out of the city."
+     ]
+    },
+    "sapporo-kokusai": {
+     "h": "Sapporo Kokusai: powder as a day trip",
+     "tx": [
+      "Sapporo Kokusai is in the mountains about an hour by car from central Sapporo. It's known for deep powder snow and a long season, from 20 November 2026 to 5 May 2027. An 8-person gondola runs non-stop to the 1,100 m top, and the longest run is 3.6 km.",
+      "Pick it if you want powder but would rather keep your Sapporo hotel. There's a snow escalator for first-timers too. A 1-day lift ticket is ¥7,000, and the reserved ski bus from Sapporo with a lift ticket is ¥9,800."
+     ]
+    },
+    "kiroro": {
+     "h": "Kiroro: first on the gondola",
+     "tx": [
+      "Kiroro is a powder resort about 75 minutes from Sapporo by bus. A package bus leaves Sapporo Station's North Exit at 7:00 and reaches Kiroro at 8:15. It comes with a 6-hour lift pass and Fast Track boarding on the gondola before it opens at 9:00.",
+      "Pick it if you already ski or ride and want fresh snow early in the day. The bus leaves Kiroro at 15:30. Rental gear and lunch aren't included."
+     ]
+    },
+    "niseko-united": {
+     "h": "Niseko: for a full ski trip",
+     "tx": [
+      "Niseko United is four ski areas joined by one All Mountain pass. It's a place to stay for several days, not a quick outing. The bus from New Chitose Airport costs ¥6,000 one way and runs from 12 December 2026 to 22 March 2027.",
+      "Pick it if skiing is the main reason for your trip. The 1-day All Mountain pass is ¥13,500 until 28 February and ¥12,600 from 1 to 22 March. Grand Hirafu has night skiing from 16:00 to 19:00."
+     ]
+    },
+    "furano-ski": {
+     "h": "Furano: good with children",
+     "tx": [
+      "Furano Ski Resort has two zones and 27 marked runs above the Furano valley, with a ropeway and a gondola. Children aged 12 and under get free lift tickets, and there's snow rafting, tubing and dog sledding for anyone who doesn't ski.",
+      "Pick it if you're travelling as a family or want to stay in Furano. A 1-day lift ticket is ¥9,000 in the main season. The ski bus from Sapporo takes about 2 hours 45 minutes (¥6,000) and runs from 4 January to 14 March 2027."
+     ]
+    }
+   },
+   "end": {
+    "t": "No car and no gear? There's a day trip from Sapporo to Sapporo Kokusai with the return transfer and ski gear rental, and you can add a beginner lesson.",
+    "u": "https://japanbystation.com/go/klook/kokusai-ski-day",
+    "b": "See the ski day trip on Klook"
+   }
   }
  },
  "fukuoka": {

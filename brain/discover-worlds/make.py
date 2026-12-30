@@ -275,7 +275,9 @@ for c,t in RL.items():
 LK=json.load(open(R+'dm_links.json'));DG=dict(LK['guides']);DK=dict(LK['keywords'])
 for c,t in json.load(open(R+'pages.json')).items():
     if c in CITY:
-        for k,r in t.items(): reel(c,k,dict(title=r['title'],desc=r['intro'],intro=r['intro'],places={i:{} for i in r['places']},guide=['/'+r['guide'],'Read the full guide']));DG.setdefault(r['guide'],f'{c}/{k}/')
+        for k,r in t.items():
+            reel(c,k,dict(title=r['title'],desc=r.get('desc') or r['intro'],intro=r['intro'],places=(r['places'] if isinstance(r['places'],dict) else {i:{} for i in r['places']}),**({'guide':['/'+r['guide'],'Read the full guide']} if r.get('guide') else {}),**({'end':r['end']} if r.get('end') else {})))
+            if r.get('guide'): DG.setdefault(r['guide'],f'{c}/{k}/')   # 30 Dec: a page may have its own text per place, an end box, and no guide (hokkaido/ski)
 exec(open(R+'stay.py').read())  # hotel comparison pages (hotels.json)
 exec(open(R+'special.py').read())  # unusual hotels, own page and look (special.json); noindex until live
 MP=json.load(open('proto-discovery/tools/dm_discover_map.json'))['map'];IN={i:c for c in ORD for i in W[c]};solo=set()

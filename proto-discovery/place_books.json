@@ -1365,6 +1365,15 @@
           "https://japanbystation.com/go/klook/tokyo-subway-ticket"
         ]
       ]
+    },
+    "teine": {
+      "t": "Never skied before? There's an all-inclusive Teine day from Susukino, with instructors who teach in English or Chinese and the ski wear and gear included.",
+      "opts": [
+        [
+          "See the Teine ski day on Klook",
+          "https://japanbystation.com/go/klook/teine-all-in"
+        ]
+      ]
     }
   }
 }
