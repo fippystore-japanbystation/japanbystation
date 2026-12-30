@@ -399,7 +399,26 @@ const MAP = {
 "klook/snow-wall-tokyo": "https://klook.tpx.lu/4FQKzIkT",
 "klook/fukuoka-strawberry": "https://klook.tpx.lu/CQsm5PrH",
 "klook/osaka-strawberry-nabana": "https://klook.tpx.lu/duyulQG3",
-"klook/niseko-first-ski-trip-from-new-chitose-2": "https://klook.tpx.lu/SiQerLTF"
+"klook/niseko-first-ski-trip-from-new-chitose-2": "https://klook.tpx.lu/SiQerLTF",
+"klook/sushi-class-tokyo": "https://klook.tpx.lu/81jxyIA7",
+"klook/sushi-class-osaka": "https://klook.tpx.lu/PeshJS7v",
+"klook/tea-ceremony-kyoto": "https://klook.tpx.lu/avi0RyUZ",
+"klook/matcha-class-tokyo": "https://klook.tpx.lu/X9MYGfQH",
+"klook/ramen-class-kyoto": "https://klook.tpx.lu/uLwSpvUq",
+"klook/t38": "https://klook.tpx.lu/RQdaCFwV",
+"klook/goryokaku-tower": "https://klook.tpx.lu/eRNBSwWJ",
+"klook/upopoy": "https://klook.tpx.lu/EXpGHGax",
+"klook/small-worlds": "https://klook.tpx.lu/meIp6h5o",
+"klook/hanayashiki": "https://klook.tpx.lu/iIRuhFDc",
+"klook/meiji-mura": "https://klook.tpx.lu/WjkLX9bB",
+"klook/odawara-castle": "https://klook.tpx.lu/u3ZA3Ouz",
+"klook/okurayama": "https://klook.tpx.lu/xdRMS9gV",
+"klook/mount-mitake": "https://klook.tpx.lu/189PxiT6",
+"klook/nokogiriyama": "https://klook.tpx.lu/kTMzzqFS",
+"klook/ikaho-onsen": "https://klook.tpx.lu/Nh2vOF7k",
+"klook/awaji-hanasajiki": "https://klook.tpx.lu/Ri3bGueS",
+"klook/atami": "https://klook.tpx.lu/yD5xomJs",
+"klook/matsumae-castle": "https://klook.tpx.lu/dH30NpyW"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
