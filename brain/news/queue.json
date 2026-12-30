@@ -546,6 +546,12 @@
    "of": "2026-12-30-2030-weight-drug-v2",
    "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-cine-2026-12-30-2030-weight-drug-v2.jpg",
    "at": "2026-12-29T15:00:00+08:00"
+  },
+  {
+   "id": "move-moon-v1",
+   "type": "move",
+   "message": "人類準備再次登上月球。上一次，是 1972 年。",
+   "at": "2027-01-20T10:00:00+08:00"
   }
  ]
 }

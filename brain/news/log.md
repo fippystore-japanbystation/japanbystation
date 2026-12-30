@@ -209,3 +209,5 @@ RESULTS 30 Dec 09:35: FOLLOWERS 636 (24 yesterday). El Nino 100,941 views, 80,49
 30 Dec 11:20: all nine unused posts of 20 Jan 2027 DELETED on Facebook (Ling, 11:14: "之前说不要的全部都删除了"): US shares, chip law v1, Ford rehire, BoJ, surplus v1 and v2, AI wedding, Ukraine truce, food Reel v1. Nothing is parked on 20 Jan any more; do not queue them again.
 
 COMMENT LOG 30 Dec 11:29 El Nino Reel: 2 replies, 4 likes. Replies: 「您的感覺沒錯，聖嬰來的冬天常常比較暖，而且台灣的冬天這些年本來就越來越短。厚外套真的很少拿出來了。」 (winter length checked: CNA 10 Aug 2021) / 「米買太多真的會長蟲，照平常的量買就好，不用囤。每餐少倒掉一點飯，就已經是在幫忙了。」 No comments on the four Reels of 29 Dec.
+
+31 Dec 10:00 MOON v2 (Ling, 30 Dec 11:28 / 11:30, picked title 1): 「搶月球！誰先到，誰先用？」, two rockets race to one bright spot, question answered at the end; 1972 moved to part 2. Caption adds the treaty (the Moon belongs to no country; use of the ice is not clearly ruled). v1 moved to 20 Jan 10:00 (delete after his yes).
