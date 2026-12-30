@@ -91,3 +91,12 @@ Not a repeat of the 26 Dec customs text. Angle: second leak in a month (398,000 
 - 20:30 Korea: second leak in a month, "which country's system is next?" (not a repeat of the 26 Dec text).
 - Water-after-El-Nino Reel is folded into prediction 4/5; make it alone later only if needed.
 - OPENING of the 2027 predictions Reel (Ling, 30 Dec 19:32): start straight with the subject, first spoken sentence and big title = 「我對 2027 年的 5 個預測」 (我, not 我們, rule 11q), then prediction 1 at once; no warm-up, no question first. Cover says the same.
+
+## 2 JAN 2027 Reel: "創業 5 年，只剩 1%？" (Ling approved 30 Dec 19:38: Korea/Asia, open with the thing everybody says, strong hook)
+Opening (subject at once, rule 12c): title 「創業 5 年，只剩 1%？」; spoken 「大家都說，創業一年倒九成，五年只剩 1%／這個數字，我去查了／找不到出處」 -> strongest fact by 10 s: 「台灣官方的數字是：五年後，還有 77% 活著」 -> open question 「那為什麼，身邊創業的人，還是那麼累？」
+Middle: where the 1% line came from (quoted since 2013, "經濟部中小企業處創業諮詢服務中心", never verified); official: 2020 cohort 108,301 -> 83,829 in 2024 = 77.4% (2025 SME White Paper); 2011-2016 average 68.7%, so not getting worse.
+TWIST at 35-50%: alive is not the same as earning. yes123 survey: of those still open only 35.2% have their money back, 10+ hours a day; 1111 survey 2026 (1,052 answers): hoped NT$79,158 a month, real NT$68,000 (give in US dollars on the day's rate, about US$2,450 vs US$2,100).
+Korea: 2024 closures 1,008,282 (first time over a million); 5-year survival 36.5% (2019 cohort), 1-year 63.9%; young founders 20-25% (Seoul Economic Daily, 3 Sep 2026). OECD average about 41% (2019), US about 50%.
+Answer in the last third: people who push the young to start a business promise "you earn more"; the numbers only prove "most did not close".
+Not proven / say so: Taiwan has no official survival rate by founder's age; income and payback are job-bank polls; Malaysia not checked (check before making; add one line if a solid number exists).
+Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. Verify every number again on the day; 我 not 我們.
