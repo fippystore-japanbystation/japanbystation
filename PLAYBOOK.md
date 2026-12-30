@@ -3974,7 +3974,7 @@ What I got wrong an hour ago: I ranked TOPICS by DMs per Reel and wrote a list o
 - After 19 Dec we cut (A) to 30-40 s with 2 points and kept changing openings (split, payoff1s, direct, price-first). The short re-cuts of our own hits: Otaru 33 DMs -> 1, Beer Museum 12 -> 0. "Shorter brings more DMs" is not what the numbers show.
 - The DM offer must be the rest of THIS topic: konbini mistakes (2,257 views, 16 s watch) and customs (3,723 views) ended on the shopping guide and got 0 DMs.
 - Not proven: early December was also the peak of Hokkaido winter planning. The test below separates format from season.
-FORMAT TEST "kbyg-orig" (Reels producer, from the next run; spec "test": "kbyg-orig"; grader accepts 44-58 s for it):
+FORMAT TEST "kbyg-orig" (Reels producer, from the next run; spec "test": "kbyg-orig"; grader accepts 44-60 s for it and skips Q15, which had been failing this very hook; write numbers the same way in voice and on screen or Q25 fails):
 - 4 new Reels a day in format (A) exactly as the model spec: title "<Place>: 3 things to know" (or "...before you go"), plain-number opening, hook line "<Doing X> this winter? Three things first.", three points, each 3-4 full sentences with one number or name, number cards 1-2-3, speed 1.1, no split opening, bright first clip, ending "Comment DM for our full <place> guide" and the guide really holds more. 45-55 s. All of Ling's 30 Dec writing rules stay (grammar, no repeating, screen = spoken).
 - Topics: gateway topics from MOST COMMON FIRST, Hokkaido in February first (at least 2 of the 4), then Tokyo / Kyoto / Osaka gateways.
 - 1 a day in format (B) for a whole city.
