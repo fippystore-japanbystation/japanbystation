@@ -1,0 +1,270 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "japan-trip-packed-or-loose",
+ "dm_early": false,
+ "keyword": "BOOK",
+ "series": "Planning Japan",
+ "angle": "HU1",
+ "source": "Ling 30 Dec 23:33 approved script H1, word for word",
+ "dm_reason": "someone planning a first Japan trip gets the list of what to book before they go (what sells out) and what they can leave open",
+ "emph": [
+  "half a day",
+  "weeks ahead"
+ ],
+ "pronounce": [
+  "Shibuya",
+  "Ghibli"
+ ],
+ "hook": {
+  "tag": "PLANNING JAPAN",
+  "lines": [
+   "Pack your Japan trip full,",
+   "or leave it loose?"
+  ],
+  "short": "Pack it full,|or leave it loose?"
+ },
+ "cover": {
+  "title": "Pack your Japan trip full,|[or leave it loose?]",
+  "category": "PLANNING JAPAN",
+  "color": "coral",
+  "clip": "px_37989405.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:37989405 bright Tokyo street under blue sky, people crossing (far)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_37989405.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Should you pack your Japan trip full, or leave it loose?",
+     "Should you pack your Japan trip full, or leave it loose?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_41365546.mp4",
+     0.0
+    ],
+    [
+     "px_4546853.mp4",
+     0.0
+    ],
+    [
+     "px_8044819.mp4",
+     0.0
+    ],
+    [
+     "px_34987892.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Most people plan Japan the same way.",
+     "Most people plan Japan the same way."
+    ],
+    [
+     "Three cities, a list for every day.",
+     "Three cities, a list for every day."
+    ],
+    [
+     "The flight was expensive, and nobody wants to waste it.",
+     "The flight was expensive, and nobody wants to waste it."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_7423657.mp4",
+     0.0
+    ],
+    [
+     "px_38296540.mp4",
+     0.0
+    ],
+    [
+     "px_41092399.mp4",
+     0.0
+    ],
+    [
+     "px_37738769.mp4",
+     0.0
+    ],
+    [
+     "px_34883472.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Here's what that costs you.",
+     "Here's what that costs you."
+    ],
+    [
+     "Every time you change city, you lose close to half a day: check out, station, train, find the new hotel.",
+     "Every time you change city, you lose close to half a day: check out, station, train, find the new hotel."
+    ],
+    [
+     "And with a full list, you spend the trip looking at the time, not at Japan.",
+     "And with a full list, you spend the trip looking at the time, not at Japan."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_31276198.mp4",
+     0.0
+    ],
+    [
+     "px_31424693.mp4",
+     0.0
+    ],
+    [
+     "px_34978141.mp4",
+     0.0
+    ],
+    [
+     "px_27977162.mp4",
+     0.0
+    ],
+    [
+     "px_31150441.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But a loose trip has a problem too.",
+     "But a loose trip has a problem too."
+    ],
+    [
+     "A few things in Japan sell out weeks ahead: hotels in cherry blossom season, Shibuya Sky at sunset, the Ghibli Museum.",
+     "A few things in Japan sell out weeks ahead: hotels in cherry blossom season, Shibuya Sky at sunset, the Ghibli Museum."
+    ],
+    [
+     "Leave those open, and you don't get them.",
+     "Leave those open, and you don't get them."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "px_31386427.mp4",
+     0.0
+    ],
+    [
+     "px_17422378.mp4",
+     0.0
+    ],
+    [
+     "px_17433360.mp4",
+     0.0
+    ],
+    [
+     "px_32979957.mp4",
+     0.0
+    ],
+    [
+     "px_29018620.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "So it isn't packed or loose.",
+     "So it isn't packed or loose."
+    ],
+    [
+     "Book the few things that sell out.",
+     "Book the few things that sell out."
+    ],
+    [
+     "Leave the rest open.",
+     "Leave the rest open."
+    ],
+    [
+     "A trip isn't better because the list was longer.",
+     "A trip isn't better because the list was longer."
+    ],
+    [
+     "Which one are you: the planner, or the one who just walks?",
+     "Which one are you: the planner, or the one who just walks?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_17431597.mp4",
+     0.0
+    ],
+    [
+     "as_32111766.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M and we'll send our list of what to book before you go, and what you can skip.",
+     "Comment DM and we'll send our list of what to book before you go, and what you can skip."
+    ]
+   ]
+  }
+ ],
+ "promise": "Script approved word for word by Ling 30 Dec 23:33 (PLAYBOOK 'NEW FORMAT TEST human', H1). No added facts.",
+ "grader_note": "human test (55-80 s, Q15 skipped). No number cards (script has no One/Two/Three). Footage: Pexels Japan street/station/train clips, people far or from behind; Shibuya skyline and cherry clips are not labelled as Shibuya Sky or any hotel; Sapporo lit-trees night street is generic winter Japan. Spoken slower (speed 1.0, longer pauses) so the approved script reaches the 55-80 s the test asks for without adding words.",
+ "clip_sources": {
+  "px_37989405": "pexels 37989405",
+  "px_41365546": "pexels 41365546",
+  "px_4546853": "pexels 4546853",
+  "px_8044819": "pexels 8044819",
+  "px_7423657": "pexels 7423657",
+  "px_38296540": "pexels 38296540",
+  "px_41092399": "pexels 41092399",
+  "px_37738769": "pexels 37738769",
+  "px_34883472": "pexels 34883472",
+  "px_31276198": "pexels 31276198",
+  "px_34978141": "pexels 34978141",
+  "px_31150441": "pexels 31150441",
+  "px_31386427": "pexels 31386427",
+  "px_32979957": "pexels 32979957",
+  "px_29018620": "pexels 29018620",
+  "as_32111766": "pexels 32111766",
+  "px_31424693": "pexels 31424693",
+  "px_27977162": "pexels 27977162",
+  "px_17422378": "pexels 17422378",
+  "px_17433360": "pexels 17433360",
+  "px_17431597": "pexels 17431597",
+  "px_34987892": "pexels 34987892"
+ },
+ "caption": "Should you pack your Japan trip full, or leave it loose?\n\nMost people plan Japan with three cities and a list for every day, because the flight was expensive. But every change of city costs close to half a day, and a full list keeps you looking at the time instead of at Japan. A loose trip has its own problem: a few things sell out weeks ahead, like hotels in cherry blossom season, Shibuya Sky at sunset and the Ghibli Museum. So book the few things that sell out, and leave the rest open.\n\nWhich one are you: the planner, or the one who just walks?\n\n💬 Comment DM and we'll send our list of what to book before you go, and what you can skip.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #traveltips #slowtravel #tokyo"
+}

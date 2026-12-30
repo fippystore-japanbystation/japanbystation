@@ -1,0 +1,238 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "arashiyama-3-things-to-know-before-you-go",
+ "dm_early": true,
+ "keyword": "ARASHIYAMA",
+ "guide": "arashiyama-without-the-crowds",
+ "series": "Kyoto day trips",
+ "angle": "arashiyama-quiet-order",
+ "source": "PLAYBOOK MOST COMMON FIRST #3 Arashiyama (0 Reels)",
+ "dm_reason": "someone planning a Kyoto day gets the full quiet-morning order for Arashiyama: Jojakko-ji and Gio-ji, two 11:00 lunches with prices and booking days, where to sleep for a 7:45 start, and the city's hourly crowd forecast",
+ "emph": [
+  "8:30",
+  "Tenryu-ji",
+  "Okochi"
+ ],
+ "pronounce": [
+  "Arashiyama",
+  "Tenryu-ji",
+  "Okochi Sanso",
+  "Saga-Arashiyama",
+  "Sagano"
+ ],
+ "hook": {
+  "tag": "KYOTO",
+  "lines": [
+   "Arashiyama:",
+   "3 things to know before you go"
+  ],
+  "short": "Arashiyama|3 things first"
+ },
+ "cover": {
+  "title": "Arashiyama:|[3 things to know before you go]",
+  "category": "KYOTO",
+  "color": "mint",
+  "clip": "as_35669448b.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:35669448 walking up a bamboo grove path (vertical, brightened to 140)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "as_35669448b.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Arashiyama's bamboo path is free, day and night.",
+     "Arashiyama's bamboo path is free, day and night."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "as_34590786.mp4",
+     0.0
+    ],
+    [
+     "as_40042753.mp4",
+     0.0
+    ],
+    [
+     "as_32272459.mp4",
+     0.0
+    ],
+    [
+     "as_32111747.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Bamboo grove before 8:30",
+    "small": "Before the crowds"
+   },
+   "clauses": [
+    [
+     "First, walk the bamboo grove before eight thirty.",
+     "First, walk the bamboo grove before 8:30."
+    ],
+    [
+     "From a hotel near Kyoto Station, the JR Sagano Line takes eleven minutes to Saga-Arashiyama.",
+     "From a hotel near Kyoto Station, the JR Sagano Line takes 11 minutes to Saga-Arashiyama."
+    ],
+    [
+     "Walk the path up to the top, where it meets Okochi Sanso's gate.",
+     "Walk the path up to the top, where it meets Okochi Sanso's gate."
+    ],
+    [
+     "After about ten, the quiet morning is gone.",
+     "After about 10, the quiet morning is gone."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "as_31358763.mp4",
+     0.0
+    ],
+    [
+     "as_31828232.mp4",
+     0.0
+    ],
+    [
+     "as_31980921.mp4",
+     0.0
+    ],
+    [
+     "as_31828224.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tenryu-ji by the back gate",
+    "small": "Tickets at the north gate"
+   },
+   "clauses": [
+    [
+     "Second, enter Tenryu-ji from the bamboo path.",
+     "Second, enter Tenryu-ji from the bamboo path."
+    ],
+    [
+     "Its north gate opens onto the path and sells tickets, so you skip the main street.",
+     "Its north gate opens onto the path and sells tickets, so you skip the main street."
+    ],
+    [
+     "The temple opens at eight thirty, and the garden ticket is five hundred yen.",
+     "The temple opens at 8:30, and the garden ticket is ¥500."
+    ],
+    [
+     "The halls are three hundred yen more.",
+     "The halls are ¥300 more."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "as_32220756.mp4",
+     0.0
+    ],
+    [
+     "as_17433359.mp4",
+     0.0
+    ],
+    [
+     "as_8507724.mp4",
+     0.0
+    ],
+    [
+     "as_5478267.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Then go north, not to the river",
+    "small": "Matcha with the ticket"
+   },
+   "clauses": [
+    [
+     "Third, head north while everyone else goes down to the bridge.",
+     "Third, head north while everyone else goes down to the bridge."
+    ],
+    [
+     "Okochi Sanso is a film actor's villa garden on the hill, open from nine every day.",
+     "Okochi Sanso is a film actor's villa garden on the hill, open from 9 every day."
+    ],
+    [
+     "Its thousand-yen ticket includes matcha and a sweet.",
+     "Its ¥1,000 ticket includes matcha and a sweet."
+    ],
+    [
+     "Then eat at eleven, when the restaurants open, before the lunch queues.",
+     "Then eat at 11, when the restaurants open, before the lunch queues."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "as_32111766.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Arashiyama guide.",
+     "Comment DM for our full Arashiyama guide."
+    ]
+   ]
+  }
+ ],
+ "promise": "All from our guide arashiyama-without-the-crowds (facts checked 3 Dec 2026 on tenryuji.com and sagano-kanko.co.jp): bamboo path public walkway, any hour; JR Sagano Line Kyoto Station -> Saga-Arashiyama 11 min; walk to the top where it meets Okochi Sanso's gate; after about 10:00 the plan loses its point; Tenryu-ji 8:30-17:00, north gate sells tickets and opens onto the bamboo path, garden ¥500, halls +¥300; Okochi Sanso film actor's villa garden on the hill, 9:00-17:00 no closing day, ¥1,000 incl. matcha and a sweet; eat at 11:00 when restaurants open. Guide has more: Jojakko-ji ¥500, Gio-ji, Yudofu Sagano ¥4,400 and Shigetsu ¥3,800 (book 2 days, closed Thu), where to sleep, Kyoto Kanko Kaitekido crowd forecast.",
+ "grader_note": "kbyg-orig test. Footage: Pexels bamboo grove / Kyoto garden / matcha clips; the temple-and-pond clip came up for 'tenryuji' but is not labelled; the train clip is a generic Japanese train, not labelled as the Sagano Line; Togetsukyo clip is real Arashiyama.",
+ "clip_sources": {
+  "as_35669448b": "pexels 35669448",
+  "as_34590786": "pexels 34590786",
+  "as_40042753": "pexels 40042753",
+  "as_32111747": "pexels 32111747",
+  "as_31358763": "pexels 31358763",
+  "as_31828232": "pexels 31828232",
+  "as_32220756": "pexels 32220756",
+  "as_17433359": "pexels 17433359",
+  "as_8507724": "pexels 8507724",
+  "as_5478267": "pexels 5478267",
+  "as_32111766": "pexels 32111766",
+  "as_32272459": "pexels 32272459",
+  "as_31980921": "pexels 31980921",
+  "as_31828224": "pexels 31828224"
+ },
+ "caption": "Arashiyama: 3 things to know before you go 🎋🍵\nKyoto day trips\n\n1️⃣ Bamboo grove before 8:30\nThe bamboo path is a public walkway, open at any hour. From a hotel near Kyoto Station, the JR Sagano Line takes 11 minutes to Saga-Arashiyama. Walk the path up to the top, where it meets Okochi Sanso's gate. After about 10, the quiet morning is gone.\n\n2️⃣ Tenryu-ji by the back gate\nTenryu-ji's north gate opens onto the bamboo path and sells tickets, so you skip the main street. The temple opens at 8:30; the garden is ¥500 and the halls ¥300 more.\n\n3️⃣ Then go north, not to the river\nOkochi Sanso, a film actor's villa garden on the hill, opens at 9 every day, and the ¥1,000 ticket includes matcha and a sweet. Then eat at 11, when the restaurants open, before the lunch queues.\n\n📤 Send this to whoever you're going to Kyoto with.\n💬 Comment DM for our full Arashiyama guide.\n\n🎥 Video clips: Pexels.\n\n#arashiyama #kyoto #kyototrip #bamboogrove #japantravel"
+}

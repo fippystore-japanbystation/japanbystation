@@ -137,3 +137,4 @@ OLD (16–17 Dec): 2 spring + 2 summer (mainly activities; no plain "where to st
 - Pages: Tokyo, Osaka, Kyoto days pages live (3.7–5.1k words, booking links); Hokkaido 3-5-7 deepened (5.3k words, 20 sections).
 - Affiliate clicks per page: NOT checked in this run (GA4/Travelpayouts) — goes into the 23 Dec daily report.
 - DECISION: plan-style concrete ending ("Comment DM and we'll send you the <exact thing>") is now the default on every decision/planning Reel. "days" as a series is finished; no Osaka/Kyoto "how many days" again; new decision Reels stay broad (big city / whole Hokkaido).
+- 31 Dec 01:30 MYT: pexels 20179800 (hokkaido-ski-with-kids, b, small skier far across bright slope, kbyg-orig, ski angle H-D) · 35669448 brightened (arashiyama-3-things-to-know-before-you-go, b, bamboo path walk, kbyg-orig, most-common #3)

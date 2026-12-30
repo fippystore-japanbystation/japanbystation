@@ -1,0 +1,243 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "hokkaido-ski-with-kids-3-things-before-you-pick",
+ "dm_early": false,
+ "keyword": "HOKKAIDOSKI",
+ "guide": "discover/hokkaido/ski",
+ "series": "Hokkaido this winter",
+ "angle": "H-D",
+ "dm_reason": "a family planning a Hokkaido ski day gets all 5 resorts side by side (who each suits, how to get there from Sapporo or the airport, day prices) and where to book the pass, bus and gear",
+ "emph": [
+  "Furano",
+  "Teine",
+  "Kokusai"
+ ],
+ "pronounce": [
+  "Furano",
+  "Teine",
+  "Kokusai",
+  "Sapporo",
+  "Hokkaido",
+  "Olympia"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Skiing in Hokkaido with kids?",
+   "3 things before you pick a resort"
+  ],
+  "short": "Hokkaido ski|with kids?|3 things first"
+ },
+ "cover": {
+  "title": "Skiing in Hokkaido with kids?|[3 things before you pick a resort]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "px_20179800.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:20179800 a small skier crossing a bright white slope below snowy firs (far away, moving)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_20179800.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kids ski free at one Hokkaido resort.",
+     "Kids ski free at one Hokkaido resort."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_15459559.mp4",
+     0.0
+    ],
+    [
+     "px_29715106.mp4",
+     0.0
+    ],
+    [
+     "px_11714622.mp4",
+     0.0
+    ],
+    [
+     "px_30754957.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Furano: kids ski free",
+    "small": "12 and under"
+   },
+   "clauses": [
+    [
+     "First, Furano is the one to look at with children.",
+     "First, Furano is the one to look at with children."
+    ],
+    [
+     "Kids twelve and under get a free lift ticket, and adults pay nine thousand yen a day.",
+     "Kids 12 and under get a free lift ticket, and adults pay ¥9,000 a day."
+    ],
+    [
+     "Anyone who doesn't ski can try snow rafting, tubing or dog sledding.",
+     "Anyone who doesn't ski can try snow rafting, tubing or dog sledding."
+    ],
+    [
+     "A ski bus from Sapporo gets you there in under three hours.",
+     "A ski bus from Sapporo gets you there in under 3 hours."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_15985936.mp4",
+     0.0
+    ],
+    [
+     "px_15352602.mp4",
+     0.0
+    ],
+    [
+     "px_20179802.mp4",
+     0.0
+    ],
+    [
+     "px_15985937.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Teine: an easy first day",
+    "small": "Closest to Sapporo"
+   },
+   "clauses": [
+    [
+     "Second, for a first day on snow, Teine is the closest to Sapporo.",
+     "Second, for a first day on snow, Teine is the closest to Sapporo."
+    ],
+    [
+     "It's about forty minutes from Sapporo Station by train and bus.",
+     "It's about 40 minutes from Sapporo Station by train and bus."
+    ],
+    [
+     "Its Olympia zone has wide, gentle slopes made for beginners.",
+     "Its Olympia zone has wide, gentle slopes made for beginners."
+    ],
+    [
+     "There's sledding and snow tubing too, and you can rent the gear there.",
+     "There's sledding and snow tubing too, and you can rent the gear there."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_20179798.mp4",
+     0.0
+    ],
+    [
+     "px_32080785.mp4",
+     0.0
+    ],
+    [
+     "px_38772219.mp4",
+     0.0
+    ],
+    [
+     "nk_35803565.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Sapporo Kokusai: powder and play",
+    "small": "Snow playground for kids"
+   },
+   "clauses": [
+    [
+     "Third, Sapporo Kokusai works when the adults want powder.",
+     "Third, Sapporo Kokusai works when the adults want powder."
+    ],
+    [
+     "It's about an hour's drive from Sapporo, with a gondola to the top.",
+     "It's about an hour's drive from Sapporo, with a gondola to the top."
+    ],
+    [
+     "First-timers get a snow escalator, and kids have their own snow playground.",
+     "First-timers get a snow escalator, and kids have their own snow playground."
+    ],
+    [
+     "The reserved bus from Sapporo with a lift ticket is nine thousand eight hundred yen.",
+     "The reserved bus from Sapporo with a lift ticket is ¥9,800."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_31150436.mp4",
+     0.0
+    ],
+    [
+     "px_35803561.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido ski guide: five resorts, lift prices and where to book.",
+     "Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/hokkaido/ski/ and pl furano-ski / teine / sapporo-kokusai (site/discover/pl): Furano kids 12 and under free lift tickets, ¥9,000/day main season, snow rafting/tubing/dog sledding, ski bus from Sapporo ~2 h 45 min, 4 Jan-14 Mar 2027; Teine ~40 min from Sapporo Station by JR + bus, Olympia wide gentle slopes, bunny slope moving walkway, sledding and snow tubing, rent skis/boards/wear; Kokusai ~1 h by car from central Sapporo, 8-seat gondola to the top, snow escalator for first-timers, snow playground for kids, reserved ski bus + lift ¥9,800.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Footage: generic Pexels ski clips from Japan-looking resorts, never labelled as a resort; Sapporo brick building clip real Sapporo. Children only far away.",
+ "clip_sources": {
+  "px_20179800": "pexels 20179800",
+  "px_15459559": "pexels 15459559",
+  "px_29715106": "pexels 29715106",
+  "px_11714622": "pexels 11714622",
+  "px_30754957": "pexels 30754957",
+  "px_15985936": "pexels 15985936",
+  "px_15352602": "pexels 15352602",
+  "px_20179802": "pexels 20179802",
+  "px_20179798": "pexels 20179798",
+  "px_32080785": "pexels 32080785",
+  "px_38772219": "pexels 38772219",
+  "px_31150436": "pexels 31150436",
+  "px_35803561": "pexels 35803561",
+  "px_15985937": "pexels 15985937",
+  "nk_35803565": "pexels 35803565"
+ },
+ "caption": "Skiing in Hokkaido with kids? 3 things before you pick a resort ⛷️👨‍👩‍👧\nHokkaido this winter\n\n1️⃣ Furano: kids ski free\nChildren 12 and under get a free lift ticket at Furano Ski Resort, and adults pay ¥9,000 a day in the main season. Anyone who doesn't ski can try snow rafting, tubing or dog sledding. From January 4, a ski bus from Sapporo takes about 2 hours 45 minutes.\n\n2️⃣ Sapporo Teine: an easy first day\nThe closest of the five to Sapporo, about 40 minutes from Sapporo Station by train and bus. The Olympia zone has wide, gentle slopes made for beginners (the bunny slope has a moving walkway instead of a chairlift), and there's sledding and snow tubing. You can rent skis, boards and snow wear there.\n\n3️⃣ Sapporo Kokusai: powder and play\nAbout an hour's drive from Sapporo, with a gondola to the top. First-timers get a snow escalator and kids have their own snow playground. The reserved bus from Sapporo with a lift ticket is ¥9,800.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book.\n\n🎥 Video clips: Pexels.\n\n#hokkaidowithkids #familyski #furano #sapporo #japanwithkids"
+}
