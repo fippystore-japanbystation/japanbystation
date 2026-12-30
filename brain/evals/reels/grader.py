@@ -93,6 +93,11 @@ def grade(slug):
     if slug not in _old and slug not in _Q23OLD:
         _cl = [c for x in S for c in x["clauses"]]; _hv = " ".join(c[0] for c in hook["clauses"])
         q("Q23 spoken opening is a full sentence, not a label ('Niseko ski rental: ...')", ":" not in _hv and len(_hv.split()) >= 5, _hv[:90])
+        if os.path.exists(mp4):
+            import subprocess as _sp
+            _r = _sp.run(["ffmpeg", "-v", "error", "-ss", "0.4", "-i", mp4, "-frames:v", "1", "-vf", "scale=90:160", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+            _b = sum(_r) / max(1, len(_r))
+            q("Q26 bright opening (mean brightness of the first shot >= 110 of 255; Ling 30 Dec 08:11)", _b >= 110, f"{_b:.0f}")
         _lab = [c[0] for c in _cl if re.match(r"^(one|two|three|four|five)\s*:", c[0], re.I)]
         q("Q24 points start with a real sentence ('First, you can rent the clothes too.'), not 'One: what it costs.'", not _lab, "; ".join(_lab)[:120])
         _nw = lambda t: len(re.findall(r"[A-Za-z0-9¥']+", t))

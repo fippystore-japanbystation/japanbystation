@@ -337,7 +337,7 @@ def render(spec, tj, wd, stills=False):
         s = next((k for k in order if B[k][0] <= t < B[k][1]), order[-1]); lt = t - B[s][0]
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
         edge = s == order[0]
-        d.rectangle((0, 0, W, H), fill=(30, 22, 50, 70 if edge else 30)); brand(d)
+        d.rectangle((0, 0, W, H), fill=(30, 22, 50, 14 if edge else 14)); brand(d)   # Ling 30 Dec 08:11 ("很多开始是暗画面"): was 70 on the opening, 30 after
         if s == order[0]:
             a = 1.0; hk = spec["hook"]   # Ling 24 Nov: hook on screen from frame 1 (strong hook + FB thumbnail)
             # Ling 21 Dec 12:49: the opening was too slow / too many words. On screen: a SHORT title (hook.short, 2-5 words,
