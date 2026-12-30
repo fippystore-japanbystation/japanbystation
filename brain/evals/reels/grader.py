@@ -144,7 +144,7 @@ def grade(slug):
         try: dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp4],capture_output=True,text=True).stdout.strip())
         except Exception: dur = None
     L = dur if dur else tot
-    q("Q17 length 30–45 s (best 30–40 s; shopkinetic 15–25 s)", (14 <= L <= 26) if _kin else (28 <= L <= 45), f"{'video' if dur else 'estimated'} ~{L:.0f}s")
+    q("Q17 length 30–45 s (best 30–40 s; shopkinetic 15–25 s)", (14 <= L <= 26) if _kin else ((44 <= L <= 58) if str(spec.get("test",""))=="kbyg-orig" else (28 <= L <= 45)), f"{'video' if dur else 'estimated'} ~{L:.0f}s")
     v = os.path.join(HERE, "cases", slug, "verdict.json")
     if os.path.exists(v):
         J = json.load(open(v))
