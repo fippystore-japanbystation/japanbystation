@@ -154,7 +154,7 @@ def render(spec, tj, wd, stills=False):
     _pts = [x for x in spec["scenes"] if re.fullmatch(r"k\d+", x["id"])]
     if len(_pts) < 2: raise SystemExit(f"STOP: {len(_pts)} point(s). Ling 19 Dec 18:33: at least 2 points per Reel (30-40 s, max 45 s).")
     # Ling 30 Dec 19:14: the "kbyg-orig" format test is 45-55 s (grader Q17 accepts 44-60)
-    _lim = 60.5 if str(spec.get("test", "")) == "kbyg-orig" else 45.5
+    _lim = 80.5 if str(spec.get("test", "")) == "human" else 60.5 if str(spec.get("test", "")) == "kbyg-orig" else 45.5  # "human" test (Ling 30 Dec 23:33): 60-75 s
     if tj["end"] > _lim and not stills: raise SystemExit(f"STOP: voice is {tj['end']:.0f}s. Ling 19 Dec: Reels must be 30-40 s, max 45. Shorten the text.")
     cd = spec["clipdir"]; END = round(tj["end"] + 1.0, 2)
     S = {s["id"]: s for s in spec["scenes"]}; order = [s["id"] for s in spec["scenes"]]

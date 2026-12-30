@@ -63,7 +63,7 @@ def grade(slug):
     _cap1 = cap.split("\n")[0].lower()
     _bad = re.search(r"(visitors|tourists|most people|people)\s+(never|don't|do not|always miss|miss)", _hk + " " + _cap1)
     _bare = re.search(r"(three|3) things( to know)?( first| before you go)?[.!?]?\s*$", _hk.strip()) and not re.search(r"(save|skip|best|easy|cheap|free|wish|so you|without|how to|that |stops|loved)", _hk)
-    if str(s.get("test",""))!="kbyg-orig":   # 30 Dec: the original "3 things first" hook is the format under test
+    if str(s.get("test","")) not in ("kbyg-orig","human"):   # 30 Dec: the original "3 things first" hook is the format under test
         q("Q15 hook names the viewer's payoff (not others' mistakes, not a bare '3 things to know')", not _bad and not _bare, _hk[:80])
     # Q19 (Ling 27 Dec 10:48 + 10:53): the voice says the title's topic in OTHER words and adds something new. Not the title again,
     # and not a line that only makes sense with the title. Reels made before that are listed in old_openings.txt.
@@ -160,7 +160,7 @@ def grade(slug):
         try: dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp4],capture_output=True,text=True).stdout.strip())
         except Exception: dur = None
     L = dur if dur else tot
-    q("Q17 length 30–45 s (best 30–40 s; shopkinetic 15–25 s)", (14 <= L <= 26) if _kin else ((44 <= L <= 60) if str(s.get("test",""))=="kbyg-orig" else (28 <= L <= 45)), f"{'video' if dur else 'estimated'} ~{L:.0f}s")
+    q("Q17 length 30–45 s (best 30–40 s; shopkinetic 15–25 s)", (14 <= L <= 26) if _kin else ((55 <= L <= 80) if str(s.get("test",""))=="human" else (44 <= L <= 60) if str(s.get("test",""))=="kbyg-orig" else (28 <= L <= 45)), f"{'video' if dur else 'estimated'} ~{L:.0f}s")
     v = os.path.join(HERE, "cases", slug, "verdict.json")
     if os.path.exists(v):
         J = json.load(open(v))

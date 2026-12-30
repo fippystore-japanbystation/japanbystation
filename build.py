@@ -2094,6 +2094,12 @@ _kw["OSAKASNOW"]={"url":"https://japanbystation.com/discover/osaka/snow/","disc"
  "dm":{"short":"snow days from Osaka and Kyoto","pick":"with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.","label":"Full guide"},
  "book":{"text":"Rokkosan Snow Park admission is on Klook here if it helps:","lines":["Rokkosan Snow Park admission is on Klook here if it helps:"],"url":"https://japanbystation.com/go/klook/rokko-snow"}}
 for _a in ("SNOWOSAKA","OSAKASKI","SKIOSAKA","KYOTOSNOW"): _kw.setdefault(_a,_kw["OSAKASNOW"])
+# Ling 30 Dec 23:33: "human" Reel 3 (what you remember is the part you didn't plan) -> places to just walk. Two guide links, no booking line.
+_kw["WANDER"]={"url":"https://japanbystation.com/discover/tokyo/half-day-trips/","disc":"https://japanbystation.com/discover/tokyo/half-day-trips/","title":"Half a day free in Tokyo? Go here","region":"tokyo",
+ "teaser":{"lines":["It's two places near Tokyo where half a day with no list works well: Kamakura and Kawagoe.","We cover Kamakura and Kawagoe, two places near Tokyo you can do in half a day with no list."]},
+ "dm":{"short":"places near Tokyo where you can just walk","pick":"with half a day, Kawagoe's old streets are the easiest to wander.","label":"Full guide"},
+ "book":{"text":"And for Kyoto, the quiet side of Arashiyama is here:","lines":["And for Kyoto, the quiet side of Arashiyama is here:"],"url":"https://japanbystation.com/discover/kyoto/arashiyama/"}}
+for _a in ("JUSTWALK","NOPLAN","NOLIST"): _kw.setdefault(_a,_kw["WANDER"])
 _kw["TOKYOHOTEL"]={"url":"https://japanbystation.com/discover/tokyo/where-to-stay/","disc":"https://japanbystation.com/discover/tokyo/where-to-stay/","title":"Three Tokyo hotels where your suitcases fit","region":"tokyo",
  "teaser":{"lines":["We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."]},
  "book":{"text":_hl3[0],"lines":_hl3,"url":"https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip","partner":"hotel"}}
