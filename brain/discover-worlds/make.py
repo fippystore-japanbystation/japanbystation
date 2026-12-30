@@ -176,6 +176,7 @@ def strip(kind,i,c):
 # 3 facts we checked ourselves, one button that names the product. Klook only, never a 0% product, no price, no rating or photo taken from Klook,
 # no "paid link" line in the card. Keyed by place id; the usual box at the end stays. Clicks are counted apart (data-w="top").
 TOPCARD={
+ 'niseko-united':{'h':'Rent your ski gear in Niseko','pts':['Skis or a snowboard, and ski wear too','Pick it up from 3 pm the day before you ski','With a Premium set, swap between skis and a snowboard for free'],'btn':'See gear rental on Klook','ey':'No need to fly with skis','u':'https://japanbystation.com/go/klook/niseko-first-ski-trip-from-new-chitose-2'},
  'tateyama-snow-wall':{'h':'2-day tour from Nagoya','pts':['The mountain transport tickets are arranged for you','The snow wall and the Alpine Route, plus the Kamikochi valley','One night in Hakuba, with an English and Chinese-speaking guide'],'btn':'See the snow wall tour on Klook'},
  'fukuoka-strawberry-picking':{'h':'Day tour from Fukuoka','pts':['No car needed to reach the farm','Strawberry picking, then Yanagawa and the Tosu outlet mall','About 10 hours, with a guide who speaks English and Chinese'],'btn':'See the strawberry tour on Klook'},
  # 30 Dec (Ling OK 00:10): 9 more, every line taken from our own booking line for that place. Tours and activities only (no 0% product, no passes).
@@ -192,8 +193,9 @@ TOPCARD={
 }
 def topcard(i,p):
     t=TOPCARD.get(i)
-    if not t or not p.get('b') or '/go/klook/' not in p['b'][1]: return ''
-    return f'<div class="box tbk"><p class="ey">Easiest way to do this</p><h3>{esc(t["h"])}</h3><ul>'+''.join(f'<li>{esc(x)}</li>' for x in t['pts'])+f'</ul><a class="btn f" href="{esc(p["b"][1])}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="top">{esc(t["btn"])}</a></div>'
+    u=(t or {}).get('u') or (p.get('b') or ['',''])[1]
+    if not t or '/go/klook/' not in u: return ''
+    return f'<div class="box tbk"><p class="ey">{esc(t.get("ey") or "Easiest way to do this")}</p><h3>{esc(t["h"])}</h3><ul>'+''.join(f'<li>{esc(x)}</li>' for x in t['pts'])+f'</ul><a class="btn f" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener" data-b="{i}" data-w="top">{esc(t["btn"])}</a></div>'
 def block(i,c,q,sheet,mid=True):
     p=place(i,T(i,c),c);pl=json.load(open(O+f'pl/{i}.json'));s=SH.get(i) or {};tx=q.get('tx') or s.get('tx') or pl['sum'];tx=tx if i in XKEEP else [y_ for y_ in map(nox,tx) if y_.strip()];ph=list(q.get('ph') or s.get('ph') or [])
     if not ph and p['im']: ph=[[p['im'],p['n'],p['cr0'] or 'Photo']]
