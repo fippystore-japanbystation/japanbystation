@@ -90,3 +90,4 @@ Not a repeat of the 26 Dec customs text. Angle: second leak in a month (398,000 
   Ending: spoken 我的看法, then 「你呢？你覺得哪一個最可能？／歡迎留言交流／也歡迎追蹤」.
 - 20:30 Korea: second leak in a month, "which country's system is next?" (not a repeat of the 26 Dec text).
 - Water-after-El-Nino Reel is folded into prediction 4/5; make it alone later only if needed.
+- OPENING of the 2027 predictions Reel (Ling, 30 Dec 19:32): start straight with the subject, first spoken sentence and big title = 「我對 2027 年的 5 個預測」 (我, not 我們, rule 11q), then prediction 1 at once; no warm-up, no question first. Cover says the same.
