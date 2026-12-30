@@ -4566,7 +4566,14 @@
    ]
   },
   "region": "tokyo",
-  "disc": "https://japanbystation.com/discover/tokyo/atami/"
+  "disc": "https://japanbystation.com/discover/tokyo/atami/",
+  "book": {
+   "text": "There's a day tour from Shinjuku that follows Atami's coast road, then goes up Mt Omuro by lift and along the Jogasaki cliffs. It's on Klook here if it helps:",
+   "lines": [
+    "There's a day tour from Shinjuku that follows Atami's coast road, then goes up Mt Omuro by lift and along the Jogasaki cliffs. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/atami"
+  }
  },
  "GINZA": {
   "url": "https://japanbystation.com/ginza-food-halls-mitsukoshi-matsuya-ginza-six",
@@ -7094,7 +7101,14 @@
    ]
   },
   "region": "hokkaido",
-  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/"
+  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/",
+  "book": {
+   "text": "Staying in Sapporo? There's a day tour that visits the Ice Village and the Lake Shikotsu Ice Festival. It's on Klook here if it helps:",
+   "lines": [
+    "Staying in Sapporo? There's a day tour that visits the Ice Village and the Lake Shikotsu Ice Festival. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tomamu-ice"
+  }
  },
  "ICEVILLAGE": {
   "url": "https://japanbystation.com/tomamu-ice-village-2026-2027",
@@ -7107,7 +7121,14 @@
    ]
   },
   "region": "hokkaido",
-  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/"
+  "disc": "https://japanbystation.com/discover/hokkaido/tomamu-ice/",
+  "book": {
+   "text": "Staying in Sapporo? There's a day tour that visits the Ice Village and the Lake Shikotsu Ice Festival. It's on Klook here if it helps:",
+   "lines": [
+    "Staying in Sapporo? There's a day tour that visits the Ice Village and the Lake Shikotsu Ice Festival. It's on Klook here if it helps:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tomamu-ice"
+  }
  },
  "HAKATALIFT": {
   "url": "https://japanbystation.com/hakata-station-step-free-lifts",

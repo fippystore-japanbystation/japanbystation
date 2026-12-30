@@ -405,6 +405,8 @@ const MAP = {
 "klook/tea-ceremony-kyoto": "https://klook.tpx.lu/avi0RyUZ",
 "klook/matcha-class-tokyo": "https://klook.tpx.lu/X9MYGfQH",
 "klook/ramen-class-kyoto": "https://klook.tpx.lu/uLwSpvUq",
+"klook/rickshaw-arashiyama": "https://klook.tpx.lu/3fI6vwLF",
+"klook/rickshaw-asakusa": "https://klook.tpx.lu/5Ijr99qV",
 "klook/t38": "https://klook.tpx.lu/RQdaCFwV",
 "klook/goryokaku-tower": "https://klook.tpx.lu/eRNBSwWJ",
 "klook/upopoy": "https://klook.tpx.lu/EXpGHGax",
@@ -418,7 +420,17 @@ const MAP = {
 "klook/ikaho-onsen": "https://klook.tpx.lu/Nh2vOF7k",
 "klook/awaji-hanasajiki": "https://klook.tpx.lu/Ri3bGueS",
 "klook/atami": "https://klook.tpx.lu/yD5xomJs",
-"klook/matsumae-castle": "https://klook.tpx.lu/dH30NpyW"
+"klook/matsumae-castle": "https://klook.tpx.lu/dH30NpyW",
+"klook/sanrio-puroland": "https://klook.tpx.lu/oJjLMdru",
+"klook/fujiko-museum": "https://klook.tpx.lu/NaNP5BMU",
+"klook/hakkeijima": "https://klook.tpx.lu/dZUgxrhX",
+"klook/nixe": "https://klook.tpx.lu/p0erHqYs",
+"klook/tokyo-water-bus": "https://klook.tpx.lu/pR8AP39r",
+"klook/kawazu": "https://klook.tpx.lu/KOhcoOXH",
+"klook/shiretoko-ice-walk": "https://klook.tpx.lu/oARJrLYK",
+"klook/railway-museum": "https://klook.tpx.lu/N9Ggsnrc",
+"klook/tomamu-ice": "https://klook.tpx.lu/RLwkxxfQ",
+"klook/raumen-museum": "https://klook.tpx.lu/WOLXNWzq"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
