@@ -2471,7 +2471,7 @@ ROTATION POINTER: Kyoto places done for lap 2 · next id = the first Fukuoka pla
 TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 178 · lap 2 so far 590 ids seen, 504 scored, 349 passing all checks, 470 of 504 with a booking / interest box, enough info on all 47 this run. TODAY 30 Dec: 132 pages checked in three runs, 129 scored, 105 passing after the fixes.
 LOG LENGTH: roll runs 24–28 (28 Dec) on 31 Dec.
 
-### 30 Dec 2026, 19:50–20:25 MYT — run 33 (REPORT-ONLY: nothing on the site was changed), walk-throughs + 40 pages + 9 places read on their official sites
+### 30 Dec 2026, 19:50–20:12 MYT — run 33 (REPORT-ONLY: nothing on the site was changed), walk-throughs + 40 pages + 9 places read on their official sites
 Why report-only: at the start the last Discover commits were 19:37 (Tokyo ski page, proto-discovery changed) and 19:41 / 19:42 (Osaka snow page), 9 to 14 minutes before this run's check. Only this log and brain/evals/discover/officially-checked.json (+9) were written. GA / Clarity: 0 requests finished in all visitors (2–6 aborted each) and in the local checks (8–12 aborted each). No horizontal scroll at 390 or 1440, no failed requests on our own host. Nothing blocks visitors, so no message to Ling (not the 13:47 run).
 FACTS FIRST (30 Dec 18:06 rule): check.py problems 1 found / 0 fixed · places read officially 9 / 2 with something wrong or missing for a visitor (tenguyama, teine), 1 with small differences (owakudani).
 - check.py: OVER ao-no-dokutsu (ended 27 Dec). Visitors do not see it: #/place/ao-no-dokutsu opens the Tokyo walk, and the walk does not list it. NEXT RUN: set hidden (as roppongi-xmas) so the line goes.
