@@ -376,6 +376,18 @@ OWN PAGE 25 Dec: 38 followers (+2). Text posts: Todaiji winter hours (fb-deer-1)
 - 29 Dec · japan-guide.com (104K) · "<month> travel news + our most popular stories of the year" · 23 / 3 · below its recent 37–111
 - 29 Dec · Tokyo Volunteer Guide · "experience New Year preparations at <market street>" · 23 / 3 · usual
 - 29 Dec · Japan.tokyo.official (group, AI-labelled) · "every month in Japan brings a different adventure" (month list) · 8 / 2 · low
+- 30 Dec · METHOD: Hokkaido Local Guide read directly + 3 FB post searches ("japan trip tips january", "japan travel new year 2027", "tokyo travel mistakes tourists"); search results include older strong posts, so "usual" is rough; personal albums and non-English posts skipped.
+- 30 Dec · Hokkaido Local Guide (5.5K, usual ≈ 70) · "you can miss <town>'s best night by arriving too early" (timing fact, second person) · 31 → 321 / 5 / 25 in a day · ~4×
+- 30 Dec · Hokkaido Local Guide · "your <resort> day trip only gives you <N> hours on the snow" (bus times out and back) · 15 / 1 / 2 at hours · too young
+- 30 Dec · Rachael Learns the World · "choosing the best time for Japan in 2027? start with the weeks to avoid" · 605 / 19 / 95 · top of the search, shares ≈ 16 %
+- 30 Dec · Hey Dr Nic · "dates to avoid in Japan 2027 — save before you book flights" · 110 / 7 / 14 · usual unknown
+- 30 Dec · Toida Japan Travel (verified) · "Tokyo's New Year countdown is moving to <new venue>" (news, all caps) · 141 / 19 / 51 · ~2× its usual, shares high
+- 30 Dec · Toida Japan Travel · "New Year weather forecast, <date range>" · 52 / 1 / 3 · ~usual · "where to celebrate New Year's Eve in Tokyo?" 11 / 1 / 5 · "ring in the New Year in Japan" 5 / 1 · below usual (3 New Year posts in a week = diminishing)
+- 30 Dec · Must Visit Japan · "manifesting more Japan trips in 2027" (comment bait) · 40 / 203 comments · comments ≫ reactions, no info
+- 30 Dec · Japan.tokyo.official (AI-labelled) · "your travel dates for Japan 2027 could change your budget" · 21 / 2 · low · older "a few simple manners make your trip smoother, save this" 491 / 6 / 82
+- 30 Dec · UHX Travel Central (agency, verified) · "Japan 2027 now open for bookings" (promo, album) · 70 / 10 / 7 · promo = low shares
+- 30 Dec · Kanejapanlocaladventures · "planning your dream Japan trip? avoid these 12 common mistakes, save this" · 210 / 3 / 21 (Dec) · Diane Mary · "6 regrets from my first Japan trip" (numbered, line 1 = item 1) · 461 / 2 / 65 · Japan Free & Easy "15 things never to do on Japanese trains" 126 / 11 / 19 · Let's Explore "the biggest packing mistake first-timers make" 85 / 60 / 23
+- 30 Dec · LEARNING (today, 13 samples / 10 pages): (1) "dates/weeks to AVOID in 2027 + save before you book" now has 3 independent pages with shares 13–41 % of reactions → the strongest year-end text format this week (E66 → E68). (2) Numbered "mistakes / regrets from my first trip" lists get ~10–15 % shares on 4 pages (same as our IG "3 mistakes" Reels). (3) A page posting the same seasonal topic 3–4 times in a week drops each time (Toida New Year posts 141 → 52 → 11 → 5). (4) Our own: fb-isetan-2 (practical-with-link) 3 views final; no style variant posted today, so no new variant comparison.
 - 29 Dec · Giashin Lor (creator) · "6 things I'm glad I did before my Japan trip" · 20 / 1 / 7 · shares good for a small page
 - 29 Dec · Neo Inn Tengachaya (inn page) · "shopping in <city>? don't miss these 10 spots" (caps headline) · 8 · low
 - 29 Dec · Mild Pimchanok (creator) · "one thing I learned on my last <region> trip: check the weather" · 6 / 2 · low
