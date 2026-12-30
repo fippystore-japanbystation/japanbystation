@@ -327,6 +327,27 @@
     "nankinmachi",
     "kobe-harborland"
    ]
+  },
+  "snow": {
+   "title": "Snow near Osaka and Kyoto: where to go for a day",
+   "desc": "Two places to ski, sled or just stand in real snow on a day out from Osaka or Kyoto: how long each takes, who it suits and what it costs.",
+   "intro": "Osaka and Kyoto don't have big ski mountains next door, but you can still be in real snow on a day out. These two are for a first time on snow and for children, not for a ski holiday.",
+   "places": {
+    "rokko-snow": {
+     "h": "Rokkosan Snow Park: the closest snow to Osaka",
+     "tx": [
+      "Rokkosan Snow Park is on Mount Rokko above Kobe, about an hour from Osaka by car. It has two gentle ski slopes and a separate snow-play area, Snow Land, where children can sled and build a snowman without skis. Entry is ¥2,800 from junior high age and ¥1,400 from age 3, and it's open until 7 March.",
+      "Pick it for small children and a first try on snow. The snow is mostly machine-made: on 30 December it had 60 cm, with one of the two slopes and Snow Land open. Without a car, a day tour from Osaka does the snow first and Arima Onsen's hot springs after."
+     ]
+    },
+    "biwako-valley": {
+     "h": "Biwako Valley: ski above Japan's biggest lake",
+     "tx": [
+      "Biwako Valley is in the mountains above Lake Biwa, about 1½ hours from Osaka and closer from Kyoto. A ropeway takes about 5 minutes up to more than 1,100 metres, where you ski or sled looking down on the lake. The winter fee, which covers the ropeway, the lifts and the terrace, is ¥5,000 for adults.",
+      "Pick it if you want a view with your snow, or if only some of you ski: the others can stay on the Biwako Terrace decks and in the cafe. On 30 December it had 30 cm, with three courses and the Snowland sledding area open, and it runs to 22 March."
+     ]
+    }
+   }
   }
  },
  "nagoya": {

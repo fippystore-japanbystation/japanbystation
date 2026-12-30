@@ -2088,6 +2088,12 @@ _kw["TOKYOSKI"]={"url":"https://japanbystation.com/discover/tokyo/ski/","disc":"
  "dm":{"short":"ski days from Tokyo","pick":"for the least effort, GALA Yuzawa: the bullet train stops inside the ski centre.","label":"Full guide"},
  "book":{"text":"The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:","lines":["The GALA Yuzawa lift ticket, with gear rental options, is on Klook here if it helps:"],"url":"https://japanbystation.com/go/klook/gala-yuzawa"}}
 for _a in ("SKITOKYO","TOKYOSNOW","SNOWTOKYO","TOKYOSNOWBOARD"): _kw.setdefault(_a,_kw["TOKYOSKI"])
+# Ling 30 Dec 19:31: Osaka = one Reel + a small page (snow day, not a ski series).
+_kw["OSAKASNOW"]={"url":"https://japanbystation.com/discover/osaka/snow/","disc":"https://japanbystation.com/discover/osaka/snow/","title":"Snow near Osaka and Kyoto: where to go for a day","region":"osaka",
+ "teaser":{"lines":["We cover 2 places you can reach in a day from Osaka or Kyoto: how long each takes, who it suits and what it costs.","There are 2 places in there, each with how long it takes, who it suits and the price."]},
+ "dm":{"short":"snow days from Osaka and Kyoto","pick":"with small children, Rokkosan Snow Park is the closest: about an hour from Osaka.","label":"Full guide"},
+ "book":{"text":"Rokkosan Snow Park admission is on Klook here if it helps:","lines":["Rokkosan Snow Park admission is on Klook here if it helps:"],"url":"https://japanbystation.com/go/klook/rokko-snow"}}
+for _a in ("SNOWOSAKA","OSAKASKI","SKIOSAKA","KYOTOSNOW"): _kw.setdefault(_a,_kw["OSAKASNOW"])
 _kw["TOKYOHOTEL"]={"url":"https://japanbystation.com/discover/tokyo/where-to-stay/","disc":"https://japanbystation.com/discover/tokyo/where-to-stay/","title":"Three Tokyo hotels where your suitcases fit","region":"tokyo",
  "teaser":{"lines":["We picked three: one for big suitcases, one for a family of four, and one on a quiet local street.","There's a short list of what to check before you book, then three hotels, each for a different kind of trip."]},
  "book":{"text":_hl3[0],"lines":_hl3,"url":"https://japanbystation.com/go/expedia/tokyo-where-to-stay-first-trip","partner":"hotel"}}

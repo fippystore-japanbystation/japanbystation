@@ -83,5 +83,15 @@
   "on": "2026-12-30",
   "url": "https://www.princehotels.co.jp/ski/karuizawa/winter/",
   "found": "ok; runs 3/14 -> 7/14"
+ },
+ "rokko-snow": {
+  "on": "2026-12-30",
+  "url": "https://www.rokkosan.com/ski/",
+  "found": "ok (60 cm; slope 1 open, slope 2 closed, Snow Land open)"
+ },
+ "biwako-valley": {
+  "on": "2026-12-30",
+  "url": "https://www.biwako-valley.com/winter/",
+  "found": "ok (30 cm; 3 courses + Snowland open)"
  }
 }
