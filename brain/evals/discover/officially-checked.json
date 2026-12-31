@@ -25,9 +25,9 @@
   "found": "ok (new place, written from this page)"
  },
  "sakai-rishonomori": {
-  "on": "2026-12-30",
-  "url": "https://sakai-rishonomori.com/english",
-  "found": "ok (new place, written from this page)"
+  "on": "2026-12-31",
+  "url": "https://sakai-rishonomori.com/pages/103?detail=1&b_id=575&r_id=745",
+  "found": "closed 29 Dec to 3 Jan: set (New Year dates only)"
  },
  "sakuya-konohana": {
   "on": "2026-12-30",
@@ -35,9 +35,9 @@
   "found": "ok (new place, written from this page)"
  },
  "teien-art-museum": {
-  "on": "2026-12-30",
-  "url": "https://www.rekibun.or.jp/en/museum/m01",
-  "found": "ok (new place, written from this page)"
+  "on": "2026-12-31",
+  "url": "https://www.teien-art-museum.ne.jp/en/news/20261216/",
+  "found": "closed 27 Dec to 4 Jan: set (New Year dates only)"
  },
  "bunkyo-civic-lounge": {
   "on": "2026-12-30",
@@ -50,9 +50,9 @@
   "found": "ok (new place, written from this page)"
  },
  "origami-kaikan": {
-  "on": "2026-12-30",
-  "url": "https://www.gotokyo.org/en/spot/619/index.html",
-  "found": "ok (new place, written from this page)"
+  "on": "2026-12-31",
+  "url": "https://origamikaikan.co.jp/info1.php",
+  "found": "closed from the afternoon of 26 Dec to 3 Jan: set (New Year dates only)"
  },
  "furano-ski": {
   "on": "2026-12-30",
@@ -156,8 +156,8 @@
  },
  "sakai-city-museum": {
   "on": "2026-12-31",
-  "url": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/index.files/00_pamphlet_En_2026_08.pdf",
-  "found": "ok (new place, written from this page)"
+  "url": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/index.html",
+  "found": "closed 28 Dec to 4 Jan: set (New Year dates only)"
  },
  "sword-museum": {
   "on": "2026-12-31",
@@ -253,5 +253,105 @@
   "on": "2026-12-31",
   "url": "https://edo-trip.jp/en/faq/",
   "found": "ok (new place, written from this page)"
+ },
+ "tateyama-snow-wall": {
+  "on": "2026-12-31",
+  "url": "https://www.alpen-route.com/en/2027info",
+  "found": "2027 route \"scheduled\" 15 Apr to 30 Nov (ours said \"confirmed\": fixed); the 2027 snow-walk end date is not published (ours carries the 2026 date 25 Jun as the range: open); 2026 fares and 9:30-15:00 match"
+ },
+ "tomioka-antique-market": {
+  "on": "2026-12-31",
+  "url": "https://www.tomiokahachimangu.or.jp/annai/mgyoji/mgyoji.html",
+  "found": "market Sundays (1st, 2nd, 4th, 5th; not on the 28th) match; the shrine says sunrise to sunset, our 6:00-17:00 and \"1st except January\" are only on a listing site: left, not confirmed officially"
+ },
+ "zojoji-setsubun": {
+  "on": "2026-12-31",
+  "url": "https://www.zojoji.or.jp/event/ev_setsubun.html",
+  "found": "2027 times ARE out (procession 11:30, bean-throwing 12:20): fixed on the place and in tokyo-in-february-2027"
+ },
+ "fukagawa-edo-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.kcf.or.jp/fukagawa/",
+  "found": "exactly 400 yen (was \"about\"); closed 28 Dec to 1 Jan, 2-3 Jan permanent room only: set; hours and closing Mondays match"
+ },
+ "hakone-yuryo": {
+  "on": "2026-12-31",
+  "url": "https://www.hakoneyuryo.jp/price/",
+  "found": "opens 10:00 (was missing): set; 26 Dec to 3 Jan on weekend hours and prices: noted; 19 rooms, from 10,400 yen weekday, hours match"
+ },
+ "kappabashi": {
+  "on": "2026-12-31",
+  "url": "https://www.kappabashi.or.jp/qa/",
+  "found": "about 70% of shops close on Sundays AND public holidays (ours: more than half, Sundays): fixed; 800 m, about 10:00-17:00, Tawaramachi 5 min match; shop-by-shop New Year list not read"
+ },
+ "park-hyatt-niseko": {
+  "on": "2026-12-31",
+  "url": "https://www.hyatt.com/park-hyatt/en-US/ctsph-park-hyatt-niseko-hanazono/faqs",
+  "found": "hotel limousine is green season only; winter = airport bus, about 2 to 2.5 hours: fixed on the place and in the guide; shuttle every 20 min and night skiing dates match"
+ },
+ "snowmobile-land": {
+  "on": "2026-12-31",
+  "url": "https://wonderlandsapporo.com/",
+  "found": "season late Dec to end of March (ours: all year): fixed; operator prices in yen and the 18+ / 20+ driver ages are missing on our page: open, content run"
+ },
+ "yanaka-ginza": {
+  "on": "2026-12-31",
+  "url": "https://www.yanakaginza.com/",
+  "found": "ok (170 m, about 60 shops, 5 min from Nippori and Sendagi)"
+ },
+ "asahikawa-winter-festival": {
+  "on": "2026-12-31",
+  "url": "https://asahikawa-winterfes.jp/",
+  "found": "ok (6 to 11 Feb 2027, Godzilla 120 x 19 x 12 m on the design page; light-up times and 2027 access page not published yet)"
+ },
+ "nezu-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.nezu-muse.or.jp/jp/exhibitions/current/",
+  "found": "closed 26 Dec to 4 Jan: set (New Year dates only)"
+ },
+ "cupnoodles-yokohama": {
+  "on": "2026-12-31",
+  "url": "https://www.cupnoodles-museum.jp/en/yokohama/news/18755/",
+  "found": "closed 29 Dec to 2 Jan and 12-15 Jan 2027: set (New Year dates only)"
+ },
+ "edo-tokyo-open-air": {
+  "on": "2026-12-31",
+  "url": "https://www.tatemonoen.jp/news/special-news/?id=335",
+  "found": "closed 25 Dec to 1 Jan, free on 2-3 Jan: set (New Year dates only)"
+ },
+ "ghibli-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.ghibli-museum.jp/news/015660/",
+  "found": "closed 27 Dec to 2 Jan: set (New Year dates only)"
+ },
+ "kobe-maritime-museum": {
+  "on": "2026-12-31",
+  "url": "https://kobe-maritime-museum.com/news/news-1202/",
+  "found": "closed 28 Dec to 4 Jan: set (New Year dates only)"
+ },
+ "koshien-museum": {
+  "on": "2026-12-31",
+  "url": "https://koshien-rekishikan.hanshin.co.jp/news/detail/2758.html",
+  "found": "closed 28 Dec to 3 Jan: set (New Year dates only)"
+ },
+ "akashi-planetarium": {
+  "on": "2026-12-31",
+  "url": "https://www.am12.jp/",
+  "found": "closed 27-31 Dec and 4-7 Jan, 1-3 Jan 11:00-15:00: set (New Year dates only)"
+ },
+ "hakodate-british-consulate": {
+  "on": "2026-12-31",
+  "url": "https://www.fbcoh.net/",
+  "found": "closed 31 Dec to 3 Jan: set (New Year dates only)"
+ },
+ "kyoto-national-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.kyohaku.go.jp/jp/announcements/post_261202.html",
+  "found": "closed 28 Dec to 1 Jan and Mon 4 Jan: set (New Year dates only)"
+ },
+ "tokugawa-art-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+  "found": "closed 14 Dec to 4 Jan: set (New Year dates only)"
  }
 }

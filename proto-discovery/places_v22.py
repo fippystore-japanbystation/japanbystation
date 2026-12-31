@@ -164,7 +164,7 @@ add("sumire", "Sumire Nakanoshima (miso ramen)", "food", "Sapporo", "sapporo-eve
 add("snowmobile-land", "Snowmobile Land Sapporo", "experience", "Sapporo", "sapporo-snow-fun-without-skiing",
     "About 90 km of snowmobile course in the hills west of Sapporo; tours pick you up at your hotel.",
     "Ride a snowmobile through the hills west of the city on about 90 km of dedicated course, one of the longest in Japan. The easiest way is a tour with hotel pick-up; the operator emails your pick-up time the day before.",
-    "Half day", ["snowplay", "kids", "winter"], al=["Snowmobile Land", "Wonderland Sapporo"], car=False,
+    "Half day", ["snowplay", "kids", "winter"], al=["Snowmobile Land", "Wonderland Sapporo"], car=False, season="Late December to the end of March",
     av=A("experience", reserve="required", rnote="Book a tour with hotel pick-up.", status="unverified", src="sapporo-snow-fun-without-skiing"))
 add("bibai-snow-park", "Bibai Snow Park", "family", "Bibai", "sapporo-winter-day-trips-to-book",
     "Sleds and tubes, no skiing needed; usually reached on a day tour that adds Otaru.",

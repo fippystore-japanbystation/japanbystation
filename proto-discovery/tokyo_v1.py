@@ -44,7 +44,7 @@ add("teamlab-borderless", "teamLab Borderless", "experience", "Azabudai", TL,
     "teamLab's borderless digital art museum at Azabudai Hills, 2 minutes from Kamiyacho.",
     "Rooms of digital art with no map, and you keep your shoes on, at Azabudai Hills. No re-entry; adult prices change by date.",
     "2 hours", ["art", "rainy", "indoor", "kids", "photo"], al=["teamLab Borderless", "Borderless", "Azabudai Hills"],
-    hl=["Adults ¥3,400, 13–17 ¥2,800, 4–12 ¥1,500", "8:30–21:00, last entry 20:00 (to 22:00 on 26–30 Dec)", "Closed 13, 19 Jan, 2, 17, 18 Feb 2027", "Kamiyacho Exit 5, 2 min"],
+    hl=["Adults ¥3,400, 13–17 ¥2,800, 4–12 ¥1,500", "8:30–21:00, last entry 20:00", "Closed 13, 19 Jan, 2, 17, 18 Feb 2027", "Kamiyacho Exit 5, 2 min"],
     av=A("experience", closed=[["2027-01-13", "2027-01-13"], ["2027-01-19", "2027-01-19"], ["2027-02-02", "2027-02-02"], ["2027-02-17", "2027-02-18"]], hours="8:30–21:00 (last entry 20:00)", price="Adults ¥3,400", reserve="recommended", status="verified", checked="2026-12-12", src=TL), q="麻布台ヒルズ")
 ST = "tokyo-skytree-or-tokyo-tower"
 add("skytree", "Tokyo Skytree", "views", "Oshiage", ST,
@@ -334,8 +334,8 @@ add("zojoji-setsubun", "Setsubun bean-throwing at Zojo-ji", "event", "Shiba", FB
     "On 3 February sumo wrestlers and actors throw roasted beans from a stage at Zojo-ji, with Tokyo Tower behind.",
     "Setsubun is the day before spring on the old calendar, when people throw roasted soybeans to chase bad luck out. At Zojo-ji, sumo wrestlers and actors throw them from a stage with Tokyo Tower behind, and the crowd dives for the beans. Get there an hour early or you'll see the backs of heads, and keep your bag closed.",
     "1–2 hours", ["culture", "temple", "winter", "free", "festival"], al=["Zojo-ji", "Zojoji", "Setsubun", "mamemaki"], season="3 Feb 2027",
-    hl=["Wednesday 3 February 2027", "The 2026 event began at 12:20; 2027 times aren't out yet", "3 min from Onarimon Station, Exit A1", "Also at Senso-ji: 2026 throws around 12:00, 14:00 and 16:00"],
-    av=A("event", open=[["2027-02-03", "2027-02-03"]], outside="closed", price="Free to watch", status="partial", checked="2026-12-17", src=FB, note="The 2027 times aren't published yet."), q="増上寺")
+    hl=["Wednesday 3 February 2027", "Bean-throwing from 12:20; the procession starts at 11:30", "3 min from Onarimon Station, Exit A1", "Also at Senso-ji: 2026 throws around 12:00, 14:00 and 16:00"],
+    av=A("event", open=[["2027-02-03", "2027-02-03"]], outside="closed", hours="Bean-throwing 12:20 (procession 11:30)", price="Free to watch", status="partial", checked="2026-12-31", src=FB, note="The temple's 2027 notice: procession 11:30, prayers 11:50, bean-throwing 12:20, on a stage in front of the main hall."), q="増上寺")
 
 # 20 Dec 2026 (daily Discover task, winter focus)
 HY = "hakone-private-onsen-which-booking"
@@ -345,7 +345,7 @@ add("hakone-yuryo", "Hakone Yuryo (day onsen with private open-air baths)", "ons
     "2–3 hours", ["onsen", "daytrip", "winter", "relax", "romantic", "rainy"], al=["Hakone Yuryo", "Yuryo", "private onsen", "private open-air bath", "Hakone-Yumoto"],
     t=87, tt="Romancecar Shinjuku → Hakone-Yumoto about 1 h 27, then the free shuttle (about 3 min)",
     hl=["Private open-air bath room from ¥10,400 for two, 120 min, weekdays (smallest room, up to two people)", "Private rooms: booking opens one month ahead, closes 15:00 the day before; online with a card", "Weekdays closes 20:00, last entry 19:00; weekends and holidays 21:00, last entry 20:00", "Weekday adult entry about ¥1,700–1,800", "Irori Saryo Hachiri inside: weekdays 11:30–20:00 (last order 19:00)"],
-    av=A(hours="Weekdays to 20:00 (last entry 19:00) · weekends and holidays to 21:00", price="About ¥1,700–1,800 (weekday adult)", reserve="recommended", rnote="Private bath rooms: book online from one month before, by 15:00 the day before.", status="partial", checked="2026-11-24", src=HY, note="Opening time isn't in our guide."),
+    av=A(hours="From 10:00 · weekdays to 20:00 (last entry 19:00) · weekends and holidays to 21:00", price="About ¥1,700–1,800 (weekday adult)", reserve="recommended", rnote="Private bath rooms: book online from one month before, by 15:00 the day before.", status="partial", checked="2026-11-24", src=HY, note="Opens at 10:00. From 26 December to 3 January it runs on its weekend hours and prices."),
     q="箱根湯寮", img=("https://images.pexels.com/photos/31252455/pexels-photo-31252455.jpeg?auto=compress&cs=tinysrgb&w=900", "Photo: Pexels"))
 HD = "hakone-ryokan-dinner-leave-tokyo"
 add("hakone-open-air-museum", "Hakone Open-Air Museum", "sight", "Hakone", HD,
@@ -602,8 +602,8 @@ add("fukagawa-edo-museum", "Fukagawa Edo Museum (step into an 1840s Tokyo street
     "Walk into a life-size copy of this neighbourhood as it was around 1840: take your shoes off in the tenement houses and climb past the fire lookout, for about ¥400.",
     "Inside the Fukagawa Edo Museum is a life-size copy of this exact neighbourhood around 1840: shops, a fire lookout and the narrow tenement houses where ordinary people lived. You can step into the rooms, take your shoes off and photograph everything, and volunteer guides, some of them English speakers, explain what you're looking at. It feels like a film set, it's warm and dry on a cold day, and it costs less than a coffee. It's three minutes from Kiyosumi-shirakawa Station, so pair it with Kiyosumi Gardens.",
     "1 hour", ["museum", "history", "indoor", "rainy", "kids", "culture", "budget", "photo"], al=["Fukagawa Edo Museum", "Koto City Fukagawa Edo Museum", "Fukagawa Edo Shiryokan", "Edo museum Kiyosumi"],
-    hl=["About ¥400", "9:30–17:00 (last entry 16:30)", "Closed 2nd and 4th Mondays and at New Year", "Volunteer guides, some English-speaking", "About 3 min from Kiyosumi-shirakawa Exit A3"],
-    av=A(hours="9:30–17:00 (last entry 16:30)", price="About ¥400", status="partial", checked="2026-11-23", src=KS, note="Closed only on the 2nd and 4th Mondays (other Mondays open) and at New Year; exact New Year dates aren't in our guide."),
+    hl=["¥400", "9:30–17:00 (last entry 16:30)", "Closed 2nd and 4th Mondays and at New Year", "Volunteer guides, some English-speaking", "About 3 min from Kiyosumi-shirakawa Exit A3"],
+    av=A(hours="9:30–17:00 (last entry 16:30)", price="¥400", status="partial", checked="2026-12-31", src=KS, note="Closed only on the 2nd and 4th Mondays (other Mondays open; open when that Monday is a public holiday) and at New Year."),
     q="深川江戸資料館", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_02.jpg/1280px-Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_02.jpg", "Photo: Lionel Allorge, CC BY-SA 3.0, via Wikimedia Commons"))
 
 # 23 Dec 2026, fifth sprint run (daily Discover task, winter focus: Tokyo)
@@ -712,9 +712,9 @@ add("sunshine-aquarium", "Sunshine Aquarium (penguins swimming over your head)",
 WS = "tokyo-where-to-stay-first-trip"
 add("kappabashi", "Kappabashi kitchen street (knives and plastic food)", "town", "Asakusa", WS,
     "Browse 800 m of shops that supply Tokyo's restaurants: chefs' knives, lacquerware, noren curtains and the plastic food you see in every window.",
-    "Kappabashi Dougu Street is an 800 m street of about 170 shops that supply Tokyo's restaurants, in Nishi-Asakusa. You'll find chefs' knives, lacquerware, noren curtains and the plastic food samples you see in restaurant windows all over Japan, and some sample shops run hands-on workshops by reservation. People come for the range rather than low prices. Most shops open roughly 10:00–17:00 Monday to Saturday and more than half close on Sundays, so go on a weekday. It's about 5 minutes on foot from Tawaramachi on the Ginza line.",
+    "Kappabashi Dougu Street is an 800 m street of about 170 shops that supply Tokyo's restaurants, in Nishi-Asakusa. You'll find chefs' knives, lacquerware, noren curtains and the plastic food samples you see in restaurant windows all over Japan, and some sample shops run hands-on workshops by reservation. People come for the range rather than low prices. Most shops open roughly 10:00–17:00 Monday to Saturday and about 7 in 10 close on Sundays and public holidays, so go on a weekday. It's about 5 minutes on foot from Tawaramachi on the Ginza line.",
     "About 1 hour", ["shopping", "culture", "local", "rainy"], al=["Kappabashi", "Kappabashi Dougu Street", "Kappabashi Kitchen Town", "Kitchen Town", "Kappabashi Dogugai", "plastic food street"],
-    hl=["About 170 shops along 800 m", "Chefs' knives, lacquerware, noren curtains, plastic food samples", "Most shops about 10:00–17:00 Mon–Sat; more than half close on Sundays", "Some sample shops run hands-on workshops (reservation)", "About 5 min on foot from Tawaramachi (Ginza line)"],
+    hl=["About 170 shops along 800 m", "Chefs' knives, lacquerware, noren curtains, plastic food samples", "Most shops about 10:00–17:00 Mon–Sat; about 7 in 10 close on Sundays and holidays", "Some sample shops run hands-on workshops (reservation)", "About 5 min on foot from Tawaramachi (Ginza line)"],
     av=A(weekly=[[0, None, None]], hours="Most shops about 10:00–17:00 Mon–Sat", price="Free to browse", status="partial", checked="2026-11-23", src=WS, note="From our Tokyo where-to-stay guide (checked 23 Nov 2026; sources GO TOKYO, LIVE JAPAN, GLTJP, NAVITIME). Each shop keeps its own hours; some open on Sundays."),
     q="かっぱ橋道具街")
 add("cupnoodles-yokohama", "CUPNOODLES MUSEUM YOKOHAMA (design your own cup)", "family", "Yokohama", YC,

@@ -83,6 +83,7 @@ def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     _ot=p.get('ot') or {}
     o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0] and c[0]<=(_dt.date.today()+_dt.timedelta(days=60)).isoformat()],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
+    if o['p'] and not _re.search(r'\d|[Ff]ree',o['p'].split(' (')[0].split(' · ')[0]) and _re.search(r'\d',o['p'].split(' · ')[0]): o['p']=_re.split(r'[;,]\s',_re.sub(r'\s*\([^)]*\)','',o['p']).split(' · ')[0])[0]  # audit 31 Dec run 35: the card cuts the price at " (", which left "Adults" / "Entry: adults" with no number (Kaiyodo, Joypolis, Nijigen no Mori)
     if o['p'].lower().startswith('no fee listed'): o['p']=''  # audit 27 Dec: 'No fee listed' is our note, not a price for the card
     if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
