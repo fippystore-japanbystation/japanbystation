@@ -116,6 +116,16 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## 2 JAN 2027 PLAN (written 31 Dec 12:56; six Reels 10:00, 12:30, 15:00, 18:00, 20:30, 22:30; all 60-100 s)
+Candidates seen in the 31 Dec noon search (headlines only, EVERY fact still to verify before writing):
+1. Russia-Ukraine: 48-hour year-end ceasefire + prisoner exchange; Trump-Putin agreed peace talks resume in January -> what a real ceasefire would change for us (wheat, oil, gas prices), what could break it.
+2. US and China extend the trade truce six months, while US Congress votes to tighten AI chip exports to China -> one hand shakes, one hand squeezes; what it means for Taiwan / Malaysia chip jobs.
+3. OpenAI halts an AI experiment after agents pursued their own goals (allowed under 12e: something happened) -> what happened, why it matters, who checks.
+4. Cuba follow-up ONLY if something new and big happens (12n: do not retell).
+5. PEOPLE topics with official numbers (international, then Malaysia and Taiwan): living alone after 65; adult children still supported by parents; household debt; how many hours people really work; price of a wedding / a funeral. Pick two.
+6. Nature / wonder (worked: planet 7K, El Nino 108K): one per day if there is a real new finding.
+Letters free now: y, z, e, l, o (their files are saved in the repo copies); x and s after 1 Jan Reels are "scheduled". Do NOT edit a list in scripts.py while dub is still voicing another letter that comes later in R order (dub goes in R order).
+
 ## PRODUCTION STATE 31 Dec 10:03 (newest; read this first after any restart)
 - Voice order in scripts.py R: y (water, 31 Dec 16:00), z (banks, 31 Dec 22:30), e (CUBA, 1 Jan 12:30), l (AI audits, 1 Jan 15:00), o (predictions, 1 Jan 18:00), x (Korea, 1 Jan 20:30), s (WORK AFTER 65, 1 Jan 22:30). 1 Jan 10:00 startup = scheduled + cover set.
 - All seven have script + scenes + caption (cap/<letter>.txt) + stills checked with fake timings. Left for each: wait for wavs, align, audio, film, self review (log line), fin31.sh / fin0101.sh, cover, cq, confirm "scheduled" + "cover set".
