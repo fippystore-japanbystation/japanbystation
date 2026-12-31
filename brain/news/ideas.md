@@ -116,6 +116,11 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## CHANGE 31 Dec 18:20 (Ling) - 2 Jan line-up
+- 10:00 was ceasefire-48h -> REPLACED by y "美國人現在怎麼看中國" (name us-view-china, part 1); 15:00 was trade-truce-chips -> REPLACED by e "中國人現在怎麼看美國" (name china-view-us, part 2). GUIDE 12v.
+- The two old Reels are scheduled on Facebook (unpublished): after the new ones show "scheduled", delete the two old scheduled posts in the content library (12h: replaced unpublished versions). Old files kept: out/reel-2027-01-02-1000-ceasefire-48h.mp4, out/reel-2027-01-02-1500-trade-truce-chips.mp4, scenes/captions in bak_0102/ and the repo (s_y_ceasefire.js, s_e_truce.js).
+- Numbers (read 31 Dec 18:19): Pew Mar 2026 27 % favourable / 71 % unfavourable (2023: 14 / 83), enemy 42 % (2024) -> 28 %, competitor 60 %; Chicago Council/Ipsos 53 % cooperate vs 44 % limit; Brookings + Chicago Council: Chinese people 81 %, Chinese government 17 %, never in contact 40 %; Pew 2024 age: 65+ 90 % unfavourable, under 30 72 %. China Pulse Q2 2026: favourability 32/100 (-1), almost three quarters see a security threat, Taiwan 83 % / trade 80 % (previous wave), cooperation trade 73 %, tech 68 %; Tsinghua CISS 2025: US public 60.4 %, US government 41.4 %, companies/culture/values 52-58.4 %, rebound to a three-year high but still low.
+
 ## STATE 31 Dec 16:48 (newest)
 - 31 Dec six, 1 Jan six, 2 Jan six: ALL queued and "scheduled"; covers set except 2 Jan 22:30 january-payslip (cover queued 16:44, check at the next status read). Voice queue EMPTY.
 - Next: 3 Jan six. Reminder trig_01CgN2W1MsbPgipZZgtfx72z fires 1 Jan 13:42 with the full method; tonight's 20:15 survey should already pick the six topics and, if the turn stays open, write the scripts and start the voice.
