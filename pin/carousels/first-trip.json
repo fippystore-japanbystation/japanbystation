@@ -1,0 +1,23 @@
+{
+ "id": "first-trip",
+ "slides": [
+  {"t": "cover", "photo": "ginza", "sticker": "FIRST TRIP TO JAPAN?",
+   "h": "First time <span class=red>shopping in Japan</span>? Read this",
+   "sub": "The tax refund, where to go, and 3 pieces that cost less than at home."},
+  {"t": "tips", "photo": "sday", "h": "The <span class=red>tax refund</span>, simply",
+   "tips": ["Spend ¥5,000 or more (before tax) in one store, on the same day.",
+            "Show your passport when you pay.",
+            "Japan's 10% tax comes back. That's about 9% of what you pay.",
+            "A refund service may keep a small fee."]},
+  {"t": "tips", "photo": "snight", "h": "Where to <span class=red>go</span>",
+   "tips": ["<b>Tokyo:</b> Ginza. Brand flagships and department stores, a short walk apart.",
+            "<b>Osaka:</b> Shinsaibashi-suji, the covered shopping street, busy until late.",
+            "<b>Osaka:</b> Midosuji, the avenue of luxury flagships, right beside it."]},
+  {"t": "items", "photo": "mido", "h": "3 easy <span class=red>first buys</span>",
+   "items": [["Bao Bao Issey Miyake", "Twinkle", "Twinkle card case"],
+             ["Issey Miyake", "December Top", "Men's Monthly Colors top"],
+             ["Mikimoto", "6.5 mm", "Akoya pearl ear cuff, silver"]]},
+  {"t": "cta", "photo": "sgate", "h": "Want the <span class=red>full list</span>?",
+   "sub": "We checked 1,599 designer pieces so you don't have to. Start with our free list of 50."}
+ ]
+}

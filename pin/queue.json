@@ -3109,5 +3109,24 @@
   "posted": true,
   "pin_id": "724516658861589903",
   "posted_at": "2026-12-30T19:4x+08:00"
+ },
+ {
+  "id": "car-first-trip",
+  "type": "carousel",
+  "priority": "shopping",
+  "board": "japan-shopping-guide",
+  "board_id": "724516727494090362",
+  "link": "https://japanbystation.com/shopping-guide/branded-luxury/?utm_source=pinterest&utm_medium=social&utm_campaign=shop_car_firsttrip",
+  "title": "First time shopping in Japan: tax refund, where to go and 3 easy buys",
+  "description": "First trip to Japan and want to shop? Spend ¥5,000 in one store, show your passport, and the 10% tax comes back. A Mikimoto pearl ear cuff is $238 there instead of $390. #JapanShopping #JapanTravelTips #TaxFreeJapan",
+  "alt_text": "Five slides over Ginza, Shinsaibashi and Midosuji street photos: first time shopping in Japan; the tax refund in 4 simple steps; where to go in Tokyo (Ginza) and Osaka (Shinsaibashi-suji, Midosuji); Bao Bao card case, Issey Miyake top and Mikimoto ear cuff with US vs Japan prices; the free list of 50.",
+  "slides": [
+   "https://japanbystation.com/pinimg/car/first-trip/1.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/first-trip/2.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/first-trip/3.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/first-trip/4.jpg?v=1",
+   "https://japanbystation.com/pinimg/car/first-trip/5.jpg?v=1"
+  ],
+  "posted": false
  }
 ]
