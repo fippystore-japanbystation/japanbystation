@@ -116,6 +116,8 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## STATE 1 Jan 00:20: women script 1 is DONE as a 3D trial (letter x, out/women-3d-reel.mp4, 76.4 s, sent to Ling 00:20; NOT scheduled; caption cap/x.txt; cover still to make). Meant for 3 Jan 10:00. If he says yes: cover + /tmp/fin0103 + cq0103. Old x (2 Jan payslip) is in bak_x0102.
+
 ## 31 Dec 22:16: NO character animation (GUIDE 12za d closed). Women / men series = normal cinematic 2D scenes and objects.
 
 ## CHANGE 31 Dec 21:50 (GUIDE 12y, 12z, 12za): only ONE women-series Reel on 3 Jan (10:00, script 1 v3 in drafts/women-series-0103.md, opening S); scripts 2 and 3 move to 4 Jan and 5 Jan, men's angle 6 Jan. So 3 Jan = women 1 + debt (12:30) + Arctic (18:00) + THREE more to pick at the 1 Jan 09:15 report (fresh news search first; nature / science with a real study; no 'ordinary' topics, not too much US) and tell Ling the list there. Opening test: mark S / Q.
