@@ -1,0 +1,20 @@
+{
+ "slug": "first-time-seeing-snow-you-dont-need-to-ski",
+ "spec": "reel/specs/first-time-seeing-snow-you-dont-need-to-ski.json",
+ "video": "reel/out/first-time-seeing-snow-you-dont-need-to-ski.mp4",
+ "why_in_set": "v3 run 31 Dec ~16:25 MYT: human HU5 (Ling 31 Dec topic list), SNOWFUN, 69.7 s, no dm_strip",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Sapporo snow streets/building/lit trees, JR Hokkaido train, Japanese ski-area beginner zone (unlabelled), Otaru canal"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "only from sapporo-snow-fun-without-skiing (checked 9 Dec): Toho Line ~13 min + 10 min walk, ¥2,200 incl. sledding, snow wear rental, Takino free, close ~16:00"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowd in the ski area mid-distance, no minors up close"
+  }
+ }
+}

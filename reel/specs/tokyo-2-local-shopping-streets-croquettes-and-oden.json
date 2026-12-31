@@ -1,0 +1,193 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "slug": "tokyo-2-local-shopping-streets-croquettes-and-oden",
+ "format": "shopping",
+ "viral": true,
+ "angle": "area-day (Tokyo neighbourhood shopping streets; no brand names)",
+ "test": "payoff1s",
+ "keyword": "SHOPPING",
+ "guide": "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi",
+ "music": "m_tokyostroll.mp3",
+ "series": "Tokyo shopping",
+ "dm_strip": false,
+ "opening_type": "b-place",
+ "hook_type": "two named streets, what to buy at each",
+ "opening_clip": "pexels:37564580 cyclist rolling up to a level crossing on a sunny Tokyo side street (moving at 0.0 s)",
+ "grader_note": "shopping Reel: ending is 'Comment DM for our free Japan shopping guide.' (keyword SHOPPING) by Ling's 21 Dec rule; no brand names. Togoshi Ginza and Sunamachi Ginza are shown with their real Commons photos (OiMax CC BY 2.0; ivva CC BY-SA 2.0) on the sentences that name them; the moving clips are general Tokyo streets and never named on screen. No dm_strip (alternating: HU5 none, H3 on, this one off -> next on). Cards don't name the streets (they stay up over general clips); the names are only spoken/popped over each street's own photo.",
+ "source": "guide tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi (official street site, Koto City, Go Tokyo; checked 11 Dec 2026). The 30 Dec markets Reel only gave each street one line (vs-skip); this one is the shopping area-day angle with how to get there and what to buy.",
+ "emph": [
+  "1.3",
+  "400",
+  "670",
+  "180",
+  "100"
+ ],
+ "pronounce": [
+  "Togoshi",
+  "Gotanda",
+  "Sunamachi",
+  "Toyocho"
+ ],
+ "hook": {
+  "tag": "TOKYO SHOPPING",
+  "lines": [
+   "2 Tokyo shopping streets",
+   "where locals buy dinner"
+  ],
+  "short": "2 streets where|Tokyo buys dinner"
+ },
+ "cover": {
+  "title": "2 Tokyo shopping streets|[where locals buy dinner]",
+  "category": "TOKYO SHOPPING",
+  "color": "coral",
+  "clip": "tg_night.jpg",
+  "t": 0
+ },
+ "promise": "Togoshi Ginza: ~1.3 km, 400+ businesses, starts at Togoshi-ginza Station (Tokyu Ikegami Line), two stops from Gotanda; croquette street, best late afternoon, start at the station end. Sunamachi Ginza: 670 m, ~180 shops, Toei bus 07 from Toyocho to Kitasuna 2-chome; oden, most snacks ~¥100 (Go Tokyo), cash. Shopping guide DM.",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "tg_37564580.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Croquettes and oden, on two local Tokyo streets.",
+     "Croquettes and oden, on 2 local Tokyo streets."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "tg_night.jpg",
+     0.0
+    ],
+    [
+     "w3_17422378.mp4",
+     0.0
+    ],
+    [
+     "tg_30383467.mp4",
+     0.0
+    ],
+    [
+     "w3_17431597.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Togoshi Ginza is two stops from Gotanda.",
+     "Togoshi Ginza is 2 stops from Gotanda."
+    ],
+    [
+     "It runs one point three kilometres, with more than four hundred shops, from the station door.",
+     "It runs 1.3 km, with more than 400 shops, from the station door."
+    ],
+    [
+     "Go late afternoon, and buy croquettes one at a time as you go.",
+     "Go late afternoon, and buy croquettes one at a time as you go."
+    ],
+    [
+     "Start at the station end, and turn back when you've had enough.",
+     "Start at the station end, and turn back when you've had enough."
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "A croquette street",
+    "small": "1.3 km · 400+ shops"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "tg_odenp.jpg",
+     0.0
+    ],
+    [
+     "tg_11384976.mp4",
+     0.0
+    ],
+    [
+     "w3_38763595.mp4",
+     0.0
+    ],
+    [
+     "tg_33697933.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sunamachi Ginza is where you go for oden.",
+     "Sunamachi Ginza is where you go for oden."
+    ],
+    [
+     "It's six hundred seventy metres and about a hundred eighty shops, by bus zero seven from Toyocho Station.",
+     "It's 670 m and about 180 shops, by bus 07 from Toyocho Station."
+    ],
+    [
+     "Most snacks cost around a hundred yen there, and it's cash only.",
+     "Most snacks cost around ¥100 there, and it's cash only."
+    ],
+    [
+     "Send this to whoever you're eating through Tokyo with.",
+     "Send this to whoever you're eating through Tokyo with."
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "An oden street",
+    "small": "670 m · bus 07 · cash"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "w3_35894798.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our free Japan shopping guide.",
+     "Comment DM for our free Japan shopping guide."
+    ]
+   ]
+  }
+ ],
+ "caption": "2 Tokyo shopping streets where locals buy dinner 🛍️🍢\nTokyo shopping\n\n1️⃣ Togoshi Ginza: croquettes, one at a time\nTwo stops from Gotanda on the Tokyu Ikegami Line, the street starts at the door of Togoshi-ginza Station and runs about 1.3 km, with more than 400 shops. Go late afternoon, when people stop on the way home, start at the station end and turn back when you've had enough.\n\n2️⃣ Sunamachi Ginza: oden in a paper cup\n670 m and about 180 shops in Koto City, by Toei bus 07 from Toyocho Station to Kitasuna 2-chome. Most snacks are around ¥100, and it's cash only.\n\n📤 Send this to whoever you're eating through Tokyo with.\n💬 Comment DM for our free Japan shopping guide.\n\n🎥 Video clips: Pexels. Photos: OiMax (CC BY 2.0), ivva (CC BY-SA 2.0), via Wikimedia Commons.\n\n#tokyo #tokyofood #tokyoshopping #japantravel #tokyotrip",
+ "clip_sources": {
+  "tg_37564580": "pexels 37564580",
+  "tg_night": "commons Togoshi_Ginza_at_Night.jpg (OiMax, CC BY 2.0)",
+  "w3_17422378": "pexels 17422378",
+  "tg_30383467": "pexels 30383467",
+  "w3_17431597": "pexels 17431597",
+  "tg_oden": "commons Oden_shop_by_ivva_in_Sunamachi_Ginza,_Tokyo.jpg (ivva, CC BY-SA 2.0)",
+  "tg_11384976": "pexels 11384976",
+  "w3_38763595": "pexels 38763595",
+  "tg_33697933": "pexels 33697933",
+  "w3_35894798": "pexels 35894798",
+  "tg_odenp": "commons Oden_shop_by_ivva_in_Sunamachi_Ginza,_Tokyo.jpg (ivva, CC BY-SA 2.0) cropped to portrait"
+ }
+}

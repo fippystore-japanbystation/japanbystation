@@ -1,0 +1,279 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "first-time-seeing-snow-you-dont-need-to-ski",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "SNOWFUN",
+ "series": "Hokkaido this winter",
+ "angle": "HU5",
+ "source": "Ling 31 Dec 08:56 topic HU5 ('Seeing snow for the first time in your life' -> SNOWFUN). Script written this run in the approved 'human' model; facts only from the live guide sapporo-snow-fun-without-skiing (checked 9 Dec): Toho Line ~13 min to Fukuzumi + 10 min walk, DOME Snow Zone 19 Dec-28 Feb 10:00-16:00, snow play ¥2,200 incl. sledding, snow wear rental on site; Takino Snow World free entry, gentle slopes, tube slides; everything closes ~16:00; waterproof gloves + spare socks.",
+ "dm_reason": "someone who has never seen snow gets the decision 'you don't need a ski trip' plus the three snow days in Sapporo (Dome by subway, snowmobile with hotel pick-up, free Takino), with prices, access and what to wear",
+ "emph": [
+  "don't need",
+  "free"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Fukuzumi",
+  "Takino",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Have you ever seen snow",
+   "in your life?"
+  ],
+  "short": "Ever seen snow|in your life?"
+ },
+ "cover": {
+  "title": "Never seen snow?|[You don't need to ski]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "s5_31150391.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:31150391 heavy snow falling past an old Japanese building in Sapporo (moving, bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "s5_31150391.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Have you ever seen snow in your life?",
+     "Have you ever seen snow in your life?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "s5_37564964.mp4",
+     0.0
+    ],
+    [
+     "s5_36221537.mp4",
+     0.0
+    ],
+    [
+     "s5_15985936.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Lots of people haven't.",
+     "Lots of people haven't."
+    ],
+    [
+     "And when they look at Hokkaido, they think it's a ski trip.",
+     "And when they look at Hokkaido, they think it's a ski trip."
+    ],
+    [
+     "Lessons, lift passes, gear.",
+     "Lessons, lift passes, gear."
+    ],
+    [
+     "So they skip it.",
+     "So they skip it."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "s5_36017471.mp4",
+     0.0
+    ],
+    [
+     "s5_20032436.mp4",
+     0.0
+    ],
+    [
+     "s5_31150385.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But the first time you see snow, you don't want to learn anything.",
+     "But the first time you see snow, you don't want to learn anything."
+    ],
+    [
+     "You want to touch it, fall in it, slide down it.",
+     "You want to touch it, fall in it, slide down it."
+    ],
+    [
+     "And you don't need a mountain for that.",
+     "And you don't need a mountain for that."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "s5_31150437.mp4",
+     0.0
+    ],
+    [
+     "s5_31150436.mp4",
+     0.0
+    ],
+    [
+     "s5_31150440.mp4",
+     0.0
+    ],
+    [
+     "s5_35803559.mp4",
+     0.0
+    ],
+    [
+     "s5_15985937.mp4",
+     0.0
+    ],
+    [
+     "s5_36017470.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "In Sapporo, take the subway about thirteen minutes to Fukuzumi, then walk ten minutes to the Dome Snow Zone.",
+     "In Sapporo, take the subway about thirteen minutes to Fukuzumi, then walk ten minutes to the Dome Snow Zone."
+    ],
+    [
+     "Sledding is in the two thousand two hundred yen ticket, and they rent you snow wear on the spot.",
+     "Sledding is in the ¥2,200 ticket, and they rent you snow wear on the spot."
+    ],
+    [
+     "On a budget, or with small kids, Takino Snow World is free, with gentle slopes and tube slides.",
+     "On a budget, or with small kids, Takino Snow World is free, with gentle slopes and tube slides."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "s5_36365148.mp4",
+     0.0
+    ],
+    [
+     "s5_35865686.mp4",
+     0.0
+    ],
+    [
+     "s5_36213675.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, skiing is wonderful. It's just a different trip.",
+     "To be fair, skiing is wonderful. It's just a different trip."
+    ],
+    [
+     "Bring waterproof gloves and a spare pair of socks.",
+     "Bring waterproof gloves and a spare pair of socks."
+    ],
+    [
+     "Everything closes around four, so the evening is for the lights.",
+     "Everything closes around four, so the evening is for the lights."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "clips": [
+    [
+     "s5_37565025.mp4",
+     0.0
+    ],
+    [
+     "s5_31150441.mp4",
+     0.0
+    ],
+    [
+     "s5_19983460.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Nobody remembers their first lift pass. Everybody remembers their first snowball.",
+     "Nobody remembers their first lift pass. Everybody remembers their first snowball."
+    ],
+    [
+     "When did you first see snow? Or are you still waiting?",
+     "When did you first see snow? Or are you still waiting?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "s5_31150442.mp4",
+     0.0
+    ],
+    [
+     "s5_36017466.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Sapporo snow guide: three ways to play in the snow without skiing.",
+     "Comment DM for our Sapporo snow guide: three ways to play in the snow without skiing."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU5). Facts from sapporo-snow-fun-without-skiing only. Guide adds: snow rafting ¥1,000, snowmobile tour with hotel pick-up and no licence, Takino 200 m tube course once there's enough snow, free snowshoes, bus 30 min from Makomanai, Sapporo Ski Shuttle ¥2,000, what to wear, which suits small kids.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped). No number cards. No dm_strip (every second new Reel: H3 has it). Footage: Pexels Japan snow - Sapporo streets/building/lit trees (real Sapporo), JR Hokkaido train, Furano forest path, people in a Japanese ski-area beginner zone (not labelled; voice names the Dome but no on-screen card names a place), snowy farmhouse, Otaru canal. No Japan sledding clip on Pexels (all hits Europe), so none used. No minors up close. Commons Sapporo Dome photo: upload.wikimedia answered with an error page this run. Opening clip brightened (eq) to pass Q26.",
+ "caption": "Have you ever seen snow in your life?\n\nLots of people haven't, and when they look at Hokkaido they think it's a ski trip: lessons, lift passes, gear. But the first time you see snow, you just want to touch it, fall in it and slide down it. In Sapporo, take the subway about 13 minutes to Fukuzumi and walk 10 minutes to the Dome Snow Zone: sledding is in the ¥2,200 ticket and they rent snow wear on the spot. On a budget or with small kids, Takino Snow World is free, with gentle slopes and tube slides. Bring waterproof gloves and spare socks, and keep the evening for the lights.\n\nWhen did you first see snow? Or are you still waiting?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Sapporo snow guide: three ways to play in the snow without skiing.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #sapporo #hokkaidotravel #familytravel",
+ "clip_sources": {
+  "s5_31150391": "pexels 31150391",
+  "s5_37564964": "pexels 37564964",
+  "s5_36221537": "pexels 36221537",
+  "s5_15985936": "pexels 15985936",
+  "s5_36017471": "pexels 36017471",
+  "s5_20032436": "pexels 20032436",
+  "s5_31150385": "pexels 31150385",
+  "s5_31150437": "pexels 31150437",
+  "s5_31150440": "pexels 31150440",
+  "s5_35803559": "pexels 35803559",
+  "s5_15985937": "pexels 15985937",
+  "s5_36365148": "pexels 36365148",
+  "s5_19983460": "pexels 19983460",
+  "s5_36213675": "pexels 36213675",
+  "s5_31150442": "pexels 31150442",
+  "s5_37565025": "pexels 37565025",
+  "s5_31150436": "pexels 31150436",
+  "s5_36017470": "pexels 36017470",
+  "s5_35865686": "pexels 35865686",
+  "s5_31150441": "pexels 31150441",
+  "s5_36017466": "pexels 36017466"
+ }
+}

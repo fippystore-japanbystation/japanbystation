@@ -1,0 +1,283 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "what-you-remember-is-the-part-you-didnt-plan",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · places to just walk",
+ "keyword": "WANDER",
+ "series": "Planning Japan",
+ "angle": "HU3",
+ "source": "Ling 30 Dec 23:33 approved script H3, word for word (PLAYBOOK 'NEW FORMAT TEST human')",
+ "dm_reason": "someone planning Tokyo/Kyoto gets the places where you can just walk with no list (Tokyo half-day trips: Kamakura, Kawagoe Ichibangai; Kyoto Arashiyama)",
+ "emph": [
+  "five years",
+  "leave room"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Kamakura",
+  "Kawagoe"
+ ],
+ "hook": {
+  "tag": "PLANNING JAPAN",
+  "lines": [
+   "What will you remember",
+   "from Japan in five years?"
+  ],
+  "short": "What will you|remember in 5 years?"
+ },
+ "cover": {
+  "title": "What will you remember|[from Japan in five years?]",
+  "category": "PLANNING JAPAN",
+  "color": "sky",
+  "clip": "w3_20666700.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:20666700 people walking up a sunny Kyoto lane toward the Yasaka pagoda (moving, bright, from behind)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "w3_20666700.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "What will you remember from Japan in five years?",
+     "What will you remember from Japan in five years?"
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "w3_17433360.mp4",
+     0.0
+    ],
+    [
+     "w3_20666879.mp4",
+     0.0
+    ],
+    [
+     "w3_38763595.mp4",
+     0.0
+    ],
+    [
+     "w3_35894798.mp4",
+     0.0
+    ],
+    [
+     "w3_17422378.mp4",
+     0.0
+    ],
+    [
+     "w3_18227866.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Often, not the place you queued an hour for.",
+     "Often, not the place you queued an hour for."
+    ],
+    [
+     "Think about your last trip.",
+     "Think about your last trip."
+    ],
+    [
+     "What comes back first is usually small.",
+     "What comes back first is usually small."
+    ],
+    [
+     "A side street. A tiny shop.",
+     "A side street. A tiny shop."
+    ],
+    [
+     "The dinner you found by accident.",
+     "The dinner you found by accident."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "w3_32111750.mp4",
+     0.0
+    ],
+    [
+     "w3_38714057.mp4",
+     0.0
+    ],
+    [
+     "w3_32979949.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why?",
+     "Why?"
+    ],
+    [
+     "You've seen a thousand photos of the famous places.",
+     "You've seen a thousand photos of the famous places."
+    ],
+    [
+     "Nothing there can surprise you.",
+     "Nothing there can surprise you."
+    ],
+    [
+     "The hour you didn't plan is the only part that's new.",
+     "The hour you didn't plan is the only part that's new."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "w3_32220756.mp4",
+     0.0
+    ],
+    [
+     "w3_31385441.mp4",
+     0.0
+    ],
+    [
+     "w3_17431597.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "That doesn't mean skip the famous places.",
+     "That doesn't mean skip the famous places."
+    ],
+    [
+     "It means leave room next to them.",
+     "It means leave room next to them."
+    ],
+    [
+     "In Japan that's easy, because a quiet street is often five minutes from the crowded one.",
+     "In Japan that's easy, because a quiet street is often five minutes from the crowded one."
+    ]
+   ]
+  },
+  {
+   "id": "k4b",
+   "clips": [
+    [
+     "w3_35669448.mp4",
+     0.0
+    ],
+    [
+     "w3_34654537.mp4",
+     0.0
+    ],
+    [
+     "w3_38782919.mp4",
+     0.0
+    ],
+    [
+     "w3_38702452.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "In Kyoto, keep walking past the bamboo grove and the path empties.",
+     "In Kyoto, keep walking past the bamboo grove and the path empties."
+    ],
+    [
+     "Near Tokyo, give half a day to Kamakura or Kawagoe with no list.",
+     "Near Tokyo, give half a day to Kamakura or Kawagoe with no list."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "clips": [
+    [
+     "w3_37989405.mp4",
+     0.0
+    ],
+    [
+     "w3_29018620.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Nobody comes home talking about how well the schedule worked.",
+     "Nobody comes home talking about how well the schedule worked."
+    ],
+    [
+     "What's the one thing you remember from your last trip?",
+     "What's the one thing you remember from your last trip?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "w3_31363771.mp4",
+     0.0
+    ],
+    [
+     "w3_34978141.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our places in Tokyo and Kyoto where you can just walk.",
+     "Comment DM for our places in Tokyo and Kyoto where you can just walk."
+    ]
+   ]
+  }
+ ],
+ "promise": "Script approved word for word by Ling 30 Dec 23:33 (H3). No added facts. WANDER opens /discover/tokyo/half-day-trips/ (Kamakura, Kawagoe Ichibangai) + the Kyoto Arashiyama page.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped). No number cards. Footage: Pexels Japan, people far or from behind; Kyoto lanes/Kiyomizu/Togetsukyo/bamboo are Kyoto, Kamakura shrine + Enoden are Kamakura, Seibu train clip is the Kawagoe line; side streets/shotengai/counter are general Japan and not labelled. Bamboo clip brightened. dm_strip ON with ending-specific text.",
+ "caption": "What will you remember from Japan in five years?\n\nOften it isn't the place you queued an hour for. What comes back first is usually small: a side street, a tiny shop, the dinner you found by accident. That doesn't mean skip the famous places. It means leave room next to them. In Kyoto, keep walking past the bamboo grove and the path empties. Near Tokyo, give half a day to Kamakura or Kawagoe with no list.\n\nWhat's the one thing you remember from your last trip?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our places in Tokyo and Kyoto where you can just walk.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #slowtravel #kyoto #tokyo",
+ "clip_sources": {
+  "w3_20666700": "pexels 20666700",
+  "w3_17433360": "pexels 17433360",
+  "w3_20666879": "pexels 20666879",
+  "w3_38763595": "pexels 38763595",
+  "w3_35894798": "pexels 35894798",
+  "w3_17422378": "pexels 17422378",
+  "w3_18227866": "pexels 18227866",
+  "w3_32111750": "pexels 32111750",
+  "w3_32979949": "pexels 32979949",
+  "w3_17431597": "pexels 17431597",
+  "w3_32220756": "pexels 32220756",
+  "w3_35669448": "pexels 35669448",
+  "w3_34654537": "pexels 34654537",
+  "w3_38782919": "pexels 38782919",
+  "w3_38702452": "pexels 38702452",
+  "w3_29018620": "pexels 29018620",
+  "w3_31363771": "pexels 31363771",
+  "w3_31385441": "pexels 31385441",
+  "w3_38714057": "pexels 38714057",
+  "w3_37989405": "pexels 37989405",
+  "w3_34978141": "pexels 34978141"
+ }
+}
