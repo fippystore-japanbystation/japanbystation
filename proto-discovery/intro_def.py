@@ -31,7 +31,7 @@ INTRO = {
 "shiroi-koibito": ("The cookie factory where Hokkaido's best-known biscuit is made, with windows onto the line, a mechanical clock tower show every hour and free winter lights from 16:00. Arrive by 14:30 to do the factory and stay for the lights.",
   ["Free winter lights from 16:00", "Factory: last visitors 16:30", "Closed 1–2 January", "¥290 subway ride from Sapporo Station"]),
 "beer-museum": ("Sapporo's red-brick beer museum. If you don't speak Japanese, take the ¥1,000 self-guided ticket with an English audio guide and buy beers in the tasting hall; the ¥2,000 tour comes with two beers.",
-  ["¥1,000 self-guided · ¥2,000 tour", "11:00–18:00", "Closed 31 December"]),
+  ["¥1,000 self-guided · ¥2,000 tour", "11:00–18:00", "Closed 31 December and 1 January"]),
 "beer-garden": ("Next door to the beer museum: 120 minutes of all-you-can-eat Genghis Khan lamb barbecue, from ¥4,500, some plans with crab and free-flow beer. Book a table ahead.",
   ["From ¥4,500 for 120 minutes", "Closed 31 December", "Book ahead"]),
 "odori-park": ("1.5 km of park through the centre of Sapporo, and the stage for the city's winter: the White Illumination and Munich Christmas Market until 25 December, and the Snow Festival's giant sculptures in February, lit until 22:00.",

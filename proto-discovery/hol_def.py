@@ -104,6 +104,19 @@ _NY31 = {
     holnote="Official: closed 28 December to 1 January; open 2 and 3 January, closed Monday 4 January."),
  "tokugawa-art-museum": dict(closed=[["2026-12-14", "2027-01-04"]], src_url="https://www.tokugawa-art-museum.jp/visitor-information/",
     holnote="Official: closed 14 December 2026 to 4 January 2027; open again from 5 January."),
+ # audit 31 Dec run 36: read on each place's own site (beer-museum: the city's tourism site, the operator's site was down) 31 Dec 2026
+ "edo-tokyo-museum": dict(closed=[["2026-12-25", "2027-01-01"]], src_url="https://www.edo-tokyo-museum.or.jp/en/news/news-new-year-2026-2027",
+    holnote="Official: closed from 25 December 2026 to 1 January 2027; open on 2 and 3 January with the permanent floors free."),
+ "tokyo-national-museum": dict(closed=[["2026-12-26", "2026-12-31"]], src_url="https://www.tnm.jp/modules/r_free_page/index.php?id=113",
+    holnote="Official: closed 26 to 31 December 2026; open on 1 January 2027 from 12:00 to 20:00."),
+ "ueno-zoo": dict(closed=[["2026-12-29", "2027-01-01"]], src_url="https://www.tokyo-zoo.net/zoo/ueno/hours.html",
+    holnote="Official: closed from 29 December to 1 January every year."),
+ "nmwa": dict(closed=[["2026-12-28", "2027-01-01"]], src_url="https://www.nmwa.go.jp/jp/visit/",
+    holnote="Official: closed 28 December to 1 January. The permanent collection is planned to be closed from 12 January to 19 March 2027 for building work."),
+ "sword-museum": dict(closed=[["2026-12-21", "2027-01-08"]], src_url="https://www.touken.or.jp/museum/exhibition/schedule.html",
+    holnote="Official schedule: the last exhibition ended on 20 December 2026 and the next runs from 9 January to 7 March 2027. The museum is closed between exhibitions."),
+ "beer-museum": dict(closed=[["2027-01-01", "2027-01-01"]], src_url="https://www.sapporo.travel/find/foods/sapporo_beer_garden/",
+    holnote="Sapporo's tourism site lists 31 December and 1 January as closed."),
 }
 for _k, _v in _NY31.items():
     _h = H.setdefault(_k, {}); _h["closed"] = list(_h.get("closed", [])) + _v["closed"]

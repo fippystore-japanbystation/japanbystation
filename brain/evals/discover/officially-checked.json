@@ -161,8 +161,8 @@
  },
  "sword-museum": {
   "on": "2026-12-31",
-  "url": "https://touken.or.jp/english",
-  "found": "ok (new place, written from this page)"
+  "url": "https://www.touken.or.jp/museum/exhibition/schedule.html",
+  "found": "closed between exhibitions until 8 Jan 2027 (fixed)"
  },
  "science-museum-tokyo": {
   "on": "2026-12-31",
@@ -398,5 +398,70 @@
   "on": "2026-12-31",
   "url": "https://rusutsu.com/en/winter-lift-tickets/",
   "found": "ok (new place, written from this page)"
+ },
+ "asakusa-kabuki": {
+  "on": "2026-12-31",
+  "url": "https://www.kabuki-bito.jp/theaters/other/play/1000",
+  "found": "ok"
+ },
+ "atami": {
+  "on": "2026-12-31",
+  "url": "https://www.city.atami.lg.jp/kanko/kankoshisetsu/1001839/1001841.html",
+  "found": "footbath towel is ¥200, ours said ¥100 (fixed); Itokawa walk about 20 min per the tourist association (ours 15, left)"
+ },
+ "awaji-hanasajiki": {
+  "on": "2026-12-31",
+  "url": "https://awajihanasajiki.jp/",
+  "found": "ok; special opening 1 Jan 2027 6:00–10:00 not on our page"
+ },
+ "canal-cruise": {
+  "on": "2026-12-31",
+  "url": "https://otaru.cc/wp-content/uploads/2026/10/2027_0102_0131_ml.pdf",
+  "found": "night trips 16:30–18:00 (no 18:30); closed 31 Dec and 1 Jan; 7 Jan evening trips off (fixed)"
+ },
+ "castle-illuminage": {
+  "on": "2026-12-31",
+  "url": "https://osaka-info.jp/event/osaka-castle-illuminage2026/",
+  "found": "ok (Osaka tourism bureau page; the organiser site could not be read)"
+ },
+ "churaumi-aquarium": {
+  "on": "2026-12-31",
+  "url": "https://churaumi.okinawa/guide/info/",
+  "found": "ok"
+ },
+ "dome-city-lights": {
+  "on": "2026-12-31",
+  "url": "https://www.tokyo-dome.co.jp/en/illumination",
+  "found": "ok"
+ },
+ "edo-tokyo-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.edo-tokyo-museum.or.jp/en/news/news-new-year-2026-2027",
+  "found": "closed 25 Dec to 1 Jan was missing (fixed)"
+ },
+ "tokyo-national-museum": {
+  "on": "2026-12-31",
+  "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113",
+  "found": "closed 26 to 31 Dec was missing (fixed)"
+ },
+ "ueno-zoo": {
+  "on": "2026-12-31",
+  "url": "https://www.tokyo-zoo.net/zoo/ueno/hours.html",
+  "found": "closed 29 Dec to 1 Jan was missing (fixed)"
+ },
+ "nmwa": {
+  "on": "2026-12-31",
+  "url": "https://www.nmwa.go.jp/jp/visit/",
+  "found": "closed 28 Dec to 1 Jan was missing (fixed); permanent collection closed 12 Jan to 19 Mar 2027"
+ },
+ "takao": {
+  "on": "2026-12-31",
+  "url": "https://www.takaotozan.co.jp/timeprice/",
+  "found": "New Year timetable only (site in maintenance): cable car last 18:00 on 1–3 Jan, all night on 31 Dec (key point updated)"
+ },
+ "farm-tomita": {
+  "on": "2026-12-31",
+  "url": "https://www.farm-tomita.co.jp/winter/",
+  "found": "winter opening (greenhouse, Hanabito House, 10:00–16:00 December to early April) is not on our page: content run"
  }
 }

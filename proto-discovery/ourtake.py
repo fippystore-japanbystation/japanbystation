@@ -6,7 +6,7 @@ OT = {
    worth="The easiest day trip from Sapporo: 41 minutes and ¥800. Go for the lit canal, the market and Sakaimachi street. If you want a slow dinner evening, stay the night instead.",
    best="December to February, leave Sapporo after lunch: sunset is about 16:00, so the 63 gas lamps are on by about four. In summer sunset is after 19:00, which makes a night there worth it.",
    long="Half a day in winter.",
-   combo="Sakaimachi street (Kitaichi Glass, the Music Box Museum), the 40-minute night canal cruise (16:30–18:30, ¥2,000, book online), sushi on Sushi-ya-dori.",
+   combo="Sakaimachi street (Kitaichi Glass, the Music Box Museum), the 40-minute night canal cruise (16:30–18:00, ¥2,000, book online), sushi on Sushi-ya-dori.",
    watch="Thin ice you can't see on the slopes down to the canal and at crossings: shoe spikes from a convenience store help. Last train back 23:08.",
    src="otaru-from-sapporo-half-day-or-overnight", checked="25 Nov 2026", acc=("st-otaru","JR Rapid Airport from Sapporo, 41 min, ¥800")),
  "otaru-snow-light": dict(

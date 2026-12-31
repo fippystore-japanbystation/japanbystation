@@ -297,7 +297,7 @@ add("takao", "Mount Takao", "nature", "Mount Takao", TK2,
     "Tokyo's nearby mountain: cable car up in 6 minutes, then about 40 minutes to the summit.",
     "The easy mountain day from Shinjuku. Ride the cable car and walk about 40 minutes to the summit. The chairlift is shut this winter for rebuilding; the cable car runs as normal.",
     "Half day", ["nature", "views", "walk", "daytrip"], al=["Mount Takao", "Takao", "Takaosan"],
-    hl=["Cable car ¥490 one way, every 15 min from 8:00", "Last car in December 17:15 weekdays, 17:30 weekends", "Chairlift closed 12 Jan–28 Mar 2027", "Suica/PASMO at the gates"],
+    hl=["Cable car ¥490 one way, every 15 min from 8:00", "Last car in winter 17:15 weekdays, 17:30 weekends; 18:00 on 1–3 Jan", "Chairlift closed 12 Jan–28 Mar 2027", "Suica/PASMO at the gates"],
     av=A(price="Cable car ¥490", status="verified", checked="2026-12-08", src=TK2), q="高尾山")
 YK = "yokohama-chinatown-dinner-from-tokyo"
 add("yokohama-chinatown", "Yokohama Chinatown", "food", "Yokohama", YK,
@@ -362,7 +362,7 @@ add("tokyo-national-museum", "Tokyo National Museum", "sight", "Ueno", TJ,
     "2 hours", ["museum", "history", "culture", "rainy", "indoor", "kids", "newyear"], al=["Tokyo National Museum", "TNM", "Tohaku", "Hyokeikan"],
     hl=["Collection ¥1,000; free under 18 and over 70", "9:30–17:00, Fridays and Saturdays to 20:00; closed Mondays", "1 Jan 2027: 12:00–20:00 for its New Year events", "Closed 4, 12, 18 and 25 January 2027", "No suitcases inside; bag check at the Main Gate; buy online, ticket queues can pass 30 min"],
     av=A(closed=[["2027-01-04", "2027-01-04"], ["2027-01-12", "2027-01-12"], ["2027-01-18", "2027-01-18"], ["2027-01-25", "2027-01-25"]], weekly=[[1, None, None]], hours="9:30–17:00 (Fri and Sat to 20:00)", price="¥1,000 (under 18 free)", status="verified", checked="2026-12-16", src=TJ,
-         note="Year-end closing dates aren't in our guide; it reopens on 1 January.", events=[E("New Year opening", "2027-01-01", "2027-01-01", "12:00–20:00"), E("FINAL FANTASY 40th Anniversary Exhibition (Hyokeikan, separate ticket)", "2027-01-08", "2027-04-04")]),
+         note="Closed 26–31 December 2026; it reopens on 1 January, 12:00–20:00.", events=[E("New Year opening", "2027-01-01", "2027-01-01", "12:00–20:00"), E("FINAL FANTASY 40th Anniversary Exhibition (Hyokeikan, separate ticket)", "2027-01-08", "2027-04-04")]),
     q="東京国立博物館")
 
 # 21 Dec 2026 (daily Discover task, winter focus: 4 Tokyo)
@@ -430,7 +430,7 @@ add("atami", "Atami: fish lunch, hot-spring footbath and the sea", "onsen", "Ata
     "Atami is a hot-spring town on the sea, built on steep slopes, about 45 minutes from Tokyo on the Kodama. Right outside the station, a covered shopping street leads to fish rice bowls and grilled himono (dried fish) set meals, and Ieyasu-no-yu, a free footbath of real hot-spring water, sits in the station plaza. The beach is 15 minutes downhill; walk down, take a taxi back up. In January and early February, Atami's early cherry trees flower along the Itokawa river, lit up in the evening.",
     "Half day", ["onsen", "daytrip", "food", "winter", "relax", "free", "beyond"], al=["Atami", "Atami Station", "Ieyasu-no-yu", "Atami Sun Beach", "Itokawa", "Atami-zakura", "Atami sakura"],
     t=45, tt="Kodama Tokyo → Atami about 45 min (a few Hikari 36 min), ¥3,740 unreserved; Nozomi trains don't stop",
-    hl=["Ieyasu-no-yu footbath: free, 9:00–16:00, towels ¥100 from a machine", "JR baggage storage inside the gates 10:00–18:30, ¥500–2,000 a bag, cashless only", "Fish bowl of the day ¥2,310 at Kome to Sakana, 5 min from the station, open every day", "Sun Beach 15 min downhill: walk down, taxi back", "Atami-zakura on the Itokawa: 9 Jan – 7 Feb 2027, lit 17:00–23:00, about 15 min from the station"],
+    hl=["Ieyasu-no-yu footbath: free, 9:00–16:00, towels ¥200 from a machine", "JR baggage storage inside the gates 10:00–18:30, ¥500–2,000 a bag, cashless only", "Fish bowl of the day ¥2,310 at Kome to Sakana, 5 min from the station, open every day", "Sun Beach 15 min downhill: walk down, taxi back", "Atami-zakura on the Itokawa: 9 Jan – 7 Feb 2027, lit 17:00–23:00, about 15 min from the station"],
     av=A(hours="Footbath 9:00–16:00", price="Footbath free", status="verified", checked="2026-12-08", src=AT, note="Itokawa cherry dates from our Kawazu guide (Atami City), checked 14 December 2026.",
          events=[E("Atami-zakura festival on the Itokawa (lit 17:00–23:00)", "2027-01-09", "2027-02-07")]),
     q="家康の湯", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Atami_Iyeyasu_hot_spring.jpg/1280px-Atami_Iyeyasu_hot_spring.jpg", "Photo: Drivephotographer, CC0, via Wikimedia Commons"))
@@ -449,9 +449,9 @@ add("edo-tokyo-museum", "Edo-Tokyo Museum", "sight", "Ryogoku", TJ2,
     "The Edo-Tokyo Museum tells the city's story from the days when it was Edo. You walk past big models of old Edo streets with hundreds of tiny people, and into a rebuilt kabuki theatre. It reopened on 31 March 2026 after four years of building work, sits 3 minutes from JR Ryogoku next to the sumo hall, and makes a good warm, indoor half day on a cold or wet one.",
     "2 hours", ["museum", "history", "culture", "rainy", "indoor", "kids"], al=["Edo-Tokyo Museum", "Edo Tokyo Museum", "Edo-Tokyo Hakubutsukan"],
     t=12, tt="JR Sobu Line Tokyo → Ryogoku 12 min (¥199, change at Akihabara)",
-    hl=["Adults ¥800", "9:30–17:30, Saturdays to 19:30; closed Mondays (open holiday Mondays)", "Closed 1 Jan; permanent floors free on 2–3 Jan 2027 (special exhibition still ticketed)", "Closed Tuesday 12 Jan 2027", "JR Ryogoku West Exit 3 min; Oedo Line Exit A3/A4 1 min"],
+    hl=["Adults ¥800", "9:30–17:30, Saturdays to 19:30; closed Mondays (open holiday Mondays)", "Closed 25 Dec–1 Jan; permanent floors free on 2–3 Jan 2027 (special exhibition still ticketed)", "Closed Tuesday 12 Jan 2027", "JR Ryogoku West Exit 3 min; Oedo Line Exit A3/A4 1 min"],
     av=A(closed=[["2027-01-01", "2027-01-01"], ["2027-01-12", "2027-01-12"]], weekly=[[1, None, None]], hours="9:30–17:30 (Sat to 19:30)", price="¥800", status="verified", checked="2026-12-16", src=TJ2,
-         note="Year-end closing dates aren't in our guide.", events=[E("Permanent floors free", "2027-01-02", "2027-01-03")]),
+         note="", events=[E("Permanent floors free", "2027-01-02", "2027-01-03")]),
     q="江戸東京博物館")
 add("boroichi", "Setagaya Boroichi flea market", "event", "Setagaya", TJ2,
     "A street market held since 1578: about 700 stalls of old kimono, tools, pottery and toys on 15–16 January, 22 minutes from Shibuya by a little tram.",

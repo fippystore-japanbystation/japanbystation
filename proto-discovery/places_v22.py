@@ -32,10 +32,10 @@ add("music-box-museum", "Otaru Music Box Museum", "family", "Otaru", OT,
     av=A(hours="9:00–18:00", price="Free entry", status="verified", checked="2026-11-25", src=OT))
 add("canal-cruise", "Otaru Canal Cruise", "experience", "Otaru", OT,
     "A 40-minute night cruise on the canal, with heated seats and covers in winter; ¥2,000.",
-    "See the gas lamps and warehouses from the water. The night cruises leave at 16:30, 17:00, 17:30, 18:00 and 18:30 and take 40 minutes; in winter the boats have heated seats and covers. Tickets are sold online only, up to an hour before departure.",
+    "See the gas lamps and warehouses from the water. The night cruises leave at 16:30, 17:00, 17:30 and 18:00 and take 40 minutes; in winter the boats have heated seats and covers. Tickets are sold online only, up to an hour before departure.",
     "40 min", ["nocar", "romantic", "night", "views"], al=["Canal Cruise", "canal cruise", "night canal cruise"],
-    hl=["Night departures 16:30–18:30", "¥2,000 adults, ¥500 children", "Heated seats and covers in winter", "Online tickets only; counter sales suspended"],
-    av=A("experience", closed=[["2027-01-01", "2027-01-01"]], hours="Night trips 16:30–18:30", price="¥2,000 · children ¥500", reserve="required", rnote="Tickets online only, up to an hour before departure.", status="partial", checked="2026-11-25", src=OT, note="No sailings over New Year; restarts 2 January 2027 (the first day off isn't given)."))
+    hl=["Night departures 16:30–18:00", "¥2,000 adults, ¥500 children", "Heated seats and covers in winter", "Online tickets only; counter sales suspended"],
+    av=A("experience", closed=[["2026-12-31", "2027-01-01"]], hours="Night trips 16:30, 17:00, 17:30 and 18:00", price="¥2,000 · children ¥500", reserve="required", rnote="Tickets online only, up to an hour before departure.", status="partial", checked="2026-12-31", src=OT, note="Official timetable: closed 31 December and 1 January, back from 2 January 2027. On Thursday 7 January the 16:30–18:00 trips don't run."))
 add("takinami", "Takinami Shokudo (Sankaku Market)", "food", "Otaru", OT,
     "The seafood-bowl restaurant inside Sankaku Market; take a numbered ticket early.",
     "Kita no Donburiya Takinami Shokudo is the seafood-bowl counter inside Sankaku Market, a minute from the station. There are no reservations: you take a same-day numbered ticket, and on busy days tickets can run out before closing, so go early.",

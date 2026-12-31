@@ -60,6 +60,7 @@ BOXSUB={'nakazakicho':('Whichever side you pick, you can','Thinking of staying n
 TXFIX={'beer-garden':[('has been closed for renovation and reopens for dinner on 26 December 2026 (a preview from 17:00), for lunch and dinner from 27 December, and fully from 1 January 2027.','was closed for renovation until late December and is fully back from 1 January 2027.')],
  'tokyo-water-bus':[(' One sign from this month: the ¥4,000 Saturday night cruise for 26 December showed as sold out on the event page today.','')],  # audit 28 Dec run 28: a sold-out note for a date that is over
  'white-illumination':[('<b>The market and the Odori lights both end on 25 December.</b> Arriving later? The street venues stay lit into February and March, and Nakajima Park opens 9 January.','<b>The Odori Park lights ended on 25 December.</b> The street venues stay lit into February and March, and Nakajima Park opens 9 January.'),('<li><b>23–25 December:</b> Odori stays lit until midnight (per Weathernews), the busiest nights of the season.</li>','')]}  # same run: the guide's own lines, the over dates taken out
+TXFIX.update({'kawaguchi-bike':[(', so take Answer A.',', so keep to the short ride to the bridge and back.')],'hakone-open-air-museum':[(' and gives you the same hour of margin as Answer A','')]})  # audit 31 Dec run 36: 'Answer A' is the guide's own label, it means nothing on the place
 TXFIX.update({'ryoanji':[('We ran the numbers: four ways from Kyoto Station','Four ways from Kyoto Station to Kinkaku-ji, where bus 59 starts')],  # audit 30 Dec run 31: the table is the Kinkaku-ji guide's; on Ryoan-ji's page the heading read as four ways to Ryoan-ji
  'nanzenji':[('We ran the numbers: three ways from Kyoto Station','Three ways from Kyoto Station to Ginkaku-ji; the first one passes Nanzen-ji')],  # same: the table is the Ginkaku-ji guide's
  'nishiki-market':[(' Avoid 28–30 December unless you want to see the New Year rush.','')]})  # same run: a date that is over after today
@@ -83,6 +84,15 @@ def place(i,t,city):
     a,b,s,m,n=t[:5];z=t[5] if len(t)>5 else CITY[city]['name'];p=D[i];v=p.get('av') or {};bk=B.get(p.get('bk') or '') or B.get(p.get('g') or '')
     _ot=p.get('ot') or {}
     o=dict(gk=[[l,_ot[k]] for l,k in (('Worth it?','worth'),('Best time','best'),('Watch out','watch')) if _ot.get(k)],i=i,n=n,a=p['area'],z=z,v=p['v'],im=p.get('img') or '',cr0=p.get('credit',''),w=p['hook'],p=v.get('price') or '',hl=(p.get('hl') or [])[:4],tx=p.get('intro') or '',c=[c for c in v.get('closed') or [] if c[0] and c[0]<=(_dt.date.today()+_dt.timedelta(days=60)).isoformat()],wk=[w[0] for w in v.get('weekly') or []],f=a,t=b,s=s,m=m)
+    # audit 31 Dec run 36: a place closed today or tomorrow (Japan date) says so first on its walk card; the walk still deals it as "good now" (world.js). Ends by itself at the next build after the last closed day.
+    _jd=(_dt.datetime.utcnow()+_dt.timedelta(hours=9)).date();_mo=('Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec');_f=lambda s_:str(int(s_[8:]))+' '+_mo[int(s_[5:7])-1]
+    _cl=[]
+    for c_ in sorted([list(x_) for x_ in v.get('closed') or [] if x_[0] and x_[1]]):
+        if _cl and c_[0]<=(_dt.date.fromisoformat(_cl[-1][1])+_dt.timedelta(days=1)).isoformat(): _cl[-1][1]=max(_cl[-1][1],c_[1])
+        else: _cl.append(c_)
+    for c_ in ([] if i in ('arima-onsen',) else _cl):  # Arima is a town: one bath house's day off is not the town's
+        if c_[0] and c_[0]<=(_jd+_dt.timedelta(days=1)).isoformat() and c_[1]>=_jd.isoformat():
+            o['w']='Closed '+(_f(c_[0]) if c_[0]==c_[1] else (str(int(c_[0][8:]))+'–'+_f(c_[1]) if c_[0][:7]==c_[1][:7] else _f(c_[0])+' to '+_f(c_[1])))+'. '+o['w'];break
     if o['p'] and not _re.search(r'\d|[Ff]ree',o['p'].split(' (')[0].split(' · ')[0]) and _re.search(r'\d',o['p'].split(' · ')[0]): o['p']=_re.split(r'[;,]\s',_re.sub(r'\s*\([^)]*\)','',o['p']).split(' · ')[0])[0]  # audit 31 Dec run 35: the card cuts the price at " (", which left "Adults" / "Entry: adults" with no number (Kaiyodo, Joypolis, Nijigen no Mori)
     if o['p'].lower().startswith('no fee listed'): o['p']=''  # audit 27 Dec: 'No fee listed' is our note, not a price for the card
     if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
@@ -224,6 +234,7 @@ def block(i,c,q,sheet,mid=True):
     more=_re.sub(r'(<h[2-5][^>]*>)\s*\d{1,2}\.\s+(?=[A-Z])',r'\1',more)
     more=_re.sub(r'(<h[2-5][^>]*>)\s*[A-F]\s*[.·]\s+(?=[A-Z])',r'\1',more)  # audit 28 Dec: "B · Jozankei: a hot-spring valley", "A. The full day": the guide's option letter means nothing on one place  # audit 28 Dec: "3. Domyoji Tenmangu: 800 trees at eye level" is the guide's list number
     for _a,_b in TXFIX.get(i,()): more=more.replace(_a,_b)
+    more=_re.sub(r'<figure\b(?:(?!</figure>).)*?images\.pexels\.com(?:(?!</figure>).)*?</figure>',lambda m_:m_.group(0) if 'Photo' in m_.group(0) or '<figcaption>' not in m_.group(0) else m_.group(0).replace('</figcaption>',' Photo: Pexels</figcaption>'),more,flags=_re.S)  # audit 31 Dec run 36: a Pexels photo from the guide whose caption had no credit
     if i in NOFIG: more=_re.sub(r'<figure\b.*?</figure>','',more,flags=_re.S)
     more=_re.sub(r'<p>(?:(?!</p>).){0,200}:\s*</p>\s*(?=<h[2-5]|$)','',more,flags=_re.S)  # audit 28 Dec: a lead-in left hanging after the guide's own link was taken out ("Sleeping on the island is the other way to do it:")
     if p.get('b'): more=_re.sub(r'<div>(?:(?!</?div\b).)*?<a\b[^>]*href="'+_re.escape(p['b'][1])+r'"(?:(?!</?div\b).)*?</div>','',more,flags=_re.S)  # audit 28 Dec: the guide's own booking prompt right above our box with the same link (tsutenkaku)
