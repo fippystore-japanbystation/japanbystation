@@ -116,6 +116,16 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## SERIES 31 Dec 18:40 (Ling asked one after another): "美國、中國、台灣怎麼看彼此" = FOUR Reels
+1. y  美國人怎麼看中國  -> 2 Jan 10:00 (name us-view-china), replaces ceasefire-48h
+2. e  中國人怎麼看美國  -> 2 Jan 15:00 (name china-view-us), replaces trade-truce-chips
+3. z  美國人怎麼看台灣  -> 3 Jan 10:00 (name us-view-taiwan)
+4. l  台灣人怎麼看美國  -> 3 Jan 15:00 (name taiwan-view-us)
+Voice order in R: y, e, z, l. All four have script + scenes (web/_helpers7.js; the Taiwan shape helper is twn) + caption. 3 Jan therefore still needs FOUR more Reels (12:30, 18:00 nature, 20:30, 22:30).
+Numbers part 3 (read 18:26): Chicago Council Dec 2026: favourability of Taiwan 60/100 = record since 1978; US troops to defend Taiwan 43 % -> 26 %; break a blockade 47 % -> 30 %; 62 % Taiwan important for US security; 49 % support Taiwan in international organisations; 65 % keep or raise military aid; 67 % avoiding war with China very important; Reagan Institute: troops 60 -> 44 %, equipment 71 -> 52 %; an earlier poll: only 34 % can find Taiwan on a map.
+Numbers part 4 (read 18:37): Academia Sinica "American Portrait" Jan 2026 (n 1,206): US credible 34.3 % (2021: 45 %, 2024: 41.2 %, 2025: 33.4 %), 57.4 % disagree, 22.4 % strongly; 54.5 % tend not to believe the US security commitment; 69.5 % support buying US arms; resist without US help 58.7 %, with US help 56.5 %; party split 60 % vs under 10 %; TVBS Mar 2026: 77 % say being pro-US is important.
+If this series does well, the same pattern (two sides, real surveys on both) can go on: Japan/China, Taiwan/China (careful, data only), Malaysia/Singapore.
+
 ## CHANGE 31 Dec 18:20 (Ling) - 2 Jan line-up
 - 10:00 was ceasefire-48h -> REPLACED by y "美國人現在怎麼看中國" (name us-view-china, part 1); 15:00 was trade-truce-chips -> REPLACED by e "中國人現在怎麼看美國" (name china-view-us, part 2). GUIDE 12v.
 - The two old Reels are scheduled on Facebook (unpublished): after the new ones show "scheduled", delete the two old scheduled posts in the content library (12h: replaced unpublished versions). Old files kept: out/reel-2027-01-02-1000-ceasefire-48h.mp4, out/reel-2027-01-02-1500-trade-truce-chips.mp4, scenes/captions in bak_0102/ and the repo (s_y_ceasefire.js, s_e_truce.js).
