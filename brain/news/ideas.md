@@ -115,3 +115,14 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT A (letter y, 31 Dec 16:00): water. FAO newsroom 15 Dec 2026 (Bangkok): Philippines agricultural damage PHP 10.59bn = US$165m as of 3 Dec (still subject to validation), 344,000+ farmers and aquaculture producers, 336,000 ha, rice and maize about 93% of losses; PHILIPPINE reservoirs: inflows could fall below 10% of normal in February 2027 (a forecast); Timor-Leste families pay US$80-100 per water delivery (16,000-20,000 litres), some walk up to 3 km; up to US$18 benefit per US$1 of early action (conservative estimate). CORRECTION for the predictions Reel: the "below 10%" figure is about the Philippines, not "South-East Asia" in general.
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
+
+## PRODUCTION STATE 31 Dec 09:52 (read this first after any restart)
+Ling 09:28: NO short Reels; every Reel 60-100 s with elaboration (why, what it means for us, what to do); "time" is never an excuse. Six a day stays.
+Kit in /home/claude/cut (copies in brain/news/reel/cut: scripts.py, web/s_*_<name>.js, cap/<letter>_<name>.txt). Background jobs die when a turn ends: keep the turn open while TTS (bash dl.sh) or film runs. dub order now y, z, l, o, x.
+- x = startup myth: DONE, scheduled 1 Jan 10:00 (post 2691589131263428), cover queued.
+- y = water / drought (11 segments, about 75 s): TODAY 16:00. Script, scenes, caption done; TTS running; then align, audio, film, fin31 (y water 1600), cover.
+- z = banks hacked (11 segments, about 85 s): TODAY 22:30. Script, scenes, caption done; TTS running; then the same with fin31 (z bank-hack 2230).
+- l = AI audits papers (13 segments): 1 Jan 15:00. Script, scenes, caption done; TTS waiting.
+- o = 2027 predictions (13 segments): 1 Jan 18:00. Script, scenes, caption done; TTS waiting.
+- STILL TO WRITE for 1 Jan: Korea second leak "who is next" 20:30 (reuse letter x after its files are saved), one more for 12:30 and one for 22:30 (candidates: US strikes on Cuba and what it does to ordinary people; a "back to people" topic with official numbers).
+- After each: self review line in log.md (12r), check two frames 0.5 s apart for motion (12t), wzwp-status "scheduled" + "cover set".
