@@ -116,6 +116,13 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## STATE 31 Dec 16:48 (newest)
+- 31 Dec six, 1 Jan six, 2 Jan six: ALL queued and "scheduled"; covers set except 2 Jan 22:30 january-payslip (cover queued 16:44, check at the next status read). Voice queue EMPTY.
+- Next: 3 Jan six. Reminder trig_01CgN2W1MsbPgipZZgtfx72z fires 1 Jan 13:42 with the full method; tonight's 20:15 survey should already pick the six topics and, if the turn stays open, write the scripts and start the voice.
+- Morning checks 1 Jan 09:15 (report): Cuba (new strikes / deal -> edit caption), ceasefire (did it hold), chip bill (did Trump sign).
+- wzwp-status shows only the newest 30 items: older ones (already "scheduled") drop off the list; that is not an error.
+- /tmp/fin0102.sh and /tmp/cq0102.sh = the fin/cq scripts with date 2027-01-02 (sed copies of fin0101/cq0101).
+
 ## 2 JAN PRODUCTION STATE (31 Dec 13:57; newest, read first)
 Six Reels for 2 Jan: ALL have script (scripts.py) + scenes (web/s_<letter>.js, shared helpers web/_helpers*.js) + caption (cap/<letter>.txt), stills checked with fake timings. Voice runs in R order y, z, e, l, o, x. For each: align, audio, film, self review (log), fin with DATE 2027-01-02 (copy /tmp/fin0101.sh -> /tmp/fin0102.sh, /tmp/cq0101.sh -> /tmp/cq0102.sh, sed the date), cover (cover2.mjs "li":1,"z":1.0), cq, confirm "scheduled" + "cover set".
 - 10:00 y CEASEFIRE (name ceasefire-48h): Russia-Ukraine 48-hour New Year truce, 3,404 prisoners, what it means for wheat/oil. Sources: Axios/ABC/Fox 29-30 Dec.
