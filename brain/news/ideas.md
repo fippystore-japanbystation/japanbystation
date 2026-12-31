@@ -116,6 +116,19 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## RESONANCE LINES (12w c) - bank; use one per Reel, write new ones in the same spirit
+- 每次漲價都有理由，事情過去，價格卻很少回來。(El Niño food Reel, worked)
+- 說歸說，價錢差夠多，手還是很誠實。(Made in China, 2 Jan 10:00)
+- 不喜歡你，但還是想跟你做生意。/ 就像天天吵架、又分不開的鄰居。(China about the US, 2 Jan 15:00)
+- 薪水漲，要等很久；扣錢，從來不用等。(pay, insurance)
+- 我們都說有空回去看看，可是「有空」很少來。(parents living alone)
+- 以前說退休享福，現在說退休才開始省錢。(work after 65)
+- 新聞說景氣好，可是我的錢包不知道。(growth numbers vs daily life)
+- 機器越來越聰明，帳單卻沒有越來越少。(AI, electricity, subscriptions)
+- 排隊的時候大家都守規矩，直到有人插隊沒事。(rules, fairness)
+- 東西沒有變貴，只是變小了。(shrinkflation)
+STATUS 18:45: 2 Jan 10:00 y and 15:00 e are being voiced with these lines. Taiwan z / l held (12w a): moved to the END of R in scripts.py so the voice does not spend time on them; kill dl.sh once y and e wavs are complete.
+
 ## SERIES 31 Dec 18:40 (Ling asked one after another): "美國、中國、台灣怎麼看彼此" = FOUR Reels
 1. y  美國人怎麼看中國  -> 2 Jan 10:00 (name us-view-china), replaces ceasefire-48h
 2. e  中國人怎麼看美國  -> 2 Jan 15:00 (name china-view-us), replaces trade-truce-chips
