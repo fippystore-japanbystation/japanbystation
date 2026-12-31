@@ -433,7 +433,11 @@ const MAP = {
 "klook/raumen-museum": "https://klook.tpx.lu/WOLXNWzq",
 "klook/noboribetsu-lake-toya-winter-things-to": "https://klook.tpx.lu/qxxaLJV2",
 "klook/noboribetsu-lake-toya-winter-things-to-2": "https://klook.tpx.lu/p0erHqYs",
-"klook/noboribetsu-lake-toya-winter-things-to-3": "https://klook.tpx.lu/zzt79xmN"
+"klook/noboribetsu-lake-toya-winter-things-to-3": "https://klook.tpx.lu/zzt79xmN",
+"klook/tokyo-hands-on-experiences-to-book": "https://klook.tpx.lu/81jxyIA7",
+"klook/tokyo-hands-on-experiences-to-book-2": "https://klook.tpx.lu/X9MYGfQH",
+"klook/tokyo-hands-on-experiences-to-book-3": "https://klook.tpx.lu/5Ijr99qV",
+"klook/tokyo-hands-on-experiences-to-book-4": "https://klook.tpx.lu/aV2FYNYr"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };

@@ -13340,6 +13340,43 @@
   },
   "region": "hokkaido"
  },
+ "TOKYOCLASS": {
+  "url": "https://japanbystation.com/tokyo-hands-on-experiences-to-book",
+  "title": "Tokyo Hands-On Experiences to Book: Make Sushi in Asakusa, Whisk Your Own Matcha, Ride a Rickshaw, Drive a Street Kart",
+  "teaser": {
+   "lines": [
+    "Here's what we get into: Four Tokyo experiences you do rather than watch, any month of the year: roll and press your own sushi in Asakusa, whisk matcha with real tea tools, ride a rickshaw from Kaminarimon, and drive a street kart past Tokyo Station and Ginza.",
+    "A little of what's inside: Four Tokyo experiences you do rather than watch, any month of the year: roll and press your own sushi in Asakusa, whisk matcha with real tea tools, ride a rickshaw from Kaminarimon, and drive a street kart past Tokyo Station and Ginza.",
+    "What you'll find in there: Four Tokyo experiences you do rather than watch, any month of the year: roll and press your own sushi in Asakusa, whisk matcha with real tea tools, ride a rickshaw from Kaminarimon, and drive a street kart past Tokyo Station and Ginza."
+   ]
+  },
+  "book": {
+   "text": "If it helps, these hands-on Tokyo bookings are on Klook, pick the one that fits:",
+   "lines": [
+    "If it helps, these hands-on Tokyo bookings are on Klook, pick the one that fits:"
+   ],
+   "url": "https://japanbystation.com/go/klook/tokyo-hands-on-experiences-to-book",
+   "opts": [
+    [
+     "Make sushi in Asakusa (it's your lunch)",
+     "https://japanbystation.com/go/klook/tokyo-hands-on-experiences-to-book"
+    ],
+    [
+     "Whisk your own matcha, 1 hour",
+     "https://japanbystation.com/go/klook/tokyo-hands-on-experiences-to-book-2"
+    ],
+    [
+     "A rickshaw ride from Kaminarimon",
+     "https://japanbystation.com/go/klook/tokyo-hands-on-experiences-to-book-3"
+    ],
+    [
+     "A street go-kart from Akihabara (IDP needed)",
+     "https://japanbystation.com/go/klook/tokyo-hands-on-experiences-to-book-4"
+    ]
+   ]
+  },
+  "region": "tokyo"
+ },
  "TOKYO": {
   "url": "https://japanbystation.com/tokyo-where-to-stay-first-trip",
   "title": "First Trip to Tokyo: Which Area Should You Stay In?",
