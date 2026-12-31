@@ -1,0 +1,298 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "last-day-of-a-trip-make-the-airport-the-plan",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "FLYHOME",
+ "series": "Hokkaido this winter",
+ "angle": "HU6",
+ "source": "Ling 31 Dec 08:56 topic HU6 ('The last day of a trip is always a mess' -> FLYHOME). Script written this run in the approved 'human' model; facts only from the live guide new-chitose-airport-before-your-flight-home (international ~4 h before = our suggestion; chocolate factory free, 3F between terminals; ramen street 3F domestic; sweets 2F before security; flights before ~9:00: the night before, shops open 8:00; Dec-Feb leave 2-3 h of slack, Jan 2026 storm stopped trains).",
+ "dm_reason": "someone flying home from Sapporo gets the last day planned: when to leave Sapporo for their flight time, what to do at New Chitose in what order (factory hours, ramen, sweets, the hot spring for early flights) and the snow-day slack",
+ "emph": [
+  "the plan",
+  "nothing to rush"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Sapporo",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Why is the last day",
+   "of every trip a mess?"
+  ],
+  "short": "The last day|is always a mess"
+ },
+ "cover": {
+  "title": "The last day of a trip|[is always a mess]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "h6_11309945.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:11309945 Mt Fuji seen from a plane window (moving, bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "h6_11309945.mp4",
+     0.0
+    ],
+    [
+     "h6_34467289.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why is the last day of every trip such a mess?",
+     "Why is the last day of every trip such a mess?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "h6_7423657.mp4",
+     0.0
+    ],
+    [
+     "h6_8044819.mp4",
+     0.0
+    ],
+    [
+     "h6_31150437.mp4",
+     0.0
+    ],
+    [
+     "h6_41092399.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "It's rarely the flight.",
+     "It's rarely the flight."
+    ],
+    [
+     "It's that nobody planned the day.",
+     "It's that nobody planned the day."
+    ],
+    [
+     "You check out at eleven, the flight is at six, and the whole day turns into waiting.",
+     "You check out at 11, the flight is at 6, and the whole day turns into waiting."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "h6_37564964.mp4",
+     0.0
+    ],
+    [
+     "h6_31150440.mp4",
+     0.0
+    ],
+    [
+     "h6_41553917.mp4",
+     0.0
+    ],
+    [
+     "t4_35119650.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "So people do one of two things.",
+     "So people do one of two things."
+    ],
+    [
+     "They squeeze in one more sight, and race the train to the airport.",
+     "They squeeze in one more sight, and race the train to the airport."
+    ],
+    [
+     "Or they sit in the hotel lobby and watch the clock.",
+     "Or they sit in the hotel lobby and watch the clock."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "h6_37938554.mp4",
+     0.0
+    ],
+    [
+     "h6_4458588.mp4",
+     0.0
+    ],
+    [
+     "h6_31387250.mp4",
+     0.0
+    ],
+    [
+     "h6_34183483.mp4",
+     0.0
+    ],
+    [
+     "h6_35872521.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "In Hokkaido, there's a third way. Make the airport the plan.",
+     "In Hokkaido, there's a third way. Make the airport the plan."
+    ],
+    [
+     "New Chitose is one of the few airports worth getting to early.",
+     "New Chitose is one of the few airports worth getting to early."
+    ],
+    [
+     "Before security, you can watch chocolate being made for free, eat ramen from all over Hokkaido, and buy the sweets everyone takes home.",
+     "Before security, you can watch chocolate being made for free, eat ramen from all over Hokkaido, and buy the sweets everyone takes home."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "h6_35865686.mp4",
+     0.0
+    ],
+    [
+     "h6_30815066.mp4",
+     0.0
+    ],
+    [
+     "h6_32513683.mp4",
+     0.0
+    ],
+    [
+     "h6_41738124.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, it doesn't suit every flight.",
+     "To be fair, it doesn't suit every flight."
+    ],
+    [
+     "If you fly before nine, the shops only open at eight, so do it the night before.",
+     "If you fly before 9, the shops only open at 8, so do it the night before."
+    ],
+    [
+     "And in winter, leave two or three hours of slack. Snow can stop the trains.",
+     "And in winter, leave 2 or 3 hours of slack. Snow can stop the trains."
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "h6_13879888.mp4",
+     0.0
+    ],
+    [
+     "h6_31150391.mp4",
+     0.0
+    ],
+    [
+     "h6_18934526.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "A good last day isn't a full one.",
+     "A good last day isn't a full one."
+    ],
+    [
+     "It's one with nothing to rush.",
+     "It's one with nothing to rush."
+    ],
+    [
+     "What do you always end up doing on the last day?",
+     "What do you always end up doing on the last day?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "h6_37565025.mp4",
+     0.0
+    ],
+    [
+     "h6_31150436.mp4",
+     0.0
+    ],
+    [
+     "h6_36017470.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M, and we'll send our New Chitose guide for the flight home: what to do, in what order, and when to leave Sapporo.",
+     "Comment DM, and we'll send our New Chitose guide for the flight home: what to do, in what order, and when to leave Sapporo."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU6). Facts from new-chitose-airport-before-your-flight-home: worth arriving early (international ~4 h, domestic 2½-3 h, our suggestion); Royce' Chocolate World free factory 3F connecting building 8:30-17:30; ramen street 3F domestic; sweets row 2F domestic before security, most open 8:00; flights before ~9:00 -> the night before; Dec-Feb 2-3 h slack (Jan 2026 storm stopped trains). Guide adds: the timing table, shop-by-shop sweets list with prices and how long cold ones keep, the hot spring (¥2,600, open all night), the order that works, liquids rule.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b/Q24 skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip OFF (alternation: T4 ON). Footage: Fuji from a plane window (Japan, not labelled), luggage/corridor and Sapporo snowy streets, JR Hokkaido train in snow, Japanese sweets maker, chocolate pouring (not labelled as Royce'), ramen bowl, souvenir shopfront and pastries (not labelled as the airport), snowy tracks, JAL jet taxiing, clouds, Otaru canal under the DM line. No airport is labelled.",
+ "caption": "Why is the last day of every trip such a mess?\n\nIt's rarely the flight. It's that nobody planned the day. You check out at 11, the flight is at 6, and the whole day turns into waiting: either you squeeze in one more sight and race the train, or you sit in the lobby watching the clock. In Hokkaido there's a third way: make the airport the plan. New Chitose is one of the few airports worth getting to early. Before security you can watch chocolate being made for free, eat ramen from all over Hokkaido and buy the sweets everyone takes home. If you fly before 9, do it the night before, and in winter leave 2 or 3 hours of slack, because snow can stop the trains.\n\nWhat do you always end up doing on the last day?\n\n💬 Comment DM, and we'll send our New Chitose guide for the flight home: what to do, in what order, and when to leave Sapporo.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #newchitose #hokkaidotravel #traveltips",
+ "clip_sources": {
+  "h6_11309945": "pexels 11309945",
+  "h6_7423657": "pexels 7423657",
+  "h6_8044819": "pexels 8044819",
+  "h6_31150437": "pexels 31150437",
+  "h6_37564964": "pexels 37564964",
+  "h6_31150440": "pexels 31150440",
+  "h6_41553917": "pexels 41553917",
+  "h6_37938554": "pexels 37938554",
+  "h6_4458588": "pexels 4458588",
+  "h6_31387250": "pexels 31387250",
+  "h6_34183483": "pexels 34183483",
+  "h6_35872521": "pexels 35872521",
+  "h6_35865686": "pexels 35865686",
+  "h6_30815066": "pexels 30815066",
+  "h6_32513683": "pexels 32513683",
+  "h6_34467289": "pexels 34467289",
+  "h6_31150391": "pexels 31150391",
+  "h6_37565025": "pexels 37565025",
+  "h6_13879888": "pexels 13879888",
+  "h6_41092399": "pexels 41092399",
+  "h6_41738124": "pexels 41738124",
+  "h6_18934526": "pexels 18934526",
+  "h6_31150436": "pexels 31150436",
+  "h6_36017470": "pexels 36017470",
+  "t4_35119650": "pexels 35119650 (brightened)"
+ }
+}

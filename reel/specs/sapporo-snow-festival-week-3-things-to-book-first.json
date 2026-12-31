@@ -1,0 +1,268 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "slug": "sapporo-snow-festival-week-3-things-to-book-first",
+ "format": "list",
+ "test": "kbyg-orig",
+ "keyword": "SNOWFESTIVAL",
+ "guide": "sapporo-snow-festival-2027",
+ "series": "Hokkaido this winter",
+ "angle": "snowfest-book-first",
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · rooms night by night",
+ "dm_reason": "someone planning Sapporo for Snow Festival week gets our night-by-night room count and floor prices, the 3 bases with hotel links, which subway exit for which block, and the day-tour options for a day off",
+ "source": "MOST COMMON FIRST #13 'Sapporo Snow Festival week: what to book first'; facts only from the live guide sapporo-snow-festival-2027 (room search 30 Dec 2026, official 2027 outline read 30 Dec).",
+ "emph": [
+  "free",
+  "seventy-six percent",
+  "Namboku"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Susukino",
+  "Odori",
+  "Namboku",
+  "Tsudome",
+  "Otaru",
+  "Jozankei",
+  "Asahiyama"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo Snow Festival week?",
+   "3 things to book first"
+  ],
+  "short": "Snow Festival week|book these first"
+ },
+ "cover": {
+  "title": "Sapporo Snow Festival week?|[3 things to book first]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sf_31150441b.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:31150441 snowy Sapporo street at night, lit trees, traffic moving in falling snow",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sf_31150441b.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo's Snow Festival is free. The rooms aren't.",
+     "Sapporo's Snow Festival is free. The rooms aren't."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sf_36400127.mp4",
+     0.0
+    ],
+    [
+     "sf_31150442.mp4",
+     0.0
+    ],
+    [
+     "sf_10805786.mp4",
+     0.0
+    ],
+    [
+     "h6_8044819.mp4",
+     0.0
+    ],
+    [
+     "sf_36392830.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "The room: skip Saturday 6 Feb",
+    "small": "76% of stays already gone"
+   },
+   "clauses": [
+    [
+     "First, book the room before anything else.",
+     "First, book the room before anything else."
+    ],
+    [
+     "The festival runs from the fourth to the eleventh of February.",
+     "The festival runs from 4 to 11 February."
+    ],
+    [
+     "When we searched on December thirtieth, seventy-six percent of stays were gone for Saturday the sixth.",
+     "When we searched on 30 December, 76% of stays were gone for Saturday the 6th."
+    ],
+    [
+     "Tuesday the ninth or Wednesday the tenth: same sculptures, about twice the rooms, lower prices.",
+     "Tuesday the 9th or Wednesday the 10th: same sculptures, about twice the rooms, lower prices."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "h6_31150437.mp4",
+     0.0
+    ],
+    [
+     "sf_36326784.mp4",
+     0.0
+    ],
+    [
+     "h6_31150440.mp4",
+     0.0
+    ],
+    [
+     "sf_31150385.mp4",
+     0.0
+    ],
+    [
+     "h6_7423657.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Stay on the Namboku Line",
+    "small": "Odori, Susukino or Sapporo Station"
+   },
+   "clauses": [
+    [
+     "Second, pick one of three bases, one stop apart on the Namboku Line.",
+     "Second, pick one of three bases, one stop apart on the Namboku Line."
+    ],
+    [
+     "A walkway under the street joins them, so you never walk far in the snow.",
+     "A walkway under the street joins them, so you never walk far in the snow."
+    ],
+    [
+     "Odori puts the snow sculptures outside your door, and Susukino's ice stays lit until eleven at night.",
+     "Odori puts the snow sculptures outside your door, and Susukino's ice stays lit until 11 at night."
+    ],
+    [
+     "Sapporo Station is best for a late landing or an early flight.",
+     "Sapporo Station is best for a late landing or an early flight."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "h6_31150391.mp4",
+     0.0
+    ],
+    [
+     "sf_31150390.mp4",
+     0.0
+    ],
+    [
+     "h6_37564964.mp4",
+     0.0
+    ],
+    [
+     "h6_37565025.mp4",
+     0.0
+    ],
+    [
+     "sf_36017466.mp4",
+     0.0
+    ],
+    [
+     "h6_41738124.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "No festival ticket needed",
+    "small": "So book a day out instead"
+   },
+   "clauses": [
+    [
+     "Third, the festival itself needs no ticket.",
+     "Third, the festival itself needs no ticket."
+    ],
+    [
+     "Odori and Susukino are free and always open.",
+     "Odori and Susukino are free and always open."
+    ],
+    [
+     "Tsudome, the snow-slide site for kids, runs from ten to four.",
+     "Tsudome, the snow-slide site for kids, runs from 10 to 4."
+    ],
+    [
+     "So the only other thing to book is a day out: Otaru, Jozankei or the Asahiyama Zoo.",
+     "So the only other thing to book is a day out: Otaru, Jozankei or the Asahiyama Zoo."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sf_35865686.mp4",
+     0.0
+    ],
+    [
+     "h6_31150436.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Snow Festival guide: every night's rooms, and where to stay.",
+     "Comment DM for our Snow Festival guide: every night's rooms, and where to stay."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from sapporo-snow-festival-2027: 4-11 Feb 2027, free; Booking.com search 30 Dec 2026: Sat 6 Feb 76% unavailable (412 stays), Tue 9-Wed 10 Feb 795-812 stays (~2x) and lower floor price (~¥17,800 vs ~¥22,800); three bases Odori / Susukino / Sapporo Station on the Namboku Line one stop apart, joined by Chi-Ka-Ho underground; Susukino lit to 23:00; Station for late arrivals/early flights; Odori + Susukino free, always open; Tsudome 10:00-16:00 (kids' slides); day tours Otaru, Jozankei, Asahiyama on a day off. Guide adds: the full night table with floor prices, hotel tax, 2027 sculptures block by block, exits per block, Tsudome access, eight places around the sites, booking links.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). dm_strip ON (alternation: T4 ON, HU6 OFF). Footage: real Sapporo (TV Tower at night, snowy streets, lit trees), JR Hokkaido train in snow, Otaru canal, Furano building; no festival footage exists on Pexels, so nothing is labelled as the festival sites.",
+ "clip_sources": {
+  "sf_36392830": "pexels 36392830",
+  "sf_31150441": "pexels 31150441",
+  "sf_36400127": "pexels 36400127",
+  "sf_31150442": "pexels 31150442",
+  "sf_10805786": "pexels 10805786",
+  "h6_31150437": "pexels 31150437",
+  "sf_36326784": "pexels 36326784",
+  "h6_31150440": "pexels 31150440",
+  "sf_31150385": "pexels 31150385",
+  "h6_31150391": "pexels 31150391",
+  "sf_31150390": "pexels 31150390",
+  "h6_37564964": "pexels 37564964",
+  "h6_37565025": "pexels 37565025",
+  "sf_36017466": "pexels 36017466",
+  "sf_35865686": "pexels 35865686",
+  "h6_31150436": "pexels 31150436",
+  "h6_8044819": "pexels 8044819",
+  "h6_7423657": "pexels 7423657",
+  "h6_41738124": "pexels 41738124",
+  "sf_31150441b": "pexels 31150441 (brightened, eq 0.07 / gamma 1.15)"
+ },
+ "caption": "Sapporo Snow Festival week? 3 things to book first ❄️🏨\nHokkaido this winter\n\n1️⃣ The room, before anything else\nThe festival runs 4–11 February 2027. When we searched on 30 December, 76% of stays were already gone for Saturday 6 February. Tuesday 9 or Wednesday 10 February has the same sculptures, about twice as many rooms and lower prices.\n\n2️⃣ Stay on the Namboku Line\nOdori, Susukino and Sapporo Station are one stop apart and joined underground, so you never walk far in the snow. Odori puts the sculptures outside your door, Susukino's ice is lit until 23:00, and Sapporo Station suits a late landing or an early flight.\n\n3️⃣ No festival ticket needed\nOdori and Susukino are free and always open; Tsudome, the snow-slide site for kids, runs 10:00–16:00. So the only other thing to book is a day out: Otaru, Jozankei or the Asahiyama Zoo.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Snow Festival guide: every night's rooms, where to stay and which exit for which sculpture.\n\n🎥 Video clips: Pexels.\n\n#sapporosnowfestival #sapporo #hokkaido #japanwinter #hokkaidotravel"
+}

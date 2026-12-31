@@ -1,0 +1,261 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "slug": "tokyo-snow-day-for-kids-3-places-no-skiing",
+ "format": "list",
+ "test": "kbyg-orig",
+ "keyword": "TOKYOSKI",
+ "guide": "discover/tokyo/ski",
+ "series": "Tokyo this winter",
+ "angle": "T4",
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · all 5 places",
+ "dm_reason": "a family in Tokyo with small kids picking one snow day gets all 5 snow places near Tokyo with travel times, what non-skiers can do at each, prices and where to book",
+ "emph": [
+  "sled",
+  "free",
+  "Mount Fuji"
+ ],
+ "pronounce": [
+  "Karuizawa",
+  "Yuzawa",
+  "GALA"
+ ],
+ "hook": {
+  "tag": "TOKYO THIS WINTER",
+  "lines": [
+   "Not skiing?",
+   "3 snow days from Tokyo for kids"
+  ],
+  "short": "Not skiing?|Snow days for kids"
+ },
+ "cover": {
+  "title": "Not skiing?|[3 snow days from Tokyo for kids]",
+  "category": "TOKYO THIS WINTER",
+  "color": "sky",
+  "clip": "t4_35803570.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:35803570 bright busy snow area at a Japanese ski resort (moving)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "t4_35803570.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kids can sled in real snow near Tokyo.",
+     "Kids can sled in real snow near Tokyo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "t4_35204080.mp4",
+     0.0
+    ],
+    [
+     "t4_20179800.mp4",
+     0.0
+    ],
+    [
+     "t4_35119650.mp4",
+     0.0
+    ],
+    [
+     "t4_36019048.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Karuizawa: sleds and a snow escalator",
+    "small": "About an hour from Tokyo"
+   },
+   "clauses": [
+    [
+     "First, Karuizawa, about an hour from Tokyo.",
+     "First, Karuizawa, about an hour from Tokyo."
+    ],
+    [
+     "The slopes are about ten minutes on foot from the bullet train.",
+     "The slopes are about 10 minutes on foot from the bullet train."
+    ],
+    [
+     "Small children get the Snowman Park, with sleds, tubing and a snow escalator.",
+     "Small children get the Snowman Park, with sleds, tubing and a snow escalator."
+    ],
+    [
+     "Kids up to primary-school age ride the lifts free, so anyone who wants to ski can.",
+     "Kids up to primary-school age ride the lifts free, so anyone who wants to ski can."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "t4_36213675.mp4",
+     0.0
+    ],
+    [
+     "t4_15985937.mp4",
+     0.0
+    ],
+    [
+     "t4_35803561.mp4",
+     0.0
+    ],
+    [
+     "t4_11714622.mp4",
+     0.0
+    ],
+    [
+     "t4_20179798.mp4",
+     0.0
+    ],
+    [
+     "t4_15985936.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "GALA: the gondola up to the snow",
+    "small": "About 75 minutes from Tokyo"
+   },
+   "clauses": [
+    [
+     "Second, GALA Yuzawa, about seventy-five minutes from Tokyo.",
+     "Second, GALA Yuzawa, about 75 minutes from Tokyo."
+    ],
+    [
+     "The bullet train stops inside the ski centre, and the gondola leaves from the same floor.",
+     "The bullet train stops inside the ski centre, and the gondola leaves from the same floor."
+    ],
+    [
+     "A gondola ticket for non-skiers is five thousand five hundred yen online.",
+     "A gondola ticket for non-skiers is ¥5,500 online."
+    ],
+    [
+     "Up top, you rent sleds, and two preschoolers per adult ride free.",
+     "Up top, you rent sleds, and two preschoolers per adult ride free."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "t4_35468483.mp4",
+     0.0
+    ],
+    [
+     "t4_30754957.mp4",
+     0.0
+    ],
+    [
+     "t4_38772219.mp4",
+     0.0
+    ],
+    [
+     "t4_35468486.mp4",
+     0.0
+    ],
+    [
+     "t4_20179802.mp4",
+     0.0
+    ],
+    [
+     "t4_32080785.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Yeti: sled below Mt Fuji",
+    "small": "About 2½ hours by bus"
+   },
+   "clauses": [
+    [
+     "Third, Yeti, on the south side of Mount Fuji.",
+     "Third, Yeti, on the south side of Mount Fuji."
+    ],
+    [
+     "It's about two and a half hours from Tokyo by bus, and the day tours include the ride.",
+     "It's about 2½ hours from Tokyo by bus, and the day tours include the ride."
+    ],
+    [
+     "The sled slope is made for small children and runs from nine to five.",
+     "The sled slope is made for small children and runs from 9 to 5."
+    ],
+    [
+     "Only plain plastic sleds are allowed, and Fuji fills half the sky behind you.",
+     "Only plain plastic sleds are allowed, and Fuji fills half the sky behind you."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "t4_29715106.mp4",
+     0.0
+    ],
+    [
+     "t4_35803567.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Tokyo ski guide: five places and where to book.",
+     "Comment DM for our Tokyo ski guide: 5 places and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts only from /discover/tokyo/ski/ (main chat read the resorts' sites 30 Dec): Karuizawa ~1 h from Tokyo, slopes ~10 min on foot from the station, Snowman Park sleds/tubing/snow escalator, kids up to primary-school age ride lifts free; GALA ~75 min, train stops inside the ski centre, gondola on the same floor, non-skier gondola & Barouche ¥5,500 online, sleds rented at the summit house, two preschoolers per adult free; Yeti south side of Fuji, ~2½ h by bus, tours include the bus, sled slope 9:00-17:00 for small children, only ordinary plastic sleds. Guide adds Fujiten kids' area + Lake Kawaguchi, Iwappara 634 m Sled Land, train times, prices, booking boxes.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Ling's T4 brief (30 Dec 19:47 rotation, 2 Jan). dm_strip ON (alternation after HU5/shopping OFF, H3 ON). No photos (the Commons Karuizawa photo was only 1280 px, Q3). Snow clips are Japan ski areas but no place is labelled on screen beyond the point cards; no children up close.",
+ "clip_sources": {
+  "t4_35803570": "pexels 35803570",
+  "t4_35204080": "pexels 35204080",
+  "t4_20179800": "pexels 20179800",
+  "t4_35119650": "pexels 35119650 (brightened)",
+  "t4_36213675": "pexels 36213675",
+  "t4_15985937": "pexels 15985937",
+  "t4_35803561": "pexels 35803561",
+  "t4_11714622": "pexels 11714622",
+  "t4_35468483": "pexels 35468483",
+  "t4_30754957": "pexels 30754957",
+  "t4_38772219": "pexels 38772219",
+  "t4_29715106": "pexels 29715106",
+  "t4_36019048": "pexels 36019048",
+  "t4_20179798": "pexels 20179798",
+  "t4_15985936": "pexels 15985936",
+  "t4_35468486": "pexels 35468486",
+  "t4_20179802": "pexels 20179802",
+  "t4_32080785": "pexels 32080785",
+  "t4_35803567": "pexels 35803567"
+ },
+ "caption": "Not skiing? 3 snow days from Tokyo for kids ⛄🛷\nTokyo this winter\n\n1️⃣ Karuizawa: sleds and a snow escalator\nAbout an hour from Tokyo by bullet train, and the slopes are about 10 minutes on foot from the station. Small children get the Snowman Park, with sleds, tubing and a snow escalator, and kids up to primary-school age ride the lifts free.\n\n2️⃣ GALA Yuzawa: the gondola up to the snow\nAbout 75 minutes from Tokyo. The bullet train stops inside the ski centre and the gondola leaves from the same floor. A gondola ticket for non-skiers is ¥5,500 online; sleds are rented up top, and two preschoolers per adult ride free.\n\n3️⃣ Yeti: sled below Mt Fuji\nOn the south side of Mt Fuji, about 2½ hours from Tokyo by bus (the day tours include the ride). The sled slope is made for small children and runs 9:00–17:00; only plain plastic sleds are allowed.\n\nSnow came late this winter, so check each place's snow report before you go.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Tokyo ski guide: 5 places, how long each takes and where to book.\n\n🎥 Video clips: Pexels.\n\n#tokyowithkids #snowtokyo #japanwithkids #tokyowinter #snowday"
+}
