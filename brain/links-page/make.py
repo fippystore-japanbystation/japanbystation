@@ -4,7 +4,7 @@ P='brain/links-page/links.html';S='brain/links-page/scene.svg'
 scene=open(S).read();ns={};exec(re.search(r'^_MB=\[.*$',open('build.py').read(),re.M)[0],ns)
 SP=' target="_blank" rel="sponsored noopener"'
 # texts (first = main, only Discover flips on to other texts: every other name must always be readable), what it is, link, sponsored, platform colour, key. Max 14 letters.
-ROWS=[(['SKI DAY TRIP'],'From Sapporo, transfer and ski gear included','/go/klook/kokusai-ski-day',1,'#ff8f8f','ski'),   # Ling 31 Dec 22:07: one booking row at the top (14-day data: /links converts best per view)
+ROWS=[(['SKI DAY TRIP'],'From Sapporo: transfer and gear included','/go/klook/kokusai-ski-day',1,'#ff8f8f','ski'),   # Ling 31 Dec 22:07: one booking row at the top (14-day data: /links converts best per view)
 (['DISCOVER JAPAN','DISCOVER OSAKA','DISCOVER KYOTO','DISCOVER TOKYO'],'Walk through six cities, plan your day','/discover/',0,'#ffcf3f','discover'),
 (['SHOPPING GUIDE'],"What's really worth buying in Japan",'/shopping-guide/',0,'#ff6fae','shopping'),
 (['SAPPORO TRIPS'],'Three winter day trips, compared','/sapporo-winter-day-trips-to-book',0,'#8fe0f5','sapporo'),
