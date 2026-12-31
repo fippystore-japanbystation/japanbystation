@@ -118,3 +118,7 @@ VERIFY: line 06 second half (time-use survey) or soften to 「很多家庭是這
 # Script 1 v3 opening changed (31 Dec 21:35, Ling: "opening 不需要问那个最大差别是什么，我们直接开始进重点"): lines 01 + 02 become ONE statement, no question:
 01 我覺得，我們父母那一代和我們這一代的女人，最大的差別是：現在的女人，自己會賺錢。
 (old 02 removed; the rest of v3 unchanged.) General note: openings state the point at once, no question-then-answer.
+
+# Openings of scripts 2 and 3 changed to direct statements (31 Dec 21:40, Ling 21:33: "对的是这类型的。同样其他的尽快进入重点…这是一个概念，你可以参考一下，做一个比较")
+Script 2 lines 01-02 become: 01 五十幾歲、六十歲還在上班的女人，越來越多。很多人以為是缺錢，這只對了一半。
+Script 3 lines 01-02 become: 01 我覺得，現在的夫妻見面越多，爭執越多。  Lines 09-10 become: 所以我的看法還是那一句：見面多，爭執就多，慢慢就傷到感情。
