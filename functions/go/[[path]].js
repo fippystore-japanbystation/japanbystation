@@ -437,7 +437,10 @@ const MAP = {
 "klook/tokyo-hands-on-experiences-to-book": "https://klook.tpx.lu/81jxyIA7",
 "klook/tokyo-hands-on-experiences-to-book-2": "https://klook.tpx.lu/X9MYGfQH",
 "klook/tokyo-hands-on-experiences-to-book-3": "https://klook.tpx.lu/5Ijr99qV",
-"klook/tokyo-hands-on-experiences-to-book-4": "https://klook.tpx.lu/aV2FYNYr"
+"klook/tokyo-hands-on-experiences-to-book-4": "https://klook.tpx.lu/aV2FYNYr",
+"expedia/kadensho-arashiyama": "https://expedia.com/affiliate/7x1ExYm",
+"expedia/suiran-kyoto": "https://expedia.com/affiliate/fiWfnxU",
+"expedia/fufu-kyoto": "https://expedia.com/affiliate/Pl87QMp"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
