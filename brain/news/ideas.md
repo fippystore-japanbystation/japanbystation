@@ -116,6 +116,16 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## 2 JAN PRODUCTION STATE (31 Dec 13:57; newest, read first)
+Six Reels for 2 Jan: ALL have script (scripts.py) + scenes (web/s_<letter>.js, shared helpers web/_helpers*.js) + caption (cap/<letter>.txt), stills checked with fake timings. Voice runs in R order y, z, e, l, o, x. For each: align, audio, film, self review (log), fin with DATE 2027-01-02 (copy /tmp/fin0101.sh -> /tmp/fin0102.sh, /tmp/cq0101.sh -> /tmp/cq0102.sh, sed the date), cover (cover2.mjs "li":1,"z":1.0), cq, confirm "scheduled" + "cover set".
+- 10:00 y CEASEFIRE (name ceasefire-48h): Russia-Ukraine 48-hour New Year truce, 3,404 prisoners, what it means for wheat/oil. Sources: Axios/ABC/Fox 29-30 Dec.
+- 12:30 z LIVING ALONE (name living-alone): Taiwan 745,000 elders alone vs about 55,000 on the list; Tokyo 5,302; 13.7 %. Sources: MOHW/MOI via Storm, UDN, TVBS, World Journal.
+- 15:00 e TRADE TRUCE (name trade-truce-chips): US-China truce to 10 Jul 2027 + chip export bill 331-0. Sources: CNBC, AP, Reuters 23-24 Dec.
+- 18:00 l WATER ORIGIN (name earth-water): Apollo soil says meteorites brought little water. Source: PNAS via ScienceDaily 29 Dec.
+- 20:30 o AI WEDDING (name ai-wedding): OpenAI halted an internal experiment (12e ok: something happened). Sources: Reuters/Bloomberg 20-21 Dec.
+- 22:30 x PAYSLIP (name january-payslip): Taiwan minimum wage 30,900 + labour insurance 12.5 -> 13 %, who gets less; Malaysia EPF 2027 rules. Sources: MOL via TNL, Yahoo, 4gTV; says.com.
+Old 1 Jan files of these letters: bak_0101/ and the repo copies.
+
 ## STATE 31 Dec 13:31
 - 31 Dec six + 1 Jan six: ALL queued (see log.md 13:30). Voice queue is EMPTY: next work = the 2 Jan six (plan below).
 - Reminders: 13:42 today (old prompt says "make 1 Jan Reels": treat it as MAKE THE 2 JAN SIX), 18:37 style comparison, 20:15 evening survey, 1 Jan 09:15 daily report trig_012gpwwod3e56WJtTknkN1et, 14 Jan texts question.
