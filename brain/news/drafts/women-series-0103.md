@@ -125,3 +125,5 @@ Script 3 lines 01-02 become: 01 我覺得，現在的夫妻見面越多，爭執
 
 # 31 Dec 21:50 (Ling 21:43): script 3 opening WITHOUT 「我覺得」: 01 現在的夫妻，見面越多，爭執越多。  ONE series Reel a day (3 Jan = script 1, 4 Jan = script 2, 5 Jan = script 3, 6 Jan = first MEN's angle).
 Men's angle candidates (data still to find): (a) 男人從小只被教一件事：把錢賺回來 (b) 太太賺得比較多，先生心裡怎麼想 (c) 男人退休以後，為什麼常常不知道要做什麼.
+
+# Script 1 FINAL as voiced 31 Dec 23:05-23:30: scripts.py X_ (13 segments, 76.4 s). VERIFIED: 多半還是她 = Taiwan MOHW survey 2024 (published Aug 2025): married / cohabiting women's unpaid care time 4.41 h a day, 2.6 times their partner's.
