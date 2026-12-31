@@ -1,0 +1,347 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "couples-argue-on-holiday-3-things-before-japan",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "STAY",
+ "series": "Planning Japan",
+ "angle": "HU2",
+ "source": "Ling 30 Dec 23:33 approved script H2, word for word",
+ "dm_reason": "a couple planning a first Tokyo trip gets which area to stay in (Shinjuku, Tokyo Station or Asakusa/Ueno) with same-night prices for two, so the hotel walk never starts the fight",
+ "emph": [
+  "where to eat",
+  "how far the hotel is",
+  "who decides the day"
+ ],
+ "pronounce": [
+  "Shinjuku"
+ ],
+ "hook": {
+  "tag": "PLANNING JAPAN",
+  "lines": [
+   "Why do couples",
+   "argue on holiday?"
+  ],
+  "short": "Why do couples|argue on holiday?"
+ },
+ "cover": {
+  "title": "Why do couples|[argue on holiday?]",
+  "category": "PLANNING JAPAN",
+  "color": "coral",
+  "clip": "h2_4711774.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:4711774 bright Tokyo shopping street by day, people walking (mid-distance, from behind/side)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "h2_4711774.mp4",
+     0.0
+    ],
+    [
+     "px_37989405.mp4",
+     3.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why do couples argue on holiday?",
+     "Why do couples argue on holiday?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "h2_35894798.mp4",
+     0.0
+    ],
+    [
+     "h2_36549264.mp4",
+     0.0
+    ],
+    [
+     "h2_35803467.mp4",
+     0.0
+    ],
+    [
+     "px_32979957.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "It's rarely about each other.",
+     "It's rarely about each other."
+    ],
+    [
+     "It's a decision, made when you're both tired and hungry.",
+     "It's a decision, made when you're both tired and hungry."
+    ],
+    [
+     "In Japan, there are three of them.",
+     "In Japan, there are three of them."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "h2_18227866.mp4",
+     0.0
+    ],
+    [
+     "h2_30422969.mp4",
+     0.0
+    ],
+    [
+     "h2_34608546.mp4",
+     0.0
+    ],
+    [
+     "h2_31051227.mp4",
+     0.0
+    ],
+    [
+     "px_17422378.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Where to eat",
+    "small": ""
+   },
+   "clauses": [
+    [
+     "One: where to eat.",
+     "One: where to eat."
+    ],
+    [
+     "The popular places have queues, and by evening nobody wants to choose.",
+     "The popular places have queues, and by evening nobody wants to choose."
+    ],
+    [
+     "Pick the area for dinner before you fly, not the restaurant.",
+     "Pick the area for dinner before you fly, not the restaurant."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_38296540.mp4",
+     0.0
+    ],
+    [
+     "px_8044819.mp4",
+     0.0
+    ],
+    [
+     "px_7423657.mp4",
+     0.0
+    ],
+    [
+     "h2_39944117.mp4",
+     0.0
+    ],
+    [
+     "h2_18662635.mp4",
+     0.0
+    ],
+    [
+     "px_34883472.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "How far the hotel is",
+    "small": ""
+   },
+   "clauses": [
+    [
+     "Two: how far the hotel is.",
+     "Two: how far the hotel is."
+    ],
+    [
+     "A cheaper room far from the station looks fine on the map.",
+     "A cheaper room far from the station looks fine on the map."
+    ],
+    [
+     "After a full day on your feet, that walk is where it starts.",
+     "After a full day on your feet, that walk is where it starts."
+    ],
+    [
+     "In Tokyo, stay next to a big station like Shinjuku.",
+     "In Tokyo, stay next to a big station like Shinjuku."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "px_29018620.mp4",
+     0.0
+    ],
+    [
+     "px_17431597.mp4",
+     0.0
+    ],
+    [
+     "px_17433360.mp4",
+     0.0
+    ],
+    [
+     "px_31276198.mp4",
+     0.0
+    ],
+    [
+     "px_41365546.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Who decides the day",
+    "small": ""
+   },
+   "clauses": [
+    [
+     "Three: who decides the day.",
+     "Three: who decides the day."
+    ],
+    [
+     "One person plans everything, the other follows, and by day three both are annoyed.",
+     "One person plans everything, the other follows, and by day three both are annoyed."
+    ],
+    [
+     "Each of you picks one thing a day.",
+     "Each of you picks one thing a day."
+    ],
+    [
+     "The rest stays open.",
+     "The rest stays open."
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "px_41092399.mp4",
+     0.0
+    ],
+    [
+     "px_37738769.mp4",
+     0.0
+    ],
+    [
+     "px_31386427.mp4",
+     0.0
+    ],
+    [
+     "px_34978141.mp4",
+     0.0
+    ],
+    [
+     "px_27977162.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, Japan makes this easier than most places.",
+     "To be fair, Japan makes this easier than most places."
+    ],
+    [
+     "The trains are easy to trust, and it's hard to eat badly.",
+     "The trains are easy to trust, and it's hard to eat badly."
+    ],
+    [
+     "Most fights on a trip are just two tired people.",
+     "Most fights on a trip are just two tired people."
+    ],
+    [
+     "What do you two always argue about on holiday?",
+     "What do you two always argue about on holiday?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "h2_39944114.mp4",
+     0.0
+    ],
+    [
+     "px_4546853.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our guide to where to stay in Tokyo on a first trip.",
+     "Comment DM for our guide to where to stay in Tokyo on a first trip."
+    ]
+   ]
+  }
+ ],
+ "promise": "Script approved word for word by Ling 30 Dec 23:33 (PLAYBOOK 'NEW FORMAT TEST human', H2). No added facts. Number cards only where the script says One / Two / Three.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). Footage: Pexels Tokyo/Japan streets, restaurants, stations and trains; strangers far, from behind or in motion; no one labelled. Shinjuku neon clips (Yodobashi, Kabukicho) shown under the Shinjuku line are real Shinjuku.",
+ "caption": "Why do couples argue on holiday?\n\nIt's rarely about each other. It's a decision made when you're both tired and hungry, and in Japan there are three of them: where to eat when every popular place has a queue, how far the hotel is from the station after a full day on your feet, and who decides the day. Pick the dinner area before you fly, stay next to a big station like Shinjuku, and let each of you choose one thing a day. To be fair, Japan makes this easier than most places: the trains are easy to trust, and it's hard to eat badly.\n\nWhat do you two always argue about on holiday?\n\n💬 Comment DM for our guide to where to stay in Tokyo on a first trip.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #couplestravel #tokyo #traveltips",
+ "clip_sources": {
+  "h2_4711774": "pexels 4711774",
+  "px_37989405": "pexels 37989405",
+  "h2_35894798": "pexels 35894798",
+  "h2_36549264": "pexels 36549264",
+  "h2_35803467": "pexels 35803467",
+  "px_32979957": "pexels 32979957",
+  "h2_18227866": "pexels 18227866",
+  "h2_30422969": "pexels 30422969",
+  "h2_34608546": "pexels 34608546",
+  "h2_31051227": "pexels 31051227",
+  "px_17422378": "pexels 17422378",
+  "px_38296540": "pexels 38296540",
+  "px_8044819": "pexels 8044819",
+  "px_7423657": "pexels 7423657",
+  "h2_39944117": "pexels 39944117",
+  "h2_18662635": "pexels 18662635",
+  "px_34883472": "pexels 34883472",
+  "px_29018620": "pexels 29018620",
+  "px_17431597": "pexels 17431597",
+  "px_17433360": "pexels 17433360",
+  "px_31276198": "pexels 31276198",
+  "px_41365546": "pexels 41365546",
+  "px_41092399": "pexels 41092399",
+  "px_37738769": "pexels 37738769",
+  "px_31386427": "pexels 31386427",
+  "px_34978141": "pexels 34978141",
+  "px_27977162": "pexels 27977162",
+  "h2_39944114": "pexels 39944114",
+  "px_4546853": "pexels 4546853"
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "sapporo-in-february-3-things-that-change",
+ "dm_early": false,
+ "dm_strip": true,
+ "keyword": "SAPPOROWINTERTIPS",
+ "guide": "sapporo-winter-things-i-wish-i-knew",
+ "series": "Hokkaido this winter",
+ "angle": "Sapporo in February (month edition, after January)",
+ "source": "MAIN CHAT 31 Dec 08:55 (review proposal 3). Facts: brain/facts.md lines 4, 5, 7, 8, 34, 105 and the guide sapporo-winter-things-i-wish-i-knew (February festivals + zoo late opening added 31 Dec this run).",
+ "dm_reason": "someone planning Sapporo in February gets the 7 things we wish we'd known before a first Sapporo winter (hidden ice, dark by 4 pm, the airport train, layers) with every February date in one place",
+ "emph": [
+  "4",
+  "11",
+  "6",
+  "13",
+  "30",
+  "23",
+  "5",
+  "7"
+ ],
+ "pronounce": [
+  "Sapporo",
+  "Susukino",
+  "Tsudome",
+  "Otaru",
+  "Shikotsu",
+  "Asahiyama",
+  "Odori"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Sapporo in February?",
+   "3 things that change"
+  ],
+  "short": "Sapporo in February|3 things change"
+ },
+ "cover": {
+  "title": "Sapporo in February?|[3 things that change]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "sf_odori07.jpg",
+  "t": 0
+ },
+ "opening_clip": "Wikimedia Commons: Odori Park during the Snow Festival from the TV Tower, bright daytime (Eckhard Pecher, CC BY 2.5)",
+ "promise": "Reel: Snow Festival 4-11 Feb (Odori, Susukino, Tsudome), Ekimae-dori lights to 11 Feb; Otaru Snow Light Path 6-13 Feb free, candles from 17:00; Lake Shikotsu Ice Festival 30 Jan-23 Feb, lit 16:30-20:00, ¥1,000 weekdays / ¥3,000 weekends; Asahiyama Zoo open to 20:30 on 5-7 Feb (normally 15:30), penguin walk 11:00 + 14:30. Guide adds: hidden ice + grips, dark by 4 pm, small restaurants outside the city, airport train, layers, kids. (Odori ~10 min underground and the Lilac + bus to the zoo are in the guide.)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sf_odori07.jpg",
+     0
+    ],
+    [
+     "px_31150441.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Sapporo's Snow Festival runs from 4 to 11 February.",
+     "Sapporo's Snow Festival runs from 4 to 11 February."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sf_31150442.mp4",
+     0.0
+    ],
+    [
+     "sf_31150436.mp4",
+     0.0
+    ],
+    [
+     "px_31386427.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Snow Festival week",
+    "small": "4 to 11 February"
+   },
+   "clauses": [
+    [
+     "First, plan your week around the festival.",
+     "First, plan your week around the festival."
+    ],
+    [
+     "It has three sites: Odori Park, Susukino and Tsudome.",
+     "It has three sites: Odori Park, Susukino and Tsudome."
+    ],
+    [
+     "The lit trees on the street from the station stay on until 11 February, the last day.",
+     "The lit trees on the street from the station stay on until 11 February, the last day."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sf_37565025.mp4",
+     0.0
+    ],
+    [
+     "sf_35769381.mp4",
+     0.0
+    ],
+    [
+     "sf_35119650.mp4",
+     0.0
+    ],
+    [
+     "sf_35769374.mp4",
+     0.0
+    ],
+    [
+     "sf_36017470.mp4",
+     0.0
+    ],
+    [
+     "sf_36213675.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Two evening festivals",
+    "small": "Otaru and Lake Shikotsu"
+   },
+   "clauses": [
+    [
+     "Second, two evening festivals are an easy trip from Sapporo.",
+     "Second, two evening festivals are an easy trip from Sapporo."
+    ],
+    [
+     "Otaru's Snow Light Path, 6 to 13 February, lines the canal with candles from five, for free.",
+     "Otaru's Snow Light Path, 6 to 13 February, lines the canal with candles from 17:00, for free."
+    ],
+    [
+     "Lake Shikotsu's Ice Festival runs from 30 January to 23 February.",
+     "Lake Shikotsu's Ice Festival runs from 30 January to 23 February."
+    ],
+    [
+     "It's lit from four thirty to eight, for one thousand yen on weekdays and three thousand at weekends.",
+     "It's lit from 16:30 to 20:00, for ¥1,000 on weekdays and ¥3,000 at weekends."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sf_pwalk.jpg",
+     0
+    ],
+    [
+     "sf_31150391.mp4",
+     0.0
+    ],
+    [
+     "sf_31150385.mp4",
+     0.0
+    ],
+    [
+     "sf_31150390.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Asahiyama Zoo opens late",
+    "small": "5 to 7 February"
+   },
+   "clauses": [
+    [
+     "Third, Asahiyama Zoo stays open late for three nights.",
+     "Third, Asahiyama Zoo stays open late for three nights."
+    ],
+    [
+     "From 5 to 7 February it's open until eight thirty, not the usual three thirty.",
+     "From 5 to 7 February it's open until 20:30, not the usual 15:30."
+    ],
+    [
+     "The king penguins still walk through the snow at eleven and at two thirty.",
+     "The king penguins still walk through the snow at 11:00 and at 14:30."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sf_31150440.mp4",
+     0.0
+    ],
+    [
+     "sf_31150437.mp4",
+     6.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Sapporo winter guide: seven things we wish we'd known.",
+     "Comment DM for our Sapporo winter guide: 7 things we wish we'd known."
+    ]
+   ]
+  }
+ ],
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). dm_strip test ON (Ling 31 Dec 08:56). 2 photos only (Commons: Snow Festival 2007 from the TV Tower, Asahiyama king penguins). Point 2 footage: Otaru canal with snow (Pexels 37565025, clearly Otaru canal) + two Pexels snowy lantern clips (place unknown, never labelled as Lake Shikotsu; screen shows only the spoken words). Sapporo clips 31150xxx are Sapporo. Pexels 36017470 is Ningle Terrace (Furano, Hokkaido), person seen from behind; shown under the Lake Shikotsu sentence as a Hokkaido winter evening, never labelled.",
+ "clip_sources": {
+  "sf_odori07": "Wikimedia Commons 'Odori Park Sapporo Snow Festival 2007.JPG', Eckhard Pecher, CC BY 2.5",
+  "sf_pwalk": "Wikimedia Commons 'Walking Ohsama-Penguin at Asahiyama Zoo.JPG', 青子守歌, CC BY-SA 3.0",
+  "sf_31150442": "pexels 31150442",
+  "sf_31150437": "pexels 31150437",
+  "sf_31150436": "pexels 31150436",
+  "sf_37565025": "pexels 37565025",
+  "sf_35769381": "pexels 35769381",
+  "sf_35769374": "pexels 35769374",
+  "sf_31150391": "pexels 31150391",
+  "sf_31150385": "pexels 31150385",
+  "sf_31150440": "pexels 31150440",
+  "px_31150441": "pexels 31150441",
+  "sf_31150390": "pexels 31150390",
+  "sf_35119650": "pexels 35119650",
+  "sf_36213675": "pexels 36213675",
+  "sf_36017470": "pexels 36017470"
+ },
+ "caption": "Sapporo in February? 3 things that change ❄️🏮\nHokkaido this winter\n\n1️⃣ Snow Festival week\nThe Sapporo Snow Festival runs 4–11 February 2027 at three sites: Odori Park, Susukino and Tsudome. The lit trees on the street from Sapporo Station to Odori stay on until 11 February.\n\n2️⃣ Two evening festivals\nOtaru's Snow Light Path runs 6–13 February, free, with candles along the canal from 17:00. The Lake Shikotsu Ice Festival runs 30 January–23 February, lit 16:30–20:00, ¥1,000 on weekdays and ¥3,000 at weekends.\n\n3️⃣ Asahiyama Zoo opens late\nOn 5–7 February the zoo stays open until 20:30 instead of 15:30. The king penguins walk through the snow at 11:00 and 14:30.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Sapporo winter guide: 7 things we wish we'd known.\n\n🎥📷 Video clips: Pexels. Photos via Wikimedia Commons: Eckhard Pecher (CC BY 2.5), 青子守歌 (CC BY-SA 3.0).\n\n#sapporo #sapporosnowfestival #hokkaidowinter #otaru #japantravel"
+}

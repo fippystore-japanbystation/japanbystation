@@ -1,0 +1,276 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "first-hour-after-you-land-new-chitose",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · train, bus or taxi",
+ "keyword": "CHITOSE",
+ "series": "Hokkaido this winter",
+ "angle": "HU4",
+ "source": "Ling 31 Dec 08:56 topic HU4 ('The first hour after you land decides your mood for the whole trip' -> New Chitose arrival guide). Script written this run in the approved 'human' model; facts only from the live guide new-chitose-airport-to-sapporo (train 33-43 min, under the Domestic Terminal, tap Suica; bus to Odori/Susukino hotels; 3rd-floor ramen counters).",
+ "dm_reason": "someone landing at New Chitose gets the train, bus or taxi decision made for them by where their hotel is (times, fares, luggage limits, the late-landing and snow-day plans)",
+ "emph": [
+  "thirty-three",
+  "not having to think"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Sapporo",
+  "Susukino",
+  "Odori",
+  "Suica",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Your first hour in Japan",
+   "decides the whole trip"
+  ],
+  "short": "Your first hour|decides the trip"
+ },
+ "cover": {
+  "title": "Your first hour in Japan|[decides the whole trip]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "h4_32604106.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:32604106 Japan Airlines jet rolling on a bright runway (moving, bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "h4_32604106.mp4",
+     0.0
+    ],
+    [
+     "px_7423657.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why does your first hour in Japan decide the whole trip?",
+     "Why does your first hour in Japan decide the whole trip?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_38296540.mp4",
+     0.0
+    ],
+    [
+     "px_8044819.mp4",
+     0.0
+    ],
+    [
+     "px_4546853.mp4",
+     0.0
+    ],
+    [
+     "px_41092399.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "You've been awake since the night before.",
+     "You've been awake since the night before."
+    ],
+    [
+     "You're carrying everything you packed for two weeks.",
+     "You're carrying everything you packed for two weeks."
+    ],
+    [
+     "And now you have to make your first decision in a new country.",
+     "And now you have to make your first decision in a new country."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "h4_29252508.mp4",
+     0.0
+    ],
+    [
+     "sf_36213675.mp4",
+     0.0
+    ],
+    [
+     "h4_35865686.mp4",
+     0.0
+    ],
+    [
+     "sf_35119650.mp4",
+     0.0
+    ],
+    [
+     "px_37738769.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "At New Chitose, that decision is how to get into Sapporo.",
+     "At New Chitose, that decision is how to get into Sapporo."
+    ],
+    [
+     "Most people stand in arrivals, looking at signs, comparing a train, a bus and a taxi.",
+     "Most people stand in arrivals, looking at signs, comparing a train, a bus and a taxi."
+    ],
+    [
+     "The train is right under the domestic terminal.",
+     "The train is right under the domestic terminal."
+    ],
+    [
+     "It's thirty-three to forty-three minutes to Sapporo Station, and you just tap your Suica at the gate.",
+     "It's 33 to 43 minutes to Sapporo Station, and you just tap your Suica at the gate."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sf_31150437.mp4",
+     0.0
+    ],
+    [
+     "px_31150441.mp4",
+     0.0
+    ],
+    [
+     "sf_31150442.mp4",
+     0.0
+    ],
+    [
+     "sf_31150436.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But the train isn't always the answer.",
+     "But the train isn't always the answer."
+    ],
+    [
+     "If your hotel is a stop on the airport bus in Odori or Susukino, the bus drops you outside.",
+     "If your hotel is a stop on the airport bus in Odori or Susukino, the bus drops you outside."
+    ],
+    [
+     "You never drag a suitcase through a station.",
+     "You never drag a suitcase through a station."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "h4_31387250.mp4",
+     0.0
+    ],
+    [
+     "h4_31387233.mp4",
+     4.0
+    ],
+    [
+     "sf_31150440.mp4",
+     0.0
+    ],
+    [
+     "sf_31150385.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "And if you land hungry, the third floor has ramen from all over Hokkaido.",
+     "And if you land hungry, the third floor has ramen from all over Hokkaido."
+    ],
+    [
+     "Eat first, then decide.",
+     "Eat first, then decide."
+    ],
+    [
+     "The first hour isn't about speed. It's about not having to think.",
+     "The first hour isn't about speed. It's about not having to think."
+    ],
+    [
+     "What was your worst first hour in a new country?",
+     "What was your worst first hour in a new country?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sf_37565025.mp4",
+     0.0
+    ],
+    [
+     "sf_31150391.mp4",
+     0.0
+    ],
+    [
+     "sf_31150390.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M, and we'll send our New Chitose arrival guide: train, bus or taxi, by where your hotel is.",
+     "Comment DM, and we'll send our New Chitose arrival guide: train, bus or taxi, by where your hotel is."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU4). Facts from new-chitose-airport-to-sapporo: JR Rapid Airport 33-43 min, station under the Domestic Terminal, tap an IC card; Hokuto Kotsu bus stops at Odori/Susukino hotels; 3F ramen counters. Guide adds: fares (¥1,230 / ¥1,500 / taxi ¥17,000+), reserved u-seat car, luggage limits, late landing, snow-day plan, group van.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip ON with ending-specific text. Footage: JAL jet (Pexels, airport not named), luggage/station clips (Pexels Japan), snowy platforms and train window (Japan), Sapporo street clips (real Sapporo), ramen bowl (Pexels, not labelled as the airport), Otaru canal at the end (Hokkaido, under the DM line). No airport is labelled.",
+ "caption": "Why does your first hour in Japan decide the whole trip?\n\nYou've been awake since the night before, you're carrying everything you packed, and now you have to make your first decision in a new country. At New Chitose that decision is how to get into Sapporo. The train is right under the domestic terminal, 33 to 43 minutes to Sapporo Station, and you just tap your Suica. But if your hotel is a stop on the airport bus in Odori or Susukino, the bus drops you outside. And if you land hungry, the third floor has ramen from all over Hokkaido. Eat first, then decide.\n\nWhat was your worst first hour in a new country?\n\n💬 Comment DM, and we'll send our New Chitose arrival guide: train, bus or taxi, by where your hotel is.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #newchitose #sapporo #hokkaidotravel",
+ "clip_sources": {
+  "h4_32604106": "pexels 32604106",
+  "px_7423657": "pexels 7423657",
+  "px_38296540": "pexels 38296540",
+  "px_8044819": "pexels 8044819",
+  "px_4546853": "pexels 4546853",
+  "px_41092399": "pexels 41092399",
+  "h4_29252508": "pexels 29252508",
+  "sf_36213675": "pexels 36213675",
+  "h4_35865686": "pexels 35865686",
+  "sf_35119650": "pexels 35119650",
+  "px_37738769": "pexels 37738769",
+  "sf_31150437": "pexels 31150437",
+  "px_31150441": "pexels 31150441",
+  "sf_31150442": "pexels 31150442",
+  "sf_31150436": "pexels 31150436",
+  "h4_31387250": "pexels 31387250",
+  "h4_31387233": "pexels 31387233",
+  "sf_31150440": "pexels 31150440",
+  "sf_31150385": "pexels 31150385",
+  "sf_37565025": "pexels 37565025",
+  "sf_31150391": "pexels 31150391",
+  "sf_31150390": "pexels 31150390"
+ }
+}
