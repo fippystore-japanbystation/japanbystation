@@ -114,3 +114,7 @@ VERIFY before voicing: line 10 second half needs a time-use survey (Taiwan 衛�
 11 最怕的是兩個人都很累，卻都覺得對方不懂。回到家先問一句「你今天累不累」，有時候比誰洗碗更重要。
 12 你呢？你有什麼看法？歡迎留言交流，也歡迎追蹤。
 VERIFY: line 06 second half (time-use survey) or soften to 「很多家庭是這樣」.
+
+# Script 1 v3 opening changed (31 Dec 21:35, Ling: "opening 不需要问那个最大差别是什么，我们直接开始进重点"): lines 01 + 02 become ONE statement, no question:
+01 我覺得，我們父母那一代和我們這一代的女人，最大的差別是：現在的女人，自己會賺錢。
+(old 02 removed; the rest of v3 unchanged.) General note: openings state the point at once, no question-then-answer.
