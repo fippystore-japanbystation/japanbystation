@@ -440,7 +440,10 @@ const MAP = {
 "klook/tokyo-hands-on-experiences-to-book-4": "https://klook.tpx.lu/aV2FYNYr",
 "expedia/kadensho-arashiyama": "https://expedia.com/affiliate/7x1ExYm",
 "expedia/suiran-kyoto": "https://expedia.com/affiliate/fiWfnxU",
-"expedia/fufu-kyoto": "https://expedia.com/affiliate/Pl87QMp"
+"expedia/fufu-kyoto": "https://expedia.com/affiliate/Pl87QMp",
+"expedia/mitsui-garden-ueno": "https://expedia.com/affiliate/0yNxX6I",
+"expedia/dormy-inn-ueno": "https://expedia.com/affiliate/E9Q1puj",
+"expedia/nohga-ueno": "https://expedia.com/affiliate/eiptEdY"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
