@@ -116,6 +116,13 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## PRODUCTION STATE 31 Dec 10:03 (newest; read this first after any restart)
+- Voice order in scripts.py R: y (water, 31 Dec 16:00), z (banks, 31 Dec 22:30), e (CUBA, 1 Jan 12:30), l (AI audits, 1 Jan 15:00), o (predictions, 1 Jan 18:00), x (Korea, 1 Jan 20:30), s (WORK AFTER 65, 1 Jan 22:30). 1 Jan 10:00 startup = scheduled + cover set.
+- All seven have script + scenes + caption (cap/<letter>.txt) + stills checked with fake timings. Left for each: wait for wavs, align, audio, film, self review (log line), fin31.sh / fin0101.sh, cover, cq, confirm "scheduled" + "cover set".
+- audio.py: the old SFX blocks for letters e, s, f are switched off (`and 0`), backup bak_v1/audio_before.py.
+- CUBA facts checked 31 Dec 09:57 (Reuters/CBS/CNN/Fox via search): American Airlines cancelled all 24 Cuba flights on 28 Dec; FAA eased the ban 30 Dec (overflights resumed), Cuba flights expected back 2 Jan; Pope Leo called for urgent dialogue; Trump: Rubio in "extremely good talks"; Cuba's deputy foreign minister: not negotiating at the moment; people celebrated in Little Havana, Miami. Before publishing on 1 Jan: one search to see if anything big changed (new strikes, talks) and fix caption if so.
+- WORK AFTER 65 sources: Japan MIC 20 Sep 2026 (9.43m workers 65+, 22 years up, 13.8% of workers, rate 26.0%, 65-69 54.5%, 70-74 36.2%, 75+ 12.6%, 65+ = 29.6% of population, Korea +9.1 points in 10 years); Taiwan MOL 8 Oct 2026 (Aug: 65+ 11%, 60-64 44.67%, record for the month; 2026 target 132,000 people); LTN 30 Sep 2026 (15-24 labour force 1.844m in 1978 to 0.805m in 2025); Malaysia: minimum retirement age 60, proposal to 65; EPF Sept 2023: 6.3m members under 55 (48%) below RM10,000.
+
 ## PRODUCTION STATE 31 Dec 09:52 (read this first after any restart)
 Ling 09:28: NO short Reels; every Reel 60-100 s with elaboration (why, what it means for us, what to do); "time" is never an excuse. Six a day stays.
 Kit in /home/claude/cut (copies in brain/news/reel/cut: scripts.py, web/s_*_<name>.js, cap/<letter>_<name>.txt). Background jobs die when a turn ends: keep the turn open while TTS (bash dl.sh) or film runs. dub order now y, z, l, o, x.
