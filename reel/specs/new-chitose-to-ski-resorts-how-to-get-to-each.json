@@ -1,0 +1,257 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "speed": 1.1,
+ "music": "m_petals.mp3",
+ "format": "transport",
+ "test": "kbyg-orig",
+ "slug": "new-chitose-to-ski-resorts-how-to-get-to-each",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "HOKKAIDOSKI",
+ "guide": "discover/hokkaido/ski",
+ "series": "Hokkaido this winter",
+ "angle": "H-F",
+ "dm_reason": "someone landing at New Chitose for a ski trip gets all 5 Hokkaido resorts side by side (how to get there from the airport or Sapporo, day prices, who each suits) and where to book the pass, gear and bus",
+ "emph": [
+  "Niseko",
+  "Sapporo",
+  "Furano"
+ ],
+ "pronounce": [
+  "Chitose",
+  "Niseko",
+  "Hirafu",
+  "Sapporo",
+  "Teine",
+  "Kokusai",
+  "Kiroro",
+  "Furano",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Landing at New Chitose to ski?",
+   "How to get to each resort"
+  ],
+  "short": "New Chitose|to the slopes"
+ },
+ "cover": {
+  "title": "Landing at New Chitose to ski?|[How to get to each resort]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "px_32604106b.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:32604106 a Japan Airlines jet taxiing past a windsock (moving, brightened; airport not labelled)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_32604106b.mp4",
+     0.0
+    ],
+    [
+     "px_41738124.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "From the airport, Hokkaido's ski resorts split three ways.",
+     "From the airport, Hokkaido's ski resorts split three ways."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_35803567.mp4",
+     0.0
+    ],
+    [
+     "px_34997791.mp4",
+     0.0
+    ],
+    [
+     "px_15352602.mp4",
+     0.0
+    ],
+    [
+     "px_29715106.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "First, Niseko has its own ski bus from the airport.",
+     "First, Niseko has its own ski bus from the airport."
+    ],
+    [
+     "It takes about three and a half hours to Hirafu, and costs six thousand yen one way.",
+     "It takes about 3½ hours to Hirafu, and costs ¥6,000 one way."
+    ],
+    [
+     "Every seat must be reserved, by noon the day before on the English form.",
+     "Every seat must be reserved, by noon the day before on the English form."
+    ],
+    [
+     "Landing in the evening? Book it before you fly.",
+     "Landing in the evening? Book it before you fly."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Niseko: reserve the airport bus",
+    "small": "¥6,000, about 3½ hours"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_37564964.mp4",
+     0.0
+    ],
+    [
+     "px_31150436.mp4",
+     0.0
+    ],
+    [
+     "px_15985937.mp4",
+     0.0
+    ],
+    [
+     "px_32080785.mp4",
+     0.0
+    ],
+    [
+     "px_20179802.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, for Teine, Kokusai or Kiroro, go to Sapporo first.",
+     "Second, for Teine, Kokusai or Kiroro, go to Sapporo first."
+    ],
+    [
+     "The Rapid Airport train gets you there in about thirty-five minutes.",
+     "The Rapid Airport train gets you there in about 35 minutes."
+    ],
+    [
+     "Teine is then about forty minutes from Sapporo Station.",
+     "Teine is then about 40 minutes from Sapporo Station."
+    ],
+    [
+     "Kokusai and Kiroro have ski buses from Sapporo, so sleep in the city and ski from there.",
+     "Kokusai and Kiroro have ski buses from Sapporo, so sleep in the city and ski from there."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Teine, Kokusai, Kiroro: Sapporo first",
+    "small": "Airport train, about 35 minutes"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_35119650.mp4",
+     0.0
+    ],
+    [
+     "px_20179800.mp4",
+     0.0
+    ],
+    [
+     "px_11714622.mp4",
+     0.0
+    ],
+    [
+     "px_30754957.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Third, Furano has a direct bus from the airport too.",
+     "Third, Furano has a direct bus from the airport too."
+    ],
+    [
+     "Four leave a day, the first at ten thirty and the last at ten past six.",
+     "4 leave a day, the first at 10:30 and the last at 18:10."
+    ],
+    [
+     "It's about two and a half hours to Furano Station, for five thousand yen.",
+     "It's about 2½ hours to Furano Station, for ¥5,000."
+    ],
+    [
+     "By train, it's nearly four hours, with two changes.",
+     "By train, it's nearly 4 hours, with 2 changes."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Furano: the airport bus",
+    "small": "4 a day, ¥5,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_35803561.mp4",
+     0.0
+    ],
+    [
+     "px_20179798.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido ski guide: five resorts, lift prices and where to book.",
+     "Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts from /discover/hokkaido/ski/ (Niseko: Chuo Bus from New Chitose ¥6,000 one way, ~3 h 33 to Hirafu Welcome Center, every seat reserved, English/Chinese form deadline 12:00 the day before, land in the evening = book before you fly; Teine ~40 min from Sapporo Station; Kokusai reserved ski bus from central Sapporo; Kiroro package bus 7:00 North Exit) + facts.md line 10 (Rapid Airport ~33-37 min) and line 71 (Bus Gori Liner New Chitose -> Furano 10:30/11:45/14:30/18:10, Furano Station 13:00..., ¥5,000; Ekitan fastest train 3 h 46 with 2 changes). Guide adds: all 5 resorts with lift prices, who each suits, the Niseko pass rules, the Kokusai/Kiroro bus packages, gear rental and the booking boxes.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Angle H-F (3 Jan in the 4-day rotation, not_before 2 Jan 16:00Z). dm_strip OFF (alternation: last run's sapporo-snow-festival-week ON). Footage: generic Pexels Japan snow/ski clips, JAL jet (no airport named on screen), JR Hokkaido train in snow, Sapporo bus in snow; no resort is labelled.",
+ "caption": "Landing at New Chitose to ski? How to get to each resort ⛷️✈️\nHokkaido this winter\n\n1️⃣ Niseko: reserve the airport bus\nNiseko has its own ski bus from New Chitose Airport: about 3½ hours to Hirafu, ¥6,000 one way. Every seat must be reserved, by noon the day before on the English form, so if you land in the evening, book it before you fly.\n\n2️⃣ Teine, Sapporo Kokusai, Kiroro: Sapporo first\nThe Rapid Airport train gets you to Sapporo in about 35 minutes. Teine is then about 40 minutes from Sapporo Station, and Sapporo Kokusai and Kiroro have ski buses from Sapporo, so sleep in the city and ski from there.\n\n3️⃣ Furano: the airport bus\nA direct bus runs from the airport to Furano 4 times a day (first 10:30, last 18:10): about 2½ hours to Furano Station, ¥5,000. By train it's nearly 4 hours with 2 changes.\n\nSend this to whoever you're skiing with.\n\n💬 Comment DM for our Hokkaido ski guide: all 5 resorts, how to get to each, lift prices and where to book the pass, gear and bus.\n\n🎥 Video clips: Pexels.\n\n#newchitose #hokkaidoski #niseko #furano #skijapan #hokkaidotravel",
+ "clip_sources": {
+  "px_32604106b": "pexels 32604106 (brightened)",
+  "px_41738124": "pexels 41738124",
+  "px_35803567": "pexels 35803567",
+  "px_34997791": "pexels 34997791",
+  "px_15352602": "pexels 15352602",
+  "px_29715106": "pexels 29715106",
+  "px_37564964": "pexels 37564964",
+  "px_31150436": "pexels 31150436",
+  "px_15985937": "pexels 15985937",
+  "px_32080785": "pexels 32080785",
+  "px_35119650": "pexels 35119650",
+  "px_20179800": "pexels 20179800",
+  "px_11714622": "pexels 11714622",
+  "px_30754957": "pexels 30754957",
+  "px_35803561": "pexels 35803561",
+  "px_20179798": "pexels 20179798",
+  "px_20179802": "pexels 20179802"
+ }
+}
