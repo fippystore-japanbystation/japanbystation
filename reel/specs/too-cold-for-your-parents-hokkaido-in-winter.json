@@ -1,0 +1,266 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "too-cold-for-your-parents-hokkaido-in-winter",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "SAPPOROWINTERTIPS",
+ "series": "Hokkaido this winter",
+ "angle": "HU10",
+ "source": "Ling 31 Dec 08:56 topic HU10 ('Afraid Hokkaido is too cold for your parents or kids?': what it is really like -> the Hokkaido winter guide). Script written this run in the approved 'human' model; facts only from sapporo-winter-things-i-wish-i-knew (keyword SAPPOROWINTERTIPS).",
+ "dm_reason": "someone planning Hokkaido in winter with parents or kids gets what to wear month by month, the ice and grips, the dark-by-4 plan and the easy family stops",
+ "not_before": "2027-01-02T04:00:00Z",
+ "emph": [
+  "the heat",
+  "layers",
+  "the ice"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo",
+  "Odori",
+  "Susukino"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Is Hokkaido too cold",
+   "for your parents or kids?"
+  ],
+  "short": "Too cold|for your parents?"
+ },
+ "cover": {
+  "title": "Too cold for your parents?|[Hokkaido in winter]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "px_20032436.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:20032436 a line of people with umbrellas walking up a bright snowy slope (moving, far; place not labelled)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_20032436.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Afraid Hokkaido is too cold for your parents, or your kids?",
+     "Afraid Hokkaido is too cold for your parents, or your kids?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_31150436.mp4",
+     0.0
+    ],
+    [
+     "px_35865686.mp4",
+     0.0
+    ],
+    [
+     "px_31150437.mp4",
+     0.0
+    ],
+    [
+     "px_31150391.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "It's a fair worry.",
+     "It's a fair worry."
+    ],
+    [
+     "In January, Sapporo's days stay just under zero, and nights drop to about minus seven.",
+     "In January, Sapporo's days stay just under zero, and nights drop to about −7°C."
+    ],
+    [
+     "But here's what surprises most families. The hard part isn't the cold. It's the heat.",
+     "But here's what surprises most families. The hard part isn't the cold. It's the heat."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_37564964.mp4",
+     0.0
+    ],
+    [
+     "px_36213675.mp4",
+     0.0
+    ],
+    [
+     "px_31150441.mp4",
+     0.0
+    ],
+    [
+     "px_34997791.mp4",
+     0.0
+    ],
+    [
+     "px_31150440.mp4",
+     0.0
+    ],
+    [
+     "px_37565025.mp4",
+     0.0
+    ],
+    [
+     "px_36017471.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Trains, shops and restaurants are warm inside.",
+     "Trains, shops and restaurants are warm inside."
+    ],
+    [
+     "Put someone in one thick jumper under a big coat, and they're sweating in the subway, then cold again outside.",
+     "Put someone in one thick jumper under a big coat, and they're sweating in the subway, then cold again outside."
+    ],
+    [
+     "So dress them in thin layers they can take off. A base layer, a fleece, and a windproof coat.",
+     "So dress them in thin layers they can take off. A base layer, a fleece, and a windproof coat."
+    ],
+    [
+     "And in Sapporo, an underground walkway runs from the station to Odori and Susukino, so on the worst day you barely go outside.",
+     "And in Sapporo, an underground walkway runs from the station to Odori and Susukino, so on the worst day you barely go outside."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_31150385.mp4",
+     0.0
+    ],
+    [
+     "px_36221537.mp4",
+     0.0
+    ],
+    [
+     "px_31150390.mp4",
+     0.0
+    ],
+    [
+     "px_15459559.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, there is one real risk, and it isn't the temperature.",
+     "To be fair, there is one real risk, and it isn't the temperature."
+    ],
+    [
+     "It's the ice you can't see, on pavements that look clear.",
+     "It's the ice you can't see, on pavements that look clear."
+    ],
+    [
+     "Clip-on grips cost about a thousand yen at convenience stores. Buy them on day one, for everyone.",
+     "Clip-on grips cost about ¥1,000 at convenience stores. Buy them on day one, for everyone."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "px_36017470.mp4",
+     0.0
+    ],
+    [
+     "px_15352602.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "The cold is rarely what people remember.",
+     "The cold is rarely what people remember."
+    ],
+    [
+     "The snow is.",
+     "The snow is."
+    ],
+    [
+     "Who in your family always says it's too cold?",
+     "Who in your family always says it's too cold?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_35119650.mp4",
+     0.0
+    ],
+    [
+     "px_11714622.mp4",
+     0.0
+    ],
+    [
+     "px_36017466.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Sapporo winter guide: what to wear month by month, and what we wish we'd known.",
+     "Comment DM for our Sapporo winter guide: what to wear month by month, and what we wish we'd known."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU10). Facts from sapporo-winter-things-i-wish-i-knew (checked 7/12 Dec, tourism office sapporo.travel): January highs ~-0.6°C, lows ~-7°C; trains/shops/restaurants heated, thick jumper = sweating in the subway; thin base layer + fleece + windproof coat, hat/gloves/scarf in a pocket; underground walkway station -> Odori and Susukino; invisible ice on clear-looking pavements, clip-on grips ~¥1,000 at convenience stores. Guide adds: month-by-month outfit list, shoes, dark by 4 pm plan, penguin walk, small restaurants, airport train, family stops (Shiroi Koibito Park, Otaru Aquarium, snow fun without skiing).",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip OFF (alternation: H-H ON). not_before 2 Jan 04:00Z so it lands on 2 Jan (second human Reel of that day, H3 at 19:45). Footage: Japan snow streets, Sapporo buildings in snow, JR Hokkaido train, snowy platforms and steps; people only far or from behind; no place labelled on screen.",
+ "caption": "Afraid Hokkaido is too cold for your parents, or your kids?\n\nIt's a fair worry: in January, Sapporo's days stay just under zero and nights drop to about −7°C. But what surprises most families isn't the cold, it's the heat. Trains, shops and restaurants are warm inside, so one thick jumper under a big coat means sweating in the subway and getting cold again outside. Dress everyone in thin layers they can take off: a base layer, a fleece and a windproof coat, with a hat and gloves in the pocket. In Sapporo, an underground walkway runs from the station to Odori and Susukino, so on the worst day you barely go outside. The one real risk is the ice you can't see on pavements that look clear: clip-on grips cost about ¥1,000 at convenience stores, so buy them on day one, for everyone.\n\nWho in your family always says it's too cold?\n\n💬 Comment DM for our Sapporo winter guide: what to wear month by month, and what we wish we'd known.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #hokkaido #familytravel #sapporo",
+ "clip_sources": {
+  "px_20032436": "pexels 20032436",
+  "px_31150436": "pexels 31150436",
+  "px_35865686": "pexels 35865686",
+  "px_31150437": "pexels 31150437",
+  "px_31150391": "pexels 31150391",
+  "px_37564964": "pexels 37564964",
+  "px_36213675": "pexels 36213675",
+  "px_31150441": "pexels 31150441",
+  "px_34997791": "pexels 34997791",
+  "px_31150440": "pexels 31150440",
+  "px_37565025": "pexels 37565025",
+  "px_36017471": "pexels 36017471",
+  "px_31150385": "pexels 31150385",
+  "px_36221537": "pexels 36221537",
+  "px_31150390": "pexels 31150390",
+  "px_15459559": "pexels 15459559",
+  "px_36017470": "pexels 36017470",
+  "px_15352602": "pexels 15352602",
+  "px_35119650": "pexels 35119650",
+  "px_11714622": "pexels 11714622",
+  "px_36017466": "pexels 36017466"
+ }
+}

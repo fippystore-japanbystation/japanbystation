@@ -1,0 +1,20 @@
+{
+ "slug": "too-cold-for-your-parents-hokkaido-in-winter",
+ "spec": "reel/specs/too-cold-for-your-parents-hokkaido-in-winter.json",
+ "video": "reel/out/too-cold-for-your-parents-hokkaido-in-winter.mp4",
+ "why_in_set": "v3 run 1 Jan ~04:00 MYT: human HU10, SAPPOROWINTERTIPS, dm_strip off",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "snowy Japanese streets, Sapporo night streets in snow, JR Hokkaido train, snowy steps (ice point), people walking far; no place labelled"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "sapporo-winter-things-i-wish-i-knew: Jan highs ~-0.6, lows ~-7°C; heated indoors; layers; underground walkway station-Odori-Susukino; grips ~¥1,000 at convenience stores"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people far or from behind; snowboarders from behind"
+  }
+ }
+}

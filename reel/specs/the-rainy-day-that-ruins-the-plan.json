@@ -1,0 +1,261 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "the-rainy-day-that-ruins-the-plan",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · 4 rainy-day plans",
+ "keyword": "TOKYORAIN",
+ "series": "Tokyo trip",
+ "angle": "HU9",
+ "source": "Ling 31 Dec 08:56 topic HU9 ('The rainy day that ruins the plan': every trip needs one indoor plan -> the rainy-day pages). Script written this run in the approved 'human' model; facts only from tokyo-rainy-day-indoor-things-to-book (checked 25 Dec on each official site).",
+ "dm_reason": "someone planning Tokyo gets four rainy-day plans with hours, closures, the station exit and which one to book first",
+ "not_before": "2027-01-03T04:00:00Z",
+ "emph": [
+  "before you fly",
+  "a swap"
+ ],
+ "pronounce": [
+  "teamLab",
+  "Skytree",
+  "Tokyo Dome"
+ ],
+ "hook": {
+  "tag": "TOKYO TRIP",
+  "lines": [
+   "It rains on the one day",
+   "you planned everything around"
+  ],
+  "short": "Rain on|your big day?"
+ },
+ "cover": {
+  "title": "The rainy day|[that ruins the plan]",
+  "category": "TOKYO TRIP",
+  "color": "coral",
+  "clip": "px_36549264.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:36549264 a bright Japanese city street on a rainy day, people with umbrellas far away (moving)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_36549264.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Rain on the day you planned everything around?",
+     "Rain on the day you planned everything around?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_36549261.mp4",
+     0.0
+    ],
+    [
+     "px_13879888.mp4",
+     0.0
+    ],
+    [
+     "px_34202838.mp4",
+     0.0
+    ],
+    [
+     "px_41567943.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Every trip has one.",
+     "Every trip has one."
+    ],
+    [
+     "You check the forecast the night before, and the whole day falls apart.",
+     "You check the forecast the night before, and the whole day falls apart."
+    ],
+    [
+     "Most people try to save it. They walk around in the wet, and everyone is unhappy by lunch.",
+     "Most people try to save it. They walk around in the wet, and everyone is unhappy by lunch."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_32287884.mp4",
+     0.0
+    ],
+    [
+     "px_34883472.mp4",
+     0.0
+    ],
+    [
+     "px_27977162.mp4",
+     0.0
+    ],
+    [
+     "px_37014907.mp4",
+     0.0
+    ],
+    [
+     "px_40417791.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "The trick is to have the rainy plan ready before you fly. Then it's a swap, not a scramble.",
+     "The trick is to have the rainy plan ready before you fly. Then it's a swap, not a scramble."
+    ],
+    [
+     "In Tokyo, that's easy.",
+     "In Tokyo, that's easy."
+    ],
+    [
+     "teamLab Planets opens at eight, and you walk barefoot through water and light. But it sells no tickets at the door, and wet days fill up.",
+     "teamLab Planets opens at 8:00, and you walk barefoot through water and light. But it sells no tickets at the door, and wet days fill up."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_34987892.mp4",
+     0.0
+    ],
+    [
+     "px_29195779.mp4",
+     0.0
+    ],
+    [
+     "px_3941990.mp4",
+     0.0
+    ],
+    [
+     "px_34978141.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Or the aquarium under Skytree.",
+     "Or the aquarium under Skytree."
+    ],
+    [
+     "Its penguins swim in a two-storey pool.",
+     "Its penguins swim in a two-storey pool."
+    ],
+    [
+     "And at night, a hot-spring spa at Tokyo Dome City that stays open until nine the next morning.",
+     "And at night, a hot-spring spa at Tokyo Dome City that stays open until 9:00 the next morning."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "px_30488069.mp4",
+     0.0
+    ],
+    [
+     "px_32284504.mp4",
+     0.0
+    ],
+    [
+     "px_30383467.mp4",
+     0.0
+    ],
+    [
+     "px_36549263.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, some people love a city in the rain. If that's you, keep the walk, and save one warm thing for the evening.",
+     "To be fair, some people love a city in the rain. If that's you, keep the walk, and save one warm thing for the evening."
+    ],
+    [
+     "The rain doesn't ruin a trip. Having no plan for it does.",
+     "The rain doesn't ruin a trip. Having no plan for it does."
+    ],
+    [
+     "What's the worst rain you've had on holiday?",
+     "What's the worst rain you've had on holiday?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_40101514.mp4",
+     0.0
+    ],
+    [
+     "px_41366564.mp4",
+     0.0
+    ],
+    [
+     "px_31387598.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our four rainy-day plans in Tokyo: hours, how to get there, and which to book first.",
+     "Comment D M for our four rainy-day plans in Tokyo: hours, how to get there, and which to book first."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU9). Facts from tokyo-rainy-day-indoor-things-to-book (official sites read 25 Dec): teamLab Planets 8:00-22:00, barefoot through knee-deep water and light, no tickets at the door, wet days fill up; Sumida Aquarium under Skytree, Magellanic penguins in a two-storey pool; Spa LaQua hot-spring spa at Tokyo Dome City open to 9:00 next morning. Guide adds: Harry Potter Studio Tour, Borderless, closure days, prices, station exits, which to book first and the Klook tickets.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip ON 'Comment DM · 4 rainy-day plans'. not_before 3 Jan 04:00Z (second human Reel of 3 Jan; HU8 also 3 Jan). Footage: rainy Japanese streets (Messiedo series), Shinjuku in rain, Tokyo Station plaza, Skytree, Tokyo bay skyline; no teamLab, aquarium or spa footage is shown or labelled (voice names them over city shots).",
+ "caption": "Rain on the day you planned everything around?\n\nEvery trip has one. You check the forecast the night before, and the whole day falls apart. Most people try to save it by walking around in the wet, and everyone is unhappy by lunch. The trick is to have the rainy plan ready before you fly, so it's a swap, not a scramble. In Tokyo that's easy: teamLab Planets opens at 8:00 and you walk barefoot through water and light (it sells no tickets at the door, and wet days fill up); the aquarium under Skytree has penguins in a two-storey pool; and at night a hot-spring spa at Tokyo Dome City stays open until 9:00 the next morning. And if you love a city in the rain, keep the walk and save one warm thing for the evening.\n\nWhat's the worst rain you've had on holiday?\n\n💬 Comment DM for our four rainy-day plans in Tokyo: hours, how to get there, and which to book first.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #tokyo #traveltips #rainyday",
+ "clip_sources": {
+  "px_36549264": "pexels 36549264",
+  "px_36549261": "pexels 36549261",
+  "px_13879888": "pexels 13879888",
+  "px_34202838": "pexels 34202838",
+  "px_41567943": "pexels 41567943",
+  "px_32287884": "pexels 32287884",
+  "px_34883472": "pexels 34883472",
+  "px_27977162": "pexels 27977162",
+  "px_37014907": "pexels 37014907",
+  "px_40417791": "pexels 40417791",
+  "px_34987892": "pexels 34987892",
+  "px_29195779": "pexels 29195779",
+  "px_3941990": "pexels 3941990",
+  "px_34978141": "pexels 34978141",
+  "px_30488069": "pexels 30488069",
+  "px_32284504": "pexels 32284504",
+  "px_30383467": "pexels 30383467",
+  "px_36549263": "pexels 36549263",
+  "px_40101514": "pexels 40101514",
+  "px_41366564": "pexels 41366564",
+  "px_31387598": "pexels 31387598"
+ }
+}

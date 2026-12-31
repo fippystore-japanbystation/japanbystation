@@ -1,0 +1,20 @@
+{
+ "slug": "niseko-too-busy-3-hokkaido-resorts-instead",
+ "spec": "reel/specs/niseko-too-busy-3-hokkaido-resorts-instead.json",
+ "video": "reel/out/niseko-too-busy-3-hokkaido-resorts-instead.mp4",
+ "why_in_set": "v3 run 1 Jan ~04:00 MYT: ski angle H-H, instead3, kbyg-orig, HOKKAIDOSKI, dm_strip on",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "generic Japan ski/snow clips (powder skier, lifts, gondola, beginner area, Sapporo street in snow under the Sapporo bus line); no resort labelled on screen"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "all figures from /discover/hokkaido/ski/ (Kiroro bus 7:00/8:15, 6-h pass, Fast Track before 9:00; Kokusai gondola 1,100 m, 3.6 km, bus+lift ¥9,800; Furano kids free, ¥9,000, bus from 4 Jan)"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "skiers far, no faces close"
+  }
+ }
+}

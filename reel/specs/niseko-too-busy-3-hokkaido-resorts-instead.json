@@ -1,0 +1,256 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "speed": 1.1,
+ "music": "m_petals.mp3",
+ "format": "instead3",
+ "test": "kbyg-orig",
+ "slug": "niseko-too-busy-3-hokkaido-resorts-instead",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · all 5 resorts",
+ "keyword": "HOKKAIDOSKI",
+ "guide": "discover/hokkaido/ski",
+ "series": "Hokkaido this winter",
+ "angle": "H-H",
+ "not_before": "2027-01-02T16:00:00Z",
+ "dm_reason": "someone planning a Hokkaido ski trip who finds Niseko pricey or busy gets all 5 resorts side by side (lift prices, buses from Sapporo and the airport, who each suits) and where to book the pass, gear and bus",
+ "emph": [
+  "Kiroro",
+  "Sapporo Kokusai",
+  "Furano"
+ ],
+ "pronounce": [
+  "Niseko",
+  "Kiroro",
+  "Sapporo",
+  "Kokusai",
+  "Furano",
+  "Hokkaido"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Niseko too pricey or too busy?",
+   "3 Hokkaido resorts to look at instead"
+  ],
+  "short": "Not Niseko?|3 others"
+ },
+ "cover": {
+  "title": "Niseko too pricey or too busy?|[3 Hokkaido resorts instead]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "px_30754957.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:30754957 a skier turning through fresh powder between snowy trees (moving, bright; resort not labelled)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "px_30754957.mp4",
+     0.0
+    ],
+    [
+     "px_15459559.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Niseko isn't the only powder in Hokkaido.",
+     "Niseko isn't the only powder in Hokkaido."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "px_31150436.mp4",
+     0.0
+    ],
+    [
+     "px_11714622.mp4",
+     0.0
+    ],
+    [
+     "px_20179802.mp4",
+     0.0
+    ],
+    [
+     "px_15352602.mp4",
+     0.0
+    ],
+    [
+     "px_34997791.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "First, Kiroro, for fresh snow early.",
+     "First, Kiroro, for fresh snow early."
+    ],
+    [
+     "A package bus leaves Sapporo Station at seven, and reaches Kiroro at a quarter past eight.",
+     "A package bus leaves Sapporo Station at 7:00, and reaches Kiroro at 8:15."
+    ],
+    [
+     "It includes a six-hour lift pass, and Fast Track onto the gondola before it opens at nine.",
+     "It includes a 6-hour lift pass, and Fast Track onto the gondola before it opens at 9:00."
+    ],
+    [
+     "So your first run is on snow nobody has touched yet.",
+     "So your first run is on snow nobody has touched yet."
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Kiroro: first on the gondola",
+    "small": "Bus from Sapporo at 7:00"
+   }
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_32080785.mp4",
+     0.0
+    ],
+    [
+     "px_29715106.mp4",
+     0.0
+    ],
+    [
+     "px_15985937.mp4",
+     0.0
+    ],
+    [
+     "px_35119650.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, Sapporo Kokusai, if you'd rather keep your Sapporo hotel.",
+     "Second, Sapporo Kokusai, if you'd rather keep your Sapporo hotel."
+    ],
+    [
+     "It's about an hour from the city, with a gondola to the top at eleven hundred metres.",
+     "It's about an hour from the city, with a gondola to the top at 1,100 m."
+    ],
+    [
+     "The longest run is three point six kilometres.",
+     "The longest run is 3.6 km."
+    ],
+    [
+     "The reserved ski bus with a lift ticket is nine thousand eight hundred yen.",
+     "The reserved ski bus with a lift ticket is ¥9,800."
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Sapporo Kokusai: keep your hotel",
+    "small": "Bus + lift ¥9,800"
+   }
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_20179800.mp4",
+     0.0
+    ],
+    [
+     "px_38772219.mp4",
+     0.0
+    ],
+    [
+     "px_36017466.mp4",
+     0.0
+    ],
+    [
+     "px_20179798.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Third, Furano, if you're bringing kids.",
+     "Third, Furano, if you're bringing kids."
+    ],
+    [
+     "Children twelve and under ski free, and an adult day ticket is nine thousand yen.",
+     "Children 12 and under ski free, and an adult day ticket is ¥9,000."
+    ],
+    [
+     "For anyone who doesn't ski, there's snow rafting, tubing and dog sledding.",
+     "For anyone who doesn't ski, there's snow rafting, tubing and dog sledding."
+    ],
+    [
+     "The ski bus from Sapporo starts on the fourth of January.",
+     "The ski bus from Sapporo starts on 4 January."
+    ]
+   ],
+   "card": {
+    "color": "lilac",
+    "kicker": "3",
+    "title": "Furano: kids ski free",
+    "small": "12 and under, adults ¥9,000"
+   }
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_35803561.mp4",
+     0.0
+    ],
+    [
+     "px_20032436.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido ski guide: five resorts, lift prices and where to book.",
+     "Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book."
+    ]
+   ]
+  }
+ ],
+ "promise": "Facts from /discover/hokkaido/ski/ (read 1 Jan): Kiroro package bus Sapporo Station North Exit 7:00 -> Kiroro 8:15, 6-hour lift pass, Fast Track 8:45-8:59 before the 9:00 gondola; Sapporo Kokusai ~1 h by car, 8-person gondola to 1,100 m, longest run 3.6 km, reserved ski bus + lift ¥9,800; Furano free lift tickets 12 and under, 1-day ¥9,000 main season, snow rafting/tubing/dog sledding, ski bus from Sapporo 4 Jan-14 Mar, ~2 h 45. Niseko 1-day All Mountain ¥13,500 to 28 Feb (caption only, never run down). Guide adds: Teine and Niseko too, children's prices, the Niseko airport bus, Kokusai bus times, Kiroro rental note and the Klook boxes.",
+ "grader_note": "kbyg-orig test (44-60 s, Q15 skipped). Angle H-H (3 Jan in the 4-day rotation, not_before 2 Jan 16:00Z). dm_strip ON 'Comment DM · all 5 resorts' (alternation after HU8 OFF). Footage: generic Pexels Japan ski/snow clips, no resort labelled on screen; Sapporo old building in snow under the Sapporo bus line.",
+ "caption": "Niseko too pricey or too busy? 3 Hokkaido resorts to look at instead ⛷️❄️\nHokkaido this winter\n\nNiseko's 1-day All Mountain pass is ¥13,500 until 28 February, and it's a ski trip of its own. If you want powder without it, pick by what you want:\n\n1️⃣ Kiroro: first on the gondola\nA package bus leaves Sapporo Station at 7:00 and reaches Kiroro at 8:15, with a 6-hour lift pass and Fast Track onto the gondola before it opens to everyone at 9:00. Your first run is on snow nobody has touched yet.\n\n2️⃣ Sapporo Kokusai: keep your Sapporo hotel\nAbout an hour from the city, with a gondola to the 1,100 m top and runs up to 3.6 km. The reserved ski bus with a lift ticket is ¥9,800.\n\n3️⃣ Furano: kids ski free\nChildren 12 and under get free lift tickets; adults pay ¥9,000 a day. Snow rafting, tubing and dog sledding for whoever doesn't ski. The ski bus from Sapporo runs from 4 January, about 2 h 45.\n\nSend this to whoever you're skiing with.\n\n💬 Comment DM for our Hokkaido ski guide: all 5 resorts side by side, lift prices, how to get there and where to book the pass, gear and bus.\n\n🎥 Video clips: Pexels.\n\n#niseko #kiroro #furano #hokkaidoski #japow",
+ "clip_sources": {
+  "px_30754957": "pexels 30754957",
+  "px_15459559": "pexels 15459559",
+  "px_31150436": "pexels 31150436",
+  "px_11714622": "pexels 11714622",
+  "px_20179802": "pexels 20179802",
+  "px_15352602": "pexels 15352602",
+  "px_34997791": "pexels 34997791",
+  "px_32080785": "pexels 32080785",
+  "px_29715106": "pexels 29715106",
+  "px_15985937": "pexels 15985937",
+  "px_35119650": "pexels 35119650",
+  "px_20179800": "pexels 20179800",
+  "px_38772219": "pexels 38772219",
+  "px_36017466": "pexels 36017466",
+  "px_20179798": "pexels 20179798",
+  "px_35803561": "pexels 35803561",
+  "px_20032436": "pexels 20032436"
+ }
+}
