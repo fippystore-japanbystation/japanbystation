@@ -603,5 +603,45 @@
   "on": "2027-01-01",
   "url": "https://www.jrhokkaido.co.jp/CM/Info/news_en/pdf/winter_train_2026_en.pdf",
   "found": "ok (new place, written from this page)"
+ },
+ "goryokaku": {
+  "on": "2027-01-01",
+  "url": "https://www.hakodate-jts-kosya.jp/park/goryokaku/",
+  "found": "ok (about 1,500 cherry trees, tram stop + 15 min). Added: inside the moat 5:00-18:00 Nov-Mar, 5:00-19:00 Apr-Oct"
+ },
+ "hoshi-no-yume": {
+  "on": "2027-01-01",
+  "url": "https://www.visit-hokkaido.jp/event/detail_11114.html",
+  "found": "ok (1 Dec 2026-28 Feb 2027, sunset to 19:00, about 2,000 bulbs, free). Hokkaido tourism organisation page, not the organiser's"
+ },
+ "nabana-no-sato": {
+  "on": "2027-01-01",
+  "url": "https://www.nagashima-onsen.co.jp/nabana/illumination/fee/index.html",
+  "found": "ok (17 Oct 2026-31 May 2027, closed 6-7 Jan, 3,000 advance / 3,200 gate to 28 Feb, 2,500 in March-May, 1,000 voucher, preschool free). Closing times are on a separate calendar page, not read"
+ },
+ "nagoya-aquarium": {
+  "on": "2027-01-01",
+  "url": "https://www.nagoya-info.jp/spot/detail/5/",
+  "found": "ok (winter 9:30-17:00, last entry 1 h before, closed Mondays, open daily in the winter school break, 2,030 / 1,010 / 500). City tourism page; the 18-22 Jan maintenance closure is not on it, not re-read"
+ },
+ "nakajima-park": {
+  "on": "2027-01-01",
+  "url": "https://www.sapporo.travel/white-illumination/event/illumination/nakajima/",
+  "found": "ok (SNOWFISH by ENESS, 9-28 Jan 2027). Added: 10:00-20:00"
+ },
+ "okurayama": {
+  "on": "2027-01-01",
+  "url": "https://okurayama-jump.jp/ + /guide/ + /guide/fee/",
+  "found": "ok (lift 9:00-17:00 in winter, museum 9:30-17:00, lift 1,000, set 1,370, museum 670, closed 31 Dec-3 Jan, lift off 20-24 Jan). The other jump days in our key point were not on the pages read"
+ },
+ "otaru-aquarium": {
+  "on": "2027-01-01",
+  "url": "https://otaru-aq.jp/choineta/news/news-36909",
+  "found": "ok (12 Dec 2026-23 Feb 2027, no closed days, 10:00-16:00, last entry 15:30, 1,300 / 500 / 300, penguin walk 11:30 12:40 13:30 14:40)"
+ },
+ "shikotsu-ice": {
+  "on": "2027-01-01",
+  "url": "https://www.visit-hokkaido.jp/event/detail_11029.html",
+  "found": "ok for dates and hours (30 Jan-23 Feb 2027, 10:00-20:00, lit 16:30-20:00, primary age and under free). The amount is not on the page; the weekend 3,000 yen is reported by chitose.guide news n0000195, not read on the organiser's own site"
  }
 }

@@ -130,7 +130,7 @@ add("nakajima-park", "Nakajima Park", "sight", "Sapporo", "sapporo-half-day-wint
     "In January, SNOWFISH: big balloon creatures that light up and react to people.",
     "A park south of Susukino. From 9 to 28 January 2027 it hosts SNOWFISH by the art group ENESS: big balloon creatures with large eyes whose light and sound react to people, some of which you can walk inside.",
     "1 hour", ["nocar", "free", "kids", "illumination"], al=["Nakajima Koen", "SNOWFISH"],
-    av=A(price="Free", status="partial", checked="2026-11-25", src=SD, note="A public park.", events=[E("SNOWFISH light art", "2027-01-09", "2027-01-28", "")]))
+    av=A(price="Free", status="partial", checked="2026-11-25", src=SD, note="A public park.", events=[E("SNOWFISH light art", "2027-01-09", "2027-01-28", "10:00–20:00")]))
 add("t38", "T38 Observation Deck (JR Tower)", "views", "Sapporo", "sapporo-station-which-exit",
     "Sapporo's night view from the 38th floor above the station, open until 22:00.",
     "The observation deck on the 38th floor of JR Tower, right above Sapporo Station. It stays open until 22:00, so you can see the city's lights and the snowy grid of streets on your first night without leaving the station.",
