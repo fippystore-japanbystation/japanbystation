@@ -2414,7 +2414,7 @@ ROTATION POINTER: LAP 3 next id = karuizawa-prince-snow (Tokyo index 55) · rest
 TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 178 · lap 2 finished: 690 ids seen, 604 scored, 411 passing · lap 3: 51 scored, 49 passing · booking / interest box on all 40 this run, enough info on all 40 · read on the official site: 93 of 912. TODAY 31 Dec: 120 pages checked in three runs, 120 scored, 88 passing after the fixes.
 DAILY SUMMARY sent to Ling (13:47 run). LOG LENGTH: roll runs 29–33 (29–30 Dec) on 2 Jan.
 
-### 31 Dec 2026, 19:50–21:40 MYT — run 37 (walk-throughs + 40 pages + FACTS FIRST + FIXES; LIVE line added below after the deploy check)
+### 31 Dec 2026, 19:50–20:18 MYT — run 37 (LIVE, verified by curl 20:18: app.js?v=78, data.json?v=66, app.css?v=37; /discover/tokyo/yushima-tenjin/, midtown-ice-rink/, /discover/hokkaido/hinode-park/ and /monzen-nakacho-market-day carry the fixes; commits "Discover audit: 31 Dec 21:35" on studio (the message's time is wrong) and "Discover audit: 31 Dec 20:18" on main), walk-throughs + 40 pages + FACTS FIRST + FIXES
 Last other Discover commit at the start: 18:41 (content run, +9 places), 70 min before; no Discover job in progress. GA / Clarity: 0 requests finished in all 5 visitors and in every local check (4–43 aborted each). No horizontal scroll at 390 or 1440, no failed requests on our own host. One page error on desktop only: "Transition was aborted because of invalid state" when leaving the search page (a view transition cut short; nothing visible).
 FACTS FIRST: check.py problems 0 found / 0 fixed · places read on their own site 10 / 1 wrong. officially-checked.json 102 → 112 of 921.
 | id | official page read 31 Dec | found → done |
