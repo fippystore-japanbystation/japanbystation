@@ -2264,6 +2264,17 @@
    "v3": true
   },
   {
+   "slug": "first-hour-after-you-land-new-chitose",
+   "keyword": "CHITOSE",
+   "video_url": "https://media.japanbystation-web.pages.dev/first-hour-after-you-land-new-chitose.mp4",
+   "cover_url": "https://japanbystation.com/covers/first-hour-after-you-land-new-chitose.jpg",
+   "caption": "Why does your first hour in Japan decide the whole trip?\n\nYou've been awake since the night before, you're carrying everything you packed, and now you have to make your first decision in a new country. At New Chitose that decision is how to get into Sapporo. The train is right under the domestic terminal, 33 to 43 minutes to Sapporo Station, and you just tap your Suica. But if your hotel is a stop on the airport bus in Odori or Susukino, the bus drops you outside. And if you land hungry, the third floor has ramen from all over Hokkaido. Eat first, then decide.\n\nWhat was your worst first hour in a new country?\n\n💬 Comment DM, and we'll send our New Chitose arrival guide: train, bus or taxi, by where your hotel is.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #newchitose #sapporo #hokkaidotravel",
+   "v3": true,
+   "format": "human",
+   "test": "human",
+   "dm_strip": true
+  },
+  {
    "slug": "nara-day-trip-eat-these-2-local-dishes",
    "keyword": "KAKINOHA",
    "video_url": "https://media.japanbystation-web.pages.dev/nara-day-trip-eat-these-2-local-dishes.mp4",
@@ -2314,13 +2325,6 @@
    "caption": "No car and no ski gear? How a ski day from Sapporo works ⛷️🚌\nHokkaido this winter\n\n1️⃣ Sapporo Kokusai: ride and rental in one\nSapporo Kokusai is about an hour from central Sapporo, with a gondola to the top. A day trip from Sapporo takes you there and back and includes the rental: ski wear, skis and boots. You can add a beginner lesson.\n\n2️⃣ Sapporo Teine: lesson included\nThe closest of the five resorts, about 40 minutes from Sapporo Station. An all-inclusive day leaves from Susukino with the ski wear and gear included, and the instructors teach in English or Chinese on the wide, gentle Olympia slopes.\n\n3️⃣ Kiroro: first on the gondola\nIf you already ski, the Kiroro package bus leaves Sapporo Station's North Exit at 7:00 and arrives at 8:15. You get a 6-hour lift pass and Fast Track boarding before the gondola opens to everyone at 9:00. Gear and lunch aren't included, so rent in Sapporo the day before.\n\n📤 Send this to whoever you're skiing with.\n💬 Comment DM for our Hokkaido ski guide: 5 resorts, lift prices and where to book.\n\n🎥 Video clips: Pexels.\n\n#sapporo #hokkaidoski #firsttimeskiing #skijapan #sapporowinter",
    "v3": true,
    "not_before": "2027-01-01T16:00:00Z"
-  },
-  {
-   "slug": "first-hour-after-you-land-new-chitose",
-   "keyword": "CHITOSE",
-   "video_url": "https://media.japanbystation-web.pages.dev/first-hour-after-you-land-new-chitose.mp4",
-   "cover_url": "https://japanbystation.com/covers/first-hour-after-you-land-new-chitose.jpg",
-   "caption": "Why does your first hour in Japan decide the whole trip?\n\nYou've been awake since the night before, you're carrying everything you packed, and now you have to make your first decision in a new country. At New Chitose that decision is how to get into Sapporo. The train is right under the domestic terminal, 33 to 43 minutes to Sapporo Station, and you just tap your Suica. But if your hotel is a stop on the airport bus in Odori or Susukino, the bus drops you outside. And if you land hungry, the third floor has ramen from all over Hokkaido. Eat first, then decide.\n\nWhat was your worst first hour in a new country?\n\n💬 Comment DM, and we'll send our New Chitose arrival guide: train, bus or taxi, by where your hotel is.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #newchitose #sapporo #hokkaidotravel"
   }
  ],
  "archive": [
