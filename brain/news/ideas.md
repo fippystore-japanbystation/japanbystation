@@ -108,3 +108,10 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - The weight-loss drug price-cut Reel is DROPPED (30 Dec 20:30 drug Reel got 18 views: not distributed). The heat-2027 Reel stays 31 Dec 18:00 (Ling changed his mind twice; nothing was moved).
 - 14:15 AI audits papers, 18:00 2027 predictions, 20:30 Korea "who is next": unchanged, made by the 13:42 job.
 - DIRECTION (Ling 31 Dec 08:51): no deliberate stirring of emotion; grow the audience slowly instead of serving only today's 45+ followers; a phenomenon and how it changes our lives; when world news is thin, go back to people (like the startup Reel). 18:00 is the strongest slot, 14:15 the weakest (never above 300 views): put the weakest topic at 14:15, or test another time only if he agrees.
+
+## 31 Dec 09:10 Ling: SIX Reels a day, fixed, from TODAY; evenings too, no long gaps (overrules my "5 + bonus").
+- Slots today 31 Dec: 10:00 moon, 14:15 Antarctica, 16:00 SHORT A, 18:00 heat-2027, 20:30 blood test, 22:30 SHORT B. From 1 Jan: 10:00, 12:30, 15:00, 18:00, 20:30, 22:30.
+- What is compressed to reach 6 (told to Ling): four full Reels (80-100 s) + two SHORT Reels (40-50 s, 8 segments, one fact + my view), which may reuse artwork helpers. All still pass the self review (12r) and the motion rule (12t).
+- SHORT A (letter y, 31 Dec 16:00): water. FAO newsroom 15 Dec 2026 (Bangkok): Philippines agricultural damage PHP 10.59bn = US$165m as of 3 Dec (still subject to validation), 344,000+ farmers and aquaculture producers, 336,000 ha, rice and maize about 93% of losses; PHILIPPINE reservoirs: inflows could fall below 10% of normal in February 2027 (a forecast); Timor-Leste families pay US$80-100 per water delivery (16,000-20,000 litres), some walk up to 3 km; up to US$18 benefit per US$1 of early action (conservative estimate). CORRECTION for the predictions Reel: the "below 10%" figure is about the Philippines, not "South-East Asia" in general.
+- SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
+- 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
