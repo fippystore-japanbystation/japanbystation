@@ -116,6 +116,12 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## STATE 31 Dec 13:31
+- 31 Dec six + 1 Jan six: ALL queued (see log.md 13:30). Voice queue is EMPTY: next work = the 2 Jan six (plan below).
+- Reminders: 13:42 today (old prompt says "make 1 Jan Reels": treat it as MAKE THE 2 JAN SIX), 18:37 style comparison, 20:15 evening survey, 1 Jan 09:15 daily report trig_012gpwwod3e56WJtTknkN1et, 14 Jan texts question.
+- Covers: cover2.mjs with "li":1,"z":1.0 and oy 40-190 keeps the picture visible under the title (the old z 1.35-1.5 zoom hid the subject); push the jpg BEFORE running cq (mkdir -p brain/img2 after every pull).
+- The seed tab closes when the worker restarts: preview_start http://localhost:5678/healthz opens it again as tab "seed".
+
 ## 2 JAN 2027 PLAN (written 31 Dec 12:56; six Reels 10:00, 12:30, 15:00, 18:00, 20:30, 22:30; all 60-100 s)
 Candidates seen in the 31 Dec noon search (headlines only, EVERY fact still to verify before writing):
 1. Russia-Ukraine: 48-hour year-end ceasefire + prisoner exchange; Trump-Putin agreed peace talks resume in January -> what a real ceasefire would change for us (wheat, oil, gas prices), what could break it.
