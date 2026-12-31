@@ -1,0 +1,727 @@
+{
+"at": "2026-12-31T12:19:35.125Z",
+"source": "stats webhook jbs-stats-r2x, fetched inside a localhost tab (plain load stalls; ~9 min); compact transcription: ig = [posted_utc, first line, reach, views, saved, shares, likes, comments, avg_watch_s] (all 40 in the window); fb_posts = first 16 of 40 [posted_utc, first line, reactions, comments, post_media_view, post_clicks, kind]; fb_reels = first 16 of 30 [posted_utc, first line, plays, avg_watch_s]. ga4 added by the perf run.",
+"ig_account": {
+"followers_count": 1233,
+"media_count": 385
+},
+"fb_page": {
+"followers_count": 43,
+"fan_count": 43
+},
+"ig": [
+[
+"2026-12-31T11:46",
+"Should you pack your Japan trip full, or leave it loose?",
+6,
+67,
+0,
+0,
+0,
+0,
+4.0
+],
+[
+"2026-12-31T10:09",
+"First trip to Kyoto? 3 things to know before you go",
+189,
+217,
+5,
+0,
+3,
+0,
+6.1
+],
+[
+"2026-12-31T08:21",
+"Niseko, Furano or Sapporo? Pick your Hokkaido ski base",
+258,
+294,
+5,
+1,
+1,
+0,
+9.8
+],
+[
+"2026-12-31T06:18",
+"Arashiyama: 3 things to know before you go",
+512,
+569,
+10,
+0,
+4,
+0,
+9.0
+],
+[
+"2026-12-31T04:27",
+"Tokyo Station: 33 character shops outside the gates",
+738,
+813,
+17,
+3,
+6,
+0,
+7.3
+],
+[
+"2026-12-31T02:40",
+"Ski, then the outlet mall? Karuizawa: 3 things to know",
+206,
+227,
+1,
+0,
+2,
+0,
+7.8
+],
+[
+"2026-12-31T01:08",
+"A Tokyo hot spring, open till 9 am",
+451,
+504,
+4,
+0,
+4,
+0,
+7.9
+],
+[
+"2026-12-30T23:34",
+"Powder, but staying in Sapporo? 3 resorts you can do in a day",
+408,
+450,
+5,
+2,
+4,
+0,
+9.1
+],
+[
+"2026-12-30T20:26",
+"Kobe day trip from Osaka? 2 things to know first",
+1351,
+1546,
+36,
+19,
+14,
+0,
+12.4
+],
+[
+"2026-12-30T18:51",
+"Ski on a day trip from Tokyo? 3 places, and how long each takes",
+231,
+247,
+1,
+1,
+0,
+0,
+6.3
+],
+[
+"2026-12-30T17:20",
+"Packed vs worth it: Sapporo food",
+1647,
+1854,
+44,
+11,
+28,
+0,
+10.5
+],
+[
+"2026-12-30T15:26",
+"Tokyo in winter? Give it 5 days",
+526,
+572,
+2,
+3,
+5,
+0,
+7.6
+],
+[
+"2026-12-30T13:37",
+"First time skiing in Hokkaido? 3 things before you pick a resort",
+530,
+609,
+8,
+2,
+4,
+2,
+12.4
+],
+[
+"2026-12-30T11:47",
+"Raining in Tokyo? 2 plans under a roof",
+1670,
+1870,
+40,
+14,
+28,
+2,
+9.3
+],
+[
+"2026-12-30T10:10",
+"Daimaru Sapporo food hall? 2 sale days to know",
+1714,
+1935,
+41,
+37,
+23,
+4,
+9.3
+],
+[
+"2026-12-30T08:21",
+"Kawagoe from Tokyo? 2 ways in, by where you stay",
+644,
+712,
+15,
+4,
+6,
+3,
+8.1
+],
+[
+"2026-12-30T06:15",
+"Sapporo in January? 2 things that changed",
+2292,
+2694,
+26,
+33,
+43,
+0,
+13.6
+],
+[
+"2026-12-30T04:28",
+"Shopping in Ikebukuro? Sweets at Seibu, dinner at Tobu",
+1377,
+1559,
+43,
+16,
+9,
+0,
+9.1
+],
+[
+"2026-12-30T02:47",
+"Koyasan as a day trip from Osaka? You get about 7 hours",
+189,
+215,
+0,
+0,
+2,
+0,
+4.2
+],
+[
+"2026-12-30T01:09",
+"Raining in Osaka? 2 covered shopping streets",
+1872,
+2150,
+51,
+19,
+18,
+0,
+9.9
+],
+[
+"2026-12-30T00:13",
+"Renting skis in Niseko? 3 things to know first",
+271,
+298,
+0,
+2,
+1,
+0,
+6.6
+],
+[
+"2026-12-29T20:20",
+"Hungry at Shinjuku Station? Soba at 6:20, ramen all night",
+177,
+183,
+1,
+0,
+1,
+0,
+4.2
+],
+[
+"2026-12-29T18:49",
+"One free day in Sapporo? Otaru or Noboribetsu",
+987,
+1103,
+13,
+5,
+11,
+0,
+7.9
+],
+[
+"2026-12-29T17:14",
+"3 mistakes tourists make with the Japan Rail Pass",
+1593,
+1807,
+45,
+7,
+8,
+4,
+13.1
+],
+[
+"2026-12-29T15:26",
+"Day trips from Sapporo: 2 plans to skip in winter",
+977,
+1102,
+16,
+6,
+10,
+0,
+9.3
+],
+[
+"2026-12-29T11:52",
+"In Harajuku, see the shrine before the shops",
+523,
+574,
+10,
+1,
+2,
+0,
+7.1
+],
+[
+"2026-12-29T10:04",
+"Arima Onsen from Osaka: ¥650 bath or ¥7,920 lunch?",
+198,
+210,
+1,
+0,
+2,
+0,
+4.9
+],
+[
+"2026-12-29T08:17",
+"Dinner in Yokohama Chinatown? 37 min from Shibuya",
+697,
+788,
+5,
+2,
+7,
+2,
+7.3
+],
+[
+"2026-12-29T06:14",
+"3 mistakes tourists make at conveyor-belt sushi",
+1713,
+1893,
+5,
+2,
+7,
+0,
+13.2
+],
+[
+"2026-12-29T04:30",
+"Kyoto kimono rentals go back by 5:30 pm",
+305,
+335,
+1,
+1,
+2,
+0,
+5.8
+],
+[
+"2026-12-29T02:43",
+"Gifts in Osaka? 2 food halls, 1 stop apart",
+1691,
+1954,
+40,
+10,
+14,
+4,
+10.3
+],
+[
+"2026-12-29T01:09",
+"At Fushimi Inari, keep climbing past the first gates",
+754,
+858,
+10,
+3,
+3,
+0,
+9.8
+],
+[
+"2026-12-28T23:32",
+"Is a Shinjuku food tour worth it?",
+246,
+280,
+2,
+0,
+0,
+0,
+4.9
+],
+[
+"2026-12-28T20:23",
+"Osaka at sunset: Umeda Sky or Harukas?",
+365,
+409,
+5,
+0,
+2,
+0,
+6.6
+],
+[
+"2026-12-28T18:54",
+"Kusatsu hot springs? Take the ¥4,000 bus",
+270,
+292,
+2,
+2,
+0,
+0,
+4.6
+],
+[
+"2026-12-28T17:14",
+"Shibuya Sky sold out? Try Tokyo City View",
+286,
+312,
+2,
+1,
+1,
+0,
+5.8
+],
+[
+"2026-12-28T15:29",
+"Dotonbori by boat: is ¥2,000 worth it?",
+252,
+282,
+2,
+0,
+0,
+0,
+4.9
+],
+[
+"2026-12-28T13:32",
+"3 mistakes tourists make on Tokyo's trains",
+1639,
+1882,
+25,
+3,
+18,
+0,
+12.1
+],
+[
+"2026-12-28T11:51",
+"Ghibli Museum tickets? On sale the 10th",
+1331,
+1512,
+28,
+5,
+9,
+0,
+6.7
+],
+[
+"2026-12-28T10:03",
+"Some Osaka hotels say \"near Namba\". BUT which Namba?",
+1833,
+2100,
+38,
+9,
+14,
+6,
+10.3
+]
+],
+"fb_posts": [
+[
+"2026-12-31T10:10",
+"First trip to Kyoto? 3 things to know before you go",
+1,
+0,
+30,
+0,
+"Reel"
+],
+[
+"2026-12-31T06:19",
+"Arashiyama: 3 things to know before you go",
+0,
+0,
+51,
+0,
+"Reel"
+],
+[
+"2026-12-31T01:09",
+"A Tokyo hot spring, open till 9 am",
+1,
+0,
+47,
+0,
+"Reel"
+],
+[
+"2026-12-30T17:21",
+"Packed vs worth it: Sapporo food",
+0,
+0,
+370,
+5,
+"Reel"
+],
+[
+"2026-12-30T15:27",
+"Tokyo in winter? Give it 5 days",
+0,
+0,
+208,
+2,
+"Reel"
+],
+[
+"2026-12-30T10:11",
+"Daimaru Sapporo food hall? 2 sale days to know",
+1,
+0,
+426,
+7,
+"Reel"
+],
+[
+"2026-12-30T06:15",
+"Sapporo in January? 2 things that changed",
+0,
+0,
+151,
+0,
+"Reel"
+],
+[
+"2026-12-30T00:42",
+"Renting skis in Niseko? 3 things to know first",
+1,
+0,
+143,
+0,
+"Reel"
+],
+[
+"2026-12-29T23:39",
+"Renting skis in Niseko? What it costs per day",
+0,
+0,
+124,
+0,
+"Reel"
+],
+[
+"2026-12-29T10:05",
+"Arima Onsen from Osaka: ¥650 bath or ¥7,920 lunch?",
+0,
+0,
+82,
+1,
+"Reel"
+],
+[
+"2026-12-29T05:27",
+"A dorayaki with butter inside, sold only at Isetan Shinjuku.",
+0,
+0,
+3,
+0,
+"practical-with-link · fb-isetan-2"
+],
+[
+"2026-12-29T04:31",
+"Kyoto kimono rentals go back by 5:30 pm",
+0,
+0,
+104,
+0,
+"Reel"
+],
+[
+"2026-12-28T23:33",
+"Is a Shinjuku food tour worth it?",
+0,
+0,
+141,
+0,
+"Reel"
+],
+[
+"2026-12-28T10:04",
+"Which Namba?",
+0,
+0,
+220,
+0,
+"Reel"
+],
+[
+"2026-12-28T05:28",
+"Fushimi Inari first stretch (fb-inari-2)",
+0,
+0,
+15,
+0,
+"practical-with-link · fb-inari-2"
+],
+[
+"2026-12-28T02:50",
+"Your USJ ticket won't get you into Mario",
+0,
+0,
+268,
+0,
+"Reel"
+]
+],
+"fb_reels": [
+[
+"2026-12-31T10:10",
+"First trip to Kyoto? 3 things",
+28,
+2.7
+],
+[
+"2026-12-31T06:19",
+"Arashiyama: 3 things",
+48,
+7.4
+],
+[
+"2026-12-31T01:09",
+"A Tokyo hot spring, open till 9 am",
+44,
+2.7
+],
+[
+"2026-12-30T17:20",
+"Packed vs worth it: Sapporo food",
+355,
+5.2
+],
+[
+"2026-12-30T15:26",
+"Tokyo in winter? Give it 5 days",
+197,
+2.7
+],
+[
+"2026-12-30T10:10",
+"Daimaru Sapporo food hall",
+389,
+7.8
+],
+[
+"2026-12-30T06:15",
+"Sapporo in January? 2 things that changed",
+145,
+5.9
+],
+[
+"2026-12-30T00:41",
+"Renting skis in Niseko? 3 things",
+135,
+3.2
+],
+[
+"2026-12-29T23:38",
+"Renting skis in Niseko? cost per day",
+114,
+4.7
+],
+[
+"2026-12-29T10:04",
+"Arima Onsen",
+77,
+3.0
+],
+[
+"2026-12-29T04:31",
+"Kyoto kimono",
+96,
+4.4
+],
+[
+"2026-12-28T23:32",
+"Shinjuku food tour",
+133,
+3.3
+],
+[
+"2026-12-28T10:03",
+"Which Namba?",
+200,
+5.6
+],
+[
+"2026-12-28T02:50",
+"USJ Mario",
+252,
+3.7
+],
+[
+"2026-12-26T23:32",
+"3 mistakes bullet train",
+274,
+9.6
+],
+[
+"2026-12-26T18:53",
+"Nagoya skip 3",
+312,
+7.2
+]
+],
+"ga4_2026_12_30": {
+"sessions": 29,
+"engaged": 21,
+"avg_engagement": "1m13s",
+"key_events": 0,
+"channels": {
+"Organic Social": [
+14,
+"3s"
+],
+"Direct": [
+9,
+"17s"
+],
+"AI Assistant": [
+5,
+"35s"
+],
+"Organic Search": [
+1,
+"2m58s"
+],
+"Unassigned": [
+1,
+"26m11s"
+]
+}
+},
+"cloudflare": "not read (dashboard signed out in the built-in browser)"
+}
