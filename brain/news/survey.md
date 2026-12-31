@@ -62,3 +62,5 @@ Method tonight: one web search for a new big event (it returned only last year's
 6. 22:30 長大了，為什麼還住在爸媽家？ (share of adults living with parents: Korea, Japan, Taiwan, Europe official numbers).
 7. spare: fake liquor / methanol deaths (India, 37 dead in Dec 2026) as a safety topic; Cuba or ceasefire follow-up only if something big and new happens.
 Not proposed again: anything already made (see log.md), "controls get tighter" angle (12v), Taiwan as subject (12w a, held).
+
+### Ling answered 31 Dec 20:47: 1 no (not too much US), 2 no (too ordinary), 3 no, 4 yes if a real study stands behind it (verified), 5 needs a different angle, 6 no; new: women and earning series + marriage Reel. New plan: ideas.md "3 JAN PLAN (31 Dec 21:00)"; rule GUIDE 12x.

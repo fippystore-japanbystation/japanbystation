@@ -116,7 +116,14 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
-## 3 JAN PLAN (31 Dec 20:20): the six picks are in survey.md "ROUND 31 Dec 20:15"; verify every number at production (1 Jan 13:42 reminder). Next evening round: reminder 1 Jan 20:15.
+## 3 JAN PLAN (31 Dec 21:00, after Ling's answer 20:47; GUIDE 12x). Old picks 1, 2, 3, 6 are OUT. Numbers below were read on 31 Dec; re-open each source at production.
+- 10:00 WOMEN 1: 現在的女人，賺錢能力變了多少？ US Pew 2023 (one line only): husband main earner 55 %, about equal 29 %, wife main earner 16 %; 50 years ago husband 85 %. STILL TO FIND: Asian numbers (Taiwan DGBAS pay gap, Japan, Korea, Malaysia DOSM Gender Gap Index 2026, share of dual-income households). Malaysia women's participation 56.6 % record (Q4 2025), men 83.3 %; Putrajaya 79.7 %, Selangor 70.7 %.
+- 12:30 DEBT, new angle: 欠最多錢的家庭，住在最有錢的國家 (BIS Q4 2025, household debt / GDP: Switzerland 123.0, Australia 114.0, Canada 100.6, Netherlands 93.8, New Zealand 91.1, Korea 88.6, Thailand about 87). Twist: debt follows house prices and easy credit, not poverty; where it hurts is high debt with lower income (Thailand; check Malaysia). Check Taiwan and Malaysia numbers.
+- 15:00 WOMEN 2: 50、60 歲還在上班的女人，為什麼越來越多？ Japan women 55-64 employment rate 47.3 % (2001) -> 70.5 % (2024) (OECD via FRED). MOL Taiwan table 2025, women's participation: 50-54: Taiwan 69.5, Korea 70.6, Singapore 78.6, Japan 82.3; 55-59: Taiwan 50.2, Korea 67.3, Singapore 69.0, Japan 78.5; 60-64: Taiwan 30.2, Korea 58.0, Singapore 58.0, Japan 67.6. Taiwan men-women gap at 55-59 = 27.2 points; Taiwan women 45-64: 56.89 %, men 80.3 %. Why: find sources (pension age, care duties, longer life, labour shortage). 滿足感: find a survey; else say it as 我的看法.
+- 18:00 NATURE: 北極海冰底下，冬天也擠滿生命 (AWI, Nature Ecology & Evolution, press release 4 Dec 2026, MOSAiC: species-rich zooplankton to 50 m under the ice all year, even in the polar night; first eight-month series; plus Müller et al. 2026: ice ridges may hold up to 80 % of sea-ice algae). VERIFIED as real.
+- 20:30 MARRIAGE: 先生退休以後，太太的壓力為什麼變大？ Bertoni & Brunello (Japan, 2006 reform): husband's earlier retirement raises the chance that the wife reports stress symptoms; stronger for wives who have a job. Oshio 2021 (3,794 wives, 2005-2016): "limited relevance"; depends on the wife's own social life. So: NOT "seeing each other less = better marriage" as a fact; tell both, title as a question. Read both papers before writing.
+- 22:30 SIXTH: decide at the 1 Jan 09:15 report from one fresh news search; fallback = ocean census (1,121 new sea species mid-2025 to mid-2026, +54 %; published May 2026, so not news).
+
 
 ## STATE 31 Dec 19:56 (newest)
 - 2 Jan six on Facebook: 10:00 us-view-china (y), 12:30 living-alone, 15:00 china-view-us (e), 18:00 earth-water, 20:30 ai-wedding, 22:30 january-payslip. Old ceasefire + truce posts deleted. china-view-us cover: queued 19:40, confirm "cover set".
