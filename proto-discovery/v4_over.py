@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "naruto-whirlpools": "Sail Right Over the Naruto Whirlpools, Two Hours from Osaka",
+ "ise-jingu": "Cross the Uji Bridge into Ise Jingu, Japan's Most Sacred Shrine",
+ "toba-aquarium": "Meet Japan's Only Dugong and the Sea Otters at Toba Aquarium",
+ "suma-sea-world": "Feel the Splash as Orcas Leap at Kobe Suma Sea World",
+ "nippara-cave": "Walk 800 m Through Kanto's Largest Cave at Okutama",
+ "tomioka-silk-mill": "Watch Silk Reeled by Hand in Japan's First Modern Silk Mill",
+ "mishima-skywalk": "Walk Japan's Longest Suspension Bridge with Mt Fuji Ahead",
+ "shuzenji-onsen": "Stroll Shuzenji's Riverside Hot-Spring Town and Bamboo Path",
+ "ice-pavilion": "Walk Through a -20°C Ice Hall and Feel -41°C in Kamikawa",
  "yamazaki-distillery": "Visit the Birthplace of Japanese Whisky at Yamazaki, Between Osaka and Kyoto",
  "izushi": "Eat Soba on Little Plates Under Japan's Oldest Clock Tower in Izushi",
  "tatsuno": "Wander a Soy-Sauce Castle Town Half an Hour from Himeji",
@@ -345,6 +354,13 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "naruto-whirlpools": dict(walk="Under 1 min on foot from the Naruto Kanko-ko bus stop"),
+ "ise-jingu": dict(walk="Geku: about 5 min on foot from Ise-shi Station"),
+ "toba-aquarium": dict(walk="About 10 min on foot from Toba Station"),
+ "suma-sea-world": dict(walk="About 5 min on foot from JR Sumakaihinkoen Station"),
+ "nippara-cave": dict(walk="About 25 min on foot from the Higashi-Nippara bus stop (weekend and holiday buses)"),
+ "tomioka-silk-mill": dict(walk="About 15 min on foot from Joshu-Tomioka Station"),
+ "ice-pavilion": dict(walk="About 20 min on foot from JR Kamikawa Station"),
  "yamazaki-distillery": dict(walk="About 10 min on foot from JR Yamazaki or Hankyu Oyamazaki Station"),
  "izushi": dict(walk="About 6 min on foot from the Izushi bus stop to the castle ruins"),
  "tatsuno": dict(walk="20–30 min on foot from JR Hon-Tatsuno Station to the old town"),

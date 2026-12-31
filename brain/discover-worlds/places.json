@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "naruto-whirlpools":{"good_from": 9, "good_to": 16.3, "best": 11, "minutes": 150, "name": "Naruto whirlpools by boat", "area": "Naruto"},
+ "ise-jingu":{"good_from": 5, "good_to": 17, "best": 8, "minutes": 240, "name": "Ise Jingu", "area": "Ise"},
+ "toba-aquarium":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 120, "name": "Toba Aquarium", "area": "Toba"},
+ "suma-sea-world":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 180, "name": "Kobe Suma Sea World", "area": "Suma"},
  "yamazaki-distillery":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 90, "name": "Suntory Yamazaki Distillery", "area": "Yamazaki"},
  "izushi":{"good_from": 10, "good_to": 16, "best": 11, "minutes": 180, "name": "Izushi castle town", "area": "Toyooka"},
  "tatsuno":{"good_from": 10, "good_to": 16, "best": 10, "minutes": 180, "name": "Tatsuno old town", "area": "Tatsuno"},
@@ -114,6 +118,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "nippara-cave":{"good_from": 9, "good_to": 16, "best": 11, "minutes": 60, "name": "Nippara Limestone Caves", "area": "Okutama"},
+ "tomioka-silk-mill":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 120, "name": "Tomioka Silk Mill", "area": "Tomioka"},
+ "mishima-skywalk":{"good_from": 9, "good_to": 16.5, "best": 9, "minutes": 75, "name": "Mishima Skywalk", "area": "Mishima"},
+ "shuzenji-onsen":{"good_from": 10, "good_to": 20, "best": 15, "minutes": 180, "name": "Shuzenji Onsen", "area": "Izu"},
  "kidzania-tokyo":{"good_from": 9, "good_to": 16, "best": 9, "minutes": 360, "name": "KidZania Tokyo"},
  "moominvalley-park":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 300, "name": "Moominvalley Park", "area": "Hanno"},
  "kamogawa-sea-world":{"good_from": 9, "good_to": 14, "best": 10, "minutes": 300, "name": "Kamogawa Sea World", "area": "Kamogawa"},
@@ -193,6 +201,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "ice-pavilion":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 60, "name": "Hokkaido Ice Pavilion", "area": "Kamikawa"},
  "rusutsu":{"good_from": 9, "good_to": 19, "best": 9, "minutes": 480, "name": "Rusutsu Resort", "area": "Rusutsu"},
  "date-jidaimura":{"good_from": 9, "good_to": 14.5, "best": 10, "minutes": 150, "name": "Noboribetsu Date Jidaimura", "area": "Noboribetsu"},
  "sapporo-science-center":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 150, "name": "Sapporo Science Center", "area": "Shin-Sapporo"},

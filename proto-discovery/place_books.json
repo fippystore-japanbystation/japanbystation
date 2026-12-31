@@ -346,7 +346,16 @@
     "moominvalley-park": "-",
     "kamogawa-sea-world": "-",
     "mikasa": "-",
-    "rusutsu": "-"
+    "rusutsu": "-",
+    "naruto-whirlpools": "-",
+    "ise-jingu": "-",
+    "toba-aquarium": "-",
+    "suma-sea-world": "-",
+    "nippara-cave": "-",
+    "tomioka-silk-mill": "-",
+    "mishima-skywalk": "-",
+    "shuzenji-onsen": "-",
+    "ice-pavilion": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1584,6 +1593,51 @@
     },
     "ginza": {
       "t": "Ginza Station is on the Ginza, Marunouchi and Hibiya lines, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on across the city.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "toy-museum": {
+      "t": "The museum is about 5 minutes on foot from Exit 2 of Yotsuya-sanchome Station on the Marunouchi Line, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on across the city. Museum tickets are bought separately.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "harajuku-takeshita": {
+      "t": "Meiji-jingumae Station (Chiyoda and Fukutoshin lines) is a minute's walk from Harajuku, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on across the city.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "ueno-park": {
+      "t": "Ueno Station is on the Ginza and Hibiya subway lines as well as JR, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on across the city. The park's museums and zoo are paid separately.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "nmwa": {
+      "t": "The museum is in Ueno Park, and Ueno Station is on the Ginza and Hibiya subway lines as well as JR, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on across the city. Museum tickets are bought separately.",
+      "opts": [
+        [
+          "See the Tokyo Subway Ticket on Klook",
+          "https://japanbystation.com/go/klook/tokyo-subway-ticket"
+        ]
+      ]
+    },
+    "golden-gai": {
+      "t": "Shinjuku is on the Marunouchi, Shinjuku and Oedo subway lines, so the Tokyo Subway Ticket (Tokyo Metro and Toei lines for 24, 48 or 72 hours) gets you here and on across the city. Bars in Golden Gai are paid for on the spot.",
       "opts": [
         [
           "See the Tokyo Subway Ticket on Klook",
