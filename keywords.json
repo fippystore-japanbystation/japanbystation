@@ -914,24 +914,28 @@
  },
  "NIGHT": {
   "url": "https://japanbystation.com/osaka-night-owls",
-  "title": "Where to Stay in Osaka If You're Out Late",
+  "title": "Where to Stay in Osaka If You're Out Late: Namba, Tenma or Kyobashi",
   "teaser": {
    "lines": [
-    "Here's what we get into: The subway stops around midnight. Stay where you can walk home: Namba, Ura-Namba or Tenma.",
-    "A little of what's inside: The subway stops around midnight. Stay where you can walk home: Namba, Ura-Namba or Tenma.",
-    "What you'll find in there: The subway stops around midnight. Stay where you can walk home: Namba, Ura-Namba or Tenma."
+    "Here's what we get into: The subway stops just after midnight (Namba to Umeda 0:10). Sleep where you can walk home: Namba, Tenma or Kyobashi.",
+    "A little of what's inside: The subway stops just after midnight (Namba to Umeda 0:10). Sleep where you can walk home: Namba, Tenma or Kyobashi.",
+    "What you'll find in there: The subway stops just after midnight (Namba to Umeda 0:10). Sleep where you can walk home: Namba, Tenma or Kyobashi."
    ]
   },
-  "region": "osaka",
   "book": {
-   "text": "Still need a place to stay in Osaka? You can compare rooms for your dates in one search, with the map to check the walk to the station. It's on Expedia here if it helps:",
+   "text": "If it helps, here's the direct link on Klook to book an evening bar-hopping food tour in Osaka:",
    "lines": [
-    "Still need a place to stay in Osaka? You can compare rooms for your dates in one search, with the map to check the walk to the station. It's on Expedia here if it helps:",
-    "If you haven't booked your hotel in Osaka yet: one search shows the rooms for your dates, and you can sort them by price or area. It's on Expedia here if it helps:"
+    "If it helps, here's the direct link on Klook to book an evening bar-hopping food tour in Osaka:",
+    "Some people like to book an evening bar-hopping food tour in Osaka in advance, so here's the Klook link in case that's you:",
+    "In case you'd rather sort out an evening bar-hopping food tour in Osaka before the trip, this is the Klook link we'd use:",
+    "Not a must, but if you like having things booked ahead, an evening bar-hopping food tour in Osaka is on Klook here:",
+    "A small tip from us: booking an evening bar-hopping food tour in Osaka in advance means one less thing to figure out on the day. Here's the Klook link:",
+    "We get asked where to book an evening bar-hopping food tour in Osaka a lot, so here's the Klook link:",
+    "Whenever you're ready, an evening bar-hopping food tour in Osaka is on Klook here:"
    ],
-   "url": "https://japanbystation.com/go/expedia/osaka-hotels-by-budget",
-   "partner": "hotel"
-  }
+   "url": "https://www.klook.com/en-US/activity/149852-local-bar-hopping-food-tour-in-osaka/"
+  },
+  "region": "osaka"
  },
  "LOCAL": {
   "url": "https://japanbystation.com/osaka-live-like-a-local",
