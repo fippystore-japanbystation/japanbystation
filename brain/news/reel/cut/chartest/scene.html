@@ -1,0 +1,32 @@
+<!doctype html><meta charset=utf8><style>body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script src=toon2.js></script><script>
+const cv=document.getElementById('c'),g=cv.getContext('2d');const toon=T2(g);
+const ol=(f,fill,lw=7)=>{g.beginPath();f();g.fillStyle=fill;g.fill();g.strokeStyle=OL;g.lineWidth=lw;g.stroke()};
+const tx=(s,x,y,sz,fill,st,a=1)=>{g.globalAlpha=a;g.font=`900 ${sz}px "Noto Sans CJK TC","Noto Sans CJK SC",sans-serif`;g.textAlign='center';g.lineJoin='round';g.lineWidth=sz*.22;g.strokeStyle=st;g.strokeText(s,x,y);g.fillStyle=fill;g.fillText(s,x,y);g.globalAlpha=1};
+function room(t){g.lineJoin='round';g.lineCap='round';
+ let gr=g.createLinearGradient(0,0,0,1300);gr.addColorStop(0,'#fff1cf');gr.addColorStop(1,'#ffe2b0');g.fillStyle=gr;g.fillRect(0,0,1080,1300);
+ ol(()=>g.roundRect(640,470,360,420,14),'#ffd9a0');let sk=g.createLinearGradient(0,480,0,880);sk.addColorStop(0,'#7fc4ff');sk.addColorStop(.7,'#ffd0a0');sk.addColorStop(1,'#ffb070');g.fillStyle=sk;g.fillRect(656,486,328,388);
+ g.fillStyle='#fff6c8';g.beginPath();g.arc(900,800+t*3,46,0,7);g.fill();g.fillStyle='rgba(255,255,255,.8)';const cx=700+((t*14)%240);g.save();g.beginPath();g.rect(656,486,328,388);g.clip();g.beginPath();g.ellipse(cx,580,60,20,0,0,7);g.ellipse(cx+50,566,44,18,0,0,7);g.fill();g.restore();
+ g.strokeStyle=OL;g.lineWidth=7;g.strokeRect(656,486,328,388);g.beginPath();g.moveTo(820,486);g.lineTo(820,874);g.stroke();
+ const sway=Math.sin(t*1.3)*8;ol(()=>{g.moveTo(610,450);g.lineTo(700,450);g.quadraticCurveTo(690+sway,700,620+sway,900);g.lineTo(610,900);g.closePath()},'#ff9a7a');ol(()=>{g.moveTo(1030,450);g.lineTo(940,450);g.quadraticCurveTo(950+sway,700,1020+sway,900);g.lineTo(1030,900);g.closePath()},'#ff9a7a');
+ ol(()=>g.roundRect(110,520,210,160,10),'#ffffff');g.fillStyle='#8fd0a8';g.fillRect(126,536,178,128);g.fillStyle='#ffd45e';g.beginPath();g.arc(260,580,22,0,7);g.fill();g.fillStyle='#5aa87a';g.beginPath();g.moveTo(126,664);g.lineTo(190,590);g.lineTo(250,664);g.fill();
+ ol(()=>g.arc(450,590,54,0,7),'#ffffff');g.strokeStyle=OL;g.lineWidth=6;g.beginPath();g.moveTo(450,590);g.lineTo(450,556);g.moveTo(450,590);g.lineTo(450+Math.cos(t*.8)*30,590+Math.sin(t*.8)*30);g.stroke();
+ gr=g.createLinearGradient(0,1300,0,1920);gr.addColorStop(0,'#e8b47a');gr.addColorStop(1,'#d09a5e');g.fillStyle=gr;g.fillRect(0,1300,1080,620);g.strokeStyle=OL;g.lineWidth=7;g.beginPath();g.moveTo(0,1300);g.lineTo(1080,1300);g.stroke();
+ ol(()=>g.ellipse(540,1440,430,84,0,0,7),'#7fc8e8');g.strokeStyle='rgba(255,255,255,.7)';g.lineWidth=8;g.beginPath();g.ellipse(540,1440,350,60,0,0,7);g.stroke();
+ ol(()=>g.roundRect(60,1010,470,250,[60,60,20,20]),'#8fa6d8');ol(()=>g.roundRect(30,1120,110,190,34),'#7d94c8');ol(()=>g.roundRect(450,1120,110,190,34),'#7d94c8');ol(()=>g.roundRect(120,1160,350,120,24),'#a8bce8');ol(()=>g.roundRect(170,1090,120,100,22),'#ffd45e');
+ g.fillStyle=OL;g.fillRect(90,1300,26,36);g.fillRect(480,1300,26,36);
+ ol(()=>{g.moveTo(930,1330);g.lineTo(1030,1330);g.lineTo(1014,1440);g.lineTo(946,1440);g.closePath()},'#e07a4a');
+ [[-.9,150],[-.4,190],[0,210],[.45,180],[.9,140]].forEach(([a,l],i)=>{g.save();g.translate(980,1330);g.rotate(a+Math.sin(t*1.6+i)*.04);ol(()=>{g.moveTo(0,0);g.quadraticCurveTo(-44,-l*.55,0,-l);g.quadraticCurveTo(44,-l*.55,0,0)},'#4ab86a',6);g.restore()})}
+function frame(t){g.clearRect(0,0,1080,1920);room(t);
+ const k=ease((t-.5)/1.0),r=ease((t-2.0)/.8);   // k: he lifts the cup; r: she looks up, softens, reaches
+ // she: tired, bag in far hand; then lifts head and reaches for the cup
+ toon(745,1420,1.28,{sex:'f',dir:-1,t,mood:'tired',skirt:1,top:'#f2b030',bot:'#2f3b63',lean:lerp(.05,.0,r),tilt:lerp(.12,-.02,r),lid:lerp(.55,.12,r),brow:lerp(-1,-.3,r),smile:lerp(-1,1,r),back:1,
+  ra:[[24,74],[30,146]],rk:'grip',rh:(H)=>{ol(()=>g.roundRect(H[0]-46,H[1]+22,92,76,12),'#c8683a');g.strokeStyle=OL;g.lineWidth=7;g.beginPath();g.arc(H[0],H[1]+24,26,3.14,0);g.stroke()},
+  la:[lp([-24,74],[-44,84],r),lp([-28,148],[-92,64],r)],lk:r>.5?'open':'relax'});
+ // he: relaxed, then offers the cup with a bent arm; other hand open
+ toon(330,1420,1.28,{sex:'m',dir:1,t,mood:'care',short:1,glasses:1,top:'#3aa89a',bot:'#4a4f66',lean:lerp(0,.05,k),tilt:lerp(0,.05,k),
+  la:[[-26,74],[-34,146]],lk:'relax',
+  ra:[lp([22,78],[62,84],k),lp([26,148],[128,44],k)],rk:'grip',rh:(H,a)=>{g.save();g.translate(H[0]+14,H[1]-6);ol(()=>g.roundRect(-4,-50,54,56,[5,5,16,16]),'#ffffff',6);g.strokeStyle=OL;g.lineWidth=6;g.beginPath();g.arc(52,-22,14,-1.4,1.4);g.stroke();g.strokeStyle='rgba(255,255,255,.9)';g.lineWidth=6;[0,1].forEach(i=>{const ph=t*2.4+i;g.beginPath();g.moveTo(12+i*20,-62);g.quadraticCurveTo(24+i*20+Math.sin(ph)*8,-80,10+i*20,-100-Math.sin(ph)*4);g.stroke()});g.restore()}});
+ tx('現在的女人',540,230,104,'#ffffff','#1b1b26');tx('賺錢能力變了多少？',540,360,92,'#ffd42a','#1b1b26');
+ tx('「你今天累不累？」',540,1640,84,'#ffffff','#1b1b26',ease((t-1.0)/.4))}
+frame(+(new URLSearchParams(location.search).get('t')||3.2));
+</script>
