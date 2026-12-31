@@ -116,6 +116,8 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## CHANGE 31 Dec 21:50 (GUIDE 12y, 12z, 12za): only ONE women-series Reel on 3 Jan (10:00, script 1 v3 in drafts/women-series-0103.md, opening S); scripts 2 and 3 move to 4 Jan and 5 Jan, men's angle 6 Jan. So 3 Jan = women 1 + debt (12:30) + Arctic (18:00) + THREE more to pick at the 1 Jan 09:15 report (fresh news search first; nature / science with a real study; no 'ordinary' topics, not too much US) and tell Ling the list there. Opening test: mark S / Q.
+
 ## 3 JAN PLAN (31 Dec 21:00, after Ling's answer 20:47; GUIDE 12x). Old picks 1, 2, 3, 6 are OUT. Numbers below were read on 31 Dec; re-open each source at production.
 - 10:00 WOMEN 1: 現在的女人，賺錢能力變了多少？ US Pew 2023 (one line only): husband main earner 55 %, about equal 29 %, wife main earner 16 %; 50 years ago husband 85 %. STILL TO FIND: Asian numbers (Taiwan DGBAS pay gap, Japan, Korea, Malaysia DOSM Gender Gap Index 2026, share of dual-income households). Malaysia women's participation 56.6 % record (Q4 2025), men 83.3 %; Putrajaya 79.7 %, Selangor 70.7 %.
 - 12:30 DEBT, new angle: 欠最多錢的家庭，住在最有錢的國家 (BIS Q4 2025, household debt / GDP: Switzerland 123.0, Australia 114.0, Canada 100.6, Netherlands 93.8, New Zealand 91.1, Korea 88.6, Thailand about 87). Twist: debt follows house prices and easy credit, not poverty; where it hurts is high debt with lower income (Thailand; check Malaysia). Check Taiwan and Malaysia numbers.

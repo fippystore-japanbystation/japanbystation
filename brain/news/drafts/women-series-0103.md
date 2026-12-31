@@ -122,3 +122,6 @@ VERIFY: line 06 second half (time-use survey) or soften to 「很多家庭是這
 # Openings of scripts 2 and 3 changed to direct statements (31 Dec 21:40, Ling 21:33: "对的是这类型的。同样其他的尽快进入重点…这是一个概念，你可以参考一下，做一个比较")
 Script 2 lines 01-02 become: 01 五十幾歲、六十歲還在上班的女人，越來越多。很多人以為是缺錢，這只對了一半。
 Script 3 lines 01-02 become: 01 我覺得，現在的夫妻見面越多，爭執越多。  Lines 09-10 become: 所以我的看法還是那一句：見面多，爭執就多，慢慢就傷到感情。
+
+# 31 Dec 21:50 (Ling 21:43): script 3 opening WITHOUT 「我覺得」: 01 現在的夫妻，見面越多，爭執越多。  ONE series Reel a day (3 Jan = script 1, 4 Jan = script 2, 5 Jan = script 3, 6 Jan = first MEN's angle).
+Men's angle candidates (data still to find): (a) 男人從小只被教一件事：把錢賺回來 (b) 太太賺得比較多，先生心裡怎麼想 (c) 男人退休以後，為什麼常常不知道要做什麼.
