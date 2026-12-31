@@ -27,6 +27,7 @@
 "tokyo-dome-attractions": {"tx": ["An amusement park next to Tokyo Dome, in central Tokyo.", "Ride a coaster that winds through the buildings, and a ferris wheel with no centre.", "Free entry, rides ¥600–1,800. 1 min from Korakuen Station."]},
 "date-jidaimura": {"tx": ["A rebuilt Edo-period town near Noboribetsu Onsen.", "Watch ninja shows and oiran dancers, then try shuriken throwing.", "Adults ¥3,300, kids ¥1,700. About 6 min by taxi from JR Noboribetsu."]},
 "karuizawa-prince-snow": {"hide": ["how"]},
+"shimokitazawa-tengu": {"hide": ["about"]},
 "kaiyodo-miraiza": {"tx": ["A museum of more than 3,000 figures by Kaiyodo, in front of Osaka Castle's keep.", "Heroes, monsters, anime characters and animals fill ten themed areas. The shop has a big capsule-toy corner.", "Adults ¥1,000, free with the Osaka Amazing Pass. Closing days are irregular."]},
 "keitakuen": {"tx": ["A quiet pond garden in Tennoji Park, made for the Sumitomo merchant family.", "Walk round the pond on stepping stones and bridges, past a teahouse and wooded hills.", "Adults ¥300, free with the Osaka Amazing Pass. Closed Mondays; 5 min from Tennoji Station."]},
 "nagai-botanical-garden": {"tx": ["A big botanical garden in south Osaka, about 24 hectares round a large pond.", "About 1,200 kinds of plants grow in eleven themed gardens. Allow about an hour.", "Adults ¥300, kids free, free with the Osaka Amazing Pass. Closed Mondays."]},

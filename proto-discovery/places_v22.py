@@ -196,9 +196,9 @@ add("farm-tomita", "Farm Tomita", "nature", "Furano", FB,
     av=A(price="Free", status="unverified", src=FB, events=[E("Lavender", "2027-07-01", "2027-07-31", "Mid-July is the safest bet", True)]))
 add("hinode-park", "Hinode Park, Kamifurano", "nature", "Furano", FB,
     "A hill covered in lavender with a view over the whole valley.",
-    "A hill in Kamifurano covered in lavender, with a view over the whole Furano valley. In 2025 it was in full bloom on 10 July, eleven days earlier than in 2026.",
+    "A hill in Kamifurano covered in lavender, with a view over the whole Furano valley. In 2026 it was in full bloom by 14 July and stayed good until about 25 July.",
     "1 hour", ["nature", "free", "photo", "summer"], al=["Hinode Park", "Kamifurano"], car=True,
-    av=A(price="Free", status="unverified", src=FB, events=[E("Lavender", "2027-07-01", "2027-07-25", "Full bloom 10 Jul 2025", True)]))
+    av=A(price="Free", status="unverified", src=FB, events=[E("Lavender", "2027-07-01", "2027-07-25", "Full bloom by 14 Jul in 2026", True)]))
 add("kurodake", "Kurodake Ropeway", "views", "Sounkyo", "sounkyo-ice-waterfall-festival-2027",
     "From Sounkyo village up to 1,300 m: the morning after the ice festival.",
     "If you stay the night in Sounkyo for the ice festival, the morning is for the Kurodake Ropeway, whose base station is in the village and which climbs to about 1,300 m.",

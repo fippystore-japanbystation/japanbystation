@@ -508,5 +508,55 @@
   "on": "2026-12-31",
   "url": "https://www.visit-hokkaido.jp/en/spot/detail_11445.html",
   "found": "ok (new place, written from this page)"
+ },
+ "fuji-q-highland": {
+  "on": "2026-12-31",
+  "url": "https://www.fujiq.jp/en/schedule/highland/202701/index.html",
+  "found": "ok: January hours and the six closed days match; ¥2,000 a big ride matches (fujiq.jp/en/ticket/attraction.html). Not read: One-Day Pass prices, 4 Feb"
+ },
+ "fukuoka-tower": {
+  "on": "2026-12-31",
+  "url": "https://www.fukuokatower.co.jp/charge/",
+  "found": "ok"
+ },
+ "kabukiza": {
+  "on": "2026-12-31",
+  "url": "https://www.kabuki-bito.jp/theaters/kabukiza/play/997/",
+  "found": "ok: 2–26 Jan 2027, no shows 8 and 18 Jan, 11:00 / 16:30, ¥5,000–20,000. Single-act price not on this page"
+ },
+ "kahaku": {
+  "on": "2026-12-31",
+  "url": "https://www.kahaku.go.jp/english/riyou/nyukan-annai/",
+  "found": "ok"
+ },
+ "kawazu": {
+  "on": "2026-12-31",
+  "url": "https://kankou.town.kawazu.shizuoka.jp/newevent/4766/",
+  "found": "ok: 6 Feb–7 Mar 2027 (37th). Light-up hours not on this page"
+ },
+ "kobe-lunar-new-year": {
+  "on": "2026-12-31",
+  "url": "https://www.nankinmachi.or.jp/news/detail/171",
+  "found": "ok: 7 and 11–14 Feb 2027; programme not out yet"
+ },
+ "maruyama-park": {
+  "on": "2026-12-31",
+  "url": "https://www.sapporo.travel/find/nature-and-parks/maruyama_park/",
+  "found": "ok: about 120 cherry trees; station and exit are not on this page"
+ },
+ "hinode-park": {
+  "on": "2026-12-31",
+  "url": "https://www.kamifurano.jp/nature/lav_besttime/",
+  "found": "WRONG: 2026 full bloom was by 14 July (100% on 14 and 21 July), not \"on 21 July\"; good to about 25 July is right. Fixed in the place, both lavender guides and facts.md"
+ },
+ "imperial-new-year": {
+  "on": "2026-12-31",
+  "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html",
+  "found": "ok: 2 Jan 2027, five appearances 10:10–14:20, Main Gate 9:30–14:10"
+ },
+ "midtown-ice-rink": {
+  "on": "2026-12-31",
+  "url": "https://www.tokyo-midtown.com/jp/event/8188/",
+  "found": "ok: to 23 Feb 2027, 11:00–21:00, closed 1 Jan, ¥2,300 to 3 Jan then ¥2,000, skates ¥500"
  }
 }
