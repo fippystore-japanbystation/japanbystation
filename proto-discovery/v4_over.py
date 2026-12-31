@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "yamazaki-distillery": "Visit the Birthplace of Japanese Whisky at Yamazaki, Between Osaka and Kyoto",
+ "izushi": "Eat Soba on Little Plates Under Japan's Oldest Clock Tower in Izushi",
+ "tatsuno": "Wander a Soy-Sauce Castle Town Half an Hour from Himeji",
+ "yunomine-onsen": "Take a Private Soak in Tsuboyu, the Only World Heritage Hot Spring",
+ "kidzania-tokyo": "Let the Kids Work as Firefighters and Pizza Chefs in KidZania's Mini City",
+ "moominvalley-park": "Walk Into the Moomin Stories by a Forest Lake in Hanno",
+ "kamogawa-sea-world": "Watch Orcas Leap by the Pacific at Kamogawa Sea World",
+ "mikasa": "Walk the Decks of Admiral Togo's 1902 Battleship in Yokosuka",
+ "rusutsu": "Ski Three Mountains of Powder, Then Under the Lights, at Rusutsu",
  "himeji-central-park": "Drive Past Lions on a Safari, Then Skate the Winter Rink, Near Himeji",
  "nijigen-no-mori": "Zipline Into the Mouth of a Life-Size Godzilla on Awaji Island",
  "sasayama": "Walk an Edo Castle Town of White Walls and Black-Bean Bread in Tamba",
@@ -336,6 +345,11 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "yamazaki-distillery": dict(walk="About 10 min on foot from JR Yamazaki or Hankyu Oyamazaki Station"),
+ "izushi": dict(walk="About 6 min on foot from the Izushi bus stop to the castle ruins"),
+ "tatsuno": dict(walk="20–30 min on foot from JR Hon-Tatsuno Station to the old town"),
+ "kidzania-tokyo": dict(walk="About 8 min on foot from Toyosu Station"),
+ "mikasa": dict(walk="About 15 min on foot from Keikyu Yokosuka-chuo Station"),
  "nijigen-no-mori": dict(walk="About 20 min on foot from the Nijigen no Mori (Highway Oasis) bus stop to the Godzilla attraction"),
  "sasayama": dict(walk="About 2 min on foot from the Nikai-machi bus stop; about 5 min to the Oshoin"),
  "tokyo-joypolis": dict(walk="About 2 min on foot from Odaiba-kaihinkoen Station; 5 min from Tokyo Teleport"),

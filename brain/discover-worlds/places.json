@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "yamazaki-distillery":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 90, "name": "Suntory Yamazaki Distillery", "area": "Yamazaki"},
+ "izushi":{"good_from": 10, "good_to": 16, "best": 11, "minutes": 180, "name": "Izushi castle town", "area": "Toyooka"},
+ "tatsuno":{"good_from": 10, "good_to": 16, "best": 10, "minutes": 180, "name": "Tatsuno old town", "area": "Tatsuno"},
+ "yunomine-onsen":{"good_from": 6, "good_to": 20, "best": 16, "minutes": 90, "name": "Yunomine Onsen", "area": "Kumano"},
  "himeji-central-park":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 300, "name": "Himeji Central Park", "area": "Himeji"},
  "nijigen-no-mori":{"good_from": 10, "good_to": 16, "best": 10, "minutes": 240, "name": "Nijigen no Mori", "area": "Awaji Island"},
  "sasayama":{"good_from": 9, "good_to": 16.5, "best": 10, "minutes": 180, "name": "Sasayama castle town", "area": "Tamba-Sasayama"},
@@ -110,6 +114,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "kidzania-tokyo":{"good_from": 9, "good_to": 16, "best": 9, "minutes": 360, "name": "KidZania Tokyo"},
+ "moominvalley-park":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 300, "name": "Moominvalley Park", "area": "Hanno"},
+ "kamogawa-sea-world":{"good_from": 9, "good_to": 14, "best": 10, "minutes": 300, "name": "Kamogawa Sea World", "area": "Kamogawa"},
+ "mikasa":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 90, "name": "Memorial Ship Mikasa", "area": "Yokosuka"},
  "tokyo-joypolis":{"good_from": 11, "good_to": 17.5, "best": 13, "minutes": 210, "name": "Tokyo Joypolis"},
  "yokohama-air-cabin":{"good_from": 10, "good_to": 20.5, "best": 16.5, "minutes": 30, "name": "Yokohama Air Cabin"},
  "yunessun":{"good_from": 10, "good_to": 16, "best": 13, "minutes": 150, "name": "Yunessun", "area": "Hakone"},
@@ -185,6 +193,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "rusutsu":{"good_from": 9, "good_to": 19, "best": 9, "minutes": 480, "name": "Rusutsu Resort", "area": "Rusutsu"},
  "date-jidaimura":{"good_from": 9, "good_to": 14.5, "best": 10, "minutes": 150, "name": "Noboribetsu Date Jidaimura", "area": "Noboribetsu"},
  "sapporo-science-center":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 150, "name": "Sapporo Science Center", "area": "Shin-Sapporo"},
  "furano-ski":{"good_from": 8.5, "good_to": 15, "best": 9, "minutes": 360, "name": "Furano ski", "area": "Furano"},
