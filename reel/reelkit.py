@@ -375,9 +375,14 @@ def render(spec, tj, wd, stills=False):
                 d.text((x0 + 8 + w1 + 14, y + 20), t2, font=f2, fill=al(INK, a))
         elif S[s].get("card") and not spec.get("stack"): card(d, lt, S[s]["card"])
         # Ling 30 Dec 19:14 "dm-early" test: after point 1, a small silent line "Full guide: comment DM" for about 2 s
-        if spec.get("dm_early") and len(order) > 3 and s == order[2] and lt < 2.2:
+        if spec.get("dm_early") and not spec.get("dm_strip") and len(order) > 3 and s == order[2] and lt < 2.2:
             a_ = ease(lt / .25) * min(1, (2.2 - lt) / .3); fe = F(36); te_ = "Full guide: comment DM"; we = fe.getlength(te_) + 56
             rr(d, (W/2 - we/2, 1500, W/2 + we/2, 1566), 33, al(CREAM, .94 * a_)); ctext(d, 1508, te_, fe, al(INK, a_))
+        # Ling 31 Dec 08:56 "dm-strip" test: ONE small silent line from ~3 s to the end, just above the pop captions
+        # (captions sit at y ~1170-1330, hook title ends above ~1070), no animation after it appears. Replaces the dm_early pill.
+        if spec.get("dm_strip") and t >= 3.0:
+            a_ = min(1, (t - 3.0) / .25); fe = F(32); te_ = spec.get("dm_strip_text", "Comment DM · full guide"); we = fe.getlength(te_) + 48
+            rr(d, (W/2 - we/2, 1092, W/2 + we/2, 1146), 27, al(CREAM, .92 * a_)); ctext(d, 1099, te_, fe, al(INK, a_))
         if spec.get("stack") and s != order[0]: stack(d, s, lt)
         if s != order[0] and lt < 0.12: d.rectangle((0, 0, W, H), fill=(255, 255, 255, int((0 if spec.get("punch", True) and s != order[-1] else 70) * (1 - lt / 0.12))))   # quick flash on every new part
         if s not in (order[0], order[-1]): vslabel(d, t)
