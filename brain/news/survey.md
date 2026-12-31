@@ -51,3 +51,14 @@ Not proposed: Cuba air strike (big, but war and politics; ask), Netanyahu house,
 
 30 Dec 18:56 Ling's answer to round 4: no 5 refused (job market), no 3 and no 4 dropped by the same rule; no 1 (AI audits research) wanted with a deeper analysis and his ending thought. No 2 (Korea leak) = my default for the 4th slot unless he says otherwise.
 First Instagram test 30 Dec 19:00 (method works): bbcnews bomb cyclone on the US East Coast, 3 dead, 1.1M in 14 h (about 2x usual); Romania bear festival 1.1M; pubity top 13.5M / 7.3M / 7M and interestingengineering 670K / 306K not opened yet (browser slow): read them in the 09:15 round.
+
+## ROUND 31 Dec 20:15 (evening) - picks for 3 Jan (Ling leaves topics to me since 31 Dec 09:05; tonight he shaped the direction himself: GUIDE 12v, 12w)
+Method tonight: one web search for a new big event (it returned only last year's New Year stories: nothing new and big found); no Instagram round (the morning round showed only local / cute outliers). EVERY number below is still to be verified at production (1 Jan 13:42).
+1. 10:00 全世界現在比較喜歡美國，還是中國？ = part 3 of the "who thinks what of whom" series WITHOUT Taiwan (12w a). Source to read: Pew Spring 2026 Global Attitudes ("Views of China and Xi Are Improving Globally", 15 Jul 2026, 37 countries) + Pew views of the US. FIRST CHOICE.
+2. 12:30 東西沒有變貴，只是變小了 (shrinkflation; people + household money; the resonance line is the title). Sources to find: official studies (US BLS, UK ONS), Korea's disclosure rule, France's shelf-label rule.
+3. 15:00 日本人怎麼看中國，中國人怎麼看日本 (Genron NPO yearly joint survey: real data on both sides). Only if the numbers are recent; else replace by no. 7.
+4. 18:00 nature: Arctic sea ice hides far more life than thought (AWI, Nature Ecology & Evolution, Dec 2026) - Antarctica did 2.4K at 14:15 and the moon 5.2K today, so nature works.
+5. 20:30 賺得比以前多，為什麼欠得更多？ (household debt: Korea, Malaysia, Taiwan official numbers; resonance: 新聞說景氣好，可是我的錢包不知道).
+6. 22:30 長大了，為什麼還住在爸媽家？ (share of adults living with parents: Korea, Japan, Taiwan, Europe official numbers).
+7. spare: fake liquor / methanol deaths (India, 37 dead in Dec 2026) as a safety topic; Cuba or ceasefire follow-up only if something big and new happens.
+Not proposed again: anything already made (see log.md), "controls get tighter" angle (12v), Taiwan as subject (12w a, held).
