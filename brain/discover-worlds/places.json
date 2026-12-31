@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "kawayu-senninburo":{"good_from": 7, "good_to": 21, "best": 10, "minutes": 90, "name": "Kawayu Onsen Sennin-buro", "area": "Kumano Hongu"},
+ "kumano-hongu-taisha":{"good_from": 8, "good_to": 16.5, "best": 9, "minutes": 90, "name": "Kumano Hongu Taisha", "area": "Kumano Hongu"},
+ "taiko-no-yu":{"good_from": 10, "good_to": 20, "best": 13, "minutes": 180, "name": "Arima Onsen Taiko no Yu", "area": "Arima"},
+ "okayama-korakuen":{"good_from": 8, "good_to": 16, "best": 9, "minutes": 120, "name": "Okayama Korakuen", "area": "Okayama"},
  "naruto-whirlpools":{"good_from": 9, "good_to": 16.3, "best": 11, "minutes": 150, "name": "Naruto whirlpools by boat", "area": "Naruto"},
  "ise-jingu":{"good_from": 5, "good_to": 17, "best": 8, "minutes": 240, "name": "Ise Jingu", "area": "Ise"},
  "toba-aquarium":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 120, "name": "Toba Aquarium", "area": "Toba"},
@@ -118,6 +122,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "hokokuji":{"good_from": 9, "good_to": 15.5, "best": 9, "minutes": 60, "name": "Hokokuji bamboo temple", "area": "Kamakura"},
+ "saiko-nenba":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 120, "name": "Saiko Iyashi no Sato Nenba", "area": "Lake Saiko"},
+ "hakone-glass-museum":{"good_from": 10, "good_to": 16, "best": 11, "minutes": 90, "name": "Hakone Venetian Glass Museum", "area": "Sengokuhara"},
+ "asakusa-engei-hall":{"good_from": 11.5, "good_to": 18, "best": 13, "minutes": 150, "name": "Asakusa Engei Hall", "area": "Asakusa"},
  "nippara-cave":{"good_from": 9, "good_to": 16, "best": 11, "minutes": 60, "name": "Nippara Limestone Caves", "area": "Okutama"},
  "tomioka-silk-mill":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 120, "name": "Tomioka Silk Mill", "area": "Tomioka"},
  "mishima-skywalk":{"good_from": 9, "good_to": 16.5, "best": 9, "minutes": 75, "name": "Mishima Skywalk", "area": "Mishima"},
@@ -201,6 +209,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "sl-fuyu-no-shitsugen":{"good_from": 11, "good_to": 11, "best": 11, "minutes": 280, "name": "SL Fuyu-no-Shitsugen steam train", "area": "Kushiro"},
  "ice-pavilion":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 60, "name": "Hokkaido Ice Pavilion", "area": "Kamikawa"},
  "rusutsu":{"good_from": 9, "good_to": 19, "best": 9, "minutes": 480, "name": "Rusutsu Resort", "area": "Rusutsu"},
  "date-jidaimura":{"good_from": 9, "good_to": 14.5, "best": 10, "minutes": 150, "name": "Noboribetsu Date Jidaimura", "area": "Noboribetsu"},

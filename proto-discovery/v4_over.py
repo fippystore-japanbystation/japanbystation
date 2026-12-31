@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "kawayu-senninburo": "Soak in a Hot River Big Enough for a Thousand at Kawayu Onsen",
+ "kumano-hongu-taisha": "Walk Under Japan's Largest Torii at Kumano Hongu Taisha",
+ "taiko-no-yu": "Spend a Warm Day in Arima's Gold and Silver Hot Springs at Taiko no Yu",
+ "okayama-korakuen": "Stroll One of Japan's Three Great Gardens, Castle Across the River, in Okayama",
+ "hokokuji": "Sip Matcha Inside a Grove of 2,000 Bamboo at Kamakura's Hokokuji",
+ "saiko-nenba": "Wander a Thatched-Roof Village Under Mt Fuji at Lake Saiko",
+ "hakone-glass-museum": "See Venetian Glass Sparkle in a Garden Facing Owakudani, Hakone",
+ "asakusa-engei-hall": "Watch Rakugo Storytellers in Asakusa's Old Comedy Theatre",
+ "sl-fuyu-no-shitsugen": "Ride a Stove-Warmed Steam Train Across the Frozen Kushiro Marsh",
  "naruto-whirlpools": "Sail Right Over the Naruto Whirlpools, Two Hours from Osaka",
  "ise-jingu": "Cross the Uji Bridge into Ise Jingu, Japan's Most Sacred Shrine",
  "toba-aquarium": "Meet Japan's Only Dugong and the Sea Otters at Toba Aquarium",
@@ -354,6 +363,14 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "kawayu-senninburo": dict(walk="At the river by the Kawayu Onsen bus stop"),
+ "kumano-hongu-taisha": dict(walk="Next to the Hongu Taisha-mae bus stop; Oyunohara a few minutes on foot"),
+ "taiko-no-yu": dict(walk="About 10 min on foot from Arima Onsen Station"),
+ "okayama-korakuen": dict(walk="About 10 min on foot from the Shiroshita tram stop"),
+ "hokokuji": dict(walk="About 3 min on foot from the Jomyoji bus stop"),
+ "saiko-nenba": dict(walk="At the Nenba stop of the retro sightseeing bus"),
+ "hakone-glass-museum": dict(walk="At the Hyoseki Hakone-garasunomori-mae bus stop"),
+ "asakusa-engei-hall": dict(walk="About 1 min on foot from Tsukuba Express Asakusa Station (Exit A1)"),
  "naruto-whirlpools": dict(walk="Under 1 min on foot from the Naruto Kanko-ko bus stop"),
  "ise-jingu": dict(walk="Geku: about 5 min on foot from Ise-shi Station"),
  "toba-aquarium": dict(walk="About 10 min on foot from Toba Station"),
