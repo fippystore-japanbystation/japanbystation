@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "kurashiki-bikan":{"good_from": 9.5, "good_to": 16.5, "best": 10, "minutes": 150, "name": "Kurashiki Bikan Historical Quarter", "area": "Kurashiki"},
+ "oriental-ceramics-museum":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 90, "name": "Museum of Oriental Ceramics", "area": "Nakanoshima"},
+ "shirahige-shrine":{"good_from": 9, "good_to": 16.5, "best": 15, "minutes": 45, "name": "Shirahige Shrine", "area": "Takashima"},
+ "hyogo-art-museum":{"good_from": 10, "good_to": 16.5, "best": 10, "minutes": 120, "name": "Hyogo Prefectural Museum of Art", "area": "HAT Kobe"},
  "kawayu-senninburo":{"good_from": 7, "good_to": 21, "best": 10, "minutes": 90, "name": "Kawayu Onsen Sennin-buro", "area": "Kumano Hongu"},
  "kumano-hongu-taisha":{"good_from": 8, "good_to": 16.5, "best": 9, "minutes": 90, "name": "Kumano Hongu Taisha", "area": "Kumano Hongu"},
  "taiko-no-yu":{"good_from": 10, "good_to": 20, "best": 13, "minutes": 180, "name": "Arima Onsen Taiko no Yu", "area": "Arima"},
@@ -122,6 +126,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "izu-shaboten-zoo":{"good_from": 9.5, "good_to": 14.5, "best": 10, "minutes": 180, "name": "Izu Shaboten Zoo", "area": "Izu Kogen"},
+ "sawara":{"good_from": 10, "good_to": 15.5, "best": 10, "minutes": 180, "name": "Sawara", "area": "Sawara"},
+ "fukuroda-falls":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 90, "name": "Fukuroda Falls", "area": "Daigo"},
+ "ushiku-daibutsu":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 120, "name": "Ushiku Daibutsu", "area": "Ushiku"},
  "hokokuji":{"good_from": 9, "good_to": 15.5, "best": 9, "minutes": 60, "name": "Hokokuji bamboo temple", "area": "Kamakura"},
  "saiko-nenba":{"good_from": 9.5, "good_to": 15.5, "best": 10, "minutes": 120, "name": "Saiko Iyashi no Sato Nenba", "area": "Lake Saiko"},
  "hakone-glass-museum":{"good_from": 10, "good_to": 16, "best": 11, "minutes": 90, "name": "Hakone Venetian Glass Museum", "area": "Sengokuhara"},

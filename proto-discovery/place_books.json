@@ -362,7 +362,15 @@
     "okayama-korakuen": "-",
     "hokokuji": "-",
     "asakusa-engei-hall": "-",
-    "sl-fuyu-no-shitsugen": "-"
+    "sl-fuyu-no-shitsugen": "-",
+    "kurashiki-bikan": "-",
+    "oriental-ceramics-museum": "-",
+    "shirahige-shrine": "-",
+    "hyogo-art-museum": "-",
+    "sawara": "-",
+    "fukuroda-falls": "-",
+    "ushiku-daibutsu": "-",
+    "banei-tokachi": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1703,6 +1711,42 @@
         [
           "See Goryokaku Tower tickets on Klook",
           "https://japanbystation.com/go/klook/goryokaku-tower"
+        ]
+      ]
+    },
+    "izu-shaboten-zoo": {
+      "t": "The JR TOKYO Wide Pass covers JR East trains and the whole Izu Kyuko line to Izu-Kogen, where the bus to the zoo leaves (the bus and zoo tickets are paid separately). It pays when you add a second trip within three days, such as Nikko or Kawaguchiko; for the zoo alone, compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "suma-sea-world": {
+      "t": "Kobe Suma Sea World is one of the attractions you can pick with the Have Fun in Kansai Pass (choose 3 or 6 attractions around Osaka, Kyoto and Kobe, used within one week).",
+      "opts": [
+        [
+          "See the Have Fun in Kansai Pass on Klook",
+          "https://japanbystation.com/go/klook/kansai-fun-pass"
+        ]
+      ]
+    },
+    "hokokuji": {
+      "t": "Coming from Tokyo with Enoshima on the same day? The digital Enoshima-Kamakura Freepass gives a round trip from Shinjuku and unlimited Enoden rides, which run to Kamakura Station, where the bus to Hokokuji leaves (the bus and temple are paid separately).",
+      "opts": [
+        [
+          "See the Freepass on Klook",
+          "https://japanbystation.com/go/klook/enoshima-kamakura-pass"
+        ]
+      ]
+    },
+    "aqua-park-shinagawa": {
+      "t": "General entry to Aqua Park Shinagawa is one of the activities in the Klook Pass Greater Tokyo, so it can be one of the places you pick if you're bundling several Tokyo sights.",
+      "opts": [
+        [
+          "See the Klook Pass Greater Tokyo",
+          "https://japanbystation.com/go/klook/klook-pass-tokyo"
         ]
       ]
     }

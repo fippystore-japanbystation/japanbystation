@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "kurashiki-bikan": "Drift Past White Storehouses on Kurashiki's Willow-Lined Canal",
+ "oriental-ceramics-museum": "See National-Treasure Tea Bowls in Natural Light at Osaka's Ceramics Museum",
+ "shirahige-shrine": "Watch the Sun Set Behind a Torii Standing in Lake Biwa at Shirahige Shrine",
+ "hyogo-art-museum": "Wander Tadao Ando's Concrete Art Museum on the Kobe Waterfront",
+ "izu-shaboten-zoo": "Watch Capybaras Soak in Their Winter Hot Bath at Izu Shaboten Zoo",
+ "sawara": "Glide by Boat Through Sawara, Chiba's 'Little Edo'",
+ "fukuroda-falls": "Face a 120 m Waterfall That Can Freeze White at Fukuroda Falls",
+ "ushiku-daibutsu": "Go Inside a 120 m Bronze Buddha at Ushiku Daibutsu",
+ "banei-tokachi": "Watch One-Ton Horses Haul Sleds Over Sand Hills at Banei Tokachi",
  "kawayu-senninburo": "Soak in a Hot River Big Enough for a Thousand at Kawayu Onsen",
  "kumano-hongu-taisha": "Walk Under Japan's Largest Torii at Kumano Hongu Taisha",
  "taiko-no-yu": "Spend a Warm Day in Arima's Gold and Silver Hot Springs at Taiko no Yu",
@@ -363,6 +372,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "kurashiki-bikan": dict(walk="About 10–15 min on foot from JR Kurashiki Station"),
+ "oriental-ceramics-museum": dict(walk="Next to Exit 1 of Naniwabashi Station; 5 min on foot from Yodoyabashi or Kitahama"),
+ "shirahige-shrine": dict(walk="By the Shirahige-jinja-mae bus stop; about 40 min on foot from Omi-Takashima Station"),
+ "hyogo-art-museum": dict(walk="About 8 min on foot from Hanshin Iwaya Station; 10 min from JR Nada"),
+ "izu-shaboten-zoo": dict(walk="By bus: about 20 min from Izu-Kogen Station"),
+ "sawara": dict(walk="About 15 min on foot from JR Sawara Station"),
+ "fukuroda-falls": dict(walk="About 10 min on foot from the Takimoto bus stop"),
+ "ushiku-daibutsu": dict(walk="By bus: 20–30 min from JR Ushiku Station (east exit, stop 2)"),
+ "banei-tokachi": dict(walk="By the Keibajo bus stop"),
  "kawayu-senninburo": dict(walk="At the river by the Kawayu Onsen bus stop"),
  "kumano-hongu-taisha": dict(walk="Next to the Hongu Taisha-mae bus stop; Oyunohara a few minutes on foot"),
  "taiko-no-yu": dict(walk="About 10 min on foot from Arima Onsen Station"),
