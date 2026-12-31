@@ -1,0 +1,7 @@
+import {chromium} from '/home/claude/cut/web/node_modules/playwright-core/index.mjs';import http from 'http';import fs from 'fs';import path from 'path';
+const [,,ts,out]=process.argv;const srv=http.createServer((q,r)=>{const f=path.join('/home/claude/cut/bg3d',q.url.split('?')[0]);fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.js')?'text/javascript':'text/html'});r.end(d)})}).listen(0);
+const B=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await B.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()=='error'||m.type()=='warning')console.log(m.text().slice(0,400))});
+await p.goto(`http://localhost:${srv.address().port}/index.html`);await p.waitForFunction('window.ready',null,{timeout:120000});
+const T0=Date.now();const list=ts.includes(':')?(()=>{const[a,b]=ts.split(':').map(Number);return Array.from({length:b-a},(_,i)=>a+i)})():ts.split(',').map(x=>Math.round(x*30));fs.mkdirSync(out,{recursive:true});
+for(const f of list){const n=`${out}/${String(f).padStart(4,'0')}.jpg`;if(fs.existsSync(n))continue;const d=await p.evaluate(t=>{frame(t);return document.querySelector('canvas').toDataURL('image/jpeg',.95)},f/30);fs.writeFileSync(n,Buffer.from(d.slice(23),'base64'))}
+console.log('ok',list.length,Date.now()-T0);await B.close();process.exit(0);
