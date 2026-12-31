@@ -116,6 +116,12 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## STATE 31 Dec 19:56 (newest)
+- 2 Jan six on Facebook: 10:00 us-view-china (y), 12:30 living-alone, 15:00 china-view-us (e), 18:00 earth-water, 20:30 ai-wedding, 22:30 january-payslip. Old ceasefire + truce posts deleted. china-view-us cover: queued 19:40, confirm "cover set".
+- Held: Taiwan z / l (script, scenes, caption ready; not voiced). dl.sh is NOT running.
+- 3 Jan needs SIX new Reels (the 13:42 reminder on 1 Jan; tonight 20:15 survey picks topics). Use a resonance line where an honest one exists.
+- Today's first numbers: moon 5.2K, Antarctica 2.4K (14:15 can work with a nature topic), water 277.
+
 ## RESONANCE LINES (12w c) - bank; use one per Reel, write new ones in the same spirit
 - 每次漲價都有理由，事情過去，價格卻很少回來。(El Niño food Reel, worked)
 - 說歸說，價錢差夠多，手還是很誠實。(Made in China, 2 Jan 10:00)

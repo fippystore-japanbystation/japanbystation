@@ -47,10 +47,10 @@ REEL STYLE TEST (numbers about 24 h after publishing; 26 Dec 18:00 is a warm-up,
 | 29 Dec 14:15 | cinematic 2D animation | Neuralink, games by thought (moved) | 255 (19 h) | 216 | 145 | 21 s | | 6 / 0 / 1 |
 | 29 Dec 18:00 | cinematic 2D animation | AI is short of electricians (surprise; survey pick) | 1,703 (15 h) | 1,414 | 905 | 26 s | | 20 / 0 / 6 |
 | 29 Dec 20:30 | cinematic 2D animation | malls become places to eat (warm) | 364 (13 h) | 337 | 182 | 15 s | | 4 / 0 / 0 |
-| 30 Dec 10:00 | cinematic 2D animation | | | | | | | |
-| 30 Dec 14:15 | cinematic 2D animation | | | | | | | |
-| 30 Dec 18:00 | cinematic 2D animation | | | | | | | |
-| 30 Dec 20:30 | cinematic 2D animation | | | | | | | |
+| 30 Dec 10:00 | cinematic 2D animation | one-person company | 23 (23 h) | | | | | |
+| 30 Dec 14:15 | cinematic 2D animation | AI models | 31 (19 h) | | | | | |
+| 30 Dec 18:00 | cinematic 2D animation | food after El Niño v2 (worry, household money) | 10,833 (15 h) | 9,042 | | 29 s | | 224 engagement / follows 46; 1-minute views 1,843 |
+| 30 Dec 20:30 | cinematic 2D animation | weight-loss drug approved | 18 (12 h) | 14 | | 38 s | | not distributed |
 Rule change Ling 26 Dec 17:19: 4 Reels a day, all textured paper cut-out for 4 days, no more full 3D.
 Reels 27 Dec (changed 26 Dec 18:35 after Ling's answers): 10:00 US tracker law for AI chips, Trump says he will sign (cause-and-effect; Al Jazeera, Yahoo News, Reuters); 14:15 AI experts quit (TechCrunch, no robots); 18:00 US shares fell almost 12% and came back (quick report; AP, Quartz, TheStreet, US Bank, Barrington); 20:30 OpenAI/SoftBank data centre funding paused (cinematic). Ford rehire and Musk wealth NOT chosen by Ling; Ford moved to 20 Jan 2027 14:00.
 
@@ -279,3 +279,7 @@ COMMENT LOG 31 Dec 17:32 Food Reel: 1 reply, 1 like; Electrician Reel: 1 reply (
 
 31 Dec 19:41 CHINA VIEW OF THE US Reel (2 Jan 15:00, part 2, letter e, 93.4 s, 13 segments) queued + cover queued; it REPLACES trade-truce-chips (Ling: "这个不要说管更严的话了"). SELF REVIEW (12r): first second = both flags on a bright red sky over a crowd, the green line of part 1 and then a flat yellow line, title names it; the answer to the opening question by 5 s (幾乎沒有變), strongest facts by 26 s (32 of 100, almost three quarters see a threat, Taiwan 83 % / trade 80 %); twist 31-41 s = 34-44 % (the other side of the same survey: 73 % want trade cooperation; resonance line 不喜歡你，但還是想跟你做生意); Tsinghua people-vs-government numbers, then "both sides are alike, the direction differs"; answer in the last third; numbers = China Pulse (Carter Center + Emory) Q2 2026 and Mar 2026 report, Tsinghua CISS 2025, read 31 Dec; survey data only, no judgement of either government; 我的看法 spoken (76 s); 8 of 13 scenes bright; frames differ 0.5 s apart. Align: no line below 0.9.
 31 Dec 19:41 TAIWAN Reels z and l (parts 3 and 4): HELD, not voiced (dl.sh stopped after e), per 12w a.
+
+31 Dec 19:55 REEL STYLE TEST closed (reminder of 18:37). RESULT: paper cut-out (6 Reels, 27-28 Dec): 1 to 232 views, median 5. Cinematic 2D (10 Reels, 27-30 Dec): 18 to 100,941 views, median about 310; four above 1,000 (El Niño 100.9K, food after El Niño 10.8K, planet 6.9K, electricians 1.7K). The two groups did not get the same topics, so the size of the gap is not proven, but no paper cut-out Reel was distributed at all and none kept viewers past 28 s, so there is no reason to go back. DECISION (mine, Ling left it to me): cinematic 2D stays the only style; the effort goes into topic (nature / household money / people), the first second, and a resonance line where an honest one exists (12w c).
+31 Dec 19:50 TODAY so far (content library): 10:00 moon 5,237 views / 3,845 viewers / avg 30 s / 12 follows (9.8 h); 14:15 Antarctica 2,357 / 1,652 / 31 s / 4 follows (5.6 h) = the first 14:15 Reel above 300; 16:00 water 277 / 245 / 16 s (3.8 h); 18:00 heat-2027 14 (1.8 h, too early). Followers 1.1K (public Page).
+31 Dec 19:52 DELETED on Facebook (scheduled, never published, replaced; 12h): 2 Jan 10:00 ceasefire-48h and 2 Jan 15:00 trade-truce-chips. Scheduled list checked after: 2 Jan = 10:00 us-view-china, 12:30 living-alone, 15:00 china-view-us, 18:00 earth-water, 20:30 ai-wedding, 22:30 january-payslip; 1 Jan six unchanged. Switched back to Japan by Station, "Comment as Japan by Station" seen, tab closed.
