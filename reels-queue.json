@@ -2505,6 +2505,16 @@
    "not_before": "2027-01-04T10:00:00Z"
   },
   {
+   "slug": "shirakawa-go-light-up-2027-3-things-first",
+   "keyword": "SHIRAKAWAGO",
+   "video_url": "https://media.japanbystation-web.pages.dev/shirakawa-go-light-up-2027-3-things-first.mp4",
+   "cover_url": "https://japanbystation.com/covers/shirakawa-go-light-up-2027-3-things-first.jpg",
+   "caption": "Shirakawa-go light-up 2027? 3 things to know first 🏮❄️\nJapan this winter\n\n1️⃣ Four fixed nights\nThe snow village lights up only on 11, 17, 24 and 31 January, 5:30–7:30 pm. No tickets are sold on the day: you go in with a tour seat or a night in the village, booked ahead.\n\n2️⃣ Tours from Takayama\nNohi Bus runs 3 courses from Takayama, from ¥13,000. Only Course B (¥16,000) gets you onto the observation deck for the famous view from above (about 20 minutes uphill on snow). Cancelled seats go back on sale online, so check more than once.\n\n3️⃣ Full? Go by day\nThe regular bus from Kanazawa takes about 75 minutes, ¥2,900 each way, and the village under snow is still the view. On light-up days arrive by 3:20 pm: from 3:30 a gate stops anyone without an event pass.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Shirakawa-go guide: every tour side by side.\n\n🎥 Video clips: Pexels. Photos: Jordy Meow (CC BY-SA 3.0), Yoshiyuki Ito (CC BY-SA 3.0), via Wikimedia Commons.\n\n#shirakawago #japanwinter #takayama #kanazawa #japantravel",
+   "v3": true,
+   "format": "list",
+   "test": "kbyg-orig"
+  },
+  {
    "slug": "you-queued-an-hour-was-it-worth-it",
    "keyword": "NIGHTWALKS",
    "video_url": "https://media.japanbystation-web.pages.dev/you-queued-an-hour-was-it-worth-it.mp4",
@@ -2546,21 +2556,22 @@
    "keyword": "JRPASS",
    "video_url": "https://media.japanbystation-web.pages.dev/rail-pass-before-you-know-the-route.mp4",
    "cover_url": "https://japanbystation.com/covers/rail-pass-before-you-know-the-route.jpg",
-   "caption": "Why do we buy the rail pass before the route?\n\nAlmost everyone planning Japan hears the same advice: get the rail pass. It sounds like the smart choice, so it gets bought first, and the trip is planned around it. But on the trip most people take, Tokyo to Kyoto, on to Osaka and back to Tokyo, single tickets come to about ¥28,000, and the 7-day pass now costs ¥50,000. To be fair, it does pay on bigger trips: go all the way to Fukuoka and back inside 7 days and it saves about ¥5,000, if you really ride all of it. So draw the route first, add up the long rides, and let the numbers decide.\n\nAre you a pass person, or a ticket-by-ticket person?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM, and we'll send our rail pass guide: 5 real routes, added up against the pass.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #japanrailpass #shinkansen #traveltips"
+   "caption": "Why do we buy the rail pass before the route?\n\nAlmost everyone planning Japan hears the same advice: get the rail pass. It sounds like the smart choice, so it gets bought first, and the trip is planned around it. But on the trip most people take, Tokyo to Kyoto, on to Osaka and back to Tokyo, single tickets come to about ¥28,000, and the 7-day pass now costs ¥50,000. To be fair, it does pay on bigger trips: go all the way to Fukuoka and back inside 7 days and it saves about ¥5,000, if you really ride all of it. So draw the route first, add up the long rides, and let the numbers decide.\n\nAre you a pass person, or a ticket-by-ticket person?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM, and we'll send our rail pass guide: 5 real routes, added up against the pass.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #japanrailpass #shinkansen #traveltips",
+   "v3": true,
+   "format": "human",
+   "test": "human",
+   "not_before": "2027-01-06T10:00:00Z"
   },
   {
    "slug": "kyoto-in-one-day-or-three-nights",
    "keyword": "KYOTODAYS",
    "video_url": "https://media.japanbystation-web.pages.dev/kyoto-in-one-day-or-three-nights.mp4",
    "cover_url": "https://japanbystation.com/covers/kyoto-in-one-day-or-three-nights.jpg",
-   "caption": "Why do so many people see Kyoto in one day?\n\nKyoto often becomes the day trip, squeezed between Tokyo and Osaka. But in winter it's dark by about 4:45, and the big sights sit on different sides of the city, so much of that day goes on getting between them. To be fair, one day is better than none: pick one side of the city and start early (Kiyomizu-dera opens at 6:00, Fushimi Inari never closes). But if you can, give Kyoto 3 nights in one hotel near Kyoto Station: 2 days for the city and 1 for Nara, about 45 minutes away by train.\n\nWould you give Kyoto one day, or three?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM, and we'll send our Kyoto days guide: the 2, 3 and 4-day plans, with the fares.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #kyoto #kyototravel #slowtravel"
-  },
-  {
-   "slug": "shirakawa-go-light-up-2027-3-things-first",
-   "keyword": "SHIRAKAWAGO",
-   "video_url": "https://media.japanbystation-web.pages.dev/shirakawa-go-light-up-2027-3-things-first.mp4",
-   "cover_url": "https://japanbystation.com/covers/shirakawa-go-light-up-2027-3-things-first.jpg",
-   "caption": "Shirakawa-go light-up 2027? 3 things to know first 🏮❄️\nJapan this winter\n\n1️⃣ Four fixed nights\nThe snow village lights up only on 11, 17, 24 and 31 January, 5:30–7:30 pm. No tickets are sold on the day: you go in with a tour seat or a night in the village, booked ahead.\n\n2️⃣ Tours from Takayama\nNohi Bus runs 3 courses from Takayama, from ¥13,000. Only Course B (¥16,000) gets you onto the observation deck for the famous view from above (about 20 minutes uphill on snow). Cancelled seats go back on sale online, so check more than once.\n\n3️⃣ Full? Go by day\nThe regular bus from Kanazawa takes about 75 minutes, ¥2,900 each way, and the village under snow is still the view. On light-up days arrive by 3:20 pm: from 3:30 a gate stops anyone without an event pass.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Shirakawa-go guide: every tour side by side.\n\n🎥 Video clips: Pexels. Photos: Jordy Meow (CC BY-SA 3.0), Yoshiyuki Ito (CC BY-SA 3.0), via Wikimedia Commons.\n\n#shirakawago #japanwinter #takayama #kanazawa #japantravel"
+   "caption": "Why do so many people see Kyoto in one day?\n\nKyoto often becomes the day trip, squeezed between Tokyo and Osaka. But in winter it's dark by about 4:45, and the big sights sit on different sides of the city, so much of that day goes on getting between them. To be fair, one day is better than none: pick one side of the city and start early (Kiyomizu-dera opens at 6:00, Fushimi Inari never closes). But if you can, give Kyoto 3 nights in one hotel near Kyoto Station: 2 days for the city and 1 for Nara, about 45 minutes away by train.\n\nWould you give Kyoto one day, or three?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM, and we'll send our Kyoto days guide: the 2, 3 and 4-day plans, with the fares.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #kyoto #kyototravel #slowtravel",
+   "v3": true,
+   "format": "human",
+   "test": "human",
+   "not_before": "2027-01-06T13:25:00Z"
   }
  ],
  "archive": [
