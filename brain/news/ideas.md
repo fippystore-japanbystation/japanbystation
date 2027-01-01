@@ -116,6 +116,14 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
+- 10:00 women-earn: DONE, scheduled + cover set (3D).
+- 12:30 聖嬰這個月到最強 (follow-up of the 108K topic): WMO 22 Dec: strongest since 1950, peak about January 2027, Nino 3.4 about +3.7 C Jan, 3.4 Feb, 2.8 Mar, very strong through March; MetMalaysia: hotter / drier late Jan to March, up to 40 C possible Jan-May; 1998 record 40.1 C Cuping. Forecast, say so. Sources: downtoearth, gmanetwork (Reuters), Bernama 27 Oct, Malay Mail 8 Sep. Angle: what changes for homes in the next three months (water, haze, heat, food); not a retelling of the food Reel.
+- 15:00 debt: 欠最多錢的家庭，住在最有錢的國家 (see 3 JAN PLAN).
+- 18:00 Arctic under ice (see 3 JAN PLAN).
+- 20:30 481 公尺高的海嘯，沒有人看見: Tracy Arm, Alaska, 10 Aug 2025, 64 million m3 landslide, first wave 100 m, run-up 481 m (second highest on record, 1958 Lituya Bay 530 m), higher than Taipei 101's top floor, about 12 h after tourists visited, nobody hurt, glacier retreat had taken away the support, small seismic signals days before. Science, Shugar et al., 6 May 2026. Event is from 2025: say the date.
+- 22:30 一年多發現 1,121 種海洋新物種 (Ocean Census, May 2026; not news, say the date).
+
 ## STATE 1 Jan 09:10: women script 1 v2 (him + her, 75.3 s, out/women-3d-reel.mp4) sent to Ling 09:10. If he has no further change: at the 13:42 run make the cover and schedule it for 3 Jan 10:00 (caption cap/x.txt, opening S, style 3D). Next reels of the series: same two characters, his side early.
 
 ## STATE 1 Jan 00:20: women script 1 is DONE as a 3D trial (letter x, out/women-3d-reel.mp4, 76.4 s, sent to Ling 00:20; NOT scheduled; caption cap/x.txt; cover still to make). Meant for 3 Jan 10:00. If he says yes: cover + /tmp/fin0103 + cq0103. Old x (2 Jan payslip) is in bak_x0102.
