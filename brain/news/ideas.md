@@ -116,10 +116,10 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
-## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (moved out, then deleted; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
+## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (gone from Facebook's scheduled list at 10:33, not published; not deleted by me, probably by Ling; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
 ## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
-- 10:00 women-earn: DONE, scheduled + cover set (3D).
+- 10:00 women series no. 2: 五十、六十歲還在上班的女人 (women-earn went out 1 Jan 15:00).
 - 12:30 聖嬰這個月到最強 (follow-up of the 108K topic): WMO 22 Dec: strongest since 1950, peak about January 2027, Nino 3.4 about +3.7 C Jan, 3.4 Feb, 2.8 Mar, very strong through March; MetMalaysia: hotter / drier late Jan to March, up to 40 C possible Jan-May; 1998 record 40.1 C Cuping. Forecast, say so. Sources: downtoearth, gmanetwork (Reuters), Bernama 27 Oct, Malay Mail 8 Sep. Angle: what changes for homes in the next three months (water, haze, heat, food); not a retelling of the food Reel.
 - 15:00 debt: 欠最多錢的家庭，住在最有錢的國家 (see 3 JAN PLAN).
 - 18:00 Arctic under ice (see 3 JAN PLAN).
