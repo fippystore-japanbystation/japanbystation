@@ -1,0 +1,20 @@
+{
+ "slug": "hiroshima-first-trip-3-things-to-know-before-you-go",
+ "spec": "reel/specs/hiroshima-first-trip-3-things-to-know-before-you-go.json",
+ "video": "reel/out/hiroshima-first-trip-3-things-to-know-before-you-go.mp4",
+ "why_in_set": "v3 run 2 Jan ~01:00-03:00 MYT: kbyg-orig list, HIROSHIMAFIRST (first Reel on that guide), gateway 'how many days / which base', dm_strip off",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Atomic Bomb Dome and Peace Park over the Hiroshima lines, Miyajima torii over the island, Shinkansen clips over the train point (not labelled Nozomi), Hiroshima streets/aerial/Shukkeien over where to sleep"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "hiroshima-first-trip-how-many-days-where-to-stay-how-to-get-there (checked 25 Dec): 1 night/2 days, ~4 h Tokyo, ~1 h 25 Shin-Osaka, rail pass Nozomi not covered, station base vs Peace Park side, museum 7:30"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "people far; no faces close, no minors"
+  }
+ }
+}

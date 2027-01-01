@@ -1,0 +1,20 @@
+{
+ "slug": "kinkakuji-3-things-to-know-before-you-go",
+ "spec": "reel/specs/kinkakuji-3-things-to-know-before-you-go.json",
+ "video": "reel/out/kinkakuji-3-things-to-know-before-you-go.mp4",
+ "why_in_set": "v3 run 2 Jan ~01:00-03:00 MYT: kbyg-orig list, KINKAKU (first Reel on that guide), MOST COMMON Kyoto sight, dm_strip off",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Golden Pavilion clips over the Kinkaku-ji lines, Kyoto Station entrance + subway platform + Kyoto train + city bus over the route, Kyoto zen gardens over Ryoan-ji (not labelled)"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "kinkakuji-from-kyoto-station (checked 13 Dec on the Rokuon-ji site, Kyoto City guide, JR West): 13 min/¥260, ~11 min/¥230, direct ~40 min, 9-17 daily ¥500, live camera, bus 59, Ryoan-ji 16:30 in winter ¥600"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "train windows far and blurred, a garden visitor mid-distance; no faces close, no minors"
+  }
+ }
+}

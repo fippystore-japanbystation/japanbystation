@@ -1,0 +1,283 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "first-train-from-narita-pick-by-where-you-sleep",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · which train for your hotel",
+ "keyword": "ARRIVE",
+ "series": "Tokyo trip",
+ "angle": "HU14",
+ "source": "Ling 31 Dec 08:56 human list, HU4 line: 'New Chitose first; then Narita / Haneda / Kansai as separate Reels'. Script written this run in the approved human model; facts only from the live guide tokyo-airport-which-train (operators' pages, checked 23 Nov 2026).",
+ "dm_reason": "someone landing in Tokyo gets the airport train picked for their hotel area (Skyliner or N'EX from Narita, Keikyu or Monorail from Haneda), with fares, the N'EX round-trip ticket, the limousine bus and the late-night options",
+ "emph": [
+  "fifty-three",
+  "where you sleep"
+ ],
+ "pronounce": [
+  "Narita",
+  "Ueno",
+  "Asakusa",
+  "Shibuya",
+  "Shinjuku",
+  "Haneda",
+  "Tokyo"
+ ],
+ "hook": {
+  "tag": "TOKYO TRIP",
+  "lines": [
+   "The wrong train",
+   "from the airport"
+  ],
+  "short": "Narita|which train?"
+ },
+ "cover": {
+  "title": "Which train from Narita?|[Pick by where you sleep]",
+  "category": "TOKYO TRIP",
+  "color": "sky",
+  "clip": "na_35535321b.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:35535321 Japan Airlines jet gliding across a deep blue sky (moving, bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "na_35535321b.mp4",
+     0.0
+    ],
+    [
+     "na_17371023.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why do so many Japan trips start on the wrong train?",
+     "Why do so many Japan trips start on the wrong train?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "na_16867927.mp4",
+     0.0
+    ],
+    [
+     "na_8044819.mp4",
+     0.0
+    ],
+    [
+     "na_20661466.mp4",
+     0.0
+    ],
+    [
+     "na_38296540.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "You land at Narita after a night on a plane.",
+     "You land at Narita after a night on a plane."
+    ],
+    [
+     "There are two fast trains into Tokyo, and everyone around you seems to know which one to take.",
+     "There are two fast trains into Tokyo, and everyone around you seems to know which one to take."
+    ],
+    [
+     "So you pick the one that sounds fastest.",
+     "So you pick the one that sounds fastest."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "na_18714606.mp4",
+     0.0
+    ],
+    [
+     "na_5846296.mp4",
+     0.0
+    ],
+    [
+     "na_34883472.mp4",
+     0.0
+    ],
+    [
+     "na_28368427.mp4",
+     0.0
+    ],
+    [
+     "na_41023788.mp4",
+     0.0
+    ],
+    [
+     "na_37514850.mp4",
+     0.0
+    ],
+    [
+     "na_27606274.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But fast to where?",
+     "But fast to where?"
+    ],
+    [
+     "The Skyliner runs to Ueno in under an hour. If you're sleeping in Ueno or Asakusa, that's your train.",
+     "The Skyliner runs to Ueno in under an hour. If you're sleeping in Ueno or Asakusa, that's your train."
+    ],
+    [
+     "The Narita Express runs to Tokyo Station in fifty-three minutes, then on to Shibuya and Shinjuku, with no change.",
+     "The Narita Express runs to Tokyo Station in 53 minutes, then on to Shibuya and Shinjuku, with no change."
+    ],
+    [
+     "Take the other one, and your first hour in Japan becomes a change of trains at rush hour.",
+     "Take the other one, and your first hour in Japan becomes a change of trains at rush hour."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "na_30364860.mp4",
+     0.0
+    ],
+    [
+     "na_41092399.mp4",
+     0.0
+    ],
+    [
+     "na_17422378.mp4",
+     0.0
+    ],
+    [
+     "na_17431597.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, either train gets you there.",
+     "To be fair, either train gets you there."
+    ],
+    [
+     "Tokyo's stations are well signed, and the staff will point you the right way.",
+     "Tokyo's stations are well signed, and the staff will point you the right way."
+    ],
+    [
+     "It just costs you the one thing you don't have after a long flight: energy.",
+     "It just costs you the one thing you don't have after a long flight: energy."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "na_37989405.mp4",
+     0.0
+    ],
+    [
+     "na_18413834.mp4",
+     0.0
+    ],
+    [
+     "na_35462656.mp4",
+     0.0
+    ],
+    [
+     "na_34183481.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "So don't choose the train first. Choose where you sleep, and the train follows.",
+     "So don't choose the train first. Choose where you sleep, and the train follows."
+    ],
+    [
+     "The first hour is the only part of the trip you can plan from home.",
+     "The first hour is the only part of the trip you can plan from home."
+    ],
+    [
+     "Where are you sleeping on your first night in Tokyo?",
+     "Where are you sleeping on your first night in Tokyo?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "na_34978141.mp4",
+     0.0
+    ],
+    [
+     "na_27977162.mp4",
+     0.0
+    ],
+    [
+     "na_35705846.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M, and we'll send our Tokyo airport guide: which train for your hotel, from Narita or Haneda.",
+     "Comment DM, and we'll send our Tokyo airport guide: which train for your hotel, from Narita or Haneda."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU14). Facts from tokyo-airport-which-train (checked 23 Nov 2026 on the operators' pages): Skyliner Terminal 2·3 -> Keisei Ueno about 41-57 min (so 'under an hour'), suits Ueno / Asakusa / Yanaka; N'EX to Tokyo Station 53 min at its fastest, continues to Shinagawa, Shibuya and Shinjuku; Ueno 5 min from Asakusa. No fares spoken. Guide adds: fares (Skyliner, N'EX ¥3,140-3,330, N'EX round trip ¥5,200 for non-Japanese passports), Haneda Keikyu / Monorail by area, limousine bus stops and last buses, taxi fixed fares, bag counter at Keisei Ueno, Narita temple town.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b/Q24 skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip ON. Footage: JAL jet in blue sky and a jet at a gate (airport not named), a Japanese airport apron from a window, station escalator crowd from behind, a Rail Pass office crowd (far), real Asakusa street with Skytree, a Japanese platform, real Tokyo Station plaza, Tokyo Metro red train, a subway platform and a JR platform (never labelled as the Skyliner or N'EX), a bright Tokyo street. No train is labelled. Added: traveller with backpack from behind, station crowd legs, real Asakusa (Kaminarimon lantern, Senso-ji pagoda crowd far), Yamanote-type platform, shopping street and street from behind, Tokyo skylines.",
+ "caption": "Why do so many Japan trips start on the wrong train?\n\nYou land at Narita after a night on a plane, there are two fast trains into Tokyo, and you pick the one that sounds fastest. But fast to where? The Skyliner runs to Ueno in under an hour: if you're sleeping in Ueno or Asakusa, that's your train. The Narita Express runs to Tokyo Station in 53 minutes, then on to Shibuya and Shinjuku with no change. Take the other one and your first hour becomes a change of trains at rush hour. Either one gets you there, but choose where you sleep first, and the train follows.\n\nWhere are you sleeping on your first night in Tokyo?\n\n💬 Comment DM, and we'll send our Tokyo airport guide: which train for your hotel, from Narita or Haneda.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #tokyo #narita #traveltips",
+ "clip_sources": {
+  "na_35535321b": "pexels 35535321",
+  "na_17371023": "pexels 17371023",
+  "na_16867927": "pexels 16867927",
+  "na_8044819": "pexels 8044819",
+  "na_20661466": "pexels 20661466",
+  "na_38296540": "pexels 38296540",
+  "na_18714606": "pexels 18714606",
+  "na_5846296": "pexels 5846296",
+  "na_34883472": "pexels 34883472",
+  "na_28368427": "pexels 28368427",
+  "na_41023788": "pexels 41023788",
+  "na_37514850": "pexels 37514850",
+  "na_27606274": "pexels 27606274",
+  "na_30364860": "pexels 30364860",
+  "na_41092399": "pexels 41092399",
+  "na_17422378": "pexels 17422378",
+  "na_17431597": "pexels 17431597",
+  "na_37989405": "pexels 37989405",
+  "na_18413834": "pexels 18413834",
+  "na_35462656": "pexels 35462656",
+  "na_34183481": "pexels 34183481",
+  "na_34978141": "pexels 34978141",
+  "na_27977162": "pexels 27977162",
+  "na_35705846": "pexels 35705846"
+ }
+}

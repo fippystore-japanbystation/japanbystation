@@ -1,0 +1,20 @@
+{
+ "slug": "first-train-from-narita-pick-by-where-you-sleep",
+ "spec": "reel/specs/first-train-from-narita-pick-by-where-you-sleep.json",
+ "video": "reel/out/first-train-from-narita-pick-by-where-you-sleep.mp4",
+ "why_in_set": "v3 run 2 Jan ~01:00-03:00 MYT: human HU14, ARRIVE, dm_strip on, not_before 5 Jan 13:25Z (21:30 MYT FB slot)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "jets over the landing line, station crowds from behind over arrival, real Asakusa over Ueno/Asakusa, real Tokyo Station plaza over the N'EX line, platforms never labelled as a named train"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "tokyo-airport-which-train (checked 23 Nov on the operators' pages): Skyliner Ueno ~41-57 min ('under an hour'), N'EX Tokyo Station 53 min, on to Shibuya/Shinjuku; no fares spoken"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds far or from behind, traveller from behind; no minors up close"
+  }
+ }
+}

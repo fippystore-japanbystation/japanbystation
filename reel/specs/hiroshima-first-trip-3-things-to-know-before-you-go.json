@@ -1,0 +1,238 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": false,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "hiroshima-first-trip-3-things-to-know-before-you-go",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "HIROSHIMAFIRST",
+ "guide": "hiroshima-first-trip-how-many-days-where-to-stay-how-to-get-there",
+ "series": "Hiroshima trip",
+ "angle": "hiroshima-nights-train-base",
+ "source": "PLAYBOOK THE DM TEST gateway topics ('how many days', 'which base', the train in); HIROSHIMAFIRST guide (checked 25 Dec) had 0 Reels",
+ "dm_reason": "someone adding Hiroshima to a Japan trip gets the 1-, 2- or 3-night verdict, the Shinkansen fare table from Tokyo, Kyoto, Osaka and Fukuoka, whether the Kansai-Hiroshima pass pays, the airport bus and the three places to sleep",
+ "emph": [
+  "one night",
+  "Hiroshima Station",
+  "seven thirty"
+ ],
+ "pronounce": [
+  "Hiroshima",
+  "Miyajima",
+  "Shin-Osaka",
+  "Nozomi",
+  "Sakura",
+  "Hikari",
+  "Hondori",
+  "okonomiyaki"
+ ],
+ "hook": {
+  "tag": "HIROSHIMA",
+  "lines": [
+   "Hiroshima:",
+   "3 things to know before you go"
+  ],
+  "short": "Hiroshima|3 things first"
+ },
+ "cover": {
+  "title": "Hiroshima:|[3 things to know before you go]",
+  "category": "HIROSHIMA",
+  "color": "coral",
+  "clip": "hi_11023781.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:11023781 time-lapse of the Atomic Bomb Dome by the river under moving clouds (bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hi_11023781.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Hiroshima needs one night, not a rushed day trip.",
+     "Hiroshima needs one night, not a rushed day trip."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hi_41129480.mp4",
+     0.0
+    ],
+    [
+     "hi_41130963.mp4",
+     0.0
+    ],
+    [
+     "hi_32027895.mp4",
+     0.0
+    ],
+    [
+     "hi_35095532.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "1",
+    "title": "One night, two days",
+    "small": "Peace Park one day, Miyajima the next"
+   },
+   "clauses": [
+    [
+     "First, give Hiroshima one night and two days.",
+     "First, give Hiroshima one night and two days."
+    ],
+    [
+     "The Peace Memorial Park is in the city centre, and Miyajima island is half an hour away by train.",
+     "The Peace Memorial Park is in the city centre, and Miyajima island is half an hour away by train."
+    ],
+    [
+     "Give each one its own half day, and keep the evening for okonomiyaki.",
+     "Give each one its own half day, and keep the evening for okonomiyaki."
+    ],
+    [
+     "One long day covers both, but it's a rush.",
+     "One long day covers both, but it's a rush."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hi_38911077.mp4",
+     0.0
+    ],
+    [
+     "hi_41207267.mp4",
+     0.0
+    ],
+    [
+     "hi_29252508.mp4",
+     0.0
+    ],
+    [
+     "hi_41111454.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "2",
+    "title": "The bullet train stops in town",
+    "small": "Rail pass: Sakura or Hikari"
+   },
+   "clauses": [
+    [
+     "Second, the bullet train stops inside Hiroshima Station.",
+     "Second, the bullet train stops inside Hiroshima Station."
+    ],
+    [
+     "It's about four hours from Tokyo, and about an hour and twenty-five minutes from Shin-Osaka.",
+     "It's about 4 hours from Tokyo, and about 1 hour 25 minutes from Shin-Osaka."
+    ],
+    [
+     "With a Japan Rail Pass, ride the Sakura or Hikari, because the Nozomi isn't covered.",
+     "With a Japan Rail Pass, ride the Sakura or Hikari, because the Nozomi isn't covered."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hi_10677713.mp4",
+     0.0
+    ],
+    [
+     "hi_31197574.mp4",
+     0.0
+    ],
+    [
+     "hi_41035964.mp4",
+     0.0
+    ],
+    [
+     "hi_41515208.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "One night? Sleep by the station",
+    "small": "Two nights: the Peace Park side"
+   },
+   "clauses": [
+    [
+     "Third, for one night, sleep near Hiroshima Station.",
+     "Third, for one night, sleep near Hiroshima Station."
+    ],
+    [
+     "The bullet train, the train towards Miyajima, the trams and the airport bus all start there.",
+     "The bullet train, the train towards Miyajima, the trams and the airport bus all start there."
+    ],
+    [
+     "Staying two nights? Move to the Peace Park side.",
+     "Staying two nights? Move to the Peace Park side."
+    ],
+    [
+     "The museum opens at seven thirty, and you can walk the park after dark.",
+     "The museum opens at 7:30, and you can walk the park after dark."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hi_31358755.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our full Hiroshima guide.",
+     "Comment DM for our full Hiroshima guide."
+    ]
+   ]
+  }
+ ],
+ "promise": "All from our guide hiroshima-first-trip-how-many-days-where-to-stay-how-to-get-there (facts checked 25 Dec 2026 on JR Central smartEX, the JAPAN RAIL PASS site, JR West, Hiroden, Hiroshima's official tourism site and each sight's own site): one night and two days (our pick), Peace Park + Museum one half-day, Miyajima the other, evening for okonomiyaki, a day trip 'possible, but you watch the clock all day'; the two sit at opposite ends of a half-hour train ride; Shinkansen stops inside Hiroshima Station, ~4 h from Tokyo, ~1 h 25 min from Shin-Osaka; slower trains save ¥530 from Shin-Osaka; Nozomi/Mizuho not covered by the Japan Rail Pass, ride Hikari/Sakura; one night = around Hiroshima Station (Shinkansen, JR line to Miyajimaguchi, trams, airport bus start there); two nights = Hondori/Kamiyacho/Peace Park side, museum at its 7:30 opening, park after dark. Guide has more: 2-night plan (castle, Shukkeien, Mt Misen, a night on Miyajima), the full fare table incl. Kyoto and Hakata, the pass-holders' NOZOMI MIZUHO ticket, the Kansai-Hiroshima Area Pass check, Hiroshima Airport bus, tram fare.",
+ "grader_note": "kbyg-orig. Footage: Pexels real Hiroshima (Atomic Bomb Dome time-lapse, Peace Park cityscape, aerial city, castle, street with trams, Shukkeien garden) and real Miyajima (floating torii, shrine, harbour); bullet-train clips are generic Shinkansen (not labelled as a Nozomi); one JR platform not labelled.",
+ "clip_sources": {
+  "hi_11023781": "pexels 11023781",
+  "hi_41129480": "pexels 41129480",
+  "hi_41130963": "pexels 41130963",
+  "hi_32027895": "pexels 32027895",
+  "hi_35095532": "pexels 35095532",
+  "hi_38911077": "pexels 38911077",
+  "hi_41207267": "pexels 41207267",
+  "hi_29252508": "pexels 29252508",
+  "hi_41111454": "pexels 41111454",
+  "hi_10677713": "pexels 10677713",
+  "hi_31197574": "pexels 31197574",
+  "hi_41035964": "pexels 41035964",
+  "hi_41515208": "pexels 41515208",
+  "hi_31358755": "pexels 31358755"
+ },
+ "caption": "Hiroshima: 3 things to know before you go ⛩️🚄\nHiroshima trip\n\n1️⃣ One night, two days\nThe Peace Memorial Park is in the city centre, and Miyajima island is half an hour away by train. Give each one its own half day, and keep the evening for okonomiyaki. One long day covers both, but it's a rush.\n\n2️⃣ The bullet train stops in town\nThe Shinkansen stops inside Hiroshima Station: about 4 hours from Tokyo, about 1 hour 25 minutes from Shin-Osaka. With a Japan Rail Pass, ride the Sakura or Hikari, because the Nozomi isn't covered.\n\n3️⃣ One night? Sleep by the station\nThe bullet train, the train towards Miyajima, the trams and the airport bus all start at Hiroshima Station. Staying two nights? Move to the Peace Park side: the museum opens at 7:30, and you can walk the park after dark.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our full Hiroshima guide: 1, 2 or 3 nights, every Shinkansen fare, and whether the rail pass pays.\n\n🎥 Video clips: Pexels.\n\n#hiroshima #miyajima #hiroshimatrip #japantravel #shinkansen"
+}
