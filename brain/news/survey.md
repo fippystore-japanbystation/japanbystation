@@ -64,3 +64,13 @@ Method tonight: one web search for a new big event (it returned only last year's
 Not proposed again: anything already made (see log.md), "controls get tighter" angle (12v), Taiwan as subject (12w a, held).
 
 ### Ling answered 31 Dec 20:47: 1 no (not too much US), 2 no (too ordinary), 3 no, 4 yes if a real study stands behind it (verified), 5 needs a different angle, 6 no; new: women and earning series + marriage Reel. New plan: ideas.md "3 JAN PLAN (31 Dec 21:00)"; rule GUIDE 12x.
+
+## Earth / space round, 1 Jan 18:30 (Ling 18:22: "针对这些地球太空或者什么一个 event 呢，看一下多不多人看到，还有什么 explore 多一些 topic")
+Ours (views 1 Jan): El Nino 152K, food after El Nino 21.4K, moon race 8.5K, under Antarctica 7.3K, planet radio 7.1K; but water 578, heat 2027 27. Nature wins only with ONE big picture or a mystery, not with a forecast of numbers. Others (Facebook video search, likes only, views not shown): under Antarctica 2.3K, magnetic field -9 % 1.2K, habitable planet 837, moon drifting away 617-819, rings of ancient Earth 404. "超級火山" gives mostly clay masks: almost no Chinese competition.
+TOPICS (re-open sources before voicing):
+1. TOBA, 3 Dec 2026, Science (Magrini, Kaus et al.): 13-16 km under the northern rim ~180 km3 magma, ~120 km3 eruptible (>40 % melt); 74,000 years ago ~5,300 km3; authors: NO sign of an eruption coming; uncertainty ~33 %. Sumatra, across the strait from Malaysia. MUST say "no sign" clearly, no panic.
+2. Kamo'oalewa / Tianwen-2: sampled 5 Dec 2026; maybe a piece of our Moon; capsule back in 2027 (sources differ: leaves Apr, lands Nov).
+3. Magnetic north pole moved 33 km a year to Siberia (NOAA/BGS report Dec 2026); weak spot over the South Atlantic grown by nearly half of continental Europe since 2014 (ESA). Not "the field disappears".
+4. 2 Aug 2027 total eclipse, 6 min 23 s near Luxor; longest on land until 2114. Hold for July (one early Reel possible). 6 Feb ring eclipse: South America, W Africa only.
+5. ~22 cold phases of up to centuries in the last 12,000 years, likely started by volcanoes (Nature Communications, Aug 2026). Good sequel to Toba.
+6. Mariana Trench: explosive volcano rocks at 6,148 m (Frontiers in Earth Science, Dec 2026).
