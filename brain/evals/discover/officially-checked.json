@@ -773,5 +773,50 @@
   "on": "2027-01-01",
   "url": "https://bearpark.jp/en-price/",
   "found": "ok (new place, written from this page)"
+ },
+ "chidorigafuchi": {
+  "on": "2027-01-01",
+  "url": "https://www.city.chiyoda.lg.jp/shisetsu/koen/chidorigafuchi-boat.html",
+  "found": "ok (boats ¥1,000 / ¥1,500 per 30 min, closed Dec-Feb and Mondays: on the page already; the pier is 10 min from the stations, the path 5)"
+ },
+ "enoshima": {
+  "on": "2027-01-01",
+  "url": "https://www.fujisawa-kanko.jp/access/bentenmaru.html",
+  "found": "boat runs on weekdays only Mar-Nov: key point changed; Escar, Freepass, Romancecar ok (enoshima-seacandle.com, odakyu-global.com). Open: boat ride said to be about 6 min, ours 10"
+ },
+ "fushimi-inari": {
+  "on": "2027-01-01",
+  "url": "https://inari.jp/",
+  "found": "ok (New Year office hours differ to 7 Jan, not on our page)"
+ },
+ "garinko": {
+  "on": "2027-01-01",
+  "url": "https://o-tower.co.jp/garinkogo.html",
+  "found": "ok: 15 Jan-31 Mar 2027 daily. Open: the 16:30 sailing is in the public timetable only from 8 Mar; the passport rule is the tour's, not the ship's"
+ },
+ "hakone-open-air-museum": {
+  "on": "2027-01-01",
+  "url": "https://www.hakone-oam.or.jp/info/",
+  "found": "ok (stained-glass tower: only the first landing after 16:30 until mid-January)"
+ },
+ "hokkaido-shrine": {
+  "on": "2027-01-01",
+  "url": "https://www.visit-hokkaido.jp/spot/detail_10001.html",
+  "found": "WRONG: 15 min on foot from Maruyama-koen, not 5; about 1,400 cherry trees, not 1,000: fixed. The shrine's own site could not be read"
+ },
+ "imperial-east-gardens": {
+  "on": "2027-01-01",
+  "url": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html",
+  "found": "free and no booking added; closed Tue 12 Jan 2027 (rule: Tuesday after an open holiday Monday) added"
+ },
+ "kamakura": {
+  "on": "2027-01-01",
+  "url": "https://www.kotoku-in.jp/",
+  "found": "ok (Buddha ¥300, Hasedera ¥400 on hasedera.jp/guide, last entries)"
+ },
+ "lake-ashi": {
+  "on": "2027-01-01",
+  "url": "https://www.hakonenavi.jp/hakone-ropeway/",
+  "found": "WRONG: ropeway runs to 17:00 Feb-Nov (16:15 Dec-Jan), not 16:45: fixed on lake-ashi and owakudani; boat fare ¥1,700 not on our page"
  }
 }

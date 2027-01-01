@@ -117,8 +117,8 @@ add("snow-festival", "Sapporo Snow Festival", "event", "Sapporo", "sapporo-snow-
     "Evening", ["festival", "free", "nocar", "illumination", "kids"], al=["Snow Festival", "Sapporo Snow Festival", "yuki matsuri"], geo="odori-park",
     av=A("event", open=[["2027-02-04", "2027-02-11"]], outside="closed", hours="Odori lit to 22:00 · Susukino to 23:00", price="Free", status="verified", checked="2026-12-10", src="sapporo-snow-festival-2027"))
 add("hokkaido-shrine", "Hokkaido Shrine", "sight", "Sapporo", "hokkaido-cherry-blossom-may-goryokaku-matsumae",
-    "Sapporo's main shrine in the Maruyama forest, with about 1,000 cherry trees.",
-    "Hokkaido Shrine sits in the forest at Maruyama, on the site chosen in 1869 by the official sent to build Hokkaido's new capital. In early May its grounds hold about 1,000 cherry trees, running on from Maruyama Park.",
+    "Sapporo's main shrine in the Maruyama forest, with about 1,400 cherry trees.",
+    "Hokkaido Shrine sits in the forest at Maruyama, on the site chosen in 1869 by the official sent to build Hokkaido's new capital. In early May its grounds hold about 1,400 cherry trees, running on from Maruyama Park.",
     "1 hour", ["nocar", "free", "history", "nature", "sakura"], al=["Hokkaido Jingu"],
     av=A(status="unverified", src="hokkaido-cherry-blossom-may-goryokaku-matsumae", events=[E("Cherry blossom", "2027-04-20", "2027-05-12", "Full bloom 24 Apr in 2026 (normal 6 May)", True)]))
 add("maruyama-park", "Maruyama Park", "nature", "Sapporo", "hokkaido-cherry-blossom-may-goryokaku-matsumae",
