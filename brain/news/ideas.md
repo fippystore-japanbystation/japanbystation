@@ -116,6 +116,12 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
+## SCHEDULE 1-3 JAN = FOUR A DAY (Ling 1 Jan 13:26: "这3天可以稍微慢一点点了，就推1天4个…早上、中午、下午、晚上…直到星期一开始"). Six a day again from MONDAY 4 JAN. Slots 10:00, 12:30, 15:00, 20:30.
+- Fri 1: 10:00 startup (out), 12:30 ai-audit, 15:00 women-earn, 20:30 predict-2027.
+- Sat 2: 10:00 us-view-china, 12:30 korea-passport, 15:00 china-view-us, 20:30 earth-water.
+- Sun 3: 10:00 living-alone, 12:30 january-payslip, 15:00 work-after-65, 20:30 ai-wedding.
+All are finished Reels: NOTHING new is needed for 1-3 Jan. The list "3 JAN SIX" below is now the list for MONDAY 4 JAN (10:00 women series no. 2, 12:30 El Nino, 15:00 debt, 18:00 Arctic, 20:30 tsunami 481 m, 22:30 ocean species): make them on 2-3 Jan.
+
 ## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (gone from Facebook's scheduled list at 10:33, not published; not deleted by me, probably by Ling; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
 ## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
