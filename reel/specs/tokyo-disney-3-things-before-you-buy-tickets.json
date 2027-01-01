@@ -1,0 +1,246 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_tokyostroll.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "tokyo-disney-3-things-before-you-buy-tickets",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · which park for your group",
+ "keyword": "DISNEY",
+ "guide": "tokyo-disneyland-or-disneysea-which-park-which-ticket",
+ "series": "Tokyo trip",
+ "angle": "MOST COMMON FIRST #1 Tokyo Disney (0 Reels before): one park per ticket / on sale 2 months ahead at 14:00 / free priority pass gone, paid Premier Access",
+ "source": "facts.md line 205 + guide tokyo-disneyland-or-disneysea-which-park-which-ticket (Tokyo Disney Resort official ticket pages + FAQ, read 24 Dec 2026)",
+ "dm_reason": "someone planning Tokyo Disney gets which park fits their group (every ride's height limit), all ticket types with prices by date, what Premier Access costs per ride, and where to buy if their card is refused",
+ "emph": [
+  "one park",
+  "two months",
+  "14:00"
+ ],
+ "pronounce": [
+  "Maihama"
+ ],
+ "hook": {
+  "tag": "TOKYO DISNEY",
+  "lines": [
+   "Tokyo Disney?",
+   "3 things before you buy tickets"
+  ],
+  "short": "Tokyo Disney|3 things first"
+ },
+ "cover": {
+  "title": "Tokyo Disney?|[3 things before you buy tickets]",
+  "category": "TOKYO DISNEY",
+  "color": "sky",
+  "clip": "ds_mono_a.mp4",
+  "t": 2.0
+ },
+ "opening_clip": "commons: the Disney Resort Line monorail with Mickey-shaped windows sliding into Tokyo DisneySea Station (@tamaina, CC BY 3.0), moving",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ds_mono_a.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "One Tokyo Disney ticket opens only one park.",
+     "One Tokyo Disney ticket opens only one park."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ds_castle.jpg",
+     0.0
+    ],
+    [
+     "ds_fantasy.jpg",
+     0.0
+    ],
+    [
+     "ds_18688512.mp4",
+     0.0
+    ],
+    [
+     "ds_mono_c.mp4",
+     0.0
+    ],
+    [
+     "px_33009755.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "One ticket, one park",
+    "small": "No park-hopping, no multi-day ticket"
+   },
+   "clauses": [
+    [
+     "First, you have to pick Disneyland or DisneySea.",
+     "First, you have to pick Disneyland or DisneySea."
+    ],
+    [
+     "There's no park-hopping and no multi-day ticket, so both parks in one day means two tickets.",
+     "There's no park-hopping and no multi-day ticket, so both parks in one day means two tickets."
+    ],
+    [
+     "With small kids, Disneyland is easier: the Baymax ride needs only eighty-one centimetres.",
+     "With small kids, Disneyland is easier: the Baymax ride needs only 81 cm."
+    ],
+    [
+     "Teens and adults usually pick DisneySea, for Fantasy Springs and Soaring.",
+     "Teens and adults usually pick DisneySea, for Fantasy Springs and Soaring."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_34883472.mp4",
+     0.0
+    ],
+    [
+     "px_27606274.mp4",
+     0.0
+    ],
+    [
+     "px_41023788.mp4",
+     0.0
+    ],
+    [
+     "ds_mono_b.mp4",
+     0.0
+    ],
+    [
+     "px_41365481.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "On sale 2 months ahead",
+    "small": "Every day at 2 p.m. Japan time"
+   },
+   "clauses": [
+    [
+     "Second, tickets go on sale two months ahead.",
+     "Second, tickets go on sale 2 months ahead."
+    ],
+    [
+     "Every day at two in the afternoon Japan time, the same date two months later opens.",
+     "Every day at 2 p.m. Japan time, the same date 2 months later opens."
+    ],
+    [
+     "They're sold online and in the app, not at the park gate.",
+     "They're sold online and in the app, not at the park gate."
+    ],
+    [
+     "Later you can move the date for free, but you can't switch the park.",
+     "Later you can move the date for free, but you can't switch the park."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_18624059.mp4",
+     0.0
+    ],
+    [
+     "px_37989405.mp4",
+     0.0
+    ],
+    [
+     "px_27977162.mp4",
+     0.0
+    ],
+    [
+     "px_37738769.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "coral",
+    "kicker": "3",
+    "title": "Skipping lines costs extra",
+    "small": "Premier Access, ride by ride"
+   },
+   "clauses": [
+    [
+     "Third, the free priority pass is gone.",
+     "Third, the free priority pass is gone."
+    ],
+    [
+     "To skip a line now, you buy Premier Access in the app, one ride at a time.",
+     "To skip a line now, you buy Premier Access in the app, one ride at a time."
+    ],
+    [
+     "It costs one thousand to two thousand five hundred yen a ride, and Frozen is at the top.",
+     "It costs ¥1,000 to ¥2,500 a ride, and Frozen is at the top."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_41092399.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for which park fits your group.",
+     "Comment DM for which park fits your group."
+    ]
+   ]
+  }
+ ],
+ "promise": "Reel gives 3 points (one park per ticket + who each park suits; on sale 2 months ahead at 14:00, online only, date changeable not park; free priority pass ended, Premier Access ¥1,000–2,500). The DISNEY page has more: every headline ride's height limit side by side, 1-Day / After 3 / After 5 prices by age, the price calendar (¥8,900 early Jan to ¥12,400 Christmas), each ride's Premier Access price, Standby Pass and Entry Request, payment and foreign cards, Klook as a backup, getting there from Tokyo Station and the ¥300 monorail.",
+ "grader_note": "kbyg-orig (44-60 s, Q15 skipped). dm_strip ON. Footage: real Tokyo Disney only where shown over park words (Commons monorail video @tamaina CC BY 3.0 in two different segments, Pexels 18688512 'Ride to Disney Sea' by Dr. Rogelio Varela Jr., Commons Cinderella Castle photo Dick Thomas Johnson CC BY 2.0, Fantasy Springs photo Fred Cherrygarden CC BY-SA 4.0 = 2 photos); the ticket/app points use generic Tokyo footage (Tokyo Station plaza, a station crowd, a Yamanote platform, Tokyo Bay), never labelled. No characters on screen.",
+ "caption": "Tokyo Disney? 3 things before you buy tickets 🏰🎟️\nTokyo trip\n\n1️⃣ One ticket, one park\nA Tokyo Disney ticket is for one park on one date. There's no park-hopping and no multi-day ticket, so both parks in one day means two tickets. With small kids, Disneyland is the easier pick (the Baymax ride needs only 81 cm); teens and adults usually choose DisneySea, for Fantasy Springs and Soaring.\n\n2️⃣ On sale 2 months ahead\nEvery day at 2 p.m. Japan time, the same date two months later goes on sale, online and in the app only, not at the park gate. You can change the date for free later (if it isn't sold out), but not the park.\n\n3️⃣ Skipping lines costs extra\nThe free priority pass ended in August 2026. Now you buy Disney Premier Access in the app, ride by ride, from ¥1,000 to ¥2,500 (Frozen, Beauty and the Beast and Soaring are the top price).\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for which park fits your group.\n\n🎥 Video: @tamaina (CC BY 3.0) via Wikimedia Commons, Pexels. Photos: Dick Thomas Johnson (CC BY 2.0), Fred Cherrygarden (CC BY-SA 4.0) via Wikimedia Commons.\n\n#TokyoDisney #TokyoDisneySea #TokyoDisneyland #TokyoTrip #JapanTravel",
+ "clip_sources": {
+  "ds_mono_a": "commons File:【雪】ディズニーリゾートライン…東京ディズニーシー・ステーション駅 2020-3-14 (@tamaina, CC BY 3.0) 1-13 s",
+  "ds_mono_b": "same file 18-30 s",
+  "ds_18688512": "pexels 18688512",
+  "ds_castle": "commons Tokyo Disneyland Cinderella Castle (53442212140).jpg, Dick Thomas Johnson, CC BY 2.0",
+  "ds_fantasy": "commons Fantasy Springs.jpg, Fred Cherrygarden, CC BY-SA 4.0",
+  "px_33009755": "pexels 33009755",
+  "px_34883472": "pexels 34883472",
+  "px_27606274": "pexels 27606274",
+  "px_41023788": "pexels 41023788",
+  "px_18624059": "pexels 18624059",
+  "px_37989405": "pexels 37989405",
+  "px_27977162": "pexels 27977162",
+  "px_41092399": "pexels 41092399",
+  "ds_mono_c": "same Commons file 30-34 s",
+  "px_41365481": "pexels 41365481",
+  "px_37738769": "pexels 37738769"
+ }
+}

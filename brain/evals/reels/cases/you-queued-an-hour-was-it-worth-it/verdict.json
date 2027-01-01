@@ -1,0 +1,20 @@
+{
+ "slug": "you-queued-an-hour-was-it-worth-it",
+ "spec": "reel/specs/you-queued-an-hour-was-it-worth-it.json",
+ "video": "reel/out/you-queued-an-hour-was-it-worth-it.mp4",
+ "why_in_set": "v3 run 1 Jan ~17:10 MYT: human HU12, NIGHTWALKS, 61.6 s, dm_strip on, not_before 4 Jan 13:25Z",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Senso-ji crowds by day over the queue part, Senso-ji gate and pagoda at night over the Asakusa line, Tokyo night views over the free-view line (not labelled as the observatory)"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "tokyo-night-walks (checked 27 Nov): Senso-ji lit after dark, crowds gone, painted shutters; Tokyo Metropolitan Government Building South Observatory free, 202 m, open to 22:00"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds mid-distance or from behind; the faces-close clip 34183477 not used"
+  }
+ }
+}

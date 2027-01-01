@@ -1,0 +1,281 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "you-queued-an-hour-was-it-worth-it",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · 4 night walks with maps",
+ "keyword": "NIGHTWALKS",
+ "guide": "tokyo-night-walks",
+ "series": "Tokyo trip",
+ "angle": "HU12",
+ "source": "Ling 31 Dec 08:56 topic HU12 ('You queued an hour. Was it worth it?' -> the skip / go-here pages). Script written this run in the approved human model; facts only from tokyo-night-walks (checked 27 Nov 2026): Senso-ji gates and pagoda lit after dark, crowds gone, lights off about 23:00, Nakamise shutters painted; Tokyo Metropolitan Government Building South Observatory free, 202 m, open to 22:00.",
+ "dm_reason": "someone planning Tokyo evenings gets 4 night walks with maps, stop by stop, when each view closes, and where to eat on the way",
+ "not_before": "2027-01-04T13:25:00Z",
+ "emph": [
+  "an hour",
+  "free"
+ ],
+ "pronounce": [
+  "Asakusa",
+  "Shinjuku",
+  "Senso-ji"
+ ],
+ "hook": {
+  "tag": "TOKYO TRIP",
+  "lines": [
+   "You queued an hour.",
+   "Was it worth it?"
+  ],
+  "short": "Queued an hour?|Worth it?"
+ },
+ "cover": {
+  "title": "You queued an hour.|[Was it worth it?]",
+  "category": "TOKYO TRIP",
+  "color": "coral",
+  "clip": "hq_34183481.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:34183481 daytime crowd in front of Senso-ji's five-storey pagoda, people far (vertical, moving, bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hq_34183481.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "You queued an hour. Was it worth it?",
+     "You queued an hour. Was it worth it?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hq_34183484.mp4",
+     0.0
+    ],
+    [
+     "hq_5846296.mp4",
+     0.0
+    ],
+    [
+     "hq_34183479.mp4",
+     0.0
+    ],
+    [
+     "hq_20661466.mp4",
+     0.0
+    ],
+    [
+     "px_27606274.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Most of us join a queue for one reason.",
+     "Most of us join a queue for one reason."
+    ],
+    [
+     "If that many people are waiting, it must be good.",
+     "If that many people are waiting, it must be good."
+    ],
+    [
+     "And after an hour, nobody wants to say it wasn't.",
+     "And after an hour, nobody wants to say it wasn't."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hq_18413834.mp4",
+     0.0
+    ],
+    [
+     "hq_35462656.mp4",
+     0.0
+    ],
+    [
+     "hq_35705846.mp4",
+     0.0
+    ],
+    [
+     "hq_31044176.mp4",
+     0.0
+    ],
+    [
+     "hq_31319187.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But a queue mostly tells you when everyone else arrived.",
+     "But a queue mostly tells you when everyone else arrived."
+    ],
+    [
+     "It doesn't tell you how good the place is.",
+     "It doesn't tell you how good the place is."
+    ],
+    [
+     "Often the same place is calm an hour later, or free.",
+     "Often the same place is calm an hour later, or free."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hq_18688462.mp4",
+     0.0
+    ],
+    [
+     "hq_34160826.mp4",
+     0.0
+    ],
+    [
+     "hq_30394333.mp4",
+     0.0
+    ],
+    [
+     "hq_31310968.mp4",
+     0.0
+    ],
+    [
+     "hq_30995856.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "In Tokyo, Senso-ji in Asakusa is lit after dark, and the crowds have gone home.",
+     "In Tokyo, Senso-ji in Asakusa is lit after dark, and the crowds have gone home."
+    ],
+    [
+     "The stalls are shut, so you see their painted shutters instead.",
+     "The stalls are shut, so you see their painted shutters instead."
+    ],
+    [
+     "In Shinjuku, the government building has a free view, two hundred and two metres up, open until ten at night.",
+     "In Shinjuku, the government building has a free view, two hundred and two metres up, open until ten at night."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "hq_9509918.mp4",
+     0.0
+    ],
+    [
+     "hq_30989297.mp4",
+     0.0
+    ],
+    [
+     "px_41023788.mp4",
+     0.0
+    ],
+    [
+     "px_37989405.mp4",
+     0.0
+    ],
+    [
+     "px_33009755.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, some queues are worth it. A few things sell out, and the wait is the price.",
+     "To be fair, some queues are worth it. A few things sell out, and the wait is the price."
+    ],
+    [
+     "Just choose your queue before you get there, not while you're standing in it.",
+     "Just choose your queue before you get there, not while you're standing in it."
+    ],
+    [
+     "The best hour of a trip is rarely the one you spent in a line.",
+     "The best hour of a trip is rarely the one you spent in a line."
+    ],
+    [
+     "What's the longest you've ever queued on holiday?",
+     "What's the longest you've ever queued on holiday?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_27977162.mp4",
+     0.0
+    ],
+    [
+     "px_18624059.mp4",
+     0.0
+    ],
+    [
+     "px_41092399.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our four Tokyo night walks, and when the crowds leave.",
+     "Comment D M for our four Tokyo night walks, and when the crowds leave."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU12). One question followed down: you queued an hour, was it worth it? -> we queue because others do -> a queue shows when others arrived, not how good it is -> the same place is calm later or free (Senso-ji lit after dark with the crowds gone, painted shutters; Shinjuku's free 202 m view to 22:00) -> fair side: some queues are worth it, things sell out -> choose your queue before you get there -> human line -> question -> DM. The NIGHTWALKS page has 4 routes with maps, stop order, last entry times (observatory and MAG8 21:30), the 23:00 lights-off in Asakusa, the 20-30 min lift queue, and where to eat on each walk.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b/Q24 skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip ON. not_before 4 Jan 13:25Z = 21:30 MYT (Facebook slot), so it never follows HU11 (4 Jan 18:00) directly. Footage: Senso-ji by day and night (Tatsuo Nakamura, Dr. Rogelio Varela Jr., Bobby Brown, The Instagrapher), Tokyo skyline and night views (generic, not labelled as the Shinjuku observatory), station crowds far; no faces close.",
+ "caption": "You queued an hour. Was it worth it?\n\nMost of us join a queue for one reason: if that many people are waiting, it must be good. And after an hour, nobody wants to say it wasn't. But a queue mostly tells you when everyone else arrived, not how good the place is. In Tokyo the same place is often calm an hour later, or free: Senso-ji in Asakusa is lit after dark once the crowds have gone, with the stalls' painted shutters down, and in Shinjuku the government building has a free view 202 m up, open until 10 p.m. To be fair, some queues are worth it: a few things sell out, and the wait is the price. Just choose your queue before you get there.\n\nWhat's the longest you've ever queued on holiday?\n\n💬 Comment DM for our four Tokyo night walks, and when the crowds leave.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #tokyo #traveltips #slowtravel",
+ "clip_sources": {
+  "hq_34183481": "pexels 34183481",
+  "hq_34183484": "pexels 34183484",
+  "hq_5846296": "pexels 5846296",
+  "hq_34183479": "pexels 34183479",
+  "hq_20661466": "pexels 20661466",
+  "px_27606274": "pexels 27606274",
+  "hq_18413834": "pexels 18413834",
+  "hq_35462656": "pexels 35462656",
+  "hq_35705846": "pexels 35705846",
+  "hq_31044176": "pexels 31044176",
+  "hq_31319187": "pexels 31319187",
+  "hq_18688462": "pexels 18688462",
+  "hq_30394333": "pexels 30394333",
+  "hq_34160826": "pexels 34160826",
+  "hq_31310968": "pexels 31310968",
+  "hq_30995856": "pexels 30995856",
+  "hq_9509918": "pexels 9509918",
+  "hq_30989297": "pexels 30989297",
+  "px_41023788": "pexels 41023788",
+  "px_37989405": "pexels 37989405",
+  "px_33009755": "pexels 33009755",
+  "px_27977162": "pexels 27977162",
+  "px_18624059": "pexels 18624059",
+  "px_41092399": "pexels 41092399"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "cherry-blossom-2027-first-forecast-3-things-before-you-book",
+ "spec": "reel/specs/cherry-blossom-2027-first-forecast-3-things-before-you-book.json",
+ "video": "reel/out/cherry-blossom-2027-first-forecast-3-things-before-you-book.mp4",
+ "why_in_set": "v3 run 1 Jan ~17:00 MYT: MOST COMMON #8 cherry blossom planning, kbyg-orig, SAKURA2027, 51.5 s, first JMC forecast; guide updated this run",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Japan sakura clips (Tokyo Tower with sakura, Ueno Park series, temple blossoms), Shinkansen at Kyoto Station over 'go west', Tokyo stations/bay over the forecast-update point; plum-looking clips left out"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "JMC n-kishou.com first 2027 forecast (17 Dec, next 5 Jan) read 1 Jan: Tokyo 19 Mar / 27 Mar (-4), Osaka 31 Mar, Kyoto 1 Apr; guide (JMA 2026): first-to-full gap 7-10 days in big cities, Tokyo 13-day spread 2021-2026"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds only far in Ueno picnic shots"
+  }
+ }
+}

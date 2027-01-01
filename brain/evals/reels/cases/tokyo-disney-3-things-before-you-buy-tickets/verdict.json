@@ -1,0 +1,20 @@
+{
+ "slug": "tokyo-disney-3-things-before-you-buy-tickets",
+ "spec": "reel/specs/tokyo-disney-3-things-before-you-buy-tickets.json",
+ "video": "reel/out/tokyo-disney-3-things-before-you-buy-tickets.mp4",
+ "why_in_set": "v3 run 1 Jan ~16:40 MYT: MOST COMMON FIRST #1 Tokyo Disney, kbyg-orig, DISNEY, 50.3 s, dm_strip on",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "real Tokyo Disney monorail (Commons video + Pexels 'Ride to Disney Sea'), Cinderella Castle + Fantasy Springs photos over the park point; generic Tokyo station/bay footage over tickets and app, never labelled"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "facts.md 205 + DISNEY guide (official ticket pages/FAQ read 24 Dec): one park one date, no hopper/multi-day, 14:00 two months ahead, online only, date changeable not park, free pass ended 31 Aug 2026, DPA 1,000-2,500, Baymax 81 cm"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "station crowds far or mid-distance, no characters"
+  }
+ }
+}

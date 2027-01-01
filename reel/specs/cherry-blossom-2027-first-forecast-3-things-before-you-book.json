@@ -1,0 +1,244 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_kyotoriver.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "cherry-blossom-2027-first-forecast-3-things-before-you-book",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "SAKURA2027",
+ "guide": "japan-cherry-blossom-2027-when-and-where",
+ "series": "Cherry blossom 2027",
+ "angle": "MOST COMMON FIRST #8 cherry blossom planning: the first 2027 forecast is out (JMC 17 Dec) + first bloom vs full bloom + keep nights flexible (new angle; cherry-blossom-2027-3-dates covered the date windows by city)",
+ "source": "Japan Meteorological Corporation n-kishou.com/corp/news-contents/sakura/ (first 2027 forecast issued 17 Dec 2026, next update 5 Jan 2027), read 1 Jan 2027; guide japan-cherry-blossom-2027-when-and-where updated + deployed this run (new section 'The first 2027 forecast'); JMA 2026 gaps and 13-day Tokyo spread from the guide (JMA tables read 14 Dec).",
+ "dm_reason": "someone planning a cherry blossom trip gets the 2027 forecast city by city next to last year's real dates, which city fits their arrival dates, and the station-by-station spot guides for Tokyo, Kyoto and Osaka",
+ "emph": [
+  "March 19th",
+  "27th",
+  "April 1st",
+  "January 5th"
+ ],
+ "pronounce": [],
+ "hook": {
+  "tag": "CHERRY BLOSSOM 2027",
+  "lines": [
+   "Cherry blossom 2027?",
+   "3 things before you book"
+  ],
+  "short": "Sakura 2027|first forecast"
+ },
+ "cover": {
+  "title": "Cherry blossom 2027?|[3 things before you book]",
+  "category": "CHERRY BLOSSOM 2027",
+  "color": "pink",
+  "clip": "sk_36667290.mp4",
+  "t": 1.5
+ },
+ "opening_clip": "pexels:36667290 Tokyo Tower in blue sky framed by pink cherry branches moving in the wind (vertical, bright)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sk_36667290.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Tokyo's cherry trees should open on March nineteenth.",
+     "Tokyo's cherry trees should open on March 19th."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sk_31424703.mp4",
+     0.0
+    ],
+    [
+     "sk_31424691.mp4",
+     0.0
+    ],
+    [
+     "sk_31387620.mp4",
+     0.0
+    ],
+    [
+     "px_41365481.mp4",
+     0.0
+    ],
+    [
+     "sk_36667297.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "pink",
+    "kicker": "1",
+    "title": "The first forecast is early",
+    "small": "Tokyo full bloom March 27th"
+   },
+   "clauses": [
+    [
+     "First, the first forecast is out, and it's early.",
+     "First, the first forecast is out, and it's early."
+    ],
+    [
+     "Japan Meteorological Corporation puts Tokyo's full bloom on March twenty-seventh, four days before a normal year.",
+     "Japan Meteorological Corporation puts Tokyo's full bloom on March 27th, 4 days before a normal year."
+    ],
+    [
+     "Osaka follows on March thirty-first, and Kyoto on April first.",
+     "Osaka follows on March 31st, and Kyoto on April 1st."
+    ],
+    [
+     "So the last days of March cover all three, if you start in Tokyo and go west.",
+     "So the last days of March cover all three, if you start in Tokyo and go west."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sk_31424701.mp4",
+     0.0
+    ],
+    [
+     "sk_31424704.mp4",
+     0.0
+    ],
+    [
+     "sk_31424694.mp4",
+     0.0
+    ],
+    [
+     "sk_31313620.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "2",
+    "title": "Go for full bloom",
+    "small": "Not the first flowers"
+   },
+   "clauses": [
+    [
+     "Second, plan around full bloom, not the first flowers.",
+     "Second, plan around full bloom, not the first flowers."
+    ],
+    [
+     "First bloom only means five or six flowers open on the city's sample tree.",
+     "First bloom only means 5 or 6 flowers open on the city's sample tree."
+    ],
+    [
+     "Last year, full bloom came seven to ten days later in the big cities.",
+     "Last year, full bloom came 7 to 10 days later in the big cities."
+    ],
+    [
+     "The week after full bloom is your window.",
+     "The week after full bloom is your window."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "px_37989405.mp4",
+     0.0
+    ],
+    [
+     "px_41023788.mp4",
+     0.0
+    ],
+    [
+     "px_41092399.mp4",
+     0.0
+    ],
+    [
+     "px_27977162.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "3",
+    "title": "Keep 2 nights flexible",
+    "small": "Next update January 5th"
+   },
+   "clauses": [
+    [
+     "Third, keep one or two nights you can move.",
+     "Third, keep one or two nights you can move."
+    ],
+    [
+     "The forecast is updated on January fifth, and again every week in March.",
+     "The forecast is updated on January 5th, and again every week in March."
+    ],
+    [
+     "Tokyo's real full bloom has moved by thirteen days between recent years.",
+     "Tokyo's real full bloom has moved by 13 days between recent years."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_18624059.mp4",
+     0.0
+    ],
+    [
+     "px_33009755.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for every city's date, and where to go for yours.",
+     "Comment DM for every city's date, and where to go for yours."
+    ]
+   ]
+  }
+ ],
+ "promise": "Reel gives 3 points (first 2027 forecast: Tokyo 27 Mar, Osaka 31 Mar, Kyoto 1 Apr; first bloom vs full bloom, 7-10 day gap; next update 5 Jan, 13-day spread, keep nights flexible). The SAKURA2027 page has more: the forecast table for 7 cities incl. Nagoya, Hiroshima, Fukuoka, Sapporo (23 Apr, 13 days early), 2026 real dates for 9 cities, which city for which arrival dates, Hokkaido/Hakodate for late April, Okinawa's January blossoms, Tokyo timed entry at peak, and links to the Tokyo/Kyoto/Osaka spots-by-station guides.",
+ "grader_note": "kbyg-orig (44-60 s, Q15 skipped). Footage: Japan sakura only (Pexels Tokyo Tower + sakura 36667290, Gu Ko Ueno Park series, Ali Alcantara temple blossoms, a Shinkansen at Kyoto Station, Tokyo streets); plum-looking clips left out; nothing labelled as a place it isn't.",
+ "caption": "Cherry blossom 2027? 3 things before you book 🌸🗓️\nCherry blossom 2027\n\n1️⃣ The first forecast is early\nJapan Meteorological Corporation's first 2027 forecast (17 December) has Tokyo opening on 19 March and reaching full bloom on 27 March, 4 days before a normal year. Osaka is due 31 March and Kyoto 1 April, so the last days of March cover all three if you start in Tokyo and go west.\n\n2️⃣ Go for full bloom\nFirst bloom only means 5 or 6 flowers open on the city's sample tree. Last year full bloom came 7 to 10 days later in Tokyo, Kyoto, Osaka and Fukuoka. The week after full bloom is your window.\n\n3️⃣ Keep 2 nights flexible\nThe forecast is updated on 5 January and weekly in March, and Tokyo's real full bloom has moved by 13 days between recent years. Book Tokyo first, then keep a night or two you can slide.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for every city's date, and where to go for yours.\n\n🎥 Video clips: Pexels.\n\n#CherryBlossom2027 #Sakura2027 #JapanCherryBlossom #Hanami #JapanTravel",
+ "clip_sources": {
+  "sk_36667290": "pexels 36667290",
+  "sk_31424703": "pexels 31424703",
+  "sk_31424691": "pexels 31424691",
+  "sk_31387620": "pexels 31387620",
+  "px_41365481": "pexels 41365481",
+  "sk_36667297": "pexels 36667297",
+  "sk_31424701": "pexels 31424701",
+  "sk_31424704": "pexels 31424704",
+  "sk_31424694": "pexels 31424694",
+  "sk_31313620": "pexels 31313620",
+  "px_37989405": "pexels 37989405",
+  "px_41092399": "pexels 41092399",
+  "px_27977162": "pexels 27977162",
+  "px_18624059": "pexels 18624059",
+  "px_41023788": "pexels 41023788",
+  "px_33009755": "pexels 33009755"
+ }
+}
