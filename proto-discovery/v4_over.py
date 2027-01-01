@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "mikimoto-pearl-island": "Watch the Ama Women Divers at the Island Where Cultured Pearls Began",
+ "awaji-ningyoza": "See a Live 400-Year-Old Puppet Play on Awaji Island, With an English Audio Guide",
+ "kuroshio-market": "Watch a Whole Tuna Cut Up at Kuroshio Market, Then Eat It by the Sea",
+ "national-museum-of-art-osaka": "Go Underground for Contemporary Art at Osaka's National Museum of Art",
+ "yokosuka-naval-cruise": "Cruise Past Warships and Submarines in Yokosuka's Naval Port",
+ "legoland-tokyo": "Build, Ride and See a LEGO Tokyo at LEGOLAND Discovery Center in Odaiba",
+ "anpanman-yokohama": "Take Little Ones to the Anpanman Play Museum and Live Shows in Yokohama",
+ "cosmo-world": "Ride the Cosmo Clock 21 Ferris Wheel Over Yokohama's Harbour",
+ "otokoyama-sake": "Watch Winter Sake Brewing and Taste It Free at Otokoyama in Asahikawa",
  "asahi-beer-suita": "Tour the Asahi Brewery in Suita, with a VR Ride and a Drink at the End",
  "nishinomiya-shrine": "Visit the Head Shrine of Ebisu, God of Business, Between Osaka and Kobe",
  "koka-ninja-house": "Find the Trapdoors and Secret Doors in a Real Ninja Family's House",
@@ -381,6 +390,14 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "mikimoto-pearl-island": dict(walk="About 5–10 min on foot from Toba Station"),
+ "awaji-ningyoza": dict(walk="About 1 min on foot from the Fukura highway bus stop"),
+ "kuroshio-market": dict(walk="A short walk from the Wakayama Marina City bus stop"),
+ "national-museum-of-art-osaka": dict(walk="About 5 min on foot from Watanabebashi Station"),
+ "yokosuka-naval-cruise": dict(walk="About 5 min on foot from Keikyu Shioiri Station"),
+ "legoland-tokyo": dict(walk="About 2 min on foot from Odaiba-kaihinkoen Station"),
+ "anpanman-yokohama": dict(walk="About 3 min on foot from Shin-Takashima Station (Exit 3)"),
+ "cosmo-world": dict(walk="About 2 min on foot from Minatomirai Station"),
  "asahi-beer-suita": dict(walk="About 10 min on foot from JR Suita Station (east gate)"),
  "nishinomiya-shrine": dict(walk="About 5 min on foot from Hanshin Nishinomiya Station"),
  "koka-ninja-house": dict(walk="About 20 min on foot from JR Konan Station"),

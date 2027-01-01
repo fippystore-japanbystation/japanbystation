@@ -818,5 +818,50 @@
   "on": "2027-01-01",
   "url": "https://www.hakonenavi.jp/hakone-ropeway/",
   "found": "WRONG: ropeway runs to 17:00 Feb-Nov (16:15 Dec-Jan), not 16:45: fixed on lake-ashi and owakudani; boat fare ¥1,700 not on our page"
+ },
+ "mikimoto-pearl-island": {
+  "on": "2027-01-01",
+  "url": "https://www.mikimoto-pearl-island.jp/en/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85",
+  "found": "ok (new place, written from this page)"
+ },
+ "awaji-ningyoza": {
+  "on": "2027-01-01",
+  "url": "https://awajiningyoza.com/en/information",
+  "found": "ok (new place, written from this page)"
+ },
+ "kuroshio-market": {
+  "on": "2027-01-01",
+  "url": "https://www.gltjp.com/en/directory/item/14147/",
+  "found": "ok (new place, written from this page)"
+ },
+ "national-museum-of-art-osaka": {
+  "on": "2027-01-01",
+  "url": "https://www.gltjp.com/en/directory/item/11640/",
+  "found": "ok (new place, written from this page)"
+ },
+ "yokosuka-naval-cruise": {
+  "on": "2027-01-01",
+  "url": "https://yokosuka-gunko.jp/en/",
+  "found": "ok (new place, written from this page)"
+ },
+ "legoland-tokyo": {
+  "on": "2027-01-01",
+  "url": "https://www.gotokyo.org/en/spot/468/index.html",
+  "found": "ok (new place, written from this page)"
+ },
+ "anpanman-yokohama": {
+  "on": "2027-01-01",
+  "url": "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=138",
+  "found": "ok (new place, written from this page)"
+ },
+ "cosmo-world": {
+  "on": "2027-01-01",
+  "url": "https://www.gltjp.com/en/directory/item/10058",
+  "found": "ok (new place, written from this page)"
+ },
+ "otokoyama-sake": {
+  "on": "2027-01-01",
+  "url": "https://www.visit-hokkaido.jp/en/spot/detail_10118.html",
+  "found": "ok (new place, written from this page)"
  }
 }
