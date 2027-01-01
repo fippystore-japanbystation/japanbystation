@@ -125,6 +125,8 @@ All are finished Reels: Only 3 Jan 20:30 needs a new one. The list "3 JAN SIX" b
 
 - MONDAY 4 JAN after 12zj: 10:00 women 50-60 still at work; 12:30 El Nino next three months (food, water, heat); 15:00 household debt; 18:00 TOBA told through people (what a big eruption does to flights, harvest, rice price; who watches it; no sign of eruption) INSTEAD of Arctic life; 20:30 vaccine B v3; 22:30 OPEN: pick on 2 Jan a topic that touches people (ocean species dropped). 3 Jan 20:30 tsunami 481 m: tell it through the cruise ships and people who pass that bay and who warns them, or swap it. Kamo'oalewa stone dropped; magnetic pole only if a real effect on people is found; volcano-cold story only through harvests.
 
+- 1 Jan 18:40: SUN 3 JAN 20:30 = power-bank rule on planes (F2) instead of the tsunami; MON 4 JAN 22:30 = airline earns 2.70 dollars a passenger (F1); politics script P waits for Ling's word. All in drafts/politics-aviation-0101.md.
+
 ## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (gone from Facebook's scheduled list at 10:33, not published; not deleted by me, probably by Ling; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
 ## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
