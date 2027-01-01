@@ -1,0 +1,277 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "dm_early": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "rail-pass-before-you-know-the-route",
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · 5 routes added up",
+ "keyword": "JRPASS",
+ "guide": "japan-rail-pass-when-it-pays",
+ "series": "Japan trip",
+ "angle": "HU15",
+ "source": "Ling 31 Dec 08:56: 2 human Reels a day after 2 Jan; script written this run in the approved human model (HU1-HU3); facts only from the live guide japan-rail-pass-when-it-pays (official JR Pass price page + Yahoo! Transit fares, checked 16 Dec 2026).",
+ "dm_reason": "someone planning Tokyo, Kyoto and Osaka (or a longer route) gets five real routes added up against the ¥50,000 pass, the regional passes that do pay (Kansai-Hiroshima ¥17,000, Hokkaido) and the Nozomi extra-ticket rule",
+ "emph": [
+  "fifty thousand",
+  "twenty thousand",
+  "five thousand",
+  "the route"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Osaka",
+  "Tokyo",
+  "Fukuoka"
+ ],
+ "hook": {
+  "tag": "JAPAN TRIP",
+  "lines": [
+   "The rail pass",
+   "before the route"
+  ],
+  "short": "Rail pass|before the route?"
+ },
+ "cover": {
+  "title": "Buying the rail pass first?|[Draw the route, then decide]",
+  "category": "JAPAN TRIP",
+  "color": "sky",
+  "clip": "jp_41119817b.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:41119817 green-and-white bullet train sliding into a bright Tokyo Station platform (moving, brightened)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "jp_41119817b.mp4",
+     0.0
+    ],
+    [
+     "jp_14938845.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why do we buy the rail pass before the route?",
+     "Why do we buy the rail pass before the route?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "jp_27606274.mp4",
+     0.0
+    ],
+    [
+     "jp_8044819.mp4",
+     0.0
+    ],
+    [
+     "jp_16911330.mp4",
+     0.0
+    ],
+    [
+     "jp_7252265.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Almost everyone planning Japan hears the same advice: get the rail pass.",
+     "Almost everyone planning Japan hears the same advice: get the rail pass."
+    ],
+    [
+     "It sounds like the smart choice, so it gets bought first.",
+     "It sounds like the smart choice, so it gets bought first."
+    ],
+    [
+     "And the trip is planned around it later.",
+     "And the trip is planned around it later."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "jp_41092399.mp4",
+     0.0
+    ],
+    [
+     "jp_41365481.mp4",
+     0.0
+    ],
+    [
+     "jp_39334669.mp4",
+     0.0
+    ],
+    [
+     "jp_41207267.mp4",
+     0.0
+    ],
+    [
+     "jp_19756655.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But look at the trip most people take.",
+     "But look at the trip most people take."
+    ],
+    [
+     "Tokyo to Kyoto, on to Osaka, and back to Tokyo is about twenty-eight thousand yen in single tickets.",
+     "Tokyo to Kyoto, on to Osaka, and back to Tokyo is about ¥28,000 in single tickets."
+    ],
+    [
+     "The seven-day pass now costs fifty thousand.",
+     "The 7-day pass now costs ¥50,000."
+    ],
+    [
+     "So on that trip, the pass costs you over twenty thousand yen more.",
+     "So on that trip, the pass costs you over ¥20,000 more."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "jp_38911077.mp4",
+     0.0
+    ],
+    [
+     "jp_11023781.mp4",
+     0.0
+    ],
+    [
+     "jp_41035964.mp4",
+     0.0
+    ],
+    [
+     "jp_30355204.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, the pass does pay on bigger trips.",
+     "To be fair, the pass does pay on bigger trips."
+    ],
+    [
+     "Go all the way to Fukuoka and back inside seven days, and it saves you about five thousand yen.",
+     "Go all the way to Fukuoka and back inside 7 days, and it saves you about ¥5,000."
+    ],
+    [
+     "But only if you really ride all of it.",
+     "But only if you really ride all of it."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "jp_38296540.mp4",
+     0.0
+    ],
+    [
+     "jp_34883472.mp4",
+     0.0
+    ],
+    [
+     "jp_41612412.mp4",
+     0.0
+    ],
+    [
+     "jp_35204079.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "So don't fit your trip to the pass.",
+     "So don't fit your trip to the pass."
+    ],
+    [
+     "Draw the route first, add up the long rides, and let the numbers decide.",
+     "Draw the route first, add up the long rides, and let the numbers decide."
+    ],
+    [
+     "A pass should follow the plan, not become it.",
+     "A pass should follow the plan, not become it."
+    ],
+    [
+     "Are you a pass person, or a ticket-by-ticket person?",
+     "Are you a pass person, or a ticket-by-ticket person?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "jp_18413834.mp4",
+     0.0
+    ],
+    [
+     "jp_39533079.mp4",
+     0.0
+    ],
+    [
+     "jp_15985939.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M, and we'll send our rail pass guide: five real routes, added up against the pass.",
+     "Comment DM, and we'll send our rail pass guide: 5 real routes, added up against the pass."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU15). Facts from japan-rail-pass-when-it-pays (checked 16 Dec 2026): 7-day pass ¥50,000 on the official site (¥53,000 overseas agencies since 1 Oct 2026); Tokyo-Kyoto-Osaka-Tokyo ¥27,770 in single tickets (said 'about 28,000'), pass about ¥22,000 more ('over 20,000'); Tokyo-Kyoto-Hiroshima-Fukuoka-Tokyo ¥54,880, pays by about ¥4,900 ('about 5,000'), only if all ridden. Guide adds: all 5 routes in a table, the 7-consecutive-days rule, Nozomi extra ticket ¥4,960, regional passes (Kansai-Hiroshima ¥17,000 with the Miyajima ferry, Sapporo-Furano ¥11,000, JR East-South Hokkaido ¥40,000), what to do instead (single tickets + Suica/ICOCA).",
+ "grader_note": "human test (55-80 s; Q2/Q15/Q19b/Q24 skipped; Q10 up to 14 words / 5.5 s; Q13 up to 11 s). dm_strip ON. Footage: bullet trains at Japanese platforms (Tokyo Station E5, Kyoto Station N700), a JR ticket gate, a Rail Pass office crowd (far), station people from behind, Osaka Station, Hiroshima Dome + aerial over the Fukuoka line (never labelled as Fukuoka), Tokyo skyline. No train labelled by name.",
+ "caption": "Why do we buy the rail pass before the route?\n\nAlmost everyone planning Japan hears the same advice: get the rail pass. It sounds like the smart choice, so it gets bought first, and the trip is planned around it. But on the trip most people take, Tokyo to Kyoto, on to Osaka and back to Tokyo, single tickets come to about ¥28,000, and the 7-day pass now costs ¥50,000. To be fair, it does pay on bigger trips: go all the way to Fukuoka and back inside 7 days and it saves about ¥5,000, if you really ride all of it. So draw the route first, add up the long rides, and let the numbers decide.\n\nAre you a pass person, or a ticket-by-ticket person?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM, and we'll send our rail pass guide: 5 real routes, added up against the pass.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #japanrailpass #shinkansen #traveltips",
+ "clip_sources": {
+  "jp_41119817b": "pexels 41119817",
+  "jp_14938845": "pexels 14938845",
+  "jp_27606274": "pexels 27606274",
+  "jp_8044819": "pexels 8044819",
+  "jp_16911330": "pexels 16911330",
+  "jp_7252265": "pexels 7252265",
+  "jp_41092399": "pexels 41092399",
+  "jp_41365481": "pexels 41365481",
+  "jp_39334669": "pexels 39334669",
+  "jp_41207267": "pexels 41207267",
+  "jp_19756655": "pexels 19756655",
+  "jp_38911077": "pexels 38911077",
+  "jp_11023781": "pexels 11023781",
+  "jp_41035964": "pexels 41035964",
+  "jp_30355204": "pexels 30355204",
+  "jp_38296540": "pexels 38296540",
+  "jp_34883472": "pexels 34883472",
+  "jp_41612412": "pexels 41612412",
+  "jp_35204079": "pexels 35204079",
+  "jp_18413834": "pexels 18413834",
+  "jp_39533079": "pexels 39533079",
+  "jp_15985939": "pexels 15985939"
+ }
+}

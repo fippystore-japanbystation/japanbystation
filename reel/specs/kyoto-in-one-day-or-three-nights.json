@@ -1,0 +1,279 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "dm_early": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "sharp_fit": false,
+ "music": "m_kyotoriver.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "kyoto-in-one-day-or-three-nights",
+ "dm_strip": false,
+ "keyword": "KYOTODAYS",
+ "guide": "how-many-days-in-kyoto-winter",
+ "series": "Kyoto trip",
+ "angle": "HU16",
+ "source": "Ling 31 Dec 08:56: 2 human Reels a day after 2 Jan; script written this run in the approved human model; facts only from the live guide how-many-days-in-kyoto-winter (checked 20 Dec 2026).",
+ "dm_reason": "someone squeezing Kyoto into a Japan trip gets the 2-, 3- and 4-day plans with the extra train fares, which hotel base works for all of them, and what winter's early dark changes",
+ "emph": [
+  "one day",
+  "quarter to five",
+  "three nights",
+  "forty-five"
+ ],
+ "pronounce": [
+  "Kyoto",
+  "Osaka",
+  "Tokyo",
+  "Kiyomizu-dera",
+  "Fushimi Inari",
+  "Nara"
+ ],
+ "hook": {
+  "tag": "KYOTO TRIP",
+  "lines": [
+   "Kyoto",
+   "in one day?"
+  ],
+  "short": "Kyoto|in one day?"
+ },
+ "cover": {
+  "title": "Kyoto in one day?|[Or three nights in one hotel]",
+  "category": "KYOTO TRIP",
+  "color": "sun",
+  "clip": "ky_20666881b.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:20666881 walking through the bright orange tunnel of torii gates at Fushimi Inari (vertical, moving, brightened)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "ky_20666881b.mp4",
+     0.0
+    ],
+    [
+     "ky_9494252.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why do so many people see Kyoto in one day?",
+     "Why do so many people see Kyoto in one day?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "ky_41365481.mp4",
+     0.0
+    ],
+    [
+     "ky_20666366.mp4",
+     0.0
+    ],
+    [
+     "ky_32111756.mp4",
+     0.0
+    ],
+    [
+     "ky_17433360.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Kyoto often becomes the day trip, squeezed between Tokyo and Osaka.",
+     "Kyoto often becomes the day trip, squeezed between Tokyo and Osaka."
+    ],
+    [
+     "Temples in the morning, a shrine after lunch, a train back at night.",
+     "Temples in the morning, a shrine after lunch, a train back at night."
+    ],
+    [
+     "On paper, it fits.",
+     "On paper, it fits."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "ky_31385442.mp4",
+     0.0
+    ],
+    [
+     "ky_32111766.mp4",
+     0.0
+    ],
+    [
+     "ky_42013433.mp4",
+     0.0
+    ],
+    [
+     "ky_20666702.mp4",
+     0.0
+    ],
+    [
+     "ky_32111750.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But in winter, it's dark by about a quarter to five.",
+     "But in winter, it's dark by about 4:45."
+    ],
+    [
+     "The big sights sit on different sides of the city, so much of that day is spent getting between them.",
+     "The big sights sit on different sides of the city, so much of that day is spent getting between them."
+    ],
+    [
+     "You see the queues, and you miss the quiet.",
+     "You see the queues, and you miss the quiet."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "ky_31385434.mp4",
+     0.0
+    ],
+    [
+     "ky_31363769.mp4",
+     0.0
+    ],
+    [
+     "ky_11834439.mp4",
+     0.0
+    ],
+    [
+     "ky_32220756.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, one day is better than none.",
+     "To be fair, one day is better than none."
+    ],
+    [
+     "Pick one side of the city, start early, and it can be a good day.",
+     "Pick one side of the city, start early, and it can be a good day."
+    ],
+    [
+     "Kiyomizu-dera opens at six, and Fushimi Inari never closes.",
+     "Kiyomizu-dera opens at 6:00, and Fushimi Inari never closes."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "ky_38556529.mp4",
+     0.0
+    ],
+    [
+     "ky_17431600.mp4",
+     0.0
+    ],
+    [
+     "ky_31387609.mp4",
+     0.0
+    ],
+    [
+     "ky_17431701.mp4",
+     0.0
+    ],
+    [
+     "ky_17433359.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "But if you can, give Kyoto three nights in one hotel near Kyoto Station.",
+     "But if you can, give Kyoto 3 nights in one hotel near Kyoto Station."
+    ],
+    [
+     "Two days for the city, and one for Nara, about forty-five minutes away by train.",
+     "2 days for the city, and 1 for Nara, about 45 minutes away by train."
+    ],
+    [
+     "You unpack once, and the famous places finally have room to breathe.",
+     "You unpack once, and the famous places finally have room to breathe."
+    ],
+    [
+     "Would you give Kyoto one day, or three?",
+     "Would you give Kyoto one day, or three?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "ky_37901319.mp4",
+     0.0
+    ],
+    [
+     "ky_39545390.mp4",
+     0.0
+    ],
+    [
+     "ky_20666883.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M, and we'll send our Kyoto days guide: the two, three and four-day plans, with the fares.",
+     "Comment DM, and we'll send our Kyoto days guide: the 2, 3 and 4-day plans, with the fares."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU16). Facts from how-many-days-in-kyoto-winter (checked 20 Dec 2026): dark by about 16:45 in mid-December ('a quarter to five'); famous sights fit 2 days if you start early; Nara about 45 min by JR, so no hotel change; 3 nights in one hotel near Kyoto Station; Kiyomizu-dera opens 6:00; Fushimi Inari never closes. 'Different sides of the city' from kyoto-first-trip (sights in four directions). Guide adds: the 2/3/4-day table with extra fares (Inari ¥300, Arashiyama ¥480, Nara ~¥1,440, Uji ¥480, Fushimi ¥600), sunset table to February, snow-morning tip, where to stay.",
+ "grader_note": "human test (55-80 s; Q2/Q15/Q19b/Q24 skipped). dm_strip OFF (alternation). Footage: real Kyoto (Fushimi Inari gates, Yasaka pagoda lanes, Kyoto Station + Shinkansen, a Kyoto city bus, Togetsukyo, Kiyomizu), Nara (Todai-ji approach crowd far, deer). Crowds mid-distance or from behind.",
+ "caption": "Why do so many people see Kyoto in one day?\n\nKyoto often becomes the day trip, squeezed between Tokyo and Osaka. But in winter it's dark by about 4:45, and the big sights sit on different sides of the city, so much of that day goes on getting between them. To be fair, one day is better than none: pick one side of the city and start early (Kiyomizu-dera opens at 6:00, Fushimi Inari never closes). But if you can, give Kyoto 3 nights in one hotel near Kyoto Station: 2 days for the city and 1 for Nara, about 45 minutes away by train.\n\nWould you give Kyoto one day, or three?\n\n📤 Send this to whoever you're going with.\n💬 Comment DM, and we'll send our Kyoto days guide: the 2, 3 and 4-day plans, with the fares.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #kyoto #kyototravel #slowtravel",
+ "clip_sources": {
+  "ky_20666881b": "pexels 20666881",
+  "ky_9494252": "pexels 9494252",
+  "ky_41365481": "pexels 41365481",
+  "ky_20666366": "pexels 20666366",
+  "ky_32111756": "pexels 32111756",
+  "ky_17433360": "pexels 17433360",
+  "ky_31385442": "pexels 31385442",
+  "ky_32111766": "pexels 32111766",
+  "ky_42013433": "pexels 42013433",
+  "ky_20666702": "pexels 20666702",
+  "ky_32111750": "pexels 32111750",
+  "ky_31385434": "pexels 31385434",
+  "ky_31363769": "pexels 31363769",
+  "ky_11834439": "pexels 11834439",
+  "ky_32220756": "pexels 32220756",
+  "ky_17431600": "pexels 17431600",
+  "ky_31387609": "pexels 31387609",
+  "ky_17431701": "pexels 17431701",
+  "ky_38556529": "pexels 38556529",
+  "ky_17433359": "pexels 17433359",
+  "ky_37901319": "pexels 37901319",
+  "ky_39545390": "pexels 39545390",
+  "ky_20666883": "pexels 20666883"
+ }
+}

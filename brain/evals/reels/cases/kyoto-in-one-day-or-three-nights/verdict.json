@@ -1,0 +1,20 @@
+{
+ "slug": "kyoto-in-one-day-or-three-nights",
+ "spec": "reel/specs/kyoto-in-one-day-or-three-nights.json",
+ "video": "reel/out/kyoto-in-one-day-or-three-nights.mp4",
+ "why_in_set": "v3 run 2 Jan ~04:50 MYT: human HU16, KYOTODAYS, ~66 s, dm_strip off, not_before 6 Jan 13:25Z (21:30 MYT FB slot)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Fushimi Inari gates, Kyoto Station + Shinkansen + city bus over the day-trip lines, Yasaka lanes and Kiyomizu crowds over 'queues', Nara Todai-ji approach and deer over the Nara line"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "how-many-days-in-kyoto-winter (checked 20 Dec 2026): dark ~16:45, 3 nights near Kyoto Station, Nara ~45 min by JR, Kiyomizu-dera 6:00, Fushimi Inari never closes"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "crowds mid-distance or from behind; 17431628 / 31385031 (faces close) not used"
+  }
+ }
+}

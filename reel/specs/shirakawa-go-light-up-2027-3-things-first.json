@@ -1,0 +1,244 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "dm_early": false,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "shirakawa-go-light-up-2027-3-things-first",
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · every tour side by side",
+ "keyword": "SHIRAKAWAGO",
+ "guide": "shirakawa-go-light-up-2027",
+ "series": "Japan this winter",
+ "angle": "Shirakawa-go light-up 2027: fixed dates / Takayama tours + deck / go by day (January item on the rolling calendar)",
+ "source": "guide shirakawa-go-light-up-2027 (Shirakawa-go Tourist Association + Nohi Bus pages, facts checked 16 Dec 2026)",
+ "dm_reason": "someone who is in Takayama, Kanazawa or Nagoya in January gets every way into the light-up side by side (Nohi courses A/B/C with times, agency tours from Nagoya/Osaka/Kyoto), the regular-bus timetable for a day visit and the event-day rules",
+ "emph": [
+  "four",
+  "sixteen thousand",
+  "seventy-five"
+ ],
+ "pronounce": [
+  "Shirakawa-go",
+  "Takayama",
+  "Kanazawa",
+  "Nohi"
+ ],
+ "hook": {
+  "tag": "JAPAN THIS WINTER",
+  "lines": [
+   "Shirakawa-go light-up?",
+   "3 things to know first"
+  ],
+  "short": "Shirakawa-go|4 nights only"
+ },
+ "cover": {
+  "title": "Shirakawa-go light-up 2027?|[3 things to know first]",
+  "category": "JAPAN THIS WINTER",
+  "color": "sky",
+  "clip": "sh_36221537.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:36221537 thatched gassho farmhouse under deep snow, bright daylight, slow move (Shirakawa-go)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "sh_36221537.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Shirakawa-go lights up on only four January nights.",
+     "Shirakawa-go lights up on only four January nights."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "sh_lightup.jpg",
+     0.0
+    ],
+    [
+     "sh_10528108.mp4",
+     0.0
+    ],
+    [
+     "sh_19983460.mp4",
+     0.0
+    ],
+    [
+     "sh_36219899.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Four fixed nights",
+    "small": "11, 17, 24, 31 January"
+   },
+   "clauses": [
+    [
+     "First, the four nights are fixed, and you can't just turn up.",
+     "First, the four nights are fixed, and you can't just turn up."
+    ],
+    [
+     "It's the 11th, 17th, 24th and 31st of January, from five thirty to seven thirty.",
+     "It's the 11th, 17th, 24th and 31st of January, from 5:30 to 7:30."
+    ],
+    [
+     "No tickets are sold on the day.",
+     "No tickets are sold on the day."
+    ],
+    [
+     "You go in with a tour seat, or a night in the village, booked ahead.",
+     "You go in with a tour seat, or a night in the village, booked ahead."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "sh_41024187.mp4",
+     0.0
+    ],
+    [
+     "sh_41024190.mp4",
+     0.0
+    ],
+    [
+     "sh_night.jpg",
+     0.0
+    ],
+    [
+     "sh_27626134.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Tours from Takayama",
+    "small": "Only Course B has the deck"
+   },
+   "clauses": [
+    [
+     "Second, the bus tours from Takayama are the cheapest way in.",
+     "Second, the bus tours from Takayama are the cheapest way in."
+    ],
+    [
+     "Nohi Bus runs three courses, from thirteen thousand yen.",
+     "Nohi Bus runs 3 courses, from ¥13,000."
+    ],
+    [
+     "Only Course B, at sixteen thousand, gets you onto the deck for the famous view from above.",
+     "Only Course B, at ¥16,000, gets you onto the deck for the famous view from above."
+    ],
+    [
+     "Cancelled seats go back on sale online, so check more than once.",
+     "Cancelled seats go back on sale online, so check more than once."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "sh_37420657.mp4",
+     0.0
+    ],
+    [
+     "sh_6937668.mp4",
+     0.0
+    ],
+    [
+     "sh_35450523.mp4",
+     0.0
+    ],
+    [
+     "sh_41769756.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Full? Go by day",
+    "small": "75 min from Kanazawa"
+   },
+   "clauses": [
+    [
+     "Third, if the tours are full, go by day.",
+     "Third, if the tours are full, go by day."
+    ],
+    [
+     "The bus from Kanazawa takes about seventy-five minutes, two thousand nine hundred yen each way.",
+     "The bus from Kanazawa takes about 75 minutes, ¥2,900 each way."
+    ],
+    [
+     "The village under snow is still the view.",
+     "The village under snow is still the view."
+    ],
+    [
+     "On light-up days, arrive by three twenty, because from three thirty a gate stops anyone without an event pass.",
+     "On light-up days, arrive by 3:20, because from 3:30 a gate stops anyone without an event pass."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "sh_36219877.mp4",
+     0.0
+    ],
+    [
+     "sh_35970027.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Shirakawa-go guide: every tour side by side.",
+     "Comment DM for our Shirakawa-go guide: every tour side by side."
+    ]
+   ]
+  }
+ ],
+ "promise": "Reel gives 3 points (4 fixed nights 11/17/24/31 Jan 17:30-19:30, no day tickets; Nohi Bus tours from Takayama from ¥13,000, only Course B ¥16,000 with the deck, cancelled seats resold online; by day from Kanazawa ~75 min ¥2,900, event-day gate 15:30 / arrive by 15:20). The SHIRAKAWAGO page adds: all 4 ways in with prices (stay, parking ¥6,000-10,000, Nohi A/B/C with departure and return times and what each includes, agency tours e.g. ¥26,000 from Nagoya), the regular-bus timetable from Kanazawa, Takayama and Nagoya, the Nagoya day by yourself vs on a tour, the 20-min uphill walk to the deck, 2-hour winter delays, what to do in the village.",
+ "grader_note": "kbyg-orig. dm_strip ON. Footage: real Shirakawa-go = opener farmhouse clip (pexels 36221537) + 2 Commons photos (light-up from above by Jordy Meow, 3840 px; blue-hour light-up by Yoshiyuki Ito, 2048 px) full screen; other clips are snowy Japanese villages, roads, buses and a snowy shop, never labelled as Shirakawa-go or Takayama (cards name no place over them).",
+ "caption": "Shirakawa-go light-up 2027? 3 things to know first 🏮❄️\nJapan this winter\n\n1️⃣ Four fixed nights\nThe snow village lights up only on 11, 17, 24 and 31 January, 5:30–7:30 pm. No tickets are sold on the day: you go in with a tour seat or a night in the village, booked ahead.\n\n2️⃣ Tours from Takayama\nNohi Bus runs 3 courses from Takayama, from ¥13,000. Only Course B (¥16,000) gets you onto the observation deck for the famous view from above (about 20 minutes uphill on snow). Cancelled seats go back on sale online, so check more than once.\n\n3️⃣ Full? Go by day\nThe regular bus from Kanazawa takes about 75 minutes, ¥2,900 each way, and the village under snow is still the view. On light-up days arrive by 3:20 pm: from 3:30 a gate stops anyone without an event pass.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Shirakawa-go guide: every tour side by side.\n\n🎥 Video clips: Pexels. Photos: Jordy Meow (CC BY-SA 3.0), Yoshiyuki Ito (CC BY-SA 3.0), via Wikimedia Commons.\n\n#shirakawago #japanwinter #takayama #kanazawa #japantravel",
+ "clip_sources": {
+  "sh_36221537": "pexels 36221537",
+  "sh_lightup": "commons Shirakawago.jpg (Jordy Meow, CC BY-SA 3.0)",
+  "sh_10528108": "pexels 10528108",
+  "sh_19983460": "pexels 19983460",
+  "sh_36219899": "pexels 36219899",
+  "sh_41024187": "pexels 41024187",
+  "sh_41024190": "pexels 41024190",
+  "sh_night": "commons Shirakawa Go At Night (198621599).jpeg (Yoshiyuki Ito, CC BY-SA 3.0)",
+  "sh_27626134": "pexels 27626134",
+  "sh_37420657": "pexels 37420657",
+  "sh_6937668": "pexels 6937668",
+  "sh_35450523": "pexels 35450523",
+  "sh_41769756": "pexels 41769756",
+  "sh_36219877": "pexels 36219877",
+  "sh_35970027": "pexels 35970027"
+ }
+}
