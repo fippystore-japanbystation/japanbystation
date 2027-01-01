@@ -22,3 +22,4 @@
 | 1 Jan 09:51 | 26 | invitations sent (run limit is 30, 73 left for next run) |
 | 1 Jan 15:52 | 30 | invitations sent (run limit reached, 68 left for next run) |
 | 1 Jan 18:25 | 300 | Ling asked for many more per run; bulk button "Send invitations" > Select all; three rounds, no warning, list still refills; scheduled runs now up to 200 each; 1,182 followers |
+| 1 Jan 21:54 | 179 | two rounds (80 + 99), no warning; 1.2K followers |
