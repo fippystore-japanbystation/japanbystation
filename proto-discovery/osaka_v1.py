@@ -191,7 +191,7 @@ add("tsutenkaku", "Tsutenkaku", "views", "Tennoji", SH,
     "Shinsekai's retro tower: deck to 21:45; lit as a Christmas tree until 25 December.",
     "The landmark tower of Shinsekai. Eat kushikatsu first, then go up after dinner: the observation deck is open until 21:45 with timed tickets.",
     "45 min", ["views", "night", "retro"], al=["Tsutenkaku", "Shinsekai"],
-    hl=["Observation deck ¥1,500, to 21:45 (last entry 21:15)", "¥1,800 on 30 Dec–3 Jan; closes 19:00 on 31 Dec", "Christmas-tree lighting to 25 Dec"],
+    hl=["Observation deck ¥1,500, to 21:45 (last entry 21:15)", "¥1,800 on 30 Dec–3 Jan", "Christmas-tree lighting to 25 Dec"],
     av=A(hours="To 21:45 (last entry 21:15)", price="¥1,500", status="partial", checked="2026-12-06", src=SH), q="通天閣")
 add("daruma-shinsekai", "Kushikatsu Daruma, Shinsekai main shop", "food", "Tennoji", SH,
     "The original kushikatsu counter: 12 seats, skewers ¥143–308, one dip in the shared sauce.",
@@ -247,7 +247,7 @@ add("sumiyoshi", "Sumiyoshi Taisha", "sight", "Sumiyoshi", "new-year-in-osaka-20
     "A big New Year shrine in south Osaka, open all through New Year's Eve night.",
     "A major Osaka shrine for hatsumode, the first visit of the year, open through New Year's Eve night.",
     "45 min", ["temple", "newyear", "free"], al=["Sumiyoshi", "Sumiyoshi Taisha", "Sumiyoshi Grand Shrine"],
-    hl=["31 Dec 22:00 – 1 Jan 20:00 open", "2–3 Jan 6:00–19:00"],
+    hl=["2–3 Jan 6:00–19:00", "4–5 Jan 6:00–18:00, then 6:30–17:00", "Nankai from Namba: 9 min, then 3 min on foot"],
     av=A(price="Free", status="partial", checked="2026-12-11", src="new-year-in-osaka-2026-2027", note="Only New Year hours are in our guide."), q="住吉大社")
 WU = "osaka-winter-unique-things-to-book"
 add("sumo-show", "Sumo show in Shinsekai", "experience", "Tennoji", WU,

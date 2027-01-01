@@ -863,5 +863,40 @@
   "on": "2027-01-01",
   "url": "https://www.visit-hokkaido.jp/en/spot/detail_10118.html",
   "found": "ok (new place, written from this page)"
+ },
+ "matsumae-castle": {
+  "on": "2027-01-01",
+  "url": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001504.html",
+  "found": "ok; castle museum closed 11 Dec-9 Apr, 9:00-17:00, 360 yen added to the data"
+ },
+ "meguro-river": {
+  "on": "2027-01-01",
+  "url": "https://www.city.meguro.tokyo.jp/kouhou/kusei/kouhou/pr20260309.html",
+  "found": "ok (tourism association says about 4 km, we say 3.8)"
+ },
+ "otaru-art-base": {
+  "on": "2027-01-01",
+  "url": "https://otaru.gr.jp/tourist/202701",
+  "found": "wrong winter hours: 10:00-17:00, last entry 16:30; closed 30 Dec-1 Jan and Wednesdays"
+ },
+ "shibuya-crossing": {
+  "on": "2027-01-01",
+  "url": "https://magnetbyshibuya109.jp/MAG8/",
+  "found": "ok; last entry 21:30 added"
+ },
+ "shiretoko-ice-walk": {
+  "on": "2027-01-01",
+  "url": "https://kamuiwakka.jp/driftice/",
+  "found": "wrong price and season: operator 9,000 yen, 1 Feb-23 Mar (JNTO still 6,000)"
+ },
+ "tenjinbashisuji": {
+  "on": "2027-01-01",
+  "url": "https://osaka-info.jp/experience/ja/osaka/spot/237",
+  "found": "ok"
+ },
+ "tocho": {
+  "on": "2027-01-01",
+  "url": "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou",
+  "found": "ok; closed 2-3 Jan was missing, added"
  }
 }

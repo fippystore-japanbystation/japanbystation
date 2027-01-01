@@ -248,6 +248,7 @@ def block(i,c,q,sheet,mid=True):
     more=_re.sub(r'(<h[2-5][^>]*>)\s*\d{1,2}\.\s+(?=[A-Z])',r'\1',more)
     more=_re.sub(r'(<h[2-5][^>]*>)\s*[A-F]\s*[.·]\s+(?=[A-Z])',r'\1',more)  # audit 28 Dec: "B · Jozankei: a hot-spring valley", "A. The full day": the guide's option letter means nothing on one place  # audit 28 Dec: "3. Domyoji Tenmangu: 800 trees at eye level" is the guide's list number
     for _a,_b in TXFIX.get(i,()): more=more.replace(_a,_b)
+    more=_re.sub(r'<div>(?:(?!</?div\b).)*?<a\b[^>]*href="https://www\.klook\.com/(?:(?!</?div\b).)*?</div>','',more,flags=_re.S)  # audit 1 Jan run 41: a guide's plain klook.com link (NIFREL's "Search NIFREL tickets on Klook") is not a tracked /go/ link; booking links on a place are our box only
     for _s in DROPP.get(i,()): more=_re.sub(r'<p>(?:(?!</p>).)*?'+_re.escape(_s)+r'(?:(?!</p>).)*?</p>','',more,flags=_re.S)
     more=_re.sub(r'<figure\b(?:(?!</figure>).)*?images\.pexels\.com(?:(?!</figure>).)*?</figure>',lambda m_:m_.group(0) if 'Photo' in m_.group(0) or '<figcaption>' not in m_.group(0) else m_.group(0).replace('</figcaption>',' Photo: Pexels</figcaption>'),more,flags=_re.S)  # audit 31 Dec run 36: a Pexels photo from the guide whose caption had no credit
     if i in NOFIG: more=_re.sub(r'<figure\b.*?</figure>','',more,flags=_re.S)

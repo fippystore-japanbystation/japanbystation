@@ -21,8 +21,8 @@ H = {
 "tenguyama": dict(hours="Winter 9:00–20:00, last car up 19:48", src_url="https://tenguyama.ckk.chuo-bus.co.jp/en/hours-and-fees/", hol=["2026-12-28", "2027-01-05", "https://tenguyama.ckk.chuo-bus.co.jp/en/hours-and-fees/"],
     special=[["2026-12-31", "2026-12-31", "Last car up 16:48, last car down 17:00"], ["2027-01-01", "2027-01-01", "Last car up 15:48, last car down 16:00"], ["2027-01-02", "2027-01-03", "Last car up 16:48, last car down 17:00"]],
     holnote="Official: on 31 December and 2–3 January the last car up is 16:48 (down 17:00); on 1 January 15:48 (down 16:00). Other winter days 19:48."),  # audit 31 Dec: read on the operator's hours page
-"otaru-art-base": dict(weekly=[[3, "2026-11-01", "2027-04-30"]], status="partial", hours="About 10:00–16:00 in winter (sources differ)",
-    holnote="Closed on Wednesdays from November to April (when a Wednesday is a holiday it opens and closes the next day). Closed over New Year; exact dates not published."),
+"otaru-art-base": dict(weekly=[[3, "2026-11-01", "2027-04-30"]], status="partial", hours="10:00–17:00 from November to April (last entry 16:30)",
+    holnote="Closed on Wednesdays from November to April (when a Wednesday is a holiday it opens and closes the next day), and on 30 December to 1 January."),
 "takinami": dict(hol=["2026-12-28", "2027-01-05", ""], special=[["2026-12-31", "2027-01-03", "Special New Year hours"]], holnote="Our guide: closed only on 1 January, with special hours over New Year."),
 "sankaku-market": dict(holnote="Closed 1 January per our guide; individual stalls set their own New Year days."),
 "otaru-aquarium": dict(hol=["2026-12-28", "2027-01-05", ""], holnote="Our winter guide lists the aquarium open every day of the winter season, New Year included."),

@@ -17,7 +17,7 @@ add("shibuya-crossing", "Shibuya Crossing", "sight", "Shibuya", SC,
     "Free to watch from Hachiko Square; the lights change about every 2 minutes.",
     "The scramble crossing outside Shibuya Station. Watching from Hachiko Square is free; for the view from above, the MAG8 rooftop on MAGNET by SHIBUYA109 looks straight down on it.",
     "30 min", ["free", "night", "photo", "views"], al=["Shibuya Crossing", "Scramble Crossing", "Hachiko", "Hachiko Square", "MAG8"],
-    hl=["Free from Hachiko Square (JR Hachiko Exit, subway A8)", "MAG8 rooftop: ¥1,800 with one drink, 10:00–22:00, no cash", "Starbucks in QFRONT: no reservations, no window seat promised"],
+    hl=["Free from Hachiko Square (JR Hachiko Exit, subway A8)", "MAG8 rooftop: ¥1,800 with one drink, 10:00–22:00 (last entry 21:30), no cash", "Starbucks in QFRONT: no reservations, no window seat promised"],
     av=A(price="Free", status="verified", checked="2026-11-23", src=SC), q="渋谷スクランブル交差点")
 SS = "shibuya-sky-tickets-sunset"
 add("shibuya-sky", "Shibuya Sky", "views", "Shibuya", SS,
@@ -99,8 +99,8 @@ add("tocho", "Tokyo Metropolitan Government observatory", "views", "Shinjuku", S
     "A free view from 202 m, open to 22:00, about 10 minutes from the JR West Gate.",
     "The free alternative to the paid towers: the South Observatory of the Metropolitan Government Building, 202 m up. Expect a 20–30 minute lift queue.",
     "45 min", ["views", "free", "night"], al=["Tocho", "Metropolitan Government Building", "Tokyo City Hall observatory"],
-    hl=["Free", "South Observatory 9:30–22:00 (last entry 21:30)", "About 10 min on foot from the JR West Gate", "20–30 min lift queue"],
-    av=A(hours="9:30–22:00 (last entry 21:30)", price="Free", status="verified", checked="2026-11-23", src=SG), q="東京都庁")
+    hl=["Free", "South Observatory 9:30–22:00 (last entry 21:30)", "Closed 2–3 January, and on the 1st and 3rd Tuesday of the month", "About 10 min on foot from the JR West Gate", "20–30 min lift queue"],
+    av=A(closed=[["2027-01-02", "2027-01-03"]], hours="9:30–22:00 (last entry 21:30)", price="Free", status="verified", checked="2027-01-01", src=SG, note="AUDIT 1 Jan 2027, zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou: both observatories closed 29–31 Dec and 2–3 Jan; South closed 1st and 3rd Tuesday, North 2nd and 4th Monday (next day when that is a holiday)."), q="東京都庁")
 MK = "tokyo-markets-tsukiji-ameyoko-togoshi-sunamachi"
 add("tsukiji", "Tsukiji Outer Market", "food", "Tsukiji", MK,
     "About 460 food shops; best 9:00–13:00. Closed Sundays, holidays and most Wednesdays.",
@@ -1568,7 +1568,7 @@ add("legoland-tokyo", "LEGOLAND Discovery Center Tokyo, Odaiba (an indoor LEGO p
 APY = "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=138"
 add("anpanman-yokohama", "Yokohama Anpanman Children's Museum (a play museum for toddlers, with live shows)", "experience", "Minato Mirai, Yokohama", None,
     "Take little ones to a play museum built around Japan's best-loved children's hero: re-created scenes like Uncle Jam's bakery, daily stage shows and character greetings upstairs, and a free floor of shops and food below.",
-    "The Yokohama Anpanman Children's Museum in Minato Mirai is aimed at babies, toddlers and young children. The paid museum is upstairs: on the 3rd floor you walk into re-created scenes from the stories, such as Uncle Jam's bakery, and there are stage shows and character greetings every day; the ticket counter and museum shop are on the 2nd floor. The 1st floor, with shops and a food restaurant, is free for everyone. Museum tickets cost ¥2,200–2,600 from age 1, depending on the day (the official site has a price calendar), and entry is by date-and-time web ticket, so buy before you go. The museum is open 10:00–17:00 (last entry 16:00) and the 1st floor 10:00–18:00; it closes from 31 December to 2 January and on occasional maintenance days. It's about 3 minutes on foot from Exit 3 of Shin-Takashima Station on the Minatomirai Line, or about 10 minutes from the east exit of Yokohama Station. Plan on about 2 hours; Cup Noodles Museum and the harbour are a short walk away.",
+    "The Yokohama Anpanman Children's Museum in Minato Mirai is aimed at babies, toddlers and young children. The paid museum is upstairs: on the 3rd floor you walk into re-created scenes from the stories, such as Uncle Jam's bakery, and there are stage shows and character greetings every day; the ticket counter and museum shop are on the 2nd floor. The 1st floor, with shops and a restaurant, is free for everyone. Museum tickets cost ¥2,200–2,600 from age 1, depending on the day (the official site has a price calendar), and entry is by date-and-time web ticket, so buy before you go. The museum is open 10:00–17:00 (last entry 16:00) and the 1st floor 10:00–18:00; it closes from 31 December to 2 January and on occasional maintenance days. It's about 3 minutes on foot from Exit 3 of Shin-Takashima Station on the Minatomirai Line, or about 10 minutes from the east exit of Yokohama Station. Plan on about 2 hours; Cup Noodles Museum and the harbour are a short walk away.",
     "2 hours", ["kids", "family", "indoor", "rainy", "characters", "show", "winter"], al=["Yokohama Anpanman Children's Museum", "Anpanman Museum Yokohama", "Yokohama Anpanman Museum", "Anpanman Children's Museum & Mall", "横浜アンパンマンこどもミュージアム"],
     tt="About 3 min on foot from Shin-Takashima Station Exit 3 (Minatomirai Line); about 10 min from Yokohama Station (east exit)",
     hl=["Play scenes such as Uncle Jam's bakery, for babies to young kids", "Daily stage shows and character greetings", "Museum ¥2,200–2,600 from age 1; date-and-time web tickets", "10:00–17:00 (last entry 16:00); closed 31 Dec–2 Jan", "Free 1st floor of shops and food"],

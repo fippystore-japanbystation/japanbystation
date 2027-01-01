@@ -52,7 +52,7 @@ AV = {
 "hakodate-asaichi": A(hours="Best 7:00–9:00", status="partial", checked="2026-12-05", src="hakodate-morning-market-breakfast", note="Open all year, but each shop has its own days off."),
 "mt-hakodate": A(price="¥1,800 return", status="unverified", src="sapporo-to-hakodate-hokuto"),
 "goryokaku": A(hours="Inside the moat 5:00–18:00 Nov–Mar, 5:00–19:00 Apr–Oct", status="unverified", src="hokkaido-cherry-blossom-may-goryokaku-matsumae", events=[E("Cherry blossom", "2027-04-15", "2027-05-10", "Full bloom 20 Apr in 2026 (normal 2 May)", True)], note="A park and fort: the blossom dates are for the trees, not opening hours."),
-"matsumae-castle": A(status="unverified", src="hokkaido-cherry-blossom-may-goryokaku-matsumae", events=[E("Cherry blossom", "2027-04-18", "2027-05-10", "About 10,000 trees of 250 varieties", True)], note="Castle opening hours aren't in our guide yet."),
+"matsumae-castle": A(status="unverified", src="hokkaido-cherry-blossom-may-goryokaku-matsumae", events=[E("Cherry blossom", "2027-04-18", "2027-05-10", "About 10,000 trees of 250 varieties", True)], hours="Castle museum 9:00–17:00 (last entry 16:30), 10 April to 10 December; closed in winter", price="Castle museum: adults ¥360, children ¥240", note="AUDIT 1 Jan 2027, town.matsumae.hokkaido.jp/bunkazai/detail/00001504.html: museum closed 11 Dec–9 Apr, reopens 10 Apr 2027; the park stays open."),
 "park-hyatt-niseko": A("stay", status="partial", checked="2026-12-09", src="park-hyatt-niseko-hanazono-ski-stay", events=[E("Night skiing", "2026-12-12", "2027-03-22", "16:00–20:00")]),
 "daimaru-sapporo": A(closed=[["2027-01-01", "2027-01-02"]], status="verified", checked="2026-12-05", src="daimaru-sapporo-food-hall"),
 }
