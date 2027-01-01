@@ -101,6 +101,8 @@ Ling's daily plan: 5 text posts + 4 Reels a day 27-29 Dec 2026, then 3 texts + 4
 - **12ze** (1 Jan 13:26, Ling): FOUR Reels a day on 1, 2 and 3 Jan (10:00, 12:30, 15:00, 20:30); SIX a day (12u) again from Monday 4 Jan. What is ready moves back instead of being dropped.
 - **12zf** (1 Jan 13:28, Ling): next 3D Reels use 2, at most 3, 3D backgrounds that change as the story moves (big-production feel); next angle = the men's side (心累, 心酸, what men feel in marriage). Scripts go to him first (drafts/men-and-zuck-0101.md).
 - **12zg** (1 Jan 14:11, Ling): vaccine Reel: do not say 風險小; say the risk exists, with the numbers. And "AI婚礼不要这个内容。 拿走了": the AI-wedding Reel is deleted; no more odd AI-experiment stories.
+- **12zh** (1 Jan 18:11, Ling): (1) from the first NEW Reel on (not the finished ones) the ending says why to follow: 「你呢？你有什麼看法？歡迎留言交流。想看懂世界大事怎麼影響我們的生活，歡迎追蹤。」 (2) Share our best Reel to the Page's Story (Reel page > Share > Your story); El Nino shared 1 Jan 18:25. (3) Invite as many reactors as possible (bulk, up to 200 a run).
+- **12zi** MONETISATION, read on OUR Page's own dashboard 1 Jan 18:15 (Monetisation > Content monetisation; this beats any blog): six criteria for the WAITING LIST (access not guaranteed): 18+ yes; eligible country yes; Page at least 90 DAYS old NO (created 25 Dec 2026 = 25 Mar 2027); 3 Reels in 90 days yes (27); 10,000 FOLLOWERS NO (1,182); 150,000 unique views in the last 28 days yes (215,830, rolling: must still hold in March). Stars: 500 followers for 30 days in a row (3 days so far, about 29 Jan). GOAL: 10,000 followers by 25 Mar 2027 = about 106 a day.
 
 ## Each daily run
 1. `git pull` studio. Read this file, example-post1.txt, log.md (topics done, open stories).
