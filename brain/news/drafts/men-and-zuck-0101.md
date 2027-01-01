@@ -50,7 +50,8 @@ Title idea: 新冠疫苗的副作用，有些真話被壓了下來
 02 第一件，在臉書。祖克柏說，美國政府的人打電話來，又吼又罵，要他們拿掉講副作用的貼文，有些內容是真的。臉書當年寫給白宮的信也承認：有些常常是真的內容，他們沒有刪，可是讓它傳得比較慢。
 03 第二件，在美國藥監局。有一群科學家，想看輝瑞疫苗的審查文件。藥監局說人手不夠，一個月只能給五百頁。全部給完，大約要七十五年。法官不接受，命令他們一個月交出五萬五千頁。
 04 第三件，是心肌炎。二〇二一年二月，以色列就提醒美國，有年輕人打完以後心臟發炎。五月，美國官員寫好了一份全國警報，最後沒有發，只放在網站上。這是共和黨參議員的調查報告說的。
-05 那疫苗是不是很危險？數字不是這樣說。大型整理發現，輝瑞每一百萬劑，大約十三個人心肌炎。得新冠而心肌炎的機會，高出二十倍以上。
-06 我的看法：最可惜的就在這裡。風險明明很小，講出來大家也聽得懂。一藏，小事變成大事，很多人從此什麼都不信了。下一次疫情來，最難找回來的，可能是信任。+ usual ending.
+05 所以，這個風險是有的。二〇二六年的大型整理：輝瑞每一百萬劑，大約十三個人心肌炎；莫德納，大約三十六個。同一份整理也說，得新冠而心肌炎的機會更高。
+06 我的看法：有風險，就應該一開始就說出來。對遇到的那個人來說，不是百萬分之幾，是他自己的身體。先知道，再自己決定，這是每個人的權利。把它壓下來，以後政府再說什麼，很多人就不信了。+ usual ending.
+(v3 of 05-06, Ling 1 Jan 14:11: "不要说风险小，就还是有这个风险。" Never call the risk small / rare in our own words; give the numbers and let people judge. The infection comparison stays as one plain line.)
 Sources: as B v1; FDA: Reuters/Fierce Pharma/Bloomberg Law, Judge Pittman 6 Jan 2022 (500 vs 55,000 pages a month); Johnson PSI majority report "Failure to Warn" 21 May 2025 (one-party report: always say so); Lancet review 2026 via Reason 1 Jul 2026 and EurekAlert 1133988 (12.6 per million Pfizer, 35.6 Moderna; infection 20-42x).
 RULES: the Reel goes out in 2027, so say 「二〇二六年」 not 「今年」. Never say the side effects were "hidden" as a whole: CDC put myocarditis on its site in May 2021. Do NOT use "AstraZeneca only admitted it in 2024": the EMA listed the clots in April 2021 (FactCheck.org). Before voicing open the Lancet abstract (per dose or per person?) and the Senate report pages.
