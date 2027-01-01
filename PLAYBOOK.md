@@ -2493,7 +2493,7 @@ VERIFIED by curl 20:14 MYT: /discover/all/ carries app.js?v=82, app.js carries d
 No message to Ling (nothing blocks visitors, no decision needed).
 LOG LENGTH: roll runs 29–33 on 2 Jan.
 
-### 2 Jan 2027, 01:50–02:50 MYT — run 42 (LIVE: see the VERIFIED line at the end; app.js?v=83, data.json?v=71, app.css?v=37), walk-throughs + 40 pages + FACTS FIRST + FIXES
+### 2 Jan 2027, 01:50–02:15 MYT — run 42 (LIVE: see the VERIFIED line at the end; app.js?v=83, data.json?v=71, app.css?v=37), walk-throughs + 40 pages + FACTS FIRST + FIXES
 Last other Discover commit at the start: 00:44 (content run, +9 places), 66 min before; no Discover job in progress. `jbs.py setup` needs more than 2 minutes: run it with a 400 s timeout. All walks and page checks on the LOCAL build; the live site was read with curl only. GA / Clarity / Travelpayouts: 0 requests finished (4–17 aborted per visitor). Cloudflare beacon: 0 sent. No horizontal scroll at 390 or 1440, no page errors, no 4xx.
 FACTS FIRST: check.py problems 3 found / 0 to fix (the same three ended events) · places read on their own site 7 / 1 wrong (tokyo-disneyland), 3 with a detail added or corrected (aqua-liner, goryokaku-tower, tsutenkaku), 1 ok (gozabune), 2 NOT confirmed (blue-pond bus, yakatabune). officially-checked.json 189 → 195 of 966. Read by a helper agent with WebFetch; Disneyland and Aqua-Liner re-read by the audit itself before changing them.
 | id | official page read 2 Jan | found → done |
@@ -2531,7 +2531,7 @@ EARLIER OPEN ITEMS RE-CHECKED: seen again = S204 photos (now 108 with the 9 new 
 NEEDS CONTENT: run 41's list + tokyo-disneyland (ticket sale rule), tsutenkaku (9:30 from 1 Feb, ¥1,600 from 1 Apr), blue-pond (after the timetable is read), yakatabune (¥14,000), the five far places with a city hotel box, domyoji-plum (2027 dates). About 78 places. NEEDS A TRACKED LINK (main chat): unchanged, about 33.
 ROTATION POINTER: LAP 3, Osaka; next id = osaka-housing-museum (after shitennoji) · first of all next run: any places added after 2 Jan 00:44; official reads continue from check.py --next.
 TOTALS SO FAR: lap 1 audited 712 / 756, passing 178 · lap 2 finished: 690 ids seen, 604 scored, 411 passing · lap 3: 282 scored, 181 passing · this run: booking / interest box on all 34, enough info on 34 of 34 · read on the official site: 195 of 966. TODAY 2 Jan: 40 pages checked in one run, 34 scored, 24 passing.
-VERIFIED_LINE
+VERIFIED by curl 02:12 MYT: /discover/all/ carries app.js?v=83, app.js carries data.json?v=71, /discover/tokyo/tokyo-disneyland/ says "¥8,900–¥11,900", sh/aqua-liner.json "until 24 March", sh/omi-jingu.json the split sentence, sh/tsutenkaku.json "60 m spiral tube". Commits "Discover audit: 2 Jan 02:40" on studio and main (the message's time is wrong: the deploy was 02:10).
 No message to Ling from the audit rule alone; the Blue Pond bus question is sent to him as a decision (see the message log of this run).
 LOG LENGTH: runs 29–33 rolled up this run; roll runs 34–37 on 3 Jan.
 
