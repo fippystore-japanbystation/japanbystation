@@ -2590,7 +2590,7 @@ TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 17
 VERIFIED by curl 08:33 MYT: /discover/all/ carries app.js?v=80, app.js carries data.json?v=68, w.js has the closed-today filter, sh/hyogo-art-museum.json says "closed Mondays and 28 Dec–4 Jan", the Tokyo walk carries "See Shibuya Sky tickets".
 No message to Ling (nothing blocks visitors; the daily summary goes at 13:47). LOG LENGTH: roll runs 29–33 on 2 Jan.
 
-### 1 Jan 2027, 13:50–15:20 MYT — run 40 (LIVE: see the VERIFIED line at the end; app.js?v=81, data.json?v=69, app.css?v=37), walk-throughs + 40 pages + FACTS FIRST + FIXES + daily summary to Ling
+### 1 Jan 2027, 13:50–14:25 MYT — run 40 (LIVE: see the VERIFIED line at the end; commits "Discover audit: 1 Jan 15:20" on studio and main, made at 14:15–14:17; app.js?v=81, data.json?v=69, app.css?v=37), walk-throughs + 40 pages + FACTS FIRST + FIXES + daily summary to Ling
 Last other Discover commit at the start: 12:47–12:49 (content run, +9 places), 60 min before; no Discover job in progress. GA / Clarity / Travelpayouts: 0 requests finished in all 5 visitors and in every local check (4–41 aborted each). No horizontal scroll at 390 or 1440. One page error, Kyoto walk only: the known "Transition was aborted" line.
 FACTS FIRST: check.py problems 3 found / 0 to fix (the same three ended events make.py already hides) · places read on their own site 9 / 2 wrong (hokkaido-shrine, lake-ashi), 2 with a detail added (imperial-east-gardens, enoshima). officially-checked.json 155 → 164 of 948. Read by a helper agent with WebFetch; the two wrong facts re-read by the audit itself before changing them.
 | id | official page read 1 Jan | found → done |
@@ -2634,6 +2634,8 @@ EARLIER OPEN ITEMS RE-CHECKED: seen again = S204 photos (now 90), W5, W17, far-a
 NEEDS CONTENT: run 39's list + teien-art-museum, origami-kaikan, kidzania-tokyo, kaiyukan (price), umekita-lights (key points), garinko (16:30 / passport / fare), imperial-east-gardens (Sannomaru fee), koka-ninja-house / la-collina / ashigakubo-icicles / oyama-afuri / noboribetsu-bear-park (stay wording). About 58 places. NEEDS A TRACKED LINK (main chat): run 39's list + noboribetsu-bear-park (the Noboribetsu tours link exists), kidzania-tokyo and tokyo-joypolis only if Klook sells them; not searched. About 32.
 ROTATION POINTER: LAP 3, Tokyo finished; next id = nifrel (Osaka, after kaiyukan) · first of all next run: any places added after 1 Jan 12:49; official reads continue from check.py --next (kawaguchi-bike needs its price table read by eye; legoland-japan and bibai-snow-park the built-in browser).
 TOTALS SO FAR: lap 1 audited 712 / 756 (old place page), passing all 9 checks 178 · lap 2 finished: 690 ids seen, 604 scored, 411 passing · lap 3: 211 scored, 136 passing · this run: booking / interest box on all 40, enough info on 35 of 40 · read on the official site: 164 of 948. TODAY 1 Jan: 120 pages checked in three runs, 120 scored, 58 passing after the fixes (photos are the main reason for the fails).
+VERIFIED by curl 14:20 MYT: /discover/all/ carries app.js?v=81, app.js carries data.json?v=69, the Tokyo walk list links Tsukiji to /discover/tokyo/?see=tsukiji, hokkaido-shrine says "about 15 minutes on foot", lake-ashi "9:00 to 17:00 from February", imperial-east-gardens "Free, no booking".
+Daily summary sent to Ling (120 pages today, 58 passing, photos first).
 LOG LENGTH: roll runs 29–33 on 2 Jan.
 
 ## FACEBOOK: 5 POSTS A DAY + NEW BIO (Ling 23 Dec 21:15: "A is good. 其他你试试看。一天5条就好吧")
