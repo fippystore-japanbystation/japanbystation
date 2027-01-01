@@ -943,5 +943,35 @@
   "on": "2027-01-02",
   "url": "https://www.gltjp.com/en/directory/item/14240",
   "found": "ok (new place, written from this page)"
+ },
+ "tokyo-disneyland": {
+  "on": "2027-01-02",
+  "url": "https://www.tokyodisneyresort.jp/en/ticket/index.html",
+  "found": "WRONG: \"from about ¥10,900\" -> adult 1-Day Passport ¥8,900–¥11,900 in January 2027 (fixed); 9:00–21:00 on 2 and 6 Jan ok"
+ },
+ "tsutenkaku": {
+  "on": "2027-01-02",
+  "url": "https://www.tsutenkaku.co.jp/annai/index.html",
+  "found": "ok (¥1,500, ¥1,800 on 30 Dec–3 Jan, to 21:45, last entry 21:15); slider is 60 m long, not a 60 m drop (wording fixed); opens 9:30 from 1 Feb 2027, adult ¥1,600 from 1 Apr 2027 (not on the page yet)"
+ },
+ "aqua-liner": {
+  "on": "2027-01-02",
+  "url": "https://suijo-bus.osaka/cruiselist/aqualiner/",
+  "found": "ok (55 min, ¥2,000 / ¥1,000, hourly 10:00–16:00); added: fare until 24 Mar 2027, ¥2,300 / ¥1,150 from 12 Apr, all seats reserved; Amazing Pass not named on the operator page"
+ },
+ "goryokaku-tower": {
+  "on": "2027-01-02",
+  "url": "https://www.goryokaku-tower.co.jp/en/price/",
+  "found": "ok (¥1,200, last admission 17:50); New Year note outdated -> open as usual from 2 Jan 9:00 (fixed); Hoshi no Yume page and the 1 Apr price notice could not be read today"
+ },
+ "gozabune": {
+  "on": "2027-01-02",
+  "url": "https://osaka-info.jp/spot/golden-wasen-osaka-castle-gozabune/",
+  "found": "ok (¥1,800 / ¥900 / 65+ ¥1,200, 10:00–16:30, same-day tickets only, no boats 28 Dec–3 Jan)"
+ },
+ "blue-pond": {
+  "on": "2027-01-02",
+  "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+  "found": "light-up 22 Oct 2026–21 Apr 2027 and start times ok; NOT confirmed: last bus back 18:05 (only a 2024 Dohoku Bus PDF could be read, garbled) and \"repeats every 15 minutes\" (2025-26 notice says about 10 min)"
  }
 }

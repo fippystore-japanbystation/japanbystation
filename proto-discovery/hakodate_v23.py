@@ -64,7 +64,7 @@ add("hoshi-no-yume", "Goryokaku Hoshi no Yume illumination", "event", HC,
     av=A("event", open=[["2026-12-01", "2027-02-28"]], outside="closed", hours="Sunset to 19:00", price="Free", status="verified", checked="2026-12-17", src=HC), geo="goryokaku")
 
 HOL_HK = {
- "goryokaku-tower": dict(src_url=GT, holnote="No 2026–27 New Year notice yet. Last New Year it stayed open and opened early, at 6:30, on 1 January for the first sunrise."),
+ "goryokaku-tower": dict(src_url=GT, holnote="Open as usual from 2 January, from 9:00 (it opened early, at 6:30, on 1 January for the first sunrise)."),
  "kanemori": dict(src_url=KM, hol=["2026-12-28", "2027-01-05", KM], special=[["2026-12-30", "2026-12-31", "Shops 9:30–17:00"], ["2027-01-01", "2027-01-01", "Shops 10:00–17:00 · Beer Hall 11:00–20:00"]],
      holnote="Official: open every day over New Year, with shorter hours on 30 December–1 January."),
  "hakodate-tram": dict(na=True, src_url=TRAM), "hakodate-station": dict(na=True),
