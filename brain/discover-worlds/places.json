@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "chikatsu-asuka-museum":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 120, "name": "Chikatsu Asuka Museum", "area": "Kanan"},
+ "panasonic-museum":{"good_from": 10, "good_to": 16, "best": 10, "minutes": 60, "name": "Panasonic Museum", "area": "Kadoma"},
+ "sorakuen":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 60, "name": "Sorakuen Garden", "area": "Kobe"},
+ "akame-48-falls":{"good_from": 9, "good_to": 13, "best": 9.5, "minutes": 180, "name": "Akame 48 Waterfalls", "area": "Nabari"},
  "otsuka-museum-of-art":{"good_from": 9.5, "good_to": 13, "best": 10, "minutes": 240, "name": "Otsuka Museum of Art", "area": "Naruto"},
  "hoshi-no-buranko":{"good_from": 9.5, "good_to": 14, "best": 10, "minutes": 180, "name": "Hoshi no Buranko", "area": "Katano"},
  "omi-jingu":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 60, "name": "Omi Jingu", "area": "Otsu"},
@@ -138,6 +142,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "narusawa-ice-cave":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 45, "name": "Narusawa Ice Cave", "area": "Fuji Five Lakes"},
+ "pola-museum":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 120, "name": "Pola Museum of Art", "area": "Hakone"},
+ "tokyo-camii":{"good_from": 10, "good_to": 17, "best": 14.5, "minutes": 60, "name": "Tokyo Camii", "area": "Yoyogi-Uehara"},
+ "mother-farm":{"good_from": 10, "good_to": 13, "best": 10, "minutes": 240, "name": "Mother Farm", "area": "Futtsu"},
  "oya-history-museum":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 75, "name": "Oya History Museum", "area": "Utsunomiya"},
  "jogasaki-coast":{"good_from": 9, "good_to": 14, "best": 10, "minutes": 150, "name": "Jogasaki Coast", "area": "Izu Kogen"},
  "tokyo-sea-life-park":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 120, "name": "Tokyo Sea Life Park", "area": "Kasai"},
@@ -241,6 +249,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "rausu-drift-ice-cruise":{"good_from": 8.5, "good_to": 13, "best": 8.5, "minutes": 120, "name": "Rausu drift ice cruise", "area": "Rausu"},
  "chitose-salmon-aquarium":{"good_from": 10, "good_to": 15, "best": 11, "minutes": 75, "name": "Salmon Hometown Chitose Aquarium", "area": "Chitose"},
  "otokoyama-sake":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 60, "name": "Otokoyama Sake Brewery Museum", "area": "Asahikawa"},
  "noboribetsu-bear-park":{"good_from": 9.5, "good_to": 14.5, "best": 10, "minutes": 120, "name": "Noboribetsu Bear Park", "area": "Noboribetsu Onsen"},

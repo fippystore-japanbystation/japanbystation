@@ -973,5 +973,50 @@
   "on": "2027-01-02",
   "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
   "found": "light-up 22 Oct 2026–21 Apr 2027 and start times ok; NOT confirmed: last bus back 18:05 (only a 2024 Dohoku Bus PDF could be read, garbled) and \"repeats every 15 minutes\" (2025-26 notice says about 10 min)"
+ },
+ "chikatsu-asuka-museum": {
+  "on": "2027-01-02",
+  "url": "https://osaka-info.jp/experience/ko/osaka/spot/518",
+  "found": "ok (new place, written from this page + the museum's English pamphlet)"
+ },
+ "panasonic-museum": {
+  "on": "2027-01-02",
+  "url": "https://gltjp.com/en/directory/item/13187",
+  "found": "ok (new place, written from this page)"
+ },
+ "sorakuen": {
+  "on": "2027-01-02",
+  "url": "https://www.gltjp.com/en/directory/item/18291/",
+  "found": "ok (new place, written from this page)"
+ },
+ "akame-48-falls": {
+  "on": "2027-01-02",
+  "url": "https://www.gltjp.com/en/directory/item/15473/",
+  "found": "ok (new place, written from this page)"
+ },
+ "narusawa-ice-cave": {
+  "on": "2027-01-02",
+  "url": "https://www.gltjp.com/en/directory/item/11732/",
+  "found": "ok (new place, written from this page + JNTO spot 201)"
+ },
+ "pola-museum": {
+  "on": "2027-01-02",
+  "url": "https://www.polamuseum.or.jp/en/info/",
+  "found": "ok (new place, written from this page + gltjp 11697)"
+ },
+ "tokyo-camii": {
+  "on": "2027-01-02",
+  "url": "https://cdn.gltjp.com/en/directory/item/12404",
+  "found": "ok (new place, written from this page)"
+ },
+ "mother-farm": {
+  "on": "2027-01-02",
+  "url": "https://www.gltjp.com/en/directory/item/11103/",
+  "found": "ok (new place, written from this page)"
+ },
+ "rausu-drift-ice-cruise": {
+  "on": "2027-01-02",
+  "url": "https://www.gltjp.com/en/directory/item/17091/",
+  "found": "ok (new place, written from this page + visit-hokkaido 10506); winter fare not published"
  }
 }

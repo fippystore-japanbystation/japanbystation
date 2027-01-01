@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "chikatsu-asuka-museum": "Climb Tadao Ando's Stepped Roof Above 100 Ancient Burial Mounds at Chikatsu Asuka",
+ "panasonic-museum": "See the Workshop Where Panasonic Began, Free, at Kadoma's Panasonic Museum",
+ "sorakuen": "Stroll a Meiji-Era Pond Garden With a British Merchant's House at Kobe's Sorakuen",
+ "akame-48-falls": "Walk Past 23 Waterfalls Where Ninjas Trained at Akame 48 Waterfalls",
+ "narusawa-ice-cave": "Walk Down Into an Ice-Lined Lava Cave at the Foot of Mt Fuji",
+ "pola-museum": "See Monet and the Impressionists in a Forest Museum in Hakone",
+ "tokyo-camii": "Step Inside Tokyo Camii, Japan's Largest Mosque, on a Free Weekend Tour",
+ "mother-farm": "Watch 150 Sheep Race Across the Hills at Mother Farm, Across Tokyo Bay",
+ "rausu-drift-ice-cruise": "Sail Among the Drift Ice to See Steller's Sea Eagles off Rausu",
  "otsuka-museum-of-art": "Walk Through 1,000 Western Masterpieces at Full Size in Naruto's Otsuka Museum of Art",
  "hoshi-no-buranko": "Hike Up to Hoshi no Buranko, a 280 m Suspension Bridge Over Osaka's Forest",
  "omi-jingu": "Visit Omi Jingu, the Karuta Shrine by Lake Biwa, and Its Clock Museum",
@@ -399,6 +408,12 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "chikatsu-asuka-museum": dict(walk="About 600 m on foot from the Chikatsu Asuka Hakubutsukan-mae bus stop"),
+ "panasonic-museum": dict(walk="About 2 min on foot from Nishisanso Station"),
+ "sorakuen": dict(walk="About 5 min on foot from Kenchomae Station"),
+ "akame-48-falls": dict(walk="About 4 min on foot from the Akame-daki bus stop"),
+ "tokyo-camii": dict(walk="About 5 min on foot from Yoyogi-Uehara Station"),
+ "rausu-drift-ice-cruise": dict(walk="A short walk from the Rausu Honcho bus stop"),
  "hoshi-no-buranko": dict(walk="About 1 hour on foot up the trail from Kisaichi Station"),
  "omi-jingu": dict(walk="About 9 min on foot from Omi-jingu-mae Station"),
  "awaji-yumebutai": dict(walk="A short walk from the Awaji Yumebutai-mae bus stop"),

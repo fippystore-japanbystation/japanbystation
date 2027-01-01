@@ -311,7 +311,6 @@
     "shigaraki": "-",
     "awashima-shrine": "-",
     "nokogiriyama": "-",
-    "tobu-world-square": "-",
     "mount-mitake": "-",
     "kussharo-sunayu": "-",
     "mii-dera": "-",
@@ -337,7 +336,6 @@
     "izushi": "-",
     "tatsuno": "-",
     "yunomine-onsen": "-",
-    "kamogawa-sea-world": "-",
     "mikasa": "-",
     "rusutsu": "-",
     "naruto-whirlpools": "-",
@@ -360,8 +358,6 @@
     "shirahige-shrine": "-",
     "hyogo-art-museum": "-",
     "sawara": "-",
-    "fukuroda-falls": "-",
-    "ushiku-daibutsu": "-",
     "banei-tokachi": "-",
     "asahi-beer-suita": "-",
     "nishinomiya-shrine": "-",
@@ -386,7 +382,13 @@
     "oya-history-museum": "-",
     "tokyo-sea-life-park": "-",
     "oarai-isosaki-shrine": "-",
-    "chitose-salmon-aquarium": "-"
+    "chitose-salmon-aquarium": "-",
+    "chikatsu-asuka-museum": "-",
+    "panasonic-museum": "-",
+    "sorakuen": "-",
+    "akame-48-falls": "-",
+    "tokyo-camii": "-",
+    "rausu-drift-ice-cruise": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1871,6 +1873,78 @@
         [
           "See the JR TOKYO Wide Pass on Klook",
           "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "pola-museum": {
+      "t": "The museum is on the Hakone Freepass discount list (¥200 off admission for adults and students). The pass gives 2 or 3 days of unlimited rides on Hakone's mountain train, cable car, ropeway and Lake Ashi boats, including the train to Gora, where the free museum shuttle leaves, so it suits a full Hakone day rather than this museum alone.",
+      "opts": [
+        [
+          "See the Hakone Freepass on Klook",
+          "https://japanbystation.com/go/klook/hakone-freepass"
+        ]
+      ]
+    },
+    "narusawa-ice-cave": {
+      "t": "Pairing the Fuji lakes with a second trip such as Nikko or GALA Yuzawa within three days? The JR TOKYO Wide Pass covers JR East trains and the whole Fujikyu line to Kawaguchiko; the bus to the cave and the cave ticket are paid separately, and for this trip alone the pass doesn't pay, so compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "mother-farm": {
+      "t": "JR East lists Mother Farm among the Chiba trips for the JR TOKYO Wide Pass: JR trains to Kimitsu are covered, the bus and the farm ticket are paid separately. The pass pays when you add a second trip within three days, such as Nikko or Kawaguchiko; for the farm alone, compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "kamogawa-sea-world": {
+      "t": "JR East lists Kamogawa Sea World among the Chiba trips for the JR TOKYO Wide Pass: JR trains to Awa-Kamogawa are covered (the free shuttle bus does the last 10 minutes; the aquarium ticket is separate). The pass pays when you add a second trip within three days, such as Nikko or Kawaguchiko; for the aquarium alone, compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "kairakuen": {
+      "t": "JR East lists Kairakuen among the Ibaraki trips for the JR TOKYO Wide Pass: JR trains to Mito are covered, the bus and garden ticket are paid separately. The pass pays when you add a second trip within three days, such as Nikko or Kawaguchiko; for Mito alone, compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "fukuroda-falls": {
+      "t": "JR East lists Fukuroda Falls among the Ibaraki trips for the JR TOKYO Wide Pass: JR trains to Fukuroda on the Suigun Line are covered, the bus and the tunnel ticket are paid separately. The pass pays when you add a second trip within three days, such as Nikko or Kawaguchiko; for the falls alone, compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "ushiku-daibutsu": {
+      "t": "The JR TOKYO Wide Pass covers JR East trains, including the Joban Line through Ushiku on the way to Mito, one of the Ibaraki trips JR East lists for the pass; the bus and the Buddha ticket are paid separately. It pays when you add a second trip within three days, such as Nikko or Kawaguchiko; for Ushiku alone, compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
+        ]
+      ]
+    },
+    "tobu-world-square": {
+      "t": "Staying a few days around Nikko and Kinugawa? The NIKKO PASS all area covers the Tobu trains between Shimo-Imaichi and Shin-Fujiwara, the line Tobu World Square Station is on, plus Tobu buses in Nikko, for 4 days, and lists Tobu World Square among its discounts (admission isn't included).",
+      "opts": [
+        [
+          "See the NIKKO PASS on Klook",
+          "https://japanbystation.com/go/klook/nikko-pass"
         ]
       ]
     }
