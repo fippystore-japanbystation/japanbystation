@@ -443,7 +443,8 @@ const MAP = {
 "expedia/fufu-kyoto": "https://expedia.com/affiliate/Pl87QMp",
 "expedia/mitsui-garden-ueno": "https://expedia.com/affiliate/0yNxX6I",
 "expedia/dormy-inn-ueno": "https://expedia.com/affiliate/E9Q1puj",
-"expedia/nohga-ueno": "https://expedia.com/affiliate/eiptEdY"
+"expedia/nohga-ueno": "https://expedia.com/affiliate/eiptEdY",
+"klook/private-car-with-driver-japan-when-it": "https://klook.tpx.lu/q64Oe1BZ"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
