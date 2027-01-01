@@ -93,6 +93,7 @@ def place(i,t,city):
     # audit 31 Dec run 36: a place closed today or tomorrow (Japan date) says so first on its walk card; the walk still deals it as "good now" (world.js). Ends by itself at the next build after the last closed day.
     _jd=(_dt.datetime.utcnow()+_dt.timedelta(hours=9)).date();_mo=('Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec');_f=lambda s_:str(int(s_[8:]))+' '+_mo[int(s_[5:7])-1]
     _cl=[]
+    if i=='arima-onsen': o['c']=[]  # a town: one bath house's day off must not take it out of the walk (world.js off())
     for c_ in sorted([list(x_) for x_ in v.get('closed') or [] if x_[0] and x_[1]]):
         if _cl and c_[0]<=(_dt.date.fromisoformat(_cl[-1][1])+_dt.timedelta(days=1)).isoformat(): _cl[-1][1]=max(_cl[-1][1],c_[1])
         else: _cl.append(c_)
@@ -102,10 +103,10 @@ def place(i,t,city):
     # audit 1 Jan run 38: a season that has not started yet says so first on the card (the walk dealt the SL steam train, from 16 Jan, and the drift-ice cruise, from 20 Jan, as "good now" on 1 Jan)
     _op=[x_ for x_ in v.get('open') or [] if x_[0] and x_[1] and x_[1]>=_jd.isoformat()]
     if v.get('outside')=='closed' and _op and not any(x_[0]<=_jd.isoformat() for x_ in _op) and not o['w'].startswith('Closed '):
-        _s=min(_op);o['w']=('On ' if _s[0]==_s[1] else 'From ')+_f(_s[0])+'. '+o['w']
+        _s=min(_op);o['w']=('On ' if _s[0]==_s[1] else 'From ')+_f(_s[0])+'. '+o['w'];o['fr']=_s[0]  # fr: world.js leaves it out of 'good now' until that day (audit 1 Jan run 39)
     if o['p'] and not _re.search(r'\d|[Ff]ree',o['p'].split(' (')[0].split(' · ')[0]) and _re.search(r'\d',o['p'].split(' · ')[0]): o['p']=_re.split(r'[;,]\s',_re.sub(r'\s*\([^)]*\)','',o['p']).split(' · ')[0])[0]  # audit 31 Dec run 35: the card cuts the price at " (", which left "Adults" / "Entry: adults" with no number (Kaiyodo, Joypolis, Nijigen no Mori)
     if o['p'].lower().startswith('no fee listed'): o['p']=''  # audit 27 Dec: 'No fee listed' is our note, not a price for the card
-    if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+', via Wikimedia Commons'
+    if not o['im'] and i in PH: o['im'],o['cr0']='/discover/art/'+PH[i][0],'Photo: '+PH[i][1]+('' if 'Pexels' in PH[i][1] else ', via Wikimedia Commons')
     if not o['im'] and i in SC[city]['crop']: o['cr']=SC[city]['crop'][i]
     if bk and 'direct link' in bk['t']: bk=None  # says nothing about what it opens
     if p.get('bk')=='-' and p.get('g') in NOBOX_G or i in NOBOX_I: bk=None  # audit 27 Dec: the guide's line sells another product (Sumida Aquarium on Sanrio Puroland, an airport van on the Clock Tower)
@@ -166,7 +167,7 @@ for c in ORD:
 SH=json.load(open(R+'sheets.json')) if os.path.exists(R+'sheets.json') else {}
 RP={i:q for t in RL.values() if isinstance(t,dict) for r in t.values() for i,q in r['places'].items()}
 def fig(f,e='',k=''):
-    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) or 'via Expedia' in f[2] else f[2] if 'Photo:' in f[2] else 'Photo: '+f[2]+('' if 'Wikimedia Commons' in f[2] else ', via Wikimedia Commons')  # audit 27 Dec: a credit that already says "Photo:" or Wikimedia Commons is not wrapped again
+    s=f[0] if f[0][0]=='/' or '//' in f[0] else '/discover/art/'+f[0]+'?v='+ver(O+'art/'+f[0]);cr=f[2] if f[2].lower().startswith(('photo','drawing')) or 'via Expedia' in f[2] else f[2] if 'Photo:' in f[2] else 'Photo: '+f[2]+('' if 'Wikimedia Commons' in f[2] or 'Pexels' in f[2] else ', via Wikimedia Commons')  # audit 27 Dec: a credit that already says "Photo:" or Wikimedia Commons is not wrapped again
     return f'<figure{k}><img src="{esc(s)}" alt="{esc(f[1])}"{e}><figcaption>{esc(cr)}</figcaption></figure>'
 # hotels we can really link to, by city; HOT_AREA = places that need another town (or none: None)
 HOT={'osaka':('Osaka','/go/expedia/osaka-hotels-by-budget'),'kyoto':('Kyoto','/go/expedia/kyoto-where-to-stay-first-trip'),'tokyo':('Tokyo','/go/expedia/tokyo-where-to-stay-first-trip'),'hokkaido':('Sapporo','/go/expedia/sapporo-where-to-stay-first-trip'),'fukuoka':('Fukuoka','/go/expedia/fukuoka-where-to-stay-first-trip'),'okinawa':('Naha','/go/expedia/naha-where-to-stay-do-you-need-a-car')}

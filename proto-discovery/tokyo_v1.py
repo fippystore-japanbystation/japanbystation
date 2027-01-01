@@ -38,14 +38,14 @@ add("teamlab-planets", "teamLab Planets", "experience", "Toyosu", TL,
     "Digital art you walk through barefoot, in water up to your knees; timed tickets online only, until the end of 2027.",
     "Our pick of the two teamLabs: you walk barefoot through water that can reach your knees. Tickets are timed and sold online only, and adult prices change by date.",
     "2 hours", ["art", "rainy", "indoor", "kids", "photo"], al=["teamLab Planets", "teamlab", "Planets"],
-    hl=["Adults ¥3,800, 13–17 ¥2,800, 4–12 ¥1,500 (dynamic)", "8:00–22:00, last entry 21:00", "Closed 14 Jan and 4 Feb 2027", "Shin-Toyosu Exit 1A, 3 min"],
-    av=A("experience", closed=[["2027-01-14", "2027-01-14"], ["2027-02-04", "2027-02-04"]], hours="8:00–22:00 (last entry 21:00)", price="Adults ¥3,800", reserve="required", rnote="Timed tickets online only; no door sales.", status="verified", checked="2026-12-12", src=TL), q="チームラボプラネッツ", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Photos_at_teamlab_planets_tokyo.jpg/1280px-Photos_at_teamlab_planets_tokyo.jpg", "Photo: Sasa0403, CC BY-SA 4.0, via Wikimedia Commons"))  # 23 Dec: Ling — card showed the grey building from the road
+    hl=["Adults ¥3,800, 13–17 ¥2,800, 4–12 ¥1,500 (dynamic)", "8:00–22:00, last entry 21:00", "Closed 14 Jan, 4 Feb and 11 Mar 2027", "Shin-Toyosu Exit 1A, 3 min"],
+    av=A("experience", closed=[["2027-01-14", "2027-01-14"], ["2027-02-04", "2027-02-04"], ["2027-03-11", "2027-03-11"]], hours="8:00–22:00 (last entry 21:00)", price="Adults ¥3,800", reserve="required", rnote="Timed tickets online only; no door sales.", status="verified", checked="2027-01-01", src=TL), q="チームラボプラネッツ", img=("https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Photos_at_teamlab_planets_tokyo.jpg/1280px-Photos_at_teamlab_planets_tokyo.jpg", "Photo: Sasa0403, CC BY-SA 4.0, via Wikimedia Commons"))  # 23 Dec: Ling — card showed the grey building from the road
 add("teamlab-borderless", "teamLab Borderless", "experience", "Azabudai", TL,
     "teamLab's borderless digital art museum at Azabudai Hills, 2 minutes from Kamiyacho.",
     "Rooms of digital art with no map, and you keep your shoes on, at Azabudai Hills. No re-entry; adult prices change by date.",
     "2 hours", ["art", "rainy", "indoor", "kids", "photo"], al=["teamLab Borderless", "Borderless", "Azabudai Hills"],
-    hl=["Adults ¥3,400, 13–17 ¥2,800, 4–12 ¥1,500", "8:30–21:00, last entry 20:00", "Closed 13, 19 Jan, 2, 17, 18 Feb 2027", "Kamiyacho Exit 5, 2 min"],
-    av=A("experience", closed=[["2027-01-13", "2027-01-13"], ["2027-01-19", "2027-01-19"], ["2027-02-02", "2027-02-02"], ["2027-02-17", "2027-02-18"]], hours="8:30–21:00 (last entry 20:00)", price="Adults ¥3,400", reserve="recommended", status="verified", checked="2026-12-12", src=TL), q="麻布台ヒルズ")
+    hl=["Adults ¥3,400, 13–17 ¥2,800, 4–12 ¥1,500", "8:30–21:00, last entry 20:00", "Closed 13, 19 Jan, 2, 17, 18 Feb, 16, 23 Mar 2027", "Kamiyacho Exit 5, 2 min"],
+    av=A("experience", closed=[["2027-01-13", "2027-01-13"], ["2027-01-19", "2027-01-19"], ["2027-02-02", "2027-02-02"], ["2027-02-17", "2027-02-18"], ["2027-03-16", "2027-03-16"], ["2027-03-23", "2027-03-23"]], hours="8:30–21:00 (last entry 20:00)", price="Adults ¥3,400", reserve="recommended", status="verified", checked="2027-01-01", src=TL), q="麻布台ヒルズ")
 ST = "tokyo-skytree-or-tokyo-tower"
 add("skytree", "Tokyo Skytree", "views", "Oshiage", ST,
     "Decks at 350 m and 450 m; ¥500 cheaper online than at the counter.",

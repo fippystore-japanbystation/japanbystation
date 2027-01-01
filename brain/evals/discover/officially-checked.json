@@ -661,8 +661,8 @@
  },
  "hyogo-art-museum": {
   "on": "2027-01-01",
-  "url": "https://www.artm.pref.hyogo.jp/eng/access/archtect/ando/",
-  "found": "ok (new place, written from this page)"
+  "url": "https://www.artm.pref.hyogo.jp/?p=14",
+  "found": "closed 28 Dec-4 Jan was missing from the data (the walk dealt it on 1 Jan) -> added, with 12 Jan and maintenance 24 Feb-5 Mar; the 550 yen fee not on the page during maintenance"
  },
  "izu-shaboten-zoo": {
   "on": "2027-01-01",
@@ -688,5 +688,45 @@
   "on": "2027-01-01",
   "url": "https://www.visit-hokkaido.jp/en/spot/detail_10256.html",
   "found": "ok (new place, written from this page)"
+ },
+ "teamlab-borderless": {
+  "on": "2027-01-01",
+  "url": "https://www.teamlab.art/e/tokyo/",
+  "found": "prices, hours, Jan/Feb closed days, exit ok; added closed 16 and 23 Mar (short days 9, 16 Feb and late closing 21, 24-31 Mar not in our data)"
+ },
+ "teamlab-planets": {
+  "on": "2027-01-01",
+  "url": "https://www.teamlab.art/jp/e/planets/",
+  "found": "prices, hours, exit ok; added closed 11 Mar (31 Dec-2 Jan closes 20:30)"
+ },
+ "tennoji-zoo": {
+  "on": "2027-01-01",
+  "url": "https://www.tennojizoo.jp/info/outline/",
+  "found": "ok"
+ },
+ "tomamu-ice": {
+  "on": "2027-01-01",
+  "url": "https://www.snowtomamu.jp/winter/en/icevillage/",
+  "found": "ok, dates marked tentative on the page; added last entry 21:30; 600 yen is for ages 7+"
+ },
+ "tombori-cruise": {
+  "on": "2027-01-01",
+  "url": "https://www.ipponmatsu.co.jp/cruise/tombori.html",
+  "found": "ok (Namba Exit 14 not on the page)"
+ },
+ "umekita-lights": {
+  "on": "2027-01-01",
+  "url": "https://umekita.com/illumination_2026/",
+  "found": "ok: 4 Nov 2026-28 Feb 2027, 17:00-24:00 (fee not stated)"
+ },
+ "zamami-whale-watching": {
+  "on": "2027-01-01",
+  "url": "https://zwwa.okinawa/tour/",
+  "found": "ok (booking the day before is a recommendation)"
+ },
+ "arashiyama-bamboo": {
+  "on": "2027-01-01",
+  "url": "https://ja.kyoto.travel/tourism/single01.php?tourism_id=2683",
+  "found": "walk from JR Saga-Arashiyama 10 min -> 13 min (Randen 10); no gate / all hours not stated there"
  }
 }
