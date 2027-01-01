@@ -329,7 +329,6 @@
     "himeji-central-park": "-",
     "sasayama": "-",
     "nachi-falls": "-",
-    "tokyo-joypolis": "-",
     "yokohama-air-cabin": "-",
     "yunessun": "-",
     "tokyo-dome-attractions": "-",
@@ -338,7 +337,6 @@
     "izushi": "-",
     "tatsuno": "-",
     "yunomine-onsen": "-",
-    "moominvalley-park": "-",
     "kamogawa-sea-world": "-",
     "mikasa": "-",
     "rusutsu": "-",
@@ -378,10 +376,17 @@
     "awaji-ningyoza": "-",
     "kuroshio-market": "-",
     "yokosuka-naval-cruise": "-",
-    "legoland-tokyo": "-",
     "anpanman-yokohama": "-",
     "cosmo-world": "-",
-    "otokoyama-sake": "-"
+    "otokoyama-sake": "-",
+    "otsuka-museum-of-art": "-",
+    "hoshi-no-buranko": "-",
+    "omi-jingu": "-",
+    "awaji-yumebutai": "-",
+    "oya-history-museum": "-",
+    "tokyo-sea-life-park": "-",
+    "oarai-isosaki-shrine": "-",
+    "chitose-salmon-aquarium": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1830,6 +1835,42 @@
         [
           "See the Osaka Amazing Pass on Klook",
           "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "tokyo-joypolis": {
+      "t": "The Tokyo Joypolis Passport is one of the activities in the Klook Pass Greater Tokyo, so it can be one of the places you pick if you're bundling several Tokyo sights.",
+      "opts": [
+        [
+          "See the Klook Pass Greater Tokyo",
+          "https://japanbystation.com/go/klook/klook-pass-tokyo"
+        ]
+      ]
+    },
+    "legoland-tokyo": {
+      "t": "The LEGOLAND Discovery Center Tokyo admission ticket is one of the activities in the Klook Pass Greater Tokyo, so it can be one of the places you pick if you're bundling several Tokyo sights (adults still need to come with a child).",
+      "opts": [
+        [
+          "See the Klook Pass Greater Tokyo",
+          "https://japanbystation.com/go/klook/klook-pass-tokyo"
+        ]
+      ]
+    },
+    "moominvalley-park": {
+      "t": "A Moominvalley Park ticket is one of the activities in the Klook Pass Greater Tokyo, so it can be one of the places you pick if you're bundling several Tokyo sights; check the pass's package details for what the park option covers.",
+      "opts": [
+        [
+          "See the Klook Pass Greater Tokyo",
+          "https://japanbystation.com/go/klook/klook-pass-tokyo"
+        ]
+      ]
+    },
+    "jogasaki-coast": {
+      "t": "Pairing Izu with a second trip such as Nikko or GALA Yuzawa within three days? The JR TOKYO Wide Pass covers JR East trains and the whole Izu Kyuko line, where Izu-Kogen and Jogasaki-Kaigan stations are; the bus is paid separately, and for the coast alone the pass doesn't pay, so compare the fares first.",
+      "opts": [
+        [
+          "See the JR TOKYO Wide Pass on Klook",
+          "https://japanbystation.com/go/klook/jr-tokyo-wide-pass"
         ]
       ]
     }

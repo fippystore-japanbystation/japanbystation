@@ -40,6 +40,7 @@
 "OWN-GUIDE"
 ],
 "spa-world": [
+"LINK-OTHER",
 "OWN-GUIDE"
 ],
 "tenmangu": [
@@ -253,8 +254,16 @@
 "oriental-ceramics-museum": [
 "LINK-OTHER"
 ],
-"spa-world": [
-"LINK-OTHER",
-"OWN-GUIDE"
+"tokyo-joypolis": [
+"LINK-OTHER"
+],
+"legoland-tokyo": [
+"LINK-OTHER"
+],
+"moominvalley-park": [
+"LINK-OTHER"
+],
+"jogasaki-coast": [
+"LINK-OTHER"
 ]
 }

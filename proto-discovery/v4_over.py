@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "otsuka-museum-of-art": "Walk Through 1,000 Western Masterpieces at Full Size in Naruto's Otsuka Museum of Art",
+ "hoshi-no-buranko": "Hike Up to Hoshi no Buranko, a 280 m Suspension Bridge Over Osaka's Forest",
+ "omi-jingu": "Visit Omi Jingu, the Karuta Shrine by Lake Biwa, and Its Clock Museum",
+ "awaji-yumebutai": "Climb Tadao Ando's 100 Flower Beds at Awaji Yumebutai",
+ "oya-history-museum": "Walk Down Into a Vast Underground Stone Quarry at the Oya History Museum",
+ "jogasaki-coast": "Cross a Suspension Bridge 23 m Over the Surf on Izu's Jogasaki Coast",
+ "tokyo-sea-life-park": "Watch Bluefin Tuna Circle Under a Glass Dome at Tokyo Sea Life Park",
+ "oarai-isosaki-shrine": "Watch the Sun Rise Behind a Torii on a Rock in the Pacific at Oarai",
+ "chitose-salmon-aquarium": "Look Into a Real River Through Glass at Chitose's Salmon Aquarium",
  "mikimoto-pearl-island": "Watch the Ama Women Divers at the Island Where Cultured Pearls Began",
  "awaji-ningyoza": "See a Live 400-Year-Old Puppet Play on Awaji Island, With an English Audio Guide",
  "kuroshio-market": "Watch a Whole Tuna Cut Up at Kuroshio Market, Then Eat It by the Sea",
@@ -390,6 +399,13 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "hoshi-no-buranko": dict(walk="About 1 hour on foot up the trail from Kisaichi Station"),
+ "omi-jingu": dict(walk="About 9 min on foot from Omi-jingu-mae Station"),
+ "awaji-yumebutai": dict(walk="A short walk from the Awaji Yumebutai-mae bus stop"),
+ "jogasaki-coast": dict(walk="About 30 min on foot from Jogasaki-Kaigan Station"),
+ "tokyo-sea-life-park": dict(walk="About 5 min on foot from Kasai-Rinkai Park Station"),
+ "oarai-isosaki-shrine": dict(walk="A short walk from the Oarai Isosaki Shrine Shita bus stop"),
+ "chitose-salmon-aquarium": dict(walk="About 10 min on foot from JR Chitose Station"),
  "mikimoto-pearl-island": dict(walk="About 5–10 min on foot from Toba Station"),
  "awaji-ningyoza": dict(walk="About 1 min on foot from the Fukura highway bus stop"),
  "kuroshio-market": dict(walk="A short walk from the Wakayama Marina City bus stop"),
