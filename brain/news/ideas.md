@@ -127,6 +127,8 @@ All are finished Reels: Only 3 Jan 20:30 needs a new one. The list "3 JAN SIX" b
 
 - 1 Jan 18:40: SUN 3 JAN 20:30 = power-bank rule on planes (F2) instead of the tsunami; MON 4 JAN 22:30 = airline earns 2.70 dollars a passenger (F1); politics script P waits for Ling's word. All in drafts/politics-aviation-0101.md.
 
+- 1 Jan 18:45 (overrides the line above): SUN 3 JAN 20:30 = C 為什麼是古巴 (power bank dropped); MON 4 JAN 22:30 = F1 airline; TUE 5 JAN = P politics (approved to try).
+
 ## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (gone from Facebook's scheduled list at 10:33, not published; not deleted by me, probably by Ling; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
 ## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
