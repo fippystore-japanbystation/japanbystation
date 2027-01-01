@@ -121,6 +121,7 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - Sat 2: 10:00 us-view-china, 12:30 korea-passport, 15:00 china-view-us, 20:30 earth-water.
 - Sun 3: 10:00 living-alone, 12:30 january-payslip, 15:00 work-after-65, 20:30 ai-wedding.
 All are finished Reels: NOTHING new is needed for 1-3 Jan. The list "3 JAN SIX" below is now the list for MONDAY 4 JAN (10:00 women series no. 2, 12:30 El Nino, 15:00 debt, 18:00 Arctic, 20:30 tsunami 481 m, 22:30 ocean species): make them on 2-3 Jan.
+- Tasks moved: the make-six task (its text still says 3 JAN) now runs 2 Jan 13:42 and means MONDAY 4 JAN; the evening topic round (text says 4 Jan) now runs 2 Jan 20:15 and picks TUESDAY 5 JAN. Report 2 Jan 09:15: 1 Jan had FOUR Reels (startup, ai-audit, women-earn, predict), no Cuba.
 
 ## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (gone from Facebook's scheduled list at 10:33, not published; not deleted by me, probably by Ling; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
