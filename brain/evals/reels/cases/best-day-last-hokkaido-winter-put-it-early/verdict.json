@@ -1,0 +1,11 @@
+{
+ "slug": "best-day-last-hokkaido-winter-put-it-early",
+ "spec": "reel/specs/best-day-last-hokkaido-winter-put-it-early.json",
+ "video": "reel/out/best-day-last-hokkaido-winter-put-it-early.mp4",
+ "why_in_set": "v3 run 1 Jan ~22:00 MYT: human HU13, HOKKAIDOTOURS, 71.8 s, dm_strip on, not_before 5 Jan 10:00Z",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "Otaru canal in snow opener; meal shots over the 'order a meal' line; trains, snowy roads and a snowy coast over the weather lines; Sapporo's lit Odori/Ekimae streets over the lit-streets line; no icebreaker or Blue Pond shown or labelled"},
+  "J2 facts from our guide": {"pass": true, "why": "hokkaido-winter-tours-to-book-beyond-sapporo (checked 20 Dec): roads can close, keep a spare day, Blue Pond lights cancelled in bad weather, drift ice never guaranteed, avoid the 12-hour icebreaker day before an early flight, Ekimae-dori lit from Sapporo Station to 11 Feb; abashiri guide: ice there yesterday, gone today"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "boat passengers and walkers far or from behind; the posing walker clip 36017471 dropped"}
+ }
+}

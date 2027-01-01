@@ -1,0 +1,280 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "music": "m_petals.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "best-day-last-hokkaido-winter-put-it-early",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · 4 winter trips side by side",
+ "keyword": "HOKKAIDOTOURS",
+ "guide": "hokkaido-winter-tours-to-book-beyond-sapporo",
+ "series": "Hokkaido this winter",
+ "angle": "HU13",
+ "source": "Ling 31 Dec 08:56 (2 human Reels a day; after the HU4-HU12 list, new topics in the same model). Script written this run in the approved human model; facts only from hokkaido-winter-tours-to-book-beyond-sapporo (checked 20 Dec 2026: roads can close in heavy snow, keep a spare day, Blue Pond lights cancelled in bad weather, drift ice never guaranteed, avoid the 12-hour icebreaker day before an early flight, Ekimae-dori lit from Sapporo Station until 11 Feb) + abashiri-drift-ice-cruise-aurora (ice moves with wind and tide, 'there yesterday, gone today').",
+ "dm_reason": "someone planning a Hokkaido winter trip gets the 4 big winter trips side by side (icebreaker + ice falls, penguins + Abashiri, Blue Pond at night, Shikotsu ice festival) with dates, what happens if it snows or the ice isn't there, and where to book",
+ "not_before": "2027-01-05T10:00:00Z",
+ "emph": [
+  "last",
+  "early"
+ ],
+ "pronounce": [
+  "Hokkaido",
+  "Sapporo"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Why do we save",
+   "the best day for last?"
+  ],
+  "short": "Best day|saved for last?"
+ },
+ "cover": {
+  "title": "Why do we save|[the best day for last?]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "coral",
+  "clip": "hu_37565025.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:37565025 Otaru canal in fresh snow, boats and old warehouses, moving (real Otaru; last opener use 24 Dec)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hu_37565025.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Why do we save the best day for last?",
+     "Why do we save the best day for last?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hu_20032436.mp4",
+     0.0
+    ],
+    [
+     "hu_30683352.mp4",
+     0.0
+    ],
+    [
+     "hd_6645788.mp4",
+     0.0
+    ],
+    [
+     "hu_36017470.mp4",
+     0.0
+    ],
+    [
+     "hu_31150385.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "It feels right. You start with the easy things, and the big day comes at the end.",
+     "It feels right. You start with the easy things, and the big day comes at the end."
+    ],
+    [
+     "It's how we order a meal, and how we plan a holiday.",
+     "It's how we order a meal, and how we plan a holiday."
+    ],
+    [
+     "But on a winter trip to Hokkaido, the last day is the riskiest place for it.",
+     "But on a winter trip to Hokkaido, the last day is the riskiest place for it."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hu_41738124.mp4",
+     0.0
+    ],
+    [
+     "hd_37564964.mp4",
+     0.0
+    ],
+    [
+     "hd_34997791.mp4",
+     0.0
+    ],
+    [
+     "hd_41158180.mp4",
+     0.0
+    ],
+    [
+     "hu_31150437.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "In winter, the weather decides some days for you.",
+     "In winter, the weather decides some days for you."
+    ],
+    [
+     "Heavy snow can close the roads, and trains can stop.",
+     "Heavy snow can close the roads, and trains can stop."
+    ],
+    [
+     "And the drift ice is never promised. It moves with the wind: there one day, gone the next.",
+     "And the drift ice is never promised. It moves with the wind: there one day, gone the next."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hd_35119650.mp4",
+     0.0
+    ],
+    [
+     "hd_36213675.mp4",
+     0.0
+    ],
+    [
+     "hd_19857367.mp4",
+     0.0
+    ],
+    [
+     "hd_31150436.mp4",
+     0.0
+    ],
+    [
+     "hd_35450534.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "So put the trip you care about most early, and keep the day after it free.",
+     "So put the trip you care about most early, and keep the day after it free."
+    ],
+    [
+     "If the icebreaker can't reach the ice, or the Blue Pond lights are called off, you still get a second try.",
+     "If the icebreaker can't reach the ice, or the Blue Pond lights are called off, you still get a second try."
+    ],
+    [
+     "On your last day, pick something close, not a twelve-hour icebreaker day before an early flight.",
+     "On your last day, pick something close, not a 12-hour icebreaker day before an early flight."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "hu_36326784.mp4",
+     0.0
+    ],
+    [
+     "hu_31150441.mp4",
+     0.0
+    ],
+    [
+     "hd_31150442.mp4",
+     0.0
+    ],
+    [
+     "hd_31150440.mp4",
+     0.0
+    ],
+    [
+     "hu_36392830.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, a big finish does make a trip feel good.",
+     "To be fair, a big finish does make a trip feel good."
+    ],
+    [
+     "So end on something the snow can't take away, like Sapporo's lit-up streets, a short walk from the station.",
+     "So end on something the snow can't take away, like Sapporo's lit-up streets, a short walk from the station."
+    ],
+    [
+     "A trip is remembered by its best day, not by which day it was.",
+     "A trip is remembered by its best day, not by which day it was."
+    ],
+    [
+     "Which day of your trip are you looking forward to most?",
+     "Which day of your trip are you looking forward to most?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hd_36017466.mp4",
+     0.0
+    ],
+    [
+     "hd_35865686.mp4",
+     0.0
+    ],
+    [
+     "hu_31150390.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hokkaido winter trips, side by side, and what happens if it snows.",
+     "Comment DM for our Hokkaido winter trips, side by side, and what happens if it snows."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU13). One question followed down: why do we save the best day for last? -> it feels right (meals, holidays) -> in a Hokkaido winter the weather decides some days (roads, trains, drift ice never promised) -> put the trip you care about most early with a free day after it, last day something close -> fair side: a big finish feels good, so end on what snow can't take (Sapporo's lit streets) -> human line -> question -> DM. The HOKKAIDOTOURS page has the 4 winter trips side by side with dates (icebreaker 20 Jan-31 Mar, Sounkyo 23 Jan-7 Mar, Shikotsu 30 Jan-23 Feb), prices, meeting points, what each tour does if the ship can't sail or the lights are off, kids/luggage/last-day notes and the Klook boxes.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b/Q24 skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip ON. not_before 5 Jan 10:00Z = 18:00 MYT Facebook slot (5 Jan had no human Reel). Footage: Hokkaido winter clips (Sapporo nights, Otaru canal, Furano/Ningle, JR Hokkaido train, snowy platforms), no icebreaker or Blue Pond shown or labelled; no faces close (36017471 dropped: a posing walker mid-frame).",
+ "caption": "Why do we save the best day for last?\n\nIt feels right: start with the easy things, and let the big day come at the end. But on a winter trip to Hokkaido, the last day is the riskiest place for it. Heavy snow can close roads and stop trains, and the drift ice is never promised: it moves with the wind, there one day and gone the next. So put the trip you care about most early, and keep the day after it free: if the icebreaker can't reach the ice or the Blue Pond lights are called off, you still get a second try. On your last day, pick something close, not a 12-hour icebreaker day before an early flight. A big finish does feel good, so end on something the snow can't take away, like Sapporo's lit-up streets a short walk from the station.\n\nWhich day of your trip are you looking forward to most?\n\n💬 Comment DM for our Hokkaido winter trips, side by side, and what happens if it snows.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #hokkaido #traveltips #hokkaidowinter",
+ "clip_sources": {
+  "hu_20032436": "pexels 20032436",
+  "hu_30683352": "pexels 30683352",
+  "hd_6645788": "pexels 6645788",
+  "hu_36017470": "pexels 36017470",
+  "hu_31150385": "pexels 31150385",
+  "hu_41738124": "pexels 41738124",
+  "hd_37564964": "pexels 37564964",
+  "hd_34997791": "pexels 34997791",
+  "hd_41158180": "pexels 41158180",
+  "hu_31150437": "pexels 31150437",
+  "hd_35119650": "pexels 35119650",
+  "hd_36213675": "pexels 36213675",
+  "hu_37565025": "pexels 37565025",
+  "hd_31150436": "pexels 31150436",
+  "hd_35450534": "pexels 35450534",
+  "hu_36326784": "pexels 36326784",
+  "hu_31150441": "pexels 31150441",
+  "hd_31150442": "pexels 31150442",
+  "hd_31150440": "pexels 31150440",
+  "hu_36392830": "pexels 36392830",
+  "hd_36017466": "pexels 36017466",
+  "hd_35865686": "pexels 35865686",
+  "hu_31150390": "pexels 31150390",
+  "hd_19857367": "pexels 19857367"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_petals.mp3",
+ "format": "list",
+ "test": "kbyg-orig",
+ "slug": "hakodate-in-winter-3-things-to-know-before-you-go",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "HAKODATE",
+ "guide": "hakodate-winter-things-to-book",
+ "series": "Hokkaido this winter",
+ "angle": "Hakodate gateway in winter: ropeway before sunset, Goryokaku from the tower + star lights, stay one night (Hokkaido non-ski gateway, MOST COMMON FIRST style)",
+ "source": "guide hakodate-winter-things-to-book (official sites read 29 Dec 2026) + Discover page /discover/hokkaido/hakodate/ (keyword HAKODATE) read 1 Jan 2027",
+ "dm_reason": "someone planning Hakodate from Sapporo gets all 4 stops on one page (night view, Goryokaku, Kanemori warehouses, morning market) with hours and prices, plus 4 breakfast-bowl counters with their prices",
+ "emph": [
+  "five",
+  "1,800",
+  "1,200",
+  "28th",
+  "six"
+ ],
+ "pronounce": [
+  "Hakodate",
+  "Goryokaku",
+  "Isaribi",
+  "Sapporo"
+ ],
+ "hook": {
+  "tag": "HOKKAIDO THIS WINTER",
+  "lines": [
+   "Hakodate in winter?",
+   "3 things to know before you go"
+  ],
+  "short": "Hakodate in winter|3 things first"
+ },
+ "cover": {
+  "title": "Hakodate in winter?|[3 things to know before you go]",
+  "category": "HOKKAIDO THIS WINTER",
+  "color": "sky",
+  "clip": "hd_19857367.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:19857367 snowy rooftops down to the sea at sunset, slow move (Hokkaido-looking coastal city, never labelled)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hd_19857367.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Hakodate's lights come on before five in winter.",
+     "Hakodate's lights come on before five in winter."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hd_31897321.mp4",
+     0.0
+    ],
+    [
+     "hd_41158180.mp4",
+     0.0
+    ],
+    [
+     "hd_nightview.jpg",
+     0.0
+    ],
+    [
+     "hd_35450534.mp4",
+     0.0
+    ],
+    [
+     "hd_34997791.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Go up before sunset",
+    "small": "Ropeway ¥1,800 return"
+   },
+   "clauses": [
+    [
+     "First, be at the Mount Hakodate ropeway before sunset.",
+     "First, be at the Mount Hakodate ropeway before sunset."
+    ],
+    [
+     "In early January, sunset is around four fifteen, and the view peaks thirty minutes later.",
+     "In early January, sunset is around 4:15, and the view peaks 30 minutes later."
+    ],
+    [
+     "The road up is closed in winter, so take the ropeway, one thousand eight hundred yen return.",
+     "The road up is closed in winter, so take the ropeway, ¥1,800 return."
+    ],
+    [
+     "For a quieter view, walk left from the cable car to Isaribi Park.",
+     "For a quieter view, walk left from the cable car to Isaribi Park."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hd_goryokaku.jpg",
+     0.0
+    ],
+    [
+     "hd_31150442.mp4",
+     0.0
+    ],
+    [
+     "hd_31150440.mp4",
+     0.0
+    ],
+    [
+     "hd_31150436.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "See the star from the tower",
+    "small": "Lights until 28 Feb"
+   },
+   "clauses": [
+    [
+     "Second, see Goryokaku from the tower, not the ground.",
+     "Second, see Goryokaku from the tower, not the ground."
+    ],
+    [
+     "The star-shaped fort only shows from the deck, for one thousand two hundred yen.",
+     "The star-shaped fort only shows from the deck, for ¥1,200."
+    ],
+    [
+     "Go up around three thirty, before it closes at six.",
+     "Go up around 3:30, before it closes at 6."
+    ],
+    [
+     "Until February twenty-eighth, two thousand lights trace the star until seven p m.",
+     "Until February 28th, 2,000 lights trace the star until 7 pm."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "hd_37564964.mp4",
+     0.0
+    ],
+    [
+     "hd_35865686.mp4",
+     0.0
+    ],
+    [
+     "hd_35119650.mp4",
+     0.0
+    ],
+    [
+     "hd_6645788.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sky",
+    "kicker": "3",
+    "title": "Sleep one night",
+    "small": "Market opens at 6:00"
+   },
+   "clauses": [
+    [
+     "Third, stay one night, not a day trip.",
+     "Third, stay one night, not a day trip."
+    ],
+    [
+     "From Sapporo, a day trip is seven to eight hours on trains.",
+     "From Sapporo, a day trip is 7 to 8 hours on trains."
+    ],
+    [
+     "Stay, and you see the lights without watching the clock.",
+     "Stay, and you see the lights without watching the clock."
+    ],
+    [
+     "Next morning, the market by the station opens at six, with bowls from about two thousand one hundred yen.",
+     "Next morning, the market by the station opens at 6, with bowls from about ¥2,100."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "hd_36213675.mp4",
+     0.0
+    ],
+    [
+     "hd_36017466.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for our Hakodate guide: four stops and where to eat.",
+     "Comment DM for our Hakodate guide: 4 stops and where to eat."
+    ]
+   ]
+  }
+ ],
+ "promise": "Reel gives 3 points (ropeway timing + price + quieter spot; Goryokaku tower + star lights; one night + market). The page behind HAKODATE has all 4 stops (adds Kanemori red brick warehouses at dusk with the Beer Hall), 4 breakfast-bowl counters with prices (Chamu ¥2,100, Umako to Yasube, Hakodate Bukkake, Ikura-tei), locker counts, the squid pond from 7:00, how to get there from the airport and Sapporo, and the Goryokaku tower Klook box.",
+ "caption": "Hakodate in winter? 3 things to know before you go 🌃❄️\nHokkaido this winter\n\n1️⃣ Go up before sunset\nBe at the Mount Hakodate ropeway before sunset: in early January the sun sets around 4:15 pm, and the view is best about 30 minutes later. The road up is closed all winter, so the ropeway is the way up (¥1,800 return). The rooftop deck gets packed; Isaribi Park, on the left as you leave the cable car, is quieter.\n\n2️⃣ See the star from the tower\nGoryokaku's star-shaped fort only shows from the tower deck, about 90 m up (¥1,200, open 9:00–18:00). Go up around 3:30 pm. Until 28 February, about 2,000 lights trace the star from sunset to 7 pm.\n\n3️⃣ Sleep one night\nFrom Sapporo, a day trip means 7 to 8 hours on trains and leaving the mountain right after sunset. With a night you see the lights without watching the clock, and the morning market by the station opens at 6:00, with seafood bowls from about ¥2,100.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for our Hakodate guide: 4 stops and where to eat.\n\n🎥 Video clips: Pexels. Photos: MaedaAkihiko (CC BY-SA 4.0), Goryokaku-Tower (CC BY 4.0), via Wikimedia Commons.\n\n#Hakodate #Hokkaido #HokkaidoTravel #Goryokaku #JapanWinter",
+ "clip_sources": {
+  "hd_19857367": "pexels 19857367",
+  "hd_31897321": "pexels 31897321",
+  "hd_41158180": "pexels 41158180",
+  "hd_nightview": "commons Mount-Hakodate Night-view.jpg (MaedaAkihiko, CC BY-SA 4.0)",
+  "hd_34997791": "pexels 34997791",
+  "hd_goryokaku": "commons Hokkaido-Goryokaku Fort in winter-xl.jpg (Goryokaku-Tower, CC BY 4.0)",
+  "hd_31150442": "pexels 31150442",
+  "hd_31150440": "pexels 31150440",
+  "hd_31150436": "pexels 31150436",
+  "hd_37564964": "pexels 37564964",
+  "hd_35865686": "pexels 35865686",
+  "hd_35119650": "pexels 35119650",
+  "hd_6645788": "pexels 6645788",
+  "hd_36213675": "pexels 36213675",
+  "hd_36017466": "pexels 36017466",
+  "hd_35450534": "pexels 35450534"
+ },
+ "grader_note": "kbyg-orig. Footage: 2 real Commons photos (night view, Goryokaku in snow, both ≥3840 px, full screen); videos are Hokkaido/Japan winter clips never labelled as Hakodate (no Hakodate-verified video on Pexels)."
+}

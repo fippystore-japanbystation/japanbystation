@@ -1,0 +1,11 @@
+{
+ "slug": "hakodate-in-winter-3-things-to-know-before-you-go",
+ "spec": "reel/specs/hakodate-in-winter-3-things-to-know-before-you-go.json",
+ "video": "reel/out/hakodate-in-winter-3-things-to-know-before-you-go.mp4",
+ "why_in_set": "v3 run 1 Jan ~21:30 MYT: kbyg-orig Hokkaido non-ski gateway, HAKODATE, 54.9 s, dm_strip off",
+ "judge": {
+  "J1 visuals match each sentence": {"pass": true, "why": "real Commons photos of the Mt Hakodate night view and Goryokaku fort in snow over those lines; other clips are Hokkaido/Japan winter (tram street, coastal city, lit trees, JR Hokkaido train, seafood bowl), never labelled as Hakodate"},
+  "J2 facts from our guide": {"pass": true, "why": "hakodate-winter-things-to-book (official sites 29 Dec): sunset ~16:16 on 1 Jan, best ~30 min after, ropeway ¥1,800, road closed 9 Nov-12 Apr, Isaribi Park quieter; tower ¥1,200 9:00-18:00, Hoshi no Yume ~2,000 lights sunset-19:00 to 28 Feb; Discover page: day trip 7-8 h trains, market 6:00 Jan-Apr, bowls from ~¥2,100"},
+  "J3 no identifiable private people up close, no minors": {"pass": true, "why": "no people close; street and platform shots only"}
+ }
+}
