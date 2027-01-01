@@ -853,6 +853,24 @@
    "of": "2027-01-03-1000-women-earn",
    "media": "https://raw.githubusercontent.com/fippystore-japanbystation/japanbystation/studio/brain/img2/news-cover-cine-2027-01-03-1000-women-earn.jpg",
    "at": "2026-12-31T15:00:00+08:00"
+  },
+  {
+   "id": "move-cuba-out",
+   "type": "move",
+   "message": "美國轟炸古巴以後，哈瓦那的天空空了。八成以上的航班消失，可能有數千名美國人回不了家。",
+   "at": "2027-01-28T12:30:00+08:00"
+  },
+  {
+   "id": "move-audit-1230",
+   "type": "move",
+   "message": "AI 開始查科學論文了！掃了 100 多萬篇，500 篇被標出有問題，其中 20 篇登在《自然》期刊。",
+   "at": "2027-01-01T12:30:00+08:00"
+  },
+  {
+   "id": "move-water-1500",
+   "type": "move",
+   "message": "地球上的水，是從哪裡來的？很多科學家以為，是隕石帶來的。月球的石頭說，不太對。",
+   "at": "2027-01-01T15:00:00+08:00"
   }
  ]
 }
