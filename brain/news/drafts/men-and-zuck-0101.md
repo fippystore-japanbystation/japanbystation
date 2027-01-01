@@ -2,7 +2,15 @@
 Ling 13:28: after the couple Reel (one scene only), try the MEN'S side: 男人心累、心酸、婚姻裡男人的心聲; 2, at most 3, 3D backgrounds, changing as the story moves, big-production feel; "你找一下 script 给我看一下".
 Ling 13:29: Zuckerberg said the Biden administration did not want vaccine side effects posted: find it, write the script.
 
-## A 男人的心酸 (3D, three sets: car in basement car park at night / office at night with city window / home dining table)
+## A v2 (sent 13:37) = THE VALID ONE. Ling 13:33: "男人心酸换场景和故事。 不需要office的背景，不是每个人都做office。 或是必须找双收入甚至三收入？" A v1 below is rejected.
+Sets: (1) rainy street at night, he rides a delivery motorbike; (2) front of a bright convenience store, bread for dinner; (3) home after midnight, one lamp, covered bowl.
+[1] 白天一份工，晚上一份工，週末再一份。這樣的男人，你身邊可能就有一個。/ 晚上九點，下著雨。他剛下班，換一件外套，又騎上車，去送外送。/ 人家問他，怎麼這麼拼？他笑一笑，說習慣了。可是，累這種事，哪有人會習慣。/ 台灣的人力銀行問過上班族，每三個就有一個，正在兼差。馬來西亞有一份調查，超過一半的人，已經做第二份工，或是正在考慮。
+[2] 十點半，他坐在便利商店門口，吃今天的晚餐，一個麵包。/ 女兒打電話來：爸爸，你什麼時候回來？他說：快了。電話一掛，又一張單進來了。/ 他拼命賺錢，是為了這個家。可是為了賺錢，他越來越少在家。他最怕有一天，小孩長大了，他都沒有看到。
+[3] 十二點半，他到家了。小孩睡了，他站在房門口看了一下，不敢開燈。/ 太太也忙了一整天，等不到他，先睡著了。桌上蓋著一碗飯，旁邊留了一盞燈。/ 他坐在那盞燈下面，慢慢把飯吃完。沒有人說話，可是他知道，有人記得他還沒吃。
+我的看法：很多男人不會說累，問他，他也只會說沒事。他把時間都拿去換錢，留給自己的最少。太太在家裡撐著，也一樣辛苦。兩個人不用比誰比較累，留一盞燈，問一句「吃了沒」，明天就還走得下去。+ usual ending.
+Sources: 1111人力銀行 (Nov/Dec 2025: 33 % of office workers moonlighting now, 26 % a year before); People Matters (Malaysia: 52 % have taken or consider a second job; RE-OPEN for date, sample and who ran it before voicing). The story itself is a scene, not data.
+
+## A v1 (REJECTED) 男人的心酸 (3D, three sets: car in basement car park at night / office at night with city window / home dining table)
 [車裡]
 01 很多男人下班到了家，不會馬上上樓。他會一個人在車裡，再坐十分鐘。
 02 不是不想回家。是一上樓，他就要當爸爸、當老公、當兒子。只有這十分鐘，他誰都不用當。
