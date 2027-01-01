@@ -1,5 +1,14 @@
 # v4 overrides (17 Dec): experience-first titles (only claims already in our data), honest time fields, intent tags.
 XT = {
+ "asahi-beer-suita": "Tour the Asahi Brewery in Suita, with a VR Ride and a Drink at the End",
+ "nishinomiya-shrine": "Visit the Head Shrine of Ebisu, God of Business, Between Osaka and Kobe",
+ "koka-ninja-house": "Find the Trapdoors and Secret Doors in a Real Ninja Family's House",
+ "la-collina": "Watch Baumkuchen Being Baked in a Grass-Roofed Sweets Village",
+ "hara-model-railway": "Watch 1/32-Scale Trains Run Through a Giant Indoor Diorama in Yokohama",
+ "tama-zoo": "Ride the Lion Bus Through the Lions at Tama Zoo",
+ "ashigakubo-icicles": "See a 200 m Wall of Ice Light Up at Ashigakubo",
+ "oyama-afuri": "Ride the Cable Car Up Sacred Mt Oyama to Afuri Shrine",
+ "noboribetsu-bear-park": "Ride the Ropeway Over Snowy Forest to Noboribetsu Bear Park",
  "kurashiki-bikan": "Drift Past White Storehouses on Kurashiki's Willow-Lined Canal",
  "oriental-ceramics-museum": "See National-Treasure Tea Bowls in Natural Light at Osaka's Ceramics Museum",
  "shirahige-shrine": "Watch the Sun Set Behind a Torii Standing in Lake Biwa at Shirahige Shrine",
@@ -372,6 +381,15 @@ XT = {
 }
 # honest time fields: transport time (t) and walking (walk) kept apart; visit = time spent there
 FIX = {
+ "asahi-beer-suita": dict(walk="About 10 min on foot from JR Suita Station (east gate)"),
+ "nishinomiya-shrine": dict(walk="About 5 min on foot from Hanshin Nishinomiya Station"),
+ "koka-ninja-house": dict(walk="About 20 min on foot from JR Konan Station"),
+ "la-collina": dict(walk="By bus: about 10 min from JR Omihachiman Station"),
+ "hara-model-railway": dict(walk="About 3 min on foot from Shin-Takashima Station; 5 min from JR Yokohama"),
+ "tama-zoo": dict(walk="1 min on foot from Tama-dobutsukoen Station"),
+ "ashigakubo-icicles": dict(walk="About 10 min on foot from Seibu Ashigakubo Station"),
+ "oyama-afuri": dict(walk="By bus: about 25 min from Isehara Station, then 15 min on foot to the cable car"),
+ "noboribetsu-bear-park": dict(walk="About 5 min on foot from the Noboribetsu Onsen bus terminal to the ropeway"),
  "kurashiki-bikan": dict(walk="About 10–15 min on foot from JR Kurashiki Station"),
  "oriental-ceramics-museum": dict(walk="Next to Exit 1 of Naniwabashi Station; 5 min on foot from Yodoyabashi or Kitahama"),
  "shirahige-shrine": dict(walk="By the Shirahige-jinja-mae bus stop; about 40 min on foot from Omi-Takashima Station"),

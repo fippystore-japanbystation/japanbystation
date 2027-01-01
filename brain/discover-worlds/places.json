@@ -1,5 +1,9 @@
 {
 "osaka":{
+ "asahi-beer-suita":{"good_from": 9.5, "good_to": 15, "best": 10, "minutes": 100, "name": "Asahi Beer Suita Brewery", "area": "Suita"},
+ "nishinomiya-shrine":{"good_from": 7, "good_to": 17, "best": 10, "minutes": 60, "name": "Nishinomiya Shrine", "area": "Nishinomiya"},
+ "koka-ninja-house":{"good_from": 10, "good_to": 14.5, "best": 10, "minutes": 90, "name": "Koka Ninja House", "area": "Koka"},
+ "la-collina":{"good_from": 9, "good_to": 16.5, "best": 10, "minutes": 90, "name": "La Collina Omihachiman", "area": "Omihachiman"},
  "kurashiki-bikan":{"good_from": 9.5, "good_to": 16.5, "best": 10, "minutes": 150, "name": "Kurashiki Bikan Historical Quarter", "area": "Kurashiki"},
  "oriental-ceramics-museum":{"good_from": 9.5, "good_to": 16, "best": 10, "minutes": 90, "name": "Museum of Oriental Ceramics", "area": "Nakanoshima"},
  "shirahige-shrine":{"good_from": 9, "good_to": 16.5, "best": 15, "minutes": 45, "name": "Shirahige Shrine", "area": "Takashima"},
@@ -126,6 +130,10 @@
  "kurama-kibune":{"good_from": 9, "good_to": 15, "best": 10, "minutes": 240, "name": "Kurama and Kibune", "area": "Kurama"}
 },
 "tokyo":{
+ "hara-model-railway":{"good_from": 10, "good_to": 15, "best": 10, "minutes": 90, "name": "Hara Model Railway Museum", "area": "Yokohama"},
+ "tama-zoo":{"good_from": 9.5, "good_to": 13, "best": 10, "minutes": 240, "name": "Tama Zoological Park", "area": "Hino"},
+ "ashigakubo-icicles":{"good_from": 10, "good_to": 18.5, "best": 17, "minutes": 75, "name": "Ashigakubo Icicles", "area": "Yokoze"},
+ "oyama-afuri":{"good_from": 9, "good_to": 14, "best": 10, "minutes": 180, "name": "Oyama Afuri Shrine", "area": "Isehara"},
  "izu-shaboten-zoo":{"good_from": 9.5, "good_to": 14.5, "best": 10, "minutes": 180, "name": "Izu Shaboten Zoo", "area": "Izu Kogen"},
  "sawara":{"good_from": 10, "good_to": 15.5, "best": 10, "minutes": 180, "name": "Sawara", "area": "Sawara"},
  "fukuroda-falls":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 90, "name": "Fukuroda Falls", "area": "Daigo"},
@@ -217,6 +225,7 @@
  "kairakuen":{"good_from": 9, "good_to": 15.5, "best": 10, "minutes": 105, "name": "Kairakuen", "area": "Mito"}
 },
 "hokkaido":{
+ "noboribetsu-bear-park":{"good_from": 9.5, "good_to": 14.5, "best": 10, "minutes": 120, "name": "Noboribetsu Bear Park", "area": "Noboribetsu Onsen"},
  "sl-fuyu-no-shitsugen":{"good_from": 11, "good_to": 11, "best": 11, "minutes": 280, "name": "SL Fuyu-no-Shitsugen steam train", "area": "Kushiro"},
  "ice-pavilion":{"good_from": 9, "good_to": 16, "best": 10, "minutes": 60, "name": "Hokkaido Ice Pavilion", "area": "Kamikawa"},
  "rusutsu":{"good_from": 9, "good_to": 19, "best": 9, "minutes": 480, "name": "Rusutsu Resort", "area": "Rusutsu"},

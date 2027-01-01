@@ -263,14 +263,12 @@
     "ueno-park": "-",
     "inokashira-park": "-",
     "amerikamura": "-",
-    "shinsaibashi-suji": "-",
     "nakazakicho": "-",
     "hakodate-motomachi": "-",
     "omoide-yokocho": "-",
     "ginza": "-",
     "nakano-broadway": "-",
     "senkyaku-banrai": "-",
-    "solaniwa-onsen": "-",
     "gangoji": "-",
     "atoa-kobe": "-",
     "kurokabe-square": "-",
@@ -279,7 +277,6 @@
     "golden-gai": "-",
     "kagurazaka": "-",
     "sankeien": "-",
-    "naniwa-no-yu": "-",
     "kishi-station": "-",
     "osaka-natural-history": "-",
     "biwako-valley": "-",
@@ -294,7 +291,6 @@
     "nakajima-xc-ski": "-",
     "doguyasuji": "-",
     "osaka-fine-arts": "-",
-    "nakanoshima-park": "-",
     "koshien-museum": "-",
     "naritasan": "-",
     "odawara-castle": "-",
@@ -314,7 +310,6 @@
     "shirahama-sakinoyu": "-",
     "shigaraki": "-",
     "awashima-shrine": "-",
-    "odaiba": "-",
     "nokogiriyama": "-",
     "tobu-world-square": "-",
     "mount-mitake": "-",
@@ -370,7 +365,16 @@
     "sawara": "-",
     "fukuroda-falls": "-",
     "ushiku-daibutsu": "-",
-    "banei-tokachi": "-"
+    "banei-tokachi": "-",
+    "asahi-beer-suita": "-",
+    "nishinomiya-shrine": "-",
+    "koka-ninja-house": "-",
+    "la-collina": "-",
+    "hara-model-railway": "-",
+    "tama-zoo": "-",
+    "ashigakubo-icicles": "-",
+    "oyama-afuri": "-",
+    "noboribetsu-bear-park": "-"
   },
   "own_note": "Phase 1 sprint run 1 (24 Dec): place id -> [text, klook slug in affiliate/links.csv, button label]. The place's OWN tracked Klook product (links made by the main chat 23 Dec 23:10 + 23:25). Wording = our guides' own line for that product, or a plain 'is on Klook' line; never 'official', no urgency, no prices beyond the guide's. make_beta.py turns each into books['pb-<id>'] and sets p.bk; 'own' wins over 'map'. Not wired on purpose: snow-sports-park (the 12-14 Feb event is not the DOME Snow Zone product), osaka-housing-museum (off the pass list this winter per our guide), tennoji-zoo (guide advises the pass only for full sightseeing days; no line about the zoo itself), kaiyukan (already has its guide's Klook line).",
   "own": {
@@ -1747,6 +1751,51 @@
         [
           "See the Klook Pass Greater Tokyo",
           "https://japanbystation.com/go/klook/klook-pass-tokyo"
+        ]
+      ]
+    },
+    "solaniwa-onsen": {
+      "t": "Solaniwa Onsen is one of the highlights named on the Have Fun in Kansai Pass (choose 3 or 6 attractions around Osaka, Kyoto and Kobe), so it can be one of your picks if you're bundling several Kansai sights.",
+      "opts": [
+        [
+          "See the Have Fun in Kansai Pass on Klook",
+          "https://japanbystation.com/go/klook/kansai-fun-pass"
+        ]
+      ]
+    },
+    "odaiba": {
+      "t": "Coming from Asakusa? The Tokyo Mizube Line water bus runs between Asakusa and Odaiba Seaside Park, about 1 h 10 on the river instead of the train.",
+      "opts": [
+        [
+          "See the Mizube Line cruise on Klook",
+          "https://japanbystation.com/go/klook/tokyo-water-bus"
+        ]
+      ]
+    },
+    "shinsaibashi-suji": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass gives a free day of rides on Osaka's trains and buses (Shinsaibashi Station is on the Midosuji Line) and free entry to sights such as the Tombori River Cruise in Dotonbori, at the south end of the street.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "naniwa-no-yu": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass gives a free day of rides on Osaka's trains and buses (Tenjinbashisuji 6-chome is on the Sakaisuji and Tanimachi lines) and free entry to the Osaka Museum of Housing and Living at the top of Tenjinbashisuji; the bath itself is paid separately.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
+        ]
+      ]
+    },
+    "nakanoshima-park": {
+      "t": "Doing a full sightseeing day? The Osaka Amazing Pass gives a free day of rides on Osaka's trains and buses (Yodoyabashi and Kitahama are on the Midosuji and Sakaisuji lines) and includes the Aqua-Liner river bus, which passes Nakanoshima and its Central Public Hall.",
+      "opts": [
+        [
+          "See the Osaka Amazing Pass on Klook",
+          "https://japanbystation.com/go/klook/osaka-amazing-pass"
         ]
       ]
     }
