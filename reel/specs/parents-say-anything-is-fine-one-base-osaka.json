@@ -1,0 +1,307 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "stack": false,
+ "readable_v": 1,
+ "sharp_fit": false,
+ "pace": {
+  "scene_gap": 1.2,
+  "sentence_gap": 0.6
+ },
+ "speed": 1.0,
+ "music": "m_tokyostroll.mp3",
+ "format": "human",
+ "test": "human",
+ "slug": "parents-say-anything-is-fine-one-base-osaka",
+ "dm_early": false,
+ "dm_strip": false,
+ "keyword": "OSAKA",
+ "guide": "osaka-where-to-stay",
+ "series": "Planning Japan",
+ "angle": "HU11",
+ "source": "Ling 31 Dec 08:56 topic HU11 ('Your parents say anything is fine and then cannot walk that far': fewer hotel changes, one base -> the where-to-stay pages). Script written this run in the approved human model; facts only from osaka-where-to-stay (Umeda: Kyoto 29 min direct, direct trains to Nara and USJ) and the approved H1 line (a city change costs close to half a day).",
+ "dm_reason": "someone planning Japan with their parents gets which Osaka area fits who's coming (Namba, Umeda or Tennoji), how far each is from the airport, Kyoto and Nara, and what to look for in the room",
+ "not_before": "2027-01-04T10:00:00Z",
+ "emph": [
+  "anything is fine",
+  "fewer hotels",
+  "at the station"
+ ],
+ "pronounce": [
+  "Osaka",
+  "Umeda",
+  "Kyoto",
+  "Nara"
+ ],
+ "hook": {
+  "tag": "PLANNING JAPAN",
+  "lines": [
+   "Your parents say",
+   "\"anything is fine\"?"
+  ],
+  "short": "\"Anything|is fine\"?"
+ },
+ "cover": {
+  "title": "Your parents say|[\"anything is fine\"?]",
+  "category": "PLANNING JAPAN",
+  "color": "coral",
+  "clip": "os_41612412.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:41612412 bright Osaka (Umeda) intersection, people crossing far away",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "os_41612412.mp4",
+     0.0
+    ],
+    [
+     "px_37989405.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Do your parents say, anything is fine?",
+     "Do your parents say \"anything is fine\"?"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "os_34181366.mp4",
+     0.0
+    ],
+    [
+     "px_38296540.mp4",
+     0.0
+    ],
+    [
+     "px_7423657.mp4",
+     0.0
+    ],
+    [
+     "os_12463020.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Then on day two, they can't walk that far.",
+     "Then on day two, they can't walk that far."
+    ],
+    [
+     "Nobody asked them the right question before the trip.",
+     "Nobody asked them the right question before the trip."
+    ],
+    [
+     "Not what they want to see, but how far they can walk, and how often they want to pack a bag.",
+     "Not what they want to see, but how far they can walk, and how often they want to pack a bag."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "px_8044819.mp4",
+     0.0
+    ],
+    [
+     "os_20666366.mp4",
+     0.0
+    ],
+    [
+     "os_38495768.mp4",
+     0.0
+    ],
+    [
+     "c_38298405.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "So first, fewer hotels.",
+     "So first, fewer hotels."
+    ],
+    [
+     "Every change of city costs close to half a day with the luggage.",
+     "Every change of city costs close to half a day with the luggage."
+    ],
+    [
+     "For your parents, that half day is the hardest part of the trip.",
+     "For your parents, that half day is the hardest part of the trip."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "clips": [
+    [
+     "os_39334669.mp4",
+     0.0
+    ],
+    [
+     "os_31923749.mp4",
+     0.0
+    ],
+    [
+     "os_37958905.mp4",
+     0.0
+    ],
+    [
+     "os_31387478.mp4",
+     0.0
+    ],
+    [
+     "os_40692169.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Pick one base and go out from it.",
+     "Pick one base and go out from it."
+    ],
+    [
+     "In Osaka, Umeda works. Kyoto is twenty-nine minutes away with no change, and Nara and Universal Studios are direct too.",
+     "In Osaka, Umeda works. Kyoto is 29 minutes away with no change, and Nara and Universal Studios are direct too."
+    ],
+    [
+     "Every evening, they come back to the same room.",
+     "Every evening, they come back to the same room."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "clips": [
+    [
+     "os_31387672.mp4",
+     0.0
+    ],
+    [
+     "os_31980659.mp4",
+     0.0
+    ],
+    [
+     "px_17431597.mp4",
+     0.0
+    ],
+    [
+     "px_17422378.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Second, a hotel right at the station.",
+     "Second, a hotel right at the station."
+    ],
+    [
+     "Look for one within five minutes' walk, so the last walk of the day is a short one.",
+     "Look for one within 5 minutes' walk, so the last walk of the day is a short one."
+    ],
+    [
+     "After a long day, that walk matters more than the view.",
+     "After a long day, that walk matters more than the view."
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "clips": [
+    [
+     "px_17433360.mp4",
+     0.0
+    ],
+    [
+     "px_31276198.mp4",
+     0.0
+    ],
+    [
+     "h2_18227866.mp4",
+     0.0
+    ],
+    [
+     "os_39329852.mp4",
+     0.0
+    ],
+    [
+     "px_34978141.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "To be fair, some parents love a packed day. Then let them lead, and you carry the map.",
+     "To be fair, some parents love a packed day. Then let them lead, and you carry the map."
+    ],
+    [
+     "A trip with your parents isn't measured in sights. It's measured in how they feel on the last day.",
+     "A trip with your parents isn't measured in sights. It's measured in how they feel on the last day."
+    ],
+    [
+     "Are yours the ones who keep up, or the ones who say, anything is fine?",
+     "Are yours the ones who keep up, or the ones who say \"anything is fine\"?"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "os_6536428.mp4",
+     0.0
+    ],
+    [
+     "px_37738769.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for which Osaka area fits who's coming.",
+     "Comment DM for which Osaka area fits who's coming."
+    ]
+   ]
+  }
+ ],
+ "promise": "Human format (HU11). No added facts beyond osaka-where-to-stay: Umeda = Kyoto 29 min direct, direct trains to Nara and USJ; the page adds Namba (airport 34-39 min, Dotonbori 3-5 min), Tennoji for families (airport 30 min, Nara direct, zoo ¥500), what to look for in the room, hotel searches.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). dm_strip OFF (alternation: Hakone ON). not_before 4 Jan 10:00Z = 18:00 MYT, a Facebook slot (main chat 1 Jan 09:10). Footage: Osaka (Umeda, Osaka Castle, Tsutenkaku street), a Kyoto Station crowd with luggage (unlabelled, under the city-change line), stations, trains; strangers far, from behind or passing.",
+ "caption": "Do your parents say \"anything is fine\"?\n\nThen on day two, they can't walk that far. Nobody asked the right question before the trip. Not what they want to see, but how far they can walk, and how often they want to pack a bag. Every change of city costs close to half a day with the luggage, so plan fewer hotels: one base, and day trips out from it. In Osaka, Umeda works: Kyoto is 29 minutes away with no change, and Nara and Universal Studios are direct too. Then pick a hotel within about 5 minutes' walk of the station, so the last walk of the day is short. To be fair, some parents love a packed day: then let them lead, and you carry the map.\n\nAre your parents the ones who keep up, or the ones who say \"anything is fine\"?\n\n💬 Comment DM for which Osaka area fits who's coming: our where-to-stay guide.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #familytravel #osaka #traveltips",
+ "clip_sources": {
+  "os_41612412": "pexels 41612412",
+  "px_37989405": "pexels 37989405",
+  "os_34181366": "pexels 34181366",
+  "px_38296540": "pexels 38296540",
+  "px_7423657": "pexels 7423657",
+  "os_12463020": "pexels 12463020",
+  "px_8044819": "pexels 8044819",
+  "os_20666366": "pexels 20666366",
+  "os_38495768": "pexels 38495768",
+  "c_38298405": "pexels 38298405",
+  "os_39334669": "pexels 39334669",
+  "os_31923749": "pexels 31923749",
+  "os_37958905": "pexels 37958905",
+  "os_31387478": "pexels 31387478",
+  "os_40692169": "pexels 40692169",
+  "os_31387672": "pexels 31387672",
+  "os_31980659": "pexels 31980659",
+  "px_17431597": "pexels 17431597",
+  "px_17422378": "pexels 17422378",
+  "px_17433360": "pexels 17433360",
+  "px_31276198": "pexels 31276198",
+  "h2_18227866": "pexels 18227866",
+  "os_39329852": "pexels 39329852",
+  "px_34978141": "pexels 34978141",
+  "os_6536428": "pexels 6536428",
+  "px_37738769": "pexels 37738769"
+ }
+}

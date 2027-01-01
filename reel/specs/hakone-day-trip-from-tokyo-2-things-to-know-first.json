@@ -1,0 +1,221 @@
+{
+ "clipdir": "air/",
+ "outdir": "out/",
+ "kbyg": true,
+ "pace": {
+  "scene_gap": 0.3,
+  "sentence_gap": 0.08
+ },
+ "stack": false,
+ "readable_v": 1,
+ "speed": 1.1,
+ "sharp_fit": true,
+ "music": "m_kyotoriver.mp3",
+ "format": "daytrip",
+ "test": "kbyg-orig",
+ "slug": "hakone-day-trip-from-tokyo-2-things-to-know-first",
+ "dm_early": false,
+ "dm_strip": true,
+ "dm_strip_text": "Comment DM · every fare on the loop",
+ "keyword": "FREEPASS",
+ "guide": "hakone-freepass-ryokan-one-night",
+ "series": "Day trip from Tokyo",
+ "angle": "hakone-loop: which way round + the Jan-Feb ropeway closure (nightly review test 1 Jan, Kobe shape)",
+ "source": "main chat 1 Jan 09:15 (nightly review test). Facts: guides hakone-freepass-ryokan-one-night + tokyo-one-extra-day-nikko-hakone-fuji-kamakura; re-read 1 Jan on hakonenavi.jp: Freepass 2-day from Shinjuku ¥7,100 (Odawara ¥6,000, Romancecar extra), ropeway Togendai-Ubako-Owakudani suspended 12 Jan-26 Feb 2027, replacement bus ~every 15 min (~15 min ride), valid ropeway ticket/Freepass accepted.",
+ "dm_reason": "someone planning a Hakone day from Tokyo gets every fare of the loop side by side, when the Freepass pays and when it doesn't (and the cheaper Odawara version), plus where to eat in Gora",
+ "emph": [
+  "85",
+  "7,100",
+  "12th",
+  "26th"
+ ],
+ "pronounce": [
+  "Hakone",
+  "Yumoto",
+  "Shinjuku",
+  "Togendai",
+  "Owakudani",
+  "Ashi"
+ ],
+ "hook": {
+  "tag": "DAY TRIP FROM TOKYO",
+  "lines": [
+   "Hakone day trip from Tokyo?",
+   "2 things to know first"
+  ],
+  "short": "Hakone from Tokyo|2 things first"
+ },
+ "cover": {
+  "title": "Hakone day trip from Tokyo?|[2 things to know first]",
+  "category": "DAY TRIP FROM TOKYO",
+  "color": "sky",
+  "clip": "hk_27132823.mp4",
+  "t": 1.0
+ },
+ "opening_clip": "pexels:27132823 Lake Ashi on a sunny day, blue water, moving (Hakone, labelled by the creator)",
+ "scenes": [
+  {
+   "id": "hook",
+   "clips": [
+    [
+     "hk_27132823.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Hakone is eighty-five minutes from Tokyo.",
+     "Hakone is 85 minutes from Tokyo."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "clips": [
+    [
+     "hk_10451691.mp4",
+     0.0
+    ],
+    [
+     "px_34978141.mp4",
+     0.0
+    ],
+    [
+     "hk_35744946.mp4",
+     0.0
+    ],
+    [
+     "hk_14989699.mp4",
+     0.0
+    ],
+    [
+     "hk_10196639.mp4",
+     0.0
+    ],
+    [
+     "hk_6602523.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "sun",
+    "kicker": "1",
+    "title": "Do the loop one way",
+    "small": "Freepass ¥7,100 from Shinjuku"
+   },
+   "clauses": [
+    [
+     "First, do the loop one way, not there and back.",
+     "First, do the loop one way, not there and back."
+    ],
+    [
+     "Take the Romancecar from Shinjuku to Hakone Yumoto, about eighty-five minutes.",
+     "Take the Romancecar from Shinjuku to Hakone-Yumoto, about 85 minutes."
+    ],
+    [
+     "Go up by mountain train, cable car and ropeway, cross Lake Ashi by boat, and ride the bus back down.",
+     "Go up by mountain train, cable car and ropeway, cross Lake Ashi by boat, and ride the bus back down."
+    ],
+    [
+     "One by one, that's over eight thousand yen, so the two-day Freepass, at seven thousand one hundred yen, pays for itself.",
+     "One by one, that's over ¥8,000, so the 2-day Freepass, at ¥7,100, pays for itself."
+    ],
+    [
+     "The Romancecar seat is extra, so book it at the station.",
+     "The Romancecar seat is extra, so book it at the station."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "clips": [
+    [
+     "hk_41024106.mp4",
+     0.0
+    ],
+    [
+     "hk_41024190.mp4",
+     0.0
+    ],
+    [
+     "hk_35468442.mp4",
+     0.0
+    ],
+    [
+     "hk_29469643.mp4",
+     0.0
+    ],
+    [
+     "hk_31065547.mp4",
+     0.0
+    ]
+   ],
+   "card": {
+    "color": "mint",
+    "kicker": "2",
+    "title": "Part of the ropeway is a bus",
+    "small": "12 Jan to 26 Feb 2027"
+   },
+   "clauses": [
+    [
+     "Second, check your dates before you go.",
+     "Second, check your dates before you go."
+    ],
+    [
+     "From January twelfth to February twenty-sixth, the ropeway between Togendai on the lake and Owakudani is closed for maintenance.",
+     "From January 12th to February 26th, the ropeway between Togendai on the lake and Owakudani is closed for maintenance."
+    ],
+    [
+     "A replacement bus runs about every fifteen minutes, and the Freepass covers it.",
+     "A replacement bus runs about every 15 minutes, and the Freepass covers it."
+    ],
+    [
+     "So the loop still works, you just lose that view from the gondola.",
+     "So the loop still works, you just lose that view from the gondola."
+    ],
+    [
+     "Send this to whoever you're going with.",
+     "Send this to whoever you're going with."
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "clips": [
+    [
+     "px_27977162.mp4",
+     0.0
+    ],
+    [
+     "px_37989405.mp4",
+     0.0
+    ]
+   ],
+   "clauses": [
+    [
+     "Comment D M for every fare on the Hakone loop.",
+     "Comment DM for every fare on the Hakone loop."
+    ]
+   ]
+  }
+ ],
+ "promise": "Reel gives 2 points (loop direction + why the Freepass pays; Jan-Feb ropeway bus). The page behind FREEPASS has more: every single fare of the loop (¥8,272), the ryokan-night case where the pass doesn't pay (¥3,662), the Odawara version ¥6,000 for Shinkansen arrivals, the Tozan Train 1-Day Pass ¥1,580, Gora Park re-entry, the Gora tofu katsuni lunch, where to stay, Klook Freepass + day tours.",
+ "grader_note": "kbyg-orig (44-60 s, Q15 skipped). Keyword FREEPASS instead of HAKONE: HAKONE opens the suitcase page (NO MORE SUITCASE TOPICS 28 Dec); the Freepass page holds the full loop with fares. Footage: Hakone-labelled Pexels clips (Lake Ashi 27132823, 10451691, 14989699, 10196639, 6602523; funicular 35744946 tagged Hakone); generic Japan clips (buses, a train, Tokyo skyline, a station with mountains) never labelled as a place; no gondola shown.",
+ "caption": "Hakone day trip from Tokyo? 2 things to know first 🚡🚢\nDay trip from Tokyo\n\n1️⃣ Do the loop one way\nThe Romancecar takes about 85 minutes from Shinjuku to Hakone-Yumoto. Go up by the mountain train and cable car, ride the ropeway, cross Lake Ashi by boat, and take the bus back down to Yumoto for the train home. One by one those rides cost over ¥8,000, so the 2-day Hakone Freepass from Shinjuku (¥7,100) pays for itself. The Romancecar seat is extra.\n\n2️⃣ Check your dates\nFrom 12 January to 26 February 2027 the ropeway between Togendai (on the lake) and Owakudani is closed for maintenance. A replacement bus runs about every 15 minutes and the Freepass covers it, so the loop still works, just without that stretch of gondola view.\n\n📤 Send this to whoever you're going with.\n💬 Comment DM for every fare on the Hakone loop.\n\n🎥 Video clips: Pexels.\n\n#Hakone #HakoneFreepass #TokyoDayTrip #LakeAshi #JapanTravel",
+ "clip_sources": {
+  "hk_27132823": "pexels 27132823",
+  "hk_10451691": "pexels 10451691",
+  "px_34978141": "pexels 34978141",
+  "hk_35744946": "pexels 35744946",
+  "hk_14989699": "pexels 14989699",
+  "hk_10196639": "pexels 10196639",
+  "hk_6602523": "pexels 6602523",
+  "hk_41024106": "pexels 41024106",
+  "hk_41024190": "pexels 41024190",
+  "hk_35468442": "pexels 35468442",
+  "hk_29469643": "pexels 29469643",
+  "hk_31065547": "pexels 31065547",
+  "px_27977162": "pexels 27977162",
+  "px_37989405": "pexels 37989405"
+ }
+}

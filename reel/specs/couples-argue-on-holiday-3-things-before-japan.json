@@ -41,16 +41,16 @@
   "title": "Why do couples|[argue on holiday?]",
   "category": "PLANNING JAPAN",
   "color": "coral",
-  "clip": "h2_4711774.mp4",
+  "clip": "px_29018620.mp4",
   "t": 1.0
  },
- "opening_clip": "pexels:4711774 bright Tokyo shopping street by day, people walking (mid-distance, from behind/side)",
+ "opening_clip": "pexels:29018620 couple far away on the Odaiba waterfront at sunset, Rainbow Bridge behind (bright, no faces)",
  "scenes": [
   {
    "id": "hook",
    "clips": [
     [
-     "h2_4711774.mp4",
+     "px_29018620.mp4",
      0.0
     ],
     [
@@ -202,7 +202,7 @@
    "id": "k4",
    "clips": [
     [
-     "px_29018620.mp4",
+     "c_38298405.mp4",
      0.0
     ],
     [
@@ -311,10 +311,9 @@
   }
  ],
  "promise": "Script approved word for word by Ling 30 Dec 23:33 (PLAYBOOK 'NEW FORMAT TEST human', H2). No added facts. Number cards only where the script says One / Two / Three.",
- "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). Footage: Pexels Tokyo/Japan streets, restaurants, stations and trains; strangers far, from behind or in motion; no one labelled. Shinjuku neon clips (Yodobashi, Kabukicho) shown under the Shinjuku line are real Shinjuku.",
+ "grader_note": "human test (55-80 s, Q2/Q15/Q19b skipped, Q10 up to 14 words / 5.5 s, Q13 up to 11 s). Footage: Pexels Tokyo/Japan streets, restaurants, stations and trains; strangers far, from behind or in motion; no one labelled. Shinjuku neon clips (Yodobashi, Kabukicho) shown under the Shinjuku line are real Shinjuku. 1 Jan re-render: opener swapped from 4711774 (Akihabara flyer girl in costume mid-frame) to 29018620 (couple far on the Odaiba waterfront).",
  "caption": "Why do couples argue on holiday?\n\nIt's rarely about each other. It's a decision made when you're both tired and hungry, and in Japan there are three of them: where to eat when every popular place has a queue, how far the hotel is from the station after a full day on your feet, and who decides the day. Pick the dinner area before you fly, stay next to a big station like Shinjuku, and let each of you choose one thing a day. To be fair, Japan makes this easier than most places: the trains are easy to trust, and it's hard to eat badly.\n\nWhat do you two always argue about on holiday?\n\n💬 Comment DM for our guide to where to stay in Tokyo on a first trip.\n\n🎥 Video clips: Pexels.\n\n#japantravel #japantrip #couplestravel #tokyo #traveltips",
  "clip_sources": {
-  "h2_4711774": "pexels 4711774",
   "px_37989405": "pexels 37989405",
   "h2_35894798": "pexels 35894798",
   "h2_36549264": "pexels 36549264",
@@ -342,6 +341,7 @@
   "px_34978141": "pexels 34978141",
   "px_27977162": "pexels 27977162",
   "h2_39944114": "pexels 39944114",
-  "px_4546853": "pexels 4546853"
+  "px_4546853": "pexels 4546853",
+  "c_38298405": "pexels 38298405"
  }
 }

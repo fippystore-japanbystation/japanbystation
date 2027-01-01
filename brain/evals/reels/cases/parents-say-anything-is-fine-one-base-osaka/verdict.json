@@ -1,0 +1,20 @@
+{
+ "slug": "parents-say-anything-is-fine-one-base-osaka",
+ "spec": "reel/specs/parents-say-anything-is-fine-one-base-osaka.json",
+ "video": "reel/out/parents-say-anything-is-fine-one-base-osaka.mp4",
+ "why_in_set": "v3 run 1 Jan ~11:10 MYT: human HU11, OSAKA, 72.5 s, dm_strip off, not_before 4 Jan 10:00Z (FB slot)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "Umeda/Osaka Station City under the Umeda line, Osaka Castle, stations and luggage for the city-change line"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "osaka-where-to-stay (Umeda: Kyoto 29 min direct, Nara + USJ direct) + approved H1 half-day line"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "older visitors mid-distance walking at a shrine (no close faces), crowds far or from behind"
+  }
+ }
+}

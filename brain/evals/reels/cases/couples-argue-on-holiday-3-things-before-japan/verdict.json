@@ -1,0 +1,20 @@
+{
+ "slug": "couples-argue-on-holiday-3-things-before-japan",
+ "spec": "reel/specs/couples-argue-on-holiday-3-things-before-japan.json",
+ "video": "reel/out/couples-argue-on-holiday-3-things-before-japan.mp4",
+ "why_in_set": "v3 run 1 Jan ~10:05 MYT: human H2, Ling-approved script word for word, STAY, 65.6 s; grader Q24 now exempts test human; opener swapped to pexels 29018620 (couple far on Odaiba waterfront)",
+ "judge": {
+  "J1 visuals match each sentence": {
+   "pass": true,
+   "why": "streets, izakaya lanterns, Shinjuku neon under the Shinjuku line, stations/luggage for the hotel walk"
+  },
+  "J2 facts from our guide": {
+   "pass": true,
+   "why": "approved script, no added facts"
+  },
+  "J3 no identifiable private people up close, no minors": {
+   "pass": true,
+   "why": "couple far on the waterfront; crowds from behind/far; no one close"
+  }
+ }
+}
