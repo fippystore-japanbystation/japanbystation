@@ -43,3 +43,14 @@ Source: 兒福聯盟 2025年父親壓力狀況調查 (4 Aug 2025): 41.8 % do not
 12 你呢？你有什麼看法？歡迎留言交流，也歡迎追蹤。
 Sources: NBC (Rogan podcast 10 Jan 2025); letter to House Judiciary 26 Aug 2024 (Fortune, AP/PBS incl. White House reply); NBC News rcna99048 (Surgeon General e-mail line); Daily Signal 12 Jan 2023 (21 Mar 2021 e-mail, "often-true content", reducing virality); Murthy v. Missouri 26 Jun 2024, 6-3, standing; consent decree Mar 2026 (Lawfare 5 May 2026: no admission, only the plaintiffs' speech on five platforms).
 RE-CHECK BEFORE VOICING: full White House statement ("independent choices"), "serious side effects are rare" from WHO/CDC. He said "pushed", NOT a legal ban: never write 禁止 / 不准 as fact. He was not in the calls himself.
+
+## B v2 (sent 1 Jan ~13:38) = THE VALID ONE. Ling 13:35: "mark zuckerberg的还可以。 说之前新冠疫苗的副作用被隐藏了？ 或相关的". Three documented cases instead of one man's word.
+Title idea: 新冠疫苗的副作用，有些真話被壓了下來
+01 新冠疫苗的副作用，當年有些真的消息，被人刻意壓低。有三件事，是查得到文件的。
+02 第一件，在臉書。祖克柏說，美國政府的人打電話來，又吼又罵，要他們拿掉講副作用的貼文，有些內容是真的。臉書當年寫給白宮的信也承認：有些常常是真的內容，他們沒有刪，可是讓它傳得比較慢。
+03 第二件，在美國藥監局。有一群科學家，想看輝瑞疫苗的審查文件。藥監局說人手不夠，一個月只能給五百頁。全部給完，大約要七十五年。法官不接受，命令他們一個月交出五萬五千頁。
+04 第三件，是心肌炎。二〇二一年二月，以色列就提醒美國，有年輕人打完以後心臟發炎。五月，美國官員寫好了一份全國警報，最後沒有發，只放在網站上。這是共和黨參議員的調查報告說的。
+05 那疫苗是不是很危險？數字不是這樣說。大型整理發現，輝瑞每一百萬劑，大約十三個人心肌炎。得新冠而心肌炎的機會，高出二十倍以上。
+06 我的看法：最可惜的就在這裡。風險明明很小，講出來大家也聽得懂。一藏，小事變成大事，很多人從此什麼都不信了。下一次疫情來，最難找回來的，可能是信任。+ usual ending.
+Sources: as B v1; FDA: Reuters/Fierce Pharma/Bloomberg Law, Judge Pittman 6 Jan 2022 (500 vs 55,000 pages a month); Johnson PSI majority report "Failure to Warn" 21 May 2025 (one-party report: always say so); Lancet review 2026 via Reason 1 Jul 2026 and EurekAlert 1133988 (12.6 per million Pfizer, 35.6 Moderna; infection 20-42x).
+RULES: the Reel goes out in 2027, so say 「二〇二六年」 not 「今年」. Never say the side effects were "hidden" as a whole: CDC put myocarditis on its site in May 2021. Do NOT use "AstraZeneca only admitted it in 2024": the EMA listed the clots in April 2021 (FactCheck.org). Before voicing open the Lancet abstract (per dose or per person?) and the Senate report pages.
