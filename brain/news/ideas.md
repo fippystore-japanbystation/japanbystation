@@ -116,7 +116,7 @@ Spoken 我的看法 (3-4 sentences) then 「你呢？你有什麼看法？」. V
 - SHORT B (31 Dec 22:30): first choice of the morning survey (fresh big event).
 - 1 Jan: 10:00 startup, 12:30 short, 15:00 AI audits, 18:00 predictions, 20:30 Korea, 22:30 short.
 
-## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (moved out, then deleted; file kept in cut/out), ai-audit 15:00 -> 12:30, earth-water 2 Jan 18:00 -> today 15:00. So 2 JAN 18:00 IS EMPTY: put the Arctic Reel there (make it first this afternoon), and 3 Jan 18:00 then needs one more nature topic. War / strike follow-ups: he does not want them now.
+## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (moved out, then deleted; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
 ## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
 - 10:00 women-earn: DONE, scheduled + cover set (3D).
