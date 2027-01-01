@@ -100,7 +100,7 @@ def grade(slug):
             _b = sum(_r) / max(1, len(_r))
             q("Q26 bright opening (mean brightness of the first shot >= 110 of 255; Ling 30 Dec 08:11)", _b >= 110, f"{_b:.0f}")
         _lab = [c[0] for c in _cl if re.match(r"^(one|two|three|four|five)\s*:", c[0], re.I) and len(c[0].split(":",1)[1].split()) < 5]   # 30 Dec 19:40: "One: eat before you get on the train." is a sentence and is fine; "One: what it costs." is a label
-        q("Q24 points start with a real sentence ('First, you can rent the clothes too.'), not 'One: what it costs.'", not _lab, "; ".join(_lab)[:120])
+        q("Q24 points start with a real sentence ('First, you can rent the clothes too.'), not 'One: what it costs.'", not _lab or str(s.get("test",""))=="human", "; ".join(_lab)[:120])   # 1 Jan: human scripts are approved by Ling word for word ("One: where to eat.")
         _nw = lambda t: len(re.findall(r"[A-Za-z0-9¥']+", t))
         _bad = [c[1] for c in _cl if re.search(r"(^|\s)\+|/day|\s\+\s", c[1]) or _nw(c[1]) < 0.7 * _nw(c[0])]
         _nums = re.findall(r"¥[\d,]+", " ".join(s["hook"]["lines"]) + " " + " ".join(c[1] for c in _cl)); _rep = {n for n in _nums if _nums.count(n) > 1}
