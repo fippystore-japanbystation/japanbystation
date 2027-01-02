@@ -444,7 +444,14 @@ const MAP = {
 "expedia/mitsui-garden-ueno": "https://expedia.com/affiliate/0yNxX6I",
 "expedia/dormy-inn-ueno": "https://expedia.com/affiliate/E9Q1puj",
 "expedia/nohga-ueno": "https://expedia.com/affiliate/eiptEdY",
-"klook/private-car-with-driver-japan-when-it": "https://klook.tpx.lu/q64Oe1BZ"
+"klook/private-car-with-driver-japan-when-it": "https://klook.tpx.lu/q64Oe1BZ",
+"klook/kyoto-aquarium": "https://klook.tpx.lu/0bqb8nNH",
+"klook/kyoto-tower": "https://klook.tpx.lu/nS5glHYw",
+"klook/uzumasa-kyoto-village": "https://klook.tpx.lu/YA7jMTCE",
+"klook/adventure-world": "https://klook.tpx.lu/8p2fk9WL",
+"klook/taiko-no-yu": "https://klook.tpx.lu/pFDkSPkg",
+"klook/toba-aquarium": "https://klook.tpx.lu/7N1ZEcBH",
+"klook/naruto-whirlpools": "https://klook.tpx.lu/fmSMdbLN"
 };
 
 const NAMES = { klook: 'Klook', expedia: 'Expedia', agoda: 'Agoda', trip: 'Trip.com' };
