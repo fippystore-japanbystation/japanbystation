@@ -1947,6 +1947,69 @@
           "https://japanbystation.com/go/klook/nikko-pass"
         ]
       ]
+    },
+    "kyoto-aquarium": {
+      "t": "If you'd rather have the ticket sorted before you go, Kyoto Aquarium tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/kyoto-aquarium"
+        ]
+      ]
+    },
+    "kyoto-tower": {
+      "t": "If you'd rather have the ticket sorted before you go up, Kyoto Tower tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/kyoto-tower"
+        ]
+      ]
+    },
+    "uzumasa-kyoto-village": {
+      "t": "If you'd rather have the ticket sorted before you go, Uzumasa Kyoto Village entry is on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/uzumasa-kyoto-village"
+        ]
+      ]
+    },
+    "adventure-world": {
+      "t": "If you'd rather have the ticket sorted before the trip down to Shirahama, Adventure World tickets are on Klook.",
+      "opts": [
+        [
+          "See tickets on Klook",
+          "https://japanbystation.com/go/klook/adventure-world"
+        ]
+      ]
+    },
+    "taiko-no-yu": {
+      "t": "If you'd rather have your entry sorted before you go, Taiko no Yu admission is on Klook.",
+      "opts": [
+        [
+          "See admission on Klook",
+          "https://japanbystation.com/go/klook/taiko-no-yu"
+        ]
+      ]
+    },
+    "toba-aquarium": {
+      "t": "Going from Nagoya? There's an English-guided full-day tour on Klook that puts Toba Aquarium, Ise Grand Shrine and the Meoto Iwa rocks in one day.",
+      "opts": [
+        [
+          "See the Ise and Toba day tour",
+          "https://japanbystation.com/go/klook/toba-aquarium"
+        ]
+      ]
+    },
+    "naruto-whirlpools": {
+      "t": "Coming by way of Awaji Island instead? The one-hour Uzushio Cruise sails to the whirlpools from Fukura Port on the Awaji side, and it's on Klook for overseas visitors.",
+      "opts": [
+        [
+          "See the Awaji whirlpool cruise",
+          "https://japanbystation.com/go/klook/naruto-whirlpools"
+        ]
+      ]
     }
   }
 }
