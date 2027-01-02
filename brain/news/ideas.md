@@ -129,6 +129,10 @@ All are finished Reels: Only 3 Jan 20:30 needs a new one. The list "3 JAN SIX" b
 
 - 1 Jan 18:45 (overrides the line above): SUN 3 JAN 20:30 = C 為什麼是古巴 (power bank dropped); MON 4 JAN 22:30 = F1 airline; TUE 5 JAN = P politics (approved to try).
 
+## PAUSE, Ling 2 Jan 09:33 (quota nearly used up): until SUN 3 JAN 13:00 only the follow invitations and the daily report run. No making, no research, no comment replies.
+- SUN 3 JAN 13:05 job, in this order: (1) turn the comment-reply task trig_01CCXCFdCtkktj5fo8m5sjxQ back ON; (2) FIRST make C "why Cuba" (re-check the news) and queue it for 3 Jan 20:30, before 20:10; if it cannot be ready, move a finished Reel there instead of leaving the slot empty; (3) then the Monday 4 Jan six, 10:00 first. Evening topic round moved to 3 Jan 20:45 (for 5 Jan; politics P already there).
+- Men's heartache script v2: no yes from Ling yet, do not voice.
+
 ## CHANGE 1 Jan 10:18 (Ling: "1230 古巴的不需要 放查账来前面"): Cuba Reel dropped (gone from Facebook's scheduled list at 10:33, not published; not deleted by me, probably by Ling; file kept in cut/out), ai-audit 15:00 -> 12:30. 10:21 ("男人女人那一个尽量补上来"): women-earn 3 Jan 10:00 -> TODAY 15:00. earth-water stays 2 Jan 18:00. So 3 JAN 10:00 IS EMPTY: the second series Reel (50-60 year-old women at work, script v2 + his side early, 3D) goes there; he wants the couple series soon. War / strike follow-ups: he does not want them now.
 
 ## 3 JAN SIX, FINAL LIST (1 Jan 09:35); told Ling. Produce at 13:42.
