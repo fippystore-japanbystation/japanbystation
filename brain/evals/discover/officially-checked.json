@@ -1018,5 +1018,35 @@
   "on": "2027-01-02",
   "url": "https://www.gltjp.com/en/directory/item/17091/",
   "found": "ok (new place, written from this page + visit-hokkaido 10506); winter fare not published"
+ },
+ "hamarikyu": {
+  "on": "2027-01-02",
+  "url": "https://www.tokyo-park.or.jp/park/hama-rikyu/index.html",
+  "found": "ok (¥300, 9:00–17:00, last entry 16:30, closed 29 Dec–1 Jan, Shiodome 7 min). Not on the operator page: UnionPay / Alipay. Hawk Teahouse (not Nakajima) under roof repair to March 2027"
+ },
+ "hirano-shrine": {
+  "on": "2027-01-02",
+  "url": "https://www.hiranojinja.com/home/cherry",
+  "found": "ok for the 2026 facts (about 400 trees of 60 kinds, garden ¥500 on kyoto.travel, Ouka-sai 10 April); nothing for 2027 published yet, re-read in March"
+ },
+ "hokusai-museum": {
+  "on": "2027-01-02",
+  "url": "https://hokusai-museum.jp/modules/Page/pages/view/1111",
+  "found": "ok (9:30–17:30, closed Mondays and 27 Dec–1 Jan, ¥400 study room, Ryogoku A3 5 min). Also closed Tue 12 Jan 2027; special exhibition to 28 Feb 2027 ¥1,000"
+ },
+ "kobe-suma-seaworld": {
+  "on": "2027-01-02",
+  "url": "https://www.kobesuma-seaworld.jp/en/guide/price_ticket/",
+  "found": "ok (¥2,900 / ¥1,700 from 7 Jan, closed 19–21 Jan, JR Sumakaihinkoen 5 min). Not on our page: ¥3,100 on 1–6 Jan, Sundays 9:30–19:00"
+ },
+ "kyoto-railway-museum": {
+  "on": "2027-01-02",
+  "url": "https://www.kyotorailwaymuseum.jp/assets/pdf/closed-calendar.pdf",
+  "found": "WRONG, fixed: also closed 12 and 19 Jan, 2 and 4 Feb 2027 (we had Wednesdays and 30 Dec–1 Jan only). Prices rise from 1 March 2027 (fee_202703.pdf): not yet on our page"
+ },
+ "nara-rurie": {
+  "on": "2027-01-02",
+  "url": "https://rurie.jp/",
+  "found": "ok (8–14 Feb 2027, Kintetsu-Nara 5 min); the 2027 hours are still not published"
  }
 }

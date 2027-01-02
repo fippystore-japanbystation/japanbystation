@@ -124,7 +124,8 @@ OVR = {"odaiba": ("tokyo-half-day-kamakura-yokohama-kawagoe-odaiba", "~h-esc", "
        "asahiyama-zoo": ("asahiyama-zoo-in-winter-from-sapporo", "h-walk", "h-day"),   # Phase 1 run 1: the zoo page was fed from the "things I wish I knew" guide, not its own guide (DM keyword ASAHIYAMA)
        "hakodate-asaichi": ("hakodate-morning-market-breakfast", "h-get", "h-eat"),   # Phase 1 run 3: was fed from the 3/5/7-day guide (DM keywords ASAICHI / HAKODATEMARKET)
        "osaka-castle": ("osaka-castle-inside-or-just-the-park", "h-num", "h-get"),   # Phase 1 run 6: was fed from the cherry-blossom guide (DM keyword OSAKAJO)
-       "nijo-market": ("sapporo-where-locals-eat", "h-mk", "-"),   # Phase 1 run 3: was fed from the where-to-stay guide's Chi-Ka-Ho paragraph
+       "nijo-market": ("sapporo-where-locals-eat", "h-mk", "-"),
+       "spa-world": ("osaka-night-owls", "!h-gate2", "-"),   # audit run 43 (2 Jan): the whole "walks after dark" section (Namba, Tenma, Kyobashi) was shown on the Spa World page; keep only the Spa World lines   # Phase 1 run 3: was fed from the where-to-stay guide's Chi-Ka-Ho paragraph
        "komyo-ji": ("komyo-ji-nagaokakyo-without-a-car", "h-see", "h-a"), "okochi-sanso": ("arashiyama-without-the-crowds", "h-north", "h-route"),
        "gekkeikan": ("fushimi-inari-and-sake-district-which-order", "h-a", "h-go"),
        # 19 Dec

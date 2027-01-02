@@ -52,7 +52,7 @@ def _head(title, desc, canon, img=None, ld=None):
 TOP = ('<body>\n<header class="top"><div class="wrap"><a class="wm" href="/">Japan <i>by</i> Station</a>'
        '<nav><a href="/discover/">Discover Japan</a><a href="/guides.html">All guides</a><a href="/shopping-guide/">Shopping Guide</a></nav></div></header>\n')
 FOOT = ('<footer><div class="wrap">Japan by Station checks every detail on official pages or on the ground. Prices and hours change; check before you go. '
-        'Booking links may earn us a commission at no cost to you. © 2026 Japan by Station</div></footer>\n</body>\n</html>\n')
+        'Booking links may earn us a commission at no cost to you. © 2027 Japan by Station</div></footer>\n</body>\n</html>\n')
 
 
 def _clean_inner(h):
